@@ -1,0 +1,177 @@
+{
+  "schema": "3.0",
+  "id": "nomen_richtung",
+  "wort": "die Richtung",
+  "homograph": null,
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "جهت",
+      "سمت",
+      "مسیر"
+    ],
+    "en": [
+      "direction",
+      "way"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Verkehr",
+    "Orientierung"
+  ],
+  "ipa": "ˈʁɪçtʊŋ",
+  "anmerkung": null,
+  "berufe": [
+    "logistik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "In welche Richtung geht der Bus?",
+      "uebersetzung": {
+        "fa": "اتوبوس به کدام سمت می‌رود؟",
+        "en": "Which direction is the bus going?"
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wir sind in die falsche Richtung gefahren, weil das Navi nicht funktioniert hat.",
+      "uebersetzung": {
+        "fa": "ما در جهت اشتباه رانندگی کردیم، چون مسیریاب کار نمی‌کرد.",
+        "en": "We drove in the wrong direction because the satnav wasn't working."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "die Gegenrichtung",
+      "uebersetzung": {
+        "fa": "جهت مخالف",
+        "en": "opposite direction"
+      }
+    }
+  ],
+  "komposita": [
+    {
+      "wort": "die Himmelsrichtung",
+      "uebersetzung": {
+        "fa": "جهت جغرافیایی",
+        "en": "cardinal direction"
+      }
+    },
+    {
+      "wort": "die Fahrtrichtung",
+      "uebersetzung": {
+        "fa": "جهت حرکت",
+        "en": "direction of travel"
+      }
+    },
+    {
+      "wort": "die Gegenrichtung",
+      "uebersetzung": {
+        "fa": "جهت مخالف",
+        "en": "opposite direction"
+      }
+    }
+  ],
+  "etymologie": {
+    "fa": "richten (جهت دادن، راست کردن) + -ung",
+    "en": "richten (to direct, to straighten) + -ung"
+  },
+  "details": {
+    "genus": "die",
+    "plural": "die Richtungen",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "in Richtung + Gen / in Richtung + Nomen",
+        "beispiel": "Der Zug fährt in Richtung Salzburg.",
+        "uebersetzung": {
+          "fa": "قطار به سمت سالزبورگ می‌رود.",
+          "en": "The train is going towards Salzburg."
+        }
+      }
+    ],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "die Richtung ändern",
+        "beispiel": "Der Wind hat plötzlich die Richtung geändert.",
+        "uebersetzung": {
+          "fa": "باد ناگهان جهتش را عوض کرد.",
+          "en": "The wind suddenly changed direction."
+        }
+      },
+      {
+        "verbindung": "die Richtung einschlagen",
+        "beispiel": "Nach der Kreuzung schlugen wir die Richtung zum See ein.",
+        "uebersetzung": {
+          "fa": "بعد از چهارراه، راه دریاچه را در پیش گرفتیم.",
+          "en": "After the junction we headed towards the lake."
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": "richten",
+    "woerter": [
+      {
+        "wort": "links",
+        "wortart": "adverb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "چپ",
+          "en": "left"
+        },
+        "id_ref": "adverb_links"
+      },
+      {
+        "wort": "rechts",
+        "wortart": "adverb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "راست",
+          "en": "right"
+        },
+        "id_ref": "adverb_rechts"
+      },
+      {
+        "wort": "geradeaus",
+        "wortart": "adverb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مستقیم",
+          "en": "straight ahead"
+        },
+        "id_ref": "adverb_geradeaus"
+      },
+      {
+        "wort": "der Kompass",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قطب‌نما",
+          "en": "compass"
+        },
+        "id_ref": "nomen_kompass"
+      },
+      {
+        "wort": "die Himmelsrichtung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جهت جغرافیایی",
+          "en": "cardinal direction"
+        },
+        "id_ref": "nomen_himmelsrichtung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
