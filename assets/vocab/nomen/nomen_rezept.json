@@ -1,0 +1,123 @@
+{
+  "schema": "3.0",
+  "id": "nomen_rezept",
+  "wort": "das Rezept",
+  "homograph": null,
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "نسخه (پزشک)"
+    ],
+    "en": [
+      "prescription"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Gesundheit"
+  ],
+  "ipa": "ʁeˈt͡sɛpt",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Der Arzt gibt mir ein Rezept.",
+      "uebersetzung": {
+        "fa": "پزشک به من نسخه می‌دهد.",
+        "en": "The doctor gives me a prescription."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Dieses Medikament bekommen Sie nur mit einem Rezept, das nicht älter als vier Wochen ist.",
+      "uebersetzung": {
+        "fa": "این دارو را فقط با نسخه‌ای می‌گیرید که کمتر از چهار هفته از تاریخش گذشته باشد.",
+        "en": "You can only get this medicine with a prescription that is not older than four weeks."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "genus": "das",
+    "plural": "die Rezepte",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "ein Rezept ausstellen",
+        "beispiel": "Die Ärztin stellt Ihnen ein Rezept aus.",
+        "uebersetzung": {
+          "fa": "پزشک برای شما نسخه می‌نویسد.",
+          "en": "The doctor will write you a prescription."
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "die Apotheke",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "داروخانه",
+          "en": "pharmacy"
+        },
+        "id_ref": "nomen_apotheke"
+      },
+      {
+        "wort": "das Medikament",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دارو",
+          "en": "medicine"
+        },
+        "id_ref": "nomen_medikament"
+      },
+      {
+        "wort": "verschreiben",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تجویز کردن",
+          "en": "to prescribe"
+        },
+        "id_ref": "verb_verschreiben"
+      },
+      {
+        "wort": "rezeptpflichtig",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "نسخه‌ای",
+          "en": "prescription-only"
+        },
+        "id_ref": "adjektiv_rezeptpflichtig"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
