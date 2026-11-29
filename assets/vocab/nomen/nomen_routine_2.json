@@ -1,0 +1,125 @@
+{
+  "schema": "3.0",
+  "id": "nomen_routine_2",
+  "wort": "die Routine",
+  "homograph": "2",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "روتین (بخشی از برنامه‌ی کامپیوتری)",
+      "زیربرنامه"
+    ],
+    "en": [
+      "routine (in a computer program)",
+      "subroutine"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Technik",
+    "Computer"
+  ],
+  "ipa": "ʁuˈtiːnə",
+  "anmerkung": "EDV",
+  "berufe": [
+    "it"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das Programm startet eine Routine.",
+      "uebersetzung": {
+        "fa": "برنامه یک روتین را اجرا می‌کند.",
+        "en": "The program starts a routine."
+      }
+    },
+    {
+      "niveau": "C1",
+      "satz": "Die Routine prüft beim Start, ob alle Dateien vorhanden sind, bevor das Programm weiterläuft.",
+      "uebersetzung": {
+        "fa": "این روتین هنگام شروع بررسی می‌کند همه‌ی فایل‌ها هستند یا نه، قبل از این‌که برنامه ادامه دهد.",
+        "en": "At start-up the routine checks whether all files are present before the program continues."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [
+    {
+      "wort": "die Unterroutine",
+      "uebersetzung": {
+        "fa": "زیربرنامه",
+        "en": "subroutine"
+      }
+    }
+  ],
+  "etymologie": null,
+  "details": {
+    "genus": "die",
+    "plural": "die Routinen",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Computer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کامپیوتر",
+          "en": "computer"
+        },
+        "id_ref": "nomen_computer"
+      },
+      {
+        "wort": "die Datei",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فایل",
+          "en": "file"
+        },
+        "id_ref": "nomen_datei"
+      },
+      {
+        "wort": "programmieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "برنامه‌نویسی کردن",
+          "en": "to program"
+        },
+        "id_ref": "verb_programmieren"
+      },
+      {
+        "wort": "die Software",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "نرم‌افزار",
+          "en": "software"
+        },
+        "id_ref": "nomen_software"
+      },
+      {
+        "wort": "der Algorithmus",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "الگوریتم",
+          "en": "algorithm"
+        },
+        "id_ref": "nomen_algorithmus"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
