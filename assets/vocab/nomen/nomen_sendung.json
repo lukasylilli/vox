@@ -1,0 +1,152 @@
+{
+  "schema": "3.0",
+  "id": "nomen_sendung",
+  "wort": "die Sendung",
+  "homograph": null,
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "محموله",
+      "مرسوله‌ی پستی"
+    ],
+    "en": [
+      "consignment",
+      "shipment",
+      "parcel"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Post",
+    "Einkaufen"
+  ],
+  "ipa": "ˈzɛndʊŋ",
+  "anmerkung": null,
+  "berufe": [
+    "logistik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ihre Sendung kommt morgen.",
+      "uebersetzung": {
+        "fa": "مرسوله‌ی شما فردا می‌رسد.",
+        "en": "Your parcel arrives tomorrow."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Sendung wurde an die falsche Adresse geliefert, deshalb habe ich beim Kundenservice angerufen.",
+      "uebersetzung": {
+        "fa": "محموله به نشانی اشتباه تحویل داده شد، برای همین به خدمات مشتریان زنگ زدم.",
+        "en": "The shipment was delivered to the wrong address, so I called customer service."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "die Lieferung",
+      "uebersetzung": {
+        "fa": "محموله",
+        "en": "delivery"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [
+    {
+      "wort": "die Postsendung",
+      "uebersetzung": {
+        "fa": "مرسوله‌ی پستی",
+        "en": "postal item"
+      }
+    },
+    {
+      "wort": "die Warensendung",
+      "uebersetzung": {
+        "fa": "محموله‌ی کالا",
+        "en": "goods shipment"
+      }
+    },
+    {
+      "wort": "die Sendungsverfolgung",
+      "uebersetzung": {
+        "fa": "رهگیری مرسوله",
+        "en": "parcel tracking"
+      }
+    }
+  ],
+  "etymologie": {
+    "fa": "senden (فرستادن) + -ung (پسوند اسم‌ساز)",
+    "en": "senden (to send) + -ung (noun suffix)"
+  },
+  "details": {
+    "genus": "die",
+    "plural": "die Sendungen",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Paket",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بسته‌ی پستی",
+          "en": "parcel"
+        },
+        "id_ref": "nomen_paket"
+      },
+      {
+        "wort": "die Post",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پست",
+          "en": "post office, mail"
+        },
+        "id_ref": "nomen_post"
+      },
+      {
+        "wort": "der Absender",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فرستنده",
+          "en": "sender"
+        },
+        "id_ref": "nomen_absender"
+      },
+      {
+        "wort": "versenden",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فرستادن، ارسال کردن",
+          "en": "to send, to ship"
+        },
+        "id_ref": "verb_versenden"
+      },
+      {
+        "wort": "die Lieferung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "محموله، کالای ارسالی",
+          "en": "delivery, consignment"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_lieferung_2"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
