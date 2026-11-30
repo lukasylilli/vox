@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-11-30 (کلمه‌ها، دور ۱۳۲)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۶۸۳–۲۷۰۲: هر ۲۰ کلمه (Triebfeder … Typ) ⇒ ۴۸ کارت، آرشیو ۲۶٬۲۸۳. ارجاع‌های قدیمی: ۴۵ کارت (Turm ۱۳، Truppe ۱۰، Typ ۶، Trommel ۵، Tropfen ۳، Trumpf و Tuch هر کدام ۲، Tritt، Trockenheit، Turbulenz و Turnus هر کدام ۱). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۳۱)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۶۶۳–۲۶۸۲: هر ۲۰ کلمه (Torso … Trieb) ⇒ ۴۹ کارت، آرشیو ۲۶٬۲۳۵. ارجاع‌های قدیمی: ۵۴ کارت (Trainer ۲۶، Traube ۷، Tracht ۶، Transparenz و Trieb هر کدام ۴، Treffer ۳، Tour ۲، Transfer و Trauma هر کدام ۱). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۳۰)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۶۴۳–۲۶۶۲: هر ۲۰ کلمه (Terrain … Tornado) ⇒ ۴۶ کارت، آرشیو ۲۶٬۱۸۶. ارجاع‌های قدیمی: ۱۲۵ کارت (Theater ۴۰، Thema ۲۲، Titel ۲۲، Toleranz ۱۴، Testament ۱۱، Toilette ۹، Terror و Tonne هر کدام ۳، Tochter ۱). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۲۹)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۶۲۳–۲۶۴۲: هر ۲۰ کلمه (Tank … Term) ⇒ ۴۶ کارت، آرشیو ۲۶٬۱۴۰. ارجاع‌های قدیمی: ۱۵۱ کارت (Technik ۵۵، Teil ۳۷، Tasche ۱۶، Tempo ۱۲، Temperament ۸، Teilnehmer ۷، Tarif ۵، Teilnahme ۴، Tank و Teilchen هر کدام ۳، Teddy ۱). گزارش: `docs/WORTRUNDEN.md`.
