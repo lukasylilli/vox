@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-11-30 (کلمه‌ها، دور ۱۳۶)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۷۶۳–۲۷۸۲: هر ۲۰ کلمه (Verabredung … Verfahren) ⇒ ۵۳ کارت، آرشیو ۲۶٬۴۷۳؛ هر ۲۰ کلمه در duden.de دیده شد. ارجاع‌های قدیمی: ۶۳ (Verband² ۳۵، Verbindung²⁻⁸ ۱۴، Verfahren² ۱۳ …). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۳۵)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۷۴۳–۲۷۶۲: هر ۲۰ کلمه (Unternehmen … Ventil) ⇒ ۴۲ کارت، آرشیو ۲۶٬۴۲۰؛ هر ۲۰ کلمه در duden.de دیده شد. ارجاع‌های قدیمی: ۱۱۷ (Unternehmen² ۸۹، Untersuchung² ۱۵ و ³ ۱، Urteil² ۹، Untertitel² ۲، ترجمه‌ی Originaltitel ⇒ Untertitel¹). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۳۴)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۷۲۳–۲۷۴۲: هر ۲۰ کلمه (Umschwung … Unterlage) ⇒ ۴۹ کارت، آرشیو ۲۶٬۳۷۸؛ هر ۲۰ کلمه در duden.de دیده شد. ارجاع‌های قدیمی: ۲۴ ارجاع به معنی درست (Unterhaltung² و ³ ۶، Unruhe³⁻⁵ ۶، Untergang² و ³ ۴، Umzug² ۳، Umstand² ۲، Umsetzung⁴ ۲، Unterlage² ۱) + ترجمه‌ی Lebensunterhalt اصلاح شد. گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۳۳)** — Lukas: «به ریپو وصل بشو، به دودن وصل بشو، اضافه کردن کلمات رو ادامه بده» + قاعده‌ی ثابت: اول هر چت کلمه این سه مرحله (در `docs/REGELN.md` بند ۳ ثبت شد). اجازه‌ی duden.de اول بی‌جواب ماند ⇒ صبر تا «ادامه بده»؛ بعد هر ۲۰ کلمه در duden.de دیده شد. جدول ۲، ردیف‌های ۲۷۰۳–۲۷۲۲: هر ۲۰ کلمه (Type … Umschulung) ⇒ ۴۶ کارت، آرشیو ۲۶٬۳۲۹. ارجاع‌های قدیمی: ۱۴ ارجاع به معنی درست (Ultraschall² ۴، Umschlag² ۳، Umfang² ۲ و ³ ۱، Umgang² ۲، Umlauf³ ۱، Uhr² ۱). گزارش: `docs/WORTRUNDEN.md`.
