@@ -465,6 +465,7 @@ void main() {
               name: 'Deutsch',
               modus: deckModusWiederholen,
               neuProTag: 30,
+              wiederholungProTag: 120,
               standAm: t1),
           KategorieStand(
               id: 'eigen:#2',
@@ -489,6 +490,14 @@ void main() {
       expect((a1.eltern, a1.modus, a1.ordnung, a1.neuProTag, a1.standAm),
           ('eigen:#1', deckModusWiederholen, 2, null, t2));
       expect(g.kategorien.singleWhere((k) => k.id == 'eigen:#1').neuProTag, 30);
+      expect(
+          g.kategorien
+              .singleWhere((k) => k.id == 'eigen:#1')
+              .wiederholungProTag,
+          120);
+      expect(a1.wiederholungProTag, isNull,
+          reason: 'ohne Eintrag = ohne Grenze, steht nicht im Text');
+      expect(a1.toJson().containsKey('wiederholungProTag'), isFalse);
       expect(sicherungSchreiben(g, jetzt: DateTime(2026)),
           sicherungSchreiben(z, jetzt: DateTime(2026)));
     });
@@ -533,6 +542,7 @@ void main() {
             name: 'D',
             modus: deckModusNotiz,
             neuProTag: 5,
+            wiederholungProTag: 40,
             wortIds: const ['a'],
             standAm: t1),
       ]);
@@ -542,13 +552,14 @@ void main() {
             name: 'D',
             modus: deckModusWiederholen,
             ordnung: 3,
+            wiederholungProTag: 80,
             wortIds: const ['b'],
             standAm: t2),
       ]);
       for (final z in [alt.zusammenfuehren(neu), neu.zusammenfuehren(alt)]) {
         final d = z.kategorien.single;
-        expect((d.modus, d.neuProTag, d.ordnung, d.standAm),
-            (deckModusWiederholen, null, 3, t2));
+        expect((d.modus, d.neuProTag, d.wiederholungProTag, d.ordnung, d.standAm),
+            (deckModusWiederholen, null, 80, 3, t2));
         expect(d.wortIds.toSet(), {'a', 'b'});
       }
     });

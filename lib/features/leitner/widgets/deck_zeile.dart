@@ -171,7 +171,8 @@ class _HeuteZahlen extends StatelessWidget {
   }
 }
 
-/// Menü eines Decks: umbenennen · Subdeck · Modus · Tageslimit · löschen.
+/// Menü eines Decks: umbenennen · Subdeck · Modus · Tageslimits (neue
+/// Wörter, Wiederholungen) · löschen.
 class DeckMenue extends ConsumerWidget {
   const DeckMenue({
     super.key,
@@ -223,6 +224,8 @@ class DeckMenue extends ConsumerWidget {
           case 'limit':
             await deckLimitAendern(context, ref, deck,
                 obersteEbene: obersteEbene);
+          case 'wdh_limit':
+            await deckWiederholLimitAendern(context, ref, deck);
           case 'loeschen':
             if (await deckLoeschen(context, ref, deck)) nachLoeschen?.call();
         }
@@ -272,6 +275,18 @@ class DeckMenue extends ConsumerWidget {
               leading: const Icon(Icons.speed_rounded),
               title: Text(AppL10n.tf(
                   ctx, 'deck_limit_n', {'n': Formatters.digits(limit)})),
+            ),
+          ),
+        if (wiederholen)
+          PopupMenuItem(
+            key: ValueKey('deck_wdh_limit_${deck.id}'),
+            value: 'wdh_limit',
+            child: ListTile(
+              leading: const Icon(Icons.replay_rounded),
+              title: Text(deck.wiederholungProTag == null
+                  ? AppL10n.t(ctx, 'deck_wdh_limit_ohne')
+                  : AppL10n.tf(ctx, 'deck_wdh_limit_n',
+                      {'n': Formatters.digits(deck.wiederholungProTag!)})),
             ),
           ),
         PopupMenuItem(

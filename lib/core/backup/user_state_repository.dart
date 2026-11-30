@@ -150,6 +150,7 @@ class UserStateRepository {
           eltern: d.elternId,
           modus: d.modus,
           neuProTag: d.neuProTag,
+          wiederholungProTag: d.wiederholungProTag,
           ordnung: d.ordnung,
           standAm: zeit(d.standAmMs),
         ),
@@ -338,6 +339,7 @@ class UserStateRepository {
         ordnung: Value(k.ordnung),
         modus: Value(k.modus),
         neuProTag: Value(k.neuProTag),
+        wiederholungProTag: Value(k.wiederholungProTag),
         nameAmMs: Value(k.nameAm?.millisecondsSinceEpoch),
         standAmMs: Value(k.standAm?.millisecondsSinceEpoch),
       );

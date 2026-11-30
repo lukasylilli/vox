@@ -114,6 +114,7 @@ class LeitnerDao {
               ordnung: Value(d.ordnung),
               modus: Value(d.modus),
               neuProTag: Value(d.neuProTag),
+              wiederholungProTag: Value(d.wiederholungProTag),
             ),
             mode: InsertMode.insertOrIgnore,
           );
@@ -192,15 +193,21 @@ class LeitnerDao {
         ),
       );
 
-  /// Ändert Modus und/oder Tageslimit eines Decks. [neuProTag] als Funktion,
-  /// damit «zurück auf Standard» (null) von «nicht ändern» unterscheidbar ist.
+  /// Ändert Modus und/oder Tageslimits eines Decks. [neuProTag] und
+  /// [wiederholungProTag] als Funktion, damit «zurück auf Standard» (null)
+  /// von «nicht ändern» unterscheidbar ist.
   Future<void> deckEinstellen(String id,
-          {String? modus, int? Function()? neuProTag}) =>
+          {String? modus,
+          int? Function()? neuProTag,
+          int? Function()? wiederholungProTag}) =>
       (_db.update(_db.decks)..where((t) => t.id.equals(id))).write(
         DecksCompanion(
           modus: modus == null ? const Value.absent() : Value(modus),
           neuProTag:
               neuProTag == null ? const Value.absent() : Value(neuProTag()),
+          wiederholungProTag: wiederholungProTag == null
+              ? const Value.absent()
+              : Value(wiederholungProTag()),
           standAmMs: Value(DateTime.now().millisecondsSinceEpoch),
         ),
       );

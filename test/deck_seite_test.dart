@@ -264,6 +264,39 @@ void main() {
       });
     }
 
+    for (final (eingabe, art) in [('120', 'lateinisch'), ('۱۲۰', 'persisch')]) {
+      testWidgets('Tageslimit für Wiederholungen über das Menü ($art: '
+          '$eingabe); leer = wieder ohne Grenze', (tester) async {
+        final d = await anlegen(tester);
+        await zeigen(tester, DeckScreen(deckId: d.oben.id));
+        await tester.tap(find.byKey(ValueKey('deck_menue_${d.oben.id}')).first);
+        await _warten(tester);
+        expect(find.text('Reviews: no limit'), findsOneWidget);
+        await tester.tap(find.text('Reviews: no limit'));
+        await _warten(tester);
+        await tester.enterText(find.byKey(const ValueKey('deck_text')), eingabe);
+        await tester.pump();
+        await tester.tap(find.byKey(const ValueKey('deck_text_ok')));
+        await _warten(tester);
+        final neu = await tester.runAsync(() => dao.deck(d.oben.id));
+        expect(neu!.wiederholungProTag, 120);
+        expect(neu.neuProTag, isNull, reason: 'das andere Limit bleibt');
+        await tester.tap(find.byKey(ValueKey('deck_menue_${d.oben.id}')).first);
+        await _warten(tester);
+        await tester.tap(find.text('120 reviews a day'));
+        await _warten(tester);
+        await tester.enterText(find.byKey(const ValueKey('deck_text')), '');
+        await tester.pump();
+        await tester.tap(find.byKey(const ValueKey('deck_text_ok')));
+        await _warten(tester);
+        expect(
+            (await tester.runAsync(() => dao.deck(d.oben.id)))!
+                .wiederholungProTag,
+            isNull);
+        await schliessen(tester);
+      });
+    }
+
     testWidgets('Tageslimit auf der Leitner-Seite (Deck-Baum lädt neu, während '
         'der Dialog offen ist)', (tester) async {
       final d = await anlegen(tester);

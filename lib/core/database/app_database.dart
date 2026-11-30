@@ -113,6 +113,9 @@ class Decks extends Table {
   TextColumn get modus => text().withDefault(const Constant(deckModusNotiz))();
   // Neue Wörter pro Tag; null = Standard (leitner_regeln.dart).
   IntColumn  get neuProTag => integer().nullable()();
+  // Höchstens so viele fällige Wörter pro Tag; null = ohne Grenze
+  // (Lukas 2026-11-30, Fassung 11).
+  IntColumn  get wiederholungProTag => integer().nullable()();
   // Millisekunden seit 1970 (UTC), wie Mitgliedschaften.amMs: wann der Name
   // bzw. die Einstellungen (Eltern, Modus, Limit, Ordnung) zuletzt geändert
   // wurden — beim Abgleich gewinnt das Spätere. null = unbekannt/älter.
@@ -230,7 +233,7 @@ class AppDatabase extends _$AppDatabase {
   AppDatabase.forTesting(super.e);
 
   @override
-  int get schemaVersion => 10;
+  int get schemaVersion => 11;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -405,6 +408,12 @@ class AppDatabase extends _$AppDatabase {
       // mit anderem Modus hat der Nutzer bewusst so gestellt und bleibt.
       if (from < 10) {
         await subdecksErbenLassen();
+      }
+      // Lukas 2026-11-30: Tageslimit auch für Wiederholungen. Bestehende
+      // Decks bleiben null = ohne Grenze ⇒ für niemanden ändert sich etwas.
+      // (Wer von < 8 kommt, bekommt die Tabelle oben schon mit der Spalte.)
+      if (from >= 8 && from < 11) {
+        await m.addColumn(decks, decks.wiederholungProTag);
       }
     },
   );

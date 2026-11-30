@@ -15,7 +15,14 @@
 //              Deutsch (50) ⟵ A1 (10) ⟵ L1 (10), L2 (10); A2 (10)
 //              ⇒ «Deutsch» = 10 aus A1 + 10 aus A2 = 20 · «A1» = 10.
 //              Heute schon begonnene neue Wörter zählen gegen das Limit.
-//   · fällige Wörter (schon in Lernphase) haben KEIN Limit.
+//   · Tageslimit FÄLLIGER Wörter (Wiederholungen) — Wunsch Lukas
+//     2026-11-30, «wie bei neuen Wörtern»: ohne Eintrag KEINE Grenze (so
+//     ändert sich für niemanden etwas); eingestellt begrenzt es das Deck
+//     SAMT Subdecks, und das Limit eines Subdecks gilt in jedem Deck darüber
+//     mit. Heute schon wiederholte Wörter zählen dagegen. Sind mehr Wörter
+//     fällig als erlaubt, kommen die am längsten überfälligen zuerst
+//     (Lukas 2026-11-30); der Rest bleibt fällig und kommt an den
+//     nächsten Tagen.
 //
 // Gemischt (Wunsch Lukas 2026-11-22): beim Üben kommen die Wörter
 // verschiedener Decks durcheinander, nicht erst alle aus einem Deck und
@@ -42,6 +49,7 @@ class DeckDaten {
     this.eltern,
     this.modus = deckModusNotiz,
     this.neuProTag,
+    this.wiederholungProTag,
     this.nacheinander = false,
   });
 
@@ -49,6 +57,10 @@ class DeckDaten {
   final String? eltern;
   final String modus;
   final int? neuProTag;
+
+  /// Höchstens so viele fällige Wörter pro Tag (samt Subdecks); null =
+  /// ohne Grenze.
+  final int? wiederholungProTag;
 
   /// Wird mit seinen Geschwistern der Reihe nach gelernt, nicht gemischt
   /// (Lektion/Teil eines Standard-Decks, Niveau A1…C2).
@@ -74,7 +86,8 @@ class DeckZaehler {
   final int lernt;
   final int gelernt;
 
-  /// Heute fällige Wörter in Lernphase (nur Decks mit Wiederholung).
+  /// Heute fällige Wörter in Lernphase (nur Decks mit Wiederholung) — nach
+  /// dem Tageslimit für Wiederholungen.
   final int faellig;
 
   /// Neue Wörter, die heute noch dran sind (nach dem Tageslimit).
@@ -129,6 +142,8 @@ class DeckRechner {
   late final List<DeckKnoten<DeckDaten>> _baum;
 
   final Map<String, List<String>> _schlangeCache = {};
+  final Map<String, List<String>> _faelligCache = {};
+  final Map<String, bool> _hatWiederholLimitCache = {};
 
   /// Decks in Baum-Reihenfolge.
   List<DeckKnoten<DeckDaten>> get baum => _baum;
@@ -163,23 +178,72 @@ class DeckRechner {
       (_decks[id]?.wiederholen ?? false) ||
           (_kinder[id] ?? const <String>[]).any(_hatWiederholung);
 
-  /// Wörter mehrerer Teilbäume, jedes einmal.
-  List<String> _woerterIn(Iterable<String> wurzeln,
-      {bool nurWiederholen = false}) {
-    final gesehen = <String>{};
-    return [
-      for (final r in wurzeln)
-        for (final w in _woerterVon(r, nurWiederholen: nurWiederholen))
-          if (gesehen.add(w)) w,
-    ];
-  }
-
   bool _faellig(String w) {
     final s = _fortschritt[w];
     return s != null && !s.gelernt && istFaellig(s, _jetzt);
   }
 
   bool _neu(String w) => _fortschritt[w] == null;
+
+  /// Heute schon WIEDERHOLT (nicht zum ersten Mal geübt) — zählt gegen das
+  /// Tageslimit für Wiederholungen.
+  bool _heuteWiederholt(String w) {
+    final letzte = _fortschritt[w]?.letzteWiederholung;
+    return letzte != null &&
+        _gleicherTag(letzte, _jetzt) &&
+        !_heuteBegonnen(w);
+  }
+
+  /// Hat ein Deck im Teilbaum ein Limit für Wiederholungen?
+  bool _hatWiederholLimit(String id) => _hatWiederholLimitCache[id] ??=
+      _decks[id]?.wiederholungProTag != null ||
+          (_kinder[id] ?? const <String>[]).any(_hatWiederholLimit);
+
+  /// Am längsten überfällig zuerst (ohne Termin = sofort); gleich ⇒ fest
+  /// für den Tag gemischt.
+  int _frueherFaellig(String a, String b) {
+    final ta = _fortschritt[a]?.naechsteWiederholung;
+    final tb = _fortschritt[b]?.naechsteWiederholung;
+    if (ta != tb) {
+      if (ta == null) return -1;
+      if (tb == null) return 1;
+      final c = ta.compareTo(tb);
+      if (c != 0) return c;
+    }
+    return _tagesRang(a).compareTo(_tagesRang(b));
+  }
+
+  /// Fällige Wörter, die heute aus [id] (samt Subdecks) dran sind — nach
+  /// dem Tageslimit für Wiederholungen dieses Decks und aller Decks darunter.
+  List<String> faelligeHeute(String id) => _faelligCache[id] ??= () {
+        final d = _decks[id];
+        if (d == null || !_hatWiederholung(id)) return const <String>[];
+        // Kein Limit im ganzen Teilbaum ⇒ einfach alle fälligen (wie vor
+        // dem 2026-11-30).
+        if (!_hatWiederholLimit(id)) {
+          return _woerterVon(id, nurWiederholen: true)
+              .where(_faellig)
+              .toList();
+        }
+        final gesehen = <String>{};
+        final alle = <String>[
+          if (d.wiederholen)
+            for (final w in _woerter[id] ?? const <String>[])
+              if (_faellig(w) && gesehen.add(w)) w,
+          for (final k in _kinder[id] ?? const <String>[])
+            for (final w in faelligeHeute(k))
+              if (gesehen.add(w)) w,
+        ];
+        final limit = d.wiederholungProTag;
+        if (limit == null) return alle;
+        final frei = limit -
+            _woerterVon(id, nurWiederholen: true)
+                .where(_heuteWiederholt)
+                .length;
+        if (frei <= 0) return const <String>[];
+        if (alle.length <= frei) return alle;
+        return (alle..sort(_frueherFaellig)).take(frei).toList();
+      }();
 
   bool _heuteBegonnen(String w) {
     final erste = _fortschritt[w]?.ersteWiederholung;
@@ -281,22 +345,26 @@ class DeckRechner {
 
   /// Heute zu übende Wörter von [id] samt Subdecks — fällige und neue,
   /// gemischt (fest für den Tag).
-  List<String> sitzung(String id) => _sitzung([id], neueHeute(id));
+  List<String> sitzung(String id) =>
+      _sitzung(faelligeHeute(id), neueHeute(id));
 
   /// Heute zu übende Wörter aller Decks (jedes Deck der obersten Ebene mit
   /// seinem Limit).
   List<String> sitzungAlle() {
     final gesehen = <String>{};
     final oben = _kinder[null] ?? const <String>[];
-    return _sitzung(oben, [
+    final faellige = [
+      for (final r in oben)
+        for (final w in faelligeHeute(r))
+          if (gesehen.add(w)) w,
+    ];
+    return _sitzung(faellige, [
       for (final w in _reissverschluss([for (final r in oben) neueHeute(r)]))
         if (gesehen.add(w)) w,
     ]);
   }
 
-  List<String> _sitzung(Iterable<String> deckIds, List<String> neue) {
-    final faellige =
-        _woerterIn(deckIds, nurWiederholen: true).where(_faellig);
+  List<String> _sitzung(List<String> faellige, List<String> neue) {
     // Fällige und neue, aus allen Decks durcheinander (Lukas 2026-11-22).
     final rang = <String, int>{};
     return [...faellige, ...neue]
@@ -323,7 +391,7 @@ class DeckRechner {
       neu: neu,
       lernt: lernt,
       gelernt: gelernt,
-      faellig: _woerterVon(id, nurWiederholen: true).where(_faellig).length,
+      faellig: faelligeHeute(id).length,
       neuHeute: neueHeute(id).length,
     );
   }

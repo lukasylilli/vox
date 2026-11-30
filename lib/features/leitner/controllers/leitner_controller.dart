@@ -344,6 +344,7 @@ final deckRechnerProvider = FutureProvider<DeckRechner>((ref) async {
             eltern: d.elternId,
             modus: modi[d.id] ?? deckModusNotiz,
             neuProTag: d.neuProTag,
+            wiederholungProTag: d.wiederholungProTag,
             // Der Reihe nach statt gemischt (deck_sitzung): Lektionen/Teile
             // und die Niveaus A1…C2 (Lukas 2026-11-22).
             nacheinander: istStandardLektion(d.id) ||

@@ -85,7 +85,7 @@ void main() {
     expect(r.neueHeute('d'), hasLength(6));
   });
 
-  test('fällig ohne Limit, Fach aufsteigend; gelernt und später fällig nie',
+  test('fällig ohne eingestelltes Limit, Fach aufsteigend; gelernt und später fällig nie',
       () {
     LeitnerStand s(String w, int fach, int tage) => LeitnerStand(
         wortId: w,
@@ -110,6 +110,121 @@ void main() {
     expect((z.woerter, z.neu, z.lernt, z.gelernt, z.faellig, z.neuHeute),
         (5, 1, 3, 1, 2, 0));
     expect(z.anteilGelernt, 0.2);
+  });
+
+  group('Tageslimit für Wiederholungen (Lukas 2026-11-30)', () {
+    DeckDaten wd(String id, [String? eltern, int? wdh]) => DeckDaten(
+        id: id,
+        eltern: eltern,
+        modus: deckModusWiederholen,
+        neuProTag: 0,
+        wiederholungProTag: wdh);
+    // Fällig seit [tage] Tagen (mehr = länger überfällig).
+    LeitnerStand faellig(String w, int tage) => LeitnerStand(
+        wortId: w,
+        fach: 2,
+        naechsteWiederholung: _jetzt.subtract(Duration(days: tage)),
+        letzteWiederholung: _jetzt.subtract(Duration(days: tage + 2)),
+        ersteWiederholung: _jetzt.subtract(const Duration(days: 30)));
+
+    test('ohne Eintrag keine Grenze (wie vorher)', () {
+      final r = DeckRechner(
+        decks: [wd('d'), wd('sub', 'd')],
+        woerterJeDeck: {'d': _n('a', 300), 'sub': _n('b', 300)},
+        fortschritt: {
+          for (final w in [..._n('a', 300), ..._n('b', 300)])
+            w: faellig(w, 1),
+        },
+        jetzt: _jetzt,
+      );
+      expect(r.faelligeHeute('d'), hasLength(600));
+      expect(r.zaehler('d').faellig, 600);
+      expect(r.sitzungAlle(), hasLength(600));
+    });
+
+    test('Limit: am längsten überfällige zuerst; Rest bleibt für später', () {
+      final woerter = _n('w', 10);
+      final r = DeckRechner(
+        decks: [wd('d', null, 3)],
+        woerterJeDeck: {'d': woerter},
+        // w0 seit 0 Tagen fällig … w9 seit 9 Tagen.
+        fortschritt: {
+          for (var i = 0; i < 10; i++) woerter[i]: faellig(woerter[i], i)
+        },
+        jetzt: _jetzt,
+      );
+      expect(r.faelligeHeute('d'), unorderedEquals(['w9', 'w8', 'w7']));
+      expect(r.sitzung('d'), unorderedEquals(['w9', 'w8', 'w7']));
+      expect(r.zaehler('d').faellig, 3);
+      expect(r.zaehler('d').lernt, 10, reason: 'nichts geht verloren');
+    });
+
+    test('heute schon wiederholte zählen dagegen — heute neu begonnene nicht',
+        () {
+      final heute = _jetzt.subtract(const Duration(hours: 1));
+      final r = DeckRechner(
+        decks: [wd('d', null, 5)],
+        woerterJeDeck: {
+          'd': [..._n('f', 10), ..._n('h', 3), ..._n('n', 4)]
+        },
+        fortschritt: {
+          for (final w in _n('f', 10)) w: faellig(w, 1),
+          // Heute wiederholt (morgen wieder dran).
+          for (final w in _n('h', 3))
+            w: LeitnerStand(
+                wortId: w,
+                fach: 1,
+                naechsteWiederholung: _jetzt.add(const Duration(days: 1)),
+                letzteWiederholung: heute,
+                ersteWiederholung: _jetzt.subtract(const Duration(days: 9))),
+          // Heute zum ersten Mal geübt = neues Wort, keine Wiederholung.
+          for (final w in _n('n', 4))
+            w: LeitnerStand(
+                wortId: w,
+                fach: 2,
+                naechsteWiederholung: _jetzt.add(const Duration(days: 1)),
+                letzteWiederholung: heute,
+                ersteWiederholung: heute),
+        },
+        jetzt: _jetzt,
+      );
+      expect(r.faelligeHeute('d'), hasLength(2));
+    });
+
+    test('Limit oben begrenzt samt Subdecks; Limit eines Subdecks gilt auch '
+        'oben', () {
+      final r = DeckRechner(
+        decks: [wd('oben', null, 25), wd('a', 'oben', 5), wd('b', 'oben')],
+        woerterJeDeck: {'a': _n('a', 40), 'b': _n('b', 40)},
+        fortschritt: {
+          for (final w in [..._n('a', 40), ..._n('b', 40)]) w: faellig(w, 1),
+        },
+        jetzt: _jetzt,
+      );
+      expect(r.faelligeHeute('a'), hasLength(5));
+      expect(r.faelligeHeute('b'), hasLength(40));
+      final oben = r.faelligeHeute('oben');
+      expect(oben, hasLength(25));
+      expect(oben.where((w) => w.startsWith('a')), hasLength(5));
+      expect(r.sitzungAlle(), hasLength(25));
+    });
+
+    test('neue Wörter bleiben davon unberührt', () {
+      final r = DeckRechner(
+        decks: [
+          DeckDaten(
+              id: 'd',
+              modus: deckModusWiederholen,
+              neuProTag: 4,
+              wiederholungProTag: 2),
+        ],
+        woerterJeDeck: {'d': [..._n('f', 10), ..._n('x', 10)]},
+        fortschritt: {for (final w in _n('f', 10)) w: faellig(w, 1)},
+        jetzt: _jetzt,
+      );
+      expect(r.neueHeute('d'), hasLength(4));
+      expect(r.sitzung('d'), hasLength(6));
+    });
   });
 
   test('Notizbuch-Deck: gezählt, nie geübt; Subdeck mit Wiederholung darunter '

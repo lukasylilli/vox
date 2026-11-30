@@ -65,7 +65,7 @@ void main() {
     });
   });
 
-  group('Migration 9 → 10', () {
+  group('Migration 9 → 10 (und weiter bis aktuell)', () {
     late SchemaVerifier verifier;
     setUpAll(() => verifier = SchemaVerifier(GeneratedHelper()));
 
@@ -81,7 +81,9 @@ void main() {
           "('w', 'Waise', 'weg', 'wiederholen')");
       final db = AppDatabase.forTesting(schema.newConnection());
       addTearDown(db.close);
-      await verifier.migrateAndValidate(db, 10);
+      // Bis zur aktuellen Fassung (der Code hebt immer ganz hoch; ab 11
+      // kommt noch eine Spalte dazu).
+      await verifier.migrateAndValidate(db, db.schemaVersion);
 
       final roh = {for (final d in await LeitnerDao(db).decks()) d.id: d.modus};
       expect(roh, {

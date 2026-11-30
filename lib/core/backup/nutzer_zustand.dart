@@ -314,7 +314,8 @@ DateTime? _frueheres(DateTime? a, DateTime? b) =>
 /// Wörter beim Abgleich. Der Name ist nur Anzeige; [nameAm] entscheidet,
 /// welcher Name beim Zusammenführen gewinnt.
 ///
-/// X.2: [eltern], [modus], [neuProTag] und [ordnung] sind die Einstellungen
+/// X.2: [eltern], [modus], [neuProTag], [wiederholungProTag] und [ordnung]
+/// sind die Einstellungen
 /// des Decks; beim Zusammenführen gewinnen sie GEMEINSAM von der Seite mit
 /// dem späteren [standAm] (ohne Zeitpunkt = älter als jede Änderung).
 class KategorieStand {
@@ -338,10 +339,16 @@ class KategorieStand {
   /// `core/leitner/leitner_regeln.dart`).
   final int? neuProTag;
 
+  /// Höchstens so viele fällige Wörter (Wiederholungen) pro Tag; null =
+  /// ohne Grenze (Lukas 2026-11-30). Optionales Feld: nur im JSON, wenn
+  /// gesetzt; ältere App-Fassungen lesen es nicht und verlieren nichts.
+  final int? wiederholungProTag;
+
   /// Reihenfolge unter Geschwistern (kleiner = weiter oben).
   final int ordnung;
 
-  /// Wann [eltern]/[modus]/[neuProTag]/[ordnung] zuletzt geändert wurden.
+  /// Wann [eltern]/[modus]/[neuProTag]/[wiederholungProTag]/[ordnung]
+  /// zuletzt geändert wurden.
   final DateTime? standAm;
 
   const KategorieStand({
@@ -352,6 +359,7 @@ class KategorieStand {
     this.eltern,
     this.modus = deckModusNotiz,
     this.neuProTag,
+    this.wiederholungProTag,
     this.ordnung = 0,
     this.standAm,
   });
@@ -374,6 +382,7 @@ class KategorieStand {
         eltern: eltern == null ? this.eltern : eltern(),
         modus: modus,
         neuProTag: neuProTag,
+        wiederholungProTag: wiederholungProTag,
         ordnung: ordnung,
         standAm: standAm,
       );
@@ -389,6 +398,8 @@ class KategorieStand {
         if (eltern != null) 'eltern': eltern,
         if (modus != deckModusNotiz) 'modus': modus,
         if (neuProTag != null) 'neuProTag': neuProTag,
+        if (wiederholungProTag != null)
+          'wiederholungProTag': wiederholungProTag,
         if (ordnung != 0) 'ordnung': ordnung,
         if (standAm != null) 'standAm': standAm!.toUtc().toIso8601String(),
       };
@@ -406,6 +417,7 @@ class KategorieStand {
             ? j['modus'] as String
             : deckModusNotiz,
         neuProTag: (j['neuProTag'] as num?)?.toInt(),
+        wiederholungProTag: (j['wiederholungProTag'] as num?)?.toInt(),
         ordnung: (j['ordnung'] as num?)?.toInt() ?? 0,
         standAm: _datum(j['standAm']),
       );
@@ -701,6 +713,7 @@ class NutzerZustand {
         eltern: e.eltern,
         modus: e.modus,
         neuProTag: e.neuProTag,
+        wiederholungProTag: e.wiederholungProTag,
         ordnung: e.ordnung,
         standAm: e.standAm,
       );

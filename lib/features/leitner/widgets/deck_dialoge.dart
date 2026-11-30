@@ -2,7 +2,7 @@
 // PHASE: X.3/X.4 (2026-11-17) — Leitner wie Anki
 // PURPOSE: Die Dialoge rund um ein Deck — EINE Stelle für Deck-Auswahl (X.3)
 //          und Deck-Seiten (X.4): neues Deck/Subdeck (Name + Modus),
-//          umbenennen, Tageslimit, löschen. Jeder Dialog schreibt über den
+//          umbenennen, Tageslimits (neue Wörter, Wiederholungen), löschen. Jeder Dialog schreibt über den
 //          LeitnerDao; alle Anzeigen folgen von selbst.
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -77,6 +77,28 @@ Future<void> deckLimitAendern(BuildContext context, WidgetRef ref, Deck deck,
   final zahl = int.tryParse(Formatters.enDigits(text.trim()));
   await dao.deckEinstellen(deck.id,
       neuProTag: () => text.trim().isEmpty ? null : zahl?.clamp(0, 9999));
+}
+
+/// Tageslimit für Wiederholungen (fällige Wörter; Lukas 2026-11-30).
+/// Leer = ohne Grenze.
+Future<void> deckWiederholLimitAendern(
+    BuildContext context, WidgetRef ref, Deck deck) async {
+  final dao = ref.read(leitnerDaoProvider);
+  final text = await showDialog<String>(
+    context: context,
+    builder: (_) => _TextDialog(
+      titel: AppL10n.t(context, 'deck_wdh_limit_titel'),
+      start: deck.wiederholungProTag?.toString() ?? '',
+      hinweis: AppL10n.t(context, 'deck_wdh_limit_standard'),
+      info: AppL10n.t(context, 'deck_wdh_limit_info'),
+      zahl: true,
+    ),
+  );
+  if (text == null) return;
+  final zahl = int.tryParse(Formatters.enDigits(text.trim()));
+  await dao.deckEinstellen(deck.id,
+      wiederholungProTag: () =>
+          text.trim().isEmpty ? null : zahl?.clamp(0, 99999));
 }
 
 /// Fragt nach und löscht [deck]. Wörter verlassen es, ihr Fortschritt
