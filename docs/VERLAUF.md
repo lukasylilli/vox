@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-11-30 (کلمه‌ها، دور ۱۳۴)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۷۲۳–۲۷۴۲: هر ۲۰ کلمه (Umschwung … Unterlage) ⇒ ۴۹ کارت، آرشیو ۲۶٬۳۷۸؛ هر ۲۰ کلمه در duden.de دیده شد. ارجاع‌های قدیمی: ۲۴ ارجاع به معنی درست (Unterhaltung² و ³ ۶، Unruhe³⁻⁵ ۶، Untergang² و ³ ۴، Umzug² ۳، Umstand² ۲، Umsetzung⁴ ۲، Unterlage² ۱) + ترجمه‌ی Lebensunterhalt اصلاح شد. گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۳۳)** — Lukas: «به ریپو وصل بشو، به دودن وصل بشو، اضافه کردن کلمات رو ادامه بده» + قاعده‌ی ثابت: اول هر چت کلمه این سه مرحله (در `docs/REGELN.md` بند ۳ ثبت شد). اجازه‌ی duden.de اول بی‌جواب ماند ⇒ صبر تا «ادامه بده»؛ بعد هر ۲۰ کلمه در duden.de دیده شد. جدول ۲، ردیف‌های ۲۷۰۳–۲۷۲۲: هر ۲۰ کلمه (Type … Umschulung) ⇒ ۴۶ کارت، آرشیو ۲۶٬۳۲۹. ارجاع‌های قدیمی: ۱۴ ارجاع به معنی درست (Ultraschall² ۴، Umschlag² ۳، Umfang² ۲ و ³ ۱، Umgang² ۲، Umlauf³ ۱، Uhr² ۱). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۳۲)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۶۸۳–۲۷۰۲: هر ۲۰ کلمه (Triebfeder … Typ) ⇒ ۴۸ کارت، آرشیو ۲۶٬۲۸۳. ارجاع‌های قدیمی: ۴۵ کارت (Turm ۱۳، Truppe ۱۰، Typ ۶، Trommel ۵، Tropfen ۳، Trumpf و Tuch هر کدام ۲، Tritt، Trockenheit، Turbulenz و Turnus هر کدام ۱). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۳۱)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۶۶۳–۲۶۸۲: هر ۲۰ کلمه (Torso … Trieb) ⇒ ۴۹ کارت، آرشیو ۲۶٬۲۳۵. ارجاع‌های قدیمی: ۵۴ کارت (Trainer ۲۶، Traube ۷، Tracht ۶، Transparenz و Trieb هر کدام ۴، Treffer ۳، Tour ۲، Transfer و Trauma هر کدام ۱). گزارش: `docs/WORTRUNDEN.md`.
