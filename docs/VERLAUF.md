@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-11-30 (کلمه‌ها، دور ۱۲۴)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۵۲۳–۲۵۴۲: هر ۲۰ کلمه (Standortbestimmung … Steigerung) ⇒ ۴۶ کارت، آرشیو ۲۵٬۸۷۲. ارجاع‌های قدیمی: ۲۱ تغییر (Station ۱۴، Start ۵، Statik ۱، Steigerung ۱). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۲۳)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۵۰۳–۲۵۲۲: هر ۲۰ مدخل (Staatssicherheit … Standfestigkeit؛ Stadtverordneter و Standesbeamter = شکل قوی، کارت -e) ⇒ ۴۴ کارت، آرشیو ۲۵٬۸۲۶. ارجاع‌های قدیمی: ۱۸ تغییر (Stand ۶، Stamm ۶، Stachel ۳، Stab ۲، Staffel ۱) + ۳ اصلاح ترجمه. گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۲۲)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۴۸۳–۲۵۰۲: هر ۲۰ کلمه (Sprengkraft … Staatsschutz) ⇒ ۴۸ کارت، آرشیو ۲۵٬۷۸۲. ارجاع‌های قدیمی: ۳۵ تغییر (Spritze ۱۷، Spur ۱۲، Spruch ۴، Sprint ۲). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۲۱)** — Lukas: «اول به ریپو وصل شو، بعد وارد کردن کلمات رو ادامه بده». جدول ۲، ردیف‌های ۲۴۶۳–۲۴۸۲: هر ۲۰ کلمه (Spinnerei … Sprengel) ⇒ ۴۷ کارت، آرشیو ۲۵٬۷۳۴. ارجاع‌های قدیمی: ۱۷۱ تغییر (Sprache ۱۶۶، Spitze ۵). گزارش: `docs/WORTRUNDEN.md`.
