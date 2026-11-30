@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-11-30 (کلمه‌ها، دور ۱۳۰)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۶۴۳–۲۶۶۲: هر ۲۰ کلمه (Terrain … Tornado) ⇒ ۴۶ کارت، آرشیو ۲۶٬۱۸۶. ارجاع‌های قدیمی: ۱۲۵ کارت (Theater ۴۰، Thema ۲۲، Titel ۲۲، Toleranz ۱۴، Testament ۱۱، Toilette ۹، Terror و Tonne هر کدام ۳، Tochter ۱). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۲۹)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۶۲۳–۲۶۴۲: هر ۲۰ کلمه (Tank … Term) ⇒ ۴۶ کارت، آرشیو ۲۶٬۱۴۰. ارجاع‌های قدیمی: ۱۵۱ کارت (Technik ۵۵، Teil ۳۷، Tasche ۱۶، Tempo ۱۲، Temperament ۸، Teilnehmer ۷، Tarif ۵، Teilnahme ۴، Tank و Teilchen هر کدام ۳، Teddy ۱). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۲۸)** — Lukas: «وارد کردن کلمات رو ادامه بده». جدول ۲، ردیف‌های ۲۶۰۳–۲۶۲۲: هر ۲۰ کلمه (Sudetendeutsche … Tandem) ⇒ ۵۱ کارت، آرشیو ۲۶٬۰۹۴. ارجاع‌های قدیمی: ۶۸ کارت (System ۲۹، Talent ۲۲، Szene ۱۱، Tafel ۴، Surfer و Synthese هر کدام ۱). از این چت: اول هر جلسه ریپو به جلسه وصل می‌شود (درخواست Lukas). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۲۷)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۵۸۳–۲۶۰۲: هر ۲۰ کلمه (Streuung … Sucher) ⇒ ۵۴ کارت، آرشیو ۲۶٬۰۴۳. ارجاع‌های قدیمی: ۹۴ تغییر مقصد (Strom ۴۱، Studie ۲۹، Stufe ۹، Studio ۶، Stunde ۳، Substanz ۳، Strohhalm، Sturz و Subjekt هر کدام ۱). گزارش: `docs/WORTRUNDEN.md`.
