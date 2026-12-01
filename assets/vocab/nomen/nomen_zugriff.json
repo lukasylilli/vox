@@ -1,0 +1,135 @@
+{
+  "schema": "3.0",
+  "id": "nomen_zugriff",
+  "wort": "der Zugriff",
+  "homograph": null,
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "دسترسی (به داده‌ها)"
+    ],
+    "en": [
+      "access (to data)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Computer",
+    "Arbeit"
+  ],
+  "ipa": "ˈt͡suːɡʁɪf",
+  "anmerkung": null,
+  "berufe": [
+    "it"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich habe keinen Zugriff auf die Datei.",
+      "uebersetzung": {
+        "fa": "من به این فایل دسترسی ندارم.",
+        "en": "I have no access to the file."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Nur Mitarbeiter, die ein Passwort haben, bekommen Zugriff auf das System.",
+      "uebersetzung": {
+        "fa": "فقط کارمندانی که رمز عبور دارند به سیستم دسترسی پیدا می‌کنند.",
+        "en": "Only employees who have a password get access to the system."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "der Zugang",
+      "uebersetzung": {
+        "fa": "دسترسی",
+        "en": "access"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "zugreifen (دست بردن، دسترسی داشتن)",
+    "en": "zugreifen (to reach for, to access)"
+  },
+  "details": {
+    "genus": "der",
+    "plural": "die Zugriffe",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "der Zugriff auf + Akk",
+        "beispiel": "Die Ärztin hat Zugriff auf alle Befunde.",
+        "uebersetzung": {
+          "fa": "پزشک به همه‌ی نتایج معاینه دسترسی دارد.",
+          "en": "The doctor has access to all test results."
+        }
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "zugreifen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "دسترسی داشتن",
+          "en": "to access"
+        },
+        "id_ref": "verb_zugreifen"
+      },
+      {
+        "wort": "der Zugang",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دسترسی",
+          "en": "access"
+        },
+        "id_ref": "nomen_zugang"
+      },
+      {
+        "wort": "das Passwort",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "رمز عبور",
+          "en": "password"
+        },
+        "id_ref": "nomen_passwort"
+      },
+      {
+        "wort": "der Computer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رایانه",
+          "en": "computer"
+        },
+        "id_ref": "nomen_computer"
+      },
+      {
+        "wort": "der Server",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "سرور",
+          "en": "server"
+        },
+        "id_ref": "nomen_server"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

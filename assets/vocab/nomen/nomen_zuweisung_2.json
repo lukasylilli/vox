@@ -1,0 +1,126 @@
+{
+  "schema": "3.0",
+  "id": "nomen_zuweisung_2",
+  "wort": "die Zuweisung",
+  "homograph": "2",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "معرفی‌نامه‌ی پزشک (به متخصص یا بیمارستان)"
+    ],
+    "en": [
+      "referral (to a specialist or hospital)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gesundheit"
+  ],
+  "ipa": "ˈt͡suːvaɪ̯zʊŋ",
+  "anmerkung": "österreichisch: ärztliche Überweisung zu einem Facharzt oder ins Krankenhaus (in Deutschland: Überweisung).",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich brauche eine Zuweisung zum Facharzt.",
+      "uebersetzung": {
+        "fa": "من برای رفتن پیش متخصص معرفی‌نامه لازم دارم.",
+        "en": "I need a referral to a specialist."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Mit der Zuweisung vom Hausarzt bekommt sie schneller einen Termin beim Facharzt.",
+      "uebersetzung": {
+        "fa": "با معرفی‌نامه‌ی پزشک خانواده زودتر پیش متخصص نوبت می‌گیرد.",
+        "en": "With the referral from her family doctor she gets an appointment with the specialist sooner."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "zuweisen (اختصاص دادن، ارجاع دادن)",
+    "en": "zuweisen (to assign, to refer)"
+  },
+  "details": {
+    "genus": "die",
+    "plural": "die Zuweisungen",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "die Zuweisung zu + Dat",
+        "beispiel": "Der Arzt schreibt ihr eine Zuweisung zum Röntgen.",
+        "uebersetzung": {
+          "fa": "پزشک برای عکس‌برداری با اشعه‌ی ایکس برایش معرفی‌نامه می‌نویسد.",
+          "en": "The doctor writes her a referral for an X-ray."
+        }
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Facharzt",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پزشک متخصص",
+          "en": "specialist"
+        },
+        "id_ref": "nomen_facharzt"
+      },
+      {
+        "wort": "der Hausarzt",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پزشک خانواده",
+          "en": "family doctor"
+        },
+        "id_ref": "nomen_hausarzt"
+      },
+      {
+        "wort": "das Krankenhaus",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیمارستان",
+          "en": "hospital"
+        },
+        "id_ref": "nomen_krankenhaus"
+      },
+      {
+        "wort": "der Befund",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "نتیجه‌ی معاینه",
+          "en": "findings"
+        },
+        "id_ref": "nomen_befund"
+      },
+      {
+        "wort": "der Patient",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        "id_ref": "nomen_patient"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
