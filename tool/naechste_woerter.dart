@@ -72,6 +72,12 @@ const listenVerweis = <String, String>{
   'Wahlberechtigter': 'Wahlberechtigte', // Regel 21 (2026-12-01)
   'Wirtschaftstreibender': 'Wirtschaftstreibende', // Regel 21 (2026-12-01)
   'Zollbeamter': 'Zollbeamte', // Regel 21 (2026-12-01)
+  'Aufsichtsratsvorsitzender': 'Aufsichtsratsvorsitzende', // Regel 21 (2026-12-01)
+  'Beauftragter': 'Beauftragte', // Regel 21 (2026-12-01)
+  'Drogentoter': 'Drogentote', // Regel 21 (2026-12-01)
+  'Ehrenvorsitzender': 'Ehrenvorsitzende', // Regel 21 (2026-12-01)
+  'Exekutivbeamter': 'Exekutivbeamte', // Regel 21 (2026-12-01)
+  'Finanzbeamter': 'Finanzbeamte', // Regel 21 (2026-12-01)
 };
 
 /// Wörter, deren Wortart in der Liste nicht stimmt (Duden-Wortart gilt,
