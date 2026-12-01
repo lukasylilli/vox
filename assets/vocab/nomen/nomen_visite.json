@@ -1,0 +1,137 @@
+{
+  "schema": "3.0",
+  "id": "nomen_visite",
+  "wort": "die Visite",
+  "homograph": null,
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "ویزیت",
+      "راند پزشکی (در بخش)"
+    ],
+    "en": [
+      "ward round",
+      "rounds"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gesundheit"
+  ],
+  "ipa": "viˈziːtə",
+  "anmerkung": "regelmäßiger Besuch von Ärzten und Pflegepersonal bei den Patienten einer Station (oder bei den Bewohnern eines Pflegeheims) zur Begutachtung und Therapieplanung.",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Um neun Uhr ist Visite.",
+      "uebersetzung": {
+        "fa": "ساعت نه ویزیت است.",
+        "en": "The ward round is at nine o'clock."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Bei der Visite fragt der Oberarzt jeden Patienten, wie er geschlafen hat.",
+      "uebersetzung": {
+        "fa": "در ویزیت، پزشک ارشد از هر بیمار می‌پرسد که چطور خوابیده است.",
+        "en": "On the ward round the senior doctor asks each patient how they slept."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [
+    {
+      "wort": "die Chefarztvisite",
+      "uebersetzung": {
+        "fa": "ویزیت رئیس بخش",
+        "en": "consultant's round"
+      }
+    }
+  ],
+  "etymologie": {
+    "fa": "فرانسوی visite (دیدار)",
+    "en": "French visite (visit)"
+  },
+  "details": {
+    "genus": "die",
+    "plural": "die Visiten",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "Visite machen",
+        "beispiel": "Die Ärztin macht gerade Visite.",
+        "uebersetzung": {
+          "fa": "خانم دکتر الان در حال ویزیت است.",
+          "en": "The doctor is doing her rounds."
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "der Patient",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        "id_ref": "nomen_patient"
+      },
+      {
+        "wort": "die Station",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بخش (بیمارستان)",
+          "en": "ward"
+        },
+        "homograph": "4",
+        "id_ref": "nomen_station_4"
+      },
+      {
+        "wort": "der Oberarzt",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "پزشک ارشد",
+          "en": "senior physician"
+        },
+        "id_ref": "nomen_oberarzt"
+      },
+      {
+        "wort": "der Primar",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "سرپزشک",
+          "en": "chief physician"
+        },
+        "id_ref": "nomen_primar"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
