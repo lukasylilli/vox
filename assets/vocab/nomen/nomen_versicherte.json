@@ -1,0 +1,136 @@
+{
+  "schema": "3.0",
+  "id": "nomen_versicherte",
+  "wort": "der/die Versicherte",
+  "homograph": null,
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "بیمه‌شده"
+    ],
+    "en": [
+      "insured person",
+      "policyholder"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Versicherung",
+    "Gesundheit"
+  ],
+  "ipa": "fɛɐ̯ˈzɪçɐtə",
+  "anmerkung": "Person, die versichert ist (Versicherungsnehmer); wird wie ein Adjektiv gebeugt: der Versicherte, ein Versicherter.",
+  "berufe": [
+    "pflege_medizin",
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Alle Versicherten bekommen eine Karte.",
+      "uebersetzung": {
+        "fa": "همه‌ی بیمه‌شدگان یک کارت می‌گیرند.",
+        "en": "All insured persons receive a card."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Krankenkasse informiert ihre Versicherten per Brief, wenn sich die Beiträge ändern.",
+      "uebersetzung": {
+        "fa": "صندوق بیمه‌ی درمانی وقتی حق بیمه تغییر کند، با نامه به بیمه‌شدگانش خبر می‌دهد.",
+        "en": "The health insurance fund informs its insured persons by letter when contributions change."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "der Versicherungsnehmer",
+      "uebersetzung": {
+        "fa": "بیمه‌گذار",
+        "en": "policyholder"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "der Versicherer",
+      "uebersetzung": {
+        "fa": "بیمه‌گر",
+        "en": "insurer"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "versichert (بیمه‌شده) — اسمِ ساخته‌شده از صفت",
+    "en": "versichert (insured) — adjectival noun"
+  },
+  "details": {
+    "genus": "der/die",
+    "plural": "die Versicherten",
+    "deklinationstyp": "adjektivisch",
+    "zaehlbar": true,
+    "mit_praeposition": [],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Krankenkasse",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیمه‌ی درمانی",
+          "en": "health insurance fund"
+        },
+        "id_ref": "nomen_krankenkasse"
+      },
+      {
+        "wort": "die Police",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "بیمه‌نامه",
+          "en": "insurance policy"
+        },
+        "id_ref": "nomen_police"
+      },
+      {
+        "wort": "die Ersatzkasse",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "صندوق بیمه‌ی درمانی (نوع «ارزاتس‌کاسه»)",
+          "en": "substitute health insurance fund"
+        },
+        "id_ref": "nomen_ersatzkasse"
+      },
+      {
+        "wort": "pflichtversichert",
+        "wortart": "adjektiv",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "دارای بیمه‌ی اجباری",
+          "en": "compulsorily insured"
+        },
+        "id_ref": "adjektiv_pflichtversichert"
+      },
+      {
+        "wort": "der Beitragssatz",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "نرخ حق بیمه",
+          "en": "contribution rate"
+        },
+        "id_ref": "nomen_beitragssatz"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

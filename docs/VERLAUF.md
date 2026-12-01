@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-01 (کلمه‌ها، دور ۱۳۸)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۸۰۳–۲۸۲۲: هر ۲۰ کلمه (Verleih … Versorgung) ⇒ ۴۹ کارت، آرشیو ۲۶٬۵۶۶؛ هر ۲۰ کلمه در duden.de دیده شد. ارجاع‌های قدیمی: ۶۴ (Versicherung² ۲۷ و ³ ۱ و ⁴ ۴، Verlust⁴ ۱۷ و ² ۴ و ³ ۱، Verordnung² ۵، Versorgung² ۱ و ³ ۳، Verletzung² ۱). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-12-01 (کلمه‌ها، دور ۱۳۷)** — Lukas: «افزودن کلمات رو ادامه بده» / «ادامه بده». اول ریپو وصل شد، بعد Duden (اجازه‌ی Duden در پیام اول بی‌جواب ماند ⇒ صبر تا جواب Lukas). جدول ۲، ردیف‌های ۲۷۸۳–۲۸۰۲: هر ۲۰ کلمه (Verfall … Verlegung) ⇒ ۴۴ کارت، آرشیو ۲۶٬۵۱۷؛ هر ۲۰ کلمه در duden.de دیده شد (Verlegung «das Verlegen 2، 3، 4»: صفحه‌ی فعل verlegen باز نشد ⇒ معنی‌های رایج فعل). ارجاع‌های قدیمی: ۱۸ (Verlauf² ۶، Verfall³ ۴، Verhandlung² ۴، Verfolgung² ۲، Vergleich² ۲). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۳۶)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۷۶۳–۲۷۸۲: هر ۲۰ کلمه (Verabredung … Verfahren) ⇒ ۵۳ کارت، آرشیو ۲۶٬۴۷۳؛ هر ۲۰ کلمه در duden.de دیده شد. ارجاع‌های قدیمی: ۶۳ (Verband² ۳۵، Verbindung²⁻⁸ ۱۴، Verfahren² ۱۳ …). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-11-30 (کلمه‌ها، دور ۱۳۵)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۷۴۳–۲۷۶۲: هر ۲۰ کلمه (Unternehmen … Ventil) ⇒ ۴۲ کارت، آرشیو ۲۶٬۴۲۰؛ هر ۲۰ کلمه در duden.de دیده شد. ارجاع‌های قدیمی: ۱۱۷ (Unternehmen² ۸۹، Untersuchung² ۱۵ و ³ ۱، Urteil² ۹، Untertitel² ۲، ترجمه‌ی Originaltitel ⇒ Untertitel¹). گزارش: `docs/WORTRUNDEN.md`.
