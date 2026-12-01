@@ -68,6 +68,8 @@ final Set<String> zurueckgestellt = ladeZurueckgestellt();
 const listenVerweis = <String, String>{
   'Abgeordneter': 'Abgeordnete', // Regel 21 (2026-10-19)
   'Vorsitzender': 'Vorsitzende', // Regel 21 (2026-12-01)
+  'Vorstandsvorsitzender': 'Vorstandsvorsitzende', // Regel 21 (2026-12-01)
+  'Wahlberechtigter': 'Wahlberechtigte', // Regel 21 (2026-12-01)
 };
 
 /// Wörter, deren Wortart in der Liste nicht stimmt (Duden-Wortart gilt,
