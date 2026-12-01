@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-01 (کلمه‌ها، دور ۱۴۱)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۸۶۳–۲۸۸۲: هر ۲۰ کلمه (Voranschlag … Vorsorge) ⇒ ۳۸ کارت، آرشیو ۲۶٬۷۱۶؛ هر ۱۹ کلمه‌ی کارت‌دار در duden.de دیده شد. Vorsitzender (شکل قوی) کارت ندارد: `tool/naechste_woerter.dart` → `listenVerweis` یک خط تازه گرفت (Regel 21). ارجاع‌های قدیمی: ۳ (Vorgabe² ← vorgeben، Vorkommen² ← vorkommen، Vorlage² ← Gesetzesvorlage). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-12-01 (کلمه‌ها، دور ۱۴۰)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۸۴۳–۲۸۶۲: هر ۲۰ کلمه (Verzahnung … Volltreffer) ⇒ ۴۸ کارت، آرشیو ۲۶٬۶۷۸؛ هر ۲۰ کلمه در duden.de دیده شد (Vierziger «vgl. Achtziger»: صفحه‌ی Achtziger باز نشد ⇒ یک کارت). ارجاع‌های قدیمی: ۱۲ (Vignette² ۳، Volk² ۳ و ³ ۳، Volkswirtschaft² ۲، Vision³ ۱). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-12-01 (کلمه‌ها، دور ۱۳۹)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۸۲۳–۲۸۴۲: هر ۲۰ کلمه (Verstimmung … Verwicklung) ⇒ ۶۴ کارت، آرشیو ۲۶٬۶۳۰؛ هر ۲۰ کلمه در duden.de دیده شد. ارجاع‌های قدیمی: ۶۲ (Verwaltung³ ۳۵ و ² ۵، Verteidigung² ۶، Versuch⁴ ۴، Verteidiger² ۴، Vertreter² ۴، Vertretung³ ۴). گزارش: `docs/WORTRUNDEN.md`.
 - **2026-12-01 (کلمه‌ها، دور ۱۳۸)** — Lukas: «ادامه بده». جدول ۲، ردیف‌های ۲۸۰۳–۲۸۲۲: هر ۲۰ کلمه (Verleih … Versorgung) ⇒ ۴۹ کارت، آرشیو ۲۶٬۵۶۶؛ هر ۲۰ کلمه در duden.de دیده شد. ارجاع‌های قدیمی: ۶۴ (Versicherung² ۲۷ و ³ ۱ و ⁴ ۴، Verlust⁴ ۱۷ و ² ۴ و ³ ۱، Verordnung² ۵، Versorgung² ۱ و ³ ۳، Verletzung² ۱). گزارش: `docs/WORTRUNDEN.md`.

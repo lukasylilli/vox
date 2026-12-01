@@ -67,6 +67,7 @@ final Set<String> zurueckgestellt = ladeZurueckgestellt();
 /// Mit Datum in PLAN.md.
 const listenVerweis = <String, String>{
   'Abgeordneter': 'Abgeordnete', // Regel 21 (2026-10-19)
+  'Vorsitzender': 'Vorsitzende', // Regel 21 (2026-12-01)
 };
 
 /// Wörter, deren Wortart in der Liste nicht stimmt (Duden-Wortart gilt,
