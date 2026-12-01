@@ -70,6 +70,7 @@ const listenVerweis = <String, String>{
   'Vorsitzender': 'Vorsitzende', // Regel 21 (2026-12-01)
   'Vorstandsvorsitzender': 'Vorstandsvorsitzende', // Regel 21 (2026-12-01)
   'Wahlberechtigter': 'Wahlberechtigte', // Regel 21 (2026-12-01)
+  'Wirtschaftstreibender': 'Wirtschaftstreibende', // Regel 21 (2026-12-01)
 };
 
 /// Wörter, deren Wortart in der Liste nicht stimmt (Duden-Wortart gilt,
