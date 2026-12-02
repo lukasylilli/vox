@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- 2026-12-02 · چهار حالت م۶، دور ۱۵۳: Durchmarsch، Penner، Magnum، Ass (فهرست «As»)، Bastard، der/die Fremde + die Fremde، Charter، das Arabisch ⇒ ۱۵ کارت (+۵ کارت «الف») — آرشیو ۲۷٬۲۰۶ کارت؛ جدول ۲ باز: ۳۴.
 - **2026-12-02 (کلمه‌ها، دور ۱۵۲)** — Lukas: «ادامه بده». ۱۳ ردیف قدیمیِ باز جدول ۲ (Chili … Pfeife، همه Fall 1) ⇒ ۲۶ کارت، آرشیو ۲۷٬۱۹۱. فقط کلمه‌هایی ساخته شد که معنی‌هایشان مطمئن بود (Binder و Aussendung ماند). ۱ ارجاع قدیمی: pfeifen ⇒ Pfeife². گزارش: `docs/WORTRUNDEN.md`. باز: ۴۲.
 - **2026-12-02 (کلمه‌ها، دور ۱۵۱)** — Lukas: «ادامه بده». ۲۰ ردیف قدیمیِ باز جدول ۲: ۱۵ ردیف حالت ۴ (Fraktionsvorsitzende … Leidtragende ⇒ ۱۰ کارت + ۸ `listenVerweis`) و Arkade، Aufschwung، Beta، Blackout، Chart (۱۰ کارت) ⇒ ۲۰ کارت، آرشیو ۲۷٬۱۶۵. ارجاع قدیمی‌ای عوض نشد (همه به معنی ۱ درست بودند). گزارش: `docs/WORTRUNDEN.md`. باز: ۵۵.
 - **2026-12-01 (کلمه‌ها، دور ۱۵۰)** — Lukas: «ادامه بده». جدول ۲: ردیف‌های ۳۰۴۳–۳۰۴۷ (Zwilling … Zylinder، آخر جدول) + ۱۵ ردیف قدیمیِ باز حالت ۴ (Angeklagte … Finanzbeamter) ⇒ ۲۶ کارت، آرشیو ۲۷٬۱۴۵؛ ۴ کلمه‌ی Z در duden.de دیده شد (Zwischenzeit نه). ۶ شکل قوی ⇒ `listenVerweis`. ۴ ارجاع قدیمی به معنی درست وصل شد. گزارش: `docs/WORTRUNDEN.md`. باز: ۷۵ کلمه‌ی جدول ۲ (همه قدیمی: حالت ۴، منتظر Lukas یا نامطمئن).

@@ -86,6 +86,8 @@ const listenVerweis = <String, String>{
   'Landesvorsitzender': 'Landesvorsitzende', // Regel 21 (2026-12-02)
   'Landtagsabgeordneter': 'Landtagsabgeordnete', // Regel 21 (2026-12-02)
   'Langzeitarbeitsloser': 'Langzeitarbeitslose', // Regel 21 (2026-12-02)
+  'Fremder': 'Fremde', // Regel 21 (2026-12-02)
+  'As': 'Ass', // heutige Schreibung «Ass» (Duden), 2026-12-02
 };
 
 /// Wörter, deren Wortart in der Liste nicht stimmt (Duden-Wortart gilt,
