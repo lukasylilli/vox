@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- 2026-12-02 · چهار حالت م۶، دور ۱۵۵: Binder (۳)، Aussendung (۲)، der Backen (۲)، Feste (۲)، Buchenwald، Diakonie، Feine، Fette، Letten ⇒ ۱۴ کارت (+۴ کارت «الف») — آرشیو ۲۷٬۲۳۶ کارت؛ جدول ۲ باز: ۱۶ (همه نیاز به تصمیم Lukas: نام تجاری/سازمان، اسم خاص، «منتظر Lukas»).
 - 2026-12-02 · چهار حالت م۶، دور ۱۵۴: Familiendrama، Familiengeschichte، Familientag، Familienverband، das Email، Euroland، Exhibitionist، Anzeiger، das/die Gloria ⇒ ۱۶ کارت (+۷ کارت «الف») — آرشیو ۲۷٬۲۲۲ کارت؛ جدول ۲ باز: ۲۵.
 - 2026-12-02 · چهار حالت م۶، دور ۱۵۳: Durchmarsch، Penner، Magnum، Ass (فهرست «As»)، Bastard، der/die Fremde + die Fremde، Charter، das Arabisch ⇒ ۱۵ کارت (+۵ کارت «الف») — آرشیو ۲۷٬۲۰۶ کارت؛ جدول ۲ باز: ۳۴.
 - **2026-12-02 (کلمه‌ها، دور ۱۵۲)** — Lukas: «ادامه بده». ۱۳ ردیف قدیمیِ باز جدول ۲ (Chili … Pfeife، همه Fall 1) ⇒ ۲۶ کارت، آرشیو ۲۷٬۱۹۱. فقط کلمه‌هایی ساخته شد که معنی‌هایشان مطمئن بود (Binder و Aussendung ماند). ۱ ارجاع قدیمی: pfeifen ⇒ Pfeife². گزارش: `docs/WORTRUNDEN.md`. باز: ۴۲.
