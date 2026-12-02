@@ -88,6 +88,28 @@ const listenVerweis = <String, String>{
   'Langzeitarbeitsloser': 'Langzeitarbeitslose', // Regel 21 (2026-12-02)
   'Fremder': 'Fremde', // Regel 21 (2026-12-02)
   'As': 'Ass', // heutige Schreibung «Ass» (Duden), 2026-12-02
+  'Schwarzer': 'Schwarze', // Regel 21 (2026-12-02)
+  // Karten gab es schon, nur der Verweis fehlte (2026-12-02):
+  'Beamter': 'Beamte',
+  'Betriebsratsvorsitzender': 'Betriebsratsvorsitzende',
+  'Betroffener': 'Betroffene',
+  'Brauner': 'Braune',
+  'Bundestagsabgeordneter': 'Bundestagsabgeordnete',
+  'Bundesvorsitzender': 'Bundesvorsitzende',
+  'Datenschutzbeauftragter': 'Datenschutzbeauftragte',
+  'Deutscher': 'Deutsche',
+  'Gefangener': 'Gefangene',
+  'Heiliger': 'Heilige',
+  'Industrieller': 'Industrielle',
+  'Oberkommandierender': 'Oberkommandierende',
+  'Parteivorsitzender': 'Parteivorsitzende',
+  'Polizeibeamter': 'Polizeibeamte',
+  'Postbeamter': 'Postbeamte',
+  'Regierungsbeamter': 'Regierungsbeamte',
+  'Schwerverletzter': 'Schwerverletzte',
+  'Sonderbeauftragter': 'Sonderbeauftragte',
+  'Stadtverordneter': 'Stadtverordnete',
+  'Standesbeamter': 'Standesbeamte',
 };
 
 /// Wörter, deren Wortart in der Liste nicht stimmt (Duden-Wortart gilt,

@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- 2026-12-02 · چهار حالت م۶، دور ۱۵۷ (تصمیم Lukas): Alte، Kleine، Linke، Reine، Schwarzer، Arsch، Streichen ⇒ ۲۳ کارت — آرشیو ۲۷٬۲۷۹؛ **جدول ۲ تمام (۰ باز)**؛ + ۲۱ `listenVerweis` (Schwarzer و ۲۰ شکل قوی که کارتشان بود) ⇒ هر چهار فهرست ۰ باز. Actions سبز.
+- 2026-12-02 · چهار حالت م۶، دور ۱۵۶ (تصمیم Lukas: برند کارت می‌گیرد؛ نام‌ها با طرح الف/ب/ج): Caritas، Coca، Martini، Alster، Baden، Freiburg، Appenzell، Limburg، Makedonien ⇒ ۲۰ کارت — آرشیو ۲۷٬۲۵۶؛ پرامپت قاعده‌ی ۱۸ دو بند تازه گرفت.
 - 2026-12-02 · چهار حالت م۶، دور ۱۵۵: Binder (۳)، Aussendung (۲)، der Backen (۲)، Feste (۲)، Buchenwald، Diakonie، Feine، Fette، Letten ⇒ ۱۴ کارت (+۴ کارت «الف») — آرشیو ۲۷٬۲۳۶ کارت؛ جدول ۲ باز: ۱۶ (همه نیاز به تصمیم Lukas: نام تجاری/سازمان، اسم خاص، «منتظر Lukas»).
 - 2026-12-02 · چهار حالت م۶، دور ۱۵۴: Familiendrama، Familiengeschichte، Familientag، Familienverband، das Email، Euroland، Exhibitionist، Anzeiger، das/die Gloria ⇒ ۱۶ کارت (+۷ کارت «الف») — آرشیو ۲۷٬۲۲۲ کارت؛ جدول ۲ باز: ۲۵.
 - 2026-12-02 · چهار حالت م۶، دور ۱۵۳: Durchmarsch، Penner، Magnum، Ass (فهرست «As»)، Bastard، der/die Fremde + die Fremde، Charter، das Arabisch ⇒ ۱۵ کارت (+۵ کارت «الف») — آرشیو ۲۷٬۲۰۶ کارت؛ جدول ۲ باز: ۳۴.
