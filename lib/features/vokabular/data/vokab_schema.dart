@@ -67,9 +67,11 @@ const _detailPflicht = <String, Set<String>>{
 /// eine EIGENE Karte. Die häufigste Bedeutung behält die normale id
 /// (`nomen_see`), jede weitere hängt eine Kennung an: den Artikel, wenn das
 /// Genus sich unterscheidet (die See → `nomen_see_die`), sonst eine Ziffer
-/// 2–9 (die Bank «Geldinstitut» → `nomen_bank_2`). So bleiben alle schon
+/// 2–19 (die Bank «Geldinstitut» → `nomen_bank_2`). So bleiben alle schon
 /// veröffentlichten ids und alle id_ref-Verweise auf die Hauptbedeutung gültig.
-final vokabHomographMuster = RegExp(r'^(der|die|das|[2-9])$');
+/// Bis 19 statt 9 (Lukas 2026-12-03): Verben wie «abgehen» haben im Duden
+/// mehr als neun Bedeutungen.
+final vokabHomographMuster = RegExp(r'^(der|die|das|[2-9]|1[0-9])$');
 
 /// ID-Regel 5: wortart_lemma, Kleinbuchstaben, ä→ae ö→oe ü→ue ß→ss;
 /// Nomen ohne Artikel. ('nomen','der Kühlschrank') → 'nomen_kuehlschrank'.

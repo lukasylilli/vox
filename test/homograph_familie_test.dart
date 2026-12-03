@@ -99,6 +99,8 @@ void main() {
     expect(homographHoch(1), '¹');
     expect(homographHoch(2), '²');
     expect(homographHoch(9), '⁹');
+    expect(homographHoch(10), '¹⁰');
+    expect(homographHoch(13), '¹³');
     expect(homographHoch(null), isNull);
     expect(homographHoch(0), isNull);
   });
@@ -120,5 +122,24 @@ void main() {
     await tester.pumpWidget(_app(c, 'nomen_tisch'));
     await tester.pumpAndSettle();
     expect(find.textContaining('separate card'), findsNothing);
+  });
+
+  test('mehr als neun Bedeutungen: Nummern nach Zahl (Lukas 2026-12-03)', () {
+    Map<String, dynamic> v(String id) =>
+        {'id': id, 'wort': 'abgehen', 'wortart': 'verb'};
+    final familien = vokabHomographFamilien([
+      v('verb_abgehen_10'),
+      v('verb_abgehen_2'),
+      v('verb_abgehen'),
+      v('verb_abgehen_13'),
+      v('verb_abgehen_9'),
+    ]);
+    expect(familien['verb_abgehen'], [
+      'verb_abgehen',
+      'verb_abgehen_2',
+      'verb_abgehen_9',
+      'verb_abgehen_10',
+      'verb_abgehen_13',
+    ]);
   });
 }

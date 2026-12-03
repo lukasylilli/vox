@@ -293,6 +293,7 @@ List<InlineSpan> artikelSpans(String artikel, Color? farbe) {
 
 /// Homograph-Nummer → hochgestellte Ziffer (1 → «¹»). Keine Familie ⇒ null.
 String? homographHoch(Object? nr) {
-  if (nr is! int || nr < 1 || nr > 9) return null;
-  return const ['¹', '²', '³', '⁴', '⁵', '⁶', '⁷', '⁸', '⁹'][nr - 1];
+  if (nr is! int || nr < 1 || nr > 99) return null;
+  const hoch = ['⁰', '¹', '²', '³', '⁴', '⁵', '⁶', '⁷', '⁸', '⁹'];
+  return [for (final z in '$nr'.split('')) hoch[int.parse(z)]].join();
 }

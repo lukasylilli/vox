@@ -105,6 +105,9 @@ void main() {
       expect(vokabId('nomen', 'der See'), 'nomen_see');
       expect(vokabId('nomen', 'die See', homograph: 'die'), 'nomen_see_die');
       expect(vokabId('nomen', 'die Bank', homograph: '2'), 'nomen_bank_2');
+      expect(vokabHomographMuster.hasMatch('13'), isTrue);
+      expect(vokabHomographMuster.hasMatch('20'), isFalse);
+      expect(vokabHomographMuster.hasMatch('1'), isFalse);
       expect(vokabId('nomen', 'der See', homograph: null), 'nomen_see');
     });
 

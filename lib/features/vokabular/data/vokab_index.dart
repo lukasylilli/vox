@@ -340,6 +340,10 @@ Map<String, List<String>> vokabHomographFamilien(
     e.value.sort((a, b) {
       if (a == e.key) return -1;
       if (b == e.key) return 1;
+      // Ziffern-Kennungen nach Zahl (…_2 vor …_10), Artikel wie bisher.
+      final na = int.tryParse(a.substring(e.key.length + 1));
+      final nb = int.tryParse(b.substring(e.key.length + 1));
+      if (na != null && nb != null) return na.compareTo(nb);
       return a.compareTo(b);
     });
   }
