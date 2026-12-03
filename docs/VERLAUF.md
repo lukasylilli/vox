@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- 2026-12-03 · تصمیم Lukas: homograph تا «19» (کد روی شاخه تست و سبز، بعد main) + قاعده‌ی «بیش از ۴ معنی ⇒ شبیه‌ها یکی شوند» در پرامپت، PLAN، PROJECT_MAP و روال؛ abgehen ۱۳ کارت — آرشیو ۲۷٬۳۴۵.
 - 2026-12-03 · بازبینی صفت/فعل دور ۴: ۷ تقسیم (abgängig، abgeben ۹، abgefahren، abgerissen، abgeschieden، abgeschlagen، abgeschlossen) ⇒ ۱۶ کارت تازه + ۴ ارجاع اصلاح — آرشیو ۲۷٬۳۳۳؛ ⛔ abgehen (۱۴ معنی، سقف schema ۹) منتظر Lukas.
 - 2026-12-03 · بازبینی صفت/فعل دور ۳: ۹ تقسیم (abessen، abfackeln، abfahren، abfallen، abfangen، abfinden، abfliegen، abfragen، abfrieren) ⇒ ۱۴ کارت تازه + ۲ ارجاع اصلاح — آرشیو ۲۷٬۳۱۷.
 - 2026-12-03 · بازبینی صفت/فعل دور ۲: روال کامل در `docs/WORTROUTINE.md` «⭐ روال فعلی» ثبت شد (Lukas)؛ عدد گزارش = بازبینی‌نشده + کنار گذاشته؛ ۶ تقسیم (abblasen، abbrechen، abbrennen، abbringen، abdunkeln، abenteuerlich) ⇒ ۱۳ کارت تازه + ۳ ارجاع اصلاح — آرشیو ۲۷٬۳۰۳.

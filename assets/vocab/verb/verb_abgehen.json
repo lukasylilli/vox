@@ -2,57 +2,60 @@
   "schema": "3.0",
   "id": "verb_abgehen",
   "wort": "abgehen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "جدا شدن (دکمه و…)",
-      "منشعب شدن (راه)",
-      "رفتن، ترک کردن"
+      "رفتن، (صحنه یا جایی را) ترک کردن",
+      "(مدرسه را) ترک کردن"
     ],
     "en": [
-      "to come off",
-      "to branch off",
-      "to leave"
+      "to exit, to leave",
+      "to leave (school)"
     ]
   },
   "niveau": "B1",
   "themen": [
     "Alltag",
-    "Verkehr"
+    "Schule"
   ],
   "ipa": "ˈapˌɡeːən",
-  "anmerkung": "Umgangssprachlich: «Da geht was ab!» (es ist viel los); «Das geht mir ab» (ich vermisse es, österr./süddt.).",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ein Knopf ist abgegangen.",
+      "satz": "Der Schauspieler geht von der Bühne ab.",
       "uebersetzung": {
-        "fa": "یک دکمه کنده شده.",
-        "en": "A button has come off."
+        "fa": "بازیگر از صحنه بیرون می‌رود.",
+        "en": "The actor exits the stage."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Hinter der Brücke geht ein schmaler Weg ab, der direkt zum See führt.",
+      "niveau": "B2",
+      "satz": "Nach der zehnten Klasse ist er von der Schule abgegangen, um eine Lehre zu machen.",
       "uebersetzung": {
-        "fa": "پشت پل یک راه باریک جدا می‌شود که مستقیم به دریاچه می‌رود.",
-        "en": "Behind the bridge a narrow path branches off that leads straight to the lake."
+        "fa": "بعد از کلاس دهم مدرسه را ترک کرد تا کارآموزی کند.",
+        "en": "After year ten he left school to do an apprenticeship."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "sich lösen",
+      "wort": "weggehen",
       "uebersetzung": {
-        "fa": "جدا شدن",
-        "en": "to come loose"
+        "fa": "رفتن",
+        "en": "to go away"
       }
     },
     {
-      "wort": "abzweigen",
+      "wort": "verlassen",
       "uebersetzung": {
-        "fa": "منشعب شدن",
-        "en": "to branch off"
+        "fa": "ترک کردن",
+        "en": "to leave"
       }
     }
   ],
@@ -68,17 +71,7 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "von + Dat abgehen",
-        "bedeutung": "eine Schule/einen Weg verlassen",
-        "beispiel": "Er ist mit sechzehn von der Schule abgegangen.",
-        "uebersetzung": {
-          "fa": "او در شانزده‌سالگی مدرسه را ترک کرد.",
-          "en": "He left school at sixteen."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "abgehen",
       "praeteritum": "ging ab",
@@ -130,54 +123,54 @@
     "grundwort": "gehen",
     "woerter": [
       {
-        "wort": "gehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "رفتن",
-          "en": "to go"
-        },
-        "id_ref": "verb_gehen"
-      },
-      {
-        "wort": "der Knopf",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "دکمه",
-          "en": "button"
-        },
-        "id_ref": "nomen_knopf"
-      },
-      {
-        "wort": "abzweigen",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "منشعب شدن",
-          "en": "to branch off"
-        },
-        "id_ref": "verb_abzweigen"
-      },
-      {
-        "wort": "der Weg",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "راه",
-          "en": "path"
-        },
-        "id_ref": "nomen_weg"
-      },
-      {
         "wort": "verlassen",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "ترک کردن",
+          "fa": "ترک کردن، از (جایی) بیرون رفتن",
           "en": "to leave"
         },
         "id_ref": "verb_verlassen"
+      },
+      {
+        "wort": "die Schule",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مدرسه",
+          "en": "school"
+        },
+        "id_ref": "nomen_schule"
+      },
+      {
+        "wort": "der Schauspieler",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بازیگر",
+          "en": "actor"
+        },
+        "id_ref": "nomen_schauspieler"
+      },
+      {
+        "wort": "die Ausbildung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آموزش حرفه‌ای",
+          "en": "vocational training"
+        },
+        "id_ref": "nomen_ausbildung"
+      },
+      {
+        "wort": "ankommen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رسیدن",
+          "en": "to arrive"
+        },
+        "id_ref": "verb_ankommen"
       }
     ]
   },

@@ -157,7 +157,7 @@ TEIL 0 — GLOBALE REGELN
       Bedeutung.
     · id: die ERSTE Bedeutung "homograph": null ⇒ normale id (nomen_birne).
       Jede weitere: "homograph" = ihr Artikel, wenn das Genus ANDERS ist
-      (die See ⇒ "die" ⇒ nomen_see_die), sonst eine Ziffer "2"…"9"
+      (die See ⇒ "die" ⇒ nomen_see_die), sonst eine Ziffer "2"…"19"
       (die Bank «Geldinstitut» ⇒ "2" ⇒ nomen_bank_2).
       Reihenfolge = Duden-Nummerierung; ohne Duden-Nummer die häufigste
       Bedeutung zuerst.
@@ -173,6 +173,14 @@ TEIL 0 — GLOBALE REGELN
       Persischen dasselbe Wort bleibt). Im Zweifel ⇒ Duden: eigene Nummer
       oder eigener Eintrag = eigene Karte. Weiter unsicher ⇒ nicht bauen,
       Lukas melden (Regel 14).
+    · MEHR ALS 4 BEDEUTUNGEN (Entscheidung Lukas, 2026-12-03): Hat ein Wort
+      im Duden mehr als vier Hauptnummern, werden Bedeutungen, die völlig
+      gleich oder sehr ähnlich sind (im Persischen dasselbe Wort, nur anderer
+      Zusammenhang), zu EINER Karte zusammengefasst — z. B. abgehen 1 «einen
+      Schauplatz verlassen» + 3 «eine Schule verlassen» = «ترک کردن» ⇒ eine
+      Karte (14 Duden-Nummern ⇒ 13 Karten). Nur Gleiches zusammenlegen;
+      verschiedene Bedeutungen bleiben getrennt. Die Reihenfolge folgt der
+      ersten Duden-Nummer jeder Karte; Kennungen lückenlos "2", "3" …
     · Verschiedene Wortarten (essen ↔ das Essen) fallen NICHT unter diese
       Regel — sie haben ohnehin verschiedene ids.
 20. "bedeutungen" ENTFÄLLT (Lukas 2026-11-15): mehrere Bedeutungen stehen
@@ -201,7 +209,7 @@ TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
   "schema": "3.0",
   "id": "<wortart_lemma>",
   "wort": "<Lemma; bei Nomen mit Artikel, z. B. der Tisch>",
-  "homograph": <Regel 19: null | "der" | "die" | "das" | "2" … "9">,
+  "homograph": <Regel 19: null | "der" | "die" | "das" | "2" … "19">,
   "wortart": "<nomen | verb | adjektiv | artikel | pronomen | numerale | praeposition | konjunktion | adverb | partikel>",
   "uebersetzung": { "fa": ["<ترجمه ۱>", "<ترجمه ۲>"], "en": ["<translation 1>", "<translation 2>"] },
   "niveau": "<A1 | A2 | B1 | B2 | C1 | C2>",

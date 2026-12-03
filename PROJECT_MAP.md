@@ -101,6 +101,8 @@
 
 ## 📦 Wo die Wortkarten liegen (V.5, 2026-11-15)
 
+- **Mehrere Bedeutungen (Prompt-Regel 19, Lukas 2026-12-03):** jede Duden-Hauptnummer = eigene Karte; `homograph` "2" … "19" (vorher bis "9") — `vokabHomographMuster` in `vokab_schema.dart`; `vokabHomographFamilien` (`vokab_index.dart`) sortiert Ziffern nach Zahl (_2 … _9, _10 …); `homographHoch` (`wort_card.dart`) schreibt auch ¹⁰–¹⁹; Tests in `homograph_familie_test.dart`. **Mehr als 4 Bedeutungen:** völlig gleiche oder sehr ähnliche (im Persischen dasselbe Wort) zu einer Karte zusammenlegen — Beispiel abgehen 1 + 3 ⇒ 13 Karten statt 14.
+
 - **Quelle im Repository:** `assets/vocab/<wortart>/<id>.json` — Werkzeuge, Tests und Wortrunden arbeiten nur hier.
 - **In der Web-App:** KEIN Flutter-Asset mehr (nicht in `pubspec.yaml`). Der Bau kopiert die Dateien nach `build/web/karten/` (Schritt «Wortkarten neben die App legen» in `deploy-web.yml`/`pruefen.yml`).
 - **Laden:** nur die geöffnete Karte — `vokabKarteProvider` ⇒ `vokab_karten_lader.dart` (Weiche: `_web.dart` holt `<base>/karten/…` per HTTP, `_io.dart` liest in Tests `assets/vocab/`).
