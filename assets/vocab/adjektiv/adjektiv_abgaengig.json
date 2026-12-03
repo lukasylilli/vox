@@ -2,49 +2,47 @@
   "schema": "3.0",
   "id": "adjektiv_abgaengig",
   "wort": "abgängig",
+  "homograph": null,
   "wortart": "adjektiv",
   "uebersetzung": {
     "fa": [
-      "گم‌شده، مفقود (شخص)"
+      "بلااستفاده",
+      "زائد"
     ],
     "en": [
-      "missing (person)"
+      "no longer usable",
+      "surplus"
     ]
   },
-  "niveau": "C1",
+  "niveau": "C2",
   "themen": [
-    "Polizei",
-    "Österreich"
+    "Landwirtschaft"
   ],
   "ipa": "ˈapɡɛŋɪç",
-  "anmerkung": "Österreichisch und süddeutsch, besonders in Polizeimeldungen; in Deutschland meist «vermisst».",
+  "anmerkung": "landschaftlich.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Der Junge ist seit gestern abgängig.",
+      "satz": "Die alten Maschinen sind abgängig.",
       "uebersetzung": {
-        "fa": "این پسر از دیروز گم شده است.",
-        "en": "The boy has been missing since yesterday."
+        "fa": "ماشین‌های قدیمی دیگر به درد نمی‌خورند.",
+        "en": "The old machines are no longer usable."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Die Polizei sucht eine abgängige Frau, die zuletzt am Bahnhof Dornbirn gesehen wurde.",
+      "satz": "Im Herbst verkaufte der Bauer alle abgängigen Kühe, die keine Milch mehr gaben.",
       "uebersetzung": {
-        "fa": "پلیس دنبال زنی مفقود است که آخرین بار در ایستگاه قطار دورنبیرن دیده شده.",
-        "en": "The police are looking for a missing woman who was last seen at Dornbirn station."
+        "fa": "پاییز کشاورز همه‌ی گاوهای بلااستفاده‌ای را که دیگر شیر نمی‌دادند فروخت.",
+        "en": "In autumn the farmer sold all the surplus cows that no longer gave milk."
       }
     }
   ],
-  "synonyme": [
-    {
-      "wort": "vermisst",
-      "uebersetzung": {
-        "fa": "مفقود",
-        "en": "missing"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -61,8 +59,8 @@
     "gebrauch": "beides",
     "mit_praeposition": [],
     "deklinationsbeispiele": [
-      "eine abgängige Person",
-      "der abgängige Schüler"
+      "ein abgängiges Tier",
+      "die abgängigen Geräte"
     ],
     "gegensatzpaar": null
   },
@@ -70,54 +68,54 @@
     "grundwort": null,
     "woerter": [
       {
-        "wort": "suchen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "گشتن",
-          "en": "to search"
-        },
-        "id_ref": "verb_suchen"
-      },
-      {
-        "wort": "die Polizei",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "پلیس",
-          "en": "police"
-        },
-        "id_ref": "nomen_polizei"
-      },
-      {
-        "wort": "verschwinden",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "ناپدید شدن",
-          "en": "to disappear"
-        },
-        "id_ref": "verb_verschwinden"
-      },
-      {
-        "wort": "vermissen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "دلتنگ شدن، گم کردن",
-          "en": "to miss"
-        },
-        "id_ref": "verb_vermissen"
-      },
-      {
-        "wort": "vermisst",
+        "wort": "nutzlos",
         "wortart": "adjektiv",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "مفقود",
-          "en": "missing"
+          "fa": "بی‌فایده",
+          "en": "useless"
         },
-        "id_ref": "adjektiv_vermisst"
+        "id_ref": "adjektiv_nutzlos"
+      },
+      {
+        "wort": "überflüssig",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "زائد",
+          "en": "superfluous"
+        },
+        "id_ref": "adjektiv_ueberfluessig"
+      },
+      {
+        "wort": "die Kuh",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گاو ماده",
+          "en": "cow"
+        },
+        "id_ref": "nomen_kuh"
+      },
+      {
+        "wort": "verkaufen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فروختن",
+          "en": "to sell"
+        },
+        "id_ref": "verb_verkaufen"
+      },
+      {
+        "wort": "kaputt",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خراب",
+          "en": "broken"
+        },
+        "id_ref": "adjektiv_kaputt"
       }
     ]
   },

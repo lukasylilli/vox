@@ -2,17 +2,16 @@
   "schema": "3.0",
   "id": "verb_abgeben",
   "wort": "abgeben",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "تحویل دادن",
-      "سپردن",
-      "بخشیدن (بخشی از چیزی)"
+      "سپردن (برای نگهداری)"
     ],
     "en": [
       "to hand in",
-      "to give (away)",
-      "to drop off"
+      "to leave, to check in (for safekeeping)"
     ]
   },
   "niveau": "A2",
@@ -22,21 +21,25 @@
   ],
   "ipa": "ˈapˌɡeːbn̩",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "A1",
+      "niveau": "A2",
       "satz": "Bitte geben Sie das Formular hier ab.",
       "uebersetzung": {
-        "fa": "لطفاً فرم را اینجا تحویل دهید.",
+        "fa": "لطفاً فرم را این‌جا تحویل بدهید.",
         "en": "Please hand in the form here."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Ich habe meinen alten Fernseher kostenlos abgegeben, weil ich einen neuen gekauft habe.",
+      "niveau": "B2",
+      "satz": "Im Theater muss man den Mantel an der Garderobe abgeben, bevor man in den Saal geht.",
       "uebersetzung": {
-        "fa": "تلویزیون قدیمی‌ام را مجانی دادم، چون یک تلویزیون نو خریدم.",
-        "en": "I gave my old TV away for free because I bought a new one."
+        "fa": "در تئاتر باید پیش از رفتن به سالن، پالتو را به رخت‌کن بسپاری.",
+        "en": "At the theatre you have to leave your coat at the cloakroom before going into the hall."
       }
     }
   ],
@@ -44,14 +47,14 @@
     {
       "wort": "einreichen",
       "uebersetzung": {
-        "fa": "تحویل دادن (رسمی)",
+        "fa": "ارائه دادن، تحویل دادن",
         "en": "to submit"
       }
     },
     {
       "wort": "überreichen",
       "uebersetzung": {
-        "fa": "سپردن",
+        "fa": "تقدیم کردن",
         "en": "to hand over"
       }
     }
@@ -60,7 +63,7 @@
     {
       "wort": "annehmen",
       "uebersetzung": {
-        "fa": "پذیرفتن",
+        "fa": "تحویل گرفتن",
         "en": "to accept"
       }
     }
@@ -76,26 +79,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "jemandem etwas von + Dat abgeben",
-        "bedeutung": "mit jemandem teilen",
-        "beispiel": "Gibst du mir etwas von deiner Schokolade ab?",
-        "uebersetzung": {
-          "fa": "از شکلاتت کمی به من می‌دهی؟",
-          "en": "Will you give me some of your chocolate?"
-        }
-      },
-      {
-        "muster": "sich mit + Dat abgeben",
-        "bedeutung": "sich mit jemandem/etwas beschäftigen (oft abwertend)",
-        "beispiel": "Mit solchen Leuten gebe ich mich nicht ab.",
-        "uebersetzung": {
-          "fa": "با چنین آدم‌هایی سروکار ندارم.",
-          "en": "I don't associate with people like that."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "abgeben",
       "praeteritum": "gab ab",
@@ -147,29 +131,20 @@
     "grundwort": "geben",
     "woerter": [
       {
-        "wort": "geben",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "دادن",
-          "en": "to give"
-        },
-        "id_ref": "verb_geben"
-      },
-      {
         "wort": "die Abgabe",
         "wortart": "nomen",
-        "niveau": "B2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "تحویل",
-          "en": "submission; levy"
+          "fa": "تحویل (کار، مدرک)",
+          "en": "handing in"
         },
-        "id_ref": "nomen_abgabe"
+        "id_ref": "nomen_abgabe",
+        "homograph": null
       },
       {
         "wort": "das Formular",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
           "fa": "فرم",
           "en": "form"
@@ -177,24 +152,34 @@
         "id_ref": "nomen_formular"
       },
       {
-        "wort": "teilen",
+        "wort": "schicken",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "تقسیم کردن",
-          "en": "to share"
+          "fa": "فرستادن",
+          "en": "to send"
         },
-        "id_ref": "verb_teilen"
+        "id_ref": "verb_schicken"
       },
       {
-        "wort": "einreichen",
-        "wortart": "verb",
-        "niveau": "B2",
+        "wort": "das Paket",
+        "wortart": "nomen",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "تحویل دادن",
-          "en": "to submit"
+          "fa": "بسته",
+          "en": "parcel"
         },
-        "id_ref": "verb_einreichen"
+        "id_ref": "nomen_paket"
+      },
+      {
+        "wort": "die Schule",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مدرسه",
+          "en": "school"
+        },
+        "id_ref": "nomen_schule"
       }
     ]
   },

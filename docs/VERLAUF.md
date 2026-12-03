@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- 2026-12-03 · بازبینی صفت/فعل دور ۴: ۷ تقسیم (abgängig، abgeben ۹، abgefahren، abgerissen، abgeschieden، abgeschlagen، abgeschlossen) ⇒ ۱۶ کارت تازه + ۴ ارجاع اصلاح — آرشیو ۲۷٬۳۳۳؛ ⛔ abgehen (۱۴ معنی، سقف schema ۹) منتظر Lukas.
 - 2026-12-03 · بازبینی صفت/فعل دور ۳: ۹ تقسیم (abessen، abfackeln، abfahren، abfallen، abfangen، abfinden، abfliegen، abfragen، abfrieren) ⇒ ۱۴ کارت تازه + ۲ ارجاع اصلاح — آرشیو ۲۷٬۳۱۷.
 - 2026-12-03 · بازبینی صفت/فعل دور ۲: روال کامل در `docs/WORTROUTINE.md` «⭐ روال فعلی» ثبت شد (Lukas)؛ عدد گزارش = بازبینی‌نشده + کنار گذاشته؛ ۶ تقسیم (abblasen، abbrechen، abbrennen، abbringen، abdunkeln، abenteuerlich) ⇒ ۱۳ کارت تازه + ۳ ارجاع اصلاح — آرشیو ۲۷٬۳۰۳.
 - 2026-12-03 · بازبینی صفت/فعل دور ۱ (تصمیم Lukas: همه، به ترتیب الفبا، با Duden): ابزار `tool/pruefung_adj_verb.dart`، `wort_runde.sh --update`؛ ۲۰ کارت ⇒ ۶ تقسیم (aalglatt، aasig، abartig، abbekommen، abbiegen، abbinden) ⇒ ۱۱ کارت تازه — آرشیو ۲۷٬۲۹۰.

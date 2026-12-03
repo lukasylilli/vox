@@ -2,15 +2,16 @@
   "schema": "3.0",
   "id": "adjektiv_abgefahren",
   "wort": "abgefahren",
+  "homograph": null,
   "wortart": "adjektiv",
   "uebersetzung": {
     "fa": [
       "خفن",
-      "عجیب و باحال"
+      "فوق‌العاده (عامیانه)"
     ],
     "en": [
       "awesome",
-      "wild, crazy (in a good way)"
+      "amazing (colloquial)"
     ]
   },
   "niveau": "B2",
@@ -19,45 +20,35 @@
     "Freizeit"
   ],
   "ipa": "ˈapɡəfaːʁən",
-  "anmerkung": "Umgangssprachlich, besonders Jugendsprache. Auch Partizip II von abfahren (Der Zug ist abgefahren).",
+  "anmerkung": "umgangssprachlich, besonders Jugendsprache.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": "veraltend",
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
       "satz": "Das Konzert war total abgefahren!",
       "uebersetzung": {
-        "fa": "کنسرت واقعاً خفن بود!",
+        "fa": "کنسرت خیلی خفن بود!",
         "en": "The concert was totally awesome!"
       }
     },
     {
       "niveau": "B2",
-      "satz": "Er trägt so abgefahrene Klamotten, dass sich alle auf der Straße nach ihm umdrehen.",
+      "satz": "Die Band war so abgefahren, dass wir bis zum letzten Lied getanzt haben.",
       "uebersetzung": {
-        "fa": "لباس‌هایی آن‌قدر عجیب و باحال می‌پوشد که همه در خیابان برمی‌گردند نگاهش می‌کنند.",
-        "en": "He wears such wild clothes that everyone in the street turns around to look at him."
+        "fa": "گروه آن‌قدر خفن بود که تا آخرین آهنگ رقصیدیم.",
+        "en": "The band was so awesome that we danced until the last song."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "verrückt",
-      "uebersetzung": {
-        "fa": "دیوانه‌وار",
-        "en": "crazy"
-      }
-    },
-    {
       "wort": "irre",
       "uebersetzung": {
-        "fa": "خفن، دیوانه‌وار",
-        "en": "insane (colloquial)"
-      }
-    },
-    {
-      "wort": "cool",
-      "uebersetzung": {
-        "fa": "باحال",
-        "en": "cool"
+        "fa": "خفن",
+        "en": "insane"
       }
     }
   ],
@@ -85,7 +76,7 @@
     "gebrauch": "beides",
     "mit_praeposition": [],
     "deklinationsbeispiele": [
-      "eine abgefahrene Idee",
+      "eine abgefahrene Band",
       "der abgefahrene Film"
     ],
     "gegensatzpaar": null
@@ -108,40 +99,41 @@
         "wortart": "adjektiv",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "باحال",
-          "en": "cool"
+          "fa": "(محاوره) باحال، عالی",
+          "en": "(colloquial) cool, great"
         },
         "id_ref": "adjektiv_cool"
-      },
-      {
-        "wort": "verrückt",
-        "wortart": "adjektiv",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "دیوانه",
-          "en": "crazy"
-        },
-        "id_ref": "adjektiv_verrueckt"
-      },
-      {
-        "wort": "abfahren",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "حرکت کردن، راه افتادن",
-          "en": "to depart"
-        },
-        "id_ref": "verb_abfahren"
       },
       {
         "wort": "irre",
         "wortart": "adjektiv",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "خفن، دیوانه‌وار",
-          "en": "insane (colloquial)"
+          "fa": "دیوانه",
+          "en": "crazy"
         },
         "id_ref": "adjektiv_irre"
+      },
+      {
+        "wort": "die Party",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مهمانی",
+          "en": "party"
+        },
+        "id_ref": "nomen_party"
+      },
+      {
+        "wort": "abfahren",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "(روی کسی یا چیزی) کشته‌مرده بودن، شیفته بودن (عامیانه)",
+          "en": "to be crazy about (colloquial)"
+        },
+        "id_ref": "verb_abfahren_3",
+        "homograph": "3"
       }
     ]
   },
