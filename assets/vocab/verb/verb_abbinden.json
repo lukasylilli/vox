@@ -2,46 +2,57 @@
   "schema": "3.0",
   "id": "verb_abbinden",
   "wort": "abbinden",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "بستن (برای بند آوردن خون)",
-      "باز کردن (گره)",
-      "سفت شدن (سیمان)"
+      "باز کردن (چیزی بسته‌شده، مثل پیش‌بند)",
+      "درآوردن"
     ],
     "en": [
-      "to tie off",
       "to untie",
-      "to set (cement)"
+      "to take off"
     ]
   },
-  "niveau": "C1",
+  "niveau": "B2",
   "themen": [
-    "Medizin",
-    "Handwerk"
+    "Alltag",
+    "Kleidung"
   ],
   "ipa": "ˈapˌbɪndn̩",
-  "anmerkung": "Bauwesen: Zement bindet ab (wird fest).",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Er bindet die Krawatte ab.",
+      "satz": "Sie bindet die Schürze ab.",
       "uebersetzung": {
-        "fa": "کراواتش را باز می‌کند.",
-        "en": "He takes off his tie."
+        "fa": "پیش‌بندش را باز می‌کند.",
+        "en": "She takes off her apron."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Der Sanitäter hat den Arm abgebunden, damit die Wunde nicht weiter blutet.",
+      "satz": "Nach dem Kochen bindet er den Kittel ab und setzt sich zu den Gästen.",
       "uebersetzung": {
-        "fa": "امدادگر بازو را بست تا زخم دیگر خونریزی نکند.",
-        "en": "The paramedic tied off the arm so that the wound would not keep bleeding."
+        "fa": "بعد از آشپزی روپوشش را باز می‌کند و پیش مهمان‌ها می‌نشیند.",
+        "en": "After cooking he unties his overall and sits down with the guests."
       }
     }
   ],
   "synonyme": [],
-  "antonyme": [],
+  "antonyme": [
+    {
+      "wort": "umbinden",
+      "uebersetzung": {
+        "fa": "بستن (دور خود)",
+        "en": "to put on, to tie on"
+      }
+    }
+  ],
   "komposita": [],
   "etymologie": {
     "fa": "ab- (پیشوند: جدا/بستن) + binden (بستن)",
@@ -105,44 +116,24 @@
     "grundwort": "binden",
     "woerter": [
       {
-        "wort": "binden",
+        "wort": "zubinden",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "بستن",
-          "en": "to tie"
+          "fa": "(با بند) بستن، گره زدن",
+          "en": "to tie up"
         },
-        "id_ref": "verb_binden"
+        "id_ref": "verb_zubinden"
       },
       {
-        "wort": "der Verband",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "باند (زخم)",
-          "en": "bandage"
-        },
-        "id_ref": "nomen_verband"
-      },
-      {
-        "wort": "bluten",
+        "wort": "vorbinden",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "C1",
         "uebersetzung": {
-          "fa": "خونریزی کردن",
-          "en": "to bleed"
+          "fa": "(پیش‌بند و مانند آن) جلوی خود بستن",
+          "en": "to tie on (in front)"
         },
-        "id_ref": "verb_bluten"
-      },
-      {
-        "wort": "die Wunde",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "زخم",
-          "en": "wound"
-        },
-        "id_ref": "nomen_wunde"
+        "id_ref": "verb_vorbinden"
       },
       {
         "wort": "die Krawatte",
@@ -153,6 +144,26 @@
           "en": "tie"
         },
         "id_ref": "nomen_krawatte"
+      },
+      {
+        "wort": "der Kittel",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "روپوش",
+          "en": "smock"
+        },
+        "id_ref": "nomen_kittel"
+      },
+      {
+        "wort": "der Finger",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "انگشت",
+          "en": "finger"
+        },
+        "id_ref": "nomen_finger"
       }
     ]
   },

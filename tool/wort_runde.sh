@@ -33,16 +33,19 @@ langsam="test/grammatik_uebungen_test.dart"
 
 daten_schritte() {
   local batch="${1:?Pfad zur JSON-Datei fehlt (z. B. /tmp/batch.json)}"
+  # --update: vorhandene Karten überschreiben (Prüfung Adjektive/Verben, Lukas 2026-12-03)
+  local upd=""
+  [[ "${2:-}" == "--update" ]] && upd="--update"
   echo "── 5a · Dry-Run"
   local ausgabe
-  ausgabe="$(dart tool/vokabular_import.dart --dry-run "$batch")" || { echo "$ausgabe"; exit 1; }
+  ausgabe="$(dart tool/vokabular_import.dart --dry-run $upd "$batch")" || { echo "$ausgabe"; exit 1; }
   echo "$ausgabe" | tail -n 20
   if ! grep -q "Fehler: 0 · Warnungen: 0" <<<"$ausgabe"; then
     echo "⛔ Dry-Run nicht sauber (Fehler oder Warnungen) — nichts geschrieben." >&2
     exit 1
   fi
   echo "── 5b · Import"
-  dart tool/vokabular_import.dart "$batch" | tail -n 3
+  dart tool/vokabular_import.dart $upd "$batch" | tail -n 3
   echo "── 6 · Index + ✓ in den Listen"
   dart tool/vokab_index.dart | tail -n 3
   # X.4b: neue Karten ans Ende der festen Reihenfolge (feste Lektionen der
@@ -72,7 +75,7 @@ code_unberuehrt() {
 
 teil_daten() {
   code_unberuehrt
-  daten_schritte "${1:-}"
+  daten_schritte "${1:-}" "${2:-}"
   code_unberuehrt
   echo "── Nächste Wörter"
   dart tool/naechste_woerter.dart
@@ -101,6 +104,6 @@ case "$teil" in
   1) teil_1 "${1:-}" ;;
   2) teil_2 ;;
   3) teil_3 ;;
-  daten) teil_daten "${1:-}" ;;
+  daten) teil_daten "${1:-}" "${2:-}" ;;
   *) echo "⛔ Unbekannter Teil: $teil (erlaubt: 1, 2, 3, daten)" >&2; exit 1 ;;
 esac

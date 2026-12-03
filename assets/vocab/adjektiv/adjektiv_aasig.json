@@ -2,67 +2,56 @@
   "schema": "3.0",
   "id": "adjektiv_aasig",
   "wort": "aasig",
+  "homograph": null,
   "wortart": "adjektiv",
   "uebersetzung": {
     "fa": [
-      "نفرت‌انگیز",
-      "بسیار، به‌شدت (در گفتار)"
+      "بوی لاشه‌دار",
+      "گندیده"
     ],
     "en": [
-      "disgusting",
-      "awfully (colloquial)"
+      "carrion-like",
+      "putrid"
     ]
   },
   "niveau": "C2",
   "themen": [
-    "Gefühle",
     "Beschreibung"
   ],
   "ipa": "ˈaːzɪç",
-  "anmerkung": "Umgangssprachlich, vor allem norddeutsch; auch verstärkend: aasig kalt.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Das riecht aasig.",
+      "satz": "Das Fleisch riecht aasig.",
       "uebersetzung": {
-        "fa": "این بوی نفرت‌انگیزی می‌دهد.",
-        "en": "That smells disgusting."
+        "fa": "گوشت بوی گندیده می‌دهد.",
+        "en": "The meat smells putrid."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Draußen war es so aasig kalt, dass wir lieber zu Hause geblieben sind.",
+      "satz": "Im Keller lag ein aasiger Geruch in der Luft, weil dort eine tote Ratte lag.",
       "uebersetzung": {
-        "fa": "بیرون آن‌قدر به‌شدت سرد بود که ترجیح دادیم خانه بمانیم.",
-        "en": "It was so awfully cold outside that we preferred to stay at home."
+        "fa": "در زیرزمین بوی لاشه می‌آمد، چون یک موش مرده آن‌جا افتاده بود.",
+        "en": "There was a putrid smell in the cellar because a dead rat was lying there."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "ekelhaft",
+      "wort": "faulig",
       "uebersetzung": {
-        "fa": "چندش‌آور",
-        "en": "disgusting"
-      }
-    },
-    {
-      "wort": "widerlich",
-      "uebersetzung": {
-        "fa": "نفرت‌انگیز",
-        "en": "repulsive"
+        "fa": "گندیده",
+        "en": "putrid"
       }
     }
   ],
-  "antonyme": [
-    {
-      "wort": "angenehm",
-      "uebersetzung": {
-        "fa": "خوشایند",
-        "en": "pleasant"
-      }
-    }
-  ],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "Aas (لاشه) + -ig (پسوند صفت‌ساز)",
@@ -79,32 +68,22 @@
     "mit_praeposition": [],
     "deklinationsbeispiele": [
       "ein aasiger Geruch",
-      "das aasige Wetter"
+      "das aasige Fleisch"
     ],
     "gegensatzpaar": null
   },
   "wortnetz": {
-    "grundwort": "Aas",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "kalt",
-        "wortart": "adjektiv",
-        "niveau": "A1",
+        "wort": "der Kadaver",
+        "wortart": "nomen",
+        "niveau": "C1",
         "uebersetzung": {
-          "fa": "سرد",
-          "en": "cold"
+          "fa": "لاشه، جسد حیوان",
+          "en": "carcass"
         },
-        "id_ref": "adjektiv_kalt"
-      },
-      {
-        "wort": "ekelhaft",
-        "wortart": "adjektiv",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "چندش‌آور",
-          "en": "disgusting"
-        },
-        "id_ref": "adjektiv_ekelhaft"
+        "id_ref": "nomen_kadaver"
       },
       {
         "wort": "stinken",
@@ -117,24 +96,34 @@
         "id_ref": "verb_stinken"
       },
       {
-        "wort": "widerlich",
+        "wort": "ekelhaft",
         "wortart": "adjektiv",
-        "niveau": "B2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "نفرت‌انگیز",
-          "en": "repulsive"
+          "fa": "چندش‌آور، نفرت‌انگیز",
+          "en": "disgusting, revolting"
         },
-        "id_ref": "adjektiv_widerlich"
+        "id_ref": "adjektiv_ekelhaft"
       },
       {
-        "wort": "das Aas",
-        "wortart": "nomen",
-        "niveau": "C1",
+        "wort": "faul",
+        "wortart": "adjektiv",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "لاشه، مردار",
-          "en": "carrion"
+          "fa": "تنبل",
+          "en": "lazy"
         },
-        "id_ref": "nomen_aas"
+        "id_ref": "adjektiv_faul"
+      },
+      {
+        "wort": "verwesen",
+        "wortart": "verb",
+        "niveau": "C2",
+        "uebersetzung": {
+          "fa": "پوسیدن، تجزیه شدن (جسد)",
+          "en": "to decompose"
+        },
+        "id_ref": "verb_verwesen"
       }
     ]
   },

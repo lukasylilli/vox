@@ -2,17 +2,16 @@
   "schema": "3.0",
   "id": "verb_abbekommen",
   "wort": "abbekommen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "سهم گرفتن",
-      "آسیب دیدن",
-      "جدا کردن (به‌زحمت)"
+      "(از چیزی) نصیب بردن"
     ],
     "en": [
-      "to get a share of",
-      "to get hurt",
-      "to get off"
+      "to get a share (of)",
+      "to get some (of)"
     ]
   },
   "niveau": "B2",
@@ -20,22 +19,26 @@
     "Alltag"
   ],
   "ipa": "ˈapbəˌkɔmən",
-  "anmerkung": "Umgangssprachlich; Partizip II ohne ge-: abbekommen.",
+  "anmerkung": "Partizip II ohne ge-: abbekommen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich bekomme den Deckel nicht ab.",
+      "satz": "Ich habe nichts abbekommen.",
       "uebersetzung": {
-        "fa": "نمی‌توانم در را باز کنم (جدا کنم).",
-        "en": "I can't get the lid off."
+        "fa": "به من چیزی نرسید.",
+        "en": "I didn't get any."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Bei dem Unfall hat zum Glück niemand etwas abbekommen, nur das Auto ist kaputt.",
+      "satz": "Weil so viele Gäste da waren, hat jeder nur ein kleines Stück vom Kuchen abbekommen.",
       "uebersetzung": {
-        "fa": "در این تصادف خوشبختانه به کسی آسیبی نرسید، فقط ماشین خراب شد.",
-        "en": "Fortunately nobody got hurt in the accident, only the car is damaged."
+        "fa": "چون مهمان زیادی آمده بود، به هر کس فقط یک تکه‌ی کوچک از کیک رسید.",
+        "en": "Because there were so many guests, everyone only got a small piece of the cake."
       }
     }
   ],
@@ -118,50 +121,50 @@
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "گرفتن",
+          "fa": "گرفتن، دریافت کردن",
           "en": "to get"
         },
         "id_ref": "verb_bekommen"
       },
       {
-        "wort": "der Anteil",
-        "wortart": "nomen",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "سهم",
-          "en": "share"
-        },
-        "id_ref": "nomen_anteil"
-      },
-      {
-        "wort": "verletzt",
-        "wortart": "adjektiv",
+        "wort": "teilen",
+        "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "زخمی",
-          "en": "injured"
+          "fa": "تقسیم کردن",
+          "en": "to divide"
         },
-        "id_ref": "adjektiv_verletzt"
+        "id_ref": "verb_teilen"
       },
       {
-        "wort": "der Deckel",
+        "wort": "der Kuchen",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "در (ظرف)",
-          "en": "lid"
+          "fa": "کیک",
+          "en": "cake"
         },
-        "id_ref": "nomen_deckel"
+        "id_ref": "nomen_kuchen"
       },
       {
-        "wort": "abmachen",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "die Portion",
+        "wortart": "nomen",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "جدا کردن",
-          "en": "to take off"
+          "fa": "پُرس",
+          "en": "portion"
         },
-        "id_ref": "verb_abmachen"
+        "id_ref": "nomen_portion"
+      },
+      {
+        "wort": "der Rest",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "باقی‌مانده؛ بقیه؛ ته‌مانده",
+          "en": "rest"
+        },
+        "id_ref": "nomen_rest"
       }
     ]
   },

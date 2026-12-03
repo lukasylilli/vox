@@ -2,24 +2,28 @@
   "schema": "3.0",
   "id": "adjektiv_aalglatt",
   "wort": "aalglatt",
+  "homograph": null,
   "wortart": "adjektiv",
   "uebersetzung": {
     "fa": [
-      "زرنگ و طفره‌رو",
+      "خیلی لیز",
       "لیز مثل مارماهی"
     ],
     "en": [
-      "slick",
-      "slippery (as an eel)"
+      "very slippery",
+      "slippery as an eel"
     ]
   },
   "niveau": "C1",
   "themen": [
-    "Charakter",
     "Beschreibung"
   ],
   "ipa": "ˈaːlˈɡlat",
-  "anmerkung": "Meist abwertend über Menschen: geschickt ausweichend, nicht zu fassen.",
+  "anmerkung": "selten.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -31,10 +35,10 @@
     },
     {
       "niveau": "B2",
-      "satz": "Der Politiker blieb aalglatt, als die Journalisten ihn nach dem Skandal fragten.",
+      "satz": "Nach dem Regen waren die Steine am Ufer so aalglatt, dass wir kaum stehen konnten.",
       "uebersetzung": {
-        "fa": "وقتی خبرنگاران درباره‌ی رسوایی از آن سیاستمدار پرسیدند، زیرکانه طفره رفت.",
-        "en": "The politician stayed slick when the journalists asked him about the scandal."
+        "fa": "بعد از باران سنگ‌های ساحل آن‌قدر لیز بودند که به‌زحمت می‌توانستیم بایستیم.",
+        "en": "After the rain the stones on the bank were so slippery that we could hardly stand."
       }
     }
   ],
@@ -45,21 +49,14 @@
         "fa": "لیز",
         "en": "slippery"
       }
-    },
-    {
-      "wort": "gerissen",
-      "uebersetzung": {
-        "fa": "زیرک، حقه‌باز",
-        "en": "cunning"
-      }
     }
   ],
   "antonyme": [
     {
-      "wort": "aufrichtig",
+      "wort": "rau",
       "uebersetzung": {
-        "fa": "صادق، رُک",
-        "en": "sincere"
+        "fa": "زبر",
+        "en": "rough"
       }
     }
   ],
@@ -78,53 +75,23 @@
     "gebrauch": "beides",
     "mit_praeposition": [],
     "deklinationsbeispiele": [
-      "ein aalglatter Typ",
-      "die aalglatte Antwort"
+      "ein aalglatter Fisch",
+      "die aalglatten Steine"
     ],
     "gegensatzpaar": null
   },
   "wortnetz": {
-    "grundwort": "glatt",
+    "grundwort": null,
     "woerter": [
       {
         "wort": "glatt",
         "wortart": "adjektiv",
-        "niveau": "A2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "صاف، لیز",
+          "fa": "صاف، هموار",
           "en": "smooth"
         },
         "id_ref": "adjektiv_glatt"
-      },
-      {
-        "wort": "ausweichen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "طفره رفتن، جاخالی دادن",
-          "en": "to evade"
-        },
-        "id_ref": "verb_ausweichen"
-      },
-      {
-        "wort": "der Aal",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "مارماهی",
-          "en": "eel"
-        },
-        "id_ref": "nomen_aal"
-      },
-      {
-        "wort": "gerissen",
-        "wortart": "adjektiv",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "زیرک، حقه‌باز",
-          "en": "cunning"
-        },
-        "id_ref": "adjektiv_gerissen"
       },
       {
         "wort": "schlüpfrig",
@@ -135,6 +102,36 @@
           "en": "slippery"
         },
         "id_ref": "adjektiv_schluepfrig"
+      },
+      {
+        "wort": "der Aal",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مارماهی",
+          "en": "eel"
+        },
+        "id_ref": "nomen_aal"
+      },
+      {
+        "wort": "aalartig",
+        "wortart": "adjektiv",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "مارماهی‌مانند",
+          "en": "eel-like"
+        },
+        "id_ref": "adjektiv_aalartig"
+      },
+      {
+        "wort": "rutschen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سر خوردن",
+          "en": "to slide"
+        },
+        "id_ref": "verb_rutschen"
       }
     ]
   },
