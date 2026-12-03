@@ -2,60 +2,57 @@
   "schema": "3.0",
   "id": "verb_abblasen",
   "wort": "abblasen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "لغو کردن",
-      "فوت کردن (گرد)"
+      "(با فوت) پاک کردن",
+      "فوت کردن (گرد و خاک)"
     ],
     "en": [
-      "to call off",
-      "to blow off"
+      "to blow off",
+      "to blow clean"
     ]
   },
   "niveau": "B2",
   "themen": [
-    "Organisation",
-    "Umgangssprache"
+    "Alltag",
+    "Haushalt"
   ],
   "ipa": "ˈapˌblaːzn̩",
-  "anmerkung": "Umgangssprachlich für «absagen».",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Wir blasen das Fest ab.",
+      "satz": "Er bläst den Staub vom Buch ab.",
       "uebersetzung": {
-        "fa": "جشن را لغو می‌کنیم.",
-        "en": "We are calling off the party."
+        "fa": "گرد و خاک کتاب را فوت می‌کند.",
+        "en": "He blows the dust off the book."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Wegen des Gewitters wurde das Konzert in letzter Minute abgeblasen.",
+      "satz": "Bevor sie das alte Foto einrahmt, bläst sie vorsichtig den Staub ab.",
       "uebersetzung": {
-        "fa": "به‌خاطر طوفان، کنسرت در آخرین لحظه لغو شد.",
-        "en": "Because of the thunderstorm, the concert was called off at the last minute."
+        "fa": "قبل از این‌که عکس قدیمی را قاب کند، با احتیاط گرد و خاکش را فوت می‌کند.",
+        "en": "Before she frames the old photo, she carefully blows the dust off."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "absagen",
+      "wort": "wegpusten",
       "uebersetzung": {
-        "fa": "لغو کردن",
-        "en": "to cancel"
+        "fa": "با فوت دور کردن",
+        "en": "to blow away"
       }
     }
   ],
-  "antonyme": [
-    {
-      "wort": "stattfinden",
-      "uebersetzung": {
-        "fa": "برگزار شدن",
-        "en": "to take place"
-      }
-    }
-  ],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "ab- (پیشوند) + blasen (فوت کردن، دمیدن)",
@@ -113,60 +110,60 @@
       }
     },
     "partizip1": "abblasend",
-    "nominalisierung": "das Abblasen"
+    "nominalisierung": null
   },
   "wortnetz": {
     "grundwort": "blasen",
     "woerter": [
       {
-        "wort": "blasen",
+        "wort": "pusten",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
           "fa": "فوت کردن",
           "en": "to blow"
         },
-        "id_ref": "verb_blasen"
+        "id_ref": "verb_pusten"
       },
       {
-        "wort": "absagen",
-        "wortart": "verb",
+        "wort": "der Staub",
+        "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "لغو کردن",
-          "en": "to cancel"
+          "fa": "گرد و غبار",
+          "en": "dust"
         },
-        "id_ref": "verb_absagen"
+        "id_ref": "nomen_staub"
       },
       {
-        "wort": "der Termin",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "قرار",
-          "en": "appointment"
-        },
-        "id_ref": "nomen_termin"
-      },
-      {
-        "wort": "das Konzert",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "کنسرت",
-          "en": "concert"
-        },
-        "id_ref": "nomen_konzert"
-      },
-      {
-        "wort": "verschieben",
+        "wort": "putzen",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "به تعویق انداختن",
-          "en": "to postpone"
+          "fa": "تمیز کردن",
+          "en": "to clean"
         },
-        "id_ref": "verb_verschieben"
+        "id_ref": "verb_putzen"
+      },
+      {
+        "wort": "das Buch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کتاب",
+          "en": "book"
+        },
+        "id_ref": "nomen_buch"
+      },
+      {
+        "wort": "der Tisch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "میز",
+          "en": "table"
+        },
+        "id_ref": "nomen_tisch"
       }
     ]
   },

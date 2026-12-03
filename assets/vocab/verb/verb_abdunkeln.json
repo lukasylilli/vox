@@ -2,14 +2,15 @@
   "schema": "3.0",
   "id": "verb_abdunkeln",
   "wort": "abdunkeln",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "تاریک کردن (اتاق، نور)"
     ],
     "en": [
-      "to darken",
-      "to dim"
+      "to darken (a room)",
+      "to black out"
     ]
   },
   "niveau": "B2",
@@ -18,6 +19,10 @@
   ],
   "ipa": "ˈapˌdʊŋkl̩n",
   "anmerkung": "Trennbar (dunkelte ab, abgedunkelt).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -45,15 +50,7 @@
       }
     }
   ],
-  "antonyme": [
-    {
-      "wort": "aufhellen",
-      "uebersetzung": {
-        "fa": "روشن کردن",
-        "en": "to brighten"
-      }
-    }
-  ],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "ab- (کاهش) + dunkeln (تاریک شدن)",
@@ -117,16 +114,6 @@
     "grundwort": "dunkel",
     "woerter": [
       {
-        "wort": "dunkel",
-        "wortart": "adjektiv",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "تاریک",
-          "en": "dark"
-        },
-        "id_ref": "adjektiv_dunkel"
-      },
-      {
         "wort": "der Vorhang",
         "wortart": "nomen",
         "niveau": "B1",
@@ -137,14 +124,24 @@
         "id_ref": "nomen_vorhang"
       },
       {
-        "wort": "das Licht",
+        "wort": "das Fenster",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "نور، روشنایی",
-          "en": "light"
+          "fa": "پنجره",
+          "en": "window"
         },
-        "id_ref": "nomen_licht"
+        "id_ref": "nomen_fenster"
+      },
+      {
+        "wort": "dunkel",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تاریک",
+          "en": "dark"
+        },
+        "id_ref": "adjektiv_dunkel"
       },
       {
         "wort": "verdunkeln",
@@ -162,7 +159,7 @@
         "niveau": "A1",
         "uebersetzung": {
           "fa": "روشن",
-          "en": "bright"
+          "en": "bright, light"
         },
         "id_ref": "adjektiv_hell"
       }

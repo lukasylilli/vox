@@ -2,17 +2,15 @@
   "schema": "3.0",
   "id": "adjektiv_abenteuerlich",
   "wort": "abenteuerlich",
+  "homograph": null,
   "wortart": "adjektiv",
   "uebersetzung": {
     "fa": [
-      "پرماجرا",
-      "ماجراجویانه",
-      "عجیب و باورنکردنی"
+      "پرماجرا"
     ],
     "en": [
       "adventurous",
-      "risky",
-      "fantastic (far-fetched)"
+      "full of adventure"
     ]
   },
   "niveau": "B1",
@@ -22,32 +20,29 @@
   ],
   "ipa": "ˈaːbn̩tɔɪ̯ɐlɪç",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
       "satz": "Die Reise war sehr abenteuerlich.",
       "uebersetzung": {
         "fa": "سفر خیلی پرماجرا بود.",
-        "en": "The trip was very adventurous."
+        "en": "The journey was very adventurous."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Seine Geschichte klingt so abenteuerlich, dass ihm niemand glaubt.",
+      "satz": "Der Großvater erzählt gern von seiner abenteuerlichen Fahrt über das Meer.",
       "uebersetzung": {
-        "fa": "داستانش آن‌قدر عجیب و باورنکردنی به نظر می‌رسد که هیچ‌کس حرفش را باور نمی‌کند.",
-        "en": "His story sounds so far-fetched that nobody believes him."
+        "fa": "پدربزرگ دوست دارد از سفر پرماجرایش از روی دریا تعریف کند.",
+        "en": "Grandfather likes to talk about his adventurous voyage across the sea."
       }
     }
   ],
   "synonyme": [
-    {
-      "wort": "riskant",
-      "uebersetzung": {
-        "fa": "پرخطر",
-        "en": "risky"
-      }
-    },
     {
       "wort": "aufregend",
       "uebersetzung": {
@@ -81,7 +76,7 @@
     "mit_praeposition": [],
     "deklinationsbeispiele": [
       "eine abenteuerliche Reise",
-      "die abenteuerliche Geschichte"
+      "die abenteuerliche Fahrt"
     ],
     "gegensatzpaar": null
   },
@@ -94,49 +89,49 @@
         "niveau": "A1",
         "uebersetzung": {
           "fa": "سفر",
-          "en": "trip, journey"
+          "en": "journey"
         },
         "id_ref": "nomen_reise"
-      },
-      {
-        "wort": "gefährlich",
-        "wortart": "adjektiv",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "خطرناک",
-          "en": "dangerous"
-        },
-        "id_ref": "adjektiv_gefaehrlich"
       },
       {
         "wort": "das Abenteuer",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "ماجرا",
+          "fa": "ماجرا، ماجراجویی",
           "en": "adventure"
         },
         "id_ref": "nomen_abenteuer"
       },
       {
-        "wort": "aufregend",
+        "wort": "spannend",
         "wortart": "adjektiv",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
           "fa": "هیجان‌انگیز",
           "en": "exciting"
         },
-        "id_ref": "adjektiv_aufregend"
+        "id_ref": "adjektiv_spannend"
       },
       {
-        "wort": "abenteuerlustig",
-        "wortart": "adjektiv",
-        "niveau": "B2",
+        "wort": "der Held",
+        "wortart": "nomen",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "ماجراجو",
-          "en": "adventurous"
+          "fa": "قهرمان",
+          "en": "hero"
         },
-        "id_ref": "adjektiv_abenteuerlustig"
+        "id_ref": "nomen_held"
+      },
+      {
+        "wort": "gefährlich",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خطرناک",
+          "en": "dangerous"
+        },
+        "id_ref": "adjektiv_gefaehrlich"
       }
     ]
   },

@@ -2,39 +2,44 @@
   "schema": "3.0",
   "id": "verb_abbrennen",
   "wort": "abbrennen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "سوختن و نابود شدن",
-      "آتش زدن (آتش‌بازی)"
+      "آتش زدن و سوزاندن",
+      "(آتش‌بازی) روشن کردن"
     ],
     "en": [
-      "to burn down",
+      "to burn down (sth)",
       "to set off (fireworks)"
     ]
   },
   "niveau": "B2",
   "themen": [
-    "Natur",
-    "Unfall"
+    "Alltag",
+    "Feste"
   ],
   "ipa": "ˈapˌbʁɛnən",
-  "anmerkung": "Intransitiv mit sein (Das Haus ist abgebrannt); transitiv «ein Feuerwerk abbrennen» mit haben.",
+  "anmerkung": "mit Objekt; Perfekt mit «haben». «Die Kerze ist abgebrannt» (heruntergebrannt) mit «sein».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Die Scheune brennt ab.",
+      "satz": "Wir brennen ein Feuerwerk ab.",
       "uebersetzung": {
-        "fa": "انبار در آتش می‌سوزد.",
-        "en": "The barn is burning down."
+        "fa": "آتش‌بازی راه می‌اندازیم.",
+        "en": "We set off fireworks."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Das alte Gasthaus ist letzte Nacht abgebrannt, obwohl die Feuerwehr schnell da war.",
+      "satz": "Früher haben die Bauern im Herbst das Unkraut auf den Feldern abgebrannt.",
       "uebersetzung": {
-        "fa": "مهمان‌خانه‌ی قدیمی دیشب سوخت و از بین رفت، با اینکه آتش‌نشانی زود رسید.",
-        "en": "The old inn burned down last night, although the fire brigade arrived quickly."
+        "fa": "قدیم‌ها کشاورزها پاییز علف‌های هرز مزرعه را آتش می‌زدند.",
+        "en": "In the past, farmers burned off the weeds in the fields in autumn."
       }
     }
   ],
@@ -42,8 +47,8 @@
     {
       "wort": "niederbrennen",
       "uebersetzung": {
-        "fa": "به آتش کشیده شدن کامل",
-        "en": "to burn to the ground"
+        "fa": "به آتش کشیدن",
+        "en": "to burn down"
       }
     }
   ],
@@ -57,7 +62,7 @@
     "trennbar": true,
     "regelmaessig": false,
     "modalverb": false,
-    "hilfsverb": "sein",
+    "hilfsverb": "haben",
     "reflexiv": "nein",
     "rektion": [],
     "stammformen": {
@@ -111,24 +116,14 @@
     "grundwort": "brennen",
     "woerter": [
       {
-        "wort": "brennen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "سوختن",
-          "en": "to burn"
-        },
-        "id_ref": "verb_brennen"
-      },
-      {
-        "wort": "das Feuer",
+        "wort": "das Feuerwerk",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "آتش",
-          "en": "fire"
+          "fa": "آتش‌بازی",
+          "en": "fireworks"
         },
-        "id_ref": "nomen_feuer"
+        "id_ref": "nomen_feuerwerk"
       },
       {
         "wort": "die Feuerwehr",
@@ -141,24 +136,34 @@
         "id_ref": "nomen_feuerwehr"
       },
       {
-        "wort": "das Feuerwerk",
+        "wort": "das Unkraut",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "آتش‌بازی",
-          "en": "fireworks"
+          "fa": "علف هرز",
+          "en": "weed"
         },
-        "id_ref": "nomen_feuerwerk"
+        "id_ref": "nomen_unkraut"
       },
       {
-        "wort": "der Brand",
+        "wort": "das Holz",
         "wortart": "nomen",
-        "niveau": "B2",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "آتش‌سوزی",
-          "en": "fire"
+          "fa": "چوب",
+          "en": "wood"
         },
-        "id_ref": "nomen_brand"
+        "id_ref": "nomen_holz"
+      },
+      {
+        "wort": "die Scheune",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "انبار علوفه",
+          "en": "barn"
+        },
+        "id_ref": "nomen_scheune"
       }
     ]
   },

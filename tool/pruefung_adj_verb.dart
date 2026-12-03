@@ -84,6 +84,19 @@ void main(List<String> args) {
     'Adjektive + Verben: ${karten.length} · geprüft: '
     '${karten.length - offen.length} (geteilt: $geteilt) · offen: ${offen.length}',
   );
+  // Zahl für Lukas nach jeder Runde (Lukas 2026-12-03: «عدد رو کامل بنویس»):
+  // ungeprüfte Adjektive/Verben + offene zurückgestellte Wörter.
+  final zurueck =
+      (jsonDecode(
+                File('tool/daten/zurueckgestellt.json').readAsStringSync(),
+              )['eintraege']
+              as List)
+          .where((e) => e['erledigt'] != true)
+          .length;
+  stdout.writeln(
+    'Für Lukas: ${offen.length + zurueck} کل کلمات باقی مانده '
+    '(${offen.length} ungeprüft + $zurueck zurückgestellt)',
+  );
   if (args.isNotEmpty && args.first == '--erledigt') return;
   final n = args.isNotEmpty ? int.tryParse(args.first) ?? 20 : 20;
   for (final k in offen.take(n)) {

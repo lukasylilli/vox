@@ -2,69 +2,50 @@
   "schema": "3.0",
   "id": "verb_abbrechen",
   "wort": "abbrechen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "قطع کردن",
       "شکستن و جدا کردن",
-      "نیمه‌کاره رها کردن"
+      "(چادر و…) جمع کردن",
+      "خراب کردن (ساختمان)"
     ],
     "en": [
       "to break off",
-      "to stop",
-      "to abort"
+      "to take down (a tent …)",
+      "to pull down (a building)"
     ]
   },
   "niveau": "B1",
   "themen": [
-    "Alltag",
-    "Arbeit"
+    "Alltag"
   ],
   "ipa": "ˈapˌbʁɛçn̩",
-  "anmerkung": "Transitiv mit haben; intransitiv «Der Ast ist abgebrochen» mit sein.",
+  "anmerkung": "Perfekt mit «haben».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Er bricht das Gespräch ab.",
+      "satz": "Er bricht einen Ast ab.",
       "uebersetzung": {
-        "fa": "او گفتگو را قطع می‌کند.",
-        "en": "He breaks off the conversation."
+        "fa": "یک شاخه را می‌شکند و جدا می‌کند.",
+        "en": "He breaks off a branch."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Sie hat ihr Studium abgebrochen, weil sie lieber eine Ausbildung machen wollte.",
+      "niveau": "B2",
+      "satz": "Am letzten Tag des Festivals haben wir früh am Morgen unsere Zelte abgebrochen.",
       "uebersetzung": {
-        "fa": "او تحصیلش را نیمه‌کاره رها کرد، چون ترجیح می‌داد یک دوره‌ی حرفه‌ای بگذراند.",
-        "en": "She dropped out of her studies because she preferred to do vocational training."
+        "fa": "روز آخر جشنواره صبح زود چادرهایمان را جمع کردیم.",
+        "en": "On the last day of the festival we took down our tents early in the morning."
       }
     }
   ],
-  "synonyme": [
-    {
-      "wort": "beenden",
-      "uebersetzung": {
-        "fa": "تمام کردن",
-        "en": "to end"
-      }
-    },
-    {
-      "wort": "unterbrechen",
-      "uebersetzung": {
-        "fa": "قطع کردن موقت",
-        "en": "to interrupt"
-      }
-    }
-  ],
-  "antonyme": [
-    {
-      "wort": "fortsetzen",
-      "uebersetzung": {
-        "fa": "ادامه دادن",
-        "en": "to continue"
-      }
-    }
-  ],
+  "synonyme": [],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "ab- (پیشوند: جدا) + brechen (شکستن)",
@@ -128,55 +109,54 @@
     "grundwort": "brechen",
     "woerter": [
       {
-        "wort": "brechen",
-        "wortart": "verb",
+        "wort": "der Ast",
+        "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "شکستن",
-          "en": "to break"
+          "fa": "شاخه",
+          "en": "branch"
         },
-        "id_ref": "verb_brechen"
+        "id_ref": "nomen_ast"
       },
       {
-        "wort": "der Abbruch",
+        "wort": "der Bleistift",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مداد",
+          "en": "pencil"
+        },
+        "id_ref": "nomen_bleistift"
+      },
+      {
+        "wort": "das Holz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "چوب",
+          "en": "wood"
+        },
+        "id_ref": "nomen_holz"
+      },
+      {
+        "wort": "die Ruine",
         "wortart": "nomen",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "قطع، توقف",
-          "en": "termination"
+          "fa": "خرابه",
+          "en": "ruin"
         },
-        "homograph": "2",
-        "id_ref": "nomen_abbruch_2"
+        "id_ref": "nomen_ruine"
       },
       {
-        "wort": "beenden",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "kaputt",
+        "wortart": "adjektiv",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "تمام کردن",
-          "en": "to end"
+          "fa": "خراب",
+          "en": "broken"
         },
-        "id_ref": "verb_beenden"
-      },
-      {
-        "wort": "aufhören",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "دست کشیدن",
-          "en": "to stop"
-        },
-        "id_ref": "verb_aufhoeren"
-      },
-      {
-        "wort": "das Studium",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "تحصیل دانشگاهی",
-          "en": "studies"
-        },
-        "id_ref": "nomen_studium"
+        "id_ref": "adjektiv_kaputt"
       }
     ]
   },

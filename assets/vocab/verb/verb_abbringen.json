@@ -2,6 +2,7 @@
   "schema": "3.0",
   "id": "verb_abbringen",
   "wort": "abbringen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
@@ -18,6 +19,10 @@
   ],
   "ipa": "ˈapˌbʁɪŋən",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -137,44 +142,44 @@
         "id_ref": "verb_bringen"
       },
       {
-        "wort": "überzeugen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "قانع کردن",
-          "en": "to convince"
-        },
-        "id_ref": "verb_ueberzeugen"
-      },
-      {
-        "wort": "der Plan",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "نقشه",
-          "en": "plan"
-        },
-        "id_ref": "nomen_plan"
-      },
-      {
-        "wort": "ausreden",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "منصرف کردن با حرف",
-          "en": "to talk out of"
-        },
-        "id_ref": "verb_ausreden"
-      },
-      {
         "wort": "die Absicht",
         "wortart": "nomen",
-        "niveau": "B2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "قصد",
+          "fa": "قصد، نیت",
           "en": "intention"
         },
         "id_ref": "nomen_absicht"
+      },
+      {
+        "wort": "das Vorhaben",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "قصد، طرح",
+          "en": "plan"
+        },
+        "id_ref": "nomen_vorhaben"
+      },
+      {
+        "wort": "warnen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "هشدار دادن",
+          "en": "to warn"
+        },
+        "id_ref": "verb_warnen"
+      },
+      {
+        "wort": "die Entscheidung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تصمیم",
+          "en": "decision"
+        },
+        "id_ref": "nomen_entscheidung"
       }
     ]
   },

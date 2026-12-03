@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- 2026-12-03 · بازبینی صفت/فعل دور ۲: روال کامل در `docs/WORTROUTINE.md` «⭐ روال فعلی» ثبت شد (Lukas)؛ عدد گزارش = بازبینی‌نشده + کنار گذاشته؛ ۶ تقسیم (abblasen، abbrechen، abbrennen، abbringen، abdunkeln، abenteuerlich) ⇒ ۱۳ کارت تازه + ۳ ارجاع اصلاح — آرشیو ۲۷٬۳۰۳.
 - 2026-12-03 · بازبینی صفت/فعل دور ۱ (تصمیم Lukas: همه، به ترتیب الفبا، با Duden): ابزار `tool/pruefung_adj_verb.dart`، `wort_runde.sh --update`؛ ۲۰ کارت ⇒ ۶ تقسیم (aalglatt، aasig، abartig، abbekommen، abbiegen، abbinden) ⇒ ۱۱ کارت تازه — آرشیو ۲۷٬۲۹۰.
 - 2026-12-02 · چهار حالت م۶، دور ۱۵۷ (تصمیم Lukas): Alte، Kleine، Linke، Reine، Schwarzer، Arsch، Streichen ⇒ ۲۳ کارت — آرشیو ۲۷٬۲۷۹؛ **جدول ۲ تمام (۰ باز)**؛ + ۲۱ `listenVerweis` (Schwarzer و ۲۰ شکل قوی که کارتشان بود) ⇒ هر چهار فهرست ۰ باز. Actions سبز.
 - 2026-12-02 · چهار حالت م۶، دور ۱۵۶ (تصمیم Lukas: برند کارت می‌گیرد؛ نام‌ها با طرح الف/ب/ج): Caritas، Coca، Martini، Alster، Baden، Freiburg، Appenzell، Limburg، Makedonien ⇒ ۲۰ کارت — آرشیو ۲۷٬۲۵۶؛ پرامپت قاعده‌ی ۱۸ دو بند تازه گرفت.
