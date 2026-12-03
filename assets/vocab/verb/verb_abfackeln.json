@@ -2,15 +2,14 @@
   "schema": "3.0",
   "id": "verb_abfackeln",
   "wort": "abfackeln",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "به آتش کشیدن",
       "(گاز اضافی را) سوزاندن"
     ],
     "en": [
-      "to torch",
-      "to flare (gas)"
+      "to flare (off) (gas)"
     ]
   },
   "niveau": "C1",
@@ -19,14 +18,20 @@
     "Umwelt"
   ],
   "ipa": "ˈapˌfakl̩n",
-  "anmerkung": "Trennbar (fackelte ab, abgefackelt). Umgangssprachlich auch «in Brand stecken».",
+  "anmerkung": "Technik.",
+  "berufe": [
+    "technik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Jemand hat das Auto abgefackelt.",
+      "satz": "Die Anlage fackelt Gas ab.",
       "uebersetzung": {
-        "fa": "کسی ماشین را به آتش کشیده است.",
-        "en": "Someone has torched the car."
+        "fa": "تأسیسات گاز را می‌سوزاند.",
+        "en": "The plant flares off gas."
       }
     },
     {
@@ -34,35 +39,12 @@
       "satz": "In der Raffinerie wird überschüssiges Gas abgefackelt, weil man es nicht speichern kann.",
       "uebersetzung": {
         "fa": "در پالایشگاه گاز اضافی را می‌سوزانند، چون نمی‌شود آن را ذخیره کرد.",
-        "en": "In the refinery surplus gas is flared because it can't be stored."
+        "en": "At the refinery, excess gas is flared off because it cannot be stored."
       }
     }
   ],
-  "synonyme": [
-    {
-      "wort": "anzünden",
-      "uebersetzung": {
-        "fa": "آتش زدن",
-        "en": "to set on fire"
-      }
-    },
-    {
-      "wort": "verbrennen",
-      "uebersetzung": {
-        "fa": "سوزاندن",
-        "en": "to burn"
-      }
-    }
-  ],
-  "antonyme": [
-    {
-      "wort": "löschen",
-      "uebersetzung": {
-        "fa": "خاموش کردن",
-        "en": "to extinguish"
-      }
-    }
-  ],
+  "synonyme": [],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "ab- + fackeln (شعله‌ور شدن؛ die Fackel = مشعل)",
@@ -126,39 +108,29 @@
     "grundwort": "die Fackel",
     "woerter": [
       {
-        "wort": "das Feuer",
+        "wort": "die Raffinerie",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "C1",
         "uebersetzung": {
-          "fa": "آتش",
-          "en": "fire"
+          "fa": "پالایشگاه",
+          "en": "refinery"
         },
-        "id_ref": "nomen_feuer"
+        "id_ref": "nomen_raffinerie"
       },
       {
-        "wort": "brennen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "سوختن",
-          "en": "to burn"
-        },
-        "id_ref": "verb_brennen"
-      },
-      {
-        "wort": "anzünden",
-        "wortart": "verb",
+        "wort": "der Schornstein",
+        "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "آتش زدن",
-          "en": "to set on fire"
+          "fa": "دودکش",
+          "en": "chimney"
         },
-        "id_ref": "verb_anzuenden"
+        "id_ref": "nomen_schornstein"
       },
       {
         "wort": "die Fackel",
         "wortart": "nomen",
-        "niveau": "C1",
+        "niveau": "B2",
         "uebersetzung": {
           "fa": "مشعل",
           "en": "torch"
@@ -166,14 +138,24 @@
         "id_ref": "nomen_fackel"
       },
       {
-        "wort": "löschen",
-        "wortart": "verb",
+        "wort": "das Erdgas",
+        "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "خاموش کردن",
-          "en": "to extinguish"
+          "fa": "گاز طبیعی",
+          "en": "natural gas"
         },
-        "id_ref": "verb_loeschen"
+        "id_ref": "nomen_erdgas"
+      },
+      {
+        "wort": "das Abgas",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "گاز خروجی، دود اگزوز",
+          "en": "exhaust gas"
+        },
+        "id_ref": "nomen_abgas"
       }
     ]
   },

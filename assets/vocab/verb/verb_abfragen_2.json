@@ -1,0 +1,165 @@
+{
+  "schema": "3.0",
+  "id": "verb_abfragen_2",
+  "wort": "abfragen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(داده را) استعلام کردن، فراخواندن"
+    ],
+    "en": [
+      "to query (data)",
+      "to retrieve"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Technik",
+    "Computer"
+  ],
+  "ipa": "ˈapˌfʁaːɡn̩",
+  "anmerkung": "EDV, Elektrotechnik.",
+  "berufe": [
+    "it"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich frage meinen Kontostand ab.",
+      "uebersetzung": {
+        "fa": "موجودی حسابم را استعلام می‌کنم.",
+        "en": "I check my account balance."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die App fragt jeden Morgen das Wetter ab, damit sie dir passende Kleidung vorschlagen kann.",
+      "uebersetzung": {
+        "fa": "اپ هر صبح وضع هوا را استعلام می‌کند تا لباس مناسب به تو پیشنهاد بدهد.",
+        "en": "The app retrieves the weather every morning so it can suggest suitable clothing."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (پیشوند) + fragen (پرسیدن)",
+    "en": "ab- (prefix) + fragen (to ask)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "abfragen",
+      "praeteritum": "fragte ab",
+      "partizip2": "abgefragt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "frage ab",
+        "du": "fragst ab",
+        "er_sie_es": "fragt ab",
+        "wir": "fragen ab",
+        "ihr": "fragt ab",
+        "sie_Sie": "fragen ab"
+      },
+      "praeteritum": {
+        "ich": "fragte ab",
+        "du": "fragtest ab",
+        "er_sie_es": "fragte ab",
+        "wir": "fragten ab",
+        "ihr": "fragtet ab",
+        "sie_Sie": "fragten ab"
+      },
+      "konjunktiv1": {
+        "ich": "frage ab",
+        "du": "fragest ab",
+        "er_sie_es": "frage ab",
+        "wir": "fragen ab",
+        "ihr": "fraget ab",
+        "sie_Sie": "fragen ab"
+      },
+      "konjunktiv2": {
+        "ich": "fragte ab",
+        "du": "fragtest ab",
+        "er_sie_es": "fragte ab",
+        "wir": "fragten ab",
+        "ihr": "fragtet ab",
+        "sie_Sie": "fragten ab"
+      },
+      "imperativ": {
+        "du": "Frag ab!",
+        "ihr": "Fragt ab!",
+        "Sie": "Fragen Sie ab!"
+      }
+    },
+    "partizip1": "abfragend",
+    "nominalisierung": "die Abfrage"
+  },
+  "wortnetz": {
+    "grundwort": "fragen",
+    "woerter": [
+      {
+        "wort": "die Datenbank",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "پایگاه داده",
+          "en": "database"
+        },
+        "id_ref": "nomen_datenbank"
+      },
+      {
+        "wort": "der Server",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "سرور (رایانه)",
+          "en": "server"
+        },
+        "id_ref": "nomen_server"
+      },
+      {
+        "wort": "der Computer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رایانه، کامپیوتر",
+          "en": "computer"
+        },
+        "id_ref": "nomen_computer"
+      },
+      {
+        "wort": "prüfen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بررسی کردن",
+          "en": "to check"
+        },
+        "id_ref": "verb_pruefen"
+      },
+      {
+        "wort": "der Fahrplan",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جدول حرکت",
+          "en": "timetable"
+        },
+        "id_ref": "nomen_fahrplan"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

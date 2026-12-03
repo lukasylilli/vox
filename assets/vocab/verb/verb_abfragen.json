@@ -2,39 +2,45 @@
   "schema": "3.0",
   "id": "verb_abfragen",
   "wort": "abfragen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "امتحان گرفتن (شفاهی)",
-      "استعلام کردن (داده)"
+      "(شفاهی) امتحان گرفتن",
+      "درس پرسیدن"
     ],
     "en": [
       "to test (orally)",
-      "to query"
+      "to quiz"
     ]
   },
   "niveau": "B1",
   "themen": [
-    "Lernen",
-    "Technik"
+    "Lernen"
   ],
   "ipa": "ˈapˌfʁaːɡn̩",
   "anmerkung": "Präteritum veraltet auch: frug ab.",
+  "berufe": [
+    "kinder_bildung"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
       "satz": "Meine Mutter fragt mich die Vokabeln ab.",
       "uebersetzung": {
         "fa": "مادرم لغت‌ها را از من می‌پرسد.",
-        "en": "My mother tests me on the vocabulary."
+        "en": "My mother tests me on my vocabulary."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Die App fragt jeden Morgen das Wetter ab, damit sie dir passende Kleidung vorschlagen kann.",
+      "niveau": "B2",
+      "satz": "Vor der Prüfung hat mein Freund mich den ganzen Abend Geschichtsdaten abgefragt.",
       "uebersetzung": {
-        "fa": "اپ هر صبح وضع هوا را استعلام می‌کند تا بتواند لباس مناسب پیشنهاد دهد.",
-        "en": "The app queries the weather every morning so that it can suggest suitable clothes."
+        "fa": "قبل از امتحان دوستم تمام شب تاریخ‌های درس تاریخ را از من پرسید.",
+        "en": "Before the exam my friend quizzed me on history dates all evening."
       }
     }
   ],
@@ -121,54 +127,54 @@
     "grundwort": "fragen",
     "woerter": [
       {
-        "wort": "fragen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "پرسیدن",
-          "en": "to ask"
-        },
-        "id_ref": "verb_fragen"
-      },
-      {
         "wort": "die Abfrage",
         "wortart": "nomen",
-        "niveau": "B2",
+        "niveau": "C1",
         "uebersetzung": {
-          "fa": "استعلام، پرس‌وجو",
-          "en": "query"
+          "fa": "پرسیدن درس",
+          "en": "oral test"
         },
         "id_ref": "nomen_abfrage"
       },
       {
-        "wort": "die Vokabel",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "لغت",
-          "en": "vocabulary word"
-        },
-        "id_ref": "nomen_vokabel"
-      },
-      {
         "wort": "prüfen",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "امتحان کردن",
-          "en": "to test"
+          "fa": "بررسی کردن",
+          "en": "to check"
         },
         "id_ref": "verb_pruefen"
       },
       {
-        "wort": "die Daten",
+        "wort": "der Computer",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "داده‌ها",
-          "en": "data"
+          "fa": "رایانه، کامپیوتر",
+          "en": "computer"
         },
-        "id_ref": "nomen_daten"
+        "id_ref": "nomen_computer"
+      },
+      {
+        "wort": "erledigt",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انجام‌شده، تمام‌شده",
+          "en": "done, settled"
+        },
+        "id_ref": "adjektiv_erledigt"
+      },
+      {
+        "wort": "die Musik",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "موسیقی؛ موزیک",
+          "en": "music"
+        },
+        "id_ref": "nomen_musik"
       }
     ]
   },

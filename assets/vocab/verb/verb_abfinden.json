@@ -2,67 +2,59 @@
   "schema": "3.0",
   "id": "verb_abfinden",
   "wort": "abfinden",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "کنار آمدن (با چیزی)",
-      "غرامت دادن"
+      "غرامت دادن",
+      "(با پرداخت پول) راضی کردن"
     ],
     "en": [
-      "to come to terms with",
-      "to compensate"
+      "to compensate",
+      "to pay off"
     ]
   },
-  "niveau": "B2",
+  "niveau": "C1",
   "themen": [
-    "Gefühle",
-    "Recht"
+    "Recht",
+    "Arbeit"
   ],
   "ipa": "ˈapˌfɪndn̩",
   "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich finde mich damit ab.",
+      "satz": "Die Firma findet ihn ab.",
       "uebersetzung": {
-        "fa": "با آن کنار می‌آیم.",
-        "en": "I come to terms with it."
+        "fa": "شرکت به او غرامت می‌دهد.",
+        "en": "The company pays him compensation."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Nach dem Umzug musste sie sich erst damit abfinden, dass ihre Freunde jetzt weit weg wohnen.",
+      "satz": "Nach der Kündigung wurde sie mit drei Monatsgehältern abgefunden.",
       "uebersetzung": {
-        "fa": "بعد از اسباب‌کشی اول باید با این کنار می‌آمد که دوستانش حالا دور زندگی می‌کنند.",
-        "en": "After the move she first had to come to terms with the fact that her friends now live far away."
+        "fa": "بعد از اخراج، سه ماه حقوق به‌عنوان غرامت به او دادند.",
+        "en": "After her dismissal she was compensated with three months' salary."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "sich fügen",
+      "wort": "entschädigen",
       "uebersetzung": {
-        "fa": "تن دادن",
-        "en": "to submit"
-      }
-    },
-    {
-      "wort": "akzeptieren",
-      "uebersetzung": {
-        "fa": "پذیرفتن",
-        "en": "to accept"
+        "fa": "غرامت دادن",
+        "en": "to compensate"
       }
     }
   ],
-  "antonyme": [
-    {
-      "wort": "sich wehren",
-      "uebersetzung": {
-        "fa": "مقاومت کردن",
-        "en": "to resist"
-      }
-    }
-  ],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "ab- (پیشوند) + finden (یافتن)",
@@ -73,24 +65,15 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "sich mit + Dat abfinden",
-        "bedeutung": "etwas Unangenehmes akzeptieren",
-        "beispiel": "Er hat sich mit der Niederlage abgefunden.",
-        "uebersetzung": {
-          "fa": "او با شکست کنار آمد.",
-          "en": "He has come to terms with the defeat."
-        }
-      },
-      {
         "muster": "jemanden mit + Dat abfinden",
-        "bedeutung": "jemanden mit Geld entschädigen",
-        "beispiel": "Die Firma fand ihn mit einer hohen Summe ab.",
+        "bedeutung": "jemanden mit etwas entschädigen",
+        "beispiel": "Man fand ihn mit einer hohen Summe ab.",
         "uebersetzung": {
-          "fa": "شرکت با مبلغ زیادی به او غرامت داد.",
-          "en": "The company paid him off with a large sum."
+          "fa": "با مبلغ زیادی به او غرامت دادند.",
+          "en": "They paid him off with a large sum."
         }
       }
     ],
@@ -145,54 +128,54 @@
     "grundwort": "finden",
     "woerter": [
       {
-        "wort": "finden",
-        "wortart": "verb",
+        "wort": "die Abfindung",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "غرامت، پاداش پایان کار",
+          "en": "severance pay"
+        },
+        "id_ref": "nomen_abfindung"
+      },
+      {
+        "wort": "der Arbeitgeber",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کارفرما",
+          "en": "employer"
+        },
+        "id_ref": "nomen_arbeitgeber"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "یافتن",
-          "en": "to find"
+          "fa": "پول",
+          "en": "money"
         },
-        "id_ref": "verb_finden"
+        "id_ref": "nomen_geld"
       },
       {
         "wort": "akzeptieren",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "پذیرفتن",
+          "fa": "پذیرفتن، قبول کردن",
           "en": "to accept"
         },
         "id_ref": "verb_akzeptieren"
       },
       {
-        "wort": "die Abfindung",
+        "wort": "der Profit",
         "wortart": "nomen",
-        "niveau": "C1",
-        "uebersetzung": {
-          "fa": "غرامت (پایان کار)",
-          "en": "severance pay"
-        },
-        "id_ref": "nomen_abfindung"
-      },
-      {
-        "wort": "hinnehmen",
-        "wortart": "verb",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "تحمل کردن",
-          "en": "to accept"
+          "fa": "سود",
+          "en": "profit"
         },
-        "id_ref": "verb_hinnehmen"
-      },
-      {
-        "wort": "die Enttäuschung",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "ناامیدی",
-          "en": "disappointment"
-        },
-        "id_ref": "nomen_enttaeuschung"
+        "id_ref": "nomen_profit"
       }
     ]
   },

@@ -2,11 +2,12 @@
   "schema": "3.0",
   "id": "verb_abessen",
   "wort": "abessen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "تا ته خوردن",
-      "خوردن (از روی چیزی)"
+      "(از روی چیزی) خوردن"
     ],
     "en": [
       "to eat up",
@@ -19,21 +20,25 @@
   ],
   "ipa": "ˈapˌʔɛsn̩",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
       "satz": "Das Kind isst den Teller ab.",
       "uebersetzung": {
         "fa": "بچه بشقابش را تا ته می‌خورد.",
-        "en": "The child clears its plate."
+        "en": "The child clears his plate."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Die Raupen haben alle Blätter von den Bäumen abgegessen, sodass nur kahle Äste übrig sind.",
+      "satz": "Wer hat schon wieder die Schokolade vom Kuchen abgegessen?",
       "uebersetzung": {
-        "fa": "کرم‌ها همه‌ی برگ‌های درخت‌ها را خوردند، طوری که فقط شاخه‌های لخت مانده است.",
-        "en": "The caterpillars have eaten all the leaves off the trees, so only bare branches are left."
+        "fa": "کی باز شکلات روی کیک را خورده؟",
+        "en": "Who has eaten the chocolate off the cake again?"
       }
     }
   ],
@@ -41,7 +46,7 @@
     {
       "wort": "aufessen",
       "uebersetzung": {
-        "fa": "تمام خوردن",
+        "fa": "تا ته خوردن",
         "en": "to eat up"
       }
     }
@@ -110,21 +115,11 @@
     "grundwort": "essen",
     "woerter": [
       {
-        "wort": "essen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "خوردن",
-          "en": "to eat"
-        },
-        "id_ref": "verb_essen"
-      },
-      {
         "wort": "aufessen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "تمام خوردن",
+          "fa": "تا ته خوردن",
           "en": "to eat up"
         },
         "id_ref": "verb_aufessen"
@@ -140,6 +135,16 @@
         "id_ref": "nomen_teller"
       },
       {
+        "wort": "der Kuchen",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کیک",
+          "en": "cake"
+        },
+        "id_ref": "nomen_kuchen"
+      },
+      {
         "wort": "satt",
         "wortart": "adjektiv",
         "niveau": "A2",
@@ -150,14 +155,14 @@
         "id_ref": "adjektiv_satt"
       },
       {
-        "wort": "das Essen",
+        "wort": "die Mahlzeit",
         "wortart": "nomen",
-        "niveau": "A1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "غذا",
-          "en": "food"
+          "fa": "وعده‌ی غذا",
+          "en": "meal"
         },
-        "id_ref": "nomen_essen"
+        "id_ref": "nomen_mahlzeit"
       }
     ]
   },

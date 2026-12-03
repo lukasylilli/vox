@@ -2,53 +2,48 @@
   "schema": "3.0",
   "id": "verb_abfallen",
   "wort": "abfallen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "افتادن (از جایی)",
-      "کم شدن",
-      "باقی ماندن (به‌عنوان سهم)"
+      "(به‌عنوان سهم یا سود) رسیدن",
+      "(به‌عنوان باقی‌مانده) ماندن"
     ],
     "en": [
-      "to fall off",
-      "to drop",
+      "to come one's way (as a share)",
       "to be left over"
     ]
   },
-  "niveau": "B2",
+  "niveau": "C1",
   "themen": [
-    "Natur",
-    "Alltag"
+    "Alltag",
+    "Arbeit"
   ],
   "ipa": "ˈapˌfalən",
-  "anmerkung": "Nominalisierung «der Abfall» hat auch die eigene Bedeutung «Müll» (eigene Karte).",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Im Herbst fallen die Blätter ab.",
+      "satz": "Was fällt für mich ab?",
       "uebersetzung": {
-        "fa": "در پاییز برگ‌ها می‌ریزند.",
-        "en": "In autumn the leaves fall off."
+        "fa": "به من چه می‌رسد؟",
+        "en": "What's in it for me?"
       }
     },
     {
       "niveau": "B2",
-      "satz": "Nach der Prüfung ist die ganze Anspannung von mir abgefallen, und ich habe tief geschlafen.",
+      "satz": "Bei dem Geschäft ist für alle ein schöner Gewinn abgefallen.",
       "uebersetzung": {
-        "fa": "بعد از امتحان همه‌ی فشار عصبی از من رخت بربست و عمیق خوابیدم.",
-        "en": "After the exam all the tension fell away from me and I slept deeply."
+        "fa": "از این معامله سود خوبی به همه رسید.",
+        "en": "Everyone got a nice profit out of the deal."
       }
     }
   ],
-  "synonyme": [
-    {
-      "wort": "herunterfallen",
-      "uebersetzung": {
-        "fa": "پایین افتادن",
-        "en": "to fall down"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -64,11 +59,11 @@
     "rektion": [
       {
         "muster": "für + Akk abfallen",
-        "bedeutung": "als Anteil übrig bleiben",
-        "beispiel": "Für uns ist nicht viel abgefallen.",
+        "bedeutung": "für jemanden als Anteil übrig bleiben",
+        "beispiel": "Für die Helfer fällt auch etwas ab.",
         "uebersetzung": {
-          "fa": "سهم زیادی به ما نرسید.",
-          "en": "Not much was left over for us."
+          "fa": "به کمک‌کننده‌ها هم چیزی می‌رسد.",
+          "en": "The helpers get something too."
         }
       }
     ],
@@ -117,40 +112,50 @@
       }
     },
     "partizip1": "abfallend",
-    "nominalisierung": "der Abfall"
+    "nominalisierung": null
   },
   "wortnetz": {
     "grundwort": "fallen",
     "woerter": [
       {
-        "wort": "fallen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "افتادن",
-          "en": "to fall"
-        },
-        "id_ref": "verb_fallen"
-      },
-      {
-        "wort": "der Abfall",
+        "wort": "der Profit",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "زباله",
-          "en": "waste"
+          "fa": "سود",
+          "en": "profit"
         },
-        "id_ref": "nomen_abfall"
+        "id_ref": "nomen_profit"
       },
       {
-        "wort": "das Blatt",
+        "wort": "der Rest",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "برگ",
-          "en": "leaf"
+          "fa": "باقی‌مانده؛ بقیه؛ ته‌مانده",
+          "en": "rest"
         },
-        "id_ref": "nomen_blatt"
+        "id_ref": "nomen_rest"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "der Arbeitgeber",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کارفرما",
+          "en": "employer"
+        },
+        "id_ref": "nomen_arbeitgeber"
       },
       {
         "wort": "der Herbst",
@@ -161,16 +166,6 @@
           "en": "autumn"
         },
         "id_ref": "nomen_herbst"
-      },
-      {
-        "wort": "sinken",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "پایین آمدن",
-          "en": "to sink"
-        },
-        "id_ref": "verb_sinken"
       }
     ]
   },
