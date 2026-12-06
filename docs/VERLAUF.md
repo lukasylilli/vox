@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-06 (بازبینی deck ②)** — همه‌ی مراحل deck ① برای Verben mit Präpositionen چک شد؛ ۱۵ شکل اسمی (`nominalisierung`) به مادر فعل وصل شد، ۹ مادر قدیمی اسم در `entfernte_ids.json`. کارت خلاصه: فقط فعل + حرف اضافه (Lukas).
 - **2026-12-06 (تمرین ۵)** — جای خالی در جمله: فیلد مشتق `luecke` در فهرست (`vokabLueckeAusKarte`)، تمرین `familie_luecke` در `uebung_fragen.dart`، تست‌ها. هر پنج تمرین آماده.
 - **2026-12-06 (تمرین‌ها ۱–۴ + فیلتر)** — فیلتر نوع کلمه «Zusammenfassung» (`WordType.zusammenfassung`). موتور تمرین: `uebung_fragen.dart`، جلسه برای هر تمرین (`deckRechnerUebungProvider`)، صفحه‌ی `uebung_sitzung_screen.dart`، ورود از Deck لایتنر و دو deck. بعدی: تمرین ۵ (جای خالی).
 - **2026-12-06 (بررسی لایتنر/Wortschatz)** — Lukas پرسید همه‌ی کارت‌ها پیش‌فرض در لایتنر و در Wortschatz هستند؟ بررسی: Wortschatz همه را نشان می‌دهد (کارت خلاصه فقط بدون فیلتر Wortart)؛ در Deck کتاب لایتنر کارت مادر نبود ⇒ اضافه شد (`standard_decks.dart`).
