@@ -364,6 +364,8 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 - دسته‌های گرامری Auswendiglernen (Adjektivdeklination، Tempusformen، Relativsatz، A2 Zusammenfassung) کارت کلمه نمی‌شوند؛ تمرینشان در بخش گرامر است.
 - بازنویسی کارت‌های Auswendiglernen: هیچ چیز حذف نمی‌شود (قانون R-2.2)؛ داده‌ای که در پرامپت جا ندارد، اول به پرامپت و `vokab_schema.dart` اضافه می‌شود (جدول بخش ۳ در `UEBUNGEN.md`).
 
+- **نوع کارت تازه‌ی `ausdruck` (Lukas، 2026-12-06):** عبارت‌ها (NVV، Redewendung، Redemittel) کارت خودشان را دارند (`assets/vocab/ausdruck/`، پرامپت Regel 23)؛ `details.bestandteile` آن‌ها را به کارت کلمه‌هایشان وصل می‌کند؛ نماد ندارند (`GrammatikonDescriptor.keinSymbol` — painter چیزی نمی‌کشد). فیلدهای تازه‌ی فعل/کانکتور/مثال: پرامپت Regel 22، بررسی در `_pruefeRegel22` (`vokab_schema.dart`).
+
 ---
 
 ## KEY CONVENTIONS

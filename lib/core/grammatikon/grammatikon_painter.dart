@@ -61,6 +61,7 @@ class GrammatikonPainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
+    if (d.shape == GrammatikonDescriptor.keinSymbol) return;
     canvas.scale(size.width / _vb, size.height / _vb);
 
     final konturPaint = Paint()

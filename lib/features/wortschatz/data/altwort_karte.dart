@@ -49,6 +49,7 @@ const altwortTypZuWortart = <String, Set<String>>{
   'modalpartikel': {'partikel'},
   'pronomen': {'pronomen'},
   'zahl': {'numerale'},
+  'ausdruck': {'ausdruck'},
   'sonstige': {'artikel', 'adverb'},
 };
 

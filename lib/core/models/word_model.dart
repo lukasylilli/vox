@@ -14,6 +14,9 @@ enum WordType {
   modalpartikel('Modalpartikel'),
   pronomen     ('Pronomen'),
   zahl         ('Zahl'),
+  // Wortschatz Schritt 3b (Lukas 2026-12-06): Ausdrücke (NVV, Redewendung,
+  // Redemittel) — eigene Karten, eigene Wortart «ausdruck».
+  ausdruck     ('Ausdruck'),
   sonstige     ('Sonstige');
 
   const WordType(this.label);

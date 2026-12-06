@@ -15,7 +15,13 @@ import 'vokab_formen.dart';
 const vokabWortarten = {
   'nomen', 'verb', 'adjektiv', 'artikel', 'pronomen',
   'numerale', 'praeposition', 'konjunktion', 'adverb', 'partikel',
+  // Prompt-Regel 23 (Lukas 2026-12-06): Ausdruck = NVV, Redewendung,
+  // Redemittel — jede Wendung eine eigene Karte.
+  'ausdruck',
 };
+
+/// Typen von Ausdruck-Karten (Regel 23).
+const vokabAusdruckTypen = ['nomen_verb_verbindung', 'redewendung', 'redemittel'];
 const vokabNiveaus = {'A1', 'A2', 'B1', 'B2', 'C1', 'C2'};
 
 // ── Einordnung (فاز F.5, Lukas 2026-10-14) — Filter «Berufe»,
@@ -45,7 +51,7 @@ const vokabAnstoessigStufen = ['vulgaer', 'abwertend', 'diskriminierend'];
 const vokabZeitlichWerte = ['veraltend', 'veraltet'];
 
 /// Wortarten, bei denen wortnetz = null / < 5 Einträge erlaubt ist (Regel 13).
-const _wortnetzOptional = {'artikel', 'pronomen', 'partikel'};
+const _wortnetzOptional = {'artikel', 'pronomen', 'partikel', 'ausdruck'};
 
 /// Pflichtfelder in details je Wortart (TEIL 2) — fehlt eins → Warnung.
 const _detailPflicht = <String, Set<String>>{
@@ -60,6 +66,7 @@ const _detailPflicht = <String, Set<String>>{
   'konjunktion': {'untertyp', 'wortstellung', 'bedeutungskategorie'},
   'adverb': {'untertyp', 'position', 'steigerbar'},
   'partikel': {'untertyp', 'funktion', 'register'},
+  'ausdruck': {'typ', 'bestandteile', 'register'},
 };
 
 /// Homograph-Kennung (Prompt-Regel 19, Lukas 2026-10-19): gleich
@@ -86,6 +93,14 @@ String vokabId(String wortart, String wort, {String? homograph}) {
       .replaceAll('ü', 'ue')
       .replaceAll('ß', 'ss')
       .replaceAll(' ', '_');
+  if (wortart == 'ausdruck') {
+    // Regel 23: Wendungen enthalten Satzzeichen («…», «/», «,») — in der id
+    // nur a–z, 0–9 und «_» (Dateiname und Adresse bleiben sauber).
+    lemma = lemma
+        .replaceAll(RegExp(r'[^a-z0-9_]+'), '_')
+        .replaceAll(RegExp(r'_+'), '_')
+        .replaceAll(RegExp(r'^_|_$'), '');
+  }
   final h = homograph?.trim().toLowerCase() ?? '';
   return h.isEmpty ? '${wortart}_$lemma' : '${wortart}_${lemma}_$h';
 }
@@ -216,6 +231,39 @@ void _pruefeRegel22(String label, String wortart, Map details,
     if (reg != null && !vokabRegister.contains(reg)) {
       warnungen.add('[$label] register «$reg» unbekannt '
           '(${vokabRegister.join(' | ')})');
+    }
+  }
+  if (wortart == 'ausdruck') {
+    final typ = details['typ'];
+    if (!vokabAusdruckTypen.contains(typ)) {
+      warnungen.add('[$label] ausdruck: typ «$typ» unbekannt '
+          '(${vokabAusdruckTypen.join(' | ')})');
+    }
+    final reg = details['register'];
+    if (reg != null && !vokabRegister.contains(reg)) {
+      warnungen.add('[$label] register «$reg» unbekannt '
+          '(${vokabRegister.join(' | ')})');
+    }
+    final teile = details['bestandteile'];
+    if (teile is! List || teile.isEmpty) {
+      warnungen.add('[$label] ausdruck: bestandteile fehlen (Wörter der Wendung)');
+    } else {
+      for (final t in teile) {
+        if (t is! Map ||
+            t['wort'] is! String ||
+            !vokabWortarten.contains(t['wortart']) ||
+            t['wortart'] == 'ausdruck') {
+          warnungen.add('[$label] ausdruck: bestandteil braucht '
+              '{wort, wortart, id_ref}');
+          continue;
+        }
+        final ref = vokabId(t['wortart'] as String, t['wort'] as String,
+            homograph: t['homograph'] as String?);
+        if (t['id_ref'] != ref) {
+          warnungen.add('[$label] bestandteil.id_ref "${t['id_ref']}" → "$ref"');
+          t['id_ref'] = ref;
+        }
+      }
     }
   }
   for (final b in beispiele) {
@@ -664,6 +712,16 @@ bool _gleich(List<Object?> a, List<Object?> b) {
 /// Infinitivendung -en/-n weg, klein. Heuristik — nur für Warnungen.
 String _lueckenStamm(String wortart, String wort) {
   var lemma = ohneNomenArtikel(wort).toLowerCase();
+  if (wortart == 'ausdruck') {
+    // Regel 23: längstes Wort der Wendung (Verbformen ändern sich, das
+    // Nomen bzw. Schlüsselwort bleibt: «Abschied nehmen von» ⇒ abschied).
+    final woerter = lemma
+        .split(RegExp(r'[^a-zäöüß]+'))
+        .where((w) => w.length >= 3)
+        .toList()
+      ..sort((a, b) => b.length.compareTo(a.length));
+    return woerter.isEmpty ? '' : woerter.first;
+  }
   if (wortart == 'verb') {
     if (lemma.endsWith('en')) {
       lemma = lemma.substring(0, lemma.length - 2);

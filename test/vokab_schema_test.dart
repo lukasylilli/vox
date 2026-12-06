@@ -216,4 +216,59 @@ void main() {
       expect(vokabAblautMuster.hasMatch('i–a–u'), isFalse); // Gedankenstrich
     });
   });
+
+  // Regel 23 (Lukas 2026-12-06): Ausdruck-Karten.
+  group('Regel 23 Ausdruck', () {
+    Map<String, dynamic> nvv() => {
+          'schema': '3.0',
+          'id': 'ausdruck_abschied_nehmen_von',
+          'wort': 'Abschied nehmen von',
+          'homograph': null,
+          'wortart': 'ausdruck',
+          'uebersetzung': {
+            'fa': ['خداحافظی کردن از'],
+            'en': ['to say goodbye to'],
+          },
+          'niveau': 'B1',
+          'beispiele': <Map<String, dynamic>>[
+            {'niveau': 'A2', 'satz': 'Wir nehmen Abschied von Oma.'},
+            {'niveau': 'B1', 'satz': 'Er nahm Abschied von seinen Freunden.'},
+          ],
+          'details': <String, dynamic>{
+            'typ': 'nomen_verb_verbindung',
+            'bestandteile': [
+              <String, dynamic>{'wort': 'der Abschied', 'wortart': 'nomen', 'id_ref': 'nomen_abschied'},
+              <String, dynamic>{'wort': 'nehmen', 'wortart': 'verb', 'id_ref': 'falsch'},
+            ],
+            'praeposition': 'von + Dat',
+            'verb_synonym': 'sich verabschieden',
+            'woertlich': null,
+            'funktion': null,
+            'struktur_danach': null,
+            'register': 'neutral',
+          },
+          'wortnetz': null,
+          'box': 1,
+          'nextReviewDate': null,
+        };
+    test('gültig, wortnetz darf fehlen, bestandteil.id_ref wird korrigiert', () {
+      final p = vokabPruefeKarte(nvv());
+      expect(p.ok, isTrue);
+      final w = p.warnungen.join('\n');
+      expect(w, isNot(contains('wortnetz')));
+      expect(w, isNot(contains('Lückentext')));
+      expect(w, contains('bestandteil.id_ref "falsch" → "verb_nehmen"'));
+    });
+    test('id: nur a–z, 0–9, _', () {
+      expect(vokabId('ausdruck', 'Ich bin der Meinung/Ansicht, dass …'),
+          'ausdruck_ich_bin_der_meinung_ansicht_dass');
+      expect(vokabId('ausdruck', 'Öl ins Feuer gießen'), 'ausdruck_oel_ins_feuer_giessen');
+      expect(vokabId('nomen', 'der Kühlschrank'), 'nomen_kuehlschrank'); // unverändert
+    });
+    test('unbekannter typ ⇒ Warnung', () {
+      final k = nvv();
+      (k['details'] as Map)['typ'] = 'sprichwort';
+      expect(vokabPruefeKarte(k).warnungen.join(), contains('typ «sprichwort»'));
+    });
+  });
 }

@@ -224,6 +224,21 @@ TEIL 0 — GLOBALE REGELN
       wörtlich wie im Satz, z. B. «Ich empfehle dir ein gutes
       Restaurant.» ⇒ { "dativ": ["dir"], "akkusativ": ["ein gutes
       Restaurant"] }. Sonst Feld weglassen.
+23. AUSDRÜCKE (Entscheidung Lukas 2026-12-06): Nomen-Verb-Verbindungen
+    (Abschied nehmen von), Redewendungen (jemandem einen Bären aufbinden)
+    und Redemittel (Ich bin der Meinung, dass …) sind KEINE Wörter — jede
+    Wendung bekommt eine EIGENE Karte mit "wortart": "ausdruck":
+    · "wort" = die Wendung in Grundform, wie sie gelernt wird (Verb im
+      Infinitiv, Platzhalter «…» erlaubt).
+    · id = "ausdruck_" + Wendung klein, Umlaute umschrieben, alles außer
+      a–z/0–9 als «_» (Abschied nehmen von ⇒ ausdruck_abschied_nehmen_von).
+    · details nach Block 11: "bestandteile" = die Wörter der Wendung, die
+      eine eigene Karte haben (Nomen mit Artikel), je mit id_ref — so
+      verlinkt die App Wendung ⇄ Wort.
+    · Beispiele wie immer (2 Sätze, das Schlüsselwort der Wendung muss im
+      Satz stehen). "wortnetz" darf null sein (Verweise laufen über
+      "bestandteile"). "synonyme": ähnliche Wendungen. Keine Symbole,
+      keine Farben (Regel 1).
 
 ========================================================================
 TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
@@ -233,7 +248,7 @@ TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
   "id": "<wortart_lemma>",
   "wort": "<Lemma; bei Nomen mit Artikel, z. B. der Tisch>",
   "homograph": <Regel 19: null | "der" | "die" | "das" | "2" … "19">,
-  "wortart": "<nomen | verb | adjektiv | artikel | pronomen | numerale | praeposition | konjunktion | adverb | partikel>",
+  "wortart": "<nomen | verb | adjektiv | artikel | pronomen | numerale | praeposition | konjunktion | adverb | partikel | ausdruck (Regel 23)>",
   "uebersetzung": { "fa": ["<ترجمه ۱>", "<ترجمه ۲>"], "en": ["<translation 1>", "<translation 2>"] },
   "niveau": "<A1 | A2 | B1 | B2 | C1 | C2>",
   "themen": ["<Thema, z. B. Alltag, Arbeit, Gefühle>"],
@@ -384,6 +399,18 @@ TEIL 2 — DETAILS je WORTART
   "satzmuster": [ { "muster": "<...>", "wirkung": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
   "register": "<gesprochen/informell | neutral | formell>",
   "vergleich_ohne_partikel": { "ohne": "<...>", "mit": "<...>", "unterschied": "<...>" }
+}
+
+--- 11. AUSDRUCK (Regel 23) ---
+{
+  "typ": "<nomen_verb_verbindung | redewendung | redemittel>",
+  "bestandteile": [ { "wort": "<der Abschied — mit Artikel bei Nomen>", "wortart": "<nomen | verb | …>", "id_ref": "<wortart_lemma — ID-Regel 5>" } ],
+  "praeposition": "<von + Dat — feste Präposition MIT Kasus | null>",
+  "verb_synonym": "<nur NVV: gleichbedeutendes einfaches Verb, z. B. sich verabschieden | null>",
+  "woertlich": <nur Redewendung: wörtliche Bedeutung { "fa": "<...>", "en": "<...>" } | null>,
+  "funktion": "<nur Redemittel: Sprechabsicht, z. B. Meinung äußern | null>",
+  "struktur_danach": "<nur Redemittel: was folgt, z. B. dass + Nebensatz (Verb am Ende) | null>",
+  "register": "<formell | neutral | umgangssprachlich>"
 }
 
 ========================================================================

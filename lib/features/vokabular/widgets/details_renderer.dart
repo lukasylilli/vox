@@ -29,12 +29,28 @@ class DetailsRenderer extends StatelessWidget {
       'konjunktion' => _konjunktion(context),
       'adverb' => _adverb(),
       'partikel' => _partikel(context),
+      'ausdruck' => _ausdruck(context),
       _ => const SizedBox.shrink(),
     };
   }
 
   // ── gemeinsame Helfer ─────────────────────────────────────────
   String? _jaNein(dynamic v) => v == true ? 'ja' : (v == false ? 'nein' : null);
+
+  /// Regel 22: {praefix: ab, grundverb: fahren, wechselpraefix} ⇒ «ab + fahren».
+  String? _praefix(dynamic v) {
+    if (v is! Map || v['praefix'] is! String || v['grundverb'] is! String) {
+      return null;
+    }
+    final w = v['wechselpraefix'] == true ? ' (Wechselpräfix)' : '';
+    return '${v['praefix']} + ${v['grundverb']}$w';
+  }
+
+  /// Regel 22: {teil1: entweder, teil2: oder} ⇒ «entweder … oder».
+  String? _zweiteilig(dynamic v) {
+    if (v is! Map || v['teil1'] is! String || v['teil2'] is! String) return null;
+    return '${v['teil1']} … ${v['teil2']}';
+  }
 
   String? _liste(dynamic v) {
     final l = (v as List?)?.cast<String>() ?? const [];
@@ -123,6 +139,12 @@ class DetailsRenderer extends StatelessWidget {
           Zeile(label: 'Modalverb', wert: _jaNein(d['modalverb'])),
         Zeile(label: 'Hilfsverb', wert: hilfsverb),
         Zeile(label: 'Reflexiv', wert: d['reflexiv'] as String?),
+        // Regel 22 (Lukas 2026-12-06): Präfix, Verbklasse, Ablaut, Kasus
+        // des Reflexivpronomens — nur sichtbar, wenn die Karte sie hat.
+        Zeile(label: 'Reflexivpronomen', wert: d['reflexivpronomen_kasus'] as String?),
+        Zeile(label: 'Präfix', wert: _praefix(d['praefix'])),
+        Zeile(label: 'Verbklasse', wert: d['verbklasse'] as String?),
+        Zeile(label: 'Ablaut', wert: d['ablaut'] as String?),
         Zeile(label: 'Partizip I', wert: d['partizip1'] as String?),
         Zeile(label: 'Nominalisierung', wert: d['nominalisierung'] as String?),
       ]),
@@ -293,6 +315,7 @@ class DetailsRenderer extends StatelessWidget {
         Zeile(label: 'Kasus', wert: d['kasus'] as String?),
         Zeile(label: 'Verschmelzungen', wert: _liste(d['verschmelzungen'])),
         Zeile(label: 'Kontrast', wert: d['kontrast'] as String?),
+        Zeile(label: 'Register', wert: d['register'] as String?),
       ]),
       if (d['kasus'] == 'wechsel' && wechsel != null)
         Sektion(titel: 'Wechselpräposition', children: [
@@ -317,6 +340,8 @@ class DetailsRenderer extends StatelessWidget {
         Zeile(label: 'Untertyp', wert: d['untertyp'] as String?),
         Zeile(label: 'Wortstellung', wert: d['wortstellung'] as String?),
         Zeile(label: 'Bedeutung', wert: d['bedeutungskategorie'] as String?),
+        Zeile(label: 'Zweiteilig', wert: _zweiteilig(d['zweiteilig'])),
+        Zeile(label: 'Register', wert: d['register'] as String?),
       ]),
       if (paar != null)
         Sektion(titel: 'Satzpaar', children: [
@@ -365,6 +390,36 @@ class DetailsRenderer extends StatelessWidget {
           BeispielBlock(badge: 'mit', satz: vergleich['mit'] as String? ?? ''),
           BeispielBlock(satz: vergleich['unterschied'] as String? ?? ''),
         ]),
+    ]);
+  }
+
+  /// Regel 23 (Lukas 2026-12-06): Ausdruck — NVV, Redewendung, Redemittel.
+  Widget _ausdruck(BuildContext context) {
+    final d = _d;
+    final teile = (d['bestandteile'] as List?)?.cast<Map>() ?? const [];
+    final woertlich = d['woertlich'];
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      Sektion(titel: 'Grammatik', children: [
+        Zeile(label: 'Typ', wert: switch (d['typ']) {
+          'nomen_verb_verbindung' => 'Nomen-Verb-Verbindung',
+          'redewendung' => 'Redewendung',
+          'redemittel' => 'Redemittel',
+          _ => null,
+        }),
+        Zeile(
+            label: 'Bestandteile',
+            wert: teile.isEmpty
+                ? null
+                : teile.map((t) => t['wort'] as String? ?? '').join(' · ')),
+        Zeile(label: 'Präposition', wert: d['praeposition'] as String?),
+        Zeile(label: 'Einfaches Verb', wert: d['verb_synonym'] as String?),
+        Zeile(label: 'Funktion', wert: d['funktion'] as String?),
+        Zeile(label: 'Danach folgt', wert: d['struktur_danach'] as String?),
+        Zeile(label: 'Register', wert: d['register'] as String?),
+        Zeile(
+            label: 'Wörtlich',
+            wert: woertlich is Map ? vokabUeb(context, woertlich) : null),
+      ]),
     ]);
   }
 }

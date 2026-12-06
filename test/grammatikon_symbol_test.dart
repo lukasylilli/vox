@@ -68,4 +68,12 @@ void main() {
         karten['nomen']!, const GrammatikonContext(numerus: 'plural'));
     expect(plural.color, isNot(der.color)); // Plural = rote Farbe
   });
+
+  // Lukas 2026-12-06: Ausdruck-Karten (NVV, Redewendung, Redemittel) haben
+  // KEIN Symbol — der Painter malt nichts, die Textfarbe bleibt neutral.
+  test('Ausdruck: kein Symbol', () {
+    final d = GrammatikonResolver.resolve(
+        {'wortart': 'ausdruck', 'details': <String, dynamic>{'typ': 'redewendung'}});
+    expect(d.shape, GrammatikonDescriptor.keinSymbol);
+  });
 }

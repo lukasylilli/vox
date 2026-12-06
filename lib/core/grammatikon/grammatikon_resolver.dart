@@ -30,6 +30,9 @@ class GrammatikonContext {
 /// Ergebnis des Resolvers: alles, was der Painter zum Zeichnen braucht.
 /// shape/fuellung/marker/innen sind Enum-Strings aus GrammatikonSpec.
 class GrammatikonDescriptor {
+  /// Form ohne Zeichnung: der Painter malt nichts (Ausdruck-Karten).
+  static const keinSymbol = 'keins';
+
   final String shape; // z. B. 'quadrat', 'raute', 'kapsel', 'blob_wellig'
   final String fuellung; // 'voll'|'hohl'|'halb_unten'|'streifen_vertikal'|'streifen_diagonal'|'doppel_voll'|'doppel_hohl'
   final Color color; // Genus-/Verb-Farbe
@@ -198,6 +201,12 @@ class GrammatikonResolver {
 
       case 'partikel':
         return GrammatikonDescriptor(shape: 'stern', fuellung: 'voll', color: kontur);
+
+      // Ausdruck (NVV, Redewendung, Redemittel — Lukas 2026-12-06): KEIN
+      // Symbol («kein Symbol ist besser als ein falsches»); Textfarbe neutral.
+      case 'ausdruck':
+        return GrammatikonDescriptor(
+            shape: GrammatikonDescriptor.keinSymbol, fuellung: 'hohl', color: kontur);
 
       default:
         return GrammatikonDescriptor(shape: 'kreis', fuellung: 'hohl', color: GrammatikonSpec.verb);
