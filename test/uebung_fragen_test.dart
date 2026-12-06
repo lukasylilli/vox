@@ -88,4 +88,20 @@ void main() {
     expect(uebungPasst(uebungPraeposition, {'id': 'x', 'wortart': 'verb'}, byId),
         isFalse);
   });
+
+  test('Lücke: Satz der Karte, andere Form gezeigt, Wort genau wie im Satz', () {
+    final mitLuecke = {
+      ...nomen,
+      'luecke': {'satz': 'Die ___ über das Geschenk war riesig.', 'antwort': 'Freude'},
+    };
+    final b = {...byId, 'nomen_freude_ueber': mitLuecke};
+    expect(uebungPasst(uebungFamilieLuecke, mitLuecke, b), isTrue);
+    expect(uebungPasst(uebungFamilieLuecke, nomen, byId), isFalse);
+    final f = uebungFrage(uebungFamilieLuecke, mitLuecke, b,
+        schreiben: true, zufall: Random(2))!;
+    expect(f.frage, contains('Die ___ über das Geschenk war riesig.'));
+    expect(f.frage, contains('Nomen'));
+    expect(f.richtig('Freude'), isTrue);
+    expect(f.richtig('freude'), isFalse);
+  });
 }

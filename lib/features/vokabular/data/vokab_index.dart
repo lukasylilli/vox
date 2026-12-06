@@ -140,6 +140,8 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
     // Regel 28: Lernkarte vorne nur das Wort ohne Präposition (+ Hinweis).
     if (karte['praep_karte'] is Map) 'praep_karte': karte['praep_karte'],
     if (karte['hinweis_vorne'] is Map) 'hinweis_vorne': karte['hinweis_vorne'],
+    // Übung 5 (Lukas 2026-12-06): ein Deck-Satz mit Lücke für das Wort.
+    'luecke': ?vokabLueckeAusKarte(karte),
     // Zusammenfassungskarte: Formen/Präpositionen für Liste und Lernkarte.
     if (karte['wortart'] == 'zusammenfassung')
       'zusammenfassung': {
@@ -147,6 +149,73 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
           if (details[f] != null) f: details[f],
       },
   };
+}
+
+/// Übung «Lücke im Satz» (X.5, Lukas 2026-12-06): aus einem Satz der Karte
+/// — zuerst die Deck-Sätze, dann Muster-Beispiele, dann die Beispiele —
+/// der erste, in dem das Wort der Präpositionskarte als ganzes Wort steht
+/// (Verb: auch eine Form aus der Konjugation). `satz` hat «___» statt des
+/// Worts, `antwort` ist das Wort genau wie im Satz. Sonst null.
+Map<String, dynamic>? vokabLueckeAusKarte(Map<String, dynamic> karte) {
+  final pk = karte['praep_karte'];
+  if (pk is! Map || pk['ohne_praeposition'] is! String) return null;
+  final ohne = (pk['ohne_praeposition'] as String)
+      .replaceFirst(RegExp(r'^(sich|der|die|das) '), '')
+      .trim();
+  if (ohne.isEmpty || ohne.contains(' ')) return null;
+  final details = (karte['details'] as Map?) ?? const {};
+  final formen = <String>{ohne};
+  if (karte['wortart'] == 'verb') {
+    final konj = details['konjugation'];
+    if (konj is Map) {
+      for (final teil in const ['praesens', 'praeteritum']) {
+        final t = konj[teil];
+        if (t is Map) {
+          for (final v in t.values) {
+            if (v is String && v.trim().isNotEmpty) {
+              formen.add(v.trim().split(RegExp(r'\s+')).first);
+            }
+          }
+        }
+      }
+    }
+    final st = details['stammformen'];
+    if (st is Map && st['partizip2'] is String) formen.add(st['partizip2'] as String);
+  }
+  final saetze = <Map>[
+    for (final w in (karte['weitere_beispiele'] as List?) ?? const [])
+      if (w is Map) w,
+    for (final feld in const ['rektion', 'mit_praeposition'])
+      for (final m in (details[feld] as List?) ?? const [])
+        if (m is Map && m['beispiel'] is String)
+          {'satz': m['beispiel'], 'uebersetzung': m['uebersetzung']},
+    for (final b in (karte['beispiele'] as List?) ?? const [])
+      if (b is Map) b,
+  ];
+  final praep = pk['praeposition'];
+  for (final s in saetze) {
+    final satz = s['satz'];
+    if (satz is! String || praep is! String) continue;
+    // Nur Sätze mit der Präposition dieser Karte (sonst passt der Satz zu
+    // einer Schwesterkarte).
+    if (!RegExp('(^|[^\\p{L}])${RegExp.escape(praep)}(?=[^\\p{L}]|\$)',
+            caseSensitive: false, unicode: true)
+        .hasMatch(satz)) {
+      continue;
+    }
+    for (final f in formen) {
+      final m = RegExp('(?<![\\p{L}])${RegExp.escape(f)}(?![\\p{L}])',
+              unicode: true)
+          .firstMatch(satz);
+      if (m == null) continue;
+      return {
+        'satz': satz.replaceRange(m.start, m.end, '___'),
+        'antwort': m.group(0),
+        if (s['uebersetzung'] is Map) 'uebersetzung': s['uebersetzung'],
+      };
+    }
+  }
+  return null;
 }
 
 /// Wird geworfen, wenn aus den Karten kein verlässlicher Index entsteht.

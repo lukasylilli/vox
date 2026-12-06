@@ -6,7 +6,8 @@
 //          · praep_fragewort     Fragewort für Sache / Person
 //          · familie_formen      eine Form gezeigt, eine andere gefragt
 //            (Fortschritt auf der GEFRAGTEN Karte — Entscheidung 6)
-//          · familie_luecke      dieselbe Frage als Lücke im Satz (Stufe c)
+//          · familie_luecke      dieselbe Frage als Lücke in einem Satz
+//            der Karte (Index-Feld `luecke`, vokab_index.dart)
 //          Jede Übung hat ihren eigenen Leitner-Stand (Prinzip 6).
 //          Schachtel 1–2 ⇒ Auswahl, ab 3 ⇒ Schreiben (Entscheidung 2);
 //          Schreiben wird GENAU verglichen (Entscheidung 5).
@@ -21,12 +22,13 @@ const uebungFragewort = 'praep_fragewort';
 const uebungFamilieFormen = 'familie_formen';
 const uebungFamilieLuecke = 'familie_luecke';
 
-/// Die neuen Übungen in Anzeigereihenfolge (die Lücke folgt in Stufe c).
+/// Die neuen Übungen in Anzeigereihenfolge.
 const uebungenNeu = [
   uebungPraeposition,
   uebungKasus,
   uebungFragewort,
   uebungFamilieFormen,
+  uebungFamilieLuecke,
 ];
 
 /// Häufige feste Präpositionen — Ablenker für die Auswahl.
@@ -108,6 +110,8 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
     uebungKasus => pk['kasus'] == 'akkusativ' || pk['kasus'] == 'dativ',
     uebungFragewort => pk['frage_sache'] is String,
     uebungFamilieFormen => _geschwister(e, byId).isNotEmpty,
+    uebungFamilieLuecke =>
+      e['luecke'] is Map && _geschwister(e, byId).isNotEmpty,
     _ => false,
   };
 }
@@ -210,6 +214,29 @@ UebungFrage? uebungFrage(
         wortId: id,
         uebung: uebung,
         frage: '${gez['wort']}  ⇒  ${_artName[art]} ?',
+        hinweis: {'fa': _artFa[art]!, 'en': _artName[art]!},
+        antwort: antwort,
+        gezeigt: gez['id'] as String,
+        optionen:
+            schreiben ? const [] : _mitAblenkern(antwort, ablenker, const {}, r),
+      );
+    case uebungFamilieLuecke:
+      // Dieselbe Frage wie familie_formen, aber als Lücke in einem Satz
+      // der Karte (vokabLueckeAusKarte): gezeigt die andere Form, gesucht
+      // das Wort im Satz, genau wie dort geschrieben.
+      final gez = (_geschwister(e, byId)..shuffle(r)).first;
+      final art = e['wortart'] as String;
+      final l = (e['luecke'] as Map).cast<String, dynamic>();
+      final antwort = l['antwort'] as String;
+      final ablenker = {
+        for (final p in pool)
+          if (p['wortart'] == art && p['luecke'] is Map)
+            (p['luecke'] as Map)['antwort'] as String,
+      };
+      return UebungFrage(
+        wortId: id,
+        uebung: uebung,
+        frage: '${gez['wort']}  ⇒  ${_artName[art]}\n\n${l['satz']}',
         hinweis: {'fa': _artFa[art]!, 'en': _artName[art]!},
         antwort: antwort,
         gezeigt: gez['id'] as String,

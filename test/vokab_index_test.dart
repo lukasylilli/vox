@@ -334,6 +334,57 @@ void main() {
     });
   });
 
+  // Übung 5 (Lukas 2026-12-06): Lücke aus einem Satz der Karte.
+  group('Lücke im Satz (Übung 5)', () {
+    Map<String, dynamic> k(Map<String, dynamic> extra) => {
+          'id': 'nomen_freude_ueber',
+          'wort': 'die Freude über',
+          'wortart': 'nomen',
+          'praep_karte': {
+            'praeposition': 'über',
+            'kasus': 'akkusativ',
+            'ohne_praeposition': 'die Freude'
+          },
+          ...extra,
+        };
+    test('Deck-Satz mit Wort und Präposition ⇒ Lücke', () {
+      final l = vokabLueckeAusKarte(k({
+        'weitere_beispiele': [
+          {'satz': 'Freudestrahlend kam sie.'},
+          {'satz': 'Die Freude über das Geschenk war riesig.'},
+        ],
+      }))!;
+      expect(l['satz'], 'Die ___ über das Geschenk war riesig.');
+      expect(l['antwort'], 'Freude');
+    });
+    test('Verb: konjugierte Form wird gefunden', () {
+      final l = vokabLueckeAusKarte({
+        'wortart': 'verb',
+        'wort': 'sich freuen auf',
+        'praep_karte': {
+          'praeposition': 'auf',
+          'kasus': 'akkusativ',
+          'ohne_praeposition': 'sich freuen'
+        },
+        'details': {
+          'konjugation': {
+            'praesens': {'ich': 'freue', 'er_sie_es': 'freut'}
+          }
+        },
+        'beispiele': [
+          {'satz': 'Sie freut sich auf den Urlaub.'}
+        ],
+      })!;
+      expect(l['antwort'], 'freut');
+      expect(l['satz'], 'Sie ___ sich auf den Urlaub.');
+    });
+    test('ohne passenden Satz oder ohne Präpositionskarte ⇒ null', () {
+      expect(vokabLueckeAusKarte(k({'beispiele': [{'satz': 'Freude!'}]})), isNull);
+      expect(vokabLueckeAusKarte({'wortart': 'nomen', 'wort': 'die Freude'}),
+          isNull);
+    });
+  });
+
   group('Echte Karten (assets/vocab/)', () {
     test('Symbol und Farbe aus dem Index = aus der vollen Karte', () {
       final karten = echteKarten();
