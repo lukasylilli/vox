@@ -1,6 +1,7 @@
 // FILE: lib/features/praepositionen/screens/praep_cluster_detail_screen.dart
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/constants/vox_colors.dart';
@@ -11,6 +12,8 @@ import '../controllers/praepositionen_controller.dart';
 import '../models/praep_cluster.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/deutsch_text.dart';
+import '../../../core/constants/app_routes.dart';
+import '../../vokabular/controllers/vokabular_controller.dart';
 
 class PraepClusterDetailScreen extends ConsumerWidget {
   const PraepClusterDetailScreen({super.key, required this.clusterId});
@@ -19,6 +22,10 @@ class PraepClusterDetailScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final allAsync = ref.watch(praepClusterProvider);
+    // Wortkarten, die es gibt (Schritt 4b): nur sie werden verlinkt.
+    final kartenIds =
+        ref.watch(vokabIndexByIdProvider).asData?.value.keys.toSet() ??
+            const <String>{};
 
     return allAsync.when(
       loading: () => const Scaffold(body: VoxLoadingWidget()),
@@ -34,6 +41,7 @@ class PraepClusterDetailScreen extends ConsumerWidget {
           appBar: AppBar(title: Text(AppL10n.meaning(context, fa: cluster.meaningFa, en: cluster.meaningEn))),
           body: _DetailBody(
             cluster: cluster,
+            kartenIds: kartenIds,
             onPrev : idx > 0
                 ? () => Navigator.of(context).pushReplacement(
                       MaterialPageRoute(
@@ -60,10 +68,12 @@ class PraepClusterDetailScreen extends ConsumerWidget {
 class _DetailBody extends StatelessWidget {
   const _DetailBody({
     required this.cluster,
+    this.kartenIds = const {},
     this.onPrev,
     this.onNext,
   });
   final PraepCluster  cluster;
+  final Set<String>   kartenIds;
   final VoidCallback? onPrev, onNext;
 
   @override
@@ -109,7 +119,11 @@ class _DetailBody extends StatelessWidget {
                 Text(AppL10n.t(context, 'family_members'),
                     style: Theme.of(context).textTheme.titleSmall),
                 const SizedBox(height: AppSizes.sm),
-                ...c.members.map((m) => _MemberRow(member: m, scheme: scheme)),
+                ...c.members.map((m) => _MemberRow(
+                      member: m,
+                      scheme: scheme,
+                      hatKarte: kartenIds.contains(m.vokabKartenId),
+                    )),
               ],
             ),
           ),
@@ -166,9 +180,17 @@ class _DetailBody extends StatelessWidget {
 // ─── Member row ───────────────────────────────────────────────────────────────
 
 class _MemberRow extends StatelessWidget {
-  const _MemberRow({required this.member, required this.scheme});
+  const _MemberRow({
+    required this.member,
+    required this.scheme,
+    this.hatKarte = false,
+  });
   final PraepMember member;
   final ColorScheme scheme;
+
+  /// Es gibt eine Wortkarte ⇒ Zeile antippbar ⇒ ganze Wortseite (R-2.2:
+  /// keine zweite Detailseite im Deck; Inhalt der Zeile bleibt unverändert).
+  final bool hatKarte;
 
   static IconData _iconFor(String wc) => switch (wc) {
         'verb'      => Icons.play_arrow_rounded,
@@ -179,7 +201,7 @@ class _MemberRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Padding(
+    final zeile = Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: Row(
         children: [
@@ -214,8 +236,18 @@ class _MemberRow extends StatelessWidget {
               child  : Icon(Icons.info_outline_rounded,
                   size: 16, color: scheme.onSurfaceVariant),
             ),
+          if (hatKarte)
+            Icon(Icons.chevron_right_rounded,
+                size: 20, color: scheme.onSurfaceVariant),
         ],
       ),
+    );
+    if (!hatKarte) return zeile;
+    return InkWell(
+      borderRadius: BorderRadius.circular(8),
+      onTap: () =>
+          context.push(AppRoutes.vokabularWort(member.vokabKartenId)),
+      child: zeile,
     );
   }
 }

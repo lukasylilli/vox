@@ -1,5 +1,6 @@
 // FILE: lib/features/praepositionen/models/praep_cluster.dart
 import 'package:flutter/foundation.dart';
+import '../../vokabular/data/vokab_schema.dart';
 
 @immutable
 class PraepMember {
@@ -24,6 +25,17 @@ class PraepMember {
   final String preposition;
   final String grammaticalCase;
   final String note;
+
+  /// id der Wortkarte (R-2.2 / Wortschatz Schritt 4b, Lukas 2026-12-06):
+  /// nur über [vokabId] — «sich …» ohne Pronomen, weil Karten das Verb ohne
+  /// «sich» speichern. Ob es die Karte gibt, prüft der Aufrufer im Index
+  /// (keine Karte ⇒ kein Link, nie ein kaputter).
+  String get vokabKartenId {
+    const wortart = {'verb': 'verb', 'adjective': 'adjektiv', 'noun': 'nomen'};
+    final l = lemma.trim();
+    return vokabId(wortart[wordClass] ?? wordClass,
+        l.startsWith('sich ') ? l.substring(5).trim() : l);
+  }
 }
 
 @immutable
