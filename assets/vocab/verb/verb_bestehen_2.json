@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_bestehen_2",
+  "wort": "bestehen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تشکیل شدن (از)",
+      "عبارت بودن (از)"
+    ],
+    "en": [
+      "to consist (of)",
+      "to be made (of)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "bəˈʃteːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das Haus besteht aus Holz.",
+      "uebersetzung": {
+        "fa": "خانه از چوب ساخته شده است.",
+        "en": "The house is made of wood."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Ihre Arbeit besteht vor allem darin, Kunden am Telefon zu beraten.",
+      "uebersetzung": {
+        "fa": "کارش بیشتر عبارت است از مشاوره به مشتری‌ها پشت تلفن.",
+        "en": "Her work consists mainly of advising customers on the phone."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich zusammensetzen",
+      "uebersetzung": {
+        "fa": "تشکیل شدن",
+        "en": "to be composed"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- + stehen (ایستادن)",
+    "en": "be- + stehen (to stand)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "bestehen aus + Dat",
+        "bedeutung": "sich aus etwas zusammensetzen",
+        "beispiel": "Das Dessert besteht aus frischen Früchten.",
+        "uebersetzung": {
+          "fa": "دسر از میوه‌های تازه تهیه شده است.",
+          "en": "The dessert consists of fresh fruits."
+        }
+      },
+      {
+        "muster": "in + Dat bestehen",
+        "bedeutung": "etwas als Inhalt oder Wesen haben",
+        "beispiel": "Das Problem besteht darin, dass wir zu wenig Zeit haben.",
+        "uebersetzung": {
+          "fa": "مشکل این است که وقت خیلی کمی داریم.",
+          "en": "The problem is that we have too little time."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "bestehen",
+      "praeteritum": "bestand",
+      "partizip2": "bestanden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "bestehe",
+        "du": "bestehst",
+        "er_sie_es": "besteht",
+        "wir": "bestehen",
+        "ihr": "besteht",
+        "sie_Sie": "bestehen"
+      },
+      "praeteritum": {
+        "ich": "bestand",
+        "du": "bestandest",
+        "er_sie_es": "bestand",
+        "wir": "bestanden",
+        "ihr": "bestandet",
+        "sie_Sie": "bestanden"
+      },
+      "konjunktiv1": {
+        "ich": "bestehe",
+        "du": "bestehest",
+        "er_sie_es": "bestehe",
+        "wir": "bestehen",
+        "ihr": "bestehet",
+        "sie_Sie": "bestehen"
+      },
+      "konjunktiv2": {
+        "ich": "bestünde",
+        "du": "bestündest",
+        "er_sie_es": "bestünde",
+        "wir": "bestünden",
+        "ihr": "bestündet",
+        "sie_Sie": "bestünden"
+      },
+      "imperativ": {
+        "du": "Besteh!",
+        "ihr": "Besteht!",
+        "Sie": "Bestehen Sie!"
+      }
+    },
+    "partizip1": "bestehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "stehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Material",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ماده",
+          "en": "material"
+        },
+        "id_ref": "nomen_material"
+      },
+      {
+        "wort": "der Teil",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بخش",
+          "en": "part"
+        },
+        "id_ref": "nomen_teil"
+      },
+      {
+        "wort": "das Holz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "چوب",
+          "en": "wood"
+        },
+        "id_ref": "nomen_holz"
+      },
+      {
+        "wort": "die Zutat",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ماده‌ی لازم (آشپزی)",
+          "en": "ingredient"
+        },
+        "id_ref": "nomen_zutat"
+      },
+      {
+        "wort": "der Inhalt",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "محتویات",
+          "en": "contents"
+        },
+        "id_ref": "nomen_inhalt"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

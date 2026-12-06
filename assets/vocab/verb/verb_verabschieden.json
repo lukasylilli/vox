@@ -1,0 +1,195 @@
+{
+  "schema": "3.0",
+  "id": "verb_verabschieden",
+  "wort": "verabschieden",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "خداحافظی کردن",
+      "بدرقه کردن"
+    ],
+    "en": [
+      "to say goodbye",
+      "to see off"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "fɛɐ̯ˈʔapˌʃiːdn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich verabschiede mich jetzt.",
+      "uebersetzung": {
+        "fa": "حالا خداحافظی می‌کنم.",
+        "en": "I'll say goodbye now."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Am Bahnhof verabschiedeten wir unsere Gäste mit einer Umarmung.",
+      "uebersetzung": {
+        "fa": "در ایستگاه مهمان‌هایمان را با در آغوش گرفتن بدرقه کردیم.",
+        "en": "At the station we saw our guests off with a hug."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "unsere Gäste"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "begrüßen",
+      "uebersetzung": {
+        "fa": "خوشامد گفتن",
+        "en": "to greet"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + Abschied (خداحافظی)",
+    "en": "ver- + Abschied (farewell)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich verabschieden von + Dat",
+        "bedeutung": "Abschied nehmen",
+        "beispiel": "Er verabschiedete sich von seinen Kollegen am letzten Arbeitstag.",
+        "uebersetzung": {
+          "fa": "در روز آخر کاری از همکارانش خداحافظی کرد.",
+          "en": "He said goodbye to his colleagues on his last working day."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "verabschieden",
+      "praeteritum": "verabschiedete",
+      "partizip2": "verabschiedet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verabschiede",
+        "du": "verabschiedest",
+        "er_sie_es": "verabschiedet",
+        "wir": "verabschieden",
+        "ihr": "verabschiedet",
+        "sie_Sie": "verabschieden"
+      },
+      "praeteritum": {
+        "ich": "verabschiedete",
+        "du": "verabschiedetest",
+        "er_sie_es": "verabschiedete",
+        "wir": "verabschiedeten",
+        "ihr": "verabschiedetet",
+        "sie_Sie": "verabschiedeten"
+      },
+      "konjunktiv1": {
+        "ich": "verabschiede",
+        "du": "verabschiedest",
+        "er_sie_es": "verabschiede",
+        "wir": "verabschieden",
+        "ihr": "verabschiedet",
+        "sie_Sie": "verabschieden"
+      },
+      "konjunktiv2": {
+        "ich": "verabschiedete",
+        "du": "verabschiedetest",
+        "er_sie_es": "verabschiedete",
+        "wir": "verabschiedeten",
+        "ihr": "verabschiedetet",
+        "sie_Sie": "verabschiedeten"
+      },
+      "imperativ": {
+        "du": "Verabschiede!",
+        "ihr": "Verabschiedet!",
+        "Sie": "Verabschieden Sie!"
+      }
+    },
+    "partizip1": "verabschiedend",
+    "nominalisierung": "die Verabschiedung",
+    "praefix": null,
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Abschied",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خداحافظی، وداع",
+          "en": "farewell"
+        },
+        "id_ref": "nomen_abschied"
+      },
+      {
+        "wort": "die Verabschiedung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "خداحافظی",
+          "en": "farewell"
+        },
+        "id_ref": "nomen_verabschiedung"
+      },
+      {
+        "wort": "die Umarmung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آغوش",
+          "en": "hug"
+        },
+        "id_ref": "nomen_umarmung"
+      },
+      {
+        "wort": "der Bahnhof",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ایستگاه قطار",
+          "en": "railway station"
+        },
+        "id_ref": "nomen_bahnhof"
+      },
+      {
+        "wort": "der Besuch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دیدار",
+          "en": "visit"
+        },
+        "id_ref": "nomen_besuch"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,190 @@
+{
+  "schema": "3.0",
+  "id": "verb_bestehen_3",
+  "wort": "bestehen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "قبول شدن (در امتحان)",
+      "از عهده برآمدن"
+    ],
+    "en": [
+      "to pass (an exam)",
+      "to come through"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Schule",
+    "Bildung"
+  ],
+  "ipa": "bəˈʃteːən",
+  "anmerkung": "Auch: sich bewähren, standhalten («vor jemandem bestehen»).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich habe die Prüfung bestanden!",
+      "uebersetzung": {
+        "fa": "امتحان را قبول شدم!",
+        "en": "I passed the exam!"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Prüfung"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wer den Test nicht besteht, kann ihn im nächsten Monat wiederholen.",
+      "uebersetzung": {
+        "fa": "هر کس این آزمون را قبول نشود، می‌تواند ماه بعد دوباره آن را بدهد.",
+        "en": "Anyone who doesn't pass the test can retake it next month."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Test"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "durchfallen",
+      "uebersetzung": {
+        "fa": "مردود شدن",
+        "en": "to fail"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- + stehen (ایستادن)",
+    "en": "be- + stehen (to stand)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "bestehen",
+      "praeteritum": "bestand",
+      "partizip2": "bestanden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "bestehe",
+        "du": "bestehst",
+        "er_sie_es": "besteht",
+        "wir": "bestehen",
+        "ihr": "besteht",
+        "sie_Sie": "bestehen"
+      },
+      "praeteritum": {
+        "ich": "bestand",
+        "du": "bestandest",
+        "er_sie_es": "bestand",
+        "wir": "bestanden",
+        "ihr": "bestandet",
+        "sie_Sie": "bestanden"
+      },
+      "konjunktiv1": {
+        "ich": "bestehe",
+        "du": "bestehest",
+        "er_sie_es": "bestehe",
+        "wir": "bestehen",
+        "ihr": "bestehet",
+        "sie_Sie": "bestehen"
+      },
+      "konjunktiv2": {
+        "ich": "bestünde",
+        "du": "bestündest",
+        "er_sie_es": "bestünde",
+        "wir": "bestünden",
+        "ihr": "bestündet",
+        "sie_Sie": "bestünden"
+      },
+      "imperativ": {
+        "du": "Besteh!",
+        "ihr": "Besteht!",
+        "Sie": "Bestehen Sie!"
+      }
+    },
+    "partizip1": "bestehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "stehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Test",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "آزمون",
+          "en": "test"
+        },
+        "id_ref": "nomen_test"
+      },
+      {
+        "wort": "das Examen",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "امتحان پایانی",
+          "en": "exam"
+        },
+        "id_ref": "nomen_examen"
+      },
+      {
+        "wort": "die Note",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نمره",
+          "en": "grade"
+        },
+        "id_ref": "nomen_note"
+      },
+      {
+        "wort": "durchfallen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "(در امتحان) رد شدن",
+          "en": "to fail (an exam)"
+        },
+        "id_ref": "verb_durchfallen"
+      },
+      {
+        "wort": "das Zeugnis",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کارنامه",
+          "en": "school report"
+        },
+        "id_ref": "nomen_zeugnis"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

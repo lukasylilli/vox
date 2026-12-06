@@ -1,0 +1,196 @@
+{
+  "schema": "3.0",
+  "id": "verb_verweisen",
+  "wort": "verweisen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "ارجاع دادن",
+      "اشاره کردن"
+    ],
+    "en": [
+      "to refer (to)",
+      "to point (to)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Bildung",
+    "Behörden"
+  ],
+  "ipa": "fɛɐ̯ˈvaɪ̯zn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Text verweist auf Seite 20.",
+      "uebersetzung": {
+        "fa": "متن به صفحه‌ی ۲۰ ارجاع می‌دهد.",
+        "en": "The text refers to page 20."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Am Schalter hat man mich an eine andere Abteilung verwiesen.",
+      "uebersetzung": {
+        "fa": "پشت باجه مرا به بخش دیگری ارجاع دادند.",
+        "en": "At the counter they referred me to another department."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "hinweisen",
+      "uebersetzung": {
+        "fa": "اشاره کردن",
+        "en": "to point out"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + weisen (نشان دادن)",
+    "en": "ver- + weisen (to point)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "verweisen auf + Akk",
+        "bedeutung": "auf etwas hinweisen, Bezug nehmen",
+        "beispiel": "Sie verweisen auf die Studie von letztem Jahr.",
+        "uebersetzung": {
+          "fa": "آن‌ها به آن مطالعه سال گذشته ارجاع می‌دهند.",
+          "en": "They refer to the study from last year."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "verweisen",
+      "praeteritum": "verwies",
+      "partizip2": "verwiesen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verweise",
+        "du": "verweist",
+        "er_sie_es": "verweist",
+        "wir": "verweisen",
+        "ihr": "verweist",
+        "sie_Sie": "verweisen"
+      },
+      "praeteritum": {
+        "ich": "verwies",
+        "du": "verwiesest",
+        "er_sie_es": "verwies",
+        "wir": "verwiesen",
+        "ihr": "verwiest",
+        "sie_Sie": "verwiesen"
+      },
+      "konjunktiv1": {
+        "ich": "verweise",
+        "du": "verweisest",
+        "er_sie_es": "verweise",
+        "wir": "verweisen",
+        "ihr": "verweiset",
+        "sie_Sie": "verweisen"
+      },
+      "konjunktiv2": {
+        "ich": "verwiese",
+        "du": "verwiesest",
+        "er_sie_es": "verwiese",
+        "wir": "verwiesen",
+        "ihr": "verwieset",
+        "sie_Sie": "verwiesen"
+      },
+      "imperativ": {
+        "du": "Verweise!",
+        "ihr": "Verweist!",
+        "Sie": "Verweisen Sie!"
+      }
+    },
+    "partizip1": "verweisend",
+    "nominalisierung": "der Verweis",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "weisen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Verweis",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "ارجاع",
+          "en": "cross-reference"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_verweis_2"
+      },
+      {
+        "wort": "der Hinweis",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اشاره، نکته، تذکر، سرنخ",
+          "en": "hint, note, tip, clue"
+        },
+        "id_ref": "nomen_hinweis"
+      },
+      {
+        "wort": "die Quelle",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "چشمه",
+          "en": "spring"
+        },
+        "id_ref": "nomen_quelle"
+      },
+      {
+        "wort": "die Studie",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "طرح اولیه",
+          "en": "study (art)"
+        },
+        "id_ref": "nomen_studie"
+      },
+      {
+        "wort": "die Abteilung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بخش (در شرکت یا اداره)",
+          "en": "department"
+        },
+        "id_ref": "nomen_abteilung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
