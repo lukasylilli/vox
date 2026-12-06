@@ -163,7 +163,8 @@ void main() {
   group('Regel 22', () {
     test('gültige neue Verbfelder → keine Warnung', () {
       final k = gueltigesVerb();
-      (k['details'] as Map).addAll({
+      k['details'] = <String, dynamic>{...(k['details'] as Map)};
+      (k['details'] as Map).addAll(<String, dynamic>{
         'praefix': {'praefix': 'ab', 'grundverb': 'fahren', 'wechselpraefix': false},
         'verbklasse': 'stark',
         'ablaut': 'a-u-a',
@@ -176,7 +177,8 @@ void main() {
     });
     test('falsche Verbfelder → Warnungen, Karte bleibt ok', () {
       final k = gueltigesVerb();
-      (k['details'] as Map).addAll({
+      k['details'] = <String, dynamic>{...(k['details'] as Map)};
+      (k['details'] as Map).addAll(<String, dynamic>{
         'praefix': 'ab',
         'verbklasse': 'komisch',
         'ablaut': 'trinken',
@@ -192,11 +194,17 @@ void main() {
     });
     test('kasus_rollen: Teil muss im Satz stehen', () {
       final k = gueltigesVerb();
-      (k['beispiele'] as List)[0] = {
-        'niveau': 'A1',
-        'satz': 'Ich lerne Deutsch.',
-        'kasus_rollen': {'akkusativ': ['Deutsch'], 'dativ': ['dir']},
-      };
+      k['beispiele'] = <Map<String, dynamic>>[
+        {
+          'niveau': 'A1',
+          'satz': 'Ich lerne Deutsch.',
+          'kasus_rollen': <String, dynamic>{
+            'akkusativ': ['Deutsch'],
+            'dativ': ['dir'],
+          },
+        },
+        {'niveau': 'B1', 'satz': 'Er lernt jeden Tag.'},
+      ];
       final w = vokabPruefeKarte(k).warnungen.join('\n');
       expect(w, contains('kasus_rollen.dativ «dir»'));
       expect(w, isNot(contains('«Deutsch»')));
