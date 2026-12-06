@@ -1,0 +1,214 @@
+{
+  "schema": "3.0",
+  "id": "verb_sich_berufen_auf",
+  "wort": "sich berufen auf",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "استناد کردن (به)"
+    ],
+    "en": [
+      "to refer (to)",
+      "to invoke",
+      "to cite"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Recht",
+    "Kommunikation"
+  ],
+  "ipa": "bəˈʁuːfn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er beruft sich auf das Gesetz.",
+      "uebersetzung": {
+        "fa": "او به قانون استناد می‌کند.",
+        "en": "He invokes the law."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Journalistin beruft sich auf eine Quelle im Ministerium.",
+      "uebersetzung": {
+        "fa": "خبرنگار به منبعی در وزارتخانه استناد می‌کند.",
+        "en": "The journalist cites a source in the ministry."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich beziehen",
+      "uebersetzung": {
+        "fa": "ارجاع دادن",
+        "en": "to refer"
+      }
+    },
+    {
+      "wort": "ernennen",
+      "uebersetzung": {
+        "fa": "منصوب کردن",
+        "en": "to appoint"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- + rufen (صدا زدن)",
+    "en": "be- + rufen (to call)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich berufen auf + Akk",
+        "bedeutung": "sich zur Begründung auf jemanden oder etwas beziehen",
+        "beispiel": "Er beruft sich auf sein Recht zur freien Meinungsäußerung.",
+        "uebersetzung": {
+          "fa": "او به حق آزادی بیانش استناد می‌کند.",
+          "en": "He invokes his right to freedom of expression."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "berufen",
+      "praeteritum": "berief",
+      "partizip2": "berufen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "berufe",
+        "du": "berufst",
+        "er_sie_es": "beruft",
+        "wir": "berufen",
+        "ihr": "beruft",
+        "sie_Sie": "berufen"
+      },
+      "praeteritum": {
+        "ich": "berief",
+        "du": "beriefst",
+        "er_sie_es": "berief",
+        "wir": "beriefen",
+        "ihr": "berieft",
+        "sie_Sie": "beriefen"
+      },
+      "konjunktiv1": {
+        "ich": "berufe",
+        "du": "berufest",
+        "er_sie_es": "berufe",
+        "wir": "berufen",
+        "ihr": "berufet",
+        "sie_Sie": "berufen"
+      },
+      "konjunktiv2": {
+        "ich": "beriefe",
+        "du": "beriefest",
+        "er_sie_es": "beriefe",
+        "wir": "beriefen",
+        "ihr": "beriefet",
+        "sie_Sie": "beriefen"
+      },
+      "imperativ": {
+        "du": "Berufe!",
+        "ihr": "Beruft!",
+        "Sie": "Berufen Sie!"
+      }
+    },
+    "partizip1": "berufend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "rufen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "u-ie-u",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Recht",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قانون، حقوق (نظام حقوقی)",
+          "en": "law (legal system)"
+        },
+        "id_ref": "nomen_recht"
+      },
+      {
+        "wort": "das Gesetz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قانون",
+          "en": "law"
+        },
+        "id_ref": "nomen_gesetz"
+      },
+      {
+        "wort": "die Quelle",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "چشمه",
+          "en": "spring"
+        },
+        "id_ref": "nomen_quelle"
+      },
+      {
+        "wort": "zitieren",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "نقل قول کردن",
+          "en": "to quote"
+        },
+        "id_ref": "verb_zitieren"
+      },
+      {
+        "wort": "der Verweis",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "ارجاع",
+          "en": "cross-reference"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_verweis_2"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "auf",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "sich berufen"
+  },
+  "mutter": "verb_berufen"
+}

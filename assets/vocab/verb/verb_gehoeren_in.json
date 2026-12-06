@@ -1,0 +1,261 @@
+{
+  "schema": "3.0",
+  "id": "verb_gehoeren_in",
+  "wort": "gehören in",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "باید جایش اینجا باشد / تعلق داشتن به (جایی)",
+      "تعلق داشتن",
+      "مالِ ... بودن"
+    ],
+    "en": [
+      "to belong in / to go in",
+      "to belong to"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ɡəˈhøːʁən",
+  "anmerkung": "Regelmäßig. jemandem gehören = مالِ کسی بودن. Der Besitz ist das Subjekt (Nominativ). Auch: gehören zu + Dat.",
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Wem gehört die Jacke?",
+      "uebersetzung": {
+        "fa": "این ژاکت مال کیست؟",
+        "en": "Who does the jacket belong to?"
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Das Auto gehört meinem Bruder.",
+      "uebersetzung": {
+        "fa": "این ماشین مال برادرم است.",
+        "en": "The car belongs to my brother."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie gehören zu unserer Gruppe.",
+      "uebersetzung": {
+        "fa": "آن‌ها عضو گروه ما هستند.",
+        "en": "They belong to our group."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "با gehören zu (id افزوده) که معنی متفاوتی دارد اشتباه گرفته نشود: gehören zu = عضو/بخشی از چیزی بودن.",
+        "en": "Not to be confused with gehören zu (added entry), which has a different meaning: gehören zu = to be a member or part of something."
+      },
+      "quelle": "verb_praep",
+      "muster": "gehören in + Akk"
+    },
+    {
+      "text": {
+        "fa": "افزوده از منابع. تفاوت با id 23 (gehören in): in = تعلق به یک جای فیزیکی. zu = تعلق به یک گروه.",
+        "en": "Added from supplementary sources. Difference from id 23 (gehören in): in = belonging in a physical place. zu = belonging to a group."
+      },
+      "quelle": "verb_praep",
+      "muster": "gehören zu + Dat"
+    },
+    {
+      "text": {
+        "fa": "عضو گروهی بودن / از دسته‌ای بودن",
+        "en": "being a member of a group / belonging to a category"
+      },
+      "quelle": "praepositionen",
+      "muster": "gehören zu + Dat"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "besitzen",
+      "uebersetzung": {
+        "fa": "دارا بودن (+ Akk)",
+        "en": "to own (+ Akk)"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ge- + hören (شنیدن/متعلق بودن)",
+    "en": "ge- + hören (to hear/belong)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "gehören + Dat",
+        "bedeutung": "jemandem gehören",
+        "beispiel": "Das Buch gehört mir.",
+        "uebersetzung": {
+          "fa": "این کتاب مال من است.",
+          "en": "The book belongs to me."
+        }
+      },
+      {
+        "muster": "gehören zu + Dat",
+        "bedeutung": null,
+        "beispiel": "Diese Mitarbeiterin zählt zu den erfahrensten in unserem Team.",
+        "uebersetzung": {
+          "fa": "این کارمند به عنوان با تجربه‌ترین اعضای تیم ما شناخته می‌شود.",
+          "en": "This employee counts among the most experienced in our team."
+        },
+        "frage_sache": "wozu",
+        "frage_person": "zu wem",
+        "register": "neutral"
+      },
+      {
+        "muster": "gehören in + Akk",
+        "bedeutung": "an einen bestimmten Ort gehören",
+        "beispiel": "Flaschen gehören in den Glascontainer.",
+        "uebersetzung": {
+          "fa": "بطری‌ها باید در ظرف شیشه‌ای قرار گیرند.",
+          "en": "Bottles belong in the glass container."
+        },
+        "frage_sache": "worein",
+        "frage_person": "in wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "gehören",
+      "praeteritum": "gehörte",
+      "partizip2": "gehört"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gehöre",
+        "du": "gehörst",
+        "er_sie_es": "gehört",
+        "wir": "gehören",
+        "ihr": "gehört",
+        "sie_Sie": "gehören"
+      },
+      "praeteritum": {
+        "ich": "gehörte",
+        "du": "gehörtest",
+        "er_sie_es": "gehörte",
+        "wir": "gehörten",
+        "ihr": "gehörtet",
+        "sie_Sie": "gehörten"
+      },
+      "konjunktiv1": {
+        "ich": "gehöre",
+        "du": "gehörest",
+        "er_sie_es": "gehöre",
+        "wir": "gehören",
+        "ihr": "gehöret",
+        "sie_Sie": "gehören"
+      },
+      "konjunktiv2": {
+        "ich": "gehörte",
+        "du": "gehörtest",
+        "er_sie_es": "gehörte",
+        "wir": "gehörten",
+        "ihr": "gehörtet",
+        "sie_Sie": "gehörten"
+      },
+      "imperativ": {
+        "du": "Gehöre!",
+        "ihr": "Gehört!",
+        "Sie": "Gehören Sie!"
+      }
+    },
+    "partizip1": "gehörend",
+    "nominalisierung": null
+  },
+  "wortnetz": {
+    "grundwort": "gehören",
+    "woerter": [
+      {
+        "wort": "besitzen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دارا بودن",
+          "en": "to own"
+        },
+        "id_ref": "verb_besitzen"
+      },
+      {
+        "wort": "der Besitzer",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مالک",
+          "en": "owner"
+        },
+        "id_ref": "nomen_besitzer"
+      },
+      {
+        "wort": "das Eigentum",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مالکیت، دارایی",
+          "en": "property"
+        },
+        "id_ref": "nomen_eigentum"
+      },
+      {
+        "wort": "haben",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "داشتن",
+          "en": "to have"
+        },
+        "id_ref": "verb_haben"
+      },
+      {
+        "wort": "mieten",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اجاره کردن",
+          "en": "to rent"
+        },
+        "id_ref": "verb_mieten"
+      }
+    ]
+  },
+  "kasus_beispiele": [
+    {
+      "satz": "Wem gehört die Jacke?",
+      "dativ": [
+        "Wem"
+      ],
+      "akkusativ": [],
+      "uebersetzung": {
+        "fa": "این ژاکت مال کیست؟",
+        "en": "Who does the jacket belong to?"
+      }
+    }
+  ],
+  "box": 1,
+  "nextReviewDate": null,
+  "homograph": null,
+  "praep_karte": {
+    "praeposition": "in",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "gehören"
+  },
+  "hinweis_vorne": {
+    "fa": "جای یک چیز",
+    "en": "where something belongs (place)"
+  },
+  "mutter": "verb_gehoeren"
+}

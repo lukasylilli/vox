@@ -1,0 +1,164 @@
+{
+  "schema": "3.0",
+  "id": "adjektiv_abhaengig_von",
+  "wort": "abhängig von",
+  "homograph": null,
+  "wortart": "adjektiv",
+  "uebersetzung": {
+    "fa": [
+      "وابسته (به شرایط)",
+      "بسته به"
+    ],
+    "en": [
+      "dependent (on)",
+      "depending (on)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈaphɛŋɪç",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das ist vom Wetter abhängig.",
+      "uebersetzung": {
+        "fa": "این بستگی به هوا دارد.",
+        "en": "That depends on the weather."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Ob wir am Wochenende fahren, ist davon abhängig, wie viel Geld wir dann noch haben.",
+      "uebersetzung": {
+        "fa": "این‌که آخر هفته برویم یا نه، بستگی دارد به این‌که آن موقع چقدر پول داشته باشیم.",
+        "en": "Whether we go at the weekend depends on how much money we still have then."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie ist finanziell sehr von ihrem Ehemann abhängig.",
+      "uebersetzung": {
+        "fa": "او مالی به شدت به شوهرش وابسته است.",
+        "en": "She is financially very dependent on her husband."
+      },
+      "quelle": "praepositionen"
+    },
+    {
+      "satz": "Viele Studenten sind finanziell von ihren Eltern abhängig.",
+      "uebersetzung": {
+        "fa": "خیلی از دانشجوها از نظر مالی به والدینشان وابسته‌اند.",
+        "en": "Many students are financially dependent on their parents."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "bedingt",
+      "uebersetzung": {
+        "fa": "مشروط",
+        "en": "conditional"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (از) + hängen (آویزان بودن) + -ig",
+    "en": "ab- (from) + hängen (to hang) + -ig"
+  },
+  "details": {
+    "steigerung": {
+      "positiv": "abhängig",
+      "komparativ": "abhängiger",
+      "superlativ": "am abhängigsten"
+    },
+    "steigerung_regelmaessig": true,
+    "gebrauch": "praedikativ",
+    "mit_praeposition": [
+      {
+        "muster": "abhängig von + Dat",
+        "beispiel": "Die Kinder sind finanziell von ihren Eltern abhängig.",
+        "uebersetzung": {
+          "fa": "بچه‌ها از نظر مالی به پدر و مادرشان وابسته‌اند.",
+          "en": "The children are financially dependent on their parents."
+        }
+      }
+    ],
+    "deklinationsbeispiele": [
+      "ein abhängiger Nebensatz"
+    ],
+    "gegensatzpaar": "abhängig ↔ unabhängig"
+  },
+  "wortnetz": {
+    "grundwort": "hängen",
+    "woerter": [
+      {
+        "wort": "abhängen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بستگی داشتن",
+          "en": "to depend"
+        },
+        "id_ref": "verb_abhaengen"
+      },
+      {
+        "wort": "der Wetterbericht",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "گزارش هواشناسی",
+          "en": "weather report"
+        },
+        "id_ref": "nomen_wetterbericht"
+      },
+      {
+        "wort": "die Bedingung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شرط",
+          "en": "condition"
+        },
+        "id_ref": "nomen_bedingung"
+      },
+      {
+        "wort": "richtungsabhängig",
+        "wortart": "adjektiv",
+        "niveau": "C2",
+        "uebersetzung": {
+          "fa": "وابسته به جهت",
+          "en": "directional"
+        },
+        "id_ref": "adjektiv_richtungsabhaengig"
+      },
+      {
+        "wort": "die Voraussetzung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پیش‌شرط",
+          "en": "requirement"
+        },
+        "id_ref": "nomen_voraussetzung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "von",
+    "kasus": "dativ",
+    "ohne_praeposition": "abhängig"
+  },
+  "mutter": "verb_abhaengen"
+}

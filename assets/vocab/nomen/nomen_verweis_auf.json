@@ -1,0 +1,182 @@
+{
+  "schema": "3.0",
+  "id": "nomen_verweis_auf",
+  "wort": "der Verweis auf",
+  "homograph": null,
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "ارجاع"
+    ],
+    "en": [
+      "cross-reference",
+      "reference"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Medien",
+    "Wissenschaft"
+  ],
+  "ipa": "fɛɐ̯ˈvaɪ̯s",
+  "anmerkung": "Hinweis in einem Text auf eine andere Stelle, die man nachlesen soll: »ein Verweis auf Seite 12«.",
+  "berufe": [
+    "kinder_bildung"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Der Verweis führt zu Seite zehn.",
+      "uebersetzung": {
+        "fa": "این ارجاع به صفحه‌ی ده می‌رود.",
+        "en": "The reference leads to page ten."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "In der Arbeit fehlt bei mehreren Zitaten der Verweis auf die Quelle.",
+      "uebersetzung": {
+        "fa": "در این پایان‌نامه برای چند نقل‌قول ارجاع به منبع نیامده است.",
+        "en": "In the paper several quotations lack a reference to the source."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Verweis auf die Quelle fehlt in dem Text.",
+      "uebersetzung": {
+        "fa": "ارجاع به منبع در متن نیامده است.",
+        "en": "The reference to the source is missing in the text."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "der Hinweis",
+      "uebersetzung": {
+        "fa": "اشاره، راهنما",
+        "en": "pointer"
+      }
+    },
+    {
+      "wort": "der Tadel",
+      "uebersetzung": {
+        "fa": "سرزنش",
+        "en": "reprimand"
+      }
+    },
+    {
+      "wort": "die Rüge",
+      "uebersetzung": {
+        "fa": "توبیخ",
+        "en": "rebuke"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "das Lob",
+      "uebersetzung": {
+        "fa": "تحسین",
+        "en": "praise"
+      }
+    }
+  ],
+  "komposita": [
+    {
+      "wort": "der Querverweis",
+      "uebersetzung": {
+        "fa": "ارجاع متقابل",
+        "en": "cross-reference"
+      }
+    }
+  ],
+  "etymologie": {
+    "fa": "verweisen (سرزنش کردن؛ ارجاع دادن)",
+    "en": "verweisen (to reprimand; to refer)"
+  },
+  "details": {
+    "genus": "der",
+    "plural": "die Verweise",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "der Verweis auf + Akk",
+        "beispiel": "Der Text enthält einen Verweis auf ein anderes Kapitel.",
+        "uebersetzung": {
+          "fa": "متن یک ارجاع به فصل دیگری دارد.",
+          "en": "The text contains a reference to another chapter."
+        }
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Buch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کتاب",
+          "en": "book"
+        },
+        "id_ref": "nomen_buch"
+      },
+      {
+        "wort": "das Kapitel",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فصل (کتاب)",
+          "en": "chapter"
+        },
+        "id_ref": "nomen_kapitel"
+      },
+      {
+        "wort": "die Literatur",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "ادبیات",
+          "en": "literature"
+        },
+        "id_ref": "nomen_literatur"
+      },
+      {
+        "wort": "der Hinweis",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اشاره، نکته، تذکر، سرنخ",
+          "en": "hint, note, tip, clue"
+        },
+        "id_ref": "nomen_hinweis"
+      },
+      {
+        "wort": "das Zitat",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "نقل‌قول",
+          "en": "quotation"
+        },
+        "id_ref": "nomen_zitat"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "auf",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "der Verweis"
+  },
+  "mutter": "verb_verweisen"
+}

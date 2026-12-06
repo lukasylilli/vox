@@ -1,0 +1,222 @@
+{
+  "schema": "3.0",
+  "id": "verb_helfen_bei",
+  "wort": "helfen bei",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "کمک کردن در",
+      "کمک کردن"
+    ],
+    "en": [
+      "to help with",
+      "to help"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈhɛlfn̩",
+  "anmerkung": "Unregelmäßig (e→i: du hilfst, er hilft; half, geholfen). helfen + Dat! Das Synonym unterstützen dagegen + Akk. helfen bei + Dat.",
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Kann ich Ihnen helfen?",
+      "uebersetzung": {
+        "fa": "می‌توانم به شما کمک کنم؟",
+        "en": "Can I help you?"
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Mein Nachbar hat mir beim Umzug geholfen.",
+      "uebersetzung": {
+        "fa": "همسایه‌ام در اسباب‌کشی به من کمک کرد.",
+        "en": "My neighbour helped me with the move."
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "افزوده از منابع. فعل بی‌قاعده: half / geholfen. شخص در Dativ: jdm. bei etw. helfen.",
+        "en": "Added from supplementary sources. Irregular verb: half / geholfen. The person is dative: jdm. bei etw. helfen."
+      },
+      "quelle": "verb_praep",
+      "muster": "helfen bei + Dat"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "unterstützen",
+      "uebersetzung": {
+        "fa": "حمایت کردن (+ Akk)",
+        "en": "to support (+ Akk)"
+      }
+    },
+    {
+      "wort": "beistehen",
+      "uebersetzung": {
+        "fa": "یاری رساندن",
+        "en": "to stand by"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "helfen + Dat",
+        "bedeutung": "jemandem helfen",
+        "beispiel": "Ich helfe dir gern.",
+        "uebersetzung": {
+          "fa": "با کمال میل به تو کمک می‌کنم.",
+          "en": "I'm happy to help you."
+        }
+      },
+      {
+        "muster": "helfen bei + Dat",
+        "bedeutung": "bei einer Tätigkeit unterstützen",
+        "beispiel": "Kannst du mir bei den Hausaufgaben helfen?",
+        "uebersetzung": {
+          "fa": "می‌توانی در تکلیف‌هایم کمک کنی؟",
+          "en": "Can you help me with my homework?"
+        },
+        "frage_sache": "wobei",
+        "frage_person": "bei wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "helfen",
+      "praeteritum": "half",
+      "partizip2": "geholfen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "helfe",
+        "du": "hilfst",
+        "er_sie_es": "hilft",
+        "wir": "helfen",
+        "ihr": "helft",
+        "sie_Sie": "helfen"
+      },
+      "praeteritum": {
+        "ich": "half",
+        "du": "halfst",
+        "er_sie_es": "half",
+        "wir": "halfen",
+        "ihr": "halft",
+        "sie_Sie": "halfen"
+      },
+      "konjunktiv1": {
+        "ich": "helfe",
+        "du": "helfest",
+        "er_sie_es": "helfe",
+        "wir": "helfen",
+        "ihr": "helfet",
+        "sie_Sie": "helfen"
+      },
+      "konjunktiv2": {
+        "ich": "hülfe",
+        "du": "hülfest",
+        "er_sie_es": "hülfe",
+        "wir": "hülfen",
+        "ihr": "hülfet",
+        "sie_Sie": "hülfen"
+      },
+      "imperativ": {
+        "du": "Hilf!",
+        "ihr": "Helft!",
+        "Sie": "Helfen Sie!"
+      }
+    },
+    "partizip1": "helfend",
+    "nominalisierung": "die Hilfe"
+  },
+  "wortnetz": {
+    "grundwort": "helfen",
+    "woerter": [
+      {
+        "wort": "die Hilfe",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کمک",
+          "en": "help"
+        },
+        "id_ref": "nomen_hilfe"
+      },
+      {
+        "wort": "unterstützen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حمایت کردن",
+          "en": "to support"
+        },
+        "id_ref": "verb_unterstuetzen"
+      },
+      {
+        "wort": "der Helfer",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "یاری‌گر",
+          "en": "helper"
+        },
+        "id_ref": "nomen_helfer"
+      },
+      {
+        "wort": "retten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "نجات دادن",
+          "en": "to rescue"
+        },
+        "id_ref": "verb_retten"
+      },
+      {
+        "wort": "nützlich",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مفید",
+          "en": "useful"
+        },
+        "id_ref": "adjektiv_nuetzlich"
+      }
+    ]
+  },
+  "kasus_beispiele": [
+    {
+      "satz": "Kann ich Ihnen helfen?",
+      "dativ": [
+        "Ihnen"
+      ],
+      "akkusativ": [],
+      "uebersetzung": {
+        "fa": "می‌توانم به شما کمک کنم؟",
+        "en": "Can I help you?"
+      }
+    }
+  ],
+  "box": 1,
+  "nextReviewDate": null,
+  "homograph": null,
+  "praep_karte": {
+    "praeposition": "bei",
+    "kasus": "dativ",
+    "ohne_praeposition": "helfen"
+  },
+  "mutter": "verb_helfen"
+}

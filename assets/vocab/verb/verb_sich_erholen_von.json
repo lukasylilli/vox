@@ -1,0 +1,220 @@
+{
+  "schema": "3.0",
+  "id": "verb_sich_erholen_von",
+  "wort": "sich erholen von",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "استراحت کردن",
+      "بهبود یافتن",
+      "سرحال آمدن"
+    ],
+    "en": [
+      "to recover",
+      "to rest",
+      "to recuperate"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gesundheit",
+    "Freizeit"
+  ],
+  "ipa": "ɛɐ̯ˈhoːlən",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Im Urlaub erhole ich mich.",
+      "uebersetzung": {
+        "fa": "در مرخصی استراحت می‌کنم.",
+        "en": "I relax on holiday."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Nach der Operation hat er sich schneller erholt, als die Ärzte erwartet hatten.",
+      "uebersetzung": {
+        "fa": "بعد از عمل سریع‌تر از آنچه پزشکان انتظار داشتند بهبود یافت.",
+        "en": "After the operation he recovered faster than the doctors had expected."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "بهبود از بیماری",
+        "en": "recovering from an illness"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich erholen von + Dat"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich ausruhen",
+      "uebersetzung": {
+        "fa": "استراحت کردن",
+        "en": "to rest"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- + holen (آوردن)",
+    "en": "er- + holen (to fetch)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich erholen von + Dat",
+        "bedeutung": "wieder zu Kräften kommen",
+        "beispiel": "Nach der Grippe hat er sich gut erholt.",
+        "uebersetzung": {
+          "fa": "او پس از آنفلوانزا بهبود خوبی پیدا کرد.",
+          "en": "He recovered well after the flu."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "erholen",
+      "praeteritum": "erholte",
+      "partizip2": "erholt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "erhole",
+        "du": "erholst",
+        "er_sie_es": "erholt",
+        "wir": "erholen",
+        "ihr": "erholt",
+        "sie_Sie": "erholen"
+      },
+      "praeteritum": {
+        "ich": "erholte",
+        "du": "erholtest",
+        "er_sie_es": "erholte",
+        "wir": "erholten",
+        "ihr": "erholtet",
+        "sie_Sie": "erholten"
+      },
+      "konjunktiv1": {
+        "ich": "erhole",
+        "du": "erholest",
+        "er_sie_es": "erhole",
+        "wir": "erholen",
+        "ihr": "erholet",
+        "sie_Sie": "erholen"
+      },
+      "konjunktiv2": {
+        "ich": "erholte",
+        "du": "erholtest",
+        "er_sie_es": "erholte",
+        "wir": "erholten",
+        "ihr": "erholtet",
+        "sie_Sie": "erholten"
+      },
+      "imperativ": {
+        "du": "Erhol!",
+        "ihr": "Erholt!",
+        "Sie": "Erholen Sie!"
+      }
+    },
+    "partizip1": "erholend",
+    "nominalisierung": "die Erholung",
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "holen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Erholung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "استراحت",
+          "en": "rest"
+        },
+        "id_ref": "nomen_erholung"
+      },
+      {
+        "wort": "erholt",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "سرحال",
+          "en": "rested"
+        },
+        "id_ref": "adjektiv_erholt"
+      },
+      {
+        "wort": "der Urlaub",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تعطیلات",
+          "en": "holiday"
+        },
+        "id_ref": "nomen_urlaub"
+      },
+      {
+        "wort": "die Krankheit",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیماری",
+          "en": "illness"
+        },
+        "id_ref": "nomen_krankheit"
+      },
+      {
+        "wort": "die Ruhe",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سکوت",
+          "en": "quiet"
+        },
+        "id_ref": "nomen_ruhe"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "von",
+    "kasus": "dativ",
+    "ohne_praeposition": "sich erholen"
+  },
+  "mutter": "verb_erholen"
+}

@@ -1,0 +1,201 @@
+{
+  "schema": "3.0",
+  "id": "verb_sich_ernaehren_von",
+  "wort": "sich ernähren von",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تغذیه کردن",
+      "غذا خوردن"
+    ],
+    "en": [
+      "to feed",
+      "to nourish",
+      "to live on"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gesundheit",
+    "Essen"
+  ],
+  "ipa": "ɛɐ̯ˈnɛːʁən",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir ernähren uns gesund.",
+      "uebersetzung": {
+        "fa": "سالم غذا می‌خوریم.",
+        "en": "We eat healthily."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Kleine Kinder muss man mehrmals am Tag ernähren.",
+      "uebersetzung": {
+        "fa": "بچه‌های کوچک را باید چند بار در روز غذا داد.",
+        "en": "Small children have to be fed several times a day."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Kleine Kinder"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- + nähren (غذا دادن)",
+    "en": "er- + nähren (to nourish)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich ernähren von + Dat",
+        "bedeutung": "sich mit Nahrung versorgen",
+        "beispiel": "Er ernährt sich fast nur von Obst und Gemüse.",
+        "uebersetzung": {
+          "fa": "او تقریباً فقط از میوه و سبزیجات تغذیه می‌کند.",
+          "en": "He lives almost exclusively on fruit and vegetables."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "ernähren",
+      "praeteritum": "ernährte",
+      "partizip2": "ernährt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "ernähre",
+        "du": "ernährst",
+        "er_sie_es": "ernährt",
+        "wir": "ernähren",
+        "ihr": "ernährt",
+        "sie_Sie": "ernähren"
+      },
+      "praeteritum": {
+        "ich": "ernährte",
+        "du": "ernährtest",
+        "er_sie_es": "ernährte",
+        "wir": "ernährten",
+        "ihr": "ernährtet",
+        "sie_Sie": "ernährten"
+      },
+      "konjunktiv1": {
+        "ich": "ernähre",
+        "du": "ernährest",
+        "er_sie_es": "ernähre",
+        "wir": "ernähren",
+        "ihr": "ernähret",
+        "sie_Sie": "ernähren"
+      },
+      "konjunktiv2": {
+        "ich": "ernährte",
+        "du": "ernährtest",
+        "er_sie_es": "ernährte",
+        "wir": "ernährten",
+        "ihr": "ernährtet",
+        "sie_Sie": "ernährten"
+      },
+      "imperativ": {
+        "du": "Ernähr!",
+        "ihr": "Ernährt!",
+        "Sie": "Ernähren Sie!"
+      }
+    },
+    "partizip1": "ernährend",
+    "nominalisierung": "die Ernährung",
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "nähren",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Ernährung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تغذیه",
+          "en": "nutrition"
+        },
+        "id_ref": "nomen_ernaehrung"
+      },
+      {
+        "wort": "die Nahrung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "غذا؛ خوراک",
+          "en": "food, nourishment"
+        },
+        "id_ref": "nomen_nahrung"
+      },
+      {
+        "wort": "gesund",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سالم",
+          "en": "healthy"
+        },
+        "id_ref": "adjektiv_gesund"
+      },
+      {
+        "wort": "das Lebensmittel",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مواد غذایی",
+          "en": "food"
+        },
+        "id_ref": "nomen_lebensmittel"
+      },
+      {
+        "wort": "essen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خوردن، غذا خوردن",
+          "en": "to eat"
+        },
+        "id_ref": "verb_essen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "von",
+    "kasus": "dativ",
+    "ohne_praeposition": "sich ernähren"
+  },
+  "mutter": "verb_ernaehren"
+}

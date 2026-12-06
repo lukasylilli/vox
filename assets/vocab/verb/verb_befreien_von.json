@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_befreien_von",
+  "wort": "befreien von",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "آزاد کردن",
+      "رها کردن"
+    ],
+    "en": [
+      "to free",
+      "to liberate",
+      "to rescue"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Politik",
+    "Geschichte"
+  ],
+  "ipa": "bəˈfʁaɪ̯ən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Feuerwehr befreit den Mann.",
+      "uebersetzung": {
+        "fa": "آتش‌نشانی مرد را نجات می‌دهد.",
+        "en": "The fire brigade frees the man."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Mann"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Nach dem Unfall musste die Fahrerin aus dem Auto befreit werden.",
+      "uebersetzung": {
+        "fa": "بعد از تصادف، راننده را باید از ماشین بیرون می‌آوردند.",
+        "en": "After the accident the driver had to be freed from the car."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "retten",
+      "uebersetzung": {
+        "fa": "نجات دادن",
+        "en": "to rescue"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- + frei (آزاد)",
+    "en": "be- + frei (free)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "jemanden befreien von + Dat",
+        "bedeutung": "aus einer Gefangenschaft oder Gewalt frei machen",
+        "beispiel": "Die Soldaten haben das Dorf von den Angreifern befreit.",
+        "uebersetzung": {
+          "fa": "سربازان روستا را از حمله‌کنندگان آزاد کردند.",
+          "en": "The soldiers freed the village from the attackers."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "befreien",
+      "praeteritum": "befreite",
+      "partizip2": "befreit"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "befreie",
+        "du": "befreist",
+        "er_sie_es": "befreit",
+        "wir": "befreien",
+        "ihr": "befreit",
+        "sie_Sie": "befreien"
+      },
+      "praeteritum": {
+        "ich": "befreite",
+        "du": "befreitest",
+        "er_sie_es": "befreite",
+        "wir": "befreiten",
+        "ihr": "befreitet",
+        "sie_Sie": "befreiten"
+      },
+      "konjunktiv1": {
+        "ich": "befreie",
+        "du": "befreiest",
+        "er_sie_es": "befreie",
+        "wir": "befreien",
+        "ihr": "befreiet",
+        "sie_Sie": "befreien"
+      },
+      "konjunktiv2": {
+        "ich": "befreite",
+        "du": "befreitest",
+        "er_sie_es": "befreite",
+        "wir": "befreiten",
+        "ihr": "befreitet",
+        "sie_Sie": "befreiten"
+      },
+      "imperativ": {
+        "du": "Befrei!",
+        "ihr": "Befreit!",
+        "Sie": "Befreien Sie!"
+      }
+    },
+    "partizip1": "befreiend",
+    "nominalisierung": "die Befreiung",
+    "praefix": null,
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "frei",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "آزاد",
+          "en": "free"
+        },
+        "id_ref": "adjektiv_frei"
+      },
+      {
+        "wort": "die Freiheit",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آزادی",
+          "en": "freedom"
+        },
+        "id_ref": "nomen_freiheit"
+      },
+      {
+        "wort": "retten",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نجات دادن",
+          "en": "to save"
+        },
+        "id_ref": "verb_retten"
+      },
+      {
+        "wort": "die Befreiung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "آزادی",
+          "en": "liberation"
+        },
+        "id_ref": "nomen_befreiung"
+      },
+      {
+        "wort": "der Krieg",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جنگ",
+          "en": "war"
+        },
+        "id_ref": "nomen_krieg"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "von",
+    "kasus": "dativ",
+    "ohne_praeposition": "befreien"
+  },
+  "mutter": "verb_befreien"
+}

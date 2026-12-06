@@ -1,0 +1,148 @@
+{
+  "schema": "3.0",
+  "id": "adjektiv_allergisch_auf",
+  "wort": "allergisch auf",
+  "homograph": null,
+  "wortart": "adjektiv",
+  "uebersetzung": {
+    "fa": [
+      "حساسیت‌دار",
+      "آلرژیک"
+    ],
+    "en": [
+      "allergic"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gesundheit"
+  ],
+  "ipa": "aˈlɛʁɡɪʃ",
+  "anmerkung": "Auch «allergisch gegen + Akk». Übertragen (ugs.): «auf Kritik allergisch reagieren» (sehr empfindlich).",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich bin allergisch gegen Katzen.",
+      "uebersetzung": {
+        "fa": "به گربه حساسیت دارم.",
+        "en": "I'm allergic to cats."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Weil sie allergisch auf Pollen reagiert, nimmt sie im Frühling Tabletten.",
+      "uebersetzung": {
+        "fa": "چون به گرده‌ی گل حساسیت دارد، در بهار قرص می‌خورد.",
+        "en": "Because she reacts allergically to pollen, she takes tablets in spring."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "empfindlich",
+      "uebersetzung": {
+        "fa": "حساس",
+        "en": "sensitive"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "Allergie (آلرژی) + -isch",
+    "en": "Allergie (allergy) + -isch"
+  },
+  "details": {
+    "steigerung": {
+      "positiv": "allergisch",
+      "komparativ": null,
+      "superlativ": null
+    },
+    "steigerung_regelmaessig": false,
+    "gebrauch": "beides",
+    "mit_praeposition": [
+      {
+        "muster": "allergisch auf + Akk",
+        "beispiel": "Er ist allergisch auf Erdnüsse und darf sie nicht essen.",
+        "uebersetzung": {
+          "fa": "او حساسیت به بادام زمینی دارد و نباید آن را بخورد.",
+          "en": "He is allergic to peanuts and must not eat them."
+        }
+      }
+    ],
+    "deklinationsbeispiele": [
+      "eine allergische Reaktion",
+      "die allergischen Kinder"
+    ],
+    "gegensatzpaar": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Allergie",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حساسیت، آلرژی",
+          "en": "allergy"
+        },
+        "id_ref": "nomen_allergie"
+      },
+      {
+        "wort": "empfindlich",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حساس، ظریف",
+          "en": "sensitive, delicate"
+        },
+        "id_ref": "adjektiv_empfindlich"
+      },
+      {
+        "wort": "die Reaktion",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "واکنش، عکس‌العمل",
+          "en": "reaction, response"
+        },
+        "id_ref": "nomen_reaktion"
+      },
+      {
+        "wort": "die Nuss",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "گردو",
+          "en": "nut"
+        },
+        "id_ref": "nomen_nuss"
+      },
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "auf",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "allergisch"
+  },
+  "mutter": "nomen_allergie"
+}

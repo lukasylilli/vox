@@ -1,0 +1,241 @@
+{
+  "schema": "3.0",
+  "id": "verb_erzaehlen_von",
+  "wort": "erzählen von",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تعریف کردن از / درباره",
+      "تعریف کردن",
+      "روایت کردن"
+    ],
+    "en": [
+      "to tell about / narrate about",
+      "to tell",
+      "to recount"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Alltag",
+    "Kommunikation"
+  ],
+  "ipa": "ɛɐ̯ˈtsɛːlən",
+  "anmerkung": "Regelmäßig. Konstruktion: jemandem (Dat) etwas (Akk) erzählen. Nicht mit zählen (شمردن) verwechseln.",
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Anna hat mir die Geschichte erzählt.",
+      "uebersetzung": {
+        "fa": "آنا داستان را برایم تعریف کرد.",
+        "en": "Anna told me the story."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Meine Großmutter hat mir früher oft erzählt, wie das Leben nach dem Krieg war.",
+      "uebersetzung": {
+        "fa": "مادربزرگم قبلاً اغلب برایم تعریف می‌کرد که زندگی بعد از جنگ چگونه بود.",
+        "en": "My grandmother often used to tell me what life was like after the war."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Er erzählt von seiner Reise nach Japan.",
+      "uebersetzung": {
+        "fa": "او از سفرش به ژاپن تعریف می‌کند.",
+        "en": "He tells (stories) about his trip to Japan."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "افزوده از منابع. همچنین: jdm. etw. erzählen (بدون von) = به کسی چیزی تعریف کردن.",
+        "en": "Added from supplementary sources. Also: jdm. etw. erzählen (without von) = to tell someone something."
+      },
+      "quelle": "verb_praep",
+      "muster": "erzählen von + Dat"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "berichten",
+      "uebersetzung": {
+        "fa": "گزارش دادن",
+        "en": "to report"
+      }
+    },
+    {
+      "wort": "schildern",
+      "uebersetzung": {
+        "fa": "شرح دادن، توصیف کردن",
+        "en": "to depict, to describe"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- + zählen (شمردن) → روایت کردن",
+    "en": "er- + zählen (to count) → to recount"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "erzählen + Dat + Akk",
+        "bedeutung": "jemandem etwas erzählen",
+        "beispiel": "Er erzählt den Kindern eine Geschichte.",
+        "uebersetzung": {
+          "fa": "او برای بچه‌ها داستانی تعریف می‌کند.",
+          "en": "He tells the children a story."
+        }
+      },
+      {
+        "muster": "erzählen von + Dat",
+        "bedeutung": null,
+        "beispiel": "Er erzählt gern von seinen Reisen.",
+        "uebersetzung": {
+          "fa": "او دوست دارد از سفرهایش تعریف کند.",
+          "en": "He likes to tell about his travels."
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "erzählen",
+      "praeteritum": "erzählte",
+      "partizip2": "erzählt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "erzähle",
+        "du": "erzählst",
+        "er_sie_es": "erzählt",
+        "wir": "erzählen",
+        "ihr": "erzählt",
+        "sie_Sie": "erzählen"
+      },
+      "praeteritum": {
+        "ich": "erzählte",
+        "du": "erzähltest",
+        "er_sie_es": "erzählte",
+        "wir": "erzählten",
+        "ihr": "erzähltet",
+        "sie_Sie": "erzählten"
+      },
+      "konjunktiv1": {
+        "ich": "erzähle",
+        "du": "erzählest",
+        "er_sie_es": "erzähle",
+        "wir": "erzählen",
+        "ihr": "erzählet",
+        "sie_Sie": "erzählen"
+      },
+      "konjunktiv2": {
+        "ich": "erzählte",
+        "du": "erzähltest",
+        "er_sie_es": "erzählte",
+        "wir": "erzählten",
+        "ihr": "erzähltet",
+        "sie_Sie": "erzählten"
+      },
+      "imperativ": {
+        "du": "Erzähl!",
+        "ihr": "Erzählt!",
+        "Sie": "Erzählen Sie!"
+      }
+    },
+    "partizip1": "erzählend",
+    "nominalisierung": "die Erzählung"
+  },
+  "wortnetz": {
+    "grundwort": "zählen",
+    "woerter": [
+      {
+        "wort": "die Geschichte",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "داستان",
+          "en": "story"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_geschichte_2"
+      },
+      {
+        "wort": "sagen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گفتن",
+          "en": "to say"
+        },
+        "id_ref": "verb_sagen"
+      },
+      {
+        "wort": "berichten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "گزارش دادن",
+          "en": "to report"
+        },
+        "id_ref": "verb_berichten"
+      },
+      {
+        "wort": "die Erzählung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حکایت، روایت",
+          "en": "tale, narrative"
+        },
+        "id_ref": "nomen_erzaehlung"
+      },
+      {
+        "wort": "das Märchen",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "افسانه، قصه",
+          "en": "fairy tale"
+        },
+        "id_ref": "nomen_maerchen"
+      }
+    ]
+  },
+  "kasus_beispiele": [
+    {
+      "satz": "Anna hat mir die Geschichte erzählt.",
+      "dativ": [
+        "mir"
+      ],
+      "akkusativ": [
+        "die Geschichte"
+      ],
+      "uebersetzung": {
+        "fa": "آنا داستان را برایم تعریف کرد.",
+        "en": "Anna told me the story."
+      }
+    }
+  ],
+  "box": 1,
+  "nextReviewDate": null,
+  "homograph": null,
+  "praep_karte": {
+    "praeposition": "von",
+    "kasus": "dativ",
+    "ohne_praeposition": "erzählen"
+  },
+  "mutter": "verb_erzaehlen"
+}

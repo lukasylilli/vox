@@ -1,0 +1,201 @@
+{
+  "schema": "3.0",
+  "id": "verb_versorgen_mit",
+  "wort": "versorgen mit",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تأمین کردن",
+      "رساندن (به)"
+    ],
+    "en": [
+      "to supply",
+      "to provide"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Alltag",
+    "Wirtschaft"
+  ],
+  "ipa": "fɛɐ̯ˈzɔʁɡn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Firma versorgt die Stadt mit Strom.",
+      "uebersetzung": {
+        "fa": "این شرکت برق شهر را تأمین می‌کند.",
+        "en": "The company supplies the town with electricity."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Stadt"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Während des Streiks wurden die Geschäfte nicht mehr mit frischem Obst versorgt.",
+      "uebersetzung": {
+        "fa": "در طول اعتصاب دیگر میوه‌ی تازه به مغازه‌ها نمی‌رسید.",
+        "en": "During the strike the shops were no longer supplied with fresh fruit."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "beliefern",
+      "uebersetzung": {
+        "fa": "تحویل دادن",
+        "en": "to deliver"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + sorgen (مراقبت کردن)",
+    "en": "ver- + sorgen (to care)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "jemanden versorgen mit + Dat",
+        "bedeutung": "jemandem geben, was er braucht",
+        "beispiel": "Das Krankenhaus versorgt die Patienten mit allem Nötigen.",
+        "uebersetzung": {
+          "fa": "بیمارستان بیماران را با همه چیز لازم تأمین می‌کند.",
+          "en": "The hospital supplies the patients with everything necessary."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "versorgen",
+      "praeteritum": "versorgte",
+      "partizip2": "versorgt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "versorge",
+        "du": "versorgst",
+        "er_sie_es": "versorgt",
+        "wir": "versorgen",
+        "ihr": "versorgt",
+        "sie_Sie": "versorgen"
+      },
+      "praeteritum": {
+        "ich": "versorgte",
+        "du": "versorgtest",
+        "er_sie_es": "versorgte",
+        "wir": "versorgten",
+        "ihr": "versorgtet",
+        "sie_Sie": "versorgten"
+      },
+      "konjunktiv1": {
+        "ich": "versorge",
+        "du": "versorgest",
+        "er_sie_es": "versorge",
+        "wir": "versorgen",
+        "ihr": "versorget",
+        "sie_Sie": "versorgen"
+      },
+      "konjunktiv2": {
+        "ich": "versorgte",
+        "du": "versorgtest",
+        "er_sie_es": "versorgte",
+        "wir": "versorgten",
+        "ihr": "versorgtet",
+        "sie_Sie": "versorgten"
+      },
+      "imperativ": {
+        "du": "Versorg!",
+        "ihr": "Versorgt!",
+        "Sie": "Versorgen Sie!"
+      }
+    },
+    "partizip1": "versorgend",
+    "nominalisierung": "die Versorgung",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "sorgen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Versorgung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تأمین (آب، برق، کالا)",
+          "en": "supply"
+        },
+        "id_ref": "nomen_versorgung"
+      },
+      {
+        "wort": "der Strom",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "رود بزرگ",
+          "en": "(large) river"
+        },
+        "id_ref": "nomen_strom"
+      },
+      {
+        "wort": "die Energie",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انرژی",
+          "en": "energy"
+        },
+        "id_ref": "nomen_energie"
+      },
+      {
+        "wort": "die Nahrung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "غذا؛ خوراک",
+          "en": "food, nourishment"
+        },
+        "id_ref": "nomen_nahrung"
+      },
+      {
+        "wort": "die Lieferung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تحویل، ارسال",
+          "en": "delivery"
+        },
+        "id_ref": "nomen_lieferung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "mit",
+    "kasus": "dativ",
+    "ohne_praeposition": "versorgen"
+  },
+  "mutter": "verb_versorgen"
+}

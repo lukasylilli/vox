@@ -1,0 +1,184 @@
+{
+  "schema": "3.0",
+  "id": "nomen_verhandlung_ueber",
+  "wort": "die Verhandlung über",
+  "homograph": null,
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "مذاکره"
+    ],
+    "en": [
+      "negotiation",
+      "talks"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Arbeit",
+    "Politik"
+  ],
+  "ipa": "fɛɐ̯ˈhandlʊŋ",
+  "anmerkung": "Gespräch, in dem man sich über etwas zu einigen versucht; meist im Plural: »die Verhandlungen sind gescheitert«.",
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Verhandlung dauert lange.",
+      "uebersetzung": {
+        "fa": "مذاکره طول می‌کشد.",
+        "en": "The negotiation is taking a long time."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Gewerkschaft hofft, dass die Verhandlungen mit den Arbeitgebern bald zu einem Ergebnis führen.",
+      "uebersetzung": {
+        "fa": "اتحادیه امیدوار است که مذاکرات با کارفرمایان به‌زودی به نتیجه برسد.",
+        "en": "The union hopes that the negotiations with the employers will soon lead to a result."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Verhandlung über den Vertrag beginnt morgen.",
+      "uebersetzung": {
+        "fa": "مذاکره درباره‌ی قرارداد فردا شروع می‌شود.",
+        "en": "The negotiation about the contract starts tomorrow."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "das Gespräch",
+      "uebersetzung": {
+        "fa": "گفت‌وگو",
+        "en": "talk"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [
+    {
+      "wort": "die Friedensverhandlung",
+      "uebersetzung": {
+        "fa": "مذاکره‌ی صلح",
+        "en": "peace negotiation"
+      }
+    },
+    {
+      "wort": "die Tarifverhandlung",
+      "uebersetzung": {
+        "fa": "مذاکره‌ی دستمزد",
+        "en": "collective bargaining"
+      }
+    }
+  ],
+  "etymologie": {
+    "fa": "verhandeln (مذاکره کردن؛ رسیدگی کردن) + -ung",
+    "en": "verhandeln (to negotiate; to try a case) + -ung"
+  },
+  "details": {
+    "genus": "die",
+    "plural": "die Verhandlungen",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "die Verhandlung über + Akk",
+        "beispiel": "Die Verhandlungen über den neuen Vertrag beginnen morgen.",
+        "uebersetzung": {
+          "fa": "مذاکرات درباره‌ی قرارداد جدید فردا شروع می‌شود.",
+          "en": "The negotiations on the new contract start tomorrow."
+        }
+      },
+      {
+        "muster": "die Verhandlung mit + Dat",
+        "beispiel": "Die Verhandlungen mit der Firma waren schwierig.",
+        "uebersetzung": {
+          "fa": "مذاکرات با آن شرکت دشوار بود.",
+          "en": "The negotiations with the company were difficult."
+        }
+      }
+    ],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "Verhandlungen führen",
+        "beispiel": "Die beiden Länder führen seit Monaten Verhandlungen.",
+        "uebersetzung": {
+          "fa": "دو کشور ماه‌هاست مذاکره می‌کنند.",
+          "en": "The two countries have been holding negotiations for months."
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Ergebnis",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نتیجه",
+          "en": "result"
+        },
+        "id_ref": "nomen_ergebnis"
+      },
+      {
+        "wort": "der Vertrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "id_ref": "nomen_vertrag"
+      },
+      {
+        "wort": "der Kompromiss",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مصالحه",
+          "en": "compromise"
+        },
+        "id_ref": "nomen_kompromiss"
+      },
+      {
+        "wort": "die Einigung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "توافق",
+          "en": "agreement"
+        },
+        "id_ref": "nomen_einigung"
+      },
+      {
+        "wort": "die Delegation",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "هیئت نمایندگی",
+          "en": "delegation"
+        },
+        "id_ref": "nomen_delegation"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "über",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "die Verhandlung"
+  },
+  "mutter": "verb_verhandeln"
+}

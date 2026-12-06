@@ -281,6 +281,21 @@ TEIL 0 — GLOBALE REGELN
     Karten mit dieser "mutter". Alle Bedeutungen eines Wortes haben dieselbe
     "mutter". Das Mutterwort selbst bekommt das Feld nicht. Nicht sicher ⇒
     weglassen (Regel 3).
+28. PRÄPOSITIONSKARTE (Entscheidung Lukas 2026-12-06): Jede feste
+    Verbindung Wort + Präposition (sich freuen auf, die Freude über, froh
+    über) ist eine EIGENE Karte: "wort" = Wort + Präposition, id = vokabId
+    davon (verb_sich_freuen_auf). Inhalt = alles von der Karte des Wortes
+    (bei mehreren Bedeutungen: die passende Bedeutung, ergänzt um das, was
+    der Hauptkarte fehlt) + der Deck-Inhalt (Regel 24–26) + "mutter".
+    Zusätzlich:
+    "praep_karte": { "praeposition": "auf", "kasus": "akkusativ",
+                     "ohne_praeposition": "sich freuen" }
+    — die Lernkarte zeigt vorne NUR "ohne_praeposition"; Präposition,
+    Kasus, Bedeutung und die anderen Wortarten stehen hinten.
+    "hinweis_vorne": { "fa": "<...>", "en": "<...>" } — NUR wenn zwei oder
+    mehr Karten vorne gleich aussähen (sich freuen auf / über): eine kurze
+    Situation, KEINE Übersetzung und nie die Präposition
+    («برای چیزی در آینده» / «for something in the future»). Sonst weglassen.
 
 ========================================================================
 TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
@@ -309,6 +324,8 @@ TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
   "weitere_beispiele": [ { "satz": "<Deck-Satz wörtlich>", "uebersetzung": { "fa": "<...>", "en": "<...>" }, "quelle": "<Deck-Schlüssel, Regel 24>" } ],  (Regel 24: nur wenn das Deck Sätze hat, sonst weglassen)
   "deck_hinweise": [ { "text": { "fa": "<Deck-Hinweis wörtlich>", "en": "<...>" }, "quelle": "<Deck-Schlüssel>", "muster": "<Muster | null>" } ],  (Regel 26: nur wenn das Deck Hinweise hat, sonst weglassen)
   "mutter": "<Regel 27: Grund-id des Mutterworts, z. B. verb_freuen>",  (nur bei Familienkarten, sonst weglassen)
+  "praep_karte": { "praeposition": "<auf>", "kasus": "<akkusativ | dativ | genitiv | nominativ>", "ohne_praeposition": "<sich freuen>" },  (Regel 28: nur bei Präpositionskarten)
+  "hinweis_vorne": { "fa": "<...>", "en": "<...>" },  (Regel 28: nur wenn Vorderseiten sonst gleich wären)
   "synonyme": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
   "antonyme": [ { "wort": "<Gegenteil-Wort — ohne Beispiel/Erklärung>", "uebersetzung": { "fa": "<معنی>", "en": "<meaning>" } } ],
   "komposita": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],

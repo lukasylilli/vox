@@ -467,7 +467,15 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
   if (beispiele.length < 2 && !eigenname) {
     warnungen.add('[$label] ${beispiele.length} Beispiele statt 2');
   }
-  final stamm = _lueckenStamm(wortart, wort);
+  // Regel 28: Präpositionskarte ⇒ das Wort ohne Präposition muss im Satz
+  // stehen (die kopierten Beispiele der Wortkarte zeigen das Wort allein).
+  final pkStamm = karte['praep_karte'];
+  final stamm = _lueckenStamm(
+      wortart,
+      pkStamm is Map && pkStamm['ohne_praeposition'] is String
+          ? (pkStamm['ohne_praeposition'] as String)
+              .replaceFirst(RegExp(r'^sich '), '')
+          : wort);
   // Verben: der Satz zeigt meist eine KONJUGIERTE Form («ging», «rief … an»)
   // — gilt als erkennbar, wenn ein Wort des Satzes eine Form der Karte ist
   // (dieselbe Formenliste wie die Suche, Regel 16).
@@ -636,6 +644,28 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
       (mutter is! String || !RegExp(r'^[a-z]+_[a-z0-9_]+$').hasMatch(mutter) ||
           mutter.contains('__'))) {
     fehler.add('[$label] mutter «$mutter» ist keine Grund-id (z. B. verb_freuen)');
+  }
+  // Regel 28: Präpositionskarte + Hinweis vorne.
+  final pk = karte['praep_karte'];
+  if (pk != null) {
+    if (pk is! Map ||
+        (pk['praeposition'] as String? ?? '').trim().isEmpty ||
+        !const ['akkusativ', 'dativ', 'genitiv', 'nominativ']
+            .contains(pk['kasus']) ||
+        (pk['ohne_praeposition'] as String? ?? '').trim().isEmpty) {
+      fehler.add('[$label] praep_karte muss {praeposition, kasus, '
+          'ohne_praeposition} sein');
+    } else if (!(karte['wort'] as String? ?? '')
+        .endsWith(' ${pk['praeposition']}')) {
+      warnungen.add('[$label] praep_karte: «wort» endet nicht auf die Präposition');
+    }
+  }
+  final hv = karte['hinweis_vorne'];
+  if (hv != null &&
+      (hv is! Map ||
+          (hv['fa'] as String? ?? '').trim().isEmpty ||
+          (hv['en'] as String? ?? '').trim().isEmpty)) {
+    fehler.add('[$label] hinweis_vorne muss {fa, en} sein');
   }
   // Regel 26: Hinweise aus Auswendiglernen — {text: {fa, en}, quelle, muster}.
   final hinweise = karte['deck_hinweise'];

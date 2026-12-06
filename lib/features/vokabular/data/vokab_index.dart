@@ -137,6 +137,9 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
     // Kartenfamilie (Prompt-Regel 27, Lukas 2026-12-06): zu welcher
     // Mutterkarte die Karte gehört (Grund-id des Mutterworts).
     if (karte['mutter'] is String) 'mutter': karte['mutter'],
+    // Regel 28: Lernkarte vorne nur das Wort ohne Präposition (+ Hinweis).
+    if (karte['praep_karte'] is Map) 'praep_karte': karte['praep_karte'],
+    if (karte['hinweis_vorne'] is Map) 'hinweis_vorne': karte['hinweis_vorne'],
   };
 }
 

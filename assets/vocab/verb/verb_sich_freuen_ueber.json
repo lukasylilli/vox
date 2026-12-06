@@ -1,0 +1,273 @@
+{
+  "schema": "3.0",
+  "id": "verb_sich_freuen_ueber",
+  "wort": "sich freuen über",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "خوشحال بودن از (چیزی که اتفاق افتاده)",
+      "خوشحال شدن",
+      "خوشحال کردن"
+    ],
+    "en": [
+      "to be happy/pleased about (past event)",
+      "to be glad",
+      "to please"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Gefühle"
+  ],
+  "ipa": "ˈfʁɔɪ̯ən",
+  "anmerkung": "Regelmäßig (freute, gefreut). Meist reflexiv. Unpersönlich: «Es freut mich, dich zu sehen.»",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Das freut mich!",
+      "uebersetzung": {
+        "fa": "خوشحالم می‌کند!",
+        "en": "I’m glad to hear that!"
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wir haben uns sehr gefreut, als wir hörten, dass ihr ein Baby bekommt.",
+      "uebersetzung": {
+        "fa": "خیلی خوشحال شدیم وقتی شنیدیم که بچه‌دار می‌شوید.",
+        "en": "We were very happy when we heard that you are having a baby."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie freut sich auf den Sommerurlaub am Meer.",
+      "uebersetzung": {
+        "fa": "او منتظر تعطیلات تابستان در ساحل است.",
+        "en": "She is looking forward to the summer vacation at the sea."
+      },
+      "quelle": "praepositionen"
+    },
+    {
+      "satz": "Er freut sich über das Lob seines Chefs.",
+      "uebersetzung": {
+        "fa": "او از تعریف و تمجید رئیسش راضی است.",
+        "en": "He is happy about the praise from his boss."
+      },
+      "quelle": "praepositionen"
+    },
+    {
+      "satz": "Er freut sich schon auf den Urlaub im nächsten Monat.",
+      "uebersetzung": {
+        "fa": "او برای تعطیلات ماه آینده ذوق دارد.",
+        "en": "He's already looking forward to the holiday next month."
+      },
+      "quelle": "verb_praep"
+    },
+    {
+      "satz": "Sie hat sich sehr über das Weihnachtsgeschenk gefreut.",
+      "uebersetzung": {
+        "fa": "او از هدیه کریسمس خیلی خوشحال شد.",
+        "en": "She was very pleased about the Christmas present."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "تفاوت کلیدی با id 22: sich freuen auf = منتظر چیز آینده; sich freuen über = خوشحال از چیز اتفاق‌افتاده.",
+        "en": "Key difference from id 22: sich freuen auf = looking forward to something in the future; sich freuen über = being happy about something that has happened."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich auf + Akk freuen"
+    },
+    {
+      "text": {
+        "fa": "تفاوت با id 21: über = چیزی که الان یا قبلاً اتفاق افتاده.",
+        "en": "Difference from id 21: über = something happening now or already happened."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich über + Akk freuen"
+    },
+    {
+      "text": {
+        "fa": "انتظار چیز خوب در آینده",
+        "en": "looking forward to something good in the future"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich auf + Akk freuen"
+    },
+    {
+      "text": {
+        "fa": "خوشحالی از چیزی که اتفاق افتاده",
+        "en": "being happy about something that has happened"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich über + Akk freuen"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "ärgern",
+      "uebersetzung": {
+        "fa": "عصبانی کردن",
+        "en": "to annoy"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich auf + Akk freuen",
+        "bedeutung": "sich auf etwas Kommendes freuen",
+        "beispiel": "Ich freue mich auf das Wochenende.",
+        "uebersetzung": {
+          "fa": "منتظر آخر هفته‌ام و از آن خوشحالم.",
+          "en": "I’m looking forward to the weekend."
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "sich über + Akk freuen",
+        "bedeutung": "über etwas Geschehenes froh sein",
+        "beispiel": "Sie freut sich über das Geschenk.",
+        "uebersetzung": {
+          "fa": "از هدیه خوشحال است.",
+          "en": "She is happy about the present."
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "freuen",
+      "praeteritum": "freute",
+      "partizip2": "gefreut"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "freue",
+        "du": "freust",
+        "er_sie_es": "freut",
+        "wir": "freuen",
+        "ihr": "freut",
+        "sie_Sie": "freuen"
+      },
+      "praeteritum": {
+        "ich": "freute",
+        "du": "freutest",
+        "er_sie_es": "freute",
+        "wir": "freuten",
+        "ihr": "freutet",
+        "sie_Sie": "freuten"
+      },
+      "konjunktiv1": {
+        "ich": "freue",
+        "du": "freuest",
+        "er_sie_es": "freue",
+        "wir": "freuen",
+        "ihr": "freuet",
+        "sie_Sie": "freuen"
+      },
+      "konjunktiv2": {
+        "ich": "freute",
+        "du": "freutest",
+        "er_sie_es": "freute",
+        "wir": "freuten",
+        "ihr": "freutet",
+        "sie_Sie": "freuten"
+      },
+      "imperativ": {
+        "du": "Freue!",
+        "ihr": "Freut!",
+        "Sie": "Freuen Sie!"
+      }
+    },
+    "partizip1": "freuend",
+    "nominalisierung": "die Freude"
+  },
+  "wortnetz": {
+    "grundwort": "Freude",
+    "woerter": [
+      {
+        "wort": "froh",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شاد",
+          "en": "glad"
+        },
+        "id_ref": "adjektiv_froh"
+      },
+      {
+        "wort": "glücklich",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خوشبخت، خوشحال",
+          "en": "happy"
+        },
+        "id_ref": "adjektiv_gluecklich"
+      },
+      {
+        "wort": "die Freude",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "شادی",
+          "en": "joy"
+        },
+        "id_ref": "nomen_freude"
+      },
+      {
+        "wort": "fröhlich",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "شاد",
+          "en": "cheerful"
+        },
+        "id_ref": "adjektiv_froehlich"
+      },
+      {
+        "wort": "erfreut",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "خرسند",
+          "en": "pleased"
+        },
+        "id_ref": "adjektiv_erfreut"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "homograph": null,
+  "praep_karte": {
+    "praeposition": "über",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "sich freuen"
+  },
+  "hinweis_vorne": {
+    "fa": "برای چیزی که اتفاق افتاده",
+    "en": "for something that has happened"
+  },
+  "mutter": "verb_freuen"
+}

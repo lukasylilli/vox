@@ -5,6 +5,9 @@
 //          (WortSymbol / WortZeile — keine eigene Farbregel), Aussprache.
 //          Hinten: Übersetzung in der eingestellten Sprache (nie beide) und
 //          der Weg zur vollen Wortseite.
+//          Familienkarte (Prinzip 9, Lukas 2026-12-06): vorne NUR das Wort
+//          ohne Präposition (+ Situationshinweis), hinten zusätzlich
+//          Präposition + Kasus und die anderen Wortarten der Mutterkarte.
 //          Braucht nur den Index-Eintrag (id, wort, wortart, niveau,
 //          uebersetzung, Symbol-Felder) — keine volle Karte, kein Laden.
 import 'package:flutter/material.dart';
@@ -20,6 +23,7 @@ import '../../../core/widgets/audio_play_button.dart';
 import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
+import '../../vokabular/data/wort_familie.dart';
 import '../../vokabular/widgets/uebersicht_karte.dart';
 import '../../vokabular/widgets/wortseite_bausteine.dart'
     show vokabBedeutungenTexte, vokabNr;
@@ -49,7 +53,10 @@ class _Vorne extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final wort = karte['wort'] as String? ?? '';
+    // Regel 28: vorne nur das Wort ohne Präposition («sich freuen»).
+    final wort = vorderseitenWort(karte);
+    final vorneKarte = {...karte, 'wort': wort};
+    final hinweis = hinweisVorne(karte, fa: AppL10n.isFa(context));
     final niveau = karte['niveau'] as String?;
     final byId = ref.watch(vokabIndexByIdProvider).valueOrNull ??
         const <String, Map<String, dynamic>>{};
@@ -78,10 +85,20 @@ class _Vorne extends ConsumerWidget {
             const SizedBox(height: AppSizes.md),
           ],
           WortZeile(
-            card: karte,
+            card: vorneKarte,
             zentriert: true,
             style: theme.textTheme.headlineMedium,
           ),
+          if (hinweis != null) ...[
+            const SizedBox(height: AppSizes.sm),
+            Text(
+              '($hinweis)',
+              key: const ValueKey('lernkarte_hinweis'),
+              textAlign: TextAlign.center,
+              style: theme.textTheme.titleSmall
+                  ?.copyWith(color: scheme.onSurfaceVariant),
+            ),
+          ],
           if (warnung != null) ...[
             const SizedBox(height: AppSizes.sm),
             Container(
@@ -191,6 +208,27 @@ class _Hinten extends ConsumerWidget {
                 textAlign: TextAlign.center,
                 style: theme.textTheme.titleSmall,
               ),
+          ],
+          // Familienkarte (Prinzip 9): Präposition + Kasus, dann die
+          // anderen Wortarten (Verb ⇒ Nomen, Adjektiv …).
+          if (praepMuster(karte) case final muster?) ...[
+            const SizedBox(height: AppSizes.md),
+            Text(
+              muster,
+              key: const ValueKey('lernkarte_praep'),
+              textDirection: TextDirection.ltr,
+              style: theme.textTheme.titleLarge?.copyWith(
+                  color: scheme.primary, fontWeight: FontWeight.w800),
+            ),
+          ],
+          for (final f in familienFormen(karte, byId).entries) ...[
+            const SizedBox(height: AppSizes.sm),
+            Text(AppL10n.t(context, 'familie_${f.key}'),
+                style: theme.textTheme.labelMedium
+                    ?.copyWith(color: scheme.onSurfaceVariant)),
+            for (final g in f.value)
+              WortZeile(
+                  card: g, zentriert: true, style: theme.textTheme.titleMedium),
           ],
           // Bedeutungskarte «ب/ج»: hinten NUR ihre eigene Bedeutung (Lukas
           // 2026-11-15) — der frühere Hinweis auf die anderen Bedeutungen
