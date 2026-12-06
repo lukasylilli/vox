@@ -2,9 +2,11 @@
 // PURPOSE: Entry point (Web) — dauerhafter Speicher (S.1), Vokabel-Seeding, ProviderScope
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
 import 'core/database/app_database.dart';
+import 'core/database/entfernte_karten.dart';
 import 'core/services/auth_service.dart';
 import 'core/services/data_seed_service.dart';
 import 'core/utils/anmelde_adresse.dart';
@@ -56,6 +58,14 @@ Future<void> main() async {
     await DataSeedService(db).seedIfNeeded();
   } catch (e, s) {
     debugPrint('Vokabel-Seeding fehlgeschlagen: $e\n$s');
+  }
+  // L.1a (Lukas 2026-12-06): offiziell entfernte Karten aus Leitner, Decks
+  // und Notizen löschen — nie den Start blockieren.
+  try {
+    await entfernteKartenBereinigen(db, await entfernteIdsLaden(),
+        prefs: await SharedPreferences.getInstance());
+  } catch (e, s) {
+    debugPrint('Bereinigung entfernter Karten fehlgeschlagen: $e\n$s');
   }
 
   runApp(ProviderScope(

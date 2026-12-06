@@ -89,6 +89,13 @@ class VerbPraep {
     return vokabId('verb', v.toLowerCase().startsWith('sich ') ? v.substring(5).trim() : v);
   }
 
+  /// Mutterkarte Stufe 2 (Prinzip 9): je Präposition eine eigene Karte
+  /// («sich bewerben um / auf» ⇒ zwei Karten).
+  List<String> get praepKartenIds => [
+        for (final p in preposition.split('/'))
+          vokabId('verb', '$displayVerb ${p.trim()}'),
+      ];
+
   String get displayVerb {
     if (!reflexive) return verbInfinitive;
     if (verbInfinitive.toLowerCase().startsWith('sich ')) return verbInfinitive;

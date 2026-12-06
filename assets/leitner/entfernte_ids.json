@@ -1,0 +1,305 @@
+{
+  "_hinweis": "Offiziell entfernte Karten-ids (L.1a, Entscheidung Lukas 2026-12-06: Fortschritt darf dafür verloren gehen, sauber statt Alias). Der Wächter tool/vokab_ids_pruefen.dart lässt NUR diese ids fehlen; die App löscht sie beim Start und nach jedem Zusammenführen aus Leitner, Decks und Notizen (lib/core/database/entfernte_karten.dart). Nur ergänzen, nie löschen.",
+  "entfernt": [
+    {
+      "id": "adjektiv_abhaengig__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «adjektiv_abhaengig» in die Mutterkarte «verb_abhaengen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_abhaengen__alle"
+    },
+    {
+      "id": "adjektiv_aergerlich__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «adjektiv_aergerlich» in die Mutterkarte «verb_aergern__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_aergern__alle"
+    },
+    {
+      "id": "adjektiv_angepasst__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «adjektiv_angepasst» in die Mutterkarte «verb_anpassen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_anpassen__alle"
+    },
+    {
+      "id": "adjektiv_gezwungen__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «adjektiv_gezwungen» in die Mutterkarte «verb_zwingen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_zwingen__alle"
+    },
+    {
+      "id": "adjektiv_konzentriert__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «adjektiv_konzentriert» in die Mutterkarte «verb_konzentrieren__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_konzentrieren__alle"
+    },
+    {
+      "id": "adjektiv_ueberzeugt__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «adjektiv_ueberzeugt» in die Mutterkarte «verb_ueberzeugen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_ueberzeugen__alle"
+    },
+    {
+      "id": "adjektiv_verpflichtet__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «adjektiv_verpflichtet» in die Mutterkarte «verb_verpflichten__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_verpflichten__alle"
+    },
+    {
+      "id": "nomen_abhaengigkeit__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_abhaengigkeit» in die Mutterkarte «verb_abhaengen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_abhaengen__alle"
+    },
+    {
+      "id": "nomen_aerger__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_aerger» in die Mutterkarte «verb_aergern__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_aergern__alle"
+    },
+    {
+      "id": "nomen_anerkennung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_anerkennung» in die Mutterkarte «verb_anerkennen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_anerkennen__alle"
+    },
+    {
+      "id": "nomen_arbeit__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_arbeit» in die Mutterkarte «verb_arbeiten__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_arbeiten__alle"
+    },
+    {
+      "id": "nomen_austausch__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_austausch» in die Mutterkarte «verb_austauschen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_austauschen__alle"
+    },
+    {
+      "id": "nomen_befreiung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_befreiung» in die Mutterkarte «verb_befreien__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_befreien__alle"
+    },
+    {
+      "id": "nomen_beitrag__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_beitrag» in die Mutterkarte «verb_beitragen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_beitragen__alle"
+    },
+    {
+      "id": "nomen_beruehmtheit__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_beruehmtheit» in die Mutterkarte «adjektiv_beruehmt__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "adjektiv_beruehmt__alle"
+    },
+    {
+      "id": "nomen_beschaeftigung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_beschaeftigung» in die Mutterkarte «verb_beschaeftigen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_beschaeftigen__alle"
+    },
+    {
+      "id": "nomen_beschwerde__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_beschwerde» in die Mutterkarte «verb_beschweren__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_beschweren__alle"
+    },
+    {
+      "id": "nomen_beteiligung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_beteiligung» in die Mutterkarte «verb_beteiligen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_beteiligen__alle"
+    },
+    {
+      "id": "nomen_einstellung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_einstellung» in die Mutterkarte «verb_einstellen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_einstellen__alle"
+    },
+    {
+      "id": "nomen_engagement__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_engagement» in die Mutterkarte «verb_engagieren__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_engagieren__alle"
+    },
+    {
+      "id": "nomen_entfernung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_entfernung» in die Mutterkarte «verb_entfernen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_entfernen__alle"
+    },
+    {
+      "id": "nomen_entschuldigung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_entschuldigung» in die Mutterkarte «verb_entschuldigen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_entschuldigen__alle"
+    },
+    {
+      "id": "nomen_entwicklung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_entwicklung» in die Mutterkarte «verb_entwickeln__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_entwickeln__alle"
+    },
+    {
+      "id": "nomen_erinnerung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_erinnerung» in die Mutterkarte «verb_erinnern__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_erinnern__alle"
+    },
+    {
+      "id": "nomen_erzaehlung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_erzaehlung» in die Mutterkarte «verb_erzaehlen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_erzaehlen__alle"
+    },
+    {
+      "id": "nomen_glaube__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_glaube» in die Mutterkarte «verb_glauben__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_glauben__alle"
+    },
+    {
+      "id": "nomen_information__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_information» in die Mutterkarte «verb_informieren__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_informieren__alle"
+    },
+    {
+      "id": "nomen_interesse__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_interesse» in die Mutterkarte «verb_interessieren__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_interessieren__alle"
+    },
+    {
+      "id": "nomen_kampf__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_kampf» in die Mutterkarte «verb_kaempfen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_kaempfen__alle"
+    },
+    {
+      "id": "nomen_klage__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_klage» in die Mutterkarte «verb_klagen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_klagen__alle"
+    },
+    {
+      "id": "nomen_konzentration__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_konzentration» in die Mutterkarte «verb_konzentrieren__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_konzentrieren__alle"
+    },
+    {
+      "id": "nomen_neigung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_neigung» in die Mutterkarte «verb_neigen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_neigen__alle"
+    },
+    {
+      "id": "nomen_orientierung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_orientierung» in die Mutterkarte «verb_orientieren__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_orientieren__alle"
+    },
+    {
+      "id": "nomen_rat__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_rat» in die Mutterkarte «verb_raten__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_raten__alle"
+    },
+    {
+      "id": "nomen_reaktion__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_reaktion» in die Mutterkarte «verb_reagieren__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_reagieren__alle"
+    },
+    {
+      "id": "nomen_rede__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_rede» in die Mutterkarte «verb_reden__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_reden__alle"
+    },
+    {
+      "id": "nomen_scham__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_scham» in die Mutterkarte «verb_schaemen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_schaemen__alle"
+    },
+    {
+      "id": "nomen_taeuschung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_taeuschung» in die Mutterkarte «verb_taeuschen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_taeuschen__alle"
+    },
+    {
+      "id": "nomen_teilnahme__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_teilnahme» in die Mutterkarte «verb_teilnehmen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_teilnehmen__alle"
+    },
+    {
+      "id": "nomen_umgang__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_umgang» in die Mutterkarte «verb_umgehen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_umgehen__alle"
+    },
+    {
+      "id": "nomen_unterhaltung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_unterhaltung» in die Mutterkarte «verb_unterhalten__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_unterhalten__alle"
+    },
+    {
+      "id": "nomen_verabredung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_verabredung» in die Mutterkarte «verb_verabreden__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_verabreden__alle"
+    },
+    {
+      "id": "nomen_verabschiedung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_verabschiedung» in die Mutterkarte «verb_verabschieden__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_verabschieden__alle"
+    },
+    {
+      "id": "nomen_verbindung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_verbindung» in die Mutterkarte «verb_verbinden__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_verbinden__alle"
+    },
+    {
+      "id": "nomen_vergleich__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_vergleich» in die Mutterkarte «verb_vergleichen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_vergleichen__alle"
+    },
+    {
+      "id": "nomen_verhandlung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_verhandlung» in die Mutterkarte «verb_verhandeln__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_verhandeln__alle"
+    },
+    {
+      "id": "nomen_verpflichtung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_verpflichtung» in die Mutterkarte «verb_verpflichten__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_verpflichten__alle"
+    },
+    {
+      "id": "nomen_versicherung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_versicherung» in die Mutterkarte «verb_versichern__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_versichern__alle"
+    },
+    {
+      "id": "nomen_versorgung__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_versorgung» in die Mutterkarte «verb_versorgen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_versorgen__alle"
+    },
+    {
+      "id": "nomen_verweis__alle",
+      "datum": "2026-12-06",
+      "grund": "Mutterkarte von «nomen_verweis» in die Mutterkarte «verb_verweisen__alle» aufgegangen (Prinzip 9, Entscheidung Lukas 2026-12-06)",
+      "ersatz": "verb_verweisen__alle"
+    }
+  ]
+}

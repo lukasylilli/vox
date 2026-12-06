@@ -382,6 +382,8 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 - **نمایش در deck:** فقط مادر + کارت‌های مربوط به همان deck (deck ② بدون اسم/صفت). فهرست deck = همان ردیف Wortschatz.
 - **لایتنر:** هر deck از اول یک Deck آماده با پیش‌فرض «دفترچه». **تمرین هر deck** روی موضوع خودش.
 - طرح کامل و پنج مرحله: `docs/zukunft/UEBUNGEN.md` بخش «🧩» و مرحله‌ی ۴ح.
+- **کارت حرف اضافه (Regel 28):** id = wort + حرف اضافه (`verb_sich_freuen_auf`)، `praep_karte` {praeposition، kasus، ohne_praeposition}، `hinweis_vorne` فقط وقتی جلوی کارت‌ها یکسان است. کارت لایتنر: `lib/features/vokabular/data/wort_familie.dart` + `archiv_flash_card.dart`.
+- **حذف رسمی شناسه (L.1a، تصمیم Lukas 2026-12-06):** تنها راه حذف یک id منتشرشده = افزودن به `assets/leitner/entfernte_ids.json` (تاریخ، دلیل، جایگزین). `tool/vokab_ids_pruefen.dart` فقط همین‌ها را می‌پذیرد؛ `lib/core/database/entfernte_karten.dart` هنگام شروع اپ و در `UserStateRepository.anwenden` آن‌ها را از لایتنر، Deck، عضویت‌ها و یادداشت‌ها پاک می‌کند.
 
 ---
 

@@ -32,6 +32,7 @@ import 'package:drift/drift.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../database/app_database.dart';
+import '../database/entfernte_karten.dart';
 import '../database/dao/leitner_dao.dart';
 import 'nutzer_profil.dart';
 import 'nutzer_zustand.dart';
@@ -395,6 +396,11 @@ class UserStateRepository {
       await _prefs.setString(kPruefungenKey,
           jsonEncode(PruefungsErgebnis.listeSchreiben(zusammen.pruefungen)));
     }
+
+    // (8) Offiziell entfernte Karten (L.1a, Lukas 2026-12-06): ein altes
+    //     Backup darf sie nicht zurückbringen.
+    await entfernteKartenBereinigen(_db, await entfernteIdsLaden(),
+        prefs: _prefs);
 
     return zusammen;
   }

@@ -18,12 +18,14 @@
 // NÄCHSTE Push die Löschung schon als Ausgangslage sehen und durchlassen.
 // Die Live-Seite ist genau das, was Nutzer wirklich haben.
 //
-// ⚠️ Ausnahmen gibt es bewusst nicht. Muss eine Karte je wirklich weg, braucht
-// es vorher eine Umzugsregel für den Leitner-Stand der Nutzer — das ist eine
-// Entscheidung mit Lukas, kein Handgriff (PLAN.md → L.1a).
+// ⚠️ Ausnahmen NUR über die offizielle Liste assets/leitner/entfernte_ids.json
+// (jede id mit Datum + Grund, Entscheidung Lukas) — die App räumt diese ids
+// aus Leitner/Decks/Notizen (lib/core/database/entfernte_karten.dart). Alles
+// andere, was fehlt, bleibt rot (PLAN.md → L.1a).
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:vox/core/database/entfernte_ids_liste.dart';
 import 'package:vox/features/vokabular/data/vokab_index.dart';
 
 /// Holt `<basis>/assets/<assetPfad>`. `null` bei 404; jeder andere Fehler
@@ -90,7 +92,16 @@ Future<void> main(List<String> args) async {
     client.close(force: true);
   }
 
-  final verloren = vokabVerloreneIds(veroeffentlicht, jetzt);
+  final Set<String> erlaubt;
+  try {
+    erlaubt = entfernteIdsLesen(File(entfernteIdsAsset).readAsStringSync());
+  } on Object catch (e) {
+    stderr.writeln('::error::$entfernteIdsAsset nicht lesbar: $e');
+    exit(1);
+  }
+  final verloren = vokabVerloreneIds(veroeffentlicht, jetzt)
+      .where((id) => !erlaubt.contains(id))
+      .toList();
   if (verloren.isNotEmpty) {
     stderr.writeln('⛔ ${verloren.length} veröffentlichte Wort-id(s) fehlen '
         '(gelöscht oder umbenannt):');

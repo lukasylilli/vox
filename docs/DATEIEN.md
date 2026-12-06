@@ -209,6 +209,7 @@ app_l10n (i18n) · app_theme + tokens (theme) · widget_test (setupTests)
 **N/A فعلاً:** AuthInterceptor · cryptoUtils · JSBridge
 
 #### lib/core/database/
+- `entfernte_karten.dart` + `entfernte_ids_liste.dart` — offiziell entfernte Karten-ids (`assets/leitner/entfernte_ids.json`) lesen und aus Leitner/Deck/Mitgliedschaften/Notizen löschen (Start + `anwenden`; L.1a, Lukas 2026-12-06)
 ```
 app_database.dart   [x]  — drift DB + همه ۱۲ table definition
                            Words, Books, WordBooks, UserCategories, CategoryWords,

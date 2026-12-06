@@ -30,6 +30,16 @@ class PraepMember {
   /// nur über [vokabId] — «sich …» ohne Pronomen, weil Karten das Verb ohne
   /// «sich» speichern. Ob es die Karte gibt, prüft der Aufrufer im Index
   /// (keine Karte ⇒ kein Link, nie ein kaputter).
+  /// Mutterkarte Stufe 2 (Prinzip 9, Lukas 2026-12-06): id der eigenen
+  /// Präpositionskarte («sich freuen auf» ⇒ verb_sich_freuen_auf).
+  /// Ausnahme [praepKartenErsatz]: falsches Deck-Muster ⇒ die richtige Karte.
+  String get praepKartenId {
+    const wortart = {'verb': 'verb', 'adjective': 'adjektiv', 'noun': 'nomen'};
+    final id = vokabId(
+        wortart[wordClass] ?? wordClass, '${lemma.trim()} $preposition');
+    return praepKartenErsatz[id] ?? id;
+  }
+
   String get vokabKartenId {
     const wortart = {'verb': 'verb', 'adjective': 'adjektiv', 'noun': 'nomen'};
     final l = lemma.trim();
@@ -128,3 +138,8 @@ class PraepCluster {
     return glieder.map((m) => '${m.lemma} ${m.preposition}').join(' · ');
   }
 }
+
+/// Deck-Zeilen, deren Muster falsch ist (Regel 3: nie ein falsches Muster
+/// auf eine Karte) ⇒ die Zeile zeigt die richtige Karte.
+/// «sich erfreuen von» gibt es nicht; richtig ist «sich + Gen erfreuen».
+const praepKartenErsatz = {'verb_sich_erfreuen_von': 'verb_erfreuen_3'};

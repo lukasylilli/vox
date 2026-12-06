@@ -114,4 +114,67 @@ void main() {
     expect(daten, hasLength(72));
     expect(fehlt, isEmpty, reason: fehlt.join('\n'));
   });
+
+  // Mutterkarte Stufe 2 (Prinzip 9, Lukas 2026-12-06): jede Deck-Zeile hat
+  // ihre eigene Präpositionskarte mit Mutter, Präposition und Deck-Sätzen.
+  Map<String, dynamic>? karteLesen(String id) {
+    final wortart = id.substring(0, id.indexOf('_'));
+    final f = File('assets/vocab/$wortart/$id.json');
+    return f.existsSync()
+        ? (jsonDecode(f.readAsStringSync()) as Map).cast<String, dynamic>()
+        : null;
+  }
+
+  test('Präpositionskarten: Deck ② — Karte, Mutter, Präposition, Satz', () {
+    final daten = jsonDecode(
+        File('assets/data/verb_praep_data.json').readAsStringSync()) as List;
+    final fehlt = <String>[];
+    for (final j in daten.cast<Map<String, dynamic>>()) {
+      final v = VerbPraep.fromJson(j);
+      for (final id in v.praepKartenIds) {
+        final k = karteLesen(id);
+        if (k == null) {
+          fehlt.add('$id: keine Karte');
+          continue;
+        }
+        if (k['mutter'] != v.vokabKartenId) fehlt.add('$id: mutter');
+        if (k['praep_karte'] is! Map) fehlt.add('$id: praep_karte');
+        final satz = jsonEncode(v.exampleDe);
+        if (!jsonEncode(k).contains(satz.substring(1, satz.length - 1))) {
+          fehlt.add('$id: Satz');
+        }
+      }
+    }
+    expect(fehlt, isEmpty, reason: fehlt.join('\n'));
+  });
+
+  test('Präpositionskarten: Deck ① — Karte mit Mutter und Deck-Sätzen', () {
+    final daten = jsonDecode(
+        File('assets/data/praepositionen_data.json').readAsStringSync()) as List;
+    final fehlt = <String>[];
+    for (final c in daten.cast<Map<String, dynamic>>()) {
+      final cluster = PraepCluster.fromJson(c);
+      for (final m in cluster.members) {
+        final id = m.praepKartenId;
+        final k = karteLesen(id);
+        if (k == null) {
+          fehlt.add('$id: keine Karte');
+          continue;
+        }
+        if (praepKartenErsatz.containsValue(id)) continue;
+        if (k['mutter'] is! String) fehlt.add('$id: mutter');
+        final text = jsonEncode(k);
+        for (final e in cluster.examples) {
+          if (e.memberLemma != m.lemma || e.memberPreposition != m.preposition) {
+            continue;
+          }
+          final satz = jsonEncode(e.de);
+          if (!text.contains(satz.substring(1, satz.length - 1))) {
+            fehlt.add('$id: ${e.de}');
+          }
+        }
+      }
+    }
+    expect(fehlt, isEmpty, reason: fehlt.join('\n'));
+  });
 }
