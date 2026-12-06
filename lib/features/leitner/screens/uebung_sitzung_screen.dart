@@ -1,0 +1,334 @@
+// FILE: lib/features/leitner/screens/uebung_sitzung_screen.dart
+// PHASE: X.5 / Wortschatz 4ح Stufe 5 — die neuen Übungen (Lukas 2026-12-06)
+// PURPOSE: Übt EINE Übung eines Decks (oder aller Decks): heute fällige und
+//          neue Karten dieser Übung (eigener Leitner-Stand, Prinzip 6).
+//          Schachtel 1–2 ⇒ Auswahl, ab 3 ⇒ Schreiben (mit ä ö ü ß); nach der
+//          Antwort: richtig / falsch + richtige Antwort, dann bewerten.
+import 'dart:math';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../../../core/constants/app_sizes.dart';
+import '../../../core/l10n/app_l10n.dart';
+import '../../../core/widgets/vox_button.dart';
+import '../../vokabular/controllers/vokabular_controller.dart';
+import '../controllers/leitner_controller.dart';
+import '../data/uebung_fragen.dart';
+
+class UebungSitzungScreen extends ConsumerStatefulWidget {
+  const UebungSitzungScreen({super.key, required this.uebung, this.deckId});
+  final String uebung;
+  final String? deckId;
+
+  @override
+  ConsumerState<UebungSitzungScreen> createState() =>
+      _UebungSitzungScreenState();
+}
+
+class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
+  List<UebungFrage> _fragen = [];
+  bool _geladen = false;
+  int _i = 0;
+  int _richtig = 0;
+  String? _gewaehlt; // gegebene Antwort (null = noch offen)
+  final _eingabe = TextEditingController();
+
+  @override
+  void initState() {
+    super.initState();
+    _laden();
+  }
+
+  @override
+  void dispose() {
+    _eingabe.dispose();
+    super.dispose();
+  }
+
+  Future<void> _laden() async {
+    ref.invalidate(deckRechnerUebungProvider(widget.uebung));
+    final ids = await ref.read(leitnerUebungSitzungProvider(
+            (deckId: widget.deckId, uebung: widget.uebung))
+        .future);
+    final stand =
+        await ref.read(leitnerFortschrittProvider(widget.uebung).future);
+    final byId = await ref.read(vokabIndexByIdProvider.future);
+    final pool = [for (final id in ids) ?byId[id]];
+    final zufall = Random();
+    final fragen = <UebungFrage>[
+      for (final id in ids)
+        if (byId[id] case final e?)
+          if (uebungFrage(widget.uebung, e, byId,
+                  schreiben: (stand[id]?.fach ?? 1) >= 3,
+                  zufall: zufall,
+                  pool: pool)
+              case final f?)
+            f,
+    ];
+    if (mounted) {
+      setState(() {
+        _fragen = fragen;
+        _geladen = true;
+      });
+    }
+  }
+
+  void _antworten(String a) => setState(() => _gewaehlt = a);
+
+  Future<void> _weiter() async {
+    final f = _fragen[_i];
+    final ok = f.richtig(_gewaehlt ?? '');
+    await ref
+        .read(leitnerDaoProvider)
+        .bewerten(f.wortId, widget.uebung, gewusst: ok);
+    setState(() {
+      if (ok) _richtig++;
+      _i++;
+      _gewaehlt = null;
+      _eingabe.clear();
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final titel = AppL10n.t(context, 'uebung_${widget.uebung}');
+    if (!_geladen) {
+      return const Scaffold(body: Center(child: CircularProgressIndicator()));
+    }
+    if (_fragen.isEmpty) {
+      return Scaffold(
+        appBar: AppBar(title: Text(titel)),
+        body: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(AppSizes.lg),
+            child: Text(AppL10n.t(context, 'uebung_keine'),
+                textAlign: TextAlign.center),
+          ),
+        ),
+      );
+    }
+    if (_i >= _fragen.length) {
+      return Scaffold(
+        appBar: AppBar(title: Text(titel)),
+        body: Center(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const Icon(Icons.emoji_events_rounded, size: 64),
+              const SizedBox(height: AppSizes.md),
+              Text('$_richtig / ${_fragen.length}',
+                  style: Theme.of(context).textTheme.headlineMedium),
+              const SizedBox(height: AppSizes.lg),
+              VoxButton.primary(
+                label: AppL10n.t(context, 'uebung_fertig'),
+                onPressed: () => Navigator.of(context).maybePop(),
+              ),
+            ],
+          ),
+        ),
+      );
+    }
+
+    final f = _fragen[_i];
+    final theme = Theme.of(context);
+    final fa = AppL10n.isFa(context);
+    final beantwortet = _gewaehlt != null;
+    final ok = beantwortet && f.richtig(_gewaehlt!);
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('$titel · ${_i + 1}/${_fragen.length}'),
+        bottom: PreferredSize(
+          preferredSize: const Size.fromHeight(4),
+          child: LinearProgressIndicator(value: _i / _fragen.length),
+        ),
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(AppSizes.lg),
+        children: [
+          if (f.hinweis != null)
+            Text('(${f.hinweis![fa ? 'fa' : 'en']})',
+                textAlign: TextAlign.center,
+                style: theme.textTheme.titleSmall
+                    ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+          const SizedBox(height: AppSizes.md),
+          Text(f.frage,
+              key: const ValueKey('uebung_frage'),
+              textAlign: TextAlign.center,
+              textDirection: TextDirection.ltr,
+              style: theme.textTheme.headlineSmall
+                  ?.copyWith(fontWeight: FontWeight.w800)),
+          const SizedBox(height: AppSizes.xl),
+          if (!f.schreiben)
+            for (final o in f.optionen)
+              Padding(
+                padding: const EdgeInsets.only(bottom: AppSizes.sm),
+                child: _Option(
+                  text: o,
+                  zustand: !beantwortet
+                      ? null
+                      : o == f.antwort
+                          ? true
+                          : (o == _gewaehlt ? false : null),
+                  onTap: beantwortet ? null : () => _antworten(o),
+                ),
+              )
+          else ...[
+            TextField(
+              key: const ValueKey('uebung_eingabe'),
+              controller: _eingabe,
+              enabled: !beantwortet,
+              textDirection: TextDirection.ltr,
+              autocorrect: false,
+              enableSuggestions: false,
+              decoration: InputDecoration(
+                  border: const OutlineInputBorder(),
+                  hintText: AppL10n.t(context, 'uebung_schreiben')),
+              onSubmitted: beantwortet ? null : _antworten,
+            ),
+            const SizedBox(height: AppSizes.sm),
+            Wrap(
+              spacing: 8,
+              alignment: WrapAlignment.center,
+              children: [
+                for (final z in const ['ä', 'ö', 'ü', 'ß'])
+                  ActionChip(
+                    label: Text(z),
+                    onPressed: beantwortet
+                        ? null
+                        : () {
+                            final t = _eingabe.text;
+                            final sel = _eingabe.selection;
+                            final pos = sel.isValid ? sel.start : t.length;
+                            _eingabe.value = TextEditingValue(
+                              text: t.replaceRange(
+                                  pos, sel.isValid ? sel.end : t.length, z),
+                              selection:
+                                  TextSelection.collapsed(offset: pos + 1),
+                            );
+                          },
+                  ),
+              ],
+            ),
+            if (!beantwortet) ...[
+              const SizedBox(height: AppSizes.md),
+              VoxButton.primary(
+                label: AppL10n.t(context, 'uebung_pruefen'),
+                onPressed: () => _antworten(_eingabe.text),
+              ),
+            ],
+          ],
+          if (beantwortet) ...[
+            const SizedBox(height: AppSizes.lg),
+            Text(
+              ok
+                  ? AppL10n.t(context, 'uebung_richtig')
+                  : '${AppL10n.t(context, 'uebung_falsch')} ${f.antwort}',
+              key: const ValueKey('uebung_ergebnis'),
+              textAlign: TextAlign.center,
+              style: theme.textTheme.titleMedium?.copyWith(
+                  color: ok ? Colors.green.shade700 : Colors.red.shade700,
+                  fontWeight: FontWeight.w800),
+            ),
+            const SizedBox(height: AppSizes.md),
+            VoxButton.primary(
+              label: AppL10n.t(context, 'uebung_weiter'),
+              onPressed: _weiter,
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class _Option extends StatelessWidget {
+  const _Option({required this.text, this.zustand, this.onTap});
+  final String text;
+
+  /// null = neutral, true = richtig, false = falsch gewählt.
+  final bool? zustand;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final farbe = switch (zustand) {
+      true => Colors.green.shade100,
+      false => Colors.red.shade100,
+      null => scheme.surfaceContainerHigh,
+    };
+    return Material(
+      color: farbe,
+      borderRadius: BorderRadius.circular(12),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(12),
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 16),
+          child: Text(text,
+              textAlign: TextAlign.center,
+              textDirection: TextDirection.ltr,
+              style: Theme.of(context)
+                  .textTheme
+                  .titleMedium
+                  ?.copyWith(fontWeight: FontWeight.w700)),
+        ),
+      ),
+    );
+  }
+}
+
+/// Auswahl der Übungen eines Decks — mit der Zahl der heute dranen Karten.
+Future<void> uebungAuswahlZeigen(BuildContext context, String? deckId) =>
+    showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      builder: (_) => _UebungAuswahl(deckId: deckId),
+    );
+
+class _UebungAuswahl extends ConsumerWidget {
+  const _UebungAuswahl({this.deckId});
+  final String? deckId;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    return SafeArea(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Text(AppL10n.t(context, 'uebungen_titel'),
+              style: Theme.of(context).textTheme.titleMedium),
+          for (final u in uebungenNeu)
+            Consumer(builder: (context, ref, _) {
+              final n = ref
+                  .watch(leitnerUebungSitzungProvider(
+                      (deckId: deckId, uebung: u)))
+                  .valueOrNull
+                  ?.length;
+              return ListTile(
+                key: ValueKey('uebung_wahl_$u'),
+                leading: const Icon(Icons.fitness_center_rounded),
+                title: Text(AppL10n.t(context, 'uebung_$u')),
+                trailing: Text(n == null ? '…' : '$n'),
+                enabled: (n ?? 0) > 0,
+                onTap: () {
+                  Navigator.of(context).pop();
+                  Navigator.of(context).push(MaterialPageRoute(
+                      builder: (_) =>
+                          UebungSitzungScreen(uebung: u, deckId: deckId)));
+                },
+              );
+            }),
+          Padding(
+            padding: const EdgeInsets.all(AppSizes.md),
+            child: Text(AppL10n.t(context, 'uebung_notiz_hinweis'),
+                textAlign: TextAlign.center,
+                style: Theme.of(context).textTheme.bodySmall),
+          ),
+        ],
+      ),
+    );
+  }
+}

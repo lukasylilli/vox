@@ -12,6 +12,8 @@ import '../controllers/verb_praep_controller.dart';
 import '../models/verb_praep.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../auswendiglernen/widgets/deck_karten_liste.dart';
+import '../../leitner/data/standard_decks.dart' show standardDeckPraefix;
+import '../../leitner/screens/uebung_sitzung_screen.dart';
 
 class VerbPraepListScreen extends ConsumerStatefulWidget {
   const VerbPraepListScreen({super.key});
@@ -103,6 +105,15 @@ class _VerbPraepListScreenState extends ConsumerState<VerbPraepListScreen> {
       appBar: AppBar(
         title: Text(AppL10n.t(context, 'verb_praep_title')),
         actions: [
+          // X.5 (Lukas 2026-12-06): Übungen dieses Decks = sein Buch-Deck
+          // im Leitner (Standard-Deck «VOX-Bücher»).
+          IconButton(
+            key: const ValueKey('deck_uebungen'),
+            icon: const Icon(Icons.fitness_center_rounded),
+            tooltip: AppL10n.t(context, 'uebungen_titel'),
+            onPressed: () => uebungAuswahlZeigen(
+                context, '${standardDeckPraefix}buch:verben_mit_praepositionen'),
+          ),
           VoxIconButton(
             icon: Icons.menu_book_rounded,
             tooltip  : AppL10n.t(context, 'view_grammar'),

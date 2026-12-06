@@ -18,6 +18,7 @@ import '../../../core/database/app_database.dart';
 import '../../../core/database/dao/leitner_dao.dart';
 import '../../../core/leitner/deck_baum.dart';
 import '../../../core/leitner/deck_sitzung.dart';
+import '../data/uebung_fragen.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../wortschatz/controllers/wortschatz_filter_controller.dart'
     show alleWortBuecherProvider, voxBuecherProvider;
@@ -317,11 +318,20 @@ final geloeschteStandardDecksProvider =
 /// Die Rechnung «was ist heute dran, wie weit ist jedes Deck» (X.4,
 /// core/leitner/deck_sitzung.dart) — aus Decks, Zuordnungen und dem
 /// Fortschritt der Übung «Bedeutung» (bis X.5 die einzige Übung).
-final deckRechnerProvider = FutureProvider<DeckRechner>((ref) async {
+final deckRechnerProvider = FutureProvider<DeckRechner>(
+    (ref) => ref.watch(deckRechnerUebungProvider(uebungBedeutung).future));
+
+/// Dieselbe Rechnung für EINE Übung (X.5, Prinzip 6): eigener Fortschritt,
+/// und nur Karten, für die es eine Frage dieser Übung gibt (Prinzip 7).
+final deckRechnerUebungProvider =
+    FutureProvider.family<DeckRechner, String>((ref, uebung) async {
   final decks = await ref.watch(deckListeProvider.future);
   final zuordnung = await ref.watch(deckZuordnungenProvider.future);
   final fortschritt =
-      await ref.watch(leitnerFortschrittProvider(uebungBedeutung).future);
+      await ref.watch(leitnerFortschrittProvider(uebung).future);
+  final byId = uebung == uebungBedeutung
+      ? null
+      : await ref.watch(vokabIndexByIdProvider.future);
   // Standard-Decks: Wörter aus den Daten, dazu was der Nutzer von Hand
   // hineingelegt hat. Fehlen die Daten noch (lädt), zählen nur die Zeilen.
   final std = decks.any((d) => istStandardDeck(d.id))
@@ -334,6 +344,11 @@ final deckRechnerProvider = FutureProvider<DeckRechner>((ref) async {
   for (final z in zuordnung) {
     final l = woerter[z.deckId] ??= [];
     if (!istStandardDeck(z.deckId) || !l.contains(z.wortId)) l.add(z.wortId);
+  }
+  if (byId != null) {
+    for (final l in woerter.values) {
+      l.retainWhere((w) => uebungPasst(uebung, byId[w], byId));
+    }
   }
   final modi = LeitnerDao.modi(decks);
   return DeckRechner(
@@ -362,6 +377,13 @@ final leitnerSitzungProvider =
     FutureProvider.family<List<String>, String?>((ref, deckId) async {
   final r = await ref.watch(deckRechnerProvider.future);
   return deckId == null ? r.sitzungAlle() : r.sitzung(deckId);
+});
+
+/// Heute zu übende Karten EINER Übung (X.5) — eines Decks oder aller.
+final leitnerUebungSitzungProvider = FutureProvider.family<List<String>,
+    ({String? deckId, String uebung})>((ref, a) async {
+  final r = await ref.watch(deckRechnerUebungProvider(a.uebung).future);
+  return a.deckId == null ? r.sitzungAlle() : r.sitzung(a.deckId!);
 });
 
 /// Die Wörter EINES Decks (ohne Subdecks) zum Anzeigen: `wert` ist ein

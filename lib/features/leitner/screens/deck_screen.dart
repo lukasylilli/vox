@@ -27,6 +27,7 @@ import '../../wortschatz/controllers/word_controller.dart';
 import '../../wortschatz/data/such_rang.dart';
 import '../../wortschatz/widgets/wortschatz_zeile.dart';
 import '../controllers/leitner_controller.dart';
+import 'uebung_sitzung_screen.dart';
 import '../widgets/deck_zeile.dart';
 
 class DeckScreen extends ConsumerWidget {
@@ -67,6 +68,13 @@ class DeckScreen extends ConsumerWidget {
       appBar: AppBar(
         title: Text(deck.name),
         actions: [
+          // X.5: die neuen Übungen dieses Decks.
+          IconButton(
+            key: const ValueKey('deck_uebungen'),
+            icon: const Icon(Icons.fitness_center_rounded),
+            tooltip: AppL10n.t(context, 'uebungen_titel'),
+            onPressed: () => uebungAuswahlZeigen(context, deckId),
+          ),
           DeckMenue(
             deck: deck,
             obersteEbene: tiefe == 0,
