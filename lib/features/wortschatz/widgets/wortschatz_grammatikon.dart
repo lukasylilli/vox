@@ -75,6 +75,7 @@ Map<String, dynamic>? grammatikonKarteAus(WordModel w) {
 
     // Ausdruck (Lukas 2026-12-06): kein Symbol.
     case WordType.ausdruck:
+    case WordType.zusammenfassung:
     case WordType.sonstige:
       return null;
   }

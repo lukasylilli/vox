@@ -50,6 +50,7 @@ const altwortTypZuWortart = <String, Set<String>>{
   'pronomen': {'pronomen'},
   'zahl': {'numerale'},
   'ausdruck': {'ausdruck'},
+  'zusammenfassung': {'zusammenfassung'},
   'sonstige': {'artikel', 'adverb'},
 };
 

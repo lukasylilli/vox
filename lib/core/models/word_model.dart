@@ -17,6 +17,9 @@ enum WordType {
   // Wortschatz Schritt 3b (Lukas 2026-12-06): Ausdrücke (NVV, Redewendung,
   // Redemittel) — eigene Karten, eigene Wortart «ausdruck».
   ausdruck     ('Ausdruck'),
+  // Lukas 2026-12-06: Zusammenfassungskarte eines Auswendiglernen-Decks
+  // (ein Wort: Formen + Präpositionen) — eigene Schaltfläche im Filter.
+  zusammenfassung('Zusammenfassung'),
   sonstige     ('Sonstige');
 
   const WordType(this.label);
