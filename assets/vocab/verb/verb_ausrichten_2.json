@@ -1,0 +1,204 @@
+{
+  "schema": "3.0",
+  "id": "verb_ausrichten_2",
+  "wort": "ausrichten",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "پیغام رساندن",
+      "سلام رساندن"
+    ],
+    "en": [
+      "to pass on (a message)",
+      "to tell"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ˈaʊ̯sˌʁɪçtn̩",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Richte ihm bitte Grüße aus!",
+      "uebersetzung": {
+        "fa": "لطفاً سلام مرا به او برسان!",
+        "en": "Please give him my regards!"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihm"
+        ],
+        "akkusativ": [
+          "Grüße"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Kann ich ihr etwas ausrichten? Sie ist gerade in einer Besprechung.",
+      "uebersetzung": {
+        "fa": "می‌توانم پیغامی به او برسانم؟ الان در جلسه است.",
+        "en": "Can I give her a message? She's in a meeting right now."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihr"
+        ],
+        "akkusativ": [
+          "etwas"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "mitteilen",
+      "uebersetzung": {
+        "fa": "اطلاع دادن",
+        "en": "to inform"
+      }
+    },
+    {
+      "wort": "übermitteln",
+      "uebersetzung": {
+        "fa": "رساندن",
+        "en": "to convey"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "aus- + richten (مرتب کردن، هدایت کردن)",
+    "en": "aus- + richten (to direct)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "ausrichten",
+      "praeteritum": "richtete aus",
+      "partizip2": "ausgerichtet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "richte aus",
+        "du": "richtest aus",
+        "er_sie_es": "richtet aus",
+        "wir": "richten aus",
+        "ihr": "richtet aus",
+        "sie_Sie": "richten aus"
+      },
+      "praeteritum": {
+        "ich": "richtete aus",
+        "du": "richtetest aus",
+        "er_sie_es": "richtete aus",
+        "wir": "richteten aus",
+        "ihr": "richtetet aus",
+        "sie_Sie": "richteten aus"
+      },
+      "konjunktiv1": {
+        "ich": "richte aus",
+        "du": "richtest aus",
+        "er_sie_es": "richte aus",
+        "wir": "richten aus",
+        "ihr": "richtet aus",
+        "sie_Sie": "richten aus"
+      },
+      "konjunktiv2": {
+        "ich": "richtete aus",
+        "du": "richtetest aus",
+        "er_sie_es": "richtete aus",
+        "wir": "richteten aus",
+        "ihr": "richtetet aus",
+        "sie_Sie": "richteten aus"
+      },
+      "imperativ": {
+        "du": "Richte aus!",
+        "ihr": "Richtet aus!",
+        "Sie": "Richten Sie aus!"
+      }
+    },
+    "partizip1": "ausrichtend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "aus",
+      "grundverb": "richten",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Nachricht",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خبر",
+          "en": "message"
+        },
+        "id_ref": "nomen_nachricht"
+      },
+      {
+        "wort": "mitteilen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "اطلاع دادن",
+          "en": "to inform"
+        },
+        "id_ref": "verb_mitteilen"
+      },
+      {
+        "wort": "das Telefon",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تلفن",
+          "en": "telephone"
+        },
+        "id_ref": "nomen_telefon"
+      },
+      {
+        "wort": "die Besprechung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جلسه",
+          "en": "meeting"
+        },
+        "id_ref": "nomen_besprechung"
+      },
+      {
+        "wort": "der Bescheid",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اطلاع",
+          "en": "information"
+        },
+        "id_ref": "nomen_bescheid"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

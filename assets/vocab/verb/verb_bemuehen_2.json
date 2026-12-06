@@ -1,0 +1,202 @@
+{
+  "schema": "3.0",
+  "id": "verb_bemuehen_2",
+  "wort": "bemühen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "رسیدگی کردن",
+      "مراقبت کردن"
+    ],
+    "en": [
+      "to look after",
+      "to attend to"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Gesundheit",
+    "Familie"
+  ],
+  "ipa": "bəˈmyːən",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie bemüht sich um den Gast.",
+      "uebersetzung": {
+        "fa": "او به مهمان رسیدگی می‌کند.",
+        "en": "She attends to the guest."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Mehrere Ärzte bemühten sich stundenlang um den verletzten Mann.",
+      "uebersetzung": {
+        "fa": "چند پزشک ساعت‌ها به مرد زخمی رسیدگی کردند.",
+        "en": "Several doctors attended to the injured man for hours."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich kümmern",
+      "uebersetzung": {
+        "fa": "رسیدگی کردن",
+        "en": "to take care"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- + mühen (زحمت دادن)",
+    "en": "be- + mühen (to trouble)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich um + Akk bemühen",
+        "bedeutung": "sich um jemanden kümmern",
+        "beispiel": "Die Pflegerin bemüht sich um jeden Patienten.",
+        "uebersetzung": {
+          "fa": "پرستار به هر بیماری رسیدگی می‌کند.",
+          "en": "The nurse looks after every patient."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "bemühen",
+      "praeteritum": "bemühte",
+      "partizip2": "bemüht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "bemühe",
+        "du": "bemühst",
+        "er_sie_es": "bemüht",
+        "wir": "bemühen",
+        "ihr": "bemüht",
+        "sie_Sie": "bemühen"
+      },
+      "praeteritum": {
+        "ich": "bemühte",
+        "du": "bemühtest",
+        "er_sie_es": "bemühte",
+        "wir": "bemühten",
+        "ihr": "bemühtet",
+        "sie_Sie": "bemühten"
+      },
+      "konjunktiv1": {
+        "ich": "bemühe",
+        "du": "bemühest",
+        "er_sie_es": "bemühe",
+        "wir": "bemühen",
+        "ihr": "bemühet",
+        "sie_Sie": "bemühen"
+      },
+      "konjunktiv2": {
+        "ich": "bemühte",
+        "du": "bemühtest",
+        "er_sie_es": "bemühte",
+        "wir": "bemühten",
+        "ihr": "bemühtet",
+        "sie_Sie": "bemühten"
+      },
+      "imperativ": {
+        "du": "Bemüh!",
+        "ihr": "Bemüht!",
+        "Sie": "Bemühen Sie!"
+      }
+    },
+    "partizip1": "bemühend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "mühen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "kümmern",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مراقبت کردن، رسیدگی کردن به",
+          "en": "to take care of, to look after"
+        },
+        "id_ref": "verb_kuemmern"
+      },
+      {
+        "wort": "der Patient",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        "id_ref": "nomen_patient"
+      },
+      {
+        "wort": "die Pflege",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مراقبت",
+          "en": "care"
+        },
+        "id_ref": "nomen_pflege"
+      },
+      {
+        "wort": "der Besuch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دیدار",
+          "en": "visit"
+        },
+        "id_ref": "nomen_besuch"
+      },
+      {
+        "wort": "helfen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کمک کردن",
+          "en": "to help"
+        },
+        "id_ref": "verb_helfen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

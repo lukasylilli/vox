@@ -1,0 +1,188 @@
+{
+  "schema": "3.0",
+  "id": "verb_bemuehen_3",
+  "wort": "bemühen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "زحمت دادن (به کسی)"
+    ],
+    "en": [
+      "to trouble (someone)",
+      "to call upon"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "bəˈmyːən",
+  "anmerkung": "gehoben: jemanden in Anspruch nehmen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Darf ich Sie kurz bemühen?",
+      "uebersetzung": {
+        "fa": "اجازه هست یک لحظه زحمتتان بدهم؟",
+        "en": "May I trouble you for a moment?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Sie"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Wegen einer Kleinigkeit wollte sie den Arzt nicht mitten in der Nacht bemühen.",
+      "uebersetzung": {
+        "fa": "نمی‌خواست به‌خاطر یک چیز جزئی نیمه‌شب به پزشک زحمت بدهد.",
+        "en": "She didn't want to trouble the doctor in the middle of the night for a trifle."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Arzt"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "stören",
+      "uebersetzung": {
+        "fa": "مزاحم شدن",
+        "en": "to disturb"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- + mühen (زحمت دادن)",
+    "en": "be- + mühen (to trouble)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "bemühen",
+      "praeteritum": "bemühte",
+      "partizip2": "bemüht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "bemühe",
+        "du": "bemühst",
+        "er_sie_es": "bemüht",
+        "wir": "bemühen",
+        "ihr": "bemüht",
+        "sie_Sie": "bemühen"
+      },
+      "praeteritum": {
+        "ich": "bemühte",
+        "du": "bemühtest",
+        "er_sie_es": "bemühte",
+        "wir": "bemühten",
+        "ihr": "bemühtet",
+        "sie_Sie": "bemühten"
+      },
+      "konjunktiv1": {
+        "ich": "bemühe",
+        "du": "bemühest",
+        "er_sie_es": "bemühe",
+        "wir": "bemühen",
+        "ihr": "bemühet",
+        "sie_Sie": "bemühen"
+      },
+      "konjunktiv2": {
+        "ich": "bemühte",
+        "du": "bemühtest",
+        "er_sie_es": "bemühte",
+        "wir": "bemühten",
+        "ihr": "bemühtet",
+        "sie_Sie": "bemühten"
+      },
+      "imperativ": {
+        "du": "Bemüh!",
+        "ihr": "Bemüht!",
+        "Sie": "Bemühen Sie!"
+      }
+    },
+    "partizip1": "bemühend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "mühen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "stören",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مزاحم شدن",
+          "en": "to disturb"
+        },
+        "id_ref": "verb_stoeren"
+      },
+      {
+        "wort": "der Umstand",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "شرایط",
+          "en": "circumstance"
+        },
+        "id_ref": "nomen_umstand"
+      },
+      {
+        "wort": "bitten",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خواهش کردن",
+          "en": "to ask (for)"
+        },
+        "id_ref": "verb_bitten"
+      },
+      {
+        "wort": "die Hilfe",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کمک",
+          "en": "help"
+        },
+        "id_ref": "nomen_hilfe"
+      },
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

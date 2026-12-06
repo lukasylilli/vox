@@ -1,0 +1,201 @@
+{
+  "schema": "3.0",
+  "id": "verb_versorgen_2",
+  "wort": "versorgen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "مراقبت کردن",
+      "رسیدگی کردن (به بیمار)"
+    ],
+    "en": [
+      "to look after",
+      "to care for",
+      "to treat"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gesundheit",
+    "Familie"
+  ],
+  "ipa": "fɛɐ̯ˈzɔʁɡn̩",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wer versorgt die Kinder?",
+      "uebersetzung": {
+        "fa": "چه کسی از بچه‌ها مراقبت می‌کند؟",
+        "en": "Who looks after the children?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Kinder"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Sanitäter versorgten die Verletzten noch an der Unfallstelle.",
+      "uebersetzung": {
+        "fa": "امدادگران همان‌جا در محل حادثه به مجروحان رسیدگی کردند.",
+        "en": "The paramedics treated the injured at the scene of the accident."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Verletzten"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "pflegen",
+      "uebersetzung": {
+        "fa": "پرستاری کردن",
+        "en": "to nurse"
+      }
+    },
+    {
+      "wort": "sich kümmern",
+      "uebersetzung": {
+        "fa": "رسیدگی کردن",
+        "en": "to take care"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + sorgen (مراقبت کردن)",
+    "en": "ver- + sorgen (to care)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "versorgen",
+      "praeteritum": "versorgte",
+      "partizip2": "versorgt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "versorge",
+        "du": "versorgst",
+        "er_sie_es": "versorgt",
+        "wir": "versorgen",
+        "ihr": "versorgt",
+        "sie_Sie": "versorgen"
+      },
+      "praeteritum": {
+        "ich": "versorgte",
+        "du": "versorgtest",
+        "er_sie_es": "versorgte",
+        "wir": "versorgten",
+        "ihr": "versorgtet",
+        "sie_Sie": "versorgten"
+      },
+      "konjunktiv1": {
+        "ich": "versorge",
+        "du": "versorgest",
+        "er_sie_es": "versorge",
+        "wir": "versorgen",
+        "ihr": "versorget",
+        "sie_Sie": "versorgen"
+      },
+      "konjunktiv2": {
+        "ich": "versorgte",
+        "du": "versorgtest",
+        "er_sie_es": "versorgte",
+        "wir": "versorgten",
+        "ihr": "versorgtet",
+        "sie_Sie": "versorgten"
+      },
+      "imperativ": {
+        "du": "Versorg!",
+        "ihr": "Versorgt!",
+        "Sie": "Versorgen Sie!"
+      }
+    },
+    "partizip1": "versorgend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "sorgen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Versorgung",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "تأمین معاش",
+          "en": "maintenance"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_versorgung_2"
+      },
+      {
+        "wort": "pflegen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "(از بیمار، سالمند یا کودکی) پرستاری و مراقبت کردن",
+          "en": "to nurse, to care for"
+        },
+        "id_ref": "verb_pflegen"
+      },
+      {
+        "wort": "der Patient",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        "id_ref": "nomen_patient"
+      },
+      {
+        "wort": "die Wunde",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "زخم",
+          "en": "wound"
+        },
+        "id_ref": "nomen_wunde"
+      },
+      {
+        "wort": "kümmern",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مراقبت کردن، رسیدگی کردن به",
+          "en": "to take care of, to look after"
+        },
+        "id_ref": "verb_kuemmern"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

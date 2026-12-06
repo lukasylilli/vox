@@ -1,0 +1,190 @@
+{
+  "schema": "3.0",
+  "id": "verb_berufen",
+  "wort": "berufen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "منصوب کردن",
+      "(به سمتی) فراخواندن"
+    ],
+    "en": [
+      "to appoint",
+      "to call (to a post)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Arbeit",
+    "Bildung"
+  ],
+  "ipa": "bəˈʁuːfn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Man hat sie nach Wien berufen.",
+      "uebersetzung": {
+        "fa": "او را به وین فراخواندند.",
+        "en": "She was appointed to a post in Vienna."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sie"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Universität hat ihn als Professor für Medizin berufen.",
+      "uebersetzung": {
+        "fa": "دانشگاه او را به‌عنوان استاد پزشکی منصوب کرد.",
+        "en": "The university appointed him professor of medicine."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "ernennen",
+      "uebersetzung": {
+        "fa": "منصوب کردن",
+        "en": "to appoint"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- + rufen (صدا زدن)",
+    "en": "be- + rufen (to call)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "berufen",
+      "praeteritum": "berief",
+      "partizip2": "berufen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "berufe",
+        "du": "berufst",
+        "er_sie_es": "beruft",
+        "wir": "berufen",
+        "ihr": "beruft",
+        "sie_Sie": "berufen"
+      },
+      "praeteritum": {
+        "ich": "berief",
+        "du": "beriefst",
+        "er_sie_es": "berief",
+        "wir": "beriefen",
+        "ihr": "berieft",
+        "sie_Sie": "beriefen"
+      },
+      "konjunktiv1": {
+        "ich": "berufe",
+        "du": "berufest",
+        "er_sie_es": "berufe",
+        "wir": "berufen",
+        "ihr": "berufet",
+        "sie_Sie": "berufen"
+      },
+      "konjunktiv2": {
+        "ich": "beriefe",
+        "du": "beriefest",
+        "er_sie_es": "beriefe",
+        "wir": "beriefen",
+        "ihr": "beriefet",
+        "sie_Sie": "beriefen"
+      },
+      "imperativ": {
+        "du": "Berufe!",
+        "ihr": "Beruft!",
+        "Sie": "Berufen Sie!"
+      }
+    },
+    "partizip1": "berufend",
+    "nominalisierung": "die Berufung",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "rufen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "u-ie-u",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Berufung",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "انتصاب",
+          "en": "appointment"
+        },
+        "id_ref": "nomen_berufung"
+      },
+      {
+        "wort": "der Professor",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "استاد (دانشگاه)",
+          "en": "professor"
+        },
+        "id_ref": "nomen_professor"
+      },
+      {
+        "wort": "das Amt",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اداره",
+          "en": "office"
+        },
+        "id_ref": "nomen_amt"
+      },
+      {
+        "wort": "die Stelle",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جا",
+          "en": "place"
+        },
+        "id_ref": "nomen_stelle"
+      },
+      {
+        "wort": "der Beruf",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شغل",
+          "en": "profession"
+        },
+        "id_ref": "nomen_beruf"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

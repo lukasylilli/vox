@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_verfuegen_3",
+  "wort": "verfügen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "رفتن",
+      "تشریف بردن"
+    ],
+    "en": [
+      "to proceed (to)",
+      "to betake oneself"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Behörden"
+  ],
+  "ipa": "fɛɐ̯ˈfyːɡn̩",
+  "anmerkung": "Amtssprache, veraltet: «sich irgendwohin verfügen».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": "veraltet",
+  "ersatz": {
+    "wort": "begeben",
+    "wortart": "verb",
+    "uebersetzung": {
+      "fa": "رفتن",
+      "en": "to proceed"
+    },
+    "id_ref": "verb_begeben"
+  },
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er verfügte sich nach Hause.",
+      "uebersetzung": {
+        "fa": "او به خانه رفت.",
+        "en": "He proceeded home."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach der Sitzung verfügte sich der Minister in sein Büro.",
+      "uebersetzung": {
+        "fa": "بعد از جلسه، وزیر به دفترش رفت.",
+        "en": "After the meeting the minister betook himself to his office."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + fügen (جور کردن، وصل کردن)",
+    "en": "ver- + fügen (to join)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "verfügen",
+      "praeteritum": "verfügte",
+      "partizip2": "verfügt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verfüge",
+        "du": "verfügst",
+        "er_sie_es": "verfügt",
+        "wir": "verfügen",
+        "ihr": "verfügt",
+        "sie_Sie": "verfügen"
+      },
+      "praeteritum": {
+        "ich": "verfügte",
+        "du": "verfügtest",
+        "er_sie_es": "verfügte",
+        "wir": "verfügten",
+        "ihr": "verfügtet",
+        "sie_Sie": "verfügten"
+      },
+      "konjunktiv1": {
+        "ich": "verfüge",
+        "du": "verfügest",
+        "er_sie_es": "verfüge",
+        "wir": "verfügen",
+        "ihr": "verfüget",
+        "sie_Sie": "verfügen"
+      },
+      "konjunktiv2": {
+        "ich": "verfügte",
+        "du": "verfügtest",
+        "er_sie_es": "verfügte",
+        "wir": "verfügten",
+        "ihr": "verfügtet",
+        "sie_Sie": "verfügten"
+      },
+      "imperativ": {
+        "du": "Verfüg!",
+        "ihr": "Verfügt!",
+        "Sie": "Verfügen Sie!"
+      }
+    },
+    "partizip1": "verfügend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "fügen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "begeben",
+        "wortart": "verb",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "(sich begeben) رفتن، رهسپار شدن (رسمی)",
+          "en": "to proceed"
+        },
+        "id_ref": "verb_begeben"
+      },
+      {
+        "wort": "gehen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رفتن، راه رفتن",
+          "en": "to go, to walk"
+        },
+        "id_ref": "verb_gehen"
+      },
+      {
+        "wort": "der Weg",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "راه",
+          "en": "path"
+        },
+        "id_ref": "nomen_weg"
+      },
+      {
+        "wort": "das Amt",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اداره",
+          "en": "office"
+        },
+        "id_ref": "nomen_amt"
+      },
+      {
+        "wort": "der Minister",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وزیر",
+          "en": "minister"
+        },
+        "id_ref": "nomen_minister"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_erfreuen_3",
+  "wort": "erfreuen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "برخوردار بودن (از)"
+    ],
+    "en": [
+      "to enjoy (good health, popularity)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Gesellschaft"
+  ],
+  "ipa": "ɛɐ̯ˈfʁɔɪ̯ən",
+  "anmerkung": "gehoben, mit Genitiv: «sich einer Sache erfreuen».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er erfreut sich guter Gesundheit.",
+      "uebersetzung": {
+        "fa": "او از سلامتی خوبی برخوردار است.",
+        "en": "He enjoys good health."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Das kleine Café erfreut sich bei Studenten großer Beliebtheit.",
+      "uebersetzung": {
+        "fa": "این کافه‌ی کوچک میان دانشجوها از محبوبیت زیادی برخوردار است.",
+        "en": "The little café enjoys great popularity among students."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- + freuen (شاد کردن)",
+    "en": "er- + freuen (to please)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich + Gen erfreuen",
+        "bedeutung": "etwas Gutes haben",
+        "beispiel": "Die Stadt erfreut sich eines milden Klimas.",
+        "uebersetzung": {
+          "fa": "این شهر از آب‌وهوای معتدلی برخوردار است.",
+          "en": "The city enjoys a mild climate."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "erfreuen",
+      "praeteritum": "erfreute",
+      "partizip2": "erfreut"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "erfreue",
+        "du": "erfreust",
+        "er_sie_es": "erfreut",
+        "wir": "erfreuen",
+        "ihr": "erfreut",
+        "sie_Sie": "erfreuen"
+      },
+      "praeteritum": {
+        "ich": "erfreute",
+        "du": "erfreutest",
+        "er_sie_es": "erfreute",
+        "wir": "erfreuten",
+        "ihr": "erfreutet",
+        "sie_Sie": "erfreuten"
+      },
+      "konjunktiv1": {
+        "ich": "erfreue",
+        "du": "erfreuest",
+        "er_sie_es": "erfreue",
+        "wir": "erfreuen",
+        "ihr": "erfreuet",
+        "sie_Sie": "erfreuen"
+      },
+      "konjunktiv2": {
+        "ich": "erfreute",
+        "du": "erfreutest",
+        "er_sie_es": "erfreute",
+        "wir": "erfreuten",
+        "ihr": "erfreutet",
+        "sie_Sie": "erfreuten"
+      },
+      "imperativ": {
+        "du": "Erfreu!",
+        "ihr": "Erfreut!",
+        "Sie": "Erfreuen Sie!"
+      }
+    },
+    "partizip1": "erfreuend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "freuen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Gesundheit",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سلامتی",
+          "en": "health"
+        },
+        "id_ref": "nomen_gesundheit"
+      },
+      {
+        "wort": "beliebt",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "محبوب",
+          "en": "popular"
+        },
+        "id_ref": "adjektiv_beliebt"
+      },
+      {
+        "wort": "die Beliebtheit",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "محبوبیت",
+          "en": "popularity"
+        },
+        "id_ref": "nomen_beliebtheit"
+      },
+      {
+        "wort": "das Klima",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آب‌وهوا",
+          "en": "climate"
+        },
+        "id_ref": "nomen_klima"
+      },
+      {
+        "wort": "der Ruf",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "صدا زدن",
+          "en": "call"
+        },
+        "id_ref": "nomen_ruf"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

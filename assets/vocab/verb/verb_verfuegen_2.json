@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "verb_verfuegen_2",
+  "wort": "verfügen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "حکم کردن",
+      "دستور دادن (رسمی)"
+    ],
+    "en": [
+      "to decree",
+      "to order"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Recht",
+    "Behörden"
+  ],
+  "ipa": "fɛɐ̯ˈfyːɡn̩",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das Gericht verfügt die Schließung.",
+      "uebersetzung": {
+        "fa": "دادگاه حکم تعطیلی را صادر می‌کند.",
+        "en": "The court orders the closure."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Schließung"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "In ihrem Testament hat sie verfügt, dass das Haus an ihre Nichte geht.",
+      "uebersetzung": {
+        "fa": "او در وصیت‌نامه‌اش مقرر کرده که خانه به خواهرزاده‌اش برسد.",
+        "en": "In her will she decreed that the house should go to her niece."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "anordnen",
+      "uebersetzung": {
+        "fa": "دستور دادن",
+        "en": "to order"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + fügen (جور کردن، وصل کردن)",
+    "en": "ver- + fügen (to join)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "verfügen",
+      "praeteritum": "verfügte",
+      "partizip2": "verfügt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verfüge",
+        "du": "verfügst",
+        "er_sie_es": "verfügt",
+        "wir": "verfügen",
+        "ihr": "verfügt",
+        "sie_Sie": "verfügen"
+      },
+      "praeteritum": {
+        "ich": "verfügte",
+        "du": "verfügtest",
+        "er_sie_es": "verfügte",
+        "wir": "verfügten",
+        "ihr": "verfügtet",
+        "sie_Sie": "verfügten"
+      },
+      "konjunktiv1": {
+        "ich": "verfüge",
+        "du": "verfügest",
+        "er_sie_es": "verfüge",
+        "wir": "verfügen",
+        "ihr": "verfüget",
+        "sie_Sie": "verfügen"
+      },
+      "konjunktiv2": {
+        "ich": "verfügte",
+        "du": "verfügtest",
+        "er_sie_es": "verfügte",
+        "wir": "verfügten",
+        "ihr": "verfügtet",
+        "sie_Sie": "verfügten"
+      },
+      "imperativ": {
+        "du": "Verfüg!",
+        "ihr": "Verfügt!",
+        "Sie": "Verfügen Sie!"
+      }
+    },
+    "partizip1": "verfügend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "fügen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Anordnung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "چینش",
+          "en": "arrangement"
+        },
+        "id_ref": "nomen_anordnung"
+      },
+      {
+        "wort": "das Testament",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وصیت‌نامه",
+          "en": "will"
+        },
+        "id_ref": "nomen_testament"
+      },
+      {
+        "wort": "das Recht",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قانون، حقوق (نظام حقوقی)",
+          "en": "law (legal system)"
+        },
+        "id_ref": "nomen_recht"
+      },
+      {
+        "wort": "das Amt",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اداره",
+          "en": "office"
+        },
+        "id_ref": "nomen_amt"
+      },
+      {
+        "wort": "das Gesetz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قانون",
+          "en": "law"
+        },
+        "id_ref": "nomen_gesetz"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,201 @@
+{
+  "schema": "3.0",
+  "id": "verb_bemuehen",
+  "wort": "bemühen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تلاش کردن",
+      "سعی کردن"
+    ],
+    "en": [
+      "to try hard",
+      "to make an effort",
+      "to strive (for)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit",
+    "Alltag"
+  ],
+  "ipa": "bəˈmyːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich bemühe mich.",
+      "uebersetzung": {
+        "fa": "تلاشم را می‌کنم.",
+        "en": "I'm trying my best."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Der Kellner bemühte sich, alle Gäste schnell zu bedienen.",
+      "uebersetzung": {
+        "fa": "گارسون تلاش کرد همه‌ی مهمان‌ها را سریع پذیرایی کند.",
+        "en": "The waiter tried hard to serve all the guests quickly."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich anstrengen",
+      "uebersetzung": {
+        "fa": "تلاش کردن",
+        "en": "to exert oneself"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- + mühen (زحمت دادن)",
+    "en": "be- + mühen (to trouble)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich bemühen um + Akk",
+        "bedeutung": "sich anstrengen, um etwas zu bekommen",
+        "beispiel": "Er bemüht sich um eine bessere Stelle.",
+        "uebersetzung": {
+          "fa": "او برای یک شغل بهتر تلاش می‌کند.",
+          "en": "He is striving for a better position."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "bemühen",
+      "praeteritum": "bemühte",
+      "partizip2": "bemüht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "bemühe",
+        "du": "bemühst",
+        "er_sie_es": "bemüht",
+        "wir": "bemühen",
+        "ihr": "bemüht",
+        "sie_Sie": "bemühen"
+      },
+      "praeteritum": {
+        "ich": "bemühte",
+        "du": "bemühtest",
+        "er_sie_es": "bemühte",
+        "wir": "bemühten",
+        "ihr": "bemühtet",
+        "sie_Sie": "bemühten"
+      },
+      "konjunktiv1": {
+        "ich": "bemühe",
+        "du": "bemühest",
+        "er_sie_es": "bemühe",
+        "wir": "bemühen",
+        "ihr": "bemühet",
+        "sie_Sie": "bemühen"
+      },
+      "konjunktiv2": {
+        "ich": "bemühte",
+        "du": "bemühtest",
+        "er_sie_es": "bemühte",
+        "wir": "bemühten",
+        "ihr": "bemühtet",
+        "sie_Sie": "bemühten"
+      },
+      "imperativ": {
+        "du": "Bemüh!",
+        "ihr": "Bemüht!",
+        "Sie": "Bemühen Sie!"
+      }
+    },
+    "partizip1": "bemühend",
+    "nominalisierung": "die Bemühung",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "mühen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Bemühung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "تلاش",
+          "en": "effort"
+        },
+        "id_ref": "nomen_bemuehung"
+      },
+      {
+        "wort": "die Anstrengung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تلاش",
+          "en": "effort"
+        },
+        "id_ref": "nomen_anstrengung"
+      },
+      {
+        "wort": "der Versuch",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تلاش",
+          "en": "attempt"
+        },
+        "id_ref": "nomen_versuch"
+      },
+      {
+        "wort": "der Einsatz",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "به‌کارگیری",
+          "en": "use"
+        },
+        "id_ref": "nomen_einsatz"
+      },
+      {
+        "wort": "das Ziel",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مقصد",
+          "en": "destination"
+        },
+        "id_ref": "nomen_ziel"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

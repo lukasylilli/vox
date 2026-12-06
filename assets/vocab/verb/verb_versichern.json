@@ -1,0 +1,196 @@
+{
+  "schema": "3.0",
+  "id": "verb_versichern",
+  "wort": "versichern",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "بیمه کردن"
+    ],
+    "en": [
+      "to insure"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Geld",
+    "Alltag"
+  ],
+  "ipa": "fɛɐ̯ˈzɪçɐn",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich versichere mein Auto.",
+      "uebersetzung": {
+        "fa": "ماشینم را بیمه می‌کنم.",
+        "en": "I'm insuring my car."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mein Auto"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "In Österreich ist jeder Arbeitnehmer automatisch gegen Unfälle versichert.",
+      "uebersetzung": {
+        "fa": "در اتریش هر کارمندی به‌طور خودکار در برابر حوادث بیمه است.",
+        "en": "In Austria every employee is automatically insured against accidents."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + sichern (مطمئن کردن، ایمن کردن)",
+    "en": "ver- + sichern (to secure)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "etwas versichern gegen + Akk",
+        "bedeutung": "eine Versicherung für jemanden oder etwas abschließen",
+        "beispiel": "Er hat sein Auto gegen Diebstahl versichert.",
+        "uebersetzung": {
+          "fa": "او ماشینش را در برابر سرقت بیمه کرده است.",
+          "en": "He has insured his car against theft."
+        }
+      },
+      {
+        "muster": "bei + Dat versichert sein",
+        "bedeutung": "Kunde einer Versicherung sein",
+        "beispiel": "Ich bin bei einer großen Krankenkasse versichert.",
+        "uebersetzung": {
+          "fa": "من نزد یک صندوق بیمه‌ی درمانی بزرگ بیمه هستم.",
+          "en": "I'm insured with a large health insurance fund."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "versichern",
+      "praeteritum": "versicherte",
+      "partizip2": "versichert"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "versichere",
+        "du": "versicherst",
+        "er_sie_es": "versichert",
+        "wir": "versichern",
+        "ihr": "versichert",
+        "sie_Sie": "versichern"
+      },
+      "praeteritum": {
+        "ich": "versicherte",
+        "du": "versichertest",
+        "er_sie_es": "versicherte",
+        "wir": "versicherten",
+        "ihr": "versichertet",
+        "sie_Sie": "versicherten"
+      },
+      "konjunktiv1": {
+        "ich": "versichere",
+        "du": "versicherest",
+        "er_sie_es": "versichere",
+        "wir": "versichern",
+        "ihr": "versichert",
+        "sie_Sie": "versichern"
+      },
+      "konjunktiv2": {
+        "ich": "versicherte",
+        "du": "versichertest",
+        "er_sie_es": "versicherte",
+        "wir": "versicherten",
+        "ihr": "versichertet",
+        "sie_Sie": "versicherten"
+      },
+      "imperativ": {
+        "du": "Versichere!",
+        "ihr": "Versichert!",
+        "Sie": "Versichern Sie!"
+      }
+    },
+    "partizip1": "versichernd",
+    "nominalisierung": "die Versicherung",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "sichern",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Versicherung",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "اطمینان دادن",
+          "en": "assurance"
+        },
+        "id_ref": "nomen_versicherung"
+      },
+      {
+        "wort": "der Schaden",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "خسارت",
+          "en": "damage"
+        },
+        "id_ref": "nomen_schaden"
+      },
+      {
+        "wort": "der Diebstahl",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دزدی",
+          "en": "theft"
+        },
+        "id_ref": "nomen_diebstahl"
+      },
+      {
+        "wort": "der Unfall",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تصادف",
+          "en": "accident"
+        },
+        "id_ref": "nomen_unfall"
+      },
+      {
+        "wort": "der Vertrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "id_ref": "nomen_vertrag"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
