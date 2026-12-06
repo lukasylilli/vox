@@ -107,9 +107,9 @@ class _VerbPraepListScreenState extends ConsumerState<VerbPraepListScreen> {
         actions: [
           // X.5 (Lukas 2026-12-06): Übungen dieses Decks = sein Buch-Deck
           // im Leitner (Standard-Deck «VOX-Bücher»).
-          IconButton(
+          VoxIconButton(
             key: const ValueKey('deck_uebungen'),
-            icon: const Icon(Icons.fitness_center_rounded),
+            icon: Icons.fitness_center_rounded,
             tooltip: AppL10n.t(context, 'uebungen_titel'),
             onPressed: () => uebungAuswahlZeigen(
                 context, '${standardDeckPraefix}buch:verben_mit_praepositionen'),

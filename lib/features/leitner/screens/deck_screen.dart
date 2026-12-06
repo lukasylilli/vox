@@ -69,9 +69,9 @@ class DeckScreen extends ConsumerWidget {
         title: Text(deck.name),
         actions: [
           // X.5: die neuen Übungen dieses Decks.
-          IconButton(
+          VoxIconButton(
             key: const ValueKey('deck_uebungen'),
-            icon: const Icon(Icons.fitness_center_rounded),
+            icon: Icons.fitness_center_rounded,
             tooltip: AppL10n.t(context, 'uebungen_titel'),
             onPressed: () => uebungAuswahlZeigen(context, deckId),
           ),
