@@ -2,66 +2,50 @@
   "schema": "3.0",
   "id": "verb_abkapseln",
   "wort": "abkapseln",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "(خود را) منزوی کردن، کناره گرفتن"
+      "(در پوسته یا کپسول) محصور کردن، کپسوله کردن"
     ],
     "en": [
-      "to isolate oneself",
-      "to cut oneself off"
+      "to encapsulate",
+      "to encyst"
     ]
   },
-  "niveau": "C1",
+  "niveau": "C2",
   "themen": [
-    "Gefühle",
-    "Beziehungen"
+    "Biologie",
+    "Medizin"
   ],
   "ipa": "ˈapˌkapsl̩n",
-  "anmerkung": "Trennbar, meist reflexiv: «sich abkapseln» (kapselte sich ab, hat sich abgekapselt).",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Er kapselt sich ab.",
+      "satz": "Der Körper kapselt den Fremdkörper ab.",
       "uebersetzung": {
-        "fa": "او خودش را منزوی می‌کند.",
-        "en": "He is cutting himself off."
+        "fa": "بدن جسم خارجی را در پوسته‌ای محصور می‌کند.",
+        "en": "The body encapsulates the foreign body."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Seit sie ihren Job verloren hat, kapselt sie sich immer mehr von ihren Freunden ab.",
+      "satz": "Manche Würmer kapseln sich in den Muskeln ab und können dort jahrelang überleben.",
       "uebersetzung": {
-        "fa": "از وقتی کارش را از دست داده، روزبه‌روز بیشتر از دوستانش کناره می‌گیرد.",
-        "en": "Since she lost her job, she has been cutting herself off more and more from her friends."
+        "fa": "بعضی کرم‌ها در ماهیچه‌ها کیسه‌ای دور خود می‌سازند و سال‌ها آن‌جا زنده می‌مانند.",
+        "en": "Some worms encyst in the muscles and can survive there for years."
       }
     }
   ],
-  "synonyme": [
-    {
-      "wort": "sich zurückziehen",
-      "uebersetzung": {
-        "fa": "کناره گرفتن",
-        "en": "to withdraw"
-      }
-    },
-    {
-      "wort": "sich isolieren",
-      "uebersetzung": {
-        "fa": "منزوی شدن",
-        "en": "to isolate oneself"
-      }
-    }
-  ],
-  "antonyme": [
-    {
-      "wort": "sich öffnen",
-      "uebersetzung": {
-        "fa": "باز شدن (به روی دیگران)",
-        "en": "to open up"
-      }
-    }
-  ],
+  "synonyme": [],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "ab- (جدا) + kapseln (در کپسول گذاشتن؛ die Kapsel = کپسول)",
@@ -73,17 +57,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich von + Dat abkapseln",
-        "bedeutung": "sich von anderen isolieren",
-        "beispiel": "Er hat sich von der Familie abgekapselt.",
-        "uebersetzung": {
-          "fa": "او از خانواده کناره گرفته است.",
-          "en": "He has cut himself off from the family."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "abkapseln",
       "praeteritum": "kapselte ab",
@@ -132,8 +106,48 @@
     "nominalisierung": null
   },
   "wortnetz": {
-    "grundwort": "die Kapsel",
+    "grundwort": null,
     "woerter": [
+      {
+        "wort": "einkapseln",
+        "wortart": "verb",
+        "niveau": "C2",
+        "uebersetzung": {
+          "fa": "کپسوله کردن",
+          "en": "to encapsulate"
+        },
+        "id_ref": "verb_einkapseln"
+      },
+      {
+        "wort": "einsam",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تنها، بی‌کس",
+          "en": "lonely"
+        },
+        "id_ref": "adjektiv_einsam"
+      },
+      {
+        "wort": "der Muskel",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ماهیچه",
+          "en": "muscle"
+        },
+        "id_ref": "nomen_muskel"
+      },
+      {
+        "wort": "isolieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جدا کردن",
+          "en": "to isolate"
+        },
+        "id_ref": "verb_isolieren"
+      },
       {
         "wort": "allein",
         "wortart": "adjektiv",
@@ -143,47 +157,6 @@
           "en": "alone"
         },
         "id_ref": "adjektiv_allein"
-      },
-      {
-        "wort": "einsam",
-        "wortart": "adjektiv",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "تنها، بی‌کس",
-          "en": "lonely"
-        },
-        "id_ref": "adjektiv_einsam"
-      },
-      {
-        "wort": "sich zurückziehen",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "کناره گرفتن",
-          "en": "to withdraw"
-        },
-        "id_ref": "verb_sich_zurueckziehen"
-      },
-      {
-        "wort": "die Kapsel",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "کپسول (قهوه)",
-          "en": "capsule"
-        },
-        "homograph": "2",
-        "id_ref": "nomen_kapsel_2"
-      },
-      {
-        "wort": "isolieren",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "منزوی کردن",
-          "en": "to isolate"
-        },
-        "id_ref": "verb_isolieren"
       }
     ]
   },

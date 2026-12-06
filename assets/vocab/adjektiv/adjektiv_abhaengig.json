@@ -2,86 +2,57 @@
   "schema": "3.0",
   "id": "adjektiv_abhaengig",
   "wort": "abhängig",
+  "homograph": null,
   "wortart": "adjektiv",
   "uebersetzung": {
     "fa": [
-      "وابسته",
-      "بستگی داشتن (به)",
-      "معتاد"
+      "وابسته (به شرایط)",
+      "بسته به"
     ],
     "en": [
-      "dependent",
-      "depending (on)",
-      "addicted"
+      "dependent (on)",
+      "depending (on)"
     ]
   },
   "niveau": "B1",
   "themen": [
-    "Alltag",
-    "Gesundheit",
-    "Arbeit"
+    "Alltag"
   ],
   "ipa": "ˈaphɛŋɪç",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
       "satz": "Das ist vom Wetter abhängig.",
       "uebersetzung": {
-        "fa": "این به هوا بستگی دارد.",
+        "fa": "این بستگی به هوا دارد.",
         "en": "That depends on the weather."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Viele junge Leute sind so abhängig von ihrem Handy, dass sie es keine Stunde weglegen können.",
+      "satz": "Ob wir am Wochenende fahren, ist davon abhängig, wie viel Geld wir dann noch haben.",
       "uebersetzung": {
-        "fa": "خیلی از جوان‌ها آن‌قدر به گوشی‌شان وابسته‌اند که یک ساعت هم نمی‌توانند کنارش بگذارند.",
-        "en": "Many young people are so dependent on their phone that they can't put it down for an hour."
+        "fa": "این‌که آخر هفته برویم یا نه، بستگی دارد به این‌که آن موقع چقدر پول داشته باشیم.",
+        "en": "Whether we go at the weekend depends on how much money we still have then."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "angewiesen",
+      "wort": "bedingt",
       "uebersetzung": {
-        "fa": "نیازمند، متکی",
-        "en": "reliant"
-      }
-    },
-    {
-      "wort": "süchtig",
-      "uebersetzung": {
-        "fa": "معتاد",
-        "en": "addicted"
+        "fa": "مشروط",
+        "en": "conditional"
       }
     }
   ],
-  "antonyme": [
-    {
-      "wort": "unabhängig",
-      "uebersetzung": {
-        "fa": "مستقل",
-        "en": "independent"
-      }
-    }
-  ],
-  "komposita": [
-    {
-      "wort": "drogenabhängig",
-      "uebersetzung": {
-        "fa": "معتاد به مواد مخدر",
-        "en": "drug-addicted"
-      }
-    },
-    {
-      "wort": "altersabhängig",
-      "uebersetzung": {
-        "fa": "وابسته به سن",
-        "en": "age-dependent"
-      }
-    }
-  ],
+  "antonyme": [],
+  "komposita": [],
   "etymologie": {
     "fa": "ab- (از) + hängen (آویزان بودن) + -ig",
     "en": "ab- (from) + hängen (to hang) + -ig"
@@ -93,7 +64,7 @@
       "superlativ": "am abhängigsten"
     },
     "steigerung_regelmaessig": true,
-    "gebrauch": "beides",
+    "gebrauch": "praedikativ",
     "mit_praeposition": [
       {
         "muster": "abhängig von + Dat",
@@ -105,8 +76,7 @@
       }
     ],
     "deklinationsbeispiele": [
-      "ein abhängiger Nebensatz",
-      "die abhängige Person"
+      "ein abhängiger Nebensatz"
     ],
     "gegensatzpaar": "abhängig ↔ unabhängig"
   },
@@ -114,29 +84,9 @@
     "grundwort": "hängen",
     "woerter": [
       {
-        "wort": "hängen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "آویزان بودن",
-          "en": "to hang"
-        },
-        "id_ref": "verb_haengen"
-      },
-      {
-        "wort": "unabhängig",
-        "wortart": "adjektiv",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "مستقل",
-          "en": "independent"
-        },
-        "id_ref": "adjektiv_unabhaengig"
-      },
-      {
         "wort": "abhängen",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
           "fa": "بستگی داشتن",
           "en": "to depend"
@@ -144,24 +94,44 @@
         "id_ref": "verb_abhaengen"
       },
       {
-        "wort": "die Abhängigkeit",
+        "wort": "der Wetterbericht",
         "wortart": "nomen",
-        "niveau": "B2",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "وابستگی، اعتیاد",
-          "en": "dependence"
+          "fa": "گزارش هواشناسی",
+          "en": "weather report"
         },
-        "id_ref": "nomen_abhaengigkeit"
+        "id_ref": "nomen_wetterbericht"
       },
       {
-        "wort": "süchtig",
-        "wortart": "adjektiv",
-        "niveau": "B2",
+        "wort": "die Bedingung",
+        "wortart": "nomen",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "معتاد",
-          "en": "addicted"
+          "fa": "شرط",
+          "en": "condition"
         },
-        "id_ref": "adjektiv_suechtig"
+        "id_ref": "nomen_bedingung"
+      },
+      {
+        "wort": "richtungsabhängig",
+        "wortart": "adjektiv",
+        "niveau": "C2",
+        "uebersetzung": {
+          "fa": "وابسته به جهت",
+          "en": "directional"
+        },
+        "id_ref": "adjektiv_richtungsabhaengig"
+      },
+      {
+        "wort": "die Voraussetzung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پیش‌شرط",
+          "en": "requirement"
+        },
+        "id_ref": "nomen_voraussetzung"
       }
     ]
   },

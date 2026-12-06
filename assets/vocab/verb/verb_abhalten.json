@@ -2,58 +2,45 @@
   "schema": "3.0",
   "id": "verb_abhalten",
   "wort": "abhalten",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "برگزار کردن",
-      "بازداشتن، مانع شدن"
+      "(از خود) دور نگه داشتن"
     ],
     "en": [
-      "to hold (an event)",
-      "to keep from"
+      "to hold away (from oneself)"
     ]
   },
-  "niveau": "B1",
+  "niveau": "B2",
   "themen": [
-    "Organisation",
     "Alltag"
   ],
   "ipa": "ˈapˌhaltn̩",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Wir halten morgen eine Sitzung ab.",
+      "satz": "Sie hält das Kind beim Füttern ein Stück ab.",
       "uebersetzung": {
-        "fa": "فردا یک جلسه برگزار می‌کنیم.",
-        "en": "We are holding a meeting tomorrow."
+        "fa": "موقع غذا دادن، بچه را کمی از خودش دور نگه می‌دارد.",
+        "en": "She holds the child a little away from her while feeding it."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Der Regen hat uns nicht davon abgehalten, einen langen Spaziergang zu machen.",
+      "niveau": "B2",
+      "satz": "Er hielt den tropfenden Regenschirm weit von sich ab, damit seine Hose trocken blieb.",
       "uebersetzung": {
-        "fa": "باران ما را از یک پیاده‌روی طولانی بازنداشت.",
-        "en": "The rain didn't stop us from going for a long walk."
+        "fa": "چتر خیس را دور از خودش نگه داشت تا شلوارش خشک بماند.",
+        "en": "He held the dripping umbrella well away from himself so that his trousers stayed dry."
       }
     }
   ],
-  "synonyme": [
-    {
-      "wort": "veranstalten",
-      "uebersetzung": {
-        "fa": "برگزار کردن",
-        "en": "to organise"
-      }
-    },
-    {
-      "wort": "hindern",
-      "uebersetzung": {
-        "fa": "مانع شدن",
-        "en": "to prevent"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -66,17 +53,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "jemanden von + Dat abhalten",
-        "bedeutung": "jemanden daran hindern, etwas zu tun",
-        "beispiel": "Lass dich nicht von der Arbeit abhalten!",
-        "uebersetzung": {
-          "fa": "نگذار مانع کارت شوم (بگذار به کارت برسی)!",
-          "en": "Don't let me keep you from your work!"
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "abhalten",
       "praeteritum": "hielt ab",
@@ -122,61 +99,60 @@
       }
     },
     "partizip1": "abhaltend",
-    "nominalisierung": "die Abhaltung"
+    "nominalisierung": null
   },
   "wortnetz": {
     "grundwort": "halten",
     "woerter": [
       {
-        "wort": "halten",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "نگه داشتن",
-          "en": "to hold"
-        },
-        "id_ref": "verb_halten"
-      },
-      {
-        "wort": "die Sitzung",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "جلسه",
-          "en": "meeting"
-        },
-        "id_ref": "nomen_sitzung"
-      },
-      {
-        "wort": "veranstalten",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "برگزار کردن",
-          "en": "to organise"
-        },
-        "id_ref": "verb_veranstalten"
-      },
-      {
-        "wort": "hindern",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "مانع شدن",
-          "en": "to prevent"
-        },
-        "id_ref": "verb_hindern"
-      },
-      {
-        "wort": "die Wahl",
+        "wort": "der Regenschirm",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "انتخابات",
-          "en": "election"
+          "fa": "چتر (باران)",
+          "en": "umbrella"
         },
-        "homograph": "2",
-        "id_ref": "nomen_wahl_2"
+        "id_ref": "nomen_regenschirm"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "das Kind",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بچه",
+          "en": "child"
+        },
+        "id_ref": "nomen_kind"
+      },
+      {
+        "wort": "das Baby",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نوزاد",
+          "en": "baby"
+        },
+        "id_ref": "nomen_baby"
+      },
+      {
+        "wort": "putzen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تمیز کردن",
+          "en": "to clean"
+        },
+        "id_ref": "verb_putzen"
       }
     ]
   },

@@ -2,38 +2,42 @@
   "schema": "3.0",
   "id": "verb_abgiessen",
   "wort": "abgießen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "آب (چیزی را) خالی کردن",
-      "آبکش کردن"
+      "(مقداری از مایع را) خالی کردن"
     ],
     "en": [
-      "to drain",
-      "to pour off"
+      "to pour off (some liquid)",
+      "to pour out"
     ]
   },
   "niveau": "B2",
   "themen": [
-    "Kochen"
+    "Haushalt"
   ],
   "ipa": "ˈapˌɡiːsn̩",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich gieße die Nudeln ab.",
+      "satz": "Gieß etwas Wasser aus dem Eimer ab!",
       "uebersetzung": {
-        "fa": "آب ماکارونی را خالی می‌کنم.",
-        "en": "I drain the pasta."
+        "fa": "کمی از آب سطل را خالی کن!",
+        "en": "Pour some water out of the bucket!"
       }
     },
     {
       "niveau": "B2",
-      "satz": "Wenn die Kartoffeln weich sind, gießt man das Wasser ab und lässt sie kurz ausdampfen.",
+      "satz": "Der Topf ist zu voll, du musst ein bisschen Suppe abgießen, sonst kocht sie über.",
       "uebersetzung": {
-        "fa": "وقتی سیب‌زمینی‌ها نرم شدند، آبشان را خالی می‌کنند و می‌گذارند کمی بخار شود.",
-        "en": "When the potatoes are soft, you pour off the water and let them steam dry briefly."
+        "fa": "قابلمه خیلی پر است؛ باید کمی سوپ خالی کنی، وگرنه سر می‌رود.",
+        "en": "The pot is too full; you need to pour off a little soup or it will boil over."
       }
     }
   ],
@@ -102,54 +106,54 @@
     "grundwort": "gießen",
     "woerter": [
       {
-        "wort": "gießen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "ریختن، آب دادن",
-          "en": "to pour, to water"
-        },
-        "id_ref": "verb_giessen"
-      },
-      {
-        "wort": "das Sieb",
+        "wort": "der Eimer",
         "wortart": "nomen",
-        "niveau": "B2",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "آبکش",
-          "en": "sieve"
+          "fa": "سطل",
+          "en": "bucket"
         },
-        "id_ref": "nomen_sieb"
+        "id_ref": "nomen_eimer"
       },
       {
-        "wort": "die Nudel",
+        "wort": "die Kanne",
         "wortart": "nomen",
-        "niveau": "A1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "ماکارونی، رشته (پاستا)",
-          "en": "noodle, pasta"
+          "fa": "قوری، پارچ",
+          "en": "pot"
         },
-        "id_ref": "nomen_nudel"
-      },
-      {
-        "wort": "kochen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "پختن",
-          "en": "to cook"
-        },
-        "id_ref": "verb_kochen"
+        "id_ref": "nomen_kanne"
       },
       {
         "wort": "der Topf",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
           "fa": "قابلمه",
           "en": "pot"
         },
         "id_ref": "nomen_topf"
+      },
+      {
+        "wort": "kochen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پختن، آشپزی کردن (برای کسی)",
+          "en": "to cook"
+        },
+        "id_ref": "verb_kochen"
+      },
+      {
+        "wort": "das Sieb",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آبکش",
+          "en": "sieve"
+        },
+        "id_ref": "nomen_sieb"
       }
     ]
   },

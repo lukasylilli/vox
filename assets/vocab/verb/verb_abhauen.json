@@ -2,67 +2,48 @@
   "schema": "3.0",
   "id": "verb_abhauen",
   "wort": "abhauen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "در رفتن، فرار کردن (عامیانه)",
-      "بریدن (با تبر)"
+      "(با تبر) بریدن و جدا کردن"
     ],
     "en": [
-      "to clear off",
-      "to run away",
-      "to chop off"
+      "to chop off",
+      "to cut down"
     ]
   },
-  "niveau": "B1",
+  "niveau": "B2",
   "themen": [
-    "Umgangssprache"
+    "Handwerk",
+    "Natur"
   ],
   "ipa": "ˈapˌhaʊ̯ən",
-  "anmerkung": "Umgangssprachlich «weggehen, fliehen» (haute ab, ist abgehauen). In der Bedeutung «abschlagen» mit haben, Präteritum auch: hieb ab.",
+  "anmerkung": "Perfekt mit «haben»; Präteritum auch: hieb ab.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Hau ab!",
+      "satz": "Er haut den Ast ab.",
       "uebersetzung": {
-        "fa": "برو گمشو!",
-        "en": "Get lost!"
+        "fa": "شاخه را با تبر می‌بُرد.",
+        "en": "He chops off the branch."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Der Dieb ist sofort abgehauen, als er die Polizei kommen sah.",
+      "niveau": "B2",
+      "satz": "Bevor der Sturm kam, haute der Bauer die morschen Äste vom alten Baum ab.",
       "uebersetzung": {
-        "fa": "دزد همین‌که دید پلیس می‌آید فوراً در رفت.",
-        "en": "The thief cleared off immediately when he saw the police coming."
+        "fa": "پیش از رسیدن طوفان، کشاورز شاخه‌های پوسیده‌ی درخت پیر را با تبر برید.",
+        "en": "Before the storm came, the farmer chopped the rotten branches off the old tree."
       }
     }
   ],
-  "synonyme": [
-    {
-      "wort": "weglaufen",
-      "uebersetzung": {
-        "fa": "فرار کردن",
-        "en": "to run away"
-      }
-    },
-    {
-      "wort": "verschwinden",
-      "uebersetzung": {
-        "fa": "ناپدید شدن",
-        "en": "to disappear"
-      }
-    }
-  ],
-  "antonyme": [
-    {
-      "wort": "bleiben",
-      "uebersetzung": {
-        "fa": "ماندن",
-        "en": "to stay"
-      }
-    }
-  ],
+  "synonyme": [],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "ab- (پیشوند: دور شدن، جدا) + hauen (زدن)",
@@ -72,7 +53,7 @@
     "trennbar": true,
     "regelmaessig": false,
     "modalverb": false,
-    "hilfsverb": "sein",
+    "hilfsverb": "haben",
     "reflexiv": "nein",
     "rektion": [],
     "stammformen": {
@@ -126,54 +107,54 @@
     "grundwort": "hauen",
     "woerter": [
       {
-        "wort": "hauen",
-        "wortart": "verb",
+        "wort": "die Axt",
+        "wortart": "nomen",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "زدن",
-          "en": "to hit"
+          "fa": "تبر",
+          "en": "axe"
         },
-        "id_ref": "verb_hauen"
+        "id_ref": "nomen_axt"
       },
       {
-        "wort": "weglaufen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "فرار کردن",
-          "en": "to run away"
-        },
-        "id_ref": "verb_weglaufen"
-      },
-      {
-        "wort": "fliehen",
-        "wortart": "verb",
+        "wort": "das Beil",
+        "wortart": "nomen",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "گریختن",
-          "en": "to flee"
+          "fa": "تبر کوچک",
+          "en": "hatchet"
         },
-        "id_ref": "verb_fliehen"
+        "id_ref": "nomen_beil"
       },
       {
-        "wort": "verschwinden",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "ناپدید شدن",
-          "en": "to disappear"
-        },
-        "id_ref": "verb_verschwinden"
-      },
-      {
-        "wort": "der Dieb",
+        "wort": "der Ast",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "دزد",
-          "en": "thief"
+          "fa": "شاخه",
+          "en": "branch"
         },
-        "id_ref": "nomen_dieb"
+        "id_ref": "nomen_ast"
+      },
+      {
+        "wort": "der Baum",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "درخت",
+          "en": "tree"
+        },
+        "id_ref": "nomen_baum"
+      },
+      {
+        "wort": "morsch",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "پوسیده (چوب)",
+          "en": "rotten"
+        },
+        "id_ref": "adjektiv_morsch"
       }
     ]
   },

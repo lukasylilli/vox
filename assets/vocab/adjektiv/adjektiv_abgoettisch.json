@@ -2,51 +2,45 @@
   "schema": "3.0",
   "id": "adjektiv_abgoettisch",
   "wort": "abgöttisch",
+  "homograph": null,
   "wortart": "adjektiv",
   "uebersetzung": {
     "fa": [
-      "پرستش‌وار",
-      "بی‌اندازه (عشق)"
+      "بت‌پرستانه"
     ],
     "en": [
-      "idolizing",
-      "adoring beyond measure"
+      "idolatrous"
     ]
   },
-  "niveau": "C1",
+  "niveau": "C2",
   "themen": [
-    "Gefühle",
-    "Beziehungen"
+    "Religion"
   ],
   "ipa": "ˈapɡœtɪʃ",
-  "anmerkung": "Fast nur in «jemanden abgöttisch lieben» und «abgöttische Liebe».",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": "veraltend",
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Sie liebt ihren Hund abgöttisch.",
+      "satz": "Sie verehren ein abgöttisches Bild.",
       "uebersetzung": {
-        "fa": "او سگش را تا حد پرستش دوست دارد.",
-        "en": "She adores her dog."
+        "fa": "یک تصویر را بت‌پرستانه می‌پرستند.",
+        "en": "They worship an idolatrous image."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Der Junge verehrt seinen älteren Bruder so abgöttisch, dass er alles nachmacht, was dieser tut.",
+      "satz": "Der Missionar kritisierte die abgöttische Verehrung der hölzernen Figuren im Dorf.",
       "uebersetzung": {
-        "fa": "پسر آن‌قدر برادر بزرگش را می‌پرستد که هر کاری او می‌کند تقلید می‌کند.",
-        "en": "The boy idolizes his older brother so much that he copies everything he does."
+        "fa": "مبلّغ پرستش بت‌پرستانه‌ی پیکره‌های چوبی روستا را نقد کرد.",
+        "en": "The missionary criticised the idolatrous worship of the wooden figures in the village."
       }
     }
   ],
-  "synonyme": [
-    {
-      "wort": "grenzenlos",
-      "uebersetzung": {
-        "fa": "بی‌حد",
-        "en": "boundless"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -63,7 +57,7 @@
     "gebrauch": "attributiv",
     "mit_praeposition": [],
     "deklinationsbeispiele": [
-      "eine abgöttische Liebe",
+      "ein abgöttisches Bild",
       "die abgöttische Verehrung"
     ],
     "gegensatzpaar": null
@@ -72,54 +66,54 @@
     "grundwort": null,
     "woerter": [
       {
-        "wort": "lieben",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "دوست داشتن",
-          "en": "to love"
-        },
-        "id_ref": "verb_lieben"
-      },
-      {
-        "wort": "die Liebe",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "عشق، محبت، علاقه",
-          "en": "love"
-        },
-        "id_ref": "nomen_liebe"
-      },
-      {
-        "wort": "der Gott",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "خدا",
-          "en": "god"
-        },
-        "id_ref": "nomen_gott"
-      },
-      {
-        "wort": "verehren",
-        "wortart": "verb",
-        "niveau": "C1",
-        "uebersetzung": {
-          "fa": "ستایش کردن",
-          "en": "to adore"
-        },
-        "id_ref": "verb_verehren"
-      },
-      {
         "wort": "das Idol",
         "wortart": "nomen",
-        "niveau": "C1",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "بت، الگو",
+          "fa": "بت",
           "en": "idol"
         },
         "id_ref": "nomen_idol"
+      },
+      {
+        "wort": "die Statue",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مجسمه",
+          "en": "statue"
+        },
+        "id_ref": "nomen_statue"
+      },
+      {
+        "wort": "die Religion",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دین؛ مذهب",
+          "en": "religion"
+        },
+        "id_ref": "nomen_religion"
+      },
+      {
+        "wort": "die Kirche",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کلیسا",
+          "en": "church"
+        },
+        "id_ref": "nomen_kirche"
+      },
+      {
+        "wort": "beten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دعا کردن، نماز خواندن",
+          "en": "to pray"
+        },
+        "id_ref": "verb_beten"
       }
     ]
   },

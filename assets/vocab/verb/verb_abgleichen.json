@@ -2,59 +2,47 @@
   "schema": "3.0",
   "id": "verb_abgleichen",
   "wort": "abgleichen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "تطبیق دادن",
-      "هماهنگ کردن (داده‌ها)"
+      "هم‌سطح کردن، تراز کردن"
     ],
     "en": [
-      "to compare",
-      "to synchronise",
-      "to match"
+      "to level"
     ]
   },
-  "niveau": "C1",
+  "niveau": "C2",
   "themen": [
-    "Technik",
-    "Arbeit"
+    "Bauen"
   ],
   "ipa": "ˈapˌɡlaɪ̯çn̩",
-  "anmerkung": null,
+  "anmerkung": "Bauwesen, Handwerk.",
+  "berufe": [
+    "bau"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Wir gleichen die Listen ab.",
+      "satz": "Der Maurer gleicht die Mauer ab.",
       "uebersetzung": {
-        "fa": "فهرست‌ها را با هم تطبیق می‌دهیم.",
-        "en": "We compare the lists."
+        "fa": "بنّا دیوار را تراز می‌کند.",
+        "en": "The bricklayer levels the wall."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Die App gleicht die Termine automatisch mit dem Kalender ab, damit nichts doppelt eingetragen wird.",
+      "satz": "Bevor die Fliesen kommen, muss der Boden genau abgeglichen werden.",
       "uebersetzung": {
-        "fa": "اپ قرارها را خودکار با تقویم تطبیق می‌دهد تا چیزی دوبار ثبت نشود.",
-        "en": "The app automatically syncs the appointments with the calendar so that nothing is entered twice."
+        "fa": "پیش از کاشی‌کاری باید کف دقیقاً تراز شود.",
+        "en": "Before the tiles go down, the floor has to be levelled exactly."
       }
     }
   ],
-  "synonyme": [
-    {
-      "wort": "vergleichen",
-      "uebersetzung": {
-        "fa": "مقایسه کردن",
-        "en": "to compare"
-      }
-    },
-    {
-      "wort": "synchronisieren",
-      "uebersetzung": {
-        "fa": "همگام کردن",
-        "en": "to synchronise"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -67,17 +55,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "etwas mit + Dat abgleichen",
-        "bedeutung": "etwas mit etwas vergleichen und angleichen",
-        "beispiel": "Die Polizei gleicht die Fingerabdrücke mit der Datenbank ab.",
-        "uebersetzung": {
-          "fa": "پلیس اثر انگشت‌ها را با بانک اطلاعات تطبیق می‌دهد.",
-          "en": "The police match the fingerprints against the database."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "abgleichen",
       "praeteritum": "glich ab",
@@ -123,60 +101,60 @@
       }
     },
     "partizip1": "abgleichend",
-    "nominalisierung": "der Abgleich"
+    "nominalisierung": null
   },
   "wortnetz": {
     "grundwort": "gleich",
     "woerter": [
       {
-        "wort": "gleich",
+        "wort": "eben",
         "wortart": "adjektiv",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "یکسان",
-          "en": "same"
-        },
-        "id_ref": "adjektiv_gleich"
-      },
-      {
-        "wort": "vergleichen",
-        "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "مقایسه کردن",
-          "en": "to compare"
+          "fa": "صاف، هموار",
+          "en": "flat, level, even"
         },
-        "id_ref": "verb_vergleichen"
+        "id_ref": "adjektiv_eben"
       },
       {
-        "wort": "der Abgleich",
-        "wortart": "nomen",
-        "niveau": "C1",
-        "uebersetzung": {
-          "fa": "تطبیق",
-          "en": "comparison"
-        },
-        "id_ref": "nomen_abgleich"
-      },
-      {
-        "wort": "die Daten",
+        "wort": "der Maurer",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "داده‌ها",
-          "en": "data"
+          "fa": "بنّا",
+          "en": "bricklayer"
         },
-        "id_ref": "nomen_daten"
+        "id_ref": "nomen_maurer"
       },
       {
-        "wort": "die Liste",
+        "wort": "die Fliese",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کاشی",
+          "en": "tile"
+        },
+        "id_ref": "nomen_fliese"
+      },
+      {
+        "wort": "der Beton",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "بتن",
+          "en": "concrete"
+        },
+        "id_ref": "nomen_beton"
+      },
+      {
+        "wort": "die Baustelle",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "فهرست",
-          "en": "list"
+          "fa": "کارگاه ساختمانی",
+          "en": "building site"
         },
-        "id_ref": "nomen_liste"
+        "id_ref": "nomen_baustelle"
       }
     ]
   },

@@ -2,51 +2,46 @@
   "schema": "3.0",
   "id": "verb_abgreifen",
   "wort": "abgreifen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "با دست لمس کردن (و کهنه کردن)",
-      "به جیب زدن (عامیانه)"
+      "(با دست زدن زیاد) کهنه و فرسوده کردن"
     ],
     "en": [
-      "to finger",
-      "to grab (money)"
+      "to wear (out) by handling",
+      "to thumb"
     ]
   },
   "niveau": "C1",
   "themen": [
-    "Umgangssprache",
     "Alltag"
   ],
   "ipa": "ˈapˌɡʁaɪ̯fn̩",
-  "anmerkung": "Das Partizip «abgegriffen» (abgenutzt; Redewendung: abgedroschen) ist auch eigenes Adjektiv.",
+  "anmerkung": "auch reflexiv: «sich abgreifen» (abgenutzt werden); Partizip «abgegriffen» ist auch eigenes Adjektiv.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Er greift das ganze Geld ab.",
+      "satz": "Die Seiten sind ganz abgegriffen.",
       "uebersetzung": {
-        "fa": "او همه‌ی پول را به جیب می‌زند.",
-        "en": "He grabs all the money."
+        "fa": "صفحه‌ها از دست خوردن زیاد کاملاً فرسوده‌اند.",
+        "en": "The pages are completely worn."
       }
     },
     {
       "niveau": "B2",
       "satz": "Die Seiten des alten Buches waren so oft abgegriffen worden, dass man die Schrift kaum noch lesen konnte.",
       "uebersetzung": {
-        "fa": "صفحه‌های کتاب قدیمی آن‌قدر دست خورده بود که نوشته‌ها به‌سختی خوانده می‌شد.",
-        "en": "The pages of the old book had been fingered so often that you could hardly read the print any more."
+        "fa": "صفحه‌های کتاب قدیمی آن‌قدر دست خورده بودند که نوشته‌ها به‌زحمت خوانده می‌شد.",
+        "en": "The pages of the old book had been thumbed so often that you could hardly read the writing."
       }
     }
   ],
-  "synonyme": [
-    {
-      "wort": "abkassieren",
-      "uebersetzung": {
-        "fa": "به جیب زدن",
-        "en": "to cash in"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -111,46 +106,6 @@
     "grundwort": "greifen",
     "woerter": [
       {
-        "wort": "greifen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "چنگ زدن، گرفتن",
-          "en": "to grab"
-        },
-        "id_ref": "verb_greifen"
-      },
-      {
-        "wort": "abgegriffen",
-        "wortart": "adjektiv",
-        "niveau": "C1",
-        "uebersetzung": {
-          "fa": "کهنه، پرکاربرد",
-          "en": "worn; hackneyed"
-        },
-        "id_ref": "adjektiv_abgegriffen"
-      },
-      {
-        "wort": "anfassen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "لمس کردن",
-          "en": "to touch"
-        },
-        "id_ref": "verb_anfassen"
-      },
-      {
-        "wort": "das Geld",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "پول",
-          "en": "money"
-        },
-        "id_ref": "nomen_geld"
-      },
-      {
         "wort": "die Hand",
         "wortart": "nomen",
         "niveau": "A1",
@@ -159,6 +114,46 @@
           "en": "hand"
         },
         "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "das Buch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کتاب",
+          "en": "book"
+        },
+        "id_ref": "nomen_buch"
+      },
+      {
+        "wort": "der Finger",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "انگشت",
+          "en": "finger"
+        },
+        "id_ref": "nomen_finger"
+      },
+      {
+        "wort": "tasten",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "کورمال کورمال گشتن",
+          "en": "to grope"
+        },
+        "id_ref": "verb_tasten"
+      },
+      {
+        "wort": "der Handschuh",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دستکش",
+          "en": "glove"
+        },
+        "id_ref": "nomen_handschuh"
       }
     ]
   },

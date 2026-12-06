@@ -2,39 +2,42 @@
   "schema": "3.0",
   "id": "verb_abgewinnen",
   "wort": "abgewinnen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "چیزی (خوب) در آن یافتن",
-      "گرفتن (از کسی در رقابت)"
+      "(در بازی یا رقابت از کسی) بردن"
     ],
     "en": [
-      "to see sth in",
-      "to win from"
+      "to win (sth) from sb"
     ]
   },
   "niveau": "C1",
   "themen": [
-    "Gefühle",
-    "Bewertung"
+    "Freizeit",
+    "Sport"
   ],
   "ipa": "ˈapɡəˌvɪnən",
-  "anmerkung": "Fast nur: «einer Sache etwas/nichts abgewinnen können»; Konjunktiv II auch: gewänne ab.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich kann dem Winter nichts abgewinnen.",
+      "satz": "Er gewinnt mir beim Kartenspiel viel Geld ab.",
       "uebersetzung": {
-        "fa": "از زمستان هیچ خوشم نمی‌آید (هیچ نکته‌ی خوبی در آن نمی‌بینم).",
-        "en": "I can't see anything good in winter."
+        "fa": "در ورق‌بازی پول زیادی از من می‌برد.",
+        "en": "He wins a lot of money off me at cards."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Erst nach ein paar Wochen konnte sie der neuen Stadt etwas abgewinnen, weil sie dort Freunde fand.",
+      "satz": "Obwohl der Gegner stärker war, konnte unsere Mannschaft ihm einen Punkt abgewinnen.",
       "uebersetzung": {
-        "fa": "تازه بعد از چند هفته توانست از شهر جدید خوشش بیاید، چون آنجا دوستانی پیدا کرد.",
-        "en": "Only after a few weeks could she see something good in the new city, because she found friends there."
+        "fa": "با این‌که حریف قوی‌تر بود، تیم ما توانست یک امتیاز از او بگیرد.",
+        "en": "Although the opponent was stronger, our team managed to win a point from them."
       }
     }
   ],
@@ -53,12 +56,12 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "einer Sache etwas abgewinnen",
-        "bedeutung": "an etwas Gutes finden",
-        "beispiel": "Er kann dem Joggen nichts abgewinnen.",
+        "muster": "jemandem etwas abgewinnen",
+        "bedeutung": "im Spiel etwas von jemandem gewinnen",
+        "beispiel": "Sie gewann ihm das Spiel ab.",
         "uebersetzung": {
-          "fa": "از دویدن هیچ خوشش نمی‌آید.",
-          "en": "He can't see the appeal of jogging."
+          "fa": "بازی را از او برد.",
+          "en": "She beat him at the game."
         }
       }
     ],
@@ -113,55 +116,54 @@
     "grundwort": "gewinnen",
     "woerter": [
       {
-        "wort": "gewinnen",
+        "wort": "siegen",
         "wortart": "verb",
-        "niveau": "A2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "بردن",
+          "fa": "پیروز شدن",
           "en": "to win"
         },
-        "id_ref": "verb_gewinnen"
+        "id_ref": "verb_siegen"
       },
       {
-        "wort": "mögen",
+        "wort": "verlieren",
         "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "دوست داشتن",
-          "en": "to like"
-        },
-        "id_ref": "verb_moegen"
-      },
-      {
-        "wort": "der Gefallen",
-        "wortart": "nomen",
-        "niveau": "C1",
-        "uebersetzung": {
-          "fa": "خوشایندی",
-          "en": "liking"
-        },
-        "id_ref": "nomen_gefallen"
-      },
-      {
-        "wort": "positiv",
-        "wortart": "adjektiv",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "مثبت",
-          "en": "positive"
+          "fa": "گم کردن",
+          "en": "to lose (an object)"
         },
-        "id_ref": "adjektiv_positiv"
+        "id_ref": "verb_verlieren"
       },
       {
-        "wort": "der Reiz",
+        "wort": "der Gegner",
         "wortart": "nomen",
-        "niveau": "C1",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "جذابیت",
-          "en": "appeal, charm"
+          "fa": "حریف",
+          "en": "opponent"
         },
-        "homograph": "2",
-        "id_ref": "nomen_reiz_2"
+        "id_ref": "nomen_gegner"
+      },
+      {
+        "wort": "die Wette",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شرط‌بندی",
+          "en": "bet"
+        },
+        "id_ref": "nomen_wette"
+      },
+      {
+        "wort": "die Niederlage",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شکست",
+          "en": "defeat"
+        },
+        "id_ref": "nomen_niederlage"
       }
     ]
   },

@@ -2,39 +2,42 @@
   "schema": "3.0",
   "id": "verb_abgraben",
   "wort": "abgraben",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "کندن و برداشتن (خاک)",
-      "منبع کسی را از بین بردن (مجازی)"
+      "کندن و برداشتن (خاک)"
     ],
     "en": [
-      "to dig away",
-      "to undermine"
+      "to dig away"
     ]
   },
   "niveau": "C1",
   "themen": [
     "Natur",
-    "Redewendung"
+    "Bauen"
   ],
   "ipa": "ˈapˌɡʁaːbn̩",
-  "anmerkung": "Häufig in der Redewendung «jemandem das Wasser abgraben».",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
       "satz": "Die Bauarbeiter graben den Hügel ab.",
       "uebersetzung": {
         "fa": "کارگرها تپه را می‌کنند و برمی‌دارند.",
-        "en": "The workers dig away the hill."
+        "en": "The builders dig away the hill."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Der große Supermarkt hat den kleinen Läden im Dorf das Wasser abgegraben, sodass viele schließen mussten.",
+      "satz": "Für den neuen Weg wurde ein Teil des Hangs abgegraben.",
       "uebersetzung": {
-        "fa": "سوپرمارکت بزرگ نان مغازه‌های کوچک روستا را آجر کرد، طوری که خیلی‌هایشان مجبور شدند تعطیل کنند.",
-        "en": "The big supermarket cut the small shops in the village off from their livelihood, so that many had to close."
+        "fa": "برای راه تازه بخشی از دامنه را کندند و برداشتند.",
+        "en": "For the new path part of the slope was dug away."
       }
     }
   ],
@@ -51,17 +54,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "jemandem das Wasser abgraben",
-        "bedeutung": "jemandem die Existenzgrundlage nehmen (Redewendung)",
-        "beispiel": "Die Konkurrenz gräbt uns das Wasser ab.",
-        "uebersetzung": {
-          "fa": "رقیب نان ما را آجر می‌کند.",
-          "en": "The competition is cutting the ground from under our feet."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "abgraben",
       "praeteritum": "grub ab",
@@ -113,55 +106,54 @@
     "grundwort": "graben",
     "woerter": [
       {
-        "wort": "graben",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "کندن",
-          "en": "to dig"
-        },
-        "id_ref": "verb_graben"
-      },
-      {
-        "wort": "die Erde",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "خاک، زمین کشاورزی",
-          "en": "soil, earth, ground"
-        },
-        "homograph": "2",
-        "id_ref": "nomen_erde_2"
-      },
-      {
-        "wort": "der Graben",
+        "wort": "der Spaten",
         "wortart": "nomen",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "گودال، خندق",
-          "en": "ditch"
+          "fa": "بیل",
+          "en": "spade"
         },
-        "id_ref": "nomen_graben"
+        "id_ref": "nomen_spaten"
       },
       {
-        "wort": "der Hügel",
+        "wort": "der Bagger",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "تپه",
-          "en": "hill"
+          "fa": "بیل مکانیکی",
+          "en": "excavator"
         },
-        "id_ref": "nomen_huegel"
+        "id_ref": "nomen_bagger"
       },
       {
-        "wort": "die Konkurrenz",
+        "wort": "der Sand",
         "wortart": "nomen",
-        "niveau": "B2",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "رقابت",
-          "en": "competition"
+          "fa": "شن",
+          "en": "sand"
         },
-        "id_ref": "nomen_konkurrenz"
+        "id_ref": "nomen_sand"
+      },
+      {
+        "wort": "die Baustelle",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کارگاه ساختمانی",
+          "en": "building site"
+        },
+        "id_ref": "nomen_baustelle"
+      },
+      {
+        "wort": "der Landwirt",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کشاورز",
+          "en": "farmer"
+        },
+        "id_ref": "nomen_landwirt"
       }
     ]
   },

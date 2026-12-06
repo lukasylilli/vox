@@ -2,24 +2,27 @@
   "schema": "3.0",
   "id": "verb_abgleiten",
   "wort": "abgleiten",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "لیز خوردن",
-      "سقوط کردن (به وضع بدتر)"
+      "لیز خوردن، سُر خوردن (از جایی)"
     ],
     "en": [
-      "to slip off",
-      "to slide (into)"
+      "to slip (off)",
+      "to slide off"
     ]
   },
   "niveau": "C1",
   "themen": [
-    "Bewegung",
-    "Gesellschaft"
+    "Bewegung"
   ],
   "ipa": "ˈapˌɡlaɪ̯tn̩",
-  "anmerkung": null,
+  "anmerkung": "gehoben.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -31,22 +34,14 @@
     },
     {
       "niveau": "B2",
-      "satz": "Nach dem Verlust seiner Arbeit ist er langsam in die Armut abgeglitten, ohne Hilfe zu suchen.",
+      "satz": "Beim Klettern ist sein Fuß am nassen Felsen abgeglitten, zum Glück hielt das Seil.",
       "uebersetzung": {
-        "fa": "بعد از از دست دادن کارش کم‌کم به فقر سقوط کرد، بی‌آنکه دنبال کمک بگردد.",
-        "en": "After losing his job he slowly slid into poverty without looking for help."
+        "fa": "موقع صخره‌نوردی پایش روی سنگ خیس سُر خورد؛ خوشبختانه طناب نگهش داشت.",
+        "en": "While climbing, his foot slipped on the wet rock; luckily the rope held."
       }
     }
   ],
-  "synonyme": [
-    {
-      "wort": "abrutschen",
-      "uebersetzung": {
-        "fa": "لیز خوردن، سقوط کردن",
-        "en": "to slip"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -59,17 +54,7 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "in + Akk abgleiten",
-        "bedeutung": "langsam in einen schlechten Zustand geraten",
-        "beispiel": "Die Diskussion glitt ins Persönliche ab.",
-        "uebersetzung": {
-          "fa": "بحث به مسائل شخصی کشیده شد.",
-          "en": "The discussion slid into personal matters."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "abgleiten",
       "praeteritum": "glitt ab",
@@ -121,54 +106,54 @@
     "grundwort": "gleiten",
     "woerter": [
       {
-        "wort": "gleiten",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "سریدن",
-          "en": "to glide"
-        },
-        "id_ref": "verb_gleiten"
-      },
-      {
         "wort": "rutschen",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "لیز خوردن",
-          "en": "to slip"
+          "fa": "سر خوردن",
+          "en": "to slide"
         },
         "id_ref": "verb_rutschen"
       },
       {
-        "wort": "abrutschen",
+        "wort": "stolpern",
         "wortart": "verb",
-        "niveau": "B2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "لیز خوردن",
-          "en": "to slip"
+          "fa": "سکندری خوردن",
+          "en": "to stumble"
         },
-        "id_ref": "verb_abrutschen"
+        "id_ref": "verb_stolpern"
       },
       {
-        "wort": "die Armut",
+        "wort": "der Felsen",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "فقر",
-          "en": "poverty"
+          "fa": "صخره",
+          "en": "rock"
         },
-        "id_ref": "nomen_armut"
+        "id_ref": "nomen_felsen"
       },
       {
-        "wort": "sinken",
+        "wort": "klettern",
         "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بالا رفتن",
+          "en": "to climb"
+        },
+        "id_ref": "verb_klettern"
+      },
+      {
+        "wort": "glatt",
+        "wortart": "adjektiv",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "پایین رفتن",
-          "en": "to sink"
+          "fa": "صاف، هموار",
+          "en": "smooth"
         },
-        "id_ref": "verb_sinken"
+        "id_ref": "adjektiv_glatt"
       }
     ]
   },

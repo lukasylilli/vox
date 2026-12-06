@@ -2,59 +2,53 @@
   "schema": "3.0",
   "id": "verb_abheben",
   "wort": "abheben",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "برداشتن (پول از حساب)",
-      "گوشی را برداشتن",
-      "بلند شدن (هواپیما)"
+      "برداشتن (گوشی تلفن، درِ ظرف)"
     ],
     "en": [
-      "to withdraw",
-      "to answer (the phone)",
-      "to take off"
+      "to lift (off)",
+      "to answer (the phone)"
     ]
   },
   "niveau": "A2",
   "themen": [
-    "Geld",
-    "Verkehr",
-    "Telefon"
+    "Telefon",
+    "Alltag"
   ],
   "ipa": "ˈapˌheːbn̩",
-  "anmerkung": "Das Partizip «abgehoben» (realitätsfern) ist auch eigenes Adjektiv.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "A1",
-      "satz": "Ich hebe Geld ab.",
+      "niveau": "A2",
+      "satz": "Niemand hebt ab.",
       "uebersetzung": {
-        "fa": "پول برداشت می‌کنم.",
-        "en": "I withdraw money."
+        "fa": "کسی گوشی را برنمی‌دارد.",
+        "en": "Nobody answers."
       }
     },
     {
-      "niveau": "B1",
+      "niveau": "B2",
       "satz": "Ich habe dreimal angerufen, aber niemand hat abgehoben, deshalb schreibe ich dir jetzt.",
       "uebersetzung": {
         "fa": "سه بار زنگ زدم ولی کسی گوشی را برنداشت، برای همین حالا برایت می‌نویسم.",
-        "en": "I called three times but nobody answered, so I am writing to you now."
+        "en": "I called three times but nobody answered, so I'm writing to you now."
       }
     }
   ],
   "synonyme": [],
   "antonyme": [
     {
-      "wort": "einzahlen",
+      "wort": "auflegen",
       "uebersetzung": {
-        "fa": "واریز کردن",
-        "en": "to deposit"
-      }
-    },
-    {
-      "wort": "landen",
-      "uebersetzung": {
-        "fa": "فرود آمدن",
-        "en": "to land"
+        "fa": "گوشی را گذاشتن",
+        "en": "to hang up"
       }
     }
   ],
@@ -69,17 +63,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "sich von + Dat abheben",
-        "bedeutung": "sich deutlich unterscheiden",
-        "beispiel": "Ihr Entwurf hebt sich von den anderen ab.",
-        "uebersetzung": {
-          "fa": "طرح او از بقیه متمایز است.",
-          "en": "Her design stands out from the others."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "abheben",
       "praeteritum": "hob ab",
@@ -125,51 +109,11 @@
       }
     },
     "partizip1": "abhebend",
-    "nominalisierung": "die Abhebung"
+    "nominalisierung": null
   },
   "wortnetz": {
     "grundwort": "heben",
     "woerter": [
-      {
-        "wort": "heben",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "بلند کردن",
-          "en": "to lift"
-        },
-        "id_ref": "verb_heben"
-      },
-      {
-        "wort": "das Konto",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "حساب بانکی",
-          "en": "account"
-        },
-        "id_ref": "nomen_konto"
-      },
-      {
-        "wort": "der Geldautomat",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "خودپرداز",
-          "en": "cash machine"
-        },
-        "id_ref": "nomen_geldautomat"
-      },
-      {
-        "wort": "einzahlen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "واریز کردن",
-          "en": "to deposit"
-        },
-        "id_ref": "verb_einzahlen"
-      },
       {
         "wort": "das Telefon",
         "wortart": "nomen",
@@ -179,6 +123,46 @@
           "en": "telephone"
         },
         "id_ref": "nomen_telefon"
+      },
+      {
+        "wort": "der Anruf",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تماس تلفنی",
+          "en": "call"
+        },
+        "id_ref": "nomen_anruf"
+      },
+      {
+        "wort": "das Handy",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تلفن همراه",
+          "en": "mobile phone"
+        },
+        "id_ref": "nomen_handy"
+      },
+      {
+        "wort": "der Deckel",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "درپوش، در (ظرف)",
+          "en": "lid, cover"
+        },
+        "id_ref": "nomen_deckel"
+      },
+      {
+        "wort": "drangehen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "(محاوره) گوشی را برداشتن (تلفن)",
+          "en": "to answer (the phone)"
+        },
+        "id_ref": "verb_drangehen"
       }
     ]
   },
