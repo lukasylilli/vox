@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_umgehen_5",
+  "wort": "umgehen",
+  "homograph": "5",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "اجتناب کردن",
+      "طفره رفتن"
+    ],
+    "en": [
+      "to avoid",
+      "to evade"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ʊmˈɡeːən",
+  "anmerkung": "Untrennbar.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er umgeht die Frage.",
+      "uebersetzung": {
+        "fa": "او از جواب دادن به سؤال طفره می‌رود.",
+        "en": "He avoids the question."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Frage"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Mit einer guten Planung lassen sich viele Probleme von vornherein umgehen.",
+      "uebersetzung": {
+        "fa": "با برنامه‌ریزی خوب می‌توان از خیلی مشکلات از همان اول اجتناب کرد.",
+        "en": "With good planning many problems can be avoided from the outset."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "vermeiden",
+      "uebersetzung": {
+        "fa": "اجتناب کردن",
+        "en": "to avoid"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "um- (دور) + gehen (رفتن) — جدانشدنی",
+    "en": "um- (around) + gehen (to go) — inseparable"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "umgehen",
+      "praeteritum": "umging",
+      "partizip2": "umgangen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "umgehe",
+        "du": "umgehst",
+        "er_sie_es": "umgeht",
+        "wir": "umgehen",
+        "ihr": "umgeht",
+        "sie_Sie": "umgehen"
+      },
+      "praeteritum": {
+        "ich": "umging",
+        "du": "umgingst",
+        "er_sie_es": "umging",
+        "wir": "umgingen",
+        "ihr": "umgingt",
+        "sie_Sie": "umgingen"
+      },
+      "konjunktiv1": {
+        "ich": "umgehe",
+        "du": "umgehest",
+        "er_sie_es": "umgehe",
+        "wir": "umgehen",
+        "ihr": "umgehet",
+        "sie_Sie": "umgehen"
+      },
+      "konjunktiv2": {
+        "ich": "umginge",
+        "du": "umgingest",
+        "er_sie_es": "umginge",
+        "wir": "umgingen",
+        "ihr": "umginget",
+        "sie_Sie": "umgingen"
+      },
+      "imperativ": {
+        "du": "Umgeh!",
+        "ihr": "Umgeht!",
+        "Sie": "Umgehen Sie!"
+      }
+    },
+    "partizip1": "umgehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "um",
+      "grundverb": "gehen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-i-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "vermeiden",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دوری کردن از، پرهیز کردن",
+          "en": "to avoid"
+        },
+        "id_ref": "verb_vermeiden"
+      },
+      {
+        "wort": "das Problem",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مشکل",
+          "en": "problem"
+        },
+        "id_ref": "nomen_problem"
+      },
+      {
+        "wort": "die Frage",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سؤال",
+          "en": "question"
+        },
+        "id_ref": "nomen_frage"
+      },
+      {
+        "wort": "der Konflikt",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "درگیری",
+          "en": "conflict"
+        },
+        "id_ref": "nomen_konflikt"
+      },
+      {
+        "wort": "die Planung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "برنامه‌ریزی",
+          "en": "planning"
+        },
+        "id_ref": "nomen_planung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
