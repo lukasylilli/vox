@@ -194,6 +194,29 @@ void main() {
     });
   });
 
+  // Prinzip 9 (Lukas 2026-12-06): Buch-Deck = Liste des Decks — die
+  // Mutterkarte steht einmal vor den Karten ihrer Familie.
+  test('Buch-Deck: Mutterkarte vor ihrer ersten Karte', () {
+    final s = standardDecksBerechnen(karten: [
+      {..._k('verb_freuen__alle', 'verb', 'A1'), 'uebersicht': true,
+        'bedeutungen_ids': ['verb_freuen', 'verb_sich_freuen_auf']},
+      {..._k('verb_sich_freuen_auf', 'verb', 'A2'),
+        'uebersicht_id': 'verb_freuen__alle'},
+      {..._k('verb_sich_freuen_ueber', 'verb', 'A2'),
+        'uebersicht_id': 'verb_freuen__alle'},
+    ], altWoerter: const [], buecher: const [
+      (id: 'vp', name: 'Verben mit Präpositionen',
+        woerter: ['zusammenfassung_freuen_verb_praep', 'verb_sich_freuen_auf',
+          'verb_sich_freuen_ueber']),
+    ]);
+    expect(_woerter(s, 'std:buch:vp'), [
+      'zusammenfassung_freuen_verb_praep',
+      'verb_freuen__alle',
+      'verb_sich_freuen_auf',
+      'verb_sich_freuen_ueber',
+    ]);
+  });
+
   group('Wörter mit mehreren Bedeutungen (X.4c)', () {
     Map<String, dynamic> bed(String id, String niveau, String gruppe) =>
         {..._k(id, 'nomen', niveau), 'uebersicht_id': gruppe, 'homograph_nr': 1};

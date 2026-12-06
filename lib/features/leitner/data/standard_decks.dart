@@ -178,8 +178,20 @@ StandardDecks standardDecksBerechnen({
       dazu('${standardDeckPraefix}niveau:$niveau', w.wortId);
     dazu('${standardDeckPraefix}wortart:${w.wortart}', w.wortId);
   }
+  // Prinzip 9 (Lukas 2026-12-06): im Buch-Deck steht — wie in der Liste des
+  // Decks — vor den Karten einer Familie EINMAL ihre Mutterkarte.
+  final mutterVon = <String, String>{
+    for (final k in karten)
+      if (k['uebersicht_id'] case final String u when u.isNotEmpty)
+        k['id'] as String? ?? '': u,
+  };
   for (final b in buecher) {
+    final schon = <String>{};
     for (final w in b.woerter) {
+      final m = mutterVon[w];
+      if (m != null && schon.add(m)) {
+        dazu('${standardDeckPraefix}buch:${b.id}', m);
+      }
       dazu('${standardDeckPraefix}buch:${b.id}', w);
     }
   }
