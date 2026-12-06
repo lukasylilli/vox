@@ -14,7 +14,11 @@ import '../../wortschatz/widgets/wortschatz_zeile.dart';
 import '../data/deck_karten.dart';
 
 class DeckKartenListe extends ConsumerWidget {
-  const DeckKartenListe({super.key, required this.kartenIds});
+  const DeckKartenListe({super.key, required this.kartenIds, this.deck});
+
+  /// Deck-Schlüssel (wie Regel 24, z. B. `verb_praep`) — dann steht vor
+  /// jeder Familie die Zusammenfassungskarte dieses Decks.
+  final String? deck;
 
   /// Karten-ids in der Reihenfolge des Decks (ohne Mutterkarten — die
   /// kommen von selbst vor ihre erste Karte).
@@ -27,7 +31,7 @@ class DeckKartenListe extends ConsumerWidget {
       loading: () => const Center(child: CircularProgressIndicator()),
       error: (e, _) => Center(child: Text('$e')),
       data: (byId) {
-        final zeilen = deckZeilen(kartenIds, byId);
+        final zeilen = deckZeilen(kartenIds, byId, deck: deck);
         if (zeilen.isEmpty) {
           return Center(child: Text(AppL10n.t(context, 'empty_filter')));
         }

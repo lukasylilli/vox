@@ -18,6 +18,10 @@ const vokabWortarten = {
   // Prompt-Regel 23 (Lukas 2026-12-06): Ausdruck = NVV, Redewendung,
   // Redemittel — jede Wendung eine eigene Karte.
   'ausdruck',
+  // Lukas 2026-12-06: Zusammenfassungskarte eines Auswendiglernen-Decks —
+  // vorne eine Wendung in fa/en, hinten die Formen (Verb, Nomen, Adjektiv)
+  // eines Wortes und seine Präpositionen. Kein Symbol, keine Beispiele.
+  'zusammenfassung',
 };
 
 /// Typen von Ausdruck-Karten (Regel 23).
@@ -80,6 +84,7 @@ const _detailPflicht = <String, Set<String>>{
   'adverb': {'untertyp', 'position', 'steigerbar'},
   'partikel': {'untertyp', 'funktion', 'register'},
   'ausdruck': {'typ', 'bestandteile', 'register'},
+  'zusammenfassung': {'deck', 'mutter', 'formen', 'praepositionen', 'karten'},
 };
 
 /// Homograph-Kennung (Prompt-Regel 19, Lukas 2026-10-19): gleich
@@ -409,6 +414,29 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
           bedeutungenRoh.any((e) => _bedeutungsGruppe(e) == null))) {
     fehler.add('[$label] "bedeutungen" ungültig — null oder Liste von '
         '{fa: [...], en: [...]} (je nicht leer)');
+  }
+  // Zusammenfassungskarte (Lukas 2026-12-06): eigene, kleine Form — keine
+  // Beispiele, kein Wortnetz; die Formen sind Verweise auf echte Karten.
+  if (fehler.isEmpty && wortart == 'zusammenfassung') {
+    final d = details as Map;
+    if (!vokabBeispielQuellen.contains(d['deck'])) {
+      fehler.add('[$label] zusammenfassung: deck «${d['deck']}» unbekannt');
+    }
+    for (final feld in const ['formen', 'praepositionen', 'karten']) {
+      final l = d[feld];
+      if (l is! List || l.isEmpty || l.any((x) => x is! String || x.isEmpty)) {
+        fehler.add('[$label] zusammenfassung: $feld muss eine nicht-leere '
+            'Liste von Texten sein');
+      }
+    }
+    if (d['mutter'] is! String) {
+      fehler.add('[$label] zusammenfassung: mutter fehlt');
+    }
+    final id = karte['id'];
+    if (id is! String || !RegExp(r'^zusammenfassung_[a-z0-9_]+$').hasMatch(id)) {
+      fehler.add('[$label] zusammenfassung: id «$id» ungültig');
+    }
+    return VokabPruefung(fehler.isEmpty ? karte : null, fehler, warnungen);
   }
   if (fehler.isNotEmpty) return VokabPruefung(null, fehler, warnungen);
   wortart as String;

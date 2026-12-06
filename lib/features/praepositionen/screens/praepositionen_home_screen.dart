@@ -191,7 +191,7 @@ class _PraepositonenHomeScreenState
 
                 // Prinzip 9 (Lukas 2026-12-06): Zeilen wie in «Alle Wörter»
                 // — je Gruppe Mutterkarte(n) + alle Präpositionskarten.
-                return DeckKartenListe(kartenIds: [
+                return DeckKartenListe(deck: 'praepositionen', kartenIds: [
                   for (final c in list)
                     for (final m in c.members) m.praepKartenId,
                 ]);

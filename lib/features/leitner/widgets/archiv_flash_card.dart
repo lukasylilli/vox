@@ -24,6 +24,8 @@ import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../vokabular/data/wort_familie.dart';
+import '../../vokabular/data/vokab_index.dart' show vokabIstZusammenfassung;
+import '../../vokabular/widgets/zusammenfassung_karte.dart';
 import '../../vokabular/widgets/uebersicht_karte.dart';
 import '../../vokabular/widgets/wortseite_bausteine.dart'
     show vokabBedeutungenTexte, vokabNr;
@@ -37,12 +39,21 @@ class ArchivFlashCard extends StatelessWidget {
   final VoidCallback? onFlip;
 
   @override
-  Widget build(BuildContext context) => WendeKarte(
-        key: ValueKey(karte['id']),
-        vorne: _Vorne(karte: karte),
-        hinten: _Hinten(karte: karte),
-        onFlip: onFlip,
-      );
+  Widget build(BuildContext context) => vokabIstZusammenfassung(karte)
+      // Zusammenfassungskarte (Lukas 2026-12-06): vorne die Wendung in der
+      // Sprache des Nutzers, hinten Formen + Präpositionen.
+      ? WendeKarte(
+          key: ValueKey(karte['id']),
+          vorne: _ZusammenVorne(karte: karte),
+          hinten: _ZusammenHinten(karte: karte),
+          onFlip: onFlip,
+        )
+      : WendeKarte(
+          key: ValueKey(karte['id']),
+          vorne: _Vorne(karte: karte),
+          hinten: _Hinten(karte: karte),
+          onFlip: onFlip,
+        );
 }
 
 class _Vorne extends ConsumerWidget {
@@ -233,6 +244,83 @@ class _Hinten extends ConsumerWidget {
           // Bedeutungskarte «ب/ج»: hinten NUR ihre eigene Bedeutung (Lukas
           // 2026-11-15) — der frühere Hinweis auf die anderen Bedeutungen
           // entfällt; die Übersicht «الف» ist eine eigene Lernkarte.
+          const SizedBox(height: AppSizes.lg),
+          if (id.isNotEmpty)
+            VoxButton.text(
+              label: AppL10n.t(context, 'leitner_wortseite'),
+              icon: Icons.open_in_new_rounded,
+              onPressed: () => context.push(AppRoutes.vokabularWort(id)),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+class _ZusammenVorne extends StatelessWidget {
+  const _ZusammenVorne({required this.karte});
+  final Map<String, dynamic> karte;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final niveau = karte['niveau'] as String?;
+    return Container(
+      width: double.infinity,
+      constraints: const BoxConstraints(minHeight: 220),
+      padding: const EdgeInsets.all(AppSizes.xl),
+      decoration: BoxDecoration(
+        color: scheme.surfaceContainerHigh,
+        borderRadius: BorderRadius.circular(AppSizes.radiusXl),
+        border: Border.all(color: scheme.outline, width: 2),
+      ),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Icon(Icons.hub_rounded, size: 40, color: scheme.primary),
+          const SizedBox(height: AppSizes.md),
+          Text(zusammenfassungWendung(context, karte),
+              key: const ValueKey('zusammenfassung_vorne'),
+              textAlign: TextAlign.center,
+              style: theme.textTheme.headlineSmall
+                  ?.copyWith(fontWeight: FontWeight.w800)),
+          const SizedBox(height: AppSizes.sm),
+          Text(AppL10n.t(context, 'zusammenfassung_liste'),
+              style: theme.textTheme.bodyMedium
+                  ?.copyWith(color: scheme.onSurfaceVariant)),
+          if (niveau != null) ...[
+            const SizedBox(height: AppSizes.sm),
+            VoxBadge.level(niveau, small: true),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class _ZusammenHinten extends StatelessWidget {
+  const _ZusammenHinten({required this.karte});
+  final Map<String, dynamic> karte;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final id = karte['id'] as String? ?? '';
+    return Container(
+      width: double.infinity,
+      constraints: const BoxConstraints(minHeight: 220),
+      padding: const EdgeInsets.all(AppSizes.lg),
+      decoration: BoxDecoration(
+        color: scheme.primaryContainer.withValues(alpha: 0.3),
+        borderRadius: BorderRadius.circular(AppSizes.radiusXl),
+        border:
+            Border.all(color: scheme.primary.withValues(alpha: 0.4), width: 2),
+      ),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          ZusammenfassungRueckseite(karte: karte),
           const SizedBox(height: AppSizes.lg),
           if (id.isNotEmpty)
             VoxButton.text(

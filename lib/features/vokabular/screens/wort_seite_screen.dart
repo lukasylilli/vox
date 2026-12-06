@@ -21,6 +21,8 @@ import '../controllers/vokabular_controller.dart';
 import '../widgets/wort_actions.dart';
 import '../widgets/uebersicht_karte.dart';
 import '../widgets/wort_karte_inhalt.dart';
+import '../widgets/zusammenfassung_karte.dart';
+import '../data/vokab_index.dart' show vokabIstZusammenfassung;
 
 class WortSeiteScreen extends ConsumerWidget {
   final String wortId;
@@ -49,6 +51,11 @@ class WortSeiteScreen extends ConsumerWidget {
         }
         // Übersichtskarte «الف» (Vier Fälle): eigene Seite, keine Datei.
         if (istUebersicht(card)) return UebersichtSeite(karte: card);
+        // Zusammenfassungskarte (Lukas 2026-12-06): Index-Eintrag mit Formen.
+        final eintrag = byId[card['id']];
+        if (vokabIstZusammenfassung(eintrag)) {
+          return ZusammenfassungSeite(karte: eintrag!);
+        }
         return _WortSeiteBody(card: card, byId: byId);
       },
     );

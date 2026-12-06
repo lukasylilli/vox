@@ -181,7 +181,7 @@ class _VerbPraepListScreenState extends ConsumerState<VerbPraepListScreen> {
 
                 // Prinzip 9 (Lukas 2026-12-06): Zeilen wie in «Alle Wörter»
                 // — Mutterkarte + die Präpositionskarten dieses Decks.
-                return DeckKartenListe(kartenIds: [
+                return DeckKartenListe(deck: 'verb_praep', kartenIds: [
                   for (final v in list) ...v.praepKartenIds,
                 ]);
               },

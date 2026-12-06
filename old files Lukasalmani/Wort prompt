@@ -296,6 +296,16 @@ TEIL 0 — GLOBALE REGELN
     mehr Karten vorne gleich aussähen (sich freuen auf / über): eine kurze
     Situation, KEINE Übersetzung und nie die Präposition
     («برای چیزی در آینده» / «for something in the future»). Sonst weglassen.
+29. ZUSAMMENFASSUNGSKARTE (Entscheidung Lukas 2026-12-06): je
+    Auswendiglernen-Deck und Wort EINE kleine Karte, "wortart":
+    "zusammenfassung", id = "zusammenfassung_<Wort>_<Deck-Schlüssel>".
+    "uebersetzung" = EINE kurze Wendung in fa und en (vorne auf der
+    Lernkarte, z. B. «شادی کردن»; aus der Deck-Bedeutung, sinnvoll
+    gekürzt). "details": { "deck", "mutter", "formen": [ids der Formen
+    DIESES Wortes: Verb, Nomen, Adjektiv — nie ein anderes Wort],
+    "praepositionen": ["auf", "über"], "karten": [ids der
+    Präpositionskarten des Decks] }. Keine Beispiele, kein Wortnetz.
+    Ändert keine andere Karte.
 
 ========================================================================
 TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)

@@ -140,6 +140,12 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
     // Regel 28: Lernkarte vorne nur das Wort ohne Präposition (+ Hinweis).
     if (karte['praep_karte'] is Map) 'praep_karte': karte['praep_karte'],
     if (karte['hinweis_vorne'] is Map) 'hinweis_vorne': karte['hinweis_vorne'],
+    // Zusammenfassungskarte: Formen/Präpositionen für Liste und Lernkarte.
+    if (karte['wortart'] == 'zusammenfassung')
+      'zusammenfassung': {
+        for (final f in const ['deck', 'mutter', 'formen', 'praepositionen', 'karten'])
+          if (details[f] != null) f: details[f],
+      },
   };
 }
 
@@ -230,6 +236,7 @@ List<Map<String, dynamic>> vokabIndexEintraege(
   // eine Bedeutung aus ihrer Familie gerissen).
   final mutterJeGrund = <String, Set<String>>{};
   for (final e in eintraege) {
+    if (e['wortart'] == 'zusammenfassung') continue;
     (mutterJeGrund[vokabGrundId(e)] ??= {}).add(e['mutter'] as String? ?? '');
   }
   mutterJeGrund.forEach((grund, muetter) {
@@ -321,6 +328,10 @@ int vokabUebersichtBedeutungen(Map<String, dynamic> uebersicht) =>
 bool vokabUebersichtMehrdeutig(Map<String, dynamic> uebersicht) =>
     vokabUebersichtBedeutungen(uebersicht) >= 2;
 
+/// Zusammenfassungskarte eines Auswendiglernen-Decks (Lukas 2026-12-06)?
+bool vokabIstZusammenfassung(Map<String, dynamic>? eintrag) =>
+    eintrag != null && eintrag['wortart'] == 'zusammenfassung';
+
 /// Ist dieser Eintrag eine Übersichtskarte «الف» (keine Datei, nur Index)?
 bool vokabIstUebersicht(Map<String, dynamic>? eintrag) =>
     eintrag != null && eintrag['uebersicht'] == true;
@@ -384,6 +395,7 @@ Map<String, List<String>> vokabHomographFamilien(
   for (final k in karten) {
     final id = k['id'] as String?;
     if (id == null || id.isEmpty) continue;
+    if (k['wortart'] == 'zusammenfassung') continue;
     (nachGrund[vokabGrundId(k)] ??= []).add(id);
   }
   nachGrund.removeWhere((_, ids) => ids.length < 2);
@@ -415,6 +427,8 @@ Map<String, List<String>> vokabMutterGruppen(
   for (final k in liste) {
     final id = k['id'] as String?;
     if (id == null || id.isEmpty) continue;
+    // Zusammenfassungskarten gehören zu keiner Mutter (eigene Karte je Deck).
+    if (k['wortart'] == 'zusammenfassung') continue;
     final m = k['mutter'];
     (nachGruppe[m is String && m.isNotEmpty ? m : vokabGrundId(k)] ??= [])
         .add(k);

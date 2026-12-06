@@ -205,6 +205,7 @@ class GrammatikonResolver {
       // Ausdruck (NVV, Redewendung, Redemittel — Lukas 2026-12-06): KEIN
       // Symbol («kein Symbol ist besser als ein falsches»); Textfarbe neutral.
       case 'ausdruck':
+      case 'zusammenfassung':
         return GrammatikonDescriptor(
             shape: GrammatikonDescriptor.keinSymbol, fuellung: 'hohl', color: kontur);
 
