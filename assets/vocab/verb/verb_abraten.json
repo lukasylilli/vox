@@ -1,0 +1,199 @@
+{
+  "schema": "3.0",
+  "id": "verb_abraten",
+  "wort": "abraten",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "منصرف کردن",
+      "توصیه نکردن"
+    ],
+    "en": [
+      "to advise against",
+      "to dissuade"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ˈapˌʁaːtn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich rate dir davon ab.",
+      "uebersetzung": {
+        "fa": "توصیه می‌کنم این کار را نکنی.",
+        "en": "I advise you against it."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dir"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Ärztin hat mir abgeraten, so kurz nach der Operation zu reisen.",
+      "uebersetzung": {
+        "fa": "پزشک به من توصیه کرد این‌قدر زود بعد از عمل سفر نکنم.",
+        "en": "The doctor advised me against travelling so soon after the operation."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "zuraten",
+      "uebersetzung": {
+        "fa": "توصیه کردن (به انجام کاری)",
+        "en": "to advise in favour"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (دور، باز) + raten (توصیه کردن)",
+    "en": "ab- (away) + raten (to advise)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemandem abraten von + Dat",
+        "bedeutung": "jemandem empfehlen, etwas nicht zu tun",
+        "beispiel": "Der Arzt riet ihm von schweren körperlichen Anstrengungen ab.",
+        "uebersetzung": {
+          "fa": "پزشک او را از فعالیت‌های فیزیکی سنگین منصرف کرد.",
+          "en": "The doctor advised him against heavy physical exertion."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "abraten",
+      "praeteritum": "riet ab",
+      "partizip2": "abgeraten"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "rate ab",
+        "du": "rätst ab",
+        "er_sie_es": "rät ab",
+        "wir": "raten ab",
+        "ihr": "ratet ab",
+        "sie_Sie": "raten ab"
+      },
+      "praeteritum": {
+        "ich": "riet ab",
+        "du": "rietest ab",
+        "er_sie_es": "riet ab",
+        "wir": "rieten ab",
+        "ihr": "rietet ab",
+        "sie_Sie": "rieten ab"
+      },
+      "konjunktiv1": {
+        "ich": "rate ab",
+        "du": "ratest ab",
+        "er_sie_es": "rate ab",
+        "wir": "raten ab",
+        "ihr": "ratet ab",
+        "sie_Sie": "raten ab"
+      },
+      "konjunktiv2": {
+        "ich": "riete ab",
+        "du": "rietest ab",
+        "er_sie_es": "riete ab",
+        "wir": "rieten ab",
+        "ihr": "rietet ab",
+        "sie_Sie": "rieten ab"
+      },
+      "imperativ": {
+        "du": "Rat ab!",
+        "ihr": "Ratet ab!",
+        "Sie": "Raten Sie ab!"
+      }
+    },
+    "partizip1": "abratend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ab",
+      "grundverb": "raten",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "a-ie-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "raten",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "توصیه کردن، نصیحت کردن",
+          "en": "to advise"
+        },
+        "id_ref": "verb_raten"
+      },
+      {
+        "wort": "der Rat",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "توصیه، نصیحت",
+          "en": "advice"
+        },
+        "id_ref": "nomen_rat"
+      },
+      {
+        "wort": "empfehlen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "توصیه کردن",
+          "en": "to recommend"
+        },
+        "id_ref": "verb_empfehlen"
+      },
+      {
+        "wort": "warnen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "هشدار دادن",
+          "en": "to warn"
+        },
+        "id_ref": "verb_warnen"
+      },
+      {
+        "wort": "die Empfehlung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "توصیه",
+          "en": "recommendation"
+        },
+        "id_ref": "nomen_empfehlung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

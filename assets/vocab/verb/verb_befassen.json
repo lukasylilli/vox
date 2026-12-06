@@ -1,0 +1,201 @@
+{
+  "schema": "3.0",
+  "id": "verb_befassen",
+  "wort": "befassen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "پرداختن (به چیزی)",
+      "مشغول شدن"
+    ],
+    "en": [
+      "to deal with",
+      "to concern oneself with"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Arbeit",
+    "Bildung"
+  ],
+  "ipa": "bəˈfasn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Damit befasse ich mich morgen.",
+      "uebersetzung": {
+        "fa": "فردا به این موضوع می‌پردازم.",
+        "en": "I'll deal with that tomorrow."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Das Buch befasst sich mit der Frage, wie Kinder Sprachen lernen.",
+      "uebersetzung": {
+        "fa": "این کتاب به این پرسش می‌پردازد که بچه‌ها چطور زبان یاد می‌گیرند.",
+        "en": "The book deals with the question of how children learn languages."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich beschäftigen",
+      "uebersetzung": {
+        "fa": "مشغول شدن",
+        "en": "to occupy oneself"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- + fassen (گرفتن)",
+    "en": "be- + fassen (to grasp)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich befassen mit + Dat",
+        "bedeutung": "sich mit etwas beschäftigen",
+        "beispiel": "Die Regierung muss sich dringend mit der Bildungspolitik befassen.",
+        "uebersetzung": {
+          "fa": "دولت باید به شدت به سیاست آموزشی بپردازد.",
+          "en": "The government must urgently deal with education policy."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "befassen",
+      "praeteritum": "befasste",
+      "partizip2": "befasst"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "befasse",
+        "du": "befasst",
+        "er_sie_es": "befasst",
+        "wir": "befassen",
+        "ihr": "befasst",
+        "sie_Sie": "befassen"
+      },
+      "praeteritum": {
+        "ich": "befasste",
+        "du": "befasstest",
+        "er_sie_es": "befasste",
+        "wir": "befassten",
+        "ihr": "befasstet",
+        "sie_Sie": "befassten"
+      },
+      "konjunktiv1": {
+        "ich": "befasse",
+        "du": "befassest",
+        "er_sie_es": "befasse",
+        "wir": "befassen",
+        "ihr": "befasset",
+        "sie_Sie": "befassen"
+      },
+      "konjunktiv2": {
+        "ich": "befasste",
+        "du": "befasstest",
+        "er_sie_es": "befasste",
+        "wir": "befassten",
+        "ihr": "befasstet",
+        "sie_Sie": "befassten"
+      },
+      "imperativ": {
+        "du": "Befass!",
+        "ihr": "Befasst!",
+        "Sie": "Befassen Sie!"
+      }
+    },
+    "partizip1": "befassend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "fassen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "beschäftigen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مشغول کردن؛ استخدام داشتن؛ (ذهن کسی را) درگیر کردن",
+          "en": "to occupy"
+        },
+        "id_ref": "verb_beschaeftigen"
+      },
+      {
+        "wort": "die Beschäftigung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پرداختن (به چیزی)",
+          "en": "engagement (with something)"
+        },
+        "homograph": "3",
+        "id_ref": "nomen_beschaeftigung_3"
+      },
+      {
+        "wort": "das Thema",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "موضوع",
+          "en": "topic"
+        },
+        "id_ref": "nomen_thema"
+      },
+      {
+        "wort": "die Frage",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سؤال",
+          "en": "question"
+        },
+        "id_ref": "nomen_frage"
+      },
+      {
+        "wort": "das Problem",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مشکل",
+          "en": "problem"
+        },
+        "id_ref": "nomen_problem"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
