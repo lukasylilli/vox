@@ -265,7 +265,8 @@
 1. **هر حالت = یک کارت:** «sich freuen auf» و «sich freuen über» دو کارت جدا؛ «das Interesse an» و «interessiert an» هر کدام کارت جدا از Interesse / interessiert. همان یک کارت در همه‌ی deckهایی که آن را دارند و در Wortschatz نمایش داده می‌شود (یک لایتنر).
 2. **محتوا:** همه‌چیزِ کارت کلمه‌ی پایه کپی می‌شود (شبکه‌ی کلمات، صرف، مثال‌ها، هم‌معنی، …) — **هیچ چیز کم نمی‌شود، فقط اضافه**: حرف اضافه + حالت، کلمه‌ی سؤالی، register، جمله‌ها و نکته‌های deck. فعل چندمعنی (halten für): از **هر دو** کپی — کارت همان معنی (halten_13) و کارت اصلی halten.
 3. **کارت مادر** (مثل «الف» کلمه‌های چندمعنی): همه‌ی کارت‌های یک خانواده زیر یک مادر، هر کدام هم صفحه‌ی خودش؛ مادر جای لینک کردن همه است.
-   - مادر = **همان خانواده‌ی deck ①** (مثلاً «diskutieren»: diskutieren über · die Diskussion über · sich unterhalten über · die Unterhaltung über = یک مادر).
+   - ~~مادر = همان خانواده‌ی deck ①~~ ⇒ **اصلاح Lukas (2026-12-06): مادر بر اساس خود کلمه است، نه گروه‌بندی deck.** کارت مادر یک کلمه (مثل unterhalten) = **همه‌ی معنی‌ها** (حتی ۶ تا) + **همه‌ی حالت‌های فعل، اسم و صفتِ همان کلمه** + همه‌ی کارت‌های حرف اضافه؛ زیاد شدن کارت‌ها مهم نیست. مثال: مادر diskutieren = diskutieren · die Diskussion · diskutieren über · die Diskussion über؛ مادر unterhalten = ۶ معنی + die Unterhaltung + sich unterhalten über + die Unterhaltung über. گروه معنایی deck ① (diskutieren / unterhalten) در خود deck دو مادر را کنار هم نشان می‌دهد.
+   - فعل‌هایی که فقط در Verben mit Präpositionen هستند (۱۴ ردیف، مثل lachen über): مادر = کلمه‌ی ساده + کارت‌های حرف اضافه‌اش (تأیید Lukas).
    - **کلمه‌های ساده هم عضو مادرند:** مادر freuen = freuen · die Freude · froh · sich freuen auf · sich freuen über · die Freude über · froh über · erfreut über …
    - halten für و halten von ⇒ به همان مادر ۱۶ معنی halten اضافه می‌شوند.
    - **مادر همه‌جا یک چیز را نشان می‌دهد و ثابت است.**
