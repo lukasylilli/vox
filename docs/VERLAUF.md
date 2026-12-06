@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-06 (ترتیب کار)** — Lukas: «اول تمام کارهای قسمت Wortschatz، بعد کلمه‌ها». دامنه (تأیید Lukas): X.5–X.8، فیلتر Deck، درخواست کلمه از تلگرام، گسترش پرامپت و بازنویسی Auswendiglernen. جواب سؤال‌ها: سقف روزانه برای هر تمرین جدا (تازه + مرور، صفحه‌ی تنظیمات جدا) · املا کاملاً دقیق · «انواع کلمه» روی کارت هر کلمه. فایل‌ها: PLAN (بند ۰ و ۲)، `docs/zukunft/UEBUNGEN.md`، `docs/zukunft/PHASE_X.md`. کد دست نخورد.
 - 2026-12-06 · بازبینی صفت/فعل دور ۵: ۱۳ تقسیم (abgewinnen، abgießen، abgleichen، abgleiten، abgöttisch، abgraben، abgreifen، abhaben، abhalten، abhängig، abhauen، abheben، abkapseln) ⇒ ۳۱ کارت تازه + ۳۰ ارجاع اصلاح — آرشیو ۲۷٬۳۷۶؛ abhängen (Duden باز نشد) برای دور بعد.
 - 2026-12-03 · تصمیم Lukas: homograph تا «19» (کد روی شاخه تست و سبز، بعد main) + قاعده‌ی «بیش از ۴ معنی ⇒ شبیه‌ها یکی شوند» در پرامپت، PLAN، PROJECT_MAP و روال؛ abgehen ۱۳ کارت — آرشیو ۲۷٬۳۴۵.
 - 2026-12-03 · بازبینی صفت/فعل دور ۴: ۷ تقسیم (abgängig، abgeben ۹، abgefahren، abgerissen، abgeschieden، abgeschlagen، abgeschlossen) ⇒ ۱۶ کارت تازه + ۴ ارجاع اصلاح — آرشیو ۲۷٬۳۳۳؛ ⛔ abgehen (۱۴ معنی، سقف schema ۹) منتظر Lukas.
