@@ -64,7 +64,16 @@
     "plural": "die Trennungen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Trennung von + Dat",
+        "beispiel": "Die Trennung von der Familie war schmerzhaft.",
+        "uebersetzung": {
+          "fa": "جدایی از خانواده دردناک بود.",
+          "en": "The separation from the family was painful."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {

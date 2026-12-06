@@ -58,7 +58,26 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [],
+    "rektion": [
+      {
+        "muster": "sein für + Akk",
+        "bedeutung": null,
+        "beispiel": "Ich bin für eine schnelle Lösung des Problems.",
+        "uebersetzung": {
+          "fa": "من موافق یک راه‌حل سریع مشکل هستم.",
+          "en": "I am in favour of a quick solution to the problem."
+        }
+      },
+      {
+        "muster": "sein gegen + Akk",
+        "bedeutung": null,
+        "beispiel": "Die Mehrheit ist gegen die geplante Steuererhöhung.",
+        "uebersetzung": {
+          "fa": "اکثریت با افزایش مالیاتی که برنامه‌ریزی شده مخالف است.",
+          "en": "The majority is against the planned tax increase."
+        }
+      }
+    ],
     "stammformen": {
       "infinitiv": "sein",
       "praeteritum": "war",

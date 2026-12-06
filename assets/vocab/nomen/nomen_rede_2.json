@@ -49,7 +49,16 @@
     "plural": "die Reden",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Rede von + Dat",
+        "beispiel": "In dem Artikel ist von steigenden Preisen die Rede.",
+        "uebersetzung": {
+          "fa": "در این مقاله صحبت از افزایش قیمت‌هاست.",
+          "en": "The article talks about rising prices."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "jemanden zur Rede stellen",

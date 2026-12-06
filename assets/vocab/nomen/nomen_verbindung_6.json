@@ -72,7 +72,16 @@
     "plural": "die Verbindungen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Verbindung mit + Dat",
+        "beispiel": "Die Verbindung mit der Heimat bleibt stark.",
+        "uebersetzung": {
+          "fa": "پیوند با وطن قوی می‌ماند.",
+          "en": "The connection with one's homeland remains strong."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "eine Verbindung eingehen",

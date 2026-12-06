@@ -14,6 +14,7 @@ import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/constants/app_routes.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
+import '../../vokabular/data/vokab_index.dart';
 
 class PraepClusterDetailScreen extends ConsumerWidget {
   const PraepClusterDetailScreen({super.key, required this.clusterId});
@@ -76,6 +77,15 @@ class _DetailBody extends StatelessWidget {
   final Set<String>   kartenIds;
   final VoidCallback? onPrev, onNext;
 
+  /// Link-Ziel: hat das Wort mehrere Bedeutungen (Regel 19), die Übersicht
+  /// «الف» — dort wählt man die Bedeutung; die App rät sie nie. Sonst die
+  /// Karte selbst. Keine Karte ⇒ null ⇒ kein Link.
+  String? _ziel(String id) {
+    final uebersicht = vokabUebersichtId(id);
+    if (kartenIds.contains(uebersicht)) return uebersicht;
+    return kartenIds.contains(id) ? id : null;
+  }
+
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
@@ -122,7 +132,7 @@ class _DetailBody extends StatelessWidget {
                 ...c.members.map((m) => _MemberRow(
                       member: m,
                       scheme: scheme,
-                      hatKarte: kartenIds.contains(m.vokabKartenId),
+                      ziel: _ziel(m.vokabKartenId),
                     )),
               ],
             ),
@@ -183,14 +193,15 @@ class _MemberRow extends StatelessWidget {
   const _MemberRow({
     required this.member,
     required this.scheme,
-    this.hatKarte = false,
+    this.ziel,
   });
   final PraepMember member;
   final ColorScheme scheme;
 
   /// Es gibt eine Wortkarte ⇒ Zeile antippbar ⇒ ganze Wortseite (R-2.2:
   /// keine zweite Detailseite im Deck; Inhalt der Zeile bleibt unverändert).
-  final bool hatKarte;
+  final String? ziel;
+  bool get hatKarte => ziel != null;
 
   static IconData _iconFor(String wc) => switch (wc) {
         'verb'      => Icons.play_arrow_rounded,
@@ -246,7 +257,7 @@ class _MemberRow extends StatelessWidget {
     return InkWell(
       borderRadius: BorderRadius.circular(8),
       onTap: () =>
-          context.push(AppRoutes.vokabularWort(member.vokabKartenId)),
+          context.push(AppRoutes.vokabularWort(ziel!)),
       child: zeile,
     );
   }

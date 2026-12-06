@@ -73,7 +73,16 @@
     "plural": "die Verabschiedungen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Verabschiedung von + Dat",
+        "beispiel": "Die Verabschiedung von den Kollegen fiel ihr schwer.",
+        "uebersetzung": {
+          "fa": "خداحافظی با همکاران برایش سخت بود.",
+          "en": "Saying goodbye to her colleagues was hard for her."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {

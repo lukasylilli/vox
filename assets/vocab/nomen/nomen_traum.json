@@ -75,7 +75,16 @@
     "plural": "die Träume",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "der Traum von + Dat",
+        "beispiel": "Der Traum von einem eigenen Haus lebt weiter.",
+        "uebersetzung": {
+          "fa": "رؤیای داشتن خانه‌ی شخصی همچنان زنده است.",
+          "en": "The dream of owning a house lives on."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "sich einen Traum erfüllen",

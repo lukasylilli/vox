@@ -271,4 +271,46 @@ void main() {
       expect(vokabPruefeKarte(k).warnungen.join(), contains('typ «sprichwort»'));
     });
   });
+
+  // Regel 24 (Lukas 2026-12-06): Deck-Sätze in «weitere_beispiele».
+  group('Regel 24 weitere_beispiele', () {
+    Map<String, dynamic> karte(Object? weitere) => {
+          'schema': '3.0',
+          'wort': 'abhängen',
+          'wortart': 'verb',
+          'uebersetzung': {'fa': ['بستگی داشتن'], 'en': ['to depend']},
+          'niveau': 'A2',
+          'beispiele': <Map<String, dynamic>>[
+            {'niveau': 'A1', 'satz': 'Das hängt vom Wetter ab.'},
+            {'niveau': 'B1', 'satz': 'Es hängt davon ab, ob ich Zeit habe.'},
+          ],
+          'details': <String, dynamic>{'trennbar': true},
+          'weitere_beispiele': weitere,
+        };
+
+    test('gültig, Quelle bekannt ⇒ keine Warnung', () {
+      final r = vokabPruefeKarte(karte([
+        {
+          'satz': 'Es hängt von dir ab, ob wir gehen.',
+          'uebersetzung': {'fa': 'این بستگی به تو دارد.', 'en': 'It depends on you.'},
+          'quelle': 'praepositionen',
+        }
+      ]));
+      expect(r.ok, isTrue);
+      expect(r.warnungen.where((w) => w.contains('weitere_beispiele')), isEmpty);
+      expect(r.karte!['weitere_beispiele'], hasLength(1));
+    });
+
+    test('unbekannte Quelle ⇒ Warnung', () {
+      final r = vokabPruefeKarte(karte([
+        {'satz': 'Satz.', 'quelle': 'erfunden'}
+      ]));
+      expect(r.warnungen.any((w) => w.contains('quelle «erfunden»')), isTrue);
+    });
+
+    test('Eintrag ohne Satz / keine Liste ⇒ Fehler', () {
+      expect(vokabPruefeKarte(karte([{'quelle': 'nvv'}])).fehler, isNotEmpty);
+      expect(vokabPruefeKarte(karte('x')).fehler, isNotEmpty);
+    });
+  });
 }

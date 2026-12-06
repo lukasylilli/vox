@@ -190,6 +190,9 @@ class WortKarteAbschnitte extends StatelessWidget {
         // ── Beispiele ──
         _beispiele(context),
 
+        // ── Mehr Beispiele aus Auswendiglernen (Regel 24) ──
+        _weitereBeispiele(context),
+
         // ── Kasus im Beispiel (Extra-Box, nur Dativ/Akkusativ-Verben) ──
         _kasusBeispiele(context),
 
@@ -231,6 +234,44 @@ class WortKarteAbschnitte extends StatelessWidget {
               if (b['bedeutung'] case final int nr)
                 AppL10n.tf(context, 'bedeutung_nr', {'n': vokabNr(context, nr)}),
             ].join(' · '),
+            satz: b['satz'] as String? ?? '',
+            uebersetzung: vokabUeb(context, b['uebersetzung']),
+          ),
+      ],
+    );
+  }
+
+  /// Deck-Namen für das Badge (Regel 24) — Anzeige nur im Code, die Karte
+  /// trägt nur den Schlüssel (Regel 1: keine Darstellung in den Daten).
+  static const _deckNamen = {
+    'praepositionen': 'Nomen · Verb · Adjektiv + Präposition',
+    'verb_praep': 'Verben mit Präpositionen',
+    'reflexiv': 'Reflexivverben',
+    'dativ_akkusativ': 'Dativ und Akkusativ Verben',
+    'trennbar': 'Trennbare und untrennbare Verben',
+    'unregelm_verben': 'Unregelmäßige Verben',
+    'modalverben': 'Modalverben',
+    'konnektoren': 'Satzkonnektoren',
+    'nvv': 'Nomen-Verb-Verbindungen',
+    'redemittel_goethe_b2': 'Goethe B2 Redemittel',
+    'redemittel_oesd_b2': 'ÖSD B2 Redemittel',
+    'redemittel_oesd_c1': 'ÖSD C1 Redemittel',
+    'redemittel_1010': 'Redemittel 1010',
+  };
+
+  // Regel 24 (Lukas 2026-12-06): Sätze aus Auswendiglernen-Decks, wörtlich,
+  // eigene Sektion unter «Beispiele» (die Regel «genau 2» bleibt unberührt).
+  Widget _weitereBeispiele(BuildContext context) {
+    final liste =
+        (card['weitere_beispiele'] as List?)?.whereType<Map>().toList() ??
+            const <Map>[];
+    if (liste.isEmpty) return const SizedBox.shrink();
+    return Sektion(
+      titel: AppL10n.t(context, 'weitere_beispiele'),
+      children: [
+        for (final b in liste)
+          BeispielBlock(
+            badge: _deckNamen[b['quelle']] ?? '',
             satz: b['satz'] as String? ?? '',
             uebersetzung: vokabUeb(context, b['uebersetzung']),
           ),

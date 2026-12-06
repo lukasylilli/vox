@@ -68,7 +68,16 @@
     "plural": "die Entschlüsse",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "der Entschluss zu + Dat",
+        "beispiel": "Der Entschluss zum Umzug fiel ihm nicht leicht.",
+        "uebersetzung": {
+          "fa": "تصمیم به اسباب‌کشی برایش آسان نبود.",
+          "en": "The decision to move was not easy for him."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "einen Entschluss fassen",

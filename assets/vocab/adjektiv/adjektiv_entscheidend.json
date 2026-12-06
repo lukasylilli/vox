@@ -73,7 +73,16 @@
     },
     "steigerung_regelmaessig": true,
     "gebrauch": "beides",
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "entscheidend für + Akk",
+        "beispiel": "Diese Entscheidung ist entscheidend für den Projekterfolg.",
+        "uebersetzung": {
+          "fa": "این تصمیم برای موفقیت پروژه بسیار مهم است.",
+          "en": "This decision is crucial for the success of the project."
+        }
+      }
+    ],
     "deklinationsbeispiele": [
       "ein entscheidender Moment",
       "die entscheidende Frage"

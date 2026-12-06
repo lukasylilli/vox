@@ -61,7 +61,16 @@
     "plural": "die Distanzen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Distanz zu + Dat",
+        "beispiel": "Die Distanz zu den Kollegen ist kleiner geworden.",
+        "uebersetzung": {
+          "fa": "فاصله با همکاران کمتر شده است.",
+          "en": "The distance from colleagues has become smaller."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {

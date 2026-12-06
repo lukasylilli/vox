@@ -87,7 +87,16 @@
     },
     "steigerung_regelmaessig": true,
     "gebrauch": "beides",
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "alternativ zu + Dat",
+        "beispiel": "Alternativ zum Auto kannst du den Zug nehmen.",
+        "uebersetzung": {
+          "fa": "به‌عنوان جایگزین ماشین می‌توانی با قطار بروی.",
+          "en": "As an alternative to the car, you can take the train."
+        }
+      }
+    ],
     "deklinationsbeispiele": [
       "ein alternativer Weg",
       "die alternative Energie"

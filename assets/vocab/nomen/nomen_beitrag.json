@@ -62,7 +62,16 @@
     "plural": "die Beiträge",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "der Beitrag zu + Dat",
+        "beispiel": "Sein Beitrag zur Diskussion war sehr hilfreich.",
+        "uebersetzung": {
+          "fa": "سهم او در بحث خیلی مفید بود.",
+          "en": "His contribution to the discussion was very helpful."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "einen Beitrag leisten",

@@ -65,7 +65,16 @@
     "plural": null,
     "deklinationstyp": "normal",
     "zaehlbar": false,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "der Rat zu + Dat",
+        "beispiel": "Sein Rat zu mehr Geduld hat mir geholfen.",
+        "uebersetzung": {
+          "fa": "توصیه‌ی او به صبر بیشتر به من کمک کرد.",
+          "en": "His advice to be more patient helped me."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "jemanden um Rat fragen",

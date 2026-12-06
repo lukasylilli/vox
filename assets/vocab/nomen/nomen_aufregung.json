@@ -65,7 +65,16 @@
     "plural": "die Aufregungen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Aufregung über + Akk",
+        "beispiel": "Die Aufregung über die Nachricht legte sich langsam.",
+        "uebersetzung": {
+          "fa": "هیجان ناشی از آن خبر کم‌کم فروکش کرد.",
+          "en": "The excitement about the news slowly died down."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {

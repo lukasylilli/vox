@@ -22,6 +22,15 @@ const vokabWortarten = {
 
 /// Typen von Ausdruck-Karten (Regel 23).
 const vokabAusdruckTypen = ['nomen_verb_verbindung', 'redewendung', 'redemittel'];
+
+/// Prompt-Regel 24 (Lukas 2026-12-06): `weitere_beispiele[].quelle` =
+/// Schlüssel des Auswendiglernen-Decks, aus dem der Satz wörtlich stammt.
+const vokabBeispielQuellen = [
+  'praepositionen', 'verb_praep', 'reflexiv', 'dativ_akkusativ', 'trennbar',
+  'unregelm_verben', 'modalverben', 'konnektoren', 'nvv',
+  'redemittel_goethe_b2', 'redemittel_oesd_b2', 'redemittel_oesd_c1',
+  'redemittel_1010',
+];
 const vokabNiveaus = {'A1', 'A2', 'B1', 'B2', 'C1', 'C2'};
 
 // ── Einordnung (فاز F.5, Lukas 2026-10-14) — Filter «Berufe»,
@@ -576,6 +585,24 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
     }
   }
   _pruefeRegel22(label, wortart, details, beispiele, warnungen);
+  // Regel 24: weitere Beispiele aus Auswendiglernen — Form + Quelle.
+  final weitere = karte['weitere_beispiele'];
+  if (weitere != null) {
+    if (weitere is! List) {
+      fehler.add('[$label] weitere_beispiele ist keine Liste');
+    } else {
+      for (final w in weitere) {
+        if (w is! Map || (w['satz'] as String? ?? '').trim().isEmpty) {
+          fehler.add('[$label] weitere_beispiele: Eintrag ohne «satz»');
+          continue;
+        }
+        if (!vokabBeispielQuellen.contains(w['quelle'])) {
+          warnungen.add('[$label] weitere_beispiele: quelle '
+              '«${w['quelle']}» unbekannt (${vokabBeispielQuellen.join(' | ')})');
+        }
+      }
+    }
+  }
   if (wortart == 'nomen' && details.containsKey('genitiv')) {
     warnungen.add('[$label] details.genitiv entfernt (App leitet ihn ab)');
     details.remove('genitiv');

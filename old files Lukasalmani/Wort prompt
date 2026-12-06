@@ -239,6 +239,18 @@ TEIL 0 — GLOBALE REGELN
       Satz stehen). "wortnetz" darf null sein (Verweise laufen über
       "bestandteile"). "synonyme": ähnliche Wendungen. Keine Symbole,
       keine Farben (Regel 1).
+24. WEITERE BEISPIELE AUS AUSWENDIGLERNEN (Entscheidung Lukas 2026-12-06):
+    Kommt das Wort in einem Auswendiglernen-Deck vor und hat das Deck
+    Beispielsätze dazu, werden sie WÖRTLICH übernommen — nichts kürzen,
+    nichts umformulieren, Übersetzungen fa/en wörtlich aus dem Deck:
+    "weitere_beispiele": [ { "satz", "uebersetzung": {fa, en}, "quelle" } ].
+    "quelle" = Deck-Schlüssel (praepositionen | verb_praep | reflexiv |
+    dativ_akkusativ | trennbar | unregelm_verben | modalverben |
+    konnektoren | nvv | redemittel_goethe_b2 | redemittel_oesd_b2 |
+    redemittel_oesd_c1 | redemittel_1010). Die Regel «genau 2 Beispiele»
+    gilt weiter nur für "beispiele"; hier stehen NUR Deck-Sätze, nie
+    erfundene. Kein Deck-Satz ⇒ Feld weglassen. Steht der Satz schon in
+    "beispiele" oder bei "rektion"/"mit_praeposition" ⇒ nicht doppelt.
 
 ========================================================================
 TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
@@ -264,6 +276,7 @@ TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
   ],
   (Regel 22: bei Verben mit Dat/Akk-Objekt je Beispiel zusätzlich
    "kasus_rollen": { "dativ": ["<...>"], "akkusativ": ["<...>"] })
+  "weitere_beispiele": [ { "satz": "<Deck-Satz wörtlich>", "uebersetzung": { "fa": "<...>", "en": "<...>" }, "quelle": "<Deck-Schlüssel, Regel 24>" } ],  (Regel 24: nur wenn das Deck Sätze hat, sonst weglassen)
   "synonyme": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
   "antonyme": [ { "wort": "<Gegenteil-Wort — ohne Beispiel/Erklärung>", "uebersetzung": { "fa": "<معنی>", "en": "<meaning>" } } ],
   "komposita": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],

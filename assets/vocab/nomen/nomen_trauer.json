@@ -65,7 +65,16 @@
     "plural": null,
     "deklinationstyp": "normal",
     "zaehlbar": false,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Trauer um + Akk",
+        "beispiel": "Die Trauer um den Verstorbenen war groß.",
+        "uebersetzung": {
+          "fa": "سوگ برای درگذشته عمیق بود.",
+          "en": "The mourning for the deceased was profound."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "Trauer tragen",

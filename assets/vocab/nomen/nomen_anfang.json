@@ -78,7 +78,16 @@
     "plural": "die Anfänge",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "der Anfang mit + Dat",
+        "beispiel": "Der Anfang mit einer neuen Sprache ist immer schwer.",
+        "uebersetzung": {
+          "fa": "شروع با یک زبان جدید همیشه سخت است.",
+          "en": "Starting with a new language is always hard."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "einen neuen Anfang machen",

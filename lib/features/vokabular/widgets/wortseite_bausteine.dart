@@ -118,7 +118,9 @@ class BeispielBlock extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (satz.isEmpty) return const SizedBox.shrink();
+    // Nur ein Muster ohne Satz (z. B. «sich freuen auf + Akk», Deck ohne
+    // Beispiel) wird trotzdem gezeigt — sonst verschwände es (Schritt 4b).
+    if (satz.isEmpty && (badge ?? '').isEmpty) return const SizedBox.shrink();
     final theme = Theme.of(context);
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 6),
@@ -135,7 +137,8 @@ class BeispielBlock extends StatelessWidget {
                       fontWeight: FontWeight.w800)),
             ),
           // L.5f: jedes Wort antippbar (Popup → Wort-Seite)
-          KlickWortText(satz,
+          if (satz.isNotEmpty)
+            KlickWortText(satz,
               style: theme.textTheme.bodyMedium
                   ?.copyWith(fontWeight: FontWeight.w500)),
           if (uebersetzung != null && uebersetzung!.isNotEmpty)

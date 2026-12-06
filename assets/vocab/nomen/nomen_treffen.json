@@ -69,7 +69,16 @@
     "plural": "die Treffen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "das Treffen mit + Dat",
+        "beispiel": "Das Treffen mit den Kunden ist auf Montag verschoben.",
+        "uebersetzung": {
+          "fa": "جلسه با مشتری‌ها به دوشنبه موکول شد.",
+          "en": "The meeting with the clients has been postponed to Monday."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {

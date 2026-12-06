@@ -94,7 +94,16 @@
     "plural": null,
     "deklinationstyp": "normal",
     "zaehlbar": false,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "der Beginn mit + Dat",
+        "beispiel": "Der Beginn mit einfachen Übungen ist sinnvoll.",
+        "uebersetzung": {
+          "fa": "شروع با تمرین‌های ساده منطقی است.",
+          "en": "Beginning with simple exercises makes sense."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "zu Beginn",

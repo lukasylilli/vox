@@ -78,7 +78,16 @@
     "plural": null,
     "deklinationstyp": "normal",
     "zaehlbar": false,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Arbeit an + Dat",
+        "beispiel": "Die Arbeit am neuen Projekt macht mir Spaß.",
+        "uebersetzung": {
+          "fa": "کار روی پروژه‌ی جدید برایم لذت‌بخش است.",
+          "en": "Working on the new project is fun for me."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "Arbeit haben",

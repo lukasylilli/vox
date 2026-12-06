@@ -62,7 +62,16 @@
     "plural": "die Entschuldigungen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Entschuldigung für + Akk",
+        "beispiel": "Die Entschuldigung für die Verspätung kam zu spät.",
+        "uebersetzung": {
+          "fa": "عذرخواهی بابت تأخیر خیلی دیر انجام شد.",
+          "en": "The apology for the delay came too late."
+        }
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "um Entschuldigung bitten",
