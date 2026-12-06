@@ -375,6 +375,14 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 - جزئیات و جدول وضع فعلی: `docs/zukunft/UEBUNGEN.md` بخش «📌».
 - **پرامپت Regel 25/26 (Lukas 2026-12-06):** `frage_sache`/`frage_person`/`register` در هر الگوی حرف اضافه (نمایش: `DetailsRenderer.musterZusatz`) · `deck_hinweise` = نکته‌های deck عیناً (بخش «نکته‌های دسته» در `wort_karte_inhalt.dart`). بررسی: `vokab_schema.dart`.
 
+### ⭐ اصل ۹: کارت مادر — هر کلمه یک خانواده (Lukas، 2026-12-06)
+- **هر ردیف Auswendiglernen خودش یک کارت کامل Wortschatz است** (نه صفحه‌ی جدای deck): همان یک کارت در deckها و در Wortschatz، با دکمه‌ی لایتنر و همه‌ی فیلدها. هر حالت یک کارت (sich freuen auf ≠ sich freuen über؛ das Interesse an ≠ interessiert an). محتوا = کپی کامل کارت پایه (فعل چندمعنی: کارت همان معنی + کارت اصلی) + محتوای deck؛ چیزی کم نمی‌شود.
+- **کارت مادر** = همه‌ی معنی‌های یک کلمه + همه‌ی حالت‌های فعل/اسم/صفتِ همان کلمه + همه‌ی کارت‌های حرف اضافه (مثلاً مادر unterhalten = ۶ معنی + die Unterhaltung + sich unterhalten über + die Unterhaltung über). بر اساس **کلمه**، نه گروه‌بندی معنایی deck. همه‌جا یکسان و ثابت.
+- **پیاده‌سازی:** فیلد `mutter` روی کارت (id پایه‌ی کلمه‌ی مادر)؛ `vokab_index.dart` بر اساس `mutter ?? id پایه` گروه می‌کند و مادر «الف» (`<id پایه>__alle`) را می‌سازد — فایل جدا ندارد. معنی‌های واقعی (homograph) جدا از «اعضای خانواده» علامت می‌خورند.
+- **نمایش در deck:** فقط مادر + کارت‌های مربوط به همان deck (deck ② بدون اسم/صفت). فهرست deck = همان ردیف Wortschatz.
+- **لایتنر:** هر deck از اول یک Deck آماده با پیش‌فرض «دفترچه». **تمرین هر deck** روی موضوع خودش.
+- طرح کامل و پنج مرحله: `docs/zukunft/UEBUNGEN.md` بخش «🧩» و مرحله‌ی ۴ح.
+
 ---
 
 ## KEY CONVENTIONS
