@@ -144,7 +144,8 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
             titel: c.vollform,
             fa: c.meaningFa,
             en: c.meaningEn,
-            route: AppRoutes.praepositonenDetail(c.id),
+            // Prinzip 9: Deck-Seiten gibt es nicht mehr ⇒ Karte der Gruppe.
+            route: AppRoutes.vokabularWort(c.members.first.praepKartenId),
             niveau: c.cefrLevel,
           ),
       ]);
@@ -203,7 +204,7 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
             titel: '${v.displayVerb} ${v.preposition}',
             fa: v.meaningFa,
             en: v.meaningEn,
-            route: AppRoutes.verbPraepDetail(v.id),
+            route: AppRoutes.vokabularWort(v.praepKartenIds.first),
             niveau: v.cefrLevel,
             formen: [
               v.woCompound,

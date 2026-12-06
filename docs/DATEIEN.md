@@ -208,6 +208,10 @@ app_router + app_routes · app_database (db) · ~~subscription_service (auth/Rev
 app_l10n (i18n) · app_theme + tokens (theme) · widget_test (setupTests)
 **N/A فعلاً:** AuthInterceptor · cryptoUtils · JSBridge
 
+#### lib/features/auswendiglernen/ (Prinzip 9, 2026-12-06)
+- `data/deck_karten.dart` — ترتیب ردیف‌های deck: مادر یک بار قبل از اولین کارتش، بعد کارت‌ها (`test/deck_karten_test.dart`)
+- `widgets/deck_karten_liste.dart` — فهرست deck با همان `WortschatzZeile` «همه‌ی کلمه‌ها»
+
 #### lib/core/database/
 - `entfernte_karten.dart` + `entfernte_ids_liste.dart` — offiziell entfernte Karten-ids (`assets/leitner/entfernte_ids.json`) lesen und aus Leitner/Deck/Mitgliedschaften/Notizen löschen (Start + `anwenden`; L.1a, Lukas 2026-12-06)
 ```
@@ -813,10 +817,9 @@ models/
 ```
 screens/
   praepositionen_home_screen.dart      [x]  — لیست clusters (Nomen · Verb · Adjektiv + Präp) · **R-2.1 (2026-09-22):** عنوان = `PraepCluster.vollform` (کلمه + حرف اضافه، `DeutschText`)، معنی زیرش؛ جست‌وجو روی lemma هم
-  praep_cluster_detail_screen.dart     ⚠️  2026-09-22: صدا/لایتنر/دسته‌بندی ندارد ⇒ **R-2.2 (فقط برنامه)**: هر lemma به کارت Vokabular (`/vokabular/wort/:id`) وصل شود — نه صفحه‌ی دوم
                                              SearchBar + FilterAccordion (Niveau، Wortart، Kasus) + FilterChipBar + ListView
                                              AppBar: grammar + quiz icon buttons (no FAB)
-  praep_cluster_detail_screen.dart     [x]  — جزئیات یک cluster
+  ~~praep_cluster_detail_screen.dart~~ حذف شد (2026-12-06، Prinzip 9): فهرست deck = `auswendiglernen/widgets/deck_karten_liste.dart`، لمس ⇒ صفحه‌ی کامل کارت
   praepositionen_grammar_screen.dart   [x]  — قانون Präpositionen، جدول حرف اضافه+کازوس، نکات
                                              route: /praepositionen/grammar ← Grammatik home ارجاع می‌دهد
   praepositionen_quiz_screen.dart      [x]  — quiz با self-loading (Consumer در router اگر extra=null)
@@ -871,7 +874,7 @@ controllers/ + models/               — controller، فیلتر، TrennbarVerb 
 ```
 screens/
   verb_praep_list_screen.dart    [x]  — ۷۲ فعل با حرف اضافه ثابت — route: /verb-praep
-  verb_praep_detail_screen.dart  [x]  — جزئیات — route: /verb-praep/:verbId · دکمه‌ی «صفحه‌ی کامل کلمه» ⇒ کارت پرامپت (`VerbPraep.vokabKartenId`، چندمعنایی ⇒ «الف»؛ Wortschatz ۴ج، 2026-12-06)
+  ~~verb_praep_detail_screen.dart~~ حذف شد (2026-12-06، Prinzip 9): فهرست = `DeckKartenListe` (مادر + کارت‌های حرف اضافه، مثل «همه‌ی کلمه‌ها»)
   verb_praep_quiz_screen.dart    [x]  — quiz — route: /verb-praep/quiz
   verb_praep_grammar_screen.dart [x]  — گرامر — route: /verb-praep/grammar
 controllers/ + models/                 — controller، فیلتر، VerbPraep model

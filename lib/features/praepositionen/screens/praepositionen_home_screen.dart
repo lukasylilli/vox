@@ -7,12 +7,10 @@ import '../../../core/constants/app_routes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/filter_accordion.dart';
 import '../../../core/widgets/filter_chip_bar.dart';
-import '../../../core/widgets/deutsch_text.dart';
-import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_search_field.dart';
 import '../controllers/praepositionen_controller.dart';
-import '../models/praep_cluster.dart';
 import '../../../core/widgets/vox_button.dart';
+import '../../auswendiglernen/widgets/deck_karten_liste.dart';
 
 class PraepositonenHomeScreen extends ConsumerStatefulWidget {
   const PraepositonenHomeScreen({super.key});
@@ -191,77 +189,16 @@ class _PraepositonenHomeScreenState
                         c.prepositions.any((p) =>
                             p.toLowerCase().contains(_query))).toList();
 
-                if (list.isEmpty) {
-                  return Center(
-                      child: Text(AppL10n.t(context, 'empty_filter')));
-                }
-
-                return ListView.separated(
-                  padding         : const EdgeInsets.fromLTRB(12, 8, 12, 80),
-                  itemCount       : list.length,
-                  separatorBuilder: (_, i) => const SizedBox(height: 6),
-                  itemBuilder     : (_, i) => _ClusterTile(list[i]),
-                );
+                // Prinzip 9 (Lukas 2026-12-06): Zeilen wie in «Alle Wörter»
+                // — je Gruppe Mutterkarte(n) + alle Präpositionskarten.
+                return DeckKartenListe(kartenIds: [
+                  for (final c in list)
+                    for (final m in c.members) m.praepKartenId,
+                ]);
               },
             ),
           ),
         ],
-      ),
-    );
-  }
-}
-
-// ─── cluster tile ─────────────────────────────────────────────────────────────
-
-class _ClusterTile extends StatelessWidget {
-  const _ClusterTile(this.cluster);
-  final PraepCluster cluster;
-
-  @override
-  Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-    final tt = Theme.of(context).textTheme;
-
-    return Card(
-      margin: EdgeInsets.zero,
-      child : InkWell(
-        borderRadius: BorderRadius.circular(12),
-        onTap       : () =>
-            context.push(AppRoutes.praepositonenDetail(cluster.id)),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
-          child: Row(
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    // R-2.1: das Wort MIT Präposition zuerst — so, wie man
-                    // es lernen soll («abhängen · abhängig · … von»).
-                    DeutschText(
-                      cluster.vollform,
-                      style: tt.titleMedium
-                          ?.copyWith(fontWeight: FontWeight.w700),
-                    ),
-                    const SizedBox(height: 3),
-                    Text(
-                      AppL10n.meaning(context,
-                          fa: cluster.meaningFa, en: cluster.meaningEn),
-                      style: tt.bodySmall
-                          ?.copyWith(color: cs.onSurfaceVariant),
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(width: 8),
-              VoxBadge.level(cluster.cefrLevel, small: true),
-              const SizedBox(width: 4),
-              const Icon(Icons.chevron_right_rounded, size: 18),
-            ],
-          ),
-        ),
       ),
     );
   }

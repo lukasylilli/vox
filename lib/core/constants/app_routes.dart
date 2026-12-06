@@ -125,7 +125,6 @@ class AppRoutes {
   static const praepositonenQuiz      = '/praepositionen/quiz';
   static const praepositonenGrammar   = '/praepositionen/grammar';
 
-  static String praepositonenDetail(int id) => '/praepositionen/$id';
 
   // Reflexivverben
   static const reflexiv        = '/reflexiv';
@@ -146,7 +145,6 @@ class AppRoutes {
   static const verbPraepQuiz    = '/verb-praep/quiz';
   static const verbPraepGrammar = '/verb-praep/grammar';
 
-  static String verbPraepDetail(int id) => '/verb-praep/$id';
 
   // Unregelmäßige Verben
   static const unregelVerben        = '/unregelm-verben';

@@ -77,7 +77,6 @@ import '../../features/nvv/screens/nvv_grammar_screen.dart';
 import '../../features/nvv/models/nvv_phrase.dart';
 import '../../features/nvv/controllers/nvv_controller.dart';
 import '../../features/praepositionen/screens/praepositionen_home_screen.dart';
-import '../../features/praepositionen/screens/praep_cluster_detail_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_quiz_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart';
 import '../../features/praepositionen/models/praep_cluster.dart';
@@ -95,7 +94,6 @@ import '../../features/trennbar_verben/screens/trennbar_grammar_screen.dart';
 import '../../features/trennbar_verben/models/trennbar_verb.dart';
 import '../../features/trennbar_verben/controllers/trennbar_controller.dart';
 import '../../features/verb_praep/screens/verb_praep_list_screen.dart';
-import '../../features/verb_praep/screens/verb_praep_detail_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_quiz_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_grammar_screen.dart';
 import '../../features/verb_praep/models/verb_praep.dart';
@@ -602,13 +600,6 @@ final appRouter = GoRouter(
             );
           },
         ),
-        GoRoute(
-          path   : ':clusterId',
-          builder: (ctx, state) {
-            final id = int.parse(state.pathParameters['clusterId']!);
-            return PraepClusterDetailScreen(clusterId: id);
-          },
-        ),
       ],
     ),
 
@@ -705,13 +696,6 @@ final appRouter = GoRouter(
                 data   : (list) => VerbPraepQuizScreen(verbs: list),
               ),
             );
-          },
-        ),
-        GoRoute(
-          path   : ':verbId',
-          builder: (ctx, state) {
-            final id = int.parse(state.pathParameters['verbId']!);
-            return VerbPraepDetailScreen(verbId: id);
           },
         ),
       ],
