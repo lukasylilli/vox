@@ -134,6 +134,9 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
     if (karte['anstoessig'] is Map)
       'anstoessig': {'stufe': (karte['anstoessig'] as Map)['stufe']},
     if (karte['zeitlich'] != null) 'zeitlich': karte['zeitlich'],
+    // Kartenfamilie (Prompt-Regel 27, Lukas 2026-12-06): zu welcher
+    // Mutterkarte die Karte gehört (Grund-id des Mutterworts).
+    if (karte['mutter'] is String) 'mutter': karte['mutter'],
   };
 }
 
@@ -202,20 +205,48 @@ List<Map<String, dynamic>> vokabIndexEintraege(
   // Sie entsteht nur hier aus den Bedeutungskarten — keine eigene Datei, nichts
   // steht doppelt. Jede Bedeutungskarte zeigt über `uebersicht_id` zurück.
   final ueberblicke = <Map<String, dynamic>>[];
+  // Homograph-Nummer (See¹/See²) NUR für echte Bedeutungen eines Wortes.
   for (final familie in vokabHomographFamilien(eintraege).entries) {
-    final ids = familie.value;
+    for (var i = 0; i < familie.value.length; i++) {
+      eintraege.firstWhere((e) => e['id'] == familie.value[i])['homograph_nr'] =
+          i + 1;
+    }
+  }
+  // Mutterkarte (Lukas 2026-12-06, Prinzip 9): Bedeutungen + alle Karten mit
+  // `mutter` = dieser Grund-id. Die Mutter gibt es nur, wenn das Mutterwort
+  // selbst eine Karte hat — sonst wäre die Übersicht ohne Wort.
+  final gruppen = vokabMutterGruppen(eintraege);
+  final grundIds = {for (final e in eintraege) vokabGrundId(e)};
+  for (final e in eintraege) {
+    final m = e['mutter'];
+    if (m is String && !grundIds.contains(m)) {
+      fehler.add('${e['id']}: mutter "$m" — das Mutterwort hat keine Karte');
+    }
+  }
+  // Alle Bedeutungen eines Wortes gehören zur selben Mutter (sonst würde
+  // eine Bedeutung aus ihrer Familie gerissen).
+  final mutterJeGrund = <String, Set<String>>{};
+  for (final e in eintraege) {
+    (mutterJeGrund[vokabGrundId(e)] ??= {}).add(e['mutter'] as String? ?? '');
+  }
+  mutterJeGrund.forEach((grund, muetter) {
+    if (muetter.length > 1) {
+      fehler.add('$grund: Bedeutungen mit verschiedener mutter $muetter');
+    }
+  });
+  for (final gruppe in gruppen.entries) {
+    final ids = gruppe.value;
     final glieder = [
       for (final id in ids) eintraege.firstWhere((e) => e['id'] == id)
     ];
-    final uebersichtId = vokabUebersichtId(familie.key);
+    final uebersichtId = vokabUebersichtId(gruppe.key);
     if (gesehen.containsKey(uebersichtId)) {
       fehler.add('id "$uebersichtId" ist für die Übersichtskarte reserviert '
           '(${gesehen[uebersichtId]})');
       continue;
     }
-    for (var i = 0; i < glieder.length; i++) {
-      glieder[i]['homograph_nr'] = i + 1;
-      glieder[i]['uebersicht_id'] = uebersichtId;
+    for (final g in glieder) {
+      g['uebersicht_id'] = uebersichtId;
     }
     ueberblicke.add(vokabUebersichtEintrag(
       uebersichtId,
@@ -277,6 +308,16 @@ const String vokabUebersichtEndung = '__alle';
 /// id der Übersichtskarte zur Grund-id (`nomen_bank` → `nomen_bank__alle`).
 String vokabUebersichtId(String grundId) => '$grundId$vokabUebersichtEndung';
 
+/// Zahl der echten Bedeutungen einer Übersicht (Prinzip 9). Ältere Index-
+/// Fassungen ohne das Feld kannten nur Bedeutungsfamilien ⇒ alle Glieder.
+int vokabUebersichtBedeutungen(Map<String, dynamic> uebersicht) =>
+    uebersicht['anzahl_bedeutungen'] as int? ??
+    ((uebersicht['bedeutungen_ids'] as List?)?.length ?? 0);
+
+/// Übersicht mit mindestens zwei echten Bedeutungen (sonst nur Familie).
+bool vokabUebersichtMehrdeutig(Map<String, dynamic> uebersicht) =>
+    vokabUebersichtBedeutungen(uebersicht) >= 2;
+
 /// Ist dieser Eintrag eine Übersichtskarte «الف» (keine Datei, nur Index)?
 bool vokabIstUebersicht(Map<String, dynamic>? eintrag) =>
     eintrag != null && eintrag['uebersicht'] == true;
@@ -299,11 +340,18 @@ Map<String, dynamic> vokabUebersichtEintrag(
     for (final g in glieder)
       if (_niveauReihe.contains(g['niveau'])) g['niveau'] as String
   ]..sort((a, b) => _niveauReihe.indexOf(a) - _niveauReihe.indexOf(b));
+  final grund = vokabGrundId(glieder.first);
+  final bedeutungen = glieder
+      .where((g) => g['homograph_nr'] != null && vokabGrundId(g) == grund)
+      .length;
   return {
     'id': id,
     'wort': ohneNomenArtikel(glieder.first['wort'] as String),
     'wortart': glieder.first['wortart'],
     'uebersicht': true,
+    // Prinzip 9: Zahl der echten Bedeutungen des Mutterworts (0 = nur
+    // Familie: Wortarten/Präpositionskarten, keine Mehrdeutigkeit).
+    'anzahl_bedeutungen': bedeutungen,
     'bedeutungen_ids': [for (final g in glieder) g['id']],
     if (ipa != null && ipa.isNotEmpty) 'ipa': ipa,
     if (niveaus.isNotEmpty) 'niveau': niveaus.first,
@@ -348,6 +396,59 @@ Map<String, List<String>> vokabHomographFamilien(
     });
   }
   return nachGrund;
+}
+
+/// Mutterkarten-Gruppen (Prinzip 9, Lukas 2026-12-06): Schlüssel =
+/// `mutter` der Karte, sonst ihre Grund-id. Nur Gruppen mit mindestens zwei
+/// Karten. Reihenfolge: zuerst die Bedeutungen des Mutterworts (wie
+/// [vokabHomographFamilien]), dann die übrigen Mitglieder nach Wortart
+/// (Verb, Nomen, Adjektiv, …) und Wort — derselbe Bestand ergibt immer
+/// dieselbe Reihenfolge.
+Map<String, List<String>> vokabMutterGruppen(
+    Iterable<Map<String, dynamic>> karten) {
+  final liste = karten.toList();
+  final homographe = vokabHomographFamilien(liste);
+  final nachGruppe = <String, List<Map<String, dynamic>>>{};
+  for (final k in liste) {
+    final id = k['id'] as String?;
+    if (id == null || id.isEmpty) continue;
+    final m = k['mutter'];
+    (nachGruppe[m is String && m.isNotEmpty ? m : vokabGrundId(k)] ??= [])
+        .add(k);
+  }
+  nachGruppe.removeWhere((_, l) => l.length < 2);
+  const artReihe = [
+    'verb', 'nomen', 'adjektiv', 'adverb', 'praeposition', 'konjunktion',
+    'pronomen', 'numerale', 'artikel', 'partikel', 'ausdruck',
+  ];
+  int art(Map<String, dynamic> k) {
+    final i = artReihe.indexOf(k['wortart'] as String? ?? '');
+    return i < 0 ? artReihe.length : i;
+  }
+
+  return {
+    for (final e in nachGruppe.entries)
+      e.key: () {
+        final bedeutungen = homographe[e.key] ??
+            [
+              for (final k in e.value)
+                if (k['id'] == e.key) e.key
+            ];
+        final rest = [
+          for (final k in e.value)
+            if (!bedeutungen.contains(k['id'])) k
+        ]..sort((a, b) {
+            final c = art(a).compareTo(art(b));
+            if (c != 0) return c;
+            final w = (a['wort'] as String).toLowerCase().compareTo(
+                (b['wort'] as String).toLowerCase());
+            return w != 0
+                ? w
+                : (a['id'] as String).compareTo(b['id'] as String);
+          });
+        return [...bedeutungen, for (final k in rest) k['id'] as String];
+      }(),
+  };
 }
 
 /// Text von [vokabIndexStueckeDatei] → Asset-Pfade der Stücke (für die App).

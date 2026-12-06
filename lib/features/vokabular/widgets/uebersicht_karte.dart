@@ -221,8 +221,7 @@ class UebersichtSeite extends ConsumerWidget {
           const SizedBox(height: 12),
           Center(
             child: Text(
-              AppL10n.tf(context, 'mehrdeutig_warnung',
-                  {'n': vokabNr(context, glieder.length)}),
+              uebersichtUeberschrift(context, karte, glieder.length),
               textAlign: TextAlign.center,
               style: theme.textTheme.titleSmall
                   ?.copyWith(fontWeight: FontWeight.w700),
@@ -294,7 +293,7 @@ class UebersichtZeile extends ConsumerWidget {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      AppL10n.t(context, 'mehrdeutig_liste'),
+                      uebersichtListenText(context, karte),
                       style: theme.textTheme.labelMedium?.copyWith(
                           color: scheme.primary, fontWeight: FontWeight.w700),
                     ),
@@ -357,10 +356,18 @@ class MehrdeutigBanner extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final byId = ref.watch(vokabIndexByIdProvider).valueOrNull ??
         const <String, Map<String, dynamic>>{};
-    final uebersichtId = byId[id]?['uebersicht_id'] as String?;
+    final eintrag = byId[id];
+    final uebersichtId = eintrag?['uebersicht_id'] as String?;
     final uebersicht = uebersichtId == null ? null : byId[uebersichtId];
-    if (uebersicht == null) return const SizedBox.shrink();
-    final n = (uebersicht['bedeutungen_ids'] as List?)?.length ?? 2;
+    if (eintrag == null || uebersicht == null) return const SizedBox.shrink();
+    // Prinzip 9: echte Bedeutung ⇒ «n Bedeutungen»; nur Familie (andere
+    // Wortart, Präpositionskarte) ⇒ «gehört zur Familie von …».
+    final n = eigeneBedeutungen(eintrag, uebersicht, byId);
+    final titel = n >= 2
+        ? AppL10n.tf(context, 'mehrdeutig_warnung', {'n': vokabNr(context, n)})
+        : AppL10n.tf(context, 'familie_banner',
+            {'wort': uebersicht['wort'] as String? ?? ''});
+    final unten = AppL10n.t(context, n >= 2 ? 'mehrdeutig_alle' : 'familie_alle');
 
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
@@ -384,14 +391,12 @@ class MehrdeutigBanner extends ConsumerWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      AppL10n.tf(context, 'mehrdeutig_warnung',
-                          {'n': vokabNr(context, n)}),
+                      titel,
                       style: theme.textTheme.titleSmall
                           ?.copyWith(fontWeight: FontWeight.w800),
                     ),
                     const SizedBox(height: 2),
-                    Text(AppL10n.t(context, 'mehrdeutig_alle'),
-                        style: theme.textTheme.bodyMedium),
+                    Text(unten, style: theme.textTheme.bodyMedium),
                   ],
                 ),
               ),
@@ -416,11 +421,45 @@ String? mehrdeutigWarnung(
   Map<String, dynamic> eintrag,
   Map<String, Map<String, dynamic>> byId,
 ) {
-  final uebersichtId = eintrag['uebersicht_id'] as String?;
-  final n = (byId[uebersichtId]?['bedeutungen_ids'] as List?)?.length;
-  if (uebersichtId == null || n == null) return null;
+  final uebersicht = byId[eintrag['uebersicht_id'] as String? ?? ''];
+  if (uebersicht == null) return null;
+  // Nur echte Bedeutungen warnen — eine Präpositionskarte der Familie
+  // (sich freuen auf) hat EINE Bedeutung (Prinzip 9).
+  final n = eigeneBedeutungen(eintrag, uebersicht, byId);
+  if (n < 2) return null;
   return AppL10n.tf(context, 'mehrdeutig_warnung', {'n': vokabNr(context, n)});
 }
+
+/// Wie viele Bedeutungen hat das Wort DIESER Karte in ihrer Mutterkarte?
+/// (Karten mit derselben Grund-id und Homograph-Nummer — Prinzip 9.)
+int eigeneBedeutungen(
+  Map<String, dynamic> eintrag,
+  Map<String, dynamic> uebersicht,
+  Map<String, Map<String, dynamic>> byId,
+) {
+  if (eintrag['homograph_nr'] == null) return 1;
+  final grund = vokabGrundId(eintrag);
+  return [
+    for (final g in uebersichtGlieder(uebersicht, byId))
+      if (g['homograph_nr'] != null && vokabGrundId(g) == grund) g
+  ].length;
+}
+
+/// Überschrift der Mutterkarte: «n verschiedene Bedeutungen» oder — wenn
+/// sie nur Familie ist — «Familie dieses Wortes: n Karten».
+String uebersichtUeberschrift(
+    BuildContext context, Map<String, dynamic> uebersicht, int glieder) {
+  return vokabUebersichtMehrdeutig(uebersicht)
+      ? AppL10n.tf(context, 'mehrdeutig_warnung',
+          {'n': vokabNr(context, vokabUebersichtBedeutungen(uebersicht))})
+      : AppL10n.tf(context, 'familie_warnung', {'n': vokabNr(context, glieder)});
+}
+
+/// Zweite Zeile der Mutterkarte in Listen und auf der Lernkarte.
+String uebersichtListenText(
+        BuildContext context, Map<String, dynamic> uebersicht) =>
+    AppL10n.t(context,
+        vokabUebersichtMehrdeutig(uebersicht) ? 'mehrdeutig_liste' : 'familie_liste');
 
 /// Grund für [vokabIstUebersicht] hier wieder ausgeben, damit Bildschirme nur
 /// diese Datei importieren müssen.

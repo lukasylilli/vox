@@ -394,4 +394,31 @@ void main() {
       expect(r.warnungen.any((w) => w.contains('quelle «erfunden»')), isTrue);
     });
   });
+
+  // Regel 27 (Lukas 2026-12-06): Mutterkarte.
+  group('Regel 27 mutter', () {
+    Map<String, dynamic> karte(Object? mutter) => {
+          'schema': '3.0',
+          'wort': 'froh',
+          'wortart': 'adjektiv',
+          'uebersetzung': {'fa': ['شاد'], 'en': ['glad']},
+          'niveau': 'A2',
+          'beispiele': <Map<String, dynamic>>[
+            {'niveau': 'A1', 'satz': 'Ich bin froh.'},
+            {'niveau': 'B1', 'satz': 'Wir sind froh, dass du da bist.'},
+          ],
+          'details': <String, dynamic>{},
+          'mutter': mutter,
+        };
+    test('Grund-id ⇒ gültig', () {
+      final r = vokabPruefeKarte(karte('verb_freuen'));
+      expect(r.fehler.where((f) => f.contains('mutter')), isEmpty);
+    });
+    test('keine Grund-id ⇒ Fehler', () {
+      for (final falsch in ['freuen', 'verb_freuen__alle', 'Verb_Freuen', 3]) {
+        expect(vokabPruefeKarte(karte(falsch)).fehler.join(),
+            contains('mutter'), reason: '$falsch');
+      }
+    });
+  });
 }

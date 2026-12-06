@@ -66,10 +66,14 @@ const wortschatzMehrdeutig = 'mehrdeutig';
 const wortschatzBedeutungWerte = [wortschatzMehrdeutig];
 
 /// Gehört der Index-Eintrag zu einem Wort mit mehreren Bedeutungen? Die
-/// Übersicht «الف» selbst oder eine Bedeutungskarte mit `uebersicht_id`
-/// (gesetzt nur von vokab_index.dart — eine Quelle, keine Vermutung).
-bool wortschatzIstMehrdeutig(Map<String, dynamic> k) =>
-    vokabIstUebersicht(k) || (k['uebersicht_id'] as String? ?? '').isNotEmpty;
+/// Übersicht «الف» mit mindestens zwei echten Bedeutungen oder eine
+/// Bedeutungskarte mit `homograph_nr` (gesetzt nur von vokab_index.dart —
+/// eine Quelle, keine Vermutung). Mitglieder einer Mutterkarte, die nur
+/// Familie sind (Präpositionskarten, andere Wortarten), zählen nicht
+/// (Prinzip 9, Lukas 2026-12-06).
+bool wortschatzIstMehrdeutig(Map<String, dynamic> k) => vokabIstUebersicht(k)
+    ? vokabUebersichtMehrdeutig(k)
+    : k['homograph_nr'] != null;
 
 /// Eine Gruppe mit fester Mitgliedschaft — ein VOX-Buch oder eine eigene
 /// Kategorie des Nutzers. [altWoerter] = ids alter Wörter (drift),

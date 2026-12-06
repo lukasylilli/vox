@@ -630,6 +630,13 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
       }
     }
   }
+  // Regel 27: Kartenfamilie — Grund-id des Mutterworts (Prinzip 9).
+  final mutter = karte['mutter'];
+  if (mutter != null &&
+      (mutter is! String || !RegExp(r'^[a-z]+_[a-z0-9_]+$').hasMatch(mutter) ||
+          mutter.contains('__'))) {
+    fehler.add('[$label] mutter «$mutter» ist keine Grund-id (z. B. verb_freuen)');
+  }
   // Regel 26: Hinweise aus Auswendiglernen — {text: {fa, en}, quelle, muster}.
   final hinweise = karte['deck_hinweise'];
   if (hinweise != null) {

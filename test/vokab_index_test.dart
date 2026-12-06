@@ -240,6 +240,100 @@ void main() {
     });
   });
 
+  // Prinzip 9 (Lukas 2026-12-06): Mutterkarte = alle Bedeutungen des
+  // Mutterworts + alle Karten mit `mutter` (andere Wortarten,
+  // Präpositionskarten). Nur echte Bedeutungen sind «mehrdeutig».
+  group('Mutterkarte (Prinzip 9)', () {
+    Map<String, dynamic> m(Map<String, dynamic> k, String mutter) =>
+        {...k, 'mutter': mutter};
+    Map<String, Map<String, dynamic>> freuen() => {
+          'assets/vocab/verb/verb_freuen.json':
+              karte('verb', 'verb_freuen', 'freuen'),
+          'assets/vocab/verb/verb_sich_freuen_auf.json': m(
+              karte('verb', 'verb_sich_freuen_auf', 'sich freuen auf'),
+              'verb_freuen'),
+          'assets/vocab/nomen/nomen_freude.json':
+              m(karte('nomen', 'nomen_freude', 'die Freude'), 'verb_freuen'),
+          'assets/vocab/nomen/nomen_freude_ueber.json': m(
+              karte('nomen', 'nomen_freude_ueber', 'die Freude über'),
+              'verb_freuen'),
+          'assets/vocab/adjektiv/adjektiv_froh.json':
+              m(karte('adjektiv', 'adjektiv_froh', 'froh'), 'verb_freuen'),
+          'assets/vocab/verb/verb_halten.json':
+              karte('verb', 'verb_halten', 'halten'),
+          'assets/vocab/verb/verb_halten_2.json':
+              karte('verb', 'verb_halten_2', 'halten'),
+          'assets/vocab/verb/verb_halten_fuer.json': m(
+              karte('verb', 'verb_halten_fuer', 'halten für'), 'verb_halten'),
+        };
+    Map<String, Map<String, dynamic>> nachId(
+            Map<String, Map<String, dynamic>> bestand) =>
+        {
+          for (final k in vokabIndexLesen(vokabIndexBauen(bestand)))
+            k['id'] as String: k
+        };
+
+    test('Mutter = Mutterwort zuerst, dann Wortart (Verb, Nomen, Adjektiv)', () {
+      final e = nachId(freuen());
+      expect(e['verb_freuen__alle']!['bedeutungen_ids'], [
+        'verb_freuen',
+        'verb_sich_freuen_auf',
+        'nomen_freude',
+        'nomen_freude_ueber',
+        'adjektiv_froh',
+      ]);
+      expect(e['verb_freuen__alle']!['wort'], 'freuen');
+      for (final id in ['verb_freuen', 'nomen_freude', 'adjektiv_froh']) {
+        expect(e[id]!['uebersicht_id'], 'verb_freuen__alle');
+      }
+    });
+
+    test('nur Familie ⇒ keine Bedeutungsnummer, nicht «mehrdeutig»', () {
+      final e = nachId(freuen());
+      expect(e['verb_freuen__alle']!['anzahl_bedeutungen'], 0);
+      expect(vokabUebersichtMehrdeutig(e['verb_freuen__alle']!), isFalse);
+      expect(e['verb_sich_freuen_auf']!.containsKey('homograph_nr'), isFalse);
+    });
+
+    test('Bedeutungen + Familie: id der Mutter bleibt (Leitner sicher)', () {
+      final e = nachId(freuen());
+      final a = e['verb_halten__alle']!;
+      expect(a['bedeutungen_ids'],
+          ['verb_halten', 'verb_halten_2', 'verb_halten_fuer']);
+      expect(a['anzahl_bedeutungen'], 2);
+      expect(vokabUebersichtMehrdeutig(a), isTrue);
+      expect(e['verb_halten_2']!['homograph_nr'], 2);
+      expect(e['verb_halten_fuer']!.containsKey('homograph_nr'), isFalse);
+      expect(e['verb_halten_fuer']!['uebersicht_id'], 'verb_halten__alle');
+    });
+
+    test('Mutterwort ohne Karte ⇒ roter Bau', () {
+      final b = freuen()..remove('assets/vocab/verb/verb_freuen.json');
+      expect(() => vokabIndexBauen(b), throwsA(isA<VokabIndexFehler>()));
+    });
+
+    test('Bedeutungen eines Wortes mit verschiedener mutter ⇒ roter Bau', () {
+      final b = {
+        ...freuen(),
+        'assets/vocab/nomen/nomen_freude_2.json':
+            karte('nomen', 'nomen_freude_2', 'die Freude'),
+      };
+      expect(() => vokabIndexBauen(b), throwsA(isA<VokabIndexFehler>()));
+    });
+
+    test('ohne `mutter` bleibt alles wie vorher (heutige Karten)', () {
+      final vorher = vokabMutterGruppen([
+        for (final k in echteKarten().values) vokabIndexEintrag(k)
+      ]);
+      final homographe = vokabHomographFamilien([
+        for (final k in echteKarten().values) vokabIndexEintrag(k)
+      ]);
+      if (echteKarten().values.every((k) => k['mutter'] == null)) {
+        expect(vorher, homographe);
+      }
+    });
+  });
+
   group('Echte Karten (assets/vocab/)', () {
     test('Symbol und Farbe aus dem Index = aus der vollen Karte', () {
       final karten = echteKarten();

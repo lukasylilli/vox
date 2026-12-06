@@ -272,6 +272,15 @@ TEIL 0 — GLOBALE REGELN
     "mit_praeposition", zu dem der Hinweis gehört (sonst null). Hat das
     Deck nur eine Sprache, wird die andere treu übersetzt (Regel 2:
     immer fa + en). Kein Hinweis ⇒ Feld weglassen. Nie erfundene Hinweise.
+27. MUTTERKARTE (Entscheidung Lukas 2026-12-06): Gehört eine Karte zur
+    Familie eines anderen Wortes — andere Wortart desselben Wortes
+    (die Freude, froh ⇒ freuen) oder eine Karte mit fester Präposition
+    (sich freuen auf, die Freude über, froh über) —, bekommt sie
+    "mutter": "<Grund-id des Mutterworts>" (verb_freuen). Die App baut
+    daraus die Mutterkarte «الف»: alle Bedeutungen des Mutterworts + alle
+    Karten mit dieser "mutter". Alle Bedeutungen eines Wortes haben dieselbe
+    "mutter". Das Mutterwort selbst bekommt das Feld nicht. Nicht sicher ⇒
+    weglassen (Regel 3).
 
 ========================================================================
 TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
@@ -299,6 +308,7 @@ TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
    "kasus_rollen": { "dativ": ["<...>"], "akkusativ": ["<...>"] })
   "weitere_beispiele": [ { "satz": "<Deck-Satz wörtlich>", "uebersetzung": { "fa": "<...>", "en": "<...>" }, "quelle": "<Deck-Schlüssel, Regel 24>" } ],  (Regel 24: nur wenn das Deck Sätze hat, sonst weglassen)
   "deck_hinweise": [ { "text": { "fa": "<Deck-Hinweis wörtlich>", "en": "<...>" }, "quelle": "<Deck-Schlüssel>", "muster": "<Muster | null>" } ],  (Regel 26: nur wenn das Deck Hinweise hat, sonst weglassen)
+  "mutter": "<Regel 27: Grund-id des Mutterworts, z. B. verb_freuen>",  (nur bei Familienkarten, sonst weglassen)
   "synonyme": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
   "antonyme": [ { "wort": "<Gegenteil-Wort — ohne Beispiel/Erklärung>", "uebersetzung": { "fa": "<معنی>", "en": "<meaning>" } } ],
   "komposita": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],

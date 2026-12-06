@@ -58,7 +58,7 @@ class _Vorne extends ConsumerWidget {
     // «ب/ج» ⇒ KEINE Bedeutungshilfe, nur die Warnung «mehrere Bedeutungen».
     final uebersicht = istUebersicht(karte);
     final warnung = uebersicht
-        ? AppL10n.t(context, 'mehrdeutig_liste')
+        ? uebersichtListenText(context, karte)
         : mehrdeutigWarnung(context, karte, byId);
 
     return Container(
