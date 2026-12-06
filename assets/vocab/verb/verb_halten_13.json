@@ -1,0 +1,209 @@
+{
+  "schema": "3.0",
+  "id": "verb_halten_13",
+  "wort": "halten",
+  "homograph": "13",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "دانستن (کسی را چیزی)",
+      "نظر داشتن (درباره‌ی)"
+    ],
+    "en": [
+      "to consider",
+      "to think (of)",
+      "to take for"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ˈhaltn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich halte das für eine gute Idee.",
+      "uebersetzung": {
+        "fa": "این را ایده‌ی خوبی می‌دانم.",
+        "en": "I think that's a good idea."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Viele hielten ihn für einen Touristen, weil er so viel fotografierte.",
+      "uebersetzung": {
+        "fa": "خیلی‌ها او را توریست حساب کردند، چون این‌قدر عکس می‌گرفت.",
+        "en": "Many took him for a tourist because he took so many photos."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "meinen",
+      "uebersetzung": {
+        "fa": "فکر کردن",
+        "en": "to think"
+      }
+    },
+    {
+      "wort": "finden",
+      "uebersetzung": {
+        "fa": "به نظر رسیدن",
+        "en": "to find"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "halten für + Akk",
+        "bedeutung": "eine bestimmte Meinung über jemanden oder etwas haben",
+        "beispiel": "Ich halte ihn für einen kompetenten Arzt.",
+        "uebersetzung": {
+          "fa": "من او را یک پزشک باتجربه می‌دانم.",
+          "en": "I consider him to be a competent doctor."
+        }
+      },
+      {
+        "muster": "halten von + Dat",
+        "bedeutung": "eine bestimmte Meinung über jemanden oder etwas haben",
+        "beispiel": "Was hältst du von diesem Vorschlag?",
+        "uebersetzung": {
+          "fa": "نظرت درباره این پیشنهاد چیست؟",
+          "en": "What do you think of this proposal?"
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "halten",
+      "praeteritum": "hielt",
+      "partizip2": "gehalten"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "halte",
+        "du": "hältst",
+        "er_sie_es": "hält",
+        "wir": "halten",
+        "ihr": "haltet",
+        "sie_Sie": "halten"
+      },
+      "praeteritum": {
+        "ich": "hielt",
+        "du": "hieltest",
+        "er_sie_es": "hielt",
+        "wir": "hielten",
+        "ihr": "hieltet",
+        "sie_Sie": "hielten"
+      },
+      "konjunktiv1": {
+        "ich": "halte",
+        "du": "haltest",
+        "er_sie_es": "halte",
+        "wir": "halten",
+        "ihr": "haltet",
+        "sie_Sie": "halten"
+      },
+      "konjunktiv2": {
+        "ich": "hielte",
+        "du": "hieltest",
+        "er_sie_es": "hielte",
+        "wir": "hielten",
+        "ihr": "hieltet",
+        "sie_Sie": "hielten"
+      },
+      "imperativ": {
+        "du": "Halt!",
+        "ihr": "Haltet!",
+        "Sie": "Halten Sie!"
+      }
+    },
+    "partizip1": "haltend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "a-ie-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Meinung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نظر",
+          "en": "opinion"
+        },
+        "id_ref": "nomen_meinung"
+      },
+      {
+        "wort": "meinen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فکر کردن، عقیده داشتن",
+          "en": "to think, to believe"
+        },
+        "id_ref": "verb_meinen"
+      },
+      {
+        "wort": "finden",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پیدا کردن، یافتن",
+          "en": "to find"
+        },
+        "id_ref": "verb_finden"
+      },
+      {
+        "wort": "der Vorschlag",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پیشنهاد",
+          "en": "suggestion"
+        },
+        "id_ref": "nomen_vorschlag"
+      },
+      {
+        "wort": "der Eindruck",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "برداشت",
+          "en": "impression"
+        },
+        "id_ref": "nomen_eindruck"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
