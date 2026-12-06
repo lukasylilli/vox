@@ -25,6 +25,8 @@ import 'package:vox/features/leitner/controllers/leitner_controller.dart'
 
 Map<String, dynamic> _glied(String id, String fa, String niveau) => {
       'id': id,
+      // Echte Bedeutung (Prinzip 9): der Index setzt die Nummer.
+      'homograph_nr': id.endsWith('_2') ? 2 : 1,
       'wort': 'die Bank',
       'wortart': 'nomen',
       'niveau': niveau,

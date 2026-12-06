@@ -196,7 +196,7 @@ void main() {
 
   group('Wörter mit mehreren Bedeutungen (X.4c)', () {
     Map<String, dynamic> bed(String id, String niveau, String gruppe) =>
-        {..._k(id, 'nomen', niveau), 'uebersicht_id': gruppe};
+        {..._k(id, 'nomen', niveau), 'uebersicht_id': gruppe, 'homograph_nr': 1};
     Map<String, dynamic> alle(String id, String niveau, List<String> ids) =>
         {..._k(id, 'nomen', niveau), 'uebersicht': true, 'bedeutungen_ids': ids};
 
@@ -224,6 +224,21 @@ void main() {
       // Dieselbe Karte bleibt zusätzlich in Niveau und Wortart.
       expect(s.gruppen['nomen_hahn_3'],
           containsAll(['std:niveau:c1', 'std:wortart:nomen', 'std:mehrdeutig:c1']));
+    });
+
+    // Prinzip 9 (Lukas 2026-12-06): Mitglieder einer Mutterkarte, die nur
+    // Familie sind (Präpositionskarte, andere Wortart), sind nicht mehrdeutig.
+    test('nur Familie (ohne Bedeutungsnummer) ⇒ nicht in «mehrere Bedeutungen»',
+        () {
+      final s = standardDecksBerechnen(karten: [
+        {..._k('verb_freuen__alle', 'verb', 'A1'), 'uebersicht': true,
+          'bedeutungen_ids': ['verb_freuen', 'verb_sich_freuen_auf'],
+          'anzahl_bedeutungen': 0},
+        {..._k('verb_freuen', 'verb', 'A1'), 'uebersicht_id': 'verb_freuen__alle'},
+        {..._k('verb_sich_freuen_auf', 'verb', 'A2'),
+          'uebersicht_id': 'verb_freuen__alle'},
+      ], altWoerter: const [], buecher: const []);
+      expect(s.decks.where((d) => d.id.startsWith('std:mehrdeutig')), isEmpty);
     });
 
     test('neue mehrdeutige Karte einer Wortrunde kommt von selbst dazu', () {
