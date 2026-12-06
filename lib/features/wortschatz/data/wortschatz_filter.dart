@@ -21,7 +21,7 @@ import '../../../core/wort/altwort_formen.dart';
 import '../../../core/wort/wort_form.dart';
 import '../../vokabular/data/vokab_schema.dart'
     show vokabAnstoessigStufen, vokabBerufe, vokabZeitlichWerte;
-import '../../vokabular/data/vokab_index.dart' show vokabIstUebersicht;
+import '../../vokabular/data/vokab_index.dart' show vokabIstUebersicht, vokabUebersichtMehrdeutig;
 import 'altwort_karte.dart';
 import 'such_rang.dart';
 
