@@ -368,7 +368,8 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 - **`weitere_beispiele` (Lukas، 2026-12-06، پرامپت Regel 24):** جمله‌های deckهای Auswendiglernen عیناً در کارت کلمه (با `quelle` = کلید deck)، بخش «مثال‌های بیشتر» زیر Beispiele. قاعده‌ی «genau 2» فقط برای `beispiele`. نگهبان: `test/deck_uebernahme_test.dart` + `test/auswendig_wache_test.dart` (متن deck هرگز کم نمی‌شود).
 
 ### ⭐ اصل ۸: Auswendiglernen = Wortschatz (Lukas، 2026-12-06)
-- **هر دسته‌ی Auswendiglernen** در «همه‌ی کلمه‌ها» یک فیلتر (کتاب‌ها) و در لایتنر یک Deck پیش‌فرض (VOX-Bücher) دارد؛ منبع واحد: `assets/buecher/buecher.json` ⇒ `karten` = id کارت‌های پرامپت (نه جدول قدیمی `Words`). استثنا (دسته‌ی گرامری) فقط با تأیید Lukas.
+- **هر دسته‌ی Auswendiglernen** در «همه‌ی کلمه‌ها» یک فیلتر (کتاب‌ها) و در لایتنر یک Deck پیش‌فرض (VOX-Bücher) دارد؛ منبع واحد: `assets/buecher/buecher.json` ⇒ `karten` = id کارت‌های پرامپت (نه جدول قدیمی `Words`). استثنا (تأیید Lukas 2026-12-06): Relativsatz، Adjektivdeklination، Tempusformen، A2 Zusammenfassung و Redewendungen — گرامری‌ها تمرین و آزمونشان را در بخش گرامر می‌گیرند و به همان‌جا وصل‌اند (اصل ۲).
+- کارت‌های دسته‌ها **همان ظاهر و محتوای کارت Wortschatz** را دارند، در Wortschatz هم دیده می‌شوند و دکمه‌ی لایتنر دارند؛ تمرین و آزمون از همه‌شان.
 - **هر دسته بدون استثنا** همه‌ی نوع تمرین و آزمون را دارد (شکل‌های سؤال اصل ۷ + تمرین مخصوص دسته + آزمون).
 - **هر دسته** طبق پرامپت کلمه بازنویسی می‌شود؛ هر کلمه‌ی دسته قابل لمس ⇒ صفحه‌ی کامل کلمه (لایتنر، تمرین، همه‌ی فیلدها).
 - جزئیات و جدول وضع فعلی: `docs/zukunft/UEBUNGEN.md` بخش «📌».
