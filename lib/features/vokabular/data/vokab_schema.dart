@@ -137,6 +137,113 @@ Map<String, List<String>>? _bedeutungsGruppe(Object? e) {
 /// ein Abgeordneter; die Formen rechnet die App ([vokabAdjektivischeFormen]).
 const vokabDeklinationstypen = ['normal', 'n-deklination', 'adjektivisch'];
 
+// ── Regel 22 (Lukas 2026-12-06, Wortschatz Schritt 3): Felder, damit beim
+//    Neuschreiben der Auswendiglernen-Decks nichts verloren geht und die
+//    Übungen (docs/zukunft/UEBUNGEN.md) ihre Daten haben. Alle optional:
+//    fehlt ein Feld, ist das erlaubt (alte Karten); ein unbekannter Wert ist
+//    eine Warnung, nie geraten (Regel 14: null statt raten).
+
+/// Verb: Verbklasse (Deck «Unregelmäßige Verben»).
+const vokabVerbklassen = ['schwach', 'stark', 'gemischt', 'unregelmaessig'];
+
+/// Verb: Kasus des Reflexivpronomens (sich auskennen ⇒ akkusativ,
+/// sich etwas merken ⇒ dativ).
+const vokabReflexivKasus = ['akkusativ', 'dativ'];
+
+/// Konjunktion: Bedeutungskategorien (Deck «Satzkonnektoren», 11 Rollen
+/// ohne «correlative» — das ist «zweiteilig»).
+const vokabBedeutungskategorien = [
+  'kausal', 'konzessiv', 'temporal', 'konditional', 'adversativ', 'final',
+  'konsekutiv', 'modal', 'additiv', 'alternativ', 'relativ',
+];
+
+/// Konjunktion/Präposition: Stilebene.
+const vokabRegister = ['formell', 'neutral', 'umgangssprachlich'];
+
+/// Kasusrollen in Beispielsätzen (Deck «Dativ und Akkusativ Verben»).
+const vokabKasusRollen = ['nominativ', 'akkusativ', 'dativ', 'genitiv'];
+
+/// Ablaut-Muster: Vokale Infinitiv–Präteritum–Partizip II, z. B. «i-a-u».
+final vokabAblautMuster = RegExp(r'^[a-zäöüie]{1,3}(-[a-zäöüie]{1,3}){2}$');
+
+/// Prüft die Felder von Regel 22 (nur Warnungen).
+void _pruefeRegel22(String label, String wortart, Map details,
+    List beispiele, List<String> warnungen) {
+  if (wortart == 'verb') {
+    final pr = details['praefix'];
+    if (pr != null) {
+      if (pr is! Map ||
+          pr['praefix'] is! String ||
+          pr['grundverb'] is! String ||
+          pr['wechselpraefix'] is! bool) {
+        warnungen.add('[$label] details.praefix muss null oder '
+            '{praefix, grundverb, wechselpraefix: bool} sein');
+      }
+    }
+    final kl = details['verbklasse'];
+    if (kl != null && !vokabVerbklassen.contains(kl)) {
+      warnungen.add('[$label] verbklasse «$kl» unbekannt '
+          '(${vokabVerbklassen.join(' | ')})');
+    }
+    final ab = details['ablaut'];
+    if (ab != null && (ab is! String || !vokabAblautMuster.hasMatch(ab))) {
+      warnungen.add('[$label] ablaut «$ab» ungültig (z. B. «i-a-u»)');
+    }
+    final rk = details['reflexivpronomen_kasus'];
+    if (rk != null && !vokabReflexivKasus.contains(rk)) {
+      warnungen.add('[$label] reflexivpronomen_kasus «$rk» unbekannt '
+          '(akkusativ | dativ)');
+    }
+    if (rk != null && details['reflexiv'] == 'nein') {
+      warnungen.add('[$label] reflexivpronomen_kasus bei reflexiv = nein');
+    }
+  }
+  if (wortart == 'konjunktion') {
+    final kat = details['bedeutungskategorie'];
+    if (kat != null && !vokabBedeutungskategorien.contains(kat)) {
+      warnungen.add('[$label] bedeutungskategorie «$kat» unbekannt '
+          '(${vokabBedeutungskategorien.join(' | ')})');
+    }
+    final zt = details['zweiteilig'];
+    if (zt != null &&
+        (zt is! Map || zt['teil1'] is! String || zt['teil2'] is! String)) {
+      warnungen.add('[$label] details.zweiteilig muss null oder '
+          '{teil1, teil2} sein');
+    }
+  }
+  if (wortart == 'konjunktion' || wortart == 'praeposition') {
+    final reg = details['register'];
+    if (reg != null && !vokabRegister.contains(reg)) {
+      warnungen.add('[$label] register «$reg» unbekannt '
+          '(${vokabRegister.join(' | ')})');
+    }
+  }
+  for (final b in beispiele) {
+    if (b is! Map || !b.containsKey('kasus_rollen')) continue;
+    final rollen = b['kasus_rollen'];
+    final satz = (b['satz'] as String? ?? '');
+    if (rollen == null) continue;
+    if (rollen is! Map) {
+      warnungen.add('[$label] kasus_rollen muss ein Objekt sein');
+      continue;
+    }
+    rollen.forEach((kasus, teile) {
+      if (!vokabKasusRollen.contains(kasus)) {
+        warnungen.add('[$label] kasus_rollen: Kasus «$kasus» unbekannt');
+      } else if (teile is! List || teile.any((t) => t is! String)) {
+        warnungen.add('[$label] kasus_rollen.$kasus muss eine Liste sein');
+      } else {
+        for (final t in teile.cast<String>()) {
+          if (!satz.contains(t)) {
+            warnungen.add('[$label] kasus_rollen.$kasus «$t» steht nicht '
+                'im Satz «$satz»');
+          }
+        }
+      }
+    });
+  }
+}
+
 /// Pflichtfelder in details einer Eigenname-Karte (statt der Nomen-Liste).
 const _eigennamePflicht = {'eigenname', 'genus', 'mit_artikel'};
 
@@ -420,6 +527,7 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
       }
     }
   }
+  _pruefeRegel22(label, wortart, details, beispiele, warnungen);
   if (wortart == 'nomen' && details.containsKey('genitiv')) {
     warnungen.add('[$label] details.genitiv entfernt (App leitet ihn ab)');
     details.remove('genitiv');

@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-06 (Wortschatz مرحله‌ی ۳الف)** — Lukas هر چهار پیشنهاد را تأیید کرد: فیلدهای فعل (پیشوند، verbklasse، ablaut، کاسوس ضمیر انعکاسی)، کانکتور (۱۱ دسته، دوبخشی، register)، `kasus_rollen` در مثال‌ها، و «هر عبارت کارت خودش». ساخته شد: پرامپت Regel 22 (`old files Lukasalmani/Wort prompt`)، `_pruefeRegel22` در `lib/features/vokabular/data/vokab_schema.dart`، تست‌ها در `test/vokab_schema_test.dart`. بعدی: ۳ب کارت عبارت.
 - **2026-12-06 (ترتیب کار)** — Lukas: «اول تمام کارهای قسمت Wortschatz، بعد کلمه‌ها». دامنه (تأیید Lukas): X.5–X.8، فیلتر Deck، درخواست کلمه از تلگرام، گسترش پرامپت و بازنویسی Auswendiglernen. جواب سؤال‌ها: سقف روزانه برای هر تمرین جدا (تازه + مرور، صفحه‌ی تنظیمات جدا) · املا کاملاً دقیق · «انواع کلمه» روی کارت هر کلمه. فایل‌ها: PLAN (بند ۰ و ۲)، `docs/zukunft/UEBUNGEN.md`، `docs/zukunft/PHASE_X.md`. کد دست نخورد.
 - 2026-12-06 · بازبینی صفت/فعل دور ۵: ۱۳ تقسیم (abgewinnen، abgießen، abgleichen، abgleiten، abgöttisch، abgraben، abgreifen، abhaben، abhalten، abhängig، abhauen، abheben، abkapseln) ⇒ ۳۱ کارت تازه + ۳۰ ارجاع اصلاح — آرشیو ۲۷٬۳۷۶؛ abhängen (Duden باز نشد) برای دور بعد.
 - 2026-12-03 · تصمیم Lukas: homograph تا «19» (کد روی شاخه تست و سبز، بعد main) + قاعده‌ی «بیش از ۴ معنی ⇒ شبیه‌ها یکی شوند» در پرامپت، PLAN، PROJECT_MAP و روال؛ abgehen ۱۳ کارت — آرشیو ۲۷٬۳۴۵.

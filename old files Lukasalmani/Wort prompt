@@ -201,6 +201,29 @@ TEIL 0 — GLOBALE REGELN
       «der/die» nur bei adjektivisch (sonst Fehler).
     · Steht die stark gebeugte Form zusätzlich in der Wortliste
       («Abgeordneter»), ist sie KEINE eigene Karte.
+22. ZUSATZFELDER FÜR ÜBUNGEN UND DECKS (Entscheidung Lukas 2026-12-06,
+    Wortschatz Schritt 3 — damit beim Neuschreiben der Auswendiglernen-
+    Decks nichts verloren geht). Alle nur nach Duden; unsicher ⇒ null
+    (Regel 14), nie raten:
+    · VERB: "praefix" (abtrennbare/untrennbare Vorsilbe + Grundverb;
+      "wechselpraefix": true bei durch-, über-, um-, unter-, wider-,
+      wieder-, die je nach Bedeutung trennbar oder untrennbar sind) ·
+      "verbklasse" (schwach | stark | gemischt | unregelmaessig — sein,
+      haben, werden, tun und die Modalverben) · "ablaut" (nur stark/
+      gemischt: Stammvokale Infinitiv-Präteritum-Partizip II mit
+      normalem Bindestrich, z. B. "i-a-u", "ei-ie-ie"; sonst null) ·
+      "reflexivpronomen_kasus" (akkusativ | dativ; null bei
+      reflexiv = "nein").
+    · KONJUNKTION: "bedeutungskategorie" erweitert (kausal | konzessiv |
+      temporal | konditional | adversativ | final | konsekutiv | modal |
+      additiv | alternativ | relativ) · "zweiteilig" ({ "teil1":
+      "entweder", "teil2": "oder" } | null) · "register" (formell |
+      neutral | umgangssprachlich). PRÄPOSITION: ebenfalls "register".
+    · BEISPIELE: bei Verben mit Dativ- oder Akkusativobjekt in JEDEM
+      Beispiel "kasus_rollen": genau die Wortgruppen des Satzes je Kasus,
+      wörtlich wie im Satz, z. B. «Ich empfehle dir ein gutes
+      Restaurant.» ⇒ { "dativ": ["dir"], "akkusativ": ["ein gutes
+      Restaurant"] }. Sonst Feld weglassen.
 
 ========================================================================
 TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
@@ -224,6 +247,8 @@ TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
     { "niveau": "<A1|A2>", "satz": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } },
     { "niveau": "<B1|B2>", "satz": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } }
   ],
+  (Regel 22: bei Verben mit Dat/Akk-Objekt je Beispiel zusätzlich
+   "kasus_rollen": { "dativ": ["<...>"], "akkusativ": ["<...>"] })
   "synonyme": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
   "antonyme": [ { "wort": "<Gegenteil-Wort — ohne Beispiel/Erklärung>", "uebersetzung": { "fa": "<معنی>", "en": "<meaning>" } } ],
   "komposita": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
@@ -272,7 +297,11 @@ TEIL 2 — DETAILS je WORTART
     "imperativ":   { "du": "", "ihr": "", "Sie": "" }
   },
   "partizip1": "<...>",
-  "nominalisierung": "<die ... | null>"
+  "nominalisierung": "<die ... | null>",
+  "praefix": <Regel 22: null | { "praefix": "<ab>", "grundverb": "<fahren>", "wechselpraefix": <true | false> }>,
+  "verbklasse": "<Regel 22: schwach | stark | gemischt | unregelmaessig>",
+  "ablaut": "<Regel 22: i-a-u | null>",
+  "reflexivpronomen_kasus": "<Regel 22: akkusativ | dativ | null>"
 }
 
 --- 3. ADJEKTIV ---
@@ -323,7 +352,8 @@ TEIL 2 — DETAILS je WORTART
   "wechsel_beispielpaar": { "wohin_akk": "<...>", "wo_dat": "<...>" },
   "feste_verbindungen": [ { "verbindung": "<warten auf + Akk>", "beispiel": "<Satz>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
   "verschmelzungen": ["<aufs>", "<ans>"],
-  "kontrast": "<typische Verwechslung | null>"
+  "kontrast": "<typische Verwechslung | null>",
+  "register": "<Regel 22: formell | neutral | umgangssprachlich>"
 }
 (Hinweis: "wechsel_beispielpaar" nur bei kasus = "wechsel", sonst null.)
 
@@ -331,7 +361,9 @@ TEIL 2 — DETAILS je WORTART
 {
   "untertyp": "<koordinierend | subordinierend | konjunktionaladverb>",
   "wortstellung": "<position_0_normal | verb_am_ende | inversion>",
-  "bedeutungskategorie": "<kausal | konzessiv | temporal | konditional | adversativ | final>",
+  "bedeutungskategorie": "<kausal | konzessiv | temporal | konditional | adversativ | final | konsekutiv | modal | additiv | alternativ | relativ>",
+  "zweiteilig": <Regel 22: null | { "teil1": "<entweder>", "teil2": "<oder>" }>,
+  "register": "<Regel 22: formell | neutral | umgangssprachlich>",
   "alternativen": [ { "wort": "<...>", "wortstellung": "<...>", "hinweis": "<Unterschied>" } ],
   "beispielsatz_paar": { "satz1": "<...>", "satz2": "<...>" }
 }

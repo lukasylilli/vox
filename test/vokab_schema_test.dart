@@ -158,4 +158,54 @@ void main() {
           isNot(contains('wortnetz')));
     });
   });
+
+  // Regel 22 (Lukas 2026-12-06, Wortschatz Schritt 3): neue optionale Felder.
+  group('Regel 22', () {
+    test('gültige neue Verbfelder → keine Warnung', () {
+      final k = gueltigesVerb();
+      (k['details'] as Map).addAll({
+        'praefix': {'praefix': 'ab', 'grundverb': 'fahren', 'wechselpraefix': false},
+        'verbklasse': 'stark',
+        'ablaut': 'a-u-a',
+        'reflexivpronomen_kasus': null,
+      });
+      final p = vokabPruefeKarte(k);
+      expect(p.ok, isTrue);
+      expect(p.warnungen.where((w) => w.contains('praefix') ||
+          w.contains('verbklasse') || w.contains('ablaut')), isEmpty);
+    });
+    test('falsche Verbfelder → Warnungen, Karte bleibt ok', () {
+      final k = gueltigesVerb();
+      (k['details'] as Map).addAll({
+        'praefix': 'ab',
+        'verbklasse': 'komisch',
+        'ablaut': 'trinken',
+        'reflexivpronomen_kasus': 'dativ', // reflexiv = nein
+      });
+      final p = vokabPruefeKarte(k);
+      expect(p.ok, isTrue);
+      final w = p.warnungen.join('\n');
+      expect(w, contains('details.praefix'));
+      expect(w, contains('verbklasse'));
+      expect(w, contains('ablaut'));
+      expect(w, contains('reflexiv = nein'));
+    });
+    test('kasus_rollen: Teil muss im Satz stehen', () {
+      final k = gueltigesVerb();
+      (k['beispiele'] as List)[0] = {
+        'niveau': 'A1',
+        'satz': 'Ich lerne Deutsch.',
+        'kasus_rollen': {'akkusativ': ['Deutsch'], 'dativ': ['dir']},
+      };
+      final w = vokabPruefeKarte(k).warnungen.join('\n');
+      expect(w, contains('kasus_rollen.dativ «dir»'));
+      expect(w, isNot(contains('«Deutsch»')));
+    });
+    test('Konjunktion: Kategorie, zweiteilig, register', () {
+      expect(vokabBedeutungskategorien, containsAll(['modal', 'konsekutiv', 'additiv']));
+      expect(vokabRegister, ['formell', 'neutral', 'umgangssprachlich']);
+      expect(vokabAblautMuster.hasMatch('ei-ie-ie'), isTrue);
+      expect(vokabAblautMuster.hasMatch('i–a–u'), isFalse); // Gedankenstrich
+    });
+  });
 }
