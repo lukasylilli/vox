@@ -242,6 +242,11 @@ void main() {
 
   testWidgets('Filterseite: Zahlen, Umschalten, Zähler unten, gemerkt',
       (tester) async {
+    // Hohe Fläche: seit «Ausdruck» (Lukas 2026-12-06) hat «Wortart» einen
+    // Chip mehr — alle Bereiche sollen ohne Scrollen gebaut sein.
+    tester.view.physicalSize = const Size(800, 2400);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
     SharedPreferences.setMockInitialValues({});
     final db = AppDatabase.forTesting(NativeDatabase.memory());
     final container = ProviderContainer(overrides: [
