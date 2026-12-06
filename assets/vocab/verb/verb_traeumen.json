@@ -49,6 +49,24 @@
         "en": "He dreams of traveling around the world."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Ich träume von einer langen Reise.",
+      "uebersetzung": {
+        "fa": "از یک سفر طولانی آرزو دارم.",
+        "en": "I dream of a long trip."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "افزوده از منابع. هم برای خواب شبانه هم برای آرزو به‌کار می‌رود.",
+        "en": "Added from supplementary sources. Used both for dreaming at night and for wishing."
+      },
+      "quelle": "verb_praep",
+      "muster": "träumen von + Dat"
     }
   ],
   "synonyme": [
@@ -80,7 +98,10 @@
         "uebersetzung": {
           "fa": "آرزوی یک خانه‌ی شخصی را دارد.",
           "en": "She dreams of a house of her own."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {

@@ -49,6 +49,24 @@
         "en": "They discussed the options for cost reduction."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Man kann über viele Probleme diskutieren.",
+      "uebersetzung": {
+        "fa": "می‌توان درباره بسیاری از مشکلات بحث کرد.",
+        "en": "You can discuss many problems."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "هم‌معنی نزدیک: sprechen über (id 29) — diskutieren تأکید بیشتری بر تبادل نظر دارد.",
+        "en": "Close synonym: sprechen über (id 29) — diskutieren puts more emphasis on the exchange of opinions."
+      },
+      "quelle": "verb_praep",
+      "muster": "über + Akk diskutieren"
     }
   ],
   "synonyme": [
@@ -87,7 +105,10 @@
         "uebersetzung": {
           "fa": "درباره‌ی سیاست بحث می‌کنند.",
           "en": "They are discussing politics."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       },
       {
         "muster": "mit + Dat diskutieren",

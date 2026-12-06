@@ -48,6 +48,32 @@
         "en": "He often thinks back to his time as a student."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Sie denken viel an ihre Familien in der Heimat.",
+      "uebersetzung": {
+        "fa": "آن‌ها به خانواده‌هایشان در وطن زیاد فکر می‌کنند.",
+        "en": "They think a lot about their families back home."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "فعل بی‌قاعده (Mischverb): dachte / gedacht.",
+        "en": "Irregular (mixed) verb: dachte / gedacht."
+      },
+      "quelle": "verb_praep",
+      "muster": "an etwas/jemanden denken (an + Akk)"
+    },
+    {
+      "text": {
+        "fa": "به یاد آوردن / فکر کردن به",
+        "en": "to remember / to think of"
+      },
+      "quelle": "praepositionen",
+      "muster": "an etwas/jemanden denken (an + Akk)"
     }
   ],
   "synonyme": [
@@ -94,7 +120,10 @@
         "uebersetzung": {
           "fa": "اغلب به تو فکر می‌کنم.",
           "en": "I often think of you."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wen",
+        "register": "neutral"
       },
       {
         "muster": "über etwas/jemanden denken (über + Akk)",

@@ -53,6 +53,32 @@
       }
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "sich um etw. bewerben (کلی‌تر) / sich auf etw. bewerben (برای یک موقعیت مشخص) — هر دو صحیح.",
+        "en": "sich um etw. bewerben (more general) / sich auf etw. bewerben (for a specific position) — both are correct."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich bewerben um + Akk"
+    },
+    {
+      "text": {
+        "fa": "برای یک موقعیت",
+        "en": "for a position"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich bewerben um + Akk"
+    },
+    {
+      "text": {
+        "fa": "در یک شرکت",
+        "en": "at a company"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich bewerben bei + Dat"
+    }
+  ],
   "synonyme": [],
   "antonyme": [],
   "komposita": [],
@@ -74,13 +100,28 @@
         "uebersetzung": {
           "fa": "او درخواست شغلی به عنوان توسعه‌دهنده نرم‌افزار داده است.",
           "en": "He is applying for a position as a software developer."
-        }
+        },
+        "frage_sache": "worum",
+        "frage_person": "um wen",
+        "register": "formell"
       },
       {
         "muster": "sich bewerben bei + Dat",
         "bedeutung": "sich um eine Stelle oder einen Platz bemühen",
         "beispiel": null,
         "uebersetzung": null
+      },
+      {
+        "muster": "sich bewerben auf + Akk",
+        "bedeutung": "sich um eine bestimmte Stelle bewerben",
+        "beispiel": "Mein Kollege hat sich um / auf die neue Stelle beworben.",
+        "uebersetzung": {
+          "fa": "همکارم برای شغل جدید درخواست داده است.",
+          "en": "My colleague applied for the new position."
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "formell"
       }
     ],
     "stammformen": {

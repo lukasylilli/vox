@@ -46,6 +46,32 @@
         "en": "She speaks with her doctor about her health problems."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Sie haben über ihre Erfahrungen im Deutschkurs gesprochen.",
+      "uebersetzung": {
+        "fa": "آن‌ها درباره تجربیاتشان در کلاس آلمانی صحبت کردند.",
+        "en": "They talked about their experiences in the German course."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "همچنین: sprechen mit (+Dat) = صحبت کردن با کسی. فعل بی‌قاعده: sprach / gesprochen.",
+        "en": "Also: sprechen mit (+Dat) = to talk with someone. Irregular verb: sprach / gesprochen."
+      },
+      "quelle": "verb_praep",
+      "muster": "über + Akk sprechen"
+    },
+    {
+      "text": {
+        "fa": "با کسی",
+        "en": "with someone"
+      },
+      "quelle": "praepositionen",
+      "muster": "mit + Dat sprechen"
     }
   ],
   "synonyme": [
@@ -98,7 +124,10 @@
         "uebersetzung": {
           "fa": "درباره‌ی هوا صحبت می‌کنیم.",
           "en": "We are talking about the weather."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       },
       {
         "muster": "von + Dat sprechen",

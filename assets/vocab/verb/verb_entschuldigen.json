@@ -54,6 +54,40 @@
         "en": "She apologized to her boss for the mistake."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Ich entschuldige mich für mein Fehlen im Unterricht.",
+      "uebersetzung": {
+        "fa": "من به خاطر غیبت در کلاس معذرت می‌خواهم.",
+        "en": "I apologize for my absence from class."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "ساختار کامل: sich bei jdm. für etw. entschuldigen.",
+        "en": "Full pattern: sich bei jdm. für etw. entschuldigen."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich bei + Dat für + Akk entschuldigen"
+    },
+    {
+      "text": {
+        "fa": "نزد کسی",
+        "en": "to someone"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich bei + Dat für + Akk entschuldigen"
+    },
+    {
+      "text": {
+        "fa": "بابت چیزی",
+        "en": "for something"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich bei + Dat für + Akk entschuldigen"
     }
   ],
   "synonyme": [
@@ -100,7 +134,10 @@
         "uebersetzung": {
           "fa": "او به‌خاطر دیر آمدن از همسرش عذرخواهی می‌کند.",
           "en": "He apologizes to his wife for being late."
-        }
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
       },
       {
         "muster": "jemanden entschuldigen",

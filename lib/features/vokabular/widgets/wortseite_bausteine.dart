@@ -113,8 +113,15 @@ class BeispielBlock extends StatelessWidget {
   final String satz;
   final String? uebersetzung;
   final String? badge;
+
+  /// Kleine Zeile unter dem Badge (Regel 25: «Worauf? · Auf wen? · formell»).
+  final String? zusatz;
   const BeispielBlock(
-      {super.key, required this.satz, this.uebersetzung, this.badge});
+      {super.key,
+      required this.satz,
+      this.uebersetzung,
+      this.badge,
+      this.zusatz});
 
   @override
   Widget build(BuildContext context) {
@@ -135,6 +142,14 @@ class BeispielBlock extends StatelessWidget {
                   style: theme.textTheme.labelSmall?.copyWith(
                       color: theme.colorScheme.primary,
                       fontWeight: FontWeight.w800)),
+            ),
+          if (zusatz != null && zusatz!.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 3),
+              child: Text(zusatz!,
+                  textDirection: TextDirection.ltr,
+                  style: theme.textTheme.labelSmall?.copyWith(
+                      color: theme.colorScheme.onSurfaceVariant)),
             ),
           // L.5f: jedes Wort antippbar (Popup → Wort-Seite)
           if (satz.isNotEmpty)

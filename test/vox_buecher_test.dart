@@ -2,9 +2,12 @@
 // PHASE: فاز F.4 (Lukas, 2026-10-14): Bücher sind nur fertige VOX-Bücher aus
 //        assets/buecher/buecher.json. Dieser Test schützt die Datei: Format,
 //        feste ids, und JEDE Karten-id muss es in assets/vocab/ geben.
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:vox/features/praepositionen/models/praep_cluster.dart';
+import 'package:vox/features/verb_praep/models/verb_praep.dart';
 import 'package:vox/features/wortschatz/data/vox_buecher.dart';
 
 void main() {
@@ -55,5 +58,43 @@ void main() {
     final ok = voxBuecherLesen(
         '{"buecher":[{"id":"a1_starten_wir","name":"A1 Starten wir","alt_buch":null,"karten":["verb_gehen"]}]}');
     expect(ok.single.karten, ['verb_gehen']);
+  });
+
+  // Prinzip 8 (Lukas 2026-12-06): jedes Auswendiglernen-Deck ist ein Buch im
+  // Filter und ein Deck im Leitner — aus den Wortkarten, nicht aus `Words`.
+  group('Auswendiglernen-Decks als Bücher', () {
+    final buecher = {
+      for (final b in voxBuecherLesen(File(voxBuecherAsset).readAsStringSync()))
+        b.id: b
+    };
+    bool inBuch(String buchId, String grundId) {
+      final muster = RegExp('^${RegExp.escape(grundId)}(_[0-9]+)?\$');
+      return buecher[buchId]!.karten.any(muster.hasMatch);
+    }
+
+    test('«Verben mit Präpositionen» = Verben dieses Decks', () {
+      final b = buecher['verben_mit_praepositionen']!;
+      expect(b.altBuch, isNull, reason: 'alt_buch zeigte auf Deck ①');
+      final daten = jsonDecode(
+          File('assets/data/verb_praep_data.json').readAsStringSync()) as List;
+      final fehlt = [
+        for (final j in daten.cast<Map<String, dynamic>>())
+          if (!inBuch(b.id, VerbPraep.fromJson(j).vokabKartenId))
+            VerbPraep.fromJson(j).verbInfinitive,
+      ];
+      expect(fehlt, isEmpty);
+    });
+
+    test('«Nomen · Verb · Adjektiv + Präposition» = alle Mitglieder', () {
+      final daten = jsonDecode(
+          File('assets/data/praepositionen_data.json').readAsStringSync()) as List;
+      final fehlt = [
+        for (final c in daten.cast<Map<String, dynamic>>())
+          for (final m in PraepCluster.fromJson(c).members)
+            if (!inBuch('nomen_verb_adjektiv_praeposition', m.vokabKartenId))
+              m.lemma,
+      ];
+      expect(fehlt, isEmpty);
+    });
   });
 }

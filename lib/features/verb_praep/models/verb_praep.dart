@@ -1,5 +1,6 @@
 // FILE: lib/features/verb_praep/models/verb_praep.dart
 // PURPOSE: Data model for Verben mit Präpositionen (72 verbs)
+import '../../vokabular/data/vokab_schema.dart';
 
 enum PrepositionCase {
   akkusativ,
@@ -81,6 +82,13 @@ class VerbPraep {
   /// Anzeigeform des Verbs. Steht «sich» schon im Infinitiv (so bei allen
   /// reflexiven Einträgen in verb_praep_data.json), wird es nicht noch einmal
   /// vorangestellt — sonst erschien «sich sich ärgern» (Bug, Lukas 2026-11-15).
+  /// Wortschatz 4c (Lukas 2026-12-06): Grund-id der Wortkarte (ohne «sich»);
+  /// hat das Verb mehrere Bedeutungen, führt der Link zur Übersicht «الف».
+  String get vokabKartenId {
+    final v = verbInfinitive.trim();
+    return vokabId('verb', v.toLowerCase().startsWith('sich ') ? v.substring(5).trim() : v);
+  }
+
   String get displayVerb {
     if (!reflexive) return verbInfinitive;
     if (verbInfinitive.toLowerCase().startsWith('sich ')) return verbInfinitive;

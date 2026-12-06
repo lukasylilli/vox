@@ -46,6 +46,40 @@
         "en": "She advises him to prepare thoroughly for the job interview."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Der Arzt rät mir zu mehr Bewegung.",
+      "uebersetzung": {
+        "fa": "دکتر به من ورزش بیشتر توصیه می‌کند.",
+        "en": "The doctor advises me to get more exercise."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "افزوده از منابع. فعل بی‌قاعده: riet / geraten. همچنین: raten + Dativ + Infinitiv با zu.",
+        "en": "Added from supplementary sources. Irregular verb: riet / geraten. Also: raten + dative + infinitive with zu."
+      },
+      "quelle": "verb_praep",
+      "muster": "jemandem zu + Dat raten"
+    },
+    {
+      "text": {
+        "fa": "توصیه به انجام",
+        "en": "advising to do something"
+      },
+      "quelle": "praepositionen",
+      "muster": "jemandem zu + Dat raten"
+    },
+    {
+      "text": {
+        "fa": "توصیه به انجام ندادن (abraten)",
+        "en": "advising not to do something (abraten)"
+      },
+      "quelle": "praepositionen",
+      "muster": "raten von + Dat"
     }
   ],
   "synonyme": [
@@ -89,7 +123,10 @@
         "uebersetzung": {
           "fa": "توصیه می‌کنم استراحت کنی.",
           "en": "I advise you to take a break."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": "zu wem",
+        "register": "neutral"
       },
       {
         "muster": "raten von + Dat",

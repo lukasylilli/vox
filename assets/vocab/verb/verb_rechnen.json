@@ -56,6 +56,40 @@
         "en": "We didn't expect such a result."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Ich rechne mit Verspätungen.",
+      "uebersetzung": {
+        "fa": "انتظار تأخیر دارم.",
+        "en": "I'm expecting delays."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "افزوده از منابع. معنی دیگر: با چیزی حساب کردن (حسابی).",
+        "en": "Added from supplementary sources. Another meaning: to count on something."
+      },
+      "quelle": "verb_praep",
+      "muster": "rechnen mit + Dat"
+    },
+    {
+      "text": {
+        "fa": "انتظار چیزی را داشتن",
+        "en": "to expect something"
+      },
+      "quelle": "praepositionen",
+      "muster": "rechnen mit + Dat"
+    },
+    {
+      "text": {
+        "fa": "حساب کردن روی کسی — کمتر رایج",
+        "en": "to count on someone — less common"
+      },
+      "quelle": "praepositionen",
+      "muster": "rechnen auf + Akk"
     }
   ],
   "synonyme": [
@@ -91,7 +125,10 @@
         "uebersetzung": {
           "fa": "می‌توانی روی من حساب کنی.",
           "en": "You can count on me."
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
       },
       {
         "muster": "sich rechnen",

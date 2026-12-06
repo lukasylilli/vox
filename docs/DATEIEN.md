@@ -870,7 +870,7 @@ controllers/ + models/               — controller، فیلتر، TrennbarVerb 
 ```
 screens/
   verb_praep_list_screen.dart    [x]  — ۷۲ فعل با حرف اضافه ثابت — route: /verb-praep
-  verb_praep_detail_screen.dart  [x]  — جزئیات — route: /verb-praep/:verbId
+  verb_praep_detail_screen.dart  [x]  — جزئیات — route: /verb-praep/:verbId · دکمه‌ی «صفحه‌ی کامل کلمه» ⇒ کارت پرامپت (`VerbPraep.vokabKartenId`، چندمعنایی ⇒ «الف»؛ Wortschatz ۴ج، 2026-12-06)
   verb_praep_quiz_screen.dart    [x]  — quiz — route: /verb-praep/quiz
   verb_praep_grammar_screen.dart [x]  — گرامر — route: /verb-praep/grammar
 controllers/ + models/                 — controller، فیلتر، VerbPraep model

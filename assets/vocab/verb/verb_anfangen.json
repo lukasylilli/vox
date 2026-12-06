@@ -46,6 +46,24 @@
         "en": "They started building the new house."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Hast du schon mit dem Lernen angefangen?",
+      "uebersetzung": {
+        "fa": "آیا با یادگیری شروع کرده‌ای؟",
+        "en": "Have you already started studying?"
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "افزوده از منابع. فعل بی‌قاعده: fing an / angefangen. هم‌معنی beginnen mit (id 50).",
+        "en": "Added from supplementary sources. Irregular verb: fing an / angefangen. Synonym of beginnen mit (id 50)."
+      },
+      "quelle": "verb_praep",
+      "muster": "mit + Dat anfangen"
     }
   ],
   "synonyme": [
@@ -99,7 +117,10 @@
         "uebersetzung": {
           "fa": "کی کارت را شروع می‌کنی؟",
           "en": "When do you start work?"
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
       },
       {
         "muster": "etwas mit + Dat anfangen können",

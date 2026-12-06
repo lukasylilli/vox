@@ -38,6 +38,26 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich frage nach dem Weg.",
+      "uebersetzung": {
+        "fa": "درباره‌ی مسیر می‌پرسم.",
+        "en": "I'm asking for directions."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "افزوده از منابع. تفاوت: fragen + Akkusativ = از کسی سؤال کردن (Ich frage ihn). fragen nach = درباره‌ی چیزی پرسیدن.",
+        "en": "Added from supplementary sources. Difference: fragen + accusative = to ask a person (Ich frage ihn). fragen nach = to ask about something."
+      },
+      "quelle": "verb_praep",
+      "muster": "nach + Dat fragen"
+    }
+  ],
   "synonyme": [
     {
       "wort": "sich erkundigen",
@@ -72,7 +92,10 @@
         "uebersetzung": {
           "fa": "مردی سراغ تو را گرفت.",
           "en": "A man was asking for you."
-        }
+        },
+        "frage_sache": "wonach",
+        "frage_person": "nach wem",
+        "register": "neutral"
       },
       {
         "muster": "jemanden um + Akk fragen",

@@ -31,6 +31,10 @@ const vokabBeispielQuellen = [
   'redemittel_goethe_b2', 'redemittel_oesd_b2', 'redemittel_oesd_c1',
   'redemittel_1010',
 ];
+/// Prompt-Regel 25 (Lukas 2026-12-06): Fragewort für eine Sache («worauf»,
+/// «worein») und Präposition + Fragepronomen für eine Person («auf wen»).
+final vokabFrageSache = RegExp(r'^wo[a-zäöü]+$');
+final vokabFragePerson = RegExp(r'^[a-zäöü]+ (wen|wem|wessen)$');
 const vokabNiveaus = {'A1', 'A2', 'B1', 'B2', 'C1', 'C2'};
 
 // ── Einordnung (فاز F.5, Lukas 2026-10-14) — Filter «Berufe»,
@@ -599,6 +603,54 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
         if (!vokabBeispielQuellen.contains(w['quelle'])) {
           warnungen.add('[$label] weitere_beispiele: quelle '
               '«${w['quelle']}» unbekannt (${vokabBeispielQuellen.join(' | ')})');
+        }
+      }
+    }
+  }
+  // Regel 25: Fragewörter + Stilebene bei fester Präposition (nur Warnungen).
+  for (final feld in const ['rektion', 'mit_praeposition']) {
+    final liste = details[feld] ?? karte[feld];
+    if (liste is! List) continue;
+    for (final m in liste.whereType<Map>()) {
+      final muster = m['muster'];
+      final fs = m['frage_sache'];
+      if (fs != null && (fs is! String || !vokabFrageSache.hasMatch(fs))) {
+        warnungen.add('[$label] $feld «$muster»: frage_sache «$fs» ungültig '
+            '(z. B. «worauf»)');
+      }
+      final fp = m['frage_person'];
+      if (fp != null && (fp is! String || !vokabFragePerson.hasMatch(fp))) {
+        warnungen.add('[$label] $feld «$muster»: frage_person «$fp» ungültig '
+            '(z. B. «auf wen»)');
+      }
+      final reg = m['register'];
+      if (reg != null && !vokabRegister.contains(reg)) {
+        warnungen.add('[$label] $feld «$muster»: register «$reg» unbekannt '
+            '(${vokabRegister.join(' | ')})');
+      }
+    }
+  }
+  // Regel 26: Hinweise aus Auswendiglernen — {text: {fa, en}, quelle, muster}.
+  final hinweise = karte['deck_hinweise'];
+  if (hinweise != null) {
+    if (hinweise is! List) {
+      fehler.add('[$label] deck_hinweise ist keine Liste');
+    } else {
+      for (final h in hinweise) {
+        final text = h is Map ? h['text'] : null;
+        if (text is! Map ||
+            (text['fa'] as String? ?? '').trim().isEmpty ||
+            (text['en'] as String? ?? '').trim().isEmpty) {
+          fehler.add('[$label] deck_hinweise: Eintrag ohne text {fa, en}');
+          continue;
+        }
+        if (!vokabBeispielQuellen.contains(h['quelle'])) {
+          warnungen.add('[$label] deck_hinweise: quelle «${h['quelle']}» '
+              'unbekannt (${vokabBeispielQuellen.join(' | ')})');
+        }
+        final mu = h['muster'];
+        if (mu != null && mu is! String) {
+          warnungen.add('[$label] deck_hinweise: muster muss Text oder null sein');
         }
       }
     }

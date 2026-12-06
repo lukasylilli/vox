@@ -67,10 +67,28 @@ class DetailsRenderer extends StatelessWidget {
       for (final m in list)
         BeispielBlock(
           badge: (m[musterKey] ?? m['verbindung'] ?? m['wendung']) as String?,
+          zusatz: musterZusatz(m),
           satz: (m['beispiel'] ?? m['bedeutung'] ?? '') as String,
           uebersetzung: vokabUeb(context, m['uebersetzung']),
         ),
     ]);
+  }
+
+  /// Regel 25: «worauf» + «auf wen» + register ⇒ «Worauf? · Auf wen? · formell».
+  /// «neutral» wird nicht gezeigt (nur Abweichungen sind interessant).
+  static String? musterZusatz(Map m) {
+    String frage(Object? v) {
+      if (v is! String || v.trim().isEmpty) return '';
+      final t = v.trim();
+      return '${t[0].toUpperCase()}${t.substring(1)}?';
+    }
+
+    final teile = [
+      frage(m['frage_sache']),
+      frage(m['frage_person']),
+      if (m['register'] case final String r when r != 'neutral') r,
+    ].where((t) => t.isNotEmpty).toList();
+    return teile.isEmpty ? null : teile.join(' · ');
   }
 
   // ── Wortarten ─────────────────────────────────────────────────

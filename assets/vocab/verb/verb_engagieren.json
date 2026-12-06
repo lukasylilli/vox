@@ -50,6 +50,40 @@
         "en": "He is strongly committed to environmental protection."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Ulyana engagiert sich für alte Menschen.",
+      "uebersetzung": {
+        "fa": "اولیانا برای سالمندان فعالیت می‌کند.",
+        "en": "Ulyana is committed to helping elderly people."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "حمایت از چیزی",
+        "en": "supporting something"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich für + Akk engagieren"
+    },
+    {
+      "text": {
+        "fa": "مخالفت با چیزی",
+        "en": "opposing something"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich engagieren gegen + Akk"
+    },
+    {
+      "text": {
+        "fa": "در یک سازمان",
+        "en": "in an organisation"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich engagieren bei + Dat"
     }
   ],
   "synonyme": [
@@ -88,7 +122,10 @@
         "uebersetzung": {
           "fa": "برای پناهندگان فعالیت می‌کند.",
           "en": "He is committed to helping refugees."
-        }
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "formell"
       },
       {
         "muster": "sich in + Dat engagieren",

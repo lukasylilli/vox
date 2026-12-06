@@ -1,0 +1,212 @@
+{
+  "schema": "3.0",
+  "id": "verb_anmelden_2",
+  "wort": "anmelden",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "ثبت کردن (نزد اداره)",
+      "اعلام اقامت کردن"
+    ],
+    "en": [
+      "to register (with an authority)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Behörde",
+    "Wohnen"
+  ],
+  "ipa": "ˈanˌmɛldn̩",
+  "anmerkung": "Österreich: den Wohnsitz binnen drei Tagen nach dem Umzug anmelden (Meldezettel).",
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich muss mein Auto anmelden.",
+      "uebersetzung": {
+        "fa": "باید ماشینم را ثبت کنم.",
+        "en": "I have to register my car."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mein Auto"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Nach dem Umzug muss man seinen Wohnsitz innerhalb von drei Tagen anmelden.",
+      "uebersetzung": {
+        "fa": "بعد از اسباب‌کشی باید محل اقامت را ظرف سه روز ثبت کرد.",
+        "en": "After moving you have to register your residence within three days."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "seinen Wohnsitz"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "registrieren",
+      "uebersetzung": {
+        "fa": "ثبت کردن",
+        "en": "to register"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "abmelden",
+      "uebersetzung": {
+        "fa": "لغو کردن (اعلام)",
+        "en": "to cancel"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (به سوی) + melden (خبر دادن)",
+    "en": "an- (towards) + melden (to report)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich bei + Dat anmelden",
+        "bedeutung": "sich bei einer Behörde eintragen lassen",
+        "beispiel": "Ich habe mich beim Meldeamt angemeldet.",
+        "uebersetzung": {
+          "fa": "در اداره‌ی ثبت اقامت ثبت‌نام کردم.",
+          "en": "I registered at the registration office."
+        },
+        "frage_sache": "wobei",
+        "frage_person": "bei wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "anmelden",
+      "praeteritum": "meldete an",
+      "partizip2": "angemeldet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "melde an",
+        "du": "meldest an",
+        "er_sie_es": "meldet an",
+        "wir": "melden an",
+        "ihr": "meldet an",
+        "sie_Sie": "melden an"
+      },
+      "praeteritum": {
+        "ich": "meldete an",
+        "du": "meldetest an",
+        "er_sie_es": "meldete an",
+        "wir": "meldeten an",
+        "ihr": "meldetet an",
+        "sie_Sie": "meldeten an"
+      },
+      "konjunktiv1": {
+        "ich": "melde an",
+        "du": "meldest an",
+        "er_sie_es": "melde an",
+        "wir": "melden an",
+        "ihr": "meldet an",
+        "sie_Sie": "melden an"
+      },
+      "konjunktiv2": {
+        "ich": "meldete an",
+        "du": "meldetest an",
+        "er_sie_es": "meldete an",
+        "wir": "meldeten an",
+        "ihr": "meldetet an",
+        "sie_Sie": "meldeten an"
+      },
+      "imperativ": {
+        "du": "Melde an!",
+        "ihr": "Meldet an!",
+        "Sie": "Melden Sie an!"
+      }
+    },
+    "partizip1": "anmeldend",
+    "nominalisierung": "die Anmeldung",
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "melden",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": "melden",
+    "woerter": [
+      {
+        "wort": "die Anmeldung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ثبت‌نام",
+          "en": "registration"
+        },
+        "id_ref": "nomen_anmeldung"
+      },
+      {
+        "wort": "abmelden",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "لغو ثبت‌نام کردن",
+          "en": "to deregister"
+        },
+        "id_ref": "verb_abmelden"
+      },
+      {
+        "wort": "der Wohnsitz",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "محل اقامت",
+          "en": "place of residence"
+        },
+        "id_ref": "nomen_wohnsitz"
+      },
+      {
+        "wort": "registrieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ثبت کردن",
+          "en": "to register"
+        },
+        "id_ref": "verb_registrieren"
+      },
+      {
+        "wort": "melden",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اطلاع دادن، گزارش دادن",
+          "en": "to report"
+        },
+        "id_ref": "verb_melden"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

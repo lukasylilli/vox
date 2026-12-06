@@ -52,6 +52,24 @@
         "en": "The authorities warn about severe thunderstorms in the evening."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Der Arzt warnt vor zu viel Stress.",
+      "uebersetzung": {
+        "fa": "دکتر درباره استرس زیاد هشدار می‌دهد.",
+        "en": "The doctor warns against too much stress."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "افزوده از منابع. ساختار: jdn. vor etw. warnen.",
+        "en": "Added from supplementary sources. Pattern: jdn. vor etw. warnen."
+      },
+      "quelle": "verb_praep",
+      "muster": "warnen vor + Dat"
     }
   ],
   "synonyme": [
@@ -83,7 +101,10 @@
         "uebersetzung": {
           "fa": "پلیس درباره‌ی کلاهبرداران تلفنی هشدار می‌دهد.",
           "en": "The police warn of phone fraudsters."
-        }
+        },
+        "frage_sache": "wovor",
+        "frage_person": "vor wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {

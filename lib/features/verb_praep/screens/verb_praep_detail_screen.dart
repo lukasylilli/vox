@@ -1,6 +1,7 @@
 // FILE: lib/features/verb_praep/screens/verb_praep_detail_screen.dart
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../../core/constants/vox_colors.dart';
 import '../../../core/l10n/app_l10n.dart';
@@ -10,6 +11,9 @@ import '../models/verb_praep.dart';
 import '../widgets/prep_case_badge.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/deutsch_text.dart';
+import '../../../core/constants/app_routes.dart';
+import '../../vokabular/controllers/vokabular_controller.dart';
+import '../../vokabular/data/vokab_index.dart';
 
 class VerbPraepDetailScreen extends ConsumerStatefulWidget {
   const VerbPraepDetailScreen({super.key, required this.verbId});
@@ -38,6 +42,16 @@ class _VerbPraepDetailScreenState
               body: Center(child: Text(AppL10n.t(context, 'not_found'))));
         }
         final verb = verbs[idx];
+        // Wortschatz 4c: ganze Wortseite, nur wenn es die Karte gibt
+        // (mehrere Bedeutungen ⇒ Übersicht «الف» — die App rät nie).
+        final kartenIds =
+            ref.watch(vokabIndexByIdProvider).asData?.value.keys.toSet() ??
+                const <String>{};
+        final grund = verb.vokabKartenId;
+        final uebersicht = vokabUebersichtId(grund);
+        final ziel = kartenIds.contains(uebersicht)
+            ? uebersicht
+            : (kartenIds.contains(grund) ? grund : null);
 
         return Scaffold(
           appBar: AppBar(
@@ -59,6 +73,14 @@ class _VerbPraepDetailScreenState
                   _Chip(verb.register, _registerColor(verb.register)),
                 ],
               ),
+              if (ziel != null) ...[
+                const SizedBox(height: 12),
+                VoxButton.secondary(
+                  label    : AppL10n.t(context, 'wortseite_oeffnen'),
+                  icon     : Icons.menu_book_rounded,
+                  onPressed: () => context.push(AppRoutes.vokabularWort(ziel)),
+                ),
+              ],
               const SizedBox(height: 16),
 
               // ── principal parts ──

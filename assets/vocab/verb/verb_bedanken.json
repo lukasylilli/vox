@@ -51,6 +51,42 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich bedanke mich bei Ihnen für die Hilfe.",
+      "uebersetzung": {
+        "fa": "از شما برای کمک تشکر می‌کنم.",
+        "en": "I thank you for the help."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "افزوده از منابع. ساختار کامل: sich bei jdm. für etw. bedanken — bei+Dat برای شخص، für+Akk برای دلیل.",
+        "en": "Added from supplementary sources. Full pattern: sich bei jdm. für etw. bedanken — bei+Dat for the person, für+Akk for the reason."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich bedanken bei + Dat"
+    },
+    {
+      "text": {
+        "fa": "نزد کسی",
+        "en": "to someone"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich bedanken bei + Dat"
+    },
+    {
+      "text": {
+        "fa": "بابت چیزی",
+        "en": "for something"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich bedanken für + Akk"
+    }
+  ],
   "synonyme": [
     {
       "wort": "danken",
@@ -80,7 +116,10 @@
         "uebersetzung": {
           "fa": "می‌خواهم از شما بابت حمایتتان سپاسگزاری کنم.",
           "en": "I would like to thank you for your support."
-        }
+        },
+        "frage_sache": "wobei",
+        "frage_person": "bei wem",
+        "register": "neutral"
       },
       {
         "muster": "sich bedanken für + Akk",

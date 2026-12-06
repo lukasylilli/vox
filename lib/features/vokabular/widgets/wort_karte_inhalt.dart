@@ -193,6 +193,9 @@ class WortKarteAbschnitte extends StatelessWidget {
         // ── Mehr Beispiele aus Auswendiglernen (Regel 24) ──
         _weitereBeispiele(context),
 
+        // ── Hinweise aus Auswendiglernen (Regel 26) ──
+        _deckHinweise(context),
+
         // ── Kasus im Beispiel (Extra-Box, nur Dativ/Akkusativ-Verben) ──
         _kasusBeispiele(context),
 
@@ -274,6 +277,28 @@ class WortKarteAbschnitte extends StatelessWidget {
             badge: _deckNamen[b['quelle']] ?? '',
             satz: b['satz'] as String? ?? '',
             uebersetzung: vokabUeb(context, b['uebersetzung']),
+          ),
+      ],
+    );
+  }
+
+  // Regel 26 (Lukas 2026-12-06): Hinweise der Auswendiglernen-Decks, wörtlich,
+  // eigene Sektion unter «مثال‌های بیشتر»; Badge = Deck (+ Muster).
+  Widget _deckHinweise(BuildContext context) {
+    final liste = (card['deck_hinweise'] as List?)?.whereType<Map>().toList() ??
+        const <Map>[];
+    if (liste.isEmpty) return const SizedBox.shrink();
+    return Sektion(
+      titel: AppL10n.t(context, 'deck_hinweise'),
+      children: [
+        for (final h in liste)
+          BeispielBlock(
+            badge: [
+              _deckNamen[h['quelle']] ?? '',
+              if (h['muster'] case final String m when m.isNotEmpty) m,
+            ].where((t) => t.isNotEmpty).join(' · '),
+            satz: '',
+            uebersetzung: vokabUeb(context, h['text']),
           ),
       ],
     );

@@ -251,6 +251,27 @@ TEIL 0 — GLOBALE REGELN
     gilt weiter nur für "beispiele"; hier stehen NUR Deck-Sätze, nie
     erfundene. Kein Deck-Satz ⇒ Feld weglassen. Steht der Satz schon in
     "beispiele" oder bei "rektion"/"mit_praeposition" ⇒ nicht doppelt.
+25. FRAGEWÖRTER UND STILEBENE BEI FESTER PRÄPOSITION (Entscheidung Lukas
+    2026-12-06): Jeder Eintrag in "rektion" / "mit_praeposition" mit einer
+    festen Präposition bekommt zusätzlich
+    · "frage_sache": das Fragewort für eine Sache, klein, ohne «?»
+      (warten auf ⇒ "worauf", sich interessieren für ⇒ "wofür",
+      gehören in ⇒ "worein");
+    · "frage_person": Präposition + Fragepronomen für eine Person, klein,
+      ohne «?» (warten auf ⇒ "auf wen", gehören zu ⇒ "zu wem"); null, wenn
+      eine Person dort nicht stehen kann;
+    · "register": "formell" | "neutral" | "umgangssprachlich".
+    Steht es im Auswendiglernen-Deck, WÖRTLICH von dort übernehmen
+    (Deck «formal» ⇒ "formell", «colloquial» ⇒ "umgangssprachlich").
+    Muster ohne Präposition (helfen + Dat) ⇒ diese Felder weglassen.
+26. HINWEISE AUS AUSWENDIGLERNEN (Entscheidung Lukas 2026-12-06): Hat ein
+    Deck einen Hinweis zum Wort (Unterschied, Struktur, häufiger Fehler),
+    wird er WÖRTLICH übernommen — nichts kürzen:
+    "deck_hinweise": [ { "text": {fa, en}, "quelle", "muster" } ].
+    "quelle" wie in Regel 24; "muster" = das Muster aus "rektion" /
+    "mit_praeposition", zu dem der Hinweis gehört (sonst null). Hat das
+    Deck nur eine Sprache, wird die andere treu übersetzt (Regel 2:
+    immer fa + en). Kein Hinweis ⇒ Feld weglassen. Nie erfundene Hinweise.
 
 ========================================================================
 TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
@@ -277,6 +298,7 @@ TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
   (Regel 22: bei Verben mit Dat/Akk-Objekt je Beispiel zusätzlich
    "kasus_rollen": { "dativ": ["<...>"], "akkusativ": ["<...>"] })
   "weitere_beispiele": [ { "satz": "<Deck-Satz wörtlich>", "uebersetzung": { "fa": "<...>", "en": "<...>" }, "quelle": "<Deck-Schlüssel, Regel 24>" } ],  (Regel 24: nur wenn das Deck Sätze hat, sonst weglassen)
+  "deck_hinweise": [ { "text": { "fa": "<Deck-Hinweis wörtlich>", "en": "<...>" }, "quelle": "<Deck-Schlüssel>", "muster": "<Muster | null>" } ],  (Regel 26: nur wenn das Deck Hinweise hat, sonst weglassen)
   "synonyme": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
   "antonyme": [ { "wort": "<Gegenteil-Wort — ohne Beispiel/Erklärung>", "uebersetzung": { "fa": "<معنی>", "en": "<meaning>" } } ],
   "komposita": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
@@ -297,7 +319,7 @@ TEIL 2 — DETAILS je WORTART
   "plural": "<die Tische | null>",
   "deklinationstyp": "<normal | n-deklination | adjektivisch (Regel 21)>",
   "zaehlbar": <true | false>,
-  "mit_praeposition": [ { "muster": "<Nomen + Präposition + Kasus, z. B. die Angst vor + Dat — Regel 15: PFLICHT wenn vorhanden>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" } } ],
+  "mit_praeposition": [ { "muster": "<Nomen + Präposition + Kasus, z. B. die Angst vor + Dat — Regel 15: PFLICHT wenn vorhanden>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" }, "frage_sache": "<Regel 25: wovor>", "frage_person": "<Regel 25: vor wem | null>", "register": "<Regel 25>" } ],
   "nomen_verb_verbindungen": [ { "verbindung": "<den Tisch decken>", "beispiel": "<Satz>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ]
 }
 
@@ -315,7 +337,7 @@ TEIL 2 — DETAILS je WORTART
   "modalverb": <true | false — true NUR bei dürfen, können, mögen, müssen, sollen, wollen>,
   "hilfsverb": "<haben | sein>",
   "reflexiv": "<nein | optional | obligatorisch>",
-  "rektion": [ { "muster": "<Verb + Akk / + Dat / + Präposition + Kasus, z. B. warten auf + Akk — Regel 15: feste Präposition PFLICHT wenn vorhanden>", "bedeutung": "<...>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" } } ],
+  "rektion": [ { "muster": "<Verb + Akk / + Dat / + Präposition + Kasus, z. B. warten auf + Akk — Regel 15: feste Präposition PFLICHT wenn vorhanden>", "bedeutung": "<...>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" }, "frage_sache": "<Regel 25: worauf>", "frage_person": "<Regel 25: auf wen | null>", "register": "<Regel 25>" } ],
   "stammformen": { "infinitiv": "<...>", "praeteritum": "<...>", "partizip2": "<...>" },
   "konjugation": {
     "praesens":    { "ich": "", "du": "", "er_sie_es": "", "wir": "", "ihr": "", "sie_Sie": "" },
@@ -337,7 +359,7 @@ TEIL 2 — DETAILS je WORTART
   "steigerung": { "positiv": "<...>", "komparativ": "<...>", "superlativ": "<am ...sten>" },
   "steigerung_regelmaessig": <true | false>,
   "gebrauch": "<attributiv | praedikativ | beides>",
-  "mit_praeposition": [ { "muster": "<Adjektiv + Präposition + Kasus, z. B. stolz auf + Akk — Regel 15: PFLICHT wenn vorhanden>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" } } ],
+  "mit_praeposition": [ { "muster": "<Adjektiv + Präposition + Kasus, z. B. stolz auf + Akk — Regel 15: PFLICHT wenn vorhanden>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" }, "frage_sache": "<Regel 25: worauf>", "frage_person": "<Regel 25: auf wen | null>", "register": "<Regel 25>" } ],
   "deklinationsbeispiele": ["<ein schöner Tag>", "<der schöne Tag>"],
   "gegensatzpaar": "<schön ↔ hässlich | null>"
 }

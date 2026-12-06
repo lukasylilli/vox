@@ -52,6 +52,40 @@
         "en": "He inquires with his colleagues about new projects."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Ich erkundige mich nach dem Preis.",
+      "uebersetzung": {
+        "fa": "از قیمت جویا می‌شوم.",
+        "en": "I'm inquiring about the price."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "افزوده از منابع. رسمی‌تر از fragen nach.",
+        "en": "Added from supplementary sources. More formal than fragen nach."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich nach + Dat erkundigen"
+    },
+    {
+      "text": {
+        "fa": "نزد کسی",
+        "en": "to someone"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich bei + Dat erkundigen"
+    },
+    {
+      "text": {
+        "fa": "درباره چیزی",
+        "en": "about something"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich nach + Dat erkundigen"
     }
   ],
   "synonyme": [
@@ -90,7 +124,10 @@
         "uebersetzung": {
           "fa": "او راه را می‌پرسد.",
           "en": "He asks the way."
-        }
+        },
+        "frage_sache": "wonach",
+        "frage_person": "nach wem",
+        "register": "formell"
       },
       {
         "muster": "sich bei + Dat erkundigen",

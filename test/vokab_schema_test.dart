@@ -313,4 +313,85 @@ void main() {
       expect(vokabPruefeKarte(karte('x')).fehler, isNotEmpty);
     });
   });
+
+  // Regel 25/26 (Lukas 2026-12-06): Fragewörter bei fester Präposition und
+  // Hinweise aus Auswendiglernen.
+  group('Regel 25 Fragewörter, Regel 26 deck_hinweise', () {
+    Map<String, dynamic> karte(
+            {Map<String, dynamic>? muster, Object? hinweise}) =>
+        {
+          'schema': '3.0',
+          'wort': 'warten',
+          'wortart': 'verb',
+          'uebersetzung': {'fa': ['منتظر بودن'], 'en': ['to wait']},
+          'niveau': 'A1',
+          'beispiele': <Map<String, dynamic>>[
+            {'niveau': 'A1', 'satz': 'Ich warte auf den Bus.'},
+            {'niveau': 'B1', 'satz': 'Wir warten darauf, dass er kommt.'},
+          ],
+          'details': <String, dynamic>{
+            'trennbar': false,
+            'rektion': [
+              {'muster': 'warten auf + Akk', ...?muster}
+            ],
+          },
+          if (hinweise != null) 'deck_hinweise': hinweise,
+        };
+
+    test('gültige Fragewörter und Stilebene ⇒ keine Warnung', () {
+      final r = vokabPruefeKarte(karte(muster: {
+        'frage_sache': 'worauf',
+        'frage_person': 'auf wen',
+        'register': 'neutral',
+      }));
+      expect(r.ok, isTrue);
+      expect(r.warnungen.where((w) => w.contains('frage_') || w.contains('register')),
+          isEmpty);
+    });
+
+    test('frage_person null ist erlaubt', () {
+      final r = vokabPruefeKarte(karte(muster: {'frage_sache': 'worauf', 'frage_person': null}));
+      expect(r.warnungen.where((w) => w.contains('frage_')), isEmpty);
+    });
+
+    test('falsche Werte ⇒ Warnung', () {
+      final r = vokabPruefeKarte(karte(muster: {
+        'frage_sache': 'Worauf?',
+        'frage_person': 'wen',
+        'register': 'formal',
+      }));
+      expect(r.warnungen.any((w) => w.contains('frage_sache «Worauf?»')), isTrue);
+      expect(r.warnungen.any((w) => w.contains('frage_person «wen»')), isTrue);
+      expect(r.warnungen.any((w) => w.contains('register «formal»')), isTrue);
+    });
+
+    test('Hinweis gültig ⇒ bleibt auf der Karte', () {
+      final r = vokabPruefeKarte(karte(hinweise: [
+        {
+          'text': {'fa': 'نکته', 'en': 'note'},
+          'quelle': 'verb_praep',
+          'muster': 'warten auf + Akk',
+        }
+      ]));
+      expect(r.ok, isTrue);
+      expect(r.warnungen.where((w) => w.contains('deck_hinweise')), isEmpty);
+      expect(r.karte!['deck_hinweise'], hasLength(1));
+    });
+
+    test('Hinweis ohne zweite Sprache / keine Liste ⇒ Fehler', () {
+      expect(
+          vokabPruefeKarte(karte(hinweise: [
+            {'text': {'fa': 'نکته'}, 'quelle': 'verb_praep'}
+          ])).fehler,
+          isNotEmpty);
+      expect(vokabPruefeKarte(karte(hinweise: 'x')).fehler, isNotEmpty);
+    });
+
+    test('unbekannte Quelle ⇒ Warnung', () {
+      final r = vokabPruefeKarte(karte(hinweise: [
+        {'text': {'fa': 'ن', 'en': 'n'}, 'quelle': 'erfunden', 'muster': null}
+      ]));
+      expect(r.warnungen.any((w) => w.contains('quelle «erfunden»')), isTrue);
+    });
+  });
 }

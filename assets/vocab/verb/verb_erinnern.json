@@ -50,6 +50,24 @@
         "en": "He likes to remember his childhood in the small town."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Frau Bauer erinnert sich gern an ihre Jugend.",
+      "uebersetzung": {
+        "fa": "خانم بائر با خوشی به دوران جوانی‌اش یاد می‌کند.",
+        "en": "Mrs Bauer fondly remembers her youth."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "با erinnern (بدون sich): jdn. an etw. erinnern = به کسی یادآوری کردن.",
+        "en": "With erinnern (without sich): jdn. an etw. erinnern = to remind someone of something."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich an + Akk erinnern"
     }
   ],
   "synonyme": [
@@ -96,7 +114,10 @@
         "uebersetzung": {
           "fa": "تعطیلاتمان یادت هست؟",
           "en": "Do you remember our holiday?"
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wen",
+        "register": "neutral"
       },
       {
         "muster": "jemanden an + Akk erinnern",

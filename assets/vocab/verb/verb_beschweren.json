@@ -49,6 +49,32 @@
         "en": "The customers complain about the high prices."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Er beschwert sich über die hohen Preise.",
+      "uebersetzung": {
+        "fa": "او از قیمت‌های بالا شکایت می‌کند.",
+        "en": "He complains about the high prices."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "ساختار کامل: sich bei jdm. über etw. beschweren (پیش کسی از چیزی شکایت کردن).",
+        "en": "Full pattern: sich bei jdm. über etw. beschweren (to complain to someone about something)."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich bei + Dat über + Akk beschweren"
+    },
+    {
+      "text": {
+        "fa": "نزد کسی",
+        "en": "to someone"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich bei + Dat über + Akk beschweren"
     }
   ],
   "synonyme": [
@@ -95,7 +121,10 @@
         "uebersetzung": {
           "fa": "او پیش رئیس از همکارش شکایت کرد.",
           "en": "He complained to the boss about his colleague."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       },
       {
         "muster": "etwas mit + Dat beschweren",

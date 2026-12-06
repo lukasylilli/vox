@@ -38,6 +38,26 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wir haben uns über das Fußballspiel gestritten.",
+      "uebersetzung": {
+        "fa": "ما درباره بازی فوتبال بحث کردیم.",
+        "en": "We argued about the football match."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "تفاوت: über etw. streiten = درباره‌ی موضوعی بحث کردن; um etw. streiten = برای چیزی رقابت/نزاع کردن.",
+        "en": "Difference: über etw. streiten = to argue about a topic; um etw. streiten = to compete or fight over something."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich über + Akk streiten"
+    }
+  ],
   "synonyme": [
     {
       "wort": "zanken",
@@ -88,7 +108,10 @@
         "uebersetzung": {
           "fa": "آن‌ها سر پول دعوا می‌کنند.",
           "en": "They argue about money."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       },
       {
         "muster": "sich um + Akk streiten",
@@ -97,7 +120,10 @@
         "uebersetzung": {
           "fa": "بچه‌ها سر اسباب‌بازی دعوا می‌کنند.",
           "en": "The children fight over the toy."
-        }
+        },
+        "frage_sache": "worum",
+        "frage_person": "um wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {

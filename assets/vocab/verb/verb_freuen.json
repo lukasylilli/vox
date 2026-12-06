@@ -57,6 +57,56 @@
         "en": "He is happy about the praise from his boss."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Er freut sich schon auf den Urlaub im nächsten Monat.",
+      "uebersetzung": {
+        "fa": "او برای تعطیلات ماه آینده ذوق دارد.",
+        "en": "He's already looking forward to the holiday next month."
+      },
+      "quelle": "verb_praep"
+    },
+    {
+      "satz": "Sie hat sich sehr über das Weihnachtsgeschenk gefreut.",
+      "uebersetzung": {
+        "fa": "او از هدیه کریسمس خیلی خوشحال شد.",
+        "en": "She was very pleased about the Christmas present."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "تفاوت کلیدی با id 22: sich freuen auf = منتظر چیز آینده; sich freuen über = خوشحال از چیز اتفاق‌افتاده.",
+        "en": "Key difference from id 22: sich freuen auf = looking forward to something in the future; sich freuen über = being happy about something that has happened."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich auf + Akk freuen"
+    },
+    {
+      "text": {
+        "fa": "تفاوت با id 21: über = چیزی که الان یا قبلاً اتفاق افتاده.",
+        "en": "Difference from id 21: über = something happening now or already happened."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich über + Akk freuen"
+    },
+    {
+      "text": {
+        "fa": "انتظار چیز خوب در آینده",
+        "en": "looking forward to something good in the future"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich auf + Akk freuen"
+    },
+    {
+      "text": {
+        "fa": "خوشحالی از چیزی که اتفاق افتاده",
+        "en": "being happy about something that has happened"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich über + Akk freuen"
     }
   ],
   "synonyme": [],
@@ -85,7 +135,10 @@
         "uebersetzung": {
           "fa": "منتظر آخر هفته‌ام و از آن خوشحالم.",
           "en": "I’m looking forward to the weekend."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
       },
       {
         "muster": "sich über + Akk freuen",
@@ -94,7 +147,10 @@
         "uebersetzung": {
           "fa": "از هدیه خوشحال است.",
           "en": "She is happy about the present."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {
