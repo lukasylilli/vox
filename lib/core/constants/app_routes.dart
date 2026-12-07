@@ -85,6 +85,14 @@ class AppRoutes {
   static const pomodoro     = '/selbstlernen/pomodoro';
   static const leitfaden    = '/selbstlernen/leitfaden';
   static const vorlagen     = '/selbstlernen/vorlagen';
+  // Lukas 2026-12-07: Ergebnisse aller abgeschlossenen Prüfungen.
+  static const pruefungsErgebnisse = '/selbstlernen/ergebnisse';
+
+  // Lukas 2026-12-07: Prüfung nach Lektionen eines Buch-Decks
+  // (aus Auswendiglernen und aus Prüfungen).
+  static const lektionenPfad = '/lektionen';
+  static String lektionen(String buchDeckId) =>
+      '$lektionenPfad?deck=${Uri.encodeQueryComponent(buchDeckId)}';
 
   static const fragen      = '/fragen';
   static const sozialmedien = '/sozialmedien';
@@ -127,7 +135,6 @@ class AppRoutes {
 
   // Präpositionen
   static const praepositionen         = '/praepositionen';
-  static const praepositonenQuiz      = '/praepositionen/quiz';
   static const praepositonenGrammar   = '/praepositionen/grammar';
 
 
@@ -147,7 +154,6 @@ class AppRoutes {
 
   // Verben mit Präpositionen
   static const verbPraep        = '/verb-praep';
-  static const verbPraepQuiz    = '/verb-praep/quiz';
   static const verbPraepGrammar = '/verb-praep/grammar';
 
 

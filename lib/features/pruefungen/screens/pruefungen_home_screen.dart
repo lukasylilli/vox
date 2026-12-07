@@ -7,6 +7,8 @@ import 'package:go_router/go_router.dart';
 import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
+import '../../leitner/data/standard_decks.dart' show standardDeckPraefix;
+import '../../leitner/screens/lektion_pruefung_screen.dart' show buchTitel;
 import '../controllers/pruefungen_controller.dart';
 
 class PruefungenHomeScreen extends StatelessWidget {
@@ -90,6 +92,26 @@ class PruefungenHomeScreen extends StatelessWidget {
                   onTap  : () => context.push(t.route),
                 ),
               )),
+
+          // Lukas 2026-12-07: Prüfung nach Lektionen der Buch-Decks — dieselbe
+          // Seite wie in Auswendiglernen (ersetzt das alte Präpositionen-Quiz).
+          const SizedBox(height: AppSizes.sm),
+          const Divider(),
+          const SizedBox(height: AppSizes.sm),
+          Text(AppL10n.t(context, 'lektion_pruefung'),
+              style: theme.textTheme.titleMedium),
+          const SizedBox(height: AppSizes.sm),
+          for (final b in _buchPruefungen)
+            Padding(
+              padding: const EdgeInsets.only(bottom: AppSizes.sm),
+              child  : _TopicQuizTile(
+                icon   : b.icon,
+                color  : b.color,
+                titleDe: buchTitel(b.deckId),
+                titleFa: AppL10n.t(context, 'lektion_pruefung'),
+                onTap  : () => context.push(AppRoutes.lektionen(b.deckId)),
+              ),
+            ),
         ],
       ),
     );
@@ -117,12 +139,19 @@ class PruefungenHomeScreen extends StatelessWidget {
       titleFa: 'topic_nvv_sub',
       route  : AppRoutes.nvvQuiz,
     ),
+  ];
+
+  /// Buch-Decks mit Prüfung nach Lektionen (Lukas 2026-12-07).
+  static const _buchPruefungen = [
     (
-      icon   : Icons.account_tree_rounded,
-      color  : Color(0xFF6A1B9A),
-      titleDe: 'Präpositionen',
-      titleFa: 'topic_praep_sub',
-      route  : AppRoutes.praepositonenQuiz,
+      icon  : Icons.compare_arrows_rounded,
+      color : Color(0xFF6A1B9A),
+      deckId: '${standardDeckPraefix}buch:verben_mit_praepositionen',
+    ),
+    (
+      icon  : Icons.account_tree_rounded,
+      color : Color(0xFF4527A0),
+      deckId: '${standardDeckPraefix}buch:nomen_verb_adjektiv_praeposition',
     ),
   ];
 }

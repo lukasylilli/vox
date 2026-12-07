@@ -48,6 +48,8 @@ import '../../features/lesen/screens/level_texts_screen.dart';
 import '../../features/lesen/screens/news_screen.dart';
 import '../../features/lesen/screens/text_reader_screen.dart';
 import '../../features/leitner/screens/leitner_review_screen.dart';
+import '../../features/leitner/screens/lektion_pruefung_screen.dart';
+import '../../features/selbstlernen/screens/pruefungs_ergebnisse_screen.dart';
 import '../../features/leitner/screens/leitner_stats_screen.dart';
 import '../../features/wortschatz/screens/add_word_screen.dart';
 import '../../features/wortschatz/screens/book_list_screen.dart';
@@ -77,10 +79,7 @@ import '../../features/nvv/screens/nvv_grammar_screen.dart';
 import '../../features/nvv/models/nvv_phrase.dart';
 import '../../features/nvv/controllers/nvv_controller.dart';
 import '../../features/praepositionen/screens/praepositionen_home_screen.dart';
-import '../../features/praepositionen/screens/praepositionen_quiz_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart';
-import '../../features/praepositionen/models/praep_cluster.dart';
-import '../../features/praepositionen/controllers/praepositionen_controller.dart';
 import '../../features/reflexiv_verben/screens/reflexiv_list_screen.dart';
 import '../../features/reflexiv_verben/screens/reflexiv_detail_screen.dart';
 import '../../features/reflexiv_verben/screens/reflexiv_quiz_screen.dart';
@@ -94,10 +93,7 @@ import '../../features/trennbar_verben/screens/trennbar_grammar_screen.dart';
 import '../../features/trennbar_verben/models/trennbar_verb.dart';
 import '../../features/trennbar_verben/controllers/trennbar_controller.dart';
 import '../../features/verb_praep/screens/verb_praep_list_screen.dart';
-import '../../features/verb_praep/screens/verb_praep_quiz_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_grammar_screen.dart';
-import '../../features/verb_praep/models/verb_praep.dart';
-import '../../features/verb_praep/controllers/verb_praep_controller.dart';
 import '../../features/unregelm_verben/screens/unregelm_list_screen.dart';
 import '../../features/unregelm_verben/screens/unregelm_detail_screen.dart';
 import '../../features/unregelm_verben/screens/unregelm_quiz_screen.dart';
@@ -453,6 +449,11 @@ final appRouter = GoRouter(
           path   : 'vorlagen',
           builder: (ctx, _) => const VorlagenScreen(),
         ),
+        // Lukas 2026-12-07: Ergebnisse aller abgeschlossenen Prüfungen.
+        GoRoute(
+          path   : 'ergebnisse',
+          builder: (ctx, _) => const PruefungsErgebnisseScreen(),
+        ),
       ],
     ),
 
@@ -584,23 +585,8 @@ final appRouter = GoRouter(
           path   : 'grammar',
           builder: (ctx, _) => const PraepositonenGrammarScreen(),
         ),
-        GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final clusters = state.extra as List<PraepCluster>?;
-            if (clusters != null && clusters.isNotEmpty) {
-              return PraepositonenQuizScreen(clusters: clusters);
-            }
-            // navigate from Prüfungen or Grammatik — load all clusters
-            return Consumer(
-              builder: (ctx, ref, _) => ref.watch(praepClusterProvider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => PraepositonenQuizScreen(clusters: list),
-              ),
-            );
-          },
-        ),
+        // Lukas 2026-12-07: das alte Quiz ist ersetzt durch die Prüfung nach
+        // Lektionen (AppRoutes.lektionen).
       ],
     ),
 
@@ -683,23 +669,16 @@ final appRouter = GoRouter(
           path   : 'grammar',
           builder: (ctx, _) => const VerbPraepGrammarScreen(),
         ),
-        GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final verbs = state.extra as List<VerbPraep>?;
-            if (verbs != null && verbs.isNotEmpty) {
-              return VerbPraepQuizScreen(verbs: verbs);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) => ref.watch(verbPraepProvider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => VerbPraepQuizScreen(verbs: list),
-              ),
-            );
-          },
-        ),
+        // Lukas 2026-12-07: das alte Quiz ist ersetzt durch die Prüfung nach
+        // Lektionen (AppRoutes.lektionen).
       ],
+    ),
+
+    // ── Prüfung nach Lektionen (Buch-Decks, Lukas 2026-12-07) ──
+    GoRoute(
+      path   : AppRoutes.lektionenPfad,
+      builder: (ctx, state) => LektionenScreen(
+          buchDeckId: state.uri.queryParameters['deck'] ?? ''),
     ),
 
     // ── Redemittel 1010 ───────────────────────────────────────

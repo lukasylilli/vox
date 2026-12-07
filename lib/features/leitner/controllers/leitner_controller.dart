@@ -18,6 +18,7 @@ import '../../../core/database/app_database.dart';
 import '../../../core/database/dao/leitner_dao.dart';
 import '../../../core/leitner/deck_baum.dart';
 import '../../../core/leitner/deck_sitzung.dart';
+import '../data/lektion_pruefung.dart';
 import '../data/uebung_fragen.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../wortschatz/controllers/wortschatz_filter_controller.dart'
@@ -160,6 +161,17 @@ final heuteMitUebungenProvider =
   return n;
   // (Fehler beim Laden der Übungen ⇒ Provider-Fehler; die Knöpfe zeigen
   // dann die Zahl der Lernkarten allein.)
+});
+
+/// Lektionen eines Buch-Decks für die Prüfung (Lukas 2026-12-07): alle
+/// Karten des Decks (samt Subdecks, ohne Limit) mit mindestens einer Übung,
+/// in Deck-Reihenfolge, zu je 20.
+final lektionenProvider =
+    FutureProvider.family<List<List<String>>, String>((ref, buchDeckId) async {
+  final r = await ref.watch(deckRechnerProvider.future);
+  final byId = await ref.watch(vokabIndexByIdProvider.future);
+  return lektionenBilden(
+      [for (final id in r.alleWoerter(buchDeckId)) if (hatUebung(id, byId)) id]);
 });
 
 /// Ist das Wort (Text-id) im Leitner?

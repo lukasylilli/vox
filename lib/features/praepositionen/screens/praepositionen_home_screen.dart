@@ -124,10 +124,13 @@ class _PraepositonenHomeScreenState
             tooltip : AppL10n.t(context, 'view_grammar'),
             onPressed: () => context.push(AppRoutes.praepositonenGrammar),
           ),
+          // Lukas 2026-12-07: Prüfung nach Lektionen (ersetzt das alte Quiz).
           VoxIconButton(
-            icon: Icons.quiz_rounded,
-            tooltip  : AppL10n.t(context, 'start_quiz'),
-            onPressed: () => context.push(AppRoutes.praepositonenQuiz),
+            key: const ValueKey('deck_pruefung'),
+            icon: Icons.assignment_turned_in_rounded,
+            tooltip  : AppL10n.t(context, 'lektion_pruefung'),
+            onPressed: () => context.push(AppRoutes.lektionen(
+                '${standardDeckPraefix}buch:nomen_verb_adjektiv_praeposition')),
           ),
         ],
       ),

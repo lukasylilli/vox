@@ -1,6 +1,7 @@
 // FILE: lib/features/selbstlernen/screens/selbstlernen_home_screen.dart
 // DEPS: app_routes.dart
-// PURPOSE: خانه Selbstlernen — ۴ بخش: Routine، Pomodoro، Lernpfad، Vorlagen
+// PURPOSE: خانه Selbstlernen — ۵ بخش: Routine، Pomodoro، Lernpfad، Vorlagen،
+//          Ergebnisse (نمره‌ی آزمون‌ها، Lukas 2026-12-07)
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -47,6 +48,15 @@ class SelbstlernenHomeScreen extends StatelessWidget {
       color   : Color(0xFF1565C0),
       desc    : 'practice_templates_sub',
       route   : AppRoutes.vorlagen,
+    ),
+    // Lukas 2026-12-07: Punkte jeder abgeschlossenen Prüfung (Lektionen).
+    (
+      title   : 'Ergebnisse',
+      titleFa : 'ergebnisse_titel',
+      icon    : Icons.emoji_events_rounded,
+      color   : Color(0xFFAD1457),
+      desc    : 'ergebnisse_sub',
+      route   : AppRoutes.pruefungsErgebnisse,
     ),
   ];
 
