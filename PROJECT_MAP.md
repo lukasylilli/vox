@@ -356,6 +356,7 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 - پیاده‌سازی موجود: جدول `leitner_fortschritt` (کلید: id کلمه + id تمرین)، id تمرین‌ها در `lib/core/leitner/leitner_regeln.dart` (متن ⇒ تمرین تازه بدون مهاجرت). ادغام پشتیبان هم برای هر «کلمه × تمرین». شرح کامل: `docs/zukunft/PHASE_X.md` بخش «🎯».
 
 - **ادامه (Lukas، 2026-12-01):** فهرست کامل تمرین‌ها و ترتیب ساخت ⇒ `docs/zukunft/UEBUNGEN.md`. سختی شکل سؤال با جعبه: جعبه‌ی ۱–۲ گزینه‌ای، از ۳ به بعد نوشتنی.
+- **سه حالت (Lukas، 2026-12-07، UEBUNGEN.md تصمیم ۸):** (الف) تمرین آزاد در Auswendiglernen — `UebungSitzungScreen(frei: true)`، بی‌سقف، بدون ثبت · (ب) لایتنر — `leitner_start_auswahl.dart` (۴ گزینه) + `LeitnerReviewScreen(art:)`، سؤال‌های تمرین (`UebungFrageAnsicht`) تصادفی بین کارت‌ها، همان قاعده‌ی جعبه (غلط ⇒ ۱)، سقف هر تمرین در `Decks.uebungLimits` · (ج) آزمون درس‌ها — `leitner/data/lektion_pruefung.dart` + `screens/lektion_pruefung_screen.dart` (۲۰ کلمه، ۳۰ ثانیه، فقط نمره ⇒ `PruefungsErgebnis` art `lektion`، Selbstlernen ← `pruefungs_ergebnisse_screen.dart`).
 
 ### ⭐ اصل ۷: تمرین از داده‌ی کارت ساخته می‌شود، نه از Deck (Lukas، 2026-12-01)
 - هر تمرین از فیلدهای خود کارت ساخته می‌شود (مثلاً `rektion` ⇒ تمرین حالت و حرف اضافه). کارتی که فیلد را ندارد، آن تمرین را ندارد (قاعده‌ی ۳). هیچ تمرینی برای یک کلمه جدا ذخیره نمی‌شود ⇒ کارت‌های فعلی و آینده خودکار تمرین می‌گیرند.
@@ -427,7 +428,7 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 
 ---
 
-## DATABASE TABLES (drift — schema v11)
+## DATABASE TABLES (drift — schema v12)
 > ⚠️ تغییر فقط با: `schemaVersion` بالا + migration + اجرای `build-runner.yml` روی شاخه (L.1b). جدول‌ها از `@DriftDatabase` در `core/database/app_database.dart` (بررسی 2026-09-23).
 ```
 words                    — جدول اصلی (unique: {german, wordType}) + regelmaessig/trennbar/grammatikDetail (B-10)
@@ -436,6 +437,8 @@ leitner_fortschritt      — X.2 (2026-11-17): پیشرفت «کلمه × تمر
 decks · deck_woerter     — X.2: Deckها (درختی، حالت مرور/دفترچه، سقف روزانه) + کلمه ↔ Deck (چند به چند)
                            v10 (2026-11-22): modus = wiederholen | notiz | erben (مثل Deck بالایی؛ effektiveDeckModi)
                            v11 (2026-11-30): wiederholungProTag (سقف روزانه‌ی مرور؛ null = بدون سقف)
+                           v12 (2026-12-07): uebungLimits (متن JSON، سقف تازه/مرور برای هر تمرین؛ null = سقف Deck —
+                           core/leitner/uebung_limits.dart؛ صفحه‌ی leitner/screens/deck_uebung_limits_screen.dart؛ در پشتیبان KategorieStand.uebungLimits)
                            X.4b: Deckهای پیش‌فرض `std:…` (گروه‌ها ردیف دارند؛ درس‌ها/بخش‌ها `std:…:l<n>`/`:t<n>` بی‌ردیف،
                            از داده + assets/leitner/reihenfolge.json؛ ادغام در leitner_controller.dart ⇒ deckListeProvider)
                            (جایگزین user_categories، category_words، leitner_cards، archiv_leitner،
