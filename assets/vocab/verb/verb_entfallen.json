@@ -41,6 +41,32 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Termin entfällt diese Woche.",
+      "uebersetzung": {
+        "fa": "قرار این هفته لغو می‌شود.",
+        "en": "The appointment is cancelled this week."
+      },
+      "quelle": "dativ_akkusativ"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "با فعل کمکی sein. معنای دوم: «از یادم رفت» (der Name ist mir entfallen).",
+        "en": "With the auxiliary sein. Second meaning: 'it slipped my mind' (der Name ist mir entfallen)."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "jemandem entfallen (+ Dat)"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ",
+    "fragen": [
+      "wem"
+    ]
+  },
   "synonyme": [
     {
       "wort": "ausfallen",
@@ -85,6 +111,20 @@
         "uebersetzung": {
           "fa": "به هر کارمند ۲۰۰ یورو پاداش تعلق می‌گیرد.",
           "en": "Each employee receives a 200-euro bonus."
+        }
+      },
+      {
+        "muster": "jemandem entfallen (+ Dat)",
+        "bedeutung": "aus dem Gedächtnis kommen, vergessen werden",
+        "beispiel": "Sein Name ist mir leider entfallen.",
+        "uebersetzung": {
+          "fa": "متأسفانه اسمش از یادم رفته.",
+          "en": "Unfortunately his name has slipped my mind."
+        },
+        "kasus_rollen": {
+          "dativ": [
+            "mir"
+          ]
         }
       }
     ],

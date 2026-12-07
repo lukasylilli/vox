@@ -25,6 +25,14 @@
       "uebersetzung": {
         "fa": "بعداً به سؤالت پاسخ می‌دهم.",
         "en": "I'll answer your question later."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dir"
+        ],
+        "akkusativ": [
+          "deine Frage"
+        ]
       }
     },
     {
@@ -36,6 +44,23 @@
       }
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "تضاد مهم: beantworten + سؤال (Akkusativ) ولی antworten + شخص (Dativ).",
+        "en": "Important contrast: beantworten + question (accusative) but antworten + person (dative)."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "beantworten + (Dat) + Akk"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ_akkusativ",
+    "fragen": [
+      "wem",
+      "was"
+    ]
+  },
   "synonyme": [
     {
       "wort": "antworten",

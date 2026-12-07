@@ -26,6 +26,14 @@
       "uebersetzung": {
         "fa": "او به یک انجمن پول اهدا کرد.",
         "en": "She donated money to an association."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "einem Verein"
+        ],
+        "akkusativ": [
+          "Geld"
+        ]
       }
     },
     {
@@ -37,6 +45,23 @@
       }
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "الگوی دوگانه: گیرنده می‌تواند Dativ مستقیم باشد یا با für/an + Akkusativ: für einen guten Zweck spenden.",
+        "en": "Dual pattern: the recipient can be a direct dative or take für/an + accusative: für einen guten Zweck spenden."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "spenden + Dat + Akk"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ_akkusativ",
+    "fragen": [
+      "wem",
+      "was"
+    ]
+  },
   "synonyme": [
     {
       "wort": "stiften",

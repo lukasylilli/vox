@@ -27,6 +27,14 @@
       "uebersetzung": {
         "fa": "می‌توانید دلایل را به من بگویید؟",
         "en": "Can you tell me the reasons?"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "die Gründe"
+        ]
       }
     },
     {
@@ -38,6 +46,23 @@
       }
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "الگوی دوگانه: jdm. etw. nennen (Dat+Akk، گفتن) ولی jdn. etw. nennen (Akk+Akk، نامیدن): Sie nennt ihn einen Lügner.",
+        "en": "Dual pattern: jdm. etw. nennen (Dat+Akk, to tell) but jdn. etw. nennen (Akk+Akk, to call someone something): Sie nennt ihn einen Lügner."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "nennen + Dat + Akk"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ_akkusativ",
+    "fragen": [
+      "wem",
+      "was"
+    ]
+  },
   "synonyme": [
     {
       "wort": "angeben",

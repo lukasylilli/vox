@@ -41,6 +41,22 @@
       }
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "خطای رایج: «*heiraten mit/dir» ❌. درست: jdn. heiraten (Akkusativ، بدون حرف اضافه).",
+        "en": "Common mistake: '*heiraten mit/dir' ❌. Correct: jdn. heiraten (accusative, no preposition)."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "jemanden heiraten (+ Akk)"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "akkusativ",
+    "fragen": [
+      "wen"
+    ]
+  },
   "synonyme": [],
   "antonyme": [],
   "komposita": [],
@@ -51,7 +67,17 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [],
+    "rektion": [
+      {
+        "muster": "jemanden heiraten (+ Akk)",
+        "bedeutung": "mit jemandem die Ehe schließen",
+        "beispiel": "Er heiratet seine Freundin.",
+        "uebersetzung": {
+          "fa": "او با دوست‌دخترش ازدواج می‌کند.",
+          "en": "He marries his girlfriend."
+        }
+      }
+    ],
     "stammformen": {
       "infinitiv": "heiraten",
       "praeteritum": "heiratete",

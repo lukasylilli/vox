@@ -56,8 +56,22 @@
       },
       "quelle": "verb_praep",
       "muster": "nach + Dat fragen"
+    },
+    {
+      "text": {
+        "fa": "خطای رایج: «*ich frage dir» ❌. درست: ich frage dich (Akkusativ). شخص Akkusativ است، نه Dativ — برخلاف antworten.",
+        "en": "Common mistake: '*ich frage dir' ❌. Correct: ich frage dich (accusative). The person is accusative, not dative — unlike antworten."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "jemanden fragen (+ Akk)"
     }
   ],
+  "kasus_karte": {
+    "typ": "akkusativ",
+    "fragen": [
+      "wen"
+    ]
+  },
   "synonyme": [
     {
       "wort": "sich erkundigen",
@@ -85,6 +99,15 @@
     "hilfsverb": "haben",
     "reflexiv": "optional",
     "rektion": [
+      {
+        "muster": "jemanden fragen (+ Akk)",
+        "bedeutung": "sich mit einer Frage an jemanden wenden",
+        "beispiel": "Ich frage dich etwas.",
+        "uebersetzung": {
+          "fa": "از تو چیزی می‌پرسم.",
+          "en": "I'll ask you something."
+        }
+      },
       {
         "muster": "nach + Dat fragen",
         "bedeutung": "sich nach etwas/jemandem erkundigen",

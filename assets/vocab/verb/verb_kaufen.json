@@ -25,6 +25,14 @@
       "uebersetzung": {
         "fa": "برای پسرم یک توپ فوتبال می‌خرم.",
         "en": "I'm buying my son a football."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "meinem Sohn"
+        ],
+        "akkusativ": [
+          "einen Fußball"
+        ]
       }
     },
     {
@@ -36,6 +44,23 @@
       }
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "مفعول Dativ اختیاری است: می‌توان فقط Akkusativ به‌کار برد (Ich kaufe einen Ball).",
+        "en": "The dative object is optional: you can use only the accusative (Ich kaufe einen Ball)."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "kaufen + (Dat) + Akk"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ_akkusativ",
+    "fragen": [
+      "wem",
+      "was"
+    ]
+  },
   "synonyme": [
     {
       "wort": "erwerben",

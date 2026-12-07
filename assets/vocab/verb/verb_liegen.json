@@ -40,6 +40,22 @@
       }
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "در این کاربردِ محاوره‌ای یعنی «استعداد/علاقه داشتن». liegen معنای پایه‌ی «دراز کشیدن/قرار داشتن» هم دارد.",
+        "en": "In this colloquial use it means 'to suit someone, to be good at'. liegen also has its basic meaning 'to lie, to be located'."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "jemandem liegen (+ Dat)"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ",
+    "fragen": [
+      "wem"
+    ]
+  },
   "synonyme": [
     {
       "wort": "sich befinden",
@@ -74,6 +90,15 @@
     "hilfsverb": "haben",
     "reflexiv": "nein",
     "rektion": [
+      {
+        "muster": "jemandem liegen (+ Dat)",
+        "bedeutung": "jemandes Begabung oder Neigung entsprechen",
+        "beispiel": "Mathe liegt mir nicht.",
+        "uebersetzung": {
+          "fa": "ریاضی به من نمی‌سازد.",
+          "en": "Maths isn't my thing."
+        }
+      },
       {
         "muster": "an + Dat liegen",
         "bedeutung": "der Grund für etwas sein",

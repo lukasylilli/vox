@@ -52,6 +52,22 @@
       }
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "فعل بسیار پرکاربرد؛ در این کاربردِ Dativ یعنی «متوجه/مربوط به کسی بودن». کاربرد رایج دیگر با für + Akkusativ: Das gilt für alle.",
+        "en": "Very common verb; in this dative use it means 'to be meant for someone'. Another common use is with für + accusative: Das gilt für alle."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "jemandem gelten (+ Dat)"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ",
+    "fragen": [
+      "wem"
+    ]
+  },
   "synonyme": [],
   "antonyme": [],
   "komposita": [],
@@ -62,7 +78,17 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [],
+    "rektion": [
+      {
+        "muster": "jemandem gelten (+ Dat)",
+        "bedeutung": "an jemanden gerichtet sein",
+        "beispiel": "Mein Dank gilt allen Helfern.",
+        "uebersetzung": {
+          "fa": "سپاسم متوجه همه‌ی یاری‌دهندگان است.",
+          "en": "My thanks go to all the helpers."
+        }
+      }
+    ],
     "stammformen": {
       "infinitiv": "gelten",
       "praeteritum": "galt",

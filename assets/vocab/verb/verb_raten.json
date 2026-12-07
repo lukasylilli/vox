@@ -54,6 +54,14 @@
         "en": "The doctor advises me to get more exercise."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Der Arzt hat mir geraten, mich auszuruhen.",
+      "uebersetzung": {
+        "fa": "پزشک به من توصیه کرد استراحت کنم.",
+        "en": "The doctor advised me to rest."
+      },
+      "quelle": "dativ_akkusativ"
     }
   ],
   "deck_hinweise": [
@@ -80,8 +88,22 @@
       },
       "quelle": "praepositionen",
       "muster": "raten von + Dat"
+    },
+    {
+      "text": {
+        "fa": "در معنای «توصیه»: jdm. raten (+ zu / جمله‌ی مصدری). در معنای «حدس زدن» با Akkusativ هم به‌کار می‌رود.",
+        "en": "In the sense of 'to advise': jdm. raten (+ zu / infinitive clause). In the sense of 'to guess' it also takes the accusative."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": null
     }
   ],
+  "kasus_karte": {
+    "typ": "dativ",
+    "fragen": [
+      "wem"
+    ]
+  },
   "synonyme": [
     {
       "wort": "empfehlen",

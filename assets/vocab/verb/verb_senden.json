@@ -27,6 +27,14 @@
       "uebersetzung": {
         "fa": "امروز یک پیام برای شما ارسال می‌کنم.",
         "en": "I'll send you a message today."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "Ihnen"
+        ],
+        "akkusativ": [
+          "eine Nachricht"
+        ]
       }
     },
     {
@@ -38,6 +46,23 @@
       }
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "رسمی‌تر از schicken. در معنای فنی/پخش، فرم باقاعده sendete/gesendet هم رایج است.",
+        "en": "More formal than schicken. In the technical/broadcasting sense, the regular forms sendete/gesendet are also common."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "senden + Dat + Akk"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ_akkusativ",
+    "fragen": [
+      "wem",
+      "was"
+    ]
+  },
   "synonyme": [
     {
       "wort": "schicken",

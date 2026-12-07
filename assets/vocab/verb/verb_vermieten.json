@@ -26,6 +26,14 @@
       "uebersetzung": {
         "fa": "می‌خواهیم به دانشجو یک اتاق اجاره دهیم.",
         "en": "We'd like to rent a room out to the student."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Studenten"
+        ],
+        "akkusativ": [
+          "ein Zimmer"
+        ]
       }
     },
     {
@@ -37,6 +45,13 @@
       }
     }
   ],
+  "kasus_karte": {
+    "typ": "dativ_akkusativ",
+    "fragen": [
+      "wem",
+      "was"
+    ]
+  },
   "synonyme": [
     {
       "wort": "verpachten",

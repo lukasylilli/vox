@@ -26,6 +26,14 @@
       "uebersetzung": {
         "fa": "همه‌چیز را به شوهرم می‌بخشم.",
         "en": "I forgive my husband everything."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "meinem Mann"
+        ],
+        "akkusativ": [
+          "alles"
+        ]
       }
     },
     {
@@ -37,6 +45,23 @@
       }
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "شخص همیشه Dativ است؛ چیزِ بخشیده‌شده (Akkusativ) اختیاری: jdm. (etw.) verzeihen.",
+        "en": "The person is always dative; the thing forgiven (accusative) is optional: jdm. (etw.) verzeihen."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "verzeihen + Dat + Akk"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ_akkusativ",
+    "fragen": [
+      "wem",
+      "was"
+    ]
+  },
   "synonyme": [
     {
       "wort": "vergeben",

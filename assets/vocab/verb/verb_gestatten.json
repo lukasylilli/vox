@@ -25,6 +25,14 @@
       "uebersetzung": {
         "fa": "لطفاً اجازه‌ی یک بازدید را به من بدهید.",
         "en": "Please permit me a visit."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "einen Besuch"
+        ]
       }
     },
     {
@@ -36,6 +44,23 @@
       }
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "رسمی‌تر از erlauben.",
+        "en": "More formal than erlauben."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "gestatten + Dat + Akk"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ_akkusativ",
+    "fragen": [
+      "wem",
+      "was"
+    ]
+  },
   "synonyme": [
     {
       "wort": "erlauben",
