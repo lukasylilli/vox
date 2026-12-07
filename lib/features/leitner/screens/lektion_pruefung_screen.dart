@@ -310,13 +310,12 @@ class _LektionsPruefungScreenState
             for (final o in f.optionen)
               Padding(
                 padding: const EdgeInsets.only(bottom: AppSizes.sm),
-                child: OutlinedButton(
+                child: VoxButton.secondary(
                   key: ValueKey('lektion_option_$o'),
+                  label: o,
+                  expand: true,
+                  size: VoxButtonSize.large,
                   onPressed: () => _antworten(o),
-                  child: Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 12),
-                    child: Text(o, textDirection: TextDirection.ltr),
-                  ),
                 ),
               ),
           ],
