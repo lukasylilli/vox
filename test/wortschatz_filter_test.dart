@@ -332,4 +332,25 @@ void main() {
     expect(f.niveaus, {'b2'});
     expect(f.wortarten, {'verb'});
   });
+
+  // Lukas 2026-12-07: Bereich «Verben mit Präfix».
+  test('Verben mit Präfix: drei Werte, «oder» im Bereich, JSON', () {
+    final idx = [
+      {..._karte('verb_anrufen', 'anrufen', 'verb', 'A1'), 'praefix_art': 'trennbar'},
+      {..._karte('verb_umgehen_4', 'umgehen', 'verb', 'B2'),
+        'praefix_art': 'untrennbar', 'doppelform': true},
+      _karte('verb_gehen', 'gehen', 'verb', 'A1'),
+    ];
+    WortschatzBasis b() =>
+        wortschatzBasis(alleWoerter: const [], kartenTreffer: idx, query: '');
+    expect(wortschatzAnzahl(b(), WortschatzFilter(praefix: {wortschatzTrennbar})), 1);
+    expect(wortschatzAnzahl(b(), WortschatzFilter(praefix: {wortschatzDoppelform})), 1);
+    expect(
+        wortschatzAnzahl(b(),
+            WortschatzFilter(praefix: {wortschatzTrennbar, wortschatzUntrennbar})),
+        2);
+    final f = WortschatzFilter(praefix: {wortschatzDoppelform});
+    expect(WortschatzFilter.fromJson(f.toJson()).praefix, {wortschatzDoppelform});
+    expect(WortschatzFilter.fromJson({'praefix': ['egal']}).istLeer, isTrue);
+  });
 }

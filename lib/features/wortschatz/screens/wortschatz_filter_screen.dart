@@ -47,6 +47,7 @@ class WortschatzFilterScreen extends ConsumerWidget {
         FilterBereich.kategorie =>
           z.gruppe(b, wert)?.name,
         FilterBereich.bedeutung => AppL10n.t(context, 'bedeutung_$wert'),
+        FilterBereich.praefix => AppL10n.t(context, 'praefix_$wert'),
         FilterBereich.beruf ||
         FilterBereich.anstoessig ||
         FilterBereich.zeitlich =>
@@ -62,6 +63,7 @@ class WortschatzFilterScreen extends ConsumerWidget {
         FilterBereich.kategorie =>
           [for (final g in z.gruppen(b)) g.id],
         FilterBereich.bedeutung => wortschatzBedeutungWerte,
+        FilterBereich.praefix => wortschatzPraefixWerte,
         FilterBereich.beruf => vokabBerufe,
         FilterBereich.anstoessig => vokabAnstoessigStufen,
         FilterBereich.zeitlich => vokabZeitlichWerte,
@@ -78,6 +80,7 @@ class WortschatzFilterScreen extends ConsumerWidget {
         FilterBereich.wortart => 'Wortart',
         FilterBereich.niveau => 'Niveau',
         FilterBereich.bedeutung => 'filter_bedeutungen',
+        FilterBereich.praefix => 'filter_praefix',
         FilterBereich.beruf => 'filter_berufe',
         FilterBereich.anstoessig => 'filter_anstoessig',
         FilterBereich.zeitlich => 'filter_zeitlich',

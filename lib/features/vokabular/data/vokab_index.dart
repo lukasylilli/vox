@@ -134,6 +134,10 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
     if (karte['anstoessig'] is Map)
       'anstoessig': {'stufe': (karte['anstoessig'] as Map)['stufe']},
     if (karte['zeitlich'] != null) 'zeitlich': karte['zeitlich'],
+    // Verben mit Präfix (Filter + Standard-Deck, Lukas 2026-12-07):
+    // trennbar = jedes trennbare Verb; untrennbar = untrennbar UND mit
+    // Vorsilbe (Regel 22 «praefix») — ohne «praefix» wissen wir es nicht.
+    'praefix_art': ?vokabPraefixArt(karte),
     // Kartenfamilie (Prompt-Regel 27, Lukas 2026-12-06): zu welcher
     // Mutterkarte die Karte gehört (Grund-id des Mutterworts).
     if (karte['mutter'] is String) 'mutter': karte['mutter'],
@@ -411,6 +415,39 @@ List<Map<String, dynamic>> vokabIndexEintraege(
       ipa: volleKarten[ids.first]?['ipa'] as String?,
     ));
   }
+  // Doppelformen (Regel 31, Lukas 2026-12-07): ein Verb mit Wechselvorsilbe,
+  // dessen Bedeutungen trennbar UND untrennbar sind ⇒ Mutterkarte + alle
+  // Bedeutungen (nicht die Präpositionskarten, nicht andere Wortarten).
+  // Die Mutterkarte trägt außerdem die Gruppen ihrer Bedeutungen.
+  final byId = {for (final e in eintraege) e['id'] as String: e};
+  for (final u in ueberblicke) {
+    final grund = vokabGrundId(byId[(u['bedeutungen_ids'] as List).first]!);
+    final verben = [
+      for (final id in u['bedeutungen_ids'] as List)
+        if (byId[id] case final g?
+            when g['wortart'] == 'verb' &&
+                g['praep_karte'] == null &&
+                vokabGrundId(g) == grund)
+          g
+    ];
+    final arten = {
+      for (final g in verben)
+        if (g['praefix_art'] case final String a) a
+    };
+    if (arten.isNotEmpty) u['praefix_arten'] = arten.toList()..sort();
+    final trennbar = {
+      for (final g in verben)
+        if ((g['details'] as Map?)?['trennbar'] case final bool t
+            when vokabMitWechselvorsilbe(g['wort'] as String? ?? ''))
+          t
+    };
+    if (trennbar.length == 2) {
+      u['doppelform'] = true;
+      for (final g in verben) {
+        g['doppelform'] = true;
+      }
+    }
+  }
   if (fehler.isNotEmpty) throw VokabIndexFehler(fehler);
   eintraege.addAll(ueberblicke);
 
@@ -524,6 +561,31 @@ Map<String, dynamic> vokabUebersichtEintrag(
         ],
     },
   };
+}
+
+/// Gruppe «Verben mit Präfix» einer vollen Karte (Lukas 2026-12-07):
+/// `trennbar` für jedes trennbare Verb, `untrennbar` für ein untrennbares
+/// Verb MIT Vorsilbe (Regel 22 «praefix»), sonst null.
+String? vokabPraefixArt(Map<String, dynamic> karte) {
+  if (karte['wortart'] != 'verb') return null;
+  final d = karte['details'];
+  if (d is! Map) return null;
+  if (d['trennbar'] == true) return 'trennbar';
+  if (d['trennbar'] == false && d['praefix'] is Map) return 'untrennbar';
+  return null;
+}
+
+/// Wechselvorsilben (Regel 31): je nach Bedeutung trennbar oder untrennbar.
+const vokabWechselvorsilben = [
+  'wieder', 'hinter', 'durch', 'unter', 'wider', 'voll', 'über', 'um',
+];
+
+/// Beginnt das Verb (ohne «sich ») mit einer Wechselvorsilbe?
+bool vokabMitWechselvorsilbe(String wort) {
+  var w = wort.trim().toLowerCase();
+  if (w.startsWith('sich ')) w = w.substring(5);
+  return vokabWechselvorsilben
+      .any((p) => w.startsWith(p) && w.length > p.length + 1);
 }
 
 /// Grund-id einer Karte OHNE Homograph-Kennung: `nomen_see` für «der See»

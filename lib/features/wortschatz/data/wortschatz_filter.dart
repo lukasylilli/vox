@@ -33,8 +33,11 @@ import 'such_rang.dart';
 /// heraus.
 /// bedeutung (Lukas 2026-11-15): «کلمه‌های چندمعنی» — Übersicht «الف» und
 /// alle Bedeutungskarten einer Familie (Vier Fälle, vokab_index.dart).
+/// praefix (Lukas 2026-12-07): «Verben mit Präfix» — trennbar · untrennbar ·
+/// Doppelformen (gleiches Verb, je nach Bedeutung trennbar oder untrennbar).
 enum FilterBereich {
-  buch, wortart, niveau, bedeutung, beruf, anstoessig, zeitlich, kategorie
+  buch, wortart, niveau, bedeutung, praefix, beruf, anstoessig, zeitlich,
+  kategorie
 }
 
 /// Schlüssel im gespeicherten JSON je Bereich.
@@ -43,6 +46,7 @@ const _jsonSchluessel = {
   FilterBereich.wortart: 'wortarten',
   FilterBereich.niveau: 'niveaus',
   FilterBereich.bedeutung: 'bedeutungen',
+  FilterBereich.praefix: 'praefix',
   FilterBereich.beruf: 'berufe',
   FilterBereich.anstoessig: 'anstoessig',
   FilterBereich.zeitlich: 'zeitlich',
@@ -53,6 +57,7 @@ const _jsonSchluessel = {
 /// dieser Filter heraus: Einordnung (F.6) und Mehrdeutigkeit.
 const _einordnungsBereiche = {
   FilterBereich.bedeutung,
+  FilterBereich.praefix,
   FilterBereich.beruf,
   FilterBereich.anstoessig,
   FilterBereich.zeitlich,
@@ -74,6 +79,27 @@ const wortschatzBedeutungWerte = [wortschatzMehrdeutig];
 bool wortschatzIstMehrdeutig(Map<String, dynamic> k) => vokabIstUebersicht(k)
     ? vokabUebersichtMehrdeutig(k)
     : k['homograph_nr'] != null;
+
+/// Werte des Bereichs [FilterBereich.praefix] (Lukas 2026-12-07), in dieser
+/// Reihenfolge auf der Filterseite und als Subdecks im Leitner.
+const wortschatzTrennbar = 'trennbar';
+const wortschatzUntrennbar = 'untrennbar';
+const wortschatzDoppelform = 'doppelform';
+const wortschatzPraefixWerte = [
+  wortschatzTrennbar, wortschatzUntrennbar, wortschatzDoppelform,
+];
+
+/// In welchen Gruppen von «Verben mit Präfix» liegt der Index-Eintrag? Nur
+/// aus Feldern, die vokab_index.dart aus den Karten rechnet (`praefix_art`,
+/// `praefix_arten` der Mutterkarte, `doppelform`) — eine Quelle für Filter
+/// UND Standard-Decks; eine Karte kann in zwei Gruppen sein (Antwort Lukas:
+/// umgehen⁴ in «untrennbar» UND «Doppelformen»).
+Set<String> wortschatzPraefixGruppen(Map<String, dynamic> k) => {
+      if (k['praefix_art'] case final String a) a,
+      for (final a in (k['praefix_arten'] as List?) ?? const [])
+        if (a is String) a,
+      if (k['doppelform'] == true) wortschatzDoppelform,
+    };
 
 /// Eine Gruppe mit fester Mitgliedschaft — ein VOX-Buch oder eine eigene
 /// Kategorie des Nutzers. [altWoerter] = ids alter Wörter (drift),
@@ -131,12 +157,14 @@ class WortschatzFilter {
     Set<String> anstoessig = const {},
     Set<String> zeitlich = const {},
     Set<String> bedeutungen = const {},
+    Set<String> praefix = const {},
   }) : _werte = {
           for (final e in {
             FilterBereich.buch: buecher,
             FilterBereich.wortart: wortarten,
             FilterBereich.niveau: niveaus,
             FilterBereich.bedeutung: bedeutungen,
+            FilterBereich.praefix: praefix,
             FilterBereich.beruf: berufe,
             FilterBereich.anstoessig: anstoessig,
             FilterBereich.zeitlich: zeitlich,
@@ -159,6 +187,7 @@ class WortschatzFilter {
   Set<String> get anstoessig => werte(FilterBereich.anstoessig);
   Set<String> get zeitlich => werte(FilterBereich.zeitlich);
   Set<String> get bedeutungen => werte(FilterBereich.bedeutung);
+  Set<String> get praefix => werte(FilterBereich.praefix);
 
   bool get istLeer => _werte.isEmpty;
   int get anzahlAktiv =>
@@ -219,6 +248,7 @@ class WortschatzFilter {
       anstoessig: lies('anstoessig', vokabAnstoessigStufen.toSet()),
       zeitlich: lies('zeitlich', vokabZeitlichWerte.toSet()),
       bedeutungen: lies('bedeutungen', wortschatzBedeutungWerte.toSet()),
+      praefix: lies('praefix', wortschatzPraefixWerte.toSet()),
     );
   }
 
@@ -266,8 +296,12 @@ class WortschatzFilter {
     final niv = niveaus, mitArt = wortarten.isNotEmpty;
     final ber = berufe, ans = anstoessig, zeit = zeitlich;
     final nurMehrdeutig = bedeutungen.contains(wortschatzMehrdeutig);
+    final pra = praefix;
     return (k) {
       if (nurMehrdeutig && !wortschatzIstMehrdeutig(k)) return false;
+      if (pra.isNotEmpty && !wortschatzPraefixGruppen(k).any(pra.contains)) {
+        return false;
+      }
       if (niv.isNotEmpty &&
           !niv.contains((k['niveau'] as String? ?? '').toLowerCase())) {
         return false;

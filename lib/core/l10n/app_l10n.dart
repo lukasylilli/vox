@@ -466,6 +466,11 @@ class AppL10n {
       'filter_zeitlich': 'منسوخ',
       'filter_bedeutungen': 'چندمعنایی',
       'bedeutung_mehrdeutig': 'کلمه‌هایی که چند معنی دارند',
+      // Verben mit Präfix (Lukas 2026-12-07)
+      'filter_praefix'        : 'فعل‌های پیشونددار',
+      'praefix_trennbar'      : 'جداشدنی',
+      'praefix_untrennbar'    : 'جدانشدنی',
+      'praefix_doppelform'    : 'هم جداشدنی هم جدانشدنی (Doppelformen)',
       'beruf_pflege_medizin': 'پزشکی و پرستاری',
       'beruf_it': 'فناوری اطلاعات',
       'beruf_technik': 'برق و مکانیک',
@@ -1354,6 +1359,11 @@ class AppL10n {
       'filter_zeitlich': 'Outdated',
       'filter_bedeutungen': 'Meanings',
       'bedeutung_mehrdeutig': 'Words with several meanings',
+      // Verben mit Präfix (Lukas 2026-12-07)
+      'filter_praefix'        : 'Verbs with prefix',
+      'praefix_trennbar'      : 'Separable',
+      'praefix_untrennbar'    : 'Inseparable',
+      'praefix_doppelform'    : 'Both (Doppelformen)',
       'beruf_pflege_medizin': 'Medicine & nursing',
       'beruf_it': 'IT',
       'beruf_technik': 'Technical trades',

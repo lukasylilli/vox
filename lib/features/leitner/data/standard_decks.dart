@@ -43,7 +43,7 @@ import '../../../core/models/word_model.dart' show WordType;
 import '../../vokabular/data/vokab_schema.dart' show vokabBerufe;
 import '../../wortschatz/data/altwort_karte.dart' show altwortTypZuWortart;
 import '../../wortschatz/data/wortschatz_filter.dart'
-    show wortschatzIstMehrdeutig;
+    show wortschatzIstMehrdeutig, wortschatzPraefixGruppen, wortschatzPraefixWerte;
 
 /// Präfix aller Standard-Decks. Ein Nutzer-Deck hat es nie
 /// (`eigen:#…`, `eigen:<Name>`, `kat_…`, `deck:leitner`).
@@ -81,6 +81,16 @@ const standardBerufNamen = {
 /// Name der Gruppe «کلمات با چند معنی مختلف» (Lukas 2026-11-22) — deutsch
 /// wie die anderen Gruppen (Niveau, Wortart, Berufe).
 const standardMehrdeutigName = 'Wörter mit mehreren Bedeutungen';
+
+/// «Verben mit Präfix» (Lukas 2026-12-07): drei Subdecks wie die drei Werte
+/// des Filters — Trennbar · Untrennbar · Doppelformen. Wie alle Standard-
+/// Decks zuerst «nur Notizbuch», umschaltbar auf Wiederholung.
+const standardPraefixName = 'Verben mit Präfix';
+const standardPraefixSubdecks = {
+  'trennbar': 'Trennbar',
+  'untrennbar': 'Untrennbar',
+  'doppelform': 'Doppelformen',
+};
 
 /// Ein Standard-Deck: feste id, Name, Eltern-Deck, Platz unter Geschwistern.
 class StandardDeck {
@@ -163,6 +173,9 @@ StandardDecks standardDecksBerechnen({
     if (_niveaus.contains(niveau) && wortschatzIstMehrdeutig(k)) {
       dazu('${standardDeckPraefix}mehrdeutig:$niveau', id);
     }
+    for (final g in wortschatzPraefixGruppen(k)) {
+      dazu('${standardDeckPraefix}praefix:$g', id);
+    }
     final berufe = k['berufe'];
     if (berufe is List) {
       for (final b in berufe) {
@@ -237,6 +250,9 @@ StandardDecks standardDecksBerechnen({
   ]);
   gruppe('mehrdeutig', standardMehrdeutigName, 1004, [
     for (final n in _niveaus) (n, n.toUpperCase()),
+  ]);
+  gruppe('praefix', standardPraefixName, 1005, [
+    for (final w in wortschatzPraefixWerte) (w, standardPraefixSubdecks[w]!),
   ]);
 
   final ids = {for (final d in decks) d.id};

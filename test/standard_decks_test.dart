@@ -175,6 +175,10 @@ void main() {
         gleich('std:mehrdeutig:$n', WortschatzFilter(
             niveaus: {n}, bedeutungen: {wortschatzMehrdeutig}));
       }
+      // Lukas 2026-12-07: «Verben mit Präfix» = derselbe Bereich im Filter.
+      for (final w in wortschatzPraefixWerte) {
+        gleich('std:praefix:$w', WortschatzFilter(praefix: {w}));
+      }
       expect(s.decks.any((d) => d.id == 'std:mehrdeutig'), isTrue,
           reason: 'es gibt schon Karten mit mehreren Bedeutungen');
       expect(s.decks, isNotEmpty);
@@ -485,5 +489,33 @@ void main() {
       await warten();
       expect((await l1())!.name, 'Meine Lektion');
     });
+  });
+
+  // Lukas 2026-12-07: «Verben mit Präfix» — drei Subdecks wie der Filter.
+  test('Verben mit Präfix: Trennbar · Untrennbar · Doppelformen', () {
+    final s = standardDecksBerechnen(karten: [
+      {..._k('verb_anrufen', 'verb', 'A1'), 'praefix_art': 'trennbar'},
+      {..._k('verb_umgehen_4', 'verb', 'B2'),
+        'praefix_art': 'untrennbar', 'doppelform': true},
+      {..._k('verb_umgehen__alle', 'verb', 'B1'),
+        'uebersicht': true, 'praefix_arten': ['trennbar', 'untrennbar'],
+        'doppelform': true},
+      _k('verb_gehen', 'verb', 'A1'),
+    ], altWoerter: const [], buecher: const []);
+    final echte = [
+      for (final d in s.decks)
+        if (!d.virtuell && d.id.startsWith('std:praefix')) d,
+    ];
+    expect([for (final d in echte) d.name],
+        [standardPraefixName, 'Trennbar', 'Untrennbar', 'Doppelformen']);
+    expect(echte.first.ordnung, 1005);
+    expect(_woerter(s, 'std:praefix:trennbar'),
+        unorderedEquals(['verb_anrufen', 'verb_umgehen__alle']));
+    expect(_woerter(s, 'std:praefix:untrennbar'),
+        unorderedEquals(['verb_umgehen_4', 'verb_umgehen__alle']));
+    expect(_woerter(s, 'std:praefix:doppelform'),
+        unorderedEquals(['verb_umgehen_4', 'verb_umgehen__alle']));
+    expect(s.gruppen['verb_gehen']!.any((d) => d.startsWith('std:praefix')),
+        isFalse);
   });
 }

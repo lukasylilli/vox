@@ -10,12 +10,11 @@
 //          Nur berechnet (Prompt-Regel 1: keine Darstellung in den Daten) —
 //          aus «wort», «trennbar» und (volle Karte) «praefix».
 //          Test: test/betonung_test.dart
-import 'vokab_index.dart' show vokabIstUebersicht;
+import 'vokab_index.dart' show vokabIstUebersicht, vokabWechselvorsilben;
 
-/// Vorsilben, die je nach Bedeutung trennbar oder untrennbar sind (Duden).
-const wechselPraefixe = [
-  'wieder', 'hinter', 'durch', 'unter', 'wider', 'voll', 'über', 'um',
-];
+/// Vorsilben, die je nach Bedeutung trennbar oder untrennbar sind (Duden) —
+/// eine Quelle: vokab_index.dart.
+const wechselPraefixe = vokabWechselvorsilben;
 
 class Betonung {
   const Betonung(this.praefix, this.rest, {required this.ersterTeil});

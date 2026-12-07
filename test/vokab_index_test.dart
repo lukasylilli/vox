@@ -456,4 +456,51 @@ void main() {
       }
     });
   });
+
+  // Verben mit Präfix (Lukas 2026-12-07): Gruppe aus den Karten gerechnet.
+  group('Verben mit Präfix', () {
+    Map<String, dynamic> v(String id, String wort, bool trennbar,
+            {bool praefix = true, String? hom}) =>
+        {
+          ...karte('verb', id, wort, details: {
+            'trennbar': trennbar,
+            'regelmaessig': false,
+            if (praefix)
+              'praefix': {'praefix': 'um', 'grundverb': 'gehen', 'wechselpraefix': true},
+          }),
+          'homograph': ?hom,
+        };
+    Map<String, Map<String, dynamic>> karten() => {
+          'assets/vocab/verb/verb_umgehen.json': v('verb_umgehen', 'umgehen', true),
+          'assets/vocab/verb/verb_umgehen_2.json':
+              v('verb_umgehen_2', 'umgehen', false, hom: '2'),
+          'assets/vocab/verb/verb_anrufen.json':
+              v('verb_anrufen', 'anrufen', true, praefix: false),
+          'assets/vocab/verb/verb_verstehen.json': v('verb_verstehen', 'verstehen', false),
+          'assets/vocab/verb/verb_gehen.json':
+              v('verb_gehen', 'gehen', false, praefix: false),
+        };
+
+    test('trennbar = jedes trennbare Verb; untrennbar nur mit Vorsilbe', () {
+      final e = {
+        for (final k in vokabIndexLesen(vokabIndexBauen(karten())))
+          k['id'] as String: k
+      };
+      expect(e['verb_anrufen']!['praefix_art'], 'trennbar');
+      expect(e['verb_verstehen']!['praefix_art'], 'untrennbar');
+      expect(e['verb_gehen']!.containsKey('praefix_art'), isFalse);
+      expect(e['verb_verstehen']!.containsKey('doppelform'), isFalse);
+    });
+
+    test('Doppelformen: Mutterkarte + alle Bedeutungen', () {
+      final e = {
+        for (final k in vokabIndexLesen(vokabIndexBauen(karten())))
+          k['id'] as String: k
+      };
+      expect(e['verb_umgehen']!['doppelform'], isTrue);
+      expect(e['verb_umgehen_2']!['doppelform'], isTrue);
+      expect(e['verb_umgehen__alle']!['doppelform'], isTrue);
+      expect(e['verb_umgehen__alle']!['praefix_arten'], ['trennbar', 'untrennbar']);
+    });
+  });
 }
