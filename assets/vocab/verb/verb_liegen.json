@@ -6,62 +6,47 @@
   "uebersetzung": {
     "fa": [
       "دراز کشیدن، خوابیده بودن",
-      "قرار داشتن، واقع بودن",
-      "(an etwas liegen) به (چیزی) بستگی داشتن؛ (jemandem liegen) به (کسی) سازگار بودن"
+      "(در بیمارستان، بستر) بستری بودن"
     ],
     "en": [
-      "to lie",
-      "to be situated, to be located",
-      "(an etw) to be due to; (jdm) to suit"
+      "to lie (down)",
+      "to be (in hospital, in bed)"
     ]
   },
   "niveau": "A1",
   "themen": [
-    "Alltag",
-    "Orientierung"
+    "Alltag"
   ],
   "ipa": "ˈliːɡn̩",
   "anmerkung": "In Süddeutschland und Österreich Perfekt meist mit «sein» (ich bin gelegen).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
-      "satz": "Das Buch liegt auf dem Tisch.",
+      "satz": "Ich liege im Bett.",
       "uebersetzung": {
-        "fa": "کتاب روی میز است.",
-        "en": "The book is on the table."
+        "fa": "در رختخواب دراز کشیده‌ام.",
+        "en": "I'm lying in bed."
       }
     },
     {
       "niveau": "B1",
-      "satz": "Dass ich die Prüfung nicht bestanden habe, lag vor allem an meiner Nervosität.",
+      "satz": "Weil er hohes Fieber hat, muss er noch ein paar Tage im Bett liegen.",
       "uebersetzung": {
-        "fa": "اینکه در امتحان قبول نشدم، بیشتر به خاطر اضطرابم بود.",
-        "en": "The fact that I didn't pass the exam was mainly due to my nerves."
+        "fa": "چون تب بالایی دارد، باید چند روز دیگر در بستر بماند.",
+        "en": "Because he has a high fever, he has to stay in bed for a few more days."
       }
     }
   ],
-  "deck_hinweise": [
-    {
-      "text": {
-        "fa": "در این کاربردِ محاوره‌ای یعنی «استعداد/علاقه داشتن». liegen معنای پایه‌ی «دراز کشیدن/قرار داشتن» هم دارد.",
-        "en": "In this colloquial use it means 'to suit someone, to be good at'. liegen also has its basic meaning 'to lie, to be located'."
-      },
-      "quelle": "dativ_akkusativ",
-      "muster": "jemandem liegen (+ Dat)"
-    }
-  ],
-  "kasus_karte": {
-    "typ": "dativ",
-    "fragen": [
-      "wem"
-    ]
-  },
   "synonyme": [
     {
-      "wort": "sich befinden",
+      "wort": "ruhen",
       "uebersetzung": {
-        "fa": "قرار داشتن",
-        "en": "to be located"
+        "fa": "استراحت کردن",
+        "en": "to rest"
       }
     }
   ],
@@ -89,26 +74,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "jemandem liegen (+ Dat)",
-        "bedeutung": "jemandes Begabung oder Neigung entsprechen",
-        "beispiel": "Mathe liegt mir nicht.",
-        "uebersetzung": {
-          "fa": "ریاضی به من نمی‌سازد.",
-          "en": "Maths isn't my thing."
-        }
-      },
-      {
-        "muster": "an + Dat liegen",
-        "bedeutung": "der Grund für etwas sein",
-        "beispiel": "Woran liegt das?",
-        "uebersetzung": {
-          "fa": "علتش چیست؟",
-          "en": "What is the reason for that?"
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "liegen",
       "praeteritum": "lag",
@@ -157,7 +123,7 @@
     "nominalisierung": "die Lage"
   },
   "wortnetz": {
-    "grundwort": null,
+    "grundwort": "liegen",
     "woerter": [
       {
         "wort": "legen",
@@ -165,30 +131,9 @@
         "niveau": "A1",
         "uebersetzung": {
           "fa": "گذاشتن (به حالت خوابیده)",
-          "en": "to lay"
+          "en": "to lay, to put"
         },
         "id_ref": "verb_legen"
-      },
-      {
-        "wort": "die Lage",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "موقعیت (مکانی)، جای قرارگیری",
-          "en": "location, position"
-        },
-        "homograph": "2",
-        "id_ref": "nomen_lage_2"
-      },
-      {
-        "wort": "stehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "ایستادن",
-          "en": "to stand"
-        },
-        "id_ref": "verb_stehen"
       },
       {
         "wort": "das Bett",
@@ -201,14 +146,34 @@
         "id_ref": "nomen_bett"
       },
       {
+        "wort": "schlafen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خوابیدن",
+          "en": "to sleep"
+        },
+        "id_ref": "verb_schlafen"
+      },
+      {
         "wort": "sitzen",
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "نشستن",
+          "fa": "نشستن، نشسته بودن",
           "en": "to sit"
         },
         "id_ref": "verb_sitzen"
+      },
+      {
+        "wort": "stehen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ایستادن، ایستاده بودن",
+          "en": "to stand"
+        },
+        "id_ref": "verb_stehen"
       }
     ]
   },

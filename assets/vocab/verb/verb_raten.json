@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "توصیه کردن، نصیحت کردن",
-      "حدس زدن"
+      "توصیه کردن، نصیحت کردن"
     ],
     "en": [
-      "to advise",
-      "to guess"
+      "to advise"
     ]
   },
   "niveau": "A2",
@@ -23,10 +21,18 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Rate mal, wer kommt!",
+      "satz": "Was rätst du mir?",
       "uebersetzung": {
-        "fa": "حدس بزن کی می‌آید!",
-        "en": "Guess who's coming!"
+        "fa": "به من چه توصیه‌ای می‌کنی؟",
+        "en": "What do you advise me?"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "Was"
+        ]
       }
     },
     {
@@ -35,6 +41,11 @@
       "uebersetzung": {
         "fa": "پزشک به من توصیه کرد قهوه‌ی کمتری بخورم و بیشتر بخوابم.",
         "en": "The doctor advised me to drink less coffee and sleep more."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ]
       }
     }
   ],
@@ -110,13 +121,6 @@
       "uebersetzung": {
         "fa": "توصیه کردن",
         "en": "to recommend"
-      }
-    },
-    {
-      "wort": "vermuten",
-      "uebersetzung": {
-        "fa": "حدس زدن",
-        "en": "to suspect"
       }
     }
   ],
@@ -205,48 +209,8 @@
     "nominalisierung": "der Rat"
   },
   "wortnetz": {
-    "grundwort": null,
+    "grundwort": "Rat",
     "woerter": [
-      {
-        "wort": "der Rat",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "توصیه، نصیحت",
-          "en": "advice"
-        },
-        "id_ref": "nomen_rat"
-      },
-      {
-        "wort": "empfehlen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "توصیه کردن",
-          "en": "to recommend"
-        },
-        "id_ref": "verb_empfehlen"
-      },
-      {
-        "wort": "das Rätsel",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "معما",
-          "en": "puzzle"
-        },
-        "id_ref": "nomen_raetsel"
-      },
-      {
-        "wort": "abraten",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "منصرف کردن",
-          "en": "to advise against"
-        },
-        "id_ref": "verb_abraten"
-      },
       {
         "wort": "der Ratschlag",
         "wortart": "nomen",
@@ -256,6 +220,46 @@
           "en": "piece of advice"
         },
         "id_ref": "nomen_ratschlag"
+      },
+      {
+        "wort": "empfehlen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "توصیه کردن",
+          "en": "to recommend"
+        },
+        "id_ref": "verb_empfehlen"
+      },
+      {
+        "wort": "ratsam",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "توصیه‌شدنی",
+          "en": "advisable"
+        },
+        "id_ref": "adjektiv_ratsam"
+      },
+      {
+        "wort": "abraten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "منصرف کردن",
+          "en": "to advise against"
+        },
+        "id_ref": "verb_abraten"
+      },
+      {
+        "wort": "der Ratgeber",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مشاور، راهنما (شخص)",
+          "en": "adviser, counsellor"
+        },
+        "id_ref": "nomen_ratgeber"
       }
     ]
   },

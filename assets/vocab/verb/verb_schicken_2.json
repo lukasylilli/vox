@@ -1,0 +1,203 @@
+{
+  "schema": "3.0",
+  "id": "verb_schicken_2",
+  "wort": "schicken",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کسی را) فرستادن، روانه کردن",
+      "دنبال (کسی) فرستادن"
+    ],
+    "en": [
+      "to send (sb somewhere)",
+      "to send for (sb)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈʃɪkn̩",
+  "anmerkung": "jemanden irgendwohin schicken (+ Akk); nach jemandem schicken = jemanden holen lassen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich schicke die Kinder ins Bett.",
+      "uebersetzung": {
+        "fa": "بچه‌ها را به رختخواب می‌فرستم.",
+        "en": "I'm sending the children to bed."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Kinder"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Als das Fieber stieg, schickten sie sofort nach dem Arzt.",
+      "uebersetzung": {
+        "fa": "وقتی تب بالا رفت، فوراً دنبال دکتر فرستادند.",
+        "en": "When the fever rose, they sent for the doctor at once."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "beauftragen",
+      "uebersetzung": {
+        "fa": "مأمور کردن",
+        "en": "to commission"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "holen",
+      "uebersetzung": {
+        "fa": "آوردن، رفتن و آوردن",
+        "en": "to fetch"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden + Akk schicken",
+        "bedeutung": "jemanden veranlassen, sich irgendwohin zu begeben",
+        "beispiel": "Die Firma schickt mich nach Wien.",
+        "uebersetzung": {
+          "fa": "شرکت مرا به وین می‌فرستد.",
+          "en": "The company is sending me to Vienna."
+        }
+      },
+      {
+        "muster": "nach + Dat schicken",
+        "bedeutung": "jemanden holen lassen",
+        "beispiel": "Wir müssen nach einem Arzt schicken.",
+        "uebersetzung": {
+          "fa": "باید دنبال یک دکتر بفرستیم.",
+          "en": "We must send for a doctor."
+        },
+        "frage_sache": null,
+        "frage_person": "nach wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "schicken",
+      "praeteritum": "schickte",
+      "partizip2": "geschickt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "schicke",
+        "du": "schickst",
+        "er_sie_es": "schickt",
+        "wir": "schicken",
+        "ihr": "schickt",
+        "sie_Sie": "schicken"
+      },
+      "praeteritum": {
+        "ich": "schickte",
+        "du": "schicktest",
+        "er_sie_es": "schickte",
+        "wir": "schickten",
+        "ihr": "schicktet",
+        "sie_Sie": "schickten"
+      },
+      "konjunktiv1": {
+        "ich": "schicke",
+        "du": "schickest",
+        "er_sie_es": "schicke",
+        "wir": "schicken",
+        "ihr": "schicket",
+        "sie_Sie": "schicken"
+      },
+      "konjunktiv2": {
+        "ich": "schickte",
+        "du": "schicktest",
+        "er_sie_es": "schickte",
+        "wir": "schickten",
+        "ihr": "schicktet",
+        "sie_Sie": "schickten"
+      },
+      "imperativ": {
+        "du": "Schicke!",
+        "ihr": "Schickt!",
+        "Sie": "Schicken Sie!"
+      }
+    },
+    "partizip1": "schickend",
+    "nominalisierung": "das Schicken"
+  },
+  "wortnetz": {
+    "grundwort": "schicken",
+    "woerter": [
+      {
+        "wort": "holen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "آوردن",
+          "en": "to fetch"
+        },
+        "id_ref": "verb_holen"
+      },
+      {
+        "wort": "rufen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "صدا زدن",
+          "en": "to call"
+        },
+        "id_ref": "verb_rufen"
+      },
+      {
+        "wort": "einladen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دعوت کردن",
+          "en": "to invite"
+        },
+        "id_ref": "verb_einladen"
+      },
+      {
+        "wort": "beauftragen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مأمور کردن، سفارش دادن",
+          "en": "to commission"
+        },
+        "id_ref": "verb_beauftragen"
+      },
+      {
+        "wort": "der Bote",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "پیک",
+          "en": "messenger"
+        },
+        "id_ref": "nomen_bote"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

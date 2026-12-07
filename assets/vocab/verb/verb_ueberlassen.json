@@ -5,66 +5,69 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "واگذار کردن",
-      "سپردن"
+      "(چیزی را) در اختیار (کسی) گذاشتن، واگذار کردن"
     ],
     "en": [
-      "to leave (to)",
-      "to entrust"
+      "to let (sb) have (sth), to leave (sth to sb)"
     ]
   },
   "niveau": "B2",
   "themen": [
-    "Arbeit"
+    "Alltag"
   ],
   "ipa": "ˌyːbɐˈlasn̩",
-  "anmerkung": "Untrennbar (Partizip überlassen ohne ge-). Unregelmäßig (a→ä: du überlässt, er überlässt; überließ, überlassen). Konstruktion: jemandem (Dat) etwas (Akk) überlassen = واگذار/سپردن.",
+  "anmerkung": "Untrennbar (Partizip überlassen ohne ge-). Unregelmäßig (a→ä: du überlässt, er überlässt; überließ, überlassen). jemandem (Dat) etwas (Akk) überlassen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "B2",
-      "satz": "Ich überlasse dir die Entscheidung.",
+      "niveau": "A2",
+      "satz": "Ich überlasse dir mein Zimmer.",
       "uebersetzung": {
-        "fa": "تصمیم را به تو واگذار می‌کنم.",
-        "en": "I'll leave the decision to you."
+        "fa": "اتاقم را در اختیارت می‌گذارم.",
+        "en": "I'll let you have my room."
       },
       "kasus_rollen": {
         "dativ": [
           "dir"
         ],
         "akkusativ": [
-          "die Entscheidung"
+          "mein Zimmer"
         ]
       }
     },
     {
-      "niveau": "C1",
-      "satz": "Sie hat es mir überlassen, ob ich mitkommen möchte oder nicht.",
+      "niveau": "B1",
+      "satz": "Während ihres Urlaubs hat sie uns ihre Wohnung überlassen.",
       "uebersetzung": {
-        "fa": "او تصمیم را به من واگذار کرد که بیایم یا نه.",
-        "en": "She left it up to me whether I want to come along or not."
+        "fa": "در مدت تعطیلاتش آپارتمانش را در اختیار ما گذاشت.",
+        "en": "She let us have her flat while she was on holiday."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "uns"
+        ],
+        "akkusativ": [
+          "ihre Wohnung"
+        ]
       }
     }
   ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
   "synonyme": [
     {
-      "wort": "anvertrauen",
+      "wort": "hergeben",
       "uebersetzung": {
-        "fa": "سپردن",
-        "en": "to entrust"
+        "fa": "دادن، از دست دادن",
+        "en": "to give away"
       }
     },
     {
-      "wort": "übergeben",
+      "wort": "leihen",
       "uebersetzung": {
-        "fa": "تحویل/واگذار کردن",
-        "en": "to hand over"
+        "fa": "قرض دادن",
+        "en": "to lend"
       }
     }
   ],
@@ -91,7 +94,7 @@
     "rektion": [
       {
         "muster": "überlassen + Dat + Akk",
-        "bedeutung": "jemandem etwas überlassen",
+        "bedeutung": "jemandem etwas zur Verfügung stellen",
         "beispiel": "Ich überlasse dir mein Auto für das Wochenende.",
         "uebersetzung": {
           "fa": "ماشینم را برای آخر هفته به تو واگذار می‌کنم.",
@@ -150,72 +153,57 @@
     "grundwort": "lassen",
     "woerter": [
       {
+        "wort": "hergeben",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "(چیزی را به کسی) دادن، واگذار کردن",
+          "en": "to give (up), to hand over"
+        },
+        "id_ref": "verb_hergeben"
+      },
+      {
+        "wort": "verleihen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرض دادن",
+          "en": "to lend"
+        },
+        "id_ref": "verb_verleihen"
+      },
+      {
+        "wort": "vermieten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اجاره دادن",
+          "en": "to rent out"
+        },
+        "id_ref": "verb_vermieten"
+      },
+      {
+        "wort": "behalten",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نگه داشتن",
+          "en": "to keep"
+        },
+        "id_ref": "verb_behalten"
+      },
+      {
         "wort": "lassen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
           "fa": "گذاشتن، اجازه دادن",
-          "en": "to let"
+          "en": "to let, to allow"
         },
         "id_ref": "verb_lassen"
-      },
-      {
-        "wort": "anvertrauen",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "سپردن",
-          "en": "to entrust"
-        },
-        "id_ref": "verb_anvertrauen"
-      },
-      {
-        "wort": "übergeben",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "تحویل دادن",
-          "en": "to hand over"
-        },
-        "id_ref": "verb_uebergeben"
-      },
-      {
-        "wort": "die Entscheidung",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "تصمیم",
-          "en": "decision"
-        },
-        "id_ref": "nomen_entscheidung"
-      },
-      {
-        "wort": "geben",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "دادن",
-          "en": "to give"
-        },
-        "id_ref": "verb_geben"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Ich überlasse dir die Entscheidung.",
-      "dativ": [
-        "dir"
-      ],
-      "akkusativ": [
-        "die Entscheidung"
-      ],
-      "uebersetzung": {
-        "fa": "تصمیم را به تو واگذار می‌کنم.",
-        "en": "I'll leave the decision to you."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

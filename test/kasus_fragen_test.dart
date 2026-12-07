@@ -186,18 +186,13 @@ void main() {
         jsonDecode(f.readAsStringSync()) as Map<String, dynamic>,
     ];
 
-    // Ohne Karte nur, was ausdrücklich noch fehlt (Duden nicht erreichbar).
-    const nochOhneKarte = {'unterstützen'};
-
+    // Seit 2026-12-07 hat jede Zeile eine Karte (unterstützen war die letzte).
     test('jede Zeile hat ihre Wortkarte mit kasus_karte, Satz und Hinweis', () {
       for (final z in deck.cast<Map<String, dynamic>>()) {
         final w = z['verb_infinitive'] as String;
         final id = z['karte'] as String?;
-        if (id == null) {
-          expect(nochOhneKarte, contains(w), reason: '$w ohne Karte');
-          continue;
-        }
-        final k = karte(id);
+        expect(id, isNotNull, reason: '$w ohne Karte');
+        final k = karte(id!);
         expect(k['kasus_karte'], isA<Map>(), reason: id);
         final text = jsonEncode(k);
         expect(text.contains(jsonEncode(z['example_de'])), isTrue,
