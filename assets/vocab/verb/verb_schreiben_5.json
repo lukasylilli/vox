@@ -1,0 +1,177 @@
+{
+  "schema": "3.0",
+  "id": "verb_schreiben_5",
+  "wort": "schreiben",
+  "homograph": "5",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(بیمار/سالم) اعلام کردن",
+      "گواهی دادن (پزشک)"
+    ],
+    "en": [
+      "to certify (sick/fit)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Gesundheit",
+    "Arbeit"
+  ],
+  "ipa": "ˈʃʁaɪ̯bn̩",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Ärztin schreibt mich krank.",
+      "uebersetzung": {
+        "fa": "پزشک برای من گواهی بیماری می‌نویسد.",
+        "en": "The doctor signs me off sick."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach zwei Wochen wurde er wieder gesund geschrieben und durfte arbeiten.",
+      "uebersetzung": {
+        "fa": "پس از دو هفته او را سالم اعلام کردند و اجازه‌ی کار گرفت.",
+        "en": "After two weeks he was certified fit again and was allowed to work."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden krank/gesund schreiben (+ Akk)",
+        "bedeutung": "einen Gesundheitszustand bescheinigen",
+        "beispiel": "Der Arzt hat sie arbeitsunfähig geschrieben.",
+        "uebersetzung": {
+          "fa": "پزشک او را از کار ناتوان اعلام کرد.",
+          "en": "The doctor certified her unfit for work."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "schreiben",
+      "praeteritum": "schrieb",
+      "partizip2": "geschrieben"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "schreibe",
+        "du": "schreibst",
+        "er_sie_es": "schreibt",
+        "wir": "schreiben",
+        "ihr": "schreibt",
+        "sie_Sie": "schreiben"
+      },
+      "praeteritum": {
+        "ich": "schrieb",
+        "du": "schriebst",
+        "er_sie_es": "schrieb",
+        "wir": "schrieben",
+        "ihr": "schriebt",
+        "sie_Sie": "schrieben"
+      },
+      "konjunktiv1": {
+        "ich": "schreibe",
+        "du": "schreibest",
+        "er_sie_es": "schreibe",
+        "wir": "schreiben",
+        "ihr": "schreibet",
+        "sie_Sie": "schreiben"
+      },
+      "konjunktiv2": {
+        "ich": "schriebe",
+        "du": "schriebest",
+        "er_sie_es": "schriebe",
+        "wir": "schrieben",
+        "ihr": "schriebet",
+        "sie_Sie": "schrieben"
+      },
+      "imperativ": {
+        "du": "Schreibe!",
+        "ihr": "Schreibt!",
+        "Sie": "Schreiben Sie!"
+      }
+    },
+    "partizip1": "schreibend",
+    "nominalisierung": "das Schreiben"
+  },
+  "wortnetz": {
+    "grundwort": "schreiben",
+    "woerter": [
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "das Attest",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "گواهی پزشکی",
+          "en": "medical certificate"
+        },
+        "id_ref": "nomen_attest"
+      },
+      {
+        "wort": "krank",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "ill"
+        },
+        "id_ref": "adjektiv_krank"
+      },
+      {
+        "wort": "gesund",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سالم",
+          "en": "healthy"
+        },
+        "id_ref": "adjektiv_gesund"
+      },
+      {
+        "wort": "die Krankheit",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیماری",
+          "en": "illness"
+        },
+        "id_ref": "nomen_krankheit"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
