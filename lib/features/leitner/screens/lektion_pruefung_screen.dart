@@ -26,6 +26,7 @@ import '../../vokabular/controllers/vokabular_controller.dart';
 import '../controllers/leitner_controller.dart';
 import '../data/lektion_pruefung.dart';
 import '../data/uebung_fragen.dart';
+import '../widgets/uebung_eingabe.dart';
 
 /// Anzeigename eines Buch-Decks (Prüfungen, Selbstlernen).
 String buchTitel(String buchDeckId) => switch (buchDeckId) {
@@ -307,6 +308,16 @@ class _LektionsPruefungScreenState
                 style: theme.textTheme.headlineSmall
                     ?.copyWith(fontWeight: FontWeight.w800)),
             const SizedBox(height: AppSizes.lg),
+            // Lukas 2026-12-07: offensichtliche Antworten werden getippt,
+            // die Reihenfolge mit Bausteinen gelegt.
+            if (f.schreiben)
+              UebungTippFeld(key: ValueKey('tipp_$_i'), onAntwort: _antworten)
+            else if (f.ordnen)
+              UebungBausteine(
+                  key: ValueKey('bausteine_$_i'),
+                  bausteine: f.bausteine,
+                  onAntwort: _antworten)
+            else
             for (final o in f.optionen)
               Padding(
                 padding: const EdgeInsets.only(bottom: AppSizes.sm),

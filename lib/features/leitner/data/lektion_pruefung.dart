@@ -57,8 +57,8 @@ bool hatUebung(String id, Map<String, Map<String, dynamic>> byId) {
   return uebungenNeu.any((u) => uebungPasst(u, e, byId));
 }
 
-/// Alle Prüfungsfragen einer Lektion: je Karte jede passende Übung, als
-/// Auswahl, gemischt. Ablenker kommen aus den Karten der Lektion.
+/// Alle Prüfungsfragen einer Lektion: je Karte jede passende Übung (Auswahl,
+/// getippt oder Bausteine — wie die Übung es vorgibt), gemischt. Ablenker kommen aus den Karten der Lektion.
 List<UebungFrage> lektionsFragen(
   List<String> karten,
   Map<String, Map<String, dynamic>> byId, {
@@ -73,8 +73,10 @@ List<UebungFrage> lektionsFragen(
     for (final u in uebungenNeu) {
       final f =
           uebungFrage(u, e, byId, schreiben: false, zufall: r, pool: pool);
-      // Prüfung = immer Auswahl; eine Frage ohne Auswahl fällt weg.
-      if (f != null && f.optionen.isNotEmpty) fragen.add(f);
+      // Prüfung = Auswahl, außer die Übung ist immer getippt (Antwort
+      // stünde sonst sichtbar in der Auswahl — Lukas 2026-12-07) oder
+      // wird mit Bausteinen gelegt.
+      if (f != null) fragen.add(f);
     }
   }
   return fragen..shuffle(r);

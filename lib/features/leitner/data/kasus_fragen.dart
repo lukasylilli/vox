@@ -299,8 +299,12 @@ UebungFrage? kasusUebungFrage(
         case 'praesens':
           final teile = wort.split(' ');
           final stamm = teile.first.replaceFirst(RegExp(r'e?n$'), '');
+          // Ablenker mit demselben Stamm (falsche Person/Endung) — sonst
+          // wäre die Antwort als einzige «Präsens-ähnliche» offensichtlich.
           andere
             ..add('${stamm}t')
+            ..add('${stamm}st')
+            ..add('${stamm}et')
             ..add(f['praeteritum']!);
         case 'praeteritum':
           andere

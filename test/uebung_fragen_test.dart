@@ -80,6 +80,9 @@ void main() {
         schreiben: false, pool: byId.values, zufall: Random(1))!;
     expect(f.wortId, 'nomen_freude_ueber');
     expect(f.antwort, 'die Freude über');
+    // Lukas 2026-12-07: nie Auswahl — «die Suche nach» stünde sichtbar da.
+    expect(f.schreiben, isTrue);
+    expect(f.optionen, isEmpty);
     expect(['verb_sich_freuen_auf', 'verb_sich_freuen_ueber'], contains(f.gezeigt));
     expect(uebungPasst(uebungFamilieFormen, auf, byId), isTrue);
   });
@@ -103,5 +106,11 @@ void main() {
     expect(f.frage, contains('Nomen'));
     expect(f.richtig('Freude'), isTrue);
     expect(f.richtig('freude'), isFalse);
+    // auch in Schachtel 1–2 immer getippt
+    expect(
+        uebungFrage(uebungFamilieLuecke, mitLuecke, b,
+                schreiben: false, zufall: Random(2))!
+            .schreiben,
+        isTrue);
   });
 }

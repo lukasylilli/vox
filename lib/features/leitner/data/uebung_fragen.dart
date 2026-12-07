@@ -10,6 +10,10 @@
 //            der Karte (Index-Feld `luecke`, vokab_index.dart)
 //          Jede Übung hat ihren eigenen Leitner-Stand (Prinzip 6).
 //          Schachtel 1–2 ⇒ Auswahl, ab 3 ⇒ Schreiben (Entscheidung 2);
+//          AUSNAHME (Lukas 2026-12-07): familie_formen / familie_luecke
+//          immer Schreiben — die Antwort sieht man der Frage an («suchen
+//          nach» ⇒ «die Suche nach»), eine Auswahl wäre keine Frage.
+//          Regel: [uebungenImmerSchreiben].
 //          Schreiben wird GENAU verglichen (Entscheidung 5).
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
@@ -30,6 +34,10 @@ const uebungKasusArtikel = 'kasus_artikel';
 const uebungKasusPronomen = 'kasus_pronomen';
 const uebungKasusStellung = 'kasus_stellung';
 const uebungStammformen = 'stammformen';
+
+/// Übungen, die NIE Auswahl sind (Lukas 2026-12-07): die richtige Antwort
+/// wäre unter den Optionen offensichtlich (gleicher Wortstamm wie die Frage).
+const uebungenImmerSchreiben = {uebungFamilieFormen, uebungFamilieLuecke};
 
 /// Die neuen Übungen in Anzeigereihenfolge.
 const uebungenNeu = [
@@ -205,12 +213,24 @@ UebungFrage? uebungFrage(
       final person = pk['frage_person'];
       final nachPerson = person is String && r.nextBool();
       final antwort = nachPerson ? person : pk['frage_sache'] as String;
-      final alle = {
-        for (final g in byId.values)
-          if (_pk(g) case final p?)
-            if (p[nachPerson ? 'frage_person' : 'frage_sache'] case final String w)
-              w,
-      };
+      // Lukas 2026-12-07: die Präposition steht in der Frage — Optionen mit
+      // ANDEREN Präpositionen verraten die Antwort. Daher dieselbe
+      // Präposition, geprüft wird das Wissen: Person ⇒ wen oder wem?
+      // Sache ⇒ wo- oder wor-? (oder umgangssprachlich «über was»).
+      final alle = nachPerson
+          ? {
+              antwort,
+              if (antwort.endsWith(' wen'))
+                '${antwort.substring(0, antwort.length - 4)} wem'
+              else if (antwort.endsWith(' wem'))
+                '${antwort.substring(0, antwort.length - 4)} wen',
+            }
+          : {
+              antwort,
+              'wo$praep',
+              'wor$praep',
+              '$praep was',
+            };
       return UebungFrage(
         wortId: id,
         uebung: uebung,
@@ -220,20 +240,13 @@ UebungFrage? uebungFrage(
           'en': nachPerson ? 'question about a person' : 'question about a thing',
         },
         antwort: antwort,
-        optionen: schreiben
-            ? const []
-            : _mitAblenkern(antwort, alle, const {}, r),
+        optionen: schreiben ? const [] : ([...alle]..shuffle(r)),
       );
     case uebungFamilieFormen:
       // Gezeigt: eine Form der Familie; gefragt: DIESE Karte (ihr Stand).
       final gez = (_geschwister(e, byId)..shuffle(r)).first;
       final art = e['wortart'] as String;
       final antwort = e['wort'] as String;
-      final ablenker = {
-        for (final p in pool)
-          if (p['wortart'] == art && _pk(p) != null && p['id'] != id)
-            p['wort'] as String,
-      };
       return UebungFrage(
         wortId: id,
         uebung: uebung,
@@ -241,8 +254,7 @@ UebungFrage? uebungFrage(
         hinweis: {'fa': _artFa[art]!, 'en': _artName[art]!},
         antwort: antwort,
         gezeigt: gez['id'] as String,
-        optionen:
-            schreiben ? const [] : _mitAblenkern(antwort, ablenker, const {}, r),
+        // immer getippt (uebungenImmerSchreiben)
       );
     case uebungFamilieLuecke:
       // Dieselbe Frage wie familie_formen, aber als Lücke in einem Satz
@@ -252,11 +264,6 @@ UebungFrage? uebungFrage(
       final art = e['wortart'] as String;
       final l = (e['luecke'] as Map).cast<String, dynamic>();
       final antwort = l['antwort'] as String;
-      final ablenker = {
-        for (final p in pool)
-          if (p['wortart'] == art && p['luecke'] is Map)
-            (p['luecke'] as Map)['antwort'] as String,
-      };
       return UebungFrage(
         wortId: id,
         uebung: uebung,
@@ -264,8 +271,7 @@ UebungFrage? uebungFrage(
         hinweis: {'fa': _artFa[art]!, 'en': _artName[art]!},
         antwort: antwort,
         gezeigt: gez['id'] as String,
-        optionen:
-            schreiben ? const [] : _mitAblenkern(antwort, ablenker, const {}, r),
+        // immer getippt (uebungenImmerSchreiben)
       );
   }
   return null;

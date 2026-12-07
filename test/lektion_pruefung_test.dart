@@ -3,6 +3,7 @@
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:vox/features/leitner/data/uebung_fragen.dart';
 import 'package:vox/features/leitner/data/lektion_pruefung.dart';
 
 Map<String, dynamic> _k(String id, String wort, String praep, String ohne) => {
@@ -51,10 +52,14 @@ void main() {
 
     final f = lektionsFragen(ids, byId, zufall: Random(1));
     expect(f, isNotEmpty);
-    expect(f.every((q) => q.optionen.isNotEmpty), isTrue,
-        reason: 'Prüfung = immer Auswahl');
+    // Auswahl — außer Übungen, die immer getippt werden (Lukas 2026-12-07)
+    expect(
+        f.every((q) =>
+            q.optionen.isNotEmpty || uebungenImmerSchreiben.contains(q.uebung)),
+        isTrue);
     expect(f.every((q) => ids.contains(q.wortId)), isTrue);
-    expect(f.every((q) => q.optionen.contains(q.antwort)), isTrue);
+    expect(
+        f.every((q) => q.schreiben || q.optionen.contains(q.antwort)), isTrue);
     // je Karte mindestens zwei Übungen (Präposition + Kasus)
     for (final id in ids) {
       expect(f.where((q) => q.wortId == id).length, greaterThanOrEqualTo(2));
