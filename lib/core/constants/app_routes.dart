@@ -26,9 +26,14 @@ class AppRoutes {
   // `/leitner/review?deck=<id>`.
   static String leitnerDeckSeite(String id) =>
       '$leitner/deck/${Uri.encodeComponent(id)}';
-  static String leitnerUeben(String? deckId) => deckId == null
-      ? leitnerReview
-      : '$leitnerReview?deck=${Uri.encodeQueryComponent(deckId)}';
+  // Lukas 2026-12-07: `art` = alles (Standard) · karten · uebungen.
+  static String leitnerUeben(String? deckId, {String art = 'alles'}) {
+    final q = [
+      if (deckId != null) 'deck=${Uri.encodeQueryComponent(deckId)}',
+      if (art != 'alles') 'art=${Uri.encodeQueryComponent(art)}',
+    ];
+    return q.isEmpty ? leitnerReview : '$leitnerReview?${q.join('&')}';
+  }
 
   // Grammatik
   static const grammatik         = '/grammatik';

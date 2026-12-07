@@ -18,6 +18,7 @@ import '../../../core/database/app_database.dart';
 import '../../../core/leitner/deck_baum.dart';
 import '../../../core/utils/formatters.dart';
 import '../controllers/leitner_controller.dart';
+import '../widgets/leitner_start_auswahl.dart';
 import '../widgets/box_progress_widget.dart';
 import '../widgets/deck_dialoge.dart';
 import '../widgets/deck_zeile.dart';
@@ -62,6 +63,8 @@ class LeitnerHomeScreen extends ConsumerWidget {
     ref.watch(standardDecksEinrichtenProvider);
     final offen = ref.watch(deckOffenProvider);
     final dueAsync   = ref.watch(dueCountProvider);
+    // Lukas 2026-12-07: Übungsfragen zählen mit (sobald geladen).
+    final mitUebungen = ref.watch(heuteMitUebungenProvider(null)).valueOrNull;
     final countsAsync= ref.watch(boxCountsProvider);
 
     return Scaffold(
@@ -83,7 +86,7 @@ class LeitnerHomeScreen extends ConsumerWidget {
           dueAsync.when(
             loading: () => const _DueBanner(count: 0, loading: true),
             error  : (_, _) => const _DueBanner(count: 0),
-            data   : (n) => _DueBanner(count: n),
+            data   : (n) => _DueBanner(count: mitUebungen ?? n),
           ),
 
           const SizedBox(height: AppSizes.lg),
@@ -210,13 +213,13 @@ class LeitnerHomeScreen extends ConsumerWidget {
       floatingActionButton: dueAsync.when(
         loading: () => null,
         error  : (_, _) => null,
-        data   : (n) => n == 0
+        data   : (k) => (mitUebungen ?? k) == 0
             ? null
             : VoxFab.extended(
                 icon     : Icons.play_arrow_rounded,
                 label    : AppL10n.tf(context, 'alle_ueben_n',
-                    {'n': Formatters.digits(n)}),
-                onPressed: () => context.push(AppRoutes.leitnerUeben(null)),
+                    {'n': Formatters.digits(mitUebungen ?? k)}),
+                onPressed: () => leitnerStartZeigen(context, null),
               ),
       ),
     );

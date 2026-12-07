@@ -206,7 +206,8 @@ final appRouter = GoRouter(
         GoRoute(
           path   : 'review',
           builder: (ctx, state) => LeitnerReviewScreen(
-              deckId: state.uri.queryParameters['deck']),
+              deckId: state.uri.queryParameters['deck'],
+              art: LeitnerArt.ausText(state.uri.queryParameters['art'])),
         ),
         GoRoute(
           path   : 'stats',

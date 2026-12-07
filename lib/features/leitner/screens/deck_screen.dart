@@ -12,9 +12,7 @@
 //            · Menü: umbenennen, Subdeck, Modus, Tageslimit, löschen.
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
 
-import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/l10n/app_l10n.dart';
@@ -27,7 +25,7 @@ import '../../wortschatz/controllers/word_controller.dart';
 import '../../wortschatz/data/such_rang.dart';
 import '../../wortschatz/widgets/wortschatz_zeile.dart';
 import '../controllers/leitner_controller.dart';
-import 'uebung_sitzung_screen.dart';
+import '../widgets/leitner_start_auswahl.dart';
 import '../widgets/deck_zeile.dart';
 
 class DeckScreen extends ConsumerWidget {
@@ -62,19 +60,14 @@ class DeckScreen extends ConsumerWidget {
     final z = ref.watch(deckRechnerProvider).valueOrNull?.zaehler(deckId) ??
         const DeckZaehler();
     final woerter = ref.watch(deckWoerterProvider(deckId));
+    final heute =
+        ref.watch(heuteMitUebungenProvider(deckId)).valueOrNull ?? z.heute;
     final theme = Theme.of(context);
 
     return Scaffold(
       appBar: AppBar(
         title: Text(deck.name),
         actions: [
-          // X.5: die neuen Übungen dieses Decks.
-          VoxIconButton(
-            key: const ValueKey('deck_uebungen'),
-            icon: Icons.fitness_center_rounded,
-            tooltip: AppL10n.t(context, 'uebungen_titel'),
-            onPressed: () => uebungAuswahlZeigen(context, deckId),
-          ),
           DeckMenue(
             deck: deck,
             obersteEbene: tiefe == 0,
@@ -147,13 +140,15 @@ class DeckScreen extends ConsumerWidget {
           const SliverToBoxAdapter(child: SizedBox(height: 96)),
         ],
       ),
-      floatingActionButton: z.heute > 0
+      // Lukas 2026-12-07: Übungen sind Leitner-Karten ⇒ mitgezählt; beim
+      // Start Auswahl (alles · nur Karten · nur Übungen · eine Übung).
+      floatingActionButton: heute > 0
           ? VoxFab.extended(
               key: const ValueKey('deck_ueben'),
               icon: Icons.play_arrow_rounded,
               label: '${AppL10n.t(context, 'deck_ueben')} '
-                  '(${Formatters.digits(z.heute)})',
-              onPressed: () => context.push(AppRoutes.leitnerUeben(deckId)),
+                  '(${Formatters.digits(heute)})',
+              onPressed: () => leitnerStartZeigen(context, deckId),
             )
           : null,
     );

@@ -50,19 +50,11 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
   int _kartenZahl = 0;
   final Set<String> _malFalsch = {};
   late final Random _zufall = Random();
-  String? _gewaehlt; // gegebene Antwort (null = noch offen)
-  final _eingabe = TextEditingController();
 
   @override
   void initState() {
     super.initState();
     _laden();
-  }
-
-  @override
-  void dispose() {
-    _eingabe.dispose();
-    super.dispose();
   }
 
   Future<void> _laden() async {
@@ -99,11 +91,8 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
     }
   }
 
-  void _antworten(String a) => setState(() => _gewaehlt = a);
-
-  Future<void> _weiter() async {
+  Future<void> _weiter(bool ok) async {
     final f = _fragen[_i];
-    final ok = f.richtig(_gewaehlt ?? '');
     if (widget.frei) {
       // Freie Übung: nichts speichern; Falsches kommt ans Ende wieder.
       setState(() {
@@ -114,19 +103,16 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
           _richtig++;
         }
         _i++;
-        _gewaehlt = null;
-        _eingabe.clear();
       });
       return;
     }
     await ref
         .read(leitnerDaoProvider)
         .bewerten(f.wortId, widget.uebung, gewusst: ok);
+    if (!mounted) return;
     setState(() {
       if (ok) _richtig++;
       _i++;
-      _gewaehlt = null;
-      _eingabe.clear();
     });
   }
 
@@ -173,11 +159,6 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
     }
 
     final f = _fragen[_i];
-    final theme = Theme.of(context);
-    final fa = AppL10n.isFa(context);
-    final beantwortet = _gewaehlt != null;
-    final ok = beantwortet && f.richtig(_gewaehlt!);
-
     return Scaffold(
       appBar: AppBar(
         title: Text('$titel · ${_i + 1}/${_fragen.length}'),
@@ -186,7 +167,84 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
           child: LinearProgressIndicator(value: _i / _fragen.length),
         ),
       ),
-      body: ListView(
+      body: UebungFrageAnsicht(
+        // neue Frage ⇒ neuer Zustand (Eingabe leer)
+        key: ValueKey('uebung_frage_$_i'),
+        frage: f,
+        onFertig: _weiter,
+      ),
+    );
+  }
+}
+
+/// Heute fällige und neue Fragen der [uebungen] eines Decks (null = alle
+/// Decks) — Leitner-Modus, mit den Limits der Decks; jede Übung ihr eigener
+/// Stand (Prinzip 6). Für den gemischten Leitner (Lukas 2026-12-07).
+Future<List<({String uebung, UebungFrage frage})>> leitnerUebungFragenLaden(
+    WidgetRef ref, String? deckId, List<String> uebungen,
+    {Random? zufall}) async {
+  final r = zufall ?? Random();
+  final byId = await ref.read(vokabIndexByIdProvider.future);
+  final alle = <({String uebung, UebungFrage frage})>[];
+  for (final u in uebungen) {
+    ref.invalidate(deckRechnerUebungProvider(u));
+    final ids = await ref
+        .read(leitnerUebungSitzungProvider((deckId: deckId, uebung: u)).future);
+    final stand = await ref.read(leitnerFortschrittProvider(u).future);
+    final pool = [for (final id in ids) ?byId[id]];
+    for (final id in ids) {
+      final e = byId[id];
+      if (e == null) continue;
+      final f = uebungFrage(u, e, byId,
+          schreiben: (stand[id]?.fach ?? 1) >= 3, zufall: r, pool: pool);
+      if (f != null) alle.add((uebung: u, frage: f));
+    }
+  }
+  return alle;
+}
+
+/// EINE Übungsfrage: Frage, Auswahl oder Eingabe (mit ä ö ü ß), danach
+/// richtig/falsch + richtige Antwort und «weiter». [onFertig] bekommt, ob
+/// richtig geantwortet wurde. Gebraucht in der Übungssitzung und mitten im
+/// Leitner (Lukas 2026-12-07: Übungen sind Leitner-Karten).
+class UebungFrageAnsicht extends StatefulWidget {
+  const UebungFrageAnsicht(
+      {super.key, required this.frage, required this.onFertig});
+  final UebungFrage frage;
+  final Future<void> Function(bool richtig) onFertig;
+
+  @override
+  State<UebungFrageAnsicht> createState() => _UebungFrageAnsichtState();
+}
+
+class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
+  String? _gewaehlt; // gegebene Antwort (null = noch offen)
+  bool _sendet = false;
+  final _eingabe = TextEditingController();
+
+  @override
+  void dispose() {
+    _eingabe.dispose();
+    super.dispose();
+  }
+
+  void _antworten(String a) => setState(() => _gewaehlt = a);
+
+  Future<void> _weiter() async {
+    if (_sendet) return;
+    _sendet = true;
+    await widget.onFertig(widget.frage.richtig(_gewaehlt ?? ''));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final f = widget.frage;
+    final theme = Theme.of(context);
+    final fa = AppL10n.isFa(context);
+    final beantwortet = _gewaehlt != null;
+    final ok = beantwortet && f.richtig(_gewaehlt!);
+
+    return ListView(
         padding: const EdgeInsets.all(AppSizes.lg),
         children: [
           if (f.hinweis != null)
@@ -280,7 +338,6 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
             ),
           ],
         ],
-      ),
     );
   }
 }

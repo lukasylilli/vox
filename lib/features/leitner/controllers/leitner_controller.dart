@@ -146,6 +146,22 @@ final gelerntCountProvider = FutureProvider<int>((ref) async =>
 final dueCountProvider = FutureProvider<int>((ref) async =>
     (await ref.watch(deckRechnerProvider.future)).sitzungAlle().length);
 
+/// Heute dran: Lernkarten UND Übungsfragen eines Decks (null = alle Decks)
+/// — Übungen sind Leitner-Karten (Lukas 2026-12-07). Für «Üben»-Knöpfe.
+final heuteMitUebungenProvider =
+    FutureProvider.family<int, String?>((ref, deckId) async {
+  final r = await ref.watch(deckRechnerProvider.future);
+  var n = (deckId == null ? r.sitzungAlle() : r.sitzung(deckId)).length;
+  for (final u in uebungenNeu) {
+    n += (await ref.watch(
+            leitnerUebungSitzungProvider((deckId: deckId, uebung: u)).future))
+        .length;
+  }
+  return n;
+  // (Fehler beim Laden der Übungen ⇒ Provider-Fehler; die Knöpfe zeigen
+  // dann die Zahl der Lernkarten allein.)
+});
+
 /// Ist das Wort (Text-id) im Leitner?
 final isInLeitnerProvider = FutureProvider.family<bool, String>(
     (ref, wortId) async =>

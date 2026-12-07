@@ -18,6 +18,7 @@ import '../../../core/leitner/leitner_regeln.dart';
 import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../controllers/leitner_controller.dart';
+import 'leitner_start_auswahl.dart';
 import 'deck_dialoge.dart';
 
 class DeckZeile extends ConsumerWidget {
@@ -131,8 +132,7 @@ class DeckZeile extends ConsumerWidget {
                 icon: Icons.play_circle_fill_rounded,
                 color: scheme.primary,
                 tooltip: AppL10n.t(context, 'deck_ueben'),
-                onPressed: () =>
-                    context.push(AppRoutes.leitnerUeben(deck.id)),
+                onPressed: () => leitnerStartZeigen(context, deck.id),
               ),
             DeckMenue(deck: deck, obersteEbene: obersteEbene),
           ],
