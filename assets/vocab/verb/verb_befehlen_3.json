@@ -1,0 +1,192 @@
+{
+  "schema": "3.0",
+  "id": "verb_befehlen_3",
+  "wort": "befehlen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "سپردن (به حفاظت کسی)"
+    ],
+    "en": [
+      "to commend (to)"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Religion"
+  ],
+  "ipa": "bəˈfeːlən",
+  "anmerkung": "gehoben, veraltet; oft biblisch",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": "veraltet",
+  "ersatz": {
+    "wort": "anvertrauen",
+    "wortart": "verb",
+    "uebersetzung": {
+      "fa": "سپردن",
+      "en": "to entrust"
+    },
+    "id_ref": "verb_anvertrauen"
+  },
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Sie befahl ihre Seele Gott.",
+      "uebersetzung": {
+        "fa": "او روحش را به خدا سپرد.",
+        "en": "She commended her soul to God."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihre Seele"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "In alten Gebeten befiehlt man die Familie dem Schutz des Himmels.",
+      "uebersetzung": {
+        "fa": "در دعاهای قدیمی خانواده را به حفاظت آسمان می‌سپارند.",
+        "en": "In old prayers the family is commended to the protection of heaven."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Schutz des Himmels"
+        ],
+        "akkusativ": [
+          "die Familie"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند) + -fehlen (از ریشه‌ی کهن «سپردن»)",
+    "en": "be- (prefix) + -fehlen (old root «to entrust»)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemandem etwas befehlen (+ Dat + Akk)",
+        "bedeutung": "unter Schutz stellen, anvertrauen",
+        "beispiel": "Befiehl dem Herrn deine Wege.",
+        "uebersetzung": {
+          "fa": "راه‌هایت را به خداوند بسپار.",
+          "en": "Commit your ways to the Lord."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "befehlen",
+      "praeteritum": "befahl",
+      "partizip2": "befohlen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "befehle",
+        "du": "befiehlst",
+        "er_sie_es": "befiehlt",
+        "wir": "befehlen",
+        "ihr": "befehlt",
+        "sie_Sie": "befehlen"
+      },
+      "praeteritum": {
+        "ich": "befahl",
+        "du": "befahlst",
+        "er_sie_es": "befahl",
+        "wir": "befahlen",
+        "ihr": "befahlt",
+        "sie_Sie": "befahlen"
+      },
+      "konjunktiv1": {
+        "ich": "befehle",
+        "du": "befehlest",
+        "er_sie_es": "befehle",
+        "wir": "befehlen",
+        "ihr": "befehlet",
+        "sie_Sie": "befehlen"
+      },
+      "konjunktiv2": {
+        "ich": "beföhle",
+        "du": "beföhlest",
+        "er_sie_es": "beföhle",
+        "wir": "beföhlen",
+        "ihr": "beföhlet",
+        "sie_Sie": "beföhlen"
+      },
+      "imperativ": {
+        "du": "Befiehl!",
+        "ihr": "Befehlt!",
+        "Sie": "Befehlen Sie!"
+      }
+    },
+    "partizip1": "befehlend",
+    "nominalisierung": "der Befehl"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
+      },
+      {
+        "wort": "die Geduld",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "صبر",
+          "en": "patience"
+        },
+        "id_ref": "nomen_geduld"
+      },
+      {
+        "wort": "denken",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فکر کردن",
+          "en": "to think"
+        },
+        "id_ref": "verb_denken"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

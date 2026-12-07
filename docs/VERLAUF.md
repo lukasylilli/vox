@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-07 (deck ③ — دور ۸)** — +۳۰ کارت با Duden (einfallen ۷ کارت، vergeben ۵ …)؛ انتقال deck: passieren (`_2`)، dienen (`_2`)؛ entfallen: کارت deck = معنی Dativ؛ ۲۲ ارجاع؛ کارت جمله‌ی entgegenkommen با معنی deck هماهنگ شد. raten و nützen: Duden باز نشد.
 - **2026-12-07 (deck ③ — دور ۷)** — +۱۶ کارت با Duden؛ انتقال deck برای versprechen (`_2`)، wegnehmen (`_2`)، wünschen (`_3`)؛ folgen فقط الگوی Dativ روی کارت اصلی ماند (auf/aus به کارت‌های ۳ و ۴)؛ ارجاع‌ها به معنی درست.
 - **2026-12-07 (deck ③ — دور ۶)** — +۱۷ کارت با Duden؛ انتقال deck برای nennen (`_2`)، präsentieren (`_2`)، vermitteln (`_4`)؛ ارجاع‌ها به معنی درست؛ schulden و verheimlichen ok.
 - **2026-12-07 (deck ③ — دور ۵)** — +۲۰ کارت با Duden (borgen، bringen ۸ کارت، entziehen، erlauben، erleichtern، gestatten، leihen، liefern، mitteilen)؛ ermöglichen ok؛ ارجاع chauffieren ⇒ `verb_bringen_2`.

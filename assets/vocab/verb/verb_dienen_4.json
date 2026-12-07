@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "verb_dienen_4",
+  "wort": "dienen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به‌عنوان چیزی) به کار رفتن",
+      "کاربرد داشتن"
+    ],
+    "en": [
+      "to serve as",
+      "to be used as"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈdiːnən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Das alte Schloss dient heute als Museum.",
+      "uebersetzung": {
+        "fa": "قلعه‌ی قدیمی امروز به‌عنوان موزه به کار می‌رود.",
+        "en": "The old castle now serves as a museum."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Keller dient uns im Winter zur Lagerung der Fahrräder.",
+      "uebersetzung": {
+        "fa": "زیرزمین در زمستان برای نگهداری دوچرخه‌ها به کار ما می‌آید.",
+        "en": "In winter the cellar is used for storing our bikes."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "uns"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "als + Nom dienen",
+        "bedeutung": "einen bestimmten Zweck erfüllen",
+        "beispiel": "Die Kiste dient als Tisch.",
+        "uebersetzung": {
+          "fa": "این جعبه به‌عنوان میز به کار می‌رود.",
+          "en": "The box serves as a table."
+        }
+      },
+      {
+        "muster": "zu + Dat dienen",
+        "bedeutung": "für einen Zweck verwendet werden",
+        "beispiel": "Wozu dient dieses Gerät?",
+        "uebersetzung": {
+          "fa": "این دستگاه به چه کاری می‌آید؟",
+          "en": "What is this device used for?"
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "dienen",
+      "praeteritum": "diente",
+      "partizip2": "gedient"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "diene",
+        "du": "dienst",
+        "er_sie_es": "dient",
+        "wir": "dienen",
+        "ihr": "dient",
+        "sie_Sie": "dienen"
+      },
+      "praeteritum": {
+        "ich": "diente",
+        "du": "dientest",
+        "er_sie_es": "diente",
+        "wir": "dienten",
+        "ihr": "dientet",
+        "sie_Sie": "dienten"
+      },
+      "konjunktiv1": {
+        "ich": "diene",
+        "du": "dienest",
+        "er_sie_es": "diene",
+        "wir": "dienen",
+        "ihr": "dienet",
+        "sie_Sie": "dienen"
+      },
+      "konjunktiv2": {
+        "ich": "diente",
+        "du": "dientest",
+        "er_sie_es": "diente",
+        "wir": "dienten",
+        "ihr": "dientet",
+        "sie_Sie": "dienten"
+      },
+      "imperativ": {
+        "du": "Diene!",
+        "ihr": "Dient!",
+        "Sie": "Dienen Sie!"
+      }
+    },
+    "partizip1": "dienend",
+    "nominalisierung": "der Dienst"
+  },
+  "wortnetz": {
+    "grundwort": "Dienst",
+    "woerter": [
+      {
+        "wort": "das Museum",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "موزه",
+          "en": "museum"
+        },
+        "id_ref": "nomen_museum"
+      },
+      {
+        "wort": "der Zweck",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "هدف",
+          "en": "purpose"
+        },
+        "id_ref": "nomen_zweck"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

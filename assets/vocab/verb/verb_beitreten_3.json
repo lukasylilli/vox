@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_beitreten_3",
+  "wort": "beitreten",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(با نظری) موافقت کردن"
+    ],
+    "en": [
+      "to agree with (an opinion)"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ˈbaɪ̯ˌtʁeːtn̩",
+  "anmerkung": "veraltet",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": "veraltet",
+  "ersatz": {
+    "wort": "zustimmen",
+    "wortart": "verb",
+    "uebersetzung": {
+      "fa": "موافقت کردن",
+      "en": "to agree"
+    },
+    "id_ref": "verb_zustimmen"
+  },
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Ich trete Ihrer Meinung bei.",
+      "uebersetzung": {
+        "fa": "با نظر شما موافقم.",
+        "en": "I agree with your opinion."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "Ihrer Meinung"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Versammlung trat dem Vorschlag des Vorsitzenden bei.",
+      "uebersetzung": {
+        "fa": "مجمع با پیشنهاد رئیس موافقت کرد.",
+        "en": "The assembly agreed with the chairman's proposal."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Vorschlag des Vorsitzenden"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "bei- (به) + treten (قدم گذاشتن)",
+    "en": "bei- (to) + treten (to step)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "einer Meinung beitreten (+ Dat)",
+        "bedeutung": "zustimmen (veraltet)",
+        "beispiel": "Wir treten dieser Ansicht bei.",
+        "uebersetzung": {
+          "fa": "با این دیدگاه موافقیم.",
+          "en": "We agree with this view."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "beitreten",
+      "praeteritum": "trat bei",
+      "partizip2": "beigetreten"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "trete bei",
+        "du": "trittst bei",
+        "er_sie_es": "tritt bei",
+        "wir": "treten bei",
+        "ihr": "tretet bei",
+        "sie_Sie": "treten bei"
+      },
+      "praeteritum": {
+        "ich": "trat bei",
+        "du": "tratest bei",
+        "er_sie_es": "trat bei",
+        "wir": "traten bei",
+        "ihr": "tratet bei",
+        "sie_Sie": "traten bei"
+      },
+      "konjunktiv1": {
+        "ich": "trete bei",
+        "du": "tretest bei",
+        "er_sie_es": "trete bei",
+        "wir": "treten bei",
+        "ihr": "tretet bei",
+        "sie_Sie": "treten bei"
+      },
+      "konjunktiv2": {
+        "ich": "träte bei",
+        "du": "trätest bei",
+        "er_sie_es": "träte bei",
+        "wir": "träten bei",
+        "ihr": "trätet bei",
+        "sie_Sie": "träten bei"
+      },
+      "imperativ": {
+        "du": "Tritt bei!",
+        "ihr": "Tretet bei!",
+        "Sie": "Treten Sie bei!"
+      }
+    },
+    "partizip1": "beitretend",
+    "nominalisierung": "der Beitritt"
+  },
+  "wortnetz": {
+    "grundwort": "treten",
+    "woerter": [
+      {
+        "wort": "die Meinung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نظر",
+          "en": "opinion"
+        },
+        "id_ref": "nomen_meinung"
+      },
+      {
+        "wort": "zustimmen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "موافقت کردن",
+          "en": "to agree (with)"
+        },
+        "id_ref": "verb_zustimmen"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

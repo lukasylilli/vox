@@ -1,0 +1,182 @@
+{
+  "schema": "3.0",
+  "id": "verb_vergeben_2",
+  "wort": "vergeben",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "واگذار کردن",
+      "(جایزه، شغل) دادن"
+    ],
+    "en": [
+      "to award",
+      "to allocate",
+      "to give out"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Arbeit"
+  ],
+  "ipa": "fɛɐ̯ˈɡeːbn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Firma vergibt drei neue Stellen.",
+      "uebersetzung": {
+        "fa": "شرکت سه شغل تازه واگذار می‌کند.",
+        "en": "The company is filling three new positions."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "drei neue Stellen"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Auftrag für den Neubau wurde an eine Firma aus Wien vergeben.",
+      "uebersetzung": {
+        "fa": "قرارداد ساختمان تازه به یک شرکت وینی واگذار شد.",
+        "en": "The contract for the new building was awarded to a company from Vienna."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- (پیشوند) + geben (دادن)",
+    "en": "ver- (prefix) + geben (to give)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas an + Akk vergeben",
+        "bedeutung": "übertragen, überlassen",
+        "beispiel": "Der Preis wird an die beste Schülerin vergeben.",
+        "uebersetzung": {
+          "fa": "جایزه به بهترین دانش‌آموز داده می‌شود.",
+          "en": "The prize is awarded to the best pupil."
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "vergeben",
+      "praeteritum": "vergab",
+      "partizip2": "vergeben"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "vergebe",
+        "du": "vergibst",
+        "er_sie_es": "vergibt",
+        "wir": "vergeben",
+        "ihr": "vergebt",
+        "sie_Sie": "vergeben"
+      },
+      "praeteritum": {
+        "ich": "vergab",
+        "du": "vergabst",
+        "er_sie_es": "vergab",
+        "wir": "vergaben",
+        "ihr": "vergabt",
+        "sie_Sie": "vergaben"
+      },
+      "konjunktiv1": {
+        "ich": "vergebe",
+        "du": "vergebest",
+        "er_sie_es": "vergebe",
+        "wir": "vergeben",
+        "ihr": "vergebet",
+        "sie_Sie": "vergeben"
+      },
+      "konjunktiv2": {
+        "ich": "vergäbe",
+        "du": "vergäbest",
+        "er_sie_es": "vergäbe",
+        "wir": "vergäben",
+        "ihr": "vergäbet",
+        "sie_Sie": "vergäben"
+      },
+      "imperativ": {
+        "du": "Vergib!",
+        "ihr": "Vergebt!",
+        "Sie": "Vergeben Sie!"
+      }
+    },
+    "partizip1": "vergebend",
+    "nominalisierung": "die Vergebung"
+  },
+  "wortnetz": {
+    "grundwort": "geben",
+    "woerter": [
+      {
+        "wort": "der Vertrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "id_ref": "nomen_vertrag"
+      },
+      {
+        "wort": "der Termin",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "وقت (ملاقات)",
+          "en": "appointment"
+        },
+        "id_ref": "nomen_termin"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

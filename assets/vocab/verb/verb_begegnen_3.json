@@ -1,0 +1,186 @@
+{
+  "schema": "3.0",
+  "id": "verb_begegnen_3",
+  "wort": "begegnen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(با کسی) رفتار کردن",
+      "(با مشکلی) مقابله کردن"
+    ],
+    "en": [
+      "to treat (sb)",
+      "to meet (with)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "bəˈɡeːɡnən",
+  "anmerkung": "gehoben",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Sie begegnet allen freundlich.",
+      "uebersetzung": {
+        "fa": "او با همه دوستانه رفتار می‌کند.",
+        "en": "She treats everyone kindly."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "allen"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Regierung will der Krise mit neuen Gesetzen begegnen.",
+      "uebersetzung": {
+        "fa": "دولت می‌خواهد با قوانین تازه با بحران مقابله کند.",
+        "en": "The government wants to tackle the crisis with new laws."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "der Krise"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "از gegen (روبه‌رو) — be- + gegnen",
+    "en": "from gegen (against) — be- + gegnen"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "jemandem/einer Sache (Dat) mit + Dat begegnen",
+        "bedeutung": "sich gegenüber jemandem verhalten; einer Sache entgegentreten",
+        "beispiel": "Man begegnete ihm mit Spott.",
+        "uebersetzung": {
+          "fa": "با او با تمسخر رفتار کردند.",
+          "en": "He was met with mockery."
+        },
+        "frage_sache": "womit",
+        "frage_person": null,
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "begegnen",
+      "praeteritum": "begegnete",
+      "partizip2": "begegnet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "begegne",
+        "du": "begegnest",
+        "er_sie_es": "begegnet",
+        "wir": "begegnen",
+        "ihr": "begegnet",
+        "sie_Sie": "begegnen"
+      },
+      "praeteritum": {
+        "ich": "begegnete",
+        "du": "begegnetest",
+        "er_sie_es": "begegnete",
+        "wir": "begegneten",
+        "ihr": "begegnetet",
+        "sie_Sie": "begegneten"
+      },
+      "konjunktiv1": {
+        "ich": "begegne",
+        "du": "begegnest",
+        "er_sie_es": "begegne",
+        "wir": "begegnen",
+        "ihr": "begegnet",
+        "sie_Sie": "begegnen"
+      },
+      "konjunktiv2": {
+        "ich": "begegnete",
+        "du": "begegnetest",
+        "er_sie_es": "begegnete",
+        "wir": "begegneten",
+        "ihr": "begegnetet",
+        "sie_Sie": "begegneten"
+      },
+      "imperativ": {
+        "du": "Begegne!",
+        "ihr": "Begegnet!",
+        "Sie": "Begegnen Sie!"
+      }
+    },
+    "partizip1": "begegnend",
+    "nominalisierung": "die Begegnung"
+  },
+  "wortnetz": {
+    "grundwort": "gegen",
+    "woerter": [
+      {
+        "wort": "freundlich",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مهربان، خوش‌برخورد",
+          "en": "friendly"
+        },
+        "id_ref": "adjektiv_freundlich"
+      },
+      {
+        "wort": "der Spott",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "تمسخر؛ ریشخند",
+          "en": "mockery"
+        },
+        "id_ref": "nomen_spott"
+      },
+      {
+        "wort": "höflich",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مؤدب",
+          "en": "polite"
+        },
+        "id_ref": "adjektiv_hoeflich"
+      },
+      {
+        "wort": "die Krise",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "بحران",
+          "en": "crisis"
+        },
+        "id_ref": "nomen_krise"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

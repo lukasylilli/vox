@@ -5,23 +5,20 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "اتفاق افتادن",
-      "عبور کردن (از مرز، از جایی)",
-      "از صافی رد کردن"
+      "عبور کردن (از)",
+      "رد شدن (از مرز)"
     ],
     "en": [
-      "to happen",
-      "to pass (through)",
-      "to strain (food)"
+      "to pass",
+      "to cross"
     ]
   },
-  "niveau": "A2",
+  "niveau": "B2",
   "themen": [
-    "Alltag",
     "Reisen"
   ],
   "ipa": "paˈsiːʁən",
-  "anmerkung": "«geschehen» mit sein (Was ist passiert?); «überqueren / durch ein Sieb streichen» mit haben (Wir haben die Grenze passiert).",
+  "anmerkung": null,
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -29,63 +26,32 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Was ist passiert?",
+      "satz": "Der Zug passiert die Grenze.",
       "uebersetzung": {
-        "fa": "چه اتفاقی افتاد؟",
-        "en": "What happened?"
+        "fa": "قطار از مرز عبور می‌کند.",
+        "en": "The train crosses the border."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Grenze"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Ich hoffe, dass dir auf der Reise nichts passiert ist.",
+      "niveau": "B2",
+      "satz": "Erst nach langer Kontrolle durften wir den Checkpoint passieren.",
       "uebersetzung": {
-        "fa": "امیدوارم در سفر اتفاقی برایت نیفتاده باشد.",
-        "en": "I hope nothing happened to you on the journey."
-      }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Was ist dir passiert?",
-      "uebersetzung": {
-        "fa": "چه اتفاقی برایت افتاد؟",
-        "en": "What happened to you?"
+        "fa": "فقط پس از بازرسی طولانی اجازه یافتیم از ایست بازرسی رد شویم.",
+        "en": "Only after a long check were we allowed to pass the checkpoint."
       },
-      "quelle": "dativ_akkusativ"
-    }
-  ],
-  "deck_hinweise": [
-    {
-      "text": {
-        "fa": "با فعل کمکی sein.",
-        "en": "With the auxiliary sein."
-      },
-      "quelle": "dativ_akkusativ",
-      "muster": "jdm. passieren + Dat"
-    }
-  ],
-  "kasus_karte": {
-    "typ": "dativ",
-    "fragen": [
-      "wem"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "geschehen",
-      "uebersetzung": {
-        "fa": "رخ دادن",
-        "en": "to happen"
-      }
-    },
-    {
-      "wort": "vorkommen",
-      "uebersetzung": {
-        "fa": "پیش آمدن",
-        "en": "to occur"
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Checkpoint"
+        ]
       }
     }
   ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -96,16 +62,16 @@
     "trennbar": false,
     "regelmaessig": true,
     "modalverb": false,
-    "hilfsverb": "sein",
+    "hilfsverb": "haben",
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "jdm. passieren + Dat",
-        "bedeutung": "jemandem zustoßen",
-        "beispiel": "Mir ist ein Fehler passiert.",
+        "muster": "etwas passieren (+ Akk)",
+        "bedeutung": "überqueren, durchfahren",
+        "beispiel": "Das Schiff passiert die Brücke.",
         "uebersetzung": {
-          "fa": "اشتباهی از من سر زد.",
-          "en": "I made a mistake."
+          "fa": "کشتی از زیر پل عبور می‌کند.",
+          "en": "The ship passes the bridge."
         }
       }
     ],
@@ -150,7 +116,8 @@
       "imperativ": null
     },
     "partizip1": "passierend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -166,44 +133,44 @@
         "id_ref": "nomen_unfall"
       },
       {
-        "wort": "geschehen",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "رخ دادن",
-          "en": "to happen"
+          "fa": "دقیق",
+          "en": "exact, precise"
         },
-        "id_ref": "verb_geschehen"
+        "id_ref": "adjektiv_genau"
       },
       {
-        "wort": "die Grenze",
+        "wort": "die Hand",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "مرز",
-          "en": "border"
+          "fa": "دست",
+          "en": "hand"
         },
-        "id_ref": "nomen_grenze"
+        "id_ref": "nomen_hand"
       },
       {
-        "wort": "vorkommen",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "پیش آمدن",
-          "en": "to occur"
+          "fa": "خوشایند",
+          "en": "pleasant"
         },
-        "id_ref": "verb_vorkommen"
+        "id_ref": "adjektiv_angenehm"
       },
       {
-        "wort": "der Pass",
+        "wort": "die Geduld",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "گذرنامه، گردنه",
-          "en": "passport, pass"
+          "fa": "صبر",
+          "en": "patience"
         },
-        "id_ref": "nomen_pass"
+        "id_ref": "nomen_geduld"
       }
     ]
   },

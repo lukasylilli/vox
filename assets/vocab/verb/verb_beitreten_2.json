@@ -1,0 +1,182 @@
+{
+  "schema": "3.0",
+  "id": "verb_beitreten_2",
+  "wort": "beitreten",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به دعوای حقوقی) پیوستن"
+    ],
+    "en": [
+      "to join (proceedings)",
+      "to intervene"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Recht"
+  ],
+  "ipa": "ˈbaɪ̯ˌtʁeːtn̩",
+  "anmerkung": "Rechtssprache",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Stadt tritt dem Verfahren bei.",
+      "uebersetzung": {
+        "fa": "شهرداری به این دعوا می‌پیوندد.",
+        "en": "The city is joining the proceedings."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Verfahren"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Mehrere Geschädigte sind dem Prozess als Nebenkläger beigetreten.",
+      "uebersetzung": {
+        "fa": "چند آسیب‌دیده به‌عنوان شاکی فرعی به دادرسی پیوستند.",
+        "en": "Several injured parties joined the trial as joint plaintiffs."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Prozess"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "bei- (به) + treten (قدم گذاشتن)",
+    "en": "bei- (to) + treten (to step)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "einem Verfahren beitreten (+ Dat)",
+        "bedeutung": "als Beteiligter in ein laufendes Verfahren eintreten",
+        "beispiel": "Der Verband trat der Klage bei.",
+        "uebersetzung": {
+          "fa": "اتحادیه به شکایت پیوست.",
+          "en": "The association joined the lawsuit."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "beitreten",
+      "praeteritum": "trat bei",
+      "partizip2": "beigetreten"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "trete bei",
+        "du": "trittst bei",
+        "er_sie_es": "tritt bei",
+        "wir": "treten bei",
+        "ihr": "tretet bei",
+        "sie_Sie": "treten bei"
+      },
+      "praeteritum": {
+        "ich": "trat bei",
+        "du": "tratest bei",
+        "er_sie_es": "trat bei",
+        "wir": "traten bei",
+        "ihr": "tratet bei",
+        "sie_Sie": "traten bei"
+      },
+      "konjunktiv1": {
+        "ich": "trete bei",
+        "du": "tretest bei",
+        "er_sie_es": "trete bei",
+        "wir": "treten bei",
+        "ihr": "tretet bei",
+        "sie_Sie": "treten bei"
+      },
+      "konjunktiv2": {
+        "ich": "träte bei",
+        "du": "trätest bei",
+        "er_sie_es": "träte bei",
+        "wir": "träten bei",
+        "ihr": "trätet bei",
+        "sie_Sie": "träten bei"
+      },
+      "imperativ": {
+        "du": "Tritt bei!",
+        "ihr": "Tretet bei!",
+        "Sie": "Treten Sie bei!"
+      }
+    },
+    "partizip1": "beitretend",
+    "nominalisierung": "der Beitritt"
+  },
+  "wortnetz": {
+    "grundwort": "treten",
+    "woerter": [
+      {
+        "wort": "der Vertrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "id_ref": "nomen_vertrag"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
+      },
+      {
+        "wort": "die Geduld",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "صبر",
+          "en": "patience"
+        },
+        "id_ref": "nomen_geduld"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
