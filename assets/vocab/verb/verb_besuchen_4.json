@@ -1,0 +1,193 @@
+{
+  "schema": "3.0",
+  "id": "verb_besuchen_4",
+  "wort": "besuchen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "به (مدرسه/دانشگاه) رفتن",
+      "تحصیل کردن در"
+    ],
+    "en": [
+      "to attend (school, university)",
+      "to go to (school)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Bildung"
+  ],
+  "ipa": "bəˈzuːxn̩",
+  "anmerkung": null,
+  "berufe": [
+    "kinder_bildung"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Mein Sohn besucht den Kindergarten.",
+      "uebersetzung": {
+        "fa": "پسرم به مهدکودک می‌رود.",
+        "en": "My son goes to kindergarten."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Kindergarten"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nachdem sie das Gymnasium besucht hatte, studierte sie Medizin in Wien.",
+      "uebersetzung": {
+        "fa": "او پس از دبیرستان، در وین پزشکی خواند.",
+        "en": "After attending grammar school, she studied medicine in Vienna."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Gymnasium"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند) + suchen (جستن)",
+    "en": "be- (prefix) + suchen (to seek)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas besuchen (+ Akk)",
+        "bedeutung": "an einer Schule oder Bildungseinrichtung eine Ausbildung machen",
+        "beispiel": "Er besucht die dritte Klasse.",
+        "uebersetzung": {
+          "fa": "او کلاس سوم است.",
+          "en": "He is in third grade."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "besuchen",
+      "praeteritum": "besuchte",
+      "partizip2": "besucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "besuche",
+        "du": "besuchst",
+        "er_sie_es": "besucht",
+        "wir": "besuchen",
+        "ihr": "besucht",
+        "sie_Sie": "besuchen"
+      },
+      "praeteritum": {
+        "ich": "besuchte",
+        "du": "besuchtest",
+        "er_sie_es": "besuchte",
+        "wir": "besuchten",
+        "ihr": "besuchtet",
+        "sie_Sie": "besuchten"
+      },
+      "konjunktiv1": {
+        "ich": "besuche",
+        "du": "besuchest",
+        "er_sie_es": "besuche",
+        "wir": "besuchen",
+        "ihr": "besuchet",
+        "sie_Sie": "besuchen"
+      },
+      "konjunktiv2": {
+        "ich": "besuchte",
+        "du": "besuchtest",
+        "er_sie_es": "besuchte",
+        "wir": "besuchten",
+        "ihr": "besuchtet",
+        "sie_Sie": "besuchten"
+      },
+      "imperativ": {
+        "du": "Besuch!",
+        "ihr": "Besucht!",
+        "Sie": "Besuchen Sie!"
+      }
+    },
+    "partizip1": "besuchend",
+    "nominalisierung": "der Besuch",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "suchen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": "suchen",
+    "woerter": [
+      {
+        "wort": "die Schule",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مدرسه",
+          "en": "school"
+        },
+        "id_ref": "nomen_schule"
+      },
+      {
+        "wort": "der Kurs",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دوره",
+          "en": "course"
+        },
+        "id_ref": "nomen_kurs"
+      },
+      {
+        "wort": "studieren",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تحصیل کردن (در دانشگاه)",
+          "en": "to study"
+        },
+        "id_ref": "verb_studieren"
+      },
+      {
+        "wort": "der Besuch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دیدار",
+          "en": "visit"
+        },
+        "id_ref": "nomen_besuch"
+      },
+      {
+        "wort": "teilnehmen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "شرکت کردن",
+          "en": "to take part"
+        },
+        "id_ref": "verb_teilnehmen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,192 @@
+{
+  "schema": "3.0",
+  "id": "verb_guttun",
+  "wort": "guttun",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "حال کسی را خوب کردن",
+      "برای کسی خوب بودن"
+    ],
+    "en": [
+      "to do (sb) good"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gesundheit",
+    "Gefühle"
+  ],
+  "ipa": "ˈɡuːtˌtuːn",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Tee tut mir gut.",
+      "uebersetzung": {
+        "fa": "این چای حالم را خوب می‌کند.",
+        "en": "The tea does me good."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die frische Bergluft hat den Patienten nach der Operation sichtlich gutgetan.",
+      "uebersetzung": {
+        "fa": "هوای تازه‌ی کوهستان پس از عمل به‌وضوح حال بیماران را خوب کرد.",
+        "en": "The fresh mountain air clearly did the patients good after the operation."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "den Patienten"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "gut (خوب) + tun (کردن)",
+    "en": "gut (good) + tun (to do)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "guttun + Dat",
+        "bedeutung": "jemandem eine gute Wirkung haben",
+        "beispiel": "Ein Urlaub würde dir guttun.",
+        "uebersetzung": {
+          "fa": "یک تعطیلات حالت را خوب می‌کند.",
+          "en": "A holiday would do you good."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "guttun",
+      "praeteritum": "tat gut",
+      "partizip2": "gutgetan"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "tue gut",
+        "du": "tust gut",
+        "er_sie_es": "tut gut",
+        "wir": "tun gut",
+        "ihr": "tut gut",
+        "sie_Sie": "tun gut"
+      },
+      "praeteritum": {
+        "ich": "tat gut",
+        "du": "tatest gut",
+        "er_sie_es": "tat gut",
+        "wir": "taten gut",
+        "ihr": "tatet gut",
+        "sie_Sie": "taten gut"
+      },
+      "konjunktiv1": {
+        "ich": "tue gut",
+        "du": "tuest gut",
+        "er_sie_es": "tue gut",
+        "wir": "tuen gut",
+        "ihr": "tuet gut",
+        "sie_Sie": "tuen gut"
+      },
+      "konjunktiv2": {
+        "ich": "täte gut",
+        "du": "tätest gut",
+        "er_sie_es": "täte gut",
+        "wir": "täten gut",
+        "ihr": "tätet gut",
+        "sie_Sie": "täten gut"
+      },
+      "imperativ": {
+        "du": "Tu gut!",
+        "ihr": "Tut gut!",
+        "Sie": "Tun Sie gut!"
+      }
+    },
+    "partizip1": "guttuend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "gut",
+      "grundverb": "tun",
+      "wechselpraefix": false
+    },
+    "verbklasse": "unregelmaessig",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": "tun",
+    "woerter": [
+      {
+        "wort": "tun",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "انجام دادن، کردن",
+          "en": "to do"
+        },
+        "id_ref": "verb_tun"
+      },
+      {
+        "wort": "gut",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "id_ref": "adjektiv_gut"
+      },
+      {
+        "wort": "die Gesundheit",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سلامتی",
+          "en": "health"
+        },
+        "id_ref": "nomen_gesundheit"
+      },
+      {
+        "wort": "die Erholung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "استراحت",
+          "en": "rest"
+        },
+        "id_ref": "nomen_erholung"
+      },
+      {
+        "wort": "schaden",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آسیب رساندن",
+          "en": "to harm"
+        },
+        "id_ref": "verb_schaden"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

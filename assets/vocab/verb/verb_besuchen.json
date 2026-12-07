@@ -1,0 +1,204 @@
+{
+  "schema": "3.0",
+  "id": "verb_besuchen",
+  "wort": "besuchen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "دیدن کردن (از کسی)",
+      "به دیدن کسی رفتن",
+      "ملاقات کردن"
+    ],
+    "en": [
+      "to visit (sb)",
+      "to go and see"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Familie",
+    "Freizeit"
+  ],
+  "ipa": "bəˈzuːxn̩",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Wir besuchen am Sonntag unsere Oma.",
+      "uebersetzung": {
+        "fa": "یکشنبه به دیدن مادربزرگمان می‌رویم.",
+        "en": "We are visiting our grandma on Sunday."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "unsere Oma"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Pflegerin besucht ihre Patienten zweimal pro Woche zu Hause.",
+      "uebersetzung": {
+        "fa": "پرستار هفته‌ای دو بار بیمارانش را در خانه ویزیت می‌کند.",
+        "en": "The nurse visits her patients at home twice a week."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihre Patienten"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "خطای رایج: «*ich besuche dir» ❌. درست: ich besuche dich (Akkusativ).",
+        "en": "Common mistake: '*ich besuche dir' ❌. Correct: ich besuche dich (accusative)."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "jemanden besuchen (+ Akk)"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند) + suchen (جستن)",
+    "en": "be- (prefix) + suchen (to seek)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden besuchen (+ Akk)",
+        "bedeutung": "jemanden aufsuchen und Zeit bei ihm verbringen",
+        "beispiel": "Ich besuche dich am Wochenende.",
+        "uebersetzung": {
+          "fa": "آخر هفته به دیدنت می‌آیم.",
+          "en": "I'll visit you at the weekend."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "besuchen",
+      "praeteritum": "besuchte",
+      "partizip2": "besucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "besuche",
+        "du": "besuchst",
+        "er_sie_es": "besucht",
+        "wir": "besuchen",
+        "ihr": "besucht",
+        "sie_Sie": "besuchen"
+      },
+      "praeteritum": {
+        "ich": "besuchte",
+        "du": "besuchtest",
+        "er_sie_es": "besuchte",
+        "wir": "besuchten",
+        "ihr": "besuchtet",
+        "sie_Sie": "besuchten"
+      },
+      "konjunktiv1": {
+        "ich": "besuche",
+        "du": "besuchest",
+        "er_sie_es": "besuche",
+        "wir": "besuchen",
+        "ihr": "besuchet",
+        "sie_Sie": "besuchen"
+      },
+      "konjunktiv2": {
+        "ich": "besuchte",
+        "du": "besuchtest",
+        "er_sie_es": "besuchte",
+        "wir": "besuchten",
+        "ihr": "besuchtet",
+        "sie_Sie": "besuchten"
+      },
+      "imperativ": {
+        "du": "Besuch!",
+        "ihr": "Besucht!",
+        "Sie": "Besuchen Sie!"
+      }
+    },
+    "partizip1": "besuchend",
+    "nominalisierung": "der Besuch",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "suchen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": "suchen",
+    "woerter": [
+      {
+        "wort": "der Besuch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دیدار",
+          "en": "visit"
+        },
+        "id_ref": "nomen_besuch"
+      },
+      {
+        "wort": "der Besucher",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بازدیدکننده",
+          "en": "visitor"
+        },
+        "id_ref": "nomen_besucher"
+      },
+      {
+        "wort": "treffen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دیدن، ملاقات کردن",
+          "en": "to meet"
+        },
+        "id_ref": "verb_treffen"
+      },
+      {
+        "wort": "suchen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "جست‌وجو کردن",
+          "en": "to look for"
+        },
+        "id_ref": "verb_suchen"
+      },
+      {
+        "wort": "das Dorf",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "روستا",
+          "en": "village"
+        },
+        "id_ref": "nomen_dorf"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

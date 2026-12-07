@@ -1,0 +1,202 @@
+{
+  "schema": "3.0",
+  "id": "verb_gelingen",
+  "wort": "gelingen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "موفق شدن (در کاری)",
+      "خوب از آب درآمدن"
+    ],
+    "en": [
+      "to succeed",
+      "to turn out well"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit",
+    "Alltag"
+  ],
+  "ipa": "ɡəˈlɪŋən",
+  "anmerkung": "Untrennbar: gelingt, gelang, ist gelungen. Meist 3. Person; die Person steht im Dativ.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das Foto ist dir gut gelungen.",
+      "uebersetzung": {
+        "fa": "عکس خیلی خوب از آب درآمده.",
+        "en": "Your photo turned out well."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dir"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Es ist den Forschern gelungen, das Virus genau zu untersuchen.",
+      "uebersetzung": {
+        "fa": "پژوهشگران موفق شدند ویروس را دقیق بررسی کنند.",
+        "en": "The researchers succeeded in examining the virus closely."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "den Forschern"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "با فعل کمکی sein. فاعل «کار/چیز» است، نه شخص؛ شخص در Dativ.",
+        "en": "With the auxiliary sein. The subject is the thing/task, not the person; the person is in the dative."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "jemandem gelingen (+ Dat)"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "misslingen",
+      "uebersetzung": {
+        "fa": "ناموفق بودن",
+        "en": "to fail"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemandem gelingen (+ Dat)",
+        "bedeutung": "durch jemandes Bemühung erfolgreich zustande kommen",
+        "beispiel": "Der Kuchen ist mir gut gelungen.",
+        "uebersetzung": {
+          "fa": "کیک خوب از آب درآمد.",
+          "en": "The cake turned out well for me."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "gelingen",
+      "praeteritum": "gelang",
+      "partizip2": "gelungen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gelinge",
+        "du": "gelingst",
+        "er_sie_es": "gelingt",
+        "wir": "gelingen",
+        "ihr": "gelingt",
+        "sie_Sie": "gelingen"
+      },
+      "praeteritum": {
+        "ich": "gelang",
+        "du": "gelangst",
+        "er_sie_es": "gelang",
+        "wir": "gelangen",
+        "ihr": "gelangt",
+        "sie_Sie": "gelangen"
+      },
+      "konjunktiv1": {
+        "ich": "gelinge",
+        "du": "gelingest",
+        "er_sie_es": "gelinge",
+        "wir": "gelingen",
+        "ihr": "gelinget",
+        "sie_Sie": "gelingen"
+      },
+      "konjunktiv2": {
+        "ich": "gelänge",
+        "du": "gelängest",
+        "er_sie_es": "gelänge",
+        "wir": "gelängen",
+        "ihr": "gelänget",
+        "sie_Sie": "gelängen"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "gelingend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "i-a-u",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "misslingen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "(کاری) ناموفق بودن، شکست خوردن، خراب شدن",
+          "en": "to fail, to go wrong"
+        },
+        "id_ref": "verb_misslingen"
+      },
+      {
+        "wort": "der Erfolg",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "موفقیت",
+          "en": "success"
+        },
+        "id_ref": "nomen_erfolg"
+      },
+      {
+        "wort": "erfolgreich",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "موفق",
+          "en": "successful"
+        },
+        "id_ref": "adjektiv_erfolgreich"
+      },
+      {
+        "wort": "klappen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جور شدن",
+          "en": "to work out"
+        },
+        "id_ref": "verb_klappen"
+      },
+      {
+        "wort": "helfen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کمک کردن",
+          "en": "to help"
+        },
+        "id_ref": "verb_helfen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_zusehen",
+  "wort": "zusehen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تماشا کردن",
+      "نگاه کردن"
+    ],
+    "en": [
+      "to watch",
+      "to look on"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Freizeit",
+    "Alltag"
+  ],
+  "ipa": "ˈt͡suːˌzeːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Kinder sehen dem Clown zu.",
+      "uebersetzung": {
+        "fa": "بچه‌ها دلقک را تماشا می‌کنند.",
+        "en": "The children are watching the clown."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Clown"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Wir konnten nur tatenlos zusehen, wie das alte Haus abbrannte.",
+      "uebersetzung": {
+        "fa": "فقط می‌توانستیم دست روی دست بگذاریم و ببینیم خانه‌ی قدیمی چطور می‌سوزد.",
+        "en": "We could only look on helplessly as the old house burned down."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "zu- (به سوی) + sehen (دیدن)",
+    "en": "zu- (towards) + sehen (to see)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "zusehen + Dat",
+        "bedeutung": "jemanden/etwas mit den Augen verfolgen",
+        "beispiel": "Die Leute sahen dem Feuerwerk zu.",
+        "uebersetzung": {
+          "fa": "مردم آتش‌بازی را تماشا کردند.",
+          "en": "People watched the fireworks."
+        }
+      },
+      {
+        "muster": "jemandem bei + Dat zusehen",
+        "bedeutung": "bei einer Tätigkeit zuschauen",
+        "beispiel": "Kann ich dir bei der Arbeit zusehen?",
+        "uebersetzung": {
+          "fa": "می‌توانم هنگام کار تماشایت کنم؟",
+          "en": "Can I watch you work?"
+        },
+        "frage_sache": "wobei",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "zusehen",
+      "praeteritum": "sah zu",
+      "partizip2": "zugesehen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "sehe zu",
+        "du": "siehst zu",
+        "er_sie_es": "sieht zu",
+        "wir": "sehen zu",
+        "ihr": "seht zu",
+        "sie_Sie": "sehen zu"
+      },
+      "praeteritum": {
+        "ich": "sah zu",
+        "du": "sahst zu",
+        "er_sie_es": "sah zu",
+        "wir": "sahen zu",
+        "ihr": "saht zu",
+        "sie_Sie": "sahen zu"
+      },
+      "konjunktiv1": {
+        "ich": "sehe zu",
+        "du": "sehest zu",
+        "er_sie_es": "sehe zu",
+        "wir": "sehen zu",
+        "ihr": "sehet zu",
+        "sie_Sie": "sehen zu"
+      },
+      "konjunktiv2": {
+        "ich": "sähe zu",
+        "du": "sähest zu",
+        "er_sie_es": "sähe zu",
+        "wir": "sähen zu",
+        "ihr": "sähet zu",
+        "sie_Sie": "sähen zu"
+      },
+      "imperativ": {
+        "du": "Sieh zu!",
+        "ihr": "Seht zu!",
+        "Sie": "Sehen Sie zu!"
+      }
+    },
+    "partizip1": "zusehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "zu",
+      "grundverb": "sehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": "sehen",
+    "woerter": [
+      {
+        "wort": "sehen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دیدن",
+          "en": "to see"
+        },
+        "id_ref": "verb_sehen"
+      },
+      {
+        "wort": "schauen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نگاه کردن",
+          "en": "to look"
+        },
+        "id_ref": "verb_schauen"
+      },
+      {
+        "wort": "der Zuschauer",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تماشاگر",
+          "en": "spectator"
+        },
+        "id_ref": "nomen_zuschauer"
+      },
+      {
+        "wort": "zuhören",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گوش دادن",
+          "en": "to listen"
+        },
+        "id_ref": "verb_zuhoeren"
+      },
+      {
+        "wort": "die Veranstaltung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رویداد",
+          "en": "event"
+        },
+        "id_ref": "nomen_veranstaltung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

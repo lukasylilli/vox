@@ -1,0 +1,191 @@
+{
+  "schema": "3.0",
+  "id": "verb_zustimmen",
+  "wort": "zustimmen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "موافقت کردن",
+      "تأیید کردن"
+    ],
+    "en": [
+      "to agree (with)",
+      "to approve (of)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Kommunikation",
+    "Arbeit"
+  ],
+  "ipa": "ˈt͡suːˌʃtɪmən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Alle stimmen dem Plan zu.",
+      "uebersetzung": {
+        "fa": "همه با برنامه موافق‌اند.",
+        "en": "Everyone agrees to the plan."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Plan"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach langer Diskussion hat der Gemeinderat dem neuen Bauprojekt zugestimmt.",
+      "uebersetzung": {
+        "fa": "پس از بحثی طولانی، شورای شهر با پروژه‌ی ساختمانی تازه موافقت کرد.",
+        "en": "After a long discussion, the town council approved the new building project."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem neuen Bauprojekt"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "zu- (به سوی) + stimmen (رأی دادن، درست بودن)",
+    "en": "zu- (towards) + stimmen (to vote, to be right)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "zustimmen + Dat",
+        "bedeutung": "jemandes Meinung teilen; etwas billigen",
+        "beispiel": "Ich stimme dir zu.",
+        "uebersetzung": {
+          "fa": "با تو موافقم.",
+          "en": "I agree with you."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "zustimmen",
+      "praeteritum": "stimmte zu",
+      "partizip2": "zugestimmt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "stimme zu",
+        "du": "stimmst zu",
+        "er_sie_es": "stimmt zu",
+        "wir": "stimmen zu",
+        "ihr": "stimmt zu",
+        "sie_Sie": "stimmen zu"
+      },
+      "praeteritum": {
+        "ich": "stimmte zu",
+        "du": "stimmtest zu",
+        "er_sie_es": "stimmte zu",
+        "wir": "stimmten zu",
+        "ihr": "stimmtet zu",
+        "sie_Sie": "stimmten zu"
+      },
+      "konjunktiv1": {
+        "ich": "stimme zu",
+        "du": "stimmest zu",
+        "er_sie_es": "stimme zu",
+        "wir": "stimmen zu",
+        "ihr": "stimmet zu",
+        "sie_Sie": "stimmen zu"
+      },
+      "konjunktiv2": {
+        "ich": "stimmte zu",
+        "du": "stimmtest zu",
+        "er_sie_es": "stimmte zu",
+        "wir": "stimmten zu",
+        "ihr": "stimmtet zu",
+        "sie_Sie": "stimmten zu"
+      },
+      "imperativ": {
+        "du": "Stimm zu!",
+        "ihr": "Stimmt zu!",
+        "Sie": "Stimmen Sie zu!"
+      }
+    },
+    "partizip1": "zustimmend",
+    "nominalisierung": "die Zustimmung",
+    "praefix": {
+      "praefix": "zu",
+      "grundverb": "stimmen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": "stimmen",
+    "woerter": [
+      {
+        "wort": "stimmen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "درست بودن",
+          "en": "to be right"
+        },
+        "id_ref": "verb_stimmen"
+      },
+      {
+        "wort": "die Zustimmung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "موافقت",
+          "en": "approval"
+        },
+        "id_ref": "nomen_zustimmung"
+      },
+      {
+        "wort": "einverstanden",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "موافق، راضی",
+          "en": "agreed, in agreement"
+        },
+        "id_ref": "adjektiv_einverstanden"
+      },
+      {
+        "wort": "die Meinung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نظر",
+          "en": "opinion"
+        },
+        "id_ref": "nomen_meinung"
+      },
+      {
+        "wort": "der Widerspruch",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مخالفت",
+          "en": "objection"
+        },
+        "id_ref": "nomen_widerspruch"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

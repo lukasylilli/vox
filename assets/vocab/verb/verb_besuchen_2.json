@@ -1,0 +1,191 @@
+{
+  "schema": "3.0",
+  "id": "verb_besuchen_2",
+  "wort": "besuchen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "بازدید کردن (از جایی)",
+      "رفتن به (شهر، موزه)"
+    ],
+    "en": [
+      "to visit (a place)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Reisen",
+    "Freizeit"
+  ],
+  "ipa": "bəˈzuːxn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Morgen besuchen wir das Museum.",
+      "uebersetzung": {
+        "fa": "فردا از موزه بازدید می‌کنیم.",
+        "en": "Tomorrow we're visiting the museum."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Museum"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Jedes Jahr besuchen Millionen Touristen die historische Altstadt.",
+      "uebersetzung": {
+        "fa": "هر سال میلیون‌ها گردشگر از بافت تاریخی شهر بازدید می‌کنند.",
+        "en": "Every year millions of tourists visit the historic old town."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die historische Altstadt"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند) + suchen (جستن)",
+    "en": "be- (prefix) + suchen (to seek)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas besuchen (+ Akk)",
+        "bedeutung": "einen Ort zu einem bestimmten Zweck aufsuchen",
+        "beispiel": "Im Sommer besuchen wir den Zoo.",
+        "uebersetzung": {
+          "fa": "تابستان به باغ وحش می‌رویم.",
+          "en": "In summer we're going to the zoo."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "besuchen",
+      "praeteritum": "besuchte",
+      "partizip2": "besucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "besuche",
+        "du": "besuchst",
+        "er_sie_es": "besucht",
+        "wir": "besuchen",
+        "ihr": "besucht",
+        "sie_Sie": "besuchen"
+      },
+      "praeteritum": {
+        "ich": "besuchte",
+        "du": "besuchtest",
+        "er_sie_es": "besuchte",
+        "wir": "besuchten",
+        "ihr": "besuchtet",
+        "sie_Sie": "besuchten"
+      },
+      "konjunktiv1": {
+        "ich": "besuche",
+        "du": "besuchest",
+        "er_sie_es": "besuche",
+        "wir": "besuchen",
+        "ihr": "besuchet",
+        "sie_Sie": "besuchen"
+      },
+      "konjunktiv2": {
+        "ich": "besuchte",
+        "du": "besuchtest",
+        "er_sie_es": "besuchte",
+        "wir": "besuchten",
+        "ihr": "besuchtet",
+        "sie_Sie": "besuchten"
+      },
+      "imperativ": {
+        "du": "Besuch!",
+        "ihr": "Besucht!",
+        "Sie": "Besuchen Sie!"
+      }
+    },
+    "partizip1": "besuchend",
+    "nominalisierung": "der Besuch",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "suchen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": "suchen",
+    "woerter": [
+      {
+        "wort": "das Museum",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "موزه",
+          "en": "museum"
+        },
+        "id_ref": "nomen_museum"
+      },
+      {
+        "wort": "die Stadt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شهر",
+          "en": "city"
+        },
+        "id_ref": "nomen_stadt"
+      },
+      {
+        "wort": "die Ausstellung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نمایشگاه",
+          "en": "exhibition"
+        },
+        "id_ref": "nomen_ausstellung"
+      },
+      {
+        "wort": "der Besucher",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بازدیدکننده",
+          "en": "visitor"
+        },
+        "id_ref": "nomen_besucher"
+      },
+      {
+        "wort": "der Besuch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دیدار",
+          "en": "visit"
+        },
+        "id_ref": "nomen_besuch"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,210 @@
+{
+  "schema": "3.0",
+  "id": "verb_anrufen_3",
+  "wort": "anrufen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تلفن زدن",
+      "زنگ زدن (به کسی)"
+    ],
+    "en": [
+      "to call",
+      "to phone"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Kommunikation",
+    "Alltag"
+  ],
+  "ipa": "ˈanˌʁuːfn̩",
+  "anmerkung": "Standard: jemanden (Akk) anrufen; südwestdeutsch, schweizerisch umgangssprachlich auch mit Dativ.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Ruf mich bitte heute Abend an!",
+      "uebersetzung": {
+        "fa": "لطفاً امشب به من زنگ بزن!",
+        "en": "Please call me tonight!"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wenn das Fieber steigt, sollten Sie sofort den Hausarzt anrufen.",
+      "uebersetzung": {
+        "fa": "اگر تب بالا رفت، باید فوراً به پزشک خانواده زنگ بزنید.",
+        "en": "If the fever rises, you should call your family doctor immediately."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Hausarzt"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "خطای رایج: «*ich rufe dir an» ❌. درست: ich rufe dich an (Akkusativ).",
+        "en": "Common mistake: '*ich rufe dir an' ❌. Correct: ich rufe dich an (accusative)."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "jemanden anrufen (+ Akk)"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "telefonieren",
+      "uebersetzung": {
+        "fa": "تلفن زدن",
+        "en": "to phone"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (به سوی) + rufen (صدا زدن)",
+    "en": "an- (towards) + rufen (to call)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden anrufen (+ Akk)",
+        "bedeutung": "telefonisch Verbindung aufnehmen",
+        "beispiel": "Ich rufe dich morgen an.",
+        "uebersetzung": {
+          "fa": "فردا به تو زنگ می‌زنم.",
+          "en": "I'll call you tomorrow."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "anrufen",
+      "praeteritum": "rief an",
+      "partizip2": "angerufen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "rufe an",
+        "du": "rufst an",
+        "er_sie_es": "ruft an",
+        "wir": "rufen an",
+        "ihr": "ruft an",
+        "sie_Sie": "rufen an"
+      },
+      "praeteritum": {
+        "ich": "rief an",
+        "du": "riefst an",
+        "er_sie_es": "rief an",
+        "wir": "riefen an",
+        "ihr": "rieft an",
+        "sie_Sie": "riefen an"
+      },
+      "konjunktiv1": {
+        "ich": "rufe an",
+        "du": "rufest an",
+        "er_sie_es": "rufe an",
+        "wir": "rufen an",
+        "ihr": "rufet an",
+        "sie_Sie": "rufen an"
+      },
+      "konjunktiv2": {
+        "ich": "riefe an",
+        "du": "riefest an",
+        "er_sie_es": "riefe an",
+        "wir": "riefen an",
+        "ihr": "riefet an",
+        "sie_Sie": "riefen an"
+      },
+      "imperativ": {
+        "du": "Ruf an!",
+        "ihr": "Ruft an!",
+        "Sie": "Rufen Sie an!"
+      }
+    },
+    "partizip1": "anrufend",
+    "nominalisierung": "der Anruf",
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "rufen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "u-ie-u",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": "rufen",
+    "woerter": [
+      {
+        "wort": "der Anruf",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تماس تلفنی",
+          "en": "call"
+        },
+        "id_ref": "nomen_anruf"
+      },
+      {
+        "wort": "telefonieren",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تلفن زدن",
+          "en": "to phone"
+        },
+        "id_ref": "verb_telefonieren"
+      },
+      {
+        "wort": "das Telefon",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تلفن",
+          "en": "telephone"
+        },
+        "id_ref": "nomen_telefon"
+      },
+      {
+        "wort": "das Handy",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تلفن همراه",
+          "en": "mobile phone"
+        },
+        "id_ref": "nomen_handy"
+      },
+      {
+        "wort": "rufen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "صدا زدن",
+          "en": "to call"
+        },
+        "id_ref": "verb_rufen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

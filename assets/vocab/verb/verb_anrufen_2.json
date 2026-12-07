@@ -1,0 +1,195 @@
+{
+  "schema": "3.0",
+  "id": "verb_anrufen_2",
+  "wort": "anrufen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "متوسل شدن (به)",
+      "کمک خواستن (از خدا، دادگاه)"
+    ],
+    "en": [
+      "to appeal to",
+      "to invoke"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Recht",
+    "Religion"
+  ],
+  "ipa": "ˈanˌʁuːfn̩",
+  "anmerkung": "gehobener Stil; oft: Gott anrufen, ein Gericht anrufen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Familie will das Gericht anrufen.",
+      "uebersetzung": {
+        "fa": "خانواده می‌خواهد به دادگاه متوسل شود.",
+        "en": "The family wants to appeal to the court."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Gericht"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "In ihrer Not riefen die Menschen Gott um Hilfe an.",
+      "uebersetzung": {
+        "fa": "مردم در درماندگی‌شان از خدا کمک خواستند.",
+        "en": "In their distress the people called on God for help."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Gott"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (به سوی) + rufen (صدا زدن)",
+    "en": "an- (towards) + rufen (to call)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden um + Akk anrufen",
+        "bedeutung": "jemanden bitten, helfend einzugreifen",
+        "beispiel": "Die Gläubigen riefen Gott um Beistand an.",
+        "uebersetzung": {
+          "fa": "مؤمنان از خدا یاری خواستند.",
+          "en": "The believers called on God for support."
+        },
+        "frage_sache": "worum",
+        "frage_person": null,
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "anrufen",
+      "praeteritum": "rief an",
+      "partizip2": "angerufen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "rufe an",
+        "du": "rufst an",
+        "er_sie_es": "ruft an",
+        "wir": "rufen an",
+        "ihr": "ruft an",
+        "sie_Sie": "rufen an"
+      },
+      "praeteritum": {
+        "ich": "rief an",
+        "du": "riefst an",
+        "er_sie_es": "rief an",
+        "wir": "riefen an",
+        "ihr": "rieft an",
+        "sie_Sie": "riefen an"
+      },
+      "konjunktiv1": {
+        "ich": "rufe an",
+        "du": "rufest an",
+        "er_sie_es": "rufe an",
+        "wir": "rufen an",
+        "ihr": "rufet an",
+        "sie_Sie": "rufen an"
+      },
+      "konjunktiv2": {
+        "ich": "riefe an",
+        "du": "riefest an",
+        "er_sie_es": "riefe an",
+        "wir": "riefen an",
+        "ihr": "riefet an",
+        "sie_Sie": "riefen an"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "anrufend",
+    "nominalisierung": "der Anruf",
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "rufen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "u-ie-u",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": "rufen",
+    "woerter": [
+      {
+        "wort": "der Gott",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خدا",
+          "en": "God"
+        },
+        "id_ref": "nomen_gott"
+      },
+      {
+        "wort": "bitten",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خواهش کردن",
+          "en": "to ask (for)"
+        },
+        "id_ref": "verb_bitten"
+      },
+      {
+        "wort": "die Hilfe",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کمک",
+          "en": "help"
+        },
+        "id_ref": "nomen_hilfe"
+      },
+      {
+        "wort": "rufen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "صدا زدن",
+          "en": "to call"
+        },
+        "id_ref": "verb_rufen"
+      },
+      {
+        "wort": "helfen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کمک کردن",
+          "en": "to help"
+        },
+        "id_ref": "verb_helfen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

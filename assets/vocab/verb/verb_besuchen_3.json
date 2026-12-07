@@ -1,0 +1,192 @@
+{
+  "schema": "3.0",
+  "id": "verb_besuchen_3",
+  "wort": "besuchen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "رفتن به (کنسرت، کلاس)",
+      "شرکت کردن در"
+    ],
+    "en": [
+      "to attend",
+      "to go to (an event)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Freizeit",
+    "Kultur"
+  ],
+  "ipa": "bəˈzuːxn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Am Samstag besuchen wir ein Konzert.",
+      "uebersetzung": {
+        "fa": "شنبه به یک کنسرت می‌رویم.",
+        "en": "On Saturday we're going to a concert."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ein Konzert"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Neben der Arbeit besucht sie abends einen Deutschkurs an der Volkshochschule.",
+      "uebersetzung": {
+        "fa": "او در کنار کار، عصرها در یک کلاس آلمانی در آموزشگاه بزرگسالان شرکت می‌کند.",
+        "en": "Alongside her job she attends a German course at the adult education centre in the evenings."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen Deutschkurs"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند) + suchen (جستن)",
+    "en": "be- (prefix) + suchen (to seek)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas besuchen (+ Akk)",
+        "bedeutung": "als Zuschauer oder Zuhörer teilnehmen",
+        "beispiel": "Viele Studenten besuchen die Vorlesung.",
+        "uebersetzung": {
+          "fa": "دانشجویان زیادی در این درس شرکت می‌کنند.",
+          "en": "Many students attend the lecture."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "besuchen",
+      "praeteritum": "besuchte",
+      "partizip2": "besucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "besuche",
+        "du": "besuchst",
+        "er_sie_es": "besucht",
+        "wir": "besuchen",
+        "ihr": "besucht",
+        "sie_Sie": "besuchen"
+      },
+      "praeteritum": {
+        "ich": "besuchte",
+        "du": "besuchtest",
+        "er_sie_es": "besuchte",
+        "wir": "besuchten",
+        "ihr": "besuchtet",
+        "sie_Sie": "besuchten"
+      },
+      "konjunktiv1": {
+        "ich": "besuche",
+        "du": "besuchest",
+        "er_sie_es": "besuche",
+        "wir": "besuchen",
+        "ihr": "besuchet",
+        "sie_Sie": "besuchen"
+      },
+      "konjunktiv2": {
+        "ich": "besuchte",
+        "du": "besuchtest",
+        "er_sie_es": "besuchte",
+        "wir": "besuchten",
+        "ihr": "besuchtet",
+        "sie_Sie": "besuchten"
+      },
+      "imperativ": {
+        "du": "Besuch!",
+        "ihr": "Besucht!",
+        "Sie": "Besuchen Sie!"
+      }
+    },
+    "partizip1": "besuchend",
+    "nominalisierung": "der Besuch",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "suchen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": "suchen",
+    "woerter": [
+      {
+        "wort": "das Konzert",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کنسرت",
+          "en": "concert"
+        },
+        "id_ref": "nomen_konzert"
+      },
+      {
+        "wort": "der Kurs",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دوره",
+          "en": "course"
+        },
+        "id_ref": "nomen_kurs"
+      },
+      {
+        "wort": "die Veranstaltung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رویداد",
+          "en": "event"
+        },
+        "id_ref": "nomen_veranstaltung"
+      },
+      {
+        "wort": "teilnehmen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "شرکت کردن",
+          "en": "to take part"
+        },
+        "id_ref": "verb_teilnehmen"
+      },
+      {
+        "wort": "der Zuschauer",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تماشاگر",
+          "en": "spectator"
+        },
+        "id_ref": "nomen_zuschauer"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

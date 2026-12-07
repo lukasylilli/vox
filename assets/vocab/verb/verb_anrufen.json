@@ -1,0 +1,185 @@
+{
+  "schema": "3.0",
+  "id": "verb_anrufen",
+  "wort": "anrufen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "صدا زدن (کسی)",
+      "با صدا زدن متوجه خود کردن"
+    ],
+    "en": [
+      "to call out to",
+      "to hail"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ˈanˌʁuːfn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Wachmann ruft den Mann an.",
+      "uebersetzung": {
+        "fa": "نگهبان مرد را صدا می‌زند.",
+        "en": "The guard calls out to the man."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Mann"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Am Grenzübergang wurden wir von einem Soldaten angerufen und mussten stehen bleiben.",
+      "uebersetzung": {
+        "fa": "در گذرگاه مرزی سربازی ما را صدا زد و مجبور شدیم بایستیم.",
+        "en": "At the border crossing a soldier called out to us and we had to stop."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (به سوی) + rufen (صدا زدن)",
+    "en": "an- (towards) + rufen (to call)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden anrufen (+ Akk)",
+        "bedeutung": "jemanden durch Rufen auf sich aufmerksam machen",
+        "beispiel": "Die Polizistin rief den Radfahrer an.",
+        "uebersetzung": {
+          "fa": "مأمور پلیس دوچرخه‌سوار را صدا زد.",
+          "en": "The police officer called out to the cyclist."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "anrufen",
+      "praeteritum": "rief an",
+      "partizip2": "angerufen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "rufe an",
+        "du": "rufst an",
+        "er_sie_es": "ruft an",
+        "wir": "rufen an",
+        "ihr": "ruft an",
+        "sie_Sie": "rufen an"
+      },
+      "praeteritum": {
+        "ich": "rief an",
+        "du": "riefst an",
+        "er_sie_es": "rief an",
+        "wir": "riefen an",
+        "ihr": "rieft an",
+        "sie_Sie": "riefen an"
+      },
+      "konjunktiv1": {
+        "ich": "rufe an",
+        "du": "rufest an",
+        "er_sie_es": "rufe an",
+        "wir": "rufen an",
+        "ihr": "rufet an",
+        "sie_Sie": "rufen an"
+      },
+      "konjunktiv2": {
+        "ich": "riefe an",
+        "du": "riefest an",
+        "er_sie_es": "riefe an",
+        "wir": "riefen an",
+        "ihr": "riefet an",
+        "sie_Sie": "riefen an"
+      },
+      "imperativ": {
+        "du": "Ruf an!",
+        "ihr": "Ruft an!",
+        "Sie": "Rufen Sie an!"
+      }
+    },
+    "partizip1": "anrufend",
+    "nominalisierung": "der Anruf",
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "rufen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "u-ie-u",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": "rufen",
+    "woerter": [
+      {
+        "wort": "rufen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "صدا زدن",
+          "en": "to call"
+        },
+        "id_ref": "verb_rufen"
+      },
+      {
+        "wort": "schreien",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فریاد زدن",
+          "en": "to scream"
+        },
+        "id_ref": "verb_schreien"
+      },
+      {
+        "wort": "die Stimme",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "صدا",
+          "en": "voice"
+        },
+        "id_ref": "nomen_stimme"
+      },
+      {
+        "wort": "der Anruf",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تماس تلفنی",
+          "en": "call"
+        },
+        "id_ref": "nomen_anruf"
+      },
+      {
+        "wort": "bitten",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خواهش کردن",
+          "en": "to ask (for)"
+        },
+        "id_ref": "verb_bitten"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
