@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "verb_danken_2",
+  "wort": "danken",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "مدیون بودن"
+    ],
+    "en": [
+      "to owe (sth to sb)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Gefühle"
+  ],
+  "ipa": "ˈdaŋkn̩",
+  "anmerkung": "gehoben; üblicher: verdanken",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Ihrer Hilfe danke ich meinen Erfolg.",
+      "uebersetzung": {
+        "fa": "موفقیتم را مدیون کمک شما هستم.",
+        "en": "I owe my success to your help."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "Ihrer Hilfe"
+        ],
+        "akkusativ": [
+          "meinen Erfolg"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Stadt dankt ihren Reichtum dem Handel mit Salz.",
+      "uebersetzung": {
+        "fa": "این شهر ثروتش را مدیون تجارت نمک است.",
+        "en": "The town owes its wealth to the salt trade."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Handel mit Salz"
+        ],
+        "akkusativ": [
+          "ihren Reichtum"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "verwandt mit Dank (سپاس)",
+    "en": "related to Dank (thanks)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemandem etwas danken (+ Dat + Akk)",
+        "bedeutung": "jemandem etwas verdanken",
+        "beispiel": "Diesem Arzt dankt sie ihr Leben.",
+        "uebersetzung": {
+          "fa": "او زندگی‌اش را مدیون این پزشک است.",
+          "en": "She owes her life to this doctor."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "danken",
+      "praeteritum": "dankte",
+      "partizip2": "gedankt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "danke",
+        "du": "dankst",
+        "er_sie_es": "dankt",
+        "wir": "danken",
+        "ihr": "dankt",
+        "sie_Sie": "danken"
+      },
+      "praeteritum": {
+        "ich": "dankte",
+        "du": "danktest",
+        "er_sie_es": "dankte",
+        "wir": "dankten",
+        "ihr": "danktet",
+        "sie_Sie": "dankten"
+      },
+      "konjunktiv1": {
+        "ich": "danke",
+        "du": "dankest",
+        "er_sie_es": "danke",
+        "wir": "danken",
+        "ihr": "danket",
+        "sie_Sie": "danken"
+      },
+      "konjunktiv2": {
+        "ich": "dankte",
+        "du": "danktest",
+        "er_sie_es": "dankte",
+        "wir": "dankten",
+        "ihr": "danktet",
+        "sie_Sie": "dankten"
+      },
+      "imperativ": {
+        "du": "Danke!",
+        "ihr": "Dankt!",
+        "Sie": "Danken Sie!"
+      }
+    },
+    "partizip1": "dankend",
+    "nominalisierung": "der Dank"
+  },
+  "wortnetz": {
+    "grundwort": "Dank",
+    "woerter": [
+      {
+        "wort": "verdanken",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مدیون بودن",
+          "en": "to owe (to)"
+        },
+        "id_ref": "verb_verdanken"
+      },
+      {
+        "wort": "der Dank",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تشکر، سپاس",
+          "en": "thanks, gratitude"
+        },
+        "id_ref": "nomen_dank"
+      },
+      {
+        "wort": "der Erfolg",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "موفقیت",
+          "en": "success"
+        },
+        "id_ref": "nomen_erfolg"
+      },
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -5,53 +5,52 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "مزه دادن",
-      "خوشمزه بودن"
+      "مزه (چیزی را) حس کردن",
+      "چشیدن"
     ],
     "en": [
-      "to taste (good)"
+      "to taste (perceive)"
     ]
   },
-  "niveau": "A1",
+  "niveau": "B1",
   "themen": [
-    "Alltag",
     "Essen"
   ],
   "ipa": "ˈʃmɛkn̩",
-  "anmerkung": "Regelmäßig. jemandem schmecken = به مذاقِ کسی خوش آمدن. Das Essen ist das Subjekt (Nominativ). Auch: schmecken nach + Dat.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "A1",
-      "satz": "Wie schmeckt Ihnen das Essen?",
+      "niveau": "A2",
+      "satz": "Mit Schnupfen schmecke ich nichts.",
       "uebersetzung": {
-        "fa": "غذا به مذاقتان چطور است؟",
-        "en": "How does the food taste to you?"
+        "fa": "با سرماخوردگی هیچ مزه‌ای حس نمی‌کنم.",
+        "en": "With a cold I can't taste anything."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "nichts"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Der Kuchen hat allen Gästen sehr gut geschmeckt.",
+      "niveau": "B2",
+      "satz": "Schmeckst du den Knoblauch in der Soße?",
       "uebersetzung": {
-        "fa": "کیک به مذاق همه‌ی مهمانان خیلی خوش آمد.",
-        "en": "The cake tasted very good to all the guests."
+        "fa": "مزه‌ی سیر را در سس حس می‌کنی؟",
+        "en": "Can you taste the garlic in the sauce?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Knoblauch"
+        ]
       }
     }
   ],
-  "kasus_karte": {
-    "typ": "dativ",
-    "fragen": [
-      "wem"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "munden",
-      "uebersetzung": {
-        "fa": "خوشمزه بودن (رسمی)",
-        "en": "to be tasty (formal)"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": null,
@@ -63,12 +62,12 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "schmecken + Dat",
-        "bedeutung": "jemandem schmecken",
-        "beispiel": "Das Essen schmeckt mir.",
+        "muster": "etwas schmecken (+ Akk)",
+        "bedeutung": "mit Zunge und Gaumen wahrnehmen",
+        "beispiel": "Ich schmecke Zimt.",
         "uebersetzung": {
-          "fa": "غذا به مذاقم خوش می‌آید.",
-          "en": "The food tastes good to me."
+          "fa": "مزه‌ی دارچین حس می‌کنم.",
+          "en": "I can taste cinnamon."
         }
       }
     ],
@@ -117,40 +116,21 @@
       }
     },
     "partizip1": "schmeckend",
-    "nominalisierung": "der Geschmack"
+    "nominalisierung": "der Geschmack",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "schmecken",
     "woerter": [
       {
-        "wort": "der Geschmack",
+        "wort": "der Schnupfen",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "طعم، سلیقه",
-          "en": "taste"
+          "fa": "زکام",
+          "en": "cold"
         },
-        "id_ref": "nomen_geschmack"
-      },
-      {
-        "wort": "das Essen",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "غذا",
-          "en": "food"
-        },
-        "id_ref": "nomen_essen"
-      },
-      {
-        "wort": "lecker",
-        "wortart": "adjektiv",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "خوشمزه",
-          "en": "tasty"
-        },
-        "id_ref": "adjektiv_lecker"
+        "id_ref": "nomen_schnupfen"
       },
       {
         "wort": "süß",
@@ -163,30 +143,37 @@
         "id_ref": "adjektiv_suess"
       },
       {
-        "wort": "probieren",
-        "wortart": "verb",
+        "wort": "salzig",
+        "wortart": "adjektiv",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "چشیدن",
-          "en": "to taste, to try"
+          "fa": "شور",
+          "en": "salty"
         },
-        "id_ref": "verb_probieren"
+        "id_ref": "adjektiv_salzig"
+      },
+      {
+        "wort": "lecker",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خوشمزه",
+          "en": "tasty"
+        },
+        "id_ref": "adjektiv_lecker"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Wie schmeckt Ihnen das Essen?",
-      "dativ": [
-        "Ihnen"
-      ],
-      "akkusativ": [],
-      "uebersetzung": {
-        "fa": "غذا به مذاقتان چطور است؟",
-        "en": "How does the food taste to you?"
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

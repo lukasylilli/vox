@@ -1,0 +1,195 @@
+{
+  "schema": "3.0",
+  "id": "verb_vertrauen_2",
+  "wort": "vertrauen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "سپردن (به کسی)"
+    ],
+    "en": [
+      "to entrust"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Gefühle"
+  ],
+  "ipa": "fɛɐ̯ˈtʁaʊ̯ən",
+  "anmerkung": "gehoben, veraltend; heute: anvertrauen",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": "veraltend",
+  "ersatz": {
+    "wort": "anvertrauen",
+    "wortart": "verb",
+    "uebersetzung": {
+      "fa": "سپردن",
+      "en": "to entrust"
+    },
+    "id_ref": "verb_anvertrauen"
+  },
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Sie vertraute ihm ihr Geheimnis.",
+      "uebersetzung": {
+        "fa": "او رازش را به او سپرد.",
+        "en": "She entrusted him with her secret."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihm"
+        ],
+        "akkusativ": [
+          "ihr Geheimnis"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der König vertraute seinem treuesten Diener die Krone.",
+      "uebersetzung": {
+        "fa": "پادشاه تاج را به وفادارترین خدمتکارش سپرد.",
+        "en": "The king entrusted the crown to his most loyal servant."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "seinem treuesten Diener"
+        ],
+        "akkusativ": [
+          "die Krone"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + trauen (اعتماد کردن)",
+    "en": "ver- + trauen (to trust)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemandem etwas vertrauen (+ Dat + Akk)",
+        "bedeutung": "anvertrauen (gehoben, veraltend)",
+        "beispiel": "Er vertraute ihr sein Leben.",
+        "uebersetzung": {
+          "fa": "او جانش را به او سپرد.",
+          "en": "He entrusted his life to her."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "vertrauen",
+      "praeteritum": "vertraute",
+      "partizip2": "vertraut"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "vertraue",
+        "du": "vertraust",
+        "er_sie_es": "vertraut",
+        "wir": "vertrauen",
+        "ihr": "vertraut",
+        "sie_Sie": "vertrauen"
+      },
+      "praeteritum": {
+        "ich": "vertraute",
+        "du": "vertrautest",
+        "er_sie_es": "vertraute",
+        "wir": "vertrauten",
+        "ihr": "vertrautet",
+        "sie_Sie": "vertrauten"
+      },
+      "konjunktiv1": {
+        "ich": "vertraue",
+        "du": "vertrauest",
+        "er_sie_es": "vertraue",
+        "wir": "vertrauen",
+        "ihr": "vertrauet",
+        "sie_Sie": "vertrauen"
+      },
+      "konjunktiv2": {
+        "ich": "vertraute",
+        "du": "vertrautest",
+        "er_sie_es": "vertraute",
+        "wir": "vertrauten",
+        "ihr": "vertrautet",
+        "sie_Sie": "vertrauten"
+      },
+      "imperativ": {
+        "du": "Vertraue!",
+        "ihr": "Vertraut!",
+        "Sie": "Vertrauen Sie!"
+      }
+    },
+    "partizip1": "vertrauend",
+    "nominalisierung": "das Vertrauen"
+  },
+  "wortnetz": {
+    "grundwort": "trauen",
+    "woerter": [
+      {
+        "wort": "anvertrauen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "به امانت سپردن",
+          "en": "to entrust"
+        },
+        "id_ref": "verb_anvertrauen"
+      },
+      {
+        "wort": "das Geheimnis",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "راز",
+          "en": "secret"
+        },
+        "id_ref": "nomen_geheimnis"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

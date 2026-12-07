@@ -5,69 +5,48 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "توصیف کردن",
-      "شرح دادن"
+      "(روی چیزی) نوشتن",
+      "پر کردن (با نوشته)"
     ],
     "en": [
-      "to describe"
+      "to write on",
+      "to fill (with writing)"
     ]
   },
-  "niveau": "B1",
+  "niveau": "B2",
   "themen": [
-    "Alltag",
-    "Kommunikation"
+    "Schule"
   ],
   "ipa": "bəˈʃʁaɪ̯bn̩",
-  "anmerkung": "Unregelmäßig (beschrieb, beschrieben; Präsens regelmäßig). Konstruktion: jemandem (Dat) etwas (Akk) beschreiben.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "B1",
-      "satz": "Ich beschreibe dir den Weg zum Bahnhof.",
+      "niveau": "A2",
+      "satz": "Sie beschreibt drei Seiten.",
       "uebersetzung": {
-        "fa": "مسیر ایستگاه قطار را برایت توصیف می‌کنم.",
-        "en": "I'll describe the way to the station for you."
+        "fa": "او سه صفحه را پر می‌کند.",
+        "en": "She fills three pages."
       },
       "kasus_rollen": {
-        "dativ": [
-          "dir"
-        ],
         "akkusativ": [
-          "den Weg"
+          "drei Seiten"
         ]
       }
     },
     {
       "niveau": "B2",
-      "satz": "Können Sie mir beschreiben, wie der Täter aussah?",
+      "satz": "Die Tafel war von oben bis unten mit Formeln beschrieben.",
       "uebersetzung": {
-        "fa": "می‌توانید برایم توصیف کنید که مجرم چه شکلی بود؟",
-        "en": "Can you describe to me what the perpetrator looked like?"
+        "fa": "تخته از بالا تا پایین پر از فرمول بود.",
+        "en": "The board was covered in formulas from top to bottom."
       }
     }
   ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "schildern",
-      "uebersetzung": {
-        "fa": "شرح دادن",
-        "en": "to depict"
-      }
-    },
-    {
-      "wort": "darstellen",
-      "uebersetzung": {
-        "fa": "بیان/نمایش دادن",
-        "en": "to portray"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -82,12 +61,12 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "beschreiben + Dat + Akk",
-        "bedeutung": "jemandem etwas beschreiben",
-        "beispiel": "Sie beschreibt ihm das Haus.",
+        "muster": "etwas beschreiben (+ Akk)",
+        "bedeutung": "mit Schrift versehen; Daten auf einen Datenträger schreiben (EDV)",
+        "beispiel": "Er beschreibt jede Seite des Hefts.",
         "uebersetzung": {
-          "fa": "او خانه را برایش توصیف می‌کند.",
-          "en": "She describes the house to him."
+          "fa": "او همه‌ی صفحه‌های دفتر را پر می‌کند.",
+          "en": "He writes on every page of the notebook."
         }
       }
     ],
@@ -136,79 +115,64 @@
       }
     },
     "partizip1": "beschreibend",
-    "nominalisierung": "die Beschreibung"
+    "nominalisierung": "die Beschreibung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "schreiben",
     "woerter": [
       {
-        "wort": "die Beschreibung",
-        "wortart": "nomen",
-        "niveau": "B1",
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "توصیف",
-          "en": "description"
+          "fa": "دقیق",
+          "en": "exact, precise"
         },
-        "id_ref": "nomen_beschreibung"
+        "id_ref": "adjektiv_genau"
       },
       {
-        "wort": "erklären",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "توضیح دادن",
-          "en": "to explain"
-        },
-        "id_ref": "verb_erklaeren"
-      },
-      {
-        "wort": "der Weg",
+        "wort": "die Hand",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "راه (به سوی مقصد)",
-          "en": "way"
+          "fa": "دست",
+          "en": "hand"
         },
-        "homograph": "2",
-        "id_ref": "nomen_weg_2"
+        "id_ref": "nomen_hand"
       },
       {
-        "wort": "aussehen",
+        "wort": "erzählen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "به نظر رسیدن",
-          "en": "to look like"
+          "fa": "تعریف کردن",
+          "en": "to tell"
         },
-        "id_ref": "verb_aussehen"
+        "id_ref": "verb_erzaehlen"
       },
       {
-        "wort": "schildern",
-        "wortart": "verb",
-        "niveau": "B2",
+        "wort": "das Bild",
+        "wortart": "nomen",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "شرح دادن",
-          "en": "to depict"
+          "fa": "تصویر",
+          "en": "picture"
         },
-        "id_ref": "verb_schildern"
+        "id_ref": "nomen_bild"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Ich beschreibe dir den Weg zum Bahnhof.",
-      "dativ": [
-        "dir"
-      ],
-      "akkusativ": [
-        "den Weg"
-      ],
-      "uebersetzung": {
-        "fa": "مسیر ایستگاه قطار را برایت توصیف می‌کنم.",
-        "en": "I'll describe the way to the station for you."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

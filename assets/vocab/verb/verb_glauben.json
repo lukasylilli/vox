@@ -5,89 +5,44 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "باور کردن",
-      "اعتقاد داشتن"
+      "فکر کردن",
+      "گمان کردن"
     ],
     "en": [
-      "to believe"
+      "to think",
+      "to believe (suppose)"
     ]
   },
   "niveau": "A1",
   "themen": [
-    "Alltag"
+    "Kommunikation"
   ],
   "ipa": "ˈɡlaʊ̯bn̩",
-  "anmerkung": "Regelmäßig. jemandem glauben (Dat = باور کردنِ شخص), aber etwas glauben (Akk): Ich glaube das nicht. Auch: glauben an + Akk.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
-      "satz": "Ich glaube Ihnen nicht.",
+      "satz": "Ich glaube, es regnet morgen.",
       "uebersetzung": {
-        "fa": "حرف شما را باور نمی‌کنم.",
-        "en": "I don't believe you."
+        "fa": "فکر می‌کنم فردا باران می‌بارد.",
+        "en": "I think it will rain tomorrow."
       }
     },
     {
       "niveau": "B1",
-      "satz": "Warum glaubst du mir nicht?",
+      "satz": "Glaubst du, dass er die Prüfung schafft?",
       "uebersetzung": {
-        "fa": "چرا حرفم را باور نمی‌کنی؟",
-        "en": "Why don't you believe me?"
+        "fa": "فکر می‌کنی امتحان را قبول می‌شود؟",
+        "en": "Do you think he will pass the exam?"
       }
     }
   ],
-  "weitere_beispiele": [
-    {
-      "satz": "Sie glaubt an die Kraft des Lächelns.",
-      "uebersetzung": {
-        "fa": "او به قدرت لبخند ایمان دارد.",
-        "en": "She believes in the power of smiling."
-      },
-      "quelle": "verb_praep"
-    }
-  ],
-  "deck_hinweise": [
-    {
-      "text": {
-        "fa": "افزوده از منابع. تفاوت: glauben + Dativ (jdm. glauben) = باور کردن حرف کسی. glauben an = ایمان داشتن به.",
-        "en": "Added from supplementary sources. Difference: glauben + dative (jdm. glauben) = to believe what someone says. glauben an = to believe in."
-      },
-      "quelle": "verb_praep",
-      "muster": "glauben an + Akk"
-    },
-    {
-      "text": {
-        "fa": "الگوی دوگانه: jdm. glauben (Dativ، باور کردن شخص) ولی etw. glauben (Akkusativ، باور کردن چیزی): Ich glaube das nicht.",
-        "en": "Dual pattern: jdm. glauben (dative, to believe a person) but etw. glauben (accusative, to believe something): Ich glaube das nicht."
-      },
-      "quelle": "dativ_akkusativ",
-      "muster": "glauben + Dat (Person)"
-    }
-  ],
-  "kasus_karte": {
-    "typ": "dativ",
-    "fragen": [
-      "wem"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "vertrauen",
-      "uebersetzung": {
-        "fa": "اعتماد کردن",
-        "en": "to trust"
-      }
-    }
-  ],
-  "antonyme": [
-    {
-      "wort": "zweifeln",
-      "uebersetzung": {
-        "fa": "شک کردن",
-        "en": "to doubt"
-      }
-    }
-  ],
+  "synonyme": [],
+  "antonyme": [],
   "komposita": [],
   "etymologie": null,
   "details": {
@@ -98,25 +53,13 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "glauben + Dat (Person)",
-        "bedeutung": "jemandem glauben",
-        "beispiel": "Ich glaube dir.",
+        "muster": "glauben, dass …",
+        "bedeutung": "für möglich und wahrscheinlich halten",
+        "beispiel": "Ich glaube, dass sie Recht hat.",
         "uebersetzung": {
-          "fa": "حرفت را باور می‌کنم.",
-          "en": "I believe you."
+          "fa": "فکر می‌کنم حق با اوست.",
+          "en": "I think she is right."
         }
-      },
-      {
-        "muster": "glauben an + Akk",
-        "bedeutung": null,
-        "beispiel": "Sie glaubt an die Kraft der positiven Gedanken.",
-        "uebersetzung": {
-          "fa": "او به قدرت افکار مثبت اعتقاد دارد.",
-          "en": "She believes in the power of positive thinking."
-        },
-        "frage_sache": "woran",
-        "frage_person": "an wen",
-        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -164,30 +107,21 @@
       }
     },
     "partizip1": "glaubend",
-    "nominalisierung": "der Glaube"
+    "nominalisierung": "der Glaube",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "glauben",
     "woerter": [
       {
-        "wort": "der Glaube",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "باور، ایمان",
-          "en": "belief, faith"
-        },
-        "id_ref": "nomen_glaube"
-      },
-      {
-        "wort": "vertrauen",
+        "wort": "meinen",
         "wortart": "verb",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "اعتماد کردن",
-          "en": "to trust"
+          "fa": "فکر کردن، عقیده داشتن",
+          "en": "to think, to believe"
         },
-        "id_ref": "verb_vertrauen"
+        "id_ref": "verb_meinen"
       },
       {
         "wort": "denken",
@@ -200,40 +134,37 @@
         "id_ref": "verb_denken"
       },
       {
-        "wort": "meinen",
+        "wort": "vermuten",
         "wortart": "verb",
-        "niveau": "A2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "نظر داشتن",
-          "en": "to think, to mean"
+          "fa": "حدس زدن",
+          "en": "to suppose"
         },
-        "id_ref": "verb_meinen"
+        "id_ref": "verb_vermuten"
       },
       {
-        "wort": "zweifeln",
-        "wortart": "verb",
-        "niveau": "B2",
+        "wort": "wahrscheinlich",
+        "wortart": "adjektiv",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "شک کردن",
-          "en": "to doubt"
+          "fa": "محتمل",
+          "en": "probable"
         },
-        "id_ref": "verb_zweifeln"
+        "id_ref": "adjektiv_wahrscheinlich"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Ich glaube Ihnen nicht.",
-      "dativ": [
-        "Ihnen"
-      ],
-      "akkusativ": [],
-      "uebersetzung": {
-        "fa": "حرف شما را باور نمی‌کنم.",
-        "en": "I don't believe you."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }
