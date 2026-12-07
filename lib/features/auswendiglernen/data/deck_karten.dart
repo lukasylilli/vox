@@ -11,15 +11,19 @@ List<Map<String, dynamic>> deckZeilen(
   Map<String, Map<String, dynamic>> byId, {
   String? deck,
 }) {
-  // Karte → Zusammenfassungskarte des Decks (eine je Wort).
-  final zusammen = <String, Map<String, dynamic>>{};
+  // Karte → Zusammenfassungskarte(n) des Decks (eine je Wort; Deck ③:
+  // mehrere Satzkarten je Verb, in id-Reihenfolge).
+  final zusammen = <String, List<Map<String, dynamic>>>{};
   if (deck != null) {
     for (final e in byId.values) {
       final z = e['zusammenfassung'];
       if (z is! Map || z['deck'] != deck) continue;
       for (final k in (z['karten'] as List?) ?? const []) {
-        zusammen[k as String] = e;
+        zusammen.putIfAbsent(k as String, () => []).add(e);
       }
+    }
+    for (final l in zusammen.values) {
+      l.sort((a, b) => '${a['id']}'.compareTo('${b['id']}'));
     }
   }
   final gezeigt = <String>{};
@@ -32,7 +36,9 @@ List<Map<String, dynamic>> deckZeilen(
   for (final id in kartenIds) {
     final karte = byId[id];
     if (karte == null) continue;
-    dazu(zusammen[id]);
+    for (final z in zusammen[id] ?? const <Map<String, dynamic>>[]) {
+      dazu(z);
+    }
     dazu(byId[karte['uebersicht_id'] as String? ?? '']);
     dazu(karte);
   }

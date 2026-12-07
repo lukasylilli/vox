@@ -85,6 +85,7 @@ class DativVerb {
     required this.note,
     this.noteEn = '',
     this.caseRoles,
+    this.karte,
   });
 
   factory DativVerb.fromJson(Map<String, dynamic> j) => DativVerb(
@@ -108,6 +109,7 @@ class DativVerb {
         caseRoles       : j['case_roles'] == null
             ? null
             : CaseRoles.fromJson(j['case_roles'] as Map<String, dynamic>),
+        karte           : j['karte'] as String?,
       );
 
   final int            id;
@@ -127,4 +129,9 @@ class DativVerb {
   final String         note;   // FA-Hinweis
   final String         noteEn; // EN-Hinweis (فاز L: nur EINE Sprache wird gezeigt)
   final CaseRoles?     caseRoles; // explizite Kasus-Rollen; null → Heuristik-Fallback
+
+  /// Wortschatz 4د (Lukas 2026-12-07): id der Wortkarte dieser Zeile — die
+  /// Deck-Zeile IST die Wortkarte (bei mehreren Bedeutungen die passende,
+  /// ausdrücklich in den Daten, nie geraten). null ⇒ Karte folgt noch.
+  final String?        karte;
 }

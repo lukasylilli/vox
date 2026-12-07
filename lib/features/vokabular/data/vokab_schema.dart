@@ -196,6 +196,9 @@ const vokabRegister = ['formell', 'neutral', 'umgangssprachlich'];
 /// Kasusrollen in Beispielsätzen (Deck «Dativ und Akkusativ Verben»).
 const vokabKasusRollen = ['nominativ', 'akkusativ', 'dativ', 'genitiv'];
 
+/// Regel 30 (Lukas 2026-12-07): `kasus_karte.typ` — Objekte des Verbs.
+const vokabKasusKartenTypen = ['dativ', 'akkusativ', 'dativ_akkusativ'];
+
 /// Ablaut-Muster: Vokale Infinitiv–Präteritum–Partizip II, z. B. «i-a-u».
 final vokabAblautMuster = RegExp(r'^[a-zäöüie]{1,3}(-[a-zäöüie]{1,3}){2}$');
 
@@ -422,14 +425,40 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
     if (!vokabBeispielQuellen.contains(d['deck'])) {
       fehler.add('[$label] zusammenfassung: deck «${d['deck']}» unbekannt');
     }
-    for (final feld in const ['formen', 'praepositionen', 'karten']) {
+    // Satzkarte (Deck ③, Lukas 2026-12-07): ein Satz je Karte — vorne
+    // fa/en in "uebersetzung", hinten "satz" (Deutsch) + kasus_rollen.
+    final satzKarte = d['satz'] != null;
+    if (satzKarte) {
+      final satz = d['satz'];
+      if (satz is! String || satz.trim().isEmpty) {
+        fehler.add('[$label] zusammenfassung: satz muss ein Text sein');
+      } else {
+        final r = d['kasus_rollen'];
+        if (r is! Map || r.isEmpty) {
+          fehler.add('[$label] zusammenfassung: Satzkarte braucht kasus_rollen');
+        } else {
+          r.forEach((k, teile) {
+            if (!const ['dativ', 'akkusativ'].contains(k) ||
+                teile is! List ||
+                teile.isEmpty ||
+                teile.any((t) => t is! String || !satz.contains(t))) {
+              fehler.add('[$label] zusammenfassung: kasus_rollen.$k ungültig '
+                  'oder nicht wörtlich im Satz');
+            }
+          });
+        }
+      }
+    }
+    for (final feld in satzKarte
+        ? const ['karten']
+        : const ['formen', 'praepositionen', 'karten']) {
       final l = d[feld];
       if (l is! List || l.isEmpty || l.any((x) => x is! String || x.isEmpty)) {
         fehler.add('[$label] zusammenfassung: $feld muss eine nicht-leere '
             'Liste von Texten sein');
       }
     }
-    if (d['mutter'] is! String) {
+    if (d['mutter'] is! String && !satzKarte) {
       fehler.add('[$label] zusammenfassung: mutter fehlt');
     }
     final id = karte['id'];
@@ -686,6 +715,21 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
     } else if (!(karte['wort'] as String? ?? '')
         .endsWith(' ${pk['praeposition']}')) {
       warnungen.add('[$label] praep_karte: «wort» endet nicht auf die Präposition');
+    }
+  }
+  // Regel 30 (Deck ③, Lukas 2026-12-07): Kasus des Verbs + Fragewörter.
+  final kk = karte['kasus_karte'];
+  if (kk != null) {
+    final fragen = kk is Map ? kk['fragen'] : null;
+    if (kk is! Map ||
+        !vokabKasusKartenTypen.contains(kk['typ']) ||
+        fragen is! List ||
+        fragen.isEmpty ||
+        fragen.any((f) => !const ['wem', 'wen', 'was'].contains(f))) {
+      fehler.add('[$label] kasus_karte muss {typ: dativ | akkusativ | '
+          'dativ_akkusativ, fragen: [wem | wen | was]} sein');
+    } else if (wortart != 'verb') {
+      fehler.add('[$label] kasus_karte nur bei Verben');
     }
   }
   final hv = karte['hinweis_vorne'];

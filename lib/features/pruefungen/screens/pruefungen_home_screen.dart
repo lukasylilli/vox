@@ -126,13 +126,6 @@ class PruefungenHomeScreen extends StatelessWidget {
       route  : AppRoutes.konnektorenQuiz,
     ),
     (
-      icon   : Icons.swap_horiz_rounded,
-      color  : Color(0xFF2E7D32),
-      titleDe: 'Dativ / Akkusativ Verben',
-      titleFa: 'deck_dativ',
-      route  : AppRoutes.dativVerbenQuiz,
-    ),
-    (
       icon   : Icons.grid_view_rounded,
       color  : Color(0xFF00838F),
       titleDe: 'Nomen-Verb-Verbindungen',
@@ -152,6 +145,11 @@ class PruefungenHomeScreen extends StatelessWidget {
       icon  : Icons.account_tree_rounded,
       color : Color(0xFF4527A0),
       deckId: '${standardDeckPraefix}buch:nomen_verb_adjektiv_praeposition',
+    ),
+    (
+      icon  : Icons.swap_horiz_rounded,
+      color : Color(0xFF2E7D32),
+      deckId: '${standardDeckPraefix}buch:dativ_akkusativ_verben',
     ),
   ];
 }

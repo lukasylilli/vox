@@ -111,12 +111,14 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
       ]);
   await wenn(SuchBereich.dativVerben, () async => [
         for (final v in await ref.watch(dativVerbenProvider.future))
+          if (v.karte case final karte?)
           SuchEintrag(
             bereich: SuchBereich.dativVerben,
             titel: v.verbInfinitive,
             fa: v.meaningFa,
             en: v.meaningEn,
-            route: AppRoutes.dativVerbenDetail(v.id),
+            // Prinzip 9: die Deck-Zeile IST die Wortkarte (Deck ③, 4د).
+            route: AppRoutes.vokabularWort(karte),
             niveau: v.cefrLevel,
             formen: [
               v.principalParts.praesens3sg,

@@ -27,7 +27,8 @@ void main() {
       final p = vokabPruefeKarte(z);
       expect(p.fehler, isEmpty, reason: '${z['id']}');
       final d = z['details'] as Map;
-      for (final id in [...d['formen'] as List, ...d['karten'] as List]) {
+      // Satzkarten (Deck ③) haben keine Formen — nur karten.
+      for (final id in [...?d['formen'] as List?, ...d['karten'] as List]) {
         expect(gibt(id as String), isTrue, reason: '${z['id']} → $id');
       }
     }
@@ -37,6 +38,7 @@ void main() {
     final zaehler = <String, int>{};
     for (final z in zs) {
       final d = z['details'] as Map;
+      if (d['satz'] != null) continue; // Deck ③: mehrere Satzkarten je Verb
       for (final k in d['karten'] as List) {
         final key = '${d['deck']}|$k';
         zaehler[key] = (zaehler[key] ?? 0) + 1;
@@ -53,6 +55,7 @@ void main() {
     const buch = {
       'praepositionen': 'nomen_verb_adjektiv_praeposition',
       'verb_praep': 'verben_mit_praepositionen',
+      'dativ_akkusativ': 'dativ_akkusativ_verben',
     };
     for (final z in zs) {
       final deck = (z['details'] as Map)['deck'];

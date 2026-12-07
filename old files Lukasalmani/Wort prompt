@@ -306,6 +306,28 @@ TEIL 0 — GLOBALE REGELN
     "praepositionen": ["auf", "über"], "karten": [ids der
     Präpositionskarten des Decks] }. Keine Beispiele, kein Wortnetz.
     Ändert keine andere Karte.
+    SATZKARTE (Deck ③ Dativ und Akkusativ Verben, Lukas 2026-12-07): dort
+    ist die Zusammenfassung eine SATZKARTE — je Satz EINE Karte, id =
+    "zusammenfassung_<Verb>_dativ_akkusativ_<n>" (n = 1, 2, …).
+    "uebersetzung" = der Satz in fa und en (vorne, z. B. «من به تو کمک
+    می‌کنم»), "details": { "deck": "dativ_akkusativ", "karten": [id der
+    Verbkarte], "satz": "<derselbe Satz auf Deutsch, hinten>",
+    "kasus_rollen": { "dativ": [...], "akkusativ": [...] } (wörtlich im
+    Satz) } — kein "mutter", keine "formen"/"praepositionen". Kurze,
+    einfache Sätze; über das ganze Deck ALLE Personalpronomen (mir, dir,
+    ihm, ihr, uns, euch, ihnen, Ihnen / mich, dich, ihn, sie, es …) und
+    alle Artikel (der, die, das, Plural — Dativ und Akkusativ), damit in
+    den Übungen alles geübt wird.
+30. KASUSKARTE (Entscheidung Lukas 2026-12-07, Deck ③): Ein Verb aus dem
+    Deck «Dativ und Akkusativ Verben» bekommt
+    "kasus_karte": { "typ": "dativ" | "akkusativ" | "dativ_akkusativ",
+                     "fragen": ["wem"] | ["wen"] | ["wem", "was"] }
+    — aus dem Deck (dativ_only ⇒ dativ; dativ_akkusativ ⇒ dativ_akkusativ;
+    akkusativ_only_confusable ⇒ akkusativ). Die Lernkarte zeigt hinten
+    «+ Dativ · Wem?»; die Übungen «welcher Kasus», «Artikel», «Pronomen»,
+    «Reihenfolge» und «Stammformen» lesen dieses Feld und die
+    "kasus_rollen" der Sätze (Regel 22). Hat das Verb mehrere Bedeutungen,
+    bekommt NUR die Karte der Deck-Bedeutung das Feld. Nie raten (Regel 3).
 
 ========================================================================
 TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
@@ -336,6 +358,7 @@ TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
   "mutter": "<Regel 27: Grund-id des Mutterworts, z. B. verb_freuen>",  (nur bei Familienkarten, sonst weglassen)
   "praep_karte": { "praeposition": "<auf>", "kasus": "<akkusativ | dativ | genitiv | nominativ>", "ohne_praeposition": "<sich freuen>" },  (Regel 28: nur bei Präpositionskarten)
   "hinweis_vorne": { "fa": "<...>", "en": "<...>" },  (Regel 28: nur wenn Vorderseiten sonst gleich wären)
+  "kasus_karte": { "typ": "<dativ | akkusativ | dativ_akkusativ>", "fragen": ["<wem | wen | was>"] },  (Regel 30: nur Verben aus Deck ③)
   "synonyme": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
   "antonyme": [ { "wort": "<Gegenteil-Wort — ohne Beispiel/Erklärung>", "uebersetzung": { "fa": "<معنی>", "en": "<meaning>" } } ],
   "komposita": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],

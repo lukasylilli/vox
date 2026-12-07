@@ -66,11 +66,7 @@ import '../../features/konnektoren/screens/konnektoren_grammar_screen.dart';
 import '../../features/konnektoren/screens/konnektoren_home_screen.dart';
 import '../../features/konnektoren/screens/konnektoren_quiz_screen.dart';
 import '../../features/dativ_verben/screens/dativ_verben_list_screen.dart';
-import '../../features/dativ_verben/screens/dativ_verben_detail_screen.dart';
-import '../../features/dativ_verben/screens/dativ_verben_quiz_screen.dart';
 import '../../features/dativ_verben/screens/dativ_grammar_screen.dart';
-import '../../features/dativ_verben/models/dativ_verb.dart';
-import '../../features/dativ_verben/controllers/dativ_verben_controller.dart';
 import '../../features/konnektoren/controllers/konnektoren_controller.dart';
 import '../../features/nvv/screens/nvv_home_screen.dart';
 import '../../features/nvv/screens/nvv_detail_screen.dart';
@@ -513,29 +509,6 @@ final appRouter = GoRouter(
         GoRoute(
           path   : 'grammar',
           builder: (ctx, _) => const DativGrammarScreen(),
-        ),
-        GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final verbs = state.extra as List<DativVerb>?;
-            if (verbs != null && verbs.isNotEmpty) {
-              return DativVerbenQuizScreen(verbs: verbs);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) => ref.watch(dativVerbenProvider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => DativVerbenQuizScreen(verbs: list),
-              ),
-            );
-          },
-        ),
-        GoRoute(
-          path   : ':verbId',
-          builder: (ctx, state) {
-            final id = int.parse(state.pathParameters['verbId']!);
-            return DativVerbenDetailScreen(verbId: id);
-          },
         ),
       ],
     ),

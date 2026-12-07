@@ -142,13 +142,91 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
     if (karte['hinweis_vorne'] is Map) 'hinweis_vorne': karte['hinweis_vorne'],
     // Übung 5 (Lukas 2026-12-06): ein Deck-Satz mit Lücke für das Wort.
     'luecke': ?vokabLueckeAusKarte(karte),
-    // Zusammenfassungskarte: Formen/Präpositionen für Liste und Lernkarte.
+    // Regel 30 (Deck ③, Lukas 2026-12-07): Kasus des Verbs + Fragewörter,
+    // dazu die Sätze mit Kasusrollen und die drei Stammformen — die
+    // Übungen «welcher Kasus», «Artikel», «Pronomen», «Reihenfolge»,
+    // «Stammformen» brauchen nur den Index (Prinzip 7).
+    if (karte['kasus_karte'] is Map) ...{
+      'kasus_karte': karte['kasus_karte'],
+      'kasus_saetze': vokabKasusSaetze(karte),
+      'formen3': ?vokabFormen3(karte),
+    },
+    // Zusammenfassungskarte: Formen/Präpositionen für Liste und Lernkarte;
+    // Satzkarte (Deck ③): Satz + Kasusrollen.
     if (karte['wortart'] == 'zusammenfassung')
       'zusammenfassung': {
-        for (final f in const ['deck', 'mutter', 'formen', 'praepositionen', 'karten'])
+        for (final f in const [
+          'deck', 'mutter', 'formen', 'praepositionen', 'karten', 'satz',
+          'kasus_rollen',
+        ])
           if (details[f] != null) f: details[f],
       },
   };
+}
+
+/// Alle Sätze der Karte mit Kasusrollen (Regel 22) — Deck-Sätze zuerst.
+/// `{satz, dativ: [...], akkusativ: [...]}`; Rollen, die nicht wörtlich im
+/// Satz stehen, fallen weg (nie raten).
+List<Map<String, dynamic>> vokabKasusSaetze(Map<String, dynamic> karte) {
+  final details = (karte['details'] as Map?) ?? const {};
+  final quellen = <Map>[
+    for (final w in (karte['weitere_beispiele'] as List?) ?? const [])
+      if (w is Map) w,
+    for (final m in (details['rektion'] as List?) ?? const [])
+      if (m is Map && m['beispiel'] is String)
+        {'satz': m['beispiel'], 'kasus_rollen': m['kasus_rollen']},
+    for (final b in (karte['beispiele'] as List?) ?? const [])
+      if (b is Map) b,
+  ];
+  final aus = <Map<String, dynamic>>[];
+  final gesehen = <String>{};
+  for (final q in quellen) {
+    final satz = q['satz'];
+    final r = q['kasus_rollen'];
+    if (satz is! String || r is! Map || !gesehen.add(satz)) continue;
+    final e = <String, dynamic>{'satz': satz};
+    for (final k in const ['dativ', 'akkusativ']) {
+      final teile = [
+        for (final t in (r[k] as List?) ?? const [])
+          if (t is String && t.isNotEmpty && satz.contains(t)) t,
+      ];
+      if (teile.isNotEmpty) e[k] = teile;
+    }
+    if (e.length > 1) aus.add(e);
+  }
+  return aus;
+}
+
+/// Präsens (er/sie/es) · Präteritum · Perfekt («gibt», «gab», «hat
+/// gegeben») aus Konjugation und Stammformen. Fehlt etwas ⇒ null.
+Map<String, String>? vokabFormen3(Map<String, dynamic> karte) {
+  final d = (karte['details'] as Map?) ?? const {};
+  final praes = ((d['konjugation'] as Map?)?['praesens'] as Map?)?['er_sie_es'];
+  final praet = ((d['konjugation'] as Map?)?['praeteritum'] as Map?)?['er_sie_es'];
+  final p2 = (d['stammformen'] as Map?)?['partizip2'];
+  final hv = d['hilfsverb'];
+  if (praes is! String || praet is! String || p2 is! String) return null;
+  final hilfs = switch (hv) { 'sein' => 'ist', 'haben' => 'hat', _ => null };
+  if (hilfs == null) return null;
+  return {'praesens': praes, 'praeteritum': praet, 'perfekt': '$hilfs $p2'};
+}
+
+/// Kasusmuster für Lernkarte und Liste («+ Dativ · Wem?»), Regel 30.
+String? vokabKasusMuster(Map<String, dynamic> eintrag) {
+  final kk = eintrag['kasus_karte'];
+  if (kk is! Map) return null;
+  final kasus = switch (kk['typ']) {
+    'dativ' => '+ Dativ',
+    'akkusativ' => '+ Akkusativ',
+    'dativ_akkusativ' => '+ Dativ + Akkusativ',
+    _ => null,
+  };
+  if (kasus == null) return null;
+  final fragen = [
+    for (final f in (kk['fragen'] as List?) ?? const [])
+      if (f is String && f.isNotEmpty) '${f[0].toUpperCase()}${f.substring(1)}?',
+  ];
+  return fragen.isEmpty ? kasus : '$kasus · ${fragen.join(' ')}';
 }
 
 /// Übung «Lücke im Satz» (X.5, Lukas 2026-12-06): aus einem Satz der Karte

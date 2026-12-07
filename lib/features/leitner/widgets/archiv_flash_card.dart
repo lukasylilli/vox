@@ -24,7 +24,8 @@ import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../vokabular/data/wort_familie.dart';
-import '../../vokabular/data/vokab_index.dart' show vokabIstZusammenfassung;
+import '../../vokabular/data/vokab_index.dart'
+    show vokabIstZusammenfassung, vokabKasusMuster;
 import '../../vokabular/widgets/zusammenfassung_karte.dart';
 import '../../vokabular/widgets/uebersicht_karte.dart';
 import '../../vokabular/widgets/wortseite_bausteine.dart'
@@ -232,6 +233,17 @@ class _Hinten extends ConsumerWidget {
                   color: scheme.primary, fontWeight: FontWeight.w800),
             ),
           ],
+          // Deck ③ (Regel 30): Kasus + Fragewörter («+ Dativ · Wem?»).
+          if (vokabKasusMuster(karte) case final kasus?) ...[
+            const SizedBox(height: AppSizes.md),
+            Text(
+              kasus,
+              key: const ValueKey('lernkarte_kasus'),
+              textDirection: TextDirection.ltr,
+              style: theme.textTheme.titleLarge?.copyWith(
+                  color: scheme.primary, fontWeight: FontWeight.w800),
+            ),
+          ],
           for (final f in familienFormen(karte, byId).entries) ...[
             const SizedBox(height: AppSizes.sm),
             Text(AppL10n.t(context, 'familie_${f.key}'),
@@ -278,7 +290,7 @@ class _ZusammenVorne extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Icon(Icons.hub_rounded, size: 40, color: scheme.primary),
+          Icon(zusammenfassungIcon(karte), size: 40, color: scheme.primary),
           const SizedBox(height: AppSizes.md),
           Text(zusammenfassungWendung(context, karte),
               key: const ValueKey('zusammenfassung_vorne'),
@@ -286,7 +298,7 @@ class _ZusammenVorne extends StatelessWidget {
               style: theme.textTheme.headlineSmall
                   ?.copyWith(fontWeight: FontWeight.w800)),
           const SizedBox(height: AppSizes.sm),
-          Text(AppL10n.t(context, 'zusammenfassung_liste'),
+          Text(zusammenfassungLabel(context, karte),
               style: theme.textTheme.bodyMedium
                   ?.copyWith(color: scheme.onSurfaceVariant)),
           if (niveau != null) ...[

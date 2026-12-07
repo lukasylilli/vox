@@ -219,6 +219,7 @@ class UebungFrageAnsicht extends StatefulWidget {
 
 class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
   String? _gewaehlt; // gegebene Antwort (null = noch offen)
+  final _gelegt = <int>[]; // Bausteine in gelegter Reihenfolge
   bool _sendet = false;
   final _eingabe = TextEditingController();
 
@@ -260,7 +261,51 @@ class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
               style: theme.textTheme.headlineSmall
                   ?.copyWith(fontWeight: FontWeight.w800)),
           const SizedBox(height: AppSizes.xl),
-          if (!f.schreiben)
+          if (f.ordnen) ...[
+            // Bausteine ordnen (Deck ③, Lukas 2026-12-07): antippen in der
+            // richtigen Reihenfolge; Antippen oben legt zurück.
+            Wrap(
+              key: const ValueKey('uebung_gelegt'),
+              alignment: WrapAlignment.center,
+              textDirection: TextDirection.ltr,
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (var i = 0; i < _gelegt.length; i++)
+                  InputChip(
+                    label: Text(f.bausteine[_gelegt[i]]),
+                    onPressed: beantwortet
+                        ? null
+                        : () => setState(() => _gelegt.removeAt(i)),
+                  ),
+              ],
+            ),
+            const Divider(height: AppSizes.xl),
+            Wrap(
+              key: const ValueKey('uebung_bausteine'),
+              alignment: WrapAlignment.center,
+              textDirection: TextDirection.ltr,
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (var i = 0; i < f.bausteine.length; i++)
+                  if (!_gelegt.contains(i))
+                    ActionChip(
+                      label: Text(f.bausteine[i]),
+                      onPressed: beantwortet
+                          ? null
+                          : () => setState(() {
+                                _gelegt.add(i);
+                                if (_gelegt.length == f.bausteine.length) {
+                                  _gewaehlt = [
+                                    for (final j in _gelegt) f.bausteine[j]
+                                  ].join(' ');
+                                }
+                              }),
+                    ),
+              ],
+            ),
+          ] else if (!f.schreiben)
             for (final o in f.optionen)
               Padding(
                 padding: const EdgeInsets.only(bottom: AppSizes.sm),

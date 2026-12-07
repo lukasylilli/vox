@@ -7,14 +7,16 @@ import '../../../core/constants/app_routes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/filter_accordion.dart';
 import '../../../core/widgets/filter_chip_bar.dart';
-import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_search_field.dart';
 import '../controllers/dativ_verben_controller.dart';
 import '../models/dativ_verb.dart';
-import '../widgets/case_type_badge.dart';
 import '../../../core/widgets/vox_button.dart';
-import '../../vokabular/controllers/vokabular_controller.dart';
-import '../../../core/widgets/deutsch_text.dart';
+import '../../auswendiglernen/widgets/deck_karten_liste.dart';
+import '../../leitner/data/standard_decks.dart' show standardDeckPraefix;
+import '../../leitner/screens/uebung_sitzung_screen.dart';
+
+/// Buch-Deck dieses Auswendiglernen-Decks im Leitner (Prinzip 8).
+const dativBuchDeck = '${standardDeckPraefix}buch:dativ_akkusativ_verben';
 
 class DativVerbenListScreen extends ConsumerStatefulWidget {
   const DativVerbenListScreen({super.key});
@@ -112,24 +114,30 @@ class _DativVerbenListScreenState
     final notifier  = ref.read(dativFilterProvider.notifier);
     final activeMap = _activeFilters(filter);
 
-    // Bereits nach assets/vocab migrierte Verben → Detail öffnet die
-    // einheitliche Vokabelseite; noch nicht migrierte → alte Detailseite.
-    final vocabIds = ref.watch(vokabIndexByIdProvider).asData?.value.keys.toSet()
-        ?? const <String>{};
-
     return Scaffold(
       appBar: AppBar(
         title: Text(AppL10n.t(context, 'dativ_title')),
         actions: [
+          // Freie Übung (Lukas 2026-12-07): alle Karten des Buch-Decks, ohne
+          // Limit und ohne Fortschritt (Leitner-Übung: im Leitner).
+          VoxIconButton(
+            key: const ValueKey('deck_uebungen'),
+            icon: Icons.fitness_center_rounded,
+            tooltip: AppL10n.t(context, 'uebungen_titel'),
+            onPressed: () =>
+                uebungAuswahlZeigen(context, dativBuchDeck, frei: true),
+          ),
           VoxIconButton(
             icon: Icons.menu_book_rounded,
             tooltip : AppL10n.t(context, 'view_grammar'),
             onPressed: () => context.push(AppRoutes.dativVerbenGrammar),
           ),
+          // Prüfung nach Lektionen (ersetzt das alte Quiz, wie Deck ① und ②).
           VoxIconButton(
-            icon: Icons.quiz_rounded,
-            tooltip  : AppL10n.t(context, 'start_quiz'),
-            onPressed: () => context.push(AppRoutes.dativVerbenQuiz),
+            key: const ValueKey('deck_pruefung'),
+            icon: Icons.assignment_turned_in_rounded,
+            tooltip  : AppL10n.t(context, 'lektion_pruefung'),
+            onPressed: () => context.push(AppRoutes.lektionen(dativBuchDeck)),
           ),
         ],
       ),
@@ -198,120 +206,16 @@ class _DativVerbenListScreenState
                         v.verbInfinitive.toLowerCase().contains(_query) ||
                         v.meaningFa.contains(_query)).toList();
 
-                if (list.isEmpty) {
-                  return Center(
-                      child: Text(AppL10n.t(context, 'empty_filter')));
-                }
-
-                return ListView.separated(
-                  padding         : const EdgeInsets.fromLTRB(12, 8, 12, 80),
-                  itemCount       : list.length,
-                  separatorBuilder: (_, i) => const SizedBox(height: 6),
-                  itemBuilder     : (_, i) => _VerbTile(list[i], vocabIds),
-                );
+                // Prinzip 9 (Lukas 2026-12-06/07): Zeilen wie in «Alle
+                // Wörter» — Satzkarten + Mutterkarte + die Verbkarte.
+                return DeckKartenListe(deck: 'dativ_akkusativ', kartenIds: [
+                  for (final v in list) ?v.karte,
+                ]);
               },
             ),
           ),
         ],
       ),
-    );
-  }
-}
-
-// ─── verb tile ────────────────────────────────────────────────────────────────
-
-class _VerbTile extends StatelessWidget {
-  const _VerbTile(this.verb, this.vocabIds);
-  final DativVerb      verb;
-  final Set<String>    vocabIds;
-
-  @override
-  Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-    final tt = Theme.of(context).textTheme;
-
-    final vocabId = vokabId('verb', verb.verbInfinitive);
-    final hasVocab = vocabIds.contains(vocabId);
-
-    return Card(
-      margin: EdgeInsets.zero,
-      child : InkWell(
-        borderRadius: BorderRadius.circular(12),
-        onTap       : () => hasVocab
-            ? context.push(AppRoutes.vokabularWort(vocabId))
-            : context.push(AppRoutes.dativVerbenDetail(verb.id)),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
-          child: Row(
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: [
-                        Flexible(
-                          child: DeutschText(ganzeZeile: false, 
-                            verb.verbInfinitive,
-                            style: tt.titleMedium
-                                ?.copyWith(fontWeight: FontWeight.w700),
-                          ),
-                        ),
-                        if (verb.separable) ...[
-                          const SizedBox(width: 6),
-                          _SmallChip('trennbar', Colors.teal),
-                        ],
-                        if (verb.reflexive) ...[
-                          const SizedBox(width: 4),
-                          _SmallChip('reflexiv', Colors.deepPurple),
-                        ],
-                      ],
-                    ),
-                    const SizedBox(height: 3),
-                    Text(
-                        AppL10n.meaning(context,
-                            fa: verb.meaningFa, en: verb.meaningEn),
-                        style: tt.bodySmall
-                            ?.copyWith(color: cs.onSurfaceVariant)),
-                  ],
-                ),
-              ),
-              const SizedBox(width: 8),
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.end,
-                children: [
-                  CaseTypeBadge(verb.caseType, small: true),
-                  const SizedBox(height: 4),
-                  VoxBadge.level(verb.cefrLevel, small: true),
-                ],
-              ),
-              const SizedBox(width: 4),
-              const Icon(Icons.chevron_right_rounded, size: 18),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _SmallChip extends StatelessWidget {
-  const _SmallChip(this.label, this.color);
-  final String label;
-  final Color  color;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
-      decoration: BoxDecoration(
-        color       : color.withValues(alpha: 0.12),
-        borderRadius: BorderRadius.circular(4),
-        border      : Border.all(color: color.withValues(alpha: 0.4)),
-      ),
-      child: Text(label,
-          style: TextStyle(
-              fontSize: 9, color: color, fontWeight: FontWeight.w600)),
     );
   }
 }

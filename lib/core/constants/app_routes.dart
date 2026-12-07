@@ -118,10 +118,8 @@ class AppRoutes {
 
   // Dativ-Verben
   static const dativVerben        = '/dativ-verben';
-  static const dativVerbenQuiz    = '/dativ-verben/quiz';
   static const dativVerbenGrammar = '/dativ-verben/grammar';
 
-  static String dativVerbenDetail(int id) => '/dativ-verben/$id';
 
   static bool isDativVerbenDetail(String location) =>
       RegExp(r'^/dativ-verben/\d+$').hasMatch(location);

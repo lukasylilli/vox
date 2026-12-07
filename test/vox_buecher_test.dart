@@ -6,6 +6,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:vox/features/dativ_verben/models/dativ_verb.dart';
 import 'package:vox/features/praepositionen/models/praep_cluster.dart';
 import 'package:vox/features/verb_praep/models/verb_praep.dart';
 import 'package:vox/features/wortschatz/data/vox_buecher.dart';
@@ -90,6 +91,28 @@ void main() {
             if (!b.karten.contains(m.praepKartenId)) m.praepKartenId,
       ];
       expect(fehlt, isEmpty);
+    });
+
+    // Wortschatz 4د (Lukas 2026-12-07): Deck ③ = Satzkarten + Verbkarten.
+    test('«Dativ und Akkusativ Verben» = Wortkarte + Satzkarten jeder Zeile', () {
+      final b = buecher['dativ_akkusativ_verben']!;
+      expect(b.altBuch, isNull);
+      final daten = jsonDecode(File('assets/data/dativ_akkusativ_data.json')
+          .readAsStringSync()) as List;
+      final fehlt = [
+        for (final z in daten.cast<Map<String, dynamic>>())
+          if (DativVerb.fromJson(z).karte case final k?)
+            if (!b.karten.contains(k)) k,
+      ];
+      expect(fehlt, isEmpty);
+      final satz = [
+        for (final f in Directory('assets/vocab/zusammenfassung')
+            .listSync()
+            .whereType<File>()
+            .where((f) => f.path.contains('_dativ_akkusativ_')))
+          f.uri.pathSegments.last.replaceAll('.json', ''),
+      ];
+      expect(satz.where((id) => !b.karten.contains(id)), isEmpty);
     });
   });
 }

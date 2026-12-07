@@ -15,12 +15,21 @@
 import 'dart:math';
 
 import '../../vokabular/data/wort_familie.dart' show wortartReihe;
+import 'kasus_fragen.dart';
+
+export 'kasus_fragen.dart' show uebungenKasus;
 
 const uebungPraeposition = 'praep_praeposition';
 const uebungKasus = 'praep_kasus';
 const uebungFragewort = 'praep_fragewort';
 const uebungFamilieFormen = 'familie_formen';
 const uebungFamilieLuecke = 'familie_luecke';
+// Deck ③ Dativ und Akkusativ Verben (Lukas 2026-12-07) — Regel 30:
+const uebungKasusTyp = 'kasus_typ';
+const uebungKasusArtikel = 'kasus_artikel';
+const uebungKasusPronomen = 'kasus_pronomen';
+const uebungKasusStellung = 'kasus_stellung';
+const uebungStammformen = 'stammformen';
 
 /// Die neuen Übungen in Anzeigereihenfolge.
 const uebungenNeu = [
@@ -29,6 +38,11 @@ const uebungenNeu = [
   uebungFragewort,
   uebungFamilieFormen,
   uebungFamilieLuecke,
+  uebungKasusTyp,
+  uebungKasusArtikel,
+  uebungKasusPronomen,
+  uebungKasusStellung,
+  uebungStammformen,
 ];
 
 /// Häufige feste Präpositionen — Ablenker für die Auswahl.
@@ -54,6 +68,7 @@ class UebungFrage {
     this.hinweis,
     this.optionen = const [],
     this.gezeigt,
+    this.bausteine = const [],
   });
 
   /// Karte, deren Stand bewertet wird.
@@ -71,7 +86,12 @@ class UebungFrage {
   /// Bei familie_formen: id der gezeigten Karte.
   final String? gezeigt;
 
-  bool get schreiben => optionen.isEmpty;
+  /// Bausteine zum Ordnen («چیدن تکه‌ها»): angetippt in Reihenfolge,
+  /// mit Leerzeichen verbunden ⇒ muss [antwort] ergeben.
+  final List<String> bausteine;
+
+  bool get ordnen => bausteine.isNotEmpty;
+  bool get schreiben => optionen.isEmpty && bausteine.isEmpty;
 
   /// Genau wie gespeichert — nur Leerzeichen am Rand zählen nicht.
   bool richtig(String eingabe) => eingabe.trim() == antwort;
@@ -103,6 +123,7 @@ List<Map<String, dynamic>> _geschwister(
 bool uebungPasst(String uebung, Map<String, dynamic>? e,
     Map<String, Map<String, dynamic>> byId) {
   if (e == null) return false;
+  if (uebungenKasus.contains(uebung)) return kasusUebungPasst(uebung, e, byId);
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -137,6 +158,9 @@ UebungFrage? uebungFrage(
 }) {
   if (!uebungPasst(uebung, e, byId)) return null;
   final r = zufall ?? Random();
+  if (uebungenKasus.contains(uebung)) {
+    return kasusUebungFrage(uebung, e, byId, schreiben: schreiben, zufall: r);
+  }
   final pk = _pk(e)!;
   final id = e['id'] as String;
   final ohne = pk['ohne_praeposition'] as String;
