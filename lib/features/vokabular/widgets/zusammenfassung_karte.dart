@@ -14,6 +14,7 @@ import '../../../core/constants/app_routes.dart';
 import '../../../core/grammatikon/wort_card.dart' show WortZeile;
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/vox_badge.dart';
+import '../../../core/widgets/vox_button.dart';
 import '../controllers/vokabular_controller.dart';
 import 'wort_actions.dart';
 import 'wortseite_bausteine.dart' show vokabNr;
@@ -140,9 +141,9 @@ class _SatzRueckseite extends StatelessWidget {
             ),
         if (antippbar && karten.isNotEmpty) ...[
           const SizedBox(height: 8),
-          TextButton.icon(
-            icon: const Icon(Icons.open_in_new_rounded),
-            label: Text(AppL10n.t(context, 'leitner_wortseite')),
+          VoxButton.text(
+            label: AppL10n.t(context, 'leitner_wortseite'),
+            icon: Icons.open_in_new_rounded,
             onPressed: () => context.push(AppRoutes.vokabularWort(karten.first)),
           ),
         ],

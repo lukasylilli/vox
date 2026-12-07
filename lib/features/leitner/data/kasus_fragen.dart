@@ -135,8 +135,11 @@ int _finde(String satz, String teil) {
   return m?.start ?? -1;
 }
 
+/// Wie oft steht [teil] als ganzes Wort im Satz — ohne Groß/klein
+/// («Sie sieht sie»: das erste «Sie» kann «sie» sein).
 int _anzahl(String satz, String teil) =>
-    RegExp('(?<![\\p{L}])${RegExp.escape(teil)}(?![\\p{L}])', unicode: true)
+    RegExp('(?<![\\p{L}])${RegExp.escape(teil)}(?![\\p{L}])',
+            unicode: true, caseSensitive: false)
         .allMatches(satz)
         .length;
 
