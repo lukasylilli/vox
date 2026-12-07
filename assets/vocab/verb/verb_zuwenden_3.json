@@ -1,0 +1,213 @@
+{
+  "schema": "3.0",
+  "id": "verb_zuwenden_3",
+  "wort": "zuwenden",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(پول، کمک) دادن به",
+      "اعطا کردن (کمک مالی)"
+    ],
+    "en": [
+      "to give (money) to",
+      "to grant"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Geld",
+    "Gesellschaft"
+  ],
+  "ipa": "ˈtsuːˌvɛndn̩",
+  "anmerkung": "In dieser Bedeutung meist schwach: wendete zu, zugewendet (selten: wandte zu, zugewandt).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Großmutter hat jedem Enkel etwas Geld zugewendet.",
+      "uebersetzung": {
+        "fa": "مادربزرگ به هر نوه کمی پول داده است.",
+        "en": "The grandmother has given each grandchild some money."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "jedem Enkel"
+        ],
+        "akkusativ": [
+          "etwas Geld"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Stadt wendet dem Verein jedes Jahr einen Zuschuss zu, damit er die Halle mieten kann.",
+      "uebersetzung": {
+        "fa": "شهر هر سال به باشگاه کمک‌هزینه‌ای می‌دهد تا بتواند سالن را اجاره کند.",
+        "en": "Every year the town gives the club a grant so that it can rent the hall."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Verein"
+        ],
+        "akkusativ": [
+          "einen Zuschuss"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "spenden",
+      "uebersetzung": {
+        "fa": "اهدا کردن",
+        "en": "to donate"
+      }
+    },
+    {
+      "wort": "schenken",
+      "uebersetzung": {
+        "fa": "هدیه دادن",
+        "en": "to give"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "zu- (به سوی) + wenden (برگرداندن)",
+    "en": "zu- (towards) + wenden (to turn)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemandem etwas zuwenden (+ Dat + Akk)",
+        "bedeutung": "jemandem etwas als Zuwendung zukommen lassen",
+        "beispiel": "Er hat dem Kinderheim eine große Summe zugewendet.",
+        "uebersetzung": {
+          "fa": "او مبلغ زیادی به پرورشگاه داده است.",
+          "en": "He has given a large sum to the children's home."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "zuwenden",
+      "praeteritum": "wendete zu",
+      "partizip2": "zugewendet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "wende zu",
+        "du": "wendest zu",
+        "er_sie_es": "wendet zu",
+        "wir": "wenden zu",
+        "ihr": "wendet zu",
+        "sie_Sie": "wenden zu"
+      },
+      "praeteritum": {
+        "ich": "wendete zu",
+        "du": "wendetest zu",
+        "er_sie_es": "wendete zu",
+        "wir": "wendeten zu",
+        "ihr": "wendetet zu",
+        "sie_Sie": "wendeten zu"
+      },
+      "konjunktiv1": {
+        "ich": "wende zu",
+        "du": "wendest zu",
+        "er_sie_es": "wende zu",
+        "wir": "wenden zu",
+        "ihr": "wendet zu",
+        "sie_Sie": "wenden zu"
+      },
+      "konjunktiv2": {
+        "ich": "wendete zu",
+        "du": "wendetest zu",
+        "er_sie_es": "wendete zu",
+        "wir": "wendeten zu",
+        "ihr": "wendetet zu",
+        "sie_Sie": "wendeten zu"
+      },
+      "imperativ": {
+        "du": "Wende zu!",
+        "ihr": "Wendet zu!",
+        "Sie": "Wenden Sie zu!"
+      }
+    },
+    "partizip1": "zuwendend",
+    "nominalisierung": "die Zuwendung",
+    "praefix": {
+      "praefix": "zu",
+      "grundverb": "wenden",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "die Spende",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کمک مالی، اعانه",
+          "en": "donation"
+        },
+        "id_ref": "nomen_spende"
+      },
+      {
+        "wort": "der Zuschuss",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "کمک‌هزینه",
+          "en": "subsidy, grant"
+        },
+        "id_ref": "nomen_zuschuss"
+      },
+      {
+        "wort": "finanzieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تأمین مالی کردن",
+          "en": "to finance"
+        },
+        "id_ref": "verb_finanzieren"
+      },
+      {
+        "wort": "fördern",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حمایت کردن",
+          "en": "to support, to promote"
+        },
+        "id_ref": "verb_foerdern"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

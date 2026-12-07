@@ -1,0 +1,230 @@
+{
+  "schema": "3.0",
+  "id": "verb_zuwenden_2",
+  "wort": "zuwenden",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "پرداختن به (کاری، موضوعی)",
+      "توجه خود را معطوف کردن به"
+    ],
+    "en": [
+      "to turn one's attention to",
+      "to devote oneself to"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Arbeit",
+    "Bildung"
+  ],
+  "ipa": "ˈtsuːˌvɛndn̩",
+  "anmerkung": "Präteritum auch «wendete zu», Partizip II auch «zugewendet». Was man sich zuwendet, steht im Dativ.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Nach der Pause wenden wir uns dem nächsten Thema zu.",
+      "uebersetzung": {
+        "fa": "بعد از استراحت به موضوع بعدی می‌پردازیم.",
+        "en": "After the break we'll turn to the next topic."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ],
+        "dativ": [
+          "dem nächsten Thema"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nachdem er die Firma verkauft hatte, wandte er sich ganz der Malerei zu.",
+      "uebersetzung": {
+        "fa": "بعد از این‌که شرکت را فروخت، کاملاً به نقاشی پرداخت.",
+        "en": "After he had sold the company, he devoted himself entirely to painting."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ],
+        "dativ": [
+          "der Malerei"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich widmen",
+      "uebersetzung": {
+        "fa": "خود را وقف کردن، پرداختن به",
+        "en": "to devote oneself to"
+      }
+    },
+    {
+      "wort": "sich befassen mit",
+      "uebersetzung": {
+        "fa": "پرداختن به",
+        "en": "to deal with"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "sich abwenden von",
+      "uebersetzung": {
+        "fa": "روی برگرداندن از",
+        "en": "to turn away from"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "zu- (به سوی) + wenden (برگرداندن)",
+    "en": "zu- (towards) + wenden (to turn)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich etwas/jemandem zuwenden (+ Dat)",
+        "bedeutung": "sich mit jemandem, etwas befassen",
+        "beispiel": "Sie wendet sich wieder ihrer Arbeit zu.",
+        "uebersetzung": {
+          "fa": "او دوباره به کارش می‌پردازد.",
+          "en": "She turns back to her work."
+        }
+      },
+      {
+        "muster": "jemandem/etwas etwas zuwenden (+ Dat + Akk)",
+        "bedeutung": "seine Aufmerksamkeit o. Ä. auf etwas richten",
+        "beispiel": "Die Lehrerin wendet jedem Kind ihre Aufmerksamkeit zu.",
+        "uebersetzung": {
+          "fa": "معلم به هر بچه توجه می‌کند.",
+          "en": "The teacher gives her attention to every child."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "zuwenden",
+      "praeteritum": "wandte zu",
+      "partizip2": "zugewandt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "wende zu",
+        "du": "wendest zu",
+        "er_sie_es": "wendet zu",
+        "wir": "wenden zu",
+        "ihr": "wendet zu",
+        "sie_Sie": "wenden zu"
+      },
+      "praeteritum": {
+        "ich": "wandte zu",
+        "du": "wandtest zu",
+        "er_sie_es": "wandte zu",
+        "wir": "wandten zu",
+        "ihr": "wandtet zu",
+        "sie_Sie": "wandten zu"
+      },
+      "konjunktiv1": {
+        "ich": "wende zu",
+        "du": "wendest zu",
+        "er_sie_es": "wende zu",
+        "wir": "wenden zu",
+        "ihr": "wendet zu",
+        "sie_Sie": "wenden zu"
+      },
+      "konjunktiv2": {
+        "ich": "wendete zu",
+        "du": "wendetest zu",
+        "er_sie_es": "wendete zu",
+        "wir": "wendeten zu",
+        "ihr": "wendetet zu",
+        "sie_Sie": "wendeten zu"
+      },
+      "imperativ": {
+        "du": "Wende zu!",
+        "ihr": "Wendet zu!",
+        "Sie": "Wenden Sie zu!"
+      }
+    },
+    "partizip1": "zuwendend",
+    "nominalisierung": "die Zuwendung",
+    "praefix": {
+      "praefix": "zu",
+      "grundverb": "wenden",
+      "wechselpraefix": false
+    },
+    "verbklasse": "gemischt",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "befassen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "پرداختن (به چیزی)",
+          "en": "to deal with"
+        },
+        "id_ref": "verb_befassen"
+      },
+      {
+        "wort": "beschäftigen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مشغول کردن",
+          "en": "to occupy"
+        },
+        "id_ref": "verb_beschaeftigen"
+      },
+      {
+        "wort": "widmen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "وقف کردن (وقت، توجه)",
+          "en": "to dedicate"
+        },
+        "id_ref": "verb_widmen"
+      },
+      {
+        "wort": "kümmern",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "رسیدگی کردن، مراقبت کردن",
+          "en": "to take care of"
+        },
+        "id_ref": "verb_kuemmern"
+      },
+      {
+        "wort": "aufmerksam",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "باحواس، دقیق",
+          "en": "attentive"
+        },
+        "id_ref": "adjektiv_aufmerksam"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

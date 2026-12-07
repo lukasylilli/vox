@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_einpraegen",
+  "wort": "einprägen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "حک کردن",
+      "(نقش، نوشته) را روی چیزی ضرب کردن"
+    ],
+    "en": [
+      "to stamp (into)",
+      "to emboss"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Technik",
+    "Handwerk"
+  ],
+  "ipa": "ˈaɪ̯nˌpʁɛːɡn̩",
+  "anmerkung": "etwas in etwas (meist Akk, seltener Dat) einprägen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Der Goldschmied prägt ein Datum in den Ring ein.",
+      "uebersetzung": {
+        "fa": "زرگر یک تاریخ روی حلقه حک می‌کند.",
+        "en": "The goldsmith stamps a date into the ring."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ein Datum"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Juwelier prägt auf Wunsch die Initialen in das Metall ein, bevor er den Anhänger poliert.",
+      "uebersetzung": {
+        "fa": "جواهرساز در صورت درخواست، پیش از صیقل دادن آویز، حروف اول نام را روی فلز حک می‌کند.",
+        "en": "On request the jeweller stamps the initials into the metal before polishing the pendant."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Initialen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "eingravieren",
+      "uebersetzung": {
+        "fa": "حکاکی کردن",
+        "en": "to engrave"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (در، به داخل) + prägen (ضرب کردن، نقش زدن)",
+    "en": "ein- (into) + prägen (to stamp, to emboss)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "einprägen",
+      "praeteritum": "prägte ein",
+      "partizip2": "eingeprägt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "präge ein",
+        "du": "prägst ein",
+        "er_sie_es": "prägt ein",
+        "wir": "prägen ein",
+        "ihr": "prägt ein",
+        "sie_Sie": "prägen ein"
+      },
+      "praeteritum": {
+        "ich": "prägte ein",
+        "du": "prägtest ein",
+        "er_sie_es": "prägte ein",
+        "wir": "prägten ein",
+        "ihr": "prägtet ein",
+        "sie_Sie": "prägten ein"
+      },
+      "konjunktiv1": {
+        "ich": "präge ein",
+        "du": "prägest ein",
+        "er_sie_es": "präge ein",
+        "wir": "prägen ein",
+        "ihr": "präget ein",
+        "sie_Sie": "prägen ein"
+      },
+      "konjunktiv2": {
+        "ich": "prägte ein",
+        "du": "prägtest ein",
+        "er_sie_es": "prägte ein",
+        "wir": "prägten ein",
+        "ihr": "prägtet ein",
+        "sie_Sie": "prägten ein"
+      },
+      "imperativ": {
+        "du": "Präg ein!",
+        "ihr": "Prägt ein!",
+        "Sie": "Prägen Sie ein!"
+      }
+    },
+    "partizip1": "einprägend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "prägen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Metall",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فلز",
+          "en": "metal"
+        },
+        "id_ref": "nomen_metall"
+      },
+      {
+        "wort": "pressen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "فشار دادن، فشردن",
+          "en": "to press"
+        },
+        "id_ref": "verb_pressen"
+      },
+      {
+        "wort": "stempeln",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مهر زدن",
+          "en": "to stamp"
+        },
+        "id_ref": "verb_stempeln"
+      },
+      {
+        "wort": "gravieren",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "حکاکی کردن",
+          "en": "to engrave"
+        },
+        "id_ref": "verb_gravieren"
+      },
+      {
+        "wort": "die Inschrift",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "کتیبه، نوشته‌ی حکاکی‌شده",
+          "en": "inscription"
+        },
+        "id_ref": "nomen_inschrift"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

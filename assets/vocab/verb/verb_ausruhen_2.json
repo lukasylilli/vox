@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_ausruhen_2",
+  "wort": "ausruhen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "استراحت دادن (به عضوی از بدن)",
+      "به کار نکشیدن"
+    ],
+    "en": [
+      "to rest (a part of the body)",
+      "to give a rest"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gesundheit",
+    "Körper"
+  ],
+  "ipa": "ˈaʊ̯sˌʁuːən",
+  "anmerkung": "Mit Akkusativobjekt: die Augen, die Beine ausruhen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich möchte meine Beine ausruhen.",
+      "uebersetzung": {
+        "fa": "می‌خواهم به پاهایم استراحت بدهم.",
+        "en": "I'd like to rest my legs."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "meine Beine"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Wer lange am Bildschirm arbeitet, sollte zwischendurch die Augen ausruhen.",
+      "uebersetzung": {
+        "fa": "کسی که مدت زیادی پشت صفحه‌نمایش کار می‌کند، باید گاهی به چشم‌هایش استراحت بدهد.",
+        "en": "Anyone who works at a screen for a long time should rest their eyes now and then."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Augen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "schonen",
+      "uebersetzung": {
+        "fa": "مراقب بودن، به کار نکشیدن",
+        "en": "to spare, to go easy on"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "belasten",
+      "uebersetzung": {
+        "fa": "فشار آوردن (به)",
+        "en": "to strain"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "aus- (کامل) + ruhen (استراحت کردن)",
+    "en": "aus- (fully) + ruhen (to rest)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "ausruhen",
+      "praeteritum": "ruhte aus",
+      "partizip2": "ausgeruht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "ruhe aus",
+        "du": "ruhst aus",
+        "er_sie_es": "ruht aus",
+        "wir": "ruhen aus",
+        "ihr": "ruht aus",
+        "sie_Sie": "ruhen aus"
+      },
+      "praeteritum": {
+        "ich": "ruhte aus",
+        "du": "ruhtest aus",
+        "er_sie_es": "ruhte aus",
+        "wir": "ruhten aus",
+        "ihr": "ruhtet aus",
+        "sie_Sie": "ruhten aus"
+      },
+      "konjunktiv1": {
+        "ich": "ruhe aus",
+        "du": "ruhest aus",
+        "er_sie_es": "ruhe aus",
+        "wir": "ruhen aus",
+        "ihr": "ruhet aus",
+        "sie_Sie": "ruhen aus"
+      },
+      "konjunktiv2": {
+        "ich": "ruhte aus",
+        "du": "ruhtest aus",
+        "er_sie_es": "ruhte aus",
+        "wir": "ruhten aus",
+        "ihr": "ruhtet aus",
+        "sie_Sie": "ruhten aus"
+      },
+      "imperativ": {
+        "du": "Ruh aus!",
+        "ihr": "Ruht aus!",
+        "Sie": "Ruhen Sie aus!"
+      }
+    },
+    "partizip1": "ausruhend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "aus",
+      "grundverb": "ruhen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "schonen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مراقب بودن، آسیب نرساندن",
+          "en": "to spare, to take care of"
+        },
+        "id_ref": "verb_schonen"
+      },
+      {
+        "wort": "ruhen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "استراحت کردن",
+          "en": "to rest"
+        },
+        "id_ref": "verb_ruhen"
+      },
+      {
+        "wort": "müde",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خسته",
+          "en": "tired"
+        },
+        "id_ref": "adjektiv_muede"
+      },
+      {
+        "wort": "erschöpft",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "خسته و کوفته",
+          "en": "exhausted"
+        },
+        "id_ref": "adjektiv_erschoepft"
+      },
+      {
+        "wort": "erholen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "استراحت کردن، بهبود یافتن",
+          "en": "to recover"
+        },
+        "id_ref": "verb_erholen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
