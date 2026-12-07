@@ -5,71 +5,43 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "القا کردن",
-      "منتقل کردن",
-      "میانجیگری کردن"
+      "میانجیگری کردن",
+      "وساطت کردن"
     ],
     "en": [
-      "to convey",
       "to mediate"
     ]
   },
   "niveau": "B2",
   "themen": [
-    "Gefühle",
-    "Kommunikation"
+    "Politik",
+    "Arbeit"
   ],
   "ipa": "fɛɐ̯ˈmɪtl̩n",
-  "anmerkung": "Regelmäßig (-eln: ich vermittle). Bedeutungen: القا کردن (Gefühl), میانجیگری کردن (Konflikt), واسطه شدن (Job). Konstruktion: jemandem (Dat) etwas (Akk) vermitteln.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "B2",
-      "satz": "Du vermittelst mir das Gefühl, faul zu sein.",
+      "niveau": "A2",
+      "satz": "Die Lehrerin vermittelt im Streit.",
       "uebersetzung": {
-        "fa": "به من حس تنبل‌بودن را القا می‌کنی.",
-        "en": "You give me the feeling that I'm lazy."
-      },
-      "kasus_rollen": {
-        "dativ": [
-          "mir"
-        ],
-        "akkusativ": [
-          "das Gefühl"
-        ]
+        "fa": "معلم در دعوا میانجیگری می‌کند.",
+        "en": "The teacher mediates in the argument."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Die Agentur hat mir eine gut bezahlte Stelle vermittelt.",
+      "satz": "Ein neutrales Land versucht, zwischen den beiden Kriegsparteien zu vermitteln.",
       "uebersetzung": {
-        "fa": "آژانس یک شغل با حقوق خوب برایم واسطه کرد.",
-        "en": "The agency found me a well-paid job."
+        "fa": "یک کشور بی‌طرف می‌کوشد میان دو طرف جنگ میانجیگری کند.",
+        "en": "A neutral country is trying to mediate between the two warring parties."
       }
     }
   ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "übermitteln",
-      "uebersetzung": {
-        "fa": "انتقال دادن",
-        "en": "to convey"
-      }
-    },
-    {
-      "wort": "verschaffen",
-      "uebersetzung": {
-        "fa": "فراهم کردن",
-        "en": "to procure"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -84,13 +56,16 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "vermitteln + Dat + Akk",
-        "bedeutung": "jemandem etwas vermitteln",
-        "beispiel": "Der Lehrer vermittelt den Schülern Wissen.",
+        "muster": "zwischen + Dat vermitteln",
+        "bedeutung": "eine Einigung zwischen Gegnern erreichen",
+        "beispiel": "Er vermittelt zwischen Chef und Team.",
         "uebersetzung": {
-          "fa": "معلم دانش را به دانش‌آموزان منتقل می‌کند.",
-          "en": "The teacher imparts knowledge to the students."
-        }
+          "fa": "او میان رئیس و تیم میانجیگری می‌کند.",
+          "en": "He mediates between the boss and the team."
+        },
+        "frage_sache": "wozwischen",
+        "frage_person": "zwischen wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -138,78 +113,64 @@
       }
     },
     "partizip1": "vermittelnd",
-    "nominalisierung": "die Vermittlung"
+    "nominalisierung": "die Vermittlung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "Mittel",
     "woerter": [
       {
-        "wort": "die Vermittlung",
-        "wortart": "nomen",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "میانجیگری، واسطه",
-          "en": "mediation"
-        },
-        "id_ref": "nomen_vermittlung"
-      },
-      {
-        "wort": "übermitteln",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "انتقال دادن",
-          "en": "to convey"
-        },
-        "id_ref": "verb_uebermitteln"
-      },
-      {
-        "wort": "das Gefühl",
+        "wort": "der Streit",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "احساس",
-          "en": "feeling"
+          "fa": "دعوا؛ اختلاف",
+          "en": "argument; quarrel; dispute"
         },
-        "id_ref": "nomen_gefuehl"
+        "id_ref": "nomen_streit"
       },
       {
-        "wort": "der Vermittler",
+        "wort": "der Kompromiss",
         "wortart": "nomen",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "واسطه، میانجی",
-          "en": "mediator"
+          "fa": "مصالحه",
+          "en": "compromise"
         },
-        "id_ref": "nomen_vermittler"
+        "id_ref": "nomen_kompromiss"
       },
       {
-        "wort": "verschaffen",
-        "wortart": "verb",
-        "niveau": "B2",
+        "wort": "der Feind",
+        "wortart": "nomen",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "فراهم کردن",
-          "en": "to procure"
+          "fa": "دشمن",
+          "en": "enemy"
         },
-        "id_ref": "verb_verschaffen"
+        "id_ref": "nomen_feind"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Du vermittelst mir das Gefühl, faul zu sein.",
-      "dativ": [
-        "mir"
-      ],
-      "akkusativ": [
-        "das Gefühl"
-      ],
-      "uebersetzung": {
-        "fa": "به من حس تنبل‌بودن را القا می‌کنی.",
-        "en": "You give me the feeling that I'm lazy."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

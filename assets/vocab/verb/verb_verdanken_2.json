@@ -1,0 +1,184 @@
+{
+  "schema": "3.0",
+  "id": "verb_verdanken_2",
+  "wort": "verdanken",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "ناشی شدن (از)",
+      "حاصلِ (چیزی) بودن"
+    ],
+    "en": [
+      "to be due (to)",
+      "to result (from)"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Wissenschaft"
+  ],
+  "ipa": "fɛɐ̯ˈdaŋkn̩",
+  "anmerkung": "selten: sich einer Sache verdanken",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Der Erfolg verdankt sich guter Planung.",
+      "uebersetzung": {
+        "fa": "این موفقیت حاصل برنامه‌ریزی خوب است.",
+        "en": "The success is due to good planning."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "guter Planung"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Das Ergebnis verdankt sich einer sehr genauen Untersuchung.",
+      "uebersetzung": {
+        "fa": "این نتیجه حاصل بررسی بسیار دقیقی است.",
+        "en": "The result is due to a very thorough investigation."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "einer sehr genauen Untersuchung"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + danken (تشکر کردن)",
+    "en": "ver- + danken (to thank)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich einer Sache verdanken (+ Dat)",
+        "bedeutung": "auf etwas beruhen",
+        "beispiel": "Seine Ruhe verdankt sich langer Erfahrung.",
+        "uebersetzung": {
+          "fa": "آرامشش حاصل تجربه‌ی طولانی است.",
+          "en": "His calm comes from long experience."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "verdanken",
+      "praeteritum": "verdankte",
+      "partizip2": "verdankt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verdanke",
+        "du": "verdankst",
+        "er_sie_es": "verdankt",
+        "wir": "verdanken",
+        "ihr": "verdankt",
+        "sie_Sie": "verdanken"
+      },
+      "praeteritum": {
+        "ich": "verdankte",
+        "du": "verdanktest",
+        "er_sie_es": "verdankte",
+        "wir": "verdankten",
+        "ihr": "verdanktet",
+        "sie_Sie": "verdankten"
+      },
+      "konjunktiv1": {
+        "ich": "verdanke",
+        "du": "verdankest",
+        "er_sie_es": "verdanke",
+        "wir": "verdanken",
+        "ihr": "verdanket",
+        "sie_Sie": "verdanken"
+      },
+      "konjunktiv2": {
+        "ich": "verdankte",
+        "du": "verdanktest",
+        "er_sie_es": "verdankte",
+        "wir": "verdankten",
+        "ihr": "verdanktet",
+        "sie_Sie": "verdankten"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "verdankend",
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": "danken",
+    "woerter": [
+      {
+        "wort": "beruhen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مبتنی بودن بر، ناشی شدن از",
+          "en": "to be based on"
+        },
+        "id_ref": "verb_beruhen"
+      },
+      {
+        "wort": "die Ursache",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "علت",
+          "en": "cause"
+        },
+        "id_ref": "nomen_ursache"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

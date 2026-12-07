@@ -5,80 +5,54 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "نام بردن",
-      "گفتن",
-      "نامیدن"
+      "نامیدن",
+      "نام گذاشتن"
     ],
     "en": [
-      "to name",
-      "to tell"
+      "to call",
+      "to name"
     ]
   },
-  "niveau": "B1",
+  "niveau": "A2",
   "themen": [
-    "Alltag"
+    "Familie",
+    "Sprache"
   ],
   "ipa": "ˈnɛnən",
-  "anmerkung": "Unregelmäßig (nannte, genannt; Präsens regelmäßig). Konstruktion: jemandem (Dat) etwas (Akk) nennen; auch jemanden/etwas X nennen = نامیدن.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "B1",
-      "satz": "Können Sie mir die Gründe nennen?",
+      "niveau": "A2",
+      "satz": "Wir nennen unseren Hund Max.",
       "uebersetzung": {
-        "fa": "می‌توانید دلایل را به من بگویید؟",
-        "en": "Can you tell me the reasons?"
+        "fa": "ما سگمان را ماکس می‌نامیم.",
+        "en": "We call our dog Max."
       },
       "kasus_rollen": {
-        "dativ": [
-          "mir"
-        ],
         "akkusativ": [
-          "die Gründe"
+          "unseren Hund"
         ]
       }
     },
     {
       "niveau": "B2",
-      "satz": "Können Sie mir einen Grund nennen, warum das nicht funktioniert hat?",
+      "satz": "Wegen seiner roten Haare nennen ihn alle in der Klasse nur „Fuchs“.",
       "uebersetzung": {
-        "fa": "می‌توانید دلیلی به من بگویید که چرا این کار نکرد؟",
-        "en": "Can you name me a reason why that didn't work?"
-      }
-    }
-  ],
-  "deck_hinweise": [
-    {
-      "text": {
-        "fa": "الگوی دوگانه: jdm. etw. nennen (Dat+Akk، گفتن) ولی jdn. etw. nennen (Akk+Akk، نامیدن): Sie nennt ihn einen Lügner.",
-        "en": "Dual pattern: jdm. etw. nennen (Dat+Akk, to tell) but jdn. etw. nennen (Akk+Akk, to call someone something): Sie nennt ihn einen Lügner."
+        "fa": "به خاطر موهای قرمزش همه در کلاس او را «روباه» صدا می‌زنند.",
+        "en": "Because of his red hair everyone in the class calls him \"Fox\"."
       },
-      "quelle": "dativ_akkusativ",
-      "muster": "nennen + Dat + Akk"
-    }
-  ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "angeben",
-      "uebersetzung": {
-        "fa": "ذکر کردن",
-        "en": "to state"
-      }
-    },
-    {
-      "wort": "benennen",
-      "uebersetzung": {
-        "fa": "نام‌گذاری کردن",
-        "en": "to name"
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
       }
     }
   ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": null,
@@ -90,12 +64,12 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "nennen + Dat + Akk",
-        "bedeutung": "jemandem etwas nennen",
-        "beispiel": "Nenne mir bitte deinen Namen.",
+        "muster": "jemanden/etwas + Akk nennen (doppelter Akkusativ)",
+        "bedeutung": "mit einem Namen bezeichnen",
+        "beispiel": "Wie wollt ihr das Baby nennen?",
         "uebersetzung": {
-          "fa": "لطفاً نامت را به من بگو.",
-          "en": "Please tell me your name."
+          "fa": "می‌خواهید اسم بچه را چه بگذارید؟",
+          "en": "What are you going to call the baby?"
         }
       }
     ],
@@ -144,78 +118,64 @@
       }
     },
     "partizip1": "nennend",
-    "nominalisierung": "die Nennung"
+    "nominalisierung": "die Nennung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "nennen",
     "woerter": [
       {
-        "wort": "der Name",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "نام",
-          "en": "name"
-        },
-        "id_ref": "nomen_name"
-      },
-      {
-        "wort": "sagen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "گفتن",
-          "en": "to say"
-        },
-        "id_ref": "verb_sagen"
-      },
-      {
-        "wort": "der Grund",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "دلیل",
-          "en": "reason"
-        },
-        "id_ref": "nomen_grund"
-      },
-      {
         "wort": "heißen",
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "نامیده شدن",
+          "fa": "نام داشتن",
           "en": "to be called"
         },
         "id_ref": "verb_heissen"
       },
       {
-        "wort": "angeben",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "das Kind",
+        "wortart": "nomen",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "ذکر کردن",
-          "en": "to state"
+          "fa": "بچه",
+          "en": "child"
         },
-        "id_ref": "verb_angeben"
+        "id_ref": "nomen_kind"
+      },
+      {
+        "wort": "das Baby",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نوزاد",
+          "en": "baby"
+        },
+        "id_ref": "nomen_baby"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Können Sie mir die Gründe nennen?",
-      "dativ": [
-        "mir"
-      ],
-      "akkusativ": [
-        "die Gründe"
-      ],
-      "uebersetzung": {
-        "fa": "می‌توانید دلایل را به من بگویید؟",
-        "en": "Can you tell me the reasons?"
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

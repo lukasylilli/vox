@@ -5,68 +5,59 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "ارائه کردن",
-      "معرفی کردن"
+      "تقدیم کردن",
+      "تعارف کردن"
     ],
     "en": [
-      "to present"
+      "to offer",
+      "to hand (sb sth)"
     ]
   },
-  "niveau": "B2",
+  "niveau": "C1",
   "themen": [
-    "Arbeit"
+    "Kommunikation"
   ],
   "ipa": "pʁɛzɛnˈtiːʁən",
-  "anmerkung": "Regelmäßig (-ieren → präsentiert). Konstruktion: jemandem (Dat) etwas (Akk) präsentieren.",
+  "anmerkung": "bildungssprachlich",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "B2",
-      "satz": "Heute präsentiere ich Ihnen unsere neue Kollektion.",
+      "niveau": "B1",
+      "satz": "Der Kellner präsentiert uns die Weinkarte.",
       "uebersetzung": {
-        "fa": "امروز مجموعه‌ی جدیدمان را به شما ارائه می‌کنم.",
-        "en": "Today I'll present our new collection to you."
+        "fa": "گارسون فهرست شراب‌ها را به ما تقدیم می‌کند.",
+        "en": "The waiter presents us with the wine list."
       },
       "kasus_rollen": {
         "dativ": [
-          "Ihnen"
+          "uns"
         ],
         "akkusativ": [
-          "unsere neue Kollektion"
+          "die Weinkarte"
         ]
       }
     },
     {
       "niveau": "B2",
-      "satz": "Auf der Messe präsentiert das Unternehmen den Besuchern seine neuesten Produkte.",
+      "satz": "Am Ende des Abends präsentierte man den Gästen ein kleines Geschenk.",
       "uebersetzung": {
-        "fa": "شرکت در نمایشگاه جدیدترین محصولاتش را به بازدیدکنندگان ارائه می‌دهد.",
-        "en": "At the trade fair the company presents its latest products to the visitors."
+        "fa": "آخر شب به مهمان‌ها یک هدیه‌ی کوچک تقدیم کردند.",
+        "en": "At the end of the evening the guests were presented with a small gift."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "den Gästen"
+        ],
+        "akkusativ": [
+          "ein kleines Geschenk"
+        ]
       }
     }
   ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "vorstellen",
-      "uebersetzung": {
-        "fa": "معرفی/ارائه کردن",
-        "en": "to present"
-      }
-    },
-    {
-      "wort": "zeigen",
-      "uebersetzung": {
-        "fa": "نشان دادن",
-        "en": "to show"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": null,
@@ -78,12 +69,12 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "präsentieren + Dat + Akk",
-        "bedeutung": "jemandem etwas präsentieren",
-        "beispiel": "Er präsentiert der Jury sein Projekt.",
+        "muster": "jemandem etwas präsentieren (+ Dat + Akk)",
+        "bedeutung": "überreichen, zur Auswahl anbieten",
+        "beispiel": "Sie präsentierte ihm die Rechnung.",
         "uebersetzung": {
-          "fa": "او پروژه‌اش را به هیئت داوران ارائه می‌دهد.",
-          "en": "He presents his project to the jury."
+          "fa": "او صورتحساب را به او تقدیم کرد.",
+          "en": "She presented him with the bill."
         }
       }
     ],
@@ -132,80 +123,64 @@
       }
     },
     "partizip1": "präsentierend",
-    "nominalisierung": "die Präsentation"
+    "nominalisierung": "die Präsentation",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "präsentieren",
     "woerter": [
       {
-        "wort": "die Präsentation",
+        "wort": "das Tablett",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "ارائه، پرزنتیشن",
-          "en": "presentation"
+          "fa": "سینی",
+          "en": "tray"
         },
-        "id_ref": "nomen_praesentation"
+        "id_ref": "nomen_tablett"
       },
       {
-        "wort": "vorstellen",
-        "wortart": "verb",
+        "wort": "höflich",
+        "wortart": "adjektiv",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "معرفی کردن",
-          "en": "to introduce"
+          "fa": "مؤدب",
+          "en": "polite"
         },
-        "homograph": "3",
-        "id_ref": "verb_vorstellen_3"
+        "id_ref": "adjektiv_hoeflich"
       },
       {
-        "wort": "zeigen",
-        "wortart": "verb",
+        "wort": "genau",
+        "wortart": "adjektiv",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "نشان دادن",
-          "en": "to show"
+          "fa": "دقیق",
+          "en": "exact, precise"
         },
-        "homograph": "2",
-        "id_ref": "verb_zeigen_2"
+        "id_ref": "adjektiv_genau"
       },
       {
-        "wort": "das Produkt",
+        "wort": "die Hand",
         "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "محصول",
-          "en": "product"
+          "fa": "خوشایند",
+          "en": "pleasant"
         },
-        "id_ref": "nomen_produkt"
-      },
-      {
-        "wort": "vorführen",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "نمایش دادن",
-          "en": "to demonstrate"
-        },
-        "id_ref": "verb_vorfuehren"
+        "id_ref": "adjektiv_angenehm"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Heute präsentiere ich Ihnen unsere neue Kollektion.",
-      "dativ": [
-        "Ihnen"
-      ],
-      "akkusativ": [
-        "unsere neue Kollektion"
-      ],
-      "uebersetzung": {
-        "fa": "امروز مجموعه‌ی جدیدمان را به شما ارائه می‌کنم.",
-        "en": "Today I'll present our new collection to you."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

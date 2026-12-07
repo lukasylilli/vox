@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-07 (deck ③ — دور ۶)** — +۱۷ کارت با Duden؛ انتقال deck برای nennen (`_2`)، präsentieren (`_2`)، vermitteln (`_4`)؛ ارجاع‌ها به معنی درست؛ schulden و verheimlichen ok.
 - **2026-12-07 (deck ③ — دور ۵)** — +۲۰ کارت با Duden (borgen، bringen ۸ کارت، entziehen، erlauben، erleichtern، gestatten، leihen، liefern، mitteilen)؛ ermöglichen ok؛ ارجاع chauffieren ⇒ `verb_bringen_2`.
 - **2026-12-07 (deck ③ — دور ۴)** — +۲۵ کارت با Duden؛ انتقال deck برای glauben (`_2`)، schmecken (`_2`)، beschreiben (`_2`)؛ ۶۸ ارجاع به معنی درست؛ کارت جمله‌ی passen و wehtun با معنی deck هماهنگ شد. schicken، gefallen، unterstützen: Duden باز نشد.
 - **2026-12-07 (deck ③ — دور ۳، انتقال deck)** — verschreiben، vorstellen، zeigen: معنی deck ≠ معنی ۱ Duden ⇒ id قدیمی = معنی ۱ (از نو نوشته شد، بدون محتوای deck)، کارت deck کامل (جمله، نکته، `kasus_karte`، wortnetz) به `verb_verschreiben_3` / `verb_vorstellen_3` / `verb_zeigen_2` منتقل شد؛ `karte` در `dativ_akkusativ_data.json`، ۶ کارت جمله، کتاب `dativ_akkusativ_verben` و ۴۶ ارجاع (به معنی درست، مثلاً «تصور کردن» ⇒ `verb_vorstellen_6`) به‌روز شد. +۱۱ کارت.

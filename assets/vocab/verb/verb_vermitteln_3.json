@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_vermitteln_3",
+  "wort": "vermitteln",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کار، خانه) پیدا کردن برای کسی",
+      "معرفی کردن (به جایی)"
+    ],
+    "en": [
+      "to place (sb in a job)",
+      "to find (sb a job, flat)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Arbeit"
+  ],
+  "ipa": "fɛɐ̯ˈmɪtl̩n",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Das Amt vermittelt Arbeitslose an Firmen.",
+      "uebersetzung": {
+        "fa": "اداره بیکاران را به شرکت‌ها معرفی می‌کند.",
+        "en": "The office places unemployed people with companies."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Arbeitslose"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Agentur hat ihr innerhalb von zwei Wochen eine Wohnung vermittelt.",
+      "uebersetzung": {
+        "fa": "آژانس در عرض دو هفته برایش یک آپارتمان پیدا کرد.",
+        "en": "The agency found her a flat within two weeks."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihr"
+        ],
+        "akkusativ": [
+          "eine Wohnung"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + Mittel (وسیله، میانه) → واسطه شدن",
+    "en": "ver- + Mittel (means/middle) → to mediate"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden an + Akk vermitteln",
+        "bedeutung": "jemanden mit einer Stelle in Verbindung bringen",
+        "beispiel": "Sie wurde an eine Pflegeschule vermittelt.",
+        "uebersetzung": {
+          "fa": "او به یک مدرسه‌ی پرستاری معرفی شد.",
+          "en": "She was placed at a nursing school."
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "vermitteln",
+      "praeteritum": "vermittelte",
+      "partizip2": "vermittelt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "vermittle",
+        "du": "vermittelst",
+        "er_sie_es": "vermittelt",
+        "wir": "vermitteln",
+        "ihr": "vermittelt",
+        "sie_Sie": "vermitteln"
+      },
+      "praeteritum": {
+        "ich": "vermittelte",
+        "du": "vermitteltest",
+        "er_sie_es": "vermittelte",
+        "wir": "vermittelten",
+        "ihr": "vermitteltet",
+        "sie_Sie": "vermittelten"
+      },
+      "konjunktiv1": {
+        "ich": "vermittele",
+        "du": "vermittelest",
+        "er_sie_es": "vermittele",
+        "wir": "vermitteln",
+        "ihr": "vermittelet",
+        "sie_Sie": "vermitteln"
+      },
+      "konjunktiv2": {
+        "ich": "vermittelte",
+        "du": "vermitteltest",
+        "er_sie_es": "vermittelte",
+        "wir": "vermittelten",
+        "ihr": "vermitteltet",
+        "sie_Sie": "vermittelten"
+      },
+      "imperativ": {
+        "du": "Vermittle!",
+        "ihr": "Vermittelt!",
+        "Sie": "Vermitteln Sie!"
+      }
+    },
+    "partizip1": "vermittelnd",
+    "nominalisierung": "die Vermittlung"
+  },
+  "wortnetz": {
+    "grundwort": "Mittel",
+    "woerter": [
+      {
+        "wort": "die Agentur",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آژانس، نمایندگی",
+          "en": "agency"
+        },
+        "id_ref": "nomen_agentur"
+      },
+      {
+        "wort": "der/die Arbeitslose",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "بیکار (شخص)",
+          "en": "unemployed person"
+        },
+        "id_ref": "nomen_arbeitslose"
+      },
+      {
+        "wort": "die Firma",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شرکت",
+          "en": "company"
+        },
+        "id_ref": "nomen_firma"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
