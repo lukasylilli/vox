@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-07 (deck ③ — ۷ فعل منتظر Duden)** — Duden نه مستقیم باز شد نه از راه Chrome (افزونه وصل نبود) ⇒ به خواست Lukas این ۷ فعل برای بعد ثبت شد: schicken، gefallen، unterstützen، raten، nützen، liegen، überlassen. جا: PLAN «⏭️ قدم بعدی» بند deck ③ «📌 منتظر Duden». هیچ کارتی حدسی ساخته نشد.
 - **2026-12-07 (deck ③ — دور ۹)** — +۱۹ کارت با Duden (beantworten، beibringen، bestellen، beweisen، kochen، fragen، heiraten …)؛ انتقال deck: entgehen (`_2`)، anvertrauen (`_2`، دو کارت جمله با معنی «در میان گذاشتن» هماهنگ شد)؛ ۵ ارجاع (kochen² «جوشیدن»، fragen² «um»). Duden برای schicken، gefallen، unterstützen، raten، nützen، liegen، überlassen باز هم باز نشد ⇒ باز ماند.
 - **2026-12-07 (deck ③ — دور ۸)** — +۳۰ کارت با Duden (einfallen ۷ کارت، vergeben ۵ …)؛ انتقال deck: passieren (`_2`)، dienen (`_2`)؛ entfallen: کارت deck = معنی Dativ؛ ۲۲ ارجاع؛ کارت جمله‌ی entgegenkommen با معنی deck هماهنگ شد. raten و nützen: Duden باز نشد.
 - **2026-12-07 (deck ③ — دور ۷)** — +۱۶ کارت با Duden؛ انتقال deck برای versprechen (`_2`)، wegnehmen (`_2`)، wünschen (`_3`)؛ folgen فقط الگوی Dativ روی کارت اصلی ماند (auf/aus به کارت‌های ۳ و ۴)؛ ارجاع‌ها به معنی درست.
