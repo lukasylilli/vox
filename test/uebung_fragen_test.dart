@@ -72,6 +72,14 @@ void main() {
             .antwort
     };
     expect(antworten, {'worauf', 'auf wen'});
+    // Lukas 2026-12-07: die Präposition steht nicht in der Frage
+    final f = uebungFrage(uebungFragewort, auf, byId,
+        schreiben: false, zufall: Random(4))!;
+    expect(f.frage.contains(' auf'), isFalse);
+    expect(f.frage, startsWith('sich freuen — '));
+    expect(f.optionen, contains(f.antwort));
+    // Fragewörter der Schwesterkarte (gleiche Vorderseite) nie als Ablenker
+    expect(f.optionen.any((o) => o == 'worüber' || o == 'über wen'), isFalse);
     expect(uebungPasst(uebungFragewort, nomen, byId), isFalse);
   });
 
@@ -83,7 +91,8 @@ void main() {
     // Lukas 2026-12-07: nie Auswahl — «die Suche nach» stünde sichtbar da.
     expect(f.schreiben, isTrue);
     expect(f.optionen, isEmpty);
-    expect(['verb_sich_freuen_auf', 'verb_sich_freuen_ueber'], contains(f.gezeigt));
+    // gleiche Präposition in Frage und Antwort (Lukas 2026-12-07)
+    expect(f.gezeigt, 'verb_sich_freuen_ueber');
     expect(uebungPasst(uebungFamilieFormen, auf, byId), isTrue);
   });
 

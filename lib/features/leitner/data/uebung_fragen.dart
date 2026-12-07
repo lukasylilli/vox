@@ -127,6 +127,48 @@ List<Map<String, dynamic>> _geschwister(
   ];
 }
 
+/// Geschwister mit DERSELBEN Präposition (Lukas 2026-12-07: «die Freude
+/// über» ⇒ «sich freuen über», nie «sich freuen auf»).
+List<Map<String, dynamic>> _geschwisterGleichePraep(
+        Map<String, dynamic> e, Map<String, Map<String, dynamic>> byId) =>
+    [
+      for (final g in _geschwister(e, byId))
+        if (_pk(g)!['praeposition'] == _pk(e)!['praeposition'] &&
+            // gleich geschrieben (das Vertrauen in ⇒ vertrauen in) ⇒ die
+            // Antwort stünde in der Frage — keine Frage.
+            _kern(g) != _kern(e))
+          g,
+    ];
+
+/// Wort ohne Artikel/«sich», klein («das Vertrauen in» ⇒ «vertrauen in»).
+String _kern(Map<String, dynamic> e) => '${e['wort']}'
+    .replaceFirst(RegExp(r'^(der|die|das|sich) '), '')
+    .toLowerCase()
+    .trim();
+
+/// Hinweis in der Frage (Lukas 2026-12-07): bei Wörtern mit mehreren
+/// Präpositionen wären sonst mehrere Antworten richtig («arbeiten ___»: an /
+/// bei / mit). Daher zuerst die Übersetzung des Deck-Satzes der Karte
+/// («او روی یک پروژه جدید کار می‌کند»), sonst der Situationshinweis der
+/// Vorderseite (Regel 28), sonst die Bedeutung.
+Map<String, String>? _bedeutungHinweis(Map<String, dynamic> e) {
+  final l = e['luecke'];
+  final lu = l is Map ? l['uebersetzung'] : null;
+  if (lu is Map && lu['fa'] is String && lu['en'] is String) {
+    return {'fa': lu['fa'] as String, 'en': lu['en'] as String};
+  }
+  final hv = e['hinweis_vorne'];
+  if (hv is Map && hv['fa'] is String && hv['en'] is String) {
+    return {'fa': hv['fa'] as String, 'en': hv['en'] as String};
+  }
+  final u = (e['uebersetzung'] as Map?) ?? const {};
+  String erst(Object? x) =>
+      x is List && x.isNotEmpty ? '${x.first}' : (x is String ? x : '');
+  final fa = erst(u['fa']), en = erst(u['en']);
+  if (fa.isEmpty && en.isEmpty) return null;
+  return {'fa': fa, 'en': en};
+}
+
 /// Gibt es für diese Karte eine Frage dieser Übung?
 bool uebungPasst(String uebung, Map<String, dynamic>? e,
     Map<String, Map<String, dynamic>> byId) {
@@ -138,7 +180,7 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
     uebungPraeposition => true,
     uebungKasus => pk['kasus'] == 'akkusativ' || pk['kasus'] == 'dativ',
     uebungFragewort => pk['frage_sache'] is String,
-    uebungFamilieFormen => _geschwister(e, byId).isNotEmpty,
+    uebungFamilieFormen => _geschwisterGleichePraep(e, byId).isNotEmpty,
     uebungFamilieLuecke =>
       e['luecke'] is Map && _geschwister(e, byId).isNotEmpty,
     _ => false,
@@ -173,10 +215,7 @@ UebungFrage? uebungFrage(
   final id = e['id'] as String;
   final ohne = pk['ohne_praeposition'] as String;
   final praep = pk['praeposition'] as String;
-  final hv = e['hinweis_vorne'];
-  final hinweis = hv is Map
-      ? {'fa': '${hv['fa']}', 'en': '${hv['en']}'}
-      : null;
+  final hinweis = _bedeutungHinweis(e);
 
   // Präpositionen der Schwesterkarten mit gleicher Vorderseite wären
   // ebenfalls «richtig» — nie als Ablenker.
@@ -210,41 +249,44 @@ UebungFrage? uebungFrage(
         optionen: const ['Akkusativ', 'Dativ'],
       );
     case uebungFragewort:
+      // Lukas 2026-12-07: «aufhören mit — Worauf/Worüber/Womit» verrät die
+      // Antwort. Die Präposition steht daher NICHT in der Frage — nur das
+      // Wort ohne Präposition + Bedeutung als Hinweis; die Optionen sind
+      // Fragewörter anderer Präpositionen (nie die einer Schwesterkarte mit
+      // gleicher Vorderseite — sie wären auch richtig).
       final person = pk['frage_person'];
       final nachPerson = person is String && r.nextBool();
-      final antwort = nachPerson ? person : pk['frage_sache'] as String;
-      // Lukas 2026-12-07: die Präposition steht in der Frage — Optionen mit
-      // ANDEREN Präpositionen verraten die Antwort. Daher dieselbe
-      // Präposition, geprüft wird das Wissen: Person ⇒ wen oder wem?
-      // Sache ⇒ wo- oder wor-? (oder umgangssprachlich «über was»).
-      final alle = nachPerson
-          ? {
-              antwort,
-              if (antwort.endsWith(' wen'))
-                '${antwort.substring(0, antwort.length - 4)} wem'
-              else if (antwort.endsWith(' wem'))
-                '${antwort.substring(0, antwort.length - 4)} wen',
-            }
-          : {
-              antwort,
-              'wo$praep',
-              'wor$praep',
-              '$praep was',
-            };
+      final feld = nachPerson ? 'frage_person' : 'frage_sache';
+      final antwort = pk[feld] as String;
+      final verboten = {
+        for (final g in byId.values)
+          if (_pk(g) case final p?)
+            if (p['ohne_praeposition'] == ohne && g['id'] != id)
+              if (p[feld] case final String w) w,
+      };
+      final alle = {
+        for (final g in byId.values)
+          if (_pk(g) case final p?)
+            if (p[feld] case final String w) w,
+      };
       return UebungFrage(
         wortId: id,
         uebung: uebung,
-        frage: '${e['wort']} — ${nachPerson ? '👤' : '📦'} ___?',
+        frage: '$ohne — ${nachPerson ? '👤' : '📦'} ___?',
         hinweis: {
-          'fa': nachPerson ? 'سؤال برای شخص' : 'سؤال برای چیز',
-          'en': nachPerson ? 'question about a person' : 'question about a thing',
+          'fa': '${hinweis?['fa'] ?? ''} · '
+              '${nachPerson ? 'سؤال برای شخص' : 'سؤال برای چیز'}',
+          'en': '${hinweis?['en'] ?? ''} · '
+              '${nachPerson ? 'question about a person' : 'question about a thing'}',
         },
         antwort: antwort,
-        optionen: schreiben ? const [] : ([...alle]..shuffle(r)),
+        optionen:
+            schreiben ? const [] : _mitAblenkern(antwort, alle, verboten, r),
       );
     case uebungFamilieFormen:
-      // Gezeigt: eine Form der Familie; gefragt: DIESE Karte (ihr Stand).
-      final gez = (_geschwister(e, byId)..shuffle(r)).first;
+      // Gezeigt: eine Form der Familie MIT DERSELBEN Präposition; gefragt:
+      // DIESE Karte (ihr Stand). Immer getippt (uebungenImmerSchreiben).
+      final gez = (_geschwisterGleichePraep(e, byId)..shuffle(r)).first;
       final art = e['wortart'] as String;
       final antwort = e['wort'] as String;
       return UebungFrage(
@@ -257,21 +299,21 @@ UebungFrage? uebungFrage(
         // immer getippt (uebungenImmerSchreiben)
       );
     case uebungFamilieLuecke:
-      // Dieselbe Frage wie familie_formen, aber als Lücke in einem Satz
-      // der Karte (vokabLueckeAusKarte): gezeigt die andere Form, gesucht
-      // das Wort im Satz, genau wie dort geschrieben.
-      final gez = (_geschwister(e, byId)..shuffle(r)).first;
+      // Lukas 2026-12-07: «Die Arbeit an ⇒ Verb · Er ___ bei …» verriet das
+      // Wort. Jetzt: nur der Satz mit Lücke + Wortart + Bedeutung der Karte
+      // als Hinweis; getippt, genau wie im Satz.
       final art = e['wortart'] as String;
       final l = (e['luecke'] as Map).cast<String, dynamic>();
-      final antwort = l['antwort'] as String;
+      final bed = _bedeutungHinweis(e);
       return UebungFrage(
         wortId: id,
         uebung: uebung,
-        frage: '${gez['wort']}  ⇒  ${_artName[art]}\n\n${l['satz']}',
-        hinweis: {'fa': _artFa[art]!, 'en': _artName[art]!},
-        antwort: antwort,
-        gezeigt: gez['id'] as String,
-        // immer getippt (uebungenImmerSchreiben)
+        frage: '${_artName[art]} ?\n\n${l['satz']}',
+        hinweis: {
+          'fa': '${_artFa[art]!} · ${bed?['fa'] ?? ''}',
+          'en': '${_artName[art]!} · ${bed?['en'] ?? ''}',
+        },
+        antwort: l['antwort'] as String,
       );
   }
   return null;
