@@ -5,61 +5,51 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "آرزو کردن"
+      "آرزو داشتن",
+      "دلِ (کسی چیزی را) خواستن"
     ],
     "en": [
-      "to wish"
+      "to wish for",
+      "to want"
     ]
   },
   "niveau": "A2",
   "themen": [
-    "Beziehungen",
     "Gefühle"
   ],
   "ipa": "ˈvʏnʃn̩",
-  "anmerkung": "Regelmäßig. Konstruktion: jemandem (Dat) etwas (Akk) wünschen; reflexiv sich (Dat) etwas wünschen = آرزو داشتن.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "A2",
-      "satz": "Ich wünsche Ihnen gute Besserung.",
+      "niveau": "A1",
+      "satz": "Ich wünsche mir ein Fahrrad.",
       "uebersetzung": {
-        "fa": "برایتان بهبودی آرزو می‌کنم.",
-        "en": "I wish you a quick recovery."
+        "fa": "من آرزوی یک دوچرخه دارم.",
+        "en": "I want a bike."
       },
       "kasus_rollen": {
         "dativ": [
-          "Ihnen"
+          "mir"
         ],
         "akkusativ": [
-          "gute Besserung"
+          "ein Fahrrad"
         ]
       }
     },
     {
       "niveau": "B1",
-      "satz": "Zum neuen Jahr wünsche ich dir Gesundheit und Erfolg.",
+      "satz": "Ich wünschte, ich hätte mehr Zeit für meine Familie.",
       "uebersetzung": {
-        "fa": "برای سال نو برایت سلامتی و موفقیت آرزو می‌کنم.",
-        "en": "For the new year I wish you health and success."
+        "fa": "کاش وقت بیشتری برای خانواده‌ام داشتم.",
+        "en": "I wish I had more time for my family."
       }
     }
   ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "gönnen",
-      "uebersetzung": {
-        "fa": "روا داشتن، آرزوی خیر",
-        "en": "to wish sb well"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": null,
@@ -68,15 +58,15 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "nein",
+    "reflexiv": "optional",
     "rektion": [
       {
-        "muster": "wünschen + Dat + Akk",
-        "bedeutung": "jemandem etwas wünschen",
-        "beispiel": "Ich wünsche dir alles Gute.",
+        "muster": "sich (Dat) etwas wünschen (+ Akk)",
+        "bedeutung": "einen Wunsch hegen",
+        "beispiel": "Was wünschst du dir zum Geburtstag?",
         "uebersetzung": {
-          "fa": "برایت بهترین‌ها را آرزو می‌کنم.",
-          "en": "I wish you all the best."
+          "fa": "برای تولدت چه آرزویی داری؟",
+          "en": "What do you want for your birthday?"
         }
       }
     ],
@@ -125,7 +115,8 @@
       }
     },
     "partizip1": "wünschend",
-    "nominalisierung": "der Wunsch"
+    "nominalisierung": "der Wunsch",
+    "reflexivpronomen_kasus": "dativ"
   },
   "wortnetz": {
     "grundwort": "wünschen",
@@ -141,6 +132,16 @@
         "id_ref": "nomen_wunsch"
       },
       {
+        "wort": "das Geschenk",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "هدیه",
+          "en": "present"
+        },
+        "id_ref": "nomen_geschenk"
+      },
+      {
         "wort": "hoffen",
         "wortart": "verb",
         "niveau": "A2",
@@ -151,52 +152,27 @@
         "id_ref": "verb_hoffen"
       },
       {
-        "wort": "gratulieren",
-        "wortart": "verb",
-        "niveau": "A2",
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "تبریک گفتن",
-          "en": "to congratulate"
+          "fa": "دقیق",
+          "en": "exact, precise"
         },
-        "id_ref": "verb_gratulieren"
+        "id_ref": "adjektiv_genau"
       },
       {
-        "wort": "das Glück",
+        "wort": "die Hand",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "خوشبختی، شانس",
-          "en": "luck, happiness"
+          "fa": "دست",
+          "en": "hand"
         },
-        "id_ref": "nomen_glueck"
-      },
-      {
-        "wort": "träumen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "رؤیا دیدن",
-          "en": "to dream"
-        },
-        "id_ref": "verb_traeumen"
+        "id_ref": "nomen_hand"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Ich wünsche Ihnen gute Besserung.",
-      "dativ": [
-        "Ihnen"
-      ],
-      "akkusativ": [
-        "gute Besserung"
-      ],
-      "uebersetzung": {
-        "fa": "برایتان بهبودی آرزو می‌کنم.",
-        "en": "I wish you a quick recovery."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

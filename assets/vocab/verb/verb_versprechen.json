@@ -5,67 +5,43 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "قول دادن"
+      "اشتباهی گفتن",
+      "زبان (کسی) لغزیدن"
     ],
     "en": [
-      "to promise"
+      "to make a slip of the tongue",
+      "to misspeak"
     ]
   },
-  "niveau": "B1",
+  "niveau": "B2",
   "themen": [
-    "Beziehungen"
+    "Kommunikation"
   ],
   "ipa": "fɛɐ̯ˈʃpʁɛçn̩",
-  "anmerkung": "Unregelmäßig (e→i: du versprichst, er verspricht; Präteritum versprach, Partizip versprochen). Konstruktion: jemandem (Dat) etwas (Akk) versprechen.",
+  "anmerkung": "immer reflexiv: sich versprechen",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "B1",
-      "satz": "Ich verspreche Ihnen viele Verbesserungen.",
+      "niveau": "A2",
+      "satz": "Entschuldigung, ich habe mich versprochen.",
       "uebersetzung": {
-        "fa": "به شما قول بهبودهای زیادی را می‌دهم.",
-        "en": "I promise you many improvements."
-      },
-      "kasus_rollen": {
-        "dativ": [
-          "Ihnen"
-        ],
-        "akkusativ": [
-          "viele Verbesserungen"
-        ]
+        "fa": "ببخشید، اشتباهی گفتم.",
+        "en": "Sorry, I misspoke."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Sie hat mir versprochen, dass sie pünktlich sein wird.",
+      "satz": "Vor lauter Aufregung hat sich der Redner mehrmals versprochen.",
       "uebersetzung": {
-        "fa": "او به من قول داد که سر وقت خواهد بود.",
-        "en": "She promised me that she would be on time."
+        "fa": "سخنران از شدت هیجان چند بار زبانش لغزید.",
+        "en": "The speaker was so nervous that he misspoke several times."
       }
     }
   ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "zusagen",
-      "uebersetzung": {
-        "fa": "قول دادن",
-        "en": "to agree, to promise"
-      }
-    },
-    {
-      "wort": "geloben",
-      "uebersetzung": {
-        "fa": "سوگند/عهد بستن",
-        "en": "to vow"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -77,15 +53,15 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "nein",
+    "reflexiv": "obligatorisch",
     "rektion": [
       {
-        "muster": "versprechen + Dat + Akk",
-        "bedeutung": "jemandem etwas versprechen",
-        "beispiel": "Ich verspreche dir meine Hilfe.",
+        "muster": "sich versprechen",
+        "bedeutung": "versehentlich etwas anderes sagen",
+        "beispiel": "Da hast du dich versprochen.",
         "uebersetzung": {
-          "fa": "کمکم را به تو قول می‌دهم.",
-          "en": "I promise you my help."
+          "fa": "اینجا اشتباهی گفتی.",
+          "en": "That was a slip of the tongue."
         }
       }
     ],
@@ -128,85 +104,70 @@
         "sie_Sie": "versprächen"
       },
       "imperativ": {
-        "du": "Versprich!",
-        "ihr": "Versprecht!",
-        "Sie": "Versprechen Sie!"
+        "du": null,
+        "ihr": null,
+        "Sie": null
       }
     },
     "partizip1": "versprechend",
-    "nominalisierung": "das Versprechen"
+    "nominalisierung": "das Versprechen",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "sprechen",
     "woerter": [
       {
-        "wort": "das Versprechen",
+        "wort": "der Fehler",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "قول",
-          "en": "promise"
+          "fa": "اشتباه",
+          "en": "mistake"
         },
-        "id_ref": "nomen_versprechen"
+        "id_ref": "nomen_fehler"
       },
       {
-        "wort": "zusagen",
+        "wort": "sagen",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "قول دادن",
-          "en": "to promise"
+          "fa": "گفتن",
+          "en": "to say"
         },
-        "id_ref": "verb_zusagen"
+        "id_ref": "verb_sagen"
       },
       {
-        "wort": "halten",
-        "wortart": "verb",
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "نگه داشتن (قول)",
-          "en": "to keep (a promise)"
+          "fa": "خوشایند",
+          "en": "pleasant"
         },
-        "id_ref": "verb_halten"
-      },
-      {
-        "wort": "das Wort",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "قول",
-          "en": "word"
-        },
-        "homograph": "6",
-        "id_ref": "nomen_wort_6"
-      },
-      {
-        "wort": "schwören",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "سوگند خوردن",
-          "en": "to swear"
-        },
-        "id_ref": "verb_schwoeren"
+        "id_ref": "adjektiv_angenehm"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Ich verspreche Ihnen viele Verbesserungen.",
-      "dativ": [
-        "Ihnen"
-      ],
-      "akkusativ": [
-        "viele Verbesserungen"
-      ],
-      "uebersetzung": {
-        "fa": "به شما قول بهبودهای زیادی را می‌دهم.",
-        "en": "I promise you many improvements."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

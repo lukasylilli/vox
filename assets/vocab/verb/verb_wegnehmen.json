@@ -5,76 +5,53 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "گرفتن، برداشتن (از کسی)"
+      "برداشتن (از جایی)"
     ],
     "en": [
-      "to take away"
+      "to take away",
+      "to remove"
     ]
   },
-  "niveau": "B1",
+  "niveau": "A2",
   "themen": [
     "Alltag"
   ],
   "ipa": "ˈvɛkˌneːmən",
-  "anmerkung": "Trennbar: Ich nehme … weg. Unregelmäßig (e→i: du nimmst weg, er nimmt weg; nahm weg, weggenommen). Konstruktion: jemandem (Dat) etwas (Akk) wegnehmen.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "B1",
-      "satz": "Max nahm seiner Schwester das Spielzeug weg.",
+      "niveau": "A2",
+      "satz": "Nimm bitte das Glas vom Tisch weg!",
       "uebersetzung": {
-        "fa": "مکس اسباب‌بازی را از خواهرش گرفت.",
-        "en": "Max took the toy away from his sister."
+        "fa": "لطفاً لیوان را از روی میز بردار!",
+        "en": "Please take the glass off the table!"
       },
       "kasus_rollen": {
-        "dativ": [
-          "seiner Schwester"
-        ],
         "akkusativ": [
-          "das Spielzeug"
+          "das Glas"
         ]
       }
     },
     {
       "niveau": "B2",
-      "satz": "Der Lehrer hat dem Schüler das Handy weggenommen.",
+      "satz": "Nach dem Fest nahmen die Helfer die Dekoration wieder weg.",
       "uebersetzung": {
-        "fa": "معلم موبایل را از دانش‌آموز گرفت.",
-        "en": "The teacher took the phone away from the student."
+        "fa": "پس از جشن، کمک‌کنندگان تزیینات را دوباره برداشتند.",
+        "en": "After the party the helpers took the decorations down again."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Dekoration"
+        ]
       }
     }
   ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "entziehen",
-      "uebersetzung": {
-        "fa": "سلب کردن",
-        "en": "to take away, to withdraw"
-      }
-    },
-    {
-      "wort": "nehmen",
-      "uebersetzung": {
-        "fa": "گرفتن",
-        "en": "to take"
-      }
-    }
-  ],
-  "antonyme": [
-    {
-      "wort": "geben",
-      "uebersetzung": {
-        "fa": "دادن",
-        "en": "to give"
-      }
-    }
-  ],
+  "synonyme": [],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "weg (دور) + nehmen (گرفتن)",
@@ -88,12 +65,12 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "wegnehmen + Dat + Akk",
-        "bedeutung": "jemandem etwas wegnehmen",
-        "beispiel": "Nimm dem Kind die Schere weg!",
+        "muster": "etwas wegnehmen (+ Akk)",
+        "bedeutung": "von einem Ort entfernen",
+        "beispiel": "Nimm die Hand weg!",
         "uebersetzung": {
-          "fa": "قیچی را از کودک بگیر!",
-          "en": "Take the scissors away from the child!"
+          "fa": "دستت را بردار!",
+          "en": "Take your hand away!"
         }
       }
     ],
@@ -142,78 +119,64 @@
       }
     },
     "partizip1": "wegnehmend",
-    "nominalisierung": "das Wegnehmen"
+    "nominalisierung": "das Wegnehmen",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "nehmen",
     "woerter": [
       {
-        "wort": "nehmen",
-        "wortart": "verb",
+        "wort": "der Tisch",
+        "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "گرفتن",
-          "en": "to take"
+          "fa": "میز",
+          "en": "table"
         },
-        "id_ref": "verb_nehmen"
+        "id_ref": "nomen_tisch"
       },
       {
-        "wort": "geben",
-        "wortart": "verb",
+        "wort": "genau",
+        "wortart": "adjektiv",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "دادن",
-          "en": "to give"
+          "fa": "دقیق",
+          "en": "exact, precise"
         },
-        "id_ref": "verb_geben"
+        "id_ref": "adjektiv_genau"
       },
       {
-        "wort": "entziehen",
-        "wortart": "verb",
-        "niveau": "B2",
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "سلب کردن",
-          "en": "to withdraw"
+          "fa": "دست",
+          "en": "hand"
         },
-        "id_ref": "verb_entziehen"
+        "id_ref": "nomen_hand"
       },
       {
-        "wort": "zurückgeben",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "پس دادن",
-          "en": "to give back"
+          "fa": "خوشایند",
+          "en": "pleasant"
         },
-        "id_ref": "verb_zurueckgeben"
+        "id_ref": "adjektiv_angenehm"
       },
       {
-        "wort": "stehlen",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "die Geduld",
+        "wortart": "nomen",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "دزدیدن",
-          "en": "to steal"
+          "fa": "صبر",
+          "en": "patience"
         },
-        "id_ref": "verb_stehlen"
+        "id_ref": "nomen_geduld"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Max nahm seiner Schwester das Spielzeug weg.",
-      "dativ": [
-        "seiner Schwester"
-      ],
-      "akkusativ": [
-        "das Spielzeug"
-      ],
-      "uebersetzung": {
-        "fa": "مکس اسباب‌بازی را از خواهرش گرفت.",
-        "en": "Max took the toy away from his sister."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

@@ -1,0 +1,193 @@
+{
+  "schema": "3.0",
+  "id": "verb_versprechen_4",
+  "wort": "versprechen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(از چیزی) انتظار داشتن",
+      "امید داشتن"
+    ],
+    "en": [
+      "to expect (from)",
+      "to hope for"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Gefühle"
+  ],
+  "ipa": "fɛɐ̯ˈʃpʁɛçn̩",
+  "anmerkung": "immer reflexiv: sich (Dat) etwas von etwas versprechen",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Was versprichst du dir von dem Kurs?",
+      "uebersetzung": {
+        "fa": "از این دوره چه انتظاری داری؟",
+        "en": "What do you expect from the course?"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dir"
+        ],
+        "akkusativ": [
+          "Was"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Firma verspricht sich von der neuen Werbung deutlich mehr Kunden.",
+      "uebersetzung": {
+        "fa": "شرکت از تبلیغ تازه انتظار مشتریان خیلی بیشتری دارد.",
+        "en": "The company expects significantly more customers from the new advertising."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "sich"
+        ],
+        "akkusativ": [
+          "deutlich mehr Kunden"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + sprechen (صحبت کردن)",
+    "en": "ver- + sprechen (to speak)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich (Dat) etwas von + Dat versprechen",
+        "bedeutung": "sich etwas erhoffen",
+        "beispiel": "Ich verspreche mir viel davon.",
+        "uebersetzung": {
+          "fa": "امید زیادی به آن دارم.",
+          "en": "I expect a lot from it."
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "versprechen",
+      "praeteritum": "versprach",
+      "partizip2": "versprochen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verspreche",
+        "du": "versprichst",
+        "er_sie_es": "verspricht",
+        "wir": "versprechen",
+        "ihr": "versprecht",
+        "sie_Sie": "versprechen"
+      },
+      "praeteritum": {
+        "ich": "versprach",
+        "du": "versprachst",
+        "er_sie_es": "versprach",
+        "wir": "versprachen",
+        "ihr": "verspracht",
+        "sie_Sie": "versprachen"
+      },
+      "konjunktiv1": {
+        "ich": "verspreche",
+        "du": "versprechest",
+        "er_sie_es": "verspreche",
+        "wir": "versprechen",
+        "ihr": "versprechet",
+        "sie_Sie": "versprechen"
+      },
+      "konjunktiv2": {
+        "ich": "verspräche",
+        "du": "versprächest",
+        "er_sie_es": "verspräche",
+        "wir": "versprächen",
+        "ihr": "versprächet",
+        "sie_Sie": "versprächen"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "versprechend",
+    "nominalisierung": "das Versprechen",
+    "reflexivpronomen_kasus": "dativ"
+  },
+  "wortnetz": {
+    "grundwort": "sprechen",
+    "woerter": [
+      {
+        "wort": "die Hoffnung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "امید",
+          "en": "hope"
+        },
+        "id_ref": "nomen_hoffnung"
+      },
+      {
+        "wort": "hoffen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "امیدوار بودن",
+          "en": "to hope"
+        },
+        "id_ref": "verb_hoffen"
+      },
+      {
+        "wort": "gespannt",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کنجکاو، مشتاق (برای دانستن)",
+          "en": "eager, curious"
+        },
+        "id_ref": "adjektiv_gespannt"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

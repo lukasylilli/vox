@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-07 (deck ③ — دور ۷)** — +۱۶ کارت با Duden؛ انتقال deck برای versprechen (`_2`)، wegnehmen (`_2`)، wünschen (`_3`)؛ folgen فقط الگوی Dativ روی کارت اصلی ماند (auf/aus به کارت‌های ۳ و ۴)؛ ارجاع‌ها به معنی درست.
 - **2026-12-07 (deck ③ — دور ۶)** — +۱۷ کارت با Duden؛ انتقال deck برای nennen (`_2`)، präsentieren (`_2`)، vermitteln (`_4`)؛ ارجاع‌ها به معنی درست؛ schulden و verheimlichen ok.
 - **2026-12-07 (deck ③ — دور ۵)** — +۲۰ کارت با Duden (borgen، bringen ۸ کارت، entziehen، erlauben، erleichtern، gestatten، leihen، liefern، mitteilen)؛ ermöglichen ok؛ ارجاع chauffieren ⇒ `verb_bringen_2`.
 - **2026-12-07 (deck ③ — دور ۴)** — +۲۵ کارت با Duden؛ انتقال deck برای glauben (`_2`)، schmecken (`_2`)، beschreiben (`_2`)؛ ۶۸ ارجاع به معنی درست؛ کارت جمله‌ی passen و wehtun با معنی deck هماهنگ شد. schicken، gefallen، unterstützen: Duden باز نشد.

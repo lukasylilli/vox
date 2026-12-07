@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "verb_vorschlagen_2",
+  "wort": "vorschlagen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کسی را برای سمتی) پیشنهاد کردن",
+      "نامزد کردن"
+    ],
+    "en": [
+      "to nominate",
+      "to propose (sb)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Politik",
+    "Arbeit"
+  ],
+  "ipa": "ˈfoːɐ̯ˌʃlaːɡn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Wir schlagen sie als Klassensprecherin vor.",
+      "uebersetzung": {
+        "fa": "ما او را برای نماینده‌ی کلاس پیشنهاد می‌کنیم.",
+        "en": "We are nominating her as class representative."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sie"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Vorstand hat einen jungen Ingenieur für den Preis vorgeschlagen.",
+      "uebersetzung": {
+        "fa": "هیئت‌مدیره یک مهندس جوان را برای جایزه نامزد کرد.",
+        "en": "The board has nominated a young engineer for the prize."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen jungen Ingenieur"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "vor- (پیش) + schlagen (زدن)",
+    "en": "vor- (before) + schlagen (to strike)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden (als … / für + Akk) vorschlagen",
+        "bedeutung": "als geeignet benennen",
+        "beispiel": "Wen schlagt ihr für das Amt vor?",
+        "uebersetzung": {
+          "fa": "چه کسی را برای این سمت پیشنهاد می‌کنید؟",
+          "en": "Whom do you nominate for the post?"
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "vorschlagen",
+      "praeteritum": "schlug vor",
+      "partizip2": "vorgeschlagen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "schlage vor",
+        "du": "schlägst vor",
+        "er_sie_es": "schlägt vor",
+        "wir": "schlagen vor",
+        "ihr": "schlagt vor",
+        "sie_Sie": "schlagen vor"
+      },
+      "praeteritum": {
+        "ich": "schlug vor",
+        "du": "schlugst vor",
+        "er_sie_es": "schlug vor",
+        "wir": "schlugen vor",
+        "ihr": "schlugt vor",
+        "sie_Sie": "schlugen vor"
+      },
+      "konjunktiv1": {
+        "ich": "schlage vor",
+        "du": "schlagest vor",
+        "er_sie_es": "schlage vor",
+        "wir": "schlagen vor",
+        "ihr": "schlaget vor",
+        "sie_Sie": "schlagen vor"
+      },
+      "konjunktiv2": {
+        "ich": "schlüge vor",
+        "du": "schlügest vor",
+        "er_sie_es": "schlüge vor",
+        "wir": "schlügen vor",
+        "ihr": "schlüget vor",
+        "sie_Sie": "schlügen vor"
+      },
+      "imperativ": {
+        "du": "Schlag vor!",
+        "ihr": "Schlagt vor!",
+        "Sie": "Schlagen Sie vor!"
+      }
+    },
+    "partizip1": "vorschlagend",
+    "nominalisierung": "der Vorschlag"
+  },
+  "wortnetz": {
+    "grundwort": "schlagen",
+    "woerter": [
+      {
+        "wort": "der Kandidat",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "نامزد، داوطلب",
+          "en": "candidate"
+        },
+        "id_ref": "nomen_kandidat"
+      },
+      {
+        "wort": "das Mitglied",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "عضو",
+          "en": "member"
+        },
+        "id_ref": "nomen_mitglied"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
