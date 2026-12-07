@@ -5,60 +5,43 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "تجویز کردن (نسخه)"
+      "اشتباه نوشتن",
+      "غلط نوشتن"
     ],
     "en": [
-      "to prescribe"
+      "to make a slip of the pen",
+      "to misspell"
     ]
   },
-  "niveau": "B1",
+  "niveau": "B2",
   "themen": [
-    "Gesundheit"
+    "Sprache"
   ],
   "ipa": "fɛɐ̯ˈʃʁaɪ̯bn̩",
-  "anmerkung": "Unregelmäßig (verschrieb, verschrieben; Präsens regelmäßig). Medizinisch: jemandem (Dat) etwas (Akk) verschreiben.",
+  "anmerkung": "immer reflexiv: sich verschreiben",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "B1",
-      "satz": "Der Arzt hat mir einen Hustensaft verschrieben.",
+      "niveau": "A2",
+      "satz": "Entschuldigung, ich habe mich verschrieben.",
       "uebersetzung": {
-        "fa": "دکتر برای من شربت سرفه تجویز کرد.",
-        "en": "The doctor prescribed me a cough syrup."
-      },
-      "kasus_rollen": {
-        "dativ": [
-          "mir"
-        ],
-        "akkusativ": [
-          "einen Hustensaft"
-        ]
+        "fa": "ببخشید، اشتباه نوشتم.",
+        "en": "Sorry, I've made a mistake in writing."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Der Arzt hat ihr wegen der Schmerzen ein starkes Medikament verschrieben.",
+      "satz": "Wer sich beim Ausfüllen des Formulars verschreibt, sollte ein neues nehmen.",
       "uebersetzung": {
-        "fa": "دکتر به‌خاطر دردها یک داروی قوی برایش تجویز کرد.",
-        "en": "Because of the pain the doctor prescribed her a strong medication."
+        "fa": "هر کس هنگام پر کردن فرم اشتباه بنویسد، بهتر است فرم تازه بردارد.",
+        "en": "Anyone who makes a mistake filling in the form should take a new one."
       }
     }
   ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "verordnen",
-      "uebersetzung": {
-        "fa": "تجویز کردن (رسمی)",
-        "en": "to prescribe (formal)"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -70,15 +53,15 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "nein",
+    "reflexiv": "obligatorisch",
     "rektion": [
       {
-        "muster": "verschreiben + Dat + Akk",
-        "bedeutung": "jemandem etwas verschreiben",
-        "beispiel": "Der Arzt verschreibt dem Patienten ein Antibiotikum.",
+        "muster": "sich verschreiben",
+        "bedeutung": "beim Schreiben einen Fehler machen",
+        "beispiel": "Hier hast du dich verschrieben.",
         "uebersetzung": {
-          "fa": "دکتر برای بیمار یک آنتی‌بیوتیک تجویز می‌کند.",
-          "en": "The doctor prescribes the patient an antibiotic."
+          "fa": "اینجا اشتباه نوشته‌ای.",
+          "en": "You've made a slip here."
         }
       }
     ],
@@ -121,84 +104,70 @@
         "sie_Sie": "verschrieben"
       },
       "imperativ": {
-        "du": "Verschreibe!",
-        "ihr": "Verschreibt!",
-        "Sie": "Verschreiben Sie!"
+        "du": null,
+        "ihr": null,
+        "Sie": null
       }
     },
     "partizip1": "verschreibend",
-    "nominalisierung": "die Verschreibung"
+    "nominalisierung": "die Verschreibung",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "schreiben",
     "woerter": [
       {
-        "wort": "der Arzt",
+        "wort": "der Fehler",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "پزشک",
-          "en": "doctor"
+          "fa": "اشتباه",
+          "en": "mistake"
         },
-        "id_ref": "nomen_arzt"
+        "id_ref": "nomen_fehler"
       },
       {
-        "wort": "das Medikament",
+        "wort": "der Buchstabe",
         "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "حرف (الفبا)",
+          "en": "letter (of the alphabet)"
+        },
+        "id_ref": "nomen_buchstabe"
+      },
+      {
+        "wort": "die Rechtschreibung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "املا؛ درست‌نویسی",
+          "en": "spelling"
+        },
+        "id_ref": "nomen_rechtschreibung"
+      },
+      {
+        "wort": "korrigieren",
+        "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "دارو",
-          "en": "medication"
+          "fa": "تصحیح کردن، اصلاح کردن",
+          "en": "to correct"
         },
-        "id_ref": "nomen_medikament"
+        "id_ref": "verb_korrigieren"
       },
       {
-        "wort": "das Rezept",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "نسخه",
-          "en": "prescription"
-        },
-        "id_ref": "nomen_rezept"
-      },
-      {
-        "wort": "die Apotheke",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "داروخانه",
-          "en": "pharmacy"
-        },
-        "id_ref": "nomen_apotheke"
-      },
-      {
-        "wort": "einnehmen",
+        "wort": "radieren",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "مصرف کردن (دارو)",
-          "en": "to take (medicine)"
+          "fa": "پاک کردن (با پاک‌کن)",
+          "en": "to erase"
         },
-        "id_ref": "verb_einnehmen"
+        "id_ref": "verb_radieren"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Der Arzt hat mir einen Hustensaft verschrieben.",
-      "dativ": [
-        "mir"
-      ],
-      "akkusativ": [
-        "einen Hustensaft"
-      ],
-      "uebersetzung": {
-        "fa": "دکتر برای من شربت سرفه تجویز کرد.",
-        "en": "The doctor prescribed me a cough syrup."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

@@ -1,0 +1,185 @@
+{
+  "schema": "3.0",
+  "id": "verb_vorstellen_4",
+  "wort": "vorstellen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به پزشک) مراجعه کردن",
+      "(خود را) معاینه کردن"
+    ],
+    "en": [
+      "to see (a doctor)",
+      "to present oneself (for examination)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Gesundheit"
+  ],
+  "ipa": "ˈfoːɐ̯ˌʃtɛlən",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie müssen sich morgen beim Arzt vorstellen.",
+      "uebersetzung": {
+        "fa": "باید فردا به پزشک مراجعه کنید.",
+        "en": "You must see the doctor tomorrow."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach der Operation soll sich der Patient in zwei Wochen erneut in der Klinik vorstellen.",
+      "uebersetzung": {
+        "fa": "بیمار باید دو هفته پس از عمل دوباره به کلینیک مراجعه کند.",
+        "en": "After the operation the patient should come back to the clinic in two weeks."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "vor- (پیش) + stellen (قرار دادن)",
+    "en": "vor- (before) + stellen (to place)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich (einem Arzt) vorstellen",
+        "bedeutung": "sich ärztlich untersuchen lassen",
+        "beispiel": "Mit diesen Beschwerden sollten Sie sich in der Notaufnahme vorstellen.",
+        "uebersetzung": {
+          "fa": "با این علائم باید به اورژانس مراجعه کنید.",
+          "en": "With these symptoms you should go to the emergency department."
+        }
+      },
+      {
+        "muster": "jemanden (einem Arzt) vorstellen",
+        "bedeutung": "zur Untersuchung bringen",
+        "beispiel": "Die Mutter stellt ihr Kind dem Kinderarzt vor.",
+        "uebersetzung": {
+          "fa": "مادر بچه‌اش را پیش پزشک کودکان می‌برد.",
+          "en": "The mother takes her child to the paediatrician."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "vorstellen",
+      "praeteritum": "stellte vor",
+      "partizip2": "vorgestellt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "stelle vor",
+        "du": "stellst vor",
+        "er_sie_es": "stellt vor",
+        "wir": "stellen vor",
+        "ihr": "stellt vor",
+        "sie_Sie": "stellen vor"
+      },
+      "praeteritum": {
+        "ich": "stellte vor",
+        "du": "stelltest vor",
+        "er_sie_es": "stellte vor",
+        "wir": "stellten vor",
+        "ihr": "stelltet vor",
+        "sie_Sie": "stellten vor"
+      },
+      "konjunktiv1": {
+        "ich": "stelle vor",
+        "du": "stellest vor",
+        "er_sie_es": "stelle vor",
+        "wir": "stellen vor",
+        "ihr": "stellet vor",
+        "sie_Sie": "stellen vor"
+      },
+      "konjunktiv2": {
+        "ich": "stellte vor",
+        "du": "stelltest vor",
+        "er_sie_es": "stellte vor",
+        "wir": "stellten vor",
+        "ihr": "stelltet vor",
+        "sie_Sie": "stellten vor"
+      },
+      "imperativ": {
+        "du": "Stell vor!",
+        "ihr": "Stellt vor!",
+        "Sie": "Stellen Sie vor!"
+      }
+    },
+    "partizip1": "vorstellend",
+    "nominalisierung": "die Vorstellung",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": "stellen",
+    "woerter": [
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "die Klinik",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کلینیک",
+          "en": "clinic"
+        },
+        "id_ref": "nomen_klinik"
+      },
+      {
+        "wort": "der Patient",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        "id_ref": "nomen_patient"
+      },
+      {
+        "wort": "das Krankenhaus",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیمارستان",
+          "en": "hospital"
+        },
+        "id_ref": "nomen_krankenhaus"
+      },
+      {
+        "wort": "das Medikament",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دارو",
+          "en": "medicine"
+        },
+        "id_ref": "nomen_medikament"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

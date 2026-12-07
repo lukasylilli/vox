@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "verb_vorstellen_6",
+  "wort": "vorstellen",
+  "homograph": "6",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تصور کردن",
+      "در ذهن مجسم کردن"
+    ],
+    "en": [
+      "to imagine"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Gefühle",
+    "Kommunikation"
+  ],
+  "ipa": "ˈfoːɐ̯ˌʃtɛlən",
+  "anmerkung": "immer reflexiv mit Dativ: sich (Dat) etwas vorstellen",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich kann mir das gut vorstellen.",
+      "uebersetzung": {
+        "fa": "می‌توانم آن را خوب تصور کنم.",
+        "en": "I can imagine that well."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "das"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Kannst du dir vorstellen, wie es ist, ohne Strom zu leben?",
+      "uebersetzung": {
+        "fa": "می‌توانی تصور کنی زندگی بدون برق چطور است؟",
+        "en": "Can you imagine what it is like to live without electricity?"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dir"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "vor- (پیش) + stellen (قرار دادن)",
+    "en": "vor- (before) + stellen (to place)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich (Dat) etwas vorstellen (+ Akk)",
+        "bedeutung": "sich ein Bild von etwas machen",
+        "beispiel": "Stell dir vor, wir gewinnen!",
+        "uebersetzung": {
+          "fa": "تصور کن ما ببریم!",
+          "en": "Imagine we win!"
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "vorstellen",
+      "praeteritum": "stellte vor",
+      "partizip2": "vorgestellt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "stelle vor",
+        "du": "stellst vor",
+        "er_sie_es": "stellt vor",
+        "wir": "stellen vor",
+        "ihr": "stellt vor",
+        "sie_Sie": "stellen vor"
+      },
+      "praeteritum": {
+        "ich": "stellte vor",
+        "du": "stelltest vor",
+        "er_sie_es": "stellte vor",
+        "wir": "stellten vor",
+        "ihr": "stelltet vor",
+        "sie_Sie": "stellten vor"
+      },
+      "konjunktiv1": {
+        "ich": "stelle vor",
+        "du": "stellest vor",
+        "er_sie_es": "stelle vor",
+        "wir": "stellen vor",
+        "ihr": "stellet vor",
+        "sie_Sie": "stellen vor"
+      },
+      "konjunktiv2": {
+        "ich": "stellte vor",
+        "du": "stelltest vor",
+        "er_sie_es": "stellte vor",
+        "wir": "stellten vor",
+        "ihr": "stelltet vor",
+        "sie_Sie": "stellten vor"
+      },
+      "imperativ": {
+        "du": "Stell vor!",
+        "ihr": "Stellt vor!",
+        "Sie": "Stellen Sie vor!"
+      }
+    },
+    "partizip1": "vorstellend",
+    "nominalisierung": "die Vorstellung",
+    "reflexivpronomen_kasus": "dativ"
+  },
+  "wortnetz": {
+    "grundwort": "stellen",
+    "woerter": [
+      {
+        "wort": "denken",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فکر کردن",
+          "en": "to think"
+        },
+        "id_ref": "verb_denken"
+      },
+      {
+        "wort": "träumen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خواب دیدن",
+          "en": "to dream"
+        },
+        "id_ref": "verb_traeumen"
+      },
+      {
+        "wort": "der Traum",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خواب",
+          "en": "dream"
+        },
+        "id_ref": "nomen_traum"
+      },
+      {
+        "wort": "hoffen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "امیدوار بودن",
+          "en": "to hope"
+        },
+        "id_ref": "verb_hoffen"
+      },
+      {
+        "wort": "möglich",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ممکن",
+          "en": "possible"
+        },
+        "id_ref": "adjektiv_moeglich"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

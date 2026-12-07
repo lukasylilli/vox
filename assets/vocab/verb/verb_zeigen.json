@@ -5,76 +5,42 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "نشان دادن"
+      "اشاره کردن (با انگشت)"
     ],
     "en": [
-      "to show"
+      "to point"
     ]
   },
-  "niveau": "A1",
+  "niveau": "A2",
   "themen": [
-    "Alltag"
+    "Kommunikation"
   ],
   "ipa": "ˈt͡saɪ̯ɡn̩",
-  "anmerkung": "Regelmäßig. Konstruktion: jemandem (Dat) etwas (Akk) zeigen.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
-      "satz": "Sie zeigen ihren Freunden die Stadt.",
+      "satz": "Das Kind zeigt auf den Hund.",
       "uebersetzung": {
-        "fa": "آن‌ها شهر را به دوستانشان نشان می‌دهند.",
-        "en": "They show their friends the city."
-      },
-      "kasus_rollen": {
-        "dativ": [
-          "ihren Freunden"
-        ],
-        "akkusativ": [
-          "die Stadt"
-        ]
+        "fa": "بچه به سگ اشاره می‌کند.",
+        "en": "The child points at the dog."
       }
     },
     {
       "niveau": "B1",
-      "satz": "Kannst du mir zeigen, wie man das Programm benutzt?",
+      "satz": "Der Zeuge zeigte auf den Mann in der ersten Reihe.",
       "uebersetzung": {
-        "fa": "می‌توانی به من نشان دهی که چطور از این برنامه استفاده می‌شود؟",
-        "en": "Can you show me how to use the program?"
+        "fa": "شاهد به مرد ردیف اول اشاره کرد.",
+        "en": "The witness pointed at the man in the first row."
       }
     }
   ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "vorführen",
-      "uebersetzung": {
-        "fa": "نمایش دادن",
-        "en": "to demonstrate"
-      }
-    },
-    {
-      "wort": "präsentieren",
-      "uebersetzung": {
-        "fa": "ارائه دادن",
-        "en": "to present"
-      }
-    }
-  ],
-  "antonyme": [
-    {
-      "wort": "verbergen",
-      "uebersetzung": {
-        "fa": "پنهان کردن",
-        "en": "to hide"
-      }
-    }
-  ],
+  "synonyme": [],
+  "antonyme": [],
   "komposita": [],
   "etymologie": null,
   "details": {
@@ -85,13 +51,28 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "zeigen + Dat + Akk",
-        "bedeutung": "jemandem etwas zeigen",
-        "beispiel": "Der Vater zeigt dem Kind die Bilder.",
+        "muster": "auf + Akk zeigen",
+        "bedeutung": "mit dem Finger oder Arm auf etwas deuten",
+        "beispiel": "Sie zeigte auf das rote Auto.",
         "uebersetzung": {
-          "fa": "پدر عکس‌ها را به کودک نشان می‌دهد.",
-          "en": "The father shows the child the pictures."
-        }
+          "fa": "او به ماشین قرمز اشاره کرد.",
+          "en": "She pointed at the red car."
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "nach + Dat zeigen",
+        "bedeutung": "in eine Richtung weisen",
+        "beispiel": "Die Nadel zeigt nach Norden.",
+        "uebersetzung": {
+          "fa": "عقربه به سمت شمال است.",
+          "en": "The needle points north."
+        },
+        "frage_sache": "wohin",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -139,11 +120,42 @@
       }
     },
     "partizip1": "zeigend",
-    "nominalisierung": "das Zeigen"
+    "nominalisierung": "das Zeigen",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "zeigen",
     "woerter": [
+      {
+        "wort": "der Finger",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "انگشت",
+          "en": "finger"
+        },
+        "id_ref": "nomen_finger"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "deuten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اشاره کردن",
+          "en": "to point"
+        },
+        "id_ref": "verb_deuten"
+      },
       {
         "wort": "sehen",
         "wortart": "verb",
@@ -155,63 +167,17 @@
         "id_ref": "verb_sehen"
       },
       {
-        "wort": "erklären",
-        "wortart": "verb",
+        "wort": "deutlich",
+        "wortart": "adjektiv",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "توضیح دادن",
-          "en": "to explain"
+          "fa": "واضح، روشن",
+          "en": "clear, distinct"
         },
-        "id_ref": "verb_erklaeren"
-      },
-      {
-        "wort": "das Bild",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "تصویر",
-          "en": "picture"
-        },
-        "id_ref": "nomen_bild"
-      },
-      {
-        "wort": "die Karte",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "نقشه",
-          "en": "map"
-        },
-        "homograph": "3",
-        "id_ref": "nomen_karte_3"
-      },
-      {
-        "wort": "vorführen",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "نمایش دادن",
-          "en": "to demonstrate"
-        },
-        "id_ref": "verb_vorfuehren"
+        "id_ref": "adjektiv_deutlich"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Sie zeigen ihren Freunden die Stadt.",
-      "dativ": [
-        "ihren Freunden"
-      ],
-      "akkusativ": [
-        "die Stadt"
-      ],
-      "uebersetzung": {
-        "fa": "آن‌ها شهر را به دوستانشان نشان می‌دهند.",
-        "en": "They show their friends the city."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

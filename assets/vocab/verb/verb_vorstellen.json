@@ -5,71 +5,53 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "معرفی کردن"
+      "جلو گذاشتن",
+      "(چیزی را) جلوی (چیزی) گذاشتن"
     ],
     "en": [
-      "to introduce",
-      "to present"
+      "to move forward",
+      "to put in front"
     ]
   },
-  "niveau": "A2",
+  "niveau": "B2",
   "themen": [
-    "Beziehungen"
+    "Alltag"
   ],
   "ipa": "ˈfoːɐ̯ˌʃtɛlən",
-  "anmerkung": "Trennbar: Ich stelle … vor. Reflexiv sich vorstellen = خود را معرفی کردن ODER تصور کردن. Hier: jemandem (Dat) jemanden (Akk) vorstellen.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Er stellt ihr seine Freunde vor.",
+      "satz": "Stell den Stuhl ein Stück vor!",
       "uebersetzung": {
-        "fa": "او دوستانش را به او معرفی می‌کند.",
-        "en": "He introduces his friends to her."
+        "fa": "صندلی را کمی جلو بگذار!",
+        "en": "Move the chair forward a bit!"
       },
       "kasus_rollen": {
-        "dativ": [
-          "ihr"
-        ],
         "akkusativ": [
-          "seine Freunde"
+          "den Stuhl"
         ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Darf ich Ihnen meine neue Kollegin vorstellen?",
+      "niveau": "B2",
+      "satz": "Wir stellten einen Paravent vor das Fenster, damit niemand hereinschauen konnte.",
       "uebersetzung": {
-        "fa": "اجازه دارم همکار جدیدم را به شما معرفی کنم؟",
-        "en": "May I introduce my new colleague to you?"
-      }
-    }
-  ],
-  "deck_hinweise": [
-    {
-      "text": {
-        "fa": "کاربرد انعکاسی پرکاربرد با معنای متفاوت: sich (Dat) etw. vorstellen = چیزی را تصور کردن.",
-        "en": "Very common reflexive use with a different meaning: sich (Dat) etw. vorstellen = to imagine something."
+        "fa": "یک پاراوان جلوی پنجره گذاشتیم تا کسی نتواند داخل را ببیند.",
+        "en": "We put a screen in front of the window so nobody could look in."
       },
-      "quelle": "dativ_akkusativ",
-      "muster": "vorstellen + Dat + Akk"
-    }
-  ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
-  "synonyme": [
-    {
-      "wort": "bekannt machen",
-      "uebersetzung": {
-        "fa": "آشنا کردن",
-        "en": "to acquaint"
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen Paravent"
+        ]
       }
     }
   ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": {
@@ -81,15 +63,15 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "vorstellen + Dat + Akk",
-        "bedeutung": "jemandem jemanden vorstellen",
-        "beispiel": "Sie stellt ihren Eltern ihren Freund vor.",
+        "muster": "etwas vorstellen (+ Akk)",
+        "bedeutung": "nach vorn stellen; vor etwas stellen",
+        "beispiel": "Stell bitte den Tisch etwas vor.",
         "uebersetzung": {
-          "fa": "او دوست‌پسرش را به والدینش معرفی می‌کند.",
-          "en": "She introduces her boyfriend to her parents."
+          "fa": "لطفاً میز را کمی جلو بگذار.",
+          "en": "Please move the table forward a bit."
         }
       }
     ],
@@ -138,78 +120,64 @@
       }
     },
     "partizip1": "vorstellend",
-    "nominalisierung": "die Vorstellung"
+    "nominalisierung": "die Vorstellung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "stellen",
     "woerter": [
       {
-        "wort": "kennenlernen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "آشنا شدن",
-          "en": "to get to know"
-        },
-        "id_ref": "verb_kennenlernen"
-      },
-      {
-        "wort": "begrüßen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "سلام/خوش‌آمد گفتن",
-          "en": "to greet"
-        },
-        "id_ref": "verb_begruessen"
-      },
-      {
-        "wort": "die Vorstellung",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "معرفی",
-          "en": "introduction"
-        },
-        "id_ref": "nomen_vorstellung"
-      },
-      {
-        "wort": "der Name",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "نام",
-          "en": "name"
-        },
-        "id_ref": "nomen_name"
-      },
-      {
-        "wort": "treffen",
+        "wort": "stellen",
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "ملاقات کردن",
-          "en": "to meet"
+          "fa": "گذاشتن (ایستاده)",
+          "en": "to put"
         },
-        "id_ref": "verb_treffen"
+        "id_ref": "verb_stellen"
+      },
+      {
+        "wort": "schieben",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "هل دادن",
+          "en": "to push"
+        },
+        "id_ref": "verb_schieben"
+      },
+      {
+        "wort": "der Tisch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "میز",
+          "en": "table"
+        },
+        "id_ref": "nomen_tisch"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "möglich",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ممکن",
+          "en": "possible"
+        },
+        "id_ref": "adjektiv_moeglich"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Er stellt ihr seine Freunde vor.",
-      "dativ": [
-        "ihr"
-      ],
-      "akkusativ": [
-        "seine Freunde"
-      ],
-      "uebersetzung": {
-        "fa": "او دوستانش را به او معرفی می‌کند.",
-        "en": "He introduces his friends to her."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }
