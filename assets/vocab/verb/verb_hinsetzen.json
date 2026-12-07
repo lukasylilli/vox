@@ -1,0 +1,196 @@
+{
+  "schema": "3.0",
+  "id": "verb_hinsetzen",
+  "wort": "hinsetzen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کسی را جایی) نشاندن",
+      "(چیزی را) زمین گذاشتن"
+    ],
+    "en": [
+      "to sit (someone) down",
+      "to put down"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈhɪnˌzɛt͡sn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Mutter setzt das Kind auf den Stuhl hin.",
+      "uebersetzung": {
+        "fa": "مادر بچه را روی صندلی می‌نشاند.",
+        "en": "The mother sits the child down on the chair."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Kind"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Er setzte die schwere Reisetasche hin, weil ihm nach zehn Minuten der Arm wehtat.",
+      "uebersetzung": {
+        "fa": "ساک سفری سنگین را زمین گذاشت، چون بعد از ده دقیقه دستش درد گرفت.",
+        "en": "He put the heavy travel bag down because his arm hurt after ten minutes."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die schwere Reisetasche"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "absetzen",
+      "uebersetzung": {
+        "fa": "زمین گذاشتن",
+        "en": "to put down"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "hochheben",
+      "uebersetzung": {
+        "fa": "بلند کردن",
+        "en": "to lift up"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "hin- (به آن‌جا) + setzen (نشاندن، گذاشتن)",
+    "en": "hin- (there) + setzen (to set, to seat)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "hinsetzen",
+      "praeteritum": "setzte hin",
+      "partizip2": "hingesetzt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "setze hin",
+        "du": "setzt hin",
+        "er_sie_es": "setzt hin",
+        "wir": "setzen hin",
+        "ihr": "setzt hin",
+        "sie_Sie": "setzen hin"
+      },
+      "praeteritum": {
+        "ich": "setzte hin",
+        "du": "setztest hin",
+        "er_sie_es": "setzte hin",
+        "wir": "setzten hin",
+        "ihr": "setztet hin",
+        "sie_Sie": "setzten hin"
+      },
+      "konjunktiv1": {
+        "ich": "setze hin",
+        "du": "setzest hin",
+        "er_sie_es": "setze hin",
+        "wir": "setzen hin",
+        "ihr": "setzet hin",
+        "sie_Sie": "setzen hin"
+      },
+      "konjunktiv2": {
+        "ich": "setzte hin",
+        "du": "setztest hin",
+        "er_sie_es": "setzte hin",
+        "wir": "setzten hin",
+        "ihr": "setztet hin",
+        "sie_Sie": "setzten hin"
+      },
+      "imperativ": {
+        "du": "Setz hin!",
+        "ihr": "Setzt hin!",
+        "Sie": "Setzen Sie hin!"
+      }
+    },
+    "partizip1": "hinsetzend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "hin",
+      "grundverb": "setzen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "setzen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "گذاشتن، نشاندن",
+          "en": "to put, to set"
+        },
+        "id_ref": "verb_setzen"
+      },
+      {
+        "wort": "stellen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گذاشتن (ایستاده)",
+          "en": "to put, to stand"
+        },
+        "id_ref": "verb_stellen"
+      },
+      {
+        "wort": "legen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گذاشتن (به حالت خوابیده)",
+          "en": "to lay, to put"
+        },
+        "id_ref": "verb_legen"
+      },
+      {
+        "wort": "sitzen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نشستن، نشسته بودن",
+          "en": "to sit"
+        },
+        "id_ref": "verb_sitzen"
+      },
+      {
+        "wort": "das Sofa",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کاناپه",
+          "en": "sofa"
+        },
+        "id_ref": "nomen_sofa"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_zurueckziehen_5",
+  "wort": "zurückziehen",
+  "homograph": "5",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "از بازار جمع کردن",
+      "(محصولی را) از گردش خارج کردن"
+    ],
+    "en": [
+      "to withdraw from the market",
+      "to recall (a product)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Wirtschaft"
+  ],
+  "ipa": "t͡suˈʁʏkˌt͡siːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Firma zieht das Produkt vom Markt zurück.",
+      "uebersetzung": {
+        "fa": "شرکت این محصول را از بازار جمع می‌کند.",
+        "en": "The company is withdrawing the product from the market."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Produkt"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Hersteller hat das Medikament zurückgezogen, nachdem schwere Nebenwirkungen bekannt geworden waren.",
+      "uebersetzung": {
+        "fa": "تولیدکننده دارو را پس از معلوم شدن عوارض جانبی شدید از بازار جمع کرد.",
+        "en": "The manufacturer withdrew the medicine after serious side effects had become known."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Medikament"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "einziehen",
+      "uebersetzung": {
+        "fa": "جمع‌آوری کردن",
+        "en": "to withdraw, to recall"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "zurück- (به عقب) + ziehen (کشیدن)",
+    "en": "zurück- (back) + ziehen (to pull)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "zurückziehen",
+      "praeteritum": "zog zurück",
+      "partizip2": "zurückgezogen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "ziehe zurück",
+        "du": "ziehst zurück",
+        "er_sie_es": "zieht zurück",
+        "wir": "ziehen zurück",
+        "ihr": "zieht zurück",
+        "sie_Sie": "ziehen zurück"
+      },
+      "praeteritum": {
+        "ich": "zog zurück",
+        "du": "zogst zurück",
+        "er_sie_es": "zog zurück",
+        "wir": "zogen zurück",
+        "ihr": "zogt zurück",
+        "sie_Sie": "zogen zurück"
+      },
+      "konjunktiv1": {
+        "ich": "ziehe zurück",
+        "du": "ziehest zurück",
+        "er_sie_es": "ziehe zurück",
+        "wir": "ziehen zurück",
+        "ihr": "ziehet zurück",
+        "sie_Sie": "ziehen zurück"
+      },
+      "konjunktiv2": {
+        "ich": "zöge zurück",
+        "du": "zögest zurück",
+        "er_sie_es": "zöge zurück",
+        "wir": "zögen zurück",
+        "ihr": "zöget zurück",
+        "sie_Sie": "zögen zurück"
+      },
+      "imperativ": {
+        "du": "Zieh zurück!",
+        "ihr": "Zieht zurück!",
+        "Sie": "Ziehen Sie zurück!"
+      }
+    },
+    "partizip1": "zurückziehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "zurück",
+      "grundverb": "ziehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Hersteller",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "تولیدکننده",
+          "en": "manufacturer"
+        },
+        "id_ref": "nomen_hersteller"
+      },
+      {
+        "wort": "das Medikament",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دارو",
+          "en": "medicine"
+        },
+        "id_ref": "nomen_medikament"
+      },
+      {
+        "wort": "stornieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "لغو کردن (سفارش، رزرو)",
+          "en": "to cancel"
+        },
+        "id_ref": "verb_stornieren"
+      },
+      {
+        "wort": "ziehen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کشیدن",
+          "en": "to pull"
+        },
+        "id_ref": "verb_ziehen"
+      },
+      {
+        "wort": "die Firma",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شرکت",
+          "en": "company"
+        },
+        "id_ref": "nomen_firma"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

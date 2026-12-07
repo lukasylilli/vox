@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_anstellen_2",
+  "wort": "anstellen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "روشن کردن (دستگاه)",
+      "باز کردن (آب، گاز)"
+    ],
+    "en": [
+      "to switch on",
+      "to turn on (water, gas)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Haushalt",
+    "Technik"
+  ],
+  "ipa": "ˈanˌʃtɛlən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Kannst du bitte die Heizung anstellen?",
+      "uebersetzung": {
+        "fa": "می‌شود لطفاً شوفاژ را روشن کنی؟",
+        "en": "Can you turn the heating on, please?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Heizung"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Bevor ich morgens dusche, stelle ich das Radio an, damit ich die Nachrichten höre.",
+      "uebersetzung": {
+        "fa": "صبح‌ها قبل از دوش گرفتن رادیو را روشن می‌کنم تا اخبار را بشنوم.",
+        "en": "Before I shower in the morning, I switch on the radio so that I can hear the news."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Radio"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "einschalten",
+      "uebersetzung": {
+        "fa": "روشن کردن",
+        "en": "to switch on"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "abstellen",
+      "uebersetzung": {
+        "fa": "خاموش کردن، بستن",
+        "en": "to switch off"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (به، کنار) + stellen (گذاشتن)",
+    "en": "an- (on, against) + stellen (to put)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "anstellen",
+      "praeteritum": "stellte an",
+      "partizip2": "angestellt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "stelle an",
+        "du": "stellst an",
+        "er_sie_es": "stellt an",
+        "wir": "stellen an",
+        "ihr": "stellt an",
+        "sie_Sie": "stellen an"
+      },
+      "praeteritum": {
+        "ich": "stellte an",
+        "du": "stelltest an",
+        "er_sie_es": "stellte an",
+        "wir": "stellten an",
+        "ihr": "stelltet an",
+        "sie_Sie": "stellten an"
+      },
+      "konjunktiv1": {
+        "ich": "stelle an",
+        "du": "stellest an",
+        "er_sie_es": "stelle an",
+        "wir": "stellen an",
+        "ihr": "stellet an",
+        "sie_Sie": "stellen an"
+      },
+      "konjunktiv2": {
+        "ich": "stellte an",
+        "du": "stelltest an",
+        "er_sie_es": "stellte an",
+        "wir": "stellten an",
+        "ihr": "stelltet an",
+        "sie_Sie": "stellten an"
+      },
+      "imperativ": {
+        "du": "Stell an!",
+        "ihr": "Stellt an!",
+        "Sie": "Stellen Sie an!"
+      }
+    },
+    "partizip1": "anstellend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "stellen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Heizung",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گرمایش، شوفاژ",
+          "en": "heating"
+        },
+        "id_ref": "nomen_heizung"
+      },
+      {
+        "wort": "stellen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گذاشتن (ایستاده)",
+          "en": "to put, to stand"
+        },
+        "id_ref": "verb_stellen"
+      },
+      {
+        "wort": "klappen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جور شدن، نتیجه دادن",
+          "en": "to work out"
+        },
+        "id_ref": "verb_klappen"
+      },
+      {
+        "wort": "tun",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "انجام دادن، کردن",
+          "en": "to do"
+        },
+        "id_ref": "verb_tun"
+      },
+      {
+        "wort": "wirken",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اثر داشتن",
+          "en": "to have an effect"
+        },
+        "id_ref": "verb_wirken"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

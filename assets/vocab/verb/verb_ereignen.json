@@ -1,0 +1,216 @@
+{
+  "schema": "3.0",
+  "id": "verb_ereignen",
+  "wort": "ereignen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "رخ دادن",
+      "اتفاق افتادن"
+    ],
+    "en": [
+      "to occur",
+      "to happen, to take place"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Nachrichten",
+    "Alltag"
+  ],
+  "ipa": "ɛɐ̯ˈʔaɪ̯ɡnən",
+  "anmerkung": "Reflexiv, meist in der 3. Person: es hat sich etwas ereignet.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Gestern hat sich ein Unfall ereignet.",
+      "uebersetzung": {
+        "fa": "دیروز یک تصادف رخ داد.",
+        "en": "An accident happened yesterday."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Polizei bittet alle, die beobachtet haben, wo sich der Vorfall ereignet hat, sich zu melden.",
+      "uebersetzung": {
+        "fa": "پلیس از همه‌ی کسانی که دیده‌اند این حادثه کجا رخ داده، می‌خواهد خبر بدهند.",
+        "en": "The police are asking anyone who saw where the incident took place to come forward."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Auf dem Flughafen hat sich heute ein Unfall ereignet.",
+      "uebersetzung": {
+        "fa": "امروز در فرودگاه یک تصادف رخ داد.",
+        "en": "An accident occurred at the airport today."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "فاعل همیشه یک رویداد است، نه شخص — فقط sich سوم شخص.",
+        "en": "The subject is always an event, not a person — only third-person sich."
+      },
+      "quelle": "reflexiv",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "geschehen",
+      "uebersetzung": {
+        "fa": "اتفاق افتادن",
+        "en": "to happen"
+      }
+    },
+    {
+      "wort": "passieren",
+      "uebersetzung": {
+        "fa": "رخ دادن",
+        "en": "to happen"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- + eignen (از Auge: جلوی چشم آمدن)",
+    "en": "er- + eignen (from Auge: to come before the eyes)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "ereignen",
+      "praeteritum": "ereignete",
+      "partizip2": "ereignet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "ereigne",
+        "du": "ereignest",
+        "er_sie_es": "ereignet",
+        "wir": "ereignen",
+        "ihr": "ereignet",
+        "sie_Sie": "ereignen"
+      },
+      "praeteritum": {
+        "ich": "ereignete",
+        "du": "ereignetest",
+        "er_sie_es": "ereignete",
+        "wir": "ereigneten",
+        "ihr": "ereignetet",
+        "sie_Sie": "ereigneten"
+      },
+      "konjunktiv1": {
+        "ich": "ereigne",
+        "du": "ereignest",
+        "er_sie_es": "ereigne",
+        "wir": "ereignen",
+        "ihr": "ereignet",
+        "sie_Sie": "ereignen"
+      },
+      "konjunktiv2": {
+        "ich": "ereignete",
+        "du": "ereignetest",
+        "er_sie_es": "ereignete",
+        "wir": "ereigneten",
+        "ihr": "ereignetet",
+        "sie_Sie": "ereigneten"
+      },
+      "imperativ": {
+        "du": "Ereigne!",
+        "ihr": "Ereignet!",
+        "Sie": "Ereignen Sie!"
+      }
+    },
+    "partizip1": "ereignend",
+    "nominalisierung": "das Ereignis",
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "eignen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "geschehen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اتفاق افتادن",
+          "en": "to happen"
+        },
+        "id_ref": "verb_geschehen"
+      },
+      {
+        "wort": "das Ereignis",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رویداد",
+          "en": "event"
+        },
+        "id_ref": "nomen_ereignis"
+      },
+      {
+        "wort": "der Unfall",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تصادف، حادثه",
+          "en": "accident"
+        },
+        "id_ref": "nomen_unfall"
+      },
+      {
+        "wort": "stattfinden",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "برگزار شدن",
+          "en": "to take place"
+        },
+        "id_ref": "verb_stattfinden"
+      },
+      {
+        "wort": "verlaufen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پیش رفتن، برگزار شدن",
+          "en": "to go, to proceed"
+        },
+        "id_ref": "verb_verlaufen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

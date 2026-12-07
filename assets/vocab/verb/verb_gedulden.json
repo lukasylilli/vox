@@ -1,0 +1,213 @@
+{
+  "schema": "3.0",
+  "id": "verb_gedulden",
+  "wort": "gedulden",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "صبر کردن",
+      "حوصله به خرج دادن"
+    ],
+    "en": [
+      "to be patient",
+      "to wait patiently"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Alltag",
+    "Kommunikation"
+  ],
+  "ipa": "ɡəˈdʊldn̩",
+  "anmerkung": "Reflexiv: sich gedulden; besonders höflich: Bitte gedulden Sie sich einen Moment.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Bitte gedulde dich noch kurz!",
+      "uebersetzung": {
+        "fa": "لطفاً کمی دیگر صبر کن!",
+        "en": "Please be patient for a little longer!"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "dich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Kunden mussten sich gedulden, weil das System wegen eines Fehlers ausgefallen war.",
+      "uebersetzung": {
+        "fa": "مشتری‌ها مجبور بودند صبر کنند، چون سیستم به خاطر یک خطا از کار افتاده بود.",
+        "en": "The customers had to be patient because the system had gone down due to an error."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Bitte gedulden Sie sich noch einen Moment.",
+      "uebersetzung": {
+        "fa": "لطفاً یک لحظه صبر کنید.",
+        "en": "Please be patient for a moment."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "رسمی‌تر از warten.",
+        "en": "More formal than warten."
+      },
+      "quelle": "reflexiv",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "warten",
+      "uebersetzung": {
+        "fa": "صبر کردن، منتظر ماندن",
+        "en": "to wait"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "drängeln",
+      "uebersetzung": {
+        "fa": "عجله کردن، هول دادن",
+        "en": "to push, to hurry"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "از Geduld (صبر)",
+    "en": "from Geduld (patience)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "gedulden",
+      "praeteritum": "geduldete",
+      "partizip2": "geduldet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gedulde",
+        "du": "geduldest",
+        "er_sie_es": "geduldet",
+        "wir": "gedulden",
+        "ihr": "geduldet",
+        "sie_Sie": "gedulden"
+      },
+      "praeteritum": {
+        "ich": "geduldete",
+        "du": "geduldetest",
+        "er_sie_es": "geduldete",
+        "wir": "geduldeten",
+        "ihr": "geduldetet",
+        "sie_Sie": "geduldeten"
+      },
+      "konjunktiv1": {
+        "ich": "gedulde",
+        "du": "geduldest",
+        "er_sie_es": "gedulde",
+        "wir": "gedulden",
+        "ihr": "geduldet",
+        "sie_Sie": "gedulden"
+      },
+      "konjunktiv2": {
+        "ich": "geduldete",
+        "du": "geduldetest",
+        "er_sie_es": "geduldete",
+        "wir": "geduldeten",
+        "ihr": "geduldetet",
+        "sie_Sie": "geduldeten"
+      },
+      "imperativ": {
+        "du": "Gedulde!",
+        "ihr": "Geduldet!",
+        "Sie": "Gedulden Sie!"
+      }
+    },
+    "partizip1": "geduldend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Geduld",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "صبر",
+          "en": "patience"
+        },
+        "id_ref": "nomen_geduld"
+      },
+      {
+        "wort": "geduldig",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "صبور",
+          "en": "patient"
+        },
+        "id_ref": "adjektiv_geduldig"
+      },
+      {
+        "wort": "ungeduldig",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بی‌صبر",
+          "en": "impatient"
+        },
+        "id_ref": "adjektiv_ungeduldig"
+      },
+      {
+        "wort": "warten",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "منتظر ماندن، صبر کردن",
+          "en": "to wait"
+        },
+        "id_ref": "verb_warten"
+      },
+      {
+        "wort": "ruhig",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "آرام",
+          "en": "calm"
+        },
+        "id_ref": "adjektiv_ruhig"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
