@@ -5,23 +5,26 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "طلاق دادن (sich scheiden lassen: طلاق گرفتن)",
-      "جدا کردن",
-      "(از کار/مقام) کناره گرفتن"
+      "طلاق دادن (ازدواجی را با حکم دادگاه)",
+      "sich scheiden lassen: طلاق گرفتن"
     ],
     "en": [
-      "to divorce",
-      "to separate",
-      "to leave (office)"
+      "to divorce (dissolve a marriage)",
+      "sich scheiden lassen: to get divorced"
     ]
   },
   "niveau": "B1",
   "themen": [
     "Familie",
+    "Beziehungen",
     "Recht"
   ],
   "ipa": "ˈʃaɪ̯dn̩",
-  "anmerkung": "Meist «sich scheiden lassen». Mit «sein»: aus dem Amt/Dienst scheiden (= ausscheiden).",
+  "anmerkung": "Meist «sich scheiden lassen» (lässt sich scheiden, ließ sich scheiden, hat sich scheiden lassen); Passiv: die Ehe wurde geschieden.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -29,6 +32,11 @@
       "uebersetzung": {
         "fa": "آن‌ها از هم طلاق می‌گیرند.",
         "en": "They're getting divorced."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
@@ -37,18 +45,35 @@
       "uebersetzung": {
         "fa": "بعد از بیست سال زندگی مشترک، از هم طلاق گرفتند.",
         "en": "After being married for twenty years, they got divorced."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     }
   ],
-  "synonyme": [
+  "weitere_beispiele": [
     {
-      "wort": "trennen",
+      "satz": "Hast du schon gehört? Frau Schmidt lässt sich scheiden.",
       "uebersetzung": {
-        "fa": "جدا کردن",
-        "en": "to separate"
-      }
+        "fa": "شنیدی؟ خانم اشمیت دارد طلاق می‌گیرد.",
+        "en": "Have you heard? Mrs. Schmidt is getting divorced."
+      },
+      "quelle": "reflexiv"
     }
   ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "ساختار: sich von jdm. scheiden lassen.",
+        "en": "Pattern: sich von jdm. scheiden lassen."
+      },
+      "quelle": "reflexiv",
+      "muster": "sich von + Dat scheiden lassen"
+    }
+  ],
+  "synonyme": [],
   "antonyme": [
     {
       "wort": "heiraten",
@@ -59,7 +84,10 @@
     }
   ],
   "komposita": [],
-  "etymologie": null,
+  "etymologie": {
+    "fa": "از آلمانی کهن sceidan (جدا کردن)",
+    "en": "from Old High German sceidan (to separate)"
+  },
   "details": {
     "trennbar": false,
     "regelmaessig": false,
@@ -69,12 +97,15 @@
     "rektion": [
       {
         "muster": "sich von + Dat scheiden lassen",
-        "bedeutung": "die Ehe mit jemandem auflösen",
+        "bedeutung": "die Ehe mit jemandem durch ein Gericht auflösen lassen",
         "beispiel": "Er hat sich von seiner Frau scheiden lassen.",
         "uebersetzung": {
           "fa": "او از همسرش طلاق گرفت.",
           "en": "He divorced his wife."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "von wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -122,7 +153,11 @@
       }
     },
     "partizip1": "scheidend",
-    "nominalisierung": "die Scheidung"
+    "nominalisierung": "die Scheidung",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,
@@ -158,24 +193,24 @@
         "id_ref": "nomen_scheidung"
       },
       {
-        "wort": "trennen",
-        "wortart": "verb",
+        "wort": "die Ehe",
+        "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "جدا کردن",
-          "en": "to separate"
+          "fa": "ازدواج، زناشویی",
+          "en": "marriage"
         },
-        "id_ref": "verb_trennen"
+        "id_ref": "nomen_ehe"
       },
       {
-        "wort": "entscheiden",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "verheiratet",
+        "wortart": "adjektiv",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "تصمیم گرفتن",
-          "en": "to decide"
+          "fa": "متأهل",
+          "en": "married"
         },
-        "id_ref": "verb_entscheiden"
+        "id_ref": "adjektiv_verheiratet"
       }
     ]
   },
