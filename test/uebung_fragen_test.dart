@@ -93,7 +93,9 @@ void main() {
     expect(f.optionen, isEmpty);
     // gleiche Präposition in Frage und Antwort (Lukas 2026-12-07)
     expect(f.gezeigt, 'verb_sich_freuen_ueber');
-    expect(uebungPasst(uebungFamilieFormen, auf, byId), isTrue);
+    // «sich freuen auf» hat keine Form mit «auf» in einer anderen Wortart
+    expect(uebungPasst(uebungFamilieFormen, auf, byId), isFalse);
+    expect(uebungPasst(uebungFamilieFormen, ueber, byId), isTrue);
   });
 
   test('Karte ohne Präposition ⇒ keine Frage', () {
