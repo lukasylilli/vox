@@ -2017,6 +2017,17 @@ class $DecksTable extends Decks with TableInfo<$DecksTable, Deck> {
     type: DriftSqlType.int,
     requiredDuringInsert: false,
   );
+  static const VerificationMeta _uebungLimitsMeta = const VerificationMeta(
+    'uebungLimits',
+  );
+  @override
+  late final GeneratedColumn<String> uebungLimits = GeneratedColumn<String>(
+    'uebung_limits',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+  );
   static const VerificationMeta _nameAmMsMeta = const VerificationMeta(
     'nameAmMs',
   );
@@ -2048,6 +2059,7 @@ class $DecksTable extends Decks with TableInfo<$DecksTable, Deck> {
     modus,
     neuProTag,
     wiederholungProTag,
+    uebungLimits,
     nameAmMs,
     standAmMs,
   ];
@@ -2109,6 +2121,15 @@ class $DecksTable extends Decks with TableInfo<$DecksTable, Deck> {
         ),
       );
     }
+    if (data.containsKey('uebung_limits')) {
+      context.handle(
+        _uebungLimitsMeta,
+        uebungLimits.isAcceptableOrUnknown(
+          data['uebung_limits']!,
+          _uebungLimitsMeta,
+        ),
+      );
+    }
     if (data.containsKey('name_am_ms')) {
       context.handle(
         _nameAmMsMeta,
@@ -2158,6 +2179,10 @@ class $DecksTable extends Decks with TableInfo<$DecksTable, Deck> {
         DriftSqlType.int,
         data['${effectivePrefix}wiederholung_pro_tag'],
       ),
+      uebungLimits: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}uebung_limits'],
+      ),
       nameAmMs: attachedDatabase.typeMapping.read(
         DriftSqlType.int,
         data['${effectivePrefix}name_am_ms'],
@@ -2183,6 +2208,7 @@ class Deck extends DataClass implements Insertable<Deck> {
   final String modus;
   final int? neuProTag;
   final int? wiederholungProTag;
+  final String? uebungLimits;
   final int? nameAmMs;
   final int? standAmMs;
   const Deck({
@@ -2193,6 +2219,7 @@ class Deck extends DataClass implements Insertable<Deck> {
     required this.modus,
     this.neuProTag,
     this.wiederholungProTag,
+    this.uebungLimits,
     this.nameAmMs,
     this.standAmMs,
   });
@@ -2211,6 +2238,9 @@ class Deck extends DataClass implements Insertable<Deck> {
     }
     if (!nullToAbsent || wiederholungProTag != null) {
       map['wiederholung_pro_tag'] = Variable<int>(wiederholungProTag);
+    }
+    if (!nullToAbsent || uebungLimits != null) {
+      map['uebung_limits'] = Variable<String>(uebungLimits);
     }
     if (!nullToAbsent || nameAmMs != null) {
       map['name_am_ms'] = Variable<int>(nameAmMs);
@@ -2236,6 +2266,9 @@ class Deck extends DataClass implements Insertable<Deck> {
       wiederholungProTag: wiederholungProTag == null && nullToAbsent
           ? const Value.absent()
           : Value(wiederholungProTag),
+      uebungLimits: uebungLimits == null && nullToAbsent
+          ? const Value.absent()
+          : Value(uebungLimits),
       nameAmMs: nameAmMs == null && nullToAbsent
           ? const Value.absent()
           : Value(nameAmMs),
@@ -2258,6 +2291,7 @@ class Deck extends DataClass implements Insertable<Deck> {
       modus: serializer.fromJson<String>(json['modus']),
       neuProTag: serializer.fromJson<int?>(json['neuProTag']),
       wiederholungProTag: serializer.fromJson<int?>(json['wiederholungProTag']),
+      uebungLimits: serializer.fromJson<String?>(json['uebungLimits']),
       nameAmMs: serializer.fromJson<int?>(json['nameAmMs']),
       standAmMs: serializer.fromJson<int?>(json['standAmMs']),
     );
@@ -2273,6 +2307,7 @@ class Deck extends DataClass implements Insertable<Deck> {
       'modus': serializer.toJson<String>(modus),
       'neuProTag': serializer.toJson<int?>(neuProTag),
       'wiederholungProTag': serializer.toJson<int?>(wiederholungProTag),
+      'uebungLimits': serializer.toJson<String?>(uebungLimits),
       'nameAmMs': serializer.toJson<int?>(nameAmMs),
       'standAmMs': serializer.toJson<int?>(standAmMs),
     };
@@ -2286,6 +2321,7 @@ class Deck extends DataClass implements Insertable<Deck> {
     String? modus,
     Value<int?> neuProTag = const Value.absent(),
     Value<int?> wiederholungProTag = const Value.absent(),
+    Value<String?> uebungLimits = const Value.absent(),
     Value<int?> nameAmMs = const Value.absent(),
     Value<int?> standAmMs = const Value.absent(),
   }) => Deck(
@@ -2298,6 +2334,7 @@ class Deck extends DataClass implements Insertable<Deck> {
     wiederholungProTag: wiederholungProTag.present
         ? wiederholungProTag.value
         : this.wiederholungProTag,
+    uebungLimits: uebungLimits.present ? uebungLimits.value : this.uebungLimits,
     nameAmMs: nameAmMs.present ? nameAmMs.value : this.nameAmMs,
     standAmMs: standAmMs.present ? standAmMs.value : this.standAmMs,
   );
@@ -2312,6 +2349,9 @@ class Deck extends DataClass implements Insertable<Deck> {
       wiederholungProTag: data.wiederholungProTag.present
           ? data.wiederholungProTag.value
           : this.wiederholungProTag,
+      uebungLimits: data.uebungLimits.present
+          ? data.uebungLimits.value
+          : this.uebungLimits,
       nameAmMs: data.nameAmMs.present ? data.nameAmMs.value : this.nameAmMs,
       standAmMs: data.standAmMs.present ? data.standAmMs.value : this.standAmMs,
     );
@@ -2327,6 +2367,7 @@ class Deck extends DataClass implements Insertable<Deck> {
           ..write('modus: $modus, ')
           ..write('neuProTag: $neuProTag, ')
           ..write('wiederholungProTag: $wiederholungProTag, ')
+          ..write('uebungLimits: $uebungLimits, ')
           ..write('nameAmMs: $nameAmMs, ')
           ..write('standAmMs: $standAmMs')
           ..write(')'))
@@ -2342,6 +2383,7 @@ class Deck extends DataClass implements Insertable<Deck> {
     modus,
     neuProTag,
     wiederholungProTag,
+    uebungLimits,
     nameAmMs,
     standAmMs,
   );
@@ -2356,6 +2398,7 @@ class Deck extends DataClass implements Insertable<Deck> {
           other.modus == this.modus &&
           other.neuProTag == this.neuProTag &&
           other.wiederholungProTag == this.wiederholungProTag &&
+          other.uebungLimits == this.uebungLimits &&
           other.nameAmMs == this.nameAmMs &&
           other.standAmMs == this.standAmMs);
 }
@@ -2368,6 +2411,7 @@ class DecksCompanion extends UpdateCompanion<Deck> {
   final Value<String> modus;
   final Value<int?> neuProTag;
   final Value<int?> wiederholungProTag;
+  final Value<String?> uebungLimits;
   final Value<int?> nameAmMs;
   final Value<int?> standAmMs;
   final Value<int> rowid;
@@ -2379,6 +2423,7 @@ class DecksCompanion extends UpdateCompanion<Deck> {
     this.modus = const Value.absent(),
     this.neuProTag = const Value.absent(),
     this.wiederholungProTag = const Value.absent(),
+    this.uebungLimits = const Value.absent(),
     this.nameAmMs = const Value.absent(),
     this.standAmMs = const Value.absent(),
     this.rowid = const Value.absent(),
@@ -2391,6 +2436,7 @@ class DecksCompanion extends UpdateCompanion<Deck> {
     this.modus = const Value.absent(),
     this.neuProTag = const Value.absent(),
     this.wiederholungProTag = const Value.absent(),
+    this.uebungLimits = const Value.absent(),
     this.nameAmMs = const Value.absent(),
     this.standAmMs = const Value.absent(),
     this.rowid = const Value.absent(),
@@ -2404,6 +2450,7 @@ class DecksCompanion extends UpdateCompanion<Deck> {
     Expression<String>? modus,
     Expression<int>? neuProTag,
     Expression<int>? wiederholungProTag,
+    Expression<String>? uebungLimits,
     Expression<int>? nameAmMs,
     Expression<int>? standAmMs,
     Expression<int>? rowid,
@@ -2417,6 +2464,7 @@ class DecksCompanion extends UpdateCompanion<Deck> {
       if (neuProTag != null) 'neu_pro_tag': neuProTag,
       if (wiederholungProTag != null)
         'wiederholung_pro_tag': wiederholungProTag,
+      if (uebungLimits != null) 'uebung_limits': uebungLimits,
       if (nameAmMs != null) 'name_am_ms': nameAmMs,
       if (standAmMs != null) 'stand_am_ms': standAmMs,
       if (rowid != null) 'rowid': rowid,
@@ -2431,6 +2479,7 @@ class DecksCompanion extends UpdateCompanion<Deck> {
     Value<String>? modus,
     Value<int?>? neuProTag,
     Value<int?>? wiederholungProTag,
+    Value<String?>? uebungLimits,
     Value<int?>? nameAmMs,
     Value<int?>? standAmMs,
     Value<int>? rowid,
@@ -2443,6 +2492,7 @@ class DecksCompanion extends UpdateCompanion<Deck> {
       modus: modus ?? this.modus,
       neuProTag: neuProTag ?? this.neuProTag,
       wiederholungProTag: wiederholungProTag ?? this.wiederholungProTag,
+      uebungLimits: uebungLimits ?? this.uebungLimits,
       nameAmMs: nameAmMs ?? this.nameAmMs,
       standAmMs: standAmMs ?? this.standAmMs,
       rowid: rowid ?? this.rowid,
@@ -2473,6 +2523,9 @@ class DecksCompanion extends UpdateCompanion<Deck> {
     if (wiederholungProTag.present) {
       map['wiederholung_pro_tag'] = Variable<int>(wiederholungProTag.value);
     }
+    if (uebungLimits.present) {
+      map['uebung_limits'] = Variable<String>(uebungLimits.value);
+    }
     if (nameAmMs.present) {
       map['name_am_ms'] = Variable<int>(nameAmMs.value);
     }
@@ -2495,6 +2548,7 @@ class DecksCompanion extends UpdateCompanion<Deck> {
           ..write('modus: $modus, ')
           ..write('neuProTag: $neuProTag, ')
           ..write('wiederholungProTag: $wiederholungProTag, ')
+          ..write('uebungLimits: $uebungLimits, ')
           ..write('nameAmMs: $nameAmMs, ')
           ..write('standAmMs: $standAmMs, ')
           ..write('rowid: $rowid')
@@ -6797,6 +6851,7 @@ typedef $$DecksTableCreateCompanionBuilder =
       Value<String> modus,
       Value<int?> neuProTag,
       Value<int?> wiederholungProTag,
+      Value<String?> uebungLimits,
       Value<int?> nameAmMs,
       Value<int?> standAmMs,
       Value<int> rowid,
@@ -6810,6 +6865,7 @@ typedef $$DecksTableUpdateCompanionBuilder =
       Value<String> modus,
       Value<int?> neuProTag,
       Value<int?> wiederholungProTag,
+      Value<String?> uebungLimits,
       Value<int?> nameAmMs,
       Value<int?> standAmMs,
       Value<int> rowid,
@@ -6878,6 +6934,11 @@ class $$DecksTableFilterComposer extends Composer<_$AppDatabase, $DecksTable> {
 
   ColumnFilters<int> get wiederholungProTag => $composableBuilder(
     column: $table.wiederholungProTag,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get uebungLimits => $composableBuilder(
+    column: $table.uebungLimits,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -6961,6 +7022,11 @@ class $$DecksTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<String> get uebungLimits => $composableBuilder(
+    column: $table.uebungLimits,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<int> get nameAmMs => $composableBuilder(
     column: $table.nameAmMs,
     builder: (column) => ColumnOrderings(column),
@@ -7001,6 +7067,11 @@ class $$DecksTableAnnotationComposer
 
   GeneratedColumn<int> get wiederholungProTag => $composableBuilder(
     column: $table.wiederholungProTag,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get uebungLimits => $composableBuilder(
+    column: $table.uebungLimits,
     builder: (column) => column,
   );
 
@@ -7071,6 +7142,7 @@ class $$DecksTableTableManager
                 Value<String> modus = const Value.absent(),
                 Value<int?> neuProTag = const Value.absent(),
                 Value<int?> wiederholungProTag = const Value.absent(),
+                Value<String?> uebungLimits = const Value.absent(),
                 Value<int?> nameAmMs = const Value.absent(),
                 Value<int?> standAmMs = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
@@ -7082,6 +7154,7 @@ class $$DecksTableTableManager
                 modus: modus,
                 neuProTag: neuProTag,
                 wiederholungProTag: wiederholungProTag,
+                uebungLimits: uebungLimits,
                 nameAmMs: nameAmMs,
                 standAmMs: standAmMs,
                 rowid: rowid,
@@ -7095,6 +7168,7 @@ class $$DecksTableTableManager
                 Value<String> modus = const Value.absent(),
                 Value<int?> neuProTag = const Value.absent(),
                 Value<int?> wiederholungProTag = const Value.absent(),
+                Value<String?> uebungLimits = const Value.absent(),
                 Value<int?> nameAmMs = const Value.absent(),
                 Value<int?> standAmMs = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
@@ -7106,6 +7180,7 @@ class $$DecksTableTableManager
                 modus: modus,
                 neuProTag: neuProTag,
                 wiederholungProTag: wiederholungProTag,
+                uebungLimits: uebungLimits,
                 nameAmMs: nameAmMs,
                 standAmMs: standAmMs,
                 rowid: rowid,
