@@ -328,6 +328,19 @@ TEIL 0 — GLOBALE REGELN
     «Reihenfolge» und «Stammformen» lesen dieses Feld und die
     "kasus_rollen" der Sätze (Regel 22). Hat das Verb mehrere Bedeutungen,
     bekommt NUR die Karte der Deck-Bedeutung das Feld. Nie raten (Regel 3).
+31. VERBEN MIT WECHSELPRÄFIX (Entscheidung Lukas 2026-12-07): Verben, die
+    je nach Bedeutung trennbar ODER untrennbar sind (über-, um-, durch-,
+    unter-, wider-, wieder-, hinter-, voll-: überlegen «nachdenken» ↔
+    überlegen «darüberlegen»), werden NICHT mehr zurückgestellt:
+    · Jede Bedeutung bekommt eine eigene Karte (Regel 19) mit IHREN Formen:
+      "trennbar" true/false, Stammformen und Konjugation dieser Bedeutung
+      (legt über / übergelegt ↔ überlegt / überlegt), IPA mit der richtigen
+      Betonung, "praefix": { …, "wechselpraefix": true }.
+    · Reihenfolge = Duden-Einträge (meist zuerst der häufigere); alle Karten
+      in derselben Runde.
+    · Die Mutterkarte mit ZWEI Gruppen (trennbar / untrennbar) und den
+      Betonungshinweis (ÜBER·legen / über·LEGEN) berechnet die APP aus
+      "trennbar" und "wort" — NIE in die Karte schreiben (Regel 1).
 
 ========================================================================
 TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)

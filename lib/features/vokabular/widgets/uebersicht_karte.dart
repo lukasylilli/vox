@@ -22,7 +22,9 @@ import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/audio_play_button.dart';
 import '../../../core/widgets/vox_badge.dart';
 import '../controllers/vokabular_controller.dart';
+import '../data/betonung.dart';
 import '../data/vokab_index.dart';
+import 'betonungs_zeile.dart';
 import 'wort_actions.dart';
 import 'wortseite_bausteine.dart';
 
@@ -64,9 +66,97 @@ class BedeutungsRaster extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Wechselpräfix (Lukas 2026-12-07): trennbare und untrennbare Bedeutungen
+    // in zwei Gruppen, jede mit Betonungshinweis (ÜBER·legen / über·LEGEN).
+    final gruppen = wechselGruppen(glieder);
+    if (gruppen == null) {
+      return _Raster(alle: glieder, teil: glieder, gross: gross, onTap: onTap);
+    }
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        _GruppenKopf(
+          text: AppL10n.t(context, 'betonung_gruppe_trennbar'),
+          beispiel: betonungVon(gruppen.trennbar.first)!.anzeige,
+        ),
+        _Raster(
+            alle: glieder,
+            teil: gruppen.trennbar,
+            gross: gross,
+            onTap: onTap,
+            betonung: true),
+        const SizedBox(height: 8),
+        _GruppenKopf(
+          text: AppL10n.t(context, 'betonung_gruppe_untrennbar'),
+          beispiel: betonungVon(gruppen.untrennbar.first)!.anzeige,
+        ),
+        _Raster(
+            alle: glieder,
+            teil: gruppen.untrennbar,
+            gross: gross,
+            onTap: onTap,
+            betonung: true),
+        if (gruppen.rest.isNotEmpty) ...[
+          const SizedBox(height: 8),
+          _Raster(alle: glieder, teil: gruppen.rest, gross: gross, onTap: onTap),
+        ],
+      ],
+    );
+  }
+}
+
+/// Überschrift einer Gruppe der Mutterkarte (Wechselpräfix).
+class _GruppenKopf extends StatelessWidget {
+  const _GruppenKopf({required this.text, required this.beispiel});
+
+  final String text;
+  final String beispiel;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(6, 6, 6, 2),
+      child: Wrap(
+        spacing: 8,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        children: [
+          Text(text,
+              style: theme.textTheme.titleSmall?.copyWith(
+                  color: theme.colorScheme.primary,
+                  fontWeight: FontWeight.w800)),
+          Text(beispiel,
+              textDirection: TextDirection.ltr,
+              style: theme.textTheme.titleSmall
+                  ?.copyWith(fontWeight: FontWeight.w700)),
+        ],
+      ),
+    );
+  }
+}
+
+/// Raster mit zwei Spalten; Nummern aus der Gesamtliste [alle].
+class _Raster extends StatelessWidget {
+  const _Raster({
+    required this.alle,
+    required this.teil,
+    required this.gross,
+    this.onTap,
+    this.betonung = false,
+  });
+
+  final List<Map<String, dynamic>> alle;
+  final List<Map<String, dynamic>> teil;
+  final bool gross;
+  final void Function(Map<String, dynamic> glied)? onTap;
+  final bool betonung;
+
+  @override
+  Widget build(BuildContext context) {
     final zeilen = <List<Map<String, dynamic>>>[
-      for (var i = 0; i < glieder.length; i += 2)
-        glieder.sublist(i, i + 2 > glieder.length ? glieder.length : i + 2),
+      for (var i = 0; i < teil.length; i += 2)
+        teil.sublist(i, i + 2 > teil.length ? teil.length : i + 2),
     ];
     return Column(
       mainAxisSize: MainAxisSize.min,
@@ -81,8 +171,9 @@ class BedeutungsRaster extends StatelessWidget {
                     child: i < zeile.length
                         ? _Feld(
                             glied: zeile[i],
-                            nummer: glieder.indexOf(zeile[i]) + 1,
+                            nummer: alle.indexOf(zeile[i]) + 1,
                             gross: gross,
+                            betonung: betonung,
                             onTap: onTap == null ? null : () => onTap!(zeile[i]),
                           )
                         : const SizedBox.shrink(),
@@ -100,12 +191,14 @@ class _Feld extends StatelessWidget {
     required this.glied,
     required this.nummer,
     required this.gross,
+    this.betonung = false,
     this.onTap,
   });
 
   final Map<String, dynamic> glied;
   final int nummer;
   final bool gross;
+  final bool betonung;
   final VoidCallback? onTap;
 
   @override
@@ -143,6 +236,10 @@ class _Feld extends StatelessWidget {
                         : theme.textTheme.titleMedium,
                   ),
                 ),
+                if (betonung && betonungVon(glied) != null) ...[
+                  const SizedBox(height: 2),
+                  BetonungsZeile(betonung: betonungVon(glied)!, klein: true),
+                ],
                 const SizedBox(height: 6),
                 Text(
                   _bedeutungText(context, glied),

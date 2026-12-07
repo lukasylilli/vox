@@ -24,6 +24,8 @@ import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import '../controllers/vokabular_controller.dart';
+import '../data/betonung.dart';
+import 'betonungs_zeile.dart';
 import 'details_renderer.dart';
 import 'homograph_hinweis.dart';
 import 'kasus_beispiel_block.dart';
@@ -112,6 +114,9 @@ class WortKarteKopf extends StatelessWidget {
                         color: theme.colorScheme.onSurfaceVariant,
                       ),
                     ),
+                  // Wechselpräfix (Lukas 2026-12-07): wo liegt die Betonung?
+                  if (betonungVon(card, nurWechsel: true) case final b?)
+                    BetonungsZeile(betonung: b),
                 ],
               ),
             ),

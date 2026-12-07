@@ -304,6 +304,11 @@ class AppL10n {
       'mehrdeutig_liste'    : 'این کلمه چندین معنی دارد',
       'familie_warnung'     : 'خانواده‌ی این کلمه: {n} کارت',
       'familie_liste'       : 'خانواده‌ی کلمه',
+      // Wechselpräfix (Lukas 2026-12-07)
+      'betonung_gruppe_trennbar'  : 'جداشدنی — تأکید روی بخش اول:',
+      'betonung_gruppe_untrennbar': 'جدانشدنی — تأکید روی بخش دوم:',
+      'betonung_erster_teil'      : 'تأکید روی بخش اول:',
+      'betonung_zweiter_teil'     : 'تأکید روی بخش دوم:',
       'familie_verb'        : 'فعل',
       'familie_nomen'       : 'اسم',
       'familie_adjektiv'    : 'صفت',
@@ -1186,6 +1191,11 @@ class AppL10n {
       'mehrdeutig_warnung'  : '⚠️ This word has {n} different meanings',
       'mehrdeutig_alle'     : 'Tap here to see all meanings',
       'mehrdeutig_liste'    : 'This word has several meanings',
+      // Wechselpräfix (Lukas 2026-12-07)
+      'betonung_gruppe_trennbar'  : 'Separable — stress on the first part:',
+      'betonung_gruppe_untrennbar': 'Inseparable — stress on the second part:',
+      'betonung_erster_teil'      : 'Stress on the first part:',
+      'betonung_zweiter_teil'     : 'Stress on the second part:',
       'familie_warnung'     : 'Word family: {n} cards',
       'familie_liste'       : 'Word family',
       'familie_verb'        : 'Verb',
