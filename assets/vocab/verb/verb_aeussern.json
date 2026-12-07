@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "بیان کردن، ابراز کردن",
-      "اظهار نظر کردن"
+      "بیان کردن، ابراز کردن (نظر، آرزو، تردید)"
     ],
     "en": [
-      "to express",
-      "to comment"
+      "to express, to voice (an opinion, a wish, doubts)"
     ]
   },
   "niveau": "B1",
@@ -18,7 +16,7 @@
     "Kommunikation"
   ],
   "ipa": "ˈɔɪ̯sɐn",
-  "anmerkung": "Regelmäßig (äußerte, geäußert). Reflexiv: «sich zu + Dat äußern» (= Stellung nehmen).",
+  "anmerkung": "Regelmäßig (äußerte, geäußert).",
   "beispiele": [
     {
       "niveau": "A2",
@@ -26,14 +24,24 @@
       "uebersetzung": {
         "fa": "او نظرش را بیان می‌کند.",
         "en": "He expresses his opinion."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "seine Meinung"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Der Minister wollte sich zu den Vorwürfen nicht äußern, bevor die Untersuchung beendet ist.",
+      "niveau": "B2",
+      "satz": "Mehrere Eltern haben Bedenken geäußert, weil der neue Schulweg über eine gefährliche Kreuzung führt.",
       "uebersetzung": {
-        "fa": "وزیر نخواست پیش از پایان تحقیقات درباره‌ی اتهام‌ها اظهار نظر کند.",
-        "en": "The minister didn't want to comment on the accusations before the investigation is complete."
+        "fa": "چند نفر از والدین ابراز نگرانی کردند، چون مسیر تازه‌ی مدرسه از یک چهارراه خطرناک می‌گذرد.",
+        "en": "Several parents have voiced concerns because the new route to school crosses a dangerous junction."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Bedenken"
+        ]
       }
     }
   ],
@@ -72,18 +80,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich zu + Dat äußern",
-        "bedeutung": "zu etwas Stellung nehmen",
-        "beispiel": "Sie äußerte sich zu dem Thema.",
-        "uebersetzung": {
-          "fa": "او درباره‌ی این موضوع اظهار نظر کرد.",
-          "en": "She commented on the topic."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "äußern",
       "praeteritum": "äußerte",
@@ -129,7 +127,8 @@
       }
     },
     "partizip1": "äußernd",
-    "nominalisierung": "die Äußerung"
+    "nominalisierung": "die Äußerung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "außen",

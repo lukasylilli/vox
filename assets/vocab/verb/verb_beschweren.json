@@ -5,20 +5,21 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "شکایت کردن، گله کردن؛ سنگین کردن (با وزنه)"
+      "(با چیز سنگین) سنگین کردن، وزنه گذاشتن روی",
+      "(دل کسی را) سنگین کردن، آزردن"
     ],
     "en": [
-      "to complain",
-      "to weigh down"
+      "to weigh down (with something heavy)",
+      "to burden, to weigh on (someone)"
     ]
   },
-  "niveau": "B1",
+  "niveau": "C1",
   "themen": [
-    "Kommunikation",
-    "Alltag"
+    "Alltag",
+    "Gefühle"
   ],
   "ipa": "bəˈʃveːʁən",
-  "anmerkung": "Untrennbar, regelmäßig (beschwerte, beschwert). Meist reflexiv: sich beschweren; nicht reflexiv: mit etwas Schwerem belasten.",
+  "anmerkung": "Untrennbar, regelmäßig (beschwerte, beschwert). Übertragen: die Nachricht beschwert mich; leichte Kost beschwert den Magen nicht.",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -26,79 +27,46 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich möchte mich beschweren.",
+      "satz": "Sie beschwert die Zettel mit einem Stein.",
       "uebersetzung": {
-        "fa": "می‌خواهم شکایت کنم.",
-        "en": "I would like to complain."
+        "fa": "او روی برگه‌ها سنگ می‌گذارد تا باد نبردشان.",
+        "en": "She weighs the notes down with a stone."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Zettel"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Die Gäste beschwerten sich, weil das Zimmer nicht sauber war.",
+      "niveau": "B2",
+      "satz": "Ich wollte dich nicht mit meinen Sorgen beschweren, deshalb habe ich nichts erzählt.",
       "uebersetzung": {
-        "fa": "مهمان‌ها شکایت کردند، چون اتاق تمیز نبود.",
-        "en": "The guests complained because the room was not clean."
+        "fa": "نمی‌خواستم با نگرانی‌هایم دلت را سنگین کنم، برای همین چیزی نگفتم.",
+        "en": "I didn't want to burden you with my worries, so I didn't say anything."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "dich"
+        ]
       }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Die Kunden beschweren sich über die hohen Preise.",
-      "uebersetzung": {
-        "fa": "مشتریان از قیمت‌های بالا شکایت دارند.",
-        "en": "The customers complain about the high prices."
-      },
-      "quelle": "praepositionen"
-    },
-    {
-      "satz": "Er beschwert sich über die hohen Preise.",
-      "uebersetzung": {
-        "fa": "او از قیمت‌های بالا شکایت می‌کند.",
-        "en": "He complains about the high prices."
-      },
-      "quelle": "verb_praep"
-    }
-  ],
-  "deck_hinweise": [
-    {
-      "text": {
-        "fa": "ساختار کامل: sich bei jdm. über etw. beschweren (پیش کسی از چیزی شکایت کردن).",
-        "en": "Full pattern: sich bei jdm. über etw. beschweren (to complain to someone about something)."
-      },
-      "quelle": "verb_praep",
-      "muster": "sich bei + Dat über + Akk beschweren"
-    },
-    {
-      "text": {
-        "fa": "نزد کسی",
-        "en": "to someone"
-      },
-      "quelle": "praepositionen",
-      "muster": "sich bei + Dat über + Akk beschweren"
     }
   ],
   "synonyme": [
     {
-      "wort": "klagen",
+      "wort": "belasten",
       "uebersetzung": {
-        "fa": "شکایت کردن، نالیدن",
-        "en": "to complain"
-      }
-    },
-    {
-      "wort": "reklamieren",
-      "uebersetzung": {
-        "fa": "اعتراض کردن (به جنس)",
-        "en": "to make a complaint"
+        "fa": "بار گذاشتن، سنگین کردن",
+        "en": "to burden"
       }
     }
   ],
   "antonyme": [
     {
-      "wort": "loben",
+      "wort": "entlasten",
       "uebersetzung": {
-        "fa": "تعریف کردن",
-        "en": "to praise"
+        "fa": "سبک کردن، بار را برداشتن",
+        "en": "to relieve"
       }
     }
   ],
@@ -112,28 +80,19 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "sich bei + Dat über + Akk beschweren",
-        "bedeutung": "jemandem gegenüber Unzufriedenheit über etwas äußern",
-        "beispiel": "Er hat sich beim Chef über die Kollegin beschwert.",
-        "uebersetzung": {
-          "fa": "او پیش رئیس از همکارش شکایت کرد.",
-          "en": "He complained to the boss about his colleague."
-        },
-        "frage_sache": "worüber",
-        "frage_person": "über wen",
-        "register": "neutral"
-      },
-      {
-        "muster": "etwas mit + Dat beschweren",
-        "bedeutung": "etwas mit einem Gewicht belasten",
+        "muster": "etw. mit + Dat beschweren",
+        "bedeutung": "mit etwas Schwererem belasten",
         "beispiel": "Sie beschwerte die Papiere mit einem Stein.",
         "uebersetzung": {
           "fa": "او کاغذها را با یک سنگ سنگین کرد تا باد نبرد.",
           "en": "She weighed the papers down with a stone."
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -181,51 +140,12 @@
       }
     },
     "partizip1": "beschwerend",
-    "nominalisierung": "die Beschwerde"
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "schwer",
+    "grundwort": null,
     "woerter": [
-      {
-        "wort": "die Beschwerde",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "شکایت؛ ناراحتی جسمی",
-          "en": "complaint"
-        },
-        "id_ref": "nomen_beschwerde"
-      },
-      {
-        "wort": "reklamieren",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "اعتراض کردن",
-          "en": "to make a complaint"
-        },
-        "id_ref": "verb_reklamieren"
-      },
-      {
-        "wort": "klagen",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "شکایت کردن",
-          "en": "to complain"
-        },
-        "id_ref": "verb_klagen"
-      },
-      {
-        "wort": "unzufrieden",
-        "wortart": "adjektiv",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "ناراضی",
-          "en": "dissatisfied"
-        },
-        "id_ref": "adjektiv_unzufrieden"
-      },
       {
         "wort": "schwer",
         "wortart": "adjektiv",
@@ -235,6 +155,46 @@
           "en": "heavy"
         },
         "id_ref": "adjektiv_schwer"
+      },
+      {
+        "wort": "belasten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "بار (کسی را) سنگین کردن، تحت فشار گذاشتن؛ آلوده کردن؛ (حساب را) بدهکار کردن",
+          "en": "to burden"
+        },
+        "id_ref": "verb_belasten"
+      },
+      {
+        "wort": "entlasten",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "سبک کردن بار",
+          "en": "to relieve"
+        },
+        "id_ref": "verb_entlasten"
+      },
+      {
+        "wort": "leicht",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سبک",
+          "en": "light"
+        },
+        "id_ref": "adjektiv_leicht"
+      },
+      {
+        "wort": "tragen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "حمل کردن، بردن",
+          "en": "to carry"
+        },
+        "id_ref": "verb_tragen"
       }
     ]
   },

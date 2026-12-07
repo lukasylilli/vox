@@ -1,0 +1,200 @@
+{
+  "schema": "3.0",
+  "id": "verb_aeussern_3",
+  "wort": "äußern",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(بیماری یا احساسی) خود را نشان دادن، بروز کردن"
+    ],
+    "en": [
+      "to manifest itself, to show (itself)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Gesundheit",
+    "Gefühle"
+  ],
+  "ipa": "ˈɔɪ̯sɐn",
+  "anmerkung": "Reflexiv: sich in etwas (Dat), durch etwas (Akk) äußern: Die Krankheit äußert sich in hohem Fieber.",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Allergie äußert sich durch Husten.",
+      "uebersetzung": {
+        "fa": "این حساسیت با سرفه بروز می‌کند.",
+        "en": "The allergy shows itself through coughing."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Bei älteren Menschen äußert sich ein Herzinfarkt oft anders, als man erwartet, zum Beispiel durch Übelkeit.",
+      "uebersetzung": {
+        "fa": "در افراد مسن، سکته‌ی قلبی اغلب جور دیگری بروز می‌کند تا آنچه انتظار می‌رود، مثلاً با حالت تهوع.",
+        "en": "In older people a heart attack often shows itself differently than expected, for example through nausea."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich zeigen",
+      "uebersetzung": {
+        "fa": "خود را نشان دادن",
+        "en": "to show itself"
+      }
+    },
+    {
+      "wort": "sich bemerkbar machen",
+      "uebersetzung": {
+        "fa": "محسوس شدن",
+        "en": "to become noticeable"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "از außen (بیرون) — «بیرون آوردن» فکر",
+    "en": "from außen (outside) — bringing thoughts out"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich in + Dat äußern",
+        "bedeutung": "in bestimmter Weise in Erscheinung treten",
+        "beispiel": "Der Stress äußert sich bei ihm in Kopfschmerzen.",
+        "uebersetzung": {
+          "fa": "استرس در او به شکل سردرد بروز می‌کند.",
+          "en": "In his case, stress shows itself in headaches."
+        },
+        "frage_sache": "worin",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "äußern",
+      "praeteritum": "äußerte",
+      "partizip2": "geäußert"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "äußere",
+        "du": "äußerst",
+        "er_sie_es": "äußert",
+        "wir": "äußern",
+        "ihr": "äußert",
+        "sie_Sie": "äußern"
+      },
+      "praeteritum": {
+        "ich": "äußerte",
+        "du": "äußertest",
+        "er_sie_es": "äußerte",
+        "wir": "äußerten",
+        "ihr": "äußertet",
+        "sie_Sie": "äußerten"
+      },
+      "konjunktiv1": {
+        "ich": "äußere",
+        "du": "äußerest",
+        "er_sie_es": "äußere",
+        "wir": "äußern",
+        "ihr": "äußeret",
+        "sie_Sie": "äußern"
+      },
+      "konjunktiv2": {
+        "ich": "äußerte",
+        "du": "äußertest",
+        "er_sie_es": "äußerte",
+        "wir": "äußerten",
+        "ihr": "äußertet",
+        "sie_Sie": "äußerten"
+      },
+      "imperativ": {
+        "du": "Äußere!",
+        "ihr": "Äußert!",
+        "Sie": "Äußern Sie!"
+      }
+    },
+    "partizip1": "äußernd",
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Symptom",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "علامت (بیماری)",
+          "en": "symptom"
+        },
+        "id_ref": "nomen_symptom"
+      },
+      {
+        "wort": "die Krankheit",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیماری",
+          "en": "illness"
+        },
+        "id_ref": "nomen_krankheit"
+      },
+      {
+        "wort": "das Fieber",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تب",
+          "en": "fever"
+        },
+        "id_ref": "nomen_fieber"
+      },
+      {
+        "wort": "die Allergie",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حساسیت، آلرژی",
+          "en": "allergy"
+        },
+        "id_ref": "nomen_allergie"
+      },
+      {
+        "wort": "krank",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "ill"
+        },
+        "id_ref": "adjektiv_krank"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

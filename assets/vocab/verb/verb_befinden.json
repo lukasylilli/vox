@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "(sich befinden) قرار داشتن، بودن",
-      "(über etwas befinden) تصمیم گرفتن، داوری کردن (رسمی)"
+      "قرار داشتن، بودن (در جایی)",
+      "(در وضعیت یا حالی) بودن"
     ],
     "en": [
       "to be (located)",
-      "to decide (on)"
+      "to be (in a state or condition)"
     ]
   },
   "niveau": "B1",
@@ -19,7 +19,7 @@
     "Gesundheit"
   ],
   "ipa": "bəˈfɪndn̩",
-  "anmerkung": "meist reflexiv: «sich (irgendwo) befinden»; nicht reflexiv gehoben/amtlich: «über etwas befinden»",
+  "anmerkung": "Meist reflexiv: sich (irgendwo) befinden. Gehoben: sich in guten Händen befinden; sich wohl befinden.",
   "beispiele": [
     {
       "niveau": "A2",
@@ -27,6 +27,11 @@
       "uebersetzung": {
         "fa": "حمام در طبقه‌ی اول است.",
         "en": "The bathroom is on the first floor."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
@@ -35,7 +40,22 @@
       "uebersetzung": {
         "fa": "بیمار پس از این‌که جراحی را خوب پشت سر گذاشت، رو به بهبود است.",
         "en": "The patient is on the road to recovery after coming through the operation well."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wir befinden uns hier in der Altstadt.",
+      "uebersetzung": {
+        "fa": "ما اینجا در بخش قدیمی شهر هستیم.",
+        "en": "We are here in the old part of the city."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "synonyme": [
@@ -65,17 +85,8 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "obligatorisch",
     "rektion": [
-      {
-        "muster": "über etwas befinden (über + Akk)",
-        "bedeutung": "über etwas entscheiden (amtlich)",
-        "beispiel": "Das Gericht befindet über den Antrag.",
-        "uebersetzung": {
-          "fa": "دادگاه درباره‌ی درخواست تصمیم می‌گیرد.",
-          "en": "The court will decide on the application."
-        }
-      },
       {
         "muster": "sich befinden in + Dat",
         "bedeutung": null,
@@ -136,7 +147,8 @@
       "praefix": "be",
       "grundverb": "finden",
       "wechselpraefix": false
-    }
+    },
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "finden",

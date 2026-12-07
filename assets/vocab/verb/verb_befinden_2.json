@@ -1,0 +1,191 @@
+{
+  "schema": "3.0",
+  "id": "verb_befinden_2",
+  "wort": "befinden",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(چیزی را) دانستن، تشخیص دادن؛ (کسی را مثلاً مقصر) شناختن",
+      "اظهار کردن، اعلام کردن (که …)"
+    ],
+    "en": [
+      "to find, to judge, to deem",
+      "to declare, to state"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Recht",
+    "Kommunikation"
+  ],
+  "ipa": "bəˈfɪndn̩",
+  "anmerkung": "Gehoben: etwas für gut befinden; jemanden für schuldig befinden.",
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Chef hat den Plan für gut befunden.",
+      "uebersetzung": {
+        "fa": "رئیس طرح را خوب دانست.",
+        "en": "The boss judged the plan to be good."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Plan"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach einer langen Verhandlung befand das Gericht den Angeklagten für schuldig.",
+      "uebersetzung": {
+        "fa": "پس از جلسه‌ای طولانی، دادگاه متهم را مقصر شناخت.",
+        "en": "After a long hearing, the court found the defendant guilty."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Angeklagten"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "halten für",
+      "uebersetzung": {
+        "fa": "دانستن، به حساب آوردن",
+        "en": "to consider"
+      }
+    },
+    {
+      "wort": "erachten",
+      "uebersetzung": {
+        "fa": "دانستن، تلقی کردن",
+        "en": "to deem"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند) + finden (پیدا کردن)",
+    "en": "be- (prefix) + finden (to find)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "befinden",
+      "praeteritum": "befand",
+      "partizip2": "befunden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "befinde",
+        "du": "befindest",
+        "er_sie_es": "befindet",
+        "wir": "befinden",
+        "ihr": "befindet",
+        "sie_Sie": "befinden"
+      },
+      "praeteritum": {
+        "ich": "befand",
+        "du": "befandest",
+        "er_sie_es": "befand",
+        "wir": "befanden",
+        "ihr": "befandet",
+        "sie_Sie": "befanden"
+      },
+      "konjunktiv1": {
+        "ich": "befinde",
+        "du": "befindest",
+        "er_sie_es": "befinde",
+        "wir": "befinden",
+        "ihr": "befindet",
+        "sie_Sie": "befinden"
+      },
+      "konjunktiv2": {
+        "ich": "befände",
+        "du": "befändest",
+        "er_sie_es": "befände",
+        "wir": "befänden",
+        "ihr": "befändet",
+        "sie_Sie": "befänden"
+      },
+      "imperativ": {
+        "du": "Befinde!",
+        "ihr": "Befindet!",
+        "Sie": "Befinden Sie!"
+      }
+    },
+    "partizip1": "befindend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "finden",
+      "wechselpraefix": false
+    },
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "schuldig",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مقصر",
+          "en": "guilty"
+        },
+        "id_ref": "adjektiv_schuldig"
+      },
+      {
+        "wort": "meinen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فکر کردن، عقیده داشتن",
+          "en": "to think, to believe"
+        },
+        "id_ref": "verb_meinen"
+      },
+      {
+        "wort": "die Entscheidung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تصمیم",
+          "en": "decision"
+        },
+        "id_ref": "nomen_entscheidung"
+      },
+      {
+        "wort": "richtig",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "درست",
+          "en": "right"
+        },
+        "id_ref": "adjektiv_richtig"
+      },
+      {
+        "wort": "falsch",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "غلط، نادرست",
+          "en": "wrong, incorrect"
+        },
+        "id_ref": "adjektiv_falsch"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -60,6 +60,14 @@
         "en": "I'm inquiring about the price."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Jemand hat sich vorhin nach dir erkundigt.",
+      "uebersetzung": {
+        "fa": "کسی کمی پیش در مورد تو پرسید.",
+        "en": "Someone was asking about you a moment ago."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "deck_hinweise": [
@@ -184,7 +192,8 @@
       }
     },
     "partizip1": "erkundigend",
-    "nominalisierung": "die Erkundigung"
+    "nominalisierung": "die Erkundigung",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "kund",

@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "خوشحال شدن",
-      "خوشحال کردن"
+      "خوشحال شدن، شاد بودن"
     ],
     "en": [
-      "to be glad",
-      "to please"
+      "to be glad, to be happy"
     ]
   },
   "niveau": "A1",
@@ -18,7 +16,7 @@
     "Gefühle"
   ],
   "ipa": "ˈfʁɔɪ̯ən",
-  "anmerkung": "Regelmäßig (freute, gefreut). Meist reflexiv. Unpersönlich: «Es freut mich, dich zu sehen.»",
+  "anmerkung": "Regelmäßig (freute, gefreut). Reflexiv: sich freuen; sich auf etwas (Akk) freuen (Zukunft), sich über etwas (Akk) freuen (Geschehenes).",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -26,10 +24,15 @@
   "beispiele": [
     {
       "niveau": "A1",
-      "satz": "Das freut mich!",
+      "satz": "Ich freue mich sehr!",
       "uebersetzung": {
-        "fa": "خوشحالم می‌کند!",
-        "en": "I’m glad to hear that!"
+        "fa": "خیلی خوشحالم!",
+        "en": "I'm very happy!"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
@@ -38,6 +41,11 @@
       "uebersetzung": {
         "fa": "خیلی خوشحال شدیم وقتی شنیدیم که بچه‌دار می‌شوید.",
         "en": "We were very happy when we heard that you are having a baby."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
       }
     }
   ],
@@ -73,6 +81,14 @@
         "en": "She was very pleased about the Christmas present."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Freut ihr euch auch schon auf das Fest?",
+      "uebersetzung": {
+        "fa": "آیا شما هم منتظر جشن هستید؟",
+        "en": "Are you also looking forward to the party?"
+      },
+      "quelle": "reflexiv"
     }
   ],
   "deck_hinweise": [
@@ -107,15 +123,23 @@
       },
       "quelle": "praepositionen",
       "muster": "sich über + Akk freuen"
+    },
+    {
+      "text": {
+        "fa": "تفاوت حرف اضافه: sich freuen auf+Akk = منتظر چیز آینده بودن؛ sich freuen über+Akk = از چیز اتفاق‌افتاده خوشحال بودن.",
+        "en": "Preposition difference: sich freuen auf+Akk = looking forward to something; sich freuen über+Akk = being happy about something that has happened."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [],
   "antonyme": [
     {
-      "wort": "ärgern",
+      "wort": "sich ärgern",
       "uebersetzung": {
-        "fa": "عصبانی کردن",
-        "en": "to annoy"
+        "fa": "ناراحت شدن، عصبانی شدن",
+        "en": "to be annoyed"
       }
     }
   ],
@@ -126,7 +150,7 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "obligatorisch",
     "rektion": [
       {
         "muster": "sich auf + Akk freuen",
@@ -198,7 +222,8 @@
       }
     },
     "partizip1": "freuend",
-    "nominalisierung": "die Freude"
+    "nominalisierung": "die Freude",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "Freude",

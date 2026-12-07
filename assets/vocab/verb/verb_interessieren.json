@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "علاقه‌مند کردن",
-      "علاقه داشتن"
+      "علاقه داشتن (به)، علاقه‌مند بودن"
     ],
     "en": [
-      "to interest",
-      "to be interested"
+      "to be interested (in)"
     ]
   },
   "niveau": "A2",
@@ -19,7 +17,7 @@
     "Gefühle"
   ],
   "ipa": "ɪntəʁɛˈsiːʁən",
-  "anmerkung": "Regelmäßig (interessierte, interessiert).",
+  "anmerkung": "Regelmäßig (interessierte, interessiert). Reflexiv: sich für jemanden, etwas (Akk) interessieren; auch: etwas haben, kaufen wollen (Ich interessiere mich für den Wagen).",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -27,10 +25,15 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Fußball interessiert mich nicht.",
+      "satz": "Ich interessiere mich für Musik.",
       "uebersetzung": {
-        "fa": "فوتبال برایم جالب نیست.",
-        "en": "Football doesn’t interest me."
+        "fa": "به موسیقی علاقه دارم.",
+        "en": "I'm interested in music."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
@@ -39,6 +42,11 @@
       "uebersetzung": {
         "fa": "از وقتی آن مستند را دیده، به نجوم خیلی علاقه‌مند شده است.",
         "en": "Since she saw the documentary, she has been very interested in astronomy."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     }
   ],
@@ -58,6 +66,14 @@
         "en": "I'm interested in new computer programmes."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Ich interessiere mich überhaupt nicht für Fußball.",
+      "uebersetzung": {
+        "fa": "من اصلاً به فوتبال علاقه ندارم.",
+        "en": "I'm not interested in football at all."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "synonyme": [],
@@ -72,7 +88,7 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "obligatorisch",
     "rektion": [
       {
         "muster": "sich für + Akk interessieren",
@@ -132,7 +148,8 @@
       }
     },
     "partizip1": "interessierend",
-    "nominalisierung": "das Interesse"
+    "nominalisierung": "das Interesse",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "Interesse",

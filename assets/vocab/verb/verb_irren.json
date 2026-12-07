@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "اشتباه کردن",
-      "سرگردان گشتن"
+      "اشتباه کردن، در اشتباه بودن",
+      "(کسی یا چیزی را) اشتباه گرفتن"
     ],
     "en": [
-      "to be mistaken",
-      "to wander"
+      "to be mistaken, to be wrong",
+      "to be mistaken (about)"
     ]
   },
   "niveau": "B1",
@@ -19,7 +19,7 @@
     "Kommunikation"
   ],
   "ipa": "ˈɪʁən",
-  "anmerkung": "Regelmäßig (irrte, geirrt). «sich irren» (einen Fehler machen) mit haben; «irren» ohne sich (umherlaufen, z. B. durch die Stadt) mit sein: «Er ist durch die Straßen geirrt.»",
+  "anmerkung": "Regelmäßig (irrte, geirrt). Meist reflexiv: sich irren (mit haben). Auch ohne «sich»: wenn ich nicht irre. Redensart: Irren ist menschlich.",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -31,6 +31,11 @@
       "uebersetzung": {
         "fa": "اشتباه کردم.",
         "en": "I was wrong."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
@@ -39,6 +44,11 @@
       "uebersetzung": {
         "fa": "اگر اشتباه نکنم، آخرین اتوبوس ساعت یازده حرکت می‌کند.",
         "en": "If I am not mistaken, the last bus leaves at eleven."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     }
   ],
@@ -50,6 +60,14 @@
         "en": "I was completely wrong about him in that regard."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Hier lang? Ich glaube, du irrst dich.",
+      "uebersetzung": {
+        "fa": "از این طرف؟ فکر کنم اشتباه می‌کنی.",
+        "en": "This way? I think you're wrong."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "synonyme": [
@@ -86,7 +104,10 @@
         "uebersetzung": {
           "fa": "درباره‌ی او اشتباه کرده بودم؛ خیلی اهل کمک است.",
           "en": "I was wrong about him — he is very helpful."
-        }
+        },
+        "frage_sache": "worin",
+        "frage_person": "in wem",
+        "register": "neutral"
       },
       {
         "muster": "sich um etwas (Akk) irren",
@@ -95,7 +116,10 @@
         "uebersetzung": {
           "fa": "صندوق‌دار ده یورو اشتباه کرد.",
           "en": "The cashier was off by ten euros."
-        }
+        },
+        "frage_sache": "worum",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -143,7 +167,8 @@
       }
     },
     "partizip1": "irrend",
-    "nominalisierung": "der Irrtum"
+    "nominalisierung": "der Irrtum",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,
