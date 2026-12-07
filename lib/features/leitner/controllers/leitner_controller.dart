@@ -386,6 +386,15 @@ final leitnerUebungSitzungProvider = FutureProvider.family<List<String>,
   return a.deckId == null ? r.sitzungAlle() : r.sitzung(a.deckId!);
 });
 
+/// ALLE Karten EINER Übung in einem Deck (samt Subdecks) — für die freie
+/// Übung in Auswendiglernen (Lukas 2026-12-07): ohne Obergrenze, ohne
+/// Fälligkeit, unabhängig vom Deck-Modus. Fortschritt wird NICHT berührt.
+final freieUebungKartenProvider = FutureProvider.family<List<String>,
+    ({String deckId, String uebung})>((ref, a) async {
+  final r = await ref.watch(deckRechnerUebungProvider(a.uebung).future);
+  return r.alleWoerter(a.deckId);
+});
+
 /// Die Wörter EINES Decks (ohne Subdecks) zum Anzeigen: `wert` ist ein
 /// altes Wort (`Word`) oder der Index-Eintrag einer Archivkarte. Erst die
 /// Wörter aus den Daten (Standard-Deck), dann die von Hand hineingelegten in

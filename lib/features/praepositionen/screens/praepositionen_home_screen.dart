@@ -109,14 +109,15 @@ class _PraepositonenHomeScreenState
       appBar: AppBar(
         title: Text(AppL10n.t(context, 'praep_title')),
         actions: [
-          // X.5 (Lukas 2026-12-06): Übungen dieses Decks = sein Buch-Deck
-          // im Leitner (Standard-Deck «VOX-Bücher»).
+          // Freie Übung (Lukas 2026-12-07): alle Karten seines Buch-Decks,
+          // ohne Limit und ohne Fortschritt (Leitner-Übung: im Leitner).
           VoxIconButton(
             key: const ValueKey('deck_uebungen'),
             icon: Icons.fitness_center_rounded,
             tooltip: AppL10n.t(context, 'uebungen_titel'),
             onPressed: () => uebungAuswahlZeigen(
-                context, '${standardDeckPraefix}buch:nomen_verb_adjektiv_praeposition'),
+                context, '${standardDeckPraefix}buch:nomen_verb_adjektiv_praeposition',
+                frei: true),
           ),
           VoxIconButton(
             icon: Icons.menu_book_rounded,

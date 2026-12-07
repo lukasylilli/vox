@@ -1,9 +1,16 @@
 // FILE: lib/features/leitner/screens/uebung_sitzung_screen.dart
 // PHASE: X.5 / Wortschatz 4ح Stufe 5 — die neuen Übungen (Lukas 2026-12-06)
-// PURPOSE: Übt EINE Übung eines Decks (oder aller Decks): heute fällige und
-//          neue Karten dieser Übung (eigener Leitner-Stand, Prinzip 6).
+// PURPOSE: Übt EINE Übung eines Decks (oder aller Decks).
+//          Zwei Modi (Lukas 2026-12-07, UEBUNGEN.md Entscheidung 8):
+//          · Leitner ([frei] = false): heute fällige und neue Karten dieser
+//            Übung (eigener Leitner-Stand, Prinzip 6); jede Antwort bewertet
+//            die Karte genau wie der Leitner (richtig ⇒ ein Fach weiter,
+//            falsch ⇒ Fach 1).
+//          · Frei ([frei] = true, Auswendiglernen): ALLE Karten des Decks,
+//            ohne Obergrenze; NICHTS wird gespeichert; eine falsch
+//            beantwortete Frage kommt in derselben Sitzung wieder (ans Ende).
 //          Schachtel 1–2 ⇒ Auswahl, ab 3 ⇒ Schreiben (mit ä ö ü ß); nach der
-//          Antwort: richtig / falsch + richtige Antwort, dann bewerten.
+//          Antwort: richtig / falsch + richtige Antwort.
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -17,9 +24,14 @@ import '../controllers/leitner_controller.dart';
 import '../data/uebung_fragen.dart';
 
 class UebungSitzungScreen extends ConsumerStatefulWidget {
-  const UebungSitzungScreen({super.key, required this.uebung, this.deckId});
+  const UebungSitzungScreen(
+      {super.key, required this.uebung, this.deckId, this.frei = false})
+      : assert(!frei || deckId != null);
   final String uebung;
   final String? deckId;
+
+  /// Freie Übung (Auswendiglernen): ohne Limit, ohne Fortschritt.
+  final bool frei;
 
   @override
   ConsumerState<UebungSitzungScreen> createState() =>
@@ -31,6 +43,13 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
   bool _geladen = false;
   int _i = 0;
   int _richtig = 0;
+
+  /// Freie Übung: Zahl der verschiedenen Karten (die Liste [_fragen] wächst,
+  /// wenn falsch Beantwortetes wiederkommt) und die Karten, die schon
+  /// einmal falsch waren (zählen am Ende nicht als «richtig»).
+  int _kartenZahl = 0;
+  final Set<String> _malFalsch = {};
+  late final Random _zufall = Random();
   String? _gewaehlt; // gegebene Antwort (null = noch offen)
   final _eingabe = TextEditingController();
 
@@ -48,14 +67,19 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
 
   Future<void> _laden() async {
     ref.invalidate(deckRechnerUebungProvider(widget.uebung));
-    final ids = await ref.read(leitnerUebungSitzungProvider(
-            (deckId: widget.deckId, uebung: widget.uebung))
-        .future);
+    final ids = widget.frei
+        ? ([...await ref.read(freieUebungKartenProvider(
+                (deckId: widget.deckId!, uebung: widget.uebung))
+            .future)]
+          ..shuffle(_zufall))
+        : await ref.read(leitnerUebungSitzungProvider(
+                (deckId: widget.deckId, uebung: widget.uebung))
+            .future);
     final stand =
         await ref.read(leitnerFortschrittProvider(widget.uebung).future);
     final byId = await ref.read(vokabIndexByIdProvider.future);
     final pool = [for (final id in ids) ?byId[id]];
-    final zufall = Random();
+    final zufall = _zufall;
     final fragen = <UebungFrage>[
       for (final id in ids)
         if (byId[id] case final e?)
@@ -69,6 +93,7 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
     if (mounted) {
       setState(() {
         _fragen = fragen;
+        _kartenZahl = fragen.length;
         _geladen = true;
       });
     }
@@ -79,6 +104,21 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
   Future<void> _weiter() async {
     final f = _fragen[_i];
     final ok = f.richtig(_gewaehlt ?? '');
+    if (widget.frei) {
+      // Freie Übung: nichts speichern; Falsches kommt ans Ende wieder.
+      setState(() {
+        if (!ok) {
+          _malFalsch.add(f.wortId);
+          _fragen = [..._fragen, f];
+        } else if (!_malFalsch.contains(f.wortId)) {
+          _richtig++;
+        }
+        _i++;
+        _gewaehlt = null;
+        _eingabe.clear();
+      });
+      return;
+    }
     await ref
         .read(leitnerDaoProvider)
         .bewerten(f.wortId, widget.uebung, gewusst: ok);
@@ -102,7 +142,9 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
         body: Center(
           child: Padding(
             padding: const EdgeInsets.all(AppSizes.lg),
-            child: Text(AppL10n.t(context, 'uebung_keine'),
+            child: Text(
+                AppL10n.t(
+                    context, widget.frei ? 'uebung_frei_keine' : 'uebung_keine'),
                 textAlign: TextAlign.center),
           ),
         ),
@@ -117,7 +159,7 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
             children: [
               const Icon(Icons.emoji_events_rounded, size: 64),
               const SizedBox(height: AppSizes.md),
-              Text('$_richtig / ${_fragen.length}',
+              Text('$_richtig / ${widget.frei ? _kartenZahl : _fragen.length}',
                   style: Theme.of(context).textTheme.headlineMedium),
               const SizedBox(height: AppSizes.lg),
               VoxButton.primary(
@@ -280,17 +322,21 @@ class _Option extends StatelessWidget {
   }
 }
 
-/// Auswahl der Übungen eines Decks — mit der Zahl der heute dranen Karten.
-Future<void> uebungAuswahlZeigen(BuildContext context, String? deckId) =>
+/// Auswahl der Übungen eines Decks — im Leitner mit der Zahl der heute
+/// dranen Karten, als freie Übung ([frei], Auswendiglernen) mit der Zahl
+/// aller Karten.
+Future<void> uebungAuswahlZeigen(BuildContext context, String? deckId,
+        {bool frei = false}) =>
     showModalBottomSheet<void>(
       context: context,
       showDragHandle: true,
-      builder: (_) => _UebungAuswahl(deckId: deckId),
+      builder: (_) => _UebungAuswahl(deckId: deckId, frei: frei),
     );
 
 class _UebungAuswahl extends ConsumerWidget {
-  const _UebungAuswahl({this.deckId});
+  const _UebungAuswahl({this.deckId, this.frei = false});
   final String? deckId;
+  final bool frei;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -302,9 +348,11 @@ class _UebungAuswahl extends ConsumerWidget {
               style: Theme.of(context).textTheme.titleMedium),
           for (final u in uebungenNeu)
             Consumer(builder: (context, ref, _) {
-              final n = ref
-                  .watch(leitnerUebungSitzungProvider(
-                      (deckId: deckId, uebung: u)))
+              final n = (frei
+                      ? ref.watch(freieUebungKartenProvider(
+                          (deckId: deckId!, uebung: u)))
+                      : ref.watch(leitnerUebungSitzungProvider(
+                          (deckId: deckId, uebung: u))))
                   .valueOrNull
                   ?.length;
               return ListTile(
@@ -316,14 +364,16 @@ class _UebungAuswahl extends ConsumerWidget {
                 onTap: () {
                   Navigator.of(context).pop();
                   Navigator.of(context).push(MaterialPageRoute(
-                      builder: (_) =>
-                          UebungSitzungScreen(uebung: u, deckId: deckId)));
+                      builder: (_) => UebungSitzungScreen(
+                          uebung: u, deckId: deckId, frei: frei)));
                 },
               );
             }),
           Padding(
             padding: const EdgeInsets.all(AppSizes.md),
-            child: Text(AppL10n.t(context, 'uebung_notiz_hinweis'),
+            child: Text(
+                AppL10n.t(context,
+                    frei ? 'uebung_frei_hinweis' : 'uebung_notiz_hinweis'),
                 textAlign: TextAlign.center,
                 style: Theme.of(context).textTheme.bodySmall),
           ),

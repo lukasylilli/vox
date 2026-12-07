@@ -343,6 +343,11 @@ class DeckRechner {
     return h;
   }
 
+  /// ALLE Wörter von [id] samt Subdecks — ohne Limit, ohne Fälligkeit und
+  /// unabhängig vom Modus (Notiz/Wiederholen). Für die freie Übung in
+  /// Auswendiglernen (Lukas 2026-12-07): dort gibt es keine Obergrenze.
+  List<String> alleWoerter(String id) => List.unmodifiable(_woerterVon(id));
+
   /// Heute zu übende Wörter von [id] samt Subdecks — fällige und neue,
   /// gemischt (fest für den Tag).
   List<String> sitzung(String id) =>

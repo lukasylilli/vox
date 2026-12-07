@@ -414,4 +414,31 @@ void main() {
           reason: 'fest für den Tag');
     });
   });
+
+  test('freie Übung (Lukas 2026-12-07): alleWoerter ohne Limit, ohne '
+      'Fälligkeit, auch im Notizbuch-Deck', () {
+    final r = DeckRechner(
+      decks: [
+        DeckDaten(id: 'buch', modus: deckModusNotiz, neuProTag: 3),
+        _w('sub', 'buch', 2),
+      ],
+      woerterJeDeck: {
+        'buch': _n('b', 12),
+        'sub': [..._n('s', 5), 'b0'],
+      },
+      fortschritt: {
+        'b1': nachRichtig('b1', null, _jetzt),
+        'b2': LeitnerStand(
+            wortId: 'b2',
+            fach: leitnerGelerntFach,
+            letzteWiederholung: _jetzt,
+            ersteWiederholung: _jetzt),
+      },
+      jetzt: _jetzt,
+    );
+    expect(r.alleWoerter('buch'), hasLength(17),
+        reason: 'jedes Wort einmal, samt Subdeck, auch nicht fällige');
+    expect(r.alleWoerter('buch'), containsAll(['b1', 'b2', 's4']));
+    expect(r.sitzung('buch').length, lessThan(17));
+  });
 }
