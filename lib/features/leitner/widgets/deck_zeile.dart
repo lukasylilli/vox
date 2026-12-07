@@ -19,6 +19,7 @@ import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../controllers/leitner_controller.dart';
 import 'leitner_start_auswahl.dart';
+import '../screens/deck_uebung_limits_screen.dart';
 import 'deck_dialoge.dart';
 
 class DeckZeile extends ConsumerWidget {
@@ -226,6 +227,9 @@ class DeckMenue extends ConsumerWidget {
                 obersteEbene: obersteEbene);
           case 'wdh_limit':
             await deckWiederholLimitAendern(context, ref, deck);
+          case 'uebung_limits':
+            await Navigator.of(context).push(MaterialPageRoute<void>(
+                builder: (_) => DeckUebungLimitsScreen(deckId: deck.id)));
           case 'loeschen':
             if (await deckLoeschen(context, ref, deck)) nachLoeschen?.call();
         }
@@ -287,6 +291,16 @@ class DeckMenue extends ConsumerWidget {
                   ? AppL10n.t(ctx, 'deck_wdh_limit_ohne')
                   : AppL10n.tf(ctx, 'deck_wdh_limit_n',
                       {'n': Formatters.digits(deck.wiederholungProTag!)})),
+            ),
+          ),
+        // Lukas 2026-12-06/07: Tageslimits je Übung — eigene Seite.
+        if (wiederholen)
+          PopupMenuItem(
+            key: ValueKey('deck_uebung_limits_${deck.id}'),
+            value: 'uebung_limits',
+            child: ListTile(
+              leading: const Icon(Icons.tune_rounded),
+              title: Text(AppL10n.t(ctx, 'uebung_limits_titel')),
             ),
           ),
         PopupMenuItem(

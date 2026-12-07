@@ -19,6 +19,8 @@
 import 'dart:convert';
 import 'dart:math' show Random;
 
+import '../leitner/uebung_limits.dart';
+
 import 'nutzer_profil.dart';
 import 'pruefungs_ergebnis.dart';
 
@@ -314,8 +316,8 @@ DateTime? _frueheres(DateTime? a, DateTime? b) =>
 /// Wörter beim Abgleich. Der Name ist nur Anzeige; [nameAm] entscheidet,
 /// welcher Name beim Zusammenführen gewinnt.
 ///
-/// X.2: [eltern], [modus], [neuProTag], [wiederholungProTag] und [ordnung]
-/// sind die Einstellungen
+/// X.2: [eltern], [modus], [neuProTag], [wiederholungProTag],
+/// [uebungLimits] und [ordnung] sind die Einstellungen
 /// des Decks; beim Zusammenführen gewinnen sie GEMEINSAM von der Seite mit
 /// dem späteren [standAm] (ohne Zeitpunkt = älter als jede Änderung).
 class KategorieStand {
@@ -344,6 +346,10 @@ class KategorieStand {
   /// gesetzt; ältere App-Fassungen lesen es nicht und verlieren nichts.
   final int? wiederholungProTag;
 
+  /// Tageslimits je Übung (Lukas 2026-12-07); leer = jede Übung nimmt die
+  /// Limits des Decks. Optionales Feld wie [wiederholungProTag].
+  final UebungLimits uebungLimits;
+
   /// Reihenfolge unter Geschwistern (kleiner = weiter oben).
   final int ordnung;
 
@@ -360,6 +366,7 @@ class KategorieStand {
     this.modus = deckModusNotiz,
     this.neuProTag,
     this.wiederholungProTag,
+    this.uebungLimits = const {},
     this.ordnung = 0,
     this.standAm,
   });
@@ -383,6 +390,7 @@ class KategorieStand {
         modus: modus,
         neuProTag: neuProTag,
         wiederholungProTag: wiederholungProTag,
+        uebungLimits: uebungLimits,
         ordnung: ordnung,
         standAm: standAm,
       );
@@ -400,6 +408,7 @@ class KategorieStand {
         if (neuProTag != null) 'neuProTag': neuProTag,
         if (wiederholungProTag != null)
           'wiederholungProTag': wiederholungProTag,
+        if (uebungLimitsZuJson(uebungLimits) case final l?) 'uebungLimits': l,
         if (ordnung != 0) 'ordnung': ordnung,
         if (standAm != null) 'standAm': standAm!.toUtc().toIso8601String(),
       };
@@ -418,6 +427,7 @@ class KategorieStand {
             : deckModusNotiz,
         neuProTag: (j['neuProTag'] as num?)?.toInt(),
         wiederholungProTag: (j['wiederholungProTag'] as num?)?.toInt(),
+        uebungLimits: uebungLimitsVonJson(j['uebungLimits']),
         ordnung: (j['ordnung'] as num?)?.toInt() ?? 0,
         standAm: _datum(j['standAm']),
       );
@@ -714,6 +724,7 @@ class NutzerZustand {
         modus: e.modus,
         neuProTag: e.neuProTag,
         wiederholungProTag: e.wiederholungProTag,
+        uebungLimits: e.uebungLimits,
         ordnung: e.ordnung,
         standAm: e.standAm,
       );

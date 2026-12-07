@@ -12,6 +12,7 @@ import '../../../core/constants/app_sizes.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/leitner/leitner_regeln.dart';
+import '../../../core/leitner/uebung_limits.dart';
 import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../controllers/leitner_controller.dart';
@@ -99,6 +100,44 @@ Future<void> deckWiederholLimitAendern(
   await dao.deckEinstellen(deck.id,
       wiederholungProTag: () =>
           text.trim().isEmpty ? null : zahl?.clamp(0, 99999));
+}
+
+/// Tageslimit EINER Übung in [deck] (Lukas 2026-12-06/07): neue Karten
+/// ([wiederholung] = false) oder Wiederholungen. Leer = wie das Deck.
+Future<void> deckUebungLimitAendern(
+  BuildContext context,
+  WidgetRef ref,
+  Deck deck,
+  String uebung, {
+  required bool wiederholung,
+  required String standardText,
+}) async {
+  final dao = ref.read(leitnerDaoProvider);
+  final alt = uebungLimitsAusText(deck.uebungLimits);
+  final jetzt = alt[uebung] ?? const UebungLimit();
+  final start = wiederholung ? jetzt.wiederholung : jetzt.neu;
+  final text = await showDialog<String>(
+    context: context,
+    builder: (_) => _TextDialog(
+      titel: '${AppL10n.t(context, 'uebung_$uebung')} · '
+          '${AppL10n.t(context, wiederholung ? 'uebung_limit_wdh' : 'uebung_limit_neu')}',
+      start: start?.toString() ?? '',
+      hinweis: standardText,
+      info: AppL10n.t(context, 'uebung_limit_info'),
+      zahl: true,
+    ),
+  );
+  if (text == null) return;
+  final t = text.trim();
+  final zahl =
+      t.isEmpty ? null : int.tryParse(Formatters.enDigits(t))?.clamp(0, 99999);
+  if (t.isNotEmpty && zahl == null) return; // keine Zahl ⇒ nichts ändern
+  final neu = UebungLimit(
+    neu: wiederholung ? jetzt.neu : zahl,
+    wiederholung: wiederholung ? zahl : jetzt.wiederholung,
+  );
+  await dao.deckEinstellen(deck.id,
+      uebungLimits: () => uebungLimitsZuText({...alt, uebung: neu}));
 }
 
 /// Fragt nach und löscht [deck]. Wörter verlassen es, ihr Fortschritt

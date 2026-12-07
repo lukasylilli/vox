@@ -18,6 +18,7 @@ import '../../../core/database/app_database.dart';
 import '../../../core/database/dao/leitner_dao.dart';
 import '../../../core/leitner/deck_baum.dart';
 import '../../../core/leitner/deck_sitzung.dart';
+import '../../../core/leitner/uebung_limits.dart';
 import '../data/lektion_pruefung.dart';
 import '../data/uebung_fragen.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
@@ -386,8 +387,13 @@ final deckRechnerUebungProvider =
             id: d.id,
             eltern: d.elternId,
             modus: modi[d.id] ?? deckModusNotiz,
-            neuProTag: d.neuProTag,
-            wiederholungProTag: d.wiederholungProTag,
+            // Lukas 2026-12-07: eigene Tageslimits je Übung (Einstellungs-
+            // seite des Decks); nicht gesetzt ⇒ die Limits des Decks.
+            neuProTag:
+                uebungLimitsAusText(d.uebungLimits)[uebung]?.neu ?? d.neuProTag,
+            wiederholungProTag:
+                uebungLimitsAusText(d.uebungLimits)[uebung]?.wiederholung ??
+                    d.wiederholungProTag,
             // Der Reihe nach statt gemischt (deck_sitzung): Lektionen/Teile
             // und die Niveaus A1…C2 (Lukas 2026-11-22).
             nacheinander: istStandardLektion(d.id) ||

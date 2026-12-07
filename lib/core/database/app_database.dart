@@ -116,6 +116,10 @@ class Decks extends Table {
   // Höchstens so viele fällige Wörter pro Tag; null = ohne Grenze
   // (Lukas 2026-11-30, Fassung 11).
   IntColumn  get wiederholungProTag => integer().nullable()();
+  // Tageslimits JE ÜBUNG (neu / Wiederholungen) als JSON-Text
+  // (core/leitner/uebung_limits.dart); null = überall das Limit des Decks
+  // (Lukas 2026-12-07, Fassung 12).
+  TextColumn get uebungLimits => text().nullable()();
   // Millisekunden seit 1970 (UTC), wie Mitgliedschaften.amMs: wann der Name
   // bzw. die Einstellungen (Eltern, Modus, Limit, Ordnung) zuletzt geändert
   // wurden — beim Abgleich gewinnt das Spätere. null = unbekannt/älter.
@@ -233,7 +237,7 @@ class AppDatabase extends _$AppDatabase {
   AppDatabase.forTesting(super.e);
 
   @override
-  int get schemaVersion => 11;
+  int get schemaVersion => 12;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -414,6 +418,12 @@ class AppDatabase extends _$AppDatabase {
       // (Wer von < 8 kommt, bekommt die Tabelle oben schon mit der Spalte.)
       if (from >= 8 && from < 11) {
         await m.addColumn(decks, decks.wiederholungProTag);
+      }
+      // Lukas 2026-12-07: Tageslimits je Übung. Bestehende Decks bleiben
+      // null = jede Übung nimmt das Limit des Decks ⇒ nichts ändert sich.
+      // (Wer von < 8 kommt, bekommt die Tabelle oben schon mit der Spalte.)
+      if (from >= 8 && from < 12) {
+        await m.addColumn(decks, decks.uebungLimits);
       }
     },
   );

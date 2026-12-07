@@ -34,6 +34,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../database/app_database.dart';
 import '../database/entfernte_karten.dart';
 import '../database/dao/leitner_dao.dart';
+import '../leitner/uebung_limits.dart';
 import 'nutzer_profil.dart';
 import 'nutzer_zustand.dart';
 import 'pruefungs_ergebnis.dart';
@@ -152,6 +153,7 @@ class UserStateRepository {
           modus: d.modus,
           neuProTag: d.neuProTag,
           wiederholungProTag: d.wiederholungProTag,
+          uebungLimits: uebungLimitsAusText(d.uebungLimits),
           ordnung: d.ordnung,
           standAm: zeit(d.standAmMs),
         ),
@@ -341,6 +343,7 @@ class UserStateRepository {
         modus: Value(k.modus),
         neuProTag: Value(k.neuProTag),
         wiederholungProTag: Value(k.wiederholungProTag),
+        uebungLimits: Value(uebungLimitsZuText(k.uebungLimits)),
         nameAmMs: Value(k.nameAm?.millisecondsSinceEpoch),
         standAmMs: Value(k.standAm?.millisecondsSinceEpoch),
       );
