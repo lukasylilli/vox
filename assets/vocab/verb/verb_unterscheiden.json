@@ -1,0 +1,228 @@
+{
+  "schema": "3.0",
+  "id": "verb_unterscheiden",
+  "wort": "unterscheiden",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تشخیص دادن، از هم بازشناختن",
+      "فرق گذاشتن، تمایز قائل شدن"
+    ],
+    "en": [
+      "to distinguish, to tell apart",
+      "to differentiate, to make a distinction"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Denken"
+  ],
+  "ipa": "ʊntɐˈʃaɪ̯dn̩",
+  "anmerkung": "Auch: etwas in der Ferne unterscheiden (erkennen, wahrnehmen).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Zwillinge kann ich nicht unterscheiden.",
+      "uebersetzung": {
+        "fa": "دوقلوها را نمی‌توانم از هم تشخیص بدهم.",
+        "en": "I can't tell the twins apart."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Die Zwillinge"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Obwohl die beiden Weine sehr ähnlich schmecken, kann ein Kenner sie sofort unterscheiden.",
+      "uebersetzung": {
+        "fa": "هرچند دو شراب طعم خیلی شبیهی دارند، یک کارشناس فوراً آن‌ها را از هم تشخیص می‌دهد.",
+        "en": "Although the two wines taste very similar, an expert can tell them apart immediately."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sie"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "auseinanderhalten",
+      "uebersetzung": {
+        "fa": "از هم تشخیص دادن",
+        "en": "to tell apart"
+      }
+    },
+    {
+      "wort": "erkennen",
+      "uebersetzung": {
+        "fa": "تشخیص دادن",
+        "en": "to recognize"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "verwechseln",
+      "uebersetzung": {
+        "fa": "اشتباه گرفتن",
+        "en": "to mix up"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "unter- (میان) + scheiden (جدا کردن)",
+    "en": "unter- (between) + scheiden (to separate)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etw. von + Dat unterscheiden",
+        "bedeutung": "einen Unterschied zwischen zwei Dingen erkennen",
+        "beispiel": "Schon kleine Kinder können Gut von Böse unterscheiden.",
+        "uebersetzung": {
+          "fa": "حتی بچه‌های کوچک هم خوب را از بد تشخیص می‌دهند.",
+          "en": "Even small children can tell good from evil."
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
+      },
+      {
+        "muster": "zwischen + Dat unterscheiden",
+        "bedeutung": "einen Unterschied machen",
+        "beispiel": "Man muss zwischen Meinung und Tatsache unterscheiden.",
+        "uebersetzung": {
+          "fa": "باید بین نظر و واقعیت فرق گذاشت.",
+          "en": "You have to distinguish between opinion and fact."
+        },
+        "frage_sache": "wozwischen",
+        "frage_person": "zwischen wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "unterscheiden",
+      "praeteritum": "unterschied",
+      "partizip2": "unterschieden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "unterscheide",
+        "du": "unterscheidest",
+        "er_sie_es": "unterscheidet",
+        "wir": "unterscheiden",
+        "ihr": "unterscheidet",
+        "sie_Sie": "unterscheiden"
+      },
+      "praeteritum": {
+        "ich": "unterschied",
+        "du": "unterschiedest",
+        "er_sie_es": "unterschied",
+        "wir": "unterschieden",
+        "ihr": "unterschiedet",
+        "sie_Sie": "unterschieden"
+      },
+      "konjunktiv1": {
+        "ich": "unterscheide",
+        "du": "unterscheidest",
+        "er_sie_es": "unterscheide",
+        "wir": "unterscheiden",
+        "ihr": "unterscheidet",
+        "sie_Sie": "unterscheiden"
+      },
+      "konjunktiv2": {
+        "ich": "unterschiede",
+        "du": "unterschiedest",
+        "er_sie_es": "unterschiede",
+        "wir": "unterschieden",
+        "ihr": "unterschiedet",
+        "sie_Sie": "unterschieden"
+      },
+      "imperativ": {
+        "du": "Unterscheide!",
+        "ihr": "Unterscheidet!",
+        "Sie": "Unterscheiden Sie!"
+      }
+    },
+    "partizip1": "unterscheidend",
+    "nominalisierung": "die Unterscheidung",
+    "praefix": {
+      "praefix": "unter",
+      "grundverb": "scheiden",
+      "wechselpraefix": true
+    },
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Unterschied",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تفاوت",
+          "en": "difference"
+        },
+        "id_ref": "nomen_unterschied"
+      },
+      {
+        "wort": "erkennen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شناختن، تشخیص دادن",
+          "en": "to recognize, to identify"
+        },
+        "id_ref": "verb_erkennen"
+      },
+      {
+        "wort": "trennen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جدا کردن",
+          "en": "to separate"
+        },
+        "id_ref": "verb_trennen"
+      },
+      {
+        "wort": "verschieden",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مختلف",
+          "en": "different"
+        },
+        "id_ref": "adjektiv_verschieden"
+      },
+      {
+        "wort": "auseinanderhalten",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "از هم تشخیص دادن",
+          "en": "to tell apart"
+        },
+        "id_ref": "verb_auseinanderhalten"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

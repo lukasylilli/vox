@@ -1,0 +1,216 @@
+{
+  "schema": "3.0",
+  "id": "verb_angewoehnen",
+  "wort": "angewöhnen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(چیزی را) عادت خود کردن، به (کاری) عادت کردن",
+      "(به کسی چیزی را) عادت دادن"
+    ],
+    "en": [
+      "to get into the habit of, to pick up (a habit)",
+      "to get (someone) into the habit of"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈanɡəˌvøːnən",
+  "anmerkung": "Reflexiv mit Dativ: sich (Dat) etwas angewöhnen; auch mit zu + Infinitiv: sich angewöhnen, früh aufzustehen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich habe mir angewöhnt, jeden Tag zu laufen.",
+      "uebersetzung": {
+        "fa": "عادت کرده‌ام هر روز بدوم.",
+        "en": "I've got into the habit of running every day."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Im Krankenhaus habe ich mir angewöhnt, alles sofort aufzuschreiben, damit ich nichts vergesse.",
+      "uebersetzung": {
+        "fa": "در بیمارستان عادت کرده‌ام همه‌چیز را فوراً یادداشت کنم تا چیزی یادم نرود.",
+        "en": "At the hospital I got into the habit of writing everything down straight away so that I don't forget anything."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie hat sich das Jammern richtig angewöhnt.",
+      "uebersetzung": {
+        "fa": "او واقعاً به شکایت کردن عادت کرده است.",
+        "en": "She's really gotten into the habit of complaining."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "غیرانعکاسی: Wir haben unserem Hund das Gehorchen angewöhnt. انعکاسی (Dat): sich etw. angewöhnen (اغلب عادت ناخوشایند).",
+        "en": "Non-reflexive: Wir haben unserem Hund das Gehorchen angewöhnt. Reflexive (Dat): sich etw. angewöhnen (often an unpleasant habit)."
+      },
+      "quelle": "reflexiv",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "zur Gewohnheit machen",
+      "uebersetzung": {
+        "fa": "عادت کردن",
+        "en": "to make a habit of"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "sich abgewöhnen",
+      "uebersetzung": {
+        "fa": "(عادتی را) ترک کردن",
+        "en": "to give up (a habit)"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (به) + gewöhnen (عادت دادن)",
+    "en": "an- (on, to) + gewöhnen (to accustom)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "angewöhnen",
+      "praeteritum": "gewöhnte an",
+      "partizip2": "angewöhnt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gewöhne an",
+        "du": "gewöhnst an",
+        "er_sie_es": "gewöhnt an",
+        "wir": "gewöhnen an",
+        "ihr": "gewöhnt an",
+        "sie_Sie": "gewöhnen an"
+      },
+      "praeteritum": {
+        "ich": "gewöhnte an",
+        "du": "gewöhntest an",
+        "er_sie_es": "gewöhnte an",
+        "wir": "gewöhnten an",
+        "ihr": "gewöhntet an",
+        "sie_Sie": "gewöhnten an"
+      },
+      "konjunktiv1": {
+        "ich": "gewöhne an",
+        "du": "gewöhnest an",
+        "er_sie_es": "gewöhne an",
+        "wir": "gewöhnen an",
+        "ihr": "gewöhnet an",
+        "sie_Sie": "gewöhnen an"
+      },
+      "konjunktiv2": {
+        "ich": "gewöhnte an",
+        "du": "gewöhntest an",
+        "er_sie_es": "gewöhnte an",
+        "wir": "gewöhnten an",
+        "ihr": "gewöhntet an",
+        "sie_Sie": "gewöhnten an"
+      },
+      "imperativ": {
+        "du": "Gewöhne an!",
+        "ihr": "Gewöhnt an!",
+        "Sie": "Gewöhnen Sie an!"
+      }
+    },
+    "partizip1": "angewöhnend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "gewöhnen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "dativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Gewohnheit",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "عادت",
+          "en": "habit"
+        },
+        "id_ref": "nomen_gewohnheit"
+      },
+      {
+        "wort": "gewöhnen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "عادت دادن",
+          "en": "to get used to"
+        },
+        "id_ref": "verb_gewoehnen"
+      },
+      {
+        "wort": "abgewöhnen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "(عادتی را) ترک کردن",
+          "en": "to give up (a habit), to break oneself of"
+        },
+        "id_ref": "verb_abgewoehnen"
+      },
+      {
+        "wort": "pünktlich",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سروقت",
+          "en": "punctual"
+        },
+        "id_ref": "adjektiv_puenktlich"
+      },
+      {
+        "wort": "der Alltag",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "زندگی روزمره",
+          "en": "everyday life"
+        },
+        "id_ref": "nomen_alltag"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

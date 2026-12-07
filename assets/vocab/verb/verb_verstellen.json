@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "verb_verstellen",
+  "wort": "verstellen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(چیزی را) جابه‌جا گذاشتن، سر جای اشتباه گذاشتن"
+    ],
+    "en": [
+      "to put in the wrong place, to misplace"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Alltag",
+    "Haushalt"
+  ],
+  "ipa": "fɛɐ̯ˈʃtɛlən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wer hat meine Bücher verstellt?",
+      "uebersetzung": {
+        "fa": "چه کسی کتاب‌هایم را جابه‌جا گذاشته؟",
+        "en": "Who has put my books in the wrong place?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "meine Bücher"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil jemand die Akte verstellt hatte, suchten wir sie den ganzen Vormittag.",
+      "uebersetzung": {
+        "fa": "چون کسی پرونده را سر جای اشتباه گذاشته بود، تمام صبح دنبالش گشتیم.",
+        "en": "Because someone had misplaced the file, we spent the whole morning looking for it."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Akte"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "verlegen",
+      "uebersetzung": {
+        "fa": "سر جای اشتباه گذاشتن، گم کردن",
+        "en": "to misplace"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- (نادرست، دگرگون) + stellen (گذاشتن)",
+    "en": "ver- (wrongly, differently) + stellen (to put)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "verstellen",
+      "praeteritum": "verstellte",
+      "partizip2": "verstellt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verstelle",
+        "du": "verstellst",
+        "er_sie_es": "verstellt",
+        "wir": "verstellen",
+        "ihr": "verstellt",
+        "sie_Sie": "verstellen"
+      },
+      "praeteritum": {
+        "ich": "verstellte",
+        "du": "verstelltest",
+        "er_sie_es": "verstellte",
+        "wir": "verstellten",
+        "ihr": "verstelltet",
+        "sie_Sie": "verstellten"
+      },
+      "konjunktiv1": {
+        "ich": "verstelle",
+        "du": "verstellest",
+        "er_sie_es": "verstelle",
+        "wir": "verstellen",
+        "ihr": "verstellet",
+        "sie_Sie": "verstellen"
+      },
+      "konjunktiv2": {
+        "ich": "verstellte",
+        "du": "verstelltest",
+        "er_sie_es": "verstellte",
+        "wir": "verstellten",
+        "ihr": "verstelltet",
+        "sie_Sie": "verstellten"
+      },
+      "imperativ": {
+        "du": "Verstelle!",
+        "ihr": "Verstellt!",
+        "Sie": "Verstellen Sie!"
+      }
+    },
+    "partizip1": "verstellend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "stellen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "stellen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گذاشتن (ایستاده)",
+          "en": "to put"
+        },
+        "id_ref": "verb_stellen"
+      },
+      {
+        "wort": "suchen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "جست‌وجو کردن",
+          "en": "to look for"
+        },
+        "id_ref": "verb_suchen"
+      },
+      {
+        "wort": "finden",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پیدا کردن، یافتن",
+          "en": "to find"
+        },
+        "id_ref": "verb_finden"
+      },
+      {
+        "wort": "die Akte",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پرونده",
+          "en": "file"
+        },
+        "id_ref": "nomen_akte"
+      },
+      {
+        "wort": "falsch",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "غلط، نادرست",
+          "en": "wrong, incorrect"
+        },
+        "id_ref": "adjektiv_falsch"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

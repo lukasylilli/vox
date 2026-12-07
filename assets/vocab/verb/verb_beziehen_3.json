@@ -1,0 +1,206 @@
+{
+  "schema": "3.0",
+  "id": "verb_beziehen_3",
+  "wort": "beziehen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "دریافت کردن، گرفتن (حقوق، مستمری، روزنامه)",
+      "تهیه کردن (کالا، اطلاعات از جایی)"
+    ],
+    "en": [
+      "to receive, to draw (a salary, a pension)",
+      "to obtain, to get (goods, information)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit",
+    "Wirtschaft",
+    "Geld"
+  ],
+  "ipa": "bəˈt͡siːən",
+  "anmerkung": "Umgangssprachlich auch: Prügel, eine Ohrfeige beziehen (bekommen). Sport: eine Niederlage beziehen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Meine Oma bezieht eine kleine Rente.",
+      "uebersetzung": {
+        "fa": "مادربزرگم مستمری کمی می‌گیرد.",
+        "en": "My grandma draws a small pension."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine kleine Rente"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Das Restaurant bezieht sein Gemüse direkt von Bauern aus der Region, weil es dort frischer ist.",
+      "uebersetzung": {
+        "fa": "رستوران سبزیجاتش را مستقیم از کشاورزان منطقه تهیه می‌کند، چون آن‌جا تازه‌تر است.",
+        "en": "The restaurant gets its vegetables directly from local farmers because they are fresher there."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sein Gemüse"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "bekommen",
+      "uebersetzung": {
+        "fa": "گرفتن، دریافت کردن",
+        "en": "to get"
+      }
+    },
+    {
+      "wort": "erhalten",
+      "uebersetzung": {
+        "fa": "دریافت کردن",
+        "en": "to receive"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "liefern",
+      "uebersetzung": {
+        "fa": "تحویل دادن، فرستادن",
+        "en": "to deliver"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند) + ziehen (کشیدن)",
+    "en": "be- (prefix) + ziehen (to pull)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "beziehen",
+      "praeteritum": "bezog",
+      "partizip2": "bezogen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "beziehe",
+        "du": "beziehst",
+        "er_sie_es": "bezieht",
+        "wir": "beziehen",
+        "ihr": "bezieht",
+        "sie_Sie": "beziehen"
+      },
+      "praeteritum": {
+        "ich": "bezog",
+        "du": "bezogst",
+        "er_sie_es": "bezog",
+        "wir": "bezogen",
+        "ihr": "bezogt",
+        "sie_Sie": "bezogen"
+      },
+      "konjunktiv1": {
+        "ich": "beziehe",
+        "du": "beziehest",
+        "er_sie_es": "beziehe",
+        "wir": "beziehen",
+        "ihr": "beziehet",
+        "sie_Sie": "beziehen"
+      },
+      "konjunktiv2": {
+        "ich": "bezöge",
+        "du": "bezögest",
+        "er_sie_es": "bezöge",
+        "wir": "bezögen",
+        "ihr": "bezöget",
+        "sie_Sie": "bezögen"
+      },
+      "imperativ": {
+        "du": "Bezieh!",
+        "ihr": "Bezieht!",
+        "Sie": "Beziehen Sie!"
+      }
+    },
+    "partizip1": "beziehend",
+    "nominalisierung": "der Bezug",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "ziehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Rente",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "حقوق بازنشستگی؛ مستمری",
+          "en": "pension"
+        },
+        "id_ref": "nomen_rente"
+      },
+      {
+        "wort": "die Zeitung",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "روزنامه",
+          "en": "newspaper"
+        },
+        "id_ref": "nomen_zeitung"
+      },
+      {
+        "wort": "bekommen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گرفتن، دریافت کردن",
+          "en": "to get"
+        },
+        "id_ref": "verb_bekommen"
+      },
+      {
+        "wort": "erhalten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دریافت کردن، گرفتن",
+          "en": "to receive, to get"
+        },
+        "id_ref": "verb_erhalten"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,208 @@
+{
+  "schema": "3.0",
+  "id": "verb_waschen_2",
+  "wort": "waschen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(خود یا کسی را) شستن، خود را شستن",
+      "(دست، صورت، مو) شستن"
+    ],
+    "en": [
+      "to wash (oneself or someone)",
+      "to wash (one's hands, face, hair)"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Körper",
+    "Alltag"
+  ],
+  "ipa": "ˈvaʃn̩",
+  "anmerkung": "Reflexiv: sich waschen (Akk); sich (Dat) die Hände, die Haare waschen (Dativ + Akkusativ).",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Wasch dir bitte die Hände!",
+      "uebersetzung": {
+        "fa": "لطفاً دست‌هایت را بشور!",
+        "en": "Please wash your hands!"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dir"
+        ],
+        "akkusativ": [
+          "die Hände"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil Herr Huber sich nicht mehr allein waschen kann, kommt jeden Morgen eine Pflegerin zu ihm.",
+      "uebersetzung": {
+        "fa": "چون آقای هوبر دیگر نمی‌تواند خودش را بشوید، هر روز صبح یک پرستار پیشش می‌آید.",
+        "en": "Because Mr Huber can no longer wash himself, a carer comes to him every morning."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich wasche mir die Hände.",
+      "uebersetzung": {
+        "fa": "من دست‌هایم را می‌شویم.",
+        "en": "I'm washing my hands."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "نمونه‌ی کلاسیک Dativ: Ich wasche mir die Hände (Dat + Akk). Akkusativ: Ich wasche mich (کلی). غیرانعکاسی: Ich wasche das Auto.",
+        "en": "The classic dative example: Ich wasche mir die Hände (Dat + Akk). Accusative: Ich wasche mich (in general). Non-reflexive: Ich wasche das Auto."
+      },
+      "quelle": "reflexiv",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "duschen",
+      "uebersetzung": {
+        "fa": "دوش گرفتن",
+        "en": "to shower"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "waschen",
+      "praeteritum": "wusch",
+      "partizip2": "gewaschen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "wasche",
+        "du": "wäschst",
+        "er_sie_es": "wäscht",
+        "wir": "waschen",
+        "ihr": "wascht",
+        "sie_Sie": "waschen"
+      },
+      "praeteritum": {
+        "ich": "wusch",
+        "du": "wuschst",
+        "er_sie_es": "wusch",
+        "wir": "wuschen",
+        "ihr": "wuscht",
+        "sie_Sie": "wuschen"
+      },
+      "konjunktiv1": {
+        "ich": "wasche",
+        "du": "waschest",
+        "er_sie_es": "wasche",
+        "wir": "waschen",
+        "ihr": "waschet",
+        "sie_Sie": "waschen"
+      },
+      "konjunktiv2": {
+        "ich": "wüsche",
+        "du": "wüschest",
+        "er_sie_es": "wüsche",
+        "wir": "wüschen",
+        "ihr": "wüschet",
+        "sie_Sie": "wüschen"
+      },
+      "imperativ": {
+        "du": "Wasch!",
+        "ihr": "Wascht!",
+        "Sie": "Waschen Sie!"
+      }
+    },
+    "partizip1": "waschend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "a-u-a",
+    "reflexivpronomen_kasus": "dativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "die Seife",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "صابون",
+          "en": "soap"
+        },
+        "id_ref": "nomen_seife"
+      },
+      {
+        "wort": "das Handtuch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "حوله",
+          "en": "towel"
+        },
+        "id_ref": "nomen_handtuch"
+      },
+      {
+        "wort": "duschen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دوش گرفتن",
+          "en": "to shower"
+        },
+        "id_ref": "verb_duschen"
+      },
+      {
+        "wort": "die Haut",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پوست",
+          "en": "skin"
+        },
+        "id_ref": "nomen_haut"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

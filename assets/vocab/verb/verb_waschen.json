@@ -1,0 +1,199 @@
+{
+  "schema": "3.0",
+  "id": "verb_waschen",
+  "wort": "waschen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "شستن (لباس)، رخت شستن",
+      "شستن (ماشین، سبزی، ظرف)"
+    ],
+    "en": [
+      "to wash, to do the laundry",
+      "to wash (a car, vegetables)"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Haushalt",
+    "Alltag"
+  ],
+  "ipa": "ˈvaʃn̩",
+  "anmerkung": "Auch ohne Objekt: heute muss ich waschen. Umgangssprachlich: etwas hat sich gewaschen (ist sehr heftig: eine Strafe, die sich gewaschen hat).",
+  "berufe": [
+    "reinigung"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Heute wasche ich meine Hemden.",
+      "uebersetzung": {
+        "fa": "امروز پیراهن‌هایم را می‌شویم.",
+        "en": "Today I'm washing my shirts."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "meine Hemden"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Das Gemüse sollte man gründlich waschen, bevor man es roh isst.",
+      "uebersetzung": {
+        "fa": "سبزی را باید قبل از این‌که خام بخوری، خوب بشویی.",
+        "en": "You should wash vegetables thoroughly before eating them raw."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Das Gemüse"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "säubern",
+      "uebersetzung": {
+        "fa": "تمیز کردن",
+        "en": "to clean"
+      }
+    },
+    {
+      "wort": "reinigen",
+      "uebersetzung": {
+        "fa": "تمیز کردن",
+        "en": "to clean"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "schmutzig machen",
+      "uebersetzung": {
+        "fa": "کثیف کردن",
+        "en": "to make dirty"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "waschen",
+      "praeteritum": "wusch",
+      "partizip2": "gewaschen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "wasche",
+        "du": "wäschst",
+        "er_sie_es": "wäscht",
+        "wir": "waschen",
+        "ihr": "wascht",
+        "sie_Sie": "waschen"
+      },
+      "praeteritum": {
+        "ich": "wusch",
+        "du": "wuschst",
+        "er_sie_es": "wusch",
+        "wir": "wuschen",
+        "ihr": "wuscht",
+        "sie_Sie": "wuschen"
+      },
+      "konjunktiv1": {
+        "ich": "wasche",
+        "du": "waschest",
+        "er_sie_es": "wasche",
+        "wir": "waschen",
+        "ihr": "waschet",
+        "sie_Sie": "waschen"
+      },
+      "konjunktiv2": {
+        "ich": "wüsche",
+        "du": "wüschest",
+        "er_sie_es": "wüsche",
+        "wir": "wüschen",
+        "ihr": "wüschet",
+        "sie_Sie": "wüschen"
+      },
+      "imperativ": {
+        "du": "Wasch!",
+        "ihr": "Wascht!",
+        "Sie": "Waschen Sie!"
+      }
+    },
+    "partizip1": "waschend",
+    "nominalisierung": "die Wäsche",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "a-u-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Waschmaschine",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "ماشین لباس‌شویی",
+          "en": "washing machine"
+        },
+        "id_ref": "nomen_waschmaschine"
+      },
+      {
+        "wort": "die Seife",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "صابون",
+          "en": "soap"
+        },
+        "id_ref": "nomen_seife"
+      },
+      {
+        "wort": "sauber",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تمیز",
+          "en": "clean"
+        },
+        "id_ref": "adjektiv_sauber"
+      },
+      {
+        "wort": "schmutzig",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کثیف",
+          "en": "dirty"
+        },
+        "id_ref": "adjektiv_schmutzig"
+      },
+      {
+        "wort": "putzen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تمیز کردن",
+          "en": "to clean"
+        },
+        "id_ref": "verb_putzen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

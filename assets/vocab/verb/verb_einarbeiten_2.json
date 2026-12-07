@@ -1,0 +1,210 @@
+{
+  "schema": "3.0",
+  "id": "verb_einarbeiten_2",
+  "wort": "einarbeiten",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(در چیزی) گنجاندن، وارد کردن (تغییر، افزوده)",
+      "(نقش یا تزئین را) در جنس کار کردن"
+    ],
+    "en": [
+      "to incorporate, to work in (changes, additions)",
+      "to work (a pattern) into (a material)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Arbeit",
+    "Handwerk"
+  ],
+  "ipa": "ˈaɪ̯nˌʔaʁbaɪ̯tn̩",
+  "anmerkung": "Selten auch: in etwas (Dat) einarbeiten.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich arbeite deine Ideen in den Plan ein.",
+      "uebersetzung": {
+        "fa": "ایده‌هایت را در برنامه می‌گنجانم.",
+        "en": "I'll incorporate your ideas into the plan."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "deine Ideen"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Tischler hat feine Verzierungen in das Holz eingearbeitet, die man erst aus der Nähe sieht.",
+      "uebersetzung": {
+        "fa": "نجار تزئینات ظریفی در چوب کار کرده که فقط از نزدیک دیده می‌شوند.",
+        "en": "The carpenter worked fine decorations into the wood that you only see up close."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "feine Verzierungen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "einfügen",
+      "uebersetzung": {
+        "fa": "وارد کردن، درج کردن",
+        "en": "to insert"
+      }
+    },
+    {
+      "wort": "einbauen",
+      "uebersetzung": {
+        "fa": "گنجاندن",
+        "en": "to build in"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (به درون) + arbeiten (کار کردن)",
+    "en": "ein- (in) + arbeiten (to work)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "in + Akk einarbeiten",
+        "bedeutung": "in etwas sinnvoll einfügen",
+        "beispiel": "Bitte arbeiten Sie die Korrekturen in den Text ein.",
+        "uebersetzung": {
+          "fa": "لطفاً اصلاحات را در متن وارد کنید.",
+          "en": "Please work the corrections into the text."
+        },
+        "frage_sache": "worein",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "einarbeiten",
+      "praeteritum": "arbeitete ein",
+      "partizip2": "eingearbeitet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "arbeite ein",
+        "du": "arbeitest ein",
+        "er_sie_es": "arbeitet ein",
+        "wir": "arbeiten ein",
+        "ihr": "arbeitet ein",
+        "sie_Sie": "arbeiten ein"
+      },
+      "praeteritum": {
+        "ich": "arbeitete ein",
+        "du": "arbeitetest ein",
+        "er_sie_es": "arbeitete ein",
+        "wir": "arbeiteten ein",
+        "ihr": "arbeitetet ein",
+        "sie_Sie": "arbeiteten ein"
+      },
+      "konjunktiv1": {
+        "ich": "arbeite ein",
+        "du": "arbeitest ein",
+        "er_sie_es": "arbeite ein",
+        "wir": "arbeiten ein",
+        "ihr": "arbeitet ein",
+        "sie_Sie": "arbeiten ein"
+      },
+      "konjunktiv2": {
+        "ich": "arbeitete ein",
+        "du": "arbeitetest ein",
+        "er_sie_es": "arbeitete ein",
+        "wir": "arbeiteten ein",
+        "ihr": "arbeitetet ein",
+        "sie_Sie": "arbeiteten ein"
+      },
+      "imperativ": {
+        "du": "Arbeite ein!",
+        "ihr": "Arbeitet ein!",
+        "Sie": "Arbeiten Sie ein!"
+      }
+    },
+    "partizip1": "einarbeitend",
+    "nominalisierung": "die Einarbeitung",
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "arbeiten",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "ergänzen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کامل کردن",
+          "en": "to complete"
+        },
+        "id_ref": "verb_ergaenzen"
+      },
+      {
+        "wort": "korrigieren",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تصحیح کردن، اصلاح کردن",
+          "en": "to correct"
+        },
+        "id_ref": "verb_korrigieren"
+      },
+      {
+        "wort": "das Holz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "چوب",
+          "en": "wood"
+        },
+        "id_ref": "nomen_holz"
+      },
+      {
+        "wort": "der Entwurf",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "پیش‌نویس",
+          "en": "draft"
+        },
+        "id_ref": "nomen_entwurf"
+      },
+      {
+        "wort": "einfügen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وارد کردن، درج کردن (در متن)، چسباندن",
+          "en": "to insert, to paste"
+        },
+        "id_ref": "verb_einfuegen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

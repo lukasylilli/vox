@@ -1,0 +1,204 @@
+{
+  "schema": "3.0",
+  "id": "verb_beziehen",
+  "wort": "beziehen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "روکش کردن، ملافه انداختن (تخت، مبل، چتر)",
+      "(آسمان) ابری شدن"
+    ],
+    "en": [
+      "to cover, to put fresh sheets on (a bed)",
+      "(of the sky) to cloud over"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Haushalt",
+    "Wetter"
+  ],
+  "ipa": "bəˈt͡siːən",
+  "anmerkung": "Das Bett frisch beziehen. Reflexiv vom Himmel: der Himmel bezieht sich (bewölkt sich).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Heute beziehe ich die Betten frisch.",
+      "uebersetzung": {
+        "fa": "امروز ملافه‌ی تخت‌ها را عوض می‌کنم.",
+        "en": "Today I'm putting fresh sheets on the beds."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Betten"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Am Nachmittag hat sich der Himmel bezogen, sodass wir das Picknick abbrechen mussten.",
+      "uebersetzung": {
+        "fa": "بعدازظهر آسمان ابری شد، طوری که مجبور شدیم پیک‌نیک را نیمه‌کاره رها کنیم.",
+        "en": "In the afternoon the sky clouded over, so we had to call off the picnic."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "überziehen",
+      "uebersetzung": {
+        "fa": "روکش کردن",
+        "en": "to cover"
+      }
+    },
+    {
+      "wort": "sich bewölken",
+      "uebersetzung": {
+        "fa": "ابری شدن",
+        "en": "to cloud over"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "abziehen",
+      "uebersetzung": {
+        "fa": "(ملافه را) درآوردن",
+        "en": "to strip (a bed)"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند) + ziehen (کشیدن)",
+    "en": "be- (prefix) + ziehen (to pull)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "beziehen",
+      "praeteritum": "bezog",
+      "partizip2": "bezogen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "beziehe",
+        "du": "beziehst",
+        "er_sie_es": "bezieht",
+        "wir": "beziehen",
+        "ihr": "bezieht",
+        "sie_Sie": "beziehen"
+      },
+      "praeteritum": {
+        "ich": "bezog",
+        "du": "bezogst",
+        "er_sie_es": "bezog",
+        "wir": "bezogen",
+        "ihr": "bezogt",
+        "sie_Sie": "bezogen"
+      },
+      "konjunktiv1": {
+        "ich": "beziehe",
+        "du": "beziehest",
+        "er_sie_es": "beziehe",
+        "wir": "beziehen",
+        "ihr": "beziehet",
+        "sie_Sie": "beziehen"
+      },
+      "konjunktiv2": {
+        "ich": "bezöge",
+        "du": "bezögest",
+        "er_sie_es": "bezöge",
+        "wir": "bezögen",
+        "ihr": "bezöget",
+        "sie_Sie": "bezögen"
+      },
+      "imperativ": {
+        "du": "Bezieh!",
+        "ihr": "Bezieht!",
+        "Sie": "Beziehen Sie!"
+      }
+    },
+    "partizip1": "beziehend",
+    "nominalisierung": "der Bezug",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "ziehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Bett",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تخت",
+          "en": "bed"
+        },
+        "id_ref": "nomen_bett"
+      },
+      {
+        "wort": "das Kissen",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بالش",
+          "en": "pillow"
+        },
+        "id_ref": "nomen_kissen"
+      },
+      {
+        "wort": "die Wolke",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "ابر",
+          "en": "cloud"
+        },
+        "id_ref": "nomen_wolke"
+      },
+      {
+        "wort": "ziehen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کشیدن",
+          "en": "to pull"
+        },
+        "id_ref": "verb_ziehen"
+      },
+      {
+        "wort": "frisch",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تازه",
+          "en": "fresh"
+        },
+        "id_ref": "adjektiv_frisch"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

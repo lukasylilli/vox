@@ -1,0 +1,209 @@
+{
+  "schema": "3.0",
+  "id": "verb_abtrocknen",
+  "wort": "abtrocknen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(با حوله) خشک کردن (خود، دست، ظرف)",
+      "(اشک یا آب را) پاک کردن"
+    ],
+    "en": [
+      "to dry (with a towel), to dry off",
+      "to wipe away (tears, water)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Haushalt",
+    "Körper"
+  ],
+  "ipa": "ˈapˌtʁɔknən",
+  "anmerkung": "Reflexiv: sich abtrocknen; sich (Dat) die Hände abtrocknen. Auch ohne Objekt (Geschirr): Ich spüle, du trocknest ab.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Trockne dir die Hände gut ab!",
+      "uebersetzung": {
+        "fa": "دست‌هایت را خوب خشک کن!",
+        "en": "Dry your hands well!"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dir"
+        ],
+        "akkusativ": [
+          "die Hände"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nachdem er geduscht hatte, trocknete er sich ab und zog sich schnell an.",
+      "uebersetzung": {
+        "fa": "بعد از دوش گرفتن خودش را خشک کرد و سریع لباس پوشید.",
+        "en": "After showering, he dried himself off and quickly got dressed."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Junge trocknet sich ab.",
+      "uebersetzung": {
+        "fa": "پسر خودش را خشک می‌کند.",
+        "en": "The boy is drying himself off."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "trocknen",
+      "uebersetzung": {
+        "fa": "خشک کردن",
+        "en": "to dry"
+      }
+    },
+    {
+      "wort": "frottieren",
+      "uebersetzung": {
+        "fa": "با حوله مالش دادن",
+        "en": "to rub down"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (جدا) + trocknen (خشک کردن)",
+    "en": "ab- (off) + trocknen (to dry)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "abtrocknen",
+      "praeteritum": "trocknete ab",
+      "partizip2": "abgetrocknet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "trockne ab",
+        "du": "trocknest ab",
+        "er_sie_es": "trocknet ab",
+        "wir": "trocknen ab",
+        "ihr": "trocknet ab",
+        "sie_Sie": "trocknen ab"
+      },
+      "praeteritum": {
+        "ich": "trocknete ab",
+        "du": "trocknetest ab",
+        "er_sie_es": "trocknete ab",
+        "wir": "trockneten ab",
+        "ihr": "trocknetet ab",
+        "sie_Sie": "trockneten ab"
+      },
+      "konjunktiv1": {
+        "ich": "trockne ab",
+        "du": "trocknest ab",
+        "er_sie_es": "trockne ab",
+        "wir": "trocknen ab",
+        "ihr": "trocknet ab",
+        "sie_Sie": "trocknen ab"
+      },
+      "konjunktiv2": {
+        "ich": "trocknete ab",
+        "du": "trocknetest ab",
+        "er_sie_es": "trocknete ab",
+        "wir": "trockneten ab",
+        "ihr": "trocknetet ab",
+        "sie_Sie": "trockneten ab"
+      },
+      "imperativ": {
+        "du": "Trockne ab!",
+        "ihr": "Trocknet ab!",
+        "Sie": "Trocknen Sie ab!"
+      }
+    },
+    "partizip1": "abtrocknend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ab",
+      "grundverb": "trocknen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Handtuch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "حوله",
+          "en": "towel"
+        },
+        "id_ref": "nomen_handtuch"
+      },
+      {
+        "wort": "trocknen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خشک کردن",
+          "en": "to dry"
+        },
+        "id_ref": "verb_trocknen"
+      },
+      {
+        "wort": "trocken",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خشک",
+          "en": "dry"
+        },
+        "id_ref": "adjektiv_trocken"
+      },
+      {
+        "wort": "nass",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خیس",
+          "en": "wet"
+        },
+        "id_ref": "adjektiv_nass"
+      },
+      {
+        "wort": "duschen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دوش گرفتن",
+          "en": "to shower"
+        },
+        "id_ref": "verb_duschen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
