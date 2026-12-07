@@ -1,0 +1,195 @@
+{
+  "schema": "3.0",
+  "id": "verb_beibringen_2",
+  "wort": "beibringen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(خبر بدی را) با ملایمت به (کسی) گفتن"
+    ],
+    "en": [
+      "to break (bad news) gently (to sb)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ˈbaɪ̯ˌbʁɪŋən",
+  "anmerkung": "umgangssprachlich.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Wie soll ich ihm das nur beibringen?",
+      "uebersetzung": {
+        "fa": "آخر چطور این را به او بگویم؟",
+        "en": "How on earth am I supposed to break this to him?"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihm"
+        ],
+        "akkusativ": [
+          "das"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Arzt brachte der Familie die schlechte Nachricht sehr behutsam bei.",
+      "uebersetzung": {
+        "fa": "پزشک خبر بد را خیلی با ملایمت به خانواده گفت.",
+        "en": "The doctor broke the bad news to the family very gently."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "der Familie"
+        ],
+        "akkusativ": [
+          "die schlechte Nachricht"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "mitteilen",
+      "uebersetzung": {
+        "fa": "اطلاع دادن",
+        "en": "to inform"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "bei- (به) + bringen (آوردن)",
+    "en": "bei- (to) + bringen (to bring)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemandem etwas beibringen (+ Dat + Akk)",
+        "bedeutung": "jemandem etwas Unangenehmes schonend mitteilen",
+        "beispiel": "Sie wusste nicht, wie sie ihm die Kündigung beibringen sollte.",
+        "uebersetzung": {
+          "fa": "نمی‌دانست چطور خبر اخراج را به او بگوید.",
+          "en": "She didn't know how to break the news of the dismissal to him."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "beibringen",
+      "praeteritum": "brachte bei",
+      "partizip2": "beigebracht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "bringe bei",
+        "du": "bringst bei",
+        "er_sie_es": "bringt bei",
+        "wir": "bringen bei",
+        "ihr": "bringt bei",
+        "sie_Sie": "bringen bei"
+      },
+      "praeteritum": {
+        "ich": "brachte bei",
+        "du": "brachtest bei",
+        "er_sie_es": "brachte bei",
+        "wir": "brachten bei",
+        "ihr": "brachtet bei",
+        "sie_Sie": "brachten bei"
+      },
+      "konjunktiv1": {
+        "ich": "bringe bei",
+        "du": "bringest bei",
+        "er_sie_es": "bringe bei",
+        "wir": "bringen bei",
+        "ihr": "bringet bei",
+        "sie_Sie": "bringen bei"
+      },
+      "konjunktiv2": {
+        "ich": "brächte bei",
+        "du": "brächtest bei",
+        "er_sie_es": "brächte bei",
+        "wir": "brächten bei",
+        "ihr": "brächtet bei",
+        "sie_Sie": "brächten bei"
+      },
+      "imperativ": {
+        "du": "Bring bei!",
+        "ihr": "Bringt bei!",
+        "Sie": "Bringen Sie bei!"
+      }
+    },
+    "partizip1": "beibringend",
+    "nominalisierung": null
+  },
+  "wortnetz": {
+    "grundwort": "bringen",
+    "woerter": [
+      {
+        "wort": "die Nachricht",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خبر",
+          "en": "message"
+        },
+        "id_ref": "nomen_nachricht"
+      },
+      {
+        "wort": "die Wahrheit",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "حقیقت",
+          "en": "truth"
+        },
+        "id_ref": "nomen_wahrheit"
+      },
+      {
+        "wort": "sagen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گفتن",
+          "en": "to say"
+        },
+        "id_ref": "verb_sagen"
+      },
+      {
+        "wort": "ehrlich",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "صادق، راستگو",
+          "en": "honest"
+        },
+        "id_ref": "adjektiv_ehrlich"
+      },
+      {
+        "wort": "vorsichtig",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "محتاط",
+          "en": "careful"
+        },
+        "id_ref": "adjektiv_vorsichtig"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

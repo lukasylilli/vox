@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "به امانت سپردن",
-      "در میان گذاشتن"
+      "به امانت سپردن"
     ],
     "en": [
-      "to entrust",
-      "to confide"
+      "to entrust"
     ]
   },
   "niveau": "B2",
@@ -18,53 +16,51 @@
     "Beziehungen"
   ],
   "ipa": "ˈanfɛɐ̯ˌtʁaʊ̯ən",
-  "anmerkung": "Trennbar: Ich vertraue … an. Regelmäßig. Konstruktion: jemandem (Dat) etwas/jemanden (Akk) anvertrauen = به امانت سپردن، در میان گذاشتن.",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "B2",
-      "satz": "Sie vertraut ihrer Freundin ein Geheimnis an.",
+      "niveau": "A2",
+      "satz": "Ich vertraue dir meinen Hund an.",
       "uebersetzung": {
-        "fa": "او رازی را به دوستش می‌سپارد.",
-        "en": "She confides a secret to her friend."
+        "fa": "سگم را به تو می‌سپارم.",
+        "en": "I entrust my dog to you."
       },
       "kasus_rollen": {
         "dativ": [
-          "ihrer Freundin"
+          "dir"
         ],
         "akkusativ": [
-          "ein Geheimnis"
+          "meinen Hund"
         ]
       }
     },
     {
-      "niveau": "C1",
+      "niveau": "B2",
       "satz": "Vor der Reise vertraute sie ihrer Nachbarin den Wohnungsschlüssel an.",
       "uebersetzung": {
-        "fa": "قبل از سفر، کلید آپارتمان را به همسایه‌اش سپرد.",
-        "en": "Before the trip she entrusted her flat key to her neighbour."
+        "fa": "قبل از سفر کلید خانه را به همسایه‌اش سپرد.",
+        "en": "Before the trip she entrusted her neighbour with the flat key."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihrer Nachbarin"
+        ],
+        "akkusativ": [
+          "den Wohnungsschlüssel"
+        ]
       }
     }
   ],
-  "kasus_karte": {
-    "typ": "dativ_akkusativ",
-    "fragen": [
-      "wem",
-      "was"
-    ]
-  },
   "synonyme": [
     {
       "wort": "überlassen",
       "uebersetzung": {
         "fa": "سپردن",
         "en": "to entrust"
-      }
-    },
-    {
-      "wort": "mitteilen",
-      "uebersetzung": {
-        "fa": "در میان گذاشتن",
-        "en": "to confide"
       }
     }
   ],
@@ -82,12 +78,12 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "anvertrauen + Dat + Akk",
-        "bedeutung": "jemandem etwas anvertrauen",
-        "beispiel": "Er vertraut mir seine Sorgen an.",
+        "muster": "jemandem etwas anvertrauen (+ Dat + Akk)",
+        "bedeutung": "jemandem etwas vertrauensvoll übergeben",
+        "beispiel": "Die Eltern vertrauen der Nachbarin die Kinder an.",
         "uebersetzung": {
-          "fa": "او نگرانی‌هایش را با من در میان می‌گذارد.",
-          "en": "He confides his worries to me."
+          "fa": "پدر و مادر بچه‌ها را به همسایه می‌سپارند.",
+          "en": "The parents entrust the children to the neighbour."
         }
       }
     ],
@@ -139,18 +135,8 @@
     "nominalisierung": null
   },
   "wortnetz": {
-    "grundwort": "vertrauen",
+    "grundwort": "das Vertrauen",
     "woerter": [
-      {
-        "wort": "vertrauen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "اعتماد کردن",
-          "en": "to trust"
-        },
-        "id_ref": "verb_vertrauen"
-      },
       {
         "wort": "das Vertrauen",
         "wortart": "nomen",
@@ -162,52 +148,47 @@
         "id_ref": "nomen_vertrauen"
       },
       {
-        "wort": "das Geheimnis",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "راز",
-          "en": "secret"
-        },
-        "id_ref": "nomen_geheimnis"
-      },
-      {
         "wort": "überlassen",
         "wortart": "verb",
         "niveau": "B2",
         "uebersetzung": {
           "fa": "واگذار کردن",
-          "en": "to entrust"
+          "en": "to leave (to)"
         },
         "id_ref": "verb_ueberlassen"
       },
       {
-        "wort": "verraten",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "die Nachbarin",
+        "wortart": "nomen",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "فاش کردن",
-          "en": "to reveal"
+          "fa": "همسایه (زن)",
+          "en": "neighbour (female)"
         },
-        "id_ref": "verb_verraten"
+        "id_ref": "nomen_nachbarin"
+      },
+      {
+        "wort": "aufpassen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مراقب بودن",
+          "en": "to pay attention"
+        },
+        "id_ref": "verb_aufpassen"
+      },
+      {
+        "wort": "ehrlich",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "صادق، راستگو",
+          "en": "honest"
+        },
+        "id_ref": "adjektiv_ehrlich"
       }
     ]
   },
-  "kasus_beispiele": [
-    {
-      "satz": "Sie vertraut ihrer Freundin ein Geheimnis an.",
-      "dativ": [
-        "ihrer Freundin"
-      ],
-      "akkusativ": [
-        "ein Geheimnis"
-      ],
-      "uebersetzung": {
-        "fa": "او رازی را به دوستش می‌سپارد.",
-        "en": "She confides a secret to her friend."
-      }
-    }
-  ],
   "box": 1,
   "nextReviewDate": null
 }

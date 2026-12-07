@@ -1,0 +1,192 @@
+{
+  "schema": "3.0",
+  "id": "verb_bestellen_4",
+  "wort": "bestellen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(برای کاری) منصوب کردن، تعیین کردن"
+    ],
+    "en": [
+      "to appoint"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Recht",
+    "Arbeit"
+  ],
+  "ipa": "bəˈʃtɛlən",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B2",
+      "satz": "Die Firma hat einen Gutachter bestellt.",
+      "uebersetzung": {
+        "fa": "شرکت یک کارشناس تعیین کرده است.",
+        "en": "The company has appointed an expert."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen Gutachter"
+        ]
+      }
+    },
+    {
+      "niveau": "C1",
+      "satz": "Weil er sich keinen Anwalt leisten konnte, bestellte ihm das Gericht einen Pflichtverteidiger.",
+      "uebersetzung": {
+        "fa": "چون پول وکیل نداشت، دادگاه برایش یک وکیل تسخیری تعیین کرد.",
+        "en": "Because he couldn't afford a lawyer, the court appointed a public defender for him."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihm"
+        ],
+        "akkusativ": [
+          "einen Pflichtverteidiger"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "beauftragen",
+      "uebersetzung": {
+        "fa": "مأمور کردن",
+        "en": "to commission"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden (zu etwas) bestellen (+ Akk)",
+        "bedeutung": "jemanden für eine Aufgabe einsetzen",
+        "beispiel": "Sie wurde zur Vorsitzenden der Kommission bestellt.",
+        "uebersetzung": {
+          "fa": "او به ریاست کمیسیون منصوب شد.",
+          "en": "She was appointed chair of the commission."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "bestellen",
+      "praeteritum": "bestellte",
+      "partizip2": "bestellt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "bestelle",
+        "du": "bestellst",
+        "er_sie_es": "bestellt",
+        "wir": "bestellen",
+        "ihr": "bestellt",
+        "sie_Sie": "bestellen"
+      },
+      "praeteritum": {
+        "ich": "bestellte",
+        "du": "bestelltest",
+        "er_sie_es": "bestellte",
+        "wir": "bestellten",
+        "ihr": "bestelltet",
+        "sie_Sie": "bestellten"
+      },
+      "konjunktiv1": {
+        "ich": "bestelle",
+        "du": "bestellest",
+        "er_sie_es": "bestelle",
+        "wir": "bestellen",
+        "ihr": "bestellet",
+        "sie_Sie": "bestellen"
+      },
+      "konjunktiv2": {
+        "ich": "bestellte",
+        "du": "bestelltest",
+        "er_sie_es": "bestellte",
+        "wir": "bestellten",
+        "ihr": "bestelltet",
+        "sie_Sie": "bestellten"
+      },
+      "imperativ": {
+        "du": "Bestelle!",
+        "ihr": "Bestellt!",
+        "Sie": "Bestellen Sie!"
+      }
+    },
+    "partizip1": "bestellend",
+    "nominalisierung": "die Bestellung"
+  },
+  "wortnetz": {
+    "grundwort": "bestellen",
+    "woerter": [
+      {
+        "wort": "der Gutachter",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "کارشناس",
+          "en": "expert"
+        },
+        "id_ref": "nomen_gutachter"
+      },
+      {
+        "wort": "die Richterin",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قاضی (زن)",
+          "en": "judge (female)"
+        },
+        "id_ref": "nomen_richterin"
+      },
+      {
+        "wort": "beauftragen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مأمور کردن، سفارش دادن",
+          "en": "to commission"
+        },
+        "id_ref": "verb_beauftragen"
+      },
+      {
+        "wort": "der Experte",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کارشناس",
+          "en": "expert"
+        },
+        "id_ref": "nomen_experte"
+      },
+      {
+        "wort": "die Entscheidung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تصمیم",
+          "en": "decision"
+        },
+        "id_ref": "nomen_entscheidung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

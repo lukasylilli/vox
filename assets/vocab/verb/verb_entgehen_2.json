@@ -1,0 +1,217 @@
+{
+  "schema": "3.0",
+  "id": "verb_entgehen_2",
+  "wort": "entgehen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "از چشم (کسی) دور ماندن",
+      "(کسی چیزی را) متوجه نشدن"
+    ],
+    "en": [
+      "to escape (sb's notice)",
+      "to go unnoticed (by sb)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ɛntˈɡeːən",
+  "anmerkung": "Perfekt mit «sein».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Ihm entgeht nichts.",
+      "uebersetzung": {
+        "fa": "هیچ چیز از چشم او دور نمی‌ماند.",
+        "en": "Nothing escapes him."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "Ihm"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Dem Prüfer ist der kleine Rechenfehler leider nicht entgangen.",
+      "uebersetzung": {
+        "fa": "متأسفانه اشتباه کوچک محاسبه از چشم ممتحن دور نماند.",
+        "en": "Unfortunately, the small calculation error didn't escape the examiner."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "Dem Prüfer"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Dieses Detail ist mir entgangen.",
+      "uebersetzung": {
+        "fa": "این جزئیات از چشمم در رفت.",
+        "en": "This detail escaped me."
+      },
+      "quelle": "dativ_akkusativ"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "با فعل کمکی sein.",
+        "en": "With the auxiliary sein."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "jemandem/etwas entgehen (+ Dat)"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ",
+    "fragen": [
+      "wem"
+    ]
+  },
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "merken",
+      "uebersetzung": {
+        "fa": "متوجه شدن",
+        "en": "to notice"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ent- (پیشوند جدایی، دور شدن) + gehen (رفتن)",
+    "en": "ent- (prefix: away, from) + gehen (to go)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemandem entgehen (+ Dat)",
+        "bedeutung": "von jemandem nicht bemerkt werden",
+        "beispiel": "Mir ist nicht entgangen, dass du heute sehr müde bist.",
+        "uebersetzung": {
+          "fa": "از چشمم دور نماند که امروز خیلی خسته‌ای.",
+          "en": "It hasn't escaped me that you're very tired today."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "entgehen",
+      "praeteritum": "entging",
+      "partizip2": "entgangen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "entgehe",
+        "du": "entgehst",
+        "er_sie_es": "entgeht",
+        "wir": "entgehen",
+        "ihr": "entgeht",
+        "sie_Sie": "entgehen"
+      },
+      "praeteritum": {
+        "ich": "entging",
+        "du": "entgingst",
+        "er_sie_es": "entging",
+        "wir": "entgingen",
+        "ihr": "entgingt",
+        "sie_Sie": "entgingen"
+      },
+      "konjunktiv1": {
+        "ich": "entgehe",
+        "du": "entgehest",
+        "er_sie_es": "entgehe",
+        "wir": "entgehen",
+        "ihr": "entgehet",
+        "sie_Sie": "entgehen"
+      },
+      "konjunktiv2": {
+        "ich": "entginge",
+        "du": "entgingest",
+        "er_sie_es": "entginge",
+        "wir": "entgingen",
+        "ihr": "entginget",
+        "sie_Sie": "entgingen"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "entgehend",
+    "nominalisierung": null
+  },
+  "wortnetz": {
+    "grundwort": "gehen",
+    "woerter": [
+      {
+        "wort": "merken",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "متوجه شدن",
+          "en": "to notice"
+        },
+        "id_ref": "verb_merken"
+      },
+      {
+        "wort": "aufmerksam",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دقیق، باحواس",
+          "en": "attentive"
+        },
+        "id_ref": "adjektiv_aufmerksam"
+      },
+      {
+        "wort": "das Detail",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جزئیات",
+          "en": "detail"
+        },
+        "id_ref": "nomen_detail"
+      },
+      {
+        "wort": "der Fehler",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "اشتباه",
+          "en": "mistake"
+        },
+        "id_ref": "nomen_fehler"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_beantworten_3",
+  "wort": "beantworten",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به کاری با کاری) پاسخ دادن، واکنش نشان دادن",
+      "(سلام را) جواب دادن"
+    ],
+    "en": [
+      "to respond to (sth with sth)",
+      "to return (a greeting)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "bəˈʔantvɔʁtn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Sie beantwortete seinen Gruß mit einem Lächeln.",
+      "uebersetzung": {
+        "fa": "او با لبخند جواب سلامش را داد.",
+        "en": "She returned his greeting with a smile."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "seinen Gruß"
+        ]
+      }
+    },
+    {
+      "niveau": "C1",
+      "satz": "Die Regierung beantwortete die Proteste mit neuen Verboten.",
+      "uebersetzung": {
+        "fa": "دولت به اعتراض‌ها با ممنوعیت‌های تازه پاسخ داد.",
+        "en": "The government responded to the protests with new bans."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Proteste"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "reagieren",
+      "uebersetzung": {
+        "fa": "واکنش نشان دادن",
+        "en": "to react"
+      }
+    },
+    {
+      "wort": "erwidern",
+      "uebersetzung": {
+        "fa": "پاسخ دادن",
+        "en": "to return"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- + Antwort (پاسخ) → پاسخ دادن",
+    "en": "be- + Antwort (answer) → to answer"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas mit etwas beantworten (+ Akk)",
+        "bedeutung": "auf etwas mit einer Handlung reagieren",
+        "beispiel": "Er beantwortete die Beleidigung mit Schweigen.",
+        "uebersetzung": {
+          "fa": "او به توهین با سکوت پاسخ داد.",
+          "en": "He responded to the insult with silence."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "beantworten",
+      "praeteritum": "beantwortete",
+      "partizip2": "beantwortet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "beantworte",
+        "du": "beantwortest",
+        "er_sie_es": "beantwortet",
+        "wir": "beantworten",
+        "ihr": "beantwortet",
+        "sie_Sie": "beantworten"
+      },
+      "praeteritum": {
+        "ich": "beantwortete",
+        "du": "beantwortetest",
+        "er_sie_es": "beantwortete",
+        "wir": "beantworteten",
+        "ihr": "beantwortetet",
+        "sie_Sie": "beantworteten"
+      },
+      "konjunktiv1": {
+        "ich": "beantworte",
+        "du": "beantwortest",
+        "er_sie_es": "beantworte",
+        "wir": "beantworten",
+        "ihr": "beantwortet",
+        "sie_Sie": "beantworten"
+      },
+      "konjunktiv2": {
+        "ich": "beantwortete",
+        "du": "beantwortetest",
+        "er_sie_es": "beantwortete",
+        "wir": "beantworteten",
+        "ihr": "beantwortetet",
+        "sie_Sie": "beantworteten"
+      },
+      "imperativ": {
+        "du": "Beantworte!",
+        "ihr": "Beantwortet!",
+        "Sie": "Beantworten Sie!"
+      }
+    },
+    "partizip1": "beantwortend",
+    "nominalisierung": "die Beantwortung"
+  },
+  "wortnetz": {
+    "grundwort": "die Antwort",
+    "woerter": [
+      {
+        "wort": "reagieren",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "واکنش نشان دادن",
+          "en": "to react"
+        },
+        "id_ref": "verb_reagieren"
+      },
+      {
+        "wort": "erwidern",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "جواب دادن",
+          "en": "to reply"
+        },
+        "id_ref": "verb_erwidern"
+      },
+      {
+        "wort": "lächeln",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "لبخند زدن",
+          "en": "to smile"
+        },
+        "id_ref": "verb_laecheln"
+      },
+      {
+        "wort": "die Antwort",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پاسخ",
+          "en": "answer"
+        },
+        "id_ref": "nomen_antwort"
+      },
+      {
+        "wort": "ruhig",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "آرام",
+          "en": "calm"
+        },
+        "id_ref": "adjektiv_ruhig"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

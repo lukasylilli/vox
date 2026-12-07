@@ -1,0 +1,180 @@
+{
+  "schema": "3.0",
+  "id": "verb_bestellen_2",
+  "wort": "bestellen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کسی را برای ساعتی به جایی) فراخواندن، وقت دادن"
+    ],
+    "en": [
+      "to ask (sb) to come",
+      "to summon"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Arbeit",
+    "Gesundheit"
+  ],
+  "ipa": "bəˈʃtɛlən",
+  "anmerkung": "«dastehen wie bestellt und nicht abgeholt» (ratlos herumstehen) ist umgangssprachlich, scherzhaft.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Ärztin hat mich für neun Uhr bestellt.",
+      "uebersetzung": {
+        "fa": "خانم دکتر برای ساعت نه به من وقت داده است.",
+        "en": "The doctor has given me an appointment for nine o'clock."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Chef hat alle Mitarbeiter für Montag in sein Büro bestellt.",
+      "uebersetzung": {
+        "fa": "رئیس همه‌ی کارمندان را برای دوشنبه به دفترش فراخوانده است.",
+        "en": "The boss has summoned all employees to his office on Monday."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "alle Mitarbeiter"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden irgendwohin bestellen (+ Akk)",
+        "bedeutung": "jemanden auffordern, zu einer Zeit an einen Ort zu kommen",
+        "beispiel": "Er hat den Handwerker für morgen früh bestellt.",
+        "uebersetzung": {
+          "fa": "او برای فردا صبح استادکار را خبر کرده است.",
+          "en": "He has asked the tradesman to come tomorrow morning."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "bestellen",
+      "praeteritum": "bestellte",
+      "partizip2": "bestellt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "bestelle",
+        "du": "bestellst",
+        "er_sie_es": "bestellt",
+        "wir": "bestellen",
+        "ihr": "bestellt",
+        "sie_Sie": "bestellen"
+      },
+      "praeteritum": {
+        "ich": "bestellte",
+        "du": "bestelltest",
+        "er_sie_es": "bestellte",
+        "wir": "bestellten",
+        "ihr": "bestelltet",
+        "sie_Sie": "bestellten"
+      },
+      "konjunktiv1": {
+        "ich": "bestelle",
+        "du": "bestellest",
+        "er_sie_es": "bestelle",
+        "wir": "bestellen",
+        "ihr": "bestellet",
+        "sie_Sie": "bestellen"
+      },
+      "konjunktiv2": {
+        "ich": "bestellte",
+        "du": "bestelltest",
+        "er_sie_es": "bestellte",
+        "wir": "bestellten",
+        "ihr": "bestelltet",
+        "sie_Sie": "bestellten"
+      },
+      "imperativ": {
+        "du": "Bestelle!",
+        "ihr": "Bestellt!",
+        "Sie": "Bestellen Sie!"
+      }
+    },
+    "partizip1": "bestellend",
+    "nominalisierung": "die Bestellung"
+  },
+  "wortnetz": {
+    "grundwort": "bestellen",
+    "woerter": [
+      {
+        "wort": "der Termin",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "وقت (ملاقات)",
+          "en": "appointment"
+        },
+        "id_ref": "nomen_termin"
+      },
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "der Chef",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رئیس",
+          "en": "boss, head"
+        },
+        "id_ref": "nomen_chef"
+      },
+      {
+        "wort": "einladen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دعوت کردن",
+          "en": "to invite"
+        },
+        "id_ref": "verb_einladen"
+      },
+      {
+        "wort": "die Einladung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دعوت",
+          "en": "invitation"
+        },
+        "id_ref": "nomen_einladung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

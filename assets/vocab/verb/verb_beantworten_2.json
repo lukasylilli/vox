@@ -1,0 +1,192 @@
+{
+  "schema": "3.0",
+  "id": "verb_beantworten_2",
+  "wort": "beantworten",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به نامه، ایمیل یا درخواستی) جواب دادن"
+    ],
+    "en": [
+      "to reply to (a letter, an email)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Kommunikation",
+    "Arbeit"
+  ],
+  "ipa": "bəˈʔantvɔʁtn̩",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich beantworte deine E-Mail morgen.",
+      "uebersetzung": {
+        "fa": "فردا به ایمیلت جواب می‌دهم.",
+        "en": "I'll reply to your email tomorrow."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "deine E-Mail"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Wir bemühen uns, alle Anfragen innerhalb von zwei Werktagen zu beantworten.",
+      "uebersetzung": {
+        "fa": "تلاش می‌کنیم به همه‌ی درخواست‌ها ظرف دو روز کاری جواب بدهیم.",
+        "en": "We try to reply to all enquiries within two working days."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "alle Anfragen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "antworten",
+      "uebersetzung": {
+        "fa": "جواب دادن",
+        "en": "to answer"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- + Antwort (پاسخ) → پاسخ دادن",
+    "en": "be- + Antwort (answer) → to answer"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas beantworten (+ Akk)",
+        "bedeutung": "auf ein Schreiben antworten",
+        "beispiel": "Sie hat den Brief sofort beantwortet.",
+        "uebersetzung": {
+          "fa": "او فوراً به نامه جواب داد.",
+          "en": "She replied to the letter immediately."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "beantworten",
+      "praeteritum": "beantwortete",
+      "partizip2": "beantwortet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "beantworte",
+        "du": "beantwortest",
+        "er_sie_es": "beantwortet",
+        "wir": "beantworten",
+        "ihr": "beantwortet",
+        "sie_Sie": "beantworten"
+      },
+      "praeteritum": {
+        "ich": "beantwortete",
+        "du": "beantwortetest",
+        "er_sie_es": "beantwortete",
+        "wir": "beantworteten",
+        "ihr": "beantwortetet",
+        "sie_Sie": "beantworteten"
+      },
+      "konjunktiv1": {
+        "ich": "beantworte",
+        "du": "beantwortest",
+        "er_sie_es": "beantworte",
+        "wir": "beantworten",
+        "ihr": "beantwortet",
+        "sie_Sie": "beantworten"
+      },
+      "konjunktiv2": {
+        "ich": "beantwortete",
+        "du": "beantwortetest",
+        "er_sie_es": "beantwortete",
+        "wir": "beantworteten",
+        "ihr": "beantwortetet",
+        "sie_Sie": "beantworteten"
+      },
+      "imperativ": {
+        "du": "Beantworte!",
+        "ihr": "Beantwortet!",
+        "Sie": "Beantworten Sie!"
+      }
+    },
+    "partizip1": "beantwortend",
+    "nominalisierung": "die Beantwortung"
+  },
+  "wortnetz": {
+    "grundwort": "die Antwort",
+    "woerter": [
+      {
+        "wort": "antworten",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پاسخ دادن (به کسی)",
+          "en": "to answer"
+        },
+        "id_ref": "verb_antworten"
+      },
+      {
+        "wort": "die Antwort",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پاسخ",
+          "en": "answer"
+        },
+        "id_ref": "nomen_antwort"
+      },
+      {
+        "wort": "der Brief",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نامه",
+          "en": "letter"
+        },
+        "id_ref": "nomen_brief"
+      },
+      {
+        "wort": "die Anfrage",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "درخواست اطلاعات",
+          "en": "inquiry"
+        },
+        "id_ref": "nomen_anfrage"
+      },
+      {
+        "wort": "erwidern",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "جواب دادن",
+          "en": "to reply"
+        },
+        "id_ref": "verb_erwidern"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

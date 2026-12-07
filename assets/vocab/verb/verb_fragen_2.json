@@ -1,0 +1,188 @@
+{
+  "schema": "3.0",
+  "id": "verb_fragen_2",
+  "wort": "fragen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(um etwas fragen) (چیزی را از کسی) خواستن، درخواست کردن"
+    ],
+    "en": [
+      "(um etw.) to ask for"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ˈfʁaːɡn̩",
+  "anmerkung": "«um Arbeit fragen» veraltend.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er hat mich um Hilfe gefragt.",
+      "uebersetzung": {
+        "fa": "او از من کمک خواست.",
+        "en": "He asked me for help."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Bevor du das Auto nimmst, musst du deinen Vater um Erlaubnis fragen.",
+      "uebersetzung": {
+        "fa": "قبل از این‌که ماشین را برداری، باید از پدرت اجازه بگیری.",
+        "en": "Before you take the car, you have to ask your father for permission."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "deinen Vater"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "bitten",
+      "uebersetzung": {
+        "fa": "خواهش کردن",
+        "en": "to ask for"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "jemanden um + Akk fragen",
+        "bedeutung": "jemanden um etwas bitten",
+        "beispiel": "Ich frage meinen Chef um Rat.",
+        "uebersetzung": {
+          "fa": "از رئیسم مشورت می‌خواهم.",
+          "en": "I ask my boss for advice."
+        },
+        "frage_sache": "worum",
+        "frage_person": "um wen"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "fragen",
+      "praeteritum": "fragte",
+      "partizip2": "gefragt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "frage",
+        "du": "fragst",
+        "er_sie_es": "fragt",
+        "wir": "fragen",
+        "ihr": "fragt",
+        "sie_Sie": "fragen"
+      },
+      "praeteritum": {
+        "ich": "fragte",
+        "du": "fragtest",
+        "er_sie_es": "fragte",
+        "wir": "fragten",
+        "ihr": "fragtet",
+        "sie_Sie": "fragten"
+      },
+      "konjunktiv1": {
+        "ich": "frage",
+        "du": "fragest",
+        "er_sie_es": "frage",
+        "wir": "fragen",
+        "ihr": "fraget",
+        "sie_Sie": "fragen"
+      },
+      "konjunktiv2": {
+        "ich": "fragte",
+        "du": "fragtest",
+        "er_sie_es": "fragte",
+        "wir": "fragten",
+        "ihr": "fragtet",
+        "sie_Sie": "fragten"
+      },
+      "imperativ": {
+        "du": "Frag!",
+        "ihr": "Fragt!",
+        "Sie": "Fragen Sie!"
+      }
+    },
+    "partizip1": "fragend",
+    "nominalisierung": "die Frage"
+  },
+  "wortnetz": {
+    "grundwort": "die Frage",
+    "woerter": [
+      {
+        "wort": "die Hilfe",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کمک",
+          "en": "help"
+        },
+        "id_ref": "nomen_hilfe"
+      },
+      {
+        "wort": "die Erlaubnis",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اجازه",
+          "en": "permission"
+        },
+        "id_ref": "nomen_erlaubnis"
+      },
+      {
+        "wort": "die Bitte",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "درخواست",
+          "en": "request"
+        },
+        "id_ref": "nomen_bitte"
+      },
+      {
+        "wort": "helfen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کمک کردن",
+          "en": "to help"
+        },
+        "id_ref": "verb_helfen"
+      },
+      {
+        "wort": "die Frage",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سؤال",
+          "en": "question"
+        },
+        "id_ref": "nomen_frage"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

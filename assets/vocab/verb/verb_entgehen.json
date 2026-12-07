@@ -5,65 +5,53 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "(از خطر یا مجازاتی) گریختن، رهایی یافتن",
-      "از چشم (کسی) پنهان ماندن، (فرصتی) از دست رفتن"
+      "(از خطر یا مجازاتی) جان به در بردن، رهایی یافتن",
+      "(فرصتی) از دست رفتن"
     ],
     "en": [
       "to escape, to avoid",
-      "to escape (someone's notice), to miss out on"
+      "to miss out on (a chance)"
     ]
   },
   "niveau": "B2",
   "themen": [
-    "Alltag",
-    "Gefahr"
+    "Gefahr",
+    "Alltag"
   ],
   "ipa": "ɛntˈɡeːən",
-  "anmerkung": null,
+  "anmerkung": "Perfekt mit «sein».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "A2",
-      "satz": "Ihm entgeht nichts.",
+      "niveau": "B1",
+      "satz": "Diese Chance lasse ich mir nicht entgehen.",
       "uebersetzung": {
-        "fa": "هیچ چیز از چشمش پنهان نمی‌ماند.",
-        "en": "Nothing escapes him."
+        "fa": "این فرصت را از دست نمی‌دهم.",
+        "en": "I won't miss this chance."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ]
       }
     },
     {
       "niveau": "B2",
       "satz": "Nur knapp ist der Fahrer einem schweren Unfall entgangen, weil er rechtzeitig gebremst hat.",
       "uebersetzung": {
-        "fa": "راننده تنها با فاصله‌ی کمی از یک تصادف سخت جان به در برد، چون به‌موقع ترمز کرد.",
+        "fa": "راننده فقط به‌زحمت از یک تصادف سخت جان به در برد، چون به‌موقع ترمز کرد.",
         "en": "The driver only narrowly escaped a serious accident because he braked in time."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "einem schweren Unfall"
+        ]
       }
     }
   ],
-  "weitere_beispiele": [
-    {
-      "satz": "Dieses Detail ist mir entgangen.",
-      "uebersetzung": {
-        "fa": "این جزئیات از چشمم در رفت.",
-        "en": "This detail escaped me."
-      },
-      "quelle": "dativ_akkusativ"
-    }
-  ],
-  "deck_hinweise": [
-    {
-      "text": {
-        "fa": "با فعل کمکی sein.",
-        "en": "With the auxiliary sein."
-      },
-      "quelle": "dativ_akkusativ",
-      "muster": "jemandem/etwas entgehen (+ Dat)"
-    }
-  ],
-  "kasus_karte": {
-    "typ": "dativ",
-    "fragen": [
-      "wem"
-    ]
-  },
   "synonyme": [
     {
       "wort": "entkommen",
@@ -73,10 +61,10 @@
       }
     },
     {
-      "wort": "verpassen",
+      "wort": "vermeiden",
       "uebersetzung": {
-        "fa": "از دست دادن",
-        "en": "to miss"
+        "fa": "پرهیز کردن",
+        "en": "to avoid"
       }
     }
   ],
@@ -94,8 +82,17 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "jemandem/etwas entgehen (+ Dat)",
-        "bedeutung": "einer Sache ausweichen; von jemandem nicht bemerkt werden",
+        "muster": "einer Sache entgehen (+ Dat)",
+        "bedeutung": "von etwas Unangenehmem verschont bleiben",
+        "beispiel": "Er ist der Strafe nur knapp entgangen.",
+        "uebersetzung": {
+          "fa": "او فقط به‌زحمت از مجازات رهایی یافت.",
+          "en": "He only narrowly escaped punishment."
+        }
+      },
+      {
+        "muster": "sich (Dat) etwas nicht entgehen lassen",
+        "bedeutung": "eine Gelegenheit nutzen",
         "beispiel": "Diese Chance darfst du dir nicht entgehen lassen.",
         "uebersetzung": {
           "fa": "نباید این فرصت را از دست بدهی.",
@@ -154,34 +151,24 @@
     "grundwort": "gehen",
     "woerter": [
       {
-        "wort": "gehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "رفتن",
-          "en": "to go"
-        },
-        "id_ref": "verb_gehen"
-      },
-      {
         "wort": "entkommen",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "گریختن",
-          "en": "to escape"
+          "fa": "(از دست کسی یا از جایی) فرار کردن، جان به در بردن",
+          "en": "to escape, to get away"
         },
         "id_ref": "verb_entkommen"
       },
       {
-        "wort": "verpassen",
+        "wort": "vermeiden",
         "wortart": "verb",
-        "niveau": "A2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "از دست دادن",
-          "en": "to miss"
+          "fa": "دوری کردن از، پرهیز کردن",
+          "en": "to avoid"
         },
-        "id_ref": "verb_verpassen"
+        "id_ref": "verb_vermeiden"
       },
       {
         "wort": "die Gefahr",
@@ -194,12 +181,22 @@
         "id_ref": "nomen_gefahr"
       },
       {
+        "wort": "die Strafe",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مجازات؛ جریمه",
+          "en": "punishment; penalty"
+        },
+        "id_ref": "nomen_strafe"
+      },
+      {
         "wort": "die Chance",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "فرصت",
-          "en": "chance"
+          "fa": "شانس، فرصت",
+          "en": "chance, opportunity"
         },
         "id_ref": "nomen_chance"
       }

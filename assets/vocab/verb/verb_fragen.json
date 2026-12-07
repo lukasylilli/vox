@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "پرسیدن، سؤال کردن",
-      "(sich fragen) از خود پرسیدن"
+      "پرسیدن، سؤال کردن (از کسی)"
     ],
     "en": [
-      "to ask",
-      "(sich) to wonder"
+      "to ask (sb)"
     ]
   },
   "niveau": "A1",
@@ -20,6 +18,10 @@
   ],
   "ipa": "ˈfʁaːɡn̩",
   "anmerkung": "In der Verbliste unter den unregelmäßigen Verben; heute regelmäßig (fragte, gefragt). Veraltet/regional: «frug».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -27,14 +29,25 @@
       "uebersetzung": {
         "fa": "می‌توانم چیزی از شما بپرسم؟",
         "en": "May I ask you something?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Sie",
+          "etwas"
+        ]
       }
     },
     {
       "niveau": "B1",
-      "satz": "Ich frage mich, ob ich die richtige Entscheidung getroffen habe.",
+      "satz": "Wenn du etwas nicht verstehst, frag einfach deine Lehrerin.",
       "uebersetzung": {
-        "fa": "از خودم می‌پرسم آیا تصمیم درستی گرفته‌ام.",
-        "en": "I wonder whether I made the right decision."
+        "fa": "اگر چیزی را نمی‌فهمی، خیلی راحت از معلمت بپرس.",
+        "en": "If you don't understand something, just ask your teacher."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "deine Lehrerin"
+        ]
       }
     }
   ],
@@ -97,7 +110,7 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
       {
         "muster": "jemanden fragen (+ Akk)",
@@ -106,27 +119,6 @@
         "uebersetzung": {
           "fa": "از تو چیزی می‌پرسم.",
           "en": "I'll ask you something."
-        }
-      },
-      {
-        "muster": "nach + Dat fragen",
-        "bedeutung": "sich nach etwas/jemandem erkundigen",
-        "beispiel": "Ein Mann hat nach dir gefragt.",
-        "uebersetzung": {
-          "fa": "مردی سراغ تو را گرفت.",
-          "en": "A man was asking for you."
-        },
-        "frage_sache": "wonach",
-        "frage_person": "nach wem",
-        "register": "neutral"
-      },
-      {
-        "muster": "jemanden um + Akk fragen",
-        "bedeutung": "jemanden um etwas bitten",
-        "beispiel": "Ich frage meinen Chef um Rat.",
-        "uebersetzung": {
-          "fa": "از رئیسم مشورت می‌خواهم.",
-          "en": "I ask my boss for advice."
         }
       }
     ],

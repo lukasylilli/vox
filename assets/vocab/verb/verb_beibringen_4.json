@@ -1,0 +1,192 @@
+{
+  "schema": "3.0",
+  "id": "verb_beibringen_4",
+  "wort": "beibringen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(شاهد یا مدرکی را) ارائه کردن، حاضر کردن"
+    ],
+    "en": [
+      "to produce (witnesses, evidence)",
+      "to furnish"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Recht"
+  ],
+  "ipa": "ˈbaɪ̯ˌbʁɪŋən",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B2",
+      "satz": "Bitte bringen Sie bis Freitag alle Unterlagen bei.",
+      "uebersetzung": {
+        "fa": "لطفاً تا جمعه همه‌ی مدارک را ارائه کنید.",
+        "en": "Please produce all the documents by Friday."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "alle Unterlagen"
+        ]
+      }
+    },
+    {
+      "niveau": "C1",
+      "satz": "Der Anwalt konnte zwei Zeugen beibringen, die den Angeklagten entlasteten.",
+      "uebersetzung": {
+        "fa": "وکیل توانست دو شاهد حاضر کند که متهم را تبرئه می‌کردند.",
+        "en": "The lawyer was able to produce two witnesses who cleared the accused."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "zwei Zeugen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "vorlegen",
+      "uebersetzung": {
+        "fa": "ارائه کردن",
+        "en": "to submit"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "bei- (به) + bringen (آوردن)",
+    "en": "bei- (to) + bringen (to bring)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas beibringen (+ Akk)",
+        "bedeutung": "Zeugen herbeischaffen; Beweise, Material vorlegen",
+        "beispiel": "Das Amt verlangt, dass Sie eine Geburtsurkunde beibringen.",
+        "uebersetzung": {
+          "fa": "اداره از شما می‌خواهد که شناسنامه ارائه کنید.",
+          "en": "The office requires you to produce a birth certificate."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "beibringen",
+      "praeteritum": "brachte bei",
+      "partizip2": "beigebracht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "bringe bei",
+        "du": "bringst bei",
+        "er_sie_es": "bringt bei",
+        "wir": "bringen bei",
+        "ihr": "bringt bei",
+        "sie_Sie": "bringen bei"
+      },
+      "praeteritum": {
+        "ich": "brachte bei",
+        "du": "brachtest bei",
+        "er_sie_es": "brachte bei",
+        "wir": "brachten bei",
+        "ihr": "brachtet bei",
+        "sie_Sie": "brachten bei"
+      },
+      "konjunktiv1": {
+        "ich": "bringe bei",
+        "du": "bringest bei",
+        "er_sie_es": "bringe bei",
+        "wir": "bringen bei",
+        "ihr": "bringet bei",
+        "sie_Sie": "bringen bei"
+      },
+      "konjunktiv2": {
+        "ich": "brächte bei",
+        "du": "brächtest bei",
+        "er_sie_es": "brächte bei",
+        "wir": "brächten bei",
+        "ihr": "brächtet bei",
+        "sie_Sie": "brächten bei"
+      },
+      "imperativ": {
+        "du": "Bring bei!",
+        "ihr": "Bringt bei!",
+        "Sie": "Bringen Sie bei!"
+      }
+    },
+    "partizip1": "beibringend",
+    "nominalisierung": null
+  },
+  "wortnetz": {
+    "grundwort": "bringen",
+    "woerter": [
+      {
+        "wort": "der Zeuge",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شاهد",
+          "en": "witness"
+        },
+        "id_ref": "nomen_zeuge"
+      },
+      {
+        "wort": "der Beweis",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دلیل",
+          "en": "proof"
+        },
+        "id_ref": "nomen_beweis"
+      },
+      {
+        "wort": "das Dokument",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "سند، مدرک",
+          "en": "document"
+        },
+        "id_ref": "nomen_dokument"
+      },
+      {
+        "wort": "der Beleg",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رسید",
+          "en": "receipt"
+        },
+        "id_ref": "nomen_beleg"
+      },
+      {
+        "wort": "der Richter",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قاضی",
+          "en": "judge"
+        },
+        "id_ref": "nomen_richter"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
