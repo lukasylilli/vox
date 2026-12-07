@@ -1,0 +1,181 @@
+{
+  "schema": "3.0",
+  "id": "verb_geben_2",
+  "wort": "geben",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "گذاشتن (جایی)",
+      "پاس دادن (توپ)"
+    ],
+    "en": [
+      "to put (somewhere)",
+      "to pass (the ball)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Alltag",
+    "Sport"
+  ],
+  "ipa": "ˈɡeːbn̩",
+  "anmerkung": "österreichisch, landschaftlich: hinlegen, hineintun; Ballspiele: zuspielen",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Gib die Milch bitte in den Kühlschrank!",
+      "uebersetzung": {
+        "fa": "لطفاً شیر را در یخچال بگذار!",
+        "en": "Please put the milk in the fridge!"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Milch"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Kapitän gab den Ball in letzter Sekunde zum Stürmer.",
+      "uebersetzung": {
+        "fa": "کاپیتان در ثانیه‌ی آخر توپ را به مهاجم پاس داد.",
+        "en": "The captain passed the ball to the striker in the last second."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Ball"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas in/auf + Akk geben",
+        "bedeutung": "irgendwohin legen oder tun (österr.)",
+        "beispiel": "Gib das Salz in die Suppe!",
+        "uebersetzung": {
+          "fa": "نمک را در سوپ بریز!",
+          "en": "Put the salt in the soup!"
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "geben",
+      "praeteritum": "gab",
+      "partizip2": "gegeben"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gebe",
+        "du": "gibst",
+        "er_sie_es": "gibt",
+        "wir": "geben",
+        "ihr": "gebt",
+        "sie_Sie": "geben"
+      },
+      "praeteritum": {
+        "ich": "gab",
+        "du": "gabst",
+        "er_sie_es": "gab",
+        "wir": "gaben",
+        "ihr": "gabt",
+        "sie_Sie": "gaben"
+      },
+      "konjunktiv1": {
+        "ich": "gebe",
+        "du": "gebest",
+        "er_sie_es": "gebe",
+        "wir": "geben",
+        "ihr": "gebet",
+        "sie_Sie": "geben"
+      },
+      "konjunktiv2": {
+        "ich": "gäbe",
+        "du": "gäbest",
+        "er_sie_es": "gäbe",
+        "wir": "gäben",
+        "ihr": "gäbet",
+        "sie_Sie": "gäben"
+      },
+      "imperativ": {
+        "du": "Gib!",
+        "ihr": "Gebt!",
+        "Sie": "Geben Sie!"
+      }
+    },
+    "partizip1": "gebend",
+    "nominalisierung": "das Geben"
+  },
+  "wortnetz": {
+    "grundwort": "geben",
+    "woerter": [
+      {
+        "wort": "legen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گذاشتن (به حالت خوابیده)",
+          "en": "to lay, to put"
+        },
+        "id_ref": "verb_legen"
+      },
+      {
+        "wort": "stellen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گذاشتن (ایستاده)",
+          "en": "to put"
+        },
+        "id_ref": "verb_stellen"
+      },
+      {
+        "wort": "spielen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بازی کردن",
+          "en": "to play"
+        },
+        "id_ref": "verb_spielen"
+      },
+      {
+        "wort": "das Salz",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نمک",
+          "en": "salt"
+        },
+        "id_ref": "nomen_salz"
+      },
+      {
+        "wort": "die Milch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شیر",
+          "en": "milk"
+        },
+        "id_ref": "nomen_milch"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

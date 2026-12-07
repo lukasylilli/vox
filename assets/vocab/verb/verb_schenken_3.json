@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_schenken_3",
+  "wort": "schenken",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "معاف کردن (از چیزی)",
+      "از (چیزی) گذشتن، صرف‌نظر کردن"
+    ],
+    "en": [
+      "to spare (sb sth)",
+      "to skip (sth)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈʃɛŋkn̩",
+  "anmerkung": "umgangssprachlich: sich etwas schenken = auf etwas verzichten",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Den Film schenke ich mir.",
+      "uebersetzung": {
+        "fa": "از این فیلم می‌گذرم.",
+        "en": "I'll skip the film."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "Den Film"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Lehrer hat der Klasse die Hausaufgaben geschenkt.",
+      "uebersetzung": {
+        "fa": "معلم کلاس را از تکلیف معاف کرد.",
+        "en": "The teacher let the class off the homework."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "der Klasse"
+        ],
+        "akkusativ": [
+          "die Hausaufgaben"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "verwandt mit einschenken (ریختن نوشیدنی)",
+    "en": "related to einschenken (to pour)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemandem etwas schenken (+ Dat + Akk)",
+        "bedeutung": "jemandem etwas ersparen",
+        "beispiel": "Diese Mühe kannst du dir schenken.",
+        "uebersetzung": {
+          "fa": "این زحمت را می‌توانی به خودت ندهی.",
+          "en": "You can spare yourself that trouble."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "schenken",
+      "praeteritum": "schenkte",
+      "partizip2": "geschenkt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "schenke",
+        "du": "schenkst",
+        "er_sie_es": "schenkt",
+        "wir": "schenken",
+        "ihr": "schenkt",
+        "sie_Sie": "schenken"
+      },
+      "praeteritum": {
+        "ich": "schenkte",
+        "du": "schenktest",
+        "er_sie_es": "schenkte",
+        "wir": "schenkten",
+        "ihr": "schenktet",
+        "sie_Sie": "schenkten"
+      },
+      "konjunktiv1": {
+        "ich": "schenke",
+        "du": "schenkest",
+        "er_sie_es": "schenke",
+        "wir": "schenken",
+        "ihr": "schenket",
+        "sie_Sie": "schenken"
+      },
+      "konjunktiv2": {
+        "ich": "schenkte",
+        "du": "schenktest",
+        "er_sie_es": "schenkte",
+        "wir": "schenkten",
+        "ihr": "schenktet",
+        "sie_Sie": "schenkten"
+      },
+      "imperativ": {
+        "du": "Schenke!",
+        "ihr": "Schenkt!",
+        "Sie": "Schenken Sie!"
+      }
+    },
+    "partizip1": "schenkend",
+    "nominalisierung": "das Schenken"
+  },
+  "wortnetz": {
+    "grundwort": "schenken",
+    "woerter": [
+      {
+        "wort": "verzichten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "صرف‌نظر کردن",
+          "en": "to do without"
+        },
+        "id_ref": "verb_verzichten"
+      },
+      {
+        "wort": "die Hausaufgabe",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تکلیف شب",
+          "en": "homework"
+        },
+        "id_ref": "nomen_hausaufgabe"
+      },
+      {
+        "wort": "sparen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پس‌انداز کردن",
+          "en": "to save"
+        },
+        "id_ref": "verb_sparen"
+      },
+      {
+        "wort": "unnötig",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "غیرضروری",
+          "en": "unnecessary"
+        },
+        "id_ref": "adjektiv_unnoetig"
+      },
+      {
+        "wort": "der Lehrer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "معلم",
+          "en": "teacher"
+        },
+        "id_ref": "nomen_lehrer"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

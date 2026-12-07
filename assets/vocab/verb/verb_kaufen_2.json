@@ -1,0 +1,181 @@
+{
+  "schema": "3.0",
+  "id": "verb_kaufen_2",
+  "wort": "kaufen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "رشوه دادن (به کسی)",
+      "خریدن (کسی با پول)"
+    ],
+    "en": [
+      "to bribe",
+      "to buy (sb off)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Recht",
+    "Wirtschaft"
+  ],
+  "ipa": "ˈkaʊ̯fn̩",
+  "anmerkung": "umgangssprachlich",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Man kann ihn nicht kaufen.",
+      "uebersetzung": {
+        "fa": "نمی‌شود با پول او را خرید.",
+        "en": "You can't buy him."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Spieler soll den Schiedsrichter gekauft haben.",
+      "uebersetzung": {
+        "fa": "گفته می‌شود آن بازیکن به داور رشوه داده است.",
+        "en": "The player is said to have bribed the referee."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Schiedsrichter"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden kaufen (+ Akk)",
+        "bedeutung": "jemanden bestechen",
+        "beispiel": "Die Zeugen wurden gekauft.",
+        "uebersetzung": {
+          "fa": "به شاهدان رشوه داده شد.",
+          "en": "The witnesses were bribed."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "kaufen",
+      "praeteritum": "kaufte",
+      "partizip2": "gekauft"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "kaufe",
+        "du": "kaufst",
+        "er_sie_es": "kauft",
+        "wir": "kaufen",
+        "ihr": "kauft",
+        "sie_Sie": "kaufen"
+      },
+      "praeteritum": {
+        "ich": "kaufte",
+        "du": "kauftest",
+        "er_sie_es": "kaufte",
+        "wir": "kauften",
+        "ihr": "kauftet",
+        "sie_Sie": "kauften"
+      },
+      "konjunktiv1": {
+        "ich": "kaufe",
+        "du": "kaufest",
+        "er_sie_es": "kaufe",
+        "wir": "kaufen",
+        "ihr": "kaufet",
+        "sie_Sie": "kaufen"
+      },
+      "konjunktiv2": {
+        "ich": "kaufte",
+        "du": "kauftest",
+        "er_sie_es": "kaufte",
+        "wir": "kauften",
+        "ihr": "kauftet",
+        "sie_Sie": "kauften"
+      },
+      "imperativ": {
+        "du": "Kauf!",
+        "ihr": "Kauft!",
+        "Sie": "Kaufen Sie!"
+      }
+    },
+    "partizip1": "kaufend",
+    "nominalisierung": "der Kauf"
+  },
+  "wortnetz": {
+    "grundwort": "kaufen",
+    "woerter": [
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "die Korruption",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "فساد مالی",
+          "en": "corruption"
+        },
+        "id_ref": "nomen_korruption"
+      },
+      {
+        "wort": "der Skandal",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رسوایی",
+          "en": "scandal"
+        },
+        "id_ref": "nomen_skandal"
+      },
+      {
+        "wort": "der Zeuge",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شاهد",
+          "en": "witness"
+        },
+        "id_ref": "nomen_zeuge"
+      },
+      {
+        "wort": "bezahlen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پرداختن، پول دادن",
+          "en": "to pay"
+        },
+        "id_ref": "verb_bezahlen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

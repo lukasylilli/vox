@@ -1,0 +1,181 @@
+{
+  "schema": "3.0",
+  "id": "verb_geben_6",
+  "wort": "geben",
+  "homograph": "6",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "شدن (حاصل)",
+      "نتیجه دادن"
+    ],
+    "en": [
+      "to make (as a result)",
+      "to equal"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Mathematik",
+    "Alltag"
+  ],
+  "ipa": "ˈɡeːbn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Drei plus vier gibt sieben.",
+      "uebersetzung": {
+        "fa": "سه به‌علاوه‌ی چهار می‌شود هفت.",
+        "en": "Three plus four makes seven."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sieben"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Wenn man Blau und Gelb mischt, gibt das Grün.",
+      "uebersetzung": {
+        "fa": "اگر آبی و زرد را مخلوط کنی، سبز می‌شود.",
+        "en": "If you mix blue and yellow, you get green."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Grün"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas geben (+ Akk)",
+        "bedeutung": "als Ergebnis haben",
+        "beispiel": "Zwei mal fünf gibt zehn.",
+        "uebersetzung": {
+          "fa": "دو ضرب در پنج می‌شود ده.",
+          "en": "Two times five makes ten."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "geben",
+      "praeteritum": "gab",
+      "partizip2": "gegeben"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gebe",
+        "du": "gibst",
+        "er_sie_es": "gibt",
+        "wir": "geben",
+        "ihr": "gebt",
+        "sie_Sie": "geben"
+      },
+      "praeteritum": {
+        "ich": "gab",
+        "du": "gabst",
+        "er_sie_es": "gab",
+        "wir": "gaben",
+        "ihr": "gabt",
+        "sie_Sie": "gaben"
+      },
+      "konjunktiv1": {
+        "ich": "gebe",
+        "du": "gebest",
+        "er_sie_es": "gebe",
+        "wir": "geben",
+        "ihr": "gebet",
+        "sie_Sie": "geben"
+      },
+      "konjunktiv2": {
+        "ich": "gäbe",
+        "du": "gäbest",
+        "er_sie_es": "gäbe",
+        "wir": "gäben",
+        "ihr": "gäbet",
+        "sie_Sie": "gäben"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "gebend",
+    "nominalisierung": "das Geben"
+  },
+  "wortnetz": {
+    "grundwort": "geben",
+    "woerter": [
+      {
+        "wort": "das Ergebnis",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نتیجه",
+          "en": "result"
+        },
+        "id_ref": "nomen_ergebnis"
+      },
+      {
+        "wort": "rechnen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "حساب کردن",
+          "en": "to calculate"
+        },
+        "id_ref": "verb_rechnen"
+      },
+      {
+        "wort": "die Zahl",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "عدد",
+          "en": "number"
+        },
+        "id_ref": "nomen_zahl"
+      },
+      {
+        "wort": "mischen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مخلوط کردن",
+          "en": "to mix"
+        },
+        "id_ref": "verb_mischen"
+      },
+      {
+        "wort": "die Summe",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مجموع",
+          "en": "sum"
+        },
+        "id_ref": "nomen_summe"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

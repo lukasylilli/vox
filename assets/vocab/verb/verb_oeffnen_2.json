@@ -1,0 +1,188 @@
+{
+  "schema": "3.0",
+  "id": "verb_oeffnen_2",
+  "wort": "öffnen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "باز شدن",
+      "(دل) باز کردن، درد دل کردن"
+    ],
+    "en": [
+      "to open (up)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Alltag",
+    "Gefühle"
+  ],
+  "ipa": "ˈœfnən",
+  "anmerkung": "meist reflexiv: sich öffnen; «sich jemandem öffnen» gehoben",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Tür öffnet sich automatisch.",
+      "uebersetzung": {
+        "fa": "در خودکار باز می‌شود.",
+        "en": "The door opens automatically."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Erst nach Monaten hat sie sich ihrer Therapeutin geöffnet.",
+      "uebersetzung": {
+        "fa": "او تازه پس از چند ماه با درمانگرش درد دل کرد.",
+        "en": "Only after months did she open up to her therapist."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihrer Therapeutin"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "verwandt mit offen (باز)",
+    "en": "related to offen (open)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich öffnen",
+        "bedeutung": "offen werden",
+        "beispiel": "Im Frühling öffnen sich die Blüten.",
+        "uebersetzung": {
+          "fa": "در بهار شکوفه‌ها باز می‌شوند.",
+          "en": "In spring the blossoms open."
+        }
+      },
+      {
+        "muster": "sich jemandem öffnen (+ Dat)",
+        "bedeutung": "jemandem seine Gefühle zeigen",
+        "beispiel": "Er öffnet sich nur seiner Schwester.",
+        "uebersetzung": {
+          "fa": "او فقط با خواهرش درد دل می‌کند.",
+          "en": "He only opens up to his sister."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "öffnen",
+      "praeteritum": "öffnete",
+      "partizip2": "geöffnet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "öffne",
+        "du": "öffnest",
+        "er_sie_es": "öffnet",
+        "wir": "öffnen",
+        "ihr": "öffnet",
+        "sie_Sie": "öffnen"
+      },
+      "praeteritum": {
+        "ich": "öffnete",
+        "du": "öffnetest",
+        "er_sie_es": "öffnete",
+        "wir": "öffneten",
+        "ihr": "öffnetet",
+        "sie_Sie": "öffneten"
+      },
+      "konjunktiv1": {
+        "ich": "öffne",
+        "du": "öffnest",
+        "er_sie_es": "öffne",
+        "wir": "öffnen",
+        "ihr": "öffnet",
+        "sie_Sie": "öffnen"
+      },
+      "konjunktiv2": {
+        "ich": "öffnete",
+        "du": "öffnetest",
+        "er_sie_es": "öffnete",
+        "wir": "öffneten",
+        "ihr": "öffnetet",
+        "sie_Sie": "öffneten"
+      },
+      "imperativ": {
+        "du": "Öffne!",
+        "ihr": "Öffnet!",
+        "Sie": "Öffnen Sie!"
+      }
+    },
+    "partizip1": "öffnend",
+    "nominalisierung": "das Öffnen",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": "offen",
+    "woerter": [
+      {
+        "wort": "offen",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "باز",
+          "en": "open"
+        },
+        "id_ref": "adjektiv_offen"
+      },
+      {
+        "wort": "schließen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بستن",
+          "en": "to close"
+        },
+        "id_ref": "verb_schliessen"
+      },
+      {
+        "wort": "die Blume",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گل",
+          "en": "flower"
+        },
+        "id_ref": "nomen_blume"
+      },
+      {
+        "wort": "das Fenster",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پنجره",
+          "en": "window"
+        },
+        "id_ref": "nomen_fenster"
+      },
+      {
+        "wort": "das Vertrauen",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اعتماد",
+          "en": "trust"
+        },
+        "id_ref": "nomen_vertrauen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
