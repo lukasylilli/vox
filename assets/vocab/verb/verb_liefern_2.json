@@ -1,0 +1,181 @@
+{
+  "schema": "3.0",
+  "id": "verb_liefern_2",
+  "wort": "liefern",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تولید کردن",
+      "(محصولی) دادن"
+    ],
+    "en": [
+      "to produce",
+      "to yield"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Natur",
+    "Technik"
+  ],
+  "ipa": "ˈliːfɐn",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Bienen liefern Honig.",
+      "uebersetzung": {
+        "fa": "زنبورها عسل تولید می‌کنند.",
+        "en": "Bees produce honey."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Honig"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Solaranlage liefert genug Energie für das ganze Haus.",
+      "uebersetzung": {
+        "fa": "پنل‌های خورشیدی برای کل خانه انرژی کافی تولید می‌کنند.",
+        "en": "The solar system produces enough energy for the whole house."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "genug Energie"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas liefern (+ Akk)",
+        "bedeutung": "hervorbringen, erzeugen",
+        "beispiel": "Die Kühe liefern gute Milch.",
+        "uebersetzung": {
+          "fa": "گاوها شیر خوبی می‌دهند.",
+          "en": "The cows give good milk."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "liefern",
+      "praeteritum": "lieferte",
+      "partizip2": "geliefert"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "liefere",
+        "du": "lieferst",
+        "er_sie_es": "liefert",
+        "wir": "liefern",
+        "ihr": "liefert",
+        "sie_Sie": "liefern"
+      },
+      "praeteritum": {
+        "ich": "lieferte",
+        "du": "liefertest",
+        "er_sie_es": "lieferte",
+        "wir": "lieferten",
+        "ihr": "liefertet",
+        "sie_Sie": "lieferten"
+      },
+      "konjunktiv1": {
+        "ich": "liefere",
+        "du": "lieferest",
+        "er_sie_es": "liefere",
+        "wir": "liefern",
+        "ihr": "lieferet",
+        "sie_Sie": "liefern"
+      },
+      "konjunktiv2": {
+        "ich": "lieferte",
+        "du": "liefertest",
+        "er_sie_es": "lieferte",
+        "wir": "lieferten",
+        "ihr": "liefertet",
+        "sie_Sie": "lieferten"
+      },
+      "imperativ": {
+        "du": "Liefere!",
+        "ihr": "Liefert!",
+        "Sie": "Liefern Sie!"
+      }
+    },
+    "partizip1": "liefernd",
+    "nominalisierung": "die Lieferung"
+  },
+  "wortnetz": {
+    "grundwort": "liefern",
+    "woerter": [
+      {
+        "wort": "der Honig",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "عسل",
+          "en": "honey"
+        },
+        "id_ref": "nomen_honig"
+      },
+      {
+        "wort": "die Biene",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "زنبور عسل",
+          "en": "bee"
+        },
+        "id_ref": "nomen_biene"
+      },
+      {
+        "wort": "die Energie",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انرژی",
+          "en": "energy"
+        },
+        "id_ref": "nomen_energie"
+      },
+      {
+        "wort": "die Milch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شیر",
+          "en": "milk"
+        },
+        "id_ref": "nomen_milch"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

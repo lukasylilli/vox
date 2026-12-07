@@ -1,0 +1,186 @@
+{
+  "schema": "3.0",
+  "id": "verb_borgen_2",
+  "wort": "borgen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "قرض گرفتن"
+    ],
+    "en": [
+      "to borrow"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Alltag",
+    "Geld"
+  ],
+  "ipa": "ˈbɔʁɡn̩",
+  "anmerkung": "oft: sich (Dat) etwas (bei/von jemandem) borgen",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich borge mir dein Fahrrad.",
+      "uebersetzung": {
+        "fa": "دوچرخه‌ات را قرض می‌گیرم.",
+        "en": "I'll borrow your bike."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "dein Fahrrad"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Für die Hochzeit hat er sich einen Anzug von seinem Bruder geborgt.",
+      "uebersetzung": {
+        "fa": "برای عروسی یک کت‌وشلوار از برادرش قرض گرفت.",
+        "en": "For the wedding he borrowed a suit from his brother."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "sich"
+        ],
+        "akkusativ": [
+          "einen Anzug"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich (Dat) etwas borgen (+ Akk)",
+        "bedeutung": "sich etwas leihen",
+        "beispiel": "Kann ich mir 10 Euro von dir borgen?",
+        "uebersetzung": {
+          "fa": "می‌توانم ۱۰ یورو از تو قرض بگیرم؟",
+          "en": "Can I borrow 10 euros from you?"
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "borgen",
+      "praeteritum": "borgte",
+      "partizip2": "geborgt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "borge",
+        "du": "borgst",
+        "er_sie_es": "borgt",
+        "wir": "borgen",
+        "ihr": "borgt",
+        "sie_Sie": "borgen"
+      },
+      "praeteritum": {
+        "ich": "borgte",
+        "du": "borgtest",
+        "er_sie_es": "borgte",
+        "wir": "borgten",
+        "ihr": "borgtet",
+        "sie_Sie": "borgten"
+      },
+      "konjunktiv1": {
+        "ich": "borge",
+        "du": "borgest",
+        "er_sie_es": "borge",
+        "wir": "borgen",
+        "ihr": "borget",
+        "sie_Sie": "borgen"
+      },
+      "konjunktiv2": {
+        "ich": "borgte",
+        "du": "borgtest",
+        "er_sie_es": "borgte",
+        "wir": "borgten",
+        "ihr": "borgtet",
+        "sie_Sie": "borgten"
+      },
+      "imperativ": {
+        "du": "Borge!",
+        "ihr": "Borgt!",
+        "Sie": "Borgen Sie!"
+      }
+    },
+    "partizip1": "borgend",
+    "nominalisierung": "das Borgen",
+    "reflexivpronomen_kasus": "dativ"
+  },
+  "wortnetz": {
+    "grundwort": "borgen",
+    "woerter": [
+      {
+        "wort": "ausleihen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قرض دادن",
+          "en": "to lend"
+        },
+        "id_ref": "verb_ausleihen"
+      },
+      {
+        "wort": "zurückgeben",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پس دادن، برگرداندن",
+          "en": "to give back"
+        },
+        "id_ref": "verb_zurueckgeben"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

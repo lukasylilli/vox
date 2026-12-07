@@ -1,0 +1,185 @@
+{
+  "schema": "3.0",
+  "id": "verb_entziehen_2",
+  "wort": "entziehen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "شانه خالی کردن (از)",
+      "گریختن (از)"
+    ],
+    "en": [
+      "to evade",
+      "to shirk"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Arbeit",
+    "Recht"
+  ],
+  "ipa": "ɛntˈt͡siːən",
+  "anmerkung": "sich einer Sache entziehen; teils gehoben",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Er entzieht sich seiner Verantwortung.",
+      "uebersetzung": {
+        "fa": "او از مسئولیتش شانه خالی می‌کند.",
+        "en": "He is shirking his responsibility."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "seiner Verantwortung"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Verdächtige konnte sich der Festnahme durch Flucht entziehen.",
+      "uebersetzung": {
+        "fa": "مظنون با فرار از دستگیری گریخت.",
+        "en": "The suspect evaded arrest by fleeing."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "der Festnahme"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ent- (جدایی) + ziehen (کشیدن)",
+    "en": "ent- (away) + ziehen (to pull)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich einer Sache entziehen (+ Dat)",
+        "bedeutung": "sich zurückziehen; einer Pflicht nicht nachkommen",
+        "beispiel": "Sie entzog sich jeder Diskussion.",
+        "uebersetzung": {
+          "fa": "او از هر بحثی طفره رفت.",
+          "en": "She avoided any discussion."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "entziehen",
+      "praeteritum": "entzog",
+      "partizip2": "entzogen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "entziehe",
+        "du": "entziehst",
+        "er_sie_es": "entzieht",
+        "wir": "entziehen",
+        "ihr": "entzieht",
+        "sie_Sie": "entziehen"
+      },
+      "praeteritum": {
+        "ich": "entzog",
+        "du": "entzogst",
+        "er_sie_es": "entzog",
+        "wir": "entzogen",
+        "ihr": "entzogt",
+        "sie_Sie": "entzogen"
+      },
+      "konjunktiv1": {
+        "ich": "entziehe",
+        "du": "entziehest",
+        "er_sie_es": "entziehe",
+        "wir": "entziehen",
+        "ihr": "entziehet",
+        "sie_Sie": "entziehen"
+      },
+      "konjunktiv2": {
+        "ich": "entzöge",
+        "du": "entzögest",
+        "er_sie_es": "entzöge",
+        "wir": "entzögen",
+        "ihr": "entzöget",
+        "sie_Sie": "entzögen"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "entziehend",
+    "nominalisierung": "der Entzug",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": "ziehen",
+    "woerter": [
+      {
+        "wort": "die Verantwortung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مسئولیت",
+          "en": "responsibility"
+        },
+        "id_ref": "nomen_verantwortung"
+      },
+      {
+        "wort": "das Risiko",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ریسک؛ خطر",
+          "en": "risk"
+        },
+        "id_ref": "nomen_risiko"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

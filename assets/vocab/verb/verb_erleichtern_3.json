@@ -1,0 +1,185 @@
+{
+  "schema": "3.0",
+  "id": "verb_erleichtern_3",
+  "wort": "erleichtern",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(پول کسی را) زدن",
+      "جیب (کسی را) خالی کردن"
+    ],
+    "en": [
+      "to relieve (sb of their money)"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Geld"
+  ],
+  "ipa": "ɛɐ̯ˈlaɪ̯çtɐn",
+  "anmerkung": "umgangssprachlich, scherzhaft: jemanden um etwas erleichtern",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Beim Kartenspiel hat er mich um 20 Euro erleichtert.",
+      "uebersetzung": {
+        "fa": "در بازی ورق ۲۰ یورو از جیبم زد.",
+        "en": "He relieved me of 20 euros at cards."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Ein Taschendieb hat den Touristen im Gedränge um seine Brieftasche erleichtert.",
+      "uebersetzung": {
+        "fa": "جیب‌بری در شلوغی کیف پول گردشگر را زد.",
+        "en": "A pickpocket relieved the tourist of his wallet in the crowd."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Touristen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- + leicht (سبک/آسان) + -ern → آسان‌تر کردن",
+    "en": "er- + leicht (light/easy) + -ern → to make easier"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden um + Akk erleichtern",
+        "bedeutung": "jemandem Geld o. Ä. abnehmen",
+        "beispiel": "Der Händler hat uns ganz schön um unser Geld erleichtert.",
+        "uebersetzung": {
+          "fa": "فروشنده حسابی پولمان را زد.",
+          "en": "The trader really fleeced us."
+        },
+        "frage_sache": "worum",
+        "frage_person": null,
+        "register": "umgangssprachlich"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "erleichtern",
+      "praeteritum": "erleichterte",
+      "partizip2": "erleichtert"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "erleichtere",
+        "du": "erleichterst",
+        "er_sie_es": "erleichtert",
+        "wir": "erleichtern",
+        "ihr": "erleichtert",
+        "sie_Sie": "erleichtern"
+      },
+      "praeteritum": {
+        "ich": "erleichterte",
+        "du": "erleichtertest",
+        "er_sie_es": "erleichterte",
+        "wir": "erleichterten",
+        "ihr": "erleichtertet",
+        "sie_Sie": "erleichterten"
+      },
+      "konjunktiv1": {
+        "ich": "erleichtere",
+        "du": "erleichterest",
+        "er_sie_es": "erleichtere",
+        "wir": "erleichtern",
+        "ihr": "erleichteret",
+        "sie_Sie": "erleichtern"
+      },
+      "konjunktiv2": {
+        "ich": "erleichterte",
+        "du": "erleichtertest",
+        "er_sie_es": "erleichterte",
+        "wir": "erleichterten",
+        "ihr": "erleichtertet",
+        "sie_Sie": "erleichterten"
+      },
+      "imperativ": {
+        "du": "Erleichtere!",
+        "ihr": "Erleichtert!",
+        "Sie": "Erleichtern Sie!"
+      }
+    },
+    "partizip1": "erleichternd",
+    "nominalisierung": "die Erleichterung"
+  },
+  "wortnetz": {
+    "grundwort": "leicht",
+    "woerter": [
+      {
+        "wort": "der Dieb",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دزد",
+          "en": "thief"
+        },
+        "id_ref": "nomen_dieb"
+      },
+      {
+        "wort": "die Brieftasche",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کیف پول (جیبی)",
+          "en": "wallet"
+        },
+        "id_ref": "nomen_brieftasche"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

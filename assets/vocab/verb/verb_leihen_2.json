@@ -1,0 +1,186 @@
+{
+  "schema": "3.0",
+  "id": "verb_leihen_2",
+  "wort": "leihen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "قرض گرفتن"
+    ],
+    "en": [
+      "to borrow"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Alltag",
+    "Geld"
+  ],
+  "ipa": "ˈlaɪ̯ən",
+  "anmerkung": "sich (Dat) etwas leihen; umgangssprachlich auch: einen Kredit aufnehmen",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich leihe mir ein Buch in der Bibliothek.",
+      "uebersetzung": {
+        "fa": "از کتابخانه یک کتاب قرض می‌گیرم.",
+        "en": "I'm borrowing a book from the library."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "ein Buch"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Für das Auto mussten sie sich Geld von der Bank leihen.",
+      "uebersetzung": {
+        "fa": "برای ماشین مجبور شدند از بانک پول قرض بگیرند.",
+        "en": "They had to borrow money from the bank for the car."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "sich"
+        ],
+        "akkusativ": [
+          "Geld"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich (Dat) etwas leihen (+ Akk)",
+        "bedeutung": "sich etwas vorübergehend erbitten",
+        "beispiel": "Kann ich mir deinen Schirm leihen?",
+        "uebersetzung": {
+          "fa": "می‌توانم چترت را قرض بگیرم؟",
+          "en": "Can I borrow your umbrella?"
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "leihen",
+      "praeteritum": "lieh",
+      "partizip2": "geliehen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "leihe",
+        "du": "leihst",
+        "er_sie_es": "leiht",
+        "wir": "leihen",
+        "ihr": "leiht",
+        "sie_Sie": "leihen"
+      },
+      "praeteritum": {
+        "ich": "lieh",
+        "du": "liehst",
+        "er_sie_es": "lieh",
+        "wir": "liehen",
+        "ihr": "lieht",
+        "sie_Sie": "liehen"
+      },
+      "konjunktiv1": {
+        "ich": "leihe",
+        "du": "leihest",
+        "er_sie_es": "leihe",
+        "wir": "leihen",
+        "ihr": "leihet",
+        "sie_Sie": "leihen"
+      },
+      "konjunktiv2": {
+        "ich": "liehe",
+        "du": "liehest",
+        "er_sie_es": "liehe",
+        "wir": "liehen",
+        "ihr": "liehet",
+        "sie_Sie": "liehen"
+      },
+      "imperativ": {
+        "du": "Leihe!",
+        "ihr": "Leiht!",
+        "Sie": "Leihen Sie!"
+      }
+    },
+    "partizip1": "leihend",
+    "nominalisierung": "das Leihen",
+    "reflexivpronomen_kasus": "dativ"
+  },
+  "wortnetz": {
+    "grundwort": "leihen",
+    "woerter": [
+      {
+        "wort": "ausleihen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قرض دادن",
+          "en": "to lend"
+        },
+        "id_ref": "verb_ausleihen"
+      },
+      {
+        "wort": "zurückgeben",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پس دادن، برگرداندن",
+          "en": "to give back"
+        },
+        "id_ref": "verb_zurueckgeben"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

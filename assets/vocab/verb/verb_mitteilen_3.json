@@ -1,0 +1,185 @@
+{
+  "schema": "3.0",
+  "id": "verb_mitteilen_3",
+  "wort": "mitteilen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "درد دل کردن",
+      "(از خود) گفتن"
+    ],
+    "en": [
+      "to open up",
+      "to confide (in)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Gefühle",
+    "Kommunikation"
+  ],
+  "ipa": "ˈmɪtˌtaɪ̯lən",
+  "anmerkung": "gehoben: sich jemandem mitteilen",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Sie möchte sich jemandem mitteilen.",
+      "uebersetzung": {
+        "fa": "او دلش می‌خواهد با کسی درد دل کند.",
+        "en": "She would like to confide in someone."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "jemandem"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach langer Zeit konnte er sich endlich seiner Schwester mitteilen.",
+      "uebersetzung": {
+        "fa": "پس از مدت‌ها بالاخره توانست با خواهرش درد دل کند.",
+        "en": "After a long time he could finally open up to his sister."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "seiner Schwester"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "mit- (با) + teilen (تقسیم/رساندن)",
+    "en": "mit- (with) + teilen (to share)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich jemandem mitteilen (+ Dat)",
+        "bedeutung": "sich im Gespräch anvertrauen",
+        "beispiel": "Er teilt sich nur seinen Freunden mit.",
+        "uebersetzung": {
+          "fa": "او فقط با دوستانش درد دل می‌کند.",
+          "en": "He only confides in his friends."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "mitteilen",
+      "praeteritum": "teilte mit",
+      "partizip2": "mitgeteilt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "teile mit",
+        "du": "teilst mit",
+        "er_sie_es": "teilt mit",
+        "wir": "teilen mit",
+        "ihr": "teilt mit",
+        "sie_Sie": "teilen mit"
+      },
+      "praeteritum": {
+        "ich": "teilte mit",
+        "du": "teiltest mit",
+        "er_sie_es": "teilte mit",
+        "wir": "teilten mit",
+        "ihr": "teiltet mit",
+        "sie_Sie": "teilten mit"
+      },
+      "konjunktiv1": {
+        "ich": "teile mit",
+        "du": "teilest mit",
+        "er_sie_es": "teile mit",
+        "wir": "teilen mit",
+        "ihr": "teilet mit",
+        "sie_Sie": "teilen mit"
+      },
+      "konjunktiv2": {
+        "ich": "teilte mit",
+        "du": "teiltest mit",
+        "er_sie_es": "teilte mit",
+        "wir": "teilten mit",
+        "ihr": "teiltet mit",
+        "sie_Sie": "teilten mit"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "mitteilend",
+    "nominalisierung": "die Mitteilung",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": "teilen",
+    "woerter": [
+      {
+        "wort": "das Vertrauen",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اعتماد",
+          "en": "trust"
+        },
+        "id_ref": "nomen_vertrauen"
+      },
+      {
+        "wort": "erzählen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تعریف کردن",
+          "en": "to tell"
+        },
+        "id_ref": "verb_erzaehlen"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
