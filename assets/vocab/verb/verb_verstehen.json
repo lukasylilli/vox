@@ -1,0 +1,188 @@
+{
+  "schema": "3.0",
+  "id": "verb_verstehen",
+  "wort": "verstehen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(صدا یا حرف را) واضح شنیدن، متوجه شدن"
+    ],
+    "en": [
+      "to hear (clearly)",
+      "to catch"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "fɛɐ̯ˈʃteːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Ich kann dich nicht verstehen, es ist zu laut.",
+      "uebersetzung": {
+        "fa": "نمی‌توانم صدایت را بشنوم، خیلی شلوغ است.",
+        "en": "I can't hear you, it's too loud."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "dich"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Der Lehrer sprach so leise, dass man ihn in der letzten Reihe kaum verstehen konnte.",
+      "uebersetzung": {
+        "fa": "معلم آن‌قدر آرام حرف می‌زد که در ردیف آخر صدایش به‌سختی شنیده می‌شد.",
+        "en": "The teacher spoke so quietly that you could hardly hear him in the back row."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "hören",
+      "uebersetzung": {
+        "fa": "شنیدن",
+        "en": "to hear"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + stehen (ایستادن)",
+    "en": "ver- + stehen (to stand)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "verstehen",
+      "praeteritum": "verstand",
+      "partizip2": "verstanden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verstehe",
+        "du": "verstehst",
+        "er_sie_es": "versteht",
+        "wir": "verstehen",
+        "ihr": "versteht",
+        "sie_Sie": "verstehen"
+      },
+      "praeteritum": {
+        "ich": "verstand",
+        "du": "verstandest",
+        "er_sie_es": "verstand",
+        "wir": "verstanden",
+        "ihr": "verstandet",
+        "sie_Sie": "verstanden"
+      },
+      "konjunktiv1": {
+        "ich": "verstehe",
+        "du": "verstehest",
+        "er_sie_es": "verstehe",
+        "wir": "verstehen",
+        "ihr": "verstehet",
+        "sie_Sie": "verstehen"
+      },
+      "konjunktiv2": {
+        "ich": "verstände",
+        "du": "verständest",
+        "er_sie_es": "verstände",
+        "wir": "verständen",
+        "ihr": "verständet",
+        "sie_Sie": "verständen"
+      },
+      "imperativ": {
+        "du": "Versteh!",
+        "ihr": "Versteht!",
+        "Sie": "Verstehen Sie!"
+      }
+    },
+    "partizip1": "verstehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "stehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "hören",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شنیدن",
+          "en": "to hear"
+        },
+        "id_ref": "verb_hoeren"
+      },
+      {
+        "wort": "laut",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بلند (صدا)",
+          "en": "loud"
+        },
+        "id_ref": "adjektiv_laut"
+      },
+      {
+        "wort": "klar",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "روشن، واضح",
+          "en": "clear"
+        },
+        "id_ref": "adjektiv_klar"
+      },
+      {
+        "wort": "die Musik",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "موسیقی؛ موزیک",
+          "en": "music"
+        },
+        "id_ref": "nomen_musik"
+      },
+      {
+        "wort": "die Frage",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سؤال",
+          "en": "question"
+        },
+        "id_ref": "nomen_frage"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

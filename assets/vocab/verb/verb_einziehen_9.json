@@ -1,0 +1,185 @@
+{
+  "schema": "3.0",
+  "id": "verb_einziehen_9",
+  "wort": "einziehen",
+  "homograph": "9",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(از گردش) خارج کردن، باطل کردن",
+      "(پُست شغلی را) حذف کردن"
+    ],
+    "en": [
+      "to withdraw (from circulation)",
+      "to abolish (a post)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Geld",
+    "Arbeit"
+  ],
+  "ipa": "ˈaɪ̯nˌtsiːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die alten Geldscheine werden eingezogen.",
+      "uebersetzung": {
+        "fa": "اسکناس‌های قدیمی از گردش خارج می‌شوند.",
+        "en": "The old banknotes are being withdrawn."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Um Geld zu sparen, zog die Firma drei Stellen in der Verwaltung ein.",
+      "uebersetzung": {
+        "fa": "شرکت برای صرفه‌جویی، سه پست اداری را حذف کرد.",
+        "en": "To save money, the company abolished three posts in administration."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "drei Stellen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "streichen",
+      "uebersetzung": {
+        "fa": "حذف کردن",
+        "en": "to cut"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (به درون) + ziehen (کشیدن، نقل مکان کردن)",
+    "en": "ein- (in) + ziehen (to pull, to move)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "einziehen",
+      "praeteritum": "zog ein",
+      "partizip2": "eingezogen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "ziehe ein",
+        "du": "ziehst ein",
+        "er_sie_es": "zieht ein",
+        "wir": "ziehen ein",
+        "ihr": "zieht ein",
+        "sie_Sie": "ziehen ein"
+      },
+      "praeteritum": {
+        "ich": "zog ein",
+        "du": "zogst ein",
+        "er_sie_es": "zog ein",
+        "wir": "zogen ein",
+        "ihr": "zogt ein",
+        "sie_Sie": "zogen ein"
+      },
+      "konjunktiv1": {
+        "ich": "ziehe ein",
+        "du": "ziehest ein",
+        "er_sie_es": "ziehe ein",
+        "wir": "ziehen ein",
+        "ihr": "ziehet ein",
+        "sie_Sie": "ziehen ein"
+      },
+      "konjunktiv2": {
+        "ich": "zöge ein",
+        "du": "zögest ein",
+        "er_sie_es": "zöge ein",
+        "wir": "zögen ein",
+        "ihr": "zöget ein",
+        "sie_Sie": "zögen ein"
+      },
+      "imperativ": {
+        "du": "Zieh ein!",
+        "ihr": "Zieht ein!",
+        "Sie": "Ziehen Sie ein!"
+      }
+    },
+    "partizip1": "einziehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "ziehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Geldschein",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اسکناس",
+          "en": "banknote"
+        },
+        "id_ref": "nomen_geldschein"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "die Firma",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شرکت",
+          "en": "company"
+        },
+        "id_ref": "nomen_firma"
+      },
+      {
+        "wort": "das Konto",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "حساب بانکی",
+          "en": "account"
+        },
+        "id_ref": "nomen_konto"
+      },
+      {
+        "wort": "das Ende",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پایان",
+          "en": "end"
+        },
+        "id_ref": "nomen_ende"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

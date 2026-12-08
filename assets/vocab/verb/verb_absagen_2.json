@@ -1,0 +1,197 @@
+{
+  "schema": "3.0",
+  "id": "verb_absagen_2",
+  "wort": "absagen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به کسی) خبر دادن که قرار به هم خورده است، (دعوت یا درخواست کسی را) رد کردن"
+    ],
+    "en": [
+      "to tell (someone) it's off",
+      "to turn (someone) down"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit",
+    "Kommunikation"
+  ],
+  "ipa": "ˈapˌzaːɡn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich muss dir leider absagen.",
+      "uebersetzung": {
+        "fa": "متأسفانه باید قرارمان را به هم بزنم.",
+        "en": "I'm afraid I have to cancel on you."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dir"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Firma hat mir abgesagt, weil sie jemanden mit mehr Erfahrung gesucht hat.",
+      "uebersetzung": {
+        "fa": "شرکت به من جواب رد داد، چون دنبال کسی با تجربه‌ی بیشتر بود.",
+        "en": "The company turned me down because they were looking for someone with more experience."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "ablehnen",
+      "uebersetzung": {
+        "fa": "رد کردن",
+        "en": "to decline"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "zusagen",
+      "uebersetzung": {
+        "fa": "قبول کردن",
+        "en": "to accept"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (لغو، دور) + sagen (گفتن)",
+    "en": "ab- (off) + sagen (to say)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "absagen",
+      "praeteritum": "sagte ab",
+      "partizip2": "abgesagt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "sage ab",
+        "du": "sagst ab",
+        "er_sie_es": "sagt ab",
+        "wir": "sagen ab",
+        "ihr": "sagt ab",
+        "sie_Sie": "sagen ab"
+      },
+      "praeteritum": {
+        "ich": "sagte ab",
+        "du": "sagtest ab",
+        "er_sie_es": "sagte ab",
+        "wir": "sagten ab",
+        "ihr": "sagtet ab",
+        "sie_Sie": "sagten ab"
+      },
+      "konjunktiv1": {
+        "ich": "sage ab",
+        "du": "sagest ab",
+        "er_sie_es": "sage ab",
+        "wir": "sagen ab",
+        "ihr": "saget ab",
+        "sie_Sie": "sagen ab"
+      },
+      "konjunktiv2": {
+        "ich": "sagte ab",
+        "du": "sagtest ab",
+        "er_sie_es": "sagte ab",
+        "wir": "sagten ab",
+        "ihr": "sagtet ab",
+        "sie_Sie": "sagten ab"
+      },
+      "imperativ": {
+        "du": "Sage ab!",
+        "ihr": "Sagt ab!",
+        "Sie": "Sagen Sie ab!"
+      }
+    },
+    "partizip1": "absagend",
+    "nominalisierung": "die Absage",
+    "praefix": {
+      "praefix": "ab",
+      "grundverb": "sagen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Einladung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دعوت",
+          "en": "invitation"
+        },
+        "id_ref": "nomen_einladung"
+      },
+      {
+        "wort": "einladen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دعوت کردن",
+          "en": "to invite"
+        },
+        "id_ref": "verb_einladen"
+      },
+      {
+        "wort": "die Firma",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شرکت",
+          "en": "company"
+        },
+        "id_ref": "nomen_firma"
+      },
+      {
+        "wort": "der Termin",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "وقت (ملاقات)",
+          "en": "appointment"
+        },
+        "id_ref": "nomen_termin"
+      },
+      {
+        "wort": "freundlich",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مهربان، خوش‌برخورد",
+          "en": "friendly"
+        },
+        "id_ref": "adjektiv_freundlich"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

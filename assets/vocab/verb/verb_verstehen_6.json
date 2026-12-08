@@ -1,0 +1,201 @@
+{
+  "schema": "3.0",
+  "id": "verb_verstehen_6",
+  "wort": "verstehen",
+  "homograph": "6",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(با بی‌میلی) حاضر شدن به (کاری)"
+    ],
+    "en": [
+      "to bring oneself (to do)",
+      "to agree (reluctantly)"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "fɛɐ̯ˈʃteːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": "veraltend",
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er verstand sich zu einer Entschuldigung.",
+      "uebersetzung": {
+        "fa": "او بالاخره حاضر شد عذرخواهی کند.",
+        "en": "He brought himself to apologize."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach langen Verhandlungen verstand sich die Firma schließlich dazu, den Schaden zu ersetzen.",
+      "uebersetzung": {
+        "fa": "بعد از مذاکرات طولانی، شرکت بالاخره حاضر شد خسارت را جبران کند.",
+        "en": "After long negotiations the company finally agreed to compensate for the damage."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich bereit erklären",
+      "uebersetzung": {
+        "fa": "اعلام آمادگی کردن",
+        "en": "to agree"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + stehen (ایستادن)",
+    "en": "ver- + stehen (to stand)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich zu + Dat verstehen",
+        "bedeutung": "sich widerwillig zu etwas bereit finden",
+        "beispiel": "Sie verstand sich zu einem Kompromiss.",
+        "uebersetzung": {
+          "fa": "او حاضر به سازش شد.",
+          "en": "She agreed to a compromise."
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "verstehen",
+      "praeteritum": "verstand",
+      "partizip2": "verstanden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verstehe",
+        "du": "verstehst",
+        "er_sie_es": "versteht",
+        "wir": "verstehen",
+        "ihr": "versteht",
+        "sie_Sie": "verstehen"
+      },
+      "praeteritum": {
+        "ich": "verstand",
+        "du": "verstandest",
+        "er_sie_es": "verstand",
+        "wir": "verstanden",
+        "ihr": "verstandet",
+        "sie_Sie": "verstanden"
+      },
+      "konjunktiv1": {
+        "ich": "verstehe",
+        "du": "verstehest",
+        "er_sie_es": "verstehe",
+        "wir": "verstehen",
+        "ihr": "verstehet",
+        "sie_Sie": "verstehen"
+      },
+      "konjunktiv2": {
+        "ich": "verstände",
+        "du": "verständest",
+        "er_sie_es": "verstände",
+        "wir": "verständen",
+        "ihr": "verständet",
+        "sie_Sie": "verständen"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "verstehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "stehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Streit",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دعوا؛ اختلاف",
+          "en": "argument; quarrel; dispute"
+        },
+        "id_ref": "nomen_streit"
+      },
+      {
+        "wort": "der Vertrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "id_ref": "nomen_vertrag"
+      },
+      {
+        "wort": "die Firma",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شرکت",
+          "en": "company"
+        },
+        "id_ref": "nomen_firma"
+      },
+      {
+        "wort": "der Mut",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شجاعت",
+          "en": "courage"
+        },
+        "id_ref": "nomen_mut"
+      },
+      {
+        "wort": "das Ende",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پایان",
+          "en": "end"
+        },
+        "id_ref": "nomen_ende"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

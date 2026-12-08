@@ -1,0 +1,199 @@
+{
+  "schema": "3.0",
+  "id": "verb_einziehen_8",
+  "wort": "einziehen",
+  "homograph": "8",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(پول، مالیات) دریافت کردن، وصول کردن",
+      "(اموال) مصادره کردن"
+    ],
+    "en": [
+      "to collect (money, taxes)",
+      "to confiscate"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Geld",
+    "Recht"
+  ],
+  "ipa": "ˈaɪ̯nˌtsiːən",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Bank zieht die Miete jeden Monat ein.",
+      "uebersetzung": {
+        "fa": "بانک اجاره را هر ماه برداشت می‌کند.",
+        "en": "The bank collects the rent every month."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Miete"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Das Gericht ordnete an, das Vermögen des Betrügers einzuziehen.",
+      "uebersetzung": {
+        "fa": "دادگاه دستور داد اموال کلاه‌بردار مصادره شود.",
+        "en": "The court ordered the fraudster's assets to be confiscated."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Vermögen des Betrügers"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "kassieren",
+      "uebersetzung": {
+        "fa": "وصول کردن",
+        "en": "to collect"
+      }
+    },
+    {
+      "wort": "beschlagnahmen",
+      "uebersetzung": {
+        "fa": "مصادره کردن",
+        "en": "to confiscate"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (به درون) + ziehen (کشیدن، نقل مکان کردن)",
+    "en": "ein- (in) + ziehen (to pull, to move)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "einziehen",
+      "praeteritum": "zog ein",
+      "partizip2": "eingezogen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "ziehe ein",
+        "du": "ziehst ein",
+        "er_sie_es": "zieht ein",
+        "wir": "ziehen ein",
+        "ihr": "zieht ein",
+        "sie_Sie": "ziehen ein"
+      },
+      "praeteritum": {
+        "ich": "zog ein",
+        "du": "zogst ein",
+        "er_sie_es": "zog ein",
+        "wir": "zogen ein",
+        "ihr": "zogt ein",
+        "sie_Sie": "zogen ein"
+      },
+      "konjunktiv1": {
+        "ich": "ziehe ein",
+        "du": "ziehest ein",
+        "er_sie_es": "ziehe ein",
+        "wir": "ziehen ein",
+        "ihr": "ziehet ein",
+        "sie_Sie": "ziehen ein"
+      },
+      "konjunktiv2": {
+        "ich": "zöge ein",
+        "du": "zögest ein",
+        "er_sie_es": "zöge ein",
+        "wir": "zögen ein",
+        "ihr": "zöget ein",
+        "sie_Sie": "zögen ein"
+      },
+      "imperativ": {
+        "du": "Zieh ein!",
+        "ihr": "Zieht ein!",
+        "Sie": "Ziehen Sie ein!"
+      }
+    },
+    "partizip1": "einziehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "ziehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Finanzamt",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اداره‌ی مالیات",
+          "en": "tax office"
+        },
+        "id_ref": "nomen_finanzamt"
+      },
+      {
+        "wort": "das Konto",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "حساب بانکی",
+          "en": "account"
+        },
+        "id_ref": "nomen_konto"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "die Polizei",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پلیس",
+          "en": "police"
+        },
+        "id_ref": "nomen_polizei"
+      },
+      {
+        "wort": "der Vertrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "id_ref": "nomen_vertrag"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,199 @@
+{
+  "schema": "3.0",
+  "id": "verb_abschliessen_6",
+  "wort": "abschließen",
+  "homograph": "6",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(قرارداد، بیمه) بستن، منعقد کردن"
+    ],
+    "en": [
+      "to conclude, to sign (a contract)",
+      "to take out (insurance)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit",
+    "Recht"
+  ],
+  "ipa": "ˈapˌʃliːsn̩",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir schließen einen Vertrag ab.",
+      "uebersetzung": {
+        "fa": "یک قرارداد می‌بندیم.",
+        "en": "We're signing a contract."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen Vertrag"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Vor der Reise sollten Sie eine Krankenversicherung abschließen, die auch im Ausland gilt.",
+      "uebersetzung": {
+        "fa": "قبل از سفر بهتر است بیمه‌ی درمانی‌ای بگیرید که در خارج هم معتبر باشد.",
+        "en": "Before the trip you should take out health insurance that is also valid abroad."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine Krankenversicherung"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "vereinbaren",
+      "uebersetzung": {
+        "fa": "توافق کردن",
+        "en": "to agree"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "kündigen",
+      "uebersetzung": {
+        "fa": "فسخ کردن",
+        "en": "to cancel"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (جدا، پایان) + schließen (بستن)",
+    "en": "ab- (off, finally) + schließen (to close)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "abschließen",
+      "praeteritum": "schloss ab",
+      "partizip2": "abgeschlossen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "schließe ab",
+        "du": "schließt ab",
+        "er_sie_es": "schließt ab",
+        "wir": "schließen ab",
+        "ihr": "schließt ab",
+        "sie_Sie": "schließen ab"
+      },
+      "praeteritum": {
+        "ich": "schloss ab",
+        "du": "schlossest ab",
+        "er_sie_es": "schloss ab",
+        "wir": "schlossen ab",
+        "ihr": "schlosst ab",
+        "sie_Sie": "schlossen ab"
+      },
+      "konjunktiv1": {
+        "ich": "schließe ab",
+        "du": "schließest ab",
+        "er_sie_es": "schließe ab",
+        "wir": "schließen ab",
+        "ihr": "schließet ab",
+        "sie_Sie": "schließen ab"
+      },
+      "konjunktiv2": {
+        "ich": "schlösse ab",
+        "du": "schlössest ab",
+        "er_sie_es": "schlösse ab",
+        "wir": "schlössen ab",
+        "ihr": "schlösset ab",
+        "sie_Sie": "schlössen ab"
+      },
+      "imperativ": {
+        "du": "Schließ ab!",
+        "ihr": "Schließt ab!",
+        "Sie": "Schließen Sie ab!"
+      }
+    },
+    "partizip1": "abschließend",
+    "nominalisierung": "der Abschluss",
+    "praefix": {
+      "praefix": "ab",
+      "grundverb": "schließen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Vertrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "id_ref": "nomen_vertrag"
+      },
+      {
+        "wort": "die Firma",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شرکت",
+          "en": "company"
+        },
+        "id_ref": "nomen_firma"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "das Konto",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "حساب بانکی",
+          "en": "account"
+        },
+        "id_ref": "nomen_konto"
+      },
+      {
+        "wort": "der Termin",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "وقت (ملاقات)",
+          "en": "appointment"
+        },
+        "id_ref": "nomen_termin"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

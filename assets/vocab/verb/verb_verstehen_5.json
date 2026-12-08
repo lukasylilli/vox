@@ -1,0 +1,221 @@
+{
+  "schema": "3.0",
+  "id": "verb_verstehen_5",
+  "wort": "verstehen",
+  "homograph": "5",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کاری را) خوب بلد بودن، از عهده‌اش برآمدن",
+      "(از چیزی) سر درآوردن، اطلاع داشتن"
+    ],
+    "en": [
+      "to know (one's job), to be good at",
+      "to know about"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit"
+  ],
+  "ipa": "fɛɐ̯ˈʃteːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er versteht sein Handwerk.",
+      "uebersetzung": {
+        "fa": "او کارش را خوب بلد است.",
+        "en": "He knows his trade."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sein Handwerk"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Von Autos verstehe ich nichts, deshalb frage ich lieber meinen Bruder.",
+      "uebersetzung": {
+        "fa": "من از ماشین سر درنمی‌آورم؛ برای همین بهتر است از برادرم بپرسم.",
+        "en": "I don't know anything about cars, so I'd rather ask my brother."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "nichts"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "können",
+      "uebersetzung": {
+        "fa": "توانستن، بلد بودن",
+        "en": "to be able to"
+      }
+    },
+    {
+      "wort": "sich auskennen",
+      "uebersetzung": {
+        "fa": "وارد بودن",
+        "en": "to know one's way around"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + stehen (ایستادن)",
+    "en": "ver- + stehen (to stand)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "von + Dat etwas verstehen",
+        "bedeutung": "auf einem Gebiet Kenntnisse haben",
+        "beispiel": "Sie versteht viel von Musik.",
+        "uebersetzung": {
+          "fa": "او از موسیقی خیلی سر درمی‌آورد.",
+          "en": "She knows a lot about music."
+        },
+        "frage_sache": "wovon",
+        "frage_person": null,
+        "register": "neutral"
+      },
+      {
+        "muster": "sich auf + Akk verstehen",
+        "bedeutung": "etwas gut können",
+        "beispiel": "Er versteht sich aufs Kochen.",
+        "uebersetzung": {
+          "fa": "او آشپزی را خوب بلد است.",
+          "en": "He knows how to cook."
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "verstehen",
+      "praeteritum": "verstand",
+      "partizip2": "verstanden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verstehe",
+        "du": "verstehst",
+        "er_sie_es": "versteht",
+        "wir": "verstehen",
+        "ihr": "versteht",
+        "sie_Sie": "verstehen"
+      },
+      "praeteritum": {
+        "ich": "verstand",
+        "du": "verstandest",
+        "er_sie_es": "verstand",
+        "wir": "verstanden",
+        "ihr": "verstandet",
+        "sie_Sie": "verstanden"
+      },
+      "konjunktiv1": {
+        "ich": "verstehe",
+        "du": "verstehest",
+        "er_sie_es": "verstehe",
+        "wir": "verstehen",
+        "ihr": "verstehet",
+        "sie_Sie": "verstehen"
+      },
+      "konjunktiv2": {
+        "ich": "verstände",
+        "du": "verständest",
+        "er_sie_es": "verstände",
+        "wir": "verständen",
+        "ihr": "verständet",
+        "sie_Sie": "verständen"
+      },
+      "imperativ": {
+        "du": "Versteh!",
+        "ihr": "Versteht!",
+        "Sie": "Verstehen Sie!"
+      }
+    },
+    "partizip1": "verstehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "stehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Handwerk",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "صنعت دستی",
+          "en": "craft"
+        },
+        "id_ref": "nomen_handwerk"
+      },
+      {
+        "wort": "die Musik",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "موسیقی؛ موزیک",
+          "en": "music"
+        },
+        "id_ref": "nomen_musik"
+      },
+      {
+        "wort": "die Kunst",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "هنر",
+          "en": "art"
+        },
+        "id_ref": "nomen_kunst"
+      },
+      {
+        "wort": "schwer",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سنگین",
+          "en": "heavy"
+        },
+        "id_ref": "adjektiv_schwer"
+      },
+      {
+        "wort": "die Methode",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "روش",
+          "en": "method"
+        },
+        "id_ref": "nomen_methode"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
