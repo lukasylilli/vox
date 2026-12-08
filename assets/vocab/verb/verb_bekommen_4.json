@@ -1,0 +1,180 @@
+{
+  "schema": "3.0",
+  "id": "verb_bekommen_4",
+  "wort": "bekommen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(برای ساختن مجهول با Partizip II) … شدن"
+    ],
+    "en": [
+      "to get (something done), passive with past participle"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "bəˈkɔmən",
+  "anmerkung": "Umschreibung des Passivs («Rezipientenpassiv»)",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich habe das Buch geschenkt bekommen.",
+      "uebersetzung": {
+        "fa": "این کتاب را به من هدیه دادند.",
+        "en": "I was given the book as a present."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Buch"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Nach der Operation bekam der Patient genau erklärt, wie er die Wunde pflegen soll.",
+      "uebersetzung": {
+        "fa": "بعد از عمل، به بیمار دقیق توضیح داده شد که چطور از زخم مراقبت کند.",
+        "en": "After the operation the patient was told exactly how to care for the wound."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند) + kommen (آمدن)",
+    "en": "be- (prefix) + kommen (to come)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "bekommen + Partizip II",
+        "bedeutung": "Umschreibung des Passivs",
+        "beispiel": "Sie bekam die Stelle angeboten.",
+        "uebersetzung": {
+          "fa": "به او آن کار پیشنهاد شد.",
+          "en": "She was offered the job."
+        },
+        "frage_sache": null,
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "bekommen",
+      "praeteritum": "bekam",
+      "partizip2": "bekommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "bekomme",
+        "du": "bekommst",
+        "er_sie_es": "bekommt",
+        "wir": "bekommen",
+        "ihr": "bekommt",
+        "sie_Sie": "bekommen"
+      },
+      "praeteritum": {
+        "ich": "bekam",
+        "du": "bekamst",
+        "er_sie_es": "bekam",
+        "wir": "bekamen",
+        "ihr": "bekamt",
+        "sie_Sie": "bekamen"
+      },
+      "konjunktiv1": {
+        "ich": "bekomme",
+        "du": "bekommest",
+        "er_sie_es": "bekomme",
+        "wir": "bekommen",
+        "ihr": "bekommet",
+        "sie_Sie": "bekommen"
+      },
+      "konjunktiv2": {
+        "ich": "bekäme",
+        "du": "bekämest",
+        "er_sie_es": "bekäme",
+        "wir": "bekämen",
+        "ihr": "bekämet",
+        "sie_Sie": "bekämen"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "bekommend",
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Geschenk",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "هدیه",
+          "en": "present"
+        },
+        "id_ref": "nomen_geschenk"
+      },
+      {
+        "wort": "der Patient",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        "id_ref": "nomen_patient"
+      },
+      {
+        "wort": "die Hilfe",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کمک",
+          "en": "help"
+        },
+        "id_ref": "nomen_hilfe"
+      },
+      {
+        "wort": "die Anleitung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دستورالعمل",
+          "en": "instructions"
+        },
+        "id_ref": "nomen_anleitung"
+      },
+      {
+        "wort": "das Paket",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بسته",
+          "en": "parcel"
+        },
+        "id_ref": "nomen_paket"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

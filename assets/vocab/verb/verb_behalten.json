@@ -5,14 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "نگه داشتن",
-      "به خاطر سپردن",
+      "نگه داشتن، پس ندادن",
       "(für sich behalten) پیش خود نگه داشتن (راز)"
     ],
     "en": [
       "to keep",
-      "to remember",
-      "to keep to oneself"
+      "to keep (to oneself)"
     ]
   },
   "niveau": "A2",
@@ -33,10 +31,30 @@
     },
     {
       "niveau": "B1",
-      "satz": "Ich kann mir Namen schlecht behalten, deshalb schreibe ich sie mir immer auf.",
+      "satz": "Den alten Ring meiner Großmutter habe ich als Andenken behalten.",
       "uebersetzung": {
-        "fa": "اسم‌ها را بد به خاطر می‌سپارم، برای همین همیشه یادداشتشان می‌کنم.",
-        "en": "I'm bad at remembering names, so I always write them down."
+        "fa": "انگشتر قدیمی مادربزرگم را به یادگار نگه داشته‌ام.",
+        "en": "I kept my grandmother's old ring as a keepsake."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Den alten Ring meiner Großmutter"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Du kannst das Buch behalten.",
+      "uebersetzung": {
+        "fa": "می‌توانی کتاب را نگه‌داری.",
+        "en": "You can keep the book."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Buch"
+        ]
       }
     }
   ],

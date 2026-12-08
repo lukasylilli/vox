@@ -1,0 +1,185 @@
+{
+  "schema": "3.0",
+  "id": "verb_erfahren_3",
+  "wort": "erfahren",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(در مسابقه‌ی رانندگی یا دوچرخه‌سواری) به دست آوردن"
+    ],
+    "en": [
+      "to win (in a race, by driving)"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Sport"
+  ],
+  "ipa": "ɛɐ̯ˈfaːʁən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er hat eine Medaille erfahren.",
+      "uebersetzung": {
+        "fa": "او در مسابقه یک مدال به دست آورد.",
+        "en": "He won a medal in the race."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine Medaille"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die junge Radfahrerin hat bei der Weltmeisterschaft überraschend die Silbermedaille erfahren.",
+      "uebersetzung": {
+        "fa": "دوچرخه‌سوار جوان در مسابقات جهانی به‌طور غیرمنتظره مدال نقره را به دست آورد.",
+        "en": "The young cyclist surprisingly won the silver medal at the world championship."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Silbermedaille"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "gewinnen",
+      "uebersetzung": {
+        "fa": "بردن",
+        "en": "to win"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- (پیشوند (رسیدن به نتیجه)) + fahren (رفتن، سفر کردن)",
+    "en": "er- (prefix (achieving a result)) + fahren (to travel)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "erfahren",
+      "praeteritum": "erfuhr",
+      "partizip2": "erfahren"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "erfahre",
+        "du": "erfährst",
+        "er_sie_es": "erfährt",
+        "wir": "erfahren",
+        "ihr": "erfahrt",
+        "sie_Sie": "erfahren"
+      },
+      "praeteritum": {
+        "ich": "erfuhr",
+        "du": "erfuhrst",
+        "er_sie_es": "erfuhr",
+        "wir": "erfuhren",
+        "ihr": "erfuhrt",
+        "sie_Sie": "erfuhren"
+      },
+      "konjunktiv1": {
+        "ich": "erfahre",
+        "du": "erfahrest",
+        "er_sie_es": "erfahre",
+        "wir": "erfahren",
+        "ihr": "erfahret",
+        "sie_Sie": "erfahren"
+      },
+      "konjunktiv2": {
+        "ich": "erführe",
+        "du": "erführest",
+        "er_sie_es": "erführe",
+        "wir": "erführen",
+        "ihr": "erführet",
+        "sie_Sie": "erführen"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "erfahrend",
+    "nominalisierung": "die Erfahrung",
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "fahren",
+      "wechselpraefix": false
+    },
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Wettkampf",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مسابقه",
+          "en": "competition"
+        },
+        "id_ref": "nomen_wettkampf"
+      },
+      {
+        "wort": "der Erfolg",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "موفقیت",
+          "en": "success"
+        },
+        "id_ref": "nomen_erfolg"
+      },
+      {
+        "wort": "das Rennen",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مسابقه (سرعت)",
+          "en": "race"
+        },
+        "id_ref": "nomen_rennen"
+      },
+      {
+        "wort": "das Fahrrad",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دوچرخه",
+          "en": "bicycle"
+        },
+        "id_ref": "nomen_fahrrad"
+      },
+      {
+        "wort": "schnell",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سریع",
+          "en": "fast"
+        },
+        "id_ref": "adjektiv_schnell"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
