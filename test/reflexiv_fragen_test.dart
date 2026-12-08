@@ -127,7 +127,9 @@ void main() {
       final f = uebungFrage(uebungReflMitOhne, waschen, byId,
           schreiben: true, zufall: Random(s))!;
       expect(f.optionen, hasLength(3));
-      expect(f.optionen, containsAll([reflOhne, f.antwort]));
+      expect(f.optionen, contains(reflOhne));
+      expect(f.optionen, contains(f.antwort));
+      expect(f.optionen.toSet(), hasLength(3));
       if (f.antwort == reflOhne) {
         expect(f.frage, 'Die Pflegerin wäscht ___ den Patienten.');
       }
