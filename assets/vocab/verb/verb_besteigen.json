@@ -1,0 +1,230 @@
+{
+  "schema": "3.0",
+  "id": "verb_besteigen",
+  "wort": "besteigen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "بالا رفتن از (کوه، برج)",
+      "سوار شدن (قطار، کشتی، اسب)"
+    ],
+    "en": [
+      "to climb",
+      "to board, to mount"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Freizeit",
+    "Reisen"
+  ],
+  "ipa": "bəˈʃtaɪ̯ɡn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir besteigen morgen den Berg.",
+      "uebersetzung": {
+        "fa": "فردا از کوه بالا می‌رویم.",
+        "en": "We're climbing the mountain tomorrow."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Berg"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Fahrgäste dürfen den Zug erst besteigen, wenn alle ausgestiegen sind.",
+      "uebersetzung": {
+        "fa": "مسافران فقط وقتی اجازه دارند سوار قطار شوند که همه پیاده شده باشند.",
+        "en": "Passengers may only board the train once everyone has got off."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Zug"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich besteige den Berg.",
+      "uebersetzung": {
+        "fa": "از کوه بالا می‌روم.",
+        "en": "I'm climbing the mountain."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Berg"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "مقایسه با steigen (لازم، بدون مفعول): Ich steige auf den Berg. پیشوند be- فعل را متعدی می‌کند.",
+        "en": "Compare with steigen (intransitive, no object): Ich steige auf den Berg. The prefix be- makes the verb transitive."
+      },
+      "quelle": "trennbar",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "hinaufsteigen",
+      "uebersetzung": {
+        "fa": "بالا رفتن",
+        "en": "to climb up"
+      }
+    },
+    {
+      "wort": "einsteigen",
+      "uebersetzung": {
+        "fa": "سوار شدن",
+        "en": "to get on"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "absteigen",
+      "uebersetzung": {
+        "fa": "پایین آمدن، پیاده شدن",
+        "en": "to get off, to descend"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند متعدی‌ساز) + steigen (بالا رفتن)",
+    "en": "be- (transitive prefix) + steigen (to climb)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "besteigen",
+      "praeteritum": "bestieg",
+      "partizip2": "bestiegen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "besteige",
+        "du": "besteigst",
+        "er_sie_es": "besteigt",
+        "wir": "besteigen",
+        "ihr": "besteigt",
+        "sie_Sie": "besteigen"
+      },
+      "praeteritum": {
+        "ich": "bestieg",
+        "du": "bestiegst",
+        "er_sie_es": "bestieg",
+        "wir": "bestiegen",
+        "ihr": "bestiegt",
+        "sie_Sie": "bestiegen"
+      },
+      "konjunktiv1": {
+        "ich": "besteige",
+        "du": "besteigest",
+        "er_sie_es": "besteige",
+        "wir": "besteigen",
+        "ihr": "besteiget",
+        "sie_Sie": "besteigen"
+      },
+      "konjunktiv2": {
+        "ich": "bestiege",
+        "du": "bestiegest",
+        "er_sie_es": "bestiege",
+        "wir": "bestiegen",
+        "ihr": "bestieget",
+        "sie_Sie": "bestiegen"
+      },
+      "imperativ": {
+        "du": "Besteig!",
+        "ihr": "Besteigt!",
+        "Sie": "Besteigen Sie!"
+      }
+    },
+    "partizip1": "besteigend",
+    "nominalisierung": "die Besteigung",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "steigen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "steigen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بالا رفتن",
+          "en": "to climb"
+        },
+        "id_ref": "verb_steigen"
+      },
+      {
+        "wort": "klettern",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بالا رفتن",
+          "en": "to climb"
+        },
+        "id_ref": "verb_klettern"
+      },
+      {
+        "wort": "der Bergsteiger",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کوهنورد",
+          "en": "mountaineer"
+        },
+        "id_ref": "nomen_bergsteiger"
+      },
+      {
+        "wort": "die Insel",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جزیره",
+          "en": "island"
+        },
+        "id_ref": "nomen_insel"
+      },
+      {
+        "wort": "der Urlaub",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تعطیلات",
+          "en": "holiday"
+        },
+        "id_ref": "nomen_urlaub"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,220 @@
+{
+  "schema": "3.0",
+  "id": "verb_missverstehen",
+  "wort": "missverstehen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "بد فهمیدن، اشتباه برداشت کردن"
+    ],
+    "en": [
+      "to misunderstand"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ˈmɪsfɛɐ̯ˌʃteːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Entschuldigung, ich habe deine Frage missverstanden.",
+      "uebersetzung": {
+        "fa": "ببخشید، سؤالت را اشتباه فهمیدم.",
+        "en": "Sorry, I misunderstood your question."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "deine Frage"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Damit man mich nicht missversteht: Ich finde die Idee gut, aber sie kommt zu spät.",
+      "uebersetzung": {
+        "fa": "برای این‌که حرفم را بد نفهمند: ایده را خوب می‌دانم، ولی دیر مطرح شده است.",
+        "en": "So that I'm not misunderstood: I think the idea is good, but it comes too late."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Du hast mich missverstanden.",
+      "uebersetzung": {
+        "fa": "تو من را بد فهمیدی.",
+        "en": "You misunderstood me."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "استثنای معروف: با اینکه فعل جدانشدنی است، تکیه‌ی تلفظ روی پیشوند miss- قرار دارد، نه روی فعل.",
+        "en": "Famous exception: although the verb is inseparable, the stress falls on the prefix miss-, not on the verb."
+      },
+      "quelle": "trennbar",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "falsch verstehen",
+      "uebersetzung": {
+        "fa": "اشتباه فهمیدن",
+        "en": "to get wrong"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "verstehen",
+      "uebersetzung": {
+        "fa": "فهمیدن",
+        "en": "to understand"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "miss- (اشتباه) + verstehen (فهمیدن)",
+    "en": "miss- (wrongly) + verstehen (to understand)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "missverstehen",
+      "praeteritum": "missverstand",
+      "partizip2": "missverstanden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "missverstehe",
+        "du": "missverstehst",
+        "er_sie_es": "missversteht",
+        "wir": "missverstehen",
+        "ihr": "missversteht",
+        "sie_Sie": "missverstehen"
+      },
+      "praeteritum": {
+        "ich": "missverstand",
+        "du": "missverstandest",
+        "er_sie_es": "missverstand",
+        "wir": "missverstanden",
+        "ihr": "missverstandet",
+        "sie_Sie": "missverstanden"
+      },
+      "konjunktiv1": {
+        "ich": "missverstehe",
+        "du": "missverstehest",
+        "er_sie_es": "missverstehe",
+        "wir": "missverstehen",
+        "ihr": "missverstehet",
+        "sie_Sie": "missverstehen"
+      },
+      "konjunktiv2": {
+        "ich": "missverstände",
+        "du": "missverständest",
+        "er_sie_es": "missverstände",
+        "wir": "missverständen",
+        "ihr": "missverständet",
+        "sie_Sie": "missverständen"
+      },
+      "imperativ": {
+        "du": "Missversteh!",
+        "ihr": "Missversteht!",
+        "Sie": "Missverstehen Sie!"
+      }
+    },
+    "partizip1": "missverstehend",
+    "nominalisierung": "das Missverständnis",
+    "praefix": {
+      "praefix": "miss",
+      "grundverb": "verstehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "falsch",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "غلط، نادرست",
+          "en": "wrong, incorrect"
+        },
+        "id_ref": "adjektiv_falsch"
+      },
+      {
+        "wort": "der Irrtum",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اشتباه، خطا",
+          "en": "error, mistake"
+        },
+        "id_ref": "nomen_irrtum"
+      },
+      {
+        "wort": "meinen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فکر کردن، عقیده داشتن",
+          "en": "to think, to believe"
+        },
+        "id_ref": "verb_meinen"
+      },
+      {
+        "wort": "der Fehler",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "اشتباه",
+          "en": "mistake"
+        },
+        "id_ref": "nomen_fehler"
+      },
+      {
+        "wort": "der Brief",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نامه",
+          "en": "letter"
+        },
+        "id_ref": "nomen_brief"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

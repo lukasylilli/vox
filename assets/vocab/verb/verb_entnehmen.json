@@ -1,0 +1,216 @@
+{
+  "schema": "3.0",
+  "id": "verb_entnehmen",
+  "wort": "entnehmen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "برداشتن، بیرون آوردن (از چیزی)",
+      "(نمونه، خون) گرفتن"
+    ],
+    "en": [
+      "to take (out of)",
+      "to take (a sample)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Medizin",
+    "Alltag"
+  ],
+  "ipa": "ɛntˈneːmən",
+  "anmerkung": "eher formell",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie entnimmt der Kasse 50 Euro.",
+      "uebersetzung": {
+        "fa": "او ۵۰ یورو از صندوق برمی‌دارد.",
+        "en": "She takes 50 euros out of the till."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "der Kasse"
+        ],
+        "akkusativ": [
+          "50 Euro"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Bitte entnehmen Sie das Gerät vorsichtig der Verpackung, damit nichts kaputtgeht.",
+      "uebersetzung": {
+        "fa": "لطفاً دستگاه را با احتیاط از بسته‌بندی بیرون بیاورید تا چیزی خراب نشود.",
+        "en": "Please take the device carefully out of the packaging so that nothing breaks."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "der Verpackung"
+        ],
+        "akkusativ": [
+          "das Gerät"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Arzt entnimmt dem Patienten Blut.",
+      "uebersetzung": {
+        "fa": "دکتر از بیمار خون می‌گیرد.",
+        "en": "The doctor takes blood from the patient."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "dativ": [
+          "dem Patienten"
+        ],
+        "akkusativ": [
+          "Blut"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "herausnehmen",
+      "uebersetzung": {
+        "fa": "بیرون آوردن",
+        "en": "to take out"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ent- (بیرون، جدا) + nehmen (گرفتن)",
+    "en": "ent- (out of) + nehmen (to take)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "entnehmen",
+      "praeteritum": "entnahm",
+      "partizip2": "entnommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "entnehme",
+        "du": "entnimmst",
+        "er_sie_es": "entnimmt",
+        "wir": "entnehmen",
+        "ihr": "entnehmt",
+        "sie_Sie": "entnehmen"
+      },
+      "praeteritum": {
+        "ich": "entnahm",
+        "du": "entnahmst",
+        "er_sie_es": "entnahm",
+        "wir": "entnahmen",
+        "ihr": "entnahmt",
+        "sie_Sie": "entnahmen"
+      },
+      "konjunktiv1": {
+        "ich": "entnehme",
+        "du": "entnehmest",
+        "er_sie_es": "entnehme",
+        "wir": "entnehmen",
+        "ihr": "entnehmet",
+        "sie_Sie": "entnehmen"
+      },
+      "konjunktiv2": {
+        "ich": "entnähme",
+        "du": "entnähmest",
+        "er_sie_es": "entnähme",
+        "wir": "entnähmen",
+        "ihr": "entnähmet",
+        "sie_Sie": "entnähmen"
+      },
+      "imperativ": {
+        "du": "Entnimm!",
+        "ihr": "Entnehmt!",
+        "Sie": "Entnehmen Sie!"
+      }
+    },
+    "partizip1": "entnehmend",
+    "nominalisierung": "die Entnahme",
+    "praefix": {
+      "praefix": "ent",
+      "grundverb": "nehmen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "nehmen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گرفتن، برداشتن",
+          "en": "to take"
+        },
+        "id_ref": "verb_nehmen"
+      },
+      {
+        "wort": "das Blut",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خون",
+          "en": "blood"
+        },
+        "id_ref": "nomen_blut"
+      },
+      {
+        "wort": "der Patient",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        "id_ref": "nomen_patient"
+      },
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,191 @@
+{
+  "schema": "3.0",
+  "id": "verb_abholen",
+  "wort": "abholen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(چیزی را) تحویل گرفتن، رفتن و گرفتن"
+    ],
+    "en": [
+      "to collect",
+      "to pick up (something)"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Alltag",
+    "Post"
+  ],
+  "ipa": "ˈapˌhoːlən",
+  "anmerkung": null,
+  "berufe": [
+    "logistik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Ich hole das Paket bei der Post ab.",
+      "uebersetzung": {
+        "fa": "بسته را از اداره‌ی پست تحویل می‌گیرم.",
+        "en": "I collect the parcel at the post office."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Paket"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Sie können Ihre Brille ab Freitag abholen, wenn sie fertig ist.",
+      "uebersetzung": {
+        "fa": "وقتی عینکتان آماده شد، از جمعه می‌توانید آن را تحویل بگیرید.",
+        "en": "You can collect your glasses from Friday when they are ready."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Ihre Brille"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "holen",
+      "uebersetzung": {
+        "fa": "رفتن و آوردن",
+        "en": "to fetch"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (از، جدا) + holen (آوردن، رفتن و گرفتن)",
+    "en": "ab- (away) + holen (to fetch)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "abholen",
+      "praeteritum": "holte ab",
+      "partizip2": "abgeholt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "hole ab",
+        "du": "holst ab",
+        "er_sie_es": "holt ab",
+        "wir": "holen ab",
+        "ihr": "holt ab",
+        "sie_Sie": "holen ab"
+      },
+      "praeteritum": {
+        "ich": "holte ab",
+        "du": "holtest ab",
+        "er_sie_es": "holte ab",
+        "wir": "holten ab",
+        "ihr": "holtet ab",
+        "sie_Sie": "holten ab"
+      },
+      "konjunktiv1": {
+        "ich": "hole ab",
+        "du": "holest ab",
+        "er_sie_es": "hole ab",
+        "wir": "holen ab",
+        "ihr": "holet ab",
+        "sie_Sie": "holen ab"
+      },
+      "konjunktiv2": {
+        "ich": "holte ab",
+        "du": "holtest ab",
+        "er_sie_es": "holte ab",
+        "wir": "holten ab",
+        "ihr": "holtet ab",
+        "sie_Sie": "holten ab"
+      },
+      "imperativ": {
+        "du": "Hole ab!",
+        "ihr": "Holt ab!",
+        "Sie": "Holen Sie ab!"
+      }
+    },
+    "partizip1": "abholend",
+    "nominalisierung": "die Abholung",
+    "praefix": {
+      "praefix": "ab",
+      "grundverb": "holen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "holen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "آوردن",
+          "en": "to fetch"
+        },
+        "id_ref": "verb_holen"
+      },
+      {
+        "wort": "das Paket",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بسته",
+          "en": "parcel"
+        },
+        "id_ref": "nomen_paket"
+      },
+      {
+        "wort": "warten",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "منتظر ماندن",
+          "en": "to wait"
+        },
+        "id_ref": "verb_warten"
+      },
+      {
+        "wort": "zahlen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پرداختن",
+          "en": "to pay"
+        },
+        "id_ref": "verb_zahlen"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

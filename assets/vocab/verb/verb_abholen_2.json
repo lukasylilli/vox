@@ -1,0 +1,212 @@
+{
+  "schema": "3.0",
+  "id": "verb_abholen_2",
+  "wort": "abholen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "دنبال (کسی) رفتن، (کسی را) سوار کردن و بردن"
+    ],
+    "en": [
+      "to pick (someone) up",
+      "to collect (someone)"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Alltag",
+    "Reisen"
+  ],
+  "ipa": "ˈapˌhoːlən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Mein Vater holt mich von der Schule ab.",
+      "uebersetzung": {
+        "fa": "پدرم دنبالم به مدرسه می‌آید.",
+        "en": "My father picks me up from school."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Kannst du mich nach der Arbeit abholen, weil mein Auto in der Werkstatt ist?",
+      "uebersetzung": {
+        "fa": "می‌توانی بعد از کار دنبالم بیایی؟ چون ماشینم در تعمیرگاه است.",
+        "en": "Can you pick me up after work, because my car is at the garage?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich hole dich am Bahnhof ab.",
+      "uebersetzung": {
+        "fa": "تو را از ایستگاه قطار سوار می‌کنم.",
+        "en": "I'll pick you up at the train station."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "dich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "holen",
+      "uebersetzung": {
+        "fa": "رفتن و آوردن",
+        "en": "to fetch"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "wegbringen",
+      "uebersetzung": {
+        "fa": "رساندن، بردن",
+        "en": "to take away, to drop off"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (از، جدا) + holen (آوردن، رفتن و گرفتن)",
+    "en": "ab- (away) + holen (to fetch)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "abholen",
+      "praeteritum": "holte ab",
+      "partizip2": "abgeholt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "hole ab",
+        "du": "holst ab",
+        "er_sie_es": "holt ab",
+        "wir": "holen ab",
+        "ihr": "holt ab",
+        "sie_Sie": "holen ab"
+      },
+      "praeteritum": {
+        "ich": "holte ab",
+        "du": "holtest ab",
+        "er_sie_es": "holte ab",
+        "wir": "holten ab",
+        "ihr": "holtet ab",
+        "sie_Sie": "holten ab"
+      },
+      "konjunktiv1": {
+        "ich": "hole ab",
+        "du": "holest ab",
+        "er_sie_es": "hole ab",
+        "wir": "holen ab",
+        "ihr": "holet ab",
+        "sie_Sie": "holen ab"
+      },
+      "konjunktiv2": {
+        "ich": "holte ab",
+        "du": "holtest ab",
+        "er_sie_es": "holte ab",
+        "wir": "holten ab",
+        "ihr": "holtet ab",
+        "sie_Sie": "holten ab"
+      },
+      "imperativ": {
+        "du": "Hole ab!",
+        "ihr": "Holt ab!",
+        "Sie": "Holen Sie ab!"
+      }
+    },
+    "partizip1": "abholend",
+    "nominalisierung": "die Abholung",
+    "praefix": {
+      "praefix": "ab",
+      "grundverb": "holen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Bahnhof",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ایستگاه قطار",
+          "en": "railway station"
+        },
+        "id_ref": "nomen_bahnhof"
+      },
+      {
+        "wort": "der Flughafen",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فرودگاه",
+          "en": "airport"
+        },
+        "id_ref": "nomen_flughafen"
+      },
+      {
+        "wort": "die Schule",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مدرسه",
+          "en": "school"
+        },
+        "id_ref": "nomen_schule"
+      },
+      {
+        "wort": "warten",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "منتظر ماندن",
+          "en": "to wait"
+        },
+        "id_ref": "verb_warten"
+      },
+      {
+        "wort": "holen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "آوردن",
+          "en": "to fetch"
+        },
+        "id_ref": "verb_holen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

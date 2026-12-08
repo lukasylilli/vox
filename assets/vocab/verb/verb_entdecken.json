@@ -1,0 +1,203 @@
+{
+  "schema": "3.0",
+  "id": "verb_entdecken",
+  "wort": "entdecken",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "کشف کردن (چیزی که تا حالا ناشناخته بود)"
+    ],
+    "en": [
+      "to discover"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Wissenschaft",
+    "Geschichte"
+  ],
+  "ipa": "ɛntˈdɛkn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Forscher haben eine neue Tierart entdeckt.",
+      "uebersetzung": {
+        "fa": "پژوهشگران یک گونه‌ی جانوری تازه کشف کرده‌اند.",
+        "en": "Researchers have discovered a new animal species."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine neue Tierart"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Marie Curie entdeckte zwei chemische Elemente, wofür sie später den Nobelpreis bekam.",
+      "uebersetzung": {
+        "fa": "ماری کوری دو عنصر شیمیایی را کشف کرد که بعدها برایش جایزه‌ی نوبل گرفت.",
+        "en": "Marie Curie discovered two chemical elements, for which she later received the Nobel Prize."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "zwei chemische Elemente"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Kolumbus hat Amerika entdeckt.",
+      "uebersetzung": {
+        "fa": "کلمب آمریکا را کشف کرد.",
+        "en": "Columbus discovered America."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "Amerika"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "erfinden",
+      "uebersetzung": {
+        "fa": "اختراع کردن",
+        "en": "to invent"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ent- (برداشتن، جدا) + decken (پوشاندن)",
+    "en": "ent- (removal) + decken (to cover)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "entdecken",
+      "praeteritum": "entdeckte",
+      "partizip2": "entdeckt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "entdecke",
+        "du": "entdeckst",
+        "er_sie_es": "entdeckt",
+        "wir": "entdecken",
+        "ihr": "entdeckt",
+        "sie_Sie": "entdecken"
+      },
+      "praeteritum": {
+        "ich": "entdeckte",
+        "du": "entdecktest",
+        "er_sie_es": "entdeckte",
+        "wir": "entdeckten",
+        "ihr": "entdecktet",
+        "sie_Sie": "entdeckten"
+      },
+      "konjunktiv1": {
+        "ich": "entdecke",
+        "du": "entdeckest",
+        "er_sie_es": "entdecke",
+        "wir": "entdecken",
+        "ihr": "entdecket",
+        "sie_Sie": "entdecken"
+      },
+      "konjunktiv2": {
+        "ich": "entdeckte",
+        "du": "entdecktest",
+        "er_sie_es": "entdeckte",
+        "wir": "entdeckten",
+        "ihr": "entdecktet",
+        "sie_Sie": "entdeckten"
+      },
+      "imperativ": {
+        "du": "Entdecke!",
+        "ihr": "Entdeckt!",
+        "Sie": "Entdecken Sie!"
+      }
+    },
+    "partizip1": "entdeckend",
+    "nominalisierung": "die Entdeckung",
+    "praefix": {
+      "praefix": "ent",
+      "grundverb": "decken",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Entdeckung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کشف",
+          "en": "discovery"
+        },
+        "id_ref": "nomen_entdeckung"
+      },
+      {
+        "wort": "erfinden",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اختراع کردن",
+          "en": "to invent"
+        },
+        "id_ref": "verb_erfinden"
+      },
+      {
+        "wort": "forschen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پژوهش کردن",
+          "en": "to research"
+        },
+        "id_ref": "verb_forschen"
+      },
+      {
+        "wort": "der Forscher",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پژوهشگر",
+          "en": "researcher"
+        },
+        "id_ref": "nomen_forscher"
+      },
+      {
+        "wort": "die Insel",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جزیره",
+          "en": "island"
+        },
+        "id_ref": "nomen_insel"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

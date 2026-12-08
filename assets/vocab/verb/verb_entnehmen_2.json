@@ -1,0 +1,194 @@
+{
+  "schema": "3.0",
+  "id": "verb_entnehmen_2",
+  "wort": "entnehmen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(از متن یا نامه‌ای) فهمیدن، برداشت کردن"
+    ],
+    "en": [
+      "to gather (from)",
+      "to infer (from)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Kommunikation",
+    "Arbeit"
+  ],
+  "ipa": "ɛntˈneːmən",
+  "anmerkung": "eher formell",
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Was entnimmst du dem Text?",
+      "uebersetzung": {
+        "fa": "از این متن چه می‌فهمی؟",
+        "en": "What do you gather from the text?"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Text"
+        ],
+        "akkusativ": [
+          "Was"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Wie Sie dem beigefügten Bericht entnehmen können, sind die Kosten gestiegen.",
+      "uebersetzung": {
+        "fa": "همان‌طور که از گزارش پیوست می‌توانید متوجه شوید، هزینه‌ها بالا رفته است.",
+        "en": "As you can see from the attached report, the costs have risen."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem beigefügten Bericht"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "herauslesen",
+      "uebersetzung": {
+        "fa": "برداشت کردن، فهمیدن",
+        "en": "to read (into)"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ent- (بیرون، جدا) + nehmen (گرفتن)",
+    "en": "ent- (out of) + nehmen (to take)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "entnehmen",
+      "praeteritum": "entnahm",
+      "partizip2": "entnommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "entnehme",
+        "du": "entnimmst",
+        "er_sie_es": "entnimmt",
+        "wir": "entnehmen",
+        "ihr": "entnehmt",
+        "sie_Sie": "entnehmen"
+      },
+      "praeteritum": {
+        "ich": "entnahm",
+        "du": "entnahmst",
+        "er_sie_es": "entnahm",
+        "wir": "entnahmen",
+        "ihr": "entnahmt",
+        "sie_Sie": "entnahmen"
+      },
+      "konjunktiv1": {
+        "ich": "entnehme",
+        "du": "entnehmest",
+        "er_sie_es": "entnehme",
+        "wir": "entnehmen",
+        "ihr": "entnehmet",
+        "sie_Sie": "entnehmen"
+      },
+      "konjunktiv2": {
+        "ich": "entnähme",
+        "du": "entnähmest",
+        "er_sie_es": "entnähme",
+        "wir": "entnähmen",
+        "ihr": "entnähmet",
+        "sie_Sie": "entnähmen"
+      },
+      "imperativ": {
+        "du": "Entnimm!",
+        "ihr": "Entnehmt!",
+        "Sie": "Entnehmen Sie!"
+      }
+    },
+    "partizip1": "entnehmend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ent",
+      "grundverb": "nehmen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Brief",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نامه",
+          "en": "letter"
+        },
+        "id_ref": "nomen_brief"
+      },
+      {
+        "wort": "der Bericht",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "گزارش",
+          "en": "report"
+        },
+        "id_ref": "nomen_bericht"
+      },
+      {
+        "wort": "lesen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خواندن",
+          "en": "to read"
+        },
+        "id_ref": "verb_lesen"
+      },
+      {
+        "wort": "schließen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بستن",
+          "en": "to close"
+        },
+        "id_ref": "verb_schliessen"
+      },
+      {
+        "wort": "informieren",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اطلاع دادن",
+          "en": "to inform"
+        },
+        "id_ref": "verb_informieren"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
