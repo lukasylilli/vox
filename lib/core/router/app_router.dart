@@ -77,11 +77,7 @@ import '../../features/nvv/controllers/nvv_controller.dart';
 import '../../features/praepositionen/screens/praepositionen_home_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart';
 import '../../features/reflexiv_verben/screens/reflexiv_list_screen.dart';
-import '../../features/reflexiv_verben/screens/reflexiv_detail_screen.dart';
-import '../../features/reflexiv_verben/screens/reflexiv_quiz_screen.dart';
 import '../../features/reflexiv_verben/screens/reflexiv_grammar_screen.dart';
-import '../../features/reflexiv_verben/models/reflexiv_verb.dart';
-import '../../features/reflexiv_verben/controllers/reflexiv_controller.dart';
 import '../../features/trennbar_verben/screens/trennbar_list_screen.dart';
 import '../../features/trennbar_verben/screens/trennbar_detail_screen.dart';
 import '../../features/trennbar_verben/screens/trennbar_quiz_screen.dart';
@@ -572,29 +568,8 @@ final appRouter = GoRouter(
           path   : 'grammar',
           builder: (ctx, _) => const ReflexivGrammarScreen(),
         ),
-        GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final verbs = state.extra as List<ReflexivVerb>?;
-            if (verbs != null && verbs.isNotEmpty) {
-              return ReflexivQuizScreen(verbs: verbs);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) => ref.watch(reflexivVerbenProvider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => ReflexivQuizScreen(verbs: list),
-              ),
-            );
-          },
-        ),
-        GoRoute(
-          path   : ':verbId',
-          builder: (ctx, state) {
-            final id = int.parse(state.pathParameters['verbId']!);
-            return ReflexivDetailScreen(verbId: id);
-          },
-        ),
+        // Lukas 2026-12-08: das alte Quiz ist ersetzt durch die Prüfung nach
+        // Lektionen (AppRoutes.lektionen), die Detailseite durch die Wortkarte.
       ],
     ),
 

@@ -7,13 +7,16 @@ import '../../../core/constants/app_routes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/filter_accordion.dart';
 import '../../../core/widgets/filter_chip_bar.dart';
-import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_search_field.dart';
 import '../controllers/reflexiv_controller.dart';
 import '../models/reflexiv_verb.dart';
-import '../widgets/reflexivity_type_badge.dart';
 import '../../../core/widgets/vox_button.dart';
-import '../../../core/widgets/deutsch_text.dart';
+import '../../auswendiglernen/widgets/deck_karten_liste.dart';
+import '../../leitner/data/standard_decks.dart' show standardDeckPraefix;
+import '../../leitner/screens/uebung_sitzung_screen.dart';
+
+/// Buch-Deck dieses Auswendiglernen-Decks im Leitner (Prinzip 8).
+const reflexivBuchDeck = '${standardDeckPraefix}buch:reflexivverben';
 
 class ReflexivListScreen extends ConsumerStatefulWidget {
   const ReflexivListScreen({super.key});
@@ -113,15 +116,27 @@ class _ReflexivListScreenState extends ConsumerState<ReflexivListScreen> {
       appBar: AppBar(
         title: Text(AppL10n.t(context, 'reflexiv_title')),
         actions: [
+          // Freie Übung (wie Deck ③): alle Karten des Buch-Decks, ohne
+          // Limit und ohne Fortschritt (Leitner-Übung: im Leitner).
+          VoxIconButton(
+            key: const ValueKey('deck_uebungen'),
+            icon: Icons.fitness_center_rounded,
+            tooltip: AppL10n.t(context, 'uebungen_titel'),
+            onPressed: () =>
+                uebungAuswahlZeigen(context, reflexivBuchDeck, frei: true),
+          ),
           VoxIconButton(
             icon: Icons.menu_book_rounded,
             tooltip : AppL10n.t(context, 'view_grammar'),
             onPressed: () => context.push(AppRoutes.reflexivGrammar),
           ),
+          // Prüfung nach Lektionen (ersetzt das alte Quiz, wie Deck ①–③).
           VoxIconButton(
-            icon: Icons.quiz_rounded,
-            tooltip  : AppL10n.t(context, 'start_quiz'),
-            onPressed: () => context.push(AppRoutes.reflexivQuiz),
+            key: const ValueKey('deck_pruefung'),
+            icon: Icons.assignment_turned_in_rounded,
+            tooltip  : AppL10n.t(context, 'lektion_pruefung'),
+            onPressed: () =>
+                context.push(AppRoutes.lektionen(reflexivBuchDeck)),
           ),
         ],
       ),
@@ -193,17 +208,11 @@ class _ReflexivListScreenState extends ConsumerState<ReflexivListScreen> {
                             v.meaningFa.contains(_query))
                         .toList();
 
-                if (list.isEmpty) {
-                  return Center(
-                      child: Text(AppL10n.t(context, 'empty_filter')));
-                }
-
-                return ListView.separated(
-                  padding         : const EdgeInsets.fromLTRB(12, 8, 12, 80),
-                  itemCount       : list.length,
-                  separatorBuilder: (_, i) => const SizedBox(height: 6),
-                  itemBuilder     : (_, i) => _VerbTile(list[i]),
-                );
+                // Prinzip 9 (wie Deck ③): Zeilen wie in «Alle Wörter» —
+                // Satzkarten, Mutterkarte, Wortkarte, Präpositionskarten.
+                return DeckKartenListe(kartenIds: [
+                  for (final v in list) ...v.karten,
+                ]);
               },
             ),
           ),
@@ -211,106 +220,4 @@ class _ReflexivListScreenState extends ConsumerState<ReflexivListScreen> {
       ),
     );
   }
-}
-
-// ─── verb tile ────────────────────────────────────────────────────────────────
-
-class _VerbTile extends StatelessWidget {
-  const _VerbTile(this.verb);
-  final ReflexivVerb verb;
-
-  @override
-  Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-    final tt = Theme.of(context).textTheme;
-
-    return Card(
-      margin: EdgeInsets.zero,
-      child : InkWell(
-        borderRadius: BorderRadius.circular(12),
-        onTap       : () => context.push(AppRoutes.reflexivDetail(verb.id)),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
-          child: Row(
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: [
-                        Flexible(
-                          child: DeutschText(ganzeZeile: false, 
-                            verb.verbInfinitive,
-                            style: tt.titleMedium
-                                ?.copyWith(fontWeight: FontWeight.w700),
-                          ),
-                        ),
-                        if (verb.separable) ...[
-                          const SizedBox(width: 6),
-                          _SmallChip('trennbar', Colors.teal),
-                        ],
-                        if (verb.dualUse) ...[
-                          const SizedBox(width: 4),
-                          _SmallChip('dual', Colors.orange),
-                        ],
-                      ],
-                    ),
-                    const SizedBox(height: 3),
-                    Text(
-                      AppL10n.meaning(context,
-                          fa: verb.meaningFa, en: verb.meaningEn),
-                      style: tt.bodySmall
-                          ?.copyWith(color: cs.onSurfaceVariant),
-                    ),
-                    if (verb.preposition != null) ...[
-                      const SizedBox(height: 2),
-                      DeutschText(ganzeZeile: false, 
-                        '${verb.verbInfinitive} ${verb.preposition} + ${verb.prepositionCase ?? ''}',
-                        style: TextStyle(
-                          fontSize: 10,
-                          color   : cs.primary.withValues(alpha: 0.8),
-                          fontStyle: FontStyle.italic,
-                        ),
-                      ),
-                    ],
-                  ],
-                ),
-              ),
-              const SizedBox(width: 8),
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.end,
-                children: [
-                  ReflexivityTypeBadge(verb.reflexivityType, small: true),
-                  const SizedBox(height: 4),
-                  VoxBadge.level(verb.cefrLevel, small: true),
-                ],
-              ),
-              const SizedBox(width: 4),
-              const Icon(Icons.chevron_right_rounded, size: 18),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _SmallChip extends StatelessWidget {
-  const _SmallChip(this.label, this.color);
-  final String label;
-  final Color  color;
-
-  @override
-  Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
-        decoration: BoxDecoration(
-          color       : color.withValues(alpha: 0.12),
-          borderRadius: BorderRadius.circular(4),
-          border      : Border.all(color: color.withValues(alpha: 0.4)),
-        ),
-        child: Text(label,
-            style: TextStyle(
-                fontSize: 9, color: color, fontWeight: FontWeight.w600)),
-      );
 }

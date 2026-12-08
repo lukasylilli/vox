@@ -835,14 +835,13 @@ models/
 #### lib/features/reflexiv_verben/ [x] ✅ (2026-07-03)
 ```
 screens/
-  reflexiv_list_screen.dart    [x]  — ۱۱۴ فعل انعکاسی با SearchBar + FilterAccordion (Niveau، Typ، Thema)
-                                      AppBar: grammar + quiz icon buttons
+  reflexiv_list_screen.dart    [x]  — deck ④ (۴ه، 2026-12-08): SearchBar + FilterAccordion (Niveau، Typ، Thema)
+                                      + DeckKartenListe (ردیف‌ها مثل Wortschatz: کارت‌های جمله، مادر، کارت فعل،
+                                      کارت‌های حرف اضافه — از `karten` هر ردیف)؛ AppBar: تمرین آزاد 🏋،
+                                      گرامر، آزمون درس‌ها (`reflexivBuchDeck` = buch:reflexivverben)
                                       route: /reflexiv ← auswendiglernen_home_screen
-  reflexiv_detail_screen.dart  [x]  — جزئیات فعل: ReflexivityTypeBadge، جدول principal parts،
-                                      Präposition، معنی FA/EN، مثال، note، ناوبری prev/next
-                                      route: /reflexiv/:verbId
-  reflexiv_quiz_screen.dart    [x]  — ۴ نوع سوال: multiChoice، matchMeaning، wordOrder، cloze
-                                      route: /reflexiv/quiz (extra: List<ReflexivVerb>? — Consumer loader اگر null)
+  (reflexiv_detail_screen.dart، reflexiv_quiz_screen.dart و widgets/reflexivity_type_badge.dart
+   2026-12-08 حذف شدند — به‌جایشان صفحه‌ی کارت و آزمون درس‌ها، مثل deck ③)
   reflexiv_grammar_screen.dart [x]  — ۱۰ بخش گرامری از reflexiv_grammar.json
                                       render: explanation + table + types + examples + note
                                       route: /reflexiv/grammar
@@ -850,10 +849,8 @@ controllers/
   reflexiv_controller.dart     [x]  — reflexivVerbenProvider (FutureProvider از JSON asset)
                                       reflexivGrammarProvider، ReflexivFilter، ReflexivFilterNotifier
                                       filteredReflexivVerbenProvider
-widgets/
-  reflexivity_type_badge.dart  [x]  — badge رنگی: echte=سبز، unechte=آبی، dativReflexive=بنفش
 models/
-  reflexiv_verb.dart           [x]  — ReflexivVerb، ReflexivityType enum، ReflexivPrincipalParts
+  reflexiv_verb.dart           [x]  — ReflexivVerb (+ `karte`، `karten`)، ReflexivityType enum، ReflexivPrincipalParts
 ```
 **Data:** assets/data/reflexiv_data.json (۱۱۴ verb) + reflexiv_grammar.json (۱۰ sections)
 **Routes:** AppRoutes.reflexiv · reflexivQuiz · reflexivGrammar · reflexivDetail(id)

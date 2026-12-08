@@ -155,6 +155,11 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
       'kasus_saetze': vokabKasusSaetze(karte),
       'formen3': ?vokabFormen3(karte),
     },
+    // Deck ④ (Lukas 2026-12-08): «wäscht sich · wusch sich · hat sich
+    // gewaschen» — die Übung setzt «sich» selbst ein (reflexiv_fragen.dart).
+    if (karte['kasus_karte'] is! Map &&
+        const {'obligatorisch', 'optional'}.contains(details['reflexiv']))
+      'formen3': ?vokabFormen3(karte),
     // Zusammenfassungskarte: Formen/Präpositionen für Liste und Lernkarte;
     // Satzkarte (Deck ③): Satz + Kasusrollen.
     if (karte['wortart'] == 'zusammenfassung')

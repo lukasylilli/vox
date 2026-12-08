@@ -138,10 +138,7 @@ class AppRoutes {
 
   // Reflexivverben
   static const reflexiv        = '/reflexiv';
-  static const reflexivQuiz    = '/reflexiv/quiz';
   static const reflexivGrammar = '/reflexiv/grammar';
-
-  static String reflexivDetail(int id) => '/reflexiv/$id';
 
   // Trennbare / Untrennbare Verben
   static const trennbar        = '/trennbar';

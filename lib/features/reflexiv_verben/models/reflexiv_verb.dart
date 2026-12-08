@@ -78,6 +78,8 @@ class ReflexivVerb {
     required this.nonReflexiveMeaningEn,
     required this.note,
     this.noteEn = '',
+    this.karte,
+    this.karten = const [],
   });
 
   factory ReflexivVerb.fromJson(Map<String, dynamic> j) => ReflexivVerb(
@@ -104,6 +106,10 @@ class ReflexivVerb {
         nonReflexiveMeaningEn: j['non_reflexive_meaning_en'] as String?,
         note                 : j['note']             as String,
         noteEn               : (j['note_en'] as String?) ?? '',
+        karte                : j['karte'] as String?,
+        karten               : [
+          for (final k in (j['karten'] as List?) ?? const []) k as String,
+        ],
       );
 
   final int                    id;
@@ -127,4 +133,13 @@ class ReflexivVerb {
   final String?                nonReflexiveMeaningEn;
   final String                 note;   // FA-Hinweis
   final String                 noteEn; // EN-Hinweis (فاز L: nur EINE Sprache wird gezeigt)
+
+  /// Wortschatz 4ه (Lukas 2026-12-07/08): id der Wortkarte dieser Zeile
+  /// (die Bedeutung des Decks, ausdrücklich in den Daten, nie geraten).
+  final String?                karte;
+
+  /// Alle Karten der Zeile in Deck-Reihenfolge: Satzkarten (auch der Satz
+  /// ohne «sich»), die Wortkarte, die Präpositionskarten — genau wie im
+  /// Buch «Reflexivverben».
+  final List<String>           karten;
 }

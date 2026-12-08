@@ -151,6 +151,11 @@ class PruefungenHomeScreen extends StatelessWidget {
       color : Color(0xFF2E7D32),
       deckId: '${standardDeckPraefix}buch:dativ_akkusativ_verben',
     ),
+    (
+      icon  : Icons.loop_rounded,
+      color : Color(0xFF00838F),
+      deckId: '${standardDeckPraefix}buch:reflexivverben',
+    ),
   ];
 }
 

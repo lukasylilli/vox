@@ -15,13 +15,23 @@
 //          nach» ⇒ «die Suche nach»), eine Auswahl wäre keine Frage.
 //          Regel: [uebungenImmerSchreiben].
 //          Schreiben wird GENAU verglichen (Entscheidung 5).
+//          Deck ③: kasus_fragen.dart · Deck ④: reflexiv_fragen.dart.
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
 import '../../vokabular/data/wort_familie.dart' show wortartReihe;
 import 'kasus_fragen.dart';
+import 'reflexiv_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
+export 'reflexiv_fragen.dart'
+    show
+        uebungenReflexiv,
+        uebungReflPronomen,
+        uebungReflKasus,
+        uebungReflMitOhne,
+        uebungReflStammformen,
+        reflOhne;
 
 const uebungPraeposition = 'praep_praeposition';
 const uebungKasus = 'praep_kasus';
@@ -37,7 +47,15 @@ const uebungStammformen = 'stammformen';
 
 /// Übungen, die NIE Auswahl sind (Lukas 2026-12-07): die richtige Antwort
 /// wäre unter den Optionen offensichtlich (gleicher Wortstamm wie die Frage).
-const uebungenImmerSchreiben = {uebungFamilieFormen, uebungFamilieLuecke};
+///
+/// Deck ④ (Lukas 2026-12-07): das Reflexivpronomen wird IMMER getippt, ohne
+/// Auswahl und ohne Hinweis auf die Wortart.
+const uebungenImmerSchreiben = {
+  uebungFamilieFormen,
+  uebungFamilieLuecke,
+  uebungReflPronomen,
+  uebungReflKasus,
+};
 
 /// Die neuen Übungen in Anzeigereihenfolge.
 const uebungenNeu = [
@@ -51,6 +69,10 @@ const uebungenNeu = [
   uebungKasusPronomen,
   uebungKasusStellung,
   uebungStammformen,
+  uebungReflPronomen,
+  uebungReflKasus,
+  uebungReflMitOhne,
+  uebungReflStammformen,
 ];
 
 /// Häufige feste Präpositionen — Ablenker für die Auswahl.
@@ -174,6 +196,9 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
     Map<String, Map<String, dynamic>> byId) {
   if (e == null) return false;
   if (uebungenKasus.contains(uebung)) return kasusUebungPasst(uebung, e, byId);
+  if (uebungenReflexiv.contains(uebung)) {
+    return reflUebungPasst(uebung, e, byId);
+  }
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -210,6 +235,9 @@ UebungFrage? uebungFrage(
   final r = zufall ?? Random();
   if (uebungenKasus.contains(uebung)) {
     return kasusUebungFrage(uebung, e, byId, schreiben: schreiben, zufall: r);
+  }
+  if (uebungenReflexiv.contains(uebung)) {
+    return reflUebungFrage(uebung, e, byId, schreiben: schreiben, zufall: r);
   }
   final pk = _pk(e)!;
   final id = e['id'] as String;

@@ -185,12 +185,14 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
       ]);
   await wenn(SuchBereich.reflexivVerben, () async => [
         for (final v in await ref.watch(reflexivVerbenProvider.future))
+          if (v.karte case final karte?)
           SuchEintrag(
             bereich: SuchBereich.reflexivVerben,
             titel: v.verbInfinitive,
             fa: v.meaningFa,
             en: v.meaningEn,
-            route: AppRoutes.reflexivDetail(v.id),
+            // Prinzip 9: die Deck-Zeile IST die Wortkarte (Deck ④, 4ه).
+            route: AppRoutes.vokabularWort(karte),
             niveau: v.cefrLevel,
             formen: [
               v.principalParts.praesens3sg,
