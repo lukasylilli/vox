@@ -330,6 +330,20 @@ TEIL 0 — GLOBALE REGELN
     Satz OHNE Reflexivpronomen dazu («Ich wasche das Auto.»): "wort" ohne
     «sich», "karten" = die Karte dieser Bedeutung, und kein Personalpronomen
     mich/dich/uns/euch/mir/dir im Satz (sonst sähe es reflexiv aus).
+    SATZKARTE Deck ⑤ Trennbare und untrennbare Verben (Lukas 2026-12-08/09):
+    genauso, id = "zusammenfassung_<Verb>_trennbar_<n>" (Verb ohne «sich»;
+    n zählt über beide Zeilen eines Doppelverbs weiter, z. B. übersetzen),
+    "details": { "deck": "trennbar", "karten": [id der Karte der
+    Deck-Bedeutung — bei Doppelverben die Karte DIESER Zeile], "satz",
+    "kasus_rollen" }; "wort" mit «sich», wenn die Karte reflexiv ist. Etwa 2
+    kurze Sätze je Zeile, immer in der Deck-Bedeutung. Trennbares Verb:
+    Hauptsatz mit getrenntem Präfix (Präsens, Präteritum oder Imperativ —
+    kein Modalverb, kein Nebensatz, kein Perfekt), z. B. «Ich hole dich
+    ab.». Untrennbares Verb: Präsens oder Perfekt (Partizip ohne ge-:
+    «Ich habe die Frage missverstanden.»). "kasus_rollen" wie oben
+    (Dativ-/Akkusativobjekte wörtlich); hat das Verb kein solches Objekt,
+    steht dort die Zeitangabe im Akkusativ («jeden Morgen», «nächste
+    Woche», «eine Stunde»). Präpositionalobjekte nie.
 30. KASUSKARTE (Entscheidung Lukas 2026-12-07, Deck ③): Ein Verb aus dem
     Deck «Dativ und Akkusativ Verben» bekommt
     "kasus_karte": { "typ": "dativ" | "akkusativ" | "dativ_akkusativ",
