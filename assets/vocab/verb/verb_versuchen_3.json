@@ -1,0 +1,203 @@
+{
+  "schema": "3.0",
+  "id": "verb_versuchen_3",
+  "wort": "versuchen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "خود را در (کاری تازه) امتحان کردن",
+      "(روشی را) آزمودن"
+    ],
+    "en": [
+      "to try one's hand (at)",
+      "to test (a method)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Kunst",
+    "Freizeit"
+  ],
+  "ipa": "fɛɐ̯ˈzuːxn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie versucht sich als Sängerin.",
+      "uebersetzung": {
+        "fa": "او خودش را در خوانندگی امتحان می‌کند.",
+        "en": "She is trying her hand as a singer."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach seiner Pensionierung versuchte er sich an einem Roman über seine Kindheit.",
+      "uebersetzung": {
+        "fa": "بعد از بازنشستگی، دست به نوشتن رمانی درباره‌ی کودکی‌اش زد.",
+        "en": "After retiring, he tried his hand at a novel about his childhood."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "ausprobieren",
+      "uebersetzung": {
+        "fa": "امتحان کردن",
+        "en": "to try out"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + suchen (جستجو کردن)",
+    "en": "ver- + suchen (to seek)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich an + Dat versuchen",
+        "bedeutung": "sich in etwas Neuem probieren",
+        "beispiel": "Ich versuche mich an einem Gedicht.",
+        "uebersetzung": {
+          "fa": "دارم خودم را در سرودن شعر امتحان می‌کنم.",
+          "en": "I'm trying my hand at a poem."
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "versuchen",
+      "praeteritum": "versuchte",
+      "partizip2": "versucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "versuche",
+        "du": "versuchst",
+        "er_sie_es": "versucht",
+        "wir": "versuchen",
+        "ihr": "versucht",
+        "sie_Sie": "versuchen"
+      },
+      "praeteritum": {
+        "ich": "versuchte",
+        "du": "versuchtest",
+        "er_sie_es": "versuchte",
+        "wir": "versuchten",
+        "ihr": "versuchtet",
+        "sie_Sie": "versuchten"
+      },
+      "konjunktiv1": {
+        "ich": "versuche",
+        "du": "versuchest",
+        "er_sie_es": "versuche",
+        "wir": "versuchen",
+        "ihr": "versuchet",
+        "sie_Sie": "versuchen"
+      },
+      "konjunktiv2": {
+        "ich": "versuchte",
+        "du": "versuchtest",
+        "er_sie_es": "versuchte",
+        "wir": "versuchten",
+        "ihr": "versuchtet",
+        "sie_Sie": "versuchten"
+      },
+      "imperativ": {
+        "du": "Versuche!",
+        "ihr": "Versucht!",
+        "Sie": "Versuchen Sie!"
+      }
+    },
+    "partizip1": "versuchend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "suchen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Roman",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "رمان",
+          "en": "novel"
+        },
+        "id_ref": "nomen_roman"
+      },
+      {
+        "wort": "der Mut",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شجاعت",
+          "en": "courage"
+        },
+        "id_ref": "nomen_mut"
+      },
+      {
+        "wort": "die Methode",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "روش",
+          "en": "method"
+        },
+        "id_ref": "nomen_methode"
+      },
+      {
+        "wort": "probieren",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "امتحان کردن، چشیدن",
+          "en": "to try, to taste"
+        },
+        "id_ref": "verb_probieren"
+      },
+      {
+        "wort": "schwer",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سنگین",
+          "en": "heavy"
+        },
+        "id_ref": "adjektiv_schwer"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

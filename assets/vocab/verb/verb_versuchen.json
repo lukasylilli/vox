@@ -1,0 +1,202 @@
+{
+  "schema": "3.0",
+  "id": "verb_versuchen",
+  "wort": "versuchen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تلاش کردن، سعی کردن",
+      "امتحان کردن (که آیا کاری شدنی است)"
+    ],
+    "en": [
+      "to try",
+      "to attempt"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "fɛɐ̯ˈzuːxn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich versuche, pünktlich zu sein.",
+      "uebersetzung": {
+        "fa": "سعی می‌کنم سر وقت باشم.",
+        "en": "I try to be on time."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Er versuchte vergeblich, die Tür zu öffnen, weil er den falschen Schlüssel hatte.",
+      "uebersetzung": {
+        "fa": "او بی‌نتیجه سعی کرد در را باز کند، چون کلید اشتباه را داشت.",
+        "en": "He tried in vain to open the door because he had the wrong key."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich versuche es noch einmal.",
+      "uebersetzung": {
+        "fa": "یک‌بار دیگر امتحان می‌کنم.",
+        "en": "I'll try it once more."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "es"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "probieren",
+      "uebersetzung": {
+        "fa": "امتحان کردن",
+        "en": "to try"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "aufgeben",
+      "uebersetzung": {
+        "fa": "منصرف شدن",
+        "en": "to give up"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + suchen (جستجو کردن)",
+    "en": "ver- + suchen (to seek)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "versuchen",
+      "praeteritum": "versuchte",
+      "partizip2": "versucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "versuche",
+        "du": "versuchst",
+        "er_sie_es": "versucht",
+        "wir": "versuchen",
+        "ihr": "versucht",
+        "sie_Sie": "versuchen"
+      },
+      "praeteritum": {
+        "ich": "versuchte",
+        "du": "versuchtest",
+        "er_sie_es": "versuchte",
+        "wir": "versuchten",
+        "ihr": "versuchtet",
+        "sie_Sie": "versuchten"
+      },
+      "konjunktiv1": {
+        "ich": "versuche",
+        "du": "versuchest",
+        "er_sie_es": "versuche",
+        "wir": "versuchen",
+        "ihr": "versuchet",
+        "sie_Sie": "versuchen"
+      },
+      "konjunktiv2": {
+        "ich": "versuchte",
+        "du": "versuchtest",
+        "er_sie_es": "versuchte",
+        "wir": "versuchten",
+        "ihr": "versuchtet",
+        "sie_Sie": "versuchten"
+      },
+      "imperativ": {
+        "du": "Versuche!",
+        "ihr": "Versucht!",
+        "Sie": "Versuchen Sie!"
+      }
+    },
+    "partizip1": "versuchend",
+    "nominalisierung": "der Versuch",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "suchen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "probieren",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "امتحان کردن، چشیدن",
+          "en": "to try, to taste"
+        },
+        "id_ref": "verb_probieren"
+      },
+      {
+        "wort": "der Mut",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شجاعت",
+          "en": "courage"
+        },
+        "id_ref": "nomen_mut"
+      },
+      {
+        "wort": "schwer",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سنگین",
+          "en": "heavy"
+        },
+        "id_ref": "adjektiv_schwer"
+      },
+      {
+        "wort": "das Problem",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مشکل",
+          "en": "problem"
+        },
+        "id_ref": "nomen_problem"
+      },
+      {
+        "wort": "die Methode",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "روش",
+          "en": "method"
+        },
+        "id_ref": "nomen_methode"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
