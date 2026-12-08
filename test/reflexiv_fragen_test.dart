@@ -236,6 +236,31 @@ void main() {
       }
     });
 
+    // Lukas 2026-12-08 «ثابت یا حذف‌شدنی»: wo ein Satz ohne «sich» zeigt,
+    // dass das Verb auch mit anderem Objekt geht, ist «sich» nie «fest».
+    test('sich_fest: nie «fest», wenn es einen Satz ohne «sich» gibt', () {
+      var fest = 0, weg = 0;
+      for (final z in deck) {
+        final f = z['sich_fest'];
+        if (f == null) continue;
+        expect(f, isA<bool>());
+        f == true ? fest++ : weg++;
+        final ohne = [
+          for (final k in (z['karten'] as List).cast<String>())
+            if (k.startsWith('zusammenfassung_'))
+              if (!rollen(karte(k)!).any(refl.contains)) k,
+        ];
+        if (f == true) expect(ohne, isEmpty, reason: '${z['karte']}');
+      }
+      expect(fest, greaterThan(30));
+      expect(weg, greaterThan(50));
+      final g = jsonDecode(File('assets/data/reflexiv_grammar.json')
+          .readAsStringSync()) as Map<String, dynamic>;
+      expect([
+        for (final x in (g['sections'] as List).take(2)) (x as Map)['section_id']
+      ], ['spezial_mich_mir', 'spezial_fest_weg']);
+    });
+
     test('alle Reflexivpronomen kommen vor (Lukas: alle Personen)', () {
       final p = <String>{};
       for (final f in Directory('assets/vocab/zusammenfassung')

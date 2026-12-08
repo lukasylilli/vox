@@ -80,6 +80,7 @@ class ReflexivVerb {
     this.noteEn = '',
     this.karte,
     this.karten = const [],
+    this.sichFest,
   });
 
   factory ReflexivVerb.fromJson(Map<String, dynamic> j) => ReflexivVerb(
@@ -110,6 +111,7 @@ class ReflexivVerb {
         karten               : [
           for (final k in (j['karten'] as List?) ?? const []) k as String,
         ],
+        sichFest             : j['sich_fest'] as bool?,
       );
 
   final int                    id;
@@ -142,4 +144,10 @@ class ReflexivVerb {
   /// ohne «sich»), die Wortkarte, die Präpositionskarten — genau wie im
   /// Buch «Reflexivverben».
   final List<String>           karten;
+
+  /// Lukas 2026-12-08 «ضمیر ثابت یا حذف‌شدنی»: true = «sich» lässt sich
+  /// nicht durch eine andere Person/Sache ersetzen (sich beeilen), false =
+  /// es geht (sich waschen ⇄ das Kind waschen). null = nicht sicher ⇒ kein
+  /// Etikett (Regel 3: lieber keins als ein falsches).
+  final bool?                  sichFest;
 }

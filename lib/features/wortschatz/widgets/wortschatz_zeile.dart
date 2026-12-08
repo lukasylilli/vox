@@ -19,7 +19,8 @@ import '../data/such_rang.dart';
 import 'word_list_item.dart';
 
 class WortschatzZeile extends StatelessWidget {
-  const WortschatzZeile({super.key, required this.treffer, this.suchText = ''});
+  const WortschatzZeile(
+      {super.key, required this.treffer, this.suchText = '', this.etikett});
 
   /// Zeile aus `wortschatzZeilen` — `wert` ist ein [WordModel] oder ein
   /// Index-Eintrag (Map).
@@ -28,6 +29,10 @@ class WortschatzZeile extends StatelessWidget {
   /// Die Suche, wie der Nutzer sie getippt hat — für die Zeile
   /// «Gebeugte Form: ging» unter Treffern aus einer Form.
   final String suchText;
+
+  /// Kleines Etikett unter dem Wort (Deck-Listen, z. B. «sich ثابت» in
+  /// Deck ④) — nur wenn es keinen Formen-Hinweis gibt.
+  final String? etikett;
 
   @override
   Widget build(BuildContext context) {
@@ -41,7 +46,23 @@ class WortschatzZeile extends StatelessWidget {
                   color: theme.colorScheme.primary,
                 ),
               )
-            : null;
+            : etikett != null
+                ? Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: Container(
+                      key: const ValueKey('zeile_etikett'),
+                      padding: const EdgeInsets.symmetric(
+                          horizontal: 6, vertical: 1),
+                      decoration: BoxDecoration(
+                        color: theme.colorScheme.secondaryContainer,
+                        borderRadius: BorderRadius.circular(4),
+                      ),
+                      child: Text(etikett!,
+                          style: theme.textTheme.labelSmall?.copyWith(
+                              color: theme.colorScheme.onSecondaryContainer)),
+                    ),
+                  )
+                : null;
     final eintrag = treffer.wert;
     if (eintrag is WordModel) {
       return WordListItem(

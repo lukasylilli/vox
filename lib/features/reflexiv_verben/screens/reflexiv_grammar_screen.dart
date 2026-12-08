@@ -174,6 +174,8 @@ class _SectionWidget extends StatelessWidget {
   }
 
   IconData _iconFor(String id) => switch (id) {
+        'spezial_mich_mir'            => Icons.star_rounded,
+        'spezial_fest_weg'            => Icons.star_rounded,
         'reflexive_pronouns'          => Icons.grid_on_rounded,
         'three_types'                 => Icons.category_rounded,
         'akkusativ_vs_dativ_pronoun'  => Icons.compare_arrows_rounded,

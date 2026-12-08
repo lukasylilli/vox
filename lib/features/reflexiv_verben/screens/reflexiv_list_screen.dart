@@ -210,9 +210,32 @@ class _ReflexivListScreenState extends ConsumerState<ReflexivListScreen> {
 
                 // Prinzip 9 (wie Deck ③): Zeilen wie in «Alle Wörter» —
                 // Satzkarten, Mutterkarte, Wortkarte, Präpositionskarten.
-                return DeckKartenListe(kartenIds: [
-                  for (final v in list) ...v.karten,
-                ]);
+                // Lukas 2026-12-08: Etikett «sich ثابت / حذف‌شدنی» an der
+                // Wortkarte jeder Zeile (nur wo sicher, Regel 3) und oben
+                // der Weg zur «آموزش ویژه» (Grammatikseite, ganz oben).
+                final fest = AppL10n.t(context, 'refl_sich_fest');
+                final weg = AppL10n.t(context, 'refl_sich_weg');
+                return DeckKartenListe(
+                  kartenIds: [for (final v in list) ...v.karten],
+                  etiketten: {
+                    for (final v in list)
+                      if (v.karte case final k?)
+                        if (v.sichFest case final f?) k: f ? fest : weg,
+                  },
+                  kopf: Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 4, 12, 8),
+                    child: Card(
+                      key: const ValueKey('refl_lehre_kopf'),
+                      margin: EdgeInsets.zero,
+                      child: ListTile(
+                        leading: const Icon(Icons.star_rounded),
+                        title: Text(AppL10n.t(context, 'refl_lehre_kopf')),
+                        trailing: const Icon(Icons.chevron_right_rounded),
+                        onTap: () => context.push(AppRoutes.reflexivGrammar),
+                      ),
+                    ),
+                  ),
+                );
               },
             ),
           ),

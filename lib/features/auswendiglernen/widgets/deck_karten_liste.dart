@@ -14,7 +14,12 @@ import '../../wortschatz/widgets/wortschatz_zeile.dart';
 import '../data/deck_karten.dart';
 
 class DeckKartenListe extends ConsumerWidget {
-  const DeckKartenListe({super.key, required this.kartenIds, this.deck});
+  const DeckKartenListe(
+      {super.key,
+      required this.kartenIds,
+      this.deck,
+      this.etiketten = const {},
+      this.kopf});
 
   /// Deck-Schlüssel (wie Regel 24, z. B. `verb_praep`) — dann steht vor
   /// jeder Familie die Zusammenfassungskarte dieses Decks.
@@ -23,6 +28,12 @@ class DeckKartenListe extends ConsumerWidget {
   /// Karten-ids in der Reihenfolge des Decks (ohne Mutterkarten — die
   /// kommen von selbst vor ihre erste Karte).
   final List<String> kartenIds;
+
+  /// Karten-id ⇒ kleines Etikett unter dem Wort (Deck ④: «sich ثابت»).
+  final Map<String, String> etiketten;
+
+  /// Optionaler Kopf über der ersten Zeile (Deck ④: «آموزش ویژه»).
+  final Widget? kopf;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -35,16 +46,22 @@ class DeckKartenListe extends ConsumerWidget {
         if (zeilen.isEmpty) {
           return Center(child: Text(AppL10n.t(context, 'empty_filter')));
         }
+        final k = kopf == null ? 0 : 1;
         return ListView.builder(
           padding: const EdgeInsets.fromLTRB(0, 4, 0, 80),
-          itemCount: zeilen.length,
-          itemBuilder: (_, i) => WortschatzZeile(
-            treffer: SuchTreffer<Object>(
-              wert: zeilen[i],
-              lemma: zeilen[i]['wort'] as String? ?? '',
-              rang: SuchRang.genau,
-            ),
-          ),
+          itemCount: zeilen.length + k,
+          itemBuilder: (_, j) {
+            if (j < k) return kopf!;
+            final i = j - k;
+            return WortschatzZeile(
+              etikett: etiketten[zeilen[i]['id']],
+              treffer: SuchTreffer<Object>(
+                wert: zeilen[i],
+                lemma: zeilen[i]['wort'] as String? ?? '',
+                rang: SuchRang.genau,
+              ),
+            );
+          },
         );
       },
     );
