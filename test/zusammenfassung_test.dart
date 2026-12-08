@@ -56,6 +56,7 @@ void main() {
       'praepositionen': 'nomen_verb_adjektiv_praeposition',
       'verb_praep': 'verben_mit_praepositionen',
       'dativ_akkusativ': 'dativ_akkusativ_verben',
+      'reflexiv': 'reflexivverben',
     };
     for (final z in zs) {
       final deck = (z['details'] as Map)['deck'];

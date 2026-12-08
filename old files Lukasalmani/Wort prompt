@@ -318,6 +318,18 @@ TEIL 0 — GLOBALE REGELN
     ihm, ihr, uns, euch, ihnen, Ihnen / mich, dich, ihn, sie, es …) und
     alle Artikel (der, die, das, Plural — Dativ und Akkusativ), damit in
     den Übungen alles geübt wird.
+    SATZKARTE Deck ④ Reflexivverben (Lukas 2026-12-07/08): genauso, id =
+    "zusammenfassung_<Verb>_reflexiv_<n>" (Verb ohne «sich»/«etw.»),
+    "details": { "deck": "reflexiv", "karten": [id der Karte der
+    Deck-Bedeutung], "satz", "kasus_rollen" }. Etwa 2 Sätze je Verb mit dem
+    Reflexivpronomen (mich, dich, sich, uns, euch / mir, dir) in
+    "kasus_rollen" unter seinem Kasus (mit Akkusativobjekt: «Ich wasche mir
+    die Hände.» ⇒ { "dativ": ["mir"], "akkusativ": ["die Hände"] }).
+    Präpositionalobjekte stehen NICHT in "kasus_rollen". Hat das Verb auch
+    eine Bedeutung ohne «sich» (Deck: non_reflexive_meaning), kommt EIN
+    Satz OHNE Reflexivpronomen dazu («Ich wasche das Auto.»): "wort" ohne
+    «sich», "karten" = die Karte dieser Bedeutung, und kein Personalpronomen
+    mich/dich/uns/euch/mir/dir im Satz (sonst sähe es reflexiv aus).
 30. KASUSKARTE (Entscheidung Lukas 2026-12-07, Deck ③): Ein Verb aus dem
     Deck «Dativ und Akkusativ Verben» bekommt
     "kasus_karte": { "typ": "dativ" | "akkusativ" | "dativ_akkusativ",
