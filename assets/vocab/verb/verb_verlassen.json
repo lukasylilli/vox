@@ -5,30 +5,31 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "ترک کردن، از (جایی) بیرون رفتن",
-      "(کسی را) ترک کردن، تنها گذاشتن",
-      "به (کسی/چیزی) اعتماد کردن"
+      "(به کسی یا چیزی) اعتماد کردن، روی (کسی) حساب کردن"
     ],
     "en": [
-      "to leave",
-      "to abandon",
-      "(sich) to rely on"
+      "to rely on, to count on"
     ]
   },
-  "niveau": "A2",
+  "niveau": "B1",
   "themen": [
-    "Alltag",
-    "Beziehungen"
+    "Gefühle",
+    "Alltag"
   ],
   "ipa": "fɛɐ̯ˈlasn̩",
-  "anmerkung": "Untrennbar (verließ, verlassen). Reflexiv: «sich auf jemanden verlassen» (= vertrauen). Partizip «verlassen» auch Adjektiv (= leer, einsam).",
+  "anmerkung": "Untrennbar (verließ, verlassen). Reflexiv: sich auf jemanden, etwas (Akk) verlassen. Darauf kannst du dich verlassen! (Da kannst du sicher sein!)",
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich verlasse um acht Uhr das Haus.",
+      "satz": "Auf ihn kann man sich verlassen.",
       "uebersetzung": {
-        "fa": "ساعت هشت از خانه بیرون می‌روم.",
-        "en": "I leave the house at eight."
+        "fa": "روی او می‌شود حساب کرد.",
+        "en": "You can rely on him."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
@@ -37,6 +38,11 @@
       "uebersetzung": {
         "fa": "می‌توانی مطمئن باشی که اگر مشکلی داشتی، کمکت می‌کنم.",
         "en": "You can rely on me helping you if you have problems."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "dich"
+        ]
       }
     }
   ],
@@ -56,6 +62,14 @@
         "en": "He can rely on his friend."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Auf mich kannst du dich immer verlassen.",
+      "uebersetzung": {
+        "fa": "همیشه می‌توانی روی من حساب کنی.",
+        "en": "You can always count on me."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "deck_hinweise": [
@@ -74,30 +88,38 @@
       },
       "quelle": "praepositionen",
       "muster": "sich auf + Akk verlassen"
+    },
+    {
+      "text": {
+        "fa": "با verlassen (بدون sich) که Akkusativ می‌گیرد (ترک کردن) کاملاً متفاوت است.",
+        "en": "Completely different from verlassen (without sich), which takes the accusative (to leave)."
+      },
+      "quelle": "reflexiv",
+      "muster": "sich auf + Akk verlassen"
     }
   ],
   "synonyme": [
-    {
-      "wort": "weggehen",
-      "uebersetzung": {
-        "fa": "رفتن",
-        "en": "to go away"
-      }
-    },
     {
       "wort": "vertrauen",
       "uebersetzung": {
         "fa": "اعتماد کردن",
         "en": "to trust"
       }
+    },
+    {
+      "wort": "bauen auf",
+      "uebersetzung": {
+        "fa": "حساب کردن روی",
+        "en": "to count on"
+      }
     }
   ],
   "antonyme": [
     {
-      "wort": "betreten",
+      "wort": "misstrauen",
       "uebersetzung": {
-        "fa": "وارد شدن",
-        "en": "to enter"
+        "fa": "بی‌اعتماد بودن",
+        "en": "to distrust"
       }
     }
   ],
@@ -111,7 +133,7 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "obligatorisch",
     "rektion": [
       {
         "muster": "sich auf + Akk verlassen",
@@ -176,40 +198,21 @@
       "praefix": "ver",
       "grundverb": "lassen",
       "wechselpraefix": false
-    }
+    },
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
-    "grundwort": "lassen",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "lassen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "گذاشتن، رها کردن",
-          "en": "to let"
-        },
-        "id_ref": "verb_lassen"
-      },
-      {
-        "wort": "verlassen",
-        "wortart": "adjektiv",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "متروک، تنها",
-          "en": "deserted, abandoned"
-        },
-        "id_ref": "adjektiv_verlassen"
-      },
-      {
-        "wort": "vertrauen",
-        "wortart": "verb",
+        "wort": "das Vertrauen",
+        "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "اعتماد کردن",
-          "en": "to trust"
+          "fa": "اعتماد",
+          "en": "trust"
         },
-        "id_ref": "verb_vertrauen"
+        "id_ref": "nomen_vertrauen"
       },
       {
         "wort": "zuverlässig",
@@ -222,14 +225,34 @@
         "id_ref": "adjektiv_zuverlaessig"
       },
       {
-        "wort": "weggehen",
-        "wortart": "verb",
+        "wort": "ehrlich",
+        "wortart": "adjektiv",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "رفتن",
-          "en": "to go away"
+          "fa": "صادق، راستگو",
+          "en": "honest"
         },
-        "id_ref": "verb_weggehen"
+        "id_ref": "adjektiv_ehrlich"
+      },
+      {
+        "wort": "trauen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اعتماد کردن",
+          "en": "to trust"
+        },
+        "id_ref": "verb_trauen"
+      },
+      {
+        "wort": "treu",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "وفادار",
+          "en": "loyal"
+        },
+        "id_ref": "adjektiv_treu"
       }
     ]
   },

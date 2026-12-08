@@ -1,0 +1,194 @@
+{
+  "schema": "3.0",
+  "id": "verb_orientieren_2",
+  "wort": "orientieren",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(خود را با چیزی) تطبیق دادن، (از چیزی) پیروی کردن، الگو گرفتن"
+    ],
+    "en": [
+      "to be guided by, to take one's cue from"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Arbeit",
+    "Denken"
+  ],
+  "ipa": "oʁi̯ɛnˈtiːʁən",
+  "anmerkung": "Bildungssprachlich: sich an bestimmten Leitbildern, am Markt, an den Kunden orientieren.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir orientieren uns am Lehrplan.",
+      "uebersetzung": {
+        "fa": "از برنامه‌ی درسی پیروی می‌کنیم.",
+        "en": "We follow the curriculum."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Bei der Planung orientieren wir uns an den Wünschen unserer Kunden.",
+      "uebersetzung": {
+        "fa": "در برنامه‌ریزی، خواسته‌های مشتری‌هایمان را مبنا قرار می‌دهیم.",
+        "en": "In our planning we are guided by our customers' wishes."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich richten nach",
+      "uebersetzung": {
+        "fa": "پیروی کردن از",
+        "en": "to go by"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "Orient (مشرق، جهت) + -ieren (پسوند فعل‌ساز)",
+    "en": "Orient (east, direction) + -ieren (verb suffix)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich an + Dat orientieren",
+        "bedeutung": "sich nach einem Vorbild, Maßstab richten",
+        "beispiel": "Die Preise orientieren sich am Markt.",
+        "uebersetzung": {
+          "fa": "قیمت‌ها از بازار پیروی می‌کنند.",
+          "en": "The prices are based on the market."
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "orientieren",
+      "praeteritum": "orientierte",
+      "partizip2": "orientiert"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "orientiere",
+        "du": "orientierst",
+        "er_sie_es": "orientiert",
+        "wir": "orientieren",
+        "ihr": "orientiert",
+        "sie_Sie": "orientieren"
+      },
+      "praeteritum": {
+        "ich": "orientierte",
+        "du": "orientiertest",
+        "er_sie_es": "orientierte",
+        "wir": "orientierten",
+        "ihr": "orientiertet",
+        "sie_Sie": "orientierten"
+      },
+      "konjunktiv1": {
+        "ich": "orientiere",
+        "du": "orientierest",
+        "er_sie_es": "orientiere",
+        "wir": "orientieren",
+        "ihr": "orientieret",
+        "sie_Sie": "orientieren"
+      },
+      "konjunktiv2": {
+        "ich": "orientierte",
+        "du": "orientiertest",
+        "er_sie_es": "orientierte",
+        "wir": "orientierten",
+        "ihr": "orientiertet",
+        "sie_Sie": "orientierten"
+      },
+      "imperativ": {
+        "du": "Orientiere!",
+        "ihr": "Orientiert!",
+        "Sie": "Orientieren Sie!"
+      }
+    },
+    "partizip1": "orientierend",
+    "nominalisierung": "die Orientierung",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Vorbild",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "الگو",
+          "en": "role model"
+        },
+        "id_ref": "nomen_vorbild"
+      },
+      {
+        "wort": "das Beispiel",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مثال",
+          "en": "example"
+        },
+        "id_ref": "nomen_beispiel"
+      },
+      {
+        "wort": "die Vorschrift",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مقررات، دستورالعمل",
+          "en": "regulation"
+        },
+        "id_ref": "nomen_vorschrift"
+      },
+      {
+        "wort": "abhängen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بستگی داشتن",
+          "en": "to depend"
+        },
+        "id_ref": "verb_abhaengen"
+      },
+      {
+        "wort": "anpassen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تطبیق دادن",
+          "en": "to adapt"
+        },
+        "id_ref": "verb_anpassen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

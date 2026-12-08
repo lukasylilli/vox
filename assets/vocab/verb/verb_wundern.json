@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "تعجب کردن",
-      "متعجب کردن"
+      "(کسی را) متعجب کردن، (برای کسی) عجیب بودن"
     ],
     "en": [
-      "to be surprised",
-      "to surprise"
+      "to surprise, to astonish (someone)"
     ]
   },
   "niveau": "B1",
@@ -18,7 +16,7 @@
     "Gefühle"
   ],
   "ipa": "ˈvʊndɐn",
-  "anmerkung": null,
+  "anmerkung": "Oft unpersönlich: Es wundert mich, dass er nicht anruft. Das wundert mich nicht.",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -30,51 +28,33 @@
       "uebersetzung": {
         "fa": "این مرا متعجب می‌کند.",
         "en": "That surprises me."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Ich habe mich gewundert, dass er so früh nach Hause gekommen ist.",
+      "niveau": "B2",
+      "satz": "Es wundert mich nicht, dass sie die Stelle bekommen hat, denn sie ist die Beste im Team.",
       "uebersetzung": {
-        "fa": "تعجب کردم که این‌قدر زود به خانه آمد.",
-        "en": "I was surprised that he came home so early."
+        "fa": "تعجب نمی‌کنم که آن شغل را گرفت، چون بهترینِ تیم است.",
+        "en": "It doesn't surprise me that she got the job, because she's the best in the team."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Er wunderte sich über das plötzliche Verschwinden seines Autos.",
-      "uebersetzung": {
-        "fa": "او از ناگهانی ناپدید شدن ماشینش متعجب شد.",
-        "en": "He was amazed at the sudden disappearance of his car."
-      },
-      "quelle": "praepositionen"
-    },
-    {
-      "satz": "Ich wundere mich über sein Verhalten.",
-      "uebersetzung": {
-        "fa": "از رفتارش تعجب می‌کنم.",
-        "en": "I'm amazed at his behaviour."
-      },
-      "quelle": "verb_praep"
-    }
-  ],
-  "deck_hinweise": [
-    {
-      "text": {
-        "fa": "افزوده از منابع. هم‌خانواده: das Wunder (معجزه).",
-        "en": "Added from supplementary sources. Related word: das Wunder (miracle)."
-      },
-      "quelle": "verb_praep",
-      "muster": "sich wundern über + Akk"
     }
   ],
   "synonyme": [
     {
-      "wort": "staunen",
+      "wort": "überraschen",
       "uebersetzung": {
-        "fa": "حیرت کردن",
-        "en": "to marvel"
+        "fa": "غافلگیر کردن",
+        "en": "to surprise"
       }
     },
     {
@@ -96,21 +76,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich wundern über + Akk",
-        "bedeutung": "über etwas erstaunt sein",
-        "beispiel": "Alle wunderten sich über seine Antwort.",
-        "uebersetzung": {
-          "fa": "همه از جوابش تعجب کردند.",
-          "en": "Everyone was surprised at his answer."
-        },
-        "frage_sache": "worüber",
-        "frage_person": "über wen",
-        "register": "neutral"
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "wundern",
       "praeteritum": "wunderte",
@@ -156,11 +123,52 @@
       }
     },
     "partizip1": "wundernd",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "Wunder",
+    "grundwort": null,
     "woerter": [
+      {
+        "wort": "überraschen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "غافلگیر کردن",
+          "en": "to surprise"
+        },
+        "id_ref": "verb_ueberraschen"
+      },
+      {
+        "wort": "überraschend",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "غافلگیرکننده",
+          "en": "surprising"
+        },
+        "id_ref": "adjektiv_ueberraschend"
+      },
+      {
+        "wort": "seltsam",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "عجیب",
+          "en": "strange"
+        },
+        "id_ref": "adjektiv_seltsam"
+      },
+      {
+        "wort": "komisch",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خنده‌دار",
+          "en": "funny"
+        },
+        "id_ref": "adjektiv_komisch"
+      },
       {
         "wort": "das Wunder",
         "wortart": "nomen",
@@ -170,46 +178,6 @@
           "en": "miracle"
         },
         "id_ref": "nomen_wunder"
-      },
-      {
-        "wort": "überrascht",
-        "wortart": "adjektiv",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "متعجب",
-          "en": "surprised"
-        },
-        "id_ref": "adjektiv_ueberrascht"
-      },
-      {
-        "wort": "staunen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "حیرت کردن",
-          "en": "to marvel"
-        },
-        "id_ref": "verb_staunen"
-      },
-      {
-        "wort": "komisch",
-        "wortart": "adjektiv",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "عجیب",
-          "en": "strange"
-        },
-        "id_ref": "adjektiv_komisch"
-      },
-      {
-        "wort": "die Überraschung",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "غافلگیری",
-          "en": "surprise"
-        },
-        "id_ref": "nomen_ueberraschung"
       }
     ]
   },

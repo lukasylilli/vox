@@ -6,11 +6,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "قرار گذاشتن"
+      "(درباره‌ی چیزی) توافق کردن، قرار گذاشتن (که …)"
     ],
     "en": [
-      "to arrange (to meet)",
-      "to agree on"
+      "to agree (on), to arrange"
     ]
   },
   "niveau": "A2",
@@ -18,7 +17,7 @@
     "Freizeit"
   ],
   "ipa": "fɛɐ̯ˈʔapˌʁeːdn̩",
-  "anmerkung": null,
+  "anmerkung": "Mit Akkusativ oder dass-Satz: einen Termin, ein Zeichen verabreden; verabreden, dass …",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -26,14 +25,14 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Wir verabreden uns für morgen.",
+      "satz": "Wir verabreden einen Treffpunkt.",
       "uebersetzung": {
-        "fa": "برای فردا قرار می‌گذاریم.",
-        "en": "We're arranging to meet tomorrow."
+        "fa": "یک محل دیدار تعیین می‌کنیم.",
+        "en": "We agree on a meeting point."
       },
       "kasus_rollen": {
         "akkusativ": [
-          "uns"
+          "einen Treffpunkt"
         ]
       }
     },
@@ -51,7 +50,7 @@
       "wort": "vereinbaren",
       "uebersetzung": {
         "fa": "توافق کردن",
-        "en": "to agree"
+        "en": "to agree on"
       }
     },
     {
@@ -73,18 +72,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich verabreden mit + Dat",
-        "bedeutung": "einen Termin für ein Treffen ausmachen",
-        "beispiel": "Sie haben sich für nächsten Freitag zur Verabredung verabredet.",
-        "uebersetzung": {
-          "fa": "برای جمعه آینده قرار ملاقات گذاشته‌اند.",
-          "en": "They have arranged to meet next Friday."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "verabreden",
       "praeteritum": "verabredete",
@@ -138,31 +127,11 @@
     },
     "verbklasse": "schwach",
     "ablaut": null,
-    "reflexivpronomen_kasus": "akkusativ"
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
-      {
-        "wort": "die Verabredung",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "قرار",
-          "en": "arrangement"
-        },
-        "id_ref": "nomen_verabredung"
-      },
-      {
-        "wort": "verabredet",
-        "wortart": "adjektiv",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "قرار گذاشته",
-          "en": "arranged (to meet)"
-        },
-        "id_ref": "adjektiv_verabredet"
-      },
       {
         "wort": "der Termin",
         "wortart": "nomen",
@@ -172,6 +141,16 @@
           "en": "appointment"
         },
         "id_ref": "nomen_termin"
+      },
+      {
+        "wort": "das Treffen",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دیدار",
+          "en": "meeting"
+        },
+        "id_ref": "nomen_treffen"
       },
       {
         "wort": "treffen",
@@ -184,14 +163,24 @@
         "id_ref": "verb_treffen"
       },
       {
-        "wort": "der Freund",
+        "wort": "planen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "برنامه‌ریزی کردن",
+          "en": "to plan"
+        },
+        "id_ref": "verb_planen"
+      },
+      {
+        "wort": "die Uhrzeit",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "دوست",
-          "en": "friend"
+          "fa": "ساعت (زمان)",
+          "en": "time (of day)"
         },
-        "id_ref": "nomen_freund"
+        "id_ref": "nomen_uhrzeit"
       }
     ]
   },

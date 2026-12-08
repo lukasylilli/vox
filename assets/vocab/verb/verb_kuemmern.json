@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "مراقبت کردن، رسیدگی کردن به",
-      "اهمیت داشتن برای کسی"
+      "مراقبت کردن (از)، رسیدگی کردن (به)",
+      "(به کسی یا چیزی) اهمیت دادن، توجه کردن"
     ],
     "en": [
       "to take care of, to look after",
-      "to concern"
+      "to pay attention to, to bother about"
     ]
   },
   "niveau": "A2",
@@ -19,7 +19,7 @@
     "Alltag"
   ],
   "ipa": "ˈkʏmɐn",
-  "anmerkung": "Meist reflexiv: «sich um etwas/jemanden kümmern». Nicht reflexiv: «Das kümmert mich nicht.» (ist mir egal).",
+  "anmerkung": "Reflexiv: sich um jemanden, etwas (Akk) kümmern. Meist verneint: sich nicht um Gerede kümmern. Umgangssprachlich auch ohne Objekt: Ich muss mich ein bisschen kümmern.",
   "berufe": [
     "pflege_medizin",
     "kinder_bildung"
@@ -34,6 +34,11 @@
       "uebersetzung": {
         "fa": "غذا با من.",
         "en": "I will take care of the food."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
@@ -42,6 +47,11 @@
       "uebersetzung": {
         "fa": "از وقتی مادرش بیمار شده، هر روز از او مراقبت می‌کند.",
         "en": "Since her mother has been ill, she has been looking after her every day."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     }
   ],
@@ -61,6 +71,14 @@
         "en": "The man must take care of his insurance policies."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Kannst du dich um meine Katze kümmern?",
+      "uebersetzung": {
+        "fa": "می‌توانی از گربه‌ام مراقبت کنی؟",
+        "en": "Can you look after my cat?"
+      },
+      "quelle": "reflexiv"
     }
   ],
   "synonyme": [
@@ -95,7 +113,7 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "obligatorisch",
     "rektion": [
       {
         "muster": "sich kümmern um + Akk",
@@ -155,7 +173,8 @@
       }
     },
     "partizip1": "kümmernd",
-    "nominalisierung": "der Kummer"
+    "nominalisierung": "der Kummer",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,

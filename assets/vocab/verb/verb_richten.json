@@ -5,25 +5,23 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "جهت دادن",
-      "آماده کردن",
-      "تنظیم کردن",
-      "قضاوت کردن"
+      "(به سمتی) گرفتن، متوجه کردن (دوربین، نگاه، اسلحه)",
+      "(سؤال، نامه، درخواست را به کسی) خطاب کردن",
+      "متوجه (کسی یا چیزی) شدن؛ علیه (کسی یا چیزی) بودن"
     ],
     "en": [
-      "to direct",
-      "to aim",
-      "to prepare",
-      "to judge"
+      "to point, to aim, to direct",
+      "to address (a question, a letter) to",
+      "(sich) to be directed (at, against)"
     ]
   },
   "niveau": "B1",
   "themen": [
-    "Alltag",
-    "Kommunikation"
+    "Kommunikation",
+    "Alltag"
   ],
   "ipa": "ˈʁɪçtn̩",
-  "anmerkung": "«etwas richten» = vorbereiten, in Ordnung bringen ist besonders süddeutsch/österreichisch.",
+  "anmerkung": "Reflexiv: sich auf jemanden, etwas richten (sich hinwenden); sich gegen jemanden, etwas richten (kritisieren). Das Wort an jemanden richten (jemanden ansprechen).",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -31,18 +29,28 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich richte das Frühstück.",
+      "satz": "Sie richtet die Kamera auf das Kind.",
       "uebersetzung": {
-        "fa": "صبحانه را آماده می‌کنم.",
-        "en": "I am preparing breakfast."
+        "fa": "دوربین را به طرف بچه می‌گیرد.",
+        "en": "She points the camera at the child."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Kamera"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Wir richten uns ganz nach Ihren Wünschen, damit die Feier perfekt wird.",
+      "niveau": "B2",
+      "satz": "Die Kritik der Bürger richtet sich vor allem gegen die hohen Mieten, die viele Familien kaum noch zahlen können.",
       "uebersetzung": {
-        "fa": "ما کاملاً طبق خواسته‌های شما عمل می‌کنیم تا جشن بی‌نقص شود.",
-        "en": "We will adapt entirely to your wishes so that the celebration is perfect."
+        "fa": "انتقاد شهروندان بیشتر متوجه اجاره‌های بالاست که خیلی از خانواده‌ها دیگر به‌سختی می‌توانند بپردازند.",
+        "en": "The citizens' criticism is directed above all at the high rents that many families can hardly afford any more."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     }
   ],
@@ -55,10 +63,10 @@
       }
     },
     {
-      "wort": "vorbereiten",
+      "wort": "wenden",
       "uebersetzung": {
-        "fa": "آماده کردن",
-        "en": "to prepare"
+        "fa": "برگرداندن، متوجه کردن",
+        "en": "to turn"
       }
     }
   ],
@@ -73,31 +81,40 @@
     "reflexiv": "optional",
     "rektion": [
       {
-        "muster": "etwas richten an + Akk",
-        "bedeutung": "etwas an jemanden adressieren",
-        "beispiel": "Bitte richten Sie Ihre Bewerbung an die Personalabteilung.",
-        "uebersetzung": {
-          "fa": "لطفاً درخواست کارتان را به بخش منابع انسانی بفرستید.",
-          "en": "Please address your application to the HR department."
-        }
-      },
-      {
-        "muster": "sich richten nach + Dat",
-        "bedeutung": "sich an etwas orientieren, von etwas abhängen",
-        "beispiel": "Der Preis richtet sich nach der Größe.",
-        "uebersetzung": {
-          "fa": "قیمت به اندازه بستگی دارد.",
-          "en": "The price depends on the size."
-        }
-      },
-      {
-        "muster": "etwas richten auf + Akk",
-        "bedeutung": "etwas in eine Richtung lenken",
+        "muster": "etw. auf + Akk richten",
+        "bedeutung": "in eine bestimmte Richtung lenken",
         "beispiel": "Er richtete den Blick auf die Tür.",
         "uebersetzung": {
           "fa": "او نگاهش را به در دوخت.",
           "en": "He directed his gaze at the door."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "etw. an + Akk richten",
+        "bedeutung": "eine Äußerung für jemanden bestimmen",
+        "beispiel": "Bitte richten Sie Ihre Bewerbung an die Personalabteilung.",
+        "uebersetzung": {
+          "fa": "لطفاً درخواست کارتان را به بخش منابع انسانی بفرستید.",
+          "en": "Please address your application to the HR department."
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wen",
+        "register": "formell"
+      },
+      {
+        "muster": "sich gegen + Akk richten",
+        "bedeutung": "sich kritisch gegen jemanden, etwas wenden",
+        "beispiel": "Gegen wen richtet sich Ihr Verdacht?",
+        "uebersetzung": {
+          "fa": "شک شما متوجه چه کسی است؟",
+          "en": "Who is your suspicion directed at?"
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -145,60 +162,61 @@
       }
     },
     "partizip1": "richtend",
-    "nominalisierung": "die Richtung"
+    "nominalisierung": "die Richtung",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "die Richtung",
+        "wort": "die Kamera",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "جهت",
-          "en": "direction"
+          "fa": "دوربین",
+          "en": "camera"
         },
-        "id_ref": "nomen_richtung"
+        "id_ref": "nomen_kamera"
       },
       {
-        "wort": "richtig",
-        "wortart": "adjektiv",
+        "wort": "der Blick",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "نگاه",
+          "en": "look"
+        },
+        "id_ref": "nomen_blick"
+      },
+      {
+        "wort": "zielen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "نشانه گرفتن",
+          "en": "to aim"
+        },
+        "id_ref": "verb_zielen"
+      },
+      {
+        "wort": "die Frage",
+        "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "درست",
-          "en": "right"
+          "fa": "سؤال",
+          "en": "question"
         },
-        "id_ref": "adjektiv_richtig"
+        "id_ref": "nomen_frage"
       },
       {
-        "wort": "der Richter",
+        "wort": "der Verdacht",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "قاضی",
-          "en": "judge"
+          "fa": "ظن",
+          "en": "suspicion"
         },
-        "id_ref": "nomen_richter"
-      },
-      {
-        "wort": "ausrichten",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "پیغام رساندن، تنظیم کردن",
-          "en": "to pass on, to align"
-        },
-        "id_ref": "verb_ausrichten"
-      },
-      {
-        "wort": "vorbereiten",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "آماده کردن",
-          "en": "to prepare"
-        },
-        "id_ref": "verb_vorbereiten"
+        "id_ref": "nomen_verdacht"
       }
     ]
   },

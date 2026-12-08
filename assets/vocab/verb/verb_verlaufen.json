@@ -5,54 +5,52 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "(کاری/رویدادی) پیش رفتن، برگزار شدن",
-      "(راه/مرز) امتداد داشتن",
-      "(خود را) گم کردن (پیاده)"
+      "(راه، مرز، خط) امتداد داشتن، کشیده شدن",
+      "(رد یا راه) در (جایی) گم شدن، ناپدید شدن"
     ],
     "en": [
-      "to go, to proceed",
-      "to run (road, border)",
-      "(sich) to get lost (on foot)"
+      "to run, to extend (of a road, a border, a line)",
+      "to peter out, to disappear (of a trail)"
     ]
   },
-  "niveau": "B1",
+  "niveau": "B2",
   "themen": [
-    "Alltag",
-    "Reisen"
+    "Verkehr",
+    "Natur"
   ],
   "ipa": "fɛɐ̯ˈlaʊ̯fn̩",
-  "anmerkung": "Untrennbar (verlief, verlaufen). Mit «sein»; «sich verlaufen» (= den Weg verlieren) mit «haben».",
+  "anmerkung": "Untrennbar (verlief, verlaufen), Perfekt mit «sein». Die Spur verläuft sich im Sand.",
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Die Prüfung ist gut verlaufen.",
+      "satz": "Die Straße verläuft am Fluss entlang.",
       "uebersetzung": {
-        "fa": "امتحان خوب پیش رفت.",
-        "en": "The exam went well."
+        "fa": "جاده در امتداد رودخانه کشیده شده است.",
+        "en": "The road runs along the river."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Wir haben uns im Wald verlaufen, weil das Handy keinen Empfang mehr hatte.",
+      "satz": "Die Grenze zwischen den beiden Ländern verläuft mitten durch das Gebirge, was den Handel lange erschwert hat.",
       "uebersetzung": {
-        "fa": "در جنگل گم شدیم، چون موبایل دیگر آنتن نداشت.",
-        "en": "We got lost in the forest because the mobile phone had no reception any more."
+        "fa": "مرز دو کشور درست از وسط کوهستان می‌گذرد، چیزی که مدت‌ها تجارت را سخت کرده است.",
+        "en": "The border between the two countries runs right through the mountains, which made trade difficult for a long time."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "ablaufen",
+      "wort": "sich erstrecken",
       "uebersetzung": {
-        "fa": "پیش رفتن، اتفاق افتادن",
-        "en": "to go, to proceed"
+        "fa": "امتداد داشتن",
+        "en": "to extend"
       }
     },
     {
-      "wort": "sich verirren",
+      "wort": "führen",
       "uebersetzung": {
-        "fa": "گم شدن",
-        "en": "to get lost"
+        "fa": "رفتن، منتهی شدن",
+        "en": "to lead"
       }
     }
   ],
@@ -67,7 +65,7 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "sein",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [],
     "stammformen": {
       "infinitiv": "verlaufen",
@@ -119,62 +117,61 @@
       "praefix": "ver",
       "grundverb": "laufen",
       "wechselpraefix": false
-    }
+    },
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "laufen",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "laufen",
-        "wortart": "verb",
-        "niveau": "A1",
+        "wort": "der Sand",
+        "wortart": "nomen",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "دویدن، رفتن",
-          "en": "to run"
+          "fa": "شن",
+          "en": "sand"
         },
-        "id_ref": "verb_laufen"
+        "id_ref": "nomen_sand"
       },
       {
-        "wort": "der Verlauf",
+        "wort": "der Fluss",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رودخانه",
+          "en": "river"
+        },
+        "id_ref": "nomen_fluss"
+      },
+      {
+        "wort": "das Gebirge",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "رشته‌کوه",
+          "en": "mountain range"
+        },
+        "id_ref": "nomen_gebirge"
+      },
+      {
+        "wort": "führen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "هدایت کردن",
+          "en": "to lead"
+        },
+        "id_ref": "verb_fuehren"
+      },
+      {
+        "wort": "das Ufer",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "روند",
-          "en": "course"
+          "fa": "ساحل (رود، دریاچه)",
+          "en": "bank"
         },
-        "homograph": "2",
-        "id_ref": "nomen_verlauf_2"
-      },
-      {
-        "wort": "sich verirren",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "گم شدن",
-          "en": "to get lost"
-        },
-        "id_ref": "verb_sich_verirren"
-      },
-      {
-        "wort": "verfahren",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "(با ماشین) راه را گم کردن",
-          "en": "to get lost (driving)"
-        },
-        "id_ref": "verb_verfahren"
-      },
-      {
-        "wort": "der Weg",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "راه (به سوی مقصد)",
-          "en": "way"
-        },
-        "homograph": "2",
-        "id_ref": "nomen_weg_2"
+        "id_ref": "nomen_ufer"
       }
     ]
   },

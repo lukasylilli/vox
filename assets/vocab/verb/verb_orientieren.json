@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "جهت‌یابی کردن",
-      "اطلاعات کسب کردن، خود را با چیزی تطبیق دادن"
+      "جهت‌یابی کردن، راه را پیدا کردن",
+      "(در محیط یا موضوعی تازه) سر درآوردن، اول اوضاع را شناختن"
     ],
     "en": [
-      "to orient oneself",
-      "to be guided by"
+      "to find one's way, to orient oneself",
+      "to get one's bearings"
     ]
   },
   "niveau": "B2",
@@ -33,14 +33,24 @@
       "uebersetzung": {
         "fa": "اینجا نمی‌توانم جهت را پیدا کنم.",
         "en": "I can't get my bearings here."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
       "niveau": "B2",
-      "satz": "Bei der Planung orientieren wir uns an den Wünschen unserer Kunden.",
+      "satz": "Weil die Schilder nur auf Japanisch waren, konnten wir uns am Bahnhof kaum orientieren.",
       "uebersetzung": {
-        "fa": "در برنامه‌ریزی، خواسته‌های مشتری‌هایمان را مبنا قرار می‌دهیم.",
-        "en": "In our planning we are guided by our customers' wishes."
+        "fa": "چون تابلوها فقط به ژاپنی بودند، در ایستگاه به‌سختی راهمان را پیدا می‌کردیم.",
+        "en": "Because the signs were only in Japanese, we could hardly find our way around the station."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
       }
     }
   ],
@@ -52,6 +62,14 @@
         "en": "He orients himself by the stars for navigation."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "So viele Informationen! Ich muss mich erst mal orientieren.",
+      "uebersetzung": {
+        "fa": "این همه اطلاعات! باید اول خودم را پیدا کنم.",
+        "en": "So much information! I need to get my bearings first."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "synonyme": [
@@ -81,16 +99,19 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "obligatorisch",
     "rektion": [
       {
-        "muster": "sich orientieren an + Dat",
-        "bedeutung": "etwas als Maßstab nehmen",
-        "beispiel": "Die Preise orientieren sich am Markt.",
+        "muster": "sich an + Dat orientieren",
+        "bedeutung": "sich nach etwas richten, um den Weg zu finden",
+        "beispiel": "Im Wald orientieren wir uns an der Sonne.",
         "uebersetzung": {
-          "fa": "قیمت‌ها از بازار پیروی می‌کنند.",
-          "en": "The prices are based on the market."
-        }
+          "fa": "در جنگل با خورشید جهت را پیدا می‌کنیم.",
+          "en": "In the forest we find our way by the sun."
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -138,7 +159,8 @@
       }
     },
     "partizip1": "orientierend",
-    "nominalisierung": "die Orientierung"
+    "nominalisierung": "die Orientierung",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,

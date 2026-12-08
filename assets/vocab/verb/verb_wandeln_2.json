@@ -1,0 +1,206 @@
+{
+  "schema": "3.0",
+  "id": "verb_wandeln_2",
+  "wort": "wandeln",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "دگرگون کردن، تغییر دادن",
+      "(به چیز دیگری) تبدیل کردن"
+    ],
+    "en": [
+      "to change, to alter",
+      "to transform, to convert (into)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Gesellschaft",
+    "Technik"
+  ],
+  "ipa": "ˈvandl̩n",
+  "anmerkung": "Gehoben. Rechtssprache: einen Kaufvertrag wandeln (rückgängig machen).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Krise hat ihn gewandelt.",
+      "uebersetzung": {
+        "fa": "این بحران او را دگرگون کرد.",
+        "en": "The crisis changed him."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "In dem alten Kraftwerk wird heute Sonnenenergie in Strom gewandelt, den die ganze Stadt nutzt.",
+      "uebersetzung": {
+        "fa": "در نیروگاه قدیمی امروز انرژی خورشید به برقی تبدیل می‌شود که تمام شهر از آن استفاده می‌کند.",
+        "en": "In the old power station solar energy is now converted into electricity that the whole town uses."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "verändern",
+      "uebersetzung": {
+        "fa": "تغییر دادن",
+        "en": "to change"
+      }
+    },
+    {
+      "wort": "verwandeln",
+      "uebersetzung": {
+        "fa": "تبدیل کردن",
+        "en": "to transform"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "bewahren",
+      "uebersetzung": {
+        "fa": "حفظ کردن",
+        "en": "to preserve"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "از آلمانی کهن wantalōn (چرخاندن، تغییر دادن)",
+    "en": "from Old High German wantalōn (to turn, to change)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etw. in + Akk wandeln",
+        "bedeutung": "zu etwas anderem werden lassen",
+        "beispiel": "Die Anlage wandelt Wind in Strom.",
+        "uebersetzung": {
+          "fa": "این دستگاه باد را به برق تبدیل می‌کند.",
+          "en": "The plant converts wind into electricity."
+        },
+        "frage_sache": "worein",
+        "frage_person": null,
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "wandeln",
+      "praeteritum": "wandelte",
+      "partizip2": "gewandelt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "wandle",
+        "du": "wandelst",
+        "er_sie_es": "wandelt",
+        "wir": "wandeln",
+        "ihr": "wandelt",
+        "sie_Sie": "wandeln"
+      },
+      "praeteritum": {
+        "ich": "wandelte",
+        "du": "wandeltest",
+        "er_sie_es": "wandelte",
+        "wir": "wandelten",
+        "ihr": "wandeltet",
+        "sie_Sie": "wandelten"
+      },
+      "konjunktiv1": {
+        "ich": "wandle",
+        "du": "wandlest",
+        "er_sie_es": "wandle",
+        "wir": "wandeln",
+        "ihr": "wandlet",
+        "sie_Sie": "wandeln"
+      },
+      "konjunktiv2": {
+        "ich": "wandelte",
+        "du": "wandeltest",
+        "er_sie_es": "wandelte",
+        "wir": "wandelten",
+        "ihr": "wandeltet",
+        "sie_Sie": "wandelten"
+      },
+      "imperativ": {
+        "du": "Wandle!",
+        "ihr": "Wandelt!",
+        "Sie": "Wandeln Sie!"
+      }
+    },
+    "partizip1": "wandelnd",
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Wandel",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "دگرگونی",
+          "en": "change"
+        },
+        "id_ref": "nomen_wandel"
+      },
+      {
+        "wort": "die Energie",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انرژی",
+          "en": "energy"
+        },
+        "id_ref": "nomen_energie"
+      },
+      {
+        "wort": "neu",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نو، جدید",
+          "en": "new"
+        },
+        "id_ref": "adjektiv_neu"
+      },
+      {
+        "wort": "wechseln",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "عوض کردن",
+          "en": "to change"
+        },
+        "id_ref": "verb_wechseln"
+      },
+      {
+        "wort": "der Fortschritt",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پیشرفت",
+          "en": "progress"
+        },
+        "id_ref": "nomen_fortschritt"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

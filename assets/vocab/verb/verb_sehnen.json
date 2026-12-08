@@ -31,6 +31,11 @@
       "uebersetzung": {
         "fa": "دلم برایت تنگ است.",
         "en": "I long for you."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
@@ -39,6 +44,11 @@
       "uebersetzung": {
         "fa": "بعد از زمستان طولانی، همه آرزوی آفتاب و روزهای گرم را دارند.",
         "en": "After the long winter, everyone longs for sun and warm days."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     }
   ],
@@ -157,7 +167,8 @@
       }
     },
     "partizip1": "sehnend",
-    "nominalisierung": "die Sehnsucht"
+    "nominalisierung": "die Sehnsucht",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,

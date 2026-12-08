@@ -1,0 +1,191 @@
+{
+  "schema": "3.0",
+  "id": "verb_verlassen_3",
+  "wort": "verlassen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کسی را) ترک کردن، تنها گذاشتن",
+      "(نیرو، امید، جرئت) از دست رفتن، (کسی را) رها کردن"
+    ],
+    "en": [
+      "to leave, to abandon (someone)",
+      "to desert (of strength, hope, courage)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Familie",
+    "Gefühle"
+  ],
+  "ipa": "fɛɐ̯ˈlasn̩",
+  "anmerkung": "Verhüllend: Er hat uns für immer verlassen (ist gestorben). Übertragen: Der Mut verließ sie.",
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er hat seine Frau verlassen.",
+      "uebersetzung": {
+        "fa": "او همسرش را ترک کرد.",
+        "en": "He has left his wife."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "seine Frau"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Kurz vor dem Ziel verließen ihn die Kräfte, sodass er die letzten Meter gehen musste.",
+      "uebersetzung": {
+        "fa": "کمی مانده به خط پایان، نیرویش تمام شد و مجبور شد چند متر آخر را راه برود.",
+        "en": "Shortly before the finish his strength deserted him, so he had to walk the last few metres."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "im Stich lassen",
+      "uebersetzung": {
+        "fa": "تنها گذاشتن، رها کردن",
+        "en": "to leave in the lurch"
+      }
+    },
+    {
+      "wort": "sich trennen",
+      "uebersetzung": {
+        "fa": "جدا شدن",
+        "en": "to separate"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- (دور) + lassen (رها کردن)",
+    "en": "ver- (away) + lassen (to let, to leave)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "verlassen",
+      "praeteritum": "verließ",
+      "partizip2": "verlassen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verlasse",
+        "du": "verlässt",
+        "er_sie_es": "verlässt",
+        "wir": "verlassen",
+        "ihr": "verlasst",
+        "sie_Sie": "verlassen"
+      },
+      "praeteritum": {
+        "ich": "verließ",
+        "du": "verließest",
+        "er_sie_es": "verließ",
+        "wir": "verließen",
+        "ihr": "verließt",
+        "sie_Sie": "verließen"
+      },
+      "konjunktiv1": {
+        "ich": "verlasse",
+        "du": "verlassest",
+        "er_sie_es": "verlasse",
+        "wir": "verlassen",
+        "ihr": "verlasset",
+        "sie_Sie": "verlassen"
+      },
+      "konjunktiv2": {
+        "ich": "verließe",
+        "du": "verließest",
+        "er_sie_es": "verließe",
+        "wir": "verließen",
+        "ihr": "verließet",
+        "sie_Sie": "verließen"
+      },
+      "imperativ": {
+        "du": "Verlass!",
+        "ihr": "Verlasst!",
+        "Sie": "Verlassen Sie!"
+      }
+    },
+    "partizip1": "verlassend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "lassen",
+      "wechselpraefix": false
+    },
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Familie",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خانواده",
+          "en": "family"
+        },
+        "id_ref": "nomen_familie"
+      },
+      {
+        "wort": "allein",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تنها",
+          "en": "alone"
+        },
+        "id_ref": "adjektiv_allein"
+      },
+      {
+        "wort": "trennen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جدا کردن",
+          "en": "to separate"
+        },
+        "id_ref": "verb_trennen"
+      },
+      {
+        "wort": "die Ehe",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ازدواج",
+          "en": "marriage"
+        },
+        "id_ref": "nomen_ehe"
+      },
+      {
+        "wort": "der Mut",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شجاعت",
+          "en": "courage"
+        },
+        "id_ref": "nomen_mut"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

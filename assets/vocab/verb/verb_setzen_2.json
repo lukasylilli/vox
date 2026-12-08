@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_setzen_2",
+  "wort": "setzen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کسی یا چیزی را جایی) گذاشتن، نشاندن",
+      "(کسی یا چیزی را در وضعیتی) قرار دادن (در جریان گذاشتن، به کار انداختن)"
+    ],
+    "en": [
+      "to put, to place, to sit (someone somewhere)",
+      "to put, to set (in a state: in motion, under pressure)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈzɛt͡sn̩",
+  "anmerkung": "In festen Wendungen: etwas in Gang setzen, jemanden unter Druck setzen, jemanden in Kenntnis setzen, etwas aufs Spiel setzen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie setzt das Baby auf den Boden.",
+      "uebersetzung": {
+        "fa": "بچه را روی زمین می‌نشاند.",
+        "en": "She puts the baby down on the floor."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Baby"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Sie setzte das Kind auf den Stuhl, damit sie ihm die Schuhe anziehen konnte.",
+      "uebersetzung": {
+        "fa": "او بچه را روی صندلی نشاند تا بتواند کفش‌هایش را پایش کند.",
+        "en": "She sat the child on the chair so that she could put its shoes on."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Kind"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "stellen",
+      "uebersetzung": {
+        "fa": "گذاشتن (ایستاده)",
+        "en": "to put"
+      }
+    },
+    {
+      "wort": "legen",
+      "uebersetzung": {
+        "fa": "گذاشتن (خوابیده)",
+        "en": "to lay"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "sitzen (نشستن) — فعل سببی",
+    "en": "sitzen (to sit) — causative verb"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "setzen",
+      "praeteritum": "setzte",
+      "partizip2": "gesetzt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "setze",
+        "du": "setzt",
+        "er_sie_es": "setzt",
+        "wir": "setzen",
+        "ihr": "setzt",
+        "sie_Sie": "setzen"
+      },
+      "praeteritum": {
+        "ich": "setzte",
+        "du": "setztest",
+        "er_sie_es": "setzte",
+        "wir": "setzten",
+        "ihr": "setztet",
+        "sie_Sie": "setzten"
+      },
+      "konjunktiv1": {
+        "ich": "setze",
+        "du": "setzest",
+        "er_sie_es": "setze",
+        "wir": "setzen",
+        "ihr": "setzet",
+        "sie_Sie": "setzen"
+      },
+      "konjunktiv2": {
+        "ich": "setzte",
+        "du": "setztest",
+        "er_sie_es": "setzte",
+        "wir": "setzten",
+        "ihr": "setztet",
+        "sie_Sie": "setzten"
+      },
+      "imperativ": {
+        "du": "Setze!",
+        "ihr": "Setzt!",
+        "Sie": "Setzen Sie!"
+      }
+    },
+    "partizip1": "setzend",
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "stellen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گذاشتن (ایستاده)",
+          "en": "to put"
+        },
+        "id_ref": "verb_stellen"
+      },
+      {
+        "wort": "legen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گذاشتن (به حالت خوابیده)",
+          "en": "to lay, to put"
+        },
+        "id_ref": "verb_legen"
+      },
+      {
+        "wort": "das Kind",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بچه",
+          "en": "child"
+        },
+        "id_ref": "nomen_kind"
+      },
+      {
+        "wort": "das Baby",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نوزاد",
+          "en": "baby"
+        },
+        "id_ref": "nomen_baby"
+      },
+      {
+        "wort": "der Tisch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "میز",
+          "en": "table"
+        },
+        "id_ref": "nomen_tisch"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

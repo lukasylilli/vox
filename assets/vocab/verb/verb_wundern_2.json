@@ -1,0 +1,236 @@
+{
+  "schema": "3.0",
+  "id": "verb_wundern_2",
+  "wort": "wundern",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تعجب کردن، متعجب شدن"
+    ],
+    "en": [
+      "to be surprised, to wonder"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gefühle"
+  ],
+  "ipa": "ˈvʊndɐn",
+  "anmerkung": "Reflexiv: sich über jemanden, etwas (Akk) wundern.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich wundere mich.",
+      "uebersetzung": {
+        "fa": "تعجب می‌کنم.",
+        "en": "I'm surprised."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Ich habe mich gewundert, dass er so früh nach Hause gekommen ist.",
+      "uebersetzung": {
+        "fa": "تعجب کردم که این‌قدر زود به خانه آمد.",
+        "en": "I was surprised that he came home so early."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Er wunderte sich über das plötzliche Verschwinden seines Autos.",
+      "uebersetzung": {
+        "fa": "او از ناگهانی ناپدید شدن ماشینش متعجب شد.",
+        "en": "He was amazed at the sudden disappearance of his car."
+      },
+      "quelle": "praepositionen"
+    },
+    {
+      "satz": "Ich wundere mich über sein Verhalten.",
+      "uebersetzung": {
+        "fa": "از رفتارش تعجب می‌کنم.",
+        "en": "I'm amazed at his behaviour."
+      },
+      "quelle": "verb_praep"
+    },
+    {
+      "satz": "Über sein Verhalten kann man sich nur wundern.",
+      "uebersetzung": {
+        "fa": "از رفتار او فقط می‌توان تعجب کرد.",
+        "en": "His behaviour can only make you wonder."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "افزوده از منابع. هم‌خانواده: das Wunder (معجزه).",
+        "en": "Added from supplementary sources. Related word: das Wunder (miracle)."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich wundern über + Akk"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "staunen",
+      "uebersetzung": {
+        "fa": "شگفت‌زده شدن",
+        "en": "to be amazed"
+      }
+    },
+    {
+      "wort": "sich verwundern",
+      "uebersetzung": {
+        "fa": "تعجب کردن",
+        "en": "to be astonished"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "از das Wunder (معجزه، شگفتی)",
+    "en": "from das Wunder (miracle, wonder)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich wundern über + Akk",
+        "bedeutung": "über etwas erstaunt sein",
+        "beispiel": "Alle wunderten sich über seine Antwort.",
+        "uebersetzung": {
+          "fa": "همه از جوابش تعجب کردند.",
+          "en": "Everyone was surprised at his answer."
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "wundern",
+      "praeteritum": "wunderte",
+      "partizip2": "gewundert"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "wundere",
+        "du": "wunderst",
+        "er_sie_es": "wundert",
+        "wir": "wundern",
+        "ihr": "wundert",
+        "sie_Sie": "wundern"
+      },
+      "praeteritum": {
+        "ich": "wunderte",
+        "du": "wundertest",
+        "er_sie_es": "wunderte",
+        "wir": "wunderten",
+        "ihr": "wundertet",
+        "sie_Sie": "wunderten"
+      },
+      "konjunktiv1": {
+        "ich": "wundere",
+        "du": "wunderest",
+        "er_sie_es": "wundere",
+        "wir": "wundern",
+        "ihr": "wunderet",
+        "sie_Sie": "wundern"
+      },
+      "konjunktiv2": {
+        "ich": "wunderte",
+        "du": "wundertest",
+        "er_sie_es": "wunderte",
+        "wir": "wunderten",
+        "ihr": "wundertet",
+        "sie_Sie": "wunderten"
+      },
+      "imperativ": {
+        "du": "Wundere!",
+        "ihr": "Wundert!",
+        "Sie": "Wundern Sie!"
+      }
+    },
+    "partizip1": "wundernd",
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": "Wunder",
+    "woerter": [
+      {
+        "wort": "das Wunder",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "معجزه",
+          "en": "miracle"
+        },
+        "id_ref": "nomen_wunder"
+      },
+      {
+        "wort": "überrascht",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "متعجب",
+          "en": "surprised"
+        },
+        "id_ref": "adjektiv_ueberrascht"
+      },
+      {
+        "wort": "staunen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حیرت کردن",
+          "en": "to marvel"
+        },
+        "id_ref": "verb_staunen"
+      },
+      {
+        "wort": "komisch",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "عجیب",
+          "en": "strange"
+        },
+        "id_ref": "adjektiv_komisch"
+      },
+      {
+        "wort": "die Überraschung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "غافلگیری",
+          "en": "surprise"
+        },
+        "id_ref": "nomen_ueberraschung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,210 @@
+{
+  "schema": "3.0",
+  "id": "verb_richten_2",
+  "wort": "richten",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(از کسی یا چیزی) پیروی کردن، خود را با (کسی) تنظیم کردن",
+      "(به چیزی) بستگی داشتن"
+    ],
+    "en": [
+      "to comply with, to go by, to fit in with",
+      "to depend on"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Alltag",
+    "Arbeit"
+  ],
+  "ipa": "ˈʁɪçtn̩",
+  "anmerkung": "Reflexiv: sich nach jemandem, etwas (Dat) richten. Wonach richtet sich der Preis?",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich richte mich ganz nach dir.",
+      "uebersetzung": {
+        "fa": "هر طور تو بخواهی.",
+        "en": "I'll fit in with whatever you want."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wir richten uns ganz nach Ihren Wünschen, damit die Feier perfekt wird.",
+      "uebersetzung": {
+        "fa": "ما کاملاً طبق خواسته‌های شما عمل می‌کنیم تا جشن بی‌نقص شود.",
+        "en": "We will adapt entirely to your wishes so that the celebration is perfect."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Immer sollen sich alle nach ihm richten.",
+      "uebersetzung": {
+        "fa": "همه باید همیشه از او پیروی کنند.",
+        "en": "Everyone always has to follow his lead."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "befolgen",
+      "uebersetzung": {
+        "fa": "پیروی کردن",
+        "en": "to follow"
+      }
+    },
+    {
+      "wort": "abhängen von",
+      "uebersetzung": {
+        "fa": "بستگی داشتن به",
+        "en": "to depend on"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich nach + Dat richten",
+        "bedeutung": "sich anpassen; von etwas abhängen",
+        "beispiel": "Der Preis richtet sich nach der Größe.",
+        "uebersetzung": {
+          "fa": "قیمت به اندازه بستگی دارد.",
+          "en": "The price depends on the size."
+        },
+        "frage_sache": "wonach",
+        "frage_person": "nach wem",
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "richten",
+      "praeteritum": "richtete",
+      "partizip2": "gerichtet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "richte",
+        "du": "richtest",
+        "er_sie_es": "richtet",
+        "wir": "richten",
+        "ihr": "richtet",
+        "sie_Sie": "richten"
+      },
+      "praeteritum": {
+        "ich": "richtete",
+        "du": "richtetest",
+        "er_sie_es": "richtete",
+        "wir": "richteten",
+        "ihr": "richtetet",
+        "sie_Sie": "richteten"
+      },
+      "konjunktiv1": {
+        "ich": "richte",
+        "du": "richtest",
+        "er_sie_es": "richte",
+        "wir": "richten",
+        "ihr": "richtet",
+        "sie_Sie": "richten"
+      },
+      "konjunktiv2": {
+        "ich": "richtete",
+        "du": "richtetest",
+        "er_sie_es": "richtete",
+        "wir": "richteten",
+        "ihr": "richtetet",
+        "sie_Sie": "richteten"
+      },
+      "imperativ": {
+        "du": "Richte!",
+        "ihr": "Richtet!",
+        "Sie": "Richten Sie!"
+      }
+    },
+    "partizip1": "richtend",
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "abhängen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بستگی داشتن",
+          "en": "to depend"
+        },
+        "id_ref": "verb_abhaengen"
+      },
+      {
+        "wort": "die Vorschrift",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مقررات، دستورالعمل",
+          "en": "regulation"
+        },
+        "id_ref": "nomen_vorschrift"
+      },
+      {
+        "wort": "das Vorbild",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "الگو",
+          "en": "role model"
+        },
+        "id_ref": "nomen_vorbild"
+      },
+      {
+        "wort": "anpassen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تطبیق دادن",
+          "en": "to adapt"
+        },
+        "id_ref": "verb_anpassen"
+      },
+      {
+        "wort": "der Wunsch",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آرزو",
+          "en": "wish"
+        },
+        "id_ref": "nomen_wunsch"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -30,6 +30,11 @@
       "uebersetzung": {
         "fa": "خجالت می‌کشم.",
         "en": "I am ashamed."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
@@ -38,6 +43,11 @@
       "uebersetzung": {
         "fa": "او آن‌قدر از اشتباهش شرمنده بود که به هیچ‌کس درباره‌اش نگفت.",
         "en": "He was so ashamed of his mistake that he told nobody about it."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     }
   ],
@@ -49,6 +59,14 @@
         "en": "He is ashamed of his behaviour at the party."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Also wirklich! Du solltest dich schämen!",
+      "uebersetzung": {
+        "fa": "واقعاً! باید از خودت خجالت بکشی!",
+        "en": "Honestly! You should be ashamed of yourself!"
+      },
+      "quelle": "reflexiv"
     }
   ],
   "synonyme": [
@@ -87,7 +105,10 @@
         "uebersetzung": {
           "fa": "لازم نیست از چیزی خجالت بکشی.",
           "en": "You don't have to be ashamed of anything."
-        }
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
       },
       {
         "muster": "sich schämen wegen + Gen",
@@ -96,7 +117,10 @@
         "uebersetzung": {
           "fa": "او به خاطر لهجه‌اش خجالت می‌کشد.",
           "en": "She is embarrassed about her accent."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "sich vor + Dat schämen",
@@ -105,7 +129,10 @@
         "uebersetzung": {
           "fa": "او جلوی دوستانش خجالت کشید.",
           "en": "He felt ashamed in front of his friends."
-        }
+        },
+        "frage_sache": "wovor",
+        "frage_person": "vor wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -153,7 +180,8 @@
       }
     },
     "partizip1": "schämend",
-    "nominalisierung": "die Scham"
+    "nominalisierung": "die Scham",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,

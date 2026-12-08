@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "تغییر دادن",
-      "دگرگون شدن"
+      "تغییر کردن، دگرگون شدن، تحول یافتن",
+      "(به چیز دیگری) تبدیل شدن"
     ],
     "en": [
-      "to change",
-      "to transform"
+      "to change, to transform (oneself)",
+      "to turn (into)"
     ]
   },
   "niveau": "C1",
@@ -19,7 +19,7 @@
     "Natur"
   ],
   "ipa": "ˈvandl̩n",
-  "anmerkung": "Gehoben auch «langsam gehen» – dann mit «sein» (sie sind durch den Park gewandelt).",
+  "anmerkung": "Reflexiv: sich wandeln; sich zu etwas wandeln. Gehobener als «sich verändern», meist für langsame Veränderungen.",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -31,6 +31,11 @@
       "uebersetzung": {
         "fa": "زمانه تغییر می‌کند.",
         "en": "Times are changing."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
@@ -39,7 +44,32 @@
       "uebersetzung": {
         "fa": "از زمان دیجیتالی شدن، دنیای کار اساساً دگرگون شده است.",
         "en": "Since digitalization the world of work has changed fundamentally."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Gesellschaft wandelt sich ständig.",
+      "uebersetzung": {
+        "fa": "جامعه دائماً در حال تغییر است.",
+        "en": "Society is constantly changing."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "بیشتر از verändern رسمی/ادبی است و به تحول تدریجی اشاره می‌کند.",
+        "en": "More formal/literary than verändern and refers to gradual transformation."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -69,7 +99,7 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "obligatorisch",
     "rektion": [],
     "stammformen": {
       "infinitiv": "wandeln",
@@ -116,7 +146,8 @@
       }
     },
     "partizip1": "wandelnd",
-    "nominalisierung": "der Wandel"
+    "nominalisierung": "der Wandel",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "Wandel",

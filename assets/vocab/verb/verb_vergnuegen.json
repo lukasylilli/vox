@@ -18,7 +18,7 @@
     "Freizeit"
   ],
   "ipa": "fɛɐ̯ˈɡnyːɡn̩",
-  "anmerkung": null,
+  "anmerkung": "Reflexiv: sich vergnügen (mit etwas, bei etwas).",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -30,6 +30,11 @@
       "uebersetzung": {
         "fa": "بچه‌ها در ساحل خوش می‌گذرانند.",
         "en": "The children are enjoying themselves on the beach."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
@@ -38,7 +43,22 @@
       "uebersetzung": {
         "fa": "در حالی که پدر و مادرها کار می‌کردند، نوجوانان در شهربازی خوش گذراندند.",
         "en": "While the parents were working, the teenagers enjoyed themselves at the fair."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Alle müssen arbeiten und Peter vergnügt sich am Strand.",
+      "uebersetzung": {
+        "fa": "همه باید کار کنند و پیتر در ساحل تفریح می‌کند.",
+        "en": "Everyone has to work and Peter's enjoying himself at the beach."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "synonyme": [
@@ -85,7 +105,10 @@
         "uebersetzung": {
           "fa": "با ورق‌بازی سرگرم است.",
           "en": "He amuses himself playing cards."
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -133,7 +156,8 @@
       }
     },
     "partizip1": "vergnügend",
-    "nominalisierung": "das Vergnügen"
+    "nominalisierung": "das Vergnügen",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "Vergnügen",

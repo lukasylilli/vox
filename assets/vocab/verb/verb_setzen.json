@@ -5,25 +5,18 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "گذاشتن",
-      "نشاندن",
-      "نشستن (بازتابی)",
-      "شرط بستن"
+      "نشستن، جا گرفتن (روی صندلی و …)"
     ],
     "en": [
-      "to put",
-      "to set",
-      "to sit down (reflexive)",
-      "to bet"
+      "to sit down"
     ]
   },
-  "niveau": "A2",
+  "niveau": "A1",
   "themen": [
-    "Alltag",
-    "Bewegung"
+    "Alltag"
   ],
   "ipa": "ˈzɛt͡sn̩",
-  "anmerkung": "«sich setzen» (Bewegung) ↔ «sitzen» (Zustand).",
+  "anmerkung": "«sich setzen» (Bewegung) ↔ «sitzen» (Zustand). In festen Wendungen: sich in Bewegung setzen, sich zur Wehr setzen, sich mit jemandem in Verbindung setzen.",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -35,30 +28,60 @@
       "uebersetzung": {
         "fa": "لطفاً بنشینید!",
         "en": "Please sit down!"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Sie setzte das Kind auf den Stuhl, damit sie ihm die Schuhe anziehen konnte.",
+      "niveau": "B2",
+      "satz": "Als der Arzt hereinkam, setzte er sich zu der Patientin ans Bett und erklärte ihr in Ruhe die Ergebnisse.",
       "uebersetzung": {
-        "fa": "او بچه را روی صندلی نشاند تا بتواند کفش‌هایش را پایش کند.",
-        "en": "She sat the child on the chair so that she could put its shoes on."
+        "fa": "دکتر وقتی وارد شد، کنار تخت بیمار نشست و با آرامش نتیجه‌ها را برایش توضیح داد.",
+        "en": "When the doctor came in, he sat down by the patient's bed and calmly explained the results to her."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ach, Frau Holzmann, setzen Sie sich doch.",
+      "uebersetzung": {
+        "fa": "آه، خانم هولزمان، لطفاً بنشینید.",
+        "en": "Oh, Mrs. Holzmann, please sit down."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "setzen (بدون sich) = چیزی را گذاشتن. sich setzen = نشستن (حرکت).",
+        "en": "setzen (without sich) = to put something down. sich setzen = to sit down (movement)."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
     {
-      "wort": "stellen",
+      "wort": "sich hinsetzen",
       "uebersetzung": {
-        "fa": "گذاشتن (ایستاده)",
-        "en": "to place"
+        "fa": "نشستن",
+        "en": "to sit down"
       }
     },
     {
-      "wort": "legen",
+      "wort": "Platz nehmen",
       "uebersetzung": {
-        "fa": "گذاشتن (خوابیده)",
-        "en": "to lay"
+        "fa": "نشستن (رسمی)",
+        "en": "to take a seat"
       }
     }
   ],
@@ -66,7 +89,7 @@
     {
       "wort": "aufstehen",
       "uebersetzung": {
-        "fa": "برخاستن",
+        "fa": "بلند شدن",
         "en": "to stand up"
       }
     }
@@ -81,25 +104,19 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "obligatorisch",
     "rektion": [
       {
-        "muster": "sich setzen auf + Akk / an + Akk",
-        "bedeutung": "Platz nehmen",
+        "muster": "sich auf + Akk / an + Akk setzen",
+        "bedeutung": "irgendwohin gehen und dort Platz nehmen",
         "beispiel": "Wir setzen uns an den Tisch.",
         "uebersetzung": {
           "fa": "ما سر میز می‌نشینیم.",
           "en": "We sit down at the table."
-        }
-      },
-      {
-        "muster": "setzen auf + Akk",
-        "bedeutung": "auf etwas wetten oder vertrauen",
-        "beispiel": "Die Firma setzt auf erneuerbare Energie.",
-        "uebersetzung": {
-          "fa": "شرکت روی انرژی تجدیدپذیر حساب باز کرده است.",
-          "en": "The company is betting on renewable energy."
-        }
+        },
+        "frage_sache": "wohin",
+        "frage_person": "zu wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -147,7 +164,8 @@
       }
     },
     "partizip1": "setzend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,
@@ -157,51 +175,51 @@
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "نشستن",
+          "fa": "نشستن، نشسته بودن",
           "en": "to sit"
         },
         "id_ref": "verb_sitzen"
       },
       {
-        "wort": "der Platz",
+        "wort": "das Sofa",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "جا (برای نشستن)، صندلی",
-          "en": "seat"
+          "fa": "کاناپه",
+          "en": "sofa"
         },
-        "homograph": "4",
-        "id_ref": "nomen_platz_4"
+        "id_ref": "nomen_sofa"
       },
       {
-        "wort": "der Stuhl",
+        "wort": "aufstehen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "از خواب بیدار شدن و برخاستن",
+          "en": "to get up"
+        },
+        "id_ref": "verb_aufstehen"
+      },
+      {
+        "wort": "der Tisch",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "صندلی",
-          "en": "chair"
+          "fa": "میز",
+          "en": "table"
         },
-        "id_ref": "nomen_stuhl"
+        "id_ref": "nomen_tisch"
       },
       {
-        "wort": "stellen",
+        "wort": "hinsetzen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "گذاشتن (ایستاده)",
-          "en": "to put"
+          "fa": "نشستن (جایی)",
+          "en": "to sit down"
         },
-        "id_ref": "verb_stellen"
-      },
-      {
-        "wort": "der Satz",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "جمله",
-          "en": "sentence"
-        },
-        "id_ref": "nomen_satz"
+        "homograph": "2",
+        "id_ref": "verb_hinsetzen_2"
       }
     ]
   },

@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_richten_3",
+  "wort": "richten",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "صاف کردن، جا انداختن (استخوان)، مرتب کردن (دندان)",
+      "(درست) تنظیم کردن (آنتن)"
+    ],
+    "en": [
+      "to straighten, to set (a bone)",
+      "to adjust, to align (an aerial)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Gesundheit",
+    "Technik"
+  ],
+  "ipa": "ˈʁɪçtn̩",
+  "anmerkung": "Bauwesen: ein Gebäude richten (im Rohbau fertigstellen).",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Arzt richtet den Bruch.",
+      "uebersetzung": {
+        "fa": "دکتر شکستگی را جا می‌اندازد.",
+        "en": "The doctor sets the fracture."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Bruch"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Bevor der Gips angelegt wurde, musste der Chirurg den Knochen noch einmal richten, weil er schief stand.",
+      "uebersetzung": {
+        "fa": "پیش از گچ گرفتن، جراح باید استخوان را دوباره جا می‌انداخت، چون کج بود.",
+        "en": "Before the cast was put on, the surgeon had to set the bone again because it was crooked."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Knochen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "gerade machen",
+      "uebersetzung": {
+        "fa": "صاف کردن",
+        "en": "to straighten"
+      }
+    },
+    {
+      "wort": "einstellen",
+      "uebersetzung": {
+        "fa": "تنظیم کردن",
+        "en": "to adjust"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "richten",
+      "praeteritum": "richtete",
+      "partizip2": "gerichtet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "richte",
+        "du": "richtest",
+        "er_sie_es": "richtet",
+        "wir": "richten",
+        "ihr": "richtet",
+        "sie_Sie": "richten"
+      },
+      "praeteritum": {
+        "ich": "richtete",
+        "du": "richtetest",
+        "er_sie_es": "richtete",
+        "wir": "richteten",
+        "ihr": "richtetet",
+        "sie_Sie": "richteten"
+      },
+      "konjunktiv1": {
+        "ich": "richte",
+        "du": "richtest",
+        "er_sie_es": "richte",
+        "wir": "richten",
+        "ihr": "richtet",
+        "sie_Sie": "richten"
+      },
+      "konjunktiv2": {
+        "ich": "richtete",
+        "du": "richtetest",
+        "er_sie_es": "richtete",
+        "wir": "richteten",
+        "ihr": "richtetet",
+        "sie_Sie": "richteten"
+      },
+      "imperativ": {
+        "du": "Richte!",
+        "ihr": "Richtet!",
+        "Sie": "Richten Sie!"
+      }
+    },
+    "partizip1": "richtend",
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Knochen",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "استخوان",
+          "en": "bone"
+        },
+        "id_ref": "nomen_knochen"
+      },
+      {
+        "wort": "gerade",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "صاف، مستقیم",
+          "en": "straight"
+        },
+        "id_ref": "adjektiv_gerade"
+      },
+      {
+        "wort": "reparieren",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تعمیر کردن",
+          "en": "to repair"
+        },
+        "id_ref": "verb_reparieren"
+      },
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "schief",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کج",
+          "en": "crooked"
+        },
+        "id_ref": "adjektiv_schief"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
