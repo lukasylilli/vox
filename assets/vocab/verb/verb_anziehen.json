@@ -5,30 +5,33 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "پوشیدن",
-      "جذب کردن",
-      "سفت کردن (پیچ)"
+      "جذب کردن، به سوی خود کشیدن",
+      "(بو یا رطوبت را) به خود گرفتن"
     ],
     "en": [
-      "to put on",
-      "to attract",
-      "to tighten"
+      "to attract, to draw",
+      "to absorb (smells, moisture)"
     ]
   },
-  "niveau": "A1",
+  "niveau": "B1",
   "themen": [
-    "Kleidung",
-    "Physik"
+    "Alltag",
+    "Natur"
   ],
   "ipa": "ˈanˌtsiːən",
-  "anmerkung": "Das Nomen «der Anzug» (Kleidungsstück) hat eigene Bedeutung — eigene Karte.",
+  "anmerkung": "Trennbar, unregelmäßig (zog an, angezogen). Magnete ziehen Eisen an; Butter zieht Gerüche an.",
   "beispiele": [
     {
-      "niveau": "A1",
-      "satz": "Ich ziehe meine Jacke an.",
+      "niveau": "A2",
+      "satz": "Der Magnet zieht das Eisen an.",
       "uebersetzung": {
-        "fa": "کاپشنم را می‌پوشم.",
-        "en": "I put on my jacket."
+        "fa": "آهن‌ربا آهن را جذب می‌کند.",
+        "en": "The magnet attracts the iron."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Eisen"
+        ]
       }
     },
     {
@@ -37,33 +40,31 @@
       "uebersetzung": {
         "fa": "شهر قدیمی هر سال میلیون‌ها گردشگر را جذب می‌کند، چون خیلی خوب حفظ شده است.",
         "en": "The old town attracts millions of tourists every year because it is so well preserved."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "jedes Jahr Millionen Touristen"
+        ]
       }
     }
   ],
   "synonyme": [
-    {
-      "wort": "überziehen",
-      "uebersetzung": {
-        "fa": "پوشیدن روی چیزی",
-        "en": "to put on over"
-      }
-    },
     {
       "wort": "anlocken",
       "uebersetzung": {
         "fa": "جذب کردن",
         "en": "to lure"
       }
+    },
+    {
+      "wort": "reizen",
+      "uebersetzung": {
+        "fa": "جذب کردن",
+        "en": "to attract"
+      }
     }
   ],
   "antonyme": [
-    {
-      "wort": "ausziehen",
-      "uebersetzung": {
-        "fa": "درآوردن",
-        "en": "to take off"
-      }
-    },
     {
       "wort": "abstoßen",
       "uebersetzung": {
@@ -82,18 +83,8 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich warm anziehen",
-        "bedeutung": "warme Kleidung tragen",
-        "beispiel": "Zieh dich warm an, es schneit!",
-        "uebersetzung": {
-          "fa": "لباس گرم بپوش، برف می‌آید!",
-          "en": "Wrap up warm, it's snowing!"
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "anziehen",
       "praeteritum": "zog an",
@@ -139,66 +130,66 @@
       }
     },
     "partizip1": "anziehend",
-    "nominalisierung": null,
+    "nominalisierung": "die Anziehung",
     "praefix": {
       "praefix": "an",
       "grundverb": "ziehen",
       "wechselpraefix": false
-    }
+    },
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "ziehen",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "ziehen",
+        "wort": "locken",
         "wortart": "verb",
-        "niveau": "A2",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "کشیدن",
-          "en": "to pull"
+          "fa": "فریب دادن، کشاندن",
+          "en": "to lure"
         },
-        "id_ref": "verb_ziehen"
+        "id_ref": "verb_locken"
       },
       {
-        "wort": "ausziehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "درآوردن",
-          "en": "to take off"
-        },
-        "homograph": "2",
-        "id_ref": "verb_ausziehen_2"
-      },
-      {
-        "wort": "die Kleidung",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "لباس",
-          "en": "clothing"
-        },
-        "id_ref": "nomen_kleidung"
-      },
-      {
-        "wort": "der Anzug",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "کت‌وشلوار",
-          "en": "suit"
-        },
-        "id_ref": "nomen_anzug"
-      },
-      {
-        "wort": "die Anziehungskraft",
+        "wort": "der Anziehungspunkt",
         "wortart": "nomen",
         "niveau": "C1",
         "uebersetzung": {
-          "fa": "نیروی جاذبه",
+          "fa": "جاذبه",
           "en": "attraction"
         },
-        "id_ref": "nomen_anziehungskraft"
+        "id_ref": "nomen_anziehungspunkt"
+      },
+      {
+        "wort": "magnetisieren",
+        "wortart": "verb",
+        "niveau": "C2",
+        "uebersetzung": {
+          "fa": "آهن‌ربایی کردن، مغناطیسی کردن",
+          "en": "to magnetize"
+        },
+        "id_ref": "verb_magnetisieren"
+      },
+      {
+        "wort": "attraktiv",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جذاب",
+          "en": "attractive"
+        },
+        "id_ref": "adjektiv_attraktiv"
+      },
+      {
+        "wort": "reizen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "تحریک کردن",
+          "en": "to irritate"
+        },
+        "id_ref": "verb_reizen"
       }
     ]
   },

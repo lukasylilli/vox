@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_verletzen_3",
+  "wort": "verletzen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(قانون، قاعده) نقض کردن، زیر پا گذاشتن",
+      "(مرز یا حریم را) غیرقانونی رد کردن، به (حریم) تجاوز کردن"
+    ],
+    "en": [
+      "to violate, to break (a law, a rule)",
+      "to violate (a border, airspace)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Recht",
+    "Politik"
+  ],
+  "ipa": "fɛɐ̯ˈlɛt͡sn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er verletzt die Regeln.",
+      "uebersetzung": {
+        "fa": "او قوانین را زیر پا می‌گذارد.",
+        "en": "He breaks the rules."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Regeln"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Firma hat den Datenschutz verletzt, weil sie die Adressen ihrer Kunden ohne Erlaubnis weitergegeben hat.",
+      "uebersetzung": {
+        "fa": "شرکت حریم داده‌ها را نقض کرده، چون نشانی مشتری‌ها را بدون اجازه به دیگران داده است.",
+        "en": "The company violated data protection because it passed on its customers' addresses without permission."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Datenschutz"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "verstoßen gegen",
+      "uebersetzung": {
+        "fa": "تخلف کردن از",
+        "en": "to contravene"
+      }
+    },
+    {
+      "wort": "brechen",
+      "uebersetzung": {
+        "fa": "شکستن (قانون)",
+        "en": "to break"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "einhalten",
+      "uebersetzung": {
+        "fa": "رعایت کردن",
+        "en": "to observe"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- + آلمانی کهن lezzen (آسیب زدن)",
+    "en": "ver- + Old High German lezzen (to harm)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "verletzen",
+      "praeteritum": "verletzte",
+      "partizip2": "verletzt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verletze",
+        "du": "verletzt",
+        "er_sie_es": "verletzt",
+        "wir": "verletzen",
+        "ihr": "verletzt",
+        "sie_Sie": "verletzen"
+      },
+      "praeteritum": {
+        "ich": "verletzte",
+        "du": "verletztest",
+        "er_sie_es": "verletzte",
+        "wir": "verletzten",
+        "ihr": "verletztet",
+        "sie_Sie": "verletzten"
+      },
+      "konjunktiv1": {
+        "ich": "verletze",
+        "du": "verletzest",
+        "er_sie_es": "verletze",
+        "wir": "verletzen",
+        "ihr": "verletzet",
+        "sie_Sie": "verletzen"
+      },
+      "konjunktiv2": {
+        "ich": "verletzte",
+        "du": "verletztest",
+        "er_sie_es": "verletzte",
+        "wir": "verletzten",
+        "ihr": "verletztet",
+        "sie_Sie": "verletzten"
+      },
+      "imperativ": {
+        "du": "Verletze!",
+        "ihr": "Verletzt!",
+        "Sie": "Verletzen Sie!"
+      }
+    },
+    "partizip1": "verletzend",
+    "nominalisierung": "die Verletzung",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Gesetz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قانون",
+          "en": "law"
+        },
+        "id_ref": "nomen_gesetz"
+      },
+      {
+        "wort": "die Menschenrechtsverletzung",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "نقض حقوق بشر",
+          "en": "human rights violation"
+        },
+        "id_ref": "nomen_menschenrechtsverletzung"
+      },
+      {
+        "wort": "der Rechtsbruch",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "نقض قانون؛ قانون‌شکنی",
+          "en": "breach of the law"
+        },
+        "id_ref": "nomen_rechtsbruch"
+      },
+      {
+        "wort": "richtig",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "درست",
+          "en": "right"
+        },
+        "id_ref": "adjektiv_richtig"
+      },
+      {
+        "wort": "die Entscheidung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تصمیم",
+          "en": "decision"
+        },
+        "id_ref": "nomen_entscheidung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

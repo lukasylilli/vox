@@ -17,7 +17,7 @@
     "Körper"
   ],
   "ipa": "ɛɐ̯ˈkɛltn̩",
-  "anmerkung": "Regelmäßig (erkältete, erkältet). Untrennbar. Immer reflexiv: «sich erkälten». Partizip «erkältet sein» (eine Erkältung haben).",
+  "anmerkung": "Regelmäßig (erkältete, erkältet). Untrennbar, reflexiv: sich erkälten; sich (Dat) die Blase erkälten. Partizip «erkältet sein» (eine Erkältung haben).",
   "berufe": [
     "pflege_medizin"
   ],
@@ -31,6 +31,11 @@
       "uebersetzung": {
         "fa": "سرما خورده‌ام.",
         "en": "I have caught a cold."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
@@ -39,6 +44,11 @@
       "uebersetzung": {
         "fa": "یک کت بپوش تا سرما نخوری.",
         "en": "Put on a jacket so that you don't catch a cold."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "dich"
+        ]
       }
     }
   ],
@@ -101,7 +111,8 @@
       }
     },
     "partizip1": "erkältend",
-    "nominalisierung": "die Erkältung"
+    "nominalisierung": "die Erkältung",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "kalt",

@@ -5,64 +5,53 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "دیدن، ملاقات کردن",
-      "(هدف را) زدن",
-      "(تصمیم) گرفتن"
+      "(هدف را) زدن، به (کسی یا چیزی) خوردن"
     ],
     "en": [
-      "to meet",
-      "to hit",
-      "to make (a decision)"
+      "to hit (a target), to strike"
     ]
   },
-  "niveau": "A1",
+  "niveau": "A2",
   "themen": [
-    "Alltag",
-    "Kommunikation"
+    "Sport",
+    "Alltag"
   ],
   "ipa": "ˈtʁɛfn̩",
-  "anmerkung": "Feste Verbindung: «eine Entscheidung treffen».",
+  "anmerkung": "Unregelmäßig (traf, getroffen). Der Ball traf ihn am Kopf. Nicht getroffen! (daneben).",
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich treffe meine Freunde im Café.",
+      "satz": "Er trifft das Tor.",
       "uebersetzung": {
-        "fa": "دوستانم را در کافه می‌بینم.",
-        "en": "I'm meeting my friends at the café."
+        "fa": "توپ را به دروازه می‌زند.",
+        "en": "He hits the goal."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Tor"
+        ]
       }
     },
     {
       "niveau": "B2",
-      "satz": "Nachdem wir lange diskutiert hatten, haben wir endlich eine Entscheidung getroffen.",
+      "satz": "Der Stein traf das Fenster so heftig, dass die Scheibe in tausend Stücke zersprang.",
       "uebersetzung": {
-        "fa": "بعد از آنکه مدت‌ها بحث کردیم، بالاخره تصمیم گرفتیم.",
-        "en": "After we had discussed it for a long time, we finally made a decision."
-      }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Sie trifft sich regelmäßig mit ihren Freundinnen zum Kaffeetrinken.",
-      "uebersetzung": {
-        "fa": "او به طور منظم با دوستانش برای نوشیدن قهوه دیدار می‌کند.",
-        "en": "She regularly meets with her friends for coffee."
+        "fa": "سنگ آن‌قدر محکم به پنجره خورد که شیشه هزار تکه شد.",
+        "en": "The stone hit the window so hard that the pane shattered into a thousand pieces."
       },
-      "quelle": "praepositionen"
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Fenster"
+        ]
+      }
     }
   ],
   "synonyme": [
     {
-      "wort": "begegnen",
+      "wort": "erreichen",
       "uebersetzung": {
-        "fa": "برخوردن به (کسی)",
-        "en": "to encounter"
-      }
-    },
-    {
-      "wort": "sehen",
-      "uebersetzung": {
-        "fa": "دیدن",
-        "en": "to see"
+        "fa": "رسیدن به",
+        "en": "to reach"
       }
     }
   ],
@@ -70,7 +59,7 @@
     {
       "wort": "verfehlen",
       "uebersetzung": {
-        "fa": "از دست دادن، به هدف نزدن",
+        "fa": "به هدف نزدن",
         "en": "to miss"
       }
     }
@@ -82,27 +71,8 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich mit + Dat treffen",
-        "bedeutung": "mit jemandem verabredet sein",
-        "beispiel": "Ich treffe mich heute mit Anna.",
-        "uebersetzung": {
-          "fa": "امروز با آنا قرار دارم.",
-          "en": "I'm meeting Anna today."
-        }
-      },
-      {
-        "muster": "auf + Akk treffen",
-        "bedeutung": "jemandem/etwas begegnen",
-        "beispiel": "Im Halbfinale treffen wir auf Spanien.",
-        "uebersetzung": {
-          "fa": "در نیمه‌نهایی با اسپانیا روبه‌رو می‌شویم.",
-          "en": "In the semi-final we'll face Spain."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "treffen",
       "praeteritum": "traf",
@@ -148,61 +118,61 @@
       }
     },
     "partizip1": "treffend",
-    "nominalisierung": "das Treffen"
+    "nominalisierung": "der Treffer",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "das Treffen",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "دیدار، جلسه",
-          "en": "meeting"
-        },
-        "id_ref": "nomen_treffen"
-      },
-      {
-        "wort": "die Verabredung",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "قرار ملاقات",
-          "en": "appointment, date"
-        },
-        "homograph": "2",
-        "id_ref": "nomen_verabredung_2"
-      },
-      {
-        "wort": "der Treffpunkt",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "محل قرار",
-          "en": "meeting point"
-        },
-        "id_ref": "nomen_treffpunkt"
-      },
-      {
-        "wort": "betreffen",
+        "wort": "schießen",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "مربوط بودن به",
-          "en": "to concern"
+          "fa": "شلیک کردن",
+          "en": "to shoot"
         },
-        "id_ref": "verb_betreffen"
+        "id_ref": "verb_schiessen"
       },
       {
-        "wort": "übertreffen",
+        "wort": "zielen",
         "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "نشانه گرفتن",
+          "en": "to aim"
+        },
+        "id_ref": "verb_zielen"
+      },
+      {
+        "wort": "der Siegtreffer",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "گل پیروزی",
+          "en": "winning goal"
+        },
+        "id_ref": "nomen_siegtreffer"
+      },
+      {
+        "wort": "das Luftgewehr",
+        "wortart": "nomen",
         "niveau": "C1",
         "uebersetzung": {
-          "fa": "پیشی گرفتن",
-          "en": "to surpass"
+          "fa": "تفنگ بادی",
+          "en": "air rifle"
         },
-        "id_ref": "verb_uebertreffen"
+        "id_ref": "nomen_luftgewehr"
+      },
+      {
+        "wort": "der Gegner",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حریف",
+          "en": "opponent"
+        },
+        "id_ref": "nomen_gegner"
       }
     ]
   },

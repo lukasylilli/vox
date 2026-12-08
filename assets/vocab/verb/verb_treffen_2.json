@@ -1,0 +1,224 @@
+{
+  "schema": "3.0",
+  "id": "verb_treffen_2",
+  "wort": "treffen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(با کسی) دیدار کردن، (کسی را) دیدن، ملاقات کردن",
+      "همدیگر را دیدن، دور هم جمع شدن"
+    ],
+    "en": [
+      "to meet (someone)",
+      "to meet (up), to get together"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Alltag",
+    "Freizeit"
+  ],
+  "ipa": "ˈtʁɛfn̩",
+  "anmerkung": "Auch zufällig: jemanden auf der Straße treffen. Reflexiv (reziprok): sich (mit jemandem) treffen.",
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich treffe meine Freunde im Café.",
+      "uebersetzung": {
+        "fa": "دوستانم را در کافه می‌بینم.",
+        "en": "I'm meeting my friends at the café."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "meine Freunde"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Seit wir in verschiedenen Städten wohnen, treffen wir uns nur noch zweimal im Jahr.",
+      "uebersetzung": {
+        "fa": "از وقتی در شهرهای مختلف زندگی می‌کنیم، فقط سالی دو بار همدیگر را می‌بینیم.",
+        "en": "Since we've been living in different cities, we only meet twice a year."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie trifft sich regelmäßig mit ihren Freundinnen zum Kaffeetrinken.",
+      "uebersetzung": {
+        "fa": "او به طور منظم با دوستانش برای نوشیدن قهوه دیدار می‌کند.",
+        "en": "She regularly meets with her friends for coffee."
+      },
+      "quelle": "praepositionen"
+    },
+    {
+      "satz": "Wir treffen uns um 8 Uhr am Kino.",
+      "uebersetzung": {
+        "fa": "ما ساعت ۸ پشت سینما با هم ملاقات می‌کنیم.",
+        "en": "We're meeting up at 8 at the cinema."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "غیرانعکاسی: jdn. treffen (ملاقات کردن با کسی). انعکاسی: sich treffen (متقابل، با هم).",
+        "en": "Non-reflexive: jdn. treffen (to meet someone). Reflexive: sich treffen (reciprocal, with each other)."
+      },
+      "quelle": "reflexiv",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "begegnen",
+      "uebersetzung": {
+        "fa": "برخوردن به",
+        "en": "to meet"
+      }
+    },
+    {
+      "wort": "sich verabreden",
+      "uebersetzung": {
+        "fa": "قرار گذاشتن",
+        "en": "to arrange to meet"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich mit + Dat treffen",
+        "bedeutung": "mit jemandem verabredet sein",
+        "beispiel": "Ich treffe mich heute mit Anna.",
+        "uebersetzung": {
+          "fa": "امروز با آنا قرار دارم.",
+          "en": "I'm meeting Anna today."
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "treffen",
+      "praeteritum": "traf",
+      "partizip2": "getroffen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "treffe",
+        "du": "triffst",
+        "er_sie_es": "trifft",
+        "wir": "treffen",
+        "ihr": "trefft",
+        "sie_Sie": "treffen"
+      },
+      "praeteritum": {
+        "ich": "traf",
+        "du": "trafst",
+        "er_sie_es": "traf",
+        "wir": "trafen",
+        "ihr": "traft",
+        "sie_Sie": "trafen"
+      },
+      "konjunktiv1": {
+        "ich": "treffe",
+        "du": "treffest",
+        "er_sie_es": "treffe",
+        "wir": "treffen",
+        "ihr": "treffet",
+        "sie_Sie": "treffen"
+      },
+      "konjunktiv2": {
+        "ich": "träfe",
+        "du": "träfest",
+        "er_sie_es": "träfe",
+        "wir": "träfen",
+        "ihr": "träfet",
+        "sie_Sie": "träfen"
+      },
+      "imperativ": {
+        "du": "Triff!",
+        "ihr": "Trefft!",
+        "Sie": "Treffen Sie!"
+      }
+    },
+    "partizip1": "treffend",
+    "nominalisierung": "das Treffen",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Wiedersehen",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دیدار دوباره",
+          "en": "reunion"
+        },
+        "id_ref": "nomen_wiedersehen"
+      },
+      {
+        "wort": "die Feier",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جشن",
+          "en": "celebration"
+        },
+        "id_ref": "nomen_feier"
+      },
+      {
+        "wort": "feiern",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "جشن گرفتن",
+          "en": "to celebrate"
+        },
+        "id_ref": "verb_feiern"
+      },
+      {
+        "wort": "zufällig",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تصادفی",
+          "en": "by chance"
+        },
+        "id_ref": "adjektiv_zufaellig"
+      },
+      {
+        "wort": "der Jugendtreff",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پاتوق نوجوانان، مرکز جوانان",
+          "en": "youth club, youth meeting place"
+        },
+        "id_ref": "nomen_jugendtreff"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "سرگرم کردن، خنداندن",
-      "خوش گذراندن"
+      "خوش گذراندن، تفریح کردن"
     ],
     "en": [
-      "to amuse",
-      "to have fun"
+      "to have fun, to enjoy oneself"
     ]
   },
   "niveau": "B1",
@@ -19,7 +17,7 @@
     "Gefühle"
   ],
   "ipa": "amyˈziːʁən",
-  "anmerkung": "Regelmäßig (amüsierte, amüsiert); oft reflexiv: «sich amüsieren».",
+  "anmerkung": "Regelmäßig (amüsierte, amüsiert). Reflexiv: sich amüsieren (sich köstlich amüsieren).",
   "beispiele": [
     {
       "niveau": "A2",
@@ -27,29 +25,49 @@
       "uebersetzung": {
         "fa": "به ما خوش می‌گذرد.",
         "en": "We are having a good time."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Der Clown hat die Kinder so amüsiert, dass sie die ganze Zeit gelacht haben.",
+      "niveau": "B2",
+      "satz": "Obwohl wir anfangs keine Lust hatten, haben wir uns auf der Hochzeit prächtig amüsiert.",
       "uebersetzung": {
-        "fa": "دلقک آن‌قدر بچه‌ها را سرگرم کرد که تمام مدت خندیدند.",
-        "en": "The clown amused the children so much that they laughed the whole time."
+        "fa": "با این‌که اول حوصله نداشتیم، در عروسی حسابی خوش گذراندیم.",
+        "en": "Although we didn't feel like it at first, we had a great time at the wedding."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Habt ihr euch gut amüsiert?",
+      "uebersetzung": {
+        "fa": "خوش گذشت؟",
+        "en": "Did you have a good time?"
+      },
+      "quelle": "reflexiv"
     }
   ],
   "synonyme": [
     {
-      "wort": "unterhalten",
+      "wort": "sich vergnügen",
       "uebersetzung": {
-        "fa": "سرگرم کردن",
-        "en": "to entertain"
+        "fa": "خوش گذراندن",
+        "en": "to enjoy oneself"
       }
     },
     {
       "wort": "Spaß haben",
       "uebersetzung": {
-        "fa": "خوش گذراندن",
+        "fa": "خوش گذشتن",
         "en": "to have fun"
       }
     }
@@ -58,7 +76,7 @@
     {
       "wort": "sich langweilen",
       "uebersetzung": {
-        "fa": "حوصله سر رفتن",
+        "fa": "کسل شدن",
         "en": "to be bored"
       }
     }
@@ -73,18 +91,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich über + Akk amüsieren",
-        "bedeutung": "über etwas lachen, sich lustig machen",
-        "beispiel": "Alle amüsierten sich über seinen Hut.",
-        "uebersetzung": {
-          "fa": "همه به کلاهش می‌خندیدند.",
-          "en": "Everyone was amused by his hat."
-        }
-      }
-    ],
+    "reflexiv": "obligatorisch",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "amüsieren",
       "praeteritum": "amüsierte",
@@ -130,40 +138,31 @@
       }
     },
     "partizip1": "amüsierend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "lustig",
-        "wortart": "adjektiv",
+        "wort": "feiern",
+        "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "خنده‌دار",
-          "en": "funny"
+          "fa": "جشن گرفتن",
+          "en": "to celebrate"
         },
-        "id_ref": "adjektiv_lustig"
+        "id_ref": "verb_feiern"
       },
       {
-        "wort": "der Spaß",
+        "wort": "die Party",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "تفریح",
-          "en": "fun"
+          "fa": "مهمانی",
+          "en": "party"
         },
-        "id_ref": "nomen_spass"
-      },
-      {
-        "wort": "unterhalten",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "سرگرم کردن",
-          "en": "to entertain"
-        },
-        "id_ref": "verb_unterhalten"
+        "id_ref": "nomen_party"
       },
       {
         "wort": "lachen",
@@ -176,14 +175,24 @@
         "id_ref": "verb_lachen"
       },
       {
-        "wort": "sich langweilen",
-        "wortart": "verb",
+        "wort": "lustig",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خنده‌دار",
+          "en": "funny"
+        },
+        "id_ref": "adjektiv_lustig"
+      },
+      {
+        "wort": "die Feier",
+        "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "حوصله سر رفتن",
-          "en": "to be bored"
+          "fa": "جشن",
+          "en": "celebration"
         },
-        "id_ref": "verb_sich_langweilen"
+        "id_ref": "nomen_feier"
       }
     ]
   },

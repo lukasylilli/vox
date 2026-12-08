@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "دعوا کردن، بحث کردن",
-      "(sich streiten) با هم جر و بحث کردن"
+      "دعوا کردن، جر و بحث کردن",
+      "(درباره‌ی چیزی) بحث و مشاجره کردن"
     ],
     "en": [
-      "to argue",
-      "to quarrel"
+      "to quarrel, to argue",
+      "to argue, to dispute (about)"
     ]
   },
   "niveau": "A2",
@@ -19,7 +19,7 @@
     "Kommunikation"
   ],
   "ipa": "ˈʃtʁaɪ̯tn̩",
-  "anmerkung": "Meist reflexiv: «sich (mit jemandem) streiten».",
+  "anmerkung": "Unregelmäßig (stritt, gestritten). Meist reflexiv und oft im Plural: sich (mit jemandem) streiten (reziprok).",
   "beispiele": [
     {
       "niveau": "A2",
@@ -35,6 +35,11 @@
       "uebersetzung": {
         "fa": "دیروز با هم دعوا کردیم، چون او باز هم دیر آمده بود.",
         "en": "We argued yesterday because he was late again."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
       }
     }
   ],
@@ -46,6 +51,14 @@
         "en": "We argued about the football match."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Das Pärchen streitet sich sehr oft.",
+      "uebersetzung": {
+        "fa": "این زوج خیلی اغلب با هم دعوا می‌کنند.",
+        "en": "This couple argue very often."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "deck_hinweise": [
@@ -56,6 +69,14 @@
       },
       "quelle": "verb_praep",
       "muster": "sich über + Akk streiten"
+    },
+    {
+      "text": {
+        "fa": "فعل متقابل (reziprokes Verb) — اغلب در جمع استفاده می‌شود.",
+        "en": "A reciprocal verb — mostly used in the plural."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -99,7 +120,10 @@
         "uebersetzung": {
           "fa": "او اغلب با برادرش دعوا می‌کند.",
           "en": "He often argues with his brother."
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
       },
       {
         "muster": "sich über + Akk streiten",
@@ -171,7 +195,8 @@
       }
     },
     "partizip1": "streitend",
-    "nominalisierung": "der Streit"
+    "nominalisierung": "der Streit",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,

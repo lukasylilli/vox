@@ -31,6 +31,11 @@
       "uebersetzung": {
         "fa": "از غذا خوردن امتناع می‌کند.",
         "en": "He refuses to eat."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
@@ -39,7 +44,32 @@
       "uebersetzung": {
         "fa": "شاهد از شهادت دادن علیه برادرش در دادگاه امتناع کرد.",
         "en": "The witness refused to testify against his brother in court."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Er weigert sich, die Wahrheit zu sagen.",
+      "uebersetzung": {
+        "fa": "او از گفتن حقیقت امتناع می‌کند.",
+        "en": "He refuses to tell the truth."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "معمولاً با مصدر zu می‌آید.",
+        "en": "Usually followed by an infinitive with zu."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -127,7 +157,8 @@
       }
     },
     "partizip1": "weigernd",
-    "nominalisierung": "die Weigerung"
+    "nominalisierung": "die Weigerung",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,

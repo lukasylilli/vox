@@ -30,6 +30,11 @@
       "uebersetzung": {
         "fa": "قطار تأخیر دارد.",
         "en": "The train is delayed."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
@@ -38,7 +43,22 @@
       "uebersetzung": {
         "fa": "ببخشید که دیر کردم، اما اتوبوس نیامد.",
         "en": "Sorry I am late, but the bus did not come."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Zug verspätet sich um 10 Minuten.",
+      "uebersetzung": {
+        "fa": "قطار ۱۰ دقیقه تأخیر دارد.",
+        "en": "The train is 10 minutes late."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "synonyme": [
@@ -108,7 +128,8 @@
       }
     },
     "partizip1": "verspätend",
-    "nominalisierung": "die Verspätung"
+    "nominalisierung": "die Verspätung",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "spät",

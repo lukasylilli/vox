@@ -30,6 +30,11 @@
       "uebersetzung": {
         "fa": "او هر صبح آرایش می‌کند.",
         "en": "She puts on make-up every morning."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
@@ -39,6 +44,16 @@
         "fa": "پیش از اجرا، یک گریمور بازیگران را گریم می‌کند.",
         "en": "Before the performance, the actors are made up by a make-up artist."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Meine Mutter schminkt sich nicht.",
+      "uebersetzung": {
+        "fa": "مادرم آرایش نمی‌کند.",
+        "en": "My mother doesn't wear make-up."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "synonyme": [
@@ -124,7 +139,8 @@
       }
     },
     "partizip1": "schminkend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,

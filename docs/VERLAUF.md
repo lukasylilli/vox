@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-08 (deck ④ — (ب) دور ۵، آخر)** — Lukas: «ادامه بده». ۱۶ فعل آخر deck با Duden: ۸ تقسیم ⇒ +۲۰ کارت؛ ۸ فعل فقط جمله/نکته‌ی deck. (ب) تمام. نکته‌های deck حالا خودکار بدون «افزوده از منابع / (id N)» (`deck_dazu`). جزئیات: `docs/WORTRUNDEN.md`.
 - **2026-12-08 (deck ④ — (ب) دور ۴)** — Lukas: «ادامه بده». ۱۵ فعل قدیمی deck با Duden: ۱۰ تقسیم ⇒ +۲۳ کارت؛ ۵ فعل فقط جمله/نکته‌ی deck. ۲۸ ارجاع + `formen` خلاصه‌های entscheiden و trennen + ترجمه‌ی مخلوط ۵ کارت حرف اضافه. جزئیات: `docs/WORTRUNDEN.md`.
 - **2026-12-08 (deck ④ — (ب) دور ۳)** — Lukas: «ادامه بده». ۱۵ فعل قدیمی deck با Duden: ۱۱ تقسیم ⇒ +۱۷ کارت (ansehen ×5، leisten، merken، ändern، anstrengen، ärgern، begeistern، beklagen، engagieren، entfernen ×2، einbringen ×5)؛ ۴ فعل فقط جمله/نکته‌ی deck. پیش از commit همه‌ی جمله‌ها و نکته‌های deck ②/③ قدیمی در خانواده‌ی کارت با اسکریپت چک شد (درس دور ب۲). جزئیات: `docs/WORTRUNDEN.md`.
 - **2026-12-08 (deck ④ — (ب) دور ۲)** — Lukas: «ادامه بده». ۱۵ فعل قدیمی deck با Duden: ۱۰ تقسیم ⇒ +۲۲ کارت (kümmern ×3، orientieren ×2، richten ×5، setzen ×5، verabreden ×2، vergnügen ×2، verlassen ×3، verlaufen ×5، wandeln ×3، wundern ×2)؛ ۵ فعل فقط جمله/نکته‌ی deck. ۳۴ ارجاع + `formen` سه کارت خلاصه + ترجمه‌ی مخلوط ۳ کارت حرف اضافه درست شد. جزئیات: `docs/WORTRUNDEN.md`.

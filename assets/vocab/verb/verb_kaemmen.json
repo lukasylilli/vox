@@ -31,6 +31,11 @@
       "uebersetzung": {
         "fa": "موهایم را شانه می‌کنم.",
         "en": "I comb my hair."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "meine Haare"
+        ]
       }
     },
     {
@@ -39,7 +44,35 @@
       "uebersetzung": {
         "fa": "پرستار بعد از شستن بیمار، با احتیاط موهایش را شانه کرد.",
         "en": "After the carer had washed the patient, she carefully combed her hair."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihr"
+        ],
+        "akkusativ": [
+          "die Haare"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich kämme mir die Haare.",
+      "uebersetzung": {
+        "fa": "من موهایم را شانه می‌کنم.",
+        "en": "I'm combing my hair."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "Akkusativ: Ich kämme mich. Dativ: Ich kämme mir die Haare (وقتی عضو بدن گفته می‌شود).",
+        "en": "Accusative: Ich kämme mich. Dative: Ich kämme mir die Haare (when the body part is mentioned)."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -117,7 +150,8 @@
       }
     },
     "partizip1": "kämmend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": "dativ"
   },
   "wortnetz": {
     "grundwort": null,

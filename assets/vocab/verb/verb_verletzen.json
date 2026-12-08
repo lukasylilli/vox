@@ -5,14 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "زخمی کردن",
-      "آزردن (احساس)",
-      "نقض کردن (قانون)"
+      "زخمی کردن، آسیب زدن؛ (خود را) زخمی کردن، آسیب دیدن"
     ],
     "en": [
-      "to injure",
-      "to hurt",
-      "to violate"
+      "to injure, to hurt; to get hurt"
     ]
   },
   "niveau": "A2",
@@ -21,7 +17,7 @@
     "Gefühle"
   ],
   "ipa": "fɛɐ̯ˈlɛt͡sn̩",
-  "anmerkung": null,
+  "anmerkung": "Regelmäßig (verletzte, verletzt). Reflexiv: sich (am Knie) verletzen; sich (Dat) die Hand verletzen.",
   "berufe": [
     "pflege_medizin"
   ],
@@ -35,15 +31,30 @@
       "uebersetzung": {
         "fa": "زانویم آسیب دید.",
         "en": "I have injured my knee."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Seine Worte haben sie sehr verletzt, obwohl er es nicht böse gemeint hat.",
+      "niveau": "B2",
+      "satz": "Bei dem Unfall wurden zwei Radfahrer schwer verletzt, deshalb kam sofort ein Hubschrauber.",
       "uebersetzung": {
-        "fa": "حرف‌هایش او را خیلی آزرد، با این‌که منظور بدی نداشت.",
-        "en": "His words hurt her very much although he did not mean any harm."
+        "fa": "در این تصادف دو دوچرخه‌سوار به‌شدت زخمی شدند، برای همین فوراً یک بالگرد آمد.",
+        "en": "Two cyclists were seriously injured in the accident, so a helicopter came immediately."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich habe mich beim Sport verletzt.",
+      "uebersetzung": {
+        "fa": "هنگام ورزش آسیب دیدم.",
+        "en": "I injured myself playing sport."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "synonyme": [
@@ -128,7 +139,8 @@
       }
     },
     "partizip1": "verletzend",
-    "nominalisierung": "die Verletzung"
+    "nominalisierung": "die Verletzung",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "Verletzung",

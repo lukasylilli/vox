@@ -5,8 +5,7 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "اصلاح کردن",
-      "تراشیدن (مو، ریش)"
+      "(ریش یا موی کسی یا خود را) تراشیدن، اصلاح کردن"
     ],
     "en": [
       "to shave"
@@ -17,7 +16,7 @@
     "Körperpflege"
   ],
   "ipa": "ʁaˈziːʁən",
-  "anmerkung": null,
+  "anmerkung": "Regelmäßig (rasierte, rasiert). Reflexiv: sich rasieren (Akk); sich (Dat) die Beine rasieren (Dat + Akk).",
   "berufe": [
     "pflege_medizin"
   ],
@@ -31,6 +30,11 @@
       "uebersetzung": {
         "fa": "او هر روز صبح صورتش را اصلاح می‌کند.",
         "en": "He shaves every morning."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
@@ -39,7 +43,32 @@
       "uebersetzung": {
         "fa": "قبل از عمل، پرستار باید پوست این قسمت را بتراشد.",
         "en": "Before the operation, the nurse has to shave the skin in this area."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Haut an dieser Stelle"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Er rasiert sich.",
+      "uebersetzung": {
+        "fa": "او ریشش را می‌تراشد.",
+        "en": "He's shaving."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "Akkusativ: Er rasiert sich. Dativ: Er rasiert sich das Gesicht (با ذکر عضو بدن).",
+        "en": "Accusative: Er rasiert sich. Dative: Er rasiert sich das Gesicht (with the body part mentioned)."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -119,7 +148,8 @@
       }
     },
     "partizip1": "rasierend",
-    "nominalisierung": "die Rasur"
+    "nominalisierung": "die Rasur",
+    "reflexivpronomen_kasus": "dativ"
   },
   "wortnetz": {
     "grundwort": null,

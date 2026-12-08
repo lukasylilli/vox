@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "از ته دل خواستن (برای کسی)",
-      "به خود اجازه دادن"
+      "(موفقیت یا خوشی کسی را) بدون حسادت روا دانستن، از ته دل برایش خواستن"
     ],
     "en": [
-      "not to begrudge",
-      "to allow (oneself)"
+      "not to begrudge, to be happy for (someone)"
     ]
   },
   "niveau": "B1",
@@ -19,7 +17,7 @@
     "Beziehungen"
   ],
   "ipa": "ˈɡœnən",
-  "anmerkung": "Regelmäßig (gönnte, gegönnt). Reflexiv mit Dativ: «sich etwas gönnen» (sich etwas Schönes erlauben).",
+  "anmerkung": "Regelmäßig (gönnte, gegönnt). Ich gönne es dir (ich freue mich für dich). Ironisch: Das gönne ich ihm! (Er hat es verdient.)",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -31,23 +29,54 @@
       "uebersetzung": {
         "fa": "از ته دل تعطیلات را برایت می‌خواهم.",
         "en": "I don’t begrudge you the holiday."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dir"
+        ],
+        "akkusativ": [
+          "den Urlaub"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Nach der anstrengenden Woche gönnte sie sich ein gutes Essen im Restaurant.",
+      "niveau": "B2",
+      "satz": "Obwohl sie selbst die Stelle wollte, gönnte sie ihrer Kollegin den Erfolg von Herzen.",
       "uebersetzung": {
-        "fa": "پس از هفته‌ای پرزحمت، خودش را به یک غذای خوب در رستوران مهمان کرد.",
-        "en": "After the exhausting week she treated herself to a good meal at a restaurant."
+        "fa": "با این‌که خودش آن شغل را می‌خواست، از ته دل موفقیت همکارش را روا دانست.",
+        "en": "Although she wanted the job herself, she was genuinely happy for her colleague's success."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihrer Kollegin"
+        ],
+        "akkusativ": [
+          "den Erfolg"
+        ]
       }
     }
   ],
-  "synonyme": [],
+  "synonyme": [
+    {
+      "wort": "zugestehen",
+      "uebersetzung": {
+        "fa": "روا دانستن",
+        "en": "to grant"
+      }
+    }
+  ],
   "antonyme": [
+    {
+      "wort": "neiden",
+      "uebersetzung": {
+        "fa": "حسادت کردن",
+        "en": "to envy"
+      }
+    },
     {
       "wort": "missgönnen",
       "uebersetzung": {
-        "fa": "حسادت کردن",
+        "fa": "روا ندانستن",
         "en": "to begrudge"
       }
     }
@@ -59,7 +88,7 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [],
     "stammformen": {
       "infinitiv": "gönnen",
@@ -106,7 +135,8 @@
       }
     },
     "partizip1": "gönnend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
