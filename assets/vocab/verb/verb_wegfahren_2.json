@@ -1,0 +1,184 @@
+{
+  "schema": "3.0",
+  "id": "verb_wegfahren_2",
+  "wort": "wegfahren",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(با وسیله‌ای چیزی یا کسی را) بردن، دور کردن"
+    ],
+    "en": [
+      "to take away (by vehicle)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Verkehr",
+    "Arbeit"
+  ],
+  "ipa": "ˈvɛkˌfaːʁən",
+  "anmerkung": null,
+  "berufe": [
+    "bau",
+    "logistik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er fährt den Müll weg.",
+      "uebersetzung": {
+        "fa": "او زباله‌ها را می‌برد.",
+        "en": "He takes the rubbish away."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Müll"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach dem Unfall wurde das kaputte Auto von einem Abschleppwagen weggefahren.",
+      "uebersetzung": {
+        "fa": "بعد از تصادف، ماشین خراب را یک جرثقیل برد.",
+        "en": "After the accident the broken car was taken away by a tow truck."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "abtransportieren",
+      "uebersetzung": {
+        "fa": "حمل کردن و بردن",
+        "en": "to transport away"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "weg (دور) + fahren (رفتن با وسیله)",
+    "en": "weg (away) + fahren (to drive)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "wegfahren",
+      "praeteritum": "fuhr weg",
+      "partizip2": "weggefahren"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "fahre weg",
+        "du": "fährst weg",
+        "er_sie_es": "fährt weg",
+        "wir": "fahren weg",
+        "ihr": "fahrt weg",
+        "sie_Sie": "fahren weg"
+      },
+      "praeteritum": {
+        "ich": "fuhr weg",
+        "du": "fuhrst weg",
+        "er_sie_es": "fuhr weg",
+        "wir": "fuhren weg",
+        "ihr": "fuhrt weg",
+        "sie_Sie": "fuhren weg"
+      },
+      "konjunktiv1": {
+        "ich": "fahre weg",
+        "du": "fahrest weg",
+        "er_sie_es": "fahre weg",
+        "wir": "fahren weg",
+        "ihr": "fahret weg",
+        "sie_Sie": "fahren weg"
+      },
+      "konjunktiv2": {
+        "ich": "führe weg",
+        "du": "führest weg",
+        "er_sie_es": "führe weg",
+        "wir": "führen weg",
+        "ihr": "führet weg",
+        "sie_Sie": "führen weg"
+      },
+      "imperativ": {
+        "du": "Fahr weg!",
+        "ihr": "Fahrt weg!",
+        "Sie": "Fahren Sie weg!"
+      }
+    },
+    "partizip1": "wegfahrend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "weg",
+      "grundverb": "fahren",
+      "wechselpraefix": false
+    },
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Container",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کانتینر، مخزن بزرگ",
+          "en": "container"
+        },
+        "id_ref": "nomen_container"
+      },
+      {
+        "wort": "der Unfall",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تصادف",
+          "en": "accident"
+        },
+        "id_ref": "nomen_unfall"
+      },
+      {
+        "wort": "die Baustelle",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کارگاه ساختمانی",
+          "en": "building site"
+        },
+        "id_ref": "nomen_baustelle"
+      },
+      {
+        "wort": "die Werkstatt",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کارگاه",
+          "en": "workshop"
+        },
+        "id_ref": "nomen_werkstatt"
+      },
+      {
+        "wort": "die Polizei",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پلیس",
+          "en": "police"
+        },
+        "id_ref": "nomen_polizei"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

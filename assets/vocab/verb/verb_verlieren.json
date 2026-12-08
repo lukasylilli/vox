@@ -6,13 +6,11 @@
   "uebersetzung": {
     "fa": [
       "گم کردن",
-      "باختن",
-      "از دست دادن"
+      "(کسی را در شلوغی) گم کردن"
     ],
     "en": [
-      "to lose (an object)",
-      "to lose (a game)",
-      "to lose (e.g. time, weight)"
+      "to lose (something)",
+      "to lose (someone in a crowd)"
     ]
   },
   "niveau": "A2",
@@ -21,7 +19,7 @@
     "Sport"
   ],
   "ipa": "fɛɐ̯ˈliːʁən",
-  "anmerkung": "Untrennbar (verlor, verloren). «sich verlieren» = sich verirren / ganz in etwas versinken. Partizip «verloren» auch Adjektiv.",
+  "anmerkung": "Untrennbar (verlor, verloren). Partizip «verloren» auch Adjektiv.",
   "beispiele": [
     {
       "niveau": "A2",
@@ -33,31 +31,31 @@
     },
     {
       "niveau": "B1",
-      "satz": "Obwohl die Mannschaft gut gespielt hat, hat sie das Spiel verloren.",
+      "satz": "Auf dem Weihnachtsmarkt habe ich meine Freunde in der Menge verloren.",
       "uebersetzung": {
-        "fa": "با اینکه تیم خوب بازی کرد، بازی را باخت.",
-        "en": "Although the team played well, it lost the game."
+        "fa": "در بازار کریسمس دوستانم را در شلوغی گم کردم.",
+        "en": "At the Christmas market I lost my friends in the crowd."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "meine Freunde"
+        ]
       }
     }
   ],
   "weitere_beispiele": [
     {
-      "satz": "Der Euro hat in letzter Zeit an Wert verloren.",
+      "satz": "Ich habe meinen Schlüssel verloren.",
       "uebersetzung": {
-        "fa": "یورو اخیراً ارزش خود را از دست داده است.",
-        "en": "The euro has recently lost value."
+        "fa": "کلیدم را گم کردم.",
+        "en": "I lost my key."
       },
-      "quelle": "praepositionen"
-    }
-  ],
-  "deck_hinweise": [
-    {
-      "text": {
-        "fa": "از دست دادن (ارزش، اهمیت)",
-        "en": "to lose (value, importance)"
-      },
-      "quelle": "praepositionen",
-      "muster": "an + Dat verlieren"
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "meinen Schlüssel"
+        ]
+      }
     }
   ],
   "synonyme": [],
@@ -87,27 +85,8 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "gegen + Akk verlieren",
-        "bedeutung": "in einem Spiel/Wettkampf unterliegen",
-        "beispiel": "Wir haben gegen die Gäste verloren.",
-        "uebersetzung": {
-          "fa": "ما به تیم مهمان باختیم.",
-          "en": "We lost to the visiting team."
-        }
-      },
-      {
-        "muster": "an + Dat verlieren",
-        "bedeutung": "weniger von einer Eigenschaft haben",
-        "beispiel": "Das Auto hat an Wert verloren.",
-        "uebersetzung": {
-          "fa": "ماشین ارزشش کم شده است.",
-          "en": "The car has lost value."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "verlieren",
       "praeteritum": "verlor",
@@ -153,7 +132,8 @@
       }
     },
     "partizip1": "verlierend",
-    "nominalisierung": "der Verlust"
+    "nominalisierung": "der Verlust",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "lieren",

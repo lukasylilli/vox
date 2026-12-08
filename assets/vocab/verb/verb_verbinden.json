@@ -6,13 +6,11 @@
   "uebersetzung": {
     "fa": [
       "وصل کردن، به هم پیوند دادن",
-      "(زخم را) پانسمان کردن",
-      "(تلفن) وصل کردن"
+      "(دو جا را) به هم وصل کردن"
     ],
     "en": [
       "to connect, to join",
-      "to bandage",
-      "to put through (on the phone)"
+      "to link (two places)"
     ]
   },
   "niveau": "B1",
@@ -22,7 +20,7 @@
     "Kommunikation"
   ],
   "ipa": "fɛɐ̯ˈbɪndn̩",
-  "anmerkung": "Untrennbar (verband, verbunden). Am Telefon: «Ich verbinde Sie.»",
+  "anmerkung": "Untrennbar (verband, verbunden).",
   "beispiele": [
     {
       "niveau": "A2",
@@ -33,22 +31,17 @@
       }
     },
     {
-      "niveau": "B2",
-      "satz": "Die Krankenschwester verband die Wunde, nachdem sie sie gründlich gereinigt hatte.",
+      "niveau": "B1",
+      "satz": "Mit diesem Kabel kannst du den Laptop direkt mit dem Fernseher verbinden.",
       "uebersetzung": {
-        "fa": "پرستار پس از این که زخم را کاملاً تمیز کرد، آن را پانسمان کرد.",
-        "en": "The nurse bandaged the wound after she had cleaned it thoroughly."
-      }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Viele Menschen verbinden mit diesem Lied schöne Erinnerungen.",
-      "uebersetzung": {
-        "fa": "خیلی‌ها با این آهنگ خاطرات خوشی را تداعی می‌کنند.",
-        "en": "Many people associate fond memories with this song."
+        "fa": "با این کابل می‌توانی لپ‌تاپ را مستقیم به تلویزیون وصل کنی.",
+        "en": "With this cable you can connect the laptop directly to the TV."
       },
-      "quelle": "praepositionen"
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Laptop"
+        ]
+      }
     }
   ],
   "synonyme": [
@@ -86,7 +79,7 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
       {
         "muster": "etwas mit + Dat verbinden",
@@ -143,7 +136,8 @@
       }
     },
     "partizip1": "verbindend",
-    "nominalisierung": "die Verbindung"
+    "nominalisierung": "die Verbindung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "binden",
