@@ -5,14 +5,14 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "وصل کردن، به هم پیوند دادن",
-      "(زخم را) پانسمان کردن",
-      "(تلفن) وصل کردن"
+      "وصل کردن به، پیوند دادن با",
+      "(تلفنی کسی را) وصل کردن به (کسی)",
+      "(چیزی را با چیزی) تداعی کردن"
     ],
     "en": [
-      "to connect, to join",
-      "to bandage",
-      "to put through (on the phone)"
+      "to connect to, to join with",
+      "to put (someone) through to",
+      "to associate with"
     ]
   },
   "niveau": "B2",
@@ -22,22 +22,32 @@
     "Kommunikation"
   ],
   "ipa": "fɛɐ̯ˈbɪndn̩",
-  "anmerkung": "Untrennbar (verband, verbunden). Am Telefon: «Ich verbinde Sie.»",
+  "anmerkung": "Untrennbar (verband, verbunden).",
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Die Brücke verbindet die zwei Städte.",
+      "satz": "Ich verbinde den Drucker mit dem Laptop.",
       "uebersetzung": {
-        "fa": "این پل دو شهر را به هم وصل می‌کند.",
-        "en": "The bridge connects the two towns."
+        "fa": "پرینتر را به لپ‌تاپ وصل می‌کنم.",
+        "en": "I connect the printer to the laptop."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Drucker"
+        ]
       }
     },
     {
-      "niveau": "B2",
-      "satz": "Die Krankenschwester verband die Wunde, nachdem sie sie gründlich gereinigt hatte.",
+      "niveau": "B1",
+      "satz": "Mit diesem Kabel kannst du den Laptop direkt mit dem Fernseher verbinden.",
       "uebersetzung": {
-        "fa": "پرستار پس از این که زخم را کاملاً تمیز کرد، آن را پانسمان کرد.",
-        "en": "The nurse bandaged the wound after she had cleaned it thoroughly."
+        "fa": "با این کابل می‌توانی لپ‌تاپ را مستقیم به تلویزیون وصل کنی.",
+        "en": "With this cable you can connect the laptop directly to the TV."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Laptop"
+        ]
       }
     }
   ],
@@ -49,6 +59,19 @@
         "en": "Many people associate fond memories with this song."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Können Sie mich mit Herrn Müller verbinden?",
+      "uebersetzung": {
+        "fa": "می‌توانید مرا به آقای مولر وصل کنید؟",
+        "en": "Can you connect me to Mr. Müller?"
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
     }
   ],
   "synonyme": [
@@ -86,7 +109,7 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
       {
         "muster": "etwas mit + Dat verbinden",
@@ -96,6 +119,30 @@
           "fa": "پرینتر را به لپ‌تاپ وصل می‌کنم.",
           "en": "I connect the printer to the laptop."
         }
+      },
+      {
+        "muster": "jemanden mit + Dat verbinden",
+        "bedeutung": "eine Telefonverbindung herstellen",
+        "beispiel": "Können Sie mich mit der Buchhaltung verbinden?",
+        "uebersetzung": {
+          "fa": "می‌توانید مرا به حسابداری وصل کنید؟",
+          "en": "Can you put me through to accounting?"
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
+      },
+      {
+        "muster": "etwas mit + Dat verbinden",
+        "bedeutung": "gedanklich in Zusammenhang bringen",
+        "beispiel": "Mit dem Duft verbinde ich meine Kindheit.",
+        "uebersetzung": {
+          "fa": "این بو مرا به یاد کودکی‌ام می‌اندازد.",
+          "en": "I associate the smell with my childhood."
+        },
+        "frage_sache": "womit",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -143,7 +190,8 @@
       }
     },
     "partizip1": "verbindend",
-    "nominalisierung": "die Verbindung"
+    "nominalisierung": "die Verbindung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "binden",
@@ -206,7 +254,9 @@
   "praep_karte": {
     "praeposition": "mit",
     "kasus": "dativ",
-    "ohne_praeposition": "verbinden"
+    "ohne_praeposition": "verbinden",
+    "frage_sache": "womit",
+    "frage_person": "mit wem"
   },
   "mutter": "verb_verbinden"
 }
