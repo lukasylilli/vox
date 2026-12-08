@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "متوجه شدن",
-      "به خاطر سپردن"
+      "متوجه شدن، فهمیدن، حس کردن"
     ],
     "en": [
-      "to notice",
-      "to remember"
+      "to notice, to realize, to sense"
     ]
   },
   "niveau": "A2",
@@ -27,10 +25,15 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich merke mir deine Nummer.",
+      "satz": "Ich merke nichts.",
       "uebersetzung": {
-        "fa": "شماره‌ات را به خاطر می‌سپارم.",
-        "en": "I'll remember your number."
+        "fa": "چیزی حس نمی‌کنم.",
+        "en": "I don't notice anything."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "nichts"
+        ]
       }
     },
     {
@@ -51,19 +54,19 @@
       }
     },
     {
-      "wort": "feststellen",
+      "wort": "spüren",
       "uebersetzung": {
-        "fa": "پی بردن",
-        "en": "to realize"
+        "fa": "حس کردن",
+        "en": "to feel"
       }
     }
   ],
   "antonyme": [
     {
-      "wort": "vergessen",
+      "wort": "übersehen",
       "uebersetzung": {
-        "fa": "فراموش کردن",
-        "en": "to forget"
+        "fa": "نادیده گرفتن، ندیدن",
+        "en": "to overlook"
       }
     }
   ],
@@ -74,18 +77,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich etwas merken + Dat + Akk",
-        "bedeutung": "etwas im Gedächtnis behalten",
-        "beispiel": "Merk dir den Namen!",
-        "uebersetzung": {
-          "fa": "اسم را به خاطر بسپار!",
-          "en": "Remember the name!"
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "merken",
       "praeteritum": "merkte",
@@ -131,60 +124,61 @@
       }
     },
     "partizip1": "merkend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "sehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "دیدن",
-          "en": "to see"
-        },
-        "id_ref": "verb_sehen"
-      },
-      {
-        "wort": "vergessen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "فراموش کردن",
-          "en": "to forget"
-        },
-        "id_ref": "verb_vergessen"
-      },
-      {
-        "wort": "bemerken",
+        "wort": "spüren",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "متوجه شدن",
-          "en": "to notice"
+          "fa": "احساس کردن",
+          "en": "to feel"
         },
-        "id_ref": "verb_bemerken"
+        "id_ref": "verb_spueren"
       },
       {
-        "wort": "das Merkmal",
-        "wortart": "nomen",
+        "wort": "fühlen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "احساس کردن",
+          "en": "to feel"
+        },
+        "id_ref": "verb_fuehlen"
+      },
+      {
+        "wort": "realisieren",
+        "wortart": "verb",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "ویژگی",
-          "en": "feature"
+          "fa": "تحقق بخشیدن",
+          "en": "to realize"
         },
-        "id_ref": "nomen_merkmal"
+        "id_ref": "verb_realisieren"
       },
       {
         "wort": "aufmerksam",
         "wortart": "adjektiv",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "دقیق، حواس‌جمع",
+          "fa": "دقیق، باحواس",
           "en": "attentive"
         },
         "id_ref": "adjektiv_aufmerksam"
+      },
+      {
+        "wort": "erkennen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شناختن، تشخیص دادن",
+          "en": "to recognize, to identify"
+        },
+        "id_ref": "verb_erkennen"
       }
     ]
   },

@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "افسوس خوردن، سوگواری کردن",
-      "شکایت کردن"
+      "(در مرگ یا از دست دادن کسی) سوگواری کردن، افسوس خوردن",
+      "(از چیزی) ابراز تأسف کردن، (چیزی را) مایه‌ی تأسف دانستن"
     ],
     "en": [
-      "to lament",
-      "to complain"
+      "to mourn, to lament",
+      "to deplore, to regret"
     ]
   },
   "niveau": "B2",
@@ -19,14 +19,19 @@
     "Kommunikation"
   ],
   "ipa": "bəˈklaːɡn̩",
-  "anmerkung": "Untrennbar, regelmäßig (beklagte, beklagt). Reflexiv: «sich über + Akk beklagen».",
+  "anmerkung": "Untrennbar, regelmäßig (beklagte, beklagt). Gehoben: einen Toten beklagen. Todesopfer waren nicht zu beklagen (es gab keine Toten).",
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Er beklagt sich über das Essen.",
+      "satz": "Das Land beklagt viele Tote.",
       "uebersetzung": {
-        "fa": "او از غذا شکایت می‌کند.",
-        "en": "He complains about the food."
+        "fa": "این کشور در سوگ کشته‌های زیادی است.",
+        "en": "The country mourns many dead."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "viele Tote"
+        ]
       }
     },
     {
@@ -36,16 +41,6 @@
         "fa": "خوشبختانه این حادثه هیچ کشته‌ای نداشت، فقط چند زخمی سطحی.",
         "en": "Fortunately there were no fatalities in the accident, only a few people with minor injuries."
       }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Viele Kunden beklagen sich über den schlechten Service.",
-      "uebersetzung": {
-        "fa": "مشتریان بسیاری از خدمات نامناسب شکایت می‌کنند.",
-        "en": "Many customers complain about the poor service."
-      },
-      "quelle": "praepositionen"
     }
   ],
   "synonyme": [
@@ -83,27 +78,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich über + Akk beklagen",
-        "bedeutung": "sich über etwas beschweren",
-        "beispiel": "Die Patienten beklagen sich über die Wartezeit.",
-        "uebersetzung": {
-          "fa": "بیماران از زمان انتظار شکایت دارند.",
-          "en": "The patients complain about the waiting time."
-        }
-      },
-      {
-        "muster": "sich bei + Dat beklagen",
-        "bedeutung": "sich bei jemandem beschweren",
-        "beispiel": "Sie hat sich beim Chef beklagt.",
-        "uebersetzung": {
-          "fa": "او پیش رئیس شکایت کرد.",
-          "en": "She complained to the boss."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "beklagen",
       "praeteritum": "beklagte",
@@ -154,60 +130,61 @@
       "praefix": "be",
       "grundverb": "klagen",
       "wechselpraefix": false
-    }
+    },
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "klagen",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "klagen",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "نالیدن، شکایت کردن",
-          "en": "to complain"
-        },
-        "id_ref": "verb_klagen"
-      },
-      {
-        "wort": "sich beschweren",
+        "wort": "trauern",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "شکایت کردن",
-          "en": "to complain"
+          "fa": "عزادار بودن",
+          "en": "to mourn"
         },
-        "id_ref": "verb_sich_beschweren"
+        "id_ref": "verb_trauern"
       },
       {
-        "wort": "die Klage",
+        "wort": "die Trauer",
         "wortart": "nomen",
-        "niveau": "C1",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "ناله",
-          "en": "lament"
+          "fa": "سوگ",
+          "en": "grief"
         },
-        "id_ref": "nomen_klage"
+        "id_ref": "nomen_trauer"
       },
       {
-        "wort": "bedauern",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "افسوس خوردن",
-          "en": "to regret"
-        },
-        "id_ref": "verb_bedauern"
-      },
-      {
-        "wort": "zufrieden",
-        "wortart": "adjektiv",
+        "wort": "der Tod",
+        "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "راضی",
-          "en": "satisfied"
+          "fa": "مرگ",
+          "en": "death"
         },
-        "id_ref": "adjektiv_zufrieden"
+        "id_ref": "nomen_tod"
+      },
+      {
+        "wort": "traurig",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "غمگین",
+          "en": "sad"
+        },
+        "id_ref": "adjektiv_traurig"
+      },
+      {
+        "wort": "jammern",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ناله کردن",
+          "en": "to moan"
+        },
+        "id_ref": "verb_jammern"
       }
     ]
   },

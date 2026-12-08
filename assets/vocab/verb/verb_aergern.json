@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "عصبانی کردن، اذیت کردن",
-      "عصبانی شدن"
+      "(کسی را) عصبانی کردن، اذیت کردن، حرص (کسی را) درآوردن"
     ],
     "en": [
-      "to annoy",
-      "to be annoyed"
+      "to annoy, to tease, to make (someone) angry"
     ]
   },
   "niveau": "A2",
@@ -18,7 +16,7 @@
     "Gefühle"
   ],
   "ipa": "ˈɛʁɡɐn",
-  "anmerkung": "Regelmäßig (ärgerte, geärgert); oft reflexiv: «sich ärgern über + Akk».",
+  "anmerkung": "Regelmäßig (ärgerte, geärgert).",
   "beispiele": [
     {
       "niveau": "A1",
@@ -26,48 +24,40 @@
       "uebersetzung": {
         "fa": "برادرت را اذیت نکن!",
         "en": "Don't annoy your brother!"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "deinen Bruder"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Ich habe mich sehr geärgert, weil der Zug schon wieder Verspätung hatte.",
+      "niveau": "B2",
+      "satz": "Es ärgert mich, dass er schon wieder zu spät kommt, ohne Bescheid zu sagen.",
       "uebersetzung": {
-        "fa": "خیلی عصبانی شدم، چون قطار باز هم تأخیر داشت.",
-        "en": "I was very annoyed because the train was late again."
+        "fa": "حرصم می‌گیرد که باز هم دیر می‌آید و خبر نمی‌دهد.",
+        "en": "It annoys me that he's late again without letting anyone know."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Er ärgert sich über das schlechte Wetter.",
-      "uebersetzung": {
-        "fa": "او از آب و هوای بد ناراضی است.",
-        "en": "He's annoyed about the bad weather."
-      },
-      "quelle": "praepositionen"
-    },
-    {
-      "satz": "Er ärgert sich oft über den Verkehr im Zentrum.",
-      "uebersetzung": {
-        "fa": "او اغلب از ترافیک در مرکز شهر ناراحت می‌شود.",
-        "en": "He's often annoyed about the traffic in the city centre."
-      },
-      "quelle": "verb_praep"
     }
   ],
   "synonyme": [
-    {
-      "wort": "aufregen",
-      "uebersetzung": {
-        "fa": "عصبانی کردن",
-        "en": "to upset"
-      }
-    },
     {
       "wort": "nerven",
       "uebersetzung": {
         "fa": "کلافه کردن",
         "en": "to get on someone's nerves"
+      }
+    },
+    {
+      "wort": "necken",
+      "uebersetzung": {
+        "fa": "سربه‌سر گذاشتن",
+        "en": "to tease"
       }
     }
   ],
@@ -90,21 +80,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich über + Akk ärgern",
-        "bedeutung": "wegen etwas wütend sein",
-        "beispiel": "Er ärgert sich über den Lärm.",
-        "uebersetzung": {
-          "fa": "از سروصدا عصبانی است.",
-          "en": "He is annoyed about the noise."
-        },
-        "frage_sache": "worüber",
-        "frage_person": "über wen",
-        "register": "neutral"
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "ärgern",
       "praeteritum": "ärgerte",
@@ -150,60 +127,61 @@
       }
     },
     "partizip1": "ärgernd",
-    "nominalisierung": "der Ärger"
+    "nominalisierung": "der Ärger",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "der Ärger",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "der Ärger",
-        "wortart": "nomen",
-        "niveau": "B1",
+        "wort": "nerven",
+        "wortart": "verb",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "عصبانیت؛ دردسر",
-          "en": "anger; trouble"
+          "fa": "کلافه کردن، اعصاب کسی را خرد کردن",
+          "en": "to annoy, to get on someone's nerves"
         },
-        "id_ref": "nomen_aerger"
+        "id_ref": "verb_nerven"
       },
       {
-        "wort": "ärgerlich",
-        "wortart": "adjektiv",
-        "niveau": "B1",
+        "wort": "necken",
+        "wortart": "verb",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "آزاردهنده؛ عصبانی",
-          "en": "annoying"
+          "fa": "سر به سر کسی گذاشتن",
+          "en": "to tease"
         },
-        "id_ref": "adjektiv_aergerlich"
+        "id_ref": "verb_necken"
       },
       {
         "wort": "wütend",
         "wortart": "adjektiv",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "خشمگین",
+          "fa": "عصبانی",
           "en": "angry"
         },
         "id_ref": "adjektiv_wuetend"
       },
       {
-        "wort": "sich aufregen",
+        "wort": "die Wut",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خشم",
+          "en": "anger"
+        },
+        "id_ref": "nomen_wut"
+      },
+      {
+        "wort": "provozieren",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "عصبانی شدن",
-          "en": "to get worked up"
+          "fa": "تحریک کردن",
+          "en": "to provoke"
         },
-        "id_ref": "verb_sich_aufregen"
-      },
-      {
-        "wort": "sich freuen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "خوشحال شدن",
-          "en": "to be glad"
-        },
-        "id_ref": "verb_sich_freuen"
+        "id_ref": "verb_provozieren"
       }
     ]
   },

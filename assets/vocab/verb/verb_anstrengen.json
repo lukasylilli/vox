@@ -6,11 +6,11 @@
   "uebersetzung": {
     "fa": [
       "تلاش کردن، به خود زحمت دادن",
-      "خسته کردن"
+      "(نیرو، حواس را) به کار گرفتن، به کار انداختن"
     ],
     "en": [
-      "to make an effort",
-      "to strain"
+      "to make an effort, to try hard",
+      "to exert, to strain (one's powers)"
     ]
   },
   "niveau": "B1",
@@ -19,7 +19,7 @@
     "Arbeit"
   ],
   "ipa": "ˈanˌʃtʁɛŋən",
-  "anmerkung": "Trennbar (strengte an, angestrengt); meist reflexiv: «sich anstrengen». Partizip I «anstrengend» als Adjektiv (= ermüdend).",
+  "anmerkung": "Trennbar (strengte an, angestrengt); meist reflexiv: sich anstrengen. Auch: seine Kräfte, sein Gedächtnis anstrengen.",
   "beispiele": [
     {
       "niveau": "A2",
@@ -27,6 +27,11 @@
       "uebersetzung": {
         "fa": "باید بیشتر تلاش کنی!",
         "en": "You have to make more of an effort!"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "dich"
+        ]
       }
     },
     {
@@ -35,7 +40,32 @@
       "uebersetzung": {
         "fa": "با اینکه خیلی تلاش کرده بود، امتحان را قبول نشد.",
         "en": "Although he had tried very hard, he didn't pass the exam."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Du musst dich mehr anstrengen.",
+      "uebersetzung": {
+        "fa": "تو باید بیشتر تلاش کنی.",
+        "en": "You need to make more of an effort."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "غیرانعکاسی: Das strengt mich an (خسته‌ام می‌کند). انعکاسی: sich anstrengen (تلاش کردن).",
+        "en": "Non-reflexive: Das strengt mich an (it tires me). Reflexive: sich anstrengen (to make an effort)."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -125,7 +155,8 @@
       "praefix": "an",
       "grundverb": "strengen",
       "wechselpraefix": false
-    }
+    },
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "streng",

@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "شرکت دادن، سهیم کردن؛ (در چیزی) شرکت کردن"
+      "(در چیزی) شرکت کردن، مشارکت کردن",
+      "(کسی را در چیزی) شریک کردن، سهیم کردن"
     ],
     "en": [
-      "to involve",
-      "to give a share",
-      "to take part"
+      "to take part (in), to participate",
+      "to give (someone) a share (in), to involve"
     ]
   },
   "niveau": "B1",
@@ -31,6 +31,11 @@
       "uebersetzung": {
         "fa": "همه در بازی شرکت می‌کنند.",
         "en": "Everyone takes part in the game."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
@@ -39,6 +44,11 @@
       "uebersetzung": {
         "fa": "شرکت کارمندانش را در سود سهیم می‌کند، اگر سال خوبی بوده باشد.",
         "en": "The company gives its employees a share of the profit if the year has gone well."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihre Mitarbeiter"
+        ]
       }
     }
   ],
@@ -50,6 +60,24 @@
         "en": "Many young people participate in environmental protection projects."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Sie sollten sich stärker an der Diskussion beteiligen.",
+      "uebersetzung": {
+        "fa": "شما باید بیشتر در بحث شرکت کنید.",
+        "en": "You should participate more in the discussion."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "غیرانعکاسی: Er hat seinen Partner nicht beteiligt. انعکاسی: sich an etw. beteiligen.",
+        "en": "Non-reflexive: Er hat seinen Partner nicht beteiligt. Reflexive: sich an etw. beteiligen."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -88,7 +116,10 @@
         "uebersetzung": {
           "fa": "خیلی از والدین در این برنامه شرکت کردند.",
           "en": "Many parents took part in the campaign."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wem",
+        "register": "formell"
       },
       {
         "muster": "jemanden an + Dat beteiligen",
@@ -97,7 +128,10 @@
         "uebersetzung": {
           "fa": "او برادرش را در هزینه‌ها شریک می‌کند.",
           "en": "He has his brother share the costs."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -145,7 +179,8 @@
       }
     },
     "partizip1": "beteiligend",
-    "nominalisierung": "die Beteiligung"
+    "nominalisierung": "die Beteiligung",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "Teil",

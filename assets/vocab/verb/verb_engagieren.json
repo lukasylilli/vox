@@ -5,12 +5,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "متعهد شدن، فعالیت کردن",
-      "استخدام کردن"
+      "(برای چیزی) فعالیت کردن، متعهد شدن، خود را وقف کردن"
     ],
     "en": [
-      "to commit oneself",
-      "to hire"
+      "to be committed (to), to get involved (in)"
     ]
   },
   "niveau": "B2",
@@ -19,7 +17,7 @@
     "Arbeit"
   ],
   "ipa": "ɑ̃ɡaˈʒiːʁən",
-  "anmerkung": "Regelmäßig (engagierte, engagiert). Reflexiv: sich engagieren (sich einsetzen); transitiv: jemanden engagieren (anstellen, z. B. einen Künstler).",
+  "anmerkung": "Regelmäßig (engagierte, engagiert). Reflexiv: sich für etwas (Akk), in etwas (Dat) engagieren. Partizip «engagiert» als Adjektiv.",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -31,14 +29,24 @@
       "uebersetzung": {
         "fa": "او در انجمن فعالیت می‌کند.",
         "en": "She is active in the club."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     },
     {
       "niveau": "B2",
-      "satz": "Für die Hochzeit haben wir eine Band engagiert, die bis spät in die Nacht gespielt hat.",
+      "satz": "Seit ihre Tochter krank ist, engagiert sie sich in einem Verein, der betroffene Familien unterstützt.",
       "uebersetzung": {
-        "fa": "برای عروسی یک گروه موسیقی استخدام کردیم که تا دیروقت شب نواخت.",
-        "en": "For the wedding we hired a band that played until late at night."
+        "fa": "از وقتی دخترش بیمار شده، در انجمنی فعالیت می‌کند که از خانواده‌های درگیر حمایت می‌کند.",
+        "en": "Since her daughter fell ill, she has been active in an association that supports affected families."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     }
   ],
@@ -58,6 +66,14 @@
         "en": "Ulyana is committed to helping elderly people."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Wir engagieren uns für ein soziales Projekt.",
+      "uebersetzung": {
+        "fa": "ما برای یک پروژه اجتماعی تلاش می‌کنیم.",
+        "en": "We're committed to a social project."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "deck_hinweise": [
@@ -84,6 +100,14 @@
       },
       "quelle": "praepositionen",
       "muster": "sich engagieren bei + Dat"
+    },
+    {
+      "text": {
+        "fa": "غیرانعکاسی: Die Firma hat einen Anwalt engagiert. انعکاسی: sich für etw. engagieren.",
+        "en": "Non-reflexive: Die Firma hat einen Anwalt engagiert. Reflexive: sich für etw. engagieren."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -113,7 +137,7 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "obligatorisch",
     "rektion": [
       {
         "muster": "sich für + Akk engagieren",
@@ -134,19 +158,34 @@
         "uebersetzung": {
           "fa": "در اتحادیه فعال است.",
           "en": "She is active in the union."
-        }
+        },
+        "frage_sache": "worin",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "sich engagieren gegen + Akk",
         "bedeutung": null,
-        "beispiel": null,
-        "uebersetzung": null
+        "beispiel": "Viele Schüler engagieren sich gegen Rassismus.",
+        "uebersetzung": {
+          "fa": "خیلی از دانش‌آموزان علیه نژادپرستی فعالیت می‌کنند.",
+          "en": "Many pupils campaign against racism."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "neutral"
       },
       {
         "muster": "sich engagieren bei + Dat",
         "bedeutung": null,
-        "beispiel": null,
-        "uebersetzung": null
+        "beispiel": "Er engagiert sich ehrenamtlich bei der Feuerwehr.",
+        "uebersetzung": {
+          "fa": "او داوطلبانه در آتش‌نشانی فعالیت می‌کند.",
+          "en": "He volunteers with the fire brigade."
+        },
+        "frage_sache": "wobei",
+        "frage_person": "bei wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -194,7 +233,8 @@
       }
     },
     "partizip1": "engagierend",
-    "nominalisierung": "das Engagement"
+    "nominalisierung": "das Engagement",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "Engagement",

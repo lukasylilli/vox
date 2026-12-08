@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "انجام دادن، به ثمر رساندن",
-      "از پس خرج (چیزی) برآمدن"
+      "انجام دادن، از عهده برآمدن، به ثمر رساندن",
+      "(در ترکیب) کردن: کمک کردن، مقاومت کردن"
     ],
     "en": [
-      "to achieve, to perform",
-      "to afford (sich)"
+      "to achieve, to accomplish, to do (work)",
+      "(in phrases) to give, to render: Hilfe leisten, Widerstand leisten"
     ]
   },
   "niveau": "B1",
@@ -19,7 +19,7 @@
     "Geld"
   ],
   "ipa": "ˈlaɪ̯stn̩",
-  "anmerkung": "Wichtige Verbindungen: Hilfe leisten, einen Beitrag leisten, Widerstand leisten, sich etwas leisten können.",
+  "anmerkung": "Wichtige Verbindungen: Hilfe leisten, einen Beitrag leisten, Widerstand leisten, Überstunden leisten.",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -27,10 +27,15 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Das kann ich mir nicht leisten.",
+      "satz": "Du hast viel geleistet.",
       "uebersetzung": {
-        "fa": "از پس خرجش برنمی‌آیم.",
-        "en": "I cannot afford that."
+        "fa": "کار زیادی انجام دادی.",
+        "en": "You've achieved a lot."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "viel"
+        ]
       }
     },
     {
@@ -39,6 +44,11 @@
       "uebersetzung": {
         "fa": "آتش‌نشانی در طوفان کار فوق‌العاده‌ای انجام داد، با این‌که نیرو کم داشت.",
         "en": "The fire brigade did a fantastic job during the storm, although it was short of people."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "großartige Arbeit"
+        ]
       }
     }
   ],
@@ -66,17 +76,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
-      {
-        "muster": "sich etwas leisten",
-        "bedeutung": "genug Geld für etwas haben; sich etwas gönnen",
-        "beispiel": "Wir leisten uns einen Urlaub am Meer.",
-        "uebersetzung": {
-          "fa": "برای خودمان یک تعطیلات کنار دریا می‌خریم.",
-          "en": "We are treating ourselves to a holiday by the sea."
-        }
-      },
       {
         "muster": "jdm. Hilfe leisten",
         "bedeutung": "jemandem helfen (formell)",
@@ -132,7 +133,8 @@
       }
     },
     "partizip1": "leistend",
-    "nominalisierung": "die Leistung"
+    "nominalisierung": "die Leistung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,

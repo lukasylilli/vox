@@ -6,10 +6,11 @@
   "uebersetzung": {
     "fa": [
       "دوش گرفتن",
-      "دوش دادن"
+      "(کسی را) دوش دادن، (با دوش) آب پاشیدن"
     ],
     "en": [
-      "to shower"
+      "to shower, to take a shower",
+      "to give (someone) a shower, to hose down"
     ]
   },
   "niveau": "A1",
@@ -40,7 +41,32 @@
       "uebersetzung": {
         "fa": "پرستار خانم سالخورده را دوش می‌دهد، چون دیگر خودش از پسش برنمی‌آید.",
         "en": "The carer showers the old lady because she can no longer manage on her own."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die alte Dame"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich dusche mich jeden Morgen.",
+      "uebersetzung": {
+        "fa": "من هر صبح دوش می‌گیرم.",
+        "en": "I take a shower every morning."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "غیرانعکاسی: Ich dusche meinen Hund. انعکاسی: Ich dusche mich (دوش گرفتن برای خودم).",
+        "en": "Non-reflexive: Ich dusche meinen Hund. Reflexive: Ich dusche mich (showering oneself)."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -110,7 +136,8 @@
       }
     },
     "partizip1": "duschend",
-    "nominalisierung": "die Dusche"
+    "nominalisierung": "die Dusche",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "Dusche",

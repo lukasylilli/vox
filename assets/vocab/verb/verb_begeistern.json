@@ -6,11 +6,11 @@
   "uebersetzung": {
     "fa": [
       "به وجد آوردن، شیفته کردن",
-      "شیفته شدن"
+      "(کسی را به چیزی) علاقه‌مند کردن"
     ],
     "en": [
-      "to inspire",
-      "to be enthusiastic"
+      "to delight, to inspire",
+      "to fill (someone) with enthusiasm (for)"
     ]
   },
   "niveau": "B1",
@@ -19,7 +19,7 @@
     "Freizeit"
   ],
   "ipa": "bəˈɡaɪ̯stɐn",
-  "anmerkung": "Untrennbar, regelmäßig (begeisterte, begeistert). Reflexiv: «sich für + Akk begeistern». Partizip «begeistert» als Adjektiv.",
+  "anmerkung": "Untrennbar, regelmäßig (begeisterte, begeistert). Partizip «begeistert» als Adjektiv.",
   "beispiele": [
     {
       "niveau": "A2",
@@ -27,25 +27,25 @@
       "uebersetzung": {
         "fa": "این فیلم همه را به وجد می‌آورد.",
         "en": "The film thrills everyone."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "alle"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Schon als Kind hat sie sich für Medizin begeistert, deshalb wurde sie Krankenschwester.",
+      "niveau": "B2",
+      "satz": "Mit ihren Experimenten hat die Lehrerin sogar die faulsten Schüler für Physik begeistert.",
       "uebersetzung": {
-        "fa": "از بچگی شیفته‌ی پزشکی بود، برای همین پرستار شد.",
-        "en": "Even as a child she was enthusiastic about medicine, which is why she became a nurse."
-      }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Sie begeistert sich sehr für Kunst.",
-      "uebersetzung": {
-        "fa": "او بسیار به هنر مشتاق است.",
-        "en": "She is very enthusiastic about art."
+        "fa": "معلم با آزمایش‌هایش حتی تنبل‌ترین دانش‌آموزان را به فیزیک علاقه‌مند کرد.",
+        "en": "With her experiments the teacher got even the laziest pupils excited about physics."
       },
-      "quelle": "praepositionen"
+      "kasus_rollen": {
+        "akkusativ": [
+          "sogar die faulsten Schüler"
+        ]
+      }
     }
   ],
   "synonyme": [
@@ -90,16 +90,19 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "sich für + Akk begeistern",
-        "bedeutung": "von etwas sehr angetan sein",
-        "beispiel": "Er begeistert sich für Fußball.",
+        "muster": "jdn. für + Akk begeistern",
+        "bedeutung": "in jemandem Freude, Interesse an etwas wecken",
+        "beispiel": "Er konnte seine Kinder schon früh für das Wandern begeistern.",
         "uebersetzung": {
-          "fa": "او شیفته‌ی فوتبال است.",
-          "en": "He is passionate about football."
-        }
+          "fa": "توانست بچه‌هایش را از همان کودکی به کوه‌پیمایی علاقه‌مند کند.",
+          "en": "He managed to get his children excited about hiking from an early age."
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -147,7 +150,8 @@
       }
     },
     "partizip1": "begeisternd",
-    "nominalisierung": "die Begeisterung"
+    "nominalisierung": "die Begeisterung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "der Geist",

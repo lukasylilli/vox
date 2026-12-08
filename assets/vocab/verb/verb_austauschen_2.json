@@ -52,6 +52,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Alle Mitarbeiter haben sich ausgetauscht.",
+      "uebersetzung": {
+        "fa": "همه کارمندان تبادل نظر کردند.",
+        "en": "All employees shared their views."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
   "deck_hinweise": [
     {
       "text": {
@@ -68,6 +78,14 @@
       },
       "quelle": "praepositionen",
       "muster": "sich austauschen über + Akk"
+    },
+    {
+      "text": {
+        "fa": "غیرانعکاسی: Wir müssen das Gerät austauschen (تعویض دستگاه). انعکاسی: sich austauschen (تبادل نظر).",
+        "en": "Non-reflexive: Wir müssen das Gerät austauschen (to replace a device). Reflexive: sich austauschen (to exchange views)."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -102,8 +120,14 @@
       {
         "muster": "sich austauschen mit + Dat",
         "bedeutung": "miteinander sprechen, Erfahrungen oder Meinungen teilen",
-        "beispiel": null,
-        "uebersetzung": null
+        "beispiel": "Ich tausche mich oft mit meinen Kollegen aus.",
+        "uebersetzung": {
+          "fa": "اغلب با همکارانم تبادل نظر می‌کنم.",
+          "en": "I often exchange ideas with my colleagues."
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
       },
       {
         "muster": "sich austauschen über + Akk",
@@ -112,7 +136,10 @@
         "uebersetzung": {
           "fa": "همکاران به طور منظم درباره پروژه‌های جدید با یکدیگر تبادل نظر می‌کنند.",
           "en": "The colleagues regularly exchange views on new projects."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {

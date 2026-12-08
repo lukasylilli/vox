@@ -5,55 +5,55 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "(سود یا پول) به همراه داشتن، عاید کردن",
-      "(پیشنهاد یا لایحه‌ای را) ارائه کردن",
-      "(sich einbringen) فعالانه مشارکت کردن؛ (محصول را) برداشت کردن"
+      "(محصول را) برداشت کردن و به انبار آوردن",
+      "(به داخل چیزی) وارد کردن، ریختن (کود در خاک)"
     ],
     "en": [
-      "to bring in, to yield",
-      "to introduce (a proposal, bill)",
-      "(sich) to get involved; to bring in (the harvest)"
+      "to bring in (the harvest)",
+      "to put in, to work in (fertilizer into the soil)"
     ]
   },
-  "niveau": "B2",
+  "niveau": "C1",
   "themen": [
-    "Arbeit",
-    "Politik",
-    "Wirtschaft"
+    "Natur",
+    "Arbeit"
   ],
   "ipa": "ˈaɪ̯nˌbʁɪŋən",
   "anmerkung": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Die Arbeit bringt wenig Geld ein.",
+      "satz": "Die Bauern bringen das Heu ein.",
       "uebersetzung": {
-        "fa": "این کار پول کمی درمی‌آورد.",
-        "en": "The job brings in little money."
+        "fa": "کشاورزها علوفه را جمع می‌کنند و به انبار می‌برند.",
+        "en": "The farmers are bringing in the hay."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Heu"
+        ]
       }
     },
     {
       "niveau": "B2",
-      "satz": "In unserem Team kann jeder seine Ideen einbringen, auch wenn er noch neu ist.",
+      "satz": "Bevor der Regen kam, konnten die Bauern zum Glück die ganze Ernte einbringen.",
       "uebersetzung": {
-        "fa": "در تیم ما هر کسی می‌تواند ایده‌هایش را مطرح کند، حتی اگر هنوز تازه‌وارد باشد.",
-        "en": "In our team everyone can contribute their ideas, even if they are still new."
+        "fa": "خوشبختانه کشاورزها پیش از آمدن باران توانستند همه‌ی محصول را جمع کنند.",
+        "en": "Luckily the farmers were able to bring in the whole harvest before the rain came."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die ganze Ernte"
+        ]
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "beitragen",
+      "wort": "ernten",
       "uebersetzung": {
-        "fa": "سهم داشتن، کمک کردن",
-        "en": "to contribute"
-      }
-    },
-    {
-      "wort": "erwirtschaften",
-      "uebersetzung": {
-        "fa": "به دست آوردن (سود)",
-        "en": "to generate"
+        "fa": "برداشت کردن",
+        "en": "to harvest"
       }
     }
   ],
@@ -68,18 +68,8 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich in + Akk einbringen",
-        "bedeutung": "aktiv bei etwas mitmachen",
-        "beispiel": "Sie bringt sich sehr in die Vereinsarbeit ein.",
-        "uebersetzung": {
-          "fa": "او خیلی فعالانه در کارهای انجمن مشارکت می‌کند.",
-          "en": "She gets very involved in the club's work."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "einbringen",
       "praeteritum": "brachte ein",
@@ -130,60 +120,61 @@
       "praefix": "ein",
       "grundverb": "bringen",
       "wechselpraefix": false
-    }
+    },
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "bringen",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "bringen",
+        "wort": "die Ernte",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "برداشت محصول",
+          "en": "harvest"
+        },
+        "id_ref": "nomen_ernte"
+      },
+      {
+        "wort": "ernten",
         "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "برداشت کردن (محصول)",
+          "en": "to harvest"
+        },
+        "id_ref": "verb_ernten"
+      },
+      {
+        "wort": "der Herbst",
+        "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "آوردن",
-          "en": "to bring"
+          "fa": "پاییز",
+          "en": "autumn"
         },
-        "id_ref": "verb_bringen"
+        "id_ref": "nomen_herbst"
       },
       {
-        "wort": "beitragen",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "سهم داشتن",
-          "en": "to contribute"
-        },
-        "id_ref": "verb_beitragen"
-      },
-      {
-        "wort": "der Ertrag",
+        "wort": "der Landwirt",
         "wortart": "nomen",
-        "niveau": "C1",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "بازده، درآمد",
-          "en": "yield"
+          "fa": "کشاورز",
+          "en": "farmer"
         },
-        "id_ref": "nomen_ertrag"
+        "id_ref": "nomen_landwirt"
       },
       {
-        "wort": "mitmachen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "شرکت کردن",
-          "en": "to take part"
-        },
-        "id_ref": "verb_mitmachen"
-      },
-      {
-        "wort": "die Idee",
+        "wort": "das Heu",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "ایده",
-          "en": "idea"
+          "fa": "علف خشک، یونجه‌ی خشک",
+          "en": "hay"
         },
-        "id_ref": "nomen_idee"
+        "id_ref": "nomen_heu"
       }
     ]
   },

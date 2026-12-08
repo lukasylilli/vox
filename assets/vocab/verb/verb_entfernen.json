@@ -5,13 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "برداشتن",
-      "دور کردن",
-      "دور شدن"
+      "برداشتن، پاک کردن، از بین بردن",
+      "(از چیزی) دور کردن"
     ],
     "en": [
       "to remove",
-      "to move away"
+      "to take away (from), to distance"
     ]
   },
   "niveau": "B1",
@@ -20,7 +19,7 @@
     "Medizin"
   ],
   "ipa": "ɛntˈfɛʁnən",
-  "anmerkung": "Regelmäßig (entfernte, entfernt). Untrennbar; reflexiv: sich entfernen (weggehen).",
+  "anmerkung": "Regelmäßig (entfernte, entfernt), untrennbar. Übertragen: Das entfernt uns zu weit vom Thema.",
   "berufe": [
     "pflege_medizin",
     "reinigung"
@@ -35,6 +34,11 @@
       "uebersetzung": {
         "fa": "لطفاً برچسب را بردارید.",
         "en": "Please remove the label."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Etikett"
+        ]
       }
     },
     {
@@ -43,17 +47,12 @@
       "uebersetzung": {
         "fa": "پس از ده روز پزشک بخیه‌ها را کشید، چون زخم خوب جوش خورده بود.",
         "en": "After ten days the doctor removed the stitches because the wound had healed well."
-      }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Sie entfernten sich langsam voneinander nach der Trennung.",
-      "uebersetzung": {
-        "fa": "آن‌ها پس از جدایی آرام آرام از یکدیگر دور شدند.",
-        "en": "They slowly drifted apart after the separation."
       },
-      "quelle": "praepositionen"
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Fäden"
+        ]
+      }
     }
   ],
   "synonyme": [
@@ -83,7 +82,7 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
       {
         "muster": "etwas aus + Dat entfernen",
@@ -92,16 +91,10 @@
         "uebersetzung": {
           "fa": "تراشه را از انگشت بیرون می‌آورد.",
           "en": "He removes the splinter from the finger."
-        }
-      },
-      {
-        "muster": "sich von + Dat entfernen",
-        "bedeutung": "von einem Ort weggehen",
-        "beispiel": "Das Kind entfernt sich vom Spielplatz.",
-        "uebersetzung": {
-          "fa": "بچه از زمین بازی دور می‌شود.",
-          "en": "The child moves away from the playground."
-        }
+        },
+        "frage_sache": "woraus",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -149,7 +142,8 @@
       }
     },
     "partizip1": "entfernend",
-    "nominalisierung": "die Entfernung"
+    "nominalisierung": "die Entfernung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "fern",

@@ -1,0 +1,200 @@
+{
+  "schema": "3.0",
+  "id": "verb_ansehen_3",
+  "wort": "ansehen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(از ظاهر یا چهره‌ی کسی چیزی را) فهمیدن، خواندن",
+      "به نظر آمدن، جلوه داشتن"
+    ],
+    "en": [
+      "to tell (by looking at someone)",
+      "to look, to seem"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Gefühle",
+    "Alltag"
+  ],
+  "ipa": "ˈanˌzeːən",
+  "anmerkung": "Mit Dativ der Person: jemandem etwas ansehen (Man sieht ihr das Alter nicht an). Selten reflexiv: Das sieht sich hübsch an.",
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Man sieht dir die Freude an.",
+      "uebersetzung": {
+        "fa": "شادی از چهره‌ات پیداست.",
+        "en": "You can see the joy on your face."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dir"
+        ],
+        "akkusativ": [
+          "die Freude"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Obwohl er schon siebzig ist, sieht man ihm sein Alter überhaupt nicht an.",
+      "uebersetzung": {
+        "fa": "با این‌که هفتاد سالش است، اصلاً از ظاهرش سنش پیدا نیست.",
+        "en": "Although he's already seventy, you wouldn't guess his age at all."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihm"
+        ],
+        "akkusativ": [
+          "sein Alter"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "anmerken",
+      "uebersetzung": {
+        "fa": "(در کسی) متوجه شدن",
+        "en": "to notice in someone"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (به) + sehen (دیدن)",
+    "en": "an- (at) + sehen (to see)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jdm. etw. ansehen",
+        "bedeutung": "etwas an jemandes Aussehen erkennen",
+        "beispiel": "Man sieht ihr die Müdigkeit an.",
+        "uebersetzung": {
+          "fa": "خستگی از چهره‌اش پیداست.",
+          "en": "You can see she is tired."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "ansehen",
+      "praeteritum": "sah an",
+      "partizip2": "angesehen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "sehe an",
+        "du": "siehst an",
+        "er_sie_es": "sieht an",
+        "wir": "sehen an",
+        "ihr": "seht an",
+        "sie_Sie": "sehen an"
+      },
+      "praeteritum": {
+        "ich": "sah an",
+        "du": "sahst an",
+        "er_sie_es": "sah an",
+        "wir": "sahen an",
+        "ihr": "saht an",
+        "sie_Sie": "sahen an"
+      },
+      "konjunktiv1": {
+        "ich": "sehe an",
+        "du": "sehest an",
+        "er_sie_es": "sehe an",
+        "wir": "sehen an",
+        "ihr": "sehet an",
+        "sie_Sie": "sehen an"
+      },
+      "konjunktiv2": {
+        "ich": "sähe an",
+        "du": "sähest an",
+        "er_sie_es": "sähe an",
+        "wir": "sähen an",
+        "ihr": "sähet an",
+        "sie_Sie": "sähen an"
+      },
+      "imperativ": {
+        "du": "Sieh an!",
+        "ihr": "Seht an!",
+        "Sie": "Sehen Sie an!"
+      }
+    },
+    "partizip1": "ansehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "sehen",
+      "wechselpraefix": false
+    },
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Miene",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "قیافه",
+          "en": "facial expression"
+        },
+        "id_ref": "nomen_miene"
+      },
+      {
+        "wort": "das Aussehen",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "ظاهر",
+          "en": "appearance"
+        },
+        "id_ref": "nomen_aussehen"
+      },
+      {
+        "wort": "jung",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "جوان",
+          "en": "young"
+        },
+        "id_ref": "adjektiv_jung"
+      },
+      {
+        "wort": "die Freude",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "شادی",
+          "en": "joy"
+        },
+        "id_ref": "nomen_freude"
+      },
+      {
+        "wort": "erkennen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شناختن، تشخیص دادن",
+          "en": "to recognize, to identify"
+        },
+        "id_ref": "verb_erkennen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

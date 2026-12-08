@@ -5,23 +5,18 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "نگاه کردن",
-      "تماشا کردن",
-      "دانستن، تلقی کردن"
+      "نگاه کردن (به کسی یا چیزی)"
     ],
     "en": [
-      "to look at",
-      "to watch",
-      "to regard"
+      "to look at"
     ]
   },
-  "niveau": "A2",
+  "niveau": "A1",
   "themen": [
-    "Alltag",
-    "Freizeit"
+    "Alltag"
   ],
   "ipa": "ˈanˌzeːən",
-  "anmerkung": "Trennbar, unregelmäßig (sah an, angesehen) — steht in der Liste der regelmäßigen Verben, wird aber unregelmäßig konjugiert (Duden). Reflexiv: «sich etwas ansehen» (= betrachten). Partizip «angesehen» auch Adjektiv (= geachtet).",
+  "anmerkung": "Trennbar, unregelmäßig (sah an, angesehen). Partizip «angesehen» auch Adjektiv (= geachtet).",
   "beispiele": [
     {
       "niveau": "A1",
@@ -29,30 +24,40 @@
       "uebersetzung": {
         "fa": "به من نگاه کن!",
         "en": "Look at me!"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Am Wochenende haben wir uns einen alten Film angesehen, den meine Eltern sehr mögen.",
+      "niveau": "B2",
+      "satz": "Sie sah ihn lange schweigend an, bevor sie auf seine Frage antwortete.",
       "uebersetzung": {
-        "fa": "آخر هفته فیلم قدیمی‌ای تماشا کردیم که پدر و مادرم خیلی دوستش دارند.",
-        "en": "At the weekend we watched an old film that my parents like very much."
+        "fa": "پیش از آن‌که به سؤالش جواب بدهد، مدتی طولانی ساکت به او نگاه کرد.",
+        "en": "She looked at him in silence for a long time before answering his question."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "anschauen",
+      "wort": "anblicken",
       "uebersetzung": {
-        "fa": "نگاه کردن",
+        "fa": "نگاه کردن به",
         "en": "to look at"
       }
     },
     {
-      "wort": "betrachten",
+      "wort": "anschauen",
       "uebersetzung": {
-        "fa": "نظاره کردن",
-        "en": "to view"
+        "fa": "نگاه کردن به",
+        "en": "to look at"
       }
     }
   ],
@@ -60,7 +65,7 @@
     {
       "wort": "wegsehen",
       "uebersetzung": {
-        "fa": "رو برگرداندن",
+        "fa": "به جای دیگری نگاه کردن",
         "en": "to look away"
       }
     }
@@ -75,27 +80,8 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "jemanden / etwas als + Akk ansehen",
-        "bedeutung": "jemanden/etwas für etwas halten",
-        "beispiel": "Ich sehe ihn als meinen Freund an.",
-        "uebersetzung": {
-          "fa": "من او را دوست خودم می‌دانم.",
-          "en": "I regard him as my friend."
-        }
-      },
-      {
-        "muster": "jemandem (Dat) etwas ansehen",
-        "bedeutung": "etwas an jemandes Aussehen erkennen",
-        "beispiel": "Man sieht ihr die Müdigkeit an.",
-        "uebersetzung": {
-          "fa": "خستگی از چهره‌اش پیداست.",
-          "en": "You can see she is tired."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "ansehen",
       "praeteritum": "sah an",
@@ -141,16 +127,27 @@
       }
     },
     "partizip1": "ansehend",
-    "nominalisierung": "das Ansehen",
+    "nominalisierung": null,
     "praefix": {
       "praefix": "an",
       "grundverb": "sehen",
       "wechselpraefix": false
-    }
+    },
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "sehen",
+    "grundwort": null,
     "woerter": [
+      {
+        "wort": "der Blick",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "نگاه",
+          "en": "look"
+        },
+        "id_ref": "nomen_blick"
+      },
       {
         "wort": "sehen",
         "wortart": "verb",
@@ -162,44 +159,34 @@
         "id_ref": "verb_sehen"
       },
       {
-        "wort": "anschauen",
+        "wort": "schauen",
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
           "fa": "نگاه کردن",
-          "en": "to look at"
+          "en": "to look"
         },
-        "id_ref": "verb_anschauen"
+        "id_ref": "verb_schauen"
       },
       {
-        "wort": "das Ansehen",
-        "wortart": "nomen",
-        "niveau": "C1",
-        "uebersetzung": {
-          "fa": "اعتبار، آبرو",
-          "en": "reputation"
-        },
-        "id_ref": "nomen_ansehen"
-      },
-      {
-        "wort": "angesehen",
-        "wortart": "adjektiv",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "محترم",
-          "en": "respected"
-        },
-        "id_ref": "adjektiv_angesehen"
-      },
-      {
-        "wort": "betrachten",
+        "wort": "gucken",
         "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نگاه کردن",
+          "en": "to look"
+        },
+        "id_ref": "verb_gucken"
+      },
+      {
+        "wort": "die Miene",
+        "wortart": "nomen",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "نظاره کردن",
-          "en": "to view"
+          "fa": "قیافه",
+          "en": "facial expression"
         },
-        "id_ref": "verb_betrachten"
+        "id_ref": "nomen_miene"
       }
     ]
   },

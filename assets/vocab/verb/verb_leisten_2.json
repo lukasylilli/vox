@@ -1,0 +1,213 @@
+{
+  "schema": "3.0",
+  "id": "verb_leisten_2",
+  "wort": "leisten",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(پول) چیزی را داشتن، از پس خرج (چیزی) برآمدن، به خود (چیزی را) هدیه دادن",
+      "به خود اجازه دادن (کار نادرست)، (بی‌ادبی) کردن"
+    ],
+    "en": [
+      "to afford, to treat oneself to",
+      "to permit oneself, to get away with"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Geld",
+    "Alltag"
+  ],
+  "ipa": "ˈlaɪ̯stn̩",
+  "anmerkung": "Umgangssprachlich, reflexiv mit Dativ: sich (Dat) etwas leisten (können). Auch: sich eine Frechheit leisten.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das kann ich mir nicht leisten.",
+      "uebersetzung": {
+        "fa": "از پس خرجش برنمی‌آیم.",
+        "en": "I cannot afford that."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "Das"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Was er sich gestern in der Besprechung dem Chef gegenüber geleistet hat, war wirklich unverschämt.",
+      "uebersetzung": {
+        "fa": "کاری که دیروز در جلسه جلوی رئیس کرد، واقعاً بی‌ادبانه بود.",
+        "en": "What he got up to with the boss in yesterday's meeting was really outrageous."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "sich"
+        ],
+        "akkusativ": [
+          "Was"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wie können die Müllers sich nur dieses Haus leisten?",
+      "uebersetzung": {
+        "fa": "چطور خانواده مولر می‌توانند این خانه را بخرند؟",
+        "en": "How can the Müllers afford this house?"
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich gönnen",
+      "uebersetzung": {
+        "fa": "به خود هدیه دادن",
+        "en": "to treat oneself"
+      }
+    },
+    {
+      "wort": "sich herausnehmen",
+      "uebersetzung": {
+        "fa": "به خود اجازه دادن",
+        "en": "to take liberties"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich etwas leisten",
+        "bedeutung": "genug Geld für etwas haben; sich etwas gönnen",
+        "beispiel": "Wir leisten uns einen Urlaub am Meer.",
+        "uebersetzung": {
+          "fa": "برای خودمان یک تعطیلات کنار دریا می‌خریم.",
+          "en": "We are treating ourselves to a holiday by the sea."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "leisten",
+      "praeteritum": "leistete",
+      "partizip2": "geleistet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "leiste",
+        "du": "leistest",
+        "er_sie_es": "leistet",
+        "wir": "leisten",
+        "ihr": "leistet",
+        "sie_Sie": "leisten"
+      },
+      "praeteritum": {
+        "ich": "leistete",
+        "du": "leistetest",
+        "er_sie_es": "leistete",
+        "wir": "leisteten",
+        "ihr": "leistetet",
+        "sie_Sie": "leisteten"
+      },
+      "konjunktiv1": {
+        "ich": "leiste",
+        "du": "leistest",
+        "er_sie_es": "leiste",
+        "wir": "leisten",
+        "ihr": "leistet",
+        "sie_Sie": "leisten"
+      },
+      "konjunktiv2": {
+        "ich": "leistete",
+        "du": "leistetest",
+        "er_sie_es": "leistete",
+        "wir": "leisteten",
+        "ihr": "leistetet",
+        "sie_Sie": "leisteten"
+      },
+      "imperativ": {
+        "du": "Leiste!",
+        "ihr": "Leistet!",
+        "Sie": "Leisten Sie!"
+      }
+    },
+    "partizip1": "leistend",
+    "nominalisierung": null,
+    "reflexivpronomen_kasus": "dativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "teuer",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گران",
+          "en": "expensive"
+        },
+        "id_ref": "adjektiv_teuer"
+      },
+      {
+        "wort": "billig",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ارزان",
+          "en": "cheap"
+        },
+        "id_ref": "adjektiv_billig"
+      },
+      {
+        "wort": "sparen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پس‌انداز کردن",
+          "en": "to save"
+        },
+        "id_ref": "verb_sparen"
+      },
+      {
+        "wort": "der Luxus",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تجمل",
+          "en": "luxury"
+        },
+        "id_ref": "nomen_luxus"
+      },
+      {
+        "wort": "der Urlaub",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تعطیلات",
+          "en": "holiday"
+        },
+        "id_ref": "nomen_urlaub"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
