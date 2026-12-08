@@ -1,0 +1,213 @@
+{
+  "schema": "3.0",
+  "id": "verb_trennen_2",
+  "wort": "trennen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کسانی را) از هم جدا کردن، میانشان فاصله انداختن",
+      "(مرز یا فاصله) میان (دو چیز) بودن"
+    ],
+    "en": [
+      "to separate, to part (people)",
+      "to divide, to separate (of a border, distance)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Familie",
+    "Gesellschaft"
+  ],
+  "ipa": "ˈtʁɛnən",
+  "anmerkung": "Der Kanal trennt England vom Kontinent. Die verschiedene Herkunft trennte sie.",
+  "berufe": [
+    "reinigung"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Lehrer trennt die zwei Jungen.",
+      "uebersetzung": {
+        "fa": "معلم دو پسر را از هم جدا می‌کند.",
+        "en": "The teacher separates the two boys."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die zwei Jungen"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nur ein schmaler Fluss trennt die beiden Dörfer, trotzdem sprechen die Leute ganz unterschiedliche Dialekte.",
+      "uebersetzung": {
+        "fa": "فقط یک رود باریک دو روستا را از هم جدا می‌کند، با این حال مردم لهجه‌های کاملاً متفاوتی دارند.",
+        "en": "Only a narrow river separates the two villages, yet the people speak quite different dialects."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die beiden Dörfer"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "auseinanderbringen",
+      "uebersetzung": {
+        "fa": "از هم جدا کردن",
+        "en": "to separate"
+      }
+    },
+    {
+      "wort": "abgrenzen",
+      "uebersetzung": {
+        "fa": "مرزبندی کردن",
+        "en": "to demarcate"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "vereinen",
+      "uebersetzung": {
+        "fa": "متحد کردن",
+        "en": "to unite"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "از آلمانی کهن trennen (از هم گسستن)",
+    "en": "from Old High German trennen (to sever)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jdn./etw. von + Dat trennen",
+        "bedeutung": "die Verbindung zwischen Personen, Sachen aufheben",
+        "beispiel": "Man sollte die Kinder nicht von ihren Eltern trennen.",
+        "uebersetzung": {
+          "fa": "نباید بچه‌ها را از پدر و مادرشان جدا کرد.",
+          "en": "Children shouldn't be separated from their parents."
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "trennen",
+      "praeteritum": "trennte",
+      "partizip2": "getrennt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "trenne",
+        "du": "trennst",
+        "er_sie_es": "trennt",
+        "wir": "trennen",
+        "ihr": "trennt",
+        "sie_Sie": "trennen"
+      },
+      "praeteritum": {
+        "ich": "trennte",
+        "du": "trenntest",
+        "er_sie_es": "trennte",
+        "wir": "trennten",
+        "ihr": "trenntet",
+        "sie_Sie": "trennten"
+      },
+      "konjunktiv1": {
+        "ich": "trenne",
+        "du": "trennest",
+        "er_sie_es": "trenne",
+        "wir": "trennen",
+        "ihr": "trennet",
+        "sie_Sie": "trennen"
+      },
+      "konjunktiv2": {
+        "ich": "trennte",
+        "du": "trenntest",
+        "er_sie_es": "trennte",
+        "wir": "trennten",
+        "ihr": "trenntet",
+        "sie_Sie": "trennten"
+      },
+      "imperativ": {
+        "du": "Trenne!",
+        "ihr": "Trennt!",
+        "Sie": "Trennen Sie!"
+      }
+    },
+    "partizip1": "trennend",
+    "nominalisierung": "die Trennung",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Zaun",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نرده",
+          "en": "fence"
+        },
+        "id_ref": "nomen_zaun"
+      },
+      {
+        "wort": "vereinen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "متحد کردن",
+          "en": "to unite"
+        },
+        "id_ref": "verb_vereinen"
+      },
+      {
+        "wort": "getrennt",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جدا",
+          "en": "separate"
+        },
+        "id_ref": "adjektiv_getrennt"
+      },
+      {
+        "wort": "auseinanderbringen",
+        "wortart": "verb",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "از هم جدا کردن (دعوا، چیزهای چسبیده)",
+          "en": "to separate"
+        },
+        "id_ref": "verb_auseinanderbringen"
+      },
+      {
+        "wort": "die Abgrenzung",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "مرزبندی",
+          "en": "demarcation"
+        },
+        "id_ref": "nomen_abgrenzung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,194 @@
+{
+  "schema": "3.0",
+  "id": "verb_verbrennen_3",
+  "wort": "verbrennen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(چیزی را) سوزاندن، در آتش انداختن",
+      "(سوخت) مصرف کردن، سوزاندن"
+    ],
+    "en": [
+      "to burn (something)",
+      "to burn, to use up (fuel)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Umwelt",
+    "Alltag"
+  ],
+  "ipa": "fɛɐ̯ˈbʁɛnən",
+  "anmerkung": "Perfekt mit «haben»: Sie hat die alten Briefe verbrannt. Umgangssprachlich: viel Benzin verbrennen.",
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er verbrennt den Müll.",
+      "uebersetzung": {
+        "fa": "زباله را می‌سوزاند.",
+        "en": "He burns the rubbish."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Müll"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach der Trennung hat sie alle seine Briefe verbrannt, weil sie nicht mehr an ihn denken wollte.",
+      "uebersetzung": {
+        "fa": "بعد از جدایی همه‌ی نامه‌هایش را سوزاند، چون نمی‌خواست دیگر به او فکر کند.",
+        "en": "After the break-up she burned all his letters because she didn't want to think about him any more."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "alle seine Briefe"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "anzünden",
+      "uebersetzung": {
+        "fa": "آتش زدن",
+        "en": "to set fire to"
+      }
+    },
+    {
+      "wort": "einäschern",
+      "uebersetzung": {
+        "fa": "خاکستر کردن",
+        "en": "to cremate"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "löschen",
+      "uebersetzung": {
+        "fa": "خاموش کردن",
+        "en": "to extinguish"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- (تا آخر) + brennen (سوختن)",
+    "en": "ver- (completely) + brennen (to burn)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "verbrennen",
+      "praeteritum": "verbrannte",
+      "partizip2": "verbrannt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verbrenne",
+        "du": "verbrennst",
+        "er_sie_es": "verbrennt",
+        "wir": "verbrennen",
+        "ihr": "verbrennt",
+        "sie_Sie": "verbrennen"
+      },
+      "praeteritum": {
+        "ich": "verbrannte",
+        "du": "verbranntest",
+        "er_sie_es": "verbrannte",
+        "wir": "verbrannten",
+        "ihr": "verbranntet",
+        "sie_Sie": "verbrannten"
+      },
+      "konjunktiv1": {
+        "ich": "verbrenne",
+        "du": "verbrennest",
+        "er_sie_es": "verbrenne",
+        "wir": "verbrennen",
+        "ihr": "verbrennet",
+        "sie_Sie": "verbrennen"
+      },
+      "konjunktiv2": {
+        "ich": "verbrennte",
+        "du": "verbrenntest",
+        "er_sie_es": "verbrennte",
+        "wir": "verbrennten",
+        "ihr": "verbrenntet",
+        "sie_Sie": "verbrennten"
+      },
+      "imperativ": {
+        "du": "Verbrenn!",
+        "ihr": "Verbrennt!",
+        "Sie": "Verbrennen Sie!"
+      }
+    },
+    "partizip1": "verbrennend",
+    "nominalisierung": "die Verbrennung",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Asche",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "خاکستر",
+          "en": "ash"
+        },
+        "id_ref": "nomen_asche"
+      },
+      {
+        "wort": "das Holz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "چوب",
+          "en": "wood"
+        },
+        "id_ref": "nomen_holz"
+      },
+      {
+        "wort": "das Benzin",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بنزین",
+          "en": "petrol"
+        },
+        "id_ref": "nomen_benzin"
+      },
+      {
+        "wort": "die Heizung",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گرمایش، شوفاژ",
+          "en": "heating, radiator"
+        },
+        "id_ref": "nomen_heizung"
+      },
+      {
+        "wort": "die Feuerwehr",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آتش‌نشانی",
+          "en": "fire brigade"
+        },
+        "id_ref": "nomen_feuerwehr"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -5,14 +5,14 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "سوزاندن",
-      "سوختن",
-      "(خود را) سوزاندن، دچار سوختگی شدن"
+      "سوختن، در آتش از بین رفتن",
+      "(غذا) سوختن، ته گرفتن",
+      "(گیاه زیر آفتاب) خشک شدن"
     ],
     "en": [
-      "to burn (sth.)",
-      "to burn (up), to be burnt",
-      "(sich) to burn oneself"
+      "to burn (up)",
+      "to burn (of food)",
+      "to be scorched (of plants)"
     ]
   },
   "niveau": "B1",
@@ -22,14 +22,14 @@
     "Gesundheit"
   ],
   "ipa": "fɛɐ̯ˈbʁɛnən",
-  "anmerkung": "Gemischtes Verb (verbrannte, verbrannt). Transitiv mit «haben»; intransitiv mit «sein»: «Das Holz ist verbrannt.»",
+  "anmerkung": "Gemischtes Verb (verbrannte, verbrannt); in diesen Bedeutungen Perfekt mit «sein»: Das Holz ist verbrannt.",
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich habe mich am Herd verbrannt.",
+      "satz": "Die Briefe sind verbrannt.",
       "uebersetzung": {
-        "fa": "دستم با اجاق سوخت.",
-        "en": "I burnt myself on the stove."
+        "fa": "نامه‌ها سوختند.",
+        "en": "The letters burned."
       }
     },
     {
@@ -43,22 +43,21 @@
   ],
   "synonyme": [
     {
-      "wort": "anbrennen",
+      "wort": "abbrennen",
       "uebersetzung": {
-        "fa": "ته گرفتن، سوختن (غذا)",
-        "en": "to burn (food)"
+        "fa": "سوختن",
+        "en": "to burn down"
       }
-    }
-  ],
-  "antonyme": [
+    },
     {
-      "wort": "löschen",
+      "wort": "verkohlen",
       "uebersetzung": {
-        "fa": "خاموش کردن",
-        "en": "to put out"
+        "fa": "زغال شدن",
+        "en": "to char"
       }
     }
   ],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "ver- (تا آخر) + brennen (سوختن)",
@@ -68,19 +67,9 @@
     "trennbar": false,
     "regelmaessig": false,
     "modalverb": false,
-    "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich (Dat) etwas an + Dat verbrennen",
-        "bedeutung": "sich an einem Körperteil durch Hitze verletzen",
-        "beispiel": "Ich habe mir die Hand am Topf verbrannt.",
-        "uebersetzung": {
-          "fa": "دستم با قابلمه سوخت.",
-          "en": "I burnt my hand on the pot."
-        }
-      }
-    ],
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "verbrennen",
       "praeteritum": "verbrannte",
@@ -126,50 +115,51 @@
       }
     },
     "partizip1": "verbrennend",
-    "nominalisierung": "die Verbrennung"
+    "nominalisierung": "die Verbrennung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "brennen",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "brennen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "سوختن",
-          "en": "to burn"
-        },
-        "id_ref": "verb_brennen"
-      },
-      {
-        "wort": "das Feuer",
+        "wort": "die Asche",
         "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "آتش",
-          "en": "fire"
-        },
-        "id_ref": "nomen_feuer"
-      },
-      {
-        "wort": "die Verbrennung",
-        "wortart": "nomen",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "سوختگی، احتراق",
-          "en": "burn, combustion"
-        },
-        "id_ref": "nomen_verbrennung"
-      },
-      {
-        "wort": "löschen",
-        "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "خاموش کردن",
-          "en": "to put out"
+          "fa": "خاکستر",
+          "en": "ash"
         },
-        "id_ref": "verb_loeschen"
+        "id_ref": "nomen_asche"
+      },
+      {
+        "wort": "der Kuchen",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کیک",
+          "en": "cake"
+        },
+        "id_ref": "nomen_kuchen"
+      },
+      {
+        "wort": "das Holz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "چوب",
+          "en": "wood"
+        },
+        "id_ref": "nomen_holz"
+      },
+      {
+        "wort": "die Feuerwehr",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آتش‌نشانی",
+          "en": "fire brigade"
+        },
+        "id_ref": "nomen_feuerwehr"
       },
       {
         "wort": "heiß",

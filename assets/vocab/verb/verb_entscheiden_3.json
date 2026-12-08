@@ -1,0 +1,282 @@
+{
+  "schema": "3.0",
+  "id": "verb_entscheiden_3",
+  "wort": "entscheiden",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(بین چند چیز) تصمیم گرفتن، انتخاب کردن",
+      "(نتیجه‌ای) معلوم شدن، روشن شدن"
+    ],
+    "en": [
+      "to decide, to make up one's mind",
+      "to be decided (of an outcome)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Alltag",
+    "Denken"
+  ],
+  "ipa": "ɛntˈʃaɪ̯dn̩",
+  "anmerkung": "Reflexiv: sich für, gegen jemanden, etwas (Akk) entscheiden. Auch: Morgen entscheidet es sich, wer gewinnt.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Du musst dich entscheiden.",
+      "uebersetzung": {
+        "fa": "باید تصمیم بگیری.",
+        "en": "You have to decide."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "dich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nachdem wir alle Angebote verglichen hatten, haben wir uns für das günstigste entschieden.",
+      "uebersetzung": {
+        "fa": "بعد از این‌که همه‌ی پیشنهادها را مقایسه کردیم، ارزان‌ترین را انتخاب کردیم.",
+        "en": "After comparing all the offers, we decided on the cheapest one."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wir haben uns für diese Wohnung entschieden.",
+      "uebersetzung": {
+        "fa": "ما این آپارتمان را انتخاب کرده‌ایم.",
+        "en": "We've decided on this apartment."
+      },
+      "quelle": "verb_praep"
+    },
+    {
+      "satz": "Entscheide dich jetzt endlich!",
+      "uebersetzung": {
+        "fa": "حالا تصمیم بگیر!",
+        "en": "Make up your mind already!"
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "همچنین: sich gegen etw. entscheiden (علیه چیزی تصمیم گرفتن).",
+        "en": "Also: sich gegen etw. entscheiden (to decide against something)."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich entscheiden für + Akk"
+    },
+    {
+      "text": {
+        "fa": "به نفع چیزی",
+        "en": "in favour of something"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich entscheiden für + Akk"
+    },
+    {
+      "text": {
+        "fa": "علیه چیزی",
+        "en": "against something"
+      },
+      "quelle": "praepositionen",
+      "muster": "sich entscheiden gegen + Akk"
+    },
+    {
+      "text": {
+        "fa": "انعکاسی: sich entscheiden (تصمیم گرفتن) بسیار پرکاربردتر از حالت غیرانعکاسی است.",
+        "en": "Reflexive: sich entscheiden (to decide) is far more common than the non-reflexive use."
+      },
+      "quelle": "reflexiv",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich entschließen",
+      "uebersetzung": {
+        "fa": "تصمیم گرفتن",
+        "en": "to resolve"
+      }
+    },
+    {
+      "wort": "wählen",
+      "uebersetzung": {
+        "fa": "انتخاب کردن",
+        "en": "to choose"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "zögern",
+      "uebersetzung": {
+        "fa": "تردید کردن",
+        "en": "to hesitate"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ent- + scheiden (جدا کردن)",
+    "en": "ent- + scheiden (to separate)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich entscheiden für + Akk",
+        "bedeutung": "eine Wahl treffen",
+        "beispiel": "Sie hat sich für den Umzug in eine größere Wohnung entschieden.",
+        "uebersetzung": {
+          "fa": "او برای مهاجرت به آپارتمان بزرگ‌تر تصمیم گرفت.",
+          "en": "She decided to move to a larger apartment."
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "sich entscheiden gegen + Akk",
+        "bedeutung": "eine Wahl treffen",
+        "beispiel": "Am Ende hat sie sich gegen das Angebot entschieden.",
+        "uebersetzung": {
+          "fa": "در آخر آن پیشنهاد را رد کرد.",
+          "en": "In the end she decided against the offer."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "entscheiden",
+      "praeteritum": "entschied",
+      "partizip2": "entschieden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "entscheide",
+        "du": "entscheidest",
+        "er_sie_es": "entscheidet",
+        "wir": "entscheiden",
+        "ihr": "entscheidet",
+        "sie_Sie": "entscheiden"
+      },
+      "praeteritum": {
+        "ich": "entschied",
+        "du": "entschiedest",
+        "er_sie_es": "entschied",
+        "wir": "entschieden",
+        "ihr": "entschiedet",
+        "sie_Sie": "entschieden"
+      },
+      "konjunktiv1": {
+        "ich": "entscheide",
+        "du": "entscheidest",
+        "er_sie_es": "entscheide",
+        "wir": "entscheiden",
+        "ihr": "entscheidet",
+        "sie_Sie": "entscheiden"
+      },
+      "konjunktiv2": {
+        "ich": "entschiede",
+        "du": "entschiedest",
+        "er_sie_es": "entschiede",
+        "wir": "entschieden",
+        "ihr": "entschiedet",
+        "sie_Sie": "entschieden"
+      },
+      "imperativ": {
+        "du": "Entscheide!",
+        "ihr": "Entscheidet!",
+        "Sie": "Entscheiden Sie!"
+      }
+    },
+    "partizip1": "entscheidend",
+    "nominalisierung": "die Entscheidung",
+    "praefix": {
+      "praefix": "ent",
+      "grundverb": "scheiden",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Entscheidung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تصمیم",
+          "en": "decision"
+        },
+        "id_ref": "nomen_entscheidung"
+      },
+      {
+        "wort": "wählen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انتخاب کردن",
+          "en": "to choose"
+        },
+        "id_ref": "verb_waehlen"
+      },
+      {
+        "wort": "zögern",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تردید کردن",
+          "en": "to hesitate"
+        },
+        "id_ref": "verb_zoegern"
+      },
+      {
+        "wort": "der Zweifel",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شک",
+          "en": "doubt"
+        },
+        "id_ref": "nomen_zweifel"
+      },
+      {
+        "wort": "entschließen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "تصمیم گرفتن",
+          "en": "to decide"
+        },
+        "id_ref": "verb_entschliessen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

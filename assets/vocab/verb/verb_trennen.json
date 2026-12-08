@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "جدا کردن",
-      "از هم جدا شدن"
+      "جدا کردن، (با بریدن) جدا کردن",
+      "تفکیک کردن (زباله، مواد)"
     ],
     "en": [
-      "to separate",
-      "to split up"
+      "to separate, to detach",
+      "to sort, to separate (rubbish, substances)"
     ]
   },
   "niveau": "B1",
@@ -19,7 +19,7 @@
     "Umwelt"
   ],
   "ipa": "ˈtʁɛnən",
-  "anmerkung": null,
+  "anmerkung": "Regelmäßig (trennte, getrennt). Den Müll trennen (nach Sorten sortieren).",
   "berufe": [
     "reinigung"
   ],
@@ -33,40 +33,40 @@
       "uebersetzung": {
         "fa": "زباله‌ها را تفکیک می‌کنیم.",
         "en": "We separate the rubbish."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Müll"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Nach zehn Jahren Ehe haben sie sich getrennt, weil sie sich nur noch stritten.",
+      "niveau": "B2",
+      "satz": "In Österreich trennt man Papier, Glas und Plastik, damit möglichst viel recycelt werden kann.",
       "uebersetzung": {
-        "fa": "پس از ده سال زندگی مشترک از هم جدا شدند، چون فقط دعوا می‌کردند.",
-        "en": "After ten years of marriage they separated because they only argued."
-      }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Sie haben sich vor einem Jahr getrennt.",
-      "uebersetzung": {
-        "fa": "آنها یک سال پیش جدا شدند.",
-        "en": "They separated a year ago."
+        "fa": "در اتریش کاغذ و شیشه و پلاستیک را جدا می‌کنند تا تا جای ممکن بازیافت شود.",
+        "en": "In Austria people separate paper, glass and plastic so that as much as possible can be recycled."
       },
-      "quelle": "praepositionen"
+      "kasus_rollen": {
+        "akkusativ": [
+          "Papier, Glas und Plastik"
+        ]
+      }
     }
   ],
   "synonyme": [
     {
-      "wort": "teilen",
+      "wort": "absondern",
       "uebersetzung": {
-        "fa": "تقسیم کردن",
-        "en": "to divide"
+        "fa": "جدا کردن",
+        "en": "to separate"
       }
     },
     {
-      "wort": "scheiden",
+      "wort": "sortieren",
       "uebersetzung": {
-        "fa": "جدا کردن",
-        "en": "to part"
+        "fa": "دسته‌بندی کردن",
+        "en": "to sort"
       }
     }
   ],
@@ -76,6 +76,13 @@
       "uebersetzung": {
         "fa": "وصل کردن",
         "en": "to connect"
+      }
+    },
+    {
+      "wort": "mischen",
+      "uebersetzung": {
+        "fa": "مخلوط کردن",
+        "en": "to mix"
       }
     }
   ],
@@ -89,18 +96,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich trennen von + Dat",
-        "bedeutung": "eine Beziehung beenden; etwas weggeben",
-        "beispiel": "Sie hat sich von ihrem Freund getrennt.",
-        "uebersetzung": {
-          "fa": "او از دوست‌پسرش جدا شد.",
-          "en": "She split up with her boyfriend."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "trennen",
       "praeteritum": "trennte",
@@ -146,11 +143,42 @@
       }
     },
     "partizip1": "trennend",
-    "nominalisierung": "die Trennung"
+    "nominalisierung": "die Trennung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "Trennung",
+    "grundwort": null,
     "woerter": [
+      {
+        "wort": "recyceln",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "بازیافت کردن",
+          "en": "to recycle"
+        },
+        "id_ref": "verb_recyceln"
+      },
+      {
+        "wort": "mischen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مخلوط کردن",
+          "en": "to mix"
+        },
+        "id_ref": "verb_mischen"
+      },
+      {
+        "wort": "verbinden",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وصل کردن، به هم پیوند دادن",
+          "en": "to connect, to join"
+        },
+        "id_ref": "verb_verbinden"
+      },
       {
         "wort": "getrennt",
         "wortart": "adjektiv",
@@ -162,45 +190,14 @@
         "id_ref": "adjektiv_getrennt"
       },
       {
-        "wort": "die Trennung",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "جدایی",
-          "en": "separation"
-        },
-        "id_ref": "nomen_trennung"
-      },
-      {
-        "wort": "der Müll",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "زباله",
-          "en": "rubbish"
-        },
-        "id_ref": "nomen_muell"
-      },
-      {
-        "wort": "verbinden",
+        "wort": "separieren",
         "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "وصل کردن",
-          "en": "to connect"
-        },
-        "id_ref": "verb_verbinden"
-      },
-      {
-        "wort": "scheiden",
-        "wortart": "verb",
-        "niveau": "B2",
+        "niveau": "C1",
         "uebersetzung": {
           "fa": "جدا کردن",
-          "en": "to divorce"
+          "en": "to separate"
         },
-        "homograph": "2",
-        "id_ref": "verb_scheiden_2"
+        "id_ref": "verb_separieren"
       }
     ]
   },

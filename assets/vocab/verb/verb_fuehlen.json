@@ -5,11 +5,14 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "احساس کردن",
-      "لمس کردن"
+      "(با بدن یا لمس) حس کردن، احساس کردن",
+      "(در دل) احساس کردن",
+      "(نبض را) گرفتن، با لمس بررسی کردن"
     ],
     "en": [
-      "to feel"
+      "to feel (physically)",
+      "to feel, to sense (emotionally)",
+      "to feel (the pulse), to check by touch"
     ]
   },
   "niveau": "A1",
@@ -18,7 +21,7 @@
     "Körper"
   ],
   "ipa": "ˈfyːlən",
-  "anmerkung": "Regelmäßig (fühlte, gefühlt). Häufig reflexiv: «sich wohl/krank fühlen». In der Pflege: «den Puls fühlen».",
+  "anmerkung": "Regelmäßig (fühlte, gefühlt). In der Pflege: «den Puls fühlen».",
   "berufe": [
     "pflege_medizin"
   ],
@@ -28,18 +31,28 @@
   "beispiele": [
     {
       "niveau": "A1",
-      "satz": "Ich fühle mich gut.",
+      "satz": "Ich fühle die Sonne.",
       "uebersetzung": {
-        "fa": "حالم خوب است.",
-        "en": "I feel good."
+        "fa": "گرمای آفتاب را حس می‌کنم.",
+        "en": "I feel the sun."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Sonne"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Seit sie in der neuen Stadt wohnt, fühlt sie sich manchmal ein bisschen einsam.",
+      "niveau": "B2",
+      "satz": "Die Krankenschwester fühlte den Puls des Patienten, bevor sie den Arzt rief.",
       "uebersetzung": {
-        "fa": "از وقتی در شهر تازه زندگی می‌کند، گاهی کمی احساس تنهایی می‌کند.",
-        "en": "Since she has been living in the new city, she sometimes feels a little lonely."
+        "fa": "پرستار پیش از صدا زدن دکتر، نبض بیمار را گرفت.",
+        "en": "The nurse felt the patient's pulse before calling the doctor."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Puls des Patienten"
+        ]
       }
     }
   ],
@@ -48,13 +61,13 @@
       "wort": "spüren",
       "uebersetzung": {
         "fa": "حس کردن",
-        "en": "to sense"
+        "en": "to feel"
       }
     },
     {
       "wort": "empfinden",
       "uebersetzung": {
-        "fa": "حس کردن",
+        "fa": "احساس کردن",
         "en": "to feel"
       }
     }
@@ -67,18 +80,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "nach + Dat fühlen",
-        "bedeutung": "tastend nach etwas suchen",
-        "beispiel": "Er fühlte im Dunkeln nach dem Lichtschalter.",
-        "uebersetzung": {
-          "fa": "در تاریکی دنبال کلید برق دست کشید.",
-          "en": "He felt for the light switch in the dark."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "fühlen",
       "praeteritum": "fühlte",
@@ -124,60 +127,61 @@
       }
     },
     "partizip1": "fühlend",
-    "nominalisierung": "das Gefühl"
+    "nominalisierung": "das Gefühl",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "Gefühl",
+    "grundwort": null,
     "woerter": [
-      {
-        "wort": "das Gefühl",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "احساس",
-          "en": "feeling"
-        },
-        "id_ref": "nomen_gefuehl"
-      },
-      {
-        "wort": "merken",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "متوجه شدن",
-          "en": "to notice"
-        },
-        "id_ref": "verb_merken"
-      },
       {
         "wort": "spüren",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "حس کردن",
-          "en": "to sense"
+          "fa": "احساس کردن",
+          "en": "to feel"
         },
         "id_ref": "verb_spueren"
       },
       {
-        "wort": "empfinden",
+        "wort": "der Puls",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "نبض",
+          "en": "pulse"
+        },
+        "id_ref": "nomen_puls"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "heiß",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "داغ",
+          "en": "hot"
+        },
+        "id_ref": "adjektiv_heiss"
+      },
+      {
+        "wort": "tasten",
         "wortart": "verb",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "حس کردن",
-          "en": "to feel"
+          "fa": "کورمال کورمال گشتن",
+          "en": "to grope"
         },
-        "id_ref": "verb_empfinden"
-      },
-      {
-        "wort": "mitfühlen",
-        "wortart": "verb",
-        "niveau": "C1",
-        "uebersetzung": {
-          "fa": "همدردی کردن",
-          "en": "to sympathize"
-        },
-        "id_ref": "verb_mitfuehlen"
+        "id_ref": "verb_tasten"
       }
     ]
   },

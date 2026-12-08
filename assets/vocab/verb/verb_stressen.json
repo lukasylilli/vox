@@ -31,6 +31,11 @@
       "uebersetzung": {
         "fa": "کار به من استرس می‌دهد.",
         "en": "Work stresses me out."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
@@ -40,6 +45,26 @@
         "fa": "از وقتی اسباب‌کشی کرده، حسابی تحت فشار است و بد می‌خوابد.",
         "en": "Since the move she has been totally stressed and sleeps badly."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich will mich nicht so stressen.",
+      "uebersetzung": {
+        "fa": "نمی‌خواهم خودم را اینقدر تحت فشار قرار دهم.",
+        "en": "I don't want to stress myself out so much."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "غیرانعکاسی: Die Prüfung stresst mich. انعکاسی: sich stressen.",
+        "en": "Non-reflexive: Die Prüfung stresst mich. Reflexive: sich stressen."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -124,7 +149,8 @@
       }
     },
     "partizip1": "stressend",
-    "nominalisierung": "der Stress"
+    "nominalisierung": "der Stress",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,

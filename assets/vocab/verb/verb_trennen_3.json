@@ -1,0 +1,235 @@
+{
+  "schema": "3.0",
+  "id": "verb_trennen_3",
+  "wort": "trennen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(از کسی) جدا شدن، رابطه را تمام کردن",
+      "(در راه) از هم جدا شدن",
+      "(از چیزی) دل کندن، (چیزی را) کنار گذاشتن"
+    ],
+    "en": [
+      "to separate, to split up (from)",
+      "to part (company)",
+      "to part with (something)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Familie",
+    "Gefühle"
+  ],
+  "ipa": "ˈtʁɛnən",
+  "anmerkung": "Reflexiv: sich (von jemandem, etwas) trennen.",
+  "berufe": [
+    "reinigung"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir trennen uns an der Ecke.",
+      "uebersetzung": {
+        "fa": "سر کوچه از هم جدا می‌شویم.",
+        "en": "We part at the corner."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Nach zehn Jahren Ehe haben sie sich getrennt, weil sie sich nur noch stritten.",
+      "uebersetzung": {
+        "fa": "پس از ده سال زندگی مشترک از هم جدا شدند، چون فقط دعوا می‌کردند.",
+        "en": "After ten years of marriage they separated because they only argued."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie haben sich vor einem Jahr getrennt.",
+      "uebersetzung": {
+        "fa": "آنها یک سال پیش جدا شدند.",
+        "en": "They separated a year ago."
+      },
+      "quelle": "praepositionen"
+    },
+    {
+      "satz": "Lea hat sich von Kevin getrennt.",
+      "uebersetzung": {
+        "fa": "لیا از کوین جدا شد.",
+        "en": "Lea broke up with Kevin."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "غیرانعکاسی: Wir haben die streitenden Kinder getrennt. انعکاسی: sich von jdm. trennen.",
+        "en": "Non-reflexive: Wir haben die streitenden Kinder getrennt. Reflexive: sich von jdm. trennen."
+      },
+      "quelle": "reflexiv",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich scheiden lassen",
+      "uebersetzung": {
+        "fa": "طلاق گرفتن",
+        "en": "to get divorced"
+      }
+    },
+    {
+      "wort": "Schluss machen",
+      "uebersetzung": {
+        "fa": "رابطه را تمام کردن",
+        "en": "to break up"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "از آلمانی کهن trennen (از هم گسستن)",
+    "en": "from Old High German trennen (to sever)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich trennen von + Dat",
+        "bedeutung": "eine Beziehung beenden; etwas weggeben",
+        "beispiel": "Sie hat sich von ihrem Freund getrennt.",
+        "uebersetzung": {
+          "fa": "او از دوست‌پسرش جدا شد.",
+          "en": "She split up with her boyfriend."
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "trennen",
+      "praeteritum": "trennte",
+      "partizip2": "getrennt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "trenne",
+        "du": "trennst",
+        "er_sie_es": "trennt",
+        "wir": "trennen",
+        "ihr": "trennt",
+        "sie_Sie": "trennen"
+      },
+      "praeteritum": {
+        "ich": "trennte",
+        "du": "trenntest",
+        "er_sie_es": "trennte",
+        "wir": "trennten",
+        "ihr": "trenntet",
+        "sie_Sie": "trennten"
+      },
+      "konjunktiv1": {
+        "ich": "trenne",
+        "du": "trennest",
+        "er_sie_es": "trenne",
+        "wir": "trennen",
+        "ihr": "trennet",
+        "sie_Sie": "trennen"
+      },
+      "konjunktiv2": {
+        "ich": "trennte",
+        "du": "trenntest",
+        "er_sie_es": "trennte",
+        "wir": "trennten",
+        "ihr": "trenntet",
+        "sie_Sie": "trennten"
+      },
+      "imperativ": {
+        "du": "Trenne!",
+        "ihr": "Trennt!",
+        "Sie": "Trennen Sie!"
+      }
+    },
+    "partizip1": "trennend",
+    "nominalisierung": "die Trennung",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Ehe",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ازدواج",
+          "en": "marriage"
+        },
+        "id_ref": "nomen_ehe"
+      },
+      {
+        "wort": "die Scheidung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "طلاق",
+          "en": "divorce"
+        },
+        "id_ref": "nomen_scheidung"
+      },
+      {
+        "wort": "getrennt",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جدا",
+          "en": "separate"
+        },
+        "id_ref": "adjektiv_getrennt"
+      },
+      {
+        "wort": "der Abschied",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خداحافظی، وداع",
+          "en": "farewell"
+        },
+        "id_ref": "nomen_abschied"
+      },
+      {
+        "wort": "einsam",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تنها، بی‌کس",
+          "en": "lonely"
+        },
+        "id_ref": "adjektiv_einsam"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

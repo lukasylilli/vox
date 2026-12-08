@@ -6,12 +6,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "خداحافظی کردن",
-      "بدرقه کردن"
+      "خداحافظی کردن"
     ],
     "en": [
-      "to say goodbye",
-      "to see off"
+      "to say goodbye, to take one's leave"
     ]
   },
   "niveau": "A2",
@@ -19,7 +17,7 @@
     "Kommunikation"
   ],
   "ipa": "fɛɐ̯ˈʔapˌʃiːdn̩",
-  "anmerkung": null,
+  "anmerkung": "Reflexiv: sich (von jemandem) verabschieden. Übertragen: sich von einer Idee verabschieden (sie aufgeben).",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -39,15 +37,15 @@
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Am Bahnhof verabschiedeten wir unsere Gäste mit einer Umarmung.",
+      "niveau": "B2",
+      "satz": "Bevor sie in Rente ging, verabschiedete sie sich mit einer kleinen Feier von allen Kollegen.",
       "uebersetzung": {
-        "fa": "در ایستگاه مهمان‌هایمان را با در آغوش گرفتن بدرقه کردیم.",
-        "en": "At the station we saw our guests off with a hug."
+        "fa": "پیش از بازنشستگی، با یک جشن کوچک از همه‌ی همکارانش خداحافظی کرد.",
+        "en": "Before she retired, she said goodbye to all her colleagues with a small party."
       },
       "kasus_rollen": {
         "akkusativ": [
-          "unsere Gäste"
+          "sich"
         ]
       }
     }
@@ -60,6 +58,14 @@
         "en": "I'm saying goodbye to my friends."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Ich muss mich jetzt verabschieden.",
+      "uebersetzung": {
+        "fa": "من باید اکنون خداحافظی کنم.",
+        "en": "I need to say my goodbyes now."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "deck_hinweise": [
@@ -70,6 +76,14 @@
       },
       "quelle": "verb_praep",
       "muster": "sich verabschieden von + Dat"
+    },
+    {
+      "text": {
+        "fa": "غیرانعکاسی: Das Parlament hat ihn verabschiedet (رسمی، مجلس تصویب کرد). انعکاسی: sich von jdm. verabschieden.",
+        "en": "Non-reflexive: Das Parlament hat ihn verabschiedet (formal: passed/bid farewell). Reflexive: sich von jdm. verabschieden."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [],
@@ -92,7 +106,7 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "obligatorisch",
     "rektion": [
       {
         "muster": "sich verabschieden von + Dat",

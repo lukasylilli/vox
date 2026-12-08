@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "عادت دادن",
-      "عادت کردن"
+      "(به کسی یا چیزی) عادت کردن، خو گرفتن",
+      "(کسی را به چیزی) عادت دادن"
     ],
     "en": [
-      "to get used to",
-      "to accustom"
+      "to get used (to)",
+      "to accustom (someone to)"
     ]
   },
   "niveau": "B1",
@@ -30,6 +30,11 @@
       "uebersetzung": {
         "fa": "دارم به کار تازه عادت می‌کنم.",
         "en": "I am getting used to the new job."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
@@ -38,6 +43,11 @@
       "uebersetzung": {
         "fa": "مدت زیادی طول کشید تا خانواده به هوای سرد اتریش عادت کند.",
         "en": "It took a long time for the family to get used to the cold weather in Austria."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
       }
     }
   ],
@@ -57,6 +67,14 @@
         "en": "I can't get used to the bad weather."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Wir gewöhnen uns langsam an das Klima.",
+      "uebersetzung": {
+        "fa": "ما به آرامی به آب و هوا عادت می‌کنیم.",
+        "en": "We're slowly getting used to the climate."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "deck_hinweise": [
@@ -67,6 +85,14 @@
       },
       "quelle": "verb_praep",
       "muster": "sich an + Akk gewöhnen"
+    },
+    {
+      "text": {
+        "fa": "غیرانعکاسی: Wir gewöhnen die Tiere an die Umgebung. انعکاسی: sich an etw. gewöhnen.",
+        "en": "Non-reflexive: Wir gewöhnen die Tiere an die Umgebung. Reflexive: sich an etw. gewöhnen."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [],
@@ -99,7 +125,10 @@
         "uebersetzung": {
           "fa": "بچه را به ساعت‌های ثابت عادت می‌دهیم.",
           "en": "We are getting the baby used to fixed times."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -147,7 +176,8 @@
       }
     },
     "partizip1": "gewöhnend",
-    "nominalisierung": "die Gewöhnung"
+    "nominalisierung": "die Gewöhnung",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "Gewohnheit",

@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "اطلاع دادن، گزارش دادن",
-      "خود را معرفی کردن، دست بلند کردن"
+      "گزارش دادن، اعلام کردن (خبر)",
+      "(به مقامی) اطلاع دادن، گزارش کردن"
     ],
     "en": [
-      "to report",
-      "to get in touch, to raise one's hand"
+      "to report, to announce",
+      "to report (to an authority)"
     ]
   },
   "niveau": "A2",
@@ -19,7 +19,7 @@
     "Schule"
   ],
   "ipa": "ˈmɛldn̩",
-  "anmerkung": null,
+  "anmerkung": "Regelmäßig (meldete, gemeldet). Einen Unfall, einen Diebstahl der Polizei melden.",
   "berufe": [
     "pflege_medizin",
     "kinder_bildung",
@@ -31,10 +31,15 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich melde mich morgen bei dir.",
+      "satz": "Die Zeitung meldet einen Unfall.",
       "uebersetzung": {
-        "fa": "فردا با تو تماس می‌گیرم.",
-        "en": "I'll get in touch with you tomorrow."
+        "fa": "روزنامه خبر یک تصادف را می‌دهد.",
+        "en": "The newspaper reports an accident."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen Unfall"
+        ]
       }
     },
     {
@@ -43,26 +48,42 @@
       "uebersetzung": {
         "fa": "اگر چیز مشکوکی دیدید، لطفاً فوراً به پلیس گزارش دهید.",
         "en": "If you see anything suspicious, please report it to the police immediately."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "der Polizei"
+        ],
+        "akkusativ": [
+          "es"
+        ]
       }
     }
   ],
   "synonyme": [
-    {
-      "wort": "mitteilen",
-      "uebersetzung": {
-        "fa": "اطلاع دادن",
-        "en": "to inform"
-      }
-    },
     {
       "wort": "berichten",
       "uebersetzung": {
         "fa": "گزارش دادن",
         "en": "to report"
       }
+    },
+    {
+      "wort": "mitteilen",
+      "uebersetzung": {
+        "fa": "اطلاع دادن",
+        "en": "to inform"
+      }
     }
   ],
-  "antonyme": [],
+  "antonyme": [
+    {
+      "wort": "verschweigen",
+      "uebersetzung": {
+        "fa": "پنهان کردن",
+        "en": "to conceal"
+      }
+    }
+  ],
   "komposita": [],
   "etymologie": null,
   "details": {
@@ -70,17 +91,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
-      {
-        "muster": "sich melden bei + Dat",
-        "bedeutung": "mit jemandem Kontakt aufnehmen",
-        "beispiel": "Melde dich bei mir, wenn du angekommen bist.",
-        "uebersetzung": {
-          "fa": "وقتی رسیدی خبرم کن.",
-          "en": "Get in touch with me when you have arrived."
-        }
-      },
       {
         "muster": "jdm. etwas melden",
         "bedeutung": "jemanden offiziell über etwas informieren",
@@ -136,56 +148,56 @@
       }
     },
     "partizip1": "meldend",
-    "nominalisierung": "die Meldung"
+    "nominalisierung": "die Meldung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "sagen",
-        "wortart": "verb",
+        "wort": "die Polizei",
+        "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "گفتن",
-          "en": "to say"
+          "fa": "پلیس",
+          "en": "police"
         },
-        "id_ref": "verb_sagen"
+        "id_ref": "nomen_polizei"
       },
       {
-        "wort": "anmelden",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "ثبت‌نام کردن",
-          "en": "to register"
-        },
-        "id_ref": "verb_anmelden_2",
-        "homograph": "2"
-      },
-      {
-        "wort": "die Meldung",
+        "wort": "der Unfall",
         "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "خبر، گزارش خبری",
-          "en": "news item, report"
-        },
-        "id_ref": "nomen_meldung"
-      },
-      {
-        "wort": "informieren",
-        "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "اطلاع دادن",
-          "en": "to inform"
+          "fa": "تصادف",
+          "en": "accident"
         },
-        "id_ref": "verb_informieren"
+        "id_ref": "nomen_unfall"
+      },
+      {
+        "wort": "die Zeitung",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "روزنامه",
+          "en": "newspaper"
+        },
+        "id_ref": "nomen_zeitung"
+      },
+      {
+        "wort": "der Bericht",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "گزارش",
+          "en": "report"
+        },
+        "id_ref": "nomen_bericht"
       },
       {
         "wort": "berichten",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
           "fa": "گزارش دادن",
           "en": "to report"

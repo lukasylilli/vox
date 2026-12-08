@@ -5,8 +5,7 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "سرحال کردن",
-      "خنک کردن"
+      "سرحال کردن، خنک کردن، تازه کردن"
     ],
     "en": [
       "to refresh"
@@ -18,7 +17,7 @@
     "Gesundheit"
   ],
   "ipa": "ɛɐ̯ˈfʁɪʃn̩",
-  "anmerkung": "Regelmäßig (erfrischte, erfrischt). Untrennbar. Auch reflexiv: «sich erfrischen». Partizip I «erfrischend» oft adjektivisch.",
+  "anmerkung": "Regelmäßig (erfrischte, erfrischt). Untrennbar. Partizip I «erfrischend» oft adjektivisch.",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -30,14 +29,24 @@
       "uebersetzung": {
         "fa": "آب سرد مرا سرحال می‌کند.",
         "en": "Cold water refreshes me."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     },
     {
       "niveau": "B2",
-      "satz": "Nach der langen Wanderung erfrischten wir uns im See, bevor wir weiterfuhren.",
+      "satz": "Der kurze Spaziergang an der frischen Luft hat mich so erfrischt, dass ich wieder konzentriert arbeiten konnte.",
       "uebersetzung": {
-        "fa": "بعد از پیاده‌روی طولانی، پیش از ادامه‌ی راه در دریاچه خودمان را خنک کردیم.",
-        "en": "After the long hike we refreshed ourselves in the lake before driving on."
+        "fa": "پیاده‌روی کوتاه در هوای آزاد آن‌قدر سرحالم کرد که دوباره توانستم با تمرکز کار کنم.",
+        "en": "The short walk in the fresh air refreshed me so much that I could concentrate on my work again."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     }
   ],
@@ -76,7 +85,7 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [],
     "stammformen": {
       "infinitiv": "erfrischen",
@@ -123,7 +132,8 @@
       }
     },
     "partizip1": "erfrischend",
-    "nominalisierung": "die Erfrischung"
+    "nominalisierung": "die Erfrischung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "frisch",

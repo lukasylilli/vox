@@ -6,12 +6,11 @@
   "uebersetzung": {
     "fa": [
       "عذرخواهی کردن",
-      "بخشیدن",
-      "موجه دانستن (غیبت)"
+      "(غیبت کسی را) اطلاع دادن و موجه کردن"
     ],
     "en": [
       "to apologize",
-      "to excuse"
+      "to excuse (someone's absence)"
     ]
   },
   "niveau": "A2",
@@ -20,7 +19,7 @@
     "Alltag"
   ],
   "ipa": "ɛntˈʃʊldɪɡn̩",
-  "anmerkung": "Regelmäßig (entschuldigte, entschuldigt). Untrennbar. Meist reflexiv: «sich entschuldigen». Höflich: «Entschuldigen Sie bitte!» / «Entschuldigung!».",
+  "anmerkung": "Regelmäßig (entschuldigte, entschuldigt). Untrennbar. Meist reflexiv: sich (bei jemandem für etwas) entschuldigen. Höflich: «Entschuldigen Sie bitte!» / «Entschuldigung!».",
   "berufe": [
     "kinder_bildung",
     "buero"
@@ -43,6 +42,11 @@
       "uebersetzung": {
         "fa": "می‌خواهم عذرخواهی کنم، چون دیروز خیلی بی‌ادب بودم.",
         "en": "I would like to apologize because I was so unfriendly yesterday."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
       }
     }
   ],
@@ -62,6 +66,14 @@
         "en": "I apologize for my absence from class."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Ich möchte mich für mein Verhalten entschuldigen.",
+      "uebersetzung": {
+        "fa": "می‌خواهم برای رفتارم عذرخواهی کنم.",
+        "en": "I'd like to apologize for my behaviour."
+      },
+      "quelle": "reflexiv"
     }
   ],
   "deck_hinweise": [
@@ -88,6 +100,14 @@
       },
       "quelle": "praepositionen",
       "muster": "sich bei + Dat für + Akk entschuldigen"
+    },
+    {
+      "text": {
+        "fa": "غیرانعکاسی: Ich möchte meinen Sohn entschuldigen (برای شخص دیگر عذر آوردن). انعکاسی: sich entschuldigen (عذرخواهی برای خود).",
+        "en": "Non-reflexive: Ich möchte meinen Sohn entschuldigen (excusing someone else). Reflexive: sich entschuldigen (apologizing oneself)."
+      },
+      "quelle": "reflexiv",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -194,7 +214,8 @@
       }
     },
     "partizip1": "entschuldigend",
-    "nominalisierung": "die Entschuldigung"
+    "nominalisierung": "die Entschuldigung",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": "Schuld",

@@ -5,20 +5,18 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "خبر دادن",
-      "با هم کنار آمدن، ارتباط برقرار کردن"
+      "خبر دادن، (کسی را) مطلع کردن"
     ],
     "en": [
-      "to notify",
-      "to communicate, to agree"
+      "to notify, to inform"
     ]
   },
-  "niveau": "B2",
+  "niveau": "B1",
   "themen": [
     "Kommunikation"
   ],
   "ipa": "fɛɐ̯ˈʃtɛndɪɡn̩",
-  "anmerkung": null,
+  "anmerkung": "Regelmäßig (verständigte, verständigt). Die Polizei, die Feuerwehr, den Arzt verständigen.",
   "berufe": [
     "pflege_medizin",
     "buero"
@@ -33,14 +31,24 @@
       "uebersetzung": {
         "fa": "به پلیس خبر می‌دهیم.",
         "en": "We notify the police."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Polizei"
+        ]
       }
     },
     {
       "niveau": "B2",
-      "satz": "Obwohl sie keine gemeinsame Sprache hatten, konnten sie sich mit Händen und Füßen verständigen.",
+      "satz": "Als der Patient plötzlich bewusstlos wurde, verständigte die Pflegerin sofort den Notarzt.",
       "uebersetzung": {
-        "fa": "با این‌که زبان مشترکی نداشتند، توانستند با ایما و اشاره با هم ارتباط برقرار کنند.",
-        "en": "Although they had no common language, they were able to communicate using gestures."
+        "fa": "وقتی بیمار ناگهان بیهوش شد، پرستار فوراً به پزشک اورژانس خبر داد.",
+        "en": "When the patient suddenly lost consciousness, the nurse immediately notified the emergency doctor."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Notarzt"
+        ]
       }
     }
   ],
@@ -49,14 +57,14 @@
       "wort": "benachrichtigen",
       "uebersetzung": {
         "fa": "خبر دادن",
-        "en": "to inform"
+        "en": "to notify"
       }
     },
     {
-      "wort": "sich einigen",
+      "wort": "informieren",
       "uebersetzung": {
-        "fa": "توافق کردن",
-        "en": "to agree"
+        "fa": "اطلاع دادن",
+        "en": "to inform"
       }
     }
   ],
@@ -71,27 +79,8 @@
     "regelmaessig": true,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich verständigen auf + Akk",
-        "bedeutung": "sich auf etwas einigen",
-        "beispiel": "Die Parteien verständigten sich auf einen Kompromiss.",
-        "uebersetzung": {
-          "fa": "طرفین بر سر یک سازش توافق کردند.",
-          "en": "The parties agreed on a compromise."
-        }
-      },
-      {
-        "muster": "sich verständigen mit + Dat",
-        "bedeutung": "mit jemandem kommunizieren",
-        "beispiel": "Er kann sich gut mit den Gästen verständigen.",
-        "uebersetzung": {
-          "fa": "می‌تواند خوب با مهمان‌ها ارتباط برقرار کند.",
-          "en": "He can communicate well with the guests."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "verständigen",
       "praeteritum": "verständigte",
@@ -137,61 +126,61 @@
       }
     },
     "partizip1": "verständigend",
-    "nominalisierung": "die Verständigung"
+    "nominalisierung": "die Verständigung",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "Verstand",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "verstehen",
+        "wort": "benachrichtigen",
         "wortart": "verb",
-        "niveau": "A1",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "فهمیدن",
-          "en": "to understand"
+          "fa": "خبر دادن، اطلاع دادن",
+          "en": "to notify"
         },
-        "id_ref": "verb_verstehen"
+        "id_ref": "verb_benachrichtigen"
       },
       {
-        "wort": "die Sprache",
+        "wort": "die Polizei",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "زبان",
-          "en": "language"
+          "fa": "پلیس",
+          "en": "police"
         },
-        "homograph": "4",
-        "id_ref": "nomen_sprache_4"
+        "id_ref": "nomen_polizei"
       },
       {
-        "wort": "informieren",
-        "wortart": "verb",
+        "wort": "die Feuerwehr",
+        "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "اطلاع دادن",
-          "en": "to inform"
+          "fa": "آتش‌نشانی",
+          "en": "fire brigade"
         },
-        "id_ref": "verb_informieren"
+        "id_ref": "nomen_feuerwehr"
       },
       {
-        "wort": "die Verständigung",
+        "wort": "die Nachricht",
         "wortart": "nomen",
-        "niveau": "B2",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "ارتباط، تفاهم",
-          "en": "communication"
+          "fa": "خبر",
+          "en": "message"
         },
-        "id_ref": "nomen_verstaendigung"
+        "id_ref": "nomen_nachricht"
       },
       {
-        "wort": "einigen",
-        "wortart": "verb",
-        "niveau": "B2",
+        "wort": "der Unfall",
+        "wortart": "nomen",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "توافق کردن",
-          "en": "to agree"
+          "fa": "تصادف",
+          "en": "accident"
         },
-        "id_ref": "verb_einigen"
+        "id_ref": "nomen_unfall"
       }
     ]
   },

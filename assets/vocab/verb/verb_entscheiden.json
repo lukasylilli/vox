@@ -6,19 +6,19 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "تصمیم گرفتن"
+      "(درباره‌ی موضوعی) تصمیم گرفتن، حکم دادن"
     ],
     "en": [
-      "to decide"
+      "to decide (on), to rule (on)"
     ]
   },
-  "niveau": "A2",
+  "niveau": "B1",
   "themen": [
     "Alltag",
     "Arbeit"
   ],
   "ipa": "ɛntˈʃaɪ̯dn̩",
-  "anmerkung": null,
+  "anmerkung": "Untrennbar, unregelmäßig (entschied, entschieden). Über etwas entscheiden: Das Gericht entscheidet über den Fall.",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -26,15 +26,10 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Du musst dich entscheiden.",
+      "satz": "Der Chef entscheidet.",
       "uebersetzung": {
-        "fa": "باید تصمیم بگیری.",
-        "en": "You have to decide."
-      },
-      "kasus_rollen": {
-        "akkusativ": [
-          "dich"
-        ]
+        "fa": "رئیس تصمیم می‌گیرد.",
+        "en": "The boss decides."
       }
     },
     {
@@ -44,42 +39,6 @@
         "fa": "دادگاه فردا تصمیم می‌گیرد که آیا آن مرد مقصر است یا نه.",
         "en": "The court will decide tomorrow whether the man is guilty."
       }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Wir haben uns für diese Wohnung entschieden.",
-      "uebersetzung": {
-        "fa": "ما این آپارتمان را انتخاب کرده‌ایم.",
-        "en": "We've decided on this apartment."
-      },
-      "quelle": "verb_praep"
-    }
-  ],
-  "deck_hinweise": [
-    {
-      "text": {
-        "fa": "همچنین: sich gegen etw. entscheiden (علیه چیزی تصمیم گرفتن).",
-        "en": "Also: sich gegen etw. entscheiden (to decide against something)."
-      },
-      "quelle": "verb_praep",
-      "muster": "sich entscheiden für + Akk"
-    },
-    {
-      "text": {
-        "fa": "به نفع چیزی",
-        "en": "in favour of something"
-      },
-      "quelle": "praepositionen",
-      "muster": "sich entscheiden für + Akk"
-    },
-    {
-      "text": {
-        "fa": "علیه چیزی",
-        "en": "against something"
-      },
-      "quelle": "praepositionen",
-      "muster": "sich entscheiden gegen + Akk"
     }
   ],
   "synonyme": [
@@ -102,26 +61,8 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
-      {
-        "muster": "sich entscheiden für + Akk",
-        "bedeutung": "eine Wahl treffen",
-        "beispiel": "Sie hat sich für den Umzug in eine größere Wohnung entschieden.",
-        "uebersetzung": {
-          "fa": "او برای مهاجرت به آپارتمان بزرگ‌تر تصمیم گرفت.",
-          "en": "She decided to move to a larger apartment."
-        },
-        "frage_sache": "wofür",
-        "frage_person": "für wen",
-        "register": "neutral"
-      },
-      {
-        "muster": "sich entscheiden gegen + Akk",
-        "bedeutung": "eine Wahl treffen",
-        "beispiel": null,
-        "uebersetzung": null
-      },
       {
         "muster": "über + Akk entscheiden",
         "bedeutung": "über etwas bestimmen",
@@ -129,7 +70,10 @@
         "uebersetzung": {
           "fa": "والدین درباره‌ی مدرسه‌ی بچه‌هایشان تصمیم می‌گیرند.",
           "en": "Parents decide on their children's school."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -185,7 +129,7 @@
     },
     "verbklasse": "stark",
     "ablaut": "ei-ie-ie",
-    "reflexivpronomen_kasus": "akkusativ"
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -201,6 +145,26 @@
         "id_ref": "nomen_entscheidung"
       },
       {
+        "wort": "der Richter",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قاضی",
+          "en": "judge"
+        },
+        "id_ref": "nomen_richter"
+      },
+      {
+        "wort": "der Zweifel",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شک",
+          "en": "doubt"
+        },
+        "id_ref": "nomen_zweifel"
+      },
+      {
         "wort": "wählen",
         "wortart": "verb",
         "niveau": "A2",
@@ -211,34 +175,14 @@
         "id_ref": "verb_waehlen"
       },
       {
-        "wort": "die Wahl",
+        "wort": "der Gedanke",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "انتخاب",
-          "en": "choice"
+          "fa": "فکر",
+          "en": "thought"
         },
-        "id_ref": "nomen_wahl"
-      },
-      {
-        "wort": "entschlossen",
-        "wortart": "adjektiv",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "مصمم، قاطع",
-          "en": "determined, resolute"
-        },
-        "id_ref": "adjektiv_entschlossen"
-      },
-      {
-        "wort": "der Entschluss",
-        "wortart": "nomen",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "تصمیم",
-          "en": "decision"
-        },
-        "id_ref": "nomen_entschluss"
+        "id_ref": "nomen_gedanke"
       }
     ]
   },

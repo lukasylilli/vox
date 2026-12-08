@@ -1,0 +1,203 @@
+{
+  "schema": "3.0",
+  "id": "verb_erinnern_2",
+  "wort": "erinnern",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به کسی چیزی را) یادآوری کردن",
+      "(کسی را به یاد کسی یا چیزی) انداختن"
+    ],
+    "en": [
+      "to remind (someone of something)",
+      "to remind (someone) of, to be reminiscent of"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Denken",
+    "Alltag"
+  ],
+  "ipa": "ɛɐ̯ˈʔɪnɐn",
+  "anmerkung": "Nicht reflexiv: jemanden an etwas (Akk) erinnern. Du erinnerst mich an deinen Vater (bist ihm ähnlich).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Erinnere mich bitte an den Termin!",
+      "uebersetzung": {
+        "fa": "لطفاً قرار را یادم بینداز!",
+        "en": "Please remind me about the appointment!"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Kannst du mich morgen daran erinnern, dass ich den Arzt anrufen muss?",
+      "uebersetzung": {
+        "fa": "می‌توانی فردا یادم بیندازی که باید به دکتر زنگ بزنم؟",
+        "en": "Can you remind me tomorrow that I have to call the doctor?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "mahnen",
+      "uebersetzung": {
+        "fa": "یادآوری کردن",
+        "en": "to remind"
+      }
+    },
+    {
+      "wort": "ähneln",
+      "uebersetzung": {
+        "fa": "شبیه بودن",
+        "en": "to resemble"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- + inner (درونی)",
+    "en": "er- + inner (inner)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden an + Akk erinnern",
+        "bedeutung": "jemanden etwas nicht vergessen lassen",
+        "beispiel": "Die Nachricht erinnert mich an den Termin.",
+        "uebersetzung": {
+          "fa": "پیام قرار ملاقات را به یادم می‌آورد.",
+          "en": "The message reminds me of the appointment."
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "erinnern",
+      "praeteritum": "erinnerte",
+      "partizip2": "erinnert"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "erinnere",
+        "du": "erinnerst",
+        "er_sie_es": "erinnert",
+        "wir": "erinnern",
+        "ihr": "erinnert",
+        "sie_Sie": "erinnern"
+      },
+      "praeteritum": {
+        "ich": "erinnerte",
+        "du": "erinnertest",
+        "er_sie_es": "erinnerte",
+        "wir": "erinnerten",
+        "ihr": "erinnertet",
+        "sie_Sie": "erinnerten"
+      },
+      "konjunktiv1": {
+        "ich": "erinnere",
+        "du": "erinnerest",
+        "er_sie_es": "erinnere",
+        "wir": "erinnern",
+        "ihr": "erinneret",
+        "sie_Sie": "erinnern"
+      },
+      "konjunktiv2": {
+        "ich": "erinnerte",
+        "du": "erinnertest",
+        "er_sie_es": "erinnerte",
+        "wir": "erinnerten",
+        "ihr": "erinnertet",
+        "sie_Sie": "erinnerten"
+      },
+      "imperativ": {
+        "du": "Erinnere!",
+        "ihr": "Erinnert!",
+        "Sie": "Erinnern Sie!"
+      }
+    },
+    "partizip1": "erinnernd",
+    "nominalisierung": "die Erinnerung",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "mahnen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "تذکر دادن، هشدار دادن",
+          "en": "to warn, to urge"
+        },
+        "id_ref": "verb_mahnen"
+      },
+      {
+        "wort": "der Termin",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "وقت (ملاقات)",
+          "en": "appointment"
+        },
+        "id_ref": "nomen_termin"
+      },
+      {
+        "wort": "vergessen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فراموش کردن",
+          "en": "to forget"
+        },
+        "id_ref": "verb_vergessen"
+      },
+      {
+        "wort": "die Nachricht",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خبر",
+          "en": "message"
+        },
+        "id_ref": "nomen_nachricht"
+      },
+      {
+        "wort": "der Gedanke",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فکر",
+          "en": "thought"
+        },
+        "id_ref": "nomen_gedanke"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

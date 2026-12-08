@@ -1,0 +1,216 @@
+{
+  "schema": "3.0",
+  "id": "verb_verbrennen_4",
+  "wort": "verbrennen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(با چیز داغ) خود را سوزاندن، دچار سوختگی شدن"
+    ],
+    "en": [
+      "to burn oneself, to get burnt"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Gesundheit",
+    "Haushalt"
+  ],
+  "ipa": "fɛɐ̯ˈbʁɛnən",
+  "anmerkung": "Reflexiv, Perfekt mit «haben»: sich (Akk) verbrennen; sich (Dat) die Finger, die Zunge verbrennen. Übertragen: sich die Finger verbrennen (Schaden erleiden).",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich habe mich am Herd verbrannt.",
+      "uebersetzung": {
+        "fa": "دستم با اجاق سوخت.",
+        "en": "I burnt myself on the stove."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil der Tee viel zu heiß war, hat sich das Kind die Zunge verbrannt und laut geweint.",
+      "uebersetzung": {
+        "fa": "چون چای خیلی داغ بود، زبان بچه سوخت و بلند گریه کرد.",
+        "en": "Because the tea was far too hot, the child burnt its tongue and cried loudly."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "sich"
+        ],
+        "akkusativ": [
+          "die Zunge"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Das Kind hat sich verbrannt.",
+      "uebersetzung": {
+        "fa": "کودک خودش را سوزانده است.",
+        "en": "The child burned itself."
+      },
+      "quelle": "reflexiv"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "کاربرد Dativ: sich (Dat) die Finger verbrennen (انگشتانش را سوزاند). کاربرد Akkusativ: sich (Akk) verbrennen (کلاً خودش را سوزاند).",
+        "en": "Dative use: sich (Dat) die Finger verbrennen (burning one's fingers). Accusative use: sich (Akk) verbrennen (burning oneself)."
+      },
+      "quelle": "reflexiv",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich verbrühen",
+      "uebersetzung": {
+        "fa": "(با آب جوش) سوختن",
+        "en": "to scald oneself"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- (تا آخر) + brennen (سوختن)",
+    "en": "ver- (completely) + brennen (to burn)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich (Dat) etwas an + Dat verbrennen",
+        "bedeutung": "sich an einem Körperteil durch Hitze verletzen",
+        "beispiel": "Ich habe mir die Hand am Topf verbrannt.",
+        "uebersetzung": {
+          "fa": "دستم با قابلمه سوخت.",
+          "en": "I burnt my hand on the pot."
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "verbrennen",
+      "praeteritum": "verbrannte",
+      "partizip2": "verbrannt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verbrenne",
+        "du": "verbrennst",
+        "er_sie_es": "verbrennt",
+        "wir": "verbrennen",
+        "ihr": "verbrennt",
+        "sie_Sie": "verbrennen"
+      },
+      "praeteritum": {
+        "ich": "verbrannte",
+        "du": "verbranntest",
+        "er_sie_es": "verbrannte",
+        "wir": "verbrannten",
+        "ihr": "verbranntet",
+        "sie_Sie": "verbrannten"
+      },
+      "konjunktiv1": {
+        "ich": "verbrenne",
+        "du": "verbrennest",
+        "er_sie_es": "verbrenne",
+        "wir": "verbrennen",
+        "ihr": "verbrennet",
+        "sie_Sie": "verbrennen"
+      },
+      "konjunktiv2": {
+        "ich": "verbrennte",
+        "du": "verbrenntest",
+        "er_sie_es": "verbrennte",
+        "wir": "verbrennten",
+        "ihr": "verbrenntet",
+        "sie_Sie": "verbrennten"
+      },
+      "imperativ": {
+        "du": "Verbrenn!",
+        "ihr": "Verbrennt!",
+        "Sie": "Verbrennen Sie!"
+      }
+    },
+    "partizip1": "verbrennend",
+    "nominalisierung": "die Verbrennung",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Finger",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "انگشت",
+          "en": "finger"
+        },
+        "id_ref": "nomen_finger"
+      },
+      {
+        "wort": "die Wunde",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "زخم",
+          "en": "wound"
+        },
+        "id_ref": "nomen_wunde"
+      },
+      {
+        "wort": "heiß",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "داغ",
+          "en": "hot"
+        },
+        "id_ref": "adjektiv_heiss"
+      },
+      {
+        "wort": "die Haut",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پوست",
+          "en": "skin"
+        },
+        "id_ref": "nomen_haut"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
