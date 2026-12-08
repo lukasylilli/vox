@@ -41,6 +41,31 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wir verschönern unsere Wohnung.",
+      "uebersetzung": {
+        "fa": "ما در حال زیباسازی آپارتمانمان هستیم.",
+        "en": "We're making our apartment more beautiful."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "unsere Wohnung"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "الگوی ver- + صفت = فعل (schöner machen/werden).",
+        "en": "Pattern ver- + adjective = verb (schöner machen/werden)."
+      },
+      "quelle": "trennbar",
+      "muster": null
+    }
+  ],
   "synonyme": [
     {
       "wort": "dekorieren",
@@ -123,7 +148,12 @@
       }
     },
     "partizip1": "verschönernd",
-    "nominalisierung": "die Verschönerung"
+    "nominalisierung": "die Verschönerung",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "schön",
+      "wechselpraefix": false
+    }
   },
   "wortnetz": {
     "grundwort": "schön",

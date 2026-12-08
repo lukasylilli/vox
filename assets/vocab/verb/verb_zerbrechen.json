@@ -5,8 +5,8 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "شکستن",
-      "خرد شدن، تکه‌تکه شدن"
+      "شکستن، خرد شدن (خودش)",
+      "تکه‌تکه شدن"
     ],
     "en": [
       "to break",
@@ -19,7 +19,7 @@
     "Haushalt"
   ],
   "ipa": "t͡sɛɐ̯ˈbʁɛçn̩",
-  "anmerkung": "Untrennbar (zerbrach, zerbrochen). Intransitiv mit «sein»: «Das Glas ist zerbrochen.»; transitiv mit «haben»: «Er hat die Tasse zerbrochen.» Auch: «an etwas zerbrechen» (seelisch).",
+  "anmerkung": "Intransitiv mit «sein»: «Das Glas ist zerbrochen.» Auch: «an etwas zerbrechen» (seelisch). Transitiv mit «haben» ⇒ zerbrechen²",
   "beispiele": [
     {
       "niveau": "A2",
@@ -36,6 +36,26 @@
         "fa": "وقتی بچه توپ را پرت کرد، شیشه‌ی پنجره شکست.",
         "en": "When the child threw the ball, the windowpane shattered."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Vase ist zerbrochen.",
+      "uebersetzung": {
+        "fa": "گلدان شکست.",
+        "en": "The vase shattered."
+      },
+      "quelle": "trennbar"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "می‌تواند هم به‌صورت لازم (sein) و هم متعدی (haben + Akk.) باشد: Er hat die Vase zerbrochen.",
+        "en": "Can be both intransitive (sein) and transitive (haben + Akk.): Er hat die Vase zerbrochen."
+      },
+      "quelle": "trennbar",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -122,7 +142,13 @@
       }
     },
     "partizip1": "zerbrechend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "zer",
+      "grundverb": "brechen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark"
   },
   "wortnetz": {
     "grundwort": "brechen",

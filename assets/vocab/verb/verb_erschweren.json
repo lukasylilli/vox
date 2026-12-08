@@ -42,6 +42,34 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die neuen Regelungen erschweren uns die Arbeit.",
+      "uebersetzung": {
+        "fa": "مقررات جدید کار را برای ما سخت‌تر می‌کند.",
+        "en": "The new regulations make the work more difficult for us."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "dativ": [
+          "uns"
+        ],
+        "akkusativ": [
+          "die Arbeit"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "الگوی er- + صفت = فعل (schwer machen).",
+        "en": "Pattern er- + adjective = verb (schwer machen)."
+      },
+      "quelle": "trennbar",
+      "muster": null
+    }
+  ],
   "synonyme": [
     {
       "wort": "behindern",
@@ -124,7 +152,12 @@
       }
     },
     "partizip1": "erschwerend",
-    "nominalisierung": "die Erschwerung"
+    "nominalisierung": "die Erschwerung",
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "schwer",
+      "wechselpraefix": false
+    }
   },
   "wortnetz": {
     "grundwort": "schwer",
