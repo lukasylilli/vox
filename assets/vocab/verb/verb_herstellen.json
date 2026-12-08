@@ -1,0 +1,209 @@
+{
+  "schema": "3.0",
+  "id": "verb_herstellen",
+  "wort": "herstellen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تولید کردن، ساختن (در کارخانه)"
+    ],
+    "en": [
+      "to produce",
+      "to manufacture"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit",
+    "Wirtschaft"
+  ],
+  "ipa": "ˈheːɐ̯ˌʃtɛlən",
+  "anmerkung": "eher formell",
+  "berufe": [
+    "technik",
+    "logistik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Diese Schuhe werden in Italien hergestellt.",
+      "uebersetzung": {
+        "fa": "این کفش‌ها در ایتالیا تولید می‌شوند.",
+        "en": "These shoes are made in Italy."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Fabrik stellt Teile her, die man für Elektroautos braucht.",
+      "uebersetzung": {
+        "fa": "این کارخانه قطعاتی تولید می‌کند که برای خودروهای برقی لازم است.",
+        "en": "The factory produces parts that are needed for electric cars."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Teile"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Firma stellt Autos her.",
+      "uebersetzung": {
+        "fa": "این شرکت خودرو تولید می‌کند.",
+        "en": "The company manufactures cars."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "Autos"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "produzieren",
+      "uebersetzung": {
+        "fa": "تولید کردن",
+        "en": "to produce"
+      }
+    },
+    {
+      "wort": "anfertigen",
+      "uebersetzung": {
+        "fa": "ساختن",
+        "en": "to make"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "her- (به این سو، به وجود) + stellen (گذاشتن)",
+    "en": "her- (hither, into being) + stellen (to put)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "herstellen",
+      "praeteritum": "stellte her",
+      "partizip2": "hergestellt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "stelle her",
+        "du": "stellst her",
+        "er_sie_es": "stellt her",
+        "wir": "stellen her",
+        "ihr": "stellt her",
+        "sie_Sie": "stellen her"
+      },
+      "praeteritum": {
+        "ich": "stellte her",
+        "du": "stelltest her",
+        "er_sie_es": "stellte her",
+        "wir": "stellten her",
+        "ihr": "stelltet her",
+        "sie_Sie": "stellten her"
+      },
+      "konjunktiv1": {
+        "ich": "stelle her",
+        "du": "stellest her",
+        "er_sie_es": "stelle her",
+        "wir": "stellen her",
+        "ihr": "stellet her",
+        "sie_Sie": "stellen her"
+      },
+      "konjunktiv2": {
+        "ich": "stellte her",
+        "du": "stelltest her",
+        "er_sie_es": "stellte her",
+        "wir": "stellten her",
+        "ihr": "stelltet her",
+        "sie_Sie": "stellten her"
+      },
+      "imperativ": {
+        "du": "Stelle her!",
+        "ihr": "Stellt her!",
+        "Sie": "Stellen Sie her!"
+      }
+    },
+    "partizip1": "herstellend",
+    "nominalisierung": "die Herstellung",
+    "praefix": {
+      "praefix": "her",
+      "grundverb": "stellen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Fabrik",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کارخانه",
+          "en": "factory"
+        },
+        "id_ref": "nomen_fabrik"
+      },
+      {
+        "wort": "die Firma",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شرکت",
+          "en": "company"
+        },
+        "id_ref": "nomen_firma"
+      },
+      {
+        "wort": "die Ware",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کالا",
+          "en": "goods"
+        },
+        "id_ref": "nomen_ware"
+      },
+      {
+        "wort": "produzieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تولید کردن",
+          "en": "to produce"
+        },
+        "id_ref": "verb_produzieren"
+      },
+      {
+        "wort": "bauen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ساختن",
+          "en": "to build"
+        },
+        "id_ref": "verb_bauen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

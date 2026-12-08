@@ -1,0 +1,206 @@
+{
+  "schema": "3.0",
+  "id": "verb_feststellen",
+  "wort": "feststellen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تشخیص دادن، (با بررسی) معلوم کردن",
+      "متوجه شدن",
+      "با قاطعیت گفتن"
+    ],
+    "en": [
+      "to determine, to establish",
+      "to notice",
+      "to state"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit",
+    "Medizin"
+  ],
+  "ipa": "ˈfɛstˌʃtɛlən",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich habe festgestellt, dass mein Handy weg ist.",
+      "uebersetzung": {
+        "fa": "متوجه شدم که گوشی‌ام نیست.",
+        "en": "I noticed that my phone is gone."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Polizei konnte schnell feststellen, wer an dem Unfall beteiligt war.",
+      "uebersetzung": {
+        "fa": "پلیس توانست زود معلوم کند چه کسی در تصادف دخالت داشته است.",
+        "en": "The police were quickly able to establish who was involved in the accident."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Arzt hat eine Allergie festgestellt.",
+      "uebersetzung": {
+        "fa": "دکتر یک آلرژی را تشخیص داد.",
+        "en": "The doctor determined an allergy."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine Allergie"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "bemerken",
+      "uebersetzung": {
+        "fa": "متوجه شدن",
+        "en": "to notice"
+      }
+    },
+    {
+      "wort": "ermitteln",
+      "uebersetzung": {
+        "fa": "معلوم کردن",
+        "en": "to determine"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "fest (محکم، قطعی) + stellen (گذاشتن)",
+    "en": "fest (firm, fixed) + stellen (to put)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "feststellen",
+      "praeteritum": "stellte fest",
+      "partizip2": "festgestellt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "stelle fest",
+        "du": "stellst fest",
+        "er_sie_es": "stellt fest",
+        "wir": "stellen fest",
+        "ihr": "stellt fest",
+        "sie_Sie": "stellen fest"
+      },
+      "praeteritum": {
+        "ich": "stellte fest",
+        "du": "stelltest fest",
+        "er_sie_es": "stellte fest",
+        "wir": "stellten fest",
+        "ihr": "stelltet fest",
+        "sie_Sie": "stellten fest"
+      },
+      "konjunktiv1": {
+        "ich": "stelle fest",
+        "du": "stellest fest",
+        "er_sie_es": "stelle fest",
+        "wir": "stellen fest",
+        "ihr": "stellet fest",
+        "sie_Sie": "stellen fest"
+      },
+      "konjunktiv2": {
+        "ich": "stellte fest",
+        "du": "stelltest fest",
+        "er_sie_es": "stellte fest",
+        "wir": "stellten fest",
+        "ihr": "stelltet fest",
+        "sie_Sie": "stellten fest"
+      },
+      "imperativ": {
+        "du": "Stelle fest!",
+        "ihr": "Stellt fest!",
+        "Sie": "Stellen Sie fest!"
+      }
+    },
+    "partizip1": "feststellend",
+    "nominalisierung": "die Feststellung",
+    "praefix": {
+      "praefix": "fest",
+      "grundverb": "stellen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Diagnose",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تشخیص (بیماری)",
+          "en": "diagnosis"
+        },
+        "id_ref": "nomen_diagnose"
+      },
+      {
+        "wort": "das Ergebnis",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نتیجه",
+          "en": "result"
+        },
+        "id_ref": "nomen_ergebnis"
+      },
+      {
+        "wort": "prüfen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بررسی کردن",
+          "en": "to check"
+        },
+        "id_ref": "verb_pruefen"
+      },
+      {
+        "wort": "der Unterschied",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تفاوت",
+          "en": "difference"
+        },
+        "id_ref": "nomen_unterschied"
+      },
+      {
+        "wort": "erfahren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "(خبری را) فهمیدن، باخبر شدن",
+          "en": "to find out, to learn, to hear"
+        },
+        "id_ref": "verb_erfahren"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,205 @@
+{
+  "schema": "3.0",
+  "id": "verb_aufwachen",
+  "wort": "aufwachen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "بیدار شدن (از خواب)"
+    ],
+    "en": [
+      "to wake up"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈaʊ̯fˌvaxn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Ich wache jeden Morgen früh auf.",
+      "uebersetzung": {
+        "fa": "هر روز صبح زود بیدار می‌شوم.",
+        "en": "I wake up early every morning."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Als ich mitten in der Nacht aufwachte, hörte ich ein seltsames Geräusch.",
+      "uebersetzung": {
+        "fa": "وقتی نیمه‌شب بیدار شدم، صدای عجیبی شنیدم.",
+        "en": "When I woke up in the middle of the night, I heard a strange noise."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich wache jeden Tag um 6 Uhr auf.",
+      "uebersetzung": {
+        "fa": "هر روز ساعت ۶ بیدار می‌شوم.",
+        "en": "I wake up at 6 every day."
+      },
+      "quelle": "trennbar"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "متفاوت از aufstehen (id 10) که عمل بلندشدن از تخت است؛ aufwachen فقط بیدارشدن ذهنی است.",
+        "en": "Different from aufstehen (id 10), which is the act of getting out of bed; aufwachen is only waking up."
+      },
+      "quelle": "trennbar",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "erwachen",
+      "uebersetzung": {
+        "fa": "بیدار شدن",
+        "en": "to awaken"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "einschlafen",
+      "uebersetzung": {
+        "fa": "به خواب رفتن",
+        "en": "to fall asleep"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "auf- (بالا، باز) + wachen (بیدار بودن)",
+    "en": "auf- (up) + wachen (to be awake)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "aufwachen",
+      "praeteritum": "wachte auf",
+      "partizip2": "aufgewacht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "wache auf",
+        "du": "wachst auf",
+        "er_sie_es": "wacht auf",
+        "wir": "wachen auf",
+        "ihr": "wacht auf",
+        "sie_Sie": "wachen auf"
+      },
+      "praeteritum": {
+        "ich": "wachte auf",
+        "du": "wachtest auf",
+        "er_sie_es": "wachte auf",
+        "wir": "wachten auf",
+        "ihr": "wachtet auf",
+        "sie_Sie": "wachten auf"
+      },
+      "konjunktiv1": {
+        "ich": "wache auf",
+        "du": "wachest auf",
+        "er_sie_es": "wache auf",
+        "wir": "wachen auf",
+        "ihr": "wachet auf",
+        "sie_Sie": "wachen auf"
+      },
+      "konjunktiv2": {
+        "ich": "wachte auf",
+        "du": "wachtest auf",
+        "er_sie_es": "wachte auf",
+        "wir": "wachten auf",
+        "ihr": "wachtet auf",
+        "sie_Sie": "wachten auf"
+      },
+      "imperativ": {
+        "du": "Wache auf!",
+        "ihr": "Wacht auf!",
+        "Sie": "Wachen Sie auf!"
+      }
+    },
+    "partizip1": "aufwachend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "auf",
+      "grundverb": "wachen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "schlafen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خوابیدن",
+          "en": "to sleep"
+        },
+        "id_ref": "verb_schlafen"
+      },
+      {
+        "wort": "aufstehen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "از خواب بیدار شدن و برخاستن",
+          "en": "to get up"
+        },
+        "id_ref": "verb_aufstehen"
+      },
+      {
+        "wort": "der Wecker",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "ساعت زنگ‌دار",
+          "en": "alarm clock"
+        },
+        "id_ref": "nomen_wecker"
+      },
+      {
+        "wort": "der Traum",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خواب",
+          "en": "dream"
+        },
+        "id_ref": "nomen_traum"
+      },
+      {
+        "wort": "wach",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیدار",
+          "en": "awake"
+        },
+        "id_ref": "adjektiv_wach"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
