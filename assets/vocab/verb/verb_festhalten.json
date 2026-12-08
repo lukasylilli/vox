@@ -5,16 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "محکم نگه داشتن، گرفتن",
-      "(کسی را) نگه داشتن، (به‌اجبار) بازداشت کردن",
-      "(چیزی را) ثبت کردن، یادداشت کردن",
-      "(an etwas festhalten) به (چیزی) پایبند ماندن"
+      "محکم نگه داشتن، رها نکردن",
+      "(کسی را به‌اجبار) نگه داشتن، بازداشت کردن"
     ],
     "en": [
-      "to hold (on to), to hold tight",
-      "to detain",
-      "to record, to note",
-      "(an etwas) to stick to"
+      "to hold (on to), not to let go",
+      "to detain"
     ]
   },
   "niveau": "B1",
@@ -28,18 +24,23 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Halt dich gut fest!",
+      "satz": "Der Vater hält das Kind am Arm fest.",
       "uebersetzung": {
-        "fa": "محکم بگیر (خودت را نگه دار)!",
-        "en": "Hold on tight!"
+        "fa": "پدر بازوی بچه را محکم نگه می‌دارد.",
+        "en": "The father holds the child firmly by the arm."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Kind"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Im Protokoll wird festgehalten, welche Medikamente der Patient bekommen hat.",
+      "niveau": "B2",
+      "satz": "An der Grenze wurde der Journalist drei Tage lang ohne Grund festgehalten.",
       "uebersetzung": {
-        "fa": "در گزارش ثبت می‌شود که بیمار چه داروهایی گرفته است.",
-        "en": "The record notes which medicines the patient received."
+        "fa": "روزنامه‌نگار در مرز سه روز بی‌دلیل بازداشت شد.",
+        "en": "At the border the journalist was detained for three days without reason."
       }
     }
   ],
@@ -78,27 +79,8 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich an + Dat festhalten",
-        "bedeutung": "etwas greifen, um nicht zu fallen",
-        "beispiel": "Bitte halten Sie sich im Bus an der Stange fest.",
-        "uebersetzung": {
-          "fa": "لطفاً در اتوبوس میله را محکم بگیرید.",
-          "en": "Please hold on to the bar on the bus."
-        }
-      },
-      {
-        "muster": "an + Dat festhalten",
-        "bedeutung": "bei etwas bleiben, es nicht aufgeben",
-        "beispiel": "Die Regierung hält an ihrem Plan fest.",
-        "uebersetzung": {
-          "fa": "دولت به برنامه‌اش پایبند می‌ماند.",
-          "en": "The government is sticking to its plan."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "festhalten",
       "praeteritum": "hielt fest",
@@ -149,7 +131,8 @@
       "praefix": "fest",
       "grundverb": "halten",
       "wechselpraefix": false
-    }
+    },
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": "halten",

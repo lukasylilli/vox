@@ -41,6 +41,31 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wir haben die Wüste durchquert.",
+      "uebersetzung": {
+        "fa": "از بیابان عبور کردیم.",
+        "en": "We crossed the desert."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Wüste"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "نسخه‌ی جدانشدنی؛ همیشه جدانشدنی است.",
+        "en": "The inseparable version; always inseparable."
+      },
+      "quelle": "trennbar",
+      "muster": null
+    }
+  ],
   "synonyme": [
     {
       "wort": "überqueren",
@@ -115,7 +140,12 @@
       }
     },
     "partizip1": "durchquerend",
-    "nominalisierung": "die Durchquerung"
+    "nominalisierung": "die Durchquerung",
+    "praefix": {
+      "praefix": "durch",
+      "grundverb": "queren",
+      "wechselpraefix": true
+    }
   },
   "wortnetz": {
     "grundwort": "quer",
