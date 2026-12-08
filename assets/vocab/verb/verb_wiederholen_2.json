@@ -1,0 +1,215 @@
+{
+  "schema": "3.0",
+  "id": "verb_wiederholen_2",
+  "wort": "wiederholen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(حرفی را) تکرار کردن، دوباره گفتن",
+      "(در صحبت) خود را تکرار کردن"
+    ],
+    "en": [
+      "to repeat, to say again",
+      "to repeat oneself"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Kommunikation",
+    "Schule"
+  ],
+  "ipa": "viːdɐˈhoːlən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Können Sie die Frage bitte wiederholen?",
+      "uebersetzung": {
+        "fa": "می‌توانید لطفاً سؤال را تکرار کنید؟",
+        "en": "Could you repeat the question, please?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Frage"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Ich will mich nicht ständig wiederholen, aber bitte schließt abends die Tür ab.",
+      "uebersetzung": {
+        "fa": "نمی‌خواهم مدام حرفم را تکرار کنم، ولی لطفاً شب‌ها در را قفل کنید.",
+        "en": "I don't want to keep repeating myself, but please lock the door in the evening."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Bitte wiederholen Sie den Satz.",
+      "uebersetzung": {
+        "fa": "لطفاً جمله را تکرار کنید.",
+        "en": "Please repeat the sentence."
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Satz"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "همیشه جدانشدنی است در این معنی (برخلاف wiederkommen که جداشدنی است: دوباره آمدن).",
+        "en": "Always inseparable in this meaning (unlike wiederkommen, which is separable: to come back)."
+      },
+      "quelle": "trennbar",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "noch einmal sagen",
+      "uebersetzung": {
+        "fa": "دوباره گفتن",
+        "en": "to say again"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "wieder (دوباره) + holen (آوردن) — جدانشدنی: دوباره انجام دادن",
+    "en": "wieder (again) + holen (to fetch) — inseparable: to do again"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "wiederholen",
+      "praeteritum": "wiederholte",
+      "partizip2": "wiederholt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "wiederhole",
+        "du": "wiederholst",
+        "er_sie_es": "wiederholt",
+        "wir": "wiederholen",
+        "ihr": "wiederholt",
+        "sie_Sie": "wiederholen"
+      },
+      "praeteritum": {
+        "ich": "wiederholte",
+        "du": "wiederholtest",
+        "er_sie_es": "wiederholte",
+        "wir": "wiederholten",
+        "ihr": "wiederholtet",
+        "sie_Sie": "wiederholten"
+      },
+      "konjunktiv1": {
+        "ich": "wiederhole",
+        "du": "wiederholest",
+        "er_sie_es": "wiederhole",
+        "wir": "wiederholen",
+        "ihr": "wiederholet",
+        "sie_Sie": "wiederholen"
+      },
+      "konjunktiv2": {
+        "ich": "wiederholte",
+        "du": "wiederholtest",
+        "er_sie_es": "wiederholte",
+        "wir": "wiederholten",
+        "ihr": "wiederholtet",
+        "sie_Sie": "wiederholten"
+      },
+      "imperativ": {
+        "du": "Wiederhole!",
+        "ihr": "Wiederholt!",
+        "Sie": "Wiederholen Sie!"
+      }
+    },
+    "partizip1": "wiederholend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "wieder",
+      "grundverb": "holen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Frage",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سؤال",
+          "en": "question"
+        },
+        "id_ref": "nomen_frage"
+      },
+      {
+        "wort": "die Wiederholung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تکرار",
+          "en": "repetition"
+        },
+        "id_ref": "nomen_wiederholung"
+      },
+      {
+        "wort": "hören",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شنیدن",
+          "en": "to hear"
+        },
+        "id_ref": "verb_hoeren"
+      },
+      {
+        "wort": "klar",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "روشن، واضح",
+          "en": "clear"
+        },
+        "id_ref": "adjektiv_klar"
+      },
+      {
+        "wort": "der Lehrer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "معلم",
+          "en": "teacher"
+        },
+        "id_ref": "nomen_lehrer"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

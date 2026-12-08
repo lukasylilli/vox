@@ -1,0 +1,188 @@
+{
+  "schema": "3.0",
+  "id": "verb_annehmen_11",
+  "wort": "annehmen",
+  "homograph": "11",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به کسی یا حیوانی) حمله کردن"
+    ],
+    "en": [
+      "to attack"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Natur",
+    "Jagd"
+  ],
+  "ipa": "ˈanˌneːmən",
+  "anmerkung": "Jägersprache",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Keiler nimmt den Jäger an.",
+      "uebersetzung": {
+        "fa": "گراز نر به شکارچی حمله می‌کند.",
+        "en": "The boar attacks the hunter."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Jäger"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Ein verletztes Wildschwein kann einen Menschen plötzlich annehmen, deshalb ist Vorsicht geboten.",
+      "uebersetzung": {
+        "fa": "گراز زخمی ممکن است ناگهان به انسان حمله کند؛ برای همین باید احتیاط کرد.",
+        "en": "An injured wild boar can suddenly attack a person, so caution is needed."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen Menschen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "angreifen",
+      "uebersetzung": {
+        "fa": "حمله کردن",
+        "en": "to attack"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (به سوی خود) + nehmen (گرفتن)",
+    "en": "an- (towards) + nehmen (to take)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "annehmen",
+      "praeteritum": "nahm an",
+      "partizip2": "angenommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "nehme an",
+        "du": "nimmst an",
+        "er_sie_es": "nimmt an",
+        "wir": "nehmen an",
+        "ihr": "nehmt an",
+        "sie_Sie": "nehmen an"
+      },
+      "praeteritum": {
+        "ich": "nahm an",
+        "du": "nahmst an",
+        "er_sie_es": "nahm an",
+        "wir": "nahmen an",
+        "ihr": "nahmt an",
+        "sie_Sie": "nahmen an"
+      },
+      "konjunktiv1": {
+        "ich": "nehme an",
+        "du": "nehmest an",
+        "er_sie_es": "nehme an",
+        "wir": "nehmen an",
+        "ihr": "nehmet an",
+        "sie_Sie": "nehmen an"
+      },
+      "konjunktiv2": {
+        "ich": "nähme an",
+        "du": "nähmest an",
+        "er_sie_es": "nähme an",
+        "wir": "nähmen an",
+        "ihr": "nähmet an",
+        "sie_Sie": "nähmen an"
+      },
+      "imperativ": {
+        "du": "Nimm an!",
+        "ihr": "Nehmt an!",
+        "Sie": "Nehmen Sie an!"
+      }
+    },
+    "partizip1": "annehmend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "nehmen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Tier",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "حیوان",
+          "en": "animal"
+        },
+        "id_ref": "nomen_tier"
+      },
+      {
+        "wort": "der Wald",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جنگل",
+          "en": "forest"
+        },
+        "id_ref": "nomen_wald"
+      },
+      {
+        "wort": "vorsichtig",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "محتاط",
+          "en": "careful"
+        },
+        "id_ref": "adjektiv_vorsichtig"
+      },
+      {
+        "wort": "die Gefahr",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خطر",
+          "en": "danger"
+        },
+        "id_ref": "nomen_gefahr"
+      },
+      {
+        "wort": "der Mut",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شجاعت",
+          "en": "courage"
+        },
+        "id_ref": "nomen_mut"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

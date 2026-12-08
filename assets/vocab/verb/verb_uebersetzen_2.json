@@ -1,0 +1,195 @@
+{
+  "schema": "3.0",
+  "id": "verb_uebersetzen_2",
+  "wort": "übersetzen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(چیزی را به چیز دیگری) تبدیل کردن"
+    ],
+    "en": [
+      "to translate (into), to convert"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Kunst",
+    "Technik"
+  ],
+  "ipa": "yːbɐˈzɛtsn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Künstler übersetzt Geräusche in Bilder.",
+      "uebersetzung": {
+        "fa": "هنرمند صداها را به تصویر تبدیل می‌کند.",
+        "en": "The artist translates sounds into pictures."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Geräusche"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Software übersetzt Bewegungen der Hand in Befehle für den Computer.",
+      "uebersetzung": {
+        "fa": "این نرم‌افزار حرکت‌های دست را به فرمان‌هایی برای کامپیوتر تبدیل می‌کند.",
+        "en": "The software translates hand movements into commands for the computer."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Bewegungen der Hand"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "umwandeln",
+      "uebersetzung": {
+        "fa": "تبدیل کردن",
+        "en": "to convert"
+      }
+    },
+    {
+      "wort": "umsetzen",
+      "uebersetzung": {
+        "fa": "تبدیل کردن",
+        "en": "to transform"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "über- (به آن سو) + setzen (گذاشتن) — جدانشدنی، معنی مجازی: از زبانی به زبان دیگر بردن",
+    "en": "über- (across) + setzen (to set) — inseparable, figurative: to carry into another language"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "übersetzen",
+      "praeteritum": "übersetzte",
+      "partizip2": "übersetzt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "übersetze",
+        "du": "übersetzt",
+        "er_sie_es": "übersetzt",
+        "wir": "übersetzen",
+        "ihr": "übersetzt",
+        "sie_Sie": "übersetzen"
+      },
+      "praeteritum": {
+        "ich": "übersetzte",
+        "du": "übersetztest",
+        "er_sie_es": "übersetzte",
+        "wir": "übersetzten",
+        "ihr": "übersetztet",
+        "sie_Sie": "übersetzten"
+      },
+      "konjunktiv1": {
+        "ich": "übersetze",
+        "du": "übersetzest",
+        "er_sie_es": "übersetze",
+        "wir": "übersetzen",
+        "ihr": "übersetzet",
+        "sie_Sie": "übersetzen"
+      },
+      "konjunktiv2": {
+        "ich": "übersetzte",
+        "du": "übersetztest",
+        "er_sie_es": "übersetzte",
+        "wir": "übersetzten",
+        "ihr": "übersetztet",
+        "sie_Sie": "übersetzten"
+      },
+      "imperativ": {
+        "du": "Übersetze!",
+        "ihr": "Übersetzt!",
+        "Sie": "Übersetzen Sie!"
+      }
+    },
+    "partizip1": "übersetzend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "über",
+      "grundverb": "setzen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Kunst",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "هنر",
+          "en": "art"
+        },
+        "id_ref": "nomen_kunst"
+      },
+      {
+        "wort": "die Musik",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "موسیقی؛ موزیک",
+          "en": "music"
+        },
+        "id_ref": "nomen_musik"
+      },
+      {
+        "wort": "das Bild",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تصویر",
+          "en": "picture"
+        },
+        "id_ref": "nomen_bild"
+      },
+      {
+        "wort": "die Methode",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "روش",
+          "en": "method"
+        },
+        "id_ref": "nomen_methode"
+      },
+      {
+        "wort": "das Design",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "طراحی، دیزاین",
+          "en": "design"
+        },
+        "id_ref": "nomen_design"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,197 @@
+{
+  "schema": "3.0",
+  "id": "verb_uebersetzen_3",
+  "wort": "übersetzen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(با قایق) به آن طرف بردن",
+      "(با قایق) به آن طرف رفتن، از رود گذشتن"
+    ],
+    "en": [
+      "to ferry across",
+      "to cross over"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Reisen",
+    "Natur"
+  ],
+  "ipa": "ˈyːbɐˌzɛtsn̩",
+  "anmerkung": "beim Fahren ans andere Ufer auch Perfekt mit «sein»",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Fährmann setzt uns über.",
+      "uebersetzung": {
+        "fa": "قایقران ما را به آن طرف می‌برد.",
+        "en": "The ferryman takes us across."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Bei Hochwasser konnte die Fähre nicht übersetzen, deshalb mussten wir einen Umweg fahren.",
+      "uebersetzung": {
+        "fa": "در سیلاب کشتی نمی‌توانست رد شود؛ برای همین مجبور شدیم راه دیگری برویم.",
+        "en": "During the flood the ferry could not cross, so we had to take a detour."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Fähre setzt jede Stunde über.",
+      "uebersetzung": {
+        "fa": "کشتی هر ساعت رودخانه را رد می‌کند.",
+        "en": "The ferry crosses over every hour."
+      },
+      "quelle": "trennbar"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "نسخه‌ی جداشدنی همان übersetzen با معنی تحت‌اللفظی (عبور با قایق)؛ نام فایل verb_infinitive برای تمایز از نسخه‌ی جدانشدنی به این شکل نوشته شده، در اپ باید verb_infinitive نمایشی فقط 'übersetzen' باشد با یک flag جدا.",
+        "en": "The separable version of übersetzen with the literal meaning (to ferry across); the verb_infinitive is written this way to distinguish it from the inseparable version — in the app the displayed infinitive should be just 'übersetzen' with a separate flag."
+      },
+      "quelle": "trennbar",
+      "muster": null
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "über- (به آن سو) + setzen (گذاشتن) — جداشدنی، معنی تحت‌اللفظی: به آن طرف رساندن",
+    "en": "über- (across) + setzen (to set) — separable, literal: to carry across"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "übersetzen",
+      "praeteritum": "setzte über",
+      "partizip2": "übergesetzt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "setze über",
+        "du": "setzt über",
+        "er_sie_es": "setzt über",
+        "wir": "setzen über",
+        "ihr": "setzt über",
+        "sie_Sie": "setzen über"
+      },
+      "praeteritum": {
+        "ich": "setzte über",
+        "du": "setztest über",
+        "er_sie_es": "setzte über",
+        "wir": "setzten über",
+        "ihr": "setztet über",
+        "sie_Sie": "setzten über"
+      },
+      "konjunktiv1": {
+        "ich": "setze über",
+        "du": "setzest über",
+        "er_sie_es": "setze über",
+        "wir": "setzen über",
+        "ihr": "setzet über",
+        "sie_Sie": "setzen über"
+      },
+      "konjunktiv2": {
+        "ich": "setzte über",
+        "du": "setztest über",
+        "er_sie_es": "setzte über",
+        "wir": "setzten über",
+        "ihr": "setztet über",
+        "sie_Sie": "setzten über"
+      },
+      "imperativ": {
+        "du": "Setze über!",
+        "ihr": "Setzt über!",
+        "Sie": "Setzen Sie über!"
+      }
+    },
+    "partizip1": "übersetzend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "über",
+      "grundverb": "setzen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Ufer",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ساحل (رود، دریاچه)",
+          "en": "bank"
+        },
+        "id_ref": "nomen_ufer"
+      },
+      {
+        "wort": "der Fluss",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رودخانه",
+          "en": "river"
+        },
+        "id_ref": "nomen_fluss"
+      },
+      {
+        "wort": "die Insel",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جزیره",
+          "en": "island"
+        },
+        "id_ref": "nomen_insel"
+      },
+      {
+        "wort": "der Umweg",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "راه دور",
+          "en": "detour"
+        },
+        "id_ref": "nomen_umweg"
+      },
+      {
+        "wort": "die Reise",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "id_ref": "nomen_reise"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

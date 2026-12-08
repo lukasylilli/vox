@@ -1,0 +1,213 @@
+{
+  "schema": "3.0",
+  "id": "verb_uebersetzen",
+  "wort": "übersetzen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "ترجمه کردن"
+    ],
+    "en": [
+      "to translate"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Sprache",
+    "Arbeit"
+  ],
+  "ipa": "yːbɐˈzɛtsn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich übersetze den Brief ins Deutsche.",
+      "uebersetzung": {
+        "fa": "نامه را به آلمانی ترجمه می‌کنم.",
+        "en": "I'm translating the letter into German."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Brief"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Sie übersetzt Romane aus dem Persischen, damit deutsche Leser sie kennenlernen.",
+      "uebersetzung": {
+        "fa": "او رمان‌هایی را از فارسی ترجمه می‌کند تا خواننده‌های آلمانی با آن‌ها آشنا شوند.",
+        "en": "She translates novels from Persian so that German readers can get to know them."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Romane"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Kannst du diesen Text übersetzen?",
+      "uebersetzung": {
+        "fa": "می‌توانی این متن را ترجمه کنی؟",
+        "en": "Can you translate this text?"
+      },
+      "quelle": "trennbar",
+      "kasus_rollen": {
+        "akkusativ": [
+          "diesen Text"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "نسخه‌ی جدانشدنی با معنی مجازی (ترجمه)؛ جفت کلاسیک trennbar/untrennbar برای آموزش تضادی.",
+        "en": "The inseparable version with the figurative meaning (to translate); a classic separable/inseparable pair for contrastive teaching."
+      },
+      "quelle": "trennbar",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "dolmetschen",
+      "uebersetzung": {
+        "fa": "ترجمه‌ی شفاهی کردن",
+        "en": "to interpret"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "über- (به آن سو) + setzen (گذاشتن) — جدانشدنی، معنی مجازی: از زبانی به زبان دیگر بردن",
+    "en": "über- (across) + setzen (to set) — inseparable, figurative: to carry into another language"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "übersetzen",
+      "praeteritum": "übersetzte",
+      "partizip2": "übersetzt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "übersetze",
+        "du": "übersetzt",
+        "er_sie_es": "übersetzt",
+        "wir": "übersetzen",
+        "ihr": "übersetzt",
+        "sie_Sie": "übersetzen"
+      },
+      "praeteritum": {
+        "ich": "übersetzte",
+        "du": "übersetztest",
+        "er_sie_es": "übersetzte",
+        "wir": "übersetzten",
+        "ihr": "übersetztet",
+        "sie_Sie": "übersetzten"
+      },
+      "konjunktiv1": {
+        "ich": "übersetze",
+        "du": "übersetzest",
+        "er_sie_es": "übersetze",
+        "wir": "übersetzen",
+        "ihr": "übersetzet",
+        "sie_Sie": "übersetzen"
+      },
+      "konjunktiv2": {
+        "ich": "übersetzte",
+        "du": "übersetztest",
+        "er_sie_es": "übersetzte",
+        "wir": "übersetzten",
+        "ihr": "übersetztet",
+        "sie_Sie": "übersetzten"
+      },
+      "imperativ": {
+        "du": "Übersetze!",
+        "ihr": "Übersetzt!",
+        "Sie": "Übersetzen Sie!"
+      }
+    },
+    "partizip1": "übersetzend",
+    "nominalisierung": "die Übersetzung",
+    "praefix": {
+      "praefix": "über",
+      "grundverb": "setzen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Roman",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "رمان",
+          "en": "novel"
+        },
+        "id_ref": "nomen_roman"
+      },
+      {
+        "wort": "der Brief",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نامه",
+          "en": "letter"
+        },
+        "id_ref": "nomen_brief"
+      },
+      {
+        "wort": "die Frage",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سؤال",
+          "en": "question"
+        },
+        "id_ref": "nomen_frage"
+      },
+      {
+        "wort": "begreifen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فهمیدن، درک کردن",
+          "en": "to understand"
+        },
+        "id_ref": "verb_begreifen"
+      },
+      {
+        "wort": "klar",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "روشن، واضح",
+          "en": "clear"
+        },
+        "id_ref": "adjektiv_klar"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

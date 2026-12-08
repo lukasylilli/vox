@@ -1,0 +1,204 @@
+{
+  "schema": "3.0",
+  "id": "verb_abnehmen_6",
+  "wort": "abnehmen",
+  "homograph": "6",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به زور یا قانوناً) از کسی گرفتن",
+      "(در بازی) بردن، از کسی بردن"
+    ],
+    "en": [
+      "to take away (from someone)",
+      "to win (from someone)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Recht",
+    "Spiel"
+  ],
+  "ipa": "ˈapˌneːmən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Polizei nahm ihm den Führerschein ab.",
+      "uebersetzung": {
+        "fa": "پلیس گواهینامه‌اش را از او گرفت.",
+        "en": "The police took away his driving licence."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihm"
+        ],
+        "akkusativ": [
+          "den Führerschein"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Beim Kartenspiel nahm mir mein Onkel an einem Abend fast 30 Euro ab.",
+      "uebersetzung": {
+        "fa": "عمویم در بازی ورق، در یک شب تقریباً ۳۰ یورو از من برد.",
+        "en": "At cards my uncle won almost 30 euros from me in one evening."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "fast 30 Euro"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "wegnehmen",
+      "uebersetzung": {
+        "fa": "گرفتن، برداشتن",
+        "en": "to take away"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "zurückgeben",
+      "uebersetzung": {
+        "fa": "پس دادن",
+        "en": "to give back"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (جدا، از) + nehmen (گرفتن)",
+    "en": "ab- (off) + nehmen (to take)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "abnehmen",
+      "praeteritum": "nahm ab",
+      "partizip2": "abgenommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "nehme ab",
+        "du": "nimmst ab",
+        "er_sie_es": "nimmt ab",
+        "wir": "nehmen ab",
+        "ihr": "nehmt ab",
+        "sie_Sie": "nehmen ab"
+      },
+      "praeteritum": {
+        "ich": "nahm ab",
+        "du": "nahmst ab",
+        "er_sie_es": "nahm ab",
+        "wir": "nahmen ab",
+        "ihr": "nahmt ab",
+        "sie_Sie": "nahmen ab"
+      },
+      "konjunktiv1": {
+        "ich": "nehme ab",
+        "du": "nehmest ab",
+        "er_sie_es": "nehme ab",
+        "wir": "nehmen ab",
+        "ihr": "nehmet ab",
+        "sie_Sie": "nehmen ab"
+      },
+      "konjunktiv2": {
+        "ich": "nähme ab",
+        "du": "nähmest ab",
+        "er_sie_es": "nähme ab",
+        "wir": "nähmen ab",
+        "ihr": "nähmet ab",
+        "sie_Sie": "nähmen ab"
+      },
+      "imperativ": {
+        "du": "Nimm ab!",
+        "ihr": "Nehmt ab!",
+        "Sie": "Nehmen Sie ab!"
+      }
+    },
+    "partizip1": "abnehmend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ab",
+      "grundverb": "nehmen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Dieb",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دزد",
+          "en": "thief"
+        },
+        "id_ref": "nomen_dieb"
+      },
+      {
+        "wort": "die Polizei",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پلیس",
+          "en": "police"
+        },
+        "id_ref": "nomen_polizei"
+      },
+      {
+        "wort": "die Strafe",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مجازات؛ جریمه",
+          "en": "punishment; penalty"
+        },
+        "id_ref": "nomen_strafe"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "der Streit",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دعوا؛ اختلاف",
+          "en": "argument; quarrel; dispute"
+        },
+        "id_ref": "nomen_streit"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

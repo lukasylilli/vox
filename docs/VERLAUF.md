@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-08 (deck ⑤ — (الف) دور ۵، پایان الف)** — Lukas: «ادامه بده». +۴۰ کارت با Duden (abnehmen ×12، annehmen ×12، übersetzen ×4، umfahren ×3، umziehen ×4، wiederholen ×5؛ Duden برای دوبل‌ها دو صفحه دارد، مثلاً `umziehen_umgezogen` / `umziehen_umzogen`). همه‌ی ۱۱۰ ردیف deck ⑤ کارت دارند. جزئیات: `docs/WORTRUNDEN.md`.
 - **2026-12-08 (deck ⑤ — (الف) دور ۴)** — Lukas: «ادامه بده». +۳۴ کارت با Duden (aufmachen ×7، einziehen ×11، abschließen ×6، absagen ×4، verstehen ×6). deck ⑤: ۱۰۲/۱۱۰. جزئیات: `docs/WORTRUNDEN.md`.
 - **2026-12-08 (deck ⑤ — (الف) دور ۳)** — Lukas: «ادامه بده». +۲۹ کارت با Duden (hinweisen ×3، zumachen ×4، zunehmen ×3، vollenden ×2، volltanken ×2، widerspiegeln ×2، versuchen ×4، mitmachen ×3، nachmachen ×2، einschlafen ×4). deck ⑤: ۹۷/۱۱۰. جزئیات: `docs/WORTRUNDEN.md`.
 - **2026-12-08 (deck ⑤ — (الف) دور ۲)** — Lukas: «ادامه بده». +۲۱ کارت با Duden (verdursten، zerreißen ×2، erreichen ×4، feststellen ×2، herstellen ×4، unterschreiben، zusammenarbeiten، empfinden، aufwachen، zusammenfassen ×2، bemerken ×2). deck ⑤: ۸۷/۱۱۰. جزئیات: `docs/WORTRUNDEN.md`.
