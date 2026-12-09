@@ -1,0 +1,196 @@
+{
+  "schema": "3.0",
+  "id": "verb_vorschreiben_2",
+  "wort": "vorschreiben",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "الزامی کردن، مقرر کردن",
+      "(به کسی) دستور دادن، تعیین تکلیف کردن"
+    ],
+    "en": [
+      "to prescribe",
+      "to stipulate",
+      "to dictate (to someone)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Behörden",
+    "Gesellschaft"
+  ],
+  "ipa": "ˈfoːɐ̯ˌʃʁaɪ̯bn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Du kannst mir nichts vorschreiben!",
+      "uebersetzung": {
+        "fa": "تو نمی‌توانی برای من تعیین تکلیف کنی!",
+        "en": "You can't tell me what to do!"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "nichts"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Das Gesetz schreibt vor, dass Kinder im Auto einen Kindersitz brauchen.",
+      "uebersetzung": {
+        "fa": "قانون مقرر کرده است که بچه‌ها در ماشین صندلی کودک لازم دارند.",
+        "en": "The law stipulates that children need a child seat in the car."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Das Gesetz schreibt dieses Verfahren vor.",
+      "uebersetzung": {
+        "fa": "قانون این روش را الزامی کرده است.",
+        "en": "The law stipulates this procedure."
+      },
+      "quelle": "unregelm_verben",
+      "kasus_rollen": {
+        "akkusativ": [
+          "dieses Verfahren"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "vor- (پیش) + schreiben (نوشتن)",
+    "en": "vor- (before) + schreiben (to write)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "vorschreiben",
+      "praeteritum": "schrieb vor",
+      "partizip2": "vorgeschrieben"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "schreibe vor",
+        "du": "schreibst vor",
+        "er_sie_es": "schreibt vor",
+        "wir": "schreiben vor",
+        "ihr": "schreibt vor",
+        "sie_Sie": "schreiben vor"
+      },
+      "praeteritum": {
+        "ich": "schrieb vor",
+        "du": "schriebst vor",
+        "er_sie_es": "schrieb vor",
+        "wir": "schrieben vor",
+        "ihr": "schriebt vor",
+        "sie_Sie": "schrieben vor"
+      },
+      "konjunktiv1": {
+        "ich": "schreibe vor",
+        "du": "schreibest vor",
+        "er_sie_es": "schreibe vor",
+        "wir": "schreiben vor",
+        "ihr": "schreibet vor",
+        "sie_Sie": "schreiben vor"
+      },
+      "konjunktiv2": {
+        "ich": "schriebe vor",
+        "du": "schriebest vor",
+        "er_sie_es": "schriebe vor",
+        "wir": "schrieben vor",
+        "ihr": "schriebet vor",
+        "sie_Sie": "schrieben vor"
+      },
+      "imperativ": {
+        "du": "Schreib vor!",
+        "ihr": "Schreibt vor!",
+        "Sie": "Schreiben Sie vor!"
+      }
+    },
+    "partizip1": "vorschreibend",
+    "nominalisierung": "die Vorschrift",
+    "praefix": {
+      "praefix": "vor",
+      "grundverb": "schreiben",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Gesetz",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قانون",
+          "en": "law"
+        },
+        "id_ref": "nomen_gesetz"
+      },
+      {
+        "wort": "die Vorschrift",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مقررات، دستور",
+          "en": "regulation"
+        },
+        "id_ref": "nomen_vorschrift"
+      },
+      {
+        "wort": "die Erlaubnis",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اجازه",
+          "en": "permission"
+        },
+        "id_ref": "nomen_erlaubnis"
+      },
+      {
+        "wort": "der Vertrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "id_ref": "nomen_vertrag"
+      },
+      {
+        "wort": "der Chef",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رئیس",
+          "en": "boss"
+        },
+        "id_ref": "nomen_chef"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

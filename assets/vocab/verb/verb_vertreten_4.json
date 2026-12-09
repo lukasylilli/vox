@@ -1,0 +1,188 @@
+{
+  "schema": "3.0",
+  "id": "verb_vertreten_4",
+  "wort": "vertreten",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(پا) پیچ خوردن"
+    ],
+    "en": [
+      "to sprain (one's ankle)",
+      "to twist (one's foot)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Gesundheit"
+  ],
+  "ipa": "fɛɐ̯ˈtʁeːtn̩",
+  "anmerkung": "nur «sich (Dativ) den Fuß vertreten»",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich habe mir den Fuß vertreten.",
+      "uebersetzung": {
+        "fa": "پایم پیچ خورد.",
+        "en": "I've twisted my ankle."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "den Fuß"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Sie hat sich beim Joggen den Fuß vertreten, sodass sie eine Woche nicht laufen konnte.",
+      "uebersetzung": {
+        "fa": "موقع دویدن پایش پیچ خورد، طوری که یک هفته نتوانست راه برود.",
+        "en": "She twisted her ankle while jogging, so she couldn't walk for a week."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "sich"
+        ],
+        "akkusativ": [
+          "den Fuß"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- (پیشوند فعل‌ساز) + treten (گام برداشتن)",
+    "en": "ver- (verb prefix) + treten (to step)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "vertreten",
+      "praeteritum": "vertrat",
+      "partizip2": "vertreten"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "vertrete",
+        "du": "vertrittst",
+        "er_sie_es": "vertritt",
+        "wir": "vertreten",
+        "ihr": "vertretet",
+        "sie_Sie": "vertreten"
+      },
+      "praeteritum": {
+        "ich": "vertrat",
+        "du": "vertratest",
+        "er_sie_es": "vertrat",
+        "wir": "vertraten",
+        "ihr": "vertratet",
+        "sie_Sie": "vertraten"
+      },
+      "konjunktiv1": {
+        "ich": "vertrete",
+        "du": "vertretest",
+        "er_sie_es": "vertrete",
+        "wir": "vertreten",
+        "ihr": "vertretet",
+        "sie_Sie": "vertreten"
+      },
+      "konjunktiv2": {
+        "ich": "verträte",
+        "du": "verträtest",
+        "er_sie_es": "verträte",
+        "wir": "verträten",
+        "ihr": "verträtet",
+        "sie_Sie": "verträten"
+      },
+      "imperativ": {
+        "du": "Vertritt!",
+        "ihr": "Vertretet!",
+        "Sie": "Vertreten Sie!"
+      }
+    },
+    "partizip1": "vertretend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "treten",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": "dativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Unfall",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تصادف، حادثه",
+          "en": "accident"
+        },
+        "id_ref": "nomen_unfall"
+      },
+      {
+        "wort": "das Krankenhaus",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیمارستان",
+          "en": "hospital"
+        },
+        "id_ref": "nomen_krankenhaus"
+      },
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "stürzen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "زمین خوردن",
+          "en": "to fall"
+        },
+        "id_ref": "verb_stuerzen"
+      },
+      {
+        "wort": "die Wunde",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "زخم",
+          "en": "wound"
+        },
+        "id_ref": "nomen_wunde"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

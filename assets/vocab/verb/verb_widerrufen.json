@@ -1,0 +1,205 @@
+{
+  "schema": "3.0",
+  "id": "verb_widerrufen",
+  "wort": "widerrufen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "پس گرفتن (حرف، اعتراف)، لغو کردن (اجازه، قرارداد)"
+    ],
+    "en": [
+      "to revoke",
+      "to retract",
+      "to withdraw"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Recht",
+    "Behörden"
+  ],
+  "ipa": "viːdɐˈʁuːfn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er widerruft seine Aussage.",
+      "uebersetzung": {
+        "fa": "او اظهاراتش را پس می‌گیرد.",
+        "en": "He retracts his statement."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "seine Aussage"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Sie können den Vertrag innerhalb von 14 Tagen widerrufen, ohne Gründe zu nennen.",
+      "uebersetzung": {
+        "fa": "می‌توانید قرارداد را ظرف ۱۴ روز بدون ذکر دلیل فسخ کنید.",
+        "en": "You can withdraw from the contract within 14 days without giving reasons."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Vertrag"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Zeuge hat seine Aussage widerrufen.",
+      "uebersetzung": {
+        "fa": "شاهد اظهاراتش را پس گرفت.",
+        "en": "The witness retracted his statement."
+      },
+      "quelle": "unregelm_verben",
+      "kasus_rollen": {
+        "akkusativ": [
+          "seine Aussage"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "zurücknehmen",
+      "uebersetzung": {
+        "fa": "پس گرفتن",
+        "en": "to take back"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "wider- (علیه، مخالف) + rufen (صدا زدن)",
+    "en": "wider- (against) + rufen (to call)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "widerrufen",
+      "praeteritum": "widerrief",
+      "partizip2": "widerrufen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "widerrufe",
+        "du": "widerrufst",
+        "er_sie_es": "widerruft",
+        "wir": "widerrufen",
+        "ihr": "widerruft",
+        "sie_Sie": "widerrufen"
+      },
+      "praeteritum": {
+        "ich": "widerrief",
+        "du": "widerriefst",
+        "er_sie_es": "widerrief",
+        "wir": "widerriefen",
+        "ihr": "widerrieft",
+        "sie_Sie": "widerriefen"
+      },
+      "konjunktiv1": {
+        "ich": "widerrufe",
+        "du": "widerrufest",
+        "er_sie_es": "widerrufe",
+        "wir": "widerrufen",
+        "ihr": "widerrufet",
+        "sie_Sie": "widerrufen"
+      },
+      "konjunktiv2": {
+        "ich": "widerriefe",
+        "du": "widerriefest",
+        "er_sie_es": "widerriefe",
+        "wir": "widerriefen",
+        "ihr": "widerriefet",
+        "sie_Sie": "widerriefen"
+      },
+      "imperativ": {
+        "du": "Widerruf!",
+        "ihr": "Widerruft!",
+        "Sie": "Widerrufen Sie!"
+      }
+    },
+    "partizip1": "widerrufend",
+    "nominalisierung": "der Widerruf",
+    "praefix": {
+      "praefix": "wider",
+      "grundverb": "rufen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "stark",
+    "ablaut": "u-ie-u",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Vertrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "id_ref": "nomen_vertrag"
+      },
+      {
+        "wort": "der Zeuge",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شاهد",
+          "en": "witness"
+        },
+        "id_ref": "nomen_zeuge"
+      },
+      {
+        "wort": "die Erlaubnis",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اجازه",
+          "en": "permission"
+        },
+        "id_ref": "nomen_erlaubnis"
+      },
+      {
+        "wort": "kündigen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فسخ کردن، استعفا دادن",
+          "en": "to cancel, to resign"
+        },
+        "id_ref": "verb_kuendigen"
+      },
+      {
+        "wort": "das Gesetz",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قانون",
+          "en": "law"
+        },
+        "id_ref": "nomen_gesetz"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

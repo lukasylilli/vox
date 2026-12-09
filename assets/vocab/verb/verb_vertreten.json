@@ -1,0 +1,199 @@
+{
+  "schema": "3.0",
+  "id": "verb_vertreten",
+  "wort": "vertreten",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "جانشین (کسی) شدن",
+      "نمایندگی کردن (شخص، شرکت، کشور)"
+    ],
+    "en": [
+      "to stand in for",
+      "to represent"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit",
+    "Politik"
+  ],
+  "ipa": "fɛɐ̯ˈtʁeːtn̩",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich vertrete meine Kollegin im Urlaub.",
+      "uebersetzung": {
+        "fa": "در مرخصی همکارم جانشینش هستم.",
+        "en": "I'm standing in for my colleague while she's on holiday."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "meine Kollegin"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Anwältin vertritt den Angeklagten, seit er verhaftet wurde.",
+      "uebersetzung": {
+        "fa": "این وکیل از وقتی متهم بازداشت شده، وکالتش را برعهده دارد.",
+        "en": "The lawyer has been representing the defendant since he was arrested."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Angeklagten"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie vertritt den Chef diese Woche.",
+      "uebersetzung": {
+        "fa": "او این هفته جانشین رئیس است.",
+        "en": "She is deputizing for the boss this week."
+      },
+      "quelle": "unregelm_verben",
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Chef"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- (پیشوند فعل‌ساز) + treten (گام برداشتن)",
+    "en": "ver- (verb prefix) + treten (to step)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "vertreten",
+      "praeteritum": "vertrat",
+      "partizip2": "vertreten"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "vertrete",
+        "du": "vertrittst",
+        "er_sie_es": "vertritt",
+        "wir": "vertreten",
+        "ihr": "vertretet",
+        "sie_Sie": "vertreten"
+      },
+      "praeteritum": {
+        "ich": "vertrat",
+        "du": "vertratest",
+        "er_sie_es": "vertrat",
+        "wir": "vertraten",
+        "ihr": "vertratet",
+        "sie_Sie": "vertraten"
+      },
+      "konjunktiv1": {
+        "ich": "vertrete",
+        "du": "vertretest",
+        "er_sie_es": "vertrete",
+        "wir": "vertreten",
+        "ihr": "vertretet",
+        "sie_Sie": "vertreten"
+      },
+      "konjunktiv2": {
+        "ich": "verträte",
+        "du": "verträtest",
+        "er_sie_es": "verträte",
+        "wir": "verträten",
+        "ihr": "verträtet",
+        "sie_Sie": "verträten"
+      },
+      "imperativ": {
+        "du": "Vertritt!",
+        "ihr": "Vertretet!",
+        "Sie": "Vertreten Sie!"
+      }
+    },
+    "partizip1": "vertretend",
+    "nominalisierung": "die Vertretung",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "treten",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Kollege",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "همکار",
+          "en": "colleague"
+        },
+        "id_ref": "nomen_kollege"
+      },
+      {
+        "wort": "der Chef",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رئیس",
+          "en": "boss"
+        },
+        "id_ref": "nomen_chef"
+      },
+      {
+        "wort": "das Parlament",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مجلس",
+          "en": "parliament"
+        },
+        "id_ref": "nomen_parlament"
+      },
+      {
+        "wort": "die Firma",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شرکت",
+          "en": "company"
+        },
+        "id_ref": "nomen_firma"
+      },
+      {
+        "wort": "der Urlaub",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تعطیلات، مرخصی",
+          "en": "holiday"
+        },
+        "id_ref": "nomen_urlaub"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

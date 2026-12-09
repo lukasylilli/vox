@@ -1,0 +1,183 @@
+{
+  "schema": "3.0",
+  "id": "verb_verschieben",
+  "wort": "verschieben",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "جابه‌جا کردن، (با هل دادن) جای چیزی را عوض کردن",
+      "(فایل) منتقل کردن"
+    ],
+    "en": [
+      "to move",
+      "to shift",
+      "to move (files)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Wohnen",
+    "Technik"
+  ],
+  "ipa": "fɛɐ̯ˈʃiːbn̩",
+  "anmerkung": "auch reflexiv: der Teppich verschiebt sich (verrutscht)",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir verschieben den Schrank.",
+      "uebersetzung": {
+        "fa": "کمد را جابه‌جا می‌کنیم.",
+        "en": "We're moving the cupboard."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Schrank"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Bevor du den Laptop zurückgibst, solltest du deine Dateien auf eine Festplatte verschieben.",
+      "uebersetzung": {
+        "fa": "پیش از پس دادن لپ‌تاپ، بهتر است فایل‌هایت را به یک هارد منتقل کنی.",
+        "en": "Before you give the laptop back, you should move your files to a hard drive."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "deine Dateien"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- (پیشوند فعل‌ساز) + schieben (هل دادن)",
+    "en": "ver- (verb prefix) + schieben (to push)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "verschieben",
+      "praeteritum": "verschob",
+      "partizip2": "verschoben"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verschiebe",
+        "du": "verschiebst",
+        "er_sie_es": "verschiebt",
+        "wir": "verschieben",
+        "ihr": "verschiebt",
+        "sie_Sie": "verschieben"
+      },
+      "praeteritum": {
+        "ich": "verschob",
+        "du": "verschobst",
+        "er_sie_es": "verschob",
+        "wir": "verschoben",
+        "ihr": "verschobt",
+        "sie_Sie": "verschoben"
+      },
+      "konjunktiv1": {
+        "ich": "verschiebe",
+        "du": "verschiebest",
+        "er_sie_es": "verschiebe",
+        "wir": "verschieben",
+        "ihr": "verschiebet",
+        "sie_Sie": "verschieben"
+      },
+      "konjunktiv2": {
+        "ich": "verschöbe",
+        "du": "verschöbest",
+        "er_sie_es": "verschöbe",
+        "wir": "verschöben",
+        "ihr": "verschöbet",
+        "sie_Sie": "verschöben"
+      },
+      "imperativ": {
+        "du": "Verschieb!",
+        "ihr": "Verschiebt!",
+        "Sie": "Verschieben Sie!"
+      }
+    },
+    "partizip1": "verschiebend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "schieben",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Datei",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فایل",
+          "en": "file"
+        },
+        "id_ref": "nomen_datei"
+      },
+      {
+        "wort": "der Computer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کامپیوتر",
+          "en": "computer"
+        },
+        "id_ref": "nomen_computer"
+      },
+      {
+        "wort": "die Wand",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دیوار",
+          "en": "wall"
+        },
+        "id_ref": "nomen_wand"
+      },
+      {
+        "wort": "das Zimmer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "اتاق",
+          "en": "room"
+        },
+        "id_ref": "nomen_zimmer"
+      },
+      {
+        "wort": "tragen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "حمل کردن",
+          "en": "to carry"
+        },
+        "id_ref": "verb_tragen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,212 @@
+{
+  "schema": "3.0",
+  "id": "verb_verschieben_2",
+  "wort": "verschieben",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "به تعویق انداختن، (به وقت دیگری) موکول کردن"
+    ],
+    "en": [
+      "to postpone",
+      "to put off"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit",
+    "Alltag"
+  ],
+  "ipa": "fɛɐ̯ˈʃiːbn̩",
+  "anmerkung": "auch reflexiv: die Abreise hat sich verschoben",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich muss den Termin verschieben.",
+      "uebersetzung": {
+        "fa": "باید وقت ملاقات را عقب بیندازم.",
+        "en": "I have to postpone the appointment."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Termin"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wir haben die Reise auf den Sommer verschoben, weil meine Mutter krank geworden ist.",
+      "uebersetzung": {
+        "fa": "سفر را به تابستان موکول کردیم، چون مادرم بیمار شد.",
+        "en": "We've postponed the trip to the summer because my mother fell ill."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Reise"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Das Meeting wurde auf Freitag verschoben.",
+      "uebersetzung": {
+        "fa": "جلسه به جمعه موکول شد.",
+        "en": "The meeting was postponed to Friday."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "vorziehen",
+      "uebersetzung": {
+        "fa": "جلو انداختن",
+        "en": "to bring forward"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- (پیشوند فعل‌ساز) + schieben (هل دادن)",
+    "en": "ver- (verb prefix) + schieben (to push)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "etwas auf + Akk verschieben",
+        "bedeutung": "auf einen späteren Zeitpunkt verlegen",
+        "beispiel": "Die Sitzung wird auf Montag verschoben.",
+        "uebersetzung": {
+          "fa": "جلسه به دوشنبه موکول می‌شود.",
+          "en": "The meeting is being postponed to Monday."
+        },
+        "frage_sache": "worauf",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "verschieben",
+      "praeteritum": "verschob",
+      "partizip2": "verschoben"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verschiebe",
+        "du": "verschiebst",
+        "er_sie_es": "verschiebt",
+        "wir": "verschieben",
+        "ihr": "verschiebt",
+        "sie_Sie": "verschieben"
+      },
+      "praeteritum": {
+        "ich": "verschob",
+        "du": "verschobst",
+        "er_sie_es": "verschob",
+        "wir": "verschoben",
+        "ihr": "verschobt",
+        "sie_Sie": "verschoben"
+      },
+      "konjunktiv1": {
+        "ich": "verschiebe",
+        "du": "verschiebest",
+        "er_sie_es": "verschiebe",
+        "wir": "verschieben",
+        "ihr": "verschiebet",
+        "sie_Sie": "verschieben"
+      },
+      "konjunktiv2": {
+        "ich": "verschöbe",
+        "du": "verschöbest",
+        "er_sie_es": "verschöbe",
+        "wir": "verschöben",
+        "ihr": "verschöbet",
+        "sie_Sie": "verschöben"
+      },
+      "imperativ": {
+        "du": "Verschieb!",
+        "ihr": "Verschiebt!",
+        "Sie": "Verschieben Sie!"
+      }
+    },
+    "partizip1": "verschiebend",
+    "nominalisierung": "die Verschiebung",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "schieben",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Termin",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "قرار، وقت ملاقات",
+          "en": "appointment"
+        },
+        "id_ref": "nomen_termin"
+      },
+      {
+        "wort": "die Reise",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "id_ref": "nomen_reise"
+      },
+      {
+        "wort": "der Kollege",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "همکار",
+          "en": "colleague"
+        },
+        "id_ref": "nomen_kollege"
+      },
+      {
+        "wort": "der Urlaub",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تعطیلات، مرخصی",
+          "en": "holiday"
+        },
+        "id_ref": "nomen_urlaub"
+      },
+      {
+        "wort": "das Wochenende",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "آخر هفته",
+          "en": "weekend"
+        },
+        "id_ref": "nomen_wochenende"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
