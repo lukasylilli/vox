@@ -1,0 +1,183 @@
+{
+  "schema": "3.0",
+  "id": "verb_giessen",
+  "wort": "gießen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(مایعی را) ریختن",
+      "(ناخواسته) ریختن، ریخته شدن روی چیزی"
+    ],
+    "en": [
+      "to pour",
+      "to spill"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Alltag",
+    "Essen"
+  ],
+  "ipa": "ˈɡiːsn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie gießt Kaffee in die Tassen.",
+      "uebersetzung": {
+        "fa": "او قهوه را در فنجان‌ها می‌ریزد.",
+        "en": "She pours coffee into the cups."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Kaffee"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Er hat aus Versehen Rotwein auf die Tischdecke gegossen, weil er gestolpert ist.",
+      "uebersetzung": {
+        "fa": "او ناخواسته شراب قرمز را روی رومیزی ریخت، چون پایش گیر کرد.",
+        "en": "He accidentally spilled red wine on the tablecloth because he tripped."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Rotwein"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "schütten",
+      "uebersetzung": {
+        "fa": "ریختن",
+        "en": "to pour"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "gießen",
+      "praeteritum": "goss",
+      "partizip2": "gegossen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gieße",
+        "du": "gießt",
+        "er_sie_es": "gießt",
+        "wir": "gießen",
+        "ihr": "gießt",
+        "sie_Sie": "gießen"
+      },
+      "praeteritum": {
+        "ich": "goss",
+        "du": "gossest",
+        "er_sie_es": "goss",
+        "wir": "gossen",
+        "ihr": "gosst",
+        "sie_Sie": "gossen"
+      },
+      "konjunktiv1": {
+        "ich": "gieße",
+        "du": "gießest",
+        "er_sie_es": "gieße",
+        "wir": "gießen",
+        "ihr": "gießet",
+        "sie_Sie": "gießen"
+      },
+      "konjunktiv2": {
+        "ich": "gösse",
+        "du": "gössest",
+        "er_sie_es": "gösse",
+        "wir": "gössen",
+        "ihr": "gösset",
+        "sie_Sie": "gössen"
+      },
+      "imperativ": {
+        "du": "Gieß!",
+        "ihr": "Gießt!",
+        "Sie": "Gießen Sie!"
+      }
+    },
+    "partizip1": "gießend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Tasse",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فنجان",
+          "en": "cup"
+        },
+        "id_ref": "nomen_tasse"
+      },
+      {
+        "wort": "die Kanne",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قوری، پارچ",
+          "en": "pot, jug"
+        },
+        "id_ref": "nomen_kanne"
+      },
+      {
+        "wort": "schütten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ریختن",
+          "en": "to pour"
+        },
+        "id_ref": "verb_schuetten"
+      },
+      {
+        "wort": "der Kaffee",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "قهوه",
+          "en": "coffee"
+        },
+        "id_ref": "nomen_kaffee"
+      },
+      {
+        "wort": "die Blume",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گل",
+          "en": "flower"
+        },
+        "id_ref": "nomen_blume"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-09 (deck ⑥ — (الف) دور ۳)** — Lukas: «ادامه بده». +۲۲ کارت با Duden: gießen ×4، kaputtgehen ×2، kennen ×4، haben ×12. آرشیو: ۲۹٬۶۵۳ کارت.
 - **2026-12-09 (deck ⑥ — (الف) دور ۲)** — Lukas: «ادامه بده». +۲۰ کارت با Duden: fernsehen، fliegen ×12، genießen ×3، gewinnen ×4. آرشیو: ۲۹٬۶۳۱ کارت.
 - **2026-12-09 (deck ⑥ Unregelmäßige Verben — طرح + (الف) دور ۱)** — Lukas: «دک بعدی رو وارد اپ کن» ⇒ کنار deck ⑥ ⛔ بود ⇒ طرح (کارت‌ها، کارت جمله، شش تمرین، آموزش ویژه) نشان داده شد ⇒ Lukas: «تایید می‌کنم، شروع کن» ⇒ ثبت در `docs/zukunft/UEBUNGEN.md` ۴ط و PLAN. (الف) دور ۱ با Duden از ترمینال: +۲۰ کارت (backen ×2، besprechen ×3، bleiben ×3، einnehmen ×7، eintragen ×3، ernennen، erziehen)؛ جمله و نکته‌ی deck روی کارت معنی deck (`quelle: unregelm_verben`). معنی‌های landschaftlich / veraltet / Fachsprache ساخته نشد (مثل deckهای قبلی). آرشیو: ۲۹٬۶۱۱ کارت.
 - **2026-12-09 (شاخه‌ها)** — Lukas: «همه‌ی شاخه‌های پاک‌کردنی را پیدا و پاک کن». ۵۳ شاخه پیدا شد، همه کامل در main (GitHub compare). پاک کردن و تغییر نام از محیط Claude ممکن نیست (403). Lukas: «فقط یک تگ بذار که بدونیم کدوما برای پاک کردن‌اند» ⇒ فهرست در `docs/ZWEIGE_LOESCHEN.md`، قاعده‌ی تازه در `docs/REGELN.md` بند ۳.۴: شاخه‌های موقت با پیشوند `temp/`.

@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_haben",
+  "wort": "haben",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "داشتن"
+    ],
+    "en": [
+      "to have",
+      "to own"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈhaːbn̩",
+  "anmerkung": "auch: Hunger, Angst, Fieber haben; es gut haben; viel zu tun haben; (Schulfach) Latein haben",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Ich habe zwei Kinder.",
+      "uebersetzung": {
+        "fa": "دو بچه دارم.",
+        "en": "I have two children."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "zwei Kinder"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wenn du morgen Zeit hast, können wir zusammen ins Kino gehen.",
+      "uebersetzung": {
+        "fa": "اگر فردا وقت داری، می‌توانیم با هم سینما برویم.",
+        "en": "If you have time tomorrow, we can go to the cinema together."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Zeit"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich habe einen Hund.",
+      "uebersetzung": {
+        "fa": "یک سگ دارم.",
+        "en": "I have a dog."
+      },
+      "quelle": "unregelm_verben",
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen Hund"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "یکی از پرکاربردترین افعال — فعل کمکی Perfekt.",
+        "en": "One of the most common verbs — the auxiliary for the perfect."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "haben",
+      "praeteritum": "hatte",
+      "partizip2": "gehabt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "habe",
+        "du": "hast",
+        "er_sie_es": "hat",
+        "wir": "haben",
+        "ihr": "habt",
+        "sie_Sie": "haben"
+      },
+      "praeteritum": {
+        "ich": "hatte",
+        "du": "hattest",
+        "er_sie_es": "hatte",
+        "wir": "hatten",
+        "ihr": "hattet",
+        "sie_Sie": "hatten"
+      },
+      "konjunktiv1": {
+        "ich": "habe",
+        "du": "habest",
+        "er_sie_es": "habe",
+        "wir": "haben",
+        "ihr": "habet",
+        "sie_Sie": "haben"
+      },
+      "konjunktiv2": {
+        "ich": "hätte",
+        "du": "hättest",
+        "er_sie_es": "hätte",
+        "wir": "hätten",
+        "ihr": "hättet",
+        "sie_Sie": "hätten"
+      },
+      "imperativ": {
+        "du": "Hab!",
+        "ihr": "Habt!",
+        "Sie": "Haben Sie!"
+      }
+    },
+    "partizip1": "habend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "unregelmaessig",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Handy",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تلفن همراه",
+          "en": "mobile phone"
+        },
+        "id_ref": "nomen_handy"
+      },
+      {
+        "wort": "der Besitz",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "دارایی",
+          "en": "possession"
+        },
+        "id_ref": "nomen_besitz"
+      },
+      {
+        "wort": "sein",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بودن",
+          "en": "to be"
+        },
+        "id_ref": "verb_sein"
+      },
+      {
+        "wort": "der Durst",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تشنگی",
+          "en": "thirst"
+        },
+        "id_ref": "nomen_durst"
+      },
+      {
+        "wort": "das Fieber",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تب",
+          "en": "fever"
+        },
+        "id_ref": "nomen_fieber"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
