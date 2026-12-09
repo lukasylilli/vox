@@ -7,13 +7,17 @@ import '../../../core/constants/app_routes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/filter_accordion.dart';
 import '../../../core/widgets/filter_chip_bar.dart';
-import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_search_field.dart';
 import '../controllers/trennbar_controller.dart';
 import '../models/trennbar_verb.dart';
-import '../widgets/prefix_type_badge.dart';
 import '../../../core/widgets/vox_button.dart';
-import '../../../core/widgets/deutsch_text.dart';
+import '../../auswendiglernen/widgets/deck_karten_liste.dart';
+import '../../leitner/data/standard_decks.dart' show standardDeckPraefix;
+import '../../leitner/screens/uebung_sitzung_screen.dart';
+
+/// Buch-Deck dieses Auswendiglernen-Decks im Leitner (Prinzip 8).
+const trennbarBuchDeck =
+    '${standardDeckPraefix}buch:trennbare_untrennbare_verben';
 
 class TrennbarListScreen extends ConsumerStatefulWidget {
   const TrennbarListScreen({super.key});
@@ -105,15 +109,27 @@ class _TrennbarListScreenState extends ConsumerState<TrennbarListScreen> {
       appBar: AppBar(
         title: Text(AppL10n.t(context, 'trennbar_title')),
         actions: [
+          // Freie Übung (wie Deck ③/④): alle Karten des Buch-Decks, ohne
+          // Limit und ohne Fortschritt (Leitner-Übung: im Leitner).
+          VoxIconButton(
+            key: const ValueKey('deck_uebungen'),
+            icon: Icons.fitness_center_rounded,
+            tooltip: AppL10n.t(context, 'uebungen_titel'),
+            onPressed: () =>
+                uebungAuswahlZeigen(context, trennbarBuchDeck, frei: true),
+          ),
           VoxIconButton(
             icon: Icons.menu_book_rounded,
             tooltip : AppL10n.t(context, 'view_grammar'),
             onPressed: () => context.push(AppRoutes.trennbarGrammar),
           ),
+          // Prüfung nach Lektionen (ersetzt das alte Quiz, wie Deck ①–④).
           VoxIconButton(
-            icon: Icons.quiz_rounded,
-            tooltip  : AppL10n.t(context, 'start_quiz'),
-            onPressed: () => context.push(AppRoutes.trennbarQuiz),
+            key: const ValueKey('deck_pruefung'),
+            icon: Icons.assignment_turned_in_rounded,
+            tooltip  : AppL10n.t(context, 'lektion_pruefung'),
+            onPressed: () =>
+                context.push(AppRoutes.lektionen(trennbarBuchDeck)),
           ),
         ],
       ),
@@ -181,16 +197,10 @@ class _TrennbarListScreenState extends ConsumerState<TrennbarListScreen> {
                             v.prefix.toLowerCase().contains(_query))
                         .toList();
 
-                if (list.isEmpty) {
-                  return Center(
-                      child: Text(AppL10n.t(context, 'empty_filter')));
-                }
-
-                return ListView.separated(
-                  padding         : const EdgeInsets.fromLTRB(12, 8, 12, 80),
-                  itemCount       : list.length,
-                  separatorBuilder: (_, _) => const SizedBox(height: 6),
-                  itemBuilder     : (_, i) => _VerbTile(list[i]),
+                // Prinzip 9 (wie Deck ③/④): Zeilen wie in «Alle Wörter» —
+                // Satzkarten, Mutterkarte, Wortkarte, Präpositionskarte.
+                return DeckKartenListe(
+                  kartenIds: [for (final v in list) ...v.karten],
                 );
               },
             ),
@@ -201,90 +211,3 @@ class _TrennbarListScreenState extends ConsumerState<TrennbarListScreen> {
   }
 }
 
-// ─── verb tile ────────────────────────────────────────────────────────────────
-
-class _VerbTile extends StatelessWidget {
-  const _VerbTile(this.verb);
-  final TrennbarVerb verb;
-
-  @override
-  Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-    final tt = Theme.of(context).textTheme;
-
-    return Card(
-      margin: EdgeInsets.zero,
-      child : InkWell(
-        borderRadius: BorderRadius.circular(12),
-        onTap       : () => context.push(AppRoutes.trennbarDetail(verb.id)),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
-          child: Row(
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: [
-                        Flexible(
-                          child: DeutschText(ganzeZeile: false, 
-                            verb.verbInfinitive,
-                            style: tt.titleMedium
-                                ?.copyWith(fontWeight: FontWeight.w700),
-                          ),
-                        ),
-                        const SizedBox(width: 6),
-                        _SmallChip(
-                          '${verb.prefix}-',
-                          const Color(0xFF0277BD),
-                        ),
-                      ],
-                    ),
-                    const SizedBox(height: 3),
-                    Text(
-                      AppL10n.meaning(context,
-                          fa: verb.meaningFa, en: verb.meaningEn),
-                      style: tt.bodySmall
-                          ?.copyWith(color: cs.onSurfaceVariant),
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(width: 8),
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.end,
-                children: [
-                  PrefixTypeBadge(verb.prefixType, small: true),
-                  const SizedBox(height: 4),
-                  VoxBadge.level(verb.cefrLevel, small: true),
-                ],
-              ),
-              const SizedBox(width: 4),
-              const Icon(Icons.chevron_right_rounded, size: 18),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _SmallChip extends StatelessWidget {
-  const _SmallChip(this.label, this.color);
-  final String label;
-  final Color  color;
-
-  @override
-  Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
-        decoration: BoxDecoration(
-          color       : color.withValues(alpha: 0.12),
-          borderRadius: BorderRadius.circular(4),
-          border      : Border.all(color: color.withValues(alpha: 0.4)),
-        ),
-        child: Text(label,
-            style: TextStyle(
-                fontSize: 9, color: color, fontWeight: FontWeight.w600)),
-      );
-}

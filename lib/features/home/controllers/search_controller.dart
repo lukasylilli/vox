@@ -169,12 +169,17 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
       ]);
   await wenn(SuchBereich.trennbarVerben, () async => [
         for (final v in await ref.watch(trennbarVerbenProvider.future))
+          if (v.karte case final karte?)
           SuchEintrag(
             bereich: SuchBereich.trennbarVerben,
-            titel: v.verbInfinitive,
+            // Doppelverben heißen in den Daten «übersetzen_trennbar» —
+            // gezeigt wird nur das Verb.
+            titel: v.verbInfinitive
+                .replaceFirst(RegExp(r'_(un)?trennbar$'), ''),
             fa: v.meaningFa,
             en: v.meaningEn,
-            route: AppRoutes.trennbarDetail(v.id),
+            // Prinzip 9: die Deck-Zeile IST die Wortkarte (Deck ⑤, 4و).
+            route: AppRoutes.vokabularWort(karte),
             niveau: v.cefrLevel,
             formen: [
               v.principalParts.praesens3sg,

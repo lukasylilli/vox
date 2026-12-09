@@ -156,6 +156,11 @@ class PruefungenHomeScreen extends StatelessWidget {
       color : Color(0xFF00838F),
       deckId: '${standardDeckPraefix}buch:reflexivverben',
     ),
+    (
+      icon  : Icons.call_split_rounded,
+      color : Color(0xFF0277BD),
+      deckId: '${standardDeckPraefix}buch:trennbare_untrennbare_verben',
+    ),
   ];
 }
 

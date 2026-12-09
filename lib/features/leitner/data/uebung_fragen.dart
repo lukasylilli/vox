@@ -15,13 +15,15 @@
 //          nach» ⇒ «die Suche nach»), eine Auswahl wäre keine Frage.
 //          Regel: [uebungenImmerSchreiben].
 //          Schreiben wird GENAU verglichen (Entscheidung 5).
-//          Deck ③: kasus_fragen.dart · Deck ④: reflexiv_fragen.dart.
+//          Deck ③: kasus_fragen.dart · Deck ④: reflexiv_fragen.dart ·
+//          Deck ⑤: trennbar_fragen.dart.
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
 import '../../vokabular/data/wort_familie.dart' show wortartReihe;
 import 'kasus_fragen.dart';
 import 'reflexiv_fragen.dart';
+import 'trennbar_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
 export 'reflexiv_fragen.dart'
@@ -32,6 +34,17 @@ export 'reflexiv_fragen.dart'
         uebungReflMitOhne,
         uebungReflStammformen,
         reflOhne;
+export 'trennbar_fragen.dart'
+    show
+        uebungenTrennbar,
+        uebungTrennArt,
+        uebungTrennSatz,
+        uebungTrennPartizip,
+        uebungTrennZu,
+        uebungTrennGrundverb,
+        uebungTrennStammformen,
+        trennJa,
+        trennNein;
 
 const uebungPraeposition = 'praep_praeposition';
 const uebungKasus = 'praep_kasus';
@@ -55,6 +68,8 @@ const uebungenImmerSchreiben = {
   uebungFamilieLuecke,
   uebungReflPronomen,
   uebungReflKasus,
+  // Deck ⑤ (Lukas 2026-12-08): die abgetrennte Vorsilbe wird getippt.
+  uebungTrennSatz,
 };
 
 /// Die neuen Übungen in Anzeigereihenfolge.
@@ -73,6 +88,12 @@ const uebungenNeu = [
   uebungReflKasus,
   uebungReflMitOhne,
   uebungReflStammformen,
+  uebungTrennArt,
+  uebungTrennSatz,
+  uebungTrennPartizip,
+  uebungTrennZu,
+  uebungTrennGrundverb,
+  uebungTrennStammformen,
 ];
 
 /// Häufige feste Präpositionen — Ablenker für die Auswahl.
@@ -199,6 +220,9 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   if (uebungenReflexiv.contains(uebung)) {
     return reflUebungPasst(uebung, e, byId);
   }
+  if (uebungenTrennbar.contains(uebung)) {
+    return trennUebungPasst(uebung, e, byId);
+  }
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -238,6 +262,9 @@ UebungFrage? uebungFrage(
   }
   if (uebungenReflexiv.contains(uebung)) {
     return reflUebungFrage(uebung, e, byId, schreiben: schreiben, zufall: r);
+  }
+  if (uebungenTrennbar.contains(uebung)) {
+    return trennUebungFrage(uebung, e, byId, schreiben: schreiben, zufall: r);
   }
   final pk = _pk(e)!;
   final id = e['id'] as String;

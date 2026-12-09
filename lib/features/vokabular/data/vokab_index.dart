@@ -153,12 +153,17 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
     if (karte['kasus_karte'] is Map) ...{
       'kasus_karte': karte['kasus_karte'],
       'kasus_saetze': vokabKasusSaetze(karte),
-      'formen3': ?vokabFormen3(karte),
     },
-    // Deck ④ (Lukas 2026-12-08): «wäscht sich · wusch sich · hat sich
-    // gewaschen» — die Übung setzt «sich» selbst ein (reflexiv_fragen.dart).
-    if (karte['kasus_karte'] is! Map &&
-        const {'obligatorisch', 'optional'}.contains(details['reflexiv']))
+    // Deck ⑤ (Lukas 2026-12-09): Vorsilbe + Grundverb für die Übungen
+    // «trennbar?», «Partizip II», «zu-Infinitiv», «Grundverb + Vorsilbe»
+    // (trennbar_fragen.dart) — nur wo die Karte es ausdrücklich sagt.
+    'praefix': ?vokabPraefixEintrag(karte),
+    // Die drei Stammformen: Deck ③ (kasus_karte), Deck ④ («wäscht sich ·
+    // wusch sich · hat sich gewaschen» — die Übung setzt «sich» selbst
+    // ein, reflexiv_fragen.dart) und Deck ⑤ (Verben mit Vorsilbe).
+    if (karte['kasus_karte'] is Map ||
+        const {'obligatorisch', 'optional'}.contains(details['reflexiv']) ||
+        vokabPraefixEintrag(karte) != null)
       'formen3': ?vokabFormen3(karte),
     // Zusammenfassungskarte: Formen/Präpositionen für Liste und Lernkarte;
     // Satzkarte (Deck ③): Satz + Kasusrollen.
@@ -578,6 +583,31 @@ String? vokabPraefixArt(Map<String, dynamic> karte) {
   if (d['trennbar'] == true) return 'trennbar';
   if (d['trennbar'] == false && d['praefix'] is Map) return 'untrennbar';
   return null;
+}
+
+/// Vorsilbe einer Verbkarte für die Übungen von Deck ⑤:
+/// `{praefix, grundverb, art: trennbar|untrennbar, sich?: true}`.
+/// Nur wenn `details.praefix` gesetzt ist, die Art feststeht
+/// ([vokabPraefixArt]) und das Wort wirklich mit der Vorsilbe beginnt —
+/// sonst null (Regel 3: nie raten). Präpositionskarten bekommen es nicht
+/// (ihre Übung ist die Präposition).
+Map<String, dynamic>? vokabPraefixEintrag(Map<String, dynamic> karte) {
+  final art = vokabPraefixArt(karte);
+  if (art == null || karte['praep_karte'] is Map) return null;
+  final d = karte['details'] as Map;
+  final p = d['praefix'];
+  if (p is! Map) return null;
+  final praefix = p['praefix'], grund = p['grundverb'];
+  if (praefix is! String || grund is! String) return null;
+  if (praefix.isEmpty || grund.isEmpty) return null;
+  final wort = '${karte['wort']}'.replaceFirst(RegExp(r'^sich\s+'), '');
+  if (!wort.toLowerCase().startsWith(praefix.toLowerCase())) return null;
+  return {
+    'praefix': praefix,
+    'grundverb': grund,
+    'art': art,
+    if (d['reflexiv'] == 'obligatorisch') 'sich': true,
+  };
 }
 
 /// Wechselvorsilben (Regel 31): je nach Bedeutung trennbar oder untrennbar.

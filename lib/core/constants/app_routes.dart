@@ -142,10 +142,8 @@ class AppRoutes {
 
   // Trennbare / Untrennbare Verben
   static const trennbar        = '/trennbar';
-  static const trennbarQuiz    = '/trennbar/quiz';
   static const trennbarGrammar = '/trennbar/grammar';
 
-  static String trennbarDetail(int id) => '/trennbar/$id';
 
   // Verben mit Präpositionen
   static const verbPraep        = '/verb-praep';

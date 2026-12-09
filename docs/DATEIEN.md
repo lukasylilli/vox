@@ -860,11 +860,10 @@ models/
 #### lib/features/trennbar_verben/ [x] ✅ (2026-07-03)
 ```
 screens/
-  trennbar_list_screen.dart    [x]  — ۱۱۰ فعل با SearchBar + FilterAccordion — route: /trennbar
-  trennbar_detail_screen.dart  [x]  — جزئیات فعل — route: /trennbar/:verbId
-  trennbar_quiz_screen.dart    [x]  — quiz — route: /trennbar/quiz
+  trennbar_list_screen.dart    [x]  — ۱۱۰ ردیف با SearchBar + FilterAccordion؛ از 2026-12-09 (deck ⑤، ۴و) = DeckKartenListe (جمله‌ها، کارت معنی، کارت حرف اضافه) + 🏋 تمرین آزاد + آزمون درس‌ها (`buch:trennbare_untrennbare_verben`) — route: /trennbar
   trennbar_grammar_screen.dart [x]  — گرامر — route: /trennbar/grammar
-controllers/ + models/               — controller، فیلتر، TrennbarVerb model
+controllers/ + models/               — controller، فیلتر، TrennbarVerb model (`karte`/`karten` هر ردیف)
+(2026-12-09: trennbar_detail_screen، trennbar_quiz_screen و prefix_type_badge حذف شدند — جست‌وجو ⇒ صفحه‌ی کارت، Quiz ⇒ آزمون درس‌ها)
 ```
 
 #### lib/features/verb_praep/ [x] ✅ (2026-07-03)

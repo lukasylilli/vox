@@ -72,8 +72,19 @@ List<Eintrag> _praep() {
 
 List<Eintrag> _verben(String datei) => [
       for (final v in _lies(datei) as List)
-        Eintrag(_ohneSich(v['verb_infinitive'] as String), ['verb']),
+        Eintrag(_ohneSich(_kartenWort(v) ?? v['verb_infinitive'] as String),
+            ['verb']),
     ];
+
+/// Hat die Zeile ein Feld `karte` (Deck ④/⑤), zählt das Wort dieser Karte —
+/// so passen auch Doppelverben («übersetzen_trennbar» ⇒ «übersetzen»).
+String? _kartenWort(Map v) {
+  final k = v['karte'];
+  if (k is! String) return null;
+  final f = File('assets/vocab/${k.substring(0, k.indexOf('_'))}/$k.json');
+  if (!f.existsSync()) return null;
+  return (jsonDecode(f.readAsStringSync()) as Map)['wort'] as String?;
+}
 
 List<Eintrag> _modal() => [
       for (final v in (_lies('modalverben_data') as Map)['verbs'] as List)

@@ -76,6 +76,8 @@ class TrennbarVerb {
     required this.exampleEn,
     required this.note,
     this.noteEn = '',
+    this.karte,
+    this.karten = const [],
   });
 
   factory TrennbarVerb.fromJson(Map<String, dynamic> j) => TrennbarVerb(
@@ -99,6 +101,10 @@ class TrennbarVerb {
         exampleEn     : j['example_en']      as String,
         note          : (j['note'] as String?) ?? '',
         noteEn        : (j['note_en'] as String?) ?? '',
+        karte         : j['karte'] as String?,
+        karten        : [
+          for (final k in (j['karten'] as List?) ?? const []) k as String,
+        ],
       );
 
   final int                    id;
@@ -120,4 +126,14 @@ class TrennbarVerb {
   final String                 exampleEn;
   final String                 note;   // FA-Hinweis
   final String                 noteEn; // EN-Hinweis (فاز L: nur EINE Sprache wird gezeigt)
+
+  /// Wortschatz 4و (Lukas 2026-12-09): id der Wortkarte dieser Zeile (die
+  /// Bedeutung des Decks; bei Doppelverben die Karte DIESER Zeile —
+  /// ausdrücklich in den Daten, nie geraten).
+  final String?                karte;
+
+  /// Alle Karten der Zeile in Deck-Reihenfolge: Satzkarten, die Wortkarte,
+  /// die Präpositionskarte — genau wie im Buch «Trennbare und untrennbare
+  /// Verben».
+  final List<String>           karten;
 }

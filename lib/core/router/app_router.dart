@@ -79,11 +79,7 @@ import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart
 import '../../features/reflexiv_verben/screens/reflexiv_list_screen.dart';
 import '../../features/reflexiv_verben/screens/reflexiv_grammar_screen.dart';
 import '../../features/trennbar_verben/screens/trennbar_list_screen.dart';
-import '../../features/trennbar_verben/screens/trennbar_detail_screen.dart';
-import '../../features/trennbar_verben/screens/trennbar_quiz_screen.dart';
 import '../../features/trennbar_verben/screens/trennbar_grammar_screen.dart';
-import '../../features/trennbar_verben/models/trennbar_verb.dart';
-import '../../features/trennbar_verben/controllers/trennbar_controller.dart';
 import '../../features/verb_praep/screens/verb_praep_list_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_grammar_screen.dart';
 import '../../features/unregelm_verben/screens/unregelm_list_screen.dart';
@@ -582,29 +578,8 @@ final appRouter = GoRouter(
           path   : 'grammar',
           builder: (ctx, _) => const TrennbarGrammarScreen(),
         ),
-        GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final verbs = state.extra as List<TrennbarVerb>?;
-            if (verbs != null && verbs.isNotEmpty) {
-              return TrennbarQuizScreen(verbs: verbs);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) => ref.watch(trennbarVerbenProvider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => TrennbarQuizScreen(verbs: list),
-              ),
-            );
-          },
-        ),
-        GoRoute(
-          path   : ':verbId',
-          builder: (ctx, state) {
-            final id = int.parse(state.pathParameters['verbId']!);
-            return TrennbarDetailScreen(verbId: id);
-          },
-        ),
+        // Lukas 2026-12-09 (Deck ⑤, 4و): das alte Quiz ist ersetzt durch die
+        // Prüfung nach Lektionen, die Detailseite durch die Wortkarte.
       ],
     ),
 
