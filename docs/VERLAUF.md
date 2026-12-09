@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-09 (deck ⑥ — (الف) دور ۷)** — Lukas: «ادامه بده». +۲۳ کارت با Duden: wiedersehen، zurücknehmen ×5، zurückrufen ×4، zusammenziehen ×5، aufwachsen ×2، ausschlafen ×2، aussterben، einsteigen ×3. اصلاح: wortnetz سه کارت دورهای قبل (eintragen_3، gießen، gießen_2) به کارت‌های چندمعنایی (einbringen_4، Kaffee، Pflanze) اشاره داشت ⇒ با کارت‌های تک‌معنایی عوض شد؛ از این دور هر wortnetz پیش از ورود هم برای وجود و هم برای تک‌معنایی بودن بررسی می‌شود. آرشیو: ۲۹٬۷۳۳ کارت.
 - **2026-12-09 (deck ⑥ — (الف) دور ۶)** — Lukas: «ادامه بده». +۱۹ کارت با Duden: unternehmen ×3، verbringen ×2، verschieben ×3، verschwinden ×2، versinken ×2، vertreten ×4، vorschreiben ×2، widerrufen. آرشیو: ۲۹٬۷۱۰ کارت.
 - **2026-12-09 (deck ⑥ — (الف) دور ۵)** — Lukas: «ادامه بده». +۱۸ کارت با Duden: können ×2، müssen ×2، übernehmen ×5، übersehen ×4، überweisen ×3، umsteigen ×2. آرشیو: ۲۹٬۶۹۱ کارت.
 - **2026-12-09 (deck ⑥ — (الف) دور ۴)** — Lukas: «ادامه بده». +۲۰ کارت با Duden: kommen ×18، mitnehmen ×2. آرشیو: ۲۹٬۶۷۳ کارت.

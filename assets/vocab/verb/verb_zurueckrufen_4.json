@@ -1,0 +1,193 @@
+{
+  "schema": "3.0",
+  "id": "verb_zurueckrufen_4",
+  "wort": "zurückrufen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به کسی که زنگ زده) دوباره زنگ زدن، تماس گرفتن"
+    ],
+    "en": [
+      "to call back",
+      "to ring back"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Kommunikation",
+    "Arbeit"
+  ],
+  "ipa": "t͡suˈʁʏkˌʁuːfn̩",
+  "anmerkung": "mit Akkusativ (jemanden zurückrufen) umgangssprachlich",
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Kann ich später zurückrufen?",
+      "uebersetzung": {
+        "fa": "می‌توانم بعداً زنگ بزنم؟",
+        "en": "Can I call back later?"
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Ärztin hat mich zurückgerufen, nachdem sie die Laborwerte bekommen hatte.",
+      "uebersetzung": {
+        "fa": "پزشک بعد از گرفتن جواب آزمایش با من تماس گرفت.",
+        "en": "The doctor called me back after she had got the lab results."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich rufe dich gleich zurück.",
+      "uebersetzung": {
+        "fa": "الان با تو تماس می‌گیرم.",
+        "en": "I'll call you back right away."
+      },
+      "quelle": "unregelm_verben",
+      "kasus_rollen": {
+        "akkusativ": [
+          "dich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "zurück (به عقب) + rufen (صدا زدن)",
+    "en": "zurück (back) + rufen (to call)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "zurückrufen",
+      "praeteritum": "rief zurück",
+      "partizip2": "zurückgerufen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "rufe zurück",
+        "du": "rufst zurück",
+        "er_sie_es": "ruft zurück",
+        "wir": "rufen zurück",
+        "ihr": "ruft zurück",
+        "sie_Sie": "rufen zurück"
+      },
+      "praeteritum": {
+        "ich": "rief zurück",
+        "du": "riefst zurück",
+        "er_sie_es": "rief zurück",
+        "wir": "riefen zurück",
+        "ihr": "rieft zurück",
+        "sie_Sie": "riefen zurück"
+      },
+      "konjunktiv1": {
+        "ich": "rufe zurück",
+        "du": "rufest zurück",
+        "er_sie_es": "rufe zurück",
+        "wir": "rufen zurück",
+        "ihr": "rufet zurück",
+        "sie_Sie": "rufen zurück"
+      },
+      "konjunktiv2": {
+        "ich": "riefe zurück",
+        "du": "riefest zurück",
+        "er_sie_es": "riefe zurück",
+        "wir": "riefen zurück",
+        "ihr": "riefet zurück",
+        "sie_Sie": "riefen zurück"
+      },
+      "imperativ": {
+        "du": "Ruf zurück!",
+        "ihr": "Ruft zurück!",
+        "Sie": "Rufen Sie zurück!"
+      }
+    },
+    "partizip1": "zurückrufend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "zurück",
+      "grundverb": "rufen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "u-ie-u",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Telefon",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تلفن",
+          "en": "telephone"
+        },
+        "id_ref": "nomen_telefon"
+      },
+      {
+        "wort": "der Anruf",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تماس تلفنی",
+          "en": "phone call"
+        },
+        "id_ref": "nomen_anruf"
+      },
+      {
+        "wort": "das Handy",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تلفن همراه",
+          "en": "mobile phone"
+        },
+        "id_ref": "nomen_handy"
+      },
+      {
+        "wort": "der Termin",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "قرار، وقت ملاقات",
+          "en": "appointment"
+        },
+        "id_ref": "nomen_termin"
+      },
+      {
+        "wort": "der Kollege",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "همکار",
+          "en": "colleague"
+        },
+        "id_ref": "nomen_kollege"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
