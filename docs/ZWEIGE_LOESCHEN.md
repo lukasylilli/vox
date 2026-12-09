@@ -1,0 +1,63 @@
+# شاخه‌های آماده‌ی پاک کردن (vox)
+
+**وضعیت (2026-12-09):** هر شاخه‌ی این فهرست کامل داخل `main` است (بررسی با GitHub compare: «behind» یا «identical»، `ahead_by = 0`) ⇒ پاک کردنش هیچ کاری را گم نمی‌کند.
+
+**چرا Claude پاکشان نمی‌کند:** محیط Claude اجازه‌ی پاک کردن یا تغییر نام شاخه در GitHub را نمی‌دهد (خطای 403). پاک کردن با Lukas است: github.com/lukasylilli/vox/branches ⇒ سطل زباله کنار هر شاخه (به `main` دست نزن).
+
+**از 2026-12-09:** شاخه‌های موقتی که Claude می‌سازد با پیشوند `temp/` نام‌گذاری می‌شوند (مثلاً `temp/deck6-code`) ⇒ هر شاخه‌ی `temp/…` بعد از نشستن روی main برای پاک کردن است. Claude بعد از هر ادغام شاخه را به این فهرست اضافه می‌کند. وقتی Lukas شاخه‌ها را پاک کرد، فهرست خالی می‌شود.
+
+## فهرست (53 شاخه)
+
+- `audit/paket-8-v5`
+- `buchdeck-mutter`
+- `deck3-dativ`
+- `deck3-duden-rest`
+- `deck4-code`
+- `deck4-lehre`
+- `deck4-saetze`
+- `deck5-code`
+- `deck5-saetze`
+- `deck5-spezial`
+- `deck-modus-erben`
+- `fall4-pl-kennung`
+- `filter-mehrdeutig`
+- `filter-zusammenfassung`
+- `fix/limit-nacheinander`
+- `fix/sich-sich`
+- `fix/wortliste`
+- `fix-limit-ziffern`
+- `freie-uebung`
+- `g8-globale-suche`
+- `homograph-bis-19`
+- `l5f-klick-wort`
+- `leitner-mischen-limit`
+- `lukas/wiederholung-limit`
+- `mutter-nominalisierung`
+- `mutterkarte-stufe1`
+- `mutterkarte-stufe2`
+- `mutterkarte-stufe3`
+- `niveau-nacheinander`
+- `praefix-gruppen`
+- `profil-seite`
+- `symbol-beide-genera`
+- `uebung-hinweis`
+- `uebung-luecke`
+- `uebung-tippen`
+- `vier-faelle/m1-m2`
+- `vier-faelle/m3-prompt`
+- `vier-faelle/m5-fall4`
+- `vier-faelle/m6-werkzeug`
+- `wechselpraefix-mutter`
+- `wortindex-stuecke`
+- `wortschatz-deck2`
+- `wortschatz-schritt3-prompt`
+- `wortschatz-schritt3b-ausdruck`
+- `wortschatz-schritt4-inventar`
+- `wortschatz-schritt4b-praep-link`
+- `wortschatz-schritt4b-weitere-beispiele`
+- `x2-leitner-daten`
+- `x3-deck-auswahl`
+- `x4-deck-baum`
+- `x4b-standard-decks`
+- `x4c-deck-mehrdeutig`
+- `zusammenfassung`
