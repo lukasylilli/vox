@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "verb_koennen",
+  "wort": "können",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "توانستن",
+      "امکان داشتن، ممکن بودن",
+      "اجازه داشتن"
+    ],
+    "en": [
+      "can",
+      "to be able to",
+      "may (possibility, permission)"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Alltag",
+    "Grammatik"
+  ],
+  "ipa": "ˈkœnən",
+  "anmerkung": "Modalverb mit Infinitiv; Perfekt: hat … können (Ersatzinfinitiv)",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Ich kann heute nicht kommen.",
+      "uebersetzung": {
+        "fa": "امروز نمی‌توانم بیایم.",
+        "en": "I can't come today."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Das Paket kann verloren gegangen sein, weil es schon seit zwei Wochen unterwegs ist.",
+      "uebersetzung": {
+        "fa": "ممکن است بسته گم شده باشد، چون دو هفته است در راه است.",
+        "en": "The parcel may have got lost because it has been on its way for two weeks."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Kannst du Deutsch sprechen?",
+      "uebersetzung": {
+        "fa": "آلمانی صحبت می‌کنی؟",
+        "en": "Can you speak German?"
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "پرکاربردترین Modalverb. در جمله با مصدر: Partizip II = können (نه gekonnt).",
+        "en": "The most common modal verb. In a double-infinitive construction: participle = können (not gekonnt)."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": true,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "können",
+      "praeteritum": "konnte",
+      "partizip2": "gekonnt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "kann",
+        "du": "kannst",
+        "er_sie_es": "kann",
+        "wir": "können",
+        "ihr": "könnt",
+        "sie_Sie": "können"
+      },
+      "praeteritum": {
+        "ich": "konnte",
+        "du": "konntest",
+        "er_sie_es": "konnte",
+        "wir": "konnten",
+        "ihr": "konntet",
+        "sie_Sie": "konnten"
+      },
+      "konjunktiv1": {
+        "ich": "könne",
+        "du": "könnest",
+        "er_sie_es": "könne",
+        "wir": "können",
+        "ihr": "könnet",
+        "sie_Sie": "können"
+      },
+      "konjunktiv2": {
+        "ich": "könnte",
+        "du": "könntest",
+        "er_sie_es": "könnte",
+        "wir": "könnten",
+        "ihr": "könntet",
+        "sie_Sie": "könnten"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "könnend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "unregelmaessig",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "dürfen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "اجازه داشتن",
+          "en": "may, to be allowed"
+        },
+        "id_ref": "verb_duerfen"
+      },
+      {
+        "wort": "möglich",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "ممکن",
+          "en": "possible"
+        },
+        "id_ref": "adjektiv_moeglich"
+      },
+      {
+        "wort": "fähig",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "توانا",
+          "en": "capable"
+        },
+        "id_ref": "adjektiv_faehig"
+      },
+      {
+        "wort": "wollen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خواستن",
+          "en": "to want"
+        },
+        "id_ref": "verb_wollen"
+      },
+      {
+        "wort": "mögen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دوست داشتن",
+          "en": "to like"
+        },
+        "id_ref": "verb_moegen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

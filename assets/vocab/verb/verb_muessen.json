@@ -1,0 +1,185 @@
+{
+  "schema": "3.0",
+  "id": "verb_muessen",
+  "wort": "müssen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "باید، مجبور بودن",
+      "(به احتمال زیاد) باید (این‌طور باشد)"
+    ],
+    "en": [
+      "must",
+      "to have to"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Alltag",
+    "Grammatik"
+  ],
+  "ipa": "ˈmʏsn̩",
+  "anmerkung": "Modalverb mit Infinitiv; Perfekt: hat … müssen (Ersatzinfinitiv); norddeutsch verneint auch = nicht dürfen",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Ich muss jetzt gehen.",
+      "uebersetzung": {
+        "fa": "الان باید بروم.",
+        "en": "I have to go now."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Er muss jeden Moment kommen, weil sein Zug schon vor zehn Minuten angekommen ist.",
+      "uebersetzung": {
+        "fa": "او باید هر لحظه برسد، چون قطارش ده دقیقه پیش رسیده است.",
+        "en": "He must be arriving any moment because his train arrived ten minutes ago."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich muss morgen früh aufstehen.",
+      "uebersetzung": {
+        "fa": "فردا باید زود بیدار شوم.",
+        "en": "I have to get up early tomorrow."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "Modalverb. در جمله با مصدر: Partizip II = müssen (نه gemusst).",
+        "en": "Modal verb. In a double-infinitive construction: participle = müssen (not gemusst)."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": true,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "müssen",
+      "praeteritum": "musste",
+      "partizip2": "gemusst"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "muss",
+        "du": "musst",
+        "er_sie_es": "muss",
+        "wir": "müssen",
+        "ihr": "müsst",
+        "sie_Sie": "müssen"
+      },
+      "praeteritum": {
+        "ich": "musste",
+        "du": "musstest",
+        "er_sie_es": "musste",
+        "wir": "mussten",
+        "ihr": "musstet",
+        "sie_Sie": "mussten"
+      },
+      "konjunktiv1": {
+        "ich": "müsse",
+        "du": "müssest",
+        "er_sie_es": "müsse",
+        "wir": "müssen",
+        "ihr": "müsset",
+        "sie_Sie": "müssen"
+      },
+      "konjunktiv2": {
+        "ich": "müsste",
+        "du": "müsstest",
+        "er_sie_es": "müsste",
+        "wir": "müssten",
+        "ihr": "müsstet",
+        "sie_Sie": "müssten"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "müssend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "unregelmaessig",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "sollen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "باید (توصیه، دستور دیگری)",
+          "en": "should"
+        },
+        "id_ref": "verb_sollen"
+      },
+      {
+        "wort": "dürfen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "اجازه داشتن",
+          "en": "may, to be allowed"
+        },
+        "id_ref": "verb_duerfen"
+      },
+      {
+        "wort": "nötig",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "لازم",
+          "en": "necessary"
+        },
+        "id_ref": "adjektiv_noetig"
+      },
+      {
+        "wort": "notwendig",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ضروری",
+          "en": "necessary"
+        },
+        "id_ref": "adjektiv_notwendig"
+      },
+      {
+        "wort": "wollen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خواستن",
+          "en": "to want"
+        },
+        "id_ref": "verb_wollen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

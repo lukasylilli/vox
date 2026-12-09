@@ -1,0 +1,197 @@
+{
+  "schema": "3.0",
+  "id": "verb_uebernehmen",
+  "wort": "übernehmen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تحویل گرفتن",
+      "(کسب‌وکار، کاری را) به دست گرفتن، (مسئولیت یا هزینه را) برعهده گرفتن"
+    ],
+    "en": [
+      "to take over",
+      "to take on (a task, responsibility, costs)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit",
+    "Wirtschaft"
+  ],
+  "ipa": "yːbɐˈneːmən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich übernehme die Kosten.",
+      "uebersetzung": {
+        "fa": "هزینه‌ها را من برعهده می‌گیرم.",
+        "en": "I'll cover the costs."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Kosten"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Als ihr Vater krank wurde, hat sie das Geschäft übernommen.",
+      "uebersetzung": {
+        "fa": "وقتی پدرش بیمار شد، او کسب‌وکار را به دست گرفت.",
+        "en": "When her father fell ill, she took over the business."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Geschäft"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Er hat die Leitung des Projekts übernommen.",
+      "uebersetzung": {
+        "fa": "او مدیریت پروژه را برعهده گرفت.",
+        "en": "He took over the management of the project."
+      },
+      "quelle": "unregelm_verben",
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Leitung des Projekts"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "über- (از روی، به سمت خود) + nehmen (گرفتن)",
+    "en": "über- (over) + nehmen (to take)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "übernehmen",
+      "praeteritum": "übernahm",
+      "partizip2": "übernommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "übernehme",
+        "du": "übernimmst",
+        "er_sie_es": "übernimmt",
+        "wir": "übernehmen",
+        "ihr": "übernehmt",
+        "sie_Sie": "übernehmen"
+      },
+      "praeteritum": {
+        "ich": "übernahm",
+        "du": "übernahmst",
+        "er_sie_es": "übernahm",
+        "wir": "übernahmen",
+        "ihr": "übernahmt",
+        "sie_Sie": "übernahmen"
+      },
+      "konjunktiv1": {
+        "ich": "übernehme",
+        "du": "übernehmest",
+        "er_sie_es": "übernehme",
+        "wir": "übernehmen",
+        "ihr": "übernehmet",
+        "sie_Sie": "übernehmen"
+      },
+      "konjunktiv2": {
+        "ich": "übernähme",
+        "du": "übernähmest",
+        "er_sie_es": "übernähme",
+        "wir": "übernähmen",
+        "ihr": "übernähmet",
+        "sie_Sie": "übernähmen"
+      },
+      "imperativ": {
+        "du": "Übernimm!",
+        "ihr": "Übernehmt!",
+        "Sie": "Übernehmen Sie!"
+      }
+    },
+    "partizip1": "übernehmend",
+    "nominalisierung": "die Übernahme",
+    "praefix": {
+      "praefix": "über",
+      "grundverb": "nehmen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Firma",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شرکت",
+          "en": "company"
+        },
+        "id_ref": "nomen_firma"
+      },
+      {
+        "wort": "das Projekt",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پروژه",
+          "en": "project"
+        },
+        "id_ref": "nomen_projekt"
+      },
+      {
+        "wort": "der Nachfolger",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "جانشین",
+          "en": "successor"
+        },
+        "id_ref": "nomen_nachfolger"
+      },
+      {
+        "wort": "der Mitarbeiter",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کارمند، همکار",
+          "en": "employee"
+        },
+        "id_ref": "nomen_mitarbeiter"
+      },
+      {
+        "wort": "fähig",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "توانا",
+          "en": "capable"
+        },
+        "id_ref": "adjektiv_faehig"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-09 (deck ⑥ — (الف) دور ۵)** — Lukas: «ادامه بده». +۱۸ کارت با Duden: können ×2، müssen ×2، übernehmen ×5، übersehen ×4، überweisen ×3، umsteigen ×2. آرشیو: ۲۹٬۶۹۱ کارت.
 - **2026-12-09 (deck ⑥ — (الف) دور ۴)** — Lukas: «ادامه بده». +۲۰ کارت با Duden: kommen ×18، mitnehmen ×2. آرشیو: ۲۹٬۶۷۳ کارت.
 - **2026-12-09 (deck ⑥ — (الف) دور ۳)** — Lukas: «ادامه بده». +۲۲ کارت با Duden: gießen ×4، kaputtgehen ×2، kennen ×4، haben ×12. آرشیو: ۲۹٬۶۵۳ کارت.
 - **2026-12-09 (deck ⑥ — (الف) دور ۲)** — Lukas: «ادامه بده». +۲۰ کارت با Duden: fernsehen، fliegen ×12، genießen ×3، gewinnen ×4. آرشیو: ۲۹٬۶۳۱ کارت.

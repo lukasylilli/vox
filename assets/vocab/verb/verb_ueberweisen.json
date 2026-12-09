@@ -1,0 +1,210 @@
+{
+  "schema": "3.0",
+  "id": "verb_ueberweisen",
+  "wort": "überweisen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(پول را به حسابی) واریز کردن، انتقال دادن"
+    ],
+    "en": [
+      "to transfer (money)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Wirtschaft",
+    "Alltag"
+  ],
+  "ipa": "yːbɐˈvaɪ̯zn̩",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich überweise die Miete am Monatsanfang.",
+      "uebersetzung": {
+        "fa": "اجاره را اول ماه واریز می‌کنم.",
+        "en": "I transfer the rent at the beginning of the month."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Miete"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Bitte überweisen Sie den Betrag innerhalb von zwei Wochen, damit keine Mahngebühren entstehen.",
+      "uebersetzung": {
+        "fa": "لطفاً مبلغ را ظرف دو هفته واریز کنید تا جریمه‌ی دیرکرد نخورد.",
+        "en": "Please transfer the amount within two weeks so that no reminder fees are incurred."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Betrag"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich überweise das Geld heute.",
+      "uebersetzung": {
+        "fa": "امروز پول را انتقال می‌دهم.",
+        "en": "I'm transferring the money today."
+      },
+      "quelle": "unregelm_verben",
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Geld"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "über- (به آن سو) + weisen (نشان دادن، فرستادن)",
+    "en": "über- (across) + weisen (to point, to direct)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas auf + Akk überweisen",
+        "bedeutung": "einem Konto gutschreiben lassen",
+        "beispiel": "Das Geld wird auf Ihr Konto überwiesen.",
+        "uebersetzung": {
+          "fa": "پول به حساب شما واریز می‌شود.",
+          "en": "The money will be transferred to your account."
+        },
+        "frage_sache": "worauf",
+        "frage_person": null,
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "überweisen",
+      "praeteritum": "überwies",
+      "partizip2": "überwiesen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "überweise",
+        "du": "überweist",
+        "er_sie_es": "überweist",
+        "wir": "überweisen",
+        "ihr": "überweist",
+        "sie_Sie": "überweisen"
+      },
+      "praeteritum": {
+        "ich": "überwies",
+        "du": "überwiesest",
+        "er_sie_es": "überwies",
+        "wir": "überwiesen",
+        "ihr": "überwiest",
+        "sie_Sie": "überwiesen"
+      },
+      "konjunktiv1": {
+        "ich": "überweise",
+        "du": "überweisest",
+        "er_sie_es": "überweise",
+        "wir": "überweisen",
+        "ihr": "überweiset",
+        "sie_Sie": "überweisen"
+      },
+      "konjunktiv2": {
+        "ich": "überwiese",
+        "du": "überwiesest",
+        "er_sie_es": "überwiese",
+        "wir": "überwiesen",
+        "ihr": "überwieset",
+        "sie_Sie": "überwiesen"
+      },
+      "imperativ": {
+        "du": "Überweise!",
+        "ihr": "Überweist!",
+        "Sie": "Überweisen Sie!"
+      }
+    },
+    "partizip1": "überweisend",
+    "nominalisierung": "die Überweisung",
+    "praefix": {
+      "praefix": "über",
+      "grundverb": "weisen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Konto",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "حساب بانکی",
+          "en": "account"
+        },
+        "id_ref": "nomen_konto"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "bezahlen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پرداخت کردن",
+          "en": "to pay"
+        },
+        "id_ref": "verb_bezahlen"
+      },
+      {
+        "wort": "das Einkommen",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "درآمد",
+          "en": "income"
+        },
+        "id_ref": "nomen_einkommen"
+      },
+      {
+        "wort": "das Formular",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فرم",
+          "en": "form"
+        },
+        "id_ref": "nomen_formular"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
