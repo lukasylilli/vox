@@ -78,6 +78,7 @@ class TrennbarVerb {
     this.noteEn = '',
     this.karte,
     this.karten = const [],
+    this.trennbar,
   });
 
   factory TrennbarVerb.fromJson(Map<String, dynamic> j) => TrennbarVerb(
@@ -105,6 +106,7 @@ class TrennbarVerb {
         karten        : [
           for (final k in (j['karten'] as List?) ?? const []) k as String,
         ],
+        trennbar      : j['trennbar'] as bool?,
       );
 
   final int                    id;
@@ -136,4 +138,9 @@ class TrennbarVerb {
   /// die Präpositionskarte — genau wie im Buch «Trennbare und untrennbare
   /// Verben».
   final List<String>           karten;
+
+  /// Lukas 2026-12-09 (آموزش ویژه): trennt sich die Wortkarte DIESER Zeile?
+  /// Aus `details.trennbar` der Karte (bei Wechselpräfixen je Bedeutung).
+  /// null ⇒ kein Etikett.
+  final bool?                  trennbar;
 }

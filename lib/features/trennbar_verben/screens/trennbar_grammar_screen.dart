@@ -29,6 +29,32 @@ class TrennbarGrammarScreen extends ConsumerWidget {
         data   : (g) => ListView(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 40),
           children: [
+            // ── آموزش ویژه (Lukas 2026-12-09, Deck ⑤ 4و) — ganz oben ─────
+            for (final l in ((g['spezial_lektionen'] as List?) ?? const [])
+                .cast<Map<String, dynamic>>()) ...[
+              _GrammarCard(
+                key  : ValueKey(l['section_id']),
+                icon : Icons.star_rounded,
+                title: _loc(context, l, 'title'),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    _RuleContent(l),
+                    if (_loc(context, l, 'important_note').isNotEmpty) ...[
+                      const SizedBox(height: 10),
+                      _NoteBox(_loc(context, l, 'important_note')),
+                    ],
+                    if (l['quiz'] is List) ...[
+                      const SizedBox(height: 14),
+                      _MiniQuiz(
+                          (l['quiz'] as List).cast<Map<String, dynamic>>()),
+                    ],
+                  ],
+                ),
+              ),
+              const SizedBox(height: AppSizes.sm),
+            ],
+
             // ── Overview card ──────────────────────────────────────────────
             _GrammarCard(
               icon : Icons.call_split_rounded,
@@ -378,7 +404,10 @@ class _TypedPrefixCell extends StatelessWidget {
 
 class _GrammarCard extends StatelessWidget {
   const _GrammarCard(
-      {required this.icon, required this.title, required this.child});
+      {super.key,
+      required this.icon,
+      required this.title,
+      required this.child});
   final IconData icon;
   final String   title;
   final Widget   child;
@@ -493,6 +522,94 @@ class _ExRow extends StatelessWidget {
             Text(transl,
                 style: TextStyle(
                     fontSize: 12, color: cs.onSurfaceVariant)),
+        ],
+      ),
+    );
+  }
+}
+
+// ─── Mini-Quiz der آموزش ویژه ۱ ──────────────────────────────────────────────
+
+/// «جدا می‌شود یا نه؟» — je Verb zwei Knöpfe; nach der Antwort ✓/✗ und die
+/// Erklärung aus den Daten. Kein Fortschritt (dafür gibt es die Übung
+/// trenn_art im Leitner).
+class _MiniQuiz extends StatefulWidget {
+  const _MiniQuiz(this.fragen);
+  final List<Map<String, dynamic>> fragen;
+
+  @override
+  State<_MiniQuiz> createState() => _MiniQuizState();
+}
+
+class _MiniQuizState extends State<_MiniQuiz> {
+  final _antwort = <int, String>{};
+
+  @override
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    final richtig = [
+      for (final e in _antwort.entries)
+        if (widget.fragen[e.key]['antwort'] == e.value) e.key,
+    ].length;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(AppL10n.t(context, 'trenn_quiz_titel'),
+            style: Theme.of(context)
+                .textTheme
+                .titleSmall
+                ?.copyWith(fontWeight: FontWeight.w700)),
+        const SizedBox(height: 6),
+        for (var i = 0; i < widget.fragen.length; i++)
+          _frage(context, cs, i, widget.fragen[i]),
+        if (_antwort.length == widget.fragen.length)
+          Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Text(
+              AppL10n.t(context, 'trenn_quiz_ergebnis')
+                  .replaceAll('{n}', '$richtig')
+                  .replaceAll('{m}', '${widget.fragen.length}'),
+              key: const ValueKey('trenn_quiz_ergebnis'),
+              style: TextStyle(fontWeight: FontWeight.w700, color: cs.primary),
+            ),
+          ),
+      ],
+    );
+  }
+
+  Widget _frage(BuildContext context, ColorScheme cs, int i,
+      Map<String, dynamic> f) {
+    final gewaehlt = _antwort[i];
+    final ok = gewaehlt == f['antwort'];
+    Widget knopf(String wert, String key) => Padding(
+          padding: const EdgeInsetsDirectional.only(end: 6),
+          child: ChoiceChip(
+            key: ValueKey('trenn_quiz_${i}_$wert'),
+            label: Text(AppL10n.t(context, key)),
+            selected: gewaehlt == wert,
+            onSelected: gewaehlt != null
+                ? null
+                : (_) => setState(() => _antwort[i] = wert),
+          ),
+        );
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          DeutschText('${f['de']}',
+              style: const TextStyle(fontWeight: FontWeight.w600)),
+          const SizedBox(height: 4),
+          Wrap(children: [
+            knopf('trennbar', 'trenn_quiz_ja'),
+            knopf('untrennbar', 'trenn_quiz_nein'),
+          ]),
+          if (gewaehlt != null)
+            Text('${ok ? '✓' : '✗'} ${AppL10n.isFa(context) ? f['fa'] : (f['en'] ?? f['fa'])}',
+                style: TextStyle(
+                    fontSize: 12,
+                    height: 1.6,
+                    color: ok ? cs.primary : cs.error)),
         ],
       ),
     );

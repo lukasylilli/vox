@@ -257,6 +257,32 @@ void main() {
       }
     });
 
+    // Lukas 2026-12-09 (آموزش ویژه): Etikett je Zeile = details.trennbar
+    // der Wortkarte; Mini-Quiz stimmt mit den Deck-Karten überein.
+    test('Etikett trennbar = Wortkarte; آموزش ویژه + Mini-Quiz stimmen', () {
+      final trennt = <String, bool>{};
+      for (final z in deck) {
+        final k = karte(z['karte'] as String)!;
+        expect(z['trennbar'], (k['details'] as Map)['trennbar'],
+            reason: z['karte']);
+        trennt['${k['wort']}'] = z['trennbar'] as bool;
+      }
+      final g = jsonDecode(File('assets/data/trennbar_grammar.json')
+          .readAsStringSync()) as Map<String, dynamic>;
+      final l = (g['spezial_lektionen'] as List).cast<Map<String, dynamic>>();
+      expect([for (final x in l) x['section_id']],
+          ['spezial_welche_praefixe', 'spezial_doppelverben']);
+      final quiz = (l.first['quiz'] as List).cast<Map<String, dynamic>>();
+      expect(quiz.length, greaterThanOrEqualTo(8));
+      for (final q in quiz) {
+        expect(trennt.containsKey(q['de']), isTrue, reason: q['de']);
+        expect(q['antwort'], trennt[q['de']]! ? trennJa : trennNein,
+            reason: q['de']);
+        expect(q['fa'], isNotEmpty);
+        expect(q['en'], isNotEmpty);
+      }
+    });
+
     test('Übungen: jede Deck-Karte mit Vorsilbe hat trenn_art; trenn_satz '
         'für die meisten trennbaren', () {
       final byId = <String, Map<String, dynamic>>{};

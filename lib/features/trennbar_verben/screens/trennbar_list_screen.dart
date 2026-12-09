@@ -199,8 +199,30 @@ class _TrennbarListScreenState extends ConsumerState<TrennbarListScreen> {
 
                 // Prinzip 9 (wie Deck ③/④): Zeilen wie in «Alle Wörter» —
                 // Satzkarten, Mutterkarte, Wortkarte, Präpositionskarte.
+                // Lukas 2026-12-09: Etikett «جداشدنی / جدانشدنی» an der
+                // Wortkarte jeder Zeile und oben der Weg zur آموزش ویژه.
+                final ja = AppL10n.t(context, 'trenn_etikett_ja');
+                final nein = AppL10n.t(context, 'trenn_etikett_nein');
                 return DeckKartenListe(
                   kartenIds: [for (final v in list) ...v.karten],
+                  etiketten: {
+                    for (final v in list)
+                      if (v.karte case final k?)
+                        if (v.trennbar case final t?) k: t ? ja : nein,
+                  },
+                  kopf: Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 4, 12, 8),
+                    child: Card(
+                      key: const ValueKey('trenn_lehre_kopf'),
+                      margin: EdgeInsets.zero,
+                      child: ListTile(
+                        leading: const Icon(Icons.star_rounded),
+                        title: Text(AppL10n.t(context, 'trenn_lehre_kopf')),
+                        trailing: const Icon(Icons.chevron_right_rounded),
+                        onTap: () => context.push(AppRoutes.trennbarGrammar),
+                      ),
+                    ),
+                  ),
                 );
               },
             ),
