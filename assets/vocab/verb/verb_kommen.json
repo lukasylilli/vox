@@ -1,0 +1,194 @@
+{
+  "schema": "3.0",
+  "id": "verb_kommen",
+  "wort": "kommen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "آمدن",
+      "(به جایی) رسیدن",
+      "(به دیدن کسی یا به جلسه‌ای) آمدن"
+    ],
+    "en": [
+      "to come",
+      "to arrive",
+      "to come (to visit, to attend)"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈkɔmən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Der Bus kommt in fünf Minuten.",
+      "uebersetzung": {
+        "fa": "اتوبوس پنج دقیقه‌ی دیگر می‌آید.",
+        "en": "The bus is coming in five minutes."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Ich weiß noch nicht, ob ich morgen zu deiner Party kommen kann.",
+      "uebersetzung": {
+        "fa": "هنوز نمی‌دانم فردا می‌توانم به مهمانی‌ات بیایم یا نه.",
+        "en": "I don't know yet whether I can come to your party tomorrow."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Kommst du heute Abend?",
+      "uebersetzung": {
+        "fa": "امشب می‌آیی؟",
+        "en": "Are you coming tonight?"
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "sein (حرکت).",
+        "en": "sein (movement)."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "gehen",
+      "uebersetzung": {
+        "fa": "رفتن",
+        "en": "to go"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "kommen",
+      "praeteritum": "kam",
+      "partizip2": "gekommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "komme",
+        "du": "kommst",
+        "er_sie_es": "kommt",
+        "wir": "kommen",
+        "ihr": "kommt",
+        "sie_Sie": "kommen"
+      },
+      "praeteritum": {
+        "ich": "kam",
+        "du": "kamst",
+        "er_sie_es": "kam",
+        "wir": "kamen",
+        "ihr": "kamt",
+        "sie_Sie": "kamen"
+      },
+      "konjunktiv1": {
+        "ich": "komme",
+        "du": "kommest",
+        "er_sie_es": "komme",
+        "wir": "kommen",
+        "ihr": "kommet",
+        "sie_Sie": "kommen"
+      },
+      "konjunktiv2": {
+        "ich": "käme",
+        "du": "kämest",
+        "er_sie_es": "käme",
+        "wir": "kämen",
+        "ihr": "kämet",
+        "sie_Sie": "kämen"
+      },
+      "imperativ": {
+        "du": "Komm!",
+        "ihr": "Kommt!",
+        "Sie": "Kommen Sie!"
+      }
+    },
+    "partizip1": "kommend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "o-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "gehen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رفتن",
+          "en": "to go"
+        },
+        "id_ref": "verb_gehen"
+      },
+      {
+        "wort": "die Ankunft",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "رسیدن، ورود",
+          "en": "arrival"
+        },
+        "id_ref": "nomen_ankunft"
+      },
+      {
+        "wort": "holen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "آوردن",
+          "en": "to fetch"
+        },
+        "id_ref": "verb_holen"
+      },
+      {
+        "wort": "die Reise",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "id_ref": "nomen_reise"
+      },
+      {
+        "wort": "der Koffer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "چمدان",
+          "en": "suitcase"
+        },
+        "id_ref": "nomen_koffer"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

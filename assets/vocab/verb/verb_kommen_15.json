@@ -1,0 +1,182 @@
+{
+  "schema": "3.0",
+  "id": "verb_kommen_15",
+  "wort": "kommen",
+  "homograph": "15",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(برای کسی) هزینه داشتن، (قیمتی) شدن"
+    ],
+    "en": [
+      "to come to (a price)",
+      "to cost"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Wirtschaft",
+    "Alltag"
+  ],
+  "ipa": "ˈkɔmən",
+  "anmerkung": "umgangssprachlich",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Reparatur kommt auf 50 Euro.",
+      "uebersetzung": {
+        "fa": "تعمیر پنجاه یورو می‌شود.",
+        "en": "The repair comes to 50 euros."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wenn wir mit dem Taxi fahren, kommt es uns teurer, als wenn wir den Bus nehmen.",
+      "uebersetzung": {
+        "fa": "اگر با تاکسی برویم، برایمان گران‌تر درمی‌آید تا اگر اتوبوس سوار شویم.",
+        "en": "If we take a taxi, it will cost us more than if we take the bus."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "auf + Akk kommen",
+        "bedeutung": "einen bestimmten Preis haben",
+        "beispiel": "Das Essen kommt auf zwanzig Euro pro Person.",
+        "uebersetzung": {
+          "fa": "غذا نفری بیست یورو می‌شود.",
+          "en": "The meal comes to twenty euros per person."
+        },
+        "frage_sache": "worauf",
+        "frage_person": null,
+        "register": "umgangssprachlich"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "kommen",
+      "praeteritum": "kam",
+      "partizip2": "gekommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "komme",
+        "du": "kommst",
+        "er_sie_es": "kommt",
+        "wir": "kommen",
+        "ihr": "kommt",
+        "sie_Sie": "kommen"
+      },
+      "praeteritum": {
+        "ich": "kam",
+        "du": "kamst",
+        "er_sie_es": "kam",
+        "wir": "kamen",
+        "ihr": "kamt",
+        "sie_Sie": "kamen"
+      },
+      "konjunktiv1": {
+        "ich": "komme",
+        "du": "kommest",
+        "er_sie_es": "komme",
+        "wir": "kommen",
+        "ihr": "kommet",
+        "sie_Sie": "kommen"
+      },
+      "konjunktiv2": {
+        "ich": "käme",
+        "du": "kämest",
+        "er_sie_es": "käme",
+        "wir": "kämen",
+        "ihr": "kämet",
+        "sie_Sie": "kämen"
+      },
+      "imperativ": {
+        "du": "Komm!",
+        "ihr": "Kommt!",
+        "Sie": "Kommen Sie!"
+      }
+    },
+    "partizip1": "kommend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "o-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "kosten",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "قیمت داشتن",
+          "en": "to cost"
+        },
+        "id_ref": "verb_kosten"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "die Pizza",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پیتزا",
+          "en": "pizza"
+        },
+        "id_ref": "nomen_pizza"
+      },
+      {
+        "wort": "das Ende",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پایان",
+          "en": "end"
+        },
+        "id_ref": "nomen_ende"
+      },
+      {
+        "wort": "geschehen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رخ دادن",
+          "en": "to happen"
+        },
+        "id_ref": "verb_geschehen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
