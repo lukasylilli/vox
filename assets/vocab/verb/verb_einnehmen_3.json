@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_einnehmen_3",
+  "wort": "einnehmen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(بار) زدن، بار گرفتن (کشتی)"
+    ],
+    "en": [
+      "to take on (cargo)",
+      "to load"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Verkehr"
+  ],
+  "ipa": "ˈaɪ̯nˌneːmən",
+  "anmerkung": null,
+  "berufe": [
+    "logistik"
+  ],
+  "anstoessig": null,
+  "zeitlich": "veraltend",
+  "ersatz": {
+    "wort": "laden",
+    "wortart": "verb",
+    "uebersetzung": {
+      "fa": "بار زدن",
+      "en": "to load"
+    },
+    "id_ref": "verb_laden"
+  },
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das Schiff nimmt Öl ein.",
+      "uebersetzung": {
+        "fa": "کشتی نفت بار می‌زند.",
+        "en": "The ship is taking on oil."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Öl"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Bevor das Schiff weiterfuhr, nahm es im Hafen neue Fracht ein.",
+      "uebersetzung": {
+        "fa": "کشتی پیش از ادامه‌ی سفر، در بندر بار تازه گرفت.",
+        "en": "Before the ship sailed on, it took on new cargo in the port."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "neue Fracht"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "laden",
+      "uebersetzung": {
+        "fa": "بار زدن",
+        "en": "to load"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (به درون) + nehmen (گرفتن)",
+    "en": "ein- (in) + nehmen (to take)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "einnehmen",
+      "praeteritum": "nahm ein",
+      "partizip2": "eingenommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "nehme ein",
+        "du": "nimmst ein",
+        "er_sie_es": "nimmt ein",
+        "wir": "nehmen ein",
+        "ihr": "nehmt ein",
+        "sie_Sie": "nehmen ein"
+      },
+      "praeteritum": {
+        "ich": "nahm ein",
+        "du": "nahmst ein",
+        "er_sie_es": "nahm ein",
+        "wir": "nahmen ein",
+        "ihr": "nahmt ein",
+        "sie_Sie": "nahmen ein"
+      },
+      "konjunktiv1": {
+        "ich": "nehme ein",
+        "du": "nehmest ein",
+        "er_sie_es": "nehme ein",
+        "wir": "nehmen ein",
+        "ihr": "nehmet ein",
+        "sie_Sie": "nehmen ein"
+      },
+      "konjunktiv2": {
+        "ich": "nähme ein",
+        "du": "nähmest ein",
+        "er_sie_es": "nähme ein",
+        "wir": "nähmen ein",
+        "ihr": "nähmet ein",
+        "sie_Sie": "nähmen ein"
+      },
+      "imperativ": {
+        "du": "Nimm ein!",
+        "ihr": "Nehmt ein!",
+        "Sie": "Nehmen Sie ein!"
+      }
+    },
+    "partizip1": "einnehmend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "nehmen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "laden",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بار زدن",
+          "en": "to load"
+        },
+        "id_ref": "verb_laden"
+      },
+      {
+        "wort": "die Fracht",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "بار، محموله",
+          "en": "cargo"
+        },
+        "id_ref": "nomen_fracht"
+      },
+      {
+        "wort": "nehmen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گرفتن",
+          "en": "to take"
+        },
+        "id_ref": "verb_nehmen"
+      },
+      {
+        "wort": "tragen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "حمل کردن",
+          "en": "to carry"
+        },
+        "id_ref": "verb_tragen"
+      },
+      {
+        "wort": "sammeln",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جمع کردن",
+          "en": "to collect"
+        },
+        "id_ref": "verb_sammeln"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

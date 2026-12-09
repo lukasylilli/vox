@@ -1,0 +1,200 @@
+{
+  "schema": "3.0",
+  "id": "verb_backen",
+  "wort": "backen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "پختن (نان، کیک، شیرینی)"
+    ],
+    "en": [
+      "to bake"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Essen",
+    "Alltag"
+  ],
+  "ipa": "ˈbakn̩",
+  "anmerkung": "Präsens auch: du backst, er backt; Präteritum veraltend: buk",
+  "berufe": [
+    "gastro_hotel"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich backe heute einen Kuchen.",
+      "uebersetzung": {
+        "fa": "امروز یک کیک می‌پزم.",
+        "en": "I'm baking a cake today."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen Kuchen"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Weil morgen Gäste kommen, backt sie zwei Brote.",
+      "uebersetzung": {
+        "fa": "چون فردا مهمان می‌آید، او دو نان می‌پزد.",
+        "en": "Because guests are coming tomorrow, she is baking two loaves of bread."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "zwei Brote"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Meine Mutter backt jeden Sonntag Kuchen.",
+      "uebersetzung": {
+        "fa": "مادرم هر یکشنبه کیک می‌پزد.",
+        "en": "My mother bakes a cake every Sunday."
+      },
+      "quelle": "unregelm_verben",
+      "kasus_rollen": {
+        "akkusativ": [
+          "Kuchen"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "قدیمی‌تر: buk (Präteritum) — backte رایج‌تر در آلمانی امروز.",
+        "en": "Older form: buk (Präteritum) — backte is more common in modern German."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "backen",
+      "praeteritum": "backte",
+      "partizip2": "gebacken"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "backe",
+        "du": "bäckst",
+        "er_sie_es": "bäckt",
+        "wir": "backen",
+        "ihr": "backt",
+        "sie_Sie": "backen"
+      },
+      "praeteritum": {
+        "ich": "backte",
+        "du": "backtest",
+        "er_sie_es": "backte",
+        "wir": "backten",
+        "ihr": "backtet",
+        "sie_Sie": "backten"
+      },
+      "konjunktiv1": {
+        "ich": "backe",
+        "du": "backest",
+        "er_sie_es": "backe",
+        "wir": "backen",
+        "ihr": "backet",
+        "sie_Sie": "backen"
+      },
+      "konjunktiv2": {
+        "ich": "backte",
+        "du": "backtest",
+        "er_sie_es": "backte",
+        "wir": "backten",
+        "ihr": "backtet",
+        "sie_Sie": "backten"
+      },
+      "imperativ": {
+        "du": "Back!",
+        "ihr": "Backt!",
+        "Sie": "Backen Sie!"
+      }
+    },
+    "partizip1": "backend",
+    "nominalisierung": "das Backen",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Brot",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نان",
+          "en": "bread"
+        },
+        "id_ref": "nomen_brot"
+      },
+      {
+        "wort": "der Kuchen",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کیک",
+          "en": "cake"
+        },
+        "id_ref": "nomen_kuchen"
+      },
+      {
+        "wort": "das Mehl",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آرد",
+          "en": "flour"
+        },
+        "id_ref": "nomen_mehl"
+      },
+      {
+        "wort": "der Teig",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "خمیر",
+          "en": "dough"
+        },
+        "id_ref": "nomen_teig"
+      },
+      {
+        "wort": "der Backofen",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فر",
+          "en": "oven"
+        },
+        "id_ref": "nomen_backofen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,217 @@
+{
+  "schema": "3.0",
+  "id": "verb_ernennen",
+  "wort": "ernennen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "منصوب کردن، (به سمتی) گماشتن"
+    ],
+    "en": [
+      "to appoint",
+      "to name (to a post)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Politik",
+    "Arbeit"
+  ],
+  "ipa": "ɛɐ̯ˈnɛnən",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Präsident ernennt einen neuen Minister.",
+      "uebersetzung": {
+        "fa": "رئیس‌جمهور وزیر تازه‌ای منصوب می‌کند.",
+        "en": "The president appoints a new minister."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen neuen Minister"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nachdem der Direktor in Rente gegangen war, wurde seine Stellvertreterin zur Nachfolgerin ernannt.",
+      "uebersetzung": {
+        "fa": "بعد از بازنشسته شدن مدیر، معاونش به جانشینی او منصوب شد.",
+        "en": "After the director had retired, his deputy was appointed as his successor."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Präsident wurde zum Ehrenvorsitzenden ernannt.",
+      "uebersetzung": {
+        "fa": "رئیس‌جمهور به عنوان رئیس افتخاری تعیین شد.",
+        "en": "The president was appointed honorary chairman."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "bestimmen",
+      "uebersetzung": {
+        "fa": "تعیین کردن",
+        "en": "to determine, to designate"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "entlassen",
+      "uebersetzung": {
+        "fa": "برکنار کردن",
+        "en": "to dismiss"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- (پیشوند فعل‌ساز) + nennen (نامیدن)",
+    "en": "er- (verb prefix) + nennen (to name)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden zu + Dat ernennen",
+        "bedeutung": "für ein Amt bestimmen",
+        "beispiel": "Man hat sie zur Leiterin der Abteilung ernannt.",
+        "uebersetzung": {
+          "fa": "او را به ریاست بخش منصوب کردند.",
+          "en": "She was appointed head of the department."
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "ernennen",
+      "praeteritum": "ernannte",
+      "partizip2": "ernannt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "ernenne",
+        "du": "ernennst",
+        "er_sie_es": "ernennt",
+        "wir": "ernennen",
+        "ihr": "ernennt",
+        "sie_Sie": "ernennen"
+      },
+      "praeteritum": {
+        "ich": "ernannte",
+        "du": "ernanntest",
+        "er_sie_es": "ernannte",
+        "wir": "ernannten",
+        "ihr": "ernanntet",
+        "sie_Sie": "ernannten"
+      },
+      "konjunktiv1": {
+        "ich": "ernenne",
+        "du": "ernennest",
+        "er_sie_es": "ernenne",
+        "wir": "ernennen",
+        "ihr": "ernennet",
+        "sie_Sie": "ernennen"
+      },
+      "konjunktiv2": {
+        "ich": "ernennte",
+        "du": "ernenntest",
+        "er_sie_es": "ernennte",
+        "wir": "ernennten",
+        "ihr": "ernenntet",
+        "sie_Sie": "ernennten"
+      },
+      "imperativ": {
+        "du": "Ernenne!",
+        "ihr": "Ernennt!",
+        "Sie": "Ernennen Sie!"
+      }
+    },
+    "partizip1": "ernennend",
+    "nominalisierung": "die Ernennung",
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "nennen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "gemischt",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Minister",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وزیر",
+          "en": "minister"
+        },
+        "id_ref": "nomen_minister"
+      },
+      {
+        "wort": "der Nachfolger",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "جانشین",
+          "en": "successor"
+        },
+        "id_ref": "nomen_nachfolger"
+      },
+      {
+        "wort": "wählen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انتخاب کردن",
+          "en": "to choose, to elect"
+        },
+        "id_ref": "verb_waehlen"
+      },
+      {
+        "wort": "der Direktor",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مدیر",
+          "en": "director"
+        },
+        "id_ref": "nomen_direktor"
+      },
+      {
+        "wort": "die Ernennung",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "انتصاب",
+          "en": "appointment"
+        },
+        "id_ref": "nomen_ernennung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

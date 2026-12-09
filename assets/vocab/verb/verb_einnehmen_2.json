@@ -1,0 +1,224 @@
+{
+  "schema": "3.0",
+  "id": "verb_einnehmen_2",
+  "wort": "einnehmen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(دارو) مصرف کردن، خوردن",
+      "(غذا) میل کردن"
+    ],
+    "en": [
+      "to take (medicine)",
+      "to have (a meal)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gesundheit",
+    "Essen"
+  ],
+  "ipa": "ˈaɪ̯nˌneːmən",
+  "anmerkung": "bei Essen und Trinken gehoben",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Nehmen Sie die Tablette nach dem Essen ein.",
+      "uebersetzung": {
+        "fa": "قرص را بعد از غذا بخورید.",
+        "en": "Take the tablet after the meal."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Tablette"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Der Arzt hat gesagt, dass ich das Medikament zwei Wochen lang einnehmen muss.",
+      "uebersetzung": {
+        "fa": "دکتر گفت که باید دارو را دو هفته مصرف کنم.",
+        "en": "The doctor said that I have to take the medicine for two weeks."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Medikament"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie muss die Tabletten dreimal täglich einnehmen.",
+      "uebersetzung": {
+        "fa": "او باید قرص‌ها را سه بار در روز مصرف کند.",
+        "en": "She has to take the tablets three times a day."
+      },
+      "quelle": "unregelm_verben",
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Tabletten"
+        ]
+      }
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "معنی دوم: یک موقعیت/جایگاه اشغال کردن.",
+        "en": "Second meaning: to occupy a position."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "nehmen",
+      "uebersetzung": {
+        "fa": "(دارو) خوردن",
+        "en": "to take"
+      }
+    },
+    {
+      "wort": "schlucken",
+      "uebersetzung": {
+        "fa": "قورت دادن",
+        "en": "to swallow"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (به درون) + nehmen (گرفتن)",
+    "en": "ein- (in) + nehmen (to take)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "einnehmen",
+      "praeteritum": "nahm ein",
+      "partizip2": "eingenommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "nehme ein",
+        "du": "nimmst ein",
+        "er_sie_es": "nimmt ein",
+        "wir": "nehmen ein",
+        "ihr": "nehmt ein",
+        "sie_Sie": "nehmen ein"
+      },
+      "praeteritum": {
+        "ich": "nahm ein",
+        "du": "nahmst ein",
+        "er_sie_es": "nahm ein",
+        "wir": "nahmen ein",
+        "ihr": "nahmt ein",
+        "sie_Sie": "nahmen ein"
+      },
+      "konjunktiv1": {
+        "ich": "nehme ein",
+        "du": "nehmest ein",
+        "er_sie_es": "nehme ein",
+        "wir": "nehmen ein",
+        "ihr": "nehmet ein",
+        "sie_Sie": "nehmen ein"
+      },
+      "konjunktiv2": {
+        "ich": "nähme ein",
+        "du": "nähmest ein",
+        "er_sie_es": "nähme ein",
+        "wir": "nähmen ein",
+        "ihr": "nähmet ein",
+        "sie_Sie": "nähmen ein"
+      },
+      "imperativ": {
+        "du": "Nimm ein!",
+        "ihr": "Nehmt ein!",
+        "Sie": "Nehmen Sie ein!"
+      }
+    },
+    "partizip1": "einnehmend",
+    "nominalisierung": "die Einnahme",
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "nehmen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Tablette",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قرص",
+          "en": "tablet"
+        },
+        "id_ref": "nomen_tablette"
+      },
+      {
+        "wort": "das Medikament",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دارو",
+          "en": "medicine"
+        },
+        "id_ref": "nomen_medikament"
+      },
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "schlucken",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قورت دادن",
+          "en": "to swallow"
+        },
+        "id_ref": "verb_schlucken"
+      },
+      {
+        "wort": "die Dosis",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "دوز، مقدار دارو",
+          "en": "dose"
+        },
+        "id_ref": "nomen_dosis"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

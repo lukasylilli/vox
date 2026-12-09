@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_einnehmen_4",
+  "wort": "einnehmen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "فتح کردن، تصرف کردن"
+    ],
+    "en": [
+      "to capture",
+      "to take (a city)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Geschichte",
+    "Politik"
+  ],
+  "ipa": "ˈaɪ̯nˌneːmən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Soldaten nehmen die Stadt ein.",
+      "uebersetzung": {
+        "fa": "سربازها شهر را فتح می‌کنند.",
+        "en": "The soldiers capture the city."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Stadt"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nachdem die Armee die Burg eingenommen hatte, flohen die Bewohner.",
+      "uebersetzung": {
+        "fa": "بعد از این‌که ارتش قلعه را تصرف کرد، ساکنان فرار کردند.",
+        "en": "After the army had captured the castle, the inhabitants fled."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Burg"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "erobern",
+      "uebersetzung": {
+        "fa": "فتح کردن",
+        "en": "to conquer"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (به درون) + nehmen (گرفتن)",
+    "en": "ein- (in) + nehmen (to take)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "einnehmen",
+      "praeteritum": "nahm ein",
+      "partizip2": "eingenommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "nehme ein",
+        "du": "nimmst ein",
+        "er_sie_es": "nimmt ein",
+        "wir": "nehmen ein",
+        "ihr": "nehmt ein",
+        "sie_Sie": "nehmen ein"
+      },
+      "praeteritum": {
+        "ich": "nahm ein",
+        "du": "nahmst ein",
+        "er_sie_es": "nahm ein",
+        "wir": "nahmen ein",
+        "ihr": "nahmt ein",
+        "sie_Sie": "nahmen ein"
+      },
+      "konjunktiv1": {
+        "ich": "nehme ein",
+        "du": "nehmest ein",
+        "er_sie_es": "nehme ein",
+        "wir": "nehmen ein",
+        "ihr": "nehmet ein",
+        "sie_Sie": "nehmen ein"
+      },
+      "konjunktiv2": {
+        "ich": "nähme ein",
+        "du": "nähmest ein",
+        "er_sie_es": "nähme ein",
+        "wir": "nähmen ein",
+        "ihr": "nähmet ein",
+        "sie_Sie": "nähmen ein"
+      },
+      "imperativ": {
+        "du": "Nimm ein!",
+        "ihr": "Nehmt ein!",
+        "Sie": "Nehmen Sie ein!"
+      }
+    },
+    "partizip1": "einnehmend",
+    "nominalisierung": "die Einnahme",
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "nehmen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Stadt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شهر",
+          "en": "city"
+        },
+        "id_ref": "nomen_stadt"
+      },
+      {
+        "wort": "der Krieg",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جنگ",
+          "en": "war"
+        },
+        "id_ref": "nomen_krieg"
+      },
+      {
+        "wort": "die Armee",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ارتش",
+          "en": "army"
+        },
+        "id_ref": "nomen_armee"
+      },
+      {
+        "wort": "erobern",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "فتح کردن",
+          "en": "to conquer"
+        },
+        "id_ref": "verb_erobern"
+      },
+      {
+        "wort": "nehmen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گرفتن",
+          "en": "to take"
+        },
+        "id_ref": "verb_nehmen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
