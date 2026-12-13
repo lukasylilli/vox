@@ -105,7 +105,14 @@ void main() {
           fehlt.add('${v.vokabKartenId}: frage_sache «${wo.trim()}»');
         }
       }
+      // Lukas 2026-12-13: kann dort keine Person stehen («danken für»),
+      // ist das Deck-Feld leer und die Karte hat frage_person null.
+      if (v.prepositionWithPerson.trim().isEmpty &&
+          !text.contains('"frage_person": null')) {
+        fehlt.add('${v.vokabKartenId}: frage_person null');
+      }
       for (final p in v.prepositionWithPerson.split('/')) {
+        if (p.trim().isEmpty) continue;
         if (!text.contains('"frage_person": "${p.trim()}"')) {
           fehlt.add('${v.vokabKartenId}: frage_person «${p.trim()}»');
         }
