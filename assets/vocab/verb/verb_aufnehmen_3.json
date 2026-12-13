@@ -1,0 +1,181 @@
+{
+  "schema": "3.0",
+  "id": "verb_aufnehmen_3",
+  "wort": "aufnehmen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(در خانه، بیمارستان) پذیرفتن، جا دادن",
+      "(به عضویت) پذیرفتن",
+      "(در برنامه یا فهرستی) گنجاندن"
+    ],
+    "en": [
+      "to take in (guests, refugees)",
+      "to admit (to a club, a hospital)",
+      "to include (in a programme)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gesellschaft",
+    "Gesundheit"
+  ],
+  "ipa": "ˈaʊ̯fˌneːmən",
+  "anmerkung": "österreichisch auch: (eine Arbeitskraft) einstellen",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie wurde in den Verein aufgenommen.",
+      "uebersetzung": {
+        "fa": "او را به عضویت انجمن پذیرفتند.",
+        "en": "She was admitted to the club."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Viele Familien haben Flüchtlinge bei sich aufgenommen, als der Krieg begann.",
+      "uebersetzung": {
+        "fa": "وقتی جنگ شروع شد، خانواده‌های زیادی پناهجوها را در خانه‌شان جا دادند.",
+        "en": "Many families took refugees into their homes when the war began."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Flüchtlinge"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "auf- (بالا، به درون) + nehmen (گرفتن)",
+    "en": "auf- (up) + nehmen (to take)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "aufnehmen",
+      "praeteritum": "nahm auf",
+      "partizip2": "aufgenommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "nehme auf",
+        "du": "nimmst auf",
+        "er_sie_es": "nimmt auf",
+        "wir": "nehmen auf",
+        "ihr": "nehmt auf",
+        "sie_Sie": "nehmen auf"
+      },
+      "praeteritum": {
+        "ich": "nahm auf",
+        "du": "nahmst auf",
+        "er_sie_es": "nahm auf",
+        "wir": "nahmen auf",
+        "ihr": "nahmt auf",
+        "sie_Sie": "nahmen auf"
+      },
+      "konjunktiv1": {
+        "ich": "nehme auf",
+        "du": "nehmest auf",
+        "er_sie_es": "nehme auf",
+        "wir": "nehmen auf",
+        "ihr": "nehmet auf",
+        "sie_Sie": "nehmen auf"
+      },
+      "konjunktiv2": {
+        "ich": "nähme auf",
+        "du": "nähmest auf",
+        "er_sie_es": "nähme auf",
+        "wir": "nähmen auf",
+        "ihr": "nähmet auf",
+        "sie_Sie": "nähmen auf"
+      },
+      "imperativ": {
+        "du": "Nimm auf!",
+        "ihr": "Nehmt auf!",
+        "Sie": "Nehmen Sie auf!"
+      }
+    },
+    "partizip1": "aufnehmend",
+    "nominalisierung": "die Aufnahme",
+    "praefix": {
+      "praefix": "auf",
+      "grundverb": "nehmen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Verein",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انجمن، باشگاه",
+          "en": "club, association"
+        },
+        "id_ref": "nomen_verein"
+      },
+      {
+        "wort": "das Mitglied",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "عضو",
+          "en": "member"
+        },
+        "id_ref": "nomen_mitglied"
+      },
+      {
+        "wort": "das Krankenhaus",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیمارستان",
+          "en": "hospital"
+        },
+        "id_ref": "nomen_krankenhaus"
+      },
+      {
+        "wort": "die Mitgliedschaft",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "عضویت",
+          "en": "membership"
+        },
+        "id_ref": "nomen_mitgliedschaft"
+      },
+      {
+        "wort": "der Krieg",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جنگ",
+          "en": "war"
+        },
+        "id_ref": "nomen_krieg"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

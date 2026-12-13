@@ -1,0 +1,196 @@
+{
+  "schema": "3.0",
+  "id": "verb_aufnehmen_2",
+  "wort": "aufnehmen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کاری را) آغاز کردن، شروع کردن (تحصیل، مذاکره، تماس)"
+    ],
+    "en": [
+      "to take up (studies)",
+      "to begin (negotiations)",
+      "to establish (contact)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Arbeit",
+    "Bildung",
+    "Politik"
+  ],
+  "ipa": "ˈaʊ̯fˌneːmən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie nimmt ein Studium auf.",
+      "uebersetzung": {
+        "fa": "او تحصیل دانشگاهی را شروع می‌کند.",
+        "en": "She is taking up university studies."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ein Studium"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nachdem der Streit beendet war, nahmen die beiden Länder wieder diplomatische Beziehungen auf.",
+      "uebersetzung": {
+        "fa": "بعد از پایان اختلاف، دو کشور دوباره روابط دیپلماتیک برقرار کردند.",
+        "en": "After the dispute had ended, the two countries resumed diplomatic relations."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "diplomatische Beziehungen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "auf- (بالا، به درون) + nehmen (گرفتن)",
+    "en": "auf- (up) + nehmen (to take)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "mit + Dat Kontakt aufnehmen",
+        "bedeutung": "sich an jemanden wenden",
+        "beispiel": "Bitte nehmen Sie mit unserem Büro Kontakt auf.",
+        "uebersetzung": {
+          "fa": "لطفاً با دفتر ما تماس بگیرید.",
+          "en": "Please get in touch with our office."
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "aufnehmen",
+      "praeteritum": "nahm auf",
+      "partizip2": "aufgenommen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "nehme auf",
+        "du": "nimmst auf",
+        "er_sie_es": "nimmt auf",
+        "wir": "nehmen auf",
+        "ihr": "nehmt auf",
+        "sie_Sie": "nehmen auf"
+      },
+      "praeteritum": {
+        "ich": "nahm auf",
+        "du": "nahmst auf",
+        "er_sie_es": "nahm auf",
+        "wir": "nahmen auf",
+        "ihr": "nahmt auf",
+        "sie_Sie": "nahmen auf"
+      },
+      "konjunktiv1": {
+        "ich": "nehme auf",
+        "du": "nehmest auf",
+        "er_sie_es": "nehme auf",
+        "wir": "nehmen auf",
+        "ihr": "nehmet auf",
+        "sie_Sie": "nehmen auf"
+      },
+      "konjunktiv2": {
+        "ich": "nähme auf",
+        "du": "nähmest auf",
+        "er_sie_es": "nähme auf",
+        "wir": "nähmen auf",
+        "ihr": "nähmet auf",
+        "sie_Sie": "nähmen auf"
+      },
+      "imperativ": {
+        "du": "Nimm auf!",
+        "ihr": "Nehmt auf!",
+        "Sie": "Nehmen Sie auf!"
+      }
+    },
+    "partizip1": "aufnehmend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "auf",
+      "grundverb": "nehmen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Studium",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تحصیل دانشگاهی",
+          "en": "university studies"
+        },
+        "id_ref": "nomen_studium"
+      },
+      {
+        "wort": "der Vorschlag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پیشنهاد",
+          "en": "suggestion"
+        },
+        "id_ref": "nomen_vorschlag"
+      },
+      {
+        "wort": "das Mitglied",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "عضو",
+          "en": "member"
+        },
+        "id_ref": "nomen_mitglied"
+      },
+      {
+        "wort": "die Firma",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شرکت",
+          "en": "company"
+        },
+        "id_ref": "nomen_firma"
+      },
+      {
+        "wort": "das Parlament",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مجلس",
+          "en": "parliament"
+        },
+        "id_ref": "nomen_parlament"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

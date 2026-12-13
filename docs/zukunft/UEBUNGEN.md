@@ -251,7 +251,7 @@
 | Nomen-Verb-Verbindungen | ⚠️ هست (فقط ورودی قدیمی) | `karten` از کارت‌های `ausdruck` |
 | Verben mit Präpositionen | ❌ **اشتباه:** کتابی با این نام هست، ولی محتوایش از `praepositionen_data.json` (یعنی deck ①) است، نه از `verb_praep_data.json` | محتوای درست + `karten` |
 | Nomen · Verb · Adjektiv + Präposition | ❌ با نام خودش نیست (۳۳۹ کارت پرامپت دارد ولی هیچ‌کدام در فیلتر نیست) | کتاب تازه + ۳۳۹ کارت |
-| Unregelmäßige Verben | ✅ 2026-12-13 (کتاب `unregelmaessige_verben`، ۱۶۹ کارت = کارت معنی deck هر ردیف از فیلد تازه‌ی `karte` در `unregelm_verb_data.json`؛ aufnehmen بعد از ساختن) | کتاب تازه |
+| Unregelmäßige Verben | ✅ 2026-12-13 (کتاب `unregelmaessige_verben`، ۱۷۰ کارت = کارت معنی deck هر ردیف از فیلد تازه‌ی `karte` در `unregelm_verb_data.json`) | کتاب تازه |
 | Trennbare und untrennbare Verben | ❌ | کتاب تازه |
 | Reflexivverben | ❌ | کتاب تازه |
 | Modalverben | ✅ 2026-12-13 (کتاب `modalverben`، ۶ کارت؛ möchten بعد از ساختن کارتش) | کتاب تازه |
@@ -373,6 +373,7 @@
      - **(الف) دور ۵ ✅ (2026-12-09، +۱۸ کارت):** können ×2 و müssen ×2 (Modalverb با مصدر / Vollverb؛ deck = کارت پایه؛ deck Modalverben هم از همین‌ها)، übernehmen ×5 (۴ جدانشدنی + `_5` جداشدنی «روی شانه انداختن»، Regel 31؛ deck = کارت پایه)، übersehen ×4 (۳ جدانشدنی + `_4` جداشدنی؛ deck ⇒ `_3`)، überweisen ×3 (deck = کارت پایه)، umsteigen ×2 (deck = کارت پایه).
      - **(الف) دور ۶ ✅ (2026-12-09، +۱۹ کارت):** unternehmen ×3 (۲ جدانشدنی + `_3` جداشدنی «زیر بغل گرفتن»)، verbringen ×2، verschieben ×3 (deck ⇒ `_2` به تعویق انداختن)، verschwinden ×2، versinken ×2، vertreten ×4، vorschreiben ×2 (deck ⇒ `_2` الزامی کردن)، widerrufen.
      - **(الف) دور ۷ ✅ (2026-12-09، +۲۳ کارت):** wiedersehen، zurücknehmen ×5 (deck ⇒ `_2` پس گرفتن حرف)، zurückrufen ×4 (deck ⇒ `_4` دوباره زنگ زدن)، zusammenziehen ×5 (deck ⇒ `_5` هم‌خانه شدن)، aufwachsen ×2، ausschlafen ×2، aussterben، einsteigen ×3. فقط aufnehmen مانده.
+     - **(الف) دور ۸ ✅ (2026-12-13، +۹ کارت):** aufnehmen ×9 (deck ⇒ `_8`). **(الف) کامل — ۱۷۰/۱۷۰.** کتاب `unregelmaessige_verben` حالا ۱۷۰ کارت.
    - ⏳ **۴ز (deck ① و ② ✅ 2026-12-06؛ بقیه با بازنویسی هر deck) (قاعده‌ی ۱ بالا، Lukas 2026-12-06): همه‌ی دسته‌ها در فیلتر «کتاب‌ها» و Deck «VOX-Bücher».** اول یک بار برای همه‌ی دسته‌های کلمه‌ای (با کارت‌هایی که الان هست)، بعد با بازنویسی هر دسته خودکار کامل‌تر. ✅ گرامری‌ها و Redewendungen با تأیید Lukas (2026-12-06) کنار می‌مانند. کارت هر دسته = کارت Wortschatz + دکمه‌ی لایتنر.
 5. موتور تمرین: شکل‌های سؤال (گزینه‌ای، نوشتنی، چیدنی، جور کردن، شنیداری، جدول) + چهار تمرین اول: معنی ✅، برعکس، املا، آرتیکل — می‌تواند هم‌زمان با ۴ پیش برود.
 6. تمرین‌های فیلدی (شکل‌های فعل، حالت، حرف اضافه، کانکتور، …) ⇒ خودکار برای همه‌ی کلمه‌ها.
