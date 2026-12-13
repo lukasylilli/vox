@@ -2,39 +2,43 @@
   "schema": "3.0",
   "id": "verb_sprechen",
   "wort": "sprechen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "صحبت کردن، حرف زدن",
-      "(زبانی را) بلد بودن"
+      "حرف زدن، صحبت کردن",
+      "(طوری) حرف زدن (بلند، آهسته)"
     ],
     "en": [
-      "to speak",
-      "to talk"
+      "to speak, to talk",
+      "to speak (loudly, softly)"
     ]
   },
   "niveau": "A1",
   "themen": [
-    "Kommunikation",
-    "Sprache"
+    "Kommunikation"
   ],
   "ipa": "ˈʃpʁɛçn̩",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "A2",
-      "satz": "Sprichst du Deutsch?",
+      "niveau": "A1",
+      "satz": "Unser Sohn kann schon sprechen.",
       "uebersetzung": {
-        "fa": "آلمانی صحبت می‌کنی؟",
-        "en": "Do you speak German?"
+        "fa": "پسرمان دیگر حرف می‌زند.",
+        "en": "Our son can already talk."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Ich habe gestern mit meiner Chefin gesprochen, weil ich mehr Urlaub brauche.",
+      "satz": "Er war nach dem Konzert so heiser, dass er zwei Tage kaum sprechen konnte.",
       "uebersetzung": {
-        "fa": "دیروز با رئیسم صحبت کردم، چون به مرخصی بیشتری نیاز دارم.",
-        "en": "I spoke to my boss yesterday because I need more holiday."
+        "fa": "بعد از کنسرت آن‌قدر صدایش گرفته بود که دو روز به‌زحمت می‌توانست حرف بزند.",
+        "en": "He was so hoarse after the concert that he could hardly speak for two days."
       }
     }
   ],
@@ -81,13 +85,6 @@
         "fa": "حرف زدن",
         "en": "to talk"
       }
-    },
-    {
-      "wort": "sagen",
-      "uebersetzung": {
-        "fa": "گفتن",
-        "en": "to say"
-      }
     }
   ],
   "antonyme": [
@@ -107,38 +104,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "mit + Dat sprechen",
-        "bedeutung": "sich mit jemandem unterhalten",
-        "beispiel": "Ich muss mit dir sprechen.",
-        "uebersetzung": {
-          "fa": "باید با تو صحبت کنم.",
-          "en": "I need to talk to you."
-        }
-      },
-      {
-        "muster": "über + Akk sprechen",
-        "bedeutung": "ein Thema besprechen",
-        "beispiel": "Wir sprechen über das Wetter.",
-        "uebersetzung": {
-          "fa": "درباره‌ی هوا صحبت می‌کنیم.",
-          "en": "We are talking about the weather."
-        },
-        "frage_sache": "worüber",
-        "frage_person": "über wen",
-        "register": "neutral"
-      },
-      {
-        "muster": "von + Dat sprechen",
-        "bedeutung": "etwas erwähnen",
-        "beispiel": "Er spricht oft von seiner Heimat.",
-        "uebersetzung": {
-          "fa": "او اغلب از وطنش حرف می‌زند.",
-          "en": "He often talks about his homeland."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "sprechen",
       "praeteritum": "sprach",
@@ -184,62 +150,63 @@
       }
     },
     "partizip1": "sprechend",
-    "nominalisierung": "die Sprache"
+    "nominalisierung": "die Sprache",
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "die Sprache",
-        "wortart": "nomen",
+        "wort": "reden",
+        "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "زبان",
-          "en": "language"
+          "fa": "حرف زدن",
+          "en": "to talk"
         },
-        "homograph": "4",
-        "id_ref": "nomen_sprache_4"
+        "id_ref": "verb_reden"
       },
       {
-        "wort": "das Gespräch",
+        "wort": "die Stimme",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "گفت‌وگو",
-          "en": "conversation"
+          "fa": "صدا",
+          "en": "voice"
         },
-        "id_ref": "nomen_gespraech"
+        "id_ref": "nomen_stimme"
       },
       {
-        "wort": "versprechen",
+        "wort": "flüstern",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "قول دادن",
-          "en": "to promise"
+          "fa": "پچ‌پچ کردن",
+          "en": "to whisper"
         },
-        "homograph": "2",
-        "id_ref": "verb_versprechen_2"
+        "id_ref": "verb_fluestern"
       },
       {
-        "wort": "besprechen",
-        "wortart": "verb",
+        "wort": "heiser",
+        "wortart": "adjektiv",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "درباره‌ی چیزی بحث کردن",
-          "en": "to discuss"
+          "fa": "گرفته (صدا)",
+          "en": "hoarse"
         },
-        "id_ref": "verb_besprechen"
+        "id_ref": "adjektiv_heiser"
       },
       {
-        "wort": "die Aussprache",
+        "wort": "die Sprache",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "تلفظ",
-          "en": "pronunciation"
+          "fa": "قدرت تکلم",
+          "en": "(faculty of) speech"
         },
-        "id_ref": "nomen_aussprache"
+        "id_ref": "nomen_sprache"
       }
     ]
   },

@@ -2,57 +2,60 @@
   "schema": "3.0",
   "id": "verb_streichen",
   "wort": "streichen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "رنگ کردن (با قلم‌مو)",
-      "خط زدن، حذف کردن",
-      "(روی نان) مالیدن"
+      "(دست را آرام روی چیزی) کشیدن، نوازش کردن",
+      "(خرده‌ها را با دست) کنار زدن، (مو را از پیشانی) کنار زدن"
     ],
     "en": [
-      "to paint",
-      "to cross out, to cancel",
-      "to spread"
+      "to stroke, to run (one's hand over)",
+      "to brush (crumbs off, hair aside)"
     ]
   },
   "niveau": "B1",
   "themen": [
-    "Wohnen",
+    "Körper",
     "Alltag"
   ],
   "ipa": "ˈʃtʁaɪ̯çn̩",
-  "anmerkung": "Transitiv mit «haben»; intransitiv im Sinn von «umherstreifen» mit «sein» (Er ist durch die Wälder gestrichen).",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Wir streichen die Wand weiß.",
+      "satz": "Sie streicht dem Kind über den Kopf.",
       "uebersetzung": {
-        "fa": "دیوار را سفید رنگ می‌کنیم.",
-        "en": "We're painting the wall white."
+        "fa": "دستی به سر بچه می‌کشد.",
+        "en": "She strokes the child's head."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Weil das Geld knapp war, hat die Stadt viele Projekte gestrichen.",
+      "satz": "Bevor er antwortete, strich er sich nachdenklich über den Bart, als müsse er die richtigen Worte suchen.",
       "uebersetzung": {
-        "fa": "چون پول کم بود، شهرداری پروژه‌های زیادی را حذف کرد.",
-        "en": "Because money was tight, the city cancelled many projects."
+        "fa": "پیش از جواب دادن، متفکرانه دستی به ریشش کشید، انگار باید کلمه‌های درست را پیدا می‌کرد.",
+        "en": "Before answering he stroked his beard thoughtfully, as if he had to search for the right words."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "anmalen",
+      "wort": "streicheln",
       "uebersetzung": {
-        "fa": "رنگ کردن",
-        "en": "to paint"
+        "fa": "نوازش کردن",
+        "en": "to stroke"
       }
     },
     {
-      "wort": "durchstreichen",
+      "wort": "streifen",
       "uebersetzung": {
-        "fa": "خط زدن",
-        "en": "to cross out"
+        "fa": "آهسته لمس کردن",
+        "en": "to brush"
       }
     }
   ],
@@ -66,15 +69,6 @@
     "hilfsverb": "haben",
     "reflexiv": "nein",
     "rektion": [
-      {
-        "muster": "etwas auf + Akk streichen",
-        "bedeutung": "etwas auf etwas verteilen",
-        "beispiel": "Sie streicht Butter aufs Brot.",
-        "uebersetzung": {
-          "fa": "او کره روی نان می‌مالد.",
-          "en": "She spreads butter on the bread."
-        }
-      },
       {
         "muster": "über + Akk streichen",
         "bedeutung": "sanft über etwas fahren",
@@ -130,31 +124,53 @@
       }
     },
     "partizip1": "streichend",
-    "nominalisierung": "der Strich"
+    "nominalisierung": "der Strich",
+    "verbklasse": "stark",
+    "ablaut": "ei-i-i",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "die Farbe",
-        "wortart": "nomen",
-        "niveau": "A1",
+        "wort": "streicheln",
+        "wortart": "verb",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "رنگ",
-          "en": "colour, paint"
+          "fa": "نوازش کردن",
+          "en": "to stroke"
         },
-        "homograph": "2",
-        "id_ref": "nomen_farbe_2"
+        "id_ref": "verb_streicheln"
       },
       {
-        "wort": "die Wand",
+        "wort": "streifen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "آهسته لمس کردن",
+          "en": "to brush"
+        },
+        "id_ref": "verb_streifen"
+      },
+      {
+        "wort": "die Hand",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "دیوار",
-          "en": "wall"
+          "fa": "دست",
+          "en": "hand"
         },
-        "id_ref": "nomen_wand"
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "der Kopf",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سر",
+          "en": "head"
+        },
+        "id_ref": "nomen_kopf"
       },
       {
         "wort": "der Strich",
@@ -165,26 +181,6 @@
           "en": "line"
         },
         "id_ref": "nomen_strich"
-      },
-      {
-        "wort": "der Streik",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "اعتصاب",
-          "en": "strike"
-        },
-        "id_ref": "nomen_streik"
-      },
-      {
-        "wort": "unterstreichen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "زیر چیزی خط کشیدن؛ تأکید کردن",
-          "en": "to underline"
-        },
-        "id_ref": "verb_unterstreichen"
       }
     ]
   },

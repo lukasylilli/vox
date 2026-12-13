@@ -1,0 +1,184 @@
+{
+  "schema": "3.0",
+  "id": "verb_streichen_3",
+  "wort": "streichen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(از متن یا فهرست) خط زدن، حذف کردن",
+      "(برنامه، بودجه، پروازی را) لغو کردن، قطع کردن"
+    ],
+    "en": [
+      "to cross out, to delete",
+      "to cancel, to cut (a programme, funding)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Arbeit",
+    "Politik"
+  ],
+  "ipa": "ˈʃtʁaɪ̯çn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Streich bitte meinen Namen von der Liste.",
+      "uebersetzung": {
+        "fa": "لطفاً اسمم را از فهرست خط بزن.",
+        "en": "Please cross my name off the list."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "meinen Namen"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil das Geld knapp war, hat die Stadt viele Projekte gestrichen.",
+      "uebersetzung": {
+        "fa": "چون پول کم بود، شهرداری پروژه‌های زیادی را حذف کرد.",
+        "en": "Because money was tight, the city cancelled many projects."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "kürzen",
+      "uebersetzung": {
+        "fa": "کوتاه کردن، کم کردن",
+        "en": "to cut"
+      }
+    },
+    {
+      "wort": "weglassen",
+      "uebersetzung": {
+        "fa": "حذف کردن",
+        "en": "to leave out"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "streichen",
+      "praeteritum": "strich",
+      "partizip2": "gestrichen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "streiche",
+        "du": "streichst",
+        "er_sie_es": "streicht",
+        "wir": "streichen",
+        "ihr": "streicht",
+        "sie_Sie": "streichen"
+      },
+      "praeteritum": {
+        "ich": "strich",
+        "du": "strichst",
+        "er_sie_es": "strich",
+        "wir": "strichen",
+        "ihr": "stricht",
+        "sie_Sie": "strichen"
+      },
+      "konjunktiv1": {
+        "ich": "streiche",
+        "du": "streichest",
+        "er_sie_es": "streiche",
+        "wir": "streichen",
+        "ihr": "streichet",
+        "sie_Sie": "streichen"
+      },
+      "konjunktiv2": {
+        "ich": "striche",
+        "du": "strichest",
+        "er_sie_es": "striche",
+        "wir": "strichen",
+        "ihr": "strichet",
+        "sie_Sie": "strichen"
+      },
+      "imperativ": {
+        "du": "Streich!",
+        "ihr": "Streicht!",
+        "Sie": "Streichen Sie!"
+      }
+    },
+    "partizip1": "streichend",
+    "nominalisierung": "der Strich",
+    "verbklasse": "stark",
+    "ablaut": "ei-i-i",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Liste",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فهرست",
+          "en": "list"
+        },
+        "id_ref": "nomen_liste"
+      },
+      {
+        "wort": "kürzen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کوتاه کردن",
+          "en": "to shorten"
+        },
+        "id_ref": "verb_kuerzen"
+      },
+      {
+        "wort": "weglassen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حذف کردن، کنار گذاشتن",
+          "en": "to leave out, to omit"
+        },
+        "id_ref": "verb_weglassen"
+      },
+      {
+        "wort": "das Budget",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "بودجه",
+          "en": "budget"
+        },
+        "id_ref": "nomen_budget"
+      },
+      {
+        "wort": "die Streichung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "حذف؛ لغو",
+          "en": "deletion; cancellation; cut"
+        },
+        "id_ref": "nomen_streichung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

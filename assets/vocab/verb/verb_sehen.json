@@ -2,25 +2,31 @@
   "schema": "3.0",
   "id": "verb_sehen",
   "wort": "sehen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "دیدن",
-      "نگاه کردن"
+      "(کسی را) دیدن، ملاقات کردن",
+      "(در ذهن) پیش چشم دیدن، تصور کردن"
     ],
     "en": [
       "to see",
-      "to look",
-      "to watch"
+      "to see, to meet (sb.)",
+      "to see (in one's mind)"
     ]
   },
   "niveau": "A1",
   "themen": [
     "Alltag",
-    "Sinne"
+    "Körper"
   ],
   "ipa": "ˈzeːən",
   "anmerkung": "Mit Infinitiv Ersatzinfinitiv möglich (Ich habe ihn kommen sehen).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -41,17 +47,10 @@
   ],
   "synonyme": [
     {
-      "wort": "schauen",
+      "wort": "bemerken",
       "uebersetzung": {
-        "fa": "نگاه کردن",
-        "en": "to look"
-      }
-    },
-    {
-      "wort": "erblicken",
-      "uebersetzung": {
-        "fa": "دیدن، چشم افتادن به",
-        "en": "to catch sight of"
+        "fa": "متوجه شدن، دیدن",
+        "en": "to notice"
       }
     }
   ],
@@ -64,26 +63,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "nach + Dat sehen",
-        "bedeutung": "sich um jemanden/etwas kümmern",
-        "beispiel": "Kannst du nach den Kindern sehen?",
-        "uebersetzung": {
-          "fa": "می‌توانی سری به بچه‌ها بزنی؟",
-          "en": "Can you check on the children?"
-        }
-      },
-      {
-        "muster": "auf + Akk sehen",
-        "bedeutung": "in eine Richtung blicken",
-        "beispiel": "Er sieht auf die Uhr.",
-        "uebersetzung": {
-          "fa": "او به ساعت نگاه می‌کند.",
-          "en": "He looks at the clock."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "sehen",
       "praeteritum": "sah",
@@ -129,7 +109,10 @@
       }
     },
     "partizip1": "sehend",
-    "nominalisierung": "die Sicht"
+    "nominalisierung": "die Sicht",
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -145,47 +128,57 @@
         "id_ref": "nomen_auge"
       },
       {
-        "wort": "fernsehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "تلویزیون تماشا کردن",
-          "en": "to watch TV"
-        },
-        "id_ref": "verb_fernsehen"
-      },
-      {
-        "wort": "schauen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "نگاه کردن",
-          "en": "to look"
-        },
-        "id_ref": "verb_schauen"
-      },
-      {
-        "wort": "aussehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "به نظر رسیدن (ظاهر)",
-          "en": "to look (like)"
-        },
-        "id_ref": "verb_aussehen"
-      },
-      {
         "wort": "die Sicht",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "دید، دیدگاه",
-          "en": "view, visibility"
+          "fa": "دید",
+          "en": "view"
         },
         "id_ref": "nomen_sicht"
+      },
+      {
+        "wort": "blind",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نابینا، کور",
+          "en": "blind"
+        },
+        "id_ref": "adjektiv_blind"
+      },
+      {
+        "wort": "die Brille",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "عینک",
+          "en": "glasses"
+        },
+        "id_ref": "nomen_brille"
+      },
+      {
+        "wort": "wiedersehen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دوباره دیدن",
+          "en": "to see again"
+        },
+        "id_ref": "verb_wiedersehen"
       }
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "weitere_beispiele": [
+    {
+      "satz": "Ich sehe dich morgen!",
+      "uebersetzung": {
+        "fa": "فردا می‌بینمت!",
+        "en": "See you tomorrow!"
+      },
+      "quelle": "unregelm_verben"
+    }
+  ]
 }
