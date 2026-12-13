@@ -2,15 +2,18 @@
   "schema": "3.0",
   "id": "verb_wollen",
   "wort": "wollen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "خواستن",
-      "قصد داشتن"
+      "خواستن (+ مصدر)، قصد داشتن",
+      "(ادعای دیگری) مدعی بودن که",
+      "(منفی) نشدن، درست پیش نرفتن"
     ],
     "en": [
-      "to want",
-      "to intend"
+      "to want (to), to intend",
+      "to claim (to)",
+      "(negated) won't (heal, work)"
     ]
   },
   "niveau": "A1",
@@ -19,14 +22,18 @@
     "Gefühle"
   ],
   "ipa": "ˈvɔlən",
-  "anmerkung": "Modalverb: kein Imperativ. Mit Infinitiv Ersatzinfinitiv («Ich habe nicht kommen wollen»); ohne Infinitiv Partizip «gewollt».",
+  "anmerkung": "Modalverb: kein Imperativ. Mit Infinitiv Ersatzinfinitiv («Ich habe nicht kommen wollen»).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
-      "niveau": "A2",
-      "satz": "Ich will nach Hause.",
+      "niveau": "A1",
+      "satz": "Ich will Deutsch lernen.",
       "uebersetzung": {
-        "fa": "می‌خواهم به خانه بروم.",
-        "en": "I want to go home."
+        "fa": "می‌خواهم آلمانی یاد بگیرم.",
+        "en": "I want to learn German."
       }
     },
     {
@@ -38,14 +45,27 @@
       }
     }
   ],
-  "synonyme": [
+  "weitere_beispiele": [
     {
-      "wort": "mögen (möchte)",
+      "satz": "Was willst du essen?",
       "uebersetzung": {
-        "fa": "خواستن (مؤدبانه)",
-        "en": "would like"
-      }
-    },
+        "fa": "چه می‌خواهی بخوری؟",
+        "en": "What do you want to eat?"
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "Modalverb.",
+        "en": "Modal verb."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
+  "synonyme": [
     {
       "wort": "vorhaben",
       "uebersetzung": {
@@ -109,7 +129,11 @@
       }
     },
     "partizip1": "wollend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "unregelmaessig",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -135,19 +159,19 @@
         "id_ref": "verb_koennen"
       },
       {
-        "wort": "der Wunsch",
+        "wort": "die Absicht",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "آرزو، خواسته",
-          "en": "wish"
+          "fa": "قصد، نیت",
+          "en": "intention"
         },
-        "id_ref": "nomen_wunsch"
+        "id_ref": "nomen_absicht"
       },
       {
         "wort": "der Wille",
         "wortart": "nomen",
-        "niveau": "B2",
+        "niveau": "B1",
         "uebersetzung": {
           "fa": "اراده",
           "en": "will"
@@ -155,14 +179,14 @@
         "id_ref": "nomen_wille"
       },
       {
-        "wort": "freiwillig",
-        "wortart": "adjektiv",
-        "niveau": "B1",
+        "wort": "vorhaben",
+        "wortart": "verb",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "داوطلبانه",
-          "en": "voluntary"
+          "fa": "قصد داشتن",
+          "en": "to plan"
         },
-        "id_ref": "adjektiv_freiwillig"
+        "id_ref": "verb_vorhaben"
       }
     ]
   },

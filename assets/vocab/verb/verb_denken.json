@@ -2,139 +2,84 @@
   "schema": "3.0",
   "id": "verb_denken",
   "wort": "denken",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "فکر کردن",
-      "(an etwas denken) به یاد چیزی بودن",
-      "(über etwas denken) نظری داشتن"
+      "فکر کردن، اندیشیدن (با عقل)"
     ],
     "en": [
-      "to think",
-      "to remember (an)",
-      "to have an opinion (über)"
+      "to think (use one’s mind)"
     ]
   },
   "niveau": "A1",
   "themen": [
     "Denken",
-    "Kommunikation"
+    "Alltag"
   ],
   "ipa": "ˈdɛŋkn̩",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
-      "satz": "Ich denke, er kommt morgen.",
+      "satz": "Er denkt schnell.",
       "uebersetzung": {
-        "fa": "فکر می‌کنم او فردا می‌آید.",
-        "en": "I think he's coming tomorrow."
+        "fa": "او سریع فکر می‌کند.",
+        "en": "He thinks fast."
       }
     },
     {
       "niveau": "B1",
-      "satz": "Denk bitte daran, dass wir heute Abend bei meinen Eltern eingeladen sind.",
+      "satz": "Bei dieser Aufgabe muss man logisch denken, sonst findet man die Lösung nicht.",
       "uebersetzung": {
-        "fa": "لطفاً یادت باشد که امشب خانه‌ی پدر و مادرم دعوت داریم.",
-        "en": "Please remember that we're invited to my parents' this evening."
+        "fa": "در این تمرین باید منطقی فکر کرد، وگرنه راه‌حل پیدا نمی‌شود.",
+        "en": "With this task you have to think logically, otherwise you won't find the solution."
       }
     }
   ],
   "weitere_beispiele": [
     {
-      "satz": "Er denkt oft an seine Zeit als Student zurück.",
+      "satz": "Ich denke, dass er recht hat.",
       "uebersetzung": {
-        "fa": "او اغلب به دوران دانشجویی‌اش فکر می‌کند.",
-        "en": "He often thinks back to his time as a student."
+        "fa": "فکر می‌کنم که حق با اوست.",
+        "en": "I think he's right."
       },
-      "quelle": "praepositionen"
-    },
-    {
-      "satz": "Sie denken viel an ihre Familien in der Heimat.",
-      "uebersetzung": {
-        "fa": "آن‌ها به خانواده‌هایشان در وطن زیاد فکر می‌کنند.",
-        "en": "They think a lot about their families back home."
-      },
-      "quelle": "verb_praep"
+      "quelle": "unregelm_verben"
     }
   ],
   "deck_hinweise": [
     {
       "text": {
-        "fa": "فعل بی‌قاعده (Mischverb): dachte / gedacht.",
-        "en": "Irregular (mixed) verb: dachte / gedacht."
+        "fa": "Mischverb: e→a تغییر واکه + t→cht تغییر دندانی. هم‌خانواده: der Gedanke.",
+        "en": "Mixed verb: e→a vowel change + t→cht dental change. Related word: der Gedanke."
       },
-      "quelle": "verb_praep",
-      "muster": "an etwas/jemanden denken (an + Akk)"
-    },
-    {
-      "text": {
-        "fa": "به یاد آوردن / فکر کردن به",
-        "en": "to remember / to think of"
-      },
-      "quelle": "praepositionen",
-      "muster": "an etwas/jemanden denken (an + Akk)"
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [
     {
-      "wort": "meinen",
+      "wort": "überlegen",
       "uebersetzung": {
-        "fa": "نظر داشتن",
-        "en": "to think, to mean"
-      }
-    },
-    {
-      "wort": "glauben",
-      "uebersetzung": {
-        "fa": "گمان کردن",
-        "en": "to believe"
+        "fa": "فکر کردن",
+        "en": "to consider"
       }
     }
   ],
-  "antonyme": [
-    {
-      "wort": "vergessen",
-      "uebersetzung": {
-        "fa": "فراموش کردن",
-        "en": "to forget"
-      }
-    }
-  ],
+  "antonyme": [],
   "komposita": [],
-  "etymologie": {
-    "fa": "Erbwort (کلمه‌ی اصیل آلمانی)",
-    "en": "native Germanic word"
-  },
+  "etymologie": null,
   "details": {
     "trennbar": false,
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "an etwas/jemanden denken (an + Akk)",
-        "bedeutung": "sich an etwas/jemanden erinnern, etwas nicht vergessen",
-        "beispiel": "Ich denke oft an dich.",
-        "uebersetzung": {
-          "fa": "اغلب به تو فکر می‌کنم.",
-          "en": "I often think of you."
-        },
-        "frage_sache": "woran",
-        "frage_person": "an wen",
-        "register": "neutral"
-      },
-      {
-        "muster": "über etwas/jemanden denken (über + Akk)",
-        "bedeutung": "eine Meinung zu etwas haben",
-        "beispiel": "Was denkst du über den Film?",
-        "uebersetzung": {
-          "fa": "نظرت درباره‌ی فیلم چیست؟",
-          "en": "What do you think of the film?"
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "denken",
       "praeteritum": "dachte",
@@ -180,7 +125,11 @@
       }
     },
     "partizip1": "denkend",
-    "nominalisierung": "der Gedanke"
+    "nominalisierung": "der Gedanke",
+    "praefix": null,
+    "verbklasse": "gemischt",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -188,7 +137,7 @@
       {
         "wort": "der Gedanke",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
           "fa": "فکر",
           "en": "thought"
@@ -196,44 +145,44 @@
         "id_ref": "nomen_gedanke"
       },
       {
-        "wort": "meinen",
+        "wort": "nachdenken",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "نظر داشتن",
-          "en": "to think"
-        },
-        "id_ref": "verb_meinen"
-      },
-      {
-        "wort": "glauben",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "گمان کردن",
-          "en": "to believe"
-        },
-        "id_ref": "verb_glauben"
-      },
-      {
-        "wort": "nachdenken",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
           "fa": "تأمل کردن",
-          "en": "to reflect"
+          "en": "to think (about)"
         },
         "id_ref": "verb_nachdenken"
       },
       {
-        "wort": "das Denkmal",
-        "wortart": "nomen",
+        "wort": "überlegen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فکر کردن",
+          "en": "to consider"
+        },
+        "id_ref": "verb_ueberlegen"
+      },
+      {
+        "wort": "logisch",
+        "wortart": "adjektiv",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "بنای یادبود",
-          "en": "monument"
+          "fa": "منطقی",
+          "en": "logical"
         },
-        "id_ref": "nomen_denkmal"
+        "id_ref": "adjektiv_logisch"
+      },
+      {
+        "wort": "der Verstand",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "عقل",
+          "en": "mind"
+        },
+        "id_ref": "nomen_verstand"
       }
     ]
   },

@@ -2,16 +2,17 @@
   "schema": "3.0",
   "id": "verb_sollen",
   "wort": "sollen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "باید (به خواست دیگری)",
-      "قرار بودن",
-      "گفته می‌شود که"
+      "باید (به خواست یا دستور دیگری)",
+      "قرار بودن؛ (sollte) بهتر است که",
+      "گفته می‌شود که …"
     ],
     "en": [
       "should, to be supposed to",
-      "to be to",
+      "to be to; (sollte) ought to",
       "to be said to"
     ]
   },
@@ -22,6 +23,10 @@
   ],
   "ipa": "ˈzɔlən",
   "anmerkung": "Modalverb: kein Imperativ. Mit Infinitiv Ersatzinfinitiv (Ich habe kommen sollen). Konjunktiv II «sollte» = Ratschlag.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -38,6 +43,26 @@
         "fa": "پزشک می‌گوید اگر می‌خواهم وزن کم کنم، باید بیشتر تحرک داشته باشم.",
         "en": "The doctor says I should exercise more if I want to lose weight."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Du sollst nicht lügen.",
+      "uebersetzung": {
+        "fa": "نباید دروغ بگویی.",
+        "en": "You shall not lie."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "Modalverb. تفاوت با müssen: sollen = دستور/انتظار از دیگری؛ müssen = اجبار درونی.",
+        "en": "Modal verb. Difference from müssen: sollen = an order or expectation from someone else; müssen = internal necessity."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [],
@@ -96,7 +121,11 @@
       }
     },
     "partizip1": "sollend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "unregelmaessig",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -106,8 +135,8 @@
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "مجبور بودن، باید",
-          "en": "must, to have to"
+          "fa": "باید، مجبور بودن",
+          "en": "must"
         },
         "id_ref": "verb_muessen"
       },
@@ -117,19 +146,19 @@
         "niveau": "A1",
         "uebersetzung": {
           "fa": "اجازه داشتن",
-          "en": "may, to be allowed to"
+          "en": "may"
         },
         "id_ref": "verb_duerfen"
       },
       {
-        "wort": "können",
-        "wortart": "verb",
-        "niveau": "A1",
+        "wort": "der Ratschlag",
+        "wortart": "nomen",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "توانستن",
-          "en": "can"
+          "fa": "توصیه",
+          "en": "piece of advice"
         },
-        "id_ref": "verb_koennen"
+        "id_ref": "nomen_ratschlag"
       },
       {
         "wort": "wollen",
@@ -146,8 +175,8 @@
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "وظیفه، تکلیف، الزام",
-          "en": "duty, obligation"
+          "fa": "وظیفه",
+          "en": "duty"
         },
         "id_ref": "nomen_pflicht"
       }
