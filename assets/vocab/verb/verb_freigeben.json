@@ -5,12 +5,12 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "(چیزی را) آزاد کردن، در اختیار گذاشتن، اجازه‌ی استفاده دادن",
-      "(به کسی) مرخصی دادن"
+      "آزاد کردن (زندانی)",
+      "(پول یا چیزی را) آزاد کردن، در اختیار گذاشتن"
     ],
     "en": [
-      "to release, to clear, to open (for use)",
-      "to give (someone) time off"
+      "to release (a prisoner)",
+      "to release, to make available (funds)"
     ]
   },
   "niveau": "B2",
@@ -24,19 +24,34 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Die Straße ist wieder freigegeben.",
+      "satz": "Die Geiseln wurden freigegeben.",
       "uebersetzung": {
-        "fa": "خیابان دوباره باز شد.",
-        "en": "The road has been reopened."
+        "fa": "گروگان‌ها آزاد شدند.",
+        "en": "The hostages were released."
       }
     },
     {
       "niveau": "B2",
-      "satz": "Das neue Medikament wurde erst freigegeben, nachdem es jahrelang getestet worden war.",
+      "satz": "Die Stadt hat das Geld für die neue Schule erst freigegeben, nachdem alle Pläne geprüft waren.",
       "uebersetzung": {
-        "fa": "داروی جدید تازه بعد از سال‌ها آزمایش، مجوز مصرف گرفت.",
-        "en": "The new medicine was only approved after it had been tested for years."
+        "fa": "شهرداری پول مدرسه‌ی تازه را تازه وقتی آزاد کرد که همه‌ی نقشه‌ها بررسی شده بود.",
+        "en": "The city only released the money for the new school after all the plans had been checked."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Geld für die neue Schule"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Das Budget wurde noch nicht freigegeben.",
+      "uebersetzung": {
+        "fa": "بودجه هنوز تأیید نشده است.",
+        "en": "The budget hasn't been approved yet."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
@@ -75,17 +90,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "etwas für + Akk freigeben",
-        "bedeutung": "etwas zur Nutzung erlauben",
-        "beispiel": "Der Film ist ab zwölf Jahren freigegeben.",
-        "uebersetzung": {
-          "fa": "این فیلم برای دوازده سال به بالا مجاز است.",
-          "en": "The film is rated 12."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "freigeben",
       "praeteritum": "gab frei",

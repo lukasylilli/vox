@@ -5,17 +5,14 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "فهمیدن، کشف کردن، سر درآوردن",
-      "(از جایی) راه خروج را پیدا کردن"
+      "(از جایی) راه بیرون را پیدا کردن"
     ],
     "en": [
-      "to find out, to discover",
       "to find one's way out"
     ]
   },
   "niveau": "B1",
   "themen": [
-    "Denken",
     "Alltag"
   ],
   "ipa": "hɛˈʁaʊ̯sˌfɪndn̩",
@@ -23,18 +20,18 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich finde es heraus.",
+      "satz": "Wir finden nicht aus dem Wald heraus.",
       "uebersetzung": {
-        "fa": "می‌فهممش (پیدایش می‌کنم).",
-        "en": "I'll find out."
+        "fa": "راه بیرون رفتن از جنگل را پیدا نمی‌کنیم.",
+        "en": "We can't find our way out of the forest."
       }
     },
     {
       "niveau": "B1",
-      "satz": "Die Ärzte konnten lange nicht herausfinden, warum der Patient immer wieder Fieber bekam.",
+      "satz": "In dem großen Kaufhaus habe ich lange nicht herausgefunden, weil alle Ausgänge gleich aussahen.",
       "uebersetzung": {
-        "fa": "پزشکان مدت زیادی نمی‌توانستند بفهمند چرا بیمار مدام تب می‌کرد.",
-        "en": "For a long time the doctors couldn't find out why the patient kept getting a fever."
+        "fa": "در آن فروشگاه بزرگ مدت زیادی راه خروج را پیدا نکردم، چون همه‌ی درهای خروجی شبیه هم بودند.",
+        "en": "In the big department store I couldn't find my way out for a long time because all the exits looked the same."
       }
     }
   ],
@@ -143,44 +140,44 @@
         "id_ref": "verb_finden"
       },
       {
-        "wort": "erfahren",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "فهمیدن",
-          "en": "to find out"
-        },
-        "id_ref": "verb_erfahren"
-      },
-      {
-        "wort": "entdecken",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "کشف کردن",
-          "en": "to discover"
-        },
-        "id_ref": "verb_entdecken"
-      },
-      {
-        "wort": "die Lösung",
+        "wort": "der Ausgang",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "راه‌حل",
-          "en": "solution"
+          "fa": "در خروجی",
+          "en": "exit"
         },
-        "id_ref": "nomen_loesung"
+        "id_ref": "nomen_ausgang"
       },
       {
-        "wort": "der Grund",
+        "wort": "der Wald",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "دلیل",
-          "en": "reason"
+          "fa": "جنگل",
+          "en": "forest"
         },
-        "id_ref": "nomen_grund"
+        "id_ref": "nomen_wald"
+      },
+      {
+        "wort": "die Stadt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شهر",
+          "en": "city"
+        },
+        "id_ref": "nomen_stadt"
+      },
+      {
+        "wort": "die Reise",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "id_ref": "nomen_reise"
       }
     ]
   },

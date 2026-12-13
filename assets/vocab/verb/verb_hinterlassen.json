@@ -5,12 +5,11 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "(پس از رفتن یا مرگ، چیزی را) به جا گذاشتن، ارث گذاشتن",
-      "(پیام یا اثری را) گذاشتن، باقی گذاشتن"
+      "(پس از مرگ) به جا گذاشتن، ارث گذاشتن"
     ],
     "en": [
-      "to leave (behind), to bequeath",
-      "to leave (a message, an impression)"
+      "to leave (behind after death)",
+      "to bequeath"
     ]
   },
   "niveau": "B2",
@@ -24,10 +23,15 @@
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Bitte hinterlassen Sie eine Nachricht.",
+      "satz": "Er hinterlässt eine Frau und zwei Kinder.",
       "uebersetzung": {
-        "fa": "لطفاً پیغام بگذارید.",
-        "en": "Please leave a message."
+        "fa": "او یک همسر و دو فرزند به جا می‌گذارد.",
+        "en": "He leaves a wife and two children."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine Frau und zwei Kinder"
+        ]
       }
     },
     {
@@ -164,24 +168,24 @@
         "id_ref": "nomen_erbe"
       },
       {
-        "wort": "die Nachricht",
+        "wort": "das Testament",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "پیام",
-          "en": "message"
+          "fa": "وصیت‌نامه",
+          "en": "will"
         },
-        "id_ref": "nomen_nachricht"
+        "id_ref": "nomen_testament"
       },
       {
-        "wort": "der Eindruck",
+        "wort": "der Tod",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "تأثیر، برداشت",
-          "en": "impression"
+          "fa": "مرگ",
+          "en": "death"
         },
-        "id_ref": "nomen_eindruck"
+        "id_ref": "nomen_tod"
       }
     ]
   },

@@ -1,0 +1,203 @@
+{
+  "schema": "3.0",
+  "id": "verb_helfen_2",
+  "wort": "helfen",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "مفید بودن، فایده داشتن، اثر داشتن"
+    ],
+    "en": [
+      "to help (be useful, be effective)",
+      "to do good"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Gesundheit",
+    "Alltag"
+  ],
+  "ipa": "ˈhɛlfn̩",
+  "anmerkung": "oft mit Sache als Subjekt: das Medikament hilft (gegen + Akk)",
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Tabletten helfen gegen Kopfschmerzen.",
+      "uebersetzung": {
+        "fa": "این قرص‌ها برای سردرد خوب‌اند.",
+        "en": "The tablets help against headaches."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Es hilft nichts, wenn du dich aufregst, weil sich dadurch nichts ändert.",
+      "uebersetzung": {
+        "fa": "عصبانی شدنت فایده‌ای ندارد، چون با آن چیزی عوض نمی‌شود.",
+        "en": "It's no use getting worked up because that doesn't change anything."
+      }
+    }
+  ],
+  "kasus_karte": {
+    "typ": "dativ",
+    "fragen": [
+      "wem"
+    ]
+  },
+  "synonyme": [
+    {
+      "wort": "unterstützen",
+      "uebersetzung": {
+        "fa": "حمایت کردن (+ Akk)",
+        "en": "to support (+ Akk)"
+      }
+    },
+    {
+      "wort": "beistehen",
+      "uebersetzung": {
+        "fa": "یاری رساندن",
+        "en": "to stand by"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "gegen + Akk helfen",
+        "bedeutung": "wirksam sein gegen",
+        "beispiel": "Tee mit Honig hilft gegen Husten.",
+        "uebersetzung": {
+          "fa": "چای با عسل برای سرفه خوب است.",
+          "en": "Tea with honey helps against coughs."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "helfen",
+      "praeteritum": "half",
+      "partizip2": "geholfen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "helfe",
+        "du": "hilfst",
+        "er_sie_es": "hilft",
+        "wir": "helfen",
+        "ihr": "helft",
+        "sie_Sie": "helfen"
+      },
+      "praeteritum": {
+        "ich": "half",
+        "du": "halfst",
+        "er_sie_es": "half",
+        "wir": "halfen",
+        "ihr": "halft",
+        "sie_Sie": "halfen"
+      },
+      "konjunktiv1": {
+        "ich": "helfe",
+        "du": "helfest",
+        "er_sie_es": "helfe",
+        "wir": "helfen",
+        "ihr": "helfet",
+        "sie_Sie": "helfen"
+      },
+      "konjunktiv2": {
+        "ich": "hülfe",
+        "du": "hülfest",
+        "er_sie_es": "hülfe",
+        "wir": "hülfen",
+        "ihr": "hülfet",
+        "sie_Sie": "hülfen"
+      },
+      "imperativ": {
+        "du": "Hilf!",
+        "ihr": "Helft!",
+        "Sie": "Helfen Sie!"
+      }
+    },
+    "partizip1": "helfend",
+    "nominalisierung": "die Hilfe"
+  },
+  "wortnetz": {
+    "grundwort": "helfen",
+    "woerter": [
+      {
+        "wort": "das Medikament",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دارو",
+          "en": "medicine"
+        },
+        "id_ref": "nomen_medikament"
+      },
+      {
+        "wort": "nützlich",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مفید",
+          "en": "useful"
+        },
+        "id_ref": "adjektiv_nuetzlich"
+      },
+      {
+        "wort": "die Tablette",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قرص",
+          "en": "tablet"
+        },
+        "id_ref": "nomen_tablette"
+      },
+      {
+        "wort": "der Husten",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سرفه",
+          "en": "cough"
+        },
+        "id_ref": "nomen_husten"
+      },
+      {
+        "wort": "der Erfolg",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "موفقیت",
+          "en": "success"
+        },
+        "id_ref": "nomen_erfolg"
+      }
+    ]
+  },
+  "kasus_beispiele": [
+    {
+      "satz": "Kann ich Ihnen helfen?",
+      "dativ": [
+        "Ihnen"
+      ],
+      "akkusativ": [],
+      "uebersetzung": {
+        "fa": "می‌توانم به شما کمک کنم؟",
+        "en": "Can I help you?"
+      }
+    }
+  ],
+  "box": 1,
+  "nextReviewDate": null,
+  "homograph": "2"
+}

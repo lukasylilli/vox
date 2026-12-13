@@ -5,12 +5,11 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "نام داشتن",
-      "معنی دادن"
+      "نام داشتن، اسم (کسی یا چیزی) بودن"
     ],
     "en": [
       "to be called",
-      "to mean"
+      "to be named"
     ]
   },
   "niveau": "A1",
@@ -19,7 +18,7 @@
     "Alltag"
   ],
   "ipa": "ˈhaɪ̯sn̩",
-  "anmerkung": "Unregelmäßig (hieß, geheißen; wie verheißen) — steht in der Liste der regelmäßigen Verben, wird aber unregelmäßig konjugiert (Duden). Unpersönlich: «es heißt, dass …» (man sagt). «das heißt» (d. h.). Gehoben: «jemanden willkommen heißen».",
+  "anmerkung": "Unregelmäßig (hieß, geheißen; wie verheißen) — steht in der Liste der regelmäßigen Verben, wird aber unregelmäßig konjugiert (Duden).",
   "berufe": [],
   "anstoessig": null,
   "zeitlich": null,
@@ -35,11 +34,21 @@
     },
     {
       "niveau": "B1",
-      "satz": "Was heißt dieses Wort auf Deutsch, wenn man es wörtlich übersetzt?",
+      "satz": "Das Dorf, in dem meine Großeltern wohnen, heißt Schwarzach.",
       "uebersetzung": {
-        "fa": "این کلمه اگر لفظ‌به‌لفظ ترجمه شود، به آلمانی چه معنایی دارد؟",
-        "en": "What does this word mean in German if you translate it literally?"
+        "fa": "روستایی که پدربزرگ و مادربزرگم در آن زندگی می‌کنند، اسمش شوارتساخ است.",
+        "en": "The village where my grandparents live is called Schwarzach."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wie heißen Sie?",
+      "uebersetzung": {
+        "fa": "اسمتان چیست؟",
+        "en": "What is your name?"
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [],
@@ -124,26 +133,6 @@
         "id_ref": "verb_nennen"
       },
       {
-        "wort": "bedeuten",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "معنی دادن",
-          "en": "to mean"
-        },
-        "id_ref": "verb_bedeuten"
-      },
-      {
-        "wort": "die Bedeutung",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "معنی",
-          "en": "meaning"
-        },
-        "id_ref": "nomen_bedeutung"
-      },
-      {
         "wort": "verheißen",
         "wortart": "verb",
         "niveau": "C2",
@@ -152,6 +141,26 @@
           "en": "to promise"
         },
         "id_ref": "verb_verheissen"
+      },
+      {
+        "wort": "das Dorf",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "روستا",
+          "en": "village"
+        },
+        "id_ref": "nomen_dorf"
+      },
+      {
+        "wort": "die Stadt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شهر",
+          "en": "city"
+        },
+        "id_ref": "nomen_stadt"
       }
     ]
   },

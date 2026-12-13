@@ -5,12 +5,11 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "(به جمعی) پیوستن، از راه رسیدن",
-      "(به آنچه هست) اضافه شدن («hinzu kommt, dass …» = به این‌ها اضافه کن که …)"
+      "(به جمعی) پیوستن، (سر رسیدن و) حاضر بودن"
     ],
     "en": [
-      "to join, to arrive",
-      "to be added («hinzu kommt, dass …» = on top of that …)"
+      "to join",
+      "to arrive (and be present)"
     ]
   },
   "niveau": "B2",
@@ -31,10 +30,10 @@
     },
     {
       "niveau": "B2",
-      "satz": "Die Wohnung ist zu klein; hinzu kommt, dass die Miete viel zu hoch ist.",
+      "satz": "Als der Streit begann, kam zufällig ein Polizist hinzu, sodass alles schnell vorbei war.",
       "uebersetzung": {
-        "fa": "آپارتمان خیلی کوچک است؛ به این اضافه کن که اجاره‌اش هم خیلی بالاست.",
-        "en": "The flat is too small; on top of that, the rent is far too high."
+        "fa": "وقتی دعوا شروع شد، تصادفاً یک پلیس سر رسید، طوری که همه چیز زود تمام شد.",
+        "en": "When the fight started, a police officer happened to arrive, so it was all over quickly."
       }
     }
   ],
@@ -74,17 +73,7 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "zu + Dat hinzukommen",
-        "bedeutung": "sich einer Gruppe anschließen; zu etwas addiert werden",
-        "beispiel": "Zu den Kosten kommt noch die Steuer hinzu.",
-        "uebersetzung": {
-          "fa": "مالیات هم به هزینه‌ها اضافه می‌شود.",
-          "en": "Tax is added to the costs."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "hinzukommen",
       "praeteritum": "kam hinzu",
@@ -161,34 +150,34 @@
         "id_ref": "verb_dazukommen"
       },
       {
-        "wort": "außerdem",
-        "wortart": "adverb",
+        "wort": "die Polizei",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پلیس",
+          "en": "police"
+        },
+        "id_ref": "nomen_polizei"
+      },
+      {
+        "wort": "der Kollege",
+        "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "علاوه بر این",
-          "en": "besides"
+          "fa": "همکار",
+          "en": "colleague"
         },
-        "id_ref": "adverb_ausserdem"
+        "id_ref": "nomen_kollege"
       },
       {
-        "wort": "zusätzlich",
-        "wortart": "adjektiv",
+        "wort": "das Mitglied",
+        "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "اضافی",
-          "en": "additional"
+          "fa": "عضو",
+          "en": "member"
         },
-        "id_ref": "adjektiv_zusaetzlich"
-      },
-      {
-        "wort": "hinzu",
-        "wortart": "adverb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "افزون بر آن",
-          "en": "in addition"
-        },
-        "id_ref": "adverb_hinzu"
+        "id_ref": "nomen_mitglied"
       }
     ]
   },
