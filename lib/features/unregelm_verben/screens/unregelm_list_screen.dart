@@ -7,13 +7,25 @@ import '../../../core/constants/app_routes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/filter_accordion.dart';
 import '../../../core/widgets/filter_chip_bar.dart';
-import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_search_field.dart';
 import '../controllers/unregelm_controller.dart';
 import '../models/unregelm_verb.dart';
-import '../widgets/verb_class_badge.dart';
 import '../../../core/widgets/vox_button.dart';
-import '../../../core/widgets/deutsch_text.dart';
+import '../../auswendiglernen/widgets/deck_karten_liste.dart';
+import '../../leitner/data/standard_decks.dart' show standardDeckPraefix;
+import '../../leitner/screens/uebung_sitzung_screen.dart';
+
+/// Buch-Deck dieses Auswendiglernen-Decks im Leitner (Prinzip 8).
+const unregelmBuchDeck = '${standardDeckPraefix}buch:unregelmaessige_verben';
+
+/// Etikett unter der Karte: das Ablaut-Muster (z. B. «i-a-u»), nur wenn
+/// es eines ist — «mixed», «dental», «modal» o. Ä. ⇒ kein Etikett.
+String? _ablautEtikett(String muster) {
+  final m = muster.trim();
+  return RegExp(r'^[a-zäöü]{1,3}(-[a-zäöü]{1,3}){2,3}$').hasMatch(m)
+      ? m
+      : null;
+}
 
 class UnregelmListScreen extends ConsumerStatefulWidget {
   const UnregelmListScreen({super.key});
@@ -110,15 +122,27 @@ class _UnregelmListScreenState extends ConsumerState<UnregelmListScreen> {
       appBar: AppBar(
         title: Text(AppL10n.t(context, 'unregelm_title')),
         actions: [
+          // Freie Übung (wie Deck ③–⑤): alle Karten des Buch-Decks, ohne
+          // Limit und ohne Fortschritt (Leitner-Übung: im Leitner).
+          VoxIconButton(
+            key: const ValueKey('deck_uebungen'),
+            icon: Icons.fitness_center_rounded,
+            tooltip: AppL10n.t(context, 'uebungen_titel'),
+            onPressed: () =>
+                uebungAuswahlZeigen(context, unregelmBuchDeck, frei: true),
+          ),
           VoxIconButton(
             icon: Icons.menu_book_rounded,
             tooltip  : AppL10n.t(context, 'view_grammar'),
             onPressed: () => context.push(AppRoutes.unregelVerbenGrammar),
           ),
+          // Prüfung nach Lektionen (ersetzt das alte Quiz, wie Deck ①–⑤).
           VoxIconButton(
-            icon: Icons.quiz_rounded,
-            tooltip  : AppL10n.t(context, 'start_quiz'),
-            onPressed: () => context.push(AppRoutes.unregelVerbenQuiz),
+            key: const ValueKey('deck_pruefung'),
+            icon: Icons.assignment_turned_in_rounded,
+            tooltip  : AppL10n.t(context, 'lektion_pruefung'),
+            onPressed: () =>
+                context.push(AppRoutes.lektionen(unregelmBuchDeck)),
           ),
         ],
       ),
@@ -188,124 +212,27 @@ class _UnregelmListScreenState extends ConsumerState<UnregelmListScreen> {
                             v.meaningFa.contains(_query))
                         .toList();
 
-                if (list.isEmpty) {
-                  return Center(
-                      child: Text(AppL10n.t(context, 'empty_filter')));
-                }
-
-                return ListView.separated(
-                  padding         : const EdgeInsets.fromLTRB(12, 8, 12, 80),
-                  itemCount       : list.length,
-                  separatorBuilder: (_, _) => const SizedBox(height: 6),
-                  itemBuilder     : (_, i) => _VerbTile(list[i]),
+                // Prinzip 9 (wie Deck ③–⑤, Lukas 2026-12-13: «in zwei
+                // Orten — Wortschatz und Auswendiglernen»): Zeilen wie in
+                // «Alle Wörter» = die Karten der Deck-Bedeutung; darunter
+                // als Etikett das Ablaut-Muster (nur wenn eindeutig — Regel
+                // 3: lieber kein Etikett als ein falsches).
+                return DeckKartenListe(
+                  kartenIds: [
+                    for (final v in list)
+                      if (v.karte case final k?) k,
+                  ],
+                  etiketten: {
+                    for (final v in list)
+                      if (v.karte case final k?)
+                        if (_ablautEtikett(v.ablautPattern) case final a?)
+                          k: a,
+                  },
                 );
               },
             ),
           ),
         ],
-      ),
-    );
-  }
-}
-
-// ─── verb tile ────────────────────────────────────────────────────────────────
-
-class _VerbTile extends StatelessWidget {
-  const _VerbTile(this.verb);
-  final UnregelmVerb verb;
-
-  @override
-  Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-    final tt = Theme.of(context).textTheme;
-
-    return Card(
-      margin: EdgeInsets.zero,
-      child : InkWell(
-        borderRadius: BorderRadius.circular(12),
-        onTap       : () =>
-            context.push(AppRoutes.unregelVerbenDetail(verb.id)),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
-          child: Row(
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: [
-                        Flexible(
-                          child: DeutschText(ganzeZeile: false, 
-                            verb.verbInfinitive,
-                            style: tt.titleMedium
-                                ?.copyWith(fontWeight: FontWeight.w700),
-                          ),
-                        ),
-                        const SizedBox(width: 6),
-                        _AblautChip(verb.ablautPattern),
-                      ],
-                    ),
-                    const SizedBox(height: 2),
-                    DeutschText(ganzeZeile: false, 
-                      '${verb.principalParts.praeteritum}  ·  ${verb.principalParts.partizipIi}',
-                      style: tt.bodySmall?.copyWith(
-                          color: cs.onSurfaceVariant,
-                          fontStyle: FontStyle.italic),
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      AppL10n.meaning(context,
-                          fa: verb.meaningFa, en: verb.meaningEn),
-                      style: tt.bodySmall
-                          ?.copyWith(color: cs.onSurfaceVariant),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(width: 8),
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.end,
-                children: [
-                  VerbClassBadge(verb.verbClass, small: true),
-                  const SizedBox(height: 4),
-                  VoxBadge.level(verb.cefrLevel, small: true),
-                ],
-              ),
-              const SizedBox(width: 4),
-              const Icon(Icons.chevron_right_rounded, size: 18),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _AblautChip extends StatelessWidget {
-  const _AblautChip(this.pattern);
-  final String pattern;
-
-  @override
-  Widget build(BuildContext context) {
-    if (pattern.isEmpty) return const SizedBox.shrink();
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
-      decoration: BoxDecoration(
-        color       : const Color(0xFF37474F).withValues(alpha: 0.10),
-        borderRadius: BorderRadius.circular(4),
-        border      : Border.all(
-            color: const Color(0xFF37474F).withValues(alpha: 0.3)),
-      ),
-      child: DeutschText(ganzeZeile: false,
-        pattern,
-        style: const TextStyle(
-          fontSize  : 9,
-          color     : Color(0xFF37474F),
-          fontWeight: FontWeight.w600,
-        ),
       ),
     );
   }

@@ -88,6 +88,7 @@ class UnregelmVerb {
     required this.exampleEn,
     required this.note,
     this.noteEn = '',
+    this.karte,
   });
 
   final int               id;
@@ -112,6 +113,12 @@ class UnregelmVerb {
   final String            exampleEn;
   final String            note;   // FA-Hinweis
   final String            noteEn; // EN-Hinweis (فاز L: nur EINE Sprache wird gezeigt)
+
+  /// Prompt-Karte der Deck-Bedeutung (wie Deck ③–⑤): diese Karte zeigt die
+  /// Deck-Liste in Auswendiglernen, und sie steht im Buch «Unregelmäßige
+  /// Verben» (Wortschatz-Filter + Leitner). Wandert die Deck-Bedeutung bei
+  /// der Duden-Prüfung auf eine andere Karte, wird nur dieses Feld geändert.
+  final String?           karte;
 
   factory UnregelmVerb.fromJson(Map<String, dynamic> j) => UnregelmVerb(
         id                 : j['id']                  as int,
@@ -138,5 +145,6 @@ class UnregelmVerb {
         exampleEn          : j['example_en']           as String? ?? '',
         note               : j['note']                 as String? ?? '',
         noteEn             : j['note_en']              as String? ?? '',
+        karte              : j['karte']                as String?,
       );
 }
