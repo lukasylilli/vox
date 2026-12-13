@@ -2,26 +2,28 @@
   "schema": "3.0",
   "id": "verb_werden",
   "wort": "werden",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "شدن",
-      "(فعل کمکی آینده) خواهم ...",
-      "(فعل کمکی مجهول)"
+      "(به حالتی) درآمدن، شدن (سرد، بیمار، پیر)",
+      "(حالی به کسی) دست دادن (mir wird schlecht)"
     ],
     "en": [
-      "to become",
-      "will (future auxiliary)",
-      "(passive auxiliary)"
+      "to become, to get, to grow (cold, ill, old)",
+      "(a feeling) to come over someone"
     ]
   },
   "niveau": "A1",
   "themen": [
-    "Alltag",
-    "Grammatik"
+    "Alltag"
   ],
   "ipa": "ˈveːɐ̯dn̩",
-  "anmerkung": "Unregelmäßig (wird, wurde, ist geworden). Hilfsverb für Futur («ich werde fahren») und Passiv; im Passiv lautet das Partizip II «worden» («ist gefragt worden»). Konjunktiv II «würde» auch in der würde-Form.",
+  "anmerkung": "unpersönlich: mir wird übel / kalt. Perfekt: ist geworden.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -33,15 +35,48 @@
     },
     {
       "niveau": "B1",
-      "satz": "Als ich ein Kind war, wollte ich Arzt werden, weil ich Menschen helfen wollte.",
+      "satz": "Im Bus wurde mir plötzlich schlecht, deshalb bin ich an der nächsten Haltestelle ausgestiegen.",
       "uebersetzung": {
-        "fa": "وقتی بچه بودم، می‌خواستم پزشک شوم، چون می‌خواستم به مردم کمک کنم.",
-        "en": "When I was a child, I wanted to become a doctor because I wanted to help people."
+        "fa": "در اتوبوس ناگهان حالم بد شد، برای همین در ایستگاه بعدی پیاده شدم.",
+        "en": "I suddenly felt sick on the bus, so I got off at the next stop."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ]
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Es wird kälter.",
+      "uebersetzung": {
+        "fa": "هوا سردتر می‌شود.",
+        "en": "It's getting colder."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "فعل کمکی آینده (Futur I) و مجهول (Passiv). در Passiv: worden (نه geworden): Das Buch wurde geschrieben.",
+        "en": "The auxiliary for the future (Futur I) and the passive. In the passive: worden (not geworden): Das Buch wurde geschrieben."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
   "synonyme": [],
-  "antonyme": [],
+  "antonyme": [
+    {
+      "wort": "bleiben",
+      "uebersetzung": {
+        "fa": "ماندن",
+        "en": "to stay"
+      }
+    }
+  ],
   "komposita": [],
   "etymologie": null,
   "details": {
@@ -50,17 +85,7 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "zu + Dat werden",
-        "bedeutung": "sich in etwas verwandeln",
-        "beispiel": "Das Wasser ist zu Eis geworden.",
-        "uebersetzung": {
-          "fa": "آب یخ زده است.",
-          "en": "The water has turned to ice."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "werden",
       "praeteritum": "wurde",
@@ -106,7 +131,11 @@
       }
     },
     "partizip1": "werdend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "unregelmaessig",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -132,34 +161,34 @@
         "id_ref": "verb_bleiben"
       },
       {
-        "wort": "entstehen",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "krank",
+        "wortart": "adjektiv",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "به وجود آمدن",
-          "en": "to arise"
+          "fa": "بیمار",
+          "en": "ill"
         },
-        "id_ref": "verb_entstehen"
+        "id_ref": "adjektiv_krank"
       },
       {
-        "wort": "die Zukunft",
-        "wortart": "nomen",
+        "wort": "kalt",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سرد",
+          "en": "cold"
+        },
+        "id_ref": "adjektiv_kalt"
+      },
+      {
+        "wort": "reich",
+        "wortart": "adjektiv",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "آینده",
-          "en": "future"
+          "fa": "ثروتمند",
+          "en": "rich"
         },
-        "id_ref": "nomen_zukunft"
-      },
-      {
-        "wort": "die Entwicklung",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "رشد، تحول",
-          "en": "development"
-        },
-        "id_ref": "nomen_entwicklung"
+        "id_ref": "adjektiv_reich"
       }
     ]
   },

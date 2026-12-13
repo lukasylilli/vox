@@ -2,17 +2,16 @@
   "schema": "3.0",
   "id": "verb_sein",
   "wort": "sein",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "بودن",
-      "وجود داشتن",
-      "(فعل کمکی) برای ساختن زمان گذشته"
+      "بودن، (حالت یا صفتی) داشتن",
+      "(کسی یا چیزی) بودن، (حاصل جمع) شدن"
     ],
     "en": [
-      "to be",
-      "to exist",
-      "(auxiliary) to have (perfect tense)"
+      "to be (a state, a quality)",
+      "to be (identity); to make (in sums)"
     ]
   },
   "niveau": "A1",
@@ -21,7 +20,11 @@
     "Grammatik"
   ],
   "ipa": "zaɪ̯n",
-  "anmerkung": "Hilfsverb für Perfekt/Plusquamperfekt vieler Verben (Ich bin gegangen). Nicht verwechseln mit dem Possessivpronomen «sein».",
+  "anmerkung": "unpersönlich: mir ist kalt / schlecht. Nicht verwechseln mit dem Possessivpronomen «sein».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -33,14 +36,32 @@
     },
     {
       "niveau": "B2",
-      "satz": "Wenn ich mehr Zeit hätte, wäre ich gern öfter bei meiner Familie.",
+      "satz": "Wenn ich mehr Zeit hätte, wäre ich bestimmt entspannter und hätte öfter gute Laune.",
       "uebersetzung": {
-        "fa": "اگر وقت بیشتری داشتم، دوست داشتم بیشتر پیش خانواده‌ام باشم.",
-        "en": "If I had more time, I would like to be with my family more often."
+        "fa": "اگر وقت بیشتری داشتم، حتماً آرام‌تر بودم و بیشتر سرحال بودم.",
+        "en": "If I had more time, I would certainly be more relaxed and in a good mood more often."
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wo bist du gewesen?",
+      "uebersetzung": {
+        "fa": "کجا بودی؟",
+        "en": "Where have you been?"
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
   "deck_hinweise": [
+    {
+      "text": {
+        "fa": "کاملاً نامنظم — فعل کمکی sein. صرف کامل Präsens: bin/bist/ist/sind/seid/sind.",
+        "en": "Completely irregular — the auxiliary sein. Full present conjugation: bin/bist/ist/sind/seid/sind."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    },
     {
       "text": {
         "fa": "موافق بودن",
@@ -58,15 +79,7 @@
       "muster": "sein gegen + Akk"
     }
   ],
-  "synonyme": [
-    {
-      "wort": "existieren",
-      "uebersetzung": {
-        "fa": "وجود داشتن",
-        "en": "to exist"
-      }
-    }
-  ],
+  "synonyme": [],
   "antonyme": [],
   "komposita": [],
   "etymologie": null,
@@ -79,21 +92,27 @@
     "rektion": [
       {
         "muster": "sein für + Akk",
-        "bedeutung": null,
+        "bedeutung": "etwas befürworten",
         "beispiel": "Ich bin für eine schnelle Lösung des Problems.",
         "uebersetzung": {
           "fa": "من موافق یک راه‌حل سریع مشکل هستم.",
           "en": "I am in favour of a quick solution to the problem."
-        }
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
       },
       {
         "muster": "sein gegen + Akk",
-        "bedeutung": null,
+        "bedeutung": "etwas ablehnen",
         "beispiel": "Die Mehrheit ist gegen die geplante Steuererhöhung.",
         "uebersetzung": {
           "fa": "اکثریت با افزایش مالیاتی که برنامه‌ریزی شده مخالف است.",
           "en": "The majority is against the planned tax increase."
-        }
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -141,11 +160,25 @@
       }
     },
     "partizip1": "seiend",
-    "nominalisierung": "das Sein"
+    "nominalisierung": "das Sein",
+    "praefix": null,
+    "verbklasse": "unregelmaessig",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
+      {
+        "wort": "müde",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خسته",
+          "en": "tired"
+        },
+        "id_ref": "adjektiv_muede"
+      },
       {
         "wort": "haben",
         "wortart": "verb",
@@ -155,16 +188,6 @@
           "en": "to have"
         },
         "id_ref": "verb_haben"
-      },
-      {
-        "wort": "werden",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "شدن",
-          "en": "to become"
-        },
-        "id_ref": "verb_werden"
       },
       {
         "wort": "bleiben",
@@ -177,24 +200,24 @@
         "id_ref": "verb_bleiben"
       },
       {
-        "wort": "das Dasein",
-        "wortart": "nomen",
-        "niveau": "C1",
+        "wort": "werden",
+        "wortart": "verb",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "هستی، زندگی",
-          "en": "existence"
+          "fa": "شدن",
+          "en": "to become"
         },
-        "id_ref": "nomen_dasein"
+        "id_ref": "verb_werden"
       },
       {
-        "wort": "anwesend",
-        "wortart": "adjektiv",
+        "wort": "der Zustand",
+        "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "حاضر",
-          "en": "present"
+          "fa": "وضعیت",
+          "en": "condition"
         },
-        "id_ref": "adjektiv_anwesend"
+        "id_ref": "nomen_zustand"
       }
     ]
   },

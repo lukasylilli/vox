@@ -1,0 +1,191 @@
+{
+  "schema": "3.0",
+  "id": "verb_werden_2",
+  "wort": "werden",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "شدن (شغل، نقش)",
+      "تبدیل شدن (به)، (از چیزی) درآمدن؛ (زمان) رسیدن"
+    ],
+    "en": [
+      "to become (a profession, a role)",
+      "to turn into, to come of; (time) to be getting on for"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Beruf",
+    "Leben"
+  ],
+  "ipa": "ˈveːɐ̯dn̩",
+  "anmerkung": "zu etwas werden; aus etwas wird etwas; es wird Zeit.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Sie will Ärztin werden.",
+      "uebersetzung": {
+        "fa": "او می‌خواهد پزشک شود.",
+        "en": "She wants to become a doctor."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Als ich ein Kind war, wollte ich Arzt werden, weil ich Menschen helfen wollte.",
+      "uebersetzung": {
+        "fa": "وقتی بچه بودم، می‌خواستم پزشک شوم، چون می‌خواستم به مردم کمک کنم.",
+        "en": "When I was a child, I wanted to become a doctor because I wanted to help people."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "zu + Dat werden",
+        "bedeutung": "sich in etwas verwandeln",
+        "beispiel": "Das Wasser ist zu Eis geworden.",
+        "uebersetzung": {
+          "fa": "آب یخ زده است.",
+          "en": "The water has turned to ice."
+        },
+        "frage_sache": "wozu",
+        "frage_person": "zu wem",
+        "register": "neutral"
+      },
+      {
+        "muster": "aus + Dat werden",
+        "bedeutung": "sich aus etwas entwickeln",
+        "beispiel": "Aus der Idee wurde ein großes Projekt.",
+        "uebersetzung": {
+          "fa": "از آن فکر یک پروژه‌ی بزرگ درآمد.",
+          "en": "The idea turned into a big project."
+        },
+        "frage_sache": "woraus",
+        "frage_person": "aus wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "werden",
+      "praeteritum": "wurde",
+      "partizip2": "geworden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "werde",
+        "du": "wirst",
+        "er_sie_es": "wird",
+        "wir": "werden",
+        "ihr": "werdet",
+        "sie_Sie": "werden"
+      },
+      "praeteritum": {
+        "ich": "wurde",
+        "du": "wurdest",
+        "er_sie_es": "wurde",
+        "wir": "wurden",
+        "ihr": "wurdet",
+        "sie_Sie": "wurden"
+      },
+      "konjunktiv1": {
+        "ich": "werde",
+        "du": "werdest",
+        "er_sie_es": "werde",
+        "wir": "werden",
+        "ihr": "werdet",
+        "sie_Sie": "werden"
+      },
+      "konjunktiv2": {
+        "ich": "würde",
+        "du": "würdest",
+        "er_sie_es": "würde",
+        "wir": "würden",
+        "ihr": "würdet",
+        "sie_Sie": "würden"
+      },
+      "imperativ": {
+        "du": "Werde!",
+        "ihr": "Werdet!",
+        "Sie": "Werden Sie!"
+      }
+    },
+    "partizip1": "werdend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "unregelmaessig",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Beruf",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شغل",
+          "en": "profession"
+        },
+        "id_ref": "nomen_beruf"
+      },
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "die Zukunft",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آینده",
+          "en": "future"
+        },
+        "id_ref": "nomen_zukunft"
+      },
+      {
+        "wort": "entwickeln",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "تبدیل شدن (به)",
+          "en": "to develop into"
+        },
+        "homograph": "2",
+        "id_ref": "verb_entwickeln_2"
+      },
+      {
+        "wort": "der Wunsch",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آرزو",
+          "en": "wish"
+        },
+        "id_ref": "nomen_wunsch"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
