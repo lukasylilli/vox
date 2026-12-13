@@ -2,15 +2,16 @@
   "schema": "3.0",
   "id": "verb_tun",
   "wort": "tun",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "انجام دادن، کردن",
-      "(محاوره) گذاشتن"
+      "(به کسی کاری) کردن، (لطفی) کردن"
     ],
     "en": [
       "to do",
-      "(colloquial) to put"
+      "to do (something to/for someone)"
     ]
   },
   "niveau": "A1",
@@ -18,7 +19,11 @@
     "Alltag"
   ],
   "ipa": "tuːn",
-  "anmerkung": "Imperativ Singular auch «Tue!». Umgangssprachlich «tun» = legen/stellen (Tu das in den Schrank!).",
+  "anmerkung": "Imperativ Singular auch «Tue!».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -26,23 +31,43 @@
       "uebersetzung": {
         "fa": "امروز چه کار می‌کنی؟",
         "en": "What are you doing today?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Was"
+        ]
       }
     },
     {
       "niveau": "B2",
       "satz": "Ich habe alles getan, was ich konnte, aber der Fehler war nicht zu finden.",
       "uebersetzung": {
-        "fa": "هر کاری از دستم برمی‌آمد کردم، اما اشتباه پیدا نشد.",
-        "en": "I did everything I could, but the mistake couldn't be found."
+        "fa": "هر کاری از دستم برمی‌آمد کردم، ولی خطا پیدا نشد.",
+        "en": "I did everything I could, but the mistake could not be found."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "alles"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Was tust du gerade?",
+      "uebersetzung": {
+        "fa": "الان داری چیکار می‌کنی؟",
+        "en": "What are you doing right now?"
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
     {
       "wort": "machen",
       "uebersetzung": {
-        "fa": "انجام دادن، ساختن",
-        "en": "to do, to make"
+        "fa": "انجام دادن",
+        "en": "to do"
       }
     }
   ],
@@ -57,22 +82,16 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "so tun, als ob + Nebensatz",
-        "bedeutung": "etwas vortäuschen",
-        "beispiel": "Er tut so, als ob er schläft.",
-        "uebersetzung": {
-          "fa": "وانمود می‌کند که خواب است.",
-          "en": "He's pretending to be asleep."
-        }
-      },
-      {
         "muster": "mit + Dat zu tun haben",
         "bedeutung": "mit etwas in Beziehung stehen",
         "beispiel": "Das hat mit dir nichts zu tun.",
         "uebersetzung": {
           "fa": "این ربطی به تو ندارد.",
           "en": "That has nothing to do with you."
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -120,7 +139,11 @@
       }
     },
     "partizip1": "tund",
-    "nominalisierung": "die Tat"
+    "nominalisierung": "die Tat",
+    "praefix": null,
+    "verbklasse": "unregelmaessig",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -131,9 +154,19 @@
         "niveau": "A1",
         "uebersetzung": {
           "fa": "انجام دادن",
-          "en": "to do, to make"
+          "en": "to do"
         },
         "id_ref": "verb_machen"
+      },
+      {
+        "wort": "erledigen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انجام دادن",
+          "en": "to take care of"
+        },
+        "id_ref": "verb_erledigen"
       },
       {
         "wort": "die Tat",
@@ -146,32 +179,22 @@
         "id_ref": "nomen_tat"
       },
       {
-        "wort": "wehtun",
+        "wort": "handeln",
         "wortart": "verb",
-        "niveau": "A2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "درد کردن",
-          "en": "to hurt"
+          "fa": "عمل کردن",
+          "en": "to act"
         },
-        "id_ref": "verb_wehtun"
-      },
-      {
-        "wort": "leidtun",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "متأسف بودن",
-          "en": "to be sorry"
-        },
-        "id_ref": "verb_leidtun"
+        "id_ref": "verb_handeln"
       },
       {
         "wort": "tätig",
         "wortart": "adjektiv",
-        "niveau": "B2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "فعال، شاغل",
-          "en": "active, employed"
+          "fa": "فعال",
+          "en": "active"
         },
         "id_ref": "adjektiv_taetig"
       }

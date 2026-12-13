@@ -2,15 +2,16 @@
   "schema": "3.0",
   "id": "verb_wachsen",
   "wort": "wachsen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "رشد کردن، بزرگ شدن",
-      "افزایش یافتن"
+      "(انسان، گیاه، مو) رشد کردن، بزرگ شدن",
+      "(گیاه) روییدن، سبز شدن"
     ],
     "en": [
-      "to grow",
-      "to increase"
+      "to grow (people, plants, hair)",
+      "(plants) to grow (somewhere)"
     ]
   },
   "niveau": "A2",
@@ -19,38 +20,55 @@
     "Alltag"
   ],
   "ipa": "ˈvaksn̩",
-  "anmerkung": "Unregelmäßig (wächst, wuchs, ist gewachsen). Nicht verwechseln mit dem regelmäßigen «wachsen» (= mit Wachs einreiben: wachste, gewachst).",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Die Kinder wachsen schnell.",
+      "satz": "Im Garten wächst viel Gras.",
       "uebersetzung": {
-        "fa": "بچه‌ها زود بزرگ می‌شوند.",
-        "en": "Children grow fast."
+        "fa": "در باغ چمن زیادی می‌روید.",
+        "en": "A lot of grass grows in the garden."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Weil die Stadt immer weiter wächst, werden mehr Wohnungen gebraucht.",
+      "niveau": "B2",
+      "satz": "Weil es diesen Sommer viel geregnet hat, sind die Tomaten im Garten besonders gut gewachsen.",
       "uebersetzung": {
-        "fa": "چون شهر مدام بزرگ‌تر می‌شود، به خانه‌های بیشتری نیاز است.",
-        "en": "Because the city keeps growing, more flats are needed."
+        "fa": "چون این تابستان زیاد باران آمد، گوجه‌فرنگی‌های باغ خیلی خوب رشد کردند.",
+        "en": "Because it rained a lot this summer, the tomatoes in the garden grew especially well."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Kinder wachsen so schnell.",
+      "uebersetzung": {
+        "fa": "بچه‌ها خیلی سریع رشد می‌کنند.",
+        "en": "Children grow so quickly."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "sein (تغییر حالت).",
+        "en": "sein (change of state)."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [
     {
-      "wort": "zunehmen",
+      "wort": "gedeihen",
       "uebersetzung": {
-        "fa": "زیاد شدن",
-        "en": "to increase"
-      }
-    },
-    {
-      "wort": "steigen",
-      "uebersetzung": {
-        "fa": "بالا رفتن",
-        "en": "to rise"
+        "fa": "خوب رشد کردن، بالیدن",
+        "en": "to thrive"
       }
     }
   ],
@@ -60,13 +78,6 @@
       "uebersetzung": {
         "fa": "کوچک شدن",
         "en": "to shrink"
-      }
-    },
-    {
-      "wort": "sinken",
-      "uebersetzung": {
-        "fa": "کاهش یافتن",
-        "en": "to fall"
       }
     }
   ],
@@ -78,17 +89,7 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "jemandem (Dat) über den Kopf wachsen",
-        "bedeutung": "zu viel für jemanden werden",
-        "beispiel": "Die Arbeit wächst mir über den Kopf.",
-        "uebersetzung": {
-          "fa": "کار از توانم بیرون شده است.",
-          "en": "The work is getting too much for me."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "wachsen",
       "praeteritum": "wuchs",
@@ -134,7 +135,11 @@
       }
     },
     "partizip1": "wachsend",
-    "nominalisierung": "das Wachstum"
+    "nominalisierung": "das Wachstum",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "a-u-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -150,11 +155,31 @@
         "id_ref": "adjektiv_gross"
       },
       {
+        "wort": "der Baum",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "درخت",
+          "en": "tree"
+        },
+        "id_ref": "nomen_baum"
+      },
+      {
+        "wort": "die Pflanze",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گیاه",
+          "en": "plant"
+        },
+        "id_ref": "nomen_pflanze"
+      },
+      {
         "wort": "aufwachsen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "بزرگ شدن، پرورش یافتن",
+          "fa": "بزرگ شدن",
           "en": "to grow up"
         },
         "id_ref": "verb_aufwachsen"
@@ -168,26 +193,6 @@
           "en": "growth"
         },
         "id_ref": "nomen_wachstum"
-      },
-      {
-        "wort": "erwachsen",
-        "wortart": "adjektiv",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "بزرگسال",
-          "en": "adult"
-        },
-        "id_ref": "adjektiv_erwachsen"
-      },
-      {
-        "wort": "der Erwachsene",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "بزرگسال",
-          "en": "adult"
-        },
-        "id_ref": "nomen_erwachsene"
       }
     ]
   },

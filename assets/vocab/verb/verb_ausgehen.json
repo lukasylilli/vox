@@ -2,19 +2,16 @@
   "schema": "3.0",
   "id": "verb_ausgehen",
   "wort": "ausgehen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "(برای تفریح) بیرون رفتن",
-      "تمام شدن (پول، بنزین)",
-      "خاموش شدن (چراغ، آتش)",
-      "(von etwas ausgehen) فرض کردن"
+      "(از خانه) بیرون رفتن",
+      "(برای تفریح، شام یا رقص) بیرون رفتن"
     ],
     "en": [
-      "to go out",
-      "to run out",
-      "to go out (light)",
-      "to assume"
+      "to go out (of the house)",
+      "to go out (for fun, a meal, dancing)"
     ]
   },
   "niveau": "A2",
@@ -24,58 +21,46 @@
   ],
   "ipa": "ˈaʊ̯sˌɡeːən",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
       "satz": "Am Samstag gehen wir aus.",
       "uebersetzung": {
         "fa": "شنبه بیرون می‌رویم.",
-        "en": "On Saturday we're going out."
+        "en": "We are going out on Saturday."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Ich gehe davon aus, dass alle pünktlich kommen, weil die Prüfung wichtig ist.",
+      "niveau": "B2",
+      "satz": "Weil wir beide die ganze Woche viel gearbeitet hatten, sind wir am Freitag schön essen ausgegangen.",
       "uebersetzung": {
-        "fa": "فرض را بر این می‌گذارم که همه سر وقت می‌آیند، چون امتحان مهم است.",
-        "en": "I assume that everyone will arrive on time because the exam is important."
+        "fa": "چون هر دو تمام هفته زیاد کار کرده بودیم، جمعه برای یک شام خوب بیرون رفتیم.",
+        "en": "Because we had both worked a lot all week, we went out for a nice meal on Friday."
       }
     }
   ],
   "weitere_beispiele": [
     {
-      "satz": "Ich gehe davon aus, dass er die Arbeit rechtzeitig fertigstellen wird.",
+      "satz": "Gehst du heute Abend aus?",
       "uebersetzung": {
-        "fa": "فرض می‌کنم که او به موقع کار را تمام خواهد کرد.",
-        "en": "I assume he will finish the work on time."
+        "fa": "امشب بیرون می‌روی؟",
+        "en": "Are you going out tonight?"
       },
-      "quelle": "praepositionen"
-    },
-    {
-      "satz": "Die Polizei geht von einem Unfall aus.",
-      "uebersetzung": {
-        "fa": "پلیس یک تصادف را فرض می‌کند.",
-        "en": "The police are assuming it was an accident."
-      },
-      "quelle": "praepositionen"
+      "quelle": "unregelm_verben"
     }
   ],
   "deck_hinweise": [
     {
       "text": {
-        "fa": "در معنی 'فرض کردن'",
-        "en": "in the sense of 'to assume'"
+        "fa": "افزوده از منابع. معنی دوم: Das Licht ist ausgegangen (خاموش شد).",
+        "en": "Added from supplementary sources. Second meaning: Das Licht ist ausgegangen (went out)."
       },
-      "quelle": "praepositionen",
-      "muster": "von etwas ausgehen (von + Dat)"
-    },
-    {
-      "text": {
-        "fa": "در معنی 'فرض کردن' یا 'منبع چیزی بودن'",
-        "en": "in the sense of 'to assume' or 'to be the source of something'"
-      },
-      "quelle": "praepositionen",
-      "muster": "von etwas ausgehen (von + Dat)"
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -85,35 +70,21 @@
         "fa": "بیرون رفتن",
         "en": "to go out"
       }
-    },
-    {
-      "wort": "annehmen",
-      "uebersetzung": {
-        "fa": "فرض کردن",
-        "en": "to assume"
-      }
     }
   ],
   "antonyme": [
     {
-      "wort": "zu Hause bleiben",
+      "wort": "daheimbleiben",
       "uebersetzung": {
-        "fa": "خانه ماندن",
+        "fa": "در خانه ماندن",
         "en": "to stay at home"
-      }
-    },
-    {
-      "wort": "angehen",
-      "uebersetzung": {
-        "fa": "روشن شدن",
-        "en": "to come on"
       }
     }
   ],
   "komposita": [],
   "etymologie": {
-    "fa": "aus- (پیشوند: بیرون) + gehen (رفتن)",
-    "en": "aus- (prefix: out) + gehen (to go)"
+    "fa": "aus- (بیرون) + gehen (رفتن)",
+    "en": "aus- (out) + gehen (to go)"
   },
   "details": {
     "trennbar": true,
@@ -121,26 +92,7 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "von etwas ausgehen (von + Dat)",
-        "bedeutung": "etwas annehmen, voraussetzen",
-        "beispiel": "Wir gehen von einem Erfolg aus.",
-        "uebersetzung": {
-          "fa": "ما فرض را بر موفقیت می‌گذاریم.",
-          "en": "We are assuming success."
-        }
-      },
-      {
-        "muster": "jemandem ausgehen (mit Dat)",
-        "bedeutung": "jemandem fehlt bald etwas (Geld, Geduld)",
-        "beispiel": "Langsam geht mir die Geduld aus.",
-        "uebersetzung": {
-          "fa": "کم‌کم صبرم دارد تمام می‌شود.",
-          "en": "I'm slowly running out of patience."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "ausgehen",
       "praeteritum": "ging aus",
@@ -191,21 +143,14 @@
       "praefix": "aus",
       "grundverb": "gehen",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-i-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "gehen",
+    "grundwort": null,
     "woerter": [
-      {
-        "wort": "gehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "رفتن",
-          "en": "to go"
-        },
-        "id_ref": "verb_gehen"
-      },
       {
         "wort": "der Abend",
         "wortart": "nomen",
@@ -217,35 +162,44 @@
         "id_ref": "nomen_abend"
       },
       {
-        "wort": "das Licht",
-        "wortart": "nomen",
+        "wort": "tanzen",
+        "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "چراغ",
-          "en": "light, lamp"
+          "fa": "رقصیدن",
+          "en": "to dance"
         },
-        "homograph": "2",
-        "id_ref": "nomen_licht_2"
+        "id_ref": "verb_tanzen"
       },
       {
-        "wort": "annehmen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "فرض کردن، پذیرفتن",
-          "en": "to assume, to accept"
-        },
-        "id_ref": "verb_annehmen"
-      },
-      {
-        "wort": "der Ausgang",
+        "wort": "die Kneipe",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "خروجی",
-          "en": "exit"
+          "fa": "میخانه",
+          "en": "pub"
         },
-        "id_ref": "nomen_ausgang"
+        "id_ref": "nomen_kneipe"
+      },
+      {
+        "wort": "daheimbleiben",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "در خانه ماندن",
+          "en": "to stay at home"
+        },
+        "id_ref": "verb_daheimbleiben"
+      },
+      {
+        "wort": "das Nachtleben",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "زندگی شبانه",
+          "en": "nightlife"
+        },
+        "id_ref": "nomen_nachtleben"
       }
     ]
   },

@@ -1,0 +1,193 @@
+{
+  "schema": "3.0",
+  "id": "verb_ausgehen_4",
+  "wort": "ausgehen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(پیشنهاد، ابتکار) از طرف کسی بودن، از کسی ناشی شدن",
+      "(آرامش، خطر) از کسی یا چیزی ساطع شدن، حس شدن"
+    ],
+    "en": [
+      "(an idea, a suggestion) to come from someone",
+      "(calm, danger) to radiate from, to emanate from"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Kommunikation",
+    "Gefühle"
+  ],
+  "ipa": "ˈaʊ̯sˌɡeːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Idee ging von ihr aus.",
+      "uebersetzung": {
+        "fa": "این فکر از طرف او بود.",
+        "en": "The idea came from her."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Von dem alten Haus am See geht eine Ruhe aus, die alle Gäste sofort spüren.",
+      "uebersetzung": {
+        "fa": "از خانه‌ی قدیمی کنار دریاچه آرامشی حس می‌شود که همه‌ی مهمان‌ها فوراً آن را حس می‌کنند.",
+        "en": "The old house by the lake gives off a calm that all the guests feel at once."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "stammen",
+      "uebersetzung": {
+        "fa": "ناشی شدن، آمدن (از)",
+        "en": "to come from"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "aus- (بیرون) + gehen (رفتن)",
+    "en": "aus- (out) + gehen (to go)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "von + Dat ausgehen",
+        "bedeutung": "von jemandem herrühren, vorgeschlagen werden",
+        "beispiel": "Der Vorschlag ging vom Betriebsrat aus.",
+        "uebersetzung": {
+          "fa": "این پیشنهاد از طرف شورای کارکنان بود.",
+          "en": "The suggestion came from the works council."
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "ausgehen",
+      "praeteritum": "ging aus",
+      "partizip2": "ausgegangen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gehe aus",
+        "du": "gehst aus",
+        "er_sie_es": "geht aus",
+        "wir": "gehen aus",
+        "ihr": "geht aus",
+        "sie_Sie": "gehen aus"
+      },
+      "praeteritum": {
+        "ich": "ging aus",
+        "du": "gingst aus",
+        "er_sie_es": "ging aus",
+        "wir": "gingen aus",
+        "ihr": "gingt aus",
+        "sie_Sie": "gingen aus"
+      },
+      "konjunktiv1": {
+        "ich": "gehe aus",
+        "du": "gehest aus",
+        "er_sie_es": "gehe aus",
+        "wir": "gehen aus",
+        "ihr": "gehet aus",
+        "sie_Sie": "gehen aus"
+      },
+      "konjunktiv2": {
+        "ich": "ginge aus",
+        "du": "gingest aus",
+        "er_sie_es": "ginge aus",
+        "wir": "gingen aus",
+        "ihr": "ginget aus",
+        "sie_Sie": "gingen aus"
+      },
+      "imperativ": {
+        "du": "Geh aus!",
+        "ihr": "Geht aus!",
+        "Sie": "Gehen Sie aus!"
+      }
+    },
+    "partizip1": "ausgehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "aus",
+      "grundverb": "gehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-i-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Vorschlag",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پیشنهاد",
+          "en": "suggestion"
+        },
+        "id_ref": "nomen_vorschlag"
+      },
+      {
+        "wort": "stammen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ناشی شدن، آمدن (از)",
+          "en": "to come from"
+        },
+        "id_ref": "verb_stammen"
+      },
+      {
+        "wort": "die Gefahr",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خطر",
+          "en": "danger"
+        },
+        "id_ref": "nomen_gefahr"
+      },
+      {
+        "wort": "der Einfluss",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "نفوذ",
+          "en": "influence"
+        },
+        "id_ref": "nomen_einfluss"
+      },
+      {
+        "wort": "der Ursprung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "منشأ",
+          "en": "origin"
+        },
+        "id_ref": "nomen_ursprung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
