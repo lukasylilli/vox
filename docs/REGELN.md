@@ -54,6 +54,7 @@
 4. رنگ آرتیکل فقط یک منبع دارد: `GrammatikonSpec`. هیچ فایل دیگری رنگ مستقل تعریف نمی‌کند.
 5. تنها منبع ساخت کارت: `old files Lukasalmani/Wort prompt`. تنها منبع کنترل و id: `vokab_schema.dart`.
 6. id هیچ کارت منتشرشده‌ای عوض یا حذف نمی‌شود (نگهبان L.1a).
+7. **کلمه‌ی سؤالی برای شخص (`frage_person`) فقط وقتی هست که بعد از آن حرف اضافه واقعاً «آدم» بیاید** (Lukas، 2026-12-13). آزمون: یک جمله‌ی طبیعی با «حرف اضافه + آدم» بساز؛ اگر غلط یا عجیب است ⇒ `null`. مثال: از کسی **برای** چیزی تشکر می‌کنند ⇒ `danken für` فقط «wofür»، هرگز «für wen». همین‌طور gratulieren zu، teilnehmen an، helfen bei، antworten auf، anfangen/beginnen/aufhören mit، bitten um، sich bewerben um. این قاعده بر کپی کلمه‌به‌کلمه از deck مقدم است. نگهبان: `test/frage_person_test.dart` (فهرست جفت‌های «فعل + حرف اضافه» بدون آدم؛ جفت تازه همان‌جا اضافه می‌شود).
 
 **حافظه‌ی مرورگر:** VOX و Root-in روی یک نشانی‌اند و حافظه‌ی مرورگر مشترک دارند ⇒ هر کلید تازه‌ی `SharedPreferences` با `vox_` شروع می‌شود؛ کلیدهای قدیمی هرگز عوض نمی‌شوند (نگهبان: `test/speicher_schluessel_test.dart`).
 
