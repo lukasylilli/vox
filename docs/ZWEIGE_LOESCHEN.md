@@ -65,3 +65,4 @@
 - `temp/altwort-test` (2026-12-13 gemergt: Test altwort_karte nach Teilung von helfen)
 - `temp/deck6-liste` (2026-12-13 gemergt: Deck ⑥ in Auswendiglernen als DeckKartenListe)
 - `temp/tippen-ohne-buchstaben` (2026-12-13 gemergt: Tippfragen nur mit eigener Tastatur, ä/ö/ü/ß-Knöpfe weg)
+- `temp/frage-person` (2026-12-13 gemergt: «danken für wen» u. a. Personen-Fragewörter)
