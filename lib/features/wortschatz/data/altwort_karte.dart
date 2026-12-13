@@ -29,7 +29,8 @@
 //     (eine Karte, mehrere Türen). Nur zwei alte Einträge OHNE Präposition für
 //     dieselbe Karte gelten als unklar ⇒ die Karte wird gar nicht gepaart.
 //   · Ausdrücke (NVV/Redemittel) werden nie gepaart («Lemma exakt gleich»).
-//   Beispiele: «helfen|verb» ↔ verb_helfen ✓ · «warten auf|verb» ↔ verb_warten ✓
+//   Beispiele: «antworten|verb» ↔ verb_antworten ✓ · «helfen|verb» ✗ (zwei
+//   Karten helfen/helfen_2 seit 2026-12-13) · «warten auf|verb» ↔ verb_warten ✓
 //   · «der|konnektor» ↔ artikel_der ✗ (andere Wortart) · «sich bedanken bei» ✗
 //   (Lemma mit «sich» ≠ Karten-Lemma ⇒ kein Paar; die Karte hat trotzdem
 //   ihre eigene Seite — Grundregel).

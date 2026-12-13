@@ -202,9 +202,12 @@ void main() {
     ];
 
     final z = altwortZuordnen(woerter, karten);
+    // «antworten» hat genau eine Karte. (Früher «helfen» — seit 2026-12-13
+    // hat helfen zwei Karten (Duden: helfen, helfen_2) ⇒ nach Regel «je
+    // altem Wort genau EINE passende Karte» kein Paar mehr, gewollt.)
     expect(
       z.karteZuWort.keys,
-      containsAll(['verb_helfen', 'konjunktion_weil']),
+      containsAll(['verb_antworten', 'konjunktion_weil']),
     );
     expect(z.karteZuWort, isNot(contains('artikel_der')));
     expect(z.karteZuWort, isNot(contains('partikel_doch')));
