@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "verb_fahren_6",
+  "wort": "fahren",
+  "homograph": "6",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(دستگاه یا تأسیسات را) راه انداختن، به کار انداختن",
+      "(برنامه یا شیفتی را) اجرا کردن، پیش بردن"
+    ],
+    "en": [
+      "to run, to operate (a plant)",
+      "to run (a programme), to work (a shift)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Technik",
+    "Arbeit"
+  ],
+  "ipa": "ˈfaːʁən",
+  "anmerkung": "Technik (eine Anlage fahren); Jargon (volles Programm fahren).",
+  "berufe": [
+    "technik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Firma fährt heute eine Sonderschicht.",
+      "uebersetzung": {
+        "fa": "شرکت امروز یک شیفت اضافه کار می‌کند.",
+        "en": "The company is running an extra shift today."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine Sonderschicht"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil Strom gespart werden muss, fährt das Werk die Anlage zurzeit nur mit halber Leistung.",
+      "uebersetzung": {
+        "fa": "چون باید در مصرف برق صرفه‌جویی شود، کارخانه فعلاً دستگاه را فقط با نصف ظرفیت کار می‌اندازد.",
+        "en": "Because electricity has to be saved, the plant is currently running the equipment at only half capacity."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Anlage"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "betreiben",
+      "uebersetzung": {
+        "fa": "راه انداختن، اداره کردن",
+        "en": "to operate"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "fahren",
+      "praeteritum": "fuhr",
+      "partizip2": "gefahren"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "fahre",
+        "du": "fährst",
+        "er_sie_es": "fährt",
+        "wir": "fahren",
+        "ihr": "fahrt",
+        "sie_Sie": "fahren"
+      },
+      "praeteritum": {
+        "ich": "fuhr",
+        "du": "fuhrst",
+        "er_sie_es": "fuhr",
+        "wir": "fuhren",
+        "ihr": "fuhrt",
+        "sie_Sie": "fuhren"
+      },
+      "konjunktiv1": {
+        "ich": "fahre",
+        "du": "fahrest",
+        "er_sie_es": "fahre",
+        "wir": "fahren",
+        "ihr": "fahret",
+        "sie_Sie": "fahren"
+      },
+      "konjunktiv2": {
+        "ich": "führe",
+        "du": "führest",
+        "er_sie_es": "führe",
+        "wir": "führen",
+        "ihr": "führet",
+        "sie_Sie": "führen"
+      },
+      "imperativ": {
+        "du": "Fahr!",
+        "ihr": "Fahrt!",
+        "Sie": "Fahren Sie!"
+      }
+    },
+    "partizip1": "fahrend",
+    "nominalisierung": "die Fahrt",
+    "verbklasse": "stark",
+    "ablaut": "a-u-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Fabrik",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کارخانه",
+          "en": "factory"
+        },
+        "id_ref": "nomen_fabrik"
+      },
+      {
+        "wort": "die Leistung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "توان، قدرت (فیزیک، فنی)",
+          "en": "power, output (physics, technology)"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_leistung_2"
+      },
+      {
+        "wort": "die Anlage",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تأسیسات",
+          "en": "plant, facility"
+        },
+        "id_ref": "nomen_anlage"
+      },
+      {
+        "wort": "die Schicht",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شیفت (کاری)",
+          "en": "shift"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_schicht_2"
+      },
+      {
+        "wort": "der Betrieb",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کارکرد",
+          "en": "operation"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_betrieb_2"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

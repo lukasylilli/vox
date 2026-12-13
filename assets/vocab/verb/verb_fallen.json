@@ -2,27 +2,28 @@
   "schema": "3.0",
   "id": "verb_fallen",
   "wort": "fallen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "افتادن، زمین خوردن",
-      "(قیمت یا دما) پایین آمدن، کاهش یافتن",
-      "(در جنگ) کشته شدن"
+      "(از بالا) افتادن",
+      "زمین خوردن"
     ],
     "en": [
-      "to fall",
-      "to drop, to fall (prices, temperature)",
-      "to be killed (in war)"
+      "to fall (down)",
+      "to fall over"
     ]
   },
   "niveau": "A2",
   "themen": [
-    "Alltag",
-    "Wirtschaft",
-    "Wetter"
+    "Alltag"
   ],
   "ipa": "ˈfalən",
-  "anmerkung": null,
+  "anmerkung": "Perfekt mit «sein»: Er ist gefallen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -33,11 +34,11 @@
       }
     },
     {
-      "niveau": "B1",
-      "satz": "In der Nacht ist die Temperatur so stark gefallen, dass die Straßen vereist waren.",
+      "niveau": "B2",
+      "satz": "Weil der Boden nach dem Regen so rutschig war, ist meine Großmutter im Garten gefallen.",
       "uebersetzung": {
-        "fa": "شب دما آن‌قدر پایین آمد که خیابان‌ها یخ زده بودند.",
-        "en": "During the night the temperature fell so sharply that the roads were icy."
+        "fa": "چون زمین بعد از باران خیلی لغزنده بود، مادربزرگم در باغ زمین خورد.",
+        "en": "Because the ground was so slippery after the rain, my grandmother fell in the garden."
       }
     }
   ],
@@ -45,24 +46,24 @@
     {
       "wort": "stürzen",
       "uebersetzung": {
-        "fa": "افتادن، زمین خوردن",
+        "fa": "افتادن، سقوط کردن",
         "en": "to fall"
       }
     },
     {
-      "wort": "sinken",
+      "wort": "hinfallen",
       "uebersetzung": {
-        "fa": "کاهش یافتن",
-        "en": "to sink"
+        "fa": "زمین خوردن",
+        "en": "to fall over"
       }
     }
   ],
   "antonyme": [
     {
-      "wort": "steigen",
+      "wort": "aufstehen",
       "uebersetzung": {
-        "fa": "بالا رفتن",
-        "en": "to rise"
+        "fa": "بلند شدن",
+        "en": "to get up"
       }
     }
   ],
@@ -120,63 +121,86 @@
       }
     },
     "partizip1": "fallend",
-    "nominalisierung": "der Fall"
+    "nominalisierung": "der Fall",
+    "verbklasse": "stark",
+    "ablaut": "a-ie-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "der Fall",
+        "wort": "der Sturz",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "افتادن؛ مورد",
-          "en": "fall; case"
+          "fa": "افتادن",
+          "en": "fall"
         },
-        "id_ref": "nomen_fall"
+        "id_ref": "nomen_sturz"
       },
       {
         "wort": "stürzen",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "زمین خوردن",
+          "fa": "افتادن",
           "en": "to fall"
         },
         "id_ref": "verb_stuerzen"
-      },
-      {
-        "wort": "steigen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "بالا رفتن",
-          "en": "to rise, to go up"
-        },
-        "id_ref": "verb_steigen"
-      },
-      {
-        "wort": "sinken",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "پایین آمدن",
-          "en": "to sink"
-        },
-        "id_ref": "verb_sinken"
       },
       {
         "wort": "hinfallen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "زمین خوردن",
-          "en": "to fall down"
+          "fa": "زمین خوردن، افتادن",
+          "en": "to fall (down), to fall over"
         },
         "id_ref": "verb_hinfallen"
+      },
+      {
+        "wort": "der Boden",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "خاک",
+          "en": "soil"
+        },
+        "id_ref": "nomen_boden"
+      },
+      {
+        "wort": "umfallen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "افتادن، واژگون شدن",
+          "en": "to fall over"
+        },
+        "id_ref": "verb_umfallen"
       }
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "weitere_beispiele": [
+    {
+      "satz": "Das Glas ist vom Tisch gefallen.",
+      "uebersetzung": {
+        "fa": "لیوان از روی میز افتاد.",
+        "en": "The glass fell off the table."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "با gefallen (خوش آمدن) اشتباه گرفته نشود.",
+        "en": "Not to be confused with gefallen (to please)."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ]
 }

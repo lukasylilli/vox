@@ -1,0 +1,186 @@
+{
+  "schema": "3.0",
+  "id": "verb_fahren_2",
+  "wort": "fahren",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "رانندگی کردن، راندن (ماشین)",
+      "(دوچرخه، اسکی، چرخ‌وفلک) سواری کردن",
+      "(ماشینی) داشتن؛ (بنزینی) مصرف کردن"
+    ],
+    "en": [
+      "to drive (a vehicle)",
+      "to ride (a bike), to ski",
+      "to drive (own a car); to use (fuel)"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Verkehr",
+    "Freizeit"
+  ],
+  "ipa": "ˈfaːʁən",
+  "anmerkung": "Ein Fahrzeug lenken/besitzen ⇒ «haben» (Ich habe den Wagen gefahren); Rad, Ski, Karussell fahren ⇒ «sein» (Wir sind Ski gefahren).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Mein Bruder fährt jeden Tag Fahrrad.",
+      "uebersetzung": {
+        "fa": "برادرم هر روز دوچرخه‌سواری می‌کند.",
+        "en": "My brother rides his bike every day."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Obwohl sie erst seit einem Jahr einen Führerschein hat, fährt sie schon einen großen Lieferwagen.",
+      "uebersetzung": {
+        "fa": "با این‌که فقط یک سال است گواهینامه دارد، حالا یک ون بزرگ باری می‌راند.",
+        "en": "Although she has only had a licence for a year, she already drives a big van."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen großen Lieferwagen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "lenken",
+      "uebersetzung": {
+        "fa": "هدایت کردن، راندن",
+        "en": "to steer"
+      }
+    },
+    {
+      "wort": "steuern",
+      "uebersetzung": {
+        "fa": "هدایت کردن",
+        "en": "to steer"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "fahren",
+      "praeteritum": "fuhr",
+      "partizip2": "gefahren"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "fahre",
+        "du": "fährst",
+        "er_sie_es": "fährt",
+        "wir": "fahren",
+        "ihr": "fahrt",
+        "sie_Sie": "fahren"
+      },
+      "praeteritum": {
+        "ich": "fuhr",
+        "du": "fuhrst",
+        "er_sie_es": "fuhr",
+        "wir": "fuhren",
+        "ihr": "fuhrt",
+        "sie_Sie": "fuhren"
+      },
+      "konjunktiv1": {
+        "ich": "fahre",
+        "du": "fahrest",
+        "er_sie_es": "fahre",
+        "wir": "fahren",
+        "ihr": "fahret",
+        "sie_Sie": "fahren"
+      },
+      "konjunktiv2": {
+        "ich": "führe",
+        "du": "führest",
+        "er_sie_es": "führe",
+        "wir": "führen",
+        "ihr": "führet",
+        "sie_Sie": "führen"
+      },
+      "imperativ": {
+        "du": "Fahr!",
+        "ihr": "Fahrt!",
+        "Sie": "Fahren Sie!"
+      }
+    },
+    "partizip1": "fahrend",
+    "nominalisierung": "die Fahrt",
+    "verbklasse": "stark",
+    "ablaut": "a-u-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "lenken",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "هدایت کردن، راندن (وسیله‌ی نقلیه)",
+          "en": "to steer, to drive"
+        },
+        "id_ref": "verb_lenken"
+      },
+      {
+        "wort": "steuern",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "هدایت کردن",
+          "en": "to steer"
+        },
+        "id_ref": "verb_steuern"
+      },
+      {
+        "wort": "das Lenkrad",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فرمان (ماشین)",
+          "en": "steering wheel"
+        },
+        "id_ref": "nomen_lenkrad"
+      },
+      {
+        "wort": "das Fahrrad",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دوچرخه",
+          "en": "bicycle"
+        },
+        "id_ref": "nomen_fahrrad"
+      },
+      {
+        "wort": "das Motorrad",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "موتورسیکلت",
+          "en": "motorbike"
+        },
+        "id_ref": "nomen_motorrad"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

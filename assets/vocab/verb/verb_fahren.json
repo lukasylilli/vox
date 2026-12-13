@@ -2,17 +2,16 @@
   "schema": "3.0",
   "id": "verb_fahren",
   "wort": "fahren",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "(با وسیله‌ی نقلیه) رفتن، سفر کردن",
-      "رانندگی کردن",
-      "(کسی یا چیزی را با ماشین) بردن"
+      "(قطار، اتوبوس) حرکت کردن، رفتن (به مقصدی)"
     ],
     "en": [
       "to go (by vehicle), to travel",
-      "to drive",
-      "to drive, to take (someone/something)"
+      "(train, bus) to run, to go (to)"
     ]
   },
   "niveau": "A1",
@@ -22,7 +21,11 @@
     "Alltag"
   ],
   "ipa": "ˈfaːʁən",
-  "anmerkung": "Intransitiv mit «sein» (Ich bin nach Wien gefahren); transitiv mit «haben» (Ich habe das Auto in die Werkstatt gefahren).",
+  "anmerkung": "Perfekt mit «sein»: Ich bin nach Wien gefahren.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -33,11 +36,11 @@
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Weil die Straßen so glatt waren, ist sie besonders langsam gefahren.",
+      "niveau": "B2",
+      "satz": "Weil der letzte Zug schon um elf Uhr fährt, müssen wir die Party früher verlassen.",
       "uebersetzung": {
-        "fa": "چون جاده‌ها خیلی لغزنده بودند، او خیلی آهسته رانندگی کرد.",
-        "en": "Because the roads were so slippery, she drove especially slowly."
+        "fa": "چون آخرین قطار ساعت یازده حرکت می‌کند، باید مهمانی را زودتر ترک کنیم.",
+        "en": "Because the last train leaves at eleven, we have to leave the party early."
       }
     }
   ],
@@ -50,19 +53,19 @@
       }
     },
     {
-      "wort": "lenken",
+      "wort": "verkehren",
       "uebersetzung": {
-        "fa": "راندن، هدایت کردن",
-        "en": "to steer"
+        "fa": "(وسیله‌ی نقلیه) رفت‌وآمد کردن",
+        "en": "to run (transport)"
       }
     }
   ],
   "antonyme": [
     {
-      "wort": "anhalten",
+      "wort": "laufen",
       "uebersetzung": {
-        "fa": "ایستادن، توقف کردن",
-        "en": "to stop"
+        "fa": "پیاده رفتن",
+        "en": "to walk"
       }
     }
   ],
@@ -130,7 +133,10 @@
       }
     },
     "partizip1": "fahrend",
-    "nominalisierung": "die Fahrt"
+    "nominalisierung": "die Fahrt",
+    "verbklasse": "stark",
+    "ablaut": "a-u-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -140,53 +146,73 @@
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "سفر، مسیر (با وسیله)",
-          "en": "journey, ride"
+          "fa": "سفر",
+          "en": "journey"
         },
         "id_ref": "nomen_fahrt"
       },
       {
-        "wort": "der Fahrer",
+        "wort": "der Bus",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "راننده",
-          "en": "driver"
+          "fa": "اتوبوس",
+          "en": "bus"
         },
-        "id_ref": "nomen_fahrer"
+        "id_ref": "nomen_bus"
       },
       {
-        "wort": "das Auto",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "ماشین",
-          "en": "car"
-        },
-        "id_ref": "nomen_auto"
-      },
-      {
-        "wort": "der Führerschein",
+        "wort": "das Ziel",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "گواهینامه",
-          "en": "driving licence"
+          "fa": "مقصد",
+          "en": "destination"
         },
-        "id_ref": "nomen_fuehrerschein"
+        "id_ref": "nomen_ziel"
       },
       {
-        "wort": "abfahren",
+        "wort": "reisen",
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "حرکت کردن",
-          "en": "to depart"
+          "fa": "سفر کردن",
+          "en": "to travel"
         },
-        "id_ref": "verb_abfahren"
+        "id_ref": "verb_reisen"
+      },
+      {
+        "wort": "die Reise",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "id_ref": "nomen_reise"
       }
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "weitere_beispiele": [
+    {
+      "satz": "Ich fahre morgen nach Berlin.",
+      "uebersetzung": {
+        "fa": "فردا به برلین می‌روم.",
+        "en": "I'm driving to Berlin tomorrow."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "sein (حرکت). اگر متعدی باشد → haben: Ich habe das Auto gefahren.",
+        "en": "sein (movement). When transitive → haben: Ich habe das Auto gefahren."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ]
 }

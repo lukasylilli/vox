@@ -1,0 +1,183 @@
+{
+  "schema": "3.0",
+  "id": "verb_fahren_3",
+  "wort": "fahren",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(مسیر یا مسافتی را با وسیله) طی کردن",
+      "(با وسیله‌ی نقلیه رکورد یا زمان) ثبت کردن"
+    ],
+    "en": [
+      "to cover (a distance by vehicle)",
+      "to set (a record, a time) driving"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Verkehr",
+    "Sport"
+  ],
+  "ipa": "ˈfaːʁən",
+  "anmerkung": "Perfekt meist mit «sein», seltener «haben»: Er ist die Strecke in 2 Stunden gefahren.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir sind heute 300 Kilometer gefahren.",
+      "uebersetzung": {
+        "fa": "امروز ۳۰۰ کیلومتر راه رفتیم.",
+        "en": "We drove 300 kilometres today."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "300 Kilometer"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der junge Rennfahrer hat im Training die schnellste Runde gefahren, obwohl es stark geregnet hat.",
+      "uebersetzung": {
+        "fa": "راننده‌ی جوان مسابقه در تمرین سریع‌ترین دور را ثبت کرد، با این‌که باران شدیدی می‌بارید.",
+        "en": "The young racing driver set the fastest lap in practice, although it was raining heavily."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die schnellste Runde"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "zurücklegen",
+      "uebersetzung": {
+        "fa": "(مسافتی را) طی کردن",
+        "en": "to cover"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "fahren",
+      "praeteritum": "fuhr",
+      "partizip2": "gefahren"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "fahre",
+        "du": "fährst",
+        "er_sie_es": "fährt",
+        "wir": "fahren",
+        "ihr": "fahrt",
+        "sie_Sie": "fahren"
+      },
+      "praeteritum": {
+        "ich": "fuhr",
+        "du": "fuhrst",
+        "er_sie_es": "fuhr",
+        "wir": "fuhren",
+        "ihr": "fuhrt",
+        "sie_Sie": "fuhren"
+      },
+      "konjunktiv1": {
+        "ich": "fahre",
+        "du": "fahrest",
+        "er_sie_es": "fahre",
+        "wir": "fahren",
+        "ihr": "fahret",
+        "sie_Sie": "fahren"
+      },
+      "konjunktiv2": {
+        "ich": "führe",
+        "du": "führest",
+        "er_sie_es": "führe",
+        "wir": "führen",
+        "ihr": "führet",
+        "sie_Sie": "führen"
+      },
+      "imperativ": {
+        "du": "Fahr!",
+        "ihr": "Fahrt!",
+        "Sie": "Fahren Sie!"
+      }
+    },
+    "partizip1": "fahrend",
+    "nominalisierung": "die Fahrt",
+    "verbklasse": "stark",
+    "ablaut": "a-u-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Strecke",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مسافت",
+          "en": "distance"
+        },
+        "id_ref": "nomen_strecke"
+      },
+      {
+        "wort": "der Umweg",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "راه دور",
+          "en": "detour"
+        },
+        "id_ref": "nomen_umweg"
+      },
+      {
+        "wort": "der Rekord",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رکورد",
+          "en": "record"
+        },
+        "id_ref": "nomen_rekord"
+      },
+      {
+        "wort": "der Kilometer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کیلومتر",
+          "en": "kilometre"
+        },
+        "id_ref": "nomen_kilometer"
+      },
+      {
+        "wort": "die Runde",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دور (مسابقه، بازی)",
+          "en": "round"
+        },
+        "homograph": "3",
+        "id_ref": "nomen_runde_3"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

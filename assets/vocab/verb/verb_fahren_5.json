@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "verb_fahren_5",
+  "wort": "fahren",
+  "homograph": "5",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کسی یا چیزی را با ماشین) بردن، رساندن"
+    ],
+    "en": [
+      "to drive, to take (someone/something somewhere)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Verkehr",
+    "Alltag"
+  ],
+  "ipa": "ˈfaːʁən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Kannst du mich zum Bahnhof fahren?",
+      "uebersetzung": {
+        "fa": "می‌توانی مرا تا ایستگاه قطار برسانی؟",
+        "en": "Can you drive me to the station?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nachdem der Nachbar gestürzt war, hat meine Mutter ihn sofort ins Krankenhaus gefahren.",
+      "uebersetzung": {
+        "fa": "بعد از این‌که همسایه زمین خورد، مادرم فوراً او را به بیمارستان رساند.",
+        "en": "After the neighbour fell, my mother drove him to hospital at once."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "bringen",
+      "uebersetzung": {
+        "fa": "بردن، رساندن",
+        "en": "to take"
+      }
+    },
+    {
+      "wort": "transportieren",
+      "uebersetzung": {
+        "fa": "حمل کردن",
+        "en": "to transport"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "fahren",
+      "praeteritum": "fuhr",
+      "partizip2": "gefahren"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "fahre",
+        "du": "fährst",
+        "er_sie_es": "fährt",
+        "wir": "fahren",
+        "ihr": "fahrt",
+        "sie_Sie": "fahren"
+      },
+      "praeteritum": {
+        "ich": "fuhr",
+        "du": "fuhrst",
+        "er_sie_es": "fuhr",
+        "wir": "fuhren",
+        "ihr": "fuhrt",
+        "sie_Sie": "fuhren"
+      },
+      "konjunktiv1": {
+        "ich": "fahre",
+        "du": "fahrest",
+        "er_sie_es": "fahre",
+        "wir": "fahren",
+        "ihr": "fahret",
+        "sie_Sie": "fahren"
+      },
+      "konjunktiv2": {
+        "ich": "führe",
+        "du": "führest",
+        "er_sie_es": "führe",
+        "wir": "führen",
+        "ihr": "führet",
+        "sie_Sie": "führen"
+      },
+      "imperativ": {
+        "du": "Fahr!",
+        "ihr": "Fahrt!",
+        "Sie": "Fahren Sie!"
+      }
+    },
+    "partizip1": "fahrend",
+    "nominalisierung": "die Fahrt",
+    "verbklasse": "stark",
+    "ablaut": "a-u-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "transportieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حمل کردن",
+          "en": "to transport"
+        },
+        "id_ref": "verb_transportieren"
+      },
+      {
+        "wort": "das Krankenhaus",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیمارستان",
+          "en": "hospital"
+        },
+        "id_ref": "nomen_krankenhaus"
+      },
+      {
+        "wort": "das Taxi",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تاکسی",
+          "en": "taxi"
+        },
+        "id_ref": "nomen_taxi"
+      },
+      {
+        "wort": "die Lieferung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تحویل، ارسال",
+          "en": "delivery"
+        },
+        "id_ref": "nomen_lieferung"
+      },
+      {
+        "wort": "der Fahrer",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "راننده",
+          "en": "driver"
+        },
+        "id_ref": "nomen_fahrer"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

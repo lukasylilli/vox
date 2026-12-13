@@ -2,26 +2,30 @@
   "schema": "3.0",
   "id": "verb_finden",
   "wort": "finden",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "پیدا کردن، یافتن",
-      "(نظری داشتن) به نظرِ (کسی) آمدن، فکر کردن",
+      "(کار، خانه، دوست، راه‌حل) پیدا کردن، به دست آوردن",
       "(sich finden) پیدا شدن"
     ],
     "en": [
       "to find",
-      "to think, to find (opinion)",
+      "to find (a job, a flat, a solution)",
       "(sich) to turn up, to be found"
     ]
   },
   "niveau": "A1",
   "themen": [
-    "Alltag",
-    "Meinung"
+    "Alltag"
   ],
   "ipa": "ˈfɪndn̩",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -32,11 +36,16 @@
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Ich finde es gut, dass die Stadt mehr Radwege baut, auch wenn das teuer ist.",
+      "niveau": "B2",
+      "satz": "Obwohl sie monatelang gesucht hatte, fand sie erst im Herbst eine bezahlbare Wohnung.",
       "uebersetzung": {
-        "fa": "به نظرم خوب است که شهر مسیرهای دوچرخه‌ی بیشتری می‌سازد، حتی اگر گران باشد.",
-        "en": "I think it's good that the city is building more cycle paths, even if it is expensive."
+        "fa": "با این‌که ماه‌ها گشته بود، تازه در پاییز یک خانه‌ی مناسب از نظر قیمت پیدا کرد.",
+        "en": "Although she had been looking for months, she only found an affordable flat in the autumn."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine bezahlbare Wohnung"
+        ]
       }
     }
   ],
@@ -44,31 +53,31 @@
     {
       "wort": "entdecken",
       "uebersetzung": {
-        "fa": "کشف کردن",
+        "fa": "پیدا کردن، کشف کردن",
         "en": "to discover"
       }
     },
     {
-      "wort": "meinen",
+      "wort": "auffinden",
       "uebersetzung": {
-        "fa": "عقیده داشتن",
-        "en": "to think"
+        "fa": "پیدا کردن (پس از جست‌وجو)",
+        "en": "to find, to locate"
       }
     }
   ],
   "antonyme": [
     {
-      "wort": "suchen",
-      "uebersetzung": {
-        "fa": "گشتن",
-        "en": "to look for"
-      }
-    },
-    {
       "wort": "verlieren",
       "uebersetzung": {
         "fa": "گم کردن",
         "en": "to lose"
+      }
+    },
+    {
+      "wort": "suchen",
+      "uebersetzung": {
+        "fa": "گشتن",
+        "en": "to look for"
       }
     }
   ],
@@ -126,7 +135,10 @@
       }
     },
     "partizip1": "findend",
-    "nominalisierung": "der Fund"
+    "nominalisierung": "der Fund",
+    "verbklasse": "stark",
+    "ablaut": "i-a-u",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -136,7 +148,7 @@
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "گشتن",
+          "fa": "جست‌وجو کردن",
           "en": "to look for"
         },
         "id_ref": "verb_suchen"
@@ -147,39 +159,39 @@
         "niveau": "A2",
         "uebersetzung": {
           "fa": "گم کردن",
-          "en": "to lose"
+          "en": "to lose (something)"
         },
         "id_ref": "verb_verlieren"
       },
       {
         "wort": "der Fund",
         "wortart": "nomen",
-        "niveau": "C1",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "یافته",
-          "en": "find"
+          "fa": "یافتن",
+          "en": "finding"
         },
         "id_ref": "nomen_fund"
       },
       {
-        "wort": "meinen",
+        "wort": "auffinden",
         "wortart": "verb",
-        "niveau": "A2",
+        "niveau": "C1",
         "uebersetzung": {
-          "fa": "عقیده داشتن",
-          "en": "to think"
+          "fa": "پیدا کردن (پس از جست‌وجو)",
+          "en": "to find"
         },
-        "id_ref": "verb_meinen"
+        "id_ref": "verb_auffinden"
       },
       {
-        "wort": "die Meinung",
+        "wort": "die Spur",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "نظر",
-          "en": "opinion"
+          "fa": "رد پا",
+          "en": "track"
         },
-        "id_ref": "nomen_meinung"
+        "id_ref": "nomen_spur"
       }
     ]
   },
