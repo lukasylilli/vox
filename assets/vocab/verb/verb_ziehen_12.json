@@ -1,0 +1,194 @@
+{
+  "schema": "3.0",
+  "id": "verb_ziehen_12",
+  "wort": "ziehen",
+  "homograph": "12",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(هوا، بو) به درون کشیدن، استنشاق کردن",
+      "(سیگار، پیپ، نی) پک زدن، مکیدن",
+      "(گیاه، آب و مواد غذایی) جذب کردن"
+    ],
+    "en": [
+      "to breathe in, to inhale",
+      "(a cigarette, a straw) to draw on, to suck",
+      "(plants) to absorb"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Körper",
+    "Natur"
+  ],
+  "ipa": "ˈt͡siːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er zieht an seiner Zigarette.",
+      "uebersetzung": {
+        "fa": "او به سیگارش پک می‌زند.",
+        "en": "He draws on his cigarette."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Am Morgen öffnete sie das Fenster und zog die frische Luft tief in die Lunge.",
+      "uebersetzung": {
+        "fa": "صبح پنجره را باز کرد و هوای تازه را عمیق به ریه‌هایش کشید.",
+        "en": "In the morning she opened the window and breathed the fresh air deep into her lungs."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die frische Luft"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "atmen",
+      "uebersetzung": {
+        "fa": "نفس کشیدن",
+        "en": "to breathe"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "an + Dat ziehen",
+        "bedeutung": "Rauch, Flüssigkeit aus etwas in sich hineinziehen",
+        "beispiel": "Sie zog nervös an ihrer Zigarette.",
+        "uebersetzung": {
+          "fa": "با اضطراب به سیگارش پک زد.",
+          "en": "She drew nervously on her cigarette."
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "ziehen",
+      "praeteritum": "zog",
+      "partizip2": "gezogen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "ziehe",
+        "du": "ziehst",
+        "er_sie_es": "zieht",
+        "wir": "ziehen",
+        "ihr": "zieht",
+        "sie_Sie": "ziehen"
+      },
+      "praeteritum": {
+        "ich": "zog",
+        "du": "zogst",
+        "er_sie_es": "zog",
+        "wir": "zogen",
+        "ihr": "zogt",
+        "sie_Sie": "zogen"
+      },
+      "konjunktiv1": {
+        "ich": "ziehe",
+        "du": "ziehest",
+        "er_sie_es": "ziehe",
+        "wir": "ziehen",
+        "ihr": "ziehet",
+        "sie_Sie": "ziehen"
+      },
+      "konjunktiv2": {
+        "ich": "zöge",
+        "du": "zögest",
+        "er_sie_es": "zöge",
+        "wir": "zögen",
+        "ihr": "zöget",
+        "sie_Sie": "zögen"
+      },
+      "imperativ": {
+        "du": "Zieh!",
+        "ihr": "Zieht!",
+        "Sie": "Ziehen Sie!"
+      }
+    },
+    "partizip1": "ziehend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "atmen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نفس کشیدن",
+          "en": "to breathe"
+        },
+        "id_ref": "verb_atmen"
+      },
+      {
+        "wort": "die Luft",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "هوا",
+          "en": "air"
+        },
+        "id_ref": "nomen_luft"
+      },
+      {
+        "wort": "rauchen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سیگار کشیدن",
+          "en": "to smoke"
+        },
+        "id_ref": "verb_rauchen"
+      },
+      {
+        "wort": "die Zigarette",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سیگار",
+          "en": "cigarette"
+        },
+        "id_ref": "nomen_zigarette"
+      },
+      {
+        "wort": "der Strohhalm",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نی (نوشیدنی)",
+          "en": "drinking straw"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_strohhalm_2"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

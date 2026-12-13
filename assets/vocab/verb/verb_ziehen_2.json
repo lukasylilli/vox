@@ -1,0 +1,188 @@
+{
+  "schema": "3.0",
+  "id": "verb_ziehen_2",
+  "wort": "ziehen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "بیرون کشیدن، بیرون آوردن (کیف پول، دندان، چوب‌پنبه)",
+      "(قرعه، بلیت از دستگاه، نمونه‌ی خون) کشیدن، گرفتن"
+    ],
+    "en": [
+      "to pull out, to take out (a wallet, a tooth, a cork)",
+      "to draw (a lot), to get (a ticket from a machine), to take (a blood sample)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Alltag",
+    "Gesundheit"
+  ],
+  "ipa": "ˈt͡siːən",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Zahnarzt hat mir einen Zahn gezogen.",
+      "uebersetzung": {
+        "fa": "دندان‌پزشک یکی از دندان‌هایم را کشید.",
+        "en": "The dentist pulled one of my teeth."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "einen Zahn"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Bevor wir in die U-Bahn steigen, müssen wir noch am Automaten eine Fahrkarte ziehen.",
+      "uebersetzung": {
+        "fa": "پیش از آن‌که سوار مترو شویم، باید از دستگاه بلیت بگیریم.",
+        "en": "Before we get on the underground, we still have to get a ticket from the machine."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine Fahrkarte"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "entnehmen",
+      "uebersetzung": {
+        "fa": "بیرون آوردن",
+        "en": "to take out"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "ziehen",
+      "praeteritum": "zog",
+      "partizip2": "gezogen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "ziehe",
+        "du": "ziehst",
+        "er_sie_es": "zieht",
+        "wir": "ziehen",
+        "ihr": "zieht",
+        "sie_Sie": "ziehen"
+      },
+      "praeteritum": {
+        "ich": "zog",
+        "du": "zogst",
+        "er_sie_es": "zog",
+        "wir": "zogen",
+        "ihr": "zogt",
+        "sie_Sie": "zogen"
+      },
+      "konjunktiv1": {
+        "ich": "ziehe",
+        "du": "ziehest",
+        "er_sie_es": "ziehe",
+        "wir": "ziehen",
+        "ihr": "ziehet",
+        "sie_Sie": "ziehen"
+      },
+      "konjunktiv2": {
+        "ich": "zöge",
+        "du": "zögest",
+        "er_sie_es": "zöge",
+        "wir": "zögen",
+        "ihr": "zöget",
+        "sie_Sie": "zögen"
+      },
+      "imperativ": {
+        "du": "Zieh!",
+        "ihr": "Zieht!",
+        "Sie": "Ziehen Sie!"
+      }
+    },
+    "partizip1": "ziehend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Zahn",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دندان",
+          "en": "tooth"
+        },
+        "id_ref": "nomen_zahn"
+      },
+      {
+        "wort": "die Fahrkarte",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "id_ref": "nomen_fahrkarte"
+      },
+      {
+        "wort": "das Portemonnaie",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کیف پول",
+          "en": "purse"
+        },
+        "id_ref": "nomen_portemonnaie"
+      },
+      {
+        "wort": "der Korken",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "چوب‌پنبه",
+          "en": "cork"
+        },
+        "id_ref": "nomen_korken"
+      },
+      {
+        "wort": "die Blutprobe",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "نمونه‌ی خون",
+          "en": "blood sample"
+        },
+        "id_ref": "nomen_blutprobe"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

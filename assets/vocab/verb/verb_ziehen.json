@@ -2,24 +2,28 @@
   "schema": "3.0",
   "id": "verb_ziehen",
   "wort": "ziehen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "کشیدن",
-      "نقل مکان کردن، کوچ کردن"
+      "کشیدن، (به دنبال خود) کشیدن",
+      "(به سمت خود یا به سویی) کشیدن"
     ],
     "en": [
-      "to pull",
-      "to move (house)"
+      "to pull, to draw",
+      "to pull (towards oneself, in a direction)"
     ]
   },
-  "niveau": "A2",
+  "niveau": "A1",
   "themen": [
-    "Alltag",
-    "Wohnen"
+    "Alltag"
   ],
   "ipa": "ˈt͡siːən",
-  "anmerkung": "Transitiv mit «haben» («Er hat an der Tür gezogen.»); in der Bedeutung «sich fortbewegen, umziehen» mit «sein»: «Wir sind nach Wien gezogen.» Unpersönlich: «Es zieht!» (Luftzug).",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -27,15 +31,45 @@
       "uebersetzung": {
         "fa": "لطفاً در را بکشید.",
         "en": "Please pull the door."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Tür"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Nachdem sie geheiratet hatten, sind sie in eine größere Wohnung gezogen.",
+      "niveau": "B2",
+      "satz": "Weil der Koffer so schwer war, hat sie ihn auf seinen Rollen zum Bahnhof gezogen.",
       "uebersetzung": {
-        "fa": "بعد از ازدواج به آپارتمان بزرگ‌تری نقل مکان کردند.",
-        "en": "After they had got married, they moved into a bigger flat."
+        "fa": "چون چمدان خیلی سنگین بود، آن را روی چرخ‌هایش تا ایستگاه کشید.",
+        "en": "Because the suitcase was so heavy, she pulled it to the station on its wheels."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Zieh nicht so stark!",
+      "uebersetzung": {
+        "fa": "اینقدر محکم نکش!",
+        "en": "Don't pull so hard!"
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "sein وقتی حرکت است: Wir sind nach Berlin gezogen. haben وقتی متعدی است: Ich habe den Koffer gezogen.",
+        "en": "sein when it is movement: Wir sind nach Berlin gezogen. haben when transitive: Ich habe den Koffer gezogen."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -47,10 +81,10 @@
       }
     },
     {
-      "wort": "umziehen",
+      "wort": "schleppen",
       "uebersetzung": {
-        "fa": "اسباب‌کشی کردن",
-        "en": "to move house"
+        "fa": "به‌زحمت کشیدن",
+        "en": "to drag"
       }
     }
   ],
@@ -59,6 +93,13 @@
       "wort": "drücken",
       "uebersetzung": {
         "fa": "فشار دادن، هل دادن",
+        "en": "to push"
+      }
+    },
+    {
+      "wort": "schieben",
+      "uebersetzung": {
+        "fa": "هل دادن",
         "en": "to push"
       }
     }
@@ -79,16 +120,10 @@
         "uebersetzung": {
           "fa": "سگ قلاده را می‌کشد.",
           "en": "The dog is pulling on the lead."
-        }
-      },
-      {
-        "muster": "in + Akk / nach + Dat ziehen",
-        "bedeutung": "den Wohnort wechseln (mit sein)",
-        "beispiel": "Wir sind nach Graz gezogen.",
-        "uebersetzung": {
-          "fa": "ما به گراتس نقل مکان کردیم.",
-          "en": "We moved to Graz."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -136,61 +171,64 @@
       }
     },
     "partizip1": "ziehend",
-    "nominalisierung": "der Zug"
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "ziehen",
+    "grundwort": null,
     "woerter": [
-      {
-        "wort": "der Zug",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "قطار؛ کشش",
-          "en": "train; pull"
-        },
-        "id_ref": "nomen_zug"
-      },
-      {
-        "wort": "umziehen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "اسباب‌کشی کردن",
-          "en": "to move house"
-        },
-        "id_ref": "verb_umziehen"
-      },
-      {
-        "wort": "anziehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "پوشیدن",
-          "en": "to put on"
-        },
-        "homograph": "4",
-        "id_ref": "verb_anziehen_4"
-      },
-      {
-        "wort": "ausziehen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "درآوردن؛ اسباب‌کشی کردن",
-          "en": "to take off; to move out"
-        },
-        "id_ref": "verb_ausziehen"
-      },
       {
         "wort": "drücken",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
           "fa": "فشار دادن",
-          "en": "to push"
+          "en": "to press, to push"
         },
         "id_ref": "verb_druecken"
+      },
+      {
+        "wort": "schieben",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "هل دادن",
+          "en": "to push"
+        },
+        "id_ref": "verb_schieben"
+      },
+      {
+        "wort": "schleppen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "به‌زحمت کشیدن",
+          "en": "to drag"
+        },
+        "id_ref": "verb_schleppen"
+      },
+      {
+        "wort": "das Seil",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "طناب",
+          "en": "rope"
+        },
+        "id_ref": "nomen_seil"
+      },
+      {
+        "wort": "zerren",
+        "wortart": "verb",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "با زور کشیدن",
+          "en": "to drag"
+        },
+        "id_ref": "verb_zerren"
       }
     ]
   },
