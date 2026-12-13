@@ -2,42 +2,53 @@
   "schema": "3.0",
   "id": "verb_nehmen",
   "wort": "nehmen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "گرفتن، برداشتن",
-      "(وسیله‌ی نقلیه، دارو یا غذایی را) انتخاب کردن، مصرف کردن",
-      "(از کسی چیزی را) گرفتن، سلب کردن"
+      "گرفتن، برداشتن (با دست)",
+      "(از جایی) برداشتن، درآوردن؛ (در آغوش، روی زانو) گرفتن"
     ],
     "en": [
-      "to take",
-      "to take (transport, medicine), to have (food)",
-      "to take away"
+      "to take (hold of)",
+      "to take (out of/from); to take (on one's lap, in one's arms)"
     ]
   },
   "niveau": "A1",
   "themen": [
-    "Alltag",
-    "Gesundheit",
-    "Verkehr"
+    "Alltag"
   ],
   "ipa": "ˈneːmən",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
-      "satz": "Ich nehme den Bus.",
+      "satz": "Nimm deine Jacke, es ist kalt.",
       "uebersetzung": {
-        "fa": "با اتوبوس می‌روم.",
-        "en": "I take the bus."
+        "fa": "کاپشنت را بردار، سرد است.",
+        "en": "Take your jacket, it's cold."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "deine Jacke"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Sie müssen die Tabletten dreimal täglich nach dem Essen nehmen.",
+      "niveau": "B2",
+      "satz": "Als das Baby zu weinen begann, nahm die Mutter es sofort aus dem Kinderwagen und tröstete es.",
       "uebersetzung": {
-        "fa": "باید قرص‌ها را روزی سه بار بعد از غذا مصرف کنید.",
-        "en": "You must take the tablets three times a day after meals."
+        "fa": "وقتی بچه شروع به گریه کرد، مادر فوراً او را از کالسکه درآورد و آرامش کرد.",
+        "en": "When the baby began to cry, the mother immediately took it out of the pram and comforted it."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "es"
+        ]
       }
     }
   ],
@@ -45,15 +56,8 @@
     {
       "wort": "greifen",
       "uebersetzung": {
-        "fa": "گرفتن",
+        "fa": "گرفتن، چنگ زدن",
         "en": "to grab"
-      }
-    },
-    {
-      "wort": "einnehmen",
-      "uebersetzung": {
-        "fa": "مصرف کردن (دارو)",
-        "en": "to take"
       }
     }
   ],
@@ -74,17 +78,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "jemandem etwas nehmen (+ Dat + Akk)",
-        "bedeutung": "jemandem etwas wegnehmen",
-        "beispiel": "Die Krankheit hat ihm alle Kraft genommen.",
-        "uebersetzung": {
-          "fa": "بیماری همه‌ی توانش را گرفت.",
-          "en": "The illness took all his strength."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "nehmen",
       "praeteritum": "nahm",
@@ -130,7 +124,10 @@
       }
     },
     "partizip1": "nehmend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -146,44 +143,44 @@
         "id_ref": "verb_geben"
       },
       {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
         "wort": "mitnehmen",
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "با خود بردن",
+          "fa": "با خود بردن، همراه بردن",
           "en": "to take along"
         },
         "id_ref": "verb_mitnehmen"
       },
       {
-        "wort": "abnehmen",
+        "wort": "wegnehmen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "لاغر شدن؛ برداشتن",
-          "en": "to lose weight; to take off"
+          "fa": "برداشتن (از جایی)",
+          "en": "to take away"
         },
-        "id_ref": "verb_abnehmen"
+        "id_ref": "verb_wegnehmen"
       },
       {
-        "wort": "annehmen",
+        "wort": "aufnehmen",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "پذیرفتن",
-          "en": "to accept"
+          "fa": "(از زمین) برداشتن",
+          "en": "to pick up"
         },
-        "id_ref": "verb_annehmen"
-      },
-      {
-        "wort": "einnehmen",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "مصرف کردن (دارو)",
-          "en": "to take (medicine)"
-        },
-        "id_ref": "verb_einnehmen"
+        "id_ref": "verb_aufnehmen"
       }
     ]
   },

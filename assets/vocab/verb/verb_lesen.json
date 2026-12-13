@@ -2,24 +2,31 @@
   "schema": "3.0",
   "id": "verb_lesen",
   "wort": "lesen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "خواندن",
+      "(برای دیگران) با صدای بلند خواندن",
       "(درس یا سخنرانی دانشگاهی) دادن (رسمی)"
     ],
     "en": [
       "to read",
+      "to read aloud",
       "(formal) to lecture"
     ]
   },
   "niveau": "A1",
   "themen": [
-    "Bildung",
-    "Freizeit"
+    "Alltag",
+    "Bildung"
   ],
   "ipa": "ˈleːzn̩",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -38,18 +45,21 @@
       }
     }
   ],
-  "synonyme": [
+  "weitere_beispiele": [
     {
-      "wort": "durchlesen",
+      "satz": "Ich lese jeden Tag Zeitung.",
       "uebersetzung": {
-        "fa": "تا آخر خواندن",
-        "en": "to read through"
-      }
-    },
+        "fa": "هر روز روزنامه می‌خوانم.",
+        "en": "I read the newspaper every day."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "synonyme": [
     {
       "wort": "vorlesen",
       "uebersetzung": {
-        "fa": "بلند خواندن",
+        "fa": "با صدای بلند خواندن",
         "en": "to read aloud"
       }
     }
@@ -117,7 +127,10 @@
       }
     },
     "partizip1": "lesend",
-    "nominalisierung": "das Lesen"
+    "nominalisierung": "das Lesen",
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -135,9 +148,9 @@
       {
         "wort": "der Leser",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "خواننده",
+          "fa": "خواننده (کتاب، روزنامه)",
           "en": "reader"
         },
         "id_ref": "nomen_leser"
@@ -145,22 +158,12 @@
       {
         "wort": "vorlesen",
         "wortart": "verb",
-        "niveau": "A2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "بلند خواندن",
+          "fa": "با صدای بلند خواندن (برای کسی)",
           "en": "to read aloud"
         },
         "id_ref": "verb_vorlesen"
-      },
-      {
-        "wort": "schreiben",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "نوشتن",
-          "en": "to write"
-        },
-        "id_ref": "verb_schreiben"
       },
       {
         "wort": "die Zeitung",
@@ -171,6 +174,16 @@
           "en": "newspaper"
         },
         "id_ref": "nomen_zeitung"
+      },
+      {
+        "wort": "die Vorlesung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کلاس درس دانشگاهی، سخنرانی درسی",
+          "en": "lecture"
+        },
+        "id_ref": "nomen_vorlesung"
       }
     ]
   },

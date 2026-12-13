@@ -2,27 +2,31 @@
   "schema": "3.0",
   "id": "verb_laufen",
   "wort": "laufen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "دویدن؛ (در اتریش و جنوب آلمان) پیاده رفتن",
-      "(دستگاه یا برنامه‌ای) کار کردن، در جریان بودن",
-      "(فیلم) در حال نمایش بودن؛ (کاری) پیش رفتن"
+      "دویدن",
+      "(محاوره، اتریش) پیاده رفتن، راه رفتن",
+      "(مسافتی را) دویدن یا پیاده رفتن"
     ],
     "en": [
-      "to run; (Austria, S. Germany) to walk",
-      "to run, to work (machine, program)",
-      "(film) to be showing; (things) to go"
+      "to run",
+      "(ugs, Austria) to walk, to go on foot",
+      "to run, to walk (a distance)"
     ]
   },
   "niveau": "A1",
   "themen": [
     "Sport",
-    "Alltag",
-    "Technik"
+    "Alltag"
   ],
   "ipa": "ˈlaʊ̯fn̩",
-  "anmerkung": null,
+  "anmerkung": "Perfekt mit «sein». In Österreich und Süddeutschland oft = zu Fuß gehen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -33,34 +37,47 @@
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Wie ist das Vorstellungsgespräch gelaufen? Hast du die Stelle bekommen?",
+      "niveau": "B2",
+      "satz": "Weil der Bus nicht kam, sind wir die drei Kilometer bis zum Bahnhof gelaufen.",
       "uebersetzung": {
-        "fa": "مصاحبه‌ی کاری چطور پیش رفت؟ کار را گرفتی؟",
-        "en": "How did the job interview go? Did you get the job?"
+        "fa": "چون اتوبوس نیامد، سه کیلومتر تا ایستگاه قطار را پیاده رفتیم.",
+        "en": "Because the bus didn't come, we walked the three kilometres to the station."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich laufe jeden Morgen 5 km.",
+      "uebersetzung": {
+        "fa": "هر صبح ۵ کیلومتر می‌دوم.",
+        "en": "I run 5 km every morning."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "sein (حرکت).",
+        "en": "sein (movement)."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [
     {
       "wort": "rennen",
       "uebersetzung": {
-        "fa": "دویدن",
+        "fa": "(تند) دویدن",
         "en": "to run"
       }
     },
     {
       "wort": "gehen",
       "uebersetzung": {
-        "fa": "راه رفتن",
+        "fa": "رفتن، راه رفتن",
         "en": "to walk"
-      }
-    },
-    {
-      "wort": "funktionieren",
-      "uebersetzung": {
-        "fa": "کار کردن",
-        "en": "to work"
       }
     }
   ],
@@ -127,7 +144,10 @@
       }
     },
     "partizip1": "laufend",
-    "nominalisierung": "der Lauf"
+    "nominalisierung": "der Lauf",
+    "verbklasse": "stark",
+    "ablaut": "au-ie-au",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -137,30 +157,10 @@
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "دویدن",
-          "en": "to run"
+          "fa": "(تند) دویدن",
+          "en": "to run, to race, to dash"
         },
         "id_ref": "verb_rennen"
-      },
-      {
-        "wort": "gehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "رفتن",
-          "en": "to go"
-        },
-        "id_ref": "verb_gehen"
-      },
-      {
-        "wort": "der Läufer",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "دونده",
-          "en": "runner"
-        },
-        "id_ref": "nomen_laeufer"
       },
       {
         "wort": "joggen",
@@ -177,10 +177,30 @@
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "دو، دویدن، مسابقه‌ی دو",
-          "en": "run, running, race"
+          "fa": "دو، دویدن",
+          "en": "run, running"
         },
         "id_ref": "nomen_lauf"
+      },
+      {
+        "wort": "die Wanderung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پیاده‌روی در طبیعت",
+          "en": "hike"
+        },
+        "id_ref": "nomen_wanderung"
+      },
+      {
+        "wort": "gehen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رفتن، راه رفتن، پیاده رفتن",
+          "en": "to go, to walk"
+        },
+        "id_ref": "verb_gehen"
       }
     ]
   },
