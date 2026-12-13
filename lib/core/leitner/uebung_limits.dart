@@ -15,6 +15,17 @@
 // (eine Einstellung darf nie die App oder die Sicherung zum Absturz bringen).
 import 'dart:convert';
 
+/// Schlüssel für das GESAMTLIMIT aller Übungen eines Mutter-Decks (Lukas
+/// 2026-12-10): neben dem Limit je Übung ein Limit für alle Übungen
+/// zusammen, wie im Leitner jedes Deck sein eigenes Limit hat und das
+/// Mutter-Deck zusätzlich eine Zahl für alle Subdecks. Steht in derselben
+/// Spalte; nur beim Deck der obersten Ebene gesetzt.
+const uebungAlle = '_alle';
+
+/// Standard des Gesamtlimits (Lukas 2026-12-10): 5 neue, 25 Wiederholungen.
+const uebungenGesamtNeuStandard = 5;
+const uebungenGesamtWdhStandard = 25;
+
 /// Tageslimits einer Übung. null = Limit des Decks.
 class UebungLimit {
   const UebungLimit({this.neu, this.wiederholung});

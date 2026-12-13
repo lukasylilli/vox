@@ -19,6 +19,7 @@ import '../../../core/database/dao/leitner_dao.dart';
 import '../../../core/leitner/deck_baum.dart';
 import '../../../core/leitner/deck_sitzung.dart';
 import '../../../core/leitner/uebung_limits.dart';
+import '../../../core/leitner/uebungen_gesamt.dart';
 import '../data/lektion_pruefung.dart';
 import '../data/uebung_fragen.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
@@ -153,13 +154,13 @@ final dueCountProvider = FutureProvider<int>((ref) async =>
 final heuteMitUebungenProvider =
     FutureProvider.family<int, String?>((ref, deckId) async {
   final r = await ref.watch(deckRechnerProvider.future);
-  var n = (deckId == null ? r.sitzungAlle() : r.sitzung(deckId)).length;
-  for (final u in uebungenNeu) {
-    n += (await ref.watch(
-            leitnerUebungSitzungProvider((deckId: deckId, uebung: u)).future))
-        .length;
-  }
-  return n;
+  final n = (deckId == null ? r.sitzungAlle() : r.sitzung(deckId)).length;
+  // Übungen: Limit je Übung + Gesamtlimit des Mutter-Decks (2026-12-10).
+  return n +
+      (await ref.watch(
+              uebungenGesamtSitzungProvider((deckId: deckId, uebung: null))
+                  .future))
+          .length;
   // (Fehler beim Laden der Übungen ⇒ Provider-Fehler; die Knöpfe zeigen
   // dann die Zahl der Lernkarten allein.)
 });
@@ -418,6 +419,35 @@ final leitnerUebungSitzungProvider = FutureProvider.family<List<String>,
     ({String? deckId, String uebung})>((ref, a) async {
   final r = await ref.watch(deckRechnerUebungProvider(a.uebung).future);
   return a.deckId == null ? r.sitzungAlle() : r.sitzung(a.deckId!);
+});
+
+/// Heute zu übende Karten der Übungen (X.5) eines Decks oder aller — nach
+/// dem Limit JE ÜBUNG und dem GESAMTLIMIT aller Übungen des Mutter-Decks
+/// (Lukas 2026-12-10, core/leitner/uebungen_gesamt.dart; Standard 5 neue +
+/// 25 Wiederholungen). [uebung] = nur diese eine Übung; sonst alle.
+final uebungenGesamtSitzungProvider = FutureProvider.family<List<UebungKarte>,
+    ({String? deckId, String? uebung})>((ref, a) async {
+  final rechner = <String, DeckRechner>{
+    for (final u in uebungenNeu)
+      u: await ref.watch(deckRechnerUebungProvider(u).future),
+  };
+  final decks = {
+    for (final d in await ref.watch(deckListeProvider.future)) d.id: d
+  };
+  GesamtLimit limitVon(String mutter) {
+    final l = uebungLimitsAusText(decks[mutter]?.uebungLimits)[uebungAlle];
+    return (
+      neu: l?.neu ?? uebungenGesamtNeuStandard,
+      wiederholung: l?.wiederholung ?? uebungenGesamtWdhStandard,
+    );
+  }
+
+  return uebungenGesamtSitzung(
+    rechner: rechner,
+    deckId: a.deckId,
+    limitVon: limitVon,
+    nur: a.uebung == null ? null : {a.uebung!},
+  );
 });
 
 /// ALLE Karten EINER Übung in einem Deck (samt Subdecks) — für die freie

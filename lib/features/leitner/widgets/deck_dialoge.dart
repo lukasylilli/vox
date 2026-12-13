@@ -104,6 +104,7 @@ Future<void> deckWiederholLimitAendern(
 
 /// Tageslimit EINER Übung in [deck] (Lukas 2026-12-06/07): neue Karten
 /// ([wiederholung] = false) oder Wiederholungen. Leer = wie das Deck.
+/// Mit [uebung] = `uebungAlle`: das Gesamtlimit aller Übungen (2026-12-10).
 Future<void> deckUebungLimitAendern(
   BuildContext context,
   WidgetRef ref,
@@ -111,6 +112,7 @@ Future<void> deckUebungLimitAendern(
   String uebung, {
   required bool wiederholung,
   required String standardText,
+  String? info,
 }) async {
   final dao = ref.read(leitnerDaoProvider);
   final alt = uebungLimitsAusText(deck.uebungLimits);
@@ -123,7 +125,7 @@ Future<void> deckUebungLimitAendern(
           '${AppL10n.t(context, wiederholung ? 'uebung_limit_wdh' : 'uebung_limit_neu')}',
       start: start?.toString() ?? '',
       hinweis: standardText,
-      info: AppL10n.t(context, 'uebung_limit_info'),
+      info: info ?? AppL10n.t(context, 'uebung_limit_info'),
       zahl: true,
     ),
   );

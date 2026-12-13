@@ -343,6 +343,31 @@ class DeckRechner {
     return h;
   }
 
+  /// Das Deck der obersten Ebene, zu dem [id] gehört (das «Mutter-Deck»);
+  /// [id] selbst, wenn es oben steht. Unbekannt ⇒ null.
+  String? obersteVon(String id) {
+    final pfad = <String>[];
+    for (final k in _baum) {
+      pfad.length = k.tiefe;
+      pfad.add(k.deck.id);
+      if (k.deck.id == id) return pfad.first;
+    }
+    return null;
+  }
+
+  /// Decks der obersten Ebene.
+  List<String> get obersteDecks => List.unmodifiable(_kinder[null] ?? const []);
+
+  /// Wie viele Wörter von [id] (samt Subdecks, nur Decks mit Wiederholung)
+  /// heute ZUM ERSTEN MAL geübt wurden — für das Gesamtlimit aller Übungen
+  /// (core/leitner/uebungen_gesamt.dart).
+  int heuteBegonnenZahl(String id) =>
+      _woerterVon(id, nurWiederholen: true).where(_heuteBegonnen).length;
+
+  /// Wie viele Wörter von [id] (samt Subdecks) heute WIEDERHOLT wurden.
+  int heuteWiederholtZahl(String id) =>
+      _woerterVon(id, nurWiederholen: true).where(_heuteWiederholt).length;
+
   /// ALLE Wörter von [id] samt Subdecks — ohne Limit, ohne Fälligkeit und
   /// unabhängig vom Modus (Notiz/Wiederholen). Für die freie Übung in
   /// Auswendiglernen (Lukas 2026-12-07): dort gibt es keine Obergrenze.

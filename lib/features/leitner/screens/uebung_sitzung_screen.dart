@@ -58,15 +58,22 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
   }
 
   Future<void> _laden() async {
-    ref.invalidate(deckRechnerUebungProvider(widget.uebung));
+    // Gesamtlimit (Lukas 2026-12-10): zählt, was heute in ALLEN Übungen
+    // geübt wurde ⇒ alle Rechnungen frisch.
+    for (final u in uebungenNeu) {
+      ref.invalidate(deckRechnerUebungProvider(u));
+    }
     final ids = widget.frei
         ? ([...await ref.read(freieUebungKartenProvider(
                 (deckId: widget.deckId!, uebung: widget.uebung))
             .future)]
           ..shuffle(_zufall))
-        : await ref.read(leitnerUebungSitzungProvider(
-                (deckId: widget.deckId, uebung: widget.uebung))
-            .future);
+        : [
+            for (final k in await ref.read(uebungenGesamtSitzungProvider(
+                    (deckId: widget.deckId, uebung: widget.uebung))
+                .future))
+              k.wort,
+          ];
     final stand =
         await ref.read(leitnerFortschrittProvider(widget.uebung).future);
     final byId = await ref.read(vokabIndexByIdProvider.future);
@@ -185,11 +192,23 @@ Future<List<({String uebung, UebungFrage frage})>> leitnerUebungFragenLaden(
     {Random? zufall}) async {
   final r = zufall ?? Random();
   final byId = await ref.read(vokabIndexByIdProvider.future);
+  for (final u in uebungenNeu) {
+    ref.invalidate(deckRechnerUebungProvider(u));
+  }
+  // Limit je Übung + Gesamtlimit des Mutter-Decks (Lukas 2026-12-10).
+  final gewaehlt = uebungen.toSet();
+  final karten = [
+    for (final k in await ref.read(
+        uebungenGesamtSitzungProvider((deckId: deckId, uebung: null)).future))
+      if (gewaehlt.contains(k.uebung)) k,
+  ];
   final alle = <({String uebung, UebungFrage frage})>[];
   for (final u in uebungen) {
-    ref.invalidate(deckRechnerUebungProvider(u));
-    final ids = await ref
-        .read(leitnerUebungSitzungProvider((deckId: deckId, uebung: u)).future);
+    final ids = [
+      for (final k in karten)
+        if (k.uebung == u) k.wort,
+    ];
+    if (ids.isEmpty) continue;
     final stand = await ref.read(leitnerFortschrittProvider(u).future);
     final pool = [for (final id in ids) ?byId[id]];
     for (final id in ids) {
@@ -453,7 +472,7 @@ class _UebungAuswahl extends ConsumerWidget {
               final n = (frei
                       ? ref.watch(freieUebungKartenProvider(
                           (deckId: deckId!, uebung: u)))
-                      : ref.watch(leitnerUebungSitzungProvider(
+                      : ref.watch(uebungenGesamtSitzungProvider(
                           (deckId: deckId, uebung: u))))
                   .valueOrNull
                   ?.length;

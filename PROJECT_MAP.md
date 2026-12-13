@@ -445,6 +445,7 @@ decks · deck_woerter     — X.2: Deckها (درختی، حالت مرور/دف
                            v11 (2026-11-30): wiederholungProTag (سقف روزانه‌ی مرور؛ null = بدون سقف)
                            v12 (2026-12-07): uebungLimits (متن JSON، سقف تازه/مرور برای هر تمرین؛ null = سقف Deck —
                            core/leitner/uebung_limits.dart؛ صفحه‌ی leitner/screens/deck_uebung_limits_screen.dart؛ در پشتیبان KategorieStand.uebungLimits)
+                           2026-12-13: + کلید `_alle` = سقف کلی همه‌ی تمرین‌های دک مادر (پیش‌فرض ۵ تازه / ۲۵ مرور؛ core/leitner/uebungen_gesamt.dart، uebungenGesamtSitzungProvider)
                            X.4b: Deckهای پیش‌فرض `std:…` (گروه‌ها ردیف دارند؛ درس‌ها/بخش‌ها `std:…:l<n>`/`:t<n>` بی‌ردیف،
                            از داده + assets/leitner/reihenfolge.json؛ ادغام در leitner_controller.dart ⇒ deckListeProvider)
                            (جایگزین user_categories، category_words، leitner_cards، archiv_leitner،

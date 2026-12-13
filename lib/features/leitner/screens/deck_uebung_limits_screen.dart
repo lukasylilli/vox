@@ -4,6 +4,9 @@
 //          Lukas 2026-12-06): Tageslimit JE ÜBUNG — neue Karten und
 //          Wiederholungen, beide von Hand. Leer ⇒ die Limits des Decks.
 //          Gespeichert in `Decks.uebungLimits` (Teil der Sicherung).
+//          Dazu beim Mutter-Deck (oberste Ebene) das GESAMTLIMIT aller
+//          Übungen zusammen (Lukas 2026-12-10; Standard 5 neue / 25
+//          Wiederholungen; core/leitner/uebungen_gesamt.dart).
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -39,6 +42,10 @@ class DeckUebungLimitsScreen extends ConsumerWidget {
         ? AppL10n.t(context, 'uebung_limit_wie_deck_ohne')
         : AppL10n.tf(context, 'uebung_limit_wie_deck_n',
             {'n': Formatters.digits(deckWdh)});
+    final standardNeu = AppL10n.tf(context, 'uebung_limit_standard_n',
+        {'n': Formatters.digits(uebungenGesamtNeuStandard)});
+    final standardWdh = AppL10n.tf(context, 'uebung_limit_standard_n',
+        {'n': Formatters.digits(uebungenGesamtWdhStandard)});
     final theme = Theme.of(context);
 
     return Scaffold(
@@ -48,6 +55,60 @@ class DeckUebungLimitsScreen extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(AppSizes.md),
         children: [
+          // Gesamtlimit aller Übungen — nur beim Mutter-Deck (oberste
+          // Ebene), wie im Leitner (Lukas 2026-12-10). Standard 5 / 25.
+          if (deck.elternId == null) ...[
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: AppSizes.sm),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Padding(
+                      padding:
+                          const EdgeInsets.symmetric(horizontal: AppSizes.md),
+                      child: Text(AppL10n.t(context, 'uebung_$uebungAlle'),
+                          style: theme.textTheme.titleMedium),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(
+                          AppSizes.md, AppSizes.xs, AppSizes.md, 0),
+                      child: Text(
+                          AppL10n.t(context, 'uebung_limits_gesamt_info'),
+                          style: theme.textTheme.bodySmall),
+                    ),
+                    ListTile(
+                      key: const ValueKey('uebung_limit_neu_$uebungAlle'),
+                      leading: const Icon(Icons.fiber_new_rounded),
+                      title: Text(AppL10n.t(context, 'uebung_limit_neu')),
+                      trailing: Text(Formatters.digits(
+                          limits[uebungAlle]?.neu ??
+                              uebungenGesamtNeuStandard)),
+                      onTap: () => deckUebungLimitAendern(
+                          context, ref, deck, uebungAlle,
+                          wiederholung: false,
+                          standardText: standardNeu,
+                          info: AppL10n.t(context, 'uebung_limit_gesamt_info')),
+                    ),
+                    ListTile(
+                      key: const ValueKey('uebung_limit_wdh_$uebungAlle'),
+                      leading: const Icon(Icons.replay_rounded),
+                      title: Text(AppL10n.t(context, 'uebung_limit_wdh')),
+                      trailing: Text(Formatters.digits(
+                          limits[uebungAlle]?.wiederholung ??
+                              uebungenGesamtWdhStandard)),
+                      onTap: () => deckUebungLimitAendern(
+                          context, ref, deck, uebungAlle,
+                          wiederholung: true,
+                          standardText: standardWdh,
+                          info: AppL10n.t(context, 'uebung_limit_gesamt_info')),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: AppSizes.md),
+          ],
           Text(AppL10n.t(context, 'uebung_limits_info'),
               style: theme.textTheme.bodyMedium),
           const SizedBox(height: AppSizes.md),
