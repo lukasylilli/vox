@@ -2,26 +2,28 @@
   "schema": "3.0",
   "id": "verb_schliessen",
   "wort": "schließen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "بستن",
-      "تعطیل کردن",
-      "(قرارداد، دوستی) بستن؛ نتیجه گرفتن"
+      "(sich schließen) بسته شدن"
     ],
     "en": [
-      "to close",
-      "to shut",
-      "to conclude"
+      "to close, to shut",
+      "(sich schließen) to close"
     ]
   },
   "niveau": "A1",
   "themen": [
-    "Alltag",
-    "Arbeit"
+    "Alltag"
   ],
   "ipa": "ˈʃliːsn̩",
-  "anmerkung": null,
+  "anmerkung": "Auch: «Die Tür schließt automatisch.» «Die Blüten schließen sich.»",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -33,11 +35,26 @@
     },
     {
       "niveau": "B2",
-      "satz": "Weil der Umsatz zu gering war, hat der Laden letzten Monat geschlossen.",
+      "satz": "Weil es draußen so kalt geworden war, schlossen wir alle Fenster und machten die Heizung an.",
       "uebersetzung": {
-        "fa": "چون فروش خیلی کم بود، مغازه ماه گذشته تعطیل شد.",
-        "en": "Because sales were too low, the shop closed last month."
+        "fa": "چون بیرون خیلی سرد شده بود، همه‌ی پنجره‌ها را بستیم و شوفاژ را روشن کردیم.",
+        "en": "Because it had got so cold outside, we closed all the windows and turned on the heating."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "alle Fenster"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Bitte schließen Sie die Tür.",
+      "uebersetzung": {
+        "fa": "لطفاً در را ببندید.",
+        "en": "Please close the door."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
@@ -72,27 +89,8 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "aus + Dat schließen",
-        "bedeutung": "eine Folgerung ziehen",
-        "beispiel": "Aus seiner Antwort schließe ich, dass er keine Zeit hat.",
-        "uebersetzung": {
-          "fa": "از جوابش نتیجه می‌گیرم که وقت ندارد.",
-          "en": "From his answer I conclude that he has no time."
-        }
-      },
-      {
-        "muster": "von + Dat auf + Akk schließen",
-        "bedeutung": "von etwas auf etwas anderes folgern",
-        "beispiel": "Man sollte nicht von einer Person auf alle schließen.",
-        "uebersetzung": {
-          "fa": "نباید از یک نفر درباره‌ی همه نتیجه گرفت.",
-          "en": "You shouldn't judge everyone by one person."
-        }
-      }
-    ],
+    "reflexiv": "optional",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "schließen",
       "praeteritum": "schloss",
@@ -138,60 +136,64 @@
       }
     },
     "partizip1": "schließend",
-    "nominalisierung": "die Schließung"
+    "nominalisierung": "die Schließung",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": "akkusativ"
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "öffnen",
-        "wortart": "verb",
+        "wort": "offen",
+        "wortart": "adjektiv",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "باز کردن",
-          "en": "to open"
+          "fa": "باز",
+          "en": "open"
         },
-        "id_ref": "verb_oeffnen"
+        "id_ref": "adjektiv_offen"
       },
       {
-        "wort": "der Schlüssel",
+        "wort": "das Fenster",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "کلید",
-          "en": "key"
+          "fa": "پنجره",
+          "en": "window"
         },
-        "id_ref": "nomen_schluessel"
+        "id_ref": "nomen_fenster"
       },
       {
         "wort": "geschlossen",
         "wortart": "adjektiv",
-        "niveau": "A1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "بسته، تعطیل",
-          "en": "closed"
+          "fa": "بسته",
+          "en": "closed, shut"
         },
         "id_ref": "adjektiv_geschlossen"
       },
       {
-        "wort": "abschließen",
-        "wortart": "verb",
+        "wort": "der Deckel",
+        "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "قفل کردن؛ به پایان رساندن",
-          "en": "to lock; to complete"
+          "fa": "درپوش، در (ظرف)",
+          "en": "lid, cover"
         },
-        "id_ref": "verb_abschliessen"
+        "id_ref": "nomen_deckel"
       },
       {
-        "wort": "der Schluss",
+        "wort": "der Wasserhahn",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "پایان",
-          "en": "end"
+          "fa": "شیر آب",
+          "en": "tap"
         },
-        "id_ref": "nomen_schluss"
+        "id_ref": "nomen_wasserhahn"
       }
     ]
   },

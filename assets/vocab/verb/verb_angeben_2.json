@@ -1,0 +1,195 @@
+{
+  "schema": "3.0",
+  "id": "verb_angeben_2",
+  "wort": "angeben",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به پلیس یا مقامی) گزارش دادن، لو دادن"
+    ],
+    "en": [
+      "to report, to inform on"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Recht",
+    "Schule"
+  ],
+  "ipa": "ˈanˌɡeːbn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie hat den Diebstahl angegeben.",
+      "uebersetzung": {
+        "fa": "او دزدی را گزارش داد.",
+        "en": "She reported the theft."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Diebstahl"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil er seinen Mitschüler beim Direktor angegeben hatte, wollte niemand mehr mit ihm reden.",
+      "uebersetzung": {
+        "fa": "چون هم‌کلاسی‌اش را پیش مدیر لو داده بود، دیگر کسی نمی‌خواست با او حرف بزند.",
+        "en": "Because he had informed on his classmate to the headmaster, nobody wanted to talk to him any more."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "seinen Mitschüler"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "anzeigen",
+      "uebersetzung": {
+        "fa": "گزارش دادن (به پلیس)",
+        "en": "to report"
+      }
+    },
+    {
+      "wort": "denunzieren",
+      "uebersetzung": {
+        "fa": "لو دادن",
+        "en": "to denounce"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (پیشوند) + geben (دادن)",
+    "en": "an- (prefix) + geben (to give)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "angeben",
+      "praeteritum": "gab an",
+      "partizip2": "angegeben"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gebe an",
+        "du": "gibst an",
+        "er_sie_es": "gibt an",
+        "wir": "geben an",
+        "ihr": "gebt an",
+        "sie_Sie": "geben an"
+      },
+      "praeteritum": {
+        "ich": "gab an",
+        "du": "gabst an",
+        "er_sie_es": "gab an",
+        "wir": "gaben an",
+        "ihr": "gabt an",
+        "sie_Sie": "gaben an"
+      },
+      "konjunktiv1": {
+        "ich": "gebe an",
+        "du": "gebest an",
+        "er_sie_es": "gebe an",
+        "wir": "geben an",
+        "ihr": "gebet an",
+        "sie_Sie": "geben an"
+      },
+      "konjunktiv2": {
+        "ich": "gäbe an",
+        "du": "gäbest an",
+        "er_sie_es": "gäbe an",
+        "wir": "gäben an",
+        "ihr": "gäbet an",
+        "sie_Sie": "gäben an"
+      },
+      "imperativ": {
+        "du": "Gib an!",
+        "ihr": "Gebt an!",
+        "Sie": "Geben Sie an!"
+      }
+    },
+    "partizip1": "angebend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "geben",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Polizei",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پلیس",
+          "en": "police"
+        },
+        "id_ref": "nomen_polizei"
+      },
+      {
+        "wort": "der Lehrer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "معلم",
+          "en": "teacher"
+        },
+        "id_ref": "nomen_lehrer"
+      },
+      {
+        "wort": "der Bericht",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "گزارش",
+          "en": "report"
+        },
+        "id_ref": "nomen_bericht"
+      },
+      {
+        "wort": "der Diebstahl",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دزدی",
+          "en": "theft"
+        },
+        "id_ref": "nomen_diebstahl"
+      },
+      {
+        "wort": "denunzieren",
+        "wortart": "verb",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "لو دادن",
+          "en": "to denounce"
+        },
+        "id_ref": "verb_denunzieren"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

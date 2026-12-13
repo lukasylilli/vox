@@ -2,25 +2,33 @@
   "schema": "3.0",
   "id": "verb_angeben",
   "wort": "angeben",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "ذکر کردن، اعلام کردن",
-      "پز دادن، خودنمایی کردن"
+      "ذکر کردن، اعلام کردن، (اطلاعات) دادن",
+      "(سرعت، جهت، ضرب) تعیین کردن",
+      "(روی نقشه) نشان دادن، علامت زدن"
     ],
     "en": [
-      "to state, to give",
-      "to show off, to boast"
+      "to state, to give, to indicate",
+      "(speed, direction, beat) to set",
+      "(on a map) to mark"
     ]
   },
   "niveau": "A2",
   "themen": [
-    "Kommunikation",
     "Behörden",
-    "Charakter"
+    "Kommunikation"
   ],
   "ipa": "ˈanˌɡeːbn̩",
   "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -31,12 +39,37 @@
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Er gibt ständig mit seinem neuen Auto an, obwohl es niemanden wirklich interessiert.",
+      "niveau": "B2",
+      "satz": "Weil er keinen triftigen Grund angeben konnte, wurde sein Antrag abgelehnt.",
       "uebersetzung": {
-        "fa": "او مدام با ماشین تازه‌اش پز می‌دهد، با اینکه برای کسی واقعاً مهم نیست.",
-        "en": "He constantly shows off his new car, although nobody is really interested."
+        "fa": "چون نتوانست دلیل موجهی ذکر کند، درخواستش رد شد.",
+        "en": "Because he couldn't give a valid reason, his application was rejected."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "keinen triftigen Grund"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Bitte geben Sie Ihren Namen an.",
+      "uebersetzung": {
+        "fa": "لطفاً نام خود را مشخص کنید.",
+        "en": "Please indicate your name."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "معنی عامیانه: angeben = لاف زدن/خودنمایی کردن.",
+        "en": "Colloquial meaning: angeben = to show off."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -48,10 +81,10 @@
       }
     },
     {
-      "wort": "prahlen",
+      "wort": "mitteilen",
       "uebersetzung": {
-        "fa": "لاف زدن",
-        "en": "to brag"
+        "fa": "اطلاع دادن",
+        "en": "to inform"
       }
     }
   ],
@@ -75,17 +108,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "mit + Dat angeben",
-        "bedeutung": "prahlen",
-        "beispiel": "Sie gibt mit ihren Noten an.",
-        "uebersetzung": {
-          "fa": "او با نمره‌هایش پز می‌دهد.",
-          "en": "She shows off about her grades."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "angeben",
       "praeteritum": "gab an",
@@ -136,60 +159,63 @@
       "praefix": "an",
       "grundverb": "geben",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "geben",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "geben",
-        "wortart": "verb",
+        "wort": "die Adresse",
+        "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "دادن",
-          "en": "to give"
+          "fa": "نشانی، آدرس",
+          "en": "address"
         },
-        "id_ref": "verb_geben"
+        "id_ref": "nomen_adresse"
       },
       {
-        "wort": "die Angabe",
-        "wortart": "nomen",
-        "niveau": "B1",
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "اطلاعات (ذکرشده)",
-          "en": "information, detail"
+          "fa": "دقیق",
+          "en": "exact, precise"
         },
-        "id_ref": "nomen_angabe"
-      },
-      {
-        "wort": "der Angeber",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "آدم پزدهنده",
-          "en": "show-off"
-        },
-        "id_ref": "nomen_angeber"
-      },
-      {
-        "wort": "prahlen",
-        "wortart": "verb",
-        "niveau": "C1",
-        "uebersetzung": {
-          "fa": "لاف زدن",
-          "en": "to brag"
-        },
-        "id_ref": "verb_prahlen"
+        "id_ref": "adjektiv_genau"
       },
       {
         "wort": "das Formular",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
           "fa": "فرم",
           "en": "form"
         },
         "id_ref": "nomen_formular"
+      },
+      {
+        "wort": "die Mitteilung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اطلاعیه",
+          "en": "notification"
+        },
+        "id_ref": "nomen_mitteilung"
+      },
+      {
+        "wort": "deklarieren",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "اظهار کردن (در گمرک)",
+          "en": "to declare"
+        },
+        "id_ref": "verb_deklarieren"
       }
     ]
   },
