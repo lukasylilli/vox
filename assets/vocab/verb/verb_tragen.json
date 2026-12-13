@@ -2,33 +2,43 @@
   "schema": "3.0",
   "id": "verb_tragen",
   "wort": "tragen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "حمل کردن، بردن",
-      "(لباس) پوشیدن",
-      "(مسئولیت/هزینه) بر عهده گرفتن"
+      "حمل کردن، (با خود) بردن",
+      "(بچه را) بغل کردن، (روی دوش) گرفتن"
     ],
     "en": [
       "to carry",
-      "to wear",
-      "to bear"
+      "to carry (a child) in one's arms"
     ]
   },
   "niveau": "A1",
   "themen": [
-    "Alltag",
-    "Kleidung"
+    "Alltag"
   ],
   "ipa": "ˈtʁaːɡn̩",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Sie trägt eine rote Jacke.",
+      "satz": "Kannst du mir die Tasche tragen?",
       "uebersetzung": {
-        "fa": "او یک کت قرمز پوشیده است.",
-        "en": "She is wearing a red jacket."
+        "fa": "می‌توانی کیفم را برایم بیاوری؟",
+        "en": "Can you carry my bag for me?"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "die Tasche"
+        ]
       }
     },
     {
@@ -44,19 +54,20 @@
     {
       "wort": "schleppen",
       "uebersetzung": {
-        "fa": "(چیز سنگین) کشیدن و بردن",
+        "fa": "به‌زحمت کشیدن",
         "en": "to lug"
-      }
-    },
-    {
-      "wort": "anhaben",
-      "uebersetzung": {
-        "fa": "به تن داشتن",
-        "en": "to have on"
       }
     }
   ],
-  "antonyme": [],
+  "antonyme": [
+    {
+      "wort": "abstellen",
+      "uebersetzung": {
+        "fa": "زمین گذاشتن",
+        "en": "to put down"
+      }
+    }
+  ],
   "komposita": [],
   "etymologie": null,
   "details": {
@@ -111,60 +122,63 @@
       }
     },
     "partizip1": "tragend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "verbklasse": "stark",
+    "ablaut": "a-u-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "die Kleidung",
+        "wort": "die Last",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "بار",
+          "en": "load"
+        },
+        "id_ref": "nomen_last"
+      },
+      {
+        "wort": "der Koffer",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "لباس",
-          "en": "clothes"
+          "fa": "چمدان",
+          "en": "suitcase"
         },
-        "id_ref": "nomen_kleidung"
+        "id_ref": "nomen_koffer"
       },
       {
-        "wort": "der Vertrag",
+        "wort": "schleppen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "به‌زحمت کشیدن",
+          "en": "to drag"
+        },
+        "id_ref": "verb_schleppen"
+      },
+      {
+        "wort": "der Sack",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "قرارداد",
-          "en": "contract"
+          "fa": "کیسه",
+          "en": "sack"
         },
-        "id_ref": "nomen_vertrag"
+        "id_ref": "nomen_sack"
       },
       {
-        "wort": "beitragen",
+        "wort": "bringen",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "کمک کردن، سهم داشتن",
-          "en": "to contribute"
+          "fa": "آوردن",
+          "en": "to bring"
         },
-        "id_ref": "verb_beitragen"
-      },
-      {
-        "wort": "übertragen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "منتقل کردن؛ پخش کردن",
-          "en": "to transfer; to broadcast"
-        },
-        "id_ref": "verb_uebertragen"
-      },
-      {
-        "wort": "ertragen",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "تحمل کردن",
-          "en": "to bear"
-        },
-        "id_ref": "verb_ertragen"
+        "id_ref": "verb_bringen"
       }
     ]
   },

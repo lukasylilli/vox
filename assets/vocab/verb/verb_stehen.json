@@ -2,17 +2,16 @@
   "schema": "3.0",
   "id": "verb_stehen",
   "wort": "stehen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "ایستادن، ایستاده بودن",
-      "(در جایی) قرار داشتن، نوشته شدن",
-      "(به کسی) آمدن (لباس)"
+      "(چیزی به‌صورت ایستاده در جایی) قرار داشتن"
     ],
     "en": [
       "to stand",
-      "to be (written/located)",
-      "to suit"
+      "to stand, to be (somewhere, upright)"
     ]
   },
   "niveau": "A1",
@@ -20,7 +19,11 @@
     "Alltag"
   ],
   "ipa": "ˈʃteːən",
-  "anmerkung": "In Süddeutschland und Österreich Perfekt meist mit «sein» (ich bin gestanden). Konjunktiv II auch «stände».",
+  "anmerkung": "In Süddeutschland und Österreich Perfekt meist mit «sein» (ich bin gestanden).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -32,10 +35,10 @@
     },
     {
       "niveau": "B2",
-      "satz": "In dem Brief steht, dass ich die Unterlagen bis Freitag schicken muss.",
+      "satz": "Weil im Bus kein Platz mehr frei war, musste sie die ganze Fahrt über stehen.",
       "uebersetzung": {
-        "fa": "در نامه نوشته شده که باید مدارک را تا جمعه بفرستم.",
-        "en": "The letter says that I have to send the documents by Friday."
+        "fa": "چون در اتوبوس دیگر جای خالی نبود، مجبور شد تمام راه را بایستد.",
+        "en": "Because there were no free seats on the bus, she had to stand for the whole journey."
       }
     }
   ],
@@ -74,44 +77,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "jemandem (Dat) stehen",
-        "bedeutung": "jemandem gut passen (Kleidung)",
-        "beispiel": "Das Kleid steht dir gut.",
-        "uebersetzung": {
-          "fa": "این لباس خیلی به تو می‌آید.",
-          "en": "The dress suits you."
-        }
-      },
-      {
-        "muster": "auf + Akk stehen",
-        "bedeutung": "(ugs.) etwas sehr mögen",
-        "beispiel": "Ich stehe auf italienisches Essen.",
-        "uebersetzung": {
-          "fa": "من عاشق غذای ایتالیایی‌ام.",
-          "en": "I'm really into Italian food."
-        }
-      },
-      {
-        "muster": "zu + Dat stehen",
-        "bedeutung": "jemanden/etwas unterstützen",
-        "beispiel": "Ich stehe zu meinem Wort.",
-        "uebersetzung": {
-          "fa": "پای حرفم می‌ایستم.",
-          "en": "I stand by my word."
-        }
-      },
-      {
-        "muster": "stehen für + Akk",
-        "bedeutung": null,
-        "beispiel": "Dieses Logo steht für Qualität und Zuverlässigkeit.",
-        "uebersetzung": {
-          "fa": "این لوگو نماد کیفیت و قابلیت اعتماد است.",
-          "en": "This logo stands for quality and reliability."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "stehen",
       "praeteritum": "stand",
@@ -157,31 +123,14 @@
       }
     },
     "partizip1": "stehend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "verbklasse": "stark",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
-      {
-        "wort": "aufstehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "بلند شدن، از خواب برخاستن",
-          "en": "to get up"
-        },
-        "id_ref": "verb_aufstehen"
-      },
-      {
-        "wort": "verstehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "فهمیدن",
-          "en": "to understand"
-        },
-        "id_ref": "verb_verstehen"
-      },
       {
         "wort": "sitzen",
         "wortart": "verb",
@@ -191,6 +140,26 @@
           "en": "to sit, to be seated"
         },
         "id_ref": "verb_sitzen"
+      },
+      {
+        "wort": "liegen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دراز کشیدن، خوابیده بودن",
+          "en": "to lie (down)"
+        },
+        "id_ref": "verb_liegen"
+      },
+      {
+        "wort": "aufstehen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "از خواب بیدار شدن و برخاستن",
+          "en": "to get up"
+        },
+        "id_ref": "verb_aufstehen"
       },
       {
         "wort": "der Stand",
@@ -203,14 +172,14 @@
         "id_ref": "nomen_stand"
       },
       {
-        "wort": "bestehen",
-        "wortart": "verb",
-        "niveau": "A2",
+        "wort": "das Bein",
+        "wortart": "nomen",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "قبول شدن؛ وجود داشتن",
-          "en": "to pass; to exist"
+          "fa": "پا",
+          "en": "leg"
         },
-        "id_ref": "verb_bestehen"
+        "id_ref": "nomen_bein"
       }
     ]
   },
