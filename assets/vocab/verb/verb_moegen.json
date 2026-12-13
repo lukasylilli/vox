@@ -2,27 +2,29 @@
   "schema": "3.0",
   "id": "verb_moegen",
   "wort": "mögen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "دوست داشتن، خوش آمدن از",
-      "(möchte) خواستن، میل داشتن (مؤدبانه)",
-      "(فعل وجهی، ادبی) ممکن بودن"
+      "(چیزی را) دوست داشتن، (از چیزی) خوش آمدن",
+      "(از کسی) خوش آمدن، (کسی را) دوست داشتن"
     ],
     "en": [
-      "to like",
-      "(möchte) would like",
-      "(modal, literary) may"
+      "to like (something)",
+      "to like, to be fond of (someone)"
     ]
   },
   "niveau": "A1",
   "themen": [
     "Gefühle",
-    "Alltag",
-    "Grammatik"
+    "Alltag"
   ],
   "ipa": "ˈmøːɡn̩",
-  "anmerkung": "Modalverb: kein Imperativ. «möchte» (Konjunktiv II) wird als höfliches «wollen» gebraucht. Mit Infinitiv Ersatzinfinitiv («Ich habe nicht kommen mögen»).",
+  "anmerkung": "Vollverb: hat gemocht; einander / sich mögen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -34,11 +36,31 @@
     },
     {
       "niveau": "B1",
-      "satz": "Ich möchte gern einen Termin bei Frau Doktor Huber, wenn das möglich ist.",
+      "satz": "Am Anfang mochten sich die beiden gar nicht, aber heute sind sie die besten Freunde.",
       "uebersetzung": {
-        "fa": "اگر ممکن است، مایلم وقتی پیش خانم دکتر هوبر بگیرم.",
-        "en": "I would like an appointment with Dr Huber, if that is possible."
+        "fa": "اول‌ها آن دو اصلاً از هم خوششان نمی‌آمد، ولی امروز بهترین دوستان هم هستند.",
+        "en": "At first the two of them didn't like each other at all, but today they are best friends."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich mag keinen Kaffee.",
+      "uebersetzung": {
+        "fa": "قهوه دوست ندارم.",
+        "en": "I don't like coffee."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "Modalverb. möchte (می‌خواهم/لطفاً) = Konjunktiv II ist besonders häufig: Ich möchte ein Wasser bitte.",
+        "en": "Modal verb. möchte (would like) = Konjunktiv II, especially common: Ich möchte ein Wasser, bitte."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -47,13 +69,6 @@
       "uebersetzung": {
         "fa": "دوست داشتن",
         "en": "to be fond of"
-      }
-    },
-    {
-      "wort": "wollen",
-      "uebersetzung": {
-        "fa": "خواستن",
-        "en": "to want"
       }
     }
   ],
@@ -120,7 +135,11 @@
       }
     },
     "partizip1": "mögend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "unregelmaessig",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -138,22 +157,22 @@
       {
         "wort": "lieben",
         "wortart": "verb",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "عاشق بودن",
+          "fa": "دوست داشتن، عاشق بودن",
           "en": "to love"
         },
         "id_ref": "verb_lieben"
       },
       {
-        "wort": "wollen",
+        "wort": "hassen",
         "wortart": "verb",
-        "niveau": "A1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "خواستن",
-          "en": "to want"
+          "fa": "متنفر بودن",
+          "en": "to hate"
         },
-        "id_ref": "verb_wollen"
+        "id_ref": "verb_hassen"
       },
       {
         "wort": "der Geschmack",
@@ -161,20 +180,20 @@
         "niveau": "B1",
         "uebersetzung": {
           "fa": "سلیقه",
-          "en": "taste (judgement)"
+          "en": "taste"
         },
         "homograph": "3",
         "id_ref": "nomen_geschmack_3"
       },
       {
-        "wort": "hassen",
-        "wortart": "verb",
+        "wort": "die Vorliebe",
+        "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "متنفر بودن",
-          "en": "to hate"
+          "fa": "علاقه‌ی خاص، ترجیح",
+          "en": "preference"
         },
-        "id_ref": "verb_hassen"
+        "id_ref": "nomen_vorliebe"
       }
     ]
   },
