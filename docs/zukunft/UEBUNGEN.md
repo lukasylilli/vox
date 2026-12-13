@@ -254,7 +254,7 @@
 | Unregelmäßige Verben | ✅ 2026-12-13 (کتاب `unregelmaessige_verben`، ۱۷۰ کارت = کارت معنی deck هر ردیف از فیلد تازه‌ی `karte` در `unregelm_verb_data.json`) | کتاب تازه |
 | Trennbare und untrennbare Verben | ❌ | کتاب تازه |
 | Reflexivverben | ❌ | کتاب تازه |
-| Modalverben | ✅ 2026-12-13 (کتاب `modalverben`، ۶ کارت؛ möchten بعد از ساختن کارتش) | کتاب تازه |
+| Modalverben | ✅ 2026-12-13 (کتاب `modalverben`، ۷ کارت؛ möchten = `verb_moegen_2`، Lukas 2026-12-13) | کتاب تازه |
 | Goethe B2 Redemittel | ❌ | کتاب تازه (کارت `ausdruck`) |
 | ÖSD B2 Redemittel | ❌ | کتاب تازه (کارت `ausdruck`) |
 | ÖSD C1 Redemittel | ❌ | کتاب تازه (کارت `ausdruck`) |
@@ -377,6 +377,8 @@
      - **(ب) دور ۱ ✅ (2026-12-13):** جمله‌ی deck (`weitere_beispiele`، `quelle: unregelm_verben`) و نکته‌ی deck (`deck_hinweise`) روی کارت معنی deck (`karte`) برای ۵۲ فعل قدیمیِ از پیش بررسی‌شده با Duden. باقی: ۷۸ فعل بدون بررسی Duden.
      - **(ب) دور ۲ ✅ (2026-12-13، +۸ کارت):** begreifen، bestehen، bitten، dürfen، einhalten، einladen، entbinden، erhalten، erkennen (جزئیات در `docs/WORTRUNDEN.md`). باقی: ۶۹ فعل (denken هم).
      - **(ب) دور ۳ ✅ (2026-12-13، +۱۶ کارت):** essen، freigeben، gefrieren، hängen، heißen، helfen، herausfinden، herunterladen، hinterlassen، hinzukommen. باقی: ۵۹ فعل.
+     - **(ب) ✅ کامل (2026-12-13، دور ۴–۱۹ در `docs/WORTRUNDEN.md`).**
+     - **(ج) کارت جمله ✅ (2026-12-13، +۳۴۰):** `zusammenfassung_<فعل>_unregelm_<n>` (`deck: unregelm_verben`، `karten` = فیلد `karte` ردیف)؛ ۲ جمله برای هر ردیف: Präteritum + Perfekt (فقط Präteritum: Modalverbها، sitzen، liegen، stehen، hängen، sich befinden، scheinen)؛ `kasus_rollen` = مفعول یا زمان Akk. کتاب `unregelmaessige_verben` ⇐ ۵۱۰ کارت. قاعده‌ی ۲۹ پرامپت. ⏭️ (د) کد و شش تمرین.
    - ⏳ **۴ز (deck ① و ② ✅ 2026-12-06؛ بقیه با بازنویسی هر deck) (قاعده‌ی ۱ بالا، Lukas 2026-12-06): همه‌ی دسته‌ها در فیلتر «کتاب‌ها» و Deck «VOX-Bücher».** اول یک بار برای همه‌ی دسته‌های کلمه‌ای (با کارت‌هایی که الان هست)، بعد با بازنویسی هر دسته خودکار کامل‌تر. ✅ گرامری‌ها و Redewendungen با تأیید Lukas (2026-12-06) کنار می‌مانند. کارت هر دسته = کارت Wortschatz + دکمه‌ی لایتنر.
 5. موتور تمرین: شکل‌های سؤال (گزینه‌ای، نوشتنی، چیدنی، جور کردن، شنیداری، جدول) + چهار تمرین اول: معنی ✅، برعکس، املا، آرتیکل — می‌تواند هم‌زمان با ۴ پیش برود.
 6. تمرین‌های فیلدی (شکل‌های فعل، حالت، حرف اضافه، کانکتور، …) ⇒ خودکار برای همه‌ی کلمه‌ها.

@@ -67,3 +67,4 @@
 - `temp/tippen-ohne-buchstaben` (2026-12-13 gemergt: Tippfragen nur mit eigener Tastatur, ä/ö/ü/ß-Knöpfe weg)
 - `temp/frage-person` (2026-12-13 gemergt: «danken für wen» u. a. Personen-Fragewörter)
 - `temp/frage-person-2` (2026-12-13 gemergt: restliche Deck-Zeilen frage_person, Regel + Wächter)
+- `temp/deck6-satzkarten` (2026-12-13 gemergt: Deck ⑥ (ج) 340 Satzkarten, Test-Zuordnung unregelm_verben)

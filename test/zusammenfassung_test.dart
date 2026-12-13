@@ -58,6 +58,7 @@ void main() {
       'dativ_akkusativ': 'dativ_akkusativ_verben',
       'reflexiv': 'reflexivverben',
       'trennbar': 'trennbare_untrennbare_verben',
+      'unregelm_verben': 'unregelmaessige_verben',
     };
     for (final z in zs) {
       final deck = (z['details'] as Map)['deck'];
