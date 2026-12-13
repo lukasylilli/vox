@@ -9,7 +9,7 @@
 //          · Frei ([frei] = true, Auswendiglernen): ALLE Karten des Decks,
 //            ohne Obergrenze; NICHTS wird gespeichert; eine falsch
 //            beantwortete Frage kommt in derselben Sitzung wieder (ans Ende).
-//          Schachtel 1–2 ⇒ Auswahl, ab 3 ⇒ Schreiben (mit ä ö ü ß); nach der
+//          Schachtel 1–2 ⇒ Auswahl, ab 3 ⇒ Schreiben (nur eigene Tastatur, Lukas 2026-12-13); nach der
 //          Antwort: richtig / falsch + richtige Antwort.
 import 'dart:math';
 
@@ -351,30 +351,8 @@ class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
                   hintText: AppL10n.t(context, 'uebung_schreiben')),
               onSubmitted: beantwortet ? null : _antworten,
             ),
-            const SizedBox(height: AppSizes.sm),
-            Wrap(
-              spacing: 8,
-              alignment: WrapAlignment.center,
-              children: [
-                for (final z in const ['ä', 'ö', 'ü', 'ß'])
-                  ActionChip(
-                    label: Text(z),
-                    onPressed: beantwortet
-                        ? null
-                        : () {
-                            final t = _eingabe.text;
-                            final sel = _eingabe.selection;
-                            final pos = sel.isValid ? sel.start : t.length;
-                            _eingabe.value = TextEditingValue(
-                              text: t.replaceRange(
-                                  pos, sel.isValid ? sel.end : t.length, z),
-                              selection:
-                                  TextSelection.collapsed(offset: pos + 1),
-                            );
-                          },
-                  ),
-              ],
-            ),
+            // Lukas 2026-12-13: nur mit der eigenen Tastatur tippen —
+            // keine Buchstaben-Knöpfe (ä ö ü ß) unter dem Feld.
             if (!beantwortet) ...[
               const SizedBox(height: AppSizes.md),
               VoxButton.primary(

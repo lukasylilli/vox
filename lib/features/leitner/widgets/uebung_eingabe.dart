@@ -1,7 +1,8 @@
 // FILE: lib/features/leitner/widgets/uebung_eingabe.dart
 // PHASE: X.5 — Antwortformen ohne Auswahl (Lukas 2026-12-07)
 // PURPOSE: Zwei Eingaben, gebraucht in der Prüfung nach Lektionen:
-//          · UebungTippFeld   — Antwort tippen (mit ä ö ü ß), «prüfen»
+//          · UebungTippFeld   — Antwort tippen, «prüfen» — nur mit der
+//            eigenen Tastatur (Lukas 2026-12-13: keine Buchstaben-Knöpfe)
 //          · UebungBausteine  — Bausteine in Reihenfolge antippen
 //          Lukas 2026-12-07: Fragen, deren Antwort man der Frage ansieht
 //          (suchen nach ⇒ «die Suche nach»), sind nie Auswahl — getippt.
@@ -28,16 +29,6 @@ class _UebungTippFeldState extends State<UebungTippFeld> {
     super.dispose();
   }
 
-  void _zeichen(String z) {
-    final t = _c.text;
-    final sel = _c.selection;
-    final pos = sel.isValid ? sel.start : t.length;
-    _c.value = TextEditingValue(
-      text: t.replaceRange(pos, sel.isValid ? sel.end : t.length, z),
-      selection: TextSelection.collapsed(offset: pos + 1),
-    );
-  }
-
   @override
   Widget build(BuildContext context) => Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -52,15 +43,6 @@ class _UebungTippFeldState extends State<UebungTippFeld> {
                 border: const OutlineInputBorder(),
                 hintText: AppL10n.t(context, 'uebung_schreiben')),
             onSubmitted: widget.onAntwort,
-          ),
-          const SizedBox(height: AppSizes.sm),
-          Wrap(
-            spacing: 8,
-            alignment: WrapAlignment.center,
-            children: [
-              for (final z in const ['ä', 'ö', 'ü', 'ß'])
-                ActionChip(label: Text(z), onPressed: () => _zeichen(z)),
-            ],
           ),
           const SizedBox(height: AppSizes.md),
           VoxButton.primary(
