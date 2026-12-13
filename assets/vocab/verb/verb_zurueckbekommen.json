@@ -2,10 +2,11 @@
   "schema": "3.0",
   "id": "verb_zurueckbekommen",
   "wort": "zurückbekommen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "پس گرفتن"
+      "پس گرفتن، دوباره به دست آوردن"
     ],
     "en": [
       "to get back"
@@ -18,6 +19,10 @@
   ],
   "ipa": "t͡suˈʁʏkbəˌkɔmən",
   "anmerkung": "Trennbar (bekam zurück, zurückbekommen) — Partizip II ohne ge-.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -34,6 +39,16 @@
         "fa": "اگر کالا خراب باشد، پولتان را پس می‌گیرید.",
         "en": "If the goods are broken, you get your money back."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Habe ich mein Buch zurückbekommen?",
+      "uebersetzung": {
+        "fa": "آیا کتابم را پس گرفتم؟",
+        "en": "Did I get my book back?"
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
@@ -105,9 +120,9 @@
         "sie_Sie": "bekämen zurück"
       },
       "imperativ": {
-        "du": "Bekomm zurück!",
-        "ihr": "Bekommt zurück!",
-        "Sie": "Bekommen Sie zurück!"
+        "du": null,
+        "ihr": null,
+        "Sie": null
       }
     },
     "partizip1": "zurückbekommend",
@@ -116,50 +131,43 @@
       "praefix": "zurück",
       "grundverb": "bekommen",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "o-a-o",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "bekommen",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "bekommen",
-        "wortart": "verb",
-        "niveau": "A1",
+        "wort": "das Wechselgeld",
+        "wortart": "nomen",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "گرفتن",
-          "en": "to get"
+          "fa": "پول خرد بقیه‌ی پول",
+          "en": "change"
         },
-        "id_ref": "verb_bekommen"
+        "id_ref": "nomen_wechselgeld"
       },
       {
         "wort": "zurückgeben",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "پس دادن",
+          "fa": "پس دادن، برگرداندن",
           "en": "to give back"
         },
         "id_ref": "verb_zurueckgeben"
       },
       {
-        "wort": "das Geld",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "پول",
-          "en": "money"
-        },
-        "id_ref": "nomen_geld"
-      },
-      {
-        "wort": "das Wechselgeld",
-        "wortart": "nomen",
+        "wort": "wiederbekommen",
+        "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "بقیه‌ی پول",
-          "en": "change"
+          "fa": "پس گرفتن، دوباره به دست آوردن",
+          "en": "to get back"
         },
-        "id_ref": "nomen_wechselgeld"
+        "id_ref": "verb_wiederbekommen"
       },
       {
         "wort": "zurückerhalten",
@@ -170,6 +178,16 @@
           "en": "to get back"
         },
         "id_ref": "verb_zurueckerhalten"
+      },
+      {
+        "wort": "zurückgewinnen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "دوباره به دست آوردن، بازپس گرفتن",
+          "en": "to win back"
+        },
+        "id_ref": "verb_zurueckgewinnen"
       }
     ]
   },

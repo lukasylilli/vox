@@ -6,12 +6,10 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "شرکت کردن"
+      "شرکت کردن، حضور داشتن"
     ],
     "en": [
-      "to take part",
-      "to participate",
-      "to attend"
+      "to take part, to participate, to attend"
     ]
   },
   "niveau": "A2",
@@ -51,6 +49,14 @@
         "en": "I'm taking part in the course."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Ich nehme an der Konferenz teil.",
+      "uebersetzung": {
+        "fa": "در کنفرانس شرکت می‌کنم.",
+        "en": "I'm taking part in the conference."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "deck_hinweise": [
@@ -60,6 +66,14 @@
         "en": "Added from supplementary sources. Irregular verb: nahm teil / teilgenommen."
       },
       "quelle": "verb_praep",
+      "muster": "teilnehmen an + Dat"
+    },
+    {
+      "text": {
+        "fa": "با an + Dativ: an etw. teilnehmen.",
+        "en": "With an + dative: an etw. teilnehmen."
+      },
+      "quelle": "unregelm_verben",
       "muster": "teilnehmen an + Dat"
     }
   ],
@@ -72,7 +86,15 @@
       }
     }
   ],
-  "antonyme": [],
+  "antonyme": [
+    {
+      "wort": "fernbleiben",
+      "uebersetzung": {
+        "fa": "غایب بودن",
+        "en": "to stay away"
+      }
+    }
+  ],
   "komposita": [],
   "etymologie": {
     "fa": "Teil (بخش) + nehmen (گرفتن)",
@@ -157,34 +179,14 @@
     "grundwort": null,
     "woerter": [
       {
-        "wort": "die Teilnahme",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "شرکت",
-          "en": "participation"
-        },
-        "id_ref": "nomen_teilnahme"
-      },
-      {
-        "wort": "der Teilnehmer",
-        "wortart": "nomen",
+        "wort": "anwesend",
+        "wortart": "adjektiv",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "شرکت‌کننده",
-          "en": "participant"
+          "fa": "حاضر",
+          "en": "present"
         },
-        "id_ref": "nomen_teilnehmer"
-      },
-      {
-        "wort": "der Kurs",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "دوره",
-          "en": "course"
-        },
-        "id_ref": "nomen_kurs"
+        "id_ref": "adjektiv_anwesend"
       },
       {
         "wort": "die Veranstaltung",
@@ -197,14 +199,34 @@
         "id_ref": "nomen_veranstaltung"
       },
       {
-        "wort": "der Wettbewerb",
+        "wort": "der Kursteilnehmer",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "مسابقه",
-          "en": "competition"
+          "fa": "شرکت‌کننده‌ی دوره",
+          "en": "course participant"
         },
-        "id_ref": "nomen_wettbewerb"
+        "id_ref": "nomen_kursteilnehmer"
+      },
+      {
+        "wort": "beteiligen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "(در چیزی) شرکت کردن، مشارکت کردن",
+          "en": "to take part (in), to participate"
+        },
+        "id_ref": "verb_beteiligen"
+      },
+      {
+        "wort": "partizipieren",
+        "wortart": "verb",
+        "niveau": "C2",
+        "uebersetzung": {
+          "fa": "سهیم بودن، بهره‌مند شدن",
+          "en": "to participate"
+        },
+        "id_ref": "verb_partizipieren"
       }
     ]
   },

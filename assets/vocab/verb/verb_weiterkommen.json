@@ -2,50 +2,46 @@
   "schema": "3.0",
   "id": "verb_weiterkommen",
   "wort": "weiterkommen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "پیشرفت کردن",
-      "جلو رفتن، ادامه دادن"
+      "(در مسیر) جلو رفتن، به راه ادامه دادن"
     ],
     "en": [
-      "to get on, to make progress",
-      "to get further"
+      "to get further, to move on (on one's way)"
     ]
   },
   "niveau": "B1",
   "themen": [
-    "Arbeit",
-    "Lernen"
+    "Verkehr",
+    "Reisen"
   ],
   "ipa": "ˈvaɪ̯tɐˌkɔmən",
-  "anmerkung": "Trennbar (kam weiter, weitergekommen). Nomen: das Weiterkommen. Kein üblicher Imperativ.",
+  "anmerkung": "Trennbar (kam weiter, weitergekommen).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "So kommen wir nicht weiter.",
+      "satz": "Ab hier kommt man nur mit dem Taxi weiter.",
       "uebersetzung": {
-        "fa": "این‌طوری جلو نمی‌رویم.",
-        "en": "We won't get anywhere like this."
+        "fa": "از اینجا به بعد فقط با تاکسی می‌شود جلو رفت.",
+        "en": "From here you can only get further by taxi."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Wenn ich im Beruf weiterkommen will, muss ich besser Deutsch lernen.",
+      "niveau": "B2",
+      "satz": "Weil die Straße wegen des Schnees gesperrt war, kamen wir erst am nächsten Morgen weiter.",
       "uebersetzung": {
-        "fa": "اگر بخواهم در کارم پیشرفت کنم، باید آلمانی را بهتر یاد بگیرم.",
-        "en": "If I want to get on in my job, I have to learn German better."
+        "fa": "چون جاده به خاطر برف بسته بود، تازه صبح روز بعد توانستیم به راهمان ادامه دهیم.",
+        "en": "Because the road was closed due to snow, we could only move on the next morning."
       }
     }
   ],
   "synonyme": [
-    {
-      "wort": "vorankommen",
-      "uebersetzung": {
-        "fa": "پیشرفت کردن",
-        "en": "to make progress"
-      }
-    },
     {
       "wort": "vorwärtskommen",
       "uebersetzung": {
@@ -54,15 +50,7 @@
       }
     }
   ],
-  "antonyme": [
-    {
-      "wort": "feststecken",
-      "uebersetzung": {
-        "fa": "گیر افتادن",
-        "en": "to be stuck"
-      }
-    }
-  ],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "weiter (جلوتر) + kommen (آمدن)",
@@ -74,17 +62,7 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "mit + Dat weiterkommen",
-        "bedeutung": "bei etwas Fortschritte machen",
-        "beispiel": "Mit der Mathe-Aufgabe komme ich nicht weiter.",
-        "uebersetzung": {
-          "fa": "در این تمرین ریاضی گیر کرده‌ام.",
-          "en": "I'm stuck on this maths problem."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "weiterkommen",
       "praeteritum": "kam weiter",
@@ -135,60 +113,63 @@
       "praefix": "weiter",
       "grundverb": "kommen",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "o-a-o",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "kommen",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "kommen",
-        "wortart": "verb",
+        "wort": "das Taxi",
+        "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "آمدن",
-          "en": "to come"
+          "fa": "تاکسی",
+          "en": "taxi"
         },
-        "id_ref": "verb_kommen"
+        "id_ref": "nomen_taxi"
       },
       {
-        "wort": "weiterhelfen",
+        "wort": "die Reise",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "id_ref": "nomen_reise"
+      },
+      {
+        "wort": "der Stau",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "ترافیک سنگین",
+          "en": "traffic jam"
+        },
+        "id_ref": "nomen_stau"
+      },
+      {
+        "wort": "weitergehen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "کمک کردن",
-          "en": "to help"
+          "fa": "به راه ادامه دادن (پیاده)",
+          "en": "to walk on"
         },
-        "id_ref": "verb_weiterhelfen"
+        "id_ref": "verb_weitergehen"
       },
       {
-        "wort": "der Fortschritt",
+        "wort": "der Umweg",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "پیشرفت",
-          "en": "progress"
+          "fa": "راه دور",
+          "en": "detour"
         },
-        "id_ref": "nomen_fortschritt"
-      },
-      {
-        "wort": "vorankommen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "پیشرفت کردن",
-          "en": "to make progress"
-        },
-        "id_ref": "verb_vorankommen"
-      },
-      {
-        "wort": "weiter",
-        "wortart": "adverb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "ادامه، بیشتر",
-          "en": "further, on"
-        },
-        "id_ref": "adverb_weiter"
+        "id_ref": "nomen_umweg"
       }
     ]
   },

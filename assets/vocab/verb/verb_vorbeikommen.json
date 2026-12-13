@@ -2,57 +2,51 @@
   "schema": "3.0",
   "id": "verb_vorbeikommen",
   "wort": "vorbeikommen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "سر زدن، به دیدن کسی آمدن",
-      "از کنار (چیزی) رد شدن",
-      "(از مانع) عبور کردن"
+      "(سر راه) از کنار (چیزی) رد شدن، از جایی گذشتن"
     ],
     "en": [
-      "to drop by",
-      "to come past",
-      "to get past"
+      "to pass by, to come past"
     ]
   },
   "niveau": "A2",
   "themen": [
-    "Alltag",
-    "Freizeit"
+    "Verkehr",
+    "Alltag"
   ],
   "ipa": "foːɐ̯ˈbaɪ̯ˌkɔmən",
   "anmerkung": "Trennbar (kam vorbei, vorbeigekommen).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Komm doch morgen vorbei!",
+      "satz": "Kommen wir am Bahnhof vorbei?",
       "uebersetzung": {
-        "fa": "فردا یک سر بیا!",
-        "en": "Why not drop by tomorrow!"
+        "fa": "از کنار ایستگاه رد می‌شویم؟",
+        "en": "Do we pass the station?"
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Wenn du in der Stadt bist, kannst du gern bei uns vorbeikommen.",
+      "niveau": "B2",
+      "satz": "Auf dem Weg zur Arbeit komme ich jeden Morgen an einer kleinen Bäckerei vorbei, die herrlich duftet.",
       "uebersetzung": {
-        "fa": "اگر در شهر بودی، خوشحال می‌شویم سری به ما بزنی.",
-        "en": "If you're in town, you're welcome to drop by."
+        "fa": "سر راه کار، هر صبح از کنار نانوایی کوچکی رد می‌شوم که بوی فوق‌العاده‌ای می‌دهد.",
+        "en": "On my way to work I pass a little bakery every morning that smells wonderful."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "besuchen",
+      "wort": "vorbeigehen",
       "uebersetzung": {
-        "fa": "دیدن کردن",
-        "en": "to visit"
-      }
-    },
-    {
-      "wort": "vorbeischauen",
-      "uebersetzung": {
-        "fa": "سر زدن",
-        "en": "to look in"
+        "fa": "از کنار رد شدن",
+        "en": "to walk past"
       }
     }
   ],
@@ -70,22 +64,16 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "bei + Dat vorbeikommen",
-        "bedeutung": "jemanden kurz besuchen",
-        "beispiel": "Kommst du heute Abend bei mir vorbei?",
-        "uebersetzung": {
-          "fa": "امشب سری به من می‌زنی؟",
-          "en": "Will you drop by my place tonight?"
-        }
-      },
-      {
         "muster": "an + Dat vorbeikommen",
-        "bedeutung": "an etwas vorbeigehen/-fahren; ein Hindernis überwinden",
-        "beispiel": "An dem Lkw kamen wir nicht vorbei.",
+        "bedeutung": "auf dem Weg an etwas entlanggehen oder -fahren",
+        "beispiel": "Wir kamen an vielen Gärten vorbei.",
         "uebersetzung": {
-          "fa": "نتوانستیم از کنار کامیون رد شویم.",
-          "en": "We couldn't get past the lorry."
-        }
+          "fa": "از کنار باغ‌های زیادی گذشتیم.",
+          "en": "We passed many gardens."
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -127,9 +115,9 @@
         "sie_Sie": "kämen vorbei"
       },
       "imperativ": {
-        "du": "Komm vorbei!",
-        "ihr": "Kommt vorbei!",
-        "Sie": "Kommen Sie vorbei!"
+        "du": null,
+        "ihr": null,
+        "Sie": null
       }
     },
     "partizip1": "vorbeikommend",
@@ -138,60 +126,63 @@
       "praefix": "vorbei",
       "grundverb": "kommen",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "o-a-o",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "kommen",
+    "grundwort": null,
     "woerter": [
-      {
-        "wort": "kommen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "آمدن",
-          "en": "to come"
-        },
-        "id_ref": "verb_kommen"
-      },
-      {
-        "wort": "besuchen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "دیدن کردن",
-          "en": "to visit"
-        },
-        "id_ref": "verb_besuchen"
-      },
       {
         "wort": "vorbeigehen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "از کنار رد شدن",
+          "fa": "از کنار (چیزی) رد شدن",
           "en": "to walk past"
         },
         "id_ref": "verb_vorbeigehen"
       },
       {
-        "wort": "der Besuch",
-        "wortart": "nomen",
+        "wort": "weitergehen",
+        "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "دیدار، مهمان",
-          "en": "visit"
+          "fa": "به راه ادامه دادن (پیاده)",
+          "en": "to walk on"
         },
-        "id_ref": "nomen_besuch"
+        "id_ref": "verb_weitergehen"
       },
       {
-        "wort": "vorbei",
-        "wortart": "adverb",
-        "niveau": "A2",
+        "wort": "vorbeifahren",
+        "wortart": "verb",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "از کنار؛ تمام",
-          "en": "past, over"
+          "fa": "(با وسیله) از کنار چیزی رد شدن",
+          "en": "to drive past"
         },
-        "id_ref": "adverb_vorbei"
+        "id_ref": "verb_vorbeifahren"
+      },
+      {
+        "wort": "vorbeilaufen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "(پیاده/دوان) از کنار (چیزی) رد شدن",
+          "en": "to run past"
+        },
+        "id_ref": "verb_vorbeilaufen"
+      },
+      {
+        "wort": "entlangkommen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "از (مسیری) گذشتن، از کنار (چیزی) رد شدن",
+          "en": "to come along, to pass along"
+        },
+        "id_ref": "verb_entlangkommen"
       }
     ]
   },

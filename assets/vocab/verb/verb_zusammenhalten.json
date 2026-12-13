@@ -2,56 +2,60 @@
   "schema": "3.0",
   "id": "verb_zusammenhalten",
   "wort": "zusammenhalten",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "پشت هم بودن، با هم متحد ماندن",
-      "نگه داشتن (کنار هم)"
+      "(اجزا) به هم چسبیده ماندن، محکم به هم وصل ماندن"
     ],
     "en": [
-      "to stick together",
-      "to hold together"
+      "(parts) to hold together"
     ]
   },
-  "niveau": "B1",
+  "niveau": "B2",
   "themen": [
-    "Beziehungen"
+    "Technik",
+    "Alltag"
   ],
   "ipa": "t͡suˈzamənˌhaltn̩",
   "anmerkung": "Trennbar (hielt zusammen, zusammengehalten).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "In unserer Familie halten wir zusammen.",
+      "satz": "Die geklebten Teile halten gut zusammen.",
       "uebersetzung": {
-        "fa": "در خانواده‌ی ما پشت هم هستیم.",
-        "en": "In our family we stick together."
+        "fa": "تکه‌های چسب‌خورده خوب به هم چسبیده‌اند.",
+        "en": "The glued parts hold together well."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Wenn alle zusammenhalten, schaffen wir das Projekt auch ohne Hilfe.",
+      "niveau": "B2",
+      "satz": "Obwohl der alte Stuhl wackelt, hält er noch zusammen, weil die Schrauben fest sitzen.",
       "uebersetzung": {
-        "fa": "اگر همه پشت هم باشند، این پروژه را بدون کمک هم از پیش می‌بریم.",
-        "en": "If everyone sticks together, we will manage the project even without help."
+        "fa": "با اینکه صندلی قدیمی لق می‌زند، هنوز از هم نپاشیده، چون پیچ‌ها محکم‌اند.",
+        "en": "Although the old chair wobbles, it still holds together because the screws are tight."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "zusammenstehen",
+      "wort": "haften",
       "uebersetzung": {
-        "fa": "با هم ایستادن",
-        "en": "to stand together"
+        "fa": "چسبیدن",
+        "en": "to stick"
       }
     }
   ],
   "antonyme": [
     {
-      "wort": "sich streiten",
+      "wort": "auseinanderfallen",
       "uebersetzung": {
-        "fa": "دعوا کردن",
-        "en": "to quarrel"
+        "fa": "از هم پاشیدن",
+        "en": "to fall apart"
       }
     }
   ],
@@ -106,71 +110,74 @@
         "sie_Sie": "hielten zusammen"
       },
       "imperativ": {
-        "du": "Halt zusammen!",
-        "ihr": "Haltet zusammen!",
-        "Sie": "Halten Sie zusammen!"
+        "du": null,
+        "ihr": null,
+        "Sie": null
       }
     },
     "partizip1": "zusammenhaltend",
-    "nominalisierung": "der Zusammenhalt",
+    "nominalisierung": null,
     "praefix": {
       "praefix": "zusammen",
       "grundverb": "halten",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "a-ie-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "halten",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "halten",
+        "wort": "fest",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سفت، جامد",
+          "en": "solid, firm"
+        },
+        "id_ref": "adjektiv_fest"
+      },
+      {
+        "wort": "kleben",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "نگه داشتن",
-          "en": "to hold"
+          "fa": "چسباندن",
+          "en": "to glue"
         },
-        "id_ref": "verb_halten"
+        "id_ref": "verb_kleben"
       },
       {
-        "wort": "der Zusammenhalt",
+        "wort": "stabil",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پایدار",
+          "en": "stable"
+        },
+        "id_ref": "adjektiv_stabil"
+      },
+      {
+        "wort": "haften",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "چسبیدن",
+          "en": "to stick"
+        },
+        "id_ref": "verb_haften"
+      },
+      {
+        "wort": "der Leim",
         "wortart": "nomen",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "همبستگی",
-          "en": "solidarity"
+          "fa": "چسب",
+          "en": "glue"
         },
-        "id_ref": "nomen_zusammenhalt"
-      },
-      {
-        "wort": "die Familie",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "خانواده",
-          "en": "family"
-        },
-        "id_ref": "nomen_familie"
-      },
-      {
-        "wort": "die Freundschaft",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "دوستی",
-          "en": "friendship"
-        },
-        "id_ref": "nomen_freundschaft"
-      },
-      {
-        "wort": "zusammenbleiben",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "با هم ماندن",
-          "en": "to stay together"
-        },
-        "id_ref": "verb_zusammenbleiben"
+        "id_ref": "nomen_leim"
       }
     ]
   },
