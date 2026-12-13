@@ -2,41 +2,44 @@
   "schema": "3.0",
   "id": "verb_gehen",
   "wort": "gehen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "رفتن، راه رفتن",
-      "(دستگاه) کار کردن؛ (کاری) ممکن بودن",
-      "(es geht um) موضوع (چیزی) بودن؛ (es geht jemandem gut) حال (کسی) خوب بودن"
+      "رفتن، راه رفتن، پیاده رفتن",
+      "(مسافتی را پیاده) رفتن"
     ],
     "en": [
       "to go, to walk",
-      "to work (machine); to be possible",
-      "(es geht um) to be about; (es geht jdm gut) to be well"
+      "to walk (a distance)"
     ]
   },
   "niveau": "A1",
   "themen": [
     "Alltag",
-    "Bewegung"
+    "Verkehr"
   ],
   "ipa": "ˈɡeːən",
-  "anmerkung": null,
+  "anmerkung": "Perfekt mit «sein»: Ich bin nach Hause gegangen. Unpersönlich: In diesen Schuhen geht es sich gut.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
-      "satz": "Wie geht es Ihnen?",
+      "satz": "Wir gehen zu Fuß nach Hause.",
       "uebersetzung": {
-        "fa": "حال‌تان چطور است؟",
-        "en": "How are you?"
+        "fa": "پیاده به خانه می‌رویم.",
+        "en": "We are walking home."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "In dem Film geht es um eine Familie, die nach Österreich auswandert und dort neu anfängt.",
+      "niveau": "B2",
+      "satz": "Weil sein Knie noch schmerzte, ging er nach der Operation nur sehr langsam.",
       "uebersetzung": {
-        "fa": "فیلم درباره‌ی خانواده‌ای است که به اتریش مهاجرت می‌کند و آنجا از نو شروع می‌کند.",
-        "en": "The film is about a family that emigrates to Austria and makes a new start there."
+        "fa": "چون زانویش هنوز درد می‌کرد، بعد از عمل فقط خیلی آهسته راه می‌رفت.",
+        "en": "Because his knee still hurt, he walked only very slowly after the operation."
       }
     }
   ],
@@ -44,15 +47,15 @@
     {
       "wort": "laufen",
       "uebersetzung": {
-        "fa": "راه رفتن",
+        "fa": "(پیاده) رفتن",
         "en": "to walk"
       }
     },
     {
-      "wort": "funktionieren",
+      "wort": "spazieren",
       "uebersetzung": {
-        "fa": "کار کردن (دستگاه)",
-        "en": "to work"
+        "fa": "قدم زدن",
+        "en": "to stroll"
       }
     }
   ],
@@ -80,17 +83,7 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "es geht um + Akk",
-        "bedeutung": "etwas ist das Thema",
-        "beispiel": "Worum geht es in dem Brief?",
-        "uebersetzung": {
-          "fa": "موضوع نامه چیست؟",
-          "en": "What is the letter about?"
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "gehen",
       "praeteritum": "ging",
@@ -136,11 +129,23 @@
       }
     },
     "partizip1": "gehend",
-    "nominalisierung": "der Gang"
+    "nominalisierung": "der Gang",
+    "verbklasse": "unregelmaessig",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
+      {
+        "wort": "laufen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دویدن؛ (در اتریش و جنوب آلمان) پیاده رفتن",
+          "en": "to run; (Austria, S. Germany) to walk"
+        },
+        "id_ref": "verb_laufen"
+      },
       {
         "wort": "kommen",
         "wortart": "verb",
@@ -152,44 +157,34 @@
         "id_ref": "verb_kommen"
       },
       {
-        "wort": "laufen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "راه رفتن",
-          "en": "to walk"
-        },
-        "id_ref": "verb_laufen"
-      },
-      {
-        "wort": "der Gang",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "راه رفتن؛ راهرو",
-          "en": "walk; corridor"
-        },
-        "id_ref": "nomen_gang"
-      },
-      {
-        "wort": "der Fußgänger",
+        "wort": "der Schritt",
         "wortart": "nomen",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "عابر پیاده",
-          "en": "pedestrian"
+          "fa": "قدم",
+          "en": "step"
         },
-        "id_ref": "nomen_fussgaenger"
+        "id_ref": "nomen_schritt"
       },
       {
-        "wort": "spazieren gehen",
-        "wortart": "verb",
-        "niveau": "A1",
+        "wort": "der Spaziergang",
+        "wortart": "nomen",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "قدم زدن",
-          "en": "to go for a walk"
+          "fa": "پیاده‌روی، گردش",
+          "en": "walk, stroll"
         },
-        "id_ref": "verb_spazieren_gehen"
+        "id_ref": "nomen_spaziergang"
+      },
+      {
+        "wort": "wandern",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پیاده‌روی کردن (در طبیعت)",
+          "en": "to hike"
+        },
+        "id_ref": "verb_wandern"
       }
     ]
   },

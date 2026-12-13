@@ -1,0 +1,191 @@
+{
+  "schema": "3.0",
+  "id": "verb_gehen_13",
+  "wort": "gehen",
+  "homograph": "13",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(es geht jemandem gut) حال (کسی) خوب بودن",
+      "(es geht um) موضوع (چیزی) بودن، درباره‌ی (چیزی) بودن"
+    ],
+    "en": [
+      "(es geht jdm. gut) to be well",
+      "(es geht um) to be about"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Alltag",
+    "Kommunikation"
+  ],
+  "ipa": "ˈɡeːən",
+  "anmerkung": "unpersönlich: Wie geht es dir? · Worum geht es?",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Wie geht es Ihnen?",
+      "uebersetzung": {
+        "fa": "حال‌تان چطور است؟",
+        "en": "How are you?"
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "In dem Film geht es um eine Familie, die nach Österreich auswandert und dort neu anfängt.",
+      "uebersetzung": {
+        "fa": "فیلم درباره‌ی خانواده‌ای است که به اتریش مهاجرت می‌کند و آنجا از نو شروع می‌کند.",
+        "en": "The film is about a family that emigrates to Austria and makes a new start there."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich handeln um",
+      "uebersetzung": {
+        "fa": "موضوع (چیزی) بودن",
+        "en": "to be about"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "es geht um + Akk",
+        "bedeutung": "etwas ist das Thema",
+        "beispiel": "Worum geht es in dem Brief?",
+        "uebersetzung": {
+          "fa": "موضوع نامه چیست؟",
+          "en": "What is the letter about?"
+        }
+      },
+      {
+        "muster": "es geht + Dat + gut/schlecht",
+        "bedeutung": "sich in einer bestimmten Verfassung befinden",
+        "beispiel": "Mir geht es heute besser.",
+        "uebersetzung": {
+          "fa": "امروز حالم بهتر است.",
+          "en": "I feel better today."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "gehen",
+      "praeteritum": "ging",
+      "partizip2": "gegangen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gehe",
+        "du": "gehst",
+        "er_sie_es": "geht",
+        "wir": "gehen",
+        "ihr": "geht",
+        "sie_Sie": "gehen"
+      },
+      "praeteritum": {
+        "ich": "ging",
+        "du": "gingst",
+        "er_sie_es": "ging",
+        "wir": "gingen",
+        "ihr": "gingt",
+        "sie_Sie": "gingen"
+      },
+      "konjunktiv1": {
+        "ich": "gehe",
+        "du": "gehest",
+        "er_sie_es": "gehe",
+        "wir": "gehen",
+        "ihr": "gehet",
+        "sie_Sie": "gehen"
+      },
+      "konjunktiv2": {
+        "ich": "ginge",
+        "du": "gingest",
+        "er_sie_es": "ginge",
+        "wir": "gingen",
+        "ihr": "ginget",
+        "sie_Sie": "gingen"
+      },
+      "imperativ": {
+        "du": "Geh!",
+        "ihr": "Geht!",
+        "Sie": "Gehen Sie!"
+      }
+    },
+    "partizip1": "gehend",
+    "nominalisierung": "der Gang",
+    "verbklasse": "unregelmaessig",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Befinden",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "حال",
+          "en": "condition"
+        },
+        "id_ref": "nomen_befinden"
+      },
+      {
+        "wort": "die Gesundheit",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سلامتی",
+          "en": "health"
+        },
+        "id_ref": "nomen_gesundheit"
+      },
+      {
+        "wort": "ergehen",
+        "wortart": "verb",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "(es ergeht jemandem) حال و روز (کسی) بودن، بر (کسی) گذشتن",
+          "en": "(es ergeht jdm) to fare"
+        },
+        "id_ref": "verb_ergehen"
+      },
+      {
+        "wort": "das Thema",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "موضوع",
+          "en": "topic"
+        },
+        "id_ref": "nomen_thema"
+      },
+      {
+        "wort": "der Inhalt",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "محتوا",
+          "en": "content"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_inhalt_2"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

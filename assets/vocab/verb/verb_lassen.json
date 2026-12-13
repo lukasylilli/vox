@@ -2,33 +2,40 @@
   "schema": "3.0",
   "id": "verb_lassen",
   "wort": "lassen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "گذاشتن، اجازه دادن",
-      "(کاری را) ترک کردن، دست کشیدن از",
-      "(کاری را) سپردن، (کسی را وادار به کاری) کردن («Ich lasse mein Auto reparieren» = ماشینم را می‌دهم تعمیر کنند)"
+      "(کاری را) دادن انجام دهند، (به کسی) سپردن («Ich lasse mein Auto reparieren» = ماشینم را می‌دهم تعمیر کنند)",
+      "واداشتن، باعث شدن (که…)"
     ],
     "en": [
-      "to let, to allow",
-      "to stop, to leave (doing something)",
-      "to have (something done)"
+      "to have (sth. done)",
+      "to make (sb. do sth.)"
     ]
   },
   "niveau": "A2",
   "themen": [
-    "Alltag",
-    "Grammatik"
+    "Alltag"
   ],
   "ipa": "ˈlasn̩",
   "anmerkung": "Mit Infinitiv Ersatzinfinitiv statt Partizip II: «Ich habe das Auto reparieren lassen».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Lass mich bitte in Ruhe!",
+      "satz": "Ich lasse mein Fahrrad reparieren.",
       "uebersetzung": {
-        "fa": "لطفاً راحتم بگذار!",
-        "en": "Please leave me alone!"
+        "fa": "دوچرخه‌ام را می‌دهم تعمیر کنند.",
+        "en": "I'm having my bike repaired."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mein Fahrrad"
+        ]
       }
     },
     {
@@ -42,29 +49,14 @@
   ],
   "synonyme": [
     {
-      "wort": "erlauben",
+      "wort": "veranlassen",
       "uebersetzung": {
-        "fa": "اجازه دادن",
-        "en": "to allow"
-      }
-    },
-    {
-      "wort": "aufhören",
-      "uebersetzung": {
-        "fa": "دست کشیدن",
-        "en": "to stop"
+        "fa": "باعث شدن، ترتیب دادن",
+        "en": "to arrange, to cause"
       }
     }
   ],
-  "antonyme": [
-    {
-      "wort": "verbieten",
-      "uebersetzung": {
-        "fa": "ممنوع کردن",
-        "en": "to forbid"
-      }
-    }
-  ],
+  "antonyme": [],
   "komposita": [],
   "etymologie": null,
   "details": {
@@ -73,7 +65,17 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [],
+    "rektion": [
+      {
+        "muster": "sich (Dat) + Akk + Infinitiv lassen",
+        "bedeutung": "etwas für sich machen lassen",
+        "beispiel": "Ich lasse mir die Haare schneiden.",
+        "uebersetzung": {
+          "fa": "موهایم را می‌دهم کوتاه کنند.",
+          "en": "I'm having my hair cut."
+        }
+      }
+    ],
     "stammformen": {
       "infinitiv": "lassen",
       "praeteritum": "ließ",
@@ -119,61 +121,64 @@
       }
     },
     "partizip1": "lassend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "verbklasse": "stark",
+    "ablaut": "a-ie-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "erlauben",
+        "wort": "reparieren",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "اجازه دادن",
-          "en": "to allow"
+          "fa": "تعمیر کردن",
+          "en": "to repair"
         },
-        "id_ref": "verb_erlauben"
+        "id_ref": "verb_reparieren"
       },
       {
-        "wort": "verlassen",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "die Reparatur",
+        "wortart": "nomen",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "ترک کردن",
-          "en": "to leave"
+          "fa": "تعمیر",
+          "en": "repair"
         },
-        "homograph": "2",
-        "id_ref": "verb_verlassen_2"
+        "id_ref": "nomen_reparatur"
       },
       {
-        "wort": "zulassen",
-        "wortart": "verb",
-        "niveau": "B2",
+        "wort": "der Friseur",
+        "wortart": "nomen",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "اجازه دادن",
-          "en": "to permit"
+          "fa": "آرایشگر",
+          "en": "hairdresser"
         },
-        "id_ref": "verb_zulassen"
+        "id_ref": "nomen_friseur"
       },
       {
-        "wort": "aufhören",
+        "wort": "machen",
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "دست کشیدن",
-          "en": "to stop"
+          "fa": "انجام دادن، کردن",
+          "en": "to do"
         },
-        "id_ref": "verb_aufhoeren"
+        "id_ref": "verb_machen"
       },
       {
-        "wort": "die Erlaubnis",
-        "wortart": "nomen",
-        "niveau": "B1",
+        "wort": "überlassen",
+        "wortart": "verb",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "اجازه",
-          "en": "permission"
+          "fa": "(تصمیم یا کاری را) به (کسی) واگذار کردن",
+          "en": "to leave (a decision, task) to (sb)"
         },
-        "id_ref": "nomen_erlaubnis"
+        "homograph": "3",
+        "id_ref": "verb_ueberlassen_3"
       }
     ]
   },
