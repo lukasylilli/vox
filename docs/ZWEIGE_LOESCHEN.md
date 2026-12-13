@@ -61,3 +61,4 @@
 - `x4b-standard-decks`
 - `x4c-deck-mehrdeutig`
 - `zusammenfassung`
+- `temp/deck6-buch` (2026-12-13 gemergt: Bücher Deck ⑥ + Modalverben, Gesamtlimit der Übungen)
