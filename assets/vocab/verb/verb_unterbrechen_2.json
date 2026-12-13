@@ -1,0 +1,185 @@
+{
+  "schema": "3.0",
+  "id": "verb_unterbrechen_2",
+  "wort": "unterbrechen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(ارتباط، برق یا مسیری را) قطع کردن"
+    ],
+    "en": [
+      "(a connection, power, a line) to cut off, to interrupt"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Technik",
+    "Verkehr"
+  ],
+  "ipa": "ʊntɐˈbʁɛçn̩",
+  "anmerkung": "Oft im Passiv: «Die Strecke ist unterbrochen.»",
+  "berufe": [
+    "technik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Sturm hat die Stromversorgung unterbrochen.",
+      "uebersetzung": {
+        "fa": "توفان برق را قطع کرد.",
+        "en": "The storm cut off the power supply."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Stromversorgung"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil ein Baum auf die Gleise gefallen ist, bleibt die Bahnstrecke bis morgen unterbrochen.",
+      "uebersetzung": {
+        "fa": "چون درختی روی ریل افتاده، مسیر راه‌آهن تا فردا قطع می‌ماند.",
+        "en": "Because a tree has fallen onto the tracks, the railway line will remain closed until tomorrow."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "trennen",
+      "uebersetzung": {
+        "fa": "قطع کردن (ارتباط)",
+        "en": "to disconnect"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "unter- (میان، وسط) + brechen (شکستن)",
+    "en": "unter- (in between) + brechen (to break)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "unterbrechen",
+      "praeteritum": "unterbrach",
+      "partizip2": "unterbrochen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "unterbreche",
+        "du": "unterbrichst",
+        "er_sie_es": "unterbricht",
+        "wir": "unterbrechen",
+        "ihr": "unterbrecht",
+        "sie_Sie": "unterbrechen"
+      },
+      "praeteritum": {
+        "ich": "unterbrach",
+        "du": "unterbrachst",
+        "er_sie_es": "unterbrach",
+        "wir": "unterbrachen",
+        "ihr": "unterbracht",
+        "sie_Sie": "unterbrachen"
+      },
+      "konjunktiv1": {
+        "ich": "unterbreche",
+        "du": "unterbrechest",
+        "er_sie_es": "unterbreche",
+        "wir": "unterbrechen",
+        "ihr": "unterbrechet",
+        "sie_Sie": "unterbrechen"
+      },
+      "konjunktiv2": {
+        "ich": "unterbräche",
+        "du": "unterbrächest",
+        "er_sie_es": "unterbräche",
+        "wir": "unterbrächen",
+        "ihr": "unterbrächet",
+        "sie_Sie": "unterbrächen"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "unterbrechend",
+    "nominalisierung": "die Unterbrechung",
+    "praefix": {
+      "praefix": "unter",
+      "grundverb": "brechen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Stromausfall",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قطعی برق",
+          "en": "power cut; blackout"
+        },
+        "id_ref": "nomen_stromausfall"
+      },
+      {
+        "wort": "die Bahnstrecke",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مسیر راه‌آهن",
+          "en": "railway line"
+        },
+        "id_ref": "nomen_bahnstrecke"
+      },
+      {
+        "wort": "die Unterbrechung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وقفه",
+          "en": "interruption"
+        },
+        "id_ref": "nomen_unterbrechung"
+      },
+      {
+        "wort": "ununterbrochen",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "بی‌وقفه",
+          "en": "uninterrupted"
+        },
+        "id_ref": "adjektiv_ununterbrochen"
+      },
+      {
+        "wort": "intermittierend",
+        "wortart": "adjektiv",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "متناوب",
+          "en": "intermittent"
+        },
+        "id_ref": "adjektiv_intermittierend"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

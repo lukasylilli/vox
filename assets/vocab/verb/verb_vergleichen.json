@@ -2,13 +2,16 @@
   "schema": "3.0",
   "id": "verb_vergleichen",
   "wort": "vergleichen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "مقایسه کردن"
+      "مقایسه کردن",
+      "(با چیزی) تشبیه کردن"
     ],
     "en": [
-      "to compare"
+      "to compare",
+      "(with sth.) to liken"
     ]
   },
   "niveau": "A2",
@@ -17,7 +20,11 @@
     "Einkaufen"
   ],
   "ipa": "fɛɐ̯ˈɡlaɪ̯çn̩",
-  "anmerkung": "Untrennbar (verglich, verglichen). Juristisch «sich vergleichen» = einen Vergleich (Einigung) schließen.",
+  "anmerkung": "Untrennbar (verglich, verglichen). In Texten: «vergleiche» (Abk. vgl.).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -52,6 +59,14 @@
         "en": "You shouldn't compare apples with pears."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Vergleich die Preise online!",
+      "uebersetzung": {
+        "fa": "قیمت‌ها را آنلاین مقایسه کن!",
+        "en": "Compare the prices online!"
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "deck_hinweise": [
@@ -84,15 +99,15 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
       {
         "muster": "etwas mit + Dat vergleichen",
         "bedeutung": "zwei Dinge gegenüberstellen",
-        "beispiel": "Vergleich dich nicht immer mit anderen!",
+        "beispiel": "Vergleichen Sie die Kopie mit dem Original!",
         "uebersetzung": {
-          "fa": "همیشه خودت را با دیگران مقایسه نکن!",
-          "en": "Don't always compare yourself with others!"
+          "fa": "نسخه را با اصل مقایسه کنید!",
+          "en": "Compare the copy with the original!"
         },
         "frage_sache": "womit",
         "frage_person": "mit wem",
@@ -144,30 +159,28 @@
       }
     },
     "partizip1": "vergleichend",
-    "nominalisierung": "der Vergleich"
+    "nominalisierung": "der Vergleich",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "gleichen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ei-i-i",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "gleichen",
+    "grundwort": null,
     "woerter": [
       {
         "wort": "gleich",
         "wortart": "adjektiv",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "یکسان",
-          "en": "same"
+          "fa": "یکسان، همان",
+          "en": "same, identical"
         },
         "id_ref": "adjektiv_gleich"
-      },
-      {
-        "wort": "der Vergleich",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "مقایسه",
-          "en": "comparison"
-        },
-        "id_ref": "nomen_vergleich"
       },
       {
         "wort": "der Unterschied",
@@ -180,24 +193,34 @@
         "id_ref": "nomen_unterschied"
       },
       {
-        "wort": "ähnlich",
+        "wort": "vergleichbar",
         "wortart": "adjektiv",
-        "niveau": "A2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "شبیه",
-          "en": "similar"
+          "fa": "قابل‌مقایسه",
+          "en": "comparable"
         },
-        "id_ref": "adjektiv_aehnlich"
+        "id_ref": "adjektiv_vergleichbar"
       },
       {
-        "wort": "gleichen",
-        "wortart": "verb",
-        "niveau": "B2",
+        "wort": "der Preisvergleich",
+        "wortart": "nomen",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "شبیه بودن",
-          "en": "to resemble"
+          "fa": "مقایسه‌ی قیمت",
+          "en": "price comparison"
         },
-        "id_ref": "verb_gleichen"
+        "id_ref": "nomen_preisvergleich"
+      },
+      {
+        "wort": "die Analogie",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "شباهت",
+          "en": "analogy"
+        },
+        "id_ref": "nomen_analogie"
       }
     ]
   },

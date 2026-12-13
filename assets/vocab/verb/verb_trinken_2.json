@@ -1,0 +1,194 @@
+{
+  "schema": "3.0",
+  "id": "verb_trinken_2",
+  "wort": "trinken",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "مشروب (الکلی) خوردن",
+      "(auf jemanden trinken) به سلامتی (کسی) نوشیدن"
+    ],
+    "en": [
+      "to drink (alcohol)",
+      "(auf jdn./etw.) to drink to"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Essen",
+    "Gesundheit",
+    "Feste"
+  ],
+  "ipa": "ˈtʁɪŋkn̩",
+  "anmerkung": "«Er trinkt» = er ist alkoholabhängig; «sich krank trinken».",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich trinke keinen Alkohol.",
+      "uebersetzung": {
+        "fa": "من مشروب الکلی نمی‌خورم.",
+        "en": "I don't drink alcohol."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "keinen Alkohol"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Seit er seine Arbeit verloren hat, trinkt er leider jeden Abend.",
+      "uebersetzung": {
+        "fa": "از وقتی کارش را از دست داده، متأسفانه هر شب مشروب می‌خورد.",
+        "en": "Since he lost his job, he has sadly been drinking every evening."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "saufen",
+      "uebersetzung": {
+        "fa": "(ugs.) زیاد مشروب خوردن",
+        "en": "(coll.) to booze"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "auf + Akk trinken",
+        "bedeutung": "auf jemandes Wohl anstoßen",
+        "beispiel": "Wir trinken auf deine Gesundheit!",
+        "uebersetzung": {
+          "fa": "به سلامتی تو می‌نوشیم!",
+          "en": "Let's drink to your health!"
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "trinken",
+      "praeteritum": "trank",
+      "partizip2": "getrunken"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "trinke",
+        "du": "trinkst",
+        "er_sie_es": "trinkt",
+        "wir": "trinken",
+        "ihr": "trinkt",
+        "sie_Sie": "trinken"
+      },
+      "praeteritum": {
+        "ich": "trank",
+        "du": "trankst",
+        "er_sie_es": "trank",
+        "wir": "tranken",
+        "ihr": "trankt",
+        "sie_Sie": "tranken"
+      },
+      "konjunktiv1": {
+        "ich": "trinke",
+        "du": "trinkest",
+        "er_sie_es": "trinke",
+        "wir": "trinken",
+        "ihr": "trinket",
+        "sie_Sie": "trinken"
+      },
+      "konjunktiv2": {
+        "ich": "tränke",
+        "du": "tränkest",
+        "er_sie_es": "tränke",
+        "wir": "tränken",
+        "ihr": "tränket",
+        "sie_Sie": "tränken"
+      },
+      "imperativ": {
+        "du": "Trink!",
+        "ihr": "Trinkt!",
+        "Sie": "Trinken Sie!"
+      }
+    },
+    "partizip1": "trinkend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "i-a-u",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Alkohol",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "الکل؛ مشروب الکلی",
+          "en": "alcohol"
+        },
+        "id_ref": "nomen_alkohol"
+      },
+      {
+        "wort": "betrunken",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مست",
+          "en": "drunk"
+        },
+        "id_ref": "adjektiv_betrunken"
+      },
+      {
+        "wort": "der Schnaps",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "عرق",
+          "en": "schnapps"
+        },
+        "id_ref": "nomen_schnaps"
+      },
+      {
+        "wort": "süchtig",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "معتاد",
+          "en": "addicted"
+        },
+        "id_ref": "adjektiv_suechtig"
+      },
+      {
+        "wort": "prosten",
+        "wortart": "verb",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "به سلامتی گفتن، لیوان بالا بردن",
+          "en": "to toast, to drink to"
+        },
+        "id_ref": "verb_prosten"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

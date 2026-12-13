@@ -2,25 +2,29 @@
   "schema": "3.0",
   "id": "verb_scheinen",
   "wort": "scheinen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "تابیدن",
-      "به نظر رسیدن"
+      "تابیدن، نور دادن",
+      "(نور) افتادن، تابیدن (به جایی)"
     ],
     "en": [
       "to shine",
-      "to seem",
-      "to appear"
+      "(light) to fall, to shine (on/into)"
     ]
   },
-  "niveau": "A2",
+  "niveau": "A1",
   "themen": [
     "Wetter",
-    "Alltag"
+    "Natur"
   ],
   "ipa": "ˈʃaɪ̯nən",
-  "anmerkung": "«scheinen + zu + Infinitiv» = den Anschein haben (Er scheint müde zu sein).",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -32,10 +36,10 @@
     },
     {
       "niveau": "B2",
-      "satz": "Sie scheint nicht zu wissen, dass das Treffen abgesagt wurde.",
+      "satz": "Als ich aufwachte, schien mir die Sonne direkt ins Gesicht, weil ich den Vorhang offen gelassen hatte.",
       "uebersetzung": {
-        "fa": "به نظر می‌رسد نمی‌داند که جلسه لغو شده است.",
-        "en": "She doesn't seem to know that the meeting has been cancelled."
+        "fa": "وقتی بیدار شدم، آفتاب مستقیم به صورتم می‌تابید، چون پرده را باز گذاشته بودم.",
+        "en": "When I woke up, the sun was shining right in my face because I had left the curtain open."
       }
     }
   ],
@@ -43,15 +47,15 @@
     {
       "wort": "leuchten",
       "uebersetzung": {
-        "fa": "درخشیدن",
+        "fa": "نور دادن، درخشیدن",
         "en": "to shine"
       }
     },
     {
-      "wort": "wirken",
+      "wort": "strahlen",
       "uebersetzung": {
-        "fa": "به نظر رسیدن",
-        "en": "to seem"
+        "fa": "تابیدن",
+        "en": "to beam"
       }
     }
   ],
@@ -64,17 +68,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "jemandem + Adjektiv scheinen",
-        "bedeutung": "jemandem so vorkommen",
-        "beispiel": "Die Idee scheint mir gut.",
-        "uebersetzung": {
-          "fa": "این ایده به نظرم خوب است.",
-          "en": "The idea seems good to me."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "scheinen",
       "praeteritum": "schien",
@@ -114,17 +108,31 @@
         "sie_Sie": "schienen"
       },
       "imperativ": {
-        "du": "Schein!",
-        "ihr": "Scheint!",
-        "Sie": "Scheinen Sie!"
+        "du": null,
+        "ihr": null,
+        "Sie": null
       }
     },
     "partizip1": "scheinend",
-    "nominalisierung": "der Schein"
+    "nominalisierung": "der Schein",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
+      {
+        "wort": "hell",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "روشن",
+          "en": "bright, light"
+        },
+        "id_ref": "adjektiv_hell"
+      },
       {
         "wort": "die Sonne",
         "wortart": "nomen",
@@ -136,44 +144,34 @@
         "id_ref": "nomen_sonne"
       },
       {
-        "wort": "wahrscheinlich",
+        "wort": "sonnig",
         "wortart": "adjektiv",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "احتمالی؛ احتمالاً",
-          "en": "probable; probably"
+          "fa": "آفتابی",
+          "en": "sunny"
         },
-        "id_ref": "adjektiv_wahrscheinlich"
-      },
-      {
-        "wort": "erscheinen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "ظاهر شدن؛ منتشر شدن",
-          "en": "to appear"
-        },
-        "id_ref": "verb_erscheinen"
+        "id_ref": "adjektiv_sonnig"
       },
       {
         "wort": "leuchten",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "درخشیدن",
-          "en": "to shine"
+          "fa": "نور دادن، درخشیدن",
+          "en": "to shine, to glow"
         },
         "id_ref": "verb_leuchten"
       },
       {
-        "wort": "der Schein",
-        "wortart": "nomen",
-        "niveau": "B2",
+        "wort": "strahlen",
+        "wortart": "verb",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "نور، روشنایی",
-          "en": "light, glow"
+          "fa": "تابیدن",
+          "en": "to shine"
         },
-        "id_ref": "nomen_schein"
+        "id_ref": "verb_strahlen"
       }
     ]
   },

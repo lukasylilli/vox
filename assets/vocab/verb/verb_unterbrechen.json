@@ -2,15 +2,18 @@
   "schema": "3.0",
   "id": "verb_unterbrechen",
   "wort": "unterbrechen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
+      "(کاری را) موقتاً متوقف کردن، نیمه‌کاره گذاشتن",
       "قطع کردن (حرف کسی)",
-      "(کاری را) موقتاً متوقف کردن"
+      "(سکوت یا روندی را) بر هم زدن"
     ],
     "en": [
-      "to interrupt",
-      "to suspend, to break off"
+      "to interrupt, to break off (for a time)",
+      "(someone speaking) to interrupt",
+      "(silence) to break"
     ]
   },
   "niveau": "B1",
@@ -20,6 +23,10 @@
   ],
   "ipa": "ʊntɐˈbʁɛçn̩",
   "anmerkung": "Untrennbar (unterbrach, unterbrochen).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -36,6 +43,16 @@
         "fa": "مجبور شدیم جلسه را متوقف کنیم، چون برق رفته بود.",
         "en": "We had to interrupt the meeting because the power had gone out."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Bitte unterbrechen Sie mich nicht.",
+      "uebersetzung": {
+        "fa": "لطفاً صحبتم را قطع نکنید.",
+        "en": "Please don't interrupt me."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
@@ -120,45 +137,23 @@
       }
     },
     "partizip1": "unterbrechend",
-    "nominalisierung": "die Unterbrechung"
+    "nominalisierung": "die Unterbrechung",
+    "praefix": {
+      "praefix": "unter",
+      "grundverb": "brechen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "brechen",
+    "grundwort": null,
     "woerter": [
-      {
-        "wort": "brechen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "شکستن",
-          "en": "to break"
-        },
-        "id_ref": "verb_brechen"
-      },
-      {
-        "wort": "die Unterbrechung",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "وقفه، قطع",
-          "en": "interruption"
-        },
-        "id_ref": "nomen_unterbrechung"
-      },
-      {
-        "wort": "die Pause",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "استراحت، وقفه",
-          "en": "break"
-        },
-        "id_ref": "nomen_pause"
-      },
       {
         "wort": "stören",
         "wortart": "verb",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
           "fa": "مزاحم شدن",
           "en": "to disturb"
@@ -166,14 +161,44 @@
         "id_ref": "verb_stoeren"
       },
       {
-        "wort": "fortsetzen",
+        "wort": "die Unterbrechung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وقفه",
+          "en": "interruption"
+        },
+        "id_ref": "nomen_unterbrechung"
+      },
+      {
+        "wort": "pausieren",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "ادامه دادن",
-          "en": "to continue"
+          "fa": "استراحت کردن، مکث کردن",
+          "en": "to take a break"
         },
-        "id_ref": "verb_fortsetzen"
+        "id_ref": "verb_pausieren"
+      },
+      {
+        "wort": "ununterbrochen",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "بی‌وقفه",
+          "en": "uninterrupted"
+        },
+        "id_ref": "adjektiv_ununterbrochen"
+      },
+      {
+        "wort": "intermittierend",
+        "wortart": "adjektiv",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "متناوب",
+          "en": "intermittent"
+        },
+        "id_ref": "adjektiv_intermittierend"
       }
     ]
   },

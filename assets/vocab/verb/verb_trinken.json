@@ -2,11 +2,11 @@
   "schema": "3.0",
   "id": "verb_trinken",
   "wort": "trinken",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "نوشیدن",
-      "(الکل) نوشیدن"
+      "نوشیدن، خوردن (مایعات)"
     ],
     "en": [
       "to drink"
@@ -18,7 +18,11 @@
     "Alltag"
   ],
   "ipa": "ˈtʁɪŋkn̩",
-  "anmerkung": null,
+  "anmerkung": "Reflexiv: «Der Wein trinkt sich gut» (= schmeckt gut).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -37,12 +41,32 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Was trinkst du gerne?",
+      "uebersetzung": {
+        "fa": "چه چیزی دوست داری بنوشی؟",
+        "en": "What do you like to drink?"
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "هم‌گروه: finden, sinken (i→a→u).",
+        "en": "Same group: finden, sinken (i→a→u)."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
   "synonyme": [
     {
-      "wort": "saufen",
+      "wort": "schlucken",
       "uebersetzung": {
-        "fa": "(برای حیوان) آب خوردن",
-        "en": "to drink (of animals)"
+        "fa": "قورت دادن",
+        "en": "to swallow"
       }
     }
   ],
@@ -55,17 +79,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "auf + Akk trinken",
-        "bedeutung": "auf jemandes Wohl anstoßen",
-        "beispiel": "Wir trinken auf deine Gesundheit!",
-        "uebersetzung": {
-          "fa": "به سلامتی تو می‌نوشیم!",
-          "en": "Let's drink to your health!"
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "trinken",
       "praeteritum": "trank",
@@ -111,45 +125,29 @@
       }
     },
     "partizip1": "trinkend",
-    "nominalisierung": "das Getränk"
+    "nominalisierung": "das Trinken",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "i-a-u",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "das Wasser",
+        "wort": "die Tasse",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "آب",
-          "en": "water"
+          "fa": "فنجان",
+          "en": "cup"
         },
-        "id_ref": "nomen_wasser"
-      },
-      {
-        "wort": "das Getränk",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "نوشیدنی",
-          "en": "drink"
-        },
-        "id_ref": "nomen_getraenk"
-      },
-      {
-        "wort": "essen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "خوردن",
-          "en": "to eat"
-        },
-        "id_ref": "verb_essen"
+        "id_ref": "nomen_tasse"
       },
       {
         "wort": "der Durst",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
           "fa": "تشنگی",
           "en": "thirst"
@@ -157,14 +155,34 @@
         "id_ref": "nomen_durst"
       },
       {
-        "wort": "austrinken",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "durstig",
+        "wortart": "adjektiv",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "تا ته نوشیدن",
-          "en": "to drink up"
+          "fa": "تشنه",
+          "en": "thirsty"
         },
-        "id_ref": "verb_austrinken"
+        "id_ref": "adjektiv_durstig"
+      },
+      {
+        "wort": "der Schluck",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جرعه",
+          "en": "sip"
+        },
+        "id_ref": "nomen_schluck"
+      },
+      {
+        "wort": "schlucken",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قورت دادن",
+          "en": "to swallow"
+        },
+        "id_ref": "verb_schlucken"
       }
     ]
   },

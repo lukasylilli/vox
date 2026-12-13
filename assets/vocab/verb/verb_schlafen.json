@@ -2,13 +2,16 @@
   "schema": "3.0",
   "id": "verb_schlafen",
   "wort": "schlafen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "خوابیدن"
+      "خوابیدن",
+      "(sich gesund schlafen) با خوابیدن (به حالتی) رسیدن"
     ],
     "en": [
-      "to sleep"
+      "to sleep",
+      "(sich gesund schlafen) to sleep oneself (healthy)"
     ]
   },
   "niveau": "A1",
@@ -17,7 +20,11 @@
     "Gesundheit"
   ],
   "ipa": "ˈʃlaːfn̩",
-  "anmerkung": null,
+  "anmerkung": "Reflexiv: «Auf dem Sofa schläft es sich gut»; «sich gesund schlafen».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -34,6 +41,16 @@
         "fa": "چون همسایه‌ها خیلی سروصدا می‌کردند، تمام شب بد خوابیدم.",
         "en": "Because the neighbours were so loud, I slept badly all night."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich habe letzte Nacht schlecht geschlafen.",
+      "uebersetzung": {
+        "fa": "دیشب بد خوابیدم.",
+        "en": "I slept badly last night."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
@@ -115,7 +132,11 @@
       }
     },
     "partizip1": "schlafend",
-    "nominalisierung": "der Schlaf"
+    "nominalisierung": "der Schlaf",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "a-ie-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -141,34 +162,34 @@
         "id_ref": "adjektiv_muede"
       },
       {
-        "wort": "der Schlaf",
+        "wort": "das Schlafzimmer",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "خواب",
-          "en": "sleep"
+          "fa": "اتاق خواب",
+          "en": "bedroom"
         },
-        "id_ref": "nomen_schlaf"
+        "id_ref": "nomen_schlafzimmer"
       },
       {
-        "wort": "einschlafen",
+        "wort": "gähnen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "به خواب رفتن",
-          "en": "to fall asleep"
+          "fa": "خمیازه کشیدن",
+          "en": "to yawn"
         },
-        "id_ref": "verb_einschlafen"
+        "id_ref": "verb_gaehnen"
       },
       {
-        "wort": "ausschlafen",
+        "wort": "träumen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "سیر خوابیدن",
-          "en": "to sleep in"
+          "fa": "خواب دیدن",
+          "en": "to dream"
         },
-        "id_ref": "verb_ausschlafen"
+        "id_ref": "verb_traeumen"
       }
     ]
   },

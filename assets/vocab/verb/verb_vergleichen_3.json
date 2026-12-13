@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_vergleichen_3",
+  "wort": "vergleichen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(sich vergleichen) (در دعوای حقوقی) سازش کردن، به توافق رسیدن"
+    ],
+    "en": [
+      "(sich vergleichen) to settle (out of court)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Recht"
+  ],
+  "ipa": "fɛɐ̯ˈɡlaɪ̯çn̩",
+  "anmerkung": "Rechtssprache: einen Vergleich schließen.",
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die beiden Firmen haben sich verglichen.",
+      "uebersetzung": {
+        "fa": "دو شرکت با هم سازش کردند.",
+        "en": "The two companies have settled."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Bevor es zu einem langen Prozess kam, verglichen sich die Parteien vor Gericht.",
+      "uebersetzung": {
+        "fa": "پیش از آنکه کار به یک دادرسی طولانی بکشد، طرفین در دادگاه سازش کردند.",
+        "en": "Before it came to a long trial, the parties settled in court."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich einigen",
+      "uebersetzung": {
+        "fa": "به توافق رسیدن",
+        "en": "to come to an agreement"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- (پیشوند) + gleichen (شبیه بودن)",
+    "en": "ver- (prefix) + gleichen (to resemble)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "vergleichen",
+      "praeteritum": "verglich",
+      "partizip2": "verglichen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "vergleiche",
+        "du": "vergleichst",
+        "er_sie_es": "vergleicht",
+        "wir": "vergleichen",
+        "ihr": "vergleicht",
+        "sie_Sie": "vergleichen"
+      },
+      "praeteritum": {
+        "ich": "verglich",
+        "du": "verglichst",
+        "er_sie_es": "verglich",
+        "wir": "verglichen",
+        "ihr": "verglicht",
+        "sie_Sie": "verglichen"
+      },
+      "konjunktiv1": {
+        "ich": "vergleiche",
+        "du": "vergleichest",
+        "er_sie_es": "vergleiche",
+        "wir": "vergleichen",
+        "ihr": "vergleichet",
+        "sie_Sie": "vergleichen"
+      },
+      "konjunktiv2": {
+        "ich": "vergliche",
+        "du": "verglichest",
+        "er_sie_es": "vergliche",
+        "wir": "verglichen",
+        "ihr": "verglichet",
+        "sie_Sie": "verglichen"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "vergleichend",
+    "nominalisierung": "der Vergleich",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "gleichen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ei-i-i",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Streit",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دعوا؛ اختلاف",
+          "en": "argument; quarrel; dispute"
+        },
+        "id_ref": "nomen_streit"
+      },
+      {
+        "wort": "der Kompromiss",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مصالحه",
+          "en": "compromise"
+        },
+        "id_ref": "nomen_kompromiss"
+      },
+      {
+        "wort": "gerichtlich",
+        "wortart": "adjektiv",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "قضایی، دادگاهی",
+          "en": "judicial, legal"
+        },
+        "id_ref": "adjektiv_gerichtlich"
+      },
+      {
+        "wort": "der Rechtsstreit",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "دعوای حقوقی؛ اختلاف حقوقی",
+          "en": "legal dispute"
+        },
+        "id_ref": "nomen_rechtsstreit"
+      },
+      {
+        "wort": "die Schlichtung",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "میانجی‌گری",
+          "en": "mediation"
+        },
+        "id_ref": "nomen_schlichtung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
