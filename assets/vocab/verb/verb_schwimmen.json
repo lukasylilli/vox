@@ -2,15 +2,16 @@
   "schema": "3.0",
   "id": "verb_schwimmen",
   "wort": "schwimmen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "شنا کردن",
-      "(روی آب) شناور بودن"
+      "(مسافتی را) شنا کردن، (در مسابقه) شنا کردن"
     ],
     "en": [
       "to swim",
-      "to float"
+      "(a distance, in a competition) to swim"
     ]
   },
   "niveau": "A1",
@@ -20,6 +21,10 @@
   ],
   "ipa": "ˈʃvɪmən",
   "anmerkung": "Meist mit «sein»; mit «haben», wenn die Tätigkeit selbst gemeint ist (Ich habe zwei Stunden geschwommen — bes. norddeutsch). Konjunktiv II auch «schwämme».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -36,6 +41,26 @@
         "fa": "در کودکی هر روز شنا می‌کردم، چون درست کنار دریا زندگی می‌کردیم.",
         "en": "As a child I swam every day because we lived right by the sea."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie schwimmt jeden Tag eine Stunde.",
+      "uebersetzung": {
+        "fa": "او هر روز یک ساعت شنا می‌کند.",
+        "en": "She swims for an hour every day."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "sein (حرکت). هم‌گروه: beginnen, gewinnen (i→a→o).",
+        "en": "sein (movement). Same group: beginnen, gewinnen (i→a→o)."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -110,21 +135,15 @@
       }
     },
     "partizip1": "schwimmend",
-    "nominalisierung": "das Schwimmen"
+    "nominalisierung": "das Schwimmen",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "i-a-o",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
-      {
-        "wort": "das Wasser",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "آب",
-          "en": "water"
-        },
-        "id_ref": "nomen_wasser"
-      },
       {
         "wort": "das Schwimmbad",
         "wortart": "nomen",
@@ -136,31 +155,41 @@
         "id_ref": "nomen_schwimmbad"
       },
       {
-        "wort": "baden",
-        "wortart": "verb",
-        "niveau": "A1",
+        "wort": "das Freibad",
+        "wortart": "nomen",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "آب‌تنی کردن، حمام کردن",
-          "en": "to bathe"
+          "fa": "استخر روباز",
+          "en": "open-air swimming pool"
         },
-        "id_ref": "verb_baden"
+        "id_ref": "nomen_freibad"
       },
       {
-        "wort": "der Schwimmer",
+        "wort": "das Hallenbad",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "شناگر",
-          "en": "swimmer"
+          "fa": "استخر سرپوشیده",
+          "en": "indoor swimming pool"
         },
-        "id_ref": "nomen_schwimmer"
+        "id_ref": "nomen_hallenbad"
+      },
+      {
+        "wort": "die Schwimmerin",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "شناگر (زن)",
+          "en": "swimmer (female)"
+        },
+        "id_ref": "nomen_schwimmerin"
       },
       {
         "wort": "tauchen",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "غواصی کردن، زیر آب رفتن",
+          "fa": "شیرجه زدن",
           "en": "to dive"
         },
         "id_ref": "verb_tauchen"

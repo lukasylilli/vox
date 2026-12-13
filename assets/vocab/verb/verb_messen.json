@@ -2,20 +2,19 @@
   "schema": "3.0",
   "id": "verb_messen",
   "wort": "messen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "اندازه گرفتن، سنجیدن",
-      "(اندازه‌ی مشخصی) داشتن",
-      "(sich mit jemandem messen) با (کسی) رقابت کردن"
+      "اندازه گرفتن، اندازه‌گیری کردن",
+      "(فشار خون، تب) گرفتن"
     ],
     "en": [
       "to measure",
-      "to measure (a certain size)",
-      "(sich mit jdm) to compete with"
+      "(blood pressure, temperature) to take"
     ]
   },
-  "niveau": "B1",
+  "niveau": "A2",
   "themen": [
     "Gesundheit",
     "Technik",
@@ -23,6 +22,13 @@
   ],
   "ipa": "ˈmɛsn̩",
   "anmerkung": null,
+  "berufe": [
+    "pflege_medizin",
+    "technik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -30,6 +36,11 @@
       "uebersetzung": {
         "fa": "پرستار تب را اندازه می‌گیرد.",
         "en": "The nurse takes the temperature."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Fieber"
+        ]
       }
     },
     {
@@ -39,6 +50,16 @@
         "fa": "قبل از سفارش مبلمان باید دقیق اندازه بگیریم که اتاق چقدر بزرگ است.",
         "en": "Before we order the furniture, we should measure exactly how big the room is."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Ärztin misst meinen Blutdruck.",
+      "uebersetzung": {
+        "fa": "خانم دکتر فشار خونم را می‌گیرد.",
+        "en": "The doctor takes my blood pressure."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
@@ -65,18 +86,8 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
-    "rektion": [
-      {
-        "muster": "sich mit + Dat messen",
-        "bedeutung": "sich mit jemandem vergleichen, gegen jemanden antreten",
-        "beispiel": "Mit ihm kann sich niemand messen.",
-        "uebersetzung": {
-          "fa": "هیچ‌کس به پای او نمی‌رسد.",
-          "en": "Nobody can compete with him."
-        }
-      }
-    ],
+    "reflexiv": "nein",
+    "rektion": [],
     "stammformen": {
       "infinitiv": "messen",
       "praeteritum": "maß",
@@ -122,30 +133,24 @@
       }
     },
     "partizip1": "messend",
-    "nominalisierung": "die Messung"
+    "nominalisierung": "die Messung",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "die Messung",
+        "wort": "das Fieber",
         "wortart": "nomen",
-        "niveau": "B2",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "اندازه‌گیری",
-          "en": "measurement"
+          "fa": "تب",
+          "en": "fever"
         },
-        "id_ref": "nomen_messung"
-      },
-      {
-        "wort": "das Maß",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "اندازه",
-          "en": "measure"
-        },
-        "id_ref": "nomen_mass"
+        "id_ref": "nomen_fieber"
       },
       {
         "wort": "der Blutdruck",
@@ -158,24 +163,34 @@
         "id_ref": "nomen_blutdruck"
       },
       {
-        "wort": "das Fieberthermometer",
+        "wort": "die Messung",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "دماسنج",
-          "en": "thermometer"
+          "fa": "اندازه‌گیری",
+          "en": "measurement"
         },
-        "id_ref": "nomen_fieberthermometer"
+        "id_ref": "nomen_messung"
       },
       {
-        "wort": "der Meter",
-        "wortart": "nomen",
-        "niveau": "A1",
+        "wort": "abmessen",
+        "wortart": "verb",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "متر",
-          "en": "metre"
+          "fa": "اندازه گرفتن",
+          "en": "to measure (out)"
         },
-        "id_ref": "nomen_meter"
+        "id_ref": "verb_abmessen"
+      },
+      {
+        "wort": "nachmessen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "(دوباره) اندازه گرفتن برای اطمینان، کنترل کردن",
+          "en": "to measure again, to check (by measuring)"
+        },
+        "id_ref": "verb_nachmessen"
       }
     ]
   },

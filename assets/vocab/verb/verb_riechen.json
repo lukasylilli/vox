@@ -2,14 +2,16 @@
   "schema": "3.0",
   "id": "verb_riechen",
   "wort": "riechen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "بو کردن",
-      "بو دادن"
+      "بو کردن، بوییدن",
+      "(an etwas riechen) (چیزی را) بو کشیدن، بو کردن"
     ],
     "en": [
-      "to smell"
+      "to smell (to perceive a smell)",
+      "(an etw.) to sniff at"
     ]
   },
   "niveau": "A2",
@@ -19,43 +21,40 @@
     "Essen"
   ],
   "ipa": "ˈʁiːçn̩",
-  "anmerkung": null,
+  "anmerkung": "Umgangssprachlich: «jemanden nicht riechen können» = jemanden nicht ausstehen können; «das konnte ich doch nicht riechen!» = das konnte ich nicht ahnen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Die Suppe riecht gut.",
+      "satz": "Riechst du das Gas?",
       "uebersetzung": {
-        "fa": "سوپ بوی خوبی می‌دهد.",
-        "en": "The soup smells good."
+        "fa": "بوی گاز را حس می‌کنی؟",
+        "en": "Can you smell the gas?"
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Gas"
+        ]
       }
     },
     {
       "niveau": "B2",
-      "satz": "Als ich die Tür öffnete, roch es im ganzen Haus nach frischem Brot.",
+      "satz": "Weil ich stark erkältet bin, kann ich zurzeit überhaupt nichts riechen.",
       "uebersetzung": {
-        "fa": "وقتی در را باز کردم، تمام خانه بوی نان تازه می‌داد.",
-        "en": "When I opened the door, the whole house smelled of fresh bread."
-      }
-    }
-  ],
-  "weitere_beispiele": [
-    {
-      "satz": "Hier riecht es nach frisch gebackenem Brot.",
-      "uebersetzung": {
-        "fa": "اینجا بوی نان تازه پخته می‌دهد.",
-        "en": "It smells like freshly baked bread here."
+        "fa": "چون سرماخوردگی شدیدی دارم، فعلاً هیچ بویی را حس نمی‌کنم.",
+        "en": "Because I have a bad cold, I can't smell anything at the moment."
       },
-      "quelle": "praepositionen"
+      "kasus_rollen": {
+        "akkusativ": [
+          "nichts"
+        ]
+      }
     }
   ],
   "synonyme": [
-    {
-      "wort": "duften",
-      "uebersetzung": {
-        "fa": "بوی خوش دادن",
-        "en": "to smell nice"
-      }
-    },
     {
       "wort": "schnuppern",
       "uebersetzung": {
@@ -75,22 +74,16 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "nach + Dat riechen",
-        "bedeutung": "einen bestimmten Geruch haben",
-        "beispiel": "Hier riecht es nach Kaffee.",
-        "uebersetzung": {
-          "fa": "اینجا بوی قهوه می‌آید.",
-          "en": "It smells of coffee here."
-        }
-      },
-      {
         "muster": "an + Dat riechen",
         "bedeutung": "den Geruch von etwas prüfen",
         "beispiel": "Sie riecht an der Rose.",
         "uebersetzung": {
           "fa": "او گل رز را بو می‌کند.",
           "en": "She smells the rose."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -138,7 +131,11 @@
       }
     },
     "partizip1": "riechend",
-    "nominalisierung": "der Geruch"
+    "nominalisierung": "der Geruch",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -148,51 +145,50 @@
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "بینی",
+          "fa": "بینی؛ دماغ",
           "en": "nose"
         },
         "id_ref": "nomen_nase"
       },
       {
-        "wort": "schmecken",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "مزه دادن، خوشمزه بودن",
-          "en": "to taste"
-        },
-        "homograph": "2",
-        "id_ref": "verb_schmecken_2"
-      },
-      {
-        "wort": "der Geruch",
+        "wort": "der Gestank",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "بو",
-          "en": "smell"
+          "fa": "بوی بد",
+          "en": "stench"
         },
-        "id_ref": "nomen_geruch"
+        "id_ref": "nomen_gestank"
       },
       {
-        "wort": "duften",
+        "wort": "schnuppern",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "بوی خوش دادن",
-          "en": "to smell nice"
+          "fa": "بو کشیدن (آرام)",
+          "en": "to sniff"
         },
-        "id_ref": "verb_duften"
+        "id_ref": "verb_schnuppern"
       },
       {
-        "wort": "stinken",
+        "wort": "schnüffeln",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "C1",
         "uebersetzung": {
-          "fa": "بوی بد دادن",
-          "en": "to stink"
+          "fa": "بو کشیدن",
+          "en": "to sniff"
         },
-        "id_ref": "verb_stinken"
+        "id_ref": "verb_schnueffeln"
+      },
+      {
+        "wort": "riechbar",
+        "wortart": "adjektiv",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "قابل بوییدن",
+          "en": "smellable"
+        },
+        "id_ref": "adjektiv_riechbar"
       }
     ]
   },

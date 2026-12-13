@@ -2,17 +2,18 @@
   "schema": "3.0",
   "id": "verb_leiden",
   "wort": "leiden",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "رنج بردن، عذاب کشیدن",
       "(an einer Krankheit leiden) به (بیماری) مبتلا بودن",
-      "(jemanden nicht leiden können) از (کسی) خوش نیامدن"
+      "(unter etwas leiden) از (چیزی) آسیب دیدن، لطمه خوردن"
     ],
     "en": [
       "to suffer",
       "(an einer Krankheit) to suffer from",
-      "(jdn nicht leiden können) not to be able to stand someone"
+      "(unter etw.) to be affected by, to suffer from"
     ]
   },
   "niveau": "B1",
@@ -21,14 +22,20 @@
     "Gefühle"
   ],
   "ipa": "ˈlaɪ̯dn̩",
-  "anmerkung": null,
+  "anmerkung": "Auch «Hunger, Not, Mangel leiden».",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich kann ihn nicht leiden.",
+      "satz": "Im Sommer leidet meine Oma sehr unter der Hitze.",
       "uebersetzung": {
-        "fa": "از او خوشم نمی‌آید.",
-        "en": "I can't stand him."
+        "fa": "تابستان مادربزرگم از گرما خیلی اذیت می‌شود.",
+        "en": "In summer my grandma suffers a lot from the heat."
       }
     },
     {
@@ -56,6 +63,14 @@
         "en": "He suffers from severe headaches."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Er leidet an einer Allergie.",
+      "uebersetzung": {
+        "fa": "او از آلرژی رنج می‌برد.",
+        "en": "He suffers from an allergy."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "deck_hinweise": [
@@ -66,6 +81,14 @@
       },
       "quelle": "praepositionen",
       "muster": "unter + Dat leiden"
+    },
+    {
+      "text": {
+        "fa": "با an + Dativ برای بیماری.",
+        "en": "With an + dative for illnesses."
+      },
+      "quelle": "unregelm_verben",
+      "muster": "an + Dat leiden"
     }
   ],
   "synonyme": [
@@ -77,10 +100,10 @@
       }
     },
     {
-      "wort": "ertragen",
+      "wort": "durchmachen",
       "uebersetzung": {
-        "fa": "تحمل کردن",
-        "en": "to endure"
+        "fa": "از سر گذراندن",
+        "en": "to go through"
       }
     }
   ],
@@ -158,11 +181,25 @@
       }
     },
     "partizip1": "leidend",
-    "nominalisierung": "das Leiden"
+    "nominalisierung": "das Leiden",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ei-i-i",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
+      {
+        "wort": "die Krankheit",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیماری",
+          "en": "illness"
+        },
+        "id_ref": "nomen_krankheit"
+      },
       {
         "wort": "das Leid",
         "wortart": "nomen",
@@ -174,44 +211,34 @@
         "id_ref": "nomen_leid"
       },
       {
-        "wort": "der Schmerz",
+        "wort": "die Qual",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "درد",
-          "en": "pain"
+          "fa": "عذاب",
+          "en": "torment"
         },
-        "id_ref": "nomen_schmerz"
+        "id_ref": "nomen_qual"
       },
       {
         "wort": "erleiden",
         "wortart": "verb",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "متحمل شدن",
-          "en": "to suffer"
+          "fa": "(آسیب، ضرر یا شکستی را) متحمل شدن، دچار شدن",
+          "en": "to suffer, to sustain (injury, loss, defeat)"
         },
         "id_ref": "verb_erleiden"
       },
       {
-        "wort": "die Krankheit",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "بیماری",
-          "en": "illness"
-        },
-        "id_ref": "nomen_krankheit"
-      },
-      {
-        "wort": "ertragen",
+        "wort": "durchleiden",
         "wortart": "verb",
-        "niveau": "B2",
+        "niveau": "C1",
         "uebersetzung": {
-          "fa": "تحمل کردن",
-          "en": "to endure"
+          "fa": "(رنج یا دوره‌ی سختی را) تا آخر تحمل کردن، از سر گذراندن",
+          "en": "to suffer through, to endure"
         },
-        "id_ref": "verb_ertragen"
+        "id_ref": "verb_durchleiden"
       }
     ]
   },

@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "verb_rennen_3",
+  "wort": "rennen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(sich etwas an etwas rennen) با خوردن به جایی (عضوی از بدن را) زخمی کردن"
+    ],
+    "en": [
+      "(sich etw. rennen) to hurt (a part of one's body) by running into something"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Gesundheit",
+    "Unfall"
+  ],
+  "ipa": "ˈʁɛnən",
+  "anmerkung": "Landschaftlich auch: «Ich habe mir den Ellenbogen gerannt» (= gestoßen).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er hat sich ein Loch in den Kopf gerannt.",
+      "uebersetzung": {
+        "fa": "سرش به جایی خورد و زخم شد.",
+        "en": "He ran into something and cut his head open."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "sich"
+        ],
+        "akkusativ": [
+          "ein Loch"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Als sie nachts den Lichtschalter suchte, rannte sie sich an der offenen Schranktür eine Beule.",
+      "uebersetzung": {
+        "fa": "وقتی شب دنبال کلید برق می‌گشت، سرش به در باز کمد خورد و ورم کرد.",
+        "en": "When she was looking for the light switch at night, she ran into the open cupboard door and got a bump."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "sich"
+        ],
+        "akkusativ": [
+          "eine Beule"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich stoßen",
+      "uebersetzung": {
+        "fa": "به جایی خوردن (و آسیب دیدن)",
+        "en": "to bump oneself"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "rennen",
+      "praeteritum": "rannte",
+      "partizip2": "gerannt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "renne",
+        "du": "rennst",
+        "er_sie_es": "rennt",
+        "wir": "rennen",
+        "ihr": "rennt",
+        "sie_Sie": "rennen"
+      },
+      "praeteritum": {
+        "ich": "rannte",
+        "du": "ranntest",
+        "er_sie_es": "rannte",
+        "wir": "rannten",
+        "ihr": "ranntet",
+        "sie_Sie": "rannten"
+      },
+      "konjunktiv1": {
+        "ich": "renne",
+        "du": "rennest",
+        "er_sie_es": "renne",
+        "wir": "rennen",
+        "ihr": "rennet",
+        "sie_Sie": "rennen"
+      },
+      "konjunktiv2": {
+        "ich": "rennte",
+        "du": "renntest",
+        "er_sie_es": "rennte",
+        "wir": "rennten",
+        "ihr": "renntet",
+        "sie_Sie": "rennten"
+      },
+      "imperativ": {
+        "du": "Renn!",
+        "ihr": "Rennt!",
+        "Sie": "Rennen Sie!"
+      }
+    },
+    "partizip1": "rennend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "gemischt",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": "dativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Stirn",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پیشانی",
+          "en": "forehead"
+        },
+        "id_ref": "nomen_stirn"
+      },
+      {
+        "wort": "schmerzhaft",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دردناک",
+          "en": "painful"
+        },
+        "id_ref": "adjektiv_schmerzhaft"
+      },
+      {
+        "wort": "stoßen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "هل دادن، ضربه زدن",
+          "en": "to push, to bump"
+        },
+        "id_ref": "verb_stossen"
+      },
+      {
+        "wort": "die Wunde",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "زخم",
+          "en": "wound"
+        },
+        "id_ref": "nomen_wunde"
+      },
+      {
+        "wort": "prallen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "محکم برخورد کردن",
+          "en": "to crash, to collide"
+        },
+        "id_ref": "verb_prallen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -2,16 +2,16 @@
   "schema": "3.0",
   "id": "verb_rennen",
   "wort": "rennen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "(تند) دویدن",
-      "شتابان رفتن"
+      "(ugs.) مدام (به جایی) رفتن"
     ],
     "en": [
-      "to run",
-      "to race",
-      "to dash"
+      "to run, to race, to dash",
+      "(coll.) to keep running (to somewhere)"
     ]
   },
   "niveau": "A2",
@@ -20,7 +20,11 @@
     "Alltag"
   ],
   "ipa": "ˈʁɛnən",
-  "anmerkung": "Gemischtes Verb (rannte, gerannt); Konjunktiv II: «rennte».",
+  "anmerkung": "Gemischtes Verb (rannte, gerannt); Konjunktiv II: «rennte». Umgangssprachlich abwertend: «wegen jeder Kleinigkeit zum Arzt rennen».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -37,6 +41,26 @@
         "fa": "چون خواب مانده بودم، تا ایستگاه قطار دویدم.",
         "en": "Because I had overslept, I ran to the station."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Er rennt so schnell wie möglich.",
+      "uebersetzung": {
+        "fa": "او تا جایی که می‌تواند سریع می‌دود.",
+        "en": "He runs as fast as possible."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "sein (حرکت). با laufen (A1) که دویدن/رفتن عمومی است فرق دارد — rennen تأکید بر سرعت بالا دارد.",
+        "en": "sein (movement). Different from laufen (A1), which is general running/walking — rennen emphasizes high speed."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -79,17 +103,7 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "gegen + Akk rennen",
-        "bedeutung": "mit Wucht gegen etwas laufen",
-        "beispiel": "Er ist gegen die Glastür gerannt.",
-        "uebersetzung": {
-          "fa": "او محکم به در شیشه‌ای خورد.",
-          "en": "He ran into the glass door."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "rennen",
       "praeteritum": "rannte",
@@ -135,20 +149,24 @@
       }
     },
     "partizip1": "rennend",
-    "nominalisierung": "das Rennen"
+    "nominalisierung": "das Rennen",
+    "praefix": null,
+    "verbklasse": "gemischt",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "laufen",
-        "wortart": "verb",
+        "wort": "schnell",
+        "wortart": "adjektiv",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "دویدن؛ پیاده رفتن",
-          "en": "to run, to walk"
+          "fa": "سریع",
+          "en": "fast"
         },
-        "id_ref": "verb_laufen"
+        "id_ref": "adjektiv_schnell"
       },
       {
         "wort": "eilen",
@@ -165,30 +183,30 @@
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "مسابقه (دو/اتومبیل‌رانی)",
+          "fa": "مسابقه (سرعت)",
           "en": "race"
         },
         "id_ref": "nomen_rennen"
       },
       {
-        "wort": "der Läufer",
-        "wortart": "nomen",
-        "niveau": "B1",
+        "wort": "sprinten",
+        "wortart": "verb",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "دونده",
-          "en": "runner"
+          "fa": "با سرعت زیاد دویدن",
+          "en": "to sprint"
         },
-        "id_ref": "nomen_laeufer"
+        "id_ref": "verb_sprinten"
       },
       {
-        "wort": "wegrennen",
+        "wort": "flitzen",
         "wortart": "verb",
-        "niveau": "B1",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "فرار کردن، دویدن و رفتن",
-          "en": "to run away"
+          "fa": "تند رفتن",
+          "en": "to dash"
         },
-        "id_ref": "verb_wegrennen"
+        "id_ref": "verb_flitzen"
       }
     ]
   },

@@ -2,15 +2,18 @@
   "schema": "3.0",
   "id": "verb_reiten",
   "wort": "reiten",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "سوارکاری کردن",
-      "(بر اسب) سوار شدن و رفتن"
+      "سوارکاری کردن، اسب‌سواری کردن",
+      "(اسب یا حیوانی را) سواری کردن",
+      "(مسافت یا مسابقه‌ای را) سواره طی کردن"
     ],
     "en": [
-      "to ride (a horse)",
-      "to go riding"
+      "to ride (a horse), to go riding",
+      "(an animal) to ride",
+      "(a distance, a race) to ride"
     ]
   },
   "niveau": "B1",
@@ -21,6 +24,10 @@
   ],
   "ipa": "ˈʁaɪ̯tn̩",
   "anmerkung": "Mit «sein», wenn die Bewegung im Vordergrund steht (Wir sind durch den Wald geritten); mit «haben» beim Akkusativobjekt (Sie hat das neue Pferd geritten).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -39,7 +46,35 @@
       }
     }
   ],
-  "synonyme": [],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie ist seit Jahren geritten.",
+      "uebersetzung": {
+        "fa": "او سال‌هاست اسب سواری می‌کند.",
+        "en": "She has been riding for years."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "sein (حرکت/ورزش با حرکت). هم‌گروه: streiten, leiden, beißen (ei→i→i).",
+        "en": "sein (movement). Same group: streiten, leiden, beißen (ei→i→i)."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "galoppieren",
+      "uebersetzung": {
+        "fa": "چهارنعل تاختن",
+        "en": "to gallop"
+      }
+    }
+  ],
   "antonyme": [],
   "komposita": [],
   "etymologie": null,
@@ -105,60 +140,64 @@
       }
     },
     "partizip1": "reitend",
-    "nominalisierung": "das Reiten"
+    "nominalisierung": "das Reiten",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ei-i-i",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "das Pferd",
+        "wort": "der Stall",
         "wortart": "nomen",
-        "niveau": "A1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "اسب",
-          "en": "horse"
+          "fa": "طویله",
+          "en": "stable"
         },
-        "id_ref": "nomen_pferd"
+        "id_ref": "nomen_stall"
       },
       {
-        "wort": "fahren",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "(با وسیله‌ی نقلیه) رفتن",
-          "en": "to ride, to drive"
-        },
-        "id_ref": "verb_fahren"
-      },
-      {
-        "wort": "der Reiter",
-        "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "سوارکار",
-          "en": "rider"
-        },
-        "id_ref": "nomen_reiter"
-      },
-      {
-        "wort": "der Sattel",
+        "wort": "der Ritt",
         "wortart": "nomen",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "زین",
-          "en": "saddle"
+          "fa": "سواری (با اسب)",
+          "en": "ride (on horseback)"
         },
-        "id_ref": "nomen_sattel"
+        "id_ref": "nomen_ritt"
       },
       {
-        "wort": "ausreiten",
+        "wort": "die Reiterin",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "سوارکار (زن)",
+          "en": "rider (female)"
+        },
+        "id_ref": "nomen_reiterin"
+      },
+      {
+        "wort": "galoppieren",
         "wortart": "verb",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "به سواری رفتن",
-          "en": "to go for a ride"
+          "fa": "چهارنعل تاختن",
+          "en": "to gallop"
         },
-        "id_ref": "verb_ausreiten"
+        "id_ref": "verb_galoppieren"
+      },
+      {
+        "wort": "der Ausritt",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "سوارکاری در بیرون",
+          "en": "ride (on horseback)"
+        },
+        "id_ref": "nomen_ausritt"
       }
     ]
   },
