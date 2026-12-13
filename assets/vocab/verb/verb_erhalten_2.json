@@ -1,0 +1,196 @@
+{
+  "schema": "3.0",
+  "id": "verb_erhalten_2",
+  "wort": "erhalten",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "حفظ کردن، نگه داشتن (در وضعیت خوب)",
+      "پابرجا ماندن"
+    ],
+    "en": [
+      "to preserve",
+      "to maintain",
+      "to keep"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Natur",
+    "Gesellschaft"
+  ],
+  "ipa": "ɛɐ̯ˈhaltn̩",
+  "anmerkung": "«gut erhalten» = in gutem Zustand",
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir wollen die alte Kirche erhalten.",
+      "uebersetzung": {
+        "fa": "می‌خواهیم کلیسای قدیمی را حفظ کنیم.",
+        "en": "We want to preserve the old church."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die alte Kirche"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die alte Kirche wurde mit viel Geld erhalten, damit auch spätere Generationen sie besuchen können.",
+      "uebersetzung": {
+        "fa": "این کلیسای قدیمی با هزینه‌ی زیادی حفظ شد تا نسل‌های بعدی هم بتوانند از آن دیدن کنند.",
+        "en": "The old church was preserved at great expense so that later generations can visit it too."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "bewahren",
+      "uebersetzung": {
+        "fa": "حفظ کردن",
+        "en": "to preserve"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "senden",
+      "uebersetzung": {
+        "fa": "فرستادن",
+        "en": "to send"
+      }
+    },
+    {
+      "wort": "zerstören",
+      "uebersetzung": {
+        "fa": "ویران کردن",
+        "en": "to destroy"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- (پیشوند (رسیدن به نتیجه)) + halten (نگه داشتن)",
+    "en": "er- (prefix (achieving a result)) + halten (to hold)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "erhalten",
+      "praeteritum": "erhielt",
+      "partizip2": "erhalten"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "erhalte",
+        "du": "erhältst",
+        "er_sie_es": "erhält",
+        "wir": "erhalten",
+        "ihr": "erhaltet",
+        "sie_Sie": "erhalten"
+      },
+      "praeteritum": {
+        "ich": "erhielt",
+        "du": "erhieltest",
+        "er_sie_es": "erhielt",
+        "wir": "erhielten",
+        "ihr": "erhieltet",
+        "sie_Sie": "erhielten"
+      },
+      "konjunktiv1": {
+        "ich": "erhalte",
+        "du": "erhaltest",
+        "er_sie_es": "erhalte",
+        "wir": "erhalten",
+        "ihr": "erhaltet",
+        "sie_Sie": "erhalten"
+      },
+      "konjunktiv2": {
+        "ich": "erhielte",
+        "du": "erhieltest",
+        "er_sie_es": "erhielte",
+        "wir": "erhielten",
+        "ihr": "erhieltet",
+        "sie_Sie": "erhielten"
+      },
+      "imperativ": {
+        "du": "Erhalte!",
+        "ihr": "Erhaltet!",
+        "Sie": "Erhalten Sie!"
+      }
+    },
+    "partizip1": "erhaltend",
+    "nominalisierung": "der Erhalt",
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "halten",
+      "wechselpraefix": false
+    }
+  },
+  "wortnetz": {
+    "grundwort": "halten",
+    "woerter": [
+      {
+        "wort": "bewahren",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "حفظ کردن",
+          "en": "to preserve"
+        },
+        "id_ref": "verb_bewahren"
+      },
+      {
+        "wort": "halten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حفظ کردن (موقعیت)",
+          "en": "to hold (a position)"
+        },
+        "homograph": "3",
+        "id_ref": "verb_halten_3"
+      },
+      {
+        "wort": "der Erhalt",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "حفظ، نگهداری",
+          "en": "preservation"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_erhalt_2"
+      },
+      {
+        "wort": "die Familie",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خانواده",
+          "en": "family"
+        },
+        "id_ref": "nomen_familie"
+      },
+      {
+        "wort": "das Gesetz",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قانون",
+          "en": "law"
+        },
+        "id_ref": "nomen_gesetz"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "homograph": "2"
+}

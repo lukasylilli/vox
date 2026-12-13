@@ -5,53 +5,43 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "(قانون، قول یا مهلتی را) رعایت کردن، پایبند بودن",
       "(در کاری) مکث کردن، دست نگه داشتن"
     ],
     "en": [
-      "to keep to, to comply with (rules, deadlines)",
-      "to pause, to stop"
+      "to pause",
+      "to stop (doing something)"
     ]
   },
-  "niveau": "B1",
+  "niveau": "C1",
   "themen": [
-    "Arbeit",
-    "Recht",
     "Alltag"
   ],
   "ipa": "ˈaɪ̯nˌhaltn̩",
-  "anmerkung": null,
+  "anmerkung": "gehoben; veraltet auch: aufhalten, zurückhalten",
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Bitte halten Sie die Regeln ein.",
+      "satz": "Sie hielt mitten im Satz ein.",
       "uebersetzung": {
-        "fa": "لطفاً قوانین را رعایت کنید.",
-        "en": "Please follow the rules."
+        "fa": "او وسط جمله مکث کرد.",
+        "en": "She paused in the middle of the sentence."
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Wenn wir den Termin nicht einhalten, müssen wir eine Strafe zahlen.",
+      "niveau": "B2",
+      "satz": "Der Redner hielt kurz ein, weil im Saal plötzlich ein Telefon klingelte.",
       "uebersetzung": {
-        "fa": "اگر مهلت را رعایت نکنیم، باید جریمه بپردازیم.",
-        "en": "If we don't meet the deadline, we have to pay a fine."
+        "fa": "سخنران کمی مکث کرد، چون ناگهان تلفنی در سالن زنگ زد.",
+        "en": "The speaker paused briefly because a phone suddenly rang in the hall."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "befolgen",
+      "wort": "innehalten",
       "uebersetzung": {
-        "fa": "پیروی کردن",
-        "en": "to follow"
-      }
-    },
-    {
-      "wort": "beachten",
-      "uebersetzung": {
-        "fa": "رعایت کردن",
-        "en": "to observe"
+        "fa": "مکث کردن",
+        "en": "to pause"
       }
     }
   ],
@@ -128,7 +118,7 @@
       }
     },
     "partizip1": "einhaltend",
-    "nominalisierung": "die Einhaltung",
+    "nominalisierung": null,
     "praefix": {
       "praefix": "ein",
       "grundverb": "halten",
@@ -139,24 +129,14 @@
     "grundwort": "halten",
     "woerter": [
       {
-        "wort": "halten",
+        "wort": "warten",
         "wortart": "verb",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "نگه داشتن",
-          "en": "to hold"
+          "fa": "منتظر ماندن",
+          "en": "to wait"
         },
-        "id_ref": "verb_halten"
-      },
-      {
-        "wort": "die Regel",
-        "wortart": "nomen",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "قانون، قاعده",
-          "en": "rule"
-        },
-        "id_ref": "nomen_regel"
+        "id_ref": "verb_warten"
       },
       {
         "wort": "die Frist",
@@ -169,24 +149,34 @@
         "id_ref": "nomen_frist"
       },
       {
-        "wort": "beachten",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "ruhig",
+        "wortart": "adjektiv",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "رعایت کردن",
-          "en": "to observe"
+          "fa": "آرام",
+          "en": "calm"
         },
-        "id_ref": "verb_beachten"
+        "id_ref": "adjektiv_ruhig"
       },
       {
-        "wort": "das Versprechen",
+        "wort": "die Geduld",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "قول",
-          "en": "promise"
+          "fa": "صبر",
+          "en": "patience"
         },
-        "id_ref": "nomen_versprechen"
+        "id_ref": "nomen_geduld"
+      },
+      {
+        "wort": "der Lehrer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "معلم",
+          "en": "teacher"
+        },
+        "id_ref": "nomen_lehrer"
       }
     ]
   },

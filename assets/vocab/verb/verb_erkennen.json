@@ -5,12 +5,11 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "شناختن، تشخیص دادن",
-      "(به چیزی) پی بردن، درک کردن"
+      "(کسی یا چیزی را) شناختن، تشخیص دادن (با دیدن)"
     ],
     "en": [
-      "to recognize, to identify",
-      "to realize, to see"
+      "to recognize (on seeing)",
+      "to make out"
     ]
   },
   "niveau": "B1",
@@ -32,11 +31,26 @@
     },
     {
       "niveau": "B1",
-      "satz": "Erst später hat er erkannt, dass er einen großen Fehler gemacht hatte.",
+      "satz": "Im Nebel konnte man die Häuser kaum erkennen, obwohl sie ganz nah waren.",
       "uebersetzung": {
-        "fa": "تازه بعدها فهمید که اشتباه بزرگی کرده بود.",
-        "en": "Only later did he realize that he had made a big mistake."
+        "fa": "در مه خانه‌ها را به‌سختی می‌شد دید، با این‌که خیلی نزدیک بودند.",
+        "en": "In the fog you could hardly make out the houses, although they were very close."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Häuser"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich habe ihn sofort erkannt.",
+      "uebersetzung": {
+        "fa": "فوراً او را شناختم.",
+        "en": "I recognized him immediately."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
@@ -45,20 +59,6 @@
       "uebersetzung": {
         "fa": "بازشناختن",
         "en": "to recognize"
-      }
-    },
-    {
-      "wort": "feststellen",
-      "uebersetzung": {
-        "fa": "تشخیص دادن، متوجه شدن",
-        "en": "to establish"
-      }
-    },
-    {
-      "wort": "begreifen",
-      "uebersetzung": {
-        "fa": "درک کردن",
-        "en": "to grasp"
       }
     }
   ],
@@ -82,17 +82,7 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "jemanden/etwas an + Dat erkennen",
-        "bedeutung": "jemanden anhand eines Merkmals identifizieren",
-        "beispiel": "Ich erkenne ihn an seiner Stimme.",
-        "uebersetzung": {
-          "fa": "او را از صدایش می‌شناسم.",
-          "en": "I recognize him by his voice."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "erkennen",
       "praeteritum": "erkannte",
@@ -154,44 +144,44 @@
         "id_ref": "verb_kennen"
       },
       {
-        "wort": "die Erkenntnis",
+        "wort": "die Stimme",
         "wortart": "nomen",
-        "niveau": "C1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "شناخت، دریافت",
-          "en": "insight"
+          "fa": "صدا",
+          "en": "voice"
         },
-        "id_ref": "nomen_erkenntnis"
+        "id_ref": "nomen_stimme"
       },
       {
-        "wort": "feststellen",
-        "wortart": "verb",
-        "niveau": "B1",
+        "wort": "das Bild",
+        "wortart": "nomen",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "متوجه شدن",
-          "en": "to establish"
+          "fa": "تصویر",
+          "en": "picture"
         },
-        "id_ref": "verb_feststellen"
+        "id_ref": "nomen_bild"
       },
       {
-        "wort": "verstehen",
+        "wort": "die Polizei",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پلیس",
+          "en": "police"
+        },
+        "id_ref": "nomen_polizei"
+      },
+      {
+        "wort": "schauen",
         "wortart": "verb",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "فهمیدن",
-          "en": "to understand"
+          "fa": "نگاه کردن",
+          "en": "to look"
         },
-        "id_ref": "verb_verstehen"
-      },
-      {
-        "wort": "die Diagnose",
-        "wortart": "nomen",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "تشخیص (پزشکی)",
-          "en": "diagnosis"
-        },
-        "id_ref": "nomen_diagnose"
+        "id_ref": "verb_schauen"
       }
     ]
   },

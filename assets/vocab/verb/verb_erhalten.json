@@ -5,12 +5,11 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "دریافت کردن، گرفتن",
-      "حفظ کردن، نگه داشتن (در وضعیت خوب)"
+      "دریافت کردن، گرفتن"
     ],
     "en": [
-      "to receive, to get",
-      "to preserve, to maintain"
+      "to receive",
+      "to get"
     ]
   },
   "niveau": "B1",
@@ -32,11 +31,36 @@
     },
     {
       "niveau": "B1",
-      "satz": "Die alte Kirche wurde mit viel Geld erhalten, damit auch spätere Generationen sie besuchen können.",
+      "satz": "Wenn Sie das Formular ausgefüllt haben, erhalten Sie innerhalb einer Woche eine Antwort.",
       "uebersetzung": {
-        "fa": "این کلیسای قدیمی با هزینه‌ی زیادی حفظ شد تا نسل‌های بعدی هم بتوانند از آن دیدن کنند.",
-        "en": "The old church was preserved at great expense so that later generations can visit it too."
+        "fa": "وقتی فرم را پر کردید، ظرف یک هفته جواب دریافت می‌کنید.",
+        "en": "Once you have filled in the form, you will receive an answer within a week."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine Antwort"
+        ]
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich habe Ihren Brief erhalten.",
+      "uebersetzung": {
+        "fa": "نامه‌ی شما را دریافت کردم.",
+        "en": "I have received your letter."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "رسمی‌تر از bekommen.",
+        "en": "More formal than bekommen."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -45,13 +69,6 @@
       "uebersetzung": {
         "fa": "گرفتن",
         "en": "to get"
-      }
-    },
-    {
-      "wort": "bewahren",
-      "uebersetzung": {
-        "fa": "حفظ کردن",
-        "en": "to preserve"
       }
     }
   ],
@@ -159,34 +176,34 @@
         "id_ref": "nomen_erhalt"
       },
       {
-        "wort": "bewahren",
-        "wortart": "verb",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "حفظ کردن",
-          "en": "to preserve"
-        },
-        "id_ref": "verb_bewahren"
-      },
-      {
-        "wort": "der Empfänger",
+        "wort": "das Formular",
         "wortart": "nomen",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "گیرنده",
-          "en": "recipient"
-        },
-        "id_ref": "nomen_empfaenger"
-      },
-      {
-        "wort": "halten",
-        "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "نگه داشتن",
-          "en": "to hold"
+          "fa": "فرم",
+          "en": "form"
         },
-        "id_ref": "verb_halten"
+        "id_ref": "nomen_formular"
+      },
+      {
+        "wort": "der Brief",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نامه",
+          "en": "letter"
+        },
+        "id_ref": "nomen_brief"
+      },
+      {
+        "wort": "das Paket",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بسته",
+          "en": "parcel"
+        },
+        "id_ref": "nomen_paket"
       }
     ]
   },

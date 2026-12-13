@@ -5,53 +5,49 @@
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "زایمان کردن؛ (بچه را) به دنیا آوردن (در پزشکی)",
       "(از وظیفه یا تعهدی) معاف کردن"
     ],
     "en": [
-      "to give birth; to deliver (a baby)",
-      "to release (from a duty)"
+      "to release (from a duty)",
+      "to relieve (of an obligation)"
     ]
   },
   "niveau": "C1",
   "themen": [
-    "Medizin",
-    "Pflege",
-    "Recht"
+    "Recht",
+    "Arbeit"
   ],
   "ipa": "ɛntˈbɪndn̩",
   "anmerkung": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Sie hat gestern entbunden.",
+      "satz": "Man hat ihn von seinem Amt entbunden.",
       "uebersetzung": {
-        "fa": "او دیروز زایمان کرد.",
-        "en": "She gave birth yesterday."
+        "fa": "او را از سمتش معاف کردند.",
+        "en": "He was relieved of his office."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
       }
     },
     {
       "niveau": "B2",
       "satz": "Der Arzt wurde vor Gericht von seiner Schweigepflicht entbunden, damit er aussagen konnte.",
       "uebersetzung": {
-        "fa": "پزشک در دادگاه از تعهد رازداری‌اش معاف شد تا بتواند شهادت بدهد.",
+        "fa": "پزشک در دادگاه از تعهد رازداری معاف شد تا بتواند شهادت بدهد.",
         "en": "The doctor was released from his duty of confidentiality in court so that he could testify."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "gebären",
-      "uebersetzung": {
-        "fa": "زاییدن",
-        "en": "to give birth"
-      }
-    },
-    {
       "wort": "befreien",
       "uebersetzung": {
         "fa": "آزاد کردن، معاف کردن",
-        "en": "to release"
+        "en": "to free"
       }
     }
   ],
@@ -137,57 +133,58 @@
     "grundwort": "binden",
     "woerter": [
       {
-        "wort": "die Geburt",
+        "wort": "das Versprechen",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "تولد، زایمان",
-          "en": "birth"
+          "fa": "قول",
+          "en": "promise"
         },
-        "id_ref": "nomen_geburt"
+        "id_ref": "nomen_versprechen"
       },
       {
-        "wort": "gebären",
-        "wortart": "verb",
-        "niveau": "C1",
-        "uebersetzung": {
-          "fa": "زاییدن",
-          "en": "to give birth"
-        },
-        "id_ref": "verb_gebaeren"
-      },
-      {
-        "wort": "die Hebamme",
+        "wort": "die Frist",
         "wortart": "nomen",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "ماما",
-          "en": "midwife"
+          "fa": "مهلت",
+          "en": "deadline"
         },
-        "id_ref": "nomen_hebamme"
+        "id_ref": "nomen_frist"
       },
       {
-        "wort": "schwanger",
-        "wortart": "adjektiv",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "باردار",
-          "en": "pregnant"
-        },
-        "id_ref": "adjektiv_schwanger"
-      },
-      {
-        "wort": "die Entbindung",
+        "wort": "das Gesetz",
         "wortart": "nomen",
-        "niveau": "C1",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "زایمان",
-          "en": "delivery"
+          "fa": "قانون",
+          "en": "law"
         },
-        "id_ref": "nomen_entbindung"
+        "id_ref": "nomen_gesetz"
+      },
+      {
+        "wort": "der Vertrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "id_ref": "nomen_vertrag"
+      },
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        "id_ref": "nomen_arzt"
       }
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "berufe": []
 }

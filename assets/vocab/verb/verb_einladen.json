@@ -6,13 +6,11 @@
   "uebersetzung": {
     "fa": [
       "دعوت کردن",
-      "(کسی را) مهمان کردن، (پول چیزی را) حساب کردن",
-      "بار زدن (در ماشین و مانند آن)"
+      "(کسی را) مهمان کردن، (هزینه‌ی چیزی را برای کسی) حساب کردن"
     ],
     "en": [
       "to invite",
-      "to treat (someone)",
-      "to load (into)"
+      "to treat (someone)"
     ]
   },
   "niveau": "A1",
@@ -49,6 +47,14 @@
         "en": "She invites her friends to the birthday party."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Ich lade dich zu meiner Party ein.",
+      "uebersetzung": {
+        "fa": "تو را به مهمانی‌ام دعوت می‌کنم.",
+        "en": "I'm inviting you to my party."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
@@ -57,13 +63,6 @@
       "uebersetzung": {
         "fa": "دعوت کردن به",
         "en": "to ask to"
-      }
-    },
-    {
-      "wort": "beladen",
-      "uebersetzung": {
-        "fa": "بار زدن",
-        "en": "to load"
       }
     }
   ],
@@ -164,14 +163,14 @@
         "id_ref": "nomen_einladung"
       },
       {
-        "wort": "der Gast",
+        "wort": "der Kollege",
         "wortart": "nomen",
-        "niveau": "A1",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "مهمان",
-          "en": "guest"
+          "fa": "همکار",
+          "en": "colleague"
         },
-        "id_ref": "nomen_gast"
+        "id_ref": "nomen_kollege"
       },
       {
         "wort": "die Party",
