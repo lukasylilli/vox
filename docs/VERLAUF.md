@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-13 (deck ⑥ — (ب) دور ۸)** — Lukas: «ادامه بده». ۳ فعل بزرگ با Duden (steigen، werfen، aufgeben): +۱۳ کارت؛ `karte` aufgeben ⇒ `_7` (deck و `buecher.json`)؛ ۸۶ فایل با ارجاع wortnetz اصلاح شد؛ ۳ علامت. آرشیو: ۲۹٬۸۳۲ کارت.
 - **2026-12-13 (deck ⑥ — (ب) دور ۷)** — Lukas: «ادامه بده». ۶ فعل با Duden (beißen، sitzen، weitergehen، wissen، zurückgehen، auskommen): +۲۱ کارت، ۶ کارت پایه بازنویسی؛ `karte` beißen ⇒ `_2`، weitergehen ⇒ `_2`، auskommen ⇒ `_3` (deck و `buecher.json`)؛ ۶۸ فایل با ارجاع wortnetz اصلاح شد؛ ۶ علامت. lesen و wachsen (Duden باز نشد) ماندند. آرشیو: ۲۹٬۸۱۹ کارت.
 - **2026-12-13 (deck ⑥ — (ب) دور ۶)** — Lukas: «ادامه بده». ۸ فعل با Duden (teilnehmen، vorbeikommen، weiterempfehlen، weiterkommen، zurechtfinden، zurückbekommen، zusammenhalten، reinkommen): +۸ کارت، ۵ کارت پایه بازنویسی، ۳ فقط محتوای deck؛ `karte` vorbeikommen ⇒ `_3`، weiterkommen و zusammenhalten ⇒ `_2` (deck و `buecher.json`)؛ ۱۳ ارجاع wortnetz جابه‌جا شد؛ ۸ علامت. «12339 کل کلمات باقی مانده». آرشیو: ۲۹٬۷۹۸ کارت.
 - **2026-12-13 (deck ⑥ — (ب) دور ۵)** — Lukas: «دک شش رو ادامه بده». ۸ فعل با Duden (scheinen، schlafen، schwerfallen، stattfinden، trinken، unterbrechen، vergleichen، vermeiden): +۸ کارت، ۵ کارت پایه بازنویسی، ۳ فقط محتوای deck؛ `karte` scheinen ⇒ `_2` (deck و `buecher.json`)؛ ۱۴ ارجاع wortnetz به `_2` وصل شد؛ ۸ علامت. «12347 کل کلمات باقی مانده». آرشیو: ۲۹٬۷۹۰ کارت.

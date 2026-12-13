@@ -2,26 +2,30 @@
   "schema": "3.0",
   "id": "verb_steigen",
   "wort": "steigen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "بالا رفتن",
-      "سوار/پیاده شدن (in/aus)",
-      "افزایش یافتن"
+      "(قیمت، دما، تعداد) افزایش یافتن، بالا رفتن"
     ],
     "en": [
-      "to climb",
-      "to get on/off",
-      "to rise"
+      "to rise, to go up",
+      "(prices, temperature, numbers) to rise, to increase"
     ]
   },
   "niveau": "A2",
   "themen": [
-    "Verkehr",
-    "Wirtschaft"
+    "Wirtschaft",
+    "Wetter",
+    "Natur"
   ],
   "ipa": "ˈʃtaɪ̯ɡn̩",
-  "anmerkung": null,
+  "anmerkung": "«im Preis/Wert steigen»",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -33,26 +37,46 @@
     },
     {
       "niveau": "B2",
-      "satz": "Weil der Bus so voll war, sind wir in ein Taxi gestiegen.",
+      "satz": "Weil die Nachfrage so groß ist, sind die Mieten in der Stadt stark gestiegen.",
       "uebersetzung": {
-        "fa": "چون اتوبوس خیلی شلوغ بود، سوار تاکسی شدیم.",
-        "en": "Because the bus was so full, we got into a taxi."
+        "fa": "چون تقاضا خیلی زیاد است، اجاره‌ها در شهر به‌شدت بالا رفته‌اند.",
+        "en": "Because demand is so high, rents in the city have risen sharply."
       }
     }
   ],
-  "synonyme": [
+  "weitere_beispiele": [
     {
-      "wort": "klettern",
+      "satz": "Die Temperaturen steigen weiter.",
       "uebersetzung": {
-        "fa": "بالا رفتن (از چیزی)",
-        "en": "to climb"
-      }
-    },
+        "fa": "دماها همچنان بالا می‌روند.",
+        "en": "Temperatures continue to rise."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "sein (حرکت/تغییر). هم‌گروه: bleiben, schreiben, scheinen (ei→ie→ie).",
+        "en": "sein (movement/change). Same group: bleiben, schreiben, scheinen (ei→ie→ie)."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
+  "synonyme": [
     {
       "wort": "zunehmen",
       "uebersetzung": {
         "fa": "افزایش یافتن",
         "en": "to increase"
+      }
+    },
+    {
+      "wort": "ansteigen",
+      "uebersetzung": {
+        "fa": "بالا رفتن",
+        "en": "to rise"
       }
     }
   ],
@@ -75,22 +99,16 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "in + Akk steigen",
-        "bedeutung": "in ein Fahrzeug einsteigen",
-        "beispiel": "Sie steigt in den Zug.",
-        "uebersetzung": {
-          "fa": "او سوار قطار می‌شود.",
-          "en": "She gets on the train."
-        }
-      },
-      {
         "muster": "auf + Akk steigen",
-        "bedeutung": "auf etwas hinaufgehen",
-        "beispiel": "Wir steigen auf den Berg.",
+        "bedeutung": "einen bestimmten Wert erreichen",
+        "beispiel": "Das Fieber ist auf 40 Grad gestiegen.",
         "uebersetzung": {
-          "fa": "ما از کوه بالا می‌رویم.",
-          "en": "We climb up the mountain."
-        }
+          "fa": "تب به ۴۰ درجه رسید.",
+          "en": "The fever has risen to 40 degrees."
+        },
+        "frage_sache": "worauf",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -132,66 +150,70 @@
         "sie_Sie": "stiegen"
       },
       "imperativ": {
-        "du": "Steig!",
-        "ihr": "Steigt!",
-        "Sie": "Steigen Sie!"
+        "du": null,
+        "ihr": null,
+        "Sie": null
       }
     },
     "partizip1": "steigend",
-    "nominalisierung": "der Anstieg"
+    "nominalisierung": "der Anstieg",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "einsteigen",
-        "wortart": "verb",
-        "niveau": "A1",
+        "wort": "die Temperatur",
+        "wortart": "nomen",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "سوار شدن",
-          "en": "to get on"
+          "fa": "دما",
+          "en": "temperature"
         },
-        "id_ref": "verb_einsteigen"
-      },
-      {
-        "wort": "aussteigen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "پیاده شدن",
-          "en": "to get off"
-        },
-        "id_ref": "verb_aussteigen"
-      },
-      {
-        "wort": "umsteigen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "(وسیله‌ی نقلیه) عوض کردن",
-          "en": "to change (trains)"
-        },
-        "id_ref": "verb_umsteigen"
+        "id_ref": "nomen_temperatur"
       },
       {
         "wort": "sinken",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "پایین آمدن",
-          "en": "to fall"
+          "fa": "غرق شدن، فرو رفتن",
+          "en": "to sink"
         },
         "id_ref": "verb_sinken"
       },
       {
-        "wort": "der Anstieg",
+        "wort": "erhöhen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "بالا بردن",
+          "en": "to raise"
+        },
+        "id_ref": "verb_erhoehen"
+      },
+      {
+        "wort": "der Preisanstieg",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "افزایش قیمت",
+          "en": "price rise"
+        },
+        "id_ref": "nomen_preisanstieg"
+      },
+      {
+        "wort": "die Zunahme",
         "wortart": "nomen",
         "niveau": "B2",
         "uebersetzung": {
           "fa": "افزایش",
-          "en": "rise"
+          "en": "increase"
         },
-        "id_ref": "nomen_anstieg"
+        "id_ref": "nomen_zunahme"
       }
     ]
   },

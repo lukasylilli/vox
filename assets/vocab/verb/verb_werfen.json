@@ -2,13 +2,20 @@
   "schema": "3.0",
   "id": "verb_werfen",
   "wort": "werfen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "انداختن، پرتاب کردن"
+      "انداختن، پرتاب کردن",
+      "(mit etwas werfen) (چیزی را) پرت کردن",
+      "(ورزش) پرتاب کردن، (گل یا رکورد) با پرتاب زدن",
+      "(تاس) آوردن"
     ],
     "en": [
-      "to throw"
+      "to throw",
+      "(mit etw.) to throw (sth. at)",
+      "(sport) to throw, to score",
+      "(dice) to throw"
     ]
   },
   "niveau": "A2",
@@ -18,6 +25,10 @@
   ],
   "ipa": "ˈvɛʁfn̩",
   "anmerkung": "Unregelmäßig (wirft, warf, geworfen). Nomen: der Wurf.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -34,6 +45,16 @@
         "fa": "پیش از اینکه سر کار برود، نامه را در صندوق پست انداخت.",
         "en": "He dropped the letter in the postbox before he went to work."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wirf mir bitte den Ball zu!",
+      "uebersetzung": {
+        "fa": "لطفاً توپ را به من پرتاب کن!",
+        "en": "Please throw the ball to me!"
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
@@ -70,7 +91,10 @@
         "uebersetzung": {
           "fa": "بچه‌ها گلوله‌برفی پرت می‌کنند.",
           "en": "The children are throwing snowballs."
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -118,60 +142,64 @@
       }
     },
     "partizip1": "werfend",
-    "nominalisierung": null
+    "nominalisierung": "der Wurf",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "der Ball",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "توپ",
-          "en": "ball"
-        },
-        "id_ref": "nomen_ball"
-      },
-      {
-        "wort": "wegwerfen",
-        "wortart": "verb",
-        "niveau": "A2",
-        "uebersetzung": {
-          "fa": "دور انداختن",
-          "en": "to throw away"
-        },
-        "id_ref": "verb_wegwerfen"
-      },
-      {
         "wort": "fangen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "گرفتن",
+          "fa": "گرفتن (توپ یا چیزی در حال حرکت)",
           "en": "to catch"
         },
         "id_ref": "verb_fangen"
       },
       {
-        "wort": "der Wurf",
-        "wortart": "nomen",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "پرتاب",
-          "en": "throw"
-        },
-        "id_ref": "nomen_wurf"
-      },
-      {
-        "wort": "vorwerfen",
+        "wort": "schmeißen",
         "wortart": "verb",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "سرزنش کردن",
-          "en": "to reproach"
+          "fa": "(محاوره) پرت کردن، انداختن",
+          "en": "(colloquial) to throw, to chuck"
         },
-        "id_ref": "verb_vorwerfen"
+        "id_ref": "verb_schmeissen"
+      },
+      {
+        "wort": "schleudern",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "پرتاب کردن",
+          "en": "to hurl"
+        },
+        "id_ref": "verb_schleudern"
+      },
+      {
+        "wort": "der Diskus",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "دیسک (پرتاب دیسک)",
+          "en": "discus"
+        },
+        "id_ref": "nomen_diskus"
+      },
+      {
+        "wort": "die Leichtathletik",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دوومیدانی",
+          "en": "athletics"
+        },
+        "id_ref": "nomen_leichtathletik"
       }
     ]
   },

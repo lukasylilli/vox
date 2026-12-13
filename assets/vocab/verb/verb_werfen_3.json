@@ -1,0 +1,183 @@
+{
+  "schema": "3.0",
+  "id": "verb_werfen_3",
+  "wort": "werfen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(سایه یا چین) انداختن",
+      "(sich werfen) (چوب) تاب برداشتن، کج شدن"
+    ],
+    "en": [
+      "(a shadow, creases) to cast, to form",
+      "(sich werfen) (wood) to warp"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Natur",
+    "Technik"
+  ],
+  "ipa": "ˈvɛʁfn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Baum wirft einen langen Schatten.",
+      "uebersetzung": {
+        "fa": "درخت سایه‌ی بلندی می‌اندازد.",
+        "en": "The tree casts a long shadow."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen langen Schatten"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil der Keller so feucht ist, hat sich die Holztür geworfen und lässt sich kaum noch schließen.",
+      "uebersetzung": {
+        "fa": "چون زیرزمین خیلی نمناک است، در چوبی تاب برداشته و به‌زحمت بسته می‌شود.",
+        "en": "Because the cellar is so damp, the wooden door has warped and can hardly be closed."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich verziehen",
+      "uebersetzung": {
+        "fa": "تاب برداشتن",
+        "en": "to warp"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "werfen",
+      "praeteritum": "warf",
+      "partizip2": "geworfen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "werfe",
+        "du": "wirfst",
+        "er_sie_es": "wirft",
+        "wir": "werfen",
+        "ihr": "werft",
+        "sie_Sie": "werfen"
+      },
+      "praeteritum": {
+        "ich": "warf",
+        "du": "warfst",
+        "er_sie_es": "warf",
+        "wir": "warfen",
+        "ihr": "warft",
+        "sie_Sie": "warfen"
+      },
+      "konjunktiv1": {
+        "ich": "werfe",
+        "du": "werfest",
+        "er_sie_es": "werfe",
+        "wir": "werfen",
+        "ihr": "werfet",
+        "sie_Sie": "werfen"
+      },
+      "konjunktiv2": {
+        "ich": "würfe",
+        "du": "würfest",
+        "er_sie_es": "würfe",
+        "wir": "würfen",
+        "ihr": "würfet",
+        "sie_Sie": "würfen"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "werfend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Schatten",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سایه",
+          "en": "shadow"
+        },
+        "id_ref": "nomen_schatten"
+      },
+      {
+        "wort": "das Holz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "چوب",
+          "en": "wood"
+        },
+        "id_ref": "nomen_holz"
+      },
+      {
+        "wort": "nass",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خیس",
+          "en": "wet"
+        },
+        "id_ref": "adjektiv_nass"
+      },
+      {
+        "wort": "feucht",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مرطوب، نمناک",
+          "en": "damp, moist, humid"
+        },
+        "id_ref": "adjektiv_feucht"
+      },
+      {
+        "wort": "krumm",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کج، خمیده",
+          "en": "crooked"
+        },
+        "id_ref": "adjektiv_krumm"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

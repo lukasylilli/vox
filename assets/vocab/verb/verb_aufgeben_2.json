@@ -1,0 +1,195 @@
+{
+  "schema": "3.0",
+  "id": "verb_aufgeben_2",
+  "wort": "aufgeben",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(تکلیف) دادن",
+      "(مسئله یا معما) طرح کردن",
+      "(gehoben) (انجام کاری را) به عهده‌ی (کسی) گذاشتن"
+    ],
+    "en": [
+      "(homework) to set, to assign",
+      "(a problem, a riddle) to set",
+      "(elevated) to charge (someone) with"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Schule",
+    "Lernen"
+  ],
+  "ipa": "ˈaʊ̯fˌɡeːbn̩",
+  "anmerkung": "Bedeutung 3 gehoben.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Lehrerin gibt uns viel auf.",
+      "uebersetzung": {
+        "fa": "معلم تکلیف زیادی به ما می‌دهد.",
+        "en": "The teacher gives us a lot of homework."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "uns"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil morgen ein Feiertag ist, hat der Lehrer uns für das Wochenende keine Hausaufgaben aufgegeben.",
+      "uebersetzung": {
+        "fa": "چون فردا تعطیل است، معلم برای آخر هفته به ما تکلیفی نداد.",
+        "en": "Because tomorrow is a holiday, the teacher didn't give us any homework for the weekend."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "uns"
+        ],
+        "akkusativ": [
+          "keine Hausaufgaben"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "stellen",
+      "uebersetzung": {
+        "fa": "(سؤال یا مسئله) طرح کردن",
+        "en": "to set"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "auf- (پیشوند) + geben (دادن)",
+    "en": "auf- (prefix) + geben (to give)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "aufgeben",
+      "praeteritum": "gab auf",
+      "partizip2": "aufgegeben"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gebe auf",
+        "du": "gibst auf",
+        "er_sie_es": "gibt auf",
+        "wir": "geben auf",
+        "ihr": "gebt auf",
+        "sie_Sie": "geben auf"
+      },
+      "praeteritum": {
+        "ich": "gab auf",
+        "du": "gabst auf",
+        "er_sie_es": "gab auf",
+        "wir": "gaben auf",
+        "ihr": "gabt auf",
+        "sie_Sie": "gaben auf"
+      },
+      "konjunktiv1": {
+        "ich": "gebe auf",
+        "du": "gebest auf",
+        "er_sie_es": "gebe auf",
+        "wir": "geben auf",
+        "ihr": "gebet auf",
+        "sie_Sie": "geben auf"
+      },
+      "konjunktiv2": {
+        "ich": "gäbe auf",
+        "du": "gäbest auf",
+        "er_sie_es": "gäbe auf",
+        "wir": "gäben auf",
+        "ihr": "gäbet auf",
+        "sie_Sie": "gäben auf"
+      },
+      "imperativ": {
+        "du": "Gib auf!",
+        "ihr": "Gebt auf!",
+        "Sie": "Geben Sie auf!"
+      }
+    },
+    "partizip1": "aufgebend",
+    "nominalisierung": "die Aufgabe",
+    "praefix": {
+      "praefix": "auf",
+      "grundverb": "geben",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Schule",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مدرسه",
+          "en": "school"
+        },
+        "id_ref": "nomen_schule"
+      },
+      {
+        "wort": "der Lehrer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "معلم",
+          "en": "teacher"
+        },
+        "id_ref": "nomen_lehrer"
+      },
+      {
+        "wort": "die Hausaufgabe",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تکلیف شب",
+          "en": "homework"
+        },
+        "id_ref": "nomen_hausaufgabe"
+      },
+      {
+        "wort": "das Formular",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فرم",
+          "en": "form"
+        },
+        "id_ref": "nomen_formular"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -2,79 +2,68 @@
   "schema": "3.0",
   "id": "verb_aufgeben",
   "wort": "aufgeben",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "دست کشیدن، تسلیم شدن",
-      "ترک کردن (عادت)",
-      "پست کردن (بسته)",
-      "ثبت کردن (سفارش، آگهی)"
+      "(بسته یا نامه را) پست کردن، (بار را) تحویل دادن",
+      "(آگهی یا سفارش) دادن، ثبت کردن"
     ],
     "en": [
-      "to give up",
-      "to quit",
-      "to post (a parcel)",
-      "to place (an order, an ad)"
+      "to post (a parcel), to check in (luggage)",
+      "(an ad, an order) to place"
     ]
   },
   "niveau": "B1",
   "themen": [
-    "Alltag",
     "Post",
-    "Gefühle"
+    "Reisen",
+    "Alltag"
   ],
   "ipa": "ˈaʊ̯fˌɡeːbn̩",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich gebe nicht auf!",
+      "satz": "Ich gebe das Paket auf.",
       "uebersetzung": {
-        "fa": "من تسلیم نمی‌شوم!",
-        "en": "I won't give up!"
+        "fa": "بسته را پست می‌کنم.",
+        "en": "I'm posting the parcel."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Paket"
+        ]
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Er hat das Rauchen aufgegeben, weil sein Arzt ihn gewarnt hatte.",
+      "niveau": "B2",
+      "satz": "Bevor wir zur Sicherheitskontrolle gingen, haben wir unsere Koffer am Schalter aufgegeben.",
       "uebersetzung": {
-        "fa": "او سیگار را ترک کرد، چون پزشکش به او هشدار داده بود.",
-        "en": "He gave up smoking because his doctor had warned him."
+        "fa": "پیش از اینکه به بازرسی امنیتی برویم، چمدان‌هایمان را در باجه تحویل دادیم.",
+        "en": "Before we went through security, we checked in our suitcases at the desk."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "unsere Koffer"
+        ]
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "aufhören",
+      "wort": "abschicken",
       "uebersetzung": {
-        "fa": "دست کشیدن",
-        "en": "to stop"
-      }
-    },
-    {
-      "wort": "kapitulieren",
-      "uebersetzung": {
-        "fa": "تسلیم شدن",
-        "en": "to capitulate"
+        "fa": "فرستادن",
+        "en": "to send off"
       }
     }
   ],
-  "antonyme": [
-    {
-      "wort": "durchhalten",
-      "uebersetzung": {
-        "fa": "تاب آوردن، ادامه دادن",
-        "en": "to hold out"
-      }
-    },
-    {
-      "wort": "weitermachen",
-      "uebersetzung": {
-        "fa": "ادامه دادن",
-        "en": "to carry on"
-      }
-    }
-  ],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "auf- (پیشوند) + geben (دادن)",
@@ -87,15 +76,6 @@
     "hilfsverb": "haben",
     "reflexiv": "nein",
     "rektion": [
-      {
-        "muster": "etwas aufgeben",
-        "bedeutung": "mit etwas aufhören, auf etwas verzichten — mit Akkusativ",
-        "beispiel": "Sie hat ihren Job aufgegeben.",
-        "uebersetzung": {
-          "fa": "او کارش را رها کرد.",
-          "en": "She gave up her job."
-        }
-      },
       {
         "muster": "ein Paket / einen Brief aufgeben",
         "bedeutung": "bei der Post zum Versand abgeben — mit Akkusativ",
@@ -156,61 +136,63 @@
       "praefix": "auf",
       "grundverb": "geben",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "geben",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "geben",
-        "wortart": "verb",
+        "wort": "der Brief",
+        "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "دادن",
-          "en": "to give"
+          "fa": "نامه",
+          "en": "letter"
         },
-        "id_ref": "verb_geben"
-      },
-      {
-        "wort": "die Aufgabe",
-        "wortart": "nomen",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "رها کردن، ترک (طرح، کسب‌وکار)، ارسال و تحویل (نامه، بار)",
-          "en": "giving up (a plan, a business), posting, handing in (mail, luggage)"
-        },
-        "homograph": "3",
-        "id_ref": "nomen_aufgabe_3"
+        "id_ref": "nomen_brief"
       },
       {
         "wort": "das Paket",
         "wortart": "nomen",
         "niveau": "A1",
         "uebersetzung": {
-          "fa": "بسته، بسته‌ی پستی",
-          "en": "parcel, package"
+          "fa": "بسته",
+          "en": "parcel"
         },
         "id_ref": "nomen_paket"
       },
       {
-        "wort": "aufhören",
-        "wortart": "verb",
-        "niveau": "A2",
+        "wort": "der Koffer",
+        "wortart": "nomen",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "دست کشیدن",
-          "en": "to stop"
+          "fa": "چمدان",
+          "en": "suitcase"
         },
-        "id_ref": "verb_aufhoeren"
+        "id_ref": "nomen_koffer"
       },
       {
-        "wort": "durchhalten",
-        "wortart": "verb",
-        "niveau": "B2",
+        "wort": "die Briefmarke",
+        "wortart": "nomen",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "تاب آوردن",
-          "en": "to hold out"
+          "fa": "تمبر",
+          "en": "stamp"
         },
-        "id_ref": "verb_durchhalten"
+        "id_ref": "nomen_briefmarke"
+      },
+      {
+        "wort": "das Inserat",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آگهی (در روزنامه یا اینترنت)",
+          "en": "advertisement, classified ad"
+        },
+        "id_ref": "nomen_inserat"
       }
     ]
   },
