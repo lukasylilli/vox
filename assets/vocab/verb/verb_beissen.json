@@ -2,33 +2,42 @@
   "schema": "3.0",
   "id": "verb_beissen",
   "wort": "beißen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "گاز گرفتن",
-      "(فلفل، دود) سوزاندن",
-      "(sich beißen، محاوره) با هم جور نبودن (رنگ‌ها)"
+      "گاز زدن",
+      "(روی چیز سفتی) گاز زدن",
+      "جویدن"
     ],
     "en": [
-      "to bite",
-      "to sting",
-      "to clash (colours)"
+      "to bite (into)",
+      "(on sth. hard) to bite",
+      "to chew"
     ]
   },
   "niveau": "B1",
   "themen": [
-    "Tiere",
     "Essen"
   ],
   "ipa": "ˈbaɪ̯sn̩",
-  "anmerkung": null,
+  "anmerkung": "Redewendung: «nichts zu beißen haben» = nichts zu essen haben.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Der Hund beißt nicht.",
+      "satz": "Opa kann hartes Brot nicht mehr beißen.",
       "uebersetzung": {
-        "fa": "سگ گاز نمی‌گیرد.",
-        "en": "The dog doesn't bite."
+        "fa": "پدربزرگ دیگر نمی‌تواند نان سفت را بجود.",
+        "en": "Grandpa can't chew hard bread any more."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "hartes Brot"
+        ]
       }
     },
     {
@@ -41,6 +50,13 @@
     }
   ],
   "synonyme": [
+    {
+      "wort": "kauen",
+      "uebersetzung": {
+        "fa": "جویدن",
+        "en": "to chew"
+      }
+    },
     {
       "wort": "knabbern",
       "uebersetzung": {
@@ -60,7 +76,7 @@
     "regelmaessig": false,
     "modalverb": false,
     "hilfsverb": "haben",
-    "reflexiv": "optional",
+    "reflexiv": "nein",
     "rektion": [
       {
         "muster": "in etwas beißen (in + Akk)",
@@ -69,16 +85,10 @@
         "uebersetzung": {
           "fa": "نان را گاز زد.",
           "en": "She bit into the bread."
-        }
-      },
-      {
-        "muster": "jemanden in etwas beißen (in + Akk)",
-        "bedeutung": "jemanden an einer Körperstelle beißen",
-        "beispiel": "Die Katze hat mich in die Hand gebissen.",
-        "uebersetzung": {
-          "fa": "گربه دستم را گاز گرفت.",
-          "en": "The cat bit me on the hand."
-        }
+        },
+        "frage_sache": "worein",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -126,7 +136,11 @@
       }
     },
     "partizip1": "beißend",
-    "nominalisierung": "der Biss"
+    "nominalisierung": "der Biss",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ei-i-i",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
@@ -134,22 +148,12 @@
       {
         "wort": "der Zahn",
         "wortart": "nomen",
-        "niveau": "A2",
+        "niveau": "A1",
         "uebersetzung": {
           "fa": "دندان",
           "en": "tooth"
         },
         "id_ref": "nomen_zahn"
-      },
-      {
-        "wort": "der Hund",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "سگ",
-          "en": "dog"
-        },
-        "id_ref": "nomen_hund"
       },
       {
         "wort": "kauen",
@@ -162,24 +166,34 @@
         "id_ref": "verb_kauen"
       },
       {
-        "wort": "der Biss",
+        "wort": "knabbern",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جویدن (تکه‌تکه)، تنقلات خوردن",
+          "en": "to nibble"
+        },
+        "id_ref": "verb_knabbern"
+      },
+      {
+        "wort": "der Bissen",
         "wortart": "nomen",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "گاز، نیش",
+          "fa": "لقمه",
           "en": "bite"
         },
-        "id_ref": "nomen_biss"
+        "id_ref": "nomen_bissen"
       },
       {
-        "wort": "bissig",
-        "wortart": "adjektiv",
+        "wort": "abbeißen",
+        "wortart": "verb",
         "niveau": "B2",
         "uebersetzung": {
-          "fa": "گازگیر؛ نیش‌دار",
-          "en": "vicious, biting"
+          "fa": "گاز زدن و کندن",
+          "en": "to bite off"
         },
-        "id_ref": "adjektiv_bissig"
+        "id_ref": "verb_abbeissen"
       }
     ]
   },

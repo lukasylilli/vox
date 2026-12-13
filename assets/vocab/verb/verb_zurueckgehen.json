@@ -2,26 +2,28 @@
   "schema": "3.0",
   "id": "verb_zurueckgehen",
   "wort": "zurückgehen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "برگشتن (پیاده)",
-      "کاهش یافتن",
-      "ریشه داشتن در"
+      "(پیاده) برگشتن",
+      "عقب رفتن"
     ],
     "en": [
-      "to go back",
-      "to decrease",
-      "to go back to (origin)"
+      "to go back, to return (on foot)",
+      "to step back"
     ]
   },
-  "niveau": "A2",
+  "niveau": "A1",
   "themen": [
-    "Alltag",
-    "Wirtschaft"
+    "Alltag"
   ],
   "ipa": "t͡suˈʁʏkˌɡeːən",
-  "anmerkung": "Trennbar (ging zurück, zurückgegangen), Perfekt mit «sein».",
+  "anmerkung": "Trennbar (ging zurück, zurückgegangen), Perfekt mit «sein». Übertragen: «weit in die Geschichte zurückgehen».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A1",
@@ -32,43 +34,39 @@
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Seit die Preise gestiegen sind, ist die Zahl der Kunden stark zurückgegangen.",
+      "niveau": "B2",
+      "satz": "Weil ich meinen Schlüssel vergessen hatte, musste ich noch einmal ins Büro zurückgehen.",
       "uebersetzung": {
-        "fa": "از وقتی قیمت‌ها بالا رفته، تعداد مشتری‌ها خیلی کم شده است.",
-        "en": "Since prices have risen, the number of customers has fallen sharply."
+        "fa": "چون کلیدم را جا گذاشته بودم، مجبور شدم دوباره به دفتر برگردم.",
+        "en": "Because I had forgotten my key, I had to go back to the office again."
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich gehe jetzt zurück.",
+      "uebersetzung": {
+        "fa": "الان برمی‌گردم.",
+        "en": "I'm going back now."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
     {
-      "wort": "abnehmen",
+      "wort": "zurückkehren",
       "uebersetzung": {
-        "fa": "کم شدن",
-        "en": "to decrease"
-      }
-    },
-    {
-      "wort": "sinken",
-      "uebersetzung": {
-        "fa": "پایین آمدن",
-        "en": "to fall"
+        "fa": "بازگشتن",
+        "en": "to return"
       }
     }
   ],
   "antonyme": [
     {
-      "wort": "steigen",
+      "wort": "weitergehen",
       "uebersetzung": {
-        "fa": "بالا رفتن",
-        "en": "to rise"
-      }
-    },
-    {
-      "wort": "zunehmen",
-      "uebersetzung": {
-        "fa": "زیاد شدن",
-        "en": "to increase"
+        "fa": "به راه ادامه دادن",
+        "en": "to walk on"
       }
     }
   ],
@@ -83,17 +81,7 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "auf + Akk zurückgehen",
-        "bedeutung": "seinen Ursprung in etwas haben",
-        "beispiel": "Der Brauch geht auf das Mittelalter zurück.",
-        "uebersetzung": {
-          "fa": "این رسم به قرون وسطی برمی‌گردد.",
-          "en": "The custom goes back to the Middle Ages."
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "zurückgehen",
       "praeteritum": "ging zurück",
@@ -144,60 +132,63 @@
       "praefix": "zurück",
       "grundverb": "gehen",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-i-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "gehen",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "gehen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "رفتن",
-          "en": "to go"
-        },
-        "id_ref": "verb_gehen"
-      },
-      {
-        "wort": "der Rückgang",
-        "wortart": "nomen",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "کاهش",
-          "en": "decline"
-        },
-        "id_ref": "nomen_rueckgang"
-      },
-      {
-        "wort": "sinken",
+        "wort": "heimgehen",
         "wortart": "verb",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "پایین آمدن",
-          "en": "to fall"
+          "fa": "به خانه رفتن",
+          "en": "to go home"
         },
-        "id_ref": "verb_sinken"
+        "id_ref": "verb_heimgehen"
       },
       {
-        "wort": "zurückkommen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "برگشتن",
-          "en": "to come back"
-        },
-        "id_ref": "verb_zurueckkommen"
-      },
-      {
-        "wort": "steigen",
+        "wort": "anhalten",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "بالا رفتن",
-          "en": "to rise"
+          "fa": "متوقف کردن، ایستادن",
+          "en": "to stop"
         },
-        "id_ref": "verb_steigen"
+        "id_ref": "verb_anhalten"
+      },
+      {
+        "wort": "weitergehen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "(پیاده) به راه ادامه دادن",
+          "en": "to walk on"
+        },
+        "id_ref": "verb_weitergehen"
+      },
+      {
+        "wort": "zurückfahren",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "(با وسیله) برگشتن",
+          "en": "to drive back"
+        },
+        "id_ref": "verb_zurueckfahren"
+      },
+      {
+        "wort": "zurücklaufen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دوان برگشتن، پیاده برگشتن",
+          "en": "to run back"
+        },
+        "id_ref": "verb_zuruecklaufen"
       }
     ]
   },

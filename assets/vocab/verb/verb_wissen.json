@@ -2,10 +2,11 @@
   "schema": "3.0",
   "id": "verb_wissen",
   "wort": "wissen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "دانستن"
+      "دانستن، خبر داشتن"
     ],
     "en": [
       "to know (a fact)"
@@ -17,7 +18,11 @@
     "Lernen"
   ],
   "ipa": "ˈvɪsn̩",
-  "anmerkung": "Unregelmäßig (weiß, wusste, gewusst). «wissen» = Tatsachen kennen; «kennen» = Personen/Orte kennen. Kein Modalverb, wird aber im Präsens ähnlich konjugiert (ich/er weiß).",
+  "anmerkung": "Unregelmäßig (weiß, wusste, gewusst). «wissen» = Tatsachen kennen; «kennen» = Personen/Orte kennen. Kein Modalverb, wird aber im Präsens ähnlich konjugiert (ich/er weiß). Redewendungen: «von etwas nichts wissen wollen»; «es wissen wollen» (ugs.).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -34,6 +39,26 @@
         "fa": "می‌دانی قطار کی حرکت می‌کند، یا باید نگاه کنم؟",
         "en": "Do you know when the train leaves, or do I have to check?"
       }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich weiß es nicht.",
+      "uebersetzung": {
+        "fa": "نمی‌دانم.",
+        "en": "I don't know."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "با kennen (شناختن شخص/مکان) اشتباه گرفته نشود: wissen = دانستن حقایق.",
+        "en": "Not to be confused with kennen (knowing a person or place): wissen = knowing facts."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
     }
   ],
   "synonyme": [
@@ -70,7 +95,10 @@
         "uebersetzung": {
           "fa": "من از این خبر نداشتم.",
           "en": "I didn't know anything about that."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -118,25 +146,29 @@
       }
     },
     "partizip1": "wissend",
-    "nominalisierung": "das Wissen"
+    "nominalisierung": "das Wissen",
+    "praefix": null,
+    "verbklasse": "unregelmaessig",
+    "ablaut": "ei-u-u",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "kennen",
-        "wortart": "verb",
-        "niveau": "A1",
+        "wort": "neugierig",
+        "wortart": "adjektiv",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "شناختن",
-          "en": "to know"
+          "fa": "کنجکاو",
+          "en": "curious"
         },
-        "id_ref": "verb_kennen"
+        "id_ref": "adjektiv_neugierig"
       },
       {
         "wort": "das Wissen",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "A2",
         "uebersetzung": {
           "fa": "دانش",
           "en": "knowledge"
@@ -144,34 +176,34 @@
         "id_ref": "nomen_wissen"
       },
       {
-        "wort": "die Wissenschaft",
+        "wort": "ahnen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حدس زدن، به دل افتادن",
+          "en": "to suspect"
+        },
+        "id_ref": "verb_ahnen"
+      },
+      {
+        "wort": "ahnungslos",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "بی‌خبر",
+          "en": "clueless"
+        },
+        "id_ref": "adjektiv_ahnungslos"
+      },
+      {
+        "wort": "die Gewissheit",
         "wortart": "nomen",
-        "niveau": "B1",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "علم",
-          "en": "science"
+          "fa": "یقین",
+          "en": "certainty"
         },
-        "id_ref": "nomen_wissenschaft"
-      },
-      {
-        "wort": "bewusst",
-        "wortart": "adjektiv",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "آگاه، آگاهانه",
-          "en": "conscious"
-        },
-        "id_ref": "adjektiv_bewusst"
-      },
-      {
-        "wort": "unwissend",
-        "wortart": "adjektiv",
-        "niveau": "C1",
-        "uebersetzung": {
-          "fa": "ناآگاه",
-          "en": "ignorant"
-        },
-        "id_ref": "adjektiv_unwissend"
+        "id_ref": "nomen_gewissheit"
       }
     ]
   },

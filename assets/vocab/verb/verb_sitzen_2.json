@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_sitzen_2",
+  "wort": "sitzen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(ugs.) (جایی دور) مستقر بودن، زندگی و کار کردن",
+      "(در شورا یا هیئتی) عضو بودن",
+      "(ugs.) در زندان بودن، حبس کشیدن"
+    ],
+    "en": [
+      "(coll.) to be based (somewhere)",
+      "(on a council, board) to sit",
+      "(coll.) to do time, to be in prison"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Arbeit",
+    "Politik",
+    "Recht"
+  ],
+  "ipa": "ˈzɪt͡sn̩",
+  "anmerkung": "Bedeutung 1 und 3 umgangssprachlich.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie sitzt im Stadtrat.",
+      "uebersetzung": {
+        "fa": "او عضو شورای شهر است.",
+        "en": "She sits on the city council."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil er die Bank betrogen hatte, saß er fünf Jahre im Gefängnis.",
+      "uebersetzung": {
+        "fa": "چون بانک را فریب داده بود، پنج سال در زندان بود.",
+        "en": "Because he had defrauded the bank, he spent five years in prison."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "angehören",
+      "uebersetzung": {
+        "fa": "عضو بودن",
+        "en": "to belong to"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "in + Dat sitzen",
+        "bedeutung": "Mitglied eines Gremiums sein",
+        "beispiel": "Er sitzt im Aufsichtsrat der Firma.",
+        "uebersetzung": {
+          "fa": "او عضو هیئت نظارت شرکت است.",
+          "en": "He sits on the company's supervisory board."
+        },
+        "frage_sache": "worin",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "sitzen",
+      "praeteritum": "saß",
+      "partizip2": "gesessen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "sitze",
+        "du": "sitzt",
+        "er_sie_es": "sitzt",
+        "wir": "sitzen",
+        "ihr": "sitzt",
+        "sie_Sie": "sitzen"
+      },
+      "praeteritum": {
+        "ich": "saß",
+        "du": "saßest",
+        "er_sie_es": "saß",
+        "wir": "saßen",
+        "ihr": "saßt",
+        "sie_Sie": "saßen"
+      },
+      "konjunktiv1": {
+        "ich": "sitze",
+        "du": "sitzest",
+        "er_sie_es": "sitze",
+        "wir": "sitzen",
+        "ihr": "sitzet",
+        "sie_Sie": "sitzen"
+      },
+      "konjunktiv2": {
+        "ich": "säße",
+        "du": "säßest",
+        "er_sie_es": "säße",
+        "wir": "säßen",
+        "ihr": "säßet",
+        "sie_Sie": "säßen"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "sitzend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "i-a-e",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Mitglied",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "عضو",
+          "en": "member"
+        },
+        "id_ref": "nomen_mitglied"
+      },
+      {
+        "wort": "die Strafe",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مجازات؛ جریمه",
+          "en": "punishment; penalty"
+        },
+        "id_ref": "nomen_strafe"
+      },
+      {
+        "wort": "der/die Vorsitzende",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "رئیس (انجمن، حزب، جلسه)",
+          "en": "chair"
+        },
+        "id_ref": "nomen_vorsitzende"
+      },
+      {
+        "wort": "das Gremium",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "هیئت",
+          "en": "committee"
+        },
+        "id_ref": "nomen_gremium"
+      },
+      {
+        "wort": "der Firmensitz",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "مقر شرکت",
+          "en": "company headquarters"
+        },
+        "id_ref": "nomen_firmensitz"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

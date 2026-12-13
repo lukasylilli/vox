@@ -2,16 +2,18 @@
   "schema": "3.0",
   "id": "verb_sitzen",
   "wort": "sitzen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
       "نشستن، نشسته بودن",
-      "(لباس) اندازه بودن"
+      "(an etwas sitzen) مشغول (کاری) بودن",
+      "(حیوان) نشستن، (مرغ) روی تخم خوابیدن"
     ],
     "en": [
-      "to sit",
-      "to be seated",
-      "to fit (clothes)"
+      "to sit, to be seated",
+      "(an etw.) to be working on",
+      "(animals) to sit, to perch; (hen) to brood"
     ]
   },
   "niveau": "A1",
@@ -19,7 +21,11 @@
     "Alltag"
   ],
   "ipa": "ˈzɪt͡sn̩",
-  "anmerkung": "In Süddeutschland und Österreich Perfekt meist mit «sein» (ich bin gesessen). Bewegung: «sich setzen».",
+  "anmerkung": "In Süddeutschland und Österreich Perfekt meist mit «sein» (ich bin gesessen). Bewegung: «sich setzen». Schweizerisch auch = sich setzen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -38,7 +44,35 @@
       }
     }
   ],
-  "synonyme": [],
+  "weitere_beispiele": [
+    {
+      "satz": "Er sitzt den ganzen Tag am Computer.",
+      "uebersetzung": {
+        "fa": "او تمام روز پشت کامپیوتر می‌نشیند.",
+        "en": "He sits at the computer all day."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "در شمال آلمان: hat gesessen؛ در جنوب و اتریش: ist gesessen.",
+        "en": "In northern Germany: hat gesessen; in the south and Austria: ist gesessen."
+      },
+      "quelle": "unregelm_verben",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "hocken",
+      "uebersetzung": {
+        "fa": "چمباتمه زدن، (محاوره) نشستن",
+        "en": "to squat, to sit"
+      }
+    }
+  ],
   "antonyme": [
     {
       "wort": "stehen",
@@ -64,7 +98,10 @@
         "uebersetzung": {
           "fa": "گربه روی مبل نشسته است.",
           "en": "The cat is sitting on the sofa."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wem",
+        "register": "neutral"
       },
       {
         "muster": "an + Dat sitzen",
@@ -73,7 +110,10 @@
         "uebersetzung": {
           "fa": "الان مشغول تحقیق درسی‌ام هستم.",
           "en": "I'm working on my essay right now."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "umgangssprachlich"
       }
     ],
     "stammformen": {
@@ -121,60 +161,64 @@
       }
     },
     "partizip1": "sitzend",
-    "nominalisierung": null
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "i-a-e",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
     "grundwort": null,
     "woerter": [
       {
-        "wort": "setzen",
-        "wortart": "verb",
-        "niveau": "A2",
+        "wort": "das Sofa",
+        "wortart": "nomen",
+        "niveau": "A1",
         "uebersetzung": {
-          "fa": "(sich) نشستن، گذاشتن",
-          "en": "to sit down; to put"
+          "fa": "کاناپه",
+          "en": "sofa"
         },
-        "id_ref": "verb_setzen"
+        "id_ref": "nomen_sofa"
       },
       {
-        "wort": "der Sitz",
+        "wort": "bequem",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "راحت",
+          "en": "comfortable"
+        },
+        "id_ref": "adjektiv_bequem"
+      },
+      {
+        "wort": "der Sitzplatz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جای نشستن",
+          "en": "seat"
+        },
+        "id_ref": "nomen_sitzplatz"
+      },
+      {
+        "wort": "der Hocker",
         "wortart": "nomen",
         "niveau": "B1",
         "uebersetzung": {
-          "fa": "صندلی، جا",
-          "en": "seat"
+          "fa": "چهارپایه (بدون پشتی)",
+          "en": "stool"
         },
-        "id_ref": "nomen_sitz"
+        "id_ref": "nomen_hocker"
       },
       {
-        "wort": "der Stuhl",
-        "wortart": "nomen",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "صندلی",
-          "en": "chair"
-        },
-        "id_ref": "nomen_stuhl"
-      },
-      {
-        "wort": "stehen",
+        "wort": "hocken",
         "wortart": "verb",
-        "niveau": "A1",
+        "niveau": "B2",
         "uebersetzung": {
-          "fa": "ایستادن",
-          "en": "to stand"
+          "fa": "چمباتمه زدن",
+          "en": "to squat"
         },
-        "id_ref": "verb_stehen"
-      },
-      {
-        "wort": "liegen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "دراز کشیدن، قرار داشتن",
-          "en": "to lie"
-        },
-        "id_ref": "verb_liegen"
+        "id_ref": "verb_hocken"
       }
     ]
   },

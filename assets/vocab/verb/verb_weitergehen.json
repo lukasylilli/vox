@@ -2,23 +2,27 @@
   "schema": "3.0",
   "id": "verb_weitergehen",
   "wort": "weitergehen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "به راه ادامه دادن (پیاده)",
-      "ادامه یافتن"
+      "(پیاده) به راه ادامه دادن"
     ],
     "en": [
-      "to walk on",
-      "to go on, to continue"
+      "to walk on, to keep going"
     ]
   },
   "niveau": "A2",
   "themen": [
-    "Alltag"
+    "Alltag",
+    "Verkehr"
   ],
   "ipa": "ˈvaɪ̯tɐˌɡeːən",
-  "anmerkung": "Trennbar (ging weiter, weitergegangen). Unpersönlich: «So kann es nicht weitergehen!»",
+  "anmerkung": "Trennbar (ging weiter, weitergegangen).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
@@ -29,38 +33,24 @@
       }
     },
     {
-      "niveau": "B1",
-      "satz": "Nach der Pause geht der Unterricht weiter, damit wir das Kapitel heute schaffen.",
+      "niveau": "B2",
+      "satz": "Als es anfing zu regnen, blieben wir kurz unter einem Baum stehen und gingen dann weiter.",
       "uebersetzung": {
-        "fa": "بعد از زنگ تفریح کلاس ادامه پیدا می‌کند تا امروز فصل را تمام کنیم.",
-        "en": "After the break the lesson continues so that we finish the chapter today."
+        "fa": "وقتی باران گرفت، کمی زیر درختی ایستادیم و بعد به راهمان ادامه دادیم.",
+        "en": "When it started to rain, we stopped under a tree for a moment and then walked on."
       }
     }
   ],
   "synonyme": [
     {
-      "wort": "fortfahren",
+      "wort": "weiterlaufen",
       "uebersetzung": {
-        "fa": "ادامه دادن",
-        "en": "to continue"
-      }
-    },
-    {
-      "wort": "andauern",
-      "uebersetzung": {
-        "fa": "ادامه داشتن",
-        "en": "to last"
+        "fa": "به راه رفتن ادامه دادن",
+        "en": "to keep walking"
       }
     }
   ],
   "antonyme": [
-    {
-      "wort": "aufhören",
-      "uebersetzung": {
-        "fa": "تمام شدن",
-        "en": "to stop"
-      }
-    },
     {
       "wort": "stehen bleiben",
       "uebersetzung": {
@@ -80,17 +70,7 @@
     "modalverb": false,
     "hilfsverb": "sein",
     "reflexiv": "nein",
-    "rektion": [
-      {
-        "muster": "mit + Dat weitergehen",
-        "bedeutung": "mit etwas fortfahren (unpersönlich)",
-        "beispiel": "Wie geht es mit dem Projekt weiter?",
-        "uebersetzung": {
-          "fa": "پروژه از اینجا به بعد چطور پیش می‌رود؟",
-          "en": "How will the project continue?"
-        }
-      }
-    ],
+    "rektion": [],
     "stammformen": {
       "infinitiv": "weitergehen",
       "praeteritum": "ging weiter",
@@ -141,60 +121,63 @@
       "praefix": "weiter",
       "grundverb": "gehen",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-i-a",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "gehen",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "gehen",
-        "wortart": "verb",
-        "niveau": "A1",
+        "wort": "der Spaziergang",
+        "wortart": "nomen",
+        "niveau": "A2",
         "uebersetzung": {
-          "fa": "رفتن",
-          "en": "to go"
+          "fa": "پیاده‌روی، گردش",
+          "en": "walk, stroll"
         },
-        "id_ref": "verb_gehen"
+        "id_ref": "nomen_spaziergang"
       },
       {
-        "wort": "aufhören",
+        "wort": "anhalten",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "تمام شدن، دست کشیدن",
+          "fa": "متوقف کردن، ایستادن",
           "en": "to stop"
         },
-        "id_ref": "verb_aufhoeren"
+        "id_ref": "verb_anhalten"
       },
       {
-        "wort": "weitermachen",
+        "wort": "vorbeigehen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "ادامه دادن",
-          "en": "to carry on"
+          "fa": "از کنار (چیزی) رد شدن",
+          "en": "to walk past"
         },
-        "id_ref": "verb_weitermachen"
+        "id_ref": "verb_vorbeigehen"
       },
       {
-        "wort": "die Fortsetzung",
-        "wortart": "nomen",
-        "niveau": "B2",
-        "uebersetzung": {
-          "fa": "ادامه",
-          "en": "continuation"
-        },
-        "id_ref": "nomen_fortsetzung"
-      },
-      {
-        "wort": "weiter",
-        "wortart": "adverb",
+        "wort": "zurücklaufen",
+        "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "ادامه، بیشتر",
-          "en": "further, on"
+          "fa": "دوان برگشتن، پیاده برگشتن",
+          "en": "to run back"
         },
-        "id_ref": "adverb_weiter"
+        "id_ref": "verb_zuruecklaufen"
+      },
+      {
+        "wort": "weiterlaufen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "به دویدن/راه رفتن ادامه دادن",
+          "en": "to keep running/walking"
+        },
+        "id_ref": "verb_weiterlaufen"
       }
     ]
   },

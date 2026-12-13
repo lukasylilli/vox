@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_zurueckgehen_3",
+  "wort": "zurückgehen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(ugs.) (به وطن یا محل قبلی) برگشتن",
+      "(به شغل یا حوزه‌ی قبلی) برگشتن",
+      "(وسیله یا سفر) راه برگشت را آغاز کردن",
+      "(ملک) به (کسی) برگشتن"
+    ],
+    "en": [
+      "(coll.) to move back (home)",
+      "(to a former job) to go back",
+      "(a bus, a trip) to head back",
+      "(property) to revert to"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Reisen",
+    "Wohnen",
+    "Arbeit"
+  ],
+  "ipa": "t͡suˈʁʏkˌɡeːən",
+  "anmerkung": "«in die Heimat zurückgehen» umgangssprachlich. Unpersönlich: «Danach geht es ins Hotel zurück.»",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Unser Bus geht um elf Uhr zurück.",
+      "uebersetzung": {
+        "fa": "اتوبوس ما ساعت یازده برمی‌گردد.",
+        "en": "Our bus goes back at eleven."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach dem Studium in Wien ist sie wieder in ihre Heimatstadt zurückgegangen, weil ihre Familie dort lebt.",
+      "uebersetzung": {
+        "fa": "بعد از تحصیل در وین، دوباره به زادگاهش برگشت، چون خانواده‌اش آنجا زندگی می‌کنند.",
+        "en": "After studying in Vienna she went back to her home town because her family lives there."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "zurückkehren",
+      "uebersetzung": {
+        "fa": "بازگشتن",
+        "en": "to return"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "zurück (برگشت) + gehen (رفتن)",
+    "en": "zurück (back) + gehen (to go)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "an + Akk zurückgehen",
+        "bedeutung": "wieder in jemandes Besitz kommen",
+        "beispiel": "Der Besitz geht an die Familie zurück.",
+        "uebersetzung": {
+          "fa": "ملک به خانواده برمی‌گردد.",
+          "en": "The property reverts to the family."
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wen",
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "zurückgehen",
+      "praeteritum": "ging zurück",
+      "partizip2": "zurückgegangen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gehe zurück",
+        "du": "gehst zurück",
+        "er_sie_es": "geht zurück",
+        "wir": "gehen zurück",
+        "ihr": "geht zurück",
+        "sie_Sie": "gehen zurück"
+      },
+      "praeteritum": {
+        "ich": "ging zurück",
+        "du": "gingst zurück",
+        "er_sie_es": "ging zurück",
+        "wir": "gingen zurück",
+        "ihr": "gingt zurück",
+        "sie_Sie": "gingen zurück"
+      },
+      "konjunktiv1": {
+        "ich": "gehe zurück",
+        "du": "gehest zurück",
+        "er_sie_es": "gehe zurück",
+        "wir": "gehen zurück",
+        "ihr": "gehet zurück",
+        "sie_Sie": "gehen zurück"
+      },
+      "konjunktiv2": {
+        "ich": "ginge zurück",
+        "du": "gingest zurück",
+        "er_sie_es": "ginge zurück",
+        "wir": "gingen zurück",
+        "ihr": "ginget zurück",
+        "sie_Sie": "gingen zurück"
+      },
+      "imperativ": {
+        "du": null,
+        "ihr": null,
+        "Sie": null
+      }
+    },
+    "partizip1": "zurückgehend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "zurück",
+      "grundverb": "gehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-i-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Heimat",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وطن، زادگاه",
+          "en": "home, homeland"
+        },
+        "id_ref": "nomen_heimat"
+      },
+      {
+        "wort": "heimgehen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "به خانه رفتن",
+          "en": "to go home"
+        },
+        "id_ref": "verb_heimgehen"
+      },
+      {
+        "wort": "zurückfahren",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "(با وسیله) برگشتن",
+          "en": "to drive back"
+        },
+        "id_ref": "verb_zurueckfahren"
+      },
+      {
+        "wort": "der Wohnsitz",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "محل اقامت",
+          "en": "place of residence"
+        },
+        "id_ref": "nomen_wohnsitz"
+      },
+      {
+        "wort": "stammen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اهل جایی بودن",
+          "en": "to come from"
+        },
+        "id_ref": "verb_stammen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -2,31 +2,34 @@
   "schema": "3.0",
   "id": "verb_auskommen",
   "wort": "auskommen",
+  "homograph": null,
   "wortart": "verb",
   "uebersetzung": {
     "fa": [
-      "(با کسی) کنار آمدن",
-      "(با چیزی) سر کردن، گذران کردن"
+      "(mit etwas auskommen) با (مقداری پول یا چیزی) سر کردن، (چیزی) کفایت کردن"
     ],
     "en": [
-      "to get on (with)",
-      "to manage (with/without)"
+      "(mit etw.) to manage on, to make do with"
     ]
   },
   "niveau": "B1",
   "themen": [
-    "Beziehungen",
-    "Geld"
+    "Geld",
+    "Alltag"
   ],
   "ipa": "ˈaʊ̯sˌkɔmən",
   "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
   "beispiele": [
     {
       "niveau": "A2",
-      "satz": "Ich komme gut mit meiner Schwester aus.",
+      "satz": "Mit dem Geld kommen wir aus.",
       "uebersetzung": {
-        "fa": "با خواهرم خوب کنار می‌آیم.",
-        "en": "I get on well with my sister."
+        "fa": "با این پول سر می‌کنیم.",
+        "en": "We can manage on this money."
       }
     },
     {
@@ -50,29 +53,14 @@
   ],
   "synonyme": [
     {
-      "wort": "sich verstehen",
+      "wort": "reichen",
       "uebersetzung": {
-        "fa": "با هم کنار آمدن",
-        "en": "to get along"
-      }
-    },
-    {
-      "wort": "zurechtkommen",
-      "uebersetzung": {
-        "fa": "از پس برآمدن",
-        "en": "to cope"
+        "fa": "کافی بودن",
+        "en": "to be enough"
       }
     }
   ],
-  "antonyme": [
-    {
-      "wort": "sich streiten",
-      "uebersetzung": {
-        "fa": "دعوا کردن",
-        "en": "to quarrel"
-      }
-    }
-  ],
+  "antonyme": [],
   "komposita": [],
   "etymologie": {
     "fa": "aus- (پیشوند) + kommen (آمدن)",
@@ -86,22 +74,16 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "mit jemandem auskommen (mit + Dat)",
-        "bedeutung": "sich mit jemandem vertragen",
-        "beispiel": "Er kommt mit seinem Chef nicht aus.",
+        "muster": "mit + Dat auskommen",
+        "bedeutung": "mit einer Menge genügend haben",
+        "beispiel": "Er kommt mit seinem Gehalt kaum aus.",
         "uebersetzung": {
-          "fa": "او با رئیسش کنار نمی‌آید.",
-          "en": "He doesn't get on with his boss."
-        }
-      },
-      {
-        "muster": "mit etwas / ohne etwas auskommen (mit + Dat / ohne + Akk)",
-        "bedeutung": "mit einer Menge genügend haben / auf etwas verzichten können",
-        "beispiel": "Ohne Auto kommen wir in der Stadt gut aus.",
-        "uebersetzung": {
-          "fa": "در شهر بدون ماشین خوب سر می‌کنیم.",
-          "en": "We manage fine without a car in the city."
-        }
+          "fa": "او به زحمت با حقوقش سر می‌کند.",
+          "en": "He can barely get by on his salary."
+        },
+        "frage_sache": "womit",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -143,9 +125,9 @@
         "sie_Sie": "kämen aus"
       },
       "imperativ": {
-        "du": "Komm aus!",
-        "ihr": "Kommt aus!",
-        "Sie": "Kommen Sie aus!"
+        "du": null,
+        "ihr": null,
+        "Sie": null
       }
     },
     "partizip1": "auskommend",
@@ -154,60 +136,63 @@
       "praefix": "aus",
       "grundverb": "kommen",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "o-a-o",
+    "reflexivpronomen_kasus": null
   },
   "wortnetz": {
-    "grundwort": "kommen",
+    "grundwort": null,
     "woerter": [
       {
-        "wort": "kommen",
-        "wortart": "verb",
-        "niveau": "A1",
-        "uebersetzung": {
-          "fa": "آمدن",
-          "en": "to come"
-        },
-        "id_ref": "verb_kommen"
-      },
-      {
-        "wort": "zurechtkommen",
-        "wortart": "verb",
-        "niveau": "B1",
-        "uebersetzung": {
-          "fa": "از پس برآمدن",
-          "en": "to cope"
-        },
-        "id_ref": "verb_zurechtkommen"
-      },
-      {
-        "wort": "verstehen",
+        "wort": "sparen",
         "wortart": "verb",
         "niveau": "A2",
         "uebersetzung": {
-          "fa": "کنار آمدن",
-          "en": "to get along"
+          "fa": "پس‌انداز کردن",
+          "en": "to save"
         },
-        "id_ref": "verb_verstehen"
+        "id_ref": "verb_sparen"
       },
       {
-        "wort": "das Geld",
-        "wortart": "nomen",
-        "niveau": "A1",
+        "wort": "knapp",
+        "wortart": "adjektiv",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "پول",
-          "en": "money"
+          "fa": "کم، اندک",
+          "en": "scarce, scant"
         },
-        "id_ref": "nomen_geld"
+        "id_ref": "adjektiv_knapp"
       },
       {
-        "wort": "das Auskommen",
+        "wort": "das Einkommen",
         "wortart": "nomen",
-        "niveau": "C1",
+        "niveau": "B1",
         "uebersetzung": {
-          "fa": "درآمد کافی برای زندگی",
-          "en": "livelihood"
+          "fa": "درآمد",
+          "en": "income"
         },
-        "id_ref": "nomen_auskommen"
+        "id_ref": "nomen_einkommen"
+      },
+      {
+        "wort": "sparsam",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "صرفه‌جو",
+          "en": "thrifty"
+        },
+        "id_ref": "adjektiv_sparsam"
+      },
+      {
+        "wort": "das Budget",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "بودجه",
+          "en": "budget"
+        },
+        "id_ref": "nomen_budget"
       }
     ]
   },
