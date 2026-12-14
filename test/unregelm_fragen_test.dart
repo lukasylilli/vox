@@ -268,4 +268,82 @@ void main() {
     }
     expect(ablaut, greaterThan(120));
   });
+
+  // Lukas 2026-12-09 (آموزش ویژه, Deck ⑥ (ه)): zwei Lektionen oben in der
+  // Grammatik; Mini-Quiz = Lautgruppe der Deck-Karte (die Karte gilt).
+  test('آموزش ویژه: zwei Lektionen, Mini-Quiz stimmt mit den Karten', () {
+    final g =
+        jsonDecode(
+              File('assets/data/unregelm_verb_grammar.json').readAsStringSync(),
+            )
+            as Map<String, dynamic>;
+    final l = (g['spezial_lektionen'] as List).cast<Map<String, dynamic>>();
+    expect([for (final x in l) x['section_id']], [
+      'spezial_ablaut',
+      'spezial_perfekt_sein',
+    ]);
+    for (final x in l) {
+      for (final f in ['title', 'explanation', 'important_note']) {
+        expect(x['${f}_fa'], isNotEmpty, reason: '${x['section_id']} $f');
+        expect(x['${f}_en'], isNotEmpty, reason: '${x['section_id']} $f');
+      }
+    }
+    final pfad = <String, String>{
+      for (final f in Directory('assets/vocab')
+          .listSync(recursive: true)
+          .whereType<File>()
+          .where((f) => f.path.endsWith('.json')))
+        f.uri.pathSegments.last.replaceAll('.json', ''): f.path,
+    };
+    final deck =
+        (jsonDecode(
+                  File('assets/data/unregelm_verb_data.json').readAsStringSync(),
+                )
+                as List)
+            .cast<Map<String, dynamic>>();
+    final gruppe = <String, String?>{};
+    for (final z in deck) {
+      final k =
+          jsonDecode(File(pfad[z['karte']]!).readAsStringSync())
+              as Map<String, dynamic>;
+      final d = k['details'] as Map;
+      gruppe['${k['wort']}'] = d['verbklasse'] == 'stark'
+          ? d['ablaut'] as String?
+          : null;
+    }
+    final quiz = (l.first['quiz'] as List).cast<Map<String, dynamic>>();
+    expect(quiz.length, greaterThanOrEqualTo(8));
+    for (final q in quiz) {
+      expect(gruppe[q['de']], isNotNull, reason: q['de']);
+      expect(q['antwort'], gruppe[q['de']], reason: q['de']);
+      final o = (q['optionen'] as List).cast<String>();
+      expect(o.toSet().length, 4, reason: q['de']);
+      expect(o, contains(q['antwort']), reason: q['de']);
+      for (final x in o) {
+        expect(unregelmAblautGruppen, contains(x), reason: '${q['de']} $x');
+      }
+      expect(q['fa'], isNotEmpty);
+      expect(q['en'], isNotEmpty);
+    }
+  });
+
+  test('Etikett = Lautgruppe der Karte, nur starke Verben', () {
+    Map<String, dynamic> e(String? klasse, String? ablaut) => {
+      'unregelm': {
+        'infinitiv': 'x',
+        'du': 'x',
+        'er': 'x',
+        'praeteritum': ['x'],
+        'partizip2': 'x',
+        'hilfs': 'hat',
+        'klasse': ?klasse,
+        'ablaut': ?ablaut,
+      },
+    };
+    expect(unregelmAblautEtikett(e('stark', 'o-a-o')), 'o-a-o');
+    expect(unregelmAblautEtikett(e('gemischt', 'e-a-a')), isNull);
+    expect(unregelmAblautEtikett(e('stark', null)), isNull);
+    expect(unregelmAblautEtikett(e('stark', 'mixed')), isNull);
+    expect(unregelmAblautEtikett(const {}), isNull);
+  });
 }

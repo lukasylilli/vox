@@ -13,19 +13,13 @@ import '../models/unregelm_verb.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../auswendiglernen/widgets/deck_karten_liste.dart';
 import '../../leitner/data/standard_decks.dart' show standardDeckPraefix;
+import '../../leitner/data/unregelm_fragen.dart' show unregelmAblautEtikett;
+import '../../vokabular/controllers/vokabular_controller.dart'
+    show vokabIndexByIdProvider;
 import '../../leitner/screens/uebung_sitzung_screen.dart';
 
 /// Buch-Deck dieses Auswendiglernen-Decks im Leitner (Prinzip 8).
 const unregelmBuchDeck = '${standardDeckPraefix}buch:unregelmaessige_verben';
-
-/// Etikett unter der Karte: das Ablaut-Muster (z. B. «i-a-u»), nur wenn
-/// es eines ist — «mixed», «dental», «modal» o. Ä. ⇒ kein Etikett.
-String? _ablautEtikett(String muster) {
-  final m = muster.trim();
-  return RegExp(r'^[a-zäöü]{1,3}(-[a-zäöü]{1,3}){2,3}$').hasMatch(m)
-      ? m
-      : null;
-}
 
 class UnregelmListScreen extends ConsumerStatefulWidget {
   const UnregelmListScreen({super.key});
@@ -214,9 +208,11 @@ class _UnregelmListScreenState extends ConsumerState<UnregelmListScreen> {
 
                 // Prinzip 9 (wie Deck ③–⑤, Lukas 2026-12-13: «in zwei
                 // Orten — Wortschatz und Auswendiglernen»): Zeilen wie in
-                // «Alle Wörter» = die Karten der Deck-Bedeutung; darunter
-                // als Etikett das Ablaut-Muster (nur wenn eindeutig — Regel
-                // 3: lieber kein Etikett als ein falsches).
+                // «Alle Wörter» = die Karten der Deck-Bedeutung. Etikett =
+                // Lautgruppe der KARTE (wie die Übung unregelm_ablaut; nur
+                // starke Verben — Regel 3: lieber keins als ein falsches).
+                final byId = ref.watch(vokabIndexByIdProvider).valueOrNull ??
+                    const <String, Map<String, dynamic>>{};
                 return DeckKartenListe(
                   kartenIds: [
                     for (final v in list)
@@ -225,9 +221,25 @@ class _UnregelmListScreenState extends ConsumerState<UnregelmListScreen> {
                   etiketten: {
                     for (final v in list)
                       if (v.karte case final k?)
-                        if (_ablautEtikett(v.ablautPattern) case final a?)
-                          k: a,
+                        if (byId[k] case final e?)
+                          if (unregelmAblautEtikett(e) case final a?) k: a,
                   },
+                  // آموزش ویژه (Lukas 2026-12-09, Deck ⑥ (ه)) ⇒ Grammatik.
+                  kopf: Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 4, 12, 8),
+                    child: Card(
+                      key: const ValueKey('unregelm_lehre_kopf'),
+                      margin: EdgeInsets.zero,
+                      child: ListTile(
+                        leading: const Icon(Icons.star_rounded),
+                        title:
+                            Text(AppL10n.t(context, 'unregelm_lehre_kopf')),
+                        trailing: const Icon(Icons.chevron_right_rounded),
+                        onTap: () =>
+                            context.push(AppRoutes.unregelVerbenGrammar),
+                      ),
+                    ),
+                  ),
                 );
               },
             ),

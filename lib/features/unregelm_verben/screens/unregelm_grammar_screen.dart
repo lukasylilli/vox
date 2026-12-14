@@ -21,11 +21,18 @@ class UnregelmGrammarScreen extends ConsumerWidget {
         data   : (grammar) {
           final sections =
               (grammar['sections'] as List<dynamic>).cast<Map<String, dynamic>>();
+          // آموزش ویژه (Lukas 2026-12-09, Deck ⑥ (ه)) — ganz oben.
+          final lektionen = ((grammar['spezial_lektionen'] as List?) ?? const [])
+              .cast<Map<String, dynamic>>();
+          final teile = <Widget>[
+            for (final l in lektionen) _SpezialLektion(l),
+            for (final s in sections) _Section(section: s),
+          ];
           return ListView.separated(
             padding         : const EdgeInsets.fromLTRB(16, 16, 16, 48),
-            itemCount       : sections.length,
+            itemCount       : teile.length,
             separatorBuilder: (_, _) => const SizedBox(height: 20),
-            itemBuilder     : (ctx, i) => _Section(section: sections[i]),
+            itemBuilder     : (ctx, i) => teile[i],
           );
         },
       ),
@@ -62,7 +69,7 @@ class _Section extends StatelessWidget {
 // ─── shared helpers ───────────────────────────────────────────────────────────
 
 class _GrammarCard extends StatelessWidget {
-  const _GrammarCard({required this.child, this.padding});
+  const _GrammarCard({super.key, required this.child, this.padding});
   final Widget  child;
   final EdgeInsets? padding;
 
@@ -1134,6 +1141,155 @@ class _Tips extends StatelessWidget {
           );
         }),
       ],
+    );
+  }
+}
+
+// ─── آموزش ویژه (Deck ⑥ (ه)) ──────────────────────────────────────────────────
+
+/// Eine Spezial-Lektion: Erklärung, Beispiele, Hinweis, optional Mini-Quiz.
+class _SpezialLektion extends StatelessWidget {
+  const _SpezialLektion(this.l);
+  final Map<String, dynamic> l;
+
+  @override
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    final fa = AppL10n.isFa(context);
+    final beispiele = ((l['examples'] as List?) ?? const [])
+        .cast<Map<String, dynamic>>();
+    final hinweis = AppL10n.loc(context, l, 'important_note');
+    return _GrammarCard(
+      key: ValueKey(l['section_id']),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(children: [
+            Icon(Icons.star_rounded, color: cs.primary, size: 20),
+            const SizedBox(width: 6),
+            Expanded(child: _SectionTitle(AppL10n.loc(context, l, 'title'))),
+          ]),
+          Text(AppL10n.loc(context, l, 'explanation'),
+              style: Theme.of(context)
+                  .textTheme
+                  .bodyMedium
+                  ?.copyWith(height: 1.8)),
+          if (beispiele.isNotEmpty) const SizedBox(height: 10),
+          for (final b in beispiele)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  DeutschText('${b['de']}',
+                      style: const TextStyle(fontWeight: FontWeight.w600)),
+                  Text('${fa ? b['fa'] : (b['en'] ?? b['fa'])}',
+                      style: TextStyle(
+                          fontSize: 12, color: cs.onSurfaceVariant)),
+                ],
+              ),
+            ),
+          if (hinweis.isNotEmpty)
+            Container(
+              width: double.infinity,
+              margin: const EdgeInsets.only(top: 4),
+              padding: const EdgeInsets.all(10),
+              decoration: BoxDecoration(
+                color: cs.tertiaryContainer.withValues(alpha: 0.5),
+                borderRadius: BorderRadius.circular(8),
+              ),
+              child: Text(hinweis,
+                  style: const TextStyle(fontSize: 13, height: 1.7)),
+            ),
+          if (l['quiz'] is List) ...[
+            const SizedBox(height: 14),
+            _LautQuiz((l['quiz'] as List).cast<Map<String, dynamic>>()),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+/// «Welche Lautgruppe?» — je Verb vier Knöpfe aus den Daten; nach der
+/// Antwort ✓/✗ und die Stammformen. Kein Fortschritt (dafür gibt es die
+/// Übung unregelm_ablaut im Leitner).
+class _LautQuiz extends StatefulWidget {
+  const _LautQuiz(this.fragen);
+  final List<Map<String, dynamic>> fragen;
+
+  @override
+  State<_LautQuiz> createState() => _LautQuizState();
+}
+
+class _LautQuizState extends State<_LautQuiz> {
+  final _antwort = <int, String>{};
+
+  @override
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    final richtig = [
+      for (final e in _antwort.entries)
+        if (widget.fragen[e.key]['antwort'] == e.value) e.key,
+    ].length;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(AppL10n.t(context, 'unregelm_quiz_titel'),
+            style: Theme.of(context)
+                .textTheme
+                .titleSmall
+                ?.copyWith(fontWeight: FontWeight.w700)),
+        const SizedBox(height: 6),
+        for (var i = 0; i < widget.fragen.length; i++)
+          _frage(context, cs, i, widget.fragen[i]),
+        if (_antwort.length == widget.fragen.length)
+          Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Text(
+              AppL10n.t(context, 'trenn_quiz_ergebnis')
+                  .replaceAll('{n}', '$richtig')
+                  .replaceAll('{m}', '${widget.fragen.length}'),
+              key: const ValueKey('unregelm_quiz_ergebnis'),
+              style: TextStyle(fontWeight: FontWeight.w700, color: cs.primary),
+            ),
+          ),
+      ],
+    );
+  }
+
+  Widget _frage(BuildContext context, ColorScheme cs, int i,
+      Map<String, dynamic> f) {
+    final gewaehlt = _antwort[i];
+    final ok = gewaehlt == f['antwort'];
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          DeutschText('${f['de']}',
+              style: const TextStyle(fontWeight: FontWeight.w600)),
+          const SizedBox(height: 4),
+          Wrap(spacing: 6, runSpacing: 4, children: [
+            for (final o in (f['optionen'] as List).cast<String>())
+              ChoiceChip(
+                key: ValueKey('unregelm_quiz_${i}_$o'),
+                label: DeutschText(ganzeZeile: false, o),
+                selected: gewaehlt == o,
+                onSelected: gewaehlt != null
+                    ? null
+                    : (_) => setState(() => _antwort[i] = o),
+              ),
+          ]),
+          if (gewaehlt != null)
+            Text(
+                '${ok ? '✓' : '✗'} ${AppL10n.isFa(context) ? f['fa'] : (f['en'] ?? f['fa'])}',
+                style: TextStyle(
+                    fontSize: 12,
+                    height: 1.6,
+                    color: ok ? cs.primary : cs.error)),
+        ],
+      ),
     );
   }
 }

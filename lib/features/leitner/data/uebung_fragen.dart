@@ -55,7 +55,8 @@ export 'unregelm_fragen.dart'
         uebungUnregelmPraesens,
         uebungUnregelmAblaut,
         uebungUnregelmSatz,
-        unregelmAblautGruppen;
+        unregelmAblautGruppen,
+        unregelmAblautEtikett;
 
 const uebungPraeposition = 'praep_praeposition';
 const uebungKasus = 'praep_kasus';

@@ -99,6 +99,20 @@ _U? _u(Map<String, dynamic> e) {
   );
 }
 
+/// Lautgruppe einer Deck-⑥-Karte (Index-Eintrag), z. B. «ei-ie-ie» — nur
+/// starke Verben mit eindeutigem Muster, sonst null (Regel 3). Eine Quelle
+/// für die Übung unregelm_ablaut und das Etikett in der Deck-Liste
+/// (Lukas 2026-12-14, (ه)): die Karte gilt, nicht `ablaut_pattern` der
+/// alten Deck-Daten.
+String? unregelmAblautEtikett(Map<String, dynamic> e) {
+  final u = _u(e);
+  if (u == null || u.klasse != 'stark') return null;
+  final a = u.ablaut;
+  return a != null && RegExp(r'^[a-zäöü]+-[a-zäöü]+-[a-zäöü]+$').hasMatch(a)
+      ? a
+      : null;
+}
+
 Map<String, String>? _formen3(Map<String, dynamic> e) {
   final f = e['formen3'];
   if (f is! Map) return null;
@@ -211,10 +225,7 @@ bool unregelmUebungPasst(
       !u.sich && !_verraten('${u.hilfs} ${u.partizip2}', u.infinitiv),
     uebungUnregelmHilfsverb => true,
     uebungUnregelmPraesens => !u.sich,
-    uebungUnregelmAblaut =>
-      u.klasse == 'stark' &&
-          u.ablaut != null &&
-          RegExp(r'^[a-zäöü]+-[a-zäöü]+-[a-zäöü]+$').hasMatch(u.ablaut!),
+    uebungUnregelmAblaut => unregelmAblautEtikett(e) != null,
     uebungUnregelmSatz => _satzLuecken(e, byId).isNotEmpty,
     _ => false,
   };
