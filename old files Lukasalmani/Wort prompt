@@ -362,6 +362,16 @@ TEIL 0 — GLOBALE REGELN
     (Modalverben, sitzen, liegen, stehen, hängen, sich befinden, scheinen).
     "kasus_rollen" wie oben; ohne Objekt die Zeitangabe im Akkusativ
     («letzte Woche», «den ganzen Tag»).
+    SATZKARTE Deck ⑦ Modalverben (Lukas 2026-12-14): genauso, id =
+    "zusammenfassung_<Verb>_modal_<n>" (möchten ⇒ «moechten»), "details":
+    { "deck": "modalverben", "karten": [Feld "karte" der Deck-Zeile],
+    "satz", "kasus_rollen" }; "wort" = Infinitiv der Deck-Zeile. Etwa 3
+    kurze Sätze je Zeile in der Deck-Bedeutung, gemischt: Präsens,
+    Präteritum, Perfekt mit Ersatzinfinitiv («Wir haben den Film nicht
+    sehen können.»), höfliches Konjunktiv II («Könnten Sie …?») bzw.
+    Ratschlag («Sie sollten …»), «nicht müssen» (= nicht nötig); über das
+    Deck alle Personalpronomen. möchten: Vergangenheit mit «wollte».
+    "kasus_rollen" wie oben.
 30. KASUSKARTE (Entscheidung Lukas 2026-12-07, Deck ③): Ein Verb aus dem
     Deck «Dativ und Akkusativ Verben» bekommt
     "kasus_karte": { "typ": "dativ" | "akkusativ" | "dativ_akkusativ",
