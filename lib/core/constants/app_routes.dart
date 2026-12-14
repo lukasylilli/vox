@@ -182,7 +182,6 @@ class AppRoutes {
   static const modalverben        = '/modalverben';
   static const modalverbenGrammar = '/modalverben/grammar';
 
-  static String modalverbenDetail(String id) => '/modalverben/$id';
 
   // Grammatik — eigenständige Themen (generisch, siehe grammar_topic.dart)
   static String grammatikThema(String topicId) => '/grammatik/thema/$topicId';

@@ -16,7 +16,8 @@
 //          Regel: [uebungenImmerSchreiben].
 //          Schreiben wird GENAU verglichen (Entscheidung 5).
 //          Deck ③: kasus_fragen.dart · Deck ④: reflexiv_fragen.dart ·
-//          Deck ⑤: trennbar_fragen.dart · Deck ⑥: unregelm_fragen.dart.
+//          Deck ⑤: trennbar_fragen.dart · Deck ⑥: unregelm_fragen.dart ·
+//          Deck ⑦: modal_fragen.dart.
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
@@ -24,6 +25,7 @@ import '../../vokabular/data/wort_familie.dart' show wortartReihe;
 import 'kasus_fragen.dart';
 import 'reflexiv_fragen.dart';
 import 'trennbar_fragen.dart';
+import 'modal_fragen.dart';
 import 'unregelm_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
@@ -46,6 +48,15 @@ export 'trennbar_fragen.dart'
         uebungTrennStammformen,
         trennJa,
         trennNein;
+export 'modal_fragen.dart'
+    show
+        uebungenModal,
+        uebungModalWahl,
+        uebungModalKonjugation,
+        uebungModalBedeutung,
+        uebungModalStellung,
+        uebungModalPerfekt,
+        uebungModalHoeflich;
 export 'unregelm_fragen.dart'
     show
         uebungenUnregelm,
@@ -87,6 +98,10 @@ const uebungenImmerSchreiben = {
   uebungUnregelmInfinitiv,
   uebungUnregelmPraesens,
   uebungUnregelmSatz,
+  // Deck ⑦ (Lukas 2026-12-14, Plan ۴ی): Formen werden getippt.
+  uebungModalKonjugation,
+  uebungModalPerfekt,
+  uebungModalHoeflich,
 };
 
 /// Die neuen Übungen in Anzeigereihenfolge.
@@ -117,6 +132,12 @@ const uebungenNeu = [
   uebungUnregelmPraesens,
   uebungUnregelmAblaut,
   uebungUnregelmSatz,
+  uebungModalWahl,
+  uebungModalKonjugation,
+  uebungModalBedeutung,
+  uebungModalStellung,
+  uebungModalPerfekt,
+  uebungModalHoeflich,
 ];
 
 /// Häufige feste Präpositionen — Ablenker für die Auswahl.
@@ -249,6 +270,9 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   if (uebungenUnregelm.contains(uebung)) {
     return unregelmUebungPasst(uebung, e, byId);
   }
+  if (uebungenModal.contains(uebung)) {
+    return modalUebungPasst(uebung, e, byId);
+  }
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -294,6 +318,10 @@ UebungFrage? uebungFrage(
   }
   if (uebungenUnregelm.contains(uebung)) {
     return unregelmUebungFrage(uebung, e, byId,
+        schreiben: schreiben, zufall: r);
+  }
+  if (uebungenModal.contains(uebung)) {
+    return modalUebungFrage(uebung, e, byId,
         schreiben: schreiben, zufall: r);
   }
   final pk = _pk(e)!;

@@ -90,8 +90,6 @@ import '../../features/redemittel/screens/redemittel_1010_quiz_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_grammar_screen.dart';
 import '../../features/redemittel/screens/redemittel_exam_list_screen.dart';
 import '../../features/modalverben/screens/modalverben_list_screen.dart';
-import '../../features/modalverben/screens/modalverben_detail_screen.dart';
-import '../../features/modalverben/models/modal_verb.dart';
 import '../../features/grammatik/screens/grammar_topic_screen.dart';
 import '../../features/vokabular/screens/wort_seite_screen.dart';
 import '../../features/redemittel/models/redemittel_item.dart';
@@ -796,14 +794,8 @@ final appRouter = GoRouter(
           builder: (ctx, _) =>
               const GrammarTopicScreen(topicId: 'modalverben'),
         ),
-        GoRoute(
-          path   : ':verbId',
-          builder: (ctx, state) {
-            final id   = state.pathParameters['verbId']!;
-            final verb = state.extra as ModalVerb?;
-            return ModalverbenDetailScreen(verbId: id, verb: verb);
-          },
-        ),
+        // Lukas 2026-12-14 (Deck ⑦, ۴ی): die alte Detailseite ist ersetzt
+        // durch die Wortkarte (Prinzip 9).
       ],
     ),
 

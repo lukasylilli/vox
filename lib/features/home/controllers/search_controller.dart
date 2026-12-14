@@ -227,12 +227,14 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
       ]);
   await wenn(SuchBereich.modalverben, () async => [
         for (final v in await ref.watch(modalVerbenProvider.future))
+          if (v.karte case final karte?)
           SuchEintrag(
             bereich: SuchBereich.modalverben,
             titel: v.infinitive,
             fa: v.meaningFa,
             en: v.meaningEn,
-            route: AppRoutes.modalverbenDetail(v.id),
+            // Prinzip 9: die Deck-Zeile IST die Wortkarte (Deck ⑦, ۴ی).
+            route: AppRoutes.vokabularWort(karte),
             formen: [
               ...v.praesens.values,
               ...v.praeteritum.values,

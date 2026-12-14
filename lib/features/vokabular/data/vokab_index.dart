@@ -162,6 +162,10 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
     // unregelmäßigen Verben (unregelm_fragen.dart) — nur auf der Karte der
     // Deck-Bedeutung (trägt den Deck-Satz, quelle «unregelm_verben»).
     'unregelm': ?vokabUnregelmEintrag(karte),
+    // Deck ⑦ (Lukas 2026-12-14, ۴ی): Konjugationstabellen für die sechs
+    // Übungen der Modalverben (modal_fragen.dart) — nur auf den Karten der
+    // Deck-Zeilen (tragen den Deck-Hinweis, quelle «modalverben»).
+    'modal': ?vokabModalEintrag(karte),
     // Die drei Stammformen: Deck ③ (kasus_karte), Deck ④ («wäscht sich ·
     // wusch sich · hat sich gewaschen» — die Übung setzt «sich» selbst
     // ein, reflexiv_fragen.dart) und Deck ⑤ (Verben mit Vorsilbe).
@@ -659,6 +663,38 @@ Map<String, dynamic>? vokabUnregelmEintrag(Map<String, dynamic> karte) {
     if (d['reflexiv'] == 'obligatorisch') 'sich': true,
   };
 }
+
+/// Deck ⑦ (۴ی): Infinitiv + Präsens, Präteritum, Konjunktiv II (je sechs
+/// Personen) eines Modalverbs — für modal_konjugation, modal_wahl,
+/// modal_bedeutung, modal_hoeflich (modal_fragen.dart). Nur Karten einer
+/// Deck-Zeile (Deck-Hinweis mit quelle «modalverben») mit `modalverb` und
+/// vollständigen Tabellen; sonst null (Regel 3).
+Map<String, dynamic>? vokabModalEintrag(Map<String, dynamic> karte) {
+  if (karte['wortart'] != 'verb') return null;
+  final deck = ((karte['deck_hinweise'] as List?) ?? const [])
+      .any((h) => h is Map && h['quelle'] == 'modalverben');
+  if (!deck) return null;
+  final d = (karte['details'] as Map?) ?? const {};
+  if (d['modalverb'] != true) return null;
+  final k = (d['konjugation'] as Map?) ?? const {};
+  final aus = <String, dynamic>{'infinitiv': '${karte['wort']}'};
+  for (final zeit in vokabModalZeiten) {
+    final t = k[zeit];
+    if (t is! Map) return null;
+    final tabelle = <String, String>{};
+    for (final p in vokabModalPersonen) {
+      final f = t[p];
+      if (f is! String || f.trim().isEmpty) return null;
+      tabelle[p] = f.trim();
+    }
+    aus[zeit] = tabelle;
+  }
+  return aus;
+}
+
+/// Zeiten und Personen der Modal-Tabellen (Reihenfolge wie auf der Karte).
+const vokabModalZeiten = ['praesens', 'praeteritum', 'konjunktiv2'];
+const vokabModalPersonen = ['ich', 'du', 'er_sie_es', 'wir', 'ihr', 'sie_Sie'];
 
 /// Wechselvorsilben (Regel 31): je nach Bedeutung trennbar oder untrennbar.
 const vokabWechselvorsilben = [

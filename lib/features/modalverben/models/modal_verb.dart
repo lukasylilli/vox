@@ -42,6 +42,7 @@ class ModalVerb {
     required this.examples,
     required this.noteFa,
     required this.noteEn,
+    this.karte,
   });
 
   factory ModalVerb.fromJson(Map<String, dynamic> j) => ModalVerb(
@@ -62,6 +63,7 @@ class ModalVerb {
             .toList(),
         noteFa         : j['note_fa'] as String? ?? '',
         noteEn         : j['note_en'] as String? ?? '',
+        karte          : j['karte'] as String?,
       );
 
   final String              id;
@@ -79,6 +81,11 @@ class ModalVerb {
   final List<ModalVerbExample> examples;
   final String              noteFa;
   final String              noteEn;
+
+  /// Prompt-Karte der Deck-Bedeutung (wie Deck ③–⑥): diese Karte zeigt die
+  /// Deck-Liste in Auswendiglernen; sie steht im Buch «Modalverben»
+  /// (Wortschatz-Filter + Leitner). möchten ⇒ verb_moegen_2.
+  final String?             karte;
 }
 
 // ModalGrammarSection wurde durch das generische GrammarTopicSection ersetzt

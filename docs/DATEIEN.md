@@ -913,17 +913,18 @@ models/
 #### lib/features/modalverben/ [x] ✅ (2026-07-04)
 ```
 screens/
-  modalverben_list_screen.dart    [x]  — deck فلش‌کارتی: ۷ فعل + معنی (locale-aware) + مثال
+  modalverben_list_screen.dart    [x]  — (2026-12-14، deck ⑦ (ج)) `DeckKartenListe` مثل Wortschatz:
+                                         کارت `karte` هر ردیف + کارت‌های جمله (deck «modalverben»)؛
+                                         بالا: تمرین آزاد · گرامر · آزمون درس‌ها (`buch:modalverben`)
                                          route: /modalverben ← Auswendiglernen deck
-  modalverben_detail_screen.dart  [x]  — جدول صرف Präsens/Präteritum + همه زمان‌ها
-                                         (Perfekt، Ersatzinfinitiv، Plusquam، Futur، KII)
-                                         + مثال‌ها با tense badge + نکته — /modalverben/:verbId
+  ~~modalverben_detail_screen.dart~~ حذف شد (2026-12-14، deck ⑦ (ج)، Prinzip 9): جزئیات =
+                                         کارت کلمه (جست‌وجو ⇒ `karte`)؛ تمرین‌ها در `leitner/data/modal_fragen.dart`
   modalverben_grammar_screen.dart [x]  — ۹ بخش A1→C2 با VoxBadge.level + ExpansionTile
                                          route: /modalverben/grammar ← Grammatik home
 controllers/
   modalverben_controller.dart     [x]  — modalVerbenProvider + modalGrammarProvider (JSON)
 models/
-  modal_verb.dart                 [x]  — ModalVerb + ModalVerbExample + ModalGrammarSection
+  modal_verb.dart                 [x]  — ModalVerb (+ `karte` = کارت معنی deck) + ModalVerbExample
 ```
 **Data:** modalverben_data.json (۷ فعل، همه زمان‌ها) + modalverben_grammar.json (۹ بخش A1–C2)
 **⚠️ زبان:** این صفحات locale-aware هستند (fa **یا** en) — الگوی مرجع برای L10n-Audit

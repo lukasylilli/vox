@@ -1,19 +1,25 @@
 // FILE: lib/features/modalverben/screens/modalverben_list_screen.dart
-// PURPOSE: Modalverben-Deck — Flashcard-Liste (7 Verben): Wort, Bedeutung,
-//          Kurzbeispiel. Sprache (FA/EN) folgt der App-Sprache aus Settings.
+// PURPOSE: Deck ⑦ Modalverben in Auswendiglernen (Lukas 2026-12-14, ۴ی):
+//          Zeilen GENAU wie in «Alle Wörter» (Prinzip 9) — je Deck-Zeile
+//          die Karte der Deck-Bedeutung (Feld `karte`), davor ihre
+//          Satzkarten (deck «modalverben»). Oben: freie Übung, Grammatik,
+//          Prüfung nach Lektionen (wie Deck ③–⑥). Antippen ⇒ Wortseite.
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/constants/app_routes.dart';
-import '../../../core/constants/app_sizes.dart';
-import '../../../core/constants/vox_colors.dart';
+import '../../../core/l10n/app_l10n.dart';
+import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_error_widget.dart';
 import '../../../core/widgets/vox_loading_widget.dart';
+import '../../auswendiglernen/widgets/deck_karten_liste.dart';
+import '../../leitner/data/standard_decks.dart' show standardDeckPraefix;
+import '../../leitner/screens/uebung_sitzung_screen.dart';
 import '../controllers/modalverben_controller.dart';
-import '../models/modal_verb.dart';
-import '../../../core/widgets/vox_button.dart';
-import '../../../core/widgets/deutsch_text.dart';
+
+/// Buch-Deck dieses Auswendiglernen-Decks im Leitner (Prinzip 8).
+const modalBuchDeck = '${standardDeckPraefix}buch:modalverben';
 
 class ModalverbenListScreen extends ConsumerWidget {
   const ModalverbenListScreen({super.key});
@@ -26,98 +32,35 @@ class ModalverbenListScreen extends ConsumerWidget {
       appBar: AppBar(
         title: const Text('Modalverben'),
         actions: [
+          // Freie Übung: alle Karten des Buch-Decks, ohne Limit und ohne
+          // Fortschritt (Leitner-Übung: im Leitner).
           VoxIconButton(
-            icon: Icons.account_tree_rounded,
-            tooltip : 'Grammatik',
+            key: const ValueKey('deck_uebungen'),
+            icon: Icons.fitness_center_rounded,
+            tooltip: AppL10n.t(context, 'uebungen_titel'),
+            onPressed: () =>
+                uebungAuswahlZeigen(context, modalBuchDeck, frei: true),
+          ),
+          VoxIconButton(
+            icon: Icons.menu_book_rounded,
+            tooltip: AppL10n.t(context, 'view_grammar'),
             onPressed: () => context.push(AppRoutes.modalverbenGrammar),
+          ),
+          // Prüfung nach Lektionen (wie Deck ①–⑥).
+          VoxIconButton(
+            key: const ValueKey('deck_pruefung'),
+            icon: Icons.assignment_turned_in_rounded,
+            tooltip: AppL10n.t(context, 'lektion_pruefung'),
+            onPressed: () => context.push(AppRoutes.lektionen(modalBuchDeck)),
           ),
         ],
       ),
       body: verbsAsync.when(
         loading: () => const VoxLoadingWidget(),
-        error  : (e, _) => VoxErrorWidget(error: e),
-        data   : (verbs) => ListView.builder(
-          padding    : const EdgeInsets.fromLTRB(
-              AppSizes.md, AppSizes.sm, AppSizes.md, AppSizes.xl),
-          itemCount  : verbs.length,
-          itemBuilder: (_, i) => _VerbCard(verb: verbs[i]),
-        ),
-      ),
-    );
-  }
-}
-
-class _VerbCard extends StatelessWidget {
-  const _VerbCard({required this.verb});
-  final ModalVerb verb;
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final cs    = theme.colorScheme;
-    final isEn  = Localizations.localeOf(context).languageCode == 'en';
-    final firstExample =
-        verb.examples.isNotEmpty ? verb.examples.first : null;
-
-    return Card(
-      margin: const EdgeInsets.only(bottom: AppSizes.sm),
-      child : InkWell(
-        onTap: () => context.push(
-            AppRoutes.modalverbenDetail(verb.id), extra: verb),
-        borderRadius: BorderRadius.circular(AppSizes.radiusMd),
-        child: Padding(
-          padding: const EdgeInsets.all(AppSizes.md),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  Expanded(
-                    child: DeutschText(ganzeZeile: false, 
-                      verb.infinitive,
-                      style: theme.textTheme.titleLarge?.copyWith(
-                        fontWeight: FontWeight.w800,
-                        color     : VoxColors.typeVerb,
-                      ),
-                    ),
-                  ),
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                        horizontal: 8, vertical: 3),
-                    decoration: BoxDecoration(
-                      color       : cs.primaryContainer,
-                      borderRadius: BorderRadius.circular(8),
-                    ),
-                    child: DeutschText(ganzeZeile: false, 
-                      'ich ${verb.praesens['ich']} · '
-                      'ich ${verb.praeteritum['ich']}',
-                      style: TextStyle(
-                        fontSize  : 12,
-                        fontWeight: FontWeight.w600,
-                        color     : cs.onPrimaryContainer,
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 4),
-              Text(
-                isEn ? verb.meaningEn : verb.meaningFa,
-                style: theme.textTheme.bodyMedium?.copyWith(
-                    color: cs.onSurfaceVariant),
-              ),
-              if (firstExample != null) ...[
-                const SizedBox(height: 8),
-                Text(
-                  firstExample.de,
-                  style: theme.textTheme.bodySmall?.copyWith(
-                    fontStyle: FontStyle.italic,
-                    color    : cs.onSurfaceVariant.withValues(alpha: 0.8),
-                  ),
-                ),
-              ],
-            ],
-          ),
+        error: (e, _) => VoxErrorWidget(error: e),
+        data: (verbs) => DeckKartenListe(
+          deck: 'modalverben',
+          kartenIds: [for (final v in verbs) ?v.karte],
         ),
       ),
     );

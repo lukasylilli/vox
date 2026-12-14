@@ -71,3 +71,4 @@
 - `temp/deck6-uebungen` (2026-12-14 gemergt: Deck ⑥ (د) sechs Übungen, verbklasse/ablaut, alte Detail-/Quizseite entfernt)
 - `temp/deck6-lehre` (2026-12-14 gemergt: Deck ⑥ (ه) آموزش ویژه)
 - `temp/deck7-satztest` (2026-12-14 gemergt: Deck ⑦ (ب) Test-Zuordnung modalverben)
+- `temp/deck7-uebungen` (2026-12-14 gemergt: Deck ⑦ (ج) sechs Übungen, alte Detailseite entfernt)

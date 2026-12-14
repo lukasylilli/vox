@@ -166,6 +166,11 @@ class PruefungenHomeScreen extends StatelessWidget {
       color : Color(0xFF6A1B9A),
       deckId: '${standardDeckPraefix}buch:unregelmaessige_verben',
     ),
+    (
+      icon  : Icons.tune_rounded,
+      color : Color(0xFF00695C),
+      deckId: '${standardDeckPraefix}buch:modalverben',
+    ),
   ];
 }
 
