@@ -879,9 +879,9 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 #### lib/features/unregelm_verben/ [x] ✅ (2026-07-03)
 ```
 screens/
-  unregelm_list_screen.dart    [x]  — ۱۷۰ فعل نامنظم — route: /unregelm-verben
+  unregelm_list_screen.dart    [x]  — ۱۷۰ فعل نامنظم (کارت‌های deck، برچسب گروه صدا از کارت، کارت «آموزش ویژه») — route: /unregelm-verben
   ~~unregelm_detail_screen.dart~~ / ~~unregelm_quiz_screen.dart~~ / ~~widgets/verb_class_badge.dart~~ حذف شد (2026-12-14، deck ⑥ (د)، Prinzip 9): جزئیات = کارت کلمه (جست‌وجو ⇒ `karte`)، Quiz = آزمون درس‌ها؛ تمرین‌ها در `leitner/data/unregelm_fragen.dart`
-  unregelm_grammar_screen.dart [x]  — گرامر — route: /unregelm-verben/grammar
+  unregelm_grammar_screen.dart [x]  — گرامر (بالا: دو «آموزش ویژه» + آزمون کوچک گروه صدا) — route: /unregelm-verben/grammar
 controllers/ + models/               — controller، فیلتر، UnregelmVerb model
 ```
 
