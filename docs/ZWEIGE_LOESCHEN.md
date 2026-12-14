@@ -70,3 +70,4 @@
 - `temp/deck6-satzkarten` (2026-12-13 gemergt: Deck ⑥ (ج) 340 Satzkarten, Test-Zuordnung unregelm_verben)
 - `temp/deck6-uebungen` (2026-12-14 gemergt: Deck ⑥ (د) sechs Übungen, verbklasse/ablaut, alte Detail-/Quizseite entfernt)
 - `temp/deck6-lehre` (2026-12-14 gemergt: Deck ⑥ (ه) آموزش ویژه)
+- `temp/deck7-satztest` (2026-12-14 gemergt: Deck ⑦ (ب) Test-Zuordnung modalverben)
