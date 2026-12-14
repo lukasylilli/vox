@@ -1,7 +1,9 @@
 // FILE: lib/features/grammatik/screens/grammar_topic_screen.dart
 // PURPOSE: EIN generischer Screen für alle eigenständigen Grammatik-Themen
 //          (Passiv, zu/dass, Tempusformen, Kasus, Modalverben, ...).
-//          Level-Sektionen (VoxBadge.level) aufklappbar; Sprache (FA/EN)
+//          Level-Sektionen (VoxBadge.level) aufklappbar; darüber, falls das
+//          JSON `spezial_lektionen` hat, «آموزش ویژه» (SpezialLektion —
+//          Deck ⑦ Modalverben, Lukas 2026-12-14). Sprache (FA/EN)
 //          folgt der App-Sprache aus den Einstellungen.
 //          route: /grammatik/thema/:topicId — Themen in grammar_topic.dart.
 import 'dart:convert';
@@ -16,6 +18,7 @@ import '../../../core/widgets/vox_empty_state.dart';
 import '../../../core/widgets/vox_error_widget.dart';
 import '../../../core/widgets/vox_loading_widget.dart';
 import '../models/grammar_topic.dart';
+import '../widgets/spezial_lektion.dart';
 import '../../../core/widgets/deutsch_text.dart';
 
 final grammarTopicProvider =
@@ -26,6 +29,14 @@ final grammarTopicProvider =
       .cast<Map<String, dynamic>>()
       .map(GrammarTopicSection.fromJson)
       .toList();
+});
+
+/// «آموزش ویژه» eines Themas (`spezial_lektionen` im selben JSON).
+final grammarTopicSpezialProvider =
+    FutureProvider.family<List<Map<String, dynamic>>, String>(
+        (ref, asset) async {
+  final raw = await rootBundle.loadString(asset);
+  return spezialLektionenLesen(jsonDecode(raw) as Map<String, dynamic>);
 });
 
 class GrammarTopicScreen extends ConsumerWidget {
@@ -44,6 +55,9 @@ class GrammarTopicScreen extends ConsumerWidget {
     }
 
     final sectionsAsync = ref.watch(grammarTopicProvider(meta.assetPath));
+    final spezial =
+        ref.watch(grammarTopicSpezialProvider(meta.assetPath)).valueOrNull ??
+            const <Map<String, dynamic>>[];
 
     return Scaffold(
       appBar: AppBar(title: DeutschText(meta.titleDe, ganzeZeile: false)),
@@ -53,9 +67,14 @@ class GrammarTopicScreen extends ConsumerWidget {
         data   : (sections) => ListView.builder(
           padding    : const EdgeInsets.fromLTRB(
               AppSizes.md, AppSizes.sm, AppSizes.md, AppSizes.xl),
-          itemCount  : sections.length,
-          itemBuilder: (_, i) =>
-              _SectionCard(section: sections[i], initiallyExpanded: i == 0),
+          itemCount  : spezial.length + sections.length,
+          itemBuilder: (_, j) {
+            if (j < spezial.length) return SpezialLektion(spezial[j]);
+            final i = j - spezial.length;
+            return _SectionCard(
+                section: sections[i],
+                initiallyExpanded: i == 0 && spezial.isEmpty);
+          },
         ),
       ),
     );

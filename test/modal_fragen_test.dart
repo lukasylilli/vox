@@ -144,4 +144,31 @@ void main() {
     expect(uebungPasst(uebungModalHoeflich, karte('verb_wollen'), byId),
         isFalse);
   });
+
+  test('آموزش ویژه (د): zwei Lektionen, jede Quizantwort unter den Optionen',
+      () {
+    final g = jsonDecode(
+      File('assets/data/modalverben_grammar.json').readAsStringSync(),
+    ) as Map;
+    final l = (g['spezial_lektionen'] as List).cast<Map>();
+    expect(l.map((x) => x['section_id']), [
+      'spezial_muessen_sollen_duerfen',
+      'spezial_perfekt_satzstellung',
+    ]);
+    for (final x in l) {
+      for (final k in ['title', 'explanation', 'important_note', 'quiz_titel']) {
+        expect(x['${k}_fa'], isNotEmpty, reason: '$k fa');
+        expect(x['${k}_en'], isNotEmpty, reason: '$k en');
+      }
+      final quiz = (x['quiz'] as List).cast<Map>();
+      expect(quiz.length, greaterThanOrEqualTo(5));
+      for (final q in quiz) {
+        expect(q['optionen'], contains(q['antwort']), reason: q['de']);
+        expect('___'.allMatches(q['de'] as String).length, 1);
+        expect(q['hinweis_fa'], isNotEmpty, reason: q['de']);
+        expect(q['fa'], isNotEmpty);
+        expect(q['en'], isNotEmpty);
+      }
+    }
+  });
 }

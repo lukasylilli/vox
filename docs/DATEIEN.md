@@ -928,7 +928,7 @@ models/
 ```
 **Data:** modalverben_data.json (۷ فعل، همه زمان‌ها) + modalverben_grammar.json (۹ بخش A1–C2)
 **⚠️ زبان:** این صفحات locale-aware هستند (fa **یا** en) — الگوی مرجع برای L10n-Audit
-**نکته:** صفحه گرامر آن به GrammarTopicScreen generic منتقل شد (2026-07-05)
+**نکته:** صفحه گرامر آن به GrammarTopicScreen generic منتقل شد (2026-07-05)؛ از 2026-12-14 (deck ⑦ (د)) بالای آن دو درس «آموزش ویژه» از `spezial_lektionen` همان JSON، با ویجت مشترک `lib/features/grammatik/widgets/spezial_lektion.dart` (`SpezialLektion` + آزمون کوچک؛ هر موضوع generic که `spezial_lektionen` داشته باشد آن را نشان می‌دهد). deck ⑤ و ⑥ هنوز نسخه‌ی هم‌شکل خودشان را در صفحه‌ی گرامر خودشان دارند.
 
 #### lib/features/grammatik/ — Grammatik-Themen (generisch) [x] ✅ (2026-07-05)
 ```

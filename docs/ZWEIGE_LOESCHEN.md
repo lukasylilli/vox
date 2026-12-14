@@ -72,3 +72,4 @@
 - `temp/deck6-lehre` (2026-12-14 gemergt: Deck ⑥ (ه) آموزش ویژه)
 - `temp/deck7-satztest` (2026-12-14 gemergt: Deck ⑦ (ب) Test-Zuordnung modalverben)
 - `temp/deck7-uebungen` (2026-12-14 gemergt: Deck ⑦ (ج) sechs Übungen, alte Detailseite entfernt)
+- `temp/deck7-lehre` (2026-12-14 gemergt: Deck ⑦ (د) آموزش ویژه, gemeinsames SpezialLektion-Widget)

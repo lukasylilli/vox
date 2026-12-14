@@ -3,7 +3,8 @@
 //          Zeilen GENAU wie in «Alle Wörter» (Prinzip 9) — je Deck-Zeile
 //          die Karte der Deck-Bedeutung (Feld `karte`), davor ihre
 //          Satzkarten (deck «modalverben»). Oben: freie Übung, Grammatik,
-//          Prüfung nach Lektionen (wie Deck ③–⑥). Antippen ⇒ Wortseite.
+//          Prüfung nach Lektionen (wie Deck ③–⑥); über der Liste die Karte
+//          «آموزش ویژه» (⇒ Grammatik). Antippen ⇒ Wortseite.
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -61,6 +62,20 @@ class ModalverbenListScreen extends ConsumerWidget {
         data: (verbs) => DeckKartenListe(
           deck: 'modalverben',
           kartenIds: [for (final v in verbs) ?v.karte],
+          // آموزش ویژه (Lukas 2026-12-14, Deck ⑦ (د)) ⇒ Grammatik.
+          kopf: Padding(
+            padding: const EdgeInsets.fromLTRB(12, 4, 12, 8),
+            child: Card(
+              key: const ValueKey('modal_lehre_kopf'),
+              margin: EdgeInsets.zero,
+              child: ListTile(
+                leading: const Icon(Icons.star_rounded),
+                title: Text(AppL10n.t(context, 'modal_lehre_kopf')),
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () => context.push(AppRoutes.modalverbenGrammar),
+              ),
+            ),
+          ),
         ),
       ),
     );
