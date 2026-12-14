@@ -152,10 +152,8 @@ class AppRoutes {
 
   // Unregelmäßige Verben
   static const unregelVerben        = '/unregelm-verben';
-  static const unregelVerbenQuiz    = '/unregelm-verben/quiz';
   static const unregelVerbenGrammar = '/unregelm-verben/grammar';
 
-  static String unregelVerbenDetail(int id) => '/unregelm-verben/$id';
 
   // Redemittel 1010
   static const redemittel1010       = '/redemittel-1010';

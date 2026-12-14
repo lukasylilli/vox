@@ -158,12 +158,17 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
     // «trennbar?», «Partizip II», «zu-Infinitiv», «Grundverb + Vorsilbe»
     // (trennbar_fragen.dart) — nur wo die Karte es ausdrücklich sagt.
     'praefix': ?vokabPraefixEintrag(karte),
+    // Deck ⑥ (Lukas 2026-12-09, 4ط): Formen für die sechs Übungen der
+    // unregelmäßigen Verben (unregelm_fragen.dart) — nur auf der Karte der
+    // Deck-Bedeutung (trägt den Deck-Satz, quelle «unregelm_verben»).
+    'unregelm': ?vokabUnregelmEintrag(karte),
     // Die drei Stammformen: Deck ③ (kasus_karte), Deck ④ («wäscht sich ·
     // wusch sich · hat sich gewaschen» — die Übung setzt «sich» selbst
     // ein, reflexiv_fragen.dart) und Deck ⑤ (Verben mit Vorsilbe).
     if (karte['kasus_karte'] is Map ||
         const {'obligatorisch', 'optional'}.contains(details['reflexiv']) ||
-        vokabPraefixEintrag(karte) != null)
+        vokabPraefixEintrag(karte) != null ||
+        vokabUnregelmEintrag(karte) != null)
       'formen3': ?vokabFormen3(karte),
     // Zusammenfassungskarte: Formen/Präpositionen für Liste und Lernkarte;
     // Satzkarte (Deck ③): Satz + Kasusrollen.
@@ -606,6 +611,51 @@ Map<String, dynamic>? vokabPraefixEintrag(Map<String, dynamic> karte) {
     'praefix': praefix,
     'grundverb': grund,
     'art': art,
+    if (d['reflexiv'] == 'obligatorisch') 'sich': true,
+  };
+}
+
+/// Deck ⑥ (4ط): Infinitiv, du-/er-Form Präsens, alle Präteritumformen,
+/// Partizip II, Hilfsverb, Verbklasse und Ablaut — für die Übungen
+/// unregelm_formen / _infinitiv / _hilfsverb / _praesens / _ablaut / _satz.
+/// Nur Karten mit Deck-Satz des Decks; fehlt eine Form ⇒ null (Regel 3).
+Map<String, dynamic>? vokabUnregelmEintrag(Map<String, dynamic> karte) {
+  if (karte['wortart'] != 'verb') return null;
+  final deck = ((karte['weitere_beispiele'] as List?) ?? const [])
+      .any((w) => w is Map && w['quelle'] == 'unregelm_verben');
+  if (!deck) return null;
+  final d = (karte['details'] as Map?) ?? const {};
+  final k = (d['konjugation'] as Map?) ?? const {};
+  final praes = (k['praesens'] as Map?) ?? const {};
+  final praet = (k['praeteritum'] as Map?) ?? const {};
+  final sf = (d['stammformen'] as Map?) ?? const {};
+  final du = praes['du'], er = praes['er_sie_es'], p2 = sf['partizip2'];
+  final hilfs = switch (d['hilfsverb']) {
+    'sein' => 'ist',
+    'haben' => 'hat',
+    _ => null,
+  };
+  final formenPraet = <String>{
+    for (final f in praet.values)
+      if (f is String && f.trim().isNotEmpty) f.trim(),
+  };
+  if (du is! String ||
+      er is! String ||
+      p2 is! String ||
+      hilfs == null ||
+      formenPraet.isEmpty) {
+    return null;
+  }
+  final ablaut = d['ablaut'];
+  return {
+    'infinitiv': '${karte['wort']}'.replaceFirst(RegExp(r'^sich\s+'), ''),
+    'du': du,
+    'er': er,
+    'praeteritum': formenPraet.toList(),
+    'partizip2': p2,
+    'hilfs': hilfs,
+    if (d['verbklasse'] is String) 'klasse': d['verbklasse'],
+    if (ablaut is String && ablaut.isNotEmpty) 'ablaut': ablaut,
     if (d['reflexiv'] == 'obligatorisch') 'sich': true,
   };
 }

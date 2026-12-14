@@ -153,12 +153,14 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
       ]);
   await wenn(SuchBereich.unregelmVerben, () async => [
         for (final v in await ref.watch(unregelVerbenProvider.future))
+          if (v.karte case final karte?)
           SuchEintrag(
             bereich: SuchBereich.unregelmVerben,
             titel: v.verbInfinitive,
             fa: v.meaningFa,
             en: v.meaningEn,
-            route: AppRoutes.unregelVerbenDetail(v.id),
+            // Prinzip 9: die Deck-Zeile IST die Wortkarte (Deck ⑥, 4ط).
+            route: AppRoutes.vokabularWort(karte),
             niveau: v.cefrLevel,
             formen: [
               v.principalParts.praesens3sg,

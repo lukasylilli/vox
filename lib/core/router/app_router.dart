@@ -83,11 +83,7 @@ import '../../features/trennbar_verben/screens/trennbar_grammar_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_list_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_grammar_screen.dart';
 import '../../features/unregelm_verben/screens/unregelm_list_screen.dart';
-import '../../features/unregelm_verben/screens/unregelm_detail_screen.dart';
-import '../../features/unregelm_verben/screens/unregelm_quiz_screen.dart';
 import '../../features/unregelm_verben/screens/unregelm_grammar_screen.dart';
-import '../../features/unregelm_verben/models/unregelm_verb.dart';
-import '../../features/unregelm_verben/controllers/unregelm_controller.dart';
 import '../../features/redemittel/screens/redemittel_1010_list_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_detail_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_quiz_screen.dart';
@@ -820,29 +816,8 @@ final appRouter = GoRouter(
           path   : 'grammar',
           builder: (ctx, _) => const UnregelmGrammarScreen(),
         ),
-        GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final verbs = state.extra as List<UnregelmVerb>?;
-            if (verbs != null && verbs.isNotEmpty) {
-              return UnregelmQuizScreen(verbs: verbs);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) => ref.watch(unregelVerbenProvider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => UnregelmQuizScreen(verbs: list),
-              ),
-            );
-          },
-        ),
-        GoRoute(
-          path   : ':verbId',
-          builder: (ctx, state) {
-            final id = int.parse(state.pathParameters['verbId']!);
-            return UnregelmDetailScreen(verbId: id);
-          },
-        ),
+        // Lukas 2026-12-09 (Deck ⑥, 4ط): das alte Quiz ist ersetzt durch die
+        // Prüfung nach Lektionen, die Detailseite durch die Wortkarte.
       ],
     ),
 

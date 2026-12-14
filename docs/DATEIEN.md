@@ -880,8 +880,7 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 ```
 screens/
   unregelm_list_screen.dart    [x]  — ۱۷۰ فعل نامنظم — route: /unregelm-verben
-  unregelm_detail_screen.dart  [x]  — جزئیات + principal parts — route: /unregelm-verben/:verbId
-  unregelm_quiz_screen.dart    [x]  — quiz — route: /unregelm-verben/quiz
+  ~~unregelm_detail_screen.dart~~ / ~~unregelm_quiz_screen.dart~~ / ~~widgets/verb_class_badge.dart~~ حذف شد (2026-12-14، deck ⑥ (د)، Prinzip 9): جزئیات = کارت کلمه (جست‌وجو ⇒ `karte`)، Quiz = آزمون درس‌ها؛ تمرین‌ها در `leitner/data/unregelm_fragen.dart`
   unregelm_grammar_screen.dart [x]  — گرامر — route: /unregelm-verben/grammar
 controllers/ + models/               — controller، فیلتر، UnregelmVerb model
 ```

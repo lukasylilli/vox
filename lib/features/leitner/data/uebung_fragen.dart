@@ -16,7 +16,7 @@
 //          Regel: [uebungenImmerSchreiben].
 //          Schreiben wird GENAU verglichen (Entscheidung 5).
 //          Deck ③: kasus_fragen.dart · Deck ④: reflexiv_fragen.dart ·
-//          Deck ⑤: trennbar_fragen.dart.
+//          Deck ⑤: trennbar_fragen.dart · Deck ⑥: unregelm_fragen.dart.
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
@@ -24,6 +24,7 @@ import '../../vokabular/data/wort_familie.dart' show wortartReihe;
 import 'kasus_fragen.dart';
 import 'reflexiv_fragen.dart';
 import 'trennbar_fragen.dart';
+import 'unregelm_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
 export 'reflexiv_fragen.dart'
@@ -45,6 +46,16 @@ export 'trennbar_fragen.dart'
         uebungTrennStammformen,
         trennJa,
         trennNein;
+export 'unregelm_fragen.dart'
+    show
+        uebungenUnregelm,
+        uebungUnregelmFormen,
+        uebungUnregelmInfinitiv,
+        uebungUnregelmHilfsverb,
+        uebungUnregelmPraesens,
+        uebungUnregelmAblaut,
+        uebungUnregelmSatz,
+        unregelmAblautGruppen;
 
 const uebungPraeposition = 'praep_praeposition';
 const uebungKasus = 'praep_kasus';
@@ -70,6 +81,11 @@ const uebungenImmerSchreiben = {
   uebungReflKasus,
   // Deck ⑤ (Lukas 2026-12-08): die abgetrennte Vorsilbe wird getippt.
   uebungTrennSatz,
+  // Deck ⑥ (Lukas 2026-12-09): Formen werden getippt (Plan ۴ط).
+  uebungUnregelmFormen,
+  uebungUnregelmInfinitiv,
+  uebungUnregelmPraesens,
+  uebungUnregelmSatz,
 };
 
 /// Die neuen Übungen in Anzeigereihenfolge.
@@ -94,6 +110,12 @@ const uebungenNeu = [
   uebungTrennZu,
   uebungTrennGrundverb,
   uebungTrennStammformen,
+  uebungUnregelmFormen,
+  uebungUnregelmInfinitiv,
+  uebungUnregelmHilfsverb,
+  uebungUnregelmPraesens,
+  uebungUnregelmAblaut,
+  uebungUnregelmSatz,
 ];
 
 /// Häufige feste Präpositionen — Ablenker für die Auswahl.
@@ -223,6 +245,9 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   if (uebungenTrennbar.contains(uebung)) {
     return trennUebungPasst(uebung, e, byId);
   }
+  if (uebungenUnregelm.contains(uebung)) {
+    return unregelmUebungPasst(uebung, e, byId);
+  }
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -265,6 +290,10 @@ UebungFrage? uebungFrage(
   }
   if (uebungenTrennbar.contains(uebung)) {
     return trennUebungFrage(uebung, e, byId, schreiben: schreiben, zufall: r);
+  }
+  if (uebungenUnregelm.contains(uebung)) {
+    return unregelmUebungFrage(uebung, e, byId,
+        schreiben: schreiben, zufall: r);
   }
   final pk = _pk(e)!;
   final id = e['id'] as String;

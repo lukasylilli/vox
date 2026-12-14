@@ -68,3 +68,4 @@
 - `temp/frage-person` (2026-12-13 gemergt: «danken für wen» u. a. Personen-Fragewörter)
 - `temp/frage-person-2` (2026-12-13 gemergt: restliche Deck-Zeilen frage_person, Regel + Wächter)
 - `temp/deck6-satzkarten` (2026-12-13 gemergt: Deck ⑥ (ج) 340 Satzkarten, Test-Zuordnung unregelm_verben)
+- `temp/deck6-uebungen` (2026-12-14 gemergt: Deck ⑥ (د) sechs Übungen, verbklasse/ablaut, alte Detail-/Quizseite entfernt)

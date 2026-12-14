@@ -161,6 +161,11 @@ class PruefungenHomeScreen extends StatelessWidget {
       color : Color(0xFF0277BD),
       deckId: '${standardDeckPraefix}buch:trennbare_untrennbare_verben',
     ),
+    (
+      icon  : Icons.auto_fix_high_rounded,
+      color : Color(0xFF6A1B9A),
+      deckId: '${standardDeckPraefix}buch:unregelmaessige_verben',
+    ),
   ];
 }
 
