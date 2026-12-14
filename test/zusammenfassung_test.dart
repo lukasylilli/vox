@@ -59,6 +59,7 @@ void main() {
       'reflexiv': 'reflexivverben',
       'trennbar': 'trennbare_untrennbare_verben',
       'unregelm_verben': 'unregelmaessige_verben',
+      'modalverben': 'modalverben',
     };
     for (final z in zs) {
       final deck = (z['details'] as Map)['deck'];
