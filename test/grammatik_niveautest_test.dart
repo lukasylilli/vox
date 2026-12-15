@@ -121,10 +121,12 @@ void main() {
       // + 3 aus Buch-Lektion 2 (konjugation-praesens, L.6 2026-09-18;
       // multipleChoice/fillBlank, keine transform/wordOrder).
       // B1/B2: je + 4 aus adjektive-als-nomen (Vier Fälle Fall 4, 2026-11-15).
+      // Lukas-PDF Modalverben (2026-12-15): A1/A2 je + 17 (modalverben),
+      // B1/B2/C1 je + 15 (modalverben-vertiefung, ohne die eine transform).
       expect(groesse, {
-        'A1': 94, 'A2': 146, 'B1': 174, 'B2': 111, 'C1': 24, 'C2': 3,
+        'A1': 111, 'A2': 163, 'B1': 189, 'B2': 126, 'C1': 39, 'C2': 3,
       });
-      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 94,
+      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 111,
           reason: 'Kleinschreibung aus der Route');
       expect(niveauTest.vorrat('X9', lektionen, uebungen), isEmpty);
     });

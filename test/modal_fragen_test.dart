@@ -196,4 +196,26 @@ void main() {
       expect((x['examples'] as List), isNotEmpty, reason: x['section_id']);
     }
   });
+
+  test('Übungen aus Lukas\' PDF (2026-12-15): Lektion modalverben, verlinkt', () {
+    final g = jsonDecode(
+      File('assets/data/modalverben_grammar.json').readAsStringSync(),
+    ) as Map;
+    expect((g['uebungen_lektionen'] as List).map((x) => (x as Map)['lektion']),
+        ['modalverben', 'modalverben-vertiefung']);
+    final v = jsonDecode(
+      File('assets/data/grammatik/verben-erweitert.json').readAsStringSync(),
+    ) as Map;
+    Map lek(String s) => (v['lessons'] as List).cast<Map>()
+        .firstWhere((x) => x['slug'] == s);
+    // A1–A2 in «modalverben», B1+ in «modalverben-vertiefung» (der
+    // Niveautest zieht Fragen nach dem Niveau der Lektion).
+    expect((lek('modalverben')['exerciseSlugs'] as List).length, 4 + 17);
+    expect((lek('modalverben-vertiefung')['exerciseSlugs'] as List).length, 16);
+    expect(lek('modalverben-vertiefung')['levels'], ['B1', 'B2', 'C1']);
+    // «Du hast dürfen» aus der Vorlage ist korrigiert: gedurft.
+    final texte = jsonEncode(v['exercises']);
+    expect(texte, contains('gedurft'));
+    expect(texte, isNot(contains('Du hast dürfen')));
+  });
 }

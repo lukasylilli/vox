@@ -7,6 +7,7 @@
    "trennbare-verben — افعال جداشدنی",
    "reflexive-verben — افعال انعکاسی",
    "modalverben — افعال وجهی",
+   "modalverben-vertiefung — افعال وجهی – پیشرفته",
    "imperativ — امر"
   ]
  },
@@ -502,7 +503,109 @@
     "ex-modal-1",
     "ex-modal-2",
     "ex-modal-3",
-    "ex-modal-4"
+    "ex-modal-4",
+    "ex-modal-5",
+    "ex-modal-6",
+    "ex-modal-7",
+    "ex-modal-8",
+    "ex-modal-9",
+    "ex-modal-10",
+    "ex-modal-11",
+    "ex-modal-12",
+    "ex-modal-13",
+    "ex-modal-14",
+    "ex-modal-15",
+    "ex-modal-16",
+    "ex-modal-17",
+    "ex-modal-18",
+    "ex-modal-19",
+    "ex-modal-20",
+    "ex-modal-21"
+   ]
+  },
+  {
+   "id": "modalverben-vertiefung",
+   "slug": "modalverben-vertiefung",
+   "titleDE": "Modalverben – Vertiefung",
+   "titleFA": "افعال وجهی – پیشرفته",
+   "titleEN": "Modal Verbs – Advanced",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "category": "verben",
+   "parentSlug": "modalverben",
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Perfekt",
+     "headingFA": "Perfekt",
+     "headingEN": "Perfekt",
+     "bodyDE": "Mit zweitem Verb: haben + Infinitiv + Modalverb im Infinitiv (Ich habe kommen können). Ohne zweites Verb: Partizip II (Ich habe es nicht gekonnt / gemusst / gedurft / gewollt / gemocht).",
+     "bodyFA": "با فعل دوم: haben + مصدر + مصدر فعل وجهی (Ich habe kommen können). بدون فعل دوم: Partizip II (Ich habe es nicht gekonnt / gemusst / gedurft / gewollt / gemocht).",
+     "bodyEN": "With a second verb: haben + infinitive + modal verb in the infinitive (Ich habe kommen können). Without a second verb: participle (Ich habe es nicht gekonnt / gemusst / gedurft / gewollt / gemocht)."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Vermutung und Behauptung",
+     "headingFA": "حدس و ادعا",
+     "headingEN": "Guesses and claims",
+     "bodyDE": "muss = fast sicher, könnte = möglich, soll = man sagt, will = er/sie behauptet. Über die Vergangenheit: Modalverb + Infinitiv Perfekt (Er soll hier gewesen sein).",
+     "bodyFA": "muss = تقریباً مطمئن، könnte = ممکن است، soll = می‌گویند، will = خودش ادعا می‌کند. درباره‌ی گذشته: فعل وجهی + مصدر Perfekt (Er soll hier gewesen sein).",
+     "bodyEN": "muss = almost certain, könnte = possible, soll = people say, will = he/she claims. About the past: modal verb + perfect infinitive (Er soll hier gewesen sein)."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Indirekte Rede",
+     "headingFA": "نقل قول غیرمستقیم",
+     "headingEN": "Indirect speech",
+     "bodyDE": "Konjunktiv I: er müsse, könne, dürfe, wolle, solle, möge. Aufforderung ⇒ sollen (Er sagte, ich solle warten); höfliche Bitte ⇒ mögen (…, der Gast möge warten).",
+     "bodyFA": "Konjunktiv I: er müsse، könne، dürfe، wolle، solle، möge. دستور ⇐ sollen (Er sagte, ich solle warten)؛ خواهش مؤدبانه ⇐ mögen (…, der Gast möge warten).",
+     "bodyEN": "Konjunktiv I: er müsse, könne, dürfe, wolle, solle, möge. A command ⇒ sollen (Er sagte, ich solle warten); a polite request ⇒ mögen (…, der Gast möge warten)."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wir haben lange warten müssen.",
+     "meaningFA": "مجبور شدیم مدت زیادی صبر کنیم.",
+     "meaningEN": "We had to wait a long time."
+    },
+    {
+     "id": "ex-2",
+     "german": "Sie könnte den Bus verpasst haben.",
+     "meaningFA": "ممکن است به اتوبوس نرسیده باشد.",
+     "meaningEN": "She might have missed the bus."
+    },
+    {
+     "id": "ex-3",
+     "german": "Er sagt, er müsse heute länger arbeiten.",
+     "meaningFA": "می‌گوید امروز باید بیشتر کار کند.",
+     "meaningEN": "He says he has to work longer today."
+    }
+   ],
+   "tables": [],
+   "relatedSlugs": [
+    "modalverben"
+   ],
+   "exerciseSlugs": [
+    "ex-modalv-1",
+    "ex-modalv-2",
+    "ex-modalv-3",
+    "ex-modalv-4",
+    "ex-modalv-5",
+    "ex-modalv-6",
+    "ex-modalv-7",
+    "ex-modalv-8",
+    "ex-modalv-9",
+    "ex-modalv-10",
+    "ex-modalv-11",
+    "ex-modalv-12",
+    "ex-modalv-13",
+    "ex-modalv-14",
+    "ex-modalv-15",
+    "ex-modalv-16"
    ]
   },
   {
@@ -1025,6 +1128,660 @@
    "explanationAfterAnswerDE": "Imperativ für 'ihr': Verbstamm + -t, ohne Personalpronomen.",
    "explanationAfterAnswerFA": "امر برای «ihr»: ریشهٔ فعل + -t، بدون ضمیر شخصی.",
    "explanationAfterAnswerEN": "Imperative for 'ihr': verb stem + -t, without a personal pronoun."
+  },
+  {
+   "id": "ex-modal-5",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (Präsens).",
+   "promptFA": "شکل درست را در زمان حال کامل کن.",
+   "promptEN": "Complete with the correct form (present).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ (müssen) heute viel lernen.",
+    "correctAnswer": "muss",
+    "alternatives": [
+     "musst",
+     "müssen"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich muss — ohne Endung, ohne Umlaut.",
+   "explanationAfterAnswerFA": "ich muss — بدون پایانه و بدون Umlaut.",
+   "explanationAfterAnswerEN": "ich muss — no ending, no umlaut."
+  },
+  {
+   "id": "ex-modal-6",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (Präsens).",
+   "promptFA": "شکل درست را در زمان حال کامل کن.",
+   "promptEN": "Complete with the correct form (present).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du ___ (können) sehr gut Deutsch sprechen.",
+    "correctAnswer": "kannst",
+    "alternatives": [
+     "kann",
+     "könnt"
+    ]
+   },
+   "explanationAfterAnswerDE": "du kannst",
+   "explanationAfterAnswerFA": "du kannst",
+   "explanationAfterAnswerEN": "du kannst"
+  },
+  {
+   "id": "ex-modal-7",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (Präsens).",
+   "promptFA": "شکل درست را در زمان حال کامل کن.",
+   "promptEN": "Complete with the correct form (present).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ (dürfen) heute ins Kino gehen.",
+    "correctAnswer": "darf",
+    "alternatives": [
+     "darfst",
+     "dürft"
+    ]
+   },
+   "explanationAfterAnswerDE": "er darf — wie ich darf.",
+   "explanationAfterAnswerFA": "er darf — مثل ich darf.",
+   "explanationAfterAnswerEN": "er darf — same as ich darf."
+  },
+  {
+   "id": "ex-modal-8",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (Präsens).",
+   "promptFA": "شکل درست را در زمان حال کامل کن.",
+   "promptEN": "Complete with the correct form (present).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ (sollen) pünktlich kommen.",
+    "correctAnswer": "sollen",
+    "alternatives": [
+     "sollt",
+     "soll"
+    ]
+   },
+   "explanationAfterAnswerDE": "wir sollen = Infinitiv.",
+   "explanationAfterAnswerFA": "wir sollen = مثل مصدر.",
+   "explanationAfterAnswerEN": "wir sollen = same as the infinitive."
+  },
+  {
+   "id": "ex-modal-9",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (Präsens).",
+   "promptFA": "شکل درست را در زمان حال کامل کن.",
+   "promptEN": "Complete with the correct form (present).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr ___ (mögen) klassische Musik.",
+    "correctAnswer": "mögt",
+    "alternatives": [
+     "mögen",
+     "mag"
+    ]
+   },
+   "explanationAfterAnswerDE": "ihr mögt",
+   "explanationAfterAnswerFA": "ihr mögt",
+   "explanationAfterAnswerEN": "ihr mögt"
+  },
+  {
+   "id": "ex-modal-10",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (Präteritum).",
+   "promptFA": "شکل درست را در گذشته‌ی ساده (Präteritum) کامل کن.",
+   "promptEN": "Complete with the correct form (Präteritum).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gestern ___ (müssen) ich lange arbeiten.",
+    "correctAnswer": "musste",
+    "alternatives": [
+     "muss",
+     "müsste"
+    ]
+   },
+   "explanationAfterAnswerDE": "Präteritum ohne Umlaut: musste (müsste = Konjunktiv II).",
+   "explanationAfterAnswerFA": "Präteritum بدون Umlaut: musste (müsste یعنی Konjunktiv II).",
+   "explanationAfterAnswerEN": "Präteritum without umlaut: musste (müsste = Konjunktiv II)."
+  },
+  {
+   "id": "ex-modalv-1",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تبدیل کن.",
+   "promptEN": "Transform the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie konnte das Buch nicht finden.",
+    "instructionDE": "Perfekt",
+    "instructionFA": "به Perfekt تبدیل کن.",
+    "instructionEN": "Change to Perfekt.",
+    "correctAnswer": "Sie hat das Buch nicht finden können."
+   },
+   "explanationAfterAnswerDE": "Perfekt mit zweitem Verb: hat … finden können (nicht gekonnt).",
+   "explanationAfterAnswerFA": "Perfekt با فعل دوم: hat … finden können (نه gekonnt).",
+   "explanationAfterAnswerEN": "Perfekt with a second verb: hat … finden können (not gekonnt)."
+  },
+  {
+   "id": "ex-modalv-2",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (Konjunktiv II).",
+   "promptFA": "شکل درست را کامل کن (Konjunktiv II، حالت فرضی).",
+   "promptEN": "Complete with the correct form (Konjunktiv II).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn ich mehr Zeit hätte, ___ (mögen) ich ein neues Hobby ausprobieren.",
+    "correctAnswer": "möchte",
+    "alternatives": [
+     "mochte",
+     "mag"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv II von mögen: möchte.",
+   "explanationAfterAnswerFA": "Konjunktiv II از mögen: möchte.",
+   "explanationAfterAnswerEN": "Konjunktiv II of mögen: möchte."
+  },
+  {
+   "id": "ex-modal-11",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (Präteritum).",
+   "promptFA": "شکل درست را در گذشته‌ی ساده (Präteritum) کامل کن.",
+   "promptEN": "Complete with the correct form (Präteritum).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ (sollen) früher ankommen, aber wir haben uns verspätet.",
+    "correctAnswer": "sollten",
+    "alternatives": [
+     "sollen",
+     "sollt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Präteritum: wir sollten.",
+   "explanationAfterAnswerFA": "Präteritum: wir sollten.",
+   "explanationAfterAnswerEN": "Präteritum: wir sollten."
+  },
+  {
+   "id": "ex-modalv-3",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat gesagt, er ___ (dürfen) morgen nicht mitkommen.",
+    "correctAnswer": "dürfe",
+    "alternatives": [
+     "dürfen",
+     "dürft"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv I: er dürfe (umgangssprachlich auch: er darf / dürfte).",
+   "explanationAfterAnswerFA": "Konjunktiv I: er dürfe (در گفتار: er darf یا dürfte هم می‌گویند).",
+   "explanationAfterAnswerEN": "Konjunktiv I: er dürfe (colloquially also: er darf / dürfte)."
+  },
+  {
+   "id": "ex-modalv-4",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
+   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
+   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe es nicht gekonnt, aber du ___ es ___ (können).",
+    "correctAnswer": "hast … gekonnt",
+    "alternatives": [
+     "hast … können",
+     "hast … gekannt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: Partizip II gekonnt.",
+   "explanationAfterAnswerFA": "بدون فعل دوم: Partizip II یعنی gekonnt.",
+   "explanationAfterAnswerEN": "Without a second verb: participle gekonnt."
+  },
+  {
+   "id": "ex-modalv-5",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
+   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
+   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat nicht gemusst, aber ich ___ ___ (müssen).",
+    "correctAnswer": "habe gemusst",
+    "alternatives": [
+     "habe müssen",
+     "bin gemusst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: habe gemusst.",
+   "explanationAfterAnswerFA": "بدون فعل دوم: habe gemusst.",
+   "explanationAfterAnswerEN": "Without a second verb: habe gemusst."
+  },
+  {
+   "id": "ex-modalv-6",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
+   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
+   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben es gewollt, aber meine Eltern ___ es nicht ___ (wollen).",
+    "correctAnswer": "haben … gewollt",
+    "alternatives": [
+     "haben … wollen",
+     "hat … gewollt"
+    ]
+   },
+   "explanationAfterAnswerDE": "meine Eltern = sie (Plural): haben … gewollt.",
+   "explanationAfterAnswerFA": "meine Eltern = sie (جمع): haben … gewollt.",
+   "explanationAfterAnswerEN": "meine Eltern = they: haben … gewollt."
+  },
+  {
+   "id": "ex-modalv-7",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
+   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
+   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du hast es gedurft, aber ich ___ es nicht ___ (dürfen).",
+    "correctAnswer": "habe … gedurft",
+    "alternatives": [
+     "habe … dürfen",
+     "bin … gedurft"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip II von dürfen: gedurft.",
+   "explanationAfterAnswerFA": "Partizip II از dürfen: gedurft.",
+   "explanationAfterAnswerEN": "Participle of dürfen: gedurft."
+  },
+  {
+   "id": "ex-modalv-8",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "Partizip II را کامل کن.",
+   "promptEN": "Complete with the participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder haben den Film gemocht, aber wir haben ihn nicht ___ (mögen).",
+    "correctAnswer": "gemocht",
+    "alternatives": [
+     "mögen",
+     "gemögt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip II von mögen: gemocht.",
+   "explanationAfterAnswerFA": "Partizip II از mögen: gemocht.",
+   "explanationAfterAnswerEN": "Participle of mögen: gemocht."
+  },
+  {
+   "id": "ex-modalv-9",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (حدس قوی: «حتماً»)",
+   "promptEN": "Complete with the correct form. (strong guess: \"must be\")",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ___ (müssen) wahr sein, es gibt keine andere Erklärung.",
+    "correctAnswer": "muss",
+    "alternatives": [
+     "musst",
+     "müssen"
+    ]
+   },
+   "explanationAfterAnswerDE": "muss = ich bin mir fast sicher.",
+   "explanationAfterAnswerFA": "muss = تقریباً مطمئنم (حتماً).",
+   "explanationAfterAnswerEN": "muss = I'm almost sure."
+  },
+  {
+   "id": "ex-modal-12",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ___ (dürfen) das nicht wissen, es ist ein Geheimnis.",
+    "correctAnswer": "darf",
+    "alternatives": [
+     "darfst",
+     "dürft"
+    ]
+   },
+   "explanationAfterAnswerDE": "nicht dürfen = verboten.",
+   "explanationAfterAnswerFA": "nicht dürfen = ممنوع است.",
+   "explanationAfterAnswerEN": "nicht dürfen = not allowed."
+  },
+  {
+   "id": "ex-modalv-10",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (Konjunktiv II).",
+   "promptFA": "شکل درست را کامل کن (احتمال: «ممکن است»).",
+   "promptEN": "Complete with the correct form (possibility: \"could\").",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ (können) das geschafft haben, er ist sehr talentiert.",
+    "correctAnswer": "könnte",
+    "alternatives": [
+     "konnte",
+     "könnt"
+    ]
+   },
+   "explanationAfterAnswerDE": "könnte + Infinitiv Perfekt = Vermutung über die Vergangenheit.",
+   "explanationAfterAnswerFA": "könnte + مصدر Perfekt = حدس درباره‌ی گذشته.",
+   "explanationAfterAnswerEN": "könnte + perfect infinitive = guess about the past."
+  },
+  {
+   "id": "ex-modalv-11",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie bat, der Gast ___ (mögen) morgen pünktlich kommen.",
+    "correctAnswer": "möge",
+    "alternatives": [
+     "mag",
+     "mochte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Höfliche Bitte in der indirekten Rede: möge (sehr förmlich).",
+   "explanationAfterAnswerFA": "خواهش مؤدبانه در نقل قول: möge (خیلی رسمی).",
+   "explanationAfterAnswerEN": "Polite request in reported speech: möge (very formal)."
+  },
+  {
+   "id": "ex-modalv-12",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (شایعه: «می‌گویند»)",
+   "promptEN": "Complete with the correct form. (rumour: \"is said to\")",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Man sagt, er ___ (sollen) gestern hier gewesen sein.",
+    "correctAnswer": "soll",
+    "alternatives": [
+     "sollst",
+     "sollen"
+    ]
+   },
+   "explanationAfterAnswerDE": "soll + Infinitiv Perfekt = man sagt, dass er … war.",
+   "explanationAfterAnswerFA": "soll + مصدر Perfekt = می‌گویند که … بوده.",
+   "explanationAfterAnswerEN": "soll + perfect infinitive = people say he was …"
+  },
+  {
+   "id": "ex-modalv-13",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie sagt, sie ___ (müssen) morgen arbeiten.",
+    "correctAnswer": "müsse",
+    "alternatives": [
+     "müssen",
+     "musst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv I: sie müsse.",
+   "explanationAfterAnswerFA": "Konjunktiv I: sie müsse.",
+   "explanationAfterAnswerEN": "Konjunktiv I: sie müsse."
+  },
+  {
+   "id": "ex-modalv-14",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er behauptet, er ___ (können) die Aufgabe lösen.",
+    "correctAnswer": "könne",
+    "alternatives": [
+     "kannst",
+     "können"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv I: er könne.",
+   "explanationAfterAnswerFA": "Konjunktiv I: er könne.",
+   "explanationAfterAnswerEN": "Konjunktiv I: er könne."
+  },
+  {
+   "id": "ex-modalv-15",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie erklärt, sie ___ (dürfen) das nicht tun.",
+    "correctAnswer": "dürfe",
+    "alternatives": [
+     "dürft",
+     "dürfen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv I: sie dürfe.",
+   "explanationAfterAnswerFA": "Konjunktiv I: sie dürfe.",
+   "explanationAfterAnswerEN": "Konjunktiv I: sie dürfe."
+  },
+  {
+   "id": "ex-modalv-16",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Man sagt, er ___ (sollen) ein großartiger Musiker sein.",
+    "correctAnswer": "solle",
+    "alternatives": [
+     "sollst",
+     "sollen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv I: er solle (umgangssprachlich auch: er soll).",
+   "explanationAfterAnswerFA": "Konjunktiv I: er solle (در گفتار: er soll هم می‌گویند).",
+   "explanationAfterAnswerEN": "Konjunktiv I: er solle (colloquially also: er soll)."
+  },
+  {
+   "id": "ex-modal-13",
+   "lessonSlug": "modalverben",
+   "type": "multipleChoice",
+   "promptDE": "Ich ___ heute Abend meine Hausaufgaben machen.",
+   "promptFA": "müssen یا sollen؟ (تصمیم خودم است)",
+   "promptEN": "müssen or sollen? (my own decision)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "muss",
+     "soll"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Eigene Notwendigkeit ⇒ müssen.",
+   "explanationAfterAnswerFA": "ضرورتِ خودم ⇐ müssen.",
+   "explanationAfterAnswerEN": "My own necessity ⇒ müssen."
+  },
+  {
+   "id": "ex-modal-14",
+   "lessonSlug": "modalverben",
+   "type": "multipleChoice",
+   "promptDE": "Du ___ dem Lehrer den Brief geben.",
+   "promptFA": "müssen یا sollen؟ (کس دیگری از تو خواسته)",
+   "promptEN": "müssen or sollen? (someone else asked you)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "musst",
+     "sollst"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wunsch einer anderen Person ⇒ sollen.",
+   "explanationAfterAnswerFA": "خواسته‌ی شخص دیگر ⇐ sollen.",
+   "explanationAfterAnswerEN": "Another person's wish ⇒ sollen."
+  },
+  {
+   "id": "ex-modal-15",
+   "lessonSlug": "modalverben",
+   "type": "multipleChoice",
+   "promptDE": "Wir ___ pünktlich zur Arbeit kommen.",
+   "promptFA": "müssen یا sollen؟ (قانون محل کار است)",
+   "promptEN": "müssen or sollen? (it is the workplace rule)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "müssen",
+     "sollen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Regel, Pflicht ⇒ müssen.",
+   "explanationAfterAnswerFA": "قانون و وظیفه ⇐ müssen.",
+   "explanationAfterAnswerEN": "Rule, duty ⇒ müssen."
+  },
+  {
+   "id": "ex-modal-16",
+   "lessonSlug": "modalverben",
+   "type": "multipleChoice",
+   "promptDE": "Ihr ___ die Gäste begrüßen.",
+   "promptFA": "müssen یا sollen؟ (دیگران از شما خواسته‌اند)",
+   "promptEN": "müssen or sollen? (others asked you to)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "müsst",
+     "sollt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Auftrag von anderen ⇒ sollen.",
+   "explanationAfterAnswerFA": "درخواست دیگران ⇐ sollen.",
+   "explanationAfterAnswerEN": "A task from others ⇒ sollen."
+  },
+  {
+   "id": "ex-modal-17",
+   "lessonSlug": "modalverben",
+   "type": "multipleChoice",
+   "promptDE": "Sie ___ jetzt den Müll rausbringen, er riecht schon.",
+   "promptFA": "müssen یا sollen؟ (اجبار خود موقعیت)",
+   "promptEN": "müssen or sollen? (the situation forces it)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "muss",
+     "soll"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Die Situation zwingt ⇒ müssen.",
+   "explanationAfterAnswerFA": "خود موقعیت مجبور می‌کند ⇐ müssen.",
+   "explanationAfterAnswerEN": "The situation forces it ⇒ müssen."
+  },
+  {
+   "id": "ex-modal-18",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Modalverb (ohne zweites Verb).",
+   "promptFA": "فعل مدال را کامل کن (فعل دوم حذف شده). معنی: باید بروم خانه.",
+   "promptEN": "Complete the modal verb (second verb dropped). Meaning: I have to go home.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ jetzt nach Hause.",
+    "correctAnswer": "muss",
+    "alternatives": [
+     "musst",
+     "müssen"
+    ]
+   },
+   "explanationAfterAnswerDE": "„gehen“ fällt weg: Ich muss jetzt nach Hause (gehen).",
+   "explanationAfterAnswerFA": "«gehen» حذف شده: Ich muss jetzt nach Hause (gehen).",
+   "explanationAfterAnswerEN": "\"gehen\" is dropped: Ich muss jetzt nach Hause (gehen)."
+  },
+  {
+   "id": "ex-modal-19",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Modalverb (ohne zweites Verb).",
+   "promptFA": "فعل مدال را کامل کن (فعل دوم حذف شده). معنی: اجازه نداری بیایی داخل.",
+   "promptEN": "Complete the modal verb (second verb dropped). Meaning: you aren't allowed to come in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du ___ hier nicht rein.",
+    "correctAnswer": "darfst",
+    "alternatives": [
+     "darf",
+     "dürft"
+    ]
+   },
+   "explanationAfterAnswerDE": "„kommen“ fällt weg: Du darfst nicht rein(kommen).",
+   "explanationAfterAnswerFA": "«kommen» حذف شده: Du darfst nicht rein(kommen).",
+   "explanationAfterAnswerEN": "\"kommen\" is dropped: Du darfst nicht rein(kommen)."
+  },
+  {
+   "id": "ex-modal-20",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Modalverb (ohne zweites Verb).",
+   "promptFA": "فعل مدال را کامل کن (فعل دوم حذف شده). معنی: باید الان راه بیفتیم.",
+   "promptEN": "Complete the modal verb (second verb dropped). Meaning: we have to leave now.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ jetzt los.",
+    "correctAnswer": "müssen",
+    "alternatives": [
+     "muss",
+     "müsst"
+    ]
+   },
+   "explanationAfterAnswerDE": "„fahren/gehen“ fällt weg: Wir müssen jetzt los.",
+   "explanationAfterAnswerFA": "«fahren/gehen» حذف شده: Wir müssen jetzt los.",
+   "explanationAfterAnswerEN": "\"fahren/gehen\" is dropped: Wir müssen jetzt los."
+  },
+  {
+   "id": "ex-modal-21",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Modalverb (ohne zweites Verb).",
+   "promptFA": "فعل مدال را کامل کن (فعل دوم حذف شده). معنی: اجازه ندارید این کار را بکنید.",
+   "promptEN": "Complete the modal verb (second verb dropped). Meaning: you aren't allowed to do that.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ___ ihr nicht.",
+    "correctAnswer": "dürft",
+    "alternatives": [
+     "darf",
+     "dürfen"
+    ]
+   },
+   "explanationAfterAnswerDE": "„tun“ fällt weg: Das dürft ihr nicht (tun).",
+   "explanationAfterAnswerFA": "«tun» حذف شده: Das dürft ihr nicht (tun).",
+   "explanationAfterAnswerEN": "\"tun\" is dropped: Das dürft ihr nicht (tun)."
   }
  ]
 }

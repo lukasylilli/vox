@@ -3,7 +3,10 @@
 //          (Passiv, zu/dass, Tempusformen, Kasus, Modalverben, ...).
 //          Level-Sektionen (VoxBadge.level) aufklappbar; darüber, falls das
 //          JSON `spezial_lektionen` hat, «آموزش ویژه» (SpezialLektion —
-//          Deck ⑦ Modalverben, Lukas 2026-12-14). Sprache (FA/EN)
+//          Deck ⑦ Modalverben, Lukas 2026-12-14). Hat das JSON
+//          `uebungen_lektionen`, führt ganz oben je eine Karte zu den
+//          Übungen dieser Grammatik-Lektionen (Lukas 2026-12-15: Übungen aus seinem
+//          PDF; eine Seite, zwei Orte). Sprache (FA/EN)
 //          folgt der App-Sprache aus den Einstellungen.
 //          route: /grammatik/thema/:topicId — Themen in grammar_topic.dart.
 import 'dart:convert';
@@ -11,8 +14,11 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
+import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
+import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_empty_state.dart';
 import '../../../core/widgets/vox_error_widget.dart';
@@ -29,6 +35,20 @@ final grammarTopicProvider =
       .cast<Map<String, dynamic>>()
       .map(GrammarTopicSection.fromJson)
       .toList();
+});
+
+/// Grammatik-Lektionen mit den Übungen dieses Themas
+/// (`uebungen_lektionen`: [{lektion, titel_fa, titel_en}]).
+final grammarTopicUebungProvider =
+    FutureProvider.family<List<Map<String, dynamic>>, String>(
+        (ref, asset) async {
+  final raw = await rootBundle.loadString(asset);
+  return [
+    for (final e in ((jsonDecode(raw) as Map<String, dynamic>)
+            ['uebungen_lektionen'] as List?) ??
+        const [])
+      if (e is Map<String, dynamic> && e['lektion'] is String) e,
+  ];
 });
 
 /// «آموزش ویژه» eines Themas (`spezial_lektionen` im selben JSON).
@@ -55,6 +75,9 @@ class GrammarTopicScreen extends ConsumerWidget {
     }
 
     final sectionsAsync = ref.watch(grammarTopicProvider(meta.assetPath));
+    final uebungen =
+        ref.watch(grammarTopicUebungProvider(meta.assetPath)).valueOrNull ??
+            const <Map<String, dynamic>>[];
     final spezial =
         ref.watch(grammarTopicSpezialProvider(meta.assetPath)).valueOrNull ??
             const <Map<String, dynamic>>[];
@@ -67,8 +90,26 @@ class GrammarTopicScreen extends ConsumerWidget {
         data   : (sections) => ListView.builder(
           padding    : const EdgeInsets.fromLTRB(
               AppSizes.md, AppSizes.sm, AppSizes.md, AppSizes.xl),
-          itemCount  : spezial.length + sections.length,
-          itemBuilder: (_, j) {
+          itemCount  : uebungen.length + spezial.length + sections.length,
+          itemBuilder: (_, k) {
+            if (k < uebungen.length) {
+              final u = uebungen[k];
+              final slug = u['lektion'] as String;
+              final titel = AppL10n.loc(context, u, 'titel');
+              return Card(
+                key: ValueKey('thema_uebungen_$slug'),
+                margin: const EdgeInsets.only(bottom: AppSizes.sm),
+                child: ListTile(
+                  leading: const Icon(Icons.edit_note_rounded),
+                  title: Text(AppL10n.t(context, 'thema_uebungen')),
+                  subtitle: titel.isEmpty ? null : Text(titel),
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () =>
+                      context.push(AppRoutes.grammatikLektionUebung(slug)),
+                ),
+              );
+            }
+            final j = k - uebungen.length;
             if (j < spezial.length) return SpezialLektion(spezial[j]);
             final i = j - spezial.length;
             return _SectionCard(

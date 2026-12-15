@@ -74,3 +74,4 @@
 - `temp/deck7-uebungen` (2026-12-14 gemergt: Deck ⑦ (ج) sechs Übungen, alte Detailseite entfernt)
 - `temp/deck7-lehre` (2026-12-14 gemergt: Deck ⑦ (د) آموزش ویژه, gemeinsames SpezialLektion-Widget)
 - `temp/deck7-grammatik` (2026-12-15 gemergt: Modalverben-Grammatik nach Lukas' Skripten vervollständigt)
+- `temp/modal-pdf-uebungen` (2026-12-15 gemergt: 33 Übungen aus Lukas' PDF Modalverben)
