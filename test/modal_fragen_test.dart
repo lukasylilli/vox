@@ -171,4 +171,29 @@ void main() {
       }
     }
   });
+
+  test('Grammatik vervollständigt (Lukas-Skripte 2026-12-14): alle Bereiche, A1→C2',
+      () {
+    final g = jsonDecode(
+      File('assets/data/modalverben_grammar.json').readAsStringSync(),
+    ) as Map;
+    final s = (g['sections'] as List).cast<Map>();
+    final ids = s.map((x) => x['section_id']).toList();
+    for (final id in [
+      'a2_bedeutungen', 'a2_ohne_vollverb', 'b1_alle_zeiten', 'b1_ohne_zu',
+      'b2_indirekte_rede', 'c1_ersatzformen', 'c2_verbalkomplex',
+      // die früheren neun bleiben (nur ergänzt, nie gelöscht)
+      'a1_grundlagen', 'a1_praesens', 'a2_praeteritum', 'a2_moechten',
+      'b1_perfekt', 'b1_negation', 'b2_passiv', 'c1_subjektiv', 'c2_feinheiten',
+    ]) {
+      expect(ids, contains(id));
+    }
+    final stufen = s.map((x) => x['level'] as String).toList();
+    expect(stufen, [...stufen]..sort());
+    for (final x in s) {
+      expect(x['explanation_fa'], isNotEmpty, reason: x['section_id']);
+      expect(x['explanation_en'], isNotEmpty, reason: x['section_id']);
+      expect((x['examples'] as List), isNotEmpty, reason: x['section_id']);
+    }
+  });
 }
