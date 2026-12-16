@@ -142,7 +142,7 @@ widgets/
                                       متصل: ۱۱ list screen (همه inline TextFieldها حذف شدند)
   vox_empty_state.dart    [x]  LIVE — .noResults()، .noData()، .comingSoon()
                                       متصل: redemittel lists
-  vox_chip.dart           [x]  LIVE — VoxRegisterDot، VoxCountPill
+  vox_chip.dart           [x]  LIVE — VoxRegisterLabel (متن Register، از 2026-12-16 به‌جای نقطه‌ی رنگی)، VoxCountPill
                                       (CEFR badge = VoxBadge.level در vox_badge.dart)
   vox_dialog.dart         [x]  LIVE — .quizResult()، .confirm()، .info()
                                       متصل: ۹ quiz result dialog

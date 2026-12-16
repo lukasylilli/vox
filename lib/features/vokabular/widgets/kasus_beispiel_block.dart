@@ -1,7 +1,8 @@
 // FILE: lib/features/vokabular/widgets/kasus_beispiel_block.dart
 // PURPOSE: Extra-Box der Wort-Seite NUR für Dativ/Akkusativ-Verben (Deck-spezifisch).
-//          Färbt im Beispielsatz genau die annotierten Phrasen:
-//          Dativ = blau, Akkusativ = lila. Rein datengetrieben (kein Raten):
+//          Markiert im Beispielsatz genau die annotierten Phrasen —
+//          seit 2026-12-16 (Lukas) ohne Farbe: Dativ = durchgezogen
+//          unterstrichen, Akkusativ = gepunktet. Rein datengetrieben (kein Raten):
 //          die Phrasen stehen wörtlich im Feld card['kasus_beispiele'].
 import 'package:flutter/material.dart';
 import '../../../core/constants/vox_colors.dart';
@@ -21,18 +22,10 @@ class KasusBeispielBlock extends StatelessWidget {
   final List<String> akkusativ;
   final String?      uebersetzung;
 
-  static const _datLight = VoxColors.kasusDativ;
-  static const _akkLight = VoxColors.kasusAkkusativ;
-  static const _datDark  = VoxColors.kasusDativDark;
-  static const _akkDark  = VoxColors.kasusAkkusativDark;
-
   @override
   Widget build(BuildContext context) {
     if (satz.isEmpty) return const SizedBox.shrink();
     final theme  = Theme.of(context);
-    final isDark = theme.brightness == Brightness.dark;
-    final datColor = isDark ? _datDark : _datLight;
-    final akkColor = isDark ? _akkDark : _akkLight;
 
     final base = theme.textTheme.bodyMedium
             ?.copyWith(fontWeight: FontWeight.w500) ??
@@ -44,7 +37,7 @@ class KasusBeispielBlock extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           DeutschRichText(
-              TextSpan(children: _spans(base, datColor, akkColor))),
+              TextSpan(children: _spans(base))),
           if (uebersetzung != null && uebersetzung!.isNotEmpty)
             Padding(
               padding: const EdgeInsets.only(top: 2),
@@ -57,15 +50,17 @@ class KasusBeispielBlock extends StatelessWidget {
     );
   }
 
-  List<TextSpan> _spans(TextStyle base, Color datColor, Color akkColor) {
+  List<TextSpan> _spans(TextStyle base) {
+    final datStil = VoxColors.kasusDativStil(base);
+    final akkStil = VoxColors.kasusAkkusativStil(base);
     final marks = <_Mark>[];
     for (final p in dativ) {
       final idx = _findPhrase(satz, p);
-      if (idx >= 0) marks.add(_Mark(idx, idx + p.length, datColor));
+      if (idx >= 0) marks.add(_Mark(idx, idx + p.length, datStil));
     }
     for (final p in akkusativ) {
       final idx = _findPhrase(satz, p);
-      if (idx >= 0) marks.add(_Mark(idx, idx + p.length, akkColor));
+      if (idx >= 0) marks.add(_Mark(idx, idx + p.length, akkStil));
     }
     if (marks.isEmpty) return [TextSpan(text: satz, style: base)];
     marks.sort((a, b) => a.start.compareTo(b.start));
@@ -79,11 +74,7 @@ class KasusBeispielBlock extends StatelessWidget {
       }
       spans.add(TextSpan(
         text : satz.substring(m.start, m.end),
-        style: base.copyWith(
-          color          : m.color,
-          backgroundColor: m.color.withValues(alpha: 0.12),
-          fontWeight     : FontWeight.w700,
-        ),
+        style: m.stil,
       ));
       cursor = m.end;
     }
@@ -110,7 +101,8 @@ class KasusBeispielBlock extends StatelessWidget {
   bool _isWordChar(String c) => RegExp(r'[0-9A-Za-zÀ-ÿ]').hasMatch(c);
 }
 
-/// Kleine Farb-Legende (Dativ ● blau · Akkusativ ● lila).
+/// Kleine Legende: «Dativ» durchgezogen, «Akkusativ» gepunktet unterstrichen
+/// — genau so, wie die Phrasen im Satz markiert sind.
 class KasusLegende extends StatelessWidget {
   const KasusLegende({super.key, this.showDativ = true, this.showAkkusativ = true});
 
@@ -119,40 +111,27 @@ class KasusLegende extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final isDark = Theme.of(context).brightness == Brightness.dark;
-    final helligkeit = isDark ? Brightness.dark : Brightness.light;
-    final dat = VoxColors.kasusDativFuer(helligkeit);
-    final akk = VoxColors.kasusAkkusativFuer(helligkeit);
+    const basis = TextStyle(fontSize: 11);
     return Padding(
       padding: const EdgeInsets.only(bottom: 4),
       child: Row(
         children: [
-          if (showDativ) ...[
-            _dot(dat),
-            const SizedBox(width: 4),
-            const Text('Dativ', style: TextStyle(fontSize: 11)),
-          ],
+          if (showDativ)
+            DeutschText('Dativ',
+                ganzeZeile: false, style: VoxColors.kasusDativStil(basis)),
           if (showDativ && showAkkusativ) const SizedBox(width: 14),
-          if (showAkkusativ) ...[
-            _dot(akk),
-            const SizedBox(width: 4),
-            const Text('Akkusativ', style: TextStyle(fontSize: 11)),
-          ],
+          if (showAkkusativ)
+            DeutschText('Akkusativ',
+                ganzeZeile: false, style: VoxColors.kasusAkkusativStil(basis)),
         ],
       ),
     );
   }
-
-  Widget _dot(Color c) => Container(
-        width: 10,
-        height: 10,
-        decoration: BoxDecoration(color: c, shape: BoxShape.circle),
-      );
 }
 
 class _Mark {
-  const _Mark(this.start, this.end, this.color);
-  final int   start;
-  final int   end;
-  final Color color;
+  const _Mark(this.start, this.end, this.stil);
+  final int       start;
+  final int       end;
+  final TextStyle stil;
 }

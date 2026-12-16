@@ -1,6 +1,7 @@
 // FILE: lib/features/verb_praep/screens/verb_praep_grammar_screen.dart
 // PURPOSE: Grammar screen for Verben mit Präpositionen — 9 section types
 import 'package:flutter/material.dart';
+import '../../../core/constants/vox_colors.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/constants/app_sizes.dart';
@@ -182,12 +183,8 @@ class _AkkDatGroup extends StatelessWidget {
     final preps = (g['prepositions'] as List? ?? []).cast<String>();
     final note  = AppL10n.loc(context, g, 'note');
     final exs   = (g['examples']   as List? ?? []).cast<Map<String, dynamic>>();
-    final id    = g['group_id']    as String? ?? '';
-    final color = id == 'always_akkusativ'
-        ? const Color(0xFF1565C0)
-        : id == 'always_dativ'
-            ? const Color(0xFF2E7D32)
-            : const Color(0xFFE65100);
+    // Kasus-Gruppe (group_id): neutral (Lukas 2026-12-16), Unterschied im Text.
+    final color = VoxColors.etikett;
 
     return Container(
       margin : const EdgeInsets.only(bottom: AppSizes.sm),

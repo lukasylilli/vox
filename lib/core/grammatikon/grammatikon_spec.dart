@@ -14,21 +14,24 @@ class GrammatikonSpec {
   static const double viewBox = 100;        // "0 0 100 100", Icon zentriert
 
   // ── Farben (fix) ─────────────────────────────────────────────
-  static const Color maskulin = Color(0xFF5DA283); // grün
-  static const Color feminin  = Color(0xFFE39F4E); // orange
-  static const Color neutral  = Color(0xFF7A4B96); // lila
-  static const Color plural   = Color(0xFFD85E5C); // rot
+  // Entscheidung Lukas 2026-12-16: maskulin blau, feminin rot, neutral grün
+  // (vorher grün/orange/lila). Plural wich deshalb von Rot auf Orange-Bernstein
+  // aus, «der/die» von Türkis (lag zwischen dem neuen Blau und Grün) auf Lila.
+  // Grün ist bewusst bläulich-dunkel und Rot heller gewählt, damit sich die
+  // beiden auch bei Rot-Grün-Schwäche wenigstens in der Helligkeit trennen.
+  static const Color maskulin = Color(0xFF2F6FDB); // blau
+  static const Color feminin  = Color(0xFFD64541); // rot
+  static const Color neutral  = Color(0xFF2E9E5B); // grün
+  static const Color plural   = Color(0xFFE8912D); // orange-bernstein
   static const Color verb     = Color(0xFFBEB8B0); // grau
   static const Color kontur   = Color(0xFF1A1A1A); // schwarz
   static const Color weiss    = Color(0xFFFFFFFF);
 
   /// Substantiviertes Adjektiv für beide Geschlechter («der/die Abgeordnete»,
-  /// Prompt-Regel 21): eigene Farbe, die sonst NIRGENDS vorkommt — weder ein
-  /// Genus (grün/orange/lila), Plural (rot), Verb (grau) noch der schwarze
-  /// Umriss der Adjektive (Entscheidung Lukas 2026-11-15: das leere Quadrat
-  /// wurde mit Adjektiven verwechselt). Türkis liegt im Farbkreis in der
-  /// einzigen Lücke zwischen den vergebenen Farben.
-  static const Color beideGenera = Color(0xFF12A5BF); // türkis
+  /// Prompt-Regel 21): eigene Farbe, die sonst NIRGENDS als Wortfarbe vorkommt
+  /// (Entscheidung Lukas 2026-11-15: das leere Quadrat wurde mit Adjektiven
+  /// verwechselt). Seit 2026-12-16 Lila: blau (der) + rot (die) = lila.
+  static const Color beideGenera = Color(0xFF8E5BB5); // lila
 
   /// Symbolfarbe → Farbe für den WORT-Text. Schwarz (Umriss) wäre im Dark
   /// Mode unlesbar, und [beideGenera] gehört nur dem Symbol (das Wort bleibt

@@ -1,6 +1,7 @@
 // FILE: lib/features/dativ_verben/widgets/case_highlight_text.dart
 //
-// Färbt Dativ (blau) und Akkusativ (lila) im Beispielsatz.
+// Markiert Dativ (durchgezogen unterstrichen) und Akkusativ (gepunktet
+// unterstrichen) im Beispielsatz — ohne Farbe (Lukas 2026-12-16).
 // PRIMÄR datengetrieben: liegt `caseRoles` vor, werden GENAU die dort
 // genannten Phrasen gefärbt (deterministisch, korrekt).
 // FALLBACK: ohne Annotation greift die alte Pronomen-/Artikel-Heuristik.
@@ -23,12 +24,6 @@ class CaseHighlightText extends StatelessWidget {
   final CaseRoles? caseRoles;
   final TextStyle? style;
 
-  // Farbpalette — einzige Quelle: VoxColors.kasus*
-  static const _datLight = VoxColors.kasusDativ;
-  static const _akkLight = VoxColors.kasusAkkusativ;
-  static const _datDark  = VoxColors.kasusDativDark;
-  static const _akkDark  = VoxColors.kasusAkkusativDark;
-
   // Pronomen / Artikel für den Heuristik-Fallback
   static const _dativPronouns = {
     'mir', 'dir', 'ihm', 'ihr', 'uns', 'euch', 'ihnen',
@@ -42,30 +37,29 @@ class CaseHighlightText extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final base   = style ?? Theme.of(context).textTheme.bodyLarge ?? const TextStyle();
-    final isDark = Theme.of(context).brightness == Brightness.dark;
-
-    final datColor = isDark ? _datDark : _datLight;
-    final akkColor = isDark ? _akkDark : _akkLight;
+    // Stil — einzige Quelle: VoxColors.kasus*Stil
+    final datStil = VoxColors.kasusDativStil(base);
+    final akkStil = VoxColors.kasusAkkusativStil(base);
 
     final spans = (caseRoles != null && !caseRoles!.isEmpty)
-        ? _annotatedSpans(base, datColor, akkColor)
-        : _heuristicSpans(base, datColor, akkColor);
+        ? _annotatedSpans(base, datStil, akkStil)
+        : _heuristicSpans(base, datStil, akkStil);
 
     return DeutschRichText(TextSpan(children: spans));
   }
 
   // ─── Datengetrieben: exakte Phrasen aus caseRoles färben ──────────────────
 
-  List<TextSpan> _annotatedSpans(TextStyle base, Color datColor, Color akkColor) {
-    // Intervalle [start, end) im Satz + Farbe sammeln
+  List<TextSpan> _annotatedSpans(TextStyle base, TextStyle datStil, TextStyle akkStil) {
+    // Intervalle [start, end) im Satz + Stil sammeln
     final marks = <_Mark>[];
     for (final p in caseRoles!.dativ) {
       final idx = _findPhrase(sentence, p);
-      if (idx >= 0) marks.add(_Mark(idx, idx + p.length, datColor));
+      if (idx >= 0) marks.add(_Mark(idx, idx + p.length, datStil));
     }
     for (final p in caseRoles!.akkusativ) {
       final idx = _findPhrase(sentence, p);
-      if (idx >= 0) marks.add(_Mark(idx, idx + p.length, akkColor));
+      if (idx >= 0) marks.add(_Mark(idx, idx + p.length, akkStil));
     }
     if (marks.isEmpty) return [TextSpan(text: sentence, style: base)];
 
@@ -80,11 +74,7 @@ class CaseHighlightText extends StatelessWidget {
       }
       spans.add(TextSpan(
         text : sentence.substring(m.start, m.end),
-        style: base.copyWith(
-          color          : m.color,
-          backgroundColor: m.color.withValues(alpha: 0.12),
-          fontWeight     : FontWeight.w700,
-        ),
+        style: m.stil,
       ));
       cursor = m.end;
     }
@@ -112,7 +102,7 @@ class CaseHighlightText extends StatelessWidget {
 
   // ─── Fallback-Heuristik (nur für nicht annotierte Verben) ─────────────────
 
-  List<TextSpan> _heuristicSpans(TextStyle base, Color datColor, Color akkColor) {
+  List<TextSpan> _heuristicSpans(TextStyle base, TextStyle datStil, TextStyle akkStil) {
     if (caseType == CaseType.akkusativOnlyConfusable) {
       return [TextSpan(text: sentence, style: base)];
     }
@@ -144,22 +134,14 @@ class CaseHighlightText extends StatelessWidget {
         final (group, advance) = _collectGroup(words, i);
         spans.add(TextSpan(
           text : group,
-          style: base.copyWith(
-            color          : datColor,
-            backgroundColor: datColor.withValues(alpha: 0.12),
-            fontWeight     : FontWeight.w700,
-          ),
+          style: datStil,
         ));
         i += advance;
       } else if (isAkk) {
         final (group, advance) = _collectGroup(words, i);
         spans.add(TextSpan(
           text : group,
-          style: base.copyWith(
-            color          : akkColor,
-            backgroundColor: akkColor.withValues(alpha: 0.10),
-            fontWeight     : FontWeight.w700,
-          ),
+          style: akkStil,
         ));
         i += advance;
       } else {
@@ -202,8 +184,8 @@ class CaseHighlightText extends StatelessWidget {
 }
 
 class _Mark {
-  const _Mark(this.start, this.end, this.color);
-  final int   start;
-  final int   end;
-  final Color color;
+  const _Mark(this.start, this.end, this.stil);
+  final int       start;
+  final int       end;
+  final TextStyle stil;
 }

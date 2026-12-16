@@ -1,5 +1,6 @@
 // FILE: lib/features/unregelm_verben/screens/unregelm_grammar_screen.dart
 import 'package:flutter/material.dart';
+import '../../../core/constants/vox_colors.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/constants/app_sizes.dart';
@@ -143,13 +144,6 @@ class _VerbTypes extends StatelessWidget {
   const _VerbTypes(this.s);
   final Map<String, dynamic> s;
 
-  static const _colors = {
-    'stark'    : Color(0xFF1565C0),
-    'gemischt' : Color(0xFFE65100),
-    'modal'    : Color(0xFF2E7D32),
-    'irregular': Color(0xFF6A1B9A),
-  };
-
   @override
   Widget build(BuildContext context) {
     final types = (s['types'] as List<dynamic>).cast<Map<String, dynamic>>();
@@ -158,8 +152,8 @@ class _VerbTypes extends StatelessWidget {
       children: [
         _SectionTitle(AppL10n.loc(context, s, 'title')),
         ...types.map((t) {
-          final tid   = t['type_id'] as String;
-          final color = _colors[tid] ?? Colors.blueGrey;
+          // Verbtyp-Etikett: neutral, Unterschied nur im Text (Lukas 2026-12-16).
+          final color = VoxColors.etikett;
           return _GrammarCard(
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -568,11 +562,8 @@ class _HabenSein extends StatelessWidget {
           ),
         ...rules.map((r) {
           final aux      = r['auxiliary'] as String;
-          final color    = aux == 'sein'
-              ? const Color(0xFFC62828)
-              : aux == 'haben'
-                  ? const Color(0xFF00695C)
-                  : const Color(0xFF6A1B9A);
+          // Hilfsverb-Etikett: neutral (Lukas 2026-12-16).
+          final color    = VoxColors.etikett;
           final examples =
               (r['examples'] as List<dynamic>).cast<Map<String, dynamic>>();
 

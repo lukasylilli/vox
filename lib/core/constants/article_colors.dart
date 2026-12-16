@@ -8,7 +8,10 @@
 //    einmal Plural. Für Lernende, die sich Farben einprägen, sind das zwei
 //    einander widersprechende Systeme.
 //    Gewonnen hat das Grammatikon-System, weil es zusätzlich Form = Kasus
-//    trägt und eine eigene Pluralfarbe kennt. Diese Datei hält nur noch die
+//    trägt und eine eigene Pluralfarbe kennt. (2026-12-16, Lukas: die Farben
+//    selbst sind jetzt der=blau, die=rot, das=grün, Plural=orange — aber
+//    weiterhin NUR in grammatikon_spec.dart, Plural mit eigener Farbe.)
+//    Diese Datei hält nur noch die
 //    Zuordnung Artikel → Genus und reicht die Farbe durch (Puzzling: keine
 //    zweite Farbtabelle). Farbe ändern = ausschließlich grammatikon_spec.dart.
 import 'package:flutter/material.dart';
@@ -20,14 +23,14 @@ enum GermanArticle { der, die, das, none }
 class ArticleColors {
   ArticleColors._();
 
-  static const der  = GrammatikonSpec.maskulin; // grün
-  static const die  = GrammatikonSpec.feminin;  // orange
-  static const das  = GrammatikonSpec.neutral;  // lila
+  static const der  = GrammatikonSpec.maskulin; // blau
+  static const die  = GrammatikonSpec.feminin;  // rot
+  static const das  = GrammatikonSpec.neutral;  // grün
   static const none = GrammatikonSpec.verb;     // grau
 
   /// Plural hat im Grammatikon eine eigene Farbe — hier mitgeführt, damit
   /// Listen sie nutzen können, ohne GrammatikonSpec direkt zu importieren.
-  static const plural = GrammatikonSpec.plural; // rot
+  static const plural = GrammatikonSpec.plural; // orange
 
   static Color forArticle(GermanArticle article) => switch (article) {
     GermanArticle.der  => der,

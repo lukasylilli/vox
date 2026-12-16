@@ -10,14 +10,9 @@ class CaseTypeBadge extends StatelessWidget {
   final CaseType caseType;
   final bool     small;
 
-  static Color colorFor(CaseType ct, BuildContext context) {
-    final isDark = Theme.of(context).brightness == Brightness.dark;
-    return switch (ct) {
-      CaseType.datumOnly                 => isDark ? VoxColors.kasusDativDark : VoxColors.kasusDativ,
-      CaseType.dativAkkusativ            => isDark ? VoxColors.kasusAkkusativDark : VoxColors.kasusAkkusativ,
-      CaseType.akkusativOnlyConfusable   => isDark ? const Color(0xFFFF8A65) : const Color(0xFFBF360C),
-    };
-  }
+  /// Seit 2026-12-16 (Lukas) für alle Typen dieselbe neutrale Etikett-Farbe;
+  /// der Unterschied steht im Text (Kasus-Formen ◀/◆ erst nach Freigabe).
+  static Color colorFor(CaseType ct, BuildContext context) => VoxColors.etikett;
 
   @override
   Widget build(BuildContext context) {

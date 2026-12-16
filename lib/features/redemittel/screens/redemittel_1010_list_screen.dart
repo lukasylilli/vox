@@ -361,7 +361,7 @@ class _PhraseCard extends StatelessWidget {
                 children: [
                   VoxBadge.level(phrase.cefrLevel, small: true),
                   const SizedBox(height: 4),
-                  VoxRegisterDot(register: phrase.register),
+                  VoxRegisterLabel(register: phrase.register),
                 ],
               ),
             ],

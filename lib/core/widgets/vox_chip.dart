@@ -6,22 +6,24 @@
 import 'package:flutter/material.dart';
 
 import '../constants/vox_colors.dart';
+import 'deutsch_text.dart';
 
-/// 8px register indicator dot (formal=blue, colloquial=green, informal=orange,
-/// neutral=grey) — used in phrase/verb list cards.
-class VoxRegisterDot extends StatelessWidget {
-  const VoxRegisterDot({super.key, required this.register, this.size = 8});
+/// Register-Etikett («Formell», «Umgangssprachlich», «Informell», «Neutral»)
+/// in Listenkarten. Ersetzt seit 2026-12-16 (Lukas) den früheren Farbpunkt:
+/// Etiketten sind neutral, der Unterschied steht als Text da.
+class VoxRegisterLabel extends StatelessWidget {
+  const VoxRegisterLabel({super.key, required this.register});
 
   final String register;
-  final double size;
 
   @override
-  Widget build(BuildContext context) => Container(
-        width : size,
-        height: size,
-        decoration: BoxDecoration(
-          color: VoxColors.register(register),
-          shape: BoxShape.circle,
+  Widget build(BuildContext context) => DeutschText(
+        VoxColors.registerEtikett(register),
+        ganzeZeile: false, // Etikett
+        style: const TextStyle(
+          fontSize  : 10,
+          fontWeight: FontWeight.w600,
+          color     : VoxColors.etikett,
         ),
       );
 }

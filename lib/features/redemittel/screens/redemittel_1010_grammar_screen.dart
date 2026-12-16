@@ -1,5 +1,6 @@
 // FILE: lib/features/redemittel/screens/redemittel_1010_grammar_screen.dart
 import 'package:flutter/material.dart';
+import '../../../core/constants/vox_colors.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -466,9 +467,9 @@ class _RegisterOverview extends StatelessWidget {
     final total = phrases.length;
 
     final regs = [
-      ('formal',     'Formell',           const Color(0xFF1565C0)),
-      ('neutral',    'Neutral',           const Color(0xFF455A64)),
-      ('colloquial', 'Umgangssprachlich', const Color(0xFF2E7D32)),
+      ('formal',     'Formell',           VoxColors.etikett),
+      ('neutral',    'Neutral',           VoxColors.etikett),
+      ('colloquial', 'Umgangssprachlich', VoxColors.etikett),
     ];
 
     return Card(

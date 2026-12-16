@@ -1,5 +1,6 @@
 // FILE: lib/features/trennbar_verben/screens/trennbar_grammar_screen.dart
 import 'package:flutter/material.dart';
+import '../../../core/constants/vox_colors.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/constants/app_sizes.dart';
@@ -141,12 +142,8 @@ class _CategoryBlock extends StatelessWidget {
   const _CategoryBlock(this.cat);
   final Map<String, dynamic> cat;
 
-  static Color _typeColor(String type) => switch (type) {
-        'trennbar'       => const Color(0xFF0277BD),
-        'untrennbar'     => const Color(0xFF2E7D32),
-        'wechselpraefix' => const Color(0xFFBF360C),
-        _                => const Color(0xFF455A64),
-      };
+  // Verbtyp-Etikett: neutral, Unterschied nur im Text (Lukas 2026-12-16).
+  static Color _typeColor(String type) => VoxColors.etikett;
 
   @override
   Widget build(BuildContext context) {
@@ -376,12 +373,7 @@ class _TypedPrefixCell extends StatelessWidget {
   final String prefix;
   final String type;
 
-  static Color _color(String t) => switch (t) {
-        'trennbar'       => const Color(0xFF0277BD),
-        'untrennbar'     => const Color(0xFF2E7D32),
-        'wechselpraefix' => const Color(0xFFBF360C),
-        _                => const Color(0xFF455A64),
-      };
+  static Color _color(String t) => VoxColors.etikett;
 
   @override
   Widget build(BuildContext context) {

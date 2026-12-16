@@ -18,24 +18,23 @@ abstract final class VoxColors {
   static const error       = AppColors.error;
   static const warning     = AppColors.warning;
 
-  // ── CEFR level colors ──────────────────────────────────────────────────────
-  static const cefrA1       = Color(0xFF1565C0); // blue
-  static const cefrA2       = Color(0xFF0277BD); // light blue
-  static const cefrB1       = Color(0xFF2E7D32); // green
-  static const cefrB2       = Color(0xFF558B2F); // light green
-  static const cefrC1       = Color(0xFF6A1B9A); // purple
-  static const cefrC2       = Color(0xFF880E4F); // dark pink
-  static const cefrFallback = Color(0xFF546E7A); // blue-grey
+  // ── Etiketten: eine neutrale Farbe (Lukas 2026-12-16) ──────────────────
+  // Niveau (A1–C2), Register, Wortart, Verbtyp und Kasus-Etiketten tragen
+  // KEINE eigene Farbe mehr: Blau/Rot/Grün/Orange/Lila gehören allein den
+  // Artikeln (GrammatikonSpec). Unterschieden wird nur durch den Text (und,
+  // wo Lukas sie freigibt, durch die Grammatikon-Formen).
+  static const etikett = Color(0xFF607D8B); // blau-grau
 
-  static Color cefr(String level) => switch (level.toLowerCase()) {
-        'a1' => cefrA1,
-        'a2' => cefrA2,
-        'b1' => cefrB1,
-        'b2' => cefrB2,
-        'c1' => cefrC1,
-        'c2' => cefrC2,
-        _    => cefrFallback,
-      };
+  // Die Namen bleiben, damit Aufrufer sich nicht ändern — alle = [etikett].
+  static const cefrA1       = etikett;
+  static const cefrA2       = etikett;
+  static const cefrB1       = etikett;
+  static const cefrB2       = etikett;
+  static const cefrC1       = etikett;
+  static const cefrC2       = etikett;
+  static const cefrFallback = etikett;
+
+  static Color cefr(String level) => etikett;
 
   // ── Article colors (delegates) ─────────────────────────────────────────────
   static const der = ArticleColors.der;
@@ -44,35 +43,33 @@ abstract final class VoxColors {
 
   static Color article(String? a) => ArticleColors.forString(a);
 
-  // ── Register colors (formal / neutral / colloquial / informal) ────────────
-  static const registerFormal     = Color(0xFF1565C0); // blue
-  static const registerNeutral    = Color(0xFF455A64); // blue-grey
-  static const registerColloquial = Color(0xFF2E7D32); // green
-  static const registerInformal   = Color(0xFFE65100); // orange
+  // ── Register (formal / neutral / colloquial / informal) ─────────────────
+  // Neutral wie alle Etiketten; der Unterschied steht als Text da
+  // ([registerEtikett], VoxRegisterLabel).
+  static const registerFormal     = etikett;
+  static const registerNeutral    = etikett;
+  static const registerColloquial = etikett;
+  static const registerInformal   = etikett;
 
-  static Color register(String r) => switch (r.toLowerCase()) {
-        'formal'     => registerFormal,
-        'colloquial' => registerColloquial,
-        'informal'   => registerInformal,
-        _            => registerNeutral,
+  static Color register(String r) => etikett;
+
+  /// Kurzer deutscher Text für das Register (ersetzt den früheren Farbpunkt).
+  static String registerEtikett(String r) => switch (r.toLowerCase()) {
+        'formal'     => 'Formell',
+        'colloquial' => 'Umgangssprachlich',
+        'informal'   => 'Informell',
+        _            => 'Neutral',
       };
 
-  // ── Word type colors ───────────────────────────────────────────────────────
-  static const typeNomen     = Color(0xFF1565C0);
-  static const typeVerb      = Color(0xFF2E7D32);
-  static const typeAdjektiv  = Color(0xFF6A1B9A);
-  static const typeAdverb    = Color(0xFF00838F);
-  static const typeKonnektor = Color(0xFFAD1457);
-  static const typeFallback  = Color(0xFF455A64);
+  // ── Wortart ───────────────────────────────────────────────────────────────
+  static const typeNomen     = etikett;
+  static const typeVerb      = etikett;
+  static const typeAdjektiv  = etikett;
+  static const typeAdverb    = etikett;
+  static const typeKonnektor = etikett;
+  static const typeFallback  = etikett;
 
-  static Color wordType(String t) => switch (t.toLowerCase()) {
-        'nomen' || 'noun'          => typeNomen,
-        'verb'                     => typeVerb,
-        'adjektiv' || 'adjective'  => typeAdjektiv,
-        'adverb'                   => typeAdverb,
-        'konnektor' || 'connector' => typeKonnektor,
-        _                          => typeFallback,
-      };
+  static Color wordType(String t) => etikett;
 
   // ── Quiz feedback colors ───────────────────────────────────────────────────
   static const quizCorrect  = AppColors.success;
@@ -81,15 +78,19 @@ abstract final class VoxColors {
   static const quizNeutral  = Color(0xFF78909C);
 
   // ── Kasus im Beispielsatz (einzige Quelle — Audit 2026-11-11) ─────────────
-  // Dativ = blau, Akkusativ = lila; je eine helle Fassung für den Dark Mode.
-  // Nicht verwechseln mit den Artikelfarben (nur GrammatikonSpec).
-  static const kasusDativ          = Color(0xFF1565C0);
-  static const kasusAkkusativ      = Color(0xFF6A1B9A);
-  static const kasusDativDark      = Color(0xFF82B1FF);
-  static const kasusAkkusativDark  = Color(0xFFCE93D8);
-
-  static Color kasusDativFuer(Brightness b) =>
-      b == Brightness.dark ? kasusDativDark : kasusDativ;
-  static Color kasusAkkusativFuer(Brightness b) =>
-      b == Brightness.dark ? kasusAkkusativDark : kasusAkkusativ;
+  // Seit 2026-12-16 (Lukas) OHNE Farbe — Blau/Lila gehören den Artikeln:
+  // Dativ = durchgezogene Unterstreichung, Akkusativ = gepunktete, beide in
+  // der normalen Textfarbe und fett.
+  static TextStyle kasusDativStil(TextStyle basis) => basis.copyWith(
+        fontWeight         : FontWeight.w700,
+        decoration         : TextDecoration.underline,
+        decorationStyle    : TextDecorationStyle.solid,
+        decorationThickness: 2,
+      );
+  static TextStyle kasusAkkusativStil(TextStyle basis) => basis.copyWith(
+        fontWeight         : FontWeight.w700,
+        decoration         : TextDecoration.underline,
+        decorationStyle    : TextDecorationStyle.dotted,
+        decorationThickness: 2.5,
+      );
 }

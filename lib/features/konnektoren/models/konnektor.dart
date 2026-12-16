@@ -1,5 +1,6 @@
 // FILE: lib/features/konnektoren/models/konnektor.dart
 import 'package:flutter/material.dart';
+import '../../../core/constants/vox_colors.dart';
 
 enum ConnectorType {
   nullposition,
@@ -169,15 +170,8 @@ class Konnektor {
     noteEn         : (j['note_en'] as String?) ?? '',
   );
 
-  static Color colorFor(ConnectorType ct, BuildContext context) {
-    final dark = Theme.of(context).brightness == Brightness.dark;
-    return switch (ct) {
-      ConnectorType.nullposition    => dark ? const Color(0xFF82B1FF) : const Color(0xFF1565C0),
-      ConnectorType.nebensatz       => dark ? const Color(0xFF81C784) : const Color(0xFF2E7D32),
-      ConnectorType.adverbial       => dark ? const Color(0xFFFFB74D) : const Color(0xFFE65100),
-      ConnectorType.doppelkonnektor => dark ? const Color(0xFFCE93D8) : const Color(0xFF6A1B9A),
-      ConnectorType.praeposition    => dark ? const Color(0xFFBCAAA4) : const Color(0xFF4E342E),
-      ConnectorType.relativsatz     => dark ? const Color(0xFFEF9A9A) : const Color(0xFFC62828),
-    };
-  }
+  /// Konnektor-Typ-Etikett: seit 2026-12-16 (Lukas) neutral — Blau/Rot/
+  /// Grün/Orange/Lila gehören den Artikeln; der Typ steht im Text.
+  static Color colorFor(ConnectorType ct, BuildContext context) =>
+      VoxColors.etikett;
 }
