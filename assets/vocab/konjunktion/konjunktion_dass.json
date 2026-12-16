@@ -1,0 +1,186 @@
+{
+  "schema": "3.0",
+  "id": "konjunktion_dass",
+  "wort": "dass",
+  "wortart": "konjunktion",
+  "uebersetzung": {
+    "fa": [
+      "که"
+    ],
+    "en": [
+      "that"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "das",
+  "anmerkung": "Leitet Inhaltssätze ein (Subjekt, Objekt, Attribut: die Tatsache, dass …); Verb am Ende; immer mit Komma. Nicht verwechseln mit dem Artikel/Pronomen «das».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich glaube, dass er morgen kommt.",
+      "uebersetzung": {
+        "fa": "فکر می‌کنم که او فردا می‌آید.",
+        "en": "I think that he is coming tomorrow."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Tatsache, dass so viele Leute gekommen sind, zeigt das große Interesse.",
+      "uebersetzung": {
+        "fa": "این واقعیت که این‌قدر آدم آمده‌اند، علاقه‌ی زیاد را نشان می‌دهد.",
+        "en": "The fact that so many people came shows the great interest."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich hoffe, dass du kommst.",
+      "uebersetzung": {
+        "fa": "امیدوارم که بیایی.",
+        "en": "I hope that you'll come."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Er weiß, dass das falsch ist.",
+      "uebersetzung": {
+        "fa": "می‌داند که این اشتباه است.",
+        "en": "He knows that this is wrong."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Ich finde, dass das eine gute Idee ist.",
+      "uebersetzung": {
+        "fa": "فکر می‌کنم که این ایده خوبی است.",
+        "en": "I think that this is a good idea."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "فعل اصلی + , + dass + فاعل + ... + فعل (آخر)",
+        "en": "main verb + , + dass + subject + ... + verb (final)"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "dass بعد از افعالی مثل sagen, glauben, hoffen, wissen, finden, denken می‌آید — فعل به آخر می‌رود",
+        "en": "dass follows verbs like sagen, glauben, hoffen, wissen, finden, denken — verb goes to the end"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "'Ich hoffe, dass du kommst bald' ❌ → 'dass du bald kommst' ✓ (قید زمان قبل از فعل می‌آید)",
+        "en": "'Ich hoffe, dass du kommst bald' ❌ → 'dass du bald kommst' ✓ (the time adverb precedes the verb)"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "ob: ob برای سؤال غیرمستقیم (آیا...) استفاده می‌شود؛ dass برای بیان واقعیت/عقیده",
+        "en": "ob: ob for indirect yes/no questions (whether); dass for stating facts/opinions"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "untertyp": "subordinierend",
+    "wortstellung": "verb_am_ende",
+    "bedeutungskategorie": "modal",
+    "zweiteilig": null,
+    "register": "neutral",
+    "alternativen": [
+      {
+        "wort": "Hauptsatz ohne dass",
+        "wortstellung": "position_0_normal",
+        "hinweis": "nach glauben, sagen u. a. auch: Ich glaube, er kommt morgen."
+      },
+      {
+        "wort": "zu + Infinitiv",
+        "wortstellung": "position_0_normal",
+        "hinweis": "bei gleichem Subjekt: Ich hoffe, morgen zu kommen."
+      }
+    ],
+    "beispielsatz_paar": {
+      "satz1": "Ich weiß, dass du recht hast.",
+      "satz2": "Ich weiß, du hast recht."
+    }
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "ob",
+        "wortart": "konjunktion",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آیا، که آیا",
+          "en": "whether"
+        },
+        "id_ref": "konjunktion_ob"
+      },
+      {
+        "wort": "sagen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گفتن",
+          "en": "to say"
+        },
+        "id_ref": "verb_sagen"
+      },
+      {
+        "wort": "glauben",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "باور داشتن، فکر کردن",
+          "en": "to believe"
+        },
+        "id_ref": "verb_glauben"
+      },
+      {
+        "wort": "hoffen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "امیدوار بودن",
+          "en": "to hope"
+        },
+        "id_ref": "verb_hoffen"
+      },
+      {
+        "wort": "sodass",
+        "wortart": "konjunktion",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "به طوری که",
+          "en": "so that"
+        },
+        "id_ref": "konjunktion_sodass"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
