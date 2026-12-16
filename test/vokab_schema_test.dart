@@ -263,6 +263,12 @@ void main() {
       expect(vokabId('ausdruck', 'Ich bin der Meinung/Ansicht, dass …'),
           'ausdruck_ich_bin_der_meinung_ansicht_dass');
       expect(vokabId('ausdruck', 'Öl ins Feuer gießen'), 'ausdruck_oel_ins_feuer_giessen');
+      // Zweiteilige Konjunktion (Regel 22, Deck ⑧ 2026-12-16): ohne «…».
+      expect(vokabId('konjunktion', 'entweder … oder'),
+          'konjunktion_entweder_oder');
+      expect(vokabId('konjunktion', 'nicht nur … sondern auch'),
+          'konjunktion_nicht_nur_sondern_auch');
+      expect(vokabId('konjunktion', 'als ob'), 'konjunktion_als_ob');
       expect(vokabId('nomen', 'der Kühlschrank'), 'nomen_kuehlschrank'); // unverändert
     });
     test('unbekannter typ ⇒ Warnung', () {
@@ -420,5 +426,28 @@ void main() {
             contains('mutter'), reason: '$falsch');
       }
     });
+  });
+
+  test('zweiteilige Konjunktion: erster Teil im Beispiel genügt (Regel 22)',
+      () {
+    final k = <String, dynamic>{
+      'schema': '3.0',
+      'id': 'konjunktion_entweder_oder',
+      'wort': 'entweder … oder',
+      'wortart': 'konjunktion',
+      'uebersetzung': {'fa': ['یا … یا'], 'en': ['either … or']},
+      'niveau': 'A2',
+      'beispiele': [
+        {'niveau': 'A2', 'satz': 'Entweder du kommst, oder du bleibst.',
+          'uebersetzung': {'fa': 'یا می‌آیی یا می‌مانی.', 'en': 'Either you come or you stay.'}},
+        {'niveau': 'B1', 'satz': 'Wir fahren entweder mit dem Zug oder mit dem Bus.',
+          'uebersetzung': {'fa': 'یا با قطار می‌رویم یا با اتوبوس.', 'en': 'We go either by train or by bus.'}},
+      ],
+      'details': {'untertyp': 'koordinierend', 'wortstellung': 'position_0_normal',
+        'bedeutungskategorie': 'alternativ',
+        'zweiteilig': {'teil1': 'entweder', 'teil2': 'oder'}},
+    };
+    final p = vokabPruefeKarte(k);
+    expect(p.warnungen.where((w) => w.contains('Zielwort')), isEmpty);
   });
 }
