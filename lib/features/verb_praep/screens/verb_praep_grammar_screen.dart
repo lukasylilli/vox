@@ -1,6 +1,7 @@
 // FILE: lib/features/verb_praep/screens/verb_praep_grammar_screen.dart
 // PURPOSE: Grammar screen for Verben mit Präpositionen — 9 section types
 import 'package:flutter/material.dart';
+import '../../../core/grammatikon/grammatikon_etiketten.dart';
 import '../../../core/constants/vox_colors.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -183,8 +184,9 @@ class _AkkDatGroup extends StatelessWidget {
     final preps = (g['prepositions'] as List? ?? []).cast<String>();
     final note  = AppL10n.loc(context, g, 'note');
     final exs   = (g['examples']   as List? ?? []).cast<Map<String, dynamic>>();
-    // Kasus-Gruppe (group_id): neutral (Lukas 2026-12-16), Unterschied im Text.
+    // Kasus-Gruppe: neutral + Präpositions-Kapsel (Lukas 2026-12-16).
     final color = VoxColors.etikett;
+    final form  = GrammatikonEtiketten.praepGruppe(g['group_id'] as String? ?? '');
 
     return Container(
       margin : const EdgeInsets.only(bottom: AppSizes.sm),
@@ -197,9 +199,16 @@ class _AkkDatGroup extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title,
-              style: TextStyle(
-                  fontWeight: FontWeight.w700, color: color, fontSize: 13)),
+          Row(
+            children: [
+              EtikettSymbol(form, size: 26),
+              Expanded(
+                child: Text(title,
+                    style: TextStyle(
+                        fontWeight: FontWeight.w700, color: color, fontSize: 13)),
+              ),
+            ],
+          ),
           if (preps.isNotEmpty) ...[
             const SizedBox(height: 6),
             Wrap(

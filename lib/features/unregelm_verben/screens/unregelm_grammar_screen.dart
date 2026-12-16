@@ -1,5 +1,6 @@
 // FILE: lib/features/unregelm_verben/screens/unregelm_grammar_screen.dart
 import 'package:flutter/material.dart';
+import '../../../core/grammatikon/grammatikon_etiketten.dart';
 import '../../../core/constants/vox_colors.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -152,20 +153,17 @@ class _VerbTypes extends StatelessWidget {
       children: [
         _SectionTitle(AppL10n.loc(context, s, 'title')),
         ...types.map((t) {
-          // Verbtyp-Etikett: neutral, Unterschied nur im Text (Lukas 2026-12-16).
+          // Verbtyp-Etikett: neutral + Grammatikon-Form (Lukas 2026-12-16).
           final color = VoxColors.etikett;
+          final form  = GrammatikonEtiketten.verbTyp(t['type_id'] as String);
           return _GrammarCard(
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Container(
-                  width : 4, height: 50,
-                  decoration: BoxDecoration(
-                    color       : color,
-                    borderRadius: BorderRadius.circular(2),
-                  ),
-                ),
-                const SizedBox(width: 12),
+                if (form != null)
+                  EtikettSymbol(form, size: 32, abstand: 12)
+                else
+                  const SizedBox(width: 44),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -473,6 +471,7 @@ class _PraesensVowel extends StatelessWidget {
                 children: [
                   Row(
                     children: [
+                      EtikettSymbol(GrammatikonEtiketten.hilfsverb(aux), size: 22),
                       Container(
                         padding: const EdgeInsets.symmetric(
                             horizontal: 8, vertical: 3),

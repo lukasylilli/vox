@@ -1,5 +1,6 @@
 // FILE: lib/features/trennbar_verben/screens/trennbar_grammar_screen.dart
 import 'package:flutter/material.dart';
+import '../../../core/grammatikon/grammatikon_etiketten.dart';
 import '../../../core/constants/vox_colors.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -172,11 +173,18 @@ class _CategoryBlock extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title,
-              style: TextStyle(
-                  fontWeight: FontWeight.w700,
-                  color     : color,
-                  fontSize  : 13)),
+          Row(
+            children: [
+              EtikettSymbol(GrammatikonEtiketten.verbTyp(type)),
+              Expanded(
+                child: Text(title,
+                    style: TextStyle(
+                        fontWeight: FontWeight.w700,
+                        color     : color,
+                        fontSize  : 13)),
+              ),
+            ],
+          ),
           if (expl.isNotEmpty) ...[
             const SizedBox(height: 4),
             Text(expl,
@@ -380,13 +388,21 @@ class _TypedPrefixCell extends StatelessWidget {
     final color = _color(type);
     return Padding(
       padding: const EdgeInsets.all(6),
-      child: DeutschText(ganzeZeile: false,
-        prefix,
-        style: TextStyle(
-          fontSize  : 12,
-          fontWeight: FontWeight.w700,
-          color     : color,
-        ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          EtikettSymbol(GrammatikonEtiketten.verbTyp(type), size: 14, abstand: 4),
+          Flexible(
+            child: DeutschText(ganzeZeile: false,
+              prefix,
+              style: TextStyle(
+                fontSize  : 12,
+                fontWeight: FontWeight.w700,
+                color     : color,
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }

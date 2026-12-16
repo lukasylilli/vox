@@ -1,5 +1,6 @@
 // FILE: lib/features/konnektoren/widgets/connector_type_badge.dart
 import 'package:flutter/material.dart';
+import '../../../core/grammatikon/grammatikon_etiketten.dart';
 
 import '../models/konnektor.dart';
 import '../../../core/widgets/deutsch_text.dart';
@@ -25,14 +26,21 @@ class ConnectorTypeBadge extends StatelessWidget {
         borderRadius: BorderRadius.circular(radius),
         border      : Border.all(color: color.withValues(alpha: 0.4)),
       ),
-      child: DeutschText(
-        connectorType.labelDe,
-        ganzeZeile: false, // Abzeichen
-        style: TextStyle(
-          fontSize  : fSize,
-          color     : color,
-          fontWeight: FontWeight.w600,
-        ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          EtikettSymbol(GrammatikonEtiketten.konnektor(connectorType.name),
+              size: small ? 11 : 15, abstand: 4),
+          DeutschText(
+            connectorType.labelDe,
+            ganzeZeile: false, // Abzeichen
+            style: TextStyle(
+              fontSize  : fSize,
+              color     : color,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+        ],
       ),
     );
   }

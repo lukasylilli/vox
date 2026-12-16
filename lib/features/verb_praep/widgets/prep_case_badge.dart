@@ -1,6 +1,7 @@
 // FILE: lib/features/verb_praep/widgets/prep_case_badge.dart
 // PURPOSE: Small chip badge showing preposition case (Akkusativ/Dativ)
 import 'package:flutter/material.dart';
+import '../../../core/grammatikon/grammatikon_etiketten.dart';
 import '../../../core/constants/vox_colors.dart';
 
 import '../models/verb_praep.dart';
@@ -23,13 +24,26 @@ class PrepCaseBadge extends StatelessWidget {
         borderRadius: BorderRadius.circular(6),
         border      : Border.all(color: color.withValues(alpha: 0.4)),
       ),
-      child: Text(
-        AppL10n.t(context, prepCase.labelFa),
-        style: TextStyle(
-          fontSize  : 11,
-          fontWeight: FontWeight.w700,
-          color     : color,
-        ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          EtikettSymbol(
+            GrammatikonEtiketten.kasus(switch (prepCase) {
+              PrepositionCase.akkusativ => 'akkusativ',
+              PrepositionCase.dativ     => 'dativ',
+            }),
+            size: 13,
+            abstand: 4,
+          ),
+          Text(
+            AppL10n.t(context, prepCase.labelFa),
+            style: TextStyle(
+              fontSize  : 11,
+              fontWeight: FontWeight.w700,
+              color     : color,
+            ),
+          ),
+        ],
       ),
     );
   }

@@ -63,11 +63,24 @@ class GrammatikonSpec {
   // kurve_welle    ~   Wellenlinie (Subjunktion)
   // kreis_mit_linie ○— Kreis mit horizontaler Linie (Konjunktionaladverb)
   // stern          *   (Partikel)
+  // ── Verben, Entscheidung Lukas 2026-12-16 (bestehende Formen unverändert) ──
+  // blob_halb          Kreis, rechte Hälfte wellig (gemischtes Verb)
+  // blob_irregulaer    welliger Kreis mit dickem schwarzem Rand (unregelmäßig:
+  //                    sein, haben, werden …; verbklasse "unregelmaessig")
+  // innen ring_mitte   Ring in der Mitte = trennbar (wie doppel_*)
+  // innen ring_rand    Ring klebt innen am linken Rand = untrennbar (Präfix fest)
+  // ── Nur Etiketten auf Grammatikseiten (nie Wortsymbol) ──
+  // wechsel_kreis      Ring links fest, rechts gestrichelt (Wechselpräfix)
+  // hilfsverb_sein     Kreis mit Pfeil   · hilfsverb_haben  Kreis mit Punkt
+  // dativ_akkusativ    ◀ ◆ nebeneinander (Kasus-Etikett)
+  // kurve_u_doppel     ‿‿ (Doppelkonnektor) · kurve_welle_punkt  •~ (Relativsatz)
+  // kapsel innen leer  (Konnektor «Präposition»)
   static const double quadratSeite   = 56;
   static const double dreieckHoehe   = 56;
   static const double ellipseRx      = 34, ellipseRy = 22;
   static const double kreisRadius    = 28;
   static const double kapselRx       = 45, kapselRy = 22;
+  static const double ringRandAbstand = 2;  // ring_rand: Abstand zum Außenrand
 
   // ── Größenverhältnisse ───────────────────────────────────────
   static const double kleinFaktor        = 0.60; // size "klein" = 60 % der großen Form

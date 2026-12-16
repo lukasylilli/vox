@@ -37,7 +37,7 @@ class GrammatikonDescriptor {
   final String fuellung; // 'voll'|'hohl'|'halb_unten'|'streifen_vertikal'|'streifen_diagonal'|'doppel_voll'|'doppel_hohl'
   final Color color; // Genus-/Verb-Farbe
   final String? marker; // 'ausrufezeichen' | null (mittige Glyphe)
-  final String? innen; // Kapsel-Innenform: 'raute'|'dreieck_links'|'ellipse'|'beide'|null
+  final String? innen; // Kapsel: 'raute'|'dreieck_links'|'ellipse'|'beide'|'leer'; Verb: 'ring_mitte'|'ring_rand'; sonst null
 
   const GrammatikonDescriptor({
     required this.shape,
@@ -62,6 +62,44 @@ class GrammatikonResolver {
   };
 
   static String _formFuerKasus(String? kasus) => _kasusForm[kasus] ?? 'quadrat';
+
+  /// Verbsymbol aus den Kartendaten → (shape, innen). Entscheidung Lukas
+  /// 2026-12-16; die bisherigen Formen bleiben unverändert:
+  ///   modalverb                       ⇒ blob_zahnrad (wie bisher)
+  ///   Umriss: regelmaessig ⇒ glatt (kreis), sonst wellig (wie bisher);
+  ///           NUR wenn die Karte verbklasse trägt zusätzlich
+  ///           "gemischt" ⇒ blob_halb, "unregelmaessig" ⇒ blob_irregulaer
+  ///   trennbar                        ⇒ Ring in der Mitte (doppel_kreis /
+  ///                                     doppel_blob wie bisher)
+  ///   untrennbar = trennbar false UND details.praefix.praefix nicht leer
+  ///                                   ⇒ Ring am Rand
+  /// Fehlt eine Angabe, bleibt die bisherige Form — nie raten (Regel 3).
+  /// Wechselpräfix und Hilfsverb sind nur Etiketten: eine Karte hat EIN
+  /// Symbol, und bei Wechselpräfix sagt `trennbar` schon, welche Lesart sie ist.
+  static (String, String?) verbForm(Map<String, dynamic> details) {
+    if (details['modalverb'] == true) return ('blob_zahnrad', null);
+    final regelmaessig = details['regelmaessig'] == true;
+    final trennbar = details['trennbar'] == true;
+    final praefix = details['praefix'];
+    final praefixText = praefix is Map ? praefix['praefix'] : null;
+    final untrennbar =
+        !trennbar && praefixText is String && praefixText.trim().isNotEmpty;
+
+    final umriss = switch (details['verbklasse']) {
+      'gemischt' => 'blob_halb',
+      'unregelmaessig' => 'blob_irregulaer',
+      _ => regelmaessig ? 'kreis' : 'blob_wellig',
+    };
+
+    if (trennbar) {
+      return switch (umriss) {
+        'kreis' => ('doppel_kreis', null),
+        'blob_wellig' => ('doppel_blob', null),
+        _ => (umriss, 'ring_mitte'),
+      };
+    }
+    return (umriss, untrennbar ? 'ring_rand' : null);
+  }
 
   /// Farbe EINES bestimmten Artikels («der» → maskulin …), sonst null.
   /// Für «der/die Abgeordnete» (Prompt-Regel 21) färbt die Zeile jeden
@@ -136,37 +174,29 @@ class GrammatikonResolver {
 
       case 'verb':
         {
-          final regelmaessig = details['regelmaessig'] == true;
-          final trennbar = details['trennbar'] == true;
-          final modalverb = details['modalverb'] == true;
-
-          String shape;
-          if (modalverb) {
-            shape = 'blob_zahnrad';
-          } else if (trennbar) {
-            shape = regelmaessig ? 'doppel_kreis' : 'doppel_blob';
-          } else {
-            shape = regelmaessig ? 'kreis' : 'blob_wellig';
-          }
+          final (shape, innen) = verbForm(details);
 
           // Form-Marker: Partizip I/II als Streifen, Imperativ als Ausrufezeichen.
           if (ctx.form == 'partizip1') {
             return GrammatikonDescriptor(
-                shape: shape, fuellung: 'streifen_vertikal', color: GrammatikonSpec.verb);
+                shape: shape, fuellung: 'streifen_vertikal', color: GrammatikonSpec.verb,
+                innen: innen);
           }
           if (ctx.form == 'partizip2') {
             return GrammatikonDescriptor(
-                shape: shape, fuellung: 'streifen_diagonal', color: GrammatikonSpec.verb);
+                shape: shape, fuellung: 'streifen_diagonal', color: GrammatikonSpec.verb,
+                innen: innen);
           }
           if (ctx.form == 'imperativ') {
             return GrammatikonDescriptor(
                 shape: shape,
                 fuellung: 'voll',
                 color: GrammatikonSpec.verb,
-                marker: 'ausrufezeichen');
+                marker: 'ausrufezeichen',
+                innen: innen);
           }
           return GrammatikonDescriptor(
-              shape: shape, fuellung: 'voll', color: GrammatikonSpec.verb);
+              shape: shape, fuellung: 'voll', color: GrammatikonSpec.verb, innen: innen);
         }
 
       case 'praeposition':

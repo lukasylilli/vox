@@ -52,6 +52,22 @@ class WortSymbol extends StatelessWidget {
   }
 }
 
+/// Zeichnet ein Grammatikon-Symbol direkt aus einem Descriptor — für
+/// Etiketten auf Grammatikseiten (siehe grammatikon_etiketten.dart).
+class GrammatikonFormSymbol extends StatelessWidget {
+  final GrammatikonDescriptor descriptor;
+  final double size;
+
+  const GrammatikonFormSymbol(this.descriptor, {super.key, this.size = 18});
+
+  @override
+  Widget build(BuildContext context) => SizedBox(
+        width: size,
+        height: size,
+        child: CustomPaint(painter: GrammatikonPainter(descriptor)),
+      );
+}
+
 class GrammatikonPainter extends CustomPainter {
   final GrammatikonDescriptor d;
   const GrammatikonPainter(this.d);
@@ -76,6 +92,34 @@ class GrammatikonPainter extends CustomPainter {
         return;
       case 'blob_wellig':
         _zeichneBlob(canvas, wellig: true);
+        _zeichneRing(canvas);
+        return;
+      case 'blob_halb': // gemischtes Verb: rechts wellig, links glatt
+        _zeichneVerbUmriss(canvas, _blobPfad(zacken: 10, amplitude: 4, nurRechts: true));
+        _zeichneRing(canvas);
+        return;
+      case 'blob_irregulaer': // ganz unregelmäßig (sein/haben/werden …)
+        _zeichneVerbUmriss(canvas, _blobPfad(zacken: 10, amplitude: 4),
+            randBreite: GrammatikonSpec.rahmenDick);
+        _zeichneRing(canvas);
+        return;
+      // ── Nur Etiketten (Grammatikseiten), nie Wortsymbol ──
+      case 'wechsel_kreis':
+        _zeichneWechselKreis(canvas);
+        return;
+      case 'hilfsverb_sein':
+      case 'hilfsverb_haben':
+        _zeichneHilfsverb(canvas, sein: d.shape == 'hilfsverb_sein');
+        return;
+      case 'dativ_akkusativ':
+        _zeichneDativAkkusativ(canvas);
+        return;
+      case 'kurve_u_doppel':
+        _zeichneKurveUDoppel(canvas, konturPaint);
+        return;
+      case 'kurve_welle_punkt':
+        _zeichneKurve(canvas, konturPaint, welle: true);
+        canvas.drawCircle(const Offset(_c - 34, _c), 5, Paint()..color = GrammatikonSpec.kontur);
         return;
       case 'blob_zahnrad':
         _zeichneZahnrad(canvas);
@@ -103,6 +147,7 @@ class GrammatikonPainter extends CustomPainter {
     // Geschlossene Grundformen (quadrat/raute/dreieck_links/ellipse/kreis):
     final path = _grundformPfad(d.shape);
     _fuelle(canvas, path);
+    if (d.shape == 'kreis') _zeichneRing(canvas); // untrennbar regelmäßig
     if (d.marker == 'ausrufezeichen') _zeichneAusrufezeichen(canvas);
   }
 
@@ -239,6 +284,8 @@ class GrammatikonPainter extends CustomPainter {
         canvas.drawOval(
             Rect.fromCenter(center: const Offset(_c, _c), width: g * 2.4, height: g * 1.4),
             innenFill);
+      case 'leer': // Konnektor-Etikett «Präposition»: nur die Kapsel
+        break;
       case 'beide': // Wechselpräposition: senkrechte Trennlinie
         canvas.drawLine(const Offset(_c, _c - g), const Offset(_c, _c + g),
             Paint()..strokeWidth = 4..color = GrammatikonSpec.kontur);
@@ -253,7 +300,13 @@ class GrammatikonPainter extends CustomPainter {
   }
 
   void _zeichneBlob(Canvas canvas, {required bool wellig}) {
-    final path = _blobPfad(zacken: wellig ? 10 : 8, amplitude: wellig ? 4 : 3);
+    _zeichneVerbUmriss(
+        canvas, _blobPfad(zacken: wellig ? 10 : 8, amplitude: wellig ? 4 : 3));
+  }
+
+  /// Füllt einen Verb-Umriss wie bisher [_zeichneBlob]; [randBreite] > 0
+  /// zieht zusätzlich einen schwarzen Rand (irregulär = dicker Rand).
+  void _zeichneVerbUmriss(Canvas canvas, Path path, {double randBreite = 0}) {
     final voll = d.fuellung != 'hohl';
     canvas.drawPath(
         path,
@@ -264,15 +317,45 @@ class GrammatikonPainter extends CustomPainter {
     if (d.fuellung == 'streifen_vertikal' || d.fuellung == 'streifen_diagonal') {
       _streifen(canvas, path, diagonal: d.fuellung == 'streifen_diagonal');
     }
+    if (randBreite > 0) {
+      canvas.drawPath(
+          path,
+          Paint()
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = randBreite
+            ..strokeJoin = StrokeJoin.round
+            ..color = GrammatikonSpec.kontur);
+    }
     if (d.marker == 'ausrufezeichen') _zeichneAusrufezeichen(canvas);
   }
 
-  Path _blobPfad({required int zacken, required double amplitude}) {
+  /// Innerer Ring eines Verbs ([GrammatikonDescriptor.innen]):
+  /// 'ring_mitte' = trennbar (wie doppel_*), 'ring_rand' = untrennbar
+  /// (Ring klebt innen am linken Rand: das Präfix ist fest verbunden).
+  void _zeichneRing(Canvas canvas) {
+    final innen = d.innen;
+    if (innen != 'ring_mitte' && innen != 'ring_rand') return;
+    const r = GrammatikonSpec.kreisRadius * GrammatikonSpec.doppelInnenFaktor;
+    final mitte = innen == 'ring_rand'
+        ? const Offset(_c - GrammatikonSpec.kreisRadius + r + GrammatikonSpec.ringRandAbstand, _c)
+        : const Offset(_c, _c);
+    canvas.drawCircle(
+        mitte,
+        r,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = GrammatikonSpec.rahmenNormal
+          ..color = d.fuellung != 'hohl' ? GrammatikonSpec.weiss : GrammatikonSpec.kontur);
+  }
+
+  Path _blobPfad({required int zacken, required double amplitude, bool nurRechts = false}) {
     final r = GrammatikonSpec.kreisRadius;
     final path = Path();
     for (int i = 0; i <= 360; i += 6) {
       final rad = i * math.pi / 180;
-      final wobble = amplitude * math.sin(zacken * rad);
+      final wobble = nurRechts && math.cos(rad) <= 0
+          ? 0.0
+          : amplitude * math.sin(zacken * rad);
       final rr = r + wobble;
       final x = _c + rr * math.cos(rad);
       final y = _c + rr * math.sin(rad);
@@ -309,6 +392,80 @@ class GrammatikonPainter extends CustomPainter {
           ..style = PaintingStyle.stroke
           ..strokeWidth = GrammatikonSpec.rahmenNormal
           ..color = voll ? GrammatikonSpec.weiss : GrammatikonSpec.kontur);
+  }
+
+  // ── Etiketten-Formen (nur Grammatikseiten) ─────────────────────
+  void _zeichneWechselKreis(Canvas canvas) {
+    // Wechselpräfix: Kreis, Ring links fest, rechts gestrichelt.
+    canvas.drawCircle(const Offset(_c, _c), GrammatikonSpec.kreisRadius, Paint()..color = d.color);
+    const r = GrammatikonSpec.kreisRadius * GrammatikonSpec.doppelInnenFaktor;
+    final ring = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = GrammatikonSpec.rahmenNormal
+      ..color = GrammatikonSpec.weiss;
+    final rect = Rect.fromCircle(center: const Offset(_c, _c), radius: r);
+    canvas.drawArc(rect, math.pi / 2, math.pi, false, ring);
+    const stuecke = 5;
+    for (int i = 0; i < stuecke; i++) {
+      final start = -math.pi / 2 + i * math.pi / stuecke;
+      canvas.drawArc(rect, start, math.pi / stuecke / 2, false, ring);
+    }
+  }
+
+  void _zeichneHilfsverb(Canvas canvas, {required bool sein}) {
+    // Perfekt mit sein = Pfeil (Bewegung/Zustandswechsel), mit haben = Punkt.
+    const r = GrammatikonSpec.kreisRadius;
+    canvas.drawCircle(const Offset(_c, _c), r, Paint()..color = d.color);
+    final weiss = Paint()..color = GrammatikonSpec.weiss;
+    if (sein) {
+      canvas.drawLine(const Offset(_c - 14, _c), const Offset(_c + 8, _c),
+          Paint()
+            ..strokeWidth = 4
+            ..color = GrammatikonSpec.weiss);
+      canvas.drawPath(
+          Path()
+            ..moveTo(_c + 15, _c)
+            ..lineTo(_c + 3, _c - 9)
+            ..lineTo(_c + 3, _c + 9)
+            ..close(),
+          weiss);
+    } else {
+      canvas.drawCircle(const Offset(_c, _c), r * 0.36, weiss);
+    }
+  }
+
+  void _zeichneDativAkkusativ(Canvas canvas) {
+    // Etikett «Dativ + Akkusativ»: kleines ◀ links, kleine ◆ rechts.
+    final fill = Paint()..color = d.color;
+    const g = 17.0;
+    canvas.drawPath(
+        Path()
+          ..moveTo(_c - 2 * g - 2, _c)
+          ..lineTo(_c - 4, _c - g)
+          ..lineTo(_c - 4, _c + g)
+          ..close(),
+        fill);
+    canvas.drawPath(
+        Path()
+          ..moveTo(_c + g + 4, _c - g)
+          ..lineTo(_c + 2 * g + 4, _c)
+          ..lineTo(_c + g + 4, _c + g)
+          ..lineTo(_c + 4, _c)
+          ..close(),
+        fill);
+  }
+
+  void _zeichneKurveUDoppel(Canvas canvas, Paint kontur) {
+    // Doppelkonnektor (entweder … oder): zwei kleine U nebeneinander.
+    for (final dx in const [-18.0, 18.0]) {
+      final path = Path()
+        ..moveTo(_c + dx - 14, _c - 8)
+        ..lineTo(_c + dx - 14, _c + 2)
+        ..quadraticBezierTo(_c + dx - 14, _c + 14, _c + dx, _c + 14)
+        ..quadraticBezierTo(_c + dx + 14, _c + 14, _c + dx + 14, _c + 2)
+        ..lineTo(_c + dx + 14, _c - 8);
+      canvas.drawPath(path, kontur..strokeWidth = 3);
+    }
   }
 
   void _zeichneKurve(Canvas canvas, Paint kontur, {required bool welle}) {

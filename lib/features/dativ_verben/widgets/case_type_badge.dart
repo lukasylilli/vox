@@ -1,5 +1,6 @@
 // FILE: lib/features/dativ_verben/widgets/case_type_badge.dart
 import 'package:flutter/material.dart';
+import '../../../core/grammatikon/grammatikon_etiketten.dart';
 import '../models/dativ_verb.dart';
 import '../../../core/constants/vox_colors.dart';
 import '../../../core/widgets/deutsch_text.dart';
@@ -30,15 +31,29 @@ class CaseTypeBadge extends StatelessWidget {
         borderRadius: BorderRadius.circular(small ? 4 : 6),
         border      : Border.all(color: color.withValues(alpha: 0.4)),
       ),
-      child: DeutschText(
-        caseType.labelDe,
-        ganzeZeile: false, // Abzeichen
-        style: TextStyle(
-          color     : color,
-          fontSize  : small ? 10 : 11,
-          fontWeight: FontWeight.w600,
-          letterSpacing: 0.3,
-        ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          EtikettSymbol(
+            GrammatikonEtiketten.kasus(switch (caseType) {
+              CaseType.datumOnly               => 'dativ',
+              CaseType.dativAkkusativ          => 'dativ_akkusativ',
+              CaseType.akkusativOnlyConfusable => 'akkusativ',
+            }),
+            size: small ? 11 : 14,
+            abstand: 4,
+          ),
+          DeutschText(
+            caseType.labelDe,
+            ganzeZeile: false, // Abzeichen
+            style: TextStyle(
+              color     : color,
+              fontSize  : small ? 10 : 11,
+              fontWeight: FontWeight.w600,
+              letterSpacing: 0.3,
+            ),
+          ),
+        ],
       ),
     );
   }
