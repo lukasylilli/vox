@@ -1,0 +1,219 @@
+{
+  "schema": "3.0",
+  "id": "konjunktion_da",
+  "wort": "da",
+  "wortart": "konjunktion",
+  "uebersetzung": {
+    "fa": [
+      "چون",
+      "از آنجا که"
+    ],
+    "en": [
+      "since",
+      "as"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "daː",
+  "anmerkung": "Meist am Satzanfang; der Grund ist oft schon bekannt. Nicht verwechseln mit dem Adverb «da» (dort, hier).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Da ich krank bin, bleibe ich zu Hause.",
+      "uebersetzung": {
+        "fa": "چون مریض هستم، خانه می‌مانم.",
+        "en": "Since I am ill, I am staying at home."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Da der letzte Zug schon weg war, mussten wir ein Taxi nehmen, das sehr teuer war.",
+      "uebersetzung": {
+        "fa": "از آنجا که آخرین قطار رفته بود، مجبور شدیم تاکسی بگیریم که خیلی گران بود.",
+        "en": "As the last train had already gone, we had to take a taxi, which was very expensive."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Da es regnet, bleiben wir zu Hause.",
+      "uebersetzung": {
+        "fa": "چون باران می‌بارد، ما در خانه می‌مانیم.",
+        "en": "Since it's raining, we're staying home."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Da er krank ist, kommt er nicht.",
+      "uebersetzung": {
+        "fa": "چون بیمار است نمی‌آید.",
+        "en": "Since he's sick, he's not coming."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Da wir keine Zeit haben, fahren wir mit dem Taxi.",
+      "uebersetzung": {
+        "fa": "از آنجا که وقت نداریم با تاکسی می‌رویم.",
+        "en": "Since we don't have time, we're taking a taxi."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "da وقتی دلیل از قبل برای هر دو طرف مشخص است؛ معمولاً در ابتدای جمله می‌آید",
+        "en": "da is used when the reason is already known to both sides; it usually starts the sentence"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "da + فاعل + ... + فعل (آخر) + , + جمله اصلی",
+        "en": "da + subject + ... + verb (final) + , + main clause"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "da معمولاً در ابتدای جمله می‌آید (دلیل مقدم)؛ فعل به آخر Nebensatz می‌رود",
+        "en": "da usually opens the sentence (reason first); the verb goes to the end of the Nebensatz"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "'da' به‌عنوان دلیل با 'da' به‌عنوان قید مکان (dort/hier) اشتباه گرفته می‌شود — در جمله‌ی Nebensatz 'da' = 'چونکه'",
+        "en": "'da' as a reason gets confused with 'da' as an adverb of place (dort/hier)"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "weil: weil برای دلیل جدید/ناشناخته؛ da وقتی دلیل قبلاً برای هر دو طرف مشخص است",
+        "en": "weil: weil for a new/unknown reason; da when the reason is already known to both sides"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "denn: denn در Nullposition (Pos0) — ترتیب تغییر نمی‌کند؛ da در Nebensatz — فعل آخر",
+        "en": "denn: denn in Nullposition (Pos0) — order unchanged; da in a Nebensatz — verb final"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "weil",
+      "uebersetzung": {
+        "fa": "چون",
+        "en": "because"
+      }
+    },
+    {
+      "wort": "zumal",
+      "uebersetzung": {
+        "fa": "به‌ویژه که",
+        "en": "especially since"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "untertyp": "subordinierend",
+    "wortstellung": "verb_am_ende",
+    "bedeutungskategorie": "kausal",
+    "zweiteilig": null,
+    "register": "neutral",
+    "alternativen": [
+      {
+        "wort": "weil",
+        "wortstellung": "verb_am_ende",
+        "hinweis": "neuer, wichtiger Grund; Antwort auf «Warum?»"
+      },
+      {
+        "wort": "denn",
+        "wortstellung": "position_0_normal",
+        "hinweis": "Hauptsatz, Verb an zweiter Stelle"
+      }
+    ],
+    "beispielsatz_paar": {
+      "satz1": "Da es regnet, bleiben wir zu Hause.",
+      "satz2": "Wir bleiben zu Hause, weil es regnet."
+    }
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "weil",
+        "wortart": "konjunktion",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "چون",
+          "en": "because"
+        },
+        "id_ref": "konjunktion_weil"
+      },
+      {
+        "wort": "denn",
+        "wortart": "konjunktion",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "زیرا",
+          "en": "because"
+        },
+        "id_ref": "konjunktion_denn"
+      },
+      {
+        "wort": "deshalb",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "به همین دلیل",
+          "en": "therefore"
+        },
+        "id_ref": "adverb_deshalb"
+      },
+      {
+        "wort": "der Grund",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دلیل",
+          "en": "reason"
+        },
+        "id_ref": "nomen_grund"
+      },
+      {
+        "wort": "nämlich",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آخه، چون که",
+          "en": "namely, because"
+        },
+        "id_ref": "adverb_naemlich"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

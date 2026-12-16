@@ -1,0 +1,224 @@
+{
+  "schema": "3.0",
+  "id": "konjunktion_denn",
+  "wort": "denn",
+  "wortart": "konjunktion",
+  "uebersetzung": {
+    "fa": [
+      "زیرا",
+      "چون"
+    ],
+    "en": [
+      "because",
+      "for"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "dɛn",
+  "anmerkung": "Leitet einen Hauptsatz ein (Verb an zweiter Stelle) und steht nie am Satzanfang.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich nehme einen Schirm mit, denn es regnet.",
+      "uebersetzung": {
+        "fa": "چتر با خودم می‌برم، زیرا باران می‌بارد.",
+        "en": "I am taking an umbrella, because it is raining."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wir sind früh losgefahren, denn wir wollten den Stau vermeiden, der jeden Morgen kommt.",
+      "uebersetzung": {
+        "fa": "زود راه افتادیم، زیرا می‌خواستیم از ترافیکی که هر صبح هست دوری کنیم.",
+        "en": "We left early, because we wanted to avoid the traffic jam that comes every morning."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie weinte, denn sie war traurig.",
+      "uebersetzung": {
+        "fa": "او گریه کرد زیرا ناراحت بود.",
+        "en": "She cried because she was sad."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Er bleibt zu Hause, denn er ist krank.",
+      "uebersetzung": {
+        "fa": "در خانه می‌ماند زیرا مریض است.",
+        "en": "He's staying home because he's sick."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Ich kaufe das Buch, denn es ist interessant.",
+      "uebersetzung": {
+        "fa": "این کتاب را می‌خرم زیرا جالب است.",
+        "en": "I'm buying the book because it's interesting."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "denn در Nullposition (Pos0) می‌ماند، بنابراین فعل بعد از فاعل می‌آید؛ برخلاف weil که فعل را به آخر می‌برد",
+        "en": "denn stays in null position (Pos0), so the verb comes after the subject — unlike weil, which sends the verb to the end"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "جمله ۱ + , + denn + فاعل + فعل + ...",
+        "en": "clause 1 + , + denn + subject + verb + ..."
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "Nullposition (Pos0): فعل در جایگاه دوم باقی می‌ماند (بعد از فاعل) — برخلاف weil که فعل را به آخر می‌برد",
+        "en": "Nullposition (Pos0): the verb stays in second position (after the subject) — unlike weil, which sends it to the end"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "'denn er ist traurig' ✓ (Nullposition) | 'weil er ist traurig' ❌ → 'weil er traurig ist' ✓",
+        "en": "'denn er ist traurig' ✓ (Nullposition) | 'weil er ist traurig' ❌ → 'weil er traurig ist' ✓"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "weil: weil فعل را به آخر جمله می‌برد (Nebensatz)؛ denn فعل را جابجا نمی‌کند (Nullposition)",
+        "en": "weil: weil sends the verb to the end (Nebensatz); denn does not move the verb (Nullposition)"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "da: da وقتی دلیل از قبل مشخص است استفاده می‌شود؛ denn/weil برای دلیل جدید",
+        "en": "da: da is used when the reason is already known; denn/weil for new information"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "weil",
+      "uebersetzung": {
+        "fa": "چون",
+        "en": "because"
+      }
+    },
+    {
+      "wort": "da",
+      "uebersetzung": {
+        "fa": "چون، از آنجا که",
+        "en": "since"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "untertyp": "koordinierend",
+    "wortstellung": "position_0_normal",
+    "bedeutungskategorie": "kausal",
+    "zweiteilig": null,
+    "register": "neutral",
+    "alternativen": [
+      {
+        "wort": "weil",
+        "wortstellung": "verb_am_ende",
+        "hinweis": "Nebensatz: Verb am Ende"
+      },
+      {
+        "wort": "da",
+        "wortstellung": "verb_am_ende",
+        "hinweis": "Nebensatz, der Grund ist meist schon bekannt"
+      },
+      {
+        "wort": "deshalb",
+        "wortstellung": "inversion",
+        "hinweis": "nennt die Folge, nicht den Grund"
+      }
+    ],
+    "beispielsatz_paar": {
+      "satz1": "Er bleibt zu Hause, denn er ist krank.",
+      "satz2": "Er bleibt zu Hause, weil er krank ist."
+    }
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "weil",
+        "wortart": "konjunktion",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "چون",
+          "en": "because"
+        },
+        "id_ref": "konjunktion_weil"
+      },
+      {
+        "wort": "da",
+        "wortart": "konjunktion",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "چون، از آنجا که",
+          "en": "since"
+        },
+        "id_ref": "konjunktion_da"
+      },
+      {
+        "wort": "deshalb",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "به همین دلیل",
+          "en": "therefore"
+        },
+        "id_ref": "adverb_deshalb"
+      },
+      {
+        "wort": "der Grund",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دلیل",
+          "en": "reason"
+        },
+        "id_ref": "nomen_grund"
+      },
+      {
+        "wort": "nämlich",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آخه، چون که",
+          "en": "namely, because"
+        },
+        "id_ref": "adverb_naemlich"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -2,6 +2,7 @@
   {
     "id": 1,
     "connector": "aber",
+    "karte": "konjunktion_aber",
     "connector_type": "nullposition",
     "word_order_effect": "no_change",
     "semantic_role": "adversative",
@@ -27,6 +28,7 @@
   {
     "id": 2,
     "connector": "denn",
+    "karte": "konjunktion_denn",
     "connector_type": "nullposition",
     "word_order_effect": "no_change",
     "semantic_role": "causal",
@@ -51,6 +53,7 @@
   {
     "id": 3,
     "connector": "oder",
+    "karte": "konjunktion_oder",
     "connector_type": "nullposition",
     "word_order_effect": "no_change",
     "semantic_role": "alternative",
@@ -74,6 +77,7 @@
   {
     "id": 4,
     "connector": "und",
+    "karte": "konjunktion_und",
     "connector_type": "nullposition",
     "word_order_effect": "no_change",
     "semantic_role": "additive",
@@ -95,6 +99,7 @@
   {
     "id": 5,
     "connector": "sondern",
+    "karte": "konjunktion_sondern",
     "connector_type": "nullposition",
     "word_order_effect": "no_change",
     "semantic_role": "adversative",
@@ -119,6 +124,7 @@
   {
     "id": 6,
     "connector": "doch",
+    "karte": "konjunktion_doch",
     "connector_type": "nullposition",
     "word_order_effect": "no_change",
     "semantic_role": "adversative",
@@ -143,6 +149,7 @@
   {
     "id": 7,
     "connector": "weil",
+    "karte": "konjunktion_weil",
     "connector_type": "nebensatz",
     "word_order_effect": "verb_end",
     "semantic_role": "causal",
@@ -169,6 +176,7 @@
   {
     "id": 8,
     "connector": "wenn",
+    "karte": "konjunktion_wenn",
     "connector_type": "nebensatz",
     "word_order_effect": "verb_end",
     "semantic_role": "conditional",
@@ -195,6 +203,7 @@
   {
     "id": 9,
     "connector": "da",
+    "karte": "konjunktion_da",
     "connector_type": "nebensatz",
     "word_order_effect": "verb_end",
     "semantic_role": "causal",
@@ -220,6 +229,7 @@
   {
     "id": 10,
     "connector": "obwohl",
+    "karte": "konjunktion_obwohl",
     "connector_type": "nebensatz",
     "word_order_effect": "verb_end",
     "semantic_role": "concessive",

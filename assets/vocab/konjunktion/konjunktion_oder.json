@@ -1,0 +1,194 @@
+{
+  "schema": "3.0",
+  "id": "konjunktion_oder",
+  "wort": "oder",
+  "wortart": "konjunktion",
+  "uebersetzung": {
+    "fa": [
+      "یا"
+    ],
+    "en": [
+      "or"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "ˈoːdɐ",
+  "anmerkung": "Kein Komma bei kurzen Satzteilen; zwischen zwei Hauptsätzen ist das Komma freiwillig.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Fahren wir mit dem Bus oder mit dem Auto?",
+      "uebersetzung": {
+        "fa": "با اتوبوس برویم یا با ماشین؟",
+        "en": "Shall we go by bus or by car?"
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wir können heute Abend kochen oder wir bestellen etwas, wenn du keine Lust hast.",
+      "uebersetzung": {
+        "fa": "امشب می‌توانیم آشپزی کنیم یا اگر حوصله نداری چیزی سفارش می‌دهیم.",
+        "en": "We can cook tonight or we order something if you do not feel like it."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Willst du Tee oder Kaffee?",
+      "uebersetzung": {
+        "fa": "چای یا قهوه می‌خواهی؟",
+        "en": "Do you want tea or coffee?"
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Wir gehen ins Kino oder wir bleiben zu Hause.",
+      "uebersetzung": {
+        "fa": "به سینما می‌رویم یا در خانه می‌مانیم.",
+        "en": "We'll go to the cinema or we'll stay home."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Kommst du heute oder morgen?",
+      "uebersetzung": {
+        "fa": "امروز می‌آیی یا فردا؟",
+        "en": "Are you coming today or tomorrow?"
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "جمله/کلمه ۱ + oder + جمله/کلمه ۲",
+        "en": "clause/word 1 + oder + clause/word 2"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "Nullposition: می‌تواند کلمات، گروه‌های اسمی، یا جملات کامل را وصل کند",
+        "en": "Nullposition: can connect words, noun phrases or whole clauses"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "در سؤال‌های Entscheidungsfrage از oder استفاده می‌شود: 'Kommst du oder nicht?' — توجه: بدون کاما وقتی کوتاه است",
+        "en": "oder is used in yes/no alternative questions: 'Kommst du oder nicht?'"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "entweder...oder: entweder...oder تأکید می‌کند که دقیقاً یکی از دو گزینه — oder به‌تنهایی خنثی‌تر است",
+        "en": "entweder...oder: entweder...oder stresses that exactly one of two options applies — plain oder is more neutral"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "beziehungsweise",
+      "uebersetzung": {
+        "fa": "یا، به عبارت دقیق‌تر",
+        "en": "or, respectively"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "untertyp": "koordinierend",
+    "wortstellung": "position_0_normal",
+    "bedeutungskategorie": "alternativ",
+    "zweiteilig": null,
+    "register": "neutral",
+    "alternativen": [
+      {
+        "wort": "entweder … oder",
+        "wortstellung": "position_0_normal",
+        "hinweis": "betont, dass nur eine Möglichkeit gilt"
+      },
+      {
+        "wort": "beziehungsweise",
+        "wortstellung": "position_0_normal",
+        "hinweis": "formell: oder, genauer gesagt"
+      }
+    ],
+    "beispielsatz_paar": {
+      "satz1": "Kommst du heute oder morgen?",
+      "satz2": "Kommst du entweder heute oder morgen?"
+    }
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "und",
+        "wortart": "konjunktion",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "و",
+          "en": "and"
+        },
+        "id_ref": "konjunktion_und"
+      },
+      {
+        "wort": "beziehungsweise",
+        "wortart": "konjunktion",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "یا، به عبارت دقیق‌تر",
+          "en": "or, respectively"
+        },
+        "id_ref": "konjunktion_beziehungsweise"
+      },
+      {
+        "wort": "sonst",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وگرنه",
+          "en": "otherwise"
+        },
+        "id_ref": "adverb_sonst"
+      },
+      {
+        "wort": "die Alternative",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "گزینه‌ی دیگر",
+          "en": "alternative"
+        },
+        "id_ref": "nomen_alternative"
+      },
+      {
+        "wort": "die Wahl",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "انتخاب",
+          "en": "choice"
+        },
+        "id_ref": "nomen_wahl"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

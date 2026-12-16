@@ -1,0 +1,194 @@
+{
+  "schema": "3.0",
+  "id": "konjunktion_und",
+  "wort": "und",
+  "wortart": "konjunktion",
+  "uebersetzung": {
+    "fa": [
+      "و"
+    ],
+    "en": [
+      "and"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "ʊnt",
+  "anmerkung": "Kein Komma vor «und» bei Aufzählungen; ist das Subjekt gleich, kann es im zweiten Satz fehlen. Auch: «und wenn es noch so schwer ist» (هرچقدر هم) und «Und?» als Gegenfrage.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Ich trinke Kaffee und esse ein Brötchen.",
+      "uebersetzung": {
+        "fa": "قهوه می‌نوشم و یک نان می‌خورم.",
+        "en": "I drink coffee and eat a bread roll."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Sie hat die Prüfung bestanden und will jetzt eine Ausbildung machen, die ihr Spaß macht.",
+      "uebersetzung": {
+        "fa": "او امتحان را قبول شد و حالا می‌خواهد یک دوره‌ی آموزش حرفه‌ای را بگذراند که به آن علاقه دارد.",
+        "en": "She passed the exam and now wants to do vocational training that she enjoys."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich gehe einkaufen und danach koche ich.",
+      "uebersetzung": {
+        "fa": "به خرید می‌روم و بعد آشپزی می‌کنم.",
+        "en": "I'm going shopping and then I'll cook."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Er ist groß und stark.",
+      "uebersetzung": {
+        "fa": "او بلند قامت و قوی است.",
+        "en": "He is tall and strong."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Wir essen zu Abend und dann sehen wir fern.",
+      "uebersetzung": {
+        "fa": "شام می‌خوریم و بعد تلویزیون نگاه می‌کنیم.",
+        "en": "We have dinner and then we watch TV."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "جمله/کلمه ۱ + und + جمله/کلمه ۲",
+        "en": "clause/word 1 + und + clause/word 2"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "Nullposition: اگر فاعل هر دو جمله یکسان باشد، در جمله‌ی دوم حذف می‌شود: 'Ich gehe einkaufen und (ich) koche danach'",
+        "en": "Nullposition: if both clauses share the subject, it is dropped in the second: 'Ich gehe einkaufen und koche'"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "'Ich gehe einkaufen und danach ich koche' ❌ → 'und danach koche ich' ✓ وقتی قید در ابتدا می‌آید، فعل باید قبل از فاعل بیاید",
+        "en": "'Ich gehe einkaufen und danach ich koche' ❌ → 'und danach koche ich' ✓ when an adverb starts the clause"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "außerdem: außerdem در Pos1 می‌ایستد و inversion ایجاد می‌کند؛ und در Pos0 است و ترتیب را تغییر نمی‌دهد",
+        "en": "außerdem: außerdem stands in Pos1 and triggers inversion; und is Pos0 and does not change word order"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sowie",
+      "uebersetzung": {
+        "fa": "و همچنین",
+        "en": "as well as"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "untertyp": "koordinierend",
+    "wortstellung": "position_0_normal",
+    "bedeutungskategorie": "additiv",
+    "zweiteilig": null,
+    "register": "neutral",
+    "alternativen": [
+      {
+        "wort": "sowie",
+        "wortstellung": "position_0_normal",
+        "hinweis": "formell, bei Aufzählungen"
+      },
+      {
+        "wort": "außerdem",
+        "wortstellung": "inversion",
+        "hinweis": "Adverb: …, außerdem koche ich"
+      }
+    ],
+    "beispielsatz_paar": {
+      "satz1": "Ich gehe einkaufen und koche danach.",
+      "satz2": "Ich gehe einkaufen, danach koche ich."
+    }
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "sowie",
+        "wortart": "konjunktion",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "و همچنین",
+          "en": "as well as"
+        },
+        "id_ref": "konjunktion_sowie"
+      },
+      {
+        "wort": "auch",
+        "wortart": "adverb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "هم",
+          "en": "also"
+        },
+        "id_ref": "adverb_auch"
+      },
+      {
+        "wort": "außerdem",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "علاوه بر این",
+          "en": "besides"
+        },
+        "id_ref": "adverb_ausserdem"
+      },
+      {
+        "wort": "dann",
+        "wortart": "adverb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بعد",
+          "en": "then"
+        },
+        "id_ref": "adverb_dann"
+      },
+      {
+        "wort": "oder",
+        "wortart": "konjunktion",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "id_ref": "konjunktion_oder"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

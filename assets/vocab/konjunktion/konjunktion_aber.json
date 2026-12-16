@@ -1,0 +1,223 @@
+{
+  "schema": "3.0",
+  "id": "konjunktion_aber",
+  "wort": "aber",
+  "wortart": "konjunktion",
+  "uebersetzung": {
+    "fa": [
+      "اما",
+      "ولی"
+    ],
+    "en": [
+      "but",
+      "however"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "ˈaːbɐ",
+  "anmerkung": "Steht meist am Anfang des zweiten Satzes; auch im Satz möglich (er schlief, sie aber wachte) — dann mit Nachdruck auf dem Gegensatz.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Das Essen ist gut, aber teuer.",
+      "uebersetzung": {
+        "fa": "غذا خوب است، اما گران است.",
+        "en": "The food is good but expensive."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Ich wollte dich anrufen, aber ich hatte keine Zeit, weil ich lange arbeiten musste.",
+      "uebersetzung": {
+        "fa": "می‌خواستم به تو زنگ بزنم، اما وقت نداشتم، چون باید تا دیروقت کار می‌کردم.",
+        "en": "I wanted to call you, but I had no time because I had to work late."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich mag Pizza, aber ich esse sie nicht oft.",
+      "uebersetzung": {
+        "fa": "پیتزا دوست دارم، اما زیاد نمی‌خورم.",
+        "en": "I like pizza, but I don't eat it often."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Das Wetter ist schlecht, aber wir gehen trotzdem raus.",
+      "uebersetzung": {
+        "fa": "هوا بد است، اما باز هم بیرون می‌رویم.",
+        "en": "The weather is bad, but we're going out anyway."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Sie ist müde, aber sie arbeitet weiter.",
+      "uebersetzung": {
+        "fa": "او خسته است، اما به کار ادامه می‌دهد.",
+        "en": "She's tired, but she keeps working."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "جمله ۱ + , + aber + جمله ۲ (ترتیب عادی: فاعل + فعل)",
+        "en": "clause 1 + , + aber + clause 2 (normal order: subject + verb)"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "Nullposition (Pos0): نه به جمله اول تعلق دارد نه به دوم — فعل جابجا نمی‌شود",
+        "en": "Nullposition (Pos0): belongs to neither clause — the verb does not move"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "'aber' با 'sondern' اشتباه گرفته می‌شود — sondern فقط بعد از نفی می‌آید: 'Er ist nicht groß, sondern klein ✓' / 'Er ist groß, sondern klein ❌'",
+        "en": "'aber' gets confused with 'sondern' — sondern only follows a negation: 'Er ist nicht groß, sondern klein'"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "sondern: sondern فقط بعد از جمله‌ی منفی می‌آید و یک جایگزین مثبت معرفی می‌کند؛ aber برای هر نوع تضاد",
+        "en": "sondern: sondern only follows a negated clause and introduces a positive alternative; aber works for any kind of contrast"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    },
+    {
+      "text": {
+        "fa": "doch: doch در این کاربرد مترادف aber است — کمی قوی‌تر/تأکیدی‌تر",
+        "en": "doch: doch in this use is a synonym of aber — slightly stronger/more emphatic"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "doch",
+      "uebersetzung": {
+        "fa": "اما، با این حال",
+        "en": "but, yet"
+      }
+    },
+    {
+      "wort": "jedoch",
+      "uebersetzung": {
+        "fa": "با این حال",
+        "en": "however"
+      }
+    },
+    {
+      "wort": "allerdings",
+      "uebersetzung": {
+        "fa": "البته، با این حال",
+        "en": "however, though"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "untertyp": "koordinierend",
+    "wortstellung": "position_0_normal",
+    "bedeutungskategorie": "adversativ",
+    "zweiteilig": null,
+    "register": "neutral",
+    "alternativen": [
+      {
+        "wort": "doch",
+        "wortstellung": "position_0_normal",
+        "hinweis": "etwas stärker, eher schriftlich"
+      },
+      {
+        "wort": "jedoch",
+        "wortstellung": "inversion",
+        "hinweis": "Konjunktionaladverb, formeller"
+      },
+      {
+        "wort": "sondern",
+        "wortstellung": "position_0_normal",
+        "hinweis": "nur nach einer Verneinung"
+      }
+    ],
+    "beispielsatz_paar": {
+      "satz1": "Ich bin müde, aber ich arbeite weiter.",
+      "satz2": "Ich bin müde, ich arbeite aber weiter."
+    }
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "doch",
+        "wortart": "konjunktion",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اما، با این حال",
+          "en": "but, yet"
+        },
+        "id_ref": "konjunktion_doch"
+      },
+      {
+        "wort": "jedoch",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "با این حال",
+          "en": "however"
+        },
+        "id_ref": "adverb_jedoch"
+      },
+      {
+        "wort": "sondern",
+        "wortart": "konjunktion",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بلکه",
+          "en": "but rather"
+        },
+        "id_ref": "konjunktion_sondern"
+      },
+      {
+        "wort": "trotzdem",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "با وجود این",
+          "en": "nevertheless"
+        },
+        "id_ref": "adverb_trotzdem"
+      },
+      {
+        "wort": "obwohl",
+        "wortart": "konjunktion",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "با اینکه",
+          "en": "although"
+        },
+        "id_ref": "konjunktion_obwohl"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
