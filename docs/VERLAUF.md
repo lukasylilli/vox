@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۶)** — Lukas: «کنکتورها را ادامه بده؛ در Auswendiglernen هم واردشان کن». ۲۲ کارت Adverb برای ردیف ۷۲–۸۳ (deshalb … anschließend؛ daher، darum، danach ×3، dann ×5)؛ محتوای deck روی کارت معنی deck؛ `karte` در ۱۲ ردیف `konnektoren_data.json`؛ کتاب `konnektoren` در `buecher.json` ۶۹ ⇐ ۸۱؛ ارجاع daher ⇐ `_3`. آرشیو ۳۰٬۵۰۹. بعدی: دور ۷ از ردیف ۸۴.
 - **2026-12-16 (deck ⑧ Konnektoren — (الف) دور ۵)** — «ادامه بده». ۲۱ کارت برای ردیف ۴۸–۷۱: ۱۰ کانکتور Nebensatz + ۱۱ دوبخشی (entweder … oder، weder … noch، je … desto …)؛ ردیف‌های als dass، ob … oder و je umso به کارت‌های موجود. تغییر کد کوچک روی شاخه‌ی `temp/deck8-zweiteilig` (سبز): id دوبخشی بدون «…»، بررسی مثال با بخش اول؛ پرامپت قاعده‌ی ۲۲. کلمه‌های دور ۵a (۴۸–۵۷) جدا روی main منتشر شدند. کتاب ۶۹ کارت. import: Fehler 0 · Warnungen 0.
 - **2026-12-16 (deck ⑧ Konnektoren — (الف) دور ۴)** — «ادامه بده». ۲۰ کارت برای ردیف ۳۰–۴۷ (obschon، ohne dass، obzwar، wenngleich، selbst wenn، auch wenn، je nachdem، statt dass، ohne zu، statt zu، kaum dass، außer zu، sowie ×2، ehe، weswegen ×2 و weshalb ×2 به‌عنوان Adverb طبق Duden، zumal)؛ ردیف ۳۶ «wenn auch» ⇐ کارت موجود wenn_3؛ کتاب ۴۷. import: Fehler 0 · Warnungen 0.
 - **2026-12-16 (deck ⑧ Konnektoren — (الف) دور ۳)** — «ادامه بده». ۱۹ کارت با Duden برای ردیف ۱۷–۲۹ (bis ×2، seitdem، indem ×2، dass ×4، nachdem ×2، sodass، als ob، als wenn، damit، sobald، sofern، solange، sooft) + اصلاح ارجاع bevor_2 ⇐ bis_2؛ `karte` ردیف ۱۷–۲۹؛ کتاب ۲۹ کارت. import: Fehler 0 · Warnungen 0.
