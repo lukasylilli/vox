@@ -1,0 +1,151 @@
+{
+  "schema": "3.0",
+  "id": "konjunktion_zwar_aber",
+  "wort": "zwar … aber",
+  "wortart": "konjunktion",
+  "uebersetzung": {
+    "fa": [
+      "درست است که … اما",
+      "البته … ولی"
+    ],
+    "en": [
+      "admittedly … but",
+      "… it is true, but"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "tsvaːɐ̯ … ˈaːbɐ",
+  "anmerkung": "Gibt zuerst etwas zu (zwar) und schränkt dann ein (aber/doch). «zwar» steht im Satz, nicht am Anfang des Nebensatzes.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das Auto ist zwar alt, aber es fährt gut.",
+      "uebersetzung": {
+        "fa": "درست است که ماشین قدیمی است، اما خوب کار می‌کند.",
+        "en": "The car is old, it is true, but it runs well."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Wohnung ist zwar klein, aber sie liegt sehr zentral und ist günstig.",
+      "uebersetzung": {
+        "fa": "آپارتمان البته کوچک است، ولی خیلی مرکزی است و ارزان.",
+        "en": "The flat is small, admittedly, but it is very central and cheap."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Es ist zwar teuer, aber es lohnt sich.",
+      "uebersetzung": {
+        "fa": "هرچند گران است اما ارزشش را دارد.",
+        "en": "It's expensive, admittedly, but it's worth it."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "zwar در جمله اول (Pos1 یا Mittelfeld)؛ aber در ابتدای جمله دوم",
+        "en": "zwar in the first clause (Pos1 or midfield); aber at the start of the second clause"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "untertyp": "koordinierend",
+    "wortstellung": "position_0_normal",
+    "bedeutungskategorie": "konzessiv",
+    "zweiteilig": {
+      "teil1": "zwar",
+      "teil2": "aber"
+    },
+    "register": "neutral",
+    "alternativen": [
+      {
+        "wort": "zwar … doch",
+        "wortstellung": "position_0_normal",
+        "hinweis": "gleiche Bedeutung"
+      },
+      {
+        "wort": "obwohl",
+        "wortstellung": "verb_am_ende",
+        "hinweis": "Nebensatz: Obwohl das Auto alt ist, …"
+      }
+    ],
+    "beispielsatz_paar": {
+      "satz1": "Es ist zwar teuer, aber gut.",
+      "satz2": "Obwohl es teuer ist, ist es gut."
+    }
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "zwar",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "البته، درست است که",
+          "en": "admittedly"
+        },
+        "id_ref": "adverb_zwar"
+      },
+      {
+        "wort": "aber",
+        "wortart": "konjunktion",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "اما، ولی",
+          "en": "but"
+        },
+        "id_ref": "konjunktion_aber"
+      },
+      {
+        "wort": "obwohl",
+        "wortart": "konjunktion",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "با اینکه",
+          "en": "although"
+        },
+        "id_ref": "konjunktion_obwohl"
+      },
+      {
+        "wort": "allerdings",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "البته، با این حال",
+          "en": "however, though"
+        },
+        "id_ref": "adverb_allerdings"
+      },
+      {
+        "wort": "trotzdem",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "با وجود این",
+          "en": "nevertheless"
+        },
+        "id_ref": "adverb_trotzdem"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

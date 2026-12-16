@@ -77,3 +77,4 @@
 - `temp/modal-pdf-uebungen` (2026-12-15 gemergt: 33 Übungen aus Lukas' PDF Modalverben)
 - `temp/artikelfarben-neu` (2026-12-16 gemergt: Artikelfarben der blau/die rot/das grün, Plural orange, der/die lila; Kasus unterstrichen; Etiketten neutral)
 - `temp/verbformen` (2026-12-16 gemergt: Verbformen untrennbar/gemischt/unregelmäßig + Etikett-Formen)
+- `temp/deck8-zweiteilig` (2026-12-16 gemergt: zweiteilige Konjunktionen, id ohne «…»)
