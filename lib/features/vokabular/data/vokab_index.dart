@@ -83,6 +83,8 @@ const vokabIndexDetailFelder = <String>[
   'modalverb',
   'kasus',
   'untertyp',
+  // Verbformen (Lukas 2026-12-16): gemischt / unregelmäßig im Symbol.
+  'verbklasse',
 ];
 
 /// Wo die volle Karte liegt. Die App leitet den Pfad hieraus ab — deshalb
@@ -122,6 +124,11 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
     'details': {
       for (final feld in vokabIndexDetailFelder)
         if (details[feld] != null) feld: details[feld],
+      // untrennbar im Symbol (GrammatikonResolver.verbForm) braucht nur das
+      // Präfix selbst — Grundverb/Wechselpräfix bleiben in der vollen Karte.
+      if (details['praefix'] is Map &&
+          (details['praefix'] as Map)['praefix'] != null)
+        'praefix': {'praefix': (details['praefix'] as Map)['praefix']},
     },
     // Bedeutungen (Regel 20): Liste und Lernkarte nummerieren sie, ohne die
     // volle Karte zu laden. Nur wenn es mindestens zwei gibt.
