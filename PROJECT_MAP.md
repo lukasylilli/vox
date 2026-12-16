@@ -122,7 +122,8 @@ anfassen, nie die Karten.
 |---|---|
 | `core/grammatikon/grammatikon_resolver.dart` | **das Gehirn** — Karte (+ Kasus/Genus/Numerus/Form) → `GrammatikonDescriptor{shape, fuellung, color, marker, innen}` |
 | `core/grammatikon/grammatikon_spec.dart` | **das Aussehen** — Farbwerte, Maße jeder Grundform, Rahmenbreiten, Streifen, Marker |
-| `core/grammatikon/grammatikon_painter.dart` | zeichnet den Descriptor |
+| `core/grammatikon/grammatikon_painter.dart` | zeichnet den Descriptor (+ `GrammatikonFormSymbol` für Etiketten) |
+| `core/grammatikon/grammatikon_etiketten.dart` | Formen der Etiketten auf Grammatikseiten (Verbtyp, Hilfsverb, Kasus, Präp-Gruppe, Konnektor) — eine Quelle, 2026-12-16 |
 | `core/grammatikon/wort_card.dart` | Listeneintrag; **Endungsfarbe kommt aus demselben Resolver** — keine zweite Genus→Farbe-Tabelle |
 | `core/grammatikon/wort_text.dart` + `endung_resolver.dart` | farbige Endungen im Wort |
 

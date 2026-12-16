@@ -46,7 +46,7 @@
 
 ## ⏭️ قدم بعدی
 
-- ⛔ **🔷 شکل برای برچسب‌ها (Lukas، 2026-12-16) — اول تأیید Lukas، بعد اجرا:** رنگ‌های تازه‌ی آرتیکل ✅ (VERLAUF 2026-12-16). برچسب‌های نوع فعل، Kasus و Konnektor الان خنثی و فقط متنی‌اند؛ Lukas خواست کنارشان شکل Grammatikon بیاید. پیشنهاد (عکس فرستاده شد): **موجود** — regelmäßig ○، stark موج‌دار، modal چرخ‌دنده، trennbar دوتایی؛ Nur Dativ ◀، Dativ+Akk ◀◆، Akk verwechselbar ◆؛ Verb+Präp کپسول با ◆ / ◀ / خط عمودی (Wechsel)؛ Nullposition ‿، Nebensatz ~، Adverbial ○—. **تازه** — untrennbar: دایره با حلقه‌ی چسبیده به لبه · Wechselpräfix: حلقه‌ی نیمه‌پر/نیمه‌نقطه‌چین · gemischt: نیمه صاف/نیمه موج‌دار · irregulär (sein/haben/werden): موج‌دار با دور مشکی ضخیم · Perfekt mit sein: دایره با پیکان · Perfekt mit haben: دایره با نقطه · Doppelkonnektor ‿‿ · Präposition (Konnektor) کپسول خالی · Relativsatz: موج با نقطه. فقط برای برچسب‌ها؛ نماد کلمه‌ها (`grammatikon_resolver.dart`) عوض نمی‌شود مگر Lukas صریحاً بخواهد. ⛔ تا تأیید Lukas ساخته نمی‌شود.
+- ✅ **🔷 شکل‌ها (Lukas، 2026-12-16):** عکس پیشنهاد تأیید شد («روی نماد کلمه‌ها هم») ⇒ ساخته شد (VERLAUF 2026-12-16). **باز — داده:** حدود ۴۸۰ فعل untrennbar (مثل bekommen، verlieren، betreuen) فیلد `details.praefix` ندارند ⇒ تا پر شدن این فیلد همان شکل قبلی را دارند (قاعده‌ی ۳: حدس نه). همین‌طور `verbklasse` فقط روی ۱٬۰۱۶ فعل هست ⇒ gemischt/unregelmäßig فقط آنجا دیده می‌شود. پر کردن این دو فیلد در دورهای بازبینی فعل (بند ۲) — با Duden، نه حدس.
 
 - **🗑️ شاخه‌ها (2026-12-09، برای Lukas):** ۵۳ شاخه‌ی قدیمی همه کامل در main هستند و برای پاک کردن آماده‌اند — فهرست و روش در `docs/ZWEIGE_LOESCHEN.md`. Claude نمی‌تواند شاخه پاک کند یا تغییر نام دهد (403). شاخه‌های موقت تازه با پیشوند `temp/` ساخته می‌شوند و بعد از ادغام به همان فهرست اضافه می‌شوند.
 
