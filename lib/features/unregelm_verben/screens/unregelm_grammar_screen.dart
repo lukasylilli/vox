@@ -471,7 +471,6 @@ class _PraesensVowel extends StatelessWidget {
                 children: [
                   Row(
                     children: [
-                      EtikettSymbol(GrammatikonEtiketten.hilfsverb(aux), size: 22),
                       Container(
                         padding: const EdgeInsets.symmetric(
                             horizontal: 8, vertical: 3),
@@ -574,6 +573,7 @@ class _HabenSein extends StatelessWidget {
                 children: [
                   Row(
                     children: [
+                      EtikettSymbol(GrammatikonEtiketten.hilfsverb(aux), size: 22),
                       Container(
                         padding: const EdgeInsets.symmetric(
                             horizontal: 8, vertical: 3),
