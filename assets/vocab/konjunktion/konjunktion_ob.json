@@ -1,0 +1,138 @@
+{
+  "schema": "3.0",
+  "id": "konjunktion_ob",
+  "wort": "ob",
+  "wortart": "konjunktion",
+  "uebersetzung": {
+    "fa": [
+      "آیا",
+      "که آیا"
+    ],
+    "en": [
+      "whether",
+      "if"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "ɔp",
+  "anmerkung": "Leitet indirekte Ja-Nein-Fragen und Zweifel ein; Verb am Ende. Nicht mit «wenn» verwechseln: «Ich weiß nicht, ob er kommt.»",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Weißt du, ob der Laden heute offen hat?",
+      "uebersetzung": {
+        "fa": "می‌دانی که آیا مغازه امروز باز است؟",
+        "en": "Do you know whether the shop is open today?"
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Ich habe meine Chefin gefragt, ob ich nächste Woche früher gehen darf.",
+      "uebersetzung": {
+        "fa": "از رئیسم پرسیدم که آیا هفته‌ی بعد می‌توانم زودتر بروم.",
+        "en": "I asked my boss whether I may leave earlier next week."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich weiß nicht, ob er kommt.",
+      "uebersetzung": {
+        "fa": "نمی‌دانم آیا او می‌آید.",
+        "en": "I don't know whether he's coming."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "untertyp": "subordinierend",
+    "wortstellung": "verb_am_ende",
+    "bedeutungskategorie": "modal",
+    "zweiteilig": null,
+    "register": "neutral",
+    "alternativen": [
+      {
+        "wort": "wenn",
+        "wortstellung": "verb_am_ende",
+        "hinweis": "Bedingung oder Zeit, keine Frage"
+      },
+      {
+        "wort": "W-Wort (wann, wo …)",
+        "wortstellung": "verb_am_ende",
+        "hinweis": "indirekte W-Frage: Ich weiß nicht, wann er kommt."
+      }
+    ],
+    "beispielsatz_paar": {
+      "satz1": "Kommt er morgen?",
+      "satz2": "Ich weiß nicht, ob er morgen kommt."
+    }
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "fragen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پرسیدن",
+          "en": "to ask"
+        },
+        "id_ref": "verb_fragen"
+      },
+      {
+        "wort": "wissen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دانستن",
+          "en": "to know"
+        },
+        "id_ref": "verb_wissen"
+      },
+      {
+        "wort": "die Frage",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سؤال",
+          "en": "question"
+        },
+        "id_ref": "nomen_frage"
+      },
+      {
+        "wort": "wenn",
+        "wortart": "konjunktion",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "id_ref": "konjunktion_wenn"
+      },
+      {
+        "wort": "dass",
+        "wortart": "konjunktion",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "که",
+          "en": "that"
+        },
+        "id_ref": "konjunktion_dass"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
