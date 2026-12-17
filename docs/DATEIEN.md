@@ -513,10 +513,10 @@ screens/
   grammatik_niveautest_screen.dart [x] — G7b (2026-09-16): route /grammatik/quiz-niveau/:level — معرفی →
                                       UebungsSitzung(bestehensQuote, onNochmal). + NiveauTestKarte (بالای
                                       grammatik_katalog_screen در نمای niveau). بدون transform؛ نتیجه ذخیره نمی‌شود.
-  grammatik_uebung_screen.dart [x]  — G7a (2026-09-16): route /grammatik/lektion/:slug/uebung — UebungsSitzung
-                                      با تمرین‌های همان درس (grammatikLektionUebungenProvider) + G7c: ۶ تمرین
-                                      ساخته‌شده، مخلوط (stelleDurchgangZusammen)، «دوباره» = نوبت تازه. دکمه‌ی ورود
-                                      «تمرین این درس (n)» بالا و پایین grammatik_lektion_screen (_UebungStart).
+  ~~grammatik_uebung_screen.dart~~ حذف شد (2026-12-17، مرحله‌ی ۲الف تمرین‌ها): تمرین‌های درس در
+                                      Prüfungen::Übungen (فیلتر «گرامر»)؛ دکمه‌ی «تمرین این درس (n)» در
+                                      grammatik_lektion_screen (_UebungStart) فقط لینک ⇒ AppRoutes.uebungenGrammatik؛
+                                      مسیر قدیمی /grammatik/lektion/:slug/uebung = redirect.
   grammatik_katalog_screen.dart[x]  — G1: صفحه پارامتریک /grammatik/katalog/:view/:key
                                       niveau/satzglied → گروه‌بندی بر اساس Thema · thema → flat
                                       + کارت «Lektionen & Übungen» → /grammatik/:level (سیستم DB قدیم)
@@ -640,11 +640,15 @@ screens/
   uebungen_screen.dart         [x]  — **Prüfungen::Übungen (2026-12-17، Lukas)** — تنها جای همه‌ی تمرین‌ها؛
                                       ظاهر مثل «همه‌ی کلمه‌ها»: جست‌وجو + دکمه‌ی فیلتر با عدد + Chip؛
                                       فهرست با سرخط «سطح · درس»، هر ردیف = یک تمرین (کلمه + نوع)؛
-                                      دکمه‌ی «شروع تمرین (N)» ⇒ UebungSitzungScreen.liste (تمرین آزاد،
+                                      دکمه‌ی «شروع تمرین (N)» ⇒ UebungenSitzungScreen (تمرین آزاد،
                                       بی‌سقف، بدون ثبت جعبه، به ترتیب). مسیر AppRoutes.uebungen /
-                                      uebungenThema(thema) — Auswendiglernen و Grammatik فقط لینک می‌دهند.
+                                      uebungenThema(thema) / uebungenGrammatik(slug) — Auswendiglernen و
+                                      Grammatik فقط لینک می‌دهند. (۲الف) تمرین‌های گرامر: سرخط «سطح ·
+                                      Grammatik»، ردیف = عنوان درس + نوع.
+  uebungen_sitzung_screen.dart [x]  — (2026-12-17، ۲الف) جلسه‌ی آزاد یک فهرست Prüfungen::Übungen: کلمه
+                                      (UebungFrageAnsicht) و گرامر (UebungKarte) با هم؛ بی‌ثبت؛ غلط ⇒ آخر جلسه.
   uebungen_filter_screen.dart  [x]  — صفحه‌ی فیلتر (مثل wortschatz_filter_screen): سطح · درس · موضوع ·
-                                      نوع تمرین، هر دکمه با عدد، «نمایش N تمرین»
+                                      گرامر · نوع تمرین، هر دکمه با عدد، «نمایش N تمرین»
   exam_type_screen.dart        [x]  — سطوح + count + _PrepGuide (tips per org)
   exam_simulation_screen.dart  [x]  — Timer.periodic countdown، سوال به سوال
                                       تایمر قرمز زیر ۳۰۰s، finish on expire
@@ -653,11 +657,14 @@ data/
   uebungen_katalog.dart        [x]  — (2026-12-17) **منبع واحد تمرین‌ها**: هر تمرین = (کارت، نوع)؛ سطح =
                                       سطح کارت؛ درس = همان درس ۲۰ کلمه‌ای دک لایتنر «Übungen › سطح»
                                       (از standard_decks خوانده می‌شود)؛ موضوع = Buch-Deck؛ فیلتر و عدد هر
-                                      دکمه؛ rang() = ترتیب لایتنر. تست: test/uebungen_katalog_test.dart
+                                      دکمه؛ rang() = ترتیب لایتنر (فقط کلمه‌ها). (۲الف) + تمرین‌های گرامر:
+                                      grammatik = «درس/id»، سطح = اولین سطح درس، lektion 0، نوع g_<art>،
+                                      بخش فیلتر «grammatik». تست: test/uebungen_katalog_test.dart
 widgets/
   uebungen_link.dart           [x]  — دکمه‌ی «تمرین‌ها» (روی صفحه‌های گرامر deckها) ⇒ Prüfungen::Übungen::<موضوع>
 controllers/
-  uebungen_controller.dart     [x]  — uebungenKatalogProvider · uebungenThemenProvider · uebungenFilterProvider
+  uebungen_controller.dart     [x]  — uebungenKatalogProvider · uebungenThemenProvider ·
+                                      uebungenGrammatikThemenProvider · uebungenFilterProvider (nurThema/nurGrammatik)
   pruefungen_controller.dart   [x]  — enum ExamOrg { goethe, telc, oesd }
                                       ExamOrgExt: displayName، key، levels، timeLimitMinutes
                                       pruefungenDaoProvider، examLessonsProvider
@@ -839,8 +846,7 @@ screens/
   ~~praep_cluster_detail_screen.dart~~ حذف شد (2026-12-06، Prinzip 9): فهرست deck = `auswendiglernen/widgets/deck_karten_liste.dart`، لمس ⇒ صفحه‌ی کامل کارت
   praepositionen_grammar_screen.dart   [x]  — قانون Präpositionen، جدول حرف اضافه+کازوس، نکات
                                              route: /praepositionen/grammar ← Grammatik home ارجاع می‌دهد
-  praepositionen_quiz_screen.dart      [x]  — quiz با self-loading (Consumer در router اگر extra=null)
-                                             route: /praepositionen/quiz ← Prüfungen home ارجاع می‌دهد
+  ~~praepositionen_quiz_screen.dart~~ حذف شد (2026-12-17، ۲الف تمرین‌ها): هیچ مسیری به آن نبود
 controllers/
   praepositionen_controller.dart       [x]  — praepClusterProvider، PraepFilter، filteredPraepProvider
 models/
@@ -888,7 +894,7 @@ controllers/ + models/               — controller، فیلتر، TrennbarVerb 
 screens/
   verb_praep_list_screen.dart    [x]  — ۷۲ فعل با حرف اضافه ثابت — route: /verb-praep
   ~~verb_praep_detail_screen.dart~~ حذف شد (2026-12-06، Prinzip 9): فهرست = `DeckKartenListe` (مادر + کارت‌های حرف اضافه، مثل «همه‌ی کلمه‌ها»)
-  verb_praep_quiz_screen.dart    [x]  — quiz — route: /verb-praep/quiz
+  ~~verb_praep_quiz_screen.dart~~ حذف شد (2026-12-17، ۲الف تمرین‌ها): هیچ مسیری به آن نبود
   verb_praep_grammar_screen.dart [x]  — گرامر — route: /verb-praep/grammar
 controllers/ + models/                 — controller، فیلتر، VerbPraep model
 ```

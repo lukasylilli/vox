@@ -87,3 +87,4 @@
 - `temp/deck8-um-willen` (2026-12-17 gemergt: zweiteilige Präposition «um … willen», id ohne «…»)
 - `temp/uebungen-struktur` (2026-12-17 gemergt: Übungen — Prüfungen::Übungen, Leitner-Decks «Übungen › Niveau › Lektion», feste Form)
 - `temp/uebungen-nur-uebungsdecks` (2026-12-17 gemergt: Übungen im Leitner nur aus «Übungen»-Decks)
+- `temp/uebungen-alt-grammatik` (2026-12-17 gemergt: Übungen Stufe 2a — Grammatik-Übungen in Prüfungen::Übungen)

@@ -309,7 +309,8 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 | آزمون درس‌ها `buch:konnektoren` (به‌جای `konnektoren_quiz_screen.dart`، حذف 2026-12-17) | Konnektoren home → Prüfung | Prüfungen → Konnektoren |
 | `dativ_verben_quiz_screen.dart` | Dativ home → quiz | Prüfungen → Dativ quiz |
 | `nvv_quiz_screen.dart` | NVV home → quiz | Prüfungen → NVV quiz |
-| `praepositionen_quiz_screen.dart` | Präp home → quiz | Prüfungen → Präp quiz |
+| ~~`praepositionen_quiz_screen.dart`~~ (حذف 2026-12-17، کد مرده) | — | — |
+| تمرین‌های درس‌های گرامر (به‌جای `grammatik_uebung_screen.dart`، حذف 2026-12-17) | درس گرامر → «تمرین این درس» | Prüfungen::Übungen، فیلتر «گرامر» |
 
 **🗂️ تمرین‌ها — یک مجموعه، چهار جا (Lukas، 2026-12-17؛ ساختار ✅ 2026-12-17: `pruefungen/data/uebungen_katalog.dart` منبع واحد، `uebungen_screen.dart`، لینک `uebungen_link.dart`، دک‌های `std:uebungen:*`):** همه‌ی تمرین‌ها یک جای اصلی دارند: صفحه‌ی **`Prüfungen::Übungen`** (ظاهر مثل Wortschatz: فهرست + فیلتر/مرتب‌سازی بر اساس سطح، درس، موضوع، نوع تمرین). سه جای دیگر صفحه‌ی تازه نمی‌سازند و فقط لینک می‌دهند: Grammatik (دکمه‌ی «تمرین» هر موضوع ⇒ `Prüfungen::Übungen::<موضوع>`، مثلاً Nebensatz) · Auswendiglernen (دکمه‌ی تمرین هر دک ⇒ `Prüfungen::Übungen::<دک>`، مثلاً Konnektoren) · Wortschatz::Leitner (همان تمرین‌ها با سطح/درس Prüfungen؛ قوانین مرور: تصمیم ۸ در `docs/zukunft/UEBUNGEN.md`). **در هیچ جای دیگر تمرین جداگانه ساخته یا نمایش داده نمی‌شود**؛ لایتنر فقط ترتیب را عوض می‌کند (سطح A1–C2، بعد درس): Deckهای آماده «Übungen › سطح › درس» (درس ۲۰ کلمه، دفترچه/مرور)، و **همین تقسیم در Prüfungen::Übungen فیلتر است**. شکل هر تمرین ثابت؛ جعبه فقط در لایتنر. تمرین‌های قدیمی که جداگانه یا جای اشتباه‌اند به همین ساختار منتقل می‌شوند. جزئیات: `docs/zukunft/UEBUNGEN.md` بخش «🗂️ قوانین Lukas (2026-12-17)».
 
