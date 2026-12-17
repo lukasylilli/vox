@@ -75,7 +75,7 @@
 | `lib/features/grammatik/` | 25 |
 | `lib/features/hoeren/` | 8 |
 | `lib/features/home/` | 4 |
-| `lib/features/konnektoren/` | 9 |
+| `lib/features/konnektoren/` | 6 |
 | `lib/features/leitner/` | 15 |
 | `lib/features/lesen/` | 6 |
 | `lib/features/modalverben/` | 4 |
@@ -306,7 +306,7 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 | `dativ_grammar_screen.dart` | Dativ home → grammar | Grammatik home → Dativ |
 | `nvv_grammar_screen.dart` | NVV home → grammar | Grammatik home → NVV |
 | `praepositionen_grammar_screen.dart` | Präp home → grammar | Grammatik home → Präp |
-| `konnektoren_quiz_screen.dart` | Konnektoren home → quiz | Prüfungen → Konnektoren quiz |
+| آزمون درس‌ها `buch:konnektoren` (به‌جای `konnektoren_quiz_screen.dart`، حذف 2026-12-17) | Konnektoren home → Prüfung | Prüfungen → Konnektoren |
 | `dativ_verben_quiz_screen.dart` | Dativ home → quiz | Prüfungen → Dativ quiz |
 | `nvv_quiz_screen.dart` | NVV home → quiz | Prüfungen → NVV quiz |
 | `praepositionen_quiz_screen.dart` | Präp home → quiz | Prüfungen → Präp quiz |
