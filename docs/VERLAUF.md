@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۸)** — «ادامه بده». ۱۹ کارت برای ردیف ۹۶–۱۰۲ (dabei ×6، dadurch ×2، dafür ×5، nämlich ×2، vielmehr، beziehungsweise ×2، mithin)؛ `karte` در ۷ ردیف؛ کتاب `konnektoren` ۹۲ ⇐ ۹۹؛ ۳ ارجاع wortnetz اصلاح شد. آرشیو ۳۰٬۵۴۵. بعدی: دور ۹ از ردیف ۱۰۳.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۷)** — «ادامه بده». ۱۷ کارت برای ردیف ۸۴–۹۵ (vorher … sonst؛ dagegen ×4، sonst ×3، ansonsten ×2، hingegen به‌عنوان konjunktion)؛ `karte` در ۱۲ ردیف؛ کتاب `konnektoren` ۸۱ ⇐ ۹۲؛ ۲۰ ارجاع wortnetz اصلاح شد. آرشیو ۳۰٬۵۲۶. بعدی: دور ۸ از ردیف ۹۶.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۶)** — Lukas: «کنکتورها را ادامه بده؛ در Auswendiglernen هم واردشان کن». ۲۲ کارت Adverb برای ردیف ۷۲–۸۳ (deshalb … anschließend؛ daher، darum، danach ×3، dann ×5)؛ محتوای deck روی کارت معنی deck؛ `karte` در ۱۲ ردیف `konnektoren_data.json`؛ کتاب `konnektoren` در `buecher.json` ۶۹ ⇐ ۸۱؛ ارجاع daher ⇐ `_3`. آرشیو ۳۰٬۵۰۹. بعدی: دور ۷ از ردیف ۸۴.
 - **2026-12-16 (deck ⑧ Konnektoren — (الف) دور ۵)** — «ادامه بده». ۲۱ کارت برای ردیف ۴۸–۷۱: ۱۰ کانکتور Nebensatz + ۱۱ دوبخشی (entweder … oder، weder … noch، je … desto …)؛ ردیف‌های als dass، ob … oder و je umso به کارت‌های موجود. تغییر کد کوچک روی شاخه‌ی `temp/deck8-zweiteilig` (سبز): id دوبخشی بدون «…»، بررسی مثال با بخش اول؛ پرامپت قاعده‌ی ۲۲. کلمه‌های دور ۵a (۴۸–۵۷) جدا روی main منتشر شدند. کتاب ۶۹ کارت. import: Fehler 0 · Warnungen 0.
