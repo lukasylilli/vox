@@ -64,7 +64,6 @@ import '../../features/konnektoren/screens/konnektoren_grammar_screen.dart';
 import '../../features/konnektoren/screens/konnektoren_home_screen.dart';
 import '../../features/dativ_verben/screens/dativ_verben_list_screen.dart';
 import '../../features/dativ_verben/screens/dativ_grammar_screen.dart';
-import '../../features/konnektoren/controllers/konnektoren_controller.dart';
 import '../../features/nvv/screens/nvv_home_screen.dart';
 import '../../features/nvv/screens/nvv_detail_screen.dart';
 import '../../features/nvv/screens/nvv_quiz_screen.dart';
