@@ -1,0 +1,149 @@
+{
+  "schema": "3.0",
+  "id": "praeposition_ausser",
+  "wort": "außer",
+  "homograph": null,
+  "wortart": "praeposition",
+  "uebersetzung": {
+    "fa": [
+      "به جز",
+      "غیر از"
+    ],
+    "en": [
+      "except",
+      "apart from"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "ˈaʊ̯sɐ",
+  "anmerkung": "Präposition mit Dativ. Auch «neben» (außer ihrem Beruf hat sie noch Ehrenämter). Als Konjunktion: außer dass, außer wenn, außer zu.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Außer dir habe ich hier keine Freunde.",
+      "uebersetzung": {
+        "fa": "به جز تو اینجا دوستی ندارم.",
+        "en": "Apart from you, I have no friends here."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Man hörte nichts außer dem Ticken der Uhr, als wir auf das Ergebnis warteten.",
+      "uebersetzung": {
+        "fa": "وقتی منتظر نتیجه بودیم، به جز تیک‌تاک ساعت هیچ صدایی شنیده نمی‌شد.",
+        "en": "You could hear nothing except the ticking of the clock while we waited for the result."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Außer mir hat niemand das Buch gelesen.",
+      "uebersetzung": {
+        "fa": "به جز من هیچ‌کس کتاب را نخوانده است.",
+        "en": "Apart from me, no one has read the book."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "außer به‌عنوان Präposition + Dativ = به جز؛ به‌عنوان Konjunktion (Nullposition) معنی متفاوت دارد",
+        "en": "außer as a preposition + dative = except; as a null-position conjunction it has a different meaning"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "außer (بیرون)",
+    "en": "außer (outside)"
+  },
+  "details": {
+    "kasus": "dativ",
+    "bedeutungen": [
+      {
+        "kategorie": "modal",
+        "bedeutung": "abgesehen von",
+        "beispiel": "Alle außer meinem Bruder waren da.",
+        "uebersetzung": {
+          "fa": "همه به جز برادرم آنجا بودند.",
+          "en": "Everyone except my brother was there."
+        }
+      }
+    ],
+    "wechsel_beispielpaar": null,
+    "feste_verbindungen": [],
+    "verschmelzungen": [],
+    "kontrast": "außer + Dat (به جز) ↔ außerdem (Adverb: علاوه بر این)",
+    "register": "neutral"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "außerdem",
+        "wortart": "adverb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "علاوه بر این",
+          "en": "besides"
+        },
+        "id_ref": "adverb_ausserdem"
+      },
+      {
+        "wort": "die Ausnahme",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "استثنا",
+          "en": "exception"
+        },
+        "id_ref": "nomen_ausnahme"
+      },
+      {
+        "wort": "außer dass",
+        "wortart": "konjunktion",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "جز اینکه",
+          "en": "except that"
+        },
+        "id_ref": "konjunktion_ausser_dass"
+      },
+      {
+        "wort": "außer wenn",
+        "wortart": "konjunktion",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مگر اینکه",
+          "en": "unless"
+        },
+        "id_ref": "konjunktion_ausser_wenn"
+      },
+      {
+        "wort": "außer",
+        "wortart": "praeposition",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "خارج از",
+          "en": "out of"
+        },
+        "homograph": "2",
+        "id_ref": "praeposition_ausser_2"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
