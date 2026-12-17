@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۱۲)** — «ادامه بده». ۱۵ کارت حرف اضافه برای ردیف ۱۳۶–۱۴۷ (angesichts ×2، infolge، mangels، mittels، mithilfe ×2، hinsichtlich، bezüglich، anhand، anlässlich، zwecks، seitens، innerhalb ×2)؛ کارت صفت bezüglich اصلاح شد؛ `karte` در ۱۲ ردیف؛ کتاب `konnektoren` ۱۳۱ ⇐ ۱۴۳. آرشیو ۳۰٬۶۱۳. بعدی: دور ۱۳ از ردیف ۱۴۸.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۱۱)** — «ادامه بده». ۱۷ کارت برای ردیف ۱۲۵–۱۳۵ (zuerst ×4، dazu ×3، vorausgesetzt، angenommen، es sei denn dass، و اولین حرف‌های اضافه: aufgrund، wegen ×3، trotz، dank، während)؛ sowie به کارت موجود؛ `karte` در ۱۱ ردیف؛ کتاب `konnektoren` ۱۲۰ ⇐ ۱۳۱. آرشیو ۳۰٬۵۹۸. بعدی: دور ۱۲ از ردیف ۱۳۶.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۱۰)** — «ادامه بده». ۲۰ کارت برای ردیف ۱۱۵–۱۲۴ (gleichwohl، immerhin ×4، nichtsdestotrotz، indessen ×2، zumindest ×2، jedenfalls ×2، freilich ×2، schließlich ×2، zuletzt ×4)؛ `karte` در ۱۰ ردیف؛ کتاب `konnektoren` ۱۱۱ ⇐ ۱۲۰. آرشیو ۳۰٬۵۸۱. بعدی: دور ۱۱ از ردیف ۱۲۵.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۹)** — «ادامه بده». ۱۶ کارت برای ردیف ۱۰۳–۱۱۴ (allerdings ×3، also ×3، darüber hinaus، des Weiteren، außerdem، zudem، ebenfalls، ebenso، ferner، somit، demzufolge، demnach)؛ `karte` در ۱۲ ردیف؛ کتاب `konnektoren` ۹۹ ⇐ ۱۱۱. آرشیو ۳۰٬۵۶۱. بعدی: دور ۱۰ از ردیف ۱۱۵.
