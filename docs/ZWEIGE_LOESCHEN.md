@@ -78,5 +78,6 @@
 - `temp/artikelfarben-neu` (2026-12-16 gemergt: Artikelfarben der blau/die rot/das grün, Plural orange, der/die lila; Kasus unterstrichen; Etiketten neutral)
 - `temp/verbformen` (2026-12-16 gemergt: Verbformen untrennbar/gemischt/unregelmäßig + Etikett-Formen)
 - `temp/deck8-zweiteilig` (2026-12-16 gemergt: zweiteilige Konjunktionen, id ohne «…»)
+- `temp/deck8-satzkarten` (2026-12-17 gemergt: Satzkarten Deck ⑧, kasus_rollen freiwillig)
 - `temp/pronomen-formen-suche` (2026-12-17 gemergt: Suche findet Formen von Pronomen/Artikeln)
 - `temp/deck8-um-willen` (2026-12-17 gemergt: zweiteilige Präposition «um … willen», id ohne «…»)

@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-17 (deck ⑧ Konnektoren — (ب) کارت جمله)** — «ادامه بده». ۳۷۲ کارت جمله (۲ جمله × ۱۸۶ ردیف)؛ `kasus_rollen` برای این deck اختیاری شد (شاخه‌ی `temp/deck8-satzkarten` ⇒ main)؛ کتاب `konnektoren` ۵۴۵ کارت. آرشیو ۳۱٬۰۳۰. بعدی: (ج) کد.
 - **2026-12-17 (جست‌وجو — شکل‌های صرفی ضمیر و حرف تعریف، خواسته‌ی Lukas «اینکه گفتی رو هم حل کن»)** — `formenAusKarte` (`lib/features/vokabular/data/vokab_formen.dart`) حالا برای `pronomen` و `artikel` هم شکل‌ها را از `details.deklination` می‌سازد (متن «m dem · f der · …» یا جدول {m,f,n,pl}؛ کوتاه‌نوشت جنس و داخل پرانتز حساب نمی‌شود). نتیجه: dessen/deren/denen ⇐ `pronomen_der`، welchem ⇐ `pronomen_welcher`، ihm/ihn ⇐ `pronomen_er`، dem/des ⇐ `artikel_der` هم. تست در `test/vokab_formen_test.dart`. شاخه‌ی `temp/pronomen-formen-suche` سبز ⇒ main.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۱۵، پایان (الف))** — «ادامه بده». ۱۹ کارت برای ردیف ۱۷۰–۱۸۶ (der ×2، welcher، wer، was ×2، wo ×3، wohin ×3، woher ×2، wie ×5)؛ `karte` در ۱۷ ردیف ⇒ هر ۱۸۶ ردیف وصل‌اند؛ کتاب `konnektoren` ۱۶۵ ⇐ ۱۷۳. آرشیو ۳۰٬۶۵۸. بعدی: مرحله‌ی (ب) کارت‌های جمله.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۱۴)** — «ادامه بده». ۱۲ کارت آخرین حرف‌های اضافه، ردیف ۱۵۸–۱۶۹ (jenseits … exklusive، با «um … willen» و کد دوبخشی روی شاخه‌ی `temp/deck8-um-willen` ⇒ main)؛ `karte` در ۱۲ ردیف؛ کتاب `konnektoren` ۱۵۳ ⇐ ۱۶۵. آرشیو ۳۰٬۶۳۹. بعدی: دور ۱۵ ضمیرهای موصولی (ردیف ۱۷۰–۱۸۶).
