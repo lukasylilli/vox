@@ -266,6 +266,10 @@ void main() {
       // Zweiteilige Konjunktion (Regel 22, Deck ⑧ 2026-12-16): ohne «…».
       expect(vokabId('konjunktion', 'entweder … oder'),
           'konjunktion_entweder_oder');
+      expect(vokabId('praeposition', 'um … willen'),
+          'praeposition_um_willen');
+      expect(vokabId('praeposition', 'nach', homograph: '2'),
+          'praeposition_nach_2');
       expect(vokabId('konjunktion', 'nicht nur … sondern auch'),
           'konjunktion_nicht_nur_sondern_auch');
       expect(vokabId('konjunktion', 'als ob'), 'konjunktion_als_ob');

@@ -111,11 +111,14 @@ String vokabId(String wortart, String wort, {String? homograph}) {
       .replaceAll('ü', 'ue')
       .replaceAll('ß', 'ss')
       .replaceAll(' ', '_');
-  if (wortart == 'ausdruck' || wortart == 'konjunktion') {
+  if (wortart == 'ausdruck' ||
+      wortart == 'konjunktion' ||
+      (wortart == 'praeposition' && lemma.contains('…'))) {
     // Regel 23: Wendungen enthalten Satzzeichen («…», «/», «,») — in der id
     // nur a–z, 0–9 und «_» (Dateiname und Adresse bleiben sauber).
     // Ebenso zweiteilige Konjunktionen (Regel 22, Deck ⑧ 2026-12-16):
-    // «entweder … oder» ⇒ konjunktion_entweder_oder.
+    // «entweder … oder» ⇒ konjunktion_entweder_oder — und die zweiteilige
+    // Präposition «um … willen» ⇒ praeposition_um_willen (2026-12-17).
     lemma = lemma
         .replaceAll(RegExp(r'[^a-z0-9_]+'), '_')
         .replaceAll(RegExp(r'_+'), '_')
@@ -912,9 +915,10 @@ String _lueckenStamm(String wortart, String wort) {
       ..sort((a, b) => b.length.compareTo(a.length));
     return woerter.isEmpty ? '' : woerter.first;
   }
-  if (wortart == 'konjunktion' && lemma.contains('…')) {
+  if ((wortart == 'konjunktion' || wortart == 'praeposition') &&
+      lemma.contains('…')) {
     // Zweiteilig (Regel 22): der erste Teil steht im Satz zusammenhängend
-    // («entweder … oder» ⇒ entweder).
+    // («entweder … oder» ⇒ entweder; «um … willen» ⇒ um).
     return lemma.split('…').first.trim();
   }
   if (wortart == 'verb') {
