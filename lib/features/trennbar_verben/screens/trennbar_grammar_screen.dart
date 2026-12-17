@@ -8,6 +8,7 @@ import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart' show AppL10n;
 import '../controllers/trennbar_controller.dart';
 import '../../../core/widgets/deutsch_text.dart';
+import '../../pruefungen/widgets/uebungen_link.dart';
 
 /// فاز L3: liest `<base>_en` im EN-Modus, Fallback auf `<base>_fa`.
 String _loc(BuildContext context, Map<String, dynamic> m, String base) =>
@@ -24,7 +25,10 @@ class TrennbarGrammarScreen extends ConsumerWidget {
     final grammarAsync = ref.watch(trennbarGrammarProvider);
 
     return Scaffold(
-      appBar: AppBar(title: Text(AppL10n.t(context, 'view_grammar'))),
+      appBar: AppBar(title: Text(AppL10n.t(context, 'view_grammar')),
+        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
+        actions: const [UebungenLinkKnopf(thema: 'trennbare_untrennbare_verben')],
+      ),
       body: grammarAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error  : (e, _) => Center(child: Text('$e')),

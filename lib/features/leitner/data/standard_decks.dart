@@ -92,6 +92,21 @@ const standardPraefixSubdecks = {
   'doppelform': 'Doppelformen',
 };
 
+/// «Übungen» (Lukas 2026-12-17, docs/zukunft/UEBUNGEN.md «🗂️»): EINE Sammlung
+/// Übungen, im Leitner als Decks «Übungen › Niveau › Lektion» (A1…C2,
+/// Lektionen zu 20 Wörtern, immer der Reihe nach) — dieselbe Einteilung ist
+/// in Prüfungen::Übungen der Filter Niveau/Lektion
+/// (pruefungen/data/uebungen_katalog.dart). In diesen Decks liegen die
+/// Wörter, die mindestens eine Übung haben; geübt werden dort NUR ihre
+/// Übungen, nie die Wortkarte («Bedeutung») — leitner_controller.dart.
+const standardUebungenName = 'Übungen';
+const standardUebungenSchluessel = 'uebungen';
+
+/// Gehört das Deck (samt Lektionen/Teilen) zu «Übungen»?
+bool istUebungenDeck(String id) =>
+    id == '$standardDeckPraefix$standardUebungenSchluessel' ||
+    id.startsWith('$standardDeckPraefix$standardUebungenSchluessel:');
+
 /// Ein Standard-Deck: feste id, Name, Eltern-Deck, Platz unter Geschwistern.
 class StandardDeck {
   const StandardDeck(this.id, this.name,
@@ -149,6 +164,7 @@ StandardDecks standardDecksBerechnen({
   required Iterable<StandardAltwort> altWoerter,
   required Iterable<StandardBuch> buecher,
   Map<String, int> reihenfolge = const {},
+  Set<String> mitUebung = const {},
 }) {
   final woerter = <String, List<String>>{};
   void dazu(String deck, String wort) => (woerter[deck] ??= []).add(wort);
@@ -169,6 +185,9 @@ StandardDecks standardDecksBerechnen({
       dazu('${standardDeckPraefix}niveau:$niveau', id);
     for (final t in kartenArtZuTyp[k['wortart']] ?? const <String>[]) {
       dazu('${standardDeckPraefix}wortart:$t', id);
+    }
+    if (_niveaus.contains(niveau) && mitUebung.contains(id)) {
+      dazu('$standardDeckPraefix$standardUebungenSchluessel:$niveau', id);
     }
     if (_niveaus.contains(niveau) && wortschatzIstMehrdeutig(k)) {
       dazu('${standardDeckPraefix}mehrdeutig:$niveau', id);
@@ -254,6 +273,9 @@ StandardDecks standardDecksBerechnen({
   gruppe('praefix', standardPraefixName, 1005, [
     for (final w in wortschatzPraefixWerte) (w, standardPraefixSubdecks[w]!),
   ]);
+  gruppe(standardUebungenSchluessel, standardUebungenName, 1006, [
+    for (final n in _niveaus) (n, n.toUpperCase()),
+  ]);
 
   final ids = {for (final d in decks) d.id};
   woerter.removeWhere((k, _) => !ids.contains(k));
@@ -279,8 +301,12 @@ StandardDecks standardDecksBerechnen({
     mitLektionen.add(d);
     final liste = woerter[d.id];
     if (liste == null || liste.isEmpty) continue;
-    for (final w in liste) {
-      (gruppen[w] ??= {}).add(d.id);
+    // «Übungen» ist keine Wort-Zugehörigkeit (kein fester Haken in der
+    // Deck-Auswahl einer Wortkarte).
+    if (!istUebungenDeck(d.id)) {
+      for (final w in liste) {
+        (gruppen[w] ??= {}).add(d.id);
+      }
     }
     final geordnet = buchIds.contains(d.id)
         ? liste

@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/deutsch_text.dart';
+import '../../pruefungen/widgets/uebungen_link.dart';
 
 class PraepositonenGrammarScreen extends StatelessWidget {
   const PraepositonenGrammarScreen({super.key});
@@ -11,7 +12,10 @@ class PraepositonenGrammarScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(AppL10n.t(context, 'praep_grammar_title'))),
+      appBar: AppBar(title: Text(AppL10n.t(context, 'praep_grammar_title')),
+        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
+        actions: const [UebungenLinkKnopf(thema: 'nomen_verb_adjektiv_praeposition')],
+      ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 40),
         children: [

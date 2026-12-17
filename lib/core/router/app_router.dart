@@ -21,6 +21,8 @@ import '../../features/auswendiglernen/screens/auswendiglernen_home_screen.dart'
 import '../../features/pruefungen/screens/exam_simulation_screen.dart';
 import '../../features/pruefungen/screens/exam_type_screen.dart';
 import '../../features/pruefungen/screens/pruefungen_home_screen.dart';
+import '../../features/pruefungen/screens/uebungen_filter_screen.dart';
+import '../../features/pruefungen/screens/uebungen_screen.dart';
 import '../../features/selbstlernen/screens/leitfaden_screen.dart';
 import '../../features/selbstlernen/screens/pomodoro_screen.dart';
 import '../../features/selbstlernen/screens/selbstlernen_home_screen.dart';
@@ -390,6 +392,19 @@ final appRouter = GoRouter(
       path   : AppRoutes.pruefungen,
       builder: (ctx, _) => const PruefungenHomeScreen(),
       routes : [
+        // Prüfungen::Übungen (Lukas 2026-12-17) — vor ':type'.
+        GoRoute(
+          path   : 'uebungen',
+          builder: (ctx, state) =>
+              UebungenScreen(thema: state.uri.queryParameters['thema']),
+          routes : [
+            GoRoute(
+              path   : 'filter',
+              builder: (ctx, state) => UebungenFilterScreen(
+                  suche: state.uri.queryParameters['suche'] ?? ''),
+            ),
+          ],
+        ),
         GoRoute(
           path   : ':type',
           builder: (ctx, state) {

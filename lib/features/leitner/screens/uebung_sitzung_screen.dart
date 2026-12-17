@@ -9,26 +9,46 @@
 //          · Frei ([frei] = true, Auswendiglernen): ALLE Karten des Decks,
 //            ohne Obergrenze; NICHTS wird gespeichert; eine falsch
 //            beantwortete Frage kommt in derselben Sitzung wieder (ans Ende).
-//          Schachtel 1–2 ⇒ Auswahl, ab 3 ⇒ Schreiben (nur eigene Tastatur, Lukas 2026-12-13); nach der
-//          Antwort: richtig / falsch + richtige Antwort.
+//          Feste Form je Übung (Lukas 2026-12-17, [uebungKarte]); Schreiben
+//          nur mit eigener Tastatur (Lukas 2026-12-13); nach der Antwort:
+//          richtig / falsch + richtige Antwort.
 import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'package:go_router/go_router.dart';
+
+import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
+import '../../pruefungen/controllers/uebungen_controller.dart'
+    show uebungenKatalogProvider;
 import '../controllers/leitner_controller.dart';
+import '../data/standard_decks.dart' show standardDeckPraefix;
 import '../data/uebung_fragen.dart';
 
 class UebungSitzungScreen extends ConsumerStatefulWidget {
   const UebungSitzungScreen(
       {super.key, required this.uebung, this.deckId, this.frei = false})
-      : assert(!frei || deckId != null);
+      : assert(!frei || deckId != null),
+        eintraege = null;
+
+  /// Freie Übung einer festen Liste aus Prüfungen::Übungen (Lukas
+  /// 2026-12-17): genau diese Übungen in dieser Reihenfolge (Niveau,
+  /// Lektion), ohne Limit, OHNE Fortschritt.
+  const UebungSitzungScreen.liste({super.key, required this.eintraege})
+      : uebung = '',
+        deckId = null,
+        frei = true;
+
   final String uebung;
   final String? deckId;
+
+  /// Feste Liste (Prüfungen::Übungen) — sonst null.
+  final List<({String wortId, String uebung})>? eintraege;
 
   /// Freie Übung (Auswendiglernen): ohne Limit, ohne Fortschritt.
   final bool frei;
@@ -60,6 +80,23 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
   Future<void> _laden() async {
     // Gesamtlimit (Lukas 2026-12-10): zählt, was heute in ALLEN Übungen
     // geübt wurde ⇒ alle Rechnungen frisch.
+    final liste = widget.eintraege;
+    if (liste != null) {
+      final byId = await ref.read(vokabIndexByIdProvider.future);
+      final fragen = <UebungFrage>[
+        for (final x in liste)
+          if (byId[x.wortId] case final e?)
+            ?uebungKarte(x.uebung, e, byId),
+      ];
+      if (mounted) {
+        setState(() {
+          _fragen = fragen;
+          _kartenZahl = fragen.length;
+          _geladen = true;
+        });
+      }
+      return;
+    }
     for (final u in uebungenNeu) {
       ref.invalidate(deckRechnerUebungProvider(u));
     }
@@ -74,20 +111,12 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
                 .future))
               k.wort,
           ];
-    final stand =
-        await ref.read(leitnerFortschrittProvider(widget.uebung).future);
     final byId = await ref.read(vokabIndexByIdProvider.future);
-    final pool = [for (final id in ids) ?byId[id]];
-    final zufall = _zufall;
+    // Feste Übungskarte (Lukas 2026-12-17) — nie vom Fach abhängig.
     final fragen = <UebungFrage>[
       for (final id in ids)
         if (byId[id] case final e?)
-          if (uebungFrage(widget.uebung, e, byId,
-                  schreiben: (stand[id]?.fach ?? 1) >= 3,
-                  zufall: zufall,
-                  pool: pool)
-              case final f?)
-            f,
+          ?uebungKarte(widget.uebung, e, byId),
     ];
     if (mounted) {
       setState(() {
@@ -103,10 +132,13 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
     if (widget.frei) {
       // Freie Übung: nichts speichern; Falsches kommt ans Ende wieder.
       setState(() {
+        // Schlüssel = Karte + Übung (eine Liste kann ein Wort mehrfach
+        // haben, je Übungsart einmal).
+        final schluessel = '${f.wortId}|${f.uebung}';
         if (!ok) {
-          _malFalsch.add(f.wortId);
+          _malFalsch.add(schluessel);
           _fragen = [..._fragen, f];
-        } else if (!_malFalsch.contains(f.wortId)) {
+        } else if (!_malFalsch.contains(schluessel)) {
           _richtig++;
         }
         _i++;
@@ -125,7 +157,9 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final titel = AppL10n.t(context, 'uebung_${widget.uebung}');
+    final titel = widget.eintraege != null
+        ? AppL10n.t(context, 'uebungen_titel')
+        : AppL10n.t(context, 'uebung_${widget.uebung}');
     if (!_geladen) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
@@ -186,11 +220,11 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
 
 /// Heute fällige und neue Fragen der [uebungen] eines Decks (null = alle
 /// Decks) — Leitner-Modus, mit den Limits der Decks; jede Übung ihr eigener
-/// Stand (Prinzip 6). Für den gemischten Leitner (Lukas 2026-12-07).
+/// Stand (Prinzip 6). Für den Leitner (Lukas 2026-12-07); Reihenfolge nach
+/// Niveau und Lektion (Lukas 2026-12-17).
 Future<List<({String uebung, UebungFrage frage})>> leitnerUebungFragenLaden(
     WidgetRef ref, String? deckId, List<String> uebungen,
     {Random? zufall}) async {
-  final r = zufall ?? Random();
   final byId = await ref.read(vokabIndexByIdProvider.future);
   for (final u in uebungenNeu) {
     ref.invalidate(deckRechnerUebungProvider(u));
@@ -209,16 +243,24 @@ Future<List<({String uebung, UebungFrage frage})>> leitnerUebungFragenLaden(
         if (k.uebung == u) k.wort,
     ];
     if (ids.isEmpty) continue;
-    final stand = await ref.read(leitnerFortschrittProvider(u).future);
-    final pool = [for (final id in ids) ?byId[id]];
     for (final id in ids) {
       final e = byId[id];
       if (e == null) continue;
-      final f = uebungFrage(u, e, byId,
-          schreiben: (stand[id]?.fach ?? 1) >= 3, zufall: r, pool: pool);
-      if (f != null) alle.add((uebung: u, frage: f));
+      if (uebungKarte(u, e, byId) case final f?) {
+        alle.add((uebung: u, frage: f));
+      }
     }
   }
+  // Immer der Reihe nach: Niveau (A1 … C2), Lektion, Wort, Übungsart —
+  // nie zufällig (Lukas 2026-12-17). Reihenfolge = Prüfungen::Übungen.
+  final katalog = await ref.read(uebungenKatalogProvider.future);
+  final art = {for (final (i, u) in uebungenNeu.indexed) u: i};
+  alle.sort((a, b) {
+    final r = katalog
+        .rang(a.frage.wortId)
+        .compareTo(katalog.rang(b.frage.wortId));
+    return r != 0 ? r : art[a.uebung]!.compareTo(art[b.uebung]!);
+  });
   return alle;
 }
 
@@ -496,21 +538,34 @@ class _Option extends StatelessWidget {
   }
 }
 
-/// Auswahl der Übungen eines Decks — im Leitner mit der Zahl der heute
-/// dranen Karten, als freie Übung ([frei], Auswendiglernen) mit der Zahl
-/// aller Karten.
+/// Auswahl der Übungen eines Decks im Leitner (mit der Zahl der heute
+/// dranen Karten).
+///
+/// [frei] (Auswendiglernen): KEINE eigene Übungsseite mehr (Lukas
+/// 2026-12-17: «هیچ جایی تمرین جداگانه ای ساخته یا نمایش داده نمیشه») —
+/// öffnet Prüfungen::Übungen mit dem Thema des Buch-Decks
+/// (`std:buch:konnektoren` ⇒ `konnektoren`).
 Future<void> uebungAuswahlZeigen(BuildContext context, String? deckId,
-        {bool frei = false}) =>
-    showModalBottomSheet<void>(
-      context: context,
-      showDragHandle: true,
-      builder: (_) => _UebungAuswahl(deckId: deckId, frei: frei),
-    );
+    {bool frei = false}) async {
+  if (frei) {
+    await GoRouter.of(context)
+        .push(AppRoutes.uebungenThema(buchThema(deckId ?? '')));
+    return;
+  }
+  await showModalBottomSheet<void>(
+    context: context,
+    showDragHandle: true,
+    builder: (_) => _UebungAuswahl(deckId: deckId),
+  );
+}
+
+/// Thema eines Buch-Decks für Prüfungen::Übungen.
+String buchThema(String buchDeckId) =>
+    buchDeckId.replaceFirst('${standardDeckPraefix}buch:', '');
 
 class _UebungAuswahl extends ConsumerWidget {
-  const _UebungAuswahl({this.deckId, this.frei = false});
+  const _UebungAuswahl({this.deckId});
   final String? deckId;
-  final bool frei;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -522,11 +577,9 @@ class _UebungAuswahl extends ConsumerWidget {
               style: Theme.of(context).textTheme.titleMedium),
           for (final u in uebungenNeu)
             Consumer(builder: (context, ref, _) {
-              final n = (frei
-                      ? ref.watch(freieUebungKartenProvider(
-                          (deckId: deckId!, uebung: u)))
-                      : ref.watch(uebungenGesamtSitzungProvider(
-                          (deckId: deckId, uebung: u))))
+              final n = ref
+                  .watch(uebungenGesamtSitzungProvider(
+                      (deckId: deckId, uebung: u)))
                   .valueOrNull
                   ?.length;
               return ListTile(
@@ -538,16 +591,15 @@ class _UebungAuswahl extends ConsumerWidget {
                 onTap: () {
                   Navigator.of(context).pop();
                   Navigator.of(context).push(MaterialPageRoute(
-                      builder: (_) => UebungSitzungScreen(
-                          uebung: u, deckId: deckId, frei: frei)));
+                      builder: (_) =>
+                          UebungSitzungScreen(uebung: u, deckId: deckId)));
                 },
               );
             }),
           Padding(
             padding: const EdgeInsets.all(AppSizes.md),
             child: Text(
-                AppL10n.t(context,
-                    frei ? 'uebung_frei_hinweis' : 'uebung_notiz_hinweis'),
+                AppL10n.t(context, 'uebung_notiz_hinweis'),
                 textAlign: TextAlign.center,
                 style: Theme.of(context).textTheme.bodySmall),
           ),

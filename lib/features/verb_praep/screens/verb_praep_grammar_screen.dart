@@ -9,6 +9,7 @@ import '../../../core/constants/app_sizes.dart';
 import '../controllers/verb_praep_controller.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/deutsch_text.dart';
+import '../../pruefungen/widgets/uebungen_link.dart';
 
 class VerbPraepGrammarScreen extends ConsumerWidget {
   const VerbPraepGrammarScreen({super.key});
@@ -18,7 +19,10 @@ class VerbPraepGrammarScreen extends ConsumerWidget {
     final grammarAsync = ref.watch(verbPraepGrammarProvider);
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Verben mit Präpositionen — Grammatik')),
+      appBar: AppBar(title: const Text('Verben mit Präpositionen — Grammatik'),
+        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
+        actions: const [UebungenLinkKnopf(thema: 'verben_mit_praepositionen')],
+      ),
       body  : grammarAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error  : (e, _) => Center(child: Text('$e')),

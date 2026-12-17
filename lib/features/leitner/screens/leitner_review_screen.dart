@@ -7,10 +7,10 @@
 //          Bewertung geht an den Fortschritt «Wort × Übung Bedeutung».
 //          Lukas 2026-12-07 (UEBUNGEN.md Entscheidung 8b): Übungen SIND
 //          Leitner-Karten — je nach [LeitnerArt] kommen die heute dranen
-//          Übungsfragen zufällig zwischen die Lernkarten (oder allein). Jede
+//          Übungsfragen nach den Lernkarten, der Reihe nach nach Niveau und
+//          Lektion (Lukas 2026-12-17; oder allein). Jede
 //          Antwort bewertet nach derselben Regel (richtig ⇒ ein Fach weiter,
 //          falsch ⇒ Fach 1), jede Übung mit ihrem eigenen Stand.
-import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -113,16 +113,13 @@ class _LeitnerReviewScreenState extends ConsumerState<LeitnerReviewScreen> {
       if (widget.art.mitKarten) ...await _lernkarten(),
     ];
     if (widget.art.mitUebungen) {
-      final zufall = Random();
-      items
-        ..addAll([
-          for (final q in await leitnerUebungFragenLaden(
-              ref, widget.deckId, uebungenNeu,
-              zufall: zufall))
-            _Frage(q.uebung, q.frage),
-        ])
-        // Übungen zufällig zwischen die Lernkarten (Lukas 2026-12-07).
-        ..shuffle(zufall);
+      // Übungen nach den Lernkarten, der Reihe nach (Niveau, Lektion) —
+      // nicht mehr zufällig dazwischen (Lukas 2026-12-17 ersetzt 2026-12-07).
+      items.addAll([
+        for (final q in await leitnerUebungFragenLaden(
+            ref, widget.deckId, uebungenNeu))
+          _Frage(q.uebung, q.frage),
+      ]);
     }
     if (mounted) setState(() { _items = items; _loaded = true; });
   }

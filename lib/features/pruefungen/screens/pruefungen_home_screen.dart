@@ -59,6 +59,17 @@ class PruefungenHomeScreen extends StatelessWidget {
             ),
           ),
 
+          // Prüfungen::Übungen (Lukas 2026-12-17) — DER Ort aller Übungen.
+          const SizedBox(height: AppSizes.md),
+          _TopicQuizTile(
+            key    : const ValueKey('pruefungen_uebungen'),
+            icon   : Icons.fitness_center_rounded,
+            color  : theme.colorScheme.primary,
+            titleDe: 'Übungen',
+            titleFa: AppL10n.t(context, 'uebungen_pruefungen_sub'),
+            onTap  : () => context.push(AppRoutes.uebungen),
+          ),
+
           const SizedBox(height: AppSizes.lg),
           Text(AppL10n.t(context, 'select_exam_org'),
               style: theme.textTheme.titleMedium),
@@ -268,6 +279,7 @@ class _OrgCard extends StatelessWidget {
 
 class _TopicQuizTile extends StatelessWidget {
   const _TopicQuizTile({
+    super.key,
     required this.icon,
     required this.color,
     required this.titleDe,

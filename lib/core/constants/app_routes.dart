@@ -90,6 +90,13 @@ class AppRoutes {
 
   // Lukas 2026-12-07: Prüfung nach Lektionen eines Buch-Decks
   // (aus Auswendiglernen und aus Prüfungen).
+  // Lukas 2026-12-17: Prüfungen::Übungen — DER Ort aller Übungen;
+  // Auswendiglernen und Grammatik verlinken nur hierher (mit Thema).
+  static const uebungen       = '/pruefungen/uebungen';
+  static const uebungenFilter = '/pruefungen/uebungen/filter';
+  static String uebungenThema(String thema) =>
+      '$uebungen?thema=${Uri.encodeQueryComponent(thema)}';
+
   static const lektionenPfad = '/lektionen';
   static String lektionen(String buchDeckId) =>
       '$lektionenPfad?deck=${Uri.encodeQueryComponent(buchDeckId)}';

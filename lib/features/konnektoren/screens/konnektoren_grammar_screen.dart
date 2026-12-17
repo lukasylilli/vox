@@ -10,6 +10,7 @@ import '../controllers/konnektoren_controller.dart';
 import '../models/konnektor.dart';
 import '../widgets/connector_type_badge.dart';
 import '../../grammatik/widgets/spezial_lektion.dart';
+import '../../pruefungen/widgets/uebungen_link.dart';
 
 class KonnektorenGrammarScreen extends ConsumerWidget {
   const KonnektorenGrammarScreen({super.key});
@@ -20,7 +21,10 @@ class KonnektorenGrammarScreen extends ConsumerWidget {
     final verbsAsync   = ref.watch(konnektorenProvider);
 
     return Scaffold(
-      appBar: AppBar(title: Text(AppL10n.t(context, 'konnektor_grammar_title'))),
+      appBar: AppBar(title: Text(AppL10n.t(context, 'konnektor_grammar_title')),
+        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
+        actions: const [UebungenLinkKnopf(thema: 'konnektoren')],
+      ),
       body  : grammarAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error  : (e, _) => Center(child: Text('$e')),

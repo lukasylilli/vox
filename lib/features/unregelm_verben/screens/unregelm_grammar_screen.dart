@@ -8,6 +8,7 @@ import '../../../core/constants/app_sizes.dart';
 import '../controllers/unregelm_controller.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/deutsch_text.dart';
+import '../../pruefungen/widgets/uebungen_link.dart';
 
 class UnregelmGrammarScreen extends ConsumerWidget {
   const UnregelmGrammarScreen({super.key});
@@ -16,7 +17,10 @@ class UnregelmGrammarScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final grammarAsync = ref.watch(unregelVerbenGrammarProvider);
     return Scaffold(
-      appBar: AppBar(title: const Text('Unregelmäßige Verben — Grammatik')),
+      appBar: AppBar(title: const Text('Unregelmäßige Verben — Grammatik'),
+        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
+        actions: const [UebungenLinkKnopf(thema: 'unregelmaessige_verben')],
+      ),
       body: grammarAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error  : (e, _) => Center(child: Text('$e')),

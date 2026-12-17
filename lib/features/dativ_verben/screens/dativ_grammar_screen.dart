@@ -7,6 +7,7 @@ import '../controllers/dativ_verben_controller.dart';
 import '../models/dativ_verb.dart';
 import '../widgets/case_type_badge.dart';
 import '../../../core/widgets/deutsch_text.dart';
+import '../../pruefungen/widgets/uebungen_link.dart';
 
 class DativGrammarScreen extends ConsumerWidget {
   const DativGrammarScreen({super.key});
@@ -17,7 +18,10 @@ class DativGrammarScreen extends ConsumerWidget {
     final verbsAsync   = ref.watch(dativVerbenProvider);
 
     return Scaffold(
-      appBar: AppBar(title: Text(AppL10n.t(context, 'dativ_grammar_title'))),
+      appBar: AppBar(title: Text(AppL10n.t(context, 'dativ_grammar_title')),
+        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
+        actions: const [UebungenLinkKnopf(thema: 'dativ_akkusativ_verben')],
+      ),
       body  : grammarAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error  : (e, _) => Center(child: Text('$e')),

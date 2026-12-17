@@ -276,6 +276,7 @@ final standardDeckIdsVonWortProvider =
 /// der Filter von «Alle Wörter» (leitner/data/standard_decks.dart).
 final standardDecksProvider = FutureProvider<StandardDecks>((ref) async {
   final karten = await ref.watch(vokabIndexProvider.future);
+  final byIdIndex = await ref.watch(vokabIndexByIdProvider.future);
   final woerter = await ref.watch(allWordsProvider.future);
   final buecher = await ref.watch(voxBuecherProvider.future);
   final altBuecher = await ref.watch(allBooksProvider.future);
@@ -288,6 +289,11 @@ final standardDecksProvider = FutureProvider<StandardDecks>((ref) async {
   final altBuchId = {for (final b in altBuecher) b.name: b.id};
   return standardDecksBerechnen(
     reihenfolge: reihenfolge,
+    // «Übungen › Niveau › Lektion» (Lukas 2026-12-17).
+    mitUebung: {
+      for (final k in karten)
+        if (hatIrgendeineUebung(k, byIdIndex)) k['id'] as String? ?? '',
+    },
     karten: karten,
     altWoerter: [
       for (final w in woerter)
@@ -375,6 +381,12 @@ final deckRechnerUebungProvider =
     final l = woerter[z.deckId] ??= [];
     if (!istStandardDeck(z.deckId) || !l.contains(z.wortId)) l.add(z.wortId);
   }
+  if (uebung == uebungBedeutung) {
+    // «Übungen»-Decks üben nur Übungen, nie die Wortkarte (Lukas 2026-12-17).
+    for (final e in woerter.entries) {
+      if (istUebungenDeck(e.key)) e.value.clear();
+    }
+  }
   if (byId != null) {
     for (final l in woerter.values) {
       l.retainWhere((w) => uebungPasst(uebung, byId[w], byId));
@@ -398,7 +410,10 @@ final deckRechnerUebungProvider =
             // Der Reihe nach statt gemischt (deck_sitzung): Lektionen/Teile
             // und die Niveaus A1…C2 (Lukas 2026-11-22).
             nacheinander: istStandardLektion(d.id) ||
-                d.elternId == '${standardDeckPraefix}niveau'),
+                d.elternId == '${standardDeckPraefix}niveau' ||
+                // «Übungen»: immer der Reihe nach, A1 … C2 (Lukas 2026-12-17).
+                d.elternId ==
+                    '$standardDeckPraefix$standardUebungenSchluessel'),
     ],
     woerterJeDeck: woerter,
     fortschritt: fortschritt,

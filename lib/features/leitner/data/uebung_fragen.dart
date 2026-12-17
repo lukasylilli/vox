@@ -9,11 +9,14 @@
 //          · familie_luecke      dieselbe Frage als Lücke in einem Satz
 //            der Karte (Index-Feld `luecke`, vokab_index.dart)
 //          Jede Übung hat ihren eigenen Leitner-Stand (Prinzip 6).
-//          Schachtel 1–2 ⇒ Auswahl, ab 3 ⇒ Schreiben (Entscheidung 2);
-//          AUSNAHME (Lukas 2026-12-07): familie_formen / familie_luecke
-//          immer Schreiben — die Antwort sieht man der Frage an («suchen
-//          nach» ⇒ «die Suche nach»), eine Auswahl wäre keine Frage.
-//          Regel: [uebungenImmerSchreiben].
+//          FESTE FORM (Lukas 2026-12-17, ersetzt Entscheidung 2 «Schachtel
+//          1–2 Auswahl, ab 3 Schreiben»): jede Übung ist wie eine Leitner-
+//          Karte immer gleich — Auswahl bleibt Auswahl, Getipptes bleibt
+//          getippt, in jedem Fach und an jedem Ort. Die App fragt darum
+//          NUR über [uebungKarte] (feste Form + fester Zufall je Karte).
+//          Getippt sind die Übungen in [uebungenImmerSchreiben] — dort sieht
+//          man die Antwort der Frage an («suchen nach» ⇒ «die Suche nach»),
+//          eine Auswahl wäre keine Frage.
 //          Schreiben wird GENAU verglichen (Entscheidung 5).
 //          Deck ③: kasus_fragen.dart · Deck ④: reflexiv_fragen.dart ·
 //          Deck ⑤: trennbar_fragen.dart · Deck ⑥: unregelm_fragen.dart ·
@@ -181,6 +184,33 @@ const uebungenNeu = [
   uebungKonnVerwechsel,
   uebungKonnGruppe,
 ];
+
+/// Hat die Karte mindestens eine Übung (auch zum Aufdecken)? Nur solche
+/// Wörter liegen in den Leitner-Decks «Übungen» und in Prüfungen::Übungen.
+bool hatIrgendeineUebung(
+        Map<String, dynamic>? e, Map<String, Map<String, dynamic>> byId) =>
+    e != null && uebungenNeu.any((u) => uebungPasst(u, e, byId));
+
+/// Fester Zufall einer Übungskarte (Lukas 2026-12-17: «کارتشون ثابته و
+/// عوض نمیشه»): aus Karte und Übung (FNV-1a, auf allen Plattformen gleich)
+/// ⇒ dieselben Ablenker, dieselbe Reihenfolge, dieselbe Variante — überall
+/// (Prüfungen::Übungen, Auswendiglernen, Grammatik, Leitner, Prüfung).
+Random uebungZufall(String wortId, String uebung) {
+  var h = 0x811c9dc5;
+  for (final c in '$wortId|$uebung'.codeUnits) {
+    h ^= c;
+    h = (h * 0x01000193) & 0xffffffff;
+  }
+  return Random(h);
+}
+
+/// DIE Übungskarte, wie die App sie überall zeigt: feste Form (nie vom Fach
+/// abhängig) und fester Zufall ([uebungZufall]). null ⇒ passt nicht.
+UebungFrage? uebungKarte(String uebung, Map<String, dynamic> e,
+        Map<String, Map<String, dynamic>> byId) =>
+    uebungFrage(uebung, e, byId,
+        schreiben: false,
+        zufall: uebungZufall(e['id'] as String? ?? '', uebung));
 
 /// Häufige feste Präpositionen — Ablenker für die Auswahl.
 const _praepositionen = [
@@ -360,8 +390,9 @@ List<String> _mitAblenkern(
   return [richtig, ...kandidaten.take(3)]..shuffle(r);
 }
 
-/// Baut die Frage. [schreiben] = Schachtel ab 3. [pool] = Einträge des
-/// Decks (für Ablenker bei familie_formen). null ⇒ passt nicht.
+/// Baut die Frage — Baustein von [uebungKarte]; die App ruft immer
+/// [uebungKarte]. [schreiben] gibt es nur noch für Tests der getippten
+/// Variante. [pool] wird nicht mehr gebraucht. null ⇒ passt nicht.
 UebungFrage? uebungFrage(
   String uebung,
   Map<String, dynamic> e,
