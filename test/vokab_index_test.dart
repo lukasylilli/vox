@@ -410,7 +410,12 @@ void main() {
         for (final f in ordner.listSync().whereType<File>())
           f.path.replaceAll('\\', '/'): f.readAsStringSync(),
       };
-      final frisch = vokabIndexBauen(echteKarten());
+      // Wie tool/vokab_index.dart: Deck ⑧ hängt seine Zeilen an (Übungen).
+      final konn = File(vokabKonnektorenDatei);
+      final frisch = vokabIndexBauen(echteKarten(),
+          konnektoren: konn.existsSync()
+              ? jsonDecode(konn.readAsStringSync()) as List
+              : const []);
       expect(aufPlatte.keys.toSet(), frisch.keys.toSet(),
           reason: 'Index veraltet — ein Workflow baut ihn nicht neu.');
       for (final d in frisch.keys) {
