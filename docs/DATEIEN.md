@@ -764,6 +764,7 @@ screens/
                                         آزمون = آزمون درس‌ها در Prüfungen
   konnektoren_grammar_screen.dart[x]  — توضیحات گرامری Konnektoren؛ بالا «آموزش ویژه» (`spezial_lektionen`، 2026-12-17)
                                         تمرین‌ها (2026-12-17، deck ⑧ (د)): `leitner/data/konnektor_fragen.dart`
+                                        + شش تمرین (2026-12-17، (و)): umgekehrt، schreiben، luecke، satzbau، verbstelle، artikel
 controllers/
   konnektoren_controller.dart    [x]  — konnektorenProvider (watchAll)، konnektorenRichProvider
 models/

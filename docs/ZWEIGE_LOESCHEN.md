@@ -80,6 +80,7 @@
 - `temp/deck8-zweiteilig` (2026-12-16 gemergt: zweiteilige Konjunktionen, id ohne «…»)
 - `temp/deck8-lehre` (2026-12-17 gemergt: آموزش ویژه Deck ⑧)
 - `temp/deck8-uebungen` (2026-12-17 gemergt: sieben Übungen Deck ⑧)
+- `temp/deck8-uebungen-2` (2026-12-17 gemergt: sechs weitere Übungen Deck ⑧)
 - `temp/deck8-liste` (2026-12-17 gemergt: Konnektoren-Liste wie Wortschatz, altes Quiz/Detail entfernt)
 - `temp/deck8-satzkarten` (2026-12-17 gemergt: Satzkarten Deck ⑧, kasus_rollen freiwillig)
 - `temp/pronomen-formen-suche` (2026-12-17 gemergt: Suche findet Formen von Pronomen/Artikeln)
