@@ -60,6 +60,7 @@ void main() {
       'trennbar': 'trennbare_untrennbare_verben',
       'unregelm_verben': 'unregelmaessige_verben',
       'modalverben': 'modalverben',
+      'konnektoren': 'konnektoren',
     };
     for (final z in zs) {
       final deck = (z['details'] as Map)['deck'];
