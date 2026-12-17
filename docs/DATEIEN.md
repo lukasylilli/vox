@@ -762,7 +762,7 @@ screens/
   ~~konnektor_detail_screen.dart~~ و ~~konnektoren_quiz_screen.dart~~ و ~~widgets/highlighted_example_text.dart~~
                                         حذف شد (2026-12-17، deck ⑧ (ج)، Prinzip 9): جزئیات = کارت کلمه (جست‌وجو ⇒ `karte`)،
                                         آزمون = آزمون درس‌ها در Prüfungen
-  konnektoren_grammar_screen.dart[x]  — توضیحات گرامری Konnektoren
+  konnektoren_grammar_screen.dart[x]  — توضیحات گرامری Konnektoren؛ بالا «آموزش ویژه» (`spezial_lektionen`، 2026-12-17)
                                         تمرین‌ها (2026-12-17، deck ⑧ (د)): `leitner/data/konnektor_fragen.dart`
 controllers/
   konnektoren_controller.dart    [x]  — konnektorenProvider (watchAll)، konnektorenRichProvider
