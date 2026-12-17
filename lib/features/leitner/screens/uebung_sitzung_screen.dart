@@ -256,9 +256,84 @@ class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
     await widget.onFertig(widget.frage.richtig(_gewaehlt ?? ''));
   }
 
+  bool _aufgedeckt = false;
+
+  /// Karte zum Aufdecken (Lukas 2026-12-17, «معنی برعکس»): vorne die
+  /// Bedeutung, hinten der Konnektor; bewertet wird wie eine Leitner-Karte
+  /// mit «بلد بودم / نمی‌دونستم».
+  Widget _aufdecken(BuildContext context, UebungFrage f) {
+    final theme = Theme.of(context);
+    final fa = AppL10n.isFa(context);
+    return ListView(
+      padding: const EdgeInsets.all(AppSizes.lg),
+      children: [
+        if (f.hinweis != null)
+          Text(f.hinweis![fa ? 'fa' : 'en'] ?? '',
+              key: const ValueKey('uebung_vorne'),
+              textAlign: TextAlign.center,
+              style: theme.textTheme.headlineSmall
+                  ?.copyWith(fontWeight: FontWeight.w800)),
+        const SizedBox(height: AppSizes.sm),
+        Text(f.frage,
+            key: const ValueKey('uebung_frage'),
+            textAlign: TextAlign.center,
+            textDirection: TextDirection.ltr,
+            style: theme.textTheme.titleSmall
+                ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+        const SizedBox(height: AppSizes.xl),
+        if (!_aufgedeckt)
+          VoxButton.primary(
+            key: const ValueKey('uebung_aufdecken'),
+            label: AppL10n.t(context, 'uebung_aufdecken'),
+            onPressed: () => setState(() => _aufgedeckt = true),
+          )
+        else ...[
+          Text(f.antwort,
+              key: const ValueKey('uebung_hinten'),
+              textAlign: TextAlign.center,
+              textDirection: TextDirection.ltr,
+              style: theme.textTheme.headlineMedium?.copyWith(
+                  fontWeight: FontWeight.w800,
+                  color: theme.colorScheme.primary)),
+          const SizedBox(height: AppSizes.xl),
+          Row(
+            children: [
+              Expanded(
+                child: VoxButton.destructiveOutlined(
+                  key: const ValueKey('uebung_nicht_gewusst'),
+                  label: AppL10n.t(context, 'didn_t_know'),
+                  icon: Icons.close_rounded,
+                  size: VoxButtonSize.large,
+                  onPressed: () => _selbst(false),
+                ),
+              ),
+              const SizedBox(width: AppSizes.md),
+              Expanded(
+                child: VoxButton.success(
+                  key: const ValueKey('uebung_gewusst'),
+                  label: AppL10n.t(context, 'knew_it'),
+                  icon: Icons.check_rounded,
+                  size: VoxButtonSize.large,
+                  onPressed: () => _selbst(true),
+                ),
+              ),
+            ],
+          ),
+        ],
+      ],
+    );
+  }
+
+  Future<void> _selbst(bool gewusst) async {
+    if (_sendet) return;
+    _sendet = true;
+    await widget.onFertig(gewusst);
+  }
+
   @override
   Widget build(BuildContext context) {
     final f = widget.frage;
+    if (f.aufdecken) return _aufdecken(context, f);
     final theme = Theme.of(context);
     final fa = AppL10n.isFa(context);
     final beantwortet = _gewaehlt != null;

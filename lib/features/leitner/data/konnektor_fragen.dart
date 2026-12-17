@@ -22,6 +22,23 @@
 //                            entscheidet; Ausnahme aber/sondern), nie gleiche
 //                            Übersetzung, nie zweiteilig
 //          · konn_gruppe     Bedeutungsgruppe (kausal, konzessiv …)
+//          Sechs weitere (Lukas 2026-12-17, für alle sechs Arten —
+//          Nullposition, Nebensatz, Adverbial, Doppelkonnektor, Präposition,
+//          Relativsatz — soweit die Art es zulässt):
+//          · konn_umgekehrt  Karte zum Aufdecken: Bedeutung + Art ⇒ Konnektor
+//                            (selbst bewertet «بلدم / بلد نیستم»; die Karte
+//                            «Bedeutung» ist die normale Leitner-Karte)
+//          · konn_schreiben  Bedeutung + Art ⇒ Konnektor tippen
+//          · konn_luecke     Satzkarte mit Lücke, ohne Übersetzung ⇒ tippen
+//          · konn_satzbau    der Satzteil des Konnektors, Wörter gemischt
+//          · konn_verbstelle derselbe Satzteil, das Verb an jeder Stelle —
+//                            welche ist richtig?
+//          · konn_artikel    Präposition: Artikel danach tippen
+//          EINE richtige Antwort (Lukas 2026-12-07): wo mehrere Konnektoren
+//          passen würden, zeigt ein Buchstabenmuster («w _ _ l») den
+//          gemeinten — nur so viel wie nötig; reicht auch das nicht ⇒ keine
+//          Frage. Der Satzbau nur, wo die Reihenfolge fest ist (siehe
+//          [_satzbauEindeutig]).
 //          Daten: Index-Feld `konnektor` (vokabKonnektorZeilen — die Zeilen
 //          von assets/data/konnektoren_data.json an ihrer Karte) und die
 //          Satzkarten des Decks (deck «konnektoren», Regel 29).
@@ -41,7 +58,20 @@ const uebungKonnKasus = 'konn_kasus';
 const uebungKonnVerwechsel = 'konn_verwechsel';
 const uebungKonnGruppe = 'konn_gruppe';
 
+const uebungKonnUmgekehrt = 'konn_umgekehrt';
+const uebungKonnSchreiben = 'konn_schreiben';
+const uebungKonnLuecke = 'konn_luecke';
+const uebungKonnSatzbau = 'konn_satzbau';
+const uebungKonnVerbstelle = 'konn_verbstelle';
+const uebungKonnArtikel = 'konn_artikel';
+
 const uebungenKonnektoren = {
+  uebungKonnUmgekehrt,
+  uebungKonnSchreiben,
+  uebungKonnLuecke,
+  uebungKonnSatzbau,
+  uebungKonnVerbstelle,
+  uebungKonnArtikel,
   uebungKonnStellung,
   uebungKonnBausteine,
   uebungKonnUmformung,
@@ -255,12 +285,26 @@ String _name(Map<String, dynamic> z) =>
 Map<String, String> _bedeutung(Map<String, dynamic> z) =>
     {'fa': '${z['fa'] ?? ''}', 'en': '${z['en'] ?? ''}'};
 
+/// Konnektoren mit ZWEI richtigen Wortstellungen (Duden / Anmerkung der
+/// Karte): als Adverb mit Inversion UND als Konjunktion ohne Umstellung
+/// bzw. mit Verb am Ende — «…, jedoch haben wir …» = «…, jedoch wir
+/// haben …». Für sie gibt es keine Frage nach der Wortstellung (Lukas
+/// 2026-12-07: eine Frage, eine richtige Antwort).
+const _zweiStellungen = {
+  'doch', 'jedoch', 'trotzdem', 'währenddessen', 'währenddem', 'indessen',
+  'indes', 'ansonsten', 'gleichwohl', 'vielmehr', 'hingegen',
+};
+
+bool _stellungFest(Map<String, dynamic> z) =>
+    !_zweiStellungen.contains(_norm(z['wort'] as String));
+
 // ── konn_stellung ──────────────────────────────────────────────────────────
 
 List<Map<String, dynamic>> _stellungZeilen(Map<String, dynamic> e) => [
   for (final z in _zeilen(e))
     if (z['typ'] != 'praeposition' &&
         z['typ'] != 'doppelkonnektor' &&
+        _stellungFest(z) &&
         konnStellungAntworten.containsKey(z['stellung']))
       z,
 ];
@@ -292,6 +336,7 @@ List<_Ordnen> _bausteine(
     final stellung = s.zeile['stellung'];
     if (typ == 'praeposition' || typ == 'doppelkonnektor') continue;
     if (stellung != 'verb_end' && stellung != 'inversion') continue;
+    if (!_stellungFest(s.zeile)) continue;
     final teile = _teile(s.zeile['wort'] as String);
     final i = _stelle(s, teile);
     if (i == null) continue;
@@ -478,6 +523,516 @@ List<Map<String, dynamic>> _gruppenZeilen(Map<String, dynamic> e) => [
     if (konnGruppenName.containsKey(z['rolle'])) z,
 ];
 
+// ── Arten und Buchstabenmuster (Lukas 2026-12-17) ──────────────────────────
+
+/// Fachwort der Art — wie unter den Karten der Deck-Liste.
+const konnArtName = {
+  'nullposition': 'Nullposition',
+  'nebensatz': 'Nebensatz',
+  'adverbial': 'Adverbial',
+  'doppelkonnektor': 'Doppelkonnektor',
+  'praeposition': 'Präposition',
+  'relativsatz': 'Relativsatz',
+};
+
+typedef _Zeile = ({String karte, String wortart, Map<String, dynamic> z});
+
+final _zeilenCache = Expando<List<_Zeile>>();
+
+/// Alle Deck-Zeilen aller Karten (für die Frage «passt ein anderer?»).
+List<_Zeile> _alleZeilen(Map<String, Map<String, dynamic>> byId) =>
+    _zeilenCache[byId] ??= [
+      for (final id in byId.keys.toList()..sort())
+        for (final z in _zeilen(byId[id]))
+          (karte: id, wortart: '${byId[id]!['wortart']}', z: z),
+    ];
+
+/// Vergleichsform: klein, ohne «…», Komma, Klammern, doppelte Leerzeichen.
+String _vergleich(String s) => _norm(s.replaceAll(',', ' '));
+
+/// So wird der Konnektor einer Zeile geschrieben: zweiteilig mit «…»
+/// (entweder … oder), sonst wie die Karte (es sei denn, dass · um … willen),
+/// sonst wie die Zeile (die, den … an der Karte «der»).
+String _schreibweise(Map<String, dynamic> z, Map<String, dynamic> e) {
+  if (z['teil_a'] is String && z['teil_b'] is String) return _name(z);
+  final w = '${e['wort']}';
+  if (_vergleich(w) == _vergleich(z['wort'] as String)) return w;
+  return z['wort'] as String;
+}
+
+/// Weitere richtige Schreibweisen derselben Karte mit derselben persischen
+/// Bedeutung (andernfalls / anderenfalls, je … desto / umso) und ohne Komma.
+List<String> _auchRichtig(Map<String, dynamic> z, Map<String, dynamic> e) {
+  final eigen = _schreibweise(z, e);
+  final aus = <String>{
+    for (final y in _zeilen(e))
+      if (y['fa'] == z['fa']) _schreibweise(y, e),
+    if ('${e['wort']}' case final w
+        when _vergleich(w) == _vergleich(z['wort'] as String) ||
+            (z['teil_a'] == null && w.replaceAll(' ', '') ==
+                (z['wort'] as String).replaceAll(' ', '')))
+      w,
+  };
+  for (final a in [...aus, eigen]) {
+    if (a.contains(',')) aus.add(a.replaceAll(',', '').replaceAll('  ', ' '));
+  }
+  aus.removeWhere((a) => _vergleich(a) == _vergleich(eigen) && a == eigen);
+  return aus.toList();
+}
+
+Set<String> _enWoerter(Object? en) => {
+  for (final t in '${en ?? ''}'
+      .replaceAll(RegExp(r'\(.*?\)'), ' ')
+      .split(RegExp(r'[,;/…]|\.\.\.')))
+    if (t.trim().toLowerCase() case final k when k.isNotEmpty) k,
+};
+
+final _buchstabe = RegExp(r'\p{L}', unicode: true);
+
+/// Muster eines Worts: [stufe] 0 = nur Länge, 1 = + erster Buchstabe,
+/// 2 = + letzter Buchstabe. Leerzeichen, «…» und Komma bleiben stehen.
+String _rohMuster(String text, int stufe) {
+  final t = text.trim();
+  final b = [
+    for (var i = 0; i < t.length; i++)
+      if (_buchstabe.hasMatch(t[i])) i,
+  ];
+  final sichtbar = {
+    if (stufe >= 1 && b.isNotEmpty) b.first,
+    if (stufe >= 2 && b.isNotEmpty) b.last,
+  };
+  return [
+    for (var i = 0; i < t.length; i++)
+      _buchstabe.hasMatch(t[i]) && !sichtbar.contains(i) ? '_' : t[i],
+  ].join();
+}
+
+/// Muster zum Anzeigen: «w _ _ l», Wörter mit drei Leerzeichen getrennt.
+String konnMusterAnzeige(String roh) => roh
+    .split(' ')
+    .where((w) => w.isNotEmpty)
+    .map((w) => w.split('').join(' '))
+    .join('   ');
+
+/// Wie viel Muster braucht [ziel], damit keiner der [andere] mehr passt?
+/// null = keine Hilfe nötig (niemand passt); -1 = auch Stufe 2 reicht nicht
+/// ⇒ keine Frage (Lukas: eine Frage, eine richtige Antwort).
+int? _musterStufe(String ziel, Iterable<String> andere) {
+  final z = _vergleich(ziel);
+  final rest = {
+    for (final a in andere)
+      if (_vergleich(a) != z) a,
+  };
+  if (rest.isEmpty) return null;
+  for (var stufe = 1; stufe <= 2; stufe++) {
+    final m = _rohMuster(ziel, stufe).toLowerCase();
+    if (rest.every((a) => _rohMuster(a, stufe).toLowerCase() != m)) {
+      return stufe;
+    }
+  }
+  return -1;
+}
+
+// ── konn_umgekehrt / konn_schreiben ────────────────────────────────────────
+
+typedef _Bedeutung = ({String antwort, List<String> auch, String art,
+    String? muster, Map<String, String> bedeutung});
+
+/// Je Zeile der Karte: Bedeutung + Art ⇒ Schreibweise. Andere Konnektoren
+/// gleicher Art mit gleicher Bedeutung oder gleicher Bedeutungsgruppe
+/// wären auch «richtig» ⇒ so viel Muster, bis nur einer bleibt.
+List<_Bedeutung> _bedeutungen(
+  Map<String, dynamic> e,
+  Map<String, Map<String, dynamic>> byId,
+) {
+  final aus = <_Bedeutung>[];
+  final gesehen = <String>{};
+  for (final z in _zeilen(e)) {
+    final art = konnArtName[z['typ']];
+    if (art == null) continue;
+    final fa = '${z['fa'] ?? ''}', en = '${z['en'] ?? ''}';
+    if (fa.isEmpty || en.isEmpty) continue;
+    final antwort = _schreibweise(z, e);
+    if (!gesehen.add('${_vergleich(antwort)}|$fa|${z['typ']}')) continue;
+    final auch = _auchRichtig(z, e);
+    final eigen = {_vergleich(antwort), for (final a in auch) _vergleich(a)};
+    final andere = [
+      for (final y in _alleZeilen(byId))
+        if (y.z['typ'] == z['typ'])
+          if (_schreibweise(y.z, byId[y.karte]!) case final w
+              when !eigen.contains(_vergleich(w)) &&
+                  (_gleicheBedeutung(y.z['fa'], fa) ||
+                      _enWoerter(y.z['en'])
+                          .intersection(_enWoerter(en))
+                          .isNotEmpty ||
+                      (y.z['rolle'] != null && y.z['rolle'] == z['rolle'])))
+            w,
+    ];
+    final stufe = _musterStufe(antwort, andere);
+    if (stufe == -1) continue;
+    aus.add((
+      antwort: antwort,
+      auch: auch,
+      art: art,
+      muster: stufe == null
+          ? null
+          : konnMusterAnzeige(_rohMuster(antwort, stufe)),
+      bedeutung: {'fa': fa, 'en': en},
+    ));
+  }
+  return aus;
+}
+
+// ── konn_luecke ────────────────────────────────────────────────────────────
+
+/// Lücke einer Satzkarte, OHNE Übersetzung (Lukas 2026-12-17). Jeder andere
+/// Konnektor derselben Art könnte vom Satzbau her passen ⇒ Muster, bis nur
+/// dieser bleibt. Formen derselben Karte (den/dem/des …) entscheidet die
+/// Grammatik, nicht das Muster. Zweiteilig: Lücke im ersten Teil.
+List<_Tippen> _luecken(
+  Map<String, dynamic> e,
+  Map<String, Map<String, dynamic>> byId,
+) {
+  final aus = <_Tippen>[];
+  for (final s in _saetze(e, byId)) {
+    final z = s.zeile;
+    String frage, original;
+    if (z['typ'] == 'doppelkonnektor') {
+      if (z['teil_a'] is! String || z['teil_b'] is! String) continue;
+      final a = _teile(z['teil_a'] as String);
+      final b = _teile(z['teil_b'] as String);
+      if (a.isEmpty || a.join(' ') == b.join(' ')) continue;
+      final fa = _fundstellen(s, a);
+      if (fa.length != 1) continue;
+      final bis = fa.single + a.length - 1;
+      if (!_zusammenhaengend(s, fa.single, bis)) continue;
+      if (_fundstellen(s, b, ab: bis + 1).isEmpty) continue;
+      frage = _luecke(s, fa.single, bis);
+      original =
+          s.satz.substring(s.woerter[fa.single].start, s.woerter[bis].end);
+    } else {
+      final l = _konnektorLuecke(s);
+      if (l == null) continue;
+      frage = l.frage;
+      original = l.original;
+    }
+    final formen = e['wortart'] == 'pronomen';
+    final eigen = _auchRichtig(z, e).map(_vergleich).toSet()
+      ..add(_vergleich(original));
+    final andere = [
+      for (final y in _alleZeilen(byId))
+        if (y.z['typ'] == z['typ'] && !(formen && y.karte == e['id']))
+          if ((z['typ'] == 'doppelkonnektor'
+                  ? (y.z['teil_a'] as String?)
+                  : _schreibweise(y.z, byId[y.karte]!))
+              case final String w when !eigen.contains(_vergleich(w)))
+            w,
+    ];
+    final stufe = _musterStufe(original, andere);
+    if (stufe == -1) continue;
+    final muster = stufe == null
+        ? null
+        : konnMusterAnzeige(_rohMuster(original, stufe));
+    aus.add((
+      frage: frage,
+      antwort: original,
+      hinweis: {'fa': muster ?? '', 'en': muster ?? ''},
+    ));
+  }
+  return aus;
+}
+
+/// Gleiche Antwort, anders groß geschrieben (Satzanfang) + Schreibweisen.
+List<String> _lueckeAuch(String original, Map<String, dynamic> e) {
+  final klein = original[0].toLowerCase() + original.substring(1);
+  final gross = original[0].toUpperCase() + original.substring(1);
+  return {
+    if (klein != original) klein,
+    if (gross != original) gross,
+    for (final z in _zeilen(e))
+      if (_vergleich(_schreibweise(z, e)) == _vergleich(original))
+        for (final a in _auchRichtig(z, e)) _wieIm(original, a),
+  }.toList();
+}
+
+// ── konn_satzbau / konn_verbstelle ─────────────────────────────────────────
+
+/// Der Satzteil des Konnektors: vom Konnektor bis zum nächsten Satzzeichen,
+/// als Wörter (Zahlen bleiben mit, «25 Tage»). [anzahl] = Wörter des
+/// Konnektors am Anfang.
+typedef _Teil = ({List<String> woerter, int anzahl, int von, int bis,
+    _Satz satz});
+
+_Teil? _satzteil(_Satz s) {
+  final z = s.zeile;
+  if (z['typ'] == 'doppelkonnektor' || !_stellungFest(z)) return null;
+  final teile = _teile(z['wort'] as String);
+  if (teile.isEmpty || teile.contains('zu')) return null;
+  final i = _stelle(s, teile);
+  if (i == null) return null;
+  final w = s.woerter;
+  final ende0 = i + teile.length - 1;
+  if (!_zusammenhaengend(s, i, ende0)) return null;
+  // Der Konnektor beginnt den Satzteil: Satzanfang oder nach Komma;
+  // Präposition nur am Satzanfang (sonst ist ihr Platz frei).
+  if (i > 0 &&
+      (z['typ'] == 'praeposition' ||
+          !s.satz.substring(w[i - 1].end, w[i].start).contains(','))) {
+    return null;
+  }
+  final start = ende0 + 1;
+  if (start >= w.length ||
+      s.satz.substring(w[ende0].end, w[start].start).contains(',')) {
+    return null;
+  }
+  var ende = start;
+  while (ende < w.length) {
+    if (ende > start &&
+        RegExp(r'[,.;:!?]')
+            .hasMatch(s.satz.substring(w[ende - 1].end, w[ende].start))) {
+      break;
+    }
+    ende++;
+  }
+  final text = s.satz.substring(w[i].start, w[ende - 1].end);
+  final woerter = text.split(' ');
+  if (woerter.any((x) => x.isEmpty || RegExp(r'[,.;:!?"«»()]').hasMatch(x))) {
+    return null;
+  }
+  final anzahl =
+      s.satz.substring(w[i].start, w[ende0].end).split(' ').length;
+  return (
+    woerter: woerter,
+    anzahl: anzahl,
+    von: w[i].start,
+    bis: w[ende - 1].end,
+    satz: s,
+  );
+}
+
+String _ohneTeil(_Teil t) =>
+    t.satz.satz.replaceRange(t.von, t.bis, '___');
+
+/// Wörter, deren Platz im Satz frei ist (heute, auch, nicht, dort …) — mit
+/// ihnen gäbe es mehrere richtige Reihenfolgen.
+const _frei = {
+  'nicht', 'auch', 'noch', 'schon', 'sehr', 'gern', 'gerne', 'immer', 'oft',
+  'heute', 'morgen', 'gestern', 'jetzt', 'dann', 'hier', 'dort', 'da',
+  'wieder', 'bald', 'doch', 'ja', 'mal', 'sofort', 'endlich', 'zusammen',
+  'allein', 'leider', 'vielleicht', 'wirklich', 'natürlich', 'sicher',
+  'früh', 'spät', 'lange', 'mehr', 'nie', 'selten', 'manchmal', 'zuerst',
+  'später', 'gleich', 'genau', 'fast', 'kaum', 'besonders', 'wohl', 'eben',
+  'einfach', 'trotzdem', 'deshalb', 'dabei', 'darum', 'also', 'so', 'ganz',
+  'etwas', 'gut', 'lieber', 'nur', 'draußen', 'drinnen', 'oben', 'unten',
+  'davon', 'dafür', 'dagegen', 'darüber', 'daran', 'darauf', 'dazu',
+  'damit', 'danach', 'dorthin', 'heim', 'weg', 'zurück', 'überall',
+  'bereits', 'erst', 'wenigstens', 'mindestens', 'zumindest', 'ebenfalls',
+  'ebenso', 'außerdem', 'stets', 'niemals', 'öfter', 'abends', 'morgens',
+  'nachts', 'mittags', 'täglich', 'gerade', 'jemals', 'bisher', 'sonst',
+  'trotz', 'deswegen', 'daher', 'nun', 'neulich', 'plötzlich', 'schnell',
+  'langsam', 'laut', 'leise', 'gemeinsam', 'pünktlich', 'rechtzeitig',
+};
+
+/// Sicher im Nominativ (Subjekt) — «es» / «sie» können auch Objekt sein.
+const _nomSicher = {'ich', 'du', 'er', 'wir', 'ihr', 'man'};
+
+const _nominal = {
+  'ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'man', 'mich', 'dich',
+  'ihn', 'uns', 'euch', 'mir', 'dir', 'ihm', 'ihnen', 'sich',
+  'der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine', 'einen', 'einem',
+  'einer', 'eines', 'kein', 'keine', 'keinen', 'keinem', 'keiner', 'keines',
+  'mein', 'meine', 'meinen', 'meinem', 'meiner', 'meines', 'dein', 'deine',
+  'deinen', 'deinem', 'deiner', 'sein', 'seine', 'seinen', 'seinem',
+  'seiner', 'ihre', 'ihren', 'ihrem', 'ihrer', 'unser', 'unsere',
+  'unseren', 'unserem', 'euer', 'eure', 'jeder', 'jede', 'jeden', 'jedem',
+  'jedes', 'dieser', 'diese', 'diesen', 'diesem', 'dieses', 'alle', 'viele',
+  'einige', 'jemand', 'niemand', 'alles', 'nichts',
+};
+
+const _praepWoerter = {
+  'in', 'im', 'ins', 'an', 'am', 'ans', 'auf', 'aus', 'bei', 'beim', 'mit',
+  'nach', 'seit', 'von', 'vom', 'zu', 'zum', 'zur', 'vor', 'hinter', 'über',
+  'unter', 'neben', 'zwischen', 'durch', 'für', 'gegen', 'ohne', 'um',
+  'bis',
+};
+
+/// Verbstelle im Satzteil (Index in [_Teil.woerter]) — nur, wo sie sicher
+/// ist: Verb am Ende (Nebensatz, Relativsatz), direkt nach dem Konnektor
+/// (Adverbial mit Inversion), nach einem Pronomen-Subjekt (Nullposition).
+int? _verbStelle(_Teil t) {
+  final z = t.satz.zeile;
+  final w = t.woerter;
+  final n = t.anzahl;
+  bool verbWort(String x) =>
+      x == x.toLowerCase() &&
+      RegExp(r'^\p{L}+$', unicode: true).hasMatch(x) &&
+      !_keinVerb.contains(x) &&
+      !_praepWoerter.contains(x);
+  int? stelle;
+  switch ((z['typ'], z['stellung'])) {
+    case ('nebensatz' || 'relativsatz', 'verb_end'):
+      stelle = w.length - 1;
+    case ('adverbial', 'inversion'):
+      stelle = n;
+    case ('nullposition', 'no_change'):
+      if (w.length > n + 1 &&
+          {..._nomSicher, 'sie', 'es'}.contains(w[n].toLowerCase())) {
+        stelle = n + 1;
+      }
+    default:
+      return null;
+  }
+  if (stelle == null || stelle >= w.length || stelle < n) return null;
+  return verbWort(w[stelle]) ? stelle : null;
+}
+
+/// Gibt es für diesen Satzteil nur EINE richtige Reihenfolge? Nur dann
+/// wird er gemischt (Lukas: eine Frage, eine Antwort). Nie Nullposition
+/// (aber ich habe keine Zeit = aber keine Zeit habe ich), nie zweiteilig.
+bool _satzbauEindeutig(_Teil t) {
+  final z = t.satz.zeile;
+  final rest = [for (final x in t.woerter.skip(t.anzahl)) x.toLowerCase()];
+  if (rest.length < 2 || rest.length > 6) return false;
+  if (rest.any(_frei.contains)) return false;
+  final nominale = rest.where(_nominal.contains).length;
+  if (z['typ'] == 'praeposition') {
+    // «Außerhalb der Öffnungszeiten ist niemand im Büro» = «… ist im Büro
+    // niemand» ⇒ keine zweite Präpositionalgruppe.
+    return nominale <= 2 &&
+        !rest.any(_praepWoerter.contains) &&
+        rest.where((x) => _nominal.contains(x) &&
+            const {'mich', 'dich', 'ihn', 'uns', 'euch', 'mir', 'dir', 'ihm',
+              'ihnen', 'sich'}.contains(x)).isEmpty;
+  }
+  final verb = _verbStelle(t);
+  if (verb == null) return false;
+  if (z['typ'] == 'nullposition') return false;
+  // Subjekt: erstes Wort nach Konnektor (Verb am Ende) bzw. nach dem Verb.
+  final subjekt = z['stellung'] == 'inversion'
+      ? (rest.length > 1 ? rest[1] : '')
+      : rest.first;
+  final sicher = _nomSicher.contains(subjekt) ||
+      (nominale == 1 && (subjekt == 'es' || subjekt == 'sie'));
+  if (!sicher && nominale >= 2) return false;
+  if (!sicher && rest.any(_praepWoerter.contains)) return false;
+  return true;
+}
+
+List<_Teil> _satzteile(
+  Map<String, dynamic> e,
+  Map<String, Map<String, dynamic>> byId,
+) => [
+  for (final s in _saetze(e, byId))
+    if (_satzteil(s) case final t?) t,
+];
+
+typedef _VerbWahl = ({String frage, String antwort, List<String> falsch,
+    Map<String, String> hinweis});
+
+List<_VerbWahl> _verbstellen(
+  Map<String, dynamic> e,
+  Map<String, Map<String, dynamic>> byId,
+) {
+  final aus = <_VerbWahl>[];
+  for (final t in _satzteile(e, byId)) {
+    final v = _verbStelle(t);
+    if (v == null) continue;
+    final verb = t.woerter[v];
+    final ohne = [...t.woerter]..removeAt(v);
+    final n = t.anzahl;
+    if (ohne.length - n < 2) continue;
+    String mit(int p) => ([...ohne]..insert(p, verb)).join(' ');
+    final richtig = mit(v);
+    // Verb am Ende: nur Stellen, die sicher falsch sind — direkt nach dem
+    // Konnektor (weil ist er …), nach einem Pronomen-Subjekt (weil er ist
+    // …) und mitten in einer Wortgruppe (nach Artikel/Präposition). Nie
+    // zwischen zwei ganzen Satzgliedern: «als wir ankamen in Wien» sagt
+    // man umgangssprachlich — ein strittiger «Fehler».
+    final ende = t.satz.zeile['stellung'] == 'verb_end';
+    bool klarFalsch(int p) {
+      if (!ende) return true;
+      if (p < ohne.length && _praepWoerter.contains(ohne[p].toLowerCase())) {
+        return false;
+      }
+      if (p == n) return true;
+      final vorher = ohne[p - 1].toLowerCase();
+      if (p == n + 1 && _nominal.contains(vorher)) return true;
+      return _praepWoerter.contains(vorher) ||
+          (_nominal.contains(vorher) &&
+              !const {'ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'man',
+                'mich', 'dich', 'ihn', 'uns', 'euch', 'mir', 'dir', 'ihm',
+                'ihnen', 'sich', 'alle', 'alles', 'nichts', 'jemand',
+                'niemand', 'viele', 'einige'}.contains(vorher));
+    }
+    final falsch = <String>{
+      for (var p = n; p <= ohne.length; p++)
+        if (p != v && mit(p) != richtig && klarFalsch(p)) mit(p),
+    }.toList();
+    if (falsch.isEmpty) continue;
+    aus.add((
+      frage: _ohneTeil(t),
+      antwort: richtig,
+      falsch: falsch,
+      hinweis: t.satz.hinweis,
+    ));
+  }
+  return aus;
+}
+
+// ── konn_artikel ───────────────────────────────────────────────────────────
+
+const _artikelFormen = {
+  'genitiv': (bestimmt: {'des', 'der'}, unbestimmt: {'eines', 'einer'}),
+  'dativ': (bestimmt: {'dem', 'der', 'den'}, unbestimmt: {'einem', 'einer'}),
+  'akkusativ': (
+    bestimmt: {'den', 'die', 'das'},
+    unbestimmt: {'einen', 'eine', 'ein'},
+  ),
+};
+
+/// Präposition + Artikel: «wegen ___ Regens» (Genitiv · bestimmt) ⇒ des.
+/// Kasus und bestimmt/unbestimmt stehen im Hinweis — das Nomen im Satz
+/// entscheidet dann über genau eine Form.
+List<_Tippen> _artikel(
+  Map<String, dynamic> e,
+  Map<String, Map<String, dynamic>> byId,
+) {
+  final k = _kasus(e);
+  final formen = _artikelFormen[k];
+  if (k == null || formen == null) return const [];
+  final aus = <_Tippen>[];
+  for (final s in _saetze(e, byId)) {
+    final teile = _teile(s.zeile['wort'] as String);
+    if (teile.isEmpty) continue;
+    final f = _fundstellen(s, [teile.first]);
+    if (f.length != 1) continue;
+    final i = f.single;
+    if (teile.length > 1 &&
+        _fundstellen(s, teile.sublist(1), ab: i + 1).isEmpty) {
+      continue;
+    }
+    final w = s.woerter;
+    if (i + 2 >= w.length || !_zusammenhaengend(s, i, i + 2)) continue;
+    final art = w[i + 1][0]!;
+    final bestimmt = formen.bestimmt.contains(art);
+    if (!bestimmt && !formen.unbestimmt.contains(art)) continue;
+    final kasus = _kasusName[k]!;
+    aus.add((
+      frage: _luecke(s, i + 1, i + 1),
+      antwort: art,
+      // Mit Übersetzung: «anhand der Fotos» / «des Fotos» unterscheidet nur
+      // die Zahl (عکس‌ها / عکس).
+      hinweis: {
+        'fa': '${s.hinweis['fa']}\n$kasus · '
+            '${bestimmt ? 'حرف تعریف معین (der/die/das)' : 'حرف تعریف نامعین (ein/eine)'}',
+        'en': '${s.hinweis['en']}\n$kasus · '
+            '${bestimmt ? 'definite article' : 'indefinite article'}',
+      },
+    ));
+  }
+  return aus;
+}
+
 // ── öffentliche Schnittstelle ──────────────────────────────────────────────
 
 bool konnektorUebungPasst(
@@ -487,6 +1042,12 @@ bool konnektorUebungPasst(
 ) {
   if (_zeilen(e).isEmpty) return false;
   return switch (uebung) {
+    uebungKonnUmgekehrt || uebungKonnSchreiben => _bedeutungen(e, byId).isNotEmpty,
+    uebungKonnLuecke => _luecken(e, byId).isNotEmpty,
+    uebungKonnSatzbau =>
+      _satzteile(e, byId).any(_satzbauEindeutig),
+    uebungKonnVerbstelle => _verbstellen(e, byId).isNotEmpty,
+    uebungKonnArtikel => _artikel(e, byId).isNotEmpty,
     uebungKonnStellung => _stellungZeilen(e).isNotEmpty,
     uebungKonnBausteine => _bausteine(e, byId).isNotEmpty,
     uebungKonnUmformung => _umformungen(e, byId).isNotEmpty,
@@ -509,6 +1070,94 @@ UebungFrage? konnektorUebungFrage(
   final id = e['id'] as String;
   T zufaellig<T>(List<T> l) => l[r.nextInt(l.length)];
   switch (uebung) {
+    case uebungKonnUmgekehrt:
+    case uebungKonnSchreiben:
+      final l = _bedeutungen(e, byId);
+      if (l.isEmpty) return null;
+      final x = zufaellig(l);
+      final zweiteilig = x.antwort.contains('…');
+      final kopf = [x.art, ?x.muster].join(' · ');
+      if (uebung == uebungKonnUmgekehrt) {
+        // Vorderseite: Bedeutung (+ Art, Muster); Rückseite: Konnektor.
+        return UebungFrage(
+          wortId: id,
+          uebung: uebung,
+          frage: kopf,
+          hinweis: x.bedeutung,
+          antwort: [
+            x.antwort,
+            for (final a in x.auch)
+              if (_vergleich(a) != _vergleich(x.antwort)) a,
+          ].join(' / '),
+          aufdecken: true,
+        );
+      }
+      // Immer getippt (uebungenImmerSchreiben).
+      return UebungFrage(
+        wortId: id,
+        uebung: uebung,
+        frage: zweiteilig ? '___ … ___' : '___',
+        hinweis: {
+          'fa': '${x.bedeutung['fa']} · $kopf',
+          'en': '${x.bedeutung['en']} · $kopf',
+        },
+        antwort: x.antwort,
+        auchRichtig: x.auch,
+      );
+    case uebungKonnLuecke:
+      // Immer getippt, ohne Übersetzung (Lukas 2026-12-17).
+      final l = _luecken(e, byId);
+      if (l.isEmpty) return null;
+      final x = zufaellig(l);
+      return UebungFrage(
+        wortId: id,
+        uebung: uebung,
+        frage: x.frage,
+        hinweis: x.hinweis['fa']!.isEmpty ? null : x.hinweis,
+        antwort: x.antwort,
+        auchRichtig: _lueckeAuch(x.antwort, e),
+      );
+    case uebungKonnSatzbau:
+      final l = _satzteile(e, byId).where(_satzbauEindeutig).toList();
+      if (l.isEmpty) return null;
+      final t = zufaellig(l);
+      List<String> gemischt;
+      do {
+        gemischt = [...t.woerter]..shuffle(r);
+      } while (gemischt.join(' ') == t.woerter.join(' '));
+      return UebungFrage(
+        wortId: id,
+        uebung: uebung,
+        frage: _ohneTeil(t),
+        hinweis: t.satz.hinweis,
+        antwort: t.woerter.join(' '),
+        bausteine: gemischt,
+      );
+    case uebungKonnVerbstelle:
+      final l = _verbstellen(e, byId);
+      if (l.isEmpty) return null;
+      final x = zufaellig(l);
+      final falsch = [...x.falsch]..shuffle(r);
+      return UebungFrage(
+        wortId: id,
+        uebung: uebung,
+        frage: x.frage,
+        hinweis: x.hinweis,
+        antwort: x.antwort,
+        optionen: [x.antwort, ...falsch.take(3)]..shuffle(r),
+      );
+    case uebungKonnArtikel:
+      // Immer getippt (Lukas 2026-12-17: «آرتیکل را املا کند»).
+      final l = _artikel(e, byId);
+      if (l.isEmpty) return null;
+      final x = zufaellig(l);
+      return UebungFrage(
+        wortId: id,
+        uebung: uebung,
+        frage: x.frage,
+        hinweis: x.hinweis,
+        antwort: x.antwort,
+      );
     case uebungKonnStellung:
       final l = _stellungZeilen(e);
       if (l.isEmpty) return null;

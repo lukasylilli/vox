@@ -52,6 +52,13 @@ export 'trennbar_fragen.dart'
 export 'konnektor_fragen.dart'
     show
         uebungenKonnektoren,
+        uebungKonnUmgekehrt,
+        uebungKonnSchreiben,
+        uebungKonnLuecke,
+        uebungKonnSatzbau,
+        uebungKonnVerbstelle,
+        uebungKonnArtikel,
+        konnArtName,
         uebungKonnStellung,
         uebungKonnBausteine,
         uebungKonnUmformung,
@@ -115,7 +122,15 @@ const uebungenImmerSchreiben = {
   uebungModalHoeflich,
   // Deck ⑧ (Lukas 2026-12-16, Plan ۴ک): zweiter Teil getippt.
   uebungKonnZweiteilig,
+  // Deck ⑧ (Lukas 2026-12-17): «املا» — Konnektor, Lücke, Artikel getippt.
+  uebungKonnSchreiben,
+  uebungKonnLuecke,
+  uebungKonnArtikel,
 };
+
+/// Übungen zum Aufdecken (selbst bewertet, Lukas 2026-12-17) — nie in der
+/// Prüfung nach Lektionen.
+const uebungenAufdecken = {uebungKonnUmgekehrt};
 
 /// Die neuen Übungen in Anzeigereihenfolge.
 const uebungenNeu = [
@@ -151,6 +166,13 @@ const uebungenNeu = [
   uebungModalStellung,
   uebungModalPerfekt,
   uebungModalHoeflich,
+  // Deck ⑧ — die sechs von 2026-12-17 zuerst (Reihenfolge von Lukas).
+  uebungKonnUmgekehrt,
+  uebungKonnSchreiben,
+  uebungKonnLuecke,
+  uebungKonnSatzbau,
+  uebungKonnVerbstelle,
+  uebungKonnArtikel,
   uebungKonnStellung,
   uebungKonnBausteine,
   uebungKonnUmformung,
@@ -184,6 +206,8 @@ class UebungFrage {
     this.optionen = const [],
     this.gezeigt,
     this.bausteine = const [],
+    this.auchRichtig = const [],
+    this.aufdecken = false,
   });
 
   /// Karte, deren Stand bewertet wird.
@@ -205,11 +229,29 @@ class UebungFrage {
   /// mit Leerzeichen verbunden ⇒ muss [antwort] ergeben.
   final List<String> bausteine;
 
-  bool get ordnen => bausteine.isNotEmpty;
-  bool get schreiben => optionen.isEmpty && bausteine.isEmpty;
+  /// Weitere richtige Schreibweisen (sodass / so dass, je … desto / umso).
+  final List<String> auchRichtig;
 
-  /// Genau wie gespeichert — nur Leerzeichen am Rand zählen nicht.
-  bool richtig(String eingabe) => eingabe.trim() == antwort;
+  /// Karte zum Aufdecken (Lukas 2026-12-17, «معنی برعکس»): Vorderseite =
+  /// [hinweis], Rückseite = [antwort]; der Nutzer sagt selbst «بلدم» /
+  /// «بلد نیستم» — keine Eingabe. Nie in der Prüfung (keine Bewertung).
+  final bool aufdecken;
+
+  bool get ordnen => bausteine.isNotEmpty;
+  bool get schreiben => optionen.isEmpty && bausteine.isEmpty && !aufdecken;
+
+  /// Genau wie gespeichert — nur Leerzeichen (am Rand, doppelt) und «…»
+  /// zählen nicht («entweder oder» = «entweder … oder»).
+  bool richtig(String eingabe) {
+    final e = _glatt(eingabe);
+    return e == _glatt(antwort) || auchRichtig.any((a) => _glatt(a) == e);
+  }
+
+  static String _glatt(String s) => s
+      .replaceAll('…', ' ')
+      .replaceAll('...', ' ')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
 }
 
 Map<String, dynamic>? _pk(Map<String, dynamic> e) {

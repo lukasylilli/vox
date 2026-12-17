@@ -1,6 +1,8 @@
 // Wortschatz ۴ک — Deck ⑧ Konnektoren (Lukas 2026-12-16): die sieben Übungen
 // konn_stellung, _bausteine, _umformung, _zweiteilig, _kasus, _verwechsel,
 // _gruppe fragen aus Index-Daten (`konnektor` + Satzkarten des Decks).
+// Dazu (Lukas 2026-12-17) konn_umgekehrt, _schreiben, _luecke, _satzbau,
+// _verbstelle, _artikel — jede Frage mit genau EINER richtigen Antwort.
 // Wächter an den echten Daten (der Wortindex wird vor den Tests gebaut).
 import 'dart:convert';
 import 'dart:io';
@@ -8,7 +10,9 @@ import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/features/leitner/data/konnektor_fragen.dart'
-    show konnStellungAntworten, konnGruppenName;
+    show konnStellungAntworten, konnGruppenName, konnMusterAnzeige;
+import 'package:vox/features/leitner/data/lektion_pruefung.dart'
+    show lektionsFragen;
 import 'package:vox/features/leitner/data/uebung_fragen.dart';
 import 'package:vox/features/vokabular/data/vokab_index.dart'
     show vokabKonnektorZeilen;
@@ -87,7 +91,12 @@ void main() {
             expect(q.optionen.toSet().length, q.optionen.length,
                 reason: '$u $k doppelte Option');
           }
-          if (q.bausteine.isNotEmpty) {
+          if (q.bausteine.isNotEmpty && u == uebungKonnSatzbau) {
+            // Jedes Wort ein Baustein, zusammen genau die Antwort.
+            expect([...q.bausteine]..sort(),
+                q.antwort.split(' ')..sort(), reason: '$u $k');
+            expect(q.bausteine.join(' '), isNot(q.antwort), reason: '$u $k');
+          } else if (q.bausteine.isNotEmpty) {
             expect(q.bausteine.length, 2, reason: '$u $k');
             expect({
               q.bausteine.join(' '),
@@ -95,9 +104,11 @@ void main() {
             }, contains(q.antwort), reason: '$u $k');
           }
           // Die Antwort steht nie schon in der Frage (Regel Lukas 2026-12-07).
+          expect(q.richtig(q.antwort), isTrue, reason: '$u $k');
           if (u != uebungKonnStellung &&
               u != uebungKonnKasus &&
-              u != uebungKonnGruppe) {
+              u != uebungKonnGruppe &&
+              u != uebungKonnUmgekehrt) {
             expect(q.frage, contains('___'), reason: '$u $k');
           }
         }
@@ -192,5 +203,171 @@ void main() {
     expect(q.first.optionen.every(konnGruppenName.values.contains), isTrue);
     expect(_alle(uebungKonnGruppe, karte('konjunktion_entweder_oder'), byId)
         .first.frage, 'entweder … oder');
+  });
+
+  // ── Lukas 2026-12-17 ───────────────────────────────────────────────────
+
+  test('Vergleich: Leerzeichen und «…» zählen nicht, weitere Schreibweisen', () {
+    const q = UebungFrage(
+        wortId: 'x', uebung: 'u', frage: '___ … ___',
+        antwort: 'entweder … oder', auchRichtig: ['entweder oder']);
+    expect(q.richtig('entweder oder'), isTrue);
+    expect(q.richtig(' entweder   …  oder '), isTrue);
+    expect(q.richtig('entweder noch'), isFalse);
+    expect(konnMusterAnzeige('w__l'), 'w _ _ l');
+  });
+
+  test('konn_umgekehrt: Karte zum Aufdecken, nie in der Prüfung', () {
+    final q = _alle(uebungKonnUmgekehrt, karte('konjunktion_weil'), byId);
+    expect(q, isNotEmpty);
+    expect(q.first.aufdecken, isTrue);
+    expect(q.first.schreiben, isFalse);
+    expect(q.first.hinweis!['fa'], contains('چون'));
+    expect(q.first.frage, startsWith('Nebensatz'));
+    expect(q.first.antwort, 'weil');
+    expect(uebungenAufdecken, contains(uebungKonnUmgekehrt));
+    final pruefung = lektionsFragen(['konjunktion_weil', 'adverb_deshalb'],
+        byId, zufall: Random(1));
+    expect(pruefung.where((f) => f.aufdecken), isEmpty);
+    // Zwei Schreibweisen derselben Karte: beide auf der Rückseite.
+    expect(_alle(uebungKonnUmgekehrt, karte('adverb_andernfalls'), byId)
+        .map((f) => f.antwort), everyElement(contains(' / ')));
+  });
+
+  test('konn_schreiben: Bedeutung + Art ⇒ tippen; Muster nur wo nötig', () {
+    expect(uebungenImmerSchreiben, contains(uebungKonnSchreiben));
+    final weil = _alle(uebungKonnSchreiben, karte('konjunktion_weil'), byId);
+    expect(weil.single.frage, '___');
+    // weil / wenn: beide Nebensatz, «w» und vier Buchstaben ⇒ Muster.
+    expect(weil.single.hinweis!['fa'], contains('Nebensatz'));
+    expect(weil.single.hinweis!['fa'], contains('w _ _ _'));
+    // denn: einzige Nullposition mit «چون» ⇒ kein Muster nötig.
+    expect(_alle(uebungKonnSchreiben, karte('konjunktion_denn'), byId).single
+        .hinweis!['fa'], isNot(contains('_')));
+    // daher / darum: gleiche Art, gleiche Bedeutung, d + 5 ⇒ letzter
+    // Buchstabe dazu.
+    expect(_alle(uebungKonnSchreiben, karte('adverb_daher_3'), byId).single
+        .hinweis!['fa'], contains('d _ _ _ r'));
+    final eo =
+        _alle(uebungKonnSchreiben, karte('konjunktion_entweder_oder'), byId);
+    expect(eo.single.frage, '___ … ___');
+    expect(eo.single.richtig('entweder oder'), isTrue);
+    final so = _alle(uebungKonnSchreiben, karte('konjunktion_sodass'), byId);
+    expect(so.single.richtig('sodass'), isTrue);
+    expect(so.single.richtig('so dass'), isTrue);
+    final jd = _alle(uebungKonnSchreiben, karte('konjunktion_je_desto'), byId);
+    for (final q in jd) {
+      expect(q.richtig('je desto') && q.richtig('je umso'), isTrue);
+    }
+    expect(_alle(uebungKonnSchreiben,
+            karte('konjunktion_es_sei_denn_dass'), byId)
+        .single.richtig('es sei denn dass'), isTrue);
+  });
+
+  test('konn_schreiben/_luecke: das Muster lässt nur EINEN Konnektor zu', () {
+    // Alle Schreibweisen des Decks je Art.
+    final jeArt = <String, Set<String>>{};
+    for (final z in deck) {
+      final m = (z as Map).cast<String, dynamic>();
+      final w = (m['part_a'] ?? m['connector']) as String;
+      jeArt.putIfAbsent(m['connector_type'] as String, () => {})
+          .add(w.toLowerCase());
+    }
+    String roh(String hinweis) =>
+        hinweis.split(' · ').last.replaceAll('   ', '\u0000')
+            .replaceAll(' ', '').replaceAll('\u0000', ' ');
+    bool passt(String muster, String wort) {
+      if (muster.length != wort.length) return false;
+      for (var i = 0; i < muster.length; i++) {
+        if (muster[i] != '_' && muster[i].toLowerCase() != wort[i]) {
+          return false;
+        }
+      }
+      return true;
+    }
+    for (final k in karten) {
+      final e = karte(k);
+      for (final q in _alle(uebungKonnLuecke, e, byId)) {
+        // Ohne Übersetzung: der Hinweis ist nur das Muster.
+        if (q.hinweis == null) continue;
+        final m = roh(q.hinweis!['fa']!);
+        expect(passt(m, q.antwort.toLowerCase()), isTrue,
+            reason: '$k ${q.frage}');
+        final typ = ((e['konnektor'] as List).first as Map)['typ'] as String;
+        final deckTyp = typ;
+        final andere = [
+          for (final w in jeArt[deckTyp] ?? const <String>{})
+            if (passt(m, w) && w != q.antwort.toLowerCase()) w,
+        ];
+        // Formen derselben Karte (den/dem …) entscheidet die Grammatik.
+        if (e['wortart'] == 'pronomen') continue;
+        expect(andere, isEmpty, reason: '$k ${q.frage} $m');
+      }
+    }
+  });
+
+  test('konn_luecke: Satz ohne Übersetzung, groß/klein egal', () {
+    expect(uebungenImmerSchreiben, contains(uebungKonnLuecke));
+    final q = _alle(uebungKonnLuecke, karte('konjunktion_weil'), byId);
+    expect(q.length, 2);
+    for (final x in q) {
+      expect(x.hinweis!['fa'], isNot(contains('چون')));
+      expect(x.richtig('weil') && x.richtig('Weil'), isTrue);
+    }
+    // Zweiteilig: Lücke im ersten Teil, der zweite steht im Satz.
+    final eo = _alle(uebungKonnLuecke, karte('konjunktion_entweder_oder'), byId);
+    expect(eo.map((f) => f.antwort.toLowerCase()).toSet(), {'entweder'});
+  });
+
+  test('konn_satzbau: nur Satzteile mit EINER richtigen Reihenfolge', () {
+    final weil = _alle(uebungKonnSatzbau, karte('konjunktion_weil'), byId);
+    expect(weil.map((q) => q.antwort), contains('weil sie krank ist'));
+    // Nullposition (aber ich habe keine Zeit = aber keine Zeit habe ich),
+    // zweiteilige und doppelte Wortstellung (jedoch): keine Frage.
+    for (final k in ['konjunktion_aber', 'konjunktion_denn',
+        'konjunktion_entweder_oder', 'adverb_jedoch', 'konjunktion_doch',
+        'adverb_trotzdem']) {
+      expect(uebungPasst(uebungKonnSatzbau, karte(k), byId), isFalse,
+          reason: k);
+    }
+    // «Außerhalb der Öffnungszeiten ist niemand im Büro» = «… im Büro
+    // niemand» ⇒ nicht gemischt.
+    for (final q in _alle(uebungKonnSatzbau,
+        karte('praeposition_ausserhalb'), byId)) {
+      expect(q.antwort, isNot(contains('im Büro')));
+    }
+  });
+
+  test('konn_verbstelle: genau eine richtige Stelle, nur klare Fehler', () {
+    final q = _alle(uebungKonnVerbstelle, karte('konjunktion_weil'), byId);
+    expect(q, isNotEmpty);
+    for (final x in q) {
+      expect(x.optionen.where((o) => o == x.antwort).length, 1);
+      expect(x.optionen.length, greaterThanOrEqualTo(2));
+    }
+    // Ausklammerung («Als wir ankamen in Wien») ist kein Ablenker.
+    for (final x in _alle(uebungKonnVerbstelle, karte('konjunktion_als'),
+        byId)) {
+      expect(x.optionen, isNot(contains('Als wir ankamen in Wien')));
+    }
+    expect(uebungPasst(uebungKonnVerbstelle, karte('adverb_jedoch'), byId),
+        isFalse);
+    expect(uebungPasst(uebungKonnVerbstelle, karte('praeposition_wegen'), byId),
+        isFalse);
+  });
+
+  test('konn_artikel: Präposition + Kasus ⇒ Artikel tippen', () {
+    expect(uebungenImmerSchreiben, contains(uebungKonnArtikel));
+    final q = _alle(uebungKonnArtikel, karte('praeposition_wegen'), byId);
+    expect(q.map((f) => f.antwort).toSet(), {'des', 'einer'});
+    for (final f in q) {
+      expect(f.hinweis!['fa'], contains('Genitiv'));
+      expect(f.optionen, isEmpty);
+    }
+    expect(uebungPasst(uebungKonnArtikel, karte('konjunktion_weil'), byId),
+        isFalse);
+    // Zwei Kasus (entlang) ⇒ keine Frage.
+    expect(uebungPasst(uebungKonnArtikel, karte('praeposition_entlang'), byId),
+        isFalse);
   });
 }

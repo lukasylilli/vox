@@ -54,7 +54,9 @@ String lektionsSchluessel(String buchDeckId, int nummer) =>
 bool hatUebung(String id, Map<String, Map<String, dynamic>> byId) {
   final e = byId[id];
   if (e == null) return false;
-  return uebungenNeu.any((u) => uebungPasst(u, e, byId));
+  return uebungenNeu
+      .where((u) => !uebungenAufdecken.contains(u))
+      .any((u) => uebungPasst(u, e, byId));
 }
 
 /// Alle Prüfungsfragen einer Lektion: je Karte jede passende Übung (Auswahl,
@@ -76,7 +78,8 @@ List<UebungFrage> lektionsFragen(
       // Prüfung = Auswahl, außer die Übung ist immer getippt (Antwort
       // stünde sonst sichtbar in der Auswahl — Lukas 2026-12-07) oder
       // wird mit Bausteinen gelegt.
-      if (f != null) fragen.add(f);
+      // Aufdecken (selbst bewertet) ist keine Prüfungsfrage.
+      if (f != null && !f.aufdecken) fragen.add(f);
     }
   }
   return fragen..shuffle(r);
