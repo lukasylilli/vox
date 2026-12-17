@@ -32,6 +32,11 @@
 //            festen Deklinationsendungen -e/-en/-er/-es/-em an Positiv,
 //            Komparativ und Superlativstamm (dunkel ⇒ dunkle…, teuer ⇒ teure…,
 //            leise ⇒ leisen…).
+//   · Pronomen und Artikel (Wunsch Lukas 2026-12-17: «dessen», «denen»
+//            finden die Karte «der» Relativpronomen): details.deklination —
+//            Text («m dem · f der · n dem · Pl. denen», «ihm») oder Tabelle
+//            ({m, f, n, pl}); Genus-Kürzel und Klammern zählen nicht
+//            («— (dessen / deren)» bei welcher ⇒ keine Form).
 // Grundformen selbst stehen NICHT in der Tabelle — die findet schon der
 // Wortindex. Eine Form kann zu mehreren Karten gehören (Liste).
 //
@@ -129,9 +134,43 @@ Set<String> formenAusKarte(Map<String, dynamic> karte) {
               : '$stamm$e');
         }
       }
+
+    case 'pronomen' || 'artikel':
+      formen.addAll(_deklinationsFormen(details['deklination']));
   }
 
   formen.remove(wortSchluessel(grund));
+  return formen;
+}
+
+const _genusKuerzel = {'m', 'f', 'n', 'pl', 'pl.'};
+
+/// Formen aus `details.deklination` einer Pronomen- oder Artikelkarte
+/// (siehe Kopfkommentar). Nur einzelne Wörter, keine Kürzel, nichts aus
+/// Klammern.
+Set<String> _deklinationsFormen(Object? dekl) {
+  final texte = <String>[];
+  void sammeln(Object? w) {
+    if (w is String) {
+      texte.add(w);
+    } else if (w is Map) {
+      w.values.forEach(sammeln);
+    } else if (w is List) {
+      w.forEach(sammeln);
+    }
+  }
+
+  if (dekl is Map) dekl.values.forEach(sammeln);
+  final formen = <String>{};
+  for (final t in texte) {
+    final ohneKlammern = t.replaceAll(RegExp(r'\([^)]*\)'), ' ');
+    for (final teil in ohneKlammern.split(RegExp(r'[\s·/,;]+'))) {
+      if (teil.isEmpty || _genusKuerzel.contains(teil.toLowerCase())) continue;
+      if (!RegExp(r'^[A-Za-zÄÖÜäöüß]+$').hasMatch(teil)) continue;
+      final k = wortSchluessel(teil);
+      if (k.isNotEmpty) formen.add(k);
+    }
+  }
   return formen;
 }
 

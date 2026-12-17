@@ -11,6 +11,58 @@ import 'package:vox/features/vokabular/data/vokab_formen.dart';
 
 void main() {
   group('formenAusKarte', () {
+    test('Relativpronomen der: dessen, denen … finden die Karte', () {
+      final f = formenAusKarte({
+        'wortart': 'pronomen',
+        'wort': 'der',
+        'details': {
+          'deklination': {
+            'nominativ': 'm der · f die · n das · Pl. die',
+            'akkusativ': 'm den · f die · n das · Pl. die',
+            'dativ': 'm dem · f der · n dem · Pl. denen',
+            'genitiv': 'm dessen · f deren · n dessen · Pl. deren',
+          },
+        },
+      });
+      expect(f, containsAll(['die', 'das', 'den', 'dem', 'denen', 'dessen', 'deren']));
+      expect(f, isNot(contains('der'))); // Grundform steht im Wortindex
+      expect(f, isNot(contains('m')));
+      expect(f, isNot(contains('pl')));
+    });
+
+    test('Klammern zählen nicht, Tabelle wie beim Artikel', () {
+      final w = formenAusKarte({
+        'wortart': 'pronomen',
+        'wort': 'welcher',
+        'details': {
+          'deklination': {
+            'dativ': 'm welchem · f welcher · n welchem · Pl. welchen',
+            'genitiv': '— (dessen / deren)',
+          },
+        },
+      });
+      expect(w, containsAll(['welchem', 'welchen']));
+      expect(w, isNot(contains('dessen')));
+      final a = formenAusKarte({
+        'wortart': 'artikel',
+        'wort': 'der',
+        'details': {
+          'deklination': {
+            'genitiv': {'m': 'des', 'f': 'der', 'n': 'des', 'pl': 'der'},
+          },
+        },
+      });
+      expect(a, {'des'});
+      final er = formenAusKarte({
+        'wortart': 'pronomen',
+        'wort': 'er',
+        'details': {
+          'deklination': {'akkusativ': 'ihn', 'dativ': 'ihm', 'genitiv': 'seiner'},
+        },
+      });
+      expect(er, {'ihn', 'ihm', 'seiner'});
+    });
+
     test('Adjektiv: Deklination, Komparativ, Superlativ', () {
       final f = formenAusKarte({
         'wort': 'aalartig',
