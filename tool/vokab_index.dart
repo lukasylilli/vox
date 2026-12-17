@@ -50,7 +50,12 @@ void main() {
 
   Map<String, String> index;
   try {
-    index = vokabIndexBauen(karten);
+    // Deck ⑧: Deck-Zeilen der Konnektoren an ihre Karten (Übungen).
+    final konn = File(vokabKonnektorenDatei);
+    index = vokabIndexBauen(karten,
+        konnektoren: konn.existsSync()
+            ? (jsonDecode(konn.readAsStringSync()) as List)
+            : const []);
   } on VokabIndexFehler catch (e) {
     fehler.addAll(e.gruende);
     index = const {};

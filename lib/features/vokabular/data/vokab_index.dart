@@ -501,8 +501,15 @@ List<Map<String, dynamic>> vokabIndexZusammen(
 /// eine ([vokabIndexStueck]) und die Liste [vokabIndexStueckeDatei].
 /// Wirft [VokabIndexFehler] wie [vokabIndexEintraege].
 Map<String, String> vokabIndexBauen(
-    Map<String, Map<String, dynamic>> kartenNachPfad) {
+    Map<String, Map<String, dynamic>> kartenNachPfad,
+    {List<Object?> konnektoren = const []}) {
   final eintraege = vokabIndexEintraege(kartenNachPfad);
+  // Deck ⑧ (Lukas 2026-12-16, ۴ک (د)): die Deck-Zeilen hängen an der Karte
+  // ihrer Bedeutung (Feld `karte`) — die sieben Übungen lesen nur den Index.
+  final konn = vokabKonnektorZeilen(konnektoren);
+  for (final e in eintraege) {
+    if (konn[e['id']] case final z?) e['konnektor'] = z;
+  }
   final stuecke = <String, List<Map<String, dynamic>>>{};
   for (final e in eintraege) {
     (stuecke[vokabIndexStueck(e['wortart'] as String, e['id'] as String)] ??=
@@ -928,4 +935,48 @@ Future<Set<String>> vokabIndexIdsHolen(
     ids.addAll(vokabIndexIds(text));
   }
   return ids;
+}
+
+/// Datei der Deck-Zeilen von Deck ⑧ (Konnektoren).
+const vokabKonnektorenDatei = 'assets/data/konnektoren_data.json';
+
+/// Deck ⑧: Zeilen aus [vokabKonnektorenDatei] ⇒ je Karte (Feld `karte`) die
+/// Einträge des Index-Felds `konnektor`: Konnektor der Zeile, Art,
+/// Wortstellung, Bedeutungsgruppe, Kasus, zweiteilig (teil_a/teil_b),
+/// Bedeutung (fa/en) und die verwechselbaren Konnektoren der Zeile
+/// (`confusable_with`). Zeilen ohne `karte` fallen weg (nie raten).
+Map<String, List<Map<String, dynamic>>> vokabKonnektorZeilen(
+    List<Object?> zeilen) {
+  final nachId = <int, Map>{
+    for (final z in zeilen)
+      if (z is Map && z['id'] is int) z['id'] as int: z,
+  };
+  final aus = <String, List<Map<String, dynamic>>>{};
+  for (final z in nachId.values) {
+    final karte = z['karte'];
+    if (karte is! String || karte.isEmpty) continue;
+    (aus[karte] ??= []).add({
+      'zeile': z['id'],
+      'wort': z['connector'],
+      'typ': z['connector_type'],
+      'stellung': z['word_order_effect'],
+      'rolle': z['semantic_role'],
+      if (z['case_governance'] != null) 'kasus': z['case_governance'],
+      if (z['part_a'] != null) 'teil_a': z['part_a'],
+      if (z['part_b'] != null) 'teil_b': z['part_b'],
+      'fa': z['meaning_fa'],
+      'en': z['meaning_en'],
+      'verwechsel': [
+        for (final v in (z['confusable_with'] as List?) ?? const [])
+          if (nachId[v] case final w?)
+            {
+              'wort': w['connector'],
+              'typ': w['connector_type'],
+              'fa': w['meaning_fa'],
+              'en': w['meaning_en'],
+            },
+      ],
+    });
+  }
+  return aus;
 }

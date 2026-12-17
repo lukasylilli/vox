@@ -17,7 +17,7 @@
 //          Schreiben wird GENAU verglichen (Entscheidung 5).
 //          Deck ③: kasus_fragen.dart · Deck ④: reflexiv_fragen.dart ·
 //          Deck ⑤: trennbar_fragen.dart · Deck ⑥: unregelm_fragen.dart ·
-//          Deck ⑦: modal_fragen.dart.
+//          Deck ⑦: modal_fragen.dart · Deck ⑧: konnektor_fragen.dart.
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
@@ -26,6 +26,7 @@ import 'kasus_fragen.dart';
 import 'reflexiv_fragen.dart';
 import 'trennbar_fragen.dart';
 import 'modal_fragen.dart';
+import 'konnektor_fragen.dart';
 import 'unregelm_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
@@ -48,6 +49,16 @@ export 'trennbar_fragen.dart'
         uebungTrennStammformen,
         trennJa,
         trennNein;
+export 'konnektor_fragen.dart'
+    show
+        uebungenKonnektoren,
+        uebungKonnStellung,
+        uebungKonnBausteine,
+        uebungKonnUmformung,
+        uebungKonnZweiteilig,
+        uebungKonnKasus,
+        uebungKonnVerwechsel,
+        uebungKonnGruppe;
 export 'modal_fragen.dart'
     show
         uebungenModal,
@@ -102,6 +113,8 @@ const uebungenImmerSchreiben = {
   uebungModalKonjugation,
   uebungModalPerfekt,
   uebungModalHoeflich,
+  // Deck ⑧ (Lukas 2026-12-16, Plan ۴ک): zweiter Teil getippt.
+  uebungKonnZweiteilig,
 };
 
 /// Die neuen Übungen in Anzeigereihenfolge.
@@ -138,6 +151,13 @@ const uebungenNeu = [
   uebungModalStellung,
   uebungModalPerfekt,
   uebungModalHoeflich,
+  uebungKonnStellung,
+  uebungKonnBausteine,
+  uebungKonnUmformung,
+  uebungKonnZweiteilig,
+  uebungKonnKasus,
+  uebungKonnVerwechsel,
+  uebungKonnGruppe,
 ];
 
 /// Häufige feste Präpositionen — Ablenker für die Auswahl.
@@ -273,6 +293,9 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   if (uebungenModal.contains(uebung)) {
     return modalUebungPasst(uebung, e, byId);
   }
+  if (uebungenKonnektoren.contains(uebung)) {
+    return konnektorUebungPasst(uebung, e, byId);
+  }
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -322,6 +345,10 @@ UebungFrage? uebungFrage(
   }
   if (uebungenModal.contains(uebung)) {
     return modalUebungFrage(uebung, e, byId,
+        schreiben: schreiben, zufall: r);
+  }
+  if (uebungenKonnektoren.contains(uebung)) {
+    return konnektorUebungFrage(uebung, e, byId,
         schreiben: schreiben, zufall: r);
   }
   final pk = _pk(e)!;
