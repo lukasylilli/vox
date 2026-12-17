@@ -308,7 +308,7 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 | `praepositionen_grammar_screen.dart` | Präp home → grammar | Grammatik home → Präp |
 | آزمون درس‌ها `buch:konnektoren` (به‌جای `konnektoren_quiz_screen.dart`، حذف 2026-12-17) | Konnektoren home → Prüfung | Prüfungen → Konnektoren |
 | `dativ_verben_quiz_screen.dart` | Dativ home → quiz | Prüfungen → Dativ quiz |
-| `nvv_quiz_screen.dart` | NVV home → quiz | Prüfungen → NVV quiz |
+| تمرین‌های NVV و Redemittel (به‌جای `nvv_quiz_screen.dart` و `redemittel_1010_quiz_screen.dart`، حذف 2026-12-17) | دکمه‌ی 🏋 دک | Prüfungen::Übungen (موضوع = دک) · لایتنر «Übungen › دک › سطح › درس» |
 | ~~`praepositionen_quiz_screen.dart`~~ (حذف 2026-12-17، کد مرده) | — | — |
 | تمرین‌های درس‌های گرامر (به‌جای `grammatik_uebung_screen.dart`، حذف 2026-12-17) | درس گرامر → «تمرین این درس» | Prüfungen::Übungen، فیلتر «گرامر» |
 

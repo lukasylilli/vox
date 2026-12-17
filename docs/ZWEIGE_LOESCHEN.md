@@ -88,3 +88,4 @@
 - `temp/uebungen-struktur` (2026-12-17 gemergt: Übungen — Prüfungen::Übungen, Leitner-Decks «Übungen › Niveau › Lektion», feste Form)
 - `temp/uebungen-nur-uebungsdecks` (2026-12-17 gemergt: Übungen im Leitner nur aus «Übungen»-Decks)
 - `temp/uebungen-alt-grammatik` (2026-12-17 gemergt: Übungen Stufe 2a — Grammatik-Übungen in Prüfungen::Übungen)
+- `temp/uebungen-feste` (2026-12-17 gemergt: Übungen Stufe 2b — feste Übungen im Leitner, alte Deck-Quiz in der Sammlung)

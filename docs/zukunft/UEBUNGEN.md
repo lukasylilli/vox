@@ -415,8 +415,8 @@
 | `uebung_sitzung_screen` (تمرین آزاد دک‌ها)، `lektion_pruefung_screen` (آزمون درس‌ها)، `leitner/data/*_fragen.dart` | از قبل همان مجموعه‌اند | — |
 | `grammatik_niveautest_screen` (آزمون سطح گرامر) | آزمون است (حالت سوم، فقط نمره)، سؤال‌هایش از همان تمرین‌های گرامر | می‌ماند |
 | `fragen_screen` | پرسش‌های رایج درباره‌ی اپ، تمرین نیست | — |
-| `nvv_quiz_screen` (NVV home + کارت Prüfungen)، `redemittel_1010_quiz_screen` (۴ دک Redemittel) | جداگانه | ⛔ سؤال ۲ از Lukas |
-| `hoeren_quiz_screen` (سؤال‌های فهم هر فایل صوتی) | جداگانه | ⛔ سؤال ۳ از Lukas |
+| `nvv_quiz_screen` (NVV home + کارت Prüfungen)، `redemittel_1010_quiz_screen` (۴ دک Redemittel) | جداگانه | ✅ **۲ب** به مجموعه منتقل شد (جواب Lukas ۲: «همه Quiz ها وارد مجموعه تمرین بشن، حواست به ساختار و پوشه بندی صحیح باشه») |
+| `hoeren_quiz_screen` (سؤال‌های فهم هر فایل صوتی) | جداگانه | می‌ماند (جواب Lukas ۳: «در همان قسمت صوتی بمانند، هر وقت آنجا رسیدیم دوباره تصمیم می‌گیریم») |
 | `grammar_exercise_screen`، `grammar_quiz_screen`، `QuizLaunchButton` (درس‌های «واردشده‌ی کاربر» در DB، معمولاً خالی) | کد قدیمی | بعداً با تصمیم درباره‌ی آن درس‌ها |
 
 **۲الف ✅ (2026-12-17، شاخه‌ی `temp/uebungen-alt-grammatik`):**
@@ -424,7 +424,16 @@
 - **شکل ثابت:** تمرین‌های جمله‌ی مثال (G7c) دیگر هر بار تصادفی ساخته نمی‌شوند: `BeispielUebungen.fest` با بذر ثابت از نام درس ⇒ همیشه همان نوع، همان گزینه‌ها، همان ترتیب. بذر پایدار `festerSamen` (FNV) به‌جای `String.hashCode` (در `uebung_karte.dart` هم).
 - **جلسه‌ی واحد:** `pruefungen/screens/uebungen_sitzung_screen.dart` — هر فهرست Prüfungen::Übungen (کلمه و گرامر با هم) آزاد، بی‌ثبت جعبه، غلط ⇒ آخر همان جلسه. حالت `.liste` از صفحه‌ی لایتنر برداشته شد.
 - **Grammatik فقط لینک:** دکمه‌ی «تمرین این درس (n)» در هر درس و کارت «تمرین‌های این مبحث» در صفحه‌های موضوع ⇒ `Prüfungen::Übungen?grammatik=<درس>`؛ مسیر قدیمی `/grammatik/lektion/:slug/uebung` فقط redirect؛ صفحه‌ی جدای `grammatik_uebung_screen.dart` حذف شد.
-- **⛔ باز — سؤال ۱ از Lukas:** تمرین‌های گرامر **هنوز در لایتنر نیستند** (درس ۲۰ کلمه‌ای برایشان معنا ندارد).
+- ~~سؤال ۱ از Lukas: تمرین‌های گرامر در لایتنر؟~~ ⇒ جواب «بساز» ⇒ ۲ب.
+
+**۲ب ✅ (2026-12-17، شاخه‌ی `temp/uebungen-feste`) — جواب‌های Lukas ۱ و ۲:**
+- **«تمرین ثابت»** = هر تمرینی که کارت کلمه‌ی خودش را ندارد: تمرین‌های گرامر + Quizهای قدیمی دک‌ها. منبع: `pruefungen/data/feste_uebungen.dart` (گروه‌ها: Grammatik، Nomen-Verb-Verbindungen، Goethe B2، ÖSD B2، ÖSD C1، 1010 Redemittel) و `festeUebungenProvider`.
+- **Quizهای قدیمی ⇒ تمرین ثابت** (`deck_uebungen.dart`): Quiz قدیمی هر بار تصادفی ۱۰ سؤال می‌ساخت؛ حالا **هر نوع قدیمی برای هر ردیف**، شکل ثابت، فقط یک جواب درست (گزینه‌های غلط از همان دک و در DE/FA/EN متفاوت؛ جای خالی با معنی فارسی/انگلیسی به‌عنوان راهنما؛ چیدن جمله فقط جمله‌ی ساده). NVV ۳۴۶ (معنی) · Goethe B2 ۱۸۷ · ÖSD B2 ۲۴۲ · ÖSD C1 ۲۲۴ · 1010 ۳٬۳۴۷ (معنی ۹۰۸، انتخاب جمله ۹۰۸، جای خالی ۹۰۸، چیدن ۶۲۳).
+- **پوشه‌بندی:** در Prüfungen::Übungen موضوع (Thema) = دک (کنار کتاب‌ها)؛ سرخط «سطح · نام دک». در **لایتنر** زیر «Übungen»: `Übungen › Grammatik › B1 › Nebensätze` (هر درس گرامر یک دک) و `Übungen › 1010 Redemittel › B1 › Lektion 1` (درس = ۲۰ ردیف دک)؛ گروه و سطح دک واقعی (دفترچه/مرور، پیش‌فرض دفترچه)، زیرش مجازی؛ همیشه به ترتیب.
+- **لایتنر:** همه‌ی تمرین‌های ثابت یک نوع تمرین `fest` با پیشرفت جدا برای هر کلید؛ همان قاعده‌ی جعبه و سقف‌ها؛ نمایش با همان `UebungFrageAnsicht` (حالا تمرین ثابت را هم نشان می‌دهد) در لایتنر، تمرین تک‌نوعی و Prüfungen.
+- **دکمه‌ها:** دکمه‌ی Quiz در NVV، فهرست/جزئیات 1010 و سه دک امتحانی ⇒ 🏋 «تمرین‌ها» ⇒ Prüfungen::Übungen با موضوع همان دک؛ کارت NVV در Prüfungen هم همین؛ مسیرهای قدیمی `…/quiz` redirect؛ `nvv_quiz_screen.dart` و `redemittel_1010_quiz_screen.dart` حذف.
+- تست: `test/deck_uebungen_test.dart` (داده‌ی واقعی: کلید یکتا، شکل ثابت، یک جواب، نمایش)، `test/uebungen_katalog_test.dart` (کاتالوگ + دک‌های لایتنر).
+- **باز:** صفحه‌ی خود دک‌های «Übungen › Grammatik/دک» در لایتنر فهرست کارتی نشان نمی‌دهد (کارت کلمه ندارند)؛ مرور و تمرین کار می‌کند.
 - تست: `test/uebungen_katalog_test.dart` («Grammatik-Übungen …»)، `test/grammatik_uebungen_test.dart` (جلسه‌ی Prüfungen با تمرین گرامر، شکل ثابت).
 
 **باز:** دک ⑦ Modalverben صفحه‌ی گرامر جدا با دکمه ندارد (فقط از Auswendiglernen لینک است).

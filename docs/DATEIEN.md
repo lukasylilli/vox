@@ -645,8 +645,14 @@ screens/
                                       uebungenThema(thema) / uebungenGrammatik(slug) — Auswendiglernen و
                                       Grammatik فقط لینک می‌دهند. (۲الف) تمرین‌های گرامر: سرخط «سطح ·
                                       Grammatik»، ردیف = عنوان درس + نوع.
-  uebungen_sitzung_screen.dart [x]  — (2026-12-17، ۲الف) جلسه‌ی آزاد یک فهرست Prüfungen::Übungen: کلمه
-                                      (UebungFrageAnsicht) و گرامر (UebungKarte) با هم؛ بی‌ثبت؛ غلط ⇒ آخر جلسه.
+  uebungen_sitzung_screen.dart [x]  — (2026-12-17، ۲الف/۲ب) جلسه‌ی آزاد یک فهرست Prüfungen::Übungen: کلمه
+                                      و تمرین ثابت با همان UebungFrageAnsicht لایتنر؛ بی‌ثبت؛ غلط ⇒ آخر جلسه.
+  ../data/feste_uebungen.dart  [x]  — (۲ب) تمرین‌های ثابت (بی‌کارت کلمه): گروه‌ها festeGruppen (grammatik، NVV،
+                                      چهار Redemittel) + FesteUebungEingabe (جای هر تمرین در کاتالوگ و لایتنر). Dart خالص.
+  ../data/deck_uebungen.dart   [x]  — (۲ب) Quizهای قدیمی NVV/Redemittel ⇒ تمرین ثابت: هر نوع قدیمی برای هر ردیف،
+                                      فقط یک جواب درست، بذر ثابت. تست: test/deck_uebungen_test.dart
+  ../controllers/feste_uebungen_controller.dart [x] — (۲ب) festeUebungenProvider: همه‌ی تمرین‌های ثابت (کلید ⇒
+                                      تمرین + جایش)؛ برای کاتالوگ، جلسه و لایتنر (دک‌ها، تمرین `fest`).
   uebungen_filter_screen.dart  [x]  — صفحه‌ی فیلتر (مثل wortschatz_filter_screen): سطح · درس · موضوع ·
                                       گرامر · نوع تمرین، هر دکمه با عدد، «نمایش N تمرین»
   exam_type_screen.dart        [x]  — سطوح + count + _PrepGuide (tips per org)
@@ -823,8 +829,8 @@ screens/
   nvv_detail_screen.dart         [x]  — جزئیات NVV phrase
   nvv_grammar_screen.dart        [x]  — توضیح NVV، مقایسه با فعل ساده، افعال رایج، مثال
                                         route: /nvv/grammar ← Grammatik home ارجاع می‌دهد
-  nvv_quiz_screen.dart           [x]  — quiz با self-loading (Consumer در router اگر extra=null)
-                                        route: /nvv/quiz ← Prüfungen home ارجاع می‌دهد
+  ~~nvv_quiz_screen.dart~~ حذف شد (2026-12-17، ۲ب تمرین‌ها): تمرین‌هایش تمرین ثابت مجموعه‌ی واحد
+                                        (Prüfungen::Übungen، موضوع nomen_verb_verbindungen)؛ /nvv/quiz = redirect
 controllers/
   nvv_controller.dart            [x]  — nvvPhrasesProvider، NvvFilter، filteredNvvProvider
 models/
@@ -915,8 +921,8 @@ screens/
                                              route: /redemittel-1010
   redemittel_1010_detail_screen.dart  [x]  — جزئیات عبارت: badges، مثال، ساختار، note
                                              route: /redemittel-1010/:phraseId
-  redemittel_1010_quiz_screen.dart    [x]  — ۴ نوع سوال: multiChoice، matchMeaning، fillBlank، wordOrder
-                                             route: /redemittel-1010/quiz
+  ~~redemittel_1010_quiz_screen.dart~~ حذف شد (2026-12-17، ۲ب): چهار نوعش تمرین ثابت مجموعه‌ی واحد
+                                             (موضوع = دک)؛ مسیرهای …/quiz چهار دک = redirect
   redemittel_1010_grammar_screen.dart [x]  — ۱۱ الگوی دستوری گروه‌بندی‌شده + register overview
                                              route: /redemittel-1010/grammar
   redemittel_exam_list_screen.dart    [x]  — generic برای deck‌های امتحانی (title + provider + basePath)
