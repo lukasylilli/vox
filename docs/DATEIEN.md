@@ -637,11 +637,27 @@ screens/
                                       دسته‌بندی هم داشته باشد: سطح / موضوع / هفت مهارت — و ۳۴۵ تمرین
                                       گرامر (که الان فقط از درس‌ها دیده می‌شوند) از اینجا هم پیدا باشند.
                                       فهرست دقیق «هفت مهارت» هنوز از Lukas گرفته نشده.
+  uebungen_screen.dart         [x]  — **Prüfungen::Übungen (2026-12-17، Lukas)** — تنها جای همه‌ی تمرین‌ها؛
+                                      ظاهر مثل «همه‌ی کلمه‌ها»: جست‌وجو + دکمه‌ی فیلتر با عدد + Chip؛
+                                      فهرست با سرخط «سطح · درس»، هر ردیف = یک تمرین (کلمه + نوع)؛
+                                      دکمه‌ی «شروع تمرین (N)» ⇒ UebungSitzungScreen.liste (تمرین آزاد،
+                                      بی‌سقف، بدون ثبت جعبه، به ترتیب). مسیر AppRoutes.uebungen /
+                                      uebungenThema(thema) — Auswendiglernen و Grammatik فقط لینک می‌دهند.
+  uebungen_filter_screen.dart  [x]  — صفحه‌ی فیلتر (مثل wortschatz_filter_screen): سطح · درس · موضوع ·
+                                      نوع تمرین، هر دکمه با عدد، «نمایش N تمرین»
   exam_type_screen.dart        [x]  — سطوح + count + _PrepGuide (tips per org)
   exam_simulation_screen.dart  [x]  — Timer.periodic countdown، سوال به سوال
                                       تایمر قرمز زیر ۳۰۰s، finish on expire
                                       ExamScoreWidget on done/expire
+data/
+  uebungen_katalog.dart        [x]  — (2026-12-17) **منبع واحد تمرین‌ها**: هر تمرین = (کارت، نوع)؛ سطح =
+                                      سطح کارت؛ درس = همان درس ۲۰ کلمه‌ای دک لایتنر «Übungen › سطح»
+                                      (از standard_decks خوانده می‌شود)؛ موضوع = Buch-Deck؛ فیلتر و عدد هر
+                                      دکمه؛ rang() = ترتیب لایتنر. تست: test/uebungen_katalog_test.dart
+widgets/
+  uebungen_link.dart           [x]  — دکمه‌ی «تمرین‌ها» (روی صفحه‌های گرامر deckها) ⇒ Prüfungen::Übungen::<موضوع>
 controllers/
+  uebungen_controller.dart     [x]  — uebungenKatalogProvider · uebungenThemenProvider · uebungenFilterProvider
   pruefungen_controller.dart   [x]  — enum ExamOrg { goethe, telc, oesd }
                                       ExamOrgExt: displayName، key، levels، timeLimitMinutes
                                       pruefungenDaoProvider، examLessonsProvider

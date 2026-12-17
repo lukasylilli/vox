@@ -85,3 +85,4 @@
 - `temp/deck8-satzkarten` (2026-12-17 gemergt: Satzkarten Deck ⑧, kasus_rollen freiwillig)
 - `temp/pronomen-formen-suche` (2026-12-17 gemergt: Suche findet Formen von Pronomen/Artikeln)
 - `temp/deck8-um-willen` (2026-12-17 gemergt: zweiteilige Präposition «um … willen», id ohne «…»)
+- `temp/uebungen-struktur` (2026-12-17 gemergt: Übungen — Prüfungen::Übungen, Leitner-Decks «Übungen › Niveau › Lektion», feste Form)
