@@ -1,0 +1,156 @@
+{
+  "schema": "3.0",
+  "id": "konjunktion_vorausgesetzt",
+  "wort": "vorausgesetzt",
+  "wortart": "konjunktion",
+  "uebersetzung": {
+    "fa": [
+      "به شرطی که",
+      "مشروط به اینکه"
+    ],
+    "en": [
+      "provided (that)",
+      "assuming (that)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "foˈʁaʊ̯sɡəzɛtst",
+  "anmerkung": "Partizip von «voraussetzen», als Konjunktion gebraucht: «vorausgesetzt, dass …» (Verb am Ende) oder ohne «dass» mit Hauptsatz (Vorausgesetzt, das Wetter ist gut, …). Steht der Teil vorn, folgt im Hauptsatz das Verb (Inversion).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir kommen, vorausgesetzt, dass wir Zeit haben.",
+      "uebersetzung": {
+        "fa": "می‌آییم، به شرطی که وقت داشته باشیم.",
+        "en": "We'll come, provided we have time."
+      }
+    },
+    {
+      "niveau": "C1",
+      "satz": "Vorausgesetzt, die Finanzierung steht, beginnen die Bauarbeiten im März.",
+      "uebersetzung": {
+        "fa": "به شرطی که بودجه تأمین شود، ساخت‌وساز در ماه مارس آغاز می‌شود.",
+        "en": "Provided the funding is secured, construction will begin in March."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Vorausgesetzt, dass das Wetter gut ist, machen wir einen Ausflug.",
+      "uebersetzung": {
+        "fa": "به شرطی که هوا خوب باشد یک گردش می‌رویم.",
+        "en": "Provided the weather is good, we'll go on a trip."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sofern",
+      "uebersetzung": {
+        "fa": "به شرطی که",
+        "en": "provided that"
+      }
+    },
+    {
+      "wort": "unter der Bedingung, dass",
+      "uebersetzung": {
+        "fa": "به شرط اینکه",
+        "en": "on condition that"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "Partizip von voraussetzen (پیش‌فرض گرفتن)",
+    "en": "participle of voraussetzen (to presuppose)"
+  },
+  "details": {
+    "untertyp": "subordinierend",
+    "wortstellung": "verb_am_ende",
+    "bedeutungskategorie": "konditional",
+    "zweiteilig": null,
+    "register": "formell",
+    "alternativen": [
+      {
+        "wort": "vorausgesetzt + Hauptsatz",
+        "wortstellung": "position_0_normal",
+        "hinweis": "ohne dass: Vorausgesetzt, es regnet nicht, …"
+      },
+      {
+        "wort": "sofern",
+        "wortstellung": "verb_am_ende",
+        "hinweis": "gleiche Bedeutung, ein Wort"
+      }
+    ],
+    "beispielsatz_paar": {
+      "satz1": "Wir fahren, vorausgesetzt, dass es nicht regnet.",
+      "satz2": "Wir fahren, sofern es nicht regnet."
+    }
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "wenn",
+        "wortart": "konjunktion",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "id_ref": "konjunktion_wenn"
+      },
+      {
+        "wort": "falls",
+        "wortart": "konjunktion",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "در صورتی که",
+          "en": "in case"
+        },
+        "id_ref": "konjunktion_falls"
+      },
+      {
+        "wort": "sofern",
+        "wortart": "konjunktion",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "به شرطی که",
+          "en": "provided that"
+        },
+        "id_ref": "konjunktion_sofern"
+      },
+      {
+        "wort": "die Bedingung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شرط",
+          "en": "condition"
+        },
+        "id_ref": "nomen_bedingung"
+      },
+      {
+        "wort": "die Voraussetzung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پیش‌شرط",
+          "en": "prerequisite"
+        },
+        "id_ref": "nomen_voraussetzung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

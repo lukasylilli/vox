@@ -1,0 +1,176 @@
+{
+  "schema": "3.0",
+  "id": "praeposition_wegen",
+  "wort": "wegen",
+  "wortart": "praeposition",
+  "uebersetzung": {
+    "fa": [
+      "به خاطرِ",
+      "به دلیلِ"
+    ],
+    "en": [
+      "because of",
+      "due to"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "ˈveːɡn̩",
+  "anmerkung": "Präposition mit Genitiv; gesprochen oft mit Dativ (wegen dem Wetter, wegen mir – umgangssprachlich). Kann nachgestellt werden (des Wetters wegen). Singular-Nomen oft ohne -s (wegen Umbau geschlossen).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wegen des Schnees kam der Bus zu spät.",
+      "uebersetzung": {
+        "fa": "به خاطر برف اتوبوس دیر آمد.",
+        "en": "The bus was late because of the snow."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Das Geschäft ist wegen Umbau geschlossen.",
+      "uebersetzung": {
+        "fa": "مغازه به دلیل بازسازی بسته است.",
+        "en": "The shop is closed for renovation."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wegen des Sturms wurden die Flüge gestrichen.",
+      "uebersetzung": {
+        "fa": "به خاطر طوفان پروازها لغو شدند.",
+        "en": "The flights were cancelled due to the storm."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "wegen در گفتار گاهی با Dativ هم می‌آید ('wegen dem Wetter') — در نوشتار رسمی Genitiv",
+        "en": "In speech wegen sometimes takes the dative ('wegen dem Wetter') — in formal writing the genitive"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "aufgrund",
+      "uebersetzung": {
+        "fa": "به دلیلِ",
+        "en": "due to"
+      }
+    },
+    {
+      "wort": "infolge",
+      "uebersetzung": {
+        "fa": "در نتیجه‌ی",
+        "en": "as a result of"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "kasus": "genitiv",
+    "bedeutungen": [
+      {
+        "kategorie": "kausal",
+        "bedeutung": "ursächlich: aufgrund, infolge",
+        "beispiel": "Wegen der Hitze bleiben viele Leute zu Hause.",
+        "uebersetzung": {
+          "fa": "به خاطر گرما خیلی‌ها در خانه می‌مانند.",
+          "en": "Because of the heat, many people stay at home."
+        }
+      }
+    ],
+    "wechsel_beispielpaar": null,
+    "feste_verbindungen": [
+      {
+        "verbindung": "von … wegen",
+        "beispiel": "Von Amts wegen muss der Fall geprüft werden.",
+        "uebersetzung": {
+          "fa": "به حکم اداره پرونده باید بررسی شود.",
+          "en": "The case must be examined officially."
+        }
+      },
+      {
+        "verbindung": "von wegen! (umgangssprachlich)",
+        "beispiel": "Er ist pünktlich? Von wegen!",
+        "uebersetzung": {
+          "fa": "او وقت‌شناس است؟ ابداً!",
+          "en": "He is punctual? No way!"
+        }
+      }
+    ],
+    "verschmelzungen": [],
+    "kontrast": "wegen + Gen (Präposition) ↔ weil + Nebensatz (Konjunktion) ↔ deswegen (Adverb)",
+    "register": "neutral"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Grund",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دلیل",
+          "en": "reason"
+        },
+        "id_ref": "nomen_grund"
+      },
+      {
+        "wort": "die Ursache",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "علت",
+          "en": "cause"
+        },
+        "id_ref": "nomen_ursache"
+      },
+      {
+        "wort": "weil",
+        "wortart": "konjunktion",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "چون",
+          "en": "because"
+        },
+        "id_ref": "konjunktion_weil"
+      },
+      {
+        "wort": "deswegen",
+        "wortart": "adverb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "به همین دلیل",
+          "en": "that's why"
+        },
+        "id_ref": "adverb_deswegen"
+      },
+      {
+        "wort": "aufgrund",
+        "wortart": "praeposition",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "به دلیلِ",
+          "en": "due to"
+        },
+        "id_ref": "praeposition_aufgrund"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

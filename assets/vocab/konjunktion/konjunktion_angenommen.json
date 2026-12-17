@@ -1,0 +1,157 @@
+{
+  "schema": "3.0",
+  "id": "konjunktion_angenommen",
+  "wort": "angenommen",
+  "wortart": "konjunktion",
+  "uebersetzung": {
+    "fa": [
+      "به فرض اینکه",
+      "فرض کنیم که"
+    ],
+    "en": [
+      "assuming (that)",
+      "suppose (that)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "ˈanɡənɔmən",
+  "anmerkung": "Partizip von «annehmen» (= vermuten), als Konjunktion gebraucht: «angenommen, dass …» (Verb am Ende) oder ohne «dass» mit Hauptsatz (Angenommen, es regnet, …). Danach im Hauptsatz Inversion.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Angenommen, du gewinnst im Lotto – was machst du dann?",
+      "uebersetzung": {
+        "fa": "فرض کنیم در لاتاری برنده شوی – آن‌وقت چه کار می‌کنی؟",
+        "en": "Suppose you win the lottery – what will you do then?"
+      }
+    },
+    {
+      "niveau": "C1",
+      "satz": "Angenommen, dass die Zahlen stimmen, müssen wir unseren Plan ändern.",
+      "uebersetzung": {
+        "fa": "به فرض اینکه این ارقام درست باشند، باید برنامه‌مان را تغییر دهیم.",
+        "en": "Assuming the figures are correct, we have to change our plan."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Angenommen, wir finden keinen Parkplatz, müssen wir woanders parken.",
+      "uebersetzung": {
+        "fa": "به فرض اینکه جای پارک پیدا نکنیم باید جای دیگری پارک کنیم.",
+        "en": "Assuming we don't find parking, we'll have to park elsewhere."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "falls",
+      "uebersetzung": {
+        "fa": "در صورتی که",
+        "en": "in case"
+      }
+    },
+    {
+      "wort": "gesetzt den Fall",
+      "uebersetzung": {
+        "fa": "فرض کنیم",
+        "en": "suppose"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "Partizip von annehmen (فرض کردن)",
+    "en": "participle of annehmen (to assume)"
+  },
+  "details": {
+    "untertyp": "subordinierend",
+    "wortstellung": "position_0_normal",
+    "bedeutungskategorie": "konditional",
+    "zweiteilig": null,
+    "register": "neutral",
+    "alternativen": [
+      {
+        "wort": "angenommen, dass",
+        "wortstellung": "verb_am_ende",
+        "hinweis": "mit dass: Verb am Ende"
+      },
+      {
+        "wort": "falls",
+        "wortstellung": "verb_am_ende",
+        "hinweis": "einfacher, ohne Annahme-Ton"
+      }
+    ],
+    "beispielsatz_paar": {
+      "satz1": "Angenommen, es regnet, (dann) bleiben wir zu Hause.",
+      "satz2": "Falls es regnet, bleiben wir zu Hause."
+    }
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "falls",
+        "wortart": "konjunktion",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "در صورتی که",
+          "en": "in case"
+        },
+        "id_ref": "konjunktion_falls"
+      },
+      {
+        "wort": "wenn",
+        "wortart": "konjunktion",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "id_ref": "konjunktion_wenn"
+      },
+      {
+        "wort": "annehmen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فرض کردن",
+          "en": "to assume"
+        },
+        "homograph": "6",
+        "id_ref": "verb_annehmen_6"
+      },
+      {
+        "wort": "die Annahme",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "پذیرش",
+          "en": "acceptance"
+        },
+        "id_ref": "nomen_annahme"
+      },
+      {
+        "wort": "die Bedingung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شرط",
+          "en": "condition"
+        },
+        "id_ref": "nomen_bedingung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

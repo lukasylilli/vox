@@ -3108,6 +3108,7 @@
   {
     "id": 125,
     "connector": "zuerst",
+    "karte": "adverb_zuerst",
     "connector_type": "adverbial",
     "word_order_effect": "inversion",
     "semantic_role": "temporal",
@@ -3132,6 +3133,7 @@
   {
     "id": 126,
     "connector": "dazu",
+    "karte": "adverb_dazu",
     "connector_type": "adverbial",
     "word_order_effect": "inversion",
     "semantic_role": "additive",
@@ -3155,6 +3157,7 @@
   {
     "id": 127,
     "connector": "sowie",
+    "karte": "konjunktion_sowie",
     "connector_type": "adverbial",
     "word_order_effect": "no_change",
     "semantic_role": "additive",
@@ -3178,6 +3181,7 @@
   {
     "id": 128,
     "connector": "vorausgesetzt",
+    "karte": "konjunktion_vorausgesetzt",
     "connector_type": "adverbial",
     "word_order_effect": "inversion",
     "semantic_role": "conditional",
@@ -3201,6 +3205,7 @@
   {
     "id": 129,
     "connector": "angenommen",
+    "karte": "konjunktion_angenommen",
     "connector_type": "adverbial",
     "word_order_effect": "inversion",
     "semantic_role": "conditional",
@@ -3222,6 +3227,7 @@
   {
     "id": 130,
     "connector": "es sei denn dass",
+    "karte": "konjunktion_es_sei_denn_dass",
     "connector_type": "adverbial",
     "word_order_effect": "verb_end",
     "semantic_role": "conditional",
@@ -3245,6 +3251,7 @@
   {
     "id": 131,
     "connector": "aufgrund",
+    "karte": "praeposition_aufgrund",
     "connector_type": "praeposition",
     "word_order_effect": "no_change",
     "semantic_role": "causal",
@@ -3272,6 +3279,7 @@
   {
     "id": 132,
     "connector": "wegen",
+    "karte": "praeposition_wegen",
     "connector_type": "praeposition",
     "word_order_effect": "no_change",
     "semantic_role": "causal",
@@ -3297,6 +3305,7 @@
   {
     "id": 133,
     "connector": "trotz",
+    "karte": "praeposition_trotz",
     "connector_type": "praeposition",
     "word_order_effect": "no_change",
     "semantic_role": "concessive",
@@ -3322,6 +3331,7 @@
   {
     "id": 134,
     "connector": "dank",
+    "karte": "praeposition_dank",
     "connector_type": "praeposition",
     "word_order_effect": "no_change",
     "semantic_role": "causal",
@@ -3346,6 +3356,7 @@
   {
     "id": 135,
     "connector": "während",
+    "karte": "praeposition_waehrend",
     "connector_type": "praeposition",
     "word_order_effect": "no_change",
     "semantic_role": "temporal",
