@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-17 (deck ⑧ — اصلاح ردیف ۱۴۷، تأیید Lukas «اون حرف چینی رو اصلاح کن»)** — `example_fa` ردیف ۱۴۷ (innerhalb): «باید引جا به‌جا شویم» ⇐ «باید اسباب‌کشی کنیم»، همین در `weitere_beispiele` کارت `praeposition_innerhalb_2`. اثر انگشت قدیمی (`8a9d2cb4605d58a4`) با دست از `tool/daten/auswendig_baseline.json` برداشته شد (قاعده‌ی نگهبان)، بعد `--erweitern` (متن تازه + متن‌های تازه‌ی deckهای دیگر).
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۱۳)** — «ادامه بده». ۱۴ کارت حرف اضافه برای ردیف ۱۴۸–۱۵۷ (außerhalb، anstatt، statt، gemäß، zufolge، laut، nach ×4، außer ×2، ungeachtet، unweit)؛ ۱۵ ارجاع nach ⇐ `_2`؛ حرف خراب «引» در ردیف ۱۴۷ پیدا شد — اصلاحش نگهبان متن deck را قرمز کرد ⇒ برگردانده شد، منتظر تأیید Lukas؛ `karte` در ۱۰ ردیف؛ کتاب `konnektoren` ۱۴۳ ⇐ ۱۵۳. آرشیو ۳۰٬۶۲۷. بعدی: دور ۱۴ از ردیف ۱۵۸.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۱۲)** — «ادامه بده». ۱۵ کارت حرف اضافه برای ردیف ۱۳۶–۱۴۷ (angesichts ×2، infolge، mangels، mittels، mithilfe ×2، hinsichtlich، bezüglich، anhand، anlässlich، zwecks، seitens، innerhalb ×2)؛ کارت صفت bezüglich اصلاح شد؛ `karte` در ۱۲ ردیف؛ کتاب `konnektoren` ۱۳۱ ⇐ ۱۴۳. آرشیو ۳۰٬۶۱۳. بعدی: دور ۱۳ از ردیف ۱۴۸.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۱۱)** — «ادامه بده». ۱۷ کارت برای ردیف ۱۲۵–۱۳۵ (zuerst ×4، dazu ×3، vorausgesetzt، angenommen، es sei denn dass، و اولین حرف‌های اضافه: aufgrund، wegen ×3، trotz، dank، während)؛ sowie به کارت موجود؛ `karte` در ۱۱ ردیف؛ کتاب `konnektoren` ۱۲۰ ⇐ ۱۳۱. آرشیو ۳۰٬۵۹۸. بعدی: دور ۱۲ از ردیف ۱۳۶.
