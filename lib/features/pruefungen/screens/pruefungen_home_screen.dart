@@ -119,13 +119,6 @@ class PruefungenHomeScreen extends StatelessWidget {
 
   static const _topicQuizzes = [
     (
-      icon   : Icons.link_rounded,
-      color  : Color(0xFF0277BD),
-      titleDe: 'Konnektoren',
-      titleFa: 'topic_konnektoren_sub',
-      route  : AppRoutes.konnektorenQuiz,
-    ),
-    (
       icon   : Icons.grid_view_rounded,
       color  : Color(0xFF00838F),
       titleDe: 'Nomen-Verb-Verbindungen',
@@ -170,6 +163,11 @@ class PruefungenHomeScreen extends StatelessWidget {
       icon  : Icons.tune_rounded,
       color : Color(0xFF00695C),
       deckId: '${standardDeckPraefix}buch:modalverben',
+    ),
+    (
+      icon  : Icons.link_rounded,
+      color : Color(0xFF0277BD),
+      deckId: '${standardDeckPraefix}buch:konnektoren',
     ),
   ];
 }

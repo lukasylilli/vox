@@ -100,12 +100,14 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
   // ── Decks, in der Reihenfolge von Auswendiglernen ───────────────────────
   await wenn(SuchBereich.konnektoren, () async => [
         for (final k in await ref.watch(konnektorenProvider.future))
+          if (k.karte case final karte?)
           SuchEintrag(
             bereich: SuchBereich.konnektoren,
             titel: k.connector,
             fa: k.meaningFa,
             en: k.meaningEn,
-            route: AppRoutes.konnektorenDetail(k.id),
+            // Prinzip 9: die Deck-Zeile IST die Wortkarte (Deck ⑧, ۴ک).
+            route: AppRoutes.vokabularWort(karte),
             niveau: k.cefrLevel,
           ),
       ]);

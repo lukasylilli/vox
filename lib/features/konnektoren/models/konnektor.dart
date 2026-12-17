@@ -133,6 +133,7 @@ class Konnektor {
     required this.confusableWith,
     required this.note,
     this.noteEn = '',
+    this.karte,
   });
 
   final int    id;
@@ -147,6 +148,12 @@ class Konnektor {
   final List<int> confusableWith;
   final String  note;   // FA-Hinweis
   final String  noteEn; // EN-Hinweis (فاز L: nur EINE Sprache wird gezeigt)
+
+  /// Prompt-Karte der Deck-Bedeutung (Deck ⑧, Lukas 2026-12-16): diese
+  /// Karte zeigt die Deck-Liste; sie steht im Buch «Konnektoren»
+  /// (Wortschatz-Filter + Leitner). Mehrere Zeilen können dieselbe Karte
+  /// haben (die/das/den/dem … ⇒ pronomen_der).
+  final String? karte;
 
   factory Konnektor.fromJson(Map<String, dynamic> j) => Konnektor(
     id             : j['id'] as int,
@@ -168,6 +175,7 @@ class Konnektor {
     confusableWith : (j['confusable_with'] as List).cast<int>(),
     note           : (j['note'] as String?) ?? '',
     noteEn         : (j['note_en'] as String?) ?? '',
+    karte          : j['karte'] as String?,
   );
 
   /// Konnektor-Typ-Etikett: seit 2026-12-16 (Lukas) neutral — Blau/Rot/

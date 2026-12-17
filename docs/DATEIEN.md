@@ -755,19 +755,18 @@ screens/schreiben_home_screen.dart [x]  — stub "به زودی"  ⏭️ اول�
 #### lib/features/konnektoren/ [x]
 ```
 screens/
-  konnektoren_home_screen.dart  [x]  — DefaultTabController (4 tabs: نوع/سطح/نقش/ترتیب)
-                                        actions: quiz (نیاز به extra) ، grammar → /konnektoren/grammar
-                                        _GroupedListView<G> — generic grouped list
-                                        Section headers: _TypeHeader، _LevelHeader، _SemanticHeader، _WordOrderHeader
-                                        ⚠️ header Containers: از decoration:BoxDecoration(color:) استفاده کن — نه color: مستقیم
-                                        actions: grammar → /konnektoren/grammar، quiz
-  konnektoren_detail_screen.dart [x]  — جزئیات یک Konnektor
+  konnektoren_home_screen.dart  [x]  — (2026-12-17، deck ⑧ (ج)) جست‌وجو + فیلتر (Niveau/Art/Semantik) +
+                                        `DeckKartenListe` مثل Wortschatz: کارت `karte` هر ردیف (یکتا) + کارت‌های جمله
+                                        (deck «konnektoren»)، برچسب = نوع کانکتور؛ بالا: تمرین آزاد · گرامر ·
+                                        آزمون درس‌ها (`buch:konnektoren`) — route: /konnektoren
+  ~~konnektor_detail_screen.dart~~ و ~~konnektoren_quiz_screen.dart~~ و ~~widgets/highlighted_example_text.dart~~
+                                        حذف شد (2026-12-17، deck ⑧ (ج)، Prinzip 9): جزئیات = کارت کلمه (جست‌وجو ⇒ `karte`)،
+                                        آزمون = آزمون درس‌ها در Prüfungen
   konnektoren_grammar_screen.dart[x]  — توضیحات گرامری Konnektoren
-  konnektoren_quiz_screen.dart   [x]  — آزمون Konnektoren
 controllers/
   konnektoren_controller.dart    [x]  — konnektorenProvider (watchAll)، konnektorenRichProvider
 models/
-  konnektor.dart                 [x]  — Konnektor model
+  konnektor.dart                 [x]  — Konnektor model (+ `karte` = کارت معنی deck)
                                         enum ConnectorType { koordinierend, subordinierend, adverbial, ... }
                                         ConnectorTypeExt: labelDe، labelFa
                                         enum SemanticRole { kausal، konzessiv، temporal، ... }

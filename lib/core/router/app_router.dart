@@ -60,11 +60,8 @@ import '../../features/wortschatz/screens/wortschatz_list_screen.dart';
 import '../../features/wortschatz/screens/type_words_screen.dart';
 import '../../features/wortschatz/screens/word_detail_screen.dart';
 import '../../features/wortschatz/screens/wortschatz_home_screen.dart';
-import '../../features/konnektoren/models/konnektor_rich.dart';
-import '../../features/konnektoren/screens/konnektor_detail_screen.dart';
 import '../../features/konnektoren/screens/konnektoren_grammar_screen.dart';
 import '../../features/konnektoren/screens/konnektoren_home_screen.dart';
-import '../../features/konnektoren/screens/konnektoren_quiz_screen.dart';
 import '../../features/dativ_verben/screens/dativ_verben_list_screen.dart';
 import '../../features/dativ_verben/screens/dativ_grammar_screen.dart';
 import '../../features/konnektoren/controllers/konnektoren_controller.dart';
@@ -460,29 +457,8 @@ final appRouter = GoRouter(
           path   : 'grammar',
           builder: (ctx, _) => const KonnektorenGrammarScreen(),
         ),
-        GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final entries = state.extra as List<KonnektorRich>?;
-            if (entries != null && entries.isNotEmpty) {
-              return KonnektorenQuizScreen(richEntries: entries);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) => ref.watch(konnektorenRichProvider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (map) => KonnektorenQuizScreen(richEntries: map.values.toList()),
-              ),
-            );
-          },
-        ),
-        GoRoute(
-          path   : ':konnektorId',
-          builder: (ctx, state) {
-            final id = int.parse(state.pathParameters['konnektorId']!);
-            return KonnektorDetailScreen(konnektorId: id);
-          },
-        ),
+        // Lukas 2026-12-16 (Deck ⑧, ۴ک (ج)): altes Quiz und alte Detailseite
+        // ersetzt durch Wortkarte, freie Übung und Prüfung nach Lektionen.
       ],
     ),
 

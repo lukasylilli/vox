@@ -111,10 +111,7 @@ class AppRoutes {
 
   // Konnektoren
   static const konnektoren        = '/konnektoren';
-  static const konnektorenQuiz    = '/konnektoren/quiz';
   static const konnektorenGrammar = '/konnektoren/grammar';
-
-  static String konnektorenDetail(int id) => '/konnektoren/$id';
 
   // Dativ-Verben
   static const dativVerben        = '/dativ-verben';
