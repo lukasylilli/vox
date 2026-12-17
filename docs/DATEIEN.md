@@ -763,6 +763,7 @@ screens/
                                         حذف شد (2026-12-17، deck ⑧ (ج)، Prinzip 9): جزئیات = کارت کلمه (جست‌وجو ⇒ `karte`)،
                                         آزمون = آزمون درس‌ها در Prüfungen
   konnektoren_grammar_screen.dart[x]  — توضیحات گرامری Konnektoren
+                                        تمرین‌ها (2026-12-17، deck ⑧ (د)): `leitner/data/konnektor_fragen.dart`
 controllers/
   konnektoren_controller.dart    [x]  — konnektorenProvider (watchAll)، konnektorenRichProvider
 models/
