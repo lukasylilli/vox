@@ -1,0 +1,164 @@
+{
+  "schema": "3.0",
+  "id": "praeposition_entlang",
+  "wort": "entlang",
+  "homograph": null,
+  "wortart": "praeposition",
+  "uebersetzung": {
+    "fa": [
+      "در امتدادِ",
+      "در طولِ"
+    ],
+    "en": [
+      "along"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "ɛntˈlaŋ",
+  "anmerkung": "Nachgestellt mit Akkusativ (den Fluss entlang); vorangestellt mit Genitiv, seltener Dativ (entlang des Weges / dem Weg); schweizerisch nachgestellt mit Dativ (dem Wald entlang). Daneben Adverb: am Ufer entlang.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir gehen die Straße entlang.",
+      "uebersetzung": {
+        "fa": "در امتداد خیابان راه می‌رویم.",
+        "en": "We walk along the street."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Entlang des Ufers gibt es einen Radweg, den viele Familien am Wochenende benutzen.",
+      "uebersetzung": {
+        "fa": "در امتداد ساحل یک مسیر دوچرخه هست که خیلی از خانواده‌ها آخر هفته از آن استفاده می‌کنند.",
+        "en": "Along the shore there is a cycle path that many families use at the weekend."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie geht entlang des Flusses spazieren.",
+      "uebersetzung": {
+        "fa": "در طول رودخانه قدم می‌زند.",
+        "en": "She walks along the river."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "entlang می‌تواند قبل از اسم (+ Genitiv) یا بعد از اسم (+ Akkusativ) بیاید: 'den Fluss entlang'",
+        "en": "entlang can come before the noun (+ genitive) or after it (+ accusative): 'den Fluss entlang'"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "längs",
+      "uebersetzung": {
+        "fa": "در طولِ",
+        "en": "along"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ent- + lang (دراز)",
+    "en": "ent- + lang (long)"
+  },
+  "details": {
+    "kasus": "genitiv",
+    "bedeutungen": [
+      {
+        "kategorie": "lokal",
+        "bedeutung": "an etwas in der ganzen Länge hin",
+        "beispiel": "Entlang der Straße stehen alte Bäume.",
+        "uebersetzung": {
+          "fa": "در امتداد خیابان درخت‌های کهن ایستاده‌اند.",
+          "en": "Old trees stand along the street."
+        }
+      }
+    ],
+    "wechsel_beispielpaar": null,
+    "feste_verbindungen": [
+      {
+        "verbindung": "an … entlang",
+        "beispiel": "Wir fahren am Fluss entlang.",
+        "uebersetzung": {
+          "fa": "کنار رودخانه پیش می‌رویم.",
+          "en": "We drive along the river."
+        }
+      }
+    ],
+    "verschmelzungen": [],
+    "kontrast": "den Fluss entlang (Akk, nachgestellt) ↔ entlang des Flusses (Gen, vorangestellt)",
+    "register": "neutral"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "entlanggehen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "در امتداد (چیزی) راه رفتن، (مسیری را) پیمودن",
+          "en": "to walk along, to go along"
+        },
+        "id_ref": "verb_entlanggehen"
+      },
+      {
+        "wort": "der Fluss",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رودخانه",
+          "en": "river"
+        },
+        "id_ref": "nomen_fluss"
+      },
+      {
+        "wort": "das Ufer",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ساحل (رود، دریاچه)",
+          "en": "bank"
+        },
+        "id_ref": "nomen_ufer"
+      },
+      {
+        "wort": "der Strand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ساحل (شنی)",
+          "en": "beach"
+        },
+        "id_ref": "nomen_strand"
+      },
+      {
+        "wort": "der Wald",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جنگل",
+          "en": "forest"
+        },
+        "id_ref": "nomen_wald"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

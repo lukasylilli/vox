@@ -1,0 +1,165 @@
+{
+  "schema": "3.0",
+  "id": "praeposition_kraft",
+  "wort": "kraft",
+  "homograph": null,
+  "wortart": "praeposition",
+  "uebersetzung": {
+    "fa": [
+      "به موجبِ",
+      "به اعتبارِ"
+    ],
+    "en": [
+      "by virtue of",
+      "by authority of"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "kraft",
+  "anmerkung": "Papierdeutsch, mit Genitiv (kraft seines Amtes, kraft Gesetzes).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Kraft seines Amtes darf der Bürgermeister das entscheiden.",
+      "uebersetzung": {
+        "fa": "شهردار به موجب مقامش اجازه دارد این را تصمیم بگیرد.",
+        "en": "By virtue of his office, the mayor may decide this."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Kraft Gesetzes müssen alle Firmen ihre Mitarbeiter versichern, auch wenn sie nur kurz bleiben.",
+      "uebersetzung": {
+        "fa": "به موجب قانون، همه‌ی شرکت‌ها باید کارمندانشان را بیمه کنند، حتی اگر فقط مدت کوتاهی بمانند.",
+        "en": "By law, all companies must insure their employees, even if they only stay a short time."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Kraft des Gesetzes ist dies verboten.",
+      "uebersetzung": {
+        "fa": "به موجب قانون این ممنوع است.",
+        "en": "By virtue of the law, this is prohibited."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "فقط در متون حقوقی/رسمی",
+        "en": "Legal/formal texts only"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "aufgrund",
+      "uebersetzung": {
+        "fa": "به دلیلِ",
+        "en": "on the basis of"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "از Kraft (نیرو، اعتبار)",
+    "en": "from Kraft (power, force)"
+  },
+  "details": {
+    "kasus": "genitiv",
+    "bedeutungen": [
+      {
+        "kategorie": "kausal",
+        "bedeutung": "durch den Einfluss, das Gewicht, die Autorität [von]; aufgrund",
+        "beispiel": "Kraft meiner Vollmacht unterschreibe ich für ihn.",
+        "uebersetzung": {
+          "fa": "به اعتبار وکالت‌نامه‌ام به جای او امضا می‌کنم.",
+          "en": "By virtue of my power of attorney, I sign for him."
+        }
+      }
+    ],
+    "wechsel_beispielpaar": null,
+    "feste_verbindungen": [
+      {
+        "verbindung": "kraft seines Amtes",
+        "beispiel": "Der Richter handelte kraft seines Amtes.",
+        "uebersetzung": {
+          "fa": "قاضی به موجب مقامش عمل کرد.",
+          "en": "The judge acted by virtue of his office."
+        }
+      }
+    ],
+    "verschmelzungen": [],
+    "kontrast": "kraft + Gen (Präposition, klein) ↔ die Kraft (Nomen: نیرو)",
+    "register": "formell"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Gesetz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قانون",
+          "en": "law"
+        },
+        "id_ref": "nomen_gesetz"
+      },
+      {
+        "wort": "das Amt",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اداره",
+          "en": "office"
+        },
+        "id_ref": "nomen_amt"
+      },
+      {
+        "wort": "offiziell",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رسمی",
+          "en": "official"
+        },
+        "id_ref": "adjektiv_offiziell"
+      },
+      {
+        "wort": "aufgrund",
+        "wortart": "praeposition",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "به دلیلِ",
+          "en": "due to"
+        },
+        "id_ref": "praeposition_aufgrund"
+      },
+      {
+        "wort": "laut",
+        "wortart": "praeposition",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "به گفته‌ی",
+          "en": "according to"
+        },
+        "id_ref": "praeposition_laut"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
