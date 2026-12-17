@@ -2,7 +2,7 @@
 // PHASE: Übungen — eine Sammlung, vier Orte (Lukas 2026-12-17)
 // PURPOSE: Filterseite von Prüfungen::Übungen — wie die Filterseite von
 //          «Alle Wörter» (wortschatz_filter_screen.dart): alle Filter als
-//          Drawer untereinander (Niveau · Lektion · Thema · Übungsart), jeder
+//          Drawer untereinander (Niveau · Lektion · Thema · Grammatik · Übungsart), jeder
 //          Knopf mit seiner Zahl (0 ⇒ blass), unten «Alle löschen» und
 //          «N Übungen anzeigen». Jede Änderung gilt sofort.
 import 'package:flutter/material.dart';
@@ -13,11 +13,10 @@ import '../../../core/l10n/app_l10n.dart';
 import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/filter_accordion.dart';
 import '../../../core/widgets/vox_button.dart';
-import '../../leitner/data/uebung_fragen.dart' show uebungenNeu;
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../controllers/uebungen_controller.dart';
 import '../data/uebungen_katalog.dart';
-import 'uebungen_screen.dart' show uebungenBeschriftung;
+import 'uebungen_screen.dart' show uebungTextVon, uebungenBeschriftung;
 
 class UebungenFilterScreen extends ConsumerWidget {
   const UebungenFilterScreen({super.key, this.suche = ''});
@@ -29,6 +28,7 @@ class UebungenFilterScreen extends ConsumerWidget {
         UebungenBereich.niveau => 'Niveau',
         UebungenBereich.lektion => 'Lektion',
         UebungenBereich.thema => 'uebungen_filter_thema',
+        UebungenBereich.grammatik => 'uebungen_filter_grammatik',
         UebungenBereich.art => 'uebungen_filter_art',
       };
 
@@ -38,9 +38,11 @@ class UebungenFilterScreen extends ConsumerWidget {
     final byId = ref.watch(vokabIndexByIdProvider).valueOrNull ??
         const <String, Map<String, dynamic>>{};
     final themen = ref.watch(uebungenThemenProvider).valueOrNull ?? const [];
+    final gThemen =
+        ref.watch(uebungenGrammatikThemenProvider).valueOrNull ?? const [];
     final filter = ref.watch(uebungenFilterProvider);
     final notifier = ref.read(uebungenFilterProvider.notifier);
-    String wortVon(String id) => byId[id]?['wort'] as String? ?? id;
+    final textVon = uebungTextVon(byId, gThemen);
 
     List<String> werte(UebungenBereich b) => switch (b) {
           UebungenBereich.niveau => const ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
@@ -49,12 +51,13 @@ class UebungenFilterScreen extends ConsumerWidget {
                 '$i',
             ],
           UebungenBereich.thema => [for (final t in themen) t.id],
-          UebungenBereich.art => uebungenNeu,
+          UebungenBereich.grammatik => [for (final t in gThemen) t.id],
+          UebungenBereich.art => k?.arten ?? const [],
         };
 
     final gesamt = k == null
         ? null
-        : uebungenFiltern(k, filter, suche: suche, wortVon: wortVon).length;
+        : uebungenFiltern(k, filter, suche: suche, textVon: textVon).length;
 
     return Scaffold(
       appBar: AppBar(title: Text(AppL10n.t(context, 'filter_title'))),
@@ -67,7 +70,7 @@ class UebungenFilterScreen extends ConsumerWidget {
                 for (final b in UebungenBereich.values) ...[
                   Builder(builder: (context) {
                     final anzahl = uebungenAnzahlJeWert(k, filter, b,
-                        suche: suche, wortVon: wortVon);
+                        suche: suche, textVon: textVon);
                     return FilterAccordion(
                       key: ValueKey('uebungen_filter_${b.name}'),
                       label: titel(b),
@@ -79,7 +82,8 @@ class UebungenFilterScreen extends ConsumerWidget {
                         for (final w in werte(b))
                           FilterOption(
                             value: w,
-                            label: uebungenBeschriftung(context, b, w, themen),
+                            label: uebungenBeschriftung(
+                                context, b, w, themen, gThemen),
                             uebersetzen: false,
                             anzahl: anzahl[w] ?? 0,
                           ),

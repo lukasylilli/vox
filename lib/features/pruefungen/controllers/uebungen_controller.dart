@@ -6,6 +6,8 @@
 //          Grammatik setzt sie neu (nur das Thema, z. B. konnektoren).
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../grammatik/controllers/grammatik_lektion_controller.dart'
+    show grammatikAlleUebungenProvider, grammatikLektionenProvider;
 import '../../leitner/controllers/leitner_controller.dart'
     show standardDecksProvider;
 import '../../vokabular/controllers/vokabular_controller.dart';
@@ -14,16 +16,40 @@ import '../../wortschatz/controllers/wortschatz_filter_controller.dart'
 import '../data/uebungen_katalog.dart';
 
 /// Die Sammlung aller Übungen — dieselben Lektionen wie die Leitner-Decks
-/// «Übungen › Niveau › Lektion».
+/// «Übungen › Niveau › Lektion» — plus die Übungen der Grammatik-Lektionen
+/// (Stufe 2, 2026-12-17).
 final uebungenKatalogProvider = FutureProvider<UebungenKatalog>((ref) async {
   final std = await ref.watch(standardDecksProvider.future);
   final byId = await ref.watch(vokabIndexByIdProvider.future);
   final buecher = await ref.watch(voxBuecherProvider.future);
+  final lektionen = await ref.watch(grammatikLektionenProvider.future);
+  final grammatik = await ref.watch(grammatikAlleUebungenProvider.future);
   return uebungenKatalogBerechnen(
     std: std,
     byId: byId,
     buecher: [for (final b in buecher) (id: b.id, name: b.name, woerter: b.karten)],
+    grammatik: [
+      for (final u in grammatik.values)
+        if (lektionen[u.lektionSlug]?.levels.firstOrNull case final n?)
+          (
+            schluessel: u.schluessel,
+            lektion: u.lektionSlug,
+            art: u.art.name,
+            niveau: n.toLowerCase(),
+          ),
+    ],
   );
+});
+
+/// Grammatik-Lektionen mit Übungen (Filter «Grammatik»), mit Titel.
+final uebungenGrammatikThemenProvider =
+    FutureProvider<List<({String id, String name})>>((ref) async {
+  final k = await ref.watch(uebungenKatalogProvider.future);
+  final lektionen = await ref.watch(grammatikLektionenProvider.future);
+  return [
+    for (final slug in k.grammatikLektionen)
+      (id: slug, name: lektionen[slug]?.titleDe ?? slug),
+  ];
 });
 
 /// Buch-Themen in der Reihenfolge von buecher.json, mit Namen.
@@ -51,6 +77,9 @@ class UebungenFilterNotifier extends StateNotifier<UebungenFilter> {
 
   /// Link aus Auswendiglernen/Grammatik: nur dieses Thema.
   void nurThema(String thema) => state = UebungenFilter(themen: {thema});
+
+  /// Link aus einer Grammatik-Lektion: nur ihre Übungen.
+  void nurGrammatik(String slug) => state = UebungenFilter(grammatik: {slug});
 }
 
 final uebungenFilterProvider =

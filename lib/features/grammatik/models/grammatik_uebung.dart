@@ -29,6 +29,19 @@
 // in der Quelle nicht gibt.
 import 'package:flutter/foundation.dart';
 
+/// Fester Samen für [Random] aus einem Text (FNV-1a, 31 Bit) — auf jeder
+/// Plattform und in jeder Version gleich (anders als `String.hashCode`).
+/// Für die feste Form jeder Übung (Lukas 2026-12-17: «هر تمرین مثل کارت
+/// لایتنر، همیشه ثابت»): dieselben Optionen in derselben Reihenfolge.
+int festerSamen(String text) {
+  var h = 0x811c9dc5;
+  for (final c in text.codeUnits) {
+    h ^= c;
+    h = (h * 0x01000193) & 0xffffffff;
+  }
+  return h & 0x7fffffff;
+}
+
 /// Art einer Übung. Die ersten fünf sind die `type`-Werte der Quelle; die
 /// letzten drei gibt es nur bei Übungen aus Beispielsätzen (G7c).
 enum UebungsArt {

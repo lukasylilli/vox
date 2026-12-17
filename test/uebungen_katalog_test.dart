@@ -139,8 +139,63 @@ void main() {
     expect(z['b1'], greaterThan(0));
     // Suche im Wort.
     final s = uebungenFiltern(k, UebungenFilter.leer,
-        suche: 'v_b1_2', wortVon: (id) => id);
+        suche: 'v_b1_2', textVon: (e) => e.wortId);
     expect(s.map((e) => e.wortId).toSet(), {'v_b1_2'});
+  });
+
+  // Stufe 2 «alte Übungen ordnen» (Lukas 2026-12-17): Grammatik-Übungen in
+  // DERSELBEN Sammlung — je Niveau nach den Wort-Übungen, Lektion 0, eigener
+  // Filter «Grammatik», nicht im Leitner-Rang.
+  test('Grammatik-Übungen: Niveau, Reihenfolge, Filter', () {
+    final g = uebungenKatalogBerechnen(
+      std: std,
+      byId: byId,
+      buecher: buecher,
+      grammatik: const [
+        (schluessel: 'nebensatz/ex-1', lektion: 'nebensatz', art: 'multipleChoice', niveau: 'b1'),
+        (schluessel: 'nebensatz/bsp-1-matching', lektion: 'nebensatz', art: 'matching', niveau: 'b1'),
+        (schluessel: 'artikel/ex-1', lektion: 'artikel', art: 'fillBlank', niveau: 'a1'),
+        // doppelt ⇒ nur einmal; unbekanntes Niveau ⇒ weg
+        (schluessel: 'artikel/ex-1', lektion: 'artikel', art: 'fillBlank', niveau: 'a1'),
+        (schluessel: 'x/ex-1', lektion: 'x', art: 'fillBlank', niveau: 'z9'),
+      ],
+    );
+    final gr = g.eintraege.where((e) => e.istGrammatik).toList();
+    expect(gr.map((e) => e.grammatik).toList(),
+        ['artikel/ex-1', 'nebensatz/ex-1', 'nebensatz/bsp-1-matching']);
+    expect(gr.every((e) => e.lektion == 0 && e.wortId.isEmpty), isTrue);
+    expect(gr.first.uebung, 'g_fillBlank');
+    // A1-Grammatik nach allen A1-Wörtern, vor B1.
+    final iGa1 = g.eintraege.indexWhere((e) => e.grammatik == 'artikel/ex-1');
+    expect(g.eintraege.lastIndexWhere((e) => e.niveau == 'a1' && !e.istGrammatik),
+        lessThan(iGa1));
+    expect(g.eintraege.indexWhere((e) => e.niveau == 'b1'), greaterThan(iGa1));
+    // Wort-Einträge unverändert, Rang nur für Wörter.
+    expect(g.eintraege.where((e) => !e.istGrammatik).length, k.eintraege.length);
+    expect(g.rang(''), greaterThan(1000000));
+    expect(g.grammatikLektionen, ['artikel', 'nebensatz']);
+    expect(g.arten.take(k.arten.length), k.arten);
+    expect(g.arten.skip(k.arten.length), ['g_fillBlank', 'g_multipleChoice', 'g_matching']);
+    // Filter «Grammatik» (Link aus der Lektion) zeigt nur diese Lektion.
+    final neben = uebungenFiltern(
+        g, const UebungenFilter(grammatik: {'nebensatz'}));
+    expect(neben.map((e) => e.grammatik).toList(),
+        ['nebensatz/ex-1', 'nebensatz/bsp-1-matching']);
+    // Thema/Lektion schließen Grammatik aus; Niveau nicht.
+    expect(uebungenFiltern(g, const UebungenFilter(themen: {'verben'}))
+        .any((e) => e.istGrammatik), isFalse);
+    expect(uebungenFiltern(g, const UebungenFilter(lektionen: {'1'}))
+        .any((e) => e.istGrammatik), isFalse);
+    expect(uebungenFiltern(g, const UebungenFilter(niveaus: {'b1'}))
+        .where((e) => e.istGrammatik).length, 2);
+    final z = uebungenAnzahlJeWert(g, UebungenFilter.leer, UebungenBereich.grammatik);
+    expect(z, {'artikel': 1, 'nebensatz': 2});
+    expect(uebungenAnzahlJeWert(g, UebungenFilter.leer, UebungenBereich.lektion)
+        .containsKey('0'), isFalse);
+    // Suche im Titel der Lektion.
+    final s = uebungenFiltern(g, UebungenFilter.leer,
+        suche: 'neben', textVon: (e) => e.istGrammatik ? e.grammatikLektion : e.wortId);
+    expect(s.length, 2);
   });
 
   test('Feste Form: dieselbe Karte überall, nie vom Fach abhängig', () {

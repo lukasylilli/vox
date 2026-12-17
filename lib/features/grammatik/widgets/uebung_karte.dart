@@ -70,7 +70,7 @@ class _UebungKarteState extends State<UebungKarte> {
     // immer gleich (stabil über Neuaufbau und in Tests).
     // multipleChoice: Reihenfolge der Quelle (dort schon gemischt).
     if (_u.art == UebungsArt.fillBlank) {
-      o.shuffle(Random(_u.id.hashCode));
+      o.shuffle(Random(festerSamen(_u.schluessel)));
     }
     _optionen = o;
     _eingabe.addListener(() => setState(() {}));

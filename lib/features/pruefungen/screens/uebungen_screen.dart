@@ -11,7 +11,11 @@
 //          OHNE Fortschritt (Lukas: «جعبه ها فقط در خود لایتنر عوض میشن»),
 //          der Reihe nach; Falsches kommt in derselben Sitzung wieder.
 //          Auswendiglernen und Grammatik bauen KEINE eigene Seite: sie öffnen
-//          diese mit ?thema=… (AppRoutes.uebungenThema).
+//          diese mit ?thema=… (AppRoutes.uebungenThema) bzw. eine
+//          Grammatik-Lektion mit ?grammatik=<slug> (AppRoutes.uebungenGrammatik,
+//          Stufe 2 «alte Übungen ordnen», 2026-12-17). Grammatik-Übungen
+//          stehen in jedem Niveau nach den Wort-Übungen, Kopf «Niveau ·
+//          Grammatik», Zeile = Titel der Lektion + Übungsart.
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -23,17 +27,19 @@ import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/filter_chip_bar.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_search_field.dart';
-import '../../leitner/screens/uebung_sitzung_screen.dart'
-    show UebungSitzungScreen;
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../controllers/uebungen_controller.dart';
 import '../data/uebungen_katalog.dart';
+import 'uebungen_sitzung_screen.dart';
 
 class UebungenScreen extends ConsumerStatefulWidget {
-  const UebungenScreen({super.key, this.thema});
+  const UebungenScreen({super.key, this.thema, this.grammatik});
 
   /// Aus Auswendiglernen/Grammatik: nur dieses Thema (Buch-id).
   final String? thema;
+
+  /// Aus einer Grammatik-Lektion: nur ihre Übungen (slug).
+  final String? grammatik;
 
   @override
   ConsumerState<UebungenScreen> createState() => _UebungenScreenState();
@@ -49,10 +55,14 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
     _such.addListener(
         () => setState(() => _suche = _such.text.toLowerCase().trim()));
     final t = widget.thema;
+    final g = widget.grammatik;
     if (t != null && t.isNotEmpty) {
       // Nach dem ersten Bild: Provider dürfen im Aufbau nicht ändern.
       WidgetsBinding.instance.addPostFrameCallback(
           (_) => ref.read(uebungenFilterProvider.notifier).nurThema(t));
+    } else if (g != null && g.isNotEmpty) {
+      WidgetsBinding.instance.addPostFrameCallback(
+          (_) => ref.read(uebungenFilterProvider.notifier).nurGrammatik(g));
     }
   }
 
@@ -64,9 +74,7 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
 
   void _ueben(List<UebungEintrag> liste, int ab) {
     Navigator.of(context).push(MaterialPageRoute(
-      builder: (_) => UebungSitzungScreen.liste(eintraege: [
-        for (final e in liste.skip(ab)) (wortId: e.wortId, uebung: e.uebung),
-      ]),
+      builder: (_) => UebungenSitzungScreen(eintraege: liste.sublist(ab)),
     ));
   }
 
@@ -76,15 +84,17 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
     final byId = ref.watch(vokabIndexByIdProvider).valueOrNull ??
         const <String, Map<String, dynamic>>{};
     final themen = ref.watch(uebungenThemenProvider).valueOrNull ?? const [];
+    final gThemen =
+        ref.watch(uebungenGrammatikThemenProvider).valueOrNull ?? const [];
     final filter = ref.watch(uebungenFilterProvider);
     final notifier = ref.read(uebungenFilterProvider.notifier);
     final cs = Theme.of(context).colorScheme;
-    String wortVon(String id) => byId[id]?['wort'] as String? ?? id;
+    final textVon = uebungTextVon(byId, gThemen);
 
     final chips = <String, String>{
       for (final b in UebungenBereich.values)
         for (final w in filter.werte(b))
-          uebungenBeschriftung(context, b, w, themen): '${b.name}:$w',
+          uebungenBeschriftung(context, b, w, themen, gThemen): '${b.name}:$w',
     };
 
     return Scaffold(
@@ -144,7 +154,7 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
               error: (e, _) => Center(child: Text('$e')),
               data: (k) {
                 final liste = uebungenFiltern(k, filter,
-                    suche: _suche, wortVon: wortVon);
+                    suche: _suche, textVon: textVon);
                 if (liste.isEmpty) {
                   return Center(
                     child: Padding(
@@ -172,8 +182,10 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
                             children: [
                               if (neu) _Kopf(niveau: e.niveau, lektion: e.lektion),
                               _Zeile(
-                                key: ValueKey('uebung_${e.wortId}_${e.uebung}'),
-                                wort: wortVon(e.wortId),
+                                key: ValueKey(e.istGrammatik
+                                    ? 'uebung_g_${e.grammatik}'
+                                    : 'uebung_${e.wortId}_${e.uebung}'),
+                                wort: textVon(e),
                                 art: AppL10n.t(context, 'uebung_${e.uebung}'),
                                 onTap: () => _ueben(liste, i),
                               ),
@@ -208,13 +220,33 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
   }
 }
 
+/// Text einer Zeile (und der Suche): Wort der Karte bzw. Titel der
+/// Grammatik-Lektion.
+String Function(UebungEintrag) uebungTextVon(
+    Map<String, Map<String, dynamic>> byId,
+    List<({String id, String name})> grammatik) {
+  final titel = {for (final g in grammatik) g.id: g.name};
+  return (e) => e.istGrammatik
+      ? titel[e.grammatikLektion] ?? e.grammatikLektion
+      : byId[e.wortId]?['wort'] as String? ?? e.wortId;
+}
+
 /// Beschriftung eines Filterwerts (Knopf und Chip).
-String uebungenBeschriftung(BuildContext context, UebungenBereich b,
-        String wert, List<({String id, String name})> themen) =>
+String uebungenBeschriftung(
+        BuildContext context,
+        UebungenBereich b,
+        String wert,
+        List<({String id, String name})> themen,
+        [List<({String id, String name})> grammatik = const []]) =>
     switch (b) {
       UebungenBereich.niveau => wert.toUpperCase(),
       UebungenBereich.lektion => 'Lektion $wert',
       UebungenBereich.thema => themen
+              .where((t) => t.id == wert)
+              .map((t) => t.name)
+              .firstOrNull ??
+          wert,
+      UebungenBereich.grammatik => grammatik
               .where((t) => t.id == wert)
               .map((t) => t.name)
               .firstOrNull ??
@@ -231,7 +263,8 @@ class _Kopf extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
         child: Text(
-          '${niveau.toUpperCase()} · Lektion $lektion',
+          // lektion 0 = Grammatik-Übungen des Niveaus
+          '${niveau.toUpperCase()} · ${lektion > 0 ? 'Lektion $lektion' : 'Grammatik'}',
           textDirection: TextDirection.ltr,
           style: Theme.of(context).textTheme.titleSmall?.copyWith(
               fontWeight: FontWeight.w800,

@@ -19,7 +19,6 @@ import 'package:vox/core/l10n/app_l10n.dart';
 import 'package:vox/features/grammatik/controllers/grammatik_lektion_controller.dart';
 import 'package:vox/features/grammatik/models/grammatik_lektion.dart';
 import 'package:vox/features/grammatik/models/grammatik_uebung.dart';
-import 'package:vox/features/grammatik/screens/grammatik_uebung_screen.dart';
 import 'package:vox/features/grammatik/screens/grammatik_lektion_screen.dart';
 
 Map<String, dynamic> lies(String pfad) =>

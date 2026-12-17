@@ -12,8 +12,8 @@ import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_empty_state.dart';
-import 'grammatik_uebung_screen.dart';
 import '../controllers/grammatik_lektion_controller.dart';
+import '../models/beispiel_uebungen.dart';
 import '../models/grammatik_lektion.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/klick_wort_text.dart';
@@ -116,6 +116,12 @@ class _LektionView extends ConsumerWidget {
 
 // ─── G7a: Einstieg in die Übungen ────────────────────────────────────────────
 
+/// Zahl der Übungen einer Lektion: die der Quelle + je Beispielsatz eine
+/// feste (G7c, [BeispielUebungen.fest]) — genau die Übungen dieser Lektion in
+/// Prüfungen::Übungen.
+int uebungenProDurchgang(GrammatikLektion lek, int quellUebungen) =>
+    quellUebungen + BeispielUebungen.anzahl(lek);
+
 /// Knopf „Diese Lektion üben (n)" — nur, wenn die Lektion Übungen hat.
 class _UebungStart extends ConsumerWidget {
   const _UebungStart({required this.slug, required this.gross});
@@ -132,7 +138,9 @@ class _UebungStart extends ConsumerWidget {
         : uebungenProDurchgang(lek, quelle.length);
     if (n == 0) return const SizedBox.shrink();
     final label = AppL10n.tf(context, 'uebung_start', {'n': '$n'});
-    void los() => context.push(AppRoutes.grammatikLektionUebung(slug));
+    // Stufe 2 «alte Übungen ordnen» (Lukas 2026-12-17): keine eigene
+    // Übungsseite — dieselben Übungen in Prüfungen::Übungen, nur diese Lektion.
+    void los() => context.push(AppRoutes.uebungenGrammatik(slug));
     return Padding(
       padding: EdgeInsets.only(
           top: gross ? AppSizes.md : 0, bottom: AppSizes.md),

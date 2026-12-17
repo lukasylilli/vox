@@ -13,7 +13,6 @@ import '../../features/grammatik/screens/grammatik_home_screen.dart';
 import '../../features/grammatik/screens/grammatik_katalog_screen.dart';
 import '../../features/grammatik/screens/grammatik_lektion_screen.dart';
 import '../../features/grammatik/screens/grammatik_niveautest_screen.dart';
-import '../../features/grammatik/screens/grammatik_uebung_screen.dart';
 import '../../features/grammatik/screens/lesson_detail_screen.dart';
 import '../../features/grammatik/screens/level_lessons_screen.dart';
 import '../../features/leitner/screens/leitner_home_screen.dart';
@@ -243,11 +242,13 @@ final appRouter = GoRouter(
           builder: (ctx, state) => GrammatikLektionScreen(
               slug: state.pathParameters['slug']!),
           routes : [
-            // G7a: Übungen der Lektion
+            // G7a: Übungen der Lektion — seit Stufe 2 «alte Übungen
+            // ordnen» (Lukas 2026-12-17) keine eigene Seite mehr: dieselben
+            // Übungen in Prüfungen::Übungen (nur Link, Pfad für alte Links).
             GoRoute(
-              path   : 'uebung',
-              builder: (ctx, state) => GrammatikUebungScreen(
-                  slug: state.pathParameters['slug']!),
+              path    : 'uebung',
+              redirect: (ctx, state) => AppRoutes.uebungenGrammatik(
+                  state.pathParameters['slug']!),
             ),
           ],
         ),
@@ -395,8 +396,9 @@ final appRouter = GoRouter(
         // Prüfungen::Übungen (Lukas 2026-12-17) — vor ':type'.
         GoRoute(
           path   : 'uebungen',
-          builder: (ctx, state) =>
-              UebungenScreen(thema: state.uri.queryParameters['thema']),
+          builder: (ctx, state) => UebungenScreen(
+              thema    : state.uri.queryParameters['thema'],
+              grammatik: state.uri.queryParameters['grammatik']),
           routes : [
             GoRoute(
               path   : 'filter',

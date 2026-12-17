@@ -8,6 +8,7 @@ import 'dart:convert';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../models/beispiel_uebungen.dart';
 import '../models/grammatik_lektion.dart';
 import '../models/grammatik_niveautest.dart';
 import '../models/grammatik_uebung.dart';
@@ -93,6 +94,30 @@ final grammatikLektionUebungenProvider =
     FutureProvider.family<List<GrammatikUebung>, String>((ref, slug) async {
   final all = await ref.watch(grammatikUebungenProvider.future);
   return all[slug] ?? const [];
+});
+
+/// Stufe 2 «alte Übungen ordnen» (Lukas 2026-12-17): ALLE Übungen der
+/// Grammatik in fester Form und fester Reihenfolge — für die EINE Sammlung
+/// Prüfungen::Übungen (pruefungen/data/uebungen_katalog.dart). Lektionen in
+/// der Reihenfolge der Content-Dateien; je Lektion erst die Übungen der
+/// Quelle, dann die festen Übungen aus den Beispielsätzen
+/// ([BeispielUebungen.fest]). Schlüssel = [GrammatikUebung.schluessel].
+/// Übungen einer Lektion ohne Niveau fehlen.
+final grammatikAlleUebungenProvider =
+    FutureProvider<Map<String, GrammatikUebung>>((ref) async {
+  final lektionen = await ref.watch(grammatikLektionenProvider.future);
+  final quelle = await ref.watch(grammatikUebungenProvider.future);
+  final out = <String, GrammatikUebung>{};
+  for (final lek in lektionen.values) {
+    if (lek.levels.isEmpty) continue;
+    for (final u in [
+      ...?quelle[lek.slug],
+      ...BeispielUebungen.fest(lek),
+    ]) {
+      out.putIfAbsent(u.schluessel, () => u);
+    }
+  }
+  return out;
 });
 
 /// G7b: Einstellungen des Niveau-Tests (null ⇒ kein Test anbieten).

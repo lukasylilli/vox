@@ -49,7 +49,9 @@ class AppRoutes {
   /// G7b: kombinierter Niveau-Test (level = a1…c2).
   static String grammatikNiveauTest(String level) =>
       '/grammatik/quiz-niveau/${level.toLowerCase()}';
-  /// G7a: Übungen einer Lektion.
+  /// G7a: Übungen einer Lektion — seit Stufe 2 «alte Übungen ordnen»
+  /// (Lukas 2026-12-17) nur noch eine Weiterleitung nach
+  /// Prüfungen::Übungen ([uebungenGrammatik]); der Pfad bleibt für alte Links.
   static String grammatikLektionUebung(String slug) =>
       '/grammatik/lektion/$slug/uebung';
 
@@ -96,6 +98,9 @@ class AppRoutes {
   static const uebungenFilter = '/pruefungen/uebungen/filter';
   static String uebungenThema(String thema) =>
       '$uebungen?thema=${Uri.encodeQueryComponent(thema)}';
+  /// Übungen einer Grammatik-Lektion (Stufe 2, 2026-12-17).
+  static String uebungenGrammatik(String slug) =>
+      '$uebungen?grammatik=${Uri.encodeQueryComponent(slug)}';
 
   static const lektionenPfad = '/lektionen';
   static String lektionen(String buchDeckId) =>

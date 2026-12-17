@@ -26,7 +26,9 @@ import 'package:vox/features/grammatik/controllers/grammatik_lektion_controller.
 import 'package:vox/features/grammatik/models/beispiel_uebungen.dart';
 import 'package:vox/features/grammatik/models/grammatik_lektion.dart';
 import 'package:vox/features/grammatik/models/grammatik_uebung.dart';
-import 'package:vox/features/grammatik/screens/grammatik_uebung_screen.dart';
+import 'package:vox/features/pruefungen/data/uebungen_katalog.dart';
+import 'package:vox/features/pruefungen/screens/uebungen_sitzung_screen.dart';
+import 'package:vox/features/vokabular/controllers/vokabular_controller.dart';
 import 'package:vox/features/grammatik/widgets/uebung_karte.dart';
 import 'package:vox/features/grammatik/widgets/uebungs_sitzung.dart';
 
@@ -561,14 +563,35 @@ void main() {
       expect(zurueck, isFalse);
     });
 
-    testWidgets('Übungsseite einer Lektion baut auf (en/fa)', (tester) async {
+    // Stufe 2 «alte Übungen ordnen» (Lukas 2026-12-17): keine eigene
+    // Übungsseite der Lektion mehr — dieselben Übungen laufen in der Sitzung
+    // von Prüfungen::Übungen (auch gemischt mit Wort-Übungen).
+    testWidgets('Prüfungen::Übungen-Sitzung zeigt Grammatik-Übungen (en/fa)',
+        (tester) async {
+      final quelle = proLektion['konjugation-praesens']!;
+      final mc = quelle
+          .where((u) => u.art == UebungsArt.multipleChoice)
+          .take(2)
+          .toList();
+      expect(mc.length, 2);
+      final alle = {for (final u in quelle) u.schluessel: u};
+      final eintraege = <UebungEintrag>[
+        for (final u in mc)
+          (
+            wortId: '',
+            uebung: 'g_${u.art.name}',
+            niveau: 'a1',
+            lektion: 0,
+            grammatik: u.schluessel,
+          ),
+      ];
       for (final sprache in const ['en', 'fa']) {
         await tester.pumpWidget(app(
-          const GrammatikUebungScreen(slug: 'konjugation-praesens'),
+          UebungenSitzungScreen(eintraege: eintraege),
           sprache: sprache,
           overrides: [
-            grammatikLektionenProvider.overrideWith((ref) async => {}),
-            grammatikUebungenProvider.overrideWith((ref) async => proLektion),
+            grammatikAlleUebungenProvider.overrideWith((ref) async => alle),
+            vokabIndexByIdProvider.overrideWith((ref) async => {}),
           ],
         ));
         await tester.pump();
@@ -576,6 +599,60 @@ void main() {
         expect(tester.takeException(), isNull);
         expect(find.byType(UebungKarte), findsOneWidget, reason: sprache);
       }
+      // Ablauf (en): 1. falsch ⇒ kommt ans Ende wieder, zählt nicht.
+      // Hoher Bildschirm: Erklärung + «weiter» passen ohne Scrollen.
+      tester.view.physicalSize = const Size(1200, 3200);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      Future<void> waehle(GrammatikUebung u, {required bool richtig}) async {
+        final text = richtig
+            ? u.loesung
+            : u.optionen.firstWhere((o) => o != u.loesung);
+        await tester.tap(find
+            .descendant(
+                of: find.byType(OutlinedButton), matching: find.text(text))
+            .first);
+        await tester.pump();
+        await tester.tap(find.byKey(uebungWeiterKey));
+        await tester.pump();
+      }
+
+      await tester.pumpWidget(app(
+        UebungenSitzungScreen(eintraege: eintraege),
+        overrides: [
+          grammatikAlleUebungenProvider.overrideWith((ref) async => alle),
+          vokabIndexByIdProvider.overrideWith((ref) async => {}),
+        ],
+      ));
+      await tester.pump();
+      await tester.pump();
+      await waehle(mc[0], richtig: false);
+      await waehle(mc[1], richtig: true);
+      await waehle(mc[0], richtig: true); // wiedergekommen
+      expect(find.byKey(const ValueKey('uebungen_ergebnis')), findsOneWidget);
+      expect(find.text('1 / 2'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+
+    test('Beispiel-Übungen haben eine feste Form (Lukas 2026-12-17)', () {
+      for (final lek in lektionen) {
+        final a = BeispielUebungen.fest(lek);
+        final b = BeispielUebungen.fest(lek);
+        expect(a.map((u) => u.schluessel).toList(),
+            b.map((u) => u.schluessel).toList(), reason: lek.slug);
+        for (var i = 0; i < a.length; i++) {
+          expect(a[i].optionen, b[i].optionen, reason: a[i].schluessel);
+          expect(a[i].woerter, b[i].woerter, reason: a[i].schluessel);
+          expect(a[i].paare.map((p) => p.rechts).toList(),
+              b[i].paare.map((p) => p.rechts).toList(),
+              reason: a[i].schluessel);
+        }
+        expect(a.length, BeispielUebungen.anzahl(lek), reason: lek.slug);
+      }
+      // Samen auf jeder Plattform gleich (FNV-1a).
+      expect(festerSamen(''), 0x811c9dc5 & 0x7fffffff);
+      expect(festerSamen('a'), festerSamen('a'));
+      expect(festerSamen('a') == festerSamen('b'), isFalse);
     });
   });
 }

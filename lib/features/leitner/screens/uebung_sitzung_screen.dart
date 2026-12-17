@@ -33,22 +33,13 @@ import '../data/uebung_fragen.dart';
 class UebungSitzungScreen extends ConsumerStatefulWidget {
   const UebungSitzungScreen(
       {super.key, required this.uebung, this.deckId, this.frei = false})
-      : assert(!frei || deckId != null),
-        eintraege = null;
+      : assert(!frei || deckId != null);
 
-  /// Freie Übung einer festen Liste aus Prüfungen::Übungen (Lukas
-  /// 2026-12-17): genau diese Übungen in dieser Reihenfolge (Niveau,
-  /// Lektion), ohne Limit, OHNE Fortschritt.
-  const UebungSitzungScreen.liste({super.key, required this.eintraege})
-      : uebung = '',
-        deckId = null,
-        frei = true;
+  // Freie Übung einer festen Liste aus Prüfungen::Übungen (auch
+  // Grammatik-Übungen): pruefungen/screens/uebungen_sitzung_screen.dart.
 
   final String uebung;
   final String? deckId;
-
-  /// Feste Liste (Prüfungen::Übungen) — sonst null.
-  final List<({String wortId, String uebung})>? eintraege;
 
   /// Freie Übung (Auswendiglernen): ohne Limit, ohne Fortschritt.
   final bool frei;
@@ -80,23 +71,6 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
   Future<void> _laden() async {
     // Gesamtlimit (Lukas 2026-12-10): zählt, was heute in ALLEN Übungen
     // geübt wurde ⇒ alle Rechnungen frisch.
-    final liste = widget.eintraege;
-    if (liste != null) {
-      final byId = await ref.read(vokabIndexByIdProvider.future);
-      final fragen = <UebungFrage>[
-        for (final x in liste)
-          if (byId[x.wortId] case final e?)
-            ?uebungKarte(x.uebung, e, byId),
-      ];
-      if (mounted) {
-        setState(() {
-          _fragen = fragen;
-          _kartenZahl = fragen.length;
-          _geladen = true;
-        });
-      }
-      return;
-    }
     for (final u in uebungenNeu) {
       ref.invalidate(deckRechnerUebungProvider(u));
     }
@@ -157,9 +131,7 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final titel = widget.eintraege != null
-        ? AppL10n.t(context, 'uebungen_titel')
-        : AppL10n.t(context, 'uebung_${widget.uebung}');
+    final titel = AppL10n.t(context, 'uebung_${widget.uebung}');
     if (!_geladen) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }

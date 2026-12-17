@@ -105,7 +105,7 @@ class GrammarTopicScreen extends ConsumerWidget {
                   subtitle: titel.isEmpty ? null : Text(titel),
                   trailing: const Icon(Icons.chevron_right_rounded),
                   onTap: () =>
-                      context.push(AppRoutes.grammatikLektionUebung(slug)),
+                      context.push(AppRoutes.uebungenGrammatik(slug)),
                 ),
               );
             }

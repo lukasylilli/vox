@@ -49,6 +49,13 @@ abstract final class BeispielUebungen {
           if (_moeglich(lek.examples, i).arten.isNotEmpty) i,
       ].length;
 
+  /// Die FESTEN Übungen der Lektion (Lukas 2026-12-17: jede Übung hat wie
+  /// eine Leitner-Karte eine feste Form — nicht bei jedem Öffnen neu
+  /// gewürfelt): [erzeuge] mit einem Zufall, dessen Samen nur vom slug
+  /// abhängt ⇒ immer dieselbe Art, dieselben Optionen, dieselbe Reihenfolge.
+  static List<GrammatikUebung> fest(GrammatikLektion lek) =>
+      erzeuge(lek, Random(festerSamen(lek.slug)));
+
   /// Eine Übung je Beispielsatz, Art zufällig.
   static List<GrammatikUebung> erzeuge(GrammatikLektion lek, Random zufall) {
     final alle = lek.examples;
