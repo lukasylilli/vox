@@ -1,0 +1,193 @@
+{
+  "schema": "3.0",
+  "id": "pronomen_der",
+  "wort": "der",
+  "homograph": null,
+  "wortart": "pronomen",
+  "uebersetzung": {
+    "fa": [
+      "که",
+      "که … ـَش (مِلکی: dessen، deren)"
+    ],
+    "en": [
+      "who, which, that",
+      "whose"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "deːɐ̯",
+  "anmerkung": "Relativpronomen: Genus und Numerus wie das Bezugswort, Kasus nach seiner Rolle im Relativsatz; das Verb steht am Ende, vor dem Relativsatz ein Komma. dessen/deren ersetzen ein Genitivattribut (der Vater, dessen Sohn …). «deren», nicht «derer», vor dem Nomen. Der bestimmte Artikel «der» hat eine eigene Karte.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das ist der Mann, der neben uns wohnt.",
+      "uebersetzung": {
+        "fa": "این همان مردی است که کنار ما زندگی می‌کند.",
+        "en": "That's the man who lives next to us."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Kollegin, mit der ich jeden Tag arbeite, kommt aus Graz.",
+      "uebersetzung": {
+        "fa": "همکاری که هر روز با او کار می‌کنم اهل گراتس است.",
+        "en": "The colleague I work with every day is from Graz."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Mann, der dort steht, ist mein Lehrer.",
+      "uebersetzung": {
+        "fa": "مردی که آنجا ایستاده معلم من است.",
+        "en": "The man who is standing there is my teacher."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Die Frau, die singt, ist meine Mutter.",
+      "uebersetzung": {
+        "fa": "زنی که می‌خواند مادر من است.",
+        "en": "The woman who is singing is my mother."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Das Buch, das du liest, ist spannend.",
+      "uebersetzung": {
+        "fa": "کتابی که می‌خوانی هیجان‌انگیز است.",
+        "en": "The book that you're reading is exciting."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Der Hund, den ich streichle, ist süß.",
+      "uebersetzung": {
+        "fa": "سگی که نوازش می‌کنم بامزه است.",
+        "en": "The dog that I'm petting is cute."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Der Mann, dem ich helfe, ist alt.",
+      "uebersetzung": {
+        "fa": "مردی که به او کمک می‌کنم پیر است.",
+        "en": "The man to whom I'm helping is old."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Der Mann, dessen Auto kaputt ist, wartet.",
+      "uebersetzung": {
+        "fa": "مردی که ماشینش خراب شده منتظر است.",
+        "en": "The man whose car broke down is waiting."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Die Frau, deren Kinder spielen, ist nett.",
+      "uebersetzung": {
+        "fa": "زنی که بچه‌هایش بازی می‌کنند مهربان است.",
+        "en": "The woman whose children are playing is kind."
+      },
+      "quelle": "konnektoren"
+    },
+    {
+      "satz": "Die Kinder, denen wir helfen, sind glücklich.",
+      "uebersetzung": {
+        "fa": "کودکانی که به آنها کمک می‌کنیم خوشحال هستند.",
+        "en": "The children to whom we help are happy."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "welcher",
+      "uebersetzung": {
+        "fa": "که",
+        "en": "which, who"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "untertyp": "relativ",
+    "deklination": {
+      "nominativ": "m der · f die · n das · Pl. die",
+      "akkusativ": "m den · f die · n das · Pl. die",
+      "dativ": "m dem · f der · n dem · Pl. denen",
+      "genitiv": "m dessen · f deren · n dessen · Pl. deren"
+    },
+    "bezugsregel": "Bezieht sich auf ein Nomen im Hauptsatz; Genus/Numerus vom Bezugswort, Kasus aus dem Relativsatz (der Hund, den ich streichle). Genitiv dessen/deren steht vor einem Nomen ohne Artikel (die Frau, deren Kinder spielen).",
+    "position": "Am Anfang des Relativsatzes, direkt nach dem Bezugswort oder nach einer Präposition (mit dem, auf deren …); konjugiertes Verb am Ende.",
+    "verwechslungsgefahr": "Relativpronomen der ↔ Artikel der; Dativ Plural «denen» (nicht «den»), Genitiv «dessen/deren» (nicht «des/der»)."
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "welcher",
+        "wortart": "pronomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "که",
+          "en": "which, who"
+        },
+        "id_ref": "pronomen_welcher"
+      },
+      {
+        "wort": "wer",
+        "wortart": "pronomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "هر کس که",
+          "en": "whoever"
+        },
+        "id_ref": "pronomen_wer"
+      },
+      {
+        "wort": "was",
+        "wortart": "pronomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آنچه",
+          "en": "what, which"
+        },
+        "id_ref": "pronomen_was"
+      },
+      {
+        "wort": "wo",
+        "wortart": "adverb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جایی که",
+          "en": "where"
+        },
+        "homograph": "2",
+        "id_ref": "adverb_wo_2"
+      },
+      {
+        "wort": "dass",
+        "wortart": "konjunktion",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "که",
+          "en": "that"
+        },
+        "id_ref": "konjunktion_dass"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

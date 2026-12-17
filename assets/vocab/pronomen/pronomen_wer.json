@@ -1,0 +1,127 @@
+{
+  "schema": "3.0",
+  "id": "pronomen_wer",
+  "wort": "wer",
+  "homograph": null,
+  "wortart": "pronomen",
+  "uebersetzung": {
+    "fa": [
+      "هر کس که",
+      "کسی که"
+    ],
+    "en": [
+      "whoever",
+      "anyone who"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "veːɐ̯",
+  "anmerkung": "Relativpronomen für Personen ohne Bezugswort (freier Relativsatz); im Hauptsatz oft wiederaufgenommen durch der/dem/den (wem es nicht gefällt, der soll gehen). Formen: wer, wen, wem, wessen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wer Hunger hat, kann jetzt essen.",
+      "uebersetzung": {
+        "fa": "هر کس گرسنه است، می‌تواند حالا غذا بخورد.",
+        "en": "Anyone who's hungry can eat now."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Wer mit dieser Lösung nicht zufrieden ist, der soll einen besseren Vorschlag machen.",
+      "uebersetzung": {
+        "fa": "هر کس از این راه‌حل راضی نیست، پیشنهاد بهتری بدهد.",
+        "en": "Whoever isn't happy with this solution should make a better suggestion."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wer viel lernt, besteht die Prüfung.",
+      "uebersetzung": {
+        "fa": "کسی که زیاد می‌خواند امتحان را قبول می‌شود.",
+        "en": "Whoever studies a lot will pass the exam."
+      },
+      "quelle": "konnektoren"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "wer بدون اسم مرجع (freier Relativsatz)",
+        "en": "wer without an antecedent noun (free relative clause)"
+      },
+      "quelle": "konnektoren",
+      "muster": null
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "derjenige, der",
+      "uebersetzung": {
+        "fa": "کسی که",
+        "en": "the one who"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "untertyp": "relativ",
+    "deklination": {
+      "nominativ": "wer",
+      "akkusativ": "wen",
+      "dativ": "wem",
+      "genitiv": "wessen"
+    },
+    "bezugsregel": "Kein Bezugswort; meint eine nicht genannte Person (jeder, der …). Kasus nach der Rolle im Relativsatz.",
+    "position": "Meist am Satzanfang; danach Komma und Hauptsatz, oft mit der/dem/den am Anfang.",
+    "verwechslungsgefahr": "Relativ wer (هر کس که) ↔ Fragewort wer? (چه کسی؟)."
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der",
+        "wortart": "pronomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "کسی که",
+          "en": "the one who"
+        },
+        "homograph": "2",
+        "id_ref": "pronomen_der_2"
+      },
+      {
+        "wort": "was",
+        "wortart": "pronomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آنچه",
+          "en": "what, which"
+        },
+        "id_ref": "pronomen_was"
+      },
+      {
+        "wort": "der",
+        "wortart": "pronomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "که",
+          "en": "who, which, that"
+        },
+        "id_ref": "pronomen_der"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
