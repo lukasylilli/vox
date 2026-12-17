@@ -381,10 +381,13 @@ final deckRechnerUebungProvider =
     final l = woerter[z.deckId] ??= [];
     if (!istStandardDeck(z.deckId) || !l.contains(z.wortId)) l.add(z.wortId);
   }
-  if (uebung == uebungBedeutung) {
-    // «Übungen»-Decks üben nur Übungen, nie die Wortkarte (Lukas 2026-12-17).
-    for (final e in woerter.entries) {
-      if (istUebungenDeck(e.key)) e.value.clear();
+  // Strikte Trennung (Lukas 2026-12-17, Antwort «ب»): «Übungen»-Decks üben
+  // NUR Übungen, nie die Wortkarte; alle anderen Decks (Niveau, Bücher,
+  // eigene …) üben NUR die Wortkarte, nie Übungen. Übungen kommen im
+  // Leitner also nur aus «Übungen › Niveau › Lektion».
+  for (final e in woerter.entries) {
+    if (istUebungenDeck(e.key) == (uebung == uebungBedeutung)) {
+      e.value.clear();
     }
   }
   if (byId != null) {

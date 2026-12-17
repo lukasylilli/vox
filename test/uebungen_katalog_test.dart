@@ -11,12 +11,22 @@
 //     Zahl je Knopf mit den ÜBRIGEN Filtern;
 //   · an den ECHTEN Karten: jedes Auswendiglernen-Deck mit Übungen ist ein
 //     Thema; Konnektoren hat Übungen; jede Übung hat Niveau und Lektion;
+//   · strikte Trennung im Leitner (Lukas 2026-12-17, «ب»): Wort-Decks üben
+//     nur die Wortkarte, «Übungen»-Decks nur Übungen;
 //   · feste Form: uebungKarte ist überall gleich (gleiche Optionen, gleiche
 //     Reihenfolge) und nie vom Fach abhängig.
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:drift/native.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:vox/core/database/app_database.dart';
+import 'package:vox/core/database/dao/leitner_dao.dart';
+import 'package:vox/core/leitner/leitner_regeln.dart';
+import 'package:vox/features/leitner/controllers/leitner_controller.dart';
+import 'package:vox/features/vokabular/controllers/vokabular_controller.dart';
+import 'package:vox/features/wortschatz/controllers/word_controller.dart';
 import 'package:vox/features/leitner/data/standard_decks.dart';
 import 'package:vox/features/leitner/data/wort_reihenfolge.dart';
 import 'package:vox/features/vokabular/data/vokab_index.dart';
@@ -197,5 +207,34 @@ void main() {
     for (final e in ek.eintraege) {
       expect(e.lektion, greaterThan(0));
     }
+  });
+
+  test('Leitner: Wort-Decks nur Wortkarte, «Übungen»-Decks nur Übungen',
+      () async {
+    final db = AppDatabase.forTesting(NativeDatabase.memory());
+    addTearDown(db.close);
+    final dao = LeitnerDao(db);
+    final c = ProviderContainer(overrides: [
+      databaseProvider.overrideWithValue(db),
+      standardDecksProvider.overrideWith((ref) async => std),
+      vokabIndexByIdProvider.overrideWith((ref) async => byId),
+    ]);
+    addTearDown(c.dispose);
+    await c.read(standardDecksEinrichtenProvider.future);
+    await dao.deckEinstellen('std:niveau:b1', modus: deckModusWiederholen);
+    await dao.deckEinstellen('std:uebungen:b1', modus: deckModusWiederholen);
+    await Future<void>.delayed(const Duration(milliseconds: 50));
+
+    final karte = await c.read(deckRechnerProvider.future);
+    expect(karte.sitzung('std:niveau:b1'), isNotEmpty);
+    expect(karte.sitzung('std:uebungen:b1'), isEmpty,
+        reason: '«Übungen» bringt nie die Wortkarte');
+
+    final uebung =
+        await c.read(deckRechnerUebungProvider(uebungPraeposition).future);
+    expect(uebung.sitzung('std:niveau:b1'), isEmpty,
+        reason: 'Wort-Decks bringen keine Übungen');
+    expect(uebung.sitzung('std:uebungen:b1'),
+        unorderedEquals(['v_b1_0', 'v_b1_1', 'v_b1_2']));
   });
 }
