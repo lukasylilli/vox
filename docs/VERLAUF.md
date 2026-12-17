@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۱۰)** — «ادامه بده». ۲۰ کارت برای ردیف ۱۱۵–۱۲۴ (gleichwohl، immerhin ×4، nichtsdestotrotz، indessen ×2، zumindest ×2، jedenfalls ×2، freilich ×2، schließlich ×2، zuletzt ×4)؛ `karte` در ۱۰ ردیف؛ کتاب `konnektoren` ۱۱۱ ⇐ ۱۲۰. آرشیو ۳۰٬۵۸۱. بعدی: دور ۱۱ از ردیف ۱۲۵.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۹)** — «ادامه بده». ۱۶ کارت برای ردیف ۱۰۳–۱۱۴ (allerdings ×3، also ×3، darüber hinaus، des Weiteren، außerdem، zudem، ebenfalls، ebenso، ferner، somit، demzufolge، demnach)؛ `karte` در ۱۲ ردیف؛ کتاب `konnektoren` ۹۹ ⇐ ۱۱۱. آرشیو ۳۰٬۵۶۱. بعدی: دور ۱۰ از ردیف ۱۱۵.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۸)** — «ادامه بده». ۱۹ کارت برای ردیف ۹۶–۱۰۲ (dabei ×6، dadurch ×2، dafür ×5، nämlich ×2، vielmehr، beziehungsweise ×2، mithin)؛ `karte` در ۷ ردیف؛ کتاب `konnektoren` ۹۲ ⇐ ۹۹؛ ۳ ارجاع wortnetz اصلاح شد. آرشیو ۳۰٬۵۴۵. بعدی: دور ۹ از ردیف ۱۰۳.
 - **2026-12-17 (deck ⑧ Konnektoren — (الف) دور ۷)** — «ادامه بده». ۱۷ کارت برای ردیف ۸۴–۹۵ (vorher … sonst؛ dagegen ×4، sonst ×3، ansonsten ×2، hingegen به‌عنوان konjunktion)؛ `karte` در ۱۲ ردیف؛ کتاب `konnektoren` ۸۱ ⇐ ۹۲؛ ۲۰ ارجاع wortnetz اصلاح شد. آرشیو ۳۰٬۵۲۶. بعدی: دور ۸ از ردیف ۹۶.
