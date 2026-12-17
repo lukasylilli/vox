@@ -377,6 +377,15 @@ TEIL 0 — GLOBALE REGELN
     Ratschlag («Sie sollten …»), «nicht müssen» (= nicht nötig); über das
     Deck alle Personalpronomen. möchten: Vergangenheit mit «wollte».
     "kasus_rollen" wie oben.
+    SATZKARTE Deck ⑧ Konnektoren (Lukas 2026-12-16: «zwei Sätze je Zeile»):
+    id = "zusammenfassung_<Konnektor der Zeile>_konnektoren_<n>" (a–z0–9_,
+    «so dass» ⇒ so_dass; gleicher Konnektor in mehreren Zeilen ⇒ n läuft
+    weiter), "wort" = Konnektor der Zeile (zweiteilig mit «…»: «je … umso»),
+    "niveau" = cefr_level der Zeile, "details": { "deck": "konnektoren",
+    "karten": [Feld "karte" der Zeile], "satz" } — "kasus_rollen" hier
+    freiwillig (geübt wird der Satzbau). Genau 2 kurze Sätze je Zeile in
+    der Bedeutung der Zeile, der Konnektor (alle Teile) wörtlich im Satz,
+    richtige Wortstellung (Verb am Ende / Inversion / Position 0).
 30. KASUSKARTE (Entscheidung Lukas 2026-12-07, Deck ③): Ein Verb aus dem
     Deck «Dativ und Akkusativ Verben» bekommt
     "kasus_karte": { "typ": "dativ" | "akkusativ" | "dativ_akkusativ",

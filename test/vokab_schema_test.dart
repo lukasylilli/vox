@@ -454,4 +454,42 @@ void main() {
     final p = vokabPruefeKarte(k);
     expect(p.warnungen.where((w) => w.contains('Zielwort')), isEmpty);
   });
+
+  group('Satzkarte Deck ⑧ Konnektoren (2026-12-17)', () {
+    Map<String, dynamic> satz(String deck, {Map? rollen}) => {
+          'schema': '3.0',
+          'id': 'zusammenfassung_weil_konnektoren_1',
+          'wort': 'weil',
+          'wortart': 'zusammenfassung',
+          'uebersetzung': {
+            'fa': ['خانه می‌مانم، چون بیمارم.'],
+            'en': ["I'm staying at home because I'm ill."],
+          },
+          'niveau': 'A2',
+          'details': {
+            'deck': deck,
+            'karten': ['konjunktion_weil'],
+            'satz': 'Ich bleibe zu Hause, weil ich krank bin.',
+            'kasus_rollen': ?rollen,
+          },
+        };
+
+    test('ohne kasus_rollen gültig', () {
+      final p = vokabPruefeKarte(satz('konnektoren'));
+      expect(p.fehler, isEmpty);
+      expect(p.ok, isTrue);
+    });
+
+    test('andere Decks brauchen kasus_rollen weiterhin', () {
+      final p = vokabPruefeKarte(satz('modalverben'));
+      expect(p.fehler.join(), contains('kasus_rollen'));
+    });
+
+    test('falsche kasus_rollen bleiben auch bei Konnektoren ein Fehler', () {
+      final p = vokabPruefeKarte(satz('konnektoren', rollen: {
+        'dativ': ['niemand'],
+      }));
+      expect(p.fehler.join(), contains('kasus_rollen'));
+    });
+  });
 }

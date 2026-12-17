@@ -439,7 +439,10 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
         fehler.add('[$label] zusammenfassung: satz muss ein Text sein');
       } else {
         final r = d['kasus_rollen'];
-        if (r is! Map || r.isEmpty) {
+        // Deck ⑧ Konnektoren (Lukas 2026-12-16): geübt wird der Satzbau
+        // um den Konnektor, nicht der Kasus ⇒ kasus_rollen dort freiwillig.
+        if (r == null && d['deck'] == 'konnektoren') {
+        } else if (r is! Map || r.isEmpty) {
           fehler.add('[$label] zusammenfassung: Satzkarte braucht kasus_rollen');
         } else {
           r.forEach((k, teile) {
