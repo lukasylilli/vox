@@ -311,6 +311,8 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 | `nvv_quiz_screen.dart` | NVV home → quiz | Prüfungen → NVV quiz |
 | `praepositionen_quiz_screen.dart` | Präp home → quiz | Prüfungen → Präp quiz |
 
+**🗂️ تمرین‌ها — یک مجموعه، چهار جا (Lukas، 2026-12-17؛ ⛔ هنوز ساخته نشده):** همه‌ی تمرین‌ها یک جای اصلی دارند: صفحه‌ی **`Prüfungen::Übungen`** (ظاهر مثل Wortschatz: فهرست + فیلتر/مرتب‌سازی بر اساس سطح، درس، موضوع، نوع تمرین). سه جای دیگر صفحه‌ی تازه نمی‌سازند و فقط لینک می‌دهند: Grammatik (دکمه‌ی «تمرین» هر موضوع ⇒ `Prüfungen::Übungen::<موضوع>`، مثلاً Nebensatz) · Auswendiglernen (دکمه‌ی تمرین هر دک ⇒ `Prüfungen::Übungen::<دک>`، مثلاً Konnektoren) · Wortschatz::Leitner (همان تمرین‌ها با سطح/درس Prüfungen؛ قوانین مرور: تصمیم ۸ در `docs/zukunft/UEBUNGEN.md`). جزئیات: `docs/zukunft/UEBUNGEN.md` بخش «🗂️ قوانین Lukas (2026-12-17)».
+
 **نکته فنی**: quiz routes اکنون اگر `extra` null باشد، داده را خودشان از provider بارگذاری می‌کنند (Consumer loader در `app_router.dart`)
 
 ### اصل ۳: Content-Aware Filters (فیلتر متناسب با محتوا)
