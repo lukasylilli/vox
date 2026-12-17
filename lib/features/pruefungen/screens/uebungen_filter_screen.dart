@@ -14,6 +14,7 @@ import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/filter_accordion.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
+import '../controllers/feste_uebungen_controller.dart';
 import '../controllers/uebungen_controller.dart';
 import '../data/uebungen_katalog.dart';
 import 'uebungen_screen.dart' show uebungTextVon, uebungenBeschriftung;
@@ -42,7 +43,8 @@ class UebungenFilterScreen extends ConsumerWidget {
         ref.watch(uebungenGrammatikThemenProvider).valueOrNull ?? const [];
     final filter = ref.watch(uebungenFilterProvider);
     final notifier = ref.read(uebungenFilterProvider.notifier);
-    final textVon = uebungTextVon(byId, gThemen);
+    final fest = ref.watch(festeUebungenProvider).valueOrNull ?? const {};
+    final textVon = uebungTextVon(byId, gThemen, fest);
 
     List<String> werte(UebungenBereich b) => switch (b) {
           UebungenBereich.niveau => const ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],

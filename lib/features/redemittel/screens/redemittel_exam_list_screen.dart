@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/widgets/vox_search_field.dart';
 import '../../../core/widgets/vox_empty_state.dart';
@@ -24,13 +25,18 @@ class RedemittelExamListScreen extends ConsumerStatefulWidget {
     required this.title,
     required this.provider,
     required this.basePath,
+    required this.thema,
   });
+
+  /// Thema dieses Decks in Prüfungen::Übungen (feste Übungen, Lukas
+  /// 2026-12-17: das alte Quiz ist dort).
+  final String thema;
 
   final String title;
   final FutureProvider<List<RedemittelItem>> provider;
 
   /// Route prefix of this deck, e.g. '/redemittel-goethe-b2'.
-  /// Quiz route  = `$basePath/quiz`
+  /// Quiz route  = `$basePath/quiz` (nur Weiterleitung nach Prüfungen::Übungen)
   /// Detail route = `$basePath/{phraseId}`
   final String basePath;
 
@@ -115,17 +121,11 @@ class _RedemittelExamListScreenState
           ),
         ],
       ),
+      // Lukas 2026-12-17: Übungen nur noch in der EINEN Sammlung.
       floatingActionButton: VoxFab.extended(
-        icon     : Icons.quiz_rounded,
-        label    : AppL10n.t(context, 'quiz_of'),
-        onPressed: () {
-          allAsync.whenData((all) {
-            final items = _filter(all);
-            if (items.isNotEmpty) {
-              context.push('${widget.basePath}/quiz', extra: items);
-            }
-          });
-        },
+        icon     : Icons.fitness_center_rounded,
+        label    : AppL10n.t(context, 'uebungen_titel'),
+        onPressed: () => context.push(AppRoutes.uebungenThema(widget.thema)),
       ),
     );
   }
@@ -140,6 +140,7 @@ class _SectionGroup extends StatefulWidget {
     required this.phrases,
     required this.basePath,
   });
+
 
   final String               titleDe;
   final String               titleFa;

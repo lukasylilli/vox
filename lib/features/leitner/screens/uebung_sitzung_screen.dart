@@ -23,6 +23,11 @@ import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/vox_button.dart';
+import '../../grammatik/models/grammatik_uebung.dart' show GrammatikUebung;
+import '../../grammatik/widgets/uebung_karte.dart';
+import '../../grammatik/widgets/uebungs_sitzung.dart' show uebungWeiterKey;
+import '../../pruefungen/controllers/feste_uebungen_controller.dart'
+    show FesteUebung, festeUebungenProvider;
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../pruefungen/controllers/uebungen_controller.dart'
     show uebungenKatalogProvider;
@@ -86,11 +91,13 @@ class _UebungSitzungScreenState extends ConsumerState<UebungSitzungScreen> {
               k.wort,
           ];
     final byId = await ref.read(vokabIndexByIdProvider.future);
+    final fest = widget.uebung == uebungFest
+        ? await ref.read(festeUebungenProvider.future)
+        : const <String, FesteUebung>{};
     // Feste Übungskarte (Lukas 2026-12-17) — nie vom Fach abhängig.
     final fragen = <UebungFrage>[
       for (final id in ids)
-        if (byId[id] case final e?)
-          ?uebungKarte(widget.uebung, e, byId),
+        ?uebungKarteFuer(widget.uebung, id, byId, fest),
     ];
     if (mounted) {
       setState(() {
@@ -208,6 +215,9 @@ Future<List<({String uebung, UebungFrage frage})>> leitnerUebungFragenLaden(
         uebungenGesamtSitzungProvider((deckId: deckId, uebung: null)).future))
       if (gewaehlt.contains(k.uebung)) k,
   ];
+  final fest = gewaehlt.contains(uebungFest)
+      ? await ref.read(festeUebungenProvider.future)
+      : const <String, FesteUebung>{};
   final alle = <({String uebung, UebungFrage frage})>[];
   for (final u in uebungen) {
     final ids = [
@@ -216,9 +226,7 @@ Future<List<({String uebung, UebungFrage frage})>> leitnerUebungFragenLaden(
     ];
     if (ids.isEmpty) continue;
     for (final id in ids) {
-      final e = byId[id];
-      if (e == null) continue;
-      if (uebungKarte(u, e, byId) case final f?) {
+      if (uebungKarteFuer(u, id, byId, fest) case final f?) {
         alle.add((uebung: u, frage: f));
       }
     }
@@ -234,6 +242,18 @@ Future<List<({String uebung, UebungFrage frage})>> leitnerUebungFragenLaden(
     return r != 0 ? r : art[a.uebung]!.compareTo(art[b.uebung]!);
   });
   return alle;
+}
+
+/// Die Übungskarte zu [id] — Wortkarte (byId) oder feste Übung ([uebungFest],
+/// [fest]). null ⇒ passt nicht / unbekannt.
+UebungFrage? uebungKarteFuer(String uebung, String id,
+    Map<String, Map<String, dynamic>> byId, Map<String, FesteUebung> fest) {
+  if (uebung == uebungFest) {
+    final f = fest[id];
+    return f == null ? null : festeUebungFrage(id, f.uebung);
+  }
+  final e = byId[id];
+  return e == null ? null : uebungKarte(uebung, e, byId);
 }
 
 /// EINE Übungsfrage: Frage, Auswahl oder Eingabe (mit ä ö ü ß), danach
@@ -271,6 +291,34 @@ class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
   }
 
   bool _aufgedeckt = false;
+
+  /// Feste Übung (Grammatik, frühere Deck-Quiz — Lukas 2026-12-17): die
+  /// Ansicht der Grammatik-Übungen; nach «prüfen» richtig/falsch und
+  /// «weiter» — bewertet wie jede andere Übungsfrage.
+  bool? _festOk;
+  Widget _fest(BuildContext context, GrammatikUebung g) => ListView(
+        padding: const EdgeInsets.all(AppSizes.md),
+        children: [
+          UebungKarte(
+            key: ValueKey('fest_${g.schluessel}'),
+            uebung: g,
+            onGeprueft: (ok) => setState(() => _festOk = ok),
+          ),
+          if (_festOk case final ok?) ...[
+            const SizedBox(height: AppSizes.lg),
+            VoxButton.primary(
+              key: uebungWeiterKey,
+              label: AppL10n.t(context, 'next'),
+              expand: true,
+              onPressed: () {
+                if (_sendet) return;
+                _sendet = true;
+                widget.onFertig(ok);
+              },
+            ),
+          ],
+        ],
+      );
 
   /// Karte zum Aufdecken (Lukas 2026-12-17, «معنی برعکس»): vorne die
   /// Bedeutung, hinten der Konnektor; bewertet wird wie eine Leitner-Karte
@@ -348,6 +396,7 @@ class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
   Widget build(BuildContext context) {
     final f = widget.frage;
     if (f.aufdecken) return _aufdecken(context, f);
+    if (f.fest case final g?) return _fest(context, g);
     final theme = Theme.of(context);
     final fa = AppL10n.isFa(context);
     final beantwortet = _gewaehlt != null;

@@ -14,68 +14,59 @@
 //          Einteilung an beiden Orten nie auseinanderläuft.
 //          Thema = Buch-Deck (Auswendiglernen) der Karte, z. B. konnektoren.
 //
-//          Stufe 2 «alte Übungen ordnen» (2026-12-17): auch die Übungen der
-//          Grammatik-Lektionen gehören in DIESE Sammlung (Lukas: «هیچ تمرین
-//          جداگانه‌ای در هیچ جای اپ»). Eine Grammatik-Übung hat keine Karte:
-//          [UebungEintrag.grammatik] = ihr Schlüssel «<lektion>/<id>»
-//          (GrammatikUebung.schluessel), Niveau = erstes Niveau der Lektion,
-//          Lektion = 0 (die Lektionen zu 20 Wörtern gelten nur für Wörter),
-//          Filter «Grammatik» = Lektion (slug), Übungsart = `g_<art>`.
-//          In jedem Niveau stehen erst die Wort-Übungen, dann die
-//          Grammatik-Übungen (Lektionsreihenfolge der Grammatik).
-//          Grammatik-Übungen sind (noch) NICHT im Leitner — Frage an Lukas
-//          (PLAN.md), deshalb kommen sie nicht in [rang].
+//          Stufe 2 «alte Übungen ordnen» (2026-12-17): auch die FESTEN
+//          Übungen gehören in DIESE Sammlung (Lukas: «هیچ تمرین جداگانه‌ای در
+//          هیچ جای اپ») — die Übungen der Grammatik-Lektionen und die früheren
+//          Quiz der Decks NVV/Redemittel (feste_uebungen.dart). Eine feste
+//          Übung hat keine Wortkarte: [UebungEintrag.fest] = ihr Schlüssel
+//          «<quelle>/<id>», Lektion = 0 (die Lektionen zu 20 Wörtern gelten
+//          nur für Wort-Übungen), Übungsart = `g_<art>`. Grammatik: Filter
+//          «Grammatik» = Lektion (slug); Deck-Quiz: Filter «Thema» = Deck.
+//          In jedem Niveau: erst die Wort-Übungen, dann Grammatik, dann die
+//          Decks (Reihenfolge von festeGruppen). [rang] gilt für alles (die
+//          Reihenfolge im Leitner).
 //
 // ⚠️ Reines Dart (kein Flutter) — test/uebungen_katalog_test.dart.
 import '../../leitner/data/standard_decks.dart';
 import '../../leitner/data/uebung_fragen.dart';
+import 'feste_uebungen.dart';
 
 /// Eine Übung der Sammlung.
 typedef UebungEintrag = ({
   /// Karte der Wort-Übung ('' bei Grammatik-Übungen).
   String wortId,
 
-  /// Übungsart: eine aus [uebungenNeu] oder `g_<UebungsArt>` (Grammatik).
+  /// Übungsart: eine aus [uebungenNeu] oder `g_<UebungsArt>` (feste Übung).
   String uebung,
 
   /// a1 … c2
   String niveau,
 
-  /// ab 1, innerhalb des Niveaus; 0 = Grammatik-Übung (keine Wort-Lektion)
+  /// ab 1, innerhalb des Niveaus; 0 = feste Übung (keine Wort-Lektion)
   int lektion,
 
-  /// Grammatik-Übung: «<lektion-slug>/<id>» (GrammatikUebung.schluessel),
-  /// sonst ''.
-  String grammatik,
+  /// Feste Übung: «<quelle>/<id>» (GrammatikUebung.schluessel), sonst ''.
+  String fest,
+
+  /// Feste Übung: Gruppe aus [festeGruppen] (`grammatik`, Deck-id), sonst ''.
+  String gruppe,
+
+  /// Grammatik-Übung: Lektion (slug), sonst ''.
+  String unter,
 });
 
-/// Eine Grammatik-Übung als Eingabe für [uebungenKatalogBerechnen] — in der
-/// Reihenfolge der Grammatik-Lektionen.
-typedef GrammatikUebungEingabe = ({
-  /// GrammatikUebung.schluessel («<slug>/<id>»)
-  String schluessel,
-
-  /// Lektion (slug)
-  String lektion,
-
-  /// UebungsArt.name
-  String art,
-
-  /// a1 … c2 (erstes Niveau der Lektion)
-  String niveau,
-});
-
-/// Präfix der Übungsart einer Grammatik-Übung (`g_multipleChoice` …).
+/// Präfix der Übungsart einer festen Übung (`g_multipleChoice` …).
 const grammatikUebungPraefix = 'g_';
 
 extension UebungEintragX on UebungEintrag {
-  bool get istGrammatik => grammatik.isNotEmpty;
+  bool get istFest => fest.isNotEmpty;
+  bool get istGrammatik => gruppe == festeGruppeGrammatik;
 
-  /// Grammatik-Lektion (slug) — '' bei Wort-Übungen.
-  String get grammatikLektion {
-    final i = grammatik.indexOf('/');
-    return i < 0 ? grammatik : grammatik.substring(0, i);
-  }
+  /// Grammatik-Lektion (slug) — '' sonst.
+  String get grammatikLektion => istGrammatik ? unter : '';
+
+  /// Schlüssel für Leitner und Reihenfolge: Karte bzw. feste Übung.
+  String get schluessel => istFest ? fest : wortId;
 }
 
 /// Die Filterbereiche von Prüfungen::Übungen — in dieser Reihenfolge.
@@ -104,6 +95,16 @@ class UebungenKatalog {
   /// kommen immer der Reihe nach nach Niveau und Lektion (Lukas 2026-12-17).
   int rang(String wortId) => _rangJeWort[wortId] ?? 1 << 30;
 
+  /// Deck-Gruppen fester Übungen (Quiz) mit mindestens einer Übung — in der
+  /// Reihenfolge von [festeGruppen]; Thema = Deck.
+  List<String> get festeThemen {
+    final da = {
+      for (final e in eintraege)
+        if (e.istFest && !e.istGrammatik) e.gruppe,
+    };
+    return [for (final g in festeGruppen.keys) if (da.contains(g)) g];
+  }
+
   /// Grammatik-Lektionen mit mindestens einer Übung (Reihenfolge der
   /// Sammlung = Reihenfolge der Grammatik).
   List<String> get grammatikLektionen => [
@@ -122,15 +123,20 @@ class UebungenKatalog {
         if (da.contains(u)) u,
       ...{
         for (final e in eintraege)
-          if (e.istGrammatik) e.uebung,
+          if (e.istFest) e.uebung,
       },
     ];
   }
 
-  /// Alle Themen, die mindestens eine Übung haben (Reihenfolge der Bücher).
+  /// Alle Themen, die mindestens eine Übung haben: Bücher (Reihenfolge der
+  /// Bücher), dahinter die Decks fester Übungen, die kein Buch sind.
   List<String> themen(List<String> buchReihenfolge) {
-    final da = {for (final s in themenJeWort.values) ...s};
-    return [for (final b in buchReihenfolge) if (da.contains(b)) b];
+    final da = {for (final s in themenJeWort.values) ...s, ...festeThemen};
+    return [
+      for (final b in buchReihenfolge) if (da.contains(b)) b,
+      for (final g in festeThemen)
+        if (!buchReihenfolge.contains(g)) g,
+    ];
   }
 
   /// Höchste Lektionsnummer (in den gewählten Niveaus; leer = alle).
@@ -146,13 +152,13 @@ class UebungenKatalog {
 
 /// Rechnet die Sammlung aus den Standard-Decks ([std], Gruppe «Übungen»),
 /// dem Wortindex ([byId]), den Büchern ([buecher]; ids MIT Präfix `std:`
-/// entfernt: `konnektoren`) und den Grammatik-Übungen ([grammatik], in der
-/// Reihenfolge der Grammatik).
+/// entfernt: `konnektoren`) und den festen Übungen ([feste], in der
+/// Reihenfolge ihrer Quellen).
 UebungenKatalog uebungenKatalogBerechnen({
   required StandardDecks std,
   required Map<String, Map<String, dynamic>> byId,
   Iterable<StandardBuch> buecher = const [],
-  Iterable<GrammatikUebungEingabe> grammatik = const [],
+  Iterable<FesteUebungEingabe> feste = const [],
 }) {
   final woerter = <UebungEintrag>[];
   final rang = <String, int>{};
@@ -185,32 +191,45 @@ UebungenKatalog uebungenKatalogBerechnen({
             uebung: u,
             niveau: l.niveau,
             lektion: l.nummer,
-            grammatik: '',
+            fest: '',
+            gruppe: '',
+            unter: '',
           ));
         }
       }
     }
   }
-  // Je Niveau: erst die Wort-Übungen, dann die Grammatik-Übungen.
-  final grammatikJeNiveau = <String, List<UebungEintrag>>{};
+  // Je Niveau: erst die Wort-Übungen, dann die festen Übungen in der
+  // Reihenfolge der Gruppen (Grammatik, dann die Decks).
+  final festJe = <String, List<UebungEintrag>>{}; // '<niveau>|<gruppe>'
   final gesehen = <String>{};
-  for (final g in grammatik) {
-    if (!niveauOrdnung.containsKey(g.niveau) || !gesehen.add(g.schluessel)) {
+  for (final g in feste) {
+    if (!niveauOrdnung.containsKey(g.niveau) ||
+        !festeGruppen.containsKey(g.gruppe) ||
+        !gesehen.add(g.schluessel)) {
       continue;
     }
-    (grammatikJeNiveau[g.niveau] ??= []).add((
+    (festJe['${g.niveau}|${g.gruppe}'] ??= []).add((
       wortId: '',
       uebung: '$grammatikUebungPraefix${g.art}',
       niveau: g.niveau,
       lektion: 0,
-      grammatik: g.schluessel,
+      fest: g.schluessel,
+      gruppe: g.gruppe,
+      unter: g.gruppe == festeGruppeGrammatik ? g.unter : '',
     ));
   }
   final eintraege = <UebungEintrag>[];
   for (final n in niveauOrdnung.keys) {
-    eintraege
-      ..addAll(woerter.where((e) => e.niveau == n))
-      ..addAll(grammatikJeNiveau[n] ?? const []);
+    eintraege.addAll(woerter.where((e) => e.niveau == n));
+    for (final g in festeGruppen.keys) {
+      eintraege.addAll(festJe['$n|$g'] ?? const []);
+    }
+  }
+  // Reihenfolge im Leitner = Reihenfolge der Sammlung (Niveau zuerst).
+  rang.clear();
+  for (final e in eintraege) {
+    rang.putIfAbsent(e.schluessel, () => rang.length);
   }
   final themen = <String, Set<String>>{};
   for (final b in buecher) {
@@ -299,8 +318,12 @@ class UebungenFilter {
       return false;
     }
     if (ohne != UebungenBereich.thema && themen.isNotEmpty) {
-      final t = k.themenJeWort[e.wortId] ?? const <String>{};
-      if (!themen.any(t.contains)) return false;
+      if (e.istFest) {
+        if (e.istGrammatik || !themen.contains(e.gruppe)) return false;
+      } else {
+        final t = k.themenJeWort[e.wortId] ?? const <String>{};
+        if (!themen.any(t.contains)) return false;
+      }
     }
     if (ohne != UebungenBereich.grammatik &&
         grammatik.isNotEmpty &&
@@ -317,7 +340,9 @@ Iterable<String> uebungWerte(
     switch (b) {
       UebungenBereich.niveau => [e.niveau],
       UebungenBereich.lektion => [if (e.lektion > 0) '${e.lektion}'],
-      UebungenBereich.thema => k.themenJeWort[e.wortId] ?? const <String>{},
+      UebungenBereich.thema => e.istFest
+          ? [if (!e.istGrammatik) e.gruppe]
+          : k.themenJeWort[e.wortId] ?? const <String>{},
       UebungenBereich.grammatik => [if (e.istGrammatik) e.grammatikLektion],
       UebungenBereich.art => [e.uebung],
     };

@@ -116,10 +116,12 @@ class _NvvHomeScreenState extends ConsumerState<NvvHomeScreen> {
             tooltip : AppL10n.t(context, 'view_grammar'),
             onPressed: () => context.push(AppRoutes.nvvGrammar),
           ),
+          // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung.
           VoxIconButton(
-            icon: Icons.quiz_rounded,
-            tooltip  : AppL10n.t(context, 'start_quiz'),
-            onPressed: () => context.push(AppRoutes.nvvQuiz),
+            icon: Icons.fitness_center_rounded,
+            tooltip  : AppL10n.t(context, 'uebungen_titel'),
+            onPressed: () => context.push(
+                AppRoutes.uebungenThema('nomen_verb_verbindungen')),
           ),
         ],
       ),

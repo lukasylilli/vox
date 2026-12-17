@@ -69,6 +69,22 @@ abstract final class BeispielUebungen {
     return out;
   }
 
+  /// EINE Übung der Art [art] zu [b] (bedeutung · satzWahl · richtigFalsch ·
+  /// matching · wordOrder) — für die festen Übungen der Decks
+  /// (pruefungen/data/deck_uebungen.dart, Lukas 2026-12-17). [andere] =
+  /// Ablenker, untereinander und von [b] unterscheidbar ([unterscheidbar]);
+  /// [zufall] mit festem Samen ⇒ feste Form. Id «bsp-<index+1>-<art>».
+  static GrammatikUebung baue(String slug, int index, GrammatikExample b,
+          UebungsArt art, List<GrammatikExample> andere, Random zufall) =>
+      _baue(slug, index, b, art, andere, zufall);
+
+  /// Verwechslungsfrei: DE, FA und EN vorhanden und alle drei verschieden.
+  static bool unterscheidbar(GrammatikExample a, GrammatikExample b) =>
+      _unterscheidbar(a, b);
+
+  /// DE, FA und EN vorhanden.
+  static bool vollstaendig(GrammatikExample e) => _voll(e);
+
   /// Welche Arten für Beispiel [i] ohne Raten richtig sind, und mit welchen
   /// anderen Beispielen der Lektion es sich verwechslungsfrei mischen lässt.
   static ({List<UebungsArt> arten, List<GrammatikExample> andere}) _moeglich(

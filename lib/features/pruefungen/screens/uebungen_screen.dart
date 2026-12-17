@@ -28,7 +28,9 @@ import '../../../core/widgets/filter_chip_bar.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_search_field.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
+import '../controllers/feste_uebungen_controller.dart';
 import '../controllers/uebungen_controller.dart';
+import '../data/feste_uebungen.dart';
 import '../data/uebungen_katalog.dart';
 import 'uebungen_sitzung_screen.dart';
 
@@ -89,7 +91,8 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
     final filter = ref.watch(uebungenFilterProvider);
     final notifier = ref.read(uebungenFilterProvider.notifier);
     final cs = Theme.of(context).colorScheme;
-    final textVon = uebungTextVon(byId, gThemen);
+    final fest = ref.watch(festeUebungenProvider).valueOrNull ?? const {};
+    final textVon = uebungTextVon(byId, gThemen, fest);
 
     final chips = <String, String>{
       for (final b in UebungenBereich.values)
@@ -176,14 +179,20 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
                           final e = liste[i];
                           final neu = i == 0 ||
                               liste[i - 1].niveau != e.niveau ||
-                              liste[i - 1].lektion != e.lektion;
+                              liste[i - 1].lektion != e.lektion ||
+                              liste[i - 1].gruppe != e.gruppe;
                           return Column(
                             crossAxisAlignment: CrossAxisAlignment.stretch,
                             children: [
-                              if (neu) _Kopf(niveau: e.niveau, lektion: e.lektion),
+                              if (neu)
+                                _Kopf(
+                                    niveau: e.niveau,
+                                    teil: e.istFest
+                                        ? festeGruppen[e.gruppe] ?? e.gruppe
+                                        : 'Lektion ${e.lektion}'),
                               _Zeile(
-                                key: ValueKey(e.istGrammatik
-                                    ? 'uebung_g_${e.grammatik}'
+                                key: ValueKey(e.istFest
+                                    ? 'uebung_f_${e.fest}'
                                     : 'uebung_${e.wortId}_${e.uebung}'),
                                 wort: textVon(e),
                                 art: AppL10n.t(context, 'uebung_${e.uebung}'),
@@ -220,15 +229,18 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
   }
 }
 
-/// Text einer Zeile (und der Suche): Wort der Karte bzw. Titel der
-/// Grammatik-Lektion.
+/// Text einer Zeile (und der Suche): Wort der Karte · Titel der
+/// Grammatik-Lektion · Ausdruck/Satz einer Deck-Übung ([fest]).
 String Function(UebungEintrag) uebungTextVon(
     Map<String, Map<String, dynamic>> byId,
-    List<({String id, String name})> grammatik) {
+    List<({String id, String name})> grammatik,
+    [Map<String, FesteUebung> fest = const {}]) {
   final titel = {for (final g in grammatik) g.id: g.name};
-  return (e) => e.istGrammatik
-      ? titel[e.grammatikLektion] ?? e.grammatikLektion
-      : byId[e.wortId]?['wort'] as String? ?? e.wortId;
+  return (e) {
+    if (e.istGrammatik) return titel[e.grammatikLektion] ?? e.grammatikLektion;
+    if (e.istFest) return fest[e.fest]?.uebung.loesung ?? e.fest;
+    return byId[e.wortId]?['wort'] as String? ?? e.wortId;
+  };
 }
 
 /// Beschriftung eines Filterwerts (Knopf und Chip).
@@ -255,16 +267,17 @@ String uebungenBeschriftung(
     };
 
 class _Kopf extends StatelessWidget {
-  const _Kopf({required this.niveau, required this.lektion});
+  const _Kopf({required this.niveau, required this.teil});
   final String niveau;
-  final int lektion;
+
+  /// «Lektion 3» · «Grammatik» · Name des Decks (feste Übungen)
+  final String teil;
 
   @override
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
         child: Text(
-          // lektion 0 = Grammatik-Übungen des Niveaus
-          '${niveau.toUpperCase()} · ${lektion > 0 ? 'Lektion $lektion' : 'Grammatik'}',
+          '${niveau.toUpperCase()} · $teil',
           textDirection: TextDirection.ltr,
           style: Theme.of(context).textTheme.titleSmall?.copyWith(
               fontWeight: FontWeight.w800,

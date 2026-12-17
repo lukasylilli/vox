@@ -6,8 +6,8 @@
 //          Grammatik setzt sie neu (nur das Thema, z. B. konnektoren).
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../grammatik/controllers/grammatik_lektion_controller.dart'
-    show grammatikAlleUebungenProvider, grammatikLektionenProvider;
+import '../data/feste_uebungen.dart';
+import 'feste_uebungen_controller.dart';
 import '../../leitner/controllers/leitner_controller.dart'
     show standardDecksProvider;
 import '../../vokabular/controllers/vokabular_controller.dart';
@@ -16,28 +16,18 @@ import '../../wortschatz/controllers/wortschatz_filter_controller.dart'
 import '../data/uebungen_katalog.dart';
 
 /// Die Sammlung aller Übungen — dieselben Lektionen wie die Leitner-Decks
-/// «Übungen › Niveau › Lektion» — plus die Übungen der Grammatik-Lektionen
-/// (Stufe 2, 2026-12-17).
+/// «Übungen › Niveau › Lektion» — plus die festen Übungen (Grammatik und die
+/// früheren Quiz der Decks; Stufe 2, 2026-12-17).
 final uebungenKatalogProvider = FutureProvider<UebungenKatalog>((ref) async {
   final std = await ref.watch(standardDecksProvider.future);
   final byId = await ref.watch(vokabIndexByIdProvider.future);
   final buecher = await ref.watch(voxBuecherProvider.future);
-  final lektionen = await ref.watch(grammatikLektionenProvider.future);
-  final grammatik = await ref.watch(grammatikAlleUebungenProvider.future);
+  final feste = await ref.watch(festeUebungenProvider.future);
   return uebungenKatalogBerechnen(
     std: std,
     byId: byId,
     buecher: [for (final b in buecher) (id: b.id, name: b.name, woerter: b.karten)],
-    grammatik: [
-      for (final u in grammatik.values)
-        if (lektionen[u.lektionSlug]?.levels.firstOrNull case final n?)
-          (
-            schluessel: u.schluessel,
-            lektion: u.lektionSlug,
-            art: u.art.name,
-            niveau: n.toLowerCase(),
-          ),
-    ],
+    feste: [for (final f in feste.values) f.eingabe],
   );
 });
 
@@ -45,10 +35,14 @@ final uebungenKatalogProvider = FutureProvider<UebungenKatalog>((ref) async {
 final uebungenGrammatikThemenProvider =
     FutureProvider<List<({String id, String name})>>((ref) async {
   final k = await ref.watch(uebungenKatalogProvider.future);
-  final lektionen = await ref.watch(grammatikLektionenProvider.future);
+  final feste = await ref.watch(festeUebungenProvider.future);
+  final name = {
+    for (final f in feste.values)
+      if (f.eingabe.gruppe == festeGruppeGrammatik)
+        f.eingabe.unter: f.eingabe.unterName,
+  };
   return [
-    for (final slug in k.grammatikLektionen)
-      (id: slug, name: lektionen[slug]?.titleDe ?? slug),
+    for (final slug in k.grammatikLektionen) (id: slug, name: name[slug] ?? slug),
   ];
 });
 
@@ -57,7 +51,7 @@ final uebungenThemenProvider =
     FutureProvider<List<({String id, String name})>>((ref) async {
   final k = await ref.watch(uebungenKatalogProvider.future);
   final buecher = await ref.watch(voxBuecherProvider.future);
-  final name = {for (final b in buecher) b.id: b.name};
+  final name = {...festeGruppen, for (final b in buecher) b.id: b.name};
   return [
     for (final id in k.themen([for (final b in buecher) b.id]))
       (id: id, name: name[id] ?? id),

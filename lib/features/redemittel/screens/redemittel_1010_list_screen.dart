@@ -215,16 +215,12 @@ class _Redemittel1010ListScreenState
           ),
         ],
       ),
+      // Lukas 2026-12-17: Übungen nur noch in der EINEN Sammlung.
       floatingActionButton: VoxFab.extended(
-        icon     : Icons.quiz_rounded,
-        label    : AppL10n.t(context, 'quiz_of'),
-        onPressed: () {
-          filteredAsync.whenData((items) {
-            if (items.isNotEmpty) {
-              context.push(AppRoutes.redemittel1010Quiz, extra: items);
-            }
-          });
-        },
+        icon     : Icons.fitness_center_rounded,
+        label    : AppL10n.t(context, 'uebungen_titel'),
+        onPressed: () =>
+            context.push(AppRoutes.uebungenThema('redemittel_1010')),
       ),
     );
   }

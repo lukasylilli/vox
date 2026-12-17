@@ -26,6 +26,7 @@ import 'package:vox/features/grammatik/controllers/grammatik_lektion_controller.
 import 'package:vox/features/grammatik/models/beispiel_uebungen.dart';
 import 'package:vox/features/grammatik/models/grammatik_lektion.dart';
 import 'package:vox/features/grammatik/models/grammatik_uebung.dart';
+import 'package:vox/features/pruefungen/controllers/feste_uebungen_controller.dart';
 import 'package:vox/features/pruefungen/data/uebungen_katalog.dart';
 import 'package:vox/features/pruefungen/screens/uebungen_sitzung_screen.dart';
 import 'package:vox/features/vokabular/controllers/vokabular_controller.dart';
@@ -574,7 +575,21 @@ void main() {
           .take(2)
           .toList();
       expect(mc.length, 2);
-      final alle = {for (final u in quelle) u.schluessel: u};
+      final alle = <String, FesteUebung>{
+        for (final u in quelle)
+          u.schluessel: (
+            uebung: u,
+            eingabe: (
+              schluessel: u.schluessel,
+              gruppe: 'grammatik',
+              unter: u.lektionSlug,
+              unterName: '',
+              art: u.art.name,
+              niveau: 'a1',
+              einheit: u.lektionSlug,
+            ),
+          ),
+      };
       final eintraege = <UebungEintrag>[
         for (final u in mc)
           (
@@ -582,7 +597,9 @@ void main() {
             uebung: 'g_${u.art.name}',
             niveau: 'a1',
             lektion: 0,
-            grammatik: u.schluessel,
+            fest: u.schluessel,
+            gruppe: 'grammatik',
+            unter: u.lektionSlug,
           ),
       ];
       for (final sprache in const ['en', 'fa']) {
@@ -590,7 +607,7 @@ void main() {
           UebungenSitzungScreen(eintraege: eintraege),
           sprache: sprache,
           overrides: [
-            grammatikAlleUebungenProvider.overrideWith((ref) async => alle),
+            festeUebungenProvider.overrideWith((ref) async => alle),
             vokabIndexByIdProvider.overrideWith((ref) async => {}),
           ],
         ));
@@ -620,7 +637,7 @@ void main() {
       await tester.pumpWidget(app(
         UebungenSitzungScreen(eintraege: eintraege),
         overrides: [
-          grammatikAlleUebungenProvider.overrideWith((ref) async => alle),
+          festeUebungenProvider.overrideWith((ref) async => alle),
           vokabIndexByIdProvider.overrideWith((ref) async => {}),
         ],
       ));

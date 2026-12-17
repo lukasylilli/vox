@@ -42,6 +42,7 @@
 import '../../../core/models/word_model.dart' show WordType;
 import '../../vokabular/data/vokab_schema.dart' show vokabBerufe;
 import '../../wortschatz/data/altwort_karte.dart' show altwortTypZuWortart;
+import '../../pruefungen/data/feste_uebungen.dart';
 import '../../wortschatz/data/wortschatz_filter.dart'
     show wortschatzIstMehrdeutig, wortschatzPraefixGruppen, wortschatzPraefixWerte;
 
@@ -64,6 +65,7 @@ final _virtuell = RegExp(r'^std:[^:]+:[^:]+:[lt]\d+$');
 bool istStandardLektion(String id) => _virtuell.hasMatch(id);
 
 const _niveaus = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+
 
 /// Deutsche Namen der Berufe (wie in der Wortliste; Reihenfolge = vokabBerufe).
 const standardBerufNamen = {
@@ -165,6 +167,7 @@ StandardDecks standardDecksBerechnen({
   required Iterable<StandardBuch> buecher,
   Map<String, int> reihenfolge = const {},
   Set<String> mitUebung = const {},
+  Iterable<FesteUebungEingabe> feste = const [],
 }) {
   final woerter = <String, List<String>>{};
   void dazu(String deck, String wort) => (woerter[deck] ??= []).add(wort);
@@ -343,5 +346,76 @@ StandardDecks standardDecksBerechnen({
               : (l + 1) * lektionGroesse);
     }
   }
+  _festeDecks(feste, mitLektionen, lektionWoerter);
   return StandardDecks(mitLektionen, lektionWoerter, gruppen);
+}
+
+/// Feste Übungen (Grammatik, frühere Deck-Quiz — Lukas 2026-12-17) im
+/// Leitner, unter «Übungen»:
+///   Übungen › Grammatik › B1 › <Lektion>     (eine Grammatik-Lektion)
+///   Übungen › <Deck> › B1 › Lektion n        (20 Einträge des Decks)
+/// Gruppe und Niveau sind echte Decks (Notizbuch/Wiederholung wie jedes
+/// Standard-Deck), darunter virtuell. In diesen Decks liegen die Schlüssel
+/// der Übungen («<quelle>/<id>»), geübt mit der Übung `fest`.
+void _festeDecks(
+  Iterable<FesteUebungEingabe> feste,
+  List<StandardDeck> decks,
+  Map<String, List<String>> woerter,
+) {
+  final uebungen = '$standardDeckPraefix$standardUebungenSchluessel';
+  // Gruppe → Niveau → Unter-Deck (Schlüssel, Name) → Übungen
+  final baum = <String, Map<String, Map<String, (String, List<String>)>>>{};
+  final einheiten = <String, List<String>>{}; // '<gruppe>|<niveau>' → Einheiten
+  final gesehen = <String>{};
+  for (final f in feste) {
+    if (!festeGruppen.containsKey(f.gruppe) ||
+        !_niveaus.contains(f.niveau) ||
+        !gesehen.add(f.schluessel)) {
+      continue;
+    }
+    final String unter;
+    final String name;
+    if (f.gruppe == festeGruppeGrammatik) {
+      unter = f.unter;
+      name = f.unterName.isEmpty ? f.unter : f.unterName;
+    } else {
+      final l = einheiten['${f.gruppe}|${f.niveau}'] ??= [];
+      if (!l.contains(f.einheit)) l.add(f.einheit);
+      final n = (l.indexOf(f.einheit) ~/ lektionGroesse) + 1;
+      unter = 'l$n';
+      name = 'Lektion $n';
+    }
+    final u = (baum[f.gruppe] ??= {})[f.niveau] ??= {};
+    (u[unter] ??= (name, <String>[])).$2.add(f.schluessel);
+  }
+  if (baum.isEmpty) return;
+  if (!decks.any((d) => d.id == uebungen)) {
+    decks.add(const StandardDeck(
+        '$standardDeckPraefix$standardUebungenSchluessel', standardUebungenName,
+        ordnung: 1006));
+  }
+  var g = 0;
+  for (final gruppe in festeGruppen.keys) {
+    final niveaus = baum[gruppe];
+    if (niveaus == null) continue;
+    final gid = '$uebungen:$gruppe';
+    // Hinter den Niveaus der Wort-Übungen (A1 … C2 = 0 … 5).
+    decks.add(StandardDeck(gid, festeGruppen[gruppe]!,
+        eltern: uebungen, ordnung: 100 + g++));
+    var n = 0;
+    for (final niveau in _niveaus) {
+      final unterDecks = niveaus[niveau];
+      if (unterDecks == null) continue;
+      final nid = '$gid:$niveau';
+      decks.add(StandardDeck(nid, niveau.toUpperCase(),
+          eltern: gid, ordnung: n++));
+      var k = 0;
+      for (final e in unterDecks.entries) {
+        final id = '$nid:${e.key}';
+        decks.add(StandardDeck(id, e.value.$1,
+            eltern: nid, ordnung: k++, virtuell: true));
+        woerter[id] = e.value.$2;
+      }
+    }
+  }
 }

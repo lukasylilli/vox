@@ -96,6 +96,8 @@ class AppRoutes {
   // Auswendiglernen und Grammatik verlinken nur hierher (mit Thema).
   static const uebungen       = '/pruefungen/uebungen';
   static const uebungenFilter = '/pruefungen/uebungen/filter';
+  /// NVV in Prüfungen::Übungen (früher eigenes Quiz, Lukas 2026-12-17).
+  static String get uebungenNvv => uebungenThema('nomen_verb_verbindungen');
   static String uebungenThema(String thema) =>
       '$uebungen?thema=${Uri.encodeQueryComponent(thema)}';
   /// Übungen einer Grammatik-Lektion (Stufe 2, 2026-12-17).

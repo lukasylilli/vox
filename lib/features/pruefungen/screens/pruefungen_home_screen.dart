@@ -128,13 +128,14 @@ class PruefungenHomeScreen extends StatelessWidget {
     );
   }
 
-  static const _topicQuizzes = [
+  static final _topicQuizzes = [
     (
       icon   : Icons.grid_view_rounded,
       color  : Color(0xFF00838F),
       titleDe: 'Nomen-Verb-Verbindungen',
       titleFa: 'topic_nvv_sub',
-      route  : AppRoutes.nvvQuiz,
+      // Lukas 2026-12-17: das alte Quiz ist in Prüfungen::Übungen.
+      route  : AppRoutes.uebungenNvv,
     ),
   ];
 

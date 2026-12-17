@@ -31,6 +31,7 @@ import 'package:vox/features/leitner/data/standard_decks.dart';
 import 'package:vox/features/leitner/data/wort_reihenfolge.dart';
 import 'package:vox/features/vokabular/data/vokab_index.dart';
 import 'package:vox/features/leitner/data/uebung_fragen.dart';
+import 'package:vox/features/pruefungen/data/feste_uebungen.dart';
 import 'package:vox/features/pruefungen/data/uebungen_katalog.dart';
 
 Map<String, dynamic> _praep(String id, String niveau, String praep) => {
@@ -143,59 +144,122 @@ void main() {
     expect(s.map((e) => e.wortId).toSet(), {'v_b1_2'});
   });
 
-  // Stufe 2 «alte Übungen ordnen» (Lukas 2026-12-17): Grammatik-Übungen in
-  // DERSELBEN Sammlung — je Niveau nach den Wort-Übungen, Lektion 0, eigener
-  // Filter «Grammatik», nicht im Leitner-Rang.
-  test('Grammatik-Übungen: Niveau, Reihenfolge, Filter', () {
+  // Stufe 2 «alte Übungen ordnen» (Lukas 2026-12-17): feste Übungen
+  // (Grammatik + frühere Deck-Quiz) in DERSELBEN Sammlung — je Niveau nach
+  // den Wort-Übungen, Lektion 0; Grammatik mit eigenem Filter, Decks als
+  // Thema; im Leitner Decks «Übungen › Grammatik/Deck › Niveau › …».
+  FesteUebungEingabe fe(String schluessel, String gruppe, String art,
+          String niveau,
+          {String unter = '', String unterName = '', String einheit = ''}) =>
+      (
+        schluessel: schluessel,
+        gruppe: gruppe,
+        unter: unter,
+        unterName: unterName,
+        art: art,
+        niveau: niveau,
+        einheit: einheit.isEmpty ? unter : einheit,
+      );
+  final feste = [
+    fe('nebensatz/ex-1', 'grammatik', 'multipleChoice', 'b1',
+        unter: 'nebensatz', unterName: 'Nebensätze'),
+    fe('nebensatz/bsp-1-matching', 'grammatik', 'matching', 'b1',
+        unter: 'nebensatz', unterName: 'Nebensätze'),
+    fe('artikel/ex-1', 'grammatik', 'fillBlank', 'a1',
+        unter: 'artikel', unterName: 'Artikel'),
+    // doppelt ⇒ nur einmal; unbekanntes Niveau/Gruppe ⇒ weg
+    fe('artikel/ex-1', 'grammatik', 'fillBlank', 'a1', unter: 'artikel'),
+    fe('x/ex-1', 'grammatik', 'fillBlank', 'z9', unter: 'x'),
+    fe('y/ex-1', 'unbekannt', 'fillBlank', 'a1'),
+    // Deck: 25 Einträge B1 mit je 2 Übungen ⇒ Lektion 1 (20) + 2 (5)
+    for (var i = 1; i <= 25; i++) ...[
+      fe('redemittel_1010/bsp-$i-bedeutung', 'redemittel_1010', 'bedeutung',
+          'b1', einheit: '$i'),
+      fe('redemittel_1010/bsp-$i-satzWahl', 'redemittel_1010', 'satzWahl',
+          'b1', einheit: '$i'),
+    ],
+  ];
+
+  test('Feste Übungen: Niveau, Reihenfolge, Filter', () {
     final g = uebungenKatalogBerechnen(
-      std: std,
-      byId: byId,
-      buecher: buecher,
-      grammatik: const [
-        (schluessel: 'nebensatz/ex-1', lektion: 'nebensatz', art: 'multipleChoice', niveau: 'b1'),
-        (schluessel: 'nebensatz/bsp-1-matching', lektion: 'nebensatz', art: 'matching', niveau: 'b1'),
-        (schluessel: 'artikel/ex-1', lektion: 'artikel', art: 'fillBlank', niveau: 'a1'),
-        // doppelt ⇒ nur einmal; unbekanntes Niveau ⇒ weg
-        (schluessel: 'artikel/ex-1', lektion: 'artikel', art: 'fillBlank', niveau: 'a1'),
-        (schluessel: 'x/ex-1', lektion: 'x', art: 'fillBlank', niveau: 'z9'),
-      ],
-    );
+        std: std, byId: byId, buecher: buecher, feste: feste);
     final gr = g.eintraege.where((e) => e.istGrammatik).toList();
-    expect(gr.map((e) => e.grammatik).toList(),
+    expect(gr.map((e) => e.fest).toList(),
         ['artikel/ex-1', 'nebensatz/ex-1', 'nebensatz/bsp-1-matching']);
     expect(gr.every((e) => e.lektion == 0 && e.wortId.isEmpty), isTrue);
     expect(gr.first.uebung, 'g_fillBlank');
-    // A1-Grammatik nach allen A1-Wörtern, vor B1.
-    final iGa1 = g.eintraege.indexWhere((e) => e.grammatik == 'artikel/ex-1');
-    expect(g.eintraege.lastIndexWhere((e) => e.niveau == 'a1' && !e.istGrammatik),
+    final deck = g.eintraege.where((e) => e.istFest && !e.istGrammatik);
+    expect(deck.length, 50);
+    // A1-Grammatik nach allen A1-Wörtern, vor B1; in B1 Grammatik vor Deck.
+    final iGa1 = g.eintraege.indexWhere((e) => e.fest == 'artikel/ex-1');
+    expect(g.eintraege.lastIndexWhere((e) => e.niveau == 'a1' && !e.istFest),
         lessThan(iGa1));
     expect(g.eintraege.indexWhere((e) => e.niveau == 'b1'), greaterThan(iGa1));
-    // Wort-Einträge unverändert, Rang nur für Wörter.
-    expect(g.eintraege.where((e) => !e.istGrammatik).length, k.eintraege.length);
-    expect(g.rang(''), greaterThan(1000000));
+    expect(g.eintraege.indexWhere((e) => e.fest == 'nebensatz/ex-1'),
+        lessThan(g.eintraege.indexWhere((e) => e.gruppe == 'redemittel_1010')));
+    // Wort-Einträge unverändert; Rang für alles in Sammlungsreihenfolge.
+    expect(g.eintraege.where((e) => !e.istFest).length, k.eintraege.length);
+    expect(g.rang('artikel/ex-1'), lessThan(g.rang('v_b1_0')));
+    expect(g.rang('nebensatz/ex-1'), greaterThan(g.rang('v_b1_0')));
     expect(g.grammatikLektionen, ['artikel', 'nebensatz']);
+    expect(g.festeThemen, ['redemittel_1010']);
+    expect(g.themen(['verben']), ['verben', 'redemittel_1010']);
     expect(g.arten.take(k.arten.length), k.arten);
-    expect(g.arten.skip(k.arten.length), ['g_fillBlank', 'g_multipleChoice', 'g_matching']);
+    expect(g.arten.skip(k.arten.length),
+        ['g_fillBlank', 'g_multipleChoice', 'g_matching', 'g_bedeutung', 'g_satzWahl']);
     // Filter «Grammatik» (Link aus der Lektion) zeigt nur diese Lektion.
-    final neben = uebungenFiltern(
-        g, const UebungenFilter(grammatik: {'nebensatz'}));
-    expect(neben.map((e) => e.grammatik).toList(),
+    expect(
+        uebungenFiltern(g, const UebungenFilter(grammatik: {'nebensatz'}))
+            .map((e) => e.fest)
+            .toList(),
         ['nebensatz/ex-1', 'nebensatz/bsp-1-matching']);
-    // Thema/Lektion schließen Grammatik aus; Niveau nicht.
+    // Thema = Deck (Link aus dem Deck) zeigt nur dessen Übungen.
+    final redem = uebungenFiltern(
+        g, const UebungenFilter(themen: {'redemittel_1010'}));
+    expect(redem.length, 50);
+    expect(redem.every((e) => e.gruppe == 'redemittel_1010'), isTrue);
+    // Thema «verben» schließt Grammatik und Decks aus; Lektion auch.
     expect(uebungenFiltern(g, const UebungenFilter(themen: {'verben'}))
-        .any((e) => e.istGrammatik), isFalse);
+        .any((e) => e.istFest), isFalse);
     expect(uebungenFiltern(g, const UebungenFilter(lektionen: {'1'}))
-        .any((e) => e.istGrammatik), isFalse);
+        .any((e) => e.istFest), isFalse);
     expect(uebungenFiltern(g, const UebungenFilter(niveaus: {'b1'}))
-        .where((e) => e.istGrammatik).length, 2);
-    final z = uebungenAnzahlJeWert(g, UebungenFilter.leer, UebungenBereich.grammatik);
-    expect(z, {'artikel': 1, 'nebensatz': 2});
+        .where((e) => e.istFest).length, 52);
+    expect(uebungenAnzahlJeWert(g, UebungenFilter.leer, UebungenBereich.grammatik),
+        {'artikel': 1, 'nebensatz': 2});
+    expect(uebungenAnzahlJeWert(g, UebungenFilter.leer, UebungenBereich.thema)
+        ['redemittel_1010'], 50);
     expect(uebungenAnzahlJeWert(g, UebungenFilter.leer, UebungenBereich.lektion)
         .containsKey('0'), isFalse);
-    // Suche im Titel der Lektion.
-    final s = uebungenFiltern(g, UebungenFilter.leer,
-        suche: 'neben', textVon: (e) => e.istGrammatik ? e.grammatikLektion : e.wortId);
-    expect(s.length, 2);
+  });
+
+  test('Leitner: Decks «Übungen › Grammatik/Deck › Niveau › …»', () {
+    final s2 = standardDecksBerechnen(
+      karten: karten,
+      altWoerter: const [],
+      buecher: const [],
+      mitUebung: mitUebung,
+      feste: feste,
+    );
+    final d = {for (final x in s2.decks) x.id: x};
+    expect(d['std:uebungen:grammatik']!.eltern, 'std:uebungen');
+    expect(d['std:uebungen:grammatik']!.name, 'Grammatik');
+    expect(d['std:uebungen:grammatik:b1']!.virtuell, isFalse);
+    expect(d['std:uebungen:grammatik:b1:nebensatz']!.name, 'Nebensätze');
+    expect(d['std:uebungen:grammatik:b1:nebensatz']!.virtuell, isTrue);
+    expect(s2.woerter['std:uebungen:grammatik:b1:nebensatz'],
+        ['nebensatz/ex-1', 'nebensatz/bsp-1-matching']);
+    expect(s2.woerter['std:uebungen:grammatik:a1:artikel'], ['artikel/ex-1']);
+    expect(d['std:uebungen:redemittel_1010']!.name, '1010 Redemittel');
+    expect(s2.woerter['std:uebungen:redemittel_1010:b1:l1']!.length, 40);
+    expect(s2.woerter['std:uebungen:redemittel_1010:b1:l2']!.length, 10);
+    expect(d['std:uebungen:redemittel_1010:b1:l2']!.name, 'Lektion 2');
+    expect(istUebungenDeck('std:uebungen:grammatik:b1:nebensatz'), isTrue);
+    // Wort-Übungen unverändert; der Katalog liest weiter nur ihre Lektionen.
+    expect(s2.woerter['std:uebungen:a1:l1'], std.woerter['std:uebungen:a1:l1']);
+    final g = uebungenKatalogBerechnen(std: s2, byId: byId, feste: feste);
+    expect(g.eintraege.where((e) => !e.istFest).length, k.eintraege.length);
+    expect(d.containsKey('std:uebungen:y'), isFalse);
   });
 
   test('Feste Form: dieselbe Karte überall, nie vom Fach abhängig', () {

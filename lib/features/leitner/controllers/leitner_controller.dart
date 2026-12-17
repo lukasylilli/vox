@@ -27,6 +27,8 @@ import '../../wortschatz/controllers/wortschatz_filter_controller.dart'
     show alleWortBuecherProvider, voxBuecherProvider;
 import '../data/standard_decks.dart';
 import '../data/wort_reihenfolge.dart';
+import '../../pruefungen/controllers/feste_uebungen_controller.dart'
+    show festeUebungenProvider;
 
 export '../data/standard_decks.dart'
     show StandardDeck, istStandardDeck, istStandardLektion;
@@ -287,8 +289,12 @@ final standardDecksProvider = FutureProvider<StandardDecks>((ref) async {
     for (final w in woerter) w.id: LeitnerStand.eigenesWort(w.german, w.wordType),
   };
   final altBuchId = {for (final b in altBuecher) b.name: b.id};
+  // Feste Übungen (Grammatik, frühere Deck-Quiz) unter «Übungen» (Lukas
+  // 2026-12-17: «Übungen › Grammatik › B1 › Nebensätze»).
+  final feste = await ref.watch(festeUebungenProvider.future);
   return standardDecksBerechnen(
     reihenfolge: reihenfolge,
+    feste: [for (final f in feste.values) f.eingabe],
     // «Übungen › Niveau › Lektion» (Lukas 2026-12-17).
     mitUebung: {
       for (final k in karten)
@@ -365,9 +371,14 @@ final deckRechnerUebungProvider =
   final zuordnung = await ref.watch(deckZuordnungenProvider.future);
   final fortschritt =
       await ref.watch(leitnerFortschrittProvider(uebung).future);
-  final byId = uebung == uebungBedeutung
+  final byId = uebung == uebungBedeutung || uebung == uebungFest
       ? null
       : await ref.watch(vokabIndexByIdProvider.future);
+  // Feste Übungen (Grammatik, frühere Deck-Quiz): die «Karten» sind ihre
+  // Schlüssel (Lukas 2026-12-17).
+  final fest = uebung == uebungFest
+      ? await ref.watch(festeUebungenProvider.future)
+      : null;
   // Standard-Decks: Wörter aus den Daten, dazu was der Nutzer von Hand
   // hineingelegt hat. Fehlen die Daten noch (lädt), zählen nur die Zeilen.
   final std = decks.any((d) => istStandardDeck(d.id))
@@ -395,6 +406,11 @@ final deckRechnerUebungProvider =
       l.retainWhere((w) => uebungPasst(uebung, byId[w], byId));
     }
   }
+  if (fest != null) {
+    for (final l in woerter.values) {
+      l.retainWhere(fest.containsKey);
+    }
+  }
   final modi = LeitnerDao.modi(decks);
   return DeckRechner(
     decks: [
@@ -414,9 +430,9 @@ final deckRechnerUebungProvider =
             // und die Niveaus A1…C2 (Lukas 2026-11-22).
             nacheinander: istStandardLektion(d.id) ||
                 d.elternId == '${standardDeckPraefix}niveau' ||
-                // «Übungen»: immer der Reihe nach, A1 … C2 (Lukas 2026-12-17).
-                d.elternId ==
-                    '$standardDeckPraefix$standardUebungenSchluessel'),
+                // «Übungen» (auch Grammatik/Decks darunter): immer der Reihe
+                // nach, A1 … C2 (Lukas 2026-12-17).
+                istUebungenDeck(d.id)),
     ],
     woerterJeDeck: woerter,
     fortschritt: fortschritt,

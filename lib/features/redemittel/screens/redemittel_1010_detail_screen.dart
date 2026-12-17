@@ -75,11 +75,12 @@ class _DetailView extends StatelessWidget {
         title: DeutschText(phrase.sectionTitleDe, ganzeZeile: false,
             style: const TextStyle(fontSize: 15)),
         actions: [
+          // Lukas 2026-12-17: Übungen nur in der EINEN Sammlung.
           VoxIconButton(
-            icon: Icons.quiz_rounded,
-            tooltip  : AppL10n.t(context, 'quiz_of'),
-            onPressed: () => context.push(
-                AppRoutes.redemittel1010Quiz, extra: [phrase]),
+            icon: Icons.fitness_center_rounded,
+            tooltip  : AppL10n.t(context, 'uebungen_titel'),
+            onPressed: () =>
+                context.push(AppRoutes.uebungenThema('redemittel_1010')),
           ),
         ],
       ),

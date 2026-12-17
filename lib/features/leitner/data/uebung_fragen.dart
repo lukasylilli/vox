@@ -24,6 +24,7 @@
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
+import '../../grammatik/models/grammatik_uebung.dart' show GrammatikUebung;
 import '../../vokabular/data/wort_familie.dart' show wortartReihe;
 import 'kasus_fragen.dart';
 import 'reflexiv_fragen.dart';
@@ -135,7 +136,15 @@ const uebungenImmerSchreiben = {
 /// Prüfung nach Lektionen.
 const uebungenAufdecken = {uebungKonnUmgekehrt};
 
-/// Die neuen Übungen in Anzeigereihenfolge.
+/// FESTE Übungen ohne eigene Wortkarte (Lukas 2026-12-17, Stufe 2 «alte
+/// Übungen ordnen»): Grammatik-Übungen und die früheren Quiz der Decks
+/// (pruefungen/data/feste_uebungen.dart). Im Leitner ist das EINE Übung mit
+/// eigenem Fortschritt; die «Karte» ist der Schlüssel der Übung
+/// («<quelle>/<id>»), die Frage steht in [UebungFrage.fest]. Für Wortkarten
+/// passt sie nie ([uebungPasst]).
+const uebungFest = 'fest';
+
+/// Die neuen Übungen in Anzeigereihenfolge ([uebungFest] am Ende).
 const uebungenNeu = [
   uebungPraeposition,
   uebungKasus,
@@ -183,6 +192,7 @@ const uebungenNeu = [
   uebungKonnKasus,
   uebungKonnVerwechsel,
   uebungKonnGruppe,
+  uebungFest,
 ];
 
 /// Hat die Karte mindestens eine Übung (auch zum Aufdecken)? Nur solche
@@ -203,6 +213,15 @@ Random uebungZufall(String wortId, String uebung) {
   }
   return Random(h);
 }
+
+/// Frage einer festen Übung ([uebungFest]) — [schluessel] = «<quelle>/<id>».
+UebungFrage festeUebungFrage(String schluessel, GrammatikUebung u) =>
+    UebungFrage(
+        wortId: schluessel,
+        uebung: uebungFest,
+        frage: '',
+        antwort: '',
+        fest: u);
 
 /// DIE Übungskarte, wie die App sie überall zeigt: feste Form (nie vom Fach
 /// abhängig) und fester Zufall ([uebungZufall]). null ⇒ passt nicht.
@@ -238,7 +257,12 @@ class UebungFrage {
     this.bausteine = const [],
     this.auchRichtig = const [],
     this.aufdecken = false,
+    this.fest,
   });
+
+  /// Feste Übung ([uebungFest]): die Übung selbst (Grammatik-Modell, Ansicht
+  /// UebungKarte). Dann gelten [frage]/[antwort]/[optionen] nicht.
+  final GrammatikUebung? fest;
 
   /// Karte, deren Stand bewertet wird.
   final String wortId;
@@ -267,8 +291,9 @@ class UebungFrage {
   /// «بلد نیستم» — keine Eingabe. Nie in der Prüfung (keine Bewertung).
   final bool aufdecken;
 
-  bool get ordnen => bausteine.isNotEmpty;
-  bool get schreiben => optionen.isEmpty && bausteine.isEmpty && !aufdecken;
+  bool get ordnen => fest == null && bausteine.isNotEmpty;
+  bool get schreiben =>
+      fest == null && optionen.isEmpty && bausteine.isEmpty && !aufdecken;
 
   /// Genau wie gespeichert — nur Leerzeichen (am Rand, doppelt) und «…»
   /// zählen nicht («entweder oder» = «entweder … oder»).
@@ -351,7 +376,7 @@ Map<String, String>? _bedeutungHinweis(Map<String, dynamic> e) {
 /// Gibt es für diese Karte eine Frage dieser Übung?
 bool uebungPasst(String uebung, Map<String, dynamic>? e,
     Map<String, Map<String, dynamic>> byId) {
-  if (e == null) return false;
+  if (e == null || uebung == uebungFest) return false;
   if (uebungenKasus.contains(uebung)) return kasusUebungPasst(uebung, e, byId);
   if (uebungenReflexiv.contains(uebung)) {
     return reflUebungPasst(uebung, e, byId);

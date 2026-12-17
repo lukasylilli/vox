@@ -67,10 +67,7 @@ import '../../features/dativ_verben/screens/dativ_verben_list_screen.dart';
 import '../../features/dativ_verben/screens/dativ_grammar_screen.dart';
 import '../../features/nvv/screens/nvv_home_screen.dart';
 import '../../features/nvv/screens/nvv_detail_screen.dart';
-import '../../features/nvv/screens/nvv_quiz_screen.dart';
 import '../../features/nvv/screens/nvv_grammar_screen.dart';
-import '../../features/nvv/models/nvv_phrase.dart';
-import '../../features/nvv/controllers/nvv_controller.dart';
 import '../../features/praepositionen/screens/praepositionen_home_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart';
 import '../../features/reflexiv_verben/screens/reflexiv_list_screen.dart';
@@ -83,7 +80,6 @@ import '../../features/unregelm_verben/screens/unregelm_list_screen.dart';
 import '../../features/unregelm_verben/screens/unregelm_grammar_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_list_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_detail_screen.dart';
-import '../../features/redemittel/screens/redemittel_1010_quiz_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_grammar_screen.dart';
 import '../../features/redemittel/screens/redemittel_exam_list_screen.dart';
 import '../../features/modalverben/screens/modalverben_list_screen.dart';
@@ -501,21 +497,11 @@ final appRouter = GoRouter(
           builder: (ctx, _) => const NvvGrammarScreen(),
         ),
         GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final phrases = state.extra as List<NvvPhrase>?;
-            if (phrases != null && phrases.isNotEmpty) {
-              return NvvQuizScreen(phrases: phrases);
-            }
-            // navigate from Prüfungen or Grammatik — load all phrases
-            return Consumer(
-              builder: (ctx, ref, _) => ref.watch(nvvPhrasesProvider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => NvvQuizScreen(phrases: list),
-              ),
-            );
-          },
+          // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung
+          // Prüfungen::Übungen (feste Übungen, Thema = Deck) — Pfad nur für
+          // alte Links.
+          path    : 'quiz',
+          redirect: (ctx, _) => AppRoutes.uebungenThema('nomen_verb_verbindungen'),
         ),
         GoRoute(
           path   : ':phraseId',
@@ -600,20 +586,11 @@ final appRouter = GoRouter(
           builder: (ctx, _) => const Redemittel1010GrammarScreen(),
         ),
         GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final items = state.extra as List<RedemittelItem>?;
-            if (items != null && items.isNotEmpty) {
-              return Redemittel1010QuizScreen(phrases: items);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) => ref.watch(redemittel1010Provider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => Redemittel1010QuizScreen(phrases: list),
-              ),
-            );
-          },
+          // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung
+          // Prüfungen::Übungen (feste Übungen, Thema = Deck) — Pfad nur für
+          // alte Links.
+          path    : 'quiz',
+          redirect: (ctx, _) => AppRoutes.uebungenThema('redemittel_1010'),
         ),
         GoRoute(
           path   : ':phraseId',
@@ -633,24 +610,15 @@ final appRouter = GoRouter(
         title   : 'Goethe B2 Redemittel',
         provider: redemittelGoetheB2Provider,
         basePath: AppRoutes.redemittelGoetheB2,
+        thema   : 'redemittel_goethe_b2',
       ),
       routes : [
         GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final items = state.extra as List<RedemittelItem>?;
-            if (items != null && items.isNotEmpty) {
-              return Redemittel1010QuizScreen(phrases: items);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) =>
-                  ref.watch(redemittelGoetheB2Provider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => Redemittel1010QuizScreen(phrases: list),
-              ),
-            );
-          },
+          // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung
+          // Prüfungen::Übungen (feste Übungen, Thema = Deck) — Pfad nur für
+          // alte Links.
+          path    : 'quiz',
+          redirect: (ctx, _) => AppRoutes.uebungenThema('redemittel_goethe_b2'),
         ),
         GoRoute(
           path   : ':phraseId',
@@ -683,24 +651,15 @@ final appRouter = GoRouter(
         title   : 'ÖSD B2 Redemittel',
         provider: redemittelOesdB2Provider,
         basePath: AppRoutes.redemittelOesdB2,
+        thema   : 'redemittel_oesd_b2',
       ),
       routes : [
         GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final items = state.extra as List<RedemittelItem>?;
-            if (items != null && items.isNotEmpty) {
-              return Redemittel1010QuizScreen(phrases: items);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) =>
-                  ref.watch(redemittelOesdB2Provider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => Redemittel1010QuizScreen(phrases: list),
-              ),
-            );
-          },
+          // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung
+          // Prüfungen::Übungen (feste Übungen, Thema = Deck) — Pfad nur für
+          // alte Links.
+          path    : 'quiz',
+          redirect: (ctx, _) => AppRoutes.uebungenThema('redemittel_oesd_b2'),
         ),
         GoRoute(
           path   : ':phraseId',
@@ -733,24 +692,15 @@ final appRouter = GoRouter(
         title   : 'ÖSD C1 Redemittel',
         provider: redemittelOesdC1Provider,
         basePath: AppRoutes.redemittelOesdC1,
+        thema   : 'redemittel_oesd_c1',
       ),
       routes : [
         GoRoute(
-          path   : 'quiz',
-          builder: (ctx, state) {
-            final items = state.extra as List<RedemittelItem>?;
-            if (items != null && items.isNotEmpty) {
-              return Redemittel1010QuizScreen(phrases: items);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) =>
-                  ref.watch(redemittelOesdC1Provider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => Redemittel1010QuizScreen(phrases: list),
-              ),
-            );
-          },
+          // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung
+          // Prüfungen::Übungen (feste Übungen, Thema = Deck) — Pfad nur für
+          // alte Links.
+          path    : 'quiz',
+          redirect: (ctx, _) => AppRoutes.uebungenThema('redemittel_oesd_c1'),
         ),
         GoRoute(
           path   : ':phraseId',
