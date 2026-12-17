@@ -1,4 +1,7 @@
 // FILE: lib/features/konnektoren/screens/konnektoren_grammar_screen.dart
+// PURPOSE: Grammatik der Konnektoren; ganz oben «آموزش ویژه» (SpezialLektion,
+//          `spezial_lektionen` in konnektoren_grammar.json — Deck ⑧ (ه),
+//          Lukas 2026-12-16: drei Positionen · aber/sondern · wenn/als/ob).
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -6,6 +9,7 @@ import '../../../core/l10n/app_l10n.dart';
 import '../controllers/konnektoren_controller.dart';
 import '../models/konnektor.dart';
 import '../widgets/connector_type_badge.dart';
+import '../../grammatik/widgets/spezial_lektion.dart';
 
 class KonnektorenGrammarScreen extends ConsumerWidget {
   const KonnektorenGrammarScreen({super.key});
@@ -26,7 +30,9 @@ class KonnektorenGrammarScreen extends ConsumerWidget {
               allAsync: verbsAsync,
             );
           }
-          return _GrammarContent(g: g, allAsync: verbsAsync);
+          // «آموزش ویژه» oben (Deck ⑧ (ه)).
+          final spezial = spezialLektionenLesen(g);
+          return _GrammarContent(g: g, allAsync: verbsAsync, spezial: spezial);
         },
       ),
     );
@@ -64,15 +70,21 @@ class _PlaceholderContent extends StatelessWidget {
 // ─── when grammar JSON has content ───────────────────────────────────────────
 
 class _GrammarContent extends StatelessWidget {
-  const _GrammarContent({required this.g, required this.allAsync});
+  const _GrammarContent(
+      {required this.g, required this.allAsync, this.spezial = const []});
   final Map<String, dynamic>        g;
   final AsyncValue<List<Konnektor>> allAsync;
+  final List<Map<String, dynamic>>  spezial;
 
   @override
   Widget build(BuildContext context) {
     return ListView(
       padding : const EdgeInsets.fromLTRB(16, 12, 16, 40),
       children: [
+        for (final l in spezial) ...[
+          SpezialLektion(l),
+          const SizedBox(height: 12),
+        ],
         if (g['summary_fa'] != null)
           _Card(
             icon : Icons.menu_book_rounded,

@@ -2,6 +2,216 @@
  "version": "1.0",
  "language": "de",
  "description": "گرامر ساختاری Konnektoren — ارجاع به id در konnektoren_data.json",
+ "spezial_lektionen": [
+  {
+   "section_id": "spezial_drei_positionen",
+   "title_fa": "⭐ آموزش ویژه ۱: سه جای کانکتور — aber · weil · deshalb",
+   "title_en": "⭐ Special lesson 1: three connector positions — aber · weil · deshalb",
+   "explanation_fa": "هر کانکتور جای فعل را در جمله‌ی بعدی تعیین می‌کند. سه گروه هست:\n\n۱) Position 0 (aber، und، oder، denn، sondern، doch): کانکتور «بیرون» از جمله است و چیزی عوض نمی‌شود — فاعل، بعد فعل:\n    Ich möchte kommen, aber ich habe keine Zeit.\n\n۲) Nebensatz (weil، dass، wenn، obwohl، als، ob …): فعل صرف‌شده می‌رود آخر جمله:\n    Ich bleibe zu Hause, weil ich krank bin.\nاگر جمله‌ی فرعی اول بیاید، جمله‌ی اصلی با فعل شروع می‌شود:\n    Weil ich krank bin, bleibe ich zu Hause.\n\n۳) Adverb (deshalb، trotzdem، dann، also، danach …): کانکتور جای اول را می‌گیرد، پس فعل بلافاصله بعد از آن می‌آید و فاعل بعد از فعل:\n    Ich bin krank, deshalb bleibe ich zu Hause.\n\nیک معنی، سه ساختار: denn / weil / deshalb هر سه دلیل را می‌گویند، ولی جای فعل فرق دارد.",
+   "explanation_en": "Every connector decides where the verb goes in the clause after it. There are three groups:\n\n1) Position 0 (aber, und, oder, denn, sondern, doch): the connector stands \"outside\" the clause and nothing changes — subject, then verb:\n    Ich möchte kommen, aber ich habe keine Zeit.\n\n2) Subordinate clause (weil, dass, wenn, obwohl, als, ob …): the conjugated verb goes to the end:\n    Ich bleibe zu Hause, weil ich krank bin.\nIf the subordinate clause comes first, the main clause starts with the verb:\n    Weil ich krank bin, bleibe ich zu Hause.\n\n3) Adverb (deshalb, trotzdem, dann, also, danach …): the connector takes position 1, so the verb comes right after it and the subject after the verb:\n    Ich bin krank, deshalb bleibe ich zu Hause.\n\nOne meaning, three structures: denn / weil / deshalb all give a reason, but the verb position differs.",
+   "examples": [
+    {
+     "de": "Ich lerne heute, denn ich habe morgen eine Prüfung.",
+     "fa": "امروز درس می‌خوانم، چون فردا امتحان دارم. (Position 0)",
+     "en": "I'm studying today, because I have an exam tomorrow. (position 0)"
+    },
+    {
+     "de": "Ich lerne heute, weil ich morgen eine Prüfung habe.",
+     "fa": "امروز درس می‌خوانم، چون فردا امتحان دارم. (فعل آخر)",
+     "en": "I'm studying today because I have an exam tomorrow. (verb last)"
+    },
+    {
+     "de": "Ich habe morgen eine Prüfung, deshalb lerne ich heute.",
+     "fa": "فردا امتحان دارم، به همین دلیل امروز درس می‌خوانم. (فعل بلافاصله بعد از deshalb)",
+     "en": "I have an exam tomorrow, so I'm studying today. (verb right after deshalb)"
+    }
+   ],
+   "important_note_fa": "⚠️ اشتباه رایج: بعد از deshalb و trotzdem فاعل را اول نیاور.\n    ✗ …, deshalb ich bleibe zu Hause.\n    ✓ …, deshalb bleibe ich zu Hause.",
+   "important_note_en": "⚠️ Common mistake: don't put the subject first after deshalb or trotzdem.\n    ✗ …, deshalb ich bleibe zu Hause.\n    ✓ …, deshalb bleibe ich zu Hause.",
+   "quiz_titel_fa": "آزمون کوچک: کدام ترتیب درست است؟",
+   "quiz_titel_en": "Mini quiz: which word order is correct?",
+   "quiz": [
+    {
+     "de": "Ich bleibe zu Hause, weil ___.",
+     "hinweis_fa": "خانه می‌مانم، چون بیمارم.",
+     "hinweis_en": "I'm staying at home because I'm ill.",
+     "optionen": [
+      "ich krank bin",
+      "ich bin krank",
+      "bin ich krank"
+     ],
+     "antwort": "ich krank bin",
+     "fa": "weil ⇐ فعل آخر: … weil ich krank bin.",
+     "en": "weil ⇒ verb last: … weil ich krank bin."
+    },
+    {
+     "de": "Ich bin krank, deshalb ___ zu Hause.",
+     "hinweis_fa": "بیمارم، به همین دلیل خانه می‌مانم.",
+     "hinweis_en": "I'm ill, so I'm staying at home.",
+     "optionen": [
+      "ich bleibe",
+      "bleibe ich"
+     ],
+     "antwort": "bleibe ich",
+     "fa": "deshalb جای اول را می‌گیرد ⇐ فعل بلافاصله بعد از آن.",
+     "en": "deshalb takes position 1 ⇒ the verb comes right after it."
+    },
+    {
+     "de": "Ich bleibe zu Hause, denn ___.",
+     "hinweis_fa": "خانه می‌مانم، چون بیمارم.",
+     "hinweis_en": "I'm staying at home, because I'm ill.",
+     "optionen": [
+      "ich bin krank",
+      "ich krank bin",
+      "bin ich krank"
+     ],
+     "antwort": "ich bin krank",
+     "fa": "denn = Position 0 ⇐ ترتیب عادی: ich bin krank.",
+     "en": "denn = position 0 ⇒ normal order: ich bin krank."
+    },
+    {
+     "de": "___ es regnet, gehen wir spazieren.",
+     "hinweis_fa": "با اینکه باران می‌آید، قدم می‌زنیم.",
+     "hinweis_en": "Although it's raining, we're going for a walk.",
+     "optionen": [
+      "Obwohl",
+      "Trotzdem"
+     ],
+     "antwort": "Obwohl",
+     "fa": "فعل (regnet) آخر است ⇐ Nebensatz: obwohl.",
+     "en": "The verb (regnet) is last ⇒ subordinate clause: obwohl."
+    },
+    {
+     "de": "Es regnet, ___ gehen wir spazieren.",
+     "hinweis_fa": "باران می‌آید، با این حال قدم می‌زنیم.",
+     "hinweis_en": "It's raining; nevertheless we're going for a walk.",
+     "optionen": [
+      "obwohl",
+      "trotzdem"
+     ],
+     "antwort": "trotzdem",
+     "fa": "فعل (gehen) بلافاصله بعد از کانکتور ⇐ Adverb: trotzdem.",
+     "en": "The verb (gehen) comes right after the connector ⇒ adverb: trotzdem."
+    },
+    {
+     "de": "Weil ich müde war, ___ früh ins Bett.",
+     "hinweis_fa": "چون خسته بودم، زود خوابیدم.",
+     "hinweis_en": "Because I was tired, I went to bed early.",
+     "optionen": [
+      "ich ging",
+      "ging ich"
+     ],
+     "antwort": "ging ich",
+     "fa": "جمله‌ی فرعی اول آمده ⇐ جمله‌ی اصلی با فعل شروع می‌شود: ging ich.",
+     "en": "The subordinate clause comes first ⇒ the main clause starts with the verb: ging ich."
+    }
+   ]
+  },
+  {
+   "section_id": "spezial_aber_sondern_wenn_als_ob",
+   "title_fa": "⭐ آموزش ویژه ۲: aber یا sondern؟ · wenn، als یا ob؟",
+   "title_en": "⭐ Special lesson 2: aber or sondern? · wenn, als or ob?",
+   "explanation_fa": "۱) aber و sondern:\n• aber = اما، ولی — دو چیز کنار هم، هر دو درست:\n    Die Wohnung ist klein, aber gemütlich.\n• sondern = بلکه — فقط بعد از نفی (nicht، kein، nie)؛ چیز نادرست را با چیز درست عوض می‌کند:\n    Das ist nicht mein Handy, sondern das von Anna.\nبعد از نفی هم aber ممکن است، اگر چیز اول را عوض نکنی: Er ist nicht reich, aber glücklich.\n\n۲) wenn، als و ob:\n• als = وقتی که — یک بار در گذشته:\n    Als ich klein war, wohnten wir in Teheran.\n• wenn = اگر، یا وقتی که در حال و آینده؛ و «هر وقت» برای کارهای تکراری، حتی در گذشته:\n    Wenn ich Zeit habe, komme ich.\n    Wenn es regnete, blieben wir zu Hause. (هر بار)\n• ob = آیا — در سؤال غیرمستقیم:\n    Ich weiß nicht, ob er kommt.",
+   "explanation_en": "1) aber and sondern:\n• aber = but — two things side by side, both true:\n    Die Wohnung ist klein, aber gemütlich.\n• sondern = but rather — only after a negation (nicht, kein, nie); it replaces the wrong thing with the right one:\n    Das ist nicht mein Handy, sondern das von Anna.\nAfter a negation aber is also possible, if you don't replace the first thing: Er ist nicht reich, aber glücklich.\n\n2) wenn, als and ob:\n• als = when — once in the past:\n    Als ich klein war, wohnten wir in Teheran.\n• wenn = if, or when in the present and future; and \"whenever\" for repeated actions, even in the past:\n    Wenn ich Zeit habe, komme ich.\n    Wenn es regnete, blieben wir zu Hause. (every time)\n• ob = whether — in indirect questions:\n    Ich weiß nicht, ob er kommt.",
+   "examples": [
+    {
+     "de": "Er ist nicht faul, sondern müde.",
+     "fa": "تنبل نیست، بلکه خسته است.",
+     "en": "He isn't lazy, he's tired."
+    },
+    {
+     "de": "Als wir in Wien ankamen, regnete es.",
+     "fa": "وقتی به وین رسیدیم، باران می‌آمد. (یک بار در گذشته)",
+     "en": "When we arrived in Vienna, it was raining. (once in the past)"
+    },
+    {
+     "de": "Kannst du mir sagen, ob der Bus schon weg ist?",
+     "fa": "می‌توانی بگویی آیا اتوبوس رفته است؟",
+     "en": "Can you tell me whether the bus has already left?"
+    }
+   ],
+   "important_note_fa": "⚠️ برای کسانی که انگلیسی بلدند: «if» دو ترجمه دارد — شرط ⇐ wenn (If it rains … = Wenn es regnet …)، «آیا» ⇐ ob (I don't know if … = Ich weiß nicht, ob …).",
+   "important_note_en": "⚠️ English \"if\" has two translations — condition ⇒ wenn (If it rains … = Wenn es regnet …), \"whether\" ⇒ ob (I don't know if … = Ich weiß nicht, ob …).",
+   "quiz_titel_fa": "آزمون کوچک: کدام کانکتور؟",
+   "quiz_titel_en": "Mini quiz: which connector?",
+   "quiz": [
+    {
+     "de": "Das ist nicht Tee, ___ Kaffee.",
+     "hinweis_fa": "این چای نیست، بلکه قهوه است.",
+     "hinweis_en": "This isn't tea, it's coffee.",
+     "optionen": [
+      "aber",
+      "sondern"
+     ],
+     "antwort": "sondern",
+     "fa": "نفی + جایگزین ⇐ sondern.",
+     "en": "Negation + replacement ⇒ sondern."
+    },
+    {
+     "de": "Das Auto ist alt, ___ es fährt noch gut.",
+     "hinweis_fa": "ماشین قدیمی است، اما هنوز خوب کار می‌کند.",
+     "hinweis_en": "The car is old, but it still runs well.",
+     "optionen": [
+      "aber",
+      "sondern"
+     ],
+     "antwort": "aber",
+     "fa": "نفی نیست، هر دو درست ⇐ aber.",
+     "en": "No negation, both true ⇒ aber."
+    },
+    {
+     "de": "___ ich gestern nach Hause kam, war niemand da.",
+     "hinweis_fa": "دیروز وقتی به خانه آمدم، کسی نبود.",
+     "hinweis_en": "When I came home yesterday, nobody was there.",
+     "optionen": [
+      "Wenn",
+      "Als"
+     ],
+     "antwort": "Als",
+     "fa": "یک بار در گذشته (gestern) ⇐ als.",
+     "en": "Once in the past (gestern) ⇒ als."
+    },
+    {
+     "de": "___ ich morgen Zeit habe, rufe ich dich an.",
+     "hinweis_fa": "اگر فردا وقت داشته باشم، به تو زنگ می‌زنم.",
+     "hinweis_en": "If I have time tomorrow, I'll call you.",
+     "optionen": [
+      "Wenn",
+      "Als",
+      "Ob"
+     ],
+     "antwort": "Wenn",
+     "fa": "آینده و شرط ⇐ wenn.",
+     "en": "Future and condition ⇒ wenn."
+    },
+    {
+     "de": "Ich weiß nicht, ___ sie heute kommt.",
+     "hinweis_fa": "نمی‌دانم آیا امروز می‌آید.",
+     "hinweis_en": "I don't know whether she's coming today.",
+     "optionen": [
+      "wenn",
+      "ob",
+      "als"
+     ],
+     "antwort": "ob",
+     "fa": "«آیا» در سؤال غیرمستقیم ⇐ ob.",
+     "en": "\"Whether\" in an indirect question ⇒ ob."
+    },
+    {
+     "de": "Früher war ich immer froh, ___ meine Oma uns besuchte.",
+     "hinweis_fa": "قدیم هر بار که مادربزرگم به ما سر می‌زد، خوشحال می‌شدم.",
+     "hinweis_en": "In the past I was always happy whenever my grandma visited us.",
+     "optionen": [
+      "als",
+      "wenn"
+     ],
+     "antwort": "wenn",
+     "fa": "تکرار در گذشته (immer، هر بار) ⇐ wenn.",
+     "en": "Repeated in the past (immer, every time) ⇒ wenn."
+    }
+   ]
+  }
+ ],
  "groups": [
   {
    "group_id": "G1",

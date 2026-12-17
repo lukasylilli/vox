@@ -49,4 +49,56 @@ void main() {
       );
     });
   }
+
+  // Deck ⑧ (ه), Lukas 2026-12-16: drei Positionen · aber/sondern/wenn/als/ob.
+  final konn = spezialLektionenLesen(jsonDecode(
+    File('assets/data/konnektoren_grammar.json').readAsStringSync(),
+  ) as Map<String, dynamic>);
+
+  test('Konnektoren: zwei Lektionen, jede Quizantwort unter den Optionen', () {
+    expect(konn, hasLength(2));
+    for (final l in konn) {
+      final quiz = (l['quiz'] as List).cast<Map<String, dynamic>>();
+      expect(quiz, isNotEmpty);
+      for (final f in quiz) {
+        expect((f['optionen'] as List), contains(f['antwort']));
+        expect(f['de'] as String, contains('___'));
+      }
+    }
+  });
+
+  for (final sprache in const ['fa', 'en']) {
+    testWidgets('Konnektoren: Lektionen + Quiz ($sprache)', (t) async {
+      t.view.physicalSize = const Size(1200, 8000);
+      t.view.devicePixelRatio = 1.0;
+      addTearDown(t.view.reset);
+      await t.pumpWidget(MaterialApp(
+        locale: Locale(sprache),
+        supportedLocales: AppL10n.supportedLocales,
+        localizationsDelegates: const [
+          GlobalMaterialLocalizations.delegate,
+          GlobalWidgetsLocalizations.delegate,
+          GlobalCupertinoLocalizations.delegate,
+        ],
+        home: Scaffold(
+          body: ListView(children: [
+            for (final l in konn) SpezialLektion(l),
+          ]),
+        ),
+      ));
+      expect(t.takeException(), isNull);
+      for (final l in konn) {
+        final quiz = (l['quiz'] as List).cast<Map<String, dynamic>>();
+        final id = l['section_id'];
+        for (var i = 0; i < quiz.length; i++) {
+          final knopf =
+              find.byKey(ValueKey('${id}_quiz_${i}_${quiz[i]['antwort']}'));
+          await t.ensureVisible(knopf);
+          await t.tap(knopf);
+          await t.pump();
+        }
+        expect(find.byKey(ValueKey('${id}_quiz_ergebnis')), findsOneWidget);
+      }
+    });
+  }
 }

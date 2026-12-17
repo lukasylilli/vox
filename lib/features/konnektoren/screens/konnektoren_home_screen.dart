@@ -5,7 +5,8 @@
 //          der Deck-Bedeutung (Feld `karte`), davor ihre Satzkarten (deck
 //          «konnektoren»); Etikett = Art des Konnektors (Nebensatz,
 //          Inversion …). Oben: freie Übung, Grammatik, Prüfung nach
-//          Lektionen (wie Deck ③–⑦). Antippen ⇒ Wortseite.
+//          Lektionen (wie Deck ③–⑦); über der Liste die Karte «آموزش ویژه»
+//          (⇒ Grammatik). Antippen ⇒ Wortseite.
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -219,6 +220,21 @@ class _KonnektorenHomeScreenState
                   deck: 'konnektoren',
                   kartenIds: ids,
                   etiketten: etiketten,
+                  // آموزش ویژه (Lukas 2026-12-16, Deck ⑧ (ه)) ⇒ Grammatik.
+                  kopf: Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 4, 12, 8),
+                    child: Card(
+                      key: const ValueKey('konn_lehre_kopf'),
+                      margin: EdgeInsets.zero,
+                      child: ListTile(
+                        leading: const Icon(Icons.star_rounded),
+                        title: Text(AppL10n.t(context, 'konn_lehre_kopf')),
+                        trailing: const Icon(Icons.chevron_right_rounded),
+                        onTap: () =>
+                            context.push(AppRoutes.konnektorenGrammar),
+                      ),
+                    ),
+                  ),
                 );
               },
             ),
