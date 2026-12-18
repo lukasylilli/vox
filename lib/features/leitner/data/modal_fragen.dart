@@ -508,7 +508,7 @@ UebungFrage? modalUebungFrage(
         frage: x.frage,
         hinweis: x.hinweis,
         antwort: x.teile.join(' '),
-        bausteine: [...x.teile]..shuffle(r),
+        bausteine: bausteineGemischt(x.teile, r),
       );
     case uebungModalPerfekt:
     case uebungModalHoeflich:

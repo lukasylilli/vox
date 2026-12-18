@@ -288,7 +288,7 @@ UebungFrage? kasusUebungFrage(
         frage: x.satz,
         hinweis: _bedeutung(e),
         antwort: x.teile.join(' '),
-        bausteine: [...x.teile]..shuffle(r),
+        bausteine: bausteineGemischt(x.teile, r),
       );
     case uebungStammformen:
       final f = _formen3(e)!;

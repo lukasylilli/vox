@@ -1180,7 +1180,7 @@ UebungFrage? konnektorUebungFrage(
         frage: x.frage,
         hinweis: x.hinweis,
         antwort: x.teile.join(' '),
-        bausteine: [...x.teile]..shuffle(r),
+        bausteine: bausteineGemischt(x.teile, r),
       );
     case uebungKonnUmformung:
     case uebungKonnVerwechsel:

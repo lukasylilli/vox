@@ -244,6 +244,22 @@ const _kasusText = {
   'nominativ': 'Nominativ',
 };
 
+/// Bausteine gemischt — nie schon in der richtigen Reihenfolge (sonst stünde
+/// die Antwort in der Frage, Regel 🚫 Lukas 2026-12-07; Prüfung Deck ⑧
+/// 2026-12-18: 39 von 91 Karten zeigten zwei Bausteine schon richtig).
+/// Bleibt das Mischen gleich, wird um eine Stelle verschoben; gleich dem
+/// Zufall [r] ⇒ immer dieselbe Form.
+List<String> bausteineGemischt(List<String> teile, Random r) {
+  final richtig = teile.join(' ');
+  final gemischt = [...teile]..shuffle(r);
+  if (gemischt.join(' ') != richtig) return gemischt;
+  for (var i = 1; i < teile.length; i++) {
+    final v = [...teile.sublist(i), ...teile.sublist(0, i)];
+    if (v.join(' ') != richtig) return v;
+  }
+  return gemischt;
+}
+
 /// Eine gestellte Frage. [optionen] leer ⇒ Schreiben.
 class UebungFrage {
   const UebungFrage({
