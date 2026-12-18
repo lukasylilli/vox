@@ -109,6 +109,9 @@ const konnGruppenName = {
   'additive': 'additiv',
   'alternative': 'alternativ',
   'modal': 'modal',
+  // je … desto / umso (Proportionalsatz) — Prüfung Deck ⑧ 2026-12-18:
+  // vorher ohne Gruppe und darum ohne Frage.
+  'correlative': 'proportional',
 };
 
 /// Gleiche Bedeutung, drei Satzbauten (Nebensatz · Adverb · Präposition) —
