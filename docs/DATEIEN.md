@@ -470,6 +470,7 @@ screens/
   category_list_screen.dart    [—]  — X.4 (2026-11-17) حذف شد: Deckها در صفحه‌ی لایتنر (leitner_home_screen.dart)
                                       navigate → /:categoryId با extra=name
   category_detail_screen.dart  [⇒]  — X.4 (2026-11-17) منتقل شد ⇒ features/leitner/screens/deck_screen.dart (صفحه‌ی هر Deck)
+                                      (2026-12-18) دک‌های زیر «Übungen»: کلمه‌ها + بخش «تمرین‌ها» (deckUebungenProvider، UebungZeile)
                                       _EmptyCategory با لینک به Wortschatz
 controllers/
   category_controller.dart     [x]  — categoryDaoProvider، allCategoriesProvider

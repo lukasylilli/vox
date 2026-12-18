@@ -190,7 +190,7 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
                                     teil: e.istFest
                                         ? festeGruppen[e.gruppe] ?? e.gruppe
                                         : 'Lektion ${e.lektion}'),
-                              _Zeile(
+                              UebungZeile(
                                 key: ValueKey(e.istFest
                                     ? 'uebung_f_${e.fest}'
                                     : 'uebung_${e.wortId}_${e.uebung}'),
@@ -286,8 +286,10 @@ class _Kopf extends StatelessWidget {
       );
 }
 
-class _Zeile extends StatelessWidget {
-  const _Zeile(
+/// EINE Übung als Zeile (Prüfungen::Übungen und Seite eines Übungs-Decks im
+/// Leitner): Wort/Ausdruck/Lektion + Übungsart, Tippen startet sie.
+class UebungZeile extends StatelessWidget {
+  const UebungZeile(
       {super.key, required this.wort, required this.art, required this.onTap});
   final String wort;
   final String art;

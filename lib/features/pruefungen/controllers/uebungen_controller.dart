@@ -10,6 +10,7 @@ import '../data/feste_uebungen.dart';
 import 'feste_uebungen_controller.dart';
 import '../../leitner/controllers/leitner_controller.dart'
     show standardDecksProvider;
+import '../../leitner/data/standard_decks.dart' show istUebungenDeck;
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../wortschatz/controllers/wortschatz_filter_controller.dart'
     show voxBuecherProvider;
@@ -29,6 +30,25 @@ final uebungenKatalogProvider = FutureProvider<UebungenKatalog>((ref) async {
     buecher: [for (final b in buecher) (id: b.id, name: b.name, woerter: b.karten)],
     feste: [for (final f in feste.values) f.eingabe],
   );
+});
+
+/// Die Übungen EINES Übungs-Decks im Leitner (ohne Subdecks), in der
+/// Reihenfolge der Sammlung — für die Seite des Decks (Lukas 2026-12-18:
+/// «باید هم تمرین و هم کلمات نشان داده بشن»): Wort-Übungen der Wörter dieses
+/// Decks (Übungen › A1 › Lektion 3) und feste Übungen (Übungen › Grammatik ›
+/// B1 › Nebensätze, Übungen › 1010 Redemittel › B1 › Lektion 1).
+/// Andere Decks haben hier nichts (ihre Übungen liegen unter «Übungen»).
+final deckUebungenProvider =
+    FutureProvider.family<List<UebungEintrag>, String>((ref, deckId) async {
+  if (!istUebungenDeck(deckId)) return const [];
+  final std = await ref.watch(standardDecksProvider.future);
+  final inhalt = {...?std.woerter[deckId]};
+  if (inhalt.isEmpty) return const [];
+  final k = await ref.watch(uebungenKatalogProvider.future);
+  return [
+    for (final e in k.eintraege)
+      if (inhalt.contains(e.schluessel)) e,
+  ];
 });
 
 /// Grammatik-Lektionen mit Übungen (Filter «Grammatik»), mit Titel.

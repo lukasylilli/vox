@@ -433,7 +433,7 @@
 - **لایتنر:** همه‌ی تمرین‌های ثابت یک نوع تمرین `fest` با پیشرفت جدا برای هر کلید؛ همان قاعده‌ی جعبه و سقف‌ها؛ نمایش با همان `UebungFrageAnsicht` (حالا تمرین ثابت را هم نشان می‌دهد) در لایتنر، تمرین تک‌نوعی و Prüfungen.
 - **دکمه‌ها:** دکمه‌ی Quiz در NVV، فهرست/جزئیات 1010 و سه دک امتحانی ⇒ 🏋 «تمرین‌ها» ⇒ Prüfungen::Übungen با موضوع همان دک؛ کارت NVV در Prüfungen هم همین؛ مسیرهای قدیمی `…/quiz` redirect؛ `nvv_quiz_screen.dart` و `redemittel_1010_quiz_screen.dart` حذف.
 - تست: `test/deck_uebungen_test.dart` (داده‌ی واقعی: کلید یکتا، شکل ثابت، یک جواب، نمایش)، `test/uebungen_katalog_test.dart` (کاتالوگ + دک‌های لایتنر).
-- **باز:** صفحه‌ی خود دک‌های «Übungen › Grammatik/دک» در لایتنر فهرست کارتی نشان نمی‌دهد (کارت کلمه ندارند)؛ مرور و تمرین کار می‌کند.
+- ~~باز: صفحه‌ی دک‌های تمرینی فهرست نشان نمی‌دهد~~ ⇒ ✅ 2026-12-18 (Lukas: «باید هم تمرین و هم کلمات نشان داده بشن»): صفحه‌ی هر دک زیر «Übungen» در لایتنر حالا **کلمه‌ها و تمرین‌ها** را نشان می‌دهد (بخش «تمرین‌ها (n)» با همان ردیف‌های Prüfungen::Übungen؛ زدن روی ردیف = تمرین آزاد از همان ردیف، بی‌ثبت جعبه). دک‌های گرامر/Redemittel فقط تمرین دارند ⇒ بخش کلمه پنهان. کد: `deckUebungenProvider` (`uebungen_controller.dart`)، `deck_screen.dart`، ردیف عمومی `UebungZeile`. تست: `test/deck_seite_test.dart`.
 - تست: `test/uebungen_katalog_test.dart` («Grammatik-Übungen …»)، `test/grammatik_uebungen_test.dart` (جلسه‌ی Prüfungen با تمرین گرامر، شکل ثابت).
 
 **باز:** دک ⑦ Modalverben صفحه‌ی گرامر جدا با دکمه ندارد (فقط از Auswendiglernen لینک است).

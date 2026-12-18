@@ -9,6 +9,11 @@
 //              — samt Subdecks (Nr. 11);
 //            · Subdecks als Zeilen, darunter die Wörter dieses Decks; Wort
 //              wischen = aus dem Deck nehmen (Fortschritt bleibt, Nr. 7);
+//            · Übungs-Decks (unter «Übungen», Lukas 2026-12-18: «باید هم
+//              تمرین و هم کلمات نشان داده بشن»): Wörter UND Übungen des
+//              Decks; Tippen auf eine Übung übt sie frei (wie in
+//              Prüfungen::Übungen, ab dieser Zeile, ohne Fächer).
+//              Grammatik- und Redemittel-Decks haben nur Übungen.
 //            · Menü: umbenennen, Subdeck, Modus, Tageslimit, löschen.
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -21,6 +26,13 @@ import '../../../core/leitner/leitner_regeln.dart';
 import '../../../core/models/word_model.dart';
 import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/vox_button.dart';
+import '../../pruefungen/controllers/feste_uebungen_controller.dart';
+import '../../pruefungen/controllers/uebungen_controller.dart';
+import '../../pruefungen/data/uebungen_katalog.dart';
+import '../../pruefungen/screens/uebungen_screen.dart'
+    show UebungZeile, uebungTextVon;
+import '../../pruefungen/screens/uebungen_sitzung_screen.dart';
+import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../wortschatz/controllers/word_controller.dart';
 import '../../wortschatz/data/such_rang.dart';
 import '../../wortschatz/widgets/wortschatz_zeile.dart';
@@ -60,6 +72,12 @@ class DeckScreen extends ConsumerWidget {
     final z = ref.watch(deckRechnerProvider).valueOrNull?.zaehler(deckId) ??
         const DeckZaehler();
     final woerter = ref.watch(deckWoerterProvider(deckId));
+    final uebungen =
+        ref.watch(deckUebungenProvider(deckId)).valueOrNull ?? const [];
+    // Nur-Übungs-Deck (Grammatik, Redemittel …): keine Wort-Überschrift und
+    // kein «noch keine Wörter».
+    final nurUebungen = uebungen.isNotEmpty &&
+        (woerter.valueOrNull?.isEmpty ?? false);
     final heute =
         ref.watch(heuteMitUebungenProvider(deckId)).valueOrNull ?? z.heute;
     final theme = Theme.of(context);
@@ -101,9 +119,10 @@ class DeckScreen extends ConsumerWidget {
             ),
             const SliverToBoxAdapter(child: Divider(height: AppSizes.lg)),
           ],
-          SliverToBoxAdapter(
-              child: _Ueberschrift(AppL10n.t(context, 'deck_woerter'))),
-          ...woerter.when(
+          if (!nurUebungen)
+            SliverToBoxAdapter(
+                child: _Ueberschrift(AppL10n.t(context, 'deck_woerter'))),
+          if (!nurUebungen) ...woerter.when(
             loading: () => const [
               SliverToBoxAdapter(
                 child: Padding(
@@ -137,6 +156,16 @@ class DeckScreen extends ConsumerWidget {
                     ),
                   ],
           ),
+          if (uebungen.isNotEmpty) ...[
+            if (!nurUebungen)
+              const SliverToBoxAdapter(child: Divider(height: AppSizes.lg)),
+            SliverToBoxAdapter(
+              child: _Ueberschrift(
+                  '${AppL10n.t(context, 'uebungen_titel')} '
+                  '(${Formatters.digits(uebungen.length)})'),
+            ),
+            _UebungenListe(uebungen: uebungen),
+          ],
           const SliverToBoxAdapter(child: SizedBox(height: 96)),
         ],
       ),
@@ -151,6 +180,36 @@ class DeckScreen extends ConsumerWidget {
               onPressed: () => leitnerStartZeigen(context, deckId),
             )
           : null,
+    );
+  }
+}
+
+/// Die Übungen des Decks — dieselben Zeilen wie Prüfungen::Übungen.
+class _UebungenListe extends ConsumerWidget {
+  const _UebungenListe({required this.uebungen});
+  final List<UebungEintrag> uebungen;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final byId = ref.watch(vokabIndexByIdProvider).valueOrNull ?? const {};
+    final gThemen =
+        ref.watch(uebungenGrammatikThemenProvider).valueOrNull ?? const [];
+    final fest = ref.watch(festeUebungenProvider).valueOrNull ?? const {};
+    final textVon = uebungTextVon(byId, gThemen, fest);
+    return SliverList.builder(
+      itemCount: uebungen.length,
+      itemBuilder: (_, k) {
+        final e = uebungen[k];
+        return UebungZeile(
+          key: ValueKey('deck_uebung_${e.schluessel}_${e.uebung}'),
+          wort: textVon(e),
+          art: AppL10n.t(context, 'uebung_${e.uebung}'),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+            builder: (_) =>
+                UebungenSitzungScreen(eintraege: uebungen.sublist(k)),
+          )),
+        );
+      },
     );
   }
 }

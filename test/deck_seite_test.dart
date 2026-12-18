@@ -26,6 +26,9 @@ import 'package:vox/features/leitner/data/standard_decks.dart';
 import 'package:vox/features/leitner/controllers/leitner_controller.dart';
 import 'package:vox/features/leitner/screens/deck_screen.dart';
 import 'package:vox/features/leitner/screens/leitner_home_screen.dart';
+import 'package:vox/features/pruefungen/controllers/uebungen_controller.dart';
+import 'package:vox/features/pruefungen/data/feste_uebungen.dart';
+import 'package:vox/features/pruefungen/data/uebungen_katalog.dart';
 import 'package:vox/features/vokabular/controllers/vokabular_controller.dart';
 import 'package:vox/features/wortschatz/controllers/word_controller.dart';
 
@@ -98,6 +101,48 @@ void main() {
       // JSON: nur wenn bekannt.
       expect(ohne.toJson().containsKey('ersteWiederholung'), isFalse);
       expect(LeitnerStand.vonJson(a.toJson()).ersteWiederholung, t2);
+    });
+
+    // Lukas 2026-12-18: «باید هم تمرین و هم کلمات نشان داده بشن» — die
+    // Seite eines Übungs-Decks zeigt auch seine Übungen.
+    test('Übungen eines Übungs-Decks (Wort-Übungen und feste Übungen)',
+        () async {
+      const std = StandardDecks([
+        StandardDeck('std:uebungen:a1:l1', 'Lektion 1', virtuell: true),
+      ], {
+        'std:uebungen:a1:l1': ['nomen_tisch'],
+        'std:uebungen:grammatik:b1:nebensatz': [
+          'nebensatz/ex-1',
+          'nebensatz/ex-2',
+        ],
+        'std:niveau:a1:l1': ['nomen_tisch'],
+      });
+      FesteUebungEingabe f(String key, String unter) => (
+            schluessel: key, gruppe: 'grammatik', unter: unter,
+            unterName: unter, art: 'fillBlank', niveau: 'b1', einheit: unter,
+          );
+      final katalog = uebungenKatalogBerechnen(std: std, byId: _index, feste: [
+        f('nebensatz/ex-1', 'nebensatz'),
+        f('nebensatz/ex-2', 'nebensatz'),
+        f('artikel/ex-1', 'artikel'),
+      ]);
+      final c = ProviderContainer(overrides: [
+        standardDecksProvider.overrideWith((ref) async => std),
+        uebungenKatalogProvider.overrideWith((ref) async => katalog),
+      ]);
+      addTearDown(c.dispose);
+      final wort =
+          await c.read(deckUebungenProvider('std:uebungen:a1:l1').future);
+      expect(wort, [
+        for (final e in katalog.eintraege)
+          if (e.wortId == 'nomen_tisch') e,
+      ]);
+      final gr = await c.read(
+          deckUebungenProvider('std:uebungen:grammatik:b1:nebensatz').future);
+      expect([for (final e in gr) e.fest], ['nebensatz/ex-1', 'nebensatz/ex-2']);
+      // Andere Decks: keine Übungen auf ihrer Seite.
+      expect(await c.read(deckUebungenProvider('std:niveau:a1:l1').future),
+          isEmpty);
     });
 
     test('Sitzung eines Decks: nur seine Wörter samt Subdecks', () async {
