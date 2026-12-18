@@ -446,6 +446,44 @@ void main() {
     expect(eo.map((f) => f.antwort.toLowerCase()).toSet(), {'entweder'});
   });
 
+  test('konn_luecke für JEDE Deck-Karte (Prüfung Deck ⑧, 2026-12-18)', () {
+    // Lukas: Frage, die wegen mehrerer Antworten fehlte ⇒ neue Form mit
+    // EINER Antwort. Muster wächst um den unterscheidenden Buchstaben.
+    for (final k in karten) {
+      expect(_alle(uebungKonnLuecke, karte(k), byId), isNotEmpty, reason: k);
+    }
+    String muster(UebungFrage q) => q.hinweis!['fa']!;
+    // daher / dafür / darum: erst «d _ _ _ r» reicht nicht ⇒ «d _ h _ r».
+    final daher = _verschieden(
+      _alle(uebungKonnLuecke, karte('adverb_daher_3'), byId),
+    );
+    expect(daher.map(muster).toSet(), {'d _ h _ r'});
+    // Nie das ganze Wort im Muster: mindestens ein Buchstabe verdeckt.
+    for (final k in karten) {
+      for (final q in _alle(uebungKonnLuecke, karte(k), byId)) {
+        if (q.hinweis == null) continue;
+        expect(muster(q), contains('_'), reason: '$k ${q.frage}');
+      }
+    }
+    // Getrennt im Satz (um … zu): nur der erste Teil ist Lücke.
+    for (final q in _alle(uebungKonnLuecke, karte('konjunktion_um_zu'), byId)) {
+      expect(q.antwort, 'um');
+      expect(q.frage, contains(' zu '));
+      expect(muster(q), 'u _'); // ohne / statt / außer … zu passen nicht
+    }
+    // Gleiche Teile (teils … teils): beide Stellen Lücke, ein Wort tippen.
+    for (final q
+        in _alle(uebungKonnLuecke, karte('konjunktion_teils_teils'), byId)) {
+      expect('___'.allMatches(q.frage).length, 2);
+      expect(q.frage, isNot(contains('teils')));
+      expect(q.richtig('teils'), isTrue);
+    }
+    // Freies Relativpronomen am Satzanfang: «Wer zu spät kommt, …».
+    final wer = _alle(uebungKonnLuecke, karte('pronomen_wer'), byId);
+    expect(wer.every((q) => q.frage.startsWith('___ ')), isTrue);
+    expect(wer.every((q) => q.richtig('wer') && q.richtig('Wer')), isTrue);
+  });
+
   test('konn_satzbau: nur Satzteile mit EINER richtigen Reihenfolge', () {
     final weil = _verschieden(
       _alle(uebungKonnSatzbau, karte('konjunktion_weil'), byId),

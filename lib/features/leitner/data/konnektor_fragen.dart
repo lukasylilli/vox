@@ -203,15 +203,21 @@ List<int> _fundstellen(_Satz s, List<String> teile, {int ab = 0}) {
 List<String> _teile(String text) =>
     _wortMuster.allMatches(_norm(text)).map((m) => m[0]!).toList();
 
+const _freieRelative = {'wer', 'was'};
+
 /// Die eine Stelle des Konnektors im Satz — bei Relativpronomen die nach
 /// einem Komma (der Mann, der …); sonst muss sie eindeutig sein.
 int? _stelle(_Satz s, List<String> teile) {
   if (teile.isEmpty) return null;
   var f = _fundstellen(s, teile);
   if (s.zeile['typ'] == 'relativsatz') {
+    // Freie Relativpronomen (wer/was) stehen auch am Satzanfang: «Wer zu
+    // spät kommt, muss warten.» — anders als der/die/das (dort Artikel).
+    final frei = _freieRelative.contains(teile.join(' '));
     f = [
       for (final i in f)
-        if (i > 0 &&
+        if ((frei && i == 0) ||
+            i > 0 &&
             s.satz.substring(s.woerter[i - 1].end, s.woerter[i].start)
                 .contains(','))
           i,
@@ -409,6 +415,64 @@ typedef _Wahl = ({String frage, String antwort, List<String> andere,
   );
 }
 
+/// Lücke für einen Konnektor, dessen Wörter im Satz getrennt stehen
+/// (um … zu, um … willen, es sei denn, dass): nur der erste zusammenhängende
+/// Teil wird Lücke, der Rest bleibt stehen («___ ein Auto zu kaufen» ⇒ um).
+/// Prüfung Deck ⑧ 2026-12-18 (Lukas: «سؤال تازه بساز»).
+({String frage, String original})? _ersterTeilLuecke(_Satz s) {
+  if (s.zeile['typ'] == 'doppelkonnektor') return null;
+  final teile = _teile(s.zeile['wort'] as String);
+  if (teile.length < 2) return null;
+  final erste = _fundstellen(s, [teile.first]);
+  if (erste.length != 1) return null;
+  final i = erste.single;
+  var bis = i;
+  while (bis - i + 1 < teile.length &&
+      bis + 1 < s.woerter.length &&
+      s.woerter[bis + 1][0]!.toLowerCase() == teile[bis - i + 1] &&
+      _zusammenhaengend(s, bis, bis + 1)) {
+    bis++;
+  }
+  final n = bis - i + 1;
+  if (n >= teile.length) return null; // zusammenhängend ⇒ _konnektorLuecke
+  // Der Rest muss danach (in dieser Reihenfolge) im Satz stehen.
+  var ab = bis + 1;
+  for (final t in teile.sublist(n)) {
+    final f = _fundstellen(s, [t], ab: ab);
+    if (f.isEmpty) return null;
+    ab = f.first + 1;
+  }
+  return (
+    frage: _luecke(s, i, bis),
+    original: s.satz.substring(s.woerter[i].start, s.woerter[bis].end),
+  );
+}
+
+/// Zweiteilig mit gleichen Teilen (teils … teils, mal … mal): beide Stellen
+/// werden Lücke, die Antwort ist das eine Wort.
+({String frage, String original})? _gleicheTeileLuecke(_Satz s) {
+  final z = s.zeile;
+  if (z['teil_a'] is! String || z['teil_b'] is! String) return null;
+  final a = _teile(z['teil_a'] as String);
+  if (a.isEmpty || a.join(' ') != _teile(z['teil_b'] as String).join(' ')) {
+    return null;
+  }
+  final f = _fundstellen(s, a);
+  if (f.length != 2) return null;
+  final bis1 = f[0] + a.length - 1, bis2 = f[1] + a.length - 1;
+  if (bis1 >= f[1] ||
+      !_zusammenhaengend(s, f[0], bis1) ||
+      !_zusammenhaengend(s, f[1], bis2)) {
+    return null;
+  }
+  final original =
+      s.satz.substring(s.woerter[f[0]].start, s.woerter[bis1].end);
+  final frage = s.satz
+      .replaceRange(s.woerter[f[1]].start, s.woerter[bis2].end, '___')
+      .replaceRange(s.woerter[f[0]].start, s.woerter[bis1].end, '___');
+  return (frage: frage, original: original);
+}
+
 List<_Wahl> _umformungen(
   Map<String, dynamic> e,
   Map<String, Map<String, dynamic>> byId,
@@ -589,22 +653,23 @@ Set<String> _enWoerter(Object? en) => {
 
 final _buchstabe = RegExp(r'\p{L}', unicode: true);
 
-/// Muster eines Worts: [stufe] 0 = nur Länge, 1 = + erster Buchstabe,
-/// 2 = + letzter Buchstabe. Leerzeichen, «…» und Komma bleiben stehen.
-String _rohMuster(String text, int stufe) {
+/// Muster eines Worts: nur die Buchstaben an den Stellen [sichtbar] (Index im
+/// Text) stehen da, die übrigen sind «_». Leerzeichen, «…» und Komma bleiben.
+String _maske(String text, Set<int> sichtbar) {
   final t = text.trim();
-  final b = [
-    for (var i = 0; i < t.length; i++)
-      if (_buchstabe.hasMatch(t[i])) i,
-  ];
-  final sichtbar = {
-    if (stufe >= 1 && b.isNotEmpty) b.first,
-    if (stufe >= 2 && b.isNotEmpty) b.last,
-  };
   return [
     for (var i = 0; i < t.length; i++)
       _buchstabe.hasMatch(t[i]) && !sichtbar.contains(i) ? '_' : t[i],
   ].join();
+}
+
+/// Stellen der Buchstaben im (getrimmten) Text.
+List<int> _buchstabenStellen(String text) {
+  final t = text.trim();
+  return [
+    for (var i = 0; i < t.length; i++)
+      if (_buchstabe.hasMatch(t[i])) i,
+  ];
 }
 
 /// Muster zum Anzeigen: «w _ _ l», Wörter mit drei Leerzeichen getrennt.
@@ -615,22 +680,40 @@ String konnMusterAnzeige(String roh) => roh
     .join('   ');
 
 /// Wie viel Muster braucht [ziel], damit keiner der [andere] mehr passt?
-/// null = keine Hilfe nötig (niemand passt); -1 = auch Stufe 2 reicht nicht
-/// ⇒ keine Frage (Lukas: eine Frage, eine richtige Antwort).
-int? _musterStufe(String ziel, Iterable<String> andere) {
+/// null = keine Hilfe nötig (niemand passt); '' = kein Muster reicht ⇒ keine
+/// Frage (Lukas: eine Frage, eine richtige Antwort); sonst das rohe Muster.
+/// Erst erster Buchstabe, dann + letzter; reicht das nicht (daher/dafür,
+/// mangels/mittels — Prüfung Deck ⑧ 2026-12-18, Lukas: «سؤال تازه بساز»),
+/// kommt je ein Buchstabe dazu, und zwar der erste, der das Wort von einem
+/// noch passenden anderen unterscheidet — nur so viel wie nötig. Mindestens
+/// ein Buchstabe bleibt verdeckt, sonst stünde die Antwort im Muster.
+String? _muster(String ziel, Iterable<String> andere) {
   final z = _vergleich(ziel);
-  final rest = {
+  var rest = {
     for (final a in andere)
-      if (_vergleich(a) != z) a,
+      if (_vergleich(a) != z) a.trim(),
   };
   if (rest.isEmpty) return null;
-  for (var stufe = 1; stufe <= 2; stufe++) {
-    final m = _rohMuster(ziel, stufe).toLowerCase();
-    if (rest.every((a) => _rohMuster(a, stufe).toLowerCase() != m)) {
-      return stufe;
-    }
+  final t = ziel.trim();
+  final b = _buchstabenStellen(t);
+  if (b.isEmpty) return '';
+  final sichtbar = <int>{b.first};
+  bool passt(String a) =>
+      _maske(a, sichtbar).toLowerCase() == _maske(t, sichtbar).toLowerCase();
+  rest = {for (final a in rest) if (passt(a)) a};
+  if (rest.isEmpty) return _maske(t, sichtbar);
+  sichtbar.add(b.last);
+  rest = {for (final a in rest) if (passt(a)) a};
+  while (rest.isNotEmpty) {
+    final unterscheidet = b.where((i) =>
+        !sichtbar.contains(i) &&
+        rest.any((a) => a.length > i && a[i].toLowerCase() != t[i].toLowerCase()));
+    if (unterscheidet.isEmpty) return '';
+    sichtbar.add(unterscheidet.first);
+    rest = {for (final a in rest) if (passt(a)) a};
   }
-  return -1;
+  if (b.length - sichtbar.length < 1) return '';
+  return _maske(t, sichtbar);
 }
 
 // ── konn_umgekehrt / konn_schreiben ────────────────────────────────────────
@@ -668,15 +751,13 @@ List<_Bedeutung> _bedeutungen(
                       (y.z['rolle'] != null && y.z['rolle'] == z['rolle'])))
             w,
     ];
-    final stufe = _musterStufe(antwort, andere);
-    if (stufe == -1) continue;
+    final muster = _muster(antwort, andere);
+    if (muster == '') continue;
     aus.add((
       antwort: antwort,
       auch: auch,
       art: art,
-      muster: stufe == null
-          ? null
-          : konnMusterAnzeige(_rohMuster(antwort, stufe)),
+      muster: muster == null ? null : konnMusterAnzeige(muster),
       bedeutung: {'fa': fa, 'en': en},
     ));
   }
@@ -697,7 +778,11 @@ List<_Tippen> _luecken(
   for (final s in _saetze(e, byId)) {
     final z = s.zeile;
     String frage, original;
-    if (z['typ'] == 'doppelkonnektor') {
+    var ersterTeil = false;
+    if (_gleicheTeileLuecke(s) case final g?) {
+      frage = g.frage;
+      original = g.original;
+    } else if (z['typ'] == 'doppelkonnektor') {
       if (z['teil_a'] is! String || z['teil_b'] is! String) continue;
       final a = _teile(z['teil_a'] as String);
       final b = _teile(z['teil_b'] as String);
@@ -711,8 +796,9 @@ List<_Tippen> _luecken(
       original =
           s.satz.substring(s.woerter[fa.single].start, s.woerter[bis].end);
     } else {
-      final l = _konnektorLuecke(s);
+      final l = _konnektorLuecke(s) ?? _ersterTeilLuecke(s);
       if (l == null) continue;
+      ersterTeil = _konnektorLuecke(s) == null;
       frage = l.frage;
       original = l.original;
     }
@@ -727,12 +813,18 @@ List<_Tippen> _luecken(
                   : _schreibweise(y.z, byId[y.karte]!))
               case final String w when !eigen.contains(_vergleich(w)))
             w,
+      // Nur der erste Teil ist Lücke ⇒ auch die ersten Wörter der anderen
+      // (ohne … zu, statt … zu) könnten passen.
+      if (ersterTeil)
+        for (final y in _alleZeilen(byId))
+          if (y.z['typ'] == z['typ'] && y.karte != e['id'])
+            if (_teile(_schreibweise(y.z, byId[y.karte]!)) case final t
+                when t.isNotEmpty && !eigen.contains(t.first))
+              t.first,
     ];
-    final stufe = _musterStufe(original, andere);
-    if (stufe == -1) continue;
-    final muster = stufe == null
-        ? null
-        : konnMusterAnzeige(_rohMuster(original, stufe));
+    final roh = _muster(original, andere);
+    if (roh == '') continue;
+    final muster = roh == null ? null : konnMusterAnzeige(roh);
     aus.add((
       frage: frage,
       antwort: original,
