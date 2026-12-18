@@ -90,3 +90,4 @@
 - `temp/uebungen-alt-grammatik` (2026-12-17 gemergt: Übungen Stufe 2a — Grammatik-Übungen in Prüfungen::Übungen)
 - `temp/uebungen-feste` (2026-12-17 gemergt: Übungen Stufe 2b — feste Übungen im Leitner, alte Deck-Quiz in der Sammlung)
 - `temp/deck-seite-uebungen` (2026-12-18 gemergt: Deck-Seite zeigt Wörter und Übungen)
+- `temp/bausteine-gemischt` (2026-12-18 gemergt: Bausteine nie schon richtig gemischt — Prüfung Deck ⑧)
