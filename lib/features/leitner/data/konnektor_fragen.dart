@@ -373,9 +373,7 @@ List<_Ordnen> _bausteine(
     if (stellung != 'verb_end' && stellung != 'inversion') continue;
     // Inversion nur, wenn der Konnektor den Satzteil beginnt (Satzanfang
     // oder nach Komma) — sonst steht das Verb schon vor ihm.
-    if (stellung == 'inversion' &&
-        i > 0 &&
-        !s.satz.substring(w[i - 1].end, w[i].start).contains(',')) {
+    if (stellung == 'inversion' && !_beginntSatzteil(s, i)) {
       continue;
     }
     // zu-Infinitiv (um zu, ohne zu …): kein konjugiertes Verb.
@@ -432,9 +430,7 @@ _Ordnen? _nullpositionBausteine(_Satz s, int i, int laenge) {
   final start = i + laenge;
   if (start + 2 >= w.length) return null;
   // Der Konnektor beginnt den Satzteil (Satzanfang oder nach Komma).
-  if (i > 0 && !s.satz.substring(w[i - 1].end, w[i].start).contains(',')) {
-    return null;
-  }
+  if (!_beginntSatzteil(s, i)) return null;
   if (s.satz.substring(w[start - 1].end, w[start].start).trim().isNotEmpty) {
     return null;
   }
@@ -921,6 +917,14 @@ List<String> _lueckeAuch(String original, Map<String, dynamic> e) {
 typedef _Teil = ({List<String> woerter, int anzahl, int von, int bis,
     _Satz satz});
 
+/// Beginnt der Konnektor an Stelle [i] einen Satzteil? Satzanfang, nach
+/// Komma oder nach Satzende («Ich war beim Arzt. Danach bin ich …» —
+/// Prüfung Deck ⑧ 2026-12-18: vorher nur Komma).
+bool _beginntSatzteil(_Satz s, int i) =>
+    i == 0 ||
+    RegExp(r'[,.;:!?]')
+        .hasMatch(s.satz.substring(s.woerter[i - 1].end, s.woerter[i].start));
+
 _Teil? _satzteil(_Satz s) {
   final z = s.zeile;
   if (z['typ'] == 'doppelkonnektor' || !_stellungFest(z)) return null;
@@ -933,9 +937,11 @@ _Teil? _satzteil(_Satz s) {
   if (!_zusammenhaengend(s, i, ende0)) return null;
   // Der Konnektor beginnt den Satzteil: Satzanfang oder nach Komma;
   // Präposition nur am Satzanfang (sonst ist ihr Platz frei).
-  if (i > 0 &&
-      (z['typ'] == 'praeposition' ||
-          !s.satz.substring(w[i - 1].end, w[i].start).contains(','))) {
+  if (!_beginntSatzteil(s, i)) return null;
+  if (z['typ'] == 'praeposition' &&
+      i > 0 &&
+      !RegExp(r'[.;:!?]')
+          .hasMatch(s.satz.substring(w[i - 1].end, w[i].start))) {
     return null;
   }
   final start = ende0 + 1;
@@ -1134,7 +1140,67 @@ List<_VerbWahl> _verbstellen(
       hinweis: t.satz.hinweis,
     ));
   }
+  for (final s in _saetze(e, byId)) {
+    if (_zuInfinitivStelle(s) case final x?) aus.add(x);
+  }
   return aus;
+}
+
+/// zu-Infinitiv (um … zu, ohne … zu, statt … zu): «zu + Infinitiv» steht am
+/// Ende. Falsch sind nur Stellen, die sicher falsch sind — direkt nach dem
+/// Konnektor und mitten in einer Wortgruppe (nach Artikel/Präposition); nie
+/// vor einer Präpositionalgruppe («um zu arbeiten am Wochenende» sagt man
+/// umgangssprachlich). Prüfung Deck ⑧ 2026-12-18 (Lukas: «سؤال تازه بساز»).
+_VerbWahl? _zuInfinitivStelle(_Satz s) {
+  final z = s.zeile;
+  if (z['typ'] != 'nebensatz') return null;
+  final teile = _teile(z['wort'] as String);
+  if (teile.length != 2 || teile.last != 'zu') return null;
+  final f = _fundstellen(s, [teile.first]);
+  if (f.length != 1) return null;
+  final i = f.single;
+  if (!_beginntSatzteil(s, i)) return null;
+  final w = s.woerter;
+  var ende = i + 1;
+  while (ende < w.length &&
+      !RegExp(r'[,.;:!?]')
+          .hasMatch(s.satz.substring(w[ende - 1].end, w[ende].start))) {
+    ende++;
+  }
+  final von = w[i].start, bis = w[ende - 1].end;
+  final woerter = s.satz.substring(von, bis).split(' ');
+  if (woerter.any((x) => x.isEmpty || RegExp(r'[,.;:!?"«»()]').hasMatch(x))) {
+    return null;
+  }
+  // Genau ein «zu» im Satzteil, und es steht vor dem letzten Wort.
+  if (woerter.where((x) => x.toLowerCase() == 'zu').length != 1 ||
+      woerter.length < 5 ||
+      woerter[woerter.length - 2].toLowerCase() != 'zu') {
+    return null;
+  }
+  final inf = woerter.last;
+  if (inf != inf.toLowerCase() || _keinVerb.contains(inf)) return null;
+  final block = '${woerter[woerter.length - 2]} $inf';
+  final ohne = woerter.sublist(0, woerter.length - 2);
+  String mit(int p) => ([...ohne]..insert(p, block)).join(' ');
+  final richtig = mit(ohne.length);
+  final falsch = <String>{
+    for (var p = 1; p < ohne.length; p++)
+      if (!_praepWoerter.contains(ohne[p].toLowerCase()) &&
+          (p == 1 ||
+              _praepWoerter.contains(ohne[p - 1].toLowerCase()) ||
+              const {'der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine',
+                'einen', 'einem', 'einer', 'eines', 'kein', 'keine',
+                'keinen', 'keinem', 'keiner'}.contains(ohne[p - 1].toLowerCase())))
+        mit(p),
+  }..remove(richtig);
+  if (falsch.isEmpty) return null;
+  return (
+    frage: s.satz.replaceRange(von, bis, '___'),
+    antwort: richtig,
+    falsch: falsch.toList(),
+    hinweis: s.hinweis,
+  );
 }
 
 // ── konn_artikel ───────────────────────────────────────────────────────────

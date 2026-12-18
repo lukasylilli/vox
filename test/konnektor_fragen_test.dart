@@ -237,6 +237,21 @@ void main() {
     }
   });
 
+  test('konn_verbstelle: nach Satzende und mit zu-Infinitiv (Deck ⑧ 2026-12-18)',
+      () {
+    // «Ich war beim Arzt. Danach bin ich …» — Satzteil beginnt nach Punkt.
+    final danach = _alle(uebungKonnVerbstelle, karte('adverb_danach'), byId);
+    expect(danach.map((q) => q.antwort),
+        contains('Danach bin ich in die Apotheke gegangen'));
+    // um … zu: «zu + Infinitiv» am Ende, nie vor einer Präpositionalgruppe.
+    final um = _alle(uebungKonnVerbstelle, karte('konjunktion_um_zu'), byId);
+    expect(um, isNotEmpty);
+    for (final q in um) {
+      expect(q.antwort, matches(RegExp(r'zu \p{L}+$', unicode: true)));
+      expect(q.optionen.where((o) => o == q.antwort).length, 1);
+    }
+  });
+
   test('konn_bausteine: Position 0 — Pronomen, dann «Verb + Rest»', () {
     final q = _alle(uebungKonnBausteine, karte('konjunktion_aber'), byId);
     expect(q, isNotEmpty);
