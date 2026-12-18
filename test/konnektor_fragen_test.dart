@@ -10,7 +10,7 @@ import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/features/leitner/data/konnektor_fragen.dart'
-    show konnStellungAntworten, konnGruppenName, konnMusterAnzeige;
+    show konnStellungAntworten, konnGruppenName, konnMusterAnzeige, konnUmformungen;
 import 'package:vox/features/leitner/data/lektion_pruefung.dart'
     show lektionsFragen;
 import 'package:vox/features/leitner/data/uebung_fragen.dart';
@@ -209,6 +209,40 @@ void main() {
         'deshalb',
         'wegen',
       });
+    }
+  });
+
+  test('konn_umformung: jeder Dreier = Nebensatz · Adverb · Präposition', () {
+    // EINE Antwort nur, weil die drei Arten nie denselben Satzbau haben
+    // (Prüfung Deck ⑧ 2026-12-18): jedes Wort muss im Deck genau in seiner
+    // Art stehen.
+    final arten = <String, Set<String>>{};
+    for (final z in deck) {
+      final m = (z as Map).cast<String, dynamic>();
+      arten
+          .putIfAbsent((m['connector'] as String).toLowerCase(), () => {})
+          .add(m['connector_type'] as String);
+    }
+    for (final g in konnUmformungen) {
+      expect(g.length, 3, reason: '$g');
+      expect(arten[g[0]], contains('nebensatz'), reason: '$g');
+      expect(arten[g[1]], contains('adverbial'), reason: '$g');
+      expect(arten[g[2]], contains('praeposition'), reason: '$g');
+    }
+    final dank = _alle(uebungKonnUmformung, karte('praeposition_dank'), byId);
+    expect(dank, isNotEmpty);
+    for (final x in dank) {
+      expect(x.optionen.map((o) => o.toLowerCase()).toSet(),
+          {'da', 'darum', 'dank'});
+    }
+  });
+
+  test('konn_bausteine: Position 0 — Pronomen, dann «Verb + Rest»', () {
+    final q = _alle(uebungKonnBausteine, karte('konjunktion_aber'), byId);
+    expect(q, isNotEmpty);
+    for (final x in q) {
+      expect(x.antwort, 'ich habe keine Zeit');
+      expect(x.bausteine.toSet(), {'ich', 'habe keine Zeit'});
     }
   });
 

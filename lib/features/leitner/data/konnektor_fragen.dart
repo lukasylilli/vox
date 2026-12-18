@@ -123,6 +123,23 @@ const konnUmformungen = [
   ['statt dass', 'stattdessen', 'statt'],
   ['indem', 'dadurch', 'mittels'],
   ['so dass', 'folglich', 'infolge'],
+  // Prüfung Deck ⑧ 2026-12-18 (Lukas: «سؤال تازه بساز»): weitere Dreier
+  // mit gleicher Bedeutung. EINE Antwort, weil die drei Arten nie denselben
+  // Satzbau haben (Verb am Ende · Verb direkt danach · Nomen). Ein Wort in
+  // mehreren Dreiern nimmt immer den ersten.
+  ['da', 'darum', 'dank'],
+  ['weil', 'deswegen', 'wegen'],
+  ['obgleich', 'dennoch', 'ungeachtet'],
+  ['obschon', 'dennoch', 'ungeachtet'],
+  ['wenngleich', 'nichtsdestotrotz', 'trotz'],
+  ['anstatt dass', 'stattdessen', 'anstatt'],
+  ['statt dass', 'stattdessen', 'anstelle'],
+  ['indem', 'dadurch', 'mithilfe'],
+  ['so dass', 'infolgedessen', 'infolge'],
+  ['so dass', 'somit', 'infolge'],
+  ['so dass', 'also', 'infolge'],
+  ['so dass', 'demzufolge', 'infolge'],
+  ['so dass', 'mithin', 'infolge'],
 ];
 
 // ── Daten ──────────────────────────────────────────────────────────────────
@@ -344,12 +361,16 @@ List<_Ordnen> _bausteine(
     final typ = s.zeile['typ'];
     final stellung = s.zeile['stellung'];
     if (typ == 'praeposition' || typ == 'doppelkonnektor') continue;
-    if (stellung != 'verb_end' && stellung != 'inversion') continue;
     if (!_stellungFest(s.zeile)) continue;
     final teile = _teile(s.zeile['wort'] as String);
     final i = _stelle(s, teile);
     if (i == null) continue;
     final w = s.woerter;
+    if (stellung == 'no_change' && typ == 'nullposition') {
+      if (_nullpositionBausteine(s, i, teile.length) case final b?) aus.add(b);
+      continue;
+    }
+    if (stellung != 'verb_end' && stellung != 'inversion') continue;
     // Inversion nur, wenn der Konnektor den Satzteil beginnt (Satzanfang
     // oder nach Komma) — sonst steht das Verb schon vor ihm.
     if (stellung == 'inversion' &&
@@ -397,6 +418,48 @@ List<_Ordnen> _bausteine(
     ));
   }
   return aus;
+}
+
+/// Position 0 (aber, denn, und …): nach dem Konnektor ändert sich nichts —
+/// Subjekt, dann Verb. Zwei Bausteine: das Pronomen und «Verb + Rest»; die
+/// andere Reihenfolge («habe keine Zeit ich») ist nie richtig ⇒ EINE
+/// Antwort. Nur wenn ein Personalpronomen direkt nach dem Konnektor steht
+/// (sonst könnte ein anderes Satzglied vorne stehen). Prüfung Deck ⑧
+/// 2026-12-18 (Lukas: «سؤال تازه بساز»).
+_Ordnen? _nullpositionBausteine(_Satz s, int i, int laenge) {
+  const pronomen = {'ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'man'};
+  final w = s.woerter;
+  final start = i + laenge;
+  if (start + 2 >= w.length) return null;
+  // Der Konnektor beginnt den Satzteil (Satzanfang oder nach Komma).
+  if (i > 0 && !s.satz.substring(w[i - 1].end, w[i].start).contains(',')) {
+    return null;
+  }
+  if (s.satz.substring(w[start - 1].end, w[start].start).trim().isNotEmpty) {
+    return null;
+  }
+  final subjekt = w[start][0]!;
+  final verb = w[start + 1][0]!;
+  if (!pronomen.contains(subjekt.toLowerCase())) return null;
+  if (verb != verb.toLowerCase() || _keinVerb.contains(verb)) return null;
+  var ende = start;
+  while (ende < w.length) {
+    if (ende > start &&
+        RegExp(r'[,.;:!?]')
+            .hasMatch(s.satz.substring(w[ende - 1].end, w[ende].start))) {
+      break;
+    }
+    ende++;
+  }
+  if (ende - start < 3) return null;
+  if (!_zusammenhaengend(s, start, ende - 1)) return null;
+  final subjektText = s.satz.substring(w[start].start, w[start].end);
+  final restText = s.satz.substring(w[start + 1].start, w[ende - 1].end);
+  return (
+    frage: s.satz.replaceRange(w[start].start, w[ende - 1].end, '___ ___'),
+    teile: [subjektText, restText],
+    hinweis: s.hinweis,
+  );
 }
 
 // ── konn_umformung / konn_verwechsel ───────────────────────────────────────
