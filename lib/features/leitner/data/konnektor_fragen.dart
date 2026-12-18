@@ -192,7 +192,8 @@ List<_Satz> _saetze(
 ) {
   final zeilen = _zeilen(e);
   final aus = <_Satz>[];
-  for (final s in _alleSaetze(byId)[e['id']] ?? const <Map<String, dynamic>>[]) {
+  for (final s
+      in _alleSaetze(byId)[e['id']] ?? const <Map<String, dynamic>>[]) {
     final wort = _norm('${s['wort'] ?? ''}');
     final zeile = zeilen.where((z) => _norm(z['wort'] as String) == wort);
     if (zeile.isEmpty) continue;
@@ -214,8 +215,9 @@ List<int> _fundstellen(_Satz s, List<String> teile, {int ab = 0}) {
   final w = s.woerter;
   return [
     for (var i = ab; i + teile.length <= w.length; i++)
-      if (Iterable<int>.generate(teile.length)
-          .every((k) => w[i + k][0]!.toLowerCase() == teile[k]))
+      if (Iterable<int>.generate(
+        teile.length,
+      ).every((k) => w[i + k][0]!.toLowerCase() == teile[k]))
         i,
   ];
 }
@@ -238,8 +240,9 @@ int? _stelle(_Satz s, List<String> teile) {
       for (final i in f)
         if ((frei && i == 0) ||
             i > 0 &&
-            s.satz.substring(s.woerter[i - 1].end, s.woerter[i].start)
-                .contains(','))
+                s.satz
+                    .substring(s.woerter[i - 1].end, s.woerter[i].start)
+                    .contains(','))
           i,
     ];
   }
@@ -248,20 +251,19 @@ int? _stelle(_Satz s, List<String> teile) {
 
 String _wieIm(String vorbild, String form) =>
     vorbild.isNotEmpty && vorbild[0] != vorbild[0].toLowerCase()
-        ? form[0].toUpperCase() + form.substring(1)
-        : form;
+    ? form[0].toUpperCase() + form.substring(1)
+    : form;
 
 /// Satz mit EINER Lücke von Wort [von] bis Wort [bis] (einschließlich).
-String _luecke(_Satz s, int von, int bis) => s.satz.replaceRange(
-  s.woerter[von].start,
-  s.woerter[bis].end,
-  '___',
-);
+String _luecke(_Satz s, int von, int bis) =>
+    s.satz.replaceRange(s.woerter[von].start, s.woerter[bis].end, '___');
 
 /// Steht zwischen den Wörtern [von]…[bis] nur Leerraum (kein Komma)?
 bool _zusammenhaengend(_Satz s, int von, int bis) {
   for (var i = von; i < bis; i++) {
-    if (s.satz.substring(s.woerter[i].end, s.woerter[i + 1].start).trim()
+    if (s.satz
+        .substring(s.woerter[i].end, s.woerter[i + 1].start)
+        .trim()
         .isNotEmpty) {
       return false;
     }
@@ -272,9 +274,10 @@ bool _zusammenhaengend(_Satz s, int von, int bis) {
 /// Persische Bedeutungswörter ohne Klammern und ohne «که» am Ende
 /// («چونکه» = «چون»، «از آنجا که» = «از آنجا»).
 Set<String> _bedeutungsWoerter(Object? fa) => {
-  for (final t in '${fa ?? ''}'
-      .replaceAll(RegExp(r'\(.*?\)'), ' ')
-      .split(RegExp(r'[،,;/…]')))
+  for (final t
+      in '${fa ?? ''}'
+          .replaceAll(RegExp(r'\(.*?\)'), ' ')
+          .split(RegExp(r'[،,;/…]')))
     if (t.trim() case final roh when roh.isNotEmpty)
       // «که» allein (Relativpronomen) bleibt «که».
       switch (roh.replaceFirst(RegExp(r'\s*که$'), '').trim()) {
@@ -305,24 +308,40 @@ bool _gleicheBedeutung(Object? a, Object? b) =>
 /// Name der Zeile, zweiteilig mit «…» (nicht nur … sondern auch).
 String _name(Map<String, dynamic> z) =>
     z['teil_a'] is String && z['teil_b'] is String
-        ? '${z['teil_a']} … ${_norm(z['teil_b'] as String)}'
-        : '${z['wort']}';
+    ? '${z['teil_a']} … ${_norm(z['teil_b'] as String)}'
+    : '${z['wort']}';
 
-Map<String, String> _bedeutung(Map<String, dynamic> z) =>
-    {'fa': '${z['fa'] ?? ''}', 'en': '${z['en'] ?? ''}'};
+Map<String, String> _bedeutung(Map<String, dynamic> z) => {
+  'fa': '${z['fa'] ?? ''}',
+  'en': '${z['en'] ?? ''}',
+};
 
 /// Konnektoren mit ZWEI richtigen Wortstellungen (Duden / Anmerkung der
 /// Karte): als Adverb mit Inversion UND als Konjunktion ohne Umstellung
 /// bzw. mit Verb am Ende — «…, jedoch haben wir …» = «…, jedoch wir
-/// haben …». Für sie gibt es keine Frage nach der Wortstellung (Lukas
-/// 2026-12-07: eine Frage, eine richtige Antwort).
+/// haben …». Seit 2026-12-18 (Lukas) üben sie die Stellung des Decks
+/// (Position 1, Verb an Position 2); die zweite Stellung wird nie als falsch
+/// angeboten, und sie sind nie Ablenker aus einer anderen Art.
 const _zweiStellungen = {
-  'doch', 'jedoch', 'trotzdem', 'währenddessen', 'währenddem', 'indessen',
-  'indes', 'ansonsten', 'gleichwohl', 'vielmehr', 'hingegen',
+  'doch',
+  'jedoch',
+  'trotzdem',
+  'währenddessen',
+  'währenddem',
+  'indessen',
+  'indes',
+  'ansonsten',
+  'gleichwohl',
+  'vielmehr',
+  'hingegen',
 };
 
-bool _stellungFest(Map<String, dynamic> z) =>
-    !_zweiStellungen.contains(_norm(z['wort'] as String));
+/// Entscheidung Lukas 2026-12-18 (Prüfung Deck ⑧): auch diese Wörter
+/// bekommen alle Übungen — so, wie das Deck sie führt (jedoch, trotzdem …:
+/// Position 1, Verb an Position 2). Bei «انتخاب جای فعل» wird die zweite
+/// richtige Stellung trotzdem nie als falsche Wahl gezeigt (siehe
+/// _verbstellen); als Ablenker anderer Fragen kommen sie nie vor.
+bool _stellungFest(Map<String, dynamic> z) => true;
 
 // ── konn_stellung ──────────────────────────────────────────────────────────
 
@@ -337,19 +356,63 @@ List<Map<String, dynamic>> _stellungZeilen(Map<String, dynamic> e) => [
 
 // ── konn_bausteine ─────────────────────────────────────────────────────────
 
-typedef _Ordnen = ({String frage, List<String> teile,
-    Map<String, String> hinweis});
+typedef _Ordnen = ({
+  String frage,
+  List<String> teile,
+  Map<String, String> hinweis,
+});
 
 /// Wörter, die nie das konjugierte Verb sind (Pronomen, Artikel,
 /// Verneinung …) — steht eines an der Verbstelle, ist der Satz anders
 /// gebaut (z. B. «vorausgesetzt, du hast Zeit») ⇒ keine Frage.
 const _keinVerb = {
-  'ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'man', 'mich', 'dich',
-  'sich', 'uns', 'euch', 'ihn', 'ihm', 'ihnen',
-  'der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine', 'einen',
-  'einem', 'einer', 'eines', 'kein', 'keine', 'keinen', 'nicht', 'noch',
-  'auch', 'sehr', 'nur', 'schon', 'mein', 'dein', 'sein', 'unser',
-  'euer', 'alle', 'alles', 'nichts', 'niemand', 'jemand',
+  'ich',
+  'du',
+  'er',
+  'sie',
+  'es',
+  'wir',
+  'ihr',
+  'man',
+  'mich',
+  'dich',
+  'sich',
+  'uns',
+  'euch',
+  'ihn',
+  'ihm',
+  'ihnen',
+  'der',
+  'die',
+  'das',
+  'den',
+  'dem',
+  'des',
+  'ein',
+  'eine',
+  'einen',
+  'einem',
+  'einer',
+  'eines',
+  'kein',
+  'keine',
+  'keinen',
+  'nicht',
+  'noch',
+  'auch',
+  'sehr',
+  'nur',
+  'schon',
+  'mein',
+  'dein',
+  'sein',
+  'unser',
+  'euer',
+  'alle',
+  'alles',
+  'nichts',
+  'niemand',
+  'jemand',
 };
 
 List<_Ordnen> _bausteine(
@@ -389,8 +452,9 @@ List<_Ordnen> _bausteine(
     var ende = start;
     while (ende < w.length) {
       if (ende > start &&
-          RegExp(r'[,.;:!?]').hasMatch(
-              s.satz.substring(w[ende - 1].end, w[ende].start))) {
+          RegExp(
+            r'[,.;:!?]',
+          ).hasMatch(s.satz.substring(w[ende - 1].end, w[ende].start))) {
         break;
       }
       ende++;
@@ -405,10 +469,13 @@ List<_Ordnen> _bausteine(
     if (!_zusammenhaengend(s, rest.first, rest.last)) continue;
     final verb = w[verbIndex][0]!;
     if (verb != verb.toLowerCase() || _keinVerb.contains(verb)) continue;
-    final restText =
-        s.satz.substring(w[rest.first].start, w[rest.last].end);
+    final restText = s.satz.substring(w[rest.first].start, w[rest.last].end);
     if (verb.toLowerCase() == restText.toLowerCase()) continue;
-    final frage = s.satz.replaceRange(w[start].start, w[ende - 1].end, '___ ___');
+    final frage = s.satz.replaceRange(
+      w[start].start,
+      w[ende - 1].end,
+      '___ ___',
+    );
     aus.add((
       frage: frage,
       teile: stellung == 'verb_end' ? [restText, verb] : [verb, restText],
@@ -441,8 +508,9 @@ _Ordnen? _nullpositionBausteine(_Satz s, int i, int laenge) {
   var ende = start;
   while (ende < w.length) {
     if (ende > start &&
-        RegExp(r'[,.;:!?]')
-            .hasMatch(s.satz.substring(w[ende - 1].end, w[ende].start))) {
+        RegExp(
+          r'[,.;:!?]',
+        ).hasMatch(s.satz.substring(w[ende - 1].end, w[ende].start))) {
       break;
     }
     ende++;
@@ -460,8 +528,12 @@ _Ordnen? _nullpositionBausteine(_Satz s, int i, int laenge) {
 
 // ── konn_umformung / konn_verwechsel ───────────────────────────────────────
 
-typedef _Wahl = ({String frage, String antwort, List<String> andere,
-    Map<String, String> hinweis});
+typedef _Wahl = ({
+  String frage,
+  String antwort,
+  List<String> andere,
+  Map<String, String> hinweis,
+});
 
 /// Lücke für den Konnektor der Satzkarte (zusammenhängend, eindeutig).
 ({String frage, String original})? _konnektorLuecke(_Satz s) {
@@ -527,8 +599,7 @@ typedef _Wahl = ({String frage, String antwort, List<String> andere,
       !_zusammenhaengend(s, f[1], bis2)) {
     return null;
   }
-  final original =
-      s.satz.substring(s.woerter[f[0]].start, s.woerter[bis1].end);
+  final original = s.satz.substring(s.woerter[f[0]].start, s.woerter[bis1].end);
   final frage = s.satz
       .replaceRange(s.woerter[f[1]].start, s.woerter[bis2].end, '___')
       .replaceRange(s.woerter[f[0]].start, s.woerter[bis1].end, '___');
@@ -568,13 +639,27 @@ List<_Wahl> _verwechsel(
     final l = _konnektorLuecke(s);
     if (l == null) continue;
     final eigen = _norm(s.zeile['wort'] as String);
+    // Mitten im Satz (nicht Satzteil-Anfang) passen Adverbien und «aber /
+    // doch / denn» als Partikel oft auch («wir haben es insofern versucht»)
+    // ⇒ dort nur Ablenker, die einen Nebensatz oder ein Nomen verlangen.
+    final i = _stelle(s, _teile(s.zeile['wort'] as String));
+    final mitte = i == null || !_beginntSatzteil(s, i);
     final andere = <String>{
       for (final v in (s.zeile['verwechsel'] as List?) ?? const [])
         if (v is Map && v['wort'] is String)
           if (_norm(v['wort'] as String) != eigen &&
-              _passtAlsAblenker(s.zeile, v))
+              _passtAlsAblenker(s.zeile, v) &&
+              !_keinArtAblenker.contains(_norm(v['wort'] as String)) &&
+              !(mitte &&
+                  (v['typ'] == 'nullposition' || v['typ'] == 'adverbial')))
             _wieIm(l.original, _norm(v['wort'] as String)),
     }.toList();
+    if (andere.length < 2) {
+      for (final a in _artFremdeAblenker(s, byId)) {
+        final w = _wieIm(l.original, a);
+        if (andere.length < 3 && !andere.contains(w)) andere.add(w);
+      }
+    }
     if (andere.isEmpty) continue;
     aus.add((
       frage: l.frage,
@@ -584,6 +669,175 @@ List<_Wahl> _verwechsel(
     ));
   }
   return aus;
+}
+
+/// Wörter, die auch als anderes Wort in den Satz passen könnten («da fahren
+/// wir» = dort; «damit fahren wir» = mit ihm; «laut» = Adjektiv) oder zwei
+/// Arten haben — nie Ablenker aus einer anderen Art.
+const _keinArtAblenker = {
+  'da',
+  'damit',
+  'seitdem',
+  'solange',
+  'sowie',
+  'laut',
+  'so',
+  'als',
+  'wie',
+  'während',
+  'doch',
+  'nach',
+  'ob',
+  'bis',
+  'außer',
+  'statt',
+  'anstatt',
+  'insofern',
+  'soweit',
+  'soviel',
+  'sooft',
+};
+
+/// Erste Wörter eines Satzglieds, das Subjekt sein kann.
+const _subjektAnfang = {
+  'ich',
+  'du',
+  'er',
+  'sie',
+  'es',
+  'wir',
+  'ihr',
+  'man',
+  'der',
+  'die',
+  'das',
+  'ein',
+  'eine',
+  'mein',
+  'meine',
+  'dein',
+  'deine',
+  'sein',
+  'seine',
+  'ihre',
+  'unser',
+  'unsere',
+  'euer',
+  'eure',
+  'kein',
+  'keine',
+  'alle',
+  'viele',
+  'niemand',
+  'jemand',
+  'nichts',
+  'alles',
+  'jeder',
+  'jede',
+  'jedes',
+};
+
+bool _subjektartig(String w) =>
+    _subjektAnfang.contains(w.toLowerCase()) ||
+    (w.isNotEmpty && w[0] != w[0].toLowerCase());
+
+/// Ein ganzer Satzteil nach dem Konnektor (kein «…, allerdings nur
+/// knapp»): nur dann entscheidet der Satzbau allein zwischen den Arten.
+/// Präposition mitten im Satz: Artikel im Genitiv/Dativ direkt danach —
+/// «Wasser ___ Cola»
+/// oder «800 Euro ___ Heizung» ließe auch «und» zu.
+bool _vollerSatzteil(_Satz s, int i, int laenge) {
+  final w = s.woerter;
+  final start = i + laenge;
+  if (start + 1 >= w.length) return false;
+  if (s.satz.substring(w[start - 1].end, w[start].start).trim().isNotEmpty) {
+    return false;
+  }
+  final a = w[start][0]!, b = w[start + 1][0]!;
+  bool verb(String x) =>
+      x == x.toLowerCase() &&
+      !_keinVerb.contains(x) &&
+      !_frei.contains(x) &&
+      !_praepWoerter.contains(x);
+  switch ((s.zeile['typ'], s.zeile['stellung'])) {
+    case ('praeposition', _):
+      // Am Satzanfang folgt sowieso das Verb nach dem Nomen ⇒ jede Form.
+      if (_beginntSatzteil(s, i)) return true;
+      return const {
+        'des',
+        'eines',
+        'dem',
+        'einem',
+        'einer',
+        'meines',
+        'meinem',
+        'seines',
+        'seinem',
+        'ihres',
+        'ihrem',
+        'unseres',
+        'unserem',
+        'dieses',
+        'diesem',
+      }.contains(a.toLowerCase());
+    case ('adverbial', 'inversion'):
+      return verb(a) && _subjektartig(b);
+    case ('nullposition', 'no_change'):
+      return _subjektartig(a) && verb(b);
+    case ('nebensatz', 'verb_end'):
+      return _subjektartig(a);
+    default:
+      return false;
+  }
+}
+
+/// Ablenker aus einer ANDEREN Art mit gleicher Bedeutungsgruppe (denn ·
+/// weil · deshalb): je Art einer. EINE richtige Antwort, weil jede Art einen
+/// anderen Satzbau verlangt — Verb am Ende, Verb direkt danach, Position 0,
+/// Nomen. Antwort Lukas 2026-12-18 (Prüfung Deck ⑧): «بله، این‌طوری بساز».
+/// Nur wenn der Konnektor den Satzteil beginnt (Präposition: überall) —
+/// mitten im Satz passt «aber» auch als Partikel («ich aber bin …»).
+List<String> _artFremdeAblenker(
+  _Satz s,
+  Map<String, Map<String, dynamic>> byId,
+) {
+  final z = s.zeile;
+  final typ = z['typ'], rolle = z['rolle'];
+  const arten = {'nullposition', 'nebensatz', 'adverbial', 'praeposition'};
+  if (!arten.contains(typ) || rolle is! String || rolle.isEmpty) {
+    return const [];
+  }
+  final teile = _teile(z['wort'] as String);
+  final i = _stelle(s, teile);
+  if (i == null) return const [];
+  if (typ != 'praeposition' && !_beginntSatzteil(s, i)) return const [];
+  if (!_vollerSatzteil(s, i, teile.length)) return const [];
+  // Jedes Wort mit allen seinen Arten im Deck.
+  final artenJe = <String, Set<String>>{};
+  for (final y in _alleZeilen(byId)) {
+    artenJe
+        .putIfAbsent(_norm(y.z['wort'] as String), () => {})
+        .add('${y.z['typ']}');
+  }
+  final eigen = _norm(z['wort'] as String);
+  final jeArt = <String, String>{};
+  for (final y in _alleZeilen(byId)) {
+    final w = _norm(y.z['wort'] as String);
+    final t = '${y.z['typ']}';
+    if (t == typ || !arten.contains(t) || jeArt.containsKey(t)) continue;
+    if (y.z['rolle'] != rolle || w == eigen) continue;
+    if (artenJe[w]!.length != 1 ||
+        _keinArtAblenker.contains(w) ||
+        _zweiStellungen.contains(w) ||
+        w.contains(' ')) {
+      continue;
+    }
+    jeArt[t] = w;
+  }
+  return [
+    for (final t in arten)
+      if (jeArt[t] case final w?) w,
+  ];
 }
 
 // ── konn_zweiteilig ────────────────────────────────────────────────────────
@@ -604,11 +858,13 @@ List<_Tippen> _zweiteilig(
     if (a.isEmpty || b.isEmpty || a.join(' ') == b.join(' ')) continue;
     // Zwei richtige zweite Teile derselben Karte (je … desto / umso) ⇒
     // getippt wäre auch der andere richtig.
-    if (_zeilen(e).any((y) =>
-        y['teil_a'] is String &&
-        y['teil_b'] is String &&
-        _norm(y['teil_a'] as String) == a.join(' ') &&
-        _teile(y['teil_b'] as String).join(' ') != b.join(' '))) {
+    if (_zeilen(e).any(
+      (y) =>
+          y['teil_a'] is String &&
+          y['teil_b'] is String &&
+          _norm(y['teil_a'] as String) == a.join(' ') &&
+          _teile(y['teil_b'] as String).join(' ') != b.join(' '),
+    )) {
       continue;
     }
     final fa = _fundstellen(s, a);
@@ -695,8 +951,9 @@ List<String> _auchRichtig(Map<String, dynamic> z, Map<String, dynamic> e) {
       if (y['fa'] == z['fa']) _schreibweise(y, e),
     if ('${e['wort']}' case final w
         when _vergleich(w) == _vergleich(z['wort'] as String) ||
-            (z['teil_a'] == null && w.replaceAll(' ', '') ==
-                (z['wort'] as String).replaceAll(' ', '')))
+            (z['teil_a'] == null &&
+                w.replaceAll(' ', '') ==
+                    (z['wort'] as String).replaceAll(' ', '')))
       w,
   };
   for (final a in [...aus, eigen]) {
@@ -707,9 +964,10 @@ List<String> _auchRichtig(Map<String, dynamic> z, Map<String, dynamic> e) {
 }
 
 Set<String> _enWoerter(Object? en) => {
-  for (final t in '${en ?? ''}'
-      .replaceAll(RegExp(r'\(.*?\)'), ' ')
-      .split(RegExp(r'[,;/…]|\.\.\.')))
+  for (final t
+      in '${en ?? ''}'
+          .replaceAll(RegExp(r'\(.*?\)'), ' ')
+          .split(RegExp(r'[,;/…]|\.\.\.')))
     if (t.trim().toLowerCase() case final k when k.isNotEmpty) k,
 };
 
@@ -762,17 +1020,30 @@ String? _muster(String ziel, Iterable<String> andere) {
   final sichtbar = <int>{b.first};
   bool passt(String a) =>
       _maske(a, sichtbar).toLowerCase() == _maske(t, sichtbar).toLowerCase();
-  rest = {for (final a in rest) if (passt(a)) a};
+  rest = {
+    for (final a in rest)
+      if (passt(a)) a,
+  };
   if (rest.isEmpty) return _maske(t, sichtbar);
   sichtbar.add(b.last);
-  rest = {for (final a in rest) if (passt(a)) a};
+  rest = {
+    for (final a in rest)
+      if (passt(a)) a,
+  };
   while (rest.isNotEmpty) {
-    final unterscheidet = b.where((i) =>
-        !sichtbar.contains(i) &&
-        rest.any((a) => a.length > i && a[i].toLowerCase() != t[i].toLowerCase()));
+    final unterscheidet = b.where(
+      (i) =>
+          !sichtbar.contains(i) &&
+          rest.any(
+            (a) => a.length > i && a[i].toLowerCase() != t[i].toLowerCase(),
+          ),
+    );
     if (unterscheidet.isEmpty) return '';
     sichtbar.add(unterscheidet.first);
-    rest = {for (final a in rest) if (passt(a)) a};
+    rest = {
+      for (final a in rest)
+        if (passt(a)) a,
+    };
   }
   if (b.length - sichtbar.length < 1) return '';
   return _maske(t, sichtbar);
@@ -780,8 +1051,13 @@ String? _muster(String ziel, Iterable<String> andere) {
 
 // ── konn_umgekehrt / konn_schreiben ────────────────────────────────────────
 
-typedef _Bedeutung = ({String antwort, List<String> auch, String art,
-    String? muster, Map<String, String> bedeutung});
+typedef _Bedeutung = ({
+  String antwort,
+  List<String> auch,
+  String art,
+  String? muster,
+  Map<String, String> bedeutung,
+});
 
 /// Je Zeile der Karte: Bedeutung + Art ⇒ Schreibweise. Andere Konnektoren
 /// gleicher Art mit gleicher Bedeutung oder gleicher Bedeutungsgruppe
@@ -807,9 +1083,9 @@ List<_Bedeutung> _bedeutungen(
           if (_schreibweise(y.z, byId[y.karte]!) case final w
               when !eigen.contains(_vergleich(w)) &&
                   (_gleicheBedeutung(y.z['fa'], fa) ||
-                      _enWoerter(y.z['en'])
-                          .intersection(_enWoerter(en))
-                          .isNotEmpty ||
+                      _enWoerter(
+                        y.z['en'],
+                      ).intersection(_enWoerter(en)).isNotEmpty ||
                       (y.z['rolle'] != null && y.z['rolle'] == z['rolle'])))
             w,
     ];
@@ -855,8 +1131,10 @@ List<_Tippen> _luecken(
       if (!_zusammenhaengend(s, fa.single, bis)) continue;
       if (_fundstellen(s, b, ab: bis + 1).isEmpty) continue;
       frage = _luecke(s, fa.single, bis);
-      original =
-          s.satz.substring(s.woerter[fa.single].start, s.woerter[bis].end);
+      original = s.satz.substring(
+        s.woerter[fa.single].start,
+        s.woerter[bis].end,
+      );
     } else {
       final l = _konnektorLuecke(s) ?? _ersterTeilLuecke(s);
       if (l == null) continue;
@@ -914,16 +1192,22 @@ List<String> _lueckeAuch(String original, Map<String, dynamic> e) {
 /// Der Satzteil des Konnektors: vom Konnektor bis zum nächsten Satzzeichen,
 /// als Wörter (Zahlen bleiben mit, «25 Tage»). [anzahl] = Wörter des
 /// Konnektors am Anfang.
-typedef _Teil = ({List<String> woerter, int anzahl, int von, int bis,
-    _Satz satz});
+typedef _Teil = ({
+  List<String> woerter,
+  int anzahl,
+  int von,
+  int bis,
+  _Satz satz,
+});
 
 /// Beginnt der Konnektor an Stelle [i] einen Satzteil? Satzanfang, nach
 /// Komma oder nach Satzende («Ich war beim Arzt. Danach bin ich …» —
 /// Prüfung Deck ⑧ 2026-12-18: vorher nur Komma).
 bool _beginntSatzteil(_Satz s, int i) =>
     i == 0 ||
-    RegExp(r'[,.;:!?]')
-        .hasMatch(s.satz.substring(s.woerter[i - 1].end, s.woerter[i].start));
+    RegExp(
+      r'[,.;:!?]',
+    ).hasMatch(s.satz.substring(s.woerter[i - 1].end, s.woerter[i].start));
 
 _Teil? _satzteil(_Satz s) {
   final z = s.zeile;
@@ -940,8 +1224,9 @@ _Teil? _satzteil(_Satz s) {
   if (!_beginntSatzteil(s, i)) return null;
   if (z['typ'] == 'praeposition' &&
       i > 0 &&
-      !RegExp(r'[.;:!?]')
-          .hasMatch(s.satz.substring(w[i - 1].end, w[i].start))) {
+      !RegExp(
+        r'[.;:!?]',
+      ).hasMatch(s.satz.substring(w[i - 1].end, w[i].start))) {
     return null;
   }
   final start = ende0 + 1;
@@ -952,8 +1237,9 @@ _Teil? _satzteil(_Satz s) {
   var ende = start;
   while (ende < w.length) {
     if (ende > start &&
-        RegExp(r'[,.;:!?]')
-            .hasMatch(s.satz.substring(w[ende - 1].end, w[ende].start))) {
+        RegExp(
+          r'[,.;:!?]',
+        ).hasMatch(s.satz.substring(w[ende - 1].end, w[ende].start))) {
       break;
     }
     ende++;
@@ -963,8 +1249,7 @@ _Teil? _satzteil(_Satz s) {
   if (woerter.any((x) => x.isEmpty || RegExp(r'[,.;:!?"«»()]').hasMatch(x))) {
     return null;
   }
-  final anzahl =
-      s.satz.substring(w[i].start, w[ende0].end).split(' ').length;
+  final anzahl = s.satz.substring(w[i].start, w[ende0].end).split(' ').length;
   return (
     woerter: woerter,
     anzahl: anzahl,
@@ -974,49 +1259,238 @@ _Teil? _satzteil(_Satz s) {
   );
 }
 
-String _ohneTeil(_Teil t) =>
-    t.satz.satz.replaceRange(t.von, t.bis, '___');
+String _ohneTeil(_Teil t) => t.satz.satz.replaceRange(t.von, t.bis, '___');
 
 /// Wörter, deren Platz im Satz frei ist (heute, auch, nicht, dort …) — mit
 /// ihnen gäbe es mehrere richtige Reihenfolgen.
 const _frei = {
-  'nicht', 'auch', 'noch', 'schon', 'sehr', 'gern', 'gerne', 'immer', 'oft',
-  'heute', 'morgen', 'gestern', 'jetzt', 'dann', 'hier', 'dort', 'da',
-  'wieder', 'bald', 'doch', 'ja', 'mal', 'sofort', 'endlich', 'zusammen',
-  'allein', 'leider', 'vielleicht', 'wirklich', 'natürlich', 'sicher',
-  'früh', 'spät', 'lange', 'mehr', 'nie', 'selten', 'manchmal', 'zuerst',
-  'später', 'gleich', 'genau', 'fast', 'kaum', 'besonders', 'wohl', 'eben',
-  'einfach', 'trotzdem', 'deshalb', 'dabei', 'darum', 'also', 'so', 'ganz',
-  'etwas', 'gut', 'lieber', 'nur', 'draußen', 'drinnen', 'oben', 'unten',
-  'davon', 'dafür', 'dagegen', 'darüber', 'daran', 'darauf', 'dazu',
-  'damit', 'danach', 'dorthin', 'heim', 'weg', 'zurück', 'überall',
-  'bereits', 'erst', 'wenigstens', 'mindestens', 'zumindest', 'ebenfalls',
-  'ebenso', 'außerdem', 'stets', 'niemals', 'öfter', 'abends', 'morgens',
-  'nachts', 'mittags', 'täglich', 'gerade', 'jemals', 'bisher', 'sonst',
-  'trotz', 'deswegen', 'daher', 'nun', 'neulich', 'plötzlich', 'schnell',
-  'langsam', 'laut', 'leise', 'gemeinsam', 'pünktlich', 'rechtzeitig',
+  'nicht',
+  'auch',
+  'noch',
+  'schon',
+  'sehr',
+  'gern',
+  'gerne',
+  'immer',
+  'oft',
+  'heute',
+  'morgen',
+  'gestern',
+  'jetzt',
+  'dann',
+  'hier',
+  'dort',
+  'da',
+  'wieder',
+  'bald',
+  'doch',
+  'ja',
+  'mal',
+  'sofort',
+  'endlich',
+  'zusammen',
+  'allein',
+  'leider',
+  'vielleicht',
+  'wirklich',
+  'natürlich',
+  'sicher',
+  'früh',
+  'spät',
+  'lange',
+  'mehr',
+  'nie',
+  'selten',
+  'manchmal',
+  'zuerst',
+  'später',
+  'gleich',
+  'genau',
+  'fast',
+  'kaum',
+  'besonders',
+  'wohl',
+  'eben',
+  'einfach',
+  'trotzdem',
+  'deshalb',
+  'dabei',
+  'darum',
+  'also',
+  'so',
+  'ganz',
+  'etwas',
+  'gut',
+  'lieber',
+  'nur',
+  'draußen',
+  'drinnen',
+  'oben',
+  'unten',
+  'davon',
+  'dafür',
+  'dagegen',
+  'darüber',
+  'daran',
+  'darauf',
+  'dazu',
+  'damit',
+  'danach',
+  'dorthin',
+  'heim',
+  'weg',
+  'zurück',
+  'überall',
+  'bereits',
+  'erst',
+  'wenigstens',
+  'mindestens',
+  'zumindest',
+  'ebenfalls',
+  'ebenso',
+  'außerdem',
+  'stets',
+  'niemals',
+  'öfter',
+  'abends',
+  'morgens',
+  'nachts',
+  'mittags',
+  'täglich',
+  'gerade',
+  'jemals',
+  'bisher',
+  'sonst',
+  'trotz',
+  'deswegen',
+  'daher',
+  'nun',
+  'neulich',
+  'plötzlich',
+  'schnell',
+  'langsam',
+  'laut',
+  'leise',
+  'gemeinsam',
+  'pünktlich',
+  'rechtzeitig',
 };
 
 /// Sicher im Nominativ (Subjekt) — «es» / «sie» können auch Objekt sein.
 const _nomSicher = {'ich', 'du', 'er', 'wir', 'ihr', 'man'};
 
 const _nominal = {
-  'ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'man', 'mich', 'dich',
-  'ihn', 'uns', 'euch', 'mir', 'dir', 'ihm', 'ihnen', 'sich',
-  'der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine', 'einen', 'einem',
-  'einer', 'eines', 'kein', 'keine', 'keinen', 'keinem', 'keiner', 'keines',
-  'mein', 'meine', 'meinen', 'meinem', 'meiner', 'meines', 'dein', 'deine',
-  'deinen', 'deinem', 'deiner', 'sein', 'seine', 'seinen', 'seinem',
-  'seiner', 'ihre', 'ihren', 'ihrem', 'ihrer', 'unser', 'unsere',
-  'unseren', 'unserem', 'euer', 'eure', 'jeder', 'jede', 'jeden', 'jedem',
-  'jedes', 'dieser', 'diese', 'diesen', 'diesem', 'dieses', 'alle', 'viele',
-  'einige', 'jemand', 'niemand', 'alles', 'nichts',
+  'ich',
+  'du',
+  'er',
+  'sie',
+  'es',
+  'wir',
+  'ihr',
+  'man',
+  'mich',
+  'dich',
+  'ihn',
+  'uns',
+  'euch',
+  'mir',
+  'dir',
+  'ihm',
+  'ihnen',
+  'sich',
+  'der',
+  'die',
+  'das',
+  'den',
+  'dem',
+  'des',
+  'ein',
+  'eine',
+  'einen',
+  'einem',
+  'einer',
+  'eines',
+  'kein',
+  'keine',
+  'keinen',
+  'keinem',
+  'keiner',
+  'keines',
+  'mein',
+  'meine',
+  'meinen',
+  'meinem',
+  'meiner',
+  'meines',
+  'dein',
+  'deine',
+  'deinen',
+  'deinem',
+  'deiner',
+  'sein',
+  'seine',
+  'seinen',
+  'seinem',
+  'seiner',
+  'ihre',
+  'ihren',
+  'ihrem',
+  'ihrer',
+  'unser',
+  'unsere',
+  'unseren',
+  'unserem',
+  'euer',
+  'eure',
+  'jeder',
+  'jede',
+  'jeden',
+  'jedem',
+  'jedes',
+  'dieser',
+  'diese',
+  'diesen',
+  'diesem',
+  'dieses',
+  'alle',
+  'viele',
+  'einige',
+  'jemand',
+  'niemand',
+  'alles',
+  'nichts',
 };
 
 const _praepWoerter = {
-  'in', 'im', 'ins', 'an', 'am', 'ans', 'auf', 'aus', 'bei', 'beim', 'mit',
-  'nach', 'seit', 'von', 'vom', 'zu', 'zum', 'zur', 'vor', 'hinter', 'über',
-  'unter', 'neben', 'zwischen', 'durch', 'für', 'gegen', 'ohne', 'um',
+  'in',
+  'im',
+  'ins',
+  'an',
+  'am',
+  'ans',
+  'auf',
+  'aus',
+  'bei',
+  'beim',
+  'mit',
+  'nach',
+  'seit',
+  'von',
+  'vom',
+  'zu',
+  'zum',
+  'zur',
+  'vor',
+  'hinter',
+  'über',
+  'unter',
+  'neben',
+  'zwischen',
+  'durch',
+  'für',
+  'gegen',
+  'ohne',
+  'um',
   'bis',
 };
 
@@ -1064,9 +1538,24 @@ bool _satzbauEindeutig(_Teil t) {
     // niemand» ⇒ keine zweite Präpositionalgruppe.
     return nominale <= 2 &&
         !rest.any(_praepWoerter.contains) &&
-        rest.where((x) => _nominal.contains(x) &&
-            const {'mich', 'dich', 'ihn', 'uns', 'euch', 'mir', 'dir', 'ihm',
-              'ihnen', 'sich'}.contains(x)).isEmpty;
+        rest
+            .where(
+              (x) =>
+                  _nominal.contains(x) &&
+                  const {
+                    'mich',
+                    'dich',
+                    'ihn',
+                    'uns',
+                    'euch',
+                    'mir',
+                    'dir',
+                    'ihm',
+                    'ihnen',
+                    'sich',
+                  }.contains(x),
+            )
+            .isEmpty;
   }
   final verb = _verbStelle(t);
   if (verb == null) return false;
@@ -1075,7 +1564,8 @@ bool _satzbauEindeutig(_Teil t) {
   final subjekt = z['stellung'] == 'inversion'
       ? (rest.length > 1 ? rest[1] : '')
       : rest.first;
-  final sicher = _nomSicher.contains(subjekt) ||
+  final sicher =
+      _nomSicher.contains(subjekt) ||
       (nominale == 1 && (subjekt == 'es' || subjekt == 'sie'));
   if (!sicher && nominale >= 2) return false;
   if (!sicher && rest.any(_praepWoerter.contains)) return false;
@@ -1090,8 +1580,12 @@ List<_Teil> _satzteile(
     if (_satzteil(s) case final t?) t,
 ];
 
-typedef _VerbWahl = ({String frage, String antwort, List<String> falsch,
-    Map<String, String> hinweis});
+typedef _VerbWahl = ({
+  String frage,
+  String antwort,
+  List<String> falsch,
+  Map<String, String> hinweis,
+});
 
 List<_VerbWahl> _verbstellen(
   Map<String, dynamic> e,
@@ -1123,14 +1617,47 @@ List<_VerbWahl> _verbstellen(
       if (p == n + 1 && _nominal.contains(vorher)) return true;
       return _praepWoerter.contains(vorher) ||
           (_nominal.contains(vorher) &&
-              !const {'ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'man',
-                'mich', 'dich', 'ihn', 'uns', 'euch', 'mir', 'dir', 'ihm',
-                'ihnen', 'sich', 'alle', 'alles', 'nichts', 'jemand',
-                'niemand', 'viele', 'einige'}.contains(vorher));
+              !const {
+                'ich',
+                'du',
+                'er',
+                'sie',
+                'es',
+                'wir',
+                'ihr',
+                'man',
+                'mich',
+                'dich',
+                'ihn',
+                'uns',
+                'euch',
+                'mir',
+                'dir',
+                'ihm',
+                'ihnen',
+                'sich',
+                'alle',
+                'alles',
+                'nichts',
+                'jemand',
+                'niemand',
+                'viele',
+                'einige',
+              }.contains(vorher));
     }
+
+    // jedoch, doch, trotzdem …: Verb direkt danach, nach dem Subjekt und (als
+    // Konjunktion) am Ende können alle richtig sein ⇒ nie als falsche Wahl.
+    final zwei = _zweiStellungen.contains(
+      _norm(t.satz.zeile['wort'] as String),
+    );
     final falsch = <String>{
       for (var p = n; p <= ohne.length; p++)
-        if (p != v && mit(p) != richtig && klarFalsch(p)) mit(p),
+        if (p != v &&
+            mit(p) != richtig &&
+            klarFalsch(p) &&
+            !(zwei && (p == n || p == n + 1 || p == ohne.length)))
+          mit(p),
     }.toList();
     if (falsch.isEmpty) continue;
     aus.add((
@@ -1163,8 +1690,9 @@ _VerbWahl? _zuInfinitivStelle(_Satz s) {
   final w = s.woerter;
   var ende = i + 1;
   while (ende < w.length &&
-      !RegExp(r'[,.;:!?]')
-          .hasMatch(s.satz.substring(w[ende - 1].end, w[ende].start))) {
+      !RegExp(
+        r'[,.;:!?]',
+      ).hasMatch(s.satz.substring(w[ende - 1].end, w[ende].start))) {
     ende++;
   }
   final von = w[i].start, bis = w[ende - 1].end;
@@ -1189,9 +1717,25 @@ _VerbWahl? _zuInfinitivStelle(_Satz s) {
       if (!_praepWoerter.contains(ohne[p].toLowerCase()) &&
           (p == 1 ||
               _praepWoerter.contains(ohne[p - 1].toLowerCase()) ||
-              const {'der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine',
-                'einen', 'einem', 'einer', 'eines', 'kein', 'keine',
-                'keinen', 'keinem', 'keiner'}.contains(ohne[p - 1].toLowerCase())))
+              const {
+                'der',
+                'die',
+                'das',
+                'den',
+                'dem',
+                'des',
+                'ein',
+                'eine',
+                'einen',
+                'einem',
+                'einer',
+                'eines',
+                'kein',
+                'keine',
+                'keinen',
+                'keinem',
+                'keiner',
+              }.contains(ohne[p - 1].toLowerCase())))
         mit(p),
   }..remove(richtig);
   if (falsch.isEmpty) return null;
@@ -1247,9 +1791,11 @@ List<_Tippen> _artikel(
       // Mit Übersetzung: «anhand der Fotos» / «des Fotos» unterscheidet nur
       // die Zahl (عکس‌ها / عکس).
       hinweis: {
-        'fa': '${s.hinweis['fa']}\n$kasus · '
+        'fa':
+            '${s.hinweis['fa']}\n$kasus · '
             '${bestimmt ? 'حرف تعریف معین (der/die/das)' : 'حرف تعریف نامعین (ein/eine)'}',
-        'en': '${s.hinweis['en']}\n$kasus · '
+        'en':
+            '${s.hinweis['en']}\n$kasus · '
             '${bestimmt ? 'definite article' : 'indefinite article'}',
       },
     ));
@@ -1266,10 +1812,10 @@ bool konnektorUebungPasst(
 ) {
   if (_zeilen(e).isEmpty) return false;
   return switch (uebung) {
-    uebungKonnUmgekehrt || uebungKonnSchreiben => _bedeutungen(e, byId).isNotEmpty,
+    uebungKonnUmgekehrt ||
+    uebungKonnSchreiben => _bedeutungen(e, byId).isNotEmpty,
     uebungKonnLuecke => _luecken(e, byId).isNotEmpty,
-    uebungKonnSatzbau =>
-      _satzteile(e, byId).any(_satzbauEindeutig),
+    uebungKonnSatzbau => _satzteile(e, byId).any(_satzbauEindeutig),
     uebungKonnVerbstelle => _verbstellen(e, byId).isNotEmpty,
     uebungKonnArtikel => _artikel(e, byId).isNotEmpty,
     uebungKonnStellung => _stellungZeilen(e).isNotEmpty,

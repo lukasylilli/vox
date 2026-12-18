@@ -10,7 +10,11 @@ import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/features/leitner/data/konnektor_fragen.dart'
-    show konnStellungAntworten, konnGruppenName, konnMusterAnzeige, konnUmformungen;
+    show
+        konnStellungAntworten,
+        konnGruppenName,
+        konnMusterAnzeige,
+        konnUmformungen;
 import 'package:vox/features/leitner/data/lektion_pruefung.dart'
     show lektionsFragen;
 import 'package:vox/features/leitner/data/uebung_fragen.dart';
@@ -232,25 +236,32 @@ void main() {
     final dank = _alle(uebungKonnUmformung, karte('praeposition_dank'), byId);
     expect(dank, isNotEmpty);
     for (final x in dank) {
-      expect(x.optionen.map((o) => o.toLowerCase()).toSet(),
-          {'da', 'darum', 'dank'});
+      expect(x.optionen.map((o) => o.toLowerCase()).toSet(), {
+        'da',
+        'darum',
+        'dank',
+      });
     }
   });
 
-  test('konn_verbstelle: nach Satzende und mit zu-Infinitiv (Deck ⑧ 2026-12-18)',
-      () {
-    // «Ich war beim Arzt. Danach bin ich …» — Satzteil beginnt nach Punkt.
-    final danach = _alle(uebungKonnVerbstelle, karte('adverb_danach'), byId);
-    expect(danach.map((q) => q.antwort),
-        contains('Danach bin ich in die Apotheke gegangen'));
-    // um … zu: «zu + Infinitiv» am Ende, nie vor einer Präpositionalgruppe.
-    final um = _alle(uebungKonnVerbstelle, karte('konjunktion_um_zu'), byId);
-    expect(um, isNotEmpty);
-    for (final q in um) {
-      expect(q.antwort, matches(RegExp(r'zu \p{L}+$', unicode: true)));
-      expect(q.optionen.where((o) => o == q.antwort).length, 1);
-    }
-  });
+  test(
+    'konn_verbstelle: nach Satzende und mit zu-Infinitiv (Deck ⑧ 2026-12-18)',
+    () {
+      // «Ich war beim Arzt. Danach bin ich …» — Satzteil beginnt nach Punkt.
+      final danach = _alle(uebungKonnVerbstelle, karte('adverb_danach'), byId);
+      expect(
+        danach.map((q) => q.antwort),
+        contains('Danach bin ich in die Apotheke gegangen'),
+      );
+      // um … zu: «zu + Infinitiv» am Ende, nie vor einer Präpositionalgruppe.
+      final um = _alle(uebungKonnVerbstelle, karte('konjunktion_um_zu'), byId);
+      expect(um, isNotEmpty);
+      for (final q in um) {
+        expect(q.antwort, matches(RegExp(r'zu \p{L}+$', unicode: true)));
+        expect(q.optionen.where((o) => o == q.antwort).length, 1);
+      }
+    },
+  );
 
   test('konn_bausteine: Position 0 — Pronomen, dann «Verb + Rest»', () {
     final q = _alle(uebungKonnBausteine, karte('konjunktion_aber'), byId);
@@ -302,14 +313,37 @@ void main() {
   });
 
   test('konn_verwechsel: nie gleiche Übersetzung, nie gleiche Art', () {
-    // weil/da beide «چون»; zumal gleiche Art ⇒ für weil keine Ablenker.
-    expect(
-      uebungPasst(uebungKonnVerwechsel, karte('konjunktion_weil'), byId),
-      isFalse,
-    );
+    // weil/da beide «چون», zumal gleiche Art ⇒ nie Ablenker für weil; seit
+    // 2026-12-18 (Lukas) Ablenker aus ANDEREN Arten gleicher Bedeutung
+    // (denn · daher · angesichts): der Satzbau entscheidet.
+    final weil = _alle(uebungKonnVerwechsel, karte('konjunktion_weil'), byId);
+    expect(weil, isNotEmpty);
+    for (final x in weil) {
+      final o = x.optionen.map((w) => w.toLowerCase()).toSet();
+      expect(o.intersection({'da', 'zumal', 'weshalb', 'damit'}), isEmpty);
+      expect(o, contains('denn'));
+    }
     final q = _alle(uebungKonnVerwechsel, karte('konjunktion_aber'), byId);
     expect(q, isNotEmpty);
-    expect(q.first.optionen.toSet(), {'aber', 'sondern'});
+    expect(q.every((x) => x.optionen.contains('sondern')), isTrue);
+    // Ellipse («…, ___ nur knapp»): «allerdings nur knapp» wäre auch
+    // richtig ⇒ keine Ablenker aus anderer Art.
+    for (final x in _alle(
+      uebungKonnVerwechsel,
+      karte('konjunktion_wenngleich'),
+      byId,
+    )) {
+      expect(x.frage, isNot(contains('nur knapp')));
+    }
+    // Mitten im Satz nie Adverb/«aber» als Ablenker («wir haben es ___
+    // versucht» ⇐ insofern).
+    for (final x in _alle(
+      uebungKonnVerwechsel,
+      karte('adverb_jedenfalls'),
+      byId,
+    )) {
+      expect(x.frage, isNot(contains('wir haben es ___ versucht')));
+    }
     // Relativpronomen: das / welches beide richtig ⇒ keine Frage.
     expect(
       uebungPasst(uebungKonnVerwechsel, karte('pronomen_der'), byId),
@@ -521,8 +555,11 @@ void main() {
       expect(muster(q), 'u _'); // ohne / statt / außer … zu passen nicht
     }
     // Gleiche Teile (teils … teils): beide Stellen Lücke, ein Wort tippen.
-    for (final q
-        in _alle(uebungKonnLuecke, karte('konjunktion_teils_teils'), byId)) {
+    for (final q in _alle(
+      uebungKonnLuecke,
+      karte('konjunktion_teils_teils'),
+      byId,
+    )) {
       expect('___'.allMatches(q.frage).length, 2);
       expect(q.frage, isNot(contains('teils')));
       expect(q.richtig('teils'), isTrue);
@@ -539,14 +576,17 @@ void main() {
     );
     expect(weil.map((q) => q.antwort), contains('weil sie krank ist'));
     // Nullposition (aber ich habe keine Zeit = aber keine Zeit habe ich),
-    // zweiteilige und doppelte Wortstellung (jedoch): keine Frage.
+    // zweiteilige: keine Frage. jedoch / trotzdem seit 2026-12-18 (Lukas)
+    // wie das Deck: Position 1, Verb an Position 2.
+    expect(
+      _alle(uebungKonnSatzbau, karte('adverb_jedoch'), byId).first.antwort,
+      'jedoch haben wir kein Geld',
+    );
     for (final k in [
       'konjunktion_aber',
       'konjunktion_denn',
       'konjunktion_entweder_oder',
-      'adverb_jedoch',
       'konjunktion_doch',
-      'adverb_trotzdem',
     ]) {
       expect(
         uebungPasst(uebungKonnSatzbau, karte(k), byId),
@@ -578,10 +618,17 @@ void main() {
     )) {
       expect(x.optionen, isNot(contains('Als wir ankamen in Wien')));
     }
-    expect(
-      uebungPasst(uebungKonnVerbstelle, karte('adverb_jedoch'), byId),
-      isFalse,
-    );
+    // jedoch / doch: die zweite richtige Stellung ist nie eine falsche Wahl.
+    for (final x in _alle(uebungKonnVerbstelle, karte('adverb_jedoch'), byId)) {
+      expect(x.optionen, isNot(contains('jedoch wir haben kein Geld')));
+    }
+    for (final x in _alle(
+      uebungKonnVerbstelle,
+      karte('konjunktion_doch'),
+      byId,
+    )) {
+      expect(x.optionen, isNot(contains('doch hatte ich seine Nummer nicht')));
+    }
     expect(
       uebungPasst(uebungKonnVerbstelle, karte('praeposition_wegen'), byId),
       isFalse,
