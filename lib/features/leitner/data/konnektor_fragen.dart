@@ -834,10 +834,7 @@ List<String> _artFremdeAblenker(
     }
     jeArt[t] = w;
   }
-  return [
-    for (final t in arten)
-      if (jeArt[t] case final w?) w,
-  ];
+  return [for (final t in arten) ?jeArt[t]];
 }
 
 // ── konn_zweiteilig ────────────────────────────────────────────────────────
