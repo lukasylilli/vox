@@ -91,3 +91,4 @@
 - `temp/uebungen-feste` (2026-12-17 gemergt: Übungen Stufe 2b — feste Übungen im Leitner, alte Deck-Quiz in der Sammlung)
 - `temp/deck-seite-uebungen` (2026-12-18 gemergt: Deck-Seite zeigt Wörter und Übungen)
 - `temp/bausteine-gemischt` (2026-12-18 gemergt: Bausteine nie schon richtig gemischt — Prüfung Deck ⑧)
+- `temp/deck8-luecken` (2026-12-18 gemergt: Deck ⑧ konn_luecke für alle Karten, konn_gruppe je … desto)
