@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-19 — دک ② نوع‌های تمرین ثبت شد:** پیام Lukas (سه متغیر، چهار جا برای همه‌ی دک‌ها) عیناً در `docs/zukunft/UEBUNGEN.md` «۴م»؛ PLAN «قدم بعدی» به‌روز. هنوز کدی ساخته نشده.
+
 - **2026-12-19 (تمرین‌ها — deck ① Nomen · Verb · Adjektiv + Präposition)** — Lukas نوع‌ها را گفت (متن عیناً در `docs/zukunft/UEBUNGEN.md` «۴ل»). شش نوع تازه در `leitner/data/nva_fragen.dart`: `nva_schreiben` (املا)، `nva_bedeutung` (معنی در جمله)، `nva_umgekehrt` (کارت برعکس)، `nva_wahl_wort` (اسم/فعل/صفت در جای خالی)، `nva_wahl_praep` (حرف اضافه در جای خالی)، `nva_formen` (یکی داده شده، بقیه در چند خانه)؛ فیلد فهرست `nva` (کارت‌های کتاب دک ①)؛ کد نمایش: چند خانه‌ی تایپی و گزینه‌ی فارسی/انگلیسی. ۱٬۳۰۳ ⇐ ۳٬۲۵۸ تمرین. نگهبان `test/nva_fragen_test.dart`. ثبت شد: کارهای آینده‌ی deck ③ (حرف‌های اضافه، Wechselpräpositionen). شاخه‌ی `temp/deck1-uebungen` ⇒ main.
 - **2026-12-18 (تمرین‌ها — اصلاح deck ⑧، دور ۳)** — دو جواب Lukas: jedoch و هم‌خانواده‌ها مثل دک در همه‌ی تمرین‌ها؛ گزینه‌های «گیج‌کننده» از نوع دیگر با همان معنی. `konn_verwechsel` ۱۲ ⇐ ۱۲۳، `konn_verbstelle` ۹۱ ⇐ ۹۹، `konn_bausteine` ۹۵ ⇐ ۱۰۴، `konn_satzbau` ۸۸ ⇐ ۹۵، `konn_stellung` ۱۱۳ ⇐ ۱۲۳. یک خطای قدیمی هم رفع شد (گزینه‌ی قید وسط جمله). شاخه‌ی `temp/deck8-runde3` سبز ⇒ main.
 - **2026-12-18 (تمرین‌ها — قاعده‌ی گزارش + اصلاح deck ⑧، دور ۲)** — قاعده‌ی تازه‌ی Lukas: آخر هر جلسه‌ی تمرین گزارش «دک … — انواع تمرین: <نوع> n تمرین» (ابزار تازه‌ی `tool/uebungen_bericht.dart`) و ⛔ پیش از هر دک تازه Lukas نوع‌ها را می‌گوید (PLAN قاعده‌ی ۵ و ۶). دور ۲: `konn_umformung` ۱۸ ⇐ ۳۶ (سه‌تایی‌های تازه)، `konn_bausteine` ۹۲ ⇐ ۹۵ (Position 0). شاخه‌ی `temp/deck8-runde2` سبز ⇒ main.
