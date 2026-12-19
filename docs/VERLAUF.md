@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-19 — دک ③ نوع‌های تمرین ثبت شد:** پیام Lukas (متغیرهای نومیناتیو/داتیو/اکوزاتیو، صفت، فعل، معنی، زمان/ضمیر) عیناً در `docs/zukunft/UEBUNGEN.md` «۴ن» + طرح پیشنهادی؛ PLAN به‌روز. منتظر تأیید؛ کدی ساخته نشده.
+
 - **2026-12-19 — تمرین‌های دک ② ساخته شد:** ۲۲۱ جمله (`assets/data/verb_praep_uebungen.json` ⇒ فیلد `vp`)، `lib/features/leitner/data/vp_fragen.dart` (vp_wahl_verb، vp_satz، vp_da، vp_unterschied، vp_fest)، چهار نوع مشترک `nva_*` برای کارت‌های دک ②، برچسب‌های fa/en، نگهبان `test/vp_fragen_test.dart`؛ ۹۵۲ تمرین؛ جزئیات UEBUNGEN «۴م». شاخه‌ی `temp/deck2-uebungen`.
 
 - **2026-12-19 — دک ② نوع‌های تمرین ثبت شد:** پیام Lukas (سه متغیر، چهار جا برای همه‌ی دک‌ها) عیناً در `docs/zukunft/UEBUNGEN.md` «۴م»؛ PLAN «قدم بعدی» به‌روز. هنوز کدی ساخته نشده.
