@@ -311,7 +311,10 @@ class _LektionsPruefungScreenState
             // Lukas 2026-12-07: offensichtliche Antworten werden getippt,
             // die Reihenfolge mit Bausteinen gelegt.
             if (f.schreiben)
-              UebungTippFeld(key: ValueKey('tipp_$_i'), onAntwort: _antworten)
+              UebungTippFeld(
+                  key: ValueKey('tipp_$_i'),
+                  felder: f.felder,
+                  onAntwort: _antworten)
             else if (f.ordnen)
               UebungBausteine(
                   key: ValueKey('bausteine_$_i'),
@@ -323,7 +326,7 @@ class _LektionsPruefungScreenState
                 padding: const EdgeInsets.only(bottom: AppSizes.sm),
                 child: VoxButton.secondary(
                   key: ValueKey('lektion_option_$o'),
-                  label: o,
+                  label: f.zeige(o, fa),
                   expand: true,
                   size: VoxButtonSize.large,
                   onPressed: () => _antworten(o),

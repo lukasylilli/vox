@@ -52,10 +52,15 @@ void main() {
   try {
     // Deck ⑧: Deck-Zeilen der Konnektoren an ihre Karten (Übungen).
     final konn = File(vokabKonnektorenDatei);
+    // Deck ①: Karten des Buchs bekommen das Feld `nva` (Übungen).
+    final buecher = File('assets/buecher/buecher.json');
     index = vokabIndexBauen(karten,
         konnektoren: konn.existsSync()
             ? (jsonDecode(konn.readAsStringSync()) as List)
-            : const []);
+            : const [],
+        nvaKarten: buecher.existsSync()
+            ? vokabNvaKarten(jsonDecode(buecher.readAsStringSync()))
+            : const {});
   } on VokabIndexFehler catch (e) {
     fehler.addAll(e.gruende);
     index = const {};

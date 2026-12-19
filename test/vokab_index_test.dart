@@ -411,11 +411,16 @@ void main() {
           f.path.replaceAll('\\', '/'): f.readAsStringSync(),
       };
       // Wie tool/vokab_index.dart: Deck ⑧ hängt seine Zeilen an (Übungen).
+      // Deck ①: Karten des Buchs tragen das Feld `nva` (Übungen).
       final konn = File(vokabKonnektorenDatei);
+      final buecher = File('assets/buecher/buecher.json');
       final frisch = vokabIndexBauen(echteKarten(),
           konnektoren: konn.existsSync()
               ? jsonDecode(konn.readAsStringSync()) as List
-              : const []);
+              : const [],
+          nvaKarten: buecher.existsSync()
+              ? vokabNvaKarten(jsonDecode(buecher.readAsStringSync()))
+              : const {});
       expect(aufPlatte.keys.toSet(), frisch.keys.toSet(),
           reason: 'Index veraltet — ein Workflow baut ihn nicht neu.');
       for (final d in frisch.keys) {

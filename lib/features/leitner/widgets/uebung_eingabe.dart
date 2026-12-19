@@ -13,41 +13,58 @@ import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/vox_button.dart';
 
 class UebungTippFeld extends StatefulWidget {
-  const UebungTippFeld({super.key, required this.onAntwort});
+  const UebungTippFeld(
+      {super.key, required this.onAntwort, this.felder = const []});
   final ValueChanged<String> onAntwort;
+
+  /// Mehrere Felder (Deck ①, nva_formen): je Feld eine Beschriftung; die
+  /// Antwort sind die Felder mit «\n» verbunden. Leer ⇒ ein Feld.
+  final List<String> felder;
 
   @override
   State<UebungTippFeld> createState() => _UebungTippFeldState();
 }
 
 class _UebungTippFeldState extends State<UebungTippFeld> {
-  final _c = TextEditingController();
+  late final List<TextEditingController> _c = [
+    for (var i = 0; i < (widget.felder.isEmpty ? 1 : widget.felder.length); i++)
+      TextEditingController()
+  ];
 
   @override
   void dispose() {
-    _c.dispose();
+    for (final c in _c) {
+      c.dispose();
+    }
     super.dispose();
   }
+
+  void _senden() => widget.onAntwort([for (final c in _c) c.text].join('\n'));
 
   @override
   Widget build(BuildContext context) => Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          TextField(
-            key: const ValueKey('uebung_tippfeld'),
-            controller: _c,
-            textDirection: TextDirection.ltr,
-            autocorrect: false,
-            enableSuggestions: false,
-            decoration: InputDecoration(
-                border: const OutlineInputBorder(),
-                hintText: AppL10n.t(context, 'uebung_schreiben')),
-            onSubmitted: widget.onAntwort,
-          ),
+          for (var i = 0; i < _c.length; i++) ...[
+            if (i > 0) const SizedBox(height: AppSizes.sm),
+            TextField(
+              key: ValueKey(i == 0 ? 'uebung_tippfeld' : 'uebung_tippfeld_$i'),
+              controller: _c[i],
+              textDirection: TextDirection.ltr,
+              autocorrect: false,
+              enableSuggestions: false,
+              decoration: InputDecoration(
+                  border: const OutlineInputBorder(),
+                  labelText:
+                      widget.felder.isEmpty ? null : widget.felder[i],
+                  hintText: AppL10n.t(context, 'uebung_schreiben')),
+              onSubmitted: i == _c.length - 1 ? (_) => _senden() : null,
+            ),
+          ],
           const SizedBox(height: AppSizes.md),
           VoxButton.primary(
             label: AppL10n.t(context, 'uebung_pruefen'),
-            onPressed: () => widget.onAntwort(_c.text),
+            onPressed: _senden,
           ),
         ],
       );

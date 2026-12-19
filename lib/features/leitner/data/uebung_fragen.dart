@@ -20,7 +20,8 @@
 //          Schreiben wird GENAU verglichen (Entscheidung 5).
 //          Deck ③: kasus_fragen.dart · Deck ④: reflexiv_fragen.dart ·
 //          Deck ⑤: trennbar_fragen.dart · Deck ⑥: unregelm_fragen.dart ·
-//          Deck ⑦: modal_fragen.dart · Deck ⑧: konnektor_fragen.dart.
+//          Deck ⑦: modal_fragen.dart · Deck ⑧: konnektor_fragen.dart ·
+//          Deck ① (weitere sechs, 2026-12-19): nva_fragen.dart.
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
@@ -32,6 +33,7 @@ import 'trennbar_fragen.dart';
 import 'modal_fragen.dart';
 import 'konnektor_fragen.dart';
 import 'unregelm_fragen.dart';
+import 'nva_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
 export 'reflexiv_fragen.dart'
@@ -70,6 +72,15 @@ export 'konnektor_fragen.dart'
         uebungKonnKasus,
         uebungKonnVerwechsel,
         uebungKonnGruppe;
+export 'nva_fragen.dart'
+    show
+        uebungenNva,
+        uebungNvaBedeutung,
+        uebungNvaUmgekehrt,
+        uebungNvaSchreiben,
+        uebungNvaWahlWort,
+        uebungNvaWahlPraep,
+        uebungNvaFormen;
 export 'modal_fragen.dart'
     show
         uebungenModal,
@@ -130,11 +141,15 @@ const uebungenImmerSchreiben = {
   uebungKonnSchreiben,
   uebungKonnLuecke,
   uebungKonnArtikel,
+  // Deck ① (Lukas 2026-12-19): «املا» und «eine Form gezeigt, die übrigen
+  // gefragt» werden getippt.
+  uebungNvaSchreiben,
+  uebungNvaFormen,
 };
 
 /// Übungen zum Aufdecken (selbst bewertet, Lukas 2026-12-17) — nie in der
 /// Prüfung nach Lektionen.
-const uebungenAufdecken = {uebungKonnUmgekehrt};
+const uebungenAufdecken = {uebungKonnUmgekehrt, uebungNvaUmgekehrt};
 
 /// FESTE Übungen ohne eigene Wortkarte (Lukas 2026-12-17, Stufe 2 «alte
 /// Übungen ordnen»): Grammatik-Übungen und die früheren Quiz der Decks
@@ -151,6 +166,13 @@ const uebungenNeu = [
   uebungFragewort,
   uebungFamilieFormen,
   uebungFamilieLuecke,
+  // Deck ① (Lukas 2026-12-19) — Reihenfolge seiner Liste.
+  uebungNvaSchreiben,
+  uebungNvaBedeutung,
+  uebungNvaUmgekehrt,
+  uebungNvaWahlWort,
+  uebungNvaWahlPraep,
+  uebungNvaFormen,
   uebungKasusTyp,
   uebungKasusArtikel,
   uebungKasusPronomen,
@@ -274,7 +296,27 @@ class UebungFrage {
     this.auchRichtig = const [],
     this.aufdecken = false,
     this.fest,
+    this.felder = const [],
+    this.teilAntworten = const [],
+    this.optionenText = const {},
   });
+
+  /// Mehrere Felder zum Tippen (Deck ①, Lukas 2026-12-19: «eine Form
+  /// gezeigt, die übrigen gefragt»): Beschriftung je Feld; die Eingabe ist
+  /// die Felder mit «\n» verbunden, jedes muss [teilAntworten] gleich sein.
+  final List<String> felder;
+  final List<String> teilAntworten;
+
+  /// Anzeige einer Option in der Sprache des Nutzers (Deck ①, «معنی»):
+  /// Option ⇒ {fa, en}. Fehlt sie, wird die Option selbst gezeigt.
+  final Map<String, Map<String, String>> optionenText;
+
+  /// Text einer Option (oder der Antwort) für die Anzeige.
+  String zeige(String o, bool fa) {
+    final t = optionenText[o];
+    if (t == null) return o;
+    return (fa ? t['fa'] : t['en']) ?? o;
+  }
 
   /// Feste Übung ([uebungFest]): die Übung selbst (Grammatik-Modell, Ansicht
   /// UebungKarte). Dann gelten [frage]/[antwort]/[optionen] nicht.
@@ -314,6 +356,14 @@ class UebungFrage {
   /// Genau wie gespeichert — nur Leerzeichen (am Rand, doppelt) und «…»
   /// zählen nicht («entweder oder» = «entweder … oder»).
   bool richtig(String eingabe) {
+    if (teilAntworten.isNotEmpty) {
+      final teile = eingabe.split('\n');
+      if (teile.length != teilAntworten.length) return false;
+      for (var i = 0; i < teile.length; i++) {
+        if (_glatt(teile[i]) != _glatt(teilAntworten[i])) return false;
+      }
+      return true;
+    }
     final e = _glatt(eingabe);
     return e == _glatt(antwort) || auchRichtig.any((a) => _glatt(a) == e);
   }
@@ -409,6 +459,7 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   if (uebungenKonnektoren.contains(uebung)) {
     return konnektorUebungPasst(uebung, e, byId);
   }
+  if (uebungenNva.contains(uebung)) return nvaUebungPasst(uebung, e, byId);
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -464,6 +515,9 @@ UebungFrage? uebungFrage(
   if (uebungenKonnektoren.contains(uebung)) {
     return konnektorUebungFrage(uebung, e, byId,
         schreiben: schreiben, zufall: r);
+  }
+  if (uebungenNva.contains(uebung)) {
+    return nvaUebungFrage(uebung, e, byId, zufall: r);
   }
   final pk = _pk(e)!;
   final id = e['id'] as String;

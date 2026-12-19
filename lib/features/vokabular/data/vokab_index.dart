@@ -502,8 +502,14 @@ List<Map<String, dynamic>> vokabIndexZusammen(
 /// Wirft [VokabIndexFehler] wie [vokabIndexEintraege].
 Map<String, String> vokabIndexBauen(
     Map<String, Map<String, dynamic>> kartenNachPfad,
-    {List<Object?> konnektoren = const []}) {
+    {List<Object?> konnektoren = const [],
+    Set<String> nvaKarten = const {}}) {
   final eintraege = vokabIndexEintraege(kartenNachPfad);
+  // Deck ① (Lukas 2026-12-19): Karten des Buchs «Nomen · Verb · Adjektiv +
+  // Präposition» — nur sie bekommen die Übungen von nva_fragen.dart.
+  for (final e in eintraege) {
+    if (nvaKarten.contains(e['id'])) e['nva'] = true;
+  }
   // Deck ⑧ (Lukas 2026-12-16, ۴ک (د)): die Deck-Zeilen hängen an der Karte
   // ihrer Bedeutung (Feld `karte`) — die sieben Übungen lesen nur den Index.
   final konn = vokabKonnektorZeilen(konnektoren);
@@ -939,6 +945,21 @@ Future<Set<String>> vokabIndexIdsHolen(
 
 /// Datei der Deck-Zeilen von Deck ⑧ (Konnektoren).
 const vokabKonnektorenDatei = 'assets/data/konnektoren_data.json';
+
+/// Buch von Deck ① (Lukas 2026-12-19) — Index-Feld `nva` (nva_fragen.dart).
+const vokabNvaBuch = 'nomen_verb_adjektiv_praeposition';
+
+/// Karten-ids von [vokabNvaBuch] aus dem Text von assets/buecher/buecher.json.
+Set<String> vokabNvaKarten(Object? buecherJson) {
+  final liste = buecherJson is Map ? buecherJson['buecher'] : buecherJson;
+  if (liste is! List) return const {};
+  for (final b in liste) {
+    if (b is Map && b['id'] == vokabNvaBuch && b['karten'] is List) {
+      return {for (final k in b['karten'] as List) if (k is String) k};
+    }
+  }
+  return const {};
+}
 
 /// Deck ⑧: Zeilen aus [vokabKonnektorenDatei] ⇒ je Karte (Feld `karte`) die
 /// Einträge des Index-Felds `konnektor`: Konnektor der Zeile, Art,

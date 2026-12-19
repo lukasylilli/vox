@@ -34,6 +34,7 @@ import '../../pruefungen/controllers/uebungen_controller.dart'
 import '../controllers/leitner_controller.dart';
 import '../data/standard_decks.dart' show standardDeckPraefix;
 import '../data/uebung_fragen.dart';
+import '../widgets/uebung_eingabe.dart' show UebungTippFeld;
 
 class UebungSitzungScreen extends ConsumerStatefulWidget {
   const UebungSitzungScreen(
@@ -467,7 +468,8 @@ class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
               Padding(
                 padding: const EdgeInsets.only(bottom: AppSizes.sm),
                 child: _Option(
-                  text: o,
+                  text: f.zeige(o, fa),
+                  rtl: fa && f.optionenText.containsKey(o),
                   zustand: !beantwortet
                       ? null
                       : o == f.antwort
@@ -476,6 +478,14 @@ class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
                   onTap: beantwortet ? null : () => _antworten(o),
                 ),
               )
+          else if (f.felder.isNotEmpty)
+            // Mehrere Felder (Deck ① nva_formen, Lukas 2026-12-19).
+            beantwortet
+                ? const SizedBox.shrink()
+                : UebungTippFeld(
+                    key: ValueKey('felder_${f.wortId}_${f.uebung}'),
+                    felder: f.felder,
+                    onAntwort: _antworten)
           else ...[
             TextField(
               key: const ValueKey('uebung_eingabe'),
@@ -504,7 +514,8 @@ class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
             Text(
               ok
                   ? AppL10n.t(context, 'uebung_richtig')
-                  : '${AppL10n.t(context, 'uebung_falsch')} ${f.antwort}',
+                  : '${AppL10n.t(context, 'uebung_falsch')} '
+                      '${f.zeige(f.antwort, fa)}',
               key: const ValueKey('uebung_ergebnis'),
               textAlign: TextAlign.center,
               style: theme.textTheme.titleMedium?.copyWith(
@@ -523,8 +534,12 @@ class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
 }
 
 class _Option extends StatelessWidget {
-  const _Option({required this.text, this.zustand, this.onTap});
+  const _Option(
+      {required this.text, this.zustand, this.onTap, this.rtl = false});
   final String text;
+
+  /// Persische Bedeutung als Option (Deck ① nva_bedeutung).
+  final bool rtl;
 
   /// null = neutral, true = richtig, false = falsch gewählt.
   final bool? zustand;
@@ -548,7 +563,7 @@ class _Option extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 16),
           child: Text(text,
               textAlign: TextAlign.center,
-              textDirection: TextDirection.ltr,
+              textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
               style: Theme.of(context)
                   .textTheme
                   .titleMedium
