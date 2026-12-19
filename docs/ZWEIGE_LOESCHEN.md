@@ -94,3 +94,4 @@
 - `temp/deck8-luecken` (2026-12-18 gemergt: Deck ⑧ konn_luecke für alle Karten, konn_gruppe je … desto)
 - `temp/deck8-runde2` (2026-12-18 gemergt: Deck ⑧ konn_umformung neue Dreier, konn_bausteine Position 0, tool/uebungen_bericht.dart)
 - `temp/deck8-runde3` (2026-12-18 gemergt: Deck ⑧ jedoch & Co., konn_verwechsel andere Art, verbstelle nach Satzende / um … zu)
+- temp/deck1-uebungen (2026-12-19, nach main gemergt)
