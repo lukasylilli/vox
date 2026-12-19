@@ -1,0 +1,399 @@
+{
+  "_info": "Deck ② Verben mit Präposition — Übungssätze (Lukas 2026-12-19, docs/zukunft/UEBUNGEN.md «۴م»). Je Karte Sätze mit verschiedenen Pronomen und Zeiten. [[…]] = Teile des Verbs (Lücke), {{…}} = Präposition bzw. da-Wort (darauf …). Ein Satz mit da-Wort dient nur der Übung vp_da. «fest» = Karten mit fester Präposition (das Verb kommt in dieser Form nur mit dieser Präposition vor) — nur sichere Fälle (Regel 3). «unterschied» = Karten, deren Verb mehrere Präpositionen mit klar verschiedener Bedeutung hat, sodass im Satz nur eine passt (sich freuen auf/über) — nur sichere Fälle; nicht z. B. kämpfen für/um, sprechen über/von (beide möglich).",
+  "fest": [
+    "verb_sich_verlassen_auf",
+    "verb_sich_kuemmern_um",
+    "verb_sich_gewoehnen_an",
+    "verb_sich_sehnen_nach"
+  ],
+  "unterschied": [
+    "verb_sich_freuen_auf",
+    "verb_sich_freuen_ueber",
+    "verb_gehoeren_in",
+    "verb_gehoeren_zu",
+    "verb_bestehen_aus",
+    "verb_halten_fuer",
+    "verb_sich_beschweren_ueber",
+    "verb_sich_entschuldigen_fuer",
+    "verb_sich_bedanken_bei",
+    "verb_sich_erkundigen_nach",
+    "verb_sich_unterhalten_ueber",
+    "verb_sich_entscheiden_fuer",
+    "verb_demonstrieren_fuer",
+    "verb_demonstrieren_gegen",
+    "verb_sich_engagieren_fuer"
+  ],
+  "saetze": {
+    "verb_achten_auf": [
+      {"satz": "Du [[achtest]] beim Kochen immer {{auf}} gesunde Zutaten.", "zeit": "praesens", "fa": "تو موقع آشپزی همیشه به مواد سالم توجه می‌کنی.", "en": "You always pay attention to healthy ingredients when cooking."},
+      {"satz": "Wir haben im Urlaub nicht {{auf}} das Wetter [[geachtet]].", "zeit": "perfekt", "fa": "ما در تعطیلات به هوا توجه نکردیم.", "en": "We didn't pay attention to the weather on holiday."},
+      {"satz": "Bitte [[achten]] Sie {{darauf}}, dass die Tür geschlossen ist.", "zeit": "imperativ", "fa": "لطفاً توجه کنید که در بسته باشد.", "en": "Please make sure that the door is closed."}
+    ],
+    "verb_sich_anmelden_fuer": [
+      {"satz": "Ich [[melde]] mich morgen {{für}} den Deutschkurs [[an]].", "zeit": "praesens", "fa": "من فردا برای کلاس آلمانی ثبت‌نام می‌کنم.", "en": "I'm registering for the German course tomorrow."},
+      {"satz": "Habt ihr euch schon {{für}} die Prüfung [[angemeldet]]?", "zeit": "perfekt", "fa": "شما برای امتحان ثبت‌نام کرده‌اید؟", "en": "Have you already registered for the exam?"},
+      {"satz": "Sie [[meldete]] sich sofort {{dafür}} [[an]], als sie von dem Kurs hörte.", "zeit": "praeteritum", "fa": "وقتی درباره‌ی آن کلاس شنید، فوراً برایش ثبت‌نام کرد.", "en": "She signed up for it immediately when she heard about the course."}
+    ],
+    "verb_antworten_auf": [
+      {"satz": "Er [[antwortet]] nie {{auf}} meine E-Mails.", "zeit": "praesens", "fa": "او هیچ‌وقت به ایمیل‌هایم جواب نمی‌دهد.", "en": "He never replies to my emails."},
+      {"satz": "Hast du schon {{auf}} die Nachricht von Oma [[geantwortet]]?", "zeit": "perfekt", "fa": "به پیام مادربزرگ جواب داده‌ای؟", "en": "Have you replied to Grandma's message yet?"},
+      {"satz": "Die Frage war schwierig, aber sie [[antwortete]] sehr ruhig {{darauf}}.", "zeit": "praeteritum", "fa": "سؤال سخت بود، اما او خیلی آرام به آن جواب داد.", "en": "The question was difficult, but she answered it very calmly."}
+    ],
+    "verb_sich_aergern_ueber": [
+      {"satz": "Wir [[ärgern]] uns jeden Morgen {{über}} den Stau.", "zeit": "praesens", "fa": "ما هر صبح از ترافیک عصبانی می‌شویم.", "en": "We get annoyed about the traffic jam every morning."},
+      {"satz": "Sie hat sich sehr {{über}} die hohe Rechnung [[geärgert]].", "zeit": "perfekt", "fa": "او از صورت‌حساب بالا خیلی عصبانی شد.", "en": "She was very annoyed about the high bill."},
+      {"satz": "Der Zug kam zu spät, aber ich [[ärgere]] mich nicht mehr {{darüber}}.", "zeit": "praesens", "fa": "قطار دیر آمد، اما دیگر از آن عصبانی نیستم.", "en": "The train was late, but I'm not annoyed about it anymore."}
+    ],
+    "verb_aufpassen_auf": [
+      {"satz": "Kannst du heute Abend {{auf}} meine Kinder [[aufpassen]]?", "zeit": "modal", "fa": "می‌توانی امشب مراقب بچه‌هایم باشی؟", "en": "Can you look after my children tonight?"},
+      {"satz": "Die Nachbarin [[passte]] gestern {{auf}} unseren Hund [[auf]].", "zeit": "praeteritum", "fa": "همسایه دیروز مراقب سگ ما بود.", "en": "The neighbour looked after our dog yesterday."},
+      {"satz": "Ihr müsst gut {{darauf}} [[aufpassen]], dass niemand eure Tasche nimmt.", "zeit": "modal", "fa": "باید خوب حواستان باشد که کسی کیفتان را برندارد.", "en": "You must make sure that nobody takes your bag."}
+    ],
+    "verb_ausgeben_fuer": [
+      {"satz": "Ich [[gebe]] jeden Monat viel Geld {{für}} Lebensmittel [[aus]].", "zeit": "praesens", "fa": "من هر ماه پول زیادی برای مواد غذایی خرج می‌کنم.", "en": "I spend a lot of money on food every month."},
+      {"satz": "Wie viel habt ihr {{für}} die Reise [[ausgegeben]]?", "zeit": "perfekt", "fa": "چقدر برای سفر خرج کردید؟", "en": "How much did you spend on the trip?"},
+      {"satz": "Das Handy ist schön, aber ich möchte nicht so viel Geld {{dafür}} [[ausgeben]].", "zeit": "modal", "fa": "گوشی قشنگ است، اما نمی‌خواهم این‌قدر پول برایش خرج کنم.", "en": "The phone is nice, but I don't want to spend so much money on it."}
+    ],
+    "verb_berichten_ueber": [
+      {"satz": "Die Zeitung [[berichtet]] heute {{über}} das Erdbeben.", "zeit": "praesens", "fa": "روزنامه امروز درباره‌ی زلزله گزارش می‌دهد.", "en": "Today the newspaper reports on the earthquake."},
+      {"satz": "Der Arzt hat {{über}} seine Erfahrungen in Afrika [[berichtet]].", "zeit": "perfekt", "fa": "دکتر درباره‌ی تجربه‌هایش در آفریقا گزارش داد.", "en": "The doctor reported on his experiences in Africa."},
+      {"satz": "Es gab einen Unfall, und alle Sender [[berichteten]] {{darüber}}.", "zeit": "praeteritum", "fa": "تصادفی رخ داد و همه‌ی شبکه‌ها درباره‌اش گزارش دادند.", "en": "There was an accident, and all channels reported on it."}
+    ],
+    "verb_sich_beschweren_ueber": [
+      {"satz": "Die Gäste [[beschweren]] sich {{über}} das kalte Essen.", "zeit": "praesens", "fa": "مهمان‌ها از غذای سرد شکایت می‌کنند.", "en": "The guests complain about the cold food."},
+      {"satz": "Ich habe mich beim Vermieter {{über}} den Lärm [[beschwert]].", "zeit": "perfekt", "fa": "من پیش صاحبخانه از سروصدا شکایت کردم.", "en": "I complained to the landlord about the noise."},
+      {"satz": "Das Zimmer war schmutzig, deshalb [[beschwerten]] wir uns {{darüber}}.", "zeit": "praeteritum", "fa": "اتاق کثیف بود، برای همین از آن شکایت کردیم.", "en": "The room was dirty, so we complained about it."}
+    ],
+    "verb_sich_bewerben_um": [
+      {"satz": "Meine Schwester [[bewirbt]] sich {{um}} eine Stelle als Krankenschwester.", "zeit": "praesens", "fa": "خواهرم برای یک شغل پرستاری درخواست می‌دهد.", "en": "My sister is applying for a job as a nurse."},
+      {"satz": "Wir haben uns {{um}} ein Stipendium [[beworben]].", "zeit": "perfekt", "fa": "ما برای یک بورسیه درخواست دادیم.", "en": "We applied for a scholarship."},
+      {"satz": "Die Stelle ist interessant. Du [[bewirbst]] dich doch {{darum}}, oder?", "zeit": "praesens", "fa": "این شغل جالب است. برایش درخواست می‌دهی، نه؟", "en": "The job is interesting. You're applying for it, aren't you?"}
+    ],
+    "verb_sich_bewerben_auf": [
+      {"satz": "Ich [[bewerbe]] mich {{auf}} die Anzeige in der Zeitung.", "zeit": "praesens", "fa": "من برای آگهی روزنامه درخواست می‌دهم.", "en": "I'm applying for the advertisement in the newspaper."},
+      {"satz": "Er hat sich {{auf}} drei Stellen gleichzeitig [[beworben]].", "zeit": "perfekt", "fa": "او هم‌زمان برای سه شغل درخواست داد.", "en": "He applied for three positions at the same time."},
+      {"satz": "Die Firma sucht einen Fahrer, und sie [[bewirbt]] sich sofort {{darauf}}.", "zeit": "praesens", "fa": "شرکت دنبال یک راننده است و او فوراً برایش درخواست می‌دهد.", "en": "The company is looking for a driver, and she applies for it immediately."}
+    ],
+    "verb_bitten_um": [
+      {"satz": "Der Schüler [[bittet]] den Lehrer {{um}} Hilfe.", "zeit": "praesens", "fa": "دانش‌آموز از معلم کمک می‌خواهد.", "en": "The student asks the teacher for help."},
+      {"satz": "Ich habe meinen Chef {{um}} einen freien Tag [[gebeten]].", "zeit": "perfekt", "fa": "من از رئیسم یک روز مرخصی خواستم.", "en": "I asked my boss for a day off."},
+      {"satz": "Sie brauchte Geld, aber sie wollte ihren Vater nicht {{darum}} [[bitten]].", "zeit": "modal", "fa": "او پول لازم داشت، اما نمی‌خواست آن را از پدرش بخواهد.", "en": "She needed money, but she didn't want to ask her father for it."}
+    ],
+    "verb_brauchen_fuer": [
+      {"satz": "Ich [[brauche]] einen Pass {{für}} die Reise nach Kanada.", "zeit": "praesens", "fa": "من برای سفر به کانادا پاسپورت لازم دارم.", "en": "I need a passport for the trip to Canada."},
+      {"satz": "Wir haben nur drei Eier {{für}} den Kuchen [[gebraucht]].", "zeit": "perfekt", "fa": "ما برای کیک فقط سه تخم‌مرغ لازم داشتیم.", "en": "We only needed three eggs for the cake."},
+      {"satz": "Der Laptop ist alt, aber er [[braucht]] ihn nur {{dafür}}, E-Mails zu schreiben.", "zeit": "praesens", "fa": "لپ‌تاپ قدیمی است، اما او فقط برای نوشتن ایمیل به آن نیاز دارد.", "en": "The laptop is old, but he only needs it for writing emails."}
+    ],
+    "verb_demonstrieren_fuer": [
+      {"satz": "Tausende Menschen [[demonstrieren]] heute {{für}} den Klimaschutz.", "zeit": "praesens", "fa": "هزاران نفر امروز برای حفاظت از اقلیم تظاهرات می‌کنند.", "en": "Thousands of people are demonstrating for climate protection today."},
+      {"satz": "Die Studenten haben {{für}} niedrigere Mieten [[demonstriert]].", "zeit": "perfekt", "fa": "دانشجوها برای اجاره‌های کمتر تظاهرات کردند.", "en": "The students demonstrated for lower rents."},
+      {"satz": "Gleiche Löhne sind wichtig, deshalb [[demonstrieren]] wir {{dafür}}.", "zeit": "praesens", "fa": "دستمزد برابر مهم است، برای همین برایش تظاهرات می‌کنیم.", "en": "Equal pay is important, so we're demonstrating for it."}
+    ],
+    "verb_demonstrieren_gegen": [
+      {"satz": "Die Bauern [[demonstrieren]] {{gegen}} die neuen Gesetze.", "zeit": "praesens", "fa": "کشاورزان علیه قانون‌های جدید تظاهرات می‌کنند.", "en": "The farmers are demonstrating against the new laws."},
+      {"satz": "Im Sommer haben viele Leute {{gegen}} den Krieg [[demonstriert]].", "zeit": "perfekt", "fa": "تابستان افراد زیادی علیه جنگ تظاهرات کردند.", "en": "In summer many people demonstrated against the war."},
+      {"satz": "Die Stadt will den Park schließen, und die Bürger [[demonstrieren]] {{dagegen}}.", "zeit": "praesens", "fa": "شهر می‌خواهد پارک را ببندد و شهروندان علیه آن تظاهرات می‌کنند.", "en": "The city wants to close the park, and the citizens are demonstrating against it."}
+    ],
+    "verb_denken_an": [
+      {"satz": "Ich [[denke]] oft {{an}} meine Familie im Iran.", "zeit": "praesens", "fa": "من اغلب به خانواده‌ام در ایران فکر می‌کنم.", "en": "I often think of my family in Iran."},
+      {"satz": "Hast du {{an}} die Geburtstagskarte für Opa [[gedacht]]?", "zeit": "perfekt", "fa": "کارت تولد پدربزرگ یادت بود؟", "en": "Did you remember the birthday card for Grandpa?"},
+      {"satz": "Morgen ist der Termin. Bitte [[denk]] {{daran}}!", "zeit": "imperativ", "fa": "فردا قرار است. لطفاً یادت باشد!", "en": "The appointment is tomorrow. Please remember it!"}
+    ],
+    "verb_diskutieren_ueber": [
+      {"satz": "Im Kurs [[diskutieren]] wir {{über}} das Thema Umwelt.", "zeit": "praesens", "fa": "در کلاس درباره‌ی موضوع محیط زیست بحث می‌کنیم.", "en": "In the course we discuss the topic of the environment."},
+      {"satz": "Die Politiker haben lange {{über}} die Steuern [[diskutiert]].", "zeit": "perfekt", "fa": "سیاستمداران مدت زیادی درباره‌ی مالیات‌ها بحث کردند.", "en": "The politicians discussed taxes for a long time."},
+      {"satz": "Das Problem ist kompliziert. Wir müssen noch {{darüber}} [[diskutieren]].", "zeit": "modal", "fa": "مسئله پیچیده است. هنوز باید درباره‌اش بحث کنیم.", "en": "The problem is complicated. We still have to discuss it."}
+    ],
+    "verb_sich_einsetzen_fuer": [
+      {"satz": "Die Organisation [[setzt]] sich {{für}} die Rechte von Kindern [[ein]].", "zeit": "praesens", "fa": "این سازمان برای حقوق کودکان تلاش می‌کند.", "en": "The organisation advocates for children's rights."},
+      {"satz": "Unsere Lehrerin hat sich sehr {{für}} uns [[eingesetzt]].", "zeit": "perfekt", "fa": "معلم ما خیلی از ما حمایت کرد.", "en": "Our teacher stood up for us a lot."},
+      {"satz": "Der Spielplatz ist wichtig, deshalb [[setzen]] wir uns {{dafür}} [[ein]].", "zeit": "praesens", "fa": "زمین بازی مهم است، برای همین برایش تلاش می‌کنیم.", "en": "The playground is important, so we're campaigning for it."}
+    ],
+    "verb_sich_einstellen_auf": [
+      {"satz": "Ich [[stelle]] mich {{auf}} eine lange Wartezeit [[ein]].", "zeit": "praesens", "fa": "خودم را برای انتظاری طولانی آماده می‌کنم.", "en": "I'm preparing myself for a long wait."},
+      {"satz": "Ihr müsst euch {{auf}} kaltes Wetter [[einstellen]].", "zeit": "modal", "fa": "باید خودتان را برای هوای سرد آماده کنید.", "en": "You have to prepare yourselves for cold weather."},
+      {"satz": "Die Arbeit wird anstrengend. Er hat sich schon {{darauf}} [[eingestellt]].", "zeit": "perfekt", "fa": "کار خسته‌کننده خواهد بود. او از قبل خودش را برایش آماده کرده است.", "en": "The work will be exhausting. He has already prepared himself for it."}
+    ],
+    "verb_sich_engagieren_fuer": [
+      {"satz": "Viele Jugendliche [[engagieren]] sich {{für}} die Umwelt.", "zeit": "praesens", "fa": "بسیاری از جوانان برای محیط زیست فعالیت می‌کنند.", "en": "Many young people are committed to the environment."},
+      {"satz": "Sie hat sich jahrelang {{für}} Flüchtlinge [[engagiert]].", "zeit": "perfekt", "fa": "او سال‌ها برای پناهجویان فعالیت کرد.", "en": "She worked for refugees for years."},
+      {"satz": "Tierschutz ist mir wichtig, deshalb [[engagiere]] ich mich {{dafür}}.", "zeit": "praesens", "fa": "حمایت از حیوانات برایم مهم است، برای همین برایش فعالیت می‌کنم.", "en": "Animal protection is important to me, so I'm committed to it."}
+    ],
+    "verb_sich_entscheiden_fuer": [
+      {"satz": "Wir [[entscheiden]] uns {{für}} die kleinere Wohnung.", "zeit": "praesens", "fa": "ما آپارتمان کوچک‌تر را انتخاب می‌کنیم.", "en": "We decide on the smaller flat."},
+      {"satz": "Er hat sich {{für}} ein Studium in Wien [[entschieden]].", "zeit": "perfekt", "fa": "او تصمیم گرفت در وین تحصیل کند.", "en": "He decided on studying in Vienna."},
+      {"satz": "Das rote Kleid war teuer, aber sie [[entschied]] sich trotzdem {{dafür}}.", "zeit": "praeteritum", "fa": "لباس قرمز گران بود، اما با این حال آن را انتخاب کرد.", "en": "The red dress was expensive, but she still decided on it."}
+    ],
+    "verb_sich_entschuldigen_fuer": [
+      {"satz": "Ich [[entschuldige]] mich {{für}} die Verspätung.", "zeit": "praesens", "fa": "بابت تأخیر عذرخواهی می‌کنم.", "en": "I apologize for the delay."},
+      {"satz": "Hast du dich schon {{für}} deine Worte [[entschuldigt]]?", "zeit": "perfekt", "fa": "بابت حرف‌هایت عذرخواهی کرده‌ای؟", "en": "Have you already apologized for your words?"},
+      {"satz": "Er war unfreundlich, und später [[entschuldigte]] er sich {{dafür}}.", "zeit": "praeteritum", "fa": "او بی‌ادب بود و بعداً بابت آن عذرخواهی کرد.", "en": "He was unfriendly, and later he apologized for it."}
+    ],
+    "verb_sich_erinnern_an": [
+      {"satz": "Du [[erinnerst]] dich sicher {{an}} unseren ersten Urlaub.", "zeit": "praesens", "fa": "حتماً اولین سفرمان را به یاد می‌آوری.", "en": "You surely remember our first holiday."},
+      {"satz": "Meine Oma hat sich nicht mehr {{an}} meinen Namen [[erinnert]].", "zeit": "perfekt", "fa": "مادربزرگم دیگر اسمم را به یاد نیاورد.", "en": "My grandma didn't remember my name anymore."},
+      {"satz": "Es war ein schöner Abend. Wir [[erinnern]] uns gern {{daran}}.", "zeit": "praesens", "fa": "شب قشنگی بود. با کمال میل آن را به یاد می‌آوریم.", "en": "It was a lovely evening. We like to remember it."}
+    ],
+    "verb_sich_freuen_auf": [
+      {"satz": "Die Kinder [[freuen]] sich schon {{auf}} die Sommerferien.", "zeit": "praesens", "fa": "بچه‌ها از حالا ذوق تعطیلات تابستانی را دارند.", "en": "The children are already looking forward to the summer holidays."},
+      {"satz": "Wir haben uns lange {{auf}} dieses Konzert [[gefreut]].", "zeit": "perfekt", "fa": "مدت‌ها ذوق این کنسرت را داشتیم.", "en": "We looked forward to this concert for a long time."},
+      {"satz": "Nächste Woche kommt meine Mutter. Ich [[freue]] mich sehr {{darauf}}.", "zeit": "praesens", "fa": "هفته‌ی بعد مادرم می‌آید. خیلی ذوقش را دارم.", "en": "My mother is coming next week. I'm really looking forward to it."}
+    ],
+    "verb_sich_freuen_ueber": [
+      {"satz": "Sie [[freut]] sich sehr {{über}} die Blumen.", "zeit": "praesens", "fa": "او از گل‌ها خیلی خوشحال است.", "en": "She is very happy about the flowers."},
+      {"satz": "Ihr habt euch {{über}} das gute Ergebnis [[gefreut]].", "zeit": "perfekt", "fa": "شما از نتیجه‌ی خوب خوشحال شدید.", "en": "You were happy about the good result."},
+      {"satz": "Er hat die Prüfung bestanden und [[freut]] sich riesig {{darüber}}.", "zeit": "praesens", "fa": "او امتحان را قبول شد و حسابی از آن خوشحال است.", "en": "He passed the exam and is thrilled about it."}
+    ],
+    "verb_gehoeren_in": [
+      {"satz": "Die Milch [[gehört]] {{in}} den Kühlschrank.", "zeit": "praesens", "fa": "جای شیر در یخچال است.", "en": "The milk belongs in the fridge."},
+      {"satz": "Diese Bücher [[gehören]] {{in}} das obere Regal.", "zeit": "praesens", "fa": "جای این کتاب‌ها در قفسه‌ی بالایی است.", "en": "These books belong on the top shelf."}
+    ],
+    "verb_sich_gewoehnen_an": [
+      {"satz": "Ich [[gewöhne]] mich langsam {{an}} das kalte Wetter.", "zeit": "praesens", "fa": "کم‌کم به هوای سرد عادت می‌کنم.", "en": "I'm slowly getting used to the cold weather."},
+      {"satz": "Habt ihr euch schon {{an}} die neue Arbeit [[gewöhnt]]?", "zeit": "perfekt", "fa": "به کار جدید عادت کرده‌اید؟", "en": "Have you got used to the new job yet?"},
+      {"satz": "Früh aufstehen ist schwer, aber man [[gewöhnt]] sich {{daran}}.", "zeit": "praesens", "fa": "زود بیدار شدن سخت است، اما آدم به آن عادت می‌کند.", "en": "Getting up early is hard, but you get used to it."}
+    ],
+    "verb_halten_fuer": [
+      {"satz": "Ich [[halte]] ihn {{für}} einen ehrlichen Menschen.", "zeit": "praesens", "fa": "من او را آدم صادقی می‌دانم.", "en": "I consider him an honest person."},
+      {"satz": "Viele haben die Geschichte {{für}} eine Lüge [[gehalten]].", "zeit": "perfekt", "fa": "خیلی‌ها این داستان را دروغ دانستند.", "en": "Many people thought the story was a lie."}
+    ],
+    "verb_hoffen_auf": [
+      {"satz": "Die Bauern [[hoffen]] {{auf}} Regen.", "zeit": "praesens", "fa": "کشاورزان به باران امیدوارند.", "en": "The farmers are hoping for rain."},
+      {"satz": "Wir haben lange {{auf}} eine Antwort [[gehofft]].", "zeit": "perfekt", "fa": "مدت زیادی به یک جواب امیدوار بودیم.", "en": "We hoped for an answer for a long time."},
+      {"satz": "Ein besseres Leben ist möglich. Sie [[hoffen]] alle {{darauf}}.", "zeit": "praesens", "fa": "زندگی بهتر ممکن است. همه‌شان به آن امیدوارند.", "en": "A better life is possible. They are all hoping for it."}
+    ],
+    "verb_impfen_gegen": [
+      {"satz": "Der Arzt [[impft]] die Kinder {{gegen}} Masern.", "zeit": "praesens", "fa": "دکتر بچه‌ها را علیه سرخک واکسن می‌زند.", "en": "The doctor vaccinates the children against measles."},
+      {"satz": "Wir haben unseren Hund {{gegen}} Tollwut [[geimpft]].", "zeit": "perfekt", "fa": "ما سگمان را علیه هاری واکسن زدیم.", "en": "We vaccinated our dog against rabies."},
+      {"satz": "Grippe ist gefährlich. Lass dich {{dagegen}} [[impfen]]!", "zeit": "imperativ", "fa": "آنفولانزا خطرناک است. علیه آن واکسن بزن!", "en": "Flu is dangerous. Get vaccinated against it!"}
+    ],
+    "verb_sich_informieren_ueber": [
+      {"satz": "Ich [[informiere]] mich im Internet {{über}} die Bahnpreise.", "zeit": "praesens", "fa": "من در اینترنت درباره‌ی قیمت‌های قطار اطلاعات کسب می‌کنم.", "en": "I find out about train prices on the internet."},
+      {"satz": "Habt ihr euch {{über}} die Öffnungszeiten [[informiert]]?", "zeit": "perfekt", "fa": "درباره‌ی ساعات کاری اطلاعات گرفته‌اید؟", "en": "Did you find out about the opening hours?"},
+      {"satz": "Das Visum ist kompliziert. Du solltest dich genau {{darüber}} [[informieren]].", "zeit": "modal", "fa": "ویزا پیچیده است. بهتر است دقیق درباره‌اش اطلاعات کسب کنی.", "en": "The visa is complicated. You should find out about it carefully."}
+    ],
+    "verb_sich_interessieren_fuer": [
+      {"satz": "Mein Sohn [[interessiert]] sich sehr {{für}} Dinosaurier.", "zeit": "praesens", "fa": "پسرم خیلی به دایناسورها علاقه دارد.", "en": "My son is very interested in dinosaurs."},
+      {"satz": "Früher [[interessierte]] ich mich nicht {{für}} Politik.", "zeit": "praeteritum", "fa": "قبلاً به سیاست علاقه نداشتم.", "en": "I used to not be interested in politics."},
+      {"satz": "Das Buch ist spannend. Wir [[interessieren]] uns alle {{dafür}}.", "zeit": "praesens", "fa": "کتاب جذاب است. همه‌ی ما به آن علاقه داریم.", "en": "The book is exciting. We're all interested in it."}
+    ],
+    "verb_kaempfen_fuer": [
+      {"satz": "Die Gewerkschaft [[kämpft]] {{für}} höhere Löhne.", "zeit": "praesens", "fa": "اتحادیه برای دستمزدهای بالاتر مبارزه می‌کند.", "en": "The union is fighting for higher wages."},
+      {"satz": "Meine Großeltern haben {{für}} die Freiheit [[gekämpft]].", "zeit": "perfekt", "fa": "پدربزرگ و مادربزرگم برای آزادی مبارزه کردند.", "en": "My grandparents fought for freedom."},
+      {"satz": "Gerechtigkeit ist wichtig. Wir werden {{dafür}} [[kämpfen]].", "zeit": "futur", "fa": "عدالت مهم است. برایش مبارزه خواهیم کرد.", "en": "Justice is important. We will fight for it."}
+    ],
+    "verb_sich_konzentrieren_auf": [
+      {"satz": "Ich kann mich heute nicht {{auf}} die Arbeit [[konzentrieren]].", "zeit": "modal", "fa": "امروز نمی‌توانم روی کار تمرکز کنم.", "en": "I can't concentrate on work today."},
+      {"satz": "Er [[konzentrierte]] sich ganz {{auf}} das Spiel.", "zeit": "praeteritum", "fa": "او کاملاً روی بازی تمرکز کرد.", "en": "He concentrated completely on the game."},
+      {"satz": "Die Prüfung ist morgen. Du musst dich jetzt {{darauf}} [[konzentrieren]].", "zeit": "modal", "fa": "امتحان فرداست. حالا باید روی آن تمرکز کنی.", "en": "The exam is tomorrow. You have to concentrate on it now."}
+    ],
+    "verb_sich_kuemmern_um": [
+      {"satz": "Wer [[kümmert]] sich heute {{um}} die Katze?", "zeit": "praesens", "fa": "امروز چه کسی به گربه رسیدگی می‌کند؟", "en": "Who is looking after the cat today?"},
+      {"satz": "Meine Schwester hat sich jahrelang {{um}} unseren kranken Vater [[gekümmert]].", "zeit": "perfekt", "fa": "خواهرم سال‌ها از پدر بیمارمان مراقبت کرد.", "en": "My sister took care of our sick father for years."},
+      {"satz": "Die Rechnung ist noch offen. Ich [[kümmere]] mich {{darum}}.", "zeit": "praesens", "fa": "صورت‌حساب هنوز پرداخت نشده. من رسیدگی‌اش می‌کنم.", "en": "The bill is still unpaid. I'll take care of it."}
+    ],
+    "verb_lachen_ueber": [
+      {"satz": "Alle [[lachen]] {{über}} seine Witze.", "zeit": "praesens", "fa": "همه به جوک‌هایش می‌خندند.", "en": "Everyone laughs at his jokes."},
+      {"satz": "Wir haben lange {{über}} den lustigen Film [[gelacht]].", "zeit": "perfekt", "fa": "ما مدت زیادی به آن فیلم خنده‌دار خندیدیم.", "en": "We laughed about the funny film for a long time."},
+      {"satz": "Mir ist etwas Peinliches passiert, und du [[lachst]] {{darüber}}!", "zeit": "praesens", "fa": "برای من اتفاق خجالت‌آوری افتاده و تو به آن می‌خندی!", "en": "Something embarrassing happened to me, and you're laughing about it!"}
+    ],
+    "verb_nachdenken_ueber": [
+      {"satz": "Ich [[denke]] noch {{über}} dein Angebot [[nach]].", "zeit": "praesens", "fa": "هنوز درباره‌ی پیشنهادت فکر می‌کنم.", "en": "I'm still thinking about your offer."},
+      {"satz": "Sie hat lange {{über}} ihre Zukunft [[nachgedacht]].", "zeit": "perfekt", "fa": "او مدت زیادی درباره‌ی آینده‌اش فکر کرد.", "en": "She thought about her future for a long time."},
+      {"satz": "Das ist eine wichtige Entscheidung. Ihr solltet gut {{darüber}} [[nachdenken]].", "zeit": "modal", "fa": "این تصمیم مهمی است. بهتر است خوب درباره‌اش فکر کنید.", "en": "This is an important decision. You should think about it carefully."}
+    ],
+    "verb_sprechen_ueber": [
+      {"satz": "Wir [[sprechen]] morgen {{über}} das Projekt.", "zeit": "praesens", "fa": "ما فردا درباره‌ی پروژه صحبت می‌کنیم.", "en": "We'll talk about the project tomorrow."},
+      {"satz": "Der Präsident hat im Fernsehen {{über}} die Krise [[gesprochen]].", "zeit": "perfekt", "fa": "رئیس‌جمهور در تلویزیون درباره‌ی بحران صحبت کرد.", "en": "The president spoke about the crisis on TV."},
+      {"satz": "Das Thema ist unangenehm, aber wir müssen {{darüber}} [[sprechen]].", "zeit": "modal", "fa": "موضوع ناخوشایند است، اما باید درباره‌اش صحبت کنیم.", "en": "The topic is unpleasant, but we have to talk about it."}
+    ],
+    "verb_sich_streiten_ueber": [
+      {"satz": "Meine Eltern [[streiten]] sich oft {{über}} Geld.", "zeit": "praesens", "fa": "پدر و مادرم اغلب سر پول دعوا می‌کنند.", "en": "My parents often argue about money."},
+      {"satz": "Die Nachbarn haben sich {{über}} den Lärm [[gestritten]].", "zeit": "perfekt", "fa": "همسایه‌ها سر سروصدا دعوا کردند.", "en": "The neighbours argued about the noise."},
+      {"satz": "Politik ist ein schwieriges Thema. Wir [[streiten]] uns oft {{darüber}}.", "zeit": "praesens", "fa": "سیاست موضوع سختی است. ما اغلب سرش جر و بحث می‌کنیم.", "en": "Politics is a difficult subject. We often argue about it."}
+    ],
+    "verb_sich_streiten_um": [
+      {"satz": "Die Kinder [[streiten]] sich {{um}} das letzte Stück Kuchen.", "zeit": "praesens", "fa": "بچه‌ها سر آخرین تکه‌ی کیک دعوا می‌کنند.", "en": "The children are fighting over the last piece of cake."},
+      {"satz": "Die Geschwister haben sich {{um}} das Erbe [[gestritten]].", "zeit": "perfekt", "fa": "خواهر و برادرها سر ارث دعوا کردند.", "en": "The siblings fought over the inheritance."},
+      {"satz": "Es gibt nur einen Fensterplatz. Ihr [[streitet]] euch immer {{darum}}.", "zeit": "praesens", "fa": "فقط یک جای کنار پنجره هست. شما همیشه سرش دعوا می‌کنید.", "en": "There's only one window seat. You always fight over it."}
+    ],
+    "verb_sich_unterhalten_ueber": [
+      {"satz": "Wir [[unterhalten]] uns gern {{über}} Bücher.", "zeit": "praesens", "fa": "ما دوست داریم درباره‌ی کتاب‌ها گفتگو کنیم.", "en": "We like chatting about books."},
+      {"satz": "Die Frauen haben sich lange {{über}} ihre Kinder [[unterhalten]].", "zeit": "perfekt", "fa": "زن‌ها مدت زیادی درباره‌ی بچه‌هایشان گفتگو کردند.", "en": "The women chatted about their children for a long time."},
+      {"satz": "Der Film war toll. Wir [[unterhielten]] uns den ganzen Abend {{darüber}}.", "zeit": "praeteritum", "fa": "فیلم عالی بود. تمام شب درباره‌اش گفتگو کردیم.", "en": "The film was great. We talked about it all evening."}
+    ],
+    "verb_sich_verlassen_auf": [
+      {"satz": "Du kannst dich immer {{auf}} mich [[verlassen]].", "zeit": "modal", "fa": "همیشه می‌توانی روی من حساب کنی.", "en": "You can always rely on me."},
+      {"satz": "Ich habe mich {{auf}} den Wetterbericht [[verlassen]].", "zeit": "perfekt", "fa": "من به پیش‌بینی هوا اعتماد کردم.", "en": "I relied on the weather forecast."},
+      {"satz": "Er hat versprochen zu kommen, und wir [[verlassen]] uns {{darauf}}.", "zeit": "praesens", "fa": "او قول داده بیاید و ما روی آن حساب می‌کنیم.", "en": "He promised to come, and we're relying on it."}
+    ],
+    "verb_warten_auf": [
+      {"satz": "Wir [[warten]] schon seit zwanzig Minuten {{auf}} den Bus.", "zeit": "praesens", "fa": "ما بیست دقیقه است منتظر اتوبوس هستیم.", "en": "We've been waiting for the bus for twenty minutes."},
+      {"satz": "Sie [[wartete]] den ganzen Tag {{auf}} einen Anruf.", "zeit": "praeteritum", "fa": "او تمام روز منتظر یک تماس بود.", "en": "She waited all day for a call."},
+      {"satz": "Das Paket kommt heute. Ich [[warte]] schon lange {{darauf}}.", "zeit": "praesens", "fa": "بسته امروز می‌رسد. مدت‌هاست منتظرش هستم.", "en": "The parcel is coming today. I've been waiting for it for a long time."}
+    ],
+    "verb_fragen_nach": [
+      {"satz": "Der Tourist [[fragt]] {{nach}} dem Weg zum Bahnhof.", "zeit": "praesens", "fa": "توریست راه ایستگاه قطار را می‌پرسد.", "en": "The tourist asks the way to the station."},
+      {"satz": "Hat jemand {{nach}} mir [[gefragt]]?", "zeit": "perfekt", "fa": "کسی سراغ من را گرفت؟", "en": "Did anyone ask for me?"},
+      {"satz": "Ich weiß seinen Namen nicht. Ich werde {{danach}} [[fragen]].", "zeit": "futur", "fa": "اسمش را نمی‌دانم. درباره‌اش خواهم پرسید.", "en": "I don't know his name. I'll ask about it."}
+    ],
+    "verb_danken_fuer": [
+      {"satz": "Ich [[danke]] dir {{für}} deine Hilfe.", "zeit": "praesens", "fa": "از تو برای کمکت تشکر می‌کنم.", "en": "I thank you for your help."},
+      {"satz": "Er hat uns {{für}} das schöne Geschenk [[gedankt]].", "zeit": "perfekt", "fa": "او برای هدیه‌ی قشنگ از ما تشکر کرد.", "en": "He thanked us for the lovely gift."},
+      {"satz": "Du hast mir sehr geholfen. Ich [[danke]] dir {{dafür}}.", "zeit": "praesens", "fa": "خیلی کمکم کردی. بابتش از تو ممنونم.", "en": "You helped me a lot. I thank you for it."}
+    ],
+    "verb_helfen_bei": [
+      {"satz": "Ich [[helfe]] meinem Bruder {{bei}} den Hausaufgaben.", "zeit": "praesens", "fa": "من در تکالیف به برادرم کمک می‌کنم.", "en": "I help my brother with his homework."},
+      {"satz": "Die Nachbarn haben uns {{bei}} der Renovierung [[geholfen]].", "zeit": "perfekt", "fa": "همسایه‌ها در بازسازی به ما کمک کردند.", "en": "The neighbours helped us with the renovation."},
+      {"satz": "Die Steuererklärung ist schwer. Kannst du mir {{dabei}} [[helfen]]?", "zeit": "modal", "fa": "اظهارنامه‌ی مالیاتی سخت است. می‌توانی در آن به من کمک کنی؟", "en": "The tax return is difficult. Can you help me with it?"}
+    ],
+    "verb_sorgen_fuer": [
+      {"satz": "Die Eltern [[sorgen]] gut {{für}} ihre Kinder.", "zeit": "praesens", "fa": "پدر و مادر به‌خوبی از بچه‌هایشان مراقبت می‌کنند.", "en": "The parents take good care of their children."},
+      {"satz": "Der neue Chef hat {{für}} eine gute Stimmung [[gesorgt]].", "zeit": "perfekt", "fa": "رئیس جدید فضای خوبی فراهم کرد.", "en": "The new boss created a good atmosphere."},
+      {"satz": "Wir brauchen Getränke für die Party. Ich [[sorge]] {{dafür}}.", "zeit": "praesens", "fa": "برای مهمانی نوشیدنی لازم داریم. من فراهمش می‌کنم.", "en": "We need drinks for the party. I'll take care of it."}
+    ],
+    "verb_traeumen_von": [
+      {"satz": "Viele Kinder [[träumen]] {{von}} einem eigenen Hund.", "zeit": "praesens", "fa": "بسیاری از بچه‌ها آرزوی سگی از آن خودشان را دارند.", "en": "Many children dream of having their own dog."},
+      {"satz": "Ich habe heute Nacht {{von}} dir [[geträumt]].", "zeit": "perfekt", "fa": "دیشب خوابت را دیدم.", "en": "I dreamed of you last night."},
+      {"satz": "Ein Haus am Meer! Sie [[träumt]] schon lange {{davon}}.", "zeit": "praesens", "fa": "یک خانه کنار دریا! او مدت‌هاست آرزویش را دارد.", "en": "A house by the sea! She has been dreaming of it for a long time."}
+    ],
+    "verb_erzaehlen_von": [
+      {"satz": "Opa [[erzählt]] gern {{von}} seiner Kindheit.", "zeit": "praesens", "fa": "پدربزرگ دوست دارد از کودکی‌اش تعریف کند.", "en": "Grandpa likes telling about his childhood."},
+      {"satz": "Hast du deinen Eltern {{von}} deinem neuen Freund [[erzählt]]?", "zeit": "perfekt", "fa": "به پدر و مادرت از دوست‌پسر جدیدت گفته‌ای؟", "en": "Have you told your parents about your new boyfriend?"},
+      {"satz": "Die Reise war toll. Wir werden euch viel {{davon}} [[erzählen]].", "zeit": "futur", "fa": "سفر عالی بود. کلی از آن برایتان تعریف خواهیم کرد.", "en": "The trip was great. We'll tell you a lot about it."}
+    ],
+    "verb_glauben_an": [
+      {"satz": "Ich [[glaube]] {{an}} dich.", "zeit": "praesens", "fa": "من به تو ایمان دارم.", "en": "I believe in you."},
+      {"satz": "Als Kind hat er {{an}} den Weihnachtsmann [[geglaubt]].", "zeit": "perfekt", "fa": "او در کودکی به بابانوئل باور داشت.", "en": "As a child he believed in Santa Claus."},
+      {"satz": "Viele sagen, das Projekt ist unmöglich, aber wir [[glauben]] fest {{daran}}.", "zeit": "praesens", "fa": "خیلی‌ها می‌گویند پروژه غیرممکن است، اما ما محکم به آن باور داریم.", "en": "Many say the project is impossible, but we firmly believe in it."}
+    ],
+    "verb_passen_zu": [
+      {"satz": "Die Schuhe [[passen]] gut {{zu}} deinem Kleid.", "zeit": "praesens", "fa": "این کفش‌ها به لباست خیلی می‌آیند.", "en": "The shoes go well with your dress."},
+      {"satz": "Die Farbe [[passte]] nicht {{zu}} unserem Sofa.", "zeit": "praeteritum", "fa": "آن رنگ با مبل ما هماهنگ نبود.", "en": "The colour didn't go with our sofa."},
+      {"satz": "Hier ist dein neues Hemd, und die Krawatte [[passt]] perfekt {{dazu}}.", "zeit": "praesens", "fa": "این پیراهن جدیدت است و کراوات کاملاً به آن می‌آید.", "en": "Here is your new shirt, and the tie goes perfectly with it."}
+    ],
+    "verb_gratulieren_zu": [
+      {"satz": "Wir [[gratulieren]] dir {{zu}} deinem Geburtstag!", "zeit": "praesens", "fa": "تولدت را به تو تبریک می‌گوییم!", "en": "We congratulate you on your birthday!"},
+      {"satz": "Alle haben ihr {{zu}} ihrer Hochzeit [[gratuliert]].", "zeit": "perfekt", "fa": "همه ازدواجش را به او تبریک گفتند.", "en": "Everyone congratulated her on her wedding."},
+      {"satz": "Du hast die Prüfung bestanden? Ich [[gratuliere]] dir herzlich {{dazu}}!", "zeit": "praesens", "fa": "امتحان را قبول شدی؟ از صمیم قلب به تو تبریک می‌گویم!", "en": "You passed the exam? I warmly congratulate you on it!"}
+    ],
+    "verb_anfangen_mit": [
+      {"satz": "Ich [[fange]] morgen {{mit}} dem Sport [[an]].", "zeit": "praesens", "fa": "من از فردا ورزش را شروع می‌کنم.", "en": "I'm starting with sport tomorrow."},
+      {"satz": "Wann habt ihr {{mit}} dem Bau des Hauses [[angefangen]]?", "zeit": "perfekt", "fa": "کی ساختن خانه را شروع کردید؟", "en": "When did you start building the house?"},
+      {"satz": "Die Hausaufgaben sind lang. Du solltest jetzt {{damit}} [[anfangen]].", "zeit": "modal", "fa": "تکالیف طولانی است. بهتر است حالا شروعشان کنی.", "en": "The homework is long. You should start on it now."}
+    ],
+    "verb_beginnen_mit": [
+      {"satz": "Der Lehrer [[beginnt]] den Unterricht {{mit}} einem Spiel.", "zeit": "praesens", "fa": "معلم کلاس را با یک بازی شروع می‌کند.", "en": "The teacher begins the lesson with a game."},
+      {"satz": "Die Firma hat im Mai {{mit}} der Produktion [[begonnen]].", "zeit": "perfekt", "fa": "شرکت در ماه مه تولید را شروع کرد.", "en": "The company began production in May."},
+      {"satz": "Das Projekt ist groß. Wir [[beginnen]] nächste Woche {{damit}}.", "zeit": "praesens", "fa": "پروژه بزرگ است. هفته‌ی بعد شروعش می‌کنیم.", "en": "The project is big. We'll start it next week."}
+    ],
+    "verb_reden_ueber": [
+      {"satz": "Ihr [[redet]] immer nur {{über}} Fußball.", "zeit": "praesens", "fa": "شما همیشه فقط درباره‌ی فوتبال حرف می‌زنید.", "en": "You only ever talk about football."},
+      {"satz": "Wir haben gestern lange {{über}} die Zukunft [[geredet]].", "zeit": "perfekt", "fa": "دیروز مدت زیادی درباره‌ی آینده حرف زدیم.", "en": "We talked about the future for a long time yesterday."},
+      {"satz": "Das ist ein Geheimnis. Bitte [[rede]] mit niemandem {{darüber}}.", "zeit": "imperativ", "fa": "این یک راز است. لطفاً با هیچ‌کس درباره‌اش حرف نزن.", "en": "It's a secret. Please don't talk to anyone about it."}
+    ],
+    "verb_sich_vorbereiten_auf": [
+      {"satz": "Ich [[bereite]] mich gerade {{auf}} die B1-Prüfung [[vor]].", "zeit": "praesens", "fa": "الان دارم برای امتحان B1 آماده می‌شوم.", "en": "I'm preparing for the B1 exam at the moment."},
+      {"satz": "Habt ihr euch gut {{auf}} das Vorstellungsgespräch [[vorbereitet]]?", "zeit": "perfekt", "fa": "برای مصاحبه‌ی کاری خوب آماده شده‌اید؟", "en": "Did you prepare well for the job interview?"},
+      {"satz": "Der Winter kommt bald. Wir müssen uns {{darauf}} [[vorbereiten]].", "zeit": "modal", "fa": "زمستان به‌زودی می‌آید. باید برایش آماده شویم.", "en": "Winter is coming soon. We have to prepare for it."}
+    ],
+    "verb_teilnehmen_an": [
+      {"satz": "Wir [[nehmen]] {{an}} einem Sprachkurs [[teil]].", "zeit": "praesens", "fa": "ما در یک دوره‌ی زبان شرکت می‌کنیم.", "en": "We're taking part in a language course."},
+      {"satz": "Sie hat letztes Jahr {{an}} einem Marathon [[teilgenommen]].", "zeit": "perfekt", "fa": "او پارسال در یک ماراتن شرکت کرد.", "en": "She took part in a marathon last year."},
+      {"satz": "Am Samstag gibt es ein Fest. Ich möchte gern {{daran}} [[teilnehmen]].", "zeit": "modal", "fa": "شنبه جشنی هست. دوست دارم در آن شرکت کنم.", "en": "There's a party on Saturday. I'd like to take part in it."}
+    ],
+    "verb_rechnen_mit": [
+      {"satz": "Wir [[rechnen]] {{mit}} vielen Gästen.", "zeit": "praesens", "fa": "ما انتظار مهمان‌های زیادی را داریم.", "en": "We're expecting many guests."},
+      {"satz": "Niemand hat {{mit}} so viel Schnee [[gerechnet]].", "zeit": "perfekt", "fa": "هیچ‌کس انتظار این‌همه برف را نداشت.", "en": "Nobody expected so much snow."},
+      {"satz": "Es könnte regnen. Ihr solltet {{damit}} [[rechnen]].", "zeit": "modal", "fa": "ممکن است باران بیاید. بهتر است انتظارش را داشته باشید.", "en": "It could rain. You should expect it."}
+    ],
+    "verb_verzichten_auf": [
+      {"satz": "Ich [[verzichte]] seit einem Monat {{auf}} Zucker.", "zeit": "praesens", "fa": "یک ماه است که از شکر صرف‌نظر کرده‌ام.", "en": "I've been doing without sugar for a month."},
+      {"satz": "Er hat {{auf}} seinen Urlaub [[verzichtet]].", "zeit": "perfekt", "fa": "او از تعطیلاتش صرف‌نظر کرد.", "en": "He gave up his holiday."},
+      {"satz": "Ein Auto ist teuer. Wir können gut {{darauf}} [[verzichten]].", "zeit": "modal", "fa": "ماشین گران است. ما به‌راحتی می‌توانیم از آن صرف‌نظر کنیم.", "en": "A car is expensive. We can easily do without it."}
+    ],
+    "verb_abhaengen_von": [
+      {"satz": "Der Preis [[hängt]] {{von}} der Größe [[ab]].", "zeit": "praesens", "fa": "قیمت به اندازه بستگی دارد.", "en": "The price depends on the size."},
+      {"satz": "Der Erfolg [[hing]] damals {{von}} der Unterstützung der Familie [[ab]].", "zeit": "praeteritum", "fa": "موفقیت آن زمان به حمایت خانواده بستگی داشت.", "en": "Success back then depended on the support of the family."},
+      {"satz": "Ich weiß nicht, ob ich komme. Es [[hängt]] {{davon}} [[ab]], ob ich Zeit habe.", "zeit": "praesens", "fa": "نمی‌دانم می‌آیم یا نه. بستگی دارد که وقت داشته باشم یا نه.", "en": "I don't know if I'm coming. It depends on whether I have time."}
+    ],
+    "verb_suchen_nach": [
+      {"satz": "Die Polizei [[sucht]] {{nach}} dem Täter.", "zeit": "praesens", "fa": "پلیس دنبال مجرم می‌گردد.", "en": "The police are searching for the culprit."},
+      {"satz": "Ich habe überall {{nach}} meinem Schlüssel [[gesucht]].", "zeit": "perfekt", "fa": "همه‌جا دنبال کلیدم گشتم.", "en": "I looked everywhere for my key."},
+      {"satz": "Die Lösung ist nicht einfach, aber wir [[suchen]] weiter {{danach}}.", "zeit": "praesens", "fa": "راه‌حل ساده نیست، اما همچنان دنبالش می‌گردیم.", "en": "The solution isn't easy, but we keep searching for it."}
+    ],
+    "verb_warnen_vor": [
+      {"satz": "Der Wetterdienst [[warnt]] {{vor}} einem Sturm.", "zeit": "praesens", "fa": "اداره‌ی هواشناسی درباره‌ی یک طوفان هشدار می‌دهد.", "en": "The weather service warns of a storm."},
+      {"satz": "Meine Mutter hat mich {{vor}} dem Hund des Nachbarn [[gewarnt]].", "zeit": "perfekt", "fa": "مادرم درباره‌ی سگ همسایه به من هشدار داد.", "en": "My mother warned me about the neighbour's dog."},
+      {"satz": "Rauchen ist gefährlich. Die Ärzte [[warnen]] seit Jahren {{davor}}.", "zeit": "praesens", "fa": "سیگار کشیدن خطرناک است. پزشکان سال‌هاست درباره‌اش هشدار می‌دهند.", "en": "Smoking is dangerous. Doctors have been warning about it for years."}
+    ],
+    "verb_sich_beschaeftigen_mit": [
+      {"satz": "In meiner Freizeit [[beschäftige]] ich mich {{mit}} Musik.", "zeit": "praesens", "fa": "در وقت آزادم به موسیقی می‌پردازم.", "en": "In my free time I occupy myself with music."},
+      {"satz": "Der Forscher hat sich zehn Jahre {{mit}} diesem Thema [[beschäftigt]].", "zeit": "perfekt", "fa": "پژوهشگر ده سال به این موضوع پرداخت.", "en": "The researcher dealt with this topic for ten years."},
+      {"satz": "Das Problem ist neu. Wir müssen uns genauer {{damit}} [[beschäftigen]].", "zeit": "modal", "fa": "مسئله تازه است. باید دقیق‌تر به آن بپردازیم.", "en": "The problem is new. We have to deal with it more closely."}
+    ],
+    "verb_zweifeln_an": [
+      {"satz": "Ich [[zweifle]] nicht {{an}} deiner Ehrlichkeit.", "zeit": "praesens", "fa": "به صداقتت شک ندارم.", "en": "I don't doubt your honesty."},
+      {"satz": "Viele haben {{an}} seinem Erfolg [[gezweifelt]].", "zeit": "perfekt", "fa": "خیلی‌ها به موفقیت او شک داشتند.", "en": "Many people doubted his success."},
+      {"satz": "Er sagt, er war zu Hause, aber die Polizei [[zweifelt]] {{daran}}.", "zeit": "praesens", "fa": "او می‌گوید خانه بوده، اما پلیس به آن شک دارد.", "en": "He says he was at home, but the police doubt it."}
+    ],
+    "verb_sich_wundern_ueber": [
+      {"satz": "Ich [[wundere]] mich {{über}} das warme Wetter im Dezember.", "zeit": "praesens", "fa": "از هوای گرم در دسامبر تعجب می‌کنم.", "en": "I'm surprised at the warm weather in December."},
+      {"satz": "Die Lehrerin hat sich {{über}} die guten Noten [[gewundert]].", "zeit": "perfekt", "fa": "معلم از نمره‌های خوب تعجب کرد.", "en": "The teacher was surprised at the good marks."},
+      {"satz": "Er kam plötzlich zu Besuch, und wir [[wunderten]] uns sehr {{darüber}}.", "zeit": "praeteritum", "fa": "او ناگهان به دیدن ما آمد و ما خیلی از آن تعجب کردیم.", "en": "He suddenly came to visit, and we were very surprised about it."}
+    ],
+    "verb_raten_zu": [
+      {"satz": "Der Arzt [[rät]] mir {{zu}} mehr Bewegung.", "zeit": "praesens", "fa": "دکتر به من توصیه می‌کند بیشتر تحرک داشته باشم.", "en": "The doctor advises me to get more exercise."},
+      {"satz": "Mein Berater hat mir {{zu}} einer Ausbildung [[geraten]].", "zeit": "perfekt", "fa": "مشاورم یک دوره‌ی آموزش حرفه‌ای را به من توصیه کرد.", "en": "My adviser recommended vocational training to me."},
+      {"satz": "Du willst Deutsch lernen? Ich [[rate]] dir {{dazu}}, einen Kurs zu machen.", "zeit": "praesens", "fa": "می‌خواهی آلمانی یاد بگیری؟ به تو توصیه می‌کنم در یک کلاس شرکت کنی.", "en": "You want to learn German? I advise you to take a course."}
+    ],
+    "verb_zurueckkommen_auf": [
+      {"satz": "Ich [[komme]] gleich noch einmal {{auf}} diese Frage [[zurück]].", "zeit": "praesens", "fa": "من کمی بعد دوباره به این سؤال برمی‌گردم.", "en": "I'll come back to this question shortly."},
+      {"satz": "Der Chef ist am Ende {{auf}} unseren Vorschlag [[zurückgekommen]].", "zeit": "perfekt", "fa": "رئیس در پایان دوباره پیشنهاد ما را مطرح کرد.", "en": "At the end the boss came back to our suggestion."},
+      {"satz": "Das ist ein wichtiger Punkt. Wir werden später {{darauf}} [[zurückkommen]].", "zeit": "futur", "fa": "این نکته‌ی مهمی است. بعداً دوباره به آن برمی‌گردیم.", "en": "That's an important point. We'll come back to it later."}
+    ],
+    "verb_bestehen_aus": [
+      {"satz": "Das Team [[besteht]] {{aus}} fünf Personen.", "zeit": "praesens", "fa": "تیم از پنج نفر تشکیل شده است.", "en": "The team consists of five people."},
+      {"satz": "Das Frühstück [[bestand]] nur {{aus}} Brot und Tee.", "zeit": "praeteritum", "fa": "صبحانه فقط از نان و چای تشکیل می‌شد.", "en": "Breakfast consisted only of bread and tea."}
+    ],
+    "verb_gehoeren_zu": [
+      {"satz": "Diese Inseln [[gehören]] {{zu}} Griechenland.", "zeit": "praesens", "fa": "این جزیره‌ها جزو یونان هستند.", "en": "These islands belong to Greece."},
+      {"satz": "Er [[gehörte]] früher {{zu}} den besten Spielern der Mannschaft.", "zeit": "praeteritum", "fa": "او قبلاً جزو بهترین بازیکنان تیم بود.", "en": "He used to be one of the best players in the team."},
+      {"satz": "Musik ist Teil unserer Familie. Sie [[gehört]] einfach {{dazu}}.", "zeit": "praesens", "fa": "موسیقی بخشی از خانواده‌ی ماست. به‌سادگی جزئی از آن است.", "en": "Music is part of our family. It simply belongs to it."}
+    ],
+    "verb_sich_erkundigen_nach": [
+      {"satz": "Ich [[erkundige]] mich {{nach}} den Zugverbindungen.", "zeit": "praesens", "fa": "من درباره‌ی برنامه‌ی قطارها جویا می‌شوم.", "en": "I'm inquiring about the train connections."},
+      {"satz": "Hat er sich {{nach}} deiner Gesundheit [[erkundigt]]?", "zeit": "perfekt", "fa": "حالت را جویا شد؟", "en": "Did he ask about your health?"},
+      {"satz": "Der Kurs beginnt bald. Ihr solltet euch {{danach}} [[erkundigen]].", "zeit": "modal", "fa": "کلاس به‌زودی شروع می‌شود. بهتر است درباره‌اش جویا شوید.", "en": "The course starts soon. You should inquire about it."}
+    ],
+    "verb_sich_verabschieden_von": [
+      {"satz": "Ich [[verabschiede]] mich {{von}} meinen Kollegen.", "zeit": "praesens", "fa": "من از همکارانم خداحافظی می‌کنم.", "en": "I say goodbye to my colleagues."},
+      {"satz": "Sie hat sich am Bahnhof {{von}} ihrer Familie [[verabschiedet]].", "zeit": "perfekt", "fa": "او در ایستگاه قطار از خانواده‌اش خداحافظی کرد.", "en": "She said goodbye to her family at the station."},
+      {"satz": "Unser Plan hat nicht funktioniert. Wir müssen uns {{davon}} [[verabschieden]].", "zeit": "modal", "fa": "برنامه‌مان جواب نداد. باید با آن خداحافظی کنیم.", "en": "Our plan didn't work. We have to say goodbye to it."}
+    ],
+    "verb_aufhoeren_mit": [
+      {"satz": "Mein Vater [[hört]] endlich {{mit}} dem Rauchen [[auf]].", "zeit": "praesens", "fa": "پدرم بالاخره سیگار را کنار می‌گذارد.", "en": "My father is finally giving up smoking."},
+      {"satz": "Wir haben um 18 Uhr {{mit}} der Arbeit [[aufgehört]].", "zeit": "perfekt", "fa": "ما ساعت ۱۸ کار را تمام کردیم.", "en": "We stopped work at 6 pm."},
+      {"satz": "Das ist gefährlich. Hör sofort {{damit}} auf!", "zeit": "imperativ", "fa": "این خطرناک است. فوراً بسش کن!", "en": "That's dangerous. Stop it immediately!"}
+    ],
+    "verb_sich_sehnen_nach": [
+      {"satz": "Ich [[sehne]] mich {{nach}} meiner Heimat.", "zeit": "praesens", "fa": "دلم برای وطنم تنگ است.", "en": "I long for my homeland."},
+      {"satz": "Im langen Winter [[sehnten]] wir uns {{nach}} der Sonne.", "zeit": "praeteritum", "fa": "در زمستان طولانی دلمان برای آفتاب تنگ شده بود.", "en": "During the long winter we longed for the sun."},
+      {"satz": "Ruhe und Frieden – die Menschen [[sehnen]] sich {{danach}}.", "zeit": "praesens", "fa": "آرامش و صلح؛ مردم آرزویش را دارند.", "en": "Peace and quiet – people long for it."}
+    ],
+    "verb_vergleichen_mit": [
+      {"satz": "Man kann Äpfel nicht {{mit}} Birnen [[vergleichen]].", "zeit": "modal", "fa": "نمی‌شود سیب را با گلابی مقایسه کرد.", "en": "You can't compare apples with pears."},
+      {"satz": "Der Lehrer hat meine Arbeit {{mit}} der Musterlösung [[verglichen]].", "zeit": "perfekt", "fa": "معلم کارم را با پاسخ نمونه مقایسه کرد.", "en": "The teacher compared my work with the model solution."},
+      {"satz": "Das ist mein altes Auto. Das neue ist viel besser, wenn man es {{damit}} [[vergleicht]].", "zeit": "praesens", "fa": "این ماشین قدیمی من است. ماشین جدید خیلی بهتر است، اگر آن را با این مقایسه کنی.", "en": "This is my old car. The new one is much better if you compare it with this one."}
+    ],
+    "verb_beitragen_zu": [
+      {"satz": "Jeder [[trägt]] etwas {{zu}} unserem Fest [[bei]].", "zeit": "praesens", "fa": "هر کسی سهمی در جشن ما دارد.", "en": "Everyone contributes something to our party."},
+      {"satz": "Seine Ideen haben {{zu}} unserem Erfolg [[beigetragen]].", "zeit": "perfekt", "fa": "ایده‌های او به موفقیت ما کمک کردند.", "en": "His ideas contributed to our success."},
+      {"satz": "Umweltschutz ist wichtig. Auch du kannst {{dazu}} [[beitragen]].", "zeit": "modal", "fa": "حفاظت از محیط زیست مهم است. تو هم می‌توانی در آن سهم داشته باشی.", "en": "Environmental protection is important. You too can contribute to it."}
+    ],
+    "verb_sich_bedanken_bei": [
+      {"satz": "Ich [[bedanke]] mich {{bei}} allen Helfern.", "zeit": "praesens", "fa": "از همه‌ی کمک‌کنندگان تشکر می‌کنم.", "en": "I thank all the helpers."},
+      {"satz": "Hast du dich schon {{bei}} der Gastgeberin [[bedankt]]?", "zeit": "perfekt", "fa": "از میزبان تشکر کرده‌ای؟", "en": "Have you thanked the hostess yet?"}
+    ]
+  }
+}

@@ -412,6 +412,7 @@ void main() {
       };
       // Wie tool/vokab_index.dart: Deck ⑧ hängt seine Zeilen an (Übungen).
       // Deck ①: Karten des Buchs tragen das Feld `nva` (Übungen).
+      // Deck ②: Feld `vp` (Übungssätze, assets/data/verb_praep_uebungen.json).
       final konn = File(vokabKonnektorenDatei);
       final buecher = File('assets/buecher/buecher.json');
       final frisch = vokabIndexBauen(echteKarten(),
@@ -420,7 +421,13 @@ void main() {
               : const [],
           nvaKarten: buecher.existsSync()
               ? vokabNvaKarten(jsonDecode(buecher.readAsStringSync()))
-              : const {});
+              : const {},
+          vpKarten: buecher.existsSync()
+              ? vokabVpKarten(jsonDecode(buecher.readAsStringSync()))
+              : const {},
+          vpDaten: File(vokabVpDatei).existsSync()
+              ? jsonDecode(File(vokabVpDatei).readAsStringSync())
+              : null);
       expect(aufPlatte.keys.toSet(), frisch.keys.toSet(),
           reason: 'Index veraltet — ein Workflow baut ihn nicht neu.');
       for (final d in frisch.keys) {

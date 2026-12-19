@@ -903,6 +903,7 @@ screens/
   ~~verb_praep_detail_screen.dart~~ حذف شد (2026-12-06، Prinzip 9): فهرست = `DeckKartenListe` (مادر + کارت‌های حرف اضافه، مثل «همه‌ی کلمه‌ها»)
   ~~verb_praep_quiz_screen.dart~~ حذف شد (2026-12-17، ۲الف تمرین‌ها): هیچ مسیری به آن نبود
   verb_praep_grammar_screen.dart [x]  — گرامر — route: /verb-praep/grammar
+  تمرین‌ها (2026-12-19، deck ② «۴م»): `leitner/data/vp_fragen.dart` (پنج نوع) + چهار نوع مشترک از `nva_fragen.dart`؛ جمله‌ها: `assets/data/verb_praep_uebungen.json` (فقط هنگام ساخت فهرست کلمه‌ها خوانده می‌شود ⇒ فیلد `vp`)؛ نگهبان `test/vp_fragen_test.dart`
 controllers/ + models/                 — controller، فیلتر، VerbPraep model
 ```
 

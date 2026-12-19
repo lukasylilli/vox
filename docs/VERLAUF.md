@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-19 — تمرین‌های دک ② ساخته شد:** ۲۲۱ جمله (`assets/data/verb_praep_uebungen.json` ⇒ فیلد `vp`)، `lib/features/leitner/data/vp_fragen.dart` (vp_wahl_verb، vp_satz، vp_da، vp_unterschied، vp_fest)، چهار نوع مشترک `nva_*` برای کارت‌های دک ②، برچسب‌های fa/en، نگهبان `test/vp_fragen_test.dart`؛ ۹۵۲ تمرین؛ جزئیات UEBUNGEN «۴م». شاخه‌ی `temp/deck2-uebungen`.
+
 - **2026-12-19 — دک ② نوع‌های تمرین ثبت شد:** پیام Lukas (سه متغیر، چهار جا برای همه‌ی دک‌ها) عیناً در `docs/zukunft/UEBUNGEN.md` «۴م»؛ PLAN «قدم بعدی» به‌روز. هنوز کدی ساخته نشده.
 
 - **2026-12-19 (تمرین‌ها — deck ① Nomen · Verb · Adjektiv + Präposition)** — Lukas نوع‌ها را گفت (متن عیناً در `docs/zukunft/UEBUNGEN.md` «۴ل»). شش نوع تازه در `leitner/data/nva_fragen.dart`: `nva_schreiben` (املا)، `nva_bedeutung` (معنی در جمله)، `nva_umgekehrt` (کارت برعکس)، `nva_wahl_wort` (اسم/فعل/صفت در جای خالی)، `nva_wahl_praep` (حرف اضافه در جای خالی)، `nva_formen` (یکی داده شده، بقیه در چند خانه)؛ فیلد فهرست `nva` (کارت‌های کتاب دک ①)؛ کد نمایش: چند خانه‌ی تایپی و گزینه‌ی فارسی/انگلیسی. ۱٬۳۰۳ ⇐ ۳٬۲۵۸ تمرین. نگهبان `test/nva_fragen_test.dart`. ثبت شد: کارهای آینده‌ی deck ③ (حرف‌های اضافه، Wechselpräpositionen). شاخه‌ی `temp/deck1-uebungen` ⇒ main.

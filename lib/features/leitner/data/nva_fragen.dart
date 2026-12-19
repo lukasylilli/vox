@@ -21,7 +21,8 @@
 //                            Familie mit ihrer Präposition (mehrere Felder)
 //          Kasus nach der Präposition: schon praep_kasus (uebung_fragen.dart).
 //          NUR Karten des Buchs (Index-Feld `nva`, vokabNvaKarten) mit
-//          `praep_karte`. EINE richtige Antwort (Lukas 2026-12-07/17):
+//          `praep_karte`; Deck ② (Feld `vp`) bekommt die vier Übungen ohne
+//          Wortfamilie ebenfalls (istNvaKarte). EINE richtige Antwort (Lukas 2026-12-07/17):
 //          gleiche Hinweise ⇒ Satzübersetzung dazu; mehrere Kandidaten einer
 //          Wortart ⇒ diese Wortart wird nicht gefragt; reicht es nicht ⇒
 //          keine Frage (Regel 3). Antwort nie in der Frage (Regel 🚫).
@@ -66,13 +67,23 @@ Map<String, dynamic>? _pk(Map<String, dynamic>? e) {
   return pk is Map ? pk.cast<String, dynamic>() : null;
 }
 
-/// Karte von Deck ① mit Präposition und Wortart Nomen/Verb/Adjektiv.
+/// Karte von Deck ① oder Deck ② mit Präposition und Wortart Nomen/Verb/
+/// Adjektiv. Deck ② (Index-Feld `vp`, Lukas 2026-12-19 «۴م») bekommt
+/// dieselben vier Übungen ohne Wortfamilie (املا، معنی، معنی برعکس، حرف
+/// اضافه در جای خالی) — eine Übungsart, überall gleich (Lukas: «کل اپ
+/// یکسان و متحدالشکل»). Die Familien-Übungen ([istNvaBuchKarte]) bleiben
+/// bei Deck ①.
 bool istNvaKarte(Map<String, dynamic>? e) =>
     e != null &&
-    e['nva'] == true &&
+    (e['nva'] == true || e['vp'] is Map) &&
     _pk(e)?['praeposition'] is String &&
     _pk(e)?['ohne_praeposition'] is String &&
     _artName.containsKey(e['wortart']);
+
+/// Karte des Buchs von Deck ① (Feld `nva`) — nur sie bekommt die Übungen
+/// der Wortfamilie (nva_wahl_wort, nva_formen).
+bool istNvaBuchKarte(Map<String, dynamic>? e) =>
+    istNvaKarte(e) && e!['nva'] == true;
 
 String _erst(Object? x) =>
     x is List && x.isNotEmpty ? '${x.first}' : (x is String ? x : '');
@@ -307,11 +318,13 @@ bool nvaUebungPasst(String uebung, Map<String, dynamic> e,
   return switch (uebung) {
     uebungNvaSchreiben || uebungNvaUmgekehrt => _hinweis(e, byId) != null,
     uebungNvaBedeutung => _luecke(e) != null,
-    uebungNvaWahlWort =>
-      _luecke(e) != null && _familienAblenker(e, byId).isNotEmpty,
+    uebungNvaWahlWort => istNvaBuchKarte(e) &&
+        _luecke(e) != null &&
+        _familienAblenker(e, byId).isNotEmpty,
     uebungNvaWahlPraep => _praepLueckeSatz(e) != null,
-    uebungNvaFormen =>
-      _hinweis(e, byId) != null && _formenFelder(e, byId).length >= 2,
+    uebungNvaFormen => istNvaBuchKarte(e) &&
+        _hinweis(e, byId) != null &&
+        _formenFelder(e, byId).length >= 2,
     _ => false,
   };
 }

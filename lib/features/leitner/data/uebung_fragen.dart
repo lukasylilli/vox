@@ -21,7 +21,8 @@
 //          Deck ③: kasus_fragen.dart · Deck ④: reflexiv_fragen.dart ·
 //          Deck ⑤: trennbar_fragen.dart · Deck ⑥: unregelm_fragen.dart ·
 //          Deck ⑦: modal_fragen.dart · Deck ⑧: konnektor_fragen.dart ·
-//          Deck ① (weitere sechs, 2026-12-19): nva_fragen.dart.
+//          Deck ① (weitere sechs, 2026-12-19): nva_fragen.dart ·
+//          Deck ② (2026-12-19): vp_fragen.dart (+ vier aus nva_fragen.dart).
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
@@ -34,6 +35,7 @@ import 'modal_fragen.dart';
 import 'konnektor_fragen.dart';
 import 'unregelm_fragen.dart';
 import 'nva_fragen.dart';
+import 'vp_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
 export 'reflexiv_fragen.dart'
@@ -81,6 +83,17 @@ export 'nva_fragen.dart'
         uebungNvaWahlWort,
         uebungNvaWahlPraep,
         uebungNvaFormen;
+export 'vp_fragen.dart'
+    show
+        uebungenVp,
+        uebungVpWahlVerb,
+        uebungVpSatz,
+        uebungVpDa,
+        uebungVpUnterschied,
+        uebungVpFest,
+        vpFestJa,
+        vpFestNein,
+        vpDaWort;
 export 'modal_fragen.dart'
     show
         uebungenModal,
@@ -145,6 +158,8 @@ const uebungenImmerSchreiben = {
   // gefragt» werden getippt.
   uebungNvaSchreiben,
   uebungNvaFormen,
+  // Deck ② (Lukas 2026-12-19): Verbform + Präposition werden getippt.
+  uebungVpSatz,
 };
 
 /// Übungen zum Aufdecken (selbst bewertet, Lukas 2026-12-17) — nie in der
@@ -173,6 +188,12 @@ const uebungenNeu = [
   uebungNvaWahlWort,
   uebungNvaWahlPraep,
   uebungNvaFormen,
+  // Deck ② (Lukas 2026-12-19, ۴م).
+  uebungVpWahlVerb,
+  uebungVpSatz,
+  uebungVpDa,
+  uebungVpUnterschied,
+  uebungVpFest,
   uebungKasusTyp,
   uebungKasusArtikel,
   uebungKasusPronomen,
@@ -460,6 +481,7 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
     return konnektorUebungPasst(uebung, e, byId);
   }
   if (uebungenNva.contains(uebung)) return nvaUebungPasst(uebung, e, byId);
+  if (uebungenVp.contains(uebung)) return vpUebungPasst(uebung, e, byId);
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -518,6 +540,9 @@ UebungFrage? uebungFrage(
   }
   if (uebungenNva.contains(uebung)) {
     return nvaUebungFrage(uebung, e, byId, zufall: r);
+  }
+  if (uebungenVp.contains(uebung)) {
+    return vpUebungFrage(uebung, e, byId, zufall: r);
   }
   final pk = _pk(e)!;
   final id = e['id'] as String;
