@@ -548,6 +548,7 @@ void main() {
       // Deck ②: Feld `vp` (Übungssätze, assets/data/verb_praep_uebungen.json).
       // Deck ③: Feld `da` (Übungssätze, assets/data/dativ_akkusativ_uebungen.json).
       // Deck ④: Feld `rf` (Übungssätze, assets/data/reflexiv_uebungen.json).
+    // Deck ⑤: Feld `tb` (Übungssätze, assets/data/trennbar_uebungen.json).
       final konn = File(vokabKonnektorenDatei);
       final buecher = File('assets/buecher/buecher.json');
       final frisch = vokabIndexBauen(
@@ -569,6 +570,9 @@ void main() {
             : null,
         reflDaten: File(vokabReflDatei).existsSync()
             ? jsonDecode(File(vokabReflDatei).readAsStringSync())
+            : null,
+        trennDaten: File(vokabTrennDatei).existsSync()
+            ? jsonDecode(File(vokabTrennDatei).readAsStringSync())
             : null,
       );
       expect(

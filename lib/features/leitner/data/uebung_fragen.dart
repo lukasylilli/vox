@@ -25,6 +25,7 @@
 //          Deck ② (2026-12-19): vp_fragen.dart (+ vier aus nva_fragen.dart).
 //          Deck ③ (weitere neun, 2026-12-20): da_fragen.dart.
 //          Deck ④ (weitere elf, 2026-12-20): refl_satz_fragen.dart.
+//          Deck ⑤ (weitere neun, 2026-12-20): trenn_satz_fragen.dart.
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
@@ -40,6 +41,7 @@ import 'nva_fragen.dart';
 import 'vp_fragen.dart';
 import 'da_fragen.dart';
 import 'refl_satz_fragen.dart';
+import 'trenn_satz_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
 export 'reflexiv_fragen.dart'
@@ -126,6 +128,20 @@ export 'refl_satz_fragen.dart'
         uebungRefl2Ordnen,
         refl2Richtig,
         refl2Falsch;
+export 'trenn_satz_fragen.dart'
+    show
+        uebungenTrenn2,
+        uebungTrenn2Bedeutung,
+        uebungTrenn2Satz,
+        uebungTrenn2Schreiben,
+        uebungTrenn2Verbform,
+        uebungTrenn2Stelle,
+        uebungTrenn2Umbau,
+        uebungTrenn2Fehler,
+        uebungTrenn2Doppel,
+        uebungTrenn2Ordnen,
+        trenn2Richtig,
+        trenn2Falsch;
 export 'modal_fragen.dart'
     show
         uebungenModal,
@@ -207,6 +223,12 @@ const uebungenImmerSchreiben = {
   uebungRefl2Teil,
   uebungRefl2Satz,
   uebungRefl2Person,
+  // Deck ⑤ (Lukas 2026-12-20, «۴ع»): Rechtschreibung, Verbform, Satz
+  // umgekehrt und Struktur umbauen werden getippt.
+  uebungTrenn2Schreiben,
+  uebungTrenn2Verbform,
+  uebungTrenn2Satz,
+  uebungTrenn2Umbau,
 };
 
 /// Übungen zum Aufdecken (selbst bewertet, Lukas 2026-12-17) — nie in der
@@ -278,6 +300,16 @@ const uebungenNeu = [
   uebungTrennZu,
   uebungTrennGrundverb,
   uebungTrennStammformen,
+  // Deck ⑤ — die neun von 2026-12-20 (Reihenfolge der Liste von Lukas).
+  uebungTrenn2Bedeutung,
+  uebungTrenn2Satz,
+  uebungTrenn2Schreiben,
+  uebungTrenn2Verbform,
+  uebungTrenn2Stelle,
+  uebungTrenn2Umbau,
+  uebungTrenn2Fehler,
+  uebungTrenn2Doppel,
+  uebungTrenn2Ordnen,
   uebungUnregelmFormen,
   uebungUnregelmInfinitiv,
   uebungUnregelmHilfsverb,
@@ -555,6 +587,9 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   if (uebungenRefl2.contains(uebung)) {
     return refl2UebungPasst(uebung, e, byId);
   }
+  if (uebungenTrenn2.contains(uebung)) {
+    return trenn2UebungPasst(uebung, e, byId);
+  }
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -622,6 +657,9 @@ UebungFrage? uebungFrage(
   }
   if (uebungenRefl2.contains(uebung)) {
     return refl2UebungFrage(uebung, e, byId, zufall: r);
+  }
+  if (uebungenTrenn2.contains(uebung)) {
+    return trenn2UebungFrage(uebung, e, byId, zufall: r);
   }
   final pk = _pk(e)!;
   final id = e['id'] as String;

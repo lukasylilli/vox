@@ -507,7 +507,8 @@ Map<String, String> vokabIndexBauen(
     Set<String> vpKarten = const {},
     Object? vpDaten,
     Object? daDaten,
-    Object? reflDaten}) {
+    Object? reflDaten,
+    Object? trennDaten}) {
   final eintraege = vokabIndexEintraege(kartenNachPfad);
   // Deck ① (Lukas 2026-12-19): Karten des Buchs «Nomen · Verb · Adjektiv +
   // Präposition» — nur sie bekommen die Übungen von nva_fragen.dart.
@@ -535,6 +536,12 @@ Map<String, String> vokabIndexBauen(
   final rf = vokabReflZeilen(reflDaten);
   for (final e in eintraege) {
     if (rf[e['id']] case final z?) e['rf'] = z;
+  }
+  // Deck ⑤ (Lukas 2026-12-20, ۴ع): Wortkarte der Deck-Bedeutung bekommt
+  // das Feld `tb` (Übungssätze) — trenn_satz_fragen.dart liest nur den Index.
+  final tb = vokabTrennZeilen(trennDaten);
+  for (final e in eintraege) {
+    if (tb[e['id']] case final z?) e['tb'] = z;
   }
   // Deck ⑧ (Lukas 2026-12-16, ۴ک (د)): die Deck-Zeilen hängen an der Karte
   // ihrer Bedeutung (Feld `karte`) — die sieben Übungen lesen nur den Index.
@@ -1111,6 +1118,58 @@ Map<String, Map<String, dynamic>> vokabReflZeilen(Object? daten) {
     ];
     if (liste.isNotEmpty) {
       out['$key'] = {'infinitiv': '${value['infinitiv']}', 'saetze': liste};
+    }
+  }
+  return out;
+}
+
+/// Übungssätze von Deck ⑤ (zweite Runde, Lukas 2026-12-20).
+const vokabTrennDatei = 'assets/data/trennbar_uebungen.json';
+
+/// Deck ⑤: [vokabTrennDatei] ⇒ je Karte das Index-Feld `tb`: `infinitiv`,
+/// `grund`, `trennbar`, `praefix` und `saetze` (Liste {satz, zeit, bau, fa,
+/// en} + optional art, ordnen, ordnen_auch, umbau, stelle, falsch;
+/// Markierung siehe trenn_satz_fragen.dart). Unvollständige Sätze fallen weg.
+Map<String, Map<String, dynamic>> vokabTrennZeilen(Object? daten) {
+  if (daten is! Map) return const {};
+  final karten = daten['karten'];
+  if (karten is! Map) return const {};
+  final out = <String, Map<String, dynamic>>{};
+  for (final MapEntry(:key, :value) in karten.entries) {
+    if (value is! Map || value['saetze'] is! List) continue;
+    final liste = [
+      for (final s in value['saetze'] as List)
+        if (s is Map &&
+            s['satz'] is String &&
+            s['zeit'] is String &&
+            s['bau'] is String &&
+            s['fa'] is String &&
+            s['en'] is String)
+          {
+            for (final k in const [
+              'satz',
+              'zeit',
+              'bau',
+              'fa',
+              'en',
+              'art',
+              'ordnen',
+              'ordnen_auch',
+              'umbau',
+              'stelle',
+              'falsch',
+            ])
+              if (s[k] != null) k: s[k],
+          },
+    ];
+    if (liste.isNotEmpty) {
+      out['$key'] = {
+        'infinitiv': '${value['infinitiv']}',
+        'grund': '${value['grund']}',
+        'trennbar': value['trennbar'] == true,
+        'praefix': '${value['praefix']}',
+        'saetze': liste,
+      };
     }
   }
   return out;
