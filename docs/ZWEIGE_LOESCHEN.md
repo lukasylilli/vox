@@ -99,3 +99,4 @@
 - `temp/deck3-uebungen` (2026-12-20 gemergt: Deck ③ Dativ und Akkusativ Verben — Übungen da_fragen.dart, 330 Sätze)
 - `temp/deck4-uebungen` (2026-12-20 gemergt: Deck ④ Reflexivverben — Übungen refl_satz_fragen.dart, 456 Sätze)
 - `temp/deck4-sich-fest` (2026-12-20 gemergt: Deck ④ sich_fest-Etiketten geprüft, 19 Änderungen)
+- `temp/deck5-uebungen` (2026-12-20 gemergt: Deck ⑤ Trennbare und untrennbare Verben — Übungen trenn_satz_fragen.dart, 672 Sätze)

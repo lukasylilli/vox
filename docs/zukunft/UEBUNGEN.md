@@ -671,7 +671,7 @@
 
 **گزارش (2026-12-20):** دک ④ — ۱۱۴ ردیف، ۱٬۱۵۵ ⇐ **۲٬۱۴۲ تمرین** (۹۸۷ تمرین تازه: pronomen ۱۱۴، verbform ۱۱۴، praep ۵۱، teil ۳۰، mit_ohne ۶۳، kontrast ۴۷، bedeutung ۱۱۴، satz ۱۱۴، person ۱۱۲، fehler ۱۱۴، ordnen ۱۱۴).
 
-### ۴ع — دک ⑤ Trennbare und untrennbare Verben: نوع‌های تمرین (Lukas، 2026-12-20) — ⏳ طرح منتظر تأیید Lukas
+### ۴ع — دک ⑤ Trennbare und untrennbare Verben: نوع‌های تمرین (Lukas، 2026-12-20) — ✅ ساخته شد (تأیید Lukas «اره عالیه شروع کن»)
 
 **متن پیام Lukas (عیناً، حذف نشود):**
 
@@ -704,6 +704,26 @@
 | **چیدن کلمه‌های درهم (مهم)** | `trenn2_ordnen` | برای هر فعل **۳ تمرین** با ساختارهای متفاوت (وارونه، سؤالی، وجهی، Perfekt، dass/weil، zu)؛ ترتیب‌های دیگرِ درست در `ordnen_auch` |
 
 شش نوع قبلی دک (`trenn_art`، `trenn_satz`، `trenn_partizip`، `trenn_zu`، `trenn_grundverb`، `trenn_stammformen`) می‌مانند. **یک جواب:** هر تکه فقط یک بار در جمله؛ نگهبان تازه مثل `test/refl_satz_fragen_test.dart` + `test/uebung_offensichtlich_test.dart`. **چهار جا:** همان فهرست (`uebungenNeu`)، موضوع `trennbare_untrennbare_verben`.
+
+**✅ ساخته شد (2026-12-20، شاخه‌ی `temp/deck5-uebungen`)** — داده: `assets/data/trennbar_uebungen.json` (**۶۷۲ جمله** برای هر ۱۱۰ ردیف، حدود ۶ جمله برای هر فعل؛ هر فعل دست‌کم جمله‌ی اصلی، جمله‌ی فرعی، Perfekt و فعل وجهی یا zu؛ به‌علاوه سؤالی، امری، وارونه، Präteritum، Futur؛ ۳۳۱ جمله با تکه‌های درهم (هر فعل دست‌کم ۳)، ۲۲۰ «همین جمله در ساختار دیگر»، ۶ جمله‌ی فعل دوگانه). سه چیدمان غلط (`stelle`) و جمله‌ی غلط (`falsch`) با قاعده‌ی ثابت از روی نشانه‌گذاری ساخته و یکی‌یکی خوانده شد: پیشوند چسبیده/جدا در جای غلط، ge- غلط (geanrufen، geverstanden)، zu غلط (zu anrufen، verzustehen)؛ برای فعل‌های دوگانه هیچ غلطی که در شکل دیگر درست باشد («Die Fähre übersetzt …») ساخته نشد. نشانه‌گذاری: `[[…]]` تکه‌های فعل (با haben/sein/werden)، `{T:…}` تکه‌ی جداشده ⇒ فیلد `tb` در فهرست کلمه‌ها (`vokabTrennZeilen`). کد: `lib/features/leitner/data/trenn_satz_fragen.dart`.
+
+| خواسته | نوع | شکل |
+|---|---|---|
+| معنی | `trenn2_bedeutung` | جمله ⇐ ۴ ترجمه (فعل‌های هم‌معنی هرگز گزینه‌ی غلط نیستند) |
+| معنی برعکس | `trenn2_satz` | ترجمه + زمان + فعل پایه ⇐ تکه‌های فعل و پیشوند تایپی |
+| املا | `trenn2_schreiben` | معنی + حرف(های) اول ⇐ مصدر دقیق تایپی؛ تعداد حرف اول خودکار، تا با فعل هم‌معنی اشتباه نشود (anfangen «an…» / beginnen «b…») |
+| صرف فعل | `trenn2_verbform` | ترجمه + مصدر + زمان ⇐ همه‌ی تکه‌ها تایپی (فعلی که عین مصدر است جای خالی نمی‌شود) |
+| جای پیشوند | `trenn2_stelle` | چهار چیدمان یک جمله، فقط یکی درست |
+| تبدیل ساختار | `trenn2_umbau` | جمله + ساختار تازه (فعل وجهی، Perfekt، dass/weil، Futur …) ⇐ تکه‌ها تایپی |
+| درست یا غلط | `trenn2_fehler` | جمله‌ی درست یا غلط |
+| فعل دوگانه | `trenn2_doppel` | übersetzen ×۲، umfahren ×۲، umziehen، wiederholen: جمله ⇐ معنی درست |
+| چیدن کلمه‌های درهم | `trenn2_ordnen` | چیدن تکه‌ها؛ ترتیب‌های دیگرِ درست در `ordnen_auch` |
+
+**نگهبان:** `test/trenn_satz_fragen_test.dart` (نشانه‌گذاری، تکه‌ی جداشده = پیشوند، هر ساختار برای هر فعل، ≥ ۳ تمرین چیدن، سه چیدمان غلطِ متفاوت، همه‌ی نوع‌ها برای هر کارت، حرف اول یکتا، هیچ جوابی در سؤال) + `test/uebung_offensichtlich_test.dart`.
+
+**چهار جا ✅:** همان فهرست (`uebungenNeu` / `uebungPasst`): Prüfungen::Übungen (موضوع `trennbare_untrennbare_verben`)، دکمه‌ی 🏋 Auswendiglernen، لینک گرامر (`trennbar_grammar_screen.dart`)، لایتنر «Übungen › سطح › درس».
+
+**گزارش (2026-12-20):** دک ⑤ — ۱۱۰ ردیف (۱۱۸ کلمه در موضوع)، ۱٬۰۹۴ ⇐ **۱٬۹۸۰ تمرین** (۸۸۶ تمرین تازه: هر کدام از ۸ نوع ۱۱۰ تمرین + doppel ۶).
 
 ### 📌 سه خواسته‌ی Lukas برای بعد (2026-12-20) — ⛔ فقط ثبت، ساخت بعد از اتمام تمرین‌های دک‌های Auswendiglernen
 

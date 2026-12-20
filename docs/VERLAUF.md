@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-20 — تمرین‌های دک ⑤ ساخته شد** (تأیید Lukas: «اره عالیه شروع کن»): ۶۷۲ جمله (`assets/data/trennbar_uebungen.json` ⇒ فیلد `tb`، `vokabTrennZeilen`)، `lib/features/leitner/data/trenn_satz_fragen.dart` (نُه نوع)، ثبت در `uebung_fragen.dart` و `app_l10n.dart`، نگهبان `test/trenn_satz_fragen_test.dart`؛ ۱٬۰۹۴ ⇐ ۱٬۹۸۰ تمرین. شاخه‌ی `temp/deck5-uebungen` (بعد از ادغام در `docs/ZWEIGE_LOESCHEN.md`). جزئیات UEBUNGEN «۴ع».
+
 - **2026-12-20 — دک ⑤ نوع‌های تمرین + سه خواسته‌ی تازه ثبت شد:** پیام Lukas (همه در جمله؛ معنی، معنی برعکس، املا، صرف فعل، جای تکه‌ی جداشدنی در همه‌ی ساختارها، چیدن کلمه‌های درهم) عیناً در `docs/zukunft/UEBUNGEN.md` «۴ع» + طرح نُه‌نوعی Claude (منتظر تأیید). سه خواسته برای بعد (دک افعال مهم sein/haben/Konjunktiv، تمرین آرتیکل همه‌ی اسم‌ها، مرور برعکس لایتنر) عیناً در UEBUNGEN «📌 سه خواسته‌ی Lukas برای بعد» و خلاصه در PLAN «⏭️ قدم بعدی».
 
 - **2026-12-20 — برچسب‌های sich ثابت/حذف‌شدنی دک ④ بازبینی شد** (Lukas: «اره انجامش بده»): هر ۱۱۴ ردیف `assets/data/reflexiv_data.json` با معیار درس «spezial_fest_weg» + Duden؛ ۱۹ تغییر (irren، streiten ⇐ ↔؛ anstellen، engagieren، fühlen، melden، unterhalten، verständigen، beklagen ⇐ 🔒؛ ۱۰ ردیف بی‌برچسب پر شد)؛ نگهبان `test/reflexiv_fragen_test.dart` دقیق‌تر شد (جمله‌ی بدون sich فقط وقتی مانع 🔒 است که همان معنی را داشته باشد). جزئیات: UEBUNGEN «۴س».
