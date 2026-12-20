@@ -904,6 +904,7 @@ screens/
   ~~verb_praep_quiz_screen.dart~~ حذف شد (2026-12-17، ۲الف تمرین‌ها): هیچ مسیری به آن نبود
   verb_praep_grammar_screen.dart [x]  — گرامر — route: /verb-praep/grammar
   تمرین‌ها (2026-12-19، deck ② «۴م»): `leitner/data/vp_fragen.dart` (پنج نوع) + چهار نوع مشترک از `nva_fragen.dart`؛ جمله‌ها: `assets/data/verb_praep_uebungen.json` (فقط هنگام ساخت فهرست کلمه‌ها خوانده می‌شود ⇒ فیلد `vp`)؛ نگهبان `test/vp_fragen_test.dart`
+  تمرین‌ها (2026-12-20، deck ③ «۴ن»): `leitner/data/da_fragen.dart` (نُه نوع؛ جدول دستور Begleiter/صفت/ضمیر در همین فایل) + پنج نوع قدیمی `kasus_fragen.dart`؛ جمله‌ها: `assets/data/dativ_akkusativ_uebungen.json` (`[[…]]` فعل، `<R:g|…>` نقش و جنس؛ فقط هنگام ساخت فهرست کلمه‌ها خوانده می‌شود ⇒ فیلد `da`)؛ نگهبان `test/da_fragen_test.dart`
 controllers/ + models/                 — controller، فیلتر، VerbPraep model
 ```
 

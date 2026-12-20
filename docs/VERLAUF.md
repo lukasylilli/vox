@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-20 — تمرین‌های دک ③ ساخته شد** (تأیید Lukas: «اره الان فقط تمرین براش بساز»): ۳۳۰ جمله با نقش‌های N/D/A و جنس (`assets/data/dativ_akkusativ_uebungen.json` ⇒ فیلد `da`)، `lib/features/leitner/data/da_fragen.dart` (da_rolle، da_begleiter، da_wahl_form، da_adjektiv، da_pronomen، da_verbform، da_wahl_verb، da_bedeutung، da_satz)، نگهبان `test/da_fragen_test.dart`؛ دک ③: ۸۴۶ ⇐ ۱٬۸۳۶ تمرین. خواسته‌ی Lukas «بعداً گسترش کامل طبق طرح آینده‌ی من» در PLAN ثبت شد (⛔). جزئیات `docs/zukunft/UEBUNGEN.md` «۴ن».
+
 - **2026-12-19 — دک ③ نوع‌های تمرین ثبت شد:** پیام Lukas (متغیرهای نومیناتیو/داتیو/اکوزاتیو، صفت، فعل، معنی، زمان/ضمیر) عیناً در `docs/zukunft/UEBUNGEN.md` «۴ن» + طرح پیشنهادی؛ PLAN به‌روز. منتظر تأیید؛ کدی ساخته نشده.
 
 - **2026-12-19 — تمرین‌های دک ② ساخته شد:** ۲۲۱ جمله (`assets/data/verb_praep_uebungen.json` ⇒ فیلد `vp`)، `lib/features/leitner/data/vp_fragen.dart` (vp_wahl_verb، vp_satz، vp_da، vp_unterschied، vp_fest)، چهار نوع مشترک `nva_*` برای کارت‌های دک ②، برچسب‌های fa/en، نگهبان `test/vp_fragen_test.dart`؛ ۹۵۲ تمرین؛ جزئیات UEBUNGEN «۴م». شاخه‌ی `temp/deck2-uebungen`.
