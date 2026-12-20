@@ -237,18 +237,26 @@ void main() {
     });
 
     // Lukas 2026-12-08 «ثابت یا حذف‌شدنی»: wo ein Satz ohne «sich» zeigt,
-    // dass das Verb auch mit anderem Objekt geht, ist «sich» nie «fest».
-    test('sich_fest: nie «fest», wenn es einen Satz ohne «sich» gibt', () {
+    // dass das Verb in DIESER Bedeutung auch mit anderem Objekt geht, ist
+    // «sich» nie «fest». Ein Satz ohne «sich» mit anderer Bedeutung (eigene
+    // Karte: jemanden anstellen ≠ sich anstellen) widerspricht «fest» nicht
+    // (Lehre «spezial_fest_weg», Hinweis verlassen). Seit 2026-12-20 (Lukas:
+    // alle Zeilen geprüft, Duden) hat jede Zeile ein Etikett.
+    test('sich_fest: nie «fest», wenn ein Satz ohne «sich» dieselbe Bedeutung hat', () {
       var fest = 0, weg = 0;
       for (final z in deck) {
         final f = z['sich_fest'];
-        if (f == null) continue;
-        expect(f, isA<bool>());
+        expect(f, isA<bool>(), reason: '${z['karte']}');
         f == true ? fest++ : weg++;
         final ohne = [
           for (final k in (z['karten'] as List).cast<String>())
             if (k.startsWith('zusammenfassung_'))
-              if (!rollen(karte(k)!).any(refl.contains)) k,
+              if (!rollen(karte(k)!).any(refl.contains))
+                if ((karte(k)!['details'] as Map)['karten'] case [
+                  final erste,
+                  ...,
+                ] when erste == z['karte'])
+                  k,
         ];
         if (f == true) expect(ohne, isEmpty, reason: '${z['karte']}');
       }
