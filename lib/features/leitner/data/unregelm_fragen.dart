@@ -265,6 +265,7 @@ UebungFrage? unregelmUebungFrage(
         frage: '${f[g]} (${_slotKurz[g]})  ⇒  ${_slotName[a]}',
         hinweis: bedeutung,
         antwort: f[a]!,
+        form: formVerb(f[a]!),
       );
     case uebungUnregelmInfinitiv:
       return UebungFrage(
@@ -273,6 +274,7 @@ UebungFrage? unregelmUebungFrage(
         frage: '${u.hilfs} ${u.partizip2}  ⇒  Infinitiv',
         hinweis: bedeutung,
         antwort: u.infinitiv,
+        form: uebungForm(['infinitiv']),
       );
     case uebungUnregelmHilfsverb:
       // Zwei gleich plausible Antworten ⇒ immer Auswahl.
@@ -293,6 +295,7 @@ UebungFrage? unregelmUebungFrage(
         frage: '${u.infinitiv}  ⇒  ${du ? 'du' : 'er/sie/es'} ___',
         hinweis: bedeutung,
         antwort: du ? u.du : u.er,
+        form: formVerb(du ? u.du : u.er),
       );
     case uebungUnregelmAblaut:
       // Alle Lautgruppen gleich plausibel ⇒ immer Auswahl.

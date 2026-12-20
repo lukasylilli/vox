@@ -307,6 +307,16 @@ class _LektionsPruefungScreenState
                 textDirection: TextDirection.ltr,
                 style: theme.textTheme.headlineSmall
                     ?.copyWith(fontWeight: FontWeight.w800)),
+            // Regel Lukas 2026-12-20: was genau getippt wird.
+            if (f.antwortForm case final form?) ...[
+              const SizedBox(height: AppSizes.sm),
+              Text(form[fa ? 'fa' : 'en'] ?? '',
+                  key: const ValueKey('pruefung_antwortform'),
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodyMedium?.copyWith(
+                      color: theme.colorScheme.primary,
+                      fontWeight: FontWeight.w600)),
+            ],
             const SizedBox(height: AppSizes.lg),
             // Lukas 2026-12-07: offensichtliche Antworten werden getippt,
             // die Reihenfolge mit Bausteinen gelegt.

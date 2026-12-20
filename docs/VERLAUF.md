@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-20 — شکل جواب در تمرین‌های تایپی** (قاعده‌ی Lukas): فیلد `form` / `antwortForm` در `UebungFrage` (`uebungForm`، `formWortMitPraep`، `formVerb`، `formWoerter`)؛ درست شد: familie_formen، nva_schreiben، nva_formen (برچسب)، unregelm_formen/infinitiv/praesens، konn_schreiben، trenn2_schreiben؛ نمایش زیر سؤال در دو صفحه؛ نگهبان `test/uebung_antwortform_test.dart`؛ قاعده در REGELN ۳.۶. شاخه‌ی `temp/antwortform`.
+
 - **2026-12-20 — تمرین‌های دک ⑤ ساخته شد** (تأیید Lukas: «اره عالیه شروع کن»): ۶۷۲ جمله (`assets/data/trennbar_uebungen.json` ⇒ فیلد `tb`، `vokabTrennZeilen`)، `lib/features/leitner/data/trenn_satz_fragen.dart` (نُه نوع)، ثبت در `uebung_fragen.dart` و `app_l10n.dart`، نگهبان `test/trenn_satz_fragen_test.dart`؛ ۱٬۰۹۴ ⇐ ۱٬۹۸۰ تمرین. شاخه‌ی `temp/deck5-uebungen` (بعد از ادغام در `docs/ZWEIGE_LOESCHEN.md`). جزئیات UEBUNGEN «۴ع».
 
 - **2026-12-20 — دک ⑤ نوع‌های تمرین + سه خواسته‌ی تازه ثبت شد:** پیام Lukas (همه در جمله؛ معنی، معنی برعکس، املا، صرف فعل، جای تکه‌ی جداشدنی در همه‌ی ساختارها، چیدن کلمه‌های درهم) عیناً در `docs/zukunft/UEBUNGEN.md` «۴ع» + طرح نُه‌نوعی Claude (منتظر تأیید). سه خواسته برای بعد (دک افعال مهم sein/haben/Konjunktiv، تمرین آرتیکل همه‌ی اسم‌ها، مرور برعکس لایتنر) عیناً در UEBUNGEN «📌 سه خواسته‌ی Lukas برای بعد» و خلاصه در PLAN «⏭️ قدم بعدی».

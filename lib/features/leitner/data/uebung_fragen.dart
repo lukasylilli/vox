@@ -421,7 +421,42 @@ class UebungFrage {
     this.felder = const [],
     this.teilAntworten = const [],
     this.optionenText = const {},
+    this.form,
   });
+
+  /// Was genau getippt wird (Regel Lukas 2026-12-20: «وقتی تمرین املا هست،
+  /// حتما در سوال نوشته شود — فقط فعل، فعل و حرف اضافه و غیره»): nur das
+  /// Verb? mit Artikel? mit Präposition? mit Hilfsverb? Gesetzt mit
+  /// [uebungForm]. Fehlt es, gilt [antwortForm] (Lücke im Satz ⇒ Zahl der
+  /// Wörter). Wächter: test/uebung_antwortform_test.dart.
+  final Map<String, String>? form;
+
+  /// Hinweis zur Form der Antwort — nur bei getippten Fragen.
+  Map<String, String>? get antwortForm {
+    if (!schreiben) return null;
+    if (form != null) return form;
+    if (teilAntworten.isNotEmpty) {
+      final lang = [
+        for (final (i, a) in teilAntworten.indexed)
+          if (_woerter(a) > 1) (i + 1, _woerter(a)),
+      ];
+      if (lang.isEmpty) {
+        return const {
+          'fa': 'در هر خانه فقط یک کلمه',
+          'en': 'One word in each box',
+        };
+      }
+      return {
+        'fa':
+            'در هر خانه یک کلمه، جز ${lang.map((x) => '(${x.$1}) ${_faZahl(x.$2)} کلمه').join('، ')}',
+        'en':
+            'One word in each box, except ${lang.map((x) => '(${x.$1}) ${x.$2} words').join(', ')}',
+      };
+    }
+    // Lücke im Satz: nur die Lücke, so viele Wörter.
+    if (frage.contains('___')) return formWoerter(_woerter(antwort));
+    return null;
+  }
 
   /// Mehrere Felder zum Tippen (Deck ①, Lukas 2026-12-19: «eine Form
   /// gezeigt, die übrigen gefragt»): Beschriftung je Feld; die Eingabe ist
@@ -495,6 +530,78 @@ class UebungFrage {
       .replaceAll('...', ' ')
       .replaceAll(RegExp(r'\s+'), ' ')
       .trim();
+}
+
+int _woerter(String s) =>
+    s.trim().split(RegExp(r'\s+')).where((w) => w.isNotEmpty).length;
+
+String _faZahl(int n) =>
+    '$n'.split('').map((c) => '۰۱۲۳۴۵۶۷۸۹'[int.parse(c)]).join();
+
+/// «فقط جای خالی — n کلمه».
+Map<String, String> formWoerter(int n) => {
+  'fa': 'فقط جای خالی — ${n == 1 ? 'یک' : _faZahl(n)} کلمه',
+  'en': 'Only the gap — ${n == 1 ? 'one word' : '$n words'}',
+};
+
+/// Bausteine von [uebungForm].
+const _formTeile = {
+  'artikel': ('آرتیکل', 'article'),
+  'nomen': ('اسم', 'noun'),
+  'verb': ('فعل', 'verb'),
+  'infinitiv': ('مصدر کامل', 'full infinitive'),
+  'adjektiv': ('صفت', 'adjective'),
+  'praep': ('حرف اضافه', 'preposition'),
+  'sich': ('sich', 'sich'),
+  'hilfsverb': ('فعل کمکی (hat/ist)', 'auxiliary (hat/ist)'),
+  'zusatz': ('تکه‌ی جداشده', 'separable part'),
+  'konnektor': ('کلمه‌ی ربط', 'connector'),
+};
+
+/// Form der Antwort aus Bausteinen, z. B. ['artikel', 'nomen', 'praep'] ⇒
+/// «بنویس: آرتیکل + اسم + حرف اضافه». [nur] ⇒ «فقط …» (ein Baustein).
+Map<String, String> uebungForm(List<String> teile) {
+  final fa = [for (final t in teile) _formTeile[t]!.$1];
+  final en = [for (final t in teile) _formTeile[t]!.$2];
+  if (teile.length == 1) return {'fa': 'فقط ${fa.first}', 'en': 'Only the ${en.first}'};
+  return {'fa': 'بنویس: ${fa.join(' + ')}', 'en': 'Write: ${en.join(' + ')}'};
+}
+
+const _formArtikel = {'der', 'die', 'das'};
+const _formPraep = {
+  'an', 'auf', 'aus', 'bei', 'für', 'gegen', 'in', 'mit', 'nach', 'über',
+  'um', 'unter', 'von', 'vor', 'zu', 'gegenüber', 'zwischen', 'durch',
+  'ohne', 'hinter', 'neben', 'als',
+};
+
+/// Wort mit Präposition (Decks ① ②, Familie): Artikel, sich und
+/// Präposition so, wie sie in der Antwort stehen («die Arbeit an» ⇒
+/// آرتیکل + اسم + حرف اضافه).
+Map<String, String> formWortMitPraep(String wortart, String antwort) {
+  final w = antwort.trim().split(RegExp(r'\s+'));
+  return uebungForm([
+    if (w.first == 'sich') 'sich',
+    if (_formArtikel.contains(w.first)) 'artikel',
+    switch (wortart) {
+      'nomen' => 'nomen',
+      'adjektiv' => 'adjektiv',
+      _ => 'verb',
+    },
+    if (w.length > 1 && _formPraep.contains(w.last)) 'praep',
+  ]);
+}
+
+/// Verbform (Deck ⑥): Hilfsverb? Verb, abgetrennter Teil? («ist
+/// abgefahren» ⇒ فعل کمکی + فعل · «fuhr ab» ⇒ فعل + تکه‌ی جداشده).
+Map<String, String> formVerb(String antwort) {
+  final w = antwort.trim().split(RegExp(r'\s+'));
+  final hilf = w.length > 1 && const {'hat', 'ist'}.contains(w.first);
+  final rest = hilf ? w.length - 1 : w.length;
+  return uebungForm([
+    if (hilf) 'hilfsverb',
+    'verb',
+    if (rest > 1) 'zusatz',
+  ]);
 }
 
 Map<String, dynamic>? _pk(Map<String, dynamic> e) {
@@ -745,6 +852,7 @@ UebungFrage? uebungFrage(
         frage: '${gez['wort']}  ⇒  ${_artName[art]} ?',
         hinweis: {'fa': _artFa[art]!, 'en': _artName[art]!},
         antwort: antwort,
+        form: formWortMitPraep(art, antwort),
         gezeigt: gez['id'] as String,
         // immer getippt (uebungenImmerSchreiben)
       );

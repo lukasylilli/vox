@@ -304,7 +304,14 @@ List<(String, String)> _formenFelder(
     // gehört «die Freude über» nicht zu «auf» (Lukas 2026-12-07).
     if (wahl.isEmpty && !mehrerePraep) wahl = kand.values.toList();
     if (wahl.length != 1) continue;
-    felder.add(('${_artName[w]} + Präposition', '${wahl.single['wort']}'));
+    // Regel Lukas 2026-12-20: die Beschriftung sagt genau, was zu tippen
+    // ist — Nomen immer «Artikel + Nomen + Präposition».
+    final wort = '${wahl.single['wort']}';
+    final mitArtikel = RegExp(r'^(der|die|das) ').hasMatch(wort);
+    felder.add((
+      '${mitArtikel ? 'Artikel + ' : ''}${_artName[w]} + Präposition',
+      wort,
+    ));
   }
   return felder;
 }
@@ -376,6 +383,7 @@ UebungFrage? nvaUebungFrage(
             : '${_artName[art]} + Präposition ?',
         hinweis: _hinweis(e, byId),
         antwort: wort,
+        form: formWortMitPraep(art, wort),
       );
     case uebungNvaUmgekehrt:
       return UebungFrage(

@@ -30,7 +30,7 @@
 //          (ordnen_auch). Rein — test/trenn_satz_fragen_test.dart.
 import 'dart:math';
 
-import 'uebung_fragen.dart' show UebungFrage, bausteineGemischt;
+import 'uebung_fragen.dart' show UebungFrage, bausteineGemischt, uebungForm;
 
 const uebungTrenn2Bedeutung = 'trenn2_bedeutung';
 const uebungTrenn2Satz = 'trenn2_satz';
@@ -483,15 +483,18 @@ UebungFrage? trenn2UebungFrage(
       final b = _bedeutung(e);
       final anfang = tbAnfang(e, byId);
       final sich = tbInfinitiv(e).startsWith('sich ');
+      // Regel Lukas 2026-12-20: die Frage sagt, was genau getippt wird —
+      // das ganze Verb (mit sich), nicht nur der Rest nach den Buchstaben.
       return UebungFrage(
         wortId: id,
         uebung: uebung,
-        frage: '${sich ? 'sich ' : ''}${anfang}___',
+        frage: '___',
+        form: uebungForm([if (sich) 'sich', 'infinitiv']),
         hinweis: {
           'fa': '${b['fa']} · با «$anfang» شروع می‌شود',
           'en': '${b['en']} · starts with «$anfang»',
         },
-        antwort: tbVerb(e),
+        antwort: sich ? 'sich ${tbVerb(e)}' : tbVerb(e),
       );
     case uebungTrenn2Stelle:
       final optionen = [s.text, ...s.stelle.take(3)]..shuffle(r);

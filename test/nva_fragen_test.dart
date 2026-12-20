@@ -132,7 +132,7 @@ void main() {
     final f = uebungKarte(uebungNvaFormen, byId['v']!, byId)!;
     expect(f.frage, 'abhängen');
     expect(f.felder,
-        ['Präposition', 'Nomen + Präposition', 'Adjektiv + Präposition']);
+        ['Präposition', 'Artikel + Nomen + Präposition', 'Adjektiv + Präposition']);
     expect(f.teilAntworten, ['von', 'die Abhängigkeit von', 'abhängig von']);
     expect(f.richtig('von\ndie Abhängigkeit von\nabhängig von'), isTrue);
     expect(f.richtig('von\ndie Abhängigkeit von\nabhängig'), isFalse);

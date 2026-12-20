@@ -1870,6 +1870,13 @@ UebungFrage? konnektorUebungFrage(
         },
         antwort: x.antwort,
         auchRichtig: x.auch,
+        // Regel Lukas 2026-12-20: was genau getippt wird.
+        form: zweiteilig
+            ? const {
+                'fa': 'بنویس: کلمه‌ی ربط دوقسمتی (هر دو قسمت، با …)',
+                'en': 'Write: the two-part connector (both parts, with …)',
+              }
+            : _konnForm(x.antwort),
       );
     case uebungKonnLuecke:
       // Immer getippt, ohne Übersetzung (Lukas 2026-12-17).
@@ -2008,4 +2015,17 @@ UebungFrage? konnektorUebungFrage(
       );
   }
   return null;
+}
+
+/// Form von konn_schreiben: «فقط کلمه‌ی ربط» + Zahl der Wörter, wenn mehr
+/// als eins («außer zu» ⇒ ۲ کلمه) — Regel Lukas 2026-12-20.
+Map<String, String> _konnForm(String antwort) {
+  final n = antwort.trim().split(RegExp(r'\s+')).length;
+  if (n == 1) return uebungForm(['konnektor']);
+  const z = '۰۱۲۳۴۵۶۷۸۹';
+  final fa = '$n'.split('').map((c) => z[int.parse(c)]).join();
+  return {
+    'fa': 'فقط کلمه‌ی ربط — $fa کلمه',
+    'en': 'Only the connector — $n words',
+  };
 }

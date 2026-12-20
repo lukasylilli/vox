@@ -418,6 +418,16 @@ class _UebungFrageAnsichtState extends State<UebungFrageAnsicht> {
               textDirection: TextDirection.ltr,
               style: theme.textTheme.headlineSmall
                   ?.copyWith(fontWeight: FontWeight.w800)),
+          // Regel Lukas 2026-12-20: was genau getippt wird.
+          if (f.antwortForm case final form?) ...[
+            const SizedBox(height: AppSizes.sm),
+            Text(form[fa ? 'fa' : 'en'] ?? '',
+                key: const ValueKey('uebung_antwortform'),
+                textAlign: TextAlign.center,
+                style: theme.textTheme.bodyMedium?.copyWith(
+                    color: theme.colorScheme.primary,
+                    fontWeight: FontWeight.w600)),
+          ],
           const SizedBox(height: AppSizes.xl),
           if (f.ordnen) ...[
             // Bausteine ordnen (Deck ③, Lukas 2026-12-07): antippen in der
