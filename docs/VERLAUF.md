@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-20 — برچسب‌های sich ثابت/حذف‌شدنی دک ④ بازبینی شد** (Lukas: «اره انجامش بده»): هر ۱۱۴ ردیف `assets/data/reflexiv_data.json` با معیار درس «spezial_fest_weg» + Duden؛ ۱۹ تغییر (irren، streiten ⇐ ↔؛ anstellen، engagieren، fühlen، melden، unterhalten، verständigen، beklagen ⇐ 🔒؛ ۱۰ ردیف بی‌برچسب پر شد)؛ نگهبان `test/reflexiv_fragen_test.dart` دقیق‌تر شد (جمله‌ی بدون sich فقط وقتی مانع 🔒 است که همان معنی را داشته باشد). جزئیات: UEBUNGEN «۴س».
+
 - **2026-12-20 — تمرین‌های دک ④ ساخته شد** (تأیید Lukas: «طرحت عالیه … شروع کن به ساخت» + جمله با کلمات در هم ریخته و تفاوت sich/ihn): ۴۵۶ جمله (`assets/data/reflexiv_uebungen.json` ⇒ فیلد `rf`)، `lib/features/leitner/data/refl_satz_fragen.dart` (یازده نوع)، نگهبان `test/refl_satz_fragen_test.dart`؛ ۱٬۱۵۵ ⇐ ۲٬۱۴۲ تمرین؛ شاخه‌ی `temp/deck4-uebungen` ⇒ main. نوع «sich ثابت/حذف‌شدنی» به خاطر ناهماهنگی برچسب `sich_fest` ساخته نشد (از Lukas پرسیده شد).
 
 - **2026-12-20 — دک ④ نوع‌های تمرین ثبت شد:** پیام Lukas (ضمیر انعکاسی، شکل فعل، حرف اضافه، ثابت/حذف‌شدنی، جداشدنی، معنی و معنی برعکس؛ «sich mit etwas aus kennen» = پنج متغیر) عیناً در `docs/zukunft/UEBUNGEN.md` «۴س» + طرح ده‌نوعی؛ PLAN به‌روز؛ ساخت منتظر تأیید (⛔).
