@@ -97,3 +97,4 @@
 - temp/deck1-uebungen (2026-12-19, nach main gemergt)
 - `temp/deck2-uebungen` (2026-12-19 gemergt: Deck ② Verben mit Präposition — Übungen vp_fragen.dart, 221 Sätze)
 - `temp/deck3-uebungen` (2026-12-20 gemergt: Deck ③ Dativ und Akkusativ Verben — Übungen da_fragen.dart, 330 Sätze)
+- `temp/deck4-uebungen` (2026-12-20 gemergt: Deck ④ Reflexivverben — Übungen refl_satz_fragen.dart, 456 Sätze)
