@@ -55,6 +55,7 @@ void main() {
     // Deck ①: Karten des Buchs bekommen das Feld `nva` (Übungen).
     // Deck ②: Feld `vp` (Übungssätze, assets/data/verb_praep_uebungen.json).
     // Deck ③: Feld `da` (Übungssätze, assets/data/dativ_akkusativ_uebungen.json).
+    // Deck ④: Feld `rf` (Übungssätze, assets/data/reflexiv_uebungen.json).
     final buecher = File('assets/buecher/buecher.json');
     index = vokabIndexBauen(karten,
         konnektoren: konn.existsSync()
@@ -71,6 +72,9 @@ void main() {
             : null,
         daDaten: File(vokabDaDatei).existsSync()
             ? jsonDecode(File(vokabDaDatei).readAsStringSync())
+            : null,
+        reflDaten: File(vokabReflDatei).existsSync()
+            ? jsonDecode(File(vokabReflDatei).readAsStringSync())
             : null);
   } on VokabIndexFehler catch (e) {
     fehler.addAll(e.gruende);

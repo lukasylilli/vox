@@ -24,6 +24,7 @@
 //          Deck ① (weitere sechs, 2026-12-19): nva_fragen.dart ·
 //          Deck ② (2026-12-19): vp_fragen.dart (+ vier aus nva_fragen.dart).
 //          Deck ③ (weitere neun, 2026-12-20): da_fragen.dart.
+//          Deck ④ (weitere elf, 2026-12-20): refl_satz_fragen.dart.
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
@@ -38,6 +39,7 @@ import 'unregelm_fragen.dart';
 import 'nva_fragen.dart';
 import 'vp_fragen.dart';
 import 'da_fragen.dart';
+import 'refl_satz_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
 export 'reflexiv_fragen.dart'
@@ -108,6 +110,22 @@ export 'da_fragen.dart'
         uebungDaWahlVerb,
         uebungDaBedeutung,
         uebungDaSatz;
+export 'refl_satz_fragen.dart'
+    show
+        uebungenRefl2,
+        uebungRefl2Pronomen,
+        uebungRefl2Verbform,
+        uebungRefl2Praep,
+        uebungRefl2Teil,
+        uebungRefl2MitOhne,
+        uebungRefl2Kontrast,
+        uebungRefl2Bedeutung,
+        uebungRefl2Satz,
+        uebungRefl2Person,
+        uebungRefl2Fehler,
+        uebungRefl2Ordnen,
+        refl2Richtig,
+        refl2Falsch;
 export 'modal_fragen.dart'
     show
         uebungenModal,
@@ -181,6 +199,14 @@ const uebungenImmerSchreiben = {
   uebungDaPronomen,
   uebungDaVerbform,
   uebungDaSatz,
+  // Deck ④ (Lukas 2026-12-20, «۴س»): Pronomen ohne Wortart-Hinweis,
+  // Verbform, Präposition, Verbzusatz, Satz umgekehrt, anderes Subjekt.
+  uebungRefl2Pronomen,
+  uebungRefl2Verbform,
+  uebungRefl2Praep,
+  uebungRefl2Teil,
+  uebungRefl2Satz,
+  uebungRefl2Person,
 };
 
 /// Übungen zum Aufdecken (selbst bewertet, Lukas 2026-12-17) — nie in der
@@ -234,6 +260,18 @@ const uebungenNeu = [
   uebungReflKasus,
   uebungReflMitOhne,
   uebungReflStammformen,
+  // Deck ④ — die elf von 2026-12-20 (Reihenfolge der Liste von Lukas).
+  uebungRefl2Pronomen,
+  uebungRefl2Verbform,
+  uebungRefl2Praep,
+  uebungRefl2Teil,
+  uebungRefl2MitOhne,
+  uebungRefl2Kontrast,
+  uebungRefl2Bedeutung,
+  uebungRefl2Satz,
+  uebungRefl2Person,
+  uebungRefl2Fehler,
+  uebungRefl2Ordnen,
   uebungTrennArt,
   uebungTrennSatz,
   uebungTrennPartizip,
@@ -514,6 +552,9 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   if (uebungenNva.contains(uebung)) return nvaUebungPasst(uebung, e, byId);
   if (uebungenVp.contains(uebung)) return vpUebungPasst(uebung, e, byId);
   if (uebungenDa.contains(uebung)) return daUebungPasst(uebung, e, byId);
+  if (uebungenRefl2.contains(uebung)) {
+    return refl2UebungPasst(uebung, e, byId);
+  }
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -578,6 +619,9 @@ UebungFrage? uebungFrage(
   }
   if (uebungenDa.contains(uebung)) {
     return daUebungFrage(uebung, e, byId, zufall: r);
+  }
+  if (uebungenRefl2.contains(uebung)) {
+    return refl2UebungFrage(uebung, e, byId, zufall: r);
   }
   final pk = _pk(e)!;
   final id = e['id'] as String;

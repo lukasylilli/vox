@@ -1,0 +1,4012 @@
+{
+ "_info": "Deck ④ Reflexivverben — Übungssätze (Lukas 2026-12-20, docs/zukunft/UEBUNGEN.md «۴س»). Schlüssel = Wortkarte der Deck-Bedeutung (Feld `karte` in reflexiv_data.json). Markierung: [[…]] Verbteile · {P:…} Reflexivpronomen · {V:…} Präposition des Verbs · {T:…} abgetrennter Verbzusatz · {O:…} Objekt statt «sich» (Satz ohne sich, art «ohne»). zeit: praesens · perfekt · praeteritum · futur (nur «werden» markiert) · imperativ · modal (Modalverb, keine Verbmarkierung). ordnen: Bausteine in richtiger Reihenfolge («|»; «^…» am Anfang/Ende = fest gezeigt), ordnen_auch = weitere richtige Reihenfolgen. person: derselbe Satz mit anderem Subjekt. falsch: von Hand geschriebener falscher Satz (درست یا غلط).",
+ "karten": {
+  "verb_auskennen": {
+   "infinitiv": "sich auskennen",
+   "saetze": [
+    {
+     "satz": "[[Kennst]] du {P:dich} {V:mit} Computern {T:aus}?",
+     "zeit": "praesens",
+     "fa": "آیا با کامپیوتر آشنایی داری؟",
+     "en": "Do you know your way around computers?",
+     "ordnen": "Kennst | du | dich | mit Computern | aus",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "[[Kennt]] ihr {P:euch} {V:mit} Computern {T:aus}?"
+     }
+    },
+    {
+     "satz": "Meine Oma [[hat]] {P:sich} in Wien sehr gut [[ausgekannt]].",
+     "zeit": "perfekt",
+     "fa": "مادربزرگم وین را خیلی خوب بلد بود.",
+     "en": "My grandma knew her way around Vienna very well."
+    },
+    {
+     "satz": "Ich glaube nicht, dass wir {P:uns} {V:mit} diesem Programm [[auskennen]].",
+     "zeit": "praesens",
+     "fa": "فکر نمی‌کنم با این برنامه آشنا باشیم.",
+     "en": "I don't think we know our way around this program."
+    },
+    {
+     "satz": "Damals [[kannte]] ich {P:mich} in der Stadt noch nicht {T:aus}.",
+     "zeit": "praeteritum",
+     "fa": "آن موقع هنوز شهر را بلد نبودم.",
+     "en": "Back then I didn't know my way around the city yet."
+    }
+   ]
+  },
+  "verb_aeussern_2": {
+   "infinitiv": "sich äußern",
+   "saetze": [
+    {
+     "satz": "Der Minister [[hat]] {P:sich} noch nicht {V:zu} dieser Frage [[geäußert]].",
+     "zeit": "perfekt",
+     "fa": "وزیر هنوز درباره‌ی این موضوع اظهار نظر نکرده است.",
+     "en": "The minister has not yet commented on this question."
+    },
+    {
+     "satz": "Möchtest du {P:dich} {V:zu} meinem Vorschlag äußern?",
+     "zeit": "modal",
+     "fa": "می‌خواهی درباره‌ی پیشنهاد من نظر بدهی؟",
+     "en": "Would you like to comment on my suggestion?",
+     "ordnen": "Möchtest | du | dich | zu meinem Vorschlag | äußern"
+    },
+    {
+     "satz": "Wir [[äußern]] {P:uns} morgen {V:zu} den neuen Regeln.",
+     "zeit": "praesens",
+     "fa": "ما فردا درباره‌ی قانون‌های جدید نظر می‌دهیم.",
+     "en": "We will comment on the new rules tomorrow.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[äußere]] {P:mich} morgen {V:zu} den neuen Regeln."
+     }
+    }
+   ]
+  },
+  "verb_ausruhen": {
+   "infinitiv": "sich ausruhen",
+   "saetze": [
+    {
+     "satz": "Nach der Arbeit [[ruhe]] ich {P:mich} eine Stunde {T:aus}.",
+     "zeit": "praesens",
+     "fa": "بعد از کار یک ساعت استراحت می‌کنم.",
+     "en": "After work I rest for an hour.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Nach der Arbeit [[ruht]] er {P:sich} eine Stunde {T:aus}."
+     }
+    },
+    {
+     "satz": "[[Ruh]] {P:dich} erst mal {T:aus}!",
+     "zeit": "imperativ",
+     "fa": "اول یک کم استراحت کن!",
+     "en": "Have a rest first!"
+    },
+    {
+     "satz": "Die Kinder [[haben]] {P:sich} am Strand [[ausgeruht]].",
+     "zeit": "perfekt",
+     "fa": "بچه‌ها کنار ساحل استراحت کردند.",
+     "en": "The children rested on the beach."
+    },
+    {
+     "satz": "Ich weiß, dass du {P:dich} ausruhen musst.",
+     "zeit": "modal",
+     "fa": "می‌دانم که باید استراحت کنی.",
+     "en": "I know that you have to rest.",
+     "ordnen": "^Ich weiß, dass | du | dich | ausruhen | musst"
+    }
+   ]
+  },
+  "verb_austoben": {
+   "infinitiv": "sich austoben",
+   "saetze": [
+    {
+     "satz": "Die Kinder [[toben]] {P:sich} im Garten {T:aus}.",
+     "zeit": "praesens",
+     "fa": "بچه‌ها در باغ حسابی بازی می‌کنند و انرژی‌شان را خالی می‌کنند.",
+     "en": "The children are letting off steam in the garden."
+    },
+    {
+     "satz": "Am Wochenende [[habe]] ich {P:mich} beim Sport [[ausgetobt]].",
+     "zeit": "perfekt",
+     "fa": "آخر هفته با ورزش خودم را خالی کردم.",
+     "en": "At the weekend I let off steam doing sport.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Am Wochenende [[haben]] wir {P:uns} beim Sport [[ausgetobt]]."
+     }
+    },
+    {
+     "satz": "Wenn ihr {P:euch} austoben wollt, geht in den Park!",
+     "zeit": "modal",
+     "fa": "اگر می‌خواهید خودتان را خالی کنید، بروید پارک!",
+     "en": "If you want to let off steam, go to the park!",
+     "ordnen": "^Wenn | ihr | euch | austoben | wollt | ^, geht in den Park"
+    }
+   ]
+  },
+  "verb_bedanken": {
+   "infinitiv": "sich bedanken",
+   "saetze": [
+    {
+     "satz": "Ich [[bedanke]] {P:mich} {V:bei} Ihnen für die Hilfe.",
+     "zeit": "praesens",
+     "fa": "از شما برای کمک تشکر می‌کنم.",
+     "en": "I thank you for the help.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[bedanken]] {P:uns} {V:bei} Ihnen für die Hilfe."
+     }
+    },
+    {
+     "satz": "[[Hast]] du {P:dich} {V:bei} deiner Tante [[bedankt]]?",
+     "zeit": "perfekt",
+     "fa": "از خاله‌ات تشکر کرده‌ای؟",
+     "en": "Have you thanked your aunt?",
+     "ordnen": "Hast | du | dich | bei deiner Tante | bedankt"
+    },
+    {
+     "satz": "Der Gast [[bedankte]] {P:sich} herzlich {V:bei} der Köchin.",
+     "zeit": "praeteritum",
+     "fa": "مهمان صمیمانه از آشپز تشکر کرد.",
+     "en": "The guest thanked the cook warmly.",
+     "falsch": "Der Gast bedankte ihm herzlich bei der Köchin."
+    }
+   ]
+  },
+  "verb_beeilen": {
+   "infinitiv": "sich beeilen",
+   "saetze": [
+    {
+     "satz": "Wir müssen {P:uns} beeilen, sonst verpassen wir den Zug.",
+     "zeit": "modal",
+     "fa": "باید عجله کنیم، وگرنه قطار را از دست می‌دهیم.",
+     "en": "We have to hurry, otherwise we'll miss the train."
+    },
+    {
+     "satz": "[[Beeil]] {P:dich}, der Film fängt gleich an!",
+     "zeit": "imperativ",
+     "fa": "عجله کن، فیلم الان شروع می‌شود!",
+     "en": "Hurry up, the film is about to start!"
+    },
+    {
+     "satz": "Ich komme zu spät, weil ich {P:mich} nicht [[beeilt]] [[habe]].",
+     "zeit": "perfekt",
+     "fa": "دیر می‌رسم چون عجله نکردم.",
+     "en": "I'm late because I didn't hurry.",
+     "ordnen": "^Ich komme zu spät, weil | ich | mich | nicht beeilt | habe"
+    },
+    {
+     "satz": "Mein Bruder [[beeilt]] {P:sich} nie.",
+     "zeit": "praesens",
+     "fa": "برادرم هیچ‌وقت عجله نمی‌کند.",
+     "en": "My brother never hurries.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[beeilt]] {P:euch} nie."
+     }
+    }
+   ]
+  },
+  "verb_befassen": {
+   "infinitiv": "sich befassen",
+   "saetze": [
+    {
+     "satz": "In meiner Arbeit [[befasse]] ich {P:mich} {V:mit} dem Klimawandel.",
+     "zeit": "praesens",
+     "fa": "در کارم به تغییرات اقلیمی می‌پردازم.",
+     "en": "In my work I deal with climate change.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "In unserer Arbeit [[befassen]] wir {P:uns} {V:mit} dem Klimawandel."
+     }
+    },
+    {
+     "satz": "Die Kommission [[hat]] {P:sich} lange {V:mit} dem Problem [[befasst]].",
+     "zeit": "perfekt",
+     "fa": "کمیسیون مدت زیادی به این مشکل پرداخت.",
+     "en": "The commission dealt with the problem for a long time."
+    },
+    {
+     "satz": "[[Wirst]] du {P:dich} {V:mit} dem Thema befassen?",
+     "zeit": "futur",
+     "fa": "به این موضوع خواهی پرداخت؟",
+     "en": "Will you deal with the topic?",
+     "ordnen": "Wirst | du | dich | mit dem Thema | befassen"
+    }
+   ]
+  },
+  "verb_befinden": {
+   "infinitiv": "sich befinden",
+   "saetze": [
+    {
+     "satz": "Das Hotel [[befindet]] {P:sich} direkt am Bahnhof.",
+     "zeit": "praesens",
+     "fa": "هتل درست کنار ایستگاه قطار قرار دارد.",
+     "en": "The hotel is located right by the station."
+    },
+    {
+     "satz": "Wir [[befanden]] {P:uns} mitten im Wald.",
+     "zeit": "praeteritum",
+     "fa": "وسط جنگل بودیم.",
+     "en": "We were in the middle of the forest.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[befand]] {P:mich} mitten im Wald."
+     }
+    },
+    {
+     "satz": "Weißt du, wo {P:sich} die Toiletten [[befinden]]?",
+     "zeit": "praesens",
+     "fa": "می‌دانی دستشویی‌ها کجا هستند؟",
+     "en": "Do you know where the toilets are?",
+     "ordnen": "^Weißt du, | wo | sich | die Toiletten | befinden",
+     "ordnen_auch": [
+      "wo | die Toiletten | sich | befinden"
+     ]
+    },
+    {
+     "satz": "Ihr [[befindet]] {P:euch} hier in einem Krankenhaus.",
+     "zeit": "praesens",
+     "fa": "شما اینجا در یک بیمارستان هستید.",
+     "en": "You are in a hospital here."
+    }
+   ]
+  },
+  "verb_beschweren_2": {
+   "infinitiv": "sich beschweren",
+   "saetze": [
+    {
+     "satz": "Ich [[beschwere]] {P:mich} {V:über} den Lärm.",
+     "zeit": "praesens",
+     "fa": "از سر و صدا شکایت می‌کنم.",
+     "en": "I'm complaining about the noise.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[beschwert]] {P:sich} {V:über} den Lärm."
+     }
+    },
+    {
+     "satz": "Die Nachbarn [[haben]] {P:sich} schon zweimal {V:über} uns [[beschwert]].",
+     "zeit": "perfekt",
+     "fa": "همسایه‌ها تا حالا دو بار از ما شکایت کرده‌اند.",
+     "en": "The neighbours have already complained about us twice."
+    },
+    {
+     "satz": "Warum [[beschwert]] ihr {P:euch} {V:über} das Essen?",
+     "zeit": "praesens",
+     "fa": "چرا از غذا شکایت می‌کنید؟",
+     "en": "Why are you complaining about the food?",
+     "ordnen": "^Warum | beschwert | ihr | euch | über das Essen",
+     "falsch": "Warum beschwert ihr sich über das Essen?"
+    }
+   ]
+  },
+  "verb_bewerben": {
+   "infinitiv": "sich bewerben",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} {V:auf} die Stelle als Krankenpfleger [[beworben]].",
+     "zeit": "perfekt",
+     "fa": "برای شغل پرستار درخواست داده‌ام.",
+     "en": "I have applied for the job as a nurse.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[hat]] {P:sich} {V:auf} die Stelle als Krankenpfleger [[beworben]]."
+     }
+    },
+    {
+     "satz": "[[Bewirbst]] du {P:dich} {V:auf} diese Anzeige?",
+     "zeit": "praesens",
+     "fa": "برای این آگهی درخواست می‌دهی؟",
+     "en": "Are you applying for this advertisement?",
+     "ordnen": "Bewirbst | du | dich | auf diese Anzeige"
+    },
+    {
+     "satz": "Viele Studenten [[bewarben]] {P:sich} {V:auf} das Stipendium.",
+     "zeit": "praeteritum",
+     "fa": "دانشجوهای زیادی برای این بورسیه درخواست دادند.",
+     "en": "Many students applied for the scholarship."
+    }
+   ]
+  },
+  "verb_einsetzen_4": {
+   "infinitiv": "sich einsetzen",
+   "saetze": [
+    {
+     "satz": "Sie [[setzt]] {P:sich} {V:für} die Rechte von Kindern {T:ein}.",
+     "zeit": "praesens",
+     "fa": "او برای حقوق کودکان تلاش می‌کند.",
+     "en": "She campaigns for the rights of children."
+    },
+    {
+     "satz": "Wir [[haben]] {P:uns} lange {V:für} einen neuen Spielplatz [[eingesetzt]].",
+     "zeit": "perfekt",
+     "fa": "ما مدت زیادی برای یک زمین بازی جدید تلاش کردیم.",
+     "en": "We campaigned for a new playground for a long time.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[habe]] {P:mich} lange {V:für} einen neuen Spielplatz [[eingesetzt]]."
+     }
+    },
+    {
+     "satz": "Ich weiß, dass du {P:dich} {V:für} mich [[einsetzt]].",
+     "zeit": "praesens",
+     "fa": "می‌دانم که از من حمایت می‌کنی.",
+     "en": "I know that you stand up for me.",
+     "ordnen": "^Ich weiß, dass | du | dich | für mich | einsetzt"
+    }
+   ]
+  },
+  "verb_entschliessen": {
+   "infinitiv": "sich entschließen",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} {V:zu} einem Deutschkurs [[entschlossen]].",
+     "zeit": "perfekt",
+     "fa": "تصمیم قطعی گرفتم یک کلاس آلمانی بروم.",
+     "en": "I have decided on a German course.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[haben]] {P:uns} {V:zu} einem Deutschkurs [[entschlossen]]."
+     }
+    },
+    {
+     "satz": "Nach langem Überlegen [[entschloss]] er {P:sich}, nach Graz zu ziehen.",
+     "zeit": "praeteritum",
+     "fa": "بعد از فکر زیاد تصمیم گرفت به گراتس برود.",
+     "en": "After long thought he decided to move to Graz."
+    },
+    {
+     "satz": "Wann [[entschließt]] du {P:dich} endlich?",
+     "zeit": "praesens",
+     "fa": "بالاخره کی تصمیمت را می‌گیری؟",
+     "en": "When will you finally make up your mind?",
+     "ordnen": "^Wann | entschließt | du | dich | endlich"
+    }
+   ]
+  },
+  "verb_erholen": {
+   "infinitiv": "sich erholen",
+   "saetze": [
+    {
+     "satz": "Im Urlaub [[habe]] ich {P:mich} gut [[erholt]].",
+     "zeit": "perfekt",
+     "fa": "در تعطیلات خوب استراحت کردم.",
+     "en": "I had a good rest on holiday.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Im Urlaub [[habt]] ihr {P:euch} gut [[erholt]]."
+     }
+    },
+    {
+     "satz": "Der Patient [[erholt]] {P:sich} langsam von der Operation.",
+     "zeit": "praesens",
+     "fa": "بیمار کم‌کم از عمل جراحی بهبود پیدا می‌کند.",
+     "en": "The patient is slowly recovering from the operation."
+    },
+    {
+     "satz": "[[Erhol]] {P:dich} gut!",
+     "zeit": "imperativ",
+     "fa": "خوب استراحت کن!",
+     "en": "Get some good rest!"
+    },
+    {
+     "satz": "Ich hoffe, dass Sie {P:sich} schnell erholen werden.",
+     "zeit": "modal",
+     "fa": "امیدوارم زود بهبود پیدا کنید.",
+     "en": "I hope that you will recover quickly.",
+     "ordnen": "^Ich hoffe, dass | Sie | sich | schnell | erholen | werden"
+    }
+   ]
+  },
+  "verb_erkundigen": {
+   "infinitiv": "sich erkundigen",
+   "saetze": [
+    {
+     "satz": "Ich [[erkundige]] {P:mich} {V:nach} dem Weg zum Bahnhof.",
+     "zeit": "praesens",
+     "fa": "راه ایستگاه قطار را می‌پرسم.",
+     "en": "I'm asking about the way to the station.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[erkundigen]] {P:uns} {V:nach} dem Weg zum Bahnhof."
+     }
+    },
+    {
+     "satz": "Meine Mutter [[hat]] {P:sich} {V:nach} dir [[erkundigt]].",
+     "zeit": "perfekt",
+     "fa": "مادرم حالت را پرسید.",
+     "en": "My mother asked after you."
+    },
+    {
+     "satz": "Er [[erkundigte]] {P:sich} {V:nach} den Preisen.",
+     "zeit": "praeteritum",
+     "fa": "او قیمت‌ها را جویا شد.",
+     "en": "He enquired about the prices.",
+     "ordnen": "Er | erkundigte | sich | nach den Preisen"
+    },
+    {
+     "satz": "[[Erkundigt]] {P:euch} vorher {V:nach} den Öffnungszeiten!",
+     "zeit": "imperativ",
+     "fa": "قبلش ساعت کاری را بپرسید!",
+     "en": "Ask about the opening hours beforehand!"
+    }
+   ]
+  },
+  "verb_freuen": {
+   "infinitiv": "sich freuen",
+   "saetze": [
+    {
+     "satz": "Ich [[freue]] {P:mich} {V:auf} die Ferien.",
+     "zeit": "praesens",
+     "fa": "منتظر تعطیلات هستم و خوشحالم.",
+     "en": "I'm looking forward to the holidays.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[freuen]] {P:uns} {V:auf} die Ferien."
+     },
+     "falsch": "Ich freue mir auf die Ferien."
+    },
+    {
+     "satz": "Sie [[hat]] {P:sich} sehr {V:über} das Geschenk [[gefreut]].",
+     "zeit": "perfekt",
+     "fa": "او از هدیه خیلی خوشحال شد.",
+     "en": "She was very happy about the present."
+    },
+    {
+     "satz": "[[Freust]] du {P:dich} {V:auf} das Konzert am Samstag?",
+     "zeit": "praesens",
+     "fa": "منتظر کنسرت شنبه هستی؟",
+     "en": "Are you looking forward to the concert on Saturday?",
+     "ordnen": "Freust | du | dich | auf das Konzert am Samstag"
+    },
+    {
+     "satz": "Die Kinder [[freuten]] {P:sich} {V:über} den Schnee.",
+     "zeit": "praeteritum",
+     "fa": "بچه‌ها از برف خوشحال شدند.",
+     "en": "The children were happy about the snow."
+    }
+   ]
+  },
+  "verb_interessieren": {
+   "infinitiv": "sich interessieren",
+   "saetze": [
+    {
+     "satz": "Ich [[interessiere]] {P:mich} {V:für} Geschichte.",
+     "zeit": "praesens",
+     "fa": "به تاریخ علاقه دارم.",
+     "en": "I'm interested in history.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[interessiert]] {P:euch} {V:für} Geschichte."
+     }
+    },
+    {
+     "satz": "Mein Sohn [[interessiert]] {P:sich} {V:für} Dinosaurier.",
+     "zeit": "praesens",
+     "fa": "پسرم خودش به دایناسورها علاقه دارد.",
+     "en": "My son is interested in dinosaurs."
+    },
+    {
+     "satz": "Seit wann [[interessierst]] du {P:dich} {V:für} Fußball?",
+     "zeit": "praesens",
+     "fa": "از کی به فوتبال علاقه داری؟",
+     "en": "Since when have you been interested in football?",
+     "ordnen": "^Seit wann | interessierst | du | dich | für Fußball"
+    },
+    {
+     "satz": "Der Lehrer [[interessiert]] {O:ihn} {V:für} Musik.",
+     "zeit": "praesens",
+     "fa": "معلم علاقه‌ی او را به موسیقی جلب می‌کند.",
+     "en": "The teacher gets him interested in music.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_irren": {
+   "infinitiv": "sich irren",
+   "saetze": [
+    {
+     "satz": "Entschuldigung, ich [[habe]] {P:mich} [[geirrt]].",
+     "zeit": "perfekt",
+     "fa": "ببخشید، اشتباه کردم.",
+     "en": "Sorry, I was wrong.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Entschuldigung, wir [[haben]] {P:uns} [[geirrt]]."
+     }
+    },
+    {
+     "satz": "Da [[irrst]] du {P:dich}!",
+     "zeit": "praesens",
+     "fa": "اینجا اشتباه می‌کنی!",
+     "en": "You're wrong there!"
+    },
+    {
+     "satz": "Der Arzt [[irrte]] {P:sich} in der Diagnose.",
+     "zeit": "praeteritum",
+     "fa": "پزشک در تشخیص اشتباه کرد.",
+     "en": "The doctor was mistaken in the diagnosis."
+    },
+    {
+     "satz": "Ich glaube, dass Sie {P:sich} [[irren]].",
+     "zeit": "praesens",
+     "fa": "فکر می‌کنم اشتباه می‌کنید.",
+     "en": "I think that you are mistaken.",
+     "ordnen": "^Ich glaube, dass | Sie | sich | irren"
+    }
+   ]
+  },
+  "verb_konzentrieren": {
+   "infinitiv": "sich konzentrieren",
+   "saetze": [
+    {
+     "satz": "Ich kann {P:mich} heute nicht {V:auf} die Arbeit konzentrieren.",
+     "zeit": "modal",
+     "fa": "امروز نمی‌توانم روی کار تمرکز کنم.",
+     "en": "I can't concentrate on work today.",
+     "ordnen": "Ich | kann | mich | heute nicht | auf die Arbeit | konzentrieren",
+     "ordnen_auch": [
+      "Ich | kann | mich | auf die Arbeit | heute nicht | konzentrieren"
+     ]
+    },
+    {
+     "satz": "[[Konzentriert]] {P:euch} {V:auf} die Aufgabe!",
+     "zeit": "imperativ",
+     "fa": "روی تمرین تمرکز کنید!",
+     "en": "Concentrate on the task!"
+    },
+    {
+     "satz": "Die Schülerin [[hat]] {P:sich} gut {V:auf} den Test [[konzentriert]].",
+     "zeit": "perfekt",
+     "fa": "دانش‌آموز خوب روی امتحان تمرکز کرد.",
+     "en": "The pupil concentrated well on the test."
+    },
+    {
+     "satz": "Wir [[konzentrieren]] {P:uns} jetzt {V:auf} das Wichtigste.",
+     "zeit": "praesens",
+     "fa": "حالا روی مهم‌ترین چیز تمرکز می‌کنیم.",
+     "en": "Now we concentrate on the most important thing.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[konzentriere]] {P:mich} jetzt {V:auf} das Wichtigste."
+     }
+    }
+   ]
+  },
+  "verb_kuemmern": {
+   "infinitiv": "sich kümmern",
+   "saetze": [
+    {
+     "satz": "Ich [[kümmere]] {P:mich} {V:um} meine kranke Mutter.",
+     "zeit": "praesens",
+     "fa": "از مادر بیمارم مراقبت می‌کنم.",
+     "en": "I look after my sick mother.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[kümmert]] {P:sich} {V:um} seine kranke Mutter."
+     }
+    },
+    {
+     "satz": "Wer [[wird]] {P:sich} {V:um} den Hund kümmern?",
+     "zeit": "futur",
+     "fa": "چه کسی از سگ مراقبت خواهد کرد؟",
+     "en": "Who will take care of the dog?"
+    },
+    {
+     "satz": "[[Habt]] ihr {P:euch} schon {V:um} die Tickets [[gekümmert]]?",
+     "zeit": "perfekt",
+     "fa": "به کار بلیت‌ها رسیدگی کرده‌اید؟",
+     "en": "Have you already taken care of the tickets?"
+    },
+    {
+     "satz": "Keine Sorge, ich weiß, dass du {P:dich} {V:um} alles [[kümmerst]].",
+     "zeit": "praesens",
+     "fa": "نگران نباش، می‌دانم که به همه چیز رسیدگی می‌کنی.",
+     "en": "Don't worry, I know that you take care of everything.",
+     "ordnen": "^Keine Sorge, ich weiß, dass | du | dich | um alles | kümmerst"
+    }
+   ]
+  },
+  "verb_sich_lustig_machen_ueber": {
+   "infinitiv": "sich lustig machen",
+   "saetze": [
+    {
+     "satz": "Warum [[machst]] du {P:dich} {V:über} mich lustig?",
+     "zeit": "praesens",
+     "fa": "چرا مسخره‌ام می‌کنی؟",
+     "en": "Why are you making fun of me?",
+     "ordnen": "^Warum | machst | du | dich | über mich | lustig"
+    },
+    {
+     "satz": "Die anderen Kinder [[haben]] {P:sich} {V:über} seine Brille lustig [[gemacht]].",
+     "zeit": "perfekt",
+     "fa": "بچه‌های دیگر عینکش را مسخره کردند.",
+     "en": "The other children made fun of his glasses."
+    },
+    {
+     "satz": "Wir [[machen]] {P:uns} nie {V:über} andere lustig.",
+     "zeit": "praesens",
+     "fa": "ما هیچ‌وقت دیگران را مسخره نمی‌کنیم.",
+     "en": "We never make fun of others.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[mache]] {P:mich} nie {V:über} andere lustig."
+     }
+    }
+   ]
+  },
+  "verb_orientieren": {
+   "infinitiv": "sich orientieren",
+   "saetze": [
+    {
+     "satz": "In einer neuen Stadt [[orientiere]] ich {P:mich} mit dem Handy.",
+     "zeit": "praesens",
+     "fa": "در شهر جدید با گوشی جهت‌یابی می‌کنم.",
+     "en": "In a new city I find my way with my phone.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "In einer neuen Stadt [[orientiert]] sie {P:sich} mit dem Handy."
+     }
+    },
+    {
+     "satz": "Die Wanderer [[haben]] {P:sich} an der Sonne [[orientiert]].",
+     "zeit": "perfekt",
+     "fa": "کوهنوردها با خورشید جهت را پیدا کردند.",
+     "en": "The hikers found their bearings by the sun."
+    },
+    {
+     "satz": "Am ersten Tag konnten wir {P:uns} noch nicht orientieren.",
+     "zeit": "modal",
+     "fa": "روز اول هنوز نمی‌توانستیم جهت را پیدا کنیم.",
+     "en": "On the first day we couldn't find our bearings yet.",
+     "ordnen": "^Am ersten Tag | konnten | wir | uns | noch nicht | orientieren"
+    }
+   ]
+  },
+  "verb_richten_2": {
+   "infinitiv": "sich richten",
+   "saetze": [
+    {
+     "satz": "Ich [[richte]] {P:mich} {V:nach} deinem Plan.",
+     "zeit": "praesens",
+     "fa": "خودم را با برنامه‌ی تو تنظیم می‌کنم.",
+     "en": "I'll go along with your plan.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[richten]] {P:uns} {V:nach} deinem Plan."
+     }
+    },
+    {
+     "satz": "Der Preis [[richtet]] {P:sich} {V:nach} der Größe.",
+     "zeit": "praesens",
+     "fa": "قیمت به اندازه بستگی دارد.",
+     "en": "The price depends on the size."
+    },
+    {
+     "satz": "Bitte [[richten]] Sie {P:sich} {V:nach} den Regeln!",
+     "zeit": "imperativ",
+     "fa": "لطفاً از قوانین پیروی کنید!",
+     "en": "Please follow the rules!"
+    },
+    {
+     "satz": "Es ist wichtig, dass ihr {P:euch} {V:nach} dem Fahrplan [[richtet]].",
+     "zeit": "praesens",
+     "fa": "مهم است که طبق جدول حرکت عمل کنید.",
+     "en": "It is important that you go by the timetable.",
+     "ordnen": "^Es ist wichtig, dass | ihr | euch | nach dem Fahrplan | richtet"
+    }
+   ]
+  },
+  "verb_schaemen": {
+   "infinitiv": "sich schämen",
+   "saetze": [
+    {
+     "satz": "Ich [[schäme]] {P:mich} {V:für} meinen Fehler.",
+     "zeit": "praesens",
+     "fa": "به خاطر اشتباهم خجالت می‌کشم.",
+     "en": "I'm ashamed of my mistake.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[schämt]] {P:sich} {V:für} seinen Fehler."
+     }
+    },
+    {
+     "satz": "Das Mädchen [[schämte]] {P:sich} {V:für} ihre alten Schuhe.",
+     "zeit": "praeteritum",
+     "fa": "دختر به خاطر کفش‌های کهنه‌اش خجالت می‌کشید.",
+     "en": "The girl was ashamed of her old shoes."
+    },
+    {
+     "satz": "[[Schäm]] {P:dich} nicht, das ist ganz normal!",
+     "zeit": "imperativ",
+     "fa": "خجالت نکش، این کاملاً عادی است!",
+     "en": "Don't be ashamed, that's completely normal!"
+    },
+    {
+     "satz": "Ich weiß nicht, warum du {P:dich} {V:für} deine Familie [[geschämt]] [[hast]].",
+     "zeit": "perfekt",
+     "fa": "نمی‌دانم چرا به خاطر خانواده‌ات خجالت کشیدی.",
+     "en": "I don't know why you were ashamed of your family.",
+     "ordnen": "^Ich weiß nicht, warum | du | dich | für deine Familie | geschämt | hast"
+    }
+   ]
+  },
+  "verb_scheiden": {
+   "infinitiv": "sich scheiden lassen",
+   "saetze": [
+    {
+     "satz": "Ich [[lasse]] {P:mich} nicht scheiden.",
+     "zeit": "praesens",
+     "fa": "من طلاق نمی‌گیرم.",
+     "en": "I'm not getting divorced."
+    },
+    {
+     "satz": "Meine Eltern [[haben]] {P:sich} vor zehn Jahren scheiden [[lassen]].",
+     "zeit": "perfekt",
+     "fa": "پدر و مادرم ده سال پیش طلاق گرفتند.",
+     "en": "My parents got divorced ten years ago."
+    },
+    {
+     "satz": "Sie [[lässt]] {P:sich} {V:von} ihrem Mann scheiden.",
+     "zeit": "praesens",
+     "fa": "او از شوهرش طلاق می‌گیرد.",
+     "en": "She is divorcing her husband.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[lasse]] {P:mich} {V:von} meinem Mann scheiden."
+     }
+    },
+    {
+     "satz": "Er will {P:sich} nicht {V:von} ihr scheiden lassen.",
+     "zeit": "modal",
+     "fa": "او نمی‌خواهد از او طلاق بگیرد.",
+     "en": "He doesn't want to divorce her.",
+     "ordnen": "Er | will | sich | nicht | von ihr | scheiden lassen",
+     "ordnen_auch": [
+      "Er | will | sich | von ihr | nicht | scheiden lassen"
+     ]
+    }
+   ]
+  },
+  "verb_sehnen": {
+   "infinitiv": "sich sehnen",
+   "saetze": [
+    {
+     "satz": "Ich [[sehne]] {P:mich} {V:nach} meiner Heimat.",
+     "zeit": "praesens",
+     "fa": "دلم برای وطنم تنگ است.",
+     "en": "I long for my homeland.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[sehnen]] {P:uns} {V:nach} unserer Heimat."
+     }
+    },
+    {
+     "satz": "Im Winter [[sehnten]] {P:sich} alle {V:nach} der Sonne.",
+     "zeit": "praeteritum",
+     "fa": "در زمستان همه آرزوی آفتاب را داشتند.",
+     "en": "In winter everyone longed for the sun."
+    },
+    {
+     "satz": "[[Sehnst]] du {P:dich} manchmal {V:nach} Ruhe?",
+     "zeit": "praesens",
+     "fa": "گاهی آرزوی آرامش داری؟",
+     "en": "Do you sometimes long for peace and quiet?",
+     "ordnen": "Sehnst | du | dich | manchmal | nach Ruhe"
+    }
+   ]
+  },
+  "verb_setzen": {
+   "infinitiv": "sich setzen",
+   "saetze": [
+    {
+     "satz": "Bitte [[setzen]] Sie {P:sich}!",
+     "zeit": "imperativ",
+     "fa": "لطفاً بنشینید!",
+     "en": "Please sit down!",
+     "ordnen": "^Bitte | setzen | Sie | sich"
+    },
+    {
+     "satz": "Ich [[habe]] {P:mich} neben meine Freundin [[gesetzt]].",
+     "zeit": "perfekt",
+     "fa": "کنار دوستم نشستم.",
+     "en": "I sat down next to my friend.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[hat]] {P:sich} neben seine Freundin [[gesetzt]]."
+     }
+    },
+    {
+     "satz": "Der alte Mann [[setzte]] {P:sich} auf die Bank.",
+     "zeit": "praeteritum",
+     "fa": "پیرمرد خودش روی نیمکت نشست.",
+     "en": "The old man sat down on the bench."
+    },
+    {
+     "satz": "Die Mutter [[setzte]] {O:es} auf den Stuhl.",
+     "zeit": "praeteritum",
+     "fa": "مادر او (بچه) را روی صندلی نشاند.",
+     "en": "The mother put it (the child) on the chair.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_verabreden_2": {
+   "infinitiv": "sich verabreden",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} {V:mit} Anna zum Kaffee [[verabredet]].",
+     "zeit": "perfekt",
+     "fa": "با آنا برای قهوه قرار گذاشته‌ام.",
+     "en": "I have arranged to meet Anna for coffee.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[haben]] {P:uns} {V:mit} Anna zum Kaffee [[verabredet]]."
+     }
+    },
+    {
+     "satz": "[[Verabredest]] du {P:dich} heute {V:mit} deinen Freunden?",
+     "zeit": "praesens",
+     "fa": "امروز با دوستانت قرار می‌گذاری؟",
+     "en": "Are you meeting up with your friends today?",
+     "ordnen": "Verabredest | du | dich | heute | mit deinen Freunden",
+     "ordnen_auch": [
+      "Verabredest | du | dich | mit deinen Freunden | heute"
+     ]
+    },
+    {
+     "satz": "Die beiden [[verabredeten]] {P:sich} für Freitag.",
+     "zeit": "praeteritum",
+     "fa": "آن دو برای جمعه قرار گذاشتند.",
+     "en": "The two of them arranged to meet on Friday."
+    }
+   ]
+  },
+  "verb_vergnuegen": {
+   "infinitiv": "sich vergnügen",
+   "saetze": [
+    {
+     "satz": "Die Kinder [[vergnügen]] {P:sich} im Schwimmbad.",
+     "zeit": "praesens",
+     "fa": "بچه‌ها در استخر خوش می‌گذرانند.",
+     "en": "The children are having fun at the swimming pool."
+    },
+    {
+     "satz": "Auf der Party [[haben]] wir {P:uns} prächtig [[vergnügt]].",
+     "zeit": "perfekt",
+     "fa": "در مهمانی حسابی خوش گذراندیم.",
+     "en": "We had a great time at the party.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Auf der Party [[habe]] ich {P:mich} prächtig [[vergnügt]]."
+     }
+    },
+    {
+     "satz": "Ich sehe, dass ihr {P:euch} gut [[vergnügt]].",
+     "zeit": "praesens",
+     "fa": "می‌بینم که خوب خوش می‌گذرانید.",
+     "en": "I can see that you're having a good time.",
+     "ordnen": "^Ich sehe, dass | ihr | euch | gut | vergnügt"
+    }
+   ]
+  },
+  "verb_verlassen": {
+   "infinitiv": "sich verlassen",
+   "saetze": [
+    {
+     "satz": "{V:Auf} meinen Bruder kann ich {P:mich} immer verlassen.",
+     "zeit": "modal",
+     "fa": "همیشه می‌توانم روی برادرم حساب کنم.",
+     "en": "I can always rely on my brother."
+    },
+    {
+     "satz": "[[Verlass]] {P:dich} nicht {V:auf} das Wetter!",
+     "zeit": "imperativ",
+     "fa": "به هوا اعتماد نکن!",
+     "en": "Don't rely on the weather!"
+    },
+    {
+     "satz": "Wir [[verlassen]] {P:uns} {V:auf} dich.",
+     "zeit": "praesens",
+     "fa": "ما روی تو حساب می‌کنیم.",
+     "en": "We are relying on you.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[verlasse]] {P:mich} {V:auf} dich."
+     }
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} {V:auf} sein Navi [[verlassen]].",
+     "zeit": "perfekt",
+     "fa": "او به جی‌پی‌اس ماشینش اعتماد کرد.",
+     "en": "He relied on his satnav.",
+     "ordnen": "Er | hat | sich | auf sein Navi | verlassen"
+    }
+   ]
+  },
+  "verb_verlaufen_4": {
+   "infinitiv": "sich verlaufen",
+   "saetze": [
+    {
+     "satz": "Wir [[haben]] {P:uns} im Wald [[verlaufen]].",
+     "zeit": "perfekt",
+     "fa": "ما در جنگل گم شدیم.",
+     "en": "We got lost in the forest.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[habe]] {P:mich} im Wald [[verlaufen]]."
+     }
+    },
+    {
+     "satz": "In Venedig [[verläuft]] man {P:sich} leicht.",
+     "zeit": "praesens",
+     "fa": "در ونیز آدم راحت گم می‌شود.",
+     "en": "In Venice it's easy to get lost."
+    },
+    {
+     "satz": "Ohne Karte [[verliefst]] du {P:dich} jedes Mal.",
+     "zeit": "praeteritum",
+     "fa": "بدون نقشه هر بار گم می‌شدی.",
+     "en": "Without a map you got lost every time."
+    },
+    {
+     "satz": "Er ruft an, weil er {P:sich} [[verlaufen]] [[hat]].",
+     "zeit": "perfekt",
+     "fa": "زنگ می‌زند چون گم شده است.",
+     "en": "He's calling because he got lost.",
+     "ordnen": "^Er ruft an, weil | er | sich | verlaufen | hat"
+    }
+   ]
+  },
+  "verb_verlieben": {
+   "infinitiv": "sich verlieben",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} {V:in} diese Stadt [[verliebt]].",
+     "zeit": "perfekt",
+     "fa": "عاشق این شهر شده‌ام.",
+     "en": "I have fallen in love with this city.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[hat]] {P:sich} {V:in} diese Stadt [[verliebt]]."
+     }
+    },
+    {
+     "satz": "Romeo [[verliebte]] {P:sich} sofort {V:in} Julia.",
+     "zeit": "praeteritum",
+     "fa": "رومئو فوراً عاشق ژولیت شد.",
+     "en": "Romeo fell in love with Juliet immediately."
+    },
+    {
+     "satz": "Ich glaube, dass du {P:dich} {V:in} ihn [[verliebst]].",
+     "zeit": "praesens",
+     "fa": "فکر می‌کنم داری عاشقش می‌شوی.",
+     "en": "I think that you're falling in love with him.",
+     "ordnen": "^Ich glaube, dass | du | dich | in ihn | verliebst"
+    }
+   ]
+  },
+  "verb_verloben": {
+   "infinitiv": "sich verloben",
+   "saetze": [
+    {
+     "satz": "Meine Schwester [[hat]] {P:sich} {V:mit} ihrem Freund [[verlobt]].",
+     "zeit": "perfekt",
+     "fa": "خواهرم با دوست‌پسرش نامزد کرده است.",
+     "en": "My sister has got engaged to her boyfriend."
+    },
+    {
+     "satz": "Wir [[werden]] {P:uns} im Sommer verloben.",
+     "zeit": "futur",
+     "fa": "ما تابستان نامزد خواهیم کرد.",
+     "en": "We will get engaged in the summer.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[werde]] {P:mich} im Sommer verloben."
+     }
+    },
+    {
+     "satz": "Er [[verlobte]] {P:sich} heimlich {V:mit} ihr.",
+     "zeit": "praeteritum",
+     "fa": "او پنهانی با او نامزد کرد.",
+     "en": "He secretly got engaged to her.",
+     "ordnen": "Er | verlobte | sich | heimlich | mit ihr",
+     "ordnen_auch": [
+      "Er | verlobte | sich | mit ihr | heimlich"
+     ]
+    }
+   ]
+  },
+  "verb_wandeln": {
+   "infinitiv": "sich wandeln",
+   "saetze": [
+    {
+     "satz": "Die Stadt [[hat]] {P:sich} in den letzten Jahren stark [[gewandelt]].",
+     "zeit": "perfekt",
+     "fa": "شهر در سال‌های اخیر خیلی تغییر کرده است.",
+     "en": "The city has changed a lot in recent years."
+    },
+    {
+     "satz": "Die Gesellschaft [[wandelt]] {P:sich} ständig.",
+     "zeit": "praesens",
+     "fa": "جامعه مدام در حال تحول است.",
+     "en": "Society is constantly changing."
+    },
+    {
+     "satz": "Nach der Reise [[wandelte]] ich {P:mich} zu einem ruhigeren Menschen.",
+     "zeit": "praeteritum",
+     "fa": "بعد از سفر به آدم آرام‌تری تبدیل شدم.",
+     "en": "After the trip I changed into a calmer person.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Nach der Reise [[wandelte]] er {P:sich} zu einem ruhigeren Menschen."
+     }
+    },
+    {
+     "satz": "Man merkt, dass {P:sich} die Sprache [[wandelt]].",
+     "zeit": "praesens",
+     "fa": "آدم متوجه می‌شود که زبان در حال تغییر است.",
+     "en": "You can tell that the language is changing.",
+     "ordnen": "^Man merkt, dass | sich | die Sprache | wandelt",
+     "ordnen_auch": [
+      "die Sprache | sich | wandelt"
+     ]
+    }
+   ]
+  },
+  "verb_wenden_4": {
+   "infinitiv": "sich wenden",
+   "saetze": [
+    {
+     "satz": "Bitte [[wenden]] Sie {P:sich} {V:an} die Rezeption.",
+     "zeit": "imperativ",
+     "fa": "لطفاً به پذیرش مراجعه کنید.",
+     "en": "Please contact reception."
+    },
+    {
+     "satz": "Ich [[habe]] {P:mich} {V:an} einen Anwalt [[gewandt]].",
+     "zeit": "perfekt",
+     "fa": "به یک وکیل مراجعه کردم.",
+     "en": "I turned to a lawyer.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[haben]] {P:uns} {V:an} einen Anwalt [[gewandt]]."
+     }
+    },
+    {
+     "satz": "An wen [[wendest]] du {P:dich} bei Problemen?",
+     "zeit": "praesens",
+     "fa": "وقتی مشکل داری به چه کسی مراجعه می‌کنی؟",
+     "en": "Who do you turn to when you have problems?",
+     "ordnen": "^An wen | wendest | du | dich | bei Problemen"
+    }
+   ]
+  },
+  "verb_wohlfuehlen": {
+   "infinitiv": "sich wohlfühlen",
+   "saetze": [
+    {
+     "satz": "In der neuen Wohnung [[fühle]] ich {P:mich} sehr {T:wohl}.",
+     "zeit": "praesens",
+     "fa": "در آپارتمان جدید خیلی احساس راحتی می‌کنم.",
+     "en": "I feel very comfortable in the new flat.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "In der neuen Wohnung [[fühlen]] wir {P:uns} sehr {T:wohl}."
+     }
+    },
+    {
+     "satz": "Die Gäste [[haben]] {P:sich} bei uns [[wohlgefühlt]].",
+     "zeit": "perfekt",
+     "fa": "مهمان‌ها پیش ما احساس راحتی کردند.",
+     "en": "The guests felt at home with us."
+    },
+    {
+     "satz": "[[Fühlst]] du {P:dich} nicht {T:wohl}?",
+     "zeit": "praesens",
+     "fa": "حالت خوب نیست؟",
+     "en": "Are you not feeling well?"
+    },
+    {
+     "satz": "Es ist schön, dass ihr {P:euch} hier [[wohlfühlt]].",
+     "zeit": "praesens",
+     "fa": "خوب است که اینجا احساس راحتی می‌کنید.",
+     "en": "It's nice that you feel comfortable here.",
+     "ordnen": "^Es ist schön, dass | ihr | euch | hier | wohlfühlt"
+    }
+   ]
+  },
+  "verb_wundern_2": {
+   "infinitiv": "sich wundern",
+   "saetze": [
+    {
+     "satz": "Ich [[wundere]] {P:mich} {V:über} das schöne Wetter.",
+     "zeit": "praesens",
+     "fa": "از هوای خوب تعجب می‌کنم.",
+     "en": "I'm surprised at the nice weather.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[wundert]] {P:sich} {V:über} das schöne Wetter."
+     }
+    },
+    {
+     "satz": "Wir [[haben]] {P:uns} {V:über} seine Antwort [[gewundert]].",
+     "zeit": "perfekt",
+     "fa": "از جوابش تعجب کردیم.",
+     "en": "We were surprised by his answer."
+    },
+    {
+     "satz": "[[Wunderst]] du {P:dich} nicht {V:über} den Preis?",
+     "zeit": "praesens",
+     "fa": "از قیمت تعجب نمی‌کنی؟",
+     "en": "Aren't you surprised at the price?",
+     "ordnen": "Wunderst | du | dich | nicht | über den Preis",
+     "ordnen_auch": [
+      "Wunderst | du | dich | über den Preis | nicht"
+     ]
+    }
+   ]
+  },
+  "verb_zurueckziehen_6": {
+   "infinitiv": "sich zurückziehen",
+   "saetze": [
+    {
+     "satz": "Der Sänger [[hat]] {P:sich} {V:aus} der Öffentlichkeit [[zurückgezogen]].",
+     "zeit": "perfekt",
+     "fa": "خواننده از انظار عمومی کنار کشیده است.",
+     "en": "The singer has withdrawn from public life."
+    },
+    {
+     "satz": "Nach dem Streit [[ziehe]] ich {P:mich} in mein Zimmer {T:zurück}.",
+     "zeit": "praesens",
+     "fa": "بعد از دعوا به اتاقم می‌روم و خلوت می‌کنم.",
+     "en": "After the argument I retreat to my room.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Nach dem Streit [[zieht]] er {P:sich} in sein Zimmer {T:zurück}."
+     }
+    },
+    {
+     "satz": "Die Firma [[zog]] {P:sich} {V:aus} dem Projekt {T:zurück}.",
+     "zeit": "praeteritum",
+     "fa": "شرکت از پروژه کنار کشید.",
+     "en": "The company withdrew from the project."
+    },
+    {
+     "satz": "Ich verstehe, dass du {P:dich} zurückziehen willst.",
+     "zeit": "modal",
+     "fa": "می‌فهمم که می‌خواهی کنار بکشی.",
+     "en": "I understand that you want to withdraw.",
+     "ordnen": "^Ich verstehe, dass | du | dich | zurückziehen | willst"
+    }
+   ]
+  },
+  "verb_zuwenden": {
+   "infinitiv": "sich zuwenden",
+   "saetze": [
+    {
+     "satz": "Jetzt [[wenden]] wir {P:uns} dem nächsten Thema {T:zu}.",
+     "zeit": "praesens",
+     "fa": "حالا به موضوع بعدی می‌پردازیم.",
+     "en": "Now we turn to the next topic.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Jetzt [[wende]] ich {P:mich} dem nächsten Thema {T:zu}."
+     }
+    },
+    {
+     "satz": "Die Lehrerin [[hat]] {P:sich} dem weinenden Kind [[zugewandt]].",
+     "zeit": "perfekt",
+     "fa": "معلم به بچه‌ی گریان رو کرد.",
+     "en": "The teacher turned to the crying child."
+    },
+    {
+     "satz": "Er [[wandte]] {P:sich} wieder seinem Buch {T:zu}.",
+     "zeit": "praeteritum",
+     "fa": "او دوباره به کتابش رو کرد.",
+     "en": "He turned back to his book.",
+     "ordnen": "Er | wandte | sich | wieder | seinem Buch | zu",
+     "ordnen_auch": [
+      "Er | wandte | sich | seinem Buch | wieder | zu"
+     ]
+    }
+   ]
+  },
+  "verb_aneignen_2": {
+   "infinitiv": "sich etw. aneignen",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mir} viele Kenntnisse selbst [[angeeignet]].",
+     "zeit": "perfekt",
+     "fa": "خیلی از دانسته‌هایم را خودم یاد گرفته‌ام.",
+     "en": "I have acquired a lot of knowledge myself.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[hat]] {P:sich} viele Kenntnisse selbst [[angeeignet]]."
+     },
+     "falsch": "Ich habe mich viele Kenntnisse selbst angeeignet."
+    },
+    {
+     "satz": "Kinder [[eignen]] {P:sich} Sprachen schnell {T:an}.",
+     "zeit": "praesens",
+     "fa": "بچه‌ها زبان‌ها را سریع یاد می‌گیرند.",
+     "en": "Children pick up languages quickly."
+    },
+    {
+     "satz": "Du musst {P:dir} die neuen Wörter aneignen.",
+     "zeit": "modal",
+     "fa": "باید لغات جدید را یاد بگیری.",
+     "en": "You have to learn the new words.",
+     "ordnen": "Du | musst | dir | die neuen Wörter | aneignen"
+    }
+   ]
+  },
+  "verb_ansehen_2": {
+   "infinitiv": "sich etw. ansehen",
+   "saetze": [
+    {
+     "satz": "Heute Abend [[sehe]] ich {P:mir} einen Film {T:an}.",
+     "zeit": "praesens",
+     "fa": "امشب یک فیلم تماشا می‌کنم.",
+     "en": "Tonight I'm going to watch a film.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Heute Abend [[sehen]] wir {P:uns} einen Film {T:an}."
+     },
+     "falsch": "Heute Abend sehe ich mich einen Film an."
+    },
+    {
+     "satz": "[[Hast]] du {P:dir} die Fotos schon [[angesehen]]?",
+     "zeit": "perfekt",
+     "fa": "عکس‌ها را دیده‌ای؟",
+     "en": "Have you looked at the photos yet?"
+    },
+    {
+     "satz": "Ich weiß nicht, ob er es {P:sich} [[ansieht]].",
+     "zeit": "praesens",
+     "fa": "نمی‌دانم آیا او نگاهی به آن می‌اندازد یا نه.",
+     "en": "I don't know whether he'll take a look at it.",
+     "ordnen": "^Ich weiß nicht, ob | er | es | sich | ansieht"
+    },
+    {
+     "satz": "[[Seht]] {P:euch} das Bild genau {T:an}!",
+     "zeit": "imperativ",
+     "fa": "تصویر را دقیق نگاه کنید!",
+     "en": "Look at the picture closely!"
+    }
+   ]
+  },
+  "verb_einpraegen_2": {
+   "infinitiv": "sich etw. einprägen",
+   "saetze": [
+    {
+     "satz": "Du musst {P:dir} die Wörter gut einprägen.",
+     "zeit": "modal",
+     "fa": "باید لغات را خوب به خاطر بسپاری.",
+     "en": "You need to memorize the words well."
+    },
+    {
+     "satz": "Ich [[präge]] {P:mir} die Telefonnummer {T:ein}.",
+     "zeit": "praesens",
+     "fa": "شماره تلفن را به خاطر می‌سپارم.",
+     "en": "I'm memorizing the phone number.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[prägt]] {P:euch} die Telefonnummer {T:ein}."
+     }
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} jedes Detail [[eingeprägt]].",
+     "zeit": "perfekt",
+     "fa": "او هر جزئیات را به خاطر سپرد.",
+     "en": "He memorized every detail.",
+     "ordnen": "Er | hat | sich | jedes Detail | eingeprägt"
+    },
+    {
+     "satz": "Die Lehrerin [[prägt]] {O:ihnen} die Regel {T:ein}.",
+     "zeit": "praesens",
+     "fa": "معلم قاعده را در ذهن آن‌ها جا می‌اندازد.",
+     "en": "The teacher impresses the rule on them.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_leisten_2": {
+   "infinitiv": "sich etw. leisten",
+   "saetze": [
+    {
+     "satz": "So ein teures Auto kann ich {P:mir} nicht leisten.",
+     "zeit": "modal",
+     "fa": "پول چنین ماشین گرانی را ندارم.",
+     "en": "I can't afford such an expensive car.",
+     "falsch": "So ein teures Auto kann ich mich nicht leisten."
+    },
+    {
+     "satz": "Wir [[haben]] {P:uns} einen schönen Urlaub [[geleistet]].",
+     "zeit": "perfekt",
+     "fa": "ما به خودمان یک تعطیلات خوب دادیم.",
+     "en": "We treated ourselves to a nice holiday.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[habe]] {P:mir} einen schönen Urlaub [[geleistet]]."
+     }
+    },
+    {
+     "satz": "[[Leistest]] du {P:dir} eine neue Wohnung?",
+     "zeit": "praesens",
+     "fa": "یک آپارتمان جدید برای خودت می‌گیری؟",
+     "en": "Are you treating yourself to a new flat?",
+     "ordnen": "Leistest | du | dir | eine neue Wohnung"
+    }
+   ]
+  },
+  "verb_merken_2": {
+   "infinitiv": "sich etw. merken",
+   "saetze": [
+    {
+     "satz": "Ich [[merke]] {P:mir} deinen Geburtstag.",
+     "zeit": "praesens",
+     "fa": "تولدت را به خاطر می‌سپارم.",
+     "en": "I'll remember your birthday.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[merkt]] {P:sich} deinen Geburtstag."
+     },
+     "falsch": "Ich merke mich deinen Geburtstag."
+    },
+    {
+     "satz": "[[Merk]] {P:dir} das!",
+     "zeit": "imperativ",
+     "fa": "این را یادت بماند!",
+     "en": "Remember that!"
+    },
+    {
+     "satz": "Wie kann man {P:sich} so viele Namen merken?",
+     "zeit": "modal",
+     "fa": "آدم چطور می‌تواند این همه اسم را به خاطر بسپارد؟",
+     "en": "How can anyone remember so many names?",
+     "ordnen": "^Wie | kann | man | sich | so viele Namen | merken"
+    },
+    {
+     "satz": "Ihr [[merktet]] {P:euch} den Weg nicht.",
+     "zeit": "praeteritum",
+     "fa": "شما راه را به خاطر نسپردید.",
+     "en": "You didn't remember the way."
+    }
+   ]
+  },
+  "verb_ueberlegen": {
+   "infinitiv": "sich etw. überlegen",
+   "saetze": [
+    {
+     "satz": "Ich [[überlege]] {P:mir}, ob ich nach Wien ziehe.",
+     "zeit": "praesens",
+     "fa": "دارم فکر می‌کنم که آیا به وین بروم یا نه.",
+     "en": "I'm thinking about whether to move to Vienna.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[überlegen]] {P:uns}, ob wir nach Wien ziehen."
+     }
+    },
+    {
+     "satz": "[[Hast]] du {P:dir} das gut [[überlegt]]?",
+     "zeit": "perfekt",
+     "fa": "خوب درباره‌اش فکر کرده‌ای؟",
+     "en": "Have you thought it over carefully?",
+     "ordnen": "Hast | du | dir | das | gut | überlegt",
+     "falsch": "Hast du dich das gut überlegt?"
+    },
+    {
+     "satz": "Sie [[überlegte]] {P:sich} eine gute Antwort.",
+     "zeit": "praeteritum",
+     "fa": "او یک جواب خوب در نظر گرفت.",
+     "en": "She thought up a good answer."
+    }
+   ]
+  },
+  "verb_vorstellen_6": {
+   "infinitiv": "sich etw. vorstellen",
+   "saetze": [
+    {
+     "satz": "Ich [[stelle]] {P:mir} mein Leben in zehn Jahren {T:vor}.",
+     "zeit": "praesens",
+     "fa": "زندگی‌ام را در ده سال بعد تصور می‌کنم.",
+     "en": "I imagine my life in ten years.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[stellt]] {P:euch} euer Leben in zehn Jahren {T:vor}."
+     }
+    },
+    {
+     "satz": "Kannst du {P:dir} das vorstellen?",
+     "zeit": "modal",
+     "fa": "می‌توانی این را تصور کنی؟",
+     "en": "Can you imagine that?",
+     "ordnen": "Kannst | du | dir | das | vorstellen"
+    },
+    {
+     "satz": "So [[hat]] er {P:sich} Österreich nicht [[vorgestellt]].",
+     "zeit": "perfekt",
+     "fa": "او اتریش را این‌طور تصور نکرده است.",
+     "en": "He hadn't imagined Austria like that."
+    }
+   ]
+  },
+  "verb_aendern_2": {
+   "infinitiv": "ändern",
+   "saetze": [
+    {
+     "satz": "Das Wetter [[hat]] {P:sich} plötzlich [[geändert]].",
+     "zeit": "perfekt",
+     "fa": "هوا ناگهان تغییر کرد.",
+     "en": "The weather changed suddenly."
+    },
+    {
+     "satz": "Ich hoffe, dass du {P:dich} [[änderst]].",
+     "zeit": "praesens",
+     "fa": "امیدوارم که تغییر کنی.",
+     "en": "I hope that you change.",
+     "ordnen": "^Ich hoffe, dass | du | dich | änderst"
+    },
+    {
+     "satz": "Mein Bruder [[ändert]] {P:sich} nie.",
+     "zeit": "praesens",
+     "fa": "برادرم خودش هیچ‌وقت تغییر نمی‌کند.",
+     "en": "My brother never changes.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[ändert]] {P:euch} nie."
+     }
+    },
+    {
+     "satz": "Wir [[haben]] den Plan [[geändert]].",
+     "zeit": "perfekt",
+     "fa": "ما برنامه را تغییر دادیم.",
+     "en": "We changed the plan.",
+     "art": "ohne"
+    },
+    {
+     "satz": "Die Liebe [[ändert]] {O:ihn} nicht.",
+     "zeit": "praesens",
+     "fa": "عشق او را تغییر نمی‌دهد.",
+     "en": "Love doesn't change him.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_anstellen": {
+   "infinitiv": "anstellen",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} an der Kasse [[angestellt]].",
+     "zeit": "perfekt",
+     "fa": "در صف صندوق ایستادم.",
+     "en": "I queued up at the checkout.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[haben]] {P:uns} an der Kasse [[angestellt]]."
+     }
+    },
+    {
+     "satz": "Er [[stellt]] {P:sich} hinten in der Schlange {T:an}.",
+     "zeit": "praesens",
+     "fa": "او خودش ته صف می‌ایستد.",
+     "en": "He joins the back of the queue."
+    },
+    {
+     "satz": "Wir mussten {P:uns} eine Stunde anstellen.",
+     "zeit": "modal",
+     "fa": "مجبور شدیم یک ساعت در صف بایستیم.",
+     "en": "We had to queue for an hour.",
+     "ordnen": "Wir | mussten | uns | eine Stunde | anstellen"
+    },
+    {
+     "satz": "Die Firma [[hat]] {O:ihn} als Koch [[angestellt]].",
+     "zeit": "perfekt",
+     "fa": "شرکت او را به عنوان آشپز استخدام کرد.",
+     "en": "The company employed him as a cook.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_anstrengen": {
+   "infinitiv": "anstrengen",
+   "saetze": [
+    {
+     "satz": "Du musst {P:dich} mehr anstrengen.",
+     "zeit": "modal",
+     "fa": "باید بیشتر تلاش کنی.",
+     "en": "You have to try harder."
+    },
+    {
+     "satz": "Wir [[haben]] {P:uns} beim Test sehr [[angestrengt]].",
+     "zeit": "perfekt",
+     "fa": "در امتحان خیلی تلاش کردیم.",
+     "en": "We tried very hard in the test.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[habe]] {P:mich} beim Test sehr [[angestrengt]]."
+     }
+    },
+    {
+     "satz": "Der Schüler [[strengt]] {P:sich} wirklich {T:an}.",
+     "zeit": "praesens",
+     "fa": "دانش‌آموز خودش واقعاً تلاش می‌کند.",
+     "en": "The pupil is really making an effort."
+    },
+    {
+     "satz": "Ich sehe, dass er {P:sich} [[anstrengt]].",
+     "zeit": "praesens",
+     "fa": "می‌بینم که او زحمت می‌کشد.",
+     "en": "I can see that he's making an effort.",
+     "ordnen": "^Ich sehe, dass | er | sich | anstrengt"
+    },
+    {
+     "satz": "Das lange Lesen [[strengt]] {O:ihn} {T:an}.",
+     "zeit": "praesens",
+     "fa": "خواندن طولانی او را خسته می‌کند.",
+     "en": "The long reading tires him.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_aergern_2": {
+   "infinitiv": "ärgern",
+   "saetze": [
+    {
+     "satz": "Ich [[ärgere]] {P:mich} {V:über} den Stau.",
+     "zeit": "praesens",
+     "fa": "از ترافیک عصبانی‌ام.",
+     "en": "I'm annoyed about the traffic jam.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[ärgert]] {P:sich} {V:über} den Stau."
+     }
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} {V:über} seinen Fehler [[geärgert]].",
+     "zeit": "perfekt",
+     "fa": "او خودش از اشتباهش عصبانی شد.",
+     "en": "He was annoyed about his mistake."
+    },
+    {
+     "satz": "[[Ärgere]] {P:dich} nicht {V:über} solche Kleinigkeiten!",
+     "zeit": "imperativ",
+     "fa": "از چنین چیزهای کوچکی عصبانی نشو!",
+     "en": "Don't get annoyed about such trivial things!"
+    },
+    {
+     "satz": "Warum [[ärgert]] ihr {P:euch} {V:über} ihn?",
+     "zeit": "praesens",
+     "fa": "چرا از دست او عصبانی هستید؟",
+     "en": "Why are you annoyed with him?",
+     "ordnen": "^Warum | ärgert | ihr | euch | über ihn"
+    },
+    {
+     "satz": "Sein Bruder [[hat]] {O:ihn} den ganzen Tag [[geärgert]].",
+     "zeit": "perfekt",
+     "fa": "برادرش تمام روز او را اذیت کرد.",
+     "en": "His brother annoyed him all day.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_aufregen": {
+   "infinitiv": "aufregen",
+   "saetze": [
+    {
+     "satz": "[[Reg]] {P:dich} nicht so {T:auf}!",
+     "zeit": "imperativ",
+     "fa": "این‌قدر عصبی نشو!",
+     "en": "Don't get so worked up!"
+    },
+    {
+     "satz": "Die Leute [[haben]] {P:sich} {V:über} die Preise [[aufgeregt]].",
+     "zeit": "perfekt",
+     "fa": "مردم از قیمت‌ها عصبانی شدند.",
+     "en": "People got worked up about the prices."
+    },
+    {
+     "satz": "Ich [[rege]] {P:mich} {V:über} den Lärm {T:auf}.",
+     "zeit": "praesens",
+     "fa": "از سر و صدا عصبی می‌شوم.",
+     "en": "I get worked up about the noise.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[regt]] {P:sich} {V:über} den Lärm {T:auf}."
+     }
+    },
+    {
+     "satz": "Ich verstehe nicht, warum sie {P:sich} so [[aufregt]].",
+     "zeit": "praesens",
+     "fa": "نمی‌فهمم چرا او خودش را این‌قدر ناراحت می‌کند.",
+     "en": "I don't understand why she gets so worked up.",
+     "ordnen": "^Ich verstehe nicht, warum | sie | sich | so | aufregt"
+    },
+    {
+     "satz": "Die Nachricht [[regt]] {O:sie} sehr {T:auf}.",
+     "zeit": "praesens",
+     "fa": "این خبر او را خیلی ناراحت می‌کند.",
+     "en": "The news upsets her a lot.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_austauschen_2": {
+   "infinitiv": "austauschen",
+   "saetze": [
+    {
+     "satz": "Ich [[tausche]] {P:mich} oft {V:mit} Kollegen {T:aus}.",
+     "zeit": "praesens",
+     "fa": "اغلب با همکارانم تبادل نظر می‌کنم.",
+     "en": "I often exchange ideas with colleagues.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[tauschen]] {P:uns} oft {V:mit} Kollegen {T:aus}."
+     }
+    },
+    {
+     "satz": "Die Eltern [[haben]] {P:sich} lange [[ausgetauscht]].",
+     "zeit": "perfekt",
+     "fa": "والدین مدت زیادی با هم صحبت کردند.",
+     "en": "The parents talked for a long time."
+    },
+    {
+     "satz": "Hier könnt ihr {P:euch} {V:mit} anderen Lernenden austauschen.",
+     "zeit": "modal",
+     "fa": "اینجا می‌توانید با زبان‌آموزان دیگر تبادل نظر کنید.",
+     "en": "Here you can exchange ideas with other learners.",
+     "ordnen": "^Hier | könnt | ihr | euch | mit anderen Lernenden | austauschen"
+    },
+    {
+     "satz": "Der Mechaniker [[hat]] die Reifen [[ausgetauscht]].",
+     "zeit": "perfekt",
+     "fa": "مکانیک لاستیک‌ها را عوض کرد.",
+     "en": "The mechanic changed the tyres.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_begeistern_2": {
+   "infinitiv": "begeistern",
+   "saetze": [
+    {
+     "satz": "Ich [[begeistere]] {P:mich} {V:für} Musik.",
+     "zeit": "praesens",
+     "fa": "عاشق موسیقی‌ام.",
+     "en": "I'm enthusiastic about music.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[begeistert]] {P:euch} {V:für} Musik."
+     }
+    },
+    {
+     "satz": "Er [[begeisterte]] {P:sich} schon als Kind {V:für} Autos.",
+     "zeit": "praeteritum",
+     "fa": "او خودش از بچگی شیفته‌ی ماشین بود.",
+     "en": "Even as a child he was keen on cars."
+    },
+    {
+     "satz": "Für Sport kann ich {P:mich} nicht begeistern.",
+     "zeit": "modal",
+     "fa": "نمی‌توانم به ورزش علاقه‌مند شوم.",
+     "en": "I can't get excited about sport.",
+     "ordnen": "^Für Sport | kann | ich | mich | nicht | begeistern"
+    },
+    {
+     "satz": "Die Lehrerin [[hat]] {O:ihn} {V:für} Mathe [[begeistert]].",
+     "zeit": "perfekt",
+     "fa": "معلم او را شیفته‌ی ریاضی کرد.",
+     "en": "The teacher made him enthusiastic about maths.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_beklagen_2": {
+   "infinitiv": "beklagen",
+   "saetze": [
+    {
+     "satz": "Die Mitarbeiter [[beklagen]] {P:sich} {V:über} die Arbeitszeiten.",
+     "zeit": "praesens",
+     "fa": "کارمندان از ساعت‌های کاری گله می‌کنند.",
+     "en": "The employees complain about the working hours."
+    },
+    {
+     "satz": "Ich [[habe]] {P:mich} nie {V:über} dich [[beklagt]].",
+     "zeit": "perfekt",
+     "fa": "هیچ‌وقت از تو گله نکرده‌ام.",
+     "en": "I have never complained about you.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[hat]] {P:sich} nie {V:über} dich [[beklagt]]."
+     }
+    },
+    {
+     "satz": "Sie [[beklagte]] {P:sich} {V:über} das kalte Essen.",
+     "zeit": "praeteritum",
+     "fa": "او خودش از غذای سرد گله کرد.",
+     "en": "She complained about the cold food.",
+     "ordnen": "Sie | beklagte | sich | über das kalte Essen"
+    },
+    {
+     "satz": "Das ganze Dorf [[beklagt]] den Tod des Bürgermeisters.",
+     "zeit": "praesens",
+     "fa": "تمام روستا در مرگ شهردار سوگوار است.",
+     "en": "The whole village mourns the death of the mayor.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_beteiligen": {
+   "infinitiv": "beteiligen",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} {V:an} dem Projekt [[beteiligt]].",
+     "zeit": "perfekt",
+     "fa": "در این پروژه مشارکت کرده‌ام.",
+     "en": "I took part in the project.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[haben]] {P:uns} {V:an} dem Projekt [[beteiligt]]."
+     }
+    },
+    {
+     "satz": "Viele Bürger [[beteiligen]] {P:sich} {V:an} der Demonstration.",
+     "zeit": "praesens",
+     "fa": "شهروندان زیادی در تظاهرات شرکت می‌کنند.",
+     "en": "Many citizens are taking part in the demonstration."
+    },
+    {
+     "satz": "Es ist toll, dass du {P:dich} {V:an} der Diskussion [[beteiligst]].",
+     "zeit": "praesens",
+     "fa": "عالی است که در بحث شرکت می‌کنی.",
+     "en": "It's great that you're taking part in the discussion.",
+     "ordnen": "^Es ist toll, dass | du | dich | an der Diskussion | beteiligst"
+    },
+    {
+     "satz": "Der Chef [[beteiligt]] {O:ihn} am Gewinn.",
+     "zeit": "praesens",
+     "fa": "رئیس او را در سود شریک می‌کند.",
+     "en": "The boss gives him a share of the profit.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_bewegen": {
+   "infinitiv": "bewegen",
+   "saetze": [
+    {
+     "satz": "Du solltest {P:dich} mehr bewegen.",
+     "zeit": "modal",
+     "fa": "باید بیشتر ورزش کنی.",
+     "en": "You should move more."
+    },
+    {
+     "satz": "Ich [[bewege]] {P:mich} jeden Tag eine Stunde.",
+     "zeit": "praesens",
+     "fa": "هر روز یک ساعت تحرک دارم.",
+     "en": "I exercise for an hour every day.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[bewegt]] {P:euch} jeden Tag eine Stunde."
+     }
+    },
+    {
+     "satz": "Der Verletzte [[bewegte]] {P:sich} nicht.",
+     "zeit": "praeteritum",
+     "fa": "مجروح خودش تکان نمی‌خورد.",
+     "en": "The injured man didn't move."
+    },
+    {
+     "satz": "Hast du gesehen, ob {P:sich} die Katze [[bewegt]]?",
+     "zeit": "praesens",
+     "fa": "دیدی که گربه تکان می‌خورد یا نه؟",
+     "en": "Did you see whether the cat is moving?",
+     "ordnen": "^Hast du gesehen, ob | sich | die Katze | bewegt",
+     "ordnen_auch": [
+      "die Katze | sich | bewegt"
+     ]
+    },
+    {
+     "satz": "Der Arzt [[bewegte]] {O:ihn} vorsichtig.",
+     "zeit": "praeteritum",
+     "fa": "پزشک او را با احتیاط حرکت داد.",
+     "en": "The doctor moved him carefully.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_beziehen_4": {
+   "infinitiv": "beziehen",
+   "saetze": [
+    {
+     "satz": "Meine Frage [[bezieht]] {P:sich} {V:auf} den letzten Satz.",
+     "zeit": "praesens",
+     "fa": "سؤال من به جمله‌ی آخر مربوط است.",
+     "en": "My question refers to the last sentence."
+    },
+    {
+     "satz": "Ich [[beziehe]] {P:mich} {V:auf} Ihren Brief vom Montag.",
+     "zeit": "praesens",
+     "fa": "به نامه‌ی دوشنبه‌ی شما اشاره می‌کنم.",
+     "en": "I'm referring to your letter of Monday.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[beziehen]] {P:uns} {V:auf} Ihren Brief vom Montag."
+     }
+    },
+    {
+     "satz": "Worauf [[bezieht]] {P:sich} diese Zahl?",
+     "zeit": "praesens",
+     "fa": "این عدد به چه چیزی مربوط است؟",
+     "en": "What does this number refer to?",
+     "ordnen": "^Worauf | bezieht | sich | diese Zahl",
+     "ordnen_auch": [
+      "bezieht | diese Zahl | sich"
+     ]
+    },
+    {
+     "satz": "Wir [[beziehen]] unseren Strom aus Wasserkraft.",
+     "zeit": "praesens",
+     "fa": "ما برق‌مان را از نیروی آب می‌گیریم.",
+     "en": "We get our electricity from hydropower.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_duschen": {
+   "infinitiv": "duschen",
+   "saetze": [
+    {
+     "satz": "Ich [[dusche]] {P:mich} jeden Morgen.",
+     "zeit": "praesens",
+     "fa": "هر روز صبح دوش می‌گیرم.",
+     "en": "I shower every morning.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[duscht]] {P:sich} jeden Morgen."
+     },
+     "falsch": "Ich dusche sich jeden Morgen."
+    },
+    {
+     "satz": "Nach dem Sport [[hat]] sie {P:sich} kalt [[geduscht]].",
+     "zeit": "perfekt",
+     "fa": "بعد از ورزش خودش دوش آب سرد گرفت.",
+     "en": "After sport she took a cold shower."
+    },
+    {
+     "satz": "Ich weiß nicht, ob er {P:sich} schon [[geduscht]] [[hat]].",
+     "zeit": "perfekt",
+     "fa": "نمی‌دانم آیا او دوش گرفته یا نه.",
+     "en": "I don't know whether he has showered yet.",
+     "ordnen": "^Ich weiß nicht, ob | er | sich | schon | geduscht | hat"
+    },
+    {
+     "satz": "Die Pflegerin [[hat]] {O:ihn} [[geduscht]].",
+     "zeit": "perfekt",
+     "fa": "پرستار او را دوش داد.",
+     "en": "The carer showered him.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_einarbeiten": {
+   "infinitiv": "einarbeiten",
+   "saetze": [
+    {
+     "satz": "Ich [[arbeite]] {P:mich} gerade {V:in} das neue System {T:ein}.",
+     "zeit": "praesens",
+     "fa": "دارم با سیستم جدید آشنا می‌شوم.",
+     "en": "I'm just getting to grips with the new system.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[arbeitet]] {P:sich} gerade {V:in} das neue System {T:ein}."
+     }
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} schnell {V:in} die Arbeit [[eingearbeitet]].",
+     "zeit": "perfekt",
+     "fa": "او خودش سریع با کار آشنا شد.",
+     "en": "He quickly got into the job."
+    },
+    {
+     "satz": "Ihr müsst {P:euch} {V:in} das Thema einarbeiten.",
+     "zeit": "modal",
+     "fa": "باید روی این موضوع مسلط شوید.",
+     "en": "You have to familiarize yourselves with the topic.",
+     "ordnen": "Ihr | müsst | euch | in das Thema | einarbeiten"
+    },
+    {
+     "satz": "Eine Kollegin [[arbeitet]] {O:ihn} {T:ein}.",
+     "zeit": "praesens",
+     "fa": "یک همکار به او آموزش می‌دهد و کار را یادش می‌دهد.",
+     "en": "A colleague is training him in.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_einbringen_3": {
+   "infinitiv": "einbringen",
+   "saetze": [
+    {
+     "satz": "Ich [[bringe]] {P:mich} gern {V:in} das Team {T:ein}.",
+     "zeit": "praesens",
+     "fa": "با کمال میل در تیم مشارکت می‌کنم.",
+     "en": "I like to get involved in the team.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[bringen]] {P:uns} gern {V:in} das Team {T:ein}."
+     }
+    },
+    {
+     "satz": "Sie [[hat]] {P:sich} aktiv {V:in} die Diskussion [[eingebracht]].",
+     "zeit": "perfekt",
+     "fa": "او خودش فعالانه در بحث مشارکت کرد.",
+     "en": "She actively contributed to the discussion."
+    },
+    {
+     "satz": "Jeder sollte {P:sich} einbringen.",
+     "zeit": "modal",
+     "fa": "هر کسی باید مشارکت کند.",
+     "en": "Everyone should get involved.",
+     "ordnen": "Jeder | sollte | sich | einbringen"
+    },
+    {
+     "satz": "Er [[hat]] viele Ideen [[eingebracht]].",
+     "zeit": "perfekt",
+     "fa": "او ایده‌های زیادی ارائه داد.",
+     "en": "He contributed many ideas.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_engagieren": {
+   "infinitiv": "engagieren",
+   "saetze": [
+    {
+     "satz": "Ich [[engagiere]] {P:mich} {V:für} den Umweltschutz.",
+     "zeit": "praesens",
+     "fa": "برای حفاظت از محیط زیست تلاش می‌کنم.",
+     "en": "I'm committed to protecting the environment.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[engagiert]] {P:euch} {V:für} den Umweltschutz."
+     }
+    },
+    {
+     "satz": "Sie [[hat]] {P:sich} jahrelang {V:für} Flüchtlinge [[engagiert]].",
+     "zeit": "perfekt",
+     "fa": "او خودش سال‌ها برای پناهندگان تلاش کرد.",
+     "en": "She was committed to refugees for years."
+    },
+    {
+     "satz": "Ich finde es gut, dass du {P:dich} {V:für} andere [[engagierst]].",
+     "zeit": "praesens",
+     "fa": "به نظرم خوب است که برای دیگران تلاش می‌کنی.",
+     "en": "I think it's good that you get involved for others.",
+     "ordnen": "^Ich finde es gut, dass | du | dich | für andere | engagierst"
+    },
+    {
+     "satz": "Die Band [[hat]] {O:ihn} als Gitarristen [[engagiert]].",
+     "zeit": "perfekt",
+     "fa": "گروه او را به عنوان گیتاریست استخدام کرد.",
+     "en": "The band hired him as guitarist.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_einfuegen_2": {
+   "infinitiv": "einfügen",
+   "saetze": [
+    {
+     "satz": "Der neue Schüler [[hat]] {P:sich} gut {V:in} die Klasse [[eingefügt]].",
+     "zeit": "perfekt",
+     "fa": "دانش‌آموز جدید خودش خوب با کلاس جور شد.",
+     "en": "The new pupil has fitted in well with the class."
+    },
+    {
+     "satz": "Ich [[füge]] {P:mich} langsam {V:in} die Gruppe {T:ein}.",
+     "zeit": "praesens",
+     "fa": "کم‌کم با گروه سازگار می‌شوم.",
+     "en": "I'm slowly fitting into the group.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[fügen]] {P:uns} langsam {V:in} die Gruppe {T:ein}."
+     }
+    },
+    {
+     "satz": "Es ist wichtig, dass ihr {P:euch} {V:in} das Team [[einfügt]].",
+     "zeit": "praesens",
+     "fa": "مهم است که با تیم سازگار شوید.",
+     "en": "It is important that you fit into the team.",
+     "ordnen": "^Es ist wichtig, dass | ihr | euch | in das Team | einfügt"
+    },
+    {
+     "satz": "Ich [[füge]] das Bild {V:in} den Text {T:ein}.",
+     "zeit": "praesens",
+     "fa": "تصویر را در متن وارد می‌کنم.",
+     "en": "I'm inserting the picture into the text.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_entfernen_2": {
+   "infinitiv": "entfernen",
+   "saetze": [
+    {
+     "satz": "Der Dieb [[entfernte]] {P:sich} leise.",
+     "zeit": "praeteritum",
+     "fa": "دزد خودش بی‌سروصدا دور شد.",
+     "en": "The thief quietly slipped away."
+    },
+    {
+     "satz": "Wir [[haben]] {P:uns} zu weit vom Hotel [[entfernt]].",
+     "zeit": "perfekt",
+     "fa": "ما زیادی از هتل دور شدیم.",
+     "en": "We went too far away from the hotel.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[habe]] {P:mich} zu weit vom Hotel [[entfernt]]."
+     }
+    },
+    {
+     "satz": "Bitte [[entfernen]] Sie {P:sich} nicht von der Gruppe!",
+     "zeit": "imperativ",
+     "fa": "لطفاً از گروه دور نشوید!",
+     "en": "Please don't move away from the group!",
+     "ordnen": "^Bitte | entfernen | Sie | sich | nicht | von der Gruppe",
+     "ordnen_auch": [
+      "entfernen | Sie | sich | von der Gruppe | nicht"
+     ]
+    },
+    {
+     "satz": "Der Arzt [[hat]] den Splitter [[entfernt]].",
+     "zeit": "perfekt",
+     "fa": "پزشک تراشه را بیرون آورد.",
+     "en": "The doctor removed the splinter.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_entscheiden_3": {
+   "infinitiv": "entscheiden",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} {V:für} das rote Kleid [[entschieden]].",
+     "zeit": "perfekt",
+     "fa": "پیراهن قرمز را انتخاب کردم.",
+     "en": "I decided on the red dress.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[hat]] {P:sich} {V:für} das rote Kleid [[entschieden]]."
+     }
+    },
+    {
+     "satz": "[[Entscheidet]] {P:euch} bitte schnell!",
+     "zeit": "imperativ",
+     "fa": "لطفاً سریع تصمیم بگیرید!",
+     "en": "Please decide quickly!"
+    },
+    {
+     "satz": "Er [[entschied]] {P:sich} {V:für} ein Studium in Innsbruck.",
+     "zeit": "praeteritum",
+     "fa": "او خودش تصمیم گرفت در اینسبروک درس بخواند.",
+     "en": "He decided on studying in Innsbruck."
+    },
+    {
+     "satz": "Ich weiß nicht, wofür ich {P:mich} entscheiden soll.",
+     "zeit": "modal",
+     "fa": "نمی‌دانم کدام را انتخاب کنم.",
+     "en": "I don't know what to decide on.",
+     "ordnen": "^Ich weiß nicht, wofür | ich | mich | entscheiden | soll"
+    },
+    {
+     "satz": "Das Gericht [[hat]] den Fall [[entschieden]].",
+     "zeit": "perfekt",
+     "fa": "دادگاه درباره‌ی پرونده حکم داد.",
+     "en": "The court decided the case.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_entschuldigen": {
+   "infinitiv": "entschuldigen",
+   "saetze": [
+    {
+     "satz": "Ich [[entschuldige]] {P:mich} {V:für} die Verspätung.",
+     "zeit": "praesens",
+     "fa": "بابت تأخیر عذرخواهی می‌کنم.",
+     "en": "I apologize for the delay.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[entschuldigen]] {P:uns} {V:für} die Verspätung."
+     }
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} {V:für} seinen Fehler [[entschuldigt]].",
+     "zeit": "perfekt",
+     "fa": "او خودش بابت اشتباهش عذرخواهی کرد.",
+     "en": "He apologized for his mistake."
+    },
+    {
+     "satz": "[[Hast]] du {P:dich} {V:bei} ihr [[entschuldigt]]?",
+     "zeit": "perfekt",
+     "fa": "از او عذرخواهی کردی؟",
+     "en": "Did you apologize to her?",
+     "ordnen": "Hast | du | dich | bei ihr | entschuldigt"
+    },
+    {
+     "satz": "Die Mutter [[hat]] {O:ihn} in der Schule [[entschuldigt]].",
+     "zeit": "perfekt",
+     "fa": "مادر غیبت او را در مدرسه موجه کرد.",
+     "en": "The mother excused him at school.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_entwickeln": {
+   "infinitiv": "entwickeln",
+   "saetze": [
+    {
+     "satz": "Das Kind [[hat]] {P:sich} prima [[entwickelt]].",
+     "zeit": "perfekt",
+     "fa": "بچه خودش عالی رشد کرده است.",
+     "en": "The child has developed really well."
+    },
+    {
+     "satz": "Die Stadt [[entwickelt]] {P:sich} sehr schnell.",
+     "zeit": "praesens",
+     "fa": "شهر خیلی سریع پیشرفت می‌کند.",
+     "en": "The city is developing very fast."
+    },
+    {
+     "satz": "In diesem Jahr [[entwickelte]] ich {P:mich} beruflich weiter.",
+     "zeit": "praeteritum",
+     "fa": "امسال از نظر شغلی پیشرفت کردم.",
+     "en": "This year I developed professionally.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "In diesem Jahr [[entwickelten]] wir {P:uns} beruflich weiter."
+     }
+    },
+    {
+     "satz": "Man sieht, wie {P:sich} die Technik [[entwickelt]].",
+     "zeit": "praesens",
+     "fa": "آدم می‌بیند که فناوری چطور پیشرفت می‌کند.",
+     "en": "You can see how technology is developing.",
+     "ordnen": "^Man sieht, wie | sich | die Technik | entwickelt",
+     "ordnen_auch": [
+      "die Technik | sich | entwickelt"
+     ]
+    },
+    {
+     "satz": "Die Firma [[hat]] eine neue App [[entwickelt]].",
+     "zeit": "perfekt",
+     "fa": "شرکت یک اپ جدید ساخته است.",
+     "en": "The company has developed a new app.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_erinnern": {
+   "infinitiv": "erinnern",
+   "saetze": [
+    {
+     "satz": "Ich [[erinnere]] {P:mich} gern {V:an} meine Kindheit.",
+     "zeit": "praesens",
+     "fa": "با کمال میل دوران کودکی‌ام را به یاد می‌آورم.",
+     "en": "I like to remember my childhood.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[erinnert]] {P:sich} gern {V:an} seine Kindheit."
+     },
+     "falsch": "Ich erinnere mir gern an meine Kindheit."
+    },
+    {
+     "satz": "Sie [[erinnert]] {P:sich} nicht {V:an} seinen Namen.",
+     "zeit": "praesens",
+     "fa": "او خودش اسم او را به یاد نمی‌آورد.",
+     "en": "She doesn't remember his name."
+    },
+    {
+     "satz": "Kannst du {P:dich} {V:an} unser erstes Treffen erinnern?",
+     "zeit": "modal",
+     "fa": "اولین دیدارمان را به یاد می‌آوری؟",
+     "en": "Can you remember our first meeting?",
+     "ordnen": "Kannst | du | dich | an unser erstes Treffen | erinnern"
+    },
+    {
+     "satz": "Das Foto [[erinnert]] {O:ihn} {V:an} den Urlaub.",
+     "zeit": "praesens",
+     "fa": "این عکس تعطیلات را به یاد او می‌اندازد.",
+     "en": "The photo reminds him of the holiday.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_erfrischen_2": {
+   "infinitiv": "erfrischen",
+   "saetze": [
+    {
+     "satz": "Ich [[erfrische]] {P:mich} mit kaltem Wasser.",
+     "zeit": "praesens",
+     "fa": "با آب سرد خودم را سرحال می‌کنم.",
+     "en": "I refresh myself with cold water.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[erfrischt]] {P:euch} mit kaltem Wasser."
+     }
+    },
+    {
+     "satz": "Nach der Wanderung [[haben]] wir {P:uns} im See [[erfrischt]].",
+     "zeit": "perfekt",
+     "fa": "بعد از پیاده‌روی در دریاچه سرحال شدیم.",
+     "en": "After the hike we refreshed ourselves in the lake."
+    },
+    {
+     "satz": "Er [[erfrischte]] {P:sich} am Brunnen.",
+     "zeit": "praeteritum",
+     "fa": "او خودش کنار چشمه سرحال شد.",
+     "en": "He refreshed himself at the fountain.",
+     "ordnen": "Er | erfrischte | sich | am Brunnen"
+    },
+    {
+     "satz": "Die kühle Luft [[erfrischt]] {O:ihn}.",
+     "zeit": "praesens",
+     "fa": "هوای خنک او را سرحال می‌کند.",
+     "en": "The cool air refreshes him.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_fuehlen_3": {
+   "infinitiv": "fühlen",
+   "saetze": [
+    {
+     "satz": "Ich [[fühle]] {P:mich} heute müde.",
+     "zeit": "praesens",
+     "fa": "امروز احساس خستگی می‌کنم.",
+     "en": "I feel tired today.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[fühlen]] {P:uns} heute müde."
+     }
+    },
+    {
+     "satz": "Wie [[fühlst]] du {P:dich}?",
+     "zeit": "praesens",
+     "fa": "حالت چطور است؟",
+     "en": "How are you feeling?",
+     "ordnen": "^Wie | fühlst | du | dich"
+    },
+    {
+     "satz": "Er [[fühlte]] {P:sich} allein.",
+     "zeit": "praeteritum",
+     "fa": "او خودش را تنها احساس می‌کرد.",
+     "en": "He felt lonely."
+    },
+    {
+     "satz": "Die Ärztin [[fühlt]] {O:ihm} den Puls.",
+     "zeit": "praesens",
+     "fa": "پزشک نبض او را می‌گیرد.",
+     "en": "The doctor takes his pulse.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_gewoehnen": {
+   "infinitiv": "gewöhnen",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} {V:an} das kalte Wetter [[gewöhnt]].",
+     "zeit": "perfekt",
+     "fa": "به هوای سرد عادت کرده‌ام.",
+     "en": "I have got used to the cold weather.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[hat]] {P:sich} {V:an} das kalte Wetter [[gewöhnt]]."
+     },
+     "falsch": "Ich habe mir an das kalte Wetter gewöhnt."
+    },
+    {
+     "satz": "Das Baby [[gewöhnt]] {P:sich} langsam {V:an} den Kindergarten.",
+     "zeit": "praesens",
+     "fa": "نوزاد خودش کم‌کم به مهدکودک عادت می‌کند.",
+     "en": "The baby is slowly getting used to nursery."
+    },
+    {
+     "satz": "Daran musst du {P:dich} erst gewöhnen.",
+     "zeit": "modal",
+     "fa": "اول باید به آن عادت کنی.",
+     "en": "You have to get used to that first.",
+     "ordnen": "^Daran | musst | du | dich | erst | gewöhnen"
+    },
+    {
+     "satz": "Die Eltern [[haben]] {O:ihn} {V:an} frühes Aufstehen [[gewöhnt]].",
+     "zeit": "perfekt",
+     "fa": "والدین او را به زود بیدار شدن عادت دادند.",
+     "en": "The parents got him used to getting up early.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_informieren": {
+   "infinitiv": "informieren",
+   "saetze": [
+    {
+     "satz": "Ich [[informiere]] {P:mich} im Internet {V:über} die Kurse.",
+     "zeit": "praesens",
+     "fa": "در اینترنت درباره‌ی کلاس‌ها اطلاعات کسب می‌کنم.",
+     "en": "I'm finding out about the courses online.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[informieren]] {P:uns} im Internet {V:über} die Kurse."
+     }
+    },
+    {
+     "satz": "Sie [[hat]] {P:sich} gut {V:über} das Land [[informiert]].",
+     "zeit": "perfekt",
+     "fa": "او خودش درباره‌ی آن کشور خوب اطلاعات کسب کرد.",
+     "en": "She informed herself well about the country."
+    },
+    {
+     "satz": "[[Informier]] {P:dich} vorher {V:über} die Preise!",
+     "zeit": "imperativ",
+     "fa": "قبلش درباره‌ی قیمت‌ها اطلاعات بگیر!",
+     "en": "Find out about the prices beforehand!"
+    },
+    {
+     "satz": "Ich frage, weil ich {P:mich} {V:über} den Job informieren möchte.",
+     "zeit": "modal",
+     "fa": "می‌پرسم چون می‌خواهم درباره‌ی این شغل اطلاعات بگیرم.",
+     "en": "I'm asking because I'd like to find out about the job.",
+     "ordnen": "^Ich frage, weil | ich | mich | über den Job | informieren | möchte"
+    },
+    {
+     "satz": "Der Lehrer [[hat]] {O:ihn} {V:über} die Prüfung [[informiert]].",
+     "zeit": "perfekt",
+     "fa": "معلم او را درباره‌ی امتحان مطلع کرد.",
+     "en": "The teacher informed him about the exam.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_melden_3": {
+   "infinitiv": "melden",
+   "saetze": [
+    {
+     "satz": "[[Meld]] {P:dich}, wenn du angekommen bist!",
+     "zeit": "imperativ",
+     "fa": "وقتی رسیدی خبر بده!",
+     "en": "Get in touch when you've arrived!"
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} seit Wochen nicht [[gemeldet]].",
+     "zeit": "perfekt",
+     "fa": "او خودش چند هفته است خبری نداده.",
+     "en": "He hasn't been in touch for weeks."
+    },
+    {
+     "satz": "Wir [[werden]] {P:uns} morgen bei Ihnen melden.",
+     "zeit": "futur",
+     "fa": "ما فردا با شما تماس خواهیم گرفت.",
+     "en": "We will get in touch with you tomorrow.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[werde]] {P:mich} morgen bei Ihnen melden."
+     }
+    },
+    {
+     "satz": "Ich hoffe, dass sie {P:sich} bald [[meldet]].",
+     "zeit": "praesens",
+     "fa": "امیدوارم او زود خبر بدهد.",
+     "en": "I hope that she gets in touch soon.",
+     "ordnen": "^Ich hoffe, dass | sie | sich | bald | meldet"
+    },
+    {
+     "satz": "Die Nachbarin [[hat]] den Unfall der Polizei [[gemeldet]].",
+     "zeit": "perfekt",
+     "fa": "همسایه تصادف را به پلیس گزارش داد.",
+     "en": "The neighbour reported the accident to the police.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_stressen": {
+   "infinitiv": "stressen",
+   "saetze": [
+    {
+     "satz": "[[Stress]] {P:dich} nicht!",
+     "zeit": "imperativ",
+     "fa": "به خودت فشار نیاور!",
+     "en": "Don't stress yourself!"
+    },
+    {
+     "satz": "Ich [[stresse]] {P:mich} vor jeder Prüfung.",
+     "zeit": "praesens",
+     "fa": "قبل از هر امتحان به خودم فشار می‌آورم.",
+     "en": "I get stressed before every exam.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[stresst]] {P:sich} vor jeder Prüfung."
+     }
+    },
+    {
+     "satz": "Sie [[stresst]] {P:sich} mit zu vielen Terminen.",
+     "zeit": "praesens",
+     "fa": "او خودش را با قرارهای زیاد تحت فشار می‌گذارد.",
+     "en": "She stresses herself with too many appointments.",
+     "ordnen": "Sie | stresst | sich | mit zu vielen Terminen"
+    },
+    {
+     "satz": "Die viele Arbeit [[stresst]] {O:ihn}.",
+     "zeit": "praesens",
+     "fa": "کار زیاد او را تحت فشار می‌گذارد.",
+     "en": "All the work stresses him.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_trennen_3": {
+   "infinitiv": "trennen",
+   "saetze": [
+    {
+     "satz": "Sie [[hat]] {P:sich} {V:von} ihrem Freund [[getrennt]].",
+     "zeit": "perfekt",
+     "fa": "او خودش از دوست‌پسرش جدا شد.",
+     "en": "She split up with her boyfriend."
+    },
+    {
+     "satz": "Ich [[trenne]] {P:mich} nur schwer {V:von} alten Sachen.",
+     "zeit": "praesens",
+     "fa": "به‌سختی از وسایل قدیمی دل می‌کنم.",
+     "en": "I find it hard to part with old things.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[trennen]] {P:uns} nur schwer {V:von} alten Sachen."
+     }
+    },
+    {
+     "satz": "Am Bahnhof [[trennten]] {P:sich} unsere Wege.",
+     "zeit": "praeteritum",
+     "fa": "در ایستگاه راه‌مان از هم جدا شد.",
+     "en": "At the station our paths separated."
+    },
+    {
+     "satz": "Ich verstehe nicht, warum ihr {P:euch} [[trennt]].",
+     "zeit": "praesens",
+     "fa": "نمی‌فهمم چرا از هم جدا می‌شوید.",
+     "en": "I don't understand why you're splitting up.",
+     "ordnen": "^Ich verstehe nicht, warum | ihr | euch | trennt"
+    },
+    {
+     "satz": "Wir [[trennen]] den Müll.",
+     "zeit": "praesens",
+     "fa": "ما زباله‌ها را جدا می‌کنیم.",
+     "en": "We separate the rubbish.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_unterscheiden_2": {
+   "infinitiv": "unterscheiden",
+   "saetze": [
+    {
+     "satz": "Die Zwillinge [[unterscheiden]] {P:sich} kaum voneinander.",
+     "zeit": "praesens",
+     "fa": "دوقلوها تقریباً با هم فرقی ندارند.",
+     "en": "The twins hardly differ from each other."
+    },
+    {
+     "satz": "Das österreichische Deutsch [[unterscheidet]] {P:sich} {V:vom} deutschen Deutsch.",
+     "zeit": "praesens",
+     "fa": "آلمانی اتریشی با آلمانی آلمان فرق دارد.",
+     "en": "Austrian German differs from German German."
+    },
+    {
+     "satz": "Ich [[unterscheide]] {P:mich} sehr {V:von} meiner Schwester.",
+     "zeit": "praesens",
+     "fa": "من خیلی با خواهرم فرق دارم.",
+     "en": "I'm very different from my sister.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[unterscheidet]] {P:sich} sehr {V:von} seiner Schwester."
+     }
+    },
+    {
+     "satz": "Worin [[unterscheiden]] {P:sich} die beiden Wörter?",
+     "zeit": "praesens",
+     "fa": "این دو کلمه در چه چیزی با هم فرق دارند؟",
+     "en": "In what way do the two words differ?",
+     "ordnen": "^Worin | unterscheiden | sich | die beiden Wörter",
+     "ordnen_auch": [
+      "unterscheiden | die beiden Wörter | sich"
+     ]
+    },
+    {
+     "satz": "Kannst du die beiden Farben unterscheiden?",
+     "zeit": "modal",
+     "fa": "می‌توانی این دو رنگ را از هم تشخیص بدهی؟",
+     "en": "Can you tell the two colours apart?",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_unterhalten_5": {
+   "infinitiv": "unterhalten",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} lange {V:mit} dem Nachbarn [[unterhalten]].",
+     "zeit": "perfekt",
+     "fa": "مدت زیادی با همسایه صحبت کردم.",
+     "en": "I talked to the neighbour for a long time.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[haben]] {P:uns} lange {V:mit} dem Nachbarn [[unterhalten]]."
+     }
+    },
+    {
+     "satz": "Die beiden Frauen [[unterhalten]] {P:sich} über das Wetter.",
+     "zeit": "praesens",
+     "fa": "آن دو زن درباره‌ی هوا گپ می‌زنند.",
+     "en": "The two women are chatting about the weather."
+    },
+    {
+     "satz": "Worüber [[unterhaltet]] ihr {P:euch}?",
+     "zeit": "praesens",
+     "fa": "درباره‌ی چه چیزی صحبت می‌کنید؟",
+     "en": "What are you talking about?",
+     "ordnen": "^Worüber | unterhaltet | ihr | euch"
+    },
+    {
+     "satz": "Der Clown [[unterhält]] die Kinder.",
+     "zeit": "praesens",
+     "fa": "دلقک بچه‌ها را سرگرم می‌کند.",
+     "en": "The clown entertains the children.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_verabschieden": {
+   "infinitiv": "verabschieden",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} {V:von} allen [[verabschiedet]].",
+     "zeit": "perfekt",
+     "fa": "از همه خداحافظی کردم.",
+     "en": "I said goodbye to everyone.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[hat]] {P:sich} {V:von} allen [[verabschiedet]]."
+     }
+    },
+    {
+     "satz": "Sie [[verabschiedete]] {P:sich} {V:von} ihren Kollegen.",
+     "zeit": "praeteritum",
+     "fa": "او خودش از همکارانش خداحافظی کرد.",
+     "en": "She said goodbye to her colleagues."
+    },
+    {
+     "satz": "Wir müssen {P:uns} jetzt leider verabschieden.",
+     "zeit": "modal",
+     "fa": "متأسفانه حالا باید خداحافظی کنیم.",
+     "en": "Unfortunately we have to say goodbye now.",
+     "ordnen": "Wir | müssen | uns | jetzt | leider | verabschieden",
+     "ordnen_auch": [
+      "Wir | müssen | uns | leider | jetzt | verabschieden"
+     ]
+    },
+    {
+     "satz": "Das Parlament [[hat]] das Gesetz [[verabschiedet]].",
+     "zeit": "perfekt",
+     "fa": "مجلس قانون را تصویب کرد.",
+     "en": "Parliament passed the law.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_veraendern_2": {
+   "infinitiv": "verändern",
+   "saetze": [
+    {
+     "satz": "Du [[hast]] {P:dich} überhaupt nicht [[verändert]].",
+     "zeit": "perfekt",
+     "fa": "تو اصلاً تغییر نکرده‌ای.",
+     "en": "You haven't changed at all.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[habt]] {P:euch} überhaupt nicht [[verändert]]."
+     }
+    },
+    {
+     "satz": "Das Klima [[verändert]] {P:sich}.",
+     "zeit": "praesens",
+     "fa": "اقلیم در حال تغییر است.",
+     "en": "The climate is changing."
+    },
+    {
+     "satz": "Nach der Hochzeit [[veränderte]] er {P:sich} sehr.",
+     "zeit": "praeteritum",
+     "fa": "بعد از عروسی خودش خیلی تغییر کرد.",
+     "en": "After the wedding he changed a lot."
+    },
+    {
+     "satz": "Ich finde, dass sie {P:sich} [[verändert]] [[hat]].",
+     "zeit": "perfekt",
+     "fa": "به نظرم او تغییر کرده است.",
+     "en": "I think that she has changed.",
+     "ordnen": "^Ich finde, dass | sie | sich | verändert | hat"
+    },
+    {
+     "satz": "Die Reise [[hat]] {O:ihn} [[verändert]].",
+     "zeit": "perfekt",
+     "fa": "سفر او را تغییر داد.",
+     "en": "The journey changed him.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_verbessern_3": {
+   "infinitiv": "verbessern",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} in Deutsch sehr [[verbessert]].",
+     "zeit": "perfekt",
+     "fa": "در آلمانی خیلی پیشرفت کرده‌ام.",
+     "en": "I have improved a lot in German.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[hat]] {P:sich} in Deutsch sehr [[verbessert]]."
+     }
+    },
+    {
+     "satz": "Das Wetter [[verbessert]] {P:sich} morgen.",
+     "zeit": "praesens",
+     "fa": "هوا فردا بهتر می‌شود.",
+     "en": "The weather will improve tomorrow."
+    },
+    {
+     "satz": "Ich sehe, dass du {P:dich} jeden Tag [[verbesserst]].",
+     "zeit": "praesens",
+     "fa": "می‌بینم که هر روز پیشرفت می‌کنی.",
+     "en": "I can see that you're improving every day.",
+     "ordnen": "^Ich sehe, dass | du | dich | jeden Tag | verbesserst"
+    },
+    {
+     "satz": "Die Lehrerin [[verbessert]] die Hausaufgaben.",
+     "zeit": "praesens",
+     "fa": "معلم تکلیف‌ها را تصحیح می‌کند.",
+     "en": "The teacher corrects the homework.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_verbrennen_4": {
+   "infinitiv": "verbrennen",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} am Herd [[verbrannt]].",
+     "zeit": "perfekt",
+     "fa": "روی اجاق خودم را سوزاندم.",
+     "en": "I burned myself on the stove.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[hat]] {P:sich} am Herd [[verbrannt]]."
+     }
+    },
+    {
+     "satz": "Pass auf, [[verbrenn]] {P:dich} nicht!",
+     "zeit": "imperativ",
+     "fa": "مواظب باش، خودت را نسوزانی!",
+     "en": "Careful, don't burn yourself!"
+    },
+    {
+     "satz": "Das Kind [[verbrannte]] {P:sich} an der heißen Tasse.",
+     "zeit": "praeteritum",
+     "fa": "بچه خودش با فنجان داغ سوخت.",
+     "en": "The child burned itself on the hot cup.",
+     "ordnen": "Das Kind | verbrannte | sich | an der heißen Tasse"
+    },
+    {
+     "satz": "Er [[hat]] die alten Briefe [[verbrannt]].",
+     "zeit": "perfekt",
+     "fa": "او نامه‌های قدیمی را سوزاند.",
+     "en": "He burned the old letters.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_verstaendigen_2": {
+   "infinitiv": "verständigen",
+   "saetze": [
+    {
+     "satz": "Wir [[verständigen]] {P:uns} auf Englisch.",
+     "zeit": "praesens",
+     "fa": "ما به انگلیسی با هم ارتباط برقرار می‌کنیم.",
+     "en": "We communicate in English.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[verständige]] {P:mich} auf Englisch."
+     }
+    },
+    {
+     "satz": "Die Touristen [[verständigten]] {P:sich} mit Händen und Füßen.",
+     "zeit": "praeteritum",
+     "fa": "توریست‌ها با ایما و اشاره ارتباط برقرار کردند.",
+     "en": "The tourists communicated with hands and feet."
+    },
+    {
+     "satz": "Konntet ihr {P:euch} gut verständigen?",
+     "zeit": "modal",
+     "fa": "توانستید خوب با هم ارتباط برقرار کنید؟",
+     "en": "Were you able to communicate well?",
+     "ordnen": "Konntet | ihr | euch | gut | verständigen"
+    },
+    {
+     "satz": "Die Nachbarn [[haben]] {O:ihn} sofort [[verständigt]].",
+     "zeit": "perfekt",
+     "fa": "همسایه‌ها فوراً به او خبر دادند.",
+     "en": "The neighbours notified him immediately.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_verstecken": {
+   "infinitiv": "verstecken",
+   "saetze": [
+    {
+     "satz": "Das Kind [[versteckte]] {P:sich} hinter dem Baum.",
+     "zeit": "praeteritum",
+     "fa": "بچه خودش پشت درخت قایم شد.",
+     "en": "The child hid behind the tree."
+    },
+    {
+     "satz": "Ich [[verstecke]] {P:mich} im Schrank.",
+     "zeit": "praesens",
+     "fa": "در کمد قایم می‌شوم.",
+     "en": "I'm hiding in the wardrobe.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[verstecken]] {P:uns} im Schrank."
+     }
+    },
+    {
+     "satz": "Wo [[versteckt]] ihr {P:euch}?",
+     "zeit": "praesens",
+     "fa": "کجا قایم می‌شوید؟",
+     "en": "Where are you hiding?",
+     "ordnen": "^Wo | versteckt | ihr | euch"
+    },
+    {
+     "satz": "Die Mutter [[hat]] {O:ihn} vor dem Hund [[versteckt]].",
+     "zeit": "perfekt",
+     "fa": "مادر او را از سگ پنهان کرد.",
+     "en": "The mother hid him from the dog.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_verstellen_4": {
+   "infinitiv": "verstellen",
+   "saetze": [
+    {
+     "satz": "Er [[verstellt]] {P:sich} nur, er ist gar nicht krank.",
+     "zeit": "praesens",
+     "fa": "او فقط خودش را به مریضی زده، اصلاً مریض نیست.",
+     "en": "He's only pretending, he isn't ill at all."
+    },
+    {
+     "satz": "[[Verstell]] {P:dich} nicht, ich weiß alles!",
+     "zeit": "imperativ",
+     "fa": "نقش بازی نکن، من همه چیز را می‌دانم!",
+     "en": "Don't pretend, I know everything!"
+    },
+    {
+     "satz": "Ich [[verstelle]] {P:mich} nie.",
+     "zeit": "praesens",
+     "fa": "من هیچ‌وقت نقش بازی نمی‌کنم.",
+     "en": "I never put on an act.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[verstellt]] {P:sich} nie."
+     }
+    },
+    {
+     "satz": "Ich glaube, dass sie {P:sich} [[verstellt]].",
+     "zeit": "praesens",
+     "fa": "فکر می‌کنم او نقش بازی می‌کند.",
+     "en": "I think that she's putting on an act.",
+     "ordnen": "^Ich glaube, dass | sie | sich | verstellt"
+    },
+    {
+     "satz": "Jemand [[hat]] den Sitz [[verstellt]].",
+     "zeit": "perfekt",
+     "fa": "کسی صندلی را جابه‌جا کرده است.",
+     "en": "Somebody has adjusted the seat.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_vorbereiten": {
+   "infinitiv": "vorbereiten",
+   "saetze": [
+    {
+     "satz": "Ich [[bereite]] {P:mich} {V:auf} die Prüfung {T:vor}.",
+     "zeit": "praesens",
+     "fa": "خودم را برای امتحان آماده می‌کنم.",
+     "en": "I'm preparing for the exam.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[bereitet]] {P:euch} {V:auf} die Prüfung {T:vor}."
+     }
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} gut {V:auf} das Gespräch [[vorbereitet]].",
+     "zeit": "perfekt",
+     "fa": "او خودش را خوب برای مصاحبه آماده کرد.",
+     "en": "He prepared well for the interview."
+    },
+    {
+     "satz": "Wie kann ich {P:mich} am besten {V:auf} den Test vorbereiten?",
+     "zeit": "modal",
+     "fa": "چطور می‌توانم خودم را به بهترین شکل برای امتحان آماده کنم؟",
+     "en": "How can I best prepare for the test?",
+     "ordnen": "^Wie | kann | ich | mich | am besten | auf den Test | vorbereiten"
+    },
+    {
+     "satz": "Der Trainer [[bereitet]] {O:ihn} {V:auf} das Spiel {T:vor}.",
+     "zeit": "praesens",
+     "fa": "مربی او را برای مسابقه آماده می‌کند.",
+     "en": "The coach prepares him for the match.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_vorstellen_3": {
+   "infinitiv": "vorstellen",
+   "saetze": [
+    {
+     "satz": "Darf ich {P:mich} vorstellen? Ich heiße Lukas.",
+     "zeit": "modal",
+     "fa": "اجازه هست خودم را معرفی کنم؟ اسمم لوکاس است.",
+     "en": "May I introduce myself? My name is Lukas."
+    },
+    {
+     "satz": "Die neue Kollegin [[hat]] {P:sich} allen [[vorgestellt]].",
+     "zeit": "perfekt",
+     "fa": "همکار جدید خودش را به همه معرفی کرد.",
+     "en": "The new colleague introduced herself to everyone."
+    },
+    {
+     "satz": "[[Stell]] {P:dich} bitte kurz {T:vor}!",
+     "zeit": "imperativ",
+     "fa": "لطفاً خودت را کوتاه معرفی کن!",
+     "en": "Please introduce yourself briefly!"
+    },
+    {
+     "satz": "Morgen [[stelle]] ich {P:mich} bei der Firma {T:vor}.",
+     "zeit": "praesens",
+     "fa": "فردا خودم را در شرکت معرفی می‌کنم.",
+     "en": "Tomorrow I'm introducing myself at the company.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Morgen [[stellt]] er {P:sich} bei der Firma {T:vor}."
+     }
+    },
+    {
+     "satz": "Ich weiß nicht, ob er {P:sich} schon [[vorgestellt]] [[hat]].",
+     "zeit": "perfekt",
+     "fa": "نمی‌دانم آیا او خودش را معرفی کرده یا نه.",
+     "en": "I don't know whether he has introduced himself yet.",
+     "ordnen": "^Ich weiß nicht, ob | er | sich | schon | vorgestellt | hat"
+    },
+    {
+     "satz": "Ich [[stelle]] {O:ihn} meinen Eltern {T:vor}.",
+     "zeit": "praesens",
+     "fa": "او را به پدر و مادرم معرفی می‌کنم.",
+     "en": "I'm introducing him to my parents.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_anziehen_4": {
+   "infinitiv": "anziehen",
+   "saetze": [
+    {
+     "satz": "Ich [[ziehe]] {P:mir} eine warme Jacke {T:an}.",
+     "zeit": "praesens",
+     "fa": "یک کاپشن گرم می‌پوشم.",
+     "en": "I'm putting on a warm jacket.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[zieht]] {P:sich} eine warme Jacke {T:an}."
+     },
+     "falsch": "Ich ziehe mich eine warme Jacke an."
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} schnell [[angezogen]].",
+     "zeit": "perfekt",
+     "fa": "او خودش سریع لباس پوشید.",
+     "en": "He got dressed quickly."
+    },
+    {
+     "satz": "[[Zieh]] {P:dir} die Schuhe {T:an}!",
+     "zeit": "imperativ",
+     "fa": "کفش‌هایت را بپوش!",
+     "en": "Put your shoes on!"
+    },
+    {
+     "satz": "Ich warte, bis du {P:dich} [[angezogen]] [[hast]].",
+     "zeit": "perfekt",
+     "fa": "صبر می‌کنم تا لباس بپوشی.",
+     "en": "I'll wait until you've got dressed.",
+     "ordnen": "^Ich warte, bis | du | dich | angezogen | hast"
+    },
+    {
+     "satz": "Die Mutter [[hat]] {O:ihn} warm [[angezogen]].",
+     "zeit": "perfekt",
+     "fa": "مادر لباس گرم به او پوشاند.",
+     "en": "The mother dressed him warmly.",
+     "art": "ohne"
+    },
+    {
+     "satz": "Der Vater [[zieht]] {O:ihm} die Jacke {T:an}.",
+     "zeit": "praesens",
+     "fa": "پدر کاپشن را تن او می‌کند.",
+     "en": "The father puts the jacket on him.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_ausziehen_2": {
+   "infinitiv": "ausziehen",
+   "saetze": [
+    {
+     "satz": "Ich [[ziehe]] {P:mir} die Schuhe {T:aus}.",
+     "zeit": "praesens",
+     "fa": "کفش‌هایم را درمی‌آورم.",
+     "en": "I'm taking off my shoes.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[ziehen]] {P:uns} die Schuhe {T:aus}."
+     },
+     "falsch": "Ich ziehe mich die Schuhe aus."
+    },
+    {
+     "satz": "Das Kind [[zog]] {P:sich} allein {T:aus}.",
+     "zeit": "praeteritum",
+     "fa": "بچه خودش تنهایی لباسش را درآورد.",
+     "en": "The child undressed on its own."
+    },
+    {
+     "satz": "Bitte [[ziehen]] Sie {P:sich} die Jacke {T:aus}.",
+     "zeit": "imperativ",
+     "fa": "لطفاً کاپشن‌تان را دربیاورید.",
+     "en": "Please take off your jacket."
+    },
+    {
+     "satz": "Kannst du warten, bis ich {P:mir} die Stiefel [[ausgezogen]] [[habe]]?",
+     "zeit": "perfekt",
+     "fa": "می‌توانی صبر کنی تا چکمه‌هایم را دربیاورم؟",
+     "en": "Can you wait until I've taken off my boots?",
+     "ordnen": "^Kannst du warten, bis | ich | mir | die Stiefel | ausgezogen | habe"
+    },
+    {
+     "satz": "Die Krankenschwester [[hat]] {O:ihm} das Hemd [[ausgezogen]].",
+     "zeit": "perfekt",
+     "fa": "پرستار پیراهن را از تن او درآورد.",
+     "en": "The nurse took his shirt off him.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_eincremen": {
+   "infinitiv": "eincremen",
+   "saetze": [
+    {
+     "satz": "Im Sommer [[creme]] ich {P:mich} gut {T:ein}.",
+     "zeit": "praesens",
+     "fa": "تابستان خوب به خودم کرم می‌زنم.",
+     "en": "In summer I put plenty of cream on.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Im Sommer [[cremt]] ihr {P:euch} gut {T:ein}."
+     }
+    },
+    {
+     "satz": "Sie [[hat]] {P:sich} das Gesicht [[eingecremt]].",
+     "zeit": "perfekt",
+     "fa": "او به صورت خودش کرم زد.",
+     "en": "She put cream on her face."
+    },
+    {
+     "satz": "[[Creme]] {P:dir} die Hände {T:ein}!",
+     "zeit": "imperativ",
+     "fa": "به دست‌هایت کرم بزن!",
+     "en": "Put some cream on your hands!"
+    },
+    {
+     "satz": "Er [[cremt]] {P:sich} den Rücken {T:ein}.",
+     "zeit": "praesens",
+     "fa": "او به پشت خودش کرم می‌زند.",
+     "en": "He's putting cream on his own back.",
+     "ordnen": "Er | cremt | sich | den Rücken | ein"
+    },
+    {
+     "satz": "Er [[cremt]] {O:ihr} den Rücken {T:ein}.",
+     "zeit": "praesens",
+     "fa": "او به پشت او (آن زن) کرم می‌زند.",
+     "en": "He's putting cream on her back.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_kaemmen": {
+   "infinitiv": "kämmen",
+   "saetze": [
+    {
+     "satz": "Ich [[kämme]] {P:mir} jeden Morgen die Haare.",
+     "zeit": "praesens",
+     "fa": "هر روز صبح موهایم را شانه می‌کنم.",
+     "en": "I comb my hair every morning.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[kämmt]] {P:sich} jeden Morgen die Haare."
+     },
+     "falsch": "Ich kämme mich jeden Morgen die Haare."
+    },
+    {
+     "satz": "Du [[hast]] {P:dich} heute nicht [[gekämmt]]!",
+     "zeit": "perfekt",
+     "fa": "امروز موهایت را شانه نکرده‌ای!",
+     "en": "You haven't combed your hair today!"
+    },
+    {
+     "satz": "Das Mädchen [[kämmte]] {P:sich} vor dem Spiegel.",
+     "zeit": "praeteritum",
+     "fa": "دختر خودش جلوی آینه موهایش را شانه کرد.",
+     "en": "The girl combed her hair in front of the mirror.",
+     "ordnen": "Das Mädchen | kämmte | sich | vor dem Spiegel"
+    },
+    {
+     "satz": "Die Mutter [[kämmte]] {O:ihr} die Haare.",
+     "zeit": "praeteritum",
+     "fa": "مادر موهای او (دختر) را شانه کرد.",
+     "en": "The mother combed her hair.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_rasieren": {
+   "infinitiv": "rasieren",
+   "saetze": [
+    {
+     "satz": "Ich [[rasiere]] {P:mich} jeden Tag.",
+     "zeit": "praesens",
+     "fa": "هر روز ریشم را می‌تراشم.",
+     "en": "I shave every day.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[rasiert]] {P:sich} jeden Tag."
+     }
+    },
+    {
+     "satz": "Mein Opa [[hat]] {P:sich} heute nicht [[rasiert]].",
+     "zeit": "perfekt",
+     "fa": "پدربزرگم امروز ریش خودش را نتراشیده.",
+     "en": "My grandpa hasn't shaved today."
+    },
+    {
+     "satz": "Warum [[rasierst]] du {P:dir} den Bart nicht?",
+     "zeit": "praesens",
+     "fa": "چرا ریشت را نمی‌تراشی؟",
+     "en": "Why don't you shave your beard?",
+     "ordnen": "^Warum | rasierst | du | dir | den Bart | nicht"
+    },
+    {
+     "satz": "Der Friseur [[hat]] {O:ihn} [[rasiert]].",
+     "zeit": "perfekt",
+     "fa": "آرایشگر ریش او را تراشید.",
+     "en": "The barber shaved him.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_waschen_2": {
+   "infinitiv": "waschen",
+   "saetze": [
+    {
+     "satz": "Ich [[wasche]] {P:mir} die Hände.",
+     "zeit": "praesens",
+     "fa": "دست‌هایم را می‌شویم.",
+     "en": "I'm washing my hands.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[wascht]] {P:euch} die Hände."
+     },
+     "falsch": "Ich wasche mich die Hände."
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} [[gewaschen]].",
+     "zeit": "perfekt",
+     "fa": "او خودش را شست.",
+     "en": "He washed himself."
+    },
+    {
+     "satz": "Er [[hat]] {O:ihn} [[gewaschen]].",
+     "zeit": "perfekt",
+     "fa": "او او را شست.",
+     "en": "He washed him.",
+     "art": "ohne"
+    },
+    {
+     "satz": "Er [[wäscht]] {P:sich} die Haare.",
+     "zeit": "praesens",
+     "fa": "او موهای خودش را می‌شوید.",
+     "en": "He's washing his own hair."
+    },
+    {
+     "satz": "Er [[wäscht]] {O:ihm} die Haare.",
+     "zeit": "praesens",
+     "fa": "او موهای او را می‌شوید.",
+     "en": "He's washing his (the other man's) hair.",
+     "art": "ohne"
+    },
+    {
+     "satz": "Ich glaube, dass er {P:sich} gerade die Haare [[wäscht]].",
+     "zeit": "praesens",
+     "fa": "فکر می‌کنم او دارد موهایش را می‌شوید.",
+     "en": "I think that he's washing his hair right now.",
+     "ordnen": "^Ich glaube, dass | er | sich | gerade | die Haare | wäscht"
+    },
+    {
+     "satz": "Wir [[waschen]] das Auto.",
+     "zeit": "praesens",
+     "fa": "ما ماشین را می‌شوییم.",
+     "en": "We're washing the car.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_abgewoehnen": {
+   "infinitiv": "abgewöhnen",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mir} das Rauchen [[abgewöhnt]].",
+     "zeit": "perfekt",
+     "fa": "سیگار را ترک کرده‌ام.",
+     "en": "I have given up smoking.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[hat]] {P:sich} das Rauchen [[abgewöhnt]]."
+     },
+     "falsch": "Ich habe mich das Rauchen abgewöhnt."
+    },
+    {
+     "satz": "Du solltest {P:dir} das Nägelkauen abgewöhnen.",
+     "zeit": "modal",
+     "fa": "باید عادت جویدن ناخن را ترک کنی.",
+     "en": "You should give up biting your nails.",
+     "ordnen": "Du | solltest | dir | das Nägelkauen | abgewöhnen"
+    },
+    {
+     "satz": "Sie [[gewöhnt]] {P:sich} das Fluchen {T:ab}.",
+     "zeit": "praesens",
+     "fa": "او خودش فحش دادن را ترک می‌کند.",
+     "en": "She's giving up swearing."
+    },
+    {
+     "satz": "Die Eltern [[gewöhnen]] {O:ihm} den Schnuller {T:ab}.",
+     "zeit": "praesens",
+     "fa": "والدین عادت پستانک را از سر او می‌اندازند.",
+     "en": "The parents are weaning him off the dummy.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_angewoehnen": {
+   "infinitiv": "angewöhnen",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mir} [[angewöhnt]], früh aufzustehen.",
+     "zeit": "perfekt",
+     "fa": "عادت کرده‌ام زود بیدار شوم.",
+     "en": "I have got into the habit of getting up early.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[haben]] {P:uns} [[angewöhnt]], früh aufzustehen."
+     }
+    },
+    {
+     "satz": "Er [[gewöhnt]] {P:sich} leider schlechte Manieren {T:an}.",
+     "zeit": "praesens",
+     "fa": "متأسفانه او خودش به رفتارهای بد عادت می‌کند.",
+     "en": "Unfortunately he's picking up bad manners."
+    },
+    {
+     "satz": "Ihr solltet {P:euch} das gar nicht erst angewöhnen.",
+     "zeit": "modal",
+     "fa": "اصلاً نباید به این عادت کنید.",
+     "en": "You shouldn't get into that habit in the first place.",
+     "ordnen": "Ihr | solltet | euch | das | gar nicht erst | angewöhnen"
+    },
+    {
+     "satz": "Die Lehrerin [[gewöhnt]] {O:ihnen} Pünktlichkeit {T:an}.",
+     "zeit": "praesens",
+     "fa": "معلم آن‌ها را به وقت‌شناسی عادت می‌دهد.",
+     "en": "The teacher is getting them used to punctuality.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_erfuellen_2": {
+   "infinitiv": "erfüllen",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mir} einen Traum [[erfüllt]].",
+     "zeit": "perfekt",
+     "fa": "یکی از رویاهایم را برای خودم برآورده کردم.",
+     "en": "I have fulfilled a dream of mine.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[hat]] {P:sich} einen Traum [[erfüllt]]."
+     }
+    },
+    {
+     "satz": "Er [[erfüllt]] {P:sich} endlich seinen Wunsch.",
+     "zeit": "praesens",
+     "fa": "او بالاخره آرزوی خودش را برآورده می‌کند.",
+     "en": "He's finally fulfilling his own wish."
+    },
+    {
+     "satz": "Wann willst du {P:dir} diesen Wunsch erfüllen?",
+     "zeit": "modal",
+     "fa": "کی می‌خواهی این آرزو را برای خودت برآورده کنی؟",
+     "en": "When do you want to fulfil this wish?",
+     "ordnen": "^Wann | willst | du | dir | diesen Wunsch | erfüllen"
+    },
+    {
+     "satz": "Er [[erfüllt]] {O:ihr} jeden Wunsch.",
+     "zeit": "praesens",
+     "fa": "او هر آرزوی او (آن زن) را برآورده می‌کند.",
+     "en": "He fulfils her every wish.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_goennen_2": {
+   "infinitiv": "gönnen",
+   "saetze": [
+    {
+     "satz": "Heute [[gönne]] ich {P:mir} ein Stück Kuchen.",
+     "zeit": "praesens",
+     "fa": "امروز به خودم یک تکه کیک می‌دهم.",
+     "en": "Today I'm treating myself to a piece of cake.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Heute [[gönnen]] wir {P:uns} ein Stück Kuchen."
+     }
+    },
+    {
+     "satz": "[[Gönn]] {P:dir} mal eine Pause!",
+     "zeit": "imperativ",
+     "fa": "یک کم به خودت استراحت بده!",
+     "en": "Treat yourself to a break!"
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} einen teuren Urlaub [[gegönnt]].",
+     "zeit": "perfekt",
+     "fa": "او به خودش یک تعطیلات گران هدیه داد.",
+     "en": "He treated himself to an expensive holiday.",
+     "ordnen": "Er | hat | sich | einen teuren Urlaub | gegönnt"
+    },
+    {
+     "satz": "Ich [[gönne]] {O:ihm} den Erfolg.",
+     "zeit": "praesens",
+     "fa": "به موفقیت او حسادت نمی‌کنم و برایش خوشحالم.",
+     "en": "I don't begrudge him his success.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_leihen_2": {
+   "infinitiv": "leihen",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mir} ein Fahrrad [[geliehen]].",
+     "zeit": "perfekt",
+     "fa": "یک دوچرخه قرض گرفته‌ام.",
+     "en": "I have borrowed a bike.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[hat]] {P:sich} ein Fahrrad [[geliehen]]."
+     }
+    },
+    {
+     "satz": "Sie [[leiht]] {P:sich} Bücher aus der Bibliothek.",
+     "zeit": "praesens",
+     "fa": "او برای خودش از کتابخانه کتاب قرض می‌گیرد.",
+     "en": "She borrows books from the library."
+    },
+    {
+     "satz": "Kann ich {P:mir} dein Auto leihen?",
+     "zeit": "modal",
+     "fa": "می‌توانم ماشینت را قرض بگیرم؟",
+     "en": "Can I borrow your car?",
+     "ordnen": "Kann | ich | mir | dein Auto | leihen"
+    },
+    {
+     "satz": "Sie [[leiht]] {O:ihm} ihr Auto.",
+     "zeit": "praesens",
+     "fa": "او ماشینش را به او قرض می‌دهد.",
+     "en": "She lends him her car.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_wuenschen": {
+   "infinitiv": "wünschen",
+   "saetze": [
+    {
+     "satz": "Ich [[wünsche]] {P:mir} ein neues Handy.",
+     "zeit": "praesens",
+     "fa": "آرزو دارم یک گوشی جدید داشته باشم.",
+     "en": "I'd like a new mobile phone.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[wünscht]] {P:sich} ein neues Handy."
+     },
+     "falsch": "Ich wünsche mich ein neues Handy."
+    },
+    {
+     "satz": "Was [[wünschst]] du {P:dir} zum Geburtstag?",
+     "zeit": "praesens",
+     "fa": "برای تولدت چه می‌خواهی؟",
+     "en": "What would you like for your birthday?",
+     "ordnen": "^Was | wünschst | du | dir | zum Geburtstag"
+    },
+    {
+     "satz": "Er [[wünschte]] {P:sich} ein ruhigeres Leben.",
+     "zeit": "praeteritum",
+     "fa": "او برای خودش آرزوی زندگی آرام‌تری داشت.",
+     "en": "He wished for a quieter life."
+    },
+    {
+     "satz": "Ich [[wünsche]] {O:dir} viel Glück.",
+     "zeit": "praesens",
+     "fa": "برایت آرزوی موفقیت می‌کنم.",
+     "en": "I wish you good luck.",
+     "art": "ohne"
+    },
+    {
+     "satz": "Er [[wünscht]] {O:ihr} alles Gute.",
+     "zeit": "praesens",
+     "fa": "او برای او (آن زن) آرزوی بهترین‌ها را دارد.",
+     "en": "He wishes her all the best.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_erkaelten": {
+   "infinitiv": "sich erkälten",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} [[erkältet]].",
+     "zeit": "perfekt",
+     "fa": "سرما خورده‌ام.",
+     "en": "I have caught a cold.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[haben]] {P:uns} [[erkältet]]."
+     },
+     "falsch": "Ich habe mir erkältet."
+    },
+    {
+     "satz": "Zieh eine Mütze an, sonst [[erkältest]] du {P:dich}!",
+     "zeit": "praesens",
+     "fa": "کلاه بگذار، وگرنه سرما می‌خوری!",
+     "en": "Put a hat on, otherwise you'll catch a cold!"
+    },
+    {
+     "satz": "Im Winter [[erkältete]] sie {P:sich} oft.",
+     "zeit": "praeteritum",
+     "fa": "او در زمستان زیاد سرما می‌خورد.",
+     "en": "In winter she often caught colds."
+    },
+    {
+     "satz": "Er kommt nicht, weil er {P:sich} [[erkältet]] [[hat]].",
+     "zeit": "perfekt",
+     "fa": "او نمی‌آید چون سرما خورده است.",
+     "en": "He isn't coming because he has caught a cold.",
+     "ordnen": "^Er kommt nicht, weil | er | sich | erkältet | hat"
+    }
+   ]
+  },
+  "verb_verspaeten": {
+   "infinitiv": "sich verspäten",
+   "saetze": [
+    {
+     "satz": "Der Zug [[hat]] {P:sich} um zehn Minuten [[verspätet]].",
+     "zeit": "perfekt",
+     "fa": "قطار ده دقیقه تأخیر داشت.",
+     "en": "The train was ten minutes late."
+    },
+    {
+     "satz": "Ich [[verspäte]] {P:mich} leider ein bisschen.",
+     "zeit": "praesens",
+     "fa": "متأسفانه کمی دیر می‌کنم.",
+     "en": "Unfortunately I'll be a little late.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[verspäten]] {P:uns} leider ein bisschen."
+     }
+    },
+    {
+     "satz": "Warum [[verspätest]] du {P:dich} immer?",
+     "zeit": "praesens",
+     "fa": "چرا همیشه دیر می‌کنی؟",
+     "en": "Why are you always late?",
+     "ordnen": "^Warum | verspätest | du | dich | immer",
+     "falsch": "Warum verspätest du sich immer?"
+    }
+   ]
+  },
+  "verb_weigern": {
+   "infinitiv": "sich weigern",
+   "saetze": [
+    {
+     "satz": "Das Kind [[weigerte]] {P:sich}, Gemüse zu essen.",
+     "zeit": "praeteritum",
+     "fa": "بچه از خوردن سبزیجات امتناع کرد.",
+     "en": "The child refused to eat vegetables."
+    },
+    {
+     "satz": "Ich [[weigere]] {P:mich}, das zu unterschreiben.",
+     "zeit": "praesens",
+     "fa": "از امضای این امتناع می‌کنم.",
+     "en": "I refuse to sign that.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[weigert]] {P:sich}, das zu unterschreiben."
+     }
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} [[geweigert]] zu antworten.",
+     "zeit": "perfekt",
+     "fa": "او از جواب دادن امتناع کرد.",
+     "en": "He refused to answer.",
+     "ordnen": "Er | hat | sich | geweigert | ^zu antworten"
+    }
+   ]
+  },
+  "verb_anmelden_3": {
+   "infinitiv": "sich anmelden",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} {V:für} den Deutschkurs [[angemeldet]].",
+     "zeit": "perfekt",
+     "fa": "برای کلاس آلمانی ثبت‌نام کرده‌ام.",
+     "en": "I have registered for the German course.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[habt]] {P:euch} {V:für} den Deutschkurs [[angemeldet]]."
+     }
+    },
+    {
+     "satz": "Wo [[melde]] ich {P:mich} {V:für} die Prüfung {T:an}?",
+     "zeit": "praesens",
+     "fa": "کجا برای امتحان ثبت‌نام کنم؟",
+     "en": "Where do I register for the exam?",
+     "ordnen": "^Wo | melde | ich | mich | für die Prüfung | an"
+    },
+    {
+     "satz": "Viele Läufer [[meldeten]] {P:sich} {V:für} den Marathon {T:an}.",
+     "zeit": "praeteritum",
+     "fa": "دونده‌های زیادی برای ماراتن ثبت‌نام کردند.",
+     "en": "Many runners registered for the marathon."
+    },
+    {
+     "satz": "Die Mutter [[meldet]] {O:ihn} in der Schule {T:an}.",
+     "zeit": "praesens",
+     "fa": "مادر او را در مدرسه ثبت‌نام می‌کند.",
+     "en": "The mother registers him at school.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_verirren": {
+   "infinitiv": "sich verirren",
+   "saetze": [
+    {
+     "satz": "Wir [[haben]] {P:uns} in den Bergen [[verirrt]].",
+     "zeit": "perfekt",
+     "fa": "ما در کوه‌ها راه را گم کردیم.",
+     "en": "We got lost in the mountains.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[habe]] {P:mich} in den Bergen [[verirrt]]."
+     }
+    },
+    {
+     "satz": "Ein Vogel [[verirrte]] {P:sich} in unsere Wohnung.",
+     "zeit": "praeteritum",
+     "fa": "یک پرنده راهش را گم کرد و به آپارتمان ما آمد.",
+     "en": "A bird strayed into our flat."
+    },
+    {
+     "satz": "Hoffentlich [[verirrst]] du {P:dich} nicht!",
+     "zeit": "praesens",
+     "fa": "امیدوارم راه را گم نکنی!",
+     "en": "Hopefully you won't get lost!",
+     "ordnen": "^Hoffentlich | verirrst | du | dich | nicht"
+    }
+   ]
+  },
+  "verb_verletzen": {
+   "infinitiv": "sich verletzen",
+   "saetze": [
+    {
+     "satz": "Ich [[habe]] {P:mich} beim Fußball [[verletzt]].",
+     "zeit": "perfekt",
+     "fa": "در فوتبال آسیب دیدم.",
+     "en": "I got injured playing football.",
+     "person": {
+      "subjekt": "er",
+      "satz": "Er [[hat]] {P:sich} beim Fußball [[verletzt]]."
+     }
+    },
+    {
+     "satz": "Sie [[verletzte]] {P:sich} am Knie.",
+     "zeit": "praeteritum",
+     "fa": "او خودش از زانو آسیب دید.",
+     "en": "She injured her knee."
+    },
+    {
+     "satz": "Pass auf, dass du {P:dich} nicht [[verletzt]]!",
+     "zeit": "praesens",
+     "fa": "مواظب باش آسیب نبینی!",
+     "en": "Be careful that you don't hurt yourself!",
+     "ordnen": "^Pass auf, dass | du | dich | nicht | verletzt"
+    },
+    {
+     "satz": "Der Hund [[hat]] {O:ihn} [[verletzt]].",
+     "zeit": "perfekt",
+     "fa": "سگ او را زخمی کرد.",
+     "en": "The dog injured him.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_hinlegen_2": {
+   "infinitiv": "sich hinlegen",
+   "saetze": [
+    {
+     "satz": "Nach dem Essen [[lege]] ich {P:mich} kurz {T:hin}.",
+     "zeit": "praesens",
+     "fa": "بعد از غذا کمی دراز می‌کشم.",
+     "en": "After eating I lie down for a bit.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Nach dem Essen [[legt]] sie {P:sich} kurz {T:hin}."
+     }
+    },
+    {
+     "satz": "[[Leg]] {P:dich} doch ein bisschen {T:hin}!",
+     "zeit": "imperativ",
+     "fa": "خب یک کم دراز بکش!",
+     "en": "Why don't you lie down for a bit!"
+    },
+    {
+     "satz": "Der Hund [[hat]] {P:sich} vor die Tür [[hingelegt]].",
+     "zeit": "perfekt",
+     "fa": "سگ خودش جلوی در دراز کشید.",
+     "en": "The dog lay down in front of the door."
+    },
+    {
+     "satz": "Ich muss {P:mich} hinlegen, mir ist schwindlig.",
+     "zeit": "modal",
+     "fa": "باید دراز بکشم، سرم گیج می‌رود.",
+     "en": "I have to lie down, I feel dizzy.",
+     "ordnen": "Ich | muss | mich | hinlegen | ^, mir ist schwindlig"
+    },
+    {
+     "satz": "Die Mutter [[hat]] {O:es} ins Bett [[hingelegt]].",
+     "zeit": "perfekt",
+     "fa": "مادر او (بچه) را در تخت خواباند.",
+     "en": "The mother laid it (the baby) in bed.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_hinsetzen_2": {
+   "infinitiv": "sich hinsetzen",
+   "saetze": [
+    {
+     "satz": "[[Setz]] {P:dich} bitte {T:hin}!",
+     "zeit": "imperativ",
+     "fa": "لطفاً بنشین!",
+     "en": "Please sit down!"
+    },
+    {
+     "satz": "Wir [[haben]] {P:uns} auf die Wiese [[hingesetzt]].",
+     "zeit": "perfekt",
+     "fa": "ما روی چمن نشستیم.",
+     "en": "We sat down on the meadow.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[habe]] {P:mich} auf die Wiese [[hingesetzt]]."
+     }
+    },
+    {
+     "satz": "Opa [[setzt]] {P:sich} ans Fenster {T:hin}.",
+     "zeit": "praesens",
+     "fa": "پدربزرگ خودش کنار پنجره می‌نشیند.",
+     "en": "Grandpa sits down by the window."
+    },
+    {
+     "satz": "Darf ich {P:mich} hier hinsetzen?",
+     "zeit": "modal",
+     "fa": "اجازه هست اینجا بنشینم؟",
+     "en": "May I sit down here?",
+     "ordnen": "Darf | ich | mich | hier | hinsetzen"
+    },
+    {
+     "satz": "Der Vater [[setzt]] {O:es} auf den Stuhl {T:hin}.",
+     "zeit": "praesens",
+     "fa": "پدر او (بچه) را روی صندلی می‌نشاند.",
+     "en": "The father sits it (the child) down on the chair.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_bemuehen": {
+   "infinitiv": "sich bemühen",
+   "saetze": [
+    {
+     "satz": "Ich [[bemühe]] {P:mich} {V:um} eine gute Note.",
+     "zeit": "praesens",
+     "fa": "برای نمره‌ی خوب تلاش می‌کنم.",
+     "en": "I'm trying hard to get a good mark.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[bemühen]] {P:uns} {V:um} eine gute Note."
+     }
+    },
+    {
+     "satz": "Er [[hat]] {P:sich} sehr {V:um} die Stelle [[bemüht]].",
+     "zeit": "perfekt",
+     "fa": "او برای این شغل خیلی تلاش کرد.",
+     "en": "He tried very hard to get the job."
+    },
+    {
+     "satz": "[[Bemüh]] {P:dich} bitte etwas mehr!",
+     "zeit": "imperativ",
+     "fa": "لطفاً کمی بیشتر تلاش کن!",
+     "en": "Please make a bit more effort!"
+    },
+    {
+     "satz": "Man sieht, dass sie {P:sich} {V:um} die Kunden [[bemüht]].",
+     "zeit": "praesens",
+     "fa": "آدم می‌بیند که او برای مشتری‌ها زحمت می‌کشد.",
+     "en": "You can see that she makes an effort for the customers.",
+     "ordnen": "^Man sieht, dass | sie | sich | um die Kunden | bemüht"
+    }
+   ]
+  },
+  "verb_ereignen": {
+   "infinitiv": "sich ereignen",
+   "saetze": [
+    {
+     "satz": "Der Unfall [[hat]] {P:sich} gestern Abend [[ereignet]].",
+     "zeit": "perfekt",
+     "fa": "تصادف دیشب رخ داد.",
+     "en": "The accident happened last night.",
+     "falsch": "Der Unfall hat ihn gestern Abend ereignet."
+    },
+    {
+     "satz": "Das Unglück [[ereignete]] {P:sich} auf der Autobahn.",
+     "zeit": "praeteritum",
+     "fa": "این حادثه در بزرگراه اتفاق افتاد.",
+     "en": "The disaster occurred on the motorway."
+    },
+    {
+     "satz": "Wo [[ereignen]] {P:sich} die meisten Unfälle?",
+     "zeit": "praesens",
+     "fa": "بیشتر تصادف‌ها کجا رخ می‌دهند؟",
+     "en": "Where do most accidents happen?",
+     "ordnen": "^Wo | ereignen | sich | die meisten Unfälle",
+     "ordnen_auch": [
+      "ereignen | die meisten Unfälle | sich"
+     ]
+    }
+   ]
+  },
+  "verb_auswirken": {
+   "infinitiv": "sich auswirken",
+   "saetze": [
+    {
+     "satz": "Stress [[wirkt]] {P:sich} {V:auf} die Gesundheit {T:aus}.",
+     "zeit": "praesens",
+     "fa": "استرس بر سلامتی تأثیر می‌گذارد.",
+     "en": "Stress affects health.",
+     "falsch": "Stress wirkt ihn auf die Gesundheit aus."
+    },
+    {
+     "satz": "Die Krise [[hat]] {P:sich} stark {V:auf} die Preise [[ausgewirkt]].",
+     "zeit": "perfekt",
+     "fa": "بحران تأثیر زیادی بر قیمت‌ها گذاشت.",
+     "en": "The crisis had a strong effect on prices."
+    },
+    {
+     "satz": "Ich weiß nicht, wie {P:sich} das {V:auf} uns [[auswirkt]].",
+     "zeit": "praesens",
+     "fa": "نمی‌دانم این چه تأثیری روی ما می‌گذارد.",
+     "en": "I don't know how that will affect us.",
+     "ordnen": "^Ich weiß nicht, wie | sich | das | auf uns | auswirkt",
+     "ordnen_auch": [
+      "das | sich | auf uns | auswirkt"
+     ]
+    }
+   ]
+  },
+  "verb_amuesieren": {
+   "infinitiv": "sich amüsieren",
+   "saetze": [
+    {
+     "satz": "Wir [[haben]] {P:uns} auf dem Fest gut [[amüsiert]].",
+     "zeit": "perfekt",
+     "fa": "در جشن حسابی خوش گذراندیم.",
+     "en": "We had a great time at the festival.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[habe]] {P:mich} auf dem Fest gut [[amüsiert]]."
+     }
+    },
+    {
+     "satz": "[[Amüsiert]] {P:euch} gut!",
+     "zeit": "imperativ",
+     "fa": "خوش بگذرد!",
+     "en": "Have fun!"
+    },
+    {
+     "satz": "Er [[amüsierte]] {P:sich} über den Witz.",
+     "zeit": "praeteritum",
+     "fa": "او از آن جوک خودش خندید و سرگرم شد.",
+     "en": "He was amused by the joke.",
+     "ordnen": "Er | amüsierte | sich | über den Witz"
+    },
+    {
+     "satz": "Der Film [[amüsiert]] {O:ihn}.",
+     "zeit": "praesens",
+     "fa": "فیلم او را سرگرم می‌کند.",
+     "en": "The film amuses him.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_gedulden": {
+   "infinitiv": "sich gedulden",
+   "saetze": [
+    {
+     "satz": "Bitte [[gedulden]] Sie {P:sich} einen Moment.",
+     "zeit": "imperativ",
+     "fa": "لطفاً یک لحظه صبر کنید.",
+     "en": "Please be patient for a moment."
+    },
+    {
+     "satz": "Du musst {P:dich} noch etwas gedulden.",
+     "zeit": "modal",
+     "fa": "باید هنوز کمی صبر کنی.",
+     "en": "You have to be patient a little longer.",
+     "ordnen": "Du | musst | dich | noch etwas | gedulden",
+     "falsch": "Du musst sich noch etwas gedulden."
+    },
+    {
+     "satz": "Wir [[gedulden]] {P:uns}, bis der Arzt kommt.",
+     "zeit": "praesens",
+     "fa": "صبر می‌کنیم تا پزشک بیاید.",
+     "en": "We'll be patient until the doctor comes.",
+     "person": {
+      "subjekt": "ich",
+      "satz": "Ich [[gedulde]] {P:mich}, bis der Arzt kommt."
+     }
+    },
+    {
+     "satz": "Wir [[haben]] {P:uns} lange [[geduldet]].",
+     "zeit": "perfekt",
+     "fa": "مدت زیادی صبر کردیم.",
+     "en": "We were patient for a long time."
+    }
+   ]
+  },
+  "verb_schminken": {
+   "infinitiv": "schminken",
+   "saetze": [
+    {
+     "satz": "Ich [[schminke]] {P:mich} nur selten.",
+     "zeit": "praesens",
+     "fa": "من فقط به‌ندرت آرایش می‌کنم.",
+     "en": "I only rarely wear make-up.",
+     "person": {
+      "subjekt": "sie",
+      "satz": "Sie [[schminkt]] {P:sich} nur selten."
+     }
+    },
+    {
+     "satz": "Sie [[hat]] {P:sich} vor dem Spiegel [[geschminkt]].",
+     "zeit": "perfekt",
+     "fa": "او جلوی آینه خودش را آرایش کرد.",
+     "en": "She did her make-up in front of the mirror."
+    },
+    {
+     "satz": "Warte, bis ich {P:mich} [[geschminkt]] [[habe]]!",
+     "zeit": "perfekt",
+     "fa": "صبر کن تا آرایش کنم!",
+     "en": "Wait until I've done my make-up!",
+     "ordnen": "^Warte, bis | ich | mich | geschminkt | habe"
+    },
+    {
+     "satz": "Die Maskenbildnerin [[hat]] {O:sie} [[geschminkt]].",
+     "zeit": "perfekt",
+     "fa": "گریمور او را آرایش کرد.",
+     "en": "The make-up artist made her up.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_abtrocknen": {
+   "infinitiv": "abtrocknen",
+   "saetze": [
+    {
+     "satz": "Nach dem Duschen [[trockne]] ich {P:mich} {T:ab}.",
+     "zeit": "praesens",
+     "fa": "بعد از دوش خودم را خشک می‌کنم.",
+     "en": "After showering I dry myself.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Nach dem Duschen [[trocknet]] ihr {P:euch} {T:ab}."
+     }
+    },
+    {
+     "satz": "Das Kind [[hat]] {P:sich} allein [[abgetrocknet]].",
+     "zeit": "perfekt",
+     "fa": "بچه خودش تنهایی خودش را خشک کرد.",
+     "en": "The child dried itself on its own."
+    },
+    {
+     "satz": "Er [[trocknet]] {P:sich} die Hände {T:ab}.",
+     "zeit": "praesens",
+     "fa": "او دست‌های خودش را خشک می‌کند.",
+     "en": "He's drying his own hands.",
+     "ordnen": "Er | trocknet | sich | die Hände | ab"
+    },
+    {
+     "satz": "Er [[trocknet]] {O:ihm} die Hände {T:ab}.",
+     "zeit": "praesens",
+     "fa": "او دست‌های او را خشک می‌کند.",
+     "en": "He's drying his (the other person's) hands.",
+     "art": "ohne"
+    },
+    {
+     "satz": "Ich [[trockne]] das Geschirr {T:ab}.",
+     "zeit": "praesens",
+     "fa": "ظرف‌ها را خشک می‌کنم.",
+     "en": "I'm drying the dishes.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_streiten": {
+   "infinitiv": "streiten",
+   "saetze": [
+    {
+     "satz": "Ich [[streite]] {P:mich} oft {V:mit} meinem Bruder.",
+     "zeit": "praesens",
+     "fa": "اغلب با برادرم دعوا می‌کنم.",
+     "en": "I often argue with my brother.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[streiten]] {P:uns} oft {V:mit} unserem Bruder."
+     }
+    },
+    {
+     "satz": "Die Nachbarn [[haben]] {P:sich} wieder [[gestritten]].",
+     "zeit": "perfekt",
+     "fa": "همسایه‌ها دوباره دعوا کردند.",
+     "en": "The neighbours argued again."
+    },
+    {
+     "satz": "Warum [[streitet]] ihr {P:euch} schon wieder?",
+     "zeit": "praesens",
+     "fa": "چرا باز هم دعوا می‌کنید؟",
+     "en": "Why are you arguing again?",
+     "ordnen": "^Warum | streitet | ihr | euch | schon wieder"
+    },
+    {
+     "satz": "Er [[stritt]] {P:sich} {V:mit} seiner Frau über Geld.",
+     "zeit": "praeteritum",
+     "fa": "او با همسرش سر پول دعوا کرد.",
+     "en": "He argued with his wife about money."
+    }
+   ]
+  },
+  "verb_treffen_2": {
+   "infinitiv": "treffen",
+   "saetze": [
+    {
+     "satz": "Wir [[treffen]] {P:uns} morgen im Café.",
+     "zeit": "praesens",
+     "fa": "فردا در کافه همدیگر را می‌بینیم.",
+     "en": "We're meeting at the café tomorrow.",
+     "person": {
+      "subjekt": "ihr",
+      "satz": "Ihr [[trefft]] {P:euch} morgen im Café."
+     }
+    },
+    {
+     "satz": "Ich [[habe]] {P:mich} {V:mit} alten Freunden [[getroffen]].",
+     "zeit": "perfekt",
+     "fa": "با دوستان قدیمی ملاقات کردم.",
+     "en": "I met up with old friends."
+    },
+    {
+     "satz": "Wann [[triffst]] du {P:dich} {V:mit} ihr?",
+     "zeit": "praesens",
+     "fa": "کی با او قرار ملاقات داری؟",
+     "en": "When are you meeting up with her?",
+     "ordnen": "^Wann | triffst | du | dich | mit ihr"
+    },
+    {
+     "satz": "Die Ministerinnen [[trafen]] {P:sich} in Wien.",
+     "zeit": "praeteritum",
+     "fa": "وزیرها در وین با هم ملاقات کردند.",
+     "en": "The ministers met in Vienna."
+    },
+    {
+     "satz": "Ich [[habe]] {O:ihn} zufällig im Supermarkt [[getroffen]].",
+     "zeit": "perfekt",
+     "fa": "او را اتفاقی در سوپرمارکت دیدم.",
+     "en": "I bumped into him at the supermarket.",
+     "art": "ohne"
+    }
+   ]
+  },
+  "verb_langweilen_2": {
+   "infinitiv": "langweilen",
+   "saetze": [
+    {
+     "satz": "Ich [[langweile]] {P:mich} zu Hause.",
+     "zeit": "praesens",
+     "fa": "در خانه حوصله‌ام سر می‌رود.",
+     "en": "I'm bored at home.",
+     "person": {
+      "subjekt": "wir",
+      "satz": "Wir [[langweilen]] {P:uns} zu Hause."
+     }
+    },
+    {
+     "satz": "Er [[langweilte]] {P:sich} im Unterricht.",
+     "zeit": "praeteritum",
+     "fa": "او خودش سر کلاس حوصله‌اش سر رفت.",
+     "en": "He was bored in class."
+    },
+    {
+     "satz": "Ich hoffe, dass ihr {P:euch} nicht [[langweilt]].",
+     "zeit": "praesens",
+     "fa": "امیدوارم حوصله‌تان سر نرود.",
+     "en": "I hope that you're not bored.",
+     "ordnen": "^Ich hoffe, dass | ihr | euch | nicht | langweilt"
+    },
+    {
+     "satz": "Der lange Vortrag [[langweilt]] {O:ihn}.",
+     "zeit": "praesens",
+     "fa": "سخنرانی طولانی حوصله‌ی او را سر می‌برد.",
+     "en": "The long lecture bores him.",
+     "art": "ohne"
+    }
+   ]
+  }
+ }
+}
