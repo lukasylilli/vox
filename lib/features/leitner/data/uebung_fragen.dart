@@ -23,6 +23,7 @@
 //          Deck ⑦: modal_fragen.dart · Deck ⑧: konnektor_fragen.dart ·
 //          Deck ① (weitere sechs, 2026-12-19): nva_fragen.dart ·
 //          Deck ② (2026-12-19): vp_fragen.dart (+ vier aus nva_fragen.dart).
+//          Deck ③ (weitere neun, 2026-12-20): da_fragen.dart.
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
@@ -36,6 +37,7 @@ import 'konnektor_fragen.dart';
 import 'unregelm_fragen.dart';
 import 'nva_fragen.dart';
 import 'vp_fragen.dart';
+import 'da_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
 export 'reflexiv_fragen.dart'
@@ -94,6 +96,18 @@ export 'vp_fragen.dart'
         vpFestJa,
         vpFestNein,
         vpDaWort;
+export 'da_fragen.dart'
+    show
+        uebungenDa,
+        uebungDaBegleiter,
+        uebungDaAdjektiv,
+        uebungDaPronomen,
+        uebungDaRolle,
+        uebungDaVerbform,
+        uebungDaWahlForm,
+        uebungDaWahlVerb,
+        uebungDaBedeutung,
+        uebungDaSatz;
 export 'modal_fragen.dart'
     show
         uebungenModal,
@@ -160,6 +174,13 @@ const uebungenImmerSchreiben = {
   uebungNvaFormen,
   // Deck ② (Lukas 2026-12-19): Verbform + Präposition werden getippt.
   uebungVpSatz,
+  // Deck ③ (Lukas 2026-12-19/20, «۴ن» — «املا»): Begleiter, Adjektiv,
+  // Pronomen, Verbform und der ganze Satz werden getippt.
+  uebungDaBegleiter,
+  uebungDaAdjektiv,
+  uebungDaPronomen,
+  uebungDaVerbform,
+  uebungDaSatz,
 };
 
 /// Übungen zum Aufdecken (selbst bewertet, Lukas 2026-12-17) — nie in der
@@ -199,6 +220,16 @@ const uebungenNeu = [
   uebungKasusPronomen,
   uebungKasusStellung,
   uebungStammformen,
+  // Deck ③ — die neun von 2026-12-20 (Reihenfolge der Liste von Lukas).
+  uebungDaRolle,
+  uebungDaBegleiter,
+  uebungDaWahlForm,
+  uebungDaAdjektiv,
+  uebungDaPronomen,
+  uebungDaVerbform,
+  uebungDaWahlVerb,
+  uebungDaBedeutung,
+  uebungDaSatz,
   uebungReflPronomen,
   uebungReflKasus,
   uebungReflMitOhne,
@@ -482,6 +513,7 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   }
   if (uebungenNva.contains(uebung)) return nvaUebungPasst(uebung, e, byId);
   if (uebungenVp.contains(uebung)) return vpUebungPasst(uebung, e, byId);
+  if (uebungenDa.contains(uebung)) return daUebungPasst(uebung, e, byId);
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -543,6 +575,9 @@ UebungFrage? uebungFrage(
   }
   if (uebungenVp.contains(uebung)) {
     return vpUebungFrage(uebung, e, byId, zufall: r);
+  }
+  if (uebungenDa.contains(uebung)) {
+    return daUebungFrage(uebung, e, byId, zufall: r);
   }
   final pk = _pk(e)!;
   final id = e['id'] as String;

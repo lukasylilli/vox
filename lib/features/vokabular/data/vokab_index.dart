@@ -505,7 +505,8 @@ Map<String, String> vokabIndexBauen(
     {List<Object?> konnektoren = const [],
     Set<String> nvaKarten = const {},
     Set<String> vpKarten = const {},
-    Object? vpDaten}) {
+    Object? vpDaten,
+    Object? daDaten}) {
   final eintraege = vokabIndexEintraege(kartenNachPfad);
   // Deck ① (Lukas 2026-12-19): Karten des Buchs «Nomen · Verb · Adjektiv +
   // Präposition» — nur sie bekommen die Übungen von nva_fragen.dart.
@@ -519,6 +520,14 @@ Map<String, String> vokabIndexBauen(
   for (final e in eintraege) {
     if (!vpKarten.contains(e['id']) || e['praep_karte'] is! Map) continue;
     e['vp'] = vp[e['id']] ?? const <String, dynamic>{};
+  }
+  // Deck ③ (Lukas 2026-12-19/20, ۴ن): Verbkarten mit `kasus_karte`
+  // bekommen das Feld `da` (Übungssätze mit Kasusrollen) — die Übungen von
+  // da_fragen.dart lesen nur den Index.
+  final da = vokabDaZeilen(daDaten);
+  for (final e in eintraege) {
+    if (e['kasus_karte'] is! Map) continue;
+    if (da[e['id']] case final z?) e['da'] = z;
   }
   // Deck ⑧ (Lukas 2026-12-16, ۴ک (د)): die Deck-Zeilen hängen an der Karte
   // ihrer Bedeutung (Feld `karte`) — die sieben Übungen lesen nur den Index.
@@ -1021,6 +1030,38 @@ Map<String, Map<String, dynamic>> vokabVpZeilen(Object? daten) {
     for (final id in ids) {
       if (id is String) (out[id] ??= {})[feld] = true;
     }
+  }
+  return out;
+}
+
+/// Übungssätze von Deck ③ (Satz mit Kasusrollen, Zeit, Übersetzung).
+const vokabDaDatei = 'assets/data/dativ_akkusativ_uebungen.json';
+
+/// Deck ③: [vokabDaDatei] ⇒ je Karte das Index-Feld `da`: `saetze` (Liste
+/// {satz, zeit, fa, en}; [[…]] = Verbteile, `<R:g|…>` = Satzteil mit
+/// Kasusrolle N/D/A und Genus m/f/n/p). Unvollständige Sätze fallen weg.
+Map<String, Map<String, dynamic>> vokabDaZeilen(Object? daten) {
+  if (daten is! Map) return const {};
+  final saetze = daten['saetze'];
+  if (saetze is! Map) return const {};
+  final out = <String, Map<String, dynamic>>{};
+  for (final MapEntry(:key, :value) in saetze.entries) {
+    if (value is! List) continue;
+    final liste = [
+      for (final s in value)
+        if (s is Map &&
+            s['satz'] is String &&
+            s['zeit'] is String &&
+            s['fa'] is String &&
+            s['en'] is String)
+          {
+            'satz': s['satz'],
+            'zeit': s['zeit'],
+            'fa': s['fa'],
+            'en': s['en'],
+          },
+    ];
+    if (liste.isNotEmpty) out['$key'] = {'saetze': liste};
   }
   return out;
 }

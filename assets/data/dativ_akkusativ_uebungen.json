@@ -1,0 +1,2205 @@
+{
+ "_info": "Deck ③ Dativ und Akkusativ Verben — Übungssätze (Lukas 2026-12-19/20, docs/zukunft/UEBUNGEN.md «۴ن»). Je Karte Sätze mit verschiedenen Pronomen, Zeiten und Begleitern. [[…]] = Teile des Verbs der Karte. <R:g|…> = Satzteil mit Kasusrolle R (N Nominativ · D Dativ · A Akkusativ) und Genus/Numerus g (m · f · n · p = Plural); ohne g = Pronomen/Name ohne Übung zu Endungen. Ein Satzteil ist [Begleiter] [Adjektive] Nomen. Endungen von Begleiter und Adjektiv rechnet der Code aus der Grammatik und prüft sie gegen den Satz (test/da_fragen_test.dart) — nie raten.",
+ "saetze": {
+  "verb_empfehlen": [
+   {
+    "satz": "<N:f|Die nette Verkäuferin> [[empfiehlt]] <D:m|meinem alten Vater> <A:m|einen bequemen Stuhl>.",
+    "zeit": "praesens",
+    "fa": "فروشنده‌ی مهربان یک صندلی راحت به پدر پیرم توصیه می‌کند.",
+    "en": "The nice saleswoman recommends a comfortable chair to my old father."
+   },
+   {
+    "satz": "<N|Wir> [[haben]] <D:p|unseren neuen Nachbarn> <A:n|dieses kleine Restaurant> [[empfohlen]].",
+    "zeit": "perfekt",
+    "fa": "ما این رستوران کوچک را به همسایه‌های جدیدمان توصیه کرده‌ایم.",
+    "en": "We have recommended this small restaurant to our new neighbours."
+   },
+   {
+    "satz": "<N|Du> [[empfahlst]] <D|mir> <A:p|solche Bücher> immer gern.",
+    "zeit": "praeteritum",
+    "fa": "تو همیشه با کمال میل چنین کتاب‌هایی را به من توصیه می‌کردی.",
+    "en": "You always liked to recommend such books to me."
+   }
+  ],
+  "verb_erklaeren": [
+   {
+    "satz": "<N:f|Die junge Lehrerin> [[erklärt]] <D:p|den neuen Schülern> <A:f|die schwierige Regel>.",
+    "zeit": "praesens",
+    "fa": "معلم جوان قاعده‌ی سخت را برای دانش‌آموزان جدید توضیح می‌دهد.",
+    "en": "The young teacher explains the difficult rule to the new pupils."
+   },
+   {
+    "satz": "<N|Ihr> [[habt]] <D:m|eurem kleinen Bruder> <A:n|das Spiel> nicht [[erklärt]].",
+    "zeit": "perfekt",
+    "fa": "شما بازی را برای برادر کوچکتان توضیح نداده‌اید.",
+    "en": "You haven't explained the game to your little brother."
+   },
+   {
+    "satz": "<N:m|Der erfahrene Techniker> [[erklärte]] <D|uns> <A:m|jeden wichtigen Schritt>.",
+    "zeit": "praeteritum",
+    "fa": "تکنسین باتجربه هر مرحله‌ی مهم را برای ما توضیح داد.",
+    "en": "The experienced technician explained every important step to us."
+   }
+  ],
+  "verb_erzaehlen": [
+   {
+    "satz": "<N:m|Der alte Großvater> [[erzählt]] <D:p|seinen Enkeln> <A:f|eine spannende Geschichte>.",
+    "zeit": "praesens",
+    "fa": "پدربزرگ پیر برای نوه‌هایش یک داستان هیجان‌انگیز تعریف می‌کند.",
+    "en": "The old grandfather tells his grandchildren an exciting story."
+   },
+   {
+    "satz": "<N|Sie> [[hat]] <D:f|ihrer besten Freundin> <A:n|kein Geheimnis> [[erzählt]].",
+    "zeit": "perfekt",
+    "fa": "او (زن) هیچ رازی را به بهترین دوستش نگفته است.",
+    "en": "She hasn't told her best friend any secret."
+   },
+   {
+    "satz": "<N|Ich> [[werde]] <D|euch> morgen <A:m|den ganzen Witz> erzählen.",
+    "zeit": "futur",
+    "fa": "فردا کل جوک را برایتان تعریف خواهم کرد.",
+    "en": "I will tell you the whole joke tomorrow."
+   }
+  ],
+  "verb_geben": [
+   {
+    "satz": "<N:m|Der freundliche Kellner> [[gibt]] <D:n|dem kleinen Kind> <A:m|einen bunten Ballon>.",
+    "zeit": "praesens",
+    "fa": "پیشخدمت مهربان به بچه‌ی کوچک یک بادکنک رنگی می‌دهد.",
+    "en": "The friendly waiter gives the little child a colourful balloon."
+   },
+   {
+    "satz": "<N|Wir> [[gaben]] <D:p|allen neuen Mitarbeitern> <A:p|kleine Geschenke>.",
+    "zeit": "praeteritum",
+    "fa": "ما به همه‌ی کارمندان جدید هدیه‌های کوچکی دادیم.",
+    "en": "We gave all the new employees small presents."
+   },
+   {
+    "satz": "<N|Er> [[hat]] <D|mir> <A:f|seine alte Telefonnummer> [[gegeben]].",
+    "zeit": "perfekt",
+    "fa": "او شماره‌تلفن قدیمی‌اش را به من داده است.",
+    "en": "He has given me his old phone number."
+   }
+  ],
+  "verb_kaufen": [
+   {
+    "satz": "<N|Ich> [[kaufe]] <D:f|meiner kleinen Tochter> <A:n|ein neues Fahrrad>.",
+    "zeit": "praesens",
+    "fa": "من برای دختر کوچکم یک دوچرخه‌ی نو می‌خرم.",
+    "en": "I am buying my little daughter a new bike."
+   },
+   {
+    "satz": "<N:p|Die stolzen Eltern> [[haben]] <D:m|ihrem Sohn> <A:m|einen schnellen Computer> [[gekauft]].",
+    "zeit": "perfekt",
+    "fa": "پدر و مادر مغرور برای پسرشان یک کامپیوتر سریع خریده‌اند.",
+    "en": "The proud parents have bought their son a fast computer."
+   },
+   {
+    "satz": "<N|Du> [[kauftest]] <D|dir> <A:f|diese bunte Jacke>.",
+    "zeit": "praeteritum",
+    "fa": "تو این کاپشن رنگی را برای خودت خریدی.",
+    "en": "You bought yourself this colourful jacket."
+   }
+  ],
+  "verb_mitbringen": [
+   {
+    "satz": "<N|Ich> [[bringe]] <D:p|meinen Freunden> <A:m|einen frischen Kuchen> [[mit]].",
+    "zeit": "praesens",
+    "fa": "من برای دوستانم یک کیک تازه با خودم می‌آورم.",
+    "en": "I am bringing my friends a fresh cake."
+   },
+   {
+    "satz": "<N:m|Unser Onkel> [[hat]] <D:p|den Kindern> <A:p|bunte Bonbons> [[mitgebracht]].",
+    "zeit": "perfekt",
+    "fa": "عمویمان برای بچه‌ها آب‌نبات‌های رنگی آورده است.",
+    "en": "Our uncle has brought the children colourful sweets."
+   },
+   {
+    "satz": "<N|Sie> [[brachten]] <D:f|ihrer Gastgeberin> <A:p|schöne Blumen> [[mit]].",
+    "zeit": "praeteritum",
+    "fa": "آن‌ها برای میزبانشان گل‌های زیبا آوردند.",
+    "en": "They brought their hostess beautiful flowers."
+   }
+  ],
+  "verb_oeffnen": [
+   {
+    "satz": "<N:m|Der höfliche Portier> [[öffnet]] <D:f|der alten Dame> <A:f|die schwere Tür>.",
+    "zeit": "praesens",
+    "fa": "دربان مؤدب در سنگین را برای خانم مسن باز می‌کند.",
+    "en": "The polite porter opens the heavy door for the old lady."
+   },
+   {
+    "satz": "<N|Ich> [[habe]] <D:m|dem müden Gast> <A:n|das Fenster> [[geöffnet]].",
+    "zeit": "perfekt",
+    "fa": "من پنجره را برای مهمان خسته باز کرده‌ام.",
+    "en": "I have opened the window for the tired guest."
+   },
+   {
+    "satz": "<N|Er> [[öffnete]] <D|ihr> <A:f|jede Flasche>.",
+    "zeit": "praeteritum",
+    "fa": "او هر بطری را برای آن زن باز کرد.",
+    "en": "He opened every bottle for her."
+   }
+  ],
+  "verb_reservieren": [
+   {
+    "satz": "<N:f|Die freundliche Sekretärin> [[reserviert]] <D:m|ihrem neuen Chef> <A:n|ein ruhiges Zimmer>.",
+    "zeit": "praesens",
+    "fa": "منشی مهربان برای رئیس جدیدش یک اتاق آرام رزرو می‌کند.",
+    "en": "The friendly secretary reserves a quiet room for her new boss."
+   },
+   {
+    "satz": "<N|Wir> [[haben]] <D|euch> <A:m|einen guten Tisch> am Fenster [[reserviert]].",
+    "zeit": "perfekt",
+    "fa": "ما برایتان یک میز خوب کنار پنجره رزرو کرده‌ایم.",
+    "en": "We have reserved a good table by the window for you."
+   },
+   {
+    "satz": "<N|Ihr> [[werdet]] <D:p|unseren Gästen> <A:p|die besten Plätze> reservieren.",
+    "zeit": "futur",
+    "fa": "شما بهترین جاها را برای مهمان‌هایمان رزرو خواهید کرد.",
+    "en": "You will reserve the best seats for our guests."
+   }
+  ],
+  "verb_schenken": [
+   {
+    "satz": "<N|Ich> [[schenke]] <D:f|meiner lieben Mutter> <A:m|einen warmen Schal>.",
+    "zeit": "praesens",
+    "fa": "من به مادر عزیزم یک شال گرم هدیه می‌دهم.",
+    "en": "I am giving my dear mother a warm scarf as a present."
+   },
+   {
+    "satz": "<N:p|Meine Kollegen> [[haben]] <D|mir> <A:p|wunderschöne Blumen> [[geschenkt]].",
+    "zeit": "perfekt",
+    "fa": "همکارانم به من گل‌های بسیار زیبایی هدیه داده‌اند.",
+    "en": "My colleagues have given me beautiful flowers."
+   },
+   {
+    "satz": "<N|Er> [[schenkte]] <D:n|seinem Patenkind> <A:n|ein spannendes Buch>.",
+    "zeit": "praeteritum",
+    "fa": "او به فرزندخوانده‌ی تعمیدی‌اش یک کتاب هیجان‌انگیز هدیه داد.",
+    "en": "He gave his godchild an exciting book."
+   }
+  ],
+  "verb_schicken": [
+   {
+    "satz": "<N|Ich> [[schicke]] <D:p|meinen Großeltern> <A:f|eine bunte Postkarte>.",
+    "zeit": "praesens",
+    "fa": "من برای پدربزرگ و مادربزرگم یک کارت‌پستال رنگی می‌فرستم.",
+    "en": "I am sending my grandparents a colourful postcard."
+   },
+   {
+    "satz": "<N:f|Die Firma> [[hat]] <D|Ihnen> <A:m|einen neuen Vertrag> [[geschickt]].",
+    "zeit": "perfekt",
+    "fa": "شرکت یک قرارداد جدید برای شما فرستاده است.",
+    "en": "The company has sent you a new contract."
+   },
+   {
+    "satz": "<N|Du> [[schicktest]] <D:m|deinem besten Freund> <A:n|jedes lustige Foto>.",
+    "zeit": "praeteritum",
+    "fa": "تو هر عکس خنده‌داری را برای بهترین دوستت می‌فرستادی.",
+    "en": "You sent your best friend every funny photo."
+   }
+  ],
+  "verb_schreiben": [
+   {
+    "satz": "<N|Er> [[schreibt]] <D:p|seinen Kollegen> <A:f|eine kurze Notiz>.",
+    "zeit": "praesens",
+    "fa": "او برای همکارانش یک یادداشت کوتاه می‌نویسد.",
+    "en": "He writes his colleagues a short note."
+   },
+   {
+    "satz": "<N|Ich> [[habe]] <D:f|meiner alten Lehrerin> <A:m|einen langen Brief> [[geschrieben]].",
+    "zeit": "perfekt",
+    "fa": "من برای معلم قدیمی‌ام یک نامه‌ی طولانی نوشته‌ام.",
+    "en": "I have written my old teacher a long letter."
+   },
+   {
+    "satz": "<N:p|Die Schüler> [[schrieben]] <D:m|dem kranken Mitschüler> <A:p|nette Karten>.",
+    "zeit": "praeteritum",
+    "fa": "دانش‌آموزان برای همکلاسی بیمار کارت‌های قشنگی نوشتند.",
+    "en": "The pupils wrote nice cards to their sick classmate."
+   }
+  ],
+  "verb_senden": [
+   {
+    "satz": "<N|Wir> [[senden]] <D:p|allen Kunden> <A:m|einen kostenlosen Katalog>.",
+    "zeit": "praesens",
+    "fa": "ما برای همه‌ی مشتریان یک کاتالوگ رایگان می‌فرستیم.",
+    "en": "We send all customers a free catalogue."
+   },
+   {
+    "satz": "<N:m|Der Hotelmanager> [[hat]] <D|uns> <A:f|eine freundliche Nachricht> [[gesendet]].",
+    "zeit": "perfekt",
+    "fa": "مدیر هتل برای ما یک پیام دوستانه فرستاده است.",
+    "en": "The hotel manager has sent us a friendly message."
+   },
+   {
+    "satz": "<N|Ich> [[werde]] <D|Ihnen> <A:p|die fehlenden Unterlagen> heute senden.",
+    "zeit": "futur",
+    "fa": "من مدارک ناقص را امروز برایتان خواهم فرستاد.",
+    "en": "I will send you the missing documents today."
+   }
+  ],
+  "verb_stehlen": [
+   {
+    "satz": "<N:m|Ein frecher Dieb> [[stiehlt]] <D:f|der alten Frau> <A:f|die Handtasche>.",
+    "zeit": "praesens",
+    "fa": "یک دزد گستاخ کیف دستی زن پیر را می‌دزدد.",
+    "en": "A cheeky thief steals the old woman's handbag."
+   },
+   {
+    "satz": "<N|Jemand> [[hat]] <D|mir> <A:n|mein neues Handy> [[gestohlen]].",
+    "zeit": "perfekt",
+    "fa": "کسی گوشی جدیدم را از من دزدیده است.",
+    "en": "Someone has stolen my new mobile phone from me."
+   },
+   {
+    "satz": "<N:p|Die Diebe> [[stahlen]] <D:m|dem reichen Mann> <A:p|alle wertvollen Bilder>.",
+    "zeit": "praeteritum",
+    "fa": "دزدها همه‌ی تابلوهای باارزش مرد ثروتمند را دزدیدند.",
+    "en": "The thieves stole all the valuable paintings from the rich man."
+   }
+  ],
+  "verb_verkaufen": [
+   {
+    "satz": "<N|Ich> [[verkaufe]] <D|dir> <A:n|mein altes Fahrrad>.",
+    "zeit": "praesens",
+    "fa": "من دوچرخه‌ی قدیمی‌ام را به تو می‌فروشم.",
+    "en": "I am selling you my old bike."
+   },
+   {
+    "satz": "<N:m|Der Bauer> [[hat]] <D:p|den Touristen> <A:m|frischen Honig> [[verkauft]].",
+    "zeit": "perfekt",
+    "fa": "کشاورز به گردشگران عسل تازه فروخته است.",
+    "en": "The farmer has sold fresh honey to the tourists."
+   },
+   {
+    "satz": "<N|Sie> [[verkaufte]] <D:m|einem jungen Mann> <A:n|ihr kleines Auto>.",
+    "zeit": "praeteritum",
+    "fa": "او (زن) ماشین کوچکش را به یک مرد جوان فروخت.",
+    "en": "She sold her small car to a young man."
+   }
+  ],
+  "verb_vermieten": [
+   {
+    "satz": "<N|Wir> [[vermieten]] <D:m|dem neuen Studenten> <A:n|ein helles Zimmer>.",
+    "zeit": "praesens",
+    "fa": "ما یک اتاق روشن به دانشجوی جدید اجاره می‌دهیم.",
+    "en": "We are renting a bright room to the new student."
+   },
+   {
+    "satz": "<N:f|Die Vermieterin> [[hat]] <D:f|einer jungen Familie> <A:f|die große Wohnung> [[vermietet]].",
+    "zeit": "perfekt",
+    "fa": "صاحب‌خانه آپارتمان بزرگ را به یک خانواده‌ی جوان اجاره داده است.",
+    "en": "The landlady has rented the big flat to a young family."
+   },
+   {
+    "satz": "<N|Er> [[vermietete]] <D:p|ausländischen Touristen> <A:f|seine kleine Ferienwohnung>.",
+    "zeit": "praeteritum",
+    "fa": "او آپارتمان تعطیلات کوچکش را به گردشگران خارجی اجاره داد.",
+    "en": "He rented his small holiday flat to foreign tourists."
+   }
+  ],
+  "verb_verschreiben_3": [
+   {
+    "satz": "<N:f|Die Ärztin> [[verschreibt]] <D:m|dem kranken Jungen> <A:m|einen starken Hustensaft>.",
+    "zeit": "praesens",
+    "fa": "پزشک (زن) برای پسر بیمار یک شربت سرفه‌ی قوی تجویز می‌کند.",
+    "en": "The doctor prescribes a strong cough syrup for the sick boy."
+   },
+   {
+    "satz": "<N:m|Der Arzt> [[hat]] <D|mir> <A:p|neue Tabletten> [[verschrieben]].",
+    "zeit": "perfekt",
+    "fa": "پزشک برای من قرص‌های جدید تجویز کرده است.",
+    "en": "The doctor has prescribed me new tablets."
+   },
+   {
+    "satz": "<N:m|Unser Hausarzt> [[verschrieb]] <D:f|meiner Oma> <A:f|eine wirksame Salbe>.",
+    "zeit": "praeteritum",
+    "fa": "پزشک خانوادگی‌مان برای مادربزرگم یک پماد مؤثر تجویز کرد.",
+    "en": "Our family doctor prescribed an effective ointment for my grandma."
+   }
+  ],
+  "verb_vorstellen_3": [
+   {
+    "satz": "<N|Er> [[stellt]] <D|ihr> <A:p|seine besten Freunde> [[vor]].",
+    "zeit": "praesens",
+    "fa": "او بهترین دوستانش را به آن زن معرفی می‌کند.",
+    "en": "He introduces his best friends to her."
+   },
+   {
+    "satz": "<N:m|Der Chef> [[hat]] <D:p|den Kollegen> <A:f|die neue Mitarbeiterin> [[vorgestellt]].",
+    "zeit": "perfekt",
+    "fa": "رئیس کارمند جدید (زن) را به همکاران معرفی کرده است.",
+    "en": "The boss has introduced the new employee to the colleagues."
+   },
+   {
+    "satz": "<N|Ich> [[werde]] <D|euch> morgen <A:m|meinen neuen Freund> vorstellen.",
+    "zeit": "futur",
+    "fa": "من فردا دوست جدیدم را به شما معرفی خواهم کرد.",
+    "en": "I will introduce my new friend to you tomorrow."
+   }
+  ],
+  "verb_zeigen_2": [
+   {
+    "satz": "<N|Sie> [[zeigen]] <D:p|ihren Freunden> <A:f|die schöne Stadt>.",
+    "zeit": "praesens",
+    "fa": "آن‌ها شهر زیبا را به دوستانشان نشان می‌دهند.",
+    "en": "They show their friends the beautiful city."
+   },
+   {
+    "satz": "<N|Ich> [[habe]] <D:m|dem neuen Kollegen> <A:n|das ganze Büro> [[gezeigt]].",
+    "zeit": "perfekt",
+    "fa": "من کل دفتر را به همکار جدید نشان داده‌ام.",
+    "en": "I have shown the new colleague the whole office."
+   },
+   {
+    "satz": "<N:f|Die kleine Lena> [[zeigte]] <D:f|ihrer Mutter> <A:n|ihr buntes Bild>.",
+    "zeit": "praeteritum",
+    "fa": "لنای کوچک نقاشی رنگی‌اش را به مادرش نشان داد.",
+    "en": "Little Lena showed her mother her colourful picture."
+   }
+  ],
+  "verb_zurueckbringen": [
+   {
+    "satz": "<N|Ich> [[bringe]] <D|dir> morgen <A:n|das geliehene Buch> [[zurück]].",
+    "zeit": "praesens",
+    "fa": "من فردا کتاب قرضی را به تو پس می‌دهم.",
+    "en": "I will bring you back the borrowed book tomorrow."
+   },
+   {
+    "satz": "<N:m|Mein Nachbar> [[hat]] <D|mir> <A:m|den alten Rasenmäher> [[zurückgebracht]].",
+    "zeit": "perfekt",
+    "fa": "همسایه‌ام چمن‌زن قدیمی را به من برگردانده است.",
+    "en": "My neighbour has brought the old lawnmower back to me."
+   },
+   {
+    "satz": "<N|Wir> [[brachten]] <D:f|der Bibliothek> <A:p|alle ausgeliehenen Bücher> [[zurück]].",
+    "zeit": "praeteritum",
+    "fa": "ما همه‌ی کتاب‌های امانتی را به کتابخانه برگرداندیم.",
+    "en": "We brought all the borrowed books back to the library."
+   }
+  ],
+  "verb_antworten": [
+   {
+    "satz": "<N:f|Die neue Kollegin> [[antwortet]] <D:m|dem wütenden Kunden> sehr höflich.",
+    "zeit": "praesens",
+    "fa": "همکار جدید (زن) خیلی مؤدبانه به مشتری عصبانی جواب می‌دهد.",
+    "en": "The new colleague answers the angry customer very politely."
+   },
+   {
+    "satz": "<N|Du> [[hast]] <D:f|deiner Tante> noch nicht [[geantwortet]].",
+    "zeit": "perfekt",
+    "fa": "تو هنوز به خاله‌ات جواب نداده‌ای.",
+    "en": "You haven't answered your aunt yet."
+   },
+   {
+    "satz": "<N|Er> [[antwortete]] <D:m|jedem neugierigen Journalisten> geduldig.",
+    "zeit": "praeteritum",
+    "fa": "او با حوصله به هر خبرنگار کنجکاوی جواب داد.",
+    "en": "He patiently answered every curious journalist."
+   }
+  ],
+  "verb_bescheid_geben": [
+   {
+    "satz": "<N|Ich> [[gebe]] <D:f|meiner neuen Chefin> morgen Bescheid.",
+    "zeit": "praesens",
+    "fa": "من فردا به رئیس جدیدم (زن) خبر می‌دهم.",
+    "en": "I will let my new boss know tomorrow."
+   },
+   {
+    "satz": "<N|Ihr> [[habt]] <D:p|euren Eltern> rechtzeitig Bescheid [[gegeben]].",
+    "zeit": "perfekt",
+    "fa": "شما به موقع به پدر و مادرتان خبر داده‌اید.",
+    "en": "You let your parents know in time."
+   },
+   {
+    "satz": "<N:f|Die Schule> [[gab]] <D:p|allen Eltern> sofort Bescheid.",
+    "zeit": "praeteritum",
+    "fa": "مدرسه فوراً به همه‌ی والدین خبر داد.",
+    "en": "The school let all parents know immediately."
+   }
+  ],
+  "verb_danken": [
+   {
+    "satz": "<N|Wir> [[danken]] <D:p|unseren treuen Kunden> herzlich.",
+    "zeit": "praesens",
+    "fa": "ما صمیمانه از مشتریان وفادارمان تشکر می‌کنیم.",
+    "en": "We sincerely thank our loyal customers."
+   },
+   {
+    "satz": "<N:m|Der Patient> [[hat]] <D:f|der jungen Krankenschwester> [[gedankt]].",
+    "zeit": "perfekt",
+    "fa": "بیمار از پرستار جوان تشکر کرده است.",
+    "en": "The patient has thanked the young nurse."
+   },
+   {
+    "satz": "<N|Ich> [[dankte]] <D:m|dem netten Busfahrer> für seine Hilfe.",
+    "zeit": "praeteritum",
+    "fa": "من از راننده‌ی مهربان اتوبوس به خاطر کمکش تشکر کردم.",
+    "en": "I thanked the nice bus driver for his help."
+   }
+  ],
+  "verb_fehlen": [
+   {
+    "satz": "<N|Du> [[fehlst]] <D:f|deiner kleinen Schwester> sehr.",
+    "zeit": "praesens",
+    "fa": "خواهر کوچکت خیلی دلش برایت تنگ شده است.",
+    "en": "Your little sister misses you a lot."
+   },
+   {
+    "satz": "<N:p|Die alten Freunde> [[haben]] <D|mir> im Ausland sehr [[gefehlt]].",
+    "zeit": "perfekt",
+    "fa": "در خارج از کشور دلم خیلی برای دوستان قدیمی تنگ شده بود.",
+    "en": "I really missed my old friends abroad."
+   },
+   {
+    "satz": "<N:n|Das nötige Geld> [[fehlte]] <D:m|dem jungen Künstler>.",
+    "zeit": "praeteritum",
+    "fa": "هنرمند جوان پول لازم را نداشت.",
+    "en": "The young artist lacked the necessary money."
+   }
+  ],
+  "verb_gefallen": [
+   {
+    "satz": "<N:m|Der neue Film> [[gefällt]] <D:f|meiner jüngeren Schwester> sehr.",
+    "zeit": "praesens",
+    "fa": "خواهر کوچک‌ترم از فیلم جدید خیلی خوشش می‌آید.",
+    "en": "My younger sister likes the new film very much."
+   },
+   {
+    "satz": "<N:n|Das kleine Hotel> [[hat]] <D:p|unseren Gästen> gut [[gefallen]].",
+    "zeit": "perfekt",
+    "fa": "مهمان‌هایمان از هتل کوچک خوششان آمده است.",
+    "en": "Our guests liked the small hotel."
+   },
+   {
+    "satz": "<N:p|Diese bunten Farben> [[gefielen]] <D|ihm> nicht.",
+    "zeit": "praeteritum",
+    "fa": "او از این رنگ‌های شاد خوشش نیامد.",
+    "en": "He didn't like these bright colours."
+   }
+  ],
+  "verb_gehoeren": [
+   {
+    "satz": "<N:f|Die blaue Jacke> [[gehört]] <D:m|meinem kleinen Bruder>.",
+    "zeit": "praesens",
+    "fa": "کاپشن آبی مال برادر کوچکم است.",
+    "en": "The blue jacket belongs to my little brother."
+   },
+   {
+    "satz": "<N:n|Dieses alte Haus> [[gehörte]] früher <D:f|einer reichen Familie>.",
+    "zeit": "praeteritum",
+    "fa": "این خانه‌ی قدیمی قبلاً مال یک خانواده‌ی ثروتمند بود.",
+    "en": "This old house used to belong to a rich family."
+   },
+   {
+    "satz": "<N:p|Die Bücher> [[werden]] bald <D|dir> gehören.",
+    "zeit": "futur",
+    "fa": "کتاب‌ها به‌زودی مال تو خواهند بود.",
+    "en": "The books will soon belong to you."
+   }
+  ],
+  "verb_glauben_2": [
+   {
+    "satz": "<N|Ich> [[glaube]] <D:m|dem jungen Zeugen> <A:n|kein Wort>.",
+    "zeit": "praesens",
+    "fa": "من یک کلمه از حرف‌های شاهد جوان را باور نمی‌کنم.",
+    "en": "I don't believe a word the young witness says."
+   },
+   {
+    "satz": "<N:p|Die Polizisten> [[haben]] <D:f|der nervösen Frau> nicht [[geglaubt]].",
+    "zeit": "perfekt",
+    "fa": "پلیس‌ها حرف زن عصبی را باور نکرده‌اند.",
+    "en": "The police officers didn't believe the nervous woman."
+   },
+   {
+    "satz": "<N|Er> [[glaubte]] <D:p|seinen Eltern> immer.",
+    "zeit": "praeteritum",
+    "fa": "او همیشه حرف پدر و مادرش را باور می‌کرد.",
+    "en": "He always believed his parents."
+   }
+  ],
+  "verb_gratulieren": [
+   {
+    "satz": "<N|Wir> [[gratulieren]] <D:m|unserem lieben Opa> zum Geburtstag.",
+    "zeit": "praesens",
+    "fa": "ما تولد پدربزرگ عزیزمان را تبریک می‌گوییم.",
+    "en": "We congratulate our dear grandpa on his birthday."
+   },
+   {
+    "satz": "<N:p|Alle Kollegen> [[haben]] <D:f|der neuen Abteilungsleiterin> [[gratuliert]].",
+    "zeit": "perfekt",
+    "fa": "همه‌ی همکاران به مدیر جدید بخش (زن) تبریک گفته‌اند.",
+    "en": "All colleagues have congratulated the new head of department."
+   },
+   {
+    "satz": "<N|Ich> [[gratulierte]] <D:n|dem glücklichen Brautpaar> herzlich.",
+    "zeit": "praeteritum",
+    "fa": "من صمیمانه به عروس و داماد خوشبخت تبریک گفتم.",
+    "en": "I warmly congratulated the happy bride and groom."
+   }
+  ],
+  "verb_helfen": [
+   {
+    "satz": "<N:m|Der junge Mann> [[hilft]] <D:f|der alten Nachbarin> beim Einkaufen.",
+    "zeit": "praesens",
+    "fa": "مرد جوان در خرید به همسایه‌ی پیر (زن) کمک می‌کند.",
+    "en": "The young man helps the old neighbour with the shopping."
+   },
+   {
+    "satz": "<N|Ihr> [[habt]] <D|uns> sehr [[geholfen]].",
+    "zeit": "perfekt",
+    "fa": "شما خیلی به ما کمک کرده‌اید.",
+    "en": "You have helped us a lot."
+   },
+   {
+    "satz": "<N:f|Meine Schwester> [[half]] <D:p|den kleinen Kindern> bei den Hausaufgaben.",
+    "zeit": "praeteritum",
+    "fa": "خواهرم در تکالیف به بچه‌های کوچک کمک کرد.",
+    "en": "My sister helped the little children with their homework."
+   }
+  ],
+  "verb_leidtun": [
+   {
+    "satz": "<N:m|Der arme Hund> [[tut]] <D:f|meiner kleinen Tochter> [[leid]].",
+    "zeit": "praesens",
+    "fa": "دختر کوچکم دلش برای سگ بیچاره می‌سوزد.",
+    "en": "My little daughter feels sorry for the poor dog."
+   },
+   {
+    "satz": "<N:n|Das verletzte Kätzchen> [[hat]] <D|uns> sehr [[leidgetan]].",
+    "zeit": "perfekt",
+    "fa": "دلمان خیلی برای بچه‌گربه‌ی زخمی سوخت.",
+    "en": "We felt very sorry for the injured kitten."
+   },
+   {
+    "satz": "<N:p|Die müden Flüchtlinge> [[taten]] <D:m|dem jungen Polizisten> [[leid]].",
+    "zeit": "praeteritum",
+    "fa": "دل پلیس جوان برای پناهجویان خسته سوخت.",
+    "en": "The young police officer felt sorry for the tired refugees."
+   }
+  ],
+  "verb_passen": [
+   {
+    "satz": "<N:f|Die neue Hose> [[passt]] <D:m|meinem großen Sohn> nicht.",
+    "zeit": "praesens",
+    "fa": "شلوار جدید اندازه‌ی پسر بزرگم نیست.",
+    "en": "The new trousers don't fit my big son."
+   },
+   {
+    "satz": "<N:m|Der Termin> [[hat]] <D|mir> leider nicht [[gepasst]].",
+    "zeit": "perfekt",
+    "fa": "متأسفانه آن وقت ملاقات برایم مناسب نبود.",
+    "en": "Unfortunately the appointment didn't suit me."
+   },
+   {
+    "satz": "<N:p|Diese engen Schuhe> [[passten]] <D:f|der jungen Frau> nicht mehr.",
+    "zeit": "praeteritum",
+    "fa": "این کفش‌های تنگ دیگر اندازه‌ی زن جوان نبودند.",
+    "en": "These tight shoes didn't fit the young woman any more."
+   }
+  ],
+  "verb_schaden": [
+   {
+    "satz": "<N:n|Das ständige Rauchen> [[schadet]] <D:f|der menschlichen Gesundheit>.",
+    "zeit": "praesens",
+    "fa": "سیگار کشیدن مداوم به سلامت انسان آسیب می‌زند.",
+    "en": "Constant smoking harms human health."
+   },
+   {
+    "satz": "<N:m|Der lange Regen> [[hat]] <D:f|der jungen Ernte> [[geschadet]].",
+    "zeit": "perfekt",
+    "fa": "باران طولانی به محصول تازه آسیب زده است.",
+    "en": "The long rain has damaged the young crop."
+   },
+   {
+    "satz": "<N:p|Solche Fehler> [[schadeten]] <D:m|seinem guten Ruf>.",
+    "zeit": "praeteritum",
+    "fa": "چنین اشتباه‌هایی به آبروی خوبش آسیب زدند.",
+    "en": "Such mistakes damaged his good reputation."
+   }
+  ],
+  "verb_schmecken_2": [
+   {
+    "satz": "<N:f|Die warme Suppe> [[schmeckt]] <D:p|den hungrigen Kindern>.",
+    "zeit": "praesens",
+    "fa": "سوپ گرم به مذاق بچه‌های گرسنه خوش می‌آید.",
+    "en": "The hungry children like the warm soup."
+   },
+   {
+    "satz": "<N:m|Der frische Fisch> [[hat]] <D|mir> sehr gut [[geschmeckt]].",
+    "zeit": "perfekt",
+    "fa": "ماهی تازه خیلی به من مزه داد.",
+    "en": "I really enjoyed the fresh fish."
+   },
+   {
+    "satz": "<N:n|Dieses scharfe Essen> [[schmeckte]] <D:m|meinem deutschen Freund> nicht.",
+    "zeit": "praeteritum",
+    "fa": "این غذای تند به مذاق دوست آلمانی‌ام خوش نیامد.",
+    "en": "My German friend didn't like this spicy food."
+   }
+  ],
+  "verb_vertrauen": [
+   {
+    "satz": "<N|Ich> [[vertraue]] <D:m|meinem besten Freund>.",
+    "zeit": "praesens",
+    "fa": "من به بهترین دوستم اعتماد دارم.",
+    "en": "I trust my best friend."
+   },
+   {
+    "satz": "<N:p|Die Kinder> [[haben]] <D:f|der neuen Erzieherin> sofort [[vertraut]].",
+    "zeit": "perfekt",
+    "fa": "بچه‌ها فوراً به مربی جدید (زن) اعتماد کرده‌اند.",
+    "en": "The children trusted the new nursery teacher straight away."
+   },
+   {
+    "satz": "<N|Wir> [[werden]] <D:p|solchen Leuten> nie wieder vertrauen.",
+    "zeit": "futur",
+    "fa": "ما دیگر هرگز به چنین آدم‌هایی اعتماد نخواهیم کرد.",
+    "en": "We will never trust such people again."
+   }
+  ],
+  "verb_wehtun": [
+   {
+    "satz": "<N:m|Der rechte Fuß> [[tut]] <D:m|dem alten Läufer> [[weh]].",
+    "zeit": "praesens",
+    "fa": "پای راست دونده‌ی پیر درد می‌کند.",
+    "en": "The old runner's right foot hurts."
+   },
+   {
+    "satz": "<N:p|Deine harten Worte> [[haben]] <D|mir> sehr [[wehgetan]].",
+    "zeit": "perfekt",
+    "fa": "حرف‌های تند تو خیلی مرا آزرده است.",
+    "en": "Your harsh words have hurt me a lot."
+   },
+   {
+    "satz": "<N:m|Der schwere Rucksack> [[tat]] <D:n|dem kleinen Mädchen> [[weh]].",
+    "zeit": "praeteritum",
+    "fa": "کوله‌پشتی سنگین دختر کوچک را اذیت کرد (درد آورد).",
+    "en": "The heavy backpack hurt the little girl."
+   }
+  ],
+  "verb_zuhoeren": [
+   {
+    "satz": "<N:p|Die Studenten> [[hören]] <D:m|dem berühmten Professor> aufmerksam [[zu]].",
+    "zeit": "praesens",
+    "fa": "دانشجوها با دقت به استاد مشهور گوش می‌دهند.",
+    "en": "The students listen attentively to the famous professor."
+   },
+   {
+    "satz": "<N|Du> [[hast]] <D|mir> überhaupt nicht [[zugehört]].",
+    "zeit": "perfekt",
+    "fa": "تو اصلاً به من گوش نداده‌ای.",
+    "en": "You haven't listened to me at all."
+   },
+   {
+    "satz": "<N:n|Das ganze Publikum> [[hörte]] <D:f|der jungen Sängerin> still [[zu]].",
+    "zeit": "praeteritum",
+    "fa": "همه‌ی تماشاگران در سکوت به خواننده‌ی جوان گوش دادند.",
+    "en": "The whole audience listened quietly to the young singer."
+   }
+  ],
+  "verb_zustimmen": [
+   {
+    "satz": "<N|Ich> [[stimme]] <D:m|deinem klugen Vorschlag> [[zu]].",
+    "zeit": "praesens",
+    "fa": "من با پیشنهاد هوشمندانه‌ی تو موافقم.",
+    "en": "I agree with your clever suggestion."
+   },
+   {
+    "satz": "<N:p|Alle Teilnehmer> [[haben]] <D:f|der neuen Regel> [[zugestimmt]].",
+    "zeit": "perfekt",
+    "fa": "همه‌ی شرکت‌کنندگان با قانون جدید موافقت کرده‌اند.",
+    "en": "All participants have agreed to the new rule."
+   },
+   {
+    "satz": "<N:m|Der Direktor> [[stimmte]] <D:p|den Lehrern> sofort [[zu]].",
+    "zeit": "praeteritum",
+    "fa": "مدیر فوراً با معلم‌ها موافقت کرد.",
+    "en": "The headmaster agreed with the teachers immediately."
+   }
+  ],
+  "verb_anbieten": [
+   {
+    "satz": "<N|Wir> [[bieten]] <D|Ihnen> <A:f|eine interessante Stelle> [[an]].",
+    "zeit": "praesens",
+    "fa": "ما یک شغل جالب به شما پیشنهاد می‌کنیم.",
+    "en": "We are offering you an interesting job."
+   },
+   {
+    "satz": "<N:f|Die Gastgeberin> [[hat]] <D:p|den Gästen> <A:m|einen kalten Saft> [[angeboten]].",
+    "zeit": "perfekt",
+    "fa": "میزبان (زن) به مهمان‌ها یک آب‌میوه‌ی خنک تعارف کرده است.",
+    "en": "The hostess has offered the guests a cold juice."
+   },
+   {
+    "satz": "<N|Er> [[bot]] <D:f|der alten Dame> <A:m|seinen Sitzplatz> [[an]].",
+    "zeit": "praeteritum",
+    "fa": "او جایش را به خانم مسن تعارف کرد.",
+    "en": "He offered his seat to the old lady."
+   }
+  ],
+  "verb_auffallen": [
+   {
+    "satz": "<N:m|Ein seltsamer Mann> [[fällt]] <D:f|der aufmerksamen Polizistin> [[auf]].",
+    "zeit": "praesens",
+    "fa": "یک مرد عجیب توجه پلیس هوشیار (زن) را جلب می‌کند.",
+    "en": "A strange man catches the attention of the observant policewoman."
+   },
+   {
+    "satz": "<N:m|Der kleine Fehler> [[ist]] <D|mir> sofort [[aufgefallen]].",
+    "zeit": "perfekt",
+    "fa": "اشتباه کوچک فوراً به چشمم خورد.",
+    "en": "I noticed the small mistake immediately."
+   },
+   {
+    "satz": "<N:n|Das rote Auto> [[fiel]] <D:p|allen Nachbarn> [[auf]].",
+    "zeit": "praeteritum",
+    "fa": "ماشین قرمز توجه همه‌ی همسایه‌ها را جلب کرد.",
+    "en": "All the neighbours noticed the red car."
+   }
+  ],
+  "verb_beschreiben_2": [
+   {
+    "satz": "<N|Ich> [[beschreibe]] <D|dir> <A:m|den kürzesten Weg> zum Bahnhof.",
+    "zeit": "praesens",
+    "fa": "من کوتاه‌ترین راه تا ایستگاه قطار را برایت شرح می‌دهم.",
+    "en": "I will describe the shortest way to the station to you."
+   },
+   {
+    "satz": "<N:f|Die Zeugin> [[hat]] <D:m|dem Polizisten> <A:m|den jungen Täter> genau [[beschrieben]].",
+    "zeit": "perfekt",
+    "fa": "شاهد (زن) ظاهر مجرم جوان را دقیق برای پلیس توصیف کرده است.",
+    "en": "The witness has described the young offender precisely to the police officer."
+   },
+   {
+    "satz": "<N|Er> [[beschrieb]] <D:p|seinen Freunden> <A:n|das neue Haus>.",
+    "zeit": "praeteritum",
+    "fa": "او خانه‌ی جدید را برای دوستانش توصیف کرد.",
+    "en": "He described the new house to his friends."
+   }
+  ],
+  "verb_bestaetigen": [
+   {
+    "satz": "<N:n|Das Hotel> [[bestätigt]] <D:p|seinen Gästen> <A:f|jede Reservierung>.",
+    "zeit": "praesens",
+    "fa": "هتل هر رزروی را برای مهمان‌هایش تأیید می‌کند.",
+    "en": "The hotel confirms every reservation to its guests."
+   },
+   {
+    "satz": "<N|Ich> [[habe]] <D:m|meinem neuen Kunden> <A:m|den genauen Termin> [[bestätigt]].",
+    "zeit": "perfekt",
+    "fa": "من وقت دقیق ملاقات را برای مشتری جدیدم تأیید کرده‌ام.",
+    "en": "I have confirmed the exact appointment to my new client."
+   },
+   {
+    "satz": "<N:f|Die Bank> [[bestätigte]] <D|uns> <A:f|die schnelle Überweisung>.",
+    "zeit": "praeteritum",
+    "fa": "بانک انتقال سریع پول را برای ما تأیید کرد.",
+    "en": "The bank confirmed the fast transfer to us."
+   }
+  ],
+  "verb_bieten": [
+   {
+    "satz": "<N:f|Die neue Firma> [[bietet]] <D:p|ihren Mitarbeitern> <A:n|ein gutes Gehalt>.",
+    "zeit": "praesens",
+    "fa": "شرکت جدید به کارمندانش حقوق خوبی می‌دهد.",
+    "en": "The new company offers its employees a good salary."
+   },
+   {
+    "satz": "<N:n|Das kleine Hotel> [[hat]] <D|uns> <A:m|einen tollen Service> [[geboten]].",
+    "zeit": "perfekt",
+    "fa": "هتل کوچک خدمات فوق‌العاده‌ای به ما ارائه داده است.",
+    "en": "The small hotel has offered us great service."
+   },
+   {
+    "satz": "<N:f|Die Stadt> [[bot]] <D:p|jungen Familien> <A:p|günstige Wohnungen>.",
+    "zeit": "praeteritum",
+    "fa": "شهر به خانواده‌های جوان آپارتمان‌های ارزان ارائه کرد.",
+    "en": "The city offered young families affordable flats."
+   }
+  ],
+  "verb_borgen": [
+   {
+    "satz": "<N|Ich> [[borge]] <D:m|meinem jüngeren Bruder> <A:n|mein altes Auto>.",
+    "zeit": "praesens",
+    "fa": "من ماشین قدیمی‌ام را به برادر کوچک‌ترم قرض می‌دهم.",
+    "en": "I am lending my old car to my younger brother."
+   },
+   {
+    "satz": "<N|Du> [[hast]] <D|mir> <A:m|deinen warmen Mantel> [[geborgt]].",
+    "zeit": "perfekt",
+    "fa": "تو پالتوی گرمت را به من قرض داده‌ای.",
+    "en": "You have lent me your warm coat."
+   },
+   {
+    "satz": "<N:f|Unsere Nachbarin> [[borgte]] <D|uns> <A:f|eine große Leiter>.",
+    "zeit": "praeteritum",
+    "fa": "همسایه‌مان (زن) یک نردبان بزرگ به ما قرض داد.",
+    "en": "Our neighbour lent us a big ladder."
+   }
+  ],
+  "verb_bringen": [
+   {
+    "satz": "<N:m|Der freundliche Kellner> [[bringt]] <D:m|dem durstigen Gast> <A:m|einen kalten Kaffee>.",
+    "zeit": "praesens",
+    "fa": "پیشخدمت مهربان برای مهمان تشنه یک قهوه‌ی سرد می‌آورد.",
+    "en": "The friendly waiter brings the thirsty guest a cold coffee."
+   },
+   {
+    "satz": "<N|Wer> [[hat]] <D:p|den Kindern> <A:p|diese Süßigkeiten> [[gebracht]]?",
+    "zeit": "perfekt",
+    "fa": "چه کسی این شیرینی‌ها را برای بچه‌ها آورده است؟",
+    "en": "Who has brought the children these sweets?"
+   },
+   {
+    "satz": "<N|Ihr> [[brachtet]] <D:f|eurer kranken Oma> <A:p|frische Blumen>.",
+    "zeit": "praeteritum",
+    "fa": "شما برای مادربزرگ بیمارتان گل‌های تازه آوردید.",
+    "en": "You brought your sick grandma fresh flowers."
+   }
+  ],
+  "verb_entziehen": [
+   {
+    "satz": "<N:f|Die Polizei> [[entzieht]] <D:m|dem betrunkenen Fahrer> <A:m|den Führerschein>.",
+    "zeit": "praesens",
+    "fa": "پلیس گواهینامه‌ی راننده‌ی مست را باطل می‌کند.",
+    "en": "The police revoke the drunk driver's licence."
+   },
+   {
+    "satz": "<N:n|Das Gericht> [[hat]] <D:f|der kriminellen Firma> <A:f|die Lizenz> [[entzogen]].",
+    "zeit": "perfekt",
+    "fa": "دادگاه مجوز شرکت خلافکار را لغو کرده است.",
+    "en": "The court has withdrawn the licence from the criminal company."
+   },
+   {
+    "satz": "<N:f|Die Bank> [[entzog]] <D|ihm> <A:f|die alte Kreditkarte>.",
+    "zeit": "praeteritum",
+    "fa": "بانک کارت اعتباری قدیمی را از او پس گرفت.",
+    "en": "The bank withdrew the old credit card from him."
+   }
+  ],
+  "verb_erlauben": [
+   {
+    "satz": "<N|Ich> [[erlaube]] <D:p|meinen Kindern> <A:m|einen kurzen Ausflug>.",
+    "zeit": "praesens",
+    "fa": "من به بچه‌هایم اجازه‌ی یک گردش کوتاه را می‌دهم.",
+    "en": "I allow my children a short trip."
+   },
+   {
+    "satz": "<N:m|Der Lehrer> [[hat]] <D:p|den Schülern> <A:f|eine kleine Pause> [[erlaubt]].",
+    "zeit": "perfekt",
+    "fa": "معلم به دانش‌آموزان اجازه‌ی یک استراحت کوتاه داده است.",
+    "en": "The teacher has allowed the pupils a short break."
+   },
+   {
+    "satz": "<N:p|Meine strengen Eltern> [[erlaubten]] <D|mir> <A|das> nicht.",
+    "zeit": "praeteritum",
+    "fa": "پدر و مادر سختگیرم این اجازه را به من ندادند.",
+    "en": "My strict parents didn't allow me that."
+   }
+  ],
+  "verb_erleichtern": [
+   {
+    "satz": "<N:f|Die neue Software> [[erleichtert]] <D:p|den Mitarbeitern> <A:f|die tägliche Arbeit>.",
+    "zeit": "praesens",
+    "fa": "نرم‌افزار جدید کار روزانه را برای کارمندان آسان‌تر می‌کند.",
+    "en": "The new software makes daily work easier for the employees."
+   },
+   {
+    "satz": "<N:f|Deine freundliche Hilfe> [[hat]] <D|mir> <A:m|den schweren Anfang> [[erleichtert]].",
+    "zeit": "perfekt",
+    "fa": "کمک دوستانه‌ی تو شروع سخت را برایم آسان‌تر کرده است.",
+    "en": "Your kind help has made the difficult start easier for me."
+   },
+   {
+    "satz": "<N:f|Die gute Planung> [[erleichterte]] <D:p|allen Teilnehmern> <A:f|die lange Reise>.",
+    "zeit": "praeteritum",
+    "fa": "برنامه‌ریزی خوب سفر طولانی را برای همه‌ی شرکت‌کنندگان آسان‌تر کرد.",
+    "en": "Good planning made the long journey easier for all participants."
+   }
+  ],
+  "verb_ermoeglichen": [
+   {
+    "satz": "<N:n|Ein großzügiges Stipendium> [[ermöglicht]] <D:f|der armen Studentin> <A:n|das Studium>.",
+    "zeit": "praesens",
+    "fa": "یک بورس سخاوتمندانه تحصیل را برای دانشجوی فقیر (زن) ممکن می‌کند.",
+    "en": "A generous scholarship makes studying possible for the poor student."
+   },
+   {
+    "satz": "<N:p|Meine Eltern> [[haben]] <D|mir> <A:f|diese tolle Reise> [[ermöglicht]].",
+    "zeit": "perfekt",
+    "fa": "پدر و مادرم این سفر عالی را برایم ممکن کرده‌اند.",
+    "en": "My parents have made this great trip possible for me."
+   },
+   {
+    "satz": "<N:f|Die neue Technik> [[ermöglichte]] <D:p|den Ärzten> <A:f|eine schnellere Diagnose>.",
+    "zeit": "praeteritum",
+    "fa": "فناوری جدید تشخیص سریع‌تر را برای پزشکان ممکن کرد.",
+    "en": "The new technology made a faster diagnosis possible for the doctors."
+   }
+  ],
+  "verb_gestatten": [
+   {
+    "satz": "<N:m|Der Direktor> [[gestattet]] <D:p|den Besuchern> <A:m|einen kurzen Rundgang>.",
+    "zeit": "praesens",
+    "fa": "مدیر به بازدیدکنندگان اجازه‌ی یک گشت کوتاه را می‌دهد.",
+    "en": "The director permits the visitors a short tour."
+   },
+   {
+    "satz": "<N|Sie> [[haben]] <D|mir> <A:f|eine kleine Frage> [[gestattet]].",
+    "zeit": "perfekt",
+    "fa": "شما (رسمی) به من اجازه‌ی یک سؤال کوچک داده‌اید.",
+    "en": "You have permitted me a small question."
+   },
+   {
+    "satz": "<N:f|Die Regel> [[gestattete]] <D:p|jungen Leuten> <A:m|keinen Zutritt>.",
+    "zeit": "praeteritum",
+    "fa": "قانون به جوان‌ها اجازه‌ی ورود نمی‌داد.",
+    "en": "The rule permitted young people no entry."
+   }
+  ],
+  "verb_leihen": [
+   {
+    "satz": "<N|Ich> [[leihe]] <D|dir> <A:m|meinen neuen Regenschirm>.",
+    "zeit": "praesens",
+    "fa": "من چتر جدیدم را به تو قرض می‌دهم.",
+    "en": "I am lending you my new umbrella."
+   },
+   {
+    "satz": "<N:f|Die Bibliothek> [[hat]] <D:m|dem Studenten> <A:p|alle wichtigen Bücher> [[geliehen]].",
+    "zeit": "perfekt",
+    "fa": "کتابخانه همه‌ی کتاب‌های مهم را به دانشجو امانت داده است.",
+    "en": "The library has lent the student all the important books."
+   },
+   {
+    "satz": "<N:m|Mein Onkel> [[lieh]] <D:p|meinen Eltern> <A:n|sein großes Zelt>.",
+    "zeit": "praeteritum",
+    "fa": "عمویم چادر بزرگش را به پدر و مادرم قرض داد.",
+    "en": "My uncle lent my parents his big tent."
+   }
+  ],
+  "verb_liefern": [
+   {
+    "satz": "<N|Wir> [[liefern]] <D|Ihnen> <A:f|die bestellte Ware> morgen.",
+    "zeit": "praesens",
+    "fa": "ما فردا کالای سفارش‌داده‌شده را به شما تحویل می‌دهیم.",
+    "en": "We will deliver the ordered goods to you tomorrow."
+   },
+   {
+    "satz": "<N:f|Die Firma> [[hat]] <D:n|unserem kleinen Restaurant> <A:n|frisches Gemüse> [[geliefert]].",
+    "zeit": "perfekt",
+    "fa": "شرکت به رستوران کوچک ما سبزیجات تازه تحویل داده است.",
+    "en": "The company has delivered fresh vegetables to our small restaurant."
+   },
+   {
+    "satz": "<N:m|Der Bäcker> [[lieferte]] <D:p|allen Hotels> <A:p|frische Brötchen>.",
+    "zeit": "praeteritum",
+    "fa": "نانوا به همه‌ی هتل‌ها نان تازه تحویل داد.",
+    "en": "The baker delivered fresh rolls to all the hotels."
+   }
+  ],
+  "verb_mitteilen": [
+   {
+    "satz": "<N|Wir> [[teilen]] <D:p|unseren Kunden> <A:f|die neue Adresse> [[mit]].",
+    "zeit": "praesens",
+    "fa": "ما آدرس جدید را به مشتریانمان اطلاع می‌دهیم.",
+    "en": "We inform our customers of the new address."
+   },
+   {
+    "satz": "<N:m|Der Arzt> [[hat]] <D:m|dem Patienten> <A:n|das gute Ergebnis> [[mitgeteilt]].",
+    "zeit": "perfekt",
+    "fa": "پزشک نتیجه‌ی خوب را به بیمار اطلاع داده است.",
+    "en": "The doctor has told the patient the good result."
+   },
+   {
+    "satz": "<N|Sie> [[teilte]] <D|uns> <A:f|ihre schwierige Entscheidung> [[mit]].",
+    "zeit": "praeteritum",
+    "fa": "او (زن) تصمیم سختش را به ما اطلاع داد.",
+    "en": "She told us her difficult decision."
+   }
+  ],
+  "verb_nennen_2": [
+   {
+    "satz": "<N:f|Die Lehrerin> [[nennt]] <D:p|den Schülern> <A:m|den genauen Termin>.",
+    "zeit": "praesens",
+    "fa": "معلم تاریخ دقیق را به دانش‌آموزان می‌گوید.",
+    "en": "The teacher tells the pupils the exact date."
+   },
+   {
+    "satz": "<N|Er> [[hat]] <D|mir> <A:p|seine wahren Gründe> nicht [[genannt]].",
+    "zeit": "perfekt",
+    "fa": "او دلایل واقعی‌اش را به من نگفته است.",
+    "en": "He hasn't told me his real reasons."
+   },
+   {
+    "satz": "<N:m|Der Kellner> [[nannte]] <D:p|den Gästen> <A:n|jedes vegetarische Gericht>.",
+    "zeit": "praeteritum",
+    "fa": "پیشخدمت هر غذای گیاهی را برای مهمان‌ها نام برد.",
+    "en": "The waiter named every vegetarian dish for the guests."
+   }
+  ],
+  "verb_praesentieren_2": [
+   {
+    "satz": "<N|Ich> [[präsentiere]] <D|Ihnen> heute <A:f|unsere neue Kollektion>.",
+    "zeit": "praesens",
+    "fa": "من امروز مجموعه‌ی جدیدمان را به شما معرفی می‌کنم.",
+    "en": "Today I am presenting our new collection to you."
+   },
+   {
+    "satz": "<N:f|Die Studentin> [[hat]] <D:f|der strengen Kommission> <A:n|ihr großes Projekt> [[präsentiert]].",
+    "zeit": "perfekt",
+    "fa": "دانشجو (زن) پروژه‌ی بزرگش را به کمیسیون سختگیر ارائه داده است.",
+    "en": "The student has presented her big project to the strict committee."
+   },
+   {
+    "satz": "<N:m|Der junge Designer> [[präsentierte]] <D:n|dem Publikum> <A:p|seine modernen Entwürfe>.",
+    "zeit": "praeteritum",
+    "fa": "طراح جوان طرح‌های مدرنش را به تماشاگران ارائه کرد.",
+    "en": "The young designer presented his modern designs to the audience."
+   }
+  ],
+  "verb_schulden": [
+   {
+    "satz": "<N|Du> [[schuldest]] <D|mir> noch <A:n|das restliche Geld>.",
+    "zeit": "praesens",
+    "fa": "تو هنوز بقیه‌ی پول را به من بدهکاری.",
+    "en": "You still owe me the rest of the money."
+   },
+   {
+    "satz": "<N:m|Der Mieter> [[hat]] <D:m|seinem Vermieter> <A:f|eine ganze Monatsmiete> [[geschuldet]].",
+    "zeit": "perfekt",
+    "fa": "مستأجر یک ماه کامل اجاره به صاحب‌خانه‌اش بدهکار بوده است.",
+    "en": "The tenant has owed his landlord a whole month’s rent."
+   },
+   {
+    "satz": "<N|Ich> [[schuldete]] <D:m|meinem besten Freund> <A:m|einen großen Gefallen>.",
+    "zeit": "praeteritum",
+    "fa": "من به بهترین دوستم یک لطف بزرگ بدهکار بودم.",
+    "en": "I owed my best friend a big favour."
+   }
+  ],
+  "verb_servieren": [
+   {
+    "satz": "<N:m|Der Kellner> [[serviert]] <D:p|den Gästen> <A:f|eine heiße Suppe>.",
+    "zeit": "praesens",
+    "fa": "پیشخدمت برای مهمان‌ها یک سوپ داغ سرو می‌کند.",
+    "en": "The waiter serves the guests a hot soup."
+   },
+   {
+    "satz": "<N|Wir> [[haben]] <D:m|unserem Besuch> <A:m|einen leckeren Kuchen> [[serviert]].",
+    "zeit": "perfekt",
+    "fa": "ما برای مهمان‌هایمان یک کیک خوشمزه سرو کرده‌ایم.",
+    "en": "We have served our visitors a delicious cake."
+   },
+   {
+    "satz": "<N:f|Die Stewardess> [[servierte]] <D:p|allen Passagieren> <A:n|ein kleines Frühstück>.",
+    "zeit": "praeteritum",
+    "fa": "مهماندار برای همه‌ی مسافران یک صبحانه‌ی کوچک سرو کرد.",
+    "en": "The flight attendant served all passengers a small breakfast."
+   }
+  ],
+  "verb_spenden": [
+   {
+    "satz": "<N:f|Die reiche Familie> [[spendet]] <D:n|dem örtlichen Krankenhaus> <A:n|ein neues Röntgengerät>.",
+    "zeit": "praesens",
+    "fa": "خانواده‌ی ثروتمند یک دستگاه رادیولوژی جدید به بیمارستان محلی اهدا می‌کند.",
+    "en": "The rich family donates a new X-ray machine to the local hospital."
+   },
+   {
+    "satz": "<N|Sie> [[hat]] <D:m|einem guten Verein> <A:p|ihre alten Kleider> [[gespendet]].",
+    "zeit": "perfekt",
+    "fa": "او (زن) لباس‌های قدیمی‌اش را به یک انجمن خوب اهدا کرده است.",
+    "en": "She has donated her old clothes to a good charity."
+   },
+   {
+    "satz": "<N:p|Die Nachbarn> [[spendeten]] <D:p|den armen Familien> <A:p|warme Decken>.",
+    "zeit": "praeteritum",
+    "fa": "همسایه‌ها به خانواده‌های فقیر پتوهای گرم اهدا کردند.",
+    "en": "The neighbours donated warm blankets to the poor families."
+   }
+  ],
+  "verb_verbieten": [
+   {
+    "satz": "<N:m|Der strenge Vater> [[verbietet]] <D:f|seiner Tochter> <A:n|das späte Ausgehen>.",
+    "zeit": "praesens",
+    "fa": "پدر سختگیر بیرون رفتن دیروقت را برای دخترش ممنوع می‌کند.",
+    "en": "The strict father forbids his daughter to go out late."
+   },
+   {
+    "satz": "<N:m|Der Arzt> [[hat]] <D|mir> <A:m|den süßen Kaffee> [[verboten]].",
+    "zeit": "perfekt",
+    "fa": "پزشک قهوه‌ی شیرین را برایم ممنوع کرده است.",
+    "en": "The doctor has forbidden me sweet coffee."
+   },
+   {
+    "satz": "<N:f|Die Schule> [[verbot]] <D:p|allen Schülern> <A:n|das Rauchen>.",
+    "zeit": "praeteritum",
+    "fa": "مدرسه سیگار کشیدن را برای همه‌ی دانش‌آموزان ممنوع کرد.",
+    "en": "The school forbade all pupils to smoke."
+   }
+  ],
+  "verb_verdanken": [
+   {
+    "satz": "<N:m|Der Verletzte> [[verdankt]] <D:m|dem schnellen Notarzt> <A:n|sein Leben>.",
+    "zeit": "praesens",
+    "fa": "مجروح زندگی‌اش را مدیون پزشک اورژانس سریع است.",
+    "en": "The injured man owes his life to the quick emergency doctor."
+   },
+   {
+    "satz": "<N|Ich> [[verdankte]] <D:p|meinen Eltern> <A:f|eine gute Ausbildung>.",
+    "zeit": "praeteritum",
+    "fa": "من آموزش خوبم را مدیون پدر و مادرم بودم.",
+    "en": "I owed a good education to my parents."
+   },
+   {
+    "satz": "<N:f|Die Firma> [[verdankt]] <D:m|ihrem neuen Chef> <A:m|den großen Erfolg>.",
+    "zeit": "praesens",
+    "fa": "شرکت موفقیت بزرگش را مدیون رئیس جدیدش است.",
+    "en": "The company owes its great success to its new boss."
+   }
+  ],
+  "verb_verheimlichen": [
+   {
+    "satz": "<N|Er> [[verheimlicht]] <D:f|seiner Frau> <A:m|den neuen Kredit>.",
+    "zeit": "praesens",
+    "fa": "او وام جدید را از همسرش پنهان می‌کند.",
+    "en": "He keeps the new loan secret from his wife."
+   },
+   {
+    "satz": "<N|Sie> [[hat]] <D|mir> <A:m|diesen schlimmen Vorfall> [[verheimlicht]].",
+    "zeit": "perfekt",
+    "fa": "او (زن) این اتفاق بد را از من پنهان کرده است.",
+    "en": "She has kept this bad incident secret from me."
+   },
+   {
+    "satz": "<N:p|Die Kinder> [[verheimlichten]] <D:p|ihren Eltern> <A:f|die schlechte Note>.",
+    "zeit": "praeteritum",
+    "fa": "بچه‌ها نمره‌ی بد را از پدر و مادرشان پنهان کردند.",
+    "en": "The children kept the bad mark secret from their parents."
+   }
+  ],
+  "verb_vermitteln_4": [
+   {
+    "satz": "<N:m|Der gute Lehrer> [[vermittelt]] <D:p|seinen Schülern> <A:f|die Freude> am Lernen.",
+    "zeit": "praesens",
+    "fa": "معلم خوب شوق یادگیری را به دانش‌آموزانش منتقل می‌کند.",
+    "en": "The good teacher conveys the joy of learning to his pupils."
+   },
+   {
+    "satz": "<N:f|Die Reise> [[hat]] <D|uns> <A:n|ein neues Lebensgefühl> [[vermittelt]].",
+    "zeit": "perfekt",
+    "fa": "سفر حس تازه‌ای از زندگی به ما داده است.",
+    "en": "The trip has given us a new feeling for life."
+   },
+   {
+    "satz": "<N|Du> [[vermitteltest]] <D|mir> <A:n|das Gefühl>, willkommen zu sein.",
+    "zeit": "praeteritum",
+    "fa": "تو این حس را به من دادی که خوش‌آمده‌ام.",
+    "en": "You gave me the feeling of being welcome."
+   }
+  ],
+  "verb_verraten": [
+   {
+    "satz": "<N|Ich> [[verrate]] <D|dir> <A:n|ein kleines Geheimnis>.",
+    "zeit": "praesens",
+    "fa": "من یک راز کوچک را به تو می‌گویم.",
+    "en": "I will tell you a little secret."
+   },
+   {
+    "satz": "<N:m|Der Zeuge> [[hat]] <D:f|der Polizei> <A:m|den wahren Namen> [[verraten]].",
+    "zeit": "perfekt",
+    "fa": "شاهد نام واقعی را به پلیس لو داده است.",
+    "en": "The witness has revealed the real name to the police."
+   },
+   {
+    "satz": "<N|Wir> [[werden]] <D:p|den Kindern> <A:f|die große Überraschung> nicht verraten.",
+    "zeit": "futur",
+    "fa": "ما سورپرایز بزرگ را به بچه‌ها لو نخواهیم داد.",
+    "en": "We won't give away the big surprise to the children."
+   }
+  ],
+  "verb_verschweigen": [
+   {
+    "satz": "<N|Ich> [[verschweige]] <D:m|meinem Freund> <A|nichts>.",
+    "zeit": "praesens",
+    "fa": "من هیچ چیزی را از دوستم پنهان نمی‌کنم.",
+    "en": "I keep nothing from my friend."
+   },
+   {
+    "satz": "<N:m|Der Arzt> [[hat]] <D:m|dem alten Patienten> <A:f|die ganze Wahrheit> [[verschwiegen]].",
+    "zeit": "perfekt",
+    "fa": "پزشک تمام حقیقت را از بیمار پیر پنهان کرده است.",
+    "en": "The doctor has concealed the whole truth from the old patient."
+   },
+   {
+    "satz": "<N|Sie> [[verschwiegen]] <D:p|ihren Kollegen> <A:n|das wichtige Detail>.",
+    "zeit": "praeteritum",
+    "fa": "آن‌ها جزئیات مهم را به همکارانشان نگفتند.",
+    "en": "They concealed the important detail from their colleagues."
+   }
+  ],
+  "verb_versprechen_2": [
+   {
+    "satz": "<N|Ich> [[verspreche]] <D|Ihnen> <A:f|eine schnelle Antwort>.",
+    "zeit": "praesens",
+    "fa": "من به شما یک جواب سریع قول می‌دهم.",
+    "en": "I promise you a quick answer."
+   },
+   {
+    "satz": "<N:m|Der Politiker> [[hat]] <D:p|den Wählern> <A:p|niedrige Steuern> [[versprochen]].",
+    "zeit": "perfekt",
+    "fa": "سیاستمدار به رأی‌دهندگان وعده‌ی مالیات کم داده است.",
+    "en": "The politician has promised the voters low taxes."
+   },
+   {
+    "satz": "<N:f|Die Mutter> [[versprach]] <D:m|ihrem kleinen Sohn> <A:n|ein neues Spielzeug>.",
+    "zeit": "praeteritum",
+    "fa": "مادر به پسر کوچکش قول یک اسباب‌بازی جدید داد.",
+    "en": "The mother promised her little son a new toy."
+   }
+  ],
+  "verb_verzeihen": [
+   {
+    "satz": "<N|Ich> [[verzeihe]] <D:m|meinem Mann> <A|alles>.",
+    "zeit": "praesens",
+    "fa": "من همه چیز را به شوهرم می‌بخشم.",
+    "en": "I forgive my husband everything."
+   },
+   {
+    "satz": "<N:f|Die Lehrerin> [[hat]] <D:m|dem frechen Schüler> <A:m|den dummen Fehler> [[verziehen]].",
+    "zeit": "perfekt",
+    "fa": "معلم (زن) اشتباه احمقانه‌ی دانش‌آموز گستاخ را بخشیده است.",
+    "en": "The teacher has forgiven the cheeky pupil for the silly mistake."
+   },
+   {
+    "satz": "<N|Er> [[verzieh]] <D:f|seiner besten Freundin> <A:f|die kleine Lüge>.",
+    "zeit": "praeteritum",
+    "fa": "او دروغ کوچک بهترین دوستش (زن) را بخشید.",
+    "en": "He forgave his best friend the little lie."
+   }
+  ],
+  "verb_vorlesen": [
+   {
+    "satz": "<N:f|Die Oma> [[liest]] <D:p|ihren Enkeln> <A:f|eine lustige Geschichte> [[vor]].",
+    "zeit": "praesens",
+    "fa": "مادربزرگ یک داستان خنده‌دار برای نوه‌هایش بلند می‌خواند.",
+    "en": "Grandma reads a funny story aloud to her grandchildren."
+   },
+   {
+    "satz": "<N|Ich> [[habe]] <D:n|meinem kleinen Kind> <A:n|das ganze Buch> [[vorgelesen]].",
+    "zeit": "perfekt",
+    "fa": "من کل کتاب را برای بچه‌ی کوچکم بلند خوانده‌ام.",
+    "en": "I have read the whole book aloud to my little child."
+   },
+   {
+    "satz": "<N:m|Der Lehrer> [[las]] <D:f|der ganzen Klasse> <A:m|einen kurzen Text> [[vor]].",
+    "zeit": "praeteritum",
+    "fa": "معلم یک متن کوتاه را برای کل کلاس بلند خواند.",
+    "en": "The teacher read a short text aloud to the whole class."
+   }
+  ],
+  "verb_vorschlagen": [
+   {
+    "satz": "<N|Ich> [[schlage]] <D|Ihnen> <A:m|einen fairen Kompromiss> [[vor]].",
+    "zeit": "praesens",
+    "fa": "من یک سازش منصفانه به شما پیشنهاد می‌کنم.",
+    "en": "I suggest a fair compromise to you."
+   },
+   {
+    "satz": "<N:f|Die Chefin> [[hat]] <D:p|ihren Mitarbeitern> <A:f|eine neue Lösung> [[vorgeschlagen]].",
+    "zeit": "perfekt",
+    "fa": "رئیس (زن) یک راه‌حل جدید به کارمندانش پیشنهاد کرده است.",
+    "en": "The boss has suggested a new solution to her employees."
+   },
+   {
+    "satz": "<N|Wir> [[schlugen]] <D:p|unseren Freunden> <A:n|ein ruhiges Restaurant> [[vor]].",
+    "zeit": "praeteritum",
+    "fa": "ما یک رستوران آرام به دوستانمان پیشنهاد کردیم.",
+    "en": "We suggested a quiet restaurant to our friends."
+   }
+  ],
+  "verb_wegnehmen_2": [
+   {
+    "satz": "<N:m|Max> [[nimmt]] <D:f|seiner kleinen Schwester> <A:n|das Spielzeug> [[weg]].",
+    "zeit": "praesens",
+    "fa": "ماکس اسباب‌بازی را از خواهر کوچکش می‌گیرد.",
+    "en": "Max takes the toy away from his little sister."
+   },
+   {
+    "satz": "<N:m|Der Lehrer> [[hat]] <D:m|dem Schüler> <A:n|das neue Handy> [[weggenommen]].",
+    "zeit": "perfekt",
+    "fa": "معلم گوشی جدید را از دانش‌آموز گرفته است.",
+    "en": "The teacher has taken the new mobile phone away from the pupil."
+   },
+   {
+    "satz": "<N:p|Die großen Jungen> [[nahmen]] <D:p|den Kleinen> <A:m|den Ball> [[weg]].",
+    "zeit": "praeteritum",
+    "fa": "پسرهای بزرگ توپ را از کوچک‌ترها گرفتند.",
+    "en": "The big boys took the ball away from the little ones."
+   }
+  ],
+  "verb_wiedergeben": [
+   {
+    "satz": "<N|Er> [[gibt]] <D|mir> <A:m|meinen alten Stift> [[wieder]].",
+    "zeit": "praesens",
+    "fa": "او خودکار قدیمی‌ام را به من پس می‌دهد.",
+    "en": "He gives me back my old pen."
+   },
+   {
+    "satz": "<N:f|Die Nachbarin> [[hat]] <D|uns> <A:m|den geliehenen Schlüssel> [[wiedergegeben]].",
+    "zeit": "perfekt",
+    "fa": "همسایه (زن) کلید قرضی را به ما پس داده است.",
+    "en": "The neighbour has given us back the borrowed key."
+   },
+   {
+    "satz": "<N|Ich> [[gab]] <D:m|dem Besitzer> <A:f|die verlorene Brieftasche> [[wieder]].",
+    "zeit": "praeteritum",
+    "fa": "من کیف پول گم‌شده را به صاحبش پس دادم.",
+    "en": "I gave the lost wallet back to its owner."
+   }
+  ],
+  "verb_wuenschen_3": [
+   {
+    "satz": "<N|Ich> [[wünsche]] <D|Ihnen> <A:f|gute Besserung>.",
+    "zeit": "praesens",
+    "fa": "برایتان آرزوی بهبودی می‌کنم.",
+    "en": "I wish you a speedy recovery."
+   },
+   {
+    "satz": "<N:p|Alle Freunde> [[haben]] <D:n|dem jungen Paar> <A:n|großes Glück> [[gewünscht]].",
+    "zeit": "perfekt",
+    "fa": "همه‌ی دوستان برای زوج جوان آرزوی خوشبختی زیاد کرده‌اند.",
+    "en": "All the friends have wished the young couple great happiness."
+   },
+   {
+    "satz": "<N|Wir> [[wünschten]] <D:p|unseren Gästen> <A:f|eine gute Reise>.",
+    "zeit": "praeteritum",
+    "fa": "ما برای مهمان‌هایمان آرزوی سفر خوبی کردیم.",
+    "en": "We wished our guests a good journey."
+   }
+  ],
+  "verb_zuordnen": [
+   {
+    "satz": "<N:p|Die Schüler> [[ordnen]] <D:m|jedem kurzen Text> <A:f|eine passende Überschrift> [[zu]].",
+    "zeit": "praesens",
+    "fa": "دانش‌آموزان به هر متن کوتاه یک تیتر مناسب نسبت می‌دهند.",
+    "en": "The pupils match a suitable heading to each short text."
+   },
+   {
+    "satz": "<N|Ich> [[habe]] <D:n|jedem Bild> <A:n|das richtige Wort> [[zugeordnet]].",
+    "zeit": "perfekt",
+    "fa": "من به هر تصویر کلمه‌ی درست را نسبت داده‌ام.",
+    "en": "I have matched the right word to each picture."
+   },
+   {
+    "satz": "<N:f|Die Sekretärin> [[ordnete]] <D:n|dem neuen Projekt> <A:p|alle wichtigen Dokumente> [[zu]].",
+    "zeit": "praeteritum",
+    "fa": "منشی همه‌ی مدارک مهم را به پروژه‌ی جدید اختصاص داد.",
+    "en": "The secretary assigned all important documents to the new project."
+   }
+  ],
+  "verb_folgen": [
+   {
+    "satz": "<N:m|Der Detektiv> [[folgt]] <D:m|dem verdächtigen Mann> unauffällig.",
+    "zeit": "praesens",
+    "fa": "کارآگاه بی‌سروصدا مرد مشکوک را تعقیب می‌کند.",
+    "en": "The detective follows the suspicious man inconspicuously."
+   },
+   {
+    "satz": "<N:p|Die Touristen> [[sind]] <D:m|dem erfahrenen Führer> [[gefolgt]].",
+    "zeit": "perfekt",
+    "fa": "گردشگران به دنبال راهنمای باتجربه رفته‌اند.",
+    "en": "The tourists have followed the experienced guide."
+   },
+   {
+    "satz": "<N:m|Der kleine Hund> [[folgte]] <D:p|den Kindern> nach Hause.",
+    "zeit": "praeteritum",
+    "fa": "سگ کوچک دنبال بچه‌ها تا خانه رفت.",
+    "en": "The little dog followed the children home."
+   }
+  ],
+  "verb_passieren_2": [
+   {
+    "satz": "<N|Was> [[passiert]] <D:p|den armen Tieren> im Winter?",
+    "zeit": "praesens",
+    "fa": "در زمستان چه بر سر حیوانات بیچاره می‌آید؟",
+    "en": "What happens to the poor animals in winter?"
+   },
+   {
+    "satz": "<N|Was> [[ist]] <D:m|deinem kleinen Bruder> [[passiert]]?",
+    "zeit": "perfekt",
+    "fa": "چه اتفاقی برای برادر کوچکت افتاده است؟",
+    "en": "What has happened to your little brother?"
+   },
+   {
+    "satz": "<N:m|Ein schwerer Unfall> [[passierte]] <D:m|meinem Nachbarn> gestern.",
+    "zeit": "praeteritum",
+    "fa": "دیروز یک تصادف سخت برای همسایه‌ام اتفاق افتاد.",
+    "en": "A serious accident happened to my neighbour yesterday."
+   }
+  ],
+  "verb_raten": [
+   {
+    "satz": "<N:f|Die Ärztin> [[rät]] <D:m|meinem kranken Vater>, mehr zu schlafen.",
+    "zeit": "praesens",
+    "fa": "پزشک (زن) به پدر بیمارم توصیه می‌کند بیشتر بخوابد.",
+    "en": "The doctor advises my sick father to sleep more."
+   },
+   {
+    "satz": "<N|Ich> [[habe]] <D|dir> [[geraten]], früher loszufahren.",
+    "zeit": "perfekt",
+    "fa": "من به تو توصیه کرده‌ام زودتر راه بیفتی.",
+    "en": "I advised you to set off earlier."
+   },
+   {
+    "satz": "<N:m|Der erfahrene Anwalt> [[riet]] <D:p|seinen Mandanten> zur Vorsicht.",
+    "zeit": "praeteritum",
+    "fa": "وکیل باتجربه به موکلانش توصیه به احتیاط کرد.",
+    "en": "The experienced lawyer advised his clients to be careful."
+   }
+  ],
+  "verb_befehlen": [
+   {
+    "satz": "<N:m|Der Offizier> [[befiehlt]] <D:p|den jungen Soldaten>, still zu sein.",
+    "zeit": "praesens",
+    "fa": "افسر به سربازان جوان دستور می‌دهد ساکت باشند.",
+    "en": "The officer orders the young soldiers to be quiet."
+   },
+   {
+    "satz": "<N:m|Der König> [[befahl]] <D:m|seinem treuen Diener>, das Tor zu öffnen.",
+    "zeit": "praeteritum",
+    "fa": "پادشاه به خدمتکار وفادارش دستور داد دروازه را باز کند.",
+    "en": "The king ordered his loyal servant to open the gate."
+   },
+   {
+    "satz": "<N|Wer> [[hat]] <D|euch> <A|das> [[befohlen]]?",
+    "zeit": "perfekt",
+    "fa": "چه کسی این را به شما دستور داده است؟",
+    "en": "Who ordered you to do that?"
+   }
+  ],
+  "verb_vergeben": [
+   {
+    "satz": "<N|Ich> [[vergebe]] <D:m|meinem alten Freund>.",
+    "zeit": "praesens",
+    "fa": "من دوست قدیمی‌ام را می‌بخشم.",
+    "en": "I forgive my old friend."
+   },
+   {
+    "satz": "<N:f|Die Mutter> [[hat]] <D:m|ihrem Sohn> <A:m|den schlimmen Fehler> [[vergeben]].",
+    "zeit": "perfekt",
+    "fa": "مادر اشتباه بد پسرش را بخشیده است.",
+    "en": "The mother has forgiven her son the bad mistake."
+   },
+   {
+    "satz": "<N|Er> [[wird]] <D|ihr> <A|das> nie vergeben.",
+    "zeit": "futur",
+    "fa": "او هرگز این را به آن زن نخواهد بخشید.",
+    "en": "He will never forgive her for that."
+   }
+  ],
+  "verb_widersprechen": [
+   {
+    "satz": "<N:m|Der Chef> [[widerspricht]] <D:m|seinem jungen Mitarbeiter>.",
+    "zeit": "praesens",
+    "fa": "رئیس با کارمند جوانش مخالفت می‌کند.",
+    "en": "The boss contradicts his young employee."
+   },
+   {
+    "satz": "<N|Du> [[hast]] <D:f|deiner Lehrerin> schon wieder [[widersprochen]].",
+    "zeit": "perfekt",
+    "fa": "تو باز هم با معلمت (زن) مخالفت کرده‌ای.",
+    "en": "You have contradicted your teacher again."
+   },
+   {
+    "satz": "<N:p|Die Experten> [[widersprachen]] <D:f|der neuen Theorie>.",
+    "zeit": "praeteritum",
+    "fa": "کارشناسان با نظریه‌ی جدید مخالفت کردند.",
+    "en": "The experts contradicted the new theory."
+   }
+  ],
+  "verb_zusehen": [
+   {
+    "satz": "<N:p|Die Kinder> [[sehen]] <D:m|dem alten Maler> bei der Arbeit [[zu]].",
+    "zeit": "praesens",
+    "fa": "بچه‌ها کار کردن نقاش پیر را تماشا می‌کنند.",
+    "en": "The children watch the old painter at work."
+   },
+   {
+    "satz": "<N|Ich> [[habe]] <D:p|den Fußballspielern> lange [[zugesehen]].",
+    "zeit": "perfekt",
+    "fa": "من مدت زیادی بازیکنان فوتبال را تماشا کرده‌ام.",
+    "en": "I watched the football players for a long time."
+   },
+   {
+    "satz": "<N:f|Die Katze> [[sah]] <D:m|dem kleinen Vogel> neugierig [[zu]].",
+    "zeit": "praeteritum",
+    "fa": "گربه با کنجکاوی پرنده‌ی کوچک را تماشا کرد.",
+    "en": "The cat watched the little bird curiously."
+   }
+  ],
+  "verb_aehneln": [
+   {
+    "satz": "<N|Ich> [[ähnle]] <D:m|meinem älteren Bruder> sehr.",
+    "zeit": "praesens",
+    "fa": "من خیلی شبیه برادر بزرگ‌ترم هستم.",
+    "en": "I look very much like my older brother."
+   },
+   {
+    "satz": "<N:n|Das neue Gebäude> [[ähnelte]] <D:n|einem alten Schloss>.",
+    "zeit": "praeteritum",
+    "fa": "ساختمان جدید شبیه یک قصر قدیمی بود.",
+    "en": "The new building resembled an old castle."
+   },
+   {
+    "satz": "<N:f|Die kleine Tochter> [[ähnelt]] <D:f|ihrer schönen Mutter>.",
+    "zeit": "praesens",
+    "fa": "دختر کوچک شبیه مادر زیبایش است.",
+    "en": "The little daughter resembles her beautiful mother."
+   }
+  ],
+  "verb_begegnen": [
+   {
+    "satz": "<N|Ich> [[bin]] <D:m|einem alten Freund> [[begegnet]].",
+    "zeit": "perfekt",
+    "fa": "من به یک دوست قدیمی برخوردم.",
+    "en": "I ran into an old friend."
+   },
+   {
+    "satz": "<N:p|Die Wanderer> [[begegnen]] <D:m|einem großen Bären>.",
+    "zeit": "praesens",
+    "fa": "کوهنوردان به یک خرس بزرگ برمی‌خورند.",
+    "en": "The hikers come across a big bear."
+   },
+   {
+    "satz": "<N|Wir> [[begegneten]] <D:f|der netten Nachbarin> im Supermarkt.",
+    "zeit": "praeteritum",
+    "fa": "ما در سوپرمارکت به همسایه‌ی مهربان (زن) برخوردیم.",
+    "en": "We ran into the nice neighbour in the supermarket."
+   }
+  ],
+  "verb_beistehen": [
+   {
+    "satz": "<N|Ich> [[stehe]] <D|dir> in dieser schweren Zeit [[bei]].",
+    "zeit": "praesens",
+    "fa": "من در این دوران سخت کنارت هستم.",
+    "en": "I will stand by you in this difficult time."
+   },
+   {
+    "satz": "<N:p|Seine Freunde> [[haben]] <D:m|dem traurigen Witwer> [[beigestanden]].",
+    "zeit": "perfekt",
+    "fa": "دوستانش در کنار مرد بیوه‌ی غمگین بوده‌اند.",
+    "en": "His friends have stood by the sad widower."
+   },
+   {
+    "satz": "<N:f|Die Familie> [[stand]] <D:f|der kranken Großmutter> immer [[bei]].",
+    "zeit": "praeteritum",
+    "fa": "خانواده همیشه در کنار مادربزرگ بیمار بود.",
+    "en": "The family always stood by the sick grandmother."
+   }
+  ],
+  "verb_beitreten": [
+   {
+    "satz": "<N|Ich> [[trete]] <D:m|dem örtlichen Sportverein> [[bei]].",
+    "zeit": "praesens",
+    "fa": "من عضو باشگاه ورزشی محلی می‌شوم.",
+    "en": "I am joining the local sports club."
+   },
+   {
+    "satz": "<N:f|Meine Schwester> [[ist]] <D:f|einer politischen Partei> [[beigetreten]].",
+    "zeit": "perfekt",
+    "fa": "خواهرم عضو یک حزب سیاسی شده است.",
+    "en": "My sister has joined a political party."
+   },
+   {
+    "satz": "<N:p|Die neuen Studenten> [[traten]] <D:m|dem Chor> [[bei]].",
+    "zeit": "praeteritum",
+    "fa": "دانشجویان جدید عضو گروه کر شدند.",
+    "en": "The new students joined the choir."
+   }
+  ],
+  "verb_drohen": [
+   {
+    "satz": "<N|Er> [[droht]] <D:m|seinem lauten Nachbarn> mit einer Anzeige.",
+    "zeit": "praesens",
+    "fa": "او همسایه‌ی پرسروصدایش را به شکایت تهدید می‌کند.",
+    "en": "He threatens his noisy neighbour with a complaint to the police."
+   },
+   {
+    "satz": "<N:m|Der Chef> [[hat]] <D:m|dem faulen Mitarbeiter> mit der Kündigung [[gedroht]].",
+    "zeit": "perfekt",
+    "fa": "رئیس کارمند تنبل را به اخراج تهدید کرده است.",
+    "en": "The boss has threatened the lazy employee with dismissal."
+   },
+   {
+    "satz": "<N:m|Ein gefährlicher Sturm> [[drohte]] <D:f|der kleinen Stadt>.",
+    "zeit": "praeteritum",
+    "fa": "یک توفان خطرناک شهر کوچک را تهدید می‌کرد.",
+    "en": "A dangerous storm threatened the small town."
+   }
+  ],
+  "verb_entgegenkommen": [
+   {
+    "satz": "<N|Ich> [[komme]] <D|dir> beim Preis [[entgegen]].",
+    "zeit": "praesens",
+    "fa": "من در قیمت با تو کنار می‌آیم.",
+    "en": "I will meet you halfway on the price."
+   },
+   {
+    "satz": "<N:f|Die Firma> [[ist]] <D:p|ihren Kunden> sehr [[entgegengekommen]].",
+    "zeit": "perfekt",
+    "fa": "شرکت خیلی با مشتریانش راه آمده است.",
+    "en": "The company has been very accommodating to its customers."
+   },
+   {
+    "satz": "<N:m|Ein fremder Mann> [[kam]] <D:f|der jungen Frau> auf der Straße [[entgegen]].",
+    "zeit": "praeteritum",
+    "fa": "یک مرد غریبه در خیابان به سمت زن جوان آمد.",
+    "en": "A strange man came towards the young woman in the street."
+   }
+  ],
+  "verb_naehern": [
+   {
+    "satz": "<N:f|Die hungrige Katze> [[nähert]] sich <D:m|dem kleinen Vogel>.",
+    "zeit": "praesens",
+    "fa": "گربه‌ی گرسنه به پرنده‌ی کوچک نزدیک می‌شود.",
+    "en": "The hungry cat approaches the little bird."
+   },
+   {
+    "satz": "<N:n|Das Schiff> [[hat]] sich langsam <D:f|der fremden Küste> [[genähert]].",
+    "zeit": "perfekt",
+    "fa": "کشتی آرام‌آرام به ساحل ناآشنا نزدیک شده است.",
+    "en": "The ship has slowly approached the unfamiliar coast."
+   },
+   {
+    "satz": "<N|Wir> [[näherten]] uns <D:n|dem alten Schloss>.",
+    "zeit": "praeteritum",
+    "fa": "ما به قصر قدیمی نزدیک شدیم.",
+    "en": "We approached the old castle."
+   }
+  ],
+  "verb_einfallen": [
+   {
+    "satz": "<N:m|Dein Name> [[fällt]] <D|mir> nicht [[ein]].",
+    "zeit": "praesens",
+    "fa": "اسمت یادم نمی‌آید.",
+    "en": "I can't think of your name."
+   },
+   {
+    "satz": "<N:f|Die richtige Antwort> [[ist]] <D:m|dem jungen Schüler> nicht [[eingefallen]].",
+    "zeit": "perfekt",
+    "fa": "جواب درست به ذهن دانش‌آموز جوان نرسیده است.",
+    "en": "The young pupil couldn't think of the right answer."
+   },
+   {
+    "satz": "<N:f|Eine gute Idee> [[fiel]] <D:p|den Studenten> plötzlich [[ein]].",
+    "zeit": "praeteritum",
+    "fa": "ناگهان یک فکر خوب به ذهن دانشجوها رسید.",
+    "en": "Suddenly the students had a good idea."
+   }
+  ],
+  "verb_gehorchen": [
+   {
+    "satz": "<N:m|Der Soldat> [[gehorcht]] <D:m|dem strengen General>.",
+    "zeit": "praesens",
+    "fa": "سرباز از ژنرال سختگیر اطاعت می‌کند.",
+    "en": "The soldier obeys the strict general."
+   },
+   {
+    "satz": "<N:p|Die Hunde> [[haben]] <D:m|ihrem neuen Besitzer> sofort [[gehorcht]].",
+    "zeit": "perfekt",
+    "fa": "سگ‌ها فوراً از صاحب جدیدشان اطاعت کرده‌اند.",
+    "en": "The dogs obeyed their new owner straight away."
+   },
+   {
+    "satz": "<N:n|Das kleine Kind> [[gehorchte]] <D:p|seinen Eltern> nicht.",
+    "zeit": "praeteritum",
+    "fa": "بچه‌ی کوچک از پدر و مادرش اطاعت نکرد.",
+    "en": "The little child didn't obey his parents."
+   }
+  ],
+  "verb_genuegen": [
+   {
+    "satz": "<N:n|Ein kleines Zimmer> [[genügt]] <D:m|dem jungen Studenten>.",
+    "zeit": "praesens",
+    "fa": "یک اتاق کوچک برای دانشجوی جوان کافی است.",
+    "en": "A small room is enough for the young student."
+   },
+   {
+    "satz": "<N:f|Diese kurze Erklärung> [[hat]] <D|mir> [[genügt]].",
+    "zeit": "perfekt",
+    "fa": "این توضیح کوتاه برایم کافی بود.",
+    "en": "This short explanation was enough for me."
+   },
+   {
+    "satz": "<N:n|Das wenige Geld> [[genügte]] <D:f|der großen Familie> nicht.",
+    "zeit": "praeteritum",
+    "fa": "آن پول کم برای خانواده‌ی بزرگ کافی نبود.",
+    "en": "The little money wasn't enough for the big family."
+   }
+  ],
+  "verb_guttun": [
+   {
+    "satz": "<N:m|Ein langer Spaziergang> [[tut]] <D:p|den müden Mitarbeitern> [[gut]].",
+    "zeit": "praesens",
+    "fa": "یک پیاده‌روی طولانی برای کارمندان خسته خوب است.",
+    "en": "A long walk does the tired employees good."
+   },
+   {
+    "satz": "<N:m|Der Urlaub> [[hat]] <D|mir> sehr [[gutgetan]].",
+    "zeit": "perfekt",
+    "fa": "تعطیلات خیلی حالم را خوب کرده است.",
+    "en": "The holiday has done me a lot of good."
+   },
+   {
+    "satz": "<N:f|Die frische Luft> [[tat]] <D:m|dem kranken Mann> [[gut]].",
+    "zeit": "praeteritum",
+    "fa": "هوای تازه برای مرد بیمار خوب بود.",
+    "en": "The fresh air did the sick man good."
+   }
+  ],
+  "verb_nuetzen": [
+   {
+    "satz": "<N:m|Der gute Tipp> [[nützt]] <D:p|allen neuen Studenten>.",
+    "zeit": "praesens",
+    "fa": "این نکته‌ی خوب به درد همه‌ی دانشجویان جدید می‌خورد.",
+    "en": "The good tip is useful to all new students."
+   },
+   {
+    "satz": "<N:p|Deine Ratschläge> [[haben]] <D|mir> sehr [[genützt]].",
+    "zeit": "perfekt",
+    "fa": "توصیه‌هایت خیلی به دردم خورده‌اند.",
+    "en": "Your advice has been very useful to me."
+   },
+   {
+    "satz": "<N:n|Das neue Wörterbuch> [[nützte]] <D:f|der jungen Übersetzerin> viel.",
+    "zeit": "praeteritum",
+    "fa": "فرهنگ لغت جدید خیلی به درد مترجم جوان (زن) خورد.",
+    "en": "The new dictionary was very useful to the young translator."
+   }
+  ],
+  "verb_ausweichen": [
+   {
+    "satz": "<N:m|Der Fahrer> [[weicht]] <D:n|dem großen Hindernis> [[aus]].",
+    "zeit": "praesens",
+    "fa": "راننده از مانع بزرگ جاخالی می‌دهد.",
+    "en": "The driver swerves around the big obstacle."
+   },
+   {
+    "satz": "<N|Er> [[ist]] <D:f|meiner direkten Frage> [[ausgewichen]].",
+    "zeit": "perfekt",
+    "fa": "او از سؤال مستقیم من طفره رفته است.",
+    "en": "He has dodged my direct question."
+   },
+   {
+    "satz": "<N:f|Die Radfahrerin> [[wich]] <D:m|dem kleinen Hund> [[aus]].",
+    "zeit": "praeteritum",
+    "fa": "دوچرخه‌سوار (زن) از سگ کوچک جاخالی داد.",
+    "en": "The cyclist swerved to avoid the little dog."
+   }
+  ],
+  "verb_dienen_2": [
+   {
+    "satz": "<N:f|Diese Maßnahme> [[dient]] <D:m|dem Umweltschutz>.",
+    "zeit": "praesens",
+    "fa": "این اقدام در خدمت حفاظت از محیط زیست است.",
+    "en": "This measure serves environmental protection."
+   },
+   {
+    "satz": "<N:n|Das neue Gesetz> [[hat]] <D:f|der ganzen Gesellschaft> [[gedient]].",
+    "zeit": "perfekt",
+    "fa": "قانون جدید به کل جامعه خدمت کرده است.",
+    "en": "The new law has served the whole of society."
+   },
+   {
+    "satz": "<N:p|Die kleinen Spenden> [[dienten]] <D:m|einem guten Zweck>.",
+    "zeit": "praeteritum",
+    "fa": "کمک‌های کوچک در راه یک هدف خوب به کار رفتند.",
+    "en": "The small donations served a good cause."
+   }
+  ],
+  "verb_gelingen": [
+   {
+    "satz": "<N:m|Der Kuchen> [[ist]] <D|mir> gut [[gelungen]].",
+    "zeit": "perfekt",
+    "fa": "کیک خوب از آب درآمد.",
+    "en": "My cake turned out well."
+   },
+   {
+    "satz": "<N:n|Das schwierige Experiment> [[gelingt]] <D:p|den jungen Forschern>.",
+    "zeit": "praesens",
+    "fa": "آزمایش سخت برای پژوهشگران جوان با موفقیت انجام می‌شود.",
+    "en": "The young researchers succeed in the difficult experiment."
+   },
+   {
+    "satz": "<N:f|Die Flucht> [[gelang]] <D:p|den mutigen Gefangenen>.",
+    "zeit": "praeteritum",
+    "fa": "زندانیان شجاع موفق به فرار شدند.",
+    "en": "The brave prisoners managed to escape."
+   }
+  ],
+  "verb_misslingen": [
+   {
+    "satz": "<N:m|Der Versuch> [[ist]] <D|mir> leider [[misslungen]].",
+    "zeit": "perfekt",
+    "fa": "متأسفانه تلاشم ناموفق بود.",
+    "en": "Unfortunately my attempt failed."
+   },
+   {
+    "satz": "<N:f|Die neue Frisur> [[misslingt]] <D:m|dem jungen Friseur>.",
+    "zeit": "praesens",
+    "fa": "مدل موی جدید از دست آرایشگر جوان خراب درمی‌آید.",
+    "en": "The young hairdresser gets the new hairstyle wrong."
+   },
+   {
+    "satz": "<N:n|Das große Projekt> [[misslang]] <D:f|der kleinen Firma>.",
+    "zeit": "praeteritum",
+    "fa": "پروژه‌ی بزرگ برای شرکت کوچک شکست خورد.",
+    "en": "The big project failed for the small company."
+   }
+  ],
+  "verb_imponieren": [
+   {
+    "satz": "<N:m|Sein großer Mut> [[imponiert]] <D:p|allen Zuschauern>.",
+    "zeit": "praesens",
+    "fa": "شجاعت زیادش همه‌ی تماشاگران را تحت تأثیر قرار می‌دهد.",
+    "en": "His great courage impresses all spectators."
+   },
+   {
+    "satz": "<N:f|Die junge Sportlerin> [[hat]] <D:f|der strengen Jury> [[imponiert]].",
+    "zeit": "perfekt",
+    "fa": "ورزشکار جوان (زن) داوران سختگیر را تحت تأثیر قرار داده است.",
+    "en": "The young athlete has impressed the strict jury."
+   },
+   {
+    "satz": "<N:n|Das moderne Gebäude> [[imponierte]] <D:p|den Touristen>.",
+    "zeit": "praeteritum",
+    "fa": "ساختمان مدرن گردشگران را تحت تأثیر قرار داد.",
+    "en": "The modern building impressed the tourists."
+   }
+  ],
+  "verb_entfallen": [
+   {
+    "satz": "<N:m|Der Name> des Hotels [[ist]] <D|mir> [[entfallen]].",
+    "zeit": "perfekt",
+    "fa": "اسم هتل از یادم رفته است.",
+    "en": "The name of the hotel has slipped my mind."
+   },
+   {
+    "satz": "<N:f|Die genaue Adresse> [[entfällt]] <D:m|dem alten Mann> immer wieder.",
+    "zeit": "praesens",
+    "fa": "آدرس دقیق مدام از یاد مرد پیر می‌رود.",
+    "en": "The old man keeps forgetting the exact address."
+   },
+   {
+    "satz": "<N:n|Das wichtige Datum> [[entfiel]] <D:f|der müden Sekretärin>.",
+    "zeit": "praeteritum",
+    "fa": "تاریخ مهم از یاد منشی خسته رفت.",
+    "en": "The important date slipped the tired secretary’s mind."
+   }
+  ],
+  "verb_entgehen_2": [
+   {
+    "satz": "<N:n|Dieses kleine Detail> [[ist]] <D|mir> [[entgangen]].",
+    "zeit": "perfekt",
+    "fa": "این جزئیات کوچک از چشمم دور مانده است.",
+    "en": "This small detail escaped me."
+   },
+   {
+    "satz": "<N:m|Kein Fehler> [[entgeht]] <D:f|der genauen Lehrerin>.",
+    "zeit": "praesens",
+    "fa": "هیچ اشتباهی از چشم معلم دقیق (زن) دور نمی‌ماند.",
+    "en": "No mistake escapes the meticulous teacher."
+   },
+   {
+    "satz": "<N:f|Die gute Gelegenheit> [[entging]] <D:m|dem zögernden Käufer>.",
+    "zeit": "praeteritum",
+    "fa": "فرصت خوب از دست خریدار مردد رفت.",
+    "en": "The good opportunity was missed by the hesitant buyer."
+   }
+  ],
+  "verb_gelten_4": [
+   {
+    "satz": "<N:m|Mein herzlicher Dank> [[gilt]] <D:p|allen fleißigen Helfern>.",
+    "zeit": "praesens",
+    "fa": "تشکر صمیمانه‌ی من برای همه‌ی یاری‌کنندگان پرتلاش است.",
+    "en": "My heartfelt thanks go to all the hard-working helpers."
+   },
+   {
+    "satz": "<N:m|Der laute Applaus> [[galt]] <D:f|der jungen Pianistin>.",
+    "zeit": "praeteritum",
+    "fa": "تشویق پرسروصدا برای پیانیست جوان (زن) بود.",
+    "en": "The loud applause was for the young pianist."
+   },
+   {
+    "satz": "<N:f|Seine ganze Liebe> [[hat]] <D:p|seinen Kindern> [[gegolten]].",
+    "zeit": "perfekt",
+    "fa": "تمام عشقش متوجه بچه‌هایش بوده است.",
+    "en": "All his love has been for his children."
+   }
+  ],
+  "verb_liegen_9": [
+   {
+    "satz": "<N:f|Mathematik> [[liegt]] <D:f|meiner jüngeren Tochter> nicht.",
+    "zeit": "praesens",
+    "fa": "ریاضی به مذاق دختر کوچک‌ترم خوش نمی‌آید (استعدادش را ندارد).",
+    "en": "Maths doesn't suit my younger daughter."
+   },
+   {
+    "satz": "<N:p|Sprachen> [[lagen]] <D:m|dem jungen Studenten> schon immer.",
+    "zeit": "praeteritum",
+    "fa": "زبان‌ها همیشه با طبع دانشجوی جوان سازگار بودند.",
+    "en": "Languages always came easily to the young student."
+   },
+   {
+    "satz": "<N:f|Diese Arbeit> [[hat]] <D|mir> nie [[gelegen]].",
+    "zeit": "perfekt",
+    "fa": "این کار هیچ‌وقت به من نمی‌خورد.",
+    "en": "This kind of work never suited me."
+   }
+  ],
+  "verb_beantworten": [
+   {
+    "satz": "<N|Ich> [[beantworte]] <D|dir> <A:f|deine schwierige Frage> später.",
+    "zeit": "praesens",
+    "fa": "من سؤال سختت را بعداً برایت جواب می‌دهم.",
+    "en": "I will answer your difficult question later."
+   },
+   {
+    "satz": "<N:f|Die Lehrerin> [[hat]] <D:p|den Schülern> <A:p|alle offenen Fragen> [[beantwortet]].",
+    "zeit": "perfekt",
+    "fa": "معلم (زن) به همه‌ی سؤال‌های باقی‌مانده‌ی دانش‌آموزان جواب داده است.",
+    "en": "The teacher has answered all the open questions for the pupils."
+   },
+   {
+    "satz": "<N:m|Der Experte> [[beantwortete]] <D:n|dem Publikum> <A:f|jede Frage>.",
+    "zeit": "praeteritum",
+    "fa": "کارشناس به هر سؤال تماشاگران جواب داد.",
+    "en": "The expert answered every question for the audience."
+   }
+  ],
+  "verb_beibringen": [
+   {
+    "satz": "<N|Ich> [[bringe]] <D|dir> <A:n|das Schwimmen> [[bei]].",
+    "zeit": "praesens",
+    "fa": "من شنا کردن را به تو یاد می‌دهم.",
+    "en": "I will teach you to swim."
+   },
+   {
+    "satz": "<N:m|Mein Vater> [[hat]] <D|mir> <A:n|das Autofahren> [[beigebracht]].",
+    "zeit": "perfekt",
+    "fa": "پدرم رانندگی را به من یاد داده است.",
+    "en": "My father taught me to drive."
+   },
+   {
+    "satz": "<N:f|Die geduldige Lehrerin> [[brachte]] <D:p|den Kindern> <A:p|neue Wörter> [[bei]].",
+    "zeit": "praeteritum",
+    "fa": "معلم صبور (زن) کلمه‌های جدید به بچه‌ها یاد داد.",
+    "en": "The patient teacher taught the children new words."
+   }
+  ],
+  "verb_bestellen": [
+   {
+    "satz": "<N|Ich> [[bestelle]] <D|dir> <A:m|einen heißen Kaffee>.",
+    "zeit": "praesens",
+    "fa": "من برایت یک قهوه‌ی داغ سفارش می‌دهم.",
+    "en": "I will order you a hot coffee."
+   },
+   {
+    "satz": "<N:m|Der Vater> [[hat]] <D:p|den Kindern> <A:f|eine große Pizza> [[bestellt]].",
+    "zeit": "perfekt",
+    "fa": "پدر برای بچه‌ها یک پیتزای بزرگ سفارش داده است.",
+    "en": "The father has ordered a large pizza for the children."
+   },
+   {
+    "satz": "<N|Wir> [[bestellten]] <D:m|unserem Gast> <A:n|ein Taxi>.",
+    "zeit": "praeteritum",
+    "fa": "ما برای مهمانمان یک تاکسی خبر کردیم.",
+    "en": "We ordered a taxi for our guest."
+   }
+  ],
+  "verb_beweisen": [
+   {
+    "satz": "<N|Er> [[beweist]] <D:m|dem Richter> <A:f|seine Unschuld>.",
+    "zeit": "praesens",
+    "fa": "او بی‌گناهی‌اش را به قاضی ثابت می‌کند.",
+    "en": "He proves his innocence to the judge."
+   },
+   {
+    "satz": "<N:f|Die junge Forscherin> [[hat]] <D:p|ihren Kollegen> <A:f|ihre neue Theorie> [[bewiesen]].",
+    "zeit": "perfekt",
+    "fa": "پژوهشگر جوان (زن) نظریه‌ی جدیدش را به همکارانش ثابت کرده است.",
+    "en": "The young researcher has proved her new theory to her colleagues."
+   },
+   {
+    "satz": "<N|Ich> [[werde]] <D|euch> <A:n|das Gegenteil> beweisen.",
+    "zeit": "futur",
+    "fa": "من عکسش را به شما ثابت خواهم کرد.",
+    "en": "I will prove the opposite to you."
+   }
+  ],
+  "verb_kochen": [
+   {
+    "satz": "<N|Ich> [[koche]] <D|dir> <A:f|eine warme Suppe>.",
+    "zeit": "praesens",
+    "fa": "من برایت یک سوپ گرم می‌پزم.",
+    "en": "I am cooking you a warm soup."
+   },
+   {
+    "satz": "<N:f|Meine Mutter> [[hat]] <D:p|unseren Gästen> <A:n|ein persisches Essen> [[gekocht]].",
+    "zeit": "perfekt",
+    "fa": "مادرم برای مهمان‌هایمان یک غذای ایرانی پخته است.",
+    "en": "My mother has cooked a Persian meal for our guests."
+   },
+   {
+    "satz": "<N:m|Der Koch> [[kochte]] <D:n|dem hungrigen Kind> <A:p|leckere Nudeln>.",
+    "zeit": "praeteritum",
+    "fa": "آشپز برای بچه‌ی گرسنه ماکارونی خوشمزه پخت.",
+    "en": "The cook made delicious pasta for the hungry child."
+   }
+  ],
+  "verb_ueberlassen_3": [
+   {
+    "satz": "<N|Ich> [[überlasse]] <D|dir> <A:f|die endgültige Entscheidung>.",
+    "zeit": "praesens",
+    "fa": "من تصمیم نهایی را به تو واگذار می‌کنم.",
+    "en": "I leave the final decision to you."
+   },
+   {
+    "satz": "<N:m|Der Großvater> [[hat]] <D:m|seinem Enkel> <A:n|sein altes Haus> [[überlassen]].",
+    "zeit": "perfekt",
+    "fa": "پدربزرگ خانه‌ی قدیمی‌اش را به نوه‌اش واگذار کرده است.",
+    "en": "The grandfather has left his old house to his grandson."
+   },
+   {
+    "satz": "<N|Wir> [[überließen]] <D:p|den Experten> <A:f|die schwierige Arbeit>.",
+    "zeit": "praeteritum",
+    "fa": "ما کار سخت را به کارشناسان سپردیم.",
+    "en": "We left the difficult work to the experts."
+   }
+  ],
+  "verb_anvertrauen_2": [
+   {
+    "satz": "<N|Sie> [[vertraut]] <D:f|ihrer besten Freundin> <A:n|ein großes Geheimnis> [[an]].",
+    "zeit": "praesens",
+    "fa": "او (زن) یک راز بزرگ را با بهترین دوستش در میان می‌گذارد.",
+    "en": "She confides a big secret to her best friend."
+   },
+   {
+    "satz": "<N|Ich> [[habe]] <D|dir> <A:p|meine geheimen Pläne> [[anvertraut]].",
+    "zeit": "perfekt",
+    "fa": "من نقشه‌های مخفی‌ام را با تو در میان گذاشته‌ام.",
+    "en": "I have confided my secret plans to you."
+   },
+   {
+    "satz": "<N:m|Der Junge> [[vertraute]] <D:m|seinem Lehrer> <A:p|seine großen Sorgen> [[an]].",
+    "zeit": "praeteritum",
+    "fa": "پسر نگرانی‌های بزرگش را با معلمش در میان گذاشت.",
+    "en": "The boy confided his big worries to his teacher."
+   }
+  ],
+  "verb_fragen": [
+   {
+    "satz": "<N:m|Der neue Schüler> [[fragt]] <A:f|die freundliche Lehrerin> nach der Bedeutung.",
+    "zeit": "praesens",
+    "fa": "دانش‌آموز جدید معنی را از معلم مهربان (زن) می‌پرسد.",
+    "en": "The new pupil asks the friendly teacher about the meaning."
+   },
+   {
+    "satz": "<N|Ich> [[habe]] <A:m|meinen älteren Bruder> um Rat [[gefragt]].",
+    "zeit": "perfekt",
+    "fa": "من از برادر بزرگ‌ترم مشورت خواسته‌ام.",
+    "en": "I have asked my older brother for advice."
+   },
+   {
+    "satz": "<N|Ihr> [[fragtet]] <A:p|die anderen Gäste> nach dem Weg.",
+    "zeit": "praeteritum",
+    "fa": "شما راه را از مهمان‌های دیگر پرسیدید.",
+    "en": "You asked the other guests the way."
+   }
+  ],
+  "verb_anrufen_3": [
+   {
+    "satz": "<N|Ich> [[rufe]] <A:f|meine alte Freundin> morgen [[an]].",
+    "zeit": "praesens",
+    "fa": "من فردا به دوست قدیمی‌ام (زن) زنگ می‌زنم.",
+    "en": "I will call my old friend tomorrow."
+   },
+   {
+    "satz": "<N:f|Die Sekretärin> [[hat]] <A:m|den neuen Kunden> [[angerufen]].",
+    "zeit": "perfekt",
+    "fa": "منشی به مشتری جدید زنگ زده است.",
+    "en": "The secretary has called the new customer."
+   },
+   {
+    "satz": "<N|Wir> [[werden]] <A|euch> heute Abend anrufen.",
+    "zeit": "futur",
+    "fa": "ما امشب به شما زنگ خواهیم زد.",
+    "en": "We will call you this evening."
+   }
+  ],
+  "verb_besuchen": [
+   {
+    "satz": "<N|Ich> [[besuche]] <A:p|meine lieben Großeltern> am Wochenende.",
+    "zeit": "praesens",
+    "fa": "من آخر هفته به دیدن پدربزرگ و مادربزرگ عزیزم می‌روم.",
+    "en": "I visit my dear grandparents at the weekend."
+   },
+   {
+    "satz": "<N:p|Die Schüler> [[haben]] <A:n|das berühmte Museum> [[besucht]].",
+    "zeit": "perfekt",
+    "fa": "دانش‌آموزان از موزه‌ی مشهور بازدید کرده‌اند.",
+    "en": "The pupils have visited the famous museum."
+   },
+   {
+    "satz": "<N|Du> [[besuchtest]] <A:m|deinen kranken Onkel> im Krankenhaus.",
+    "zeit": "praeteritum",
+    "fa": "تو در بیمارستان به عیادت عموی بیمارت رفتی.",
+    "en": "You visited your sick uncle in hospital."
+   }
+  ],
+  "verb_heiraten": [
+   {
+    "satz": "<N|Er> [[heiratet]] <A:f|seine langjährige Freundin>.",
+    "zeit": "praesens",
+    "fa": "او با دوست‌دختر چندساله‌اش ازدواج می‌کند.",
+    "en": "He is marrying his long-time girlfriend."
+   },
+   {
+    "satz": "<N:f|Die junge Ärztin> [[hat]] <A:m|einen netten Lehrer> [[geheiratet]].",
+    "zeit": "perfekt",
+    "fa": "پزشک جوان (زن) با یک معلم مهربان ازدواج کرده است.",
+    "en": "The young doctor has married a nice teacher."
+   },
+   {
+    "satz": "<N:m|Mein Cousin> [[heiratete]] <A:f|eine schöne Frau> aus Wien.",
+    "zeit": "praeteritum",
+    "fa": "پسرعمویم با یک زن زیبا از وین ازدواج کرد.",
+    "en": "My cousin married a beautiful woman from Vienna."
+   }
+  ],
+  "verb_unterstuetzen": [
+   {
+    "satz": "<N|Ich> [[unterstütze]] <A|dich> bei deinem Projekt.",
+    "zeit": "praesens",
+    "fa": "من در پروژه‌ات از تو حمایت می‌کنم.",
+    "en": "I support you with your project."
+   },
+   {
+    "satz": "<N:f|Die Regierung> [[hat]] <A:p|die armen Familien> [[unterstützt]].",
+    "zeit": "perfekt",
+    "fa": "دولت از خانواده‌های فقیر حمایت کرده است.",
+    "en": "The government has supported the poor families."
+   },
+   {
+    "satz": "<N:p|Alle Kollegen> [[unterstützten]] <A:f|die neue Chefin>.",
+    "zeit": "praeteritum",
+    "fa": "همه‌ی همکاران از رئیس جدید (زن) حمایت کردند.",
+    "en": "All colleagues supported the new boss."
+   }
+  ]
+ }
+}
