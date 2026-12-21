@@ -203,7 +203,7 @@ String _infinitiv(Map<String, dynamic> e) =>
     '${_sich.contains(e['id']) ? 'sich ' : ''}${e['wort']}';
 
 /// Satzkarten derselben Verbfamilie (für die Ablenker von zv_bedeutung):
-/// zusammenfassung_<verb>_position_<n> — das Verb und sein Gegenstück.
+/// `zusammenfassung_<verb>_position_<n>` — das Verb und sein Gegenstück.
 List<Map<String, dynamic>> _familie(
   Map<String, dynamic> e,
   Map<String, Map<String, dynamic>> byId,

@@ -122,7 +122,7 @@ void main() {
       expect('${f.antwort}.', satz, reason: '${e['id']}');
       expect(f.bausteine.join(' '), isNot(f.antwort));
       final b = uebungKarte(uebungZvBedeutung, e, byId)!;
-      final texte = [for (final o in b.optionen) b.optionenText![o]!['fa']];
+      final texte = [for (final o in b.optionen) b.optionenText[o]!['fa']];
       final g = byId['${z['gegen']}']!['zv'] as Map;
       expect(texte, containsAll([z['fa'], g['fa']]), reason: '${e['id']}');
       expect(texte.toSet().length, 4);
