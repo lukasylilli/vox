@@ -30,10 +30,11 @@
 
 1. 🎯 الان کجاییم
 2. ⏭️ قدم بعدی
-3. 🧾 ممیزی 2026-11-10 — بسته‌های باز
-4. ⏭️ بعد از انتشار و تصمیم‌های باز
-5. 📁 کجا چه چیزی هست
-6. 📝 پیام Lukas 2026-12-06 (Auswendiglernen ⇄ Wortschatz)
+3. 🧩 چک‌لیست دک Auswendiglernen
+4. 🧾 ممیزی 2026-11-10 — بسته‌های باز
+5. ⏭️ بعد از انتشار و تصمیم‌های باز
+6. 📁 کجا چه چیزی هست
+7. 📝 پیام Lukas 2026-12-06 (Auswendiglernen ⇄ Wortschatz)
 
 ## 🎯 الان کجاییم (2026-12-09)
 
@@ -67,6 +68,37 @@
 
 1. **ممیزی:** بسته‌های باز پایین، هر کدام با تأیید Lukas.
 2. ⏸️ **(تا تمام شدن Wortschatz — بند ۰) کلمه‌ها — بازبینی همه‌ی صفت‌ها و فعل‌ها (تصمیم Lukas 2026-12-03: «همه به ترتیب الفبا»):** با «ادامه بده» یا «… کلمه وارد کن» دور بعدی: `dart tool/pruefung_adj_verb.dart` ⇒ ۲۰ کارت ⇒ هر کدام با Duden ⇒ چند شماره‌ی اصلی = تقسیم (روال در `docs/zukunft/VIER_FAELLE.md` بخش «🔁 بازبینی»). روال کامل: `docs/WORTROUTINE.md` «⭐ روال فعلی»؛ گزارش = خط «Für Lukas» ابزار. دور ۱–۵ ✅ (۹۹ از ۹٬۴۹۴؛ ۴۲ تقسیم ⇒ ۹۷ کارت تازه؛ abhängen: Duden باز نشد، دور بعد). بعد از آن: ۹ کارت «احتمالی» اسم، کلمه‌های کنار گذاشته‌ی جدول ۱ (۲٬۷۸۵) و دوبرابرها.
+
+## 🧩 چک‌لیست دک Auswendiglernen (Lukas، 2026-12-21 — حذف نشود)
+
+> **پیام Lukas (عیناً):** «حالا که فهمیدی، در پلن ثبت کن که هر دک باید چه چیزایی داشته باشه تا ازین به بعد سریعتر دک هارو تکمیل کنیم»
+> از مقایسه‌ی دک ⑨ Positionsverben با دک‌های دیگر (UEBUNGEN «۴ص»). هر دک تازه یا دکی که «کامل» می‌شود، **همه‌ی** بندهای زیر را دارد؛ اگر بندی عمداً نیست، دلیلش در UEBUNGEN نوشته شود. الگوی کامل: دک ⑨ (`lib/features/positionsverben/`، `positions_fragen.dart`).
+
+**الف — کارت‌ها و مثال‌ها**
+1. کارت کلمه‌ی معنی دک در `assets/vocab/` (Prinzip 9: ردیف دک = خود کارت) + روی آن **فقط افزودن**: `deck_hinweise` و `weitere_beispiele` با `quelle: <دک>` (کلید در `vokabBeispielQuellen` در `vokab_schema.dart`، برچسب در `wort_karte_inhalt.dart`، فهرست quelle در «old files Lukasalmani/Wort prompt»).
+2. **کارت‌های جمله** `zusammenfassung_<کلمه>_<دک>_<n>` (`details`: deck، karten، satz، kasus_rollen؛ niveau ≥ کارت) + پاراگراف «SATZKARTE Deck …» در Wort prompt.
+3. **کتاب** در `assets/buecher/buecher.json` (کارت‌ها + کارت‌های جمله) ⇐ فیلتر «کتاب‌ها» در Wortschatz و دک `std:buch:<دک>` در لایتنر.
+4. `dart tool/wort_reihenfolge.dart` (کارت تازه در ترتیب ثابت) و `dart run tool/vokab_index.dart`.
+5. فقط Hochdeutsch؛ تفاوت منطقه‌ای فقط نکته در پرانتز (REGELN 5.8).
+
+**ب — تمرین‌ها** (`lib/features/leitner/data/<دک>_fragen.dart` + داده `assets/data/<دک>_uebungen.json` ⇐ فیلد فهرست کلمه‌ها در `vokab_index.dart`، `tool/vokab_index.dart`، `test/vokab_index_test.dart`)
+6. ثبت در `uebung_fragen.dart`: export، `uebungenNeu`، `uebungenImmerSchreiben` (تایپی‌ها)، `uebungPasst` / `uebungFrage`؛ عنوان `uebung_<نوع>` فارسی و انگلیسی در `app_l10n.dart`.
+7. **حداقل نوع‌ها روی کارت‌های جمله** (مثل دک ④–⑨): معنی جمله (۴ ترجمه) · فقط ترجمه ⇐ تکه‌های فعل تایپی · شکل فعل در زمان داده‌شده · تبدیل/جمله‌ی مقابل · درست یا غلط · چیدن تکه‌ها (`ordnen` + `ordnen_auch`) · + نوع‌های ویژه‌ی موضوع دک.
+8. **روی کارت‌های کلمه:** املا (معنی ⇐ مصدر) + شکل‌ها تایپی (Präsens · Präteritum · Perfekt یا جدول) — بدون تکرار نوعی که دک دیگری روی همان کارت دارد. **هر کارت کتاب حداقل یک تمرین.**
+9. سطح تمرین = max(سطح کلمه، حداقل نوع) (`uebungMindestNiveau`، PROJECT_MAP 🎚️).
+10. نگهبان‌ها سبز: یک جواب، جواب نه در سؤال (`uebung_offensichtlich_test`)، شکل جواب گفته شده (`uebung_antwortform_test`) + تست خود دک؛ گزارش با `tool/uebungen_bericht.dart` (THEMA=<دک>) به قالب «دک … — انواع تمرین».
+
+**ج — صفحه‌ها و جاهایی که دک دیده می‌شود**
+11. `lib/features/<دک>/` (controller + صفحه‌ی فهرست با `DeckKartenListe`، دکمه‌های 🏋 تمرین آزاد، گرامر، آزمون درس‌ها، کارت «آموزش ویژه»).
+12. گرامر `assets/data/<دک>_grammar.json`: بخش‌ها با سطح، **دو آموزش ویژه با آزمون**، `displayed_in`، `uebungen_lektionen`؛ `GrammarTopicMeta` در `grammar_topic.dart`؛ ردیف در `grammatik_katalog.json` (route؛ lektion اگر درس اصلی دارد).
+13. مسیر در `app_routes.dart` + `app_router.dart` (صفحه + `/grammar`)، پرچم `deck.<دک>` در `feature_flags.dart`، کاشی در `auswendiglernen_home_screen.dart` + `deck_<x>` / `deck_<x>_sub` در l10n.
+14. Prüfungen: ردیف در `pruefungen_home_screen.dart`؛ Prüfungen::Übungen و لایتنر «Übungen › سطح › درس» خودکار از کتاب.
+15. جست‌وجو: `SuchBereich` در `such_index.dart` + آیکون در `search_results_screen.dart` + گروه در `search_controller.dart`.
+16. `tool/auswendig_wache.dart`: فایل گرامر دک + `dart run tool/auswendig_wache.dart --erweitern`.
+
+**د — تست و ثبت**
+17. `test/feature_seiten_test.dart` (صفحه‌ی دک، fa و en)، `test/zusammenfassung_test.dart` (نگاشت deck)، تست دک (`test/<دک>_fragen_test.dart`)، کل `flutter test` و `flutter analyze` بدون warning.
+18. UEBUNGEN: بخش دک با پیام Lukas عیناً + آنچه ساخته شد؛ VERLAUF؛ DATEIEN؛ PLAN «قدم بعدی»؛ شاخه‌ی `temp/…` ⇐ `pruefen.yml` سبز ⇐ main ⇐ Deploy سبز ⇐ `ZWEIGE_LOESCHEN.md`.
 
 ## 🧾 ممیزی 2026-11-10 — بسته‌های باز
 
