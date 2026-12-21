@@ -509,7 +509,8 @@ Map<String, String> vokabIndexBauen(
     Object? daDaten,
     Object? reflDaten,
     Object? trennDaten,
-    Object? unregelmDaten}) {
+    Object? unregelmDaten,
+    Object? positionDaten}) {
   final eintraege = vokabIndexEintraege(kartenNachPfad);
   // Deck ① (Lukas 2026-12-19): Karten des Buchs «Nomen · Verb · Adjektiv +
   // Präposition» — nur sie bekommen die Übungen von nva_fragen.dart.
@@ -553,6 +554,12 @@ Map<String, String> vokabIndexBauen(
   });
   for (final e in eintraege) {
     if (ur[e['id']] case final z?) e['ur'] = z;
+  }
+  // Deck ⑨ Positionsverben (Lukas 2026-12-21): jede Satzkarte bekommt das
+  // Feld `zv` (Markierung, Gegensatz, Ablenker) — positions_fragen.dart.
+  final zv = vokabPositionZeilen(positionDaten);
+  for (final e in eintraege) {
+    if (zv[e['id']] case final z?) e['zv'] = z;
   }
   // Deck ⑧ (Lukas 2026-12-16, ۴ک (د)): die Deck-Zeilen hängen an der Karte
   // ihrer Bedeutung (Feld `karte`) — die sieben Übungen lesen nur den Index.
@@ -1130,6 +1137,39 @@ Map<String, Map<String, dynamic>> vokabReflZeilen(Object? daten) {
     if (liste.isNotEmpty) {
       out['$key'] = {'infinitiv': '${value['infinitiv']}', 'saetze': liste};
     }
+  }
+  return out;
+}
+
+/// Übungen von Deck ⑨ Positionsverben (Lukas 2026-12-21, «۴ص»).
+const vokabPositionDatei = 'assets/data/positionsverben_uebungen.json';
+
+/// Deck ⑨: [vokabPositionDatei] ⇒ je Satzkarte das Index-Feld `zv`:
+/// `karte`, `zeit`, `zustand`, `satz` (Markierung siehe
+/// positions_fragen.dart), `fa`, `en`, `gegen` (Satzkarte des Gegenstücks:
+/// liegen ⇄ legen …), `wahl` (falsche Optionen) und `falsch` (falsche
+/// Fassungen des Satzes). Unvollständige Zeilen fallen weg.
+Map<String, Map<String, dynamic>> vokabPositionZeilen(Object? daten) {
+  if (daten is! Map) return const {};
+  final karten = daten['karten'];
+  if (karten is! Map) return const {};
+  final out = <String, Map<String, dynamic>>{};
+  for (final MapEntry(:key, :value) in karten.entries) {
+    if (value is! Map) continue;
+    final ok = [
+      'karte', 'zeit', 'satz', 'fa', 'en', 'gegen',
+    ].every((f) => value[f] is String) &&
+        value['zustand'] is bool &&
+        value['wahl'] is List &&
+        value['falsch'] is List;
+    if (!ok) continue;
+    out['$key'] = {
+      for (final f in const [
+        'karte', 'zeit', 'zustand', 'satz', 'fa', 'en', 'gegen', 'wahl',
+        'falsch',
+      ])
+        f: value[f],
+    };
   }
   return out;
 }

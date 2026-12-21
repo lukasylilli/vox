@@ -177,6 +177,11 @@ class PruefungenHomeScreen extends StatelessWidget {
       deckId: '${standardDeckPraefix}buch:modalverben',
     ),
     (
+      icon  : Icons.chair_rounded,
+      color : Color(0xFF4E342E),
+      deckId: '${standardDeckPraefix}buch:positionsverben',
+    ),
+    (
       icon  : Icons.link_rounded,
       color : Color(0xFF0277BD),
       deckId: '${standardDeckPraefix}buch:konnektoren',

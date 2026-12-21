@@ -26,6 +26,7 @@ abstract final class FeatureFlags {
     'deck.reflexiv_verben'    : FeatureState.live,
     'deck.verb_praep'         : FeatureState.live,
     'deck.modalverben'        : FeatureState.live,
+    'deck.positionsverben'    : FeatureState.live,
     'deck.da_praepositionen'  : FeatureState.comingSoon,
     'deck.adjektive'          : FeatureState.comingSoon,
     'deck.adjektivdeklination': FeatureState.comingSoon,

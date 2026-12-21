@@ -909,6 +909,14 @@ screens/
 controllers/ + models/                 — controller، فیلتر، VerbPraep model
 ```
 
+#### lib/features/positionsverben/ [x] ✅ (2026-12-21, deck ⑨)
+```
+controllers/positionsverben_controller.dart — کارت‌های کتاب positionsverben (`positionKartenProvider`)؛ داده‌ی جدای دک ندارد (Prinzip 9)
+screens/positionsverben_list_screen.dart   — فهرست مثل Wortschatz (DeckKartenListe، کارت‌های جمله‌ی deck «positionsverben») + 🏋 + گرامر + آزمون + «آموزش ویژه» — route: /positionsverben
+گرامر: GrammarTopicScreen('positionsverben') ⇐ assets/data/positionsverben_grammar.json — route: /positionsverben/grammar
+تمرین‌ها: leitner/data/positions_fragen.dart (هفت نوع zv_*) ⇐ assets/data/positionsverben_uebungen.json ⇒ فیلد `zv` روی ۱۲۸ کارت جمله؛ نگهبان test/positions_fragen_test.dart
+```
+
 #### lib/features/unregelm_verben/ [x] ✅ (2026-07-03)
 ```
 screens/

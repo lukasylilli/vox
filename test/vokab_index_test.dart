@@ -578,6 +578,9 @@ void main() {
         unregelmDaten: File(vokabUnregelm2Datei).existsSync()
             ? jsonDecode(File(vokabUnregelm2Datei).readAsStringSync())
             : null,
+        positionDaten: File(vokabPositionDatei).existsSync()
+            ? jsonDecode(File(vokabPositionDatei).readAsStringSync())
+            : null,
       );
       expect(
         aufPlatte.keys.toSet(),

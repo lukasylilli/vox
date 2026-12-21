@@ -34,6 +34,7 @@ enum SuchBereich {
   reflexivVerben('Reflexivverben', 'deck.reflexiv_verben'),
   verbPraep('Verben mit Präpositionen', 'deck.verb_praep'),
   modalverben('Modalverben', 'deck.modalverben'),
+  positionsverben('Positionsverben (liegen · legen …)', 'deck.positionsverben'),
   redemittelGoetheB2('Goethe B2 Redemittel', 'deck.goethe_b2'),
   redemittelOesdB2('ÖSD B2 Redemittel', 'deck.oesd_b2'),
   redemittelOesdC1('ÖSD C1 Redemittel', 'deck.oesd_c1'),

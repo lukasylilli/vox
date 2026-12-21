@@ -141,6 +141,16 @@ const _learningDecks = [
     description: 'deck_modal_sub',
   ),
   _Deck(
+    titleDe    : 'Positionsverben (liegen · legen …)',
+    titleFa    : 'deck_position',
+    levels     : ['A1', 'A2', 'B1'],
+    icon       : Icons.chair_rounded,
+    color      : Color(0xFF4E342E),
+    route      : AppRoutes.positionsverben,
+    flag       : 'deck.positionsverben',
+    description: 'deck_position_sub',
+  ),
+  _Deck(
     titleDe: 'Da + Präpositionen',
     titleFa: 'deck_dapraep',
     levels : ['B1', 'B2'],

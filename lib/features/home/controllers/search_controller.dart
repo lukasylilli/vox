@@ -29,6 +29,9 @@ import '../../grammatik/controllers/grammar_catalog_controller.dart';
 import '../../konnektoren/controllers/konnektoren_controller.dart';
 import '../../modalverben/controllers/modalverben_controller.dart';
 import '../../nvv/controllers/nvv_controller.dart';
+import '../../positionsverben/controllers/positionsverben_controller.dart';
+import '../../vokabular/controllers/vokabular_controller.dart'
+    show vokabIndexByIdProvider;
 import '../../praepositionen/controllers/praepositionen_controller.dart';
 import '../../redemittel/controllers/redemittel_controller.dart';
 import '../../redemittel/models/redemittel_item.dart';
@@ -244,6 +247,23 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
             ],
           ),
       ]);
+  // Deck ⑨ (Lukas 2026-12-21): die Zeilen sind die Wortkarten des Buchs.
+  await wenn(SuchBereich.positionsverben, () async {
+    final byId = await ref.watch(vokabIndexByIdProvider.future);
+    String erst(Object? l) => l is List && l.isNotEmpty ? '${l.first}' : '';
+    return [
+      for (final id in await ref.watch(positionKartenProvider.future))
+        if (byId[id] case final k?)
+          SuchEintrag(
+            bereich: SuchBereich.positionsverben,
+            titel: '${k['wort']}',
+            fa: erst((k['uebersetzung'] as Map?)?['fa']),
+            en: erst((k['uebersetzung'] as Map?)?['en']),
+            route: AppRoutes.vokabularWort(id),
+            niveau: '${k['niveau'] ?? ''}',
+          ),
+    ];
+  });
   await wenn(
       SuchBereich.redemittelGoetheB2,
       () async => _redemittel(

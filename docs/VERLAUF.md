@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-21 — دک ⑨ Positionsverben ساخته شد** (Lukas: دک جدا در Auswendiglernen، کامل طبق قواعد): کتاب `positionsverben` (۱۰ کارت + ۱۲۸ کارت جمله `zusammenfassung_*_position_*`)، محتوای دک روی ۱۰ کارت، `lib/features/positionsverben/`، گرامر `positionsverben_grammar.json` (+ ۲ آموزش ویژه)، کاتالوگ گرامر، کاشی/مسیر/پرچم/جست‌وجو/Prüfungen، تمرین‌ها `positions_fragen.dart` (هفت نوع، ۷۵۴ تمرین؛ کل دک با تمرین‌های کارت‌های فعل ۸۱۸)، فیلد `zv` در فهرست کلمه‌ها، کلید `positionsverben` در `vokab_schema.dart` و پرامپت؛ نگهبان `test/positions_fragen_test.dart`؛ UEBUNGEN «۴ص».
+
 - **2026-12-21 — اصلاح Lukas: فقط Hochdeutsch** — در تمرین‌های دک ⑥ «ist gelegen / gesessen / gestanden / gehangen» دیگر درست حساب نمی‌شود (فقط hat …)؛ قاعده‌ی تازه REGELN 5.8 (تفاوت‌های منطقه‌ای فقط نکته داخل پرانتز)؛ نگهبان در `test/unregelm_satz_fragen_test.dart`. خواسته‌ی دوم Lukas (تمرین‌های زیاد liegen/legen، sitzen/setzen، stehen/stellen، hängen/hängen) ⇒ طرح در UEBUNGEN «۴ف» بخش «🪑»، ⛔ منتظر تأیید.
 
 - **2026-12-21 — تمرین‌های دک ⑥ ساخته شد** (تأیید Lukas: «طرح عالیه» + تمرین فعل کمکی صرف‌شده، Konj II سطح بالاتر): ۱٬۳۶۰ جمله (`assets/data/unregelm_uebungen.json` ⇒ فیلد `ur`، `vokabUnregelm2Zeilen`)، `lib/features/leitner/data/unregelm_satz_fragen.dart` (دوازده نوع)، ثبت در `uebung_fragen.dart` (+ `teilAuchRichtig` برای شکل‌های درستِ دیگر در خانه‌ها، + `uebungMindestNiveau` / `uebungNiveau`)، سطح در `uebungen_katalog.dart`، `standard_decks.dart`، `leitner_controller.dart`، `uebung_sitzung_screen.dart`؛ ابزار `uebungen_bericht.dart` همان سطح‌ها را می‌گیرد؛ نگهبان `test/unregelm_satz_fragen_test.dart`؛ entscheiden_3 جمله‌ها با sich؛ UEBUNGEN «۴ف»، PROJECT_MAP 🎚️، DATEIEN.

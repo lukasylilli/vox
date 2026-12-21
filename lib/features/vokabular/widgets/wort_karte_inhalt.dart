@@ -259,6 +259,7 @@ class WortKarteAbschnitte extends StatelessWidget {
     'trennbar': 'Trennbare und untrennbare Verben',
     'unregelm_verben': 'Unregelmäßige Verben',
     'modalverben': 'Modalverben',
+    'positionsverben': 'Positionsverben (liegen · legen …)',
     'konnektoren': 'Satzkonnektoren',
     'nvv': 'Nomen-Verb-Verbindungen',
     'redemittel_goethe_b2': 'Goethe B2 Redemittel',

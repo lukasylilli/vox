@@ -31,7 +31,7 @@ const vokabAusdruckTypen = ['nomen_verb_verbindung', 'redewendung', 'redemittel'
 /// Schlüssel des Auswendiglernen-Decks, aus dem der Satz wörtlich stammt.
 const vokabBeispielQuellen = [
   'praepositionen', 'verb_praep', 'reflexiv', 'dativ_akkusativ', 'trennbar',
-  'unregelm_verben', 'modalverben', 'konnektoren', 'nvv',
+  'unregelm_verben', 'modalverben', 'konnektoren', 'nvv', 'positionsverben',
   'redemittel_goethe_b2', 'redemittel_oesd_b2', 'redemittel_oesd_c1',
   'redemittel_1010',
 ];

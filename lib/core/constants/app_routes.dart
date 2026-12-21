@@ -192,6 +192,8 @@ class AppRoutes {
   // Modalverben
   static const modalverben        = '/modalverben';
   static const modalverbenGrammar = '/modalverben/grammar';
+  static const positionsverben        = '/positionsverben';
+  static const positionsverbenGrammar = '/positionsverben/grammar';
 
 
   // Grammatik — eigenständige Themen (generisch, siehe grammar_topic.dart)

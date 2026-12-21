@@ -251,7 +251,7 @@ TEIL 0 — GLOBALE REGELN
     "weitere_beispiele": [ { "satz", "uebersetzung": {fa, en}, "quelle" } ].
     "quelle" = Deck-Schlüssel (praepositionen | verb_praep | reflexiv |
     dativ_akkusativ | trennbar | unregelm_verben | modalverben |
-    konnektoren | nvv | redemittel_goethe_b2 | redemittel_oesd_b2 |
+    konnektoren | nvv | positionsverben | redemittel_goethe_b2 | redemittel_oesd_b2 |
     redemittel_oesd_c1 | redemittel_1010). Die Regel «genau 2 Beispiele»
     gilt weiter nur für "beispiele"; hier stehen NUR Deck-Sätze, nie
     erfundene. Kein Deck-Satz ⇒ Feld weglassen. Steht der Satz schon in
@@ -386,6 +386,18 @@ TEIL 0 — GLOBALE REGELN
     freiwillig (geübt wird der Satzbau). Genau 2 kurze Sätze je Zeile in
     der Bedeutung der Zeile, der Konnektor (alle Teile) wörtlich im Satz,
     richtige Wortstellung (Verb am Ende / Inversion / Position 0).
+    SATZKARTE Deck ⑨ Positionsverben (Lukas 2026-12-21: «یک دک بگذار جدا
+    فقط برای همین فعل ها»): id = "zusammenfassung_<Infinitiv>_position_<n>"
+    (hängen ⇒ «haengen»; liegen/legen/sitzen/setzen/stehen/stellen/haengen),
+    "niveau" nach Zeit (Präsens A1, Präteritum/Perfekt A2, Plusquamperfekt
+    B1; nie unter dem Niveau der Karte), "details": { "deck":
+    "positionsverben", "karten": [die Verbkarte], "satz", "kasus_rollen" }.
+    Immer als PAAR: ein Satz Zustand (Wo? + Dativ: liegen, sitzen, stehen,
+    hängen/hing/gehangen) und derselbe Ort als Veränderung (Wohin? +
+    Akkusativ: legen, (sich) setzen, stellen, hängen/hängte/gehängt), mit
+    Wechselpräposition und ausgeschriebenem Artikel (an dem, nicht am).
+    NUR Hochdeutsch: Perfekt/Plusquamperfekt immer mit haben («hat
+    gelegen»); «ist gelegen» höchstens als Hinweis in Klammern, nie im Satz.
 30. KASUSKARTE (Entscheidung Lukas 2026-12-07, Deck ③): Ein Verb aus dem
     Deck «Dativ und Akkusativ Verben» bekommt
     "kasus_karte": { "typ": "dativ" | "akkusativ" | "dativ_akkusativ",

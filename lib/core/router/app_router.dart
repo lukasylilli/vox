@@ -83,6 +83,7 @@ import '../../features/redemittel/screens/redemittel_1010_detail_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_grammar_screen.dart';
 import '../../features/redemittel/screens/redemittel_exam_list_screen.dart';
 import '../../features/modalverben/screens/modalverben_list_screen.dart';
+import '../../features/positionsverben/screens/positionsverben_list_screen.dart';
 import '../../features/grammatik/screens/grammar_topic_screen.dart';
 import '../../features/vokabular/screens/wort_seite_screen.dart';
 import '../../features/redemittel/models/redemittel_item.dart';
@@ -738,6 +739,19 @@ final appRouter = GoRouter(
         ),
         // Lukas 2026-12-14 (Deck ⑦, ۴ی): die alte Detailseite ist ersetzt
         // durch die Wortkarte (Prinzip 9).
+      ],
+    ),
+
+    // ── Positionsverben (Deck ⑨, Lukas 2026-12-21) ────────────
+    GoRoute(
+      path   : AppRoutes.positionsverben,
+      builder: (ctx, _) => const PositionsverbenListScreen(),
+      routes : [
+        GoRoute(
+          path   : 'grammar',
+          builder: (ctx, _) =>
+              const GrammarTopicScreen(topicId: 'positionsverben'),
+        ),
       ],
     ),
 

@@ -797,7 +797,7 @@
 
 **گزارش (2026-12-21):** دک ⑥ — ۱۷۰ کلمه؛ دوازده نوع تازه = **۱٬۹۵۱ تمرین** (هر کدام از ۹ نوع ۱۷۰ + کدام درست است ۱۶۸ + جدول ۱۶۴ + امری ۱۲۹)، در کنار شش نوع قدیمی.
 
-#### 🪑 خواسته‌ی Lukas (2026-12-21): liegen/legen · sitzen/setzen · stehen/stellen · hängen/hängen — ⛔ منتظر تأیید طرح
+#### 🪑 خواسته‌ی Lukas (2026-12-21): liegen/legen · sitzen/setzen · stehen/stellen · hängen/hängen — ✅ ساخته شد ⇒ دک ⑨ «۴ص»
 
 **متن پیام Lukas (عیناً، حذف نشود):**
 
@@ -824,6 +824,33 @@
 | `zv_satz` | فقط ترجمه («کتاب را روی میز گذاشتم») ⇐ فعل تایپی |
 | `zv_umbau` | جمله‌ی حالت ⇐ جمله‌ی تغییر حالت (Das Bild hängt an der Wand. ⇐ Ich ___ das Bild an ___ Wand.) |
 | `zv_fehler` | درست یا غلط؟ (Ich habe das Bild gehangen. ✗) |
+
+### ۴ص — دک ⑨ Positionsverben (liegen · legen …) — ✅ ساخته شد (2026-12-21)
+
+**جواب Lukas (عیناً، حذف نشود):**
+
+> یک دک بگذار جدا فقط برای همین فعل ها داخل Auswendiglernen
+> دک رو کامل میکنیم طبق قواعد همه دک های داخل Auswendiglernen
+
+(برداشت Claude: طرح «🪑» بالا = تأیید نوع‌ها؛ دک تازه با همه‌ی قاعده‌های دک‌های Auswendiglernen.)
+
+**ساخته شد (شاخه‌ی `temp/deck9-positionsverben`):**
+- **کتاب** `positionsverben` در `assets/buecher/buecher.json` (بعد از Modalverben): ۱۰ کارت (`verb_liegen`، `verb_liegen_2`، `verb_legen`، `verb_sitzen`، `verb_setzen` = sich setzen، `verb_setzen_2` = نشاندن، `verb_stehen`، `verb_stellen`، `verb_haengen` = آویزان بودن، `verb_haengen_5` = آویزان کردن) + **۱۲۸ کارت جمله** (`zusammenfassung_<فعل>_position_<n>`، ۶۴ جفت حالت ⇄ تغییر حالت، Präsens · Präteritum · Perfekt · Plusquamperfekt، همیشه با حرف اضافه‌ی دوحالته + آرتیکل بدون ادغام) ⇒ فیلتر «کتاب‌ها» در Wortschatz و دک «VOX-Bücher › Positionsverben» در لایتنر.
+- **محتوای دک روی کارت‌ها** (فقط افزودن): ۲ جمله در `weitere_beispiele` و یک نکته در `deck_hinweise` (`quelle: positionsverben`) — نکته‌ی منطقه‌ای فقط داخل پرانتز (REGELN 5.8). کلید تازه در `vokab_schema.dart` و پرامپت کلمه.
+- **صفحه‌ها:** `lib/features/positionsverben/` (فهرست مثل Wortschatz + 🏋 تمرین آزاد + گرامر + آزمون درس‌ها + کارت «آموزش ویژه»)، کاشی در Auswendiglernen، مسیر `/positionsverben`، پرچم `deck.positionsverben`، گروه جست‌وجو، آزمون در Prüfungen، گرامر `assets/data/positionsverben_grammar.json` (۵ بخش A1–B1 + دو آموزش ویژه با آزمون کوچک: «حالت یا تغییر حالت؟» و «Perfekt در Hochdeutsch · gehangen یا gehängt»، بر اساس متن Lukas) در بخش گرامر هم (`grammatik_katalog.json`).
+- **تمرین‌ها** (`lib/features/leitner/data/positions_fragen.dart`، داده `assets/data/positionsverben_uebungen.json` ⇒ فیلد `zv` روی هر کارت جمله): هر کارت جمله یک تمرین از هر نوع:
+
+| نوع | شکل | تعداد |
+|---|---|---|
+| `zv_wahl` | کدام فعل/Partizip؟ (lege / liege · gelegt / gelegen / gelegnt) | ۱۱۸ (hängen Präsens: هر دو hängt ⇐ بدون انتخاب) |
+| `zv_partizip` | Partizip II تایپی | ۶۲ |
+| `zv_hilfsverb` | فعل کمکی تایپی (فقط hat …) | ۶۲ |
+| `zv_kasus` | آرتیکل تایپی (dem / den …) | ۱۲۸ |
+| `zv_satz` | فقط ترجمه + زمان + جفت فعل ⇐ تکه‌های فعل | ۱۲۸ |
+| `zv_umbau` | جمله‌ی مقابل (حالت ⇄ تغییر حالت): فعل + آرتیکل | ۱۲۸ |
+| `zv_fehler` | درست یا غلط (فعل جفت، Partizip جفت، «ist gelegen»، حالت غلط آرتیکل) | ۱۲۸ |
+
+**چهار جا ✅** (Prüfungen::Übungen موضوع `positionsverben`، 🏋 در دک، لینک گرامر، لایتنر «Übungen › سطح › درس»). **نگهبان:** `test/positions_fragen_test.dart` + نگهبان‌های مشترک.
 
 ### 📌 سه خواسته‌ی Lukas برای بعد (2026-12-20) — ⛔ فقط ثبت، ساخت بعد از اتمام تمرین‌های دک‌های Auswendiglernen
 

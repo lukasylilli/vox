@@ -100,4 +100,9 @@ const grammarTopics = <String, GrammarTopicMeta>{
     titleFa  : 'gt_modal',
     assetPath: 'assets/data/modalverben_grammar.json',
   ),
+  'positionsverben': GrammarTopicMeta(
+    titleDe  : 'Positionsverben (liegen · legen …)',
+    titleFa  : 'gt_position',
+    assetPath: 'assets/data/positionsverben_grammar.json',
+  ),
 };

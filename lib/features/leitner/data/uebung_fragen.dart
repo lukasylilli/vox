@@ -43,6 +43,7 @@ import 'da_fragen.dart';
 import 'refl_satz_fragen.dart';
 import 'trenn_satz_fragen.dart';
 import 'unregelm_satz_fragen.dart';
+import 'positions_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
 export 'reflexiv_fragen.dart'
@@ -158,6 +159,18 @@ export 'unregelm_satz_fragen.dart'
         uebungUnr2Falle,
         uebungUnr2Imperativ,
         uebungUnr2Ordnen;
+export 'positions_fragen.dart'
+    show
+        uebungenZv,
+        uebungZvWahl,
+        uebungZvPartizip,
+        uebungZvHilfsverb,
+        uebungZvKasus,
+        uebungZvSatz,
+        uebungZvUmbau,
+        uebungZvFehler,
+        zvRichtig,
+        zvFalsch;
 export 'modal_fragen.dart'
     show
         uebungenModal,
@@ -256,6 +269,13 @@ const uebungenImmerSchreiben = {
   uebungUnr2HilfsK1,
   uebungUnr2Tabelle,
   uebungUnr2Imperativ,
+  // Deck ⑨ Positionsverben (Lukas 2026-12-21, «۴ص»): Partizip, Hilfsverb,
+  // Artikel, Satz umgekehrt und Gegenstück werden getippt.
+  uebungZvPartizip,
+  uebungZvHilfsverb,
+  uebungZvKasus,
+  uebungZvSatz,
+  uebungZvUmbau,
 };
 
 /// Mindestniveau einer Übungsart (Lukas 2026-12-21, «۴ف»: «اگ konj 2 باشه،
@@ -382,6 +402,8 @@ const uebungenNeu = [
   uebungUnregelmSatz,
   // Deck ⑥ — die zwölf von 2026-12-21 (Reihenfolge der Liste von Lukas).
   ...uebungenUnr2,
+  // Deck ⑨ Positionsverben (Lukas 2026-12-21, «۴ص»).
+  ...uebungenZv,
   uebungModalWahl,
   uebungModalKonjugation,
   uebungModalBedeutung,
@@ -774,6 +796,7 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
     return trenn2UebungPasst(uebung, e, byId);
   }
   if (uebungenUnr2.contains(uebung)) return unr2UebungPasst(uebung, e, byId);
+  if (uebungenZv.contains(uebung)) return zvUebungPasst(uebung, e, byId);
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -847,6 +870,9 @@ UebungFrage? uebungFrage(
   }
   if (uebungenUnr2.contains(uebung)) {
     return unr2UebungFrage(uebung, e, byId, zufall: r);
+  }
+  if (uebungenZv.contains(uebung)) {
+    return zvUebungFrage(uebung, e, byId, zufall: r);
   }
   final pk = _pk(e)!;
   final id = e['id'] as String;

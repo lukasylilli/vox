@@ -39,6 +39,7 @@ IconData suchBereichIcon(SuchBereich b) => switch (b) {
       SuchBereich.reflexivVerben     => Icons.loop_rounded,
       SuchBereich.verbPraep          => Icons.merge_type_rounded,
       SuchBereich.modalverben        => Icons.tune_rounded,
+      SuchBereich.positionsverben    => Icons.chair_rounded,
       SuchBereich.redemittelGoetheB2 => Icons.school_rounded,
       SuchBereich.redemittelOesdB2   => Icons.school_rounded,
       SuchBereich.redemittelOesdC1   => Icons.school_rounded,

@@ -60,6 +60,7 @@ void main() {
       'trennbar': 'trennbare_untrennbare_verben',
       'unregelm_verben': 'unregelmaessige_verben',
       'modalverben': 'modalverben',
+      'positionsverben': 'positionsverben',
       'konnektoren': 'konnektoren',
     };
     for (final z in zs) {

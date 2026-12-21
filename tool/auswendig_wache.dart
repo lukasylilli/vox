@@ -40,6 +40,7 @@ const auswendigDateien = [
   'assets/data/unregelm_verb_grammar.json',
   'assets/data/modalverben_data.json',
   'assets/data/modalverben_grammar.json',
+  'assets/data/positionsverben_grammar.json',
   'assets/data/konnektoren_data.json',
   'assets/data/konnektoren_rich.json',
   'assets/data/konnektoren_grammar.json',
