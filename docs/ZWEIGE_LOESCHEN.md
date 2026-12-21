@@ -74,6 +74,7 @@
 - `temp/deck6-hochdeutsch` (2026-12-21 gemergt: nur Hochdeutsch, REGELN 5.8)
 - `temp/deck9-positionsverben` (2026-12-21 gemergt: deck ⑨ Positionsverben)
 - `temp/deck9-vergleich` (2026-12-21 gemergt: deck ⑨ Vergleich, vier Übungsarten)
+- `temp/deck7-uebungen2` (2026-12-21 gemergt: deck ⑦ Modalverben, zwölf Übungsarten)
 - `temp/deck7-satztest` (2026-12-14 gemergt: Deck ⑦ (ب) Test-Zuordnung modalverben)
 - `temp/deck7-uebungen` (2026-12-14 gemergt: Deck ⑦ (ج) sechs Übungen, alte Detailseite entfernt)
 - `temp/deck7-lehre` (2026-12-14 gemergt: Deck ⑦ (د) آموزش ویژه, gemeinsames SpezialLektion-Widget)
