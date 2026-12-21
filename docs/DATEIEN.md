@@ -915,6 +915,7 @@ screens/
   unregelm_list_screen.dart    [x]  — ۱۷۰ فعل نامنظم (کارت‌های deck، برچسب گروه صدا از کارت، کارت «آموزش ویژه») — route: /unregelm-verben
   ~~unregelm_detail_screen.dart~~ / ~~unregelm_quiz_screen.dart~~ / ~~widgets/verb_class_badge.dart~~ حذف شد (2026-12-14، deck ⑥ (د)، Prinzip 9): جزئیات = کارت کلمه (جست‌وجو ⇒ `karte`)، Quiz = آزمون درس‌ها؛ تمرین‌ها در `leitner/data/unregelm_fragen.dart`
   unregelm_grammar_screen.dart [x]  — گرامر (بالا: دو «آموزش ویژه» + آزمون کوچک گروه صدا) — route: /unregelm-verben/grammar
+  تمرین‌ها (2026-12-21، deck ⑥ «۴ف»): `leitner/data/unregelm_satz_fragen.dart` (دوازده نوع `unr2_*`) + شش نوع قدیمی `unregelm_fragen.dart`؛ جمله‌ها: `assets/data/unregelm_uebungen.json` (`[[H:…]]` فعل کمکی، `[[V:…]]` فعل صرف‌شده، `[[P:…]]` Partizip II، `[[I:…]]` مصدر، `[[T:…]]` تکه‌ی جداشده؛ ۸ جمله برای هر فعل: Kern در پنج زمان + جمله‌ی فرعی + Konjunktiv II + Konjunktiv I؛ فقط هنگام ساخت فهرست کلمه‌ها خوانده می‌شود ⇒ فیلد `ur` همراه جدول‌های صرف کارت)؛ **حداقل سطح نوع تمرین** (`uebungMindestNiveau` در `uebung_fragen.dart`: Konjunktiv II ⇒ B2، Konjunktiv I ⇒ C1) در `uebungen_katalog.dart`، `standard_decks.dart` (`uebungZusatzNiveaus`) و `leitner_controller.dart`؛ نگهبان `test/unregelm_satz_fragen_test.dart`
 controllers/ + models/               — controller، فیلتر، UnregelmVerb model
 ```
 

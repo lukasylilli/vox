@@ -508,7 +508,8 @@ Map<String, String> vokabIndexBauen(
     Object? vpDaten,
     Object? daDaten,
     Object? reflDaten,
-    Object? trennDaten}) {
+    Object? trennDaten,
+    Object? unregelmDaten}) {
   final eintraege = vokabIndexEintraege(kartenNachPfad);
   // Deck ① (Lukas 2026-12-19): Karten des Buchs «Nomen · Verb · Adjektiv +
   // Präposition» — nur sie bekommen die Übungen von nva_fragen.dart.
@@ -542,6 +543,16 @@ Map<String, String> vokabIndexBauen(
   final tb = vokabTrennZeilen(trennDaten);
   for (final e in eintraege) {
     if (tb[e['id']] case final z?) e['tb'] = z;
+  }
+  // Deck ⑥ (Lukas 2026-12-21, ۴ف): Wortkarte der Deck-Bedeutung bekommt
+  // das Feld `ur` (Übungssätze + Konjugationstabellen der Karte) —
+  // unregelm_satz_fragen.dart liest nur den Index.
+  final ur = vokabUnregelm2Zeilen(unregelmDaten, {
+    for (final k in kartenNachPfad.values)
+      if (k['id'] is String) k['id'] as String: k,
+  });
+  for (final e in eintraege) {
+    if (ur[e['id']] case final z?) e['ur'] = z;
   }
   // Deck ⑧ (Lukas 2026-12-16, ۴ک (د)): die Deck-Zeilen hängen an der Karte
   // ihrer Bedeutung (Feld `karte`) — die sieben Übungen lesen nur den Index.
@@ -1119,6 +1130,113 @@ Map<String, Map<String, dynamic>> vokabReflZeilen(Object? daten) {
     if (liste.isNotEmpty) {
       out['$key'] = {'infinitiv': '${value['infinitiv']}', 'saetze': liste};
     }
+  }
+  return out;
+}
+
+/// Übungssätze von Deck ⑥ (zweite Runde, Lukas 2026-12-21, «۴ف»).
+const vokabUnregelm2Datei = 'assets/data/unregelm_uebungen.json';
+
+const _urPersonen = {
+  'ich': 'ich',
+  'du': 'du',
+  'er_sie_es': 'er',
+  'wir': 'wir',
+  'ihr': 'ihr',
+  'sie_Sie': 'sie',
+};
+
+/// Deck ⑥: [vokabUnregelm2Datei] ⇒ je Karte das Index-Feld `ur`:
+/// `infinitiv`, `hilfs` (haben/sein), `trennbar`, `praefix`, `untrennbar`
+/// (Präfix eines untrennbaren Verbs), `sich`, `refl` (Kasus des
+/// Reflexivpronomens), `modal`, `partizip2`, die Tabellen `praesens`,
+/// `praeteritum`, `k2` (Personen ich · du · er · wir · ihr · sie),
+/// `imperativ` (du · ihr · Sie) und `saetze` (Liste {satz, zeit, fa, en} +
+/// optional kern, bau, ordnen, ordnen_auch; Markierung siehe
+/// unregelm_satz_fragen.dart). Fehlt eine Tabelle der Karte ⇒ keine Zeile
+/// (Regel 3: lieber keine Übung als eine falsche).
+Map<String, Map<String, dynamic>> vokabUnregelm2Zeilen(
+    Object? daten, Map<String, Map<String, dynamic>> kartenNachId) {
+  if (daten is! Map) return const {};
+  final karten = daten['karten'];
+  if (karten is! Map) return const {};
+  Map<String, String>? tabelle(Object? t) {
+    if (t is! Map) return null;
+    final out = <String, String>{};
+    for (final MapEntry(:key, :value) in _urPersonen.entries) {
+      final f = t[key];
+      if (f is! String || f.trim().isEmpty) return null;
+      out[value] = f.trim();
+    }
+    return out;
+  }
+
+  final out = <String, Map<String, dynamic>>{};
+  for (final MapEntry(:key, :value) in karten.entries) {
+    final karte = kartenNachId['$key'];
+    if (value is! Map || value['saetze'] is! List || karte == null) continue;
+    final d = (karte['details'] as Map?) ?? const {};
+    final k = (d['konjugation'] as Map?) ?? const {};
+    final sf = (d['stammformen'] as Map?) ?? const {};
+    final praes = tabelle(k['praesens']);
+    final praet = tabelle(k['praeteritum']);
+    final k2 = tabelle(k['konjunktiv2']);
+    final p2 = sf['partizip2'];
+    final hilfs = d['hilfsverb'];
+    if (praes == null ||
+        praet == null ||
+        k2 == null ||
+        p2 is! String ||
+        (hilfs != 'haben' && hilfs != 'sein')) {
+      continue;
+    }
+    final imp = k['imperativ'];
+    final imperativ = <String, String>{
+      if (imp is Map)
+        for (final p in const ['du', 'ihr', 'Sie'])
+          if (imp[p] case final String f when f.trim().isNotEmpty) p: f.trim(),
+    };
+    final pf = (d['praefix'] as Map?) ?? const {};
+    final praefix = pf['praefix'];
+    final liste = [
+      for (final s in value['saetze'] as List)
+        if (s is Map &&
+            s['satz'] is String &&
+            s['zeit'] is String &&
+            s['fa'] is String &&
+            s['en'] is String)
+          {
+            for (final f in const [
+              'satz',
+              'zeit',
+              'fa',
+              'en',
+              'kern',
+              'bau',
+              'ordnen',
+              'ordnen_auch',
+            ])
+              if (s[f] != null) f: s[f],
+          },
+    ];
+    if (liste.isEmpty) continue;
+    out['$key'] = {
+      'infinitiv': '${sf['infinitiv'] ?? value['infinitiv']}',
+      'hilfs': hilfs,
+      if (d['trennbar'] == true && praefix is String) 'praefix': praefix,
+      if (d['trennbar'] != true && praefix is String) 'untrennbar': praefix,
+      if (d['reflexiv'] == 'obligatorisch') 'sich': true,
+      if (d['reflexiv'] == 'obligatorisch' &&
+          d['reflexivpronomen_kasus'] is String)
+        'refl': d['reflexivpronomen_kasus'],
+      if (d['modalverb'] == true) 'modal': true,
+      'partizip2': p2,
+      'praesens': praes,
+      'praeteritum': praet,
+      'k2': k2,
+      if (imperativ.length == 3) 'imperativ': imperativ,
+      'saetze': liste,
+    };
   }
   return out;
 }

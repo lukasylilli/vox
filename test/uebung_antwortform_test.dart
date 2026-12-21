@@ -67,7 +67,10 @@ void main() {
               !l.contains('Artikel')) {
             falsch.putIfAbsent('$u Feld Artikel', () => '$wo — $l');
           }
-          if (w.length > 1 && _praep.contains(w.last) && !l.contains('Präposition')) {
+          // Verbzusatz trennbarer Verben (an, auf, mit …) ist keine
+          // Präposition — die Beschriftung nennt ihn (Deck ⑥, «kam an»).
+          if (w.length > 1 && _praep.contains(w.last) &&
+              !l.contains('Präposition') && !l.contains('Verbzusatz')) {
             falsch.putIfAbsent('$u Feld Präposition', () => '$wo — $l');
           }
         }

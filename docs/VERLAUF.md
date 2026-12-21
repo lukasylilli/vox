@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-21 — تمرین‌های دک ⑥ ساخته شد** (تأیید Lukas: «طرح عالیه» + تمرین فعل کمکی صرف‌شده، Konj II سطح بالاتر): ۱٬۳۶۰ جمله (`assets/data/unregelm_uebungen.json` ⇒ فیلد `ur`، `vokabUnregelm2Zeilen`)، `lib/features/leitner/data/unregelm_satz_fragen.dart` (دوازده نوع)، ثبت در `uebung_fragen.dart` (+ `teilAuchRichtig` برای شکل‌های درستِ دیگر در خانه‌ها، + `uebungMindestNiveau` / `uebungNiveau`)، سطح در `uebungen_katalog.dart`، `standard_decks.dart`، `leitner_controller.dart`، `uebung_sitzung_screen.dart`؛ ابزار `uebungen_bericht.dart` همان سطح‌ها را می‌گیرد؛ نگهبان `test/unregelm_satz_fragen_test.dart`؛ entscheiden_3 جمله‌ها با sich؛ UEBUNGEN «۴ف»، PROJECT_MAP 🎚️، DATEIEN.
+
 - **2026-12-21 — نوع‌های تمرین دک ⑥ از Lukas** (املا، ترجمه، ترجمه‌ی برعکس، صرف در زمان‌ها، صرف برای ضمیرها + ایده‌ی Claude): متن پیام و طرح Claude (نُه نوع `unr2_*`، حدود ۱٬۰۰۰ جمله‌ی تازه) در `docs/zukunft/UEBUNGEN.md` «۴ف»؛ PLAN: ⛔ منتظر تأیید طرح. هیچ کدی عوض نشد.
 
 - **2026-12-20 — شکل جواب در تمرین‌های تایپی** (قاعده‌ی Lukas): فیلد `form` / `antwortForm` در `UebungFrage` (`uebungForm`، `formWortMitPraep`، `formVerb`، `formWoerter`)؛ درست شد: familie_formen، nva_schreiben، nva_formen (برچسب)، unregelm_formen/infinitiv/praesens، konn_schreiben، trenn2_schreiben؛ نمایش زیر سؤال در دو صفحه؛ نگهبان `test/uebung_antwortform_test.dart`؛ قاعده در REGELN ۳.۶. شاخه‌ی `temp/antwortform`.

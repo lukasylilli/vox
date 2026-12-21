@@ -238,8 +238,8 @@ Future<List<({String uebung, UebungFrage frage})>> leitnerUebungFragenLaden(
   final art = {for (final (i, u) in uebungenNeu.indexed) u: i};
   alle.sort((a, b) {
     final r = katalog
-        .rang(a.frage.wortId)
-        .compareTo(katalog.rang(b.frage.wortId));
+        .rangUebung(a.frage.wortId, a.uebung)
+        .compareTo(katalog.rangUebung(b.frage.wortId, b.uebung));
     return r != 0 ? r : art[a.uebung]!.compareTo(art[b.uebung]!);
   });
   return alle;

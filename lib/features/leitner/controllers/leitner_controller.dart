@@ -300,6 +300,13 @@ final standardDecksProvider = FutureProvider<StandardDecks>((ref) async {
       for (final k in karten)
         if (hatIrgendeineUebung(k, byIdIndex)) k['id'] as String? ?? '',
     },
+    // Übungen mit Mindestniveau (Lukas 2026-12-21: Konjunktiv II ⇒ B2).
+    uebungZusatzNiveaus: {
+      for (final k in karten)
+        if (uebungZusatzNiveausVon(k, byIdIndex) case final n
+            when n.isNotEmpty)
+          k['id'] as String? ?? '': n,
+    },
     karten: karten,
     altWoerter: [
       for (final w in woerter)
@@ -402,8 +409,15 @@ final deckRechnerUebungProvider =
     }
   }
   if (byId != null) {
-    for (final l in woerter.values) {
-      l.retainWhere((w) => uebungPasst(uebung, byId[w], byId));
+    for (final MapEntry(:key, value: l) in woerter.entries) {
+      // «Übungen › Niveau»: nur Übungen genau dieses Niveaus (Mindestniveau
+      // einer Übungsart, Lukas 2026-12-21 — wie Prüfungen::Übungen).
+      final n = uebungenDeckNiveau(key);
+      l.retainWhere((w) =>
+          uebungPasst(uebung, byId[w], byId) &&
+          (n == null ||
+              uebungNiveau(uebung, '${byId[w]?['niveau'] ?? ''}') == n ||
+              !uebungNiveauBekannt('${byId[w]?['niveau'] ?? ''}')));
     }
   }
   if (fest != null) {

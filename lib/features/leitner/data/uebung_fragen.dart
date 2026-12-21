@@ -42,6 +42,7 @@ import 'vp_fragen.dart';
 import 'da_fragen.dart';
 import 'refl_satz_fragen.dart';
 import 'trenn_satz_fragen.dart';
+import 'unregelm_satz_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
 export 'reflexiv_fragen.dart'
@@ -142,6 +143,21 @@ export 'trenn_satz_fragen.dart'
         uebungTrenn2Ordnen,
         trenn2Richtig,
         trenn2Falsch;
+export 'unregelm_satz_fragen.dart'
+    show
+        uebungenUnr2,
+        uebungUnr2Schreiben,
+        uebungUnr2Bedeutung,
+        uebungUnr2Satz,
+        uebungUnr2Zeit,
+        uebungUnr2Person,
+        uebungUnr2Hilfsverb,
+        uebungUnr2HilfsK2,
+        uebungUnr2HilfsK1,
+        uebungUnr2Tabelle,
+        uebungUnr2Falle,
+        uebungUnr2Imperativ,
+        uebungUnr2Ordnen;
 export 'modal_fragen.dart'
     show
         uebungenModal,
@@ -229,7 +245,55 @@ const uebungenImmerSchreiben = {
   uebungTrenn2Verbform,
   uebungTrenn2Satz,
   uebungTrenn2Umbau,
+  // Deck ⑥ (Lukas 2026-12-21, «۴ف»): Rechtschreibung, Satz umgekehrt,
+  // Zeiten, Personen, Hilfsverb, Tabelle und Imperativ werden getippt.
+  uebungUnr2Schreiben,
+  uebungUnr2Satz,
+  uebungUnr2Zeit,
+  uebungUnr2Person,
+  uebungUnr2Hilfsverb,
+  uebungUnr2HilfsK2,
+  uebungUnr2HilfsK1,
+  uebungUnr2Tabelle,
+  uebungUnr2Imperativ,
 };
+
+/// Mindestniveau einer Übungsart (Lukas 2026-12-21, «۴ف»: «اگ konj 2 باشه،
+/// سطح تمرین بالا حساب میشه»). Niveau einer Übung = das höhere von Wort und
+/// Art ([uebungNiveau]) — in Prüfungen::Übungen und im Leitner gleich.
+const uebungMindestNiveau = unr2MindestNiveau;
+
+const _niveauReihe = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+
+/// Ist [n] ein Niveau a1 … c2 (Groß/klein egal)?
+bool uebungNiveauBekannt(String n) => _niveauReihe.contains(n.toLowerCase());
+
+/// Niveau des Leitner-Decks «Übungen › Niveau (› Teil › Lektion)» — sonst
+/// null (`std:uebungen:b2:l3` ⇒ b2).
+String? uebungenDeckNiveau(String deckId) =>
+    RegExp(r'^std:uebungen:([abc][12])(:|$)').firstMatch(deckId)?.group(1);
+
+/// Zusätzliche Niveaus einer Karte durch Übungen mit Mindestniveau (leer:
+/// alle Übungen stehen beim Niveau des Worts).
+Set<String> uebungZusatzNiveausVon(
+    Map<String, dynamic> e, Map<String, Map<String, dynamic>> byId) {
+  final w = '${e['niveau'] ?? ''}'.toLowerCase();
+  if (!_niveauReihe.contains(w)) return const {};
+  return {
+    for (final u in uebungMindestNiveau.keys)
+      if (uebungNiveau(u, w) != w && uebungPasst(u, e, byId))
+        uebungNiveau(u, w),
+  };
+}
+
+/// Niveau (a1 … c2) der Übung [uebung] zu einem Wort des Niveaus
+/// [wortNiveau]: das höhere von beiden; unbekanntes Wort-Niveau bleibt.
+String uebungNiveau(String uebung, String wortNiveau) {
+  final m = uebungMindestNiveau[uebung];
+  final w = wortNiveau.toLowerCase();
+  if (m == null || !_niveauReihe.contains(w)) return w;
+  return _niveauReihe.indexOf(m) > _niveauReihe.indexOf(w) ? m : w;
+}
 
 /// Übungen zum Aufdecken (selbst bewertet, Lukas 2026-12-17) — nie in der
 /// Prüfung nach Lektionen.
@@ -316,6 +380,8 @@ const uebungenNeu = [
   uebungUnregelmPraesens,
   uebungUnregelmAblaut,
   uebungUnregelmSatz,
+  // Deck ⑥ — die zwölf von 2026-12-21 (Reihenfolge der Liste von Lukas).
+  ...uebungenUnr2,
   uebungModalWahl,
   uebungModalKonjugation,
   uebungModalBedeutung,
@@ -420,6 +486,7 @@ class UebungFrage {
     this.fest,
     this.felder = const [],
     this.teilAntworten = const [],
+    this.teilAuchRichtig = const [],
     this.optionenText = const {},
     this.form,
   });
@@ -463,6 +530,10 @@ class UebungFrage {
   /// die Felder mit «\n» verbunden, jedes muss [teilAntworten] gleich sein.
   final List<String> felder;
   final List<String> teilAntworten;
+
+  /// Weitere richtige Eingaben je Feld (Deck ⑥, 2026-12-21: «du fandest /
+  /// fandst», regional «ist gelegen») — leer oder so lang wie [teilAntworten].
+  final List<List<String>> teilAuchRichtig;
 
   /// Anzeige einer Option in der Sprache des Nutzers (Deck ①, «معنی»):
   /// Option ⇒ {fa, en}. Fehlt sie, wird die Option selbst gezeigt.
@@ -517,7 +588,12 @@ class UebungFrage {
       final teile = eingabe.split('\n');
       if (teile.length != teilAntworten.length) return false;
       for (var i = 0; i < teile.length; i++) {
-        if (_glatt(teile[i]) != _glatt(teilAntworten[i])) return false;
+        final t = _glatt(teile[i]);
+        final auch = i < teilAuchRichtig.length ? teilAuchRichtig[i] : const [];
+        if (t != _glatt(teilAntworten[i]) &&
+            !auch.any((a) => _glatt(a) == t)) {
+          return false;
+        }
       }
       return true;
     }
@@ -697,6 +773,7 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   if (uebungenTrenn2.contains(uebung)) {
     return trenn2UebungPasst(uebung, e, byId);
   }
+  if (uebungenUnr2.contains(uebung)) return unr2UebungPasst(uebung, e, byId);
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -767,6 +844,9 @@ UebungFrage? uebungFrage(
   }
   if (uebungenTrenn2.contains(uebung)) {
     return trenn2UebungFrage(uebung, e, byId, zufall: r);
+  }
+  if (uebungenUnr2.contains(uebung)) {
+    return unr2UebungFrage(uebung, e, byId, zufall: r);
   }
   final pk = _pk(e)!;
   final id = e['id'] as String;

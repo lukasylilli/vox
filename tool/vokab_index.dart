@@ -57,6 +57,7 @@ void main() {
     // Deck ③: Feld `da` (Übungssätze, assets/data/dativ_akkusativ_uebungen.json).
     // Deck ④: Feld `rf` (Übungssätze, assets/data/reflexiv_uebungen.json).
     // Deck ⑤: Feld `tb` (Übungssätze, assets/data/trennbar_uebungen.json).
+    // Deck ⑥: Feld `ur` (Übungssätze, assets/data/unregelm_uebungen.json).
     final buecher = File('assets/buecher/buecher.json');
     index = vokabIndexBauen(karten,
         konnektoren: konn.existsSync()
@@ -79,6 +80,9 @@ void main() {
             : null,
         trennDaten: File(vokabTrennDatei).existsSync()
             ? jsonDecode(File(vokabTrennDatei).readAsStringSync())
+            : null,
+        unregelmDaten: File(vokabUnregelm2Datei).existsSync()
+            ? jsonDecode(File(vokabUnregelm2Datei).readAsStringSync())
             : null);
   } on VokabIndexFehler catch (e) {
     fehler.addAll(e.gruende);

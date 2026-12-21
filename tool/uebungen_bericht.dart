@@ -40,6 +40,12 @@ void main() => test('Übungsbericht', () {
           for (final k in karten)
             if (hatIrgendeineUebung(k, byId)) k['id'] as String,
         },
+        // wie leitner_controller.dart: Übungen mit Mindestniveau
+        uebungZusatzNiveaus: {
+          for (final k in karten)
+            if (uebungZusatzNiveausVon(k, byId) case final n when n.isNotEmpty)
+              k['id'] as String: n,
+        },
       );
       final json = jsonDecode(File('assets/buecher/buecher.json')
           .readAsStringSync()) as Map<String, dynamic>;

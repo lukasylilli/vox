@@ -725,7 +725,7 @@
 
 **گزارش (2026-12-20):** دک ⑤ — ۱۱۰ ردیف (۱۱۸ کلمه در موضوع)، ۱٬۰۹۴ ⇐ **۱٬۹۸۰ تمرین** (۸۸۶ تمرین تازه: هر کدام از ۸ نوع ۱۱۰ تمرین + doppel ۶).
 
-### ۴ف — دک ⑥ Unregelmäßige Verben: نوع‌های تمرین (Lukas، 2026-12-21) — ⛔ منتظر تأیید طرح
+### ۴ف — دک ⑥ Unregelmäßige Verben: نوع‌های تمرین (Lukas، 2026-12-21) — ✅ ساخته شد (تأیید Lukas «طرح عالیه»)
 
 **متن پیام Lukas (عیناً، حذف نشود):**
 
@@ -757,7 +757,45 @@
 | ایده‌ی Claude: امری | `unr2_imperativ` | فعل + du/ihr/Sie ⇐ Lies! / Lest! / Lesen Sie! |
 | ایده‌ی Claude: چیدن کلمه‌های درهم | `unr2_ordnen` | به‌ویژه Perfekt و جمله‌ی فرعی («…, weil er nach Wien gefahren ist») |
 
+**تأیید Lukas + تمرین تازه (2026-12-21، عیناً، حذف نشود):**
+
+> طرح عالیه
+> تمرین زیر هم اضافه کن
+> جای خالی در فعل پرفکت، فعل کمکی صرف شده از sein یا haben؟
+>
+> جواب میتونه متفاوت باشه تو هر سوال جدید
+> مثلا
+> Bin bist ist sind seid sei wäre usw
+> Habe hast hat haben habt hätte usw
+>
+> حواست باشه اگ konj 2 باشه، سطح تمرین بالا حساب میشه
+
+**⇐ سه نوع تازه (فعل کمکی صرف‌شده، تایپی، فقط جای خالی):** `unr2_hilfsverb` (Perfekt و Plusquamperfekt: bin/bist/ist/sind/seid · habe/hast/hat/haben/habt · war/hatte …؛ سطح = سطح کلمه) · `unr2_hilfs_k2` (Konjunktiv II گذشته: wäre/hätte …؛ **سطح دست‌کم B2**) · `unr2_hilfs_k1` (Konjunktiv I گذشته در نقل قول: sei/habe/seien؛ **سطح دست‌کم C1**). زمان همیشه در راهنما (تا فقط یک جواب درست باشد). برای این «سطح بالاتر» یک قاعده‌ی عمومی در کد: **حداقل سطح هر نوع تمرین** (`uebungMindestNiveau`) ⇐ سطح تمرین = max(سطح کلمه، حداقل نوع) — در Prüfungen::Übungen (فیلتر سطح/درس) و در لایتنر («Übungen › B2 › Lektion n») یکسان. جمله‌های Konjunktiv فقط در همین دو نوع می‌آیند، نه در تمرین‌های دیگر (تا تمرین A1 جمله‌ی Konjunktiv نداشته باشد).
+
 شش نوع قبلی دک (`unregelm_formen`، `unregelm_infinitiv`، `unregelm_hilfsverb`، `unregelm_praesens`، `unregelm_ablaut`، `unregelm_satz`) می‌مانند. **یک جواب:** زمان‌های چندتکه (Perfekt …) فقط در جمله، تا haben/sein روشن باشد (fahren: «ist gefahren» / «hat das Auto gefahren»)؛ «sie» همیشه با برچسب (er/sie/es یا sie Plural)؛ در `unr2_falle` فعل‌هایی که دو شکل درست دارند (backte/buk، hing/hängte) شکل غلطِ «ظاهراً درست» نمی‌گیرند. **Konjunktiv** در این طرح نیست، چون در دک تازه‌ی «افعال مهم» (خواسته‌ی ۱ پایین) می‌آید — مگر Lukas بخواهد. نگهبان تازه مثل `test/trenn_satz_fragen_test.dart` + `test/uebung_offensichtlich_test.dart` + `test/uebung_antwortform_test.dart`. **چهار جا:** همان فهرست (`uebungenNeu`)، موضوع `unregelm_verben`.
+
+**✅ ساخته شد (2026-12-21، شاخه‌ی `temp/deck6-uebungen`)** — داده: `assets/data/unregelm_uebungen.json` (**۱٬۳۶۰ جمله**، برای هر ۱۷۰ ردیف ۸ جمله: Kern = یک جمله در پنج زمان Präsens · Präteritum · Perfekt · Plusquamperfekt · Futur I + یک جمله‌ی فرعی Perfekt با تکه‌های درهم + یک Konjunktiv II + یک Konjunktiv I؛ ضمیرها چرخشی؛ هر جمله با جدول صرف کارت خودکار کنترل شد: فعل کمکی haben/sein مطابق کارت، Partizip II = کارت، شکل فعل در جدول، شخص کنار ضمیر). نشانه‌گذاری: `[[H:…]]` فعل کمکی، `[[V:…]]` فعل صرف‌شده، `[[P:…]]` Partizip II، `[[I:…]]` مصدر، `[[T:…]]` تکه‌ی جداشده ⇒ فیلد `ur` در فهرست کلمه‌ها (همراه جدول‌های Präsens، Präteritum، Konjunktiv II و Imperativ کارت). کد: `lib/features/leitner/data/unregelm_satz_fragen.dart`.
+
+| خواسته | نوع | شکل |
+|---|---|---|
+| املا | `unr2_schreiben` | معنی + حرف(های) اول ⇐ مصدر دقیق تایپی (با sich اگر لازم) |
+| ترجمه | `unr2_bedeutung` | جمله ⇐ ۴ ترجمه (فعل‌های هم‌معنی هرگز گزینه‌ی غلط نیستند) |
+| ترجمه‌ی برعکس | `unr2_satz` | ترجمه + زمان + حرف اول فعل ⇐ تکه‌های فعل تایپی (هر خانه با برچسب: Hilfsverb، Verb، Partizip II، Infinitiv، Verbzusatz) |
+| صرف در زمان‌ها | `unr2_zeit` | همان جمله در زمان دیگر ⇐ تکه‌هایی که در جمله‌ی اول نیست |
+| صرف برای ضمیرها | `unr2_person` | فعل + زمان + ضمیر ⇐ یک شکل تایپی (شکلی که عین مصدر است پرسیده نمی‌شود) |
+| فعل کمکی (Lukas) | `unr2_hilfsverb` | Perfekt / Plusquamperfekt: bin، bist، hat، hatte، war … تایپی، زمان در راهنما |
+| فعل کمکی Konj II (Lukas) | `unr2_hilfs_k2` | wäre، hätte … — **سطح دست‌کم B2** |
+| فعل کمکی Konj I (Lukas) | `unr2_hilfs_k1` | sei، habe، seien — **سطح دست‌کم C1** |
+| جدول کامل | `unr2_tabelle` | شش خانه‌ی Präteritum |
+| کدام درست است | `unr2_falle` | Präteritum یا Partizip II: چهار شکل، یکی درست؛ غلط‌ها از قاعده (باقاعده کردن، صدای غلط، ge- غلط، شکل زمان حال) و هرگز شکلی که در Präteritum یا Konjunktiv II درست باشد |
+| امری | `unr2_imperativ` | du / ihr / Sie ⇐ تایپی بدون «!» (Fahr ab / Fahre ab هر دو درست) |
+| چیدن کلمه‌ها | `unr2_ordnen` | جمله‌ی فرعی با Perfekt؛ ترتیب‌های دیگرِ درست در `ordnen_auch` |
+
+**یک جواب:** زمان همیشه در راهنماست؛ تکه‌ای که در خود سؤال هست هرگز جای خالی نیست؛ جمله‌ای که فعل کمکی‌اش جای دیگری از جمله هم آمده برای تمرین فعل کمکی استفاده نمی‌شود. **شکل‌های درستِ دیگر هم قبول:** `ist gelegen / gesessen / gestanden / gehangen` (جنوب آلمان و اتریش؛ کارت haben دارد)، `du fandest / fandst`، `du bäckst / backst`، امری با یا بی -e. **قاعده‌ی ۳ (حدس نه):** امری برای ۳۵ فعل که امری معنادار ندارند (gefallen، leidtun، stattfinden، liegen …) و برای فعل‌های وجهی ساخته نشد؛ stattfinden و پنج فعل مشابه فقط در سوم‌شخص؛ Partizip II وقتی عین مصدر است (vergessen، bekommen …) در «کدام درست است» پرسیده نمی‌شود. **حداقل سطح:** قاعده‌ی تازه‌ی عمومی `uebungMindestNiveau` (PROJECT_MAP بخش 🎚️): تمرین Konjunktiv II فعل A1 مثل fahren در «Übungen › B2» و در فیلتر B2 است، Konjunktiv I در C1. **نگهبان:** `test/unregelm_satz_fragen_test.dart` + `test/uebung_offensichtlich_test.dart` + `test/uebung_antwortform_test.dart` (برچسب «Verbzusatz» در خانه‌ها پذیرفته شد).
+
+**چهار جا ✅:** همان فهرست (`uebungenNeu` / `uebungPasst`): Prüfungen::Übungen (موضوع `unregelmaessige_verben`)، دکمه‌ی 🏋 Auswendiglernen، لینک گرامر، لایتنر «Übungen › سطح › درس».
+
+**گزارش (2026-12-21):** دک ⑥ — ۱۷۰ کلمه؛ دوازده نوع تازه = **۱٬۹۵۱ تمرین** (هر کدام از ۹ نوع ۱۷۰ + کدام درست است ۱۶۸ + جدول ۱۶۴ + امری ۱۲۹)، در کنار شش نوع قدیمی.
 
 ### 📌 سه خواسته‌ی Lukas برای بعد (2026-12-20) — ⛔ فقط ثبت، ساخت بعد از اتمام تمرین‌های دک‌های Auswendiglernen
 

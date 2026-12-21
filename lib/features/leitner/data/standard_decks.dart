@@ -167,6 +167,7 @@ StandardDecks standardDecksBerechnen({
   required Iterable<StandardBuch> buecher,
   Map<String, int> reihenfolge = const {},
   Set<String> mitUebung = const {},
+  Map<String, Set<String>> uebungZusatzNiveaus = const {},
   Iterable<FesteUebungEingabe> feste = const [],
 }) {
   final woerter = <String, List<String>>{};
@@ -191,6 +192,14 @@ StandardDecks standardDecksBerechnen({
     }
     if (_niveaus.contains(niveau) && mitUebung.contains(id)) {
       dazu('$standardDeckPraefix$standardUebungenSchluessel:$niveau', id);
+    }
+    // Übungen mit Mindestniveau (Lukas 2026-12-21: Konjunktiv II ⇒ B2):
+    // das Wort liegt zusätzlich in «Übungen › <dieses Niveau>»; dort zählen
+    // nur diese Übungen (leitner_controller.dart, uebungNiveau).
+    for (final n in uebungZusatzNiveaus[id] ?? const <String>{}) {
+      if (_niveaus.contains(n) && n != niveau) {
+        dazu('$standardDeckPraefix$standardUebungenSchluessel:$n', id);
+      }
     }
     if (_niveaus.contains(niveau) && wortschatzIstMehrdeutig(k)) {
       dazu('${standardDeckPraefix}mehrdeutig:$niveau', id);

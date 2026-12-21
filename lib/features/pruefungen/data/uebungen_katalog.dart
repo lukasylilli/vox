@@ -79,7 +79,8 @@ final _lektionId = RegExp(
 /// Die Sammlung in fester Reihenfolge: Niveau (A1 … C2), Lektion, Wort in der
 /// Lektion, Übungsart (Reihenfolge von [uebungenNeu]).
 class UebungenKatalog {
-  UebungenKatalog._(this.eintraege, this.themenJeWort, this._rangJeWort);
+  UebungenKatalog._(this.eintraege, this.themenJeWort, this._rangJeWort,
+      [this._rangJeUebung = const {}]);
 
   static final leer = UebungenKatalog._(const [], const {}, const {});
 
@@ -89,6 +90,14 @@ class UebungenKatalog {
   final Map<String, Set<String>> themenJeWort;
 
   final Map<String, int> _rangJeWort;
+
+  /// `wortId|übung` → Platz (Übungen mit Mindestniveau, z. B. Konjunktiv
+  /// II ⇒ B2, stehen bei ihrem Niveau, nicht beim Wort — [uebungNiveau]).
+  final Map<String, int> _rangJeUebung;
+
+  /// Platz EINER Übung in der festen Reihenfolge (für den Leitner).
+  int rangUebung(String wortId, String uebung) =>
+      _rangJeUebung['$wortId|$uebung'] ?? rang(wortId);
 
   /// Platz eines Worts in der festen Reihenfolge (A1 Lektion 1 zuerst);
   /// Wörter außerhalb der Sammlung ganz hinten. Für den Leitner: Übungen
@@ -179,12 +188,21 @@ UebungenKatalog uebungenKatalogBerechnen({
     final n = niveauOrdnung[a.niveau]!.compareTo(niveauOrdnung[b.niveau]!);
     return n != 0 ? n : a.nummer.compareTo(b.nummer);
   });
+  // Ein Wort kann in Lektionen zweier Niveaus liegen: in seinem eigenen und
+  // in dem einer Übung mit Mindestniveau (uebungMindestNiveau — Lukas
+  // 2026-12-21). Jede Übung steht nur beim Niveau, das [uebungNiveau] sagt.
+  final gesehenWort = <String>{};
   for (final l in lektionen) {
     for (final w in l.woerter) {
       final e = byId[w];
-      if (e == null || rang.containsKey(w)) continue;
-      rang[w] = rang.length;
+      if (e == null || !gesehenWort.add('$w|${l.niveau}')) continue;
+      rang.putIfAbsent(w, () => rang.length);
+      final wortNiveau = '${e['niveau'] ?? ''}'.toLowerCase();
       for (final u in uebungenNeu) {
+        if (uebungNiveau(u, wortNiveau) != l.niveau &&
+            niveauOrdnung.containsKey(wortNiveau)) {
+          continue;
+        }
         if (uebungPasst(u, e, byId)) {
           woerter.add((
             wortId: w,
@@ -228,8 +246,12 @@ UebungenKatalog uebungenKatalogBerechnen({
   }
   // Reihenfolge im Leitner = Reihenfolge der Sammlung (Niveau zuerst).
   rang.clear();
+  final rangUebung = <String, int>{};
   for (final e in eintraege) {
     rang.putIfAbsent(e.schluessel, () => rang.length);
+    if (!e.istFest) {
+      rangUebung.putIfAbsent('${e.wortId}|${e.uebung}', () => rangUebung.length);
+    }
   }
   final themen = <String, Set<String>>{};
   for (final b in buecher) {
@@ -237,7 +259,7 @@ UebungenKatalog uebungenKatalogBerechnen({
       if (rang.containsKey(w)) (themen[w] ??= {}).add(b.id);
     }
   }
-  return UebungenKatalog._(eintraege, themen, rang);
+  return UebungenKatalog._(eintraege, themen, rang, rangUebung);
 }
 
 /// Gewählte Filter von Prüfungen::Übungen. Innerhalb eines Bereichs ODER,
