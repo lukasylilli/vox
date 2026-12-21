@@ -33,6 +33,8 @@ Map<String, Map<String, dynamic>> _byId() {
       'niveau': k['niveau'],
       'uebersetzung': k['uebersetzung'],
       'zv': ?zv[id],
+      'formen3': ?vokabFormen3(k),
+      'unregelm': ?vokabUnregelmEintrag(k),
     };
   }
   return out;
@@ -77,7 +79,7 @@ void main() {
 
   test('jede Übungsart; eine Antwort; nie in der Frage; Form angegeben', () {
     final zahl = <String, int>{};
-    for (final e in satzKarten) {
+    for (final e in byId.values) {
       for (final u in uebungenZv) {
         if (!uebungPasst(u, e, byId)) continue;
         zahl[u] = (zahl[u] ?? 0) + 1;
@@ -104,6 +106,41 @@ void main() {
     expect(zahl[uebungZvFehler], 128);
     expect(zahl[uebungZvPartizip], greaterThan(50));
     expect(zahl[uebungZvHilfsverb], zahl[uebungZvPartizip]);
+    // Nachtrag 2026-12-21 (wie Deck ④–⑥).
+    expect(zahl[uebungZvBedeutung], 128);
+    expect(zahl[uebungZvOrdnen], 128);
+    expect(zahl[uebungZvFormen], 10);
+    expect(zahl[uebungZvSchreiben], greaterThan(4));
+  });
+
+  test('Bausteine: ergeben den Satz; Bedeutung: Gegenstück unter den Optionen',
+      () {
+    for (final e in satzKarten) {
+      final z = e['zv'] as Map;
+      final satz = zvText('${z['satz']}');
+      final f = uebungKarte(uebungZvOrdnen, e, byId)!;
+      expect('${f.antwort}.', satz, reason: '${e['id']}');
+      expect(f.bausteine.join(' '), isNot(f.antwort));
+      final b = uebungKarte(uebungZvBedeutung, e, byId)!;
+      final texte = [for (final o in b.optionen) b.optionenText![o]!['fa']];
+      final g = byId['${z['gegen']}']!['zv'] as Map;
+      expect(texte, containsAll([z['fa'], g['fa']]), reason: '${e['id']}');
+      expect(texte.toSet().length, 4);
+    }
+  });
+
+  test('Verbkarten: hing ⇄ hängte, gehangen ⇄ gehängt, sich gesetzt', () {
+    String formen(String id) =>
+        uebungKarte(uebungZvFormen, byId[id]!, byId)!.antwort;
+    expect(formen('verb_haengen'), 'hängt · hing · hat gehangen');
+    expect(formen('verb_haengen_5'), 'hängt · hängte · hat gehängt');
+    expect(formen('verb_setzen'), 'setzt sich · setzte sich · hat sich gesetzt');
+    expect(formen('verb_liegen'), 'liegt · lag · hat gelegen');
+    // Satzkarten bekommen keine Verbkarten-Übung und umgekehrt.
+    for (final e in satzKarten) {
+      expect(uebungPasst(uebungZvFormen, e, byId), isFalse);
+    }
+    expect(uebungPasst(uebungZvOrdnen, byId['verb_legen']!, byId), isFalse);
   });
 
   test('richtig oder falsch: die falschen Fassungen sind nie der Satz', () {

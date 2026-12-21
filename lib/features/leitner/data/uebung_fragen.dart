@@ -169,6 +169,10 @@ export 'positions_fragen.dart'
         uebungZvSatz,
         uebungZvUmbau,
         uebungZvFehler,
+        uebungZvBedeutung,
+        uebungZvOrdnen,
+        uebungZvSchreiben,
+        uebungZvFormen,
         zvRichtig,
         zvFalsch;
 export 'modal_fragen.dart'
@@ -276,6 +280,8 @@ const uebungenImmerSchreiben = {
   uebungZvKasus,
   uebungZvSatz,
   uebungZvUmbau,
+  uebungZvSchreiben,
+  uebungZvFormen,
 };
 
 /// Mindestniveau einer Übungsart (Lukas 2026-12-21, «۴ف»: «اگ konj 2 باشه،

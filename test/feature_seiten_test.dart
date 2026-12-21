@@ -30,6 +30,8 @@ import 'package:vox/features/konnektoren/screens/konnektoren_grammar_screen.dart
 import 'package:vox/features/konnektoren/screens/konnektoren_home_screen.dart';
 import 'package:vox/features/modalverben/controllers/modalverben_controller.dart';
 import 'package:vox/features/modalverben/screens/modalverben_list_screen.dart';
+import 'package:vox/features/positionsverben/controllers/positionsverben_controller.dart';
+import 'package:vox/features/positionsverben/screens/positionsverben_list_screen.dart';
 import 'package:vox/features/nvv/controllers/nvv_controller.dart';
 import 'package:vox/features/nvv/screens/nvv_grammar_screen.dart';
 import 'package:vox/features/nvv/screens/nvv_home_screen.dart';
@@ -90,6 +92,7 @@ void main() {
     await _laden(quelle, 'verb_praep', verbPraepProvider);
     await _laden(quelle, 'verb_praep_grammar', verbPraepGrammarProvider);
     await _laden(quelle, 'modalverben', modalVerbenProvider);
+    await _laden(quelle, 'positionsverben', positionKartenProvider);
     await _laden(quelle, 'nvv', nvvPhrasesProvider);
     await _laden(quelle, 'redemittel_goethe_b2', redemittelGoetheB2Provider);
     await _laden(quelle, 'redemittel_oesd_b2', redemittelOesdB2Provider);
@@ -117,6 +120,7 @@ void main() {
       'verb_praep',
       'verb_praep_grammar',
       'modalverben',
+      'positionsverben',
       'nvv',
       'redemittel_goethe_b2',
       'redemittel_oesd_b2',
@@ -148,6 +152,7 @@ void main() {
       'Redemittel 10×10 · Grammatik': () =>
           const Redemittel1010GrammarScreen(),
       'Modalverben': () => const ModalverbenListScreen(),
+      'Positionsverben': () => const PositionsverbenListScreen(),
       'Unregelmäßige Verben': () => const UnregelmListScreen(),
       'Unregelmäßige Verben · Grammatik': () => const UnregelmGrammarScreen(),
       'Sprechen': () => const SprechenHomeScreen(),

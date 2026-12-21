@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-21 — دک ⑨ با دک‌های دیگر مقایسه شد** (Lukas: «اگ چیزی هست ک بقیه دک ها دارن و این نداره، اضافه کن»): چهار نوع تمرین تازه `zv_bedeutung`، `zv_ordnen` (روی کارت‌های جمله)، `zv_schreiben`، `zv_formen` (روی کارت‌های فعل)؛ داده `ordnen`/`ordnen_auch` در `positionsverben_uebungen.json`؛ `formen3` برای کارت‌های دک ⑨ در `vokab_index.dart`؛ صفحه در `feature_seiten_test`؛ UEBUNGEN «۴ص».
+
 - **2026-12-21 — دک ⑨ Positionsverben ساخته شد** (Lukas: دک جدا در Auswendiglernen، کامل طبق قواعد): کتاب `positionsverben` (۱۰ کارت + ۱۲۸ کارت جمله `zusammenfassung_*_position_*`)، محتوای دک روی ۱۰ کارت، `lib/features/positionsverben/`، گرامر `positionsverben_grammar.json` (+ ۲ آموزش ویژه)، کاتالوگ گرامر، کاشی/مسیر/پرچم/جست‌وجو/Prüfungen، تمرین‌ها `positions_fragen.dart` (هفت نوع، ۷۵۴ تمرین؛ کل دک با تمرین‌های کارت‌های فعل ۸۱۸)، فیلد `zv` در فهرست کلمه‌ها، کلید `positionsverben` در `vokab_schema.dart` و پرامپت؛ نگهبان `test/positions_fragen_test.dart`؛ UEBUNGEN «۴ص».
 
 - **2026-12-21 — اصلاح Lukas: فقط Hochdeutsch** — در تمرین‌های دک ⑥ «ist gelegen / gesessen / gestanden / gehangen» دیگر درست حساب نمی‌شود (فقط hat …)؛ قاعده‌ی تازه REGELN 5.8 (تفاوت‌های منطقه‌ای فقط نکته داخل پرانتز)؛ نگهبان در `test/unregelm_satz_fragen_test.dart`. خواسته‌ی دوم Lukas (تمرین‌های زیاد liegen/legen، sitzen/setzen، stehen/stellen، hängen/hängen) ⇒ طرح در UEBUNGEN «۴ف» بخش «🪑»، ⛔ منتظر تأیید.

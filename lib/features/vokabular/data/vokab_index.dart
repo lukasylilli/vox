@@ -179,7 +179,10 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
     if (karte['kasus_karte'] is Map ||
         const {'obligatorisch', 'optional'}.contains(details['reflexiv']) ||
         vokabPraefixEintrag(karte) != null ||
-        vokabUnregelmEintrag(karte) != null)
+        vokabUnregelmEintrag(karte) != null ||
+        // Deck ⑨ (Lukas 2026-12-21): zv_formen auf den zehn Verbkarten.
+        ((karte['deck_hinweise'] as List?) ?? const [])
+            .any((h) => h is Map && h['quelle'] == 'positionsverben'))
       'formen3': ?vokabFormen3(karte),
     // Zusammenfassungskarte: Formen/Präpositionen für Liste und Lernkarte;
     // Satzkarte (Deck ③): Satz + Kasusrollen.
@@ -1148,7 +1151,9 @@ const vokabPositionDatei = 'assets/data/positionsverben_uebungen.json';
 /// `karte`, `zeit`, `zustand`, `satz` (Markierung siehe
 /// positions_fragen.dart), `fa`, `en`, `gegen` (Satzkarte des Gegenstücks:
 /// liegen ⇄ legen …), `wahl` (falsche Optionen) und `falsch` (falsche
-/// Fassungen des Satzes). Unvollständige Zeilen fallen weg.
+/// Fassungen des Satzes), dazu `ordnen` (Bausteine mit «|») und
+/// `ordnen_auch` (weitere richtige Reihenfolgen), wenn vorhanden.
+/// Unvollständige Zeilen fallen weg.
 Map<String, Map<String, dynamic>> vokabPositionZeilen(Object? daten) {
   if (daten is! Map) return const {};
   final karten = daten['karten'];
@@ -1169,6 +1174,8 @@ Map<String, Map<String, dynamic>> vokabPositionZeilen(Object? daten) {
         'falsch',
       ])
         f: value[f],
+      if (value['ordnen'] is String) 'ordnen': value['ordnen'],
+      if (value['ordnen_auch'] is List) 'ordnen_auch': value['ordnen_auch'],
     };
   }
   return out;
