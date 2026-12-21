@@ -581,6 +581,9 @@ void main() {
         positionDaten: File(vokabPositionDatei).existsSync()
             ? jsonDecode(File(vokabPositionDatei).readAsStringSync())
             : null,
+        modalDaten: File(vokabModalSatzDatei).existsSync()
+            ? jsonDecode(File(vokabModalSatzDatei).readAsStringSync())
+            : null,
       );
       expect(
         aufPlatte.keys.toSet(),

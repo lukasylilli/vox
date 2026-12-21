@@ -909,6 +909,12 @@ screens/
 controllers/ + models/                 — controller، فیلتر، VerbPraep model
 ```
 
+#### lib/features/leitner/data/modal_satz_fragen.dart [x] ✅ (2026-12-21, deck ⑦ دور دوم)
+```
+دوازده نوع md_* روی کارت‌های جمله‌ی دک ⑦ (معنی، معنی برعکس، فعل‌ها تایپی، صرف مُدال، زمان، فاعل، فعل دوم، zu، کاربرد، هم‌معنی، درست/غلط، چیدن)
+داده: assets/data/modalverben_uebungen.json ⇒ فیلد `md` (vokabModalSatzZeilen در vokab_index.dart) · نگهبان test/modal_satz_fragen_test.dart
+```
+
 #### lib/features/positionsverben/ [x] ✅ (2026-12-21, deck ⑨)
 ```
 controllers/positionsverben_controller.dart — کارت‌های کتاب positionsverben (`positionKartenProvider`)؛ داده‌ی جدای دک ندارد (Prinzip 9)

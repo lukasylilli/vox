@@ -441,7 +441,11 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
         final r = d['kasus_rollen'];
         // Deck ⑧ Konnektoren (Lukas 2026-12-16): geübt wird der Satzbau
         // um den Konnektor, nicht der Kasus ⇒ kasus_rollen dort freiwillig.
-        if (r == null && d['deck'] == 'konnektoren') {
+        // Deck ⑦ Modalverben (2026-12-21, «۴ق»): geübt werden Bedeutung und
+        // Verbformen um das Modalverb (viele Sätze ohne Objekt, «Er muss
+        // krank sein») ⇒ ebenso freiwillig.
+        if (r == null &&
+            (d['deck'] == 'konnektoren' || d['deck'] == 'modalverben')) {
         } else if (r is! Map || r.isEmpty) {
           fehler.add('[$label] zusammenfassung: Satzkarte braucht kasus_rollen');
         } else {

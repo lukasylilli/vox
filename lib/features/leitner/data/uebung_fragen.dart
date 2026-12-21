@@ -44,6 +44,7 @@ import 'refl_satz_fragen.dart';
 import 'trenn_satz_fragen.dart';
 import 'unregelm_satz_fragen.dart';
 import 'positions_fragen.dart';
+import 'modal_satz_fragen.dart';
 
 export 'kasus_fragen.dart' show uebungenKasus;
 export 'reflexiv_fragen.dart'
@@ -159,6 +160,26 @@ export 'unregelm_satz_fragen.dart'
         uebungUnr2Falle,
         uebungUnr2Imperativ,
         uebungUnr2Ordnen;
+export 'modal_satz_fragen.dart'
+    show
+        uebungenMd,
+        uebungMdBedeutung,
+        uebungMdUmgekehrt,
+        uebungMdSatz,
+        uebungMdModal,
+        uebungMdZeit,
+        uebungMdPerson,
+        uebungMdVollverb,
+        uebungMdZu,
+        uebungMdGebrauch,
+        uebungMdUmschreibung,
+        uebungMdFehler,
+        uebungMdOrdnen,
+        mdRichtig,
+        mdFalsch,
+        mdMitZu,
+        mdOhneZu,
+        mdGebrauchText;
 export 'positions_fragen.dart'
     show
         uebungenZv,
@@ -282,6 +303,12 @@ const uebungenImmerSchreiben = {
   uebungZvUmbau,
   uebungZvSchreiben,
   uebungZvFormen,
+  // Deck ⑦ zweite Runde (Lukas 2026-12-21, «۴ق»): Modalverb, Zeit und
+  // Person werden getippt.
+  uebungMdSatz,
+  uebungMdModal,
+  uebungMdZeit,
+  uebungMdPerson,
 };
 
 /// Mindestniveau einer Übungsart (Lukas 2026-12-21, «۴ف»: «اگ konj 2 باشه،
@@ -416,6 +443,8 @@ const uebungenNeu = [
   uebungModalStellung,
   uebungModalPerfekt,
   uebungModalHoeflich,
+  // Deck ⑦ zweite Runde (Lukas 2026-12-21, «۴ق») — Reihenfolge seiner Liste.
+  ...uebungenMd,
   // Deck ⑧ — die sechs von 2026-12-17 zuerst (Reihenfolge von Lukas).
   uebungKonnUmgekehrt,
   uebungKonnSchreiben,
@@ -803,6 +832,7 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   }
   if (uebungenUnr2.contains(uebung)) return unr2UebungPasst(uebung, e, byId);
   if (uebungenZv.contains(uebung)) return zvUebungPasst(uebung, e, byId);
+  if (uebungenMd.contains(uebung)) return mdUebungPasst(uebung, e, byId);
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -876,6 +906,9 @@ UebungFrage? uebungFrage(
   }
   if (uebungenUnr2.contains(uebung)) {
     return unr2UebungFrage(uebung, e, byId, zufall: r);
+  }
+  if (uebungenMd.contains(uebung)) {
+    return mdUebungFrage(uebung, e, byId, zufall: r);
   }
   if (uebungenZv.contains(uebung)) {
     return zvUebungFrage(uebung, e, byId, zufall: r);

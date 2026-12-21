@@ -86,6 +86,9 @@ void main() {
             : null,
         positionDaten: File(vokabPositionDatei).existsSync()
             ? jsonDecode(File(vokabPositionDatei).readAsStringSync())
+            : null,
+        modalDaten: File(vokabModalSatzDatei).existsSync()
+            ? jsonDecode(File(vokabModalSatzDatei).readAsStringSync())
             : null);
   } on VokabIndexFehler catch (e) {
     fehler.addAll(e.gruende);

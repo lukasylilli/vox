@@ -481,8 +481,14 @@ void main() {
     });
 
     test('andere Decks brauchen kasus_rollen weiterhin', () {
-      final p = vokabPruefeKarte(satz('modalverben'));
+      final p = vokabPruefeKarte(satz('positionsverben'));
       expect(p.fehler.join(), contains('kasus_rollen'));
+    });
+
+    // Deck ⑦ Modalverben (2026-12-21, «۴ق»): viele Sätze ohne Objekt.
+    test('Modalverben: ohne kasus_rollen gültig', () {
+      final p = vokabPruefeKarte(satz('modalverben'));
+      expect(p.fehler, isEmpty);
     });
 
     test('falsche kasus_rollen bleiben auch bei Konnektoren ein Fehler', () {

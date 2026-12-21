@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-21 — دک ⑦ Modalverben: تمرین‌ها** (Lukas: معنی، معنی برعکس، صرف در زمان‌ها و ضمیرها، شکل فعل دوم، گمراه کردن با zu، انواع کاربرد طبق گرامر دک): ۲۲۰ کارت جمله‌ی تازه (`zusammenfassung_*_modal_4…`) برای همه‌ی بخش‌های گرامر، داده `assets/data/modalverben_uebungen.json` (فیلد `md`)، دوازده نوع در `modal_satz_fragen.dart`، `kasus_rollen` برای این دک اختیاری (`vokab_schema.dart`)، پاراگراف پرامپت، تست `modal_satz_fragen_test.dart` (+ دو تست قدیمی هماهنگ شد)؛ ۱۲۱ ⇐ ۲٬۲۵۰ تمرین؛ UEBUNGEN «۴ق».
+
 - **2026-12-21 — چک‌لیست دک Auswendiglernen در PLAN** (Lukas: «در پلن ثبت کن که هر دک باید چه چیزایی داشته باشه»): بخش تازه‌ی «🧩 چک‌لیست دک Auswendiglernen» (۱۸ بند: کارت‌ها، تمرین‌ها، صفحه‌ها و جاها، تست و ثبت) از مقایسه‌ی دک ⑨.
 
 - **2026-12-21 — دک ⑨ با دک‌های دیگر مقایسه شد** (Lukas: «اگ چیزی هست ک بقیه دک ها دارن و این نداره، اضافه کن»): چهار نوع تمرین تازه `zv_bedeutung`، `zv_ordnen` (روی کارت‌های جمله)، `zv_schreiben`، `zv_formen` (روی کارت‌های فعل)؛ داده `ordnen`/`ordnen_auch` در `positionsverben_uebungen.json`؛ `formen3` برای کارت‌های دک ⑨ در `vokab_index.dart`؛ صفحه در `feature_seiten_test`؛ UEBUNGEN «۴ص».

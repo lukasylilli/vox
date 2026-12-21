@@ -513,7 +513,8 @@ Map<String, String> vokabIndexBauen(
     Object? reflDaten,
     Object? trennDaten,
     Object? unregelmDaten,
-    Object? positionDaten}) {
+    Object? positionDaten,
+    Object? modalDaten}) {
   final eintraege = vokabIndexEintraege(kartenNachPfad);
   // Deck ① (Lukas 2026-12-19): Karten des Buchs «Nomen · Verb · Adjektiv +
   // Präposition» — nur sie bekommen die Übungen von nva_fragen.dart.
@@ -563,6 +564,13 @@ Map<String, String> vokabIndexBauen(
   final zv = vokabPositionZeilen(positionDaten);
   for (final e in eintraege) {
     if (zv[e['id']] case final z?) e['zv'] = z;
+  }
+  // Deck ⑦ Modalverben (Lukas 2026-12-21, «۴ق»): jede Satzkarte bekommt das
+  // Feld `md` (Markierung, Gebrauch, abgeleitete Übungsdaten) —
+  // modal_satz_fragen.dart liest nur den Index.
+  final md = vokabModalSatzZeilen(modalDaten);
+  for (final e in eintraege) {
+    if (md[e['id']] case final z?) e['md'] = z;
   }
   // Deck ⑧ (Lukas 2026-12-16, ۴ک (د)): die Deck-Zeilen hängen an der Karte
   // ihrer Bedeutung (Feld `karte`) — die sieben Übungen lesen nur den Index.
@@ -1176,6 +1184,31 @@ Map<String, Map<String, dynamic>> vokabPositionZeilen(Object? daten) {
         f: value[f],
       if (value['ordnen'] is String) 'ordnen': value['ordnen'],
       if (value['ordnen_auch'] is List) 'ordnen_auch': value['ordnen_auch'],
+    };
+  }
+  return out;
+}
+
+/// Übungen von Deck ⑦ Modalverben (Lukas 2026-12-21, «۴ق»).
+const vokabModalSatzDatei = 'assets/data/modalverben_uebungen.json';
+
+/// Deck ⑦: [vokabModalSatzDatei] ⇒ je Satzkarte das Index-Feld `md`
+/// (Felder siehe modal_satz_fragen.dart). Pflicht: `karte`, `satz`, `fa`,
+/// `en`, `gebrauch`, `zeit`, `person`; die übrigen (abgeleiteten) Felder
+/// kommen mit, wenn sie da sind. Unvollständige Zeilen fallen weg.
+Map<String, Map<String, dynamic>> vokabModalSatzZeilen(Object? daten) {
+  if (daten is! Map) return const {};
+  final karten = daten['karten'];
+  if (karten is! Map) return const {};
+  final out = <String, Map<String, dynamic>>{};
+  for (final MapEntry(:key, :value) in karten.entries) {
+    if (value is! Map) continue;
+    final ok = [
+      'karte', 'satz', 'fa', 'en', 'gebrauch', 'zeit', 'person',
+    ].every((f) => value[f] is String);
+    if (!ok) continue;
+    out['$key'] = {
+      for (final MapEntry(:key, :value) in value.entries) '$key': value,
     };
   }
   return out;

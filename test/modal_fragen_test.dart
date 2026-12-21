@@ -116,8 +116,10 @@ void main() {
       }
     }
     expect(drei, greaterThan(0));
+    // Seit Deck ⑦ zweite Runde (2026-12-21) hat jede Karte viele Sätze —
+    // die Perfekt-Form mit drei Teilen kommt bei können weiter vor.
     final k = _alle(uebungModalStellung, karte('verb_koennen'), byId);
-    expect(k.map((f) => f.antwort), contains('haben sehen können'));
+    expect(k.map((f) => f.antwort.split(' ').length), contains(3));
   });
 
   test('perfekt: letzter Infinitiv getippt (können, nicht gekonnt)', () {
