@@ -791,11 +791,39 @@
 | امری | `unr2_imperativ` | du / ihr / Sie ⇐ تایپی بدون «!» (Fahr ab / Fahre ab هر دو درست) |
 | چیدن کلمه‌ها | `unr2_ordnen` | جمله‌ی فرعی با Perfekt؛ ترتیب‌های دیگرِ درست در `ordnen_auch` |
 
-**یک جواب:** زمان همیشه در راهنماست؛ تکه‌ای که در خود سؤال هست هرگز جای خالی نیست؛ جمله‌ای که فعل کمکی‌اش جای دیگری از جمله هم آمده برای تمرین فعل کمکی استفاده نمی‌شود. **شکل‌های درستِ دیگر هم قبول:** `ist gelegen / gesessen / gestanden / gehangen` (جنوب آلمان و اتریش؛ کارت haben دارد)، `du fandest / fandst`، `du bäckst / backst`، امری با یا بی -e. **قاعده‌ی ۳ (حدس نه):** امری برای ۳۵ فعل که امری معنادار ندارند (gefallen، leidtun، stattfinden، liegen …) و برای فعل‌های وجهی ساخته نشد؛ stattfinden و پنج فعل مشابه فقط در سوم‌شخص؛ Partizip II وقتی عین مصدر است (vergessen، bekommen …) در «کدام درست است» پرسیده نمی‌شود. **حداقل سطح:** قاعده‌ی تازه‌ی عمومی `uebungMindestNiveau` (PROJECT_MAP بخش 🎚️): تمرین Konjunktiv II فعل A1 مثل fahren در «Übungen › B2» و در فیلتر B2 است، Konjunktiv I در C1. **نگهبان:** `test/unregelm_satz_fragen_test.dart` + `test/uebung_offensichtlich_test.dart` + `test/uebung_antwortform_test.dart` (برچسب «Verbzusatz» در خانه‌ها پذیرفته شد).
+**یک جواب:** زمان همیشه در راهنماست؛ تکه‌ای که در خود سؤال هست هرگز جای خالی نیست؛ جمله‌ای که فعل کمکی‌اش جای دیگری از جمله هم آمده برای تمرین فعل کمکی استفاده نمی‌شود. **فقط Hochdeutsch (اصلاح Lukas، 2026-12-21، REGELN 5.8):** `hat gelegen / gesessen / gestanden / gehangen` تنها جواب درست است؛ «ist gelegen» (جنوب آلمان/اتریش) فقط نکته‌ی داخل پرانتز روی کارت است، نه جواب درست (روز اول اشتباهاً قبول می‌شد — اصلاح شد). **شکل‌های درستِ دیگر هم قبول:** `du fandest / fandst`، `du bäckst / backst`، امری با یا بی -e. **قاعده‌ی ۳ (حدس نه):** امری برای ۳۵ فعل که امری معنادار ندارند (gefallen، leidtun، stattfinden، liegen …) و برای فعل‌های وجهی ساخته نشد؛ stattfinden و پنج فعل مشابه فقط در سوم‌شخص؛ Partizip II وقتی عین مصدر است (vergessen، bekommen …) در «کدام درست است» پرسیده نمی‌شود. **حداقل سطح:** قاعده‌ی تازه‌ی عمومی `uebungMindestNiveau` (PROJECT_MAP بخش 🎚️): تمرین Konjunktiv II فعل A1 مثل fahren در «Übungen › B2» و در فیلتر B2 است، Konjunktiv I در C1. **نگهبان:** `test/unregelm_satz_fragen_test.dart` + `test/uebung_offensichtlich_test.dart` + `test/uebung_antwortform_test.dart` (برچسب «Verbzusatz» در خانه‌ها پذیرفته شد).
 
 **چهار جا ✅:** همان فهرست (`uebungenNeu` / `uebungPasst`): Prüfungen::Übungen (موضوع `unregelmaessige_verben`)، دکمه‌ی 🏋 Auswendiglernen، لینک گرامر، لایتنر «Übungen › سطح › درس».
 
 **گزارش (2026-12-21):** دک ⑥ — ۱۷۰ کلمه؛ دوازده نوع تازه = **۱٬۹۵۱ تمرین** (هر کدام از ۹ نوع ۱۷۰ + کدام درست است ۱۶۸ + جدول ۱۶۴ + امری ۱۲۹)، در کنار شش نوع قدیمی.
+
+#### 🪑 خواسته‌ی Lukas (2026-12-21): liegen/legen · sitzen/setzen · stehen/stellen · hängen/hängen — ⛔ منتظر تأیید طرح
+
+**متن پیام Lukas (عیناً، حذف نشود):**
+
+> یکی از تصمیم هات اشتباهه … اپ فقط Hochdeutsch یاد میده، اگه قاعده ای توی اتریش یا جای خاصی فرق داره، حتما فقط بصورت نکته گفته بشه و نه قاعده، یک نکته داخل پرانتز. پس طبق متنی ک دادم تمرین های مربوطه رو اصلاح کن، همچنین حتما این تمرین هارو تعدادشون رو خیلی بیشتر کن چون خیلی مهم اند.
+>
+> فرق اویزان کردن و اویزان بودن
+> نشستن نشاندن
+> ایستادن و کسی رو جایی قرار دادن
+> خوابیده قرار داشتن و خواباندن
+> Liegen legen stehen stellen hängen setzen sitzen
+
+(Lukas متنی هم فرستاد: «Die Verben liegen, sitzen, stehen und hängen – Perfekt im Hochdeutschen»: hat gelegen/gesessen/gestanden/gehangen، جفت‌های حالت ⇄ تغییر حالت، Wo? + Dativ ⇄ Wohin? + Akkusativ، hing/gehangen ⇄ hängte/gehängt، اشتباه‌های رایج، آزمون ۸ سؤالی.)
+
+**✅ اصلاح اول انجام شد:** فقط Hochdeutsch (REGELN 5.8).
+
+**طرح Claude (برای تأیید):** کارت‌ها همه موجودند — حالت: `verb_liegen` (دراز کشیدن)، `verb_liegen_2` (قرار داشتن)، `verb_sitzen`، `verb_stehen` (ایستادن)، `verb_haengen` (آویزان بودن) · تغییر حالت: `verb_legen`، `verb_setzen` (sich setzen)، `verb_setzen_2` (نشاندن)، `verb_stellen`، `verb_haengen_5` (آویزان کردن). داده‌ی تازه: حدود ۴۰ جمله برای هر جفت (≈ ۱۶۰)، در Präsens، Präteritum، Perfekt، Plusquamperfekt، با ضمیرهای مختلف، همیشه با Wo/Wohin.
+
+| نوع پیشنهادی | شکل |
+|---|---|
+| `zv_wahl` | جای خالی ⇐ کدام فعل؟ (Ich ___ das Buch auf den Tisch. ⇐ lege / liege) |
+| `zv_partizip` | Partizip II درست، تایپی (gehangen ⇄ gehängt، gelegen ⇄ gelegt …) |
+| `zv_hilfsverb` | hat/hatte … تایپی (فقط Hochdeutsch) |
+| `zv_kasus` | Wo? یا Wohin? ⇐ آرتیکل تایپی (auf ___ Tisch ⇐ dem / den) |
+| `zv_satz` | فقط ترجمه («کتاب را روی میز گذاشتم») ⇐ فعل تایپی |
+| `zv_umbau` | جمله‌ی حالت ⇐ جمله‌ی تغییر حالت (Das Bild hängt an der Wand. ⇐ Ich ___ das Bild an ___ Wand.) |
+| `zv_fehler` | درست یا غلط؟ (Ich habe das Bild gehangen. ✗) |
 
 ### 📌 سه خواسته‌ی Lukas برای بعد (2026-12-20) — ⛔ فقط ثبت، ساخت بعد از اتمام تمرین‌های دک‌های Auswendiglernen
 

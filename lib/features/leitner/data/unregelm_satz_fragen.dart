@@ -29,7 +29,7 @@
 //          Konjunktiv-Sätze kommen NUR in unr2_hilfs_k2 / _k1 vor.
 //          EINE richtige Antwort (Lukas 2026-12-07/17): die Zeit steht immer
 //          im Hinweis; ein Teil, der wörtlich schon in der Frage steht, ist
-//          nie Lücke; regionale Formen (ist gelegen, ist gesessen …) und
+//          nie Lücke; nur Hochdeutsch (hat gelegen, nie «ist gelegen»);
 //          Doppelformen (du fandest / fandst) zählen als richtig.
 //          Rein — test/unregelm_satz_fragen_test.dart.
 import 'dart:math';
@@ -211,37 +211,9 @@ bool _verraten(String text, String antwort) => _wort(antwort).hasMatch(text);
 
 // ── Regionale Formen und Doppelformen (zählen ebenfalls als richtig) ─────
 
-/// Süddeutsch/österreichisch mit «sein» (Duden: «hat/ist gelegen» …) —
-/// die Karte nennt «haben», «ist gelegen» ist in Österreich die Regel.
-const _seinRegional = {
-  'verb_liegen_2',
-  'verb_sitzen',
-  'verb_stehen_6',
-  'verb_haengen',
-};
-
-const _habenZuSein = {
-  'habe': 'bin',
-  'hast': 'bist',
-  'hat': 'ist',
-  'haben': 'sind',
-  'habt': 'seid',
-  'hatte': 'war',
-  'hattest': 'warst',
-  'hatten': 'waren',
-  'hattet': 'wart',
-  'hätte': 'wäre',
-  'hättest': 'wärst',
-  'hätten': 'wären',
-  'hättet': 'wärt',
-};
-
-/// Weitere richtige Formen eines Hilfsverbs im Satz [s] der Karte [e].
-List<String> _hilfsAuch(Map<String, dynamic> e, UrSatz s, String h) {
-  if (!_seinRegional.contains(e['id'])) return const [];
-  final alt = s.zeit == 'k1' && h == 'habe' ? 'sei' : _habenZuSein[h];
-  return alt == null ? const [] : [alt];
-}
+// Nur Hochdeutsch (Lukas 2026-12-21, docs/REGELN.md 5.8): «ist gelegen /
+// gesessen / gestanden / gehangen» (süddeutsch/österreichisch) ist in
+// keiner Übung richtig — es steht nur als Anmerkung auf der Wortkarte.
 
 /// du/ihr im Präteritum starker Verben: «du fandest / fandst»,
 /// «du lasest / last» (Duden) — beide richtig.
@@ -768,7 +740,6 @@ UebungFrage? unr2UebungFrage(
           'fa': '${s.ueb['fa']} · زمان: $zeit · فعل با «$anfang» شروع می‌شود',
           'en': '${s.ueb['en']} · $zeit · the verb starts with «$anfang»',
         },
-        auch: (t) => t.art == 'H' ? _hilfsAuch(e, s, t.text) : const [],
       );
     case uebungUnr2Zeit:
       final paare = _zeitPaare(e);
@@ -782,7 +753,6 @@ UebungFrage? unr2UebungFrage(
           'en': 'The same sentence in the $zeit · ${b.ueb['en']}',
         },
         vorspann: '${a.text}\n⇒ ',
-        auch: (t) => t.art == 'H' ? _hilfsAuch(e, b, t.text) : const [],
       );
     case uebungUnr2Person:
       final ps = _personen(e);
@@ -818,7 +788,6 @@ UebungFrage? unr2UebungFrage(
           'en': '${s.ueb['en']} · $zeit',
         },
         antwort: h.text,
-        auchRichtig: _hilfsAuch(e, s, h.text),
       );
     case uebungUnr2Tabelle:
       final t = _tabelleFelder(e)!;

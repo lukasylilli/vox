@@ -256,13 +256,26 @@ void main() {
       }
     });
 
-    test('regionale Formen und Doppelformen zählen als richtig', () {
-      final liegen = byId['verb_liegen_2']!;
-      for (var seed = 0; seed < 20; seed++) {
-        final f = unr2UebungFrage(uebungUnr2Hilfsverb, liegen, byId,
-            zufall: Random(seed))!;
-        if (f.antwort == 'hat') expect(f.richtig('ist'), isTrue);
-        if (f.antwort == 'hatten') expect(f.richtig('waren'), isTrue);
+    test('nur Hochdeutsch: «ist gelegen» falsch; Doppelformen richtig', () {
+      // Lukas 2026-12-21 (REGELN 5.8): regionale Formen nur als Anmerkung.
+      for (final id in const [
+        'verb_liegen_2',
+        'verb_sitzen',
+        'verb_stehen_6',
+        'verb_haengen',
+      ]) {
+        for (final u in const [uebungUnr2Hilfsverb, uebungUnr2HilfsK2]) {
+          for (var seed = 0; seed < 10; seed++) {
+            final f = unr2UebungFrage(u, byId[id]!, byId,
+                zufall: Random(seed))!;
+            expect(f.antwort, startsWith('h'), reason: '$id ${f.frage}');
+            for (final x in const [
+              'ist', 'sind', 'war', 'waren', 'wäre', 'wären', 'sei', 'bin',
+            ]) {
+              expect(f.richtig(x), isFalse, reason: '$id ${f.frage} $x');
+            }
+          }
+        }
       }
       final finden = byId['verb_finden_3']!;
       final t = unr2UebungFrage(uebungUnr2Tabelle, finden, byId,

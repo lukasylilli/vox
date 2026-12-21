@@ -59,6 +59,8 @@
 6. id هیچ کارت منتشرشده‌ای عوض یا حذف نمی‌شود (نگهبان L.1a).
 7. **کلمه‌ی سؤالی برای شخص (`frage_person`) فقط وقتی هست که بعد از آن حرف اضافه واقعاً «آدم» بیاید** (Lukas، 2026-12-13). آزمون: یک جمله‌ی طبیعی با «حرف اضافه + آدم» بساز؛ اگر غلط یا عجیب است ⇒ `null`. مثال: از کسی **برای** چیزی تشکر می‌کنند ⇒ `danken für` فقط «wofür»، هرگز «für wen». همین‌طور gratulieren zu، teilnehmen an، helfen bei، antworten auf، anfangen/beginnen/aufhören mit، bitten um، sich bewerben um. این قاعده بر کپی کلمه‌به‌کلمه از deck مقدم است. نگهبان: `test/frage_person_test.dart` (فهرست جفت‌های «فعل + حرف اضافه» بدون آدم؛ جفت تازه همان‌جا اضافه می‌شود).
 
+8. **فقط Hochdeutsch (Lukas، 2026-12-21):** اپ فقط آلمانی معیار (Hochdeutsch) یاد می‌دهد. اگر قاعده‌ای در اتریش، جنوب آلمان یا سوئیس فرق دارد، فقط به‌صورت **نکته داخل پرانتز** گفته می‌شود، **هرگز قاعده** — در تمرین‌ها هم فقط شکل Hochdeutsch درست است (مثلاً «hat gelegen / gesessen / gestanden / gehangen» درست، «ist gelegen» غلط؛ روی کارت: «(در جنوب آلمان و اتریش: ist gelegen)»). نگهبان: `test/unregelm_satz_fragen_test.dart`.
+
 **حافظه‌ی مرورگر:** VOX و Root-in روی یک نشانی‌اند و حافظه‌ی مرورگر مشترک دارند ⇒ هر کلید تازه‌ی `SharedPreferences` با `vox_` شروع می‌شود؛ کلیدهای قدیمی هرگز عوض نمی‌شوند (نگهبان: `test/speicher_schluessel_test.dart`).
 
 ## ۶. وقتی چیزی خراب شد

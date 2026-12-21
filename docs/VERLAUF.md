@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-21 — اصلاح Lukas: فقط Hochdeutsch** — در تمرین‌های دک ⑥ «ist gelegen / gesessen / gestanden / gehangen» دیگر درست حساب نمی‌شود (فقط hat …)؛ قاعده‌ی تازه REGELN 5.8 (تفاوت‌های منطقه‌ای فقط نکته داخل پرانتز)؛ نگهبان در `test/unregelm_satz_fragen_test.dart`. خواسته‌ی دوم Lukas (تمرین‌های زیاد liegen/legen، sitzen/setzen، stehen/stellen، hängen/hängen) ⇒ طرح در UEBUNGEN «۴ف» بخش «🪑»، ⛔ منتظر تأیید.
+
 - **2026-12-21 — تمرین‌های دک ⑥ ساخته شد** (تأیید Lukas: «طرح عالیه» + تمرین فعل کمکی صرف‌شده، Konj II سطح بالاتر): ۱٬۳۶۰ جمله (`assets/data/unregelm_uebungen.json` ⇒ فیلد `ur`، `vokabUnregelm2Zeilen`)، `lib/features/leitner/data/unregelm_satz_fragen.dart` (دوازده نوع)، ثبت در `uebung_fragen.dart` (+ `teilAuchRichtig` برای شکل‌های درستِ دیگر در خانه‌ها، + `uebungMindestNiveau` / `uebungNiveau`)، سطح در `uebungen_katalog.dart`، `standard_decks.dart`، `leitner_controller.dart`، `uebung_sitzung_screen.dart`؛ ابزار `uebungen_bericht.dart` همان سطح‌ها را می‌گیرد؛ نگهبان `test/unregelm_satz_fragen_test.dart`؛ entscheiden_3 جمله‌ها با sich؛ UEBUNGEN «۴ف»، PROJECT_MAP 🎚️، DATEIEN.
 
 - **2026-12-21 — نوع‌های تمرین دک ⑥ از Lukas** (املا، ترجمه، ترجمه‌ی برعکس، صرف در زمان‌ها، صرف برای ضمیرها + ایده‌ی Claude): متن پیام و طرح Claude (نُه نوع `unr2_*`، حدود ۱٬۰۰۰ جمله‌ی تازه) در `docs/zukunft/UEBUNGEN.md` «۴ف»؛ PLAN: ⛔ منتظر تأیید طرح. هیچ کدی عوض نشد.
