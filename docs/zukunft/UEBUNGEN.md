@@ -725,6 +725,40 @@
 
 **گزارش (2026-12-20):** دک ⑤ — ۱۱۰ ردیف (۱۱۸ کلمه در موضوع)، ۱٬۰۹۴ ⇐ **۱٬۹۸۰ تمرین** (۸۸۶ تمرین تازه: هر کدام از ۸ نوع ۱۱۰ تمرین + doppel ۶).
 
+### ۴ف — دک ⑥ Unregelmäßige Verben: نوع‌های تمرین (Lukas، 2026-12-21) — ⛔ منتظر تأیید طرح
+
+**متن پیام Lukas (عیناً، حذف نشود):**
+
+> دک افعال بی قاعده شامل تمرین های زیر هستش
+>
+> املا
+> ترجمه
+> ترجمه بر عکس
+>
+> و دو تمرین خیلی مهم:
+> صرف فعل در زمان های مختلف
+> صرف فعل برای ضمیر های مختلف
+>
+> اگ خودتم تمرینی به ذهنت رسید اضافه کن
+
+**خلاصه:** املا · ترجمه · ترجمه‌ی برعکس · **مهم:** صرف در زمان‌های مختلف · **مهم:** صرف برای ضمیرهای مختلف · ایده‌های Claude مجاز.
+
+**طرح Claude (برای تأیید):** داده‌ی تازه `assets/data/unregelm_uebungen.json` — حدود ۶ جمله برای هر ۱۷۰ ردیف (≈ ۱٬۰۰۰)، هر فعل در Präsens، Präteritum، Perfekt، Plusquamperfekt، Futur I و یک جمله‌ی فرعی؛ ضمیرها چرخشی تا برای هر فعل همه‌ی ضمیرها (ich، du، er/sie/es، wir، ihr، sie/Sie) بیایند. نشانه‌گذاری مثل دک ④/⑤: `[[…]]` تکه‌های فعل. جدول صرف (Präsens، Präteritum، Imperativ) از خود کارت‌ها می‌آید — هر ۱۷۰ کارت جدول کامل دارند.
+
+| خواسته‌ی Lukas | نوع پیشنهادی | شکل |
+|---|---|---|
+| املا | `unr2_schreiben` | معنی + حرف اول ⇐ مصدر دقیق تایپی |
+| ترجمه | `unr2_bedeutung` | جمله‌ی آلمانی ⇐ ۴ ترجمه |
+| ترجمه‌ی برعکس | `unr2_satz` | فقط ترجمه + زمان ⇐ تکه‌های فعل تایپی («دیروز به وین رفتم» ⇐ Ich ___ gestern nach Wien ___ : bin · gefahren) |
+| **صرف در زمان‌ها** | `unr2_zeit` | یک جمله + زمان تازه ⇐ تکه‌های فعل تایپی («Er fährt nach Wien.» + Perfekt ⇐ ist · gefahren؛ + Präteritum ⇐ fuhr؛ + Futur I ⇐ wird · fahren) |
+| **صرف برای ضمیرها** | `unr2_person` | فعل + زمان + ضمیر ⇐ یک شکل تایپی (fahren · Präsens · du ⇐ fährst) |
+| ایده‌ی Claude: جدول کامل | `unr2_tabelle` | شش خانه (ich … sie/Sie) برای Präsens یا Präteritum |
+| ایده‌ی Claude: کدام درست است | `unr2_falle` | چهار شکل، فقط یکی درست (ging / gehte / gang / gegeht)؛ غلط‌ها از اشتباه‌های رایج: باقاعده کردن، صدای غلط، er fahrt، فعل کمکی غلط |
+| ایده‌ی Claude: امری | `unr2_imperativ` | فعل + du/ihr/Sie ⇐ Lies! / Lest! / Lesen Sie! |
+| ایده‌ی Claude: چیدن کلمه‌های درهم | `unr2_ordnen` | به‌ویژه Perfekt و جمله‌ی فرعی («…, weil er nach Wien gefahren ist») |
+
+شش نوع قبلی دک (`unregelm_formen`، `unregelm_infinitiv`، `unregelm_hilfsverb`، `unregelm_praesens`، `unregelm_ablaut`، `unregelm_satz`) می‌مانند. **یک جواب:** زمان‌های چندتکه (Perfekt …) فقط در جمله، تا haben/sein روشن باشد (fahren: «ist gefahren» / «hat das Auto gefahren»)؛ «sie» همیشه با برچسب (er/sie/es یا sie Plural)؛ در `unr2_falle` فعل‌هایی که دو شکل درست دارند (backte/buk، hing/hängte) شکل غلطِ «ظاهراً درست» نمی‌گیرند. **Konjunktiv** در این طرح نیست، چون در دک تازه‌ی «افعال مهم» (خواسته‌ی ۱ پایین) می‌آید — مگر Lukas بخواهد. نگهبان تازه مثل `test/trenn_satz_fragen_test.dart` + `test/uebung_offensichtlich_test.dart` + `test/uebung_antwortform_test.dart`. **چهار جا:** همان فهرست (`uebungenNeu`)، موضوع `unregelm_verben`.
+
 ### 📌 سه خواسته‌ی Lukas برای بعد (2026-12-20) — ⛔ فقط ثبت، ساخت بعد از اتمام تمرین‌های دک‌های Auswendiglernen
 
 **متن پیام Lukas (عیناً، حذف نشود):**
