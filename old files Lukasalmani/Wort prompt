@@ -408,6 +408,13 @@ TEIL 0 — GLOBALE REGELN
     Wechselpräposition und ausgeschriebenem Artikel (an dem, nicht am).
     NUR Hochdeutsch: Perfekt/Plusquamperfekt immer mit haben («hat
     gelegen»); «ist gelegen» höchstens als Hinweis in Klammern, nie im Satz.
+    SATZKARTE Nomen-Verb-Verbindungen (Lukas 2026-12-22): id =
+    "zusammenfassung_<Wendung wie in der Ausdruck-id>_nvv_<n>", "wort" =
+    die Wendung, "niveau" = Niveau der Ausdruck-Karte, "details": {
+    "deck": "nvv", "karten": [id der Ausdruck-Karte], "satz" } —
+    "kasus_rollen" hier freiwillig. Verschiedene Personen und Zeiten, aber
+    NUR Formen, die man auf Deutsch wirklich sagt (in Kraft treten ⇒ nur
+    3. Person; sich in Acht nehmen ⇒ Imperativ, sollen/müssen).
 30. KASUSKARTE (Entscheidung Lukas 2026-12-07, Deck ③): Ein Verb aus dem
     Deck «Dativ und Akkusativ Verben» bekommt
     "kasus_karte": { "typ": "dativ" | "akkusativ" | "dativ_akkusativ",

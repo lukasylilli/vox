@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-22 — دک NVV: کارت‌ها و تمرین‌ها ساخته شد** (Lukas: «اول کارت هارا بساز بعد تمرین هارا از کارت ها بساز»): ۳۴۴ کارت `ausdruck_*` + ۳۴۴ کارت جمله `zusammenfassung_*_nvv_1`، فیلد `karte` در `nvv_data.json`، کتاب پر شد، `nvv_home_screen.dart` با `DeckKartenListe`، `nvv_detail_screen.dart` حذف، جست‌وجو ⇐ کارت؛ `assets/data/nvv_uebungen.json` ⇒ فیلد `nv` ⇒ `nvv_satz_fragen.dart` (پانزده نوع، ۵٬۸۱۸ تمرین)؛ `vokab_schema.dart`: deck nvv بدون `kasus_rollen` و کلمه‌ی هدف عبارت = اسم آن؛ پاراگراف پرامپت؛ نگهبان `test/nvv_satz_fragen_test.dart`. شاخه‌ی `temp/nvv-karten`. UEBUNGEN «۴ر».
+
 - **2026-12-22 — دک NVV: نوع‌های تمرین از Lukas ثبت شد** (متغیرها: اسم، فعل، هر حرف اضافه جدا، sich؛ ترجمه، ترجمه‌ی برعکس، املا؛ زمان‌ها و ضمیرهای طبیعی): متن پیام و طرح Claude (یازده نوع `nvv2_*`، حدود ۱٬۴۰۰ جمله) در `docs/zukunft/UEBUNGEN.md` «۴ر»؛ PLAN: ⛔ منتظر تأیید. هیچ کدی عوض نشد.
 
 - **2026-12-21 — دک ⑦ Modalverben: تمرین‌ها** (Lukas: معنی، معنی برعکس، صرف در زمان‌ها و ضمیرها، شکل فعل دوم، گمراه کردن با zu، انواع کاربرد طبق گرامر دک): ۲۲۰ کارت جمله‌ی تازه (`zusammenfassung_*_modal_4…`) برای همه‌ی بخش‌های گرامر، داده `assets/data/modalverben_uebungen.json` (فیلد `md`)، دوازده نوع در `modal_satz_fragen.dart`، `kasus_rollen` برای این دک اختیاری (`vokab_schema.dart`)، پاراگراف پرامپت، تست `modal_satz_fragen_test.dart` (+ دو تست قدیمی هماهنگ شد)؛ ۱۲۱ ⇐ ۲٬۲۵۰ تمرین؛ UEBUNGEN «۴ق».

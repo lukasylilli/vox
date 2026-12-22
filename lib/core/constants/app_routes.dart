@@ -140,7 +140,6 @@ class AppRoutes {
   static const nvvQuiz    = '/nvv/quiz';
   static const nvvGrammar = '/nvv/grammar';
 
-  static String nvvDetail(int id) => '/nvv/$id';
 
   // Präpositionen
   static const praepositionen         = '/praepositionen';

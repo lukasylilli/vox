@@ -62,6 +62,7 @@ void main() {
       'modalverben': 'modalverben',
       'positionsverben': 'positionsverben',
       'konnektoren': 'konnektoren',
+      'nvv': 'nomen_verb_verbindungen',
     };
     for (final z in zs) {
       final deck = (z['details'] as Map)['deck'];

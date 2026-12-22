@@ -26,6 +26,7 @@
 //          Deck ③ (weitere neun, 2026-12-20): da_fragen.dart.
 //          Deck ④ (weitere elf, 2026-12-20): refl_satz_fragen.dart.
 //          Deck ⑤ (weitere neun, 2026-12-20): trenn_satz_fragen.dart.
+//          Nomen-Verb-Verbindungen (2026-12-22): nvv_satz_fragen.dart.
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
@@ -38,6 +39,7 @@ import 'modal_fragen.dart';
 import 'konnektor_fragen.dart';
 import 'unregelm_fragen.dart';
 import 'nva_fragen.dart';
+import 'nvv_satz_fragen.dart';
 import 'vp_fragen.dart';
 import 'da_fragen.dart';
 import 'refl_satz_fragen.dart';
@@ -92,6 +94,27 @@ export 'nva_fragen.dart'
         uebungNvaWahlWort,
         uebungNvaWahlPraep,
         uebungNvaFormen;
+export 'nvv_satz_fragen.dart'
+    show
+        uebungenNvv,
+        uebungNvvNomen,
+        uebungNvvVerb,
+        uebungNvvPraepDa,
+        uebungNvvPraep,
+        uebungNvvSich,
+        uebungNvvBedeutung,
+        uebungNvvSatz,
+        uebungNvvSchreiben,
+        uebungNvvZeit,
+        uebungNvvUmformen,
+        uebungNvvPaar,
+        uebungNvvWahlVerb,
+        uebungNvvArtikel,
+        uebungNvvFehler,
+        uebungNvvOrdnen,
+        nvvRichtig,
+        nvvFalsch,
+        nvvOhneArtikel;
 export 'vp_fragen.dart'
     show
         uebungenVp,
@@ -309,6 +332,9 @@ const uebungenImmerSchreiben = {
   uebungMdModal,
   uebungMdZeit,
   uebungMdPerson,
+  // Nomen-Verb-Verbindungen (Lukas 2026-12-22, «۴ر»): Variablen, ganze
+  // Wendung, andere Zeit und Umformung werden getippt.
+  ...uebungenNvvSchreiben,
 };
 
 /// Mindestniveau einer Übungsart (Lukas 2026-12-21, «۴ف»: «اگ konj 2 باشه،
@@ -445,6 +471,8 @@ const uebungenNeu = [
   uebungModalHoeflich,
   // Deck ⑦ zweite Runde (Lukas 2026-12-21, «۴ق») — Reihenfolge seiner Liste.
   ...uebungenMd,
+  // Nomen-Verb-Verbindungen (Lukas 2026-12-22, «۴ر»).
+  ...uebungenNvv,
   // Deck ⑧ — die sechs von 2026-12-17 zuerst (Reihenfolge von Lukas).
   uebungKonnUmgekehrt,
   uebungKonnSchreiben,
@@ -833,6 +861,7 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   if (uebungenUnr2.contains(uebung)) return unr2UebungPasst(uebung, e, byId);
   if (uebungenZv.contains(uebung)) return zvUebungPasst(uebung, e, byId);
   if (uebungenMd.contains(uebung)) return mdUebungPasst(uebung, e, byId);
+  if (uebungenNvv.contains(uebung)) return nvvUebungPasst(uebung, e, byId);
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -909,6 +938,9 @@ UebungFrage? uebungFrage(
   }
   if (uebungenMd.contains(uebung)) {
     return mdUebungFrage(uebung, e, byId, zufall: r);
+  }
+  if (uebungenNvv.contains(uebung)) {
+    return nvvUebungFrage(uebung, e, byId, zufall: r);
   }
   if (uebungenZv.contains(uebung)) {
     return zvUebungFrage(uebung, e, byId, zufall: r);

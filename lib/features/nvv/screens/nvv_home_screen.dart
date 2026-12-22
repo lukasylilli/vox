@@ -1,4 +1,10 @@
 // FILE: lib/features/nvv/screens/nvv_home_screen.dart
+// PURPOSE: Deck Nomen-Verb-Verbindungen in Auswendiglernen (Lukas 2026-12-22,
+//          «۴ر»): Suche + Filter bleiben; die Zeilen sind GENAU wie in «Alle
+//          Wörter» (Prinzip 9) — je Deck-Zeile die Ausdruck-Karte (Feld
+//          `karte`), davor ihre Satzkarte (deck «nvv»); Etikett = feste
+//          Präposition. Oben: freie Übung, Grammatik, Prüfung nach Lektionen
+//          (wie Deck ③–⑨).
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -7,12 +13,15 @@ import '../../../core/constants/app_routes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/filter_accordion.dart';
 import '../../../core/widgets/filter_chip_bar.dart';
-import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_search_field.dart';
 import '../controllers/nvv_controller.dart';
-import '../models/nvv_phrase.dart';
 import '../../../core/widgets/vox_button.dart';
-import '../../../core/widgets/deutsch_text.dart';
+import '../../auswendiglernen/widgets/deck_karten_liste.dart';
+import '../../leitner/data/standard_decks.dart' show standardDeckPraefix;
+import '../../leitner/screens/uebung_sitzung_screen.dart';
+
+/// Buch-Deck dieses Auswendiglernen-Decks im Leitner (Prinzip 8).
+const nvvBuchDeck = '${standardDeckPraefix}buch:nomen_verb_verbindungen';
 
 class NvvHomeScreen extends ConsumerStatefulWidget {
   const NvvHomeScreen({super.key});
@@ -116,12 +125,20 @@ class _NvvHomeScreenState extends ConsumerState<NvvHomeScreen> {
             tooltip : AppL10n.t(context, 'view_grammar'),
             onPressed: () => context.push(AppRoutes.nvvGrammar),
           ),
-          // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung.
+          // Freie Übung: alle Karten des Buch-Decks (ohne Fortschritt).
           VoxIconButton(
+            key: const ValueKey('deck_uebungen'),
             icon: Icons.fitness_center_rounded,
             tooltip  : AppL10n.t(context, 'uebungen_titel'),
-            onPressed: () => context.push(
-                AppRoutes.uebungenThema('nomen_verb_verbindungen')),
+            onPressed: () =>
+                uebungAuswahlZeigen(context, nvvBuchDeck, frei: true),
+          ),
+          // Prüfung nach Lektionen (wie Deck ①–⑨).
+          VoxIconButton(
+            key: const ValueKey('deck_pruefung'),
+            icon: Icons.assignment_turned_in_rounded,
+            tooltip: AppL10n.t(context, 'lektion_pruefung'),
+            onPressed: () => context.push(AppRoutes.lektionen(nvvBuchDeck)),
           ),
         ],
       ),
@@ -196,78 +213,26 @@ class _NvvHomeScreenState extends ConsumerState<NvvHomeScreen> {
                       child: Text(AppL10n.t(context, 'empty_filter')));
                 }
 
-                return ListView.separated(
-                  padding         : const EdgeInsets.fromLTRB(12, 8, 12, 80),
-                  itemCount       : list.length,
-                  separatorBuilder: (_, i) => const SizedBox(height: 6),
-                  itemBuilder     : (_, i) => _NvvTile(list[i]),
+                // Prinzip 9: Zeilen wie in «Alle Wörter» = die Ausdruck-
+                // Karten (doppelte Deck-Zeilen zeigen auf EINE Karte),
+                // davor ihre Satzkarten.
+                final ids = <String>[];
+                final etiketten = <String, String>{};
+                for (final p in list) {
+                  final id = p.karte;
+                  if (id == null || ids.contains(id)) continue;
+                  ids.add(id);
+                  if (p.hasPreposition) etiketten[id] = p.preposition!;
+                }
+                return DeckKartenListe(
+                  deck: 'nvv',
+                  kartenIds: ids,
+                  etiketten: etiketten,
                 );
               },
             ),
           ),
         ],
-      ),
-    );
-  }
-}
-
-// ─── NVV tile ─────────────────────────────────────────────────────────────────
-
-class _NvvTile extends StatelessWidget {
-  const _NvvTile(this.phrase);
-  final NvvPhrase phrase;
-
-  @override
-  Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-    final tt = Theme.of(context).textTheme;
-
-    return Card(
-      margin: EdgeInsets.zero,
-      child : InkWell(
-        borderRadius: BorderRadius.circular(12),
-        onTap       : () => context.push(AppRoutes.nvvDetail(phrase.id)),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
-          child: Row(
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    DeutschText(ganzeZeile: false, // Listentitel neben dem Symbol
-                      phrase.phraseDe,
-                      style: tt.titleMedium
-                          ?.copyWith(fontWeight: FontWeight.w700),
-                    ),
-                    const SizedBox(height: 3),
-                    Text(
-                      AppL10n.meaning(context,
-                          fa: phrase.meaningFa, en: phrase.meaningEn),
-                      style: tt.bodySmall
-                          ?.copyWith(color: cs.onSurfaceVariant),
-                    ),
-                    if (phrase.hasPreposition) ...[
-                      const SizedBox(height: 2),
-                      DeutschText(ganzeZeile: false, 
-                        phrase.preposition!,
-                        style: TextStyle(
-                          fontSize  : 12,
-                          color     : cs.primary,
-                          fontWeight: FontWeight.w500,
-                        ),
-                      ),
-                    ],
-                  ],
-                ),
-              ),
-              const SizedBox(width: 8),
-              VoxBadge.level(phrase.cefrLevel, small: true),
-              const SizedBox(width: 4),
-              const Icon(Icons.chevron_right_rounded, size: 18),
-            ],
-          ),
-        ),
       ),
     );
   }

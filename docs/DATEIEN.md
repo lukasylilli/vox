@@ -824,10 +824,10 @@ models/
 #### lib/features/nvv/ [x]
 ```
 screens/
-  nvv_home_screen.dart           [x]  — Nomen-Verb-Verbindungen list
+  nvv_home_screen.dart           [x]  — فهرست مثل Wortschatz (DeckKartenListe، کارت‌های ausdruck + کارت‌های جمله‌ی deck «nvv») + جست‌وجو/فیلتر + 🏋 + گرامر + آزمون درس‌ها (2026-12-22)
                                         SearchBar + FilterAccordion (Niveau، Thema، Grammatik) + FilterChipBar + ListView
                                         AppBar: grammar + quiz icon buttons (no FAB)
-  nvv_detail_screen.dart         [x]  — جزئیات NVV phrase
+  ~~nvv_detail_screen.dart~~ حذف شد (2026-12-22): ردیف دک = کارت `ausdruck_*` (Prinzip 9)؛ /nvv/:id = redirect به /nvv
   nvv_grammar_screen.dart        [x]  — توضیح NVV، مقایسه با فعل ساده، افعال رایج، مثال
                                         route: /nvv/grammar ← Grammatik home ارجاع می‌دهد
   ~~nvv_quiz_screen.dart~~ حذف شد (2026-12-17، ۲ب تمرین‌ها): تمرین‌هایش تمرین ثابت مجموعه‌ی واحد
@@ -914,6 +914,9 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 دوازده نوع md_* روی کارت‌های جمله‌ی دک ⑦ (معنی، معنی برعکس، فعل‌ها تایپی، صرف مُدال، زمان، فاعل، فعل دوم، zu، کاربرد، هم‌معنی، درست/غلط، چیدن)
 داده: assets/data/modalverben_uebungen.json ⇒ فیلد `md` (vokabModalSatzZeilen در vokab_index.dart) · نگهبان test/modal_satz_fragen_test.dart
 ```
+
+#### lib/features/leitner/data/nvv_satz_fragen.dart [x] ✅ (2026-12-22, deck NVV)
+پانزده نوع nvv2_* (متغیرها: اسم، فعل، هر حرف اضافه، sich) — ۵٬۸۱۸ تمرین. داده: assets/data/nvv_uebungen.json ⇒ فیلد `nv` (vokabNvvZeilen در vokab_index.dart) روی کارت‌های ausdruck و کارت‌های جمله · نگهبان test/nvv_satz_fragen_test.dart
 
 #### lib/features/positionsverben/ [x] ✅ (2026-12-21, deck ⑨)
 ```

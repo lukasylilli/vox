@@ -66,7 +66,6 @@ import '../../features/konnektoren/screens/konnektoren_home_screen.dart';
 import '../../features/dativ_verben/screens/dativ_verben_list_screen.dart';
 import '../../features/dativ_verben/screens/dativ_grammar_screen.dart';
 import '../../features/nvv/screens/nvv_home_screen.dart';
-import '../../features/nvv/screens/nvv_detail_screen.dart';
 import '../../features/nvv/screens/nvv_grammar_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_home_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart';
@@ -505,11 +504,11 @@ final appRouter = GoRouter(
           redirect: (ctx, _) => AppRoutes.uebungenThema('nomen_verb_verbindungen'),
         ),
         GoRoute(
-          path   : ':phraseId',
-          builder: (ctx, state) {
-            final id = int.parse(state.pathParameters['phraseId']!);
-            return NvvDetailScreen(phraseId: id);
-          },
+          // Prinzip 9 (Lukas 2026-12-22): die Deck-Zeile ist die Wortkarte,
+          // eine eigene Detailseite gibt es nicht mehr — Pfad nur für alte
+          // Links.
+          path    : ':phraseId',
+          redirect: (ctx, _) => AppRoutes.nvv,
         ),
       ],
     ),

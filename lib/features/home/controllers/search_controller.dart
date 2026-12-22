@@ -134,12 +134,14 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
       ]);
   await wenn(SuchBereich.nvv, () async => [
         for (final p in await ref.watch(nvvPhrasesProvider.future))
+          if (p.karte case final karte?)
           SuchEintrag(
             bereich: SuchBereich.nvv,
             titel: p.phraseDe,
             fa: p.meaningFa,
             en: p.meaningEn,
-            route: AppRoutes.nvvDetail(p.id),
+            // Prinzip 9: die Deck-Zeile IST die Karte (NVV, ۴ر).
+            route: AppRoutes.vokabularWort(karte),
             niveau: p.cefrLevel,
             formen: [p.synonymDe],
           ),

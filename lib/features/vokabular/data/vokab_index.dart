@@ -514,7 +514,8 @@ Map<String, String> vokabIndexBauen(
     Object? trennDaten,
     Object? unregelmDaten,
     Object? positionDaten,
-    Object? modalDaten}) {
+    Object? modalDaten,
+    Object? nvvDaten}) {
   final eintraege = vokabIndexEintraege(kartenNachPfad);
   // Deck ① (Lukas 2026-12-19): Karten des Buchs «Nomen · Verb · Adjektiv +
   // Präposition» — nur sie bekommen die Übungen von nva_fragen.dart.
@@ -571,6 +572,13 @@ Map<String, String> vokabIndexBauen(
   final md = vokabModalSatzZeilen(modalDaten);
   for (final e in eintraege) {
     if (md[e['id']] case final z?) e['md'] = z;
+  }
+  // Nomen-Verb-Verbindungen (Lukas 2026-12-22, «۴ر»): Ausdruck- und
+  // Satzkarten bekommen das Feld `nv` — nvv_satz_fragen.dart liest nur den
+  // Index.
+  final nv = vokabNvvZeilen(nvvDaten);
+  for (final e in eintraege) {
+    if (nv[e['id']] case final z?) e['nv'] = z;
   }
   // Deck ⑧ (Lukas 2026-12-16, ۴ک (د)): die Deck-Zeilen hängen an der Karte
   // ihrer Bedeutung (Feld `karte`) — die sieben Übungen lesen nur den Index.
@@ -1412,4 +1420,35 @@ Map<String, List<Map<String, dynamic>>> vokabKonnektorZeilen(
     });
   }
   return aus;
+}
+
+/// Übungen des Decks Nomen-Verb-Verbindungen (Lukas 2026-12-22, «۴ر»).
+const vokabNvvDatei = 'assets/data/nvv_uebungen.json';
+
+/// NVV: [vokabNvvDatei] ⇒ je Ausdruck- bzw. Satzkarte das Index-Feld `nv`
+/// (Felder siehe nvv_satz_fragen.dart). Pflicht: `verb`, `wahl`, `abl` und
+/// mindestens ein Satz mit `satz`, `fa`, `en`, `zeit`; die übrigen Felder
+/// kommen mit, wenn sie da sind. Unvollständige Zeilen fallen weg.
+Map<String, Map<String, dynamic>> vokabNvvZeilen(Object? daten) {
+  if (daten is! Map) return const {};
+  final karten = daten['karten'];
+  if (karten is! Map) return const {};
+  final out = <String, Map<String, dynamic>>{};
+  for (final MapEntry(:key, :value) in karten.entries) {
+    if (value is! Map) continue;
+    final saetze = value['saetze'];
+    final ok = value['verb'] is String &&
+        value['wahl'] is List &&
+        value['abl'] is List &&
+        saetze is List &&
+        saetze.isNotEmpty &&
+        saetze.every((s) =>
+            s is Map &&
+            ['satz', 'fa', 'en', 'zeit'].every((f) => s[f] is String));
+    if (!ok) continue;
+    out['$key'] = {
+      for (final MapEntry(:key, :value) in value.entries) '$key': value,
+    };
+  }
+  return out;
 }

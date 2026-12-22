@@ -444,8 +444,10 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
         // Deck ⑦ Modalverben (2026-12-21, «۴ق»): geübt werden Bedeutung und
         // Verbformen um das Modalverb (viele Sätze ohne Objekt, «Er muss
         // krank sein») ⇒ ebenso freiwillig.
+        // NVV (2026-12-22, «۴ر»): geübt werden Nomen, Verb, Präposition und
+        // sich der Wendung ⇒ ebenso freiwillig.
         if (r == null &&
-            (d['deck'] == 'konnektoren' || d['deck'] == 'modalverben')) {
+            const {'konnektoren', 'modalverben', 'nvv'}.contains(d['deck'])) {
         } else if (r is! Map || r.isEmpty) {
           fehler.add('[$label] zusammenfassung: Satzkarte braucht kasus_rollen');
         } else {
@@ -913,14 +915,22 @@ bool _gleich(List<Object?> a, List<Object?> b) {
 String _lueckenStamm(String wortart, String wort) {
   var lemma = ohneNomenArtikel(wort).toLowerCase();
   if (wortart == 'ausdruck') {
-    // Regel 23: längstes Wort der Wendung (Verbformen ändern sich, das
-    // Nomen bzw. Schlüsselwort bleibt: «Abschied nehmen von» ⇒ abschied).
+    // Regel 23: das Nomen der Wendung (Verbformen ändern sich, das Nomen
+    // bleibt: «Abschied nehmen von» ⇒ abschied, «in Kauf nehmen» ⇒ kauf);
+    // ohne Nomen das längste Wort.
+    final nomen = RegExp(r'(?<![\p{L}])\p{Lu}[\p{L}]{2,}', unicode: true)
+        .allMatches(ohneNomenArtikel(wort))
+        .map((m) => m.group(0)!.toLowerCase())
+        .toList();
+    if (nomen.isNotEmpty) return nomen.first;
     final woerter = lemma
         .split(RegExp(r'[^a-zäöüß]+'))
         .where((w) => w.length >= 3)
         .toList()
       ..sort((a, b) => b.length.compareTo(a.length));
-    return woerter.isEmpty ? '' : woerter.first;
+    if (woerter.isEmpty) return '';
+    // Nur Verb («sich melden»): ohne Endung, damit «gemeldet» zählt.
+    return woerter.first.replaceFirst(RegExp(r'en$'), '');
   }
   if ((wortart == 'konjunktion' || wortart == 'praeposition') &&
       lemma.contains('…')) {

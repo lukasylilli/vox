@@ -20,6 +20,7 @@ class NvvPhrase {
     required this.exampleEn,
     required this.note,
     this.noteEn = '',
+    this.karte,
   });
 
   factory NvvPhrase.fromJson(Map<String, dynamic> j) => NvvPhrase(
@@ -39,6 +40,7 @@ class NvvPhrase {
         exampleEn      : j['example_en']         as String,
         note           : (j['note'] as String?) ?? '',
         noteEn         : (j['note_en'] as String?) ?? '',
+        karte          : j['karte'] as String?,
       );
 
   final int     id;
@@ -57,6 +59,10 @@ class NvvPhrase {
   final String  exampleEn;
   final String  note;   // FA-Hinweis
   final String  noteEn; // EN-Hinweis (فاز L: nur EINE Sprache wird gezeigt)
+
+  /// id der Ausdruck-Karte in assets/vocab/ausdruck/ (Prinzip 9: die
+  /// Deck-Zeile IST die Karte; Lukas 2026-12-22).
+  final String? karte;
 
   bool get hasPreposition => preposition != null && preposition!.isNotEmpty;
 }

@@ -584,6 +584,9 @@ void main() {
         modalDaten: File(vokabModalSatzDatei).existsSync()
             ? jsonDecode(File(vokabModalSatzDatei).readAsStringSync())
             : null,
+        nvvDaten: File(vokabNvvDatei).existsSync()
+            ? jsonDecode(File(vokabNvvDatei).readAsStringSync())
+            : null,
       );
       expect(
         aufPlatte.keys.toSet(),
