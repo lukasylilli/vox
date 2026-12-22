@@ -192,6 +192,7 @@ class AppRoutes {
   static String redemittelGoetheB2Detail(int id) => '/redemittel-goethe-b2/$id';
 
   static const redemittelOesdB2     = '/redemittel-oesd-b2';
+  static const redemittelOesdB2Grammar = '/redemittel-oesd-b2/grammar';
   static const redemittelOesdB2Quiz = '/redemittel-oesd-b2/quiz';
 
   static String redemittelOesdB2Detail(int id) => '/redemittel-oesd-b2/$id';

@@ -114,3 +114,4 @@
 - `temp/tempo-uebungen` (2026-12-22 gemergt: Tempo — Leitner, Übungen, Suche, Erststart)
 - `temp/wort-anfragen` (2026-12-22 gemergt: «Wort hinzufügen» ⇒ Anfrage per Telegram)
 - `temp/oesd-b2-redemittel` (2026-12-22 gemergt: Deck ÖSD B2 Redemittel — Karten und Übungen)
+- `temp/oesd-b2-grammatik` (2026-12-22 gemergt: Grammatik ÖSD B2 aus Lukas' Skript)

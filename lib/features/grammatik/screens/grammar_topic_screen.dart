@@ -201,7 +201,7 @@ class _SectionCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   for (final ex in section.examples) ...[
-                    Text(
+                    DeutschText(
                       ex.de,
                       style: theme.textTheme.bodyMedium?.copyWith(
                           fontWeight: FontWeight.w600),

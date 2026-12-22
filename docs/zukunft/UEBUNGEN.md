@@ -996,7 +996,7 @@
 
 **✅ (د) کارت کلمه‌های بی‌کارت NVV (2026-12-22، Lukas: «همین الان بساز که این دک کامل تموم بشه همه چیزش»):** ۷۳ کلمه در `bestandteile` کارت نداشتند. **دور ۱ ✅: ۴۱ کلمه ⇒ ۹۲ کارت** (هر معنی یک کارت) + Schulden ⇐ `nomen_schuld_3` (کارت از قبل بود). هر عبارت به کارت همان معنی وصل است (`homograph` + `id_ref`). **دور ۲ ✅: ۲۰ کلمه ⇒ ۹۷ کارت** (Ausdruck، Bock، Druck، Frieden، Gericht، Gespräch، Glück، Kraft + ۱۲ فعل). **دور ۳ ✅: ۱۱ کلمه ⇒ ۲۹ کارت** (Acht، Flucht، Foto، Kosten، Lachen، das Laufende، Lösung، Pause، Rücksicht، das Tragen، Überstunde) + Druck `_4` «چاپ» و `_5` «پارچه‌ی چاپی». کنترل با متن Duden ✅: Plan، das Gefallen، das Kredit، das Wehr، Ausdruck «Druckversion». فقط از روی عنوان مدخل در Duden: Kater (گربه)، Gericht (غذا)، der Foto (دوربین). **🏁 هر ۷۱۸ جزء همه‌ی ۳۴۴ عبارت حالا کارت دارد و به معنی درست وصل است (بررسی خودکار).**
 
-### ۴ش — دک ÖSD B2 Redemittel: کارت‌ها و نوع‌های تمرین (Lukas، 2026-12-22) — ✅ کارت‌ها و تمرین‌ها ساخته شد · ⛔ گرامر منتظر جزوه‌ی Lukas
+### ۴ش — دک ÖSD B2 Redemittel: کارت‌ها و نوع‌های تمرین (Lukas، 2026-12-22) — ✅ کارت‌ها، تمرین‌ها و گرامر (دک کامل)
 
 **متن پیام Lukas (عیناً، حذف نشود):**
 
@@ -1083,7 +1083,12 @@
 
 **کل: ۲٬۲۷۱ تمرین** (+ تمرین‌های ثابت قدیمی «معنی / معنی برعکس» همین دک، ماندند). شروع + وسط + آخر با هم **هر** کلمه‌ی بخش ثابت را یک بار می‌پرسند. هم‌معنی‌ها (Meinung = Ansicht) هر دو درست‌اند؛ ترتیب‌های درستِ دیگر در `ordnen_auch` / `auch`. گزینه‌های غلط «کدام ردمیتل؟» فقط از کاربردهای واقعاً متفاوت. نگهبان: `test/redemittel_fragen_test.dart`. ساخته نشد: تلفظ، مکالمه، نوشتن آزاد (۷۱–۹۰)، چون اپ نمی‌تواند خودکار تصحیحشان کند.
 
-**⛔ (ج) گرامر:** Lukas جزوه می‌فرستد («وقتی گرامر این بخش رو خواستی وارد کنی، بگو یک جزوه بفرستم») ⇒ تا آن موقع دکمه‌ی Grammatik دک «به‌زودی» است (استثنا در `test/auswendig_decks_test.dart`، با آمدن گرامر برداشته شود).
+**✅ (ج) گرامر (2026-12-22، از جزوه‌ی PDF Lukas):** پیام Lukas (عیناً): «این جزوه گرامر همین مبحث هست. تمام تکست این جزوه رو با دقت استخراج کن بعد متن رو مرتب کن و اصلاح کن بعد بدون اینکه چیزی از متن رو حذف کنی، اون رو کامل کن بعد اون رو در بخش گرامر همین مبحث وارد کن … این متن جزوه رو بعدا در جاهای دیگری از اپ هم نیاز خواهیم داشت، پس هیچیش رو حذف نکن … خودت اجازه داری مدل تست های رسمی ازمون b2 ösd رو از اینترنت ببینی و این جزوه گرامر رو کامل ترش کنی، ولی حذف نمیتونی بکنی».
+- `assets/data/redemittel_oesd_b2_grammar.json`: ۳۶ بخش (ساختار آزمون · ۷ توصیه · چک‌لیست · همه‌ی گروه‌های ردمیتل با نکته‌ی گرامری · کتبی ۱ و ۲ A/B · شفاهی ۱–۳ · Kasus، Konjunktiv II، Textaufbau · برنامه · درباره‌ی جزوه) + ۷ نمونه‌متن کامل + دو آموزش ویژه با آزمون. ۱۴۰ ردمیتل از جزوه (`quelle: skript`)، ۶۱ مثال تازه (`ergaenzt`).
+- **اصلاح‌شده (شکل قبلی در `original`):** darauthin ⇒ daraufhin · «Durch ihre Anzeige» ⇒ Ihre · «ihrer Reise» ⇒ Ihrer · «Treiben sie» ⇒ Sie · «bitte, mir zurückzuerstatten» ⇒ «bitten, mir den Betrag …» · «Ich Sehe Kritisch» ⇒ «Ich sehe das kritisch» · glucklich/oberarbeitet · «ähnlich … um als» ⇒ «ähnlich … um **wie**» · «appellieren, dass» ⇒ «an … appellieren, … zu» · «Grund dafür, ist» · ترجمه‌های نادقیق فارسی.
+- منبع اطلاعات آزمون: osd.at (Durchführungsbestimmungen 10/2023، Modellsatz و Auswertungsbögen 2026)، دیده‌شده 2026-12-22. اگر ÖSD آزمون را عوض کرد، بخش `pruefung_ueberblick` و `sprechen_ueberblick` تازه شود.
+- دو لینک جزوه (Grammatik aktiv، ÖSD Übungstests در کانال bucherlukas) عمداً در اپ نیامد: فقط نام کتاب‌ها. ⛔ تصمیم Lukas.
+- **⛔ تصمیم Lukas:** خود کارت ردمیتل ۸۰ هنوز «ähnlich / ganz anders um als» دارد (متن دک)؛ تمرین‌هایش درست‌اند (ähnlich … wie).
 
 **✅ (د) کارت کلمه‌های بی‌کارت (2026-12-22، Lukas: «کارت بقیه کلمه های باقی مانده را بساز تا جزوه pdf گرامر را بفرستم»):** ۶۸ کلمه ⇒ **۱۷۸ کارت تازه** (هر معنی و هر نوع کلمه یک کارت؛ جزئیات `docs/WORTRUNDEN.md`). `bestandteile` همه‌ی ۱۲۱ ردمیتل کامل شد، هر لینک به کارت **همان معنی** (مثلاً «Mängel» ⇒ `nomen_mangel_2`، «Vor kurzem» ⇒ `praeposition_vor_2`). بی‌لینک عمداً: «so meine Zweifel» (۱۳) و «auf mich» در «Es wirkt auf mich» (۱۰۵) — معنی هیچ کارتی دقیقاً این نیست. **⚠️ با Duden مقایسه نشده** (فقط دانش عمومی؛ وقتی فرصت شد کنترل شود): حرف‌های اضافه، auch، so، nicht، noch، sehr، vielleicht، überhaupt، ja، bitte، man، alles، derselbe، andere، oben/unten/vorne/hinten/links/rechts، davon، darauf، daraufhin، Tag، Mangel، Dame.
 

@@ -663,6 +663,11 @@ final appRouter = GoRouter(
       builder: (ctx, _) => _deckListe('oesd_b2'),
       routes : [
         GoRoute(
+          path   : 'grammar',
+          builder: (ctx, _) =>
+              const GrammarTopicScreen(topicId: 'redemittel_oesd_b2'),
+        ),
+        GoRoute(
           // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung
           // Prüfungen::Übungen (feste Übungen, Thema = Deck) — Pfad nur für
           // alte Links.

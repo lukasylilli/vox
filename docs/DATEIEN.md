@@ -924,6 +924,9 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 #### lib/features/leitner/data/redemittel_fragen.dart [x] ✅ (2026-12-22, deck ÖSD B2 Redemittel)
 نوزده نوع rm_* (فهمیدن · حفظ کردن · جمله‌سازی؛ بخش ثابت بدون ترجمه، بخش متغیر با ترجمه) — ۲٬۲۷۱ تمرین. داده: assets/data/redemittel_oesd_b2_uebungen.json ⇒ فیلد `rm` (vokabRedemittelZeilen در vokab_index.dart)
 
+#### assets/data/redemittel_oesd_b2_grammar.json [x] ✅ (2026-12-22, deck ÖSD B2)
+جزوه‌ی Lukas، کامل: ۳۶ بخش + ۲ آموزش ویژه. فیلدهای اضافه (UI نشان نمی‌دهد): `skript_titel` (تیتر اصلی)، در مثال‌ها `quelle` (skript | ergaenzt) و `original` (متن قبل از اصلاح). صفحه: GrammarTopicScreen('redemittel_oesd_b2'). متن اصلی: docs/quellen/OESD_B2_SKRIPT.md.
+
 #### lib/features/leitner/data/nvv_satz_fragen.dart [x] ✅ (2026-12-22, deck NVV)
 پانزده نوع nvv2_* (متغیرها: اسم، فعل، هر حرف اضافه، sich) — ۵٬۸۱۸ تمرین. داده: assets/data/nvv_uebungen.json ⇒ فیلد `nv` (vokabNvvZeilen در vokab_index.dart) روی کارت‌های ausdruck و کارت‌های جمله · نگهبان test/nvv_satz_fragen_test.dart
 

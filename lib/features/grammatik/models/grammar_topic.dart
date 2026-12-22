@@ -110,4 +110,9 @@ const grammarTopics = <String, GrammarTopicMeta>{
     titleFa  : 'nvv_grammar_title',
     assetPath: 'assets/data/nvv_grammar.json',
   ),
+  'redemittel_oesd_b2': GrammarTopicMeta(
+    titleDe  : 'ÖSD B2: Redemittel und Prüfung',
+    titleFa  : 'oesd_b2_grammar_title',
+    assetPath: 'assets/data/redemittel_oesd_b2_grammar.json',
+  ),
 };
