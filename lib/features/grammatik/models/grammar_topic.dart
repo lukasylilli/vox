@@ -105,4 +105,9 @@ const grammarTopics = <String, GrammarTopicMeta>{
     titleFa  : 'gt_position',
     assetPath: 'assets/data/positionsverben_grammar.json',
   ),
+  'nvv': GrammarTopicMeta(
+    titleDe  : 'Nomen-Verb-Verbindungen',
+    titleFa  : 'nvv_grammar_title',
+    assetPath: 'assets/data/nvv_grammar.json',
+  ),
 };

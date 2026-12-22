@@ -62,7 +62,7 @@ const _learningDecks = [
   _Deck(
     titleDe    : 'Nomen-Verb-Verbindungen',
     titleFa    : 'deck_nvv',
-    levels     : ['B2'],
+    levels     : ['A1', 'A2', 'B1', 'B2', 'C1'],
     icon       : Icons.extension_rounded,
     color      : Color(0xFF00695C),
     route      : AppRoutes.nvv,

@@ -828,7 +828,7 @@ screens/
                                         SearchBar + FilterAccordion (Niveau، Thema، Grammatik) + FilterChipBar + ListView
                                         AppBar: grammar + quiz icon buttons (no FAB)
   ~~nvv_detail_screen.dart~~ حذف شد (2026-12-22): ردیف دک = کارت `ausdruck_*` (Prinzip 9)؛ /nvv/:id = redirect به /nvv
-  nvv_grammar_screen.dart        [x]  — توضیح NVV، مقایسه با فعل ساده، افعال رایج، مثال
+  ~~nvv_grammar_screen.dart~~ حذف شد (2026-12-22): گرامر = GrammarTopicScreen('nvv') ⇐ assets/data/nvv_grammar.json (`uebungen_thema` ⇒ دکمه‌ی تمرین دک)
                                         route: /nvv/grammar ← Grammatik home ارجاع می‌دهد
   ~~nvv_quiz_screen.dart~~ حذف شد (2026-12-17، ۲ب تمرین‌ها): تمرین‌هایش تمرین ثابت مجموعه‌ی واحد
                                         (Prüfungen::Übungen، موضوع nomen_verb_verbindungen)؛ /nvv/quiz = redirect

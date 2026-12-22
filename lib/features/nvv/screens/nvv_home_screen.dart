@@ -4,7 +4,7 @@
 //          Wörter» (Prinzip 9) — je Deck-Zeile die Ausdruck-Karte (Feld
 //          `karte`), davor ihre Satzkarte (deck «nvv»); Etikett = feste
 //          Präposition. Oben: freie Übung, Grammatik, Prüfung nach Lektionen
-//          (wie Deck ③–⑨).
+//          (wie Deck ③–⑨); über der Liste «آموزش ویژه» (⇒ Grammatik).
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -228,6 +228,20 @@ class _NvvHomeScreenState extends ConsumerState<NvvHomeScreen> {
                   deck: 'nvv',
                   kartenIds: ids,
                   etiketten: etiketten,
+                  // آموزش ویژه (Lukas 2026-12-22) ⇒ Grammatik.
+                  kopf: Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 4, 12, 8),
+                    child: Card(
+                      key: const ValueKey('nvv_lehre_kopf'),
+                      margin: EdgeInsets.zero,
+                      child: ListTile(
+                        leading: const Icon(Icons.star_rounded),
+                        title: Text(AppL10n.t(context, 'nvv_lehre_kopf')),
+                        trailing: const Icon(Icons.chevron_right_rounded),
+                        onTap: () => context.push(AppRoutes.nvvGrammar),
+                      ),
+                    ),
+                  ),
                 );
               },
             ),

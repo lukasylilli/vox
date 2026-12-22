@@ -208,7 +208,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `dativ-verben` | Dativ- und Akkusativ-Verben | افعال با Dativ و Akkusativ | A2·B1 | verbergaenzungen | ergaenzungen | LIVE → `/dativ-verben/grammar` |
 | — | `verb-praep` | Verben mit Präpositionen | افعال با حرف اضافه‌ی ثابت | B1·B2 | praepositionen | ergaenzungen | LIVE → `/verb-praep/grammar` |
 | — | `praepositionen-cluster` | Präpositionen-Cluster (Verb/Adjektiv/Nomen) | فعل/صفت/اسم با حرف اضافه | B1·B2 | praepositionen | ergaenzungen | LIVE → `/praepositionen/grammar` |
-| — | `nvv` | Nomen-Verb-Verbindungen | ترکیب‌های اسم-فعل (NVV) | B2·C1 | wendungen | praedikat | LIVE → `/nvv/grammar` |
+| — | `nvv` | Nomen-Verb-Verbindungen | ترکیب‌های اسم-فعل (NVV) | A2·B1·B2·C1 | wendungen | praedikat | LIVE → `/nvv/grammar` |
 | — | `redemittel-1010` | Redemittel (1010) | ۹۰۸ عبارت کاربردی — Diskussion · Essay · Brief | B2·C1 | wendungen | sonstiges | LIVE → `/redemittel-1010/grammar` |
 
 ## 7. Änderungsprotokoll

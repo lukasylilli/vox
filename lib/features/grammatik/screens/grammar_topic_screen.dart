@@ -6,7 +6,8 @@
 //          Deck ⑦ Modalverben, Lukas 2026-12-14). Hat das JSON
 //          `uebungen_lektionen`, führt ganz oben je eine Karte zu den
 //          Übungen dieser Grammatik-Lektionen (Lukas 2026-12-15: Übungen aus seinem
-//          PDF; eine Seite, zwei Orte). Sprache (FA/EN)
+//          PDF; eine Seite, zwei Orte); `uebungen_thema` ebenso zu den
+//          Übungen eines Decks (NVV, Lukas 2026-12-22). Sprache (FA/EN)
 //          folgt der App-Sprache aus den Einstellungen.
 //          route: /grammatik/thema/:topicId — Themen in grammar_topic.dart.
 import 'dart:convert';
@@ -51,6 +52,16 @@ final grammarTopicUebungProvider =
   ];
 });
 
+/// Übungen eines Auswendiglernen-Decks zu diesem Thema
+/// (`uebungen_thema`: {thema, titel_fa, titel_en}) — Prüfungen::Übungen mit
+/// dem Themenfilter des Decks. null ⇒ keine Karte.
+final grammarTopicDeckUebungProvider =
+    FutureProvider.family<Map<String, dynamic>?, String>((ref, asset) async {
+  final raw = await rootBundle.loadString(asset);
+  final u = (jsonDecode(raw) as Map<String, dynamic>)['uebungen_thema'];
+  return u is Map<String, dynamic> && u['thema'] is String ? u : null;
+});
+
 /// «آموزش ویژه» eines Themas (`spezial_lektionen` im selben JSON).
 final grammarTopicSpezialProvider =
     FutureProvider.family<List<Map<String, dynamic>>, String>(
@@ -78,6 +89,10 @@ class GrammarTopicScreen extends ConsumerWidget {
     final uebungen =
         ref.watch(grammarTopicUebungProvider(meta.assetPath)).valueOrNull ??
             const <Map<String, dynamic>>[];
+    final deckUebung = ref
+        .watch(grammarTopicDeckUebungProvider(meta.assetPath))
+        .valueOrNull;
+    final kopf = deckUebung == null ? 0 : 1;
     final spezial =
         ref.watch(grammarTopicSpezialProvider(meta.assetPath)).valueOrNull ??
             const <Map<String, dynamic>>[];
@@ -90,8 +105,23 @@ class GrammarTopicScreen extends ConsumerWidget {
         data   : (sections) => ListView.builder(
           padding    : const EdgeInsets.fromLTRB(
               AppSizes.md, AppSizes.sm, AppSizes.md, AppSizes.xl),
-          itemCount  : uebungen.length + spezial.length + sections.length,
-          itemBuilder: (_, k) {
+          itemCount  : kopf + uebungen.length + spezial.length + sections.length,
+          itemBuilder: (_, nr) {
+            if (nr < kopf) {
+              final thema = deckUebung!['thema'] as String;
+              return Card(
+                key: ValueKey('thema_deck_uebungen_$thema'),
+                margin: const EdgeInsets.only(bottom: AppSizes.sm),
+                child: ListTile(
+                  leading: const Icon(Icons.fitness_center_rounded),
+                  title: Text(AppL10n.t(context, 'thema_uebungen')),
+                  subtitle: Text(AppL10n.loc(context, deckUebung, 'titel')),
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () => context.push(AppRoutes.uebungenThema(thema)),
+                ),
+              );
+            }
+            final k = nr - kopf;
             if (k < uebungen.length) {
               final u = uebungen[k];
               final slug = u['lektion'] as String;

@@ -66,7 +66,6 @@ import '../../features/konnektoren/screens/konnektoren_home_screen.dart';
 import '../../features/dativ_verben/screens/dativ_verben_list_screen.dart';
 import '../../features/dativ_verben/screens/dativ_grammar_screen.dart';
 import '../../features/nvv/screens/nvv_home_screen.dart';
-import '../../features/nvv/screens/nvv_grammar_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_home_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart';
 import '../../features/reflexiv_verben/screens/reflexiv_list_screen.dart';
@@ -494,7 +493,7 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) => const NvvGrammarScreen(),
+          builder: (ctx, _) => const GrammarTopicScreen(topicId: 'nvv'),
         ),
         GoRoute(
           // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung

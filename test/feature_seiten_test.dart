@@ -32,8 +32,8 @@ import 'package:vox/features/modalverben/controllers/modalverben_controller.dart
 import 'package:vox/features/modalverben/screens/modalverben_list_screen.dart';
 import 'package:vox/features/positionsverben/controllers/positionsverben_controller.dart';
 import 'package:vox/features/positionsverben/screens/positionsverben_list_screen.dart';
+import 'package:vox/features/grammatik/screens/grammar_topic_screen.dart';
 import 'package:vox/features/nvv/controllers/nvv_controller.dart';
-import 'package:vox/features/nvv/screens/nvv_grammar_screen.dart';
 import 'package:vox/features/nvv/screens/nvv_home_screen.dart';
 import 'package:vox/features/redemittel/controllers/redemittel_controller.dart';
 import 'package:vox/features/redemittel/screens/redemittel_1010_grammar_screen.dart';
@@ -141,7 +141,7 @@ void main() {
       'Dativ-Verben': () => const DativVerbenListScreen(),
       'Dativ-Verben · Grammatik': () => const DativGrammarScreen(),
       'NVV': () => const NvvHomeScreen(),
-      'NVV · Grammatik': () => const NvvGrammarScreen(),
+      'NVV · Grammatik': () => const GrammarTopicScreen(topicId: 'nvv'),
       'Reflexive Verben': () => const ReflexivListScreen(),
       'Reflexive Verben · Grammatik': () => const ReflexivGrammarScreen(),
       'Trennbare Verben': () => const TrennbarListScreen(),
