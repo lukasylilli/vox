@@ -106,3 +106,4 @@
 - `temp/deck4-sich-fest` (2026-12-20 gemergt: Deck ④ sich_fest-Etiketten geprüft, 19 Änderungen)
 - `temp/deck5-uebungen` (2026-12-20 gemergt: Deck ⑤ Trennbare und untrennbare Verben — Übungen trenn_satz_fragen.dart, 672 Sätze)
 - `temp/antwortform` (2026-12-20 gemergt: Antwortform bei getippten Übungen, Regel Lukas)
+- `temp/nvv-karten` (2026-12-22 gemergt: Deck NVV — Ausdruck-Karten, Satzkarten, fünfzehn Übungsarten nvv2_*)
