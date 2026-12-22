@@ -97,6 +97,13 @@ class WortschatzFilterScreen extends ConsumerWidget {
     final z = basis?.zugehoerigkeit ?? wortschatzZugehoerigkeitLesen(ref);
     final filter = ref.watch(wortschatzFilterFuer(buch)).bereinigt(z);
     final gesamt = basis == null ? null : wortschatzAnzahl(basis, filter);
+    final zahlen = basis == null
+        ? null
+        : {
+            for (final b in FilterBereich.values)
+              if (buch == null || b != FilterBereich.buch)
+                b: wortschatzAnzahlJeWert(basis, filter, b),
+          };
 
     return Scaffold(
       appBar: AppBar(title: Text(AppL10n.t(context, 'filter_title'))),
@@ -124,7 +131,7 @@ class WortschatzFilterScreen extends ConsumerWidget {
                     uebersetzen: false,
                     anzahl: basis == null
                         ? null
-                        : wortschatzAnzahlMit(basis, filter, b, w),
+                        : zahlen![b]![w] ?? 0,
                   ),
               ],
               onChanged: (w, _) => notifier.umschalten(b, w),

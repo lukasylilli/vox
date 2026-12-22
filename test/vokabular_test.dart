@@ -32,6 +32,20 @@ void main() {
     });
   });
 
+  test('Suchtext: gleiche Treffer wie vokabKartePasst, nie über zwei Angaben',
+      () {
+    final karte = <String, dynamic>{
+      'wort': 'das Buch',
+      'uebersetzung': {'fa': ['کتاب'], 'en': ['Book', 'volume']},
+    };
+    final texte = [vokabSuchText(karte)];
+    for (final q in ['buch', 'کتاب', 'BOOK', 'volu', 'tisch', 'bookvolume',
+      'book volume', 'buchکتاب']) {
+      expect(vokabTextTreffer([karte], texte, q).isNotEmpty,
+          vokabKartePasst(karte, q), reason: q);
+    }
+  });
+
   test('vokabKartePasst: DE / FA / EN, case-insensitive', () {
     final karte = {
       'wort': 'das Buch',

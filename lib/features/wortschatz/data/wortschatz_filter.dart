@@ -353,6 +353,25 @@ class WortschatzBasis {
   final WortschatzZugehoerigkeit zugehoerigkeit;
 
   bool altIstForm(WordModel w) => _altForm.contains(w.id);
+
+  /// Alle Einträge ohne Suche in der Reihenfolge der Liste (alphabetisch,
+  /// Artikel zählt nicht; Gleiche in Index-Reihenfolge) — EINMAL sortiert,
+  /// danach wird nur noch gefiltert (Tempo, Lukas 2026-12-22).
+  late final List<SuchTreffer<Object>> _sortiert = () {
+    final alle = <Object>[...woerter, ...karten];
+    final paare = [
+      for (var i = 0; i < alle.length; i++)
+        (i, SuchTreffer<Object>(
+          wert: alle[i],
+          lemma: altwortLemma(_wortVon(alle[i])),
+          rang: SuchRang.genau,
+        )),
+    ]..sort((a, b) {
+        final c = a.$2.lemma.compareTo(b.$2.lemma);
+        return c != 0 ? c : a.$1.compareTo(b.$1);
+      });
+    return [for (final p in paare) p.$2];
+  }();
 }
 
 /// [alleWoerter] = alle alten Wörter; [kartenTreffer] = Karten, die schon zur
@@ -467,22 +486,21 @@ List<SuchTreffer<Object>> _wortschatzZeilenRoh(
   final f = filter.bereinigt(z);
   final passt = f.kartenPruefer(z);
   final wortOk = f.wortPruefer(z);
+  if (basis.query.isEmpty) {
+    return [
+      for (final t in basis._sortiert)
+        if (t.wert is WordModel
+            ? wortOk(t.wert as WordModel)
+            : passt(t.wert as Map<String, dynamic>))
+          t,
+    ];
+  }
   final eintraege = <Object>[
     for (final w in basis.woerter)
       if (wortOk(w)) w,
     for (final k in basis.karten)
       if (passt(k)) k,
   ];
-  if (basis.query.isEmpty) {
-    return [
-      for (final e in eintraege)
-        SuchTreffer<Object>(
-          wert: e,
-          lemma: altwortLemma(_wortVon(e)),
-          rang: SuchRang.genau,
-        ),
-    ]..sort((a, b) => a.lemma.compareTo(b.lemma));
-  }
   return suchTrefferOrdnen<Object>(
     eintraege,
     query: basis.query,
@@ -514,6 +532,83 @@ int wortschatzAnzahl(WortschatzBasis basis, WortschatzFilter filter) {
 int wortschatzAnzahlMit(WortschatzBasis basis, WortschatzFilter filter,
         FilterBereich b, String wert) =>
     wortschatzAnzahl(basis, filter.mitBereich(b, {wert}));
+
+/// Dasselbe für ALLE Werte eines Bereichs in einem Durchgang — die Filter-
+/// seite zeigt ~60 Knöpfe, je Knopf alle Karten zu zählen dauerte auf dem
+/// Handy Sekunden. Fehlende Werte = 0. Wächter: gleiche Zahlen wie
+/// [wortschatzAnzahlMit] (test/wortschatz_filter_test.dart).
+Map<String, int> wortschatzAnzahlJeWert(
+    WortschatzBasis basis, WortschatzFilter filter, FilterBereich b) {
+  final z = basis.zugehoerigkeit;
+  final f = filter.mitBereich(b, const {}).bereinigt(z);
+  final passt = f.kartenPruefer(z);
+  final wortOk = f.wortPruefer(z);
+  final n = <String, int>{};
+  void dazu(String wert) => n[wert] = (n[wert] ?? 0) + 1;
+
+  if (_gruppenBereiche.contains(b)) {
+    final gruppenKarte = <String, List<String>>{};
+    final gruppenAlt = <int, List<String>>{};
+    for (final g in z.gruppen(b)) {
+      for (final k in g.karten) {
+        (gruppenKarte[k] ??= []).add(g.id);
+      }
+      for (final w in g.altWoerter) {
+        (gruppenAlt[w] ??= []).add(g.id);
+      }
+    }
+    for (final w in basis.woerter) {
+      final g = gruppenAlt[w.id];
+      if (g != null && wortOk(w)) g.forEach(dazu);
+    }
+    for (final k in basis.karten) {
+      final g = gruppenKarte[k['id']];
+      if (g != null && passt(k)) g.forEach(dazu);
+    }
+    return n;
+  }
+
+  if (!_einordnungsBereiche.contains(b)) {
+    for (final w in basis.woerter) {
+      if (!wortOk(w)) continue;
+      final wert =
+          b == FilterBereich.niveau ? w.level?.name : w.wordType.name;
+      if (wert != null) dazu(wert);
+    }
+  }
+  final typen = <String, List<String>>{};
+  if (b == FilterBereich.wortart) {
+    for (final e in altwortTypZuWortart.entries) {
+      for (final art in e.value) {
+        (typen[art] ??= []).add(e.key);
+      }
+    }
+  }
+  for (final k in basis.karten) {
+    if (!passt(k)) continue;
+    switch (b) {
+      case FilterBereich.niveau:
+        dazu((k['niveau'] as String? ?? '').toLowerCase());
+      case FilterBereich.wortart:
+        typen[k['wortart']]?.forEach(dazu);
+      case FilterBereich.bedeutung:
+        if (wortschatzIstMehrdeutig(k)) dazu(wortschatzMehrdeutig);
+      case FilterBereich.praefix:
+        wortschatzPraefixGruppen(k).forEach(dazu);
+      case FilterBereich.beruf:
+        if (k['berufe'] case final List<dynamic> l) {
+          l.whereType<String>().toSet().forEach(dazu);
+        }
+      case FilterBereich.anstoessig:
+        if (k['anstoessig'] case {'stufe': final String s}) dazu(s);
+      case FilterBereich.zeitlich:
+        if (k['zeitlich'] case final String s) dazu(s);
+      case FilterBereich.buch || FilterBereich.kategorie:
+        break; // oben
+    }
+  }
+  return n;
+}
 
 String _wortVon(Object e) => e is WordModel
     ? e.german

@@ -15,6 +15,8 @@
 //          Auswendiglernen (feste Regel Lukas 2026-12-22): die Liste JEDES
 //          Decks ist genau diese Seite mit dem Filter des Decks ([buch]) und
 //          zeigt nie mehr als das — keine eigenen Etiketten, Köpfe, Knöpfe.
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -29,6 +31,7 @@ import '../../../core/utils/formatters.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../controllers/word_controller.dart';
 import '../controllers/wortschatz_filter_controller.dart';
+import '../data/such_rang.dart';
 import '../data/such_vorschlag.dart';
 import '../data/wortschatz_filter.dart';
 import 'wortschatz_filter_screen.dart';
@@ -64,12 +67,34 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
     super.initState();
     _searchCtrl = TextEditingController(text: widget.initialQuery);
     _query = widget.initialQuery.toLowerCase().trim();
-    _searchCtrl.addListener(
-        () => setState(() => _query = _searchCtrl.text.toLowerCase().trim()));
+    _searchCtrl.addListener(_getippt);
   }
+
+  /// Sucht erst nach einer kurzen Pause (wie die globale Suche) — nicht bei
+  /// jedem Buchstaben durch alle Karten. Leeren wirkt sofort.
+  Timer? _warten;
+
+  void _getippt() {
+    final neu = _searchCtrl.text.toLowerCase().trim();
+    _warten?.cancel();
+    if (neu == _query) return;
+    if (neu.isEmpty) {
+      setState(() => _query = '');
+      return;
+    }
+    _warten = Timer(const Duration(milliseconds: 200), () {
+      if (mounted) setState(() => _query = neu);
+    });
+  }
+
+  /// Zuletzt berechnete Zeilen — gelten, solange alle Eingaben dieselben
+  /// sind (die Seite baut sich auch aus anderen Gründen neu).
+  (WortschatzBasis, WortschatzFilter, Object?, Object)? _zeilenFuer;
+  List<SuchTreffer<Object>> _zeilen = const [];
 
   @override
   void dispose() {
+    _warten?.cancel();
     _searchCtrl.dispose();
     super.dispose();
   }
@@ -147,7 +172,7 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
                   child: VoxSearchField(
                     controller: _searchCtrl,
                     hint      : AppL10n.t(context, 'search_words'),
-                    showClear : _query.isNotEmpty,
+                    showClear : _searchCtrl.text.isNotEmpty,
                   ),
                 ),
                 const SizedBox(width: 8),
@@ -210,15 +235,24 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
     if (basis == null) {
       return const Center(child: CircularProgressIndicator());
     }
-    final formIds = <String>{
-      for (final k in formAsync?.valueOrNull ??
-          const <Map<String, dynamic>>[])
-        k['id'] as String? ?? '',
-    };
+    final formen = formAsync?.valueOrNull;
     final karteNachId = ref.watch(vokabIndexByIdProvider).valueOrNull ??
         const <String, Map<String, dynamic>>{};
-    final zeilen = wortschatzZeilen(basis, filter,
-        formIds: formIds, karteNachId: karteNachId);
+    final fuer = _zeilenFuer;
+    if (fuer == null ||
+        !identical(fuer.$1, basis) ||
+        !identical(fuer.$2, filter) ||
+        !identical(fuer.$3, formen) ||
+        !identical(fuer.$4, karteNachId)) {
+      _zeilen = wortschatzZeilen(basis, filter,
+          formIds: {
+            for (final k in formen ?? const <Map<String, dynamic>>[])
+              k['id'] as String? ?? '',
+          },
+          karteNachId: karteNachId);
+      _zeilenFuer = (basis, filter, formen, karteNachId);
+    }
+    final zeilen = _zeilen;
 
     if (zeilen.isEmpty) {
       // Tippfehler? Erst wenn die Suche fertig geladen ist — sonst blitzen
@@ -285,7 +319,7 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
 
     // Die Zeile selbst (auch «Gebeugte Form: ging») baut WortschatzZeile —
     // dieselbe wie in der globalen Suche (G8).
-    final suchText = _searchCtrl.text.trim();
+    final suchText = _query.isEmpty ? '' : _searchCtrl.text.trim();
     return ListView.builder(
       padding    : const EdgeInsets.fromLTRB(0, 4, 0, 80),
       itemCount  : zeilen.length,

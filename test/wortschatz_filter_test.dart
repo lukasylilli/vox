@@ -240,6 +240,39 @@ void main() {
     expect(kaputt.wortarten, {'nomen'});
   });
 
+  test('Zahlen aller Knöpfe in einem Durchgang = einzeln gezählt', () {
+    final idx = [
+      ..._index,
+      {..._karte('verb_umgehen_4', 'umgehen', 'verb', 'B2'),
+        'praefix_art': 'untrennbar', 'doppelform': true, 'homograph_nr': 4,
+        'berufe': ['it', 'bau'], 'zeitlich': 'veraltet',
+        'anstoessig': {'stufe': 'vulgaer'}},
+    ];
+    final z = WortschatzZugehoerigkeit(buecher: [
+      FilterGruppe(id: 'x', name: 'X', karten: {'verb_umgehen_4', 'verb_gehen'}),
+      const FilterGruppe(id: 'leer', name: 'Leer'),
+    ]);
+    final b = wortschatzBasis(
+        alleWoerter: basis().woerter,
+        kartenTreffer: idx,
+        query: '',
+        zugehoerigkeit: z);
+    for (final f in [
+      WortschatzFilter.leer,
+      WortschatzFilter(niveaus: {'a1', 'b2'}),
+      WortschatzFilter(wortarten: {'verb'}, buecher: {'x'}),
+      WortschatzFilter(berufe: {'it'}, niveaus: {'b2'}),
+    ]) {
+      for (final bereich in FilterBereich.values) {
+        final zahlen = wortschatzAnzahlJeWert(b, f, bereich);
+        for (final w in WortschatzFilterScreen.werte(bereich, z)) {
+          expect(zahlen[w] ?? 0, wortschatzAnzahlMit(b, f, bereich, w),
+              reason: '$bereich $w ${f.toJson()}');
+        }
+      }
+    }
+  });
+
   testWidgets('Filterseite: Zahlen, Umschalten, Zähler unten, gemerkt',
       (tester) async {
     // Hohe Fläche: seit «Ausdruck» (Lukas 2026-12-06) hat «Wortart» einen

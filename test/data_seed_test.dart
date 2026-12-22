@@ -47,5 +47,10 @@ void main() {
     final alle = await db.select(db.words).get();
     expect(alle, isNotEmpty);
     expect(alle.where((w) => w.ausApp != true), isEmpty);
+
+    // Jedes Wort der vier Decks ist da und gehört zu mindestens einem Buch.
+    final links = await db.select(db.wordBooks).get();
+    expect({for (final l in links) l.wordId}, {for (final w in alle) w.id});
+    expect(alle.length, greaterThan(700));
   });
 }

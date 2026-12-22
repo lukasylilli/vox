@@ -14,6 +14,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../../core/database/app_database.dart';
+import '../../../core/models/word_model.dart';
 import '../../categories/controllers/category_controller.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../data/vox_buecher.dart';
@@ -117,7 +118,12 @@ final alleWortBuecherProvider = StreamProvider<List<WordBook>>(
 ///     alphabetisch. Ein Deck kann Karten UND alte Wörter enthalten. Die id
 ///     der Gruppe bleibt wie vor X.2 (`archiv:<id>` bzw. `eigen:…`) — sie
 ///     steht in gespeicherten Filtern.
-WortschatzZugehoerigkeit wortschatzZugehoerigkeitLesen(WidgetRef ref) {
+WortschatzZugehoerigkeit wortschatzZugehoerigkeitLesen(WidgetRef ref) =>
+    ref.watch(wortschatzZugehoerigkeitProvider);
+
+/// Gemerkt, solange sich Bücher/Decks nicht ändern (Tempo, 2026-12-22).
+final wortschatzZugehoerigkeitProvider =
+    Provider<WortschatzZugehoerigkeit>((ref) {
   final buecher = ref.watch(voxBuecherProvider).valueOrNull ?? const [];
   final altBuecher = ref.watch(allBooksProvider).valueOrNull ?? const [];
   final wortBuecher =
@@ -166,7 +172,7 @@ WortschatzZugehoerigkeit wortschatzZugehoerigkeitLesen(WidgetRef ref) {
     ],
     kategorien: kategorien,
   );
-}
+});
 
 /// [WortschatzBasis] für Liste und Filterseite aus den Providern — `null`,
 /// solange die alten Wörter (und bei einer Deck-Liste [buch] die Bücher)
@@ -174,8 +180,22 @@ WortschatzZugehoerigkeit wortschatzZugehoerigkeitLesen(WidgetRef ref) {
 /// [vokabSucheProvider] (inkl. gebeugter Formen); bis der geladen ist, die
 /// einfachen Text-Treffer ([vokabKartePasst]).
 WortschatzBasis? wortschatzBasisLesen(WidgetRef ref, String query,
-    {String? buch}) {
-  final woerter = ref.watch(allWordsProvider).valueOrNull;
+        {String? buch}) =>
+    ref.watch(wortschatzBasisProvider(
+        (query: query.toLowerCase().trim(), buch: buch)));
+
+/// Alte Wörter als Modelle — einmal umgewandelt.
+final _alteWoerterProvider = Provider<List<WordModel>?>((ref) {
+  final w = ref.watch(allWordsProvider).valueOrNull;
+  return w == null ? null : [for (final x in w) x.toModel()];
+});
+
+/// Liste und Filterseite teilen sich dieselbe [WortschatzBasis] (samt der
+/// einmal sortierten Liste) — neu nur, wenn sich Suche oder Daten ändern.
+final wortschatzBasisProvider = Provider.autoDispose
+    .family<WortschatzBasis?, ({String query, String? buch})>((ref, a) {
+  final (:query, :buch) = a;
+  final woerter = ref.watch(_alteWoerterProvider);
   if (woerter == null) return null;
   // Deck-Liste: erst wenn die Bücher da sind — sonst fiele der Buch-Filter
   // weg ([WortschatzFilter.bereinigt]) und alle Wörter blitzten auf — und
@@ -187,15 +207,18 @@ WortschatzBasis? wortschatzBasisLesen(WidgetRef ref, String query,
   }
   final karten = ref.watch(vokabIndexProvider).valueOrNull ??
       const <Map<String, dynamic>>[];
-  final q = query.toLowerCase().trim();
-  final kartenTreffer = q.isEmpty
+  final texte =
+      query.isEmpty ? null : ref.watch(vokabSuchTexteProvider).valueOrNull;
+  final kartenTreffer = query.isEmpty
       ? karten
-      : (ref.watch(vokabSucheProvider(q)).valueOrNull ??
-          [for (final k in karten) if (vokabKartePasst(k, q)) k]);
+      : (ref.watch(vokabSucheProvider(query)).valueOrNull ??
+          (texte != null && texte.length == karten.length
+              ? vokabTextTreffer(karten, texte, query)
+              : [for (final k in karten) if (vokabKartePasst(k, query)) k]));
   return wortschatzBasis(
-    alleWoerter: [for (final w in woerter) w.toModel()],
+    alleWoerter: woerter,
     kartenTreffer: kartenTreffer,
-    query: q,
-    zugehoerigkeit: wortschatzZugehoerigkeitLesen(ref),
+    query: query,
+    zugehoerigkeit: ref.watch(wortschatzZugehoerigkeitProvider),
   );
-}
+});

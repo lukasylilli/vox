@@ -137,8 +137,36 @@ final vokabSucheProvider =
   // zusammengesetzt, einzelne Wörter — vokabSuchSchluessel).
   final ueberForm = await ref.watch(vokabFormTrefferProvider(q).future);
   return vokabTrefferZusammen(
-      ueberForm, [for (final k in alle) if (vokabKartePasst(k, q)) k]);
+      ueberForm, vokabTextTreffer(alle, await ref.watch(vokabSuchTexteProvider.future), q));
 });
+
+/// Suchtext je Index-Eintrag (Wort + Übersetzungen, klein), EINMAL gebaut:
+/// die Suche läuft bei jedem Tippen über alle Karten — sie darf dafür nicht
+/// jedes Mal alles neu kleinschreiben (Tempo, Lukas 2026-12-22).
+final vokabSuchTexteProvider = FutureProvider<List<String>>((ref) async =>
+    [for (final k in await ref.watch(vokabIndexProvider.future)) vokabSuchText(k)]);
+
+/// Wort und Übersetzungen, je Zeile eine Angabe. Der Zeilenumbruch trennt
+/// sie: eine Suche (immer einzeilig) trifft nie über zwei Angaben hinweg —
+/// genau wie [vokabKartePasst].
+String vokabSuchText(Map<String, dynamic> karte) {
+  final u = karte['uebersetzung'] as Map?;
+  return [
+    karte['wort'] as String? ?? '',
+    for (final lang in const ['fa', 'en'])
+      ...((u?[lang] as List?) ?? const []).cast<String>(),
+  ].join('\n').toLowerCase();
+}
+
+/// Die [karten], deren Suchtext (gleiche Stelle in [texte]) [query] enthält.
+List<Map<String, dynamic>> vokabTextTreffer(
+    List<Map<String, dynamic>> karten, List<String> texte, String query) {
+  final q = query.toLowerCase();
+  return [
+    for (var i = 0; i < karten.length; i++)
+      if (texte[i].contains(q)) karten[i],
+  ];
+}
 
 /// Form-Treffer zuerst, dann Text-Treffer; doppelte ids fallen weg.
 /// Reines Dart — von [vokabSucheProvider] und den Tests genutzt.

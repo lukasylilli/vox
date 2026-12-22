@@ -53,11 +53,28 @@ class DataSeedService {
     return _db.into(_db.books).insert(BooksCompanion.insert(name: name));
   }
 
-  Future<void> _link(int wordId, int bookId) async {
-    if (wordId <= 0 || bookId <= 0) return;
-    await _db.into(_db.wordBooks).insertOnConflictUpdate(
-      WordBooksCompanion.insert(wordId: wordId, bookId: bookId),
-    );
+  /// Schreibt die Wörter eines Decks und ihre Zuordnung zum Buch in ZWEI
+  /// gesammelten Aufträgen statt ~1.600 einzelnen: der allererste Start stand
+  /// dadurch ~10 s (Handy ~30 s) still (Messung 2026-12-22, Freigabe Lukas).
+  Future<void> _schreiben(List<WordsCompanion> woerter, int bookId) async {
+    await _db.batch((b) {
+      for (final w in woerter) {
+        b.insert(_db.words, w,
+            onConflict: DoUpdate((old) => w,
+                target: [_db.words.german, _db.words.wordType]));
+      }
+    });
+    final schluessel = {
+      for (final w in woerter) (w.german.value, w.wordType.value),
+    };
+    final ids = [
+      for (final w in await _db.select(_db.words).get())
+        if (schluessel.contains((w.german, w.wordType))) w.id,
+    ];
+    await _db.batch((b) => b.insertAllOnConflictUpdate(_db.wordBooks, [
+          for (final id in ids)
+            WordBooksCompanion.insert(wordId: id, bookId: bookId),
+        ]));
   }
 
   // ── Dativ & Akkusativ Verben ──────────────────────────────────────────────
@@ -66,6 +83,7 @@ class DataSeedService {
     final raw  = await rootBundle.loadString('assets/data/dativ_akkusativ_data.json');
     final list = (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
     final bookId = await _ensureBook('Dativ und Akkusativ Verben');
+    final woerter = <WordsCompanion>[];
 
     for (final j in list) {
       final inf = j['verb_infinitive'] as String;
@@ -88,12 +106,9 @@ class DataSeedService {
         conjugationJson: Value(conjugationJson),
         grammarNote    : Value(j['case_type'] as String?),
       );
-      final id = await _db.into(_db.words).insert(
-        companion,
-        onConflict: DoUpdate((old) => companion, target: [_db.words.german, _db.words.wordType]),
-      );
-      await _link(id, bookId);
+      woerter.add(companion);
     }
+    await _schreiben(woerter, bookId);
   }
 
   // ── Konnektoren ───────────────────────────────────────────────────────────
@@ -102,6 +117,7 @@ class DataSeedService {
     final raw  = await rootBundle.loadString('assets/data/konnektoren_data.json');
     final list = (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
     final bookId = await _ensureBook('Konnektoren');
+    final woerter = <WordsCompanion>[];
 
     for (final j in list) {
       final companion = WordsCompanion.insert(
@@ -114,12 +130,9 @@ class DataSeedService {
         examplesJson: Value(jsonEncode([j['example_de']])),
         grammarNote : Value(j['connector_type'] as String?),
       );
-      final id = await _db.into(_db.words).insert(
-        companion,
-        onConflict: DoUpdate((old) => companion, target: [_db.words.german, _db.words.wordType]),
-      );
-      await _link(id, bookId);
+      woerter.add(companion);
     }
+    await _schreiben(woerter, bookId);
   }
 
   // ── Nomen-Verb-Verbindungen ───────────────────────────────────────────────
@@ -128,6 +141,7 @@ class DataSeedService {
     final raw  = await rootBundle.loadString('assets/data/nvv_data.json');
     final list = (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
     final bookId = await _ensureBook('Nomen-Verb-Verbindungen');
+    final woerter = <WordsCompanion>[];
 
     for (final j in list) {
       final companion = WordsCompanion.insert(
@@ -139,12 +153,9 @@ class DataSeedService {
         level       : Value(j['cefr_level'] as String?),
         examplesJson: Value(jsonEncode([j['example_de']])),
       );
-      final id = await _db.into(_db.words).insert(
-        companion,
-        onConflict: DoUpdate((old) => companion, target: [_db.words.german, _db.words.wordType]),
-      );
-      await _link(id, bookId);
+      woerter.add(companion);
     }
+    await _schreiben(woerter, bookId);
   }
 
   // ── Präpositionen clusters ────────────────────────────────────────────────
@@ -153,6 +164,7 @@ class DataSeedService {
     final raw    = await rootBundle.loadString('assets/data/praepositionen_data.json');
     final list   = (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
     final bookId = await _ensureBook('Verben mit Präpositionen');
+    final woerter = <WordsCompanion>[];
 
     for (final cluster in list) {
       final meaningFa = cluster['meaning_fa'] as String;
@@ -183,13 +195,10 @@ class DataSeedService {
           ),
           grammarNote : Value('$prep + ${m['case'] ?? ''}'),
         );
-        final id = await _db.into(_db.words).insert(
-          companion,
-          onConflict: DoUpdate((old) => companion, target: [_db.words.german, _db.words.wordType]),
-        );
-        await _link(id, bookId);
+        woerter.add(companion);
       }
     }
+    await _schreiben(woerter, bookId);
   }
 
   // ⚠️ L.1e: Die Ableitung von `wordType` steht in seed_wortschluessel.dart —
