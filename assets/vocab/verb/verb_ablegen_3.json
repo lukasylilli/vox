@@ -1,0 +1,182 @@
+{
+  "schema": "3.0",
+  "id": "verb_ablegen_3",
+  "wort": "ablegen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "ادا کردن (سوگند، اعتراف)",
+      "دادن (امتحان)"
+    ],
+    "en": [
+      "to take (an exam, an oath)",
+      "to make (a confession)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Bildung",
+    "Recht"
+  ],
+  "ipa": "ˈapˌleːɡn̩",
+  "anmerkung": "Wird nur mit bestimmten Nomen gebraucht (Prüfung, Eid, Geständnis).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Im Juni lege ich die Prüfung ab.",
+      "uebersetzung": {
+        "fa": "در ژوئن امتحان می‌دهم.",
+        "en": "I am taking the exam in June."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Prüfung"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Vor Gericht musste der Zeuge einen Eid ablegen.",
+      "uebersetzung": {
+        "fa": "شاهد باید در دادگاه سوگند می‌خورد.",
+        "en": "The witness had to take an oath in court."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen Eid"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (جدا، پایین) + legen (گذاشتن)",
+    "en": "ab- (off, down) + legen (to lay)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "ablegen",
+      "praeteritum": "legte ab",
+      "partizip2": "abgelegt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "lege ab",
+        "du": "legst ab",
+        "er_sie_es": "legt ab",
+        "wir": "legen ab",
+        "ihr": "legt ab",
+        "sie_Sie": "legen ab"
+      },
+      "praeteritum": {
+        "ich": "legte ab",
+        "du": "legtest ab",
+        "er_sie_es": "legte ab",
+        "wir": "legten ab",
+        "ihr": "legtet ab",
+        "sie_Sie": "legten ab"
+      },
+      "konjunktiv1": {
+        "ich": "lege ab",
+        "du": "legest ab",
+        "er_sie_es": "lege ab",
+        "wir": "legen ab",
+        "ihr": "leget ab",
+        "sie_Sie": "legen ab"
+      },
+      "konjunktiv2": {
+        "ich": "legte ab",
+        "du": "legtest ab",
+        "er_sie_es": "legte ab",
+        "wir": "legten ab",
+        "ihr": "legtet ab",
+        "sie_Sie": "legten ab"
+      },
+      "imperativ": {
+        "du": "Leg ab!",
+        "ihr": "Legt ab!",
+        "Sie": "Legen Sie ab!"
+      }
+    },
+    "partizip1": "ablegend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ab",
+      "grundverb": "legen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Examen",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "امتحان پایانی",
+          "en": "exam"
+        },
+        "id_ref": "nomen_examen"
+      },
+      {
+        "wort": "der Eid",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "سوگند",
+          "en": "oath"
+        },
+        "id_ref": "nomen_eid"
+      },
+      {
+        "wort": "das Geständnis",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "اعتراف",
+          "en": "confession"
+        },
+        "id_ref": "nomen_gestaendnis"
+      },
+      {
+        "wort": "schwören",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "سوگند خوردن، قسم خوردن",
+          "en": "to swear"
+        },
+        "id_ref": "verb_schwoeren"
+      },
+      {
+        "wort": "die Beichte",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "اعتراف (در کلیسا)",
+          "en": "confession"
+        },
+        "id_ref": "nomen_beichte"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

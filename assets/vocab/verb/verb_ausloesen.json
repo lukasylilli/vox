@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_ausloesen",
+  "wort": "auslösen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "به کار انداختن (دستگاه)",
+      "فعال کردن"
+    ],
+    "en": [
+      "to trigger",
+      "to set off"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Technik"
+  ],
+  "ipa": "ˈaʊ̯sˌløːzn̩",
+  "anmerkung": "Auch reflexiv: sich auslösen (von selbst in Gang kommen).",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Rauch löst den Alarm aus.",
+      "uebersetzung": {
+        "fa": "دود آژیر را فعال می‌کند.",
+        "en": "Smoke sets off the alarm."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Alarm"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Drückt man diesen Knopf, löst man die Kamera aus.",
+      "uebersetzung": {
+        "fa": "اگر این دکمه را فشار دهی، دوربین عکس می‌گیرد.",
+        "en": "If you press this button, you trigger the camera."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Kamera"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "betätigen",
+      "uebersetzung": {
+        "fa": "به کار انداختن",
+        "en": "to operate"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "aus- (بیرون، تا آخر) + lösen (جدا کردن)",
+    "en": "aus- (out) + lösen (to loosen)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "auslösen",
+      "praeteritum": "löste aus",
+      "partizip2": "ausgelöst"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "löse aus",
+        "du": "löst aus",
+        "er_sie_es": "löst aus",
+        "wir": "lösen aus",
+        "ihr": "löst aus",
+        "sie_Sie": "lösen aus"
+      },
+      "praeteritum": {
+        "ich": "löste aus",
+        "du": "löstest aus",
+        "er_sie_es": "löste aus",
+        "wir": "lösten aus",
+        "ihr": "löstet aus",
+        "sie_Sie": "lösten aus"
+      },
+      "konjunktiv1": {
+        "ich": "löse aus",
+        "du": "lösest aus",
+        "er_sie_es": "löse aus",
+        "wir": "lösen aus",
+        "ihr": "löset aus",
+        "sie_Sie": "lösen aus"
+      },
+      "konjunktiv2": {
+        "ich": "löste aus",
+        "du": "löstest aus",
+        "er_sie_es": "löste aus",
+        "wir": "lösten aus",
+        "ihr": "löstet aus",
+        "sie_Sie": "lösten aus"
+      },
+      "imperativ": {
+        "du": "Lös aus!",
+        "ihr": "Löst aus!",
+        "Sie": "Lösen Sie aus!"
+      }
+    },
+    "partizip1": "auslösend",
+    "nominalisierung": "die Auslösung",
+    "praefix": {
+      "praefix": "aus",
+      "grundverb": "lösen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Alarm",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آژیر، هشدار، اعلام خطر",
+          "en": "alarm"
+        },
+        "id_ref": "nomen_alarm"
+      },
+      {
+        "wort": "die Kamera",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دوربین",
+          "en": "camera"
+        },
+        "id_ref": "nomen_kamera"
+      },
+      {
+        "wort": "automatisch",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خودکار",
+          "en": "automatic"
+        },
+        "id_ref": "adjektiv_automatisch"
+      },
+      {
+        "wort": "schalten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "روشن یا خاموش کردن",
+          "en": "to switch"
+        },
+        "id_ref": "verb_schalten"
+      },
+      {
+        "wort": "drücken",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فشار دادن",
+          "en": "to press"
+        },
+        "id_ref": "verb_druecken"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,190 @@
+{
+  "schema": "3.0",
+  "id": "verb_ausfuehren_2",
+  "wort": "ausführen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "صادر کردن (کالا)"
+    ],
+    "en": [
+      "to export"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Wirtschaft"
+  ],
+  "ipa": "ˈaʊ̯sˌfyːʁən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das Land führt Obst aus.",
+      "uebersetzung": {
+        "fa": "آن کشور میوه صادر می‌کند.",
+        "en": "The country exports fruit."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Obst"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Obwohl die Preise steigen, werden immer mehr Maschinen ausgeführt.",
+      "uebersetzung": {
+        "fa": "با اینکه قیمت‌ها بالا می‌رود، دستگاه‌های بیشتری صادر می‌شود.",
+        "en": "Although prices are rising, more and more machines are being exported."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "exportieren",
+      "uebersetzung": {
+        "fa": "صادر کردن",
+        "en": "to export"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "einführen",
+      "uebersetzung": {
+        "fa": "وارد کردن",
+        "en": "to import"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "aus- (بیرون، تا آخر) + führen (هدایت کردن)",
+    "en": "aus- (out) + führen (to lead)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "ausführen",
+      "praeteritum": "führte aus",
+      "partizip2": "ausgeführt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "führe aus",
+        "du": "führst aus",
+        "er_sie_es": "führt aus",
+        "wir": "führen aus",
+        "ihr": "führt aus",
+        "sie_Sie": "führen aus"
+      },
+      "praeteritum": {
+        "ich": "führte aus",
+        "du": "führtest aus",
+        "er_sie_es": "führte aus",
+        "wir": "führten aus",
+        "ihr": "führtet aus",
+        "sie_Sie": "führten aus"
+      },
+      "konjunktiv1": {
+        "ich": "führe aus",
+        "du": "führest aus",
+        "er_sie_es": "führe aus",
+        "wir": "führen aus",
+        "ihr": "führet aus",
+        "sie_Sie": "führen aus"
+      },
+      "konjunktiv2": {
+        "ich": "führte aus",
+        "du": "führtest aus",
+        "er_sie_es": "führte aus",
+        "wir": "führten aus",
+        "ihr": "führtet aus",
+        "sie_Sie": "führten aus"
+      },
+      "imperativ": {
+        "du": "Führ aus!",
+        "ihr": "Führt aus!",
+        "Sie": "Führen Sie aus!"
+      }
+    },
+    "partizip1": "ausführend",
+    "nominalisierung": "die Ausführung",
+    "praefix": {
+      "praefix": "aus",
+      "grundverb": "führen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "exportieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "صادر کردن",
+          "en": "to export"
+        },
+        "id_ref": "verb_exportieren"
+      },
+      {
+        "wort": "importieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وارد کردن (کالا، داده)",
+          "en": "to import"
+        },
+        "id_ref": "verb_importieren"
+      },
+      {
+        "wort": "die Ware",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کالا",
+          "en": "goods"
+        },
+        "id_ref": "nomen_ware"
+      },
+      {
+        "wort": "der Transport",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حمل‌ونقل",
+          "en": "transport"
+        },
+        "id_ref": "nomen_transport"
+      },
+      {
+        "wort": "die Zahlung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پرداخت",
+          "en": "payment"
+        },
+        "id_ref": "nomen_zahlung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

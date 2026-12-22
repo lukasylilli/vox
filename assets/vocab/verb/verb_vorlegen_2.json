@@ -1,0 +1,196 @@
+{
+  "schema": "3.0",
+  "id": "verb_vorlegen_2",
+  "wort": "vorlegen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "کشیدن غذا (برای کسی)",
+      "جلوی حیوان گذاشتن (علوفه)"
+    ],
+    "en": [
+      "to serve (food)",
+      "to put out (feed)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Essen",
+    "Tiere"
+  ],
+  "ipa": "ˈfoːɐ̯ˌleːɡn̩",
+  "anmerkung": "Beim Essen gehoben.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Bauer legt den Kühen Heu vor.",
+      "uebersetzung": {
+        "fa": "کشاورز جلوی گاوها یونجه می‌گذارد.",
+        "en": "The farmer puts out hay for the cows."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "den Kühen"
+        ],
+        "akkusativ": [
+          "Heu"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Kellner legte den Gästen zuerst das Gemüse vor.",
+      "uebersetzung": {
+        "fa": "پیشخدمت اول برای مهمان‌ها سبزیجات کشید.",
+        "en": "The waiter served the guests the vegetables first."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "den Gästen"
+        ],
+        "akkusativ": [
+          "das Gemüse"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "servieren",
+      "uebersetzung": {
+        "fa": "سرو کردن",
+        "en": "to serve"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "vor- (جلو) + legen (گذاشتن)",
+    "en": "vor- (in front) + legen (to lay)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "vorlegen",
+      "praeteritum": "legte vor",
+      "partizip2": "vorgelegt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "lege vor",
+        "du": "legst vor",
+        "er_sie_es": "legt vor",
+        "wir": "legen vor",
+        "ihr": "legt vor",
+        "sie_Sie": "legen vor"
+      },
+      "praeteritum": {
+        "ich": "legte vor",
+        "du": "legtest vor",
+        "er_sie_es": "legte vor",
+        "wir": "legten vor",
+        "ihr": "legtet vor",
+        "sie_Sie": "legten vor"
+      },
+      "konjunktiv1": {
+        "ich": "lege vor",
+        "du": "legest vor",
+        "er_sie_es": "lege vor",
+        "wir": "legen vor",
+        "ihr": "leget vor",
+        "sie_Sie": "legen vor"
+      },
+      "konjunktiv2": {
+        "ich": "legte vor",
+        "du": "legtest vor",
+        "er_sie_es": "legte vor",
+        "wir": "legten vor",
+        "ihr": "legtet vor",
+        "sie_Sie": "legten vor"
+      },
+      "imperativ": {
+        "du": "Leg vor!",
+        "ihr": "Legt vor!",
+        "Sie": "Legen Sie vor!"
+      }
+    },
+    "partizip1": "vorlegend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "vor",
+      "grundverb": "legen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "füttern",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "غذا دادن",
+          "en": "to feed"
+        },
+        "id_ref": "verb_fuettern"
+      },
+      {
+        "wort": "der Stall",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "طویله",
+          "en": "stable"
+        },
+        "id_ref": "nomen_stall"
+      },
+      {
+        "wort": "der Teller",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بشقاب",
+          "en": "plate"
+        },
+        "id_ref": "nomen_teller"
+      },
+      {
+        "wort": "das Restaurant",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رستوران",
+          "en": "restaurant"
+        },
+        "id_ref": "nomen_restaurant"
+      },
+      {
+        "wort": "die Mahlzeit",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "وعده‌ی غذا",
+          "en": "meal"
+        },
+        "id_ref": "nomen_mahlzeit"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

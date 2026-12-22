@@ -1,0 +1,197 @@
+{
+  "schema": "3.0",
+  "id": "verb_antreten_4",
+  "wort": "antreten",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "به صف شدن",
+      "حاضر شدن",
+      "به میدان رفتن (مسابقه)"
+    ],
+    "en": [
+      "to line up",
+      "to report",
+      "to compete"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Sport",
+    "Militär"
+  ],
+  "ipa": "ˈanˌtʁeːtn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Morgen treten wir gegen Köln an.",
+      "uebersetzung": {
+        "fa": "فردا با کلن بازی می‌کنیم.",
+        "en": "Tomorrow we are playing against Cologne."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Soldaten sind um sechs Uhr vor dem Haus angetreten.",
+      "uebersetzung": {
+        "fa": "سربازها ساعت شش جلوی ساختمان به صف شدند.",
+        "en": "The soldiers lined up in front of the building at six o'clock."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (به، روی) + treten (پا گذاشتن)",
+    "en": "an- (at, on) + treten (to step)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "antreten gegen + Akk",
+        "beispiel": "Sie tritt gegen die Weltmeisterin an.",
+        "uebersetzung": {
+          "fa": "او با قهرمان جهان مسابقه می‌دهد.",
+          "en": "She is competing against the world champion."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "antreten zu + Dat",
+        "beispiel": "Alle sind pünktlich zum Dienst angetreten.",
+        "uebersetzung": {
+          "fa": "همه سر وقت برای خدمت حاضر شدند.",
+          "en": "Everyone reported for duty on time."
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "antreten",
+      "praeteritum": "trat an",
+      "partizip2": "angetreten"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "trete an",
+        "du": "trittst an",
+        "er_sie_es": "tritt an",
+        "wir": "treten an",
+        "ihr": "tretet an",
+        "sie_Sie": "treten an"
+      },
+      "praeteritum": {
+        "ich": "trat an",
+        "du": "tratst an",
+        "er_sie_es": "trat an",
+        "wir": "traten an",
+        "ihr": "tratet an",
+        "sie_Sie": "traten an"
+      },
+      "konjunktiv1": {
+        "ich": "trete an",
+        "du": "tretest an",
+        "er_sie_es": "trete an",
+        "wir": "treten an",
+        "ihr": "tretet an",
+        "sie_Sie": "treten an"
+      },
+      "konjunktiv2": {
+        "ich": "träte an",
+        "du": "trätest an",
+        "er_sie_es": "träte an",
+        "wir": "träten an",
+        "ihr": "trätet an",
+        "sie_Sie": "träten an"
+      },
+      "imperativ": {
+        "du": "Tritt an!",
+        "ihr": "Tretet an!",
+        "Sie": "Treten Sie an!"
+      }
+    },
+    "partizip1": "antretend",
+    "nominalisierung": "der Antritt",
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "treten",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "konkurrieren",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "رقابت کردن",
+          "en": "to compete"
+        },
+        "id_ref": "verb_konkurrieren"
+      },
+      {
+        "wort": "der Gegner",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حریف",
+          "en": "opponent"
+        },
+        "id_ref": "nomen_gegner"
+      },
+      {
+        "wort": "der Soldat",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سرباز",
+          "en": "soldier"
+        },
+        "id_ref": "nomen_soldat"
+      },
+      {
+        "wort": "das Turnier",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مسابقات",
+          "en": "tournament"
+        },
+        "id_ref": "nomen_turnier"
+      },
+      {
+        "wort": "pünktlich",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سروقت",
+          "en": "punctual"
+        },
+        "id_ref": "adjektiv_puenktlich"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

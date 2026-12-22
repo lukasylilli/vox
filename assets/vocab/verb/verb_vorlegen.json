@@ -1,0 +1,204 @@
+{
+  "schema": "3.0",
+  "id": "verb_vorlegen",
+  "wort": "vorlegen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "ارائه کردن",
+      "نشان دادن (مدرک)",
+      "تسلیم کردن"
+    ],
+    "en": [
+      "to present",
+      "to submit",
+      "to show"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Büro",
+    "Verwaltung"
+  ],
+  "ipa": "ˈfoːɐ̯ˌleːɡn̩",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Bitte legen Sie Ihren Ausweis vor.",
+      "uebersetzung": {
+        "fa": "لطفاً کارت شناسایی‌تان را نشان دهید.",
+        "en": "Please show your ID."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Ihren Ausweis"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Minister will dem Parlament im Herbst ein neues Gesetz vorlegen.",
+      "uebersetzung": {
+        "fa": "وزیر می‌خواهد پاییز قانون تازه‌ای به مجلس ارائه کند.",
+        "en": "The minister wants to present a new law to parliament in the autumn."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Parlament"
+        ],
+        "akkusativ": [
+          "ein neues Gesetz"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "zeigen",
+      "uebersetzung": {
+        "fa": "نشان دادن",
+        "en": "to show"
+      }
+    },
+    {
+      "wort": "präsentieren",
+      "uebersetzung": {
+        "fa": "ارائه کردن",
+        "en": "to present"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "vor- (جلو) + legen (گذاشتن)",
+    "en": "vor- (in front) + legen (to lay)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "vorlegen",
+      "praeteritum": "legte vor",
+      "partizip2": "vorgelegt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "lege vor",
+        "du": "legst vor",
+        "er_sie_es": "legt vor",
+        "wir": "legen vor",
+        "ihr": "legt vor",
+        "sie_Sie": "legen vor"
+      },
+      "praeteritum": {
+        "ich": "legte vor",
+        "du": "legtest vor",
+        "er_sie_es": "legte vor",
+        "wir": "legten vor",
+        "ihr": "legtet vor",
+        "sie_Sie": "legten vor"
+      },
+      "konjunktiv1": {
+        "ich": "lege vor",
+        "du": "legest vor",
+        "er_sie_es": "lege vor",
+        "wir": "legen vor",
+        "ihr": "leget vor",
+        "sie_Sie": "legen vor"
+      },
+      "konjunktiv2": {
+        "ich": "legte vor",
+        "du": "legtest vor",
+        "er_sie_es": "legte vor",
+        "wir": "legten vor",
+        "ihr": "legtet vor",
+        "sie_Sie": "legten vor"
+      },
+      "imperativ": {
+        "du": "Leg vor!",
+        "ihr": "Legt vor!",
+        "Sie": "Legen Sie vor!"
+      }
+    },
+    "partizip1": "vorlegend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "vor",
+      "grundverb": "legen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Ausweis",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کارت شناسایی",
+          "en": "ID card"
+        },
+        "id_ref": "nomen_ausweis"
+      },
+      {
+        "wort": "der Bericht",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "گزارش",
+          "en": "report"
+        },
+        "id_ref": "nomen_bericht"
+      },
+      {
+        "wort": "der Beweis",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "دلیل",
+          "en": "proof"
+        },
+        "id_ref": "nomen_beweis"
+      },
+      {
+        "wort": "das Formular",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فرم",
+          "en": "form"
+        },
+        "id_ref": "nomen_formular"
+      },
+      {
+        "wort": "der Vorschlag",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پیشنهاد",
+          "en": "suggestion"
+        },
+        "id_ref": "nomen_vorschlag"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,205 @@
+{
+  "schema": "3.0",
+  "id": "verb_abbauen_2",
+  "wort": "abbauen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "کم کردن (قیمت، حقوق)",
+      "حذف کردن (شغل)"
+    ],
+    "en": [
+      "to cut",
+      "to reduce (jobs, wages, prices)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Arbeit",
+    "Wirtschaft"
+  ],
+  "ipa": "ˈapˌbaʊ̯ən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Firma baut Personal ab.",
+      "uebersetzung": {
+        "fa": "شرکت نیرو کم می‌کند.",
+        "en": "The company is cutting staff."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Personal"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Um Geld zu sparen, will die Bank hundert Stellen abbauen.",
+      "uebersetzung": {
+        "fa": "بانک برای صرفه‌جویی می‌خواهد صد شغل را حذف کند.",
+        "en": "To save money, the bank wants to cut a hundred jobs."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "hundert Stellen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "reduzieren",
+      "uebersetzung": {
+        "fa": "کاهش دادن",
+        "en": "to reduce"
+      }
+    },
+    {
+      "wort": "kürzen",
+      "uebersetzung": {
+        "fa": "کم کردن",
+        "en": "to cut"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "erhöhen",
+      "uebersetzung": {
+        "fa": "افزایش دادن",
+        "en": "to increase"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (جدا، پایین) + bauen (ساختن)",
+    "en": "ab- (off, down) + bauen (to build)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "abbauen",
+      "praeteritum": "baute ab",
+      "partizip2": "abgebaut"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "baue ab",
+        "du": "baust ab",
+        "er_sie_es": "baut ab",
+        "wir": "bauen ab",
+        "ihr": "baut ab",
+        "sie_Sie": "bauen ab"
+      },
+      "praeteritum": {
+        "ich": "baute ab",
+        "du": "bautest ab",
+        "er_sie_es": "baute ab",
+        "wir": "bauten ab",
+        "ihr": "bautet ab",
+        "sie_Sie": "bauten ab"
+      },
+      "konjunktiv1": {
+        "ich": "baue ab",
+        "du": "bauest ab",
+        "er_sie_es": "baue ab",
+        "wir": "bauen ab",
+        "ihr": "bauet ab",
+        "sie_Sie": "bauen ab"
+      },
+      "konjunktiv2": {
+        "ich": "baute ab",
+        "du": "bautest ab",
+        "er_sie_es": "baute ab",
+        "wir": "bauten ab",
+        "ihr": "bautet ab",
+        "sie_Sie": "bauten ab"
+      },
+      "imperativ": {
+        "du": "Bau ab!",
+        "ihr": "Baut ab!",
+        "Sie": "Bauen Sie ab!"
+      }
+    },
+    "partizip1": "abbauend",
+    "nominalisierung": "der Abbau",
+    "praefix": {
+      "praefix": "ab",
+      "grundverb": "bauen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "reduzieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کاهش دادن",
+          "en": "to reduce"
+        },
+        "id_ref": "verb_reduzieren"
+      },
+      {
+        "wort": "kürzen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کوتاه کردن",
+          "en": "to shorten"
+        },
+        "id_ref": "verb_kuerzen"
+      },
+      {
+        "wort": "entlassen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "(از کار) اخراج کردن",
+          "en": "to dismiss, to fire, to lay off"
+        },
+        "id_ref": "verb_entlassen"
+      },
+      {
+        "wort": "das Personal",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کارکنان",
+          "en": "staff"
+        },
+        "id_ref": "nomen_personal"
+      },
+      {
+        "wort": "die Kündigung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فسخ قرارداد",
+          "en": "termination"
+        },
+        "id_ref": "nomen_kuendigung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

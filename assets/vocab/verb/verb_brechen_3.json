@@ -1,0 +1,182 @@
+{
+  "schema": "3.0",
+  "id": "verb_brechen_3",
+  "wort": "brechen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "شکستن (نور، موج)",
+      "برگرداندن"
+    ],
+    "en": [
+      "to refract",
+      "to break (waves, light)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Physik",
+    "Natur"
+  ],
+  "ipa": "ˈbʁɛçn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Glas bricht das Licht.",
+      "uebersetzung": {
+        "fa": "شیشه نور را می‌شکند.",
+        "en": "Glass refracts light."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Licht"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Wellen brechen sich an den Felsen vor der Küste.",
+      "uebersetzung": {
+        "fa": "موج‌ها به صخره‌های جلوی ساحل می‌خورند و می‌شکنند.",
+        "en": "The waves break on the rocks off the coast."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich brechen an + Dat",
+        "beispiel": "Der Schall bricht sich an der Wand.",
+        "uebersetzung": {
+          "fa": "صدا به دیوار می‌خورد و برمی‌گردد.",
+          "en": "The sound is reflected off the wall."
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "brechen",
+      "praeteritum": "brach",
+      "partizip2": "gebrochen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "breche",
+        "du": "brichst",
+        "er_sie_es": "bricht",
+        "wir": "brechen",
+        "ihr": "brecht",
+        "sie_Sie": "brechen"
+      },
+      "praeteritum": {
+        "ich": "brach",
+        "du": "brachst",
+        "er_sie_es": "brach",
+        "wir": "brachen",
+        "ihr": "bracht",
+        "sie_Sie": "brachen"
+      },
+      "konjunktiv1": {
+        "ich": "breche",
+        "du": "brechest",
+        "er_sie_es": "breche",
+        "wir": "brechen",
+        "ihr": "brechet",
+        "sie_Sie": "brechen"
+      },
+      "konjunktiv2": {
+        "ich": "bräche",
+        "du": "brächest",
+        "er_sie_es": "bräche",
+        "wir": "brächen",
+        "ihr": "brächet",
+        "sie_Sie": "brächen"
+      },
+      "imperativ": {
+        "du": "Brich!",
+        "ihr": "Brecht!",
+        "Sie": "Brechen Sie!"
+      }
+    },
+    "partizip1": "brechend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "e-a-o",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Physik",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فیزیک",
+          "en": "physics"
+        },
+        "id_ref": "nomen_physik"
+      },
+      {
+        "wort": "spiegeln",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "بازتاب دادن",
+          "en": "to reflect"
+        },
+        "id_ref": "verb_spiegeln"
+      },
+      {
+        "wort": "strahlen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تابیدن",
+          "en": "to shine"
+        },
+        "id_ref": "verb_strahlen"
+      },
+      {
+        "wort": "die Sonne",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خورشید، آفتاب",
+          "en": "sun"
+        },
+        "id_ref": "nomen_sonne"
+      },
+      {
+        "wort": "das Experiment",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آزمایش",
+          "en": "experiment"
+        },
+        "id_ref": "nomen_experiment"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

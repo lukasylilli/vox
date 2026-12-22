@@ -1,0 +1,180 @@
+{
+  "schema": "3.0",
+  "id": "verb_ausloesen_3",
+  "wort": "auslösen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "جدا کردن (استخوان از گوشت)"
+    ],
+    "en": [
+      "to bone",
+      "to remove (bones from meat)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Essen"
+  ],
+  "ipa": "ˈaʊ̯sˌløːzn̩",
+  "anmerkung": "österreichisch, sonst landschaftlich",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Metzger löst die Knochen aus.",
+      "uebersetzung": {
+        "fa": "قصاب استخوان‌ها را جدا می‌کند.",
+        "en": "The butcher removes the bones."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Knochen"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Lassen Sie sich das Fleisch am besten gleich im Geschäft auslösen.",
+      "uebersetzung": {
+        "fa": "بهتر است بدهید همان مغازه گوشت را از استخوان جدا کنند.",
+        "en": "It is best to have the meat boned in the shop."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Fleisch"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "aus- (بیرون، تا آخر) + lösen (جدا کردن)",
+    "en": "aus- (out) + lösen (to loosen)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "auslösen",
+      "praeteritum": "löste aus",
+      "partizip2": "ausgelöst"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "löse aus",
+        "du": "löst aus",
+        "er_sie_es": "löst aus",
+        "wir": "lösen aus",
+        "ihr": "löst aus",
+        "sie_Sie": "lösen aus"
+      },
+      "praeteritum": {
+        "ich": "löste aus",
+        "du": "löstest aus",
+        "er_sie_es": "löste aus",
+        "wir": "lösten aus",
+        "ihr": "löstet aus",
+        "sie_Sie": "lösten aus"
+      },
+      "konjunktiv1": {
+        "ich": "löse aus",
+        "du": "lösest aus",
+        "er_sie_es": "löse aus",
+        "wir": "lösen aus",
+        "ihr": "löset aus",
+        "sie_Sie": "lösen aus"
+      },
+      "konjunktiv2": {
+        "ich": "löste aus",
+        "du": "löstest aus",
+        "er_sie_es": "löste aus",
+        "wir": "lösten aus",
+        "ihr": "löstet aus",
+        "sie_Sie": "lösten aus"
+      },
+      "imperativ": {
+        "du": "Lös aus!",
+        "ihr": "Löst aus!",
+        "Sie": "Lösen Sie aus!"
+      }
+    },
+    "partizip1": "auslösend",
+    "nominalisierung": "die Auslösung",
+    "praefix": {
+      "praefix": "aus",
+      "grundverb": "lösen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Metzger",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قصاب",
+          "en": "butcher"
+        },
+        "id_ref": "nomen_metzger"
+      },
+      {
+        "wort": "das Fleisch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گوشت",
+          "en": "meat"
+        },
+        "id_ref": "nomen_fleisch"
+      },
+      {
+        "wort": "der Knochen",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "استخوان",
+          "en": "bone"
+        },
+        "id_ref": "nomen_knochen"
+      },
+      {
+        "wort": "schneiden",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بریدن",
+          "en": "to cut"
+        },
+        "id_ref": "verb_schneiden"
+      },
+      {
+        "wort": "die Mahlzeit",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "وعده‌ی غذا",
+          "en": "meal"
+        },
+        "id_ref": "nomen_mahlzeit"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

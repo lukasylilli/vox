@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_verhaengen_2",
+  "wort": "verhängen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "وضع کردن (مجازات، تحریم)",
+      "صادر کردن (حکم)"
+    ],
+    "en": [
+      "to impose (a penalty, sanctions)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Recht",
+    "Politik"
+  ],
+  "ipa": "fɛɐ̯ˈhɛŋən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Richter verhängt eine Strafe.",
+      "uebersetzung": {
+        "fa": "قاضی مجازاتی تعیین می‌کند.",
+        "en": "The judge imposes a penalty."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine Strafe"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Wegen der Unruhen verhängte die Regierung den Ausnahmezustand.",
+      "uebersetzung": {
+        "fa": "دولت به‌خاطر ناآرامی‌ها حالت فوق‌العاده اعلام کرد.",
+        "en": "Because of the unrest, the government imposed a state of emergency."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Ausnahmezustand"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "aufheben",
+      "uebersetzung": {
+        "fa": "لغو کردن",
+        "en": "to lift"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "verhängen gegen + Akk",
+        "beispiel": "Die EU verhängte Sanktionen gegen das Land.",
+        "uebersetzung": {
+          "fa": "اتحادیه‌ی اروپا علیه آن کشور تحریم وضع کرد.",
+          "en": "The EU imposed sanctions on the country."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "verhängen",
+      "praeteritum": "verhängte",
+      "partizip2": "verhängt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verhänge",
+        "du": "verhängst",
+        "er_sie_es": "verhängt",
+        "wir": "verhängen",
+        "ihr": "verhängt",
+        "sie_Sie": "verhängen"
+      },
+      "praeteritum": {
+        "ich": "verhängte",
+        "du": "verhängtest",
+        "er_sie_es": "verhängte",
+        "wir": "verhängten",
+        "ihr": "verhängtet",
+        "sie_Sie": "verhängten"
+      },
+      "konjunktiv1": {
+        "ich": "verhänge",
+        "du": "verhängest",
+        "er_sie_es": "verhänge",
+        "wir": "verhängen",
+        "ihr": "verhänget",
+        "sie_Sie": "verhängen"
+      },
+      "konjunktiv2": {
+        "ich": "verhängte",
+        "du": "verhängtest",
+        "er_sie_es": "verhängte",
+        "wir": "verhängten",
+        "ihr": "verhängtet",
+        "sie_Sie": "verhängten"
+      },
+      "imperativ": {
+        "du": "Verhäng!",
+        "ihr": "Verhängt!",
+        "Sie": "Verhängen Sie!"
+      }
+    },
+    "partizip1": "verhängend",
+    "nominalisierung": "die Verhängung",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "hängen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Strafe",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مجازات؛ جریمه",
+          "en": "punishment; penalty"
+        },
+        "id_ref": "nomen_strafe"
+      },
+      {
+        "wort": "der Richter",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قاضی",
+          "en": "judge"
+        },
+        "id_ref": "nomen_richter"
+      },
+      {
+        "wort": "das Gesetz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قانون",
+          "en": "law"
+        },
+        "id_ref": "nomen_gesetz"
+      },
+      {
+        "wort": "streng",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سخت‌گیر",
+          "en": "strict"
+        },
+        "id_ref": "adjektiv_streng"
+      },
+      {
+        "wort": "verboten",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "ممنوع",
+          "en": "forbidden"
+        },
+        "id_ref": "adjektiv_verboten"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
