@@ -10,6 +10,7 @@ import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../controllers/word_controller.dart';
+import '../../../core/widgets/bereich_menue.dart';
 import '../../../core/widgets/vox_button.dart';
 
 class WortschatzHomeScreen extends ConsumerWidget {
@@ -30,19 +31,22 @@ class WortschatzHomeScreen extends ConsumerWidget {
         padding: const EdgeInsets.all(AppSizes.md),
         children: [
           // Stats banner
-          _StatsBanner(count: count),
+          BereichKopf(
+            titel     : AppL10n.tf(context, 'n_words', {'n': '$count'}),
+            untertitel: AppL10n.t(context, 'bank_subtitle'),
+          ),
           const SizedBox(height: AppSizes.md),
           // Sub-sections
-          _MenuItem(
+          BereichZeile(
             icon    : Icons.filter_list_rounded,
             titleDe : 'Alle Wörter',
-            titleFa : AppL10n.t(context, 'all_words_sub'),
+            titel   : AppL10n.t(context, 'all_words_sub'),
             onTap   : () => context.push(AppRoutes.wortschatzList),
           ),
-          _MenuItem(
+          BereichZeile(
             icon    : Icons.inbox_rounded,
             titleDe : 'Leitner',
-            titleFa : AppL10n.t(context, 'leitner_boxes_sub'),
+            titel   : AppL10n.t(context, 'leitner_boxes_sub'),
             onTap   : () => context.push(AppRoutes.leitner),
           ),
           // X.4: «Meine Kategorien» sind Decks — sie stehen im Leitner.
@@ -60,70 +64,3 @@ class WortschatzHomeScreen extends ConsumerWidget {
     );
   }
 }
-
-// ── Sub-widgets ───────────────────────────────────────────────────────────────
-
-class _StatsBanner extends StatelessWidget {
-  const _StatsBanner({required this.count});
-  final int count;
-
-  @override
-  Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-    return Container(
-      padding     : const EdgeInsets.all(AppSizes.md),
-      decoration  : BoxDecoration(
-        color       : scheme.primary.withValues(alpha: 0.1),
-        borderRadius: BorderRadius.circular(AppSizes.radiusLg),
-        border      : Border.all(color: scheme.primary.withValues(alpha: 0.2)),
-      ),
-      child: Row(
-        children: [
-          Icon(Icons.auto_awesome_rounded, color: scheme.primary),
-          const SizedBox(width: 12),
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(AppL10n.tf(context, 'n_words', {'n': '$count'}),
-                style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                  color: scheme.primary, fontWeight: FontWeight.w800,
-                )),
-              Text(AppL10n.t(context, 'bank_subtitle'),
-                style: Theme.of(context).textTheme.bodySmall),
-            ],
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _MenuItem extends StatelessWidget {
-  const _MenuItem({
-    required this.icon,
-    required this.titleDe,
-    required this.titleFa,
-    required this.onTap,
-  });
-
-  final IconData icon;
-  final String   titleDe;
-  final String   titleFa;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    return Card(
-      margin: const EdgeInsets.only(bottom: AppSizes.sm),
-      child: ListTile(
-        leading     : Icon(icon, color: Theme.of(context).colorScheme.primary),
-        title       : Text(titleDe, style: const TextStyle(fontWeight: FontWeight.w600)),
-        subtitle    : Text(titleFa),
-        trailing    : const Icon(Icons.chevron_right_rounded),
-        onTap       : onTap,
-        shape       : RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-      ),
-    );
-  }
-}
-

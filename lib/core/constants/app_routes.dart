@@ -73,6 +73,12 @@ class AppRoutes {
 
   // Auswendiglernen
   static const auswendiglernen         = '/auswendiglernen';
+  /// Startseite jedes Decks (Lukas 2026-12-22): Grammatik · Übung · Prüfung ·
+  /// Liste. id aus features/auswendiglernen/data/auswendig_decks.dart.
+  static const auswendiglernDeck       = '/auswendiglernen/deck/:deckId';
+  static String auswendiglernDeckSeite(String id) => '/auswendiglernen/deck/$id';
+  static const redewendungen           = '/auswendiglernen/0';
+  static const redewendungenCloze      = '/auswendiglernen/0/cloze';
   static const auswendiglernCategory   = '/auswendiglernen/:categoryId';
   static const auswendiglernMemorize   = '/auswendiglernen/:categoryId/memorize';
   static const auswendiglernCloze      = '/auswendiglernen/:categoryId/cloze';

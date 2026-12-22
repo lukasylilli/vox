@@ -49,10 +49,10 @@
 
 - ✅ **دک NVV کامل شد (2026-12-22):** کارت‌ها، تمرین‌ها، گرامر و کارت همه‌ی کلمه‌های عبارت‌ها ⇒ `docs/zukunft/UEBUNGEN.md` «۴ر».
 
-- **⏭️ اول این (Lukas، 2026-12-22) — از مرحله‌ی ۱ شروع کن. مرحله به مرحله، هر چت یک مرحله («یکدفعه همه کارهارو در یک چت نکن»):**
+- **⏭️ اول این (Lukas، 2026-12-22) — مرحله‌ی ۱ ✅، از مرحله‌ی ۲ ادامه بده. مرحله به مرحله، هر چت یک مرحله («یکدفعه همه کارهارو در یک چت نکن»):**
   - **قاعده‌ی ثابت از این به بعد (Lukas):** همه‌ی دک‌های Auswendiglernen (فعلی و آینده) همین ظاهر را دارند؛ «تمام اپ یکسان به نظر برسن و همه جای اپ شبیه هم باشه» — هدف: Auswendiglernen شبیه Wortschatz.
-  - **مرحله‌ی ۱ — صفحه‌ی ورودی دک:** لمس هر دک در Auswendiglernen ⇒ صفحه‌ای با اسم دک در بالا و چهار دکمه: گرامر · تمرین · آزمون · دکمه‌ی ورود به فهرست قابل جست‌وجو.
-  - **مرحله‌ی ۲ — صفحه‌ی فهرست:** بالا کادر جست‌وجوی کلمه و کنارش دکمه‌ی فیلترها، زیرش فهرست کامل (مثل Wortschatz).
+  - **مرحله‌ی ۱ — صفحه‌ی ورودی دک:** لمس هر دک در Auswendiglernen ⇒ صفحه‌ای با اسم دک در بالا و چهار دکمه: گرامر · تمرین · آزمون · دکمه‌ی ورود به فهرست قابل جست‌وجو. **✅ (2026-12-22):** یک صفحه برای همه‌ی دک‌ها (`deck_start_screen.dart`، فهرست دک‌ها در `auswendig_decks.dart`)، ظاهر مشترک با Wortschatz (`bereich_menue.dart`). بخشی که دک هنوز ندارد = دکمه‌ی کم‌رنگ «به‌زودی»: آزمون در چهار Redemittel و Redewendungen، گرامر در Goethe B2 / ÖSD B2 / ÖSD C1 / Redewendungen.
+  - **مرحله‌ی ۲ — صفحه‌ی فهرست:** بالا کادر جست‌وجوی کلمه و کنارش دکمه‌ی فیلترها، زیرش فهرست کامل (مثل Wortschatz). یادداشت: Modalverben و Positionsverben هنوز جست‌وجو و فیلتر ندارند؛ دکمه‌های گرامر/تمرین/آزمون بالای فهرست‌ها حالا در صفحه‌ی ورودی هم هستند ⇒ در این مرحله از فهرست برداشته شوند.
   - **مرحله‌ی ۳ — «اپ کند شده! ببین علتش چیه و بهم بگو»:** اول اندازه‌گیری و پیدا کردن علت و گزارش به Lukas؛ ⛔ اصلاح بعد از گزارش.
   - **مرحله‌ی ۴ — Wortschatz ⇒ «افزودن کلمه»:** با لمس آن این متن دیده شود (عیناً): «کلمه ای که میخوای درخواست بدی که به اپ وارد بشه رو در گروه تلگرام زیر برامون ارسال کن و در اسرع وقت رسیدگی میکنیم» + دکمه یا «اینجا کلیک کن» (خود لینک لازم نیست دیده شود). کاربر فارسی ⇒ https://t.me/LukasAlmani · کاربر انگلیسی ⇒ https://t.me/+EjtzGELuSc4zNjlk (متن انگلیسی = ترجمه‌ی همین متن).
 
@@ -100,7 +100,7 @@
 **ج — صفحه‌ها و جاهایی که دک دیده می‌شود**
 11. `lib/features/<دک>/` (controller + صفحه‌ی فهرست با `DeckKartenListe`، دکمه‌های 🏋 تمرین آزاد، گرامر، آزمون درس‌ها، کارت «آموزش ویژه»).
 12. گرامر `assets/data/<دک>_grammar.json`: بخش‌ها با سطح، **دو آموزش ویژه با آزمون**، `displayed_in`، `uebungen_lektionen`؛ `GrammarTopicMeta` در `grammar_topic.dart`؛ ردیف در `grammatik_katalog.json` (route؛ lektion اگر درس اصلی دارد).
-13. مسیر در `app_routes.dart` + `app_router.dart` (صفحه + `/grammar`)، پرچم `deck.<دک>` در `feature_flags.dart`، کاشی در `auswendiglernen_home_screen.dart` + `deck_<x>` / `deck_<x>_sub` در l10n.
+13. مسیر در `app_routes.dart` + `app_router.dart` (صفحه + `/grammar`)، پرچم `deck.<دک>` در `feature_flags.dart`، یک ردیف در `auswendiglernen/data/auswendig_decks.dart` (⇒ کاشی و صفحه‌ی ورودی با چهار دکمه خودکار؛ نگهبان `test/auswendig_decks_test.dart`) + `deck_<x>` / `deck_<x>_sub` در l10n.
 14. Prüfungen: ردیف در `pruefungen_home_screen.dart`؛ Prüfungen::Übungen و لایتنر «Übungen › سطح › درس» خودکار از کتاب.
 15. جست‌وجو: `SuchBereich` در `such_index.dart` + آیکون در `search_results_screen.dart` + گروه در `search_controller.dart`.
 16. `tool/auswendig_wache.dart`: فایل گرامر دک + `dart run tool/auswendig_wache.dart --erweitern`.

@@ -70,11 +70,11 @@ void main() {
       final s = lies(
           'lib/features/auswendiglernen/screens/auswendiglernen_home_screen.dart');
       expect(
-          RegExp(r'_learningDecks\s*\.where\(\(d\) => FeatureFlags\.isVisible\(d\.flag\)\)')
+          RegExp(r'lernDecks\s*\.where\(\(d\) => FeatureFlags\.isVisible\(d\.flag\)\)')
               .hasMatch(s),
           isTrue);
       expect(
-          RegExp(r'_pruefungenDecks\s*\.where\(\(d\) => FeatureFlags\.isVisible\(d\.flag\)\)')
+          RegExp(r'pruefungsDecks\s*\.where\(\(d\) => FeatureFlags\.isVisible\(d\.flag\)\)')
               .hasMatch(s),
           isTrue);
     });

@@ -66,9 +66,9 @@
 | `lib/core/services/` | 12 |
 | `lib/core/theme/` | 3 |
 | `lib/core/utils/` | 22 |
-| `lib/core/widgets/` | 29 |
+| `lib/core/widgets/` | 30 |
 | `lib/core/wort/` | 4 |
-| `lib/features/auswendiglernen/` | 7 |
+| `lib/features/auswendiglernen/` | 9 |
 | `lib/features/categories/` | 4 |
 | `lib/features/dativ_verben/` | 9 |
 | `lib/features/fragen/` | 1 |
@@ -292,6 +292,7 @@ ein erfolgreicher Lauf mit mehreren tausend Wörtern bricht die laufende App. Gr
 - کد ظاهر دکمه‌ها → فقط در `core/widgets/vox_button.dart`
 - کد ظاهر badge‌ها → فقط در `core/widgets/vox_badge.dart`
 - کد ظاهر فیلترها → فقط در `core/widgets/filter_accordion.dart`
+- کد ظاهر صفحه‌ی ورودی بخش‌ها و دک‌ها (کارت بالا + ردیف‌های منو) → فقط در `core/widgets/bereich_menue.dart`
 - رنگ‌ها → فقط در `core/constants/app_colors.dart`
 - BoxDecoration‌های مشترک → فقط در `core/theme/app_decorations.dart`
 

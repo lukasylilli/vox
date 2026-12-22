@@ -36,7 +36,9 @@ import '../../features/home/screens/search_results_screen.dart';
 import '../../features/more/screens/import_screen.dart';
 import '../../features/sprechen/screens/sprechen_home_screen.dart';
 import '../../features/schreiben/screens/schreiben_home_screen.dart';
+import '../../features/auswendiglernen/data/auswendig_decks.dart';
 import '../../features/auswendiglernen/screens/category_items_screen.dart';
+import '../../features/auswendiglernen/screens/deck_start_screen.dart';
 import '../../features/auswendiglernen/screens/cloze_practice_screen.dart';
 import '../../features/auswendiglernen/screens/memorize_card_screen.dart';
 import '../../features/hoeren/screens/hoeren_home_screen.dart';
@@ -87,6 +89,7 @@ import '../../features/vokabular/screens/wort_seite_screen.dart';
 import '../../features/redemittel/models/redemittel_item.dart';
 import '../../features/redemittel/controllers/redemittel_controller.dart';
 import '../constants/app_routes.dart';
+import '../services/feature_flags.dart';
 
 final appRouter = GoRouter(
   initialLocation: AppRoutes.home,
@@ -357,6 +360,19 @@ final appRouter = GoRouter(
       path   : AppRoutes.auswendiglernen,
       builder: (ctx, _) => const AuswendiglernHomeScreen(),
       routes : [
+        // Startseite eines Decks (Lukas 2026-12-22) — vor ':categoryId'.
+        // Unbekannt oder noch ohne Inhalt ⇒ zurück zur Deck-Liste.
+        GoRoute(
+          path    : 'deck/:deckId',
+          redirect: (ctx, state) {
+            final deck = auswendigDeck(state.pathParameters['deckId']!);
+            return deck != null && FeatureFlags.isLive(deck.flag)
+                ? null
+                : AppRoutes.auswendiglernen;
+          },
+          builder: (ctx, state) => DeckStartScreen(
+              deck: auswendigDeck(state.pathParameters['deckId']!)!),
+        ),
         GoRoute(
           path   : ':categoryId',
           builder: (ctx, state) {

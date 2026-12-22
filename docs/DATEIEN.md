@@ -114,6 +114,7 @@ widgets/
                                   · KlickWortTreffer(archiv|datenbank).pfad · klickWortMaxTreffer=8
                                   🛡 test/klick_wort_test.dart (tokenizer، کلید، provider، KlickWortText، popup بدون نتیجه)
   article_badge.dart      [x]  — pill badge رنگی برای der/die/das (prop: large)
+  bereich_menue.dart      [x]  — BereichKopf + BereichZeile: ظاهر مشترک صفحه‌ی ورودی Wortschatz و همه‌ی دک‌ها (2026-12-22)
   filter_accordion.dart   [x]  — FilterAccordion(label, options, selected, onChanged)
                                  FilterOption(value, label, icon?)
   filter_chip_bar.dart    [x]  — FilterChipBar(activeFilters, onRemove, onClearAll)
@@ -397,7 +398,7 @@ widgets/section_grid_item.dart [x]  — gradient card + shadow، color.withValue
 #### lib/features/wortschatz/ [x]
 ```
 screens/
-  wortschatz_home_screen.dart  [x]  — stats banner + _MenuItem (Alle Wörter، Bücher، Leitner، Kategorien) + Add FAB
+  wortschatz_home_screen.dart  [x]  — BereichKopf + BereichZeile (Alle Wörter، Bücher، Leitner، Kategorien) + Add FAB
   wortschatz_list_screen.dart  [x]  — ⭐ اصل اول (دور ۶۳): **هر کارت ردیف خودش** (هیچ کارتی پنهان نمی‌شود)؛ Wortart/lemma از `data/altwort_karte.dart`. — «Alle Wörter» = لیست ادغامی دو منبع: allWordsProvider (DB → WordListItem)
                                       + vokabularProvider (assets/vocab → WortCard+WortActions → /vokabular/wort/:id)؛
                                       سورت الفبایی مشترک (بدون Artikel)؛ SearchBar + FilterAccordion (Niveau، Wortart،
@@ -598,7 +599,9 @@ widgets/
 > ⏭️ بعد از انتشار: **R-2.3** — همه‌ی deckهای این پوشه گسترش پیدا می‌کنند (مثال، ترجمه، تمرین …)، همراه R-2.2؛ فقط افزودن، هیچ حذف/کوتاه‌کردن (PLAN → R-2.3).
 ```
 screens/
-  auswendiglernen_home_screen.dart [x]  — flat ListView (_learningDecks + _PruefungenDivider + _pruefungenDecks)؛ deckهای `hidden` فیلتر می‌شوند (2026-09-19)
+  auswendiglernen_home_screen.dart [x]  — flat ListView (lernDecks + _PruefungenDivider + pruefungsDecks از data/auswendig_decks.dart)؛ لمس ⇒ صفحه‌ی ورودی دک؛ deckهای `hidden` فیلتر می‌شوند (2026-09-19)
+  deck_start_screen.dart           [x]  — صفحه‌ی ورودی هر دک (Lukas 2026-12-22): اسم دک + Grammatik · Übungen · Prüfung · Liste؛ مسیر /auswendiglernen/deck/:deckId
+  data/auswendig_decks.dart        [x]  — تنها فهرست همه‌ی دک‌ها (AuswendigDeck: id، liste، grammatik، thema، lektionen)؛ دک تازه = یک ردیف اینجا
                                       ⏭️ R-2.2 (فقط برنامه، 2026-09-22): کلمه‌های همه‌ی این deckها ⇒ کارت پرامپت کلمه + صفحه‌ی کلمه (PLAN → «R-2.2 — برنامه»)
                                       🔒 قانون Lukas: کارت‌های این صفحه هرگز حذف نمی‌شوند، محتوایشان (مثال/توضیح/ترجمه) کم نمی‌شود — فقط گسترش.
                                       📋 لیست‌ها بدون تغییر: هر ردیف عبارتِ کامل («eine Entscheidung treffen»)، نه کلمه‌های جدا؛ کلمه‌ها فقط داخل جزئیات کلیک‌پذیر می‌شوند.
