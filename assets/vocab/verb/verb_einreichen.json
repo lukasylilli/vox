@@ -1,0 +1,205 @@
+{
+  "schema": "3.0",
+  "id": "verb_einreichen",
+  "wort": "einreichen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تحویل دادن (مدرک)",
+      "ارائه کردن",
+      "تسلیم کردن"
+    ],
+    "en": [
+      "to submit",
+      "to hand in"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Verwaltung",
+    "Recht"
+  ],
+  "ipa": "ˈaɪ̯nˌʁaɪ̯çn̩",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Bitte reichen Sie das Formular ein.",
+      "uebersetzung": {
+        "fa": "لطفاً فرم را تحویل دهید.",
+        "en": "Please submit the form."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Formular"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Studentin reichte ihre Arbeit einen Tag vor dem Termin ein.",
+      "uebersetzung": {
+        "fa": "دانشجو کارش را یک روز پیش از موعد تحویل داد.",
+        "en": "The student submitted her paper a day before the deadline."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihre Arbeit"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "abgeben",
+      "uebersetzung": {
+        "fa": "تحویل دادن",
+        "en": "to hand in"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (درون) + reichen (دادن)",
+    "en": "ein- (in) + reichen (to hand)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "einreichen bei + Dat",
+        "beispiel": "Die Rechnung reicht man bei der Krankenkasse ein.",
+        "uebersetzung": {
+          "fa": "صورت‌حساب را به بیمه‌ی درمانی می‌دهند.",
+          "en": "You submit the bill to the health insurance."
+        },
+        "frage_sache": null,
+        "frage_person": "bei wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "einreichen",
+      "praeteritum": "reichte ein",
+      "partizip2": "eingereicht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "reiche ein",
+        "du": "reichst ein",
+        "er_sie_es": "reicht ein",
+        "wir": "reichen ein",
+        "ihr": "reicht ein",
+        "sie_Sie": "reichen ein"
+      },
+      "praeteritum": {
+        "ich": "reichte ein",
+        "du": "reichtest ein",
+        "er_sie_es": "reichte ein",
+        "wir": "reichten ein",
+        "ihr": "reichtet ein",
+        "sie_Sie": "reichten ein"
+      },
+      "konjunktiv1": {
+        "ich": "reiche ein",
+        "du": "reichest ein",
+        "er_sie_es": "reiche ein",
+        "wir": "reichen ein",
+        "ihr": "reichet ein",
+        "sie_Sie": "reichen ein"
+      },
+      "konjunktiv2": {
+        "ich": "reichte ein",
+        "du": "reichtest ein",
+        "er_sie_es": "reichte ein",
+        "wir": "reichten ein",
+        "ihr": "reichtet ein",
+        "sie_Sie": "reichten ein"
+      },
+      "imperativ": {
+        "du": "Reich ein!",
+        "ihr": "Reicht ein!",
+        "Sie": "Reichen Sie ein!"
+      }
+    },
+    "partizip1": "einreichend",
+    "nominalisierung": "die Einreichung",
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "reichen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Formular",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فرم",
+          "en": "form"
+        },
+        "id_ref": "nomen_formular"
+      },
+      {
+        "wort": "die Bewerbung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "درخواست کار",
+          "en": "application"
+        },
+        "id_ref": "nomen_bewerbung"
+      },
+      {
+        "wort": "die Kündigung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فسخ قرارداد",
+          "en": "termination"
+        },
+        "id_ref": "nomen_kuendigung"
+      },
+      {
+        "wort": "schriftlich",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کتبی",
+          "en": "written"
+        },
+        "id_ref": "adjektiv_schriftlich"
+      },
+      {
+        "wort": "klagen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شکایت کردن",
+          "en": "to complain"
+        },
+        "id_ref": "verb_klagen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

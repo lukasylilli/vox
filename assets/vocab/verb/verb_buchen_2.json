@@ -1,0 +1,192 @@
+{
+  "schema": "3.0",
+  "id": "verb_buchen_2",
+  "wort": "buchen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "رزرو کردن"
+    ],
+    "en": [
+      "to book",
+      "to reserve"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Reisen"
+  ],
+  "ipa": "ˈbuːxn̩",
+  "anmerkung": null,
+  "berufe": [
+    "gastro_hotel",
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir buchen ein Zimmer am Meer.",
+      "uebersetzung": {
+        "fa": "ما یک اتاق کنار دریا رزرو می‌کنیم.",
+        "en": "We are booking a room by the sea."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ein Zimmer"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wenn man den Flug früh bucht, ist er meistens billiger.",
+      "uebersetzung": {
+        "fa": "اگر پرواز را زود رزرو کنی، معمولاً ارزان‌تر است.",
+        "en": "If you book the flight early, it is usually cheaper."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Flug"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "reservieren",
+      "uebersetzung": {
+        "fa": "رزرو کردن",
+        "en": "to reserve"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "stornieren",
+      "uebersetzung": {
+        "fa": "لغو کردن",
+        "en": "to cancel"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "buchen",
+      "praeteritum": "buchte",
+      "partizip2": "gebucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "buche",
+        "du": "buchst",
+        "er_sie_es": "bucht",
+        "wir": "buchen",
+        "ihr": "bucht",
+        "sie_Sie": "buchen"
+      },
+      "praeteritum": {
+        "ich": "buchte",
+        "du": "buchtest",
+        "er_sie_es": "buchte",
+        "wir": "buchten",
+        "ihr": "buchtet",
+        "sie_Sie": "buchten"
+      },
+      "konjunktiv1": {
+        "ich": "buche",
+        "du": "buchest",
+        "er_sie_es": "buche",
+        "wir": "buchen",
+        "ihr": "buchet",
+        "sie_Sie": "buchen"
+      },
+      "konjunktiv2": {
+        "ich": "buchte",
+        "du": "buchtest",
+        "er_sie_es": "buchte",
+        "wir": "buchten",
+        "ihr": "buchtet",
+        "sie_Sie": "buchten"
+      },
+      "imperativ": {
+        "du": "Buch!",
+        "ihr": "Bucht!",
+        "Sie": "Buchen Sie!"
+      }
+    },
+    "partizip1": "buchend",
+    "nominalisierung": "die Buchung",
+    "praefix": null,
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "reservieren",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "رزرو کردن",
+          "en": "to reserve"
+        },
+        "id_ref": "verb_reservieren"
+      },
+      {
+        "wort": "der Flug",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پرواز",
+          "en": "flight"
+        },
+        "id_ref": "nomen_flug"
+      },
+      {
+        "wort": "das Hotel",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "هتل",
+          "en": "hotel"
+        },
+        "id_ref": "nomen_hotel"
+      },
+      {
+        "wort": "die Reise",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "id_ref": "nomen_reise"
+      },
+      {
+        "wort": "das Ticket",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "id_ref": "nomen_ticket"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_durchfuehren",
+  "wort": "durchführen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "از میان چیزی گذراندن",
+      "از وسط چیزی گذشتن"
+    ],
+    "en": [
+      "to lead through",
+      "to run through"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Reisen",
+    "Verkehr"
+  ],
+  "ipa": "ˈdʊʁçˌfyːʁən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Straße führt mitten durch den Wald durch.",
+      "uebersetzung": {
+        "fa": "جاده درست از وسط جنگل می‌گذرد.",
+        "en": "The road runs right through the forest."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Eine junge Frau hat uns durch das ganze Schloss durchgeführt.",
+      "uebersetzung": {
+        "fa": "زن جوانی ما را در سراسر قصر گرداند.",
+        "en": "A young woman led us through the whole castle."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "uns"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "durch- (از میان، تا آخر) + führen (هدایت کردن)",
+    "en": "durch- (through) + führen (to lead)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "durchführen durch + Akk",
+        "beispiel": "Der Weg führt durch einen Park durch.",
+        "uebersetzung": {
+          "fa": "راه از میان یک پارک می‌گذرد.",
+          "en": "The path leads through a park."
+        },
+        "frage_sache": "wodurch",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "durchführen",
+      "praeteritum": "führte durch",
+      "partizip2": "durchgeführt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "führe durch",
+        "du": "führst durch",
+        "er_sie_es": "führt durch",
+        "wir": "führen durch",
+        "ihr": "führt durch",
+        "sie_Sie": "führen durch"
+      },
+      "praeteritum": {
+        "ich": "führte durch",
+        "du": "führtest durch",
+        "er_sie_es": "führte durch",
+        "wir": "führten durch",
+        "ihr": "führtet durch",
+        "sie_Sie": "führten durch"
+      },
+      "konjunktiv1": {
+        "ich": "führe durch",
+        "du": "führest durch",
+        "er_sie_es": "führe durch",
+        "wir": "führen durch",
+        "ihr": "führet durch",
+        "sie_Sie": "führen durch"
+      },
+      "konjunktiv2": {
+        "ich": "führte durch",
+        "du": "führtest durch",
+        "er_sie_es": "führte durch",
+        "wir": "führten durch",
+        "ihr": "führtet durch",
+        "sie_Sie": "führten durch"
+      },
+      "imperativ": {
+        "du": "Führ durch!",
+        "ihr": "Führt durch!",
+        "Sie": "Führen Sie durch!"
+      }
+    },
+    "partizip1": "durchführend",
+    "nominalisierung": "die Durchführung",
+    "praefix": {
+      "praefix": "durch",
+      "grundverb": "führen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "begleiten",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "همراهی کردن",
+          "en": "to accompany"
+        },
+        "id_ref": "verb_begleiten"
+      },
+      {
+        "wort": "der Rundgang",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "گشت (پیاده)",
+          "en": "tour (on foot)"
+        },
+        "id_ref": "nomen_rundgang"
+      },
+      {
+        "wort": "das Museum",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "موزه",
+          "en": "museum"
+        },
+        "id_ref": "nomen_museum"
+      },
+      {
+        "wort": "der Stadtplan",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نقشه‌ی شهر",
+          "en": "city map"
+        },
+        "id_ref": "nomen_stadtplan"
+      },
+      {
+        "wort": "die Reise",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "id_ref": "nomen_reise"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

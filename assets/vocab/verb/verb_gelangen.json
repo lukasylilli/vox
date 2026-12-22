@@ -1,0 +1,199 @@
+{
+  "schema": "3.0",
+  "id": "verb_gelangen",
+  "wort": "gelangen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "رسیدن (به جایی)"
+    ],
+    "en": [
+      "to reach",
+      "to get to"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Reisen",
+    "Verkehr"
+  ],
+  "ipa": "ɡəˈlaŋən",
+  "anmerkung": "gehoben, besonders schriftsprachlich",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Hier gelangt man zum Bahnhof.",
+      "uebersetzung": {
+        "fa": "از اینجا به ایستگاه قطار می‌رسند.",
+        "en": "You can get to the station this way."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Durch ein offenes Fenster gelangten die Diebe ins Haus.",
+      "uebersetzung": {
+        "fa": "دزدها از یک پنجره‌ی باز وارد خانه شدند.",
+        "en": "The thieves got into the house through an open window."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "kommen",
+      "uebersetzung": {
+        "fa": "آمدن، رسیدن",
+        "en": "to come"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "gelangen zu + Dat",
+        "beispiel": "Über diese Brücke gelangt man zum Museum.",
+        "uebersetzung": {
+          "fa": "از روی این پل به موزه می‌رسند.",
+          "en": "You reach the museum over this bridge."
+        },
+        "frage_sache": null,
+        "frage_person": "zu wem",
+        "register": "formell"
+      },
+      {
+        "muster": "gelangen in + Akk",
+        "beispiel": "Das Paket gelangte in falsche Hände.",
+        "uebersetzung": {
+          "fa": "بسته به دست آدم اشتباهی افتاد.",
+          "en": "The parcel got into the wrong hands."
+        },
+        "frage_sache": null,
+        "frage_person": null,
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "gelangen",
+      "praeteritum": "gelangte",
+      "partizip2": "gelangt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "gelange",
+        "du": "gelangst",
+        "er_sie_es": "gelangt",
+        "wir": "gelangen",
+        "ihr": "gelangt",
+        "sie_Sie": "gelangen"
+      },
+      "praeteritum": {
+        "ich": "gelangte",
+        "du": "gelangtest",
+        "er_sie_es": "gelangte",
+        "wir": "gelangten",
+        "ihr": "gelangtet",
+        "sie_Sie": "gelangten"
+      },
+      "konjunktiv1": {
+        "ich": "gelange",
+        "du": "gelangest",
+        "er_sie_es": "gelange",
+        "wir": "gelangen",
+        "ihr": "gelanget",
+        "sie_Sie": "gelangen"
+      },
+      "konjunktiv2": {
+        "ich": "gelangte",
+        "du": "gelangtest",
+        "er_sie_es": "gelangte",
+        "wir": "gelangten",
+        "ihr": "gelangtet",
+        "sie_Sie": "gelangten"
+      },
+      "imperativ": {
+        "du": "Gelang!",
+        "ihr": "Gelangt!",
+        "Sie": "Gelangen Sie!"
+      }
+    },
+    "partizip1": "gelangend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ge",
+      "grundverb": "langen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Ankunft",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "ورود",
+          "en": "arrival"
+        },
+        "id_ref": "nomen_ankunft"
+      },
+      {
+        "wort": "der Bahnhof",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ایستگاه قطار",
+          "en": "railway station"
+        },
+        "id_ref": "nomen_bahnhof"
+      },
+      {
+        "wort": "die Reise",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "id_ref": "nomen_reise"
+      },
+      {
+        "wort": "der Transport",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حمل‌ونقل",
+          "en": "transport"
+        },
+        "id_ref": "nomen_transport"
+      },
+      {
+        "wort": "der Rundgang",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "گشت (پیاده)",
+          "en": "tour (on foot)"
+        },
+        "id_ref": "nomen_rundgang"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,195 @@
+{
+  "schema": "3.0",
+  "id": "verb_einreichen_2",
+  "wort": "einreichen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "پیشنهاد کردن (برای ترفیع یا نشان)"
+    ],
+    "en": [
+      "to put forward",
+      "to nominate"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Arbeit"
+  ],
+  "ipa": "ˈaɪ̯nˌʁaɪ̯çn̩",
+  "anmerkung": "umgangssprachlich",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Chef reicht sie für einen Preis ein.",
+      "uebersetzung": {
+        "fa": "رئیس او را برای جایزه پیشنهاد می‌کند.",
+        "en": "The boss puts her forward for a prize."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sie"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach dem Einsatz wurde der Offizier für einen Orden eingereicht.",
+      "uebersetzung": {
+        "fa": "افسر بعد از مأموریت برای نشان پیشنهاد شد.",
+        "en": "After the mission, the officer was put forward for a medal."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "vorschlagen",
+      "uebersetzung": {
+        "fa": "پیشنهاد کردن",
+        "en": "to propose"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (درون) + reichen (دادن)",
+    "en": "ein- (in) + reichen (to hand)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "einreichen für + Akk",
+        "beispiel": "Wir reichen den Kollegen für eine Auszeichnung ein.",
+        "uebersetzung": {
+          "fa": "ما همکارمان را برای تقدیر پیشنهاد می‌کنیم.",
+          "en": "We are putting our colleague forward for an award."
+        },
+        "frage_sache": "wofür",
+        "frage_person": null,
+        "register": "umgangssprachlich"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "einreichen",
+      "praeteritum": "reichte ein",
+      "partizip2": "eingereicht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "reiche ein",
+        "du": "reichst ein",
+        "er_sie_es": "reicht ein",
+        "wir": "reichen ein",
+        "ihr": "reicht ein",
+        "sie_Sie": "reichen ein"
+      },
+      "praeteritum": {
+        "ich": "reichte ein",
+        "du": "reichtest ein",
+        "er_sie_es": "reichte ein",
+        "wir": "reichten ein",
+        "ihr": "reichtet ein",
+        "sie_Sie": "reichten ein"
+      },
+      "konjunktiv1": {
+        "ich": "reiche ein",
+        "du": "reichest ein",
+        "er_sie_es": "reiche ein",
+        "wir": "reichen ein",
+        "ihr": "reichet ein",
+        "sie_Sie": "reichen ein"
+      },
+      "konjunktiv2": {
+        "ich": "reichte ein",
+        "du": "reichtest ein",
+        "er_sie_es": "reichte ein",
+        "wir": "reichten ein",
+        "ihr": "reichtet ein",
+        "sie_Sie": "reichten ein"
+      },
+      "imperativ": {
+        "du": "Reich ein!",
+        "ihr": "Reicht ein!",
+        "Sie": "Reichen Sie ein!"
+      }
+    },
+    "partizip1": "einreichend",
+    "nominalisierung": "die Einreichung",
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "reichen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Vorschlag",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پیشنهاد",
+          "en": "suggestion"
+        },
+        "id_ref": "nomen_vorschlag"
+      },
+      {
+        "wort": "der Chef",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رئیس",
+          "en": "boss, head"
+        },
+        "id_ref": "nomen_chef"
+      },
+      {
+        "wort": "der Soldat",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سرباز",
+          "en": "soldier"
+        },
+        "id_ref": "nomen_soldat"
+      },
+      {
+        "wort": "der Erfolg",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "موفقیت",
+          "en": "success"
+        },
+        "id_ref": "nomen_erfolg"
+      },
+      {
+        "wort": "das Ansehen",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "اعتبار",
+          "en": "reputation"
+        },
+        "id_ref": "nomen_ansehen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,200 @@
+{
+  "schema": "3.0",
+  "id": "verb_einraeumen",
+  "wort": "einräumen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "چیدن (در کمد یا اتاق)",
+      "سر جایش گذاشتن"
+    ],
+    "en": [
+      "to put away",
+      "to fill (a cupboard)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Haushalt",
+    "Wohnen"
+  ],
+  "ipa": "ˈaɪ̯nˌʁɔɪ̯mən",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich räume die Spülmaschine ein.",
+      "uebersetzung": {
+        "fa": "ظرف‌ها را در ماشین ظرف‌شویی می‌چینم.",
+        "en": "I load the dishwasher."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Spülmaschine"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Nach dem Umzug dauerte es eine Woche, bis wir alle Schränke eingeräumt hatten.",
+      "uebersetzung": {
+        "fa": "بعد از اسباب‌کشی یک هفته طول کشید تا همه‌ی کمدها را چیدیم.",
+        "en": "After the move, it took a week until we had filled all the cupboards."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "alle Schränke"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "einordnen",
+      "uebersetzung": {
+        "fa": "مرتب چیدن",
+        "en": "to sort in"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "ausräumen",
+      "uebersetzung": {
+        "fa": "خالی کردن",
+        "en": "to clear out"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (درون) + räumen (جابه‌جا کردن)",
+    "en": "ein- (in) + räumen (to clear, to move)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "einräumen",
+      "praeteritum": "räumte ein",
+      "partizip2": "eingeräumt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "räume ein",
+        "du": "räumst ein",
+        "er_sie_es": "räumt ein",
+        "wir": "räumen ein",
+        "ihr": "räumt ein",
+        "sie_Sie": "räumen ein"
+      },
+      "praeteritum": {
+        "ich": "räumte ein",
+        "du": "räumtest ein",
+        "er_sie_es": "räumte ein",
+        "wir": "räumten ein",
+        "ihr": "räumtet ein",
+        "sie_Sie": "räumten ein"
+      },
+      "konjunktiv1": {
+        "ich": "räume ein",
+        "du": "räumest ein",
+        "er_sie_es": "räume ein",
+        "wir": "räumen ein",
+        "ihr": "räumet ein",
+        "sie_Sie": "räumen ein"
+      },
+      "konjunktiv2": {
+        "ich": "räumte ein",
+        "du": "räumtest ein",
+        "er_sie_es": "räumte ein",
+        "wir": "räumten ein",
+        "ihr": "räumtet ein",
+        "sie_Sie": "räumten ein"
+      },
+      "imperativ": {
+        "du": "Räum ein!",
+        "ihr": "Räumt ein!",
+        "Sie": "Räumen Sie ein!"
+      }
+    },
+    "partizip1": "einräumend",
+    "nominalisierung": "die Einräumung",
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "räumen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "ordentlich",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مرتب و منظم",
+          "en": "tidy"
+        },
+        "id_ref": "adjektiv_ordentlich"
+      },
+      {
+        "wort": "der Teller",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بشقاب",
+          "en": "plate"
+        },
+        "id_ref": "nomen_teller"
+      },
+      {
+        "wort": "der Tisch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "میز",
+          "en": "table"
+        },
+        "id_ref": "nomen_tisch"
+      },
+      {
+        "wort": "das Holz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "چوب",
+          "en": "wood"
+        },
+        "id_ref": "nomen_holz"
+      },
+      {
+        "wort": "organisieren",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سازمان دادن، برگزار کردن",
+          "en": "to organize"
+        },
+        "id_ref": "verb_organisieren"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

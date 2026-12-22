@@ -1,0 +1,196 @@
+{
+  "schema": "3.0",
+  "id": "verb_einlegen_4",
+  "wort": "einlegen",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "سپرده گذاشتن",
+      "پول به حساب گذاشتن"
+    ],
+    "en": [
+      "to deposit (money)"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Finanzen"
+  ],
+  "ipa": "ˈaɪ̯nˌleːɡn̩",
+  "anmerkung": "Fachsprache des Bankwesens.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie legt Geld bei der Bank ein.",
+      "uebersetzung": {
+        "fa": "او در بانک پول سپرده می‌گذارد.",
+        "en": "She deposits money at the bank."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Geld"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Jeder Partner hat zehntausend Euro in die Firma eingelegt.",
+      "uebersetzung": {
+        "fa": "هر شریک ده هزار یورو در شرکت سرمایه گذاشته است.",
+        "en": "Each partner has put ten thousand euros into the company."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "zehntausend Euro"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "einzahlen",
+      "uebersetzung": {
+        "fa": "واریز کردن",
+        "en": "to pay in"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "abheben",
+      "uebersetzung": {
+        "fa": "برداشتن (پول)",
+        "en": "to withdraw"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (درون) + legen (گذاشتن)",
+    "en": "ein- (in) + legen (to lay)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "einlegen",
+      "praeteritum": "legte ein",
+      "partizip2": "eingelegt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "lege ein",
+        "du": "legst ein",
+        "er_sie_es": "legt ein",
+        "wir": "legen ein",
+        "ihr": "legt ein",
+        "sie_Sie": "legen ein"
+      },
+      "praeteritum": {
+        "ich": "legte ein",
+        "du": "legtest ein",
+        "er_sie_es": "legte ein",
+        "wir": "legten ein",
+        "ihr": "legtet ein",
+        "sie_Sie": "legten ein"
+      },
+      "konjunktiv1": {
+        "ich": "lege ein",
+        "du": "legest ein",
+        "er_sie_es": "lege ein",
+        "wir": "legen ein",
+        "ihr": "leget ein",
+        "sie_Sie": "legen ein"
+      },
+      "konjunktiv2": {
+        "ich": "legte ein",
+        "du": "legtest ein",
+        "er_sie_es": "legte ein",
+        "wir": "legten ein",
+        "ihr": "legtet ein",
+        "sie_Sie": "legten ein"
+      },
+      "imperativ": {
+        "du": "Leg ein!",
+        "ihr": "Legt ein!",
+        "Sie": "Legen Sie ein!"
+      }
+    },
+    "partizip1": "einlegend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "legen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      },
+      {
+        "wort": "das Konto",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "حساب بانکی",
+          "en": "account"
+        },
+        "id_ref": "nomen_konto"
+      },
+      {
+        "wort": "sparen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پس‌انداز کردن",
+          "en": "to save"
+        },
+        "id_ref": "verb_sparen"
+      },
+      {
+        "wort": "das Guthaben",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "موجودی (حساب)",
+          "en": "credit balance"
+        },
+        "id_ref": "nomen_guthaben"
+      },
+      {
+        "wort": "die Zahlung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پرداخت",
+          "en": "payment"
+        },
+        "id_ref": "nomen_zahlung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

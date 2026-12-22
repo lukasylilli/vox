@@ -5,6 +5,8 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-22 — دک NVV: کارت کلمه‌های بی‌کارت، دور ۱** (Lukas: «همین الان بساز که این دک کامل تموم بشه همه چیزش»): ۴۱ کلمه با Duden ⇒ ۹۲ کارت، ۳۵ عبارت به کارت معنی درست وصل شد، ۹۳ ارجاع قدیمی wortnetz هم به معنی درست (مثلاً «امتحان» ⇐ `nomen_pruefung_2`). فقط داده، کد دست نخورد. ۳۱ کلمه باز ⇒ UEBUNGEN «۴ر» بند «د». جزئیات: WORTRUNDEN.
+
 - **2026-12-22 — دک NVV: گرامر و بقیه‌ی چک‌لیست** (Lukas: «گرامرش و بقیه چیزای دک رو الان کامل کن»): `assets/data/nvv_grammar.json` (۹ بخش، دو آموزش ویژه با آزمون) در `GrammarTopicScreen`، `nvv_grammar_screen.dart` حذف (محتوا منتقل، یک نکته‌ی غلط درباره‌ی آرتیکل اصلاح شد)، فیلد `uebungen_thema` ⇒ دکمه‌ی تمرین دک در گرامر، کارت آموزش ویژه در فهرست، ردیف Prüfungen، کاتالوگ A2–C1؛ تست در `spezial_lektion_test.dart`. شاخه‌ی `temp/nvv-grammatik`. UEBUNGEN «۴ر».
 
 - **2026-12-22 — دک NVV: کارت‌ها و تمرین‌ها ساخته شد** (Lukas: «اول کارت هارا بساز بعد تمرین هارا از کارت ها بساز»): ۳۴۴ کارت `ausdruck_*` + ۳۴۴ کارت جمله `zusammenfassung_*_nvv_1`، فیلد `karte` در `nvv_data.json`، کتاب پر شد، `nvv_home_screen.dart` با `DeckKartenListe`، `nvv_detail_screen.dart` حذف، جست‌وجو ⇐ کارت؛ `assets/data/nvv_uebungen.json` ⇒ فیلد `nv` ⇒ `nvv_satz_fragen.dart` (پانزده نوع، ۵٬۸۱۸ تمرین)؛ `vokab_schema.dart`: deck nvv بدون `kasus_rollen` و کلمه‌ی هدف عبارت = اسم آن؛ پاراگراف پرامپت؛ نگهبان `test/nvv_satz_fragen_test.dart`. شاخه‌ی `temp/nvv-karten`. UEBUNGEN «۴ر».

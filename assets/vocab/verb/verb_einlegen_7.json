@@ -1,0 +1,194 @@
+{
+  "schema": "3.0",
+  "id": "verb_einlegen_7",
+  "wort": "einlegen",
+  "homograph": "7",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "رسماً اعتراض کردن",
+      "تسلیم کردن (اعتراض)"
+    ],
+    "en": [
+      "to lodge",
+      "to file (an objection)"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Recht",
+    "Politik"
+  ],
+  "ipa": "ˈaɪ̯nˌleːɡn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Anwalt legt Protest ein.",
+      "uebersetzung": {
+        "fa": "وکیل رسماً اعتراض می‌کند.",
+        "en": "The lawyer lodges a protest."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Protest"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Gegen den Bescheid können Sie innerhalb eines Monats Einspruch einlegen.",
+      "uebersetzung": {
+        "fa": "می‌توانید ظرف یک ماه به این حکم اعتراض کنید.",
+        "en": "You can lodge an objection to the decision within one month."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Einspruch"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (درون) + legen (گذاشتن)",
+    "en": "ein- (in) + legen (to lay)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "einlegen gegen + Akk",
+        "beispiel": "Das Land legte ein Veto gegen den Plan ein.",
+        "uebersetzung": {
+          "fa": "آن کشور برنامه را وتو کرد.",
+          "en": "The country vetoed the plan."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "einlegen",
+      "praeteritum": "legte ein",
+      "partizip2": "eingelegt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "lege ein",
+        "du": "legst ein",
+        "er_sie_es": "legt ein",
+        "wir": "legen ein",
+        "ihr": "legt ein",
+        "sie_Sie": "legen ein"
+      },
+      "praeteritum": {
+        "ich": "legte ein",
+        "du": "legtest ein",
+        "er_sie_es": "legte ein",
+        "wir": "legten ein",
+        "ihr": "legtet ein",
+        "sie_Sie": "legten ein"
+      },
+      "konjunktiv1": {
+        "ich": "lege ein",
+        "du": "legest ein",
+        "er_sie_es": "lege ein",
+        "wir": "legen ein",
+        "ihr": "leget ein",
+        "sie_Sie": "legen ein"
+      },
+      "konjunktiv2": {
+        "ich": "legte ein",
+        "du": "legtest ein",
+        "er_sie_es": "legte ein",
+        "wir": "legten ein",
+        "ihr": "legtet ein",
+        "sie_Sie": "legten ein"
+      },
+      "imperativ": {
+        "du": "Leg ein!",
+        "ihr": "Legt ein!",
+        "Sie": "Legen Sie ein!"
+      }
+    },
+    "partizip1": "einlegend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "legen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Protest",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اعتراض",
+          "en": "protest"
+        },
+        "id_ref": "nomen_protest"
+      },
+      {
+        "wort": "der Einspruch",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "اعتراض (رسمی)",
+          "en": "objection"
+        },
+        "id_ref": "nomen_einspruch"
+      },
+      {
+        "wort": "das Veto",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "وتو",
+          "en": "veto"
+        },
+        "id_ref": "nomen_veto"
+      },
+      {
+        "wort": "juristisch",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "حقوقی",
+          "en": "legal"
+        },
+        "id_ref": "adjektiv_juristisch"
+      },
+      {
+        "wort": "protestieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اعتراض کردن",
+          "en": "to protest"
+        },
+        "id_ref": "verb_protestieren"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

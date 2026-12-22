@@ -1,0 +1,205 @@
+{
+  "schema": "3.0",
+  "id": "verb_erteilen",
+  "wort": "erteilen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "دادن (اجازه، دستور، اطلاعات)",
+      "صادر کردن"
+    ],
+    "en": [
+      "to give",
+      "to grant",
+      "to issue"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Verwaltung",
+    "Recht"
+  ],
+  "ipa": "ɛɐ̯ˈtaɪ̯lən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie erteilt Kindern Unterricht.",
+      "uebersetzung": {
+        "fa": "او به بچه‌ها درس می‌دهد.",
+        "en": "She gives lessons to children."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "Kindern"
+        ],
+        "akkusativ": [
+          "Unterricht"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Ohne deine Unterschrift darf das Büro mir keine Auskunft erteilen.",
+      "uebersetzung": {
+        "fa": "بدون امضای تو دفتر اجازه ندارد به من اطلاعات بدهد.",
+        "en": "Without your signature, the office may not give me any information."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "keine Auskunft"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "geben",
+      "uebersetzung": {
+        "fa": "دادن",
+        "en": "to give"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "verweigern",
+      "uebersetzung": {
+        "fa": "امتناع کردن",
+        "en": "to refuse"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- (رسیدن به نتیجه) + teilen (تقسیم کردن)",
+    "en": "er- (achieving a result) + teilen (to share out)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "erteilen",
+      "praeteritum": "erteilte",
+      "partizip2": "erteilt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "erteile",
+        "du": "erteilst",
+        "er_sie_es": "erteilt",
+        "wir": "erteilen",
+        "ihr": "erteilt",
+        "sie_Sie": "erteilen"
+      },
+      "praeteritum": {
+        "ich": "erteilte",
+        "du": "erteiltest",
+        "er_sie_es": "erteilte",
+        "wir": "erteilten",
+        "ihr": "erteiltet",
+        "sie_Sie": "erteilten"
+      },
+      "konjunktiv1": {
+        "ich": "erteile",
+        "du": "erteilest",
+        "er_sie_es": "erteile",
+        "wir": "erteilen",
+        "ihr": "erteilet",
+        "sie_Sie": "erteilen"
+      },
+      "konjunktiv2": {
+        "ich": "erteilte",
+        "du": "erteiltest",
+        "er_sie_es": "erteilte",
+        "wir": "erteilten",
+        "ihr": "erteiltet",
+        "sie_Sie": "erteilten"
+      },
+      "imperativ": {
+        "du": "Erteil!",
+        "ihr": "Erteilt!",
+        "Sie": "Erteilen Sie!"
+      }
+    },
+    "partizip1": "erteilend",
+    "nominalisierung": "die Erteilung",
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "teilen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Genehmigung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مجوز",
+          "en": "permission"
+        },
+        "id_ref": "nomen_genehmigung"
+      },
+      {
+        "wort": "die Erlaubnis",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اجازه",
+          "en": "permission"
+        },
+        "id_ref": "nomen_erlaubnis"
+      },
+      {
+        "wort": "der Unterricht",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "درس",
+          "en": "lessons"
+        },
+        "id_ref": "nomen_unterricht"
+      },
+      {
+        "wort": "offiziell",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رسمی",
+          "en": "official"
+        },
+        "id_ref": "adjektiv_offiziell"
+      },
+      {
+        "wort": "schriftlich",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کتبی",
+          "en": "written"
+        },
+        "id_ref": "adjektiv_schriftlich"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

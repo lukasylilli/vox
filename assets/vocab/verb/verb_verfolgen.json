@@ -1,0 +1,196 @@
+{
+  "schema": "3.0",
+  "id": "verb_verfolgen",
+  "wort": "verfolgen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تعقیب کردن",
+      "دنبال کردن"
+    ],
+    "en": [
+      "to pursue",
+      "to chase",
+      "to follow"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Kriminalität",
+    "Polizei"
+  ],
+  "ipa": "fɛɐ̯ˈfɔlɡn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Polizei verfolgt den Dieb.",
+      "uebersetzung": {
+        "fa": "پلیس دزد را تعقیب می‌کند.",
+        "en": "The police are chasing the thief."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Dieb"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Der Hund verfolgte die Katze, bis sie auf einen Baum kletterte.",
+      "uebersetzung": {
+        "fa": "سگ گربه را دنبال کرد تا اینکه از درختی بالا رفت.",
+        "en": "The dog chased the cat until it climbed a tree."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Katze"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "jagen",
+      "uebersetzung": {
+        "fa": "تعقیب کردن",
+        "en": "to chase"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "fliehen",
+      "uebersetzung": {
+        "fa": "فرار کردن",
+        "en": "to flee"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "verfolgen",
+      "praeteritum": "verfolgte",
+      "partizip2": "verfolgt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verfolge",
+        "du": "verfolgst",
+        "er_sie_es": "verfolgt",
+        "wir": "verfolgen",
+        "ihr": "verfolgt",
+        "sie_Sie": "verfolgen"
+      },
+      "praeteritum": {
+        "ich": "verfolgte",
+        "du": "verfolgtest",
+        "er_sie_es": "verfolgte",
+        "wir": "verfolgten",
+        "ihr": "verfolgtet",
+        "sie_Sie": "verfolgten"
+      },
+      "konjunktiv1": {
+        "ich": "verfolge",
+        "du": "verfolgest",
+        "er_sie_es": "verfolge",
+        "wir": "verfolgen",
+        "ihr": "verfolget",
+        "sie_Sie": "verfolgen"
+      },
+      "konjunktiv2": {
+        "ich": "verfolgte",
+        "du": "verfolgtest",
+        "er_sie_es": "verfolgte",
+        "wir": "verfolgten",
+        "ihr": "verfolgtet",
+        "sie_Sie": "verfolgten"
+      },
+      "imperativ": {
+        "du": "Verfolg!",
+        "ihr": "Verfolgt!",
+        "Sie": "Verfolgen Sie!"
+      }
+    },
+    "partizip1": "verfolgend",
+    "nominalisierung": "die Verfolgung",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "folgen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "jagen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شکار کردن",
+          "en": "to hunt"
+        },
+        "id_ref": "verb_jagen"
+      },
+      {
+        "wort": "flüchten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فرار کردن",
+          "en": "to flee"
+        },
+        "id_ref": "verb_fluechten"
+      },
+      {
+        "wort": "der Verbrecher",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جنایتکار",
+          "en": "criminal"
+        },
+        "id_ref": "nomen_verbrecher"
+      },
+      {
+        "wort": "die Polizei",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پلیس",
+          "en": "police"
+        },
+        "id_ref": "nomen_polizei"
+      },
+      {
+        "wort": "das Versteck",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مخفیگاه",
+          "en": "hiding place"
+        },
+        "id_ref": "nomen_versteck"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

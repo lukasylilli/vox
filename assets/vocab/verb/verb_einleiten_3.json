@@ -1,0 +1,194 @@
+{
+  "schema": "3.0",
+  "id": "verb_einleiten_3",
+  "wort": "einleiten",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "وارد کردن (مایع در آب)",
+      "ریختن در"
+    ],
+    "en": [
+      "to discharge",
+      "to feed into"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Umwelt",
+    "Technik"
+  ],
+  "ipa": "ˈaɪ̯nˌlaɪ̯tn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Fabrik leitet Wasser in den See ein.",
+      "uebersetzung": {
+        "fa": "کارخانه آب را به دریاچه می‌ریزد.",
+        "en": "The factory discharges water into the lake."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Wasser"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Es ist verboten, Öl in den Fluss einzuleiten.",
+      "uebersetzung": {
+        "fa": "ریختن روغن در رودخانه ممنوع است.",
+        "en": "It is forbidden to discharge oil into the river."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Öl"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ein- (درون) + leiten (هدایت کردن)",
+    "en": "ein- (in) + leiten (to lead)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "einleiten in + Akk",
+        "beispiel": "Man darf keine Chemikalien in den Bach einleiten.",
+        "uebersetzung": {
+          "fa": "نباید مواد شیمیایی در نهر ریخت.",
+          "en": "You must not discharge chemicals into the stream."
+        },
+        "frage_sache": "worein",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "einleiten",
+      "praeteritum": "leitete ein",
+      "partizip2": "eingeleitet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "leite ein",
+        "du": "leitest ein",
+        "er_sie_es": "leitet ein",
+        "wir": "leiten ein",
+        "ihr": "leitet ein",
+        "sie_Sie": "leiten ein"
+      },
+      "praeteritum": {
+        "ich": "leitete ein",
+        "du": "leitetest ein",
+        "er_sie_es": "leitete ein",
+        "wir": "leiteten ein",
+        "ihr": "leitetet ein",
+        "sie_Sie": "leiteten ein"
+      },
+      "konjunktiv1": {
+        "ich": "leite ein",
+        "du": "leitest ein",
+        "er_sie_es": "leite ein",
+        "wir": "leiten ein",
+        "ihr": "leitet ein",
+        "sie_Sie": "leiten ein"
+      },
+      "konjunktiv2": {
+        "ich": "leitete ein",
+        "du": "leitetest ein",
+        "er_sie_es": "leitete ein",
+        "wir": "leiteten ein",
+        "ihr": "leitetet ein",
+        "sie_Sie": "leiteten ein"
+      },
+      "imperativ": {
+        "du": "Leite ein!",
+        "ihr": "Leitet ein!",
+        "Sie": "Leiten Sie ein!"
+      }
+    },
+    "partizip1": "einleitend",
+    "nominalisierung": "die Einleitung",
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "leiten",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Abwasser",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "فاضلاب",
+          "en": "wastewater"
+        },
+        "id_ref": "nomen_abwasser"
+      },
+      {
+        "wort": "der Fluss",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رودخانه",
+          "en": "river"
+        },
+        "id_ref": "nomen_fluss"
+      },
+      {
+        "wort": "schädlich",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مضر",
+          "en": "harmful"
+        },
+        "id_ref": "adjektiv_schaedlich"
+      },
+      {
+        "wort": "der Staudamm",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "سد",
+          "en": "dam"
+        },
+        "id_ref": "nomen_staudamm"
+      },
+      {
+        "wort": "der Schaden",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "خسارت",
+          "en": "damage"
+        },
+        "id_ref": "nomen_schaden"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

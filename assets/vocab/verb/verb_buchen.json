@@ -1,0 +1,191 @@
+{
+  "schema": "3.0",
+  "id": "verb_buchen",
+  "wort": "buchen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "ثبت کردن (در دفتر حساب)"
+    ],
+    "en": [
+      "to enter (in the books)",
+      "to post"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Finanzen",
+    "Büro"
+  ],
+  "ipa": "ˈbuːxn̩",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sie bucht die Zahlung.",
+      "uebersetzung": {
+        "fa": "او پرداخت را در حساب ثبت می‌کند.",
+        "en": "She enters the payment in the books."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Zahlung"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Betrag wurde erst am nächsten Tag auf das Konto gebucht.",
+      "uebersetzung": {
+        "fa": "مبلغ تازه روز بعد در حساب ثبت شد.",
+        "en": "The amount was not posted to the account until the next day."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "verbuchen",
+      "uebersetzung": {
+        "fa": "ثبت کردن",
+        "en": "to enter in the books"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "buchen auf + Akk",
+        "beispiel": "Die Bank bucht das Geld auf mein Konto.",
+        "uebersetzung": {
+          "fa": "بانک پول را به حسابم می‌نشاند.",
+          "en": "The bank credits the money to my account."
+        },
+        "frage_sache": "worauf",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "buchen",
+      "praeteritum": "buchte",
+      "partizip2": "gebucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "buche",
+        "du": "buchst",
+        "er_sie_es": "bucht",
+        "wir": "buchen",
+        "ihr": "bucht",
+        "sie_Sie": "buchen"
+      },
+      "praeteritum": {
+        "ich": "buchte",
+        "du": "buchtest",
+        "er_sie_es": "buchte",
+        "wir": "buchten",
+        "ihr": "buchtet",
+        "sie_Sie": "buchten"
+      },
+      "konjunktiv1": {
+        "ich": "buche",
+        "du": "buchest",
+        "er_sie_es": "buche",
+        "wir": "buchen",
+        "ihr": "buchet",
+        "sie_Sie": "buchen"
+      },
+      "konjunktiv2": {
+        "ich": "buchte",
+        "du": "buchtest",
+        "er_sie_es": "buchte",
+        "wir": "buchten",
+        "ihr": "buchtet",
+        "sie_Sie": "buchten"
+      },
+      "imperativ": {
+        "du": "Buch!",
+        "ihr": "Bucht!",
+        "Sie": "Buchen Sie!"
+      }
+    },
+    "partizip1": "buchend",
+    "nominalisierung": "die Buchung",
+    "praefix": null,
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Buchhaltung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "حسابداری",
+          "en": "accounting"
+        },
+        "id_ref": "nomen_buchhaltung"
+      },
+      {
+        "wort": "das Konto",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "حساب بانکی",
+          "en": "account"
+        },
+        "id_ref": "nomen_konto"
+      },
+      {
+        "wort": "die Zahlung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پرداخت",
+          "en": "payment"
+        },
+        "id_ref": "nomen_zahlung"
+      },
+      {
+        "wort": "addieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جمع زدن، جمع کردن (ریاضی)",
+          "en": "to add (up)"
+        },
+        "id_ref": "verb_addieren"
+      },
+      {
+        "wort": "das Geld",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "id_ref": "nomen_geld"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

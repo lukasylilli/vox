@@ -994,6 +994,8 @@
 
 **✅ (ج) گرامر و بقیه‌ی چک‌لیست (2026-12-22، Lukas: «گرامرش و بقیه چیزای دک رو الان کامل کن»):** `assets/data/nvv_grammar.json` — ۹ بخش سطح‌بندی‌شده (A2: چیست، فعل‌های رایج · B1: آرتیکل و نفی، جای NVV در جمله · B2: دو نوع حرف اضافه و da(r)-، شروع/ادامه/ایجاد، معنی مجهول · C1: تبدیل فعل ساده و سبک، نکته‌ها) + دو آموزش ویژه با آزمون ۶ سؤالی (stehen/stellen و kommen/bringen · فعل و آرتیکل غلط). صفحه = `GrammarTopicScreen('nvv')`، صفحه‌ی ثابت قدیمی حذف (محتوایش منتقل شد؛ نکته‌ی غلط «eine Frage stellen → Frage stellen» اصلاح شد). فیلد تازه‌ی `uebungen_thema` در JSON گرامر ⇒ کارت «تمرین‌ها» بالای گرامر به Prüfungen::Übungen دک. کارت «آموزش ویژه» بالای فهرست دک، ردیف آزمون درس‌ها در Prüfungen، کاتالوگ گرامر A2–C1، سطح‌های کاشی A1–C1، نگهبان متن‌ها. **⇒ دک NVV کامل طبق چک‌لیست.**
 
+**⏳ (د) کارت کلمه‌های بی‌کارت NVV (2026-12-22، Lukas: «همین الان بساز که این دک کامل تموم بشه همه چیزش»):** ۷۳ کلمه در `bestandteile` کارت نداشتند. **دور ۱ ✅: ۴۱ کلمه ⇒ ۹۲ کارت** (هر معنی یک کارت) + Schulden ⇐ `nomen_schuld_3` (کارت از قبل بود). هر عبارت به کارت همان معنی وصل است (`homograph` + `id_ref`). **باز ۳۱ کلمه — معنی‌هایشان در Duden هنوز کامل خوانده نشده، پس ساخته نشدند:** اسم‌ها (۱۹): Acht، Ausdruck، Bock، Druck، Flucht، Foto، Frieden، Gericht، Gespräch، Glück، Kosten، Kraft، Lachen، das Laufende، Lösung، Pause، Rücksicht، das Tragen، Überstunde · فعل‌ها (۱۲): abbauen، ablegen، antreten، ausführen، auslösen، brechen، eröffnen، schaffen، verhängen، versetzen، vorlegen، vornehmen. برای هر کدام: مدخل کامل Duden ⇒ کارت‌ها ⇒ `bestandteile` عبارت به همان معنی (مثلاً abbauen «Arbeitsplätze» = شماره‌ی ۴ Duden).
+
 ### 📌 سه خواسته‌ی Lukas برای بعد (2026-12-20) — ⛔ فقط ثبت، ساخت بعد از اتمام تمرین‌های دک‌های Auswendiglernen
 
 **متن پیام Lukas (عیناً، حذف نشود):**

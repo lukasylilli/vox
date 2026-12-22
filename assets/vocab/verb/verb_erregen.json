@@ -1,0 +1,210 @@
+{
+  "schema": "3.0",
+  "id": "verb_erregen",
+  "wort": "erregen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "به هیجان آوردن",
+      "برآشفتن"
+    ],
+    "en": [
+      "to excite",
+      "to agitate",
+      "to upset"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Gefühle"
+  ],
+  "ipa": "ɛɐ̯ˈʁeːɡn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Streit erregt ihn sehr.",
+      "uebersetzung": {
+        "fa": "این دعوا او را خیلی برمی‌آشوبد.",
+        "en": "The argument upsets him a lot."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Nachricht erregte die Menschen so sehr, dass sie auf die Straße gingen.",
+      "uebersetzung": {
+        "fa": "این خبر مردم را چنان برآشفت که به خیابان آمدند.",
+        "en": "The news agitated people so much that they took to the streets."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Menschen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "aufregen",
+      "uebersetzung": {
+        "fa": "هیجان‌زده کردن",
+        "en": "to upset"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "beruhigen",
+      "uebersetzung": {
+        "fa": "آرام کردن",
+        "en": "to calm"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "er- (رسیدن به نتیجه) + regen (حرکت دادن)",
+    "en": "er- (achieving a result) + regen (to stir)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich erregen über + Akk",
+        "beispiel": "Sie erregt sich über jede Kleinigkeit.",
+        "uebersetzung": {
+          "fa": "او سر هر چیز کوچکی برآشفته می‌شود.",
+          "en": "She gets worked up about every little thing."
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "erregen",
+      "praeteritum": "erregte",
+      "partizip2": "erregt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "errege",
+        "du": "erregst",
+        "er_sie_es": "erregt",
+        "wir": "erregen",
+        "ihr": "erregt",
+        "sie_Sie": "erregen"
+      },
+      "praeteritum": {
+        "ich": "erregte",
+        "du": "erregtest",
+        "er_sie_es": "erregte",
+        "wir": "erregten",
+        "ihr": "erregtet",
+        "sie_Sie": "erregten"
+      },
+      "konjunktiv1": {
+        "ich": "errege",
+        "du": "erregest",
+        "er_sie_es": "errege",
+        "wir": "erregen",
+        "ihr": "erreget",
+        "sie_Sie": "erregen"
+      },
+      "konjunktiv2": {
+        "ich": "erregte",
+        "du": "erregtest",
+        "er_sie_es": "erregte",
+        "wir": "erregten",
+        "ihr": "erregtet",
+        "sie_Sie": "erregten"
+      },
+      "imperativ": {
+        "du": "Errege!",
+        "ihr": "Erregt!",
+        "Sie": "Erregen Sie!"
+      }
+    },
+    "partizip1": "erregend",
+    "nominalisierung": "die Erregung",
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "regen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "aufregen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "عصبانی شدن، هیجان‌زده شدن، به هم ریختن",
+          "en": "to get upset, to get worked up"
+        },
+        "id_ref": "verb_aufregen"
+      },
+      {
+        "wort": "beruhigen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آرام کردن، تسکین دادن",
+          "en": "to calm"
+        },
+        "id_ref": "verb_beruhigen"
+      },
+      {
+        "wort": "die Aufregung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "هیجان",
+          "en": "excitement"
+        },
+        "id_ref": "nomen_aufregung"
+      },
+      {
+        "wort": "die Wut",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خشم",
+          "en": "anger"
+        },
+        "id_ref": "nomen_wut"
+      },
+      {
+        "wort": "reizen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "تحریک کردن",
+          "en": "to irritate"
+        },
+        "id_ref": "verb_reizen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
