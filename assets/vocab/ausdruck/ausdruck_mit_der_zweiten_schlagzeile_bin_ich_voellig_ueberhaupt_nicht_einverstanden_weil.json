@@ -47,6 +47,11 @@
     "typ": "redemittel",
     "bestandteile": [
       {
+        "wort": "mit",
+        "wortart": "praeposition",
+        "id_ref": "praeposition_mit"
+      },
+      {
         "wort": "zweite",
         "wortart": "numerale",
         "id_ref": "numerale_zweite"
@@ -65,6 +70,17 @@
         "wort": "völlig",
         "wortart": "adjektiv",
         "id_ref": "adjektiv_voellig"
+      },
+      {
+        "wort": "überhaupt",
+        "wortart": "adverb",
+        "homograph": "2",
+        "id_ref": "adverb_ueberhaupt_2"
+      },
+      {
+        "wort": "nicht",
+        "wortart": "adverb",
+        "id_ref": "adverb_nicht"
       },
       {
         "wort": "einverstanden",

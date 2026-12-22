@@ -1,0 +1,138 @@
+{
+  "schema": "3.0",
+  "id": "praeposition_vor",
+  "wort": "vor",
+  "homograph": null,
+  "wortart": "praeposition",
+  "uebersetzung": {
+    "fa": [
+      "جلویِ",
+      "مقابلِ"
+    ],
+    "en": [
+      "in front of"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "foːɐ̯",
+  "anmerkung": "Wechselpräposition: Wohin? + Akkusativ · Wo? + Dativ.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Das Auto steht vor dem Haus.",
+      "uebersetzung": {
+        "fa": "ماشین جلوی خانه است.",
+        "en": "The car is in front of the house."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Er stellte die Schuhe vor die Tür, weil sie nass waren.",
+      "uebersetzung": {
+        "fa": "کفش‌ها را جلوی در گذاشت، چون خیس بودند.",
+        "en": "He put the shoes outside the door because they were wet."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "hinter",
+      "uebersetzung": {
+        "fa": "پشتِ",
+        "en": "behind"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "kasus": "wechsel",
+    "bedeutungen": [
+      {
+        "kategorie": "lokal",
+        "bedeutung": "auf der Vorderseite; in Gegenwart von",
+        "beispiel": "Sie spricht vor vielen Leuten.",
+        "uebersetzung": {
+          "fa": "او جلوی آدم‌های زیادی حرف می‌زند.",
+          "en": "She speaks in front of many people."
+        }
+      }
+    ],
+    "wechsel_beispielpaar": {
+      "wohin_akk": "Ich stelle das Rad vor das Haus.",
+      "wo_dat": "Das Rad steht vor dem Haus."
+    },
+    "feste_verbindungen": [],
+    "verschmelzungen": [
+      "vor + dem = vorm",
+      "vor + das = vors (umgangssprachlich)"
+    ],
+    "kontrast": null,
+    "register": "neutral"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "hinten",
+        "wortart": "adverb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "عقب، پشت",
+          "en": "at the back, behind"
+        },
+        "id_ref": "adverb_hinten"
+      },
+      {
+        "wort": "vorne",
+        "wortart": "adverb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جلو",
+          "en": "in front, at the front"
+        },
+        "id_ref": "adverb_vorne"
+      },
+      {
+        "wort": "die Tür",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "در",
+          "en": "door"
+        },
+        "id_ref": "nomen_tuer"
+      },
+      {
+        "wort": "der Eingang",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "ورودی، در ورود",
+          "en": "entrance, entry"
+        },
+        "id_ref": "nomen_eingang"
+      },
+      {
+        "wort": "die Seite",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "طرف، سمت",
+          "en": "side"
+        },
+        "id_ref": "nomen_seite"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

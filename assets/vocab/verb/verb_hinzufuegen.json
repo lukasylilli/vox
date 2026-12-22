@@ -1,0 +1,203 @@
+{
+  "schema": "3.0",
+  "id": "verb_hinzufuegen",
+  "wort": "hinzufügen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "اضافه کردن (به چیزی)"
+    ],
+    "en": [
+      "to add (sth. to sth.)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Kochen"
+  ],
+  "ipa": "hɪnˈt͡suːˌfyːɡn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Fügen Sie etwas Salz hinzu.",
+      "uebersetzung": {
+        "fa": "کمی نمک اضافه کنید.",
+        "en": "Add a little salt."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "etwas Salz"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Wenn die Soße zu dick ist, kann man etwas Wasser hinzufügen.",
+      "uebersetzung": {
+        "fa": "اگر سس زیادی غلیظ است، می‌شود کمی آب اضافه کرد.",
+        "en": "If the sauce is too thick, you can add a little water."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "etwas Wasser"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "dazugeben",
+      "uebersetzung": {
+        "fa": "افزودن",
+        "en": "to add"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "weglassen",
+      "uebersetzung": {
+        "fa": "حذف کردن",
+        "en": "to leave out"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas (zu) + Dat hinzufügen",
+        "bedeutung": "dazugeben",
+        "beispiel": "Er fügt der Liste einen Namen hinzu.",
+        "uebersetzung": {
+          "fa": "او یک اسم به فهرست اضافه می‌کند.",
+          "en": "He adds a name to the list."
+        },
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "hinzufügen",
+      "praeteritum": "fügte hinzu",
+      "partizip2": "hinzugefügt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "füge hinzu",
+        "du": "fügst hinzu",
+        "er_sie_es": "fügt hinzu",
+        "wir": "fügen hinzu",
+        "ihr": "fügt hinzu",
+        "sie_Sie": "fügen hinzu"
+      },
+      "praeteritum": {
+        "ich": "fügte hinzu",
+        "du": "fügtest hinzu",
+        "er_sie_es": "fügte hinzu",
+        "wir": "fügten hinzu",
+        "ihr": "fügtet hinzu",
+        "sie_Sie": "fügten hinzu"
+      },
+      "konjunktiv1": {
+        "ich": "füge hinzu",
+        "du": "fügest hinzu",
+        "er_sie_es": "füge hinzu",
+        "wir": "fügen hinzu",
+        "ihr": "füget hinzu",
+        "sie_Sie": "fügen hinzu"
+      },
+      "konjunktiv2": {
+        "ich": "fügte hinzu",
+        "du": "fügtest hinzu",
+        "er_sie_es": "fügte hinzu",
+        "wir": "fügten hinzu",
+        "ihr": "fügtet hinzu",
+        "sie_Sie": "fügten hinzu"
+      },
+      "imperativ": {
+        "du": "Füg hinzu!",
+        "ihr": "Fügt hinzu!",
+        "Sie": "Fügen Sie hinzu!"
+      }
+    },
+    "partizip1": "hinzufügend",
+    "nominalisierung": "die Hinzufügung",
+    "praefix": {
+      "praefix": "hinzu",
+      "grundverb": "fügen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Zutat",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ماده‌ی لازم (آشپزی)",
+          "en": "ingredient"
+        },
+        "id_ref": "nomen_zutat"
+      },
+      {
+        "wort": "mischen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مخلوط کردن، (ورق) بُر زدن",
+          "en": "to mix, to shuffle (cards)"
+        },
+        "id_ref": "verb_mischen"
+      },
+      {
+        "wort": "ergänzen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کامل کردن، تکمیل کردن",
+          "en": "to complete, to supplement"
+        },
+        "id_ref": "verb_ergaenzen"
+      },
+      {
+        "wort": "das Rezept",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نسخه (پزشک)",
+          "en": "prescription"
+        },
+        "id_ref": "nomen_rezept"
+      },
+      {
+        "wort": "der Zusatz",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "افزودنی، ضمیمه",
+          "en": "addition, additive"
+        },
+        "id_ref": "nomen_zusatz"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

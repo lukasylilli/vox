@@ -1,0 +1,148 @@
+{
+  "schema": "3.0",
+  "id": "praeposition_auf",
+  "wort": "auf",
+  "homograph": null,
+  "wortart": "praeposition",
+  "uebersetzung": {
+    "fa": [
+      "روی",
+      "به روی"
+    ],
+    "en": [
+      "on",
+      "onto"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "aʊ̯f",
+  "anmerkung": "Wechselpräposition: Wohin? + Akkusativ · Wo? + Dativ.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Das Buch liegt auf dem Tisch.",
+      "uebersetzung": {
+        "fa": "کتاب روی میز است.",
+        "en": "The book is on the table."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Stell die Tasse bitte auf den Tisch, damit sie nicht herunterfällt.",
+      "uebersetzung": {
+        "fa": "لطفاً فنجان را روی میز بگذار تا نیفتد.",
+        "en": "Please put the cup on the table so that it doesn't fall."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "unter",
+      "uebersetzung": {
+        "fa": "زیرِ",
+        "en": "under"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "kasus": "wechsel",
+    "bedeutungen": [
+      {
+        "kategorie": "lokal",
+        "bedeutung": "Berührung von oben: Ort (Wo?) oder Ziel (Wohin?)",
+        "beispiel": "Die Katze schläft auf dem Sofa.",
+        "uebersetzung": {
+          "fa": "گربه روی مبل خوابیده است.",
+          "en": "The cat is sleeping on the sofa."
+        }
+      }
+    ],
+    "wechsel_beispielpaar": {
+      "wohin_akk": "Ich lege das Handy auf den Tisch.",
+      "wo_dat": "Das Handy liegt auf dem Tisch."
+    },
+    "feste_verbindungen": [
+      {
+        "verbindung": "auf einem Foto / Bild",
+        "beispiel": "Auf dem Foto sieht man meine Familie.",
+        "uebersetzung": {
+          "fa": "در عکس خانواده‌ام دیده می‌شود.",
+          "en": "In the photo you can see my family."
+        }
+      }
+    ],
+    "verschmelzungen": [
+      "auf + das = aufs"
+    ],
+    "kontrast": "auf (mit Berührung) ↔ über (ohne Berührung): Die Lampe steht auf dem Tisch / hängt über dem Tisch.",
+    "register": "neutral"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "in",
+        "wortart": "praeposition",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "در، داخلِ",
+          "en": "in, into"
+        },
+        "id_ref": "praeposition_in"
+      },
+      {
+        "wort": "unter",
+        "wortart": "praeposition",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "زیرِ",
+          "en": "under, below"
+        },
+        "id_ref": "praeposition_unter"
+      },
+      {
+        "wort": "über",
+        "wortart": "praeposition",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بالایِ، رویِ (بدون تماس)",
+          "en": "above, over"
+        },
+        "id_ref": "praeposition_ueber"
+      },
+      {
+        "wort": "der Tisch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "میز",
+          "en": "table"
+        },
+        "id_ref": "nomen_tisch"
+      },
+      {
+        "wort": "der Boden",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "کف (اتاق)، زمین (داخل خانه)",
+          "en": "floor"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_boden_2"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
