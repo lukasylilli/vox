@@ -80,7 +80,8 @@ void main() {
   test('jedes Buch-Deck: die Adresse seiner Liste gehört zu seinem Buch', () {
     final quelle =
         File('lib/core/router/app_router.dart').readAsStringSync();
-    for (final d in lernDecks.where((d) => d.lektionen)) {
+    for (final d
+        in [...lernDecks, ...pruefungsDecks].where((d) => d.lektionen)) {
       expect(quelle, contains("_deckListe('${d.id}')"), reason: d.id);
       expect(appRouter.configuration.findMatch(Uri.parse(d.liste!)).isError,
           isFalse);

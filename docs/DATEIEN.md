@@ -921,6 +921,9 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 #### lib/features/leitner/data/uebung_tabelle.dart [x] ✅ (2026-12-22)
 کارت ⇒ نوع‌های تمرین؛ هنگام ساخت اپ حساب می‌شود (`tool/vokab_index.dart`)، اپ فقط می‌خواند. تست: `test/uebung_tabelle_test.dart`.
 
+#### lib/features/leitner/data/redemittel_fragen.dart [x] ✅ (2026-12-22, deck ÖSD B2 Redemittel)
+نوزده نوع rm_* (فهمیدن · حفظ کردن · جمله‌سازی؛ بخش ثابت بدون ترجمه، بخش متغیر با ترجمه) — ۲٬۲۷۱ تمرین. داده: assets/data/redemittel_oesd_b2_uebungen.json ⇒ فیلد `rm` (vokabRedemittelZeilen در vokab_index.dart)
+
 #### lib/features/leitner/data/nvv_satz_fragen.dart [x] ✅ (2026-12-22, deck NVV)
 پانزده نوع nvv2_* (متغیرها: اسم، فعل، هر حرف اضافه، sich) — ۵٬۸۱۸ تمرین. داده: assets/data/nvv_uebungen.json ⇒ فیلد `nv` (vokabNvvZeilen در vokab_index.dart) روی کارت‌های ausdruck و کارت‌های جمله · نگهبان test/nvv_satz_fragen_test.dart
 
@@ -955,7 +958,7 @@ screens/
                                              route: /redemittel-1010/grammar
   redemittel_exam_list_screen.dart    [x]  — generic برای deck‌های امتحانی (title + provider + basePath)
                                              فعال: Goethe B2 (۶۱) — /redemittel-goethe-b2
-                                             فعال: ÖSD B2 (۱۲۱) — /redemittel-oesd-b2 (2026-07-04)
+                                             ÖSD B2 از 2026-12-22 کارت Wortschatz است (`_deckListe('oesd_b2')`)، نه این صفحه
                                              آینده: ÖSD C1 با همین صفحه
 controllers/
   redemittel_controller.dart          [x]  — ۴ FutureProvider (goethe_b2، oesd_b2، oesd_c1، 1010)

@@ -63,6 +63,7 @@ void main() {
       'positionsverben': 'positionsverben',
       'konnektoren': 'konnektoren',
       'nvv': 'nomen_verb_verbindungen',
+      'redemittel_oesd_b2': 'redemittel_oesd_b2',
     };
     for (final z in zs) {
       final deck = (z['details'] as Map)['deck'];

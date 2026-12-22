@@ -515,7 +515,8 @@ Map<String, String> vokabIndexBauen(
     Object? unregelmDaten,
     Object? positionDaten,
     Object? modalDaten,
-    Object? nvvDaten}) {
+    Object? nvvDaten,
+    Object? redemittelDaten}) {
   final eintraege = vokabIndexEintraege(kartenNachPfad);
   // Deck ① (Lukas 2026-12-19): Karten des Buchs «Nomen · Verb · Adjektiv +
   // Präposition» — nur sie bekommen die Übungen von nva_fragen.dart.
@@ -579,6 +580,12 @@ Map<String, String> vokabIndexBauen(
   final nv = vokabNvvZeilen(nvvDaten);
   for (final e in eintraege) {
     if (nv[e['id']] case final z?) e['nv'] = z;
+  }
+  // Redemittel ÖSD B2 (Lukas 2026-12-22, «۴ش»): Ausdruck- und Satzkarten
+  // bekommen das Feld `rm` — redemittel_fragen.dart liest nur den Index.
+  final rm = vokabRedemittelZeilen(redemittelDaten);
+  for (final e in eintraege) {
+    if (rm[e['id']] case final z?) e['rm'] = z;
   }
   // Deck ⑧ (Lukas 2026-12-16, ۴ک (د)): die Deck-Zeilen hängen an der Karte
   // ihrer Bedeutung (Feld `karte`) — die sieben Übungen lesen nur den Index.
@@ -1445,6 +1452,41 @@ Map<String, Map<String, dynamic>> vokabNvvZeilen(Object? daten) {
         saetze.every((s) =>
             s is Map &&
             ['satz', 'fa', 'en', 'zeit'].every((f) => s[f] is String));
+    if (!ok) continue;
+    out['$key'] = {
+      for (final MapEntry(:key, :value) in value.entries) '$key': value,
+    };
+  }
+  return out;
+}
+
+/// Übungen des Decks «ÖSD B2 Redemittel» (Lukas 2026-12-22, «۴ش»).
+const vokabRedemittelDatei = 'assets/data/redemittel_oesd_b2_uebungen.json';
+
+/// Redemittel: [vokabRedemittelDatei] ⇒ je Ausdruck- bzw. Satzkarte das
+/// Index-Feld `rm` (Felder siehe redemittel_fragen.dart). Pflicht: `nr`,
+/// `typ`, `abl` und mindestens ein Satz mit `satz`, `fa`, `en`; die
+/// Redemittel-Karte (`nr` 0) dazu `kern`, `fa`, `en`, `funktion`,
+/// `situation`. Unvollständige Zeilen fallen weg.
+Map<String, Map<String, dynamic>> vokabRedemittelZeilen(Object? daten) {
+  if (daten is! Map) return const {};
+  final karten = daten['karten'];
+  if (karten is! Map) return const {};
+  final out = <String, Map<String, dynamic>>{};
+  for (final MapEntry(:key, :value) in karten.entries) {
+    if (value is! Map) continue;
+    final saetze = value['saetze'];
+    final ok = value['nr'] is int &&
+        value['typ'] is String &&
+        value['abl'] is List &&
+        saetze is List &&
+        saetze.isNotEmpty &&
+        saetze.every((s) =>
+            s is Map && ['satz', 'fa', 'en'].every((f) => s[f] is String)) &&
+        (value['nr'] != 0 ||
+            (['kern', 'fa', 'en'].every((f) => value[f] is String) &&
+                value['funktion'] is List &&
+                value['situation'] is Map));
     if (!ok) continue;
     out['$key'] = {
       for (final MapEntry(:key, :value) in value.entries) '$key': value,

@@ -415,6 +415,19 @@ TEIL 0 — GLOBALE REGELN
     "kasus_rollen" hier freiwillig. Verschiedene Personen und Zeiten, aber
     NUR Formen, die man auf Deutsch wirklich sagt (in Kraft treten ⇒ nur
     3. Person; sich in Acht nehmen ⇒ Imperativ, sollen/müssen).
+    REDEMITTEL und SATZKARTE Deck ÖSD B2 (Lukas 2026-12-22): "wort" = die
+    Deck-Zeile wörtlich, auch mit Varianten («Ich bin der Meinung /
+    Ansicht, dass...»); "funktion" = Abschnitt des Decks;
+    "struktur_danach" = was WIRKLICH folgt (Meiner Meinung nach ⇒
+    konjugiertes Verb, dann Subjekt; bitten ⇒ Infinitiv mit zu; Das Bild
+    zeigt ⇒ Akkusativ). In den Beispielen wechselt nur der variable Teil
+    (Verb, Artikel, Nomen), der feste Teil bleibt wörtlich; das A2-Beispiel
+    hat eine ganz kurze Fortsetzung (Subjekt + ein Satzglied + Verb).
+    "bestandteile" = nur Wörter mit eigener Karte in der passenden
+    Bedeutung. Satzkarte nur für OFFENE Redemittel (es folgt noch etwas):
+    id = "zusammenfassung_<Wendung wie in der Ausdruck-id>_oesd_b2_<n>",
+    "details": { "deck": "redemittel_oesd_b2", "karten": [id der
+    Ausdruck-Karte], "satz" }; "kasus_rollen" freiwillig.
 30. KASUSKARTE (Entscheidung Lukas 2026-12-07, Deck ③): Ein Verb aus dem
     Deck «Dativ und Akkusativ Verben» bekommt
     "kasus_karte": { "typ": "dativ" | "akkusativ" | "dativ_akkusativ",

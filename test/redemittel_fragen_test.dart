@@ -1,0 +1,214 @@
+// Redemittel ÖSD B2 (Lukas 2026-12-22, UEBUNGEN «۴ش») — Karten, Satzkarten
+// und die neunzehn Übungen von redemittel_fragen.dart, geprüft an den echten
+// Dateien. Lukas' drei Ziele je Redemittel: verstehen, auswendig können,
+// Sätze bauen; fester Teil ohne, variabler Teil immer mit Übersetzung.
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:vox/core/grammatikon/wort_card.dart' show wortBrichtUm;
+import 'package:vox/features/leitner/data/redemittel_fragen.dart';
+import 'package:vox/features/leitner/data/uebung_fragen.dart' show uebungKarte;
+import 'package:vox/features/vokabular/data/vokab_index.dart';
+import 'package:vox/features/vokabular/data/vokab_schema.dart';
+import 'package:vox/features/wortschatz/data/vox_buecher.dart';
+
+Map<String, dynamic> _karte(String id) => (jsonDecode(File(
+            'assets/vocab/${id.substring(0, id.indexOf('_'))}/$id.json')
+        .readAsStringSync()) as Map)
+    .cast<String, dynamic>();
+
+void main() {
+  final buch = voxBuecherLesen(File(voxBuecherAsset).readAsStringSync())
+      .firstWhere((b) => b.id == 'redemittel_oesd_b2');
+  final rm = vokabRedemittelZeilen(
+      jsonDecode(File(vokabRedemittelDatei).readAsStringSync()));
+  final karten = {for (final id in buch.karten) id: _karte(id)};
+  final byId = <String, Map<String, dynamic>>{
+    for (final MapEntry(key: id, value: k) in karten.entries)
+      id: {
+        'id': id,
+        'wort': k['wort'],
+        'wortart': k['wortart'],
+        'niveau': k['niveau'],
+        'uebersetzung': k['uebersetzung'],
+        'rm': ?rm[id],
+      },
+  };
+  final wendungen = [
+    for (final id in buch.karten) if (id.startsWith('ausdruck_')) id,
+  ];
+  final deck = (jsonDecode(File('assets/data/redemittel_oesd_b2.json')
+          .readAsStringSync()) as List)
+      .cast<Map<String, dynamic>>();
+
+  test('jede Deck-Zeile hat ihre Karte mit dem Wortlaut des Decks', () {
+    expect(deck.length, 121);
+    expect([for (final d in deck) d['karte']], wendungen);
+    expect(rm.keys.toSet(), buch.karten.toSet());
+    for (final d in deck) {
+      final k = karten[d['karte']]!;
+      expect(k['wort'], d['phrase_de']);
+      expect((k['uebersetzung'] as Map)['fa'], [d['phrase_fa']]);
+      expect((k['uebersetzung'] as Map)['en'], [d['phrase_en']]);
+    }
+  });
+
+  test('Karten gültig ohne Warnung', () {
+    final warnungen = <String>[];
+    for (final k in karten.values) {
+      final p = vokabPruefeKarte(k);
+      expect(p.fehler, isEmpty, reason: '${k['id']}');
+      warnungen.addAll(p.warnungen);
+    }
+    expect(warnungen, isEmpty);
+  });
+
+  test('Übungssätze = Sätze der Karten; keine Markierung bleibt stehen', () {
+    for (final MapEntry(key: id, value: z) in rm.entries) {
+      final k = karten[id]!;
+      final eigene = id.startsWith('ausdruck_')
+          ? [for (final b in k['beispiele'] as List) b['satz']]
+          : [(k['details'] as Map)['satz']];
+      final saetze = [
+        for (final s in z['saetze'] as List) rmText('${(s as Map)['satz']}'),
+      ];
+      expect(saetze, eigene, reason: id);
+      for (final s in saetze) {
+        expect(s, isNot(matches(r'[{}~_^/]| {2}')), reason: id);
+      }
+    }
+  });
+
+  test('jede Übung: Antwort richtig, Falsches falsch, keine doppelten '
+      'Optionen; keine Art fehlt', () {
+    final zahl = <String, int>{};
+    for (final e in byId.values) {
+      for (final u in uebungenRm) {
+        if (!rmUebungPasst(u, e, byId)) continue;
+        final f = uebungKarte(u, e, byId);
+        final wo = '${e['id']} $u';
+        expect(f, isNotNull, reason: wo);
+        zahl[u] = (zahl[u] ?? 0) + 1;
+        expect(f!.antwort.trim(), isNotEmpty, reason: wo);
+        expect(uebungenRmSchreiben.contains(u), f.schreiben, reason: wo);
+        if (f.optionen.isNotEmpty) {
+          expect(f.optionen.toSet().length, f.optionen.length, reason: wo);
+          expect(f.optionen, contains(f.antwort), reason: wo);
+          final texte = {for (final o in f.optionen) f.zeige(o, true)};
+          expect(texte.length, f.optionen.length, reason: '$wo $texte');
+        }
+        if (f.teilAntworten.isNotEmpty) {
+          expect('___'.allMatches(f.frage).length, f.teilAntworten.length,
+              reason: wo);
+          expect(f.richtig(f.teilAntworten.join('\n')), isTrue, reason: wo);
+          expect(f.richtig(f.teilAntworten.map((_) => 'x').join('\n')),
+              isFalse, reason: wo);
+        } else {
+          expect(f.richtig(f.antwort), isTrue, reason: wo);
+          expect(f.richtig('x'), isFalse, reason: wo);
+        }
+      }
+    }
+    expect(zahl.keys.toSet(), uebungenRm.toSet());
+  });
+
+  test('drei Ziele: jedes Redemittel wird verstanden, geübt und gebaut', () {
+    const ziele = {
+      'verstehen': [
+        uebungRmBedeutung, uebungRmUmgekehrt, uebungRmFunktion,
+        uebungRmSituation,
+      ],
+      'auswendig': [uebungRmBuchstaben, uebungRmAnfang, uebungRmSchreiben],
+      'bauen': [uebungRmOrdnen, uebungRmWeiter, uebungRmFehler],
+    };
+    for (final id in wendungen) {
+      final da = {
+        for (final u in uebungenRm) if (rmUebungPasst(u, byId[id]!, byId)) u,
+      };
+      for (final MapEntry(key: ziel, value: arten) in ziele.entries) {
+        expect(da.intersection(arten.toSet()), isNotEmpty,
+            reason: '$id: $ziel');
+      }
+      // Was danach kommt: für jedes offene Redemittel gefragt.
+      if (rm[id]!['typ'] != 'ganz') {
+        expect(da, containsAll([uebungRmStruktur, uebungRmWeiter]),
+            reason: id);
+      }
+    }
+  });
+
+  test('jedes Wort des festen Teils ist einmal Lücke (Anfang/Mitte/Ende)', () {
+    for (final id in wendungen) {
+      final z = rm[id]!;
+      final woerter = RegExp(r'\p{L}+', unicode: true)
+          .allMatches('${z['kern']}')
+          .map((m) => m[0]!)
+          .toList();
+      if (woerter.length < 2) continue;
+      final gefragt = <String>[];
+      for (final u in [uebungRmAnfang, uebungRmMitte, uebungRmEnde]) {
+        final f = uebungKarte(u, byId[id]!, byId);
+        if (f == null) continue;
+        final a = f.teilAntworten.isEmpty ? [f.antwort] : f.teilAntworten;
+        gefragt.addAll(a.join(' ').split(' '));
+      }
+      expect(gefragt, woerter, reason: id);
+    }
+  });
+
+  test('Lukas-Beispiel «Meiner Meinung nach»', () {
+    final e = byId['ausdruck_meiner_meinung_nach']!;
+    // Fester Teil: keine Übersetzung, nur die Sprechabsicht.
+    final anfang = uebungKarte(uebungRmAnfang, e, byId)!;
+    expect(anfang.frage, '___ nach …');
+    expect(anfang.antwort, 'Meiner Meinung');
+    expect(anfang.hinweis!['fa'], isNot(contains('به نظر من')));
+    // Variabler Teil: mit Übersetzung; danach das Verb.
+    final weiter = uebungKarte(uebungRmWeiter, e, byId)!;
+    expect(weiter.antwort, 'ist das Wetter gut');
+    expect(weiter.optionen, contains('das Wetter ist gut'));
+    expect(weiter.hinweis!['fa'], contains('هوا خوب است'));
+    final struktur = uebungKarte(uebungRmStruktur, e, byId)!;
+    expect(struktur.zeige(struktur.antwort, false),
+        rmStrukturText['inv']!['en']);
+    final dass = byId['ausdruck_ich_bin_der_meinung_ansicht_dass']!;
+    final s2 = uebungKarte(uebungRmStruktur, dass, byId)!;
+    expect(s2.frage, isNot(contains('dass')));
+    expect(s2.zeige(s2.antwort, false), rmStrukturText['dass']!['en']);
+    // Umformen in beide Richtungen.
+    expect(uebungKarte(uebungRmUmform, e, byId)!.antwort,
+        'Schüler später mit dem Unterricht beginnen sollten');
+    expect(uebungKarte(uebungRmUmform, dass, byId)!.antwort,
+        'sollten Eltern mehr Zeit für ihre Kinder haben');
+  });
+
+  test('gleichwertiges Wort gilt auch: Meinung = Ansicht', () {
+    final e = byId['ausdruck_ich_bin_der_meinung_ansicht_dass']!;
+    final f = uebungKarte(uebungRmSchreiben, e, byId)!;
+    expect(f.richtig('Ich bin der Meinung, dass'), isTrue);
+    expect(f.richtig('Ich bin der Ansicht dass'), isTrue);
+    expect(f.richtig('Ich bin die Meinung, dass'), isFalse);
+  });
+
+  test('Liste: lange Redemittel brechen um, Wörter bleiben eine Zeile', () {
+    bool um(String id) => wortBrichtUm(karten[id]!);
+    expect(um('ausdruck_meiner_meinung_nach'), isFalse);
+    expect(um('ausdruck_ich_bin_der_meinung_ansicht_dass'), isTrue);
+    expect(wortBrichtUm({'wortart': 'nomen', 'wort': 'x' * 60}), isFalse);
+  });
+
+  test('variabler Teil immer mit Übersetzung', () {
+    for (final e in byId.values) {
+      for (final u in [
+        uebungRmVerb, uebungRmArtikel, uebungRmWeiter, uebungRmBau,
+        uebungRmUmform, uebungRmPraep,
+      ]) {
+        final f = uebungKarte(u, e, byId);
+        if (f == null) continue;
+        expect(f.hinweis?['fa'], isNotEmpty, reason: '${e['id']} $u');
+        expect(f.hinweis?['en'], isNotEmpty, reason: '${e['id']} $u');
+      }
+    }
+  });
+}

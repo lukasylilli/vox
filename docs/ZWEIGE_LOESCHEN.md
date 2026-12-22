@@ -113,3 +113,4 @@
 - `temp/deck-liste-laden` (2026-12-22 gemergt: Deck-Liste zeigt beim Laden die Ladeanzeige)
 - `temp/tempo-uebungen` (2026-12-22 gemergt: Tempo — Leitner, Übungen, Suche, Erststart)
 - `temp/wort-anfragen` (2026-12-22 gemergt: «Wort hinzufügen» ⇒ Anfrage per Telegram)
+- `temp/oesd-b2-redemittel` (2026-12-22 gemergt: Deck ÖSD B2 Redemittel — Karten und Übungen)

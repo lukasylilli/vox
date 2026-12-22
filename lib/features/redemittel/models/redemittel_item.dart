@@ -27,6 +27,7 @@ class RedemittelItem {
     this.noteEn = '',
     // legacy flat-format support
     this.category = '',
+    this.karte,
   });
 
   factory RedemittelItem.fromJson(Map<String, dynamic> j) {
@@ -56,10 +57,15 @@ class RedemittelItem {
       note           : (j['note']             as String? ?? ''),
       noteEn         : (j['note_en']          as String? ?? ''),
       category       : (j['category']         as String? ?? ''),
+      karte          : j['karte']             as String?,
     );
   }
 
   final int          id;
+
+  /// Ausdruck-Karte dieser Zeile (Prinzip 9: die Deck-Zeile IST die Karte);
+  /// null, solange das Deck noch keine Karten hat.
+  final String?      karte;
   final String       phraseDe;
   final String       phraseFa;
   final String       phraseEn;

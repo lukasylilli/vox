@@ -191,6 +191,11 @@ class PruefungenHomeScreen extends StatelessWidget {
       color : Color(0xFF00695C),
       deckId: '${standardDeckPraefix}buch:nomen_verb_verbindungen',
     ),
+    (
+      icon  : Icons.school_rounded,
+      color : Color(0xFF1A237E),
+      deckId: '${standardDeckPraefix}buch:redemittel_oesd_b2',
+    ),
   ];
 }
 

@@ -59,7 +59,10 @@ List<SuchEintrag> _redemittel(
           titel: r.phraseDe,
           fa: r.phraseFa,
           en: r.phraseEn,
-          route: route(r.id),
+          // Prinzip 9: hat die Zeile eine Karte, IST sie die Karte.
+          route: r.karte == null
+              ? route(r.id)
+              : AppRoutes.vokabularWort(r.karte!),
           niveau: r.cefrLevel,
         ),
     ];

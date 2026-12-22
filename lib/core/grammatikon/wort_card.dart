@@ -89,15 +89,21 @@ class WortCard extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    FittedBox(
-                      fit: BoxFit.scaleDown,
-                      alignment: AlignmentDirectional.centerStart,
-                      child: WortZeile(
-                        card: card,
-                        style: theme.textTheme.titleMedium,
-                        eineZeile: true,
+                    // Ganze Sätze (Redemittel) wären in einer Zeile
+                    // unlesbar klein ⇒ sie brechen um, ganz und in
+                    // normaler Größe (2026-12-22).
+                    if (wortBrichtUm(card))
+                      WortZeile(card: card, style: theme.textTheme.titleMedium)
+                    else
+                      FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: AlignmentDirectional.centerStart,
+                        child: WortZeile(
+                          card: card,
+                          style: theme.textTheme.titleMedium,
+                          eineZeile: true,
+                        ),
                       ),
-                    ),
                     if (uebersetzung.isNotEmpty) ...[
                       const SizedBox(height: 4),
                       Text(
@@ -146,6 +152,13 @@ class WortCard extends StatelessWidget {
     );
   }
 }
+
+/// Längere Wendungen (Redemittel wie «Mit großem Interesse habe ich …»)
+/// brechen in der Liste um; Wörter und kurze Wendungen bleiben in EINER
+/// Zeile (Lukas 2026-11-15).
+bool wortBrichtUm(Map<String, dynamic> card) =>
+    card['wortart'] == 'ausdruck' &&
+    (card['wort'] as String? ?? '').length > 28;
 
 /// Das Wort selbst — Artikel + Lemma in der Farbe aus dem Grammatikon.
 ///

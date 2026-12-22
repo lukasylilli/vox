@@ -94,6 +94,9 @@ void main() {
             : null,
         nvvDaten: File(vokabNvvDatei).existsSync()
             ? jsonDecode(File(vokabNvvDatei).readAsStringSync())
+            : null,
+        redemittelDaten: File(vokabRedemittelDatei).existsSync()
+            ? jsonDecode(File(vokabRedemittelDatei).readAsStringSync())
             : null);
   } on VokabIndexFehler catch (e) {
     fehler.addAll(e.gruende);

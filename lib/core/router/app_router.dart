@@ -660,12 +660,7 @@ final appRouter = GoRouter(
     // ── Redemittel — ÖSD B2 (Prüfungsdeck) ────────────────────
     GoRoute(
       path   : AppRoutes.redemittelOesdB2,
-      builder: (ctx, _) => RedemittelExamListScreen(
-        title   : 'ÖSD B2 Redemittel',
-        provider: redemittelOesdB2Provider,
-        basePath: AppRoutes.redemittelOesdB2,
-        thema   : 'redemittel_oesd_b2',
-      ),
+      builder: (ctx, _) => _deckListe('oesd_b2'),
       routes : [
         GoRoute(
           // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung
@@ -675,25 +670,11 @@ final appRouter = GoRouter(
           redirect: (ctx, _) => AppRoutes.uebungenThema('redemittel_oesd_b2'),
         ),
         GoRoute(
-          path   : ':phraseId',
-          builder: (ctx, state) {
-            final id     = int.parse(state.pathParameters['phraseId']!);
-            final phrase = state.extra as RedemittelItem?;
-            if (phrase != null) {
-              return Redemittel1010DetailScreen(phraseId: id, phrase: phrase);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) =>
-                  ref.watch(redemittelOesdB2Provider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => Redemittel1010DetailScreen(
-                  phraseId: id,
-                  phrase  : list.firstWhere((p) => p.id == id),
-                ),
-              ),
-            );
-          },
+          // Prinzip 9 (Lukas 2026-12-22): die Deck-Zeile ist die Karte,
+          // eine eigene Detailseite gibt es nicht mehr — Pfad nur für alte
+          // Links.
+          path    : ':phraseId',
+          redirect: (ctx, _) => AppRoutes.redemittelOesdB2,
         ),
       ],
     ),

@@ -446,8 +446,11 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
         // krank sein») ⇒ ebenso freiwillig.
         // NVV (2026-12-22, «۴ر»): geübt werden Nomen, Verb, Präposition und
         // sich der Wendung ⇒ ebenso freiwillig.
+        // Redemittel (2026-12-22, «۴ش»): geübt werden der feste Teil und die
+        // Fortsetzung ⇒ ebenso freiwillig.
         if (r == null &&
-            const {'konnektoren', 'modalverben', 'nvv'}.contains(d['deck'])) {
+            const {'konnektoren', 'modalverben', 'nvv', 'redemittel_oesd_b2'}
+                .contains(d['deck'])) {
         } else if (r is! Map || r.isEmpty) {
           fehler.add('[$label] zusammenfassung: Satzkarte braucht kasus_rollen');
         } else {
@@ -600,7 +603,8 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
       warnungen.add('[$label] Beispiel ohne satz');
     } else if (stamm.length >= 3 &&
         !satz.toLowerCase().contains(stamm) &&
-        !(wortart == 'verb' && verbFormImSatz(satz))) {
+        !(wortart == 'verb' && verbFormImSatz(satz)) &&
+        !(details['typ'] == 'redemittel' && _redemittelImSatz(wort, satz))) {
       warnungen.add(
           '[$label] Zielwort nicht erkennbar im Beispiel: "$satz" (Lückentext!)');
     }
@@ -908,6 +912,17 @@ bool _gleich(List<Object?> a, List<Object?> b) {
     if (a[i] != b[i]) return false;
   }
   return true;
+}
+
+/// Redemittel nennen oft Varianten («Im Vordergrund / Hintergrund … sieht
+/// man»): erkennbar, wenn mindestens zwei ihrer Wörter im Satz stehen
+/// (Lukas 2026-12-22, UEBUNGEN «۴ش»).
+bool _redemittelImSatz(String wort, String satz) {
+  Set<String> woerter(String s) => {
+        for (final m in RegExp(r'\p{L}+', unicode: true).allMatches(s))
+          m[0]!.toLowerCase(),
+      };
+  return woerter(wort).intersection(woerter(satz)).length >= 2;
 }
 
 /// Stamm fürs Zielwort-im-Satz-Matching: Artikel weg, bei Verben

@@ -87,8 +87,12 @@ void main() {
     final buecher = {for (final b in liste) (b as Map)['id'] as String};
     final decks = [for (final d in alle) if (d.lektionen) d];
     expect(decks.map((d) => d.thema).toSet(), buecher);
+    // Grammatik folgt, sobald Lukas sein Skript dazu schickt (2026-12-22,
+    // UEBUNGEN «۴ش») — bis dahin zeigt der Knopf «به‌زودی».
+    const ohneGrammatik = {'oesd_b2'};
     for (final d in decks) {
-      expect(d.grammatik, isNotNull, reason: '${d.id}: Grammatik');
+      expect(d.grammatik, ohneGrammatik.contains(d.id) ? isNull : isNotNull,
+          reason: '${d.id}: Grammatik');
       expect(d.pruefung, isNotNull, reason: '${d.id}: Prüfung');
     }
   });

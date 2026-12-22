@@ -27,6 +27,7 @@
 //          Deck ④ (weitere elf, 2026-12-20): refl_satz_fragen.dart.
 //          Deck ⑤ (weitere neun, 2026-12-20): trenn_satz_fragen.dart.
 //          Nomen-Verb-Verbindungen (2026-12-22): nvv_satz_fragen.dart.
+//          Redemittel ÖSD B2 (2026-12-22): redemittel_fragen.dart.
 //          Rein (ohne Flutter) — test/uebung_fragen_test.dart.
 import 'dart:math';
 
@@ -40,6 +41,7 @@ import 'konnektor_fragen.dart';
 import 'unregelm_fragen.dart';
 import 'nva_fragen.dart';
 import 'nvv_satz_fragen.dart';
+import 'redemittel_fragen.dart';
 import 'vp_fragen.dart';
 import 'da_fragen.dart';
 import 'refl_satz_fragen.dart';
@@ -115,6 +117,30 @@ export 'nvv_satz_fragen.dart'
         nvvRichtig,
         nvvFalsch,
         nvvOhneArtikel;
+export 'redemittel_fragen.dart'
+    show
+        uebungenRm,
+        uebungRmBedeutung,
+        uebungRmUmgekehrt,
+        uebungRmFunktion,
+        uebungRmSituation,
+        uebungRmBuchstaben,
+        uebungRmLuecke,
+        uebungRmAnfang,
+        uebungRmMitte,
+        uebungRmEnde,
+        uebungRmPraep,
+        uebungRmSchreiben,
+        uebungRmStruktur,
+        uebungRmWeiter,
+        uebungRmVerb,
+        uebungRmArtikel,
+        uebungRmFehler,
+        uebungRmBau,
+        uebungRmUmform,
+        uebungRmOrdnen,
+        rmRichtig,
+        rmFalsch;
 export 'vp_fragen.dart'
     show
         uebungenVp,
@@ -335,6 +361,9 @@ const uebungenImmerSchreiben = {
   // Nomen-Verb-Verbindungen (Lukas 2026-12-22, «۴ر»): Variablen, ganze
   // Wendung, andere Zeit und Umformung werden getippt.
   ...uebungenNvvSchreiben,
+  // Redemittel (Lukas 2026-12-22, «۴ش»): fester Teil, Verbform, Fortsetzung
+  // und Umformung werden getippt.
+  ...uebungenRmSchreiben,
 };
 
 /// Mindestniveau einer Übungsart (Lukas 2026-12-21, «۴ف»: «اگ konj 2 باشه،
@@ -483,6 +512,8 @@ const uebungenNeu = [
   ...uebungenMd,
   // Nomen-Verb-Verbindungen (Lukas 2026-12-22, «۴ر»).
   ...uebungenNvv,
+  // Redemittel ÖSD B2 (Lukas 2026-12-22, «۴ش»).
+  ...uebungenRm,
   // Deck ⑧ — die sechs von 2026-12-17 zuerst (Reihenfolge von Lukas).
   uebungKonnUmgekehrt,
   uebungKonnSchreiben,
@@ -872,6 +903,7 @@ bool uebungPasst(String uebung, Map<String, dynamic>? e,
   if (uebungenZv.contains(uebung)) return zvUebungPasst(uebung, e, byId);
   if (uebungenMd.contains(uebung)) return mdUebungPasst(uebung, e, byId);
   if (uebungenNvv.contains(uebung)) return nvvUebungPasst(uebung, e, byId);
+  if (uebungenRm.contains(uebung)) return rmUebungPasst(uebung, e, byId);
   final pk = _pk(e);
   if (pk == null) return false;
   return switch (uebung) {
@@ -951,6 +983,9 @@ UebungFrage? uebungFrage(
   }
   if (uebungenNvv.contains(uebung)) {
     return nvvUebungFrage(uebung, e, byId, zufall: r);
+  }
+  if (uebungenRm.contains(uebung)) {
+    return rmUebungFrage(uebung, e, byId, zufall: r);
   }
   if (uebungenZv.contains(uebung)) {
     return zvUebungFrage(uebung, e, byId, zufall: r);
