@@ -4,7 +4,7 @@
 //          die Übungen der Grammatik-Lektionen und die früheren Quiz der
 //          Decks NVV und Redemittel (data/deck_uebungen.dart). Gelesen von
 //          Prüfungen::Übungen (Katalog + Sitzung) und vom Leitner (Decks
-//          «Übungen › Grammatik/Deck › Niveau › …», Übung `fest`).
+//          «Übungen › Niveau › Grammatik/Deck › …», Übung `fest`).
 //          Reihenfolge = festeGruppen (Grammatik, dann die Decks), innerhalb
 //          die Reihenfolge der Quelle.
 import 'package:flutter_riverpod/flutter_riverpod.dart';

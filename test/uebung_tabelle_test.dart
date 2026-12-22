@@ -61,11 +61,11 @@ void main() {
   test('Sammlung mit Tabelle = Sammlung ohne Tabelle', () {
     final ids = tabelle.keys.take(300).toList();
     final std = StandardDecks(const [
-      StandardDeck('std:uebungen:a1:l1', 'Lektion 1', virtuell: true),
-      StandardDeck('std:uebungen:b2:l1', 'Lektion 1', virtuell: true),
+      StandardDeck('std:uebungen:a1:x:l1', 'Lektion 1', virtuell: true),
+      StandardDeck('std:uebungen:b2:x:l1', 'Lektion 1', virtuell: true),
     ], {
-      'std:uebungen:a1:l1': ids,
-      'std:uebungen:b2:l1': ids,
+      'std:uebungen:a1:x:l1': ids,
+      'std:uebungen:b2:x:l1': ids,
     });
     expect(
         uebungenKatalogBerechnen(std: std, byId: byId, tabelle: tabelle)

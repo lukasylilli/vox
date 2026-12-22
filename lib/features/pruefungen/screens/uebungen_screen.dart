@@ -5,7 +5,7 @@
 //          Wörter» (Wortschatz): Suche + Filterknopf mit Zahl, Chips der
 //          aktiven Filter, Liste. Filter (eigene Seite, uebungen_filter_screen):
 //          Niveau (A1…C2) · Lektion (20 Wörter, wie die Leitner-Decks
-//          «Übungen › Niveau › Lektion») · Thema (Deck) · Übungsart.
+//          «Übungen › Niveau › Deck › Lektion») · Thema (Deck) · Übungsart.
 //          Die Liste ist nach «Niveau · Lektion» gegliedert; jede Zeile =
 //          eine Übung (Wort + Übungsart). Üben = freie Übung: ohne Limit,
 //          OHNE Fortschritt (Lukas: «جعبه ها فقط در خود لایتنر عوض میشن»),
@@ -27,6 +27,8 @@ import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/filter_chip_bar.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_search_field.dart';
+import '../../leitner/data/standard_decks.dart'
+    show uebungenOhneDeck, uebungenOhneDeckName;
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../controllers/feste_uebungen_controller.dart';
 import '../controllers/uebungen_controller.dart';
@@ -93,6 +95,7 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
     final cs = Theme.of(context).colorScheme;
     final fest = ref.watch(festeUebungenProvider).valueOrNull ?? const {};
     final textVon = uebungTextVon(byId, gThemen, fest);
+    final deckName = {for (final t in themen) t.id: t.name};
 
     final chips = <String, String>{
       for (final b in UebungenBereich.values)
@@ -177,19 +180,29 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
                         itemCount: liste.length,
                         itemBuilder: (_, i) {
                           final e = liste[i];
+                          // Überschrift = Ordner im Leitner: Niveau · Deck ·
+                          // Lektion (Lukas 2026-12-22).
+                          String teilVon(UebungEintrag x) {
+                            final o = k.ort(x, filter.themen);
+                            if (o == null) {
+                              return festeGruppen[x.gruppe] ?? x.gruppe;
+                            }
+                            final deck = o.deck == uebungenOhneDeck
+                                ? uebungenOhneDeckName
+                                : deckName[o.deck] ?? o.deck;
+                            return '$deck · Lektion ${o.lektion}';
+                          }
+
                           final neu = i == 0 ||
                               liste[i - 1].niveau != e.niveau ||
-                              liste[i - 1].lektion != e.lektion ||
-                              liste[i - 1].gruppe != e.gruppe;
+                              teilVon(liste[i - 1]) != teilVon(e);
                           return Column(
                             crossAxisAlignment: CrossAxisAlignment.stretch,
                             children: [
                               if (neu)
                                 _Kopf(
                                     niveau: e.niveau,
-                                    teil: e.istFest
-                                        ? festeGruppen[e.gruppe] ?? e.gruppe
-                                        : 'Lektion ${e.lektion}'),
+                                    teil: teilVon(e)),
                               UebungZeile(
                                 key: ValueKey(e.istFest
                                     ? 'uebung_f_${e.fest}'
@@ -270,7 +283,7 @@ class _Kopf extends StatelessWidget {
   const _Kopf({required this.niveau, required this.teil});
   final String niveau;
 
-  /// «Lektion 3» · «Grammatik» · Name des Decks (feste Übungen)
+  /// «Reflexivverben · Lektion 3» · «Grammatik» · Name des Decks (Quiz)
   final String teil;
 
   @override

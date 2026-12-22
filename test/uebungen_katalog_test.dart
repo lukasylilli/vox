@@ -28,6 +28,7 @@ import 'package:vox/features/leitner/controllers/leitner_controller.dart';
 import 'package:vox/features/vokabular/controllers/vokabular_controller.dart';
 import 'package:vox/features/wortschatz/controllers/word_controller.dart';
 import 'package:vox/features/leitner/data/standard_decks.dart';
+import 'package:vox/features/leitner/data/uebungen_umzug.dart';
 import 'package:vox/features/leitner/data/wort_reihenfolge.dart';
 import 'package:vox/features/vokabular/data/vokab_index.dart';
 import 'package:vox/features/leitner/data/uebung_fragen.dart';
@@ -64,39 +65,71 @@ void main() {
     for (final k in karten)
       if (hatIrgendeineUebung(k, byId)) k['id'] as String,
   };
-  final std = standardDecksBerechnen(
-    karten: karten,
-    altWoerter: const [],
-    buecher: const [],
-    mitUebung: mitUebung,
-  );
   final buecher = <StandardBuch>[
     (id: 'verben', name: 'Verben', woerter: ['v_a1_00', 'v_b1_0']),
   ];
+  final std = standardDecksBerechnen(
+    karten: karten,
+    altWoerter: const [],
+    buecher: buecher,
+    mitUebung: mitUebung,
+  );
   final k = uebungenKatalogBerechnen(std: std, byId: byId, buecher: buecher);
 
-  test('Decks «Übungen › Niveau › Lektion»: nur Wörter mit Übung', () {
+  test('Decks «Übungen › Niveau › Deck › Lektion»: nur Wörter mit Übung', () {
     expect(mitUebung.length, 28);
-    final ids = {for (final d in std.decks) d.id};
-    expect(ids, containsAll([
-      'std:uebungen',
-      'std:uebungen:a1',
-      'std:uebungen:a1:l1',
-      'std:uebungen:a1:l2',
-      'std:uebungen:b1',
-      'std:uebungen:b1:l1',
-    ]));
-    expect(std.woerter['std:uebungen:a1:l1']!.length, 20);
-    expect(std.woerter['std:uebungen:a1:l2']!.length, 5);
-    expect(std.woerter['std:uebungen:a1:l1'], isNot(contains('n_0')));
-    expect(istUebungenDeck('std:uebungen:a1:l2'), isTrue);
+    final d = {for (final x in std.decks) x.id: x};
+    // Direkt unter «Übungen» NUR Niveaus (feste Regel Lukas 2026-12-22).
+    expect([for (final x in std.decks) if (x.eltern == 'std:uebungen') x.name],
+        ['A1', 'B1']);
+    // Deck auf zwei Niveaus ⇒ zwei Ordner, Niveau im Namen.
+    expect(d['std:uebungen:a1:verben']!.name, 'Verben A1');
+    expect(d['std:uebungen:b1:verben']!.name, 'Verben B1');
+    expect(d['std:uebungen:a1:verben']!.eltern, 'std:uebungen:a1');
+    expect(d['std:uebungen:a1:verben']!.virtuell, isTrue);
+    expect(d['std:uebungen:a1']!.virtuell, isFalse);
+    expect(std.woerter['std:uebungen:a1:verben:l1'], ['v_a1_00']);
+    expect(std.woerter['std:uebungen:b1:verben:l1'], ['v_b1_0']);
+    // Karten ohne Deck: «Weitere Wörter», keine geht verloren.
+    expect(std.woerter['std:uebungen:a1:weitere:l1']!.length, 20);
+    expect(std.woerter['std:uebungen:a1:weitere:l2']!.length, 4);
+    expect({
+      for (final e in std.woerter.entries)
+        if (istUebungenDeck(e.key)) ...e.value,
+    }, mitUebung);
+    expect(istUebungenDeck('std:uebungen:a1:verben:l1'), isTrue);
+    expect(istStandardLektion('std:uebungen:a1:verben'), isTrue);
+    expect(istStandardLektion('std:uebungen:a1'), isFalse);
     expect(istUebungenDeck('std:niveau:a1'), isFalse);
     // Keine Wort-Zugehörigkeit (kein fester Haken in der Deck-Auswahl).
     expect(std.gruppen['v_a1_00']!.any(istUebungenDeck), isFalse);
   });
 
+  test('Deck auf nur einem Niveau: Name ohne Niveau; Karte in zwei Decks', () {
+    final s2 = standardDecksBerechnen(
+      karten: karten,
+      altWoerter: const [],
+      buecher: const [
+        (id: 'eins', name: 'Eins', woerter: ['v_b1_1', 'v_b1_0']),
+        (id: 'zwei', name: 'Zwei', woerter: ['v_b1_0', 'v_a1_00']),
+      ],
+      mitUebung: mitUebung,
+    );
+    final d = {for (final x in s2.decks) x.id: x};
+    expect(d['std:uebungen:b1:eins']!.name, 'Eins');
+    expect(d['std:uebungen:b1:zwei']!.name, 'Zwei B1');
+    expect(s2.woerter['std:uebungen:b1:eins:l1'], ['v_b1_1', 'v_b1_0']);
+    expect(s2.woerter['std:uebungen:b1:zwei:l1'], ['v_b1_0']);
+    final g = uebungenKatalogBerechnen(std: s2, byId: byId);
+    // In der Sammlung einmal; Lektion und Platz je Deck.
+    final e = g.eintraege.where((e) => e.wortId == 'v_b1_0').toList();
+    expect(e.map((x) => x.uebung).toSet().length, e.length);
+    expect(g.ort(e.first)!.deck, 'eins');
+    expect(g.ort(e.first, {'zwei'})!.deck, 'zwei');
+  });
+
   test('Katalog: dieselben Lektionen wie die Decks, feste Reihenfolge', () {
-    final a1l2 = std.woerter['std:uebungen:a1:l2']!;
+    final a1l2 = std.woerter['std:uebungen:a1:weitere:l2']!;
     final imKatalog = {
       for (final e in k.eintraege)
         if (e.niveau == 'a1' && e.lektion == 2) e.wortId,
@@ -117,6 +150,7 @@ void main() {
         containsAll([uebungPraeposition, uebungKasus, uebungFragewort]));
     expect(k.lektionenMax(), 2);
     expect(k.lektionenMax({'b1'}), 1);
+    expect(k.lektionenMax({'a1'}, {'verben'}), 1);
     expect(k.themen(['verben', 'leer']), ['verben']);
   });
 
@@ -132,7 +166,7 @@ void main() {
     expect(und.map((e) => e.wortId).toSet(), {'v_a1_00'});
     final art = uebungenFiltern(
         k, const UebungenFilter(arten: {uebungKasus}, lektionen: {'2'}));
-    expect(art.length, 5);
+    expect(art.length, 4);
     // Zahl je Knopf «Niveau» mit dem Thema-Filter, ohne den Niveau-Filter.
     final z = uebungenAnzahlJeWert(
         k,
@@ -234,33 +268,87 @@ void main() {
         .containsKey('0'), isFalse);
   });
 
-  test('Leitner: Decks «Übungen › Grammatik/Deck › Niveau › …»', () {
+  test('Leitner: feste Übungen unter «Übungen › Niveau › Grammatik/Deck»', () {
     final s2 = standardDecksBerechnen(
       karten: karten,
       altWoerter: const [],
-      buecher: const [],
+      buecher: buecher,
       mitUebung: mitUebung,
       feste: feste,
     );
     final d = {for (final x in s2.decks) x.id: x};
-    expect(d['std:uebungen:grammatik']!.eltern, 'std:uebungen');
-    expect(d['std:uebungen:grammatik']!.name, 'Grammatik');
-    expect(d['std:uebungen:grammatik:b1']!.virtuell, isFalse);
-    expect(d['std:uebungen:grammatik:b1:nebensatz']!.name, 'Nebensätze');
-    expect(d['std:uebungen:grammatik:b1:nebensatz']!.virtuell, isTrue);
-    expect(s2.woerter['std:uebungen:grammatik:b1:nebensatz'],
+    expect([for (final x in s2.decks) if (x.eltern == 'std:uebungen') x.name],
+        ['A1', 'B1']);
+    expect(d['std:uebungen:b1:grammatik']!.name, 'Grammatik B1');
+    expect(d['std:uebungen:b1:grammatik']!.eltern, 'std:uebungen:b1');
+    expect(d['std:uebungen:b1:grammatik:nebensatz']!.name, 'Nebensätze');
+    expect(d['std:uebungen:b1:grammatik:nebensatz']!.virtuell, isTrue);
+    expect(s2.woerter['std:uebungen:b1:grammatik:nebensatz'],
         ['nebensatz/ex-1', 'nebensatz/bsp-1-matching']);
-    expect(s2.woerter['std:uebungen:grammatik:a1:artikel'], ['artikel/ex-1']);
-    expect(d['std:uebungen:redemittel_1010']!.name, '1010 Redemittel');
-    expect(s2.woerter['std:uebungen:redemittel_1010:b1:l1']!.length, 40);
-    expect(s2.woerter['std:uebungen:redemittel_1010:b1:l2']!.length, 10);
-    expect(d['std:uebungen:redemittel_1010:b1:l2']!.name, 'Lektion 2');
-    expect(istUebungenDeck('std:uebungen:grammatik:b1:nebensatz'), isTrue);
+    expect(s2.woerter['std:uebungen:a1:grammatik:artikel'], ['artikel/ex-1']);
+    expect(d['std:uebungen:b1:redemittel_1010']!.name, '1010 Redemittel');
+    expect(s2.woerter['std:uebungen:b1:redemittel_1010:q1']!.length, 40);
+    expect(s2.woerter['std:uebungen:b1:redemittel_1010:q2']!.length, 10);
+    expect(d['std:uebungen:b1:redemittel_1010:q2']!.name, 'Lektion 2');
     // Wort-Übungen unverändert; der Katalog liest weiter nur ihre Lektionen.
-    expect(s2.woerter['std:uebungen:a1:l1'], std.woerter['std:uebungen:a1:l1']);
+    expect(s2.woerter['std:uebungen:a1:weitere:l1'],
+        std.woerter['std:uebungen:a1:weitere:l1']);
     final g = uebungenKatalogBerechnen(std: s2, byId: byId, feste: feste);
     expect(g.eintraege.where((e) => !e.istFest).length, k.eintraege.length);
-    expect(d.containsKey('std:uebungen:y'), isFalse);
+    expect(d.keys.any((x) => x.endsWith(':y')), isFalse);
+  });
+
+  test('Umzug: alte Ordner verschwinden, begonnene Übungen kommen weiter dran',
+      () async {
+    final s2 = standardDecksBerechnen(
+      karten: karten,
+      altWoerter: const [],
+      buecher: buecher,
+      mitUebung: mitUebung,
+      feste: feste,
+    );
+    final alteL2 = s2.uebungenJeNiveau['a1']!.skip(20).toList();
+    expect(neueUebungenDecks('std:uebungen:a1:l2', s2, {alteL2.last}),
+        ['std:uebungen:a1:weitere:l2']);
+    expect(neueUebungenDecks('std:uebungen:grammatik:b1:nebensatz', s2, {}),
+        ['std:uebungen:b1:grammatik:nebensatz']);
+    expect(neueUebungenDecks('std:uebungen:redemittel_1010:b1:l2', s2, {}),
+        ['std:uebungen:b1:redemittel_1010:q2']);
+    expect(neueUebungenDecks('std:uebungen:grammatik', s2, {}),
+        ['std:uebungen:a1:grammatik', 'std:uebungen:b1:grammatik']);
+    for (final d in s2.decks) {
+      expect(istAltesUebungenDeck(d.id), isFalse, reason: d.id);
+    }
+
+    final db = AppDatabase.forTesting(NativeDatabase.memory());
+    addTearDown(db.close);
+    final dao = LeitnerDao(db);
+    await dao.standardDecksAnlegen([
+      for (final d in s2.decks)
+        if (!d.virtuell)
+          (id: d.id, name: d.name, eltern: d.eltern, ordnung: d.ordnung),
+      (id: 'std:uebungen:grammatik', name: 'Grammatik', eltern: 'std:uebungen', ordnung: 100),
+      (id: 'std:uebungen:grammatik:b1', name: 'B1', eltern: 'std:uebungen:grammatik', ordnung: 0),
+      (id: 'std:uebungen:a1:l2', name: 'Lektion 2', eltern: 'std:uebungen:a1', ordnung: 1),
+    ]);
+    await dao.deckEinstellen('std:uebungen:a1:l2',
+        modus: deckModusWiederholen, neuProTag: () => 3);
+    await dao.deckEinstellen('std:uebungen:grammatik:b1',
+        modus: deckModusWiederholen);
+    await dao.bewerten(alteL2.last, uebungPraeposition, gewusst: true);
+    final vorher = await dao.fortschritt(alteL2.last, uebungPraeposition);
+
+    await uebungenDecksUmziehen(dao, s2);
+    final nach = {for (final d in await dao.decks()) d.id: d};
+    expect(nach.keys.any(istAltesUebungenDeck), isFalse);
+    expect(nach['std:uebungen:a1:weitere:l2']!.modus, deckModusWiederholen);
+    expect(nach['std:uebungen:a1:weitere:l2']!.neuProTag, 3);
+    expect(nach['std:uebungen:b1:grammatik']!.modus, deckModusWiederholen);
+    expect((await dao.fortschritt(alteL2.last, uebungPraeposition))!.fach,
+        vorher!.fach, reason: 'Fortschritt bleibt');
+    // Zweiter Lauf: nichts mehr zu tun.
+    await uebungenDecksUmziehen(dao, s2);
+    expect((await dao.decks()).length, nach.length);
   });
 
   test('Feste Form: dieselbe Karte überall, nie vom Fach abhängig', () {
@@ -291,17 +379,6 @@ void main() {
         p: File(p).readAsStringSync(),
     });
     final byId = {for (final k in karten) k['id'] as String: k};
-    final echteStd = standardDecksBerechnen(
-      karten: karten,
-      altWoerter: const [],
-      buecher: const [],
-      reihenfolge: wortReihenfolgeLesen(
-          File(wortReihenfolgeAsset).readAsStringSync()),
-      mitUebung: {
-        for (final k in karten)
-          if (hatIrgendeineUebung(k, byId)) k['id'] as String,
-      },
-    );
     final json = jsonDecode(File('assets/buecher/buecher.json')
         .readAsStringSync()) as Map<String, dynamic>;
     final echteBuecher = <StandardBuch>[
@@ -312,6 +389,33 @@ void main() {
           woerter: [for (final w in (b['karten'] as List? ?? const [])) '$w'],
         ),
     ];
+    final echteStd = standardDecksBerechnen(
+      karten: karten,
+      altWoerter: const [],
+      buecher: echteBuecher,
+      reihenfolge: wortReihenfolgeLesen(
+          File(wortReihenfolgeAsset).readAsStringSync()),
+      mitUebung: {
+        for (final k in karten)
+          if (hatIrgendeineUebung(k, byId)) k['id'] as String,
+      },
+    );
+    // Feste Regel Lukas 2026-12-22: unter «Übungen» nur A1 … C2, darunter
+    // die Decks; mehrere Niveaus ⇒ Niveau im Namen.
+    expect([
+      for (final d in echteStd.decks)
+        if (d.eltern == 'std:uebungen') d.name,
+    ], ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+    final namen = {for (final d in echteStd.decks) d.id: d.name};
+    for (final n in const ['a1', 'a2', 'b1']) {
+      expect(namen['std:uebungen:$n:dativ_akkusativ_verben'],
+          'Dativ und Akkusativ Verben ${n.toUpperCase()}');
+    }
+    expect(namen['std:uebungen:b2:redemittel_oesd_b2'], 'ÖSD B2 Redemittel');
+    expect({
+      for (final e in echteStd.woerter.entries)
+        if (istUebungenDeck(e.key)) ...e.value,
+    }.length, karten.where((k) => hatIrgendeineUebung(k, byId)).length);
     final ek = uebungenKatalogBerechnen(
         std: echteStd, byId: byId, buecher: echteBuecher);
     expect(ek.eintraege, isNotEmpty);

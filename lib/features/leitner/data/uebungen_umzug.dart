@@ -1,0 +1,69 @@
+// FILE: lib/features/leitner/data/uebungen_umzug.dart
+// PURPOSE: Einmaliges Umräumen der Deck-Zeilen eines Nutzers auf die neue
+//          Ordnung «Übungen › Niveau › Deck › Lektion» (Lukas 2026-12-22).
+//          Vorher: «Übungen › A1 › Lektion 3» (alle Decks gemischt) und
+//          «Übungen › Grammatik › B1 › Nebensätze», «Übungen › 1010
+//          Redemittel › B1 › Lektion 1». Der Fortschritt hängt an Karte und
+//          Übung und ist hier NICHT betroffen; umgezogen werden nur die
+//          EINSTELLUNGEN (Wiederholung/Notizbuch, Limits), damit begonnene
+//          Übungen weiter drankommen. Rein (ohne Flutter, ohne Datenbank).
+import '../../pruefungen/data/feste_uebungen.dart' show festeGruppen;
+import 'standard_decks.dart';
+
+final _alteLektion = RegExp(r'^std:uebungen:([abc][12]):([lt])(\d+)$');
+
+/// Gehört die id zur alten Ordnung (bis 2026-12-22)?
+bool istAltesUebungenDeck(String id) {
+  if (_alteLektion.hasMatch(id)) return true;
+  if (!istUebungenDeck(id)) return false;
+  final teile = id.split(':');
+  return teile.length > 2 && festeGruppen.containsKey(teile[2]);
+}
+
+/// Neue Decks für das alte Deck [id] (leer: nichts zu übertragen).
+/// [geuebt] = Karten, die der Nutzer schon geübt hat: eine alte gemischte
+/// Lektion wird zu den neuen Lektionen, in denen ihre schon geübten Karten
+/// liegen; noch nichts geübt ⇒ die Lektion ihrer ersten Karte.
+List<String> neueUebungenDecks(
+    String id, StandardDecks std, Set<String> geuebt) {
+  final da = {for (final d in std.decks) d.id};
+  final m = _alteLektion.firstMatch(id);
+  if (m != null) {
+    final n = m.group(1)!;
+    final alle = std.uebungenJeNiveau[n] ?? const <String>[];
+    final groesse =
+        m.group(2) == 'l' ? lektionGroesse : lektionGroesse * lektionenJeTeil;
+    final karten =
+        alle.skip((int.parse(m.group(3)!) - 1) * groesse).take(groesse).toList();
+    if (karten.isEmpty) return const [];
+    final begonnen = [for (final w in karten) if (geuebt.contains(w)) w];
+    final gesucht = begonnen.isEmpty ? [karten.first] : begonnen;
+    final praefix = '$standardDeckPraefix$standardUebungenSchluessel:$n:';
+    final ziel = <String>{};
+    for (final w in gesucht) {
+      for (final MapEntry(:key, :value) in std.woerter.entries) {
+        if (key.startsWith(praefix) && value.contains(w)) {
+          ziel.add(key);
+          break;
+        }
+      }
+    }
+    return ziel.toList();
+  }
+  // std:uebungen:<gruppe>[:<niveau>[:<unter>]]
+  final t = id.split(':');
+  const wurzel = '$standardDeckPraefix$standardUebungenSchluessel';
+  final gruppe = t[2];
+  final kandidaten = switch (t.length) {
+    3 => [
+        for (final n in const ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'])
+          '$wurzel:$n:$gruppe',
+      ],
+    4 => ['$wurzel:${t[3]}:$gruppe'],
+    _ => [
+        '$wurzel:${t[3]}:$gruppe:'
+            '${t[4].replaceFirst(RegExp(r'^l(?=\d+$)'), 'q')}',
+      ],
+  };
+  return [for (final k in kandidaten) if (da.contains(k)) k];
+}

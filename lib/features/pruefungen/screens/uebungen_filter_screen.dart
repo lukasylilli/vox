@@ -49,7 +49,9 @@ class UebungenFilterScreen extends ConsumerWidget {
     List<String> werte(UebungenBereich b) => switch (b) {
           UebungenBereich.niveau => const ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
           UebungenBereich.lektion => [
-              for (var i = 1; i <= (k?.lektionenMax(filter.niveaus) ?? 0); i++)
+              for (var i = 1;
+                  i <= (k?.lektionenMax(filter.niveaus, filter.themen) ?? 0);
+                  i++)
                 '$i',
             ],
           UebungenBereich.thema => [for (final t in themen) t.id],

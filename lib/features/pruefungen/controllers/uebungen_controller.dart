@@ -11,13 +11,14 @@ import 'feste_uebungen_controller.dart';
 import '../../leitner/controllers/leitner_controller.dart'
     show standardDecksProvider, uebungTabelleProvider;
 import '../../leitner/data/standard_decks.dart' show istUebungenDeck;
+import '../../leitner/data/uebung_fragen.dart' show uebungenDeckNiveau;
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../wortschatz/controllers/wortschatz_filter_controller.dart'
     show voxBuecherProvider;
 import '../data/uebungen_katalog.dart';
 
 /// Die Sammlung aller Übungen — dieselben Lektionen wie die Leitner-Decks
-/// «Übungen › Niveau › Lektion» — plus die festen Übungen (Grammatik und die
+/// «Übungen › Niveau › Deck › Lektion» — plus die festen Übungen (Grammatik und die
 /// früheren Quiz der Decks; Stufe 2, 2026-12-17).
 final uebungenKatalogProvider = FutureProvider<UebungenKatalog>((ref) async {
   final std = await ref.watch(standardDecksProvider.future);
@@ -36,8 +37,8 @@ final uebungenKatalogProvider = FutureProvider<UebungenKatalog>((ref) async {
 /// Die Übungen EINES Übungs-Decks im Leitner (ohne Subdecks), in der
 /// Reihenfolge der Sammlung — für die Seite des Decks (Lukas 2026-12-18:
 /// «باید هم تمرین و هم کلمات نشان داده بشن»): Wort-Übungen der Wörter dieses
-/// Decks (Übungen › A1 › Lektion 3) und feste Übungen (Übungen › Grammatik ›
-/// B1 › Nebensätze, Übungen › 1010 Redemittel › B1 › Lektion 1).
+/// Decks (Übungen › A1 › Reflexivverben A1 › Lektion 3) und feste Übungen
+/// (Übungen › B1 › Grammatik B1 › Nebensätze).
 /// Andere Decks haben hier nichts (ihre Übungen liegen unter «Übungen»).
 final deckUebungenProvider =
     FutureProvider.family<List<UebungEintrag>, String>((ref, deckId) async {
@@ -46,10 +47,17 @@ final deckUebungenProvider =
   final inhalt = {...?std.woerter[deckId]};
   if (inhalt.isEmpty) return const [];
   final k = await ref.watch(uebungenKatalogProvider.future);
-  return [
-    for (final e in k.eintraege)
-      if (inhalt.contains(e.schluessel)) e,
-  ];
+  // Nur Übungen dieses Niveaus, in der Reihenfolge des Decks (Lukas
+  // 2026-12-22: «تمرین های هر سطح جداگانه»).
+  final niveau = uebungenDeckNiveau(deckId);
+  final je = <String, List<UebungEintrag>>{};
+  for (final e in k.eintraege) {
+    if (inhalt.contains(e.schluessel) &&
+        (niveau == null || e.niveau == niveau)) {
+      (je[e.schluessel] ??= []).add(e);
+    }
+  }
+  return [for (final w in inhalt) ...?je[w]];
 });
 
 /// Grammatik-Lektionen mit Übungen (Filter «Grammatik»), mit Titel.

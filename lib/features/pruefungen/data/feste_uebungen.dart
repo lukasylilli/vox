@@ -10,9 +10,9 @@
 //          · Prüfungen::Übungen (uebungen_katalog.dart: Niveau, Thema bzw.
 //            Grammatik-Lektion, Übungsart) und
 //          · den Leitner (standard_decks.dart): Decks
-//              Übungen › Grammatik › <Niveau> › <Lektion>
-//              Übungen › <Deck> › <Niveau> › Lektion n   (20 Einträge)
-//            (Lukas 2026-12-17: «Übungen › Grammatik › B1 › Nebensätze»).
+//              Übungen › <Niveau> › Grammatik › <Lektion>
+//              Übungen › <Niveau> › <Deck> › Lektion n   (20 Einträge)
+//            (feste Regel Lukas 2026-12-22: immer zuerst das Niveau).
 //          Im Leitner haben alle festen Übungen die Übung [uebungFest]
 //          (uebung_fragen.dart) — eigener Fortschritt je Schlüssel.
 //

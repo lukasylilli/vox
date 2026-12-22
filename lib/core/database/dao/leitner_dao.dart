@@ -360,6 +360,12 @@ class LeitnerDao {
           .watch()
           .map((z) => {for (final e in z) e.wortId: _stand(e)});
 
+  /// Alle Karten mit Fortschritt in irgendeiner Übung.
+  Future<Set<String>> geuebteKarten() async => {
+        for (final z in await _db.select(_db.leitnerFortschritt).get())
+          z.wortId,
+      };
+
   Future<LeitnerStand?> fortschritt(String wortId, String uebung) async {
     final z = await (_db.select(_db.leitnerFortschritt)
           ..where((t) => t.wortId.equals(wortId) & t.uebung.equals(uebung)))

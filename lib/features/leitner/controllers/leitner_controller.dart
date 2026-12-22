@@ -33,6 +33,7 @@ import '../../pruefungen/controllers/feste_uebungen_controller.dart'
 
 export '../data/standard_decks.dart'
     show StandardDeck, istStandardDeck, istStandardLektion;
+import '../data/uebungen_umzug.dart';
 import '../../../core/leitner/leitner_regeln.dart';
 import '../../../core/leitner/leitner_regeln.dart' as regeln;
 import '../../wortschatz/controllers/word_controller.dart';
@@ -299,12 +300,12 @@ final standardDecksProvider = FutureProvider<StandardDecks>((ref) async {
   };
   final altBuchId = {for (final b in altBuecher) b.name: b.id};
   // Feste Übungen (Grammatik, frühere Deck-Quiz) unter «Übungen» (Lukas
-  // 2026-12-17: «Übungen › Grammatik › B1 › Nebensätze»).
+  // 2026-12-17: «Übungen › B1 › Grammatik › Nebensätze»).
   final feste = await ref.watch(festeUebungenProvider.future);
   return standardDecksBerechnen(
     reihenfolge: reihenfolge,
     feste: [for (final f in feste.values) f.eingabe],
-    // «Übungen › Niveau › Lektion» (Lukas 2026-12-17).
+    // «Übungen › Niveau › Deck › Lektion» (Lukas 2026-12-17).
     mitUebung: tabelle.keys.toSet(),
     // Übungen mit Mindestniveau (Lukas 2026-12-21: Konjunktiv II ⇒ B2).
     uebungZusatzNiveaus: {
@@ -357,7 +358,53 @@ final standardDecksEinrichtenProvider = FutureProvider<void>((ref) async {
       if (!d.virtuell)
         (id: d.id, name: d.name, eltern: d.eltern, ordnung: d.ordnung),
   ]);
+  await uebungenDecksUmziehen(ref.read(leitnerDaoProvider), std);
 });
+
+/// Räumt die Zeilen der alten Ordnung von «Übungen» weg und überträgt ihre
+/// Einstellungen auf die neuen Ordner (uebungen_umzug.dart). Läuft bei jedem
+/// Öffnen, tut ohne alte Zeilen nichts — auch nach dem Zurückspielen einer
+/// alten Sicherung richtig.
+Future<void> uebungenDecksUmziehen(LeitnerDao dao, StandardDecks std) async {
+  final zeilen = await dao.decks();
+  final alte = [
+    for (final d in zeilen)
+      if (istAltesUebungenDeck(d.id)) d,
+  ];
+  // Ohne die neuen Ordner (Daten fehlen) nichts anfassen.
+  if (alte.isEmpty || !std.decks.any((d) => istUebungenDeck(d.id))) return;
+  final neu = {for (final d in std.decks) d.id: d};
+  final geuebt = await dao.geuebteKarten();
+  for (final d in alte) {
+    final vonHand = await dao.deckWoerterBeobachten(d.id).first;
+    final eingestellt = d.modus != deckModusErben ||
+        d.neuProTag != null ||
+        d.wiederholungProTag != null ||
+        d.uebungLimits != null;
+    if (eingestellt || vonHand.isNotEmpty) {
+      final ziele = neueUebungenDecks(d.id, std, geuebt);
+      for (final z in ziele) {
+        final s = neu[z]!;
+        // Vorhandene Zeile bleibt (neuere Einstellung des Nutzers).
+        await dao.deckSicherstellen(Deck(
+          id: s.id,
+          name: s.name,
+          elternId: s.eltern,
+          ordnung: s.ordnung,
+          modus: d.modus,
+          neuProTag: d.neuProTag,
+          wiederholungProTag: d.wiederholungProTag,
+          uebungLimits: d.uebungLimits,
+          standAmMs: DateTime.now().millisecondsSinceEpoch,
+        ));
+      }
+      for (final w in vonHand) {
+        if (ziele.isNotEmpty) await dao.wortSetzen(ziele.first, w, true);
+      }
+    }
+    await dao.deckLoeschen(d.id);
+  }
+}
 
 /// Gelöschte Standard-Decks — zum Zurückholen.
 final geloeschteStandardDecksProvider =
@@ -402,7 +449,7 @@ final deckRechnerUebungProvider =
   // Strikte Trennung (Lukas 2026-12-17, Antwort «ب»): «Übungen»-Decks üben
   // NUR Übungen, nie die Wortkarte; alle anderen Decks (Niveau, Bücher,
   // eigene …) üben NUR die Wortkarte, nie Übungen. Übungen kommen im
-  // Leitner also nur aus «Übungen › Niveau › Lektion» ⇒ für eine Übung
+  // Leitner also nur aus «Übungen › Niveau › Deck › Lektion» ⇒ für eine Übung
   // zählen nur diese Decks und die Decks darüber (Tempo, 2026-12-22).
   final istUebung = uebung != uebungBedeutung;
   final decks = istUebung ? _uebungenDecks(alleDecks) : alleDecks;

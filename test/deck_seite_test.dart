@@ -108,10 +108,10 @@ void main() {
     test('Übungen eines Übungs-Decks (Wort-Übungen und feste Übungen)',
         () async {
       const std = StandardDecks([
-        StandardDeck('std:uebungen:a1:l1', 'Lektion 1', virtuell: true),
+        StandardDeck('std:uebungen:a1:x:l1', 'Lektion 1', virtuell: true),
       ], {
-        'std:uebungen:a1:l1': ['nomen_tisch'],
-        'std:uebungen:grammatik:b1:nebensatz': [
+        'std:uebungen:a1:x:l1': ['nomen_tisch'],
+        'std:uebungen:b1:grammatik:nebensatz': [
           'nebensatz/ex-1',
           'nebensatz/ex-2',
         ],
@@ -132,13 +132,13 @@ void main() {
       ]);
       addTearDown(c.dispose);
       final wort =
-          await c.read(deckUebungenProvider('std:uebungen:a1:l1').future);
+          await c.read(deckUebungenProvider('std:uebungen:a1:x:l1').future);
       expect(wort, [
         for (final e in katalog.eintraege)
           if (e.wortId == 'nomen_tisch') e,
       ]);
       final gr = await c.read(
-          deckUebungenProvider('std:uebungen:grammatik:b1:nebensatz').future);
+          deckUebungenProvider('std:uebungen:b1:grammatik:nebensatz').future);
       expect([for (final e in gr) e.fest], ['nebensatz/ex-1', 'nebensatz/ex-2']);
       // Andere Decks: keine Übungen auf ihrer Seite.
       expect(await c.read(deckUebungenProvider('std:niveau:a1:l1').future),

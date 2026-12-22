@@ -124,7 +124,7 @@
 11. `lib/features/<دک>/` فقط اگر داده/گرامر خودش را دارد؛ **صفحه‌ی فهرست جدا ساخته نمی‌شود**: فهرست = Wortschatz با فیلتر دک (`_deckListe('<id>')` در `app_router.dart`، نگهبان `test/deck_liste_test.dart`)؛ گرامر، تمرین و آزمون در صفحه‌ی ورودی دک.
 12. گرامر `assets/data/<دک>_grammar.json`: بخش‌ها با سطح، **دو آموزش ویژه با آزمون**، `displayed_in`، `uebungen_lektionen`؛ `GrammarTopicMeta` در `grammar_topic.dart`؛ ردیف در `grammatik_katalog.json` (route؛ lektion اگر درس اصلی دارد).
 13. مسیر در `app_routes.dart` + `app_router.dart` (صفحه + `/grammar`)، پرچم `deck.<دک>` در `feature_flags.dart`، یک ردیف در `auswendiglernen/data/auswendig_decks.dart` (⇒ کاشی و صفحه‌ی ورودی با چهار دکمه خودکار؛ نگهبان `test/auswendig_decks_test.dart`) + `deck_<x>` / `deck_<x>_sub` در l10n.
-14. Prüfungen: ردیف در `pruefungen_home_screen.dart`؛ Prüfungen::Übungen و لایتنر «Übungen › سطح › درس» خودکار از کتاب.
+14. Prüfungen: ردیف در `pruefungen_home_screen.dart`؛ Prüfungen::Übungen و لایتنر «Übungen › سطح › دک › درس» خودکار از کتاب (قاعده‌ی ثابت: اول سطح — REGELN ۳).
 15. جست‌وجو: `SuchBereich` در `such_index.dart` + آیکون در `search_results_screen.dart` + گروه در `search_controller.dart`.
 16. `tool/auswendig_wache.dart`: فایل گرامر دک + `dart run tool/auswendig_wache.dart --erweitern`.
 

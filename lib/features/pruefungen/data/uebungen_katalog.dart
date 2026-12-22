@@ -5,13 +5,16 @@
 //          · Prüfungen::Übungen (Liste + Filter Niveau / Lektion / Thema /
 //            Übungsart), der Hauptort;
 //          · Auswendiglernen und Grammatik (nur Links dorthin, mit Thema);
-//          · den Leitner (Decks «Übungen › Niveau › Lektion» und die
+//          · den Leitner (Decks «Übungen › Niveau › Deck › Lektion» und die
 //            Reihenfolge der Übungen in einer Sitzung — [UebungenKatalog.rang]).
 //          Eine Übung = (Karte, Übungsart). Niveau = Niveau der Karte
 //          (Lukas: «سطح تمرین از سطح همون کلمه میاد»); Lektion = dieselbe
-//          Lektion zu 20 Wörtern wie im Leitner-Deck «Übungen › Niveau»
-//          (standard_decks.dart) — der Katalog liest sie DORT ab, damit die
-//          Einteilung an beiden Orten nie auseinanderläuft.
+//          Lektion zu 20 Wörtern wie im Leitner-Deck «Übungen › Niveau ›
+//          Deck» (standard_decks.dart, Lukas 2026-12-22) — der Katalog liest
+//          sie DORT ab, damit die Einteilung an beiden Orten nie
+//          auseinanderläuft. Liegt eine Karte in zwei Decks, steht sie in
+//          der Sammlung einmal, beim ersten Deck; mit dem Themen-Filter gilt
+//          die Lektion DIESES Decks ([UebungenKatalog.ort]).
 //          Thema = Buch-Deck (Auswendiglernen) der Karte, z. B. konnektoren.
 //
 //          Stufe 2 «alte Übungen ordnen» (2026-12-17): auch die FESTEN
@@ -43,7 +46,8 @@ typedef UebungEintrag = ({
   /// a1 … c2
   String niveau,
 
-  /// ab 1, innerhalb des Niveaus; 0 = feste Übung (keine Wort-Lektion)
+  /// ab 1, innerhalb von Niveau und Deck (erstes Deck der Karte);
+  /// 0 = feste Übung (keine Wort-Lektion)
   int lektion,
 
   /// Feste Übung: «<quelle>/<id>» (GrammatikUebung.schluessel), sonst ''.
@@ -75,13 +79,13 @@ extension UebungEintragX on UebungEintrag {
 enum UebungenBereich { niveau, lektion, thema, grammatik, art }
 
 final _lektionId = RegExp(
-    '^$standardDeckPraefix$standardUebungenSchluessel:([a-c][12]):l(\\d+)\$');
+    '^$standardDeckPraefix$standardUebungenSchluessel:([a-c][12]):([^:]+):l(\\d+)\$');
 
 /// Die Sammlung in fester Reihenfolge: Niveau (A1 … C2), Lektion, Wort in der
 /// Lektion, Übungsart (Reihenfolge von [uebungenNeu]).
 class UebungenKatalog {
   UebungenKatalog._(this.eintraege, this.themenJeWort, this._rangJeWort,
-      [this._rangJeUebung = const {}]);
+      [this._rangJeUebung = const {}, this._orte = const {}]);
 
   static final leer = UebungenKatalog._(const [], const {}, const {});
 
@@ -95,6 +99,29 @@ class UebungenKatalog {
   /// `wortId|übung` → Platz (Übungen mit Mindestniveau, z. B. Konjunktiv
   /// II ⇒ B2, stehen bei ihrem Niveau, nicht beim Wort — [uebungNiveau]).
   final Map<String, int> _rangJeUebung;
+
+  /// `wortId|niveau` → Deck → (Lektion, Platz im Deck).
+  final Map<String, Map<String, ({int lektion, int platz})>> _orte;
+
+  /// Decks (Ordner im Leitner) einer Wort-Übung mit Lektion und Platz.
+  Map<String, ({int lektion, int platz})> orte(UebungEintrag e) =>
+      _orte['${e.wortId}|${e.niveau}'] ?? const {};
+
+  /// Wo [e] steht: im ersten Deck aus [themen], sonst im ersten Deck der
+  /// Karte. null = feste Übung.
+  ({String deck, int lektion, int platz})? ort(UebungEintrag e,
+      [Set<String> themen = const {}]) {
+    final o = orte(e);
+    if (o.isEmpty) return null;
+    final d = o.keys.firstWhere(themen.contains, orElse: () => o.keys.first);
+    return (deck: d, lektion: o[d]!.lektion, platz: o[d]!.platz);
+  }
+
+  /// Lektionen von [e] in den gewählten Decks (leer = in allen).
+  Set<int> lektionenVon(UebungEintrag e, [Set<String> themen = const {}]) => {
+        for (final o in orte(e).entries)
+          if (themen.isEmpty || themen.contains(o.key)) o.value.lektion,
+      };
 
   /// Platz EINER Übung in der festen Reihenfolge (für den Leitner).
   int rangUebung(String wortId, String uebung) =>
@@ -149,12 +176,16 @@ class UebungenKatalog {
     ];
   }
 
-  /// Höchste Lektionsnummer (in den gewählten Niveaus; leer = alle).
-  int lektionenMax([Set<String> niveaus = const {}]) {
+  /// Höchste Lektionsnummer (in den gewählten Niveaus und Decks; leer =
+  /// alle).
+  int lektionenMax(
+      [Set<String> niveaus = const {}, Set<String> themen = const {}]) {
     var m = 0;
     for (final e in eintraege) {
       if (niveaus.isNotEmpty && !niveaus.contains(e.niveau)) continue;
-      if (e.lektion > m) m = e.lektion;
+      for (final l in lektionenVon(e, themen)) {
+        if (l > m) m = l;
+      }
     }
     return m;
   }
@@ -178,20 +209,35 @@ UebungenKatalog uebungenKatalogBerechnen({
   final niveauOrdnung = {
     for (final (i, n) in ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'].indexed) n: i,
   };
-  final lektionen = <({String niveau, int nummer, List<String> woerter})>[];
+  final lektionen =
+      <({String niveau, String deck, int nummer, List<String> woerter})>[];
+  final deckOrdnung = <String, int>{};
+  final orte = <String, Map<String, ({int lektion, int platz})>>{};
   for (final d in std.decks) {
     final m = _lektionId.firstMatch(d.id);
     if (m == null) continue;
-    lektionen.add((
+    final l = (
       niveau: m.group(1)!,
-      nummer: int.parse(m.group(2)!),
-      woerter: std.woerter[d.id] ?? const [],
-    ));
+      deck: m.group(2)!,
+      nummer: int.parse(m.group(3)!),
+      woerter: std.woerter[d.id] ?? const <String>[],
+    );
+    lektionen.add(l);
+    deckOrdnung.putIfAbsent('${l.niveau}|${l.deck}', () => deckOrdnung.length);
   }
   lektionen.sort((a, b) {
     final n = niveauOrdnung[a.niveau]!.compareTo(niveauOrdnung[b.niveau]!);
-    return n != 0 ? n : a.nummer.compareTo(b.nummer);
+    if (n != 0) return n;
+    final d = deckOrdnung['${a.niveau}|${a.deck}']!
+        .compareTo(deckOrdnung['${b.niveau}|${b.deck}']!);
+    return d != 0 ? d : a.nummer.compareTo(b.nummer);
   });
+  for (final l in lektionen) {
+    for (final (i, w) in l.woerter.indexed) {
+      (orte['$w|${l.niveau}'] ??= {})[l.deck] =
+          (lektion: l.nummer, platz: l.nummer * 1000 + i);
+    }
+  }
   // Ein Wort kann in Lektionen zweier Niveaus liegen: in seinem eigenen und
   // in dem einer Übung mit Mindestniveau (uebungMindestNiveau — Lukas
   // 2026-12-21). Jede Übung steht nur beim Niveau, das [uebungNiveau] sagt.
@@ -263,7 +309,7 @@ UebungenKatalog uebungenKatalogBerechnen({
       if (rang.containsKey(w)) (themen[w] ??= {}).add(b.id);
     }
   }
-  return UebungenKatalog._(eintraege, themen, rang, rangUebung);
+  return UebungenKatalog._(eintraege, themen, rang, rangUebung, orte);
 }
 
 /// Gewählte Filter von Prüfungen::Übungen. Innerhalb eines Bereichs ODER,
@@ -335,7 +381,7 @@ class UebungenFilter {
     }
     if (ohne != UebungenBereich.lektion &&
         lektionen.isNotEmpty &&
-        !lektionen.contains('${e.lektion}')) {
+        !k.lektionenVon(e, themen).any((l) => lektionen.contains('$l'))) {
       return false;
     }
     if (ohne != UebungenBereich.art &&
@@ -362,10 +408,13 @@ class UebungenFilter {
 
 /// Wert eines Eintrags in einem Bereich (Thema: alle Themen des Worts).
 Iterable<String> uebungWerte(
-        UebungEintrag e, UebungenKatalog k, UebungenBereich b) =>
+        UebungEintrag e, UebungenKatalog k, UebungenBereich b,
+        [Set<String> themen = const {}]) =>
     switch (b) {
       UebungenBereich.niveau => [e.niveau],
-      UebungenBereich.lektion => [if (e.lektion > 0) '${e.lektion}'],
+      UebungenBereich.lektion => [
+          for (final l in k.lektionenVon(e, themen)) '$l',
+        ],
       UebungenBereich.thema => e.istFest
           ? [if (!e.istGrammatik) e.gruppe]
           : k.themenJeWort[e.wortId] ?? const <String>{},
@@ -373,7 +422,8 @@ Iterable<String> uebungWerte(
       UebungenBereich.art => [e.uebung],
     };
 
-/// Die gefilterten Übungen, in fester Reihenfolge. [suche] (klein) prüft den
+/// Die gefilterten Übungen, in fester Reihenfolge — bei EINEM gewählten
+/// Thema in der Reihenfolge dieses Decks (Niveau, Lektion, Karte). [suche] (klein) prüft den
 /// Text der Zeile ([textVon]: Wort der Karte bzw. Titel der
 /// Grammatik-Lektion).
 List<UebungEintrag> uebungenFiltern(
@@ -381,14 +431,32 @@ List<UebungEintrag> uebungenFiltern(
   UebungenFilter f, {
   String suche = '',
   String Function(UebungEintrag e)? textVon,
-}) =>
-    [
-      for (final e in k.eintraege)
-        if (f.passt(e, k) &&
-            (suche.isEmpty ||
-                (textVon?.call(e) ?? '').toLowerCase().contains(suche)))
-          e,
-    ];
+}) {
+  final liste = [
+    for (final e in k.eintraege)
+      if (f.passt(e, k) &&
+          (suche.isEmpty ||
+              (textVon?.call(e) ?? '').toLowerCase().contains(suche)))
+        e,
+  ];
+  if (f.themen.length != 1) return liste;
+  const niveaus = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+  final mit = [
+    for (final (i, e) in liste.indexed)
+      (
+        n: niveaus.indexOf(e.niveau),
+        // Feste Übungen (Quiz) hinter den Wort-Übungen des Niveaus.
+        p: k.ort(e, f.themen)?.platz ?? 1 << 30,
+        i: i,
+        e: e,
+      ),
+  ]..sort((a, b) {
+      if (a.n != b.n) return a.n.compareTo(b.n);
+      if (a.p != b.p) return a.p.compareTo(b.p);
+      return a.i.compareTo(b.i);
+    });
+  return [for (final x in mit) x.e];
+}
 
 /// Zahl je Knopf: wie viele Übungen dieser Wert mit den übrigen Filtern
 /// (und der Suche) zeigen würde.
@@ -406,7 +474,7 @@ Map<String, int> uebungenAnzahlJeWert(
         !(textVon?.call(e) ?? '').toLowerCase().contains(suche)) {
       continue;
     }
-    for (final w in uebungWerte(e, k, b)) {
+    for (final w in uebungWerte(e, k, b, f.themen)) {
       z[w] = (z[w] ?? 0) + 1;
     }
   }

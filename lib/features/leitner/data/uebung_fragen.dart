@@ -376,8 +376,8 @@ const _niveauReihe = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 /// Ist [n] ein Niveau a1 … c2 (Groß/klein egal)?
 bool uebungNiveauBekannt(String n) => _niveauReihe.contains(n.toLowerCase());
 
-/// Niveau des Leitner-Decks «Übungen › Niveau (› Teil › Lektion)» — sonst
-/// null (`std:uebungen:b2:l3` ⇒ b2).
+/// Niveau des Leitner-Decks «Übungen › Niveau (› Deck › Lektion)» — sonst
+/// null (`std:uebungen:b2:konnektoren:l3` ⇒ b2).
 String? uebungenDeckNiveau(String deckId) =>
     RegExp(r'^std:uebungen:([abc][12])(:|$)').firstMatch(deckId)?.group(1);
 

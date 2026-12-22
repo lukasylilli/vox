@@ -996,6 +996,26 @@
 
 **✅ (د) کارت کلمه‌های بی‌کارت NVV (2026-12-22، Lukas: «همین الان بساز که این دک کامل تموم بشه همه چیزش»):** ۷۳ کلمه در `bestandteile` کارت نداشتند. **دور ۱ ✅: ۴۱ کلمه ⇒ ۹۲ کارت** (هر معنی یک کارت) + Schulden ⇐ `nomen_schuld_3` (کارت از قبل بود). هر عبارت به کارت همان معنی وصل است (`homograph` + `id_ref`). **دور ۲ ✅: ۲۰ کلمه ⇒ ۹۷ کارت** (Ausdruck، Bock، Druck، Frieden، Gericht، Gespräch، Glück، Kraft + ۱۲ فعل). **دور ۳ ✅: ۱۱ کلمه ⇒ ۲۹ کارت** (Acht، Flucht، Foto، Kosten، Lachen، das Laufende، Lösung، Pause، Rücksicht، das Tragen، Überstunde) + Druck `_4` «چاپ» و `_5` «پارچه‌ی چاپی». کنترل با متن Duden ✅: Plan، das Gefallen، das Kredit، das Wehr، Ausdruck «Druckversion». فقط از روی عنوان مدخل در Duden: Kater (گربه)، Gericht (غذا)، der Foto (دوربین). **🏁 هر ۷۱۸ جزء همه‌ی ۳۴۴ عبارت حالا کارت دارد و به معنی درست وصل است (بررسی خودکار).**
 
+### 🗂️ پوشه‌بندی تمرین‌ها در لایتنر — قاعده‌ی ثابت (Lukas، 2026-12-22) — ✅ ساخته شد
+
+**متن پیام Lukas (عیناً، حذف نشود):**
+
+> حواست باشه تمرین هایی که وارد لایتنر میشن، حتما اولویت دسته بندی، اول سطح بندی A1 تا C2 باشه.
+> یعنی اگ الان یک دک کامل رو جدیدا وارد Auswendiglernen کردیم، کل این دک وارد یکی از پوشه های A1 تا C2 میشه، کلا همین شش تا پوشه مادر داخل Auswendiglernen/übungen هستند و تمام دک های تو یکی از همین سطح ها جا میگیرند
+> مثلا اگ دک dativ und Akkusativ برای سطح A2 هست، پس اینجوری پوشه بندی میشه: Auswendiglernen/übungen/A2/Dativ und Akkusativ Verben
+> حالا اگ داخل یک دک (مثلا Dativ und Akkusativ Verben )چندین سطح بود چی؟ مثلا بعضی از تمرین ها A1 بعضی ها A2 بعضی ها B1
+> اینجا، در صورت امکان، خود دک رو چند پوشه میکنیم یعنی:
+> Auswendiglernen/übungen/A2/Dativ und Akkusativ Verben A2
+> Auswendiglernen/übungen/A1/Dativ und Akkusativ Verben A1
+> Auswendiglernen/übungen/B1/Dativ und Akkusativ Verben B1
+> اینجوری تمرین های هر سطح جداگانه میان.
+
+**ساختار (خودکار برای هر دک آینده؛ از کتاب دک در `buecher.json`):** `Übungen › A1…C2 › <دک> A2 › Lektion n` (۲۰ کلمه). زیر Übungen **فقط** شش سطح. دک چندسطحی ⇒ در هر سطح یک پوشه با سطح در اسم؛ دک تک‌سطحی ⇒ اسم بدون سطح (ÖSD B2 Redemittel). تمرین‌های ثابت همان دک: `Quiz · Lektion n` داخل پوشه‌ی دک. گرامر: `Übungen › B1 › Grammatik B1 › Nebensätze`. کارت‌های بی‌دک (فعل‌های جداشدنی آرشیو): `Weitere Wörter A1`. کارتی که در دو دک است در هر دو پوشه دیده می‌شود (یک پیشرفت).
+- این قاعده جای «Übungen › سطح › درس»، «Übungen › Grammatik › سطح» و «Übungen › دک › سطح» (2026-12-17) را گرفت.
+- کد: `_uebungenOrdner` در `standard_decks.dart`؛ درس‌ها و سرخط‌های Prüfungen::Übungen از همان‌جا (`uebungen_katalog.dart`: `ort`، `lektionenVon`).
+- **پیشرفت کاربر:** به کارت و تمرین وصل است و دست نخورد. تنظیم پوشه‌های قدیمی (مرور/دفترچه، سقف روزانه) خودکار به پوشه‌ی تازه می‌رود: `uebungen_umzug.dart`، `uebungenDecksUmziehen`.
+- نگهبان: `test/uebungen_katalog_test.dart`.
+
 ### ۴ش — دک ÖSD B2 Redemittel: کارت‌ها و نوع‌های تمرین (Lukas، 2026-12-22) — ✅ کارت‌ها، تمرین‌ها و گرامر (دک کامل)
 
 **متن پیام Lukas (عیناً، حذف نشود):**
@@ -1087,8 +1107,8 @@
 - `assets/data/redemittel_oesd_b2_grammar.json`: ۳۶ بخش (ساختار آزمون · ۷ توصیه · چک‌لیست · همه‌ی گروه‌های ردمیتل با نکته‌ی گرامری · کتبی ۱ و ۲ A/B · شفاهی ۱–۳ · Kasus، Konjunktiv II، Textaufbau · برنامه · درباره‌ی جزوه) + ۷ نمونه‌متن کامل + دو آموزش ویژه با آزمون. ۱۴۰ ردمیتل از جزوه (`quelle: skript`)، ۶۱ مثال تازه (`ergaenzt`).
 - **اصلاح‌شده (شکل قبلی در `original`):** darauthin ⇒ daraufhin · «Durch ihre Anzeige» ⇒ Ihre · «ihrer Reise» ⇒ Ihrer · «Treiben sie» ⇒ Sie · «bitte, mir zurückzuerstatten» ⇒ «bitten, mir den Betrag …» · «Ich Sehe Kritisch» ⇒ «Ich sehe das kritisch» · glucklich/oberarbeitet · «ähnlich … um als» ⇒ «ähnlich … um **wie**» · «appellieren, dass» ⇒ «an … appellieren, … zu» · «Grund dafür, ist» · ترجمه‌های نادقیق فارسی.
 - منبع اطلاعات آزمون: osd.at (Durchführungsbestimmungen 10/2023، Modellsatz و Auswertungsbögen 2026)، دیده‌شده 2026-12-22. اگر ÖSD آزمون را عوض کرد، بخش `pruefung_ueberblick` و `sprechen_ueberblick` تازه شود.
-- دو لینک جزوه (Grammatik aktiv، ÖSD Übungstests در کانال bucherlukas) عمداً در اپ نیامد: فقط نام کتاب‌ها. ⛔ تصمیم Lukas.
-- **⛔ تصمیم Lukas:** خود کارت ردمیتل ۸۰ هنوز «ähnlich / ganz anders um als» دارد (متن دک)؛ تمرین‌هایش درست‌اند (ähnlich … wie).
+- دو لینک جزوه (Grammatik aktiv، ÖSD Übungstests در کانال bucherlukas) در اپ نیست، فقط نام کتاب‌ها. **تصمیم Lukas (2026-12-22):** «نه لینک کتاب هارو نگذار، نمیخوام کپی رایت بخوره» — هیچ‌وقت لینک فایل کتاب در اپ نگذار.
+- **✅ کارت ردمیتل ۸۰ اصلاح شد (Lukas، 2026-12-22):** «… ähnlich um wie / ganz anders um als in Österreich.» id منتشرشده ماند (`vokabTextkorrekturen` در `vokab_schema.dart`)؛ متن قبلی در فیلد `alter_text` ردیف دک.
 
 **✅ (د) کارت کلمه‌های بی‌کارت (2026-12-22، Lukas: «کارت بقیه کلمه های باقی مانده را بساز تا جزوه pdf گرامر را بفرستم»):** ۶۸ کلمه ⇒ **۱۷۸ کارت تازه** (هر معنی و هر نوع کلمه یک کارت؛ جزئیات `docs/WORTRUNDEN.md`). `bestandteile` همه‌ی ۱۲۱ ردمیتل کامل شد، هر لینک به کارت **همان معنی** (مثلاً «Mängel» ⇒ `nomen_mangel_2`، «Vor kurzem» ⇒ `praeposition_vor_2`). بی‌لینک عمداً: «so meine Zweifel» (۱۳) و «auf mich» در «Es wirkt auf mich» (۱۰۵) — معنی هیچ کارتی دقیقاً این نیست. **⚠️ با Duden مقایسه نشده** (فقط دانش عمومی؛ وقتی فرصت شد کنترل شود): حرف‌های اضافه، auch، so، nicht، noch، sehr، vielleicht، überhaupt، ja، bitte، man، alles، derselbe، andere، oben/unten/vorne/hinten/links/rechts، davon، darauf، daraufhin، Tag، Mangel، Dame.
 

@@ -125,8 +125,18 @@ String vokabId(String wortart, String wort, {String? homograph}) {
         .replaceAll(RegExp(r'^_|_$'), '');
   }
   final h = homograph?.trim().toLowerCase() ?? '';
-  return h.isEmpty ? '${wortart}_$lemma' : '${wortart}_${lemma}_$h';
+  final id = h.isEmpty ? '${wortart}_$lemma' : '${wortart}_${lemma}_$h';
+  return vokabTextkorrekturen[id] ?? id;
 }
+
+/// Veröffentlichte Karten, deren TEXT später korrigiert wurde: id aus dem
+/// neuen Text ⇒ veröffentlichte id. Eine id bleibt für immer (REGELN 5.6),
+/// sonst ginge der Lernfortschritt verloren.
+const vokabTextkorrekturen = <String, String>{
+  // «ähnlich … um als» ⇒ «ähnlich um wie» (Lukas 2026-12-22)
+  'ausdruck_in_meiner_heimat_geht_man_mit_diesem_thema_aehnlich_um_wie_ganz_anders_um_als_in_oesterreich':
+      'ausdruck_in_meiner_heimat_geht_man_mit_diesem_thema_aehnlich_ganz_anders_um_als_in_oesterreich',
+};
 
 /// Eigenname (Prompt-Regel 18, Lukas 2026-09-24/2026-10-19): Städte,
 /// Länder, Regionen, Flüsse, Gebirge … bekommen eine KURZE Nomen-Karte —
