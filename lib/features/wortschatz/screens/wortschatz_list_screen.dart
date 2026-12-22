@@ -12,6 +12,9 @@
 //          Filter (فاز F.2, 2026-10-14): eigene Filterseite
 //          (wortschatz_filter_screen.dart), hier nur Knopf mit Zahl + Chips
 //          der aktiven Filter. Filtern/Ordnen: data/wortschatz_filter.dart.
+//          Auswendiglernen (feste Regel Lukas 2026-12-22): die Liste JEDES
+//          Decks ist genau diese Seite mit dem Filter des Decks ([buch]) und
+//          zeigt nie mehr als das — keine eigenen Etiketten, Köpfe, Knöpfe.
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -19,6 +22,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/constants/app_routes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/models/word_model.dart';
+import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/filter_chip_bar.dart';
 import '../../../core/widgets/vox_search_field.dart';
 import '../../../core/utils/formatters.dart';
@@ -32,11 +36,19 @@ import '../widgets/wortschatz_zeile.dart';
 import '../../../core/widgets/vox_button.dart';
 
 class WortschatzListScreen extends ConsumerStatefulWidget {
-  const WortschatzListScreen({super.key, this.initialQuery = ''});
+  const WortschatzListScreen(
+      {super.key, this.initialQuery = '', this.buch, this.titel});
 
   /// Vorbefüllte Suche (query param `suche`) — z. B. vom Wortnetz-Dialog
   /// der Wort-Seite («Suche in allen Wörtern»).
   final String initialQuery;
+
+  /// Fester Buch-Filter (id aus buecher.json) = Liste dieses Decks;
+  /// `null` = «Alle Wörter».
+  final String? buch;
+
+  /// Titel der Deck-Liste (Deckname); `null` = «Alle Wörter».
+  final String? titel;
 
   @override
   ConsumerState<WortschatzListScreen> createState() =>
@@ -68,9 +80,11 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
           WortschatzFilter filter, WortschatzZugehoerigkeit z) =>
       {
         for (final b in FilterBereich.values)
-          for (final w in filter.werte(b))
-            ?WortschatzFilterScreen.beschriftung(context, b, w, z):
-                '${b.name}:$w',
+          // Das Deck selbst steht im Titel und ist nicht abwählbar.
+          if (widget.buch == null || b != FilterBereich.buch)
+            for (final w in filter.werte(b))
+              ?WortschatzFilterScreen.beschriftung(context, b, w, z):
+                  '${b.name}:$w',
       };
 
   void _chipEntfernen(String kodiert) {
@@ -79,13 +93,13 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
         (x) => x.name == kodiert.substring(0, i),
         orElse: () => FilterBereich.niveau);
     ref
-        .read(wortschatzFilterProvider.notifier)
+        .read(wortschatzFilterFuer(widget.buch).notifier)
         .entfernen(b, kodiert.substring(i + 1));
   }
 
   void _filterOeffnen() {
-    final suche = _query.isEmpty ? '' : '?suche=${Uri.encodeComponent(_query)}';
-    context.push('${AppRoutes.wortschatzFilter}$suche');
+    context.push(AppRoutes.wortschatzFilterSeite(
+        suche: _query, buch: widget.buch));
   }
 
   // ─── build ────────────────────────────────────────────────────────────────
@@ -99,22 +113,26 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
     // «Form» in such_rang.dart (فاز F.1).
     final formAsync =
         _query.isEmpty ? null : ref.watch(vokabFormTrefferProvider(_query));
-    final basis = wortschatzBasisLesen(ref, _query);
+    final basis = wortschatzBasisLesen(ref, _query, buch: widget.buch);
     final z = basis?.zugehoerigkeit ?? WortschatzZugehoerigkeit.leer;
     // Ohne gelöschte Kategorien u. Ä. (wirken nicht, kein Chip).
-    final filter = ref.watch(wortschatzFilterProvider).bereinigt(z);
+    final filter = ref.watch(wortschatzFilterFuer(widget.buch)).bereinigt(z);
     final chips = _aktiveChips(filter, z);
+    final anzahlAktiv = filter.anzahlAktiv - (widget.buch == null ? 0 : 1);
     final cs = Theme.of(context).colorScheme;
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(AppL10n.t(context, 'all_words_title')),
+        title: widget.titel == null
+            ? Text(AppL10n.t(context, 'all_words_title'))
+            : DeutschText(widget.titel!, ganzeZeile: false),
         actions: [
-          VoxIconButton(
-            icon: Icons.add_rounded,
-            tooltip : AppL10n.t(context, 'add_word'),
-            onPressed: () => context.push(AppRoutes.wortschatzAddWord),
-          ),
+          if (widget.buch == null)
+            VoxIconButton(
+              icon: Icons.add_rounded,
+              tooltip : AppL10n.t(context, 'add_word'),
+              onPressed: () => context.push(AppRoutes.wortschatzAddWord),
+            ),
         ],
       ),
       body: Column(
@@ -135,13 +153,13 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
                 const SizedBox(width: 8),
                 Badge(
                   key: const ValueKey('filter_knopf'),
-                  isLabelVisible: !filter.istLeer,
-                  label: Text(Formatters.digits(filter.anzahlAktiv)),
+                  isLabelVisible: anzahlAktiv > 0,
+                  label: Text(Formatters.digits(anzahlAktiv)),
                   backgroundColor: cs.primary,
                   textColor: cs.onPrimary,
                   child: VoxIconButton(
                     icon     : Icons.tune_rounded,
-                    variant  : filter.istLeer
+                    variant  : anzahlAktiv <= 0
                         ? VoxIconVariant.outlined
                         : VoxIconVariant.filled,
                     tooltip  : AppL10n.t(context, 'filter_title'),
@@ -159,7 +177,7 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
               activeFilters: chips,
               onRemove     : _chipEntfernen,
               onClearAll   : () =>
-                  ref.read(wortschatzFilterProvider.notifier).allesLoeschen(),
+                  ref.read(wortschatzFilterFuer(widget.buch).notifier).allesLoeschen(),
             ),
           ],
 
@@ -184,6 +202,10 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
     if (wordsAsync.hasError) {
       return Center(child: Text('${wordsAsync.error}'));
     }
+    final buecher = ref.watch(voxBuecherProvider);
+    if (widget.buch != null && buecher.hasError) {
+      return Center(child: Text('${buecher.error}'));
+    }
     if (basis == null) {
       return const Center(child: CircularProgressIndicator());
     }
@@ -205,7 +227,7 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
       if (_query.isEmpty || !(sucheAsync?.hasValue ?? false)) {
         vorschlaege = const [];
       } else {
-        final ohneSuche = wortschatzBasisLesen(ref, '');
+        final ohneSuche = wortschatzBasisLesen(ref, '', buch: widget.buch);
         vorschlaege = ohneSuche == null
             ? const []
             : suchVorschlaege(_query, [

@@ -64,32 +64,29 @@ import '../../features/wortschatz/screens/type_words_screen.dart';
 import '../../features/wortschatz/screens/word_detail_screen.dart';
 import '../../features/wortschatz/screens/wortschatz_home_screen.dart';
 import '../../features/konnektoren/screens/konnektoren_grammar_screen.dart';
-import '../../features/konnektoren/screens/konnektoren_home_screen.dart';
-import '../../features/dativ_verben/screens/dativ_verben_list_screen.dart';
 import '../../features/dativ_verben/screens/dativ_grammar_screen.dart';
-import '../../features/nvv/screens/nvv_home_screen.dart';
-import '../../features/praepositionen/screens/praepositionen_home_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart';
-import '../../features/reflexiv_verben/screens/reflexiv_list_screen.dart';
 import '../../features/reflexiv_verben/screens/reflexiv_grammar_screen.dart';
-import '../../features/trennbar_verben/screens/trennbar_list_screen.dart';
 import '../../features/trennbar_verben/screens/trennbar_grammar_screen.dart';
-import '../../features/verb_praep/screens/verb_praep_list_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_grammar_screen.dart';
-import '../../features/unregelm_verben/screens/unregelm_list_screen.dart';
 import '../../features/unregelm_verben/screens/unregelm_grammar_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_list_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_detail_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_grammar_screen.dart';
 import '../../features/redemittel/screens/redemittel_exam_list_screen.dart';
-import '../../features/modalverben/screens/modalverben_list_screen.dart';
-import '../../features/positionsverben/screens/positionsverben_list_screen.dart';
 import '../../features/grammatik/screens/grammar_topic_screen.dart';
 import '../../features/vokabular/screens/wort_seite_screen.dart';
 import '../../features/redemittel/models/redemittel_item.dart';
 import '../../features/redemittel/controllers/redemittel_controller.dart';
 import '../constants/app_routes.dart';
 import '../services/feature_flags.dart';
+
+/// Liste eines Buch-Decks = Wortschatz mit dem Filter dieses Decks, nie mehr
+/// (feste Regel Lukas 2026-12-22).
+Widget _deckListe(String id) {
+  final deck = auswendigDeck(id)!;
+  return WortschatzListScreen(buch: deck.thema, titel: deck.titleDe);
+}
 
 final appRouter = GoRouter(
   initialLocation: AppRoutes.home,
@@ -114,6 +111,7 @@ final appRouter = GoRouter(
           path   : 'filter', // فاز F.2 — Filterseite von «Alle Wörter»
           builder: (ctx, state) => WortschatzFilterScreen(
             query: state.uri.queryParameters['suche'] ?? '',
+            buch : state.uri.queryParameters['buch'],
           ),
         ),
         GoRoute(
@@ -478,7 +476,7 @@ final appRouter = GoRouter(
     // ── Konnektoren ───────────────────────────────────────────
     GoRoute(
       path   : AppRoutes.konnektoren,
-      builder: (ctx, _) => const KonnektorenHomeScreen(),
+      builder: (ctx, _) => _deckListe('konnektoren'),
       routes : [
         GoRoute(
           path   : 'grammar',
@@ -493,7 +491,7 @@ final appRouter = GoRouter(
     // ── Dativ-Verben ──────────────────────────────────────────
     GoRoute(
       path   : AppRoutes.dativVerben,
-      builder: (ctx, _) => const DativVerbenListScreen(),
+      builder: (ctx, _) => _deckListe('dativ_verben'),
       routes : [
         GoRoute(
           path   : 'grammar',
@@ -505,7 +503,7 @@ final appRouter = GoRouter(
     // ── NVV (Nomen-Verb-Verbindungen) ────────────────────────
     GoRoute(
       path   : AppRoutes.nvv,
-      builder: (ctx, _) => const NvvHomeScreen(),
+      builder: (ctx, _) => _deckListe('nvv'),
       routes : [
         GoRoute(
           path   : 'grammar',
@@ -531,7 +529,7 @@ final appRouter = GoRouter(
     // ── Präpositionen ─────────────────────────────────────────
     GoRoute(
       path   : AppRoutes.praepositionen,
-      builder: (ctx, _) => const PraepositonenHomeScreen(),
+      builder: (ctx, _) => _deckListe('praepositionen'),
       routes : [
         GoRoute(
           path   : 'grammar',
@@ -545,7 +543,7 @@ final appRouter = GoRouter(
     // ── Reflexivverben ────────────────────────────────────────
     GoRoute(
       path   : AppRoutes.reflexiv,
-      builder: (ctx, _) => const ReflexivListScreen(),
+      builder: (ctx, _) => _deckListe('reflexiv_verben'),
       routes : [
         GoRoute(
           path   : 'grammar',
@@ -559,7 +557,7 @@ final appRouter = GoRouter(
     // ── Trennbare / Untrennbare Verben ────────────────────────
     GoRoute(
       path   : AppRoutes.trennbar,
-      builder: (ctx, _) => const TrennbarListScreen(),
+      builder: (ctx, _) => _deckListe('trennbar_verben'),
       routes : [
         GoRoute(
           path   : 'grammar',
@@ -573,7 +571,7 @@ final appRouter = GoRouter(
     // ── Verben mit Präpositionen ──────────────────────────────
     GoRoute(
       path   : AppRoutes.verbPraep,
-      builder: (ctx, _) => const VerbPraepListScreen(),
+      builder: (ctx, _) => _deckListe('verb_praep'),
       routes : [
         GoRoute(
           path   : 'grammar',
@@ -744,7 +742,7 @@ final appRouter = GoRouter(
     // ── Modalverben ───────────────────────────────────────────
     GoRoute(
       path   : AppRoutes.modalverben,
-      builder: (ctx, _) => const ModalverbenListScreen(),
+      builder: (ctx, _) => _deckListe('modalverben'),
       routes : [
         GoRoute(
           path   : 'grammar',
@@ -759,7 +757,7 @@ final appRouter = GoRouter(
     // ── Positionsverben (Deck ⑨, Lukas 2026-12-21) ────────────
     GoRoute(
       path   : AppRoutes.positionsverben,
-      builder: (ctx, _) => const PositionsverbenListScreen(),
+      builder: (ctx, _) => _deckListe('positionsverben'),
       routes : [
         GoRoute(
           path   : 'grammar',
@@ -772,7 +770,7 @@ final appRouter = GoRouter(
     // ── Unregelmäßige Verben ──────────────────────────────────
     GoRoute(
       path   : AppRoutes.unregelVerben,
-      builder: (ctx, _) => const UnregelmListScreen(),
+      builder: (ctx, _) => _deckListe('unregelm_verben'),
       routes : [
         GoRoute(
           path   : 'grammar',

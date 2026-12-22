@@ -28,10 +28,13 @@ import '../controllers/wortschatz_filter_controller.dart';
 import '../data/wortschatz_filter.dart';
 
 class WortschatzFilterScreen extends ConsumerWidget {
-  const WortschatzFilterScreen({super.key, this.query = ''});
+  const WortschatzFilterScreen({super.key, this.query = '', this.buch});
 
   /// Aktuelle Suche der Liste (klein, getrimmt; leer = keine).
   final String query;
+
+  /// Liste eines Decks (fester Buch-Filter) — dann ohne Drawer «Bücher».
+  final String? buch;
 
   /// Beschriftung eines Werts — auch für die Chips über der Liste.
   /// Bücher/Kategorien: Name aus [z]; unbekannt ⇒ null (kein Chip).
@@ -89,10 +92,10 @@ class WortschatzFilterScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final notifier = ref.read(wortschatzFilterProvider.notifier);
-    final basis = wortschatzBasisLesen(ref, query);
+    final notifier = ref.read(wortschatzFilterFuer(buch).notifier);
+    final basis = wortschatzBasisLesen(ref, query, buch: buch);
     final z = basis?.zugehoerigkeit ?? wortschatzZugehoerigkeitLesen(ref);
-    final filter = ref.watch(wortschatzFilterProvider).bereinigt(z);
+    final filter = ref.watch(wortschatzFilterFuer(buch)).bereinigt(z);
     final gesamt = basis == null ? null : wortschatzAnzahl(basis, filter);
 
     return Scaffold(
@@ -101,7 +104,8 @@ class WortschatzFilterScreen extends ConsumerWidget {
         padding: const EdgeInsets.fromLTRB(
             AppSizes.sm, AppSizes.sm, AppSizes.sm, AppSizes.lg),
         children: [
-          for (final b in FilterBereich.values) ...[
+          for (final b in FilterBereich.values)
+            if (buch == null || b != FilterBereich.buch) ...[
             FilterAccordion(
               key: ValueKey('filter_${b.name}'),
               label: titel(b),
@@ -147,7 +151,9 @@ class WortschatzFilterScreen extends ConsumerWidget {
                   key: const ValueKey('filter_alle_loeschen'),
                   label: AppL10n.t(context, 'filter_clear_all'),
                   expand: true,
-                  onPressed: filter.istLeer ? null : notifier.allesLoeschen,
+                  onPressed: filter.anzahlAktiv <= (buch == null ? 0 : 1)
+                      ? null
+                      : notifier.allesLoeschen,
                 ),
               ),
               const SizedBox(width: AppSizes.sm),

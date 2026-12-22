@@ -13,7 +13,8 @@
 //          werden die Daten EINMAL in setUpAll geladen und den Seiten als
 //          feste Werte übergeben.
 //
-//          Nicht hier: Lesen und Hören (brauchen die drift-Datenbank) und die
+//          Nicht hier: die Listen der Buch-Decks (= Wortschatz mit Filter,
+//          test/deck_liste_test.dart), Lesen und Hören (brauchen die drift-Datenbank) und die
 //          Quiz-/Detailseiten (brauchen einen ausgewählten Eintrag).
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
@@ -23,36 +24,27 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:vox/core/l10n/app_l10n.dart';
 import 'package:vox/features/dativ_verben/controllers/dativ_verben_controller.dart';
 import 'package:vox/features/dativ_verben/screens/dativ_grammar_screen.dart';
-import 'package:vox/features/dativ_verben/screens/dativ_verben_list_screen.dart';
 import 'package:vox/features/fragen/screens/fragen_screen.dart';
 import 'package:vox/features/konnektoren/controllers/konnektoren_controller.dart';
 import 'package:vox/features/konnektoren/screens/konnektoren_grammar_screen.dart';
-import 'package:vox/features/konnektoren/screens/konnektoren_home_screen.dart';
 import 'package:vox/features/modalverben/controllers/modalverben_controller.dart';
-import 'package:vox/features/modalverben/screens/modalverben_list_screen.dart';
 import 'package:vox/features/positionsverben/controllers/positionsverben_controller.dart';
-import 'package:vox/features/positionsverben/screens/positionsverben_list_screen.dart';
 import 'package:vox/features/grammatik/screens/grammar_topic_screen.dart';
 import 'package:vox/features/nvv/controllers/nvv_controller.dart';
-import 'package:vox/features/nvv/screens/nvv_home_screen.dart';
 import 'package:vox/features/redemittel/controllers/redemittel_controller.dart';
 import 'package:vox/features/redemittel/screens/redemittel_1010_grammar_screen.dart';
 import 'package:vox/features/redemittel/screens/redemittel_1010_list_screen.dart';
 import 'package:vox/features/reflexiv_verben/controllers/reflexiv_controller.dart';
 import 'package:vox/features/reflexiv_verben/screens/reflexiv_grammar_screen.dart';
-import 'package:vox/features/reflexiv_verben/screens/reflexiv_list_screen.dart';
 import 'package:vox/features/schreiben/screens/schreiben_home_screen.dart';
 import 'package:vox/features/sozialmedien/screens/sozialmedien_screen.dart';
 import 'package:vox/features/sprechen/screens/sprechen_home_screen.dart';
 import 'package:vox/features/trennbar_verben/controllers/trennbar_controller.dart';
 import 'package:vox/features/trennbar_verben/screens/trennbar_grammar_screen.dart';
-import 'package:vox/features/trennbar_verben/screens/trennbar_list_screen.dart';
 import 'package:vox/features/unregelm_verben/controllers/unregelm_controller.dart';
 import 'package:vox/features/unregelm_verben/screens/unregelm_grammar_screen.dart';
-import 'package:vox/features/unregelm_verben/screens/unregelm_list_screen.dart';
 import 'package:vox/features/verb_praep/controllers/verb_praep_controller.dart';
 import 'package:vox/features/verb_praep/screens/verb_praep_grammar_screen.dart';
-import 'package:vox/features/verb_praep/screens/verb_praep_list_screen.dart';
 import 'package:vox/features/vokabular/controllers/vokabular_controller.dart';
 
 /// Geladene Werte je Datenquelle (Name ⇒ Anzahl) und die festen Overrides.
@@ -136,24 +128,15 @@ void main() {
 
   group('Seiten — bauen sich ohne Ausnahme auf', () {
     final seiten = <String, Widget Function()>{
-      'Konnektoren': () => const KonnektorenHomeScreen(),
       'Konnektoren · Grammatik': () => const KonnektorenGrammarScreen(),
-      'Dativ-Verben': () => const DativVerbenListScreen(),
       'Dativ-Verben · Grammatik': () => const DativGrammarScreen(),
-      'NVV': () => const NvvHomeScreen(),
       'NVV · Grammatik': () => const GrammarTopicScreen(topicId: 'nvv'),
-      'Reflexive Verben': () => const ReflexivListScreen(),
       'Reflexive Verben · Grammatik': () => const ReflexivGrammarScreen(),
-      'Trennbare Verben': () => const TrennbarListScreen(),
       'Trennbare Verben · Grammatik': () => const TrennbarGrammarScreen(),
-      'Verb + Präposition': () => const VerbPraepListScreen(),
       'Verb + Präposition · Grammatik': () => const VerbPraepGrammarScreen(),
       'Redemittel 10×10': () => const Redemittel1010ListScreen(),
       'Redemittel 10×10 · Grammatik': () =>
           const Redemittel1010GrammarScreen(),
-      'Modalverben': () => const ModalverbenListScreen(),
-      'Positionsverben': () => const PositionsverbenListScreen(),
-      'Unregelmäßige Verben': () => const UnregelmListScreen(),
       'Unregelmäßige Verben · Grammatik': () => const UnregelmGrammarScreen(),
       'Sprechen': () => const SprechenHomeScreen(),
       'Schreiben': () => const SchreibenHomeScreen(),

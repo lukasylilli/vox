@@ -788,7 +788,7 @@ screens/schreiben_home_screen.dart [x]  — stub "به زودی"  ⏭️ اول�
 #### lib/features/konnektoren/ [x]
 ```
 screens/
-  konnektoren_home_screen.dart  [x]  — (2026-12-17، deck ⑧ (ج)) جست‌وجو + فیلتر (Niveau/Art/Semantik) +
+  ~~konnektoren_home_screen.dart~~ حذف شد (2026-12-22): فهرست دک = `wortschatz_list_screen.dart` با فیلتر دک
                                         `DeckKartenListe` مثل Wortschatz: کارت `karte` هر ردیف (یکتا) + کارت‌های جمله
                                         (deck «konnektoren»)، برچسب = نوع کانکتور؛ بالا: تمرین آزاد · گرامر ·
                                         آزمون درس‌ها (`buch:konnektoren`) — route: /konnektoren
@@ -827,7 +827,7 @@ models/
 #### lib/features/nvv/ [x]
 ```
 screens/
-  nvv_home_screen.dart           [x]  — فهرست مثل Wortschatz (DeckKartenListe، کارت‌های ausdruck + کارت‌های جمله‌ی deck «nvv») + جست‌وجو/فیلتر + 🏋 + گرامر + آزمون درس‌ها (2026-12-22)
+  ~~nvv_home_screen.dart~~ حذف شد (2026-12-22): فهرست دک = `wortschatz_list_screen.dart` با فیلتر دک
                                         SearchBar + FilterAccordion (Niveau، Thema، Grammatik) + FilterChipBar + ListView
                                         AppBar: grammar + quiz icon buttons (no FAB)
   ~~nvv_detail_screen.dart~~ حذف شد (2026-12-22): ردیف دک = کارت `ausdruck_*` (Prinzip 9)؛ /nvv/:id = redirect به /nvv
@@ -850,7 +850,7 @@ models/
 > Re-Audit = ۰ عضو بدون جمله. حالا Detail-Screen و Quiz برای همه‌ی ۳۸۳ عضو جمله دارند.
 ```
 screens/
-  praepositionen_home_screen.dart      [x]  — لیست clusters (Nomen · Verb · Adjektiv + Präp) · **R-2.1 (2026-09-22):** عنوان = `PraepCluster.vollform` (کلمه + حرف اضافه، `DeutschText`)، معنی زیرش؛ جست‌وجو روی lemma هم
+  ~~praepositionen_home_screen.dart~~ حذف شد (2026-12-22): فهرست دک = `wortschatz_list_screen.dart` با فیلتر دک
                                              SearchBar + FilterAccordion (Niveau، Wortart، Kasus) + FilterChipBar + ListView
                                              AppBar: grammar + quiz icon buttons (no FAB)
   ~~praep_cluster_detail_screen.dart~~ حذف شد (2026-12-06، Prinzip 9): فهرست deck = `auswendiglernen/widgets/deck_karten_liste.dart`، لمس ⇒ صفحه‌ی کامل کارت
@@ -868,7 +868,7 @@ models/
 #### lib/features/reflexiv_verben/ [x] ✅ (2026-07-03)
 ```
 screens/
-  reflexiv_list_screen.dart    [x]  — deck ④ (۴ه، 2026-12-08): SearchBar + FilterAccordion (Niveau، Typ، Thema)
+  ~~reflexiv_list_screen.dart~~ حذف شد (2026-12-22): فهرست دک = `wortschatz_list_screen.dart` با فیلتر دک
                                       + DeckKartenListe (ردیف‌ها مثل Wortschatz: کارت‌های جمله، مادر، کارت فعل،
                                       کارت‌های حرف اضافه — از `karten` هر ردیف)؛ AppBar: تمرین آزاد 🏋،
                                       گرامر، آزمون درس‌ها (`reflexivBuchDeck` = buch:reflexivverben)
@@ -893,7 +893,7 @@ models/
 #### lib/features/trennbar_verben/ [x] ✅ (2026-07-03)
 ```
 screens/
-  trennbar_list_screen.dart    [x]  — ۱۱۰ ردیف با SearchBar + FilterAccordion؛ از 2026-12-09 (deck ⑤، ۴و) = DeckKartenListe (جمله‌ها، کارت معنی، کارت حرف اضافه) + 🏋 تمرین آزاد + آزمون درس‌ها (`buch:trennbare_untrennbare_verben`) — route: /trennbar
+  ~~trennbar_list_screen.dart~~ حذف شد (2026-12-22): فهرست دک = `wortschatz_list_screen.dart` با فیلتر دک
   trennbar_grammar_screen.dart [x]  — گرامر — route: /trennbar/grammar
 controllers/ + models/               — controller، فیلتر، TrennbarVerb model (`karte`/`karten` هر ردیف)
 (2026-12-09: trennbar_detail_screen، trennbar_quiz_screen و prefix_type_badge حذف شدند — جست‌وجو ⇒ صفحه‌ی کارت، Quiz ⇒ آزمون درس‌ها)
@@ -902,7 +902,7 @@ controllers/ + models/               — controller، فیلتر، TrennbarVerb 
 #### lib/features/verb_praep/ [x] ✅ (2026-07-03)
 ```
 screens/
-  verb_praep_list_screen.dart    [x]  — ۷۲ فعل با حرف اضافه ثابت — route: /verb-praep
+  ~~verb_praep_list_screen.dart~~ حذف شد (2026-12-22): فهرست دک = `wortschatz_list_screen.dart` با فیلتر دک
   ~~verb_praep_detail_screen.dart~~ حذف شد (2026-12-06، Prinzip 9): فهرست = `DeckKartenListe` (مادر + کارت‌های حرف اضافه، مثل «همه‌ی کلمه‌ها»)
   ~~verb_praep_quiz_screen.dart~~ حذف شد (2026-12-17، ۲الف تمرین‌ها): هیچ مسیری به آن نبود
   verb_praep_grammar_screen.dart [x]  — گرامر — route: /verb-praep/grammar
@@ -932,7 +932,7 @@ screens/positionsverben_list_screen.dart   — فهرست مثل Wortschatz (Dec
 #### lib/features/unregelm_verben/ [x] ✅ (2026-07-03)
 ```
 screens/
-  unregelm_list_screen.dart    [x]  — ۱۷۰ فعل نامنظم (کارت‌های deck، برچسب گروه صدا از کارت، کارت «آموزش ویژه») — route: /unregelm-verben
+  ~~unregelm_list_screen.dart~~ حذف شد (2026-12-22): فهرست دک = `wortschatz_list_screen.dart` با فیلتر دک
   ~~unregelm_detail_screen.dart~~ / ~~unregelm_quiz_screen.dart~~ / ~~widgets/verb_class_badge.dart~~ حذف شد (2026-12-14، deck ⑥ (د)، Prinzip 9): جزئیات = کارت کلمه (جست‌وجو ⇒ `karte`)، Quiz = آزمون درس‌ها؛ تمرین‌ها در `leitner/data/unregelm_fragen.dart`
   unregelm_grammar_screen.dart [x]  — گرامر (بالا: دو «آموزش ویژه» + آزمون کوچک گروه صدا) — route: /unregelm-verben/grammar
   تمرین‌ها (2026-12-21، deck ⑥ «۴ف»): `leitner/data/unregelm_satz_fragen.dart` (دوازده نوع `unr2_*`) + شش نوع قدیمی `unregelm_fragen.dart`؛ جمله‌ها: `assets/data/unregelm_uebungen.json` (`[[H:…]]` فعل کمکی، `[[V:…]]` فعل صرف‌شده، `[[P:…]]` Partizip II، `[[I:…]]` مصدر، `[[T:…]]` تکه‌ی جداشده؛ ۸ جمله برای هر فعل: Kern در پنج زمان + جمله‌ی فرعی + Konjunktiv II + Konjunktiv I؛ فقط هنگام ساخت فهرست کلمه‌ها خوانده می‌شود ⇒ فیلد `ur` همراه جدول‌های صرف کارت)؛ **حداقل سطح نوع تمرین** (`uebungMindestNiveau` در `uebung_fragen.dart`: Konjunktiv II ⇒ B2، Konjunktiv I ⇒ C1) در `uebungen_katalog.dart`، `standard_decks.dart` (`uebungZusatzNiveaus`) و `leitner_controller.dart`؛ نگهبان `test/unregelm_satz_fragen_test.dart`
@@ -967,7 +967,7 @@ models/
 #### lib/features/modalverben/ [x] ✅ (2026-07-04)
 ```
 screens/
-  modalverben_list_screen.dart    [x]  — (2026-12-14، deck ⑦ (ج)) `DeckKartenListe` مثل Wortschatz:
+  ~~modalverben_list_screen.dart~~ حذف شد (2026-12-22): فهرست دک = `wortschatz_list_screen.dart` با فیلتر دک
                                          کارت `karte` هر ردیف + کارت‌های جمله (deck «modalverben»)؛
                                          بالا: تمرین آزاد · گرامر · آزمون درس‌ها (`buch:modalverben`)
                                          route: /modalverben ← Auswendiglernen deck

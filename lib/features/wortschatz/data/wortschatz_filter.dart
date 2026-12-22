@@ -401,16 +401,30 @@ List<SuchTreffer<Object>> wortschatzZeilen(
   Map<String, Map<String, dynamic>> karteNachId = const {},
 }) =>
     bedeutungenGruppieren(
-        _wortschatzZeilenRoh(basis, filter, formIds: formIds), karteNachId);
+        _wortschatzZeilenRoh(basis, filter, formIds: formIds), karteNachId,
+        nur: _nurAusBuch(filter, basis.zugehoerigkeit));
+
+/// Mit Buch-Filter kommen von einer Familie nur die Mutterkarte und die
+/// Karten des Buchs — nie mehr (Lukas 2026-12-06: «in jedem Deck nur
+/// Mutterkarte + die zum Deck gehörenden Karten»; bekräftigt 2026-12-22).
+bool Function(Map<String, dynamic>)? _nurAusBuch(
+    WortschatzFilter filter, WortschatzZugehoerigkeit z) {
+  final buecher = filter.bereinigt(z).buecher;
+  return buecher.isEmpty
+      ? null
+      : WortschatzFilter(buecher: buecher).kartenPruefer(z);
+}
 
 /// Vier Fälle (Entwurf Lukas 2026-11-15): erscheint die Übersicht «الف» ODER
 /// eine ihrer Bedeutungskarten, steht an dieser Stelle zuerst «الف», direkt
 /// darunter alle Bedeutungskarten «ب/ج …» in ihrer Reihenfolge — jede Karte
 /// nur einmal. [karteNachId] = alle Index-Einträge (leer ⇒ unverändert).
+/// [nur] schränkt die Bedeutungskarten ein (Buch-Filter).
 List<SuchTreffer<Object>> bedeutungenGruppieren(
   List<SuchTreffer<Object>> zeilen,
-  Map<String, Map<String, dynamic>> karteNachId,
-) {
+  Map<String, Map<String, dynamic>> karteNachId, {
+  bool Function(Map<String, dynamic>)? nur,
+}) {
   if (karteNachId.isEmpty) return zeilen;
   final gezeigt = <String>{};
   final aus = <SuchTreffer<Object>>[];
@@ -435,7 +449,9 @@ List<SuchTreffer<Object>> bedeutungenGruppieren(
       for (final gid in (uebersicht['bedeutungen_ids'] as List?) ?? const [])
         karteNachId[gid],
     ]) {
-      if (k == null || !gezeigt.add(k['id'] as String? ?? '')) continue;
+      if (k == null) continue;
+      if (nur != null && !identical(k, uebersicht) && !nur(k)) continue;
+      if (!gezeigt.add(k['id'] as String? ?? '')) continue;
       aus.add(SuchTreffer<Object>(wert: k, lemma: z.lemma, rang: z.rang));
     }
   }

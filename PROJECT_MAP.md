@@ -70,28 +70,28 @@
 | `lib/core/wort/` | 4 |
 | `lib/features/auswendiglernen/` | 9 |
 | `lib/features/categories/` | 4 |
-| `lib/features/dativ_verben/` | 9 |
+| `lib/features/dativ_verben/` | 6 |
 | `lib/features/fragen/` | 1 |
 | `lib/features/grammatik/` | 25 |
 | `lib/features/hoeren/` | 8 |
 | `lib/features/home/` | 4 |
-| `lib/features/konnektoren/` | 6 |
+| `lib/features/konnektoren/` | 5 |
 | `lib/features/leitner/` | 15 |
 | `lib/features/lesen/` | 6 |
-| `lib/features/modalverben/` | 4 |
+| `lib/features/modalverben/` | 2 |
 | `lib/features/more/` | 13 |
-| `lib/features/nvv/` | 6 |
-| `lib/features/praepositionen/` | 6 |
+| `lib/features/nvv/` | 2 |
+| `lib/features/praepositionen/` | 3 |
 | `lib/features/pruefungen/` | 7 |
 | `lib/features/redemittel/` | 7 |
-| `lib/features/reflexiv_verben/` | 7 |
+| `lib/features/reflexiv_verben/` | 3 |
 | `lib/features/schreiben/` | 1 |
 | `lib/features/selbstlernen/` | 11 |
 | `lib/features/sozialmedien/` | 1 |
 | `lib/features/sprechen/` | 1 |
-| `lib/features/trennbar_verben/` | 4 |
-| `lib/features/unregelm_verben/` | 7 |
-| `lib/features/verb_praep/` | 7 |
+| `lib/features/trennbar_verben/` | 3 |
+| `lib/features/unregelm_verben/` | 3 |
+| `lib/features/verb_praep/` | 4 |
 | `lib/features/vokabular/` | 14 |
 | `lib/features/wortschatz/` | 21 |
 
@@ -312,6 +312,8 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 | تمرین‌های NVV و Redemittel (به‌جای `nvv_quiz_screen.dart` و `redemittel_1010_quiz_screen.dart`، حذف 2026-12-17) | دکمه‌ی 🏋 دک | Prüfungen::Übungen (موضوع = دک) · لایتنر «Übungen › دک › سطح › درس» |
 | ~~`praepositionen_quiz_screen.dart`~~ (حذف 2026-12-17، کد مرده) | — | — |
 | تمرین‌های درس‌های گرامر (به‌جای `grammatik_uebung_screen.dart`، حذف 2026-12-17) | درس گرامر → «تمرین این درس» | Prüfungen::Übungen، فیلتر «گرامر» |
+
+**📋 فهرست دک‌ها:** **فهرست هر دک Auswendiglernen = خود صفحه‌ی Wortschatz با فیلتر همان دک، و هرگز چیز بیشتری نشان نمی‌دهد** (Lukas، 2026-12-06 و 2026-12-22: «همیشه این صفحه، همان Wortschatz ولی با فیلتر مربوطه هست، هیچ وقت چیز بیشتری نشان نمیدهد») ⇒ `wortschatz_list_screen.dart` با `buch` (فیلتر دک: `deckFilterProvider`، جدا از فیلتر «همه‌ی کلمه‌ها»).
 
 **🗂️ تمرین‌ها — یک مجموعه، چهار جا (Lukas، 2026-12-17؛ ساختار ✅ 2026-12-17: `pruefungen/data/uebungen_katalog.dart` منبع واحد، `uebungen_screen.dart`، لینک `uebungen_link.dart`، دک‌های `std:uebungen:*`):** همه‌ی تمرین‌ها یک جای اصلی دارند: صفحه‌ی **`Prüfungen::Übungen`** (ظاهر مثل Wortschatz: فهرست + فیلتر/مرتب‌سازی بر اساس سطح، درس، موضوع، نوع تمرین). سه جای دیگر صفحه‌ی تازه نمی‌سازند و فقط لینک می‌دهند: Grammatik (دکمه‌ی «تمرین» هر موضوع ⇒ `Prüfungen::Übungen::<موضوع>`، مثلاً Nebensatz) · Auswendiglernen (دکمه‌ی تمرین هر دک ⇒ `Prüfungen::Übungen::<دک>`، مثلاً Konnektoren) · Wortschatz::Leitner (همان تمرین‌ها با سطح/درس Prüfungen؛ قوانین مرور: تصمیم ۸ در `docs/zukunft/UEBUNGEN.md`). **در هیچ جای دیگر تمرین جداگانه ساخته یا نمایش داده نمی‌شود**؛ لایتنر فقط ترتیب را عوض می‌کند (سطح A1–C2، بعد درس): Deckهای آماده «Übungen › سطح › درس» (درس ۲۰ کلمه، دفترچه/مرور)، و **همین تقسیم در Prüfungen::Übungen فیلتر است**. شکل هر تمرین ثابت؛ جعبه فقط در لایتنر. تمرین‌های قدیمی که جداگانه یا جای اشتباه‌اند به همین ساختار منتقل می‌شوند. جزئیات: `docs/zukunft/UEBUNGEN.md` بخش «🗂️ قوانین Lukas (2026-12-17)».
 

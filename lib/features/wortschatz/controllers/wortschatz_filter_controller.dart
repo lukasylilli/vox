@@ -23,9 +23,21 @@ import 'word_controller.dart';
 const wortschatzFilterSchluessel = 'vox_wortschatz_filter_v1';
 
 class WortschatzFilterNotifier extends StateNotifier<WortschatzFilter> {
-  WortschatzFilterNotifier() : super(WortschatzFilter.leer) {
+  WortschatzFilterNotifier()
+      : festesBuch = null,
+        super(WortschatzFilter.leer) {
     _laden();
   }
+
+  /// Filter der Liste EINES Auswendiglernen-Decks (Lukas 2026-12-22: die
+  /// Deck-Liste ist immer Wortschatz mit dem Filter dieses Decks): das Buch
+  /// steht fest, «alle löschen» lässt es stehen. Nicht auf dem Gerät gemerkt
+  /// und getrennt vom Filter in «Alle Wörter».
+  WortschatzFilterNotifier.deck(String buch)
+      : festesBuch = buch,
+        super(WortschatzFilter(buecher: {buch}));
+
+  final String? festesBuch;
 
   /// Hat der Nutzer schon etwas geändert, bevor der gespeicherte Stand
   /// geladen war? Dann gewinnt seine Änderung.
@@ -46,6 +58,11 @@ class WortschatzFilterNotifier extends StateNotifier<WortschatzFilter> {
   }
 
   Future<void> _setzen(WortschatzFilter neu) async {
+    final buch = festesBuch;
+    if (buch != null) {
+      state = neu.mitBereich(FilterBereich.buch, {buch});
+      return;
+    }
     _geaendert = true;
     state = neu;
     final prefs = await SharedPreferences.getInstance();
@@ -69,6 +86,18 @@ class WortschatzFilterNotifier extends StateNotifier<WortschatzFilter> {
 final wortschatzFilterProvider =
     StateNotifierProvider<WortschatzFilterNotifier, WortschatzFilter>(
         (_) => WortschatzFilterNotifier());
+
+/// Filter je Deck-Liste (Schlüssel = Buch-id).
+final deckFilterProvider = StateNotifierProvider.family<
+    WortschatzFilterNotifier,
+    WortschatzFilter,
+    String>((_, buch) => WortschatzFilterNotifier.deck(buch));
+
+/// Der Filter für Liste und Filterseite: [buch] `null` = «Alle Wörter»,
+/// sonst die Liste dieses Decks.
+StateNotifierProvider<WortschatzFilterNotifier, WortschatzFilter>
+    wortschatzFilterFuer(String? buch) =>
+        buch == null ? wortschatzFilterProvider : deckFilterProvider(buch);
 
 // ─── Bücher und eigene Kategorien (فاز F.4) ──────────────────────────────────
 
@@ -140,12 +169,17 @@ WortschatzZugehoerigkeit wortschatzZugehoerigkeitLesen(WidgetRef ref) {
 }
 
 /// [WortschatzBasis] für Liste und Filterseite aus den Providern — `null`,
-/// solange die alten Wörter noch laden. Mit Suche kommen die Karten aus
+/// solange die alten Wörter (und bei einer Deck-Liste [buch] die Bücher)
+/// noch laden. Mit Suche kommen die Karten aus
 /// [vokabSucheProvider] (inkl. gebeugter Formen); bis der geladen ist, die
 /// einfachen Text-Treffer ([vokabKartePasst]).
-WortschatzBasis? wortschatzBasisLesen(WidgetRef ref, String query) {
+WortschatzBasis? wortschatzBasisLesen(WidgetRef ref, String query,
+    {String? buch}) {
   final woerter = ref.watch(allWordsProvider).valueOrNull;
   if (woerter == null) return null;
+  // Deck-Liste: erst wenn die Bücher da sind — sonst fiele der Buch-Filter
+  // weg ([WortschatzFilter.bereinigt]) und alle Wörter blitzten auf.
+  if (buch != null && !ref.watch(voxBuecherProvider).hasValue) return null;
   final karten = ref.watch(vokabIndexProvider).valueOrNull ??
       const <Map<String, dynamic>>[];
   final q = query.toLowerCase().trim();

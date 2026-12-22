@@ -109,3 +109,4 @@
 - `temp/nvv-karten` (2026-12-22 gemergt: Deck NVV — Ausdruck-Karten, Satzkarten, fünfzehn Übungsarten nvv2_*)
 - `temp/nvv-grammatik` (2026-12-22 gemergt: Deck NVV — Grammatik, zwei Spezial-Lektionen, Übungsknopf)
 - `temp/deck-startseite` (2026-12-22 gemergt: Startseite jedes Auswendiglernen-Decks)
+- `temp/deck-liste` (2026-12-22 gemergt: Deck-Liste = Wortschatz mit Deck-Filter)

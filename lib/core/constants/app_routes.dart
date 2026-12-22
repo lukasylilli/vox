@@ -9,6 +9,13 @@ class AppRoutes {
   static const wortschatz             = '/wortschatz';
   static const wortschatzList         = '/wortschatz/list';
   static const wortschatzFilter       = '/wortschatz/filter'; // فاز F.2
+  static String wortschatzFilterSeite({String suche = '', String? buch}) {
+    final q = [
+      if (suche.isNotEmpty) 'suche=${Uri.encodeComponent(suche)}',
+      if (buch != null) 'buch=${Uri.encodeQueryComponent(buch)}',
+    ];
+    return q.isEmpty ? wortschatzFilter : '$wortschatzFilter?${q.join('&')}';
+  }
   static const wortschatzBooks        = '/wortschatz/books';
   static const wortschatzBookWords    = '/wortschatz/books/:bookId';
   static const wortschatzLevel        = '/wortschatz/level';
