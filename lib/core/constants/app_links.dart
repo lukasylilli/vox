@@ -10,6 +10,8 @@ class AppLinks {
 
   /// Wörter anfragen («Wort hinzufügen», Lukas 2026-12-22): je Sprache der
   /// Oberfläche ein eigener Telegram-Link.
+  /// Persisch ABSICHTLICH der Kanal (Lukas): dort steht der Link zur Gruppe,
+  /// so lernen Nutzer auch die übrigen Kanäle kennen.
   static const _wortAnfragenFa = 'https://t.me/LukasAlmani';
   static const _wortAnfragenEn = 'https://t.me/+EjtzGELuSc4zNjlk';
   static String wortAnfragen(String sprache) =>
