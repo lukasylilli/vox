@@ -356,11 +356,21 @@ String? uebungenDeckNiveau(String deckId) =>
 /// alle Übungen stehen beim Niveau des Worts).
 Set<String> uebungZusatzNiveausVon(
     Map<String, dynamic> e, Map<String, Map<String, dynamic>> byId) {
-  final w = '${e['niveau'] ?? ''}'.toLowerCase();
+  final w = '${e['niveau'] ?? ''}';
+  return uebungZusatzNiveausAus(w, [
+    for (final u in uebungMindestNiveau.keys)
+      if (uebungPasst(u, e, byId)) u,
+  ]);
+}
+
+/// Dasselbe, wenn die Übungsarten [arten] der Karte schon bekannt sind
+/// (uebung_tabelle.dart).
+Set<String> uebungZusatzNiveausAus(String wortNiveau, Iterable<String> arten) {
+  final w = wortNiveau.toLowerCase();
   if (!_niveauReihe.contains(w)) return const {};
   return {
-    for (final u in uebungMindestNiveau.keys)
-      if (uebungNiveau(u, w) != w && uebungPasst(u, e, byId))
+    for (final u in arten)
+      if (uebungMindestNiveau.containsKey(u) && uebungNiveau(u, w) != w)
         uebungNiveau(u, w),
   };
 }

@@ -22,6 +22,7 @@ import '../../../core/leitner/uebung_limits.dart';
 import '../../../core/leitner/uebungen_gesamt.dart';
 import '../data/lektion_pruefung.dart';
 import '../data/uebung_fragen.dart';
+import '../data/uebung_tabelle.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../wortschatz/controllers/wortschatz_filter_controller.dart'
     show alleWortBuecherProvider, voxBuecherProvider;
@@ -173,9 +174,12 @@ final heuteMitUebungenProvider =
 final lektionenProvider =
     FutureProvider.family<List<List<String>>, String>((ref, buchDeckId) async {
   final r = await ref.watch(deckRechnerProvider.future);
-  final byId = await ref.watch(vokabIndexByIdProvider.future);
+  final tabelle = await ref.watch(uebungTabelleProvider.future);
+  // Aufdecken (selbst bewertet) ist keine Prüfungsfrage.
+  bool hat(String id) =>
+      tabelle[id]?.any((u) => !uebungenAufdecken.contains(u)) ?? false;
   return lektionenBilden(
-      [for (final id in r.alleWoerter(buchDeckId)) if (hatUebung(id, byId)) id]);
+      [for (final id in r.alleWoerter(buchDeckId)) if (hat(id)) id]);
 });
 
 /// Ist das Wort (Text-id) im Leitner?
@@ -274,11 +278,16 @@ final standardDeckIdsVonWortProvider =
 
 // ── Standard-Decks (X.4b, Entscheidung Nr. 16) ────────────────────────────────
 
+/// Karten-id ⇒ Übungsarten — beim Bauen berechnet (uebung_tabelle.dart).
+final uebungTabelleProvider = FutureProvider<UebungTabelle>((ref) async =>
+    uebungTabelleLesen(
+        await rootBundle.loadString(uebungTabelleDatei, cache: false)));
+
 /// Welche Standard-Decks es gibt und ihre Wörter — aus denselben Daten wie
 /// der Filter von «Alle Wörter» (leitner/data/standard_decks.dart).
 final standardDecksProvider = FutureProvider<StandardDecks>((ref) async {
   final karten = await ref.watch(vokabIndexProvider.future);
-  final byIdIndex = await ref.watch(vokabIndexByIdProvider.future);
+  final tabelle = await ref.watch(uebungTabelleProvider.future);
   final woerter = await ref.watch(allWordsProvider.future);
   final buecher = await ref.watch(voxBuecherProvider.future);
   final altBuecher = await ref.watch(allBooksProvider.future);
@@ -296,16 +305,14 @@ final standardDecksProvider = FutureProvider<StandardDecks>((ref) async {
     reihenfolge: reihenfolge,
     feste: [for (final f in feste.values) f.eingabe],
     // «Übungen › Niveau › Lektion» (Lukas 2026-12-17).
-    mitUebung: {
-      for (final k in karten)
-        if (hatIrgendeineUebung(k, byIdIndex)) k['id'] as String? ?? '',
-    },
+    mitUebung: tabelle.keys.toSet(),
     // Übungen mit Mindestniveau (Lukas 2026-12-21: Konjunktiv II ⇒ B2).
     uebungZusatzNiveaus: {
       for (final k in karten)
-        if (uebungZusatzNiveausVon(k, byIdIndex) case final n
-            when n.isNotEmpty)
-          k['id'] as String? ?? '': n,
+        if (tabelle[k['id']] case final arten?)
+          if (uebungZusatzNiveausAus('${k['niveau'] ?? ''}', arten)
+              case final n when n.isNotEmpty)
+            k['id'] as String: n,
     },
     karten: karten,
     altWoerter: [
@@ -370,60 +377,77 @@ final geloeschteStandardDecksProvider =
 final deckRechnerProvider = FutureProvider<DeckRechner>(
     (ref) => ref.watch(deckRechnerUebungProvider(uebungBedeutung).future));
 
+/// Die «Übungen»-Decks und alle Decks darüber.
+List<Deck> _uebungenDecks(List<Deck> alle) {
+  final nachId = {for (final d in alle) d.id: d};
+  final drin = <String>{};
+  for (final d in alle) {
+    if (!istUebungenDeck(d.id)) continue;
+    Deck? x = d;
+    while (x != null && drin.add(x.id)) {
+      x = nachId[x.elternId];
+    }
+  }
+  return [for (final d in alle) if (drin.contains(d.id)) d];
+}
+
 /// Dieselbe Rechnung für EINE Übung (X.5, Prinzip 6): eigener Fortschritt,
 /// und nur Karten, für die es eine Frage dieser Übung gibt (Prinzip 7).
 final deckRechnerUebungProvider =
     FutureProvider.family<DeckRechner, String>((ref, uebung) async {
-  final decks = await ref.watch(deckListeProvider.future);
+  final alleDecks = await ref.watch(deckListeProvider.future);
   final zuordnung = await ref.watch(deckZuordnungenProvider.future);
   final fortschritt =
       await ref.watch(leitnerFortschrittProvider(uebung).future);
-  final byId = uebung == uebungBedeutung || uebung == uebungFest
-      ? null
-      : await ref.watch(vokabIndexByIdProvider.future);
-  // Feste Übungen (Grammatik, frühere Deck-Quiz): die «Karten» sind ihre
-  // Schlüssel (Lukas 2026-12-17).
-  final fest = uebung == uebungFest
-      ? await ref.watch(festeUebungenProvider.future)
-      : null;
-  // Standard-Decks: Wörter aus den Daten, dazu was der Nutzer von Hand
-  // hineingelegt hat. Fehlen die Daten noch (lädt), zählen nur die Zeilen.
-  final std = decks.any((d) => istStandardDeck(d.id))
-      ? ref.watch(standardDecksProvider).valueOrNull
-      : null;
-  final woerter = <String, List<String>>{
-    for (final e in (std?.woerter ?? const <String, List<String>>{}).entries)
-      e.key: [...e.value],
-  };
-  for (final z in zuordnung) {
-    final l = woerter[z.deckId] ??= [];
-    if (!istStandardDeck(z.deckId) || !l.contains(z.wortId)) l.add(z.wortId);
-  }
   // Strikte Trennung (Lukas 2026-12-17, Antwort «ب»): «Übungen»-Decks üben
   // NUR Übungen, nie die Wortkarte; alle anderen Decks (Niveau, Bücher,
   // eigene …) üben NUR die Wortkarte, nie Übungen. Übungen kommen im
-  // Leitner also nur aus «Übungen › Niveau › Lektion».
-  for (final e in woerter.entries) {
-    if (istUebungenDeck(e.key) == (uebung == uebungBedeutung)) {
-      e.value.clear();
-    }
+  // Leitner also nur aus «Übungen › Niveau › Lektion» ⇒ für eine Übung
+  // zählen nur diese Decks und die Decks darüber (Tempo, 2026-12-22).
+  final istUebung = uebung != uebungBedeutung;
+  final decks = istUebung ? _uebungenDecks(alleDecks) : alleDecks;
+  // Feste Übungen (Grammatik, frühere Deck-Quiz): die «Karten» sind ihre
+  // Schlüssel (Lukas 2026-12-17); sonst sagt die Tabelle, welche Karte
+  // diese Übung hat (uebung_tabelle.dart).
+  final fest = uebung == uebungFest
+      ? await ref.watch(festeUebungenProvider.future)
+      : null;
+  final tabelle = istUebung && fest == null
+      ? await ref.watch(uebungTabelleProvider.future)
+      : null;
+  final byId = tabelle == null
+      ? null
+      : await ref.watch(vokabIndexByIdProvider.future);
+  bool passt(String deckId, String w) {
+    if (fest != null) return fest.containsKey(w);
+    if (tabelle == null || byId == null) return true;
+    if (!(tabelle[w]?.contains(uebung) ?? false)) return false;
+    // «Übungen › Niveau»: nur Übungen genau dieses Niveaus (Mindestniveau
+    // einer Übungsart, Lukas 2026-12-21 — wie Prüfungen::Übungen).
+    final n = uebungenDeckNiveau(deckId);
+    final wortNiveau = '${byId[w]?['niveau'] ?? ''}';
+    return n == null ||
+        uebungNiveau(uebung, wortNiveau) == n ||
+        !uebungNiveauBekannt(wortNiveau);
   }
-  if (byId != null) {
-    for (final MapEntry(:key, value: l) in woerter.entries) {
-      // «Übungen › Niveau»: nur Übungen genau dieses Niveaus (Mindestniveau
-      // einer Übungsart, Lukas 2026-12-21 — wie Prüfungen::Übungen).
-      final n = uebungenDeckNiveau(key);
-      l.retainWhere((w) =>
-          uebungPasst(uebung, byId[w], byId) &&
-          (n == null ||
-              uebungNiveau(uebung, '${byId[w]?['niveau'] ?? ''}') == n ||
-              !uebungNiveauBekannt('${byId[w]?['niveau'] ?? ''}')));
+
+  // Standard-Decks: Wörter aus den Daten, dazu was der Nutzer von Hand
+  // hineingelegt hat. Fehlen die Daten noch (lädt), zählen nur die Zeilen.
+  final std = alleDecks.any((d) => istStandardDeck(d.id))
+      ? ref.watch(standardDecksProvider).valueOrNull
+      : null;
+  final woerter = <String, List<String>>{
+    for (final MapEntry(:key, :value)
+        in (std?.woerter ?? const <String, List<String>>{}).entries)
+      if (istUebungenDeck(key) == istUebung)
+        key: [for (final w in value) if (passt(key, w)) w],
+  };
+  for (final z in zuordnung) {
+    if (istUebungenDeck(z.deckId) != istUebung || !passt(z.deckId, z.wortId)) {
+      continue;
     }
-  }
-  if (fest != null) {
-    for (final l in woerter.values) {
-      l.retainWhere(fest.containsKey);
-    }
+    final l = woerter[z.deckId] ??= [];
+    if (!istStandardDeck(z.deckId) || !l.contains(z.wortId)) l.add(z.wortId);
   }
   final modi = LeitnerDao.modi(decks);
   return DeckRechner(
@@ -469,19 +493,51 @@ final leitnerUebungSitzungProvider = FutureProvider.family<List<String>,
   return a.deckId == null ? r.sitzungAlle() : r.sitzung(a.deckId!);
 });
 
+/// Übungsarten, die in einem «Übungen»-Deck mit Wiederholung überhaupt
+/// vorkommen. Alle anderen können im Leitner nichts beitragen (weder heute
+/// Dranes noch schon Geübtes) — sie werden gar nicht erst gerechnet. Stehen
+/// alle «Übungen» auf Notizbuch (Standard), ist hier nichts.
+final _uebungenInWiederholungProvider = FutureProvider<Set<String>>((ref) async {
+  final modi = await ref.watch(deckModiProvider.future);
+  final ids = {
+    for (final e in modi.entries)
+      if (e.value == deckModusWiederholen && istUebungenDeck(e.key)) e.key,
+  };
+  if (ids.isEmpty) return const {};
+  final std = ref.watch(standardDecksProvider).valueOrNull;
+  final zuordnung = await ref.watch(deckZuordnungenProvider.future);
+  final tabelle = await ref.watch(uebungTabelleProvider.future);
+  final fest = await ref.watch(festeUebungenProvider.future);
+  final arten = <String>{};
+  void dazu(String w) {
+    arten.addAll(tabelle[w] ?? const []);
+    if (fest.containsKey(w)) arten.add(uebungFest);
+  }
+
+  for (final id in ids) {
+    (std?.woerter[id] ?? const <String>[]).forEach(dazu);
+  }
+  for (final z in zuordnung) {
+    if (ids.contains(z.deckId)) dazu(z.wortId);
+  }
+  return arten;
+});
+
 /// Heute zu übende Karten der Übungen (X.5) eines Decks oder aller — nach
 /// dem Limit JE ÜBUNG und dem GESAMTLIMIT aller Übungen des Mutter-Decks
 /// (Lukas 2026-12-10, core/leitner/uebungen_gesamt.dart; Standard 5 neue +
 /// 25 Wiederholungen). [uebung] = nur diese eine Übung; sonst alle.
 final uebungenGesamtSitzungProvider = FutureProvider.family<List<UebungKarte>,
     ({String? deckId, String? uebung})>((ref, a) async {
+  final liste = await ref.watch(deckListeProvider.future);
+  final arten = await ref.watch(_uebungenInWiederholungProvider.future);
+  if (arten.isEmpty) return const [];
   final rechner = <String, DeckRechner>{
     for (final u in uebungenNeu)
-      u: await ref.watch(deckRechnerUebungProvider(u).future),
+      if (arten.contains(u))
+        u: await ref.watch(deckRechnerUebungProvider(u).future),
   };
-  final decks = {
-    for (final d in await ref.watch(deckListeProvider.future)) d.id: d
-  };
+  final decks = {for (final d in liste) d.id: d};
   GesamtLimit limitVon(String mutter) {
     final l = uebungLimitsAusText(decks[mutter]?.uebungLimits)[uebungAlle];
     return (

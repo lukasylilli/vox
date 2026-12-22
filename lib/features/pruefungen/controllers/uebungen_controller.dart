@@ -9,7 +9,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../data/feste_uebungen.dart';
 import 'feste_uebungen_controller.dart';
 import '../../leitner/controllers/leitner_controller.dart'
-    show standardDecksProvider;
+    show standardDecksProvider, uebungTabelleProvider;
 import '../../leitner/data/standard_decks.dart' show istUebungenDeck;
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../wortschatz/controllers/wortschatz_filter_controller.dart'
@@ -27,6 +27,7 @@ final uebungenKatalogProvider = FutureProvider<UebungenKatalog>((ref) async {
   return uebungenKatalogBerechnen(
     std: std,
     byId: byId,
+    tabelle: await ref.watch(uebungTabelleProvider.future),
     buecher: [for (final b in buecher) (id: b.id, name: b.name, woerter: b.karten)],
     feste: [for (final f in feste.values) f.eingabe],
   );

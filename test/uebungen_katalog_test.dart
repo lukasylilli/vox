@@ -31,6 +31,7 @@ import 'package:vox/features/leitner/data/standard_decks.dart';
 import 'package:vox/features/leitner/data/wort_reihenfolge.dart';
 import 'package:vox/features/vokabular/data/vokab_index.dart';
 import 'package:vox/features/leitner/data/uebung_fragen.dart';
+import 'package:vox/features/leitner/data/uebung_tabelle.dart';
 import 'package:vox/features/pruefungen/data/feste_uebungen.dart';
 import 'package:vox/features/pruefungen/data/uebungen_katalog.dart';
 
@@ -337,6 +338,8 @@ void main() {
       databaseProvider.overrideWithValue(db),
       standardDecksProvider.overrideWith((ref) async => std),
       vokabIndexByIdProvider.overrideWith((ref) async => byId),
+      uebungTabelleProvider
+          .overrideWith((ref) async => uebungTabelleBerechnen(byId)),
     ]);
     addTearDown(c.dispose);
     await c.read(standardDecksEinrichtenProvider.future);

@@ -2,7 +2,8 @@
 // PHASE: فاز V, Schritt V.2 (2026-09-16)
 // PURPOSE: Baut den Wortindex assets/vocab_index/ (in Stücken je
 //          Anfangsbuchstabe, 2026-11-16) aus allen Karten in assets/vocab/.
-//          Dazu assets/vocab_formen/ (gebeugte Form → Karten, 2026-09-23).
+//          Dazu assets/vocab_formen/ (gebeugte Form → Karten, 2026-09-23)
+//          und assets/vocab_uebungen/ (Karte → Übungsarten, 2026-12-22).
 //
 //   dart run tool/vokab_index.dart
 //
@@ -15,6 +16,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:vox/features/leitner/data/uebung_tabelle.dart';
 import 'package:vox/features/vokabular/data/vokab_formen.dart';
 import 'package:vox/features/vokabular/data/vokab_index.dart';
 
@@ -121,6 +123,14 @@ void main() {
   }
   stdout.writeln('Wortindex: ${karten.length} Wörter, $zeichen Zeichen, '
       '${index.length - 1} Stücke → $vokabIndexOrdner/');
+
+  // Karte → Übungsarten (uebung_tabelle.dart) — aus genau dem Index, den
+  // die App liest.
+  final byId = {for (final k in vokabIndexLesen(index)) k['id'] as String: k};
+  final tabelle = uebungTabelleBerechnen(byId);
+  Directory(uebungTabelleOrdner).createSync(recursive: true);
+  File(uebungTabelleDatei).writeAsStringSync(uebungTabelleSchreiben(tabelle));
+  stdout.writeln('Übungstabelle: ${tabelle.length} Karten → $uebungTabelleDatei');
 
   // Gebeugte Formen → Karten (Wort-Popup: «aalartige» ⇒ «aalartig»).
   final ordnerFormen = Directory(vokabFormenOrdner);

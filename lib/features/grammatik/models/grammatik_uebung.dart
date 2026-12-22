@@ -27,7 +27,7 @@
 // beispiel_uebungen.dart und benutzen DIESES Modell ([ausBeispiel] = true),
 // mit drei zusätzlichen Arten (bedeutung · satzWahl · richtigFalsch), die es
 // in der Quelle nicht gibt.
-import 'package:flutter/foundation.dart';
+// Rein (ohne Flutter): tool/vokab_index.dart rechnet damit beim Bauen.
 
 /// Fester Samen für [Random] aus einem Text (FNV-1a, 31 Bit) — auf jeder
 /// Plattform und in jeder Version gleich (anders als `String.hashCode`).
@@ -79,7 +79,6 @@ UebungsArt? _artAus(String? s) {
 
 /// Ein Paar einer Zuordnungsübung. [rechtsFa]/[rechtsEn]: übersetzte
 /// Anzeige des rechten Werts (G7c: Satz ↔ Bedeutung); leer ⇒ [rechts] zeigen.
-@immutable
 class UebungsPaar {
   const UebungsPaar({
     required this.links,
@@ -91,7 +90,6 @@ class UebungsPaar {
   bool get rechtsUebersetzt => rechtsFa.isNotEmpty || rechtsEn.isNotEmpty;
 }
 
-@immutable
 class GrammatikUebung {
   const GrammatikUebung({
     required this.id,
@@ -372,7 +370,11 @@ class GrammatikUebung {
         .where((w) => w.isNotEmpty)
         .toList();
     final y = b.map((w) => w.toLowerCase()).toList();
-    return listEquals(x, y);
+    if (x.length != y.length) return false;
+    for (var i = 0; i < x.length; i++) {
+      if (x[i] != y[i]) return false;
+    }
+    return true;
   }
 
   /// Sind in [vorrat] (ohne Groß-/Kleinschreibung) alle [benoetigt] enthalten?

@@ -29,6 +29,7 @@
 // ⚠️ Reines Dart (kein Flutter) — test/uebungen_katalog_test.dart.
 import '../../leitner/data/standard_decks.dart';
 import '../../leitner/data/uebung_fragen.dart';
+import '../../leitner/data/uebung_tabelle.dart';
 import 'feste_uebungen.dart';
 
 /// Eine Übung der Sammlung.
@@ -163,11 +164,14 @@ class UebungenKatalog {
 /// dem Wortindex ([byId]), den Büchern ([buecher]; ids MIT Präfix `std:`
 /// entfernt: `konnektoren`) und den festen Übungen ([feste], in der
 /// Reihenfolge ihrer Quellen).
+/// [tabelle] = beim Bauen berechnete Übungsarten (uebung_tabelle.dart);
+/// ohne sie wird je Karte gerechnet (Tests, Werkzeuge).
 UebungenKatalog uebungenKatalogBerechnen({
   required StandardDecks std,
   required Map<String, Map<String, dynamic>> byId,
   Iterable<StandardBuch> buecher = const [],
   Iterable<FesteUebungEingabe> feste = const [],
+  UebungTabelle? tabelle,
 }) {
   final woerter = <UebungEintrag>[];
   final rang = <String, int>{};
@@ -198,22 +202,22 @@ UebungenKatalog uebungenKatalogBerechnen({
       if (e == null || !gesehenWort.add('$w|${l.niveau}')) continue;
       rang.putIfAbsent(w, () => rang.length);
       final wortNiveau = '${e['niveau'] ?? ''}'.toLowerCase();
-      for (final u in uebungenNeu) {
+      for (final u in tabelle == null
+          ? uebungArtenVon(e, byId)
+          : tabelle[w] ?? const <String>[]) {
         if (uebungNiveau(u, wortNiveau) != l.niveau &&
             niveauOrdnung.containsKey(wortNiveau)) {
           continue;
         }
-        if (uebungPasst(u, e, byId)) {
-          woerter.add((
-            wortId: w,
-            uebung: u,
-            niveau: l.niveau,
-            lektion: l.nummer,
-            fest: '',
-            gruppe: '',
-            unter: '',
-          ));
-        }
+        woerter.add((
+          wortId: w,
+          uebung: u,
+          niveau: l.niveau,
+          lektion: l.nummer,
+          fest: '',
+          gruppe: '',
+          unter: '',
+        ));
       }
     }
   }

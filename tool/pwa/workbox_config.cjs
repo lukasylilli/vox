@@ -49,6 +49,7 @@ const PFLICHT = [
   'assets/AssetManifest.bin.json',
   'assets/FontManifest.json',
   'assets/assets/vocab_index/stuecke.json',
+  'assets/assets/vocab_uebungen/arten.json',
 ];
 
 // Der Wortindex liegt in Stücken (lib/features/vokabular/data/vokab_index.dart):
