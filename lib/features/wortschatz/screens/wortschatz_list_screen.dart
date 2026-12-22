@@ -203,8 +203,9 @@ class _WortschatzListScreenState extends ConsumerState<WortschatzListScreen> {
       return Center(child: Text('${wordsAsync.error}'));
     }
     final buecher = ref.watch(voxBuecherProvider);
-    if (widget.buch != null && buecher.hasError) {
-      return Center(child: Text('${buecher.error}'));
+    final index = ref.watch(vokabIndexProvider);
+    if (widget.buch != null && (buecher.hasError || index.hasError)) {
+      return Center(child: Text('${buecher.error ?? index.error}'));
     }
     if (basis == null) {
       return const Center(child: CircularProgressIndicator());

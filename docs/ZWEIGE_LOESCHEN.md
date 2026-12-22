@@ -110,3 +110,4 @@
 - `temp/nvv-grammatik` (2026-12-22 gemergt: Deck NVV — Grammatik, zwei Spezial-Lektionen, Übungsknopf)
 - `temp/deck-startseite` (2026-12-22 gemergt: Startseite jedes Auswendiglernen-Decks)
 - `temp/deck-liste` (2026-12-22 gemergt: Deck-Liste = Wortschatz mit Deck-Filter)
+- `temp/deck-liste-laden` (2026-12-22 gemergt: Deck-Liste zeigt beim Laden die Ladeanzeige)

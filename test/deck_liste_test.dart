@@ -5,6 +5,7 @@
 //          Seite; ihre Zeilen = Zeilen von «Alle Wörter» mit Buch-Filter;
 //          von einer Familie nur Mutterkarte + Karten des Decks; der Filter
 //          des Decks und der von «Alle Wörter» berühren sich nicht.
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
@@ -177,6 +178,46 @@ void main() {
     await tester.pump(const Duration(milliseconds: 100));
     expect(_zeilen(tester), _erwartet);
 
+    await tester.pumpWidget(const SizedBox());
+    container.dispose();
+    await db.close();
+  });
+
+  testWidgets('solange der Wortindex lädt: Ladeanzeige, nie «nichts gefunden»',
+      (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final db = AppDatabase.forTesting(NativeDatabase.memory());
+    final index = Completer<List<Map<String, dynamic>>>();
+    final container = ProviderContainer(overrides: [
+      databaseProvider.overrideWithValue(db),
+      allWordsProvider.overrideWith((ref) => Stream.value(<Word>[])),
+      vokabIndexProvider.overrideWith((ref) => index.future),
+      ...wortschatzGruppenOverrides(buecher: const [_buch]),
+    ]);
+    await tester.pumpWidget(UncontrolledProviderScope(
+      container: container,
+      child: const MaterialApp(
+        locale: Locale('en'),
+        supportedLocales: [Locale('en'), Locale('fa')],
+        localizationsDelegates: [
+          GlobalMaterialLocalizations.delegate,
+          GlobalWidgetsLocalizations.delegate,
+          GlobalCupertinoLocalizations.delegate,
+        ],
+        home: WortschatzListScreen(buch: 'deck_x', titel: 'X'),
+      ),
+    ));
+    for (var i = 0; i < 5; i++) {
+      await tester.pump(const Duration(milliseconds: 50));
+    }
+    expect(find.byType(CircularProgressIndicator), findsOneWidget);
+    expect(find.textContaining('No results'), findsNothing);
+    index.complete(_index);
+    for (var i = 0; i < 10; i++) {
+      await tester.pump(const Duration(milliseconds: 50));
+    }
+    expect(find.byType(CircularProgressIndicator), findsNothing);
+    expect(find.byType(WortschatzZeile), findsWidgets);
     await tester.pumpWidget(const SizedBox());
     container.dispose();
     await db.close();

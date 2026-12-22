@@ -178,8 +178,13 @@ WortschatzBasis? wortschatzBasisLesen(WidgetRef ref, String query,
   final woerter = ref.watch(allWordsProvider).valueOrNull;
   if (woerter == null) return null;
   // Deck-Liste: erst wenn die Bücher da sind — sonst fiele der Buch-Filter
-  // weg ([WortschatzFilter.bereinigt]) und alle Wörter blitzten auf.
-  if (buch != null && !ref.watch(voxBuecherProvider).hasValue) return null;
+  // weg ([WortschatzFilter.bereinigt]) und alle Wörter blitzten auf — und
+  // erst mit dem Wortindex: sonst stünde beim Laden «nichts gefunden» da.
+  if (buch != null &&
+      (!ref.watch(voxBuecherProvider).hasValue ||
+          !ref.watch(vokabIndexProvider).hasValue)) {
+    return null;
+  }
   final karten = ref.watch(vokabIndexProvider).valueOrNull ??
       const <Map<String, dynamic>>[];
   final q = query.toLowerCase().trim();
