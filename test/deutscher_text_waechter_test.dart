@@ -91,8 +91,6 @@ const erlaubteAusnahmen = <String, String>{
   // der als Ganzes der Oberflächensprache folgen soll.
   'lib/features/categories/screens/category_detail_screen.dart':
       'AppL10n.tf-Meldung: deutsches Wort eingebettet in einen FA/EN-Satz',
-  'lib/features/wortschatz/screens/add_word_screen.dart':
-      'AppL10n.tf-Meldung (saved_quoted): deutsches Wort in einem FA/EN-Satz',
 };
 
 void main() {

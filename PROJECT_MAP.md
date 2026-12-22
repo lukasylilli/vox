@@ -61,7 +61,7 @@
 | `lib/core/l10n/` | 2 |
 | `lib/core/models/` | 2 |
 | `lib/core/network/` | 1 |
-| `lib/core/parsers/` | 5 |
+| `lib/core/parsers/` | 2 |
 | `lib/core/router/` | 1 |
 | `lib/core/services/` | 12 |
 | `lib/core/theme/` | 3 |

@@ -269,9 +269,9 @@ lesson_model.dart   [x]  — enum ExerciseType { lueckentext, wortstellung }
 ```
 word_parser.dart          [x]  — فرمت استاندارد: Nomen (article detect)، simple (فارسی)، typed
 connector_parser.dart     [x]  — marker "K" در field[1]، WordType.konnektor
-irregular_verb_parser.dart[x]  — marker "UV" در field[1]، min 6 fields، VerbConjugation
-nvv_parser.dart           [x]  — marker "NVV" در field[1]، level از field[3]
-parser_registry.dart      [x]  — ParserRegistry.parse(input) → WordModel?
+~~irregular_verb_parser.dart~~ حذف شد (2026-12-22): ورود دستی کلمه برداشته شد (X.7)
+~~nvv_parser.dart~~ حذف شد (2026-12-22): ورود دستی کلمه برداشته شد (X.7)
+~~parser_registry.dart~~ حذف شد (2026-12-22): ورود دستی کلمه برداشته شد (X.7)
                                  switch روی _extractMarker → UV/K/NVV/default
                                  formatHint(ParseFormat) → راهنمای فرمت
 ```
@@ -409,7 +409,7 @@ screens/
   type_words_screen.dart       [x]  — wordsByTypeProvider + _TypePickerBar (legacy، هنوز در router)
   word_detail_screen.dart      [x]  — ⭐ کلمه‌ی قبلی اپ با کارت پرامپتی ⇒ زیر بخش‌های قبلی کارت را **اضافه** نشان می‌دهد (`_KartenErweiterung` ← `WortKarteKopf`/`WortKarteAbschnitte`)؛ کارت صفحه‌ی خودش را هم دارد (اصل اول)؛ هیچ بخشی حذف نشد. — همه فیلدها conditional + BottomBar: (2026-09-22: دکمه‌ی «favorit» جدا وجود ندارد — دسته‌بندی/فهرست جایش است)
                                       LeitnerAddButton / دسته‌بندی / آزمون(placeholder)
-  add_word_screen.dart         [x]  — TextField → ParserRegistry.parse → _ParsePreview → save — 🃏 فاز X.7: جای خود را به «درخواست کلمه» (تلگرام) می‌دهد؛ کاربر دیگر کلمه وارد نمی‌کند
+  add_word_screen.dart         [x]  — «درخواست کلمه» (X.7، 2026-12-22): متن + دکمه‌ی تلگرام بر اساس زبان (`AppLinks.wortAnfragen`)
 controllers/
   altwort_karte_provider.dart  [x]  — altwortZuordnungProvider (فقط برای نمایش اضافه در word_detail_screen)
   word_controller.dart         [x]  — databaseProvider، wordDaoProvider

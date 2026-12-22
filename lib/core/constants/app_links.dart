@@ -8,6 +8,13 @@ class AppLinks {
   /// Bewusst KEIN Code-Merge zwischen VOX und Root-in (Entscheidung 2026-09-13).
   static const rootInUrl = 'https://lukasylilli.github.io/Root-in/';
 
+  /// Wörter anfragen («Wort hinzufügen», Lukas 2026-12-22): je Sprache der
+  /// Oberfläche ein eigener Telegram-Link.
+  static const _wortAnfragenFa = 'https://t.me/LukasAlmani';
+  static const _wortAnfragenEn = 'https://t.me/+EjtzGELuSc4zNjlk';
+  static String wortAnfragen(String sprache) =>
+      sprache == 'fa' ? _wortAnfragenFa : _wortAnfragenEn;
+
   /// VOX selbst — dorthin führen die Links in Bestätigungs- und
   /// Passwort-zurücksetzen-Mails zurück (P.2). ⚠️ Muss in Supabase unter
   /// Authentication → URL Configuration → Redirect URLs stehen, sonst landet
