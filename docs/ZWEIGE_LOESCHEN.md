@@ -111,3 +111,4 @@
 - `temp/deck-startseite` (2026-12-22 gemergt: Startseite jedes Auswendiglernen-Decks)
 - `temp/deck-liste` (2026-12-22 gemergt: Deck-Liste = Wortschatz mit Deck-Filter)
 - `temp/deck-liste-laden` (2026-12-22 gemergt: Deck-Liste zeigt beim Laden die Ladeanzeige)
+- `temp/tempo-uebungen` (2026-12-22 gemergt: Tempo — Leitner, Übungen, Suche, Erststart)

@@ -918,6 +918,9 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 داده: assets/data/modalverben_uebungen.json ⇒ فیلد `md` (vokabModalSatzZeilen در vokab_index.dart) · نگهبان test/modal_satz_fragen_test.dart
 ```
 
+#### lib/features/leitner/data/uebung_tabelle.dart [x] ✅ (2026-12-22)
+کارت ⇒ نوع‌های تمرین؛ هنگام ساخت اپ حساب می‌شود (`tool/vokab_index.dart`)، اپ فقط می‌خواند. تست: `test/uebung_tabelle_test.dart`.
+
 #### lib/features/leitner/data/nvv_satz_fragen.dart [x] ✅ (2026-12-22, deck NVV)
 پانزده نوع nvv2_* (متغیرها: اسم، فعل، هر حرف اضافه، sich) — ۵٬۸۱۸ تمرین. داده: assets/data/nvv_uebungen.json ⇒ فیلد `nv` (vokabNvvZeilen در vokab_index.dart) روی کارت‌های ausdruck و کارت‌های جمله · نگهبان test/nvv_satz_fragen_test.dart
 
