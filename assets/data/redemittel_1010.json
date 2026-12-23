@@ -21238,7 +21238,7 @@
   {
     "id": 540,
     "phrase_de": "Man kann das Werk folgender Rubrik zuordnen:....",
-    "phrase_fa": "می‌توان این اثر را به دسته‌بندی زیر نسبت داد:....",
+    "phrase_fa": "این اثر را می‌توان در این دسته قرار داد: ...",
     "phrase_en": "The work can be assigned to the following category:...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21248,7 +21248,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "Name des Genres (nach dem Doppelpunkt)",
     "example_de": "Man kann das Werk folgender Rubrik zuordnen: Kriminalroman.",
     "example_fa": "می‌توان این اثر را در دسته زیر قرار داد: رمان جنایی.",
     "example_en": "The work can be assigned to the following category: crime novel.",
@@ -21270,13 +21270,18 @@
       "نسبت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_man_kann_das_werk_folgender_rubrik_zuordnen",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "می‌توان این اثر را به دسته‌بندی زیر نسبت داد:...."
+    }
   },
   {
     "id": 541,
     "phrase_de": "Das Buch liest sich/Der Film ist spannend/kurzweilig/unterhaltsam/....",
-    "phrase_fa": "کتاب خوانده می‌شود/فیلم جذاب/سرگرم‌کننده/....",
-    "phrase_en": "The book reads / the film is exciting/entertaining/...",
+    "phrase_fa": "خواندن کتاب / فیلم هیجان‌انگیز / سرگرم‌کننده / مفرح / ... است.",
+    "phrase_en": "The book is an exciting/entertaining/... read / The film is exciting/entertaining/...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
     "section_title_fa": "نقد کتاب یا فیلم",
@@ -21285,7 +21290,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Adjektiv ohne Endung, der Satz ist vollständig",
     "example_de": "Das Buch liest sich spannend und unterhaltsam.",
     "example_fa": "این کتاب هیجان‌انگیز و سرگرم‌کننده خوانده می‌شود.",
     "example_en": "The book reads in an exciting and entertaining way.",
@@ -21311,12 +21316,18 @@
       542,
       552,
       556
-    ]
+    ],
+    "karte": "ausdruck_buch_liest_sich_der_film_ist_spannend_kurzweilig_unterhaltsam",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "کتاب خوانده می‌شود/فیلم جذاب/سرگرم‌کننده/....",
+      "phrase_en": "The book reads / the film is exciting/entertaining/..."
+    }
   },
   {
     "id": 542,
-    "phrase_de": "Das Buch/Der Film gehört zum Genre",
-    "phrase_fa": "کتاب/فیلم به ژانر تعلق دارد",
+    "phrase_de": "Das Buch/Der Film gehört zum Genre ...",
+    "phrase_fa": "کتاب / فیلم از ژانر ... است.",
     "phrase_en": "The book/film belongs to the genre...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21326,7 +21337,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Name des Genres oder Nomen im Genitiv",
     "example_de": "Das Buch gehört zum Genre der Fantasy-Literatur.",
     "example_fa": "این کتاب به ژانر ادبیات فانتزی تعلق دارد.",
     "example_en": "The book belongs to the genre of fantasy literature.",
@@ -21351,7 +21362,13 @@
       541,
       552,
       556
-    ]
+    ],
+    "karte": "ausdruck_buch_der_film_gehoert_zum_genre",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Das Buch/Der Film gehört zum Genre",
+      "phrase_fa": "کتاب/فیلم به ژانر تعلق دارد"
+    }
   },
   {
     "id": 543,
@@ -21366,7 +21383,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Artikel und Nomen im Nominativ (mit Adjektiv)",
     "example_de": "Es ist ein klassisches Familiendrama.",
     "example_fa": "این یک درام خانوادگی کلاسیک است.",
     "example_en": "It is a classic family drama.",
@@ -21388,12 +21405,16 @@
       "کلاسیک"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_er_ist_ein_krimi_ein_klassisches_familiendrama",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 544,
-    "phrase_de": "Der Film....\" ist eine moderne Komödie/ein Spielfilm/.",
-    "phrase_fa": "فیلم....\" یک کمدی مدرن/یک فیلم است.",
+    "phrase_de": "Der Film „...“ ist eine moderne Komödie / ein Spielfilm / ...",
+    "phrase_fa": "فیلم «...» یک کمدی مدرن / یک فیلم داستانی / ... است.",
     "phrase_en": "The film \"...\" is a modern comedy / a feature film /...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21403,7 +21424,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Titel in der Mitte, der Satz ist vollständig",
     "example_de": "Der Film „Willkommen“ ist eine moderne Komödie.",
     "example_fa": "فیلم «خوش‌آمدید» یک کمدی مدرن است.",
     "example_en": "The film \"Welcome\" is a modern comedy.",
@@ -21423,12 +21444,18 @@
       "مدرن"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_film_ist_eine_moderne_komoedie_ein_spielfilm",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "Der Film....\" ist eine moderne Komödie/ein Spielfilm/.",
+      "phrase_fa": "فیلم....\" یک کمدی مدرن/یک فیلم است."
+    }
   },
   {
     "id": 545,
     "phrase_de": "Ich halte... für ein sehr lesenswertes/überbewertetes/... Buch.",
-    "phrase_fa": "من... را یک کتاب بسیار خواندنی/بیش از حد ارزش‌گذاری شده/... می‌دانم.",
+    "phrase_fa": "... را کتابی بسیار خواندنی / بیش از حد بزرگ‌شده / ... می‌دانم.",
     "phrase_en": "I consider... a very worth-reading/overrated/... book.",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21438,7 +21465,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Titel oder Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ich halte diesen Roman für ein sehr lesenswertes Buch.",
     "example_fa": "من این رمان را کتابی بسیار ارزشمند برای خواندن می‌دانم.",
     "example_en": "I consider this novel a very worth-reading book.",
@@ -21460,12 +21487,17 @@
       "ارزش‌گذاری"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_halte_fuer_ein_sehr_lesenswertes_ueberbewertetes_buch",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "من... را یک کتاب بسیار خواندنی/بیش از حد ارزش‌گذاری شده/... می‌دانم."
+    }
   },
   {
     "id": 546,
     "phrase_de": "Die Geschichte ist tiefsinnig/gut durchdacht/...",
-    "phrase_fa": "داستان عمیق/خوب طراحی شده/... است.",
+    "phrase_fa": "داستان پرمغز / حساب‌شده / ... است.",
     "phrase_en": "The story is profound/well thought out/...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21475,7 +21507,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Adjektiv ohne Endung, der Satz ist vollständig",
     "example_de": "Die Geschichte ist gut durchdacht und voller Überraschungen.",
     "example_fa": "داستان خوب فکرشده و پر از غافلگیری است.",
     "example_en": "The story is well thought out and full of surprises.",
@@ -21496,12 +21528,17 @@
       "طراحی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_geschichte_ist_tiefsinnig_gut_durchdacht",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "داستان عمیق/خوب طراحی شده/... است."
+    }
   },
   {
     "id": 547,
     "phrase_de": "Die Regisseurin/Autorin ist ...",
-    "phrase_fa": "کارگردان/نویسنده است ...",
+    "phrase_fa": "کارگردان / نویسنده ... است.",
     "phrase_en": "The director/author is...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21511,7 +21548,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Die Autorin ist eine junge Schriftstellerin aus Berlin.",
     "example_fa": "نویسنده، یک نویسنده جوان اهل برلین است.",
     "example_en": "The author is a young writer from Berlin.",
@@ -21530,12 +21567,17 @@
       "نویسنده"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_regisseurin_autorin_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "کارگردان/نویسنده است ..."
+    }
   },
   {
     "id": 548,
     "phrase_de": "Auf mich wirkt die Handlung oberflächlich/unrealistisch/nicht schlüssig/...",
-    "phrase_fa": "به نظر من، داستان سطحی/غیرواقعی/نامنسجم/... است.",
+    "phrase_fa": "داستان به نظرم سطحی / غیرواقعی / بی‌منطق / ... می‌آید.",
     "phrase_en": "To me the plot seems superficial/unrealistic/incoherent/...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21545,7 +21587,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Adjektiv ohne Endung, der Satz ist vollständig",
     "example_de": "Auf mich wirkt die Handlung leider unrealistisch.",
     "example_fa": "به نظر من داستان متأسفانه غیرواقعی است.",
     "example_en": "To me the plot unfortunately seems unrealistic.",
@@ -21567,12 +21609,17 @@
       "نامنسجم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_auf_mich_wirkt_die_handlung_oberflaechlich_unrealistisch_nicht_schluessig",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "به نظر من، داستان سطحی/غیرواقعی/نامنسجم/... است."
+    }
   },
   {
     "id": 549,
     "phrase_de": "Den Regisseur/Autor kennt man bereits von....",
-    "phrase_fa": "کارگردان/نویسنده قبلاً از... شناخته شده است.",
+    "phrase_fa": "کارگردان / نویسنده را از قبل با ... می‌شناسیم.",
     "phrase_en": "One already knows the director/author from...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21582,7 +21629,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Dativ",
     "example_de": "Den Regisseur kennt man bereits von seinem ersten großen Erfolg.",
     "example_fa": "کارگردان را از اولین موفقیت بزرگش می‌شناسند.",
     "example_en": "One already knows the director from his first big success.",
@@ -21603,12 +21650,17 @@
       "شناخته"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_den_regisseur_autor_kennt_man_bereits_von",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "کارگردان/نویسنده قبلاً از... شناخته شده است."
+    }
   },
   {
     "id": 550,
     "phrase_de": "Man kann sich auf gute Unterhaltung/Spannung freuen.",
-    "phrase_fa": "می‌توان از سرگرمی/هیجان خوب لذت برد.",
+    "phrase_fa": "می‌توان منتظر سرگرمی خوب / هیجان بود.",
     "phrase_en": "You can look forward to good entertainment/suspense.",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21618,7 +21670,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Man kann sich auf gute Unterhaltung und viel Spannung freuen.",
     "example_fa": "می‌توان منتظر سرگرمی خوب و هیجان زیاد بود.",
     "example_en": "You can look forward to good entertainment and a lot of suspense.",
@@ -21640,12 +21692,17 @@
       "لذت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_man_kann_sich_auf_gute_unterhaltung_spannung_freuen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "می‌توان از سرگرمی/هیجان خوب لذت برد."
+    }
   },
   {
     "id": 551,
     "phrase_de": "Die Vielfalt und Verschiedenartigkeit der Einfälle von...sind immer wieder überraschend.",
-    "phrase_fa": "تنوع و گوناگونی ایده‌های... همیشه شگفت‌انگیز است.",
+    "phrase_fa": "تنوع و گوناگونی ایده‌های ... هر بار غافلگیرکننده است.",
     "phrase_en": "The variety and diversity of...'s ideas are surprising again and again.",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21655,7 +21712,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Name oder Nomen im Dativ in der Mitte, der Satz ist vollständig",
     "example_de": "Die Vielfalt und Verschiedenartigkeit der Einfälle der Autorin sind immer wieder überraschend.",
     "example_fa": "تنوع و گوناگونی ایده‌های نویسنده هر بار شگفت‌انگیز است.",
     "example_en": "The variety and diversity of the author's ideas are surprising again and again.",
@@ -21677,12 +21734,17 @@
       "شگفت‌انگیز"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_vielfalt_und_verschiedenartigkeit_der_einfaelle_von_sind_immer_wieder_ueberraschend",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "تنوع و گوناگونی ایده‌های... همیشه شگفت‌انگیز است."
+    }
   },
   {
     "id": 552,
-    "phrase_de": "In dem Buch/Film...\" geht es um Folgendes:...",
-    "phrase_fa": "در کتاب/فیلم...\" درباره چیزهای زیر صحبت می‌شود:...",
+    "phrase_de": "In dem Buch/Film „...“ geht es um Folgendes: ...",
+    "phrase_fa": "موضوع کتاب / فیلم «...» این است: ...",
     "phrase_en": "The book/film \"...\" is about the following:...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21692,8 +21754,8 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
-    "example_de": "In dem Film \"Heimweg\" geht es um Folgendes: eine Familie sucht ein neues Zuhause.",
+    "structure_after": "Titel in der Mitte, nach dem Doppelpunkt: Hauptsatz",
+    "example_de": "In dem Film „Heimweg“ geht es um Folgendes: Eine Familie sucht ein neues Zuhause.",
     "example_fa": "در فیلم «راه خانه» موضوع این است: خانواده‌ای به دنبال خانه جدیدی می‌گردد.",
     "example_en": "The film \"Heimweg\" is about the following: a family looking for a new home.",
     "fill_blank_target": "geht es um Folgendes",
@@ -21718,12 +21780,19 @@
       541,
       542,
       556
-    ]
+    ],
+    "karte": "ausdruck_in_dem_buch_film_geht_es_um_folgendes",
+    "alter_text": {
+      "example_de": "In dem Film \"Heimweg\" geht es um Folgendes: eine Familie sucht ein neues Zuhause.",
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_de": "In dem Buch/Film...\" geht es um Folgendes:...",
+      "phrase_fa": "در کتاب/فیلم...\" درباره چیزهای زیر صحبت می‌شود:..."
+    }
   },
   {
     "id": 553,
     "phrase_de": "Besonders die Schauspieler sind überzeugend/hervorragend/...",
-    "phrase_fa": "به ویژه بازیگران متقاعد کننده/عالی/... هستند.",
+    "phrase_fa": "به‌ویژه بازیگران باورپذیر / عالی / ... هستند.",
     "phrase_en": "The actors in particular are convincing/outstanding/...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21733,7 +21802,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Adjektiv ohne Endung, der Satz ist vollständig",
     "example_de": "Besonders die Schauspieler sind überzeugend.",
     "example_fa": "به‌ویژه بازیگران قانع‌کننده هستند.",
     "example_en": "The actors in particular are convincing.",
@@ -21755,12 +21824,17 @@
       "عالی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_besonders_die_schauspieler_sind_ueberzeugend_hervorragend",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "به ویژه بازیگران متقاعد کننده/عالی/... هستند."
+    }
   },
   {
     "id": 554,
     "phrase_de": "Es/Er handelt von...",
-    "phrase_fa": "... درباره ...",
+    "phrase_fa": "درباره‌ی ... است.",
     "phrase_en": "It is about...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21770,7 +21844,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Dativ",
     "example_de": "Der Roman handelt von einer großen Freundschaft.",
     "example_fa": "این رمان درباره یک دوستی بزرگ است.",
     "example_en": "The novel is about a great friendship.",
@@ -21788,12 +21862,17 @@
       "درباره"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_er_handelt_von",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "... درباره ..."
+    }
   },
   {
     "id": 555,
     "phrase_de": "Zur Handlung kann man sagen, dass...",
-    "phrase_fa": "می‌توان گفت که...",
+    "phrase_fa": "درباره‌ی داستان می‌توان گفت که ...",
     "phrase_en": "About the plot one can say that...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21822,12 +21901,16 @@
       "گفت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_zur_handlung_kann_man_sagen_dass",
+    "alter_text": {
+      "phrase_fa": "می‌توان گفت که..."
+    }
   },
   {
     "id": 556,
     "phrase_de": "Das Buch/Der Film spielt in...",
-    "phrase_fa": "کتاب/فیلم در... جریان دارد.",
+    "phrase_fa": "ماجرای کتاب / فیلم در ... می‌گذرد.",
     "phrase_en": "The book/film is set in...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21837,7 +21920,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Ort im Dativ oder Zeitangabe",
     "example_de": "Der Film spielt in den 1920er-Jahren in Wien.",
     "example_fa": "این فیلم در دهه ۱۹۲۰ در وین می‌گذرد.",
     "example_en": "The film is set in 1920s Vienna.",
@@ -21861,12 +21944,17 @@
       541,
       542,
       552
-    ]
+    ],
+    "karte": "ausdruck_buch_der_film_spielt_in",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "کتاب/فیلم در... جریان دارد."
+    }
   },
   {
     "id": 557,
     "phrase_de": "Man sieht deutlich, dass...",
-    "phrase_fa": "به وضوح دیده می‌شود که...",
+    "phrase_fa": "به‌وضوح دیده می‌شود که ...",
     "phrase_en": "One clearly sees that...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21895,12 +21983,16 @@
       "دیده"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_man_sieht_deutlich_dass",
+    "alter_text": {
+      "phrase_fa": "به وضوح دیده می‌شود که..."
+    }
   },
   {
     "id": 558,
     "phrase_de": "Schauplatz des Buchs/Films ist (dabei)...",
-    "phrase_fa": "محل وقوع کتاب/فیلم (به شرح) است...",
+    "phrase_fa": "صحنه‌ی کتاب / فیلم ... است.",
     "phrase_en": "The setting of the book/film is...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21910,7 +22002,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Schauplatz des Films ist dabei ein kleines Dorf in den Alpen.",
     "example_fa": "صحنه فیلم یک روستای کوچک در کوه‌های آلپ است.",
     "example_en": "The setting of the film is a small village in the Alps.",
@@ -21932,12 +22024,17 @@
       "شرح"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_schauplatz_des_buchs_films_ist_dabei",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "محل وقوع کتاب/فیلم (به شرح) است..."
+    }
   },
   {
     "id": 559,
     "phrase_de": "Spannung wird dadurch aufgebaut, dass...",
-    "phrase_fa": "هیجان از طریق... ایجاد می‌شود که...",
+    "phrase_fa": "هیجان از این راه ایجاد می‌شود که ...",
     "phrase_en": "Suspense is built up by the fact that...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21967,12 +22064,16 @@
       "ایجاد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_spannung_wird_dadurch_aufgebaut_dass",
+    "alter_text": {
+      "phrase_fa": "هیجان از طریق... ایجاد می‌شود که..."
+    }
   },
   {
     "id": 560,
     "phrase_de": "...stört nicht, denn...",
-    "phrase_fa": "... آزار دهنده نیست، زیرا...",
+    "phrase_fa": "... آزاردهنده نیست، چون ...",
     "phrase_en": "... isn't disturbing, because...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -21982,7 +22083,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "Nomen im Nominativ davor, danach denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Das langsame Tempo stört nicht, denn die Bilder sind wunderschön.",
     "example_fa": "ریتم کند آزاردهنده نیست، زیرا تصاویر فوق‌العاده زیبا هستند.",
     "example_en": "The slow pace isn't disturbing, because the images are beautiful.",
@@ -22003,12 +22104,17 @@
       "زیرا"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_stoert_nicht_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+      "phrase_fa": "... آزار دهنده نیست، زیرا..."
+    }
   },
   {
     "id": 561,
     "phrase_de": "Im Mittelpunkt (des Geschehens) steht...",
-    "phrase_fa": "در مرکز (رویداد) قرار دارد...",
+    "phrase_fa": "در مرکز (ماجرا) ... قرار دارد.",
     "phrase_en": "At the centre (of the action) is...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -22018,7 +22124,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Im Mittelpunkt des Geschehens steht eine junge Ärztin.",
     "example_fa": "در مرکز ماجرا یک پزشک جوان قرار دارد.",
     "example_en": "At the centre of the action is a young doctor.",
@@ -22038,13 +22144,18 @@
       "قرار"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_im_mittelpunkt_des_geschehens_steht",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در مرکز (رویداد) قرار دارد..."
+    }
   },
   {
     "id": 562,
     "phrase_de": "Die Hauptpersonen sind.../Der Hauptdarsteller ist...",
-    "phrase_fa": "شخصیت‌های اصلی هستند.../بازیگر اصلی است...",
-    "phrase_en": "The main characters are... / the leading actor is...",
+    "phrase_fa": "شخصیت‌های اصلی ... هستند. / بازیگر اصلی ... است.",
+    "phrase_en": "The main characters are ... / The leading actor is ...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
     "section_title_fa": "نقد کتاب یا فیلم",
@@ -22053,7 +22164,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Die Hauptpersonen sind zwei Brüder aus Hamburg.",
     "example_fa": "شخصیت‌های اصلی دو برادر اهل هامبورگ هستند.",
     "example_en": "The main characters are two brothers from Hamburg.",
@@ -22073,12 +22184,18 @@
       "بازیگر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_hauptpersonen_sind_der_hauptdarsteller_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "شخصیت‌های اصلی هستند.../بازیگر اصلی است...",
+      "phrase_en": "The main characters are... / the leading actor is..."
+    }
   },
   {
     "id": 563,
     "phrase_de": "In wechselnden Szenen erfährt man...",
-    "phrase_fa": "در صحنه‌های متناوب متوجه می‌شویم که...",
+    "phrase_fa": "در صحنه‌های پی‌درپی و متفاوت می‌فهمیم ...",
     "phrase_en": "In changing scenes one learns...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
@@ -22088,7 +22205,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ oder wie/dass + Nebensatz (Verb am Ende)",
     "example_de": "In wechselnden Szenen erfährt man mehr über ihre Vergangenheit.",
     "example_fa": "در صحنه‌های متناوب درباره گذشته آن‌ها بیشتر می‌فهمیم.",
     "example_en": "In changing scenes one learns more about their past.",
@@ -22109,13 +22226,18 @@
       "می‌شویم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_wechselnden_szenen_erfaehrt_man",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در صحنه‌های متناوب متوجه می‌شویم که..."
+    }
   },
   {
     "id": 564,
-    "phrase_de": "... führt uns in die Welt der...",
-    "phrase_fa": "... ما را به دنیای ... می‌برد",
-    "phrase_en": "... leads us into the world of...",
+    "phrase_de": "... führt uns in die Welt der/des ...",
+    "phrase_fa": "... ما را به دنیای ... می‌برد.",
+    "phrase_en": "... takes us into the world of ...",
     "section_id": 53,
     "section_title_de": "eine Buch- oder Filmbesprechung schreiben",
     "section_title_fa": "نقد کتاب یا فیلم",
@@ -22124,7 +22246,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ davor, danach Nomen im Genitiv",
     "example_de": "Der Roman führt uns in die Welt der Musik.",
     "example_fa": "این رمان ما را به دنیای موسیقی می‌برد.",
     "example_en": "The novel leads us into the world of music.",
@@ -22143,13 +22265,20 @@
       "می‌برد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_fuehrt_uns_in_die_welt_der_des",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "... führt uns in die Welt der...",
+      "phrase_fa": "... ما را به دنیای ... می‌برد",
+      "phrase_en": "... leads us into the world of..."
+    }
   },
   {
     "id": 565,
     "phrase_de": "Ich habe auch schon mal erlebt, dass/wie...",
-    "phrase_fa": "من هم تجربه کرده‌ام که.../چگونه...",
-    "phrase_en": "I've experienced it myself once, that/how...",
+    "phrase_fa": "من هم یک بار دیده‌ام که / چطور ...",
+    "phrase_en": "I've also experienced that/how ...",
     "section_id": 54,
     "section_title_de": "einen Forums beitrag schreiben",
     "section_title_fa": "نوشتن یک (پست انجمن)",
@@ -22158,7 +22287,7 @@
     "register": "colloquial",
     "cefr_level": "B2",
     "topic": "essay",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "dass/wie + Nebensatz (Verb am Ende)",
     "example_de": "Ich habe auch schon mal erlebt, dass ein Flug kurzfristig gestrichen wurde.",
     "example_fa": "من هم یک بار تجربه کردم که پروازی در لحظه آخر لغو شد.",
     "example_en": "I've experienced it myself once that a flight was cancelled at short notice.",
@@ -22178,12 +22307,18 @@
       "چگونه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_auch_schon_mal_erlebt_dass_wie",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "من هم تجربه کرده‌ام که.../چگونه...",
+      "phrase_en": "I've experienced it myself once, that/how..."
+    }
   },
   {
     "id": 566,
     "phrase_de": "Es ist nicht ungewöhnlich, wenn...",
-    "phrase_fa": "غیر معمول نیست که...",
+    "phrase_fa": "چیز عجیبی نیست اگر ...",
     "phrase_en": "It is not unusual when...",
     "section_id": 54,
     "section_title_de": "einen Forums beitrag schreiben",
@@ -22213,12 +22348,16 @@
       "نیست"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_nicht_ungewoehnlich_wenn",
+    "alter_text": {
+      "phrase_fa": "غیر معمول نیست که..."
+    }
   },
   {
     "id": 567,
     "phrase_de": "Das liegt daran, dass...",
-    "phrase_fa": "به این دلیل است که...",
+    "phrase_fa": "علتش این است که ...",
     "phrase_en": "That's because...",
     "section_id": 54,
     "section_title_de": "einen Forums beitrag schreiben",
@@ -22246,7 +22385,11 @@
       "دلیل"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_liegt_daran_dass",
+    "alter_text": {
+      "phrase_fa": "به این دلیل است که..."
+    }
   },
   {
     "id": 568,
@@ -22263,7 +22406,7 @@
     "topic": "essay",
     "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Die Ursache ist, dass das System überlastet ist.",
-    "example_fa": "علت این است که سیستم بیش از حد بارگذاری شده است.",
+    "example_fa": "علت این است که سیستم زیر بار بیش از حد است.",
     "example_en": "The cause is that the system is overloaded.",
     "fill_blank_target": "Die Ursache ist, dass",
     "distractors": [
@@ -22279,12 +22422,16 @@
       "علت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ursache_ist_dass",
+    "alter_text": {
+      "example_fa": "علت این است که سیستم بیش از حد بارگذاری شده است."
+    }
   },
   {
     "id": 569,
-    "phrase_de": "Es kommt öfter vor, dass",
-    "phrase_fa": "اغلب اتفاق می‌افتد که...",
+    "phrase_de": "Es kommt öfter vor, dass ...",
+    "phrase_fa": "زیاد پیش می‌آید که ...",
     "phrase_en": "It happens quite often that...",
     "section_id": 54,
     "section_title_de": "einen Forums beitrag schreiben",
@@ -22314,12 +22461,17 @@
       "می‌افتد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_kommt_oefter_vor_dass",
+    "alter_text": {
+      "phrase_de": "Es kommt öfter vor, dass",
+      "phrase_fa": "اغلب اتفاق می‌افتد که..."
+    }
   },
   {
     "id": 570,
     "phrase_de": "Ein Grund dafür könnte sein, dass...",
-    "phrase_fa": "یک دلیل می‌تواند این باشد که...",
+    "phrase_fa": "یک دلیلش می‌تواند این باشد که ...",
     "phrase_en": "One reason for this could be that...",
     "section_id": 54,
     "section_title_de": "einen Forums beitrag schreiben",
@@ -22351,12 +22503,16 @@
     "formality_pair_id": null,
     "synonym_ids": [
       571
-    ]
+    ],
+    "karte": "ausdruck_ein_grund_dafuer_koennte_sein_dass",
+    "alter_text": {
+      "phrase_fa": "یک دلیل می‌تواند این باشد که..."
+    }
   },
   {
     "id": 571,
-    "phrase_de": "Dafür lässt sich durchaus ein Grund finden, z. B....",
-    "phrase_fa": "برای این می‌توان دلیلی پیدا کرد، مثلاً...",
+    "phrase_de": "Dafür lässt sich durchaus ein Grund finden, z. B. ...",
+    "phrase_fa": "برایش واقعاً می‌شود دلیلی پیدا کرد، مثلاً ...",
     "phrase_en": "A reason for this can certainly be found, e.g....",
     "section_id": 54,
     "section_title_de": "einen Forums beitrag schreiben",
@@ -22366,7 +22522,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Dafür lässt sich durchaus ein Grund finden, z. B. der Zeitdruck.",
     "example_fa": "برای این کاملاً می‌توان دلیلی یافت، مثلاً فشار زمانی.",
     "example_en": "A reason for this can certainly be found, e.g. time pressure.",
@@ -22389,12 +22545,18 @@
     "formality_pair_id": null,
     "synonym_ids": [
       570
-    ]
+    ],
+    "karte": "ausdruck_dafuer_laesst_sich_durchaus_ein_grund_finden_z_b",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Dafür lässt sich durchaus ein Grund finden, z. B....",
+      "phrase_fa": "برای این می‌توان دلیلی پیدا کرد، مثلاً..."
+    }
   },
   {
     "id": 572,
     "phrase_de": "Es ist schon vielen Leuten passiert, dass...",
-    "phrase_fa": "برای بسیاری از مردم اتفاق افتاده است که...",
+    "phrase_fa": "برای خیلی‌ها پیش آمده که ...",
     "phrase_en": "It has happened to many people that...",
     "section_id": 54,
     "section_title_de": "einen Forums beitrag schreiben",
@@ -22425,12 +22587,16 @@
       "افتاده"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_schon_vielen_leuten_passiert_dass",
+    "alter_text": {
+      "phrase_fa": "برای بسیاری از مردم اتفاق افتاده است که..."
+    }
   },
   {
     "id": 573,
     "phrase_de": "Mach dir bloß keine Sorgen, weil...",
-    "phrase_fa": "نگران نباشید، زیرا...",
+    "phrase_fa": "اصلاً نگران نباش، چون ...",
     "phrase_en": "Don't you worry, because...",
     "section_id": 54,
     "section_title_de": "einen Forums beitrag schreiben",
@@ -22460,7 +22626,11 @@
       "زیرا"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mach_dir_bloss_keine_sorgen_weil",
+    "alter_text": {
+      "phrase_fa": "نگران نباشید، زیرا..."
+    }
   },
   {
     "id": 574,
@@ -22493,12 +22663,13 @@
       "شنیده‌ام"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_gehoert_dass"
   },
   {
     "id": 575,
     "phrase_de": "Nach Aussagen von Wissenschaftlern...",
-    "phrase_fa": "بر اساس گفته‌های دانشمندان...",
+    "phrase_fa": "به گفته‌ی دانشمندان ...",
     "phrase_en": "According to scientists...",
     "section_id": 54,
     "section_title_de": "einen Forums beitrag schreiben",
@@ -22508,7 +22679,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Nach Aussagen von Wissenschaftlern wird es wärmer.",
     "example_fa": "بنا به گفته دانشمندان هوا گرم‌تر می‌شود.",
     "example_en": "According to scientists, it is getting warmer.",
@@ -22528,12 +22699,17 @@
       "دانشمندان"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_nach_aussagen_von_wissenschaftlern",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "بر اساس گفته‌های دانشمندان..."
+    }
   },
   {
     "id": 576,
     "phrase_de": "Wie man herausgefunden hat,...",
-    "phrase_fa": "همانطور که پیدا کرده‌اند که...",
+    "phrase_fa": "همان‌طور که مشخص شده است، ...",
     "phrase_en": "As has been found out,...",
     "section_id": 54,
     "section_title_de": "einen Forums beitrag schreiben",
@@ -22543,7 +22719,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "nach dem Komma: konjugiertes Verb, dann Subjekt",
     "example_de": "Wie man herausgefunden hat, hilft Bewegung gegen Stress.",
     "example_fa": "همان‌طور که مشخص شده، تحرک در برابر استرس کمک می‌کند.",
     "example_en": "As has been found out, exercise helps against stress.",
@@ -22563,12 +22739,17 @@
       "کرده‌اند"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wie_man_herausgefunden_hat",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "همانطور که پیدا کرده‌اند که..."
+    }
   },
   {
     "id": 577,
     "phrase_de": "Laut den neuesten Forschungen von...",
-    "phrase_fa": "بر اساس آخرین تحقیقات از...",
+    "phrase_fa": "بر اساس جدیدترین پژوهش‌های ...",
     "phrase_en": "According to the latest research by...",
     "section_id": 54,
     "section_title_de": "einen Forums beitrag schreiben",
@@ -22578,7 +22759,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Dativ, dann konjugiertes Verb und Subjekt",
     "example_de": "Laut den neuesten Forschungen von Experten schlafen wir zu wenig.",
     "example_fa": "طبق جدیدترین پژوهش‌های کارشناسان، ما کم می‌خوابیم.",
     "example_en": "According to the latest research by experts, we sleep too little.",
@@ -22598,12 +22779,17 @@
       "تحقیقات"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_laut_den_neuesten_forschungen_von",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "بر اساس آخرین تحقیقات از..."
+    }
   },
   {
     "id": 578,
-    "phrase_de": "Mit großem Interesse habe ich Ihren Artikel....\"gelesen.",
-    "phrase_fa": "با علاقه زیاد مقاله شما را خوانده‌ام....",
+    "phrase_de": "Mit großem Interesse habe ich Ihren Artikel „...“ gelesen.",
+    "phrase_fa": "مقاله‌ی شما «...» را با علاقه‌ی زیاد خواندم.",
     "phrase_en": "I read your article \"...\" with great interest.",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -22613,8 +22799,8 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
-    "example_de": "Mit großem Interesse habe ich Ihren Artikel \"Stadt der Zukunft\" gelesen.",
+    "structure_after": "Titel in der Mitte, der Satz ist vollständig",
+    "example_de": "Mit großem Interesse habe ich Ihren Artikel „Stadt der Zukunft“ gelesen.",
     "example_fa": "مقاله شما «شهر آینده» را با علاقه زیاد خواندم.",
     "example_en": "I read your article \"City of the Future\" with great interest.",
     "fill_blank_target": "Mit großem Interesse habe ich Ihren Artikel",
@@ -22636,12 +22822,19 @@
     "formality_pair_id": null,
     "synonym_ids": [
       583
-    ]
+    ],
+    "karte": "ausdruck_mit_grossem_interesse_habe_ich_ihren_artikel_gelesen",
+    "alter_text": {
+      "example_de": "Mit großem Interesse habe ich Ihren Artikel \"Stadt der Zukunft\" gelesen.",
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "Mit großem Interesse habe ich Ihren Artikel....\"gelesen.",
+      "phrase_fa": "با علاقه زیاد مقاله شما را خوانده‌ام...."
+    }
   },
   {
     "id": 579,
     "phrase_de": "Ich kann dazu folgendes Beispiel nennen:...",
-    "phrase_fa": "من می‌توانم مثال زیر را بیاورم:...",
+    "phrase_fa": "برای این می‌توانم این مثال را بیاورم: ...",
     "phrase_en": "I can give the following example on this:...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -22651,7 +22844,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Ich kann dazu folgendes Beispiel nennen: unsere Nachbarschaft.",
     "example_fa": "می‌توانم این مثال را بزنم: محله ما.",
     "example_en": "I can give the following example on this: our neighbourhood.",
@@ -22672,12 +22865,17 @@
       "بیاورم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_kann_dazu_folgendes_beispiel_nennen",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "من می‌توانم مثال زیر را بیاورم:..."
+    }
   },
   {
     "id": 580,
-    "phrase_de": "Ihr Artikel....\" spricht ein interessantes/wichtiges Thema an.",
-    "phrase_fa": "مقاله شما.... یک موضوع جالب/مهم را مطرح می‌کند.",
+    "phrase_de": "Ihr Artikel „...“ spricht ein interessantes/wichtiges Thema an.",
+    "phrase_fa": "مقاله‌ی شما «...» موضوع جالب / مهمی را مطرح می‌کند.",
     "phrase_en": "Your article \"...\" addresses an interesting/important topic.",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -22687,8 +22885,8 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
-    "example_de": "Ihr Artikel \"Digitale Schule\" spricht ein wichtiges Thema an.",
+    "structure_after": "Titel in der Mitte, der Satz ist vollständig",
+    "example_de": "Ihr Artikel „Digitale Schule“ spricht ein wichtiges Thema an.",
     "example_fa": "مقاله شما «مدرسه دیجیتال» موضوع مهمی را مطرح می‌کند.",
     "example_en": "Your article \"Digital School\" addresses an important topic.",
     "fill_blank_target": "spricht ein wichtiges Thema an",
@@ -22709,12 +22907,19 @@
       "مطرح"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ihr_artikel_spricht_ein_interessantes_wichtiges_thema_an",
+    "alter_text": {
+      "example_de": "Ihr Artikel \"Digitale Schule\" spricht ein wichtiges Thema an.",
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "Ihr Artikel....\" spricht ein interessantes/wichtiges Thema an.",
+      "phrase_fa": "مقاله شما.... یک موضوع جالب/مهم را مطرح می‌کند."
+    }
   },
   {
     "id": 581,
     "phrase_de": "Man sieht das deutlich an folgendem Beispiel:...",
-    "phrase_fa": "این موضوع را به وضوح می‌توان در مثال زیر دید:...",
+    "phrase_fa": "این را در این مثال به‌وضوح می‌بینیم: ...",
     "phrase_en": "This can be clearly seen in the following example:...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -22724,7 +22929,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Man sieht das deutlich an folgendem Beispiel: den steigenden Mieten.",
     "example_fa": "این را به‌وضوح در این مثال می‌بینیم: افزایش اجاره‌ها.",
     "example_en": "This can be clearly seen in the following example: the rising rents.",
@@ -22748,12 +22953,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       582
-    ]
+    ],
+    "karte": "ausdruck_man_sieht_das_deutlich_an_folgendem_beispiel",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "این موضوع را به وضوح می‌توان در مثال زیر دید:..."
+    }
   },
   {
     "id": 582,
-    "phrase_de": "An folgendem Beispiel kann man besonders gut sehen,dass/wie...",
-    "phrase_fa": "در مثال زیر به خوبی می‌توان دید که...",
+    "phrase_de": "An folgendem Beispiel kann man besonders gut sehen, dass/wie ...",
+    "phrase_fa": "در این مثال به‌ویژه خوب می‌توان دید که / چطور ...",
     "phrase_en": "In the following example one can see particularly well that/how...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -22763,7 +22973,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "dass/wie + Nebensatz (Verb am Ende)",
     "example_de": "An folgendem Beispiel kann man besonders gut sehen, wie wichtig Nachbarschaftshilfe ist.",
     "example_fa": "در این مثال به‌خوبی می‌توان دید که کمک همسایگی چقدر مهم است.",
     "example_en": "In the following example one can see particularly well how important neighbourhood help is.",
@@ -22787,12 +22997,18 @@
     "formality_pair_id": null,
     "synonym_ids": [
       581
-    ]
+    ],
+    "karte": "ausdruck_an_folgendem_beispiel_kann_man_besonders_gut_sehen_dass_wie",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_de": "An folgendem Beispiel kann man besonders gut sehen,dass/wie...",
+      "phrase_fa": "در مثال زیر به خوبی می‌توان دید که..."
+    }
   },
   {
     "id": 583,
-    "phrase_de": "Ihr Artikel....\" ist bei mir auf großes Interesse gestoßen.",
-    "phrase_fa": "مقاله شما.... برای من بسیار جالب بود.",
+    "phrase_de": "Ihr Artikel „...“ ist bei mir auf großes Interesse gestoßen.",
+    "phrase_fa": "مقاله‌ی شما «...» علاقه‌ی زیادی در من برانگیخت.",
     "phrase_en": "Your article \"...\" met with great interest from me.",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -22802,8 +23018,8 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
-    "example_de": "Ihr Artikel \"Weniger Autos\" ist bei mir auf großes Interesse gestoßen.",
+    "structure_after": "Titel in der Mitte, der Satz ist vollständig",
+    "example_de": "Ihr Artikel „Weniger Autos“ ist bei mir auf großes Interesse gestoßen.",
     "example_fa": "مقاله شما «خودروهای کمتر» توجه من را بسیار جلب کرد.",
     "example_en": "Your article \"Fewer Cars\" met with great interest from me.",
     "fill_blank_target": "ist bei mir auf großes Interesse gestoßen",
@@ -22823,7 +23039,14 @@
     "formality_pair_id": null,
     "synonym_ids": [
       578
-    ]
+    ],
+    "karte": "ausdruck_ihr_artikel_ist_bei_mir_auf_grosses_interesse_gestossen",
+    "alter_text": {
+      "example_de": "Ihr Artikel \"Weniger Autos\" ist bei mir auf großes Interesse gestoßen.",
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "Ihr Artikel....\" ist bei mir auf großes Interesse gestoßen.",
+      "phrase_fa": "مقاله شما.... برای من بسیار جالب بود."
+    }
   },
   {
     "id": 584,
@@ -22859,13 +23082,14 @@
       "داده"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_meine_erfahrungen_haben_mir_gezeigt_dass"
   },
   {
     "id": 585,
-    "phrase_de": "Aus meiner Erfahrung kann ich nur bestätigen, ...",
-    "phrase_fa": "از تجربه خودم می‌توانم تأیید کنم که...",
-    "phrase_en": "From my experience I can only confirm...",
+    "phrase_de": "Aus meiner Erfahrung kann ich nur bestätigen, dass ...",
+    "phrase_fa": "از روی تجربه‌ام فقط می‌توانم تأیید کنم که ...",
+    "phrase_en": "From my experience I can only confirm that ...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
     "section_title_fa": "یک نامه به ویراستار",
@@ -22874,7 +23098,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Aus meiner Erfahrung kann ich nur bestätigen, dass das stimmt.",
     "example_fa": "از تجربه خودم فقط می‌توانم تأیید کنم که این درست است.",
     "example_en": "From my experience I can only confirm that this is true.",
@@ -22895,12 +23119,19 @@
       "تأیید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_aus_meiner_erfahrung_kann_ich_nur_bestaetigen_dass",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Aus meiner Erfahrung kann ich nur bestätigen, ...",
+      "phrase_fa": "از تجربه خودم می‌توانم تأیید کنم که...",
+      "phrase_en": "From my experience I can only confirm..."
+    }
   },
   {
     "id": 586,
     "phrase_de": "Ich vertrete die Meinung/ die Ansicht/den Standpunkt, dass...",
-    "phrase_fa": "من نظر/دیدگاه/موضعی دارم که...",
+    "phrase_fa": "من بر این نظر / عقیده / موضع هستم که ...",
     "phrase_en": "I hold the opinion/view/position that...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -22930,12 +23161,16 @@
       "موضعی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_vertrete_die_ansicht_dass",
+    "alter_text": {
+      "phrase_fa": "من نظر/دیدگاه/موضعی دارم که..."
+    }
   },
   {
     "id": 587,
-    "phrase_de": "So kann es beispielsweise bei/in... von Vorteil sein,wenn...",
-    "phrase_fa": "به عنوان مثال می‌تواند در... مفید باشد، زمانی که...",
+    "phrase_de": "So kann es beispielsweise bei/in ... von Vorteil sein, wenn ...",
+    "phrase_fa": "مثلاً در ... می‌تواند سودمند باشد اگر ...",
     "phrase_en": "For example, with/in... it can be an advantage if...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -22945,7 +23180,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "wenn + Nebensatz (Verb am Ende)",
+    "structure_after": "Nomen im Dativ in der Mitte, dann wenn + Nebensatz (Verb am Ende)",
     "example_de": "So kann es beispielsweise bei Prüfungen von Vorteil sein, wenn man früh anfängt.",
     "example_fa": "برای مثال در امتحان‌ها می‌تواند مفید باشد که زود شروع کنی.",
     "example_en": "For example, with exams it can be an advantage if you start early.",
@@ -22967,12 +23202,18 @@
       "باشد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_so_kann_es_beispielsweise_bei_in_von_vorteil_sein_wenn",
+    "alter_text": {
+      "structure_after": "wenn + Nebensatz (Verb am Ende)",
+      "phrase_de": "So kann es beispielsweise bei/in... von Vorteil sein,wenn...",
+      "phrase_fa": "به عنوان مثال می‌تواند در... مفید باشد، زمانی که..."
+    }
   },
   {
     "id": 588,
     "phrase_de": "Aus meiner Erfahrung heraus kann ich nur unterstreichen, dass...",
-    "phrase_fa": "از تجربه خودم می‌توانم تأکید کنم که...",
+    "phrase_fa": "بر پایه‌ی تجربه‌ام فقط می‌توانم تأکید کنم که ...",
     "phrase_en": "From my experience I can only underline that...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -23003,7 +23244,11 @@
       "تأکید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_aus_meiner_erfahrung_heraus_kann_ich_nur_unterstreichen_dass",
+    "alter_text": {
+      "phrase_fa": "از تجربه خودم می‌توانم تأکید کنم که..."
+    }
   },
   {
     "id": 589,
@@ -23018,7 +23263,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Meiner Meinung nach sollte der Eintritt frei sein.",
     "example_fa": "به نظر من ورود باید رایگان باشد.",
     "example_en": "In my opinion, admission should be free.",
@@ -23036,7 +23281,11 @@
       "نظر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_meiner_meinung_nach",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 590,
@@ -23070,12 +23319,13 @@
       "داشت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_man_sollte_auch_bedenken_dass"
   },
   {
     "id": 591,
-    "phrase_de": "Ein wichtiges Argument für/gegen... ist dieTatsache, dass...",
-    "phrase_fa": "یک دلیل مهم به نفع/علیه... این است که...",
+    "phrase_de": "Ein wichtiges Argument für/gegen ... ist die Tatsache, dass ...",
+    "phrase_fa": "یک استدلال مهم به نفع / علیه ... این واقعیت است که ...",
     "phrase_en": "An important argument for/against... is the fact that...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -23085,7 +23335,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Nomen im Akkusativ in der Mitte, dann dass + Nebensatz (Verb am Ende)",
     "example_de": "Ein wichtiges Argument für das Projekt ist die Tatsache, dass es Arbeitsplätze schafft.",
     "example_fa": "یک استدلال مهم به نفع پروژه این واقعیت است که شغل ایجاد می‌کند.",
     "example_en": "An important argument for the project is the fact that it creates jobs.",
@@ -23106,12 +23356,18 @@
       "علیه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ein_wichtiges_argument_fuer_gegen_ist_die_tatsache_dass",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_de": "Ein wichtiges Argument für/gegen... ist dieTatsache, dass...",
+      "phrase_fa": "یک دلیل مهم به نفع/علیه... این است که..."
+    }
   },
   {
     "id": 592,
     "phrase_de": "Insgesamt kann man feststellen,....",
-    "phrase_fa": "به طور کلی می‌توان گفت که...",
+    "phrase_fa": "در مجموع می‌توان دید که ...",
     "phrase_en": "Overall one can note...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -23121,7 +23377,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Insgesamt kann man feststellen, dass sich vieles verbessert hat.",
     "example_fa": "در مجموع می‌توان گفت که خیلی چیزها بهتر شده است.",
     "example_en": "Overall one can note that much has improved.",
@@ -23141,12 +23397,17 @@
       "گفت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_insgesamt_kann_man_feststellen_dass",
+    "alter_text": {
+      "phrase_fa": "به طور کلی می‌توان گفت که...",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 593,
     "phrase_de": "Zusammenfassend lässt sich sagen,...",
-    "phrase_fa": "در مجموع،...",
+    "phrase_fa": "در جمع‌بندی می‌توان گفت که ...",
     "phrase_en": "In summary one can say...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -23156,7 +23417,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Zusammenfassend lässt sich sagen, dass beide Seiten profitieren.",
     "example_fa": "در جمع‌بندی می‌توان گفت که هر دو طرف سود می‌برند.",
     "example_en": "In summary one can say that both sides benefit.",
@@ -23174,7 +23435,12 @@
       "مجموع"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_zusammenfassend_laesst_sich_sagen_dass",
+    "alter_text": {
+      "phrase_fa": "در مجموع،...",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 594,
@@ -23189,7 +23455,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Abschließend möchte ich nochmals betonen, wie wichtig dieses Thema ist.",
     "example_fa": "در پایان می‌خواهم دوباره تأکید کنم که این موضوع چقدر مهم است.",
     "example_en": "In conclusion I would like to emphasize again how important this topic is.",
@@ -23211,13 +23477,17 @@
       "تأکید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_abschliessend_moechte_ich_nochmals_betonen_dass",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 595,
     "phrase_de": "Zwar..., aber...",
-    "phrase_fa": "گرچه...، اما...",
-    "phrase_en": "Although..., but...",
+    "phrase_fa": "درست است که ...، اما ...",
+    "phrase_en": "It is true that ..., but ...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
     "section_title_fa": "یک نامه به ویراستار",
@@ -23226,7 +23496,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt; nach aber: Hauptsatz (Verb an Position 2)",
     "example_de": "Zwar ist es teuer, aber die Qualität überzeugt.",
     "example_fa": "گرچه گران است، اما کیفیتش قانع‌کننده است.",
     "example_en": "Although it is expensive, the quality is convincing.",
@@ -23244,7 +23514,13 @@
       "گرچه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_zwar_aber",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "گرچه...، اما...",
+      "phrase_en": "Although..., but..."
+    }
   },
   {
     "id": 596,
@@ -23259,7 +23535,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Einerseits spart man Zeit, andererseits fehlt der persönliche Kontakt.",
     "example_fa": "از یک طرف در وقت صرفه‌جویی می‌شود، از طرف دیگر ارتباط شخصی کم است.",
     "example_en": "On the one hand you save time, on the other hand personal contact is missing.",
@@ -23278,12 +23554,16 @@
       "سوی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_einerseits_andererseits",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 597,
     "phrase_de": "Dafür/Dagegen spricht...",
-    "phrase_fa": "یک دلیل مهم به نفع/علیه... این است که...",
+    "phrase_fa": "... به نفع / علیه آن است.",
     "phrase_en": "In favour of / against it speaks...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -23293,7 +23573,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Dafür spricht vor allem der niedrige Preis.",
     "example_fa": "پیش از هر چیز قیمت پایین به نفع آن است.",
     "example_en": "In favour of it speaks above all the low price.",
@@ -23314,12 +23594,17 @@
       "علیه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_dafuer_dagegen_spricht_dass",
+    "alter_text": {
+      "phrase_fa": "یک دلیل مهم به نفع/علیه... این است که...",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 598,
     "phrase_de": "Andererseits muss ich auch zugeben, dass...",
-    "phrase_fa": "از طرفی باید اعتراف کنم که...",
+    "phrase_fa": "از سوی دیگر باید این را هم بپذیرم که ...",
     "phrase_en": "On the other hand I also have to admit that...",
     "section_id": 55,
     "section_title_de": "einen Leserbrief schreiben",
@@ -23348,12 +23633,16 @@
       "اعتراف"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_andererseits_muss_ich_auch_zugeben_dass",
+    "alter_text": {
+      "phrase_fa": "از طرفی باید اعتراف کنم که..."
+    }
   },
   {
     "id": 599,
     "phrase_de": "Ich bin der Meinung/Ansicht/Auffassung, dass...",
-    "phrase_fa": "من معتقدم که.../نظر/دیدگاه من این است که...",
+    "phrase_fa": "من معتقدم که ...",
     "phrase_en": "I am of the opinion/view that...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23383,12 +23672,16 @@
       "دیدگاه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_bin_der_meinung_ansicht_dass",
+    "alter_text": {
+      "phrase_fa": "من معتقدم که.../نظر/دیدگاه من این است که..."
+    }
   },
   {
     "id": 600,
     "phrase_de": "Mein Kommentar bezieht sich auf...",
-    "phrase_fa": "نظر من مربوط به...",
+    "phrase_fa": "نظر من درباره‌ی ... است.",
     "phrase_en": "My comment refers to...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23398,7 +23691,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ",
     "example_de": "Mein Kommentar bezieht sich auf den Artikel von letzter Woche.",
     "example_fa": "نظر من به مقاله هفته گذشته اشاره دارد.",
     "example_en": "My comment refers to last week's article.",
@@ -23417,12 +23710,17 @@
       "مربوط"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mein_kommentar_bezieht_sich_auf",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "نظر من مربوط به..."
+    }
   },
   {
     "id": 601,
     "phrase_de": "Ich halte diese Idee für..., weil...",
-    "phrase_fa": "من این ایده را ... می‌دانم، زیرا...",
+    "phrase_fa": "این ایده را ... می‌دانم، چون ...",
     "phrase_en": "I consider this idea..., because...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23432,7 +23730,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "weil + Nebensatz (Verb am Ende)",
+    "structure_after": "Adjektiv ohne Endung, dann weil + Nebensatz (Verb am Ende)",
     "example_de": "Ich halte diese Idee für gefährlich, weil sie viele ausschließt.",
     "example_fa": "من این ایده را خطرناک می‌دانم، زیرا بسیاری را کنار می‌گذارد.",
     "example_en": "I consider this idea dangerous, because it excludes many people.",
@@ -23452,12 +23750,17 @@
       "زیرا"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_halte_diese_idee_fuer_weil",
+    "alter_text": {
+      "structure_after": "weil + Nebensatz (Verb am Ende)",
+      "phrase_fa": "من این ایده را ... می‌دانم، زیرا..."
+    }
   },
   {
     "id": 602,
     "phrase_de": "Die Meldung/Der Text...behandelt das Thema...",
-    "phrase_fa": "خبر/متن... درباره موضوع... است.",
+    "phrase_fa": "خبر / متن ... به موضوع ... می‌پردازد.",
     "phrase_en": "The report/text deals with the topic of...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23467,7 +23770,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Name des Themas oder Titel",
     "example_de": "Der Text behandelt das Thema Homeoffice.",
     "example_fa": "این متن موضوع دورکاری را بررسی می‌کند.",
     "example_en": "The text deals with the topic of working from home.",
@@ -23488,12 +23791,17 @@
       "موضوع"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_meldung_der_text_behandelt_das_thema",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "خبر/متن... درباره موضوع... است."
+    }
   },
   {
     "id": 603,
-    "phrase_de": "In meinen Augen ist dieses Konzept/diese Methode...,denn",
-    "phrase_fa": "به نظر من این مفهوم/این روش... است، زیرا...",
+    "phrase_de": "In meinen Augen ist dieses Konzept/diese Methode ..., denn ...",
+    "phrase_fa": "از دید من این طرح / روش ... است، چون ...",
     "phrase_en": "In my eyes this concept/method is..., because...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23503,7 +23811,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "Adjektiv ohne Endung, dann denn + Hauptsatz (Verb an Position 2)",
     "example_de": "In meinen Augen ist dieses Konzept sinnvoll, denn es spart Ressourcen.",
     "example_fa": "به نظر من این طرح منطقی است، زیرا در منابع صرفه‌جویی می‌کند.",
     "example_en": "In my eyes this concept is sensible, because it saves resources.",
@@ -23524,12 +23832,18 @@
       "زیرا"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_meinen_augen_ist_dieses_konzept_diese_methode_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+      "phrase_de": "In meinen Augen ist dieses Konzept/diese Methode...,denn",
+      "phrase_fa": "به نظر من این مفهوم/این روش... است، زیرا..."
+    }
   },
   {
     "id": 604,
-    "phrase_de": "Für/Gegen... spricht zum Beispiel das Argument,dass...",
-    "phrase_fa": "برای/علیه... مثال این استدلال که...",
+    "phrase_de": "Für/Gegen ... spricht zum Beispiel das Argument, dass ...",
+    "phrase_fa": "مثلاً این استدلال به نفع / علیه ... است که ...",
     "phrase_en": "For/against... speaks, for example, the argument that...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23539,7 +23853,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Nomen im Akkusativ in der Mitte, dann dass + Nebensatz (Verb am Ende)",
     "example_de": "Für das Verbot spricht zum Beispiel das Argument, dass die Luft sauberer wird.",
     "example_fa": "برای مثال، به نفع ممنوعیت این استدلال است که هوا پاک‌تر می‌شود.",
     "example_en": "In favour of the ban speaks, for example, the argument that the air becomes cleaner.",
@@ -23559,12 +23873,18 @@
       "استدلال"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_fuer_gegen_spricht_zum_beispiel_das_argument_dass",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_de": "Für/Gegen... spricht zum Beispiel das Argument,dass...",
+      "phrase_fa": "برای/علیه... مثال این استدلال که..."
+    }
   },
   {
     "id": 605,
     "phrase_de": "Sicher ist... für viele... sinnvoll, aber....",
-    "phrase_fa": "مطمئناً... برای بسیاری... منطقی است، اما...",
+    "phrase_fa": "مطمئناً ... برای خیلی از ... معقول است، اما ...",
     "phrase_en": "Certainly... is useful for many..., but...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23574,7 +23894,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ, dann für viele + Nomen, nach aber: Hauptsatz (Verb an Position 2)",
     "example_de": "Sicher ist das Angebot für viele Familien sinnvoll, aber es kostet zu viel.",
     "example_fa": "مطمئناً این پیشنهاد برای بسیاری از خانواده‌ها مفید است، اما بیش از حد هزینه دارد.",
     "example_en": "Certainly the offer is useful for many families, but it costs too much.",
@@ -23594,12 +23914,17 @@
       "منطقی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_sicher_ist_fuer_viele_sinnvoll_aber",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "مطمئناً... برای بسیاری... منطقی است، اما..."
+    }
   },
   {
     "id": 606,
-    "phrase_de": "In der Meldung wird zwar gesagt, dass..., aber",
-    "phrase_fa": "در خبر گفته شده که...، اما...",
+    "phrase_de": "In der Meldung wird zwar gesagt, dass ..., aber ...",
+    "phrase_fa": "در خبر گفته می‌شود که ...، اما ...",
     "phrase_en": "The report does say that..., but...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23609,7 +23934,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "dass + Nebensatz in der Mitte, dann aber + Hauptsatz",
     "example_de": "In der Meldung wird zwar gesagt, dass alles sicher ist, aber viele zweifeln daran.",
     "example_fa": "در خبر گفته می‌شود که همه چیز امن است، اما بسیاری در آن شک دارند.",
     "example_en": "The report does say that everything is safe, but many doubt it.",
@@ -23628,7 +23953,13 @@
       "گفته"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_der_meldung_wird_zwar_gesagt_dass_aber",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_de": "In der Meldung wird zwar gesagt, dass..., aber",
+      "phrase_fa": "در خبر گفته شده که...، اما..."
+    }
   },
   {
     "id": 607,
@@ -23662,12 +23993,13 @@
       "داشت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_man_sollte_auch_bedenken_dass"
   },
   {
     "id": 608,
-    "phrase_de": "Dieser Gedanke ist für viele sicher richtig/hilfreich,trotzdem...",
-    "phrase_fa": "این فکر برای بسیاری درست/مفید است، اما...",
+    "phrase_de": "Dieser Gedanke ist für viele sicher richtig/hilfreich, trotzdem ...",
+    "phrase_fa": "این فکر برای خیلی‌ها حتماً درست / مفید است، با این حال ...",
     "phrase_en": "This idea is surely right/helpful for many, nevertheless...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23677,7 +24009,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nach trotzdem: konjugiertes Verb, dann Subjekt",
     "example_de": "Dieser Gedanke ist für viele sicher hilfreich, trotzdem passt er nicht zu jedem.",
     "example_fa": "این فکر برای بسیاری قطعاً مفید است، با این حال برای همه مناسب نیست.",
     "example_en": "This idea is surely helpful for many, nevertheless it doesn't suit everyone.",
@@ -23698,12 +24030,18 @@
       "مفید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_dieser_gedanke_ist_fuer_viele_sicher_richtig_hilfreich_trotzdem",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Dieser Gedanke ist für viele sicher richtig/hilfreich,trotzdem...",
+      "phrase_fa": "این فکر برای بسیاری درست/مفید است، اما..."
+    }
   },
   {
     "id": 609,
     "phrase_de": "Für mich persönlich ist... am wichtigsten.",
-    "phrase_fa": "برای من شخصاً... مهم‌ترین است.",
+    "phrase_fa": "برای شخص من ... از همه مهم‌تر است.",
     "phrase_en": "For me personally, ... is the most important.",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23713,7 +24051,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Nominativ in der Mitte, der Satz ist vollständig",
     "example_de": "Für mich persönlich ist die Freiheit am wichtigsten.",
     "example_fa": "برای من شخصاً آزادی مهم‌ترین است.",
     "example_en": "For me personally, freedom is the most important.",
@@ -23732,12 +24070,17 @@
       "مهم‌ترین"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_fuer_mich_persoenlich_ist_am_wichtigsten",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "برای من شخصاً... مهم‌ترین است."
+    }
   },
   {
     "id": 610,
     "phrase_de": "Mein Standpunkt zu... lautet ganz klar:...",
-    "phrase_fa": "نظر من در مورد... به طور واضح این است که...",
+    "phrase_fa": "موضع من درباره‌ی ... کاملاً روشن است: ...",
     "phrase_en": "My position on... is quite clear:...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23747,7 +24090,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "Nomen im Dativ, nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Mein Standpunkt zu diesem Vorschlag lautet ganz klar: Wir brauchen mehr Zeit.",
     "example_fa": "موضع من درباره این پیشنهاد کاملاً روشن است: ما به زمان بیشتری نیاز داریم.",
     "example_en": "My position on this proposal is quite clear: we need more time.",
@@ -23766,12 +24109,17 @@
       "واضح"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mein_standpunkt_zu_lautet_ganz_klar",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "نظر من در مورد... به طور واضح این است که..."
+    }
   },
   {
     "id": 611,
     "phrase_de": "Das entscheidende Argument dafür/dagegen ist....",
-    "phrase_fa": "استدلال قاطع به نفع/علیه آن, این است که...",
+    "phrase_fa": "استدلال تعیین‌کننده به نفع / علیه آن ... است.",
     "phrase_en": "The decisive argument for/against it is...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23781,7 +24129,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Das entscheidende Argument dagegen ist der hohe Energieverbrauch.",
     "example_fa": "استدلال تعیین‌کننده علیه آن، مصرف بالای انرژی است.",
     "example_en": "The decisive argument against it is the high energy consumption.",
@@ -23803,13 +24151,18 @@
       "آن"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_entscheidende_argument_dafuer_dagegen_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "استدلال قاطع به نفع/علیه آن, این است که..."
+    }
   },
   {
     "id": 612,
-    "phrase_de": "Meine persönliche Schlussfolgerung ist,...",
+    "phrase_de": "Meine persönliche Schlussfolgerung ist, dass ...",
     "phrase_fa": "نتیجه‌گیری شخصی من این است که...",
-    "phrase_en": "My personal conclusion is...",
+    "phrase_en": "My personal conclusion is that ...",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
     "section_title_fa": "نظر نوشتن",
@@ -23818,7 +24171,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Meine persönliche Schlussfolgerung ist, dass es sich lohnt.",
     "example_fa": "نتیجه‌گیری شخصی من این است که ارزشش را دارد.",
     "example_en": "My personal conclusion is that it is worthwhile.",
@@ -23837,12 +24190,18 @@
       "شخصی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_meine_persoenliche_schlussfolgerung_ist_dass",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Meine persönliche Schlussfolgerung ist,...",
+      "phrase_en": "My personal conclusion is..."
+    }
   },
   {
     "id": 613,
-    "phrase_de": "Für mich kommt nur. ... in Frage.",
-    "phrase_fa": "برای من تنها... مورد قبول است.",
+    "phrase_de": "Für mich kommt nur ... in Frage.",
+    "phrase_fa": "برای من فقط ... قابل قبول است.",
     "phrase_en": "For me only... is an option.",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
@@ -23852,7 +24211,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Nominativ in der Mitte, der Satz ist vollständig",
     "example_de": "Für mich kommt nur die erste Variante in Frage.",
     "example_fa": "برای من فقط گزینه اول قابل‌قبول است.",
     "example_en": "For me only the first option is an option.",
@@ -23871,13 +24230,19 @@
       "قبول"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_fuer_mich_kommt_nur_in_frage",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "Für mich kommt nur. ... in Frage.",
+      "phrase_fa": "برای من تنها... مورد قبول است."
+    }
   },
   {
     "id": 614,
     "phrase_de": "Ich würde niemals/jederzeit...",
-    "phrase_fa": "من هرگز ...",
-    "phrase_en": "I would never/always...",
+    "phrase_fa": "من هرگز ... / من هر وقت لازم باشد ...",
+    "phrase_en": "I would never ... / I would ... at any time.",
     "section_id": 56,
     "section_title_de": "einen Kommentar schreiben",
     "section_title_fa": "نظر نوشتن",
@@ -23886,7 +24251,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv am Ende",
     "example_de": "Ich würde niemals bei Rot über die Ampel gehen.",
     "example_fa": "من هرگز با چراغ قرمز از خیابان رد نمی‌شوم.",
     "example_en": "I would never cross at a red light.",
@@ -23904,12 +24269,18 @@
       "هرگز"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_wuerde_niemals_jederzeit",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "من هرگز ...",
+      "phrase_en": "I would never/always..."
+    }
   },
   {
     "id": 615,
     "phrase_de": "In dem/diesem Text geht es um.../um das Thema...",
-    "phrase_fa": "در این/این متن در مورد.../موضوع... است.",
+    "phrase_fa": "این متن درباره‌ی ... / درباره‌ی موضوع ... است.",
     "phrase_en": "This text is about... / about the topic of...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -23919,7 +24290,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ",
     "example_de": "In diesem Text geht es um das Thema gesunde Ernährung.",
     "example_fa": "این متن درباره موضوع تغذیه سالم است.",
     "example_en": "This text is about the topic of healthy eating.",
@@ -23940,12 +24311,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       623
-    ]
+    ],
+    "karte": "ausdruck_in_dem_text_geht_es_um",
+    "alter_text": {
+      "phrase_fa": "در این/این متن در مورد.../موضوع... است.",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 616,
     "phrase_de": "Im ersten/zweiten/nächsten Abschnitt geht es um ...",
-    "phrase_fa": "در بخش اول/دوم/بعدی درباره... صحبت می‌شود",
+    "phrase_fa": "بخش اول / دوم / بعدی درباره‌ی ... است.",
     "phrase_en": "The first/second/next section is about...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -23955,7 +24331,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ",
     "example_de": "Im ersten Abschnitt geht es um die Ursachen des Problems.",
     "example_fa": "بخش اول درباره علل مشکل است.",
     "example_en": "The first section is about the causes of the problem.",
@@ -23977,12 +24353,17 @@
       "درباره"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_im_ersten_zweiten_naechsten_abschnitt_geht_es_um",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در بخش اول/دوم/بعدی درباره... صحبت می‌شود"
+    }
   },
   {
     "id": 617,
     "phrase_de": "Der Text/Artikel handelt von...",
-    "phrase_fa": "متن/مقاله درباره... است.",
+    "phrase_fa": "متن / مقاله درباره‌ی ... است.",
     "phrase_en": "The text/article is about...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -23992,7 +24373,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Dativ",
     "example_de": "Der Artikel handelt von der Zukunft der Arbeit.",
     "example_fa": "این مقاله درباره آینده کار است.",
     "example_en": "The article is about the future of work.",
@@ -24012,12 +24393,17 @@
       "درباره"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_text_artikel_handelt_von",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "متن/مقاله درباره... است."
+    }
   },
   {
     "id": 618,
-    "phrase_de": "Der Abschnitt... handelt von",
-    "phrase_fa": "بخش... درباره... است.",
+    "phrase_de": "Der Abschnitt ... handelt von ...",
+    "phrase_fa": "بخش ... درباره‌ی ... است.",
     "phrase_en": "The section... is about...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24027,7 +24413,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nummer oder Titel in der Mitte, dann Nomen im Dativ",
     "example_de": "Der Abschnitt zwei handelt von den Folgen des Klimawandels.",
     "example_fa": "بخش دوم درباره پیامدهای تغییرات اقلیمی است.",
     "example_en": "Section two is about the consequences of climate change.",
@@ -24046,7 +24432,13 @@
       "درباره"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_abschnitt_handelt_von",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Der Abschnitt... handelt von",
+      "phrase_fa": "بخش... درباره... است."
+    }
   },
   {
     "id": 619,
@@ -24061,7 +24453,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Das Thema des Textes ist die Digitalisierung der Schulen.",
     "example_fa": "موضوع متن، دیجیتالی شدن مدارس است.",
     "example_en": "The topic of the text is the digitalization of schools.",
@@ -24080,12 +24472,16 @@
       "متن"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_thema_des_textes_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 620,
     "phrase_de": "Anschließend/Danach/Im Anschluss daran wird...beschrieben/dargestellt/erläutert/darauf eingegangen,...",
-    "phrase_fa": "سپس/بعد/در ادامه توضیح داده می‌شود که...",
+    "phrase_fa": "سپس / بعد / در ادامه ... توصیف / شرح / توضیح داده می‌شود / به این پرداخته می‌شود که ...",
     "phrase_en": "Subsequently/Afterwards, ... is described/presented/explained/addressed,...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24095,7 +24491,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ in der Mitte oder wie/dass + Nebensatz (Verb am Ende)",
     "example_de": "Anschließend wird beschrieben, wie die Lösung aussehen könnte.",
     "example_fa": "سپس توضیح داده می‌شود که راه‌حل چگونه می‌تواند باشد.",
     "example_en": "Subsequently it is described what the solution could look like.",
@@ -24119,12 +24515,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       626
-    ]
+    ],
+    "karte": "ausdruck_anschliessend_danach_im_anschluss_daran_wird_beschrieben_dargestellt_erlaeutert_darauf_eingegangen",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "سپس/بعد/در ادامه توضیح داده می‌شود که..."
+    }
   },
   {
     "id": 621,
     "phrase_de": "Der Text behandelt die Themen.../die Frage,...",
-    "phrase_fa": "متن به موضوعات.../سوال... می‌پردازد.",
+    "phrase_fa": "متن به موضوع‌های ... / به این پرسش می‌پردازد که ...",
     "phrase_en": "The text deals with the topics... / the question...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24134,7 +24535,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen oder indirekte Frage (Verb am Ende)",
     "example_de": "Der Text behandelt die Frage, wie wir in Zukunft wohnen werden.",
     "example_fa": "متن این پرسش را بررسی می‌کند که در آینده چگونه زندگی خواهیم کرد.",
     "example_en": "The text deals with the question of how we will live in the future.",
@@ -24155,12 +24556,17 @@
       "می‌پردازد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_text_behandelt_die_themen_die_frage",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "متن به موضوعات.../سوال... می‌پردازد."
+    }
   },
   {
     "id": 622,
     "phrase_de": "Die Hauptaussage/wichtigste Aussage ist:...",
-    "phrase_fa": "پیام اصلی/مهم‌ترین پیام این است:...",
+    "phrase_fa": "پیام اصلی / مهم‌ترین گفته این است: ...",
     "phrase_en": "The main statement is:...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24170,7 +24576,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Die wichtigste Aussage ist: Ohne Wasser gibt es kein Leben.",
     "example_fa": "مهم‌ترین گفته این است: بدون آب زندگی وجود ندارد.",
     "example_en": "The main statement is: without water there is no life.",
@@ -24190,7 +24596,12 @@
       "مهم‌ترین"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_hauptaussage_wichtigste_aussage_ist",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "پیام اصلی/مهم‌ترین پیام این است:..."
+    }
   },
   {
     "id": 623,
@@ -24205,7 +24616,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Name des Themas oder Titel",
     "example_de": "Der Text befasst sich mit dem Thema Migration.",
     "example_fa": "متن به موضوع مهاجرت می‌پردازد.",
     "example_en": "The text deals with the topic of migration.",
@@ -24227,12 +24638,16 @@
     "formality_pair_id": null,
     "synonym_ids": [
       615
-    ]
+    ],
+    "karte": "ausdruck_text_befasst_sich_mit_dem_thema",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 624,
     "phrase_de": "Der Text nennt folgende Beispiele: ...",
-    "phrase_fa": "متن مثال‌های زیر را می‌آورد: ...",
+    "phrase_fa": "متن این مثال‌ها را می‌آورد: ...",
     "phrase_en": "The text gives the following examples:...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24242,7 +24657,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Der Text nennt folgende Beispiele: Schulen, Krankenhäuser und Ämter.",
     "example_fa": "متن این مثال‌ها را می‌آورد: مدارس، بیمارستان‌ها و ادارات.",
     "example_en": "The text gives the following examples: schools, hospitals and public offices.",
@@ -24263,7 +24678,12 @@
       "می‌آورد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_text_nennt_folgende_beispiele",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "متن مثال‌های زیر را می‌آورد: ..."
+    }
   },
   {
     "id": 625,
@@ -24297,12 +24717,13 @@
       "ادعا"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_im_text_wird_behauptet_dass"
   },
   {
     "id": 626,
     "phrase_de": "Es wird erklärt/erläutert/beschrieben/dargelegt,.....",
-    "phrase_fa": "توضیح داده/شرح داده/توصیف شده که...",
+    "phrase_fa": "توضیح / شرح داده / توصیف / تشریح می‌شود که ...",
     "phrase_en": "It is explained/described/set out that...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24312,7 +24733,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "indirekte Frage mit W-Wort oder dass + Nebensatz (Verb am Ende)",
     "example_de": "Es wird erklärt, wie das neue System funktioniert.",
     "example_fa": "توضیح داده می‌شود که سیستم جدید چگونه کار می‌کند.",
     "example_en": "It is explained how the new system works.",
@@ -24335,12 +24756,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       620
-    ]
+    ],
+    "karte": "ausdruck_es_wird_erklaert_erlaeutert_beschrieben_dargelegt",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "توضیح داده/شرح داده/توصیف شده که..."
+    }
   },
   {
     "id": 627,
     "phrase_de": "Zunächst wird... dargestellt/erklärt, dann folgt...",
-    "phrase_fa": "ابتدا... توضیح داده شده، سپس...",
+    "phrase_fa": "ابتدا ... شرح / توضیح داده می‌شود، سپس ... می‌آید.",
     "phrase_en": "First..., is presented/explained, then follows...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24350,7 +24776,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ in der Mitte und am Ende",
     "example_de": "Zunächst wird das Problem dargestellt, dann folgt die Lösung.",
     "example_fa": "ابتدا مشکل شرح داده می‌شود، سپس راه‌حل می‌آید.",
     "example_en": "First the problem is presented, then follows the solution.",
@@ -24371,12 +24797,17 @@
       "سپس"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_zunaechst_wird_dargestellt_erklaert_dann_folgt",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "ابتدا... توضیح داده شده، سپس..."
+    }
   },
   {
     "id": 628,
     "phrase_de": "Ich finde besonders auffällig/bemerkenswert, dass...",
-    "phrase_fa": "به نظر من به خصوص برجسته/قابل توجه است که...",
+    "phrase_fa": "به نظرم به‌ویژه چشمگیر / قابل توجه است که ...",
     "phrase_en": "I find it particularly striking/remarkable that...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24408,12 +24839,16 @@
       "توجه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_finde_besonders_auffaellig_bemerkenswert_dass",
+    "alter_text": {
+      "phrase_fa": "به نظر من به خصوص برجسته/قابل توجه است که..."
+    }
   },
   {
     "id": 629,
     "phrase_de": "Am besten gefällt mir...",
-    "phrase_fa": "بیشتر از همه دوست دارم...",
+    "phrase_fa": "بیشتر از همه از ... خوشم می‌آید.",
     "phrase_en": "What I like best is...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24423,7 +24858,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Am besten gefällt mir der letzte Absatz.",
     "example_fa": "بیشتر از همه از پاراگراف آخر خوشم می‌آید.",
     "example_en": "What I like best is the last paragraph.",
@@ -24443,12 +24878,17 @@
       "دوست"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_am_besten_gefaellt_mir",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "بیشتر از همه دوست دارم..."
+    }
   },
   {
     "id": 630,
     "phrase_de": "Folgendes Beispiel wird angeführt:...",
-    "phrase_fa": "مثال زیر آورده شده است:...",
+    "phrase_fa": "این مثال آورده می‌شود: ...",
     "phrase_en": "The following example is given:...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24458,7 +24898,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Folgendes Beispiel wird angeführt: die Stadt Freiburg.",
     "example_fa": "این مثال آورده می‌شود: شهر فرایبورگ.",
     "example_en": "The following example is given: the city of Freiburg.",
@@ -24482,13 +24922,18 @@
       642,
       644,
       648
-    ]
+    ],
+    "karte": "ausdruck_folgendes_beispiel_wird_angefuehrt",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "مثال زیر آورده شده است:..."
+    }
   },
   {
     "id": 631,
-    "phrase_de": "Die Beispiele zeigen/machen deutlich,...",
-    "phrase_fa": "مثال‌ها نشان می‌دهند که...",
-    "phrase_en": "The examples show/make clear...",
+    "phrase_de": "Die Beispiele zeigen / machen deutlich, dass/wie ...",
+    "phrase_fa": "مثال‌ها نشان می‌دهند / روشن می‌کنند که / چطور ...",
+    "phrase_en": "The examples show / make clear that/how ...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
     "section_title_fa": "یک متن را خلاصه کردن و بحث درباره آن",
@@ -24497,7 +24942,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass/wie + Nebensatz (Verb am Ende)",
     "example_de": "Die Beispiele machen deutlich, wie ernst die Lage ist.",
     "example_fa": "مثال‌ها روشن می‌کنند که وضعیت چقدر جدی است.",
     "example_en": "The examples make clear how serious the situation is.",
@@ -24517,12 +24962,19 @@
       "می‌دهند"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_beispiele_zeigen_machen_deutlich_dass_wie",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Die Beispiele zeigen/machen deutlich,...",
+      "phrase_fa": "مثال‌ها نشان می‌دهند که...",
+      "phrase_en": "The examples show/make clear..."
+    }
   },
   {
     "id": 632,
     "phrase_de": "Ein wichtiges Ergebnis aus dem Text ist für mich...",
-    "phrase_fa": "یک نتیجه مهم از متن برای من... است.",
+    "phrase_fa": "یک نتیجه‌ی مهم متن برای من ... است.",
     "phrase_en": "An important finding from the text for me is...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24532,7 +24984,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Ein wichtiges Ergebnis aus dem Text ist für mich die Rolle der Familie.",
     "example_fa": "یک نتیجه مهم متن برای من نقش خانواده است.",
     "example_en": "An important finding from the text for me is the role of the family.",
@@ -24552,12 +25004,17 @@
       "متن"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ein_wichtiges_ergebnis_aus_dem_text_ist_fuer_mich",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "یک نتیجه مهم از متن برای من... است."
+    }
   },
   {
     "id": 633,
     "phrase_de": "Ein wesentlicher Aspekt/Eine wichtige Aussage ist...",
-    "phrase_fa": "یک جنبه مهم/یک پیام مهم این است که...",
+    "phrase_fa": "یک جنبه‌ی اساسی / یک گفته‌ی مهم ... است.",
     "phrase_en": "An essential aspect / an important statement is...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24567,7 +25024,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Ein wesentlicher Aspekt ist die Finanzierung.",
     "example_fa": "یک جنبه اساسی، تأمین مالی است.",
     "example_en": "An essential aspect is the funding.",
@@ -24587,7 +25044,12 @@
       "پیام"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ein_wesentlicher_aspekt_eine_wichtige_aussage_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "یک جنبه مهم/یک پیام مهم این است که..."
+    }
   },
   {
     "id": 634,
@@ -24602,7 +25064,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Dativ, dann konjugiertes Verb und Subjekt",
     "example_de": "Laut dem Autor wird sich das Problem verschärfen.",
     "example_fa": "به گفته نویسنده، مشکل شدیدتر خواهد شد.",
     "example_en": "According to the author, the problem will get worse.",
@@ -24621,7 +25083,11 @@
       "نظر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_laut_xy",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 635,
@@ -24655,12 +25121,13 @@
       "کرده‌ام"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_erlebt_dass"
   },
   {
     "id": 636,
     "phrase_de": "Aus meiner Erfahrung kann ich dazu nur sagen, dass..",
-    "phrase_fa": "از تجربه خودم می‌توانم بگویم که...",
+    "phrase_fa": "از روی تجربه‌ام در این باره فقط می‌توانم بگویم که ...",
     "phrase_en": "From my experience I can only say that...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24691,12 +25158,16 @@
       "بگویم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_aus_meiner_erfahrung_kann_ich_dazu_nur_sagen_dass",
+    "alter_text": {
+      "phrase_fa": "از تجربه خودم می‌توانم بگویم که..."
+    }
   },
   {
     "id": 637,
     "phrase_de": "Ich habe immer wieder festgestellt, dass...",
-    "phrase_fa": "من همیشه متوجه شده‌ام که...",
+    "phrase_fa": "بارها و بارها متوجه شده‌ام که ...",
     "phrase_en": "I have repeatedly found that...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24726,13 +25197,17 @@
       "شده‌ام"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_immer_wieder_festgestellt_dass",
+    "alter_text": {
+      "phrase_fa": "من همیشه متوجه شده‌ام که..."
+    }
   },
   {
     "id": 638,
-    "phrase_de": "Zum Thema bin ich der Ansicht, dass....",
-    "phrase_fa": "در مورد موضوع... نظر من این است که...",
-    "phrase_en": "On the topic I hold the view that...",
+    "phrase_de": "Zum Thema ... bin ich der Ansicht, dass ...",
+    "phrase_fa": "درباره‌ی موضوع ... معتقدم که ...",
+    "phrase_en": "On the topic of ..., I am of the opinion that ...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
     "section_title_fa": "یک متن را خلاصه کردن و بحث درباره آن",
@@ -24760,12 +25235,18 @@
       "نظر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_zum_thema_bin_ich_der_ansicht_dass",
+    "alter_text": {
+      "phrase_de": "Zum Thema bin ich der Ansicht, dass....",
+      "phrase_fa": "در مورد موضوع... نظر من این است که...",
+      "phrase_en": "On the topic I hold the view that..."
+    }
   },
   {
     "id": 639,
     "phrase_de": "Ich meine/finde, dass....",
-    "phrase_fa": "من معتقدم که.../نظر من این است که...",
+    "phrase_fa": "به نظر من ...",
     "phrase_en": "I think/find that...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24794,12 +25275,16 @@
       "نظر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_denke_meine_finde_dass",
+    "alter_text": {
+      "phrase_fa": "من معتقدم که.../نظر من این است که..."
+    }
   },
   {
     "id": 640,
     "phrase_de": "Meiner Meinung/Ansicht nach...",
-    "phrase_fa": "نظر/دیدگاه من این است که...",
+    "phrase_fa": "به نظر من ...",
     "phrase_en": "In my opinion...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24809,7 +25294,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Meiner Ansicht nach fehlt ein wichtiger Punkt.",
     "example_fa": "به نظر من یک نکته مهم جا افتاده است.",
     "example_en": "In my view, an important point is missing.",
@@ -24828,12 +25313,17 @@
       "دیدگاه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_meiner_meinung_nach",
+    "alter_text": {
+      "phrase_fa": "نظر/دیدگاه من این است که...",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 641,
     "phrase_de": "Aus meiner Position kann ich zustimmen, dass....",
-    "phrase_fa": "از موقعیت خود می‌توانم بگویم که...",
+    "phrase_fa": "از جایگاه خودم می‌توانم موافقت کنم که ...",
     "phrase_en": "From my position I can agree that...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24863,12 +25353,16 @@
       "بگویم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_aus_meiner_position_kann_ich_zustimmen_dass",
+    "alter_text": {
+      "phrase_fa": "از موقعیت خود می‌توانم بگویم که..."
+    }
   },
   {
     "id": 642,
     "phrase_de": "Dazu fällt mir folgendes Beispiel ein:...",
-    "phrase_fa": "این مثال به ذهنم می‌رسد:...",
+    "phrase_fa": "در این باره این مثال به ذهنم می‌رسد: ...",
     "phrase_en": "The following example comes to mind:...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -24878,7 +25372,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Dazu fällt mir folgendes Beispiel ein: mein alter Schulweg.",
     "example_fa": "در این باره این مثال به ذهنم می‌رسد: مسیر قدیمی مدرسه‌ام.",
     "example_en": "The following example comes to mind: my old way to school.",
@@ -24902,7 +25396,12 @@
       630,
       644,
       648
-    ]
+    ],
+    "karte": "ausdruck_dazu_faellt_mir_folgendes_beispiel_ein",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "این مثال به ذهنم می‌رسد:..."
+    }
   },
   {
     "id": 643,
@@ -24935,7 +25434,8 @@
       "معتقدم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_glaube_meine_denke_auch_dass"
   },
   {
     "id": 644,
@@ -24950,7 +25450,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Ich möchte folgendes Beispiel anführen: die Nachbarschaftshilfe in unserem Viertel.",
     "example_fa": "می‌خواهم این مثال را بیاورم: کمک همسایگی در محله ما.",
     "example_en": "I would like to give the following example: the neighbourhood help in our quarter.",
@@ -24974,12 +25474,16 @@
       630,
       642,
       648
-    ]
+    ],
+    "karte": "ausdruck_dazu_moechte_ich_gerne_folgendes_beispiel_anfuehren",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste"
+    }
   },
   {
     "id": 645,
     "phrase_de": "Ich sehe es genauso, dass...",
-    "phrase_fa": "من کاملاً با این موضوع موافقم که...",
+    "phrase_fa": "من هم همین‌طور فکر می‌کنم که ...",
     "phrase_en": "I see it the same way, that...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -25008,12 +25512,16 @@
       "موافقم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_sehe_es_genauso_dass",
+    "alter_text": {
+      "phrase_fa": "من کاملاً با این موضوع موافقم که..."
+    }
   },
   {
     "id": 646,
     "phrase_de": "Ein Beispiel hierfür ist:...",
-    "phrase_fa": "یک مثال برای این موضوع:...",
+    "phrase_fa": "یک مثال برای این: ...",
     "phrase_en": "An example of this is:...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -25023,7 +25531,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Ein Beispiel hierfür ist: das kostenlose Mittagessen an Schulen.",
     "example_fa": "یک مثال برای این: ناهار رایگان در مدارس.",
     "example_en": "An example of this is: free lunch at schools.",
@@ -25042,12 +25550,17 @@
       "موضوع"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ein_beispiel_hierfuer_ist",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "یک مثال برای این موضوع:..."
+    }
   },
   {
     "id": 647,
     "phrase_de": "Ich verstehe das völlig/gut/...",
-    "phrase_fa": "من کاملاً/خوب/... این موضوع را درک می‌کنم.",
+    "phrase_fa": "این را کاملاً / خوب / ... درک می‌کنم.",
     "phrase_en": "I completely/well understand that...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -25057,7 +25570,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich verstehe das gut, mir ging es genauso.",
     "example_fa": "این را خوب می‌فهمم، برای من هم همین‌طور بود.",
     "example_en": "I understand that well; it was the same for me.",
@@ -25077,12 +25590,17 @@
       "درک"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_verstehe_das_voellig_gut",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "من کاملاً/خوب/... این موضوع را درک می‌کنم."
+    }
   },
   {
     "id": 648,
     "phrase_de": "Als Beispiel kann man Folgendes nennen:...",
-    "phrase_fa": "به عنوان مثال می‌توان نام برد:...",
+    "phrase_fa": "به‌عنوان مثال می‌توان این را نام برد: ...",
     "phrase_en": "As an example one can mention the following:...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -25092,7 +25610,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Als Beispiel kann man Folgendes nennen: die neuen Radwege.",
     "example_fa": "به‌عنوان مثال می‌توان این را نام برد: مسیرهای جدید دوچرخه.",
     "example_en": "As an example one can mention the following: the new bike paths.",
@@ -25118,7 +25636,12 @@
       630,
       642,
       644
-    ]
+    ],
+    "karte": "ausdruck_als_beispiel_kann_man_folgendes_nennen",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "به عنوان مثال می‌توان نام برد:..."
+    }
   },
   {
     "id": 649,
@@ -25133,7 +25656,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich halte diese Aussage für einleuchtend.",
     "example_fa": "من این گفته را منطقی می‌دانم.",
     "example_en": "I consider this statement plausible.",
@@ -25157,12 +25680,16 @@
     "formality_pair_id": null,
     "synonym_ids": [
       660
-    ]
+    ],
+    "karte": "ausdruck_ich_halte_diese_meinung_fuer_richtig_falsch_weil",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 650,
     "phrase_de": "Ich muss da an...denken.",
-    "phrase_fa": "باید به... فکر کنم.",
+    "phrase_fa": "این مرا یاد ... می‌اندازد.",
     "phrase_en": "That makes me think of...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -25172,9 +25699,9 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "an + Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ich muss da an meine eigene Schulzeit denken.",
-    "example_fa": "این من را به یاد دوران مدرسه خودم می‌اندازد.",
+    "example_fa": "این مرا یاد دوران مدرسه‌ی خودم می‌اندازد.",
     "example_en": "That makes me think of my own school days.",
     "fill_blank_target": "Ich muss da",
     "distractors": [
@@ -25190,7 +25717,13 @@
       "فکر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_muss_da_an_denken",
+    "alter_text": {
+      "example_fa": "این من را به یاد دوران مدرسه خودم می‌اندازد.",
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "باید به... فکر کنم."
+    }
   },
   {
     "id": 651,
@@ -25205,7 +25738,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Dazu habe ich eine andere Meinung: Ich finde die Regel sinnvoll.",
     "example_fa": "در این باره نظر دیگری دارم: من این قانون را منطقی می‌دانم.",
     "example_en": "On this I have a different opinion: I think the rule is sensible.",
@@ -25224,12 +25757,16 @@
       "متفاوتی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_dazu_habe_ich_eine_andere_meinung_und_zwar",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste"
+    }
   },
   {
     "id": 652,
     "phrase_de": "Zusammenfassend kann man sagen, dass....",
-    "phrase_fa": "به طور خلاصه می‌توان گفت که...",
+    "phrase_fa": "در جمع‌بندی می‌توان گفت که ...",
     "phrase_en": "In summary one can say that...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -25259,12 +25796,16 @@
       "گفت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_zusammenfassend_kann_man_sagen_dass",
+    "alter_text": {
+      "phrase_fa": "به طور خلاصه می‌توان گفت که..."
+    }
   },
   {
     "id": 653,
     "phrase_de": "Als Hauptaussage lässt sich festhalten, dass...",
-    "phrase_fa": "به عنوان نتیجه اصلی می‌توان گفت که...",
+    "phrase_fa": "به‌عنوان پیام اصلی می‌توان گفت که ...",
     "phrase_en": "As the main statement one can note that...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -25296,12 +25837,16 @@
       "گفت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_als_hauptaussage_laesst_sich_festhalten_dass",
+    "alter_text": {
+      "phrase_fa": "به عنوان نتیجه اصلی می‌توان گفت که..."
+    }
   },
   {
     "id": 654,
     "phrase_de": "Ich bin nicht sicher, ob...",
-    "phrase_fa": "مطمئن نیستم که...",
+    "phrase_fa": "مطمئن نیستم که ... یا نه.",
     "phrase_en": "I'm not sure whether...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -25311,9 +25856,9 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "ob + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "ob + Nebensatz (Verb am Ende)",
     "example_de": "Ich bin nicht sicher, ob der Autor recht hat.",
-    "example_fa": "مطمئن نیستم که آیا نویسنده حق دارد.",
+    "example_fa": "مطمئن نیستم که حق با نویسنده است یا نه.",
     "example_en": "I'm not sure whether the author is right.",
     "fill_blank_target": "Ich bin nicht sicher, ob",
     "distractors": [
@@ -25330,13 +25875,19 @@
       "نیستم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_bin_nicht_sicher_ob",
+    "alter_text": {
+      "example_fa": "مطمئن نیستم که آیا نویسنده حق دارد.",
+      "structure_after": "ob + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "مطمئن نیستم که..."
+    }
   },
   {
     "id": 655,
-    "phrase_de": "Insgesamt zeigt sich...",
-    "phrase_fa": "به طور کلی نشان می‌دهد که...",
-    "phrase_en": "Overall it turns out...",
+    "phrase_de": "Insgesamt zeigt sich, dass ...",
+    "phrase_fa": "در مجموع معلوم می‌شود که ...",
+    "phrase_en": "Overall it turns out that ...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
     "section_title_fa": "یک متن را خلاصه کردن و بحث درباره آن",
@@ -25345,7 +25896,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Insgesamt zeigt sich, dass die Meinungen geteilt sind.",
     "example_fa": "در مجموع مشخص می‌شود که نظرها متفاوت‌اند.",
     "example_en": "Overall it turns out that opinions are divided.",
@@ -25365,13 +25916,20 @@
       "می‌دهد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_insgesamt_zeigt_sich_dass",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Insgesamt zeigt sich...",
+      "phrase_fa": "به طور کلی نشان می‌دهد که...",
+      "phrase_en": "Overall it turns out..."
+    }
   },
   {
     "id": 656,
-    "phrase_de": "Abschließend kann man sagen,...",
+    "phrase_de": "Abschließend kann man sagen, dass ...",
     "phrase_fa": "در پایان می‌توان گفت که...",
-    "phrase_en": "In conclusion one can say...",
+    "phrase_en": "In conclusion one can say that ...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
     "section_title_fa": "یک متن را خلاصه کردن و بحث درباره آن",
@@ -25380,7 +25938,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Abschließend kann man sagen, dass noch viel zu tun bleibt.",
     "example_fa": "در پایان می‌توان گفت که هنوز کارهای زیادی باقی مانده است.",
     "example_en": "In conclusion one can say that much remains to be done.",
@@ -25400,12 +25958,18 @@
       "گفت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_abschliessend_kann_man_sagen_dass",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Abschließend kann man sagen,...",
+      "phrase_en": "In conclusion one can say..."
+    }
   },
   {
     "id": 657,
     "phrase_de": "Da möchte ich widersprechen, denn...",
-    "phrase_fa": "با این نظر مخالفم، چون...",
+    "phrase_fa": "اینجا می‌خواهم مخالفت کنم، چون ...",
     "phrase_en": "I would like to disagree there, because...",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -25415,7 +25979,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Da möchte ich widersprechen, denn das Beispiel passt nicht.",
     "example_fa": "اینجا می‌خواهم مخالفت کنم، زیرا این مثال مناسب نیست.",
     "example_en": "I would like to disagree there, because the example doesn't fit.",
@@ -25434,12 +25998,17 @@
       "مخالفم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_da_moechte_ich_widersprechen_weil",
+    "alter_text": {
+      "phrase_fa": "با این نظر مخالفم، چون...",
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)"
+    }
   },
   {
     "id": 658,
     "phrase_de": "Ich verstehe das überhaupt nicht.",
-    "phrase_fa": "من اصلاً این را نمی‌فهمم.",
+    "phrase_fa": "اصلاً این را نمی‌فهمم.",
     "phrase_en": "I don't understand that at all.",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -25449,7 +26018,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich verstehe das überhaupt nicht, kannst du es erklären?",
     "example_fa": "من اصلاً این را نمی‌فهمم، می‌توانی توضیح بدهی؟",
     "example_en": "I don't understand that at all; can you explain it?",
@@ -25468,12 +26037,17 @@
       "نمی‌فهمم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_verstehe_das_ueberhaupt_nicht",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "من اصلاً این را نمی‌فهمم."
+    }
   },
   {
     "id": 659,
     "phrase_de": "Ich kann dem nicht zustimmen.",
-    "phrase_fa": "نمی‌توانم با این موضوع موافقت کنم.",
+    "phrase_fa": "نمی‌توانم با این موافق باشم.",
     "phrase_en": "I can't agree with that.",
     "section_id": 57,
     "section_title_de": "einen Text zusammenfassen und darüber diskutieren",
@@ -25483,7 +26057,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich kann dem nicht zustimmen, die Fakten fehlen.",
     "example_fa": "نمی‌توانم با این موافق باشم، واقعیت‌ها ارائه نشده‌اند.",
     "example_en": "I can't agree with that; the facts are missing.",
@@ -25503,7 +26077,12 @@
       "موافقت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_kann_dem_nicht_zustimmen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "نمی‌توانم با این موضوع موافقت کنم."
+    }
   },
   {
     "id": 660,
@@ -25518,7 +26097,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich halte diese Vorstellung für falsch.",
     "example_fa": "من این تصور را اشتباه می‌دانم.",
     "example_en": "I consider this idea wrong.",
@@ -25542,7 +26121,11 @@
     "formality_pair_id": null,
     "synonym_ids": [
       649
-    ]
+    ],
+    "karte": "ausdruck_ich_halte_diese_meinung_fuer_richtig_falsch_weil",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 661,

@@ -268,7 +268,74 @@
   "verbinden": "verb_verbinden_10",
   "vergleichbar": "adjektiv_vergleichbar_mit",
   "vergleichen mit": "verb_vergleichen_mit",
-  "wesentlich": "adjektiv_wesentlich"
+  "wesentlich": "adjektiv_wesentlich",
+  "zeigen": "verb_zeigen_2",
+  "der Abschnitt": "nomen_abschnitt",
+  "das Auge": "nomen_auge",
+  "die Autorin": "nomen_autorin",
+  "der Einfall": "nomen_einfall",
+  "das Familiendrama": "nomen_familiendrama",
+  "der Film": "nomen_film",
+  "die Forschung": "nomen_forschung",
+  "das Genre": "nomen_genre",
+  "das Geschehen": "nomen_geschehen",
+  "die Geschichte": "nomen_geschichte_2",
+  "die Handlung": "nomen_handlung_2",
+  "der Hauptdarsteller": "nomen_hauptdarsteller",
+  "die Hauptperson": "nomen_hauptperson",
+  "der Kommentar": "nomen_kommentar_2",
+  "das Konzept": "nomen_konzept_2",
+  "der Krimi": "nomen_krimi",
+  "die Meldung": "nomen_meldung",
+  "die Methode": "nomen_methode",
+  "der Mittelpunkt": "nomen_mittelpunkt",
+  "der Regisseur": "nomen_regisseur",
+  "die Regisseurin": "nomen_regisseurin",
+  "die Rubrik": "nomen_rubrik",
+  "der Schauplatz": "nomen_schauplatz",
+  "der Schauspieler": "nomen_schauspieler",
+  "die Schlussfolgerung": "nomen_schlussfolgerung",
+  "die Sorge": "nomen_sorge",
+  "die Spannung": "nomen_spannung",
+  "der Spielfilm": "nomen_spielfilm",
+  "die Szene": "nomen_szene",
+  "die Unterhaltung": "nomen_unterhaltung_3",
+  "die Ursache": "nomen_ursache",
+  "die Vielfalt": "nomen_vielfalt",
+  "die Welt": "nomen_welt_4",
+  "das Werk": "nomen_werk_3",
+  "der Wissenschaftler": "nomen_wissenschaftler",
+  "anschließend": "adjektiv_anschliessend",
+  "sich befassen mit": "verb_sich_befassen_mit",
+  "beschreiben": "verb_beschreiben_2",
+  "sich beziehen auf": "verb_sich_beziehen_auf",
+  "bloß": "adjektiv_bloss",
+  "dadurch": "adverb_dadurch_2",
+  "danach": "adverb_danach",
+  "einfallen": "verb_einfallen",
+  "erklären": "verb_erklaeren",
+  "folgen": "verb_folgen_3",
+  "führen": "verb_fuehren",
+  "handeln von": "verb_handeln_von",
+  "herausfinden": "verb_herausfinden_2",
+  "kennen": "verb_kennen",
+  "klassisch": "adjektiv_klassisch",
+  "kurzweilig": "adjektiv_kurzweilig",
+  "lauten": "verb_lauten",
+  "sich lesen": "verb_lesen",
+  "liegen an": "verb_liegen_8",
+  "modern": "adjektiv_modern",
+  "oberflächlich": "adjektiv_oberflaechlich",
+  "schlüssig": "adjektiv_schluessig",
+  "spannend": "adjektiv_spannend",
+  "spielen": "verb_spielen",
+  "tiefsinnig": "adjektiv_tiefsinnig",
+  "ungewöhnlich": "adjektiv_ungewoehnlich",
+  "unrealistisch": "adjektiv_unrealistisch",
+  "unterhaltsam": "adjektiv_unterhaltsam",
+  "wechseln": "verb_wechseln",
+  "zugeben": "verb_zugeben",
+  "zuordnen": "verb_zuordnen"
  },
  "links_zeile": [
   [
@@ -1005,6 +1072,56 @@
    444,
    "so",
    null
+  ],
+  [
+   650,
+   "da",
+   null
+  ],
+  [
+   552,
+   "gehen",
+   "verb_gehen_14"
+  ],
+  [
+   616,
+   "gehen",
+   "verb_gehen_14"
+  ],
+  [
+   614,
+   "werden",
+   "verb_werden_7"
+  ],
+  [
+   549,
+   "von",
+   "praeposition_von"
+  ],
+  [
+   565,
+   "wie",
+   "adverb_wie"
+  ],
+  [
+   582,
+   "wie",
+   "adverb_wie"
+  ],
+  [
+   576,
+   "wie",
+   "konjunktion_wie"
+  ],
+  [
+   610,
+   "der Standpunkt",
+   "nomen_standpunkt"
+  ],
+  [
+   571,
+   "finden",
+   "verb_finden"
   ]
  ],
  "ipa": {
@@ -1276,7 +1393,57 @@
   "werte": "ˈveːɐ̯tə",
   "zeigt": "t͡saɪ̯kt",
   "ärgere": "ˈɛʁɡəʁə",
-  "übereinstimmungen": "yːbɐˈʔaɪ̯nˌʃtɪmʊŋən"
+  "übereinstimmungen": "yːbɐˈʔaɪ̯nˌʃtɪmʊŋən",
+  "angeführt": "ˈanɡəˌfyːɐ̯t",
+  "aufgebaut": "ˈaʊ̯fɡəˌbaʊ̯t",
+  "aussagen": "ˈaʊ̯sˌzaːɡn̩",
+  "behandelt": "bəˈhandl̩t",
+  "behauptet": "bəˈhaʊ̯ptət",
+  "bereits": "bəˈʁaɪ̯t͡s",
+  "beschrieben": "bəˈʃʁiːbn̩",
+  "bezieht": "bəˈt͡siːt",
+  "dargestellt": "ˈdaːɐ̯ɡəˌʃtɛlt",
+  "durchaus": "dʊʁçˈʔaʊ̯s",
+  "durchdacht": "dʊʁçˈdaxt",
+  "einfälle": "ˈaɪ̯nˌfɛlə",
+  "entscheidende": "ɛntˈʃaɪ̯dn̩də",
+  "erfährt": "ɛɐ̯ˈfɛːɐ̯t",
+  "erklärt": "ɛɐ̯ˈklɛːɐ̯t",
+  "films": "fɪlms",
+  "folgender": "ˈfɔlɡn̩dɐ",
+  "forschungen": "ˈfɔʁʃʊŋən",
+  "gestoßen": "ɡəˈʃtoːsn̩",
+  "großem": "ˈɡʁoːsəm",
+  "hauptaussage": "ˈhaʊ̯ptʔaʊ̯sˌzaːɡə",
+  "hauptpersonen": "ˈhaʊ̯ptpɛʁˌzoːnən",
+  "heraus": "hɛˈʁaʊ̯s",
+  "herausgefunden": "hɛˈʁaʊ̯sɡəˌfʊndn̩",
+  "hierfür": "ˈhiːɐ̯fyːɐ̯",
+  "interessantes": "ɪntəʁɛˈsantəs",
+  "kennt": "kɛnt",
+  "komödie": "koˈmøːdi̯ə",
+  "lautet": "ˈlaʊ̯tət",
+  "lesenswertes": "ˈleːzn̩sˌveːɐ̯təs",
+  "leuten": "ˈlɔɪ̯tn̩",
+  "liegt": "liːkt",
+  "liest": "liːst",
+  "mach": "max",
+  "nennt": "nɛnt",
+  "neuesten": "ˈnɔɪ̯əstn̩",
+  "niemals": "ˈniːmaːls",
+  "persönliche": "pɛʁˈzøːnlɪçə",
+  "spielt": "ʃpiːlt",
+  "szenen": "ˈst͡seːnən",
+  "textes": "ˈtɛkstəs",
+  "unterstreichen": "ʊntɐˈʃtʁaɪ̯çn̩",
+  "verschiedenartigkeit": "fɛɐ̯ˈʃiːdn̩ˌʔaːɐ̯tɪçkaɪ̯t",
+  "wechselnden": "ˈvɛksl̩ndn̩",
+  "wesentlicher": "ˈveːzn̩tlɪçɐ",
+  "wichtiges": "ˈvɪçtɪɡəs",
+  "wieder": "ˈviːdɐ",
+  "wissenschaftlern": "ˈvɪsn̩ʃaftlɐn",
+  "öfter": "ˈœftɐ",
+  "dadurch": "daˈdʊʁç"
  },
  "sprich": {
   "12": "hat folgenden Grund",
@@ -1321,7 +1488,24 @@
   "509": "Die Grafik stammt von",
   "510": "In der Grafik werden verglichen",
   "514": "Die Angaben erfolgen in",
-  "515": "Im Vergleich zu"
+  "515": "Im Vergleich zu",
+  "541": "Das Buch liest sich spannend",
+  "543": "Es ist ein Krimi",
+  "544": "Der Film ist eine moderne Komödie",
+  "558": "Schauplatz des Films ist",
+  "561": "Im Mittelpunkt steht",
+  "562": "Die Hauptpersonen sind",
+  "571": "Dafür lässt sich durchaus ein Grund finden zum Beispiel",
+  "604": "Für spricht zum Beispiel das Argument dass",
+  "620": "Anschließend wird beschrieben",
+  "621": "Der Text behandelt die Frage",
+  "631": "Die Beispiele zeigen dass",
+  "633": "Ein wesentlicher Aspekt ist",
+  "603": "In meinen Augen ist dieses Konzept denn",
+  "542": "Das Buch gehört zum Genre",
+  "556": "Das Buch spielt in",
+  "602": "Der Text behandelt das Thema",
+  "595": "zwar aber"
  },
  "gemeinsam": {
   "1": "ausdruck_ich_bin_der_meinung_ansicht_dass",
@@ -1378,7 +1562,29 @@
   "506": "ausdruck_an_erster_stelle_stehen",
   "531": "ausdruck_im_gegensatz_zu",
   "536": "ausdruck_im_gegensatz_zu",
-  "539": "ausdruck_erstaunlich_besonders_interessant_finde_ich"
+  "539": "ausdruck_erstaunlich_besonders_interessant_finde_ich",
+  "584": "ausdruck_meine_erfahrungen_haben_mir_gezeigt_dass",
+  "586": "ausdruck_ich_vertrete_die_ansicht_dass",
+  "589": "ausdruck_meiner_meinung_nach",
+  "590": "ausdruck_man_sollte_auch_bedenken_dass",
+  "592": "ausdruck_insgesamt_kann_man_feststellen_dass",
+  "593": "ausdruck_zusammenfassend_laesst_sich_sagen_dass",
+  "594": "ausdruck_abschliessend_moechte_ich_nochmals_betonen_dass",
+  "596": "ausdruck_einerseits_andererseits",
+  "597": "ausdruck_dafuer_dagegen_spricht_dass",
+  "599": "ausdruck_ich_bin_der_meinung_ansicht_dass",
+  "607": "ausdruck_man_sollte_auch_bedenken_dass",
+  "615": "ausdruck_in_dem_text_geht_es_um",
+  "634": "ausdruck_laut_xy",
+  "639": "ausdruck_ich_denke_meine_finde_dass",
+  "640": "ausdruck_meiner_meinung_nach",
+  "643": "ausdruck_ich_glaube_meine_denke_auch_dass",
+  "644": "ausdruck_dazu_moechte_ich_gerne_folgendes_beispiel_anfuehren",
+  "649": "ausdruck_ich_halte_diese_meinung_fuer_richtig_falsch_weil",
+  "651": "ausdruck_dazu_habe_ich_eine_andere_meinung_und_zwar",
+  "652": "ausdruck_zusammenfassend_kann_man_sagen_dass",
+  "657": "ausdruck_da_moechte_ich_widersprechen_weil",
+  "660": "ausdruck_ich_halte_diese_meinung_fuer_richtig_falsch_weil"
  },
  "anmerkung": {
   "1": "Auch: Ich bin der Auffassung, dass …",
@@ -1400,7 +1606,19 @@
   "423": "Auch: Unseres Erachtens …",
   "466": "Auch mit einem anderen Subjekt: Wie wäre es, wenn alle …?",
   "506": "Auch: An erster/letzter Stelle steht …",
-  "531": "Auch: Im Unterschied zu …"
+  "531": "Auch: Im Unterschied zu …",
+  "584": "Auch: Meine eigenen Erfahrungen haben mir gezeigt, dass …",
+  "586": "Auch: Ich vertrete die Meinung / den Standpunkt, dass …",
+  "590": "Auch ohne «auch»: Man sollte bedenken, dass …",
+  "594": "Auch: Abschließend möchte ich sagen, dass … / nochmals betonen, wie …",
+  "597": "Auch mit Nomen im Nominativ: Dafür/Dagegen spricht der Preis.",
+  "615": "Auch: In diesem Text geht es um das Thema …",
+  "634": "Auch: Nach Meinung von …",
+  "643": "Auch: Auch ich glaube, dass …",
+  "644": "Auch: Ich möchte folgendes Beispiel anführen: …",
+  "649": "Auch: Ich halte diese Aussage/Vorstellung für einleuchtend/verkehrt/…",
+  "651": "Auch mit Doppelpunkt: Dazu habe ich eine andere Meinung: …",
+  "657": "Auch: Da möchte ich widersprechen, denn …"
  },
  "en": {
   "46": "I cannot / can only conditionally / can only partly agree with that / this opinion, since...",
@@ -1452,7 +1670,21 @@
   "517": "It reports on the years ...",
   "518": "One can clearly see that ...",
   "519": "Comparing ... and ..., one recognises great similarities.",
-  "513": "The most/least important thing ..."
+  "513": "The most/least important thing ...",
+  "541": "The book is an exciting/entertaining/... read / The film is exciting/entertaining/...",
+  "562": "The main characters are ... / The leading actor is ...",
+  "563": "In changing scenes one learns ...",
+  "564": "... takes us into the world of ...",
+  "565": "I've also experienced that/how ...",
+  "577": "According to the latest research by ...",
+  "585": "From my experience I can only confirm that ...",
+  "595": "It is true that ..., but ...",
+  "612": "My personal conclusion is that ...",
+  "614": "I would never ... / I would ... at any time.",
+  "638": "On the topic of ..., I am of the opinion that ...",
+  "655": "Overall it turns out that ...",
+  "656": "In conclusion one can say that ...",
+  "631": "The examples show / make clear that/how ..."
  },
  "zusammen": {
   "46": [
@@ -1611,6 +1843,75 @@
   "539": {
    "phrase_fa": "به نظرم شگفت‌انگیز است که ...",
    "example_fa": "به نظرم شگفت‌انگیز است که این عدد این‌قدر سریع بالا رفته است."
+  },
+  "552": {
+   "example_de": "In dem Film „Heimweg“ geht es um Folgendes: Eine Familie sucht ein neues Zuhause."
+  },
+  "578": {
+   "example_de": "Mit großem Interesse habe ich Ihren Artikel „Stadt der Zukunft“ gelesen."
+  },
+  "580": {
+   "example_de": "Ihr Artikel „Digitale Schule“ spricht ein wichtiges Thema an."
+  },
+  "583": {
+   "example_de": "Ihr Artikel „Weniger Autos“ ist bei mir auf großes Interesse gestoßen."
+  },
+  "586": {
+   "phrase_de": "Ich vertrete die Meinung / die Ansicht / den Standpunkt, dass...",
+   "phrase_fa": "من بر این نظر / عقیده / موضع هستم که ..."
+  },
+  "589": {
+   "phrase_fa": "به نظر من ..."
+  },
+  "592": {
+   "phrase_fa": "در مجموع می‌توان دید که ..."
+  },
+  "593": {
+   "phrase_fa": "در جمع‌بندی می‌توان گفت که ..."
+  },
+  "597": {
+   "phrase_fa": "... به نفع / علیه آن است.",
+   "structure_after": "Nomen im Nominativ"
+  },
+  "599": {
+   "phrase_fa": "من معتقدم که ..."
+  },
+  "615": {
+   "phrase_fa": "این متن درباره‌ی ... / درباره‌ی موضوع ... است."
+  },
+  "568": {
+   "example_fa": "علت این است که سیستم زیر بار بیش از حد است."
+  },
+  "639": {
+   "phrase_fa": "به نظر من ..."
+  },
+  "640": {
+   "phrase_fa": "به نظر من ..."
+  },
+  "650": {
+   "example_fa": "این مرا یاد دوران مدرسه‌ی خودم می‌اندازد."
+  },
+  "652": {
+   "phrase_fa": "در جمع‌بندی می‌توان گفت که ..."
+  },
+  "654": {
+   "example_fa": "مطمئن نیستم که حق با نویسنده است یا نه."
+  },
+  "657": {
+   "phrase_fa": "اینجا می‌خواهم مخالفت کنم، چون ...",
+   "structure_after": "denn + Hauptsatz (Verb an Position 2)"
+  },
+  "649": {
+   "structure_after": "nichts — der Satz ist vollständig"
+  },
+  "660": {
+   "structure_after": "nichts — der Satz ist vollständig"
+  },
+  "651": {
+   "structure_after": "nach dem Doppelpunkt: Hauptsatz"
+  },
+  "644": {
+   "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz"
   }
  }
 }
