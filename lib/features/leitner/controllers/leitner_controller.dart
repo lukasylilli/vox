@@ -473,9 +473,7 @@ final deckRechnerUebungProvider =
     // einer Übungsart, Lukas 2026-12-21 — wie Prüfungen::Übungen).
     final n = uebungenDeckNiveau(deckId);
     final wortNiveau = '${byId[w]?['niveau'] ?? ''}';
-    return n == null ||
-        uebungNiveau(uebung, wortNiveau) == n ||
-        !uebungNiveauBekannt(wortNiveau);
+    return _uebungHier(uebung, wortNiveau, n);
   }
 
   // Standard-Decks: Wörter aus den Daten, dazu was der Nutzer von Hand
@@ -522,6 +520,81 @@ final deckRechnerUebungProvider =
     woerterJeDeck: woerter,
     fortschritt: fortschritt,
     jetzt: DateTime.now(),
+  );
+});
+
+/// Alle Übungen (`uebung|karte`) jedes «Übungen»-Decks samt Subdecks, jede
+/// einmal — dieselbe Auswahl wie [deckRechnerUebungProvider] (nur Übungen
+/// des Niveaus). Ohne Fortschritt ⇒ wird beim Üben nicht neu gerechnet.
+final uebungenJeDeckProvider =
+    FutureProvider<Map<String, Set<String>>>((ref) async {
+  final baum = await ref.watch(deckBaumProvider.future);
+  final std = await ref.watch(standardDecksProvider.future);
+  final zuordnung = await ref.watch(deckZuordnungenProvider.future);
+  final tabelle = await ref.watch(uebungTabelleProvider.future);
+  final fest = await ref.watch(festeUebungenProvider.future);
+  final byId = await ref.watch(vokabIndexByIdProvider.future);
+  final vonHand = <String, List<String>>{};
+  for (final z in zuordnung) {
+    if (istUebungenDeck(z.deckId)) (vonHand[z.deckId] ??= []).add(z.wortId);
+  }
+  final ergebnis = <String, Set<String>>{};
+  final pfad = <String>[];
+  for (final k in baum) {
+    pfad.length = k.tiefe;
+    pfad.add(k.deck.id);
+    if (!istUebungenDeck(k.deck.id)) continue;
+    final niveau = uebungenDeckNiveau(k.deck.id);
+    final eigene = <String>[
+      for (final w in [...?std.woerter[k.deck.id], ...?vonHand[k.deck.id]])
+        if (fest.containsKey(w))
+          '$uebungFest|$w'
+        else
+          for (final u in tabelle[w] ?? const <String>[])
+            if (_uebungHier(u, '${byId[w]?['niveau'] ?? ''}', niveau)) '$u|$w',
+    ];
+    for (final d in pfad) {
+      if (istUebungenDeck(d)) (ergebnis[d] ??= {}).addAll(eigene);
+    }
+  }
+  return ergebnis;
+});
+
+/// Gehört die Übung [uebung] eines Worts von [wortNiveau] in einen Ordner
+/// des Niveaus [deckNiveau]? (null = Ordner ohne Niveau: ja)
+bool _uebungHier(String uebung, String wortNiveau, String? deckNiveau) =>
+    deckNiveau == null ||
+    uebungNiveau(uebung, wortNiveau) == deckNiveau ||
+    !uebungNiveauBekannt(wortNiveau);
+
+final _uebungsStaendeProvider = StreamProvider<Map<String, LeitnerStand>>(
+    (ref) => ref.watch(leitnerDaoProvider).uebungsStaendeBeobachten());
+
+/// Zahlen eines «Übungen»-Decks: hier zählen ÜBUNGEN, nicht Wörter (Lukas
+/// 2026-12-23). [DeckZaehler.woerter] = Zahl der Übungen; «heute» steht
+/// nicht darin (heuteMitUebungenProvider).
+final uebungenZaehlerProvider =
+    FutureProvider.family<DeckZaehler, String>((ref, deckId) async {
+  final alle = (await ref.watch(uebungenJeDeckProvider.future))[deckId] ??
+      const <String>{};
+  final staende = await ref.watch(_uebungsStaendeProvider.future);
+  var lernt = 0, gelernt = 0;
+  for (final MapEntry(:key, :value) in staende.entries) {
+    if (!alle.contains(key)) continue;
+    switch (lernZustand(value)) {
+      case LernZustand.neu:
+        break;
+      case LernZustand.lernt:
+        lernt++;
+      case LernZustand.gelernt:
+        gelernt++;
+    }
+  }
+  return DeckZaehler(
+    woerter: alle.length,
+    neu: alle.length - lernt - gelernt,
+    lernt: lernt,
+    gelernt: gelernt,
   );
 });
 

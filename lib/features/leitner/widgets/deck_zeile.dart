@@ -18,6 +18,7 @@ import '../../../core/leitner/leitner_regeln.dart';
 import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../controllers/leitner_controller.dart';
+import '../data/standard_decks.dart' show istUebungenDeck;
 import 'leitner_start_auswahl.dart';
 import '../screens/deck_uebung_limits_screen.dart';
 import 'deck_dialoge.dart';
@@ -50,8 +51,12 @@ class DeckZeile extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final z = ref.watch(deckRechnerProvider).valueOrNull?.zaehler(deck.id) ??
-        const DeckZaehler();
+    // «Übungen»-Decks zählen Übungen, alle anderen Wörter (Lukas 2026-12-23).
+    final uebungen = istUebungenDeck(deck.id);
+    final geladen = uebungen
+        ? ref.watch(uebungenZaehlerProvider(deck.id)).valueOrNull
+        : ref.watch(deckRechnerProvider).valueOrNull?.zaehler(deck.id);
+    final z = geladen ?? const DeckZaehler();
     // Wirklicher Modus (bei «erben» der des Decks darüber).
     final wiederholen = (ref.watch(deckModiProvider).valueOrNull?[deck.id] ??
             deck.modus) ==
@@ -103,7 +108,7 @@ class DeckZeile extends ConsumerWidget {
                           ?.copyWith(fontWeight: FontWeight.w600)),
                   const SizedBox(height: 2),
                   Text(
-                    '${AppL10n.tf(context, 'deck_woerter_n', {'n': Formatters.digits(z.woerter)})}'
+                    '${AppL10n.tf(context, uebungen ? 'deck_uebungen_n' : 'deck_woerter_n', {'n': geladen == null ? '…' : Formatters.digits(z.woerter)})}'
                     ' · '
                     '${AppL10n.tf(context, 'deck_gelernt_prozent', {'p': Formatters.digits(prozent)})}',
                     maxLines: 1,

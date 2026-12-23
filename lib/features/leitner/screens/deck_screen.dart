@@ -37,6 +37,7 @@ import '../../wortschatz/controllers/word_controller.dart';
 import '../../wortschatz/data/such_rang.dart';
 import '../../wortschatz/widgets/wortschatz_zeile.dart';
 import '../controllers/leitner_controller.dart';
+import '../data/standard_decks.dart' show istUebungenDeck;
 import '../widgets/leitner_start_auswahl.dart';
 import '../widgets/deck_zeile.dart';
 
@@ -69,14 +70,18 @@ class DeckScreen extends ConsumerWidget {
     for (var j = i + 1; j < baum.length && baum[j].tiefe > tiefe; j++) {
       if (baum[j].tiefe == tiefe + 1) subdecks.add(baum[j].deck);
     }
-    final z = ref.watch(deckRechnerProvider).valueOrNull?.zaehler(deckId) ??
+    // «Übungen»-Decks zählen Übungen, alle anderen Wörter (Lukas 2026-12-23).
+    final uebungsDeck = istUebungenDeck(deckId);
+    final z = (uebungsDeck
+            ? ref.watch(uebungenZaehlerProvider(deckId)).valueOrNull
+            : ref.watch(deckRechnerProvider).valueOrNull?.zaehler(deckId)) ??
         const DeckZaehler();
     final woerter = ref.watch(deckWoerterProvider(deckId));
     final uebungen =
         ref.watch(deckUebungenProvider(deckId)).valueOrNull ?? const [];
-    // Nur-Übungs-Deck (Grammatik, Redemittel …): keine Wort-Überschrift und
-    // kein «noch keine Wörter».
-    final nurUebungen = uebungen.isNotEmpty &&
+    // Übungs-Deck ohne eigene Wörter (Ordner A2, Grammatik, Quiz …): keine
+    // Wort-Überschrift und kein «noch keine Wörter».
+    final nurUebungen = (uebungsDeck || uebungen.isNotEmpty) &&
         (woerter.valueOrNull?.isEmpty ?? false);
     final heute =
         ref.watch(heuteMitUebungenProvider(deckId)).valueOrNull ?? z.heute;
@@ -104,7 +109,11 @@ class DeckScreen extends ConsumerWidget {
               child: Padding(
                 padding:
                     const EdgeInsets.symmetric(horizontal: AppSizes.md),
-                child: Text(AppL10n.t(context, 'deck_standard_info'),
+                child: Text(AppL10n.t(
+                        context,
+                        uebungsDeck
+                            ? 'deck_standard_info_uebungen'
+                            : 'deck_standard_info'),
                     style: theme.textTheme.bodySmall?.copyWith(
                         color: theme.colorScheme.onSurfaceVariant)),
               ),
@@ -286,7 +295,11 @@ class _Kopf extends ConsumerWidget {
                 ),
               ),
               Text(
-                AppL10n.tf(context, 'deck_woerter_n',
+                AppL10n.tf(
+                    context,
+                    istUebungenDeck(deck.id)
+                        ? 'deck_uebungen_n'
+                        : 'deck_woerter_n',
                     {'n': Formatters.digits(z.woerter)}),
                 style: theme.textTheme.labelLarge,
               ),

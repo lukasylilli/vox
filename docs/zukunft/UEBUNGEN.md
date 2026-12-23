@@ -1014,6 +1014,7 @@
 - این قاعده جای «Übungen › سطح › درس»، «Übungen › Grammatik › سطح» و «Übungen › دک › سطح» (2026-12-17) را گرفت.
 - کد: `_uebungenOrdner` در `standard_decks.dart`؛ درس‌ها و سرخط‌های Prüfungen::Übungen از همان‌جا (`uebungen_katalog.dart`: `ort`، `lektionenVon`).
 - **پیشرفت کاربر:** به کارت و تمرین وصل است و دست نخورد. تنظیم پوشه‌های قدیمی (مرور/دفترچه، سقف روزانه) خودکار به پوشه‌ی تازه می‌رود: `uebungen_umzug.dart`، `uebungenDecksUmziehen`.
+- **عدد زیر پوشه‌ها = تعداد تمرین، نه کلمه (Lukas، 2026-12-23: «اره خوبه انجامش بده»)** ✅: همه‌ی پوشه‌های زیر Übungen «n تمرین»، با تازه / در حال یادگیری / یاد گرفته‌شده بر اساس تمرین؛ هر تمرین در هر سطح یک بار. کد: `uebungenJeDeckProvider`، `uebungenZaehlerProvider` (leitner_controller).
 - نگهبان: `test/uebungen_katalog_test.dart`.
 
 ### ۴ش — دک ÖSD B2 Redemittel: کارت‌ها و نوع‌های تمرین (Lukas، 2026-12-22) — ✅ کارت‌ها، تمرین‌ها و گرامر (دک کامل)

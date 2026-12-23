@@ -21,6 +21,8 @@ import 'dart:io';
 import 'package:drift/native.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:vox/features/pruefungen/controllers/feste_uebungen_controller.dart';
+import 'package:vox/features/pruefungen/controllers/uebungen_controller.dart';
 import 'package:vox/core/database/app_database.dart';
 import 'package:vox/core/database/dao/leitner_dao.dart';
 import 'package:vox/core/leitner/leitner_regeln.dart';
@@ -462,5 +464,58 @@ void main() {
         reason: 'Wort-Decks bringen keine Übungen');
     expect(uebung.sitzung('std:uebungen:b1'),
         unorderedEquals(['v_b1_0', 'v_b1_1', 'v_b1_2']));
+  });
+
+  // Lukas 2026-12-23: unter den Ordnern von «Übungen» steht die Zahl der
+  // ÜBUNGEN (vorher «0 Wörter»).
+  test('Leitner: Ordner zählen Übungen — wie die Liste, jede einmal', () async {
+    final s2 = standardDecksBerechnen(
+      karten: karten,
+      altWoerter: const [],
+      // v_b1_0 liegt in zwei Decks ⇒ im Niveau trotzdem nur einmal.
+      buecher: const [
+        (id: 'eins', name: 'Eins', woerter: ['v_b1_1', 'v_b1_0']),
+        (id: 'zwei', name: 'Zwei', woerter: ['v_b1_0', 'v_a1_00']),
+      ],
+      mitUebung: mitUebung,
+    );
+    final db = AppDatabase.forTesting(NativeDatabase.memory());
+    addTearDown(db.close);
+    final dao = LeitnerDao(db);
+    final tabelle = uebungTabelleBerechnen(byId);
+    final katalog =
+        uebungenKatalogBerechnen(std: s2, byId: byId, tabelle: tabelle);
+    final c = ProviderContainer(overrides: [
+      databaseProvider.overrideWithValue(db),
+      standardDecksProvider.overrideWith((ref) async => s2),
+      vokabIndexByIdProvider.overrideWith((ref) async => byId),
+      festeUebungenProvider.overrideWith((ref) async => const {}),
+      uebungTabelleProvider.overrideWith((ref) async => tabelle),
+      uebungenKatalogProvider.overrideWith((ref) async => katalog),
+    ]);
+    addTearDown(c.dispose);
+    await c.read(standardDecksEinrichtenProvider.future);
+    await Future<void>.delayed(const Duration(milliseconds: 50));
+    Future<int> zahl(String d) async =>
+        (await c.read(uebungenZaehlerProvider(d).future)).woerter;
+    expect(await zahl('std:uebungen'), katalog.eintraege.length);
+    expect(await zahl('std:uebungen:b1'),
+        katalog.eintraege.where((e) => e.niveau == 'b1').length);
+    for (final d in const [
+      'std:uebungen:b1:eins:l1',
+      'std:uebungen:b1:zwei:l1',
+      'std:uebungen:a1:weitere:l2',
+    ]) {
+      expect(await zahl(d), greaterThan(0));
+      expect(await zahl(d), (await c.read(deckUebungenProvider(d).future)).length,
+          reason: d);
+    }
+    // Fortschritt: je Übung, die Wortkarte zählt nicht.
+    await dao.bewerten('v_b1_0', uebungPraeposition, gewusst: true);
+    await dao.bewerten('v_b1_0', uebungBedeutung, gewusst: true);
+    await Future<void>.delayed(const Duration(milliseconds: 80));
+    final z = await c.read(uebungenZaehlerProvider('std:uebungen:b1').future);
+    expect(z.lernt, 1);
+    expect(z.neu, z.woerter - 1);
   });
 }

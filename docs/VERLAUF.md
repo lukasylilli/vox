@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-23 — لایتنر: پوشه‌های Übungen تعداد تمرین را نشان می‌دهند** (قبلاً «۰ کلمه»)، پیشرفت هم بر اساس تمرین؛ پیام «هنوز کلمه‌ای ندارد» از این پوشه‌ها برداشته شد. شاخه‌ی `temp/uebungen-anzahl`. UEBUNGEN «🗂️ پوشه‌بندی».
 - **2026-12-22 — پوشه‌بندی تمرین‌ها در لایتنر: اول سطح، بعد دک** (قاعده‌ی ثابت Lukas): `Übungen › A2 › Dativ und Akkusativ Verben A2 › Lektion 1`؛ زیر Übungen فقط A1–C2 (گرامر و Quizها هم داخل سطح)؛ تنظیم پوشه‌های قدیمی منتقل می‌شود، پیشرفت دست نخورد. Prüfungen::Übungen همان درس‌ها و سرخط «سطح · دک · درس». کارت ردمیتل ۸۰: «ähnlich um wie / ganz anders um als». شاخه‌ی `temp/uebungen-ordner`. UEBUNGEN «🗂️ پوشه‌بندی»، REGELN ۳.
 - **2026-12-22 — دک ÖSD B2 Redemittel: گرامر از جزوه‌ی PDF Lukas** (متن کامل استخراج، مرتب، اصلاح و با منبع‌های رسمی osd.at کامل شد؛ هیچ‌چیز حذف نشد): `redemittel_oesd_b2_grammar.json`، مسیر `/redemittel-oesd-b2/grammar` (دک + بخش Grammatik)، متن اصلی `docs/quellen/OESD_B2_SKRIPT.md`، نگهبان `test/oesd_b2_grammatik_test.dart`؛ `grammar_topic_screen.dart`: مثال آلمانی با `DeutschText` (نقطه و «…» در فارسی جای درست). شاخه‌ی `temp/oesd-b2-grammatik`. UEBUNGEN «۴ش» (ج)، PLAN «📚 جزوه‌ی ÖSD B2».
 - **2026-12-22 — دک ÖSD B2 Redemittel: کارت همه‌ی کلمه‌های بی‌کارت** (+۱۷۸ کارت، ۶۸ کلمه؛ فقط داده، مستقیم main): لینک‌های ۱۲۱ ردمیتل کامل؛ ۶۹ کارت قدیمی که به کارت پایه‌ی این کلمه‌ها اشاره می‌کردند به معنی درست رفتند؛ «Erachten» از کنارگذاشته‌ها بیرون آمد. UEBUNGEN «۴ش» (د)، WORTRUNDEN.

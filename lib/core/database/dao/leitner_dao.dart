@@ -360,6 +360,13 @@ class LeitnerDao {
           .watch()
           .map((z) => {for (final e in z) e.wortId: _stand(e)});
 
+  /// Der Stand ALLER Übungen (ohne «Bedeutung») — Schlüssel `uebung|wortId`.
+  Stream<Map<String, LeitnerStand>> uebungsStaendeBeobachten() =>
+      (_db.select(_db.leitnerFortschritt)
+            ..where((t) => t.uebung.equals(uebungBedeutung).not()))
+          .watch()
+          .map((z) => {for (final e in z) '${e.uebung}|${e.wortId}': _stand(e)});
+
   /// Alle Karten mit Fortschritt in irgendeiner Übung.
   Future<Set<String>> geuebteKarten() async => {
         for (final z in await _db.select(_db.leitnerFortschritt).get())
