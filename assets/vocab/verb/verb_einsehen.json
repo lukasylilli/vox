@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_einsehen",
+  "wort": "einsehen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(سند یا پرونده را) دیدن و بررسی کردن",
+      "به (داخل جایی) دید داشتن"
+    ],
+    "en": [
+      "to inspect (documents)",
+      "to see into"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Büro"
+  ],
+  "ipa": "ˈaɪ̯nˌzeːən",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Sie können Ihre Akte morgen einsehen.",
+      "uebersetzung": {
+        "fa": "فردا می‌توانید پرونده‌تان را ببینید.",
+        "en": "You can inspect your file tomorrow."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Ihre Akte"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Garten ist so gebaut, dass man ihn von der Straße aus nicht einsehen kann.",
+      "uebersetzung": {
+        "fa": "باغ طوری ساخته شده که از خیابان نمی‌شود داخلش را دید.",
+        "en": "The garden is designed so that you cannot see into it from the street."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "prüfen",
+      "uebersetzung": {
+        "fa": "بررسی کردن",
+        "en": "to check"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "einsehen",
+      "praeteritum": "sah ein",
+      "partizip2": "eingesehen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "sehe ein",
+        "du": "siehst ein",
+        "er_sie_es": "sieht ein",
+        "wir": "sehen ein",
+        "ihr": "seht ein",
+        "sie_Sie": "sehen ein"
+      },
+      "praeteritum": {
+        "ich": "sah ein",
+        "du": "sahst ein",
+        "er_sie_es": "sah ein",
+        "wir": "sahen ein",
+        "ihr": "saht ein",
+        "sie_Sie": "sahen ein"
+      },
+      "konjunktiv1": {
+        "ich": "sehe ein",
+        "du": "sehest ein",
+        "er_sie_es": "sehe ein",
+        "wir": "sehen ein",
+        "ihr": "sehet ein",
+        "sie_Sie": "sehen ein"
+      },
+      "konjunktiv2": {
+        "ich": "sähe ein",
+        "du": "sähest ein",
+        "er_sie_es": "sähe ein",
+        "wir": "sähen ein",
+        "ihr": "sähet ein",
+        "sie_Sie": "sähen ein"
+      },
+      "imperativ": {
+        "du": "Sieh ein!",
+        "ihr": "Seht ein!",
+        "Sie": "Sehen Sie ein!"
+      }
+    },
+    "partizip1": "einsehend",
+    "nominalisierung": "die Einsicht",
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "sehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-e",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "sehen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دیدن، (کسی را) دیدن، ملاقات کردن",
+          "en": "to see, to see, to meet (sb.)"
+        },
+        "id_ref": "verb_sehen"
+      },
+      {
+        "wort": "lesen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خواندن، (برای دیگران) با صدای بلند خواندن",
+          "en": "to read, to read aloud"
+        },
+        "id_ref": "verb_lesen"
+      },
+      {
+        "wort": "die Akte",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پرونده",
+          "en": "file, record"
+        },
+        "id_ref": "nomen_akte"
+      },
+      {
+        "wort": "prüfen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بررسی کردن، امتحان گرفتن",
+          "en": "to check, to examine"
+        },
+        "id_ref": "verb_pruefen"
+      },
+      {
+        "wort": "die Einsicht",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "مشاهده‌ی (پرونده، سند)، دسترسی برای دیدن",
+          "en": "inspection (of files or documents), access (to records)"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_einsicht_2"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

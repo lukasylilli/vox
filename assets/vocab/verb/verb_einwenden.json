@@ -1,0 +1,202 @@
+{
+  "schema": "3.0",
+  "id": "verb_einwenden",
+  "wort": "einwenden",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(در مخالفت) گفتن",
+      "ایراد گرفتن"
+    ],
+    "en": [
+      "to object",
+      "to raise as an objection"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Diskussion"
+  ],
+  "ipa": "ˈaɪ̯nˌvɛndn̩",
+  "anmerkung": "Zwei Formen sind richtig: wandte ein / hat eingewandt oder wendete ein / hat eingewendet.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Gegen diesen Plan habe ich nichts einzuwenden.",
+      "uebersetzung": {
+        "fa": "با این برنامه هیچ مخالفتی ندارم.",
+        "en": "I have no objection to this plan."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "nichts"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Einige Kollegen wendeten ein, dass die neue Regel zu streng ist.",
+      "uebersetzung": {
+        "fa": "چند همکار ایراد گرفتند که قانون تازه بیش از حد سخت‌گیرانه است.",
+        "en": "Some colleagues objected that the new rule was too strict."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "entgegnen",
+      "uebersetzung": {
+        "fa": "در جواب گفتن",
+        "en": "to reply"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "zustimmen",
+      "uebersetzung": {
+        "fa": "موافقت کردن",
+        "en": "to agree"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "einwenden gegen + Akk",
+        "bedeutung": "einen Einwand vorbringen",
+        "beispiel": "Was hast du gegen meinen Vorschlag einzuwenden?",
+        "uebersetzung": {
+          "fa": "چه ایرادی به پیشنهاد من داری؟",
+          "en": "What objection do you have to my suggestion?"
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "einwenden",
+      "praeteritum": "wandte ein",
+      "partizip2": "eingewandt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "wende ein",
+        "du": "wendest ein",
+        "er_sie_es": "wendet ein",
+        "wir": "wenden ein",
+        "ihr": "wendet ein",
+        "sie_Sie": "wenden ein"
+      },
+      "praeteritum": {
+        "ich": "wandte ein",
+        "du": "wandtest ein",
+        "er_sie_es": "wandte ein",
+        "wir": "wandten ein",
+        "ihr": "wandtet ein",
+        "sie_Sie": "wandten ein"
+      },
+      "konjunktiv1": {
+        "ich": "wende ein",
+        "du": "wendest ein",
+        "er_sie_es": "wende ein",
+        "wir": "wenden ein",
+        "ihr": "wendet ein",
+        "sie_Sie": "wenden ein"
+      },
+      "konjunktiv2": {
+        "ich": "wendete ein",
+        "du": "wendetest ein",
+        "er_sie_es": "wendete ein",
+        "wir": "wendeten ein",
+        "ihr": "wendetet ein",
+        "sie_Sie": "wendeten ein"
+      },
+      "imperativ": {
+        "du": "Wende ein!",
+        "ihr": "Wendet ein!",
+        "Sie": "Wenden Sie ein!"
+      }
+    },
+    "partizip1": "einwendend",
+    "nominalisierung": "die Einwendung",
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "wenden",
+      "wechselpraefix": false
+    },
+    "verbklasse": "gemischt",
+    "ablaut": "e-a-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Einwand",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "ایراد، اعتراض",
+          "en": "objection"
+        },
+        "id_ref": "nomen_einwand"
+      },
+      {
+        "wort": "das Gegenargument",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "استدلال مخالف، دلیل مخالف",
+          "en": "counterargument"
+        },
+        "id_ref": "nomen_gegenargument"
+      },
+      {
+        "wort": "widersprechen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مخالفت کردن، حرف کسی را رد کردن",
+          "en": "to contradict, to object (to)"
+        },
+        "id_ref": "verb_widersprechen"
+      },
+      {
+        "wort": "die Kritik",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "انتقاد",
+          "en": "criticism"
+        },
+        "id_ref": "nomen_kritik"
+      },
+      {
+        "wort": "zustimmen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "موافقت کردن، تأیید کردن",
+          "en": "to agree (with), to approve (of)"
+        },
+        "id_ref": "verb_zustimmen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

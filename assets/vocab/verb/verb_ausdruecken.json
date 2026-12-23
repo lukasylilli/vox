@@ -1,0 +1,190 @@
+{
+  "schema": "3.0",
+  "id": "verb_ausdruecken",
+  "wort": "ausdrücken",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "آب (چیزی را) گرفتن",
+      "چلاندن"
+    ],
+    "en": [
+      "to squeeze (out)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Küche"
+  ],
+  "ipa": "ˈaʊ̯sˌdʁʏkn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich drücke eine Zitrone aus.",
+      "uebersetzung": {
+        "fa": "آب یک لیمو را می‌گیرم.",
+        "en": "I am squeezing a lemon."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine Zitrone"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Du musst den Schwamm gut ausdrücken, bevor du den Tisch abwischst.",
+      "uebersetzung": {
+        "fa": "قبل از اینکه میز را پاک کنی، باید اسفنج را خوب بچلانی.",
+        "en": "You have to squeeze out the sponge well before you wipe the table."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Schwamm",
+          "den Tisch"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "auspressen",
+      "uebersetzung": {
+        "fa": "آب گرفتن",
+        "en": "to squeeze out"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "aus- (بیرون) + drücken (فشار دادن)",
+    "en": "aus- (out) + drücken (to press)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "ausdrücken",
+      "praeteritum": "drückte aus",
+      "partizip2": "ausgedrückt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "drücke aus",
+        "du": "drückst aus",
+        "er_sie_es": "drückt aus",
+        "wir": "drücken aus",
+        "ihr": "drückt aus",
+        "sie_Sie": "drücken aus"
+      },
+      "praeteritum": {
+        "ich": "drückte aus",
+        "du": "drücktest aus",
+        "er_sie_es": "drückte aus",
+        "wir": "drückten aus",
+        "ihr": "drücktet aus",
+        "sie_Sie": "drückten aus"
+      },
+      "konjunktiv1": {
+        "ich": "drücke aus",
+        "du": "drückest aus",
+        "er_sie_es": "drücke aus",
+        "wir": "drücken aus",
+        "ihr": "drücket aus",
+        "sie_Sie": "drücken aus"
+      },
+      "konjunktiv2": {
+        "ich": "drückte aus",
+        "du": "drücktest aus",
+        "er_sie_es": "drückte aus",
+        "wir": "drückten aus",
+        "ihr": "drücktet aus",
+        "sie_Sie": "drückten aus"
+      },
+      "imperativ": {
+        "du": "Drück aus!",
+        "ihr": "Drückt aus!",
+        "Sie": "Drücken Sie aus!"
+      }
+    },
+    "partizip1": "ausdrückend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "aus",
+      "grundverb": "drücken",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "drücken",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فشار دادن، زدن (دکمه)",
+          "en": "to press, to push"
+        },
+        "id_ref": "verb_druecken"
+      },
+      {
+        "wort": "die Zitrone",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "لیمو ترش",
+          "en": "lemon"
+        },
+        "id_ref": "nomen_zitrone"
+      },
+      {
+        "wort": "der Saft",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "آبمیوه",
+          "en": "juice"
+        },
+        "id_ref": "nomen_saft"
+      },
+      {
+        "wort": "pressen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "فشار دادن، فشردن، آب گرفتن (میوه)",
+          "en": "to press, to squeeze"
+        },
+        "id_ref": "verb_pressen"
+      },
+      {
+        "wort": "der Schwamm",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اسفنج، اسفنج ظرفشویی",
+          "en": "sponge"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_schwamm_2"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,197 @@
+{
+  "schema": "3.0",
+  "id": "verb_ausdruecken_4",
+  "wort": "ausdrücken",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(احساس یا حالتی را) نشان دادن",
+      "حاکی بودن از"
+    ],
+    "en": [
+      "to show",
+      "to reflect"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Gefühle"
+  ],
+  "ipa": "ˈaʊ̯sˌdʁʏkn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Seine Augen drücken Freude aus.",
+      "uebersetzung": {
+        "fa": "چشم‌هایش شادی را نشان می‌دهند.",
+        "en": "His eyes show joy."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Freude"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Musik drückt genau die Trauer aus, die der Komponist damals fühlte.",
+      "uebersetzung": {
+        "fa": "این موسیقی دقیقاً همان اندوهی را نشان می‌دهد که آهنگساز آن زمان حس می‌کرد.",
+        "en": "The music reflects exactly the sorrow that the composer felt at the time."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Trauer"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "zeigen",
+      "uebersetzung": {
+        "fa": "نشان دادن",
+        "en": "to show"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "verbergen",
+      "uebersetzung": {
+        "fa": "پنهان کردن",
+        "en": "to hide"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "ausdrücken",
+      "praeteritum": "drückte aus",
+      "partizip2": "ausgedrückt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "drücke aus",
+        "du": "drückst aus",
+        "er_sie_es": "drückt aus",
+        "wir": "drücken aus",
+        "ihr": "drückt aus",
+        "sie_Sie": "drücken aus"
+      },
+      "praeteritum": {
+        "ich": "drückte aus",
+        "du": "drücktest aus",
+        "er_sie_es": "drückte aus",
+        "wir": "drückten aus",
+        "ihr": "drücktet aus",
+        "sie_Sie": "drückten aus"
+      },
+      "konjunktiv1": {
+        "ich": "drücke aus",
+        "du": "drückest aus",
+        "er_sie_es": "drücke aus",
+        "wir": "drücken aus",
+        "ihr": "drücket aus",
+        "sie_Sie": "drücken aus"
+      },
+      "konjunktiv2": {
+        "ich": "drückte aus",
+        "du": "drücktest aus",
+        "er_sie_es": "drückte aus",
+        "wir": "drückten aus",
+        "ihr": "drücktet aus",
+        "sie_Sie": "drückten aus"
+      },
+      "imperativ": {
+        "du": "Drück aus!",
+        "ihr": "Drückt aus!",
+        "Sie": "Drücken Sie aus!"
+      }
+    },
+    "partizip1": "ausdrückend",
+    "nominalisierung": "der Ausdruck",
+    "praefix": {
+      "praefix": "aus",
+      "grundverb": "drücken",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "zeigen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نشان دادن",
+          "en": "to show"
+        },
+        "homograph": "2",
+        "id_ref": "verb_zeigen_2"
+      },
+      {
+        "wort": "die Freude",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "شادی، خوشحالی",
+          "en": "joy, pleasure"
+        },
+        "id_ref": "nomen_freude"
+      },
+      {
+        "wort": "die Trauer",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "سوگ، اندوه",
+          "en": "grief, mourning"
+        },
+        "id_ref": "nomen_trauer"
+      },
+      {
+        "wort": "widerspiegeln",
+        "wortart": "verb",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "نشان دادن، منعکس کردن (وضعیت یا احساسی)، نمایان شدن، بازتاب یافتن",
+          "en": "to reflect, to mirror"
+        },
+        "homograph": "2",
+        "id_ref": "verb_widerspiegeln_2"
+      },
+      {
+        "wort": "der Ausdruck",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "حالت چهره",
+          "en": "(facial) expression, look"
+        },
+        "homograph": "4",
+        "id_ref": "nomen_ausdruck_4"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

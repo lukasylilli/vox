@@ -1,0 +1,209 @@
+{
+  "schema": "3.0",
+  "id": "verb_ausreden_2",
+  "wort": "ausreden",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کسی را از فکری) منصرف کردن",
+      "رأی (کسی را) زدن"
+    ],
+    "en": [
+      "to talk (somebody) out of"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ˈaʊ̯sˌʁeːdn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Wir haben ihm diese Idee ausgeredet.",
+      "uebersetzung": {
+        "fa": "ما او را از این فکر منصرف کردیم.",
+        "en": "We talked him out of this idea."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihm"
+        ],
+        "akkusativ": [
+          "diese Idee"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Ihre Freunde wollten ihr die lange Reise ausreden, aber sie fuhr trotzdem los.",
+      "uebersetzung": {
+        "fa": "دوستانش می‌خواستند او را از آن سفر طولانی منصرف کنند، اما او با این حال راه افتاد.",
+        "en": "Her friends wanted to talk her out of the long trip, but she set off anyway."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "ihr"
+        ],
+        "akkusativ": [
+          "die lange Reise"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "abraten",
+      "uebersetzung": {
+        "fa": "منصرف کردن",
+        "en": "to advise against"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "einreden",
+      "uebersetzung": {
+        "fa": "(به کسی) قبولاندن",
+        "en": "to talk (somebody) into believing"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "ausreden + Dat + Akk",
+        "bedeutung": "jemanden von etwas abbringen",
+        "beispiel": "Niemand kann mir den Plan ausreden.",
+        "uebersetzung": {
+          "fa": "هیچ‌کس نمی‌تواند مرا از این برنامه منصرف کند.",
+          "en": "Nobody can talk me out of the plan."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "ausreden",
+      "praeteritum": "redete aus",
+      "partizip2": "ausgeredet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "rede aus",
+        "du": "redest aus",
+        "er_sie_es": "redet aus",
+        "wir": "reden aus",
+        "ihr": "redet aus",
+        "sie_Sie": "reden aus"
+      },
+      "praeteritum": {
+        "ich": "redete aus",
+        "du": "redetest aus",
+        "er_sie_es": "redete aus",
+        "wir": "redeten aus",
+        "ihr": "redetet aus",
+        "sie_Sie": "redeten aus"
+      },
+      "konjunktiv1": {
+        "ich": "rede aus",
+        "du": "redest aus",
+        "er_sie_es": "rede aus",
+        "wir": "reden aus",
+        "ihr": "redet aus",
+        "sie_Sie": "reden aus"
+      },
+      "konjunktiv2": {
+        "ich": "redete aus",
+        "du": "redetest aus",
+        "er_sie_es": "redete aus",
+        "wir": "redeten aus",
+        "ihr": "redetet aus",
+        "sie_Sie": "redeten aus"
+      },
+      "imperativ": {
+        "du": "Rede aus!",
+        "ihr": "Redet aus!",
+        "Sie": "Reden Sie aus!"
+      }
+    },
+    "partizip1": "ausredend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "aus",
+      "grundverb": "reden",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Idee",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فکر، ایده",
+          "en": "idea"
+        },
+        "id_ref": "nomen_idee"
+      },
+      {
+        "wort": "der Plan",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "برنامه، نقشه (کار)",
+          "en": "plan, intention"
+        },
+        "id_ref": "nomen_plan"
+      },
+      {
+        "wort": "abraten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "منصرف کردن، توصیه نکردن",
+          "en": "to advise against, to dissuade"
+        },
+        "id_ref": "verb_abraten"
+      },
+      {
+        "wort": "überzeugen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "متقاعد کردن، قانع کردن",
+          "en": "to convince, to persuade"
+        },
+        "id_ref": "verb_ueberzeugen"
+      },
+      {
+        "wort": "überreden",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "راضی کردن، قانع کردن (به انجام کاری)",
+          "en": "to persuade, to talk into"
+        },
+        "id_ref": "verb_ueberreden"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

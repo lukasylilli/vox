@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_bezeichnen",
+  "wort": "bezeichnen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "علامت‌گذاری کردن",
+      "دقیق مشخص کردن"
+    ],
+    "en": [
+      "to mark",
+      "to specify"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "bəˈt͡saɪ̯çnən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Ein rotes Kreuz bezeichnet die Stelle auf der Karte.",
+      "uebersetzung": {
+        "fa": "یک ضربدر قرمز آن محل را روی نقشه مشخص می‌کند.",
+        "en": "A red cross marks the spot on the map."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Stelle"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Zeuge konnte den Ort, an dem er das Auto gesehen hatte, genau bezeichnen.",
+      "uebersetzung": {
+        "fa": "شاهد توانست جایی را که ماشین را دیده بود، دقیق مشخص کند.",
+        "en": "The witness was able to specify exactly where he had seen the car."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Ort"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "markieren",
+      "uebersetzung": {
+        "fa": "علامت زدن",
+        "en": "to mark"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "bezeichnen",
+      "praeteritum": "bezeichnte",
+      "partizip2": "bezeichnt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "bezeichne",
+        "du": "bezeichnst",
+        "er_sie_es": "bezeichnt",
+        "wir": "bezeichnen",
+        "ihr": "bezeichnt",
+        "sie_Sie": "bezeichnen"
+      },
+      "praeteritum": {
+        "ich": "bezeichnte",
+        "du": "bezeichntest",
+        "er_sie_es": "bezeichnte",
+        "wir": "bezeichnten",
+        "ihr": "bezeichntet",
+        "sie_Sie": "bezeichnten"
+      },
+      "konjunktiv1": {
+        "ich": "bezeichne",
+        "du": "bezeichnest",
+        "er_sie_es": "bezeichne",
+        "wir": "bezeichnen",
+        "ihr": "bezeichnet",
+        "sie_Sie": "bezeichnen"
+      },
+      "konjunktiv2": {
+        "ich": "bezeichnte",
+        "du": "bezeichntest",
+        "er_sie_es": "bezeichnte",
+        "wir": "bezeichnten",
+        "ihr": "bezeichntet",
+        "sie_Sie": "bezeichnten"
+      },
+      "imperativ": {
+        "du": "Bezeichn!",
+        "ihr": "Bezeichnt!",
+        "Sie": "Bezeichnen Sie!"
+      }
+    },
+    "partizip1": "bezeichnend",
+    "nominalisierung": "die Bezeichnung",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "zeichnen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "markieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "علامت زدن، مشخص کردن، برجسته کردن",
+          "en": "to mark, to highlight"
+        },
+        "id_ref": "verb_markieren"
+      },
+      {
+        "wort": "das Zeichen",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "علامت، اشاره",
+          "en": "sign, signal"
+        },
+        "id_ref": "nomen_zeichen"
+      },
+      {
+        "wort": "die Karte",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نقشه",
+          "en": "map"
+        },
+        "homograph": "3",
+        "id_ref": "nomen_karte_3"
+      },
+      {
+        "wort": "zeigen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نشان دادن",
+          "en": "to show"
+        },
+        "homograph": "2",
+        "id_ref": "verb_zeigen_2"
+      },
+      {
+        "wort": "beschreiben",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "توصیف کردن، شرح دادن",
+          "en": "to describe"
+        },
+        "homograph": "2",
+        "id_ref": "verb_beschreiben_2"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
