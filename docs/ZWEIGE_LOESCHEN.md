@@ -6,7 +6,7 @@
 
 **از 2026-12-09:** شاخه‌های موقتی که Claude می‌سازد با پیشوند `temp/` نام‌گذاری می‌شوند (مثلاً `temp/deck6-code`) ⇒ هر شاخه‌ی `temp/…` بعد از نشستن روی main برای پاک کردن است. Claude بعد از هر ادغام شاخه را به این فهرست اضافه می‌کند. وقتی Lukas شاخه‌ها را پاک کرد، فهرست خالی می‌شود.
 
-## فهرست (56 شاخه)
+## فهرست (113 شاخه)
 
 - `audit/paket-8-v5`
 - `buchdeck-mutter`
@@ -121,3 +121,4 @@
 - `temp/oesd-c1-uebungen` (2026-12-23 gemergt: Übungen ÖSD C1 Redemittel)
 - `temp/oesd-c1-woerter` (2026-12-23 gemergt: 65 Wortkarten zum Deck ÖSD C1)
 - `temp/oesd-c1-grammatik` (2026-12-23 gemergt: Grammatik ÖSD C1 aus Lukas' Skript)
+- `temp/deck1010-liste` (2026-12-23 gemergt: Deck 1010 — Satzkarten, Buch, Liste = Wortschatz mit Filter)

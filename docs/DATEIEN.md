@@ -957,10 +957,10 @@ controllers/ + models/               — controller، فیلتر، UnregelmVerb 
 #### lib/features/redemittel/ [x] ✅ (2026-07-04)
 ```
 screens/
-  redemittel_1010_list_screen.dart    [x]  — ۹۰۸ عبارت، ۴ FilterAccordion (CEFR/Topic/Register/Grammar)
+  ~~redemittel_1010_list_screen.dart~~ حذف شد (2026-12-23): فهرست دک = `wortschatz_list_screen.dart` با فیلتر دک
                                              route: /redemittel-1010
-  redemittel_1010_detail_screen.dart  [x]  — جزئیات عبارت: badges، مثال، ساختار، note
-                                             route: /redemittel-1010/:phraseId
+  redemittel_1010_detail_screen.dart  [x]  — جزئیات عبارت؛ از 2026-12-23 فقط برای Goethe B2
+                                             (/redemittel-1010/:phraseId = redirect به فهرست دک)
   ~~redemittel_1010_quiz_screen.dart~~ حذف شد (2026-12-17، ۲ب): چهار نوعش تمرین ثابت مجموعه‌ی واحد
                                              (موضوع = دک)؛ مسیرهای …/quiz چهار دک = redirect
   redemittel_1010_grammar_screen.dart [x]  — ۱۱ الگوی دستوری گروه‌بندی‌شده + register overview
