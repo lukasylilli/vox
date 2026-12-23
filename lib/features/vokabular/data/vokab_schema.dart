@@ -461,7 +461,7 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
         if (r == null &&
             const {
               'konnektoren', 'modalverben', 'nvv', 'redemittel_oesd_b2',
-              'redemittel_oesd_c1',
+              'redemittel_oesd_c1', 'redemittel_1010',
             }.contains(d['deck'])) {
         } else if (r is! Map || r.isEmpty) {
           fehler.add('[$label] zusammenfassung: Satzkarte braucht kasus_rollen');

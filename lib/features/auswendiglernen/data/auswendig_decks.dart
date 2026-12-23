@@ -314,6 +314,7 @@ const pruefungsDecks = [
     liste       : AppRoutes.redemittel1010,
     grammatik   : AppRoutes.redemittel1010Grammar,
     thema       : 'redemittel_1010',
+    lektionen   : true,
   ),
   AuswendigDeck(
     id          : 'zusammenfassung',

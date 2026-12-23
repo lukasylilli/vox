@@ -70,7 +70,6 @@ import '../../features/reflexiv_verben/screens/reflexiv_grammar_screen.dart';
 import '../../features/trennbar_verben/screens/trennbar_grammar_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_grammar_screen.dart';
 import '../../features/unregelm_verben/screens/unregelm_grammar_screen.dart';
-import '../../features/redemittel/screens/redemittel_1010_list_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_detail_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_grammar_screen.dart';
 import '../../features/redemittel/screens/redemittel_exam_list_screen.dart';
@@ -592,7 +591,7 @@ final appRouter = GoRouter(
     // ── Redemittel 1010 ───────────────────────────────────────
     GoRoute(
       path   : AppRoutes.redemittel1010,
-      builder: (ctx, _) => const Redemittel1010ListScreen(),
+      builder: (ctx, _) => _deckListe('redemittel_1010'),
       routes : [
         GoRoute(
           path   : 'grammar',
@@ -606,12 +605,10 @@ final appRouter = GoRouter(
           redirect: (ctx, _) => AppRoutes.uebungenThema('redemittel_1010'),
         ),
         GoRoute(
-          path   : ':phraseId',
-          builder: (ctx, state) {
-            final id     = int.parse(state.pathParameters['phraseId']!);
-            final phrase = state.extra as RedemittelItem?;
-            return Redemittel1010DetailScreen(phraseId: id, phrase: phrase);
-          },
+          // Prinzip 9 (wie ÖSD B2/C1): die Deck-Zeile ist die Karte — Pfad
+          // nur für alte Links.
+          path    : ':phraseId',
+          redirect: (ctx, _) => AppRoutes.redemittel1010,
         ),
       ],
     ),
