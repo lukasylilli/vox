@@ -120,3 +120,4 @@
 - `temp/oesd-c1-karten` (2026-12-23 gemergt: 177 Karten ÖSD C1 Redemittel)
 - `temp/oesd-c1-uebungen` (2026-12-23 gemergt: Übungen ÖSD C1 Redemittel)
 - `temp/oesd-c1-woerter` (2026-12-23 gemergt: 65 Wortkarten zum Deck ÖSD C1)
+- `temp/oesd-c1-grammatik` (2026-12-23 gemergt: Grammatik ÖSD C1 aus Lukas' Skript)

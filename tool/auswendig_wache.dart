@@ -50,6 +50,7 @@ const auswendigDateien = [
   'assets/data/redemittel_oesd_b2.json',
   'assets/data/redemittel_oesd_b2_grammar.json',
   'assets/data/redemittel_oesd_c1.json',
+  'assets/data/redemittel_oesd_c1_grammar.json',
   'assets/data/redemittel_1010.json',
 ];
 

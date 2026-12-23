@@ -299,6 +299,7 @@ const pruefungsDecks = [
     icon        : Icons.school_rounded,
     color       : Color(0xFF880E4F),
     liste       : AppRoutes.redemittelOesdC1,
+    grammatik   : AppRoutes.redemittelOesdC1Grammar,
     thema       : 'redemittel_oesd_c1',
     lektionen   : true,
   ),

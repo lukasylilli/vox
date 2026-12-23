@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-23 — دک ÖSD C1 Redemittel: گرامر از جزوه‌ی PDF Lukas** (۴۵ بخش + ۲ آموزش ویژه، هیچ‌چیز حذف نشد): `redemittel_oesd_c1_grammar.json`، مسیر `/redemittel-oesd-c1/grammar`، متن اصلی `docs/quellen/OESD_C1_SKRIPT.md`. دک کامل شد. UEBUNGEN «۴ت» (د)، PLAN «📚 جزوه‌ی ÖSD C1».
 - **2026-12-23 — دک ÖSD C1 Redemittel: کارت همه‌ی کلمه‌ها** (+۶۵) و لینکشان در کارت‌های ردمیتل. قدم بعدی: گرامر، منتظر جزوه‌ی Lukas.
 - **2026-12-23 — دک ÖSD C1 Redemittel: تمرین‌ها** (۲٬۱۸۹، همان نوزده نوع B2) + دو ترجمه‌ی دک اصلاح شد + «درست یا غلط؟» در B2 دیگر از طول جمله لو نمی‌رود. شاخه‌ی `temp/oesd-c1-uebungen`. UEBUNGEN «۴ت».
 - **2026-12-23 — دک ÖSD C1 Redemittel: کارت‌ها** (۱۰۵ `ausdruck_*` + ۷۲ کارت جمله + `verb_ersuchen`؛ ۶ عبارت مشترک با B2 یک کارت)، فهرست/آزمون/لایتنر مثل B2، صفحه‌ی جزئیات قدیمی ⇒ redirect؛ `vokab_schema.dart`: ردمیتل با گزینه‌های یک‌کلمه‌ای («Schließlich/Schlussendlich») در مثال شناخته می‌شود. شاخه‌ی `temp/oesd-c1-karten`. UEBUNGEN «۴ت».

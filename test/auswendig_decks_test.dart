@@ -87,12 +87,8 @@ void main() {
     final buecher = {for (final b in liste) (b as Map)['id'] as String};
     final decks = [for (final d in alle) if (d.lektionen) d];
     expect(decks.map((d) => d.thema).toSet(), buecher);
-    // ÖSD C1: Karten seit 2026-12-23, Grammatik folgt (UEBUNGEN «۴ت») — bis
-    // dahin meldet der Knopf «به‌زودی».
-    const ohneGrammatik = {'oesd_c1'};
     for (final d in decks) {
-      expect(d.grammatik, ohneGrammatik.contains(d.id) ? isNull : isNotNull,
-          reason: '${d.id}: Grammatik');
+      expect(d.grammatik, isNotNull, reason: '${d.id}: Grammatik');
       expect(d.pruefung, isNotNull, reason: '${d.id}: Prüfung');
     }
   });

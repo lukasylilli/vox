@@ -927,6 +927,9 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 #### lib/features/leitner/data/uebungen_umzug.dart [x] ✅ (2026-12-22)
 انتقال تنظیم پوشه‌های قدیمی «Übungen» به ترتیب تازه (سطح › دک › درس)؛ پیشرفت را نمی‌خواند و عوض نمی‌کند (فقط می‌بیند کدام کارت شروع شده).
 
+#### assets/data/redemittel_oesd_c1_grammar.json [x] ✅ (2026-12-23, deck ÖSD C1)
+جزوه‌ی Lukas، کامل: ۴۵ بخش + ۲ آموزش ویژه؛ ساختار و فیلدها مثل B2 (پایین). صفحه: GrammarTopicScreen('redemittel_oesd_c1'). متن اصلی: docs/quellen/OESD_C1_SKRIPT.md.
+
 #### assets/data/redemittel_oesd_b2_grammar.json [x] ✅ (2026-12-22, deck ÖSD B2)
 جزوه‌ی Lukas، کامل: ۳۶ بخش + ۲ آموزش ویژه. فیلدهای اضافه (UI نشان نمی‌دهد): `skript_titel` (تیتر اصلی)، در مثال‌ها `quelle` (skript | ergaenzt) و `original` (متن قبل از اصلاح). صفحه: GrammarTopicScreen('redemittel_oesd_b2'). متن اصلی: docs/quellen/OESD_B2_SKRIPT.md.
 
