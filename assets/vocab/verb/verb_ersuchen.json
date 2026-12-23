@@ -1,0 +1,199 @@
+{
+  "schema": "3.0",
+  "id": "verb_ersuchen",
+  "wort": "ersuchen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(رسمی و مؤدبانه) درخواست کردن از",
+      "تقاضا کردن"
+    ],
+    "en": [
+      "to request (formally)",
+      "to ask politely"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ɛɐ̯ˈzuːxn̩",
+  "anmerkung": "gehoben, vor allem in Briefen und bei Behörden; im Alltag sagt man «bitten».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir ersuchen Sie um Geduld.",
+      "uebersetzung": {
+        "fa": "از شما درخواست می‌کنیم صبور باشید.",
+        "en": "We request your patience."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Sie"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Behörde ersuchte ihn, die fehlenden Unterlagen innerhalb einer Woche nachzureichen.",
+      "uebersetzung": {
+        "fa": "اداره از او درخواست کرد مدارک ناقص را ظرف یک هفته بفرستد.",
+        "en": "The authority requested that he submit the missing documents within a week."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihn",
+          "die fehlenden Unterlagen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "bitten",
+      "uebersetzung": {
+        "fa": "خواهش کردن",
+        "en": "to ask"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "jemanden um + Akk ersuchen",
+        "bedeutung": "jemanden förmlich um etwas bitten",
+        "beispiel": "Ich ersuche Sie um eine schnelle Antwort.",
+        "uebersetzung": {
+          "fa": "از شما پاسخ سریع درخواست می‌کنم.",
+          "en": "I request a quick reply from you."
+        },
+        "frage_sache": "worum",
+        "register": "formell"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "ersuchen",
+      "praeteritum": "ersuchte",
+      "partizip2": "ersucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "ersuche",
+        "du": "ersuchst",
+        "er_sie_es": "ersucht",
+        "wir": "ersuchen",
+        "ihr": "ersucht",
+        "sie_Sie": "ersuchen"
+      },
+      "praeteritum": {
+        "ich": "ersuchte",
+        "du": "ersuchtest",
+        "er_sie_es": "ersuchte",
+        "wir": "ersuchten",
+        "ihr": "ersuchtet",
+        "sie_Sie": "ersuchten"
+      },
+      "konjunktiv1": {
+        "ich": "ersuche",
+        "du": "ersuchest",
+        "er_sie_es": "ersuche",
+        "wir": "ersuchen",
+        "ihr": "ersuchet",
+        "sie_Sie": "ersuchen"
+      },
+      "konjunktiv2": {
+        "ich": "ersuchte",
+        "du": "ersuchtest",
+        "er_sie_es": "ersuchte",
+        "wir": "ersuchten",
+        "ihr": "ersuchtet",
+        "sie_Sie": "ersuchten"
+      },
+      "imperativ": {
+        "du": "Ersuche!",
+        "ihr": "Ersucht!",
+        "Sie": "Ersuchen Sie!"
+      }
+    },
+    "partizip1": "ersuchend",
+    "nominalisierung": "das Ersuchen",
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "suchen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "bitten",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خواهش کردن",
+          "en": "to ask (for)"
+        },
+        "id_ref": "verb_bitten"
+      },
+      {
+        "wort": "das Ersuchen",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "درخواست رسمی",
+          "en": "request"
+        },
+        "id_ref": "nomen_ersuchen"
+      },
+      {
+        "wort": "auffordern",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "(رسماً) خواستن از",
+          "en": "to call on"
+        },
+        "id_ref": "verb_auffordern"
+      },
+      {
+        "wort": "erbitten",
+        "wortart": "verb",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "(رسمی) درخواست کردن، خواستار شدن",
+          "en": "(formal) to request, to ask for"
+        },
+        "id_ref": "verb_erbitten"
+      },
+      {
+        "wort": "der Antrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "درخواست (رسمی)",
+          "en": "application"
+        },
+        "id_ref": "nomen_antrag"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

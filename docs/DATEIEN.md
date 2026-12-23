@@ -965,7 +965,7 @@ screens/
   redemittel_exam_list_screen.dart    [x]  — generic برای deck‌های امتحانی (title + provider + basePath)
                                              فعال: Goethe B2 (۶۱) — /redemittel-goethe-b2
                                              ÖSD B2 از 2026-12-22 کارت Wortschatz است (`_deckListe('oesd_b2')`)، نه این صفحه
-                                             آینده: ÖSD C1 با همین صفحه
+                                             ÖSD C1 از 2026-12-23 هم کارت Wortschatz است (`_deckListe('oesd_c1')`)
 controllers/
   redemittel_controller.dart          [x]  — ۴ FutureProvider (goethe_b2، oesd_b2، oesd_c1، 1010)
                                              + Redemittel1010Filter + groupBySectionTitle()

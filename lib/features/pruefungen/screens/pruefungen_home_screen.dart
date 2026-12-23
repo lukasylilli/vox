@@ -196,6 +196,11 @@ class PruefungenHomeScreen extends StatelessWidget {
       color : Color(0xFF1A237E),
       deckId: '${standardDeckPraefix}buch:redemittel_oesd_b2',
     ),
+    (
+      icon  : Icons.school_rounded,
+      color : Color(0xFF880E4F),
+      deckId: '${standardDeckPraefix}buch:redemittel_oesd_c1',
+    ),
   ];
 }
 

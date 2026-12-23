@@ -117,3 +117,4 @@
 - `temp/oesd-b2-grammatik` (2026-12-22 gemergt: Grammatik ÖSD B2 aus Lukas' Skript)
 - `temp/uebungen-ordner` (2026-12-22 gemergt: Übungen im Leitner nach Niveau › Deck)
 - `temp/uebungen-anzahl` (2026-12-23 gemergt: Zahl der Übungen an den Übungs-Ordnern)
+- `temp/oesd-c1-karten` (2026-12-23 gemergt: 177 Karten ÖSD C1 Redemittel)

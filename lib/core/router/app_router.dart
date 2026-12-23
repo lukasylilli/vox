@@ -687,12 +687,7 @@ final appRouter = GoRouter(
     // ── Redemittel — ÖSD C1 (Prüfungsdeck) ────────────────────
     GoRoute(
       path   : AppRoutes.redemittelOesdC1,
-      builder: (ctx, _) => RedemittelExamListScreen(
-        title   : 'ÖSD C1 Redemittel',
-        provider: redemittelOesdC1Provider,
-        basePath: AppRoutes.redemittelOesdC1,
-        thema   : 'redemittel_oesd_c1',
-      ),
+      builder: (ctx, _) => _deckListe('oesd_c1'),
       routes : [
         GoRoute(
           // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung
@@ -702,25 +697,10 @@ final appRouter = GoRouter(
           redirect: (ctx, _) => AppRoutes.uebungenThema('redemittel_oesd_c1'),
         ),
         GoRoute(
-          path   : ':phraseId',
-          builder: (ctx, state) {
-            final id     = int.parse(state.pathParameters['phraseId']!);
-            final phrase = state.extra as RedemittelItem?;
-            if (phrase != null) {
-              return Redemittel1010DetailScreen(phraseId: id, phrase: phrase);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) =>
-                  ref.watch(redemittelOesdC1Provider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => Redemittel1010DetailScreen(
-                  phraseId: id,
-                  phrase  : list.firstWhere((p) => p.id == id),
-                ),
-              ),
-            );
-          },
+          // Prinzip 9 (wie ÖSD B2): die Deck-Zeile ist die Karte — Pfad nur
+          // für alte Links.
+          path    : ':phraseId',
+          redirect: (ctx, _) => AppRoutes.redemittelOesdC1,
         ),
       ],
     ),

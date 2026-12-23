@@ -428,6 +428,10 @@ TEIL 0 — GLOBALE REGELN
     id = "zusammenfassung_<Wendung wie in der Ausdruck-id>_oesd_b2_<n>",
     "details": { "deck": "redemittel_oesd_b2", "karten": [id der
     Ausdruck-Karte], "satz" }; "kasus_rollen" freiwillig.
+    Deck ÖSD C1 (Lukas 2026-12-23): genauso, "deck":
+    "redemittel_oesd_c1", id "…_oesd_c1_<n>". Steht dieselbe Wendung schon
+    in einem anderen Redemittel-Deck, bekommt sie KEINE zweite Karte: die
+    vorhandene steht in beiden Büchern (Fortschritt bleibt einer).
 30. KASUSKARTE (Entscheidung Lukas 2026-12-07, Deck ③): Ein Verb aus dem
     Deck «Dativ und Akkusativ Verben» bekommt
     "kasus_karte": { "typ": "dativ" | "akkusativ" | "dativ_akkusativ",

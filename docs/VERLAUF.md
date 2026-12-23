@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-23 — دک ÖSD C1 Redemittel: کارت‌ها** (۱۰۵ `ausdruck_*` + ۷۲ کارت جمله + `verb_ersuchen`؛ ۶ عبارت مشترک با B2 یک کارت)، فهرست/آزمون/لایتنر مثل B2، صفحه‌ی جزئیات قدیمی ⇒ redirect؛ `vokab_schema.dart`: ردمیتل با گزینه‌های یک‌کلمه‌ای («Schließlich/Schlussendlich») در مثال شناخته می‌شود. شاخه‌ی `temp/oesd-c1-karten`. UEBUNGEN «۴ت».
 - **2026-12-23 — لایتنر: پوشه‌های Übungen تعداد تمرین را نشان می‌دهند** (قبلاً «۰ کلمه»)، پیشرفت هم بر اساس تمرین؛ پیام «هنوز کلمه‌ای ندارد» از این پوشه‌ها برداشته شد. شاخه‌ی `temp/uebungen-anzahl`. UEBUNGEN «🗂️ پوشه‌بندی».
 - **2026-12-22 — پوشه‌بندی تمرین‌ها در لایتنر: اول سطح، بعد دک** (قاعده‌ی ثابت Lukas): `Übungen › A2 › Dativ und Akkusativ Verben A2 › Lektion 1`؛ زیر Übungen فقط A1–C2 (گرامر و Quizها هم داخل سطح)؛ تنظیم پوشه‌های قدیمی منتقل می‌شود، پیشرفت دست نخورد. Prüfungen::Übungen همان درس‌ها و سرخط «سطح · دک · درس». کارت ردمیتل ۸۰: «ähnlich um wie / ganz anders um als». شاخه‌ی `temp/uebungen-ordner`. UEBUNGEN «🗂️ پوشه‌بندی»، REGELN ۳.
 - **2026-12-22 — دک ÖSD B2 Redemittel: گرامر از جزوه‌ی PDF Lukas** (متن کامل استخراج، مرتب، اصلاح و با منبع‌های رسمی osd.at کامل شد؛ هیچ‌چیز حذف نشد): `redemittel_oesd_b2_grammar.json`، مسیر `/redemittel-oesd-b2/grammar` (دک + بخش Grammatik)، متن اصلی `docs/quellen/OESD_B2_SKRIPT.md`، نگهبان `test/oesd_b2_grammatik_test.dart`؛ `grammar_topic_screen.dart`: مثال آلمانی با `DeutschText` (نقطه و «…» در فارسی جای درست). شاخه‌ی `temp/oesd-b2-grammatik`. UEBUNGEN «۴ش» (ج)، PLAN «📚 جزوه‌ی ÖSD B2».

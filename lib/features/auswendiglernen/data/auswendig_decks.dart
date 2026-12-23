@@ -300,6 +300,7 @@ const pruefungsDecks = [
     color       : Color(0xFF880E4F),
     liste       : AppRoutes.redemittelOesdC1,
     thema       : 'redemittel_oesd_c1',
+    lektionen   : true,
   ),
   AuswendigDeck(
     id          : 'redemittel_1010',

@@ -1113,6 +1113,19 @@
 
 **✅ (د) کارت کلمه‌های بی‌کارت (2026-12-22، Lukas: «کارت بقیه کلمه های باقی مانده را بساز تا جزوه pdf گرامر را بفرستم»):** ۶۸ کلمه ⇒ **۱۷۸ کارت تازه** (هر معنی و هر نوع کلمه یک کارت؛ جزئیات `docs/WORTRUNDEN.md`). `bestandteile` همه‌ی ۱۲۱ ردمیتل کامل شد، هر لینک به کارت **همان معنی** (مثلاً «Mängel» ⇒ `nomen_mangel_2`، «Vor kurzem» ⇒ `praeposition_vor_2`). بی‌لینک عمداً: «so meine Zweifel» (۱۳) و «auf mich» در «Es wirkt auf mich» (۱۰۵) — معنی هیچ کارتی دقیقاً این نیست. **⚠️ با Duden مقایسه نشده** (فقط دانش عمومی؛ وقتی فرصت شد کنترل شود): حرف‌های اضافه، auch، so، nicht، noch، sehr، vielleicht، überhaupt، ja، bitte، man، alles، derselbe، andere، oben/unten/vorne/hinten/links/rechts، davon، darauf، daraufhin، Tag، Mangel، Dame.
 
+### ۴ت — دک ÖSD C1 Redemittel (Lukas، 2026-12-23) — ✅ کارت‌ها · ⏳ تمرین‌ها، کارت کلمه‌ها، گرامر
+
+**پیام Lukas (عیناً):** «حالا کارت های ردمیتل دک c1 رو بساز تا بقیه اش رو بعدش ادامه بدیم»
+
+- **✅ (الف) کارت‌ها:** ۱۱۲ ردیف ⇒ **۱۰۵ کارت تازه‌ی `ausdruck_*`** (سطح C1، متن و ترجمه‌ی دک عیناً، ۲ جمله، تلفظ، کاربرد، «بعدش چه می‌آید»، لینک کلمه‌ها) + **۷۲ کارت جمله** `zusammenfassung_*_oesd_c1_1` برای ردمیتل‌های ادامه‌دار. کتاب `redemittel_oesd_c1` = ۱۸۹ کارت ⇒ فهرست = Wortschatz با فیلتر، لایتنر، آزمون درس‌ها.
+- **عبارت تکراری = یک کارت در هر دو کتاب** (پیشرفت دوتا نمی‌شود): ردیف ۱۳، ۳۸، ۳۹، ۵۵، ۵۶، ۵۷ = کارت‌های ÖSD B2. ردیف ۱۰ و ۲۱ («Ich ersuche Sie») هم یک کارت. همین قاعده برای Goethe B2 و 1010 (پرامپت Regel 29).
+- **کارت کلمه:** `verb_ersuchen` (Duden، یک معنی).
+- **⏳ (ب) تمرین‌ها:** همان نوزده نوع `rm_*` (داده‌ی تازه برای C1؛ `vokabRedemittelDatei` الان فقط فایل B2 را می‌خواند). تا آن موقع: ۶ کارت مشترک تمرین‌های B2 خود را دارند + Quiz ثابت قدیمی دک.
+- **⏳ (ج) کلمه‌های بی‌کارت یا بی‌کارت با همین معنی (۴۵):** E-Mail · Missverständnis · aufklären · entgegen · um · erstellen · von (von Aktualität) · besondere · Aktualität · an · nur · bei · Österreich · wie (Adverb) · offen gestanden (offen، gestehen) · insgesamt · nochmals · nun · ansprechen · das Lesen · stellen (Frage) · der Text · gehen um · erwähnen · anmerken · schlussendlich · besonders · recht (Adverb) · ansprechend · hier · gar · begrüßen · vier · sich handeln um · daraus · ersehen · Zeitungsausschnitt · jetzt · darlegen · damit (Adverb) · anlangen (و حرف‌های اضافه‌ی ثابت mit، für، auf در فعل‌های لینک‌شده، عمداً بی‌لینک).
+- **⏳ (د) گرامر:** جزوه‌ای نیست؛ دکمه‌ی Grammatik «به‌زودی» (استثنا در `test/auswendig_decks_test.dart`، بعد از گرامر برداشته شود).
+- **⛔ ترجمه‌ی مشکوک دک (متن دست نخورد، منتظر جواب Lukas):** ردیف ۱۶ «Offenbar» = «به‌طور آشکار» ⇒ درست: «ظاهراً، این‌طور که پیداست» (روی کارت یادداشت دارد) · ردیف ۲۹ «von besonderer Aktualität» = «اهمیت ویژه» ⇒ دقیق‌تر: «بسیار به‌روز».
+- نگهبان: `test/redemittel_c1_karten_test.dart`.
+
 ### 📌 سه خواسته‌ی Lukas برای بعد (2026-12-20) — ⛔ فقط ثبت، ساخت بعد از اتمام تمرین‌های دک‌های Auswendiglernen
 
 **متن پیام Lukas (عیناً، حذف نشود):**

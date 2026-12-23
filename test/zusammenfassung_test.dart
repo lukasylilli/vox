@@ -64,6 +64,7 @@ void main() {
       'konnektoren': 'konnektoren',
       'nvv': 'nomen_verb_verbindungen',
       'redemittel_oesd_b2': 'redemittel_oesd_b2',
+      'redemittel_oesd_c1': 'redemittel_oesd_c1',
     };
     for (final z in zs) {
       final deck = (z['details'] as Map)['deck'];

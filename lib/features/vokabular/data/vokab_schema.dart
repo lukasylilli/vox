@@ -459,8 +459,10 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
         // Redemittel (2026-12-22, «۴ش»): geübt werden der feste Teil und die
         // Fortsetzung ⇒ ebenso freiwillig.
         if (r == null &&
-            const {'konnektoren', 'modalverben', 'nvv', 'redemittel_oesd_b2'}
-                .contains(d['deck'])) {
+            const {
+              'konnektoren', 'modalverben', 'nvv', 'redemittel_oesd_b2',
+              'redemittel_oesd_c1',
+            }.contains(d['deck'])) {
         } else if (r is! Map || r.isEmpty) {
           fehler.add('[$label] zusammenfassung: Satzkarte braucht kasus_rollen');
         } else {
@@ -932,7 +934,13 @@ bool _redemittelImSatz(String wort, String satz) {
         for (final m in RegExp(r'\p{L}+', unicode: true).allMatches(s))
           m[0]!.toLowerCase(),
       };
-  return woerter(wort).intersection(woerter(satz)).length >= 2;
+  final imSatz = woerter(satz);
+  if (woerter(wort).intersection(imSatz).length >= 2) return true;
+  // Varianten aus einem Wort («Schließlich/Schlussendlich ...»): eine genügt.
+  return wort.split('/').any((v) {
+    final w = woerter(v);
+    return w.isNotEmpty && imSatz.containsAll(w);
+  });
 }
 
 /// Stamm fürs Zielwort-im-Satz-Matching: Artikel weg, bei Verben
