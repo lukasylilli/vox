@@ -26140,7 +26140,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Name oder Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ich möchte gern Marie Curie vorstellen.",
     "example_fa": "می‌خواهم ماری کوری را معرفی کنم.",
     "example_en": "I would like to introduce Marie Curie.",
@@ -26159,12 +26159,16 @@
       "معرفی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_moechte_gern_vorstellen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 662,
     "phrase_de": "Er/Sie wurde bekannt, weil...",
-    "phrase_fa": "او شناخته شد، زیرا...",
+    "phrase_fa": "او مشهور شد، چون ...",
     "phrase_en": "He/She became famous because...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26193,13 +26197,17 @@
       "زیرا"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_er_sie_wurde_bekannt_weil",
+    "alter_text": {
+      "phrase_fa": "او شناخته شد، زیرا..."
+    }
   },
   {
     "id": 663,
     "phrase_de": "Er/Sie entdeckte/erforschte/untersuchte/experimentierte...",
-    "phrase_fa": "او/او کشف کرد/تحقیق کرد/بررسی کرد/آزمایش کرد...",
-    "phrase_en": "He/She discovered/researched/investigated/experimented...",
+    "phrase_fa": "او ... را کشف کرد / درباره‌ی ... پژوهش کرد / ... را بررسی کرد / با ... آزمایش کرد.",
+    "phrase_en": "He/She discovered ... / researched ... / investigated ... / experimented with ...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
     "section_title_fa": "یک زندگینامه کوتاه بنویسید.",
@@ -26208,7 +26216,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ (nach experimentierte: mit + Dativ)",
     "example_de": "Sie erforschte die Radioaktivität.",
     "example_fa": "او درباره رادیواکتیویته پژوهش کرد.",
     "example_en": "She researched radioactivity.",
@@ -26229,12 +26237,18 @@
       "آزمایش"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_er_sie_entdeckte_erforschte_untersuchte_experimentierte",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "او/او کشف کرد/تحقیق کرد/بررسی کرد/آزمایش کرد...",
+      "phrase_en": "He/She discovered/researched/investigated/experimented..."
+    }
   },
   {
     "id": 664,
     "phrase_de": "Er/Sie kommt aus...und wurde am... in... geboren.",
-    "phrase_fa": "او از... است و در... به دنیا آمد.",
+    "phrase_fa": "او اهل ... است و در تاریخ ... در ... به دنیا آمد.",
     "phrase_en": "He/She comes from... and was born on... in...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26244,7 +26258,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Land oder Stadt, dann Datum und Ort in der Mitte, der Satz ist vollständig",
     "example_de": "Sie kommt aus Polen und wurde am 7. November 1867 in Warschau geboren.",
     "example_fa": "او اهل لهستان بود و در ۷ نوامبر ۱۸۶۷ در ورشو به دنیا آمد.",
     "example_en": "She comes from Poland and was born on 7 November 1867 in Warsaw.",
@@ -26263,12 +26277,17 @@
       "آمد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_er_sie_kommt_aus_und_wurde_am_in_geboren",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "او از... است و در... به دنیا آمد."
+    }
   },
   {
     "id": 665,
     "phrase_de": "Er/Sie studierte/lebte in ....",
-    "phrase_fa": "او/او در... تحصیل کرد/زندگی کرد.",
+    "phrase_fa": "او در ... تحصیل / زندگی می‌کرد.",
     "phrase_en": "He/She studied/lived in...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26278,7 +26297,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Name des Ortes",
     "example_de": "Sie studierte und lebte in Paris.",
     "example_fa": "او در پاریس تحصیل و زندگی کرد.",
     "example_en": "She studied and lived in Paris.",
@@ -26297,12 +26316,17 @@
       "زندگی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_er_sie_studierte_lebte_in",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "او/او در... تحصیل کرد/زندگی کرد."
+    }
   },
   {
     "id": 666,
     "phrase_de": "Er/Sie kämpfte für/gegen .../engagierte sich für .../setzte sich für...ein.",
-    "phrase_fa": "او/او برای/علیه... مبارزه کرد/متعهد به... بود/برای... تلاش کرد.",
+    "phrase_fa": "او برای / علیه ... مبارزه کرد / برای ... فعالیت کرد / از ... حمایت کرد.",
     "phrase_en": "He/She fought for/against... / was committed to... / stood up for...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26312,7 +26336,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "für/gegen + Nomen im Akkusativ (setzte sich … ein: ein am Ende)",
     "example_de": "Sie setzte sich für die Wissenschaft und für Frauen in der Forschung ein.",
     "example_fa": "او برای علم و برای زنان در پژوهش تلاش کرد.",
     "example_en": "She stood up for science and for women in research.",
@@ -26333,13 +26357,18 @@
       "تلاش"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_er_sie_kaempfte_fuer_gegen_engagierte_sich_fuer_setzte_sich_fuer_ein",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "او/او برای/علیه... مبارزه کرد/متعهد به... بود/برای... تلاش کرد."
+    }
   },
   {
     "id": 667,
     "phrase_de": "Von Beruf war er/sie...",
-    "phrase_fa": "شغل او بود...",
-    "phrase_en": "By profession he/she was...",
+    "phrase_fa": "شغل او ... بود.",
+    "phrase_en": "By profession he/she was a ...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
     "section_title_fa": "یک زندگینامه کوتاه بنویسید.",
@@ -26348,7 +26377,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Berufsbezeichnung (ohne Artikel)",
     "example_de": "Von Beruf war sie Physikerin und Chemikerin.",
     "example_fa": "او به لحاظ حرفه فیزیک‌دان و شیمی‌دان بود.",
     "example_en": "By profession she was a physicist and chemist.",
@@ -26366,12 +26395,18 @@
       "شغل"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_von_beruf_war_er_sie",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "شغل او بود...",
+      "phrase_en": "By profession he/she was..."
+    }
   },
   {
     "id": 668,
     "phrase_de": "Seine/Ihre Eltern waren...",
-    "phrase_fa": "والدین او بودند...",
+    "phrase_fa": "پدر و مادر او ... بودند.",
     "phrase_en": "His/Her parents were...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26381,7 +26416,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Berufsbezeichnung (ohne Artikel) oder Adjektiv",
     "example_de": "Ihre Eltern waren Lehrer.",
     "example_fa": "پدر و مادر او معلم بودند.",
     "example_en": "Her parents were teachers.",
@@ -26400,12 +26435,17 @@
       "بودند"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_seine_ihre_eltern_waren",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "والدین او بودند..."
+    }
   },
   {
     "id": 669,
     "phrase_de": "Er/Sie kam aus einer... Familie.",
-    "phrase_fa": "او از یک خانواده... آمد.",
+    "phrase_fa": "او از خانواده‌ای ... بود.",
     "phrase_en": "He/She came from a... family.",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26415,7 +26455,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Adjektiv im Dativ (Endung -en) in der Mitte, der Satz ist vollständig",
     "example_de": "Sie kam aus einer gebildeten Familie.",
     "example_fa": "او از یک خانواده تحصیل‌کرده بود.",
     "example_en": "She came from an educated family.",
@@ -26434,12 +26474,17 @@
       "آمد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_er_sie_kam_aus_einer_familie",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "او از یک خانواده... آمد."
+    }
   },
   {
     "id": 670,
     "phrase_de": "Er/Sie rettete/organisierte/gründete ...",
-    "phrase_fa": "او/او نجات داد/سازماندهی کرد/بنیان‌گذاری کرد...",
+    "phrase_fa": "او ... را نجات داد / سازمان داد / بنیان گذاشت.",
     "phrase_en": "He/She rescued/organized/founded...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26449,7 +26494,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ",
     "example_de": "Sie gründete ein berühmtes Forschungsinstitut.",
     "example_fa": "او یک مؤسسه پژوهشی مشهور بنیان گذاشت.",
     "example_en": "She founded a famous research institute.",
@@ -26470,12 +26515,17 @@
       "بنیان‌گذاری"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_er_sie_rettete_organisierte_gruendete",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "او/او نجات داد/سازماندهی کرد/بنیان‌گذاری کرد..."
+    }
   },
   {
     "id": 671,
-    "phrase_de": "In seiner/ihrer Jugend... danach...und arbeitete/schrieb/... dann von...bis...",
-    "phrase_fa": "در جوانی خود... سپس... و کار کرد/نوشت/... از... تا...",
+    "phrase_de": "In seiner/ihrer Jugend ..., danach ... und arbeitete/schrieb/... dann von ... bis ...",
+    "phrase_fa": "در جوانی‌اش ...، پس از آن ... و سپس از ... تا ... کار کرد / نوشت / ...",
     "phrase_en": "In his/her youth... afterwards... and then worked/wrote/... from... to...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26485,7 +26535,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion); nach von und bis: Zeitangabe",
     "example_de": "In ihrer Jugend lernte sie heimlich, danach studierte sie und arbeitete dann von 1891 bis zu ihrem Tod in Frankreich.",
     "example_fa": "در جوانی پنهانی درس خواند، سپس تحصیل کرد و از ۱۸۹۱ تا پایان عمرش در فرانسه کار کرد.",
     "example_en": "In her youth she studied secretly, afterwards she went to university and then worked in France from 1891 until her death.",
@@ -26506,12 +26556,18 @@
       "نوشت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_seiner_ihrer_jugend_danach_und_arbeitete_schrieb_dann_von_bis",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "In seiner/ihrer Jugend... danach...und arbeitete/schrieb/... dann von...bis...",
+      "phrase_fa": "در جوانی خود... سپس... و کار کرد/نوشت/... از... تا..."
+    }
   },
   {
     "id": 672,
     "phrase_de": "Er/Sie ist einer/eine der erfolgreichsten/bedeutendsten/meistgelesenen Autoren/Forscher...",
-    "phrase_fa": "او/او یکی از موفق‌ترین/مهم‌ترین/پرخواننده‌ترین نویسندگان/محققان... است.",
+    "phrase_fa": "او یکی از موفق‌ترین / مهم‌ترین / پرخواننده‌ترین نویسندگان / پژوهشگران ... است.",
     "phrase_en": "He/She is one of the most successful/important/most-read authors/researchers...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26521,7 +26577,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Genitiv Plural",
     "example_de": "Sie ist eine der bedeutendsten Forscherinnen aller Zeiten.",
     "example_fa": "او یکی از مهم‌ترین پژوهشگران تمام دوران‌هاست.",
     "example_en": "She is one of the most important researchers of all time.",
@@ -26543,13 +26599,18 @@
       "نویسندگان"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_er_sie_ist_einer_eine_der_erfolgreichsten_bedeutendsten_meistgelesenen_autoren_forscher",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "او/او یکی از موفق‌ترین/مهم‌ترین/پرخواننده‌ترین نویسندگان/محققان... است."
+    }
   },
   {
     "id": 673,
-    "phrase_de": "... in den darauf folgenden Jahren...",
-    "phrase_fa": "در سال‌های بعدی...",
-    "phrase_en": "... in the following years...",
+    "phrase_de": "In den darauf folgenden Jahren ...",
+    "phrase_fa": "در سال‌های پس از آن ...",
+    "phrase_en": "In the following years ...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
     "section_title_fa": "یک زندگینامه کوتاه بنویسید.",
@@ -26558,7 +26619,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "In den darauf folgenden Jahren erhielt sie viele Preise.",
     "example_fa": "در سال‌های بعد جوایز زیادی گرفت.",
     "example_en": "In the following years she received many prizes.",
@@ -26577,12 +26638,19 @@
       "بعدی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_den_darauf_folgenden_jahren",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "... in den darauf folgenden Jahren...",
+      "phrase_fa": "در سال‌های بعدی...",
+      "phrase_en": "... in the following years..."
+    }
   },
   {
     "id": 674,
-    "phrase_de": "In seinem/ihrem bekanntesten Werk/Buch....beschreibt er/sie.../geht es um...",
-    "phrase_fa": "در معروف‌ترین اثر/کتاب خود.... او/او توصیف می‌کند.../درباره آن می‌پردازد.",
+    "phrase_de": "In seinem/ihrem bekanntesten Werk/Buch „...“ beschreibt er/sie ... / geht es um ...",
+    "phrase_fa": "در مشهورترین اثر / کتابش «...» ... را توصیف می‌کند / موضوع ... است.",
     "phrase_en": "In his/her best-known work/book..., he/she describes... / it is about...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26592,7 +26660,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Titel in der Mitte; nach beschreibt er/sie: Nomen im Akkusativ, nach geht es um: Nomen im Akkusativ",
     "example_de": "In ihrem bekanntesten Werk beschreibt sie ihre Forschung zur Radioaktivität.",
     "example_fa": "او در معروف‌ترین اثرش پژوهش خود درباره رادیواکتیویته را شرح می‌دهد.",
     "example_en": "In her best-known work she describes her research on radioactivity.",
@@ -26614,12 +26682,18 @@
       "درباره"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_seinem_ihrem_bekanntesten_werk_buch_beschreibt_er_sie_geht_es_um",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "In seinem/ihrem bekanntesten Werk/Buch....beschreibt er/sie.../geht es um...",
+      "phrase_fa": "در معروف‌ترین اثر/کتاب خود.... او/او توصیف می‌کند.../درباره آن می‌پردازد."
+    }
   },
   {
     "id": 675,
-    "phrase_de": "Sein/lhr erfolgreichster Roman erschien ...",
-    "phrase_fa": "رمان موفق او/او منتشر شد...",
+    "phrase_de": "Sein/Ihr erfolgreichster Roman erschien ...",
+    "phrase_fa": "موفق‌ترین رمان او ... منتشر شد.",
     "phrase_en": "His/Her most successful novel appeared...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26629,7 +26703,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Jahr oder Zeitangabe",
     "example_de": "Ihr erfolgreichstes Buch erschien 1935.",
     "example_fa": "موفق‌ترین کتاب او در سال ۱۹۳۵ منتشر شد.",
     "example_en": "Her most successful book appeared in 1935.",
@@ -26649,12 +26723,18 @@
       "منتشر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_sein_ihr_erfolgreichster_roman_erschien",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Sein/lhr erfolgreichster Roman erschien ...",
+      "phrase_fa": "رمان موفق او/او منتشر شد..."
+    }
   },
   {
     "id": 676,
     "phrase_de": "Er/Sie (ver)starb am...in...",
-    "phrase_fa": "او/او در... درگذشت.",
+    "phrase_fa": "او در تاریخ ... در ... درگذشت.",
     "phrase_en": "He/She died on... in...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26664,7 +26744,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Datum, dann Ort",
     "example_de": "Sie verstarb am 4. Juli 1934 in Frankreich.",
     "example_fa": "او در ۴ ژوئیه ۱۹۳۴ در فرانسه درگذشت.",
     "example_en": "She died on 4 July 1934 in France.",
@@ -26682,13 +26762,18 @@
       "درگذشت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_er_sie_ver_starb_am_in",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "او/او در... درگذشت."
+    }
   },
   {
     "id": 677,
-    "phrase_de": "Seine/lhre Werke/Romane/... zeichnen sich durch...aus.",
-    "phrase_fa": "آثار او/او توسط... مشخص می‌شود.",
-    "phrase_en": "His/Her works/novels/... are characterized by...",
+    "phrase_de": "Seine/Ihre Werke/Romane/... zeichnen sich durch ... aus.",
+    "phrase_fa": "ویژگی آثار / رمان‌های / ... او ... است.",
+    "phrase_en": "His/Her works/novels/... are characterised by ...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
     "section_title_fa": "یک زندگینامه کوتاه بنویسید.",
@@ -26697,7 +26782,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ihre Arbeiten zeichnen sich durch große Genauigkeit aus.",
     "example_fa": "کارهای او با دقت بالا شاخص هستند.",
     "example_en": "Her works are characterized by great precision.",
@@ -26717,12 +26802,19 @@
       "مشخص"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_seine_ihre_werke_romane_zeichnen_sich_durch_aus",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "Seine/lhre Werke/Romane/... zeichnen sich durch...aus.",
+      "phrase_fa": "آثار او/او توسط... مشخص می‌شود.",
+      "phrase_en": "His/Her works/novels/... are characterized by..."
+    }
   },
   {
     "id": 678,
-    "phrase_de": "Er/Sie erhielt zahlreiche Auszeichnungen und Ehrungen/Preise u. a....",
-    "phrase_fa": "او/او جوایز و افتخارات/جوایز متعددی از جمله... دریافت کرد.",
+    "phrase_de": "Er/Sie erhielt zahlreiche Auszeichnungen und Ehrungen/Preise, u. a. ...",
+    "phrase_fa": "او جوایز و افتخارات زیادی گرفت، از جمله ...",
     "phrase_en": "He/She received numerous awards and honours/prizes, among others...",
     "section_id": 58,
     "section_title_de": "eine Kurzbiografie schreiben",
@@ -26732,7 +26824,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ",
     "example_de": "Sie erhielt zahlreiche Auszeichnungen, u. a. zwei Nobelpreise.",
     "example_fa": "او جوایز فراوانی گرفت، از جمله دو جایزه نوبل.",
     "example_en": "She received numerous awards, among others two Nobel Prizes.",
@@ -26754,12 +26846,18 @@
       "دریافت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_er_sie_erhielt_zahlreiche_auszeichnungen_und_ehrungen_preise_u_a",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Er/Sie erhielt zahlreiche Auszeichnungen und Ehrungen/Preise u. a....",
+      "phrase_fa": "او/او جوایز و افتخارات/جوایز متعددی از جمله... دریافت کرد."
+    }
   },
   {
     "id": 679,
     "phrase_de": "Dieses Thema ist von besonderer Aktualität, weil...",
-    "phrase_fa": "این موضوع به طور خاص به روز است، زیرا...",
+    "phrase_fa": "این موضوع به‌ویژه روز است، چون ...",
     "phrase_en": "This topic is of particular relevance because...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -26790,12 +26888,16 @@
       "زیرا"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_dieses_thema_ist_von_besonderer_aktualitaet_weil",
+    "alter_text": {
+      "phrase_fa": "این موضوع به طور خاص به روز است، زیرا..."
+    }
   },
   {
     "id": 680,
     "phrase_de": "Eine heute viel diskutierte Frage ist...",
-    "phrase_fa": "سوالی که امروز بسیار مورد بحث است...",
+    "phrase_fa": "یکی از پرسش‌هایی که امروز زیاد درباره‌اش بحث می‌شود ... است.",
     "phrase_en": "A much-discussed question today is...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -26805,7 +26907,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ oder ob/wie + Nebensatz (Verb am Ende)",
     "example_de": "Eine heute viel diskutierte Frage ist die Zukunft der Innenstädte.",
     "example_fa": "یک پرسش پربحث امروزی، آینده مراکز شهرهاست.",
     "example_en": "A much-discussed question today is the future of city centres.",
@@ -26825,12 +26927,17 @@
       "بحث"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_eine_heute_viel_diskutierte_frage_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "سوالی که امروز بسیار مورد بحث است..."
+    }
   },
   {
     "id": 681,
     "phrase_de": "Die Auseinandersetzung mit diesem Thema ist wichtig, da...",
-    "phrase_fa": "برخورد با این موضوع مهم است، زیرا...",
+    "phrase_fa": "پرداختن به این موضوع مهم است، چون ...",
     "phrase_en": "Engaging with this topic is important, because...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -26840,7 +26947,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "weil + Nebensatz (Verb am Ende)",
+    "structure_after": "da + Nebensatz (Verb am Ende)",
     "example_de": "Die Auseinandersetzung mit diesem Thema ist wichtig, da es alle betrifft.",
     "example_fa": "پرداختن به این موضوع مهم است، زیرا همه را در بر می‌گیرد.",
     "example_en": "Engaging with this topic is important, because it affects everyone.",
@@ -26863,12 +26970,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       682
-    ]
+    ],
+    "karte": "ausdruck_auseinandersetzung_mit_diesem_thema_ist_wichtig_da",
+    "alter_text": {
+      "structure_after": "weil + Nebensatz (Verb am Ende)",
+      "phrase_fa": "برخورد با این موضوع مهم است، زیرا..."
+    }
   },
   {
     "id": 682,
     "phrase_de": "Mit diesem Thema muss man sich befassen, denn...",
-    "phrase_fa": "باید با این موضوع سر و کار داشت، زیرا...",
+    "phrase_fa": "باید به این موضوع پرداخت، چون ...",
     "phrase_en": "One must engage with this topic, because...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -26878,7 +26990,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Mit diesem Thema muss man sich befassen, denn es wird immer dringender.",
     "example_fa": "باید به این موضوع پرداخت، زیرا هر روز فوری‌تر می‌شود.",
     "example_en": "One must engage with this topic, because it is becoming ever more urgent.",
@@ -26902,12 +27014,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       681
-    ]
+    ],
+    "karte": "ausdruck_mit_diesem_thema_muss_man_sich_befassen_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+      "phrase_fa": "باید با این موضوع سر و کار داشت، زیرا..."
+    }
   },
   {
     "id": 683,
     "phrase_de": "...ist dafür beispielhaft.",
-    "phrase_fa": "...یک مثال از آن است.",
+    "phrase_fa": "... نمونه‌ی خوبی برای آن است.",
     "phrase_en": "... is exemplary of this.",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -26917,7 +27034,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Die Stadt Kopenhagen ist dafür beispielhaft.",
     "example_fa": "شهر کپنهاگ برای این نمونه است.",
     "example_en": "The city of Copenhagen is exemplary of this.",
@@ -26935,12 +27052,17 @@
       "مثال"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ist_dafuer_beispielhaft",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "...یک مثال از آن است."
+    }
   },
   {
     "id": 684,
     "phrase_de": "Das lässt sich mit folgendem Beispiel verdeutlichen:...",
-    "phrase_fa": "این را می‌توان با مثال زیر توضیح داد:...",
+    "phrase_fa": "این را می‌توان با این مثال روشن کرد: ...",
     "phrase_en": "This can be illustrated with the following example:...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -26950,7 +27072,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Das lässt sich mit folgendem Beispiel verdeutlichen: dem Ausbau der Radwege.",
     "example_fa": "این را می‌توان با این مثال روشن کرد: گسترش مسیرهای دوچرخه.",
     "example_en": "This can be illustrated with the following example: the expansion of bike paths.",
@@ -26972,12 +27094,17 @@
       "داد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_laesst_sich_mit_folgendem_beispiel_verdeutlichen",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "این را می‌توان با مثال زیر توضیح داد:..."
+    }
   },
   {
     "id": 685,
     "phrase_de": "Als Beispiel kann...dienen.",
-    "phrase_fa": "به عنوان مثال می‌توان... را ذکر کرد.",
+    "phrase_fa": "... می‌تواند به‌عنوان مثال باشد.",
     "phrase_en": "... can serve as an example.",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -26987,7 +27114,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Nominativ in der Mitte, der Satz ist vollständig",
     "example_de": "Als Beispiel kann die Schule meiner Tochter dienen.",
     "example_fa": "مدرسه دخترم می‌تواند به‌عنوان مثال باشد.",
     "example_en": "My daughter's school can serve as an example.",
@@ -27008,12 +27135,17 @@
       "ذکر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_als_beispiel_kann_dienen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "به عنوان مثال می‌توان... را ذکر کرد."
+    }
   },
   {
     "id": 686,
     "phrase_de": "Ein treffendes Beispiel dafür ist die Tatsache, dass...",
-    "phrase_fa": "یک مثال مناسب برای این موضوع این است که...",
+    "phrase_fa": "یک مثال گویا برای آن این واقعیت است که ...",
     "phrase_en": "A fitting example of this is the fact that...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27043,12 +27175,16 @@
       "موضوع"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ein_treffendes_beispiel_dafuer_ist_die_tatsache_dass",
+    "alter_text": {
+      "phrase_fa": "یک مثال مناسب برای این موضوع این است که..."
+    }
   },
   {
     "id": 687,
     "phrase_de": "Ein Beispiel, das man hier unbedingt anführen sollte, ist....",
-    "phrase_fa": "مثالی که باید در اینجا ذکر شود این است که....",
+    "phrase_fa": "مثالی که حتماً باید اینجا آورد ... است.",
     "phrase_en": "An example that should definitely be mentioned here is...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27058,7 +27194,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Ein Beispiel, das man hier unbedingt anführen sollte, ist das Projekt \"Grüne Stadt\".",
     "example_fa": "مثالی که حتماً باید اینجا آورد، پروژه «شهر سبز» است.",
     "example_en": "An example that should definitely be mentioned here is the \"Green City\" project.",
@@ -27078,12 +27214,17 @@
       "ذکر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ein_beispiel_das_man_hier_unbedingt_anfuehren_sollte_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "مثالی که باید در اینجا ذکر شود این است که...."
+    }
   },
   {
     "id": 688,
     "phrase_de": "Wie bereits erwähnt,...",
-    "phrase_fa": "همانطور که قبلاً ذکر شد...",
+    "phrase_fa": "همان‌طور که پیش‌تر گفته شد، ...",
     "phrase_en": "As already mentioned,...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27093,7 +27234,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "nach dem Komma: konjugiertes Verb, dann Subjekt",
     "example_de": "Wie bereits erwähnt, spielt das Geld eine große Rolle.",
     "example_fa": "همان‌طور که اشاره شد، پول نقش بزرگی دارد.",
     "example_en": "As already mentioned, money plays a big role.",
@@ -27113,12 +27254,17 @@
       "ذکر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wie_bereits_erwaehnt",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "همانطور که قبلاً ذکر شد..."
+    }
   },
   {
     "id": 689,
     "phrase_de": "Wie schon beschrieben,...",
-    "phrase_fa": "همانطور که قبلاً توضیح داده شد...",
+    "phrase_fa": "همان‌طور که پیش‌تر توصیف شد، ...",
     "phrase_en": "As already described,...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27128,7 +27274,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "nach dem Komma: konjugiertes Verb, dann Subjekt",
     "example_de": "Wie schon beschrieben, gibt es mehrere Lösungen.",
     "example_fa": "همان‌طور که شرح داده شد، چند راه‌حل وجود دارد.",
     "example_en": "As already described, there are several solutions.",
@@ -27149,12 +27295,17 @@
       "داده"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wie_schon_beschrieben",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "همانطور که قبلاً توضیح داده شد..."
+    }
   },
   {
     "id": 690,
     "phrase_de": "Wie bereits dargelegt/dargestellt,...",
-    "phrase_fa": "همانطور که قبلاً شرح داده شد...",
+    "phrase_fa": "همان‌طور که پیش‌تر شرح داده شد، ...",
     "phrase_en": "As already set out/presented,...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27164,7 +27315,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "nach dem Komma: konjugiertes Verb, dann Subjekt",
     "example_de": "Wie bereits dargelegt, sind die Kosten das größte Problem.",
     "example_fa": "همان‌طور که پیش‌تر شرح داده شد، هزینه‌ها بزرگ‌ترین مشکل‌اند.",
     "example_en": "As already set out, the costs are the biggest problem.",
@@ -27185,12 +27336,17 @@
       "داده"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wie_bereits_dargelegt_dargestellt",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "همانطور که قبلاً شرح داده شد..."
+    }
   },
   {
     "id": 691,
     "phrase_de": "Hierbei muss man besonders betonen/hervorheben, dass...",
-    "phrase_fa": "باید به طور خاص تأکید کرد که...",
+    "phrase_fa": "در اینجا باید به‌ویژه تأکید کرد که ...",
     "phrase_en": "Here one must particularly emphasize that...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27219,12 +27375,16 @@
       "تأکید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_hierbei_muss_man_besonders_betonen_hervorheben_dass",
+    "alter_text": {
+      "phrase_fa": "باید به طور خاص تأکید کرد که..."
+    }
   },
   {
     "id": 692,
     "phrase_de": "Besonders wichtig aber erscheint...",
-    "phrase_fa": "اما به نظر می‌رسد که...",
+    "phrase_fa": "اما ... به‌ویژه مهم به نظر می‌رسد.",
     "phrase_en": "But especially important seems...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27234,7 +27394,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Besonders wichtig aber erscheint die Rolle der Eltern.",
     "example_fa": "اما نقش والدین به‌ویژه مهم به نظر می‌رسد.",
     "example_en": "But especially important seems the role of the parents.",
@@ -27253,13 +27413,18 @@
       "می‌رسد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_besonders_wichtig_aber_erscheint",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "اما به نظر می‌رسد که..."
+    }
   },
   {
     "id": 693,
     "phrase_de": "Ausschlaggebend ist...",
-    "phrase_fa": "مهم‌ترین نکته این است که...",
-    "phrase_en": "Decisive is...",
+    "phrase_fa": "آنچه تعیین‌کننده است ... است.",
+    "phrase_en": "What is decisive is ...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
     "section_title_fa": "نوشتن مقاله",
@@ -27268,7 +27433,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Ausschlaggebend ist am Ende die Qualität.",
     "example_fa": "در پایان، کیفیت تعیین‌کننده است.",
     "example_en": "Decisive in the end is the quality.",
@@ -27287,12 +27452,18 @@
       "نکته"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ausschlaggebend_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "مهم‌ترین نکته این است که...",
+      "phrase_en": "Decisive is..."
+    }
   },
   {
     "id": 694,
     "phrase_de": "Man darf auch nicht übersehen, dass....",
-    "phrase_fa": "نباید از یاد برد که...",
+    "phrase_fa": "این را هم نباید نادیده گرفت که ...",
     "phrase_en": "One must also not overlook that...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27322,12 +27493,16 @@
       "برد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_man_darf_auch_nicht_uebersehen_dass",
+    "alter_text": {
+      "phrase_fa": "نباید از یاد برد که..."
+    }
   },
   {
     "id": 695,
     "phrase_de": "Außerdem spielt noch... eine wichtige Rolle.",
-    "phrase_fa": "همچنین.... نقش مهمی را بازی می‌کند.",
+    "phrase_fa": "علاوه بر این ... هم نقش مهمی دارد.",
     "phrase_en": "In addition, ... also plays an important role.",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27337,7 +27512,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Nominativ in der Mitte, der Satz ist vollständig",
     "example_de": "Außerdem spielt noch das Wetter eine wichtige Rolle.",
     "example_fa": "علاوه بر این، آب‌وهوا هم نقش مهمی دارد.",
     "example_en": "In addition, the weather also plays an important role.",
@@ -27358,12 +27533,17 @@
       "بازی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ausserdem_spielt_noch_eine_wichtige_rolle",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "همچنین.... نقش مهمی را بازی می‌کند."
+    }
   },
   {
     "id": 696,
     "phrase_de": "Weitaus wichtiger/Von besonderer Bedeutung jedoch ist....",
-    "phrase_fa": "اما بسیار مهم‌تراین  .... است",
+    "phrase_fa": "اما ... به‌مراتب مهم‌تر / از اهمیت ویژه‌ای برخوردار است.",
     "phrase_en": "Far more important / of particular significance, however, is...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27373,7 +27553,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Von besonderer Bedeutung jedoch ist die Ausbildung.",
     "example_fa": "اما آموزش اهمیت ویژه‌ای دارد.",
     "example_en": "Of particular significance, however, is education.",
@@ -27391,12 +27571,17 @@
       "مهم‌تراین"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_weitaus_wichtiger_von_besonderer_bedeutung_jedoch_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "اما بسیار مهم‌تراین  .... است"
+    }
   },
   {
     "id": 697,
-    "phrase_de": "Darüber hinaus ist zu erwähnen,...",
-    "phrase_fa": "علاوه بر این باید ذکر شود که...",
+    "phrase_de": "Darüber hinaus ist zu erwähnen, dass ...",
+    "phrase_fa": "علاوه بر این باید اشاره کرد که ...",
     "phrase_en": "Moreover, it should be mentioned that...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27406,7 +27591,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Darüber hinaus ist zu erwähnen, dass die Nachfrage steigt.",
     "example_fa": "علاوه بر این باید اشاره کرد که تقاضا افزایش می‌یابد.",
     "example_en": "Moreover, it should be mentioned that demand is rising.",
@@ -27425,12 +27610,18 @@
       "ذکر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_darueber_hinaus_ist_zu_erwaehnen_dass",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Darüber hinaus ist zu erwähnen,...",
+      "phrase_fa": "علاوه بر این باید ذکر شود که..."
+    }
   },
   {
     "id": 698,
     "phrase_de": "... sollte auch gesagt werden.",
-    "phrase_fa": "... نیز باید گفته شود.",
+    "phrase_fa": "... را هم باید گفت.",
     "phrase_en": "... should also be said.",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27440,7 +27631,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Ein Wort zu den Kosten sollte auch gesagt werden.",
     "example_fa": "درباره هزینه‌ها هم باید سخنی گفته شود.",
     "example_en": "A word about the costs should also be said.",
@@ -27458,13 +27649,18 @@
       "گفته"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_sollte_auch_gesagt_werden",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "... نیز باید گفته شود."
+    }
   },
   {
     "id": 699,
     "phrase_de": "Hinzuzufügen wäre noch...",
-    "phrase_fa": "باید اضافه شود که...",
-    "phrase_en": "It should also be added that...",
+    "phrase_fa": "باید ... را هم اضافه کرد.",
+    "phrase_en": "... should also be added.",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
     "section_title_fa": "نوشتن مقاله",
@@ -27473,7 +27669,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Hinzuzufügen wäre noch ein Hinweis auf die Risiken.",
     "example_fa": "باید اشاره‌ای به خطرها هم اضافه کرد.",
     "example_en": "A note on the risks should also be added.",
@@ -27491,12 +27687,18 @@
       "اضافه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_hinzuzufuegen_waere_noch",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "باید اضافه شود که...",
+      "phrase_en": "It should also be added that..."
+    }
   },
   {
     "id": 700,
     "phrase_de": "Nicht zu vergessen ist die Tatsache, dass...",
-    "phrase_fa": "نباید فراموش کرد که...",
+    "phrase_fa": "نباید این واقعیت را فراموش کرد که ...",
     "phrase_en": "Not to be forgotten is the fact that...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27525,12 +27727,16 @@
       "فراموش"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_nicht_zu_vergessen_ist",
+    "alter_text": {
+      "phrase_fa": "نباید فراموش کرد که..."
+    }
   },
   {
     "id": 701,
     "phrase_de": "Zusammenfassend/Abschließend lässt sich sagen, ...",
-    "phrase_fa": "به طور خلاصه/در پایان می‌توان گفت که...",
+    "phrase_fa": "در جمع‌بندی / در پایان می‌توان گفت که ...",
     "phrase_en": "In summary / in conclusion one can say...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27540,7 +27746,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Zusammenfassend lässt sich sagen, dass sich die Lage verbessert hat.",
     "example_fa": "در جمع‌بندی می‌توان گفت که وضعیت بهتر شده است.",
     "example_en": "In summary one can say that the situation has improved.",
@@ -27561,12 +27767,17 @@
       "گفت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_zusammenfassend_laesst_sich_sagen_dass",
+    "alter_text": {
+      "phrase_fa": "به طور خلاصه/در پایان می‌توان گفت که...",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 702,
     "phrase_de": "Mich überzeugen am stärksten diese Gründe:...",
-    "phrase_fa": "این دلایل من را بیشتر متقاعد می‌کند:...",
+    "phrase_fa": "این دلایل بیش از همه مرا قانع می‌کند: ...",
     "phrase_en": "These reasons convince me the most:...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27576,7 +27787,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Mich überzeugen am stärksten diese Gründe: die Kosten und die Zeit.",
     "example_fa": "این دلایل بیش از همه من را قانع می‌کنند: هزینه و زمان.",
     "example_en": "These reasons convince me the most: the costs and the time.",
@@ -27596,12 +27807,17 @@
       "متقاعد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mich_ueberzeugen_am_staerksten_diese_gruende",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "این دلایل من را بیشتر متقاعد می‌کند:..."
+    }
   },
   {
     "id": 703,
     "phrase_de": "Meiner Einschätzung nach ...",
-    "phrase_fa": "برآورد من این است که ...",
+    "phrase_fa": "به ارزیابی من ...",
     "phrase_en": "In my assessment...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27611,7 +27827,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Meiner Einschätzung nach wird sich das Problem verschärfen.",
     "example_fa": "بنا به ارزیابی من، مشکل شدیدتر خواهد شد.",
     "example_en": "In my assessment, the problem will get worse.",
@@ -27629,12 +27845,17 @@
       "برآورد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_meiner_einschaetzung_nach",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "برآورد من این است که ..."
+    }
   },
   {
     "id": 704,
-    "phrase_de": "In Anbetracht der aktuellen Situation",
-    "phrase_fa": "با توجه به وضعیت فعلی...",
+    "phrase_de": "In Anbetracht der aktuellen Situation ...",
+    "phrase_fa": "با توجه به وضعیت کنونی ...",
     "phrase_en": "In view of the current situation...",
     "section_id": 59,
     "section_title_de": "einen Aufsatz schreiben",
@@ -27644,7 +27865,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "In Anbetracht der aktuellen Situation sollten wir vorsichtig sein.",
     "example_fa": "با توجه به وضعیت کنونی باید محتاط باشیم.",
     "example_en": "In view of the current situation we should be careful.",
@@ -27664,12 +27885,18 @@
       "فعلی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_anbetracht_der_aktuellen_situation",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "In Anbetracht der aktuellen Situation",
+      "phrase_fa": "با توجه به وضعیت فعلی..."
+    }
   },
   {
     "id": 705,
     "phrase_de": "Ich werde von... berichten.",
-    "phrase_fa": "از... گزارش خواهم داد.",
+    "phrase_fa": "من از ... برایتان خواهم گفت.",
     "phrase_en": "I will report on...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -27679,7 +27906,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Dativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ich werde von der Geschichte unserer Stadt berichten.",
     "example_fa": "من درباره تاریخ شهرمان گزارش خواهم داد.",
     "example_en": "I will report on the history of our city.",
@@ -27698,12 +27925,17 @@
       "داد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_werde_von_berichten",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "از... گزارش خواهم داد."
+    }
   },
   {
     "id": 706,
     "phrase_de": "Ich stelle heute... vor.",
-    "phrase_fa": "امروز... را معرفی می‌کنم.",
+    "phrase_fa": "من امروز ... را معرفی می‌کنم.",
     "phrase_en": "Today I am presenting...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -27713,7 +27945,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ich stelle heute eine berühmte Erfindung vor.",
     "example_fa": "امروز یک اختراع مشهور را معرفی می‌کنم.",
     "example_en": "Today I am presenting a famous invention.",
@@ -27732,12 +27964,17 @@
       "معرفی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_stelle_heute_vor",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "امروز... را معرفی می‌کنم."
+    }
   },
   {
     "id": 707,
     "phrase_de": "Damals war es so, dass...",
-    "phrase_fa": "در آن زمان چنین بود که...",
+    "phrase_fa": "آن زمان این‌طور بود که ...",
     "phrase_en": "Back then it was so that...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -27766,7 +28003,11 @@
       "چنین"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_damals_war_es_so_dass",
+    "alter_text": {
+      "phrase_fa": "در آن زمان چنین بود که..."
+    }
   },
   {
     "id": 708,
@@ -27781,7 +28022,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Anders als heute gab es damals kein Internet.",
     "example_fa": "برخلاف امروز، آن زمان اینترنتی وجود نداشت.",
     "example_en": "Unlike today, there was no internet back then.",
@@ -27800,12 +28041,16 @@
       "امروز"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_anders_als_heute",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 709,
-    "phrase_de": "Wenn man früher ... wollte,... musste man....",
-    "phrase_fa": "اگر در گذشته می‌خواستید ... باید...",
+    "phrase_de": "Wenn man früher ... wollte, musste man ...",
+    "phrase_fa": "اگر قبلاً آدم می‌خواست ...، باید ...",
     "phrase_en": "In the past, if you wanted to..., you had to...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -27815,7 +28060,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "wenn + Nebensatz (Verb am Ende)",
+    "structure_after": "Infinitiv in der Mitte und am Ende",
     "example_de": "Wenn man früher reisen wollte, musste man wochenlang unterwegs sein.",
     "example_fa": "در گذشته اگر می‌خواستی سفر کنی، باید هفته‌ها در راه می‌بودی.",
     "example_en": "In the past, if you wanted to travel, you had to be on the road for weeks.",
@@ -27834,12 +28079,18 @@
       "می‌خواستید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wenn_man_frueher_wollte_musste_man",
+    "alter_text": {
+      "structure_after": "wenn + Nebensatz (Verb am Ende)",
+      "phrase_de": "Wenn man früher ... wollte,... musste man....",
+      "phrase_fa": "اگر در گذشته می‌خواستید ... باید..."
+    }
   },
   {
     "id": 710,
     "phrase_de": "Häufig/Meistens war es normal, dass....",
-    "phrase_fa": "معمولاً/بیشتر اوقات طبیعی بود که....",
+    "phrase_fa": "اغلب / بیشتر وقت‌ها عادی بود که ...",
     "phrase_en": "Often/Mostly it was normal that...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -27870,12 +28121,16 @@
       "طبیعی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_haeufig_meistens_war_es_normal_dass",
+    "alter_text": {
+      "phrase_fa": "معمولاً/بیشتر اوقات طبیعی بود که...."
+    }
   },
   {
     "id": 711,
     "phrase_de": "In dieser Zeit...",
-    "phrase_fa": "در این زمان...",
+    "phrase_fa": "در آن دوران ...",
     "phrase_en": "During this time...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -27885,7 +28140,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "In dieser Zeit entstanden die ersten Fabriken.",
     "example_fa": "در این دوره نخستین کارخانه‌ها به وجود آمدند.",
     "example_en": "During this time the first factories emerged.",
@@ -27903,12 +28158,17 @@
       "زمان"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_dieser_zeit",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در این زمان..."
+    }
   },
   {
     "id": 712,
     "phrase_de": "Im Jahr .../ Am ... /Vor 50/100/... Jahren....",
-    "phrase_fa": "در سال .../ در ... / پنجاه/صد/... سال پیش....",
+    "phrase_fa": "در سال ... / در تاریخ ... / پنجاه / صد / ... سال پیش ...",
     "phrase_en": "In the year... / On... / 50/100/... years ago...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -27918,7 +28178,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Vor 100 Jahren sah die Stadt ganz anders aus.",
     "example_fa": "صد سال پیش شهر کاملاً متفاوت به نظر می‌رسید.",
     "example_en": "100 years ago the city looked completely different.",
@@ -27939,12 +28199,17 @@
       "پیش"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_im_jahr_am_vor_50_100_jahren",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در سال .../ در ... / پنجاه/صد/... سال پیش...."
+    }
   },
   {
     "id": 713,
-    "phrase_de": "... Jahre früher/davor/vorher .",
-    "phrase_fa": "... سال قبل/قبل از آن/پیش از آن.",
+    "phrase_de": "... Jahre früher/davor/vorher ...",
+    "phrase_fa": "... سال پیش از آن ...",
     "phrase_en": "... years earlier/before...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -27954,7 +28219,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "eine Zahl steht davor, danach konjugiertes Verb und Subjekt",
     "example_de": "Zehn Jahre davor war die Lage noch ruhig.",
     "example_fa": "ده سال پیش از آن، وضعیت هنوز آرام بود.",
     "example_en": "Ten years earlier the situation was still calm.",
@@ -27974,12 +28239,18 @@
       "پیش"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_jahre_frueher_davor_vorher",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "... Jahre früher/davor/vorher .",
+      "phrase_fa": "... سال قبل/قبل از آن/پیش از آن."
+    }
   },
   {
     "id": 714,
     "phrase_de": "...Jahre später/danach ...",
-    "phrase_fa": "... سال بعد/پس از آن...",
+    "phrase_fa": "... سال بعد ...",
     "phrase_en": "... years later/afterwards...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -27989,7 +28260,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "eine Zahl steht davor, danach konjugiertes Verb und Subjekt",
     "example_de": "Fünf Jahre später änderte sich alles.",
     "example_fa": "پنج سال بعد همه چیز تغییر کرد.",
     "example_en": "Five years later everything changed.",
@@ -28008,12 +28279,17 @@
       "بعد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_jahre_spaeter_danach",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "... سال بعد/پس از آن..."
+    }
   },
   {
     "id": 715,
     "phrase_de": "... begann/endete/ereignete sich ...",
-    "phrase_fa": "... آغاز شد/پایان یافت/اتفاق افتاد ...",
+    "phrase_fa": "... شروع شد / پایان یافت / رخ داد.",
     "phrase_en": "... began/ended/took place...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28023,7 +28299,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ davor, danach Zeitangabe",
     "example_de": "Der Krieg endete im Jahr 1945.",
     "example_fa": "جنگ در سال ۱۹۴۵ پایان یافت.",
     "example_en": "The war ended in 1945.",
@@ -28045,12 +28321,17 @@
       "افتاد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_begann_endete_ereignete_sich",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "... آغاز شد/پایان یافت/اتفاق افتاد ..."
+    }
   },
   {
     "id": 716,
     "phrase_de": "Das erste/zweite/... Ereignis passierte ....",
-    "phrase_fa": "اولین/دومین/... رویداد اتفاق افتاد....",
+    "phrase_fa": "اولین / دومین / ... رویداد ... اتفاق افتاد.",
     "phrase_en": "The first/second/... event happened...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28060,7 +28341,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Zeitangabe oder Ortsangabe",
     "example_de": "Das erste Ereignis passierte schon im Frühjahr.",
     "example_fa": "نخستین رویداد همان بهار رخ داد.",
     "example_en": "The first event happened as early as spring.",
@@ -28082,13 +28363,18 @@
       "افتاد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_erste_zweite_ereignis_passierte",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "اولین/دومین/... رویداد اتفاق افتاد...."
+    }
   },
   {
     "id": 717,
     "phrase_de": "Es begann damit, dass...",
-    "phrase_fa": "این با این شروع شد که...",
-    "phrase_en": "It began with the fact that...",
+    "phrase_fa": "ماجرا از اینجا شروع شد که ...",
+    "phrase_en": "It began with ...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
     "section_title_fa": "ارائه تاریخی",
@@ -28115,12 +28401,17 @@
       "شروع"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_begann_damit_dass",
+    "alter_text": {
+      "phrase_fa": "این با این شروع شد که...",
+      "phrase_en": "It began with the fact that..."
+    }
   },
   {
     "id": 718,
     "phrase_de": "Die Ereignisse führten dazu, dass...",
-    "phrase_fa": "رویدادها منجر به این شدند که...",
+    "phrase_fa": "این رویدادها باعث شد که ...",
     "phrase_en": "The events led to...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28150,12 +28441,16 @@
       "شدند"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ereignisse_fuehrten_dazu_dass",
+    "alter_text": {
+      "phrase_fa": "رویدادها منجر به این شدند که..."
+    }
   },
   {
     "id": 719,
     "phrase_de": "Nachdem ...bekannt gegeben worden war,...",
-    "phrase_fa": "بعد از اینکه اعلام شد که...،...",
+    "phrase_fa": "پس از آنکه ... اعلام شد، ...",
     "phrase_en": "After ... had been announced,...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28165,7 +28460,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ in der Mitte, nach dem Komma: konjugiertes Verb, dann Subjekt",
     "example_de": "Nachdem die Entscheidung bekannt gegeben worden war, gab es Proteste.",
     "example_fa": "پس از آنکه تصمیم اعلام شد، اعتراض‌هایی صورت گرفت.",
     "example_en": "After the decision had been announced, there were protests.",
@@ -28184,13 +28479,18 @@
       "اعلام"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_nachdem_bekannt_gegeben_worden_war",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "بعد از اینکه اعلام شد که...،..."
+    }
   },
   {
     "id": 720,
     "phrase_de": "Dank... kam es (nicht) zu...",
-    "phrase_fa": "به لطف...  به وقوع (نه)پیوست...",
-    "phrase_en": "Thanks to..., ... did (not) happen...",
+    "phrase_fa": "به لطف ... کار به ... کشید / نکشید.",
+    "phrase_en": "Thanks to ..., there was (no) ...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
     "section_title_fa": "ارائه تاریخی",
@@ -28199,7 +28499,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Genitiv (auch Dativ) in der Mitte, dann zu + Nomen im Dativ",
     "example_de": "Dank der schnellen Hilfe kam es nicht zu einer Katastrophe.",
     "example_fa": "به لطف کمک سریع، فاجعه‌ای رخ نداد.",
     "example_en": "Thanks to the quick help, a catastrophe did not happen.",
@@ -28219,12 +28519,18 @@
       "پیوست"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_dank_kam_es_nicht_zu",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "به لطف...  به وقوع (نه)پیوست...",
+      "phrase_en": "Thanks to..., ... did (not) happen..."
+    }
   },
   {
     "id": 721,
     "phrase_de": "Zunächst meldete...noch, dass...., aber....",
-    "phrase_fa": "ابتدا... گزارش شد، اما...",
+    "phrase_fa": "ابتدا ... هنوز خبر می‌داد که ...، اما ...",
     "phrase_en": "At first ... still reported that..., but...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28234,7 +28540,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Nomen im Nominativ, dann dass + Nebensatz (Verb am Ende), nach aber: Hauptsatz (Verb an Position 2)",
     "example_de": "Zunächst meldete die Zeitung noch, dass alles sicher sei, aber dann kam die Wahrheit heraus.",
     "example_fa": "ابتدا روزنامه هنوز گزارش می‌داد که همه چیز امن است، اما بعد حقیقت آشکار شد.",
     "example_en": "At first the newspaper still reported that everything was safe, but then the truth came out.",
@@ -28253,12 +28559,17 @@
       "گزارش"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_zunaechst_meldete_noch_dass_aber",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "ابتدا... گزارش شد، اما..."
+    }
   },
   {
     "id": 722,
     "phrase_de": "Ich habe... ausgesucht, weil ....",
-    "phrase_fa": "من... را انتخاب کردم، زیرا ....",
+    "phrase_fa": "من ... را انتخاب کردم، چون ...",
     "phrase_en": "I chose... because...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28268,7 +28579,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "weil + Nebensatz (Verb am Ende)",
+    "structure_after": "Nomen im Akkusativ in der Mitte, dann weil + Nebensatz (Verb am Ende)",
     "example_de": "Ich habe dieses Thema ausgesucht, weil es mich persönlich betrifft.",
     "example_fa": "من این موضوع را انتخاب کردم چون شخصاً به من مربوط می‌شود.",
     "example_en": "I chose this topic because it affects me personally.",
@@ -28288,12 +28599,17 @@
       "زیرا"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_ausgesucht_weil",
+    "alter_text": {
+      "structure_after": "weil + Nebensatz (Verb am Ende)",
+      "phrase_fa": "من... را انتخاب کردم، زیرا ...."
+    }
   },
   {
     "id": 723,
     "phrase_de": "Ich fand... besonders interessant, deshalb...",
-    "phrase_fa": "من... را بسیار جالب یافتم، بنابراین...",
+    "phrase_fa": "... به نظرم به‌ویژه جالب بود، به همین دلیل ...",
     "phrase_en": "I found... especially interesting, therefore...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28303,7 +28619,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ in der Mitte, nach deshalb: konjugiertes Verb, dann Subjekt",
     "example_de": "Ich fand diese Epoche besonders interessant, deshalb habe ich sie gewählt.",
     "example_fa": "این دوره را به‌ویژه جالب یافتم، به همین دلیل آن را انتخاب کردم.",
     "example_en": "I found this era especially interesting, therefore I chose it.",
@@ -28323,12 +28639,17 @@
       "بنابراین"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_fand_besonders_interessant_deshalb",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "من... را بسیار جالب یافتم، بنابراین..."
+    }
   },
   {
     "id": 724,
     "phrase_de": "Eigentlich finde ich das Thema Geschichte nicht so interessant, aber...",
-    "phrase_fa": "در واقع فکر می‌کنم موضوع تاریخ آنقدر جالب نیست، اما...",
+    "phrase_fa": "راستش موضوع تاریخ به نظرم خیلی جالب نیست، اما ...",
     "phrase_en": "Actually I don't find the topic of history that interesting, but...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28338,7 +28659,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Hauptsatz: Subjekt, dann Verb (Position 2)",
     "example_de": "Eigentlich finde ich das Thema Geschichte nicht so interessant, aber diese Geschichte hat mich gepackt.",
     "example_fa": "راستش موضوع تاریخ را خیلی جالب نمی‌دانم، اما این داستان من را گرفت.",
     "example_en": "Actually I don't find the topic of history that interesting, but this story gripped me.",
@@ -28360,12 +28681,17 @@
       "آنقدر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_eigentlich_finde_ich_das_thema_geschichte_nicht_so_interessant_aber",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در واقع فکر می‌کنم موضوع تاریخ آنقدر جالب نیست، اما..."
+    }
   },
   {
     "id": 725,
-    "phrase_de": "Meines Erachtens war besonders erstaunlich überraschend, dass...",
-    "phrase_fa": "به نظر من بسیار شگفت‌انگیز بود که...",
+    "phrase_de": "Meines Erachtens war besonders erstaunlich/überraschend, dass ...",
+    "phrase_fa": "به نظر من به‌ویژه شگفت‌آور / غافلگیرکننده بود که ...",
     "phrase_en": "In my view it was especially astonishing/surprising that...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28394,12 +28720,17 @@
       "شگفت‌انگیز"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_meines_erachtens_war_besonders_erstaunlich_ueberraschend_dass",
+    "alter_text": {
+      "phrase_de": "Meines Erachtens war besonders erstaunlich überraschend, dass...",
+      "phrase_fa": "به نظر من بسیار شگفت‌انگیز بود که..."
+    }
   },
   {
     "id": 726,
-    "phrase_de": "Ich denke,... ist auch fürinteressant/wichtig, weil ...",
-    "phrase_fa": "من فکر می‌کنم که... نیز برای... جالب/مهم است، زیرا...",
+    "phrase_de": "Ich denke, ... ist auch für ... interessant/wichtig, weil ...",
+    "phrase_fa": "فکر می‌کنم ... برای ... هم جالب / مهم است، چون ...",
     "phrase_en": "I think... is also interesting/important, because...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28409,7 +28740,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "weil + Nebensatz (Verb am Ende)",
+    "structure_after": "Nomen im Nominativ, dann für + Akkusativ und weil + Nebensatz (Verb am Ende)",
     "example_de": "Ich denke, das Thema ist auch für andere interessant, weil es aktuell bleibt.",
     "example_fa": "فکر می‌کنم این موضوع برای دیگران هم جالب است، زیرا همچنان به‌روز است.",
     "example_en": "I think the topic is also interesting for others, because it remains topical.",
@@ -28430,12 +28761,18 @@
       "زیرا"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_denke_ist_auch_fuer_interessant_wichtig_weil",
+    "alter_text": {
+      "structure_after": "weil + Nebensatz (Verb am Ende)",
+      "phrase_de": "Ich denke,... ist auch fürinteressant/wichtig, weil ...",
+      "phrase_fa": "من فکر می‌کنم که... نیز برای... جالب/مهم است، زیرا..."
+    }
   },
   {
     "id": 727,
     "phrase_de": "Die Ereignisse zeigen, wie..",
-    "phrase_fa": "رویدادها نشان می‌دهد که...",
+    "phrase_fa": "این رویدادها نشان می‌دهد که چقدر / چطور ...",
     "phrase_en": "The events show how...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28445,7 +28782,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "wie + Nebensatz (Verb am Ende)",
     "example_de": "Die Ereignisse zeigen, wie schnell sich alles ändern kann.",
     "example_fa": "این رویدادها نشان می‌دهند که همه چیز چقدر سریع می‌تواند تغییر کند.",
     "example_en": "The events show how quickly everything can change.",
@@ -28465,12 +28802,17 @@
       "می‌دهد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ereignisse_zeigen_wie",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "رویدادها نشان می‌دهد که..."
+    }
   },
   {
     "id": 728,
     "phrase_de": "Für mich persönlich hat... keine besondere Bedeutung, denn...",
-    "phrase_fa": "برای من شخصاً... اهمیت خاصی ندارد، زیرا...",
+    "phrase_fa": "برای شخص من ... اهمیت خاصی ندارد، چون ...",
     "phrase_en": "For me personally, ... has no special significance, because...",
     "section_id": 60,
     "section_title_de": "Historisches präsentieren",
@@ -28480,7 +28822,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "Nomen im Nominativ in der Mitte, dann denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Für mich persönlich hat dieses Datum keine besondere Bedeutung, denn ich war noch nicht geboren.",
     "example_fa": "برای من شخصاً این تاریخ اهمیت خاصی ندارد، زیرا هنوز به دنیا نیامده بودم.",
     "example_en": "For me personally this date has no special significance, because I wasn't born yet.",
@@ -28501,12 +28843,17 @@
       "زیرا"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_fuer_mich_persoenlich_hat_keine_besondere_bedeutung_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+      "phrase_fa": "برای من شخصاً... اهمیت خاصی ندارد، زیرا..."
+    }
   },
   {
     "id": 729,
-    "phrase_de": "Ich erinneremich noch genau, wie...",
-    "phrase_fa": "من به یاد می‌آورم که چگونه...",
+    "phrase_de": "Ich erinnere mich noch genau, wie ...",
+    "phrase_fa": "هنوز دقیق به یاد دارم که چطور ...",
     "phrase_en": "I still remember exactly how...",
     "section_id": 61,
     "section_title_de": "von Erinnerungen berichten",
@@ -28516,7 +28863,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "general",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "wie + Nebensatz (Verb am Ende)",
     "example_de": "Ich erinnere mich noch genau, wie wir zusammen gespielt haben.",
     "example_fa": "هنوز دقیقاً به یاد دارم که چطور با هم بازی می‌کردیم.",
     "example_en": "I still remember exactly how we played together.",
@@ -28536,12 +28883,18 @@
       "چگونه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_erinnere_mich_noch_genau_wie",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+      "phrase_de": "Ich erinneremich noch genau, wie...",
+      "phrase_fa": "من به یاد می‌آورم که چگونه..."
+    }
   },
   {
     "id": 730,
     "phrase_de": "Mir kommt es vor, als wenn es gestern gewesen wäre:...",
-    "phrase_fa": "به نظر می‌رسد که انگار دیروز بود:...",
+    "phrase_fa": "به نظرم می‌آید انگار همین دیروز بود: ...",
     "phrase_en": "It feels to me as if it were yesterday:...",
     "section_id": 61,
     "section_title_de": "von Erinnerungen berichten",
@@ -28551,7 +28904,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "general",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Mir kommt es vor, als wenn es gestern gewesen wäre: mein erster Schultag.",
     "example_fa": "به نظرم می‌آید انگار همین دیروز بود: اولین روز مدرسه‌ام.",
     "example_en": "It feels to me as if it were yesterday: my first day of school.",
@@ -28572,12 +28925,17 @@
       "دیروز"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mir_kommt_es_vor_als_wenn_es_gestern_gewesen_waere",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "به نظر می‌رسد که انگار دیروز بود:..."
+    }
   },
   {
     "id": 731,
     "phrase_de": "Als... ständig im Radio lief, war ich....",
-    "phrase_fa": "وقتی که... همیشه در رادیو پخش می‌شد، من....",
+    "phrase_fa": "وقتی ... مدام از رادیو پخش می‌شد، من ... بودم.",
     "phrase_en": "When... was constantly on the radio, I was...",
     "section_id": 61,
     "section_title_de": "von Erinnerungen berichten",
@@ -28587,7 +28945,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ in der Mitte, nach war ich: Rest des Satzes",
     "example_de": "Als dieses Lied ständig im Radio lief, war ich noch ein Kind.",
     "example_fa": "وقتی این آهنگ مدام از رادیو پخش می‌شد، من هنوز بچه بودم.",
     "example_en": "When this song was constantly on the radio, I was still a child.",
@@ -28609,12 +28967,17 @@
       "می‌شد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_als_staendig_im_radio_lief_war_ich",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "وقتی که... همیشه در رادیو پخش می‌شد، من...."
+    }
   },
   {
     "id": 732,
     "phrase_de": "Als ich zum ersten Mal ... hörte,....",
-    "phrase_fa": "وقتی برای اولین بار... شنیدم،....",
+    "phrase_fa": "وقتی برای اولین بار ... را شنیدم، ...",
     "phrase_en": "When I heard... for the first time,...",
     "section_id": 61,
     "section_title_de": "von Erinnerungen berichten",
@@ -28624,7 +28987,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ in der Mitte, nach dem Komma: konjugiertes Verb, dann Subjekt",
     "example_de": "Als ich zum ersten Mal diese Musik hörte, war ich begeistert.",
     "example_fa": "وقتی برای اولین بار این موسیقی را شنیدم، شیفته شدم.",
     "example_en": "When I heard this music for the first time, I was thrilled.",
@@ -28645,12 +29008,17 @@
       "شنیدم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_als_ich_zum_ersten_mal_hoerte",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "وقتی برای اولین بار... شنیدم،...."
+    }
   },
   {
     "id": 733,
     "phrase_de": "Damals / Zu dieser Zeit war ich oft ....",
-    "phrase_fa": "در آن زمان / در این زمان من اغلب....",
+    "phrase_fa": "آن زمان / در آن دوران من اغلب ... بودم.",
     "phrase_en": "Back then / At that time I was often...",
     "section_id": 61,
     "section_title_de": "von Erinnerungen berichten",
@@ -28660,7 +29028,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Ortsangabe oder Adjektiv",
     "example_de": "Zu dieser Zeit war ich oft bei meinen Großeltern.",
     "example_fa": "در آن زمان اغلب نزد پدربزرگ و مادربزرگم بودم.",
     "example_en": "At that time I was often at my grandparents'.",
@@ -28679,12 +29047,17 @@
       "اغلب"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_damals_zu_dieser_zeit_war_ich_oft",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در آن زمان / در این زمان من اغلب...."
+    }
   },
   {
     "id": 734,
     "phrase_de": "Ich weiß noch genau, wie ich...",
-    "phrase_fa": "من دقیقاً به یاد دارم که چگونه...",
+    "phrase_fa": "هنوز دقیق یادم هست که چطور ...",
     "phrase_en": "I still remember exactly how I...",
     "section_id": 61,
     "section_title_de": "von Erinnerungen berichten",
@@ -28694,7 +29067,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "wie ich + Rest des Nebensatzes (Verb am Ende)",
     "example_de": "Ich weiß noch genau, wie ich das erste Mal Fahrrad gefahren bin.",
     "example_fa": "هنوز دقیقاً به یاد دارم که اولین بار چطور دوچرخه‌سواری کردم.",
     "example_en": "I still remember exactly how I rode a bike for the first time.",
@@ -28714,12 +29087,17 @@
       "چگونه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_weiss_noch_genau_wie_ich",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "من دقیقاً به یاد دارم که چگونه..."
+    }
   },
   {
     "id": 735,
     "phrase_de": "Ich war damals... und konnte mir nicht vorstellen, dass...",
-    "phrase_fa": "من آن زمان بودم... و نمی‌توانستم تصور کنم که...",
+    "phrase_fa": "من آن زمان ... بودم و نمی‌توانستم تصور کنم که ...",
     "phrase_en": "Back then I was... and couldn't imagine that...",
     "section_id": 61,
     "section_title_de": "von Erinnerungen berichten",
@@ -28729,7 +29107,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "general",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Altersangabe oder Adjektiv in der Mitte, dann dass + Nebensatz (Verb am Ende)",
     "example_de": "Ich war damals zehn und konnte mir nicht vorstellen, dass sich alles so ändert.",
     "example_fa": "من آن زمان ده ساله بودم و نمی‌توانستم تصور کنم که همه چیز این‌طور تغییر کند.",
     "example_en": "Back then I was ten and couldn't imagine that everything would change like this.",
@@ -28750,12 +29128,17 @@
       "تصور"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_war_damals_und_konnte_mir_nicht_vorstellen_dass",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "من آن زمان بودم... و نمی‌توانستم تصور کنم که..."
+    }
   },
   {
     "id": 736,
     "phrase_de": "Es war in/bei ..., als ich... das erste Mal hörte.",
-    "phrase_fa": "در.../ هنگام ...، وقتی برای اولین بار شنیدم...",
+    "phrase_fa": "در ... بود که ... را برای اولین بار شنیدم.",
     "phrase_en": "It was in/at..., when I heard... for the first time.",
     "section_id": 61,
     "section_title_de": "von Erinnerungen berichten",
@@ -28765,7 +29148,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Ortsangabe, dann Nomen im Akkusativ, der Satz ist vollständig",
     "example_de": "Es war im Urlaub, als ich dieses Lied das erste Mal hörte.",
     "example_fa": "در تعطیلات بود که این آهنگ را برای اولین بار شنیدم.",
     "example_en": "It was on holiday when I heard this song for the first time.",
@@ -28787,12 +29170,17 @@
       "شنیدم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_war_in_bei_als_ich_das_erste_mal_hoerte",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "در.../ هنگام ...، وقتی برای اولین بار شنیدم..."
+    }
   },
   {
     "id": 737,
     "phrase_de": "Mir wird immer in Erinnerung bleiben, wie ....",
-    "phrase_fa": "همیشه به یاد من خواهد ماند که چگونه ....",
+    "phrase_fa": "همیشه در خاطرم خواهد ماند که چطور ...",
     "phrase_en": "I will always remember how...",
     "section_id": 61,
     "section_title_de": "von Erinnerungen berichten",
@@ -28802,7 +29190,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "wie + Nebensatz (Verb am Ende)",
     "example_de": "Mir wird immer in Erinnerung bleiben, wie wir das Fest gefeiert haben.",
     "example_fa": "همیشه در خاطرم می‌ماند که چطور آن جشن را برگزار کردیم.",
     "example_en": "I will always remember how we celebrated the festival.",
@@ -28823,12 +29211,17 @@
       "چگونه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mir_wird_immer_in_erinnerung_bleiben_wie",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "همیشه به یاد من خواهد ماند که چگونه ...."
+    }
   },
   {
     "id": 738,
     "phrase_de": "Das Thema meines Referats/Vortrags lautet/ist...",
-    "phrase_fa": "موضوع سخنرانی/ارائه من این است که...",
+    "phrase_fa": "موضوع ارائه / سخنرانی من ... است.",
     "phrase_en": "The topic of my presentation is...",
     "section_id": 63,
     "section_title_de": "ein Referat / einen Vortrag halten — ein Referat/einen Vortrag einleiten",
@@ -28838,7 +29231,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Name des Themas oder Titel",
     "example_de": "Das Thema meines Referats lautet: gesunde Ernährung.",
     "example_fa": "موضوع ارائه من این است: تغذیه سالم.",
     "example_en": "The topic of my presentation is: healthy eating.",
@@ -28858,12 +29251,17 @@
       "ارائه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_thema_meines_referats_vortrags_lautet_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "موضوع سخنرانی/ارائه من این است که..."
+    }
   },
   {
     "id": 739,
     "phrase_de": "Ich spreche heute über das Thema...",
-    "phrase_fa": "امروز درباره موضوع... صحبت می‌کنم.",
+    "phrase_fa": "من امروز درباره‌ی موضوع ... صحبت می‌کنم.",
     "phrase_en": "Today I'm speaking about the topic of...",
     "section_id": 63,
     "section_title_de": "ein Referat / einen Vortrag halten — ein Referat/einen Vortrag einleiten",
@@ -28873,7 +29271,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Name des Themas oder Titel",
     "example_de": "Ich spreche heute über das Thema Umweltschutz.",
     "example_fa": "امروز درباره موضوع حفاظت از محیط زیست صحبت می‌کنم.",
     "example_en": "Today I'm speaking about the topic of environmental protection.",
@@ -28897,12 +29295,17 @@
     "synonym_ids": [
       740,
       742
-    ]
+    ],
+    "karte": "ausdruck_ich_spreche_heute_ueber_das_thema",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "امروز درباره موضوع... صحبت می‌کنم."
+    }
   },
   {
     "id": 740,
-    "phrase_de": "Ich möchte euch/lhnen heute folgendes Thema präsentieren:...",
-    "phrase_fa": "امروز می‌خواهم موضوع زیر را برای شما ارائه دهم:...",
+    "phrase_de": "Ich möchte euch/Ihnen heute folgendes Thema präsentieren: ...",
+    "phrase_fa": "امروز می‌خواهم این موضوع را به شما ارائه کنم: ...",
     "phrase_en": "Today I would like to present the following topic to you:...",
     "section_id": 63,
     "section_title_de": "ein Referat / einen Vortrag halten — ein Referat/einen Vortrag einleiten",
@@ -28912,7 +29315,7 @@
     "register": "colloquial",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "Name des Themas oder Titel (nach dem Doppelpunkt)",
     "example_de": "Ich möchte Ihnen heute folgendes Thema präsentieren: die Digitalisierung.",
     "example_fa": "امروز می‌خواهم این موضوع را به شما ارائه کنم: دیجیتالی شدن.",
     "example_en": "Today I would like to present the following topic to you: digitalization.",
@@ -28937,12 +29340,18 @@
     "synonym_ids": [
       739,
       742
-    ]
+    ],
+    "karte": "ausdruck_ich_moechte_euch_ihnen_heute_folgendes_thema_praesentieren",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_de": "Ich möchte euch/lhnen heute folgendes Thema präsentieren:...",
+      "phrase_fa": "امروز می‌خواهم موضوع زیر را برای شما ارائه دهم:..."
+    }
   },
   {
     "id": 741,
     "phrase_de": "In meinem Vortrag/Referat geht es um...",
-    "phrase_fa": "در سخنرانی/ارائه من موضوع... است.",
+    "phrase_fa": "سخنرانی / ارائه‌ی من درباره‌ی ... است.",
     "phrase_en": "My presentation is about...",
     "section_id": 63,
     "section_title_de": "ein Referat / einen Vortrag halten — ein Referat/einen Vortrag einleiten",
@@ -28952,7 +29361,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ",
     "example_de": "In meinem Vortrag geht es um erneuerbare Energien.",
     "example_fa": "ارائه من درباره انرژی‌های تجدیدپذیر است.",
     "example_en": "My presentation is about renewable energies.",
@@ -28974,12 +29383,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       743
-    ]
+    ],
+    "karte": "ausdruck_in_meinem_vortrag_referat_geht_es_um",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در سخنرانی/ارائه من موضوع... است."
+    }
   },
   {
     "id": 742,
     "phrase_de": "Heute möchte ich mich der Frage/dem Thema... widmen.",
-    "phrase_fa": "امروز می‌خواهم به سوال/موضوع... بپردازم.",
+    "phrase_fa": "امروز می‌خواهم به پرسش / موضوع ... بپردازم.",
     "phrase_en": "Today I would like to devote myself to the question/topic of...",
     "section_id": 63,
     "section_title_de": "ein Referat / einen Vortrag halten — ein Referat/einen Vortrag einleiten",
@@ -28989,7 +29403,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Thema in der Mitte, der Satz ist vollständig; nach widmen auch W-Frage (Verb am Ende)",
     "example_de": "Heute möchte ich mich der Frage widmen, wie wir Wasser sparen können.",
     "example_fa": "امروز می‌خواهم به این پرسش بپردازم که چگونه می‌توانیم در آب صرفه‌جویی کنیم.",
     "example_en": "Today I would like to devote myself to the question of how we can save water.",
@@ -29014,12 +29428,17 @@
     "synonym_ids": [
       739,
       740
-    ]
+    ],
+    "karte": "ausdruck_heute_moechte_ich_mich_der_frage_dem_thema_widmen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "امروز می‌خواهم به سوال/موضوع... بپردازم."
+    }
   },
   {
     "id": 743,
     "phrase_de": "In meinem Vortrag/Referat befasse ich mich mit dem Thema...",
-    "phrase_fa": "در سخنرانی/ارائه من با موضوع... سر و کار دارم.",
+    "phrase_fa": "در سخنرانی / ارائه‌ام به موضوع ... می‌پردازم.",
     "phrase_en": "In my presentation I deal with the topic of...",
     "section_id": 63,
     "section_title_de": "ein Referat / einen Vortrag halten — ein Referat/einen Vortrag einleiten",
@@ -29029,7 +29448,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Name des Themas oder Titel",
     "example_de": "In meinem Referat befasse ich mich mit dem Thema Migration.",
     "example_fa": "در ارائه‌ام به موضوع مهاجرت می‌پردازم.",
     "example_en": "In my presentation I deal with the topic of migration.",
@@ -29053,12 +29472,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       741
-    ]
+    ],
+    "karte": "ausdruck_in_meinem_vortrag_referat_befasse_ich_mich_mit_dem_thema",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در سخنرانی/ارائه من با موضوع... سر و کار دارم."
+    }
   },
   {
     "id": 744,
     "phrase_de": "Nun spreche ich über...",
-    "phrase_fa": "حالا درباره... صحبت می‌کنم.",
+    "phrase_fa": "حالا درباره‌ی ... صحبت می‌کنم.",
     "phrase_en": "Now I'll speak about...",
     "section_id": 64,
     "section_title_de": "zum nächsten Punkt überleiten",
@@ -29068,7 +29492,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ",
     "example_de": "Nun spreche ich über die Vorteile des Radfahrens.",
     "example_fa": "اکنون درباره مزایای دوچرخه‌سواری صحبت می‌کنم.",
     "example_en": "Now I'll speak about the advantages of cycling.",
@@ -29088,12 +29512,17 @@
       "صحبت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_nun_spreche_ich_ueber",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "حالا درباره... صحبت می‌کنم."
+    }
   },
   {
     "id": 745,
     "phrase_de": "Ich komme jetzt zum zweiten/nächsten Teil/Beispiel.",
-    "phrase_fa": "الان به بخش دوم/نکته بعدی می‌رسم.",
+    "phrase_fa": "حالا می‌رسم به بخش / مثال دوم / بعدی.",
     "phrase_en": "I now come to the second/next part/example.",
     "section_id": 64,
     "section_title_de": "zum nächsten Punkt überleiten",
@@ -29103,7 +29532,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "vortrag",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich komme jetzt zum zweiten Teil meines Vortrags.",
     "example_fa": "اکنون به بخش دوم ارائه‌ام می‌رسم.",
     "example_en": "I now come to the second part of my presentation.",
@@ -29127,12 +29556,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       746
-    ]
+    ],
+    "karte": "ausdruck_ich_komme_jetzt_zum_zweiten_naechsten_teil_beispiel",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "الان به بخش دوم/نکته بعدی می‌رسم."
+    }
   },
   {
     "id": 746,
     "phrase_de": "Soweit der erste Teil. Nun möchte ich mich dem zweiten Teil zuwenden.",
-    "phrase_fa": "این بود بخش اول. حالا می‌خواهم به بخش دوم بپردازم.",
+    "phrase_fa": "این از بخش اول. حالا می‌خواهم به بخش دوم بپردازم.",
     "phrase_en": "So much for the first part. Now I'd like to turn to the second part.",
     "section_id": 64,
     "section_title_de": "zum nächsten Punkt überleiten",
@@ -29142,7 +29576,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "vortrag",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Soweit der erste Teil. Nun möchte ich mich dem zweiten Teil zuwenden.",
     "example_fa": "این از بخش اول. اکنون می‌خواهم به بخش دوم بپردازم.",
     "example_en": "So much for the first part. Now I'd like to turn to the second part.",
@@ -29166,12 +29600,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       745
-    ]
+    ],
+    "karte": "ausdruck_soweit_der_erste_teil_nun_moechte_ich_mich_dem_zweiten_teil_zuwenden",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "این بود بخش اول. حالا می‌خواهم به بخش دوم بپردازم."
+    }
   },
   {
     "id": 747,
-    "phrase_de": "Viele sind des Weiteren davon überzeugt, dass",
-    "phrase_fa": "بسیاری از این باورند که...",
+    "phrase_de": "Viele sind des Weiteren davon überzeugt, dass ...",
+    "phrase_fa": "همچنین خیلی‌ها یقین دارند که ...",
     "phrase_en": "Furthermore, many are convinced that...",
     "section_id": 64,
     "section_title_de": "zum nächsten Punkt überleiten",
@@ -29200,12 +29639,17 @@
       "باورند"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_viele_sind_des_weiteren_davon_ueberzeugt_dass",
+    "alter_text": {
+      "phrase_de": "Viele sind des Weiteren davon überzeugt, dass",
+      "phrase_fa": "بسیاری از این باورند که..."
+    }
   },
   {
     "id": 748,
     "phrase_de": "Ein weiterer Punkt ist auch die Frage, ob....",
-    "phrase_fa": "نکته دیگری که باید در نظر گرفته شود این است که آیا...",
+    "phrase_fa": "نکته‌ی دیگر این پرسش است که آیا ...",
     "phrase_en": "Another point is also the question of whether...",
     "section_id": 64,
     "section_title_de": "zum nächsten Punkt überleiten",
@@ -29215,7 +29659,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "vortrag",
-    "structure_after": "ob + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "ob + Nebensatz (Verb am Ende)",
     "example_de": "Ein weiterer Punkt ist auch die Frage, ob die Kosten realistisch sind.",
     "example_fa": "نکته دیگر این پرسش است که آیا هزینه‌ها واقع‌بینانه‌اند.",
     "example_en": "Another point is also the question of whether the costs are realistic.",
@@ -29236,12 +29680,17 @@
       "گرفته"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ein_weiterer_punkt_ist_auch_die_frage_ob",
+    "alter_text": {
+      "structure_after": "ob + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "نکته دیگری که باید در نظر گرفته شود این است که آیا..."
+    }
   },
   {
     "id": 749,
     "phrase_de": "Als Nächstes möchte ich auf ... eingehen.",
-    "phrase_fa": "سپس می‌خواهم به... بپردازم.",
+    "phrase_fa": "در ادامه می‌خواهم به ... بپردازم.",
     "phrase_en": "Next I would like to address...",
     "section_id": 64,
     "section_title_de": "zum nächsten Punkt überleiten",
@@ -29251,7 +29700,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "vortrag",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "auf + Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Als Nächstes möchte ich auf die Ursachen eingehen.",
     "example_fa": "در ادامه می‌خواهم به علت‌ها بپردازم.",
     "example_en": "Next I would like to address the causes.",
@@ -29271,12 +29720,17 @@
       "بپردازم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_als_naechstes_moechte_ich_auf_eingehen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "سپس می‌خواهم به... بپردازم."
+    }
   },
   {
     "id": 750,
     "phrase_de": "Häufig hört man auch, dass...",
-    "phrase_fa": "اغلب هم می‌شنویم که...",
+    "phrase_fa": "زیاد هم شنیده می‌شود که ...",
     "phrase_en": "One often also hears that...",
     "section_id": 64,
     "section_title_de": "zum nächsten Punkt überleiten",
@@ -29305,12 +29759,16 @@
       "می‌شنویم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_haeufig_hoert_man_auch_dass",
+    "alter_text": {
+      "phrase_fa": "اغلب هم می‌شنویم که..."
+    }
   },
   {
     "id": 751,
     "phrase_de": "Ich bin fest davon überzeugt, dass...",
-    "phrase_fa": "من کاملاً معتقدم که...",
+    "phrase_fa": "من کاملاً یقین دارم که ...",
     "phrase_en": "I am firmly convinced that...",
     "section_id": 65,
     "section_title_de": "Argumente nennen / eigene Meinung äußern",
@@ -29338,12 +29796,16 @@
       "معتقدم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_bin_davon_ueberzeugt_dass",
+    "alter_text": {
+      "phrase_fa": "من کاملاً معتقدم که..."
+    }
   },
   {
     "id": 752,
     "phrase_de": "Ich bin der Auffassung,...",
-    "phrase_fa": "من بر این باورم که...",
+    "phrase_fa": "من بر این عقیده‌ام که ...",
     "phrase_en": "I am of the view that...",
     "section_id": 65,
     "section_title_de": "Argumente nennen / eigene Meinung äußern",
@@ -29353,7 +29815,7 @@
     "register": "neutral",
     "cefr_level": "C1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Ich bin der Auffassung, dass alle profitieren werden.",
     "example_fa": "من بر این باورم که همه سود خواهند برد.",
     "example_en": "I am of the view that everyone will benefit.",
@@ -29371,12 +29833,17 @@
       "باورم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_bin_der_meinung_ansicht_dass",
+    "alter_text": {
+      "phrase_fa": "من بر این باورم که...",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 753,
     "phrase_de": "Dagegen spricht natürlich...",
-    "phrase_fa": "در مقابل یکی از معایب است که...",
+    "phrase_fa": "البته ... علیه آن است.",
     "phrase_en": "Against it speaks, of course,...",
     "section_id": 65,
     "section_title_de": "Argumente nennen / eigene Meinung äußern",
@@ -29386,7 +29853,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Dagegen spricht natürlich der hohe Preis.",
     "example_fa": "البته قیمت بالا علیه آن است.",
     "example_en": "Against it speaks, of course, the high price.",
@@ -29406,12 +29873,17 @@
       "معایب"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_dafuer_dagegen_spricht_dass",
+    "alter_text": {
+      "phrase_fa": "در مقابل یکی از معایب است که...",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 754,
     "phrase_de": "Ein wichtiger Vorteil dabei ist...",
-    "phrase_fa": "یک مزیت مهم این است که...",
+    "phrase_fa": "یک مزیت مهمش ... است.",
     "phrase_en": "An important advantage of this is...",
     "section_id": 65,
     "section_title_de": "Argumente nennen / eigene Meinung äußern",
@@ -29421,7 +29893,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Ein wichtiger Vorteil dabei ist die Flexibilität.",
     "example_fa": "یک مزیت مهم در این میان، انعطاف‌پذیری است.",
     "example_en": "An important advantage of this is the flexibility.",
@@ -29440,7 +29912,12 @@
       "مهم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ein_wichtiger_vorteil_dabei_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "یک مزیت مهم این است که..."
+    }
   },
   {
     "id": 755,
