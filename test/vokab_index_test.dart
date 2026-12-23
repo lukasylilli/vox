@@ -587,9 +587,10 @@ void main() {
         nvvDaten: File(vokabNvvDatei).existsSync()
             ? jsonDecode(File(vokabNvvDatei).readAsStringSync())
             : null,
-        redemittelDaten: File(vokabRedemittelDatei).existsSync()
-            ? jsonDecode(File(vokabRedemittelDatei).readAsStringSync())
-            : null,
+        redemittelDaten: [
+          for (final d in vokabRedemittelDateien)
+            if (File(d).existsSync()) jsonDecode(File(d).readAsStringSync()),
+        ],
       );
       expect(
         aufPlatte.keys.toSet(),

@@ -581,7 +581,7 @@ Map<String, String> vokabIndexBauen(
   for (final e in eintraege) {
     if (nv[e['id']] case final z?) e['nv'] = z;
   }
-  // Redemittel ÖSD B2 (Lukas 2026-12-22, «۴ش»): Ausdruck- und Satzkarten
+  // Redemittel ÖSD B2 und C1 («۴ش», «۴ت»): Ausdruck- und Satzkarten
   // bekommen das Feld `rm` — redemittel_fragen.dart liest nur den Index.
   final rm = vokabRedemittelZeilen(redemittelDaten);
   for (final e in eintraege) {
@@ -1460,15 +1460,23 @@ Map<String, Map<String, dynamic>> vokabNvvZeilen(Object? daten) {
   return out;
 }
 
-/// Übungen des Decks «ÖSD B2 Redemittel» (Lukas 2026-12-22, «۴ش»).
-const vokabRedemittelDatei = 'assets/data/redemittel_oesd_b2_uebungen.json';
+/// Übungen der Redemittel-Decks, eine Datei je Deck: ÖSD B2 (Lukas
+/// 2026-12-22, «۴ش») und ÖSD C1 (2026-12-23, «۴ت»). Ein neues Deck kommt
+/// nur hier dazu.
+const vokabRedemittelDateien = [
+  'assets/data/redemittel_oesd_b2_uebungen.json',
+  'assets/data/redemittel_oesd_c1_uebungen.json',
+];
 
-/// Redemittel: [vokabRedemittelDatei] ⇒ je Ausdruck- bzw. Satzkarte das
+/// Redemittel: [vokabRedemittelDateien] (eine Datei oder die Liste) ⇒ je Ausdruck- bzw. Satzkarte das
 /// Index-Feld `rm` (Felder siehe redemittel_fragen.dart). Pflicht: `nr`,
 /// `typ`, `abl` und mindestens ein Satz mit `satz`, `fa`, `en`; die
 /// Redemittel-Karte (`nr` 0) dazu `kern`, `fa`, `en`, `funktion`,
 /// `situation`. Unvollständige Zeilen fallen weg.
 Map<String, Map<String, dynamic>> vokabRedemittelZeilen(Object? daten) {
+  if (daten is List) {
+    return {for (final d in daten) ...vokabRedemittelZeilen(d)};
+  }
   if (daten is! Map) return const {};
   final karten = daten['karten'];
   if (karten is! Map) return const {};

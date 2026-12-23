@@ -1,6 +1,6 @@
 // FILE: lib/features/leitner/data/redemittel_fragen.dart
 // PHASE: Übungen je Deck — Redemittel ÖSD B2 (Lukas 2026-12-22,
-//        docs/zukunft/UEBUNGEN.md «۴ش»)
+//        docs/zukunft/UEBUNGEN.md «۴ش») und ÖSD C1 (2026-12-23, «۴ت»)
 // PURPOSE: Übungen der Redemittel-Karten (Ausdruck) und ihrer Satzkarten.
 //          Drei Ziele je Redemittel (Lukas): 1. verstehen · 2. auswendig
 //          können · 3. eigene Sätze bauen. Entscheidend ist die Trennung:
@@ -8,7 +8,7 @@
 //            jedes Wort kann Lücke sein; KEINE Übersetzung nötig.
 //          · VARIABLER Teil («ist das Wetter gut») — Verbform, Artikel,
 //            Wortstellung; IMMER mit Übersetzung.
-//          Daten: assets/data/redemittel_oesd_b2_uebungen.json ⇒ Index-Feld
+//          Daten: assets/data/redemittel_oesd_{b2,c1}_uebungen.json ⇒ Index-Feld
 //          `rm`. Markierung: {…} fester Teil · ~finit:Infinitiv~ Verb ·
 //          _Artikel_ · ^Präposition^.
 //          Verstehen: rm_bedeutung · rm_umgekehrt · rm_funktion ·
@@ -123,6 +123,26 @@ const rmStrukturText = <String, Map<String, String>>{
     'fa': 'صفت بدون پسوند (مثل ruhig)',
     'en': 'an adjective without ending (like ruhig)',
   },
+  'frage': {
+    'fa': 'سؤال غیرمستقیم (wie، warum، ob …)، فعل در آخر',
+    'en': 'an indirect question (wie, warum, ob …), verb at the end',
+  },
+  'verbende': {
+    'fa': 'بقیه‌ی همان جمله، فعل صرف‌شده در آخر',
+    'en': 'the rest of the clause, conjugated verb at the end',
+  },
+  'datinv': {
+    'fa': 'اسم در حالت Dativ، بعد فوراً فعل صرف‌شده',
+    'en': 'a noun in the dative, then directly the conjugated verb',
+  },
+  'verb2': {
+    'fa': 'فعل صرف‌شده (جمع)',
+    'en': 'the conjugated verb (plural)',
+  },
+  'titel': {
+    'fa': 'فقط اسم موضوع یا عنوان',
+    'en': 'only the name of the topic or the title',
+  },
 };
 
 /// Falsche Strukturen je Typ — nur solche, die sicher falsch sind (nach
@@ -138,7 +158,22 @@ const _strukturFalsch = <String, List<String>>{
   'nom': ['akk', 'dat', 'inv'],
   'dat': ['nom', 'akk', 'inv'],
   'adj': ['akk', 'dat', 'zu'],
+  'frage': ['inv', 'dass', 'zu'],
+  'verbende': ['inv', 'zu', 'akk'],
+  'datinv': ['nom', 'akk', 'inv'],
+  'verb2': ['dass', 'zu', 'dat'],
+  'titel': ['inv', 'dass', 'zu'],
 };
+
+/// Falsche Strukturen der Karte: eigene (`strukt_falsch` — nach «Jedoch»
+/// z. B. ist auch Subjekt + Verb richtig) oder die des Typs.
+List<String> _falscheStrukturen(Map<String, dynamic> z) {
+  final eigene = _liste(z['strukt_falsch']);
+  return eigene.isNotEmpty ? eigene : _strukturFalsch['${z['typ']}']!;
+}
+
+/// Satzzeichen am Ende eines Übungssatzes («Wäre es möglich, dass …?»).
+String _punkt(Map<String, dynamic> z) => '${z['satzende'] ?? '.'}';
 
 /// Ein Stück eines markierten Satzes.
 class RmTeil {
@@ -375,11 +410,17 @@ String _fa(int n) =>
     '$n'.split('').map((c) => _faZiffern[int.parse(c)]).join();
 
 /// Regel 3.6: was genau zu tippen ist (das ganze Redemittel).
-Map<String, String> _formGanz(String kern) {
-  final w = _woerter(kern);
-  final artikel = _artikelWort.contains(w.first.toLowerCase());
+Map<String, String> _formGanz(String kern, {bool mitNomen = false}) {
+  final w = [
+    for (final x in _woerter(kern))
+      if (x.contains(RegExp(r'\p{L}', unicode: true))) x,
+  ];
+  // «Der Autor …», aber nicht «Das hat …» (Pronomen, kein Artikel).
+  final artikel = _artikelWort.contains(w.first.toLowerCase()) &&
+      w.skip(1).take(2).any((x) => x[0] != x[0].toLowerCase());
   final letztes = w.last.replaceAll(RegExp(r'[^\p{L}]', unicode: true), '');
-  final zusatz = letztes == 'an' || letztes == 'zu';
+  // «Im Gegensatz zu» + Nomen: Präposition, kein Verbteil.
+  final zusatz = !mitNomen && (letztes == 'an' || letztes == 'zu');
   final praep = !zusatz && _praepWort.contains(letztes);
   return {
     'fa': [
@@ -399,16 +440,18 @@ Map<String, String> _formGanz(String kern) {
 
 const _konjunktiv = {
   'sollte', 'solltest', 'sollten', 'wäre', 'wären', 'hätte', 'hätten',
-  'würde', 'würden', 'könnte', 'könnten',
+  'würde', 'würden', 'könnte', 'könnten', 'möchte', 'möchten',
 };
 const _praeteritum = {
   'war', 'waren', 'hatte', 'hatten', 'musste', 'mussten', 'wurde', 'wurden',
-  'fehlte',
+  'fehlte', 'kam', 'lag', 'gab', 'bestand', 'fuhr', 'konnte', 'konnten',
 };
 String _zeit(String v) => _konjunktiv.contains(v)
     ? 'Konjunktiv II'
     : _praeteritum.contains(v)
     ? 'Präteritum'
+    : v == 'seien'
+    ? 'Konjunktiv I'
     : 'Präsens';
 
 UebungFrage? rmUebungFrage(
@@ -548,7 +591,7 @@ UebungFrage? rmUebungFrage(
       final typ = '${z['typ']}';
       return auswahlText('${z['strukt']} …', [
         rmStrukturText[typ]!,
-        for (final f in _strukturFalsch[typ]!) rmStrukturText[f]!,
+        for (final f in _falscheStrukturen(z)) rmStrukturText[f]!,
       ]);
     case uebungRmBuchstaben:
       final wort = _buchstabenWort(z)!;
@@ -611,7 +654,7 @@ UebungFrage? rmUebungFrage(
         wortId: id,
         uebung: uebung,
         frage: '___',
-        form: _formGanz('${z['kern']}'),
+        form: _formGanz('${z['kern']}', mitNomen: z['typ'] == 'datinv'),
         hinweis: {
           'fa': '${f['fa']} · $muster',
           'en': '${f['en']} · $muster',
@@ -623,6 +666,8 @@ UebungFrage? rmUebungFrage(
             x,
             x.replaceAll(RegExp(r'[,.?!]'), ''),
             x.replaceAll(RegExp(r'[?.!]$'), ''),
+            // «für mich …, denn» — die Lücke im Redemittel tippt niemand.
+            x.replaceAll(RegExp(r'\s*…'), ''),
           ],
         }.toList(),
       );
@@ -632,7 +677,7 @@ UebungFrage? rmUebungFrage(
       return UebungFrage(
         wortId: id,
         uebung: uebung,
-        frage: '${w['vor']} ___${nach == null ? '.' : ' $nach'}',
+        frage: '${w['vor']} ___${nach == null ? _punkt(z) : ' $nach'}',
         hinweis: ueb,
         antwort: '${w['richtig']}',
         optionen: ['${w['richtig']}', ..._liste(w['falsch'])]..shuffle(r),
@@ -680,7 +725,7 @@ UebungFrage? rmUebungFrage(
       } else {
         final w = _map(z['weiter'])!;
         final f = _liste(w['falsch']);
-        falsch = '${w['vor']} ${f[r.nextInt(f.length)]}.';
+        falsch = '${w['vor']} ${f[r.nextInt(f.length)]}${_punkt(z)}';
       }
       return UebungFrage(
         wortId: id,
@@ -697,7 +742,7 @@ UebungFrage? rmUebungFrage(
       return UebungFrage(
         wortId: id,
         uebung: uebung,
-        frage: '${b['vor']} ___.',
+        frage: '${b['vor']} ___${_punkt(z)}',
         hinweis: {
           'fa': '${ueb['fa']} · با این‌ها: $stich',
           'en': '${ueb['en']} · use: $stich',
@@ -719,7 +764,7 @@ UebungFrage? rmUebungFrage(
       final teile = _liste(z['ordnen']);
       final i = z['ordnen_satz'];
       final ende = i is int
-          ? '.'
+          ? _punkt(z)
           : ('${z['ende'] ?? ''}'.isEmpty ? '.' : '${z['ende']}');
       return UebungFrage(
         wortId: id,

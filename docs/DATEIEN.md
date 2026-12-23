@@ -922,7 +922,7 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 کارت ⇒ نوع‌های تمرین؛ هنگام ساخت اپ حساب می‌شود (`tool/vokab_index.dart`)، اپ فقط می‌خواند. تست: `test/uebung_tabelle_test.dart`.
 
 #### lib/features/leitner/data/redemittel_fragen.dart [x] ✅ (2026-12-22, deck ÖSD B2 Redemittel)
-نوزده نوع rm_* (فهمیدن · حفظ کردن · جمله‌سازی؛ بخش ثابت بدون ترجمه، بخش متغیر با ترجمه) — ۲٬۲۷۱ تمرین. داده: assets/data/redemittel_oesd_b2_uebungen.json ⇒ فیلد `rm` (vokabRedemittelZeilen در vokab_index.dart)
+نوزده نوع rm_* (فهمیدن · حفظ کردن · جمله‌سازی؛ بخش ثابت بدون ترجمه، بخش متغیر با ترجمه) — B2: ۲٬۲۷۱، C1: ۲٬۱۸۹ تمرین. داده: assets/data/redemittel_oesd_{b2,c1}_uebungen.json (فهرست `vokabRedemittelDateien`) ⇒ فیلد `rm` (vokabRedemittelZeilen در vokab_index.dart)
 
 #### lib/features/leitner/data/uebungen_umzug.dart [x] ✅ (2026-12-22)
 انتقال تنظیم پوشه‌های قدیمی «Übungen» به ترتیب تازه (سطح › دک › درس)؛ پیشرفت را نمی‌خواند و عوض نمی‌کند (فقط می‌بیند کدام کارت شروع شده).

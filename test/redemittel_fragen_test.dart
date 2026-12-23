@@ -1,4 +1,4 @@
-// Redemittel ÖSD B2 (Lukas 2026-12-22, UEBUNGEN «۴ش») — Karten, Satzkarten
+// Redemittel ÖSD B2 und C1 (Lukas 2026-12-22 «۴ش», 2026-12-23 «۴ت») — Karten, Satzkarten
 // und die neunzehn Übungen von redemittel_fragen.dart, geprüft an den echten
 // Dateien. Lukas' drei Ziele je Redemittel: verstehen, auswendig können,
 // Sätze bauen; fester Teil ohne, variabler Teil immer mit Übersetzung.
@@ -8,7 +8,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/core/grammatikon/wort_card.dart' show wortBrichtUm;
 import 'package:vox/features/leitner/data/redemittel_fragen.dart';
-import 'package:vox/features/leitner/data/uebung_fragen.dart' show uebungKarte;
+import 'package:vox/features/leitner/data/uebung_fragen.dart' show UebungFrage, uebungKarte;
 import 'package:vox/features/vokabular/data/vokab_index.dart';
 import 'package:vox/features/vokabular/data/vokab_schema.dart';
 import 'package:vox/features/wortschatz/data/vox_buecher.dart';
@@ -19,11 +19,19 @@ Map<String, dynamic> _karte(String id) => (jsonDecode(File(
     .cast<String, dynamic>();
 
 void main() {
-  final buch = voxBuecherLesen(File(voxBuecherAsset).readAsStringSync())
-      .firstWhere((b) => b.id == 'redemittel_oesd_b2');
-  final rm = vokabRedemittelZeilen(
-      jsonDecode(File(vokabRedemittelDatei).readAsStringSync()));
-  final karten = {for (final id in buch.karten) id: _karte(id)};
+  final buecher = {
+    for (final b in voxBuecherLesen(File(voxBuecherAsset).readAsStringSync()))
+      b.id: b,
+  };
+  final buch = buecher['redemittel_oesd_b2']!;
+  final buchC1 = buecher['redemittel_oesd_c1']!;
+  final rm = vokabRedemittelZeilen([
+    for (final d in vokabRedemittelDateien)
+      jsonDecode(File(d).readAsStringSync()),
+  ]);
+  // Beide Decks zusammen: sechs Redemittel stehen in beiden Büchern.
+  final alle = {...buch.karten, ...buchC1.karten};
+  final karten = {for (final id in alle) id: _karte(id)};
   final byId = <String, Map<String, dynamic>>{
     for (final MapEntry(key: id, value: k) in karten.entries)
       id: {
@@ -36,7 +44,7 @@ void main() {
       },
   };
   final wendungen = [
-    for (final id in buch.karten) if (id.startsWith('ausdruck_')) id,
+    for (final id in alle) if (id.startsWith('ausdruck_')) id,
   ];
   final deck = (jsonDecode(File('assets/data/redemittel_oesd_b2.json')
           .readAsStringSync()) as List)
@@ -44,8 +52,10 @@ void main() {
 
   test('jede Deck-Zeile hat ihre Karte mit dem Wortlaut des Decks', () {
     expect(deck.length, 121);
-    expect([for (final d in deck) d['karte']], wendungen);
-    expect(rm.keys.toSet(), buch.karten.toSet());
+    expect([for (final d in deck) d['karte']], [
+      for (final id in buch.karten) if (id.startsWith('ausdruck_')) id,
+    ]);
+    expect(rm.keys.toSet(), alle);
     for (final d in deck) {
       final k = karten[d['karte']]!;
       expect(k['wort'], d['phrase_de']);
@@ -210,5 +220,49 @@ void main() {
         expect(f.hinweis?['en'], isNotEmpty, reason: '${e['id']} $u');
       }
     }
+  });
+
+  test('falscher Satz ist nie der richtige und hat denselben Zusammenhang',
+      () {
+    for (final MapEntry(key: id, value: z) in rm.entries) {
+      if (z['nr'] != 0) continue;
+      final richtig =
+          rmText('${((z['saetze'] as List).first as Map)['satz']}');
+      final falsch = '${z['falsch']}';
+      expect(falsch, isNot(richtig), reason: id);
+      // Sonst verrät die Länge die Lösung.
+      expect((falsch.length - richtig.length).abs(), lessThan(20),
+          reason: '$id: $falsch');
+      final w = z['weiter'] as Map?;
+      if (w != null) {
+        expect({w['richtig'], ...w['falsch'] as List}.length, 4, reason: id);
+      }
+    }
+  });
+
+  test('ÖSD C1: eigene Strukturen und Sonderfälle', () {
+    UebungFrage f(String u, String id) => uebungKarte(u, byId[id]!, byId)!;
+    // Fester Teil ohne Übersetzung.
+    final anfang = f(uebungRmAnfang, 'ausdruck_meines_erachtens');
+    expect(anfang.antwort, 'Meines');
+    expect(anfang.hinweis!['fa'], isNot(contains('به نظر من')));
+    // Nach «Jedoch» sind beide Stellungen richtig ⇒ nie als falsch gezeigt.
+    final jedoch = byId['ausdruck_jedoch']!;
+    final s = uebungKarte(uebungRmStruktur, jedoch, byId)!;
+    expect({for (final o in s.optionen) s.zeige(o, false)},
+        isNot(contains(rmStrukturText['sv']!['en'])));
+    expect(uebungKarte(uebungRmBau, jedoch, byId)!
+        .richtig('ich habe nur wenig Zeit'), isTrue);
+    // Fragesatz endet mit «?».
+    final frage = f(uebungRmWeiter,
+        'ausdruck_waere_es_vielleicht_moeglich_dass');
+    expect(frage.frage, endsWith('___?'));
+    // Lücke mitten im Redemittel muss man nicht tippen.
+    final denn = f(uebungRmSchreiben, 'ausdruck_am_wichtigsten_ist_fuer_mich_denn');
+    expect(denn.richtig('Am wichtigsten ist für mich, denn'), isTrue);
+    expect(denn.richtig('Am wichtigsten ist für mich denn'), isTrue);
+    expect(denn.richtig('Am wichtigste ist für mich, denn'), isFalse);
+    expect(f(uebungRmUmform, 'ausdruck_autor_xy_betont_dass').antwort,
+        'brauchen die Schulen dringend mehr Lehrkräfte');
   });
 }
