@@ -14,6 +14,8 @@ Struktur: Kürzel aus STRUKTUR oder «M:<Text>». Markierung in den Sätzen (fü
 die Übungen, Stufe «ب»): {fester Teil} · ~finit:Infinitiv~ · _Artikel_.
 Der Deck-Satz kommt wörtlich nach weitere_beispiele (Prompt-Regel 24).
 Tabellen (Links, Lautschrift, gemeinsame Karten): tabellen.json daneben.
+Eine frühere Runde NIE allein neu importieren: ihre Karten verlieren sonst, was
+spätere Runden als gemeinsame Karte ergänzt haben ⇒ alle Runden danach auch.
 Das Werkzeug rät nicht: unbekannte Lautschrift oder id ⇒ Abbruch.
 """
 import collections, glob, json, os, re, sys
@@ -116,6 +118,8 @@ def main():
     ausnahme = {(a, b): c for a, b, c in T['links_zeile']}
     nummern = [i for z in zeilen for i in zusammen.get(z['id'], [z['id']])]
     von, bis = min(nummern + [1 if runde == '1' else 10**6]), max(nummern)
+    while bis + 1 in gemeinsam:  # gemeinsame Zeilen am Ende der Runde
+        bis += 1
     gem = {i: k for i, k in gemeinsam.items() if von <= i <= bis}
     wort_von = lambda z: z['wort'] or punkte(deck[z['id']]['phrase_de'])
 
