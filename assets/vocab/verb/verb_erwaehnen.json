@@ -1,0 +1,189 @@
+{
+  "schema": "3.0",
+  "id": "verb_erwaehnen",
+  "wort": "erwähnen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "ذکر کردن",
+      "اشاره کردن به"
+    ],
+    "en": [
+      "to mention"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ɛɐ̯ˈvɛːnən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Er erwähnt seinen Bruder nie.",
+      "uebersetzung": {
+        "fa": "او هیچ‌وقت اسمی از برادرش نمی‌برد.",
+        "en": "He never mentions his brother."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "seinen Bruder"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Sie hat nicht erwähnt, dass sie umziehen will.",
+      "uebersetzung": {
+        "fa": "او اشاره نکرد که می‌خواهد اسباب‌کشی کند.",
+        "en": "She did not mention that she wants to move."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "nennen",
+      "uebersetzung": {
+        "fa": "نام بردن",
+        "en": "to name"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "verschweigen",
+      "uebersetzung": {
+        "fa": "پنهان کردن",
+        "en": "to conceal"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "erwähnen",
+      "praeteritum": "erwähnte",
+      "partizip2": "erwähnt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "erwähne",
+        "du": "erwähnst",
+        "er_sie_es": "erwähnt",
+        "wir": "erwähnen",
+        "ihr": "erwähnt",
+        "sie_Sie": "erwähnen"
+      },
+      "praeteritum": {
+        "ich": "erwähnte",
+        "du": "erwähntest",
+        "er_sie_es": "erwähnte",
+        "wir": "erwähnten",
+        "ihr": "erwähntet",
+        "sie_Sie": "erwähnten"
+      },
+      "konjunktiv1": {
+        "ich": "erwähne",
+        "du": "erwähnest",
+        "er_sie_es": "erwähne",
+        "wir": "erwähnen",
+        "ihr": "erwähnet",
+        "sie_Sie": "erwähnen"
+      },
+      "konjunktiv2": {
+        "ich": "erwähnte",
+        "du": "erwähntest",
+        "er_sie_es": "erwähnte",
+        "wir": "erwähnten",
+        "ihr": "erwähntet",
+        "sie_Sie": "erwähnten"
+      },
+      "imperativ": {
+        "du": "Erwähn!",
+        "ihr": "Erwähnt!",
+        "Sie": "Erwähnen Sie!"
+      }
+    },
+    "partizip1": "erwähnend",
+    "nominalisierung": "die Erwähnung",
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "wähnen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "nennen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نامیدن، نام گذاشتن",
+          "en": "to call, to name"
+        },
+        "id_ref": "verb_nennen"
+      },
+      {
+        "wort": "sagen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گفتن",
+          "en": "to say, to tell"
+        },
+        "id_ref": "verb_sagen"
+      },
+      {
+        "wort": "ansprechen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مطرح کردن (موضوع)، اشاره کردن به",
+          "en": "to bring up, to mention"
+        },
+        "homograph": "2",
+        "id_ref": "verb_ansprechen_2"
+      },
+      {
+        "wort": "die Bemerkung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اظهار نظر، تذکر",
+          "en": "remark, comment"
+        },
+        "id_ref": "nomen_bemerkung"
+      },
+      {
+        "wort": "das Beispiel",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مثال، نمونه",
+          "en": "example, instance"
+        },
+        "id_ref": "nomen_beispiel"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

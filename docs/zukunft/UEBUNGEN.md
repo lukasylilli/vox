@@ -1113,7 +1113,7 @@
 
 **✅ (د) کارت کلمه‌های بی‌کارت (2026-12-22، Lukas: «کارت بقیه کلمه های باقی مانده را بساز تا جزوه pdf گرامر را بفرستم»):** ۶۸ کلمه ⇒ **۱۷۸ کارت تازه** (هر معنی و هر نوع کلمه یک کارت؛ جزئیات `docs/WORTRUNDEN.md`). `bestandteile` همه‌ی ۱۲۱ ردمیتل کامل شد، هر لینک به کارت **همان معنی** (مثلاً «Mängel» ⇒ `nomen_mangel_2`، «Vor kurzem» ⇒ `praeposition_vor_2`). بی‌لینک عمداً: «so meine Zweifel» (۱۳) و «auf mich» در «Es wirkt auf mich» (۱۰۵) — معنی هیچ کارتی دقیقاً این نیست. **⚠️ با Duden مقایسه نشده** (فقط دانش عمومی؛ وقتی فرصت شد کنترل شود): حرف‌های اضافه، auch، so، nicht، noch، sehr، vielleicht، überhaupt، ja، bitte، man، alles، derselbe، andere، oben/unten/vorne/hinten/links/rechts، davon، darauf، daraufhin، Tag، Mangel، Dame.
 
-### ۴ت — دک ÖSD C1 Redemittel (Lukas، 2026-12-23) — ✅ کارت‌ها و تمرین‌ها · ⏳ کارت کلمه‌ها، گرامر
+### ۴ت — دک ÖSD C1 Redemittel (Lukas، 2026-12-23) — ✅ کارت‌ها، تمرین‌ها، کارت کلمه‌ها · ⛔ گرامر (منتظر جزوه)
 
 **پیام Lukas (عیناً):** «حالا کارت های ردمیتل دک c1 رو بساز تا بقیه اش رو بعدش ادامه بدیم»
 
@@ -1125,7 +1125,11 @@
   - کد: `vokabRedemittelDateien` (فهرست فایل‌ها؛ **دک بعدی = یک خط در همین فهرست**). ساختارهای تازه در `rmStrukturText`: frage · verbende · datinv · verb2 · titel. فیلدهای اختیاری تازه: `strukt_falsch` (گزینه‌های غلط ویژه‌ی کارت) و `satzende` («?»).
   - «Jedoch»: فعل اول و فاعل اول هر دو درست‌اند (Duden: Konjunktion و Adverb) ⇒ هیچ‌کدام به‌عنوان غلط نشان داده نمی‌شود.
   - **در هر دو دک بهتر شد:** جمله‌ی غلط «درست یا غلط؟» همان متن کامل جمله‌ی درست را دارد (قبلاً در بیش از ۵۰ کارت B2 کوتاه‌تر بود و طولش جواب را لو می‌داد)؛ «…» وسط ردمیتل لازم نیست تایپ شود؛ راهنمای «حرف اضافه‌ی آخر» برای «Im Gegensatz zu» درست.
-- **⏳ (ج) کلمه‌های بی‌کارت یا بی‌کارت با همین معنی (۴۵):** E-Mail · Missverständnis · aufklären · entgegen · um · erstellen · von (von Aktualität) · besondere · Aktualität · an · nur · bei · Österreich · wie (Adverb) · offen gestanden (offen، gestehen) · insgesamt · nochmals · nun · ansprechen · das Lesen · stellen (Frage) · der Text · gehen um · erwähnen · anmerken · schlussendlich · besonders · recht (Adverb) · ansprechend · hier · gar · begrüßen · vier · sich handeln um · daraus · ersehen · Zeitungsausschnitt · jetzt · darlegen · damit (Adverb) · anlangen (و حرف‌های اضافه‌ی ثابت mit، für، auf در فعل‌های لینک‌شده، عمداً بی‌لینک).
+- **✅ (ج) کارت کلمه‌ها (2026-12-23، +۶۵):** همه‌ی کلمه‌های دک کارت دارند و در کارت ردمیتل لینک شده‌اند.
+  - اسم: E-Mail · Missverständnis · Aktualität · Text (+۲ متن ترانه) · Zeitungsausschnitt · Lesen · Österreich. فعل: aufklären (۱–۲) · sich aufklären · erstellen (۱–۲) · ansprechen (۱–۵) · erwähnen · anmerken (۱–۲) · begrüßen (۱–۲) · ersehen · darlegen · anlangen (۱–۲) · gestehen (۱–۲) · stellen ۲ (Frage) · handeln ۲ (es handelt sich um) · gehen ۱۴ (es geht um). صفت: besondere · ansprechend · schlussendlich. قید: insgesamt · nochmals · nun · jetzt · nur · besonders (۱–۲) · hier (۱–۲) · daraus (۱–۲) · damit (۱–۲) · wie · recht · gar. حرف اضافه: um (۱–۴) · an (۱–۳) · bei (۱–۴) · entgegen · von ۵. عدد: vier.
+  - لینک‌های کارت‌های دیگر به معنی درست برده شد (۷ لینک شبکه‌ی واژه + عبارت‌های «Frage/Antrag/… stellen» ⇒ `verb_stellen_2`).
+  - عمداً بی‌لینک: حرف اضافه‌ی ثابت فعل‌ها (mit، für، auf، um) و «offen» در «offen gestanden» (معنی «صادقانه» کارت ندارد).
+  - **با Duden مقایسه شد:** aufklären، ansprechen، erstellen، begrüßen، anlangen، gestehen، ansprechend، stellen، schlussendlich، Aktualität، daraus، besonders، hier، an، bei، um. **بقیه از دانش عمومی نوشته شد، نه با Duden** (jetzt، nun، Text باز نشد).
 - **⛔ (د) گرامر — منتظر جزوه‌ی PDF از Lukas (گفته بعداً می‌فرستد):** وقتی رسید، **دقیقاً مثل B2** («۴ش» (ج)): ۱) کل متن را با دقت دربیاور ۲) مرتب و غلط‌هایش را اصلاح کن (شکل قبلی در `original`) ۳) هیچ چیز را حذف نکن، فقط کامل کن (آزمون رسمی C1 از osd.at) ۴) `assets/data/redemittel_oesd_c1_grammar.json` + صفحه‌ی Grammatik مثل B2 ۵) بدون لینک کتاب ۶) در PLAN «📚 جزوه» بنویس متن کجاست، چون برای Prüfungen و Selbstlernen لازم است. تا آن موقع دکمه‌ی Grammatik «به‌زودی» (استثنا در `test/auswendig_decks_test.dart`، بعد از گرامر برداشته شود).
 - **✅ دو ترجمه اصلاح شد (Lukas، 2026-12-23: «اره اصلاح کن متن هارو»):** ردیف ۱۶ «Offenbar» ⇒ «ظاهراً …» · ردیف ۲۹ «von besonderer Aktualität» ⇒ «این موضوع بسیار به‌روز است، زیرا …». متن قبلی در `alter_text` ردیف دک.
 - نگهبان: `test/redemittel_c1_karten_test.dart`.
