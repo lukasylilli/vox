@@ -298,9 +298,8 @@ def ans_ende(V, L, R):
 
 def lose(S, R):
     """Darf der Rest auch VOR dem Subjekt stehen («weil heute der Arzt kommt»)?"""
-    w = R.split(' ')[0]
-    return S not in PRON and S[:1].isupper() is False and w in (PRAEP - {'zu', 'aus', 'um'}) | {
-        'heute', 'morgen', 'gestern', 'jetzt', 'bald', 'damals', 'sich', 'trotzdem', 'hier', 'dort'}
+    return S not in PRON and bool(re.fullmatch(
+        r'(heute|morgen|gestern|jetzt|bald|damals|sich|(im|in|am|an|bei|seit|vor|nach) ([a-zäöüß]+ )*[A-ZÄÖÜ][a-zäöüß]+)', R))
 
 
 def fortsetzung(r):
