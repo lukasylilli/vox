@@ -1,0 +1,199 @@
+{
+  "schema": "3.0",
+  "id": "verb_aussuchen",
+  "wort": "aussuchen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "انتخاب کردن",
+      "(برای خود) برداشتن"
+    ],
+    "en": [
+      "to choose",
+      "to pick out"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈaʊ̯sˌzuːxn̩",
+  "anmerkung": "Oft mit «sich» (Dativ): Ich suche mir etwas aus.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Such dir einen Kuchen aus!",
+      "uebersetzung": {
+        "fa": "یک کیک برای خودت انتخاب کن!",
+        "en": "Choose a cake!"
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dir"
+        ],
+        "akkusativ": [
+          "einen Kuchen"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Ich habe dieses Thema ausgesucht, weil es mich persönlich interessiert.",
+      "uebersetzung": {
+        "fa": "این موضوع را انتخاب کردم، چون شخصاً برایم جالب است.",
+        "en": "I chose this topic because it interests me personally."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "dieses Thema"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "auswählen",
+      "uebersetzung": {
+        "fa": "انتخاب کردن",
+        "en": "to select"
+      }
+    },
+    {
+      "wort": "wählen",
+      "uebersetzung": {
+        "fa": "برگزیدن",
+        "en": "to choose"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "aus- (بیرون) + suchen (جستن)",
+    "en": "aus- (out) + suchen (to look for)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "aussuchen",
+      "praeteritum": "suchte aus",
+      "partizip2": "ausgesucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "suche aus",
+        "du": "suchst aus",
+        "er_sie_es": "sucht aus",
+        "wir": "suchen aus",
+        "ihr": "sucht aus",
+        "sie_Sie": "suchen aus"
+      },
+      "praeteritum": {
+        "ich": "suchte aus",
+        "du": "suchtest aus",
+        "er_sie_es": "suchte aus",
+        "wir": "suchten aus",
+        "ihr": "suchtet aus",
+        "sie_Sie": "suchten aus"
+      },
+      "konjunktiv1": {
+        "ich": "suche aus",
+        "du": "suchest aus",
+        "er_sie_es": "suche aus",
+        "wir": "suchen aus",
+        "ihr": "suchet aus",
+        "sie_Sie": "suchen aus"
+      },
+      "konjunktiv2": {
+        "ich": "suchte aus",
+        "du": "suchtest aus",
+        "er_sie_es": "suchte aus",
+        "wir": "suchten aus",
+        "ihr": "suchtet aus",
+        "sie_Sie": "suchten aus"
+      },
+      "imperativ": {
+        "du": "Such aus!",
+        "ihr": "Sucht aus!",
+        "Sie": "Suchen Sie aus!"
+      }
+    },
+    "partizip1": "aussuchend",
+    "nominalisierung": "das Aussuchen",
+    "praefix": {
+      "praefix": "aus",
+      "grundverb": "suchen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "wählen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انتخاب کردن، رأی دادن",
+          "en": "to choose, to vote"
+        },
+        "id_ref": "verb_waehlen"
+      },
+      {
+        "wort": "die Auswahl",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انتخاب، گزینش",
+          "en": "choice, selection"
+        },
+        "id_ref": "nomen_auswahl"
+      },
+      {
+        "wort": "die Wahl",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انتخاب، حق انتخاب",
+          "en": "choice, option"
+        },
+        "id_ref": "nomen_wahl"
+      },
+      {
+        "wort": "entscheiden",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "(درباره‌ی موضوعی) تصمیم گرفتن، حکم دادن",
+          "en": "to decide (on), to rule (on)"
+        },
+        "id_ref": "verb_entscheiden"
+      },
+      {
+        "wort": "suchen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "جست‌وجو کردن، دنبال چیزی گشتن",
+          "en": "to look for, to search"
+        },
+        "id_ref": "verb_suchen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

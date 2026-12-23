@@ -1,0 +1,195 @@
+{
+  "schema": "3.0",
+  "id": "verb_untersuchen",
+  "wort": "untersuchen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "بررسی کردن (دقیق یا علمی)"
+    ],
+    "en": [
+      "to examine",
+      "to study"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Wissenschaft"
+  ],
+  "ipa": "ʊntɐˈzuːxn̩",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Studie untersucht das Leben alter Menschen.",
+      "uebersetzung": {
+        "fa": "این پژوهش زندگی سالمندان را بررسی می‌کند.",
+        "en": "The study examines the lives of old people."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Leben alter Menschen"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Forscher haben untersucht, warum so viele Bienen sterben.",
+      "uebersetzung": {
+        "fa": "پژوهشگران بررسی کرده‌اند که چرا این‌همه زنبور می‌میرند.",
+        "en": "Researchers have studied why so many bees are dying."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "analysieren",
+      "uebersetzung": {
+        "fa": "تحلیل کردن",
+        "en": "to analyse"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "untersuchen auf + Akk",
+        "bedeutung": "prüfen, ob etwas enthalten ist",
+        "beispiel": "Das Labor untersucht das Wasser auf Bakterien.",
+        "uebersetzung": {
+          "fa": "آزمایشگاه آب را از نظر باکتری بررسی می‌کند.",
+          "en": "The laboratory tests the water for bacteria."
+        },
+        "frage_sache": "worauf",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "untersuchen",
+      "praeteritum": "untersuchte",
+      "partizip2": "untersucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "untersuche",
+        "du": "untersuchst",
+        "er_sie_es": "untersucht",
+        "wir": "untersuchen",
+        "ihr": "untersucht",
+        "sie_Sie": "untersuchen"
+      },
+      "praeteritum": {
+        "ich": "untersuchte",
+        "du": "untersuchtest",
+        "er_sie_es": "untersuchte",
+        "wir": "untersuchten",
+        "ihr": "untersuchtet",
+        "sie_Sie": "untersuchten"
+      },
+      "konjunktiv1": {
+        "ich": "untersuche",
+        "du": "untersuchest",
+        "er_sie_es": "untersuche",
+        "wir": "untersuchen",
+        "ihr": "untersuchet",
+        "sie_Sie": "untersuchen"
+      },
+      "konjunktiv2": {
+        "ich": "untersuchte",
+        "du": "untersuchtest",
+        "er_sie_es": "untersuchte",
+        "wir": "untersuchten",
+        "ihr": "untersuchtet",
+        "sie_Sie": "untersuchten"
+      },
+      "imperativ": {
+        "du": "Untersuch!",
+        "ihr": "Untersucht!",
+        "Sie": "Untersuchen Sie!"
+      }
+    },
+    "partizip1": "untersuchend",
+    "nominalisierung": "die Untersuchung",
+    "praefix": {
+      "praefix": "unter",
+      "grundverb": "suchen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Untersuchung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "بررسی، آزمایش (علمی)",
+          "en": "examination, analysis"
+        },
+        "id_ref": "nomen_untersuchung"
+      },
+      {
+        "wort": "forschen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "پژوهش کردن، تحقیق کردن",
+          "en": "to research, to investigate"
+        },
+        "id_ref": "verb_forschen"
+      },
+      {
+        "wort": "erforschen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "پژوهش کردن درباره‌ی، کاویدن",
+          "en": "to research, to explore"
+        },
+        "id_ref": "verb_erforschen"
+      },
+      {
+        "wort": "analysieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تحلیل کردن، تجزیه کردن",
+          "en": "to analyse"
+        },
+        "id_ref": "verb_analysieren"
+      },
+      {
+        "wort": "die Analyse",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تحلیل، تجزیه‌وتحلیل",
+          "en": "analysis"
+        },
+        "id_ref": "nomen_analyse"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

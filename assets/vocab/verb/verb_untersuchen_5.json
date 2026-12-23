@@ -1,0 +1,181 @@
+{
+  "schema": "3.0",
+  "id": "verb_untersuchen_5",
+  "wort": "untersuchen",
+  "homograph": "5",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "بازبینی فنی کردن"
+    ],
+    "en": [
+      "to inspect (technically)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Technik"
+  ],
+  "ipa": "ʊntɐˈzuːxn̩",
+  "anmerkung": null,
+  "berufe": [
+    "technik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Der Mechaniker untersucht die Bremsen.",
+      "uebersetzung": {
+        "fa": "مکانیک ترمزها را بازبینی می‌کند.",
+        "en": "The mechanic inspects the brakes."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Bremsen"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Alle Aufzüge müssen regelmäßig auf ihre Sicherheit hin untersucht werden.",
+      "uebersetzung": {
+        "fa": "همه‌ی آسانسورها باید مرتب از نظر ایمنی بازبینی شوند.",
+        "en": "All lifts must be inspected for safety regularly."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "überprüfen",
+      "uebersetzung": {
+        "fa": "کنترل کردن",
+        "en": "to check"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "untersuchen",
+      "praeteritum": "untersuchte",
+      "partizip2": "untersucht"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "untersuche",
+        "du": "untersuchst",
+        "er_sie_es": "untersucht",
+        "wir": "untersuchen",
+        "ihr": "untersucht",
+        "sie_Sie": "untersuchen"
+      },
+      "praeteritum": {
+        "ich": "untersuchte",
+        "du": "untersuchtest",
+        "er_sie_es": "untersuchte",
+        "wir": "untersuchten",
+        "ihr": "untersuchtet",
+        "sie_Sie": "untersuchten"
+      },
+      "konjunktiv1": {
+        "ich": "untersuche",
+        "du": "untersuchest",
+        "er_sie_es": "untersuche",
+        "wir": "untersuchen",
+        "ihr": "untersuchet",
+        "sie_Sie": "untersuchen"
+      },
+      "konjunktiv2": {
+        "ich": "untersuchte",
+        "du": "untersuchtest",
+        "er_sie_es": "untersuchte",
+        "wir": "untersuchten",
+        "ihr": "untersuchtet",
+        "sie_Sie": "untersuchten"
+      },
+      "imperativ": {
+        "du": "Untersuch!",
+        "ihr": "Untersucht!",
+        "Sie": "Untersuchen Sie!"
+      }
+    },
+    "partizip1": "untersuchend",
+    "nominalisierung": "die Untersuchung",
+    "praefix": {
+      "praefix": "unter",
+      "grundverb": "suchen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "überprüfen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "کنترل کردن، دوباره بررسی کردن (که درست است یا نه)",
+          "en": "to check, to verify"
+        },
+        "id_ref": "verb_ueberpruefen"
+      },
+      {
+        "wort": "prüfen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بررسی کردن، امتحان گرفتن",
+          "en": "to check, to examine"
+        },
+        "id_ref": "verb_pruefen"
+      },
+      {
+        "wort": "testen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آزمایش کردن، امتحان کردن",
+          "en": "to test, to try out"
+        },
+        "id_ref": "verb_testen"
+      },
+      {
+        "wort": "die Kontrolle",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بازرسی، کنترل، نظارت",
+          "en": "check, inspection"
+        },
+        "id_ref": "nomen_kontrolle"
+      },
+      {
+        "wort": "die Untersuchung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "بررسی، آزمایش (علمی)",
+          "en": "examination, analysis"
+        },
+        "id_ref": "nomen_untersuchung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
