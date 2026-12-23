@@ -35,6 +35,8 @@ STRUKTUR = {'D': 'dass + Nebensatz (Verb am Ende)',
  'H': 'konjugiertes Verb, dann Subjekt (Inversion) — in beiden Teilen',
  'H0': 'Hauptsatz: Subjekt, dann Verb (Position 2)',
  'P': 'nach dem Doppelpunkt: Hauptsatz',
+ 'If': 'Infinitiv am Ende',
+ 'Z': 'Infinitiv mit zu (am Ende)',
  'L': 'nach dem Doppelpunkt: Nomen oder Hauptsatz',
  'De': 'denn + Hauptsatz (Verb an Position 2)',
  'De2': 'denn + Hauptsatz (Verb an Position 2) oder da + Nebensatz (Verb am Ende)'}
