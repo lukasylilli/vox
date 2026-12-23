@@ -27195,7 +27195,7 @@
     "cefr_level": "C1",
     "topic": "essay",
     "structure_after": "Nomen im Nominativ",
-    "example_de": "Ein Beispiel, das man hier unbedingt anführen sollte, ist das Projekt \"Grüne Stadt\".",
+    "example_de": "Ein Beispiel, das man hier unbedingt anführen sollte, ist das Projekt „Grüne Stadt“.",
     "example_fa": "مثالی که حتماً باید اینجا آورد، پروژه «شهر سبز» است.",
     "example_en": "An example that should definitely be mentioned here is the \"Green City\" project.",
     "fill_blank_target": "Ein Beispiel, das man hier unbedingt anführen sollte, ist das",
@@ -27218,7 +27218,8 @@
     "karte": "ausdruck_ein_beispiel_das_man_hier_unbedingt_anfuehren_sollte_ist",
     "alter_text": {
       "structure_after": "Hauptsatz (normale Wortstellung folgt)",
-      "phrase_fa": "مثالی که باید در اینجا ذکر شود این است که...."
+      "phrase_fa": "مثالی که باید در اینجا ذکر شود این است که....",
+      "example_de": "Ein Beispiel, das man hier unbedingt anführen sollte, ist das Projekt \"Grüne Stadt\"."
     }
   },
   {
@@ -33836,7 +33837,7 @@
   {
     "id": 851,
     "phrase_de": "Ja, guten Tag, mein Name ist...",
-    "phrase_fa": "بله سلام اسم من...",
+    "phrase_fa": "بله، سلام، روز بخیر، اسم من ... است.",
     "phrase_en": "Yes, hello, my name is...",
     "section_id": 90,
     "section_title_de": "ein Telefongespräch führen — sich vorstellen und begrüßen",
@@ -33846,7 +33847,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Name",
     "example_de": "Ja, guten Tag, mein Name ist Sara Ahmadi.",
     "example_fa": "بله، روز بخیر، نام من سارا احمدی است.",
     "example_en": "Yes, hello, my name is Sara Ahmadi.",
@@ -33865,13 +33866,18 @@
       "اسم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ja_guten_tag_mein_name_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "بله سلام اسم من..."
+    }
   },
   {
     "id": 852,
     "phrase_de": "Hallo, hier spricht...",
-    "phrase_fa": "سلام این...",
-    "phrase_en": "Hello, this is...",
+    "phrase_fa": "سلام، ... هستم.",
+    "phrase_en": "Hello, this is ... speaking.",
     "section_id": 90,
     "section_title_de": "ein Telefongespräch führen — sich vorstellen und begrüßen",
     "section_title_fa": "مکالمه تلفنی — معرفی خود  و سلام",
@@ -33880,7 +33886,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "general",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Name",
     "example_de": "Hallo, hier spricht Thomas Weber von der Firma Braun.",
     "example_fa": "سلام، توماس وبر از شرکت براون صحبت می‌کند.",
     "example_en": "Hello, this is Thomas Weber from the Braun company.",
@@ -33898,13 +33904,19 @@
       "سلام"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_hallo_hier_spricht",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "سلام این...",
+      "phrase_en": "Hello, this is..."
+    }
   },
   {
     "id": 853,
     "phrase_de": "Könnten Sie mich bitte mit Herrn/Frau... verbinden?",
-    "phrase_fa": "میشه لطفا من رو به آقا/خانم... وصل کنید؟",
-    "phrase_en": "Could you please connect me with Mr/Ms...?",
+    "phrase_fa": "می‌شود لطفاً مرا به آقای / خانم ... وصل کنید؟",
+    "phrase_en": "Could you please put me through to Mr/Ms ...?",
     "section_id": 91,
     "section_title_de": "sich verbinden lassen",
     "section_title_fa": "وصل شدن",
@@ -33913,7 +33925,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "telefon",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "Name in der Mitte, der Satz ist vollständig",
     "example_de": "Könnten Sie mich bitte mit Frau Müller verbinden?",
     "example_fa": "می‌شود لطفاً من را به خانم مولر وصل کنید؟",
     "example_en": "Could you please connect me with Ms Müller?",
@@ -33935,12 +33947,18 @@
       "وصل"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_koennten_sie_mich_bitte_mit_herrn_frau_verbinden",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "میشه لطفا من رو به آقا/خانم... وصل کنید؟",
+      "phrase_en": "Could you please connect me with Mr/Ms...?"
+    }
   },
   {
     "id": 854,
     "phrase_de": "Ich würde gern mit... sprechen.",
-    "phrase_fa": "من دوست دارم با ...",
+    "phrase_fa": "می‌خواستم با ... صحبت کنم.",
     "phrase_en": "I would like to speak with...",
     "section_id": 91,
     "section_title_de": "sich verbinden lassen",
@@ -33950,7 +33968,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "telefon",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Name oder Nomen im Dativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ich würde gern mit dem Kundendienst sprechen.",
     "example_fa": "می‌خواهم با خدمات مشتریان صحبت کنم.",
     "example_en": "I would like to speak with customer service.",
@@ -33968,12 +33986,17 @@
       "دوست"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_wuerde_gern_mit_sprechen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "من دوست دارم با ..."
+    }
   },
   {
     "id": 855,
     "phrase_de": "Könnten Sie mir vielleicht die Durchwahl geben?",
-    "phrase_fa": "ممکن است شماره مستقیم را به من بدهید؟",
+    "phrase_fa": "می‌شود لطفاً شماره‌ی داخلی را به من بدهید؟",
     "phrase_en": "Could you perhaps give me the extension?",
     "section_id": 91,
     "section_title_de": "sich verbinden lassen",
@@ -33983,7 +34006,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "telefon",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Könnten Sie mir vielleicht die Durchwahl geben?",
     "example_fa": "می‌شود شماره داخلی را به من بدهید؟",
     "example_en": "Could you perhaps give me the extension?",
@@ -34004,12 +34027,17 @@
       "بدهید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_koennten_sie_mir_vielleicht_die_durchwahl_geben",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "ممکن است شماره مستقیم را به من بدهید؟"
+    }
   },
   {
     "id": 856,
     "phrase_de": "Ich rufe an wegen...",
-    "phrase_fa": "زنگ میزنم چون...",
+    "phrase_fa": "به خاطر ... زنگ می‌زنم.",
     "phrase_en": "I'm calling about...",
     "section_id": 92,
     "section_title_de": "das Gespräch einleiten",
@@ -34019,7 +34047,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "telefon",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Genitiv (auch Dativ)",
     "example_de": "Ich rufe an wegen meiner Bestellung von letzter Woche.",
     "example_fa": "به خاطر سفارش هفته گذشته‌ام تماس می‌گیرم.",
     "example_en": "I'm calling about my order from last week.",
@@ -34038,12 +34066,17 @@
       "میزنم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_rufe_an_wegen",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "زنگ میزنم چون..."
+    }
   },
   {
     "id": 857,
     "phrase_de": "Es geht um Folgendes:...",
-    "phrase_fa": "همه چیز در مورد: ...",
+    "phrase_fa": "موضوع این است: ...",
     "phrase_en": "It's about the following:...",
     "section_id": 92,
     "section_title_de": "das Gespräch einleiten",
@@ -34053,7 +34086,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "telefon",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Es geht um Folgendes: Meine Rechnung ist falsch.",
     "example_fa": "موضوع این است: صورت‌حساب من اشتباه است.",
     "example_en": "It's about the following: my invoice is wrong.",
@@ -34072,12 +34105,17 @@
       "چیز"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_geht_um_folgendes",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "همه چیز در مورد: ..."
+    }
   },
   {
     "id": 858,
     "phrase_de": "Ich hätte gern Informationen zu...",
-    "phrase_fa": "من اطلاعاتی در مورد ...",
+    "phrase_fa": "درباره‌ی ... اطلاعات می‌خواستم.",
     "phrase_en": "I would like some information on...",
     "section_id": 92,
     "section_title_de": "das Gespräch einleiten",
@@ -34087,7 +34125,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "telefon",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Dativ",
     "example_de": "Ich hätte gern Informationen zu Ihren Kursen.",
     "example_fa": "اطلاعاتی درباره دوره‌های شما می‌خواهم.",
     "example_en": "I would like some information on your courses.",
@@ -34105,12 +34143,17 @@
       "اطلاعاتی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_haette_gern_informationen_zu",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "من اطلاعاتی در مورد ..."
+    }
   },
   {
     "id": 859,
     "phrase_de": "Ich interessiere mich für...",
-    "phrase_fa": "من علاقمند به .... هستم...",
+    "phrase_fa": "من به ... علاقه‌مندم.",
     "phrase_en": "I'm interested in...",
     "section_id": 92,
     "section_title_de": "das Gespräch einleiten",
@@ -34120,7 +34163,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "telefon",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ",
     "example_de": "Ich interessiere mich für die Wohnung in der Gartenstraße.",
     "example_fa": "من به آپارتمان خیابان گارتن علاقه‌مندم.",
     "example_en": "I'm interested in the flat on Gartenstraße.",
@@ -34138,12 +34181,17 @@
       "علاقمند"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_interessiere_mich_fuer",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "من علاقمند به .... هستم..."
+    }
   },
   {
     "id": 860,
     "phrase_de": "Könnten Sie das bitte noch einmal wiederholen?",
-    "phrase_fa": "ممکنه دوباره اونو تکرار کنید؟",
+    "phrase_fa": "می‌شود لطفاً یک بار دیگر تکرار کنید؟",
     "phrase_en": "Could you please repeat that?",
     "section_id": 93,
     "section_title_de": "sich vergewissern",
@@ -34153,7 +34201,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Könnten Sie das bitte noch einmal wiederholen?",
     "example_fa": "می‌شود لطفاً یک بار دیگر تکرار کنید؟",
     "example_en": "Could you please repeat that?",
@@ -34174,12 +34222,17 @@
       "تکرار"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_koennten_sie_das_bitte_noch_einmal_wiederholen",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "ممکنه دوباره اونو تکرار کنید؟"
+    }
   },
   {
     "id": 861,
     "phrase_de": "Ich bin mir nicht ganz sicher, ob ich Sie richtig verstanden habe.",
-    "phrase_fa": "من کاملاً مطمئن نیستم که منظور شما را درست متوجه شده باشم.",
+    "phrase_fa": "کاملاً مطمئن نیستم که حرفتان را درست فهمیده باشم.",
     "phrase_en": "I'm not entirely sure whether I understood you correctly.",
     "section_id": 93,
     "section_title_de": "sich vergewissern",
@@ -34189,7 +34242,7 @@
     "register": "formal",
     "cefr_level": "B2",
     "topic": "general",
-    "structure_after": "ob + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich bin mir nicht ganz sicher, ob ich Sie richtig verstanden habe.",
     "example_fa": "کاملاً مطمئن نیستم که درست متوجه شما شده باشم.",
     "example_en": "I'm not entirely sure whether I understood you correctly.",
@@ -34211,12 +34264,17 @@
       "متوجه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_bin_mir_nicht_ganz_sicher_ob_ich_sie_richtig_verstanden_habe",
+    "alter_text": {
+      "structure_after": "ob + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "من کاملاً مطمئن نیستم که منظور شما را درست متوجه شده باشم."
+    }
   },
   {
     "id": 862,
     "phrase_de": "Sie meinen also,...",
-    "phrase_fa": "پس منظورت اینه که...",
+    "phrase_fa": "پس منظورتان این است که ...",
     "phrase_en": "So you mean...",
     "section_id": 93,
     "section_title_de": "sich vergewissern",
@@ -34226,7 +34284,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "general",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Hauptsatz: Subjekt, dann Verb (Position 2)",
     "example_de": "Sie meinen also, ich soll morgen noch einmal anrufen?",
     "example_fa": "پس منظورتان این است که فردا دوباره زنگ بزنم؟",
     "example_en": "So you mean I should call again tomorrow?",
@@ -34245,12 +34303,17 @@
       "اینه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_sie_meinen_also",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "پس منظورت اینه که..."
+    }
   },
   {
     "id": 863,
     "phrase_de": "Gut, dann können wir festhalten:...",
-    "phrase_fa": "خوب، پس می توانیم بیان کنیم: ...",
+    "phrase_fa": "خوب، پس جمع‌بندی می‌کنیم: ...",
     "phrase_en": "Good, then we can note down:...",
     "section_id": 94,
     "section_title_de": "kurze Zusammenfassung/Rückversicherung",
@@ -34260,7 +34323,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "general",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Gut, dann können wir festhalten: Der Termin ist am Montag.",
     "example_fa": "خوب، پس جمع‌بندی می‌کنیم: قرار روز دوشنبه است.",
     "example_en": "Good, then we can note down: the appointment is on Monday.",
@@ -34280,13 +34343,18 @@
       "بیان"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_gut_dann_koennen_wir_festhalten",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "خوب، پس می توانیم بیان کنیم: ..."
+    }
   },
   {
     "id": 864,
     "phrase_de": "Wir verbleiben also so:...",
-    "phrase_fa": "پس اینجوریه که:...",
-    "phrase_en": "So we'll leave it like this:...",
+    "phrase_fa": "پس قرارمان این شد: ...",
+    "phrase_en": "So that's what we've agreed: ...",
     "section_id": 94,
     "section_title_de": "kurze Zusammenfassung/Rückversicherung",
     "section_title_fa": "خلاصه / اطمینان سریع",
@@ -34295,7 +34363,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "general",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Wir verbleiben also so: Sie schicken mir die Unterlagen.",
     "example_fa": "پس این‌طور قرار می‌گذاریم: شما مدارک را برایم می‌فرستید.",
     "example_en": "So we'll leave it like this: you send me the documents.",
@@ -34313,13 +34381,19 @@
       "اینجوریه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_verbleiben_also_so",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "پس اینجوریه که:...",
+      "phrase_en": "So we'll leave it like this:..."
+    }
   },
   {
     "id": 865,
-    "phrase_de": "Also, dann machen wir das so:",
-    "phrase_fa": "بنابراین، اجازه دهید این کار را به این صورت انجام دهیم:",
-    "phrase_en": "Right, then we'll do it like this:",
+    "phrase_de": "Also, dann machen wir das so: ...",
+    "phrase_fa": "خب، پس این کار را می‌کنیم: ...",
+    "phrase_en": "Right, then let's do it like this: ...",
     "section_id": 94,
     "section_title_de": "kurze Zusammenfassung/Rückversicherung",
     "section_title_fa": "خلاصه / اطمینان سریع",
@@ -34328,7 +34402,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Also, dann machen wir das so: Ich komme um zehn vorbei.",
     "example_fa": "خب، پس این‌طور انجامش می‌دهیم: من ساعت ده می‌آیم.",
     "example_en": "Right, then we'll do it like this: I'll come by at ten.",
@@ -34350,12 +34424,19 @@
       "صورت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_also_dann_machen_wir_das_so",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_de": "Also, dann machen wir das so:",
+      "phrase_fa": "بنابراین، اجازه دهید این کار را به این صورت انجام دهیم:",
+      "phrase_en": "Right, then we'll do it like this:"
+    }
   },
   {
     "id": 866,
     "phrase_de": "Entschuldigung, mit wem spreche ich?",
-    "phrase_fa": "ببخشید من با کی صحبت می کنم؟",
+    "phrase_fa": "ببخشید، با چه کسی صحبت می‌کنم؟",
     "phrase_en": "Excuse me, who am I speaking with?",
     "section_id": 95,
     "section_title_de": "falsch verbunden",
@@ -34365,7 +34446,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "telefon",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Entschuldigung, mit wem spreche ich?",
     "example_fa": "ببخشید، با چه کسی صحبت می‌کنم؟",
     "example_en": "Excuse me, who am I speaking with?",
@@ -34384,13 +34465,18 @@
       "صحبت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_entschuldigung_mit_wem_spreche_ich",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "ببخشید من با کی صحبت می کنم؟"
+    }
   },
   {
     "id": 867,
     "phrase_de": "Oh, da habe ich mich verwählt, Verzeihung.",
-    "phrase_fa": "اوه، من اشتباه شماره گرفتم، ببخشید.",
-    "phrase_en": "Oh, I dialled the wrong number, sorry.",
+    "phrase_fa": "اوه، شماره را اشتباه گرفته‌ام، ببخشید.",
+    "phrase_en": "Oh, I've dialled the wrong number, sorry.",
     "section_id": 95,
     "section_title_de": "falsch verbunden",
     "section_title_fa": "اتصال نادرست",
@@ -34399,7 +34485,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "telefon",
-    "structure_after": "weil + Nebensatz (Verb am Ende)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Oh, da habe ich mich verwählt, Verzeihung.",
     "example_fa": "اوه، شماره را اشتباه گرفتم، عذر می‌خواهم.",
     "example_en": "Oh, I dialled the wrong number, sorry.",
@@ -34421,13 +34507,19 @@
       "ببخشید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_oh_da_habe_ich_mich_verwaehlt_verzeihung",
+    "alter_text": {
+      "structure_after": "weil + Nebensatz (Verb am Ende)",
+      "phrase_fa": "اوه، من اشتباه شماره گرفتم، ببخشید.",
+      "phrase_en": "Oh, I dialled the wrong number, sorry."
+    }
   },
   {
     "id": 868,
     "phrase_de": "Ich glaube, ich bin falsch verbunden, entschuldigen Sie.",
-    "phrase_fa": "فکر کنم اشتباه وصل کردم، ببخشید.",
-    "phrase_en": "I think I've got the wrong number, excuse me.",
+    "phrase_fa": "فکر می‌کنم اشتباه وصل شده‌ام، ببخشید.",
+    "phrase_en": "I think I have the wrong number, excuse me.",
     "section_id": 95,
     "section_title_de": "falsch verbunden",
     "section_title_fa": "اتصال نادرست",
@@ -34436,7 +34528,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "telefon",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich glaube, ich bin falsch verbunden, entschuldigen Sie.",
     "example_fa": "فکر می‌کنم اشتباه وصل شده‌ام، عذر می‌خواهم.",
     "example_en": "I think I've got the wrong number, excuse me.",
@@ -34458,12 +34550,18 @@
       "ببخشید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_glaube_ich_bin_falsch_verbunden_entschuldigen_sie",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "فکر کنم اشتباه وصل کردم، ببخشید.",
+      "phrase_en": "I think I've got the wrong number, excuse me."
+    }
   },
   {
     "id": 869,
     "phrase_de": "Spreche ich nicht mit...?",
-    "phrase_fa": "من با... حرف نمیزنم؟",
+    "phrase_fa": "مگر با ... صحبت نمی‌کنم؟",
     "phrase_en": "Am I not speaking with...?",
     "section_id": 95,
     "section_title_de": "falsch verbunden",
@@ -34473,7 +34571,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "telefon",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "Name oder Nomen im Dativ",
     "example_de": "Spreche ich nicht mit der Praxis Dr. Schmidt?",
     "example_fa": "مگر با مطب دکتر اشمیت صحبت نمی‌کنم؟",
     "example_en": "Am I not speaking with Dr Schmidt's practice?",
@@ -34492,12 +34590,17 @@
       "نمیزنم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_spreche_ich_nicht_mit",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "من با... حرف نمیزنم؟"
+    }
   },
   {
     "id": 870,
     "phrase_de": "Könnte ich eine Nachricht für... hinterlassen?",
-    "phrase_fa": "آیا می توانم برای ... پیام بگذارم؟",
+    "phrase_fa": "می‌توانم برای ... پیغام بگذارم؟",
     "phrase_en": "Could I leave a message for...?",
     "section_id": 96,
     "section_title_de": "eine Nachricht hinterlassen",
@@ -34507,7 +34610,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "telefon",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "Name oder Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Könnte ich eine Nachricht für Herrn Klein hinterlassen?",
     "example_fa": "می‌توانم برای آقای کلاین پیغامی بگذارم؟",
     "example_en": "Could I leave a message for Mr Klein?",
@@ -34527,13 +34630,18 @@
       "بگذارم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_koennte_ich_eine_nachricht_fuer_hinterlassen",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "آیا می توانم برای ... پیام بگذارم؟"
+    }
   },
   {
     "id": 871,
-    "phrase_de": "Könnten Sie Herrn/Frau... bitte etwas ausrichten und zwar....?",
-    "phrase_fa": "میشه لطفا به آقا/خانم... چیزی بگید؟",
-    "phrase_en": "Could you please pass a message on to Mr/Ms..., namely...?",
+    "phrase_de": "Könnten Sie Herrn/Frau ... bitte etwas ausrichten, und zwar ...?",
+    "phrase_fa": "می‌شود لطفاً به آقای / خانم ... پیغامی بدهید، یعنی اینکه ...؟",
+    "phrase_en": "Could you please give Mr/Ms ... a message, namely ...?",
     "section_id": 96,
     "section_title_de": "eine Nachricht hinterlassen",
     "section_title_fa": "پیام گذاشتن",
@@ -34542,7 +34650,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "telefon",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "Name in der Mitte; nach und zwar: Hauptsatz oder dass + Nebensatz (Verb am Ende)",
     "example_de": "Könnten Sie Frau Berg bitte etwas ausrichten, und zwar dass der Termin verschoben ist?",
     "example_fa": "می‌شود لطفاً به خانم برگ پیغام بدهید، اینکه قرار به تعویق افتاده است؟",
     "example_en": "Could you please pass a message on to Ms Berg, namely that the appointment has been postponed?",
@@ -34564,12 +34672,19 @@
       "چیزی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_koennten_sie_herrn_frau_bitte_etwas_ausrichten_und_zwar",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_de": "Könnten Sie Herrn/Frau... bitte etwas ausrichten und zwar....?",
+      "phrase_fa": "میشه لطفا به آقا/خانم... چیزی بگید؟",
+      "phrase_en": "Could you please pass a message on to Mr/Ms..., namely...?"
+    }
   },
   {
     "id": 872,
     "phrase_de": "Ich würde gern wissen, ...",
-    "phrase_fa": "دوست دارم بدونم، ...",
+    "phrase_fa": "می‌خواستم بدانم ...",
     "phrase_en": "I would like to know...",
     "section_id": 97,
     "section_title_de": "Fragen stellen",
@@ -34579,7 +34694,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "general",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "indirekte Frage mit ob oder W-Wort (Verb am Ende)",
     "example_de": "Ich würde gern wissen, wie lange die Lieferung dauert.",
     "example_fa": "می‌خواهم بدانم تحویل چقدر طول می‌کشد.",
     "example_en": "I would like to know how long the delivery takes.",
@@ -34598,13 +34713,18 @@
       "بدونم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_wuerde_gern_wissen",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "دوست دارم بدونم، ..."
+    }
   },
   {
     "id": 873,
-    "phrase_de": "Mich würde auch interessieren....",
-    "phrase_fa": "من هم علاقه مند خواهم بود ...",
-    "phrase_en": "I would also be interested in...",
+    "phrase_de": "Mich würde auch interessieren, ...",
+    "phrase_fa": "دوست داشتم این را هم بدانم که ...",
+    "phrase_en": "I'd also be interested to know ...",
     "section_id": 97,
     "section_title_de": "Fragen stellen",
     "section_title_fa": "سوال کردن",
@@ -34613,7 +34733,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "general",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "indirekte Frage mit ob oder W-Wort (Verb am Ende)",
     "example_de": "Mich würde auch interessieren, was der Kurs kostet.",
     "example_fa": "برایم جالب است بدانم این دوره چقدر هزینه دارد.",
     "example_en": "I would also be interested in what the course costs.",
@@ -34632,13 +34752,20 @@
       "مند"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mich_wuerde_auch_interessieren",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Mich würde auch interessieren....",
+      "phrase_fa": "من هم علاقه مند خواهم بود ...",
+      "phrase_en": "I would also be interested in..."
+    }
   },
   {
     "id": 874,
     "phrase_de": "Wie ist das denn, wenn...?",
-    "phrase_fa": "اگر ... چگونه است؟",
-    "phrase_en": "How is it, then, when...?",
+    "phrase_fa": "اگر ...، چطور می‌شود؟",
+    "phrase_en": "What happens if ...?",
     "section_id": 97,
     "section_title_de": "Fragen stellen",
     "section_title_fa": "سوال کردن",
@@ -34647,7 +34774,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "wenn + Nebensatz (Verb am Ende)",
     "example_de": "Wie ist das denn, wenn ich den Termin absagen muss?",
     "example_fa": "اگر مجبور شوم قرار را لغو کنم، چطور می‌شود؟",
     "example_en": "How is it, then, if I have to cancel the appointment?",
@@ -34665,12 +34792,18 @@
       "چگونه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wie_ist_das_denn_wenn",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "اگر ... چگونه است؟",
+      "phrase_en": "How is it, then, when...?"
+    }
   },
   {
     "id": 875,
     "phrase_de": "Ich wollte auch noch fragen,...",
-    "phrase_fa": "منم میخواستم بپرسم...",
+    "phrase_fa": "این را هم می‌خواستم بپرسم که ...",
     "phrase_en": "I also wanted to ask...",
     "section_id": 97,
     "section_title_de": "Fragen stellen",
@@ -34680,7 +34813,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "general",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "indirekte Frage mit ob oder W-Wort (Verb am Ende)",
     "example_de": "Ich wollte auch noch fragen, ob es eine Ermäßigung gibt.",
     "example_fa": "می‌خواستم این را هم بپرسم که آیا تخفیفی هست.",
     "example_en": "I also wanted to ask whether there is a discount.",
@@ -34700,12 +34833,17 @@
       "بپرسم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_wollte_auch_noch_fragen",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "منم میخواستم بپرسم..."
+    }
   },
   {
     "id": 876,
     "phrase_de": "Ja, also, das ist so:...",
-    "phrase_fa": "بله، خوب، اینطور است: ...",
+    "phrase_fa": "بله، خب، ماجرا این است: ...",
     "phrase_en": "Yes, well, it's like this:...",
     "section_id": 98,
     "section_title_de": "auf Fragen antworten",
@@ -34715,7 +34853,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "general",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Ja, also, das ist so: Wir öffnen erst um neun.",
     "example_fa": "بله، خب، ماجرا این است: ما تازه ساعت نه باز می‌کنیم.",
     "example_en": "Yes, well, it's like this: we don't open until nine.",
@@ -34734,13 +34872,18 @@
       "اینطور"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ja_also_das_ist_so",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "بله، خوب، اینطور است: ..."
+    }
   },
   {
     "id": 877,
     "phrase_de": "Dazu kann ich Ihnen sagen:...",
-    "phrase_fa": "من می توانم به شما بگویم: ...",
-    "phrase_en": "On this I can tell you:...",
+    "phrase_fa": "در این باره می‌توانم به شما بگویم: ...",
+    "phrase_en": "I can tell you this about it: ...",
     "section_id": 98,
     "section_title_de": "auf Fragen antworten",
     "section_title_fa": "پاسخ به سوالات",
@@ -34749,7 +34892,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "general",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Dazu kann ich Ihnen sagen: Die Lieferung kommt morgen.",
     "example_fa": "در این باره می‌توانم بگویم: تحویل فردا می‌رسد.",
     "example_en": "On this I can tell you: the delivery arrives tomorrow.",
@@ -34768,12 +34911,18 @@
       "بگویم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_dazu_kann_ich_ihnen_sagen",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "من می توانم به شما بگویم: ...",
+      "phrase_en": "On this I can tell you:..."
+    }
   },
   {
     "id": 878,
-    "phrase_de": "Normalerweise machen wir das so.....",
-    "phrase_fa": "معمولا ما این کار را به این صورت انجام می دهیم ...",
+    "phrase_de": "Normalerweise machen wir das so: ...",
+    "phrase_fa": "معمولاً این کار را این‌طور انجام می‌دهیم: ...",
     "phrase_en": "Normally we do it like this:...",
     "section_id": 98,
     "section_title_de": "auf Fragen antworten",
@@ -34783,7 +34932,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "general",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Normalerweise machen wir das so: Sie bekommen zuerst eine Bestätigung.",
     "example_fa": "معمولاً این‌طور انجام می‌دهیم: ابتدا یک تأییدیه دریافت می‌کنید.",
     "example_en": "Normally we do it like this: you first receive a confirmation.",
@@ -34805,12 +34954,18 @@
       "دهیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_normalerweise_machen_wir_das_so",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Normalerweise machen wir das so.....",
+      "phrase_fa": "معمولا ما این کار را به این صورت انجام می دهیم ..."
+    }
   },
   {
     "id": 879,
     "phrase_de": "Gut, vielen Dank für die Auskunft.",
-    "phrase_fa": "خوب، خیلی ممنون بابت اطلاعات",
+    "phrase_fa": "خوب، از اطلاعاتتان بسیار سپاسگزارم.",
     "phrase_en": "Good, thank you very much for the information.",
     "section_id": 99,
     "section_title_de": "das Gespräch beenden und sich verabschieden",
@@ -34820,7 +34975,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "telefon",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Gut, vielen Dank für die Auskunft.",
     "example_fa": "خوب، بابت اطلاعات بسیار ممنونم.",
     "example_en": "Good, thank you very much for the information.",
@@ -34843,12 +34998,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       880
-    ]
+    ],
+    "karte": "ausdruck_gut_vielen_dank_fuer_die_auskunft",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "خوب، خیلی ممنون بابت اطلاعات"
+    }
   },
   {
     "id": 880,
     "phrase_de": "Das hat mir sehr geholfen, vielen Dank.",
-    "phrase_fa": "این خیلی به من کمک کرد، خیلی ممنون.",
+    "phrase_fa": "خیلی کمکم کرد، بسیار سپاسگزارم.",
     "phrase_en": "That helped me a lot, thank you very much.",
     "section_id": 99,
     "section_title_de": "das Gespräch beenden und sich verabschieden",
@@ -34858,7 +35018,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "telefon",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Das hat mir sehr geholfen, vielen Dank.",
     "example_fa": "این خیلی به من کمک کرد، بسیار سپاسگزارم.",
     "example_en": "That helped me a lot, thank you very much.",
@@ -34879,12 +35039,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       879
-    ]
+    ],
+    "karte": "ausdruck_hat_mir_sehr_geholfen_vielen_dank",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "این خیلی به من کمک کرد، خیلی ممنون."
+    }
   },
   {
     "id": 881,
     "phrase_de": "Ich melde mich dann noch mal. Auf Wiederhören!",
-    "phrase_fa": "بعدش دوباره تماس میگیرم خداحافظ!",
+    "phrase_fa": "پس دوباره تماس می‌گیرم. خداحافظ!",
     "phrase_en": "I'll get back to you then. Goodbye!",
     "section_id": 99,
     "section_title_de": "das Gespräch beenden und sich verabschieden",
@@ -34894,7 +35059,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "telefon",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich melde mich dann noch mal. Auf Wiederhören!",
     "example_fa": "پس دوباره تماس می‌گیرم. خداحافظ!",
     "example_en": "I'll get back to you then. Goodbye!",
@@ -34916,12 +35081,17 @@
       "خداحافظ"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_melde_mich_dann_noch_mal_auf_wiederhoeren",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "بعدش دوباره تماس میگیرم خداحافظ!"
+    }
   },
   {
     "id": 882,
     "phrase_de": "Danke für deine/Ihre E-Mail.",
-    "phrase_fa": "ممنون برای ایمیلت.",
+    "phrase_fa": "از ایمیلت / ایمیلتان ممنونم.",
     "phrase_en": "Thank you for your email.",
     "section_id": 101,
     "section_title_de": "eine E-Mail einleiten/beenden — einleiten",
@@ -34931,7 +35101,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Danke für deine E-Mail, ich habe mich sehr gefreut.",
     "example_fa": "ممنون بابت ایمیلت، خیلی خوشحال شدم.",
     "example_en": "Thank you for your email; I was very pleased.",
@@ -34952,12 +35122,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       884
-    ]
+    ],
+    "karte": "ausdruck_danke_fuer_deine_ihre_e_mail",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "ممنون برای ایمیلت."
+    }
   },
   {
     "id": 883,
-    "phrase_de": "Schön, von dir/Ihnen zu hören",
-    "phrase_fa": "خوشحالم که از شما خبربی می شنوم",
+    "phrase_de": "Schön, von dir/Ihnen zu hören!",
+    "phrase_fa": "چه خوب که خبری از تو / شما رسید!",
     "phrase_en": "Nice to hear from you.",
     "section_id": 101,
     "section_title_de": "eine E-Mail einleiten/beenden — einleiten",
@@ -34967,7 +35142,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "zu + Infinitiv",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Schön, von dir zu hören! Wie geht es dir?",
     "example_fa": "چه خوب که ازت خبری شد! حالت چطور است؟",
     "example_en": "Nice to hear from you! How are you?",
@@ -34987,12 +35162,18 @@
       "شنوم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_schoen_von_dir_ihnen_zu_hoeren",
+    "alter_text": {
+      "structure_after": "zu + Infinitiv",
+      "phrase_de": "Schön, von dir/Ihnen zu hören",
+      "phrase_fa": "خوشحالم که از شما خبربی می شنوم"
+    }
   },
   {
     "id": 884,
     "phrase_de": "Ich habe mich sehr über deine/Ihre E-Mail gefreut.",
-    "phrase_fa": "از دریافت ایمیل شما بسیار خوشحال شدم.",
+    "phrase_fa": "از ایمیلت / ایمیلتان خیلی خوشحال شدم.",
     "phrase_en": "I was very pleased about your email.",
     "section_id": 101,
     "section_title_de": "eine E-Mail einleiten/beenden — einleiten",
@@ -35002,7 +35183,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich habe mich sehr über deine E-Mail gefreut.",
     "example_fa": "از ایمیلت خیلی خوشحال شدم.",
     "example_en": "I was very pleased about your email.",
@@ -35025,13 +35206,18 @@
     "formality_pair_id": null,
     "synonym_ids": [
       882
-    ]
+    ],
+    "karte": "ausdruck_ich_habe_mich_sehr_ueber_deine_ihre_e_mail_gefreut",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "از دریافت ایمیل شما بسیار خوشحال شدم."
+    }
   },
   {
     "id": 885,
     "phrase_de": "Ich freue mich auf eine Nachricht von dir/Ihnen.",
-    "phrase_fa": "من مشتاقانه منتظر شنیدن شما هستم.",
-    "phrase_en": "I look forward to a message from you.",
+    "phrase_fa": "مشتاقانه منتظر خبری از تو / شما هستم.",
+    "phrase_en": "I look forward to hearing from you.",
     "section_id": 102,
     "section_title_de": "beenden",
     "section_title_fa": "تمام کردن",
@@ -35040,7 +35226,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich freue mich auf eine Nachricht von dir.",
     "example_fa": "منتظر پیامی از تو هستم.",
     "example_en": "I look forward to a message from you.",
@@ -35060,12 +35246,18 @@
       "شنیدن"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_freue_mich_auf_eine_nachricht_von_dir_ihnen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "من مشتاقانه منتظر شنیدن شما هستم.",
+      "phrase_en": "I look forward to a message from you."
+    }
   },
   {
     "id": 886,
     "phrase_de": "Mach's gut und bis bald!",
-    "phrase_fa": "مراقب باش و به زودی می بینمت!",
+    "phrase_fa": "خوش باشی، به امید دیدار!",
     "phrase_en": "Take care and see you soon!",
     "section_id": 102,
     "section_title_de": "beenden",
@@ -35075,7 +35267,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Mach's gut und bis bald!",
     "example_fa": "مواظب خودت باش و به‌زودی می‌بینمت!",
     "example_en": "Take care and see you soon!",
@@ -35096,12 +35288,17 @@
       "بینمت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mach_s_gut_und_bis_bald",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "مراقب باش و به زودی می بینمت!"
+    }
   },
   {
     "id": 887,
     "phrase_de": "Mach dir noch eine schöne Woche und alles Gute.",
-    "phrase_fa": "هفته خوبی داشته باشید و بهترین ها را داشته باشید.",
+    "phrase_fa": "هفته‌ی خوبی داشته باشی، بهترین‌ها را برایت آرزو می‌کنم.",
     "phrase_en": "Have a nice week and all the best.",
     "section_id": 102,
     "section_title_de": "beenden",
@@ -35111,7 +35308,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "general",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Mach dir noch eine schöne Woche und alles Gute.",
     "example_fa": "هفته خوبی داشته باشی و همه چیز برایت خوب پیش برود.",
     "example_en": "Have a nice week and all the best.",
@@ -35133,12 +35330,17 @@
       "بهترین"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mach_dir_noch_eine_schoene_woche_und_alles_gute",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "هفته خوبی داشته باشید و بهترین ها را داشته باشید."
+    }
   },
   {
     "id": 888,
     "phrase_de": "Herzlichen Glückwunsch!",
-    "phrase_fa": "تبریک می گویم!",
+    "phrase_fa": "صمیمانه تبریک می‌گویم!",
     "phrase_en": "Congratulations!",
     "section_id": 103,
     "section_title_de": "gute Wünsche aussprechen / gratuliren",
@@ -35148,7 +35350,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "email",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Herzlichen Glückwunsch zur bestandenen Prüfung!",
     "example_fa": "تبریک صمیمانه بابت قبولی در امتحان!",
     "example_en": "Congratulations on passing the exam!",
@@ -35167,12 +35369,17 @@
       "گویم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_herzlichen_glueckwunsch",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "تبریک می گویم!"
+    }
   },
   {
     "id": 889,
     "phrase_de": "Ich wünsche... viel Glück!",
-    "phrase_fa": "آرزو می کنم ... موفق باشید!",
+    "phrase_fa": "برای ... آرزوی موفقیت می‌کنم!",
     "phrase_en": "I wish... good luck!",
     "section_id": 103,
     "section_title_de": "gute Wünsche aussprechen / gratuliren",
@@ -35182,7 +35389,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "email",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Pronomen oder Nomen im Dativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ich wünsche dir viel Glück beim Neustart!",
     "example_fa": "برای شروع دوباره برایت آرزوی موفقیت می‌کنم!",
     "example_en": "I wish you good luck with the new start!",
@@ -35202,12 +35409,17 @@
       "باشید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_wuensche_viel_glueck",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "آرزو می کنم ... موفق باشید!"
+    }
   },
   {
     "id": 890,
     "phrase_de": "Ich schicke euch die herzlichsten Glückwünsche!",
-    "phrase_fa": "من صمیمانه ترین تبریکات را به شما می فرستم!",
+    "phrase_fa": "صمیمانه‌ترین تبریک‌هایم را برایتان می‌فرستم!",
     "phrase_en": "I send you the warmest congratulations!",
     "section_id": 103,
     "section_title_de": "gute Wünsche aussprechen / gratuliren",
@@ -35217,7 +35429,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "email",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich schicke euch die herzlichsten Glückwünsche zur Hochzeit!",
     "example_fa": "صمیمانه‌ترین تبریک‌ها را برای عروسی برایتان می‌فرستم!",
     "example_en": "I send you the warmest congratulations on your wedding!",
@@ -35238,7 +35450,12 @@
       "فرستم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_schicke_euch_die_herzlichsten_glueckwuensche",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "من صمیمانه ترین تبریکات را به شما می فرستم!"
+    }
   },
   {
     "id": 891,
@@ -35271,12 +35488,13 @@
       "خوشحالم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_freut_mich_dass"
   },
   {
     "id": 892,
     "phrase_de": "Ich freue mich sehr/riesig für euch.",
-    "phrase_fa": "من برای شما بسیار/خیلی خوشحالم.",
+    "phrase_fa": "من خیلی / بی‌اندازه برایتان خوشحالم.",
     "phrase_en": "I'm very/incredibly happy for you.",
     "section_id": 103,
     "section_title_de": "gute Wünsche aussprechen / gratuliren",
@@ -35286,7 +35504,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "email",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich freue mich riesig für euch.",
     "example_fa": "از ته دل برایتان خوشحالم.",
     "example_en": "I'm incredibly happy for you.",
@@ -35304,12 +35522,17 @@
       "خوشحالم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_freue_mich_sehr_riesig_fuer_euch",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "من برای شما بسیار/خیلی خوشحالم."
+    }
   },
   {
     "id": 893,
     "phrase_de": "Alles Gute!",
-    "phrase_fa": "همه چیز خوب است!(برای تبریک و خدافظی و... گویند)",
+    "phrase_fa": "بهترین‌ها را برایت آرزو می‌کنم!",
     "phrase_en": "All the best!",
     "section_id": 103,
     "section_title_de": "gute Wünsche aussprechen / gratuliren",
@@ -35319,7 +35542,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "email",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Alles Gute zum Geburtstag!",
     "example_fa": "تولدت مبارک، بهترین‌ها برایت!",
     "example_en": "All the best for your birthday!",
@@ -35341,12 +35564,17 @@
       "خدافظی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_alles_gute",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "همه چیز خوب است!(برای تبریک و خدافظی و... گویند)"
+    }
   },
   {
     "id": 894,
     "phrase_de": "Ich sende euch die allerbesten Wünsche!",
-    "phrase_fa": "بهترین آرزوها را برای شما می فرستم!",
+    "phrase_fa": "بهترین آرزوهایم را برایتان می‌فرستم!",
     "phrase_en": "I send you the very best wishes!",
     "section_id": 103,
     "section_title_de": "gute Wünsche aussprechen / gratuliren",
@@ -35356,7 +35584,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "email",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich sende euch die allerbesten Wünsche zum neuen Jahr!",
     "example_fa": "بهترین آرزوها را برای سال نو برایتان می‌فرستم!",
     "example_en": "I send you the very best wishes for the new year!",
@@ -35376,12 +35604,17 @@
       "فرستم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_sende_euch_die_allerbesten_wuensche",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "بهترین آرزوها را برای شما می فرستم!"
+    }
   },
   {
     "id": 895,
     "phrase_de": "Ich möchte euch zu... gratulieren.",
-    "phrase_fa": "من می خواهم به شما تبریک بگویم ...",
+    "phrase_fa": "می‌خواهم ... را به شما تبریک بگویم.",
     "phrase_en": "I would like to congratulate you on...",
     "section_id": 103,
     "section_title_de": "gute Wünsche aussprechen / gratuliren",
@@ -35391,7 +35624,7 @@
     "register": "colloquial",
     "cefr_level": "A2",
     "topic": "email",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Dativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ich möchte euch zur Geburt eurer Tochter gratulieren.",
     "example_fa": "می‌خواهم تولد دخترتان را تبریک بگویم.",
     "example_en": "I would like to congratulate you on the birth of your daughter.",
@@ -35410,12 +35643,17 @@
       "بگویم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_moechte_euch_zu_gratulieren",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "من می خواهم به شما تبریک بگویم ..."
+    }
   },
   {
     "id": 896,
     "phrase_de": "Das ist eine tolle Nachricht!",
-    "phrase_fa": "این خبر خوبی است!",
+    "phrase_fa": "چه خبر فوق‌العاده‌ای!",
     "phrase_en": "That's great news!",
     "section_id": 103,
     "section_title_de": "gute Wünsche aussprechen / gratuliren",
@@ -35425,7 +35663,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "email",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Das ist eine tolle Nachricht! Ich gratuliere!",
     "example_fa": "این خبر فوق‌العاده‌ای است! تبریک می‌گویم!",
     "example_en": "That's great news! Congratulations!",
@@ -35444,7 +35682,12 @@
       "خوبی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ist_eine_tolle_nachricht",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "این خبر خوبی است!"
+    }
   },
   {
     "id": 897,
@@ -35477,13 +35720,14 @@
       "خوشحالم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_bin_sehr_froh_dass"
   },
   {
     "id": 898,
-    "phrase_de": "Schlagartig wurde ihm/ihr klar/bewusst,...",
-    "phrase_fa": "او ناگهان متوجه شد ...",
-    "phrase_en": "It suddenly became clear/apparent to him/her...",
+    "phrase_de": "Schlagartig wurde ihm/ihr klar/bewusst, dass ...",
+    "phrase_fa": "ناگهان برایش روشن شد / فهمید که ...",
+    "phrase_en": "It suddenly became clear to him/her that ... / He/She suddenly became aware that ...",
     "section_id": 104,
     "section_title_de": "Spannung aufbauen",
     "section_title_fa": "هیجان ایجاد کردن",
@@ -35492,7 +35736,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Schlagartig wurde ihm klar, dass er nicht allein im Haus war.",
     "example_fa": "ناگهان برایش روشن شد که در خانه تنها نیست.",
     "example_en": "It suddenly became clear to him that he was not alone in the house.",
@@ -35511,12 +35755,19 @@
       "متوجه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_schlagartig_wurde_ihm_ihr_klar_bewusst_dass",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Schlagartig wurde ihm/ihr klar/bewusst,...",
+      "phrase_fa": "او ناگهان متوجه شد ...",
+      "phrase_en": "It suddenly became clear/apparent to him/her..."
+    }
   },
   {
     "id": 899,
-    "phrase_de": "Ihm/lhr schlug das Herz bis zum Hals.",
-    "phrase_fa": "قلبش تند می زد",
+    "phrase_de": "Ihm/Ihr schlug das Herz bis zum Hals.",
+    "phrase_fa": "قلبش داشت از سینه‌اش بیرون می‌زد.",
     "phrase_en": "His/Her heart was pounding in his/her throat.",
     "section_id": 104,
     "section_title_de": "Spannung aufbauen",
@@ -35526,7 +35777,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "vortrag",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ihr schlug das Herz bis zum Hals, als die Tür aufging.",
     "example_fa": "وقتی در باز شد، قلبش به‌شدت می‌تپید.",
     "example_en": "Her heart was pounding in her throat when the door opened.",
@@ -35546,12 +35797,18 @@
       "زد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ihm_ihr_schlug_das_herz_bis_zum_hals",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "Ihm/lhr schlug das Herz bis zum Hals.",
+      "phrase_fa": "قلبش تند می زد"
+    }
   },
   {
     "id": 900,
     "phrase_de": "Was war hier los?",
-    "phrase_fa": "اینجا چه خبر بوده؟",
+    "phrase_fa": "اینجا چه خبر بود؟",
     "phrase_en": "What was going on here?",
     "section_id": 104,
     "section_title_de": "Spannung aufbauen",
@@ -35561,7 +35818,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "vortrag",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Was war hier los? Alle Fenster standen offen.",
     "example_fa": "اینجا چه خبر بود؟ همه پنجره‌ها باز بودند.",
     "example_en": "What was going on here? All the windows were open.",
@@ -35581,7 +35838,12 @@
       "بوده"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_was_war_hier_los",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "اینجا چه خبر بوده؟"
+    }
   },
   {
     "id": 901,
@@ -35596,7 +35858,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "vortrag",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Was war das? Ein Geräusch kam aus dem Keller.",
     "example_fa": "آن چه بود؟ صدایی از زیرزمین می‌آمد.",
     "example_en": "What was that? A sound came from the cellar.",
@@ -35612,13 +35874,17 @@
     "usage_position": "eigenstaendig",
     "keywords": [],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_was_war_das",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)"
+    }
   },
   {
     "id": 902,
     "phrase_de": "Eigentlich wollte... gerade...., als aus heiterem Himmel...",
-    "phrase_fa": "من در واقع ... فقط ... زمانی بودم که کاملاً ...",
-    "phrase_en": "... was actually just about to..., when out of the blue...",
+    "phrase_fa": "راستش ... تازه می‌خواست ... که یکهو بی‌خبر ...",
+    "phrase_en": "... was actually just about to ... when, out of the blue, ...",
     "section_id": 104,
     "section_title_de": "Spannung aufbauen",
     "section_title_fa": "هیجان ایجاد کردن",
@@ -35627,7 +35893,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "vortrag",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Subjekt, dann Infinitiv; nach als aus heiterem Himmel: Rest des Nebensatzes (Verb am Ende)",
     "example_de": "Eigentlich wollte sie gerade gehen, als aus heiterem Himmel das Telefon klingelte.",
     "example_fa": "درست می‌خواست برود که ناگهان تلفن زنگ زد.",
     "example_en": "She was actually just about to leave, when out of the blue the phone rang.",
@@ -35648,12 +35914,18 @@
       "بودم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_eigentlich_wollte_gerade_als_aus_heiterem_himmel",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "من در واقع ... فقط ... زمانی بودم که کاملاً ...",
+      "phrase_en": "... was actually just about to..., when out of the blue..."
+    }
   },
   {
     "id": 903,
     "phrase_de": "Was sollte er/sie jetzt nur machen?",
-    "phrase_fa": "الان باید چیکار کنه؟",
+    "phrase_fa": "حالا باید چه‌کار می‌کرد؟",
     "phrase_en": "What was he/she supposed to do now?",
     "section_id": 104,
     "section_title_de": "Spannung aufbauen",
@@ -35663,7 +35935,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "vortrag",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Was sollte er jetzt nur machen? Der letzte Zug war weg.",
     "example_fa": "حالا باید چه می‌کرد؟ آخرین قطار رفته بود.",
     "example_en": "What was he supposed to do now? The last train was gone.",
@@ -35683,12 +35955,17 @@
       "کنه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_was_sollte_er_sie_jetzt_nur_machen",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "الان باید چیکار کنه؟"
+    }
   },
   {
     "id": 904,
     "phrase_de": "Ihm/Ihr blieb vor Schreck der Atem weg.",
-    "phrase_fa": "او با شوک نفسش را بند آورد.",
+    "phrase_fa": "از ترس نفسش بند آمد.",
     "phrase_en": "The shock took his/her breath away.",
     "section_id": 104,
     "section_title_de": "Spannung aufbauen",
@@ -35698,7 +35975,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "vortrag",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ihr blieb vor Schreck der Atem weg, als sie die Nachricht las.",
     "example_fa": "وقتی خبر را خواند، از ترس نفسش بند آمد.",
     "example_en": "The shock took her breath away when she read the news.",
@@ -35721,12 +35998,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       907
-    ]
+    ],
+    "karte": "ausdruck_ihm_ihr_blieb_vor_schreck_der_atem_weg",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "او با شوک نفسش را بند آورد."
+    }
   },
   {
     "id": 905,
     "phrase_de": "Wie aus dem Nichts stand plötzlich...",
-    "phrase_fa": "ناگهان از ناکجاآباد...",
+    "phrase_fa": "انگار از غیب، ناگهان ... آنجا ایستاده بود.",
     "phrase_en": "As if out of nowhere, ... suddenly stood there...",
     "section_id": 104,
     "section_title_de": "Spannung aufbauen",
@@ -35736,7 +36018,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "vortrag",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Wie aus dem Nichts stand plötzlich ein Fremder vor der Tür.",
     "example_fa": "انگار از ناکجا، ناگهان غریبه‌ای جلوی در ایستاده بود.",
     "example_en": "As if out of nowhere, a stranger suddenly stood at the door.",
@@ -35755,12 +36037,17 @@
       "ناکجاآباد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wie_aus_dem_nichts_stand_ploetzlich",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "ناگهان از ناکجاآباد..."
+    }
   },
   {
     "id": 906,
     "phrase_de": "Warum war es auf einmal so ...?",
-    "phrase_fa": "چرا یکدفعه اینطور شد...؟",
+    "phrase_fa": "چرا یکدفعه این‌قدر ... شد؟",
     "phrase_en": "Why was it suddenly so ...?",
     "section_id": 104,
     "section_title_de": "Spannung aufbauen",
@@ -35770,7 +36057,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "vortrag",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "Adjektiv ohne Endung",
     "example_de": "Warum war es auf einmal so still?",
     "example_fa": "چرا ناگهان این‌قدر ساکت شده بود؟",
     "example_en": "Why was it suddenly so quiet?",
@@ -35790,12 +36077,17 @@
       "اینطور"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_warum_war_es_auf_einmal_so",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "چرا یکدفعه اینطور شد...؟"
+    }
   },
   {
     "id": 907,
     "phrase_de": "Ohne Vorwarnung war... da/stand... vor ihm/ihr.",
-    "phrase_fa": "بدون اخطار... اونجا/ایستاده بود... روبرویش.",
+    "phrase_fa": "بی‌هیچ هشداری ... آنجا بود / جلویش ایستاده بود.",
     "phrase_en": "Without warning, ... was there / stood before him/her.",
     "section_id": 104,
     "section_title_de": "Spannung aufbauen",
@@ -35805,7 +36097,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "vortrag",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Nominativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ohne Vorwarnung stand der Hund plötzlich vor ihm.",
     "example_fa": "بدون هشدار، سگ ناگهان جلوی او ایستاده بود.",
     "example_en": "Without warning, the dog suddenly stood before him.",
@@ -35829,12 +36121,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       904
-    ]
+    ],
+    "karte": "ausdruck_ohne_vorwarnung_war_da_stand_vor_ihm_ihr",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "بدون اخطار... اونجا/ایستاده بود... روبرویش."
+    }
   },
   {
     "id": 908,
     "phrase_de": "Damit hatte er/sie nicht im Traum gerechnet:...",
-    "phrase_fa": "او در خوابش هم نمیدید:...",
+    "phrase_fa": "حتی خوابش را هم نمی‌دید: ...",
     "phrase_en": "He/She hadn't reckoned with that in his/her wildest dreams:...",
     "section_id": 104,
     "section_title_de": "Spannung aufbauen",
@@ -35844,7 +36141,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "vortrag",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Damit hatte sie nicht im Traum gerechnet: Alle waren gekommen.",
     "example_fa": "حتی در خواب هم انتظارش را نداشت: همه آمده بودند.",
     "example_en": "She hadn't reckoned with that in her wildest dreams: everyone had come.",
@@ -35863,6 +36160,11 @@
       "نمیدید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_damit_hatte_er_sie_nicht_im_traum_gerechnet",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "او در خوابش هم نمیدید:..."
+    }
   }
 ]
