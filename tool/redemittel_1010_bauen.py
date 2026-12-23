@@ -130,7 +130,8 @@ def main():
             deck[i]['karte'] = k
         # Fehler im Deck korrigieren (Lukas 2026-12-23), alter Text bleibt in
         # alter_text — nichts geht verloren.
-        ohne = lambda t: re.sub(r'\s+', '', punkte(t))
+        # Leerzeichen nur um ... / : sind egal; «nochgerne», «Ordnung,dass» sind Fehler.
+        ohne = lambda t: re.sub(r'\s*(\.{3}|/|:)\s*', r'\1', ' '.join(punkte(t).split()))
         neu = {i: dict(f) for i, f in zahl(T['deck_neu']).items() if von <= i <= bis}
         for i, k in karte.items():
             c, f = lies(pfad(k)), neu.setdefault(i, {})

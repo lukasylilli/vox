@@ -11704,9 +11704,9 @@
   },
   {
     "id": 300,
-    "phrase_de": "Am besten wäre es....",
+    "phrase_de": "Am besten wäre es, ...",
     "phrase_fa": "بهترین کار این است که...",
-    "phrase_en": "It would be best...",
+    "phrase_en": "It would be best to / if ...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
     "section_title_fa": "دادن توصیه/نکات",
@@ -11715,7 +11715,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "wenn + Nebensatz (Verb am Ende) oder Infinitiv mit zu",
     "example_de": "Am besten wäre es, wenn du dich früh anmeldest.",
     "example_fa": "بهترین کار این است که زود ثبت‌نام کنی.",
     "example_en": "It would be best if you register early.",
@@ -11734,12 +11734,18 @@
       "کار"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_am_besten_waere_es",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Am besten wäre es....",
+      "phrase_en": "It would be best..."
+    }
   },
   {
     "id": 301,
     "phrase_de": "An deiner Stelle würde ich...",
-    "phrase_fa": "اگر جای تو بودم...",
+    "phrase_fa": "من اگر جای تو بودم، ...",
     "phrase_en": "If I were you, I would...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -11749,7 +11755,7 @@
     "register": "colloquial",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv am Ende",
     "example_de": "An deiner Stelle würde ich mit dem Chef reden.",
     "example_fa": "من اگر جای تو بودم با رئیس صحبت می‌کردم.",
     "example_en": "If I were you, I would talk to the boss.",
@@ -11768,13 +11774,18 @@
       "بودم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_an_deiner_stelle_wuerde_ich",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "اگر جای تو بودم..."
+    }
   },
   {
     "id": 302,
     "phrase_de": "Da sollte man am besten...",
-    "phrase_fa": "در این صورت بهتر است که...",
-    "phrase_en": "It would be best to...",
+    "phrase_fa": "در این صورت بهترین کار این است که آدم ...",
+    "phrase_en": "In that case it would be best to ...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
     "section_title_fa": "دادن توصیه/نکات",
@@ -11783,7 +11794,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv am Ende",
     "example_de": "Da sollte man am besten einen Fachmann fragen.",
     "example_fa": "در این مورد بهتر است از یک متخصص بپرسی.",
     "example_en": "It would be best to ask an expert about that.",
@@ -11802,12 +11813,18 @@
       "بهتر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_da_sollte_man_am_besten",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در این صورت بهتر است که...",
+      "phrase_en": "It would be best to..."
+    }
   },
   {
     "id": 303,
-    "phrase_de": "Ich kann euch/dir nur raten,....",
-    "phrase_fa": "من فقط می‌توانم به شما توصیه کنم که...",
+    "phrase_de": "Ich kann dir/euch nur raten, ...",
+    "phrase_fa": "فقط می‌توانم به تو/شما توصیه کنم که ...",
     "phrase_en": "I can only advise you to...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -11817,7 +11834,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv mit zu (am Ende)",
     "example_de": "Ich kann dir nur raten, dich gut vorzubereiten.",
     "example_fa": "من فقط می‌توانم به تو توصیه کنم که خوب آماده شوی.",
     "example_en": "I can only advise you to prepare well.",
@@ -11837,12 +11854,18 @@
       "توصیه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_kann_dir_euch_nur_raten",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Ich kann euch/dir nur raten,....",
+      "phrase_fa": "من فقط می‌توانم به شما توصیه کنم که..."
+    }
   },
   {
     "id": 304,
     "phrase_de": "Mir hat... sehr geholfen.",
-    "phrase_fa": "برای من خیلی مفید بود...",
+    "phrase_fa": "... خیلی به من کمک کرد.",
     "phrase_en": "... helped me a lot.",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -11852,7 +11875,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Nominativ in der Mitte, der Satz ist vollständig",
     "example_de": "Mir hat ein Sprachkurs sehr geholfen.",
     "example_fa": "یک دوره زبان به من خیلی کمک کرد.",
     "example_en": "A language course helped me a lot.",
@@ -11870,12 +11893,17 @@
       "مفید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mir_hat_sehr_geholfen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "برای من خیلی مفید بود..."
+    }
   },
   {
     "id": 305,
-    "phrase_de": "Versuch doch mal.....",
-    "phrase_fa": "امتحان کن...",
+    "phrase_de": "Versuch doch mal, ...",
+    "phrase_fa": "یک بار امتحان کن که ...",
     "phrase_en": "Why don't you try...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -11885,9 +11913,9 @@
     "register": "colloquial",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv mit zu oder Nomen im Akkusativ",
     "example_de": "Versuch doch mal, jeden Tag ein bisschen zu üben.",
-    "example_fa": "امتحان کن که هر روز کمی تمرین کنی.",
+    "example_fa": "یک بار امتحان کن که هر روز کمی تمرین کنی.",
     "example_en": "Why don't you try to practise a little every day.",
     "fill_blank_target": "Versuch doch mal",
     "distractors": [
@@ -11904,13 +11932,20 @@
       "کن"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_versuch_doch_mal",
+    "alter_text": {
+      "example_fa": "امتحان کن که هر روز کمی تمرین کنی.",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Versuch doch mal.....",
+      "phrase_fa": "امتحان کن..."
+    }
   },
   {
     "id": 306,
     "phrase_de": "...ist wirklich empfehlenswert.",
-    "phrase_fa": "... واقعاً توصیه می‌شود.",
-    "phrase_en": "... is really recommendable.",
+    "phrase_fa": "... را واقعاً توصیه می‌کنم.",
+    "phrase_en": "... is really worth recommending.",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
     "section_title_fa": "دادن توصیه/نکات",
@@ -11919,7 +11954,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Dieses Buch ist wirklich empfehlenswert.",
     "example_fa": "این کتاب واقعاً قابل‌توصیه است.",
     "example_en": "This book is really recommendable.",
@@ -11937,12 +11972,18 @@
       "توصیه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ist_wirklich_empfehlenswert",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "... واقعاً توصیه می‌شود.",
+      "phrase_en": "... is really recommendable."
+    }
   },
   {
     "id": 307,
     "phrase_de": "Dabei sollte man beachten, dass...",
-    "phrase_fa": "باید توجه کرد که...",
+    "phrase_fa": "در این کار باید توجه داشت که ...",
     "phrase_en": "In doing so, one should note that...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -11970,7 +12011,11 @@
       "توجه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_dabei_sollte_man_beachten_dass",
+    "alter_text": {
+      "phrase_fa": "باید توجه کرد که..."
+    }
   },
   {
     "id": 308,
@@ -12003,12 +12048,13 @@
       "بهتر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_besser_wenn"
   },
   {
     "id": 309,
     "phrase_de": "Es ist höchste Zeit, dass...",
-    "phrase_fa": "فوری و مهم است که...",
+    "phrase_fa": "دیگر وقتش رسیده که ...",
     "phrase_en": "It's high time that...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12037,12 +12083,16 @@
       "مهم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_hoechste_zeit_dass",
+    "alter_text": {
+      "phrase_fa": "فوری و مهم است که..."
+    }
   },
   {
     "id": 310,
     "phrase_de": "Es ist einen Versuch wert,...",
-    "phrase_fa": "ارزش امتحان کردن را دارد که...",
+    "phrase_fa": "به امتحانش می‌ارزد که ...",
     "phrase_en": "It's worth a try to...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12052,7 +12102,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv mit zu (am Ende)",
     "example_de": "Es ist einen Versuch wert, es einmal anders zu machen.",
     "example_fa": "ارزش امتحان کردن دارد که یک بار طور دیگری انجامش دهی.",
     "example_en": "It's worth a try to do it differently for once.",
@@ -12071,12 +12121,17 @@
       "امتحان"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_einen_versuch_wert",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "ارزش امتحان کردن را دارد که..."
+    }
   },
   {
     "id": 311,
     "phrase_de": "Um das zu erreichen, solltest du...",
-    "phrase_fa": "برای دستیابی به این، باید...",
+    "phrase_fa": "برای رسیدن به این هدف باید ...",
     "phrase_en": "To achieve that, you should...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12086,7 +12141,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv am Ende",
     "example_de": "Um das zu erreichen, solltest du regelmäßig üben.",
     "example_fa": "برای رسیدن به این، باید مرتب تمرین کنی.",
     "example_en": "To achieve that, you should practise regularly.",
@@ -12104,12 +12159,17 @@
       "دستیابی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_um_das_zu_erreichen_solltest_du",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "برای دستیابی به این، باید..."
+    }
   },
   {
     "id": 312,
     "phrase_de": "Probier doch mal...",
-    "phrase_fa": "امتحان کن...",
+    "phrase_fa": "یک بار ... را امتحان کن.",
     "phrase_en": "Why don't you try...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12119,7 +12179,7 @@
     "register": "colloquial",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ",
     "example_de": "Probier doch mal einen anderen Weg.",
     "example_fa": "یک راه دیگر را امتحان کن.",
     "example_en": "Why don't you try a different way.",
@@ -12138,12 +12198,17 @@
       "کن"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_probier_doch_mal",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "امتحان کن..."
+    }
   },
   {
     "id": 313,
     "phrase_de": "Wie wäre es, wenn du...?",
-    "phrase_fa": "چطور است اگر تو...؟",
+    "phrase_fa": "چطور است که تو ...؟",
     "phrase_en": "How about if you...?",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12153,7 +12218,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "wenn du mal + Nebensatz (Verb am Ende)",
     "example_de": "Wie wäre es, wenn du einen Kurs machst?",
     "example_fa": "نظرت چیست که یک دوره بگذرانی؟",
     "example_en": "How about if you took a course?",
@@ -12171,13 +12236,18 @@
       "چطور"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wie_waere_es_wenn_du_mal",
+    "alter_text": {
+      "phrase_fa": "چطور است اگر تو...؟",
+      "structure_after": "direkte Frage (eigenständig)"
+    }
   },
   {
     "id": 314,
-    "phrase_de": "Wenn ich du wäre...",
-    "phrase_fa": "اگر من جای تو بودم...",
-    "phrase_en": "If I were you...",
+    "phrase_de": "Wenn ich du wäre, ...",
+    "phrase_fa": "اگر جای تو بودم، ...",
+    "phrase_en": "If I were you, ...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
     "section_title_fa": "دادن توصیه/نکات",
@@ -12186,7 +12256,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "wenn + Nebensatz (Verb am Ende)",
+    "structure_after": "nach dem Komma: würde ich, dann Infinitiv am Ende",
     "example_de": "Wenn ich du wäre, würde ich mich sofort bewerben.",
     "example_fa": "اگر جای تو بودم، فوراً درخواست می‌دادم.",
     "example_en": "If I were you, I would apply right away.",
@@ -12205,7 +12275,14 @@
       "بودم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wenn_ich_du_waere",
+    "alter_text": {
+      "structure_after": "wenn + Nebensatz (Verb am Ende)",
+      "phrase_de": "Wenn ich du wäre...",
+      "phrase_fa": "اگر من جای تو بودم...",
+      "phrase_en": "If I were you..."
+    }
   },
   {
     "id": 315,
@@ -12220,7 +12297,7 @@
     "register": "colloquial",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv am Ende",
     "example_de": "Auf keinen Fall solltest du die Frist verpassen.",
     "example_fa": "به هیچ وجه نباید مهلت را از دست بدهی.",
     "example_en": "You should by no means miss the deadline.",
@@ -12240,12 +12317,16 @@
       "نباید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_auf_keinen_fall_solltest_du",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 316,
     "phrase_de": "Ich rate dir,.../Ich würde dir raten,...",
-    "phrase_fa": "من به تو توصیه می‌کنم که...",
+    "phrase_fa": "به تو توصیه می‌کنم که ...",
     "phrase_en": "I advise you to... / I would advise you to...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12255,7 +12336,7 @@
     "register": "colloquial",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv mit zu (am Ende)",
     "example_de": "Ich würde dir raten, mehr zu schlafen.",
     "example_fa": "به تو توصیه می‌کنم که بیشتر بخوابی.",
     "example_en": "I would advise you to sleep more.",
@@ -12273,13 +12354,18 @@
       "توصیه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_rate_dir_ich_wuerde_dir_raten",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "من به تو توصیه می‌کنم که..."
+    }
   },
   {
     "id": 317,
     "phrase_de": "Meiner Meinung nach solltest/könntest du... Oft hilft...",
-    "phrase_fa": "به نظر من تو باید...",
-    "phrase_en": "In my opinion you should/could... Often it helps...",
+    "phrase_fa": "به نظر من باید / می‌توانی ... اغلب ... کمک می‌کند.",
+    "phrase_en": "In my opinion you should/could ... Often ... helps.",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
     "section_title_fa": "دادن توصیه/نکات",
@@ -12288,7 +12374,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv am Ende; nach Oft hilft: Nomen im Nominativ",
     "example_de": "Meiner Meinung nach solltest du mehr Pausen machen. Oft hilft schon ein kurzer Spaziergang.",
     "example_fa": "به نظر من باید بیشتر استراحت کنی. اغلب یک پیاده‌روی کوتاه هم کمک می‌کند.",
     "example_en": "In my opinion you should take more breaks. Often even a short walk helps.",
@@ -12306,12 +12392,18 @@
       "نظر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_meiner_meinung_nach_solltest_koenntest_du_oft_hilft",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "به نظر من تو باید...",
+      "phrase_en": "In my opinion you should/could... Often it helps..."
+    }
   },
   {
     "id": 318,
     "phrase_de": "Wenn du mich fragst, dann....",
-    "phrase_fa": "اگر از من بپرسی، پس...",
+    "phrase_fa": "اگر از من بپرسی، ...",
     "phrase_en": "If you ask me, then...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12321,7 +12413,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "wenn + Nebensatz (Verb am Ende)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Wenn du mich fragst, dann solltest du das Angebot annehmen.",
     "example_fa": "اگر از من بپرسی، باید این پیشنهاد را قبول کنی.",
     "example_en": "If you ask me, then you should accept the offer.",
@@ -12339,12 +12431,17 @@
       "بپرسی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wenn_du_mich_fragst_dann",
+    "alter_text": {
+      "structure_after": "wenn + Nebensatz (Verb am Ende)",
+      "phrase_fa": "اگر از من بپرسی، پس..."
+    }
   },
   {
     "id": 319,
-    "phrase_de": "Wir schlagen vor...",
-    "phrase_fa": "ما پیشنهاد می‌دهیم...",
+    "phrase_de": "Wir schlagen vor, ...",
+    "phrase_fa": "ما پیشنهاد می‌کنیم که ...",
     "phrase_en": "We suggest...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12354,7 +12451,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv mit zu oder dass + Nebensatz (Verb am Ende)",
     "example_de": "Wir schlagen vor, das Treffen zu verschieben.",
     "example_fa": "ما پیشنهاد می‌کنیم که جلسه به تعویق بیفتد.",
     "example_en": "We suggest postponing the meeting.",
@@ -12373,12 +12470,18 @@
       "می‌دهیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_schlagen_vor",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Wir schlagen vor...",
+      "phrase_fa": "ما پیشنهاد می‌دهیم..."
+    }
   },
   {
     "id": 320,
-    "phrase_de": "Wir haben den folgenden Rat für euch...",
-    "phrase_fa": "ما توصیه زیر را برای شما داریم...",
+    "phrase_de": "Wir haben den folgenden Rat für euch: ...",
+    "phrase_fa": "ما این توصیه را برایتان داریم: ...",
     "phrase_en": "We have the following advice for you...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12388,7 +12491,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Doppelpunkt + Hauptsatz oder Imperativ",
     "example_de": "Wir haben den folgenden Rat für euch: Plant genug Zeit ein.",
     "example_fa": "ما این توصیه را برای شما داریم: وقت کافی در نظر بگیرید.",
     "example_en": "We have the following advice for you: allow enough time.",
@@ -12408,12 +12511,18 @@
       "داریم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_haben_den_folgenden_rat_fuer_euch",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Wir haben den folgenden Rat für euch...",
+      "phrase_fa": "ما توصیه زیر را برای شما داریم..."
+    }
   },
   {
     "id": 321,
     "phrase_de": "Sinnvoll/Hilfreich/Nützlich wäre, wenn...",
-    "phrase_fa": "مفید/کارآمد/سودمند خواهد بود اگر...",
+    "phrase_fa": "معقول / کمک‌کننده / مفید بود اگر ...",
     "phrase_en": "It would be sensible/helpful/useful if...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12423,9 +12532,9 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "wenn + Nebensatz (Verb am Ende)",
-    "example_de": "Hilfreich wäre, wenn alle ihre Ideen aufschreiben.",
-    "example_fa": "مفید می‌بود اگر همه ایده‌هایشان را بنویسند.",
+    "structure_after": "wenn + Nebensatz im Konjunktiv II (Verb am Ende)",
+    "example_de": "Hilfreich wäre, wenn alle ihre Ideen aufschreiben würden.",
+    "example_fa": "کمک‌کننده بود اگر همه ایده‌هایشان را می‌نوشتند.",
     "example_en": "It would be helpful if everyone wrote down their ideas.",
     "fill_blank_target": "Hilfreich wäre, wenn",
     "distractors": [
@@ -12443,12 +12552,19 @@
       "سودمند"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_sinnvoll_hilfreich_nuetzlich_waere_wenn",
+    "alter_text": {
+      "example_de": "Hilfreich wäre, wenn alle ihre Ideen aufschreiben.",
+      "example_fa": "مفید می‌بود اگر همه ایده‌هایشان را بنویسند.",
+      "structure_after": "wenn + Nebensatz (Verb am Ende)",
+      "phrase_fa": "مفید/کارآمد/سودمند خواهد بود اگر..."
+    }
   },
   {
     "id": 322,
     "phrase_de": "Ich würde dir empfehlen, dass du...",
-    "phrase_fa": "من به تو توصیه می‌کنم که...",
+    "phrase_fa": "به تو توصیه می‌کنم که ...",
     "phrase_en": "I would recommend that you...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12458,7 +12574,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "dass du + Rest des Nebensatzes (Verb am Ende)",
     "example_de": "Ich würde dir empfehlen, dass du dich früh anmeldest.",
     "example_fa": "به تو توصیه می‌کنم که زود ثبت‌نام کنی.",
     "example_en": "I would recommend that you register early.",
@@ -12476,12 +12592,17 @@
       "توصیه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_wuerde_dir_empfehlen_dass_du",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "من به تو توصیه می‌کنم که..."
+    }
   },
   {
     "id": 323,
     "phrase_de": "Hast du schon mal über... nachgedacht?",
-    "phrase_fa": "آیا تا به حال به... فکر کرده‌ای؟",
+    "phrase_fa": "تا حالا به ... فکر کرده‌ای؟",
     "phrase_en": "Have you ever thought about...?",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12491,7 +12612,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "über + Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Hast du schon mal über einen Wohnungswechsel nachgedacht?",
     "example_fa": "تا حالا به تغییر خانه فکر کرده‌ای؟",
     "example_en": "Have you ever thought about moving to a different flat?",
@@ -12511,12 +12632,17 @@
       "کرده‌ای"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_hast_du_schon_mal_ueber_nachgedacht",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "آیا تا به حال به... فکر کرده‌ای؟"
+    }
   },
   {
     "id": 324,
     "phrase_de": "Du solltest auf alle Fälle...",
-    "phrase_fa": "به هر حال باید...",
+    "phrase_fa": "در هر صورت باید ...",
     "phrase_en": "You should in any case...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12526,7 +12652,7 @@
     "register": "colloquial",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv am Ende",
     "example_de": "Du solltest auf alle Fälle einen Regenschirm mitnehmen.",
     "example_fa": "تو حتماً باید یک چتر با خودت ببری.",
     "example_en": "You should in any case take an umbrella.",
@@ -12544,12 +12670,17 @@
       "حال"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_du_solltest_auf_alle_faelle",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "به هر حال باید..."
+    }
   },
   {
     "id": 325,
-    "phrase_de": "Es hat sich bewährt......",
-    "phrase_fa": "این اثبات شده است که...",
+    "phrase_de": "Es hat sich bewährt, ...",
+    "phrase_fa": "تجربه نشان داده که خوب است ...",
     "phrase_en": "It has proven effective...",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12559,9 +12690,9 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv mit zu (am Ende)",
     "example_de": "Es hat sich bewährt, immer einen Plan B zu haben.",
-    "example_fa": "این جا افتاده که همیشه یک نقشه دوم داشته باشی.",
+    "example_fa": "تجربه نشان داده که خوب است همیشه یک نقشه‌ی دوم داشته باشی.",
     "example_en": "It has proven effective to always have a plan B.",
     "fill_blank_target": "Es hat sich bewährt",
     "distractors": [
@@ -12577,12 +12708,19 @@
       "اثبات"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_hat_sich_bewaehrt",
+    "alter_text": {
+      "example_fa": "این جا افتاده که همیشه یک نقشه دوم داشته باشی.",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Es hat sich bewährt......",
+      "phrase_fa": "این اثبات شده است که..."
+    }
   },
   {
     "id": 326,
     "phrase_de": "Was hältst du davon, wenn...?",
-    "phrase_fa": "نظر تو چیست اگر...؟",
+    "phrase_fa": "نظرت چیست که ...؟",
     "phrase_en": "What do you think about it if...?",
     "section_id": 34,
     "section_title_de": "Ratschläge/Tipps geben",
@@ -12592,7 +12730,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "von + Nomen im Dativ, Doppelpunkt + Hauptsatz oder davon, wenn + Nebensatz (Verb am Ende)",
     "example_de": "Was hältst du davon, wenn wir gemeinsam lernen?",
     "example_fa": "نظرت چیست که با هم درس بخوانیم؟",
     "example_en": "What do you think about it if we study together?",
@@ -12611,12 +12749,17 @@
       "چیست"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_was_haeltst_du_halten_sie_von_von_folgendem_vorschlag_davon_wenn",
+    "alter_text": {
+      "phrase_fa": "نظر تو چیست اگر...؟",
+      "structure_after": "direkte Frage (eigenständig)"
+    }
   },
   {
     "id": 327,
     "phrase_de": "Mich hat total überrascht, dass...",
-    "phrase_fa": "من کاملاً تعجب کردم که...",
+    "phrase_fa": "خیلی غافلگیر شدم که ...",
     "phrase_en": "It totally surprised me that...",
     "section_id": 35,
     "section_title_de": "Erstaunen/Überraschung ausdrücken",
@@ -12645,12 +12788,16 @@
       "کردم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mich_hat_total_ueberrascht_dass",
+    "alter_text": {
+      "phrase_fa": "من کاملاً تعجب کردم که..."
+    }
   },
   {
     "id": 328,
     "phrase_de": "Erstaunlich/Besonders interessant finde ich...",
-    "phrase_fa": "شگفت‌انگیز/بسیار جالب است که...",
+    "phrase_fa": "... به نظرم شگفت‌انگیز / به‌ویژه جالب است.",
     "phrase_en": "I find it astonishing / especially interesting...",
     "section_id": 35,
     "section_title_de": "Erstaunen/Überraschung ausdrücken",
@@ -12660,7 +12807,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ oder dass/wie + Nebensatz (Verb am Ende)",
     "example_de": "Besonders interessant finde ich, wie schnell sich alles verändert.",
     "example_fa": "به‌ویژه جالب می‌دانم که همه چیز چقدر سریع تغییر می‌کند.",
     "example_en": "I find it especially interesting how quickly everything changes.",
@@ -12679,12 +12826,17 @@
       "جالب"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_erstaunlich_besonders_interessant_finde_ich",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "شگفت‌انگیز/بسیار جالب است که..."
+    }
   },
   {
     "id": 329,
     "phrase_de": "Ich finde es komisch, dass..",
-    "phrase_fa": "من فکر می‌کنم جالب است که...",
+    "phrase_fa": "به نظرم عجیب است که ...",
     "phrase_en": "I find it strange that...",
     "section_id": 35,
     "section_title_de": "Erstaunen/Überraschung ausdrücken",
@@ -12713,12 +12865,16 @@
       "جالب"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_finde_es_komisch_dass",
+    "alter_text": {
+      "phrase_fa": "من فکر می‌کنم جالب است که..."
+    }
   },
   {
     "id": 330,
-    "phrase_de": "Für mich war neu,...",
-    "phrase_fa": "برای من جدید بود که...",
+    "phrase_de": "Für mich war neu, dass ...",
+    "phrase_fa": "برای من تازگی داشت که ...",
     "phrase_en": "It was new to me that...",
     "section_id": 35,
     "section_title_de": "Erstaunen/Überraschung ausdrücken",
@@ -12728,7 +12884,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Für mich war neu, dass es diese Regel überhaupt gibt.",
     "example_fa": "برای من تازگی داشت که اصلاً چنین قانونی وجود دارد.",
     "example_en": "It was new to me that this rule even exists.",
@@ -12746,12 +12902,18 @@
       "جدید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_fuer_mich_war_neu_dass",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Für mich war neu,...",
+      "phrase_fa": "برای من جدید بود که..."
+    }
   },
   {
     "id": 331,
     "phrase_de": "Welches Gefühl hast du, wenn du an... denkst?",
-    "phrase_fa": "چه احساسی داری وقتی به... فکر می‌کنی؟",
+    "phrase_fa": "وقتی به ... فکر می‌کنی، چه احساسی داری؟",
     "phrase_en": "How do you feel when you think of...?",
     "section_id": 36,
     "section_title_de": "Situationen einschätzen",
@@ -12761,7 +12923,7 @@
     "register": "colloquial",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "an + Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Welches Gefühl hast du, wenn du an deine Kindheit denkst?",
     "example_fa": "چه احساسی داری وقتی به کودکی‌ات فکر می‌کنی؟",
     "example_en": "How do you feel when you think of your childhood?",
@@ -12782,12 +12944,17 @@
       "می‌کنی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_welches_gefuehl_hast_du_wenn_du_an_denkst",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "چه احساسی داری وقتی به... فکر می‌کنی؟"
+    }
   },
   {
     "id": 332,
     "phrase_de": "Wie geht es dir bei dem Gedanken,...?",
-    "phrase_fa": "چطور با فکر کردن به... احساس می‌کنی؟",
+    "phrase_fa": "از فکر ... چه احساسی داری؟",
     "phrase_en": "How do you feel at the thought of...?",
     "section_id": 36,
     "section_title_de": "Situationen einschätzen",
@@ -12797,7 +12964,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "an + Nomen im Akkusativ oder Infinitiv mit zu",
     "example_de": "Wie geht es dir bei dem Gedanken, umzuziehen?",
     "example_fa": "با فکر اسباب‌کشی چه حسی داری؟",
     "example_en": "How do you feel at the thought of moving?",
@@ -12818,12 +12985,17 @@
       "می‌کنی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wie_geht_es_dir_bei_dem_gedanken",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "چطور با فکر کردن به... احساس می‌کنی؟"
+    }
   },
   {
     "id": 333,
     "phrase_de": "Was sagt... zu ...?",
-    "phrase_fa": "... به ... چه می‌گوید؟",
+    "phrase_fa": "... درباره‌ی ... چه می‌گوید؟",
     "phrase_en": "What does ... say about...?",
     "section_id": 36,
     "section_title_de": "Situationen einschätzen",
@@ -12833,7 +13005,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "Nomen im Nominativ, dann zu + Nomen im Dativ",
     "example_de": "Was sagt deine Familie zu deinen Plänen?",
     "example_fa": "خانواده‌ات درباره نقشه‌هایت چه می‌گوید؟",
     "example_en": "What does your family say about your plans?",
@@ -12851,12 +13023,17 @@
       "می‌گوید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_was_sagt_zu",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "... به ... چه می‌گوید؟"
+    }
   },
   {
     "id": 334,
     "phrase_de": "Wie würde... reagieren, wenn...?",
-    "phrase_fa": "چطور... واکنش نشان خواهد داد اگر...؟",
+    "phrase_fa": "اگر ...، ... چه واکنشی نشان می‌داد؟",
     "phrase_en": "How would ... react if...?",
     "section_id": 36,
     "section_title_de": "Situationen einschätzen",
@@ -12866,9 +13043,9 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
-    "example_de": "Wie würde dein Chef reagieren, wenn du kündigst?",
-    "example_fa": "رئیست چه واکنشی نشان می‌دهد اگر استعفا بدهی؟",
+    "structure_after": "Nomen im Nominativ in der Mitte, dann wenn + Nebensatz im Konjunktiv II (Verb am Ende)",
+    "example_de": "Wie würde dein Chef reagieren, wenn du kündigen würdest?",
+    "example_fa": "اگر استعفا می‌دادی، رئیست چه واکنشی نشان می‌داد؟",
     "example_en": "How would your boss react if you resigned?",
     "fill_blank_target": "Wie würde",
     "distractors": [
@@ -12887,12 +13064,19 @@
       "داد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wie_wuerde_reagieren_wenn",
+    "alter_text": {
+      "example_de": "Wie würde dein Chef reagieren, wenn du kündigst?",
+      "example_fa": "رئیست چه واکنشی نشان می‌دهد اگر استعفا بدهی؟",
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "چطور... واکنش نشان خواهد داد اگر...؟"
+    }
   },
   {
     "id": 335,
     "phrase_de": "Ich kann gut verstehen, dass...",
-    "phrase_fa": "من می‌توانم به خوبی بفهمم که...",
+    "phrase_fa": "خوب درک می‌کنم که ...",
     "phrase_en": "I can well understand that...",
     "section_id": 37,
     "section_title_de": "Verständnis zeigen",
@@ -12922,7 +13106,11 @@
       "بفهمم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_kann_gut_verstehen_dass",
+    "alter_text": {
+      "phrase_fa": "من می‌توانم به خوبی بفهمم که..."
+    }
   },
   {
     "id": 336,
@@ -12955,7 +13143,8 @@
       "طبیعی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_ganz_natuerlich_dass"
   },
   {
     "id": 337,
@@ -12989,12 +13178,13 @@
       "درک"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_verstaendlich_dass"
   },
   {
     "id": 338,
     "phrase_de": "Es ist/Ich finde es ganz normal, dass...",
-    "phrase_fa": "کاملاً طبیعی است که...",
+    "phrase_fa": "کاملاً عادی است / به نظرم کاملاً عادی است که ...",
     "phrase_en": "It is / I find it quite normal that...",
     "section_id": 37,
     "section_title_de": "Verständnis zeigen",
@@ -13022,12 +13212,16 @@
       "طبیعی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_ich_finde_es_ganz_normal_dass",
+    "alter_text": {
+      "phrase_fa": "کاملاً طبیعی است که..."
+    }
   },
   {
     "id": 339,
-    "phrase_de": "Ich habe großes Verständnis für",
-    "phrase_fa": "من درک کامل دارم برای...",
+    "phrase_de": "Ich habe großes Verständnis für ...",
+    "phrase_fa": "من ... را کاملاً درک می‌کنم.",
     "phrase_en": "I have great understanding for...",
     "section_id": 37,
     "section_title_de": "Verständnis zeigen",
@@ -13037,7 +13231,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ",
     "example_de": "Ich habe großes Verständnis für deine Situation.",
     "example_fa": "من وضعیت تو را کاملاً درک می‌کنم.",
     "example_en": "I have great understanding for your situation.",
@@ -13056,12 +13250,18 @@
       "کامل"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_grosses_verstaendnis_fuer",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Ich habe großes Verständnis für",
+      "phrase_fa": "من درک کامل دارم برای..."
+    }
   },
   {
     "id": 340,
     "phrase_de": "Es ist leicht nachvollziehbar, dass...",
-    "phrase_fa": "کاملاً قابل درک است که...",
+    "phrase_fa": "به‌راحتی قابل درک است که ...",
     "phrase_en": "It is easy to understand that...",
     "section_id": 37,
     "section_title_de": "Verständnis zeigen",
@@ -13090,12 +13290,16 @@
       "درک"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_leicht_nachvollziehbar_dass",
+    "alter_text": {
+      "phrase_fa": "کاملاً قابل درک است که..."
+    }
   },
   {
     "id": 341,
     "phrase_de": "Es ist ja klar, dass ...",
-    "phrase_fa": "واضح است که...",
+    "phrase_fa": "خب معلوم است که ...",
     "phrase_en": "It's obvious that...",
     "section_id": 37,
     "section_title_de": "Verständnis zeigen",
@@ -13123,7 +13327,11 @@
       "واضح"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_ja_klar_dass",
+    "alter_text": {
+      "phrase_fa": "واضح است که..."
+    }
   },
   {
     "id": 342,
@@ -13138,7 +13346,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich bin mir noch nicht sicher, ob ich mitkomme.",
     "example_fa": "هنوز مطمئن نیستم که بیایم.",
     "example_en": "I'm not sure yet whether I'll come along.",
@@ -13158,12 +13366,16 @@
       "نیستم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_bin_mir_noch_nicht_sicher",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 343,
     "phrase_de": "Überleg dir das gut.",
-    "phrase_fa": "خوب فکر کن.",
+    "phrase_fa": "خوب فکرش را بکن.",
     "phrase_en": "Think it over carefully.",
     "section_id": 38,
     "section_title_de": "Unsicherheit/Sorge ausdrücken",
@@ -13173,7 +13385,7 @@
     "register": "colloquial",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Überleg dir das gut, bevor du unterschreibst.",
     "example_fa": "خوب فکرش را بکن قبل از اینکه امضا کنی.",
     "example_en": "Think it over carefully before you sign.",
@@ -13193,12 +13405,17 @@
       "کن"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ueberleg_dir_das_gut",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "خوب فکر کن."
+    }
   },
   {
     "id": 344,
     "phrase_de": "Ich habe wohl keine Wahl.",
-    "phrase_fa": "من احتمالاً انتخاب دیگری ندارم.",
+    "phrase_fa": "انگار چاره‌ای ندارم.",
     "phrase_en": "I guess I have no choice.",
     "section_id": 38,
     "section_title_de": "Unsicherheit/Sorge ausdrücken",
@@ -13208,7 +13425,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich habe wohl keine Wahl und muss es akzeptieren.",
     "example_fa": "گویا چاره‌ای ندارم و باید بپذیرمش.",
     "example_en": "I guess I have no choice and have to accept it.",
@@ -13229,7 +13446,12 @@
       "ندارم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_wohl_keine_wahl",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "من احتمالاً انتخاب دیگری ندارم."
+    }
   },
   {
     "id": 345,
@@ -13244,7 +13466,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv mit zu (am Ende)",
     "example_de": "Es ist nicht einfach, eine gute Entscheidung zu treffen.",
     "example_fa": "آسان نیست که تصمیم خوبی بگیری.",
     "example_en": "It's not easy to make a good decision.",
@@ -13263,12 +13485,16 @@
       "نیست"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_nicht_einfach",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 346,
-    "phrase_de": "Ich befürchte nur,...",
-    "phrase_fa": "من فقط نگرانم که...",
+    "phrase_de": "Ich befürchte nur, dass ...",
+    "phrase_fa": "فقط می‌ترسم که ...",
     "phrase_en": "I'm just afraid that...",
     "section_id": 38,
     "section_title_de": "Unsicherheit/Sorge ausdrücken",
@@ -13278,7 +13504,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Ich befürchte nur, dass es zu spät ist.",
     "example_fa": "فقط می‌ترسم که دیر شده باشد.",
     "example_en": "I'm just afraid that it's too late.",
@@ -13297,12 +13523,18 @@
       "نگرانم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_befuerchte_nur_dass",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Ich befürchte nur,...",
+      "phrase_fa": "من فقط نگرانم که..."
+    }
   },
   {
     "id": 347,
-    "phrase_de": "Ich kann dir nicht versprechen,...",
-    "phrase_fa": "من نمی‌توانم به تو قول بدهم که...",
+    "phrase_de": "Ich kann dir nicht versprechen, dass ...",
+    "phrase_fa": "نمی‌توانم به تو قول بدهم که ...",
     "phrase_en": "I can't promise you that...",
     "section_id": 38,
     "section_title_de": "Unsicherheit/Sorge ausdrücken",
@@ -13312,7 +13544,7 @@
     "register": "colloquial",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Ich kann dir nicht versprechen, dass es klappt.",
     "example_fa": "نمی‌توانم به تو قول بدهم که این کار جواب می‌دهد.",
     "example_en": "I can't promise you that it will work.",
@@ -13332,12 +13564,18 @@
       "بدهم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_kann_dir_nicht_versprechen_dass",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Ich kann dir nicht versprechen,...",
+      "phrase_fa": "من نمی‌توانم به تو قول بدهم که..."
+    }
   },
   {
     "id": 348,
-    "phrase_de": "Dazu wüsste ich nochgerne, ...",
-    "phrase_fa": "دوست دارم بیشتر بدانم که...",
+    "phrase_de": "Dazu wüsste ich noch gerne, ...",
+    "phrase_fa": "در این مورد می‌خواستم این را هم بدانم که ...",
     "phrase_en": "On this I'd still like to know...",
     "section_id": 39,
     "section_title_de": "sich rückversichern",
@@ -13347,7 +13585,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "indirekte Frage mit ob oder W-Wort (Verb am Ende)",
     "example_de": "Dazu wüsste ich noch gerne, wann es losgeht.",
     "example_fa": "در این مورد دوست دارم بدانم که کِی شروع می‌شود.",
     "example_en": "On this I'd still like to know when it starts.",
@@ -13367,12 +13605,18 @@
       "بدانم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_dazu_wuesste_ich_noch_gerne",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Dazu wüsste ich nochgerne, ...",
+      "phrase_fa": "دوست دارم بیشتر بدانم که..."
+    }
   },
   {
     "id": 349,
     "phrase_de": "Mir ist da noch etwas unklar:.....",
-    "phrase_fa": "هنوز چیزی برای من نامشخص است:...",
+    "phrase_fa": "یک چیز هنوز برایم روشن نیست: ...",
     "phrase_en": "Something is still unclear to me:...",
     "section_id": 39,
     "section_title_de": "sich rückversichern",
@@ -13382,7 +13626,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "Doppelpunkt + Frage oder Hauptsatz",
     "example_de": "Mir ist da noch etwas unklar: Wer bezahlt das?",
     "example_fa": "چیزی هنوز برایم روشن نیست: چه کسی این را می‌پردازد؟",
     "example_en": "Something is still unclear to me: who pays for that?",
@@ -13402,12 +13646,17 @@
       "نامشخص"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mir_ist_da_noch_etwas_unklar",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "هنوز چیزی برای من نامشخص است:..."
+    }
   },
   {
     "id": 350,
     "phrase_de": "Was machst du, wenn...?",
-    "phrase_fa": "چه می‌کنی وقتی...؟",
+    "phrase_fa": "اگر ...، چه‌کار می‌کنی؟",
     "phrase_en": "What do you do if...?",
     "section_id": 39,
     "section_title_de": "sich rückversichern",
@@ -13417,7 +13666,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "wenn + Nebensatz (Verb am Ende)",
     "example_de": "Was machst du, wenn es morgen regnet?",
     "example_fa": "اگر فردا باران ببارد چه می‌کنی؟",
     "example_en": "What do you do if it rains tomorrow?",
@@ -13436,12 +13685,17 @@
       "وقتی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_was_machst_du_wenn",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "چه می‌کنی وقتی...؟"
+    }
   },
   {
     "id": 351,
     "phrase_de": "Für viele ist es problematisch, wenn...",
-    "phrase_fa": "برای بسیاری مشکل‌ساز است اگر...",
+    "phrase_fa": "برای خیلی‌ها مشکل‌ساز است وقتی ...",
     "phrase_en": "For many it's problematic when...",
     "section_id": 40,
     "section_title_de": "Probleme beschreiben",
@@ -13470,7 +13724,11 @@
       "مشکل‌ساز"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_fuer_viele_ist_es_problematisch_wenn",
+    "alter_text": {
+      "phrase_fa": "برای بسیاری مشکل‌ساز است اگر..."
+    }
   },
   {
     "id": 352,
@@ -13485,7 +13743,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv mit zu (am Ende)",
     "example_de": "Es ist immer schwierig, allen gerecht zu werden.",
     "example_fa": "همیشه دشوار است که حق همه را ادا کنی.",
     "example_en": "It's always difficult to be fair to everyone.",
@@ -13504,7 +13762,11 @@
       "سخت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_immer_schwierig",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 353,
@@ -13519,7 +13781,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Der Verkehr in der Stadt ist ein großes Problem.",
     "example_fa": "ترافیک در شهر یک مشکل بزرگ است.",
     "example_en": "Traffic in the city is a big problem.",
@@ -13538,12 +13800,16 @@
       "بزرگی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ist_ein_grosses_problem",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 354,
     "phrase_de": "...macht vielen (große) Schwierigkeiten.",
-    "phrase_fa": "... به بسیاری مردم مشکلات بزرگی می‌دهد.",
+    "phrase_fa": "... برای خیلی‌ها دشواری (زیادی) درست می‌کند.",
     "phrase_en": "... causes many people (great) difficulties.",
     "section_id": 40,
     "section_title_de": "Probleme beschreiben",
@@ -13553,7 +13819,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "essay",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Die Bürokratie macht vielen große Schwierigkeiten.",
     "example_fa": "بوروکراسی برای بسیاری مشکلات بزرگی ایجاد می‌کند.",
     "example_en": "Bureaucracy causes many people great difficulties.",
@@ -13575,12 +13841,17 @@
       "می‌دهد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_macht_vielen_grosse_schwierigkeiten",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "... به بسیاری مردم مشکلات بزرگی می‌دهد."
+    }
   },
   {
     "id": 355,
     "phrase_de": "Ich habe große Probleme damit, dass...",
-    "phrase_fa": "من مشکلات بزرگی با این دارم که...",
+    "phrase_fa": "من با این مشکل بزرگی دارم که ...",
     "phrase_en": "I have big problems with the fact that...",
     "section_id": 40,
     "section_title_de": "Probleme beschreiben",
@@ -13609,12 +13880,16 @@
       "بزرگی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_grosse_probleme_damit_dass",
+    "alter_text": {
+      "phrase_fa": "من مشکلات بزرگی با این دارم که..."
+    }
   },
   {
     "id": 356,
     "phrase_de": "Ich habe ähnliche Erfahrungen gemacht, als...",
-    "phrase_fa": "من تجربیات مشابهی داشتم وقتی...",
+    "phrase_fa": "من هم تجربه‌های مشابهی داشتم وقتی ...",
     "phrase_en": "I had similar experiences when...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -13624,7 +13899,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "als + Nebensatz (Verb am Ende)",
     "example_de": "Ich habe ähnliche Erfahrungen gemacht, als ich im Ausland war.",
     "example_fa": "من تجربه‌های مشابهی داشتم وقتی در خارج بودم.",
     "example_en": "I had similar experiences when I was abroad.",
@@ -13647,13 +13922,18 @@
     "formality_pair_id": null,
     "synonym_ids": [
       362
-    ]
+    ],
+    "karte": "ausdruck_ich_habe_aehnliche_erfahrungen_gemacht_als",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "من تجربیات مشابهی داشتم وقتی..."
+    }
   },
   {
     "id": 357,
-    "phrase_de": "Uns ging es mit/bei... so, dass",
-    "phrase_fa": "همین‌طور بود با/در مورد...",
-    "phrase_en": "With/at..., it was so for us that...",
+    "phrase_de": "Uns ging es mit/bei ... so, dass ...",
+    "phrase_fa": "برای ما در مورد ... این‌طور بود که ...",
+    "phrase_en": "With/At ..., it was like this for us: ...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
     "section_title_fa": "گزارش تجربه‌ها",
@@ -13662,7 +13942,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Nomen im Dativ in der Mitte, dann dass + Nebensatz (Verb am Ende)",
     "example_de": "Uns ging es beim Umzug so, dass am Ende alles gut klappte.",
     "example_fa": "در اسباب‌کشی برای ما این‌طور بود که در پایان همه چیز خوب پیش رفت.",
     "example_en": "With the move it was so for us that in the end everything worked out well.",
@@ -13680,12 +13960,19 @@
       "همین‌طور"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_uns_ging_es_mit_bei_so_dass",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_de": "Uns ging es mit/bei... so, dass",
+      "phrase_fa": "همین‌طور بود با/در مورد...",
+      "phrase_en": "With/at..., it was so for us that..."
+    }
   },
   {
     "id": 358,
     "phrase_de": "Mir ging es ganz ähnlich, als....",
-    "phrase_fa": "همین‌طور برای من بود، وقتی...",
+    "phrase_fa": "برای من هم درست همین‌طور بود وقتی ...",
     "phrase_en": "It was quite similar for me when...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -13695,7 +13982,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "als + Nebensatz (Verb am Ende)",
     "example_de": "Mir ging es ganz ähnlich, als ich meinen ersten Job hatte.",
     "example_fa": "برای من هم کاملاً مشابه بود وقتی اولین شغلم را داشتم.",
     "example_en": "It was quite similar for me when I had my first job.",
@@ -13714,12 +14001,17 @@
       "وقتی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_mir_ging_es_ganz_aehnlich_als",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "همین‌طور برای من بود، وقتی..."
+    }
   },
   {
     "id": 359,
     "phrase_de": "Meine Erfahrungen haben mir gezeigt, dass...",
-    "phrase_fa": "تجربیات من نشان داده که...",
+    "phrase_fa": "تجربه‌هایم به من نشان داده که ...",
     "phrase_en": "My experiences have shown me that...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -13749,12 +14041,16 @@
       "داده"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_meine_erfahrungen_haben_mir_gezeigt_dass",
+    "alter_text": {
+      "phrase_fa": "تجربیات من نشان داده که..."
+    }
   },
   {
     "id": 360,
     "phrase_de": "Im Umgang mit... habe ich erlebt, dass...",
-    "phrase_fa": "در برخورد با... تجربه کردم که...",
+    "phrase_fa": "در برخورد با ... تجربه کرده‌ام که ...",
     "phrase_en": "In dealing with..., I experienced that...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -13764,7 +14060,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Nomen im Dativ in der Mitte, dann dass + Nebensatz (Verb am Ende)",
     "example_de": "Im Umgang mit Kunden habe ich erlebt, dass Freundlichkeit viel bewirkt.",
     "example_fa": "در برخورد با مشتریان دیده‌ام که مهربانی تأثیر زیادی دارد.",
     "example_en": "In dealing with customers I experienced that friendliness achieves a lot.",
@@ -13784,12 +14080,17 @@
       "کردم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_im_umgang_mit_habe_ich_erlebt_dass",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "در برخورد با... تجربه کردم که..."
+    }
   },
   {
     "id": 361,
     "phrase_de": "Wir haben oft bemerkt, dass...",
-    "phrase_fa": "ما اغلب متوجه شدیم که...",
+    "phrase_fa": "ما اغلب متوجه شده‌ایم که ...",
     "phrase_en": "We often noticed that...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -13819,12 +14120,16 @@
       "شدیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_haben_oft_bemerkt_dass",
+    "alter_text": {
+      "phrase_fa": "ما اغلب متوجه شدیم که..."
+    }
   },
   {
     "id": 362,
     "phrase_de": "Wir haben gute/schlechte Erfahrungen mit...gemacht.",
-    "phrase_fa": "ما تجربیات خوب/بدی با... داشتیم.",
+    "phrase_fa": "ما تجربه‌ی خوبی/بدی با ... داشته‌ایم.",
     "phrase_en": "We had good/bad experiences with...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -13834,7 +14139,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Dativ in der Mitte, der Satz ist vollständig",
     "example_de": "Wir haben gute Erfahrungen mit dem neuen Anbieter gemacht.",
     "example_fa": "ما تجربه خوبی با ارائه‌دهنده جدید داشته‌ایم.",
     "example_en": "We've had good experiences with the new provider.",
@@ -13857,12 +14162,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       356
-    ]
+    ],
+    "karte": "ausdruck_wir_haben_gute_schlechte_erfahrungen_mit_gemacht",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "ما تجربیات خوب/بدی با... داشتیم."
+    }
   },
   {
     "id": 363,
     "phrase_de": "Ich habe festgestellt, dass...",
-    "phrase_fa": "متوجه شدم که...",
+    "phrase_fa": "متوجه شده‌ام که ...",
     "phrase_en": "I found that...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -13891,13 +14201,17 @@
       "شدم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_festgestellt_dass",
+    "alter_text": {
+      "phrase_fa": "متوجه شدم که..."
+    }
   },
   {
     "id": 364,
     "phrase_de": "Bei meiner Familie kann ich sagen, dass...",
-    "phrase_fa": "می‌توانم بگویم که در خانواده‌ام...",
-    "phrase_en": "In my family, I can say that...",
+    "phrase_fa": "درباره‌ی خانواده‌ام می‌توانم بگویم که ...",
+    "phrase_en": "As for my family, I can say that ...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
     "section_title_fa": "گزارش تجربه‌ها",
@@ -13926,13 +14240,18 @@
       "خانواده‌ام"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_bei_meiner_familie_kann_ich_sagen_dass",
+    "alter_text": {
+      "phrase_fa": "می‌توانم بگویم که در خانواده‌ام...",
+      "phrase_en": "In my family, I can say that..."
+    }
   },
   {
     "id": 365,
     "phrase_de": "In meiner Kindheit habe ich.../war es so, dass...",
-    "phrase_fa": "در کودکی‌ام.../اینطور بود که...",
-    "phrase_en": "In my childhood I... / it was so that...",
+    "phrase_fa": "در کودکی من ... / این‌طور بود که ...",
+    "phrase_en": "In my childhood I ... / it was like this: ...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
     "section_title_fa": "گزارش تجربه‌ها",
@@ -13941,7 +14260,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "nach habe ich: Partizip II am Ende; nach so, dass: Nebensatz (Verb am Ende)",
     "example_de": "In meiner Kindheit war es so, dass wir viel draußen gespielt haben.",
     "example_fa": "در کودکی‌ام این‌طور بود که زیاد بیرون بازی می‌کردیم.",
     "example_en": "In my childhood it was so that we played outside a lot.",
@@ -13960,12 +14279,18 @@
       "اینطور"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_meiner_kindheit_habe_ich_war_es_so_dass",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "در کودکی‌ام.../اینطور بود که...",
+      "phrase_en": "In my childhood I... / it was so that..."
+    }
   },
   {
     "id": 366,
     "phrase_de": "Ich habe die Erfahrung gemacht, dass...",
-    "phrase_fa": "تجربه کردم که...",
+    "phrase_fa": "تجربه‌ام این بوده که ...",
     "phrase_en": "I've had the experience that...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -13994,12 +14319,16 @@
       "کردم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_die_erfahrung_gemacht_dass",
+    "alter_text": {
+      "phrase_fa": "تجربه کردم که..."
+    }
   },
   {
     "id": 367,
     "phrase_de": "Ich habe noch nie/ oft erlebt, dass...",
-    "phrase_fa": "هیچ‌وقت/اغلب تجربه نکردم که...",
+    "phrase_fa": "هرگز ندیده‌ام / اغلب دیده‌ام که ...",
     "phrase_en": "I have never/often experienced that...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -14030,12 +14359,16 @@
       "نکردم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_noch_nie_oft_erlebt_dass",
+    "alter_text": {
+      "phrase_fa": "هیچ‌وقت/اغلب تجربه نکردم که..."
+    }
   },
   {
     "id": 368,
     "phrase_de": "Es gibt viele Leute, die...",
-    "phrase_fa": "افراد زیادی هستند که...",
+    "phrase_fa": "آدم‌های زیادی هستند که ...",
     "phrase_en": "There are many people who...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -14045,7 +14378,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Relativsatz im Plural (Verb am Ende)",
     "example_de": "Es gibt viele Leute, die gerne ehrenamtlich arbeiten.",
     "example_fa": "افراد زیادی هستند که دوست دارند داوطلبانه کار کنند.",
     "example_en": "There are many people who like to do voluntary work.",
@@ -14064,7 +14397,12 @@
       "زیادی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_gibt_viele_leute_die",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "افراد زیادی هستند که..."
+    }
   },
   {
     "id": 369,
@@ -14079,7 +14417,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Partizip II am Ende",
     "example_de": "Während meiner Schulzeit habe ich viele Freunde gefunden.",
     "example_fa": "در دوران مدرسه دوستان زیادی پیدا کردم.",
     "example_en": "During my school days I made many friends.",
@@ -14098,12 +14436,16 @@
       "مدرسه‌ام"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_waehrend_meiner_schulzeit_habe_ich",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 370,
     "phrase_de": "Bei mir war das damals so:...",
-    "phrase_fa": "برای من اینطور بود که...",
+    "phrase_fa": "برای من آن زمان این‌طور بود: ...",
     "phrase_en": "For me back then it was like this:...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -14113,7 +14455,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Bei mir war das damals so: Ich musste alles selbst lernen.",
     "example_fa": "برای من آن زمان این‌طور بود: باید همه چیز را خودم یاد می‌گرفتم.",
     "example_en": "For me back then it was like this: I had to learn everything myself.",
@@ -14131,12 +14473,17 @@
       "اینطور"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_bei_mir_war_das_damals_so",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "برای من اینطور بود که..."
+    }
   },
   {
     "id": 371,
     "phrase_de": "Wenn ich mein Umfeld ansehe, dann...",
-    "phrase_fa": "وقتی به اطرافم نگاه می‌کنم...",
+    "phrase_fa": "وقتی به دوروبری‌هایم نگاه می‌کنم، ...",
     "phrase_en": "When I look at the people around me, then...",
     "section_id": 41,
     "section_title_de": "über Erfahrungen berichten",
@@ -14146,7 +14493,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "wenn + Nebensatz (Verb am Ende)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Wenn ich mein Umfeld ansehe, dann sind die meisten zufrieden.",
     "example_fa": "وقتی به اطرافیانم نگاه می‌کنم، بیشترشان راضی هستند.",
     "example_en": "When I look at the people around me, then most are content.",
@@ -14166,12 +14513,17 @@
       "نگاه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wenn_ich_mein_umfeld_ansehe_dann",
+    "alter_text": {
+      "structure_after": "wenn + Nebensatz (Verb am Ende)",
+      "phrase_fa": "وقتی به اطرافم نگاه می‌کنم..."
+    }
   },
   {
     "id": 372,
     "phrase_de": "In... gilt es als sehr unhöflich, wenn....",
-    "phrase_fa": "در... بی‌احترامی بزرگی است اگر...",
+    "phrase_fa": "در ... خیلی بی‌ادبانه به حساب می‌آید اگر ...",
     "phrase_en": "In..., it is considered very rude if...",
     "section_id": 42,
     "section_title_de": "über interkulturelle Missverständnisse berichten",
@@ -14181,7 +14533,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "wenn + Nebensatz (Verb am Ende)",
+    "structure_after": "Ortsangabe in der Mitte, dann wenn + Nebensatz (Verb am Ende)",
     "example_de": "In manchen Ländern gilt es als sehr unhöflich, wenn man zu spät kommt.",
     "example_fa": "در برخی کشورها بسیار بی‌ادبانه تلقی می‌شود اگر دیر بیایی.",
     "example_en": "In some countries it is considered very rude if you arrive late.",
@@ -14200,13 +14552,18 @@
       "بزرگی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_gilt_es_als_sehr_unhoeflich_wenn",
+    "alter_text": {
+      "structure_after": "wenn + Nebensatz (Verb am Ende)",
+      "phrase_fa": "در... بی‌احترامی بزرگی است اگر..."
+    }
   },
   {
     "id": 373,
     "phrase_de": "Ich habe gelesen, dass man in...nicht...",
-    "phrase_fa": "خواندم که در... نمی‌توان...",
-    "phrase_en": "I read that in... one does not...",
+    "phrase_fa": "خوانده‌ام که در ... آدم ... نمی‌کند.",
+    "phrase_en": "I have read that in ... people don't ...",
     "section_id": 42,
     "section_title_de": "über interkulturelle Missverständnisse berichten",
     "section_title_fa": "گزارش از سوء تفاهم‌های بین فرهنگی",
@@ -14215,7 +14572,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Ortsangabe in der Mitte, dann der Rest des Nebensatzes (Verb am Ende)",
     "example_de": "Ich habe gelesen, dass man in Japan nicht laut telefoniert.",
     "example_fa": "خوانده‌ام که در ژاپن با صدای بلند تلفنی صحبت نمی‌کنند.",
     "example_en": "I read that in Japan one does not talk loudly on the phone.",
@@ -14234,12 +14591,18 @@
       "نمی‌توان"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_gelesen_dass_man_in_nicht",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "خواندم که در... نمی‌توان...",
+      "phrase_en": "I read that in... one does not..."
+    }
   },
   {
     "id": 374,
     "phrase_de": "Wir konnten nicht verstehen, warum/dass...",
-    "phrase_fa": "ما نمی‌توانستیم بفهمیم چرا...",
+    "phrase_fa": "ما نمی‌توانستیم بفهمیم چرا / که ...",
     "phrase_en": "We couldn't understand why/that...",
     "section_id": 42,
     "section_title_de": "über interkulturelle Missverständnisse berichten",
@@ -14249,7 +14612,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "warum/dass + Nebensatz (Verb am Ende)",
     "example_de": "Wir konnten nicht verstehen, warum niemand geantwortet hat.",
     "example_fa": "ما نمی‌توانستیم بفهمیم چرا هیچ‌کس پاسخ نداد.",
     "example_en": "We couldn't understand why no one answered.",
@@ -14269,12 +14632,17 @@
       "چرا"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_konnten_nicht_verstehen_warum_dass",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "ما نمی‌توانستیم بفهمیم چرا..."
+    }
   },
   {
     "id": 375,
     "phrase_de": "Als wir einmal Besuch von Freunden aus...hatten,...",
-    "phrase_fa": "وقتی یک بار از دوستان‌مان در... بازدید داشتیم...",
+    "phrase_fa": "یک بار که دوستانی از ... مهمانمان بودند، ...",
     "phrase_en": "When we once had a visit from friends from..., ...",
     "section_id": 42,
     "section_title_de": "über interkulturelle Missverständnisse berichten",
@@ -14284,7 +14652,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Land oder Stadt in der Mitte, dann konjugiertes Verb und Subjekt",
     "example_de": "Als wir einmal Besuch von Freunden aus Spanien hatten, haben wir zusammen gekocht.",
     "example_fa": "یک بار که دوستانی از اسپانیا مهمانمان بودند، با هم آشپزی کردیم.",
     "example_en": "When we once had a visit from friends from Spain, we cooked together.",
@@ -14306,12 +14674,17 @@
       "داشتیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_als_wir_einmal_besuch_von_freunden_aus_hatten",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "وقتی یک بار از دوستان‌مان در... بازدید داشتیم..."
+    }
   },
   {
     "id": 376,
     "phrase_de": "Wir hatten kein Verständnis dafür, dass...",
-    "phrase_fa": "ما هیچ درکی نداشتیم که ...",
+    "phrase_fa": "برای ما قابل درک نبود که ...",
     "phrase_en": "We had no understanding for the fact that...",
     "section_id": 42,
     "section_title_de": "über interkulturelle Missverständnisse berichten",
@@ -14341,7 +14714,11 @@
       "نداشتیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_hatten_kein_verstaendnis_dafuer_dass",
+    "alter_text": {
+      "phrase_fa": "ما هیچ درکی نداشتیم که ..."
+    }
   },
   {
     "id": 377,
@@ -14356,7 +14733,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv am Ende",
     "example_de": "Niemand wollte die Verantwortung übernehmen.",
     "example_fa": "هیچ‌کس نمی‌خواست مسئولیت را بر عهده بگیرد.",
     "example_en": "Nobody wanted to take on the responsibility.",
@@ -14375,12 +14752,16 @@
       "نمی‌خواست"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_niemand_wollte",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 378,
     "phrase_de": "Von einem Freund aus...weiß ich, dass man dort leicht missverstanden wird, wenn man...",
-    "phrase_fa": "از یک دوست در... می‌دانم که آنجا به‌راحتی سوء‌تفاهم می‌شود اگر...",
+    "phrase_fa": "از یک دوست اهل ... می‌دانم که آنجا به‌راحتی سوءتفاهم پیش می‌آید اگر آدم ...",
     "phrase_en": "From a friend from..., I know that one is easily misunderstood there if one...",
     "section_id": 42,
     "section_title_de": "über interkulturelle Missverständnisse berichten",
@@ -14390,7 +14771,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Land oder Stadt in der Mitte, am Ende der Rest des Nebensatzes (Verb am Ende)",
     "example_de": "Von einem Freund aus Italien weiß ich, dass man dort leicht missverstanden wird, wenn man zu direkt ist.",
     "example_fa": "از یک دوست اهل ایتالیا می‌دانم که آنجا آدم به‌راحتی بد فهمیده می‌شود اگر خیلی رک باشد.",
     "example_en": "From a friend from Italy, I know that one is easily misunderstood there if one is too direct.",
@@ -14412,12 +14793,17 @@
       "سوء‌تفاهم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_von_einem_freund_aus_weiss_ich_dass_man_dort_leicht_missverstanden_wird_wenn_man",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "از یک دوست در... می‌دانم که آنجا به‌راحتی سوء‌تفاهم می‌شود اگر..."
+    }
   },
   {
     "id": 379,
     "phrase_de": "Als ich einmal in... war, ist mir etwas sehr Lustiges/Peinliches passiert:...",
-    "phrase_fa": "وقتی یک بار در... بودم، چیزی خیلی خنده‌دار/شرم‌آور برایم پیش آمد...",
+    "phrase_fa": "یک بار که در ... بودم، اتفاق خیلی خنده‌دار / خجالت‌آوری برایم افتاد: ...",
     "phrase_en": "When I was once in..., something very funny/embarrassing happened to me:...",
     "section_id": 42,
     "section_title_de": "über interkulturelle Missverständnisse berichten",
@@ -14427,7 +14813,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "Ortsangabe in der Mitte, nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Als ich einmal in London war, ist mir etwas sehr Peinliches passiert: Ich bin in den falschen Bus gestiegen.",
     "example_fa": "یک بار که در لندن بودم، اتفاق خیلی خجالت‌آوری برایم افتاد: سوار اتوبوس اشتباه شدم.",
     "example_en": "When I was once in London, something very embarrassing happened to me: I got on the wrong bus.",
@@ -14449,12 +14835,17 @@
       "خنده‌دار"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_als_ich_einmal_in_war_ist_mir_etwas_sehr_lustiges_peinliches_passiert",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "وقتی یک بار در... بودم، چیزی خیلی خنده‌دار/شرم‌آور برایم پیش آمد..."
+    }
   },
   {
     "id": 380,
     "phrase_de": "Im Gegensatz zu... mache ich immer...",
-    "phrase_fa": "برخلاف... من همیشه...",
+    "phrase_fa": "برخلاف ... من همیشه ... .",
     "phrase_en": "Unlike..., I always...",
     "section_id": 43,
     "section_title_de": "etwas vergleichen",
@@ -14464,7 +14855,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "zu + Nomen im Dativ in der Mitte, dann der Rest des Satzes",
     "example_de": "Im Gegensatz zu meinem Bruder mache ich immer zuerst die Hausaufgaben.",
     "example_fa": "برخلاف برادرم، من همیشه اول تکالیف را انجام می‌دهم.",
     "example_en": "Unlike my brother, I always do the homework first.",
@@ -14483,12 +14874,17 @@
       "همیشه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_im_gegensatz_zu_mache_ich_immer",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "برخلاف... من همیشه..."
+    }
   },
   {
     "id": 381,
     "phrase_de": "Bei uns ist ...am wichtigsten.",
-    "phrase_fa": "در ما... از همه مهم‌تر است.",
+    "phrase_fa": "پیش ما ... از همه مهم‌تر است.",
     "phrase_en": "Where I'm from, ... is the most important.",
     "section_id": 43,
     "section_title_de": "etwas vergleichen",
@@ -14498,7 +14894,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Nominativ in der Mitte, der Satz ist vollständig",
     "example_de": "Bei uns ist die Familie am wichtigsten.",
     "example_fa": "نزد ما خانواده مهم‌ترین است.",
     "example_en": "Where I'm from, the family is the most important.",
@@ -14517,12 +14913,17 @@
       "مهم‌تر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_bei_uns_ist_am_wichtigsten",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "در ما... از همه مهم‌تر است."
+    }
   },
   {
     "id": 382,
     "phrase_de": "Während..., mache ich...",
-    "phrase_fa": "در حالی که... من...",
+    "phrase_fa": "در حالی که ...، من ... .",
     "phrase_en": "While..., I...",
     "section_id": 43,
     "section_title_de": "etwas vergleichen",
@@ -14532,7 +14933,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "während + Nebensatz (Verb am Ende), dann der Rest des Satzes",
     "example_de": "Während andere fernsehen, mache ich lieber Sport.",
     "example_fa": "درحالی‌که دیگران تلویزیون می‌بینند، من ترجیح می‌دهم ورزش کنم.",
     "example_en": "While others watch TV, I prefer to do sport.",
@@ -14550,12 +14951,17 @@
       "حالی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_waehrend_mache_ich",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در حالی که... من..."
+    }
   },
   {
     "id": 383,
-    "phrase_de": "In meinem Land ist die Situation ähnlich/ganzanders/nicht zu vergleichen, denn...",
-    "phrase_fa": "در کشور من وضعیت مشابه/کاملاً متفاوت/قابل مقایسه نیست، زیرا...",
+    "phrase_de": "In meinem Land ist die Situation ähnlich/ganz anders/nicht zu vergleichen, denn ...",
+    "phrase_fa": "در کشور من وضعیت مشابه / کاملاً متفاوت / غیرقابل مقایسه است، چون ...",
     "phrase_en": "In my country the situation is similar/completely different/not comparable, because...",
     "section_id": 43,
     "section_title_de": "etwas vergleichen",
@@ -14565,7 +14971,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2)",
     "example_de": "In meinem Land ist die Situation ganz anders, denn das Klima ist wärmer.",
     "example_fa": "در کشور من وضعیت کاملاً متفاوت است، زیرا آب‌وهوا گرم‌تر است.",
     "example_en": "In my country the situation is completely different, because the climate is warmer.",
@@ -14587,12 +14993,18 @@
       "قابل"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_meinem_land_ist_die_situation_aehnlich_ganz_anders_nicht_zu_vergleichen_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+      "phrase_de": "In meinem Land ist die Situation ähnlich/ganzanders/nicht zu vergleichen, denn...",
+      "phrase_fa": "در کشور من وضعیت مشابه/کاملاً متفاوت/قابل مقایسه نیست، زیرا..."
+    }
   },
   {
     "id": 384,
     "phrase_de": "Bei uns ist das ähnlich.",
-    "phrase_fa": "پیش ما شرایط مشابه است.",
+    "phrase_fa": "پیش ما هم همین‌طور است.",
     "phrase_en": "It's similar where I'm from.",
     "section_id": 43,
     "section_title_de": "etwas vergleichen",
@@ -14602,7 +15014,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Bei uns ist das ähnlich, auch wir feiern dieses Fest.",
     "example_fa": "نزد ما هم مشابه است، ما هم این جشن را برگزار می‌کنیم.",
     "example_en": "It's similar where I'm from; we also celebrate this festival.",
@@ -14622,12 +15034,17 @@
       "مشابه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_bei_uns_ist_das_aehnlich",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "پیش ما شرایط مشابه است."
+    }
   },
   {
     "id": 385,
     "phrase_de": "Bei mir ist das ganz anders:...",
-    "phrase_fa": "برای من کاملاً متفاوت است:...",
+    "phrase_fa": "برای من کاملاً فرق می‌کند: ...",
     "phrase_en": "For me it's completely different:...",
     "section_id": 43,
     "section_title_de": "etwas vergleichen",
@@ -14637,7 +15054,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Bei mir ist das ganz anders: Ich stehe lieber früh auf.",
     "example_fa": "برای من کاملاً متفاوت است: من ترجیح می‌دهم زود بیدار شوم.",
     "example_en": "For me it's completely different: I prefer to get up early.",
@@ -14655,12 +15072,17 @@
       "متفاوت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_bei_mir_ist_das_ganz_anders",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "برای من کاملاً متفاوت است:..."
+    }
   },
   {
     "id": 386,
     "phrase_de": "Während in..., ist die Situation in...",
-    "phrase_fa": "در حالی که در... وضعیت در...",
+    "phrase_fa": "در حالی که در ...، وضعیت در ... است.",
     "phrase_en": "Whereas in..., the situation in...",
     "section_id": 43,
     "section_title_de": "etwas vergleichen",
@@ -14670,7 +15092,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "während + Nebensatz (Verb am Ende), dann Ortsangabe und Rest des Satzes",
     "example_de": "Während in der Stadt alles teuer ist, ist die Situation auf dem Land günstiger.",
     "example_fa": "درحالی‌که در شهر همه چیز گران است، وضعیت در روستا ارزان‌تر است.",
     "example_en": "Whereas in the city everything is expensive, the situation in the countryside is cheaper.",
@@ -14689,12 +15111,17 @@
       "وضعیت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_waehrend_in_ist_die_situation_in",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در حالی که در... وضعیت در..."
+    }
   },
   {
     "id": 387,
     "phrase_de": "Könnte ich bitte Ihren Chef sprechen?",
-    "phrase_fa": "آیا می‌توانم با رئیس‌تان صحبت کنم؟",
+    "phrase_fa": "می‌شود لطفاً با رئیستان صحبت کنم؟",
     "phrase_en": "Could I please speak to your boss?",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -14704,7 +15131,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "brief_formell",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Könnte ich bitte Ihren Chef sprechen?",
     "example_fa": "می‌شود لطفاً با رئیستان صحبت کنم؟",
     "example_en": "Could I please speak to your boss?",
@@ -14724,12 +15151,17 @@
       "صحبت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_koennte_ich_bitte_ihren_chef_sprechen",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "آیا می‌توانم با رئیس‌تان صحبت کنم؟"
+    }
   },
   {
     "id": 388,
-    "phrase_de": "Ich würde Sie bitten, sich an... zu wenden..",
-    "phrase_fa": "لطفاً می‌توانید به... مراجعه کنید.",
+    "phrase_de": "Ich würde Sie bitten, sich an ... zu wenden.",
+    "phrase_fa": "خواهش می‌کنم به ... مراجعه کنید.",
     "phrase_en": "I would ask you to turn to...",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -14739,7 +15171,7 @@
     "register": "formal",
     "cefr_level": "B2",
     "topic": "brief_formell",
-    "structure_after": "zu + Infinitiv",
+    "structure_after": "an + Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ich würde Sie bitten, sich an unsere Zentrale zu wenden.",
     "example_fa": "از شما خواهش می‌کنم که به دفتر مرکزی ما مراجعه کنید.",
     "example_en": "I would ask you to turn to our head office.",
@@ -14759,12 +15191,18 @@
       "مراجعه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_wuerde_sie_bitten_sich_an_zu_wenden",
+    "alter_text": {
+      "structure_after": "zu + Infinitiv",
+      "phrase_de": "Ich würde Sie bitten, sich an... zu wenden..",
+      "phrase_fa": "لطفاً می‌توانید به... مراجعه کنید."
+    }
   },
   {
     "id": 389,
     "phrase_de": "Darauf hätten Sie hinweisen müssen.",
-    "phrase_fa": "باید به این موضوع اشاره می‌کردید.",
+    "phrase_fa": "باید این را از قبل می‌گفتید.",
     "phrase_en": "You should have pointed that out.",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -14774,7 +15212,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Darauf hätten Sie mich vorher hinweisen müssen.",
     "example_fa": "شما باید قبلاً این را به من گوشزد می‌کردید.",
     "example_en": "You should have pointed that out to me beforehand.",
@@ -14794,7 +15232,12 @@
       "می‌کردید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_darauf_haetten_sie_hinweisen_muessen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "باید به این موضوع اشاره می‌کردید."
+    }
   },
   {
     "id": 390,
@@ -14809,7 +15252,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Wir könnten Ihnen einen Gutschein geben.",
     "example_fa": "ما می‌توانیم به شما یک کوپن بدهیم.",
     "example_en": "We could give you a voucher.",
@@ -14831,12 +15274,16 @@
     "synonym_ids": [
       394,
       395
-    ]
+    ],
+    "karte": "ausdruck_wir_koennten_ihnen_geben",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 391,
     "phrase_de": "Könnten Sie bitte zu uns kommen?",
-    "phrase_fa": "لطفاً می‌توانید به نزد ما بیایید؟",
+    "phrase_fa": "می‌شود لطفاً پیش ما بیایید؟",
     "phrase_en": "Could you please come to us?",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -14846,7 +15293,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "brief_formell",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Könnten Sie bitte morgen zu uns kommen?",
     "example_fa": "می‌شود لطفاً فردا به ما مراجعه کنید؟",
     "example_en": "Could you please come to us tomorrow?",
@@ -14869,12 +15316,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       414
-    ]
+    ],
+    "karte": "ausdruck_koennten_sie_bitte_zu_uns_kommen",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "لطفاً می‌توانید به نزد ما بیایید؟"
+    }
   },
   {
     "id": 392,
     "phrase_de": "Wenn Sie ...hätten, hätte ich jetzt kein Problem.",
-    "phrase_fa": "اگر... داشتید، من الان مشکلی نداشتم.",
+    "phrase_fa": "اگر ... بودید، من الان مشکلی نداشتم.",
     "phrase_en": "If you had..., I wouldn't have a problem now.",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -14884,7 +15336,7 @@
     "register": "formal",
     "cefr_level": "B2",
     "topic": "brief_formell",
-    "structure_after": "wenn + Nebensatz (Verb am Ende)",
+    "structure_after": "Partizip II in der Mitte, der Satz ist vollständig",
     "example_de": "Wenn Sie früher geliefert hätten, hätte ich jetzt kein Problem.",
     "example_fa": "اگر زودتر تحویل داده بودید، الان مشکلی نداشتم.",
     "example_en": "If you had delivered earlier, I wouldn't have a problem now.",
@@ -14905,12 +15357,17 @@
       "نداشتم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wenn_sie_haetten_haette_ich_jetzt_kein_problem",
+    "alter_text": {
+      "structure_after": "wenn + Nebensatz (Verb am Ende)",
+      "phrase_fa": "اگر... داشتید، من الان مشکلی نداشتم."
+    }
   },
   {
     "id": 393,
     "phrase_de": "Es kann doch nicht sein, dass...",
-    "phrase_fa": "نمی‌تواند درست باشد که...",
+    "phrase_fa": "امکان ندارد که ... / نمی‌شود که ...",
     "phrase_en": "It simply can't be that...",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -14922,7 +15379,7 @@
     "topic": "brief_formell",
     "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Es kann doch nicht sein, dass die Ware wieder fehlt.",
-    "example_fa": "نمی‌شود که کالا دوباره کم باشد.",
+    "example_fa": "نمی‌شود که کالا باز هم موجود نباشد.",
     "example_en": "It simply can't be that the goods are missing again.",
     "fill_blank_target": "Es kann doch nicht sein, dass",
     "distractors": [
@@ -14940,12 +15397,17 @@
       "باشد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_kann_nicht_sein_dass",
+    "alter_text": {
+      "phrase_fa": "نمی‌تواند درست باشد که...",
+      "example_fa": "نمی‌شود که کالا دوباره کم باشد."
+    }
   },
   {
     "id": 394,
     "phrase_de": "Wir würden Ihnen eine Gutschrift geben.",
-    "phrase_fa": "به شما یک اعتبارنامه می‌دهیم.",
+    "phrase_fa": "می‌توانیم به شما یک بن اعتباری بدهیم.",
     "phrase_en": "We would give you a credit note.",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -14955,7 +15417,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Wir würden Ihnen gern eine Gutschrift geben.",
     "example_fa": "ما با کمال میل به شما یک اعتبار می‌دهیم.",
     "example_en": "We would be glad to give you a credit note.",
@@ -14977,12 +15439,17 @@
     "synonym_ids": [
       390,
       395
-    ]
+    ],
+    "karte": "ausdruck_wir_wuerden_ihnen_eine_gutschrift_geben",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "به شما یک اعتبارنامه می‌دهیم."
+    }
   },
   {
     "id": 395,
     "phrase_de": "Würden Sie mir das bitte alles schriftlich geben?",
-    "phrase_fa": "لطفاً می‌توانید همه این‌ها را به‌صورت کتبی به من بدهید؟",
+    "phrase_fa": "لطفاً همه‌ی این‌ها را برایم کتبی می‌کنید؟",
     "phrase_en": "Would you please give me all this in writing?",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -14992,7 +15459,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "brief_formell",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Würden Sie mir das bitte alles schriftlich geben?",
     "example_fa": "لطفاً همه اینها را برایم کتبی می‌دهید؟",
     "example_en": "Would you please give me all this in writing?",
@@ -15017,7 +15484,12 @@
     "synonym_ids": [
       390,
       394
-    ]
+    ],
+    "karte": "ausdruck_wuerden_sie_mir_das_bitte_alles_schriftlich_geben",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "لطفاً می‌توانید همه این‌ها را به‌صورت کتبی به من بدهید؟"
+    }
   },
   {
     "id": 396,
@@ -15034,7 +15506,7 @@
     "topic": "brief_formell",
     "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Ich finde es nicht in Ordnung, dass ich so lange warten musste.",
-    "example_fa": "درست نمی‌دانم که این‌قدر باید منتظر می‌ماندم.",
+    "example_fa": "به نظرم درست نیست که مجبور بودم این‌قدر منتظر بمانم.",
     "example_en": "I don't think it's okay that I had to wait so long.",
     "fill_blank_target": "Ich finde es nicht in Ordnung, dass ich",
     "distractors": [
@@ -15051,12 +15523,16 @@
       "نیست"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_finde_es_falsch_nicht_in_ordnung_dass",
+    "alter_text": {
+      "example_fa": "درست نمی‌دانم که این‌قدر باید منتظر می‌ماندم."
+    }
   },
   {
     "id": 397,
     "phrase_de": "Ich habe da ein Problem:...",
-    "phrase_fa": "من یک مشکل دارم:...",
+    "phrase_fa": "من یک مشکلی دارم: ...",
     "phrase_en": "I have a problem here:...",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15066,7 +15542,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Ich habe da ein Problem: Das Gerät funktioniert nicht.",
     "example_fa": "من یک مشکل دارم: دستگاه کار نمی‌کند.",
     "example_en": "I have a problem here: the device doesn't work.",
@@ -15084,7 +15560,12 @@
       "مشکل"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_habe_da_ein_problem",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "من یک مشکل دارم:..."
+    }
   },
   {
     "id": 398,
@@ -15099,7 +15580,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Entschuldigung, wir überprüfen das sofort.",
     "example_fa": "عذر می‌خواهم، ما فوراً این را بررسی می‌کنیم.",
     "example_en": "Sorry, we'll check that right away.",
@@ -15119,12 +15600,16 @@
       "می‌کنیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_entschuldigung_wir_ueberpruefen_das",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 399,
     "phrase_de": "Es kann doch nicht in Ihrem Sinn sein, dass...",
-    "phrase_fa": "نمی‌تواند منظور شما این باشد که...",
+    "phrase_fa": "مطمئناً به نفع خودتان هم نیست که ...",
     "phrase_en": "It surely can't be in your interest that...",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15154,12 +15639,16 @@
       "باشد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_kann_doch_nicht_in_ihrem_sinn_sein_dass",
+    "alter_text": {
+      "phrase_fa": "نمی‌تواند منظور شما این باشد که..."
+    }
   },
   {
     "id": 400,
     "phrase_de": "Ich kann Ihnen...anbieten.",
-    "phrase_fa": "می‌توانم به شما... پیشنهاد بدهم.",
+    "phrase_fa": "می‌توانم به شما ... پیشنهاد کنم.",
     "phrase_en": "I can offer you...",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15169,7 +15658,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Ich kann Ihnen einen anderen Termin anbieten.",
     "example_fa": "من می‌توانم یک وقت دیگر به شما پیشنهاد دهم.",
     "example_en": "I can offer you another appointment.",
@@ -15189,7 +15678,12 @@
       "بدهم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_kann_ihnen_anbieten",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "می‌توانم به شما... پیشنهاد بدهم."
+    }
   },
   {
     "id": 401,
@@ -15223,12 +15717,13 @@
       "بگویم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_muss_ihnen_leider_sagen_dass"
   },
   {
     "id": 402,
     "phrase_de": "...lässt zu wünschen übrig.",
-    "phrase_fa": "... مطلوب نیست.",
+    "phrase_fa": "... آن‌طور که باید نیست.",
     "phrase_en": "... leaves a lot to be desired.",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15238,9 +15733,9 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Der Service lässt leider zu wünschen übrig.",
-    "example_fa": "خدمات متأسفانه جای پیشرفت زیادی دارد.",
+    "example_fa": "سرویس‌دهی متأسفانه آن‌طور که باید نیست.",
     "example_en": "The service unfortunately leaves a lot to be desired.",
     "fill_blank_target": "zu wünschen übrig",
     "distractors": [
@@ -15257,12 +15752,18 @@
       "نیست"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_laesst_zu_wuenschen_uebrig",
+    "alter_text": {
+      "example_fa": "خدمات متأسفانه جای پیشرفت زیادی دارد.",
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "... مطلوب نیست."
+    }
   },
   {
     "id": 403,
     "phrase_de": "Einen Moment bitte, ich regele das.",
-    "phrase_fa": "یک لحظه لطفاً، من این را تنظیم می‌کنم.",
+    "phrase_fa": "یک لحظه لطفاً، من درستش می‌کنم.",
     "phrase_en": "One moment please, I'll sort it out.",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15272,7 +15773,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Einen Moment bitte, ich regele das für Sie.",
     "example_fa": "یک لحظه لطفاً، من این را برایتان حل می‌کنم.",
     "example_en": "One moment please, I'll sort it out for you.",
@@ -15292,7 +15793,12 @@
       "تنظیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_einen_moment_bitte_ich_regele_das",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "یک لحظه لطفاً، من این را تنظیم می‌کنم."
+    }
   },
   {
     "id": 404,
@@ -15307,7 +15813,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Oh, das tut mir sehr leid, das war nicht beabsichtigt.",
     "example_fa": "اوه، خیلی متأسفم، این عمدی نبود.",
     "example_en": "Oh, I'm very sorry, that wasn't intended.",
@@ -15326,12 +15832,16 @@
       "متأسفم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_oh_das_tut_mir_sehr_leid",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 405,
     "phrase_de": "Wir kümmern uns sofort darum.",
-    "phrase_fa": "ما فوراً به آن رسیدگی می‌کنیم.",
+    "phrase_fa": "فوراً به آن رسیدگی می‌کنیم.",
     "phrase_en": "We'll take care of it right away.",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15341,7 +15851,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Wir kümmern uns sofort darum und melden uns bei Ihnen.",
     "example_fa": "ما فوراً به آن رسیدگی می‌کنیم و با شما تماس می‌گیریم.",
     "example_en": "We'll take care of it right away and get back to you.",
@@ -15361,12 +15871,17 @@
       "می‌کنیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_kuemmern_uns_sofort_darum",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "ما فوراً به آن رسیدگی می‌کنیم."
+    }
   },
   {
     "id": 406,
     "phrase_de": "Es stört mich sehr, dass...",
-    "phrase_fa": "خیلی ناراحتم که...",
+    "phrase_fa": "خیلی آزارم می‌دهد که ...",
     "phrase_en": "It bothers me a lot that...",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15394,13 +15909,17 @@
       "ناراحتم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_stoert_mich_sehr_dass",
+    "alter_text": {
+      "phrase_fa": "خیلی ناراحتم که..."
+    }
   },
   {
     "id": 407,
-    "phrase_de": "Ich möchte mich darüber beschweren, dass...",
-    "phrase_fa": "می‌خواهم شکایت کنم که...",
-    "phrase_en": "I would like to complain that...",
+    "phrase_de": "Ich möchte mich / Wir möchten uns darüber beschweren, dass ...",
+    "phrase_fa": "می‌خواهم / می‌خواهیم شکایت کنم / کنیم از اینکه ...",
+    "phrase_en": "I/We would like to complain that ...",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
     "section_title_fa": "بیان شکایت و پاسخ به آن",
@@ -15428,12 +15947,18 @@
       "شکایت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_moechte_mich_wir_moechten_uns_darueber_beschweren_dass",
+    "alter_text": {
+      "phrase_de": "Ich möchte mich darüber beschweren, dass...",
+      "phrase_fa": "می‌خواهم شکایت کنم که...",
+      "phrase_en": "I would like to complain that..."
+    }
   },
   {
     "id": 408,
-    "phrase_de": "Wir finden/haben gemerkt, dass...",
-    "phrase_fa": "ما متوجه شدیم/فکر کردیم که...",
+    "phrase_de": "Wir finden / Wir haben gemerkt, dass ...",
+    "phrase_fa": "به نظر ما / ما متوجه شدیم که ...",
     "phrase_en": "We find / have noticed that...",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15464,7 +15989,12 @@
       "کردیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_finden_wir_haben_gemerkt_dass",
+    "alter_text": {
+      "phrase_de": "Wir finden/haben gemerkt, dass...",
+      "phrase_fa": "ما متوجه شدیم/فکر کردیم که..."
+    }
   },
   {
     "id": 409,
@@ -15479,7 +16009,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Hauptsatz: Subjekt, dann Verb (Position 2)",
     "example_de": "Keiner hat etwas getan, aber alle haben sich beschwert.",
     "example_fa": "هیچ‌کس کاری نکرد، اما همه شکایت کردند.",
     "example_en": "No one did anything, but everyone complained.",
@@ -15500,12 +16030,16 @@
       "نداد"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_keiner_hat_etwas_getan_aber",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 410,
     "phrase_de": "Einige Dinge in/an... sind kaputt.",
-    "phrase_fa": "چند چیز در/روی... خراب است.",
+    "phrase_fa": "چند چیز در ... خراب است.",
     "phrase_en": "Some things in/on... are broken.",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15515,7 +16049,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Dativ in der Mitte, der Satz ist vollständig",
     "example_de": "Einige Dinge in der Wohnung sind kaputt.",
     "example_fa": "برخی چیزها در آپارتمان خراب هستند.",
     "example_en": "Some things in the flat are broken.",
@@ -15536,7 +16070,12 @@
       "خراب"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_einige_dinge_in_an_sind_kaputt",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "چند چیز در/روی... خراب است."
+    }
   },
   {
     "id": 411,
@@ -15551,7 +16090,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Die Heizung funktioniert nicht gut.",
     "example_fa": "شوفاژ خوب کار نمی‌کند.",
     "example_en": "The heating doesn't work well.",
@@ -15571,12 +16110,16 @@
       "خوب"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_geht_nicht_funktioniert_nicht_gut",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 412,
     "phrase_de": "Tun Sie schnell etwas.",
-    "phrase_fa": "لطفاً سریع کاری بکنید.",
+    "phrase_fa": "زود یک کاری بکنید.",
     "phrase_en": "Do something quickly.",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15586,7 +16129,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Bitte tun Sie schnell etwas, das Problem ist dringend.",
     "example_fa": "لطفاً سریع کاری بکنید، مشکل فوری است.",
     "example_en": "Please do something quickly; the problem is urgent.",
@@ -15607,7 +16150,12 @@
       "بکنید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_tun_sie_schnell_etwas",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "لطفاً سریع کاری بکنید."
+    }
   },
   {
     "id": 413,
@@ -15640,12 +16188,13 @@
       "مهم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_ist_ganz_wichtig_dass"
   },
   {
     "id": 414,
     "phrase_de": "Könnten Sie ...bitte in Ordnung bringen?",
-    "phrase_fa": "لطفاً می‌توانید... را درست کنید؟",
+    "phrase_fa": "می‌شود لطفاً ... را درست کنید؟",
     "phrase_en": "Could you please fix...?",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15655,7 +16204,7 @@
     "register": "formal",
     "cefr_level": "B1",
     "topic": "brief_formell",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
     "example_de": "Könnten Sie den Aufzug bitte in Ordnung bringen?",
     "example_fa": "می‌شود لطفاً آسانسور را درست کنید؟",
     "example_en": "Could you please fix the lift?",
@@ -15677,12 +16226,17 @@
     "formality_pair_id": null,
     "synonym_ids": [
       391
-    ]
+    ],
+    "karte": "ausdruck_koennten_sie_bitte_in_ordnung_bringen",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "لطفاً می‌توانید... را درست کنید؟"
+    }
   },
   {
     "id": 415,
     "phrase_de": "Wir haben schon gesagt, dass...",
-    "phrase_fa": "ما قبلاً گفتیم که...",
+    "phrase_fa": "ما که قبلاً گفته‌ایم ...",
     "phrase_en": "We've already said that...",
     "section_id": 44,
     "section_title_de": "Beschwerden ausdrücken und darauf reagieren",
@@ -15711,12 +16265,16 @@
       "گفتیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_haben_schon_gesagt_dass",
+    "alter_text": {
+      "phrase_fa": "ما قبلاً گفتیم که..."
+    }
   },
   {
     "id": 416,
     "phrase_de": "In Ihrer Anzeige schreiben Sie...",
-    "phrase_fa": "در آگهی شما نوشتید که...",
+    "phrase_fa": "در آگهی‌تان می‌نویسید که ...",
     "phrase_en": "In your advertisement you write...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -15726,7 +16284,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "In Ihrer Anzeige schreiben Sie, dass das Gerät neu ist.",
     "example_fa": "شما در آگهی‌تان نوشته‌اید که دستگاه نو است.",
     "example_en": "In your advertisement you write that the device is new.",
@@ -15745,7 +16303,12 @@
       "نوشتید"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_in_ihrer_anzeige_schreiben_sie_dass",
+    "alter_text": {
+      "phrase_fa": "در آگهی شما نوشتید که...",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 417,
@@ -15780,12 +16343,13 @@
       "شدم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_leider_musste_ich_feststellen_dass"
   },
   {
     "id": 418,
-    "phrase_de": "Die Erwartungen, die Sie durch die Anzeige wecken,sind...",
-    "phrase_fa": "انتظاراتی که از آگهی شما برمی‌آید... هستند.",
+    "phrase_de": "Die Erwartungen, die Sie durch die Anzeige wecken, sind ...",
+    "phrase_fa": "انتظاراتی که با آگهی‌تان به وجود می‌آورید، ... است.",
     "phrase_en": "The expectations you raise through the advertisement are...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -15795,7 +16359,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Adjektiv oder Partizip II, der Satz ist vollständig",
     "example_de": "Die Erwartungen, die Sie durch die Anzeige wecken, sind zu hoch.",
     "example_fa": "انتظاراتی که شما با آگهی ایجاد می‌کنید، بیش از حد بالاست.",
     "example_en": "The expectations you raise through the advertisement are too high.",
@@ -15817,12 +16381,18 @@
     "formality_pair_id": null,
     "synonym_ids": [
       422
-    ]
+    ],
+    "karte": "ausdruck_erwartungen_die_sie_durch_die_anzeige_wecken_sind",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Die Erwartungen, die Sie durch die Anzeige wecken,sind...",
+      "phrase_fa": "انتظاراتی که از آگهی شما برمی‌آید... هستند."
+    }
   },
   {
     "id": 419,
     "phrase_de": "Wir müssen Sie darüber informieren, dass...",
-    "phrase_fa": "باید به شما اطلاع دهیم که...",
+    "phrase_fa": "باید به شما اطلاع بدهیم که ...",
     "phrase_en": "We must inform you that...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -15851,13 +16421,17 @@
       "دهیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_muessen_sie_darueber_informieren_dass",
+    "alter_text": {
+      "phrase_fa": "باید به شما اطلاع دهیم که..."
+    }
   },
   {
     "id": 420,
-    "phrase_de": "Wir möchten uns darüber beschweren, dass...",
-    "phrase_fa": "می‌خواهیم شکایت کنیم که...",
-    "phrase_en": "We would like to complain that...",
+    "phrase_de": "Ich möchte mich / Wir möchten uns darüber beschweren, dass ...",
+    "phrase_fa": "می‌خواهم / می‌خواهیم شکایت کنم / کنیم از اینکه ...",
+    "phrase_en": "I/We would like to complain that ...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
     "section_title_fa": "نوشتن نامه شکایت,",
@@ -15885,11 +16459,17 @@
       "شکایت"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_moechte_mich_wir_moechten_uns_darueber_beschweren_dass",
+    "alter_text": {
+      "phrase_de": "Wir möchten uns darüber beschweren, dass...",
+      "phrase_fa": "می‌خواهیم شکایت کنیم که...",
+      "phrase_en": "We would like to complain that..."
+    }
   },
   {
     "id": 421,
-    "phrase_de": "Meines/Unseres Erachtens ist es nicht in Ordnung,dass...",
+    "phrase_de": "Meines/Unseres Erachtens ist es nicht in Ordnung, dass...",
     "phrase_fa": "به نظر من/ما درست نیست که...",
     "phrase_en": "In my/our opinion it is not okay that...",
     "section_id": 45,
@@ -15922,11 +16502,15 @@
     "formality_pair_id": null,
     "synonym_ids": [
       423
-    ]
+    ],
+    "karte": "ausdruck_meines_erachtens_ist_es_nicht_in_ordnung_dass",
+    "alter_text": {
+      "phrase_de": "Meines/Unseres Erachtens ist es nicht in Ordnung,dass..."
+    }
   },
   {
     "id": 422,
-    "phrase_de": "Durch Ihre Anzeige wird der Eindruck geweckt,dass...",
+    "phrase_de": "Durch Ihre Anzeige wird der Eindruck geweckt, dass...",
     "phrase_fa": "آگهی شما این تصور را ایجاد می‌کند که...",
     "phrase_en": "Your advertisement creates the impression that...",
     "section_id": 45,
@@ -15959,7 +16543,11 @@
     "formality_pair_id": null,
     "synonym_ids": [
       418
-    ]
+    ],
+    "karte": "ausdruck_durch_ihre_anzeige_wird_der_eindruck_geweckt_dass",
+    "alter_text": {
+      "phrase_de": "Durch Ihre Anzeige wird der Eindruck geweckt,dass..."
+    }
   },
   {
     "id": 423,
@@ -15974,7 +16562,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Unseres Erachtens sollte der Preis niedriger sein.",
     "example_fa": "به نظر ما قیمت باید پایین‌تر باشد.",
     "example_en": "In our opinion the price should be lower.",
@@ -15994,12 +16582,16 @@
     "formality_pair_id": null,
     "synonym_ids": [
       421
-    ]
+    ],
+    "karte": "ausdruck_meines_erachtens",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 424,
     "phrase_de": "Es sind mehrere Mängel in/an... aufgetreten.",
-    "phrase_fa": "چند نقص در/روی... ظاهر شده است.",
+    "phrase_fa": "چند نقص در ... پیدا شده است.",
     "phrase_en": "Several defects have occurred in/on...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16009,7 +16601,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Dativ in der Mitte, der Satz ist vollständig",
     "example_de": "Es sind mehrere Mängel an der Ware aufgetreten.",
     "example_fa": "چندین ایراد در کالا ظاهر شده است.",
     "example_en": "Several defects have occurred in the goods.",
@@ -16030,12 +16622,17 @@
       "ظاهر"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_sind_mehrere_maengel_in_an_aufgetreten",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "چند نقص در/روی... ظاهر شده است."
+    }
   },
   {
     "id": 425,
     "phrase_de": "...ist defekt/funktioniert nicht einwandfrei.",
-    "phrase_fa": "... معیوب است/به درستی کار نمی‌کند.",
+    "phrase_fa": "... خراب است / بی‌نقص کار نمی‌کند.",
     "phrase_en": "... is defective / does not work properly.",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16045,7 +16642,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Der Motor ist defekt und funktioniert nicht einwandfrei.",
     "example_fa": "موتور خراب است و درست کار نمی‌کند.",
     "example_en": "The motor is defective and does not work properly.",
@@ -16066,12 +16663,17 @@
       "نمی‌کند"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ist_defekt_funktioniert_nicht_einwandfrei",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "... معیوب است/به درستی کار نمی‌کند."
+    }
   },
   {
     "id": 426,
     "phrase_de": "Ich muss Sie daher bitten,...",
-    "phrase_fa": "بنابراین باید از شما بخواهم...",
+    "phrase_fa": "بنابراین باید از شما خواهش کنم که ...",
     "phrase_en": "I must therefore ask you to...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16081,7 +16683,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv mit zu (am Ende)",
     "example_de": "Ich muss Sie daher bitten, den Betrag zu erstatten.",
     "example_fa": "بنابراین از شما می‌خواهم که مبلغ را بازپرداخت کنید.",
     "example_en": "I must therefore ask you to refund the amount.",
@@ -16100,7 +16702,12 @@
       "بخواهم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_muss_sie_daher_bitten",
+    "alter_text": {
+      "phrase_fa": "بنابراین باید از شما بخواهم...",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 427,
@@ -16133,12 +16740,13 @@
       "انتظار"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_erwarte_dass"
   },
   {
     "id": 428,
     "phrase_de": "Ich finde es völlig unangebracht, dass...",
-    "phrase_fa": "کاملاً نامناسب می‌دانم که...",
+    "phrase_fa": "به نظرم کاملاً نابجاست که ...",
     "phrase_en": "I find it completely inappropriate that...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16167,12 +16775,16 @@
       "می‌دانم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_finde_es_voellig_unangebracht_dass",
+    "alter_text": {
+      "phrase_fa": "کاملاً نامناسب می‌دانم که..."
+    }
   },
   {
     "id": 429,
     "phrase_de": "Ich war sehr enttäuscht, als...",
-    "phrase_fa": "خیلی ناراحت شدم وقتی که...",
+    "phrase_fa": "خیلی ناامید شدم وقتی ...",
     "phrase_en": "I was very disappointed when...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16182,7 +16794,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "als + Nebensatz (Verb am Ende)",
     "example_de": "Ich war sehr enttäuscht, als die Veranstaltung abgesagt wurde.",
     "example_fa": "خیلی ناامید شدم وقتی برنامه لغو شد.",
     "example_en": "I was very disappointed when the event was cancelled.",
@@ -16202,12 +16814,17 @@
       "وقتی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ich_war_sehr_enttaeuscht_als",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "خیلی ناراحت شدم وقتی که..."
+    }
   },
   {
     "id": 430,
     "phrase_de": "Wir haben darauf hingewiesen, dass...",
-    "phrase_fa": "ما اشاره کردیم که...",
+    "phrase_fa": "ما تذکر داده‌ایم که ...",
     "phrase_en": "We pointed out that...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16236,12 +16853,16 @@
       "کردیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_haben_darauf_hingewiesen_dass",
+    "alter_text": {
+      "phrase_fa": "ما اشاره کردیم که..."
+    }
   },
   {
     "id": 431,
     "phrase_de": "Deshalb möchte ich Sie auffordern,...",
-    "phrase_fa": "بنابراین می‌خواهم از شما بخواهم...",
+    "phrase_fa": "به همین دلیل از شما می‌خواهم که ...",
     "phrase_en": "Therefore I would like to urge you to...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16251,7 +16872,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv mit zu (am Ende)",
     "example_de": "Deshalb möchte ich Sie auffordern, den Schaden zu beheben.",
     "example_fa": "به همین دلیل از شما می‌خواهم که خسارت را جبران کنید.",
     "example_en": "Therefore I would like to urge you to repair the damage.",
@@ -16271,12 +16892,17 @@
       "بخواهم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_deshalb_moechte_ich_sie_auffordern",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "بنابراین می‌خواهم از شما بخواهم..."
+    }
   },
   {
     "id": 432,
     "phrase_de": "Wir sind enttäuscht, dass...",
-    "phrase_fa": "ما ناامید هستیم که...",
+    "phrase_fa": "ما ناامید شده‌ایم که ...",
     "phrase_en": "We are disappointed that...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16305,12 +16931,16 @@
       "هستیم"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_wir_sind_enttaeuscht_dass",
+    "alter_text": {
+      "phrase_fa": "ما ناامید هستیم که..."
+    }
   },
   {
     "id": 433,
     "phrase_de": "Bitte..., andernfalls/sonst werde ich ...",
-    "phrase_fa": "لطفاً...، در غیر این صورت/اگرنه من...",
+    "phrase_fa": "لطفاً ...، در غیر این صورت / وگرنه من ...",
     "phrase_en": "Please..., otherwise I will...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16320,7 +16950,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Imperativ in der Mitte, am Ende Infinitiv",
     "example_de": "Bitte antworten Sie bald, andernfalls werde ich mich an den Verbraucherschutz wenden.",
     "example_fa": "لطفاً به‌زودی پاسخ دهید، در غیر این صورت به سازمان حمایت از مصرف‌کننده مراجعه خواهم کرد.",
     "example_en": "Please reply soon, otherwise I will contact consumer protection.",
@@ -16341,12 +16971,17 @@
       "اگرنه"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_bitte_andernfalls_sonst_werde_ich",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "لطفاً...، در غیر این صورت/اگرنه من..."
+    }
   },
   {
     "id": 434,
     "phrase_de": "Bitte kümmern Sie sich darum, dass...",
-    "phrase_fa": "لطفاً به این موضوع رسیدگی کنید که...",
+    "phrase_fa": "لطفاً ترتیبی بدهید که ...",
     "phrase_en": "Please see to it that...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16376,12 +17011,16 @@
       "رسیدگی"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_bitte_kuemmern_sie_sich_darum_dass",
+    "alter_text": {
+      "phrase_fa": "لطفاً به این موضوع رسیدگی کنید که..."
+    }
   },
   {
     "id": 435,
     "phrase_de": "Es wurde nichts/bisher leider nichts/wenig unternommen.",
-    "phrase_fa": "هیچ کاری/تا کنون هیچ/کمی انجام نشده است.",
+    "phrase_fa": "هیچ اقدامی نشده است. / تا حالا متأسفانه هیچ اقدامی / اقدام چندانی نشده است.",
     "phrase_en": "Nothing / unfortunately little has been done so far.",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16391,7 +17030,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Bisher wurde leider nichts unternommen.",
     "example_fa": "تاکنون متأسفانه هیچ اقدامی صورت نگرفته است.",
     "example_en": "Unfortunately nothing has been done so far.",
@@ -16413,13 +17052,18 @@
       "انجام"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_es_wurde_nichts_bisher_leider_nichts_wenig_unternommen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "هیچ کاری/تا کنون هیچ/کمی انجام نشده است."
+    }
   },
   {
     "id": 436,
     "phrase_de": "Eine Behebung der Mängel sollte...",
-    "phrase_fa": "اصلاح نقص‌ها باید...",
-    "phrase_en": "A rectification of the defects should...",
+    "phrase_fa": "رفع نقص‌ها باید ...",
+    "phrase_en": "The defects should be rectified ...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
     "section_title_fa": "نوشتن نامه شکایت,",
@@ -16428,7 +17072,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Infinitiv am Ende",
     "example_de": "Eine Behebung der Mängel sollte bis Ende der Woche erfolgen.",
     "example_fa": "رفع ایرادها باید تا پایان هفته انجام شود.",
     "example_en": "A rectification of the defects should be done by the end of the week.",
@@ -16447,12 +17091,18 @@
       "نقص‌ها"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_eine_behebung_der_maengel_sollte",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "اصلاح نقص‌ها باید...",
+      "phrase_en": "A rectification of the defects should..."
+    }
   },
   {
     "id": 437,
     "phrase_de": "Kommen Sie unserer Aufforderung umgehend/ bis...nach.",
-    "phrase_fa": "به درخواست ما فوراً/تا... عمل کنید.",
+    "phrase_fa": "به درخواست ما بی‌درنگ / تا ... عمل کنید.",
     "phrase_en": "Comply with our request immediately / by...",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16462,7 +17112,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Zeitangabe in der Mitte, der Satz ist vollständig",
     "example_de": "Kommen Sie unserer Aufforderung bitte bis Freitag nach.",
     "example_fa": "لطفاً تا جمعه به درخواست ما عمل کنید.",
     "example_en": "Please comply with our request by Friday.",
@@ -16482,12 +17132,17 @@
       "عمل"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_kommen_sie_unserer_aufforderung_umgehend_bis_nach",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "به درخواست ما فوراً/تا... عمل کنید."
+    }
   },
   {
     "id": 438,
     "phrase_de": "...ist dringend notwendig.",
-    "phrase_fa": "... خیلی ضروری است.",
+    "phrase_fa": "... فوراً لازم است.",
     "phrase_en": "... is urgently necessary.",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16497,7 +17152,7 @@
     "register": "formal",
     "cefr_level": "A2",
     "topic": "brief_formell",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Eine schnelle Lösung ist dringend notwendig.",
     "example_fa": "یک راه‌حل سریع فوراً لازم است.",
     "example_en": "A quick solution is urgently necessary.",
@@ -16515,12 +17170,17 @@
       "ضروری"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_ist_dringend_notwendig",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "... خیلی ضروری است."
+    }
   },
   {
     "id": 439,
     "phrase_de": "Könnten Sie bitte die Mängel an... beseitigen?",
-    "phrase_fa": "لطفاً می‌توانید نقص‌های... را برطرف کنید؟",
+    "phrase_fa": "می‌شود لطفاً نقص‌های ... را برطرف کنید؟",
     "phrase_en": "Could you please eliminate the defects on...?",
     "section_id": 45,
     "section_title_de": "einen Beschwerdebrief schreiben",
@@ -16530,7 +17190,7 @@
     "register": "formal",
     "cefr_level": "C1",
     "topic": "brief_formell",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "an + Nomen im Dativ in der Mitte, der Satz ist vollständig",
     "example_de": "Könnten Sie bitte die Mängel an der Wohnung beseitigen?",
     "example_fa": "می‌شود لطفاً ایرادهای آپارتمان را برطرف کنید؟",
     "example_en": "Could you please eliminate the defects in the flat?",
@@ -16551,7 +17211,12 @@
       "برطرف"
     ],
     "formality_pair_id": null,
-    "synonym_ids": []
+    "synonym_ids": [],
+    "karte": "ausdruck_koennten_sie_bitte_die_maengel_an_beseitigen",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "لطفاً می‌توانید نقص‌های... را برطرف کنید؟"
+    }
   },
   {
     "id": 440,
