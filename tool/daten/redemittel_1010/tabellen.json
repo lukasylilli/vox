@@ -1,5 +1,5 @@
 {
- "_hinweis": "Tabellen für tool/redemittel_1010_bauen.py: links = Wort ⇒ Karten-id in der passenden Bedeutung; links_zeile = Ausnahme je Zeile (null = kein Link); ipa = Wortformen; sprich = Lautschrift-Text, wenn die Zeile Varianten hat; gemeinsam = Zeile ⇒ vorhandene Karte (eine Karte, mehrere Decks); anmerkung = Variante, die der gemeinsamen Karte fehlt; en = korrigierte englische Bedeutung; zusammen = mehrere Zeilen, eine Karte; satz_falsch = Deck-Satz sprachlich falsch, nicht auf die Karte übernommen.",
+ "_hinweis": "Tabellen für tool/redemittel_1010_bauen.py: links = Wort ⇒ Karten-id in der passenden Bedeutung; links_zeile = Ausnahme je Zeile (null = kein Link); ipa = Wortformen; sprich = Lautschrift-Text, wenn die Zeile Varianten hat; gemeinsam = Zeile ⇒ vorhandene Karte (eine Karte, mehrere Decks); anmerkung = Variante, die der gemeinsamen Karte fehlt; en = korrigierte englische Bedeutung; zusammen = mehrere Zeilen, eine Karte; satz_falsch = Deck-Satz sprachlich falsch, nicht auf die Karte übernommen. deck_neu = Korrektur einzelner Deck-Felder (Lukas 2026-12-23: Fehler dürfen korrigiert werden; alter Text bleibt in alter_text).",
  "links": {
   "sein": "verb_sein",
   "finden": "verb_finden_3",
@@ -417,7 +417,21 @@
    69
   ]
  },
- "satz_falsch": [
-  70
- ]
+ "satz_falsch": [],
+ "deck_neu": {
+  "14": {
+   "phrase_de": "... halte ich für positiv/interessant/..., da ..."
+  },
+  "131": {
+   "phrase_fa": "چیزی که علیه آن است این است که ..."
+  },
+  "70": {
+   "example_de": "Ich fände es logischer, mehr Investitionen in die Bildung als Konsequenz daraus zu ziehen.",
+   "example_fa": "به نظرم منطقی‌تر است که نتیجه‌ی آن سرمایه‌گذاری بیشتر در آموزش باشد.",
+   "example_en": "I would find it more logical to draw more investment in education as a consequence from it."
+  },
+  "112": {
+   "example_de": "Bei uns wird auf Pünktlichkeit großer Wert gelegt."
+  }
+ }
 }

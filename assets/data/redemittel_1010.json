@@ -48,7 +48,7 @@
     "register": "neutral",
     "cefr_level": "C1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Meiner Meinung nach ist Radfahren gesünder als Autofahren.",
     "example_fa": "به نظر من دوچرخه‌سواری سالم‌تر از رانندگی است.",
     "example_en": "In my opinion, cycling is healthier than driving.",
@@ -68,7 +68,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_meiner_meinung_nach"
+    "karte": "ausdruck_meiner_meinung_nach",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 3,
@@ -107,7 +110,7 @@
   {
     "id": 4,
     "phrase_de": "Meines Erachtens ist das...",
-    "phrase_fa": "به نظر من این...",
+    "phrase_fa": "به نظر من این ... است.",
     "phrase_en": "In my view, this is...",
     "section_id": 0,
     "section_title_de": "Meinungen ausdrücken",
@@ -117,7 +120,7 @@
     "register": "neutral",
     "cefr_level": "C1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Artikel und Nomen im Nominativ (mit Adjektiv)",
     "example_de": "Meines Erachtens ist das eine sehr gefährliche Entwicklung.",
     "example_fa": "به نظر من این یک روند بسیار خطرناک است.",
     "example_en": "In my view, that is a very dangerous development.",
@@ -136,7 +139,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_meines_erachtens_ist_das"
+    "karte": "ausdruck_meines_erachtens_ist_das",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "به نظر من این..."
+    }
   },
   {
     "id": 5,
@@ -246,7 +253,7 @@
   },
   {
     "id": 8,
-    "phrase_de": "Ich bin da geteilter Meinung: Auf der einen Seite... auf der anderen Seite...",
+    "phrase_de": "Ich bin da geteilter Meinung: Auf der einen Seite ..., auf der anderen Seite ...",
     "phrase_fa": "من در این موضوع دو نظر دارم: از یک طرف... از طرف دیگر...",
     "phrase_en": "I have mixed feelings about this: on the one hand... on the other hand...",
     "section_id": 0,
@@ -257,7 +264,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion) — in beiden Teilen",
     "example_de": "Ich bin da geteilter Meinung: Auf der einen Seite spart man Zeit, auf der anderen Seite verliert man den persönlichen Kontakt.",
     "example_fa": "من در این باره دو نظر دارم: از یک طرف در وقت صرفه‌جویی می‌شود، از طرف دیگر ارتباط شخصی از دست می‌رود.",
     "example_en": "I have mixed feelings about this: on the one hand you save time, on the other hand you lose personal contact.",
@@ -279,7 +286,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_bin_da_geteilter_meinung_auf_der_einen_seite_auf_der_anderen_seite"
+    "karte": "ausdruck_ich_bin_da_geteilter_meinung_auf_der_einen_seite_auf_der_anderen_seite",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_de": "Ich bin da geteilter Meinung: Auf der einen Seite... auf der anderen Seite..."
+    }
   },
   {
     "id": 9,
@@ -386,8 +397,8 @@
   },
   {
     "id": 12,
-    "phrase_de": "hat folgenden Grund/folgende Gründe....",
-    "phrase_fa": "به دلیل/دلایل زیر...",
+    "phrase_de": "... hat folgenden Grund / folgende Gründe: ...",
+    "phrase_fa": "... دلیل زیر / دلایل زیر را دارد: ...",
     "phrase_en": "has the following reason(s)...",
     "section_id": 1,
     "section_title_de": "eine Begründung ausdrücken",
@@ -397,7 +408,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nach dem Doppelpunkt: Hauptsatz",
     "example_de": "Meine Entscheidung hat folgenden Grund: Ich möchte mehr Zeit für die Familie haben.",
     "example_fa": "تصمیم من دلیل زیر را دارد: می‌خواهم وقت بیشتری برای خانواده داشته باشم.",
     "example_en": "My decision has the following reason: I want to have more time for my family.",
@@ -420,7 +431,12 @@
     "synonym_ids": [
       13
     ],
-    "karte": "ausdruck_hat_folgenden_grund_folgende_gruende"
+    "karte": "ausdruck_hat_folgenden_grund_folgende_gruende",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "hat folgenden Grund/folgende Gründe....",
+      "phrase_fa": "به دلیل/دلایل زیر..."
+    }
   },
   {
     "id": 13,
@@ -435,7 +451,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Dazu möchte ich folgende Gründe anführen: erstens die Kosten und zweitens die Zeit.",
     "example_fa": "در این خصوص می‌خواهم دلایل زیر را بیان کنم: نخست هزینه و دوم زمان.",
     "example_en": "I would like to give the following reasons for this: firstly the costs and secondly the time.",
@@ -460,11 +476,14 @@
     "synonym_ids": [
       12
     ],
-    "karte": "ausdruck_dazu_moechte_ich_folgende_gruende_anfuehren"
+    "karte": "ausdruck_dazu_moechte_ich_folgende_gruende_anfuehren",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste"
+    }
   },
   {
     "id": 14,
-    "phrase_de": "... halte ich für positiv/interessant/.... da...",
+    "phrase_de": "... halte ich für positiv/interessant/..., da ...",
     "phrase_fa": "... را مثبت/جالب می‌دانم زیرا...",
     "phrase_en": "I consider ... positive/interesting, because...",
     "section_id": 1,
@@ -475,7 +494,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "weil / da + Nebensatz (Verb am Ende)",
     "example_de": "Diese Idee halte ich für positiv, da sie vielen Menschen hilft.",
     "example_fa": "این ایده را مثبت می‌دانم، زیرا به بسیاری از مردم کمک می‌کند.",
     "example_en": "I consider this idea positive, because it helps many people.",
@@ -497,12 +516,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_halte_ich_fuer_positiv_negativ_interessant_da_weil"
+    "karte": "ausdruck_halte_ich_fuer_positiv_negativ_interessant_da_weil",
+    "alter_text": {
+      "phrase_de": "... halte ich für positiv/interessant/.... da...",
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 15,
     "phrase_de": "Ich... nicht so gerne, weil...",
-    "phrase_fa": "من ... را دوست ندارم، چون...",
+    "phrase_fa": "من ... را زیاد دوست ندارم، چون ...",
     "phrase_en": "I don't really like to..., because...",
     "section_id": 1,
     "section_title_de": "eine Begründung ausdrücken",
@@ -532,7 +555,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_nicht_so_gerne_weil"
+    "karte": "ausdruck_ich_nicht_so_gerne_weil",
+    "alter_text": {
+      "phrase_fa": "من ... را دوست ندارم، چون..."
+    }
   },
   {
     "id": 16,
@@ -547,7 +573,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "Nomen im Nominativ, dann denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Am wichtigsten ist für mich die Gesundheit, denn ohne sie ist alles andere wertlos.",
     "example_fa": "مهم‌ترین چیز برای من سلامتی است، زیرا بدون آن هر چیز دیگری بی‌ارزش است.",
     "example_en": "The most important thing for me is health, because without it everything else is worthless.",
@@ -568,7 +594,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_am_wichtigsten_ist_fuer_mich_denn"
+    "karte": "ausdruck_am_wichtigsten_ist_fuer_mich_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)"
+    }
   },
   {
     "id": 17,
@@ -618,7 +647,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Der Meinung bin ich auch, das sollten wir sofort ändern.",
     "example_fa": "من هم همین نظر را دارم، باید فوراً این را تغییر دهیم.",
     "example_en": "I share that opinion too; we should change that immediately.",
@@ -638,7 +667,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_meinung_bin_ich_auch"
+    "karte": "ausdruck_meinung_bin_ich_auch",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 19,
@@ -653,7 +685,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "weil + Nebensatz (Verb am Ende)",
+    "structure_after": "da + Nebensatz (Verb am Ende)",
     "example_de": "Das ist auch meine Meinung, da wir so alle Zeit sparen.",
     "example_fa": "این نظر من هم هست، زیرا این‌طور همه در وقت صرفه‌جویی می‌کنیم.",
     "example_en": "That's my opinion too, since this way we all save time.",
@@ -673,7 +705,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ist_auch_meine_meinung_da"
+    "karte": "ausdruck_ist_auch_meine_meinung_da",
+    "alter_text": {
+      "structure_after": "weil + Nebensatz (Verb am Ende)"
+    }
   },
   {
     "id": 20,
@@ -688,7 +723,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich bin ganz deiner Meinung, das Projekt ist eine gute Idee.",
     "example_fa": "من کاملاً با نظر تو موافقم، این پروژه ایده خوبی است.",
     "example_en": "I completely agree with you; the project is a good idea.",
@@ -708,7 +743,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_bin_ganz_deiner_ihrer_meinung"
+    "karte": "ausdruck_ich_bin_ganz_deiner_ihrer_meinung",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 21,
@@ -723,7 +761,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Das stimmt, so haben wir es letztes Jahr auch gemacht.",
     "example_fa": "درست است، ما پارسال هم همین کار را کردیم.",
     "example_en": "That's true; that's how we did it last year too.",
@@ -744,7 +782,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_stimmt_das_ist_richtig"
+    "karte": "ausdruck_stimmt_das_ist_richtig",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 22,
@@ -759,7 +800,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Das ist eine gute Idee, lass uns das gleich ausprobieren.",
     "example_fa": "این ایده خوبی است، بیا همین حالا امتحانش کنیم.",
     "example_en": "That's a good idea; let's try it right away.",
@@ -779,7 +820,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ist_eine_gute_idee"
+    "karte": "ausdruck_ist_eine_gute_idee",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 23,
@@ -829,7 +873,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ja, das sehe ich auch so, wir brauchen mehr Grünflächen in der Stadt.",
     "example_fa": "بله، من هم همین‌طور فکر می‌کنم، ما به فضای سبز بیشتری در شهر نیاز داریم.",
     "example_en": "Yes, I see it the same way; we need more green spaces in the city.",
@@ -849,11 +893,14 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ja_das_sehe_ich_auch_so"
+    "karte": "ausdruck_ja_das_sehe_ich_auch_so",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 25,
-    "phrase_de": "Ich finde,... hat damit recht, dass.",
+    "phrase_de": "Ich finde, ... hat damit recht, dass ...",
     "phrase_fa": "من فکر می‌کنم ... درست می‌گوید که...",
     "phrase_en": "I think ... is right about the fact that...",
     "section_id": 2,
@@ -885,7 +932,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_finde_hat_damit_recht_dass"
+    "karte": "ausdruck_ich_finde_hat_damit_recht_dass",
+    "alter_text": {
+      "phrase_de": "Ich finde,... hat damit recht, dass."
+    }
   },
   {
     "id": 26,
@@ -900,7 +950,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Da hast du völlig recht, das hätte ich auch nicht anders gemacht.",
     "example_fa": "کاملاً حق با توست، من هم طور دیگری عمل نمی‌کردم.",
     "example_en": "You're absolutely right about that; I wouldn't have done it differently either.",
@@ -922,11 +972,14 @@
     "synonym_ids": [
       27
     ],
-    "karte": "ausdruck_da_hast_du_haben_sie_voellig_recht"
+    "karte": "ausdruck_da_hast_du_haben_sie_voellig_recht",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 27,
-    "phrase_de": "Da kann ich dir/Ihnen nur völlig recht geben, denn",
+    "phrase_de": "Da kann ich dir/Ihnen nur völlig recht geben, denn ...",
     "phrase_fa": "در این خصوص کاملاً با شما موافقم، زیرا...",
     "phrase_en": "I can only completely agree with you there, because...",
     "section_id": 2,
@@ -937,7 +990,7 @@
     "register": "colloquial",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Da kann ich dir nur völlig recht geben, denn Pünktlichkeit ist sehr wichtig.",
     "example_fa": "در این مورد کاملاً با تو موافقم، زیرا وقت‌شناسی بسیار مهم است.",
     "example_en": "I can only completely agree with you there, because punctuality is very important.",
@@ -960,11 +1013,15 @@
     "synonym_ids": [
       26
     ],
-    "karte": "ausdruck_da_kann_ich_dir_ihnen_nur_voellig_recht_geben_denn"
+    "karte": "ausdruck_da_kann_ich_dir_ihnen_nur_voellig_recht_geben_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+      "phrase_de": "Da kann ich dir/Ihnen nur völlig recht geben, denn"
+    }
   },
   {
     "id": 28,
-    "phrase_de": "Ich kann die Ansicht gut verstehen, denn",
+    "phrase_de": "Ich kann die Ansicht gut verstehen, denn ...",
     "phrase_fa": "من این نظر را خوب درک می‌کنم، زیرا...",
     "phrase_en": "I can well understand that view, because...",
     "section_id": 2,
@@ -975,7 +1032,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Ich kann die Ansicht gut verstehen, denn die Situation ist wirklich schwierig.",
     "example_fa": "من این نظر را خوب درک می‌کنم، زیرا وضعیت واقعاً دشوار است.",
     "example_en": "I can well understand that view, because the situation is really difficult.",
@@ -997,11 +1054,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_kann_die_ansicht_gut_verstehen_denn"
+    "karte": "ausdruck_ich_kann_die_ansicht_gut_verstehen_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+      "phrase_de": "Ich kann die Ansicht gut verstehen, denn"
+    }
   },
   {
     "id": 29,
-    "phrase_de": "Da/Dem kann ich mich nur anschließen",
+    "phrase_de": "Da/Dem kann ich mich nur anschließen.",
     "phrase_fa": "من هم با این موافقم",
     "phrase_en": "I can only agree with that.",
     "section_id": 2,
@@ -1012,7 +1073,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Dem kann ich mich nur anschließen, wir sollten sofort handeln.",
     "example_fa": "من هم کاملاً با این موافقم، باید فوراً اقدام کنیم.",
     "example_en": "I can only agree with that; we should act immediately.",
@@ -1031,7 +1092,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_da_dem_kann_ich_mich_nur_anschliessen"
+    "karte": "ausdruck_da_dem_kann_ich_mich_nur_anschliessen",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Da/Dem kann ich mich nur anschließen"
+    }
   },
   {
     "id": 30,
@@ -1104,8 +1169,8 @@
   },
   {
     "id": 32,
-    "phrase_de": "... stimme ich zu",
-    "phrase_fa": "... را قبول دارم",
+    "phrase_de": "... stimme ich zu.",
+    "phrase_fa": "با ... موافقم.",
     "phrase_en": "I agree with...",
     "section_id": 2,
     "section_title_de": "Zustimmung ausdrücken",
@@ -1115,7 +1180,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "das Nomen im Dativ steht davor, der Satz ist vollständig",
     "example_de": "Deinem Vorschlag stimme ich zu.",
     "example_fa": "با پیشنهاد تو موافقم.",
     "example_en": "I agree with your suggestion.",
@@ -1134,7 +1199,12 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_stimme_ich_zu"
+    "karte": "ausdruck_stimme_ich_zu",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "... stimme ich zu",
+      "phrase_fa": "... را قبول دارم"
+    }
   },
   {
     "id": 33,
@@ -1149,7 +1219,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Das kann ich nur bestätigen, die Qualität ist wirklich ausgezeichnet.",
     "example_fa": "من فقط می‌توانم این را تأیید کنم، کیفیت واقعاً عالی است.",
     "example_en": "I can only confirm that; the quality is really excellent.",
@@ -1170,7 +1240,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_kann_ich_nur_bestaetigen"
+    "karte": "ausdruck_kann_ich_nur_bestaetigen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 34,
@@ -1185,7 +1258,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ja, das kann ich mir gut vorstellen, das wäre eine praktische Lösung.",
     "example_fa": "بله، می‌توانم این را خوب تصور کنم، این راه‌حل عملی‌ای خواهد بود.",
     "example_en": "Yes, I can well imagine that; that would be a practical solution.",
@@ -1205,11 +1278,14 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ja_das_kann_ich_mir_gut_vorstellen"
+    "karte": "ausdruck_ja_das_kann_ich_mir_gut_vorstellen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 35,
-    "phrase_de": "Ich stimme dir/Ihnen/... zu, denn/da",
+    "phrase_de": "Ich stimme dir/Ihnen/... zu, denn/da ...",
     "phrase_fa": "من با شما موافقم، زیرا...",
     "phrase_en": "I agree with you, because...",
     "section_id": 2,
@@ -1220,7 +1296,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2) oder da + Nebensatz (Verb am Ende)",
     "example_de": "Ich stimme dir zu, denn dein Plan spart uns viel Arbeit.",
     "example_fa": "با تو موافقم، زیرا نقشه‌ات کار زیادی را برای ما کم می‌کند.",
     "example_en": "I agree with you, because your plan saves us a lot of work.",
@@ -1240,12 +1316,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_stimme_dir_ihnen_zu_denn_da"
+    "karte": "ausdruck_ich_stimme_dir_ihnen_zu_denn_da",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+      "phrase_de": "Ich stimme dir/Ihnen/... zu, denn/da"
+    }
   },
   {
     "id": 36,
     "phrase_de": "Ich finde es auch (nicht) richtig, dass...",
-    "phrase_fa": "من هم (نه) درست می‌دانم که...",
+    "phrase_fa": "من هم درست (نمی)دانم که ...",
     "phrase_en": "I (don't) think it's right either that...",
     "section_id": 2,
     "section_title_de": "Zustimmung ausdrücken",
@@ -1275,12 +1355,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_finde_es_auch_nicht_richtig_dass"
+    "karte": "ausdruck_ich_finde_es_auch_nicht_richtig_dass",
+    "alter_text": {
+      "phrase_fa": "من هم (نه) درست می‌دانم که..."
+    }
   },
   {
     "id": 37,
-    "phrase_de": "Ich bin der gleichen Meinung/Ansicht wie..... da.",
-    "phrase_fa": "من با نظر شما موافقم زیرا...",
+    "phrase_de": "Ich bin der gleichen Meinung/Ansicht wie ..., da ...",
+    "phrase_fa": "من با ... هم‌نظرم، زیرا ...",
     "phrase_en": "I am of the same opinion as..., since...",
     "section_id": 2,
     "section_title_de": "Zustimmung ausdrücken",
@@ -1290,7 +1373,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "Nomen im Nominativ, dann da + Nebensatz (Verb am Ende)",
     "example_de": "Ich bin der gleichen Meinung wie mein Bruder, da wir ähnliche Erfahrungen gemacht haben.",
     "example_fa": "من با برادرم هم‌عقیده‌ام، زیرا تجربه‌های مشابهی داشته‌ایم.",
     "example_en": "I am of the same opinion as my brother, since we've had similar experiences.",
@@ -1311,12 +1394,17 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_bin_der_gleichen_meinung_ansicht_wie_da"
+    "karte": "ausdruck_ich_bin_der_gleichen_meinung_ansicht_wie_da",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+      "phrase_de": "Ich bin der gleichen Meinung/Ansicht wie..... da.",
+      "phrase_fa": "من با نظر شما موافقم زیرا..."
+    }
   },
   {
     "id": 38,
     "phrase_de": "Für mich klingt einleuchtend/überzeugend, wie...",
-    "phrase_fa": "برای من منطقی و قانع‌کننده به نظر می‌رسد، زیرا...",
+    "phrase_fa": "برای من منطقی / قانع‌کننده به نظر می‌رسد که چطور ...",
     "phrase_en": "It sounds plausible/convincing to me how...",
     "section_id": 2,
     "section_title_de": "Zustimmung ausdrücken",
@@ -1326,7 +1414,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "wie + Nebensatz (Verb am Ende)",
     "example_de": "Für mich klingt überzeugend, wie sie ihre Argumente aufgebaut hat.",
     "example_fa": "برای من قانع‌کننده است که چگونه او استدلال‌هایش را چیده است.",
     "example_en": "It sounds convincing to me how she built up her arguments.",
@@ -1349,11 +1437,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_fuer_mich_klingt_einleuchtend_ueberzeugend_wie"
+    "karte": "ausdruck_fuer_mich_klingt_einleuchtend_ueberzeugend_wie",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+      "phrase_fa": "برای من منطقی و قانع‌کننده به نظر می‌رسد، زیرا..."
+    }
   },
   {
     "id": 39,
-    "phrase_de": "Das leuchtet mir ein und ich finde auch, dass",
+    "phrase_de": "Das leuchtet mir ein und ich finde auch, dass ...",
     "phrase_fa": "این برای من منطقی است و من هم فکر می‌کنم که...",
     "phrase_en": "That makes sense to me, and I also think that...",
     "section_id": 2,
@@ -1384,12 +1476,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_leuchtet_mir_ein_und_ich_finde_auch_dass"
+    "karte": "ausdruck_leuchtet_mir_ein_und_ich_finde_auch_dass",
+    "alter_text": {
+      "phrase_de": "Das leuchtet mir ein und ich finde auch, dass"
+    }
   },
   {
     "id": 40,
-    "phrase_de": "hat nicht ganz unrecht, wenn er/sie auf... hinweist.",
-    "phrase_fa": "در این مورد اشتباه نمی‌کند، وقتی اشاره می‌کند که...",
+    "phrase_de": "... hat nicht ganz unrecht, wenn er/sie auf ... hinweist.",
+    "phrase_fa": "... چندان بی‌راه نمی‌گوید وقتی به ... اشاره می‌کند.",
     "phrase_en": "isn't entirely wrong when he/she points out...",
     "section_id": 2,
     "section_title_de": "Zustimmung ausdrücken",
@@ -1399,7 +1494,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "wenn + Nebensatz (Verb am Ende)",
+    "structure_after": "auf + Nomen im Akkusativ, am Ende hinweist",
     "example_de": "Die Autorin hat nicht ganz unrecht, wenn sie auf die Risiken hinweist.",
     "example_fa": "نویسنده کاملاً بی‌راه نمی‌گوید وقتی به خطرها اشاره می‌کند.",
     "example_en": "The author isn't entirely wrong when she points out the risks.",
@@ -1421,12 +1516,17 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_hat_nicht_ganz_unrecht_wenn_er_sie_auf_hinweist"
+    "karte": "ausdruck_hat_nicht_ganz_unrecht_wenn_er_sie_auf_hinweist",
+    "alter_text": {
+      "structure_after": "wenn + Nebensatz (Verb am Ende)",
+      "phrase_de": "hat nicht ganz unrecht, wenn er/sie auf... hinweist.",
+      "phrase_fa": "در این مورد اشتباه نمی‌کند، وقتی اشاره می‌کند که..."
+    }
   },
   {
     "id": 41,
-    "phrase_de": "Die Sichtweise würde ich unterstützen, denn",
-    "phrase_fa": "من این دیدگاه را حمایت می‌کنم، زیرا...",
+    "phrase_de": "Die Sichtweise würde ich unterstützen, denn ...",
+    "phrase_fa": "از این دیدگاه حمایت می‌کنم، زیرا ...",
     "phrase_en": "I would support that perspective, because...",
     "section_id": 2,
     "section_title_de": "Zustimmung ausdrücken",
@@ -1436,7 +1536,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Diese Sichtweise würde ich unterstützen, denn sie berücksichtigt alle Beteiligten.",
     "example_fa": "من این دیدگاه را حمایت می‌کنم، زیرا همه طرف‌ها را در نظر می‌گیرد.",
     "example_en": "I would support this perspective, because it takes all parties into account.",
@@ -1457,12 +1557,17 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_sichtweise_wuerde_ich_unterstuetzen_denn"
+    "karte": "ausdruck_sichtweise_wuerde_ich_unterstuetzen_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+      "phrase_de": "Die Sichtweise würde ich unterstützen, denn",
+      "phrase_fa": "من این دیدگاه را حمایت می‌کنم، زیرا..."
+    }
   },
   {
     "id": 42,
-    "phrase_de": "...finde ich gut, aber Das finde ich nicht so gut.",
-    "phrase_fa": "من این را خوب می‌دانم، اما  من این را خیلی خوب نمی‌دانم.",
+    "phrase_de": "... finde ich gut, aber ... finde ich nicht so gut.",
+    "phrase_fa": "... به نظرم خوب است، اما ... به نظرم چندان خوب نیست.",
     "phrase_en": "I like ..., but this I don't like so much.",
     "section_id": 3,
     "section_title_de": "Widerspruch/Ablehnung ausdrücken",
@@ -1472,7 +1577,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "zwei Nomen im Akkusativ (am Anfang und nach aber)",
     "example_de": "Deinen ersten Vorschlag finde ich gut, aber den zweiten finde ich nicht so gut.",
     "example_fa": "پیشنهاد اول تو را خوب می‌دانم، اما دومی را خیلی خوب نمی‌دانم.",
     "example_en": "I like your first suggestion, but I don't like the second one so much.",
@@ -1493,11 +1598,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_finde_ich_gut_aber_finde_ich_nicht_so_gut"
+    "karte": "ausdruck_finde_ich_gut_aber_finde_ich_nicht_so_gut",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "...finde ich gut, aber Das finde ich nicht so gut.",
+      "phrase_fa": "من این را خوب می‌دانم، اما  من این را خیلی خوب نمی‌دانم."
+    }
   },
   {
     "id": 43,
-    "phrase_de": "Ich finde aber, dass... ...",
+    "phrase_de": "Ich finde aber, dass ...",
     "phrase_fa": "اما من فکر می‌کنم که...",
     "phrase_en": "But I think that...",
     "section_id": 3,
@@ -1527,7 +1637,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_finde_aber_dass"
+    "karte": "ausdruck_ich_finde_aber_dass",
+    "alter_text": {
+      "phrase_de": "Ich finde aber, dass... ..."
+    }
   },
   {
     "id": 44,
@@ -1542,7 +1655,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Das ist sicher richtig, allerdings fehlt uns dafür die Zeit.",
     "example_fa": "این مطمئناً درست است، اما ما برای آن وقت نداریم.",
     "example_en": "That's certainly right, however we don't have the time for it.",
@@ -1562,11 +1675,14 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ist_sicher_richtig_allerdings"
+    "karte": "ausdruck_ist_sicher_richtig_allerdings",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 45,
-    "phrase_de": "Der Meinung bin ich auch, aber",
+    "phrase_de": "Der Meinung bin ich auch, aber ...",
     "phrase_fa": "من هم این نظر را دارم، اما...",
     "phrase_en": "I share that opinion too, but...",
     "section_id": 3,
@@ -1577,7 +1693,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Hauptsatz: Subjekt, dann Verb (Position 2)",
     "example_de": "Der Meinung bin ich auch, aber wir sollten es langsam angehen.",
     "example_fa": "من هم همین نظر را دارم، اما باید آهسته پیش برویم.",
     "example_en": "I share that opinion too, but we should take it slowly.",
@@ -1596,13 +1712,17 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_meinung_bin_ich_auch_aber"
+    "karte": "ausdruck_meinung_bin_ich_auch_aber",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Der Meinung bin ich auch, aber"
+    }
   },
   {
     "id": 46,
-    "phrase_de": "Dem/Dieser Meinung kann ich nicht/nur bedingt/",
-    "phrase_fa": "من نمی‌توانم/تنها تا حدودی/فقط تا حدی با این نظر موافق باشم، زیرا...",
-    "phrase_en": "I can't / can only conditionally agree with that opinion...",
+    "phrase_de": "Dem/Dieser Meinung kann ich nicht/nur bedingt/nur teilweise zustimmen, da ...",
+    "phrase_fa": "با این نظر نمی‌توانم / فقط به‌طور مشروط / فقط تا حدی می‌توانم موافقت کنم، زیرا ...",
+    "phrase_en": "I cannot / can only conditionally / can only partly agree with that / this opinion, since...",
     "section_id": 3,
     "section_title_de": "Widerspruch/Ablehnung ausdrücken",
     "section_title_fa": "ابراز مخالفت/رد",
@@ -1611,7 +1731,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "da + Nebensatz (Verb am Ende)",
     "example_de": "Dieser Meinung kann ich nur bedingt zustimmen.",
     "example_fa": "من فقط تا حدی می‌توانم با این نظر موافق باشم.",
     "example_en": "I can only partly agree with this opinion.",
@@ -1634,13 +1754,19 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_dem_dieser_meinung_kann_ich_nicht_nur_bedingt_nur_teilweise_zustimmen_da"
+    "karte": "ausdruck_dem_dieser_meinung_kann_ich_nicht_nur_bedingt_nur_teilweise_zustimmen_da",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Dem/Dieser Meinung kann ich nicht/nur bedingt/",
+      "phrase_fa": "من نمی‌توانم/تنها تا حدودی/فقط تا حدی با این نظر موافق باشم، زیرا...",
+      "phrase_en": "I can't / can only conditionally agree with that opinion..."
+    }
   },
   {
     "id": 47,
-    "phrase_de": "nur teilweise zustimmen, da...",
-    "phrase_fa": "فقط تا حدی موافقم، زیرا...",
-    "phrase_en": "only partly agree, since...",
+    "phrase_de": "Dem/Dieser Meinung kann ich nicht/nur bedingt/nur teilweise zustimmen, da ...",
+    "phrase_fa": "با این نظر نمی‌توانم / فقط به‌طور مشروط / فقط تا حدی می‌توانم موافقت کنم، زیرا ...",
+    "phrase_en": "I cannot / can only conditionally / can only partly agree with that / this opinion, since...",
     "section_id": 3,
     "section_title_de": "Widerspruch/Ablehnung ausdrücken",
     "section_title_fa": "ابراز مخالفت/رد",
@@ -1649,7 +1775,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "weil + Nebensatz (Verb am Ende)",
+    "structure_after": "da + Nebensatz (Verb am Ende)",
     "example_de": "Ich kann dem nur teilweise zustimmen, da es auch Nachteile gibt.",
     "example_fa": "من فقط تا حدی با این موافقم، زیرا معایبی هم دارد.",
     "example_en": "I can only partly agree with it, since there are also disadvantages.",
@@ -1671,7 +1797,13 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_dem_dieser_meinung_kann_ich_nicht_nur_bedingt_nur_teilweise_zustimmen_da"
+    "karte": "ausdruck_dem_dieser_meinung_kann_ich_nicht_nur_bedingt_nur_teilweise_zustimmen_da",
+    "alter_text": {
+      "structure_after": "weil + Nebensatz (Verb am Ende)",
+      "phrase_de": "nur teilweise zustimmen, da...",
+      "phrase_fa": "فقط تا حدی موافقم، زیرا...",
+      "phrase_en": "only partly agree, since..."
+    }
   },
   {
     "id": 48,
@@ -1686,7 +1818,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Das stimmt meiner Meinung nach nicht, die Zahlen zeigen etwas anderes.",
     "example_fa": "به نظر من این درست نیست، آمار چیز دیگری نشان می‌دهد.",
     "example_en": "In my opinion that's not true; the figures show something else.",
@@ -1707,7 +1839,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_stimmt_meiner_meinung_nach_nicht"
+    "karte": "ausdruck_stimmt_meiner_meinung_nach_nicht",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 49,
@@ -1795,7 +1930,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Dazu habe ich eine andere Meinung, und zwar sollten wir mehr investieren.",
     "example_fa": "من در این باره نظر متفاوتی دارم، و آن اینکه باید بیشتر سرمایه‌گذاری کنیم.",
     "example_en": "I have a different opinion on this, namely that we should invest more.",
@@ -1816,11 +1951,14 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_dazu_habe_ich_eine_andere_meinung_und_zwar"
+    "karte": "ausdruck_dazu_habe_ich_eine_andere_meinung_und_zwar",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 52,
-    "phrase_de": "Zu dem Thema bin ich ganz anderer Meinung nämlich...",
+    "phrase_de": "Zu dem Thema bin ich ganz anderer Meinung, nämlich ...",
     "phrase_fa": "در این موضوع نظر من کاملاً متفاوت است و آن...",
     "phrase_en": "On this topic I have a completely different opinion, namely...",
     "section_id": 3,
@@ -1831,7 +1969,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Zu dem Thema bin ich ganz anderer Meinung, nämlich dass die Regel abgeschafft gehört.",
     "example_fa": "درباره این موضوع نظر کاملاً متفاوتی دارم، یعنی اینکه این قانون باید لغو شود.",
     "example_en": "On this topic I have a completely different opinion, namely that the rule should be abolished.",
@@ -1852,12 +1990,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_zu_dem_thema_bin_ich_ganz_anderer_meinung_naemlich"
+    "karte": "ausdruck_zu_dem_thema_bin_ich_ganz_anderer_meinung_naemlich",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Zu dem Thema bin ich ganz anderer Meinung nämlich..."
+    }
   },
   {
     "id": 53,
     "phrase_de": "Dieser Aussage würde ich entgegenhalten, dass...",
-    "phrase_fa": "به این گفته مخالفت می‌کنم که...",
+    "phrase_fa": "در برابر این گفته می‌گویم که ...",
     "phrase_en": "I would counter that statement by saying that...",
     "section_id": 3,
     "section_title_de": "Widerspruch/Ablehnung ausdrücken",
@@ -1889,11 +2031,14 @@
     "synonym_ids": [
       61
     ],
-    "karte": "ausdruck_dieser_aussage_wuerde_ich_entgegenhalten_dass"
+    "karte": "ausdruck_dieser_aussage_wuerde_ich_entgegenhalten_dass",
+    "alter_text": {
+      "phrase_fa": "به این گفته مخالفت می‌کنم که..."
+    }
   },
   {
     "id": 54,
-    "phrase_de": "Es ist doch eher so, dass",
+    "phrase_de": "Es ist doch eher so, dass ...",
     "phrase_fa": "در واقع اینگونه است که...",
     "phrase_en": "It's actually rather the case that...",
     "section_id": 3,
@@ -1924,7 +2069,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_es_ist_doch_eher_so_dass"
+    "karte": "ausdruck_es_ist_doch_eher_so_dass",
+    "alter_text": {
+      "phrase_de": "Es ist doch eher so, dass"
+    }
   },
   {
     "id": 55,
@@ -1975,7 +2123,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Ich sehe das etwas anders, denn die Erfahrung zählt oft mehr.",
     "example_fa": "من این را کمی متفاوت می‌بینم، زیرا تجربه اغلب مهم‌تر است.",
     "example_en": "I see it a bit differently, because experience often counts more.",
@@ -1997,7 +2145,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_sehe_das_etwas_anders_denn"
+    "karte": "ausdruck_ich_sehe_das_etwas_anders_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)"
+    }
   },
   {
     "id": 57,
@@ -2012,7 +2163,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Das ist nicht richtig, die Frist ist schon abgelaufen.",
     "example_fa": "این درست نیست، مهلت قبلاً تمام شده است.",
     "example_en": "That's not right; the deadline has already passed.",
@@ -2032,12 +2183,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ist_nicht_richtig"
+    "karte": "ausdruck_ist_nicht_richtig",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 58,
     "phrase_de": "Es kann nicht sein, dass...",
-    "phrase_fa": "این نمی‌تواند باشد که...",
+    "phrase_fa": "نمی‌شود که ...",
     "phrase_en": "It can't be that...",
     "section_id": 3,
     "section_title_de": "Widerspruch/Ablehnung ausdrücken",
@@ -2067,12 +2221,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_es_kann_nicht_sein_dass"
+    "karte": "ausdruck_es_kann_nicht_sein_dass",
+    "alter_text": {
+      "phrase_fa": "این نمی‌تواند باشد که..."
+    }
   },
   {
     "id": 59,
     "phrase_de": "... halte ich für übertrieben/problematisch.",
-    "phrase_fa": "من این را اغراق‌آمیز/مشکل‌آفرین می‌دانم.",
+    "phrase_fa": "... را اغراق‌آمیز / مشکل‌آفرین می‌دانم.",
     "phrase_en": "I consider ... exaggerated/problematic.",
     "section_id": 3,
     "section_title_de": "Widerspruch/Ablehnung ausdrücken",
@@ -2082,7 +2239,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Akkusativ steht davor, der Satz ist vollständig",
     "example_de": "Diese Sorge halte ich für übertrieben.",
     "example_fa": "این نگرانی را اغراق‌آمیز می‌دانم.",
     "example_en": "I consider this concern exaggerated.",
@@ -2105,7 +2262,11 @@
     "synonym_ids": [
       69
     ],
-    "karte": "ausdruck_halte_ich_fuer_uebertrieben_problematisch"
+    "karte": "ausdruck_halte_ich_fuer_uebertrieben_problematisch",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "من این را اغراق‌آمیز/مشکل‌آفرین می‌دانم."
+    }
   },
   {
     "id": 60,
@@ -2120,7 +2281,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Ich denke, diese Einstellung ist falsch, denn jeder verdient eine zweite Chance.",
     "example_fa": "من فکر می‌کنم این نگرش اشتباه است، زیرا هر کسی سزاوار فرصت دوم است.",
     "example_en": "I think this attitude is wrong, because everyone deserves a second chance.",
@@ -2142,12 +2303,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_denke_diese_einstellung_ist_falsch_denn"
+    "karte": "ausdruck_ich_denke_diese_einstellung_ist_falsch_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)"
+    }
   },
   {
     "id": 61,
     "phrase_de": "Da/Dieser Aussage muss ich wirklich widersprechen, denn...",
-    "phrase_fa": "به این گفته واقعاً باید مخالفت کرد، زیرا...",
+    "phrase_fa": "با این گفته واقعاً باید مخالفت کنم، زیرا...",
     "phrase_en": "I really have to disagree with that statement, because...",
     "section_id": 3,
     "section_title_de": "Widerspruch/Ablehnung ausdrücken",
@@ -2157,7 +2321,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Dieser Aussage muss ich wirklich widersprechen, denn sie ist zu allgemein.",
     "example_fa": "به این گفته واقعاً باید مخالفت کنم، زیرا بیش از حد کلی است.",
     "example_en": "I really have to disagree with this statement, because it is too general.",
@@ -2180,7 +2344,11 @@
     "synonym_ids": [
       53
     ],
-    "karte": "ausdruck_da_dieser_aussage_muss_ich_wirklich_widersprechen_denn"
+    "karte": "ausdruck_da_dieser_aussage_muss_ich_wirklich_widersprechen_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+      "phrase_fa": "به این گفته واقعاً باید مخالفت کرد، زیرا..."
+    }
   },
   {
     "id": 62,
@@ -2222,7 +2390,7 @@
   {
     "id": 63,
     "phrase_de": "Gegen diese Behauptung spricht, dass...",
-    "phrase_fa": "در مقابل این ادعا باید گفت که...",
+    "phrase_fa": "چیزی که این ادعا را رد می‌کند این است که ...",
     "phrase_en": "What speaks against this claim is that...",
     "section_id": 3,
     "section_title_de": "Widerspruch/Ablehnung ausdrücken",
@@ -2253,7 +2421,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_gegen_diese_behauptung_spricht_dass"
+    "karte": "ausdruck_gegen_diese_behauptung_spricht_dass",
+    "alter_text": {
+      "phrase_fa": "در مقابل این ادعا باید گفت که..."
+    }
   },
   {
     "id": 64,
@@ -2268,7 +2439,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "wie/warum + Nebensatz (Verb am Ende)",
     "example_de": "Ich kann nicht nachvollziehen, warum das so lange dauert.",
     "example_fa": "من نمی‌توانم درک کنم که چرا این‌قدر طول می‌کشد.",
     "example_en": "I can't understand why it takes so long.",
@@ -2290,7 +2461,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_kann_nicht_nachvollziehen_wie_warum"
+    "karte": "ausdruck_ich_kann_nicht_nachvollziehen_wie_warum",
+    "alter_text": {
+      "structure_after": "W-Wort + indirekter Fragesatz (Verb am Ende)"
+    }
   },
   {
     "id": 65,
@@ -2378,7 +2552,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "ob + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "ob + Nebensatz (Verb am Ende)",
     "example_de": "Mir ist noch unklar, ob sich die Investition wirklich lohnt.",
     "example_fa": "برای من هنوز روشن نیست که آیا این سرمایه‌گذاری واقعاً ارزشش را دارد.",
     "example_en": "It's still unclear to me whether the investment is really worthwhile.",
@@ -2399,12 +2573,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_mir_ist_noch_unklar_ob"
+    "karte": "ausdruck_mir_ist_noch_unklar_ob",
+    "alter_text": {
+      "structure_after": "ob + indirekter Fragesatz (Verb am Ende)"
+    }
   },
   {
     "id": 68,
     "phrase_de": "Ein Problem sehe ich in...",
-    "phrase_fa": "من در این موضوع یک مشکل می‌بینم...",
+    "phrase_fa": "من در ... یک مشکل می‌بینم.",
     "phrase_en": "I see a problem in...",
     "section_id": 3,
     "section_title_de": "Widerspruch/Ablehnung ausdrücken",
@@ -2414,7 +2591,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Dativ",
     "example_de": "Ein Problem sehe ich in den hohen Kosten des Projekts.",
     "example_fa": "من یک مشکل را در هزینه‌های بالای پروژه می‌بینم.",
     "example_en": "I see a problem in the high costs of the project.",
@@ -2435,13 +2612,17 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ein_problem_sehe_ich_in"
+    "karte": "ausdruck_ein_problem_sehe_ich_in",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "من در این موضوع یک مشکل می‌بینم..."
+    }
   },
   {
     "id": 69,
-    "phrase_de": "...halte ich für problematisch.",
-    "phrase_fa": "من این را مشکل‌آفرین می‌دانم.",
-    "phrase_en": "I consider ... problematic.",
+    "phrase_de": "... halte ich für übertrieben/problematisch.",
+    "phrase_fa": "... را اغراق‌آمیز / مشکل‌آفرین می‌دانم.",
+    "phrase_en": "I consider ... exaggerated/problematic.",
     "section_id": 3,
     "section_title_de": "Widerspruch/Ablehnung ausdrücken",
     "section_title_fa": "ابراز مخالفت/رد",
@@ -2450,7 +2631,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Akkusativ steht davor, der Satz ist vollständig",
     "example_de": "Diese Regelung halte ich für problematisch.",
     "example_fa": "این مقررات را مشکل‌آفرین می‌دانم.",
     "example_en": "I consider this regulation problematic.",
@@ -2472,12 +2653,18 @@
     "synonym_ids": [
       59
     ],
-    "karte": "ausdruck_halte_ich_fuer_uebertrieben_problematisch"
+    "karte": "ausdruck_halte_ich_fuer_uebertrieben_problematisch",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "...halte ich für problematisch.",
+      "phrase_fa": "من این را مشکل‌آفرین می‌دانم.",
+      "phrase_en": "I consider ... problematic."
+    }
   },
   {
     "id": 70,
-    "phrase_de": "Ich fände es logischer,... als Konsequenz daraus zu ziehen. :",
-    "phrase_fa": "من فکر می‌کنم منطقی‌تر است که... به عنوان نتیجه‌گیری گرفت.",
+    "phrase_de": "Ich fände es logischer, ... als Konsequenz daraus zu ziehen.",
+    "phrase_fa": "به نظرم منطقی‌تر است که از آن ... را به‌عنوان نتیجه بگیریم.",
     "phrase_en": "I would find it more logical to draw ... as a consequence:...",
     "section_id": 3,
     "section_title_de": "Widerspruch/Ablehnung ausdrücken",
@@ -2487,10 +2674,10 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
-    "example_de": "Ich fände es logischer, mehr in Bildung zu investieren, als Konsequenz daraus zu ziehen.",
-    "example_fa": "من منطقی‌تر می‌دانم که به‌عنوان نتیجه، بیشتر در آموزش سرمایه‌گذاری کنیم.",
-    "example_en": "I would find it more logical to invest more in education as a consequence.",
+    "structure_after": "Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
+    "example_de": "Ich fände es logischer, mehr Investitionen in die Bildung als Konsequenz daraus zu ziehen.",
+    "example_fa": "به نظرم منطقی‌تر است که نتیجه‌ی آن سرمایه‌گذاری بیشتر در آموزش باشد.",
+    "example_en": "I would find it more logical to draw more investment in education as a consequence from it.",
     "fill_blank_target": "als Konsequenz daraus zu ziehen",
     "distractors": [
       "Folgendes Beispiel wird angeführt",
@@ -2510,7 +2697,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_faende_es_logischer_als_konsequenz_daraus_zu_ziehen"
+    "karte": "ausdruck_ich_faende_es_logischer_als_konsequenz_daraus_zu_ziehen",
+    "alter_text": {
+      "example_de": "Ich fände es logischer, mehr in Bildung zu investieren, als Konsequenz daraus zu ziehen.",
+      "example_fa": "من منطقی‌تر می‌دانم که به‌عنوان نتیجه، بیشتر در آموزش سرمایه‌گذاری کنیم.",
+      "example_en": "I would find it more logical to invest more in education as a consequence.",
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_de": "Ich fände es logischer,... als Konsequenz daraus zu ziehen. :",
+      "phrase_fa": "من فکر می‌کنم منطقی‌تر است که... به عنوان نتیجه‌گیری گرفت."
+    }
   },
   {
     "id": 71,
@@ -2525,7 +2720,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "an + Nomen im Dativ, der Satz ist vollständig",
     "example_de": "Das kann man beispielsweise an den steigenden Mietpreisen sehen.",
     "example_fa": "این را برای مثال می‌توان در افزایش قیمت اجاره‌ها دید.",
     "example_en": "You can see this, for example, in the rising rents.",
@@ -2547,11 +2742,14 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_kann_man_beispielsweise_an_sehen"
+    "karte": "ausdruck_kann_man_beispielsweise_an_sehen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 72,
-    "phrase_de": "Dazu möchte ich folgende Beispiele anführen",
+    "phrase_de": "Dazu möchte ich folgende Beispiele anführen: ...",
     "phrase_fa": "در این خصوص می‌خواهم مثال‌های زیر را بیان کنم",
     "phrase_en": "I would like to give the following examples for this.",
     "section_id": 4,
@@ -2562,7 +2760,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Dazu möchte ich folgende Beispiele anführen: den Verkehr und die Luftqualität.",
     "example_fa": "در این خصوص می‌خواهم مثال‌های زیر را بیان کنم: ترافیک و کیفیت هوا.",
     "example_en": "I would like to give the following examples for this: traffic and air quality.",
@@ -2585,11 +2783,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_dazu_moechte_ich_folgende_beispiele_anfuehren"
+    "karte": "ausdruck_dazu_moechte_ich_folgende_beispiele_anfuehren",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Dazu möchte ich folgende Beispiele anführen"
+    }
   },
   {
     "id": 73,
-    "phrase_de": "Man kann das mit den folgenden Beispielen verdeutirchen:...",
+    "phrase_de": "Man kann das mit den folgenden Beispielen verdeutlichen: ...",
     "phrase_fa": "می‌توان این را با مثال‌های زیر توضیح داد:...",
     "phrase_en": "This can be illustrated with the following examples:...",
     "section_id": 4,
@@ -2600,7 +2802,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Man kann das mit den folgenden Beispielen verdeutlichen: der Schule und dem Beruf.",
     "example_fa": "می‌توان این را با مثال‌های زیر روشن کرد: مدرسه و شغل.",
     "example_en": "This can be illustrated with the following examples: school and work.",
@@ -2623,12 +2825,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_man_kann_das_mit_den_folgenden_beispielen_verdeutlichen"
+    "karte": "ausdruck_man_kann_das_mit_den_folgenden_beispielen_verdeutlichen",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_de": "Man kann das mit den folgenden Beispielen verdeutirchen:..."
+    }
   },
   {
     "id": 74,
     "phrase_de": "Als Konsequenz ergibt sich daraus, dass...",
-    "phrase_fa": "به عنوان نتیجه اینگونه است که...",
+    "phrase_fa": "در نتیجه از این برمی‌آید که ...",
     "phrase_en": "As a consequence, it follows that...",
     "section_id": 5,
     "section_title_de": "Konsequenzen nennen",
@@ -2661,7 +2867,10 @@
     "synonym_ids": [
       78
     ],
-    "karte": "ausdruck_als_konsequenz_ergibt_sich_daraus_dass"
+    "karte": "ausdruck_als_konsequenz_ergibt_sich_daraus_dass",
+    "alter_text": {
+      "phrase_fa": "به عنوان نتیجه اینگونه است که..."
+    }
   },
   {
     "id": 75,
@@ -2676,7 +2885,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Der Preisanstieg ist eine logische Folge der hohen Nachfrage.",
     "example_fa": "افزایش قیمت نتیجه منطقی تقاضای بالاست.",
     "example_en": "The price increase is a logical consequence of the high demand.",
@@ -2696,7 +2905,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ist_eine_logische_folge"
+    "karte": "ausdruck_ist_eine_logische_folge",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 76,
@@ -2747,7 +2959,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Nomen im Dativ in der Mitte, dann dass + Nebensatz (Verb am Ende)",
     "example_de": "Aus den Ergebnissen kann man schließen, dass das Konzept funktioniert.",
     "example_fa": "از نتایج می‌توان نتیجه گرفت که این طرح کار می‌کند.",
     "example_en": "From the results one can conclude that the concept works.",
@@ -2768,7 +2980,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_aus_kann_man_schliessen_dass"
+    "karte": "ausdruck_aus_kann_man_schliessen_dass",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)"
+    }
   },
   {
     "id": 78,
@@ -2809,7 +3024,7 @@
   {
     "id": 79,
     "phrase_de": "... führt zu...",
-    "phrase_fa": "... منجر به...",
+    "phrase_fa": "... به ... منجر می‌شود.",
     "phrase_en": "... leads to...",
     "section_id": 5,
     "section_title_de": "Konsequenzen nennen",
@@ -2819,7 +3034,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ davor, danach Nomen im Dativ",
     "example_de": "Zu wenig Schlaf führt zu Konzentrationsproblemen.",
     "example_fa": "کم‌خوابی منجر به مشکلات تمرکز می‌شود.",
     "example_en": "Too little sleep leads to concentration problems.",
@@ -2838,7 +3053,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_fuehrt_zu"
+    "karte": "ausdruck_fuehrt_zu",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "... منجر به..."
+    }
   },
   {
     "id": 80,
@@ -2891,7 +3110,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Ich bin anderer Meinung, denn die Vorteile überwiegen.",
     "example_fa": "من نظر دیگری دارم، زیرا مزایا بیشتر است.",
     "example_en": "I am of a different opinion, because the advantages outweigh the rest.",
@@ -2912,12 +3131,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_bin_anderer_meinung_denn"
+    "karte": "ausdruck_ich_bin_anderer_meinung_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)"
+    }
   },
   {
     "id": 82,
     "phrase_de": "Es stört (mich), wenn...",
-    "phrase_fa": "من را آزار می‌دهد وقتی...",
+    "phrase_fa": "اذیت(م) می‌کند وقتی ...",
     "phrase_en": "It bothers (me) when...",
     "section_id": 6,
     "section_title_de": "Äußerungen bewerten",
@@ -2948,12 +3170,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_es_stoert_mich_wenn"
+    "karte": "ausdruck_es_stoert_mich_wenn",
+    "alter_text": {
+      "phrase_fa": "من را آزار می‌دهد وقتی..."
+    }
   },
   {
     "id": 83,
     "phrase_de": "Ich kann (nicht) zustimmen, weil...",
-    "phrase_fa": "من نمی‌توانم موافقت کنم، زیرا...",
+    "phrase_fa": "(نمی)توانم موافقت کنم، زیرا ...",
     "phrase_en": "I can(not) agree, because...",
     "section_id": 6,
     "section_title_de": "Äußerungen bewerten",
@@ -2984,7 +3209,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_kann_nicht_zustimmen_weil"
+    "karte": "ausdruck_ich_kann_nicht_zustimmen_weil",
+    "alter_text": {
+      "phrase_fa": "من نمی‌توانم موافقت کنم، زیرا..."
+    }
   },
   {
     "id": 84,
@@ -3027,7 +3255,7 @@
   {
     "id": 85,
     "phrase_de": "Von... kann keine Rede sein.",
-    "phrase_fa": "از... نمی‌توان صحبت کرد=.falsch verstehen",
+    "phrase_fa": "اصلاً نمی‌توان از ... حرف زد.",
     "phrase_en": "There can be no question of...",
     "section_id": 6,
     "section_title_de": "Äußerungen bewerten",
@@ -3037,7 +3265,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Dativ in der Mitte, der Satz ist vollständig",
     "example_de": "Von einer Verbesserung kann keine Rede sein.",
     "example_fa": "از بهبود اصلاً نمی‌توان صحبت کرد.",
     "example_en": "There can be no question of an improvement.",
@@ -3058,7 +3286,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_von_kann_keine_rede_sein"
+    "karte": "ausdruck_von_kann_keine_rede_sein",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "از... نمی‌توان صحبت کرد=.falsch verstehen"
+    }
   },
   {
     "id": 86,
@@ -3073,7 +3305,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "ob + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "ob + Nebensatz (Verb am Ende)",
     "example_de": "Es ist fraglich, ob dieser Plan wirklich funktioniert.",
     "example_fa": "سوال‌برانگیز است که آیا این طرح واقعاً کار می‌کند.",
     "example_en": "It is questionable whether this plan really works.",
@@ -3092,7 +3324,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_es_ist_fraglich_ob"
+    "karte": "ausdruck_es_ist_fraglich_ob",
+    "alter_text": {
+      "structure_after": "ob + indirekter Fragesatz (Verb am Ende)"
+    }
   },
   {
     "id": 87,
@@ -3107,7 +3342,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Der genaue Termin ist noch unklar.",
     "example_fa": "زمان دقیق هنوز روشن نیست.",
     "example_en": "The exact date is still unclear.",
@@ -3128,7 +3363,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ist_noch_unklar"
+    "karte": "ausdruck_ist_noch_unklar",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 88,
@@ -3177,7 +3415,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Die Finanzierung ist ein problematischer Punkt.",
     "example_fa": "تأمین مالی یک نکته مشکل‌آفرین است.",
     "example_en": "The funding is a problematic point.",
@@ -3197,7 +3435,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ist_ein_problematischer_punkt"
+    "karte": "ausdruck_ist_ein_problematischer_punkt",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 90,
@@ -3212,7 +3453,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Dativ",
     "example_de": "Einige Zweifel gibt es noch bei der Sicherheit der Daten.",
     "example_fa": "هنوز برخی تردیدها درباره امنیت داده‌ها وجود دارد.",
     "example_en": "There are still some doubts about the security of the data.",
@@ -3235,7 +3476,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_einige_zweifel_gibt_es_noch_bei"
+    "karte": "ausdruck_einige_zweifel_gibt_es_noch_bei",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 91,
@@ -3250,7 +3494,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "ob + indirekter Fragesatz (Verb am Ende)",
+    "structure_after": "ob + Nebensatz (Verb am Ende)",
     "example_de": "Es bleibt abzuwarten, ob die neue Regel etwas ändert.",
     "example_fa": "باید منتظر ماند که آیا قانون جدید چیزی را تغییر می‌دهد.",
     "example_en": "It remains to be seen whether the new rule changes anything.",
@@ -3270,12 +3514,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_es_bleibt_abzuwarten_ob"
+    "karte": "ausdruck_es_bleibt_abzuwarten_ob",
+    "alter_text": {
+      "structure_after": "ob + indirekter Fragesatz (Verb am Ende)"
+    }
   },
   {
     "id": 92,
     "phrase_de": "...ist ein/kein Gewinn.",
-    "phrase_fa": "... یک/هیچ منفعتی ندارد.",
+    "phrase_fa": "... سودمند است / سودی ندارد.",
     "phrase_en": "... is a/no gain.",
     "section_id": 6,
     "section_title_de": "Äußerungen bewerten",
@@ -3285,7 +3532,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Das neue Programm ist ein echter Gewinn für alle.",
     "example_fa": "برنامه جدید یک منفعت واقعی برای همه است.",
     "example_en": "The new programme is a real gain for everyone.",
@@ -3305,12 +3552,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ist_ein_kein_gewinn"
+    "karte": "ausdruck_ist_ein_kein_gewinn",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "... یک/هیچ منفعتی ندارد."
+    }
   },
   {
     "id": 93,
     "phrase_de": "Ich schätze es (nicht), wenn...",
-    "phrase_fa": "من (آن را) نمی‌پسندم وقتی...",
+    "phrase_fa": "دوست دارم / دوست ندارم وقتی ...",
     "phrase_en": "I (don't) appreciate it when...",
     "section_id": 6,
     "section_title_de": "Äußerungen bewerten",
@@ -3340,7 +3591,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_schaetze_es_nicht_wenn"
+    "karte": "ausdruck_ich_schaetze_es_nicht_wenn",
+    "alter_text": {
+      "phrase_fa": "من (آن را) نمی‌پسندم وقتی..."
+    }
   },
   {
     "id": 94,
@@ -3391,7 +3645,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Die zentrale Lage ist ein entscheidender Vorteil.",
     "example_fa": "موقعیت مرکزی یک مزیت تعیین‌کننده است.",
     "example_en": "The central location is a decisive advantage.",
@@ -3414,7 +3668,10 @@
     "synonym_ids": [
       84
     ],
-    "karte": "ausdruck_ist_ein_entscheidender_vorteil_nachteil"
+    "karte": "ausdruck_ist_ein_entscheidender_vorteil_nachteil",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)"
+    }
   },
   {
     "id": 96,
@@ -3429,7 +3686,7 @@
     "register": "colloquial",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Also, ich weiß nicht, ob das wirklich eine gute Idee ist.",
     "example_fa": "خب، نمی‌دانم که آیا این واقعاً ایده خوبی است.",
     "example_en": "Well, I don't know if that's really a good idea.",
@@ -3448,7 +3705,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_also_ich_weiss_nicht"
+    "karte": "ausdruck_also_ich_weiss_nicht",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 97,
@@ -3463,7 +3723,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ob das wirklich so ist? Ich habe da meine Zweifel.",
     "example_fa": "آیا واقعاً این‌طور است؟ من در این مورد شک دارم.",
     "example_en": "Is that really the case? I have my doubts.",
@@ -3482,12 +3742,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ob_das_wirklich_so_ist"
+    "karte": "ausdruck_ob_das_wirklich_so_ist",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)"
+    }
   },
   {
     "id": 98,
-    "phrase_de": "Ich glaube/denke kaum, dass",
-    "phrase_fa": "من به سختی معتقدم که...",
+    "phrase_de": "Ich glaube/denke kaum, dass ...",
+    "phrase_fa": "بعید می‌دانم که ...",
     "phrase_en": "I hardly think that...",
     "section_id": 7,
     "section_title_de": "(starke) Zweifel ausdrücken",
@@ -3517,11 +3780,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_glaube_denke_kaum_dass"
+    "karte": "ausdruck_ich_glaube_denke_kaum_dass",
+    "alter_text": {
+      "phrase_de": "Ich glaube/denke kaum, dass",
+      "phrase_fa": "من به سختی معتقدم که..."
+    }
   },
   {
     "id": 99,
-    "phrase_de": "Ich sehe das völlig anders, da",
+    "phrase_de": "Ich sehe das völlig anders, da ...",
     "phrase_fa": "من کاملاً متفاوت فکر می‌کنم، زیرا...",
     "phrase_en": "I see it completely differently, since...",
     "section_id": 7,
@@ -3532,7 +3799,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "weil + Nebensatz (Verb am Ende)",
+    "structure_after": "da + Nebensatz (Verb am Ende)",
     "example_de": "Ich sehe das völlig anders, da meine Erfahrung eine andere ist.",
     "example_fa": "من این را کاملاً متفاوت می‌بینم، زیرا تجربه من چیز دیگری است.",
     "example_en": "I see it completely differently, since my experience is a different one.",
@@ -3553,12 +3820,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_sehe_das_voellig_anders_da"
+    "karte": "ausdruck_ich_sehe_das_voellig_anders_da",
+    "alter_text": {
+      "structure_after": "weil + Nebensatz (Verb am Ende)",
+      "phrase_de": "Ich sehe das völlig anders, da"
+    }
   },
   {
     "id": 100,
-    "phrase_de": "Versteh mich nicht falsch, aber",
-    "phrase_fa": "منظورم را اشتباه نگیرید، اما...",
+    "phrase_de": "Versteh mich nicht falsch, aber ...",
+    "phrase_fa": "منظورم را بد برداشت نکن، اما ...",
     "phrase_en": "Don't get me wrong, but...",
     "section_id": 7,
     "section_title_de": "(starke) Zweifel ausdrücken",
@@ -3568,7 +3839,7 @@
     "register": "colloquial",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Hauptsatz: Subjekt, dann Verb (Position 2)",
     "example_de": "Versteh mich nicht falsch, aber das war keine gute Entscheidung.",
     "example_fa": "منظورم را اشتباه نگیر، اما این تصمیم خوبی نبود.",
     "example_en": "Don't get me wrong, but that wasn't a good decision.",
@@ -3589,7 +3860,12 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_versteh_mich_nicht_falsch_aber"
+    "karte": "ausdruck_versteh_mich_nicht_falsch_aber",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Versteh mich nicht falsch, aber",
+      "phrase_fa": "منظورم را اشتباه نگیرید، اما..."
+    }
   },
   {
     "id": 101,
@@ -3604,7 +3880,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "denn + Hauptsatz (normale Wortstellung)",
+    "structure_after": "denn + Hauptsatz (Verb an Position 2)",
     "example_de": "Ich habe da so meine Zweifel, denn der Plan wirkt unrealistisch.",
     "example_fa": "من در این مورد شک دارم، زیرا این طرح غیرواقعی به نظر می‌رسد.",
     "example_en": "I have my doubts about that, because the plan seems unrealistic.",
@@ -3624,7 +3900,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_habe_da_so_meine_zweifel_denn"
+    "karte": "ausdruck_ich_habe_da_so_meine_zweifel_denn",
+    "alter_text": {
+      "structure_after": "denn + Hauptsatz (normale Wortstellung)"
+    }
   },
   {
     "id": 102,
@@ -3639,7 +3918,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Stimmt das wirklich? Das klingt kaum zu glauben.",
     "example_fa": "آیا این واقعاً درست است؟ به سختی باورکردنی است.",
     "example_en": "Is that really true? That's hard to believe.",
@@ -3658,7 +3937,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_stimmt_das_wirklich"
+    "karte": "ausdruck_stimmt_das_wirklich",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)"
+    }
   },
   {
     "id": 103,
@@ -3696,8 +3978,8 @@
   },
   {
     "id": 104,
-    "phrase_de": "Sag mal, wäre es nicht besser...?",
-    "phrase_fa": "بگو، آیا بهتر نیست که...؟",
+    "phrase_de": "Sag mal, wäre es nicht besser, ...?",
+    "phrase_fa": "بگو ببینم، بهتر نیست که ...؟",
     "phrase_en": "Say, wouldn't it be better to...?",
     "section_id": 7,
     "section_title_de": "(starke) Zweifel ausdrücken",
@@ -3707,7 +3989,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "wenn + Nebensatz (Verb am Ende) oder Infinitiv mit zu",
     "example_de": "Sag mal, wäre es nicht besser, wenn wir zusammen fahren?",
     "example_fa": "بگو ببینم، بهتر نیست که با هم برویم؟",
     "example_en": "Say, wouldn't it be better if we went together?",
@@ -3728,11 +4010,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_sag_mal_waere_es_nicht_besser"
+    "karte": "ausdruck_sag_mal_waere_es_nicht_besser",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_de": "Sag mal, wäre es nicht besser...?",
+      "phrase_fa": "بگو، آیا بهتر نیست که...؟"
+    }
   },
   {
     "id": 105,
-    "phrase_de": "Ja, aber ich bin mir noch nicht sicher...",
+    "phrase_de": "Ja, aber ich bin mir noch nicht sicher, ...",
     "phrase_fa": "بله، اما من هنوز مطمئن نیستم...",
     "phrase_en": "Yes, but I'm not sure yet...",
     "section_id": 7,
@@ -3743,7 +4030,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "ob + Nebensatz (Verb am Ende)",
     "example_de": "Ja, aber ich bin mir noch nicht sicher, ob das genug ist.",
     "example_fa": "بله، اما هنوز مطمئن نیستم که آیا این کافی است.",
     "example_en": "Yes, but I'm not sure yet whether that's enough.",
@@ -3764,12 +4051,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ja_aber_ich_bin_mir_noch_nicht_sicher"
+    "karte": "ausdruck_ja_aber_ich_bin_mir_noch_nicht_sicher",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Ja, aber ich bin mir noch nicht sicher..."
+    }
   },
   {
     "id": 106,
     "phrase_de": "Bei... ist... am wichtigsten.",
-    "phrase_fa": "در... ... مهمترین است.",
+    "phrase_fa": "در ...، ... از همه مهم‌تر است.",
     "phrase_en": "In ..., ... is the most important.",
     "section_id": 8,
     "section_title_de": "Wichtigkeit ausdrücken",
@@ -3779,7 +4070,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "bei + Nomen im Dativ … ist + Nomen im Nominativ, der Satz ist vollständig",
     "example_de": "Bei einer Bewerbung ist der erste Eindruck am wichtigsten.",
     "example_fa": "در یک درخواست کار، اولین برداشت مهم‌ترین است.",
     "example_en": "In a job application, the first impression is the most important.",
@@ -3798,7 +4089,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_bei_ist_am_wichtigsten"
+    "karte": "ausdruck_bei_ist_am_wichtigsten",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "در... ... مهمترین است."
+    }
   },
   {
     "id": 107,
@@ -3837,7 +4132,7 @@
   {
     "id": 108,
     "phrase_de": "Entscheidend für ... ist...",
-    "phrase_fa": "مهم برای... این است که...",
+    "phrase_fa": "آنچه برای ... تعیین‌کننده است، ... است.",
     "phrase_en": "What is decisive for ... is...",
     "section_id": 8,
     "section_title_de": "Wichtigkeit ausdrücken",
@@ -3847,7 +4142,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "für + Nomen im Akkusativ, dann ist + Nomen im Nominativ",
     "example_de": "Entscheidend für den Erfolg ist gute Teamarbeit.",
     "example_fa": "عامل تعیین‌کننده برای موفقیت، کار تیمی خوب است.",
     "example_en": "Decisive for success is good teamwork.",
@@ -3866,11 +4161,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_entscheidend_fuer_ist"
+    "karte": "ausdruck_entscheidend_fuer_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "مهم برای... این است که..."
+    }
   },
   {
     "id": 109,
-    "phrase_de": "bedeutet viel/wenig für mich.",
+    "phrase_de": "... bedeutet viel/wenig für mich.",
     "phrase_fa": "... برای من زیاد/کم اهمیت دارد.",
     "phrase_en": "means a lot / little to me.",
     "section_id": 8,
@@ -3881,7 +4180,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Die Unterstützung meiner Familie bedeutet mir viel.",
     "example_fa": "حمایت خانواده‌ام برای من اهمیت زیادی دارد.",
     "example_en": "My family's support means a lot to me.",
@@ -3902,7 +4201,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_bedeutet_viel_wenig_fuer_mich"
+    "karte": "ausdruck_bedeutet_viel_wenig_fuer_mich",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "bedeutet viel/wenig für mich."
+    }
   },
   {
     "id": 110,
@@ -3940,8 +4243,8 @@
   },
   {
     "id": 111,
-    "phrase_de": "Ein wichtiger Punkt ist.",
-    "phrase_fa": "یک نکته مهم این است که...",
+    "phrase_de": "Ein wichtiger Punkt ist ...",
+    "phrase_fa": "یک نکته‌ی مهم ... است.",
     "phrase_en": "An important point is...",
     "section_id": 8,
     "section_title_de": "Wichtigkeit ausdrücken",
@@ -3951,7 +4254,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Ein wichtiger Punkt ist die Sicherheit am Arbeitsplatz.",
     "example_fa": "یک نکته مهم، ایمنی در محل کار است.",
     "example_en": "An important point is safety at work.",
@@ -3971,12 +4274,17 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ein_wichtiger_punkt_ist"
+    "karte": "ausdruck_ein_wichtiger_punkt_ist",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "Ein wichtiger Punkt ist.",
+      "phrase_fa": "یک نکته مهم این است که..."
+    }
   },
   {
     "id": 112,
-    "phrase_de": "Bei uns wird auf... großen/wenig Wert gelegt.",
-    "phrase_fa": "برای ما... ارزش زیادی/کمی دارد.",
+    "phrase_de": "Bei uns wird auf ... großer/wenig Wert gelegt.",
+    "phrase_fa": "نزد ما به ... اهمیت زیادی / کمی داده می‌شود.",
     "phrase_en": "Where I'm from, great/little value is placed on...",
     "section_id": 9,
     "section_title_de": "etwas bewerten/einschätzen",
@@ -3986,8 +4294,8 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
-    "example_de": "Bei uns wird auf Pünktlichkeit großen Wert gelegt.",
+    "structure_after": "Nomen im Akkusativ in der Mitte, der Satz ist vollständig",
+    "example_de": "Bei uns wird auf Pünktlichkeit großer Wert gelegt.",
     "example_fa": "نزد ما به وقت‌شناسی اهمیت زیادی داده می‌شود.",
     "example_en": "Where I'm from, great value is placed on punctuality.",
     "fill_blank_target": "Bei uns wird auf",
@@ -4007,12 +4315,18 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_bei_uns_wird_auf_grosser_wenig_wert_gelegt"
+    "karte": "ausdruck_bei_uns_wird_auf_grosser_wenig_wert_gelegt",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "Bei uns wird auf... großen/wenig Wert gelegt.",
+      "phrase_fa": "برای ما... ارزش زیادی/کمی دارد.",
+      "example_de": "Bei uns wird auf Pünktlichkeit großen Wert gelegt."
+    }
   },
   {
     "id": 113,
     "phrase_de": "Besonders wichtig ist...",
-    "phrase_fa": "خیلی مهم است که...",
+    "phrase_fa": "... به‌ویژه مهم است.",
     "phrase_en": "Especially important is...",
     "section_id": 9,
     "section_title_de": "etwas bewerten/einschätzen",
@@ -4022,7 +4336,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Besonders wichtig ist eine gute Ausbildung.",
     "example_fa": "به‌ویژه مهم، آموزش خوب است.",
     "example_en": "Especially important is a good education.",
@@ -4041,12 +4355,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_besonders_wichtig_ist"
+    "karte": "ausdruck_besonders_wichtig_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "خیلی مهم است که..."
+    }
   },
   {
     "id": 114,
     "phrase_de": "Eher sekundär ist...",
-    "phrase_fa": "دوم این است که...",
+    "phrase_fa": "... بیشتر جنبه‌ی فرعی دارد.",
     "phrase_en": "Rather secondary is...",
     "section_id": 9,
     "section_title_de": "etwas bewerten/einschätzen",
@@ -4056,7 +4374,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Eher sekundär ist das Aussehen des Produkts.",
     "example_fa": "ظاهر محصول تقریباً درجه دوم است.",
     "example_en": "Rather secondary is the appearance of the product.",
@@ -4075,12 +4393,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_eher_sekundaer_ist"
+    "karte": "ausdruck_eher_sekundaer_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "دوم این است که..."
+    }
   },
   {
     "id": 115,
     "phrase_de": "... ist nebensächlich.",
-    "phrase_fa": "... بی‌اهمیت است.",
+    "phrase_fa": "... فرعی و کم‌اهمیت است.",
     "phrase_en": "... is of minor importance.",
     "section_id": 9,
     "section_title_de": "etwas bewerten/einschätzen",
@@ -4090,7 +4412,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Der Preis ist bei dieser Entscheidung nebensächlich.",
     "example_fa": "قیمت در این تصمیم فرعی است.",
     "example_en": "The price is of minor importance in this decision.",
@@ -4109,12 +4431,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ist_nebensaechlich"
+    "karte": "ausdruck_ist_nebensaechlich",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "... بی‌اهمیت است."
+    }
   },
   {
     "id": 116,
-    "phrase_de": "... (nicht) von großer Bedeutung.",
-    "phrase_fa": "...  از اهمیت بالایی(کمی) برخوردار است.",
+    "phrase_de": "... ist (nicht) von großer Bedeutung.",
+    "phrase_fa": "... اهمیت زیادی دارد / ندارد.",
     "phrase_en": "... (not) of great importance.",
     "section_id": 9,
     "section_title_de": "etwas bewerten/einschätzen",
@@ -4124,7 +4450,7 @@
     "register": "neutral",
     "cefr_level": "C1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Für mich ist die Marke nicht von großer Bedeutung.",
     "example_fa": "برند برای من اهمیت زیادی ندارد.",
     "example_en": "For me the brand is not of great importance.",
@@ -4146,12 +4472,17 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ist_nicht_von_grosser_bedeutung"
+    "karte": "ausdruck_ist_nicht_von_grosser_bedeutung",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_de": "... (nicht) von großer Bedeutung.",
+      "phrase_fa": "...  از اهمیت بالایی(کمی) برخوردار است."
+    }
   },
   {
     "id": 117,
     "phrase_de": "Das Schlusslicht bildet...",
-    "phrase_fa": "آخرین رتبه دارد...",
+    "phrase_fa": "... در رتبه‌ی آخر قرار دارد.",
     "phrase_en": "Bringing up the rear is...",
     "section_id": 9,
     "section_title_de": "etwas bewerten/einschätzen",
@@ -4161,7 +4492,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Das Schlusslicht bildet der öffentliche Nahverkehr.",
     "example_fa": "در انتهای فهرست، حمل‌ونقل عمومی قرار دارد.",
     "example_en": "Bringing up the rear is public transport.",
@@ -4181,12 +4512,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_schlusslicht_bildet"
+    "karte": "ausdruck_schlusslicht_bildet",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "آخرین رتبه دارد..."
+    }
   },
   {
     "id": 118,
     "phrase_de": "Ganz oben/An erster Stelle steht...",
-    "phrase_fa": "در بالا/در اولویت است...",
+    "phrase_fa": "... در بالاترین / اولین جایگاه قرار دارد.",
     "phrase_en": "At the very top / in first place is...",
     "section_id": 9,
     "section_title_de": "etwas bewerten/einschätzen",
@@ -4196,7 +4531,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "An erster Stelle steht für die meisten die Gesundheit.",
     "example_fa": "برای بیشتر مردم، سلامتی در رتبه اول قرار دارد.",
     "example_en": "For most people, health comes first.",
@@ -4216,12 +4551,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ganz_oben_an_erster_stelle_steht"
+    "karte": "ausdruck_ganz_oben_an_erster_stelle_steht",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "در بالا/در اولویت است..."
+    }
   },
   {
     "id": 119,
-    "phrase_de": "Primär sollte man... :",
-    "phrase_fa": "ابتدا باید...",
+    "phrase_de": "Primär sollte man ...",
+    "phrase_fa": "در درجه‌ی اول باید ...",
     "phrase_en": "Primarily one should...:",
     "section_id": 9,
     "section_title_de": "etwas bewerten/einschätzen",
@@ -4231,7 +4570,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "Infinitiv am Ende",
     "example_de": "Primär sollte man auf die Qualität achten: erst dann auf den Preis.",
     "example_fa": "در وهله اول باید به کیفیت توجه کرد: و تازه بعد به قیمت.",
     "example_en": "Primarily one should pay attention to quality: only then to the price.",
@@ -4250,12 +4589,17 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_primaer_sollte_man"
+    "karte": "ausdruck_primaer_sollte_man",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_de": "Primär sollte man... :",
+      "phrase_fa": "ابتدا باید..."
+    }
   },
   {
     "id": 120,
     "phrase_de": "Ein großer/wichtiger Vorteil von... ist, dass....",
-    "phrase_fa": "یک مزیت/عیب بزرگ/مهم از... این است که...",
+    "phrase_fa": "یک مزیت بزرگ / مهم ... این است که ...",
     "phrase_en": "A big/important advantage of... is that...",
     "section_id": 10,
     "section_title_de": "Argumente/Gegenargumente nennen",
@@ -4265,7 +4609,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Nomen im Dativ in der Mitte, dann dass + Nebensatz (Verb am Ende)",
     "example_de": "Ein großer Vorteil von Homeoffice ist, dass man Zeit spart.",
     "example_fa": "یک مزیت بزرگ دورکاری این است که در وقت صرفه‌جویی می‌شود.",
     "example_en": "A big advantage of working from home is that you save time.",
@@ -4287,12 +4631,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ein_grosser_wichtiger_vorteil_von_ist_dass"
+    "karte": "ausdruck_ein_grosser_wichtiger_vorteil_von_ist_dass",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "یک مزیت/عیب بزرگ/مهم از... این است که..."
+    }
   },
   {
     "id": 121,
     "phrase_de": "Ein weiterer Aspekt ist...",
-    "phrase_fa": "یک جنبه دیگر این است که...",
+    "phrase_fa": "جنبه‌ی دیگر ... است.",
     "phrase_en": "Another aspect is...",
     "section_id": 10,
     "section_title_de": "Argumente/Gegenargumente nennen",
@@ -4302,7 +4650,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Ein weiterer Aspekt ist die Frage der Kosten.",
     "example_fa": "جنبه دیگر، مسئله هزینه است.",
     "example_en": "Another aspect is the question of costs.",
@@ -4321,12 +4669,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ein_weiterer_aspekt_ist"
+    "karte": "ausdruck_ein_weiterer_aspekt_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "یک جنبه دیگر این است که..."
+    }
   },
   {
     "id": 122,
     "phrase_de": "Es ist (auch) anzunehmen, dass...",
-    "phrase_fa": "همچنین فرض می‌شود که...",
+    "phrase_fa": "(همچنین) می‌توان فرض کرد که ...",
     "phrase_en": "It can (also) be assumed that...",
     "section_id": 10,
     "section_title_de": "Argumente/Gegenargumente nennen",
@@ -4356,7 +4708,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_es_ist_auch_anzunehmen_dass"
+    "karte": "ausdruck_es_ist_auch_anzunehmen_dass",
+    "alter_text": {
+      "phrase_fa": "همچنین فرض می‌شود که..."
+    }
   },
   {
     "id": 123,
@@ -4371,7 +4726,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Nomen im Dativ in der Mitte, dann dass + Nebensatz (Verb am Ende)",
     "example_de": "Gerade bei Kindern ist wichtig, dass sie genug schlafen.",
     "example_fa": "به‌ویژه در مورد کودکان مهم است که به‌اندازه کافی بخوابند.",
     "example_en": "Especially with children, it is important that they get enough sleep.",
@@ -4391,12 +4746,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_gerade_bei_ist_wichtig_dass"
+    "karte": "ausdruck_gerade_bei_ist_wichtig_dass",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)"
+    }
   },
   {
     "id": 124,
     "phrase_de": "Viel wichtiger als... finde ich...",
-    "phrase_fa": "خیلی مهمتر از... این است که...",
+    "phrase_fa": "... را خیلی مهم‌تر از ... می‌دانم.",
     "phrase_en": "Much more important than... I find...",
     "section_id": 10,
     "section_title_de": "Argumente/Gegenargumente nennen",
@@ -4406,7 +4764,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Akkusativ nach als und am Ende",
     "example_de": "Viel wichtiger als das Gehalt finde ich ein gutes Arbeitsklima.",
     "example_fa": "من فضای کاری خوب را بسیار مهم‌تر از حقوق می‌دانم.",
     "example_en": "Much more important than the salary, I find a good working atmosphere.",
@@ -4425,7 +4783,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_viel_wichtiger_als_finde_ich"
+    "karte": "ausdruck_viel_wichtiger_als_finde_ich",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "خیلی مهمتر از... این است که..."
+    }
   },
   {
     "id": 125,
@@ -4501,7 +4863,7 @@
   {
     "id": 127,
     "phrase_de": "An erster Stelle steht für mich, dass...",
-    "phrase_fa": "در اولویت برای من این است که...",
+    "phrase_fa": "برای من در درجه‌ی اول این مهم است که ...",
     "phrase_en": "For me, the top priority is that...",
     "section_id": 10,
     "section_title_de": "Argumente/Gegenargumente nennen",
@@ -4530,11 +4892,14 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_an_erster_stelle_steht_fuer_mich_dass"
+    "karte": "ausdruck_an_erster_stelle_steht_fuer_mich_dass",
+    "alter_text": {
+      "phrase_fa": "در اولویت برای من این است که..."
+    }
   },
   {
     "id": 128,
-    "phrase_de": "Es stimmt zwar, dass....aber.",
+    "phrase_de": "Es stimmt zwar, dass ..., aber ...",
     "phrase_fa": "درست است که...اما...",
     "phrase_en": "It's true that..., but...",
     "section_id": 10,
@@ -4545,7 +4910,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "dass + Nebensatz, dann aber + Hauptsatz",
     "example_de": "Es stimmt zwar, dass es teuer ist, aber es lohnt sich.",
     "example_fa": "درست است که گران است، اما ارزشش را دارد.",
     "example_en": "It's true that it's expensive, but it's worth it.",
@@ -4564,11 +4929,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_es_stimmt_zwar_dass_aber"
+    "karte": "ausdruck_es_stimmt_zwar_dass_aber",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_de": "Es stimmt zwar, dass....aber."
+    }
   },
   {
     "id": 129,
-    "phrase_de": "Ich sehe ein Problem bei",
+    "phrase_de": "Ich sehe ein Problem bei ...",
     "phrase_fa": "من یک مشکل در... می‌بینم",
     "phrase_en": "I see a problem with...",
     "section_id": 10,
@@ -4579,7 +4948,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Dativ",
     "example_de": "Ich sehe ein Problem bei der Umsetzung des Plans.",
     "example_fa": "من یک مشکل را در اجرای این طرح می‌بینم.",
     "example_en": "I see a problem with the implementation of the plan.",
@@ -4599,12 +4968,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_sehe_ein_problem_bei"
+    "karte": "ausdruck_ich_sehe_ein_problem_bei",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_de": "Ich sehe ein Problem bei"
+    }
   },
   {
     "id": 130,
     "phrase_de": "Das Gegenteil ist der Fall:....",
-    "phrase_fa": "برعکس این است که...",
+    "phrase_fa": "درست برعکس است: ...",
     "phrase_en": "The opposite is the case:...",
     "section_id": 10,
     "section_title_de": "Argumente/Gegenargumente nennen",
@@ -4614,7 +4987,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "nach dem Doppelpunkt: Nomen oder Hauptsatz",
     "example_de": "Das Gegenteil ist der Fall: die Kosten sind sogar gesunken.",
     "example_fa": "برعکس است: هزینه‌ها حتی کاهش یافته‌اند.",
     "example_en": "The opposite is the case: the costs have even decreased.",
@@ -4633,12 +5006,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_gegenteil_ist_der_fall"
+    "karte": "ausdruck_gegenteil_ist_der_fall",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_fa": "برعکس این است که..."
+    }
   },
   {
     "id": 131,
     "phrase_de": "Dagegen spricht, dass ...",
-    "phrase_fa": "یکی از معایب است که...",
+    "phrase_fa": "چیزی که علیه آن است این است که ...",
     "phrase_en": "What speaks against it is that...",
     "section_id": 10,
     "section_title_de": "Argumente/Gegenargumente nennen",
@@ -4668,7 +5045,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_dafuer_dagegen_spricht_dass"
+    "karte": "ausdruck_dafuer_dagegen_spricht_dass",
+    "alter_text": {
+      "phrase_fa": "یکی از معایب است که..."
+    }
   },
   {
     "id": 132,
@@ -4683,7 +5063,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Im Prinzip ist das richtig, trotzdem gibt es Ausnahmen.",
     "example_fa": "در اصل این درست است، با این حال استثناهایی وجود دارد.",
     "example_en": "In principle that's right, nevertheless there are exceptions.",
@@ -4704,12 +5084,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_im_prinzip_ist_das_richtig_trotzdem"
+    "karte": "ausdruck_im_prinzip_ist_das_richtig_trotzdem",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 133,
-    "phrase_de": "Sicher sollten... :n",
-    "phrase_fa": "مطمئناً باید...",
+    "phrase_de": "Sicher sollten ...",
+    "phrase_fa": "مطمئناً ... باید ...",
     "phrase_en": "Certainly ... should...:",
     "section_id": 10,
     "section_title_de": "Argumente/Gegenargumente nennen",
@@ -4719,7 +5102,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "Subjekt im Plural, Infinitiv am Ende",
     "example_de": "Sicher sollten alle mitmachen: Kinder wie Erwachsene.",
     "example_fa": "مطمئناً همه باید شرکت کنند: چه کودکان چه بزرگسالان.",
     "example_en": "Certainly everyone should join in: children as well as adults.",
@@ -4738,7 +5121,12 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_sicher_sollten"
+    "karte": "ausdruck_sicher_sollten",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_de": "Sicher sollten... :n",
+      "phrase_fa": "مطمئناً باید..."
+    }
   },
   {
     "id": 134,
@@ -4778,7 +5166,7 @@
   {
     "id": 135,
     "phrase_de": "Außerdem/Weiterhin ist für mich wichtig, dass...",
-    "phrase_fa": "همچنین/علاوه بر این, برای من مهم است که...",
+    "phrase_fa": "همچنین/علاوه بر این، برای من مهم است که...",
     "phrase_en": "Furthermore, it is important to me that...",
     "section_id": 11,
     "section_title_de": "Argumente verbinde",
@@ -4810,12 +5198,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ausserdem_weiterhin_ist_fuer_mich_wichtig_dass"
+    "karte": "ausdruck_ausserdem_weiterhin_ist_fuer_mich_wichtig_dass",
+    "alter_text": {
+      "phrase_fa": "همچنین/علاوه بر این, برای من مهم است که..."
+    }
   },
   {
     "id": 136,
     "phrase_de": "Nicht zu vergessen ist...",
-    "phrase_fa": "نباید فراموش کرد که...",
+    "phrase_fa": "... را هم نباید فراموش کرد.",
     "phrase_en": "Not to be forgotten is...",
     "section_id": 11,
     "section_title_de": "Argumente verbinde",
@@ -4825,7 +5216,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Nicht zu vergessen ist der hohe Zeitaufwand.",
     "example_fa": "نباید صرف زمان زیاد را فراموش کرد.",
     "example_en": "Not to be forgotten is the great expenditure of time.",
@@ -4845,12 +5236,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_nicht_zu_vergessen_ist"
+    "karte": "ausdruck_nicht_zu_vergessen_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "نباید فراموش کرد که..."
+    }
   },
   {
     "id": 137,
     "phrase_de": "Ein weiterer Vorteil/Nachteil ist, dass man...",
-    "phrase_fa": "یک مزیت/عیب دیگر این است که...",
+    "phrase_fa": "یک مزیت/عیب دیگر این است که آدم ...",
     "phrase_en": "Another advantage/disadvantage is that one...",
     "section_id": 11,
     "section_title_de": "Argumente verbinde",
@@ -4880,12 +5275,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ein_weiterer_vorteil_nachteil_ist_dass_man"
+    "karte": "ausdruck_ein_weiterer_vorteil_nachteil_ist_dass_man",
+    "alter_text": {
+      "phrase_fa": "یک مزیت/عیب دیگر این است که..."
+    }
   },
   {
     "id": 138,
     "phrase_de": "Ich glaube darüber hinaus, dass man so besser...",
-    "phrase_fa": "علاوه بر این معتقدم که اینگونه بهتر است...",
+    "phrase_fa": "علاوه بر این فکر می‌کنم که این‌طوری بهتر ...",
     "phrase_en": "Moreover, I believe that this way one can better...",
     "section_id": 11,
     "section_title_de": "Argumente verbinde",
@@ -4895,7 +5293,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Komparativ + Rest des Nebensatzes (Verb am Ende)",
     "example_de": "Ich glaube darüber hinaus, dass man so besser planen kann.",
     "example_fa": "علاوه بر این، فکر می‌کنم که این‌طور می‌توان بهتر برنامه‌ریزی کرد.",
     "example_en": "Moreover, I believe that this way one can plan better.",
@@ -4917,11 +5315,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_glaube_darueber_hinaus_dass_man_so_besser"
+    "karte": "ausdruck_ich_glaube_darueber_hinaus_dass_man_so_besser",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "علاوه بر این معتقدم که اینگونه بهتر است..."
+    }
   },
   {
     "id": 139,
-    "phrase_de": "Schließlich möchte ich noch darauf hinweisen, dass... :",
+    "phrase_de": "Schließlich möchte ich noch darauf hinweisen, dass ...",
     "phrase_fa": "در نهایت می‌خواهم به این نکته اشاره کنم که...",
     "phrase_en": "Finally, I would like to point out that...:",
     "section_id": 11,
@@ -4932,7 +5334,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Doppelpunkt + Aufzählung/Liste",
+    "structure_after": "dass + Nebensatz (Verb am Ende)",
     "example_de": "Schließlich möchte ich noch darauf hinweisen, dass die Kosten steigen könnten.",
     "example_fa": "در پایان می‌خواهم اشاره کنم که هزینه‌ها ممکن است افزایش یابند.",
     "example_en": "Finally, I would like to point out that the costs could rise.",
@@ -4954,7 +5356,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_schliesslich_moechte_ich_noch_darauf_hinweisen_dass"
+    "karte": "ausdruck_schliesslich_moechte_ich_noch_darauf_hinweisen_dass",
+    "alter_text": {
+      "structure_after": "Doppelpunkt + Aufzählung/Liste",
+      "phrase_de": "Schließlich möchte ich noch darauf hinweisen, dass... :"
+    }
   },
   {
     "id": 140,
@@ -4969,7 +5375,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Hauptsatz: Subjekt, dann Verb (Position 2)",
     "example_de": "Das stimmt zwar, aber es gibt auch andere Lösungen.",
     "example_fa": "این درست است، اما راه‌حل‌های دیگری هم وجود دارد.",
     "example_en": "That's true, but there are also other solutions.",
@@ -4988,7 +5394,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_stimmt_zwar_aber"
+    "karte": "ausdruck_stimmt_zwar_aber",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 141,
@@ -5028,8 +5437,8 @@
   },
   {
     "id": 142,
-    "phrase_de": "ist sicherlich sinnvoll, da ...",
-    "phrase_fa": "مطمئناً مفید است، زیرا...",
+    "phrase_de": "... ist sicherlich sinnvoll, da ...",
+    "phrase_fa": "... مطمئناً مفید است، زیرا ...",
     "phrase_en": "is certainly sensible, since...",
     "section_id": 12,
     "section_title_de": "Argumente austauschen",
@@ -5039,7 +5448,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "weil + Nebensatz (Verb am Ende)",
+    "structure_after": "da + Nebensatz (Verb am Ende)",
     "example_de": "Ein Sprachkurs ist sicherlich sinnvoll, da man schneller Fortschritte macht.",
     "example_fa": "یک دوره زبان مطمئناً مفید است، زیرا سریع‌تر پیشرفت می‌کنی.",
     "example_en": "A language course is certainly sensible, since you make faster progress.",
@@ -5060,7 +5469,12 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ist_sicherlich_sinnvoll_da"
+    "karte": "ausdruck_ist_sicherlich_sinnvoll_da",
+    "alter_text": {
+      "structure_after": "weil + Nebensatz (Verb am Ende)",
+      "phrase_de": "ist sicherlich sinnvoll, da ...",
+      "phrase_fa": "مطمئناً مفید است، زیرا..."
+    }
   },
   {
     "id": 143,
@@ -5100,7 +5514,7 @@
   {
     "id": 144,
     "phrase_de": "Wie meinst du/meinen Sie das genau?",
-    "phrase_fa": "دقیقاً چطور می‌گویید؟",
+    "phrase_fa": "دقیقاً منظورت / منظورتان چیست؟",
     "phrase_en": "What exactly do you mean by that?",
     "section_id": 12,
     "section_title_de": "Argumente austauschen",
@@ -5110,7 +5524,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "direkte Frage (eigenständig)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Wie meinst du das genau? Kannst du ein Beispiel geben?",
     "example_fa": "دقیقاً منظورت چیست؟ می‌توانی مثالی بزنی؟",
     "example_en": "What exactly do you mean by that? Can you give an example?",
@@ -5131,12 +5545,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_wie_meinst_du_meinen_sie_das_genau"
+    "karte": "ausdruck_wie_meinst_du_meinen_sie_das_genau",
+    "alter_text": {
+      "structure_after": "direkte Frage (eigenständig)",
+      "phrase_fa": "دقیقاً چطور می‌گویید؟"
+    }
   },
   {
     "id": 145,
     "phrase_de": "Das kann man zwar sagen, doch...",
-    "phrase_fa": "می‌توان گفت که، اما...",
+    "phrase_fa": "این را می‌شود گفت، اما ...",
     "phrase_en": "One can say that, but...",
     "section_id": 12,
     "section_title_de": "Argumente austauschen",
@@ -5146,7 +5564,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Hauptsatz: Subjekt, dann Verb (Position 2)",
     "example_de": "Das kann man zwar sagen, doch die Praxis sieht anders aus.",
     "example_fa": "این را می‌توان گفت، اما در عمل چیز دیگری است.",
     "example_en": "One can say that, but in practice it looks different.",
@@ -5166,12 +5584,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_kann_man_zwar_sagen_doch"
+    "karte": "ausdruck_kann_man_zwar_sagen_doch",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "می‌توان گفت که، اما..."
+    }
   },
   {
     "id": 146,
     "phrase_de": "Ich finde, ein weiterer Vorteil/Nachteil ist...",
-    "phrase_fa": "فکر می‌کنم یک مزیت/عیب دیگر این است که...",
+    "phrase_fa": "به نظرم یک مزیت/عیب دیگر ... است.",
     "phrase_en": "I think another advantage/disadvantage is...",
     "section_id": 12,
     "section_title_de": "Argumente austauschen",
@@ -5181,7 +5603,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Ich finde, ein weiterer Vorteil ist die große Flexibilität.",
     "example_fa": "به نظر من، مزیت دیگر انعطاف‌پذیری زیاد است.",
     "example_en": "I think another advantage is the great flexibility.",
@@ -5202,12 +5624,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_finde_ein_weiterer_vorteil_nachteil_ist"
+    "karte": "ausdruck_ich_finde_ein_weiterer_vorteil_nachteil_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "فکر می‌کنم یک مزیت/عیب دیگر این است که..."
+    }
   },
   {
     "id": 147,
     "phrase_de": "Ein anderes Argument dafür/dagegen ist...",
-    "phrase_fa": "یک دلیل دیگر برای/علیه این است که...",
+    "phrase_fa": "یک دلیل دیگر برای/علیه آن ... است.",
     "phrase_en": "Another argument for/against it is...",
     "section_id": 12,
     "section_title_de": "Argumente austauschen",
@@ -5217,7 +5643,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Nominativ",
     "example_de": "Ein anderes Argument dagegen ist der hohe Preis.",
     "example_fa": "استدلال دیگر در مخالفت، قیمت بالاست.",
     "example_en": "Another argument against it is the high price.",
@@ -5237,7 +5663,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ein_anderes_argument_dafuer_dagegen_ist"
+    "karte": "ausdruck_ein_anderes_argument_dafuer_dagegen_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "یک دلیل دیگر برای/علیه این است که..."
+    }
   },
   {
     "id": 148,
@@ -5288,7 +5718,7 @@
     "register": "neutral",
     "cefr_level": "A2",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Hauptsatz: Subjekt, dann Verb (Position 2)",
     "example_de": "Vielleicht ist das so, aber ich sehe es trotzdem anders.",
     "example_fa": "شاید این‌طور باشد، اما من با این حال طور دیگری فکر می‌کنم.",
     "example_en": "Maybe that's so, but I still see it differently.",
@@ -5309,12 +5739,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_vielleicht_ist_das_so_aber"
+    "karte": "ausdruck_vielleicht_ist_das_so_aber",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 150,
     "phrase_de": "Deine/Ihre Argumente finde ich einleuchtend.",
-    "phrase_fa": "دلایل شما منطقی است.",
+    "phrase_fa": "استدلال‌هایت / استدلال‌هایتان به نظرم قانع‌کننده است.",
     "phrase_en": "I find your arguments convincing.",
     "section_id": 12,
     "section_title_de": "Argumente austauschen",
@@ -5324,7 +5757,7 @@
     "register": "colloquial",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Deine Argumente finde ich einleuchtend, du hast mich überzeugt.",
     "example_fa": "استدلال‌های تو را قانع‌کننده می‌دانم، تو من را متقاعد کردی.",
     "example_en": "I find your arguments convincing; you've persuaded me.",
@@ -5344,11 +5777,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_deine_ihre_argumente_finde_ich_einleuchtend"
+    "karte": "ausdruck_deine_ihre_argumente_finde_ich_einleuchtend",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "دلایل شما منطقی است."
+    }
   },
   {
     "id": 151,
-    "phrase_de": "Ich stimme dir/lhnen zu, dass...",
+    "phrase_de": "Ich stimme dir/Ihnen zu, dass ...",
     "phrase_fa": "من با شما موافقم که...",
     "phrase_en": "I agree with you that...",
     "section_id": 12,
@@ -5378,7 +5815,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_stimme_dir_ihnen_zu_dass"
+    "karte": "ausdruck_ich_stimme_dir_ihnen_zu_dass",
+    "alter_text": {
+      "phrase_de": "Ich stimme dir/lhnen zu, dass..."
+    }
   },
   {
     "id": 152,
@@ -5431,7 +5871,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "nichts — der Satz ist vollständig",
     "example_de": "Ich bin davon überzeugt, dass mehr Bewegung gut für die Gesundheit ist.",
     "example_fa": "من معتقدم که تحرک بیشتر برای سلامتی خوب است.",
     "example_en": "I am convinced that more exercise is good for your health.",
@@ -5452,7 +5892,10 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ich_bin_davon_ueberzeugt_dass_gut_schlecht_ist"
+    "karte": "ausdruck_ich_bin_davon_ueberzeugt_dass_gut_schlecht_ist",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)"
+    }
   },
   {
     "id": 154,
@@ -5502,7 +5945,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "dass + Nebensatz … wenn + Nebensatz (Verb am Ende)",
     "example_de": "Einerseits ist es positiv, dass wir mehr Freizeit haben, andererseits kann es auch problematisch sein, wenn wir zu wenig arbeiten.",
     "example_fa": "از یک طرف مثبت است که وقت آزاد بیشتری داریم، از طرف دیگر می‌تواند مشکل‌آفرین باشد اگر کم کار کنیم.",
     "example_en": "On the one hand it's positive that we have more free time, on the other hand it can also be problematic if we work too little.",
@@ -5527,12 +5970,15 @@
     "synonym_ids": [
       158
     ],
-    "karte": "ausdruck_einerseits_ist_es_positiv_dass_andererseits_kann_es_auch_problematisch_sein_wenn"
+    "karte": "ausdruck_einerseits_ist_es_positiv_dass_andererseits_kann_es_auch_problematisch_sein_wenn",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)"
+    }
   },
   {
     "id": 156,
     "phrase_de": "... wird als sehr positiv/negativ angesehen.",
-    "phrase_fa": "... به عنوان خیلی مثبت/منفی دیده می‌شود.",
+    "phrase_fa": "... بسیار مثبت / منفی تلقی می‌شود.",
     "phrase_en": "... is regarded as very positive/negative.",
     "section_id": 13,
     "section_title_de": "Vor- und Nachteile nennen",
@@ -5542,7 +5988,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "das Nomen im Nominativ steht davor, der Satz ist vollständig",
     "example_de": "Ehrenamtliche Arbeit wird als sehr positiv angesehen.",
     "example_fa": "کار داوطلبانه بسیار مثبت تلقی می‌شود.",
     "example_en": "Voluntary work is regarded as very positive.",
@@ -5564,7 +6010,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_wird_als_sehr_positiv_negativ_angesehen"
+    "karte": "ausdruck_wird_als_sehr_positiv_negativ_angesehen",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "... به عنوان خیلی مثبت/منفی دیده می‌شود."
+    }
   },
   {
     "id": 157,
@@ -5615,7 +6065,7 @@
     "register": "neutral",
     "cefr_level": "B2",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "Subjekt in der Mitte, der Satz ist vollständig",
     "example_de": "Man darf auch nicht vergessen, dass zu viel Bildschirmzeit problematisch sein kann.",
     "example_fa": "نباید فراموش کرد که زمان زیاد جلوی صفحه می‌تواند مشکل‌آفرین باشد.",
     "example_en": "One must also not forget that too much screen time can be problematic.",
@@ -5640,12 +6090,15 @@
     "synonym_ids": [
       155
     ],
-    "karte": "ausdruck_man_darf_auch_nicht_vergessen_dass_hilfreich_problematisch_sein_kann"
+    "karte": "ausdruck_man_darf_auch_nicht_vergessen_dass_hilfreich_problematisch_sein_kann",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)"
+    }
   },
   {
     "id": 159,
     "phrase_de": "Die Tatsache, dass..., spricht dagegen/dafür.",
-    "phrase_fa": "این واقعیت که... یکی از معایب\\مزایا است.",
+    "phrase_fa": "این واقعیت که ... به ضرر / به نفع آن است.",
     "phrase_en": "The fact that... speaks against/for it.",
     "section_id": 13,
     "section_title_de": "Vor- und Nachteile nennen",
@@ -5655,7 +6108,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "dass + Nebensatz (Verb am Ende)",
+    "structure_after": "dass + Nebensatz in der Mitte, der Satz ist vollständig",
     "example_de": "Die Tatsache, dass viele mitmachen, spricht dafür.",
     "example_fa": "این واقعیت که بسیاری شرکت می‌کنند، به نفع آن است.",
     "example_en": "The fact that many people join in speaks in favour of it.",
@@ -5677,12 +6130,16 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_tatsache_dass_spricht_dagegen_dafuer"
+    "karte": "ausdruck_tatsache_dass_spricht_dagegen_dafuer",
+    "alter_text": {
+      "structure_after": "dass + Nebensatz (Verb am Ende)",
+      "phrase_fa": "این واقعیت که... یکی از معایب\\مزایا است."
+    }
   },
   {
     "id": 160,
     "phrase_de": "Ein weiterer Aspekt, der für/gegen... spricht, ist...",
-    "phrase_fa": "یک جنبه دیگر که یکی از معایب\\مزایای... است این است که...",
+    "phrase_fa": "جنبه‌ی دیگری که به نفع / به ضرر ... است، ... است.",
     "phrase_en": "Another aspect that speaks for/against... is...",
     "section_id": 13,
     "section_title_de": "Vor- und Nachteile nennen",
@@ -5692,7 +6149,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "für/gegen + Nomen im Akkusativ, dann spricht, ist + Nomen im Nominativ",
     "example_de": "Ein weiterer Aspekt, der für das Projekt spricht, ist die Zeitersparnis.",
     "example_fa": "جنبه دیگری که به نفع این پروژه است، صرفه‌جویی در زمان است.",
     "example_en": "Another aspect that speaks for the project is the time saving.",
@@ -5714,7 +6171,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_ein_weiterer_aspekt_der_fuer_gegen_spricht_ist"
+    "karte": "ausdruck_ein_weiterer_aspekt_der_fuer_gegen_spricht_ist",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+      "phrase_fa": "یک جنبه دیگر که یکی از معایب\\مزایای... است این است که..."
+    }
   },
   {
     "id": 161,
@@ -5729,7 +6190,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "konjugiertes Verb, dann Subjekt (Inversion)",
     "example_de": "Insgesamt wiegen die Argumente dafür schwerer, deshalb bin ich für den Plan.",
     "example_fa": "در مجموع استدلال‌های موافق سنگین‌ترند، به همین دلیل من موافق این طرح هستم.",
     "example_en": "Overall the arguments in favour weigh more heavily, therefore I am for the plan.",
@@ -5752,12 +6213,15 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_insgesamt_wiegen_die_argumente_dafuer_dagegen_schwerer_deshalb"
+    "karte": "ausdruck_insgesamt_wiegen_die_argumente_dafuer_dagegen_schwerer_deshalb",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 162,
     "phrase_de": "... hat zu viele Nachteile, deshalb ziehe ich... vor.",
-    "phrase_fa": "... دارای معایب زیادی است، بنابراین من... را ترجیح می‌دهم.",
+    "phrase_fa": "... عیب‌های زیادی دارد، بنابراین من ... را ترجیح می‌دهم.",
     "phrase_en": "... has too many disadvantages, therefore I prefer...",
     "section_id": 14,
     "section_title_de": "Vor- und Nachteile abwägen",
@@ -5767,7 +6231,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Nominativ davor, Nomen im Akkusativ vor vor",
     "example_de": "Das Auto hat zu viele Nachteile, deshalb ziehe ich das Fahrrad vor.",
     "example_fa": "خودرو معایب زیادی دارد، به همین دلیل من دوچرخه را ترجیح می‌دهم.",
     "example_en": "The car has too many disadvantages, therefore I prefer the bike.",
@@ -5790,7 +6254,11 @@
     ],
     "formality_pair_id": null,
     "synonym_ids": [],
-    "karte": "ausdruck_hat_zu_viele_nachteile_deshalb_ziehe_ich_vor"
+    "karte": "ausdruck_hat_zu_viele_nachteile_deshalb_ziehe_ich_vor",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "... دارای معایب زیادی است، بنابراین من... را ترجیح می‌دهم."
+    }
   },
   {
     "id": 163,
@@ -5805,7 +6273,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "Hauptsatz (normale Wortstellung folgt)",
+    "structure_after": "Nomen im Dativ",
     "example_de": "In meinen Augen überwiegen die Vorteile von Homeoffice.",
     "example_fa": "به نظر من مزایای دورکاری بیشتر است.",
     "example_en": "In my eyes, the advantages of working from home outweigh the disadvantages.",
@@ -5829,12 +6297,15 @@
     "synonym_ids": [
       164
     ],
-    "karte": "ausdruck_in_meinen_augen_ueberwiegen_die_vorteile_nachteile_von"
+    "karte": "ausdruck_in_meinen_augen_ueberwiegen_die_vorteile_nachteile_von",
+    "alter_text": {
+      "structure_after": "Hauptsatz (normale Wortstellung folgt)"
+    }
   },
   {
     "id": 164,
     "phrase_de": "Betrachtet man alle Vorteile/Nachteile, fällt... am meisten ins Gewicht.",
-    "phrase_fa": "با توجه به تمامی مزایا/معایب،... بیشتر اند.",
+    "phrase_fa": "وقتی همه‌ی مزایا / معایب را در نظر بگیریم، ... از همه مهم‌تر است.",
     "phrase_en": "Considering all advantages/disadvantages, ... carries the most weight.",
     "section_id": 14,
     "section_title_de": "Vor- und Nachteile abwägen",
@@ -5844,7 +6315,7 @@
     "register": "neutral",
     "cefr_level": "B1",
     "topic": "diskussion",
-    "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+    "structure_after": "Nomen im Nominativ in der Mitte, der Satz ist vollständig",
     "example_de": "Betrachtet man alle Vorteile, fällt die Zeitersparnis am meisten ins Gewicht.",
     "example_fa": "با در نظر گرفتن همه مزایا، صرفه‌جویی در زمان بیشترین وزن را دارد.",
     "example_en": "Considering all the advantages, the time saving carries the most weight.",
@@ -5869,7 +6340,11 @@
     "synonym_ids": [
       163
     ],
-    "karte": "ausdruck_betrachtet_man_alle_vorteile_nachteile_faellt_am_meisten_ins_gewicht"
+    "karte": "ausdruck_betrachtet_man_alle_vorteile_nachteile_faellt_am_meisten_ins_gewicht",
+    "alter_text": {
+      "structure_after": "vollständiger, eigenständiger Satz (keine Fortsetzung)",
+      "phrase_fa": "با توجه به تمامی مزایا/معایب،... بیشتر اند."
+    }
   },
   {
     "id": 165,

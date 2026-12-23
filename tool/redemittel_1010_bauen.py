@@ -4,7 +4,7 @@
   python3 tool/redemittel_1010_bauen.py <Runde> /tmp/batch.json
   source tool/dart_umgebung.sh
   bash tool/wort_runde.sh --teil daten /tmp/batch.json --update
-  python3 tool/redemittel_1010_bauen.py <Runde> --deck     (Feld karte im Deck)
+  python3 tool/redemittel_1010_bauen.py <Runde> --deck     (Feld karte + Korrekturen im Deck)
 
 Runden-Datei: tool/daten/redemittel_1010/runde_<n>.txt
   @Zeile|Struktur|Wörter für bestandteile|wort (leer = Deck)|fa (leer = Deck)
@@ -126,6 +126,26 @@ def main():
             if not os.path.exists(pfad(k)):
                 sys.exit(f'Karte fehlt: {k}')
             deck[i]['karte'] = k
+        # Fehler im Deck korrigieren (Lukas 2026-12-23), alter Text bleibt in
+        # alter_text — nichts geht verloren.
+        ohne = lambda t: re.sub(r'\s+', '', punkte(t))
+        neu = {i: dict(f) for i, f in zahl(T['deck_neu']).items() if von <= i <= bis}
+        for i, k in karte.items():
+            c, f = lies(pfad(k)), neu.setdefault(i, {})
+            f.setdefault('structure_after', c['details']['struktur_danach'])
+            if i not in gem:
+                f.setdefault('phrase_de', c['wort'])
+                f.setdefault('phrase_fa', c['uebersetzung']['fa'][0])
+                f.setdefault('phrase_en', c['uebersetzung']['en'][0])
+        zahl_neu = 0
+        for i, f in neu.items():
+            for feld, wert in f.items():
+                if ohne(deck[i][feld]) == ohne(wert):
+                    continue
+                deck[i].setdefault('alter_text', {}).setdefault(feld, deck[i][feld])
+                deck[i][feld] = wert
+                zahl_neu += 1
+        print(f'Deck-Felder korrigiert: {zahl_neu}')
         with open(DECK, 'w', encoding='utf-8') as f:
             f.write(json.dumps(list(deck.values()), ensure_ascii=False, indent=2) + '\n')
         offen = [i for i in range(von, bis + 1) if 'karte' not in deck[i]]
@@ -183,7 +203,7 @@ def main():
         return o
 
     def deck_satz(i):
-        r = deck[i]
+        r = {**deck[i], **zahl(T['deck_neu']).get(i, {})}
         return {'satz': r['example_de'], 'uebersetzung': {'fa': r['example_fa'], 'en': r['example_en']},
                 'quelle': 'redemittel_1010'}
 

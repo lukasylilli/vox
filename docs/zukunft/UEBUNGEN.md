@@ -1153,10 +1153,10 @@
   - **ابزار:** `tool/redemittel_1010_bauen.py` (راهنما بالای فایل). فقط جمله‌ها نوشته می‌شود: `tool/daten/redemittel_1010/runde_<n>.txt`؛ لینک، تلفظ و مشترک‌ها: `tabellen.json` کنارش. جمله‌ها از حالا نشانه‌ی ثابت/متغیر دارند (`{…}`، `~فعل:مصدر~`، `_آرتیکل_`) ⇒ مرحله‌ی (ب) از همان‌ها ساخته می‌شود.
   - **آخر مرحله‌ی (الف)، وقتی هر ۹۰۸ ردیف کارت داشت:** کارت‌های جمله `zusammenfassung_*_1010_<n>` برای ردمیتل‌های ادامه‌دار · کتاب `redemittel_1010` در `buecher.json` · فهرست دک = Wortschatz با فیلتر · صفحه‌ی جزئیات قدیمی ⇒ redirect · `vokab_schema.dart` و `test/zusammenfassung_test.dart` (دک تازه) · نگهبان مثل `redemittel_c1_karten_test.dart`. تا آن وقت فهرست قدیمی دک می‌ماند و کارت‌ها در Wortschatz و جست‌وجو دیده می‌شوند.
   - **کلمه‌های بی‌کارت دور ۱ (برای مرحله‌ی «ج»، ۳۸):** ableiten، abwarten، bedeuten، bedingt، beispielsweise، darin، das Auge (نظر)، das Gewicht، der Fall، eher، einige، einleuchten، einleuchtend، einwenden، endlich (قید)، erstaunlich، etwas، fallen (ins Gewicht)، feststehen، gerade (قید)، hierbei، kaum، kein، klingen، mal، nachvollziehen، sicherlich، teilweise، und zwar، unrecht، vorziehen، warum، weiterhin، wiegen، zunächst، zwar، übertrieben، überwiegen.
-- **⛔ از Lukas بپرس — غلط‌های متن خود دک (دور ۱):** متن دک دست نخورد (قاعده‌ی `auswendig_wache`)؛ روی **کارت** شکل درست نوشته شد.
-  - آلمانی: ۷۳ «verdeutirchen» ⇒ verdeutlichen · ۴۲ «…, aber Das finde ich …» ⇒ «…, aber … finde ich …» · ۱۵۱ «lhnen» ⇒ Ihnen · ۴۶/۴۷ یک عبارتِ دوتکه · نقطه و «:n» اضافه (۳۷، ۱۱۹، ۱۳۳، ۱۳۹) · ۱۲، ۲۵، ۴۰، ۱۰۹، ۱۴۲ «…» اولش افتاده.
-  - جمله‌ی مثال ردیف ۷۰ از نظر دستوری غلط است («…, als Konsequenz daraus zu ziehen») ⇒ روی کارت نیامد.
-  - ترجمه‌ی فارسی نادقیق یا غلط: ۳۲، ۳۸، ۴۰، ۵۳، ۵۸، ۶۳، ۶۸، ۷۰، ۸۵ (متن اضافه‌ی «falsch verstehen»)، ۹۲، ۹۳، ۹۸، ۱۰۶، ۱۰۸، ۱۱۲–۱۱۹، ۱۲۴، ۱۲۷، ۱۳۳، ۱۴۴، ۱۵۹، ۱۶۰، ۱۶۴.
+- **✅ غلط‌های متن خود دک اصلاح می‌شود (Lukas، 2026-12-23):** «اره حتما، اگه چیزی اشتباه بود، اجازه داری اصلاح کنی · در پلن ثبت کن، اینهارو هم اصلاح کن» ⇒ **اجازه‌ی دائمی برای همه‌ی دورهای این دک، بدون پرسیدن.** متن قبلی همیشه در `alter_text` همان ردیف می‌ماند (هیچ‌چیز پاک نمی‌شود، `auswendig_wache` سبز).
+  - **خودکار:** `tool/redemittel_1010_bauen.py <دور> --deck` متن عبارت، ترجمه و «بعدش چه می‌آید» را از روی کارت درست می‌کند؛ اصلاح فیلدهای دیگر (مثلاً جمله‌ی مثال) ⇒ `deck_neu` در `tabellen.json`.
+  - **دور ۱ ✅ (ردیف ۱–۱۶۴):** غلط تایپی (۷۳ verdeutlichen، ۱۵۱ Ihnen)، عبارت‌های ناقص (۱۲، ۲۵، ۴۰، ۴۲، ۴۶/۴۷، ۱۰۹، ۱۱۶، ۱۴۲ …)، نقطه و «:n» اضافه، دستور زبان (۷۰ جمله‌ی مثال، ۱۱۲ «großer Wert»)، ترجمه‌های نادقیق فارسی، ساختار غلط بعد از عبارت (مثلاً «Meiner Meinung nach» ⇒ فعل صرف‌شده، بعد فاعل).
+  - **در دورهای بعد حتماً:** جمله‌های مثال دک را هم بخوان، نه فقط عبارت را. دیده‌شده برای بعد: ۷۲۱ و ۷۴۰ («lhnen»)، ۵۲۶ (ترجمه مال ردیف دیگری است).
 
 ### 📌 سه خواسته‌ی Lukas برای بعد (2026-12-20) — ⛔ فقط ثبت، ساخت بعد از اتمام تمرین‌های دک‌های Auswendiglernen
 
