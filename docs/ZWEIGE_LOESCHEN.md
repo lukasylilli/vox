@@ -122,3 +122,4 @@
 - `temp/oesd-c1-woerter` (2026-12-23 gemergt: 65 Wortkarten zum Deck ÖSD C1)
 - `temp/oesd-c1-grammatik` (2026-12-23 gemergt: Grammatik ÖSD C1 aus Lukas' Skript)
 - `temp/deck1010-liste` (2026-12-23 gemergt: Deck 1010 — Satzkarten, Buch, Liste = Wortschatz mit Filter)
+- `temp/deck1010-uebungen` (2026-12-23 gemergt: Übungen Deck 1010 Redemittel)

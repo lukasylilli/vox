@@ -1,4 +1,4 @@
-// Redemittel ÖSD B2 und C1 (Lukas 2026-12-22 «۴ش», 2026-12-23 «۴ت») — Karten, Satzkarten
+// Redemittel ÖSD B2, C1 und 1010 (Lukas 2026-12-22 «۴ش», 2026-12-23 «۴ت», «۴ث») — Karten, Satzkarten
 // und die neunzehn Übungen von redemittel_fragen.dart, geprüft an den echten
 // Dateien. Lukas' drei Ziele je Redemittel: verstehen, auswendig können,
 // Sätze bauen; fester Teil ohne, variabler Teil immer mit Übersetzung.
@@ -29,8 +29,9 @@ void main() {
     for (final d in vokabRedemittelDateien)
       jsonDecode(File(d).readAsStringSync()),
   ]);
-  // Beide Decks zusammen: sechs Redemittel stehen in beiden Büchern.
-  final alle = {...buch.karten, ...buchC1.karten};
+  final buch1010 = buecher['redemittel_1010']!;
+  // Alle Decks zusammen: gemeinsame Redemittel stehen in mehreren Büchern.
+  final alle = {...buch.karten, ...buchC1.karten, ...buch1010.karten};
   final karten = {for (final id in alle) id: _karte(id)};
   final byId = <String, Map<String, dynamic>>{
     for (final MapEntry(key: id, value: k) in karten.entries)
@@ -140,8 +141,14 @@ void main() {
         expect(da.intersection(arten.toSet()), isNotEmpty,
             reason: '$id: $ziel');
       }
-      // Was danach kommt: für jedes offene Redemittel gefragt.
-      if (rm[id]!['typ'] != 'ganz') {
+      // Was danach kommt: für jedes offene Redemittel gefragt. Deck 1010 hat
+      // auch Lücken vorn oder in der Mitte («… ist nebensächlich») und
+      // Mischformen: dort nur, wo die Daten eine Struktur nennen.
+      if (rm[id]!['strukt'] is String) {
+        expect(da, contains(uebungRmStruktur), reason: id);
+      }
+      if (rm[id]!['typ'] != 'ganz' &&
+          (buch.karten.contains(id) || buchC1.karten.contains(id))) {
         expect(da, containsAll([uebungRmStruktur, uebungRmWeiter]),
             reason: id);
       }
@@ -237,6 +244,30 @@ void main() {
       if (w != null) {
         expect({w['richtig'], ...w['falsch'] as List}.length, 4, reason: id);
       }
+    }
+  });
+
+  test('Deck 1010: jede Karte des Buchs hat Übungen, Beispiele', () {
+    UebungFrage f(String u, String id) => uebungKarte(u, byId[id]!, byId)!;
+    for (final id in buch1010.karten) {
+      final arten = [
+        for (final u in uebungenRm) if (rmUebungPasst(u, byId[id]!, byId)) u,
+      ];
+      expect(arten, contains(uebungRmBedeutung), reason: id);
+      expect(arten.length, greaterThanOrEqualTo(
+          id.startsWith('ausdruck_') ? 6 : 1), reason: id);
+    }
+    const id = 'ausdruck_ich_stimme_dir_ihnen_zu_denn_da';
+    expect(f(uebungRmStruktur, id).antwort, isNotEmpty);
+    expect(f(uebungRmWeiter, id).antwort, 'das Wetter ist wirklich schlecht');
+    expect(f(uebungRmUmform, id).antwort, 'das Wetter wirklich schlecht ist');
+    expect(f(uebungRmUmform, id).frage, contains('weil'));
+    // Kein Ablenker aus einer verwandten Sprechabsicht: drei andere Arten.
+    for (final id in buch1010.karten) {
+      final z = rm[id]!;
+      if (z['nr'] != 0) continue;
+      final f = [for (final x in z['funktion'] as List) (x as Map)['fa']];
+      expect(f.toSet().length, 4, reason: id);
     }
   });
 

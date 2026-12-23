@@ -1,6 +1,7 @@
 // FILE: lib/features/leitner/data/redemittel_fragen.dart
 // PHASE: Übungen je Deck — Redemittel ÖSD B2 (Lukas 2026-12-22,
 //        docs/zukunft/UEBUNGEN.md «۴ش») und ÖSD C1 (2026-12-23, «۴ت»)
+//        und 1010 Redemittel (2026-12-23, «۴ث»)
 // PURPOSE: Übungen der Redemittel-Karten (Ausdruck) und ihrer Satzkarten.
 //          Drei Ziele je Redemittel (Lukas): 1. verstehen · 2. auswendig
 //          können · 3. eigene Sätze bauen. Entscheidend ist die Trennung:
@@ -8,7 +9,7 @@
 //            jedes Wort kann Lücke sein; KEINE Übersetzung nötig.
 //          · VARIABLER Teil («ist das Wetter gut») — Verbform, Artikel,
 //            Wortstellung; IMMER mit Übersetzung.
-//          Daten: assets/data/redemittel_oesd_{b2,c1}_uebungen.json ⇒ Index-Feld
+//          Daten: vokabRedemittelDateien (vokab_index.dart) ⇒ Index-Feld
 //          `rm`. Markierung: {…} fester Teil · ~finit:Infinitiv~ Verb ·
 //          _Artikel_ · ^Präposition^.
 //          Verstehen: rm_bedeutung · rm_umgekehrt · rm_funktion ·
@@ -143,6 +144,36 @@ const rmStrukturText = <String, Map<String, String>>{
     'fa': 'فقط اسم موضوع یا عنوان',
     'en': 'only the name of the topic or the title',
   },
+  // Deck 1010 (2026-12-23)
+  'da': {
+    'fa': 'da + جمله‌ی فرعی (فعل در آخر)',
+    'en': 'da + subordinate clause (verb at the end)',
+  },
+  'ob': {
+    'fa': 'ob + جمله‌ی فرعی (فعل در آخر)',
+    'en': 'ob + subordinate clause (verb at the end)',
+  },
+  'als': {
+    'fa': 'als + جمله‌ی فرعی (فعل در آخر)',
+    'en': 'als + subordinate clause (verb at the end)',
+  },
+  'damit': {
+    'fa': 'damit + جمله‌ی فرعی (فعل در آخر)',
+    'en': 'damit + subordinate clause (verb at the end)',
+  },
+  'indem': {
+    'fa': 'indem + جمله‌ی فرعی (فعل در آخر)',
+    'en': 'indem + subordinate clause (verb at the end)',
+  },
+  'haupt': {
+    'fa': 'یک جمله‌ی اصلی، فعل صرف‌شده در جای دوم',
+    'en': 'a main clause, conjugated verb in second position',
+  },
+  'inf': {
+    'fa': 'مصدر بدون zu در آخر جمله',
+    'en': 'the infinitive without zu at the end',
+  },
+  'gen': {'fa': 'اسم در حالت Genitiv', 'en': 'a noun in the genitive'},
 };
 
 /// Falsche Strukturen je Typ — nur solche, die sicher falsch sind (nach
@@ -163,6 +194,14 @@ const _strukturFalsch = <String, List<String>>{
   'datinv': ['nom', 'akk', 'inv'],
   'verb2': ['dass', 'zu', 'dat'],
   'titel': ['inv', 'dass', 'zu'],
+  'da': ['inv', 'alsob', 'akk'],
+  'ob': ['inv', 'alsob', 'akk'],
+  'als': ['inv', 'alsob', 'akk'],
+  'damit': ['inv', 'alsob', 'akk'],
+  'indem': ['inv', 'alsob', 'akk'],
+  'haupt': ['inv', 'dass', 'zu'],
+  'inf': ['zu', 'dass', 'inv'],
+  'gen': ['akk', 'dat', 'inv'],
 };
 
 /// Falsche Strukturen der Karte: eigene (`strukt_falsch` — nach «Jedoch»
@@ -288,10 +327,19 @@ Set<int> _verdeckt(String uebung, Map<String, dynamic> z, List<RmTeil> t) {
   }
   final drei = n > 8;
   final teil = drei ? (n / 3).ceil() : (n / 2).ceil();
+  // «Die Zahl der … höher als die Zahl der»: stünde das Ende noch einmal in
+  // der Frage, beginnt es früher.
+  var ende = drei ? 2 * teil : teil;
+  String klein(Iterable<int> l) => [for (final i in l) t[i].text.toLowerCase()].join(' ');
+  while (drei &&
+      ende > teil + 1 &&
+      ' ${klein(w.take(ende))} '.contains(' ${klein(w.skip(ende))} ')) {
+    ende--;
+  }
   return switch (uebung) {
     uebungRmAnfang => w.take(teil).toSet(),
-    uebungRmMitte when drei => w.sublist(teil, 2 * teil).toSet(),
-    uebungRmEnde => w.sublist(drei ? 2 * teil : teil).toSet(),
+    uebungRmMitte when drei => w.sublist(teil, ende).toSet(),
+    uebungRmEnde => w.sublist(ende).toSet(),
     _ => const {},
   };
 }
@@ -337,9 +385,18 @@ List<String> _woerter(String s) => [
 /// Längstes Wort des festen Teils zum Ergänzen der Buchstaben (Satzkarte:
 /// das zweitlängste, damit nicht zweimal dasselbe Wort kommt).
 String? _buchstabenWort(Map<String, dynamic> z) {
+  final text = _festText(z);
   final w = {
-    for (final t in _festText(z))
-      if (t.fest && t.wort && t.text.length >= 5) t.text,
+    for (final t in text)
+      if (t.fest &&
+          t.wort &&
+          t.text.length >= 5 &&
+          // Zweimal im Satz ⇒ die Antwort wäre zu sehen.
+          text
+                  .where((x) => x.text.toLowerCase() == t.text.toLowerCase())
+                  .length ==
+              1)
+        t.text,
   }.toList()..sort((a, b) => b.length.compareTo(a.length));
   final n = z['nr'] as int;
   return w.length > n ? w[n] : null;
