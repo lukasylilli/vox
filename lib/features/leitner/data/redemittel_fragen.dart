@@ -415,9 +415,7 @@ Map<String, String> _formGanz(String kern, {bool mitNomen = false}) {
     for (final x in _woerter(kern))
       if (x.contains(RegExp(r'\p{L}', unicode: true))) x,
   ];
-  // «Der Autor …», aber nicht «Das hat …» (Pronomen, kein Artikel).
-  final artikel = _artikelWort.contains(w.first.toLowerCase()) &&
-      w.skip(1).take(2).any((x) => x[0] != x[0].toLowerCase());
+  final artikel = _artikelWort.contains(w.first.toLowerCase());
   final letztes = w.last.replaceAll(RegExp(r'[^\p{L}]', unicode: true), '');
   // «Im Gegensatz zu» + Nomen: Präposition, kein Verbteil.
   final zusatz = !mitNomen && (letztes == 'an' || letztes == 'zu');
