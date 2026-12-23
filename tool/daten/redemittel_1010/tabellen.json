@@ -1,0 +1,423 @@
+{
+ "_hinweis": "Tabellen für tool/redemittel_1010_bauen.py: links = Wort ⇒ Karten-id in der passenden Bedeutung; links_zeile = Ausnahme je Zeile (null = kein Link); ipa = Wortformen; sprich = Lautschrift-Text, wenn die Zeile Varianten hat; gemeinsam = Zeile ⇒ vorhandene Karte (eine Karte, mehrere Decks); anmerkung = Variante, die der gemeinsamen Karte fehlt; en = korrigierte englische Bedeutung; zusammen = mehrere Zeilen, eine Karte; satz_falsch = Deck-Satz sprachlich falsch, nicht auf die Karte übernommen.",
+ "links": {
+  "sein": "verb_sein",
+  "finden": "verb_finden_3",
+  "fest": "adjektiv_fest",
+  "für": "praeposition_fuer",
+  "haben": "verb_haben",
+  "die Idee": "nomen_idee",
+  "die Sicherheit": "nomen_sicherheit_2",
+  "so": "adverb_so",
+  "verstehen": "verb_verstehen_2",
+  "die Position": "nomen_position_3",
+  "sich vorstellen": "verb_vorstellen_6",
+  "gleich": "adjektiv_gleich",
+  "wie": "adverb_wie",
+  "überzeugend": "adjektiv_ueberzeugend",
+  "die Sichtweise": "nomen_sichtweise",
+  "unterstützen": "verb_unterstuetzen_2",
+  "aber": "konjunktion_aber",
+  "sicher": "adjektiv_sicher",
+  "allerdings": "adverb_allerdings",
+  "andere": "pronomen_andere_2",
+  "zu": "praeposition_zu_5",
+  "nämlich": "adverb_naemlich_2",
+  "entgegenhalten": "verb_entgegenhalten",
+  "doch": "partikel_doch",
+  "entgegnen": "verb_entgegnen",
+  "die Einstellung": "nomen_einstellung",
+  "falsch": "adjektiv_falsch",
+  "die Behauptung": "nomen_behauptung",
+  "überzeugen": "verb_ueberzeugen",
+  "noch": "adverb_noch",
+  "unklar": "adjektiv_unklar",
+  "logisch": "adjektiv_logisch",
+  "als": "konjunktion_als_7",
+  "die Konsequenz": "nomen_konsequenz",
+  "ziehen": "verb_ziehen_13",
+  "an": "praeposition_an_3",
+  "verdeutlichen": "verb_verdeutlichen",
+  "sich ergeben": "verb_ergeben",
+  "die Folge": "nomen_folge",
+  "lassen": "verb_lassen_5",
+  "folgern": "verb_folgern",
+  "schließen": "verb_schliessen_9",
+  "führen zu": "verb_fuehren_zu",
+  "stören": "verb_stoeren",
+  "von": "praeposition_von_2",
+  "die Rede": "nomen_rede_2",
+  "fraglich": "adjektiv_fraglich",
+  "bei": "praeposition_bei",
+  "bleiben": "verb_bleiben",
+  "der Gewinn": "nomen_gewinn_3",
+  "schätzen": "verb_schaetzen",
+  "wenig": "numerale_wenig",
+  "der Wert": "nomen_wert_3",
+  "legen": "verb_legen",
+  "sekundär": "adjektiv_sekundaer",
+  "nebensächlich": "adjektiv_nebensaechlich",
+  "die Bedeutung": "nomen_bedeutung_2",
+  "das Schlusslicht": "nomen_schlusslicht_2",
+  "bilden": "verb_bilden",
+  "oben": "adverb_oben",
+  "stehen": "verb_stehen",
+  "primär": "adjektiv_primaer",
+  "die Untersuchung": "nomen_untersuchung",
+  "die Studie": "nomen_studie_2",
+  "das Gegenteil": "nomen_gegenteil",
+  "das Prinzip": "nomen_prinzip",
+  "vergessen": "verb_vergessen",
+  "darüber hinaus": "adverb_darueber_hinaus",
+  "sinnvoll": "adjektiv_sinnvoll",
+  "genau": "adjektiv_genau",
+  "dafür": "adverb_dafuer_3",
+  "denken an": "verb_denken_an",
+  "werden": "verb_werden_6",
+  "ansehen": "verb_ansehen_4",
+  "schwer": "adjektiv_schwer",
+  "berücksichtigen": "verb_beruecksichtigen",
+  "geben": "verb_geben_12"
+ },
+ "links_zeile": [
+  [
+   27,
+   "geben",
+   null
+  ],
+  [
+   27,
+   "da",
+   null
+  ],
+  [
+   29,
+   "da",
+   null
+  ],
+  [
+   61,
+   "da",
+   null
+  ],
+  [
+   101,
+   "da",
+   null
+  ],
+  [
+   100,
+   "verstehen",
+   "verb_verstehen_2"
+  ],
+  [
+   28,
+   "verstehen",
+   "verb_verstehen_3"
+  ],
+  [
+   145,
+   "doch",
+   "konjunktion_doch"
+  ],
+  [
+   49,
+   "sicher",
+   null
+  ],
+  [
+   44,
+   "sicher",
+   null
+  ],
+  [
+   133,
+   "sicher",
+   null
+  ],
+  [
+   116,
+   "von",
+   "praeposition_von_5"
+  ],
+  [
+   68,
+   "in",
+   "praeposition_in"
+  ],
+  [
+   37,
+   "wie",
+   "konjunktion_wie"
+  ],
+  [
+   38,
+   "wie",
+   "adverb_wie"
+  ],
+  [
+   41,
+   "unterstützen",
+   "verb_unterstuetzen_2"
+  ],
+  [
+   124,
+   "als",
+   "konjunktion_als_2"
+  ],
+  [
+   65,
+   "überzeugen",
+   "verb_ueberzeugen"
+  ],
+  [
+   120,
+   "von",
+   "praeposition_von_2"
+  ],
+  [
+   85,
+   "von",
+   "praeposition_von_4"
+  ],
+  [
+   147,
+   "dafür",
+   "adverb_dafuer_3"
+  ],
+  [
+   101,
+   "so",
+   null
+  ],
+  [
+   103,
+   "so",
+   null
+  ],
+  [
+   90,
+   "bei",
+   null
+  ],
+  [
+   129,
+   "bei",
+   null
+  ],
+  [
+   106,
+   "bei",
+   null
+  ],
+  [
+   123,
+   "bei",
+   null
+  ],
+  [
+   112,
+   "legen",
+   null
+  ],
+  [
+   28,
+   "können",
+   "verb_koennen"
+  ],
+  [
+   160,
+   "für",
+   "praeposition_fuer_2"
+  ],
+  [
+   118,
+   "stehen",
+   null
+  ],
+  [
+   127,
+   "stehen",
+   null
+  ],
+  [
+   94,
+   "erreichen",
+   null
+  ],
+  [
+   74,
+   "sich ergeben",
+   "verb_ergeben"
+  ],
+  [
+   139,
+   "schließlich",
+   "adverb_schliesslich"
+  ],
+  [
+   42,
+   "so",
+   "adverb_so_2"
+  ],
+  [
+   27,
+   "recht",
+   null
+  ]
+ ],
+ "ipa": {
+  "erstaunlich": "ɛɐ̯ˈʃtaʊ̯nlɪç",
+  "geteilter": "ɡəˈtaɪ̯ltɐ",
+  "festen": "ˈfɛstn̩",
+  "folgende": "ˈfɔlɡn̩də",
+  "folgenden": "ˈfɔlɡn̩dn̩",
+  "gründe": "ˈɡʁʏndə",
+  "halte": "ˈhaltə",
+  "hierbei": "ˈhiːɐ̯ˌbaɪ̯",
+  "du": "duː",
+  "dir": "diːɐ̯",
+  "stimme": "ˈʃtɪmə",
+  "gleichen": "ˈɡlaɪ̯çn̩",
+  "klingt": "klɪŋt",
+  "einleuchtend": "ˈaɪ̯nˌlɔɪ̯çtn̩t",
+  "leuchtet": "ˈlɔɪ̯çtət",
+  "hinweist": "ˈhɪnˌvaɪ̯st",
+  "allerdings": "ˈalɐˌdɪŋs",
+  "dieser": "ˈdiːzɐ",
+  "eher": "ˈeːɐ",
+  "übertrieben": "yːbɐˈtʁiːbn̩",
+  "einwenden": "ˈaɪ̯nˌvɛndn̩",
+  "nachvollziehen": "ˈnaːxfɔlˌt͡siːən",
+  "warum": "vaˈʁʊm",
+  "fände": "ˈfɛndə",
+  "logischer": "ˈloːɡɪʃɐ",
+  "beispielsweise": "ˈbaɪ̯ʃpiːlsˌvaɪ̯zə",
+  "beispiele": "ˈbaɪ̯ʃpiːlə",
+  "beispielen": "ˈbaɪ̯ʃpiːlən",
+  "verdeutlichen": "fɛɐ̯ˈdɔɪ̯tlɪçn̩",
+  "ergibt": "ɛɐ̯ˈɡiːpt",
+  "logische": "ˈloːɡɪʃə",
+  "ableiten": "ˈapˌlaɪ̯tn̩",
+  "führt": "fyːɐ̯t",
+  "stört": "ʃtøːɐ̯t",
+  "darin": "daˈʁɪn",
+  "problematischer": "pʁobleˈmaːtɪʃɐ",
+  "einige": "ˈaɪ̯nɪɡə",
+  "gibt": "ɡiːpt",
+  "bleibt": "blaɪ̯pt",
+  "abzuwarten": "ˈapt͡suˌvaʁtn̩",
+  "schätze": "ˈʃɛt͡sə",
+  "erreicht": "ɛɐ̯ˈʁaɪ̯çt",
+  "entscheidender": "ɛntˈʃaɪ̯dn̩dɐ",
+  "kaum": "kaʊ̯m",
+  "versteh": "fɛɐ̯ˈʃteː",
+  "sag": "zaːk",
+  "besser": "ˈbɛsɐ",
+  "bedeutet": "bəˈdɔɪ̯tət",
+  "wichtiger": "ˈvɪçtɪɡɐ",
+  "gelegt": "ɡəˈleːkt",
+  "großer": "ˈɡʁoːsɐ",
+  "bildet": "ˈbɪldət",
+  "weiterer": "ˈvaɪ̯təʁɐ",
+  "anzunehmen": "ˈant͡suˌneːmən",
+  "studien": "ˈʃtuːdi̯ən",
+  "fall": "fal",
+  "sollten": "ˈzɔltn̩",
+  "zunächst": "t͡suˈnɛːçst",
+  "darüber": "daˈʁyːbɐ",
+  "hinaus": "hɪˈnaʊ̯s",
+  "sicherlich": "ˈzɪçɐlɪç",
+  "meinst": "maɪ̯nst",
+  "anderes": "ˈandəʁəs",
+  "daran": "daˈʁan",
+  "deine": "ˈdaɪ̯nə",
+  "argumente": "aʁɡuˈmɛntə",
+  "wiegen": "ˈviːɡn̩",
+  "schwerer": "ˈʃveːʁɐ",
+  "viele": "ˈfiːlə",
+  "nachteile": "ˈnaːxˌtaɪ̯lə",
+  "ziehe": "ˈt͡siːə",
+  "augen": "ˈaʊ̯ɡn̩",
+  "überwiegen": "yːbɐˈviːɡn̩",
+  "vorteile": "ˈfoːɐ̯ˌtaɪ̯lə",
+  "betrachtet": "bəˈtʁaxtət",
+  "alle": "ˈalə",
+  "fällt": "fɛlt",
+  "meisten": "ˈmaɪ̯stn̩",
+  "gewicht": "ɡəˈvɪçt",
+  "er": "eːɐ̯",
+  "deiner": "ˈdaɪ̯nɐ",
+  "untersuchungen": "ʊntɐˈzuːxʊŋən",
+  "zwar": "t͡svaːɐ̯",
+  "gut": "ɡuːt",
+  "mal": "maːl",
+  "doch": "dɔx",
+  "genau": "ɡəˈnaʊ̯",
+  "fest": "fɛst",
+  "dem": "deːm",
+  "überzeugend": "yːbɐˈt͡sɔɪ̯ɡn̩t"
+ },
+ "sprich": {
+  "12": "hat folgenden Grund",
+  "46": "Dieser Meinung kann ich nicht zustimmen da",
+  "61": "Da muss ich wirklich widersprechen denn",
+  "118": "An erster Stelle steht",
+  "144": "Wie meinst du das genau"
+ },
+ "gemeinsam": {
+  "1": "ausdruck_ich_bin_der_meinung_ansicht_dass",
+  "2": "ausdruck_meiner_meinung_nach",
+  "3": "ausdruck_ich_stehe_auf_dem_standpunkt_dass",
+  "5": "ausdruck_ich_denke_meine_finde_dass",
+  "7": "ausdruck_ich_bin_davon_ueberzeugt_dass",
+  "10": "ausdruck_ich_vertrete_die_ansicht_dass",
+  "14": "ausdruck_halte_ich_fuer_positiv_negativ_interessant_da_weil",
+  "16": "ausdruck_am_wichtigsten_ist_fuer_mich_denn",
+  "18": "ausdruck_meinung_bin_ich_auch",
+  "20": "ausdruck_ich_bin_ganz_deiner_ihrer_meinung",
+  "21": "ausdruck_stimmt_das_ist_richtig",
+  "24": "ausdruck_ja_das_sehe_ich_auch_so",
+  "26": "ausdruck_da_hast_du_haben_sie_voellig_recht",
+  "48": "ausdruck_stimmt_meiner_meinung_nach_nicht",
+  "57": "ausdruck_ist_nicht_richtig",
+  "88": "ausdruck_ich_bezweifle_dass",
+  "96": "ausdruck_also_ich_weiss_nicht",
+  "97": "ausdruck_ob_das_wirklich_so_ist",
+  "102": "ausdruck_stimmt_das_wirklich",
+  "103": "ausdruck_ich_bezweifle_dass",
+  "107": "ausdruck_fuer_mich_ist_es_wichtig_dass",
+  "110": "ausdruck_am_wichtigsten_ist_fuer_mich_dass",
+  "131": "ausdruck_dafuer_dagegen_spricht_dass",
+  "152": "ausdruck_ein_grosser_wichtiger_entscheidender_vorteil_nachteil_ist_dass",
+  "153": "ausdruck_ich_bin_davon_ueberzeugt_dass_gut_schlecht_ist",
+  "154": "ausdruck_ich_finde_es_praktisch_dass",
+  "155": "ausdruck_einerseits_ist_es_positiv_dass_andererseits_kann_es_auch_problematisch_sein_wenn",
+  "157": "ausdruck_aus_meiner_sicht_ist_es_sehr_hilfreich_nuetzlich_dass"
+ },
+ "anmerkung": {
+  "1": "Auch: Ich bin der Auffassung, dass …",
+  "2": "Auch: Meiner Auffassung nach …",
+  "5": "Auch: Ich glaube, dass …",
+  "18": "Auch: Der Ansicht bin ich auch.",
+  "21": "Auch: Ja, genau.",
+  "24": "Auch: Ja, das sehe ich genauso.",
+  "152": "Auch mit wenn: Ein großer Vorteil ist, wenn …"
+ },
+ "en": {
+  "46": "I cannot / can only conditionally / can only partly agree with that / this opinion, since..."
+ },
+ "zusammen": {
+  "46": [
+   46,
+   47
+  ],
+  "59": [
+   59,
+   69
+  ]
+ },
+ "satz_falsch": [
+  70
+ ]
+}

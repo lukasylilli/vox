@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-23 — دک 1010 Redemittel: کارت‌ها دور ۱** (ردیف ۱–۱۶۴: ۱۳۴ `ausdruck_*` تازه، ۲۷ کارت مشترک با ÖSD B2/C1 فقط کامل‌تر شد)؛ فیلدهای `redemittel.json` به `redemittel_1010.json` منتقل و آن فایل پاک شد؛ ابزار تازه `tool/redemittel_1010_bauen.py` + `tool/daten/redemittel_1010/`. فقط داده، مستقیم main. UEBUNGEN «۴ث».
 - **2026-12-23 — دک 1010 Redemittel به‌عنوان قدم بعدی ثبت شد** (فقط ثبت، بدون ساخت): PLAN «قدم بعدی»، UEBUNGEN «۴ث».
 - **2026-12-23 — دک ÖSD C1 Redemittel: گرامر از جزوه‌ی PDF Lukas** (۴۵ بخش + ۲ آموزش ویژه، هیچ‌چیز حذف نشد): `redemittel_oesd_c1_grammar.json`، مسیر `/redemittel-oesd-c1/grammar`، متن اصلی `docs/quellen/OESD_C1_SKRIPT.md`. دک کامل شد. UEBUNGEN «۴ت» (د)، PLAN «📚 جزوه‌ی ÖSD C1».
 - **2026-12-23 — دک ÖSD C1 Redemittel: کارت همه‌ی کلمه‌ها** (+۶۵) و لینکشان در کارت‌های ردمیتل. قدم بعدی: گرامر، منتظر جزوه‌ی Lukas.
