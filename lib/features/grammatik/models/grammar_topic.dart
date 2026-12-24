@@ -120,4 +120,9 @@ const grammarTopics = <String, GrammarTopicMeta>{
     titleFa  : 'oesd_c1_grammar_title',
     assetPath: 'assets/data/redemittel_oesd_c1_grammar.json',
   ),
+  'redemittel_1010': GrammarTopicMeta(
+    titleDe  : 'Redemittel: Grammatik',
+    titleFa  : 'redemittel_1010_grammar_title',
+    assetPath: 'assets/data/redemittel_1010_grammar.json',
+  ),
 };

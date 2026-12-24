@@ -261,6 +261,7 @@ class AppL10n {
       'nvv_grammar_title'        : 'قواعد گرامری NVV',
       'oesd_b2_grammar_title'    : 'آموزش آزمون ÖSD B2',
       'oesd_c1_grammar_title'    : 'آموزش آزمون ÖSD C1',
+      'redemittel_1010_grammar_title': 'آموزش ردمیتل‌ها',
       'listening_quiz_title'     : 'آزمون شنیداری',
       'konnektor_quiz_title'     : 'آزمون کانکتورها',
       'nvv_quiz_title'           : 'تمرین NVV',
@@ -1081,11 +1082,6 @@ class AppL10n {
       'wo_verb_end'               : 'فعل آخر',
       'wo_no_change'              : 'بدون تغییر',
       'wo_variable'               : 'متغیر',
-      'samples_label'             : 'نمونه‌ها:',
-      'redemittel_patterns'       : 'الگوهای دستوری Redemittel',
-      'redemittel_intro'          : 'هر Redemittel از یک الگوی دستوری خاص پیروی می‌کند. یادگیری این الگوها کمک می‌کند تا عبارات را درست ترکیب کنید و جملات طبیعی بسازید.',
-      'register_formality'        : 'Register (سطح رسمیت)',
-      'view_all_n_phrases'        : 'مشاهده همه {n} عبارت',
     },
     'en': {
       // Phase G / G7a — grammar lesson exercises
@@ -1292,6 +1288,7 @@ class AppL10n {
       'nvv_grammar_title'        : 'NVV Grammar',
       'oesd_b2_grammar_title'    : 'ÖSD B2 exam guide',
       'oesd_c1_grammar_title'    : 'ÖSD C1 exam guide',
+      'redemittel_1010_grammar_title': 'Redemittel guide',
       'listening_quiz_title'     : 'Listening Quiz',
       'konnektor_quiz_title'     : 'Connectors Quiz',
       'nvv_quiz_title'           : 'NVV Practice',
@@ -2105,11 +2102,6 @@ class AppL10n {
       'wo_verb_end'               : 'Verb final',
       'wo_no_change'              : 'No change',
       'wo_variable'               : 'Variable',
-      'samples_label'             : 'Examples:',
-      'redemittel_patterns'       : 'Redemittel grammar patterns',
-      'redemittel_intro'          : 'Each Redemittel follows a specific grammar pattern. Learning these patterns helps you combine phrases correctly and build natural sentences.',
-      'register_formality'        : 'Register (level of formality)',
-      'view_all_n_phrases'        : 'View all {n} phrases',
     },
   };
 }

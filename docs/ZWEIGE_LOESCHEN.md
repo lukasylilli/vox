@@ -124,3 +124,4 @@
 - `temp/deck1010-liste` (2026-12-23 gemergt: Deck 1010 — Satzkarten, Buch, Liste = Wortschatz mit Filter)
 - `temp/deck1010-uebungen` (2026-12-23 gemergt: Übungen Deck 1010 Redemittel + Wortkarten Runde 1)
 - `temp/deck1010-woerter-9` (2026-12-24 gemergt: Deck 1010 Wortrunde 9 + Prüfung `reflexiv`)
+- `temp/deck1010-grammatik` (2026-12-24 gemergt: allgemeine Grammatik zum Deck 1010)

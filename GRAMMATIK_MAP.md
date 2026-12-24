@@ -209,7 +209,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `verb-praep` | Verben mit Präpositionen | افعال با حرف اضافه‌ی ثابت | B1·B2 | praepositionen | ergaenzungen | LIVE → `/verb-praep/grammar` |
 | — | `praepositionen-cluster` | Präpositionen-Cluster (Verb/Adjektiv/Nomen) | فعل/صفت/اسم با حرف اضافه | B1·B2 | praepositionen | ergaenzungen | LIVE → `/praepositionen/grammar` |
 | — | `nvv` | Nomen-Verb-Verbindungen | ترکیب‌های اسم-فعل (NVV) | A2·B1·B2·C1 | wendungen | praedikat | LIVE → `/nvv/grammar` |
-| — | `redemittel-1010` | Redemittel (1010) | ۹۰۸ عبارت کاربردی — Diskussion · Essay · Brief | B2·C1 | wendungen | sonstiges | LIVE → `/redemittel-1010/grammar` |
+| — | `redemittel-1010` | Redemittel (1010) | آموزش ردمیتل‌ها — ۱۱ الگوی جمله، لحن، همه‌ی ۹۴ بخش دک، نمونه‌متن‌ها (`redemittel_1010_grammar.json`, 2026-12-24) | A2·B1·B2·C1 | wendungen | sonstiges | LIVE → `/redemittel-1010/grammar` |
 
 ## 7. Änderungsprotokoll
 

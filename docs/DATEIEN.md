@@ -927,6 +927,9 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 #### lib/features/leitner/data/uebungen_umzug.dart [x] ✅ (2026-12-22)
 انتقال تنظیم پوشه‌های قدیمی «Übungen» به ترتیب تازه (سطح › دک › درس)؛ پیشرفت را نمی‌خواند و عوض نمی‌کند (فقط می‌بیند کدام کارت شروع شده).
 
+#### assets/data/redemittel_1010_grammar.json [x] ✅ (2026-12-24, deck 1010)
+گرامر عمومی، نوشته‌ی Claude: ۶۰ بخش + ۲ آموزش ویژه. ساختار مثل B2/C1؛ فیلدهای اضافه: `deck_abschnitte`، در مثال‌ها `quelle` (deck | ergaenzt) و `deck_id`. صفحه: GrammarTopicScreen('redemittel_1010'). ساخته‌ی `tool/redemittel_1010_grammatik.py` (منبع: tool/daten/redemittel_1010/grammatik_1.txt، grammatik_2.txt)، هرگز دستی عوض نشود. نگهبان: test/redemittel_1010_grammatik_test.dart.
+
 #### assets/data/redemittel_oesd_c1_grammar.json [x] ✅ (2026-12-23, deck ÖSD C1)
 جزوه‌ی Lukas، کامل: ۴۵ بخش + ۲ آموزش ویژه؛ ساختار و فیلدها مثل B2 (پایین). صفحه: GrammarTopicScreen('redemittel_oesd_c1'). متن اصلی: docs/quellen/OESD_C1_SKRIPT.md.
 
@@ -963,7 +966,7 @@ screens/
                                              (/redemittel-1010/:phraseId = redirect به فهرست دک)
   ~~redemittel_1010_quiz_screen.dart~~ حذف شد (2026-12-17، ۲ب): چهار نوعش تمرین ثابت مجموعه‌ی واحد
                                              (موضوع = دک)؛ مسیرهای …/quiz چهار دک = redirect
-  redemittel_1010_grammar_screen.dart [x]  — ۱۱ الگوی دستوری گروه‌بندی‌شده + register overview
+  ~~redemittel_1010_grammar_screen.dart~~ حذف شد (2026-12-24): GrammarTopicScreen('redemittel_1010')
                                              route: /redemittel-1010/grammar
   redemittel_exam_list_screen.dart    [x]  — generic برای deck‌های امتحانی (title + provider + basePath)
                                              فعال: Goethe B2 (۶۱) — /redemittel-goethe-b2

@@ -71,7 +71,6 @@ import '../../features/trennbar_verben/screens/trennbar_grammar_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_grammar_screen.dart';
 import '../../features/unregelm_verben/screens/unregelm_grammar_screen.dart';
 import '../../features/redemittel/screens/redemittel_1010_detail_screen.dart';
-import '../../features/redemittel/screens/redemittel_1010_grammar_screen.dart';
 import '../../features/redemittel/screens/redemittel_exam_list_screen.dart';
 import '../../features/grammatik/screens/grammar_topic_screen.dart';
 import '../../features/vokabular/screens/wort_seite_screen.dart';
@@ -595,7 +594,8 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) => const Redemittel1010GrammarScreen(),
+          builder: (ctx, _) =>
+              const GrammarTopicScreen(topicId: 'redemittel_1010'),
         ),
         GoRoute(
           // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung

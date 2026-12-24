@@ -32,7 +32,6 @@ import 'package:vox/features/positionsverben/controllers/positionsverben_control
 import 'package:vox/features/grammatik/screens/grammar_topic_screen.dart';
 import 'package:vox/features/nvv/controllers/nvv_controller.dart';
 import 'package:vox/features/redemittel/controllers/redemittel_controller.dart';
-import 'package:vox/features/redemittel/screens/redemittel_1010_grammar_screen.dart';
 import 'package:vox/features/reflexiv_verben/controllers/reflexiv_controller.dart';
 import 'package:vox/features/reflexiv_verben/screens/reflexiv_grammar_screen.dart';
 import 'package:vox/features/schreiben/screens/schreiben_home_screen.dart';
@@ -134,7 +133,7 @@ void main() {
       'Trennbare Verben · Grammatik': () => const TrennbarGrammarScreen(),
       'Verb + Präposition · Grammatik': () => const VerbPraepGrammarScreen(),
       'Redemittel 10×10 · Grammatik': () =>
-          const Redemittel1010GrammarScreen(),
+          const GrammarTopicScreen(topicId: 'redemittel_1010'),
       'Unregelmäßige Verben · Grammatik': () => const UnregelmGrammarScreen(),
       'Sprechen': () => const SprechenHomeScreen(),
       'Schreiben': () => const SchreibenHomeScreen(),
