@@ -1,0 +1,195 @@
+{
+  "schema": "3.0",
+  "id": "verb_darstellen",
+  "wort": "darstellen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "نشان دادن (در تصویر)",
+      "به تصویر کشیدن"
+    ],
+    "en": [
+      "to show",
+      "to depict"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Bildbeschreibung"
+  ],
+  "ipa": "ˈdaːɐ̯ˌʃtɛlən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Das Bild stellt eine Familie dar.",
+      "uebersetzung": {
+        "fa": "تصویر یک خانواده را نشان می‌دهد.",
+        "en": "The picture shows a family."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "eine Familie"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Grafik, die Sie hier sehen, stellt die Entwicklung der Preise dar.",
+      "uebersetzung": {
+        "fa": "نموداری که اینجا می‌بینید، روند قیمت‌ها را نشان می‌دهد.",
+        "en": "The chart you can see here shows the development of prices."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Entwicklung der Preise"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "zeigen",
+      "uebersetzung": {
+        "fa": "نشان دادن",
+        "en": "to show"
+      }
+    },
+    {
+      "wort": "abbilden",
+      "uebersetzung": {
+        "fa": "به تصویر کشیدن",
+        "en": "to depict"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "darstellen",
+      "praeteritum": "stellte dar",
+      "partizip2": "dargestellt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "stelle dar",
+        "du": "stellst dar",
+        "er_sie_es": "stellt dar",
+        "wir": "stellen dar",
+        "ihr": "stellt dar",
+        "sie_Sie": "stellen dar"
+      },
+      "praeteritum": {
+        "ich": "stellte dar",
+        "du": "stelltest dar",
+        "er_sie_es": "stellte dar",
+        "wir": "stellten dar",
+        "ihr": "stelltet dar",
+        "sie_Sie": "stellten dar"
+      },
+      "konjunktiv1": {
+        "ich": "stelle dar",
+        "du": "stellest dar",
+        "er_sie_es": "stelle dar",
+        "wir": "stellen dar",
+        "ihr": "stellet dar",
+        "sie_Sie": "stellen dar"
+      },
+      "konjunktiv2": {
+        "ich": "stellte dar",
+        "du": "stelltest dar",
+        "er_sie_es": "stellte dar",
+        "wir": "stellten dar",
+        "ihr": "stelltet dar",
+        "sie_Sie": "stellten dar"
+      },
+      "imperativ": {
+        "du": "Stell dar!",
+        "ihr": "Stellt dar!",
+        "Sie": "Stellen Sie dar!"
+      }
+    },
+    "partizip1": "darstellend",
+    "nominalisierung": "die Darstellung",
+    "praefix": {
+      "praefix": "dar",
+      "grundverb": "stellen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Bild",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تصویر، عکس",
+          "en": "picture, image"
+        },
+        "id_ref": "nomen_bild"
+      },
+      {
+        "wort": "zeigen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نشان دادن",
+          "en": "to show"
+        },
+        "homograph": "2",
+        "id_ref": "verb_zeigen_2"
+      },
+      {
+        "wort": "zeichnen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نقاشی کردن (با مداد)، طراحی کردن",
+          "en": "to draw, to sign"
+        },
+        "id_ref": "verb_zeichnen"
+      },
+      {
+        "wort": "die Grafik",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "نمودار",
+          "en": "chart, graph, diagram"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_grafik_2"
+      },
+      {
+        "wort": "das Diagramm",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "نمودار",
+          "en": "diagram, chart"
+        },
+        "id_ref": "nomen_diagramm"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

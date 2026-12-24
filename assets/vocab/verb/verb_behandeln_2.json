@@ -1,0 +1,202 @@
+{
+  "schema": "3.0",
+  "id": "verb_behandeln_2",
+  "wort": "behandeln",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(با ماده‌ای) عمل آوردن",
+      "پرداخت کردن (سطح، جنس)"
+    ],
+    "en": [
+      "to treat (with a substance)",
+      "to process"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Technik"
+  ],
+  "ipa": "bəˈhandl̩n",
+  "anmerkung": null,
+  "berufe": [
+    "technik",
+    "bau"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Er behandelt den Tisch mit Öl.",
+      "uebersetzung": {
+        "fa": "او میز را روغن می‌زند.",
+        "en": "He treats the table with oil."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Tisch"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Kaufen Sie lieber Zitronen, deren Schale nicht mit Wachs behandelt wurde.",
+      "uebersetzung": {
+        "fa": "بهتر است لیمویی بخرید که پوستش واکس نخورده باشد.",
+        "en": "It is better to buy lemons whose peel has not been treated with wax."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Zitronen"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "bearbeiten",
+      "uebersetzung": {
+        "fa": "روی چیزی کار کردن",
+        "en": "to work on"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "behandeln mit + Dat",
+        "bedeutung": "mit einem Stoff bearbeiten",
+        "beispiel": "Die Wand wird mit einem Schutzmittel behandelt.",
+        "uebersetzung": {
+          "fa": "به دیوار یک ماده‌ی محافظ می‌زنند.",
+          "en": "The wall is treated with a protective agent."
+        },
+        "frage_sache": "womit",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "behandeln",
+      "praeteritum": "behandelte",
+      "partizip2": "behandelt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "behandle",
+        "du": "behandelst",
+        "er_sie_es": "behandelt",
+        "wir": "behandeln",
+        "ihr": "behandelt",
+        "sie_Sie": "behandeln"
+      },
+      "praeteritum": {
+        "ich": "behandelte",
+        "du": "behandeltest",
+        "er_sie_es": "behandelte",
+        "wir": "behandelten",
+        "ihr": "behandeltet",
+        "sie_Sie": "behandelten"
+      },
+      "konjunktiv1": {
+        "ich": "behandle",
+        "du": "behandlest",
+        "er_sie_es": "behandle",
+        "wir": "behandeln",
+        "ihr": "behandlet",
+        "sie_Sie": "behandeln"
+      },
+      "konjunktiv2": {
+        "ich": "behandelte",
+        "du": "behandeltest",
+        "er_sie_es": "behandelte",
+        "wir": "behandelten",
+        "ihr": "behandeltet",
+        "sie_Sie": "behandelten"
+      },
+      "imperativ": {
+        "du": "Behandle!",
+        "ihr": "Behandelt!",
+        "Sie": "Behandeln Sie!"
+      }
+    },
+    "partizip1": "behandelnd",
+    "nominalisierung": "die Behandlung",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "handeln",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Holz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "چوب",
+          "en": "wood"
+        },
+        "id_ref": "nomen_holz"
+      },
+      {
+        "wort": "bearbeiten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "روی چیزی کار کردن، رسیدگی کردن، ویرایش کردن",
+          "en": "to process, to edit"
+        },
+        "id_ref": "verb_bearbeiten"
+      },
+      {
+        "wort": "das Wachs",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "موم",
+          "en": "wax"
+        },
+        "id_ref": "nomen_wachs"
+      },
+      {
+        "wort": "die Chemikalie",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "ماده‌ی شیمیایی",
+          "en": "chemical"
+        },
+        "id_ref": "nomen_chemikalie"
+      },
+      {
+        "wort": "das Material",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ماده، جنس، مصالح",
+          "en": "material"
+        },
+        "id_ref": "nomen_material"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

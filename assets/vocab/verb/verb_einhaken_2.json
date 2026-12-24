@@ -1,0 +1,198 @@
+{
+  "schema": "3.0",
+  "id": "verb_einhaken_2",
+  "wort": "einhaken",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "بازوی (کسی را) گرفتن",
+      "دست در بازوی (کسی) انداختن"
+    ],
+    "en": [
+      "to link arms with"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Beziehung"
+  ],
+  "ipa": "ˈaɪ̯nˌhaːkn̩",
+  "anmerkung": "Meist reflexiv: sich bei jemandem einhaken.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Oma hakt sich bei mir ein.",
+      "uebersetzung": {
+        "fa": "مادربزرگ بازویم را می‌گیرد.",
+        "en": "Grandma links arms with me."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil die Straße glatt war, hakte sie sich bei ihrem Mann ein.",
+      "uebersetzung": {
+        "fa": "چون خیابان لیز بود، بازوی شوهرش را گرفت.",
+        "en": "Because the street was slippery, she linked arms with her husband."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich unterhaken",
+      "uebersetzung": {
+        "fa": "بازو در بازو انداختن",
+        "en": "to link arms"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "sich einhaken bei + Dat",
+        "bedeutung": "jemandes Arm nehmen",
+        "beispiel": "Darf ich mich bei Ihnen einhaken?",
+        "uebersetzung": {
+          "fa": "اجازه هست بازویتان را بگیرم؟",
+          "en": "May I take your arm?"
+        },
+        "frage_sache": null,
+        "frage_person": "bei wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "einhaken",
+      "praeteritum": "hakte ein",
+      "partizip2": "eingehakt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "hake ein",
+        "du": "hakst ein",
+        "er_sie_es": "hakt ein",
+        "wir": "haken ein",
+        "ihr": "hakt ein",
+        "sie_Sie": "haken ein"
+      },
+      "praeteritum": {
+        "ich": "hakte ein",
+        "du": "haktest ein",
+        "er_sie_es": "hakte ein",
+        "wir": "hakten ein",
+        "ihr": "haktet ein",
+        "sie_Sie": "hakten ein"
+      },
+      "konjunktiv1": {
+        "ich": "hake ein",
+        "du": "hakest ein",
+        "er_sie_es": "hake ein",
+        "wir": "haken ein",
+        "ihr": "haket ein",
+        "sie_Sie": "haken ein"
+      },
+      "konjunktiv2": {
+        "ich": "hakte ein",
+        "du": "haktest ein",
+        "er_sie_es": "hakte ein",
+        "wir": "hakten ein",
+        "ihr": "haktet ein",
+        "sie_Sie": "hakten ein"
+      },
+      "imperativ": {
+        "du": "Hak ein!",
+        "ihr": "Hakt ein!",
+        "Sie": "Haken Sie ein!"
+      }
+    },
+    "partizip1": "einhakend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "ein",
+      "grundverb": "haken",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Arm",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بازو، دست (تا شانه)",
+          "en": "arm"
+        },
+        "id_ref": "nomen_arm"
+      },
+      {
+        "wort": "das Paar",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "زوج",
+          "en": "couple"
+        },
+        "id_ref": "nomen_paar"
+      },
+      {
+        "wort": "spazieren",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قدم زدن، گردش کردن",
+          "en": "to stroll, to walk"
+        },
+        "id_ref": "verb_spazieren"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "gehen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "رفتن، راه رفتن، پیاده رفتن، (مسافتی را پیاده) رفتن",
+          "en": "to go, to walk, to walk (a distance)"
+        },
+        "id_ref": "verb_gehen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

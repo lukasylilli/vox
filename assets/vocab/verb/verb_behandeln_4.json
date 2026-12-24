@@ -1,0 +1,195 @@
+{
+  "schema": "3.0",
+  "id": "verb_behandeln_4",
+  "wort": "behandeln",
+  "homograph": "4",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "درمان کردن",
+      "مداوا کردن"
+    ],
+    "en": [
+      "to treat (medically)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Gesundheit"
+  ],
+  "ipa": "bəˈhandl̩n",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Arzt behandelt den Patienten.",
+      "uebersetzung": {
+        "fa": "پزشک بیمار را درمان می‌کند.",
+        "en": "The doctor is treating the patient."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Patienten"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Wunde muss sofort behandelt werden, damit sie sich nicht entzündet.",
+      "uebersetzung": {
+        "fa": "زخم باید فوراً درمان شود تا عفونت نکند.",
+        "en": "The wound must be treated immediately so that it does not become infected."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "therapieren",
+      "uebersetzung": {
+        "fa": "درمان کردن",
+        "en": "to give therapy"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "behandeln mit + Dat",
+        "bedeutung": "eine Krankheit zu heilen versuchen",
+        "beispiel": "Man behandelt die Krankheit mit Tabletten.",
+        "uebersetzung": {
+          "fa": "این بیماری را با قرص درمان می‌کنند.",
+          "en": "The disease is treated with tablets."
+        },
+        "frage_sache": "womit",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "behandeln",
+      "praeteritum": "behandelte",
+      "partizip2": "behandelt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "behandle",
+        "du": "behandelst",
+        "er_sie_es": "behandelt",
+        "wir": "behandeln",
+        "ihr": "behandelt",
+        "sie_Sie": "behandeln"
+      },
+      "praeteritum": {
+        "ich": "behandelte",
+        "du": "behandeltest",
+        "er_sie_es": "behandelte",
+        "wir": "behandelten",
+        "ihr": "behandeltet",
+        "sie_Sie": "behandelten"
+      },
+      "konjunktiv1": {
+        "ich": "behandle",
+        "du": "behandlest",
+        "er_sie_es": "behandle",
+        "wir": "behandeln",
+        "ihr": "behandlet",
+        "sie_Sie": "behandeln"
+      },
+      "konjunktiv2": {
+        "ich": "behandelte",
+        "du": "behandeltest",
+        "er_sie_es": "behandelte",
+        "wir": "behandelten",
+        "ihr": "behandeltet",
+        "sie_Sie": "behandelten"
+      },
+      "imperativ": {
+        "du": "Behandle!",
+        "ihr": "Behandelt!",
+        "Sie": "Behandeln Sie!"
+      }
+    },
+    "partizip1": "behandelnd",
+    "nominalisierung": "die Behandlung",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "handeln",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Arzt",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پزشک، دکتر",
+          "en": "doctor, physician"
+        },
+        "id_ref": "nomen_arzt"
+      },
+      {
+        "wort": "der Patient",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        "id_ref": "nomen_patient"
+      },
+      {
+        "wort": "die Krankheit",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیماری",
+          "en": "illness, disease"
+        },
+        "id_ref": "nomen_krankheit"
+      },
+      {
+        "wort": "heilen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "درمان کردن، بهبود یافتن",
+          "en": "to heal, to cure"
+        },
+        "id_ref": "verb_heilen"
+      },
+      {
+        "wort": "die Behandlung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "درمان، معالجه",
+          "en": "treatment, medical care"
+        },
+        "id_ref": "nomen_behandlung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

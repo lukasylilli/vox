@@ -1,0 +1,204 @@
+{
+  "schema": "3.0",
+  "id": "verb_vorziehen_5",
+  "wort": "vorziehen",
+  "homograph": "5",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "ترجیح دادن",
+      "(کسی را به دیگران) برتری دادن"
+    ],
+    "en": [
+      "to prefer",
+      "to favour"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Meinung"
+  ],
+  "ipa": "ˈfoːɐ̯ˌt͡siːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich ziehe Tee vor.",
+      "uebersetzung": {
+        "fa": "من چای را ترجیح می‌دهم.",
+        "en": "I prefer tea."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Tee"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Weil der Bus immer so voll ist, ziehe ich das Fahrrad vor.",
+      "uebersetzung": {
+        "fa": "چون اتوبوس همیشه خیلی شلوغ است، دوچرخه را ترجیح می‌دهم.",
+        "en": "Because the bus is always so crowded, I prefer the bicycle."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Fahrrad"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "bevorzugen",
+      "uebersetzung": {
+        "fa": "ترجیح دادن",
+        "en": "to prefer"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "benachteiligen",
+      "uebersetzung": {
+        "fa": "تبعیض قائل شدن علیه",
+        "en": "to disadvantage"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "vorziehen + Akk + Dat",
+        "bedeutung": "etwas lieber mögen als etwas anderes",
+        "beispiel": "Ich ziehe ein gutes Buch jedem Film vor.",
+        "uebersetzung": {
+          "fa": "من یک کتاب خوب را به هر فیلمی ترجیح می‌دهم.",
+          "en": "I prefer a good book to any film."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "vorziehen",
+      "praeteritum": "zog vor",
+      "partizip2": "vorgezogen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "ziehe vor",
+        "du": "ziehst vor",
+        "er_sie_es": "zieht vor",
+        "wir": "ziehen vor",
+        "ihr": "zieht vor",
+        "sie_Sie": "ziehen vor"
+      },
+      "praeteritum": {
+        "ich": "zog vor",
+        "du": "zogst vor",
+        "er_sie_es": "zog vor",
+        "wir": "zogen vor",
+        "ihr": "zogt vor",
+        "sie_Sie": "zogen vor"
+      },
+      "konjunktiv1": {
+        "ich": "ziehe vor",
+        "du": "ziehest vor",
+        "er_sie_es": "ziehe vor",
+        "wir": "ziehen vor",
+        "ihr": "ziehet vor",
+        "sie_Sie": "ziehen vor"
+      },
+      "konjunktiv2": {
+        "ich": "zöge vor",
+        "du": "zögest vor",
+        "er_sie_es": "zöge vor",
+        "wir": "zögen vor",
+        "ihr": "zöget vor",
+        "sie_Sie": "zögen vor"
+      },
+      "imperativ": {
+        "du": "Zieh vor!",
+        "ihr": "Zieht vor!",
+        "Sie": "Ziehen Sie vor!"
+      }
+    },
+    "partizip1": "vorziehend",
+    "nominalisierung": "der Vorzug",
+    "praefix": {
+      "praefix": "vor",
+      "grundverb": "ziehen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "mögen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "(چیزی را) دوست داشتن، (از چیزی) خوش آمدن، (از کسی) خوش آمدن، (کسی را) دوست داشتن",
+          "en": "to like (something), to like, to be fond of (someone)"
+        },
+        "id_ref": "verb_moegen"
+      },
+      {
+        "wort": "bevorzugen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ترجیح دادن",
+          "en": "to prefer"
+        },
+        "id_ref": "verb_bevorzugen"
+      },
+      {
+        "wort": "die Vorliebe",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "علاقه‌ی خاص، ترجیح",
+          "en": "preference, fondness"
+        },
+        "id_ref": "nomen_vorliebe"
+      },
+      {
+        "wort": "wählen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انتخاب کردن، رأی دادن",
+          "en": "to choose, to vote"
+        },
+        "id_ref": "verb_waehlen"
+      },
+      {
+        "wort": "benachteiligen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "به ضرر (کسی) رفتار کردن، تبعیض قائل شدن علیه",
+          "en": "to disadvantage, to discriminate against"
+        },
+        "id_ref": "verb_benachteiligen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

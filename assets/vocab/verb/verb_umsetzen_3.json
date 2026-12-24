@@ -1,0 +1,202 @@
+{
+  "schema": "3.0",
+  "id": "verb_umsetzen_3",
+  "wort": "umsetzen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به شکلی دیگر) تبدیل کردن"
+    ],
+    "en": [
+      "to convert",
+      "to transform"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Technik"
+  ],
+  "ipa": "ˈʊmˌzɛt͡sn̩",
+  "anmerkung": null,
+  "berufe": [
+    "technik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Das Kraftwerk setzt Wasserkraft in Strom um.",
+      "uebersetzung": {
+        "fa": "نیروگاه نیروی آب را به برق تبدیل می‌کند.",
+        "en": "The power station converts water power into electricity."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Wasserkraft"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Pflanzen können Licht in Energie umsetzen, die sie zum Wachsen brauchen.",
+      "uebersetzung": {
+        "fa": "گیاهان می‌توانند نور را به انرژی‌ای تبدیل کنند که برای رشد لازم دارند.",
+        "en": "Plants can convert light into energy that they need to grow."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Licht"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "umwandeln",
+      "uebersetzung": {
+        "fa": "تبدیل کردن",
+        "en": "to convert"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "umsetzen in + Akk",
+        "bedeutung": "in eine andere Form verwandeln",
+        "beispiel": "Der Motor setzt Strom in Bewegung um.",
+        "uebersetzung": {
+          "fa": "موتور برق را به حرکت تبدیل می‌کند.",
+          "en": "The motor converts electricity into motion."
+        },
+        "frage_sache": "worein",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "umsetzen",
+      "praeteritum": "setzte um",
+      "partizip2": "umgesetzt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "setze um",
+        "du": "setzt um",
+        "er_sie_es": "setzt um",
+        "wir": "setzen um",
+        "ihr": "setzt um",
+        "sie_Sie": "setzen um"
+      },
+      "praeteritum": {
+        "ich": "setzte um",
+        "du": "setztest um",
+        "er_sie_es": "setzte um",
+        "wir": "setzten um",
+        "ihr": "setztet um",
+        "sie_Sie": "setzten um"
+      },
+      "konjunktiv1": {
+        "ich": "setze um",
+        "du": "setzest um",
+        "er_sie_es": "setze um",
+        "wir": "setzen um",
+        "ihr": "setzet um",
+        "sie_Sie": "setzen um"
+      },
+      "konjunktiv2": {
+        "ich": "setzte um",
+        "du": "setztest um",
+        "er_sie_es": "setzte um",
+        "wir": "setzten um",
+        "ihr": "setztet um",
+        "sie_Sie": "setzten um"
+      },
+      "imperativ": {
+        "du": "Setz um!",
+        "ihr": "Setzt um!",
+        "Sie": "Setzen Sie um!"
+      }
+    },
+    "partizip1": "umsetzend",
+    "nominalisierung": "die Umsetzung",
+    "praefix": {
+      "praefix": "um",
+      "grundverb": "setzen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Energie",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انرژی، نیرو",
+          "en": "energy"
+        },
+        "id_ref": "nomen_energie"
+      },
+      {
+        "wort": "der Strom",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "برق، جریان برق",
+          "en": "electricity, (electric) current"
+        },
+        "homograph": "4",
+        "id_ref": "nomen_strom_4"
+      },
+      {
+        "wort": "der Motor",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "موتور، نیروی محرکه",
+          "en": "engine, motor"
+        },
+        "id_ref": "nomen_motor"
+      },
+      {
+        "wort": "die Technik",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "فناوری، فن",
+          "en": "technology, engineering"
+        },
+        "id_ref": "nomen_technik"
+      },
+      {
+        "wort": "die Umsetzung",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "تبدیل (انرژی، ماده)",
+          "en": "conversion, transformation"
+        },
+        "homograph": "3",
+        "id_ref": "nomen_umsetzung_3"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
