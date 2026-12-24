@@ -1,0 +1,199 @@
+{
+  "schema": "3.0",
+  "id": "verb_erscheinen_3",
+  "wort": "erscheinen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(به کسی … ) به نظر رسیدن",
+      "به نظر آمدن"
+    ],
+    "en": [
+      "to seem",
+      "to appear (to be)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Meinung"
+  ],
+  "ipa": "ɛɐ̯ˈʃaɪ̯nən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Aufgabe erscheint mir schwer.",
+      "uebersetzung": {
+        "fa": "این کار به نظرم سخت می‌آید.",
+        "en": "The task seems difficult to me."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Es erscheint sinnvoll, zuerst mit allen zu sprechen.",
+      "uebersetzung": {
+        "fa": "منطقی به نظر می‌رسد که اول با همه حرف بزنیم.",
+        "en": "It seems sensible to talk to everyone first."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "scheinen",
+      "uebersetzung": {
+        "fa": "به نظر رسیدن",
+        "en": "to seem"
+      }
+    },
+    {
+      "wort": "wirken",
+      "uebersetzung": {
+        "fa": "به نظر رسیدن",
+        "en": "to come across"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "erscheinen + Dat",
+        "bedeutung": "auf jemanden so wirken",
+        "beispiel": "Der Preis erscheint ihm zu hoch.",
+        "uebersetzung": {
+          "fa": "قیمت به نظرش خیلی بالاست.",
+          "en": "The price seems too high to him."
+        }
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "erscheinen",
+      "praeteritum": "erschien",
+      "partizip2": "erschienen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "erscheine",
+        "du": "erscheinst",
+        "er_sie_es": "erscheint",
+        "wir": "erscheinen",
+        "ihr": "erscheint",
+        "sie_Sie": "erscheinen"
+      },
+      "praeteritum": {
+        "ich": "erschien",
+        "du": "erschienst",
+        "er_sie_es": "erschien",
+        "wir": "erschienen",
+        "ihr": "erschient",
+        "sie_Sie": "erschienen"
+      },
+      "konjunktiv1": {
+        "ich": "erscheine",
+        "du": "erscheinest",
+        "er_sie_es": "erscheine",
+        "wir": "erscheinen",
+        "ihr": "erscheinet",
+        "sie_Sie": "erscheinen"
+      },
+      "konjunktiv2": {
+        "ich": "erschiene",
+        "du": "erschienest",
+        "er_sie_es": "erschiene",
+        "wir": "erschienen",
+        "ihr": "erschienet",
+        "sie_Sie": "erschienen"
+      },
+      "imperativ": {
+        "du": "Erschein!",
+        "ihr": "Erscheint!",
+        "Sie": "Erscheinen Sie!"
+      }
+    },
+    "partizip1": "erscheinend",
+    "nominalisierung": null,
+    "praefix": {
+      "praefix": "er",
+      "grundverb": "scheinen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "scheinen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "به نظر رسیدن، (scheinen + zu + Infinitiv) ظاهراً (کاری را انجام دادن)",
+          "en": "to seem, to appear, (+ zu + infinitive) to seem to"
+        },
+        "homograph": "2",
+        "id_ref": "verb_scheinen_2"
+      },
+      {
+        "wort": "wirken",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اثر داشتن، به نظر رسیدن",
+          "en": "to have an effect, to seem"
+        },
+        "id_ref": "verb_wirken"
+      },
+      {
+        "wort": "der Eindruck",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "برداشت، تأثیر",
+          "en": "impression"
+        },
+        "id_ref": "nomen_eindruck"
+      },
+      {
+        "wort": "die Meinung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "نظر، عقیده",
+          "en": "opinion, view"
+        },
+        "id_ref": "nomen_meinung"
+      },
+      {
+        "wort": "anmuten",
+        "wortart": "verb",
+        "niveau": "C2",
+        "uebersetzung": {
+          "fa": "به نظر آمدن، حس ... دادن",
+          "en": "to seem, to strike as"
+        },
+        "id_ref": "verb_anmuten"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

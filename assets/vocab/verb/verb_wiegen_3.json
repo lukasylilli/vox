@@ -1,0 +1,184 @@
+{
+  "schema": "3.0",
+  "id": "verb_wiegen_3",
+  "wort": "wiegen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تاب دادن (نوزاد)",
+      "آرام تکان دادن"
+    ],
+    "en": [
+      "to rock",
+      "to sway"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Familie"
+  ],
+  "ipa": "ˈviːɡn̩",
+  "anmerkung": "Schwaches Verb: wiegte, gewiegt (nicht: wog, gewogen).",
+  "berufe": [
+    "kinder_bildung"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Mutter wiegt ihr Kind in den Armen.",
+      "uebersetzung": {
+        "fa": "مادر بچه‌اش را در آغوش تاب می‌دهد.",
+        "en": "The mother rocks her child in her arms."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "ihr Kind"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Er wiegte das Baby so lange, bis es eingeschlafen war.",
+      "uebersetzung": {
+        "fa": "او نوزاد را آن‌قدر تاب داد تا خوابش برد.",
+        "en": "He rocked the baby until it had fallen asleep."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Baby"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "schaukeln",
+      "uebersetzung": {
+        "fa": "تاب دادن",
+        "en": "to rock"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "wiegen",
+      "praeteritum": "wiegte",
+      "partizip2": "gewiegt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "wiege",
+        "du": "wiegst",
+        "er_sie_es": "wiegt",
+        "wir": "wiegen",
+        "ihr": "wiegt",
+        "sie_Sie": "wiegen"
+      },
+      "praeteritum": {
+        "ich": "wiegte",
+        "du": "wiegtest",
+        "er_sie_es": "wiegte",
+        "wir": "wiegten",
+        "ihr": "wiegtet",
+        "sie_Sie": "wiegten"
+      },
+      "konjunktiv1": {
+        "ich": "wiege",
+        "du": "wiegest",
+        "er_sie_es": "wiege",
+        "wir": "wiegen",
+        "ihr": "wieget",
+        "sie_Sie": "wiegen"
+      },
+      "konjunktiv2": {
+        "ich": "wiegte",
+        "du": "wiegtest",
+        "er_sie_es": "wiegte",
+        "wir": "wiegten",
+        "ihr": "wiegtet",
+        "sie_Sie": "wiegten"
+      },
+      "imperativ": {
+        "du": "Wieg!",
+        "ihr": "Wiegt!",
+        "Sie": "Wiegen Sie!"
+      }
+    },
+    "partizip1": "wiegend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Baby",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نوزاد، بچه‌ی کوچک",
+          "en": "baby"
+        },
+        "id_ref": "nomen_baby"
+      },
+      {
+        "wort": "der Arm",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بازو، دست (تا شانه)",
+          "en": "arm"
+        },
+        "id_ref": "nomen_arm"
+      },
+      {
+        "wort": "schaukeln",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تاب خوردن، تاب دادن",
+          "en": "to swing, to rock"
+        },
+        "id_ref": "verb_schaukeln"
+      },
+      {
+        "wort": "einschlafen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "به خواب رفتن، خوابش بردن",
+          "en": "to fall asleep, to go to sleep"
+        },
+        "id_ref": "verb_einschlafen"
+      },
+      {
+        "wort": "die Wiege",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "گهواره",
+          "en": "cradle"
+        },
+        "id_ref": "nomen_wiege"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

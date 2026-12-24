@@ -1,0 +1,193 @@
+{
+  "schema": "3.0",
+  "id": "verb_ableiten",
+  "wort": "ableiten",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(آب، دود، جریان) به سمت دیگری هدایت کردن",
+      "منحرف کردن"
+    ],
+    "en": [
+      "to divert",
+      "to drain off"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Technik"
+  ],
+  "ipa": "ˈapˌlaɪ̯tn̩",
+  "anmerkung": null,
+  "berufe": [
+    "technik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Man leitet das Wasser in den Fluss ab.",
+      "uebersetzung": {
+        "fa": "آب را به رودخانه هدایت می‌کنند.",
+        "en": "The water is diverted into the river."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Wasser"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Ein Metallstab auf dem Dach leitet den Blitz ab, damit das Haus nicht brennt.",
+      "uebersetzung": {
+        "fa": "یک میله‌ی فلزی روی سقف صاعقه را به زمین هدایت می‌کند تا خانه آتش نگیرد.",
+        "en": "A metal rod on the roof conducts the lightning away so that the house does not catch fire."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Blitz"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "umleiten",
+      "uebersetzung": {
+        "fa": "تغییر مسیر دادن",
+        "en": "to redirect"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ab- (دور) + leiten (هدایت کردن)",
+    "en": "ab- (away) + leiten (to conduct)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "ableiten",
+      "praeteritum": "leitete ab",
+      "partizip2": "abgeleitet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "leite ab",
+        "du": "leitest ab",
+        "er_sie_es": "leitet ab",
+        "wir": "leiten ab",
+        "ihr": "leitet ab",
+        "sie_Sie": "leiten ab"
+      },
+      "praeteritum": {
+        "ich": "leitete ab",
+        "du": "leitetest ab",
+        "er_sie_es": "leitete ab",
+        "wir": "leiteten ab",
+        "ihr": "leitetet ab",
+        "sie_Sie": "leiteten ab"
+      },
+      "konjunktiv1": {
+        "ich": "leite ab",
+        "du": "leitest ab",
+        "er_sie_es": "leite ab",
+        "wir": "leiten ab",
+        "ihr": "leitet ab",
+        "sie_Sie": "leiten ab"
+      },
+      "konjunktiv2": {
+        "ich": "leitete ab",
+        "du": "leitetest ab",
+        "er_sie_es": "leitete ab",
+        "wir": "leiteten ab",
+        "ihr": "leitetet ab",
+        "sie_Sie": "leiteten ab"
+      },
+      "imperativ": {
+        "du": "Leite ab!",
+        "ihr": "Leitet ab!",
+        "Sie": "Leiten Sie ab!"
+      }
+    },
+    "partizip1": "ableitend",
+    "nominalisierung": "die Ableitung",
+    "praefix": {
+      "praefix": "ab",
+      "grundverb": "leiten",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "leiten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اداره کردن، رهبری کردن، هدایت کردن، رساندن (آب، برق، گرما)",
+          "en": "to lead, to manage, to conduct, to channel"
+        },
+        "id_ref": "verb_leiten"
+      },
+      {
+        "wort": "der Kanal",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آبراه، کانال (آب)",
+          "en": "canal"
+        },
+        "id_ref": "nomen_kanal"
+      },
+      {
+        "wort": "der Strom",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "جریان (آب)",
+          "en": "current"
+        },
+        "homograph": "3",
+        "id_ref": "nomen_strom_3"
+      },
+      {
+        "wort": "der Blitz",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "صاعقه، آذرخش",
+          "en": "lightning, flash of lightning"
+        },
+        "id_ref": "nomen_blitz"
+      },
+      {
+        "wort": "die Ableitung",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "هدایت (آب، جریان)، مجرای خروج",
+          "en": "diversion, drainage"
+        },
+        "homograph": "3",
+        "id_ref": "nomen_ableitung_3"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

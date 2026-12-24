@@ -1,0 +1,193 @@
+{
+  "schema": "3.0",
+  "id": "verb_anhoeren",
+  "wort": "anhören",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(با دقت و تا آخر) گوش دادن به"
+    ],
+    "en": [
+      "to listen to"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Medien"
+  ],
+  "ipa": "ˈanˌhøːʁən",
+  "anmerkung": "Meist mit Dativpronomen: sich (Dat) etwas anhören.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich höre mir das Lied an.",
+      "uebersetzung": {
+        "fa": "به آهنگ گوش می‌دهم.",
+        "en": "I am listening to the song."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "mir"
+        ],
+        "akkusativ": [
+          "das Lied"
+        ]
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Der Chef hörte sich alle Probleme an, bevor er etwas sagte.",
+      "uebersetzung": {
+        "fa": "رئیس قبل از اینکه چیزی بگوید، به همه‌ی مشکلات گوش داد.",
+        "en": "The boss listened to all the problems before he said anything."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "sich"
+        ],
+        "akkusativ": [
+          "alle Probleme"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "zuhören",
+      "uebersetzung": {
+        "fa": "گوش دادن",
+        "en": "to listen"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (به سوی) + hören (شنیدن)",
+    "en": "an- (to) + hören (to hear)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "anhören",
+      "praeteritum": "hörte an",
+      "partizip2": "angehört"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "höre an",
+        "du": "hörst an",
+        "er_sie_es": "hört an",
+        "wir": "hören an",
+        "ihr": "hört an",
+        "sie_Sie": "hören an"
+      },
+      "praeteritum": {
+        "ich": "hörte an",
+        "du": "hörtest an",
+        "er_sie_es": "hörte an",
+        "wir": "hörten an",
+        "ihr": "hörtet an",
+        "sie_Sie": "hörten an"
+      },
+      "konjunktiv1": {
+        "ich": "höre an",
+        "du": "hörest an",
+        "er_sie_es": "höre an",
+        "wir": "hören an",
+        "ihr": "höret an",
+        "sie_Sie": "hören an"
+      },
+      "konjunktiv2": {
+        "ich": "hörte an",
+        "du": "hörtest an",
+        "er_sie_es": "hörte an",
+        "wir": "hörten an",
+        "ihr": "hörtet an",
+        "sie_Sie": "hörten an"
+      },
+      "imperativ": {
+        "du": "Hör an!",
+        "ihr": "Hört an!",
+        "Sie": "Hören Sie an!"
+      }
+    },
+    "partizip1": "anhörend",
+    "nominalisierung": "die Anhörung",
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "hören",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "dativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "hören",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "شنیدن، گوش دادن",
+          "en": "to hear, to listen"
+        },
+        "id_ref": "verb_hoeren"
+      },
+      {
+        "wort": "zuhören",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "گوش دادن",
+          "en": "to listen"
+        },
+        "id_ref": "verb_zuhoeren"
+      },
+      {
+        "wort": "das Lied",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ترانه، آهنگ",
+          "en": "song"
+        },
+        "id_ref": "nomen_lied"
+      },
+      {
+        "wort": "die Rede",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سخنرانی، نطق",
+          "en": "speech, address"
+        },
+        "id_ref": "nomen_rede"
+      },
+      {
+        "wort": "lauschen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "گوش دادن (با دقت)، فالگوش ایستادن",
+          "en": "to listen (attentively), to eavesdrop"
+        },
+        "id_ref": "verb_lauschen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
