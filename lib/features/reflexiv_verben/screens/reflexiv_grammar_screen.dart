@@ -2,11 +2,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart' show AppL10n;
+import '../../auswendiglernen/data/auswendig_decks.dart';
+import '../../grammatik/widgets/grammatik_geruest.dart';
+import '../../grammatik/widgets/spezial_lektion.dart';
 import '../controllers/reflexiv_controller.dart';
 import '../../../core/widgets/deutsch_text.dart';
-import '../../pruefungen/widgets/uebungen_link.dart';
 
 class ReflexivGrammarScreen extends ConsumerWidget {
   const ReflexivGrammarScreen({super.key});
@@ -16,39 +17,30 @@ class ReflexivGrammarScreen extends ConsumerWidget {
     final grammarAsync = ref.watch(reflexivGrammarProvider);
 
     return Scaffold(
-      appBar: AppBar(title: Text(AppL10n.t(context, 'view_grammar')),
-        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
-        actions: const [UebungenLinkKnopf(thema: 'reflexivverben')],
-      ),
+      appBar: AppBar(
+          title: DeutschText(auswendigDeck('reflexiv_verben')!.titleDe,
+              ganzeZeile: false)),
       body: grammarAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error: (e, _) => Center(child: Text('$e')),
-        data: (g) {
-          final sections =
-              (g['sections'] as List).cast<Map<String, dynamic>>();
-
-          return ListView(
-            padding: const EdgeInsets.fromLTRB(16, 12, 16, 40),
-            children: [
-              _GrammarCard(
-                icon: Icons.menu_book_rounded,
-                title: AppL10n.loc(context, g, 'title'),
-                child: Text(
-                  AppL10n.loc(context, g, 'summary'),
-                  style: Theme.of(context)
-                      .textTheme
-                      .bodyMedium
-                      ?.copyWith(height: 1.8),
-                ),
-              ),
-              const SizedBox(height: AppSizes.sm),
-              ...sections.map((s) => _SectionWidget(s)),
-            ],
-          );
-        },
+        data: (g) => GrammatikGeruest(
+          zusammenfassung: AppL10n.loc(context, g, 'summary'),
+          uebungsThema: 'reflexivverben',
+          // «آموزش ویژه» steht hier in `sections` (id spezial_…).
+          spezial: [
+            for (final s in (g['sections'] as List).cast<Map<String, dynamic>>())
+              if (_istSpezial(s['section_id'] as String)) SpezialLektion(s),
+          ],
+          kapitel: kapitelMitInhalt(context, g,
+              auslassen: _istSpezial,
+              icon: _iconFor,
+              inhalt: _SectionWidget.new),
+        ),
       ),
     );
   }
+
+  static bool _istSpezial(String id) => id.startsWith('spezial_');
 }
 
 // ─── Section dispatcher ───────────────────────────────────────────────────────
@@ -59,8 +51,6 @@ class _SectionWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final id    = s['section_id'] as String? ?? '';
-    final title = AppL10n.loc(context, s, 'title');
     final expl  = AppL10n.loc(context, s, 'explanation');
 
     final children = <Widget>[];
@@ -164,73 +154,25 @@ class _SectionWidget extends StatelessWidget {
       }
     }
 
-    return Padding(
-      padding: const EdgeInsets.only(bottom: AppSizes.sm),
-      child: _GrammarCard(
-        icon: _iconFor(id),
-        title: title,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: children,
-        ),
-      ),
-    );
-  }
-
-  IconData _iconFor(String id) => switch (id) {
-        'spezial_mich_mir'            => Icons.star_rounded,
-        'spezial_fest_weg'            => Icons.star_rounded,
-        'reflexive_pronouns'          => Icons.grid_on_rounded,
-        'three_types'                 => Icons.category_rounded,
-        'akkusativ_vs_dativ_pronoun'  => Icons.compare_arrows_rounded,
-        'prepositions_with_reflexive' => Icons.link_rounded,
-        'word_order'                  => Icons.sort_rounded,
-        'reciprocal'                  => Icons.sync_rounded,
-        'partizip_perfekt'            => Icons.access_time_rounded,
-        'common_mistakes'             => Icons.warning_amber_rounded,
-        'tips'                        => Icons.lightbulb_outline_rounded,
-        _                             => Icons.info_outline_rounded,
-      };
-}
-
-// ─── Shared card ──────────────────────────────────────────────────────────────
-
-class _GrammarCard extends StatelessWidget {
-  const _GrammarCard(
-      {required this.icon, required this.title, required this.child});
-  final IconData icon;
-  final String   title;
-  final Widget   child;
-
-  @override
-  Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-    return Card(
-      margin: EdgeInsets.zero,
-      child: Padding(
-        padding: const EdgeInsets.all(AppSizes.md),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(children: [
-              Icon(icon, size: 18, color: cs.primary),
-              const SizedBox(width: 8),
-              Expanded(
-                child: Text(title,
-                    style: Theme.of(context)
-                        .textTheme
-                        .titleSmall
-                        ?.copyWith(fontWeight: FontWeight.w700)),
-              ),
-            ]),
-            const SizedBox(height: 10),
-            child,
-          ],
-        ),
-      ),
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: children,
     );
   }
 }
+
+IconData? _iconFor(String id) => switch (id) {
+      'reflexive_pronouns'          => Icons.grid_on_rounded,
+      'three_types'                 => Icons.category_rounded,
+      'akkusativ_vs_dativ_pronoun'  => Icons.compare_arrows_rounded,
+      'prepositions_with_reflexive' => Icons.link_rounded,
+      'word_order'                  => Icons.sort_rounded,
+      'reciprocal'                  => Icons.sync_rounded,
+      'partizip_perfekt'            => Icons.access_time_rounded,
+      'common_mistakes'             => Icons.warning_amber_rounded,
+      'tips'                        => Icons.lightbulb_outline_rounded,
+      _                             => Icons.info_outline_rounded,
+    };
 
 // ─── Pronoun table ────────────────────────────────────────────────────────────
 
@@ -523,7 +465,7 @@ class _TipRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final cs  = Theme.of(context).colorScheme;
-    final txt = t['fa'] as String? ?? '';
+    final txt = bedeutungAus(context, t);
 
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -553,7 +495,7 @@ class _ExRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final cs     = Theme.of(context).colorScheme;
     final de     = e['de'] as String? ?? '';
-    final transl = e['fa'] as String? ?? '';
+    final transl = bedeutungAus(context, e);
 
     return Padding(
       padding: const EdgeInsets.only(bottom: 4),

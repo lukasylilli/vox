@@ -4,7 +4,8 @@ import 'package:flutter/material.dart';
 
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/deutsch_text.dart';
-import '../../pruefungen/widgets/uebungen_link.dart';
+import '../../auswendiglernen/data/auswendig_decks.dart';
+import '../../grammatik/widgets/grammatik_geruest.dart';
 
 class PraepositonenGrammarScreen extends StatelessWidget {
   const PraepositonenGrammarScreen({super.key});
@@ -12,46 +13,68 @@ class PraepositonenGrammarScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(AppL10n.t(context, 'praep_grammar_title')),
-        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
-        actions: const [UebungenLinkKnopf(thema: 'nomen_verb_adjektiv_praeposition')],
-      ),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 12, 16, 40),
-        children: [
-          _Card(
-            icon : Icons.menu_book_rounded,
-            title: AppL10n.meaning(context,
-                fa: 'ترکیب‌های Verb/Adjektiv/Nomen + Präposition',
-                en: 'Verb/Adjective/Noun + Präposition combinations'),
-            child: Text(
-              AppL10n.meaning(context,
+      appBar: AppBar(
+          title: DeutschText(auswendigDeck('praepositionen')!.titleDe,
+              ganzeZeile: false)),
+      body: GrammatikGeruest(
+        zusammenfassung: AppL10n.meaning(context,
                 fa: 'در آلمانی بسیاری از افعال، صفت‌ها و اسم‌ها به یک حرف اضافه مشخص نیاز دارند. '
                     'این ترکیب‌ها ثابت هستند و باید حفظ شوند — قانون عمومی وجود ندارد. '
                     'حرف اضافه معنای فعل را عوض می‌کند و حالت دستوری (Kasus) را تعیین می‌کند.',
                 en: 'In German, many verbs, adjectives and nouns require a specific preposition. '
                     'These combinations are fixed and must be memorised — there is no general rule. '
                     'The preposition changes the meaning of the verb and determines the case (Kasus).'),
-              style: Theme.of(context).textTheme.bodyMedium?.copyWith(height: 1.8),
-            ),
-          ),
-          const SizedBox(height: 12),
-          _Card(
-            icon : Icons.category_outlined,
-            title: AppL10n.meaning(context,
+        uebungsThema: 'nomen_verb_adjektiv_praeposition',
+        kapitel: [
+            GrammatikKapitel(
+              id: 'grundlagen',
+              titel: AppL10n.t(context, 'gk_grundlagen'),
+              icon: Icons.info_outline_rounded,
+              abschnitte: [
+                GrammatikAbschnitt(
+                  id: 'kasus',
+                  titel: AppL10n.meaning(context,
                 fa: 'حرف اضافه‌های رایج و کازوس آنها',
                 en: 'Common prepositions and their case'),
-            child: Column(
+                  icon: Icons.category_outlined,
+                  inhalt: Column(
               children: _praepKasus.map((r) => _PraepRow(r.$1, r.$2, r.$3)).toList(),
             ),
-          ),
-          const SizedBox(height: 12),
-          _Card(
-            icon : Icons.compare_arrows_rounded,
-            title: AppL10n.meaning(context,
+                ),
+                GrammatikAbschnitt(
+                  id: 'tipps',
+                  titel: AppL10n.t(context, 'key_tips'),
+                  icon: Icons.lightbulb_outline_rounded,
+                  inhalt: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: const [
+                _Tip(fa: 'حرف اضافه و کازوسش را همیشه با هم حفظ کن: "abhängen von + Dat"',
+                     en: 'Always memorise the preposition together with its case: "abhängen von + Dat"'),
+                SizedBox(height: 6),
+                _Tip(fa: 'ترکیب را با مثال کامل یاد بگیر، نه فقط فعل + حرف اضافه',
+                     en: 'Learn the combination with a full example, not just verb + preposition'),
+                SizedBox(height: 6),
+                _Tip(fa: 'در B2/C1 استفاده صحیح از این ترکیب‌ها بسیار مهم است',
+                     en: 'At B2/C1, using these combinations correctly is very important'),
+                _Tip(fa: 'Reflexivverben (افعال بازتابی) اغلب با حرف اضافه مشخص می‌آیند',
+                     en: 'Reflexive verbs (Reflexivverben) often come with a specific preposition'),
+              ],
+            ),
+                ),
+              ],
+            ),
+            GrammatikKapitel(
+              id: 'unterschiede',
+              titel: AppL10n.t(context, 'gk_unterschiede'),
+              icon: Icons.compare_arrows_rounded,
+              abschnitte: [
+                GrammatikAbschnitt(
+                  id: 'bedeutung',
+                  titel: AppL10n.meaning(context,
                 fa: 'تفاوت معنا با حرف اضافه مختلف',
                 en: 'Different preposition, different meaning'),
-            child: Column(
+                  icon: Icons.compare_arrows_rounded,
+                  inhalt: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: const [
                 _DiffRow(
@@ -67,14 +90,14 @@ class PraepositonenGrammarScreen extends StatelessWidget {
                 ),
               ],
             ),
-          ),
-          const SizedBox(height: 12),
-          _Card(
-            icon : Icons.edit_note_rounded,
-            title: AppL10n.meaning(context,
+                ),
+                GrammatikAbschnitt(
+                  id: 'frage',
+                  titel: AppL10n.meaning(context,
                 fa: 'ضمیر پرسشی: worüber / worauf / woran ...',
                 en: 'Interrogatives: worüber / worauf / woran ...'),
-            child: Text(
+                  icon: Icons.edit_note_rounded,
+                  inhalt: Text(
               AppL10n.meaning(context,
                 fa: 'برای پرسش از ترکیب فعل + حرف اضافه از ضمیر مرکب استفاده می‌شود:\n\n'
                     '• woran denkst du? (به چه فکر می‌کنی؟)\n'
@@ -88,27 +111,9 @@ class PraepositonenGrammarScreen extends StatelessWidget {
                     'When referring to a person: an wen / auf wen / mit wem ...'),
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(height: 1.8),
             ),
-          ),
-          const SizedBox(height: 12),
-          _Card(
-            icon : Icons.lightbulb_outline_rounded,
-            title: AppL10n.t(context, 'key_tips'),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: const [
-                _Tip(fa: 'حرف اضافه و کازوسش را همیشه با هم حفظ کن: "abhängen von + Dat"',
-                     en: 'Always memorise the preposition together with its case: "abhängen von + Dat"'),
-                SizedBox(height: 6),
-                _Tip(fa: 'ترکیب را با مثال کامل یاد بگیر، نه فقط فعل + حرف اضافه',
-                     en: 'Learn the combination with a full example, not just verb + preposition'),
-                SizedBox(height: 6),
-                _Tip(fa: 'در B2/C1 استفاده صحیح از این ترکیب‌ها بسیار مهم است',
-                     en: 'At B2/C1, using these combinations correctly is very important'),
-                _Tip(fa: 'Reflexivverben (افعال بازتابی) اغلب با حرف اضافه مشخص می‌آیند',
-                     en: 'Reflexive verbs (Reflexivverben) often come with a specific preposition'),
+                ),
               ],
             ),
-          ),
         ],
       ),
     );
@@ -218,9 +223,9 @@ class _DiffRow extends StatelessWidget {
 
   Widget _row(String prep, String mean, ColorScheme cs) => Padding(
     padding: const EdgeInsets.only(top: 2, right: 8),
-    child: Row(
+    child: Wrap(
       children: [
-        Text('$verb $prep',
+        DeutschText('$verb $prep', ganzeZeile: false,
             style: TextStyle(color: cs.primary, fontWeight: FontWeight.w600)),
         Text(' — $mean',
             style: TextStyle(color: cs.onSurfaceVariant)),
@@ -251,38 +256,3 @@ class _Tip extends StatelessWidget {
   }
 }
 
-class _Card extends StatelessWidget {
-  const _Card({required this.icon, required this.title, required this.child});
-  final IconData icon;
-  final String   title;
-  final Widget   child;
-
-  @override
-  Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-    return Card(
-      margin: EdgeInsets.zero,
-      child : Padding(
-        padding: const EdgeInsets.all(14),
-        child  : Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(children: [
-              Icon(icon, size: 16, color: cs.primary),
-              const SizedBox(width: 6),
-              Expanded(
-                child: Text(title,
-                    style: Theme.of(context)
-                        .textTheme
-                        .titleSmall
-                        ?.copyWith(fontWeight: FontWeight.w700)),
-              ),
-            ]),
-            const SizedBox(height: 10),
-            child,
-          ],
-        ),
-      ),
-    );
-  }
-}

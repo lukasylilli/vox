@@ -158,7 +158,7 @@ void main() {
       addTearDown(tester.view.reset);
       final knopf = find.byWidgetPredicate((w) =>
           w.key is ValueKey<String> &&
-          RegExp('^(uebungen_link_|thema_uebungen_|thema_deck_uebungen_)')
+          RegExp('^(thema_uebungen_|thema_deck_uebungen_)')
               .hasMatch((w.key! as ValueKey<String>).value));
       for (final (ziel, zahl) in [
         (AppRoutes.grammatikAusDeck(d.grammatik!), findsNothing),

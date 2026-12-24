@@ -3,11 +3,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/l10n/app_l10n.dart';
+import '../../auswendiglernen/data/auswendig_decks.dart';
+import '../../grammatik/widgets/grammatik_geruest.dart';
 import '../controllers/dativ_verben_controller.dart';
 import '../models/dativ_verb.dart';
 import '../widgets/case_type_badge.dart';
 import '../../../core/widgets/deutsch_text.dart';
-import '../../pruefungen/widgets/uebungen_link.dart';
 
 class DativGrammarScreen extends ConsumerWidget {
   const DativGrammarScreen({super.key});
@@ -18,51 +19,60 @@ class DativGrammarScreen extends ConsumerWidget {
     final verbsAsync   = ref.watch(dativVerbenProvider);
 
     return Scaffold(
-      appBar: AppBar(title: Text(AppL10n.t(context, 'dativ_grammar_title')),
-        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
-        actions: const [UebungenLinkKnopf(thema: 'dativ_akkusativ_verben')],
-      ),
+      appBar: AppBar(
+          title: DeutschText(auswendigDeck('dativ_verben')!.titleDe,
+              ganzeZeile: false)),
       body  : grammarAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error  : (e, _) => Center(child: Text('$e')),
-        data   : (g) => ListView(
-          padding : const EdgeInsets.fromLTRB(16, 12, 16, 40),
-          children: [
-            // ── summary ──
-            _Card(
-              icon : Icons.menu_book_rounded,
-              title: AppL10n.loc(context, g, 'title'),
-              child: Text(
-                AppL10n.loc(context, g, 'summary'),
-                style: Theme.of(context).textTheme.bodyMedium?.copyWith(height: 1.8),
-              ),
-            ),
-            const SizedBox(height: 12),
-
-            // ── full rule ──
-            _Card(
-              icon : Icons.info_outline_rounded,
-              title: AppL10n.t(context, 'full_explanation'),
-              child: Text(
-                AppL10n.loc(context, g, 'rule_explanation'),
-                style: Theme.of(context).textTheme.bodyMedium?.copyWith(height: 1.8),
-              ),
-            ),
-            const SizedBox(height: 12),
-
-            // ── word order ──
-            _Card(
-              icon : Icons.swap_horiz_rounded,
-              title: AppL10n.t(context, 'object_order_title'),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    AppL10n.loc(context, g, 'word_order_rule'),
-                    style: Theme.of(context).textTheme.bodyMedium
-                        ?.copyWith(height: 1.8),
+        data   : (g) {
+          final byId = {
+            for (final v in verbsAsync.valueOrNull ?? const <DativVerb>[])
+              v.id: v,
+          };
+          Text absatz(String feld) => Text(
+                AppL10n.loc(context, g, feld),
+                style: Theme.of(context)
+                    .textTheme
+                    .bodyMedium
+                    ?.copyWith(height: 1.8),
+              );
+          GrammatikAbschnitt verben(
+                  String id, String titel, CaseType art, String feld) =>
+              GrammatikAbschnitt(
+                id: id,
+                titel: AppL10n.t(context, titel),
+                icon: Icons.list_rounded,
+                inhalt: _CommonVerbs(
+                  caseType: art,
+                  ids: (g[feld] as List).cast<int>(),
+                  byId: byId,
+                ),
+              );
+          return GrammatikGeruest(
+            zusammenfassung: AppL10n.loc(context, g, 'summary'),
+            uebungsThema: 'dativ_akkusativ_verben',
+            kapitel: [
+              GrammatikKapitel(
+                id: 'grundlagen',
+                titel: AppL10n.t(context, 'gk_grundlagen'),
+                icon: Icons.info_outline_rounded,
+                abschnitte: [
+                  GrammatikAbschnitt(
+                    id: 'regel',
+                    titel: AppL10n.t(context, 'full_explanation'),
+                    icon: Icons.info_outline_rounded,
+                    inhalt: absatz('rule_explanation'),
                   ),
-                  const SizedBox(height: 10),
+                  GrammatikAbschnitt(
+                    id: 'wortstellung',
+                    titel: AppL10n.t(context, 'object_order_title'),
+                    icon: Icons.swap_horiz_rounded,
+                    inhalt: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        absatz('word_order_rule'),
+                        const SizedBox(height: 10),
                   ...(g['word_order_examples'] as List).map((e) {
                     final ex = e as Map<String, dynamic>;
                     return Padding(
@@ -94,16 +104,14 @@ class DativGrammarScreen extends ConsumerWidget {
                       ),
                     );
                   }),
-                ],
-              ),
-            ),
-            const SizedBox(height: 12),
-
-            // ── tips ──
-            _Card(
-              icon : Icons.lightbulb_outline_rounded,
-              title: AppL10n.t(context, 'key_tips'),
-              child: Column(
+                      ],
+                    ),
+                  ),
+                  GrammatikAbschnitt(
+                    id: 'tipps',
+                    titel: AppL10n.t(context, 'key_tips'),
+                    icon: Icons.lightbulb_outline_rounded,
+                    inhalt: Column(
                 children: ((AppL10n.isFa(context) ? g['tips_fa'] : (g['tips_en'] ?? g['tips_fa'])) as List).map((t) => Padding(
                   padding: const EdgeInsets.symmetric(vertical: 4),
                   child: Row(
@@ -117,81 +125,27 @@ class DativGrammarScreen extends ConsumerWidget {
                   ),
                 )).toList(),
               ),
-            ),
-            const SizedBox(height: 12),
-
-            // ── common verbs by case_type ──
-            verbsAsync.when(
-              loading: () => const SizedBox.shrink(),
-              error  : (_, _) => const SizedBox.shrink(),
-              data   : (verbs) {
-                final byId = {for (final v in verbs) v.id: v};
-                return Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    _CommonVerbsSection(
-                      title   : AppL10n.t(context, 'common_dativ_verbs'),
-                      caseType: CaseType.datumOnly,
-                      ids     : (g['common_dativ_only_verb_ids'] as List).cast<int>(),
-                      byId    : byId,
-                    ),
-                    const SizedBox(height: 12),
-                    _CommonVerbsSection(
-                      title   : AppL10n.t(context, 'common_dativ_akk_verbs'),
-                      caseType: CaseType.dativAkkusativ,
-                      ids     : (g['common_dativ_akkusativ_verb_ids'] as List).cast<int>(),
-                      byId    : byId,
-                    ),
-                    const SizedBox(height: 12),
-                    _CommonVerbsSection(
-                      title   : AppL10n.t(context, 'akk_verbs_mistake'),
-                      caseType: CaseType.akkusativOnlyConfusable,
-                      ids     : (g['confusable_akkusativ_verb_ids'] as List).cast<int>(),
-                      byId    : byId,
-                    ),
-                  ],
-                );
-              },
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-// ── reusable card ──
-
-class _Card extends StatelessWidget {
-  const _Card({required this.icon, required this.title, required this.child});
-
-  final IconData icon;
-  final String   title;
-  final Widget   child;
-
-  @override
-  Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-    return Card(
-      margin: EdgeInsets.zero,
-      child : Padding(
-        padding: const EdgeInsets.all(14),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(children: [
-              Icon(icon, size: 16, color: cs.primary),
-              const SizedBox(width: 6),
-              Expanded(
-                child: Text(title,
-                    style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                          fontWeight: FontWeight.w700)),
+                  ),
+                ],
               ),
-            ]),
-            const SizedBox(height: 10),
-            child,
-          ],
-        ),
+              GrammatikKapitel(
+                id: 'verben',
+                titel: AppL10n.t(context, 'gk_verben'),
+                icon: Icons.list_rounded,
+                abschnitte: [
+                  verben('dativ', 'common_dativ_verbs', CaseType.datumOnly,
+                      'common_dativ_only_verb_ids'),
+                  verben('dativ_akkusativ', 'common_dativ_akk_verbs',
+                      CaseType.dativAkkusativ,
+                      'common_dativ_akkusativ_verb_ids'),
+                  verben('akkusativ', 'akk_verbs_mistake',
+                      CaseType.akkusativOnlyConfusable,
+                      'confusable_akkusativ_verb_ids'),
+                ],
+              ),
+            ],
+          );
+        },
       ),
     );
   }
@@ -199,15 +153,13 @@ class _Card extends StatelessWidget {
 
 // ── common verbs mini-list ──
 
-class _CommonVerbsSection extends StatelessWidget {
-  const _CommonVerbsSection({
-    required this.title,
+class _CommonVerbs extends StatelessWidget {
+  const _CommonVerbs({
     required this.caseType,
     required this.ids,
     required this.byId,
   });
 
-  final String              title;
   final CaseType            caseType;
   final List<int>           ids;
   final Map<int, DativVerb> byId;
@@ -216,21 +168,17 @@ class _CommonVerbsSection extends StatelessWidget {
   Widget build(BuildContext context) {
     final verbs = ids.map((id) => byId[id]).whereType<DativVerb>().toList();
 
-    return _Card(
-      icon : Icons.list_rounded,
-      title: title,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          CaseTypeBadge(caseType),
-          const SizedBox(height: 10),
-          Wrap(
-            spacing   : 8,
-            runSpacing: 8,
-            children  : verbs.map((v) => _VerbChip(v)).toList(),
-          ),
-        ],
-      ),
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        CaseTypeBadge(caseType),
+        const SizedBox(height: 10),
+        Wrap(
+          spacing   : 8,
+          runSpacing: 8,
+          children  : verbs.map((v) => _VerbChip(v)).toList(),
+        ),
+      ],
     );
   }
 }

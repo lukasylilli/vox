@@ -6,9 +6,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart' show AppL10n;
+import '../../auswendiglernen/data/auswendig_decks.dart';
+import '../../grammatik/widgets/grammatik_geruest.dart';
 import '../controllers/trennbar_controller.dart';
 import '../../../core/widgets/deutsch_text.dart';
-import '../../pruefungen/widgets/uebungen_link.dart';
 
 /// فاز L3: liest `<base>_en` im EN-Modus, Fallback auf `<base>_fa`.
 String _loc(BuildContext context, Map<String, dynamic> m, String base) =>
@@ -25,19 +26,19 @@ class TrennbarGrammarScreen extends ConsumerWidget {
     final grammarAsync = ref.watch(trennbarGrammarProvider);
 
     return Scaffold(
-      appBar: AppBar(title: Text(AppL10n.t(context, 'view_grammar')),
-        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
-        actions: const [UebungenLinkKnopf(thema: 'trennbare_untrennbare_verben')],
-      ),
+      appBar: AppBar(
+          title: DeutschText(auswendigDeck('trennbar_verben')!.titleDe,
+              ganzeZeile: false)),
       body: grammarAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error  : (e, _) => Center(child: Text('$e')),
-        data   : (g) => ListView(
-          padding: const EdgeInsets.fromLTRB(16, 12, 16, 40),
-          children: [
-            // ── آموزش ویژه (Lukas 2026-12-09, Deck ⑤ 4و) — ganz oben ─────
+        data   : (g) => GrammatikGeruest(
+          zusammenfassung: _loc(context, g, 'overview'),
+          uebungsThema: 'trennbare_untrennbare_verben',
+          // ── آموزش ویژه (Lukas 2026-12-09, Deck ⑤ 4و) ──────────────────
+          spezial: [
             for (final l in ((g['spezial_lektionen'] as List?) ?? const [])
-                .cast<Map<String, dynamic>>()) ...[
+                .cast<Map<String, dynamic>>())
               _GrammarCard(
                 key  : ValueKey(l['section_id']),
                 icon : Icons.star_rounded,
@@ -58,73 +59,64 @@ class TrennbarGrammarScreen extends ConsumerWidget {
                   ],
                 ),
               ),
-              const SizedBox(height: AppSizes.sm),
-            ],
-
-            // ── Overview card ──────────────────────────────────────────────
-            _GrammarCard(
-              icon : Icons.call_split_rounded,
-              title: _loc(context, g, 'title'),
-              child: Text(
-                _loc(context, g, 'overview'),
-                style: Theme.of(context)
-                    .textTheme
-                    .bodyMedium
-                    ?.copyWith(height: 1.8),
-              ),
+          ],
+          kapitel: [
+            GrammatikKapitel(
+              id: 'grundlagen',
+              titel: AppL10n.t(context, 'verb_categories'),
+              icon: Icons.category_rounded,
+              abschnitte: [
+                for (final cat
+                    in (g['categories'] as List).cast<Map<String, dynamic>>())
+                  GrammatikAbschnitt(
+                    id: 'art_${cat['type']}',
+                    titel: _loc(context, cat, 'title'),
+                    icon: Icons.call_split_rounded,
+                    inhalt: _CategoryBlock(cat),
+                  ),
+              ],
             ),
-            const SizedBox(height: AppSizes.sm),
-
-            // ── Categories (trennbar / untrennbar / wechselpraefix) ────────
-            _GrammarCard(
-              icon : Icons.category_rounded,
-              title: AppL10n.t(context, 'verb_categories'),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  for (final cat
-                      in (g['categories'] as List).cast<Map<String, dynamic>>()) ...[
-                    _CategoryBlock(cat),
-                    const SizedBox(height: 12),
-                  ],
-                ],
-              ),
+            GrammatikKapitel(
+              id: 'satz',
+              titel: AppL10n.t(context, 'gk_satzbau'),
+              icon: Icons.sort_rounded,
+              abschnitte: [
+                for (final rule in (g['grammar_rules'] as List)
+                    .cast<Map<String, dynamic>>())
+                  GrammatikAbschnitt(
+                    id: rule['rule_id'] as String,
+                    titel: _loc(context, rule, 'title'),
+                    icon: _iconForRule(rule['rule_id'] as String? ?? ''),
+                    inhalt: _RuleContent(rule),
+                  ),
+              ],
             ),
-            const SizedBox(height: AppSizes.sm),
-
-            // ── Grammar rules ─────────────────────────────────────────────
-            for (final rule
-                in (g['grammar_rules'] as List)
-                    .cast<Map<String, dynamic>>()) ...[
-              _GrammarCard(
-                icon : _iconForRule(rule['rule_id'] as String? ?? ''),
-                title: _loc(context, rule, 'title'),
-                child: _RuleContent(rule),
-              ),
-              const SizedBox(height: AppSizes.sm),
-            ],
-
-            // ── Prefix meaning table ──────────────────────────────────────
-            _GrammarCard(
-              icon : Icons.table_chart_rounded,
-              title: AppL10n.t(context, 'prefix_table_title'),
-              child: _PrefixTable(
-                  (g['prefix_meaning_table'] as List)
-                      .cast<Map<String, dynamic>>()),
-            ),
-            const SizedBox(height: AppSizes.sm),
-
-            // ── Tips ──────────────────────────────────────────────────────
-            _GrammarCard(
-              icon : Icons.lightbulb_outline_rounded,
-              title: AppL10n.t(context, 'key_tips'),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  for (final tip in ((AppL10n.isFa(context) ? g['tips_fa'] : (g['tips_en'] ?? g['tips_fa'])) as List).cast<String>())
-                    _TipRow(tip),
-                ],
-              ),
+            GrammatikKapitel(
+              id: 'tipps',
+              titel: AppL10n.t(context, 'gk_tabelle_tipps'),
+              icon: Icons.lightbulb_outline_rounded,
+              abschnitte: [
+                GrammatikAbschnitt(
+                  id: 'praefix_tabelle',
+                  titel: AppL10n.t(context, 'prefix_table_title'),
+                  icon: Icons.table_chart_rounded,
+                  inhalt: _PrefixTable(
+                      (g['prefix_meaning_table'] as List)
+                          .cast<Map<String, dynamic>>()),
+                ),
+                GrammatikAbschnitt(
+                  id: 'tipps',
+                  titel: AppL10n.t(context, 'key_tips'),
+                  icon: Icons.lightbulb_outline_rounded,
+                  inhalt: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      for (final tip in ((AppL10n.isFa(context) ? g['tips_fa'] : (g['tips_en'] ?? g['tips_fa'])) as List).cast<String>())
+                        _TipRow(tip),
+                    ],
+                  ),
+                ),
+              ],
             ),
           ],
         ),

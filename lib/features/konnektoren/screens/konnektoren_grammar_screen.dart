@@ -1,16 +1,19 @@
 // FILE: lib/features/konnektoren/screens/konnektoren_grammar_screen.dart
 // PURPOSE: Grammatik der Konnektoren; ganz oben «آموزش ویژه» (SpezialLektion,
+//          Aussehen: gemeinsames Gerüst (grammatik_geruest.dart);
 //          `spezial_lektionen` in konnektoren_grammar.json — Deck ⑧ (ه),
 //          Lukas 2026-12-16: drei Positionen · aber/sondern · wenn/als/ob).
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/l10n/app_l10n.dart';
+import '../../../core/widgets/deutsch_text.dart';
+import '../../auswendiglernen/data/auswendig_decks.dart';
+import '../../grammatik/widgets/grammatik_geruest.dart';
 import '../controllers/konnektoren_controller.dart';
 import '../models/konnektor.dart';
 import '../widgets/connector_type_badge.dart';
 import '../../grammatik/widgets/spezial_lektion.dart';
-import '../../pruefungen/widgets/uebungen_link.dart';
 
 class KonnektorenGrammarScreen extends ConsumerWidget {
   const KonnektorenGrammarScreen({super.key});
@@ -18,142 +21,53 @@ class KonnektorenGrammarScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final grammarAsync = ref.watch(konnektorenGrammarProvider);
-    final verbsAsync   = ref.watch(konnektorenProvider);
 
     return Scaffold(
-      appBar: AppBar(title: Text(AppL10n.t(context, 'konnektor_grammar_title')),
-        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
-        actions: const [UebungenLinkKnopf(thema: 'konnektoren')],
-      ),
+      appBar: AppBar(
+          title: DeutschText(auswendigDeck('konnektoren')!.titleDe,
+              ganzeZeile: false)),
       body  : grammarAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error  : (e, _) => Center(child: Text('$e')),
-        data   : (g) {
-          if (g.isEmpty) {
-            return _PlaceholderContent(
-              allAsync: verbsAsync,
-            );
-          }
-          // «آموزش ویژه» oben (Deck ⑧ (ه)).
-          final spezial = spezialLektionenLesen(g);
-          return _GrammarContent(g: g, allAsync: verbsAsync, spezial: spezial);
-        },
-      ),
-    );
-  }
-}
-
-// ─── when grammar JSON is empty (stub) ───────────────────────────────────────
-
-class _PlaceholderContent extends StatelessWidget {
-  const _PlaceholderContent({required this.allAsync});
-  final AsyncValue<List<Konnektor>> allAsync;
-
-  @override
-  Widget build(BuildContext context) {
-    return ListView(
-      padding : const EdgeInsets.fromLTRB(16, 12, 16, 40),
-      children: [
-        _Card(
-          icon : Icons.info_outline_rounded,
-          title: AppL10n.t(context, 'what_are_connectors'),
-          child: Text(
-            AppL10n.t(context, 'connectors_intro'),
-            style: Theme.of(context).textTheme.bodyMedium?.copyWith(height: 1.8),
-          ),
-        ),
-        const SizedBox(height: 12),
-        _TypesOverviewCard(),
-        const SizedBox(height: 12),
-        _WordOrderCard(),
-      ],
-    );
-  }
-}
-
-// ─── when grammar JSON has content ───────────────────────────────────────────
-
-class _GrammarContent extends StatelessWidget {
-  const _GrammarContent(
-      {required this.g, required this.allAsync, this.spezial = const []});
-  final Map<String, dynamic>        g;
-  final AsyncValue<List<Konnektor>> allAsync;
-  final List<Map<String, dynamic>>  spezial;
-
-  @override
-  Widget build(BuildContext context) {
-    return ListView(
-      padding : const EdgeInsets.fromLTRB(16, 12, 16, 40),
-      children: [
-        for (final l in spezial) ...[
-          SpezialLektion(l),
-          const SizedBox(height: 12),
-        ],
-        if (g['summary_fa'] != null)
-          _Card(
-            icon : Icons.menu_book_rounded,
-            title: g['title_fa'] as String? ?? AppL10n.t(context, 'summary_label'),
-            child: Text(AppL10n.loc(context, g, 'summary'),
-                style: Theme.of(context)
-                    .textTheme
-                    .bodyMedium
-                    ?.copyWith(height: 1.8)),
-          ),
-        if (g['rule_explanation_fa'] != null) ...[
-          const SizedBox(height: 12),
-          _Card(
-            icon : Icons.info_outline_rounded,
-            title: AppL10n.t(context, 'full_explanation'),
-            child: Text(AppL10n.loc(context, g, 'rule_explanation'),
-                style: Theme.of(context)
-                    .textTheme
-                    .bodyMedium
-                    ?.copyWith(height: 1.8)),
-          ),
-        ],
-        if (g['tips_fa'] != null) ...[
-          const SizedBox(height: 12),
-          _Card(
-            icon : Icons.lightbulb_outline_rounded,
-            title: AppL10n.t(context, 'key_tips'),
-            child: Column(
-              children: ((AppL10n.isFa(context) ? g['tips_fa'] : (g['tips_en'] ?? g['tips_fa'])) as List).map((t) => Padding(
-                padding: const EdgeInsets.symmetric(vertical: 4),
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Text('• ',
-                        style: TextStyle(fontWeight: FontWeight.w700)),
-                    Expanded(
-                        child: Text(t as String,
-                            style: Theme.of(context)
-                                .textTheme
-                                .bodyMedium
-                                ?.copyWith(height: 1.7))),
-                  ],
+        data   : (g) => GrammatikGeruest(
+          zusammenfassung: AppL10n.t(context, 'connectors_intro'),
+          uebungsThema: 'konnektoren',
+          spezial: [for (final l in spezialLektionenLesen(g)) SpezialLektion(l)],
+          kapitel: [
+            GrammatikKapitel(
+              id: 'grundlagen',
+              titel: AppL10n.t(context, 'gk_grundlagen'),
+              icon: Icons.info_outline_rounded,
+              abschnitte: [
+                GrammatikAbschnitt(
+                  id: 'arten',
+                  titel: AppL10n.t(context, 'connector_types'),
+                  icon: Icons.category_outlined,
+                  inhalt: const _TypesOverview(),
                 ),
-              )).toList(),
+                GrammatikAbschnitt(
+                  id: 'wortstellung',
+                  titel: AppL10n.t(context, 'effect_on_order'),
+                  icon: Icons.swap_horiz_rounded,
+                  inhalt: const _WordOrder(),
+                ),
+              ],
             ),
-          ),
-        ],
-        const SizedBox(height: 12),
-        _TypesOverviewCard(),
-        const SizedBox(height: 12),
-        _WordOrderCard(),
-      ],
+          ],
+        ),
+      ),
     );
   }
 }
 
 // ─── shared overview cards ────────────────────────────────────────────────────
 
-class _TypesOverviewCard extends StatelessWidget {
+class _TypesOverview extends StatelessWidget {
+  const _TypesOverview();
+
   @override
   Widget build(BuildContext context) {
-    return _Card(
-      icon : Icons.category_outlined,
-      title: AppL10n.t(context, 'connector_types'),
-      child: Column(
+    return Column(
         children: ConnectorType.values.map((ct) {
           final color = Konnektor.colorFor(ct, context);
           return Padding(
@@ -186,19 +100,17 @@ class _TypesOverviewCard extends StatelessWidget {
             ),
           );
         }).toList(),
-      ),
     );
   }
 }
 
-class _WordOrderCard extends StatelessWidget {
+class _WordOrder extends StatelessWidget {
+  const _WordOrder();
+
   @override
   Widget build(BuildContext context) {
     final cs = Theme.of(context).colorScheme;
-    return _Card(
-      icon : Icons.swap_horiz_rounded,
-      title: AppL10n.t(context, 'effect_on_order'),
-      child: Column(
+    return Column(
         children: [
           _WORow('verb_end', AppL10n.t(context, 'wo_verb_end'), 'Nebensatz + Relativsatz', cs),
           _WORow('inversion', 'Inversion',
@@ -206,7 +118,6 @@ class _WordOrderCard extends StatelessWidget {
           _WORow('no_change', AppL10n.t(context, 'wo_no_change'), 'Nullposition + Präposition', cs),
           _WORow('variable', AppL10n.t(context, 'wo_variable'), 'Doppelkonnektor', cs),
         ],
-      ),
     );
   }
 }
@@ -243,40 +154,3 @@ class _WORow extends StatelessWidget {
   );
 }
 
-// ─── reusable card ────────────────────────────────────────────────────────────
-
-class _Card extends StatelessWidget {
-  const _Card({required this.icon, required this.title, required this.child});
-  final IconData icon;
-  final String   title;
-  final Widget   child;
-
-  @override
-  Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-    return Card(
-      margin: EdgeInsets.zero,
-      child : Padding(
-        padding: const EdgeInsets.all(14),
-        child  : Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(children: [
-              Icon(icon, size: 16, color: cs.primary),
-              const SizedBox(width: 6),
-              Expanded(
-                child: Text(title,
-                    style: Theme.of(context)
-                        .textTheme
-                        .titleSmall
-                        ?.copyWith(fontWeight: FontWeight.w700)),
-              ),
-            ]),
-            const SizedBox(height: 10),
-            child,
-          ],
-        ),
-      ),
-    );
-  }
-}

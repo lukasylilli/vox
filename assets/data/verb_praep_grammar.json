@@ -4,6 +4,41 @@
  "title_en": "Verbs with Fixed Prepositions",
  "summary_fa": "بسیاری از افعال آلمانی همیشه با یک حرف اضافه‌ی مشخص می‌آیند. این حرف اضافه بخشی جدایی‌ناپذیر از معنی فعل است و باید کنار خودِ فعل حفظ شود — مثل یک کلمه‌ی واحد.",
  "summary_en": "Many German verbs always come with a specific preposition. This preposition is an inseparable part of the verb's meaning and must be learned together with the verb — as if it were one unit.",
+ "kapitel": [
+  {
+   "id": "grundlagen",
+   "title_fa": "پایه‌ها: حرف اضافه و Kasus",
+   "title_en": "Basics: preposition and case",
+   "icon": "info",
+   "sections": [
+    "what_and_why",
+    "akkusativ_vs_dativ",
+    "preposition_groups",
+    "reflexive_with_prep"
+   ]
+  },
+  {
+   "id": "frage",
+   "title_fa": "سؤال و جواب: worauf، darauf",
+   "title_en": "Questions and answers: worauf, darauf",
+   "icon": "gespraech",
+   "sections": [
+    "question_formation",
+    "da_compounds",
+    "full_sentence_pattern"
+   ]
+  },
+  {
+   "id": "tipps",
+   "title_fa": "اشتباه‌ها و نکته‌ها",
+   "title_en": "Mistakes and tips",
+   "icon": "tipps",
+   "sections": [
+    "common_mistakes",
+    "tips"
+   ]
+  }
+ ],
  "sections": [
   {
    "section_id": "what_and_why",
@@ -311,7 +346,8 @@
      "answer": "Ja, ich träume oft davon.",
      "fa_q": "اغلب از سفر رویا می‌بینی؟",
      "fa_a": "بله، اغلب از آن رویا می‌بینم.",
-     "note_fa": "davon = von + Reisen"
+     "note_fa": "davon = von + Reisen",
+     "note_en": "davon = von + Reisen"
     }
    ],
    "important_note_fa": "نکته مهم: da(r)- فقط برای چیز/ایده — برای شخص نمی‌شود:\n✅ Ich denke daran. (به آن فکر می‌کنم — چیز)\n❌ Ich denke daran → نمی‌توانیم بگوییم اگر منظور یک شخص است\n✅ Ich denke an ihn. (به او فکر می‌کنم — شخص)",
@@ -338,6 +374,20 @@
       "antworten auf = پاسخ دادن به (چیز)",
       "zurückkommen auf = برگشتن به موضوع",
       "verzichten auf = چشم‌پوشی کردن"
+     ],
+     "verbs_en": [
+      "warten auf = to wait for",
+      "achten auf = to pay attention to",
+      "hoffen auf = to hope for",
+      "sich freuen auf = to look forward to (future)",
+      "sich konzentrieren auf = to concentrate on",
+      "sich verlassen auf = to rely on",
+      "sich vorbereiten auf = to prepare for",
+      "aufpassen auf = to look after",
+      "sich einstellen auf = to adjust to",
+      "antworten auf = to reply to (something)",
+      "zurückkommen auf = to come back to (a topic)",
+      "verzichten auf = to do without"
      ]
     },
     {
@@ -355,6 +405,19 @@
       "sich entschuldigen für = عذرخواهی کردن",
       "danken für = تشکر کردن",
       "sorgen für = مراقبت کردن"
+     ],
+     "verbs_en": [
+      "sich interessieren für = to be interested in",
+      "kämpfen für = to fight for",
+      "sich einsetzen für = to stand up for",
+      "sich engagieren für = to be committed to",
+      "ausgeben für = to spend on",
+      "brauchen für = to need for",
+      "demonstrieren für = to demonstrate for",
+      "sich entscheiden für = to decide on",
+      "sich entschuldigen für = to apologise for",
+      "danken für = to thank for",
+      "sorgen für = to take care of"
      ]
     },
     {
@@ -374,6 +437,21 @@
       "sich unterhalten über = صحبت کردن",
       "sich wundern über = تعجب کردن",
       "reden über = حرف زدن"
+     ],
+     "verbs_en": [
+      "sprechen über = to talk about",
+      "diskutieren über = to discuss",
+      "nachdenken über = to think about",
+      "berichten über = to report on",
+      "sich ärgern über = to be annoyed about",
+      "sich beschweren über = to complain about",
+      "sich freuen über = to be pleased about (past)",
+      "sich informieren über = to find out about",
+      "lachen über = to laugh about",
+      "sich streiten über = to argue about",
+      "sich unterhalten über = to chat about",
+      "sich wundern über = to be surprised at",
+      "reden über = to speak about"
      ]
     },
     {
@@ -384,6 +462,12 @@
       "sich erinnern an = به یاد آوردن",
       "glauben an = ایمان داشتن",
       "sich gewöhnen an = عادت کردن"
+     ],
+     "verbs_en": [
+      "denken an = to think of",
+      "sich erinnern an = to remember",
+      "glauben an = to believe in",
+      "sich gewöhnen an = to get used to"
      ]
     },
     {
@@ -393,6 +477,11 @@
       "zweifeln an = شک داشتن",
       "teilnehmen an = شرکت کردن",
       "arbeiten an = کار کردن روی"
+     ],
+     "verbs_en": [
+      "zweifeln an = to doubt",
+      "teilnehmen an = to take part in",
+      "arbeiten an = to work on"
      ]
     },
     {
@@ -405,6 +494,14 @@
       "rechnen mit = انتظار داشتن",
       "sich beschäftigen mit = مشغول بودن",
       "vergleichen mit = مقایسه کردن"
+     ],
+     "verbs_en": [
+      "anfangen mit = to start with",
+      "beginnen mit = to begin with",
+      "aufhören mit = to stop doing",
+      "rechnen mit = to expect",
+      "sich beschäftigen mit = to occupy oneself with",
+      "vergleichen mit = to compare with"
      ]
     },
     {
@@ -416,6 +513,13 @@
       "sich kümmern um = مراقبت کردن",
       "sich streiten um = رقابت کردن",
       "sich handeln um = مربوط بودن به"
+     ],
+     "verbs_en": [
+      "bitten um = to ask for",
+      "sich bewerben um = to apply for",
+      "sich kümmern um = to look after",
+      "sich streiten um = to compete for",
+      "sich handeln um = to be about"
      ]
     },
     {
@@ -427,6 +531,13 @@
       "abhängen von = بستگی داشتن",
       "sich verabschieden von = خداحافظی کردن",
       "profitieren von = سود بردن"
+     ],
+     "verbs_en": [
+      "träumen von = to dream of",
+      "erzählen von = to tell about",
+      "abhängen von = to depend on",
+      "sich verabschieden von = to say goodbye to",
+      "profitieren von = to benefit from"
      ]
     },
     {
@@ -437,6 +548,12 @@
       "suchen nach = دنبال گشتن",
       "sich sehnen nach = دلتنگی کردن",
       "sich erkundigen nach = جویا شدن"
+     ],
+     "verbs_en": [
+      "fragen nach = to ask about",
+      "suchen nach = to look for",
+      "sich sehnen nach = to long for",
+      "sich erkundigen nach = to enquire about"
      ]
     },
     {
@@ -448,6 +565,13 @@
       "gratulieren zu = تبریک گفتن",
       "raten zu = توصیه کردن",
       "beitragen zu = مشارکت کردن"
+     ],
+     "verbs_en": [
+      "gehören zu = to belong to",
+      "passen zu = to go well with",
+      "gratulieren zu = to congratulate on",
+      "raten zu = to advise",
+      "beitragen zu = to contribute to"
      ]
     },
     {
@@ -456,6 +580,10 @@
      "verbs_fa": [
       "helfen bei = کمک کردن",
       "sich bedanken bei = تشکر کردن (از شخص)"
+     ],
+     "verbs_en": [
+      "helfen bei = to help with",
+      "sich bedanken bei = to thank (a person)"
      ]
     },
     {
@@ -465,6 +593,11 @@
       "warnen vor = هشدار دادن",
       "sich fürchten vor = ترسیدن",
       "sich schützen vor = محافظت کردن"
+     ],
+     "verbs_en": [
+      "warnen vor = to warn about",
+      "sich fürchten vor = to be afraid of",
+      "sich schützen vor = to protect oneself from"
      ]
     },
     {
@@ -474,6 +607,11 @@
       "demonstrieren gegen = تظاهرات کردن علیه",
       "impfen gegen = واکسن زدن",
       "kämpfen gegen = مبارزه کردن علیه"
+     ],
+     "verbs_en": [
+      "demonstrieren gegen = to demonstrate against",
+      "impfen gegen = to vaccinate against",
+      "kämpfen gegen = to fight against"
      ]
     },
     {
@@ -481,6 +619,9 @@
      "wo_compound": "woraus?",
      "verbs_fa": [
       "bestehen aus = تشکیل شدن از"
+     ],
+     "verbs_en": [
+      "bestehen aus = to consist of"
      ]
     }
    ]

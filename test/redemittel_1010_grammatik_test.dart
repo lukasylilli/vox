@@ -113,6 +113,7 @@ void main() {
               .overrideWith((ref) async => const []),
           grammarTopicDeckUebungProvider(asset).overrideWith(
               (ref) async => roh['uebungen_thema'] as Map<String, dynamic>),
+          grammarTopicAufbauProvider(asset).overrideWith((ref) async => roh),
           grammarTopicSpezialProvider(asset)
               .overrideWith((ref) async => spezialLektionenLesen(roh)),
         ],
@@ -128,6 +129,19 @@ void main() {
         ),
       ));
       await t.pumpAndSettle();
+      // Kapitel (2026-12-24): die zugeklappten zuerst öffnen.
+      final kapitel = (roh['kapitel'] as List).cast<Map<String, dynamic>>();
+      for (final k in [
+        'spezial',
+        for (final k in kapitel.skip(1)) k['id'] as String,
+      ]) {
+        await t.tap(find
+            .descendant(
+                of: find.byKey(ValueKey('kapitel_$k')),
+                matching: find.byType(ListTile))
+            .first);
+        await t.pumpAndSettle();
+      }
       expect(find.byType(SpezialLektion), findsNWidgets(2));
       for (final s in abschnitte) {
         final titel = find.text(s['title_$sprache'] as String);

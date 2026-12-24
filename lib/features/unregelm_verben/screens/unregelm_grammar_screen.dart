@@ -5,10 +5,11 @@ import '../../../core/constants/vox_colors.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/constants/app_sizes.dart';
+import '../../auswendiglernen/data/auswendig_decks.dart';
+import '../../grammatik/widgets/grammatik_geruest.dart';
 import '../controllers/unregelm_controller.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/deutsch_text.dart';
-import '../../pruefungen/widgets/uebungen_link.dart';
 
 class UnregelmGrammarScreen extends ConsumerWidget {
   const UnregelmGrammarScreen({super.key});
@@ -17,30 +18,24 @@ class UnregelmGrammarScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final grammarAsync = ref.watch(unregelVerbenGrammarProvider);
     return Scaffold(
-      appBar: AppBar(title: const Text('Unregelmäßige Verben — Grammatik'),
-        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
-        actions: const [UebungenLinkKnopf(thema: 'unregelmaessige_verben')],
-      ),
+      appBar: AppBar(
+          title: DeutschText(auswendigDeck('unregelm_verben')!.titleDe,
+              ganzeZeile: false)),
       body: grammarAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error  : (e, _) => Center(child: Text('$e')),
-        data   : (grammar) {
-          final sections =
-              (grammar['sections'] as List<dynamic>).cast<Map<String, dynamic>>();
-          // آموزش ویژه (Lukas 2026-12-09, Deck ⑥ (ه)) — ganz oben.
-          final lektionen = ((grammar['spezial_lektionen'] as List?) ?? const [])
-              .cast<Map<String, dynamic>>();
-          final teile = <Widget>[
-            for (final l in lektionen) _SpezialLektion(l),
-            for (final s in sections) _Section(section: s),
-          ];
-          return ListView.separated(
-            padding         : const EdgeInsets.fromLTRB(16, 16, 16, 48),
-            itemCount       : teile.length,
-            separatorBuilder: (_, _) => const SizedBox(height: 20),
-            itemBuilder     : (ctx, i) => teile[i],
-          );
-        },
+        data   : (grammar) => GrammatikGeruest(
+          zusammenfassung: AppL10n.loc(context, grammar, 'summary'),
+          uebungsThema: 'unregelmaessige_verben',
+          // آموزش ویژه (Lukas 2026-12-09, Deck ⑥ (ه)).
+          spezial: [
+            for (final l in ((grammar['spezial_lektionen'] as List?) ?? const [])
+                .cast<Map<String, dynamic>>())
+              _SpezialLektion(l),
+          ],
+          kapitel: kapitelMitInhalt(context, grammar,
+              inhalt: (s) => _Section(section: s)),
+        ),
       ),
     );
   }
@@ -155,7 +150,6 @@ class _VerbTypes extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(AppL10n.loc(context, s, 'title')),
         ...types.map((t) {
           // Verbtyp-Etikett: neutral + Grammatikon-Form (Lukas 2026-12-16).
           final color = VoxColors.etikett;
@@ -214,7 +208,6 @@ class _PrincipalParts extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(AppL10n.loc(context, s, 'title')),
         _GrammarCard(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -279,7 +272,6 @@ class _AblautPatterns extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(AppL10n.loc(context, s, 'title')),
         if ((s['explanation_fa'] as String?)?.isNotEmpty == true)
           Padding(
             padding: const EdgeInsets.only(bottom: AppSizes.sm),
@@ -381,11 +373,10 @@ class _Partizip2Formation extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(AppL10n.loc(context, s, 'title')),
         ...rules.map((r) {
           final examples =
               (r['examples'] as List<dynamic>).cast<Map<String, dynamic>>();
-          final noteFa = r['note_fa'] as String?;
+          final noteFa = AppL10n.loc(context, r, 'note');
           return Padding(
             padding: const EdgeInsets.only(bottom: 10),
             child: _GrammarCard(
@@ -409,7 +400,7 @@ class _Partizip2Formation extends StatelessWidget {
                             fontWeight: FontWeight.w600,
                             color     : Color(0xFF1565C0))),
                   ),
-                  if (noteFa != null && noteFa.isNotEmpty) ...[
+                  if (noteFa.isNotEmpty) ...[
                     const SizedBox(height: 6),
                     _ExplaFa(noteFa),
                   ],
@@ -458,7 +449,6 @@ class _PraesensVowel extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(AppL10n.loc(context, s, 'title')),
         if ((s['explanation_fa'] as String?)?.isNotEmpty == true)
           Padding(
             padding: const EdgeInsets.only(bottom: AppSizes.sm),
@@ -556,7 +546,6 @@ class _HabenSein extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(AppL10n.loc(context, s, 'title')),
         if ((s['explanation_fa'] as String?)?.isNotEmpty == true)
           Padding(
             padding: const EdgeInsets.only(bottom: AppSizes.sm),
@@ -605,7 +594,10 @@ class _HabenSein extends StatelessWidget {
                   // rules_fa list
                   if (r['rules_fa'] != null) ...[
                     const SizedBox(height: 8),
-                    ...(r['rules_fa'] as List<dynamic>).map((rule) => Padding(
+                    ...((AppL10n.isFa(context)
+                            ? r['rules_fa']
+                            : (r['rules_en'] ?? r['rules_fa']))
+                        as List<dynamic>).map((rule) => Padding(
                           padding: const EdgeInsets.only(bottom: 3),
                           child: Row(
                             crossAxisAlignment: CrossAxisAlignment.start,
@@ -713,7 +705,6 @@ class _ModalVerbs extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(AppL10n.loc(context, s, 'title')),
         if ((s['explanation_fa'] as String?)?.isNotEmpty == true)
           Padding(
             padding: const EdgeInsets.only(bottom: AppSizes.sm),
@@ -768,7 +759,7 @@ class _ModalVerbs extends StatelessWidget {
           child  : Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(pt['title_fa'] as String? ?? 'Präteritum',
+              Text(AppL10n.loc(context, pt, 'title'),
                   style: const TextStyle(fontWeight: FontWeight.w600)),
               const SizedBox(height: 8),
               SingleChildScrollView(
@@ -836,7 +827,6 @@ class _FullyIrregular extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(AppL10n.loc(context, s, 'title')),
         ...verbs.map((v) {
           final cs = Theme.of(context).colorScheme;
           return Padding(
@@ -852,11 +842,13 @@ class _FullyIrregular extends StatelessWidget {
                               fontWeight: FontWeight.w800,
                               fontSize  : 16)),
                       const SizedBox(width: 8),
-                      Text(AppL10n.loc(context, v, 'meaning'),
-                          style: TextStyle(
-                              color   : cs.onSurfaceVariant,
-                              fontSize: 13)),
-                      const Spacer(),
+                      Expanded(
+                        child: Text(AppL10n.loc(context, v, 'meaning'),
+                            style: TextStyle(
+                                color   : cs.onSurfaceVariant,
+                                fontSize: 13)),
+                      ),
+                      const SizedBox(width: 8),
                       Container(
                         padding: const EdgeInsets.symmetric(
                             horizontal: 6, vertical: 2),
@@ -952,11 +944,10 @@ class _CompoundVerbs extends StatelessWidget {
   Widget build(BuildContext context) {
     final families = (s['base_verb_families'] as List<dynamic>)
         .cast<Map<String, dynamic>>();
-    final noteFa = s['important_note_fa'] as String?;
+    final noteFa = AppL10n.loc(context, s, 'important_note');
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(AppL10n.loc(context, s, 'title')),
         if ((s['explanation_fa'] as String?)?.isNotEmpty == true)
           Padding(
             padding: const EdgeInsets.only(bottom: AppSizes.sm),
@@ -990,7 +981,7 @@ class _CompoundVerbs extends StatelessWidget {
             ),
           );
         }),
-        if (noteFa != null && noteFa.isNotEmpty)
+        if (noteFa.isNotEmpty)
           _GrammarCard(
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -1022,7 +1013,6 @@ class _CommonMistakes extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(AppL10n.loc(context, s, 'title')),
         ...mistakes.map((m) {
           final examples =
               (m['examples'] as List<dynamic>).cast<Map<String, dynamic>>();
@@ -1105,7 +1095,6 @@ class _Tips extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(AppL10n.loc(context, s, 'title')),
         ...tips.asMap().entries.map((entry) {
           final i   = entry.key;
           final tip = entry.value;

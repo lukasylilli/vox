@@ -6,10 +6,11 @@ import '../../../core/constants/vox_colors.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/constants/app_sizes.dart';
+import '../../auswendiglernen/data/auswendig_decks.dart';
+import '../../grammatik/widgets/grammatik_geruest.dart';
 import '../controllers/verb_praep_controller.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/deutsch_text.dart';
-import '../../pruefungen/widgets/uebungen_link.dart';
 
 class VerbPraepGrammarScreen extends ConsumerWidget {
   const VerbPraepGrammarScreen({super.key});
@@ -19,44 +20,18 @@ class VerbPraepGrammarScreen extends ConsumerWidget {
     final grammarAsync = ref.watch(verbPraepGrammarProvider);
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Verben mit Präpositionen — Grammatik'),
-        // Übungen = Prüfungen::Übungen mit Thema (Lukas 2026-12-17).
-        actions: const [UebungenLinkKnopf(thema: 'verben_mit_praepositionen')],
-      ),
+      appBar: AppBar(
+          title: DeutschText(auswendigDeck('verb_praep')!.titleDe,
+              ganzeZeile: false)),
       body  : grammarAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error  : (e, _) => Center(child: Text('$e')),
-        data   : (data) {
-          final sections = (data['sections'] as List).cast<Map<String, dynamic>>();
-          return ListView(
-            padding: const EdgeInsets.fromLTRB(
-                AppSizes.md, AppSizes.sm, AppSizes.md, AppSizes.xl),
-            children: [
-              _OverviewCard(data),
-              const SizedBox(height: AppSizes.md),
-              ...sections.map((s) => _sectionCard(context, s)),
-            ],
-          );
-        },
-      ),
-    );
-  }
-
-  Widget _sectionCard(BuildContext context, Map<String, dynamic> s) {
-    final id = s['section_id'] as String;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: AppSizes.md),
-      child: Card(
-        child: Padding(
-          padding: const EdgeInsets.all(AppSizes.md),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              _SectionTitle(AppL10n.loc(context, s, 'title')),
-              const SizedBox(height: AppSizes.sm),
-              _buildSection(context, id, s),
-            ],
-          ),
+        data   : (data) => GrammatikGeruest(
+          zusammenfassung: AppL10n.loc(context, data, 'summary'),
+          uebungsThema: 'verben_mit_praepositionen',
+          kapitel: kapitelMitInhalt(context, data,
+              inhalt: (s) =>
+                  _buildSection(context, s['section_id'] as String, s)),
         ),
       ),
     );
@@ -84,50 +59,12 @@ class VerbPraepGrammarScreen extends ConsumerWidget {
       case 'tips':
         return _Tips(s);
       default:
-        final expl = s['explanation_fa'] as String?;
-        if (expl != null && expl.isNotEmpty) {
+        final expl = AppL10n.loc(context, s, 'explanation');
+        if (expl.isNotEmpty) {
           return _ExplText(expl);
         }
         return const SizedBox.shrink();
     }
-  }
-}
-
-// ─── Overview card ────────────────────────────────────────────────────────────
-
-class _OverviewCard extends StatelessWidget {
-  const _OverviewCard(this.data);
-  final Map<String, dynamic> data;
-
-  @override
-  Widget build(BuildContext context) {
-    final summary = AppL10n.loc(context, data, 'summary');
-    return Card(
-      color: const Color(0xFF6A1B9A).withValues(alpha: 0.08),
-      child: Padding(
-        padding: const EdgeInsets.all(AppSizes.md),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              data['title_fa'] as String? ?? AppL10n.t(context, 'verb_praep_title'),
-              style: Theme.of(context)
-                  .textTheme
-                  .titleLarge
-                  ?.copyWith(fontWeight: FontWeight.w800),
-            ),
-            if (summary.isNotEmpty) ...[
-              const SizedBox(height: 8),
-              Text(summary,
-                  style: Theme.of(context)
-                      .textTheme
-                      .bodyMedium
-                      ?.copyWith(height: 1.6)),
-            ],
-          ],
-        ),
-      ),
-    );
   }
 }
 
@@ -487,7 +424,10 @@ class _PrepGroupCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final prep      = g['prep']       as String? ?? '';
     final woComp    = g['wo_compound'] as String? ?? '';
-    final verbsFa   = (g['verbs_fa']  as List? ?? []).cast<String>();
+    final verbsFa   = ((AppL10n.isFa(context)
+            ? g['verbs_fa']
+            : (g['verbs_en'] ?? g['verbs_fa'])) as List? ?? [])
+        .cast<String>();
 
     return Container(
       margin : const EdgeInsets.only(bottom: 10),
@@ -501,11 +441,13 @@ class _PrepGroupCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
+          Wrap(
+            spacing: 8,
+            runSpacing: 4,
+            crossAxisAlignment: WrapCrossAlignment.center,
             children: [
               _PrepChip(prep, const Color(0xFF6A1B9A)),
               if (woComp.isNotEmpty) ...[
-                const SizedBox(width: 8),
                 Text('→ $woComp?',
                     style: const TextStyle(
                         fontSize: 12,
@@ -550,7 +492,7 @@ class _ReflexiveWithPrep extends StatelessWidget {
           final q     = e['de_question']  as String? ?? '';
           final ans   = e['de_answer']    as String? ?? '';
           final da    = e['de_da']        as String? ?? '';
-          final fa    = e['fa']           as String? ?? '';
+          final fa    = bedeutungAus(context, e);
           return Container(
             margin : const EdgeInsets.only(bottom: 8),
             padding: const EdgeInsets.all(10),
@@ -639,7 +581,7 @@ class _MistakeBlock extends StatelessWidget {
           ...examples.map((e) {
             final wrong   = e['wrong']   as String? ?? '';
             final correct = e['correct'] as String? ?? '';
-            final fa      = e['fa']      as String? ?? '';
+            final fa      = bedeutungAus(context, e);
             final note    = e['note']    as String? ?? '';
             final expl    = AppL10n.loc(context, e, 'explanation');
             // simple example with de/fa keys
@@ -773,7 +715,7 @@ class _FullExCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final verb = fe['verb'] as String? ?? '';
-    final fa   = fe['fa']   as String? ?? '';
+    final fa   = bedeutungAus(context, fe);
     final steps = <String>[
       fe['step1'] as String? ?? '',
       fe['step2'] as String? ?? '',
@@ -822,7 +764,7 @@ class _Tips extends StatelessWidget {
     final tips = (s['tips'] as List? ?? []).cast<Map<String, dynamic>>();
     return Column(
       children: tips.map((t) {
-        final fa = t['fa'] as String? ?? '';
+        final fa = bedeutungAus(context, t);
         return Padding(
           padding: const EdgeInsets.only(bottom: 8),
           child: Row(
@@ -840,22 +782,6 @@ class _Tips extends StatelessWidget {
       }).toList(),
     );
   }
-}
-
-// ─── Shared sub-widgets ───────────────────────────────────────────────────────
-
-class _SectionTitle extends StatelessWidget {
-  const _SectionTitle(this.text);
-  final String text;
-
-  @override
-  Widget build(BuildContext context) => Text(
-        text,
-        style: Theme.of(context).textTheme.titleSmall?.copyWith(
-              fontWeight: FontWeight.w800,
-              color     : const Color(0xFF6A1B9A),
-            ),
-      );
 }
 
 class _ExplText extends StatelessWidget {

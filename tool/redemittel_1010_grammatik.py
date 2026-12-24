@@ -34,6 +34,33 @@ ZIEL = WURZEL / 'assets/data/redemittel_1010_grammar.json'
 FA = str.maketrans('0123456789', '۰۱۲۳۴۵۶۷۸۹')
 
 
+# Kapitel (Ordner) der Seite: id, fa, en, Symbol, erster und letzter
+# Abschnitt (Lukas 2026-12-24).
+KAPITEL = [
+    ('muster', 'الگوهای جمله و لحن',
+     'Sentence patterns and tone', 'muster',
+     'so_lernst_du', 'register'),
+    ('meinung', 'نظر، دلیل و بحث',
+     'Opinions, reasons and discussion', 'meinung',
+     'meinung', 'diskussion_muster'),
+    ('gespraech', 'گفت\u200cوگو: پیشنهاد، خواهش و واکنش',
+     'Conversation: suggestions, requests and reactions', 'gespraech',
+     'vorschlaege', 'beschwerde_muendlich'),
+    ('schreiben', 'نوشتن و توصیف کردن',
+     'Writing and describing', 'schreiben',
+     'beschwerdebrief', 'bild'),
+    ('vortrag', 'ارائه دادن',
+     'Giving a talk', 'vortrag',
+     'vortrag_einleiten', 'historisches'),
+    ('situationen', 'سفر، داستان و تلفن',
+     'Travel, stories and the phone', 'telefon',
+     'event_reise', 'telefon'),
+    ('grammatik', 'گرامر و برنامه',
+     'Grammar and study plan', 'grammatik',
+     'grammatik_kasus', 'lernplan'),
+]
+
+
 def fehler(text):
     sys.exit(f'FEHLER: {text}')
 
@@ -50,6 +77,17 @@ def bloecke(text):
             aus[-1][2].append(zeile)
         elif zeile.strip():
             fehler(f'Text vor dem ersten Abschnitt: {zeile}')
+    return aus
+
+
+
+def kapitel_bilden(sektionen):
+    ids = [s['section_id'] for s in sektionen]
+    aus = [dict(id=i, title_fa=fa, title_en=en, icon=symbol,
+                sections=ids[ids.index(von):ids.index(bis) + 1])
+           for i, fa, en, symbol, von, bis in KAPITEL]
+    if [s for k in aus for s in k['sections']] != ids:
+        fehler('KAPITEL deckt nicht jeden Abschnitt genau einmal ab')
     return aus
 
 
@@ -155,6 +193,7 @@ def bauen():
                    'patterns, tone, every topic with its grammar, sample texts '
                    'and conversations, common mistakes and a study plan.',
         spezial_lektionen=spezial,
+        kapitel=kapitel_bilden(sektionen),
         sections=sektionen,
         uebungen_thema=dict(thema='redemittel_1010',
                             titel_fa='تمرین‌های Redemittel 1010',

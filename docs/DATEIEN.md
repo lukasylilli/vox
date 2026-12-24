@@ -927,6 +927,9 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 #### lib/features/leitner/data/uebungen_umzug.dart [x] ✅ (2026-12-22)
 انتقال تنظیم پوشه‌های قدیمی «Übungen» به ترتیب تازه (سطح › دک › درس)؛ پیشرفت را نمی‌خواند و عوض نمی‌کند (فقط می‌بیند کدام کارت شروع شده).
 
+#### lib/features/grammatik/widgets/grammatik_geruest.dart [x] ✅ (2026-12-24)
+اسکلت مشترک همه‌ی صفحه‌های موضوع گرامر (طرح تأییدشده‌ی Lukas): خلاصه، کارت تمرین (از داخل دک نه)، «آموزش ویژه»، فصل‌ها (`kapitel` در JSON: id، title_fa/en، icon، sections؛ بدون آن بر اساس سطح). استفاده: `grammar_topic_screen.dart` و ۷ صفحه‌ی `*_grammar_screen.dart` که فقط محتوایشان را می‌دهند. نگهبان: test/grammatik_kapitel_test.dart.
+
 #### assets/data/redemittel_goethe_b2_grammar.json [x] ✅ (2026-12-24, deck Goethe B2)
 جزوه‌ی Lukas، کامل: ۳۸ بخش + ۲ آموزش ویژه؛ ساختار و فیلدها مثل B2/C1 (پایین). صفحه: GrammarTopicScreen('redemittel_goethe_b2'). متن اصلی: docs/quellen/GOETHE_B2_SKRIPT.md. نگهبان: test/goethe_b2_grammatik_test.dart.
 

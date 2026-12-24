@@ -130,3 +130,4 @@
 - `temp/goethe-b2` (2026-12-24 gemergt: Deck Goethe B2 Redemittel komplett)
 - `temp/pruefung-deckname` (2026-12-24 gemergt: Decknamen in Prüfungen)
 - `temp/deck-pruefung-niveau` (2026-12-24 gemergt: Prüfung der Decks nach Niveau)
+- `temp/deck-grammatik-kapitel` (2026-12-24 gemergt: Grammatik der Decks in Kapiteln)
