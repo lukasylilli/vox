@@ -1,0 +1,244 @@
+{
+ "_hinweis": "Tabellen für tool/redemittel_1010_bauen.py --fuer goethe_b2 — Felder wie in tool/daten/redemittel_1010/tabellen.json; links und ipa von dort gelten weiter, hier stehen nur Ergänzungen und Abweichungen.",
+ "links": {
+  "mögen": "verb_moegen_2",
+  "das Thema": "nomen_thema",
+  "der Vortrag": "nomen_vortrag",
+  "die Präsentation": "nomen_praesentation",
+  "der Grund": "nomen_grund",
+  "der Schluss": "nomen_schluss",
+  "eingehen": "verb_eingehen",
+  "wählen": "verb_waehlen",
+  "erzählen": "verb_erzaehlen",
+  "berichten": "verb_berichten",
+  "erste": "numerale_erste",
+  "zweite": "numerale_zweite",
+  "dritte": "numerale_dritte",
+  "der Weg": "nomen_weg",
+  "der Ausblick": "nomen_ausblick_2",
+  "die Zukunft": "nomen_zukunft",
+  "schließen": "verb_schliessen_7",
+  "das Detail": "nomen_detail",
+  "werden": "verb_werden_7",
+  "zuhören": "verb_zuhoeren",
+  "das Ende": "nomen_ende",
+  "der Dank": "nomen_dank",
+  "die Aufmerksamkeit": "nomen_aufmerksamkeit",
+  "selbstverständlich": "adjektiv_selbstverstaendlich",
+  "die Alternative": "nomen_alternative",
+  "weitere": "adjektiv_weitere",
+  "verschieden": "adjektiv_verschieden",
+  "ausführlich": "adjektiv_ausfuehrlich",
+  "glauben": "verb_glauben",
+  "denken": "verb_denken_4",
+  "meinen": "verb_meinen",
+  "betonen": "verb_betonen",
+  "über": "praeposition_ueber_3",
+  "von": "praeposition_von_4",
+  "etwas": "pronomen_etwas_2",
+  "sprechen": "verb_sprechen_6",
+  "können": "verb_koennen",
+  "nicht": "adverb_nicht",
+  "bitte": "partikel_bitte",
+  "sehr": "adverb_sehr",
+  "nun": "adverb_nun",
+  "sagen": "verb_sagen",
+  "erwähnen": "verb_erwaehnen",
+  "gut": "adjektiv_gut",
+  "wichtig": "adjektiv_wichtig",
+  "das Beispiel": "nomen_beispiel",
+  "positiv": "adjektiv_positiv",
+  "negativ": "adjektiv_negativ",
+  "der Vorteil": "nomen_vorteil",
+  "der Nachteil": "nomen_nachteil",
+  "etwa": "adverb_etwa_2",
+  "darüber": "adverb_darueber_2",
+  "hiermit": "adverb_hiermit_3",
+  "einschätzen": "verb_einschaetzen",
+  "jeder": "pronomen_jeder",
+  "dieser": "pronomen_dieser"
+ },
+ "links_zeile": [
+  [
+   4,
+   "warum",
+   "adverb_warum_2"
+  ],
+  [
+   24,
+   "dafür",
+   "adverb_dafuer_2"
+  ],
+  [
+   35,
+   "haben",
+   "verb_haben_11"
+  ],
+  [
+   33,
+   "zu",
+   null
+  ],
+  [
+   34,
+   "zu",
+   null
+  ],
+  [
+   10,
+   "zu",
+   null
+  ],
+  [
+   13,
+   "zu",
+   null
+  ],
+  [
+   37,
+   "zu",
+   null
+  ],
+  [
+   38,
+   "mit",
+   null
+  ],
+  [
+   35,
+   "wie",
+   null
+  ],
+  [
+   13,
+   "noch",
+   "adverb_noch_2"
+  ],
+  [
+   37,
+   "noch",
+   "adverb_noch"
+  ],
+  [
+   37,
+   "einmal",
+   "adverb_einmal"
+  ],
+  [
+   58,
+   "noch",
+   "adverb_noch"
+  ],
+  [
+   58,
+   "einmal",
+   "adverb_einmal"
+  ]
+ ],
+ "ipa": {
+  "alternativen": "altɛʁnaˈtiːvn̩",
+  "ausführlicher": "ˈaʊ̯sfyːɐ̯lɪçɐ",
+  "erstes": "ˈeːɐ̯stəs",
+  "etwa": "ˈɛtva",
+  "fürs": "fyːɐ̯s",
+  "gehe": "ˈɡeːə",
+  "genauer": "ɡəˈnaʊ̯ɐ",
+  "gewählt": "ɡəˈvɛːlt",
+  "hiermit": "ˈhiːɐ̯mɪt",
+  "jedem": "ˈjeːdəm",
+  "möglichkeiten": "ˈmøːklɪçkaɪ̯tn̩",
+  "nenne": "ˈnɛnə",
+  "verschiedene": "fɛɐ̯ˈʃiːdənə",
+  "vortrags": "ˈfoːɐ̯tʁaːks",
+  "wichtigste": "ˈvɪçtɪçstə"
+ },
+ "sprich": {
+  "9": "Als Nächstes stelle ich dar",
+  "14": "Es gibt verschiedene Möglichkeiten",
+  "15": "Ich nenne Möglichkeiten",
+  "7": "Ich möchte Ihnen von erzählen",
+  "24": "Ein gutes Beispiel dafür ist",
+  "30": "Ich schätze diese Möglichkeit eher positiv ein",
+  "31": "In diesem Fall überwiegen die Vorteile",
+  "32": "Ich glaube ich würde das jedem empfehlen",
+  "35": "Wie ich schon gesagt habe",
+  "37": "Zum Schluss möchte ich betonen dass",
+  "38": "Ich möchte mit einem Ausblick für die Zukunft schließen",
+  "58": "Entschuldigung kannst du das bitte noch einmal wiederholen",
+  "59": "Du hast gesagt dass Wie denkst du über",
+  "60": "Was denkst du über Was meinst du zu",
+  "61": "Könntest du das etwas genauer erklären"
+ },
+ "gemeinsam": {
+  "2": "ausdruck_thema_meines_referats_vortrags_lautet_ist",
+  "5": "ausdruck_in_meinem_vortrag_referat_geht_es_um",
+  "6": "ausdruck_ich_stelle_heute_vor",
+  "16": "ausdruck_ein_grosser_wichtiger_entscheidender_vorteil_nachteil_ist_dass",
+  "17": "ausdruck_dafuer_dagegen_spricht_dass",
+  "18": "ausdruck_ein_weiteres_argument_fuer_gegen_ist",
+  "19": "ausdruck_hat_positive_negative_seiten",
+  "20": "ausdruck_als_positiv_negativ_betrachte_ich_die_tatsache_dass",
+  "21": "ausdruck_ein_weiterer_grund_dafuer_dagegen_ist",
+  "22": "ausdruck_liegt_daran_dass",
+  "36": "ausdruck_abschliessend_moechte_ich_sagen_feststellen_dass",
+  "40": "ausdruck_ich_wuerde_vorschlagen_dass",
+  "41": "ausdruck_was_haeltst_du_halten_sie_von_von_folgendem_vorschlag_davon_wenn",
+  "43": "ausdruck_ja_das_sehe_ich_auch_so",
+  "44": "ausdruck_kann_ich_nur_bestaetigen",
+  "45": "ausdruck_da_hast_du_haben_sie_voellig_recht",
+  "46": "ausdruck_ich_stimme_dir_ihnen_zu",
+  "47": "ausdruck_stimmt_meiner_meinung_nach_nicht",
+  "48": "ausdruck_kann_ich_mir_ueberhaupt_nicht_vorstellen_weil",
+  "49": "ausdruck_halte_ich_fuer_uebertrieben_problematisch",
+  "50": "ausdruck_ist_sicher_richtig_allerdings",
+  "51": "ausdruck_es_stimmt_zwar_dass_aber",
+  "52": "ausdruck_wir_koennten_uns_vielleicht_auf_folgendes_einigen",
+  "53": "ausdruck_schoen_dann_koennen_wir_also_festhalten_dass",
+  "54": "ausdruck_waeren_sie_waerst_du_damit_einverstanden_wenn",
+  "55": "ausdruck_gut_dann_machen_wir_es_so",
+  "56": "ausdruck_ich_bin_mir_nicht_ganz_sicher_ob_ich_sie_richtig_verstanden_habe"
+ },
+ "anmerkung": {
+  "48": "Auch mit denn: Das kann ich mir überhaupt nicht vorstellen, denn … (danach Hauptsatz).",
+  "53": "Auch: Dann könnten wir also festhalten, dass …",
+  "56": "Auch: Ich bin nicht sicher, ob ich dich/Sie richtig verstanden habe.",
+  "49": "Auch: Das halte ich für problematisch."
+ },
+ "en": {
+  "4": "The reason why I have chosen the topic is that ...",
+  "8": "First I will address ...",
+  "9": "Next/Secondly/Thirdly I will present ...",
+  "33": "This brings me to the end of my presentation. Thank you very much for your attention.",
+  "34": "This brings my presentation to an end. Thank you for listening.",
+  "31": "In this case the advantages/disadvantages predominate.",
+  "59": "You said/mentioned that ... What do you think about ...?",
+  "25": "There are many examples of ... For instance ..."
+ },
+ "zusammen": {},
+ "satz_falsch": [],
+ "deck_neu": {
+  "33": {
+   "example_de": "Hiermit bin ich am Ende meines Vortrags. Vielen Dank für Ihre Aufmerksamkeit.",
+   "example_fa": "با این به پایان ارائه‌ام رسیدم. از توجه شما بسیار سپاسگزارم.",
+   "example_en": "This brings me to the end of my presentation. Thank you very much for your attention."
+  },
+  "48": {
+   "structure_after": "denn + Hauptsatz (Verb an Position 2)"
+  },
+  "49": {
+   "structure_after": "nichts — der Satz ist vollständig"
+  },
+  "59": {
+   "example_de": "Du hast erwähnt, dass die Kosten steigen. Wie denkst du über eine Preiserhöhung?",
+   "example_fa": "اشاره کردی که هزینه‌ها بالا می‌روند. نظرت درباره‌ی افزایش قیمت چیست؟"
+  },
+  "60": {
+   "example_de": "Was denkst du über diesen Vorschlag?",
+   "example_fa": "درباره‌ی این پیشنهاد چه فکر می‌کنی؟"
+  },
+  "58": {
+   "example_fa": "ببخشید، می‌توانید لطفاً آن را یک بار دیگر تکرار کنید؟ صدایتان را خوب نشنیدم.",
+   "example_en": "Sorry, could you please repeat that once more? I didn't hear it properly."
+  }
+ }
+}

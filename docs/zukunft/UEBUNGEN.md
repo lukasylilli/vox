@@ -257,7 +257,7 @@
 | Trennbare und untrennbare Verben | ❌ | کتاب تازه |
 | Reflexivverben | ❌ | کتاب تازه |
 | Modalverben | ✅ 2026-12-13 (کتاب `modalverben`، ۷ کارت؛ möchten = `verb_moegen_2`، Lukas 2026-12-13) | کتاب تازه |
-| Goethe B2 Redemittel | ❌ | کتاب تازه (کارت `ausdruck`) |
+| Goethe B2 Redemittel | ✅ 2026-12-24 («۴خ») | کتاب تازه (کارت `ausdruck`) |
 | ÖSD B2 Redemittel | ❌ | کتاب تازه (کارت `ausdruck`) |
 | ÖSD C1 Redemittel | ❌ | کتاب تازه (کارت `ausdruck`) |
 | 1010 Redemittel | ❌ | کتاب تازه (کارت `ausdruck`) |
@@ -1192,6 +1192,21 @@
   - **دور ۲ و ۳ ✅ (ردیف ۱۶۵–۴۳۹):** جمله‌های مثال بعد از «wäre/würde … wenn» به Konjunktiv II (۱۸۲، ۱۹۰، ۱۹۲، ۲۶۵، ۲۸۷، ۳۲۱، ۳۳۴)؛ عبارت‌های ناقص یا چسبیده (۲۵۵ «Lust daran»، ۲۸۲، ۲۸۵ Anerkennung، ۲۹۹ Meckern، ۳۴۸، ۳۸۳، ۴۲۱، ۴۲۲)؛ «شما» به‌جای «تو» و ترجمه‌های نادقیق؛ ساختار بعد از عبارت.
   - **دور ۴ و ۵ ✅ (ردیف ۴۴۰–۶۶۰):** ترجمه‌های کاملاً غلط (۵۱۹ «تفاوت» ⇒ شباهت، ۵۲۶ مال ردیف دیگر، ۵۲۷)، عبارت‌های چسبیده یا ناقص (۴۹۳، ۵۳۸، ۵۴۴، ۵۹۱ …)، گیومه‌ی آلمانی „…“ (۵۵۲، ۵۷۸، ۵۸۰، ۵۸۳)، ۴۶۹ نقطه‌گذاری.
   - **دور ۶ تا ۸ ✅ (ردیف ۶۶۱–۹۰۸):** «lhnen/lhr» ⇒ Ihnen/Ihr (۷۲۱، ۷۴۰، ۸۹۹)، گیومه‌ی آلمانی (۶۸۷)، «شما» به‌جای «تو» و ترجمه‌های بریده یا نادقیق (۸۵۲، ۸۵۳، ۸۵۶، ۸۹۸، ۹۰۲ …)، ساختار بعد از عبارت.
+
+### ۴خ — دک Goethe B2 Redemittel (Lukas، 2026-12-24) — ✅ کارت‌ها، تمرین‌ها، کارت کلمه‌ها و گرامر (دک کامل)
+
+**پیام Lukas (عیناً، همراه جزوه‌ی PDF):** «اینم جزوه این مبحث — تا الان سه تا دک ردمیتل مختلف ساختی — دقیقا مرحله به مرحله ببین با اون دک ها چیکار کردی و چجوری پیش رفتی، اینجا هم همون کار رو کن»
+
+- **✅ (الف) کارت‌ها:** ۶۱ ردیف ⇒ **۳۴ کارت تازه‌ی `ausdruck_*`** + **۲۷ کارت مشترک** با ÖSD B2، ÖSD C1 و 1010 (یک کارت، چند جا؛ جمله‌ی این دک در `weitere_beispiele`) + **۲۲ کارت جمله** `zusammenfassung_*_goethe_b2_1`. کتاب `redemittel_goethe_b2` = ۱۰۲ کارت ⇒ فهرست = Wortschatz با فیلتر، لایتنر، آزمون درس‌ها. صفحه‌های قدیمی `redemittel_exam_list_screen.dart` و `redemittel_1010_detail_screen.dart` حذف شدند (دیگر هیچ دکی لازمشان نداشت).
+- **✅ (ب) تمرین‌ها:** همان نوزده نوع، **۱٬۱۳۸ تمرین** (با کارت‌های مشترک): `rm_bedeutung` 102 · `rm_luecke` 102 · `rm_anfang` 102 · `rm_ende` 102 · `rm_buchstaben` 94 · `rm_fehler` 82 · `rm_bau` 79 · `rm_umgekehrt` 61 · `rm_funktion` 61 · `rm_situation` 61 · `rm_schreiben` 57 · `rm_artikel` 54 · `rm_weiter` 49 · `rm_verb` 47 · `rm_praep` 36 · `rm_struktur` 23 · `rm_ordnen` 18 · `rm_mitte` 6 · `rm_umform` 2. داده: `assets/data/redemittel_goethe_b2_uebungen.json` (۵۶ کارت خود دک؛ تمرین کارت‌های مشترک از دک خودشان می‌آید).
+- **اصلاح متن دک** (۱۱۴ فیلد در ۵۲ ردیف، متن قبلی در `alter_text`)، مثلاً: «gehe ich ein auf …» ⇒ «gehe ich auf … ein» · «Hiermit ist das Ende meines Vortrags» ⇒ «Hiermit bin ich am Ende …» · «Wie denkst Du zu» ⇒ «Wie denkst du über».
+- **✅ (ج) کارت کلمه‌ها:** ۶ کلمه‌ی بی‌کارت ⇒ **۱۸ کارت**: etwa (Adverb ۱–۲، Partikel ۱–۲) · darüber (۱–۴) · hiermit (۱–۳) · einschätzen (۱–۲) · jeder (۱–۳) · dieser (۱–۲). لینک به معنی درست (مثلاً «So etwa …» ⇒ `adverb_etwa_2`، «Darüber möchte ich …» ⇒ `adverb_darueber_2`، «Hiermit …» ⇒ `adverb_hiermit_3`)؛ لینک قدیمی `konjunktion_als_6` هم درست شد. معنی‌ها با Duden؛ **از Duden کامل دیده نشد:** تقسیم Partikel «etwa» و شماره‌ی ۲ «jeder» و ترتیب شماره‌های ۳ و ۴ «darüber».
+- **✅ (د) گرامر (از جزوه‌ی PDF Lukas، ۱۰ صفحه):** ۱۶۱ ردیف استخراج، مرتب، اصلاح و کامل شد؛ هیچ خطی حذف نشد.
+  - `assets/data/redemittel_goethe_b2_grammar.json`: ۳۸ بخش (ساختار آزمون · چک‌لیست · ارائه · بحث · Forumsbeitrag · پیام رسمی · Konjunktiv II، Kasus، dass/zu · برنامه · درباره‌ی جزوه) + ۴ نمونه‌ی کامل (+ سؤال و جواب بعد از ارائه) + دو آموزش ویژه با آزمون (جای فعل · فعل‌های جداشدنی). ۱۳۹ ردمیتل از جزوه (`skript`)، ۶۰ مثال تازه (`ergaenzt`).
+  - **اصلاح‌شده (شکل قبلی در `original`):** «gehe ich ein auf» ⇒ «gehe ich auf … ein» · «Hiermit ist das Ende …» ⇒ «Hiermit bin ich am Ende …» · «Was hältst davon» ⇒ «Was hältst **du** davon» · تیتر چسبیده‌ی «Zustimmung ausdrücken» از «Wir könnten …» جدا شد · «Wie denkst Du / zu» ⇒ «über» · «kann deutlicher durch» ⇒ «kann durch … deutlicher» · «Vorteilhaft … ist / wirkt sich aus» دو جمله شد · Du ⇒ du · تیتر «Nachteile» ⇒ مزیت و عیب · ترجمه‌های نادقیق فارسی (مثلاً Demgegenüber «به عوض» ⇒ «در مقابل»).
+  - منبع اطلاعات آزمون: goethe.de (Durchführungsbestimmungen، Modellsatz Erwachsene، صفحه‌ی Module)، دیده‌شده 2026-12-24. اگر Goethe آزمون را عوض کرد، بخش‌های `*_ueberblick` تازه شوند.
+- **ابزار:** سه ابزار 1010 (`redemittel_1010_bauen.py`، `_saetze.py`، `_uebungen.py`) با `--fuer goethe_b2` (تنظیم دک‌ها: `tool/redemittel_deck.py`)؛ منبع کارت‌ها: `tool/daten/redemittel_goethe_b2/`. JSON گرامر مثل B2/C1 مستقیم اصلاح می‌شود.
+- نگهبان: `test/redemittel_goethe_b2_karten_test.dart`، `test/goethe_b2_grammatik_test.dart`، `test/redemittel_fragen_test.dart`.
 
 ### 📌 سه خواسته‌ی Lukas برای بعد (2026-12-20) — ⛔ فقط ثبت، ساخت بعد از اتمام تمرین‌های دک‌های Auswendiglernen
 

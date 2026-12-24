@@ -192,6 +192,7 @@ class AppRoutes {
 
   // Redemittel — Prüfungsdecks (Goethe / ÖSD)
   static const redemittelGoetheB2     = '/redemittel-goethe-b2';
+  static const redemittelGoetheB2Grammar = '/redemittel-goethe-b2/grammar';
   static const redemittelGoetheB2Quiz = '/redemittel-goethe-b2/quiz';
 
   static String redemittelGoetheB2Detail(int id) => '/redemittel-goethe-b2/$id';

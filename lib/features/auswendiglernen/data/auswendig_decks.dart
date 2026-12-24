@@ -275,7 +275,9 @@ const pruefungsDecks = [
     icon        : Icons.school_rounded,
     color       : Color(0xFF283593),
     liste       : AppRoutes.redemittelGoetheB2,
+    grammatik   : AppRoutes.redemittelGoetheB2Grammar,
     thema       : 'redemittel_goethe_b2',
+    lektionen   : true,
   ),
   AuswendigDeck(
     id          : 'oesd_b2',

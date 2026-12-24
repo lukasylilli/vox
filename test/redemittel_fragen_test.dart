@@ -1,4 +1,4 @@
-// Redemittel ÖSD B2, C1 und 1010 (Lukas 2026-12-22 «۴ش», 2026-12-23 «۴ت», «۴ث») — Karten, Satzkarten
+// Redemittel ÖSD B2, C1, 1010 und Goethe B2 (Lukas 2026-12-22 «۴ش», 2026-12-23 «۴ت», «۴ث», 2026-12-24 «۴خ») — Karten, Satzkarten
 // und die neunzehn Übungen von redemittel_fragen.dart, geprüft an den echten
 // Dateien. Lukas' drei Ziele je Redemittel: verstehen, auswendig können,
 // Sätze bauen; fester Teil ohne, variabler Teil immer mit Übersetzung.
@@ -30,8 +30,11 @@ void main() {
       jsonDecode(File(d).readAsStringSync()),
   ]);
   final buch1010 = buecher['redemittel_1010']!;
+  final buchGoethe = buecher['redemittel_goethe_b2']!;
   // Alle Decks zusammen: gemeinsame Redemittel stehen in mehreren Büchern.
-  final alle = {...buch.karten, ...buchC1.karten, ...buch1010.karten};
+  final alle = {
+    ...buch.karten, ...buchC1.karten, ...buch1010.karten, ...buchGoethe.karten,
+  };
   final karten = {for (final id in alle) id: _karte(id)};
   final byId = <String, Map<String, dynamic>>{
     for (final MapEntry(key: id, value: k) in karten.entries)
@@ -244,6 +247,21 @@ void main() {
       if (w != null) {
         expect({w['richtig'], ...w['falsch'] as List}.length, 4, reason: id);
       }
+    }
+  });
+
+  test('Goethe B2: jede Karte des Buchs hat Übungen, drei fremde Ablenker', () {
+    for (final id in buchGoethe.karten) {
+      final arten = [
+        for (final u in uebungenRm) if (rmUebungPasst(u, byId[id]!, byId)) u,
+      ];
+      expect(arten, contains(uebungRmBedeutung), reason: id);
+      expect(arten.length, greaterThanOrEqualTo(
+          id.startsWith('ausdruck_') ? 6 : 1), reason: id);
+      final z = rm[id]!;
+      if (z['nr'] != 0) continue;
+      final f = [for (final x in z['funktion'] as List) (x as Map)['fa']];
+      expect(f.toSet().length, 4, reason: id);
     }
   });
 

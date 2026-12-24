@@ -120,6 +120,11 @@ const grammarTopics = <String, GrammarTopicMeta>{
     titleFa  : 'oesd_c1_grammar_title',
     assetPath: 'assets/data/redemittel_oesd_c1_grammar.json',
   ),
+  'redemittel_goethe_b2': GrammarTopicMeta(
+    titleDe  : 'Goethe-Zertifikat B2: Redemittel und Prüfung',
+    titleFa  : 'goethe_b2_grammar_title',
+    assetPath: 'assets/data/redemittel_goethe_b2_grammar.json',
+  ),
   'redemittel_1010': GrammarTopicMeta(
     titleDe  : 'Redemittel: Grammatik',
     titleFa  : 'redemittel_1010_grammar_title',

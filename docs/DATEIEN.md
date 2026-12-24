@@ -927,6 +927,12 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 #### lib/features/leitner/data/uebungen_umzug.dart [x] ✅ (2026-12-22)
 انتقال تنظیم پوشه‌های قدیمی «Übungen» به ترتیب تازه (سطح › دک › درس)؛ پیشرفت را نمی‌خواند و عوض نمی‌کند (فقط می‌بیند کدام کارت شروع شده).
 
+#### assets/data/redemittel_goethe_b2_grammar.json [x] ✅ (2026-12-24, deck Goethe B2)
+جزوه‌ی Lukas، کامل: ۳۸ بخش + ۲ آموزش ویژه؛ ساختار و فیلدها مثل B2/C1 (پایین). صفحه: GrammarTopicScreen('redemittel_goethe_b2'). متن اصلی: docs/quellen/GOETHE_B2_SKRIPT.md. نگهبان: test/goethe_b2_grammatik_test.dart.
+
+#### assets/data/redemittel_goethe_b2_uebungen.json [x] ✅ (2026-12-24)
+داده‌ی نوزده نوع rm_* برای ۵۶ کارت خود دک (فهرست `vokabRedemittelDateien`). ساخته‌ی `tool/redemittel_1010_uebungen.py --fuer goethe_b2`.
+
 #### assets/data/redemittel_1010_grammar.json [x] ✅ (2026-12-24, deck 1010)
 گرامر عمومی، نوشته‌ی Claude: ۶۰ بخش + ۲ آموزش ویژه. ساختار مثل B2/C1؛ فیلدهای اضافه: `deck_abschnitte`، در مثال‌ها `quelle` (deck | ergaenzt) و `deck_id`. صفحه: GrammarTopicScreen('redemittel_1010'). ساخته‌ی `tool/redemittel_1010_grammatik.py` (منبع: tool/daten/redemittel_1010/grammatik_1.txt، grammatik_2.txt)، هرگز دستی عوض نشود. نگهبان: test/redemittel_1010_grammatik_test.dart.
 
@@ -962,16 +968,14 @@ controllers/ + models/               — controller، فیلتر، UnregelmVerb 
 screens/
   ~~redemittel_1010_list_screen.dart~~ حذف شد (2026-12-23): فهرست دک = `wortschatz_list_screen.dart` با فیلتر دک
                                              route: /redemittel-1010
-  redemittel_1010_detail_screen.dart  [x]  — جزئیات عبارت؛ از 2026-12-23 فقط برای Goethe B2
-                                             (/redemittel-1010/:phraseId = redirect به فهرست دک)
+  ~~redemittel_1010_detail_screen.dart~~ حذف شد (2026-12-24): جزئیات = کارت Wortschatz
+                                             (…/:phraseId = redirect به فهرست دک)
   ~~redemittel_1010_quiz_screen.dart~~ حذف شد (2026-12-17، ۲ب): چهار نوعش تمرین ثابت مجموعه‌ی واحد
                                              (موضوع = دک)؛ مسیرهای …/quiz چهار دک = redirect
   ~~redemittel_1010_grammar_screen.dart~~ حذف شد (2026-12-24): GrammarTopicScreen('redemittel_1010')
                                              route: /redemittel-1010/grammar
-  redemittel_exam_list_screen.dart    [x]  — generic برای deck‌های امتحانی (title + provider + basePath)
-                                             فعال: Goethe B2 (۶۱) — /redemittel-goethe-b2
-                                             ÖSD B2 از 2026-12-22 کارت Wortschatz است (`_deckListe('oesd_b2')`)، نه این صفحه
-                                             ÖSD C1 از 2026-12-23 هم کارت Wortschatz است (`_deckListe('oesd_c1')`)
+  ~~redemittel_exam_list_screen.dart~~ حذف شد (2026-12-24): هر چهار دک = `wortschatz_list_screen.dart` با فیلتر دک
+                                             (`_deckListe(…)` در app_router.dart)
 controllers/
   redemittel_controller.dart          [x]  — ۴ FutureProvider (goethe_b2، oesd_b2، oesd_c1، 1010)
                                              + Redemittel1010Filter + groupBySectionTitle()
@@ -979,7 +983,7 @@ models/
   redemittel_item.dart                [x]  — RedemittelItem (rich + legacy flat format)
 ```
 **Data:** redemittel_1010.json (۹۰۸) · redemittel_goethe_b2.json (۶۱) · redemittel_oesd_b2.json (۱۲۱) · redemittel_oesd_c1.json (۱۱۲ ✅ 2026-09-18)
-**منبع منتظر (PLAN L.2f، 2026-11-08):** `old files Lukasalmani/1/redemittel_texte_praesentationen.md` — Redemittel für Texte und Präsentationen (۲۰۳) ⇒ deck پنجم با `redemittel_exam_list_screen.dart` + همان صفحه در Schreiben/Sprechen؛ هنوز وارد اپ نشده.
+**منبع منتظر (PLAN L.2f، 2026-11-08):** `old files Lukasalmani/1/redemittel_texte_praesentationen.md` — Redemittel für Texte und Präsentationen (۲۰۳) ⇒ deck پنجم مثل چهار دک دیگر (کارت‌های Wortschatz) + همان محتوا در Schreiben/Sprechen؛ هنوز وارد اپ نشده.
 **Routes:** redemittel1010 (+Quiz/Grammar/Detail) · redemittelGoetheB2 · redemittelOesdB2 (+Quiz/Detail)
 
 #### lib/features/modalverben/ [x] ✅ (2026-07-04)

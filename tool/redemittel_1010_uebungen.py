@@ -10,13 +10,17 @@ uebungen_abschnitte.txt (je Abschnitt: Gruppe, Sprechabsicht, Situation) ·
 uebungen_hand.json (von Hand: `falsch`, `satz`, `ordnen_auch` … je Karte; hat
 immer Vorrang). Karten mit Übungen aus ÖSD B2/C1 bleiben dort (eine Karte).
 Aufbau der Felder: lib/features/leitner/data/redemittel_fragen.dart.
+Deck Goethe B2: `--fuer goethe_b2` (redemittel_deck.py).
 Das Werkzeug rät nicht: was es nicht sicher zerlegen kann, lässt es weg.
 """
 import glob, hashlib, json, os, random, re, sys
 
+from redemittel_deck import deck_waehlen
+
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-DATEN = 'tool/daten/redemittel_1010/'
-ZIEL = 'assets/data/redemittel_1010_uebungen.json'
+CFG = deck_waehlen()
+DATEN = f"tool/daten/{CFG['schluessel']}/"
+ZIEL = f"assets/data/{CFG['schluessel']}_uebungen.json"
 
 
 def lies(p):
@@ -662,10 +666,10 @@ def main():
             n, g, fa, en, sfa, sen = z.rstrip('\n').split('|')
             absch[int(n)] = dict(g=g, f={'fa': fa, 'en': en}, s={'fa': sfa, 'en': sen})
     fremd = {}
-    for f in ('b2', 'c1'):
-        fremd.update(lies(f'assets/data/redemittel_oesd_{f}_uebungen.json')['karten'])
-    deck = lies('assets/data/redemittel_1010.json')
-    buch = next(b for b in lies('assets/buecher/buecher.json')['buecher'] if b['id'] == 'redemittel_1010')['karten']
+    for f in CFG['fremd']:
+        fremd.update(lies(f'assets/data/redemittel_{f}_uebungen.json')['karten'])
+    deck = lies(f"assets/data/{CFG['schluessel']}.json")
+    buch = next(b for b in lies('assets/buecher/buecher.json')['buecher'] if b['id'] == CFG['schluessel'])['karten']
     folge, sek = [], {}
     for r in deck:
         if r['karte'] in fremd:
@@ -879,9 +883,7 @@ def main():
         return
     with open(ZIEL, 'w', encoding='utf-8') as f:
         f.write('{\n "_hinweis": ' + json.dumps(
-            'Deck 1010 Redemittel (Lukas 2026-12-23, UEBUNGEN «۴ث»): Übungsdaten je Karte, gleicher Aufbau wie ÖSD B2. '
-            'Erzeugt von tool/redemittel_1010_uebungen.py — nie von Hand ändern (Korrekturen: '
-            'tool/daten/redemittel_1010/uebungen_hand.json). Mit ÖSD B2/C1 gemeinsame Karten stehen nur dort.',
+            CFG['hinweis'],
             ensure_ascii=False) + ',\n "karten": {\n' + ',\n'.join(
             f'  {json.dumps(i)}: {json.dumps(z, ensure_ascii=False)}' for i, z in out.items() if i in out) + '\n }\n}\n')
 

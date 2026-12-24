@@ -1461,12 +1461,14 @@ Map<String, Map<String, dynamic>> vokabNvvZeilen(Object? daten) {
 }
 
 /// Übungen der Redemittel-Decks, eine Datei je Deck: ÖSD B2 (Lukas
-/// 2026-12-22, «۴ش»), ÖSD C1 («۴ت») und 1010 (2026-12-23, «۴ث»). Ein neues Deck kommt
+/// 2026-12-22, «۴ش»), ÖSD C1 («۴ت») und 1010 (2026-12-23, «۴ث»), Goethe B2
+/// (2026-12-24, «۴خ»). Ein neues Deck kommt
 /// nur hier dazu.
 const vokabRedemittelDateien = [
   'assets/data/redemittel_oesd_b2_uebungen.json',
   'assets/data/redemittel_oesd_c1_uebungen.json',
   'assets/data/redemittel_1010_uebungen.json',
+  'assets/data/redemittel_goethe_b2_uebungen.json',
 ];
 
 /// Redemittel: [vokabRedemittelDateien] (eine Datei oder die Liste) ⇒ je Ausdruck- bzw. Satzkarte das

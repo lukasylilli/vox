@@ -47,6 +47,7 @@ const auswendigDateien = [
   'assets/data/nvv_data.json',
   'assets/data/nvv_grammar.json',
   'assets/data/redemittel_goethe_b2.json',
+  'assets/data/redemittel_goethe_b2_grammar.json',
   'assets/data/redemittel_oesd_b2.json',
   'assets/data/redemittel_oesd_b2_grammar.json',
   'assets/data/redemittel_oesd_c1.json',

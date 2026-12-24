@@ -16,13 +16,17 @@ Der Deck-Satz kommt wörtlich nach weitere_beispiele (Prompt-Regel 24).
 Tabellen (Links, Lautschrift, gemeinsame Karten): tabellen.json daneben.
 Eine frühere Runde NIE allein neu importieren: ihre Karten verlieren sonst, was
 spätere Runden als gemeinsame Karte ergänzt haben ⇒ alle Runden danach auch.
+Deck Goethe B2: überall `--fuer goethe_b2` (redemittel_deck.py).
 Das Werkzeug rät nicht: unbekannte Lautschrift oder id ⇒ Abbruch.
 """
 import collections, glob, json, os, re, sys
 
+from redemittel_deck import deck_waehlen
+
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '')
-DATEN = B + 'tool/daten/redemittel_1010/'
-DECK = B + 'assets/data/redemittel_1010.json'
+CFG = deck_waehlen()
+DATEN = B + f"tool/daten/{CFG['schluessel']}/"
+DECK = B + f"assets/data/{CFG['schluessel']}.json"
 STRUKTUR = {'D': 'dass + Nebensatz (Verb am Ende)',
  'W': 'weil + Nebensatz (Verb am Ende)',
  'Da': 'da + Nebensatz (Verb am Ende)',
@@ -42,7 +46,8 @@ STRUKTUR = {'D': 'dass + Nebensatz (Verb am Ende)',
  'L': 'nach dem Doppelpunkt: Nomen oder Hauptsatz',
  'De': 'denn + Hauptsatz (Verb an Position 2)',
  'De2': 'denn + Hauptsatz (Verb an Position 2) oder da + Nebensatz (Verb am Ende)'}
-THEMA = {'diskussion': 'Diskussion',
+THEMA = {'praesentation': 'Vortrag',
+ 'diskussion': 'Diskussion',
  'essay': 'Schreiben',
  'general': 'Alltag',
  'vortrag': 'Vortrag',
@@ -111,6 +116,10 @@ def main():
         sys.exit(__doc__)
     runde, ziel = sys.argv[1:]
     zeilen, T = runde_lesen(runde), lies(DATEN + 'tabellen.json')
+    for s in CFG['tabellen'][:-1]:  # Links und Lautschrift früherer Decks gelten weiter
+        frueher = lies(f'{B}tool/daten/{s}/tabellen.json')
+        for feld in ('links', 'ipa'):
+            T[feld] = {**frueher[feld], **T[feld]}
     deck = {r['id']: r for r in lies(DECK)}
     zahl = lambda d: {int(k): v for k, v in d.items()}
     zusammen, gemeinsam = zahl(T['zusammen']), zahl(T['gemeinsam'])
@@ -154,7 +163,7 @@ def main():
                 zahl_neu += 1
         print(f'Deck-Felder korrigiert: {zahl_neu}')
         with open(DECK, 'w', encoding='utf-8') as f:
-            f.write(json.dumps(list(deck.values()), ensure_ascii=False, indent=2) + '\n')
+            f.write(json.dumps(list(deck.values()), ensure_ascii=False, indent=CFG['einzug']) + '\n')
         offen = [i for i in range(von, bis + 1) if 'karte' not in deck[i]]
         print(f'karte gesetzt: {len(karte)} · in {von}–{bis} noch offen: {offen}')
         return
@@ -212,7 +221,7 @@ def main():
     def deck_satz(i):
         r = {**deck[i], **zahl(T['deck_neu']).get(i, {})}
         return {'satz': r['example_de'], 'uebersetzung': {'fa': r['example_fa'], 'en': r['example_en']},
-                'quelle': 'redemittel_1010'}
+                'quelle': CFG['schluessel']}
 
     karten = []
     for z in zeilen:

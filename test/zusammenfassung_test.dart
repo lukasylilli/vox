@@ -66,6 +66,7 @@ void main() {
       'redemittel_oesd_b2': 'redemittel_oesd_b2',
       'redemittel_oesd_c1': 'redemittel_oesd_c1',
       'redemittel_1010': 'redemittel_1010',
+      'redemittel_goethe_b2': 'redemittel_goethe_b2',
     };
     for (final z in zs) {
       final deck = (z['details'] as Map)['deck'];

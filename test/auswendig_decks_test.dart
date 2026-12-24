@@ -185,10 +185,20 @@ void main() {
   }
 
   testWidgets('was ein Deck noch nicht hat, meldet «به‌زودی»', (tester) async {
-    await tester.pumpWidget(_app('fa'));
-    await tester.pumpAndSettle();
-    tester.element(find.byType(AuswendiglernHomeScreen))
-        .push(AppRoutes.auswendiglernDeckSeite('goethe_b2'));
+    // Ein Deck, das noch gar keinen Inhalt hat (die fertigen haben alles).
+    final leer = alle.firstWhere((d) => d.pruefung == null && d.liste == null);
+    await tester.pumpWidget(ProviderScope(
+      child: MaterialApp(
+        locale: const Locale('fa'),
+        supportedLocales: AppL10n.supportedLocales,
+        localizationsDelegates: const [
+          GlobalMaterialLocalizations.delegate,
+          GlobalWidgetsLocalizations.delegate,
+          GlobalCupertinoLocalizations.delegate,
+        ],
+        home: DeckStartScreen(deck: leer),
+      ),
+    ));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('deck_start_pruefung')));
     await tester.pump(const Duration(milliseconds: 300));

@@ -2,7 +2,6 @@
 // DEPS: app_routes.dart + all screen files
 // PURPOSE: GoRouter — all app routes. Replace PlaceholderSectionScreen per phase.
 import 'package:flutter/material.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../features/home/screens/home_screen.dart';
@@ -70,12 +69,8 @@ import '../../features/reflexiv_verben/screens/reflexiv_grammar_screen.dart';
 import '../../features/trennbar_verben/screens/trennbar_grammar_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_grammar_screen.dart';
 import '../../features/unregelm_verben/screens/unregelm_grammar_screen.dart';
-import '../../features/redemittel/screens/redemittel_1010_detail_screen.dart';
-import '../../features/redemittel/screens/redemittel_exam_list_screen.dart';
 import '../../features/grammatik/screens/grammar_topic_screen.dart';
 import '../../features/vokabular/screens/wort_seite_screen.dart';
-import '../../features/redemittel/models/redemittel_item.dart';
-import '../../features/redemittel/controllers/redemittel_controller.dart';
 import '../constants/app_routes.dart';
 import '../services/feature_flags.dart';
 
@@ -616,13 +611,13 @@ final appRouter = GoRouter(
     // ── Redemittel — Goethe B2 (Prüfungsdeck) ─────────────────
     GoRoute(
       path   : AppRoutes.redemittelGoetheB2,
-      builder: (ctx, _) => RedemittelExamListScreen(
-        title   : 'Goethe B2 Redemittel',
-        provider: redemittelGoetheB2Provider,
-        basePath: AppRoutes.redemittelGoetheB2,
-        thema   : 'redemittel_goethe_b2',
-      ),
+      builder: (ctx, _) => _deckListe('goethe_b2'),
       routes : [
+        GoRoute(
+          path   : 'grammar',
+          builder: (ctx, _) =>
+              const GrammarTopicScreen(topicId: 'redemittel_goethe_b2'),
+        ),
         GoRoute(
           // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung
           // Prüfungen::Übungen (feste Übungen, Thema = Deck) — Pfad nur für
@@ -631,25 +626,10 @@ final appRouter = GoRouter(
           redirect: (ctx, _) => AppRoutes.uebungenThema('redemittel_goethe_b2'),
         ),
         GoRoute(
-          path   : ':phraseId',
-          builder: (ctx, state) {
-            final id     = int.parse(state.pathParameters['phraseId']!);
-            final phrase = state.extra as RedemittelItem?;
-            if (phrase != null) {
-              return Redemittel1010DetailScreen(phraseId: id, phrase: phrase);
-            }
-            return Consumer(
-              builder: (ctx, ref, _) =>
-                  ref.watch(redemittelGoetheB2Provider).when(
-                loading: () => const _LoadingScaffold(),
-                error  : (e, _) => _ErrorScaffold(e),
-                data   : (list) => Redemittel1010DetailScreen(
-                  phraseId: id,
-                  phrase  : list.firstWhere((p) => p.id == id),
-                ),
-              ),
-            );
-          },
+          // Prinzip 9 (wie ÖSD B2/C1 und 1010): die Deck-Zeile ist die
+          // Karte — Pfad nur für alte Links.
+          path    : ':phraseId',
+          redirect: (ctx, _) => AppRoutes.redemittelGoetheB2,
         ),
       ],
     ),
@@ -776,20 +756,3 @@ final appRouter = GoRouter(
     ),
   ],
 );
-
-// ─── router-internal helpers ──────────────────────────────────────────────────
-
-class _LoadingScaffold extends StatelessWidget {
-  const _LoadingScaffold();
-  @override
-  Widget build(BuildContext context) =>
-      const Scaffold(body: Center(child: CircularProgressIndicator()));
-}
-
-class _ErrorScaffold extends StatelessWidget {
-  const _ErrorScaffold(this.error);
-  final Object error;
-  @override
-  Widget build(BuildContext context) =>
-      Scaffold(body: Center(child: Text('$error')));
-}

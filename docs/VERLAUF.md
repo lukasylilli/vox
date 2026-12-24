@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-24 — دک Goethe B2 Redemittel کامل (کارت‌ها، تمرین‌ها، کلمه‌ها، گرامر از جزوه‌ی PDF Lukas)** ⇒ هر چهار دک Redemittel کامل: ۳۴ `ausdruck_*` + ۲۷ مشترک + ۲۲ کارت جمله، ۱٬۱۳۸ تمرین، ۱۸ کارت کلمه (Duden)، گرامر ۳۸ بخش + ۲ آموزش ویژه. فهرست = Wortschatz با فیلتر؛ دو صفحه‌ی قدیمی حذف. ابزارهای 1010 با `--fuer goethe_b2`. شاخه‌ی `temp/goethe-b2`. UEBUNGEN «۴خ».
 - **2026-12-24 — دک Modalverben: دکمه‌ی «تمرین» تمرین‌های گرامری را هم نشان می‌دهد** (Lukas): ۴۶ تمرین دو درس گرامر زیر موضوع دک، بدون کپی (`deckGrammatikLektionen`). نگهبان: `test/uebungen_katalog_test.dart`. شاخه‌ی `temp/modalverben-grammatik-uebungen`. UEBUNGEN «۴ق».
 - **2026-12-24 — گرامر دک‌ها بدون دکمه‌ی دوم تمرین** (Lukas): صفحه‌ی گرامر وقتی از داخل دک Auswendiglernen باز شود دکمه‌ی تمرین ندارد؛ از بخش Grammatik هنوز دارد (قاعده‌ی 2026-12-17). نگهبان: `test/auswendig_decks_test.dart`. شاخه‌ی `temp/grammatik-ohne-uebungsknopf`. ۱۲ نمونه‌ی کامل ÖSD B2/C1 هم برای Selbstlernen › Vorlagen در PLAN ثبت شد.
 - **2026-12-24 — فقط ثبت:** ۱۵ نمونه‌ی کامل گرامر 1010 (نامه، دیالوگ، متن) بعداً در Selbstlernen › Vorlagen هم استفاده می‌شوند (Lukas) ⇒ PLAN «📚 نمونه‌های کامل گرامر 1010».
