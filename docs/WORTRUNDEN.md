@@ -6,6 +6,7 @@
 
 ## جلسه‌های تازه (از 2026-10-31؛ جدیدترین بالا)
 
+- **2026-12-24 · deck 1010 Redemittel، کلمه‌های بی‌کارت دور ۷ ✅ (+۶۹ کارت، ۲۰ کلمه، Duden):** جزئیات ⇒ `docs/zukunft/UEBUNGEN.md` «۴ث» (ج). Fehler 0 · Warnungen 0.
 - **2026-12-24 · deck 1010 Redemittel، کلمه‌های بی‌کارت دور ۶ ✅ (+۵۲ کارت، ۱۷ کلمه، Duden):** جزئیات ⇒ `docs/zukunft/UEBUNGEN.md` «۴ث» (ج). Fehler 0 · Warnungen 0.
 - **2026-12-24 · deck 1010 Redemittel، کلمه‌های بی‌کارت دور ۵ ✅ (+۵۶ کارت، ۲۰ کلمه، Duden):** جزئیات ⇒ `docs/zukunft/UEBUNGEN.md` «۴ث» (ج). Fehler 0 · Warnungen 0.
 - **2026-12-23 · deck 1010 Redemittel، کلمه‌های بی‌کارت دور ۴ ✅ (+۴۰ کارت، ۲۰ کلمه، Duden):** جزئیات ⇒ `docs/zukunft/UEBUNGEN.md` «۴ث» (ج). Fehler 0 · Warnungen 0.
