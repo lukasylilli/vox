@@ -7,7 +7,8 @@
 //          `uebungen_lektionen`, führt ganz oben je eine Karte zu den
 //          Übungen dieser Grammatik-Lektionen (Lukas 2026-12-15: Übungen aus seinem
 //          PDF; eine Seite, zwei Orte); `uebungen_thema` ebenso zu den
-//          Übungen eines Decks (NVV, Lukas 2026-12-22). Sprache (FA/EN)
+//          Übungen eines Decks (NVV, Lukas 2026-12-22) — beide nicht, wenn
+//          die Seite von der Deck-Startseite kommt (2026-12-24). Sprache (FA/EN)
 //          folgt der App-Sprache aus den Einstellungen.
 //          route: /grammatik/thema/:topicId — Themen in grammar_topic.dart.
 import 'dart:convert';
@@ -24,6 +25,7 @@ import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_empty_state.dart';
 import '../../../core/widgets/vox_error_widget.dart';
 import '../../../core/widgets/vox_loading_widget.dart';
+import '../../pruefungen/widgets/uebungen_link.dart';
 import '../models/grammar_topic.dart';
 import '../widgets/spezial_lektion.dart';
 import '../../../core/widgets/deutsch_text.dart';
@@ -86,12 +88,17 @@ class GrammarTopicScreen extends ConsumerWidget {
     }
 
     final sectionsAsync = ref.watch(grammarTopicProvider(meta.assetPath));
-    final uebungen =
-        ref.watch(grammarTopicUebungProvider(meta.assetPath)).valueOrNull ??
+    // Vom Deck aus steht der Übungs-Knopf schon eine Seite davor.
+    final vomDeck = grammatikVonDeck(context);
+    final uebungen = vomDeck
+        ? const <Map<String, dynamic>>[]
+        : ref.watch(grammarTopicUebungProvider(meta.assetPath)).valueOrNull ??
             const <Map<String, dynamic>>[];
-    final deckUebung = ref
-        .watch(grammarTopicDeckUebungProvider(meta.assetPath))
-        .valueOrNull;
+    final deckUebung = vomDeck
+        ? null
+        : ref
+            .watch(grammarTopicDeckUebungProvider(meta.assetPath))
+            .valueOrNull;
     final kopf = deckUebung == null ? 0 : 1;
     final spezial =
         ref.watch(grammarTopicSpezialProvider(meta.assetPath)).valueOrNull ??

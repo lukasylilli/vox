@@ -9,6 +9,7 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/bereich_menue.dart';
@@ -50,7 +51,10 @@ class DeckStartScreen extends StatelessWidget {
           ),
           const SizedBox(height: AppSizes.md),
           zeile('grammatik', Icons.menu_book_rounded, 'Grammatik',
-              'view_grammar', deck.grammatik),
+              'view_grammar',
+              deck.grammatik == null
+                  ? null
+                  : AppRoutes.grammatikAusDeck(deck.grammatik!)),
           zeile('uebung', Icons.fitness_center_rounded, 'Übungen',
               'deck_start_uebung', deck.uebung),
           zeile('pruefung', Icons.assignment_turned_in_rounded, 'Prüfung',

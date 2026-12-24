@@ -125,3 +125,4 @@
 - `temp/deck1010-uebungen` (2026-12-23 gemergt: Übungen Deck 1010 Redemittel + Wortkarten Runde 1)
 - `temp/deck1010-woerter-9` (2026-12-24 gemergt: Deck 1010 Wortrunde 9 + Prüfung `reflexiv`)
 - `temp/deck1010-grammatik` (2026-12-24 gemergt: allgemeine Grammatik zum Deck 1010)
+- `temp/grammatik-ohne-uebungsknopf` (2026-12-24 gemergt: Grammatik vom Deck aus ohne zweiten Übungs-Knopf)

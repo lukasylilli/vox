@@ -331,7 +331,7 @@
    | جا | چطور می‌رسد | چه چیزی نشان داده می‌شود |
    |---|---|---|
    | **Prüfungen::Übungen** (جای اصلی) | صفحه‌ی جدا در Prüfungen | فهرست همه‌ی تمرین‌ها با فیلتر و مرتب‌سازی (بند ۶) |
-   | **Grammatik** | روی هر موضوع گرامر دکمه‌ی «تمرین» (مثلاً Nebensatz) | همان `Prüfungen::Übungen::Nebensatz` |
+   | **Grammatik** | روی هر موضوع گرامر دکمه‌ی «تمرین» (مثلاً Nebensatz)؛ **نه وقتی همان صفحه از داخل یک دک Auswendiglernen باز شده** (Lukas، 2026-12-24: چهار دکمه یک صفحه قبل‌تر هست ⇒ `?von=deck`، `AppRoutes.grammatikAusDeck`) | همان `Prüfungen::Übungen::Nebensatz` |
    | **Auswendiglernen** | دکمه‌ی تمرین در هر دک (مثلاً Konnektoren) | همان `Prüfungen::Übungen::Konnektoren` — همه‌ی تمرین‌های همان دک |
    | **Wortschatz::Leitner** | قبلاً با همه‌ی جزئیات تعیین شده (تصمیم ۸ (ب) و (ب۲)) | همان تمرین‌ها، با همان سطح‌ها و درس‌های Prüfungen (بند ۷) |
 

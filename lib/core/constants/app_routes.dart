@@ -111,6 +111,11 @@ class AppRoutes {
   static const uebungenFilter = '/pruefungen/uebungen/filter';
   /// NVV in Prüfungen::Übungen (früher eigenes Quiz, Lukas 2026-12-17).
   static String get uebungenNvv => uebungenThema('nomen_verb_verbindungen');
+  /// Grammatik-Seite, geöffnet von der Startseite eines Auswendiglernen-Decks:
+  /// dieselbe Seite, aber ohne Übungs-Knopf oben (Lukas 2026-12-24) — die
+  /// Deck-Startseite hat ihn schon. Aus dem Grammatik-Bereich bleibt er.
+  static String grammatikAusDeck(String route) => '$route?von=deck';
+
   static String uebungenThema(String thema) =>
       '$uebungen?thema=${Uri.encodeQueryComponent(thema)}';
   /// Übungen einer Grammatik-Lektion (Stufe 2, 2026-12-17).

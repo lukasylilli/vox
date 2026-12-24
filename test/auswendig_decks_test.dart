@@ -114,7 +114,12 @@ void main() {
                 of: find.byType(AppBar), matching: find.text(d.titleDe)),
             findsOneWidget);
         expect(find.textContaining('deck_'), findsNothing, reason: d.id);
-        final ziele = [d.grammatik, d.uebung, d.pruefung, d.liste];
+        final ziele = [
+          d.grammatik == null ? null : AppRoutes.grammatikAusDeck(d.grammatik!),
+          d.uebung,
+          d.pruefung,
+          d.liste,
+        ];
         for (var i = 0; i < _knoepfe.length; i++) {
           final knopf = find.byKey(ValueKey('deck_start_${_knoepfe[i]}'));
           expect(knopf, findsOneWidget, reason: '${d.id} ${_knoepfe[i]}');
@@ -128,6 +133,53 @@ void main() {
         }
         tester.element(find.byType(DeckStartScreen)).pop();
         await tester.pumpAndSettle();
+      }
+    });
+  }
+
+  // Lukas 2026-12-24: vom Deck aus kein zweiter Übungs-Knopf auf der
+  // Grammatik-Seite; aus dem Grammatik-Bereich bleibt er (Regel 2026-12-17).
+  for (final d in live.where((d) => d.grammatik != null)) {
+    testWidgets('Grammatik von ${d.id}: Übungs-Knopf nur ohne Deck davor',
+        (tester) async {
+      tester.view.physicalSize = const Size(1000, 4000);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.reset);
+      final knopf = find.byWidgetPredicate((w) =>
+          w.key is ValueKey<String> &&
+          RegExp('^(uebungen_link_|thema_uebungen_|thema_deck_uebungen_)')
+              .hasMatch((w.key! as ValueKey<String>).value));
+      for (final (ziel, zahl) in [
+        (AppRoutes.grammatikAusDeck(d.grammatik!), findsNothing),
+        // Positionsverben hatte nie einen Knopf auf der Grammatik-Seite.
+        if (d.id != 'positionsverben') (d.grammatik!, findsWidgets),
+      ]) {
+        final treffer = appRouter.configuration.findMatch(Uri.parse(d.grammatik!));
+        final route = treffer.last.route;
+        final router = GoRouter(initialLocation: ziel, routes: [
+          GoRoute(path: d.grammatik!, builder: route.builder),
+        ]);
+        await tester.runAsync(() async {
+          await tester.pumpWidget(ProviderScope(
+            key: UniqueKey(),
+            child: MaterialApp.router(
+              locale: const Locale('fa'),
+              supportedLocales: AppL10n.supportedLocales,
+              localizationsDelegates: const [
+                GlobalMaterialLocalizations.delegate,
+                GlobalWidgetsLocalizations.delegate,
+                GlobalCupertinoLocalizations.delegate,
+              ],
+              routerConfig: router,
+            ),
+          ));
+          for (var i = 0; i < 10; i++) {
+            await Future<void>.delayed(const Duration(milliseconds: 30));
+            await tester.pump(const Duration(milliseconds: 50));
+          }
+        });
+        expect(find.byType(Scaffold), findsWidgets);
+        expect(knopf, zahl, reason: ziel);
       }
     });
   }

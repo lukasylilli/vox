@@ -671,7 +671,7 @@ data/
                                       grammatik = «درس/id»، سطح = اولین سطح درس، lektion 0، نوع g_<art>،
                                       بخش فیلتر «grammatik». تست: test/uebungen_katalog_test.dart
 widgets/
-  uebungen_link.dart           [x]  — دکمه‌ی «تمرین‌ها» (روی صفحه‌های گرامر deckها) ⇒ Prüfungen::Übungen::<موضوع>
+  uebungen_link.dart           [x]  — دکمه‌ی «تمرین‌ها» (روی صفحه‌های گرامر deckها، فقط وقتی از داخل دک باز نشده: `grammatikVonDeck`) ⇒ Prüfungen::Übungen::<موضوع>
 controllers/
   uebungen_controller.dart     [x]  — uebungenKatalogProvider · uebungenThemenProvider ·
                                       uebungenGrammatikThemenProvider · uebungenFilterProvider (nurThema/nurGrammatik)
