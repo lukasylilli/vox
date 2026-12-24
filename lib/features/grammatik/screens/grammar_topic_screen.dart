@@ -140,21 +140,11 @@ class GrammarTopicScreen extends ConsumerWidget {
       id: s.sectionId,
       niveau: s.level,
       titel: isEn ? s.titleEn : s.titleFa,
-      inhalt: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-            isEn ? s.explanationEn : s.explanationFa,
-            style:
-                Theme.of(context).textTheme.bodyMedium?.copyWith(height: 1.7),
-          ),
-          if (s.examples.isNotEmpty) ...[
-            const SizedBox(height: 12),
-            GrammatikBeispiele([
-              for (final e in s.examples)
-                (de: e.de, bedeutung: isEn ? e.en : e.fa),
-            ]),
-          ],
+      inhalt: GrammatikText(
+        erklaerung: isEn ? s.explanationEn : s.explanationFa,
+        beispiele: [
+          for (final e in s.examples)
+            (de: e.de, bedeutung: isEn ? e.en : e.fa),
         ],
       ),
     );

@@ -1,5 +1,6 @@
 // FILE: lib/features/konnektoren/screens/konnektoren_grammar_screen.dart
 // PURPOSE: Grammatik der Konnektoren; ganz oben «آموزش ویژه» (SpezialLektion,
+//          Kapitel aus dem JSON (`kapitel`, `sections`);
 //          Aussehen: gemeinsames Gerüst (grammatik_geruest.dart);
 //          `spezial_lektionen` in konnektoren_grammar.json — Deck ⑧ (ه),
 //          Lukas 2026-12-16: drei Positionen · aber/sondern · wenn/als/ob).
@@ -53,6 +54,9 @@ class KonnektorenGrammarScreen extends ConsumerWidget {
                 ),
               ],
             ),
+            // Sechs Gruppen · ähnliche Bedeutungen · Fehler (2026-12-24).
+            ...kapitelMitInhalt(context, g,
+                inhalt: (s) => GrammatikText.ausJson(context, s)),
           ],
         ),
       ),

@@ -212,6 +212,399 @@
    ]
   }
  ],
+ "kapitel": [
+  {
+   "id": "gruppen",
+   "title_fa": "شش گروه کانکتور",
+   "title_en": "The six groups of connectors",
+   "icon": "muster",
+   "sections": [
+    "position_0",
+    "nebensatz",
+    "infinitiv",
+    "adverbien",
+    "doppel",
+    "praepositionen",
+    "relativ"
+   ]
+  },
+  {
+   "id": "vergleich",
+   "title_fa": "هم‌معنی‌ها: کدام یکی؟",
+   "title_en": "Similar meanings: which one?",
+   "icon": "verbinden",
+   "sections": [
+    "grund_folge",
+    "gegengrund",
+    "kontrast",
+    "zeit",
+    "bedingung",
+    "zusatz"
+   ]
+  },
+  {
+   "id": "fehler",
+   "title_fa": "اشتباه‌های رایج",
+   "title_en": "Common mistakes",
+   "icon": "tipps",
+   "sections": [
+    "fehler"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "position_0",
+   "level": "A2",
+   "title_fa": "گروه ۱: aber، denn، oder، und، sondern، doch",
+   "title_en": "Group 1: aber, denn, oder, und, sondern, doch",
+   "explanation_fa": "این کلمه‌ها بین دو جمله می‌ایستند و جای هیچ‌چیز را عوض نمی‌کنند: بعدشان فاعل می‌آید، بعد فعل.\n\n• aber و doch: اما (doch در این نقش بیشتر نوشتاری است)\n• denn: چون (بعدش جمله‌ی معمولی، برخلاف weil)\n• sondern: بلکه، فقط بعد از nicht یا kein\n• und، oder: و، یا\n\nویرگول: قبل از aber، denn، sondern و doch می‌آید. قبل از und و oder لازم نیست.\naber می‌تواند وسط جمله هم بیاید: Er kommt aber später.\n⚠️ بعد از aber ویرگول نگذار: Aber er kommt.",
+   "explanation_en": "These words stand between two clauses and do not change any position: the subject follows, then the verb.\n\n• aber and doch: but (doch is mostly written style in this role)\n• denn: because (followed by a normal clause, unlike weil)\n• sondern: but rather, only after nicht or kein\n• und, oder: and, or\n\nComma: before aber, denn, sondern and doch. Not needed before und and oder.\naber can also stand in the middle: Er kommt aber später.\n⚠️ No comma after aber: Aber er kommt.",
+   "examples": [
+    {
+     "de": "Ich mag Tee, aber ich trinke lieber Kaffee.",
+     "fa": "چای دوست دارم، اما قهوه را ترجیح می‌دهم.",
+     "en": "I like tea, but I prefer coffee."
+    },
+    {
+     "de": "Sie bleibt zu Hause, denn sie ist krank.",
+     "fa": "او در خانه می‌ماند، چون مریض است.",
+     "en": "She is staying at home because she is ill."
+    },
+    {
+     "de": "Wir fahren nicht mit dem Auto, sondern mit dem Zug.",
+     "fa": "ما با ماشین نمی‌رویم، بلکه با قطار.",
+     "en": "We are not going by car but by train."
+    }
+   ]
+  },
+  {
+   "section_id": "nebensatz",
+   "level": "B1",
+   "title_fa": "گروه ۲: کانکتورهای Nebensatz (فعل آخر)",
+   "title_en": "Group 2: Nebensatz connectors (verb at the end)",
+   "explanation_fa": "فعل صرف‌شده به آخر جمله‌ی فرعی می‌رود. اگر جمله‌ی فرعی اول بیاید، جمله‌ی اصلی بعد از ویرگول با فعل شروع می‌شود.\n\n• دلیل: weil، da، zumal (به‌خصوص که)\n• با اینکه: obwohl؛ رسمی‌تر: obgleich، obschon، obzwar، wenngleich\n• حتی اگر: auch wenn، selbst wenn\n• زمان: als، wenn، während، bevor / ehe، nachdem، bis، seitdem، sobald، solange، sooft، kaum dass\n• شرط: wenn، falls، sofern، je nachdem، außer wenn\n• چگونه: indem، dadurch dass، als ob، ohne dass\n• هدف: damit\n• نتیجه: sodass (یا so dass)\n• بعد از فعل‌هایی مثل wissen و fragen: dass، ob\n\nPartizip و مصدر قبل از فعل صرف‌شده می‌آیند: …, weil ich gestern gearbeitet habe.",
+   "explanation_en": "The conjugated verb goes to the end of the subordinate clause. If the subordinate clause comes first, the main clause starts with the verb after the comma.\n\n• reason: weil, da, zumal (especially as)\n• although: obwohl; more formal: obgleich, obschon, obzwar, wenngleich\n• even if: auch wenn, selbst wenn\n• time: als, wenn, während, bevor / ehe, nachdem, bis, seitdem, sobald, solange, sooft, kaum dass\n• condition: wenn, falls, sofern, je nachdem, außer wenn\n• manner: indem, dadurch dass, als ob, ohne dass\n• purpose: damit\n• result: sodass (or so dass)\n• after verbs such as wissen and fragen: dass, ob\n\nA participle or infinitive stands before the conjugated verb: …, weil ich gestern gearbeitet habe.",
+   "examples": [
+    {
+     "de": "Er kommt später, weil er noch arbeiten muss.",
+     "fa": "او دیرتر می‌آید، چون هنوز باید کار کند.",
+     "en": "He is coming later because he still has to work."
+    },
+    {
+     "de": "Obwohl es regnet, gehen wir spazieren.",
+     "fa": "با اینکه باران می‌بارد، می‌رویم قدم بزنیم.",
+     "en": "Although it is raining, we are going for a walk."
+    },
+    {
+     "de": "Ruf mich an, sobald du zu Hause bist.",
+     "fa": "به‌محض اینکه خانه رسیدی به من زنگ بزن.",
+     "en": "Call me as soon as you are home."
+    }
+   ]
+  },
+  {
+   "section_id": "infinitiv",
+   "level": "B1",
+   "title_fa": "um … zu، ohne … zu، statt … zu",
+   "title_en": "um … zu, ohne … zu, statt … zu",
+   "explanation_fa": "این سه با مصدر ساخته می‌شوند و فاعل ندارند. فقط وقتی به کار می‌روند که فاعل هر دو بخش یکی باشد.\n\n• um … zu: برای اینکه (هدف) · اگر فاعل‌ها فرق دارند: damit\n• ohne … zu: بدون اینکه · فاعل متفاوت: ohne dass\n• statt … zu / anstatt … zu: به‌جای اینکه · فاعل متفاوت: statt dass / anstatt dass\n\nzu درست قبل از مصدر می‌آید. در فعل جداشدنی وسط آن می‌نشیند: um früh aufzustehen.",
+   "explanation_en": "These three are formed with an infinitive and have no subject. Use them only when both parts have the same subject.\n\n• um … zu: in order to (purpose) · different subjects: damit\n• ohne … zu: without …ing · different subjects: ohne dass\n• statt … zu / anstatt … zu: instead of …ing · different subjects: statt dass / anstatt dass\n\nzu stands directly before the infinitive. With separable verbs it goes inside: um früh aufzustehen.",
+   "examples": [
+    {
+     "de": "Ich lerne Deutsch, um in Österreich zu arbeiten.",
+     "fa": "آلمانی یاد می‌گیرم تا در اتریش کار کنم.",
+     "en": "I am learning German in order to work in Austria."
+    },
+    {
+     "de": "Ich spreche langsam, damit du mich verstehst.",
+     "fa": "آهسته حرف می‌زنم تا حرفم را بفهمی.",
+     "en": "I speak slowly so that you understand me."
+    },
+    {
+     "de": "Er ging weg, ohne etwas zu sagen.",
+     "fa": "او رفت بدون اینکه چیزی بگوید.",
+     "en": "He left without saying anything."
+    }
+   ]
+  },
+  {
+   "section_id": "adverbien",
+   "level": "B1",
+   "title_fa": "گروه ۳: deshalb، trotzdem، außerdem …",
+   "title_en": "Group 3: deshalb, trotzdem, außerdem …",
+   "explanation_fa": "این‌ها قید هستند و خودشان یک جایگاه پر می‌کنند.\n\nاول جمله ⇐ بلافاصله فعل، بعد فاعل: Trotzdem gehe ich.\nوسط جمله ⇐ ترتیب عوض نمی‌شود: Ich gehe trotzdem.\n\n• نتیجه: deshalb، deswegen، daher، darum؛ رسمی‌تر: folglich، infolgedessen، demzufolge\n• با این حال: trotzdem، dennoch\n• در مقابل: dagegen، hingegen، jedoch، allerdings\n• اضافه: außerdem، zudem، darüber hinaus\n• زمان: zuerst، dann، danach، schließlich\n• وگرنه: sonst، andernfalls\n\nدو جمله با نقطه، نقطه‌ویرگول یا ویرگول از هم جدا می‌شوند: Ich bin müde, deshalb gehe ich schlafen.\n\nاستثنا:\n• jedoch و doch هر دو ترتیب را قبول می‌کنند: …, jedoch er kam nicht. / …, jedoch kam er nicht. (دومی رایج‌تر)\n• nämlich هیچ‌وقت اول جمله نمی‌آید: Ich bleibe hier. Ich bin nämlich müde.",
+   "explanation_en": "These are adverbs and fill a position of their own.\n\nAt the beginning ⇒ the verb follows at once, then the subject: Trotzdem gehe ich.\nIn the middle ⇒ the order stays the same: Ich gehe trotzdem.\n\n• result: deshalb, deswegen, daher, darum; more formal: folglich, infolgedessen, demzufolge\n• nevertheless: trotzdem, dennoch\n• contrast: dagegen, hingegen, jedoch, allerdings\n• addition: außerdem, zudem, darüber hinaus\n• time: zuerst, dann, danach, schließlich\n• otherwise: sonst, andernfalls\n\nSeparate the two clauses with a full stop, a semicolon or a comma: Ich bin müde, deshalb gehe ich schlafen.\n\nExceptions:\n• jedoch and doch accept both orders: …, jedoch er kam nicht. / …, jedoch kam er nicht. (the second is more common)\n• nämlich never comes first: Ich bleibe hier. Ich bin nämlich müde.",
+   "examples": [
+    {
+     "de": "Der Bus fährt nicht. Deshalb gehe ich zu Fuß.",
+     "fa": "اتوبوس نمی‌آید. برای همین پیاده می‌روم.",
+     "en": "The bus is not running. That is why I am walking."
+    },
+    {
+     "de": "Es ist kalt, trotzdem trägt er keine Jacke.",
+     "fa": "هوا سرد است، با این حال او کاپشن نمی‌پوشد.",
+     "en": "It is cold; nevertheless he is not wearing a jacket."
+    },
+    {
+     "de": "Die Wohnung ist hell. Außerdem liegt sie zentral.",
+     "fa": "خانه نورگیر است. علاوه بر این در مرکز شهر است.",
+     "en": "The flat is bright. Besides, it is central."
+    }
+   ]
+  },
+  {
+   "section_id": "doppel",
+   "level": "B2",
+   "title_fa": "گروه ۴: کانکتورهای دوبخشی",
+   "title_en": "Group 4: two-part connectors",
+   "explanation_fa": "هر دو بخش لازم است.\n\n• nicht nur …, sondern auch …: نه‌تنها …، بلکه … هم\n• sowohl … als auch …: هم … و هم … (بین دو کلمه، بدون ویرگول)\n• weder … noch …: نه … و نه … (خودش منفی است؛ nicht یا kein اضافه نکن)\n• entweder … oder …: یا … یا …\n• zwar …, aber …: درست است که …، اما …\n• einerseits …, andererseits …: از یک طرف …، از طرف دیگر …\n• je + Komparativ …, desto / umso + Komparativ …: هر چه …، …\n\nجای فعل:\n• je: فعل آخر. desto: بعد از صفت بلافاصله فعل: Je mehr ich übe, desto besser spreche ich.\n• noch، einerseits و andererseits اول جمله ⇐ بعدش فعل: …, noch hat er Geld.\n• aber، oder و sondern ترتیب را عوض نمی‌کنند.",
+   "explanation_en": "Both parts are needed.\n\n• nicht nur …, sondern auch …: not only … but also …\n• sowohl … als auch …: both … and … (between two words, no comma)\n• weder … noch …: neither … nor … (already negative; do not add nicht or kein)\n• entweder … oder …: either … or …\n• zwar …, aber …: it is true that …, but …\n• einerseits …, andererseits …: on the one hand …, on the other hand …\n• je + comparative …, desto / umso + comparative …: the …, the …\n\nWhere the verb goes:\n• je: verb at the end. desto: the verb follows right after the adjective: Je mehr ich übe, desto besser spreche ich.\n• noch, einerseits and andererseits at the beginning ⇒ then the verb: …, noch hat er Geld.\n• aber, oder and sondern do not change the order.",
+   "examples": [
+    {
+     "de": "Je mehr du liest, desto mehr Wörter kennst du.",
+     "fa": "هر چه بیشتر بخوانی، کلمه‌های بیشتری بلدی.",
+     "en": "The more you read, the more words you know."
+    },
+    {
+     "de": "Sie spricht nicht nur Deutsch, sondern auch Französisch.",
+     "fa": "او نه‌تنها آلمانی، بلکه فرانسوی هم حرف می‌زند.",
+     "en": "She speaks not only German but also French."
+    },
+    {
+     "de": "Er hat weder angerufen noch geschrieben.",
+     "fa": "او نه زنگ زده و نه نوشته است.",
+     "en": "He has neither called nor written."
+    },
+    {
+     "de": "Das Hotel ist zwar teuer, aber sehr schön.",
+     "fa": "هتل درست است که گران است، اما خیلی قشنگ است.",
+     "en": "The hotel is expensive, it's true, but very nice."
+    }
+   ]
+  },
+  {
+   "section_id": "praepositionen",
+   "level": "B2",
+   "title_fa": "گروه ۵: حرف اضافه + اسم (wegen، trotz …)",
+   "title_en": "Group 5: preposition + noun (wegen, trotz …)",
+   "explanation_fa": "بعد از این‌ها جمله نمی‌آید، فقط اسم: wegen des Wetters، نه «wegen das Wetter ist schlecht».\n\nبا Genitiv:\n• دلیل: wegen، aufgrund، infolge، angesichts، mangels، dank (دلیل خوب)\n• با وجود: trotz، ungeachtet\n• به‌جای: statt، anstatt، anstelle\n• زمان: während، innerhalb، außerhalb، anlässlich\n• وسیله و موضوع: mithilfe، anhand، mittels، bezüglich، hinsichtlich\n\nبا Dativ:\n• gemäß، nach، zufolge (طبقِ)، außer (به‌جز)، binnen (در عرضِ)\n• zufolge بعد از اسم می‌آید: dem Bericht zufolge\n\nهر دو ممکن: laut dem Bericht / laut des Berichts · dank dem / dank des\nentlang: معمولاً بعد از اسم و با Akkusativ: den Fluss entlang\n\n💡 wegen و trotz در گفتار با Dativ هم شنیده می‌شوند (wegen dem Wetter). در آزمون و نوشتار Genitiv بنویس.",
+   "explanation_en": "These are followed by a noun, not a clause: wegen des Wetters, not «wegen das Wetter ist schlecht».\n\nWith the genitive:\n• reason: wegen, aufgrund, infolge, angesichts, mangels, dank (good reason)\n• despite: trotz, ungeachtet\n• instead of: statt, anstatt, anstelle\n• time: während, innerhalb, außerhalb, anlässlich\n• means and topic: mithilfe, anhand, mittels, bezüglich, hinsichtlich\n\nWith the dative:\n• gemäß, nach, zufolge (according to), außer (except), binnen (within)\n• zufolge comes after the noun: dem Bericht zufolge\n\nBoth possible: laut dem Bericht / laut des Berichts · dank dem / dank des\nentlang: usually after the noun with the accusative: den Fluss entlang\n\n💡 In speech you will also hear wegen and trotz with the dative (wegen dem Wetter). Use the genitive in exams and in writing.",
+   "examples": [
+    {
+     "de": "Wegen des Sturms fahren keine Züge.",
+     "fa": "به خاطر طوفان قطاری حرکت نمی‌کند.",
+     "en": "Because of the storm no trains are running."
+    },
+    {
+     "de": "Trotz des Regens spielen die Kinder draußen.",
+     "fa": "با وجود باران، بچه‌ها بیرون بازی می‌کنند.",
+     "en": "Despite the rain the children are playing outside."
+    },
+    {
+     "de": "Dem Bericht zufolge steigen die Preise.",
+     "fa": "طبق گزارش، قیمت‌ها بالا می‌روند.",
+     "en": "According to the report, prices are rising."
+    }
+   ]
+  },
+  {
+   "section_id": "relativ",
+   "level": "B1",
+   "title_fa": "گروه ۶: جمله‌ی موصولی (der، die، das …)",
+   "title_en": "Group 6: relative clauses (der, die, das …)",
+   "explanation_fa": "جمله‌ی موصولی یک اسم را توضیح می‌دهد. فعل آخر می‌آید و دو طرف جمله ویرگول هست.\n\nانتخاب ضمیر در دو قدم:\n۱) جنس و عدد از اسم می‌آید: der Mann ⇐ مذکر، مفرد\n۲) Kasus از نقش ضمیر در جمله‌ی موصولی:\n• Nominativ: der Mann, der dort steht\n• Akkusativ: der Mann, den ich sehe\n• Dativ: der Mann, dem ich helfe\n• Genitiv: der Mann, dessen Auto rot ist\n\nشکل‌ها مثل آرتیکل‌اند، جز dessen، deren و denen (Dativ جمع).\nحرف اضافه قبل از ضمیر: die Firma, für die ich arbeite.\n\n• was بعد از alles، etwas، nichts و das: alles, was ich weiß\n• wer / was بدون اسم: Wer will, kann mitkommen.\n• wo برای جا: die Stadt, wo ich wohne = in der ich wohne\n• welcher، welche، welches: همان معنی، نوشتاری و کمتر رایج",
+   "explanation_en": "A relative clause explains a noun. The verb goes to the end, and the clause is set off by commas.\n\nChoose the pronoun in two steps:\n1) Gender and number come from the noun: der Mann ⇒ masculine, singular\n2) The case comes from the role of the pronoun in the relative clause:\n• nominative: der Mann, der dort steht\n• accusative: der Mann, den ich sehe\n• dative: der Mann, dem ich helfe\n• genitive: der Mann, dessen Auto rot ist\n\nThe forms are the same as the article, except dessen, deren and denen (dative plural).\nA preposition stands before the pronoun: die Firma, für die ich arbeite.\n\n• was after alles, etwas, nichts and das: alles, was ich weiß\n• wer / was without a noun: Wer will, kann mitkommen.\n• wo for places: die Stadt, wo ich wohne = in der ich wohne\n• welcher, welche, welches: same meaning, written and less common",
+   "examples": [
+    {
+     "de": "Das ist die Kollegin, der ich geholfen habe.",
+     "fa": "این همان همکار (خانم) است که به او کمک کرده‌ام.",
+     "en": "This is the colleague I helped."
+    },
+    {
+     "de": "Der Film, den wir gesehen haben, war lustig.",
+     "fa": "فیلمی که دیدیم خنده‌دار بود.",
+     "en": "The film we saw was funny."
+    },
+    {
+     "de": "Das ist alles, was ich weiß.",
+     "fa": "این همه‌ی چیزی است که می‌دانم.",
+     "en": "That is all I know."
+    }
+   ]
+  },
+  {
+   "section_id": "grund_folge",
+   "level": "B1",
+   "title_fa": "دلیل و نتیجه: weil، denn، deshalb، wegen",
+   "title_en": "Reason and result: weil, denn, deshalb, wegen",
+   "explanation_fa": "یک معنی، چهار ساختار:\n• weil + فعل آخر\n• denn + جمله‌ی معمولی\n• wegen / aufgrund + Genitiv\n• deshalb + فعل + فاعل (نتیجه را می‌گوید، نه دلیل)\n\nweil یا da؟ weil دلیل تازه را می‌گوید و جواب Warum? است. da بیشتر نوشتاری است و دلیلی را می‌گوید که معلوم است؛ معمولاً اول جمله می‌آید.\ndeshalb، deswegen، daher، darum: یک معنی.\nalso، somit، folglich: «پس، در نتیجه»؛ somit و folglich رسمی‌ترند.\ndank برای دلیل خوب، wegen خنثی یا بد.",
+   "explanation_en": "One meaning, four structures:\n• weil + verb at the end\n• denn + normal clause\n• wegen / aufgrund + genitive\n• deshalb + verb + subject (gives the result, not the reason)\n\nweil or da? weil gives a new reason and answers Warum? da is mostly written and gives a reason that is already known; it usually comes first.\ndeshalb, deswegen, daher, darum: the same meaning.\nalso, somit, folglich: «so, consequently»; somit and folglich are more formal.\ndank is for a good reason, wegen is neutral or negative.",
+   "examples": [
+    {
+     "de": "Ich bleibe hier, weil es regnet.",
+     "fa": "اینجا می‌مانم، چون باران می‌بارد.",
+     "en": "I'm staying here because it is raining."
+    },
+    {
+     "de": "Es regnet, deshalb bleibe ich hier.",
+     "fa": "باران می‌بارد، برای همین اینجا می‌مانم.",
+     "en": "It is raining, so I'm staying here."
+    },
+    {
+     "de": "Wegen des Regens bleibe ich hier.",
+     "fa": "به خاطر باران اینجا می‌مانم.",
+     "en": "Because of the rain I'm staying here."
+    },
+    {
+     "de": "Da der Chef krank ist, fällt die Sitzung aus.",
+     "fa": "از آنجا که رئیس مریض است، جلسه برگزار نمی‌شود.",
+     "en": "As the boss is ill, the meeting is cancelled."
+    }
+   ]
+  },
+  {
+   "section_id": "gegengrund",
+   "level": "B1",
+   "title_fa": "با وجود این: obwohl، trotzdem، trotz",
+   "title_en": "Despite this: obwohl, trotzdem, trotz",
+   "explanation_fa": "سه ساختار برای یک فکر:\n• obwohl + فعل آخر: دلیل مخالف را می‌گوید\n• trotzdem + فعل + فاعل: نتیجه‌ی غیرمنتظره را می‌گوید\n• trotz + Genitiv\n\n⚠️ obwohl و trotzdem را با هم عوض نکن: obwohl پیش از دلیل مخالف می‌آید، trotzdem پیش از نتیجه.\n\nلحن:\n• trotzdem: خنثی، همه‌جا · dennoch: کمی رسمی‌تر · gleichwohl، nichtsdestotrotz: بیشتر نوشتاری\n• obgleich، obschon، obzwar، wenngleich = obwohl، ولی رسمی‌تر\n• allerdings: «البته، اما»؛ حرف قبلی را محدود می‌کند\n• immerhin: «دست‌کم، باز هم خوب است»",
+   "explanation_en": "Three structures for one idea:\n• obwohl + verb at the end: gives the opposing reason\n• trotzdem + verb + subject: gives the unexpected result\n• trotz + genitive\n\n⚠️ Do not mix up obwohl and trotzdem: obwohl comes before the opposing reason, trotzdem before the result.\n\nStyle:\n• trotzdem: neutral, everywhere · dennoch: slightly more formal · gleichwohl, nichtsdestotrotz: mostly written\n• obgleich, obschon, obzwar, wenngleich = obwohl, but more formal\n• allerdings: «however»; it limits what was said before\n• immerhin: «at least, after all»",
+   "examples": [
+    {
+     "de": "Obwohl er müde ist, arbeitet er weiter.",
+     "fa": "با اینکه خسته است، به کار ادامه می‌دهد.",
+     "en": "Although he is tired, he goes on working."
+    },
+    {
+     "de": "Er ist müde, trotzdem arbeitet er weiter.",
+     "fa": "او خسته است، با این حال به کار ادامه می‌دهد.",
+     "en": "He is tired; nevertheless he goes on working."
+    },
+    {
+     "de": "Trotz seiner Müdigkeit arbeitet er weiter.",
+     "fa": "با وجود خستگی‌اش به کار ادامه می‌دهد.",
+     "en": "Despite his tiredness he goes on working."
+    }
+   ]
+  },
+  {
+   "section_id": "kontrast",
+   "level": "B2",
+   "title_fa": "در مقابل: während، dagegen، stattdessen",
+   "title_en": "Contrast: während, dagegen, stattdessen",
+   "explanation_fa": "مقایسه‌ی دو چیز متفاوت:\n• aber، jedoch: ساده‌ترین راه؛ jedoch رسمی‌تر\n• dagegen، hingegen، demgegenüber: «در مقابل»؛ hingegen و demgegenüber رسمی‌ترند\n• während یا wohingegen + فعل آخر: «در حالی که»\n\nبه‌جای:\n• statt / anstatt / anstelle + Genitiv: statt eines Autos\n• statt … zu (یک فاعل)، statt dass (دو فاعل)\n• stattdessen + فعل: «به‌جایش»\n• vielmehr: «بلکه درست‌تر این است که»؛ حرف قبلی را تصحیح می‌کند\n\n⚠️ während دو معنی دارد: زمان (در طول) و مقایسه (در حالی که).",
+   "explanation_en": "Comparing two different things:\n• aber, jedoch: the simplest way; jedoch is more formal\n• dagegen, hingegen, demgegenüber: «in contrast»; hingegen and demgegenüber are more formal\n• während or wohingegen + verb at the end: «whereas»\n\nInstead:\n• statt / anstatt / anstelle + genitive: statt eines Autos\n• statt … zu (one subject), statt dass (two subjects)\n• stattdessen + verb: «instead»\n• vielmehr: «rather»; it corrects what was said before\n\n⚠️ während has two meanings: time (during, while) and contrast (whereas).",
+   "examples": [
+    {
+     "de": "Während ich früh aufstehe, schläft mein Bruder lange.",
+     "fa": "در حالی که من زود بیدار می‌شوم، برادرم زیاد می‌خوابد.",
+     "en": "Whereas I get up early, my brother sleeps late."
+    },
+    {
+     "de": "Er lernt nicht. Stattdessen spielt er Fußball.",
+     "fa": "او درس نمی‌خواند. به‌جایش فوتبال بازی می‌کند.",
+     "en": "He isn't studying. Instead he is playing football."
+    },
+    {
+     "de": "Statt zu kochen, bestellen wir Pizza.",
+     "fa": "به‌جای آشپزی، پیتزا سفارش می‌دهیم.",
+     "en": "Instead of cooking, we order pizza."
+    }
+   ]
+  },
+  {
+   "section_id": "zeit",
+   "level": "B1",
+   "title_fa": "زمان: bevor، vorher، vor",
+   "title_en": "Time: bevor, vorher, vor",
+   "explanation_fa": "برای «قبل» و «بعد» سه نوع کلمه هست:\n• قبل: bevor / ehe (جمله، فعل آخر) · vorher / zuvor (قید) · vor + Dativ (اسم)\n• بعد: nachdem (جمله، فعل آخر) · danach / anschließend / dann (قید) · nach + Dativ (اسم)\n• هم‌زمان: während (جمله) · währenddessen (قید) · während + Genitiv (اسم)\n\nnachdem یک زمان عقب‌تر می‌خواهد:\n• حال: Nachdem ich gegessen habe, gehe ich los.\n• گذشته: Nachdem ich gegessen hatte, ging ich los.\n\nترتیب در داستان: zuerst ⇐ dann ⇐ danach ⇐ schließlich ⇐ zuletzt\nseit / seitdem: از وقتی که (هنوز ادامه دارد) · bis: تا · sobald: به‌محض اینکه · solange: تا وقتی که",
+   "explanation_en": "There are three kinds of words for «before» and «after»:\n• before: bevor / ehe (clause, verb at the end) · vorher / zuvor (adverb) · vor + dative (noun)\n• after: nachdem (clause, verb at the end) · danach / anschließend / dann (adverb) · nach + dative (noun)\n• at the same time: während (clause) · währenddessen (adverb) · während + genitive (noun)\n\nnachdem needs one tense further back:\n• present: Nachdem ich gegessen habe, gehe ich los.\n• past: Nachdem ich gegessen hatte, ging ich los.\n\nOrder in a story: zuerst ⇒ dann ⇒ danach ⇒ schließlich ⇒ zuletzt\nseit / seitdem: since (still going on) · bis: until · sobald: as soon as · solange: as long as",
+   "examples": [
+    {
+     "de": "Bevor wir essen, waschen wir uns die Hände.",
+     "fa": "قبل از اینکه غذا بخوریم، دست‌هایمان را می‌شوییم.",
+     "en": "Before we eat, we wash our hands."
+    },
+    {
+     "de": "Wir essen gleich. Vorher waschen wir uns die Hände.",
+     "fa": "الان غذا می‌خوریم. قبلش دست‌هایمان را می‌شوییم.",
+     "en": "We are about to eat. Before that we wash our hands."
+    },
+    {
+     "de": "Vor dem Essen waschen wir uns die Hände.",
+     "fa": "قبل از غذا دست‌هایمان را می‌شوییم.",
+     "en": "We wash our hands before the meal."
+    }
+   ]
+  },
+  {
+   "section_id": "bedingung",
+   "level": "B2",
+   "title_fa": "شرط و «وگرنه»: wenn، falls، sonst",
+   "title_en": "Condition and «otherwise»: wenn, falls, sonst",
+   "explanation_fa": "شرط:\n• wenn: معمول‌ترین · falls: «در صورتی که»، مطمئن نیستیم پیش می‌آید\n• sofern: «به شرطی که»، رسمی · je nachdem, ob / wie …: بسته به اینکه …\n• vorausgesetzt, (dass) …: به شرط اینکه … · angenommen, (dass) …: فرض کنیم که …\n• außer wenn + فعل آخر: مگر وقتی که\n\nوگرنه:\n• sonst: خنثی و رایج · andernfalls: رسمی‌تر · ansonsten: «وگرنه» و هم «غیر از این»\n• es sei denn: «مگر اینکه»؛ دو ساختار:\n  …, es sei denn, es regnet. (جمله‌ی معمولی)\n  …, es sei denn, dass es regnet. (فعل آخر)",
+   "explanation_en": "Condition:\n• wenn: the most common · falls: «in case», we are not sure it will happen\n• sofern: «provided that», formal · je nachdem, ob / wie …: depending on …\n• vorausgesetzt, (dass) …: provided (that) … · angenommen, (dass) …: supposing (that) …\n• außer wenn + verb at the end: except when\n\nOtherwise:\n• sonst: neutral and common · andernfalls: more formal · ansonsten: «otherwise» and also «apart from that»\n• es sei denn: «unless»; two structures:\n  …, es sei denn, es regnet. (normal clause)\n  …, es sei denn, dass es regnet. (verb at the end)",
+   "examples": [
+    {
+     "de": "Falls du Zeit hast, hilf mir bitte.",
+     "fa": "اگر احیاناً وقت داری، لطفاً به من کمک کن.",
+     "en": "If you happen to have time, please help me."
+    },
+    {
+     "de": "Beeil dich, sonst verpassen wir den Zug.",
+     "fa": "عجله کن، وگرنه قطار را از دست می‌دهیم.",
+     "en": "Hurry up, otherwise we will miss the train."
+    },
+    {
+     "de": "Wir gehen wandern, es sei denn, es regnet.",
+     "fa": "می‌رویم کوه‌پیمایی، مگر اینکه باران ببارد.",
+     "en": "We are going hiking unless it rains."
+    }
+   ]
+  },
+  {
+   "section_id": "zusatz",
+   "level": "B1",
+   "title_fa": "علاوه بر این: außerdem، zudem، ebenfalls",
+   "title_en": "In addition: außerdem, zudem, ebenfalls",
+   "explanation_fa": "• und: ساده‌ترین\n• außerdem: علاوه بر این، همه‌جا\n• zudem، ferner، des Weiteren: همان معنی، رسمی‌تر و نوشتاری\n• darüber hinaus: «فراتر از آن»؛ نکته‌ی تازه را پررنگ می‌کند\n• ebenfalls: هم، همچنین (رسمی‌تر از auch)\n• ebenso: به همان اندازه، همان‌طور\n• dazu: به همراه آن، علاوه بر آن\n\n💡 در یک متن هر بار کلمه‌ی دیگری بگذار، ولی برای هر جمله یکی کافی است.",
+   "explanation_en": "• und: the simplest\n• außerdem: besides, everywhere\n• zudem, ferner, des Weiteren: the same meaning, more formal and written\n• darüber hinaus: «beyond that»; it emphasises the new point\n• ebenfalls: also, likewise (more formal than auch)\n• ebenso: just as, in the same way\n• dazu: with it, in addition to it\n\n💡 Vary these words in a text, but one per sentence is enough.",
+   "examples": [
+    {
+     "de": "Der Kurs ist gut. Außerdem ist er billig.",
+     "fa": "دوره خوب است. علاوه بر این ارزان است.",
+     "en": "The course is good. Besides, it is cheap."
+    },
+    {
+     "de": "Sie arbeitet viel. Darüber hinaus studiert sie noch.",
+     "fa": "او زیاد کار می‌کند. فراتر از آن، هنوز درس هم می‌خواند.",
+     "en": "She works a lot. On top of that she is also studying."
+    },
+    {
+     "de": "Mein Freund kommt ebenfalls aus dem Iran.",
+     "fa": "دوست من هم اهل ایران است.",
+     "en": "My friend is from Iran too."
+    }
+   ]
+  },
+  {
+   "section_id": "fehler",
+   "level": "B1",
+   "title_fa": "اشتباه‌های رایج",
+   "title_en": "Common mistakes",
+   "explanation_fa": "۱) فعل بعد از weil در جای دوم\n❌ …, weil ich bin müde. ✅ …, weil ich müde bin.\n\n۲) فاعل بلافاصله بعد از deshalb\n❌ Deshalb ich bleibe hier. ✅ Deshalb bleibe ich hier.\n\n۳) دو کانکتور برای یک فکر\n❌ Obwohl es regnet, aber ich gehe. ✅ Obwohl es regnet, gehe ich.\n\n۴) je بدون Komparativ\n❌ Je viel du lernst … ✅ Je mehr du lernst …\n\n۵) Kasus ضمیر موصولی از روی اسم\n❌ der Mann, der ich sehe ✅ der Mann, den ich sehe\n\n۶) جمله بعد از wegen\n❌ wegen es regnet ✅ weil es regnet / wegen des Regens\n\n۷) weder با nicht\n❌ Ich habe weder nicht Zeit noch Geld. ✅ Ich habe weder Zeit noch Geld.",
+   "explanation_en": "1) The verb in second position after weil\n❌ …, weil ich bin müde. ✅ …, weil ich müde bin.\n\n2) The subject directly after deshalb\n❌ Deshalb ich bleibe hier. ✅ Deshalb bleibe ich hier.\n\n3) Two connectors for one idea\n❌ Obwohl es regnet, aber ich gehe. ✅ Obwohl es regnet, gehe ich.\n\n4) je without a comparative\n❌ Je viel du lernst … ✅ Je mehr du lernst …\n\n5) Taking the case of the relative pronoun from the noun\n❌ der Mann, der ich sehe ✅ der Mann, den ich sehe\n\n6) A clause after wegen\n❌ wegen es regnet ✅ weil es regnet / wegen des Regens\n\n7) weder together with nicht\n❌ Ich habe weder nicht Zeit noch Geld. ✅ Ich habe weder Zeit noch Geld.",
+   "examples": [
+    {
+     "de": "Weil ich müde bin, gehe ich früh ins Bett.",
+     "fa": "چون خسته‌ام، زود به رختخواب می‌روم.",
+     "en": "Because I am tired, I am going to bed early."
+    }
+   ]
+  }
+ ],
+ "quellen_hinweis": "sections = geprüfte Fassung (2026-12-24), nur diese zeigt die App. groups, word_order_summary, confusable_groups = alter Rohtext mit Fehlern, bleibt als Quelle (wird nie gezeigt).",
  "groups": [
   {
    "group_id": "G1",

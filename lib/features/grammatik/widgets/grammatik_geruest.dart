@@ -98,6 +98,7 @@ List<GrammatikKapitel> kapitelMitInhalt(
             GrammatikAbschnitt(
               id: s['section_id'] as String,
               titel: AppL10n.loc(context, s, 'title'),
+              niveau: s['level'] as String? ?? '',
               icon: icon?.call(s['section_id'] as String),
               inhalt: inhalt(s),
             ),
@@ -314,6 +315,41 @@ class _AbschnittKachel extends StatelessWidget {
 /// Bedeutung aus `{fa, en}` in der App-Sprache (fehlt en ⇒ fa).
 String bedeutungAus(BuildContext context, Map<String, dynamic> m) =>
     (AppL10n.isFa(context) ? m['fa'] : (m['en'] ?? m['fa'])) as String? ?? '';
+
+/// Gewöhnlicher Abschnittsinhalt: Erklärung, darunter die Beispiele.
+class GrammatikText extends StatelessWidget {
+  const GrammatikText(
+      {super.key, required this.erklaerung, this.beispiele = const []});
+
+  /// Aus einem Abschnitt im JSON (`explanation_*`, `examples: [{de, fa, en}]`).
+  factory GrammatikText.ausJson(
+          BuildContext context, Map<String, dynamic> abschnitt) =>
+      GrammatikText(
+        erklaerung: AppL10n.loc(context, abschnitt, 'explanation'),
+        beispiele: [
+          for (final e in ((abschnitt['examples'] as List?) ?? const [])
+              .cast<Map<String, dynamic>>())
+            (de: e['de'] as String, bedeutung: bedeutungAus(context, e)),
+        ],
+      );
+
+  final String erklaerung;
+  final List<({String de, String bedeutung})> beispiele;
+
+  @override
+  Widget build(BuildContext context) => Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(erklaerung,
+              style:
+                  Theme.of(context).textTheme.bodyMedium?.copyWith(height: 1.7)),
+          if (beispiele.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            GrammatikBeispiele(beispiele),
+          ],
+        ],
+      );
+}
 
 /// Beispielkasten: Deutsch, darunter die Bedeutung.
 class GrammatikBeispiele extends StatelessWidget {

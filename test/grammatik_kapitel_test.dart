@@ -43,7 +43,7 @@ void main() {
         expect(grammatikSymbolNamen, contains(k['icon']), reason: f.path);
       }
     }
-    expect(mitKapitel, 7);
+    expect(mitKapitel, 8);
   });
 
   final decks = [...lernDecks, ...pruefungsDecks]

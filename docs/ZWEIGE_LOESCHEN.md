@@ -131,3 +131,4 @@
 - `temp/pruefung-deckname` (2026-12-24 gemergt: Decknamen in Prüfungen)
 - `temp/deck-pruefung-niveau` (2026-12-24 gemergt: Prüfung der Decks nach Niveau)
 - `temp/deck-grammatik-kapitel` (2026-12-24 gemergt: Grammatik der Decks in Kapiteln)
+- `temp/konnektoren-grammatik` (2026-12-24 gemergt: Grammatik der Konnektoren vollständig)
