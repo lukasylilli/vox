@@ -192,6 +192,24 @@ void main() {
       expect(w, contains('ablaut'));
       expect(w, contains('reflexiv = nein'));
     });
+    test('reflexiv: nur nein | optional | obligatorisch', () {
+      List<String> warnungen(String wert) {
+        final k = gueltigesVerb();
+        k['details'] = <String, dynamic>{
+          ...(k['details'] as Map),
+          'reflexiv': wert,
+        };
+        return vokabPruefeKarte(k)
+            .warnungen
+            .where((w) => w.contains('reflexiv «'))
+            .toList();
+      }
+
+      for (final ok in vokabReflexivWerte) {
+        expect(warnungen(ok), isEmpty);
+      }
+      expect(warnungen('echt'), hasLength(1));
+    });
     test('kasus_rollen: Teil muss im Satz stehen', () {
       final k = gueltigesVerb();
       k['beispiele'] = <Map<String, dynamic>>[

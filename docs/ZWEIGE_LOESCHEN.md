@@ -123,3 +123,4 @@
 - `temp/oesd-c1-grammatik` (2026-12-23 gemergt: Grammatik ÖSD C1 aus Lukas' Skript)
 - `temp/deck1010-liste` (2026-12-23 gemergt: Deck 1010 — Satzkarten, Buch, Liste = Wortschatz mit Filter)
 - `temp/deck1010-uebungen` (2026-12-23 gemergt: Übungen Deck 1010 Redemittel + Wortkarten Runde 1)
+- `temp/deck1010-woerter-9` (2026-12-24 gemergt: Deck 1010 Wortrunde 9 + Prüfung `reflexiv`)

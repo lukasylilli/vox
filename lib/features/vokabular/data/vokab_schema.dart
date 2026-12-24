@@ -198,6 +198,10 @@ const vokabVerbklassen = ['schwach', 'stark', 'gemischt', 'unregelmaessig'];
 /// sich etwas merken ⇒ dativ).
 const vokabReflexivKasus = ['akkusativ', 'dativ'];
 
+/// Verb: erlaubte Werte von `reflexiv` (Prompt, Teil 2 — VERB). Nur bei
+/// «obligatorisch» zeigen Formen und Übungen «sich».
+const vokabReflexivWerte = ['nein', 'optional', 'obligatorisch'];
+
 /// Konjunktion: Bedeutungskategorien (Deck «Satzkonnektoren», 11 Rollen
 /// ohne «correlative» — das ist «zweiteilig»).
 const vokabBedeutungskategorien = [
@@ -239,6 +243,11 @@ void _pruefeRegel22(String label, String wortart, Map details,
     final ab = details['ablaut'];
     if (ab != null && (ab is! String || !vokabAblautMuster.hasMatch(ab))) {
       warnungen.add('[$label] ablaut «$ab» ungültig (z. B. «i-a-u»)');
+    }
+    final refl = details['reflexiv'];
+    if (refl != null && !vokabReflexivWerte.contains(refl)) {
+      warnungen.add('[$label] reflexiv «$refl» unbekannt '
+          '(${vokabReflexivWerte.join(' | ')})');
     }
     final rk = details['reflexivpronomen_kasus'];
     if (rk != null && !vokabReflexivKasus.contains(rk)) {

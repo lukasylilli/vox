@@ -1,0 +1,137 @@
+{
+  "schema": "3.0",
+  "id": "praeposition_hinter",
+  "wort": "hinter",
+  "homograph": null,
+  "wortart": "praeposition",
+  "uebersetzung": {
+    "fa": [
+      "پشتِ"
+    ],
+    "en": [
+      "behind"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Satzbau"
+  ],
+  "ipa": "ˈhɪntɐ",
+  "anmerkung": "Wechselpräposition: Wohin? + Akkusativ · Wo? + Dativ.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Der Garten ist hinter dem Haus.",
+      "uebersetzung": {
+        "fa": "باغ پشت خانه است.",
+        "en": "The garden is behind the house."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Er stellte das Rad hinter das Haus, damit es niemand sieht.",
+      "uebersetzung": {
+        "fa": "دوچرخه را پشت خانه گذاشت تا کسی آن را نبیند.",
+        "en": "He put the bike behind the house so that nobody would see it."
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "vor",
+      "uebersetzung": {
+        "fa": "جلویِ",
+        "en": "in front of"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "kasus": "wechsel",
+    "bedeutungen": [
+      {
+        "kategorie": "lokal",
+        "bedeutung": "auf der Rückseite, auf der abgewandten Seite",
+        "beispiel": "Die Sonne ist hinter den Wolken.",
+        "uebersetzung": {
+          "fa": "خورشید پشت ابرهاست.",
+          "en": "The sun is behind the clouds."
+        }
+      }
+    ],
+    "wechsel_beispielpaar": {
+      "wohin_akk": "Ich gehe hinter das Haus.",
+      "wo_dat": "Ich stehe hinter dem Haus."
+    },
+    "feste_verbindungen": [],
+    "verschmelzungen": [
+      "hinter + dem = hinterm (umgangssprachlich)",
+      "hinter + das = hinters (umgangssprachlich)"
+    ],
+    "kontrast": null,
+    "register": "neutral"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "vor",
+        "wortart": "praeposition",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "جلویِ، مقابلِ",
+          "en": "in front of"
+        },
+        "id_ref": "praeposition_vor"
+      },
+      {
+        "wort": "hinten",
+        "wortart": "adverb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "عقب، پشت",
+          "en": "at the back, behind"
+        },
+        "id_ref": "adverb_hinten"
+      },
+      {
+        "wort": "das Haus",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خانه، ساختمان",
+          "en": "house, building"
+        },
+        "id_ref": "nomen_haus"
+      },
+      {
+        "wort": "der Schatten",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سایه",
+          "en": "shadow, shade"
+        },
+        "id_ref": "nomen_schatten"
+      },
+      {
+        "wort": "verstecken",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پنهان کردن، قایم شدن",
+          "en": "to hide"
+        },
+        "id_ref": "verb_verstecken"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
