@@ -33,6 +33,15 @@ const festeGruppen = <String, String>{
   'redemittel_1010': '1010 Redemittel',
 };
 
+/// Auswendiglernen-Deck (Thema) → Grammatik-Lektionen (slug), deren Übungen
+/// auch unter dem Thema des Decks stehen (Lukas 2026-12-24: der Übungs-Knopf
+/// des Decks Modalverben zeigt auch die Grammatik-Übungen). Nur eine zweite
+/// Zuordnung: jede Übung bleibt EINMAL in der Sammlung, im Leitner weiter
+/// unter «Übungen › Niveau › Grammatik».
+const deckGrammatikLektionen = <String, Set<String>>{
+  'modalverben': {'modalverben', 'modalverben-vertiefung'},
+};
+
 /// Eine feste Übung, eingeordnet — in der Reihenfolge ihrer Quelle.
 typedef FesteUebungEingabe = ({
   /// «<quelle>/<id>» (GrammatikUebung.schluessel)

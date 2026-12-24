@@ -26,7 +26,9 @@
 //          nur für Wort-Übungen), Übungsart = `g_<art>`. Grammatik: Filter
 //          «Grammatik» = Lektion (slug); Deck-Quiz: Filter «Thema» = Deck.
 //          In jedem Niveau: erst die Wort-Übungen, dann Grammatik, dann die
-//          Decks (Reihenfolge von festeGruppen). [rang] gilt für alles (die
+//          Decks (Reihenfolge von festeGruppen). Grammatik-Lektionen eines
+//          Decks (deckGrammatikLektionen) haben zusätzlich dessen Thema.
+//          [rang] gilt für alles (die
 //          Reihenfolge im Leitner).
 //
 // ⚠️ Reines Dart (kein Flutter) — test/uebungen_katalog_test.dart.
@@ -69,6 +71,15 @@ extension UebungEintragX on UebungEintrag {
 
   /// Grammatik-Lektion (slug) — '' sonst.
   String get grammatikLektion => istGrammatik ? unter : '';
+
+  /// Themen (Decks) einer festen Übung: ihr Deck bzw. bei Grammatik die
+  /// Decks aus [deckGrammatikLektionen].
+  Iterable<String> get festeThemen => istGrammatik
+      ? [
+          for (final d in deckGrammatikLektionen.entries)
+            if (d.value.contains(unter)) d.key,
+        ]
+      : [gruppe];
 
   /// Schlüssel für Leitner und Reihenfolge: Karte bzw. feste Übung.
   String get schluessel => istFest ? fest : wortId;
@@ -391,7 +402,7 @@ class UebungenFilter {
     }
     if (ohne != UebungenBereich.thema && themen.isNotEmpty) {
       if (e.istFest) {
-        if (e.istGrammatik || !themen.contains(e.gruppe)) return false;
+        if (!e.festeThemen.any(themen.contains)) return false;
       } else {
         final t = k.themenJeWort[e.wortId] ?? const <String>{};
         if (!themen.any(t.contains)) return false;
@@ -416,7 +427,7 @@ Iterable<String> uebungWerte(
           for (final l in k.lektionenVon(e, themen)) '$l',
         ],
       UebungenBereich.thema => e.istFest
-          ? [if (!e.istGrammatik) e.gruppe]
+          ? e.festeThemen
           : k.themenJeWort[e.wortId] ?? const <String>{},
       UebungenBereich.grammatik => [if (e.istGrammatik) e.grammatikLektion],
       UebungenBereich.art => [e.uebung],

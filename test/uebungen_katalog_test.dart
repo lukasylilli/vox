@@ -270,6 +270,57 @@ void main() {
         .containsKey('0'), isFalse);
   });
 
+  // Lukas 2026-12-24: der Übungs-Knopf des Decks Modalverben zeigt auch die
+  // Übungen der beiden Grammatik-Lektionen — dieselben, keine Kopie.
+  test('Thema Modalverben: auch die Grammatik-Übungen, jede einmal', () {
+    final g = uebungenKatalogBerechnen(
+      std: std,
+      byId: byId,
+      buecher: const [
+        (id: 'modalverben', name: 'Modalverben', woerter: ['v_a1_00']),
+      ],
+      feste: [
+        ...feste,
+        fe('modalverben/ex-1', 'grammatik', 'fillBlank', 'a1',
+            unter: 'modalverben'),
+        fe('modalverben-vertiefung/ex-1', 'grammatik', 'fillBlank', 'b1',
+            unter: 'modalverben-vertiefung'),
+      ],
+    );
+    const thema = UebungenFilter(themen: {'modalverben'});
+    final liste = uebungenFiltern(g, thema);
+    expect([for (final e in liste) if (e.istFest) e.fest],
+        ['modalverben/ex-1', 'modalverben-vertiefung/ex-1']);
+    expect({for (final e in liste) if (!e.istFest) e.wortId}, {'v_a1_00'});
+    expect(uebungenAnzahlJeWert(g, UebungenFilter.leer, UebungenBereich.thema)
+        ['modalverben'], liste.length);
+    // Im Deck mit dem Filter «Grammatik» allein auswählbar.
+    expect(
+        uebungenFiltern(
+            g,
+            const UebungenFilter(
+                themen: {'modalverben'}, grammatik: {'modalverben'})).length,
+        1);
+    expect(g.eintraege.where((e) => e.fest == 'modalverben/ex-1').length, 1);
+  });
+
+  test('echte Daten: die Grammatik-Lektionen der Decks gibt es', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    final c = ProviderContainer();
+    addTearDown(c.dispose);
+    final f = await c.read(festeUebungenProvider.future);
+    for (final d in deckGrammatikLektionen.entries) {
+      for (final slug in d.value) {
+        final n = f.values
+            .where((x) =>
+                x.eingabe.gruppe == festeGruppeGrammatik &&
+                x.eingabe.unter == slug)
+            .length;
+        expect(n, greaterThan(0), reason: '${d.key} › $slug');
+      }
+    }
+  });
+
   test('Leitner: feste Übungen unter «Übungen › Niveau › Grammatik/Deck»', () {
     final s2 = standardDecksBerechnen(
       karten: karten,
