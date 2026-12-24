@@ -21,21 +21,26 @@ import '../../../core/l10n/app_l10n.dart';
 import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_dialog.dart';
+import '../../auswendiglernen/data/auswendig_decks.dart';
 import '../../pruefungen/controllers/pruefungs_ergebnisse_controller.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../controllers/leitner_controller.dart';
 import '../data/lektion_pruefung.dart';
+import '../data/standard_decks.dart' show standardDeckPraefix;
 import '../data/uebung_fragen.dart';
 import '../widgets/uebung_eingabe.dart';
 
-/// Anzeigename eines Buch-Decks (Prüfungen, Selbstlernen).
-String buchTitel(String buchDeckId) => switch (buchDeckId) {
-      final s when s.endsWith('verben_mit_praepositionen') =>
-        'Verben mit Präpositionen',
-      final s when s.endsWith('nomen_verb_adjektiv_praeposition') =>
-        'Nomen · Verb · Adjektiv + Präposition',
-      _ => buchDeckId,
-    };
+/// Anzeigename eines Buch-Decks (Prüfungen, Selbstlernen) — derselbe Name wie
+/// in Auswendiglernen, einzige Quelle: auswendig_decks.dart.
+String buchTitel(String buchDeckId) {
+  const vorne = '${standardDeckPraefix}buch:';
+  if (!buchDeckId.startsWith(vorne)) return buchDeckId;
+  final thema = buchDeckId.substring(vorne.length);
+  for (final d in [...lernDecks, ...pruefungsDecks]) {
+    if (d.lektionen && d.thema == thema) return d.titleDe;
+  }
+  return thema;
+}
 
 class LektionenScreen extends ConsumerWidget {
   const LektionenScreen({super.key, required this.buchDeckId});

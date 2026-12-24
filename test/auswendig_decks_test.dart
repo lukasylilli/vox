@@ -17,6 +17,10 @@ import 'package:vox/core/router/app_router.dart';
 import 'package:vox/core/services/feature_flags.dart';
 import 'package:vox/features/auswendiglernen/controllers/auswendiglernen_controller.dart';
 import 'package:vox/features/auswendiglernen/data/auswendig_decks.dart';
+import 'package:vox/features/leitner/data/standard_decks.dart'
+    show standardDeckPraefix;
+import 'package:vox/features/leitner/screens/lektion_pruefung_screen.dart'
+    show buchTitel;
 import 'package:vox/features/auswendiglernen/screens/auswendiglernen_home_screen.dart';
 import 'package:vox/features/auswendiglernen/screens/deck_start_screen.dart';
 
@@ -90,6 +94,13 @@ void main() {
     for (final d in decks) {
       expect(d.grammatik, isNotNull, reason: '${d.id}: Grammatik');
       expect(d.pruefung, isNotNull, reason: '${d.id}: Prüfung');
+    }
+  });
+
+  // Bis 2026-12-24 stand bei zwölf Decks die id («std:buch:…») als Name.
+  test('Prüfung: jedes Buch-Deck heißt wie in Auswendiglernen', () {
+    for (final d in alle.where((d) => d.lektionen)) {
+      expect(buchTitel('${standardDeckPraefix}buch:${d.thema}'), d.titleDe);
     }
   });
 
