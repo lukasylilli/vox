@@ -22,8 +22,15 @@ class PruefungsErgebnisseScreen extends ConsumerWidget {
     if (e.art == pruefungsArtLektion) {
       final l = lektionAusSchluessel(e.niveau);
       if (l != null) {
-        return '${buchTitel(l.buchDeckId)} · '
-            '${AppL10n.tf(context, 'lektion_n', {'n': Formatters.digits(l.nummer)})}';
+        final nr = AppL10n.tf(
+            context, 'lektion_n', {'n': Formatters.digits(l.nummer)});
+        return [
+          buchTitel(l.buchDeckId),
+          if (l.niveau case final n? when n.isNotEmpty) n,
+          nr,
+          // Bis 2026-12-24 waren die Lektionen nicht nach Niveau geteilt.
+          if (l.niveau == null) AppL10n.t(context, 'lektion_alte_einteilung'),
+        ].join(' · ');
       }
     }
     if (e.art == pruefungsArtGrammatikNiveau) {

@@ -171,16 +171,20 @@ final heuteMitUebungenProvider =
 
 /// Lektionen eines Buch-Decks für die Prüfung (Lukas 2026-12-07): alle
 /// Karten des Decks (samt Subdecks, ohne Limit) mit mindestens einer Übung,
-/// in Deck-Reihenfolge, zu je 20.
+/// zuerst nach Niveau, darin in Deck-Reihenfolge zu je 20 (2026-12-24).
 final lektionenProvider =
-    FutureProvider.family<List<List<String>>, String>((ref, buchDeckId) async {
+    FutureProvider.family<Map<String, List<List<String>>>, String>(
+        (ref, buchDeckId) async {
   final r = await ref.watch(deckRechnerProvider.future);
   final tabelle = await ref.watch(uebungTabelleProvider.future);
   // Aufdecken (selbst bewertet) ist keine Prüfungsfrage.
   bool hat(String id) =>
       tabelle[id]?.any((u) => !uebungenAufdecken.contains(u)) ?? false;
-  return lektionenBilden(
-      [for (final id in r.alleWoerter(buchDeckId)) if (hat(id)) id]);
+  final byId = await ref.watch(vokabIndexByIdProvider.future);
+  return lektionenJeNiveau(
+    [for (final id in r.alleWoerter(buchDeckId)) if (hat(id)) id],
+    (id) => byId[id]?['niveau'] as String?,
+  );
 });
 
 /// Ist das Wort (Text-id) im Leitner?

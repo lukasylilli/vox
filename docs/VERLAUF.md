@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-24 — آزمون دک‌ها: اول سطح، بعد درس** (طرح تأییدشده‌ی Lukas): هر درس فقط کارت‌های یک سطح را دارد (`lektionenJeNiveau`)، صفحه‌ی آزمون پوشه‌ی A1…C2 دارد. کلید تازه `<deck>@<Niveau>#<n>`، `fassung: 2`؛ نتیجه‌های قبلی در Selbstlernen با «درس‌بندی قبلی» می‌مانند. نگهبان: `test/lektion_pruefung_test.dart`، `test/lektionen_seite_test.dart`. شاخه‌ی `temp/deck-pruefung-niveau`. + ثبت خواسته‌ی تازه: سه تمرین خودکار برای همه‌ی کلمه‌ها (UEBUNGEN «📌»).
 - **2026-12-24 — اصلاح: اسم دک‌ها در بخش آزمون** — ۱۲ دک از ۱۴ دک در Prüfungen، صفحه‌ی درس‌ها و نتیجه‌ها به‌جای اسم، id داشتند («std:buch:…»). حالا اسم از تنها منبع `auswendig_decks.dart` می‌آید؛ نگهبان: `test/auswendig_decks_test.dart`. شاخه‌ی `temp/pruefung-deckname`.
 - **2026-12-24 — دک Goethe B2 Redemittel کامل (کارت‌ها، تمرین‌ها، کلمه‌ها، گرامر از جزوه‌ی PDF Lukas)** ⇒ هر چهار دک Redemittel کامل: ۳۴ `ausdruck_*` + ۲۷ مشترک + ۲۲ کارت جمله، ۱٬۱۳۸ تمرین، ۱۸ کارت کلمه (Duden)، گرامر ۳۸ بخش + ۲ آموزش ویژه. فهرست = Wortschatz با فیلتر؛ دو صفحه‌ی قدیمی حذف. ابزارهای 1010 با `--fuer goethe_b2`. شاخه‌ی `temp/goethe-b2`. UEBUNGEN «۴خ».
 - **2026-12-24 — دک Modalverben: دکمه‌ی «تمرین» تمرین‌های گرامری را هم نشان می‌دهد** (Lukas): ۴۶ تمرین دو درس گرامر زیر موضوع دک، بدون کپی (`deckGrammatikLektionen`). نگهبان: `test/uebungen_katalog_test.dart`. شاخه‌ی `temp/modalverben-grammatik-uebungen`. UEBUNGEN «۴ق».

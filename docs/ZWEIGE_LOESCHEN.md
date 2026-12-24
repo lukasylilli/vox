@@ -129,3 +129,4 @@
 - `temp/modalverben-grammatik-uebungen` (2026-12-24 gemergt: Übungs-Knopf des Decks Modalverben zeigt auch die Grammatik-Übungen)
 - `temp/goethe-b2` (2026-12-24 gemergt: Deck Goethe B2 Redemittel komplett)
 - `temp/pruefung-deckname` (2026-12-24 gemergt: Decknamen in Prüfungen)
+- `temp/deck-pruefung-niveau` (2026-12-24 gemergt: Prüfung der Decks nach Niveau)

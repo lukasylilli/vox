@@ -28,12 +28,32 @@ void main() {
     expect(lektionenBilden(const []), isEmpty);
   });
 
-  test('Schlüssel hin und zurück', () {
-    final s = lektionsSchluessel('std:buch:verben_mit_praepositionen', 3);
-    expect(s, 'std:buch:verben_mit_praepositionen#3');
-    final z = lektionAusSchluessel(s)!;
-    expect(z.buchDeckId, 'std:buch:verben_mit_praepositionen');
-    expect(z.nummer, 3);
+  // Lukas 2026-12-24: zuerst das Niveau, dann die Lektion.
+  test('Lektionen je Niveau: nie gemischt, nichts fehlt, Ordnung A1 … C2', () {
+    const stufen = ['c1', 'A2', 'B1', null];
+    final niveau = {for (var i = 0; i < 100; i++) 'k$i': stufen[i % 4]};
+    final l = lektionenJeNiveau([...niveau.keys], (id) => niveau[id]);
+    expect(l.keys, ['A2', 'B1', 'C1', '']);
+    for (final e in l.entries) {
+      expect(e.value.map((x) => x.length), [20, 5], reason: e.key);
+      for (final id in e.value.expand((x) => x)) {
+        expect((niveau[id] ?? '').toUpperCase(), e.key);
+      }
+    }
+    expect(l['A2']!.first.take(2), ['k1', 'k5']);
+    expect(l.values.expand((x) => x).expand((x) => x).toSet(),
+        niveau.keys.toSet());
+  });
+
+  test('Schlüssel hin und zurück, alte Ergebnisse bleiben lesbar', () {
+    const buch = 'std:buch:verben_mit_praepositionen';
+    final s = lektionsSchluessel(buch, 'B1', 3);
+    expect(s, '$buch@B1#3');
+    expect(lektionAusSchluessel(s),
+        (buchDeckId: buch, niveau: 'B1', nummer: 3));
+    // bis 2026-12-24 ohne Niveau
+    expect(lektionAusSchluessel('$buch#3'),
+        (buchDeckId: buch, niveau: null, nummer: 3));
     expect(lektionAusSchluessel('A1'), isNull);
     expect(lektionAusSchluessel('x#0'), isNull);
     expect(lektionAusSchluessel(null), isNull);
