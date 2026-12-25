@@ -121,7 +121,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 2 | `verb-sein` | Das Verb 'sein' | فعل «sein» (بودن) | A1 | verben | praedikat | LIVE → `/grammatik/lektion/verb-sein` |
 | 3 | `verb-haben` | Das Verb 'haben' | فعل «haben» (داشتن) | A1 | verben | praedikat | LIVE → `/grammatik/lektion/verb-haben` |
 | 4 | `regelmaessige-verben` | Regelmäßige Verben | افعال باقاعده | A1 | verben | praedikat | LIVE → `/grammatik/lektion/regelmaessige-verben` |
-| 5 | `trennbare-verben` | Trennbare Verben | افعال جداشدنی | A1·A2 | verben | praedikat | LIVE → `/trennbar/grammar` |
+| 5 | `trennbare-verben` | Trennbare Verben | افعال جداشدنی | A1 | verben | praedikat | LIVE → `/grammatik/lektion/trennbare-verben` |
 | 6 | `modalverben` | Modalverben | افعال وجهی | A1·A2 | verben | praedikat | LIVE → `/modalverben/grammar` |
 | 7 | `imperativ` | Der Imperativ | حالت امری | A1·A2 | verben | praedikat | LIVE → `/grammatik/lektion/imperativ` |
 | 8 | `perfekt` | Das Perfekt | زمان Perfekt (گذشتهٔ نقلی) | A1·A2 | tempus | praedikat | LIVE → `/grammatik/lektion/perfekt` |
@@ -215,6 +215,13 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `reflexiv-bedeutungswechsel` | Mit 'sich' eine andere Bedeutung: verlassen – sich verlassen auf | با sich معنی دیگر: verlassen – sich verlassen auf | B2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-bedeutungswechsel` |
 | — | `reflexiv-statt-passiv` | 'sich' statt Passiv: Die Tür öffnet sich | sich به‌جای مجهول: Die Tür öffnet sich | B2 | passiv | praedikat | LIVE → `/grammatik/lektion/reflexiv-statt-passiv` |
 | — | `reflexiv-gehoben` | Reflexive Verben in gehobener Sprache: sich einer Sache bedienen | فعل انعکاسی در زبان رسمی: sich einer Sache bedienen | C1 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-gehoben` |
+| — | `trennbar-oder-untrennbar` | Trennbar oder untrennbar? Die Vorsilben | جداشدنی یا جدانشدنی؟ پیشوندها | A2 | verben | praedikat | LIVE → `/grammatik/lektion/trennbar-oder-untrennbar` |
+| — | `trennbar-perfekt` | Perfekt: angerufen, aber verstanden | Perfekt: angerufen ولی verstanden | A2 | verben | praedikat | LIVE → `/grammatik/lektion/trennbar-perfekt` |
+| — | `trennbar-nebensatz-zu` | Nebensatz und 'zu': …, dass ich mitkomme – mitzukommen | جمله‌ی وابسته و zu: …, dass ich mitkomme – mitzukommen | B1 | verben | praedikat | LIVE → `/grammatik/lektion/trennbar-nebensatz-zu` |
+| — | `vorsilben-bedeutung-trennbar` | Was bedeuten ab-, an-, auf-, aus-, ein-, zu-? | ab-، an-، auf-، aus-، ein-، zu- یعنی چه؟ | B1 | verben | praedikat | LIVE → `/grammatik/lektion/vorsilben-bedeutung-trennbar` |
+| — | `vorsilben-bedeutung-untrennbar` | Was bedeuten be-, ent-, er-, ver-, zer-, miss-? | be-، ent-، er-، ver-، zer-، miss- یعنی چه؟ | B2 | verben | praedikat | LIVE → `/grammatik/lektion/vorsilben-bedeutung-untrennbar` |
+| — | `wechselpraefixe` | Mal trennbar, mal nicht: übersetzen, umfahren, wiederholen | گاهی جدا، گاهی نه: übersetzen، umfahren، wiederholen | B2 | verben | praedikat | LIVE → `/grammatik/lektion/wechselpraefixe` |
+| — | `doppelte-vorsilben` | Zwei Vorsilben und Sonderfälle: anerkennen, beauftragen, missverstehen | دو پیشوند و حالت‌های ویژه: anerkennen، beauftragen، missverstehen | C1 | verben | praedikat | LIVE → `/grammatik/lektion/doppelte-vorsilben` |
 | — | `dativ-erste-verben` | Dativ im Alltag: mir, dir, Ihnen | Dativ در زندگی روزمره: mir، dir، Ihnen | A1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativ-erste-verben` |
 | — | `dativ-oder-akkusativ` | Dativ oder Akkusativ? Häufige Fehler | Dativ یا Akkusativ؟ اشتباه‌های رایج | A2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativ-oder-akkusativ` |
 | — | `stellung-dativ-akkusativ` | Dativ und Akkusativ: Stellung im ganzen Satz | جای Dativ و Akkusativ در کل جمله | B1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/stellung-dativ-akkusativ` |
@@ -233,6 +240,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 
 | Datum | Stufe | Änderung |
 |---|---|---|
+| 2026-12-25 | Struktur 2 | Deck «Trennbare und untrennbare Verben»: 8 Lektionen mit je einem Niveau (7 neu, `trennbare-verben` erweitert, alle in `verben-erweitert.json`); `/trennbar/grammar` = `DeckGrammatikScreen`. Titel im Katalog = Titel der Lektion (Wächter `test/eine_quelle_test.dart`). |
 | 2026-12-25 | Struktur 2 | Deck «Reflexivverben»: 10 Lektionen mit je einem Niveau (9 neu, `reflexive-verben` erweitert, alle in `verben-erweitert.json`); `/reflexiv/grammar` = `DeckGrammatikScreen`. |
 | 2026-12-25 | Struktur 2 | Deck «Dativ und Akkusativ Verben»: Grammatik in 11 Lektionen mit je einem Niveau geteilt (8 neu, 3 erweitert, alle in `verbergaenzungen.json`); Eintrag `dativ-verben` aufgelöst; `/dativ-verben/grammar` = `DeckGrammatikScreen` (Lektionen aus dem Katalog). Neues Feld `reihe` (Teil 1, 2, 3 einer Grammatik). |
 | 2026-07-06 | G0/G1 | Map erstellt aus `old files Lukasalmani/1/Grammatik` (84 Kern-Lektionen extrahiert) + 9 Bestands-Einträge verknüpft. Katalog-Infrastruktur mit 4 Sortier-Ansichten implementiert. |

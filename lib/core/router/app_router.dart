@@ -67,7 +67,6 @@ import '../../features/wortschatz/screens/word_detail_screen.dart';
 import '../../features/wortschatz/screens/wortschatz_home_screen.dart';
 import '../../features/konnektoren/screens/konnektoren_grammar_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart';
-import '../../features/trennbar_verben/screens/trennbar_grammar_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_grammar_screen.dart';
 import '../../features/unregelm_verben/screens/unregelm_grammar_screen.dart';
 import '../../features/grammatik/screens/grammar_topic_screen.dart';
@@ -570,7 +569,8 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) => const TrennbarGrammarScreen(),
+          builder: (ctx, _) => 
+              const DeckGrammatikScreen(deckId: 'trennbar_verben'),
         ),
         // Lukas 2026-12-09 (Deck ⑤, 4و): das alte Quiz ist ersetzt durch die
         // Prüfung nach Lektionen, die Detailseite durch die Wortkarte.

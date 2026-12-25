@@ -17,7 +17,14 @@
    "reziproke-verben — sich به معنی یکدیگر: Wir treffen uns",
    "reflexiv-bedeutungswechsel — با sich معنی دیگر: verlassen – sich verlassen auf",
    "reflexiv-statt-passiv — sich به‌جای مجهول: Die Tür öffnet sich",
-   "reflexiv-gehoben — فعل انعکاسی در زبان رسمی: sich einer Sache bedienen"
+   "reflexiv-gehoben — فعل انعکاسی در زبان رسمی: sich einer Sache bedienen",
+   "trennbar-oder-untrennbar — جداشدنی یا جدانشدنی؟ پیشوندها",
+   "trennbar-perfekt — Perfekt: angerufen ولی verstanden",
+   "trennbar-nebensatz-zu — جمله‌ی وابسته و zu: …, dass ich mitkomme – mitzukommen",
+   "vorsilben-bedeutung-trennbar — ab-، an-، auf-، aus-، ein-، zu- یعنی چه؟",
+   "vorsilben-bedeutung-untrennbar — be-، ent-، er-، ver-، zer-، miss- یعنی چه؟",
+   "wechselpraefixe — گاهی جدا، گاهی نه: übersetzen، umfahren، wiederholen",
+   "doppelte-vorsilben — دو پیشوند و حالت‌های ویژه: anerkennen، beauftragen، missverstehen"
   ]
  },
  "lessons": [
@@ -168,8 +175,7 @@
    "titleFA": "افعال جداشدنی",
    "titleEN": "Separable Verbs",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -182,6 +188,33 @@
      "bodyDE": "Trennbare Verben bestehen aus einem Präfix (z.B. auf-, an-, mit-, ein-) und einem Verbstamm. Im Hauptsatz im Präsens und Präteritum steht das Präfix am Satzende, getrennt vom konjugierten Verb.",
      "bodyFA": "افعال جداشدنی از یک پیشوند (مثل auf-، an-، mit-، ein-) و ریشهٔ فعل تشکیل می‌شوند. در جملهٔ اصلی در Präsens و Präteritum، پیشوند در انتهای جمله، جدا از فعل صرف‌شده قرار می‌گیرد.",
      "bodyEN": "Separable verbs consist of a prefix (e.g. auf-, an-, mit-, ein-) and a verb stem. In a main clause in the Present and Simple Past, the prefix goes to the end of the sentence, separated from the conjugated verb."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Das Verb macht eine Klammer",
+     "headingFA": "فعل مثل دو طرف پرانتز",
+     "headingEN": "The verb works like brackets",
+     "bodyDE": "Das Verb steht auf Position 2, die Vorsilbe ganz am Ende. Alles andere steht dazwischen: Ich rufe dich heute Abend an.",
+     "bodyFA": "فعل در جای دوم است و پیشوند آخرِ آخر. بقیه‌ی جمله بین این دو می‌آید: Ich rufe … an. (زنگ می‌زنم.)",
+     "bodyEN": "The verb is in position 2, the prefix at the very end. Everything else goes in between: Ich rufe … an. (I call.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Fragen und Bitten",
+     "headingFA": "سؤال و خواهش",
+     "headingEN": "Questions and requests",
+     "bodyDE": "Auch hier steht die Vorsilbe am Ende: Kommst du mit? Wann fängt der Film an? Mach bitte die Tür zu!",
+     "bodyFA": "در سؤال و امر هم پیشوند آخر می‌آید: Kommst du mit? (تو هم می‌آیی؟) Mach bitte die Tür zu! (لطفاً در را ببند!)",
+     "bodyEN": "In questions and requests the prefix is at the end too: Kommst du mit? (Are you coming along?) Mach bitte die Tür zu! (Please close the door!)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Mit Modalverb zusammen",
+     "headingFA": "با فعل وجهی سر هم",
+     "headingEN": "Together with a modal verb",
+     "bodyDE": "Nach müssen, können, wollen, möchten bleibt das Verb zusammen und steht am Ende: Ich muss dich anrufen.",
+     "bodyFA": "بعد از müssen، können، wollen، möchten فعل جدا نمی‌شود و یک‌تکه آخر جمله می‌آید: Ich muss dich anrufen. (باید به تو زنگ بزنم.)",
+     "bodyEN": "After müssen, können, wollen, möchten the verb stays in one piece at the end: Ich muss dich anrufen. (I have to call you.)"
     }
    ],
    "examples": [
@@ -214,9 +247,9 @@
     },
     {
      "id": "ex-5",
-     "german": "Er hat gestern seinen Koffer ausgepackt.",
-     "meaningFA": "او دیروز چمدانش را باز کرد.",
-     "meaningEN": "He unpacked his suitcase yesterday."
+     "german": "Er packt am Abend seinen Koffer aus.",
+     "meaningFA": "او شب چمدانش را باز می‌کند.",
+     "meaningEN": "He unpacks his suitcase in the evening."
     },
     {
      "id": "ex-6",
@@ -225,16 +258,133 @@
      "meaningEN": "The children are putting on their shoes."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Wichtige trennbare Verben",
+     "titleFA": "فعل‌های جداشدنی مهم",
+     "titleEN": "Important separable verbs",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "abfahren",
+       "cells": [
+        "Der Zug fährt um 9 Uhr ab."
+       ]
+      },
+      {
+       "rowLabel": "abholen",
+       "cells": [
+        "Ich hole dich ab."
+       ]
+      },
+      {
+       "rowLabel": "anfangen",
+       "cells": [
+        "Der Kurs fängt an."
+       ]
+      },
+      {
+       "rowLabel": "ankommen",
+       "cells": [
+        "Ich komme um 9 Uhr an."
+       ]
+      },
+      {
+       "rowLabel": "anrufen",
+       "cells": [
+        "Ruf mich an!"
+       ]
+      },
+      {
+       "rowLabel": "anziehen",
+       "cells": [
+        "Zieh deine Jacke an!"
+       ]
+      },
+      {
+       "rowLabel": "aufmachen",
+       "cells": [
+        "Mach das Fenster auf!"
+       ]
+      },
+      {
+       "rowLabel": "aufstehen",
+       "cells": [
+        "Ich stehe früh auf."
+       ]
+      },
+      {
+       "rowLabel": "mitkommen",
+       "cells": [
+        "Kommst du mit?"
+       ]
+      },
+      {
+       "rowLabel": "zumachen",
+       "cells": [
+        "Mach bitte die Tür zu!"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Wo steht die Vorsilbe?",
+     "titleFA": "پیشوند کجاست؟",
+     "titleEN": "Where is the prefix?",
+     "style": "simple",
+     "columns": [
+      "Satz",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Aussage",
+       "cells": [
+        "Ich stehe um sechs auf."
+       ]
+      },
+      {
+       "rowLabel": "Frage",
+       "cells": [
+        "Stehst du früh auf?"
+       ]
+      },
+      {
+       "rowLabel": "Bitte",
+       "cells": [
+        "Steh bitte auf!"
+       ]
+      },
+      {
+       "rowLabel": "Modalverb",
+       "cells": [
+        "Ich muss früh aufstehen."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
-    "unregelmaessige-verben",
-    "reflexive-verben"
+    "trennbar-oder-untrennbar",
+    "trennbar-perfekt"
    ],
    "exerciseSlugs": [
     "ex-trenn-1",
     "ex-trenn-2",
     "ex-trenn-3",
-    "ex-trenn-4"
+    "ex-trenn-5",
+    "ex-trenn-6",
+    "ex-trenn-7",
+    "ex-trenn-8",
+    "ex-trenn-9",
+    "ex-trenn-10",
+    "ex-trenn-11"
    ]
   },
   {
@@ -2451,6 +2601,1303 @@
     "ex-reflgeh-8",
     "ex-reflgeh-9"
    ]
+  },
+  {
+   "id": "trennbar-oder-untrennbar",
+   "slug": "trennbar-oder-untrennbar",
+   "titleDE": "Trennbar oder untrennbar? Die Vorsilben",
+   "titleFA": "جداشدنی یا جدانشدنی؟ پیشوندها",
+   "titleEN": "Separable or Inseparable? The Prefixes",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Diese Vorsilben sind immer trennbar",
+     "headingFA": "این پیشوندها همیشه جدا می‌شوند",
+     "headingEN": "These prefixes are always separable",
+     "bodyDE": "ab, an, auf, aus, bei, ein, fest, her, hin, los, mit, nach, vor, weg, weiter, zu, zurück, zusammen. Viele davon sind auch allein ein Wort.",
+     "bodyFA": "این پیشوندها همیشه جدا می‌شوند. خیلی‌هایشان به‌تنهایی هم یک کلمه‌اند، مثلاً حرف اضافه (mit، auf) یا قید (weg، zurück). این نشانه‌ی خوبی برای تشخیص است.",
+     "bodyEN": "These prefixes are always separable. Many of them are words of their own, e.g. prepositions (mit, auf) or adverbs (weg, zurück). That is a good clue."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Acht Vorsilben sind nie trennbar",
+     "headingFA": "هشت پیشوند هرگز جدا نمی‌شوند",
+     "headingEN": "Eight prefixes are never separable",
+     "bodyDE": "be-, emp-, ent-, er-, ge-, miss-, ver-, zer-. Sie sind keine eigenen Wörter. Das Verb bleibt immer zusammen: Ich verstehe dich nicht.",
+     "bodyFA": "be-، emp-، ent-، er-، ge-، miss-، ver-، zer- به‌تنهایی کلمه نیستند. فعل در هیچ جمله و زمانی جدا نمی‌شود: Ich verstehe dich nicht. (حرفت را نمی‌فهمم.)",
+     "bodyEN": "be-, emp-, ent-, er-, ge-, miss-, ver-, zer- are not words of their own. The verb never splits, in any sentence or tense: Ich verstehe dich nicht. (I don't understand you.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Hör auf die Betonung",
+     "headingFA": "به تکیه گوش کن",
+     "headingEN": "Listen to the stress",
+     "bodyDE": "Trennbar: Die Vorsilbe ist betont: ANrufen, AUFstehen. Untrennbar: Das Verb ist betont: verSTEHen, beSUchen.",
+     "bodyFA": "جداشدنی ⇐ پیشوند محکم گفته می‌شود: ANrufen، AUFstehen. جدانشدنی ⇐ خود فعل محکم گفته می‌شود: verSTEHen، beSUchen.",
+     "bodyEN": "Separable ⇒ the prefix is stressed: ANrufen, AUFstehen. Inseparable ⇒ the verb is stressed: verSTEHen, beSUchen."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Im Wörterbuch",
+     "headingFA": "در لغت‌نامه",
+     "headingEN": "In the dictionary",
+     "bodyDE": "Viele Wörterbücher zeigen die Trennung mit einem Strich: an|kommen. Einige Vorsilben (über, um, unter, durch …) sind mal trennbar, mal nicht. Das lernst du später.",
+     "bodyFA": "خیلی از لغت‌نامه‌ها جای جدا شدن را با یک خط نشان می‌دهند: an|kommen. چند پیشوند (über، um، unter، durch …) گاهی جدا می‌شوند و گاهی نه؛ این در درس B2 می‌آید.",
+     "bodyEN": "Many dictionaries mark the split with a line: an|kommen. A few prefixes (über, um, unter, durch …) are sometimes separable and sometimes not; that comes in the B2 lesson."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich rufe dich heute Abend an.",
+     "meaningFA": "امشب به تو زنگ می‌زنم.",
+     "meaningEN": "I'll call you tonight.",
+     "noteDE": "trennbar",
+     "noteFA": "جداشدنی",
+     "noteEN": "separable"
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich verstehe dich nicht.",
+     "meaningFA": "حرفت را نمی‌فهمم.",
+     "meaningEN": "I don't understand you.",
+     "noteDE": "untrennbar",
+     "noteFA": "جدانشدنی",
+     "noteEN": "inseparable"
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir besuchen unsere Freunde.",
+     "meaningFA": "به دیدن دوستانمان می‌رویم.",
+     "meaningEN": "We visit our friends.",
+     "noteDE": "untrennbar",
+     "noteFA": "جدانشدنی",
+     "noteEN": "inseparable"
+    },
+    {
+     "id": "ex-4",
+     "german": "Das Baby schläft schnell ein.",
+     "meaningFA": "بچه زود به خواب می‌رود.",
+     "meaningEN": "The baby falls asleep quickly.",
+     "noteDE": "trennbar",
+     "noteFA": "جداشدنی",
+     "noteEN": "separable"
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich verkaufe mein Fahrrad.",
+     "meaningFA": "دوچرخه‌ام را می‌فروشم.",
+     "meaningEN": "I'm selling my bicycle.",
+     "noteDE": "untrennbar",
+     "noteFA": "جدانشدنی",
+     "noteEN": "inseparable"
+    },
+    {
+     "id": "ex-6",
+     "german": "Mein Vater kommt um sechs zurück.",
+     "meaningFA": "پدرم ساعت شش برمی‌گردد.",
+     "meaningEN": "My father comes back at six.",
+     "noteDE": "trennbar",
+     "noteFA": "جداشدنی",
+     "noteEN": "separable"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Untrennbar: die acht Vorsilben",
+     "titleFA": "جدانشدنی: هشت پیشوند",
+     "titleEN": "Inseparable: the eight prefixes",
+     "style": "simple",
+     "columns": [
+      "Vorsilbe",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "be-",
+       "cells": [
+        "Ich bezahle die Rechnung."
+       ]
+      },
+      {
+       "rowLabel": "emp-",
+       "cells": [
+        "Ich empfehle dir das Buch."
+       ]
+      },
+      {
+       "rowLabel": "ent-",
+       "cells": [
+        "Wir entscheiden das morgen."
+       ]
+      },
+      {
+       "rowLabel": "er-",
+       "cells": [
+        "Er erzählt eine Geschichte."
+       ]
+      },
+      {
+       "rowLabel": "ge-",
+       "cells": [
+        "Das Rad gehört mir."
+       ]
+      },
+      {
+       "rowLabel": "miss-",
+       "cells": [
+        "Du missverstehst mich."
+       ]
+      },
+      {
+       "rowLabel": "ver-",
+       "cells": [
+        "Ich vergesse nie etwas."
+       ]
+      },
+      {
+       "rowLabel": "zer-",
+       "cells": [
+        "Das Glas zerbricht."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Gleiches Verb, andere Vorsilbe",
+     "titleFA": "یک فعل، پیشوندهای مختلف",
+     "titleEN": "Same verb, different prefix",
+     "style": "simple",
+     "columns": [
+      "trennbar",
+      "untrennbar"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Ich komme an.",
+       "cells": [
+        "Ich bekomme Post."
+       ]
+      },
+      {
+       "rowLabel": "Ich kaufe ein.",
+       "cells": [
+        "Ich verkaufe das Auto."
+       ]
+      },
+      {
+       "rowLabel": "Ich stehe auf.",
+       "cells": [
+        "Ich verstehe das."
+       ]
+      },
+      {
+       "rowLabel": "Ich suche ein Hemd aus.",
+       "cells": [
+        "Ich besuche dich."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "trennbare-verben",
+    "trennbar-perfekt"
+   ],
+   "exerciseSlugs": [
+    "ex-trennart-1",
+    "ex-trennart-2",
+    "ex-trennart-3",
+    "ex-trennart-4",
+    "ex-trennart-5",
+    "ex-trennart-6",
+    "ex-trennart-7",
+    "ex-trennart-8",
+    "ex-trennart-9"
+   ]
+  },
+  {
+   "id": "trennbar-perfekt",
+   "slug": "trennbar-perfekt",
+   "titleDE": "Perfekt: angerufen, aber verstanden",
+   "titleFA": "Perfekt: angerufen ولی verstanden",
+   "titleEN": "Perfect: angerufen but verstanden",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Trennbar: 'ge' in der Mitte",
+     "headingFA": "جداشدنی: ge وسط",
+     "headingEN": "Separable: 'ge' in the middle",
+     "bodyDE": "Bei trennbaren Verben steht 'ge' zwischen Vorsilbe und Verb: an-ge-rufen, mit-ge-kommen, ein-ge-kauft. Man schreibt es in einem Wort.",
+     "bodyFA": "در فعل جداشدنی «ge» بین پیشوند و فعل می‌آید و همه سر هم نوشته می‌شود: angerufen، mitgekommen، eingekauft.",
+     "bodyEN": "With separable verbs 'ge' goes between prefix and verb, written as one word: angerufen, mitgekommen, eingekauft."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Untrennbar: kein 'ge'",
+     "headingFA": "جدانشدنی: بدون ge",
+     "headingEN": "Inseparable: no 'ge'",
+     "bodyDE": "Nach be-, emp-, ent-, er-, ge-, miss-, ver-, zer- gibt es kein zusätzliches 'ge': verstanden, besucht, bekommen, vergessen.",
+     "bodyFA": "بعد از هشت پیشوند جدانشدنی «ge» اضافه نمی‌شود: verstanden، besucht، bekommen (نه «begekommen»)، vergessen.",
+     "bodyEN": "After the eight inseparable prefixes no 'ge' is added: verstanden, besucht, bekommen (not 'begekommen'), vergessen."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "haben oder sein?",
+     "headingFA": "haben یا sein؟",
+     "headingEN": "haben or sein?",
+     "bodyDE": "Bewegung oder Veränderung ⇒ sein: Ich bin aufgestanden. Der Zug ist angekommen. Sonst haben: Ich habe dich angerufen. Achtung: stehen – hat gestanden, aber aufstehen – ist aufgestanden.",
+     "bodyFA": "حرکت یا تغییر حالت ⇐ sein: Ich bin aufgestanden. (بیدار شدم.) Der Zug ist angekommen. (قطار رسید.) بقیه haben. حواست باشد: stehen با haben، ولی aufstehen با sein.",
+     "bodyEN": "Movement or change ⇒ sein: Ich bin aufgestanden. (I got up.) Der Zug ist angekommen. (The train arrived.) Otherwise haben. Careful: stehen takes haben, but aufstehen takes sein."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich habe dich gestern angerufen.",
+     "meaningFA": "دیروز به تو زنگ زدم.",
+     "meaningEN": "I called you yesterday."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich habe dich nicht verstanden.",
+     "meaningFA": "حرفت را نفهمیدم.",
+     "meaningEN": "I didn't understand you."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ich bin mitgekommen.",
+     "meaningFA": "من هم آمدم.",
+     "meaningEN": "I came along."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich habe ein Geschenk bekommen.",
+     "meaningFA": "یک هدیه دریافت کردم.",
+     "meaningEN": "I got a present."
+    },
+    {
+     "id": "ex-5",
+     "german": "Mir ist die Brille zerbrochen.",
+     "meaningFA": "عینکم شکست.",
+     "meaningEN": "My glasses broke."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir haben viel eingekauft.",
+     "meaningFA": "خیلی خرید کردیم.",
+     "meaningEN": "We bought a lot."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Partizip II",
+     "titleFA": "Partizip II",
+     "titleEN": "Past participle",
+     "style": "simple",
+     "columns": [
+      "trennbar",
+      "untrennbar"
+     ],
+     "rows": [
+      {
+       "rowLabel": "anrufen – angerufen",
+       "cells": [
+        "verstehen – verstanden"
+       ]
+      },
+      {
+       "rowLabel": "einkaufen – eingekauft",
+       "cells": [
+        "verkaufen – verkauft"
+       ]
+      },
+      {
+       "rowLabel": "aufmachen – aufgemacht",
+       "cells": [
+        "bezahlen – bezahlt"
+       ]
+      },
+      {
+       "rowLabel": "mitkommen – mitgekommen",
+       "cells": [
+        "bekommen – bekommen"
+       ]
+      },
+      {
+       "rowLabel": "aufstehen – aufgestanden",
+       "cells": [
+        "entscheiden – entschieden"
+       ]
+      },
+      {
+       "rowLabel": "ansehen – angesehen",
+       "cells": [
+        "vergessen – vergessen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "perfekt",
+    "trennbar-oder-untrennbar"
+   ],
+   "exerciseSlugs": [
+    "ex-trenn-4",
+    "ex-trennperf-1",
+    "ex-trennperf-2",
+    "ex-trennperf-3",
+    "ex-trennperf-4",
+    "ex-trennperf-5",
+    "ex-trennperf-6",
+    "ex-trennperf-7",
+    "ex-trennperf-8"
+   ]
+  },
+  {
+   "id": "trennbar-nebensatz-zu",
+   "slug": "trennbar-nebensatz-zu",
+   "titleDE": "Nebensatz und 'zu': …, dass ich mitkomme – mitzukommen",
+   "titleFA": "جمله‌ی وابسته و zu: …, dass ich mitkomme – mitzukommen",
+   "titleEN": "Subordinate Clause and 'zu': …, dass ich mitkomme – mitzukommen",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Im Nebensatz wieder zusammen",
+     "headingFA": "در جمله‌ی وابسته دوباره سر هم",
+     "headingEN": "Together again in the subordinate clause",
+     "bodyDE": "Das konjugierte Verb steht am Ende und trifft dort seine Vorsilbe. Man schreibt ein Wort: Der Zug fährt um 9 Uhr ab. – …, weil der Zug um 9 Uhr abfährt.",
+     "bodyFA": "بعد از dass، weil، wenn، ob … فعل صرف‌شده آخر می‌رود و به پیشوندش می‌چسبد: …, weil der Zug um 9 Uhr abfährt. (چون قطار ساعت ۹ حرکت می‌کند.)",
+     "bodyEN": "After dass, weil, wenn, ob … the conjugated verb goes to the end and joins its prefix: …, weil der Zug um 9 Uhr abfährt. (because the train leaves at 9.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "'zu' in der Mitte",
+     "headingFA": "zu وسط",
+     "headingEN": "'zu' in the middle",
+     "bodyDE": "Bei trennbaren Verben steht 'zu' zwischen Vorsilbe und Verb, alles in einem Wort: mitzukommen, anzurufen, aufzustehen.",
+     "bodyFA": "در فعل جداشدنی «zu» بین پیشوند و فعل می‌آید و همه یک کلمه است: mitzukommen، anzurufen، aufzustehen.",
+     "bodyEN": "With separable verbs 'zu' goes between prefix and verb, all in one word: mitzukommen, anzurufen, aufzustehen."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "'zu' davor",
+     "headingFA": "zu قبل از فعل",
+     "headingEN": "'zu' in front",
+     "bodyDE": "Bei untrennbaren Verben steht 'zu' allein davor: zu bekommen, zu verstehen, zu besuchen.",
+     "bodyFA": "در فعل جدانشدنی «zu» جدا و قبل از فعل می‌آید: zu bekommen، zu verstehen، zu besuchen.",
+     "bodyEN": "With inseparable verbs 'zu' stands separately in front: zu bekommen, zu verstehen, zu besuchen."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Präteritum",
+     "headingFA": "Präteritum",
+     "headingEN": "Simple past",
+     "bodyDE": "Im Hauptsatz trennt sich das Verb auch im Präteritum: Er rief mich gestern an. Im Nebensatz nicht: Als er mich anrief, schlief ich schon.",
+     "bodyFA": "در جمله‌ی اصلی، در Präteritum هم جدا می‌شود: Er rief mich gestern an. (دیروز به من زنگ زد.) ولی در جمله‌ی وابسته نه: Als er mich anrief, …",
+     "bodyEN": "In a main clause the verb splits in the simple past too: Er rief mich gestern an. But not in a subordinate clause: Als er mich anrief, …"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Er will, dass ich mitkomme.",
+     "meaningFA": "او می‌خواهد که من هم بیایم.",
+     "meaningEN": "He wants me to come along."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich weiß nicht, ob sie morgen abfährt.",
+     "meaningFA": "نمی‌دانم آیا او فردا حرکت می‌کند یا نه.",
+     "meaningEN": "I don't know whether she is leaving tomorrow."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ich habe keine Lust mitzukommen.",
+     "meaningFA": "حوصله‌ی همراه‌آمدن ندارم.",
+     "meaningEN": "I don't feel like coming along."
+    },
+    {
+     "id": "ex-4",
+     "german": "Es ist schön, ein Geschenk zu bekommen.",
+     "meaningFA": "هدیه گرفتن چیز خوبی است.",
+     "meaningEN": "It is nice to get a present."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich habe keine Lust, früh aufzustehen.",
+     "meaningFA": "حوصله ندارم زود بیدار شوم.",
+     "meaningEN": "I don't feel like getting up early."
+    },
+    {
+     "id": "ex-6",
+     "german": "Er rief mich gestern an.",
+     "meaningFA": "او دیروز با من تماس گرفت.",
+     "meaningEN": "He called me yesterday."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Ein Verb, alle Formen",
+     "titleFA": "یک فعل، همه‌ی شکل‌ها",
+     "titleEN": "One verb, all forms",
+     "style": "simple",
+     "columns": [
+      "Form",
+      "anrufen",
+      "besuchen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Präsens",
+       "cells": [
+        "ruft … an",
+        "besucht"
+       ]
+      },
+      {
+       "rowLabel": "Präteritum",
+       "cells": [
+        "rief … an",
+        "besuchte"
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "hat angerufen",
+        "hat besucht"
+       ]
+      },
+      {
+       "rowLabel": "Nebensatz",
+       "cells": [
+        "…, dass er anruft",
+        "…, dass er besucht"
+       ]
+      },
+      {
+       "rowLabel": "mit 'zu'",
+       "cells": [
+        "anzurufen",
+        "zu besuchen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "nebensaetze-einfuehrung",
+    "infinitivsaetze"
+   ],
+   "exerciseSlugs": [
+    "ex-trennzu-1",
+    "ex-trennzu-2",
+    "ex-trennzu-3",
+    "ex-trennzu-4",
+    "ex-trennzu-5",
+    "ex-trennzu-6",
+    "ex-trennzu-7",
+    "ex-trennzu-8",
+    "ex-trennzu-9"
+   ]
+  },
+  {
+   "id": "vorsilben-bedeutung-trennbar",
+   "slug": "vorsilben-bedeutung-trennbar",
+   "titleDE": "Was bedeuten ab-, an-, auf-, aus-, ein-, zu-?",
+   "titleFA": "ab-، an-، auf-، aus-، ein-، zu- یعنی چه؟",
+   "titleEN": "What Do ab-, an-, auf-, aus-, ein-, zu- Mean?",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Gegensätze helfen",
+     "headingFA": "متضادها کمک می‌کنند",
+     "headingEN": "Opposites help",
+     "bodyDE": "auf ↔ zu: aufmachen – zumachen. an / ein ↔ aus / ab: anmachen – ausmachen, einschalten – ausschalten. an ↔ ab: ankommen – abfahren. zu ↔ ab: zunehmen – abnehmen.",
+     "bodyFA": "متضادها را جفت‌جفت یاد بگیر: aufmachen – zumachen (باز کردن – بستن) · einschalten – ausschalten (روشن کردن – خاموش کردن) · ankommen – abfahren (رسیدن – حرکت کردن) · zunehmen – abnehmen (چاق شدن – لاغر شدن).",
+     "bodyEN": "Learn the opposites in pairs: aufmachen – zumachen (open – close) · einschalten – ausschalten (switch on – off) · ankommen – abfahren (arrive – depart) · zunehmen – abnehmen (gain – lose weight)."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Richtung",
+     "headingFA": "جهت",
+     "headingEN": "Direction",
+     "bodyDE": "ein- = hinein, aus- = heraus, weg- = fort, zurück- = wieder an den alten Ort, los- = Start: einziehen, ausziehen, weggehen, zurückbringen, losfahren.",
+     "bodyFA": "ein- به داخل، aus- به بیرون، weg- دور شدن، zurück- برگشت به جای قبلی، los- شروع حرکت: einziehen (وارد خانه‌ی تازه شدن)، ausziehen (از خانه رفتن)، weggehen (رفتن)، zurückbringen (برگرداندن)، losfahren (راه افتادن).",
+     "bodyEN": "ein- into, aus- out of, weg- away, zurück- back to the old place, los- start: einziehen (move in), ausziehen (move out), weggehen (go away), zurückbringen (bring back), losfahren (set off)."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Zusammen, danach, vorher",
+     "headingFA": "با هم، دنبال، جلوتر",
+     "headingEN": "Together, after, before",
+     "bodyDE": "mit- = zusammen: mitkommen, mitbringen. nach- = hinterher oder kopieren: nachlaufen, nachmachen. vor- = vor anderen oder vorher: vorlesen, vorschlagen.",
+     "bodyFA": "mit- همراهی: mitkommen (همراه آمدن)، mitbringen (با خود آوردن). nach- دنبال کردن یا تقلید: nachlaufen (دنبال کسی دویدن)، nachmachen (تقلید کردن). vor- جلوی دیگران یا از پیش: vorlesen (بلند خواندن)، vorschlagen (پیشنهاد دادن).",
+     "bodyEN": "mit- together: mitkommen, mitbringen. nach- behind or copying: nachlaufen, nachmachen. vor- in front of others or beforehand: vorlesen (read aloud), vorschlagen (suggest)."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Ein Hinweis, kein Gesetz",
+     "headingFA": "راهنما، نه قانون",
+     "headingEN": "A hint, not a law",
+     "bodyDE": "Viele Verben haben mehrere Bedeutungen: anziehen (Kleidung), abnehmen (dünner werden oder ans Telefon gehen). Schau im Zweifel im Wörterbuch nach.",
+     "bodyFA": "این معنی‌ها فقط راهنما هستند. خیلی از فعل‌ها چند معنی دارند: abnehmen هم «لاغر شدن» است، هم «گوشی را برداشتن». اگر شک داری در لغت‌نامه نگاه کن.",
+     "bodyEN": "These meanings are only a guide. Many verbs have several meanings: abnehmen is 'to lose weight' but also 'to pick up the phone'. If in doubt, check a dictionary."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Schalte bitte den Fernseher ab!",
+     "meaningFA": "لطفاً تلویزیون را خاموش کن!",
+     "meaningEN": "Please switch off the television!"
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir ziehen im Mai in die neue Wohnung ein.",
+     "meaningFA": "اردیبهشت به خانه‌ی تازه می‌رویم.",
+     "meaningEN": "We're moving into the new flat in May."
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Kind macht alles nach.",
+     "meaningFA": "بچه همه چیز را تقلید می‌کند.",
+     "meaningEN": "The child copies everything."
+    },
+    {
+     "id": "ex-4",
+     "german": "Nimm dem Baby die Schere weg!",
+     "meaningFA": "قیچی را از بچه بگیر!",
+     "meaningEN": "Take the scissors away from the baby!"
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich lese dir eine Geschichte vor.",
+     "meaningFA": "برایت یک داستان می‌خوانم.",
+     "meaningEN": "I'll read you a story."
+    },
+    {
+     "id": "ex-6",
+     "german": "Bring das Buch bitte zurück!",
+     "meaningFA": "لطفاً کتاب را برگردان!",
+     "meaningEN": "Please bring the book back!"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Trennbare Vorsilben",
+     "titleFA": "پیشوندهای جداشدنی",
+     "titleEN": "Separable prefixes",
+     "style": "simple",
+     "columns": [
+      "Vorsilbe",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ab-",
+       "cells": [
+        "weg, Ende, aus",
+        "abfahren, abschalten"
+       ]
+      },
+      {
+       "rowLabel": "an-",
+       "cells": [
+        "Start, Kontakt",
+        "anfangen, ankommen, anziehen"
+       ]
+      },
+      {
+       "rowLabel": "auf-",
+       "cells": [
+        "nach oben, offen",
+        "aufstehen, aufmachen"
+       ]
+      },
+      {
+       "rowLabel": "aus-",
+       "cells": [
+        "heraus, Ende",
+        "ausziehen, ausschalten"
+       ]
+      },
+      {
+       "rowLabel": "ein-",
+       "cells": [
+        "hinein",
+        "einziehen, einstellen"
+       ]
+      },
+      {
+       "rowLabel": "mit-",
+       "cells": [
+        "zusammen",
+        "mitkommen, mitbringen"
+       ]
+      },
+      {
+       "rowLabel": "nach-",
+       "cells": [
+        "hinterher, kopieren",
+        "nachlaufen, nachmachen"
+       ]
+      },
+      {
+       "rowLabel": "vor-",
+       "cells": [
+        "vor anderen",
+        "vorschlagen, vorlesen"
+       ]
+      },
+      {
+       "rowLabel": "weg-",
+       "cells": [
+        "fort",
+        "weggehen, wegnehmen"
+       ]
+      },
+      {
+       "rowLabel": "zu-",
+       "cells": [
+        "geschlossen, mehr",
+        "zumachen, zuhören, zunehmen"
+       ]
+      },
+      {
+       "rowLabel": "zurück-",
+       "cells": [
+        "wieder da",
+        "zurückkommen, zurückbringen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "trennbar-oder-untrennbar",
+    "trennbare-verben"
+   ],
+   "exerciseSlugs": [
+    "ex-vorstr-1",
+    "ex-vorstr-2",
+    "ex-vorstr-3",
+    "ex-vorstr-4",
+    "ex-vorstr-5",
+    "ex-vorstr-6",
+    "ex-vorstr-7",
+    "ex-vorstr-8",
+    "ex-vorstr-9"
+   ]
+  },
+  {
+   "id": "vorsilben-bedeutung-untrennbar",
+   "slug": "vorsilben-bedeutung-untrennbar",
+   "titleDE": "Was bedeuten be-, ent-, er-, ver-, zer-, miss-?",
+   "titleFA": "be-، ent-، er-، ver-، zer-، miss- یعنی چه؟",
+   "titleEN": "What Do be-, ent-, er-, ver-, zer-, miss- Mean?",
+   "levels": [
+    "B2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "be-: Das Verb bekommt ein Objekt",
+     "headingFA": "be-: فعل مفعول می‌گیرد",
+     "headingEN": "be-: the verb gets an object",
+     "bodyDE": "be- hat keine feste Bedeutung, aber eine Wirkung: Das Verb hat dann ein Akkusativobjekt ohne Präposition. Wir steigen auf den Berg. – Wir besteigen den Berg.",
+     "bodyFA": "be- معنی ثابتی ندارد، ولی کارش این است که فعل مفعول Akkusativ بدون حرف اضافه بگیرد: Wir steigen auf den Berg. ⇐ Wir besteigen den Berg. (از کوه بالا می‌رویم.)",
+     "bodyEN": "be- has no fixed meaning, but an effect: the verb takes an accusative object without a preposition. Wir steigen auf den Berg. ⇒ Wir besteigen den Berg. (We climb the mountain.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "zer- und miss-: leicht zu merken",
+     "headingFA": "zer- و miss-: راحت",
+     "headingEN": "zer- and miss-: easy",
+     "bodyDE": "zer- = kaputt, in Stücke: zerbrechen, zerreißen. miss- = falsch oder schlecht: missverstehen, missbrauchen, missachten.",
+     "bodyFA": "zer- یعنی خراب و تکه‌تکه: zerbrechen (شکستن)، zerreißen (پاره کردن). miss- یعنی غلط یا بد: missverstehen (بد فهمیدن)، missbrauchen (سوءاستفاده کردن)، missachten (بی‌توجهی کردن).",
+     "bodyEN": "zer- = broken, to pieces: zerbrechen, zerreißen (to tear up). miss- = wrong or bad: missverstehen (to misunderstand), missbrauchen (to misuse), missachten (to disregard)."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "ent- und er-",
+     "headingFA": "ent- و er-",
+     "headingEN": "ent- and er-",
+     "bodyDE": "ent- = weg, heraus oder Beginn: entnehmen, entziehen, entstehen. er- = Ziel oder Ergebnis: erreichen, erfahren; auch bis zum Tod: ertrinken.",
+     "bodyFA": "ent- دور کردن و بیرون آوردن، یا آغاز: entnehmen (برداشتن)، entziehen (گرفتن از کسی)، entstehen (به وجود آمدن). er- رسیدن به هدف و نتیجه: erreichen (رسیدن)، erfahren (باخبر شدن)؛ گاهی تا مرگ: ertrinken (غرق شدن).",
+     "bodyEN": "ent- = away, out or beginning: entnehmen (to take out), entziehen (to withdraw), entstehen (to arise). er- = goal or result: erreichen (to reach), erfahren (to find out); also to death: ertrinken (to drown)."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "ver-: viele Bedeutungen",
+     "headingFA": "ver-: معنی‌های زیاد",
+     "headingEN": "ver-: many meanings",
+     "bodyDE": "Veränderung: verschönern. Weg: verkaufen. Bis zum Ende: verdursten. Falsch, oft mit 'sich': sich verschreiben. Lerne diese Verben einzeln.",
+     "bodyFA": "تغییر: verschönern (زیباتر کردن) · دور شدن: verkaufen (فروختن) · تا آخر: verdursten (از تشنگی مردن) · اشتباه، بیشتر با sich: sich verschreiben (اشتباه نوشتن). این‌ها را فعل به فعل یاد بگیر.",
+     "bodyEN": "Change: verschönern (to beautify) · away: verkaufen (to sell) · to the end: verdursten (to die of thirst) · wrongly, often with 'sich': sich verschreiben (to make a spelling slip). Learn these verbs one by one."
+    },
+    {
+     "id": "block-5",
+     "headingDE": "ge- und emp-",
+     "headingFA": "ge- و emp-",
+     "headingEN": "ge- and emp-",
+     "bodyDE": "Hier erkennt man heute keine Bedeutung mehr: gehören, gefallen, gelingen; empfehlen, empfangen, empfinden. Verwechsle dieses ge- nicht mit dem Partizip: Es hat mir gefallen.",
+     "bodyFA": "امروز معنی خاصی ندارند، پس مثل کلمه‌ی عادی حفظشان کن: gehören، gefallen، gelingen؛ empfehlen، empfangen، empfinden. این ge- را با ge- در Partizip اشتباه نگیر.",
+     "bodyEN": "Today they have no recognizable meaning, so learn them as vocabulary: gehören, gefallen, gelingen; empfehlen, empfangen, empfinden. Don't confuse this ge- with the participle."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wir besteigen den Berg.",
+     "meaningFA": "از کوه بالا می‌رویم.",
+     "meaningEN": "We're climbing the mountain."
+    },
+    {
+     "id": "ex-2",
+     "german": "Du missverstehst mich.",
+     "meaningFA": "منظورم را بد می‌فهمی.",
+     "meaningEN": "You're misunderstanding me."
+    },
+    {
+     "id": "ex-3",
+     "german": "Forscher haben eine neue Tierart entdeckt.",
+     "meaningFA": "پژوهشگران گونه‌ی جانوری تازه‌ای کشف کرده‌اند.",
+     "meaningEN": "Researchers have discovered a new species."
+    },
+    {
+     "id": "ex-4",
+     "german": "Endlich haben wir das Ziel erreicht.",
+     "meaningFA": "بالاخره به هدف رسیدیم.",
+     "meaningEN": "We've finally reached the goal."
+    },
+    {
+     "id": "ex-5",
+     "german": "Die Bilder verschönern den Raum.",
+     "meaningFA": "تابلوها اتاق را زیباتر می‌کنند.",
+     "meaningEN": "The pictures brighten up the room."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wütend zerriss sie den Brief.",
+     "meaningFA": "با عصبانیت نامه را پاره کرد.",
+     "meaningEN": "Angrily she tore up the letter."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Untrennbare Vorsilben",
+     "titleFA": "پیشوندهای جدانشدنی",
+     "titleEN": "Inseparable prefixes",
+     "style": "simple",
+     "columns": [
+      "Vorsilbe",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "be-",
+       "cells": [
+        "mit Akkusativobjekt",
+        "besteigen, bezahlen"
+       ]
+      },
+      {
+       "rowLabel": "ent-",
+       "cells": [
+        "weg, Beginn",
+        "entnehmen, entstehen, entziehen"
+       ]
+      },
+      {
+       "rowLabel": "er-",
+       "cells": [
+        "Ziel, Ergebnis",
+        "erreichen, erfahren, ertrinken"
+       ]
+      },
+      {
+       "rowLabel": "miss-",
+       "cells": [
+        "falsch, schlecht",
+        "missverstehen, missbrauchen"
+       ]
+      },
+      {
+       "rowLabel": "ver-",
+       "cells": [
+        "Änderung, weg, falsch",
+        "verkaufen, verschönern, verschreiben, verdursten"
+       ]
+      },
+      {
+       "rowLabel": "zer-",
+       "cells": [
+        "in Stücke",
+        "zerreißen, zerbrechen"
+       ]
+      },
+      {
+       "rowLabel": "ge-",
+       "cells": [
+        "–",
+        "gehören, gefallen, gelingen"
+       ]
+      },
+      {
+       "rowLabel": "emp-",
+       "cells": [
+        "–",
+        "empfehlen, empfangen, empfinden"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "verbpaare-dativ-akkusativ",
+    "trennbar-oder-untrennbar"
+   ],
+   "exerciseSlugs": [
+    "ex-vorsun-1",
+    "ex-vorsun-2",
+    "ex-vorsun-3",
+    "ex-vorsun-4",
+    "ex-vorsun-5",
+    "ex-vorsun-6",
+    "ex-vorsun-7",
+    "ex-vorsun-8",
+    "ex-vorsun-9"
+   ]
+  },
+  {
+   "id": "wechselpraefixe",
+   "slug": "wechselpraefixe",
+   "titleDE": "Mal trennbar, mal nicht: übersetzen, umfahren, wiederholen",
+   "titleFA": "گاهی جدا، گاهی نه: übersetzen، umfahren، wiederholen",
+   "titleEN": "Sometimes Separable: übersetzen, umfahren, wiederholen",
+   "levels": [
+    "B2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Eine kleine Gruppe",
+     "headingFA": "یک گروه کوچک",
+     "headingEN": "A small group",
+     "bodyDE": "durch-, über-, um-, unter-, voll-, wider- und wieder- können trennbar oder untrennbar sein. hinter- ist fast immer untrennbar: Er hat mich hintergangen.",
+     "bodyFA": "durch-، über-، um-، unter-، voll-، wider- و wieder- بسته به فعل جدا می‌شوند یا نمی‌شوند. hinter- تقریباً همیشه جدانشدنی است: Er hat mich hintergangen. (به من خیانت کرد.)",
+     "bodyEN": "durch-, über-, um-, unter-, voll-, wider- and wieder- can be separable or inseparable. hinter- is almost always inseparable: Er hat mich hintergangen. (He deceived me.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Die Betonung entscheidet",
+     "headingFA": "تکیه تعیین می‌کند",
+     "headingEN": "The stress decides",
+     "bodyDE": "Vorsilbe betont ⇒ trennbar: Der Fährmann setzt uns über. (ÜBERsetzen) Verb betont ⇒ untrennbar: Sie übersetzt den Text. (überSETZen)",
+     "bodyFA": "تکیه روی پیشوند ⇐ جداشدنی: ÜBERsetzen (با قایق به آن طرف بردن). تکیه روی فعل ⇐ جدانشدنی: überSETZen (ترجمه کردن).",
+     "bodyEN": "Prefix stressed ⇒ separable: ÜBERsetzen (to ferry across). Verb stressed ⇒ inseparable: überSETZen (to translate)."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Konkret oder übertragen",
+     "headingFA": "ملموس یا مجازی",
+     "headingEN": "Concrete or figurative",
+     "bodyDE": "Trennbar ist die Bedeutung oft konkret und räumlich, untrennbar oft übertragen. Das hilft, stimmt aber nicht immer: Wir umfahren den Stau ist auch räumlich.",
+     "bodyFA": "شکل جداشدنی اغلب معنی ملموس و مکانی دارد و شکل جدانشدنی معنی مجازی. کمک می‌کند، ولی همیشه درست نیست؛ مثلاً umfahren (دور زدن) جدانشدنی است و باز هم مکانی.",
+     "bodyEN": "The separable form is often concrete and spatial, the inseparable one often figurative. That helps, but it isn't always true: umfahren (to drive around) is inseparable and still spatial."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Man sieht es im Perfekt und mit 'zu'",
+     "headingFA": "در Perfekt و با zu معلوم می‌شود",
+     "headingEN": "You see it in the perfect and with 'zu'",
+     "bodyDE": "Trennbar: hat übergesetzt, überzusetzen. Untrennbar: hat übersetzt, zu übersetzen.",
+     "bodyFA": "جداشدنی: hat übergesetzt · überzusetzen. جدانشدنی: hat übersetzt · zu übersetzen. پس فعل دوگانه را همیشه با معنی و Perfektش حفظ کن.",
+     "bodyEN": "Separable: hat übergesetzt · überzusetzen. Inseparable: hat übersetzt · zu übersetzen. So always learn such a verb with its meaning and perfect."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Er hat das Buch ins Persische übersetzt.",
+     "meaningFA": "او کتاب را به فارسی ترجمه کرده است.",
+     "meaningEN": "He translated the book into Persian.",
+     "noteDE": "überSETZen: untrennbar",
+     "noteFA": "überSETZen: جدانشدنی",
+     "noteEN": "überSETZen: inseparable"
+    },
+    {
+     "id": "ex-2",
+     "german": "Ein Auto fuhr den Radfahrer um.",
+     "meaningFA": "یک ماشین دوچرخه‌سوار را زیر گرفت.",
+     "meaningEN": "A car knocked down the cyclist.",
+     "noteDE": "UMfahren: trennbar",
+     "noteFA": "UMfahren: جداشدنی",
+     "noteEN": "UMfahren: separable"
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir umfahren den Stau.",
+     "meaningFA": "ترافیک را دور می‌زنیم.",
+     "meaningEN": "We're driving around the traffic jam.",
+     "noteDE": "umFAHRen: untrennbar",
+     "noteFA": "umFAHRen: جدانشدنی",
+     "noteEN": "umFAHRen: inseparable"
+    },
+    {
+     "id": "ex-4",
+     "german": "Wir ziehen nach Graz um.",
+     "meaningFA": "به گراتس اسباب‌کشی می‌کنیم.",
+     "meaningEN": "We're moving to Graz.",
+     "noteDE": "UMziehen: trennbar",
+     "noteFA": "UMziehen: جداشدنی",
+     "noteEN": "UMziehen: separable"
+    },
+    {
+     "id": "ex-5",
+     "german": "Können Sie die Frage wiederholen?",
+     "meaningFA": "می‌شود سؤال را تکرار کنید؟",
+     "meaningEN": "Could you repeat the question?",
+     "noteDE": "wiederHOLen: untrennbar",
+     "noteFA": "wiederHOLen: جدانشدنی",
+     "noteEN": "wiederHOLen: inseparable"
+    },
+    {
+     "id": "ex-6",
+     "german": "Ich hole mir mein Buch wieder.",
+     "meaningFA": "کتابم را پس می‌گیرم.",
+     "meaningEN": "I'm getting my book back.",
+     "noteDE": "WIEDERholen: trennbar",
+     "noteFA": "WIEDERholen: جداشدنی",
+     "noteEN": "WIEDERholen: separable"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zwei Verben, gleich geschrieben",
+     "titleFA": "دو فعل با یک نوشتار",
+     "titleEN": "Two verbs, same spelling",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ÜBERsetzen",
+       "cells": [
+        "Die Fähre setzt uns ans andere Ufer über."
+       ]
+      },
+      {
+       "rowLabel": "überSETZen",
+       "cells": [
+        "Sie übersetzt den Text."
+       ]
+      },
+      {
+       "rowLabel": "UMfahren",
+       "cells": [
+        "Er fährt das Schild um."
+       ]
+      },
+      {
+       "rowLabel": "umFAHRen",
+       "cells": [
+        "Er umfährt das Schild."
+       ]
+      },
+      {
+       "rowLabel": "WIEDERholen",
+       "cells": [
+        "Ich hole den Ball wieder."
+       ]
+      },
+      {
+       "rowLabel": "wiederHOLen",
+       "cells": [
+        "Können Sie die Frage bitte wiederholen?"
+       ]
+      },
+      {
+       "rowLabel": "UMziehen",
+       "cells": [
+        "Wir ziehen nächsten Monat nach Graz um."
+       ]
+      },
+      {
+       "rowLabel": "umZIEHen (selten)",
+       "cells": [
+        "Der Himmel hat sich umzogen."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Meist nur eine Möglichkeit",
+     "titleFA": "بیشتر فقط یک حالت",
+     "titleEN": "Usually only one option",
+     "style": "simple",
+     "columns": [
+      "trennbar",
+      "untrennbar"
+     ],
+     "rows": [
+      {
+       "rowLabel": "durchfallen – durchgefallen",
+       "cells": [
+        "durchqueren – durchquert"
+       ]
+      },
+      {
+       "rowLabel": "untergehen – untergegangen",
+       "cells": [
+        "unterschreiben – unterschrieben"
+       ]
+      },
+      {
+       "rowLabel": "volltanken – vollgetankt",
+       "cells": [
+        "vollenden – vollendet"
+       ]
+      },
+      {
+       "rowLabel": "widerspiegeln – widergespiegelt",
+       "cells": [
+        "widersprechen – widersprochen"
+       ]
+      },
+      {
+       "rowLabel": "wiederkommen – wiedergekommen",
+       "cells": [
+        "umarmen – umarmt"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "trennbar-oder-untrennbar",
+    "trennbar-perfekt"
+   ],
+   "exerciseSlugs": [
+    "ex-wechselpraef-1",
+    "ex-wechselpraef-2",
+    "ex-wechselpraef-3",
+    "ex-wechselpraef-4",
+    "ex-wechselpraef-5",
+    "ex-wechselpraef-6",
+    "ex-wechselpraef-7",
+    "ex-wechselpraef-8",
+    "ex-wechselpraef-9"
+   ]
+  },
+  {
+   "id": "doppelte-vorsilben",
+   "slug": "doppelte-vorsilben",
+   "titleDE": "Zwei Vorsilben und Sonderfälle: anerkennen, beauftragen, missverstehen",
+   "titleFA": "دو پیشوند و حالت‌های ویژه: anerkennen، beauftragen، missverstehen",
+   "titleEN": "Two Prefixes and Special Cases: anerkennen, beauftragen, missverstehen",
+   "levels": [
+    "C1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Trennbar vor untrennbar",
+     "headingFA": "جداشدنی قبل از جدانشدنی",
+     "headingEN": "Separable before inseparable",
+     "bodyDE": "Bei anerkennen, aberkennen, vorbereiten trennt sich die erste Vorsilbe, aber im Partizip fehlt 'ge': Die Firma erkennt das Zeugnis an. Sie hat es anerkannt. Mit 'zu': anzuerkennen, vorzubereiten. (In Österreich und der Schweiz auch: Sie anerkennt …)",
+     "bodyFA": "در anerkennen (به رسمیت شناختن)، aberkennen (سلب کردن) و vorbereiten (آماده کردن) پیشوند اول جدا می‌شود، ولی Partizip «ge» ندارد: erkennt … an · hat anerkannt · anzuerkennen. (در اتریش و سوئیس: Sie anerkennt … هم گفته می‌شود.)",
+     "bodyEN": "With anerkennen (to recognize), aberkennen (to deprive of) and vorbereiten (to prepare) the first prefix splits off, but the participle has no 'ge': erkennt … an · hat anerkannt · anzuerkennen. (In Austria and Switzerland also: Sie anerkennt …)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Untrennbar vor trennbar",
+     "headingFA": "جدانشدنی قبل از جداشدنی",
+     "headingEN": "Inseparable before separable",
+     "bodyDE": "Steht be- oder ver- ganz vorn, trennt sich nichts: beauftragen, beabsichtigen, verabreden. Sie beauftragt eine Firma. Sie hat sie beauftragt.",
+     "bodyFA": "اگر be- یا ver- اول باشد، هیچ چیز جدا نمی‌شود: beauftragen (مأمور کردن)، beabsichtigen (قصد داشتن)، verabreden (قرار گذاشتن): Sie beauftragt … · hat beauftragt.",
+     "bodyEN": "If be- or ver- comes first, nothing splits: beauftragen (to commission), beabsichtigen (to intend), verabreden (to arrange): Sie beauftragt … · hat beauftragt."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "miss- ist besonders",
+     "headingFA": "miss- فرق دارد",
+     "headingEN": "miss- is special",
+     "bodyDE": "miss- ist untrennbar, ohne 'ge': missachtet, missbraucht. Aber bei 'missverstehen' liegt die Betonung auf MISS-, und 'zu' steht in der Mitte: misszuverstehen.",
+     "bodyFA": "miss- جدانشدنی است و «ge» ندارد: missachtet، missbraucht. ولی در missverstehen تکیه روی MISS- است و «zu» وسط می‌آید: misszuverstehen.",
+     "bodyEN": "miss- is inseparable, without 'ge': missachtet, missbraucht. But in 'missverstehen' the stress is on MISS-, and 'zu' goes in the middle: misszuverstehen."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Nomen als erster Teil",
+     "headingFA": "اسم به‌عنوان بخش اول",
+     "headingEN": "A noun as the first part",
+     "bodyDE": "teilnehmen und stattfinden sind trennbar: Sie nimmt teil. Es findet statt. frühstücken und handhaben sind nicht trennbar: Wir haben gefrühstückt. Er handhabt das streng.",
+     "bodyFA": "teilnehmen (شرکت کردن) و stattfinden (برگزار شدن) جدا می‌شوند: nimmt … teil · findet … statt. ولی frühstücken (صبحانه خوردن) و handhaben (به کار بستن) جدا نمی‌شوند: hat gefrühstückt.",
+     "bodyEN": "teilnehmen (to take part) and stattfinden (to take place) are separable: nimmt … teil · findet … statt. But frühstücken (to have breakfast) and handhaben (to handle) are not: hat gefrühstückt."
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Vom Verb zum Nomen",
+     "headingFA": "از فعل به اسم",
+     "headingEN": "From verb to noun",
+     "bodyDE": "Beim Nomen bleibt immer alles zusammen: abfahren – die Abfahrt, anrufen – der Anruf, aufstehen – das Aufstehen, anerkennen – die Anerkennung.",
+     "bodyFA": "در اسم همیشه همه چیز سر هم است: abfahren – die Abfahrt (حرکت) · anrufen – der Anruf (تماس) · aufstehen – das Aufstehen (بیدار شدن) · anerkennen – die Anerkennung (به رسمیت شناختن).",
+     "bodyEN": "In the noun everything always stays together: abfahren – die Abfahrt · anrufen – der Anruf · aufstehen – das Aufstehen · anerkennen – die Anerkennung."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Behörde erkennt mein Diplom an.",
+     "meaningFA": "اداره مدرکم را به رسمیت می‌شناسد.",
+     "meaningEN": "The authority recognizes my diploma."
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir haben alles gut vorbereitet.",
+     "meaningFA": "همه چیز را خوب آماده کرده‌ایم.",
+     "meaningEN": "We've prepared everything well."
+    },
+    {
+     "id": "ex-3",
+     "german": "Man hat ihm den Titel aberkannt.",
+     "meaningFA": "عنوانش را از او گرفتند.",
+     "meaningEN": "He was stripped of the title."
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Chefin beauftragt eine Agentur.",
+     "meaningFA": "رئیس یک آژانس را مأمور می‌کند.",
+     "meaningEN": "The boss is commissioning an agency."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Satz ist leicht misszuverstehen.",
+     "meaningFA": "این جمله راحت بد فهمیده می‌شود.",
+     "meaningEN": "The sentence is easy to misunderstand."
+    },
+    {
+     "id": "ex-6",
+     "german": "Die Konferenz findet in Wien statt.",
+     "meaningFA": "کنفرانس در وین برگزار می‌شود.",
+     "meaningEN": "The conference takes place in Vienna."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Alle Formen",
+     "titleFA": "همه‌ی شکل‌ها",
+     "titleEN": "All forms",
+     "style": "simple",
+     "columns": [
+      "Präsens",
+      "Perfekt",
+      "mit 'zu'"
+     ],
+     "rows": [
+      {
+       "rowLabel": "erkennt … an",
+       "cells": [
+        "hat anerkannt",
+        "anzuerkennen"
+       ]
+      },
+      {
+       "rowLabel": "bereitet … vor",
+       "cells": [
+        "hat vorbereitet",
+        "vorzubereiten"
+       ]
+      },
+      {
+       "rowLabel": "beauftragt",
+       "cells": [
+        "hat beauftragt",
+        "zu beauftragen"
+       ]
+      },
+      {
+       "rowLabel": "missversteht",
+       "cells": [
+        "hat missverstanden",
+        "misszuverstehen"
+       ]
+      },
+      {
+       "rowLabel": "nimmt … teil",
+       "cells": [
+        "hat teilgenommen",
+        "teilzunehmen"
+       ]
+      },
+      {
+       "rowLabel": "frühstückt",
+       "cells": [
+        "hat gefrühstückt",
+        "zu frühstücken"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "wechselpraefixe",
+    "trennbar-nebensatz-zu"
+   ],
+   "exerciseSlugs": [
+    "ex-doppelvor-1",
+    "ex-doppelvor-2",
+    "ex-doppelvor-3",
+    "ex-doppelvor-4",
+    "ex-doppelvor-5",
+    "ex-doppelvor-6",
+    "ex-doppelvor-7",
+    "ex-doppelvor-8",
+    "ex-doppelvor-9"
+   ]
   }
  ],
  "exercises": [
@@ -2610,23 +4057,159 @@
    "explanationAfterAnswerEN": "aufräumen means to tidy up."
   },
   {
-   "id": "ex-trenn-4",
+   "id": "ex-trenn-5",
+   "lessonSlug": "trennbare-verben",
+   "type": "multipleChoice",
+   "promptDE": "Wann kommt der Bus in Bregenz ___?",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "auf",
+     "zu",
+     "an",
+     "ein"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "ankommen: kommt … an.",
+   "explanationAfterAnswerFA": "ankommen: kommt … an.",
+   "explanationAfterAnswerEN": "ankommen: kommt … an."
+  },
+  {
+   "id": "ex-trenn-6",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Vorsilbe.",
+   "promptFA": "پیشوند را کامل کن.",
+   "promptEN": "Complete with the prefix.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Vater holt mich vom Bahnhof ___.",
+    "correctAnswer": "ab",
+    "alternatives": [
+     "an",
+     "auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "abholen: holt … ab.",
+   "explanationAfterAnswerFA": "abholen: holt … ab.",
+   "explanationAfterAnswerEN": "abholen: holt … ab."
+  },
+  {
+   "id": "ex-trenn-7",
+   "lessonSlug": "trennbare-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "fängt",
+     "Der",
+     "an",
+     "acht",
+     "um",
+     "Film"
+    ],
+    "correctSentence": "Der Film fängt um acht an."
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Vorsilbe am Ende.",
+   "explanationAfterAnswerFA": "فعل در جای دوم، پیشوند آخر.",
+   "explanationAfterAnswerEN": "Verb in position 2, prefix at the end."
+  },
+  {
+   "id": "ex-trenn-8",
    "lessonSlug": "trennbare-verben",
    "type": "transform",
-   "promptDE": "Wandle den Satz ins Perfekt um.",
-   "promptFA": "جمله را به Perfekt تبدیل کن.",
-   "promptEN": "Transform into the Perfect tense.",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
    "payload": {
     "type": "transform",
-    "sourceSentence": "Er packt seinen Koffer aus.",
-    "instructionDE": "Perfekt-Form.",
-    "instructionFA": "به شکل Perfekt تبدیل کن.",
-    "instructionEN": "Transform to the Perfect tense.",
-    "correctAnswer": "Er hat seinen Koffer ausgepackt."
+    "sourceSentence": "Ich muss früh aufstehen.",
+    "instructionDE": "Schreib den Satz ohne 'müssen'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را بدون «müssen» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence without 'müssen'. Write the whole sentence.",
+    "correctAnswer": "Ich stehe früh auf."
    },
-   "explanationAfterAnswerDE": "Bei trennbaren Verben steht 'ge' zwischen Präfix und Stamm: aus-ge-packt.",
-   "explanationAfterAnswerFA": "در افعال جداشدنی، 'ge' بین پیشوند و ریشه قرار می‌گیرد: aus-ge-packt.",
-   "explanationAfterAnswerEN": "In separable verbs, 'ge' goes between the prefix and the stem: aus-ge-packt."
+   "explanationAfterAnswerDE": "Ohne Modalverb trennt sich das Verb.",
+   "explanationAfterAnswerFA": "بدون فعل وجهی، فعل جدا می‌شود.",
+   "explanationAfterAnswerEN": "Without a modal verb the verb splits."
+  },
+  {
+   "id": "ex-trenn-9",
+   "lessonSlug": "trennbare-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich mache die Tür auf.",
+    "instructionDE": "Benutze 'möchten'. Schreib den ganzen Satz.",
+    "instructionFA": "با «möchten» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Use 'möchten'. Write the whole sentence.",
+    "correctAnswer": "Ich möchte die Tür aufmachen."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb steht das Verb zusammen am Ende.",
+   "explanationAfterAnswerFA": "با فعل وجهی، فعل یک‌تکه آخر می‌آید.",
+   "explanationAfterAnswerEN": "With a modal verb the verb goes to the end in one piece."
+  },
+  {
+   "id": "ex-trenn-10",
+   "lessonSlug": "trennbare-verben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich anrufe dich morgen.",
+     "Ich rufe an dich morgen.",
+     "Ich dich anrufe morgen.",
+     "Ich rufe dich morgen an."
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Die Vorsilbe steht ganz am Ende.",
+   "explanationAfterAnswerFA": "پیشوند آخرِ جمله می‌آید.",
+   "explanationAfterAnswerEN": "The prefix goes to the very end."
+  },
+  {
+   "id": "ex-trenn-11",
+   "lessonSlug": "trennbare-verben",
+   "type": "matching",
+   "promptDE": "Wie geht der Satz zu Ende? Ordne zu.",
+   "promptFA": "جمله چطور تمام می‌شود؟ وصل کن.",
+   "promptEN": "How does the sentence end? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Der Zug fährt um neun",
+      "right": "ab."
+     },
+     {
+      "left": "Ich stehe um sieben",
+      "right": "auf."
+     },
+     {
+      "left": "Zieh bitte deine Jacke",
+      "right": "an!"
+     },
+     {
+      "left": "Kommst du heute Abend",
+      "right": "mit?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "abfahren · aufstehen · anziehen · mitkommen.",
+   "explanationAfterAnswerFA": "abfahren · aufstehen · anziehen · mitkommen.",
+   "explanationAfterAnswerEN": "abfahren · aufstehen · anziehen · mitkommen."
   },
   {
    "id": "ex-reflex-1",
@@ -5348,6 +6931,1402 @@
    "explanationAfterAnswerDE": "sich erfreuen + Genitiv.",
    "explanationAfterAnswerFA": "sich erfreuen + Genitiv.",
    "explanationAfterAnswerEN": "sich erfreuen + genitive."
+  },
+  {
+   "id": "ex-trennart-1",
+   "lessonSlug": "trennbar-oder-untrennbar",
+   "type": "matching",
+   "promptDE": "Trennbar oder untrennbar? Ordne zu.",
+   "promptFA": "جداشدنی یا جدانشدنی؟ وصل کن.",
+   "promptEN": "Separable or inseparable? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "aufmachen",
+      "right": "trennbar"
+     },
+     {
+      "left": "besuchen",
+      "right": "untrennbar"
+     },
+     {
+      "left": "mitkommen",
+      "right": "trennbar"
+     },
+     {
+      "left": "entdecken",
+      "right": "untrennbar"
+     },
+     {
+      "left": "zumachen",
+      "right": "trennbar"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Mach das Fenster auf! Kommst du mit? Mach die Tür zu! – be- und ent- trennt man nie.",
+   "explanationAfterAnswerFA": "Mach das Fenster auf! Kommst du mit? Mach die Tür zu! – be- و ent- هرگز جدا نمی‌شوند.",
+   "explanationAfterAnswerEN": "Mach das Fenster auf! Kommst du mit? Mach die Tür zu! – be- and ent- never split."
+  },
+  {
+   "id": "ex-trennart-2",
+   "lessonSlug": "trennbar-oder-untrennbar",
+   "type": "matching",
+   "promptDE": "Trennbar oder untrennbar? Ordne zu.",
+   "promptFA": "جداشدنی یا جدانشدنی؟ وصل کن.",
+   "promptEN": "Separable or inseparable? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "verkaufen",
+      "right": "untrennbar"
+     },
+     {
+      "left": "einschlafen",
+      "right": "trennbar"
+     },
+     {
+      "left": "missverstehen",
+      "right": "untrennbar"
+     },
+     {
+      "left": "zerbrechen",
+      "right": "untrennbar"
+     },
+     {
+      "left": "zurückkommen",
+      "right": "trennbar"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Baby schläft ein. Er kommt zurück. – ver-, miss- und zer- trennt man nie.",
+   "explanationAfterAnswerFA": "Das Baby schläft ein. Er kommt zurück. – ver-، miss- و zer- هرگز جدا نمی‌شوند.",
+   "explanationAfterAnswerEN": "Das Baby schläft ein. Er kommt zurück. – ver-, miss- and zer- never split."
+  },
+  {
+   "id": "ex-trennart-3",
+   "lessonSlug": "trennbar-oder-untrennbar",
+   "type": "multipleChoice",
+   "promptDE": "Welches Verb ist trennbar?",
+   "promptFA": "کدام فعل جداشدنی است؟",
+   "promptEN": "Which verb is separable?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "bekommen",
+     "entkommen",
+     "ankommen",
+     "verstehen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "an- ist immer trennbar.",
+   "explanationAfterAnswerFA": "an- همیشه جدا می‌شود.",
+   "explanationAfterAnswerEN": "an- is always separable."
+  },
+  {
+   "id": "ex-trennart-4",
+   "lessonSlug": "trennbar-oder-untrennbar",
+   "type": "multipleChoice",
+   "promptDE": "Welches Verb ist NICHT trennbar?",
+   "promptFA": "کدام فعل جدا نمی‌شود؟",
+   "promptEN": "Which verb is NOT separable?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "einkaufen",
+     "verkaufen",
+     "aufstehen",
+     "mitnehmen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "ver- ist nie trennbar.",
+   "explanationAfterAnswerFA": "ver- هرگز جدا نمی‌شود.",
+   "explanationAfterAnswerEN": "ver- is never separable."
+  },
+  {
+   "id": "ex-trennart-5",
+   "lessonSlug": "trennbar-oder-untrennbar",
+   "type": "multipleChoice",
+   "promptDE": "Welche Silbe ist bei 'aufmachen' betont?",
+   "promptFA": "در «aufmachen» تکیه کجاست؟",
+   "promptEN": "Where is the stress in 'aufmachen'?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die Vorsilbe: AUFmachen",
+     "das Verb: aufMACHen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Trennbar ⇒ die Vorsilbe ist betont.",
+   "explanationAfterAnswerFA": "جداشدنی ⇐ تکیه روی پیشوند.",
+   "explanationAfterAnswerEN": "Separable ⇒ the prefix is stressed."
+  },
+  {
+   "id": "ex-trennart-6",
+   "lessonSlug": "trennbar-oder-untrennbar",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Arzt ___ mir ein Medikament.",
+    "correctAnswer": "verschreibt",
+    "alternatives": [
+     "schreibt ver",
+     "verschreibe"
+    ]
+   },
+   "explanationAfterAnswerDE": "ver- bleibt immer am Verb.",
+   "explanationAfterAnswerFA": "ver- همیشه به فعل چسبیده می‌ماند.",
+   "explanationAfterAnswerEN": "ver- always stays on the verb."
+  },
+  {
+   "id": "ex-trennart-7",
+   "lessonSlug": "trennbar-oder-untrennbar",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich möchte das Auto verkaufen.",
+    "instructionDE": "Schreib den Satz ohne 'möchten'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را بدون «möchten» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence without 'möchten'. Write the whole sentence.",
+    "correctAnswer": "Ich verkaufe das Auto."
+   },
+   "explanationAfterAnswerDE": "untrennbar ⇒ bleibt zusammen.",
+   "explanationAfterAnswerFA": "جدانشدنی ⇐ یک‌تکه می‌ماند.",
+   "explanationAfterAnswerEN": "inseparable ⇒ stays together."
+  },
+  {
+   "id": "ex-trennart-8",
+   "lessonSlug": "trennbar-oder-untrennbar",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich möchte heute einkaufen.",
+    "instructionDE": "Schreib den Satz ohne 'möchten'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را بدون «möchten» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence without 'möchten'. Write the whole sentence.",
+    "correctAnswer": "Ich kaufe heute ein."
+   },
+   "explanationAfterAnswerDE": "trennbar ⇒ 'ein' am Ende.",
+   "explanationAfterAnswerFA": "جداشدنی ⇐ «ein» آخر جمله.",
+   "explanationAfterAnswerEN": "separable ⇒ 'ein' at the end."
+  },
+  {
+   "id": "ex-trennart-9",
+   "lessonSlug": "trennbar-oder-untrennbar",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sehr",
+     "ein",
+     "Baby",
+     "schnell",
+     "Das",
+     "schläft"
+    ],
+    "correctSentence": "Das Baby schläft sehr schnell ein."
+   },
+   "explanationAfterAnswerDE": "einschlafen ist trennbar.",
+   "explanationAfterAnswerFA": "einschlafen جداشدنی است.",
+   "explanationAfterAnswerEN": "einschlafen is separable."
+  },
+  {
+   "id": "ex-trenn-4",
+   "lessonSlug": "trennbar-perfekt",
+   "key": "trennbare-verben/ex-trenn-4",
+   "type": "transform",
+   "promptDE": "Wandle den Satz ins Perfekt um.",
+   "promptFA": "جمله را به Perfekt تبدیل کن.",
+   "promptEN": "Transform into the Perfect tense.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er packt seinen Koffer aus.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Er hat seinen Koffer ausgepackt."
+   },
+   "explanationAfterAnswerDE": "Bei trennbaren Verben steht 'ge' zwischen Präfix und Stamm: aus-ge-packt.",
+   "explanationAfterAnswerFA": "در افعال جداشدنی، 'ge' بین پیشوند و ریشه قرار می‌گیرد: aus-ge-packt.",
+   "explanationAfterAnswerEN": "In separable verbs, 'ge' goes between the prefix and the stem: aus-ge-packt."
+  },
+  {
+   "id": "ex-trennperf-1",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "multipleChoice",
+   "promptDE": "Ich habe dich gestern ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "geanruft",
+     "geangerufen",
+     "angerufen",
+     "anrufen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "an-ge-rufen.",
+   "explanationAfterAnswerFA": "an-ge-rufen.",
+   "explanationAfterAnswerEN": "an-ge-rufen."
+  },
+  {
+   "id": "ex-trennperf-2",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Complete with the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du meinen Brief ___?",
+    "correctAnswer": "bekommen",
+    "alternatives": [
+     "gebekommen",
+     "bekommt"
+    ]
+   },
+   "explanationAfterAnswerDE": "be- ⇒ kein 'ge'.",
+   "explanationAfterAnswerFA": "be- ⇐ بدون «ge».",
+   "explanationAfterAnswerEN": "be- ⇒ no 'ge'."
+  },
+  {
+   "id": "ex-trennperf-3",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "multipleChoice",
+   "promptDE": "Er ___ heute spät aufgestanden.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hat",
+     "ist",
+     "wird",
+     "war"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "aufstehen: Perfekt mit 'sein'.",
+   "explanationAfterAnswerFA": "aufstehen: Perfekt با «sein».",
+   "explanationAfterAnswerEN": "aufstehen: perfect with 'sein'."
+  },
+  {
+   "id": "ex-trennperf-4",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "matching",
+   "promptDE": "Wie heißt das Partizip II? Ordne zu.",
+   "promptFA": "Partizip II کدام است؟ وصل کن.",
+   "promptEN": "What is the past participle? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "suchen",
+      "right": "gesucht"
+     },
+     {
+      "left": "besuchen",
+      "right": "besucht"
+     },
+     {
+      "left": "aussuchen",
+      "right": "ausgesucht"
+     },
+     {
+      "left": "versuchen",
+      "right": "versucht"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Nur 'suchen' und 'aussuchen' haben 'ge'.",
+   "explanationAfterAnswerFA": "فقط «suchen» و «aussuchen»، «ge» دارند.",
+   "explanationAfterAnswerEN": "Only 'suchen' and 'aussuchen' have 'ge'."
+  },
+  {
+   "id": "ex-trennperf-5",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Zug kommt an.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Der Zug ist angekommen."
+   },
+   "explanationAfterAnswerDE": "Bewegung ⇒ sein; an-ge-kommen.",
+   "explanationAfterAnswerFA": "حرکت ⇐ sein؛ an-ge-kommen.",
+   "explanationAfterAnswerEN": "Movement ⇒ sein; an-ge-kommen."
+  },
+  {
+   "id": "ex-trennperf-6",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich verstehe die Frage.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe die Frage verstanden."
+   },
+   "explanationAfterAnswerDE": "ver- ⇒ kein 'ge'.",
+   "explanationAfterAnswerFA": "ver- ⇐ بدون «ge».",
+   "explanationAfterAnswerEN": "ver- ⇒ no 'ge'."
+  },
+  {
+   "id": "ex-trennperf-7",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat die Tür zugemacht.",
+    "instructionDE": "Setze den Satz ins Präsens. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان حال ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the present. Write the whole sentence.",
+    "correctAnswer": "Sie macht die Tür zu."
+   },
+   "explanationAfterAnswerDE": "Im Präsens trennt sich das Verb.",
+   "explanationAfterAnswerFA": "در زمان حال فعل جدا می‌شود.",
+   "explanationAfterAnswerEN": "In the present the verb splits."
+  },
+  {
+   "id": "ex-trennperf-8",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Schlüssel",
+     "habe",
+     "verloren",
+     "meinen",
+     "Ich"
+    ],
+    "correctSentence": "Ich habe meinen Schlüssel verloren."
+   },
+   "explanationAfterAnswerDE": "Das Partizip steht am Ende.",
+   "explanationAfterAnswerFA": "Partizip آخر جمله می‌آید.",
+   "explanationAfterAnswerEN": "The participle goes to the end."
+  },
+  {
+   "id": "ex-trennzu-1",
+   "lessonSlug": "trennbar-nebensatz-zu",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Zug fährt um neun ab.",
+    "instructionDE": "Beginne mit 'Ich weiß, dass …'. Schreib den ganzen Satz.",
+    "instructionFA": "شروع کن با «Ich weiß, dass …». کل جمله را بنویس.",
+    "instructionEN": "Begin with 'Ich weiß, dass …'. Write the whole sentence.",
+    "correctAnswer": "Ich weiß, dass der Zug um neun abfährt."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz ein Wort: abfährt.",
+   "explanationAfterAnswerFA": "در جمله‌ی وابسته یک کلمه: abfährt.",
+   "explanationAfterAnswerEN": "One word in the subordinate clause: abfährt."
+  },
+  {
+   "id": "ex-trennzu-2",
+   "lessonSlug": "trennbar-nebensatz-zu",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich rufe dich an.",
+    "instructionDE": "Beginne mit 'Ich verspreche, …' und benutze 'zu'. Schreib den ganzen Satz.",
+    "instructionFA": "شروع کن با «Ich verspreche, …» و از «zu» استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Begin with 'Ich verspreche, …' and use 'zu'. Write the whole sentence.",
+    "correctAnswer": "Ich verspreche, dich anzurufen."
+   },
+   "explanationAfterAnswerDE": "an-zu-rufen.",
+   "explanationAfterAnswerFA": "an-zu-rufen.",
+   "explanationAfterAnswerEN": "an-zu-rufen."
+  },
+  {
+   "id": "ex-trennzu-3",
+   "lessonSlug": "trennbar-nebensatz-zu",
+   "type": "multipleChoice",
+   "promptDE": "Vergiss nicht, das Licht ___!",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "zu ausmachen",
+     "ausmachen",
+     "auszumachen",
+     "ausmachen zu"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "trennbar ⇒ 'zu' in der Mitte.",
+   "explanationAfterAnswerFA": "جداشدنی ⇐ «zu» وسط.",
+   "explanationAfterAnswerEN": "separable ⇒ 'zu' in the middle."
+  },
+  {
+   "id": "ex-trennzu-4",
+   "lessonSlug": "trennbar-nebensatz-zu",
+   "type": "multipleChoice",
+   "promptDE": "Es ist schwer, diesen Dialekt ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "verzustehen",
+     "zuverstehen",
+     "verstehen zu",
+     "zu verstehen"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "untrennbar ⇒ 'zu' davor, getrennt geschrieben.",
+   "explanationAfterAnswerFA": "جدانشدنی ⇐ «zu» جدا و قبل از فعل.",
+   "explanationAfterAnswerEN": "inseparable ⇒ 'zu' in front, written separately."
+  },
+  {
+   "id": "ex-trennzu-5",
+   "lessonSlug": "trennbar-nebensatz-zu",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin müde, weil ich heute so früh ___ bin.",
+    "correctAnswer": "aufgestanden",
+    "alternatives": [
+     "gestanden auf",
+     "aufstanden"
+    ]
+   },
+   "explanationAfterAnswerDE": "auf-ge-standen, dann das konjugierte Verb.",
+   "explanationAfterAnswerFA": "auf-ge-standen، بعد فعل صرف‌شده.",
+   "explanationAfterAnswerEN": "auf-ge-standen, then the conjugated verb."
+  },
+  {
+   "id": "ex-trennzu-6",
+   "lessonSlug": "trennbar-nebensatz-zu",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gestern ___ mich meine Tante an.",
+    "correctAnswer": "rief",
+    "alternatives": [
+     "anrief",
+     "gerufen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hauptsatz ⇒ getrennt: rief … an.",
+   "explanationAfterAnswerFA": "جمله‌ی اصلی ⇐ جدا: rief … an.",
+   "explanationAfterAnswerEN": "Main clause ⇒ split: rief … an."
+  },
+  {
+   "id": "ex-trennzu-7",
+   "lessonSlug": "trennbar-nebensatz-zu",
+   "type": "matching",
+   "promptDE": "Wie heißt die Form mit 'zu'? Ordne zu.",
+   "promptFA": "شکل با zu کدام است؟ وصل کن.",
+   "promptEN": "What is the form with 'zu'? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ankommen",
+      "right": "anzukommen"
+     },
+     {
+      "left": "bekommen",
+      "right": "zu bekommen"
+     },
+     {
+      "left": "einladen",
+      "right": "einzuladen"
+     },
+     {
+      "left": "entladen",
+      "right": "zu entladen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "an- und ein- trennbar, be- und ent- nicht.",
+   "explanationAfterAnswerFA": "an- و ein- جدا می‌شوند، be- و ent- نه.",
+   "explanationAfterAnswerEN": "an- and ein- split, be- and ent- don't."
+  },
+  {
+   "id": "ex-trennzu-8",
+   "lessonSlug": "trennbar-nebensatz-zu",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist FALSCH?",
+   "promptFA": "کدام جمله غلط است؟",
+   "promptEN": "Which sentence is WRONG?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er lacht, weil der Film anfängt.",
+     "Er lacht, weil der Film fängt an.",
+     "Er lacht, wenn ich ihn anrufe.",
+     "Er lacht, wenn er aufsteht."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz bleibt das Verb zusammen: anfängt.",
+   "explanationAfterAnswerFA": "در جمله‌ی وابسته فعل سر هم است: anfängt.",
+   "explanationAfterAnswerEN": "In a subordinate clause the verb stays together: anfängt."
+  },
+  {
+   "id": "ex-trennzu-9",
+   "lessonSlug": "trennbar-nebensatz-zu",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "uns",
+     "Lust",
+     "zu",
+     "Hast",
+     "besuchen",
+     "du"
+    ],
+    "correctSentence": "Hast du Lust, uns zu besuchen?"
+   },
+   "explanationAfterAnswerDE": "untrennbar: zu besuchen.",
+   "explanationAfterAnswerFA": "جدانشدنی: zu besuchen.",
+   "explanationAfterAnswerEN": "inseparable: zu besuchen."
+  },
+  {
+   "id": "ex-vorstr-1",
+   "lessonSlug": "vorsilben-bedeutung-trennbar",
+   "type": "matching",
+   "promptDE": "Finde das Gegenteil.",
+   "promptFA": "متضاد را پیدا کن.",
+   "promptEN": "Find the opposite.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "aufmachen",
+      "right": "zumachen"
+     },
+     {
+      "left": "einschalten",
+      "right": "ausschalten"
+     },
+     {
+      "left": "ankommen",
+      "right": "abfahren"
+     },
+     {
+      "left": "zunehmen",
+      "right": "abnehmen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "auf ↔ zu, ein ↔ aus, an ↔ ab, zu ↔ ab.",
+   "explanationAfterAnswerFA": "auf ↔ zu، ein ↔ aus، an ↔ ab، zu ↔ ab.",
+   "explanationAfterAnswerEN": "auf ↔ zu, ein ↔ aus, an ↔ ab, zu ↔ ab."
+  },
+  {
+   "id": "ex-vorstr-2",
+   "lessonSlug": "vorsilben-bedeutung-trennbar",
+   "type": "matching",
+   "promptDE": "Was bedeutet die Vorsilbe? Ordne zu.",
+   "promptFA": "پیشوند یعنی چه؟ وصل کن.",
+   "promptEN": "What does the prefix mean? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "mit-",
+      "right": "zusammen"
+     },
+     {
+      "left": "zurück-",
+      "right": "wieder an den alten Ort"
+     },
+     {
+      "left": "weg-",
+      "right": "fort, nicht mehr hier"
+     },
+     {
+      "left": "ein-",
+      "right": "hinein"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "mitkommen · zurückbringen · weggehen · einziehen.",
+   "explanationAfterAnswerFA": "mitkommen · zurückbringen · weggehen · einziehen.",
+   "explanationAfterAnswerEN": "mitkommen · zurückbringen · weggehen · einziehen."
+  },
+  {
+   "id": "ex-vorstr-3",
+   "lessonSlug": "vorsilben-bedeutung-trennbar",
+   "type": "multipleChoice",
+   "promptDE": "Es ist so kalt hier. Mach bitte das Fenster ___!",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "auf",
+     "zu",
+     "an",
+     "aus"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "zumachen = schließen.",
+   "explanationAfterAnswerFA": "zumachen = بستن.",
+   "explanationAfterAnswerEN": "zumachen = to close."
+  },
+  {
+   "id": "ex-vorstr-4",
+   "lessonSlug": "vorsilben-bedeutung-trennbar",
+   "type": "multipleChoice",
+   "promptDE": "Der Film ist langweilig. Schalte den Fernseher bitte ___!",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ein",
+     "an",
+     "aus",
+     "zu"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "ausschalten = Das Gerät läuft nicht mehr.",
+   "explanationAfterAnswerFA": "ausschalten = خاموش کردن.",
+   "explanationAfterAnswerEN": "ausschalten = to switch off."
+  },
+  {
+   "id": "ex-vorstr-5",
+   "lessonSlug": "vorsilben-bedeutung-trennbar",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Complete with the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe zu viel gegessen und drei Kilo ___.",
+    "correctAnswer": "zugenommen",
+    "alternatives": [
+     "abgenommen",
+     "angenommen"
+    ]
+   },
+   "explanationAfterAnswerDE": "zunehmen = mehr werden.",
+   "explanationAfterAnswerFA": "zunehmen = زیاد شدن، چاق شدن.",
+   "explanationAfterAnswerEN": "zunehmen = to gain."
+  },
+  {
+   "id": "ex-vorstr-6",
+   "lessonSlug": "vorsilben-bedeutung-trennbar",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Vorsilbe.",
+   "promptFA": "پیشوند را کامل کن.",
+   "promptEN": "Complete with the prefix.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Buch gehört der Bibliothek. Bring es bitte ___!",
+    "correctAnswer": "zurück",
+    "alternatives": [
+     "vor",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "zurückbringen = wieder an den alten Ort.",
+   "explanationAfterAnswerFA": "zurückbringen = برگرداندن.",
+   "explanationAfterAnswerEN": "zurückbringen = to bring back."
+  },
+  {
+   "id": "ex-vorstr-7",
+   "lessonSlug": "vorsilben-bedeutung-trennbar",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich ziehe die Jacke an.",
+    "instructionDE": "Schreib das Gegenteil (andere Vorsilbe). Schreib den ganzen Satz.",
+    "instructionFA": "برعکسش را بنویس (با پیشوند دیگر). کل جمله را بنویس.",
+    "instructionEN": "Write the opposite (another prefix). Write the whole sentence.",
+    "correctAnswer": "Ich ziehe die Jacke aus."
+   },
+   "explanationAfterAnswerDE": "anziehen ↔ ausziehen.",
+   "explanationAfterAnswerFA": "anziehen ↔ ausziehen.",
+   "explanationAfterAnswerEN": "anziehen ↔ ausziehen."
+  },
+  {
+   "id": "ex-vorstr-8",
+   "lessonSlug": "vorsilben-bedeutung-trennbar",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er macht das Licht an.",
+    "instructionDE": "Schreib das Gegenteil (andere Vorsilbe). Schreib den ganzen Satz.",
+    "instructionFA": "برعکسش را بنویس (با پیشوند دیگر). کل جمله را بنویس.",
+    "instructionEN": "Write the opposite (another prefix). Write the whole sentence.",
+    "correctAnswer": "Er macht das Licht aus."
+   },
+   "explanationAfterAnswerDE": "anmachen ↔ ausmachen.",
+   "explanationAfterAnswerFA": "anmachen ↔ ausmachen.",
+   "explanationAfterAnswerEN": "anmachen ↔ ausmachen."
+  },
+  {
+   "id": "ex-vorstr-9",
+   "lessonSlug": "vorsilben-bedeutung-trennbar",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "nach",
+     "seinem",
+     "Kind",
+     "alles",
+     "macht",
+     "Das",
+     "Bruder"
+    ],
+    "correctSentence": "Das Kind macht seinem Bruder alles nach."
+   },
+   "explanationAfterAnswerDE": "nachmachen = kopieren.",
+   "explanationAfterAnswerFA": "nachmachen = تقلید کردن.",
+   "explanationAfterAnswerEN": "nachmachen = to copy."
+  },
+  {
+   "id": "ex-vorsun-1",
+   "lessonSlug": "vorsilben-bedeutung-untrennbar",
+   "type": "matching",
+   "promptDE": "Was bedeutet die Vorsilbe? Ordne zu.",
+   "promptFA": "پیشوند یعنی چه؟ وصل کن.",
+   "promptEN": "What does the prefix mean? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "zer-",
+      "right": "in Stücke, kaputt"
+     },
+     {
+      "left": "miss-",
+      "right": "falsch, schlecht"
+     },
+     {
+      "left": "ent-",
+      "right": "weg, heraus"
+     },
+     {
+      "left": "er-",
+      "right": "ein Ziel erreichen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "zerbrechen · missverstehen · entnehmen · erreichen.",
+   "explanationAfterAnswerFA": "zerbrechen · missverstehen · entnehmen · erreichen.",
+   "explanationAfterAnswerEN": "zerbrechen · missverstehen · entnehmen · erreichen."
+  },
+  {
+   "id": "ex-vorsun-2",
+   "lessonSlug": "vorsilben-bedeutung-untrennbar",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir steigen auf den Turm.",
+    "instructionDE": "Benutze 'besteigen'. Schreib den ganzen Satz.",
+    "instructionFA": "با «besteigen» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Use 'besteigen'. Write the whole sentence.",
+    "correctAnswer": "Wir besteigen den Turm."
+   },
+   "explanationAfterAnswerDE": "be- ⇒ Akkusativ ohne Präposition.",
+   "explanationAfterAnswerFA": "be- ⇐ Akkusativ بدون حرف اضافه.",
+   "explanationAfterAnswerEN": "be- ⇒ accusative without a preposition."
+  },
+  {
+   "id": "ex-vorsun-3",
+   "lessonSlug": "vorsilben-bedeutung-untrennbar",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Chef spricht über das Problem.",
+    "instructionDE": "Benutze 'besprechen'. Schreib den ganzen Satz.",
+    "instructionFA": "با «besprechen» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Use 'besprechen'. Write the whole sentence.",
+    "correctAnswer": "Der Chef bespricht das Problem."
+   },
+   "explanationAfterAnswerDE": "über das Problem sprechen = das Problem besprechen.",
+   "explanationAfterAnswerFA": "über das Problem sprechen = das Problem besprechen.",
+   "explanationAfterAnswerEN": "über das Problem sprechen = das Problem besprechen."
+  },
+  {
+   "id": "ex-vorsun-4",
+   "lessonSlug": "vorsilben-bedeutung-untrennbar",
+   "type": "multipleChoice",
+   "promptDE": "Vor Wut hat er das Foto ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "entstanden",
+     "zerrissen",
+     "erfahren",
+     "verdurstet"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "zer- = in Stücke.",
+   "explanationAfterAnswerFA": "zer- = تکه‌تکه.",
+   "explanationAfterAnswerEN": "zer- = to pieces."
+  },
+  {
+   "id": "ex-vorsun-5",
+   "lessonSlug": "vorsilben-bedeutung-untrennbar",
+   "type": "multipleChoice",
+   "promptDE": "Ohne Wasser kann man in der Wüste ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ertrinken",
+     "zerbrechen",
+     "verdursten",
+     "entnehmen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "verdursten = an Durst sterben.",
+   "explanationAfterAnswerFA": "verdursten = از تشنگی مردن.",
+   "explanationAfterAnswerEN": "verdursten = to die of thirst."
+  },
+  {
+   "id": "ex-vorsun-6",
+   "lessonSlug": "vorsilben-bedeutung-untrennbar",
+   "type": "multipleChoice",
+   "promptDE": "Ich habe mich ___: Es heißt 'seid', nicht 'seit'.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "beschrieben",
+     "unterschrieben",
+     "geschrieben",
+     "verschrieben"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "sich verschreiben = falsch schreiben.",
+   "explanationAfterAnswerFA": "sich verschreiben = اشتباه نوشتن.",
+   "explanationAfterAnswerEN": "sich verschreiben = to write something wrongly."
+  },
+  {
+   "id": "ex-vorsun-7",
+   "lessonSlug": "vorsilben-bedeutung-untrennbar",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Complete with the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "So habe ich das nicht gemeint. Du hast mich ___.",
+    "correctAnswer": "missverstanden",
+    "alternatives": [
+     "missgeverstanden",
+     "gemissverstanden"
+    ]
+   },
+   "explanationAfterAnswerDE": "miss- ⇒ kein 'ge'.",
+   "explanationAfterAnswerFA": "miss- ⇐ بدون «ge».",
+   "explanationAfterAnswerEN": "miss- ⇒ no 'ge'."
+  },
+  {
+   "id": "ex-vorsun-8",
+   "lessonSlug": "vorsilben-bedeutung-untrennbar",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Complete with the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nach drei Stunden haben wir den Gipfel ___.",
+    "correctAnswer": "erreicht",
+    "alternatives": [
+     "gereicht",
+     "verreicht"
+    ]
+   },
+   "explanationAfterAnswerDE": "er- = ein Ziel erreichen.",
+   "explanationAfterAnswerFA": "er- = رسیدن به هدف.",
+   "explanationAfterAnswerEN": "er- = to reach a goal."
+  },
+  {
+   "id": "ex-vorsun-9",
+   "lessonSlug": "vorsilben-bedeutung-untrennbar",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "graue",
+     "Künstler",
+     "die",
+     "verschönert",
+     "Der",
+     "Wand"
+    ],
+    "correctSentence": "Der Künstler verschönert die graue Wand."
+   },
+   "explanationAfterAnswerDE": "verschönern = schöner machen.",
+   "explanationAfterAnswerFA": "verschönern = زیباتر کردن.",
+   "explanationAfterAnswerEN": "verschönern = to make more beautiful."
+  },
+  {
+   "id": "ex-wechselpraef-1",
+   "lessonSlug": "wechselpraefixe",
+   "type": "multipleChoice",
+   "promptDE": "Sie hat den Roman ins Deutsche ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "übergesetzt",
+     "geübersetzt",
+     "übersetzt",
+     "übersetzen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "überSETZen (in eine andere Sprache) ⇒ kein 'ge'.",
+   "explanationAfterAnswerFA": "überSETZen (ترجمه) ⇐ بدون «ge».",
+   "explanationAfterAnswerEN": "überSETZen (translate) ⇒ no 'ge'."
+  },
+  {
+   "id": "ex-wechselpraef-2",
+   "lessonSlug": "wechselpraefixe",
+   "type": "multipleChoice",
+   "promptDE": "Das Schiff ist im Sturm ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "untergangen",
+     "geuntergangen",
+     "untergehen",
+     "untergegangen"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "UNTERgehen ist trennbar.",
+   "explanationAfterAnswerFA": "UNTERgehen جداشدنی است.",
+   "explanationAfterAnswerEN": "UNTERgehen is separable."
+  },
+  {
+   "id": "ex-wechselpraef-3",
+   "lessonSlug": "wechselpraefixe",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bitte ___ Sie hier unten rechts!",
+    "correctAnswer": "unterschreiben",
+    "alternatives": [
+     "schreiben unter",
+     "unterschrieben"
+    ]
+   },
+   "explanationAfterAnswerDE": "unterSCHREIben ist untrennbar.",
+   "explanationAfterAnswerFA": "unterSCHREIben جدانشدنی است.",
+   "explanationAfterAnswerEN": "unterSCHREIben is inseparable."
+  },
+  {
+   "id": "ex-wechselpraef-4",
+   "lessonSlug": "wechselpraefixe",
+   "type": "matching",
+   "promptDE": "Was bedeutet der Satz? Ordne zu.",
+   "promptFA": "جمله یعنی چه؟ وصل کن.",
+   "promptEN": "What does the sentence mean? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er fährt das Schild um.",
+      "right": "Das Schild liegt am Boden."
+     },
+     {
+      "left": "Er umfährt das Schild.",
+      "right": "Das Schild steht noch."
+     },
+     {
+      "left": "Sie holt den Ball wieder.",
+      "right": "Sie bringt ihn zurück."
+     },
+     {
+      "left": "Sie wiederholt das Wort.",
+      "right": "Sie sagt es noch einmal."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Getrennt ⇒ andere Bedeutung als zusammen.",
+   "explanationAfterAnswerFA": "جدا ⇐ معنی دیگری نسبت به سر هم.",
+   "explanationAfterAnswerEN": "Split ⇒ a different meaning from the unsplit form."
+  },
+  {
+   "id": "ex-wechselpraef-5",
+   "lessonSlug": "wechselpraefixe",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir ziehen nach Graz um.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Wir sind nach Graz umgezogen."
+   },
+   "explanationAfterAnswerDE": "UMziehen: trennbar, mit 'sein'.",
+   "explanationAfterAnswerFA": "UMziehen: جداشدنی، با «sein».",
+   "explanationAfterAnswerEN": "UMziehen: separable, with 'sein'."
+  },
+  {
+   "id": "ex-wechselpraef-6",
+   "lessonSlug": "wechselpraefixe",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich wiederhole die Frage.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe die Frage wiederholt."
+   },
+   "explanationAfterAnswerDE": "wiederHOLen: untrennbar ⇒ kein 'ge'.",
+   "explanationAfterAnswerFA": "wiederHOLen: جدانشدنی ⇐ بدون «ge».",
+   "explanationAfterAnswerEN": "wiederHOLen: inseparable ⇒ no 'ge'."
+  },
+  {
+   "id": "ex-wechselpraef-7",
+   "lessonSlug": "wechselpraefixe",
+   "type": "multipleChoice",
+   "promptDE": "'Wir wollen den Stau umfahren.' Wie spricht man das Verb?",
+   "promptFA": "فعل را در این جمله چطور تلفظ می‌کنیم؟",
+   "promptEN": "How do you pronounce the verb in this sentence?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "UMfahren",
+     "umFAHRen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Außen herum fahren ⇒ untrennbar ⇒ das Verb ist betont.",
+   "explanationAfterAnswerFA": "دور زدن ⇐ جدانشدنی ⇐ تکیه روی فعل.",
+   "explanationAfterAnswerEN": "To drive around ⇒ inseparable ⇒ the verb is stressed."
+  },
+  {
+   "id": "ex-wechselpraef-8",
+   "lessonSlug": "wechselpraefixe",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Complete with the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ist leider bei der Prüfung ___.",
+    "correctAnswer": "durchgefallen",
+    "alternatives": [
+     "gedurchfallen",
+     "durchfallen"
+    ]
+   },
+   "explanationAfterAnswerDE": "DURCHfallen ist trennbar.",
+   "explanationAfterAnswerFA": "DURCHfallen جداشدنی است.",
+   "explanationAfterAnswerEN": "DURCHfallen is separable."
+  },
+  {
+   "id": "ex-wechselpraef-9",
+   "lessonSlug": "wechselpraefixe",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Stau",
+     "den",
+     "müssen",
+     "umfahren",
+     "Wir"
+    ],
+    "correctSentence": "Wir müssen den Stau umfahren."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb steht der Infinitiv am Ende.",
+   "explanationAfterAnswerFA": "با فعل وجهی مصدر آخر می‌آید.",
+   "explanationAfterAnswerEN": "With a modal verb the infinitive goes to the end."
+  },
+  {
+   "id": "ex-doppelvor-1",
+   "lessonSlug": "doppelte-vorsilben",
+   "type": "multipleChoice",
+   "promptDE": "Mein Diplom wurde endlich ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "angeerkannt",
+     "anerkannt",
+     "geanerkannt",
+     "angekannt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "er- verhindert 'ge': anerkannt.",
+   "explanationAfterAnswerFA": "er- نمی‌گذارد «ge» بیاید: anerkannt.",
+   "explanationAfterAnswerEN": "er- prevents 'ge': anerkannt."
+  },
+  {
+   "id": "ex-doppelvor-2",
+   "lessonSlug": "doppelte-vorsilben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Vorsilbe.",
+   "promptFA": "پیشوند را کامل کن.",
+   "promptEN": "Complete with the prefix.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie bereitet sich gründlich auf das Gespräch ___.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "an",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor + bereiten: vor- trennt sich.",
+   "explanationAfterAnswerFA": "vor + bereiten: vor- جدا می‌شود.",
+   "explanationAfterAnswerEN": "vor + bereiten: vor- splits off."
+  },
+  {
+   "id": "ex-doppelvor-3",
+   "lessonSlug": "doppelte-vorsilben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat vergessen, die Sitzung ___.",
+    "correctAnswer": "vorzubereiten",
+    "alternatives": [
+     "zu vorbereiten",
+     "vorbezureiten"
+    ]
+   },
+   "explanationAfterAnswerDE": "'zu' steht nach der trennbaren Vorsilbe.",
+   "explanationAfterAnswerFA": "«zu» بعد از پیشوند جداشدنی می‌آید.",
+   "explanationAfterAnswerEN": "'zu' comes after the separable prefix."
+  },
+  {
+   "id": "ex-doppelvor-4",
+   "lessonSlug": "doppelte-vorsilben",
+   "type": "matching",
+   "promptDE": "Hat das Partizip II ein 'ge'? Ordne zu.",
+   "promptFA": "Partizip II «ge» دارد؟ وصل کن.",
+   "promptEN": "Does the past participle have 'ge'? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "teilnehmen",
+      "right": "mit 'ge'"
+     },
+     {
+      "left": "vorbereiten",
+      "right": "ohne 'ge'"
+     },
+     {
+      "left": "stattfinden",
+      "right": "mit 'ge'"
+     },
+     {
+      "left": "beauftragen",
+      "right": "ohne 'ge'"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "teilgenommen, stattgefunden – vorbereitet, beauftragt.",
+   "explanationAfterAnswerFA": "teilgenommen، stattgefunden – vorbereitet، beauftragt.",
+   "explanationAfterAnswerEN": "teilgenommen, stattgefunden – vorbereitet, beauftragt."
+  },
+  {
+   "id": "ex-doppelvor-5",
+   "lessonSlug": "doppelte-vorsilben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat ihn mit der Planung beauftragt.",
+    "instructionDE": "Setze den Satz ins Präsens. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان حال ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the present. Write the whole sentence.",
+    "correctAnswer": "Sie beauftragt ihn mit der Planung."
+   },
+   "explanationAfterAnswerDE": "be- vorn ⇒ nichts trennt sich.",
+   "explanationAfterAnswerFA": "be- اول ⇐ هیچ چیز جدا نمی‌شود.",
+   "explanationAfterAnswerEN": "be- first ⇒ nothing splits."
+  },
+  {
+   "id": "ex-doppelvor-6",
+   "lessonSlug": "doppelte-vorsilben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Kinder haben am Projekt teilgenommen.",
+    "instructionDE": "Setze den Satz ins Präsens. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان حال ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the present. Write the whole sentence.",
+    "correctAnswer": "Die Kinder nehmen am Projekt teil."
+   },
+   "explanationAfterAnswerDE": "teilnehmen ist trennbar.",
+   "explanationAfterAnswerFA": "teilnehmen جداشدنی است.",
+   "explanationAfterAnswerEN": "teilnehmen is separable."
+  },
+  {
+   "id": "ex-doppelvor-7",
+   "lessonSlug": "doppelte-vorsilben",
+   "type": "multipleChoice",
+   "promptDE": "Diese Bemerkung war leicht ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "missverzustehen",
+     "misszuverstehen",
+     "misszuverstanden",
+     "zumissverstehen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "miss-zu-verstehen.",
+   "explanationAfterAnswerFA": "miss-zu-verstehen.",
+   "explanationAfterAnswerEN": "miss-zu-verstehen."
+  },
+  {
+   "id": "ex-doppelvor-8",
+   "lessonSlug": "doppelte-vorsilben",
+   "type": "multipleChoice",
+   "promptDE": "Wir haben heute schon um sechs ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "frühgestückt",
+     "frühstückt",
+     "gefrühgestückt",
+     "gefrühstückt"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "frühstücken ist nicht trennbar: ge- steht vorn.",
+   "explanationAfterAnswerFA": "frühstücken جدا نمی‌شود: ge- اول می‌آید.",
+   "explanationAfterAnswerEN": "frühstücken is not separable: ge- comes first."
+  },
+  {
+   "id": "ex-doppelvor-9",
+   "lessonSlug": "doppelte-vorsilben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "statt",
+     "Konferenz",
+     "in",
+     "findet",
+     "Die",
+     "Wien"
+    ],
+    "correctSentence": "Die Konferenz findet in Wien statt."
+   },
+   "explanationAfterAnswerDE": "stattfinden: findet … statt.",
+   "explanationAfterAnswerFA": "stattfinden: findet … statt.",
+   "explanationAfterAnswerEN": "stattfinden: findet … statt."
   }
  ]
 }

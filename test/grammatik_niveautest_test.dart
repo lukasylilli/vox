@@ -125,10 +125,11 @@ void main() {
       // B1/B2/C1 je + 15 (modalverben-vertiefung, ohne die eine transform).
       // Dativ/Akkusativ (2026-12-25): 11 Lektionen, jede genau ein Niveau.
       // Reflexivverben (2026-12-25): 10 Lektionen, ebenso.
+      // Trennbare und untrennbare Verben (2026-12-25): 8 Lektionen, ebenso.
       expect(groesse, {
-        'A1': 123, 'A2': 204, 'B1': 214, 'B2': 158, 'C1': 53, 'C2': 3,
+        'A1': 128, 'A2': 213, 'B1': 228, 'B2': 172, 'C1': 60, 'C2': 3,
       });
-      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 123,
+      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 128,
           reason: 'Kleinschreibung aus der Route');
       expect(niveauTest.vorrat('X9', lektionen, uebungen), isEmpty);
     });

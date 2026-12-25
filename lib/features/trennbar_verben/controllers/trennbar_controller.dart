@@ -9,8 +9,3 @@ final trennbarVerbenProvider = FutureProvider<List<TrennbarVerb>>((ref) async {
   final list = (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
   return list.map(TrennbarVerb.fromJson).toList();
 });
-
-final trennbarGrammarProvider = FutureProvider<Map<String, dynamic>>((ref) async {
-  final raw = await rootBundle.loadString('assets/data/trennbar_grammar.json');
-  return (jsonDecode(raw) as Map<String, dynamic>);
-});

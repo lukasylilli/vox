@@ -3,7 +3,7 @@
 //        docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md)
 //
 // Wächter für Decks, deren Grammatik aus Lektionen des Katalogs besteht
-// (bisher: Dativ und Akkusativ Verben, Reflexivverben):
+// (bisher: Dativ und Akkusativ Verben, Reflexivverben, Trennbare Verben):
 //   · jede Lektion hat genau EIN Niveau (Katalog = Inhalt), mehrere
 //     Erklärungen, eine Tabelle, mindestens 8 geschriebene Übungen;
 //   · nichts aus der alten Deck-Grammatik ist verloren;
@@ -31,7 +31,11 @@ import 'package:vox/features/grammatik/models/grammatik_uebung.dart';
 import 'package:vox/features/grammatik/screens/grammatik_lektion_screen.dart';
 import 'package:vox/features/wortschatz/controllers/word_controller.dart';
 
-const _decks = ['dativ_akkusativ_verben', 'reflexivverben'];
+const _decks = [
+  'dativ_akkusativ_verben',
+  'reflexivverben',
+  'trennbare_untrennbare_verben',
+];
 
 Map<String, dynamic> _lies(String pfad) =>
     jsonDecode(File(pfad).readAsStringSync()) as Map<String, dynamic>;
@@ -168,6 +172,36 @@ void main() {
     }
   });
 
+  test('Alte Deck-Grammatik Trennbare Verben: alles in den Lektionen', () {
+    final alt = _lies('assets/data/trennbar_grammar.json');
+    final hier = katalog.byDeck('trennbare_untrennbare_verben');
+    final text = jsonEncode([for (final e in hier) roh[e.slug]]);
+    final paare = {
+      for (final u in uebungen['trennbar-oder-untrennbar']!)
+        for (final p in u.paare) p.links: p.rechts,
+    };
+    for (final z in alt['prefix_meaning_table'] as List) {
+      expect(text, contains((z as Map)['prefix']));
+      for (final v in (z['example_de'] as String).split(', ')) {
+        expect(text, contains(v));
+      }
+    }
+    for (final l in alt['spezial_lektionen'] as List) {
+      for (final e in (l as Map)['examples'] as List) {
+        expect(text, contains((e as Map)['de']));
+      }
+      // Das frühere Mini-Quiz ist jetzt eine echte Übung.
+      for (final q in (l['quiz'] as List?) ?? const []) {
+        expect(paare[(q as Map)['de']], q['antwort']);
+      }
+    }
+    for (final r in alt['grammar_rules'] as List) {
+      for (final e in (r as Map)['examples'] as List) {
+        expect(text, contains((e as Map)['de']));
+      }
+    }
+  });
+
   test('Deutsch im persischen Text: jede Stelle für sich isoliert', () {
     String zeigen(String s) => deutschImText(s)
         .replaceAll('\u2066', '[')
@@ -201,8 +235,21 @@ void main() {
     final u = uebungen['akkusativ-dativ-im-passiv']!
         .firstWhere((u) => u.id == 'ex-akk-4');
     expect(u.schluessel, 'akkusativergaenzung/ex-akk-4');
+    expect(
+        uebungen['trennbar-perfekt']!
+            .firstWhere((u) => u.id == 'ex-trenn-4')
+            .schluessel,
+        'trennbare-verben/ex-trenn-4');
     // Schlüssel vor dem Umbau (2026-12-25) — der Leitner hängt daran.
     const vorher = <String, List<String>>{
+      'trennbare-verben': [
+        'bsp-1-matching',
+        'bsp-2-richtigFalsch',
+        'bsp-3-richtigFalsch',
+        'bsp-4-richtigFalsch',
+        'bsp-5-bedeutung',
+        'bsp-6-wordOrder',
+      ],
       'reflexive-verben': [
         'bsp-1-matching',
         'bsp-2-wordOrder',
