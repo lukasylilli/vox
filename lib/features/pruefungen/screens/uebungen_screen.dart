@@ -68,6 +68,19 @@ class _UebungenScreenState extends ConsumerState<UebungenScreen> {
     super.initState();
     _such.addListener(
         () => setState(() => _suche = _such.text.toLowerCase().trim()));
+    _linkAnwenden();
+  }
+
+  @override
+  void didUpdateWidget(UebungenScreen alt) {
+    super.didUpdateWidget(alt);
+    // Dieselbe Seite, anderer Link (Adresse im Browser geändert).
+    if (alt.thema != widget.thema || alt.grammatik != widget.grammatik) {
+      _linkAnwenden();
+    }
+  }
+
+  void _linkAnwenden() {
     final t = widget.thema;
     final g = widget.grammatik;
     // Nach dem ersten Bild: Provider dürfen im Aufbau nicht ändern. Ohne

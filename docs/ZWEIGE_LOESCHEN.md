@@ -132,3 +132,4 @@
 - `temp/deck-pruefung-niveau` (2026-12-24 gemergt: Prüfung der Decks nach Niveau)
 - `temp/deck-grammatik-kapitel` (2026-12-24 gemergt: Grammatik der Decks in Kapiteln)
 - `temp/konnektoren-grammatik` (2026-12-24 gemergt: Grammatik der Konnektoren vollständig)
+- `temp/struktur-grammatik-uebungen` (2026-12-25 gemergt: Struktur Grammatik/Übungen, Stufe 1)

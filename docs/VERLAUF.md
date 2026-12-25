@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-25 — ساختار Grammatik و Prüfungen › Übungen، مرحله‌ی ۱** (Lukas: «شروع کن»): Prüfungen سه دکمه؛ Übungen و لایتنر یک درخت `سطح › Grammatik / Auswendiglernen / Wörter`؛ هفت فیلتر برای تمرین، پنج برای گرامر، جست‌وجوی گرامر؛ هر درس گرامر یک سطح و یک شماره؛ تمرین فقط آخر درس، از داخل دک هیچ؛ دکمه‌ی Übung هر دک تمرین‌های گرامرش را هم دارد. تنظیم و پیشرفت لایتنر دست نخورد. نگهبان: `test/struktur_grammatik_uebungen_test.dart`. شاخه‌ی `temp/struktur-grammatik-uebungen`. قدم بعدی: مرحله‌ی ۲.
 - **2026-12-25 — طرح ساختار تأیید شد** (Lukas؛ فقط ثبت، بدون کد): پوشه‌ی دسته بین سطح و دک، «ÖSD Redemittel» زیر Auswendiglernen، هیچ تمرینی در گرامر داخل دک، تمرین‌های گرامر در دکمه‌ی Übung هر دک، ۸ + ۵ فیلتر. ثبت در `STRUKTUR_GRAMMATIK_UEBUNGEN.md` (بند ۸، با متن پیام‌ها)، PLAN، MAP، REGELN ۳.۶، UEBUNGEN. قدم بعدی: مرحله‌ی ۱.
 - **2026-12-25 — طرح ساختار Grammatik و Prüfungen › Übungen** (پیام Lukas؛ فقط ثبت، بدون کد): `docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md` با وضع امروز، درخت پوشه‌ها، فیلترها، ده مرحله و سه سؤال باز؛ PLAN «قدم بعدی» و MAP اصل ۲ تازه شد.
 - **2026-12-24 — گرامر Satzkonnektoren: سه فصل تازه** (Lukas): شش گروه · هم‌معنی‌ها · اشتباه‌های رایج = ۱۴ بخش. متن خامی که اپ هیچ‌وقت نشان نداده بود بازبینی شد؛ اصلاح مثلاً: ohne zu «به‌جای» نیست · trotzdem خنثی است، نه محاوره‌ای · um/ohne/statt zu مصدر دارند، نه فعل صرف‌شده · noch بعدش فعل · binnen با Dativ. شاخه‌ی `temp/konnektoren-grammatik`.

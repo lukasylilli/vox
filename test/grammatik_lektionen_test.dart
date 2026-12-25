@@ -152,7 +152,7 @@ void main() {
         expect(find.text(lek.titleDe), findsWidgets, reason: lek.slug);
         expect(find.byType(DataTable), findsNWidgets(lek.tables.length),
             reason: '${lek.slug}: jede Tabelle wird gezeichnet');
-        // G7a: Übungsknopf oben und unten, wenn die Lektion Übungen hat
+        // Übungsknopf nur am Ende der Lektion (Lukas 2026-12-25)
         final quelle = uebungen[lek.slug]?.length ?? 0;
         expect(quelle, greaterThan(0), reason: '${lek.slug}: keine Übungen');
         // G7c: + je Beispielsatz eine erzeugte Übung
@@ -161,7 +161,7 @@ void main() {
         final label = sprache == 'fa'
             ? 'تمرین این درس ($n)'
             : 'Practise this lesson ($n)';
-        expect(find.text(label), findsNWidgets(2), reason: lek.slug);
+        expect(find.text(label), findsOneWidget, reason: lek.slug);
       }
     });
   }

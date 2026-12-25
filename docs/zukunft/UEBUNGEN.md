@@ -1000,7 +1000,7 @@
 
 ### 🗂️ پوشه‌بندی تمرین‌ها در لایتنر — قاعده‌ی ثابت (Lukas، 2026-12-22) — ✅ ساخته شد
 
-> **🔄 تکمیل (Lukas، 2026-12-25):** بین سطح و دک یک پوشه‌ی دسته می‌آید: `Übungen › A2 › Auswendiglernen › Dativ und Akkusativ Verben A2 › Lektion 1`؛ کنارش Grammatik · آزمون‌ها · Wörter. «اول سطح» می‌ماند. طرح کامل: `docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md` بند ۴، ۵ و ۸. تا ساخت مرحله‌ی ۱، اپ هنوز شکل پایین را دارد.
+> **🔄 تکمیل (Lukas، 2026-12-25):** بین سطح و دک یک پوشه‌ی دسته می‌آید: `Übungen › A2 › Auswendiglernen › Dativ und Akkusativ Verben A2 › Lektion 1`؛ کنارش Grammatik · آزمون‌ها · Wörter. «اول سطح» می‌ماند. طرح کامل: `docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md` بند ۴، ۵ و ۸. ✅ ساخته شد (2026-12-25)؛ شکل پایین قدیمی است.
 
 **متن پیام Lukas (عیناً، حذف نشود):**
 

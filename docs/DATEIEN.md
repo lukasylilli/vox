@@ -503,7 +503,8 @@ models/
                                       + icon/color per Thema، byNiveau/byThema/bySatzglied/lektionen
   grammar_topic.dart           [x]  — GrammarTopicSection + Register (grammarTopics)
 screens/
-  grammatik_home_screen.dart   [x]  — G1 بازسازی شد (2026-07-06): ChoiceChips ۵ نما (A–Z از G8 2026-11-16؛ دکمه‌ها Wrap)
+  grammatik_home_screen.dart   [x]  — جست‌وجو + فیلتر (2026-12-25) ⇒ فهرست نتیجه‌ها؛ بدون آن‌ها ۵ نما (Niveau · Thema · Lektionen · Satzglieder · A–Z)
+  grammatik_filter_screen.dart [x]  — (2026-12-25) پنج فیلتر: سطح · موضوع · درس · دک · آزمون؛ منطق: models/grammatik_filter.dart
                                       (Niveau ۶ کارت گرادیانی · Thema ۱۵ · Lektionen مسیر خطی ۱..۸۴
                                       + Vertiefung · Satzglieder ۷) — همه از grammatik_katalog.json
   grammatik_lektion_screen.dart[x]  — G2: رندر Content-JSON یک لکسیون (route /grammatik/lektion/:slug)
@@ -629,7 +630,8 @@ widgets/
 #### lib/features/pruefungen/ [x]
 ```
 screens/
-  pruefungen_home_screen.dart  [x]  — ۳ OrgCard با gradient + level chips
+  pruefungen_home_screen.dart  [x]  — (2026-12-25) سه دکمه: Lernen (به‌زودی) · Übungen · Prüfung
+  pruefungen_pruefung_screen.dart [x] — (2026-12-25) Prüfungen › Prüfung: مؤسسه‌ها + آزمون درس‌ها (محتوای قبلی صفحه‌ی اول)
                                       + بخش "تمرین‌های موضوعی": لیست _TopicQuizTile
                                       ⚠️ لینک‌ها به quiz screens می‌روند — نه صفحه جدید
                                       Konnektoren → /konnektoren/quiz (بدون extra، Consumer loader)
@@ -664,6 +666,7 @@ screens/
                                       تایمر قرمز زیر ۳۰۰s، finish on expire
                                       ExamScoreWidget on done/expire
 data/
+  uebung_einordnung.dart       [x]  — (2026-12-25) شکل جواب هر نوع تمرین، بخش‌ها، موضوع از روی حالت (Kasus) کارت. تست: test/struktur_grammatik_uebungen_test.dart
   uebungen_katalog.dart        [x]  — (2026-12-17) **منبع واحد تمرین‌ها**: هر تمرین = (کارت، نوع)؛ سطح =
                                       سطح کارت؛ درس = همان درس ۲۰ کلمه‌ای دک لایتنر «Übungen › سطح»
                                       (از standard_decks خوانده می‌شود)؛ موضوع = Buch-Deck؛ فیلتر و عدد هر

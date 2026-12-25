@@ -49,6 +49,10 @@ class KatalogEintragTile extends StatelessWidget {
         ),
         title: Text(
           eintrag.de,
+          // Deutsch: Satzzeichen am richtigen Ende ('sein'), Text bleibt
+          // neben der Nummer.
+          textDirection: TextDirection.ltr,
+          textAlign: AppL10n.isFa(context) ? TextAlign.right : TextAlign.left,
           style: TextStyle(
             fontWeight: FontWeight.w600,
             color: live
