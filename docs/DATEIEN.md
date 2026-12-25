@@ -936,9 +936,12 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 #### lib/features/pruefungen/widgets/pruefungs_ablauf.dart · pruefungs_ordner.dart [x] ✅ (2026-12-25)
 جریان مشترک همه‌ی آزمون‌های ساعت‌دار (دک‌ها و گرامر): ۳۰ ثانیه برای هر سؤال، بدون نشان دادن جواب، خروج = بدون ثبت · پوشه‌ی سطح و ردیف درس.
 
+#### lib/features/grammatik — پوشه‌ها و صفحه‌ی ورودی [x] ✅ (2026-12-25)
+`models/grammatik_ordner.dart` (درخت پوشه‌ها، ۵ مدل نمایش) · `widgets/ordner_inhalt.dart` (ردیف‌ها) · `screens/grammatik_ordner_screen.dart` (`/grammatik/ordner/:ansicht?pfad=…`، جای `grammatik_katalog_screen.dart`) · `screens/grammatik_start_screen.dart` (`/grammatik/start/:slug`، سه دکمه) · `core/widgets/ordner_zeile.dart` (ردیف پوشه و مسیر، مشترک با Prüfungen › Übungen). نگهبان: `test/grammatik_ordner_test.dart`.
+
 #### lib/features/grammatik/screens/deck_grammatik_screen.dart [x] ✅ (2026-12-25)
 گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `zusammenfassung_fa/en` در `decks` کاتالوگ. فعلاً: `dativ_verben`، `reflexiv_verben`، `trennbar_verben` و `unregelm_verben` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
-قسمت‌های یک گرامر («قسمت ۲ از ۳»): فیلد `reihe` در کاتالوگ. تمرینی که به درس دیگری رفت: فیلد `key` = کلید قبلی ⇒ پیشرفت لایتنر می‌ماند.
+هر سطح یک پوشه (`?niveau=a2`)؛ همان ردیف‌های بخش Grammatik. تمرینی که به درس دیگری رفت: فیلد `key` = کلید قبلی ⇒ پیشرفت لایتنر می‌ماند.
 
 #### lib/features/grammatik/widgets/grammatik_geruest.dart [x] ✅ (2026-12-24)
 اسکلت مشترک همه‌ی صفحه‌های موضوع گرامر (طرح تأییدشده‌ی Lukas): خلاصه، کارت تمرین (از داخل دک نه)، «آموزش ویژه»، فصل‌ها (`kapitel` در JSON: id، title_fa/en، icon، sections؛ بدون آن بر اساس سطح). استفاده: `grammar_topic_screen.dart` و ۷ صفحه‌ی `*_grammar_screen.dart` که فقط محتوایشان را می‌دهند. نگهبان: test/grammatik_kapitel_test.dart.

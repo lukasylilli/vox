@@ -59,7 +59,10 @@ void main() {
     'pomo_sound',
     'pomo_sound_sub',
     // G7a — Grammatik-Übungen (2026-09-16)
-    'uebung_start',
+    'grammatik_ansicht',
+    'ls_grammatik',
+    'ls_uebung',
+    'ls_pruefung',
     'uebung_progress',
     'uebung_result',
     'uebung_repeat',

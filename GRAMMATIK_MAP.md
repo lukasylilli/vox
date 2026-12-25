@@ -240,6 +240,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 
 | Datum | Stufe | Änderung |
 |---|---|---|
+| 2026-12-25 | Ordner | Jede Lektion liegt in genau einem Ordner (`ordner` im Katalog, 54 Ordner); `thema` kommt vom Ordner, `reihe` entfällt; Nummer je Ordner und Niveau ab 1; Startseite je Lektion (`/grammatik/start/:slug`). |
 | 2026-12-25 | Struktur 2 | Deck «Unregelmäßige Verben»: 13 Lektionen mit je einem Niveau (12 neu, `unregelmaessige-verben` erweitert, alle in `verben-erweitert.json`); `/unregelm-verben/grammar` = `DeckGrammatikScreen`; früheres Mini-Quiz = Übung in `ablaut-gruppen`. |
 | 2026-12-25 | Struktur 2 | Deck «Trennbare und untrennbare Verben»: 8 Lektionen mit je einem Niveau (7 neu, `trennbare-verben` erweitert, alle in `verben-erweitert.json`); `/trennbar/grammar` = `DeckGrammatikScreen`. Titel im Katalog = Titel der Lektion (Wächter `test/eine_quelle_test.dart`). |
 | 2026-12-25 | Struktur 2 | Deck «Reflexivverben»: 10 Lektionen mit je einem Niveau (9 neu, `reflexive-verben` erweitert, alle in `verben-erweitert.json`); `/reflexiv/grammar` = `DeckGrammatikScreen`. |
