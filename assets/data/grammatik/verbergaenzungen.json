@@ -7,7 +7,15 @@
    "akkusativergaenzung — متمم Akkusativ",
    "dativergaenzung — متمم Dativ",
    "dativ-akkusativ-ergaenzung — متمم دوگانهٔ Dativ+Akkusativ",
-   "praepositionalergaenzung — متمم حرف‌اضافه‌ای"
+   "praepositionalergaenzung — متمم حرف‌اضافه‌ای",
+   "dativ-erste-verben — Dativ در زندگی روزمره: mir، dir، Ihnen",
+   "dativ-oder-akkusativ — Dativ یا Akkusativ؟ اشتباه‌های رایج",
+   "stellung-dativ-akkusativ — جای Dativ و Akkusativ در کل جمله",
+   "verbpaare-dativ-akkusativ — جفت‌فعل‌ها: antworten – beantworten، helfen – unterstützen",
+   "dativverben-mit-praefix — فعل‌های Dativ با پیشوند: zustimmen، widersprechen، entgehen",
+   "freier-dativ — Dativ آزاد: Er öffnet ihr die Tür",
+   "akkusativ-dativ-im-passiv — Akkusativ و Dativ در مجهول: Mir wird geholfen",
+   "zwei-akkusative — دو Akkusativ و تغییر معنی با حالت"
   ]
  },
  "lessons": [
@@ -104,9 +112,27 @@
      "headingDE": null,
      "headingFA": null,
      "headingEN": null,
-     "bodyDE": "Die Akkusativergänzung ist das direkte Objekt eines Satzes. Sie beantwortet die Frage 'wen?' oder 'was?' und wird bei der Bildung des Passivs zum Subjekt.",
-     "bodyFA": "متمم Akkusativ همان مفعول مستقیم جمله است. به سؤال «چه کسی؟» یا «چه چیزی؟» پاسخ می‌دهد و در ساخت مجهول به فاعل تبدیل می‌شود.",
-     "bodyEN": "The accusative complement is the direct object of a sentence. It answers the question 'whom?' or 'what?' and becomes the subject when forming the passive."
+     "bodyDE": "Die Akkusativergänzung ist das direkte Objekt eines Satzes. Sie beantwortet die Frage 'wen?' (Person) oder 'was?' (Sache): Ich sehe den Lehrer. Ich lese den Text.",
+     "bodyFA": "متمم Akkusativ همان مفعول مستقیم جمله است. به سؤال «wen? چه کسی را؟» (شخص) یا «was? چه چیزی را؟» (چیز) جواب می‌دهد.",
+     "bodyEN": "The accusative complement is the direct object of a sentence. It answers the question 'wen?' (whom? – person) or 'was?' (what? – thing)."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Nur maskulin ändert sich",
+     "headingFA": "فقط مذکر عوض می‌شود",
+     "headingEN": "Only the masculine changes",
+     "bodyDE": "Im Akkusativ ändert sich nur der maskuline Artikel: der → den, ein → einen, kein → keinen, mein → meinen. Feminin, Neutrum und Plural bleiben wie im Nominativ.",
+     "bodyFA": "در Akkusativ فقط آرتیکل مذکر عوض می‌شود: der ⇐ den، ein ⇐ einen، kein ⇐ keinen، mein ⇐ meinen. مؤنث، خنثی و جمع مثل Nominativ می‌مانند.",
+     "bodyEN": "In the accusative only the masculine article changes: der → den, ein → einen, kein → keinen, mein → meinen. Feminine, neuter and plural stay the same as in the nominative."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Welche Verben?",
+     "headingFA": "کدام فعل‌ها؟",
+     "headingEN": "Which verbs?",
+     "bodyDE": "Die meisten Verben haben den Akkusativ: haben, brauchen, kaufen, lesen, sehen, suchen, essen, trinken, kennen. Nach 'sein' steht aber der Nominativ: Das ist ein Laptop.",
+     "bodyFA": "بیشتر فعل‌ها Akkusativ می‌گیرند: haben، brauchen، kaufen، lesen، sehen، suchen، essen، trinken، kennen. ولی بعد از «sein» حالت Nominativ می‌آید: Das ist ein Laptop.",
+     "bodyEN": "Most verbs take the accusative: haben, brauchen, kaufen, lesen, sehen, suchen, essen, trinken, kennen. After 'sein', however, use the nominative: Das ist ein Laptop."
     }
    ],
    "examples": [
@@ -147,16 +173,126 @@
      "meaningEN": "The company is looking for new employees."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Artikel: Nominativ und Akkusativ",
+     "titleFA": "آرتیکل: Nominativ و Akkusativ",
+     "titleEN": "Articles: nominative and accusative",
+     "style": "simple",
+     "columns": [
+      "",
+      "Nominativ",
+      "Akkusativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin",
+       "cells": [
+        "der / ein Mann",
+        "den / einen Mann"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "die / eine Frau",
+        "die / eine Frau"
+       ]
+      },
+      {
+       "rowLabel": "neutral",
+       "cells": [
+        "das / ein Kind",
+        "das / ein Kind"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "die Kinder",
+        "die Kinder"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Personalpronomen im Akkusativ",
+     "titleFA": "ضمیر شخصی در Akkusativ",
+     "titleEN": "Personal pronouns in the accusative",
+     "style": "simple",
+     "columns": [
+      "Nominativ",
+      "Akkusativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "mich"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "dich"
+       ]
+      },
+      {
+       "rowLabel": "er",
+       "cells": [
+        "ihn"
+       ]
+      },
+      {
+       "rowLabel": "sie",
+       "cells": [
+        "sie"
+       ]
+      },
+      {
+       "rowLabel": "es",
+       "cells": [
+        "es"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "uns"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "euch"
+       ]
+      },
+      {
+       "rowLabel": "sie / Sie",
+       "cells": [
+        "sie / Sie"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "nominativergaenzung",
-    "dativ-akkusativ-ergaenzung"
+    "dativ-akkusativ-ergaenzung",
+    "dativ-erste-verben"
    ],
    "exerciseSlugs": [
     "ex-akk-1",
     "ex-akk-2",
     "ex-akk-3",
-    "ex-akk-4"
+    "ex-akk-5",
+    "ex-akk-6",
+    "ex-akk-7",
+    "ex-akk-8",
+    "ex-akk-9",
+    "ex-akk-10"
    ]
   },
   {
@@ -179,6 +315,33 @@
      "bodyDE": "Die Dativergänzung beantwortet die Frage 'wem?'. Manche Verben verlangen nur eine Dativergänzung (helfen, danken, gratulieren, gefallen).",
      "bodyFA": "متمم Dativ به سؤال «به چه کسی؟» پاسخ می‌دهد. برخی افعال فقط به متمم Dativ نیاز دارند (helfen، danken، gratulieren، gefallen).",
      "bodyEN": "The dative complement answers the question 'to whom?'. Some verbs require only a dative complement (helfen, danken, gratulieren, gefallen)."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Das Verb bestimmt den Kasus",
+     "headingFA": "فعل حالت را تعیین می‌کند",
+     "headingEN": "The verb decides the case",
+     "bodyDE": "Im Deutschen entscheidet das Verb, in welchem Kasus das Objekt steht. Man sieht es dem Verb nicht an. Lerne es deshalb immer mit Person: jemandem helfen, jemandem danken.",
+     "bodyFA": "در آلمانی فعل تعیین می‌کند مفعول در چه حالتی بیاید و از روی خود فعل معلوم نیست. برای همین فعل را همیشه با شخص حفظ کن: jemandem helfen (به کسی کمک کردن)، jemandem danken (از کسی تشکر کردن).",
+     "bodyEN": "In German the verb decides which case the object takes, and you cannot tell from the verb itself. So always learn it with a person: jemandem helfen (to help someone), jemandem danken (to thank someone)."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Formen im Dativ",
+     "headingFA": "شکل‌ها در Dativ",
+     "headingEN": "Dative forms",
+     "bodyDE": "Maskulin und neutral: dem, einem. Feminin: der, einer. Plural: den – und das Nomen bekommt ein -n: die Kinder → den Kindern. Nomen auf -n oder -s bleiben gleich: den Frauen, den Autos.",
+     "bodyFA": "مذکر و خنثی: dem، einem. مؤنث: der، einer. جمع: den و اسم هم یک -n می‌گیرد: die Kinder ⇐ den Kindern. اسم‌هایی که جمعشان -n یا -s دارد عوض نمی‌شوند: den Frauen، den Autos.",
+     "bodyEN": "Masculine and neuter: dem, einem. Feminine: der, einer. Plural: den, and the noun adds -n: die Kinder → den Kindern. Nouns ending in -n or -s stay the same: den Frauen, den Autos."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Die Sache ist das Subjekt",
+     "headingFA": "چیز فاعل جمله است",
+     "headingEN": "The thing is the subject",
+     "bodyDE": "Bei gefallen, gehören, schmecken, passen und fehlen ist die Sache das Subjekt, die Person steht im Dativ. Das Verb richtet sich nach der Sache: Die Schuhe gefallen mir. Der Schuh gefällt mir.",
+     "bodyFA": "در gefallen، gehören، schmecken، passen و fehlen چیز فاعل جمله است و شخص در Dativ می‌آید. پس فعل با چیز صرف می‌شود: Die Schuhe gefallen mir (جمع) ولی Der Schuh gefällt mir (مفرد).",
+     "bodyEN": "With gefallen, gehören, schmecken, passen and fehlen the thing is the subject and the person is in the dative. The verb agrees with the thing: Die Schuhe gefallen mir (plural), but Der Schuh gefällt mir (singular)."
     }
    ],
    "examples": [
@@ -208,9 +371,9 @@
     },
     {
      "id": "ex-5",
-     "german": "Diese Regel widerspricht der Logik.",
-     "meaningFA": "این قانون با منطق در تضاد است.",
-     "meaningEN": "This rule contradicts logic."
+     "german": "Der Kuchen schmeckt den Kindern.",
+     "meaningFA": "بچه‌ها این کیک را دوست دارند.",
+     "meaningEN": "The children like the cake."
     },
     {
      "id": "ex-6",
@@ -260,19 +423,110 @@
        "cells": [
         "Das gehört mir."
        ]
+      },
+      {
+       "rowLabel": "antworten",
+       "cells": [
+        "Antworte mir!"
+       ]
+      },
+      {
+       "rowLabel": "passen",
+       "cells": [
+        "Die Hose passt mir."
+       ]
+      },
+      {
+       "rowLabel": "schmecken",
+       "cells": [
+        "Die Suppe schmeckt mir."
+       ]
+      },
+      {
+       "rowLabel": "fehlen",
+       "cells": [
+        "Du fehlst mir."
+       ]
+      },
+      {
+       "rowLabel": "glauben",
+       "cells": [
+        "Ich glaube dir."
+       ]
+      },
+      {
+       "rowLabel": "zuhören",
+       "cells": [
+        "Hör mir zu!"
+       ]
+      },
+      {
+       "rowLabel": "wehtun",
+       "cells": [
+        "Der Kopf tut mir weh."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Artikel im Dativ",
+     "titleFA": "آرتیکل در Dativ",
+     "titleEN": "Articles in the dative",
+     "style": "simple",
+     "columns": [
+      "",
+      "bestimmt",
+      "unbestimmt"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin",
+       "cells": [
+        "dem Mann",
+        "einem Mann"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "der Frau",
+        "einer Frau"
+       ]
+      },
+      {
+       "rowLabel": "neutral",
+       "cells": [
+        "dem Kind",
+        "einem Kind"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "den Kindern",
+        "Kindern"
+       ]
       }
      ]
     }
    ],
    "relatedSlugs": [
     "dativ-akkusativ-ergaenzung",
-    "nominativergaenzung"
+    "nominativergaenzung",
+    "dativ-oder-akkusativ"
    ],
    "exerciseSlugs": [
     "ex-dat-1",
     "ex-dat-2",
     "ex-dat-3",
-    "ex-dat-4"
+    "ex-dat-4",
+    "ex-dat-5",
+    "ex-dat-6",
+    "ex-dat-7",
+    "ex-dat-8",
+    "ex-dat-9",
+    "ex-dat-10"
    ]
   },
   {
@@ -282,20 +536,37 @@
    "titleFA": "متمم دوگانهٔ Dativ و Akkusativ",
    "titleEN": "Dative and Accusative Complement",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "verbergaenzungen",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
+     "headingDE": "Person im Dativ, Sache im Akkusativ",
+     "headingFA": "شخص در Dativ، چیز در Akkusativ",
+     "headingEN": "Person in the dative, thing in the accusative",
+     "bodyDE": "Manche Verben haben zwei Objekte. Die Person steht fast immer im Dativ (Wem?), die Sache im Akkusativ (Was?): Ich gebe dem Kind (wem?) das Buch (was?).",
+     "bodyFA": "بعضی فعل‌ها دو مفعول دارند. شخص تقریباً همیشه Dativ است (Wem? به چه کسی؟) و چیز Akkusativ (Was? چه چیزی را؟).",
+     "bodyEN": "Some verbs have two objects. The person is almost always in the dative (Wem? to whom?), the thing in the accusative (Was? what?)."
+    },
+    {
+     "id": "block-2",
      "headingDE": "Wortstellung",
      "headingFA": "ترتیب واژگان",
      "headingEN": "Word Order",
      "bodyDE": "Manche Verben (geben, schenken, zeigen, schicken) haben sowohl eine Dativ- als auch eine Akkusativergänzung. Bei zwei Nomen steht meist Dativ vor Akkusativ; bei einem Pronomen steht das Pronomen zuerst.",
      "bodyFA": "برخی افعال (geben، schenken، zeigen، schicken) هم متمم Dativ و هم Akkusativ دارند. وقتی هر دو اسم باشند، معمولاً Dativ قبل از Akkusativ می‌آید؛ اگر یکی ضمیر باشد، ضمیر اول می‌آید.",
      "bodyEN": "Some verbs (geben, schenken, zeigen, schicken) have both a dative and an accusative complement. With two nouns, dative usually comes before accusative; if one is a pronoun, the pronoun comes first."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Zwei Pronomen: Akkusativ zuerst",
+     "headingFA": "دو ضمیر: اول Akkusativ",
+     "headingEN": "Two pronouns: accusative first",
+     "bodyDE": "Sind beide Objekte Pronomen, steht der Akkusativ vor dem Dativ: Ich gebe es dir. Nicht richtig ist: Ich gebe dir es.",
+     "bodyFA": "اگر هر دو مفعول ضمیر باشند، Akkusativ قبل از Dativ می‌آید: «Ich gebe es dir»، نه «Ich gebe dir es».",
+     "bodyEN": "If both objects are pronouns, the accusative comes before the dative: 'Ich gebe es dir', not 'Ich gebe dir es'."
     }
    ],
    "examples": [
@@ -339,7 +610,118 @@
      "meaningEN": "The waiter brings us the bill."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vier Möglichkeiten",
+     "titleFA": "چهار حالت",
+     "titleEN": "Four possibilities",
+     "style": "simple",
+     "columns": [
+      "Objekte",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "zwei Nomen",
+       "cells": [
+        "Ich gebe dem Kind das Buch."
+       ]
+      },
+      {
+       "rowLabel": "Sache = Pronomen",
+       "cells": [
+        "Ich gebe es dem Kind."
+       ]
+      },
+      {
+       "rowLabel": "Person = Pronomen",
+       "cells": [
+        "Ich gebe ihm das Buch."
+       ]
+      },
+      {
+       "rowLabel": "zwei Pronomen",
+       "cells": [
+        "Ich gebe es ihm."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Häufige Verben mit Dativ und Akkusativ",
+     "titleFA": "فعل‌های رایج با Dativ و Akkusativ",
+     "titleEN": "Common verbs with dative and accusative",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "geben",
+       "cells": [
+        "Gib mir bitte das Salz!"
+       ]
+      },
+      {
+       "rowLabel": "zeigen",
+       "cells": [
+        "Zeig mir den Weg!"
+       ]
+      },
+      {
+       "rowLabel": "schenken",
+       "cells": [
+        "Er schenkt ihr Blumen."
+       ]
+      },
+      {
+       "rowLabel": "schicken",
+       "cells": [
+        "Ich schicke dir ein Foto."
+       ]
+      },
+      {
+       "rowLabel": "schreiben",
+       "cells": [
+        "Schreib mir eine Nachricht!"
+       ]
+      },
+      {
+       "rowLabel": "erklären",
+       "cells": [
+        "Sie erklärt uns die Regel."
+       ]
+      },
+      {
+       "rowLabel": "bringen",
+       "cells": [
+        "Bringst du mir ein Glas Wasser?"
+       ]
+      },
+      {
+       "rowLabel": "leihen",
+       "cells": [
+        "Leihst du mir dein Fahrrad?"
+       ]
+      },
+      {
+       "rowLabel": "erzählen",
+       "cells": [
+        "Erzähl uns eine Geschichte!"
+       ]
+      },
+      {
+       "rowLabel": "empfehlen",
+       "cells": [
+        "Ich empfehle Ihnen den Fisch."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "dativergaenzung",
     "akkusativergaenzung"
@@ -348,7 +730,13 @@
     "ex-datakk-1",
     "ex-datakk-2",
     "ex-datakk-3",
-    "ex-datakk-4"
+    "ex-datakk-4",
+    "ex-datakk-5",
+    "ex-datakk-6",
+    "ex-datakk-7",
+    "ex-datakk-8",
+    "ex-datakk-9",
+    "ex-datakk-10"
    ]
   },
   {
@@ -471,6 +859,1323 @@
     "ex-praep-2",
     "ex-praep-3",
     "ex-praep-4"
+   ]
+  },
+  {
+   "id": "dativ-erste-verben",
+   "slug": "dativ-erste-verben",
+   "titleDE": "Dativ im Alltag: mir, dir, Ihnen",
+   "titleFA": "Dativ در زندگی روزمره: mir، dir، Ihnen",
+   "titleEN": "The Dative in Everyday Life: mir, dir, Ihnen",
+   "levels": [
+    "A1"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Eine Person im Dativ",
+     "headingFA": "یک شخص در Dativ",
+     "headingEN": "One person in the dative",
+     "bodyDE": "Einige Verben brauchen eine Person im Dativ: helfen, danken, gefallen. Die Frage heißt: 'Wem?' – Ich helfe dir. Ich danke dir. Das gefällt mir.",
+     "bodyFA": "بعضی فعل‌ها به یک شخص در حالت Dativ نیاز دارند: helfen (کمک کردن)، danken (تشکر کردن)، gefallen (خوش آمدن). سؤالش «Wem? به چه کسی؟» است.",
+     "bodyEN": "Some verbs need a person in the dative: helfen (to help), danken (to thank), gefallen (to please). The question is 'Wem?' (to whom?)."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Eine Person und eine Sache",
+     "headingFA": "یک شخص و یک چیز",
+     "headingEN": "One person and one thing",
+     "bodyDE": "Andere Verben brauchen eine Person und eine Sache: geben, zeigen, schenken. Ich gebe dir das Buch. 'dir' ist Dativ (Wem?), 'das Buch' ist Akkusativ (Was?).",
+     "bodyFA": "بعضی فعل‌ها یک شخص و یک چیز می‌خواهند: geben (دادن)، zeigen (نشان دادن)، schenken (هدیه دادن). در «Ich gebe dir das Buch» کلمه‌ی «dir» حالت Dativ است (Wem? به چه کسی؟) و «das Buch» حالت Akkusativ (Was? چه چیزی را؟).",
+     "bodyEN": "Other verbs need a person and a thing: geben (to give), zeigen (to show), schenken (to give as a gift). In 'Ich gebe dir das Buch', 'dir' is dative (Wem?) and 'das Buch' is accusative (Was?)."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Sätze für jeden Tag",
+     "headingFA": "جمله‌های هرروزه",
+     "headingEN": "Sentences for every day",
+     "bodyDE": "Lerne diese Sätze als Ganzes: Wie geht es Ihnen? – Mir geht es gut. Können Sie mir helfen? Das tut mir leid. Das schmeckt mir.",
+     "bodyFA": "این جمله‌ها را یک‌جا حفظ کن: Wie geht es Ihnen? (حالتان چطور است؟) – Mir geht es gut. (خوبم.) · Können Sie mir helfen? (می‌توانید کمکم کنید؟) · Das tut mir leid. (متأسفم.) · Das schmeckt mir. (خوشمزه است.)",
+     "bodyEN": "Learn these sentences as a whole: Wie geht es Ihnen? (How are you?) – Mir geht es gut. (I'm fine.) · Können Sie mir helfen? (Can you help me?) · Das tut mir leid. (I'm sorry.) · Das schmeckt mir. (I like the taste.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Kannst du mir helfen?",
+     "meaningFA": "می‌توانی به من کمک کنی؟",
+     "meaningEN": "Can you help me?"
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich danke Ihnen für die Hilfe.",
+     "meaningFA": "از شما برای کمکتان تشکر می‌کنم.",
+     "meaningEN": "Thank you for your help."
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Schuhe gefallen mir.",
+     "meaningFA": "از این کفش‌ها خوشم می‌آید.",
+     "meaningEN": "I like the shoes."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich gebe dir das Buch.",
+     "meaningFA": "کتاب را به تو می‌دهم.",
+     "meaningEN": "I give you the book.",
+     "noteDE": "'dir' = Dativ, 'das Buch' = Akkusativ.",
+     "noteFA": "«dir» = Dativ، «das Buch» = Akkusativ.",
+     "noteEN": "'dir' = dative, 'das Buch' = accusative."
+    },
+    {
+     "id": "ex-5",
+     "german": "Zeigst du mir dein Zimmer?",
+     "meaningFA": "اتاقت را به من نشان می‌دهی؟",
+     "meaningEN": "Will you show me your room?"
+    },
+    {
+     "id": "ex-6",
+     "german": "Wie geht es Ihnen?",
+     "meaningFA": "حالتان چطور است؟",
+     "meaningEN": "How are you?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Personalpronomen in drei Fällen",
+     "titleFA": "ضمیر شخصی در سه حالت",
+     "titleEN": "Personal pronouns in three cases",
+     "style": "simple",
+     "columns": [
+      "Nominativ",
+      "Akkusativ",
+      "Dativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "mich",
+        "mir"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "dich",
+        "dir"
+       ]
+      },
+      {
+       "rowLabel": "er",
+       "cells": [
+        "ihn",
+        "ihm"
+       ]
+      },
+      {
+       "rowLabel": "sie",
+       "cells": [
+        "sie",
+        "ihr"
+       ]
+      },
+      {
+       "rowLabel": "es",
+       "cells": [
+        "es",
+        "ihm"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "uns",
+        "uns"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "euch",
+        "euch"
+       ]
+      },
+      {
+       "rowLabel": "sie",
+       "cells": [
+        "sie",
+        "ihnen"
+       ]
+      },
+      {
+       "rowLabel": "Sie",
+       "cells": [
+        "Sie",
+        "Ihnen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "personalpronomen",
+    "akkusativergaenzung"
+   ],
+   "exerciseSlugs": [
+    "ex-daterst-1",
+    "ex-daterst-2",
+    "ex-daterst-3",
+    "ex-daterst-4",
+    "ex-daterst-5",
+    "ex-daterst-6",
+    "ex-daterst-7",
+    "ex-daterst-8"
+   ]
+  },
+  {
+   "id": "dativ-oder-akkusativ",
+   "slug": "dativ-oder-akkusativ",
+   "titleDE": "Dativ oder Akkusativ? Häufige Fehler",
+   "titleFA": "Dativ یا Akkusativ؟ اشتباه‌های رایج",
+   "titleEN": "Dative or Accusative? Common Mistakes",
+   "levels": [
+    "A2"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Nicht jede Person steht im Dativ",
+     "headingFA": "هر شخصی Dativ نیست",
+     "headingEN": "Not every person is in the dative",
+     "bodyDE": "Bei vielen Verben steht auch die Person im Akkusativ. Viele Lernende machen hier Fehler: fragen, anrufen, besuchen, heiraten. Richtig ist: Ich frage dich. Ich rufe dich an. Ich besuche dich.",
+     "bodyFA": "در خیلی از فعل‌ها شخص هم در Akkusativ می‌آید. اینجا اشتباه زیاد است، چون در فارسی می‌گوییم «از تو می‌پرسم» یا «به تو زنگ می‌زنم»، ولی در آلمانی این فعل‌ها Akkusativ دارند: fragen، anrufen، besuchen، heiraten.",
+     "bodyEN": "With many verbs the person is in the accusative too. Learners often get these wrong: fragen (to ask), anrufen (to phone), besuchen (to visit), heiraten (to marry)."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Lerne das Verb mit 'jemanden' oder 'jemandem'",
+     "headingFA": "فعل را با jemanden یا jemandem یاد بگیر",
+     "headingEN": "Learn the verb with 'jemanden' or 'jemandem'",
+     "bodyDE": "jemanden = Akkusativ: jemanden fragen, jemanden anrufen, jemanden verstehen. jemandem = Dativ: jemandem helfen, jemandem antworten, jemandem zuhören. So steht es auch im Wörterbuch.",
+     "bodyFA": "jemanden یعنی Akkusativ: jemanden fragen، jemanden anrufen، jemanden verstehen. jemandem یعنی Dativ: jemandem helfen، jemandem antworten، jemandem zuhören. در لغت‌نامه هم همین‌طور نوشته می‌شود.",
+     "bodyEN": "jemanden = accusative: jemanden fragen, jemanden anrufen, jemanden verstehen. jemandem = dative: jemandem helfen, jemandem antworten, jemandem zuhören. Dictionaries show it this way too."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Das Fragewort zeigt den Kasus",
+     "headingFA": "کلمه‌ی پرسشی حالت را نشان می‌دهد",
+     "headingEN": "The question word shows the case",
+     "bodyDE": "Wen? fragt nach dem Akkusativ: Wen hast du gefragt? – Den Lehrer. Wem? fragt nach dem Dativ: Wem hast du geantwortet? – Dem Lehrer.",
+     "bodyFA": "با «Wen?» دنبال Akkusativ می‌گردیم و با «Wem?» دنبال Dativ. جواب هم باید در همان حالت باشد: Wen? – Den Lehrer. · Wem? – Dem Lehrer.",
+     "bodyEN": "'Wen?' asks for the accusative, 'Wem?' asks for the dative. The answer has the same case: Wen? – Den Lehrer. · Wem? – Dem Lehrer."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich rufe meine Mutter an.",
+     "meaningFA": "به مادرم زنگ می‌زنم.",
+     "meaningEN": "I'm calling my mother."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich möchte den Lehrer fragen.",
+     "meaningFA": "می‌خواهم از معلم بپرسم.",
+     "meaningEN": "I'd like to ask the teacher."
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir besuchen unseren Onkel.",
+     "meaningFA": "به دیدن عمویمان می‌رویم.",
+     "meaningEN": "We're visiting our uncle."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie heiratet einen Arzt.",
+     "meaningFA": "او با یک پزشک ازدواج می‌کند.",
+     "meaningEN": "She is marrying a doctor."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich antworte dem Lehrer.",
+     "meaningFA": "به معلم جواب می‌دهم.",
+     "meaningEN": "I answer the teacher.",
+     "noteDE": "Aber: jemandem antworten = Dativ.",
+     "noteFA": "اما: jemandem antworten = Dativ.",
+     "noteEN": "But: jemandem antworten = dative."
+    },
+    {
+     "id": "ex-6",
+     "german": "Hört ihr mir zu?",
+     "meaningFA": "به من گوش می‌دهید؟",
+     "meaningEN": "Are you listening to me?",
+     "noteDE": "jemandem zuhören = Dativ.",
+     "noteFA": "jemandem zuhören = Dativ.",
+     "noteEN": "jemandem zuhören = dative."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Akkusativ oder Dativ?",
+     "titleFA": "Akkusativ یا Dativ؟",
+     "titleEN": "Accusative or dative?",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Kasus",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "fragen",
+       "cells": [
+        "Akkusativ",
+        "Ich frage den Chef."
+       ]
+      },
+      {
+       "rowLabel": "anrufen",
+       "cells": [
+        "Akkusativ",
+        "Ich rufe den Chef an."
+       ]
+      },
+      {
+       "rowLabel": "besuchen",
+       "cells": [
+        "Akkusativ",
+        "Ich besuche den Chef."
+       ]
+      },
+      {
+       "rowLabel": "heiraten",
+       "cells": [
+        "Akkusativ",
+        "Sie heiratet ihren Freund."
+       ]
+      },
+      {
+       "rowLabel": "verstehen",
+       "cells": [
+        "Akkusativ",
+        "Ich verstehe dich."
+       ]
+      },
+      {
+       "rowLabel": "antworten",
+       "cells": [
+        "Dativ",
+        "Ich antworte dem Chef."
+       ]
+      },
+      {
+       "rowLabel": "helfen",
+       "cells": [
+        "Dativ",
+        "Ich helfe dem Chef."
+       ]
+      },
+      {
+       "rowLabel": "danken",
+       "cells": [
+        "Dativ",
+        "Ich danke dem Chef."
+       ]
+      },
+      {
+       "rowLabel": "zuhören",
+       "cells": [
+        "Dativ",
+        "Ich höre dem Chef zu."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "dativergaenzung",
+    "akkusativergaenzung"
+   ],
+   "exerciseSlugs": [
+    "ex-datakkwahl-1",
+    "ex-datakkwahl-2",
+    "ex-datakkwahl-3",
+    "ex-datakkwahl-4",
+    "ex-datakkwahl-5",
+    "ex-datakkwahl-6",
+    "ex-datakkwahl-7",
+    "ex-datakkwahl-8",
+    "ex-datakkwahl-9"
+   ]
+  },
+  {
+   "id": "stellung-dativ-akkusativ",
+   "slug": "stellung-dativ-akkusativ",
+   "titleDE": "Dativ und Akkusativ: Stellung im ganzen Satz",
+   "titleFA": "جای Dativ و Akkusativ در کل جمله",
+   "titleEN": "Dative and Accusative: Position in the Whole Sentence",
+   "levels": [
+    "B1"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Die Regel gilt in jedem Satz",
+     "headingFA": "قاعده در همه‌ی جمله‌ها یکی است",
+     "headingEN": "The rule works in every sentence",
+     "bodyDE": "Die Reihenfolge der Objekte bleibt gleich, auch im Perfekt, mit Modalverb und im Nebensatz: Ich habe es ihm gegeben. Ich will es ihm geben. … weil ich es ihm gegeben habe.",
+     "bodyFA": "ترتیب مفعول‌ها همیشه همان است، در Perfekt، با فعل وجهی و در جمله‌ی وابسته هم: اول «es»، بعد «ihm».",
+     "bodyEN": "The order of the objects stays the same in the perfect, with a modal verb and in a subordinate clause: first 'es', then 'ihm'."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Kurze Pronomen stehen weit vorn",
+     "headingFA": "ضمیرهای کوتاه جلو می‌آیند",
+     "headingEN": "Short pronouns move forward",
+     "bodyDE": "Steht das Subjekt nicht am Satzanfang, kann ein Pronomen im Dativ oder Akkusativ sogar vor dem Subjekt stehen, wenn das Subjekt ein Nomen ist: Gestern hat mir mein Vater ein Fahrrad geschenkt. Ist das Subjekt selbst ein Pronomen, steht es immer zuerst: Gestern hat er mir ein Fahrrad geschenkt.",
+     "bodyFA": "وقتی فاعل اول جمله نیست و اسم است، ضمیرِ Dativ یا Akkusativ می‌تواند حتی قبل از فاعل بیاید: Gestern hat mir mein Vater … («Gestern hat mein Vater mir …» هم درست است.) اما اگر خود فاعل ضمیر باشد، همیشه اول است: Gestern hat er mir …",
+     "bodyEN": "If the subject is not at the beginning and is a noun, a dative or accusative pronoun can even come before it: Gestern hat mir mein Vater … ('Gestern hat mein Vater mir …' is also correct.) If the subject itself is a pronoun, it always comes first: Gestern hat er mir …"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Neues steht hinten",
+     "headingFA": "خبر تازه آخر می‌آید",
+     "headingEN": "New information comes last",
+     "bodyDE": "Bei zwei Nomen ist auch Akkusativ vor Dativ möglich, wenn die Person die neue Information ist: Was hast du mit dem Buch gemacht? – Ich habe das Buch einem Freund gegeben.",
+     "bodyFA": "با دو اسم، اگر شخص خبر تازه باشد، Akkusativ هم می‌تواند جلوتر بیاید: «با کتاب چه کردی؟ کتاب را به یک دوست دادم.» چیزِ معلوم (das Buch) جلو، شخصِ تازه (einem Freund) آخر.",
+     "bodyEN": "With two nouns, the accusative can also come first if the person is the new information: 'What did you do with the book? – I gave the book to a friend.' The known thing (das Buch) comes first, the new person (einem Freund) last."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "'das' ist nicht 'es'",
+     "headingFA": "das با es فرق دارد",
+     "headingEN": "'das' is not 'es'",
+     "bodyDE": "Das betonte 'das' steht nach dem Dativ: Ich gebe dir das. Das unbetonte 'es' steht davor: Ich gebe es dir. 'es' als Akkusativ steht auch nicht am Satzanfang; dort sagt man 'das': Das gebe ich dir.",
+     "bodyFA": "«das» تأکیدی بعد از Dativ می‌آید: Ich gebe dir das. ولی «es» قبل از آن: Ich gebe es dir. مفعولِ «es» اول جمله هم نمی‌آید؛ آنجا «das» می‌گوییم: Das gebe ich dir.",
+     "bodyEN": "Stressed 'das' comes after the dative: Ich gebe dir das. Unstressed 'es' comes before it: Ich gebe es dir. 'es' as an accusative object cannot start a sentence; use 'das' there: Das gebe ich dir."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich habe es ihm gegeben.",
+     "meaningFA": "آن را به او داده‌ام.",
+     "meaningEN": "I gave it to him."
+    },
+    {
+     "id": "ex-2",
+     "german": "Kannst du es mir erklären?",
+     "meaningFA": "می‌توانی آن را برایم توضیح بدهی؟",
+     "meaningEN": "Can you explain it to me?"
+    },
+    {
+     "id": "ex-3",
+     "german": "Sie sagt, dass sie es ihm gezeigt hat.",
+     "meaningFA": "می‌گوید که آن را به او نشان داده است.",
+     "meaningEN": "She says that she showed it to him."
+    },
+    {
+     "id": "ex-4",
+     "german": "Gestern hat mir mein Vater ein Fahrrad geschenkt.",
+     "meaningFA": "دیروز پدرم به من یک دوچرخه هدیه داد.",
+     "meaningEN": "Yesterday my father gave me a bicycle."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich habe das Buch einem Freund gegeben.",
+     "meaningFA": "کتاب را به یک دوست دادم.",
+     "meaningEN": "I gave the book to a friend."
+    },
+    {
+     "id": "ex-6",
+     "german": "Das kann ich dir nicht sagen.",
+     "meaningFA": "این را نمی‌توانم به تو بگویم.",
+     "meaningEN": "I can't tell you that."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zwei Pronomen in allen Sätzen",
+     "titleFA": "دو ضمیر در همه‌ی جمله‌ها",
+     "titleEN": "Two pronouns in every type of sentence",
+     "style": "simple",
+     "columns": [
+      "Satz",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Präsens",
+       "cells": [
+        "Ich schicke es dir."
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "Ich habe es dir geschickt."
+       ]
+      },
+      {
+       "rowLabel": "Modalverb",
+       "cells": [
+        "Ich kann es dir schicken."
+       ]
+      },
+      {
+       "rowLabel": "Nebensatz",
+       "cells": [
+        "…, weil ich es dir schicke."
+       ]
+      },
+      {
+       "rowLabel": "Frage",
+       "cells": [
+        "Schickst du es mir?"
+       ]
+      },
+      {
+       "rowLabel": "Imperativ",
+       "cells": [
+        "Schick es mir!"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "dativ-akkusativ-ergaenzung",
+    "personalpronomen"
+   ],
+   "exerciseSlugs": [
+    "ex-dastell-1",
+    "ex-dastell-2",
+    "ex-dastell-3",
+    "ex-dastell-4",
+    "ex-dastell-5",
+    "ex-dastell-6",
+    "ex-dastell-7",
+    "ex-dastell-8"
+   ]
+  },
+  {
+   "id": "verbpaare-dativ-akkusativ",
+   "slug": "verbpaare-dativ-akkusativ",
+   "titleDE": "Verbpaare: antworten – beantworten, helfen – unterstützen",
+   "titleFA": "جفت‌فعل‌ها: antworten – beantworten، helfen – unterstützen",
+   "titleEN": "Verb Pairs: antworten – beantworten, helfen – unterstützen",
+   "levels": [
+    "B1"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Verben mit 'be-' haben den Akkusativ",
+     "headingFA": "فعل‌های با be- با Akkusativ می‌آیند",
+     "headingEN": "Verbs with 'be-' take the accusative",
+     "bodyDE": "Viele Verben mit 'be-' haben ein Akkusativobjekt, auch wenn das einfache Verb den Dativ hat: Ich antworte dem Kunden. – Ich beantworte die Frage. Die Person kann dazukommen und steht dann im Dativ: Ich beantworte dir die Frage.",
+     "bodyFA": "خیلی از فعل‌های با «be-» مفعول Akkusativ دارند، حتی اگر فعل ساده Dativ بگیرد: antworten با شخص (Dativ)، ولی beantworten با سؤال (Akkusativ). اگر شخص هم بیاید، در Dativ است: Ich beantworte dir die Frage.",
+     "bodyEN": "Many verbs with 'be-' take an accusative object even if the simple verb takes the dative: antworten + person (dative), but beantworten + question (accusative). The person can be added in the dative: Ich beantworte dir die Frage."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Fast gleiche Bedeutung, anderer Kasus",
+     "headingFA": "معنی تقریباً یکی، حالت فرق دارد",
+     "headingEN": "Almost the same meaning, different case",
+     "bodyDE": "Ich helfe dir. – Ich unterstütze dich. Ich begegne ihr. – Ich treffe sie. Ich gratuliere dir. – Ich beglückwünsche dich. Achte auf das Verb, nicht auf die Bedeutung.",
+     "bodyFA": "helfen (Dativ) و unterstützen (Akkusativ) هر دو «کمک کردن»اند. begegnen (Dativ) و treffen (Akkusativ) هر دو «دیدن و برخوردن». پس به خود فعل نگاه کن، نه به معنی فارسی‌اش.",
+     "bodyEN": "helfen (dative) and unterstützen (accusative) both mean 'to help/support'; begegnen (dative) and treffen (accusative) both mean 'to meet'. Look at the verb, not at the meaning."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Kleine Vorsilbe, große Wirkung",
+     "headingFA": "پیشوند کوچک، تغییر بزرگ",
+     "headingEN": "Small prefix, big effect",
+     "bodyDE": "Manchmal ändern sich Kasus und Bedeutung: jemandem folgen (hinterhergehen) – jemanden verfolgen (jagen); jemandem raten (einen Tipp geben) – jemanden beraten (ausführlich informieren); jemandem drohen – jemanden bedrohen.",
+     "bodyFA": "گاهی هم حالت و هم معنی عوض می‌شود: folgen (دنبال کسی رفتن، Dativ) – verfolgen (تعقیب کردن، Akkusativ) · raten (توصیه کردن، Dativ) – beraten (مشاوره دادن، Akkusativ) · drohen (تهدید کردن، Dativ) – bedrohen (کسی را تهدید کردن، Akkusativ).",
+     "bodyEN": "Sometimes both case and meaning change: folgen (to follow, dative) – verfolgen (to chase, accusative) · raten (to give a tip, dative) – beraten (to advise in detail, accusative) · drohen (dative) – bedrohen (accusative), both 'to threaten'."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Perfekt mit 'sein'",
+     "headingFA": "Perfekt با sein",
+     "headingEN": "Perfect with 'sein'",
+     "bodyDE": "folgen und begegnen bilden das Perfekt mit 'sein': Er ist mir gefolgt. Ich bin ihr begegnet.",
+     "bodyFA": "folgen و begegnen در Perfekt با «sein» می‌آیند: Er ist mir gefolgt. (دنبالم آمد.) Ich bin ihr begegnet. (به او برخوردم.)",
+     "bodyEN": "folgen and begegnen form the perfect with 'sein': Er ist mir gefolgt. (He followed me.) Ich bin ihr begegnet. (I ran into her.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich beantworte deine Fragen.",
+     "meaningFA": "به سؤال‌هایت جواب می‌دهم.",
+     "meaningEN": "I'll answer your questions."
+    },
+    {
+     "id": "ex-2",
+     "german": "Meine Eltern unterstützen mich.",
+     "meaningFA": "پدر و مادرم از من حمایت می‌کنند.",
+     "meaningEN": "My parents support me."
+    },
+    {
+     "id": "ex-3",
+     "german": "Der Hund folgt seinem Besitzer.",
+     "meaningFA": "سگ دنبال صاحبش می‌رود.",
+     "meaningEN": "The dog follows its owner."
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Polizei verfolgt den Dieb.",
+     "meaningFA": "پلیس دزد را تعقیب می‌کند.",
+     "meaningEN": "The police are chasing the thief."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich rate dir zu einer Pause.",
+     "meaningFA": "به تو توصیه می‌کنم استراحت کنی.",
+     "meaningEN": "I advise you to take a break."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ich bin ihr im Zug begegnet.",
+     "meaningFA": "در قطار به او برخوردم.",
+     "meaningEN": "I ran into her on the train."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Verbpaare",
+     "titleFA": "جفت‌فعل‌ها",
+     "titleEN": "Verb pairs",
+     "style": "simple",
+     "columns": [
+      "mit Dativ",
+      "mit Akkusativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "jemandem antworten",
+       "cells": [
+        "eine Frage beantworten"
+       ]
+      },
+      {
+       "rowLabel": "jemandem helfen",
+       "cells": [
+        "jemanden unterstützen"
+       ]
+      },
+      {
+       "rowLabel": "jemandem begegnen",
+       "cells": [
+        "jemanden treffen"
+       ]
+      },
+      {
+       "rowLabel": "jemandem folgen",
+       "cells": [
+        "jemanden verfolgen"
+       ]
+      },
+      {
+       "rowLabel": "jemandem raten",
+       "cells": [
+        "jemanden beraten"
+       ]
+      },
+      {
+       "rowLabel": "jemandem drohen",
+       "cells": [
+        "jemanden bedrohen"
+       ]
+      },
+      {
+       "rowLabel": "jemandem dienen",
+       "cells": [
+        "jemanden bedienen"
+       ]
+      },
+      {
+       "rowLabel": "jemandem gratulieren",
+       "cells": [
+        "jemanden beglückwünschen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "dativ-oder-akkusativ",
+    "dativergaenzung"
+   ],
+   "exerciseSlugs": [
+    "ex-verbpaar-1",
+    "ex-verbpaar-2",
+    "ex-verbpaar-3",
+    "ex-verbpaar-4",
+    "ex-verbpaar-5",
+    "ex-verbpaar-6",
+    "ex-verbpaar-7",
+    "ex-verbpaar-8",
+    "ex-verbpaar-9"
+   ]
+  },
+  {
+   "id": "dativverben-mit-praefix",
+   "slug": "dativverben-mit-praefix",
+   "titleDE": "Dativverben mit Vorsilbe: zustimmen, widersprechen, entgehen",
+   "titleFA": "فعل‌های Dativ با پیشوند: zustimmen، widersprechen، entgehen",
+   "titleEN": "Dative Verbs with Prefixes: zustimmen, widersprechen, entgehen",
+   "levels": [
+    "B2"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Vorsilben als Hinweis auf den Dativ",
+     "headingFA": "پیشوند نشانه‌ی Dativ است",
+     "headingEN": "Prefixes that point to the dative",
+     "bodyDE": "Bei Verben mit bei-, entgegen-, nach-, zu-, wider- und ent- steht die Person oder Sache oft im Dativ: einem Verein beitreten, den Kunden entgegenkommen, dem Druck nachgeben, einem Vorschlag zustimmen, dem Chef widersprechen, einer Gefahr entgehen.",
+     "bodyFA": "در فعل‌های با bei-، entgegen-، nach-، zu-، wider- و ent- شخص یا چیز خیلی وقت‌ها در Dativ می‌آید: عضو انجمنی شدن، با مشتری راه آمدن، زیر فشار کوتاه آمدن، با پیشنهادی موافقت کردن، با رئیس مخالفت کردن، از خطری جستن.",
+     "bodyEN": "With verbs beginning with bei-, entgegen-, nach-, zu-, wider- and ent-, the person or thing is often in the dative: to join a club, to accommodate customers, to give in to pressure, to agree to a proposal, to contradict the boss, to escape a danger."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Trennbar oder nicht?",
+     "headingFA": "جداشدنی یا نه؟",
+     "headingEN": "Separable or not?",
+     "bodyDE": "bei-, entgegen-, nach- und zu- sind trennbar: Ich stimme dir zu. ent- ist nie trennbar, und auch widersprechen und widerstehen sind untrennbar: Ich widerspreche dir. Im Partizip fehlt dann 'ge-': widersprochen, entgangen.",
+     "bodyFA": "bei-، entgegen-، nach- و zu- جدا می‌شوند: Ich stimme dir zu. ولی ent- هیچ‌وقت جدا نمی‌شود، و widersprechen و widerstehen هم جدانشدنی‌اند: Ich widerspreche dir. در این فعل‌ها Partizip II بدون «ge-» است: widersprochen، entgangen.",
+     "bodyEN": "bei-, entgegen-, nach- and zu- are separable: Ich stimme dir zu. ent- is never separable, and widersprechen and widerstehen are inseparable too: Ich widerspreche dir. Their participle has no 'ge-': widersprochen, entgangen."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Etwas geschieht mir",
+     "headingFA": "چیزی برای من پیش می‌آید",
+     "headingEN": "Something happens to me",
+     "bodyDE": "Bei auffallen, einfallen, entfallen, gelingen und misslingen ist die Sache das Subjekt, das Perfekt hat 'sein': Mir ist nichts aufgefallen. Der Name ist mir entfallen (= ich habe ihn vergessen). Der Kuchen ist dir gelungen.",
+     "bodyFA": "در auffallen (به چشم خوردن)، einfallen (به ذهن رسیدن)، entfallen (از یاد رفتن)، gelingen (موفق از آب درآمدن) و misslingen (خراب شدن) چیز فاعل است و Perfekt با «sein» ساخته می‌شود.",
+     "bodyEN": "With auffallen (to be noticed), einfallen (to come to mind), entfallen (to slip one's mind), gelingen (to succeed) and misslingen (to fail), the thing is the subject and the perfect uses 'sein'."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Kein Gesetz, nur ein Hinweis",
+     "headingFA": "قانون نیست، فقط نشانه است",
+     "headingEN": "A hint, not a law",
+     "bodyDE": "Es gibt Ausnahmen: jemandem etwas zutrauen (Dativ + Akkusativ), aber etwas nachholen, jemanden entlassen (nur Akkusativ). Lerne das Verb deshalb mit seinem Kasus.",
+     "bodyFA": "استثنا هم هست: jemandem etwas zutrauen (Dativ + Akkusativ)، ولی etwas nachholen و jemanden entlassen فقط Akkusativ دارند. پس فعل را همیشه با حالتش یاد بگیر.",
+     "bodyEN": "There are exceptions: jemandem etwas zutrauen (dative + accusative), but etwas nachholen and jemanden entlassen take only the accusative. So learn each verb with its case."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Diese Regel widerspricht der Logik.",
+     "meaningFA": "این قانون با منطق در تضاد است.",
+     "meaningEN": "This rule contradicts logic."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich stimme Ihrem Vorschlag zu.",
+     "meaningFA": "با پیشنهادتان موافقم.",
+     "meaningEN": "I agree with your suggestion."
+    },
+    {
+     "id": "ex-3",
+     "german": "Sie ist dem Verein beigetreten.",
+     "meaningFA": "او عضو انجمن شد.",
+     "meaningEN": "She joined the club."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sein Name ist mir entfallen.",
+     "meaningFA": "اسمش از یادم رفته است.",
+     "meaningEN": "His name has slipped my mind."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Fahrer konnte dem Hund ausweichen.",
+     "meaningFA": "راننده توانست به سگ نخورد.",
+     "meaningEN": "The driver managed to avoid the dog."
+    },
+    {
+     "id": "ex-6",
+     "german": "Die Firma kommt den Kunden entgegen.",
+     "meaningFA": "شرکت با مشتری‌ها راه می‌آید.",
+     "meaningEN": "The company is accommodating its customers."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vorsilbe und Dativ",
+     "titleFA": "پیشوند و Dativ",
+     "titleEN": "Prefix and dative",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "beistehen",
+       "cells": [
+        "Freunde stehen einander bei."
+       ]
+      },
+      {
+       "rowLabel": "entgegenkommen",
+       "cells": [
+        "Sie kommt mir entgegen."
+       ]
+      },
+      {
+       "rowLabel": "nachgeben",
+       "cells": [
+        "Gib dem Druck nicht nach!"
+       ]
+      },
+      {
+       "rowLabel": "zusehen",
+       "cells": [
+        "Wir sehen den Kindern zu."
+       ]
+      },
+      {
+       "rowLabel": "ausweichen",
+       "cells": [
+        "Er weicht der Frage aus."
+       ]
+      },
+      {
+       "rowLabel": "widerstehen",
+       "cells": [
+        "Wer kann dem Eis widerstehen?"
+       ]
+      },
+      {
+       "rowLabel": "entgehen",
+       "cells": [
+        "Ihr entgeht kein Fehler."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "dativergaenzung",
+    "trennbare-verben"
+   ],
+   "exerciseSlugs": [
+    "ex-datpraef-1",
+    "ex-datpraef-2",
+    "ex-datpraef-3",
+    "ex-datpraef-4",
+    "ex-datpraef-5",
+    "ex-datpraef-6",
+    "ex-datpraef-7",
+    "ex-datpraef-8",
+    "ex-datpraef-9"
+   ]
+  },
+  {
+   "id": "freier-dativ",
+   "slug": "freier-dativ",
+   "titleDE": "Der freie Dativ: Er öffnet ihr die Tür",
+   "titleFA": "Dativ آزاد: Er öffnet ihr die Tür",
+   "titleEN": "The Free Dative: Er öffnet ihr die Tür",
+   "levels": [
+    "B2"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Ein Dativ, den das Verb nicht braucht",
+     "headingFA": "Dativی که فعل لازمش ندارد",
+     "headingEN": "A dative the verb does not need",
+     "bodyDE": "Manche Dative gehören nicht fest zum Verb. Man kann sie weglassen, und der Satz bleibt richtig: Er öffnet (ihr) die Tür. Sie sagen, für wen oder für wessen Körper oder Meinung etwas gilt.",
+     "bodyFA": "بعضی Dativها جزء ثابت فعل نیستند. می‌شود حذفشان کرد و جمله باز درست است: Er öffnet (ihr) die Tür. این Dativ می‌گوید کار به نفع یا ضرر چه کسی است، بدن چه کسی است، یا نظر چه کسی.",
+     "bodyEN": "Some datives are not a fixed part of the verb. You can leave them out and the sentence is still correct: Er öffnet (ihr) die Tür. They tell us who benefits or suffers, whose body it is or whose opinion."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Vorteil: für jemanden",
+     "headingFA": "به نفع کسی",
+     "headingEN": "Benefit: for someone",
+     "bodyDE": "Bei kaufen, kochen, machen, öffnen, bestellen und reservieren bedeutet der Dativ 'für jemanden': Ich koche dir eine Suppe. = Ich koche eine Suppe für dich.",
+     "bodyFA": "با kaufen، kochen، machen، öffnen، bestellen و reservieren این Dativ یعنی «برای کسی»: Ich koche dir eine Suppe. = Ich koche eine Suppe für dich. (برایت سوپ می‌پزم.)",
+     "bodyEN": "With kaufen, kochen, machen, öffnen, bestellen and reservieren the dative means 'for someone': Ich koche dir eine Suppe. = Ich koche eine Suppe für dich. (I'm cooking soup for you.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nachteil: Pech für jemanden",
+     "headingFA": "به ضرر کسی",
+     "headingEN": "Disadvantage: bad luck for someone",
+     "bodyDE": "Der Dativ zeigt auch, wer den Schaden hat: Mir ist das Glas heruntergefallen. Ihr ist der Computer abgestürzt. Hier kann man nicht 'für mich' sagen. Oft bedeutet der Satz: Es war keine Absicht.",
+     "bodyFA": "این Dativ نشان می‌دهد چه کسی ضرر کرده است: Mir ist das Glas heruntergefallen. (لیوان از دستم افتاد.) اینجا نمی‌شود «für mich» گفت. خیلی وقت‌ها یعنی: عمدی نبود.",
+     "bodyEN": "The dative also shows who suffers: Mir ist das Glas heruntergefallen. (I dropped the glass.) You cannot say 'für mich' here. It often implies that it was not on purpose."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Körper und Kleidung",
+     "headingFA": "بدن و لباس",
+     "headingEN": "Body and clothes",
+     "bodyDE": "Bei Körperteilen nennt man den Besitzer meist im Dativ, nicht mit 'mein' oder 'sein': Die Ärztin verbindet ihm die Hand. Ist die Person das Subjekt selbst, steht das Reflexivpronomen: Ich wasche mir die Hände.",
+     "bodyFA": "در اعضای بدن، صاحبش را معمولاً با Dativ می‌گوییم، نه با «mein» یا «sein»: Die Ärztin verbindet ihm die Hand. (پزشک دستش را باندپیچی می‌کند.) اگر خود فاعل باشد، ضمیر انعکاسی می‌آید: Ich wasche mir die Hände.",
+     "bodyEN": "With parts of the body the owner is usually in the dative, not expressed with 'mein' or 'sein': Die Ärztin verbindet ihm die Hand. If it is the subject's own body, use the reflexive pronoun: Ich wasche mir die Hände."
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Urteil: zu teuer, zu laut",
+     "headingFA": "نظر: zu teuer، zu laut",
+     "headingEN": "Judgement: zu teuer, zu laut",
+     "bodyDE": "Mit 'zu' + Adjektiv nennt der Dativ die Person, die so urteilt: Das ist mir zu teuer. Die Musik ist ihr zu laut.",
+     "bodyFA": "با «zu» + صفت، Dativ می‌گوید این نظر چه کسی است: Das ist mir zu teuer. (برای من زیادی گران است.) Die Musik ist ihr zu laut. (موسیقی برای او زیادی بلند است.)",
+     "bodyEN": "With 'zu' + adjective the dative names the person who judges: Das ist mir zu teuer. (That's too expensive for me.) Die Musik ist ihr zu laut. (The music is too loud for her.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Er hält seiner Kollegin die Tür auf.",
+     "meaningFA": "او در را برای همکارش باز نگه می‌دارد.",
+     "meaningEN": "He holds the door open for his colleague."
+    },
+    {
+     "id": "ex-2",
+     "german": "Soll ich dir einen Kaffee machen?",
+     "meaningFA": "برایت یک قهوه درست کنم؟",
+     "meaningEN": "Shall I make you a coffee?"
+    },
+    {
+     "id": "ex-3",
+     "german": "Mir ist das Glas heruntergefallen.",
+     "meaningFA": "لیوان از دستم افتاد.",
+     "meaningEN": "I dropped the glass."
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Ärztin verbindet ihm die Hand.",
+     "meaningFA": "پزشک دستش را باندپیچی می‌کند.",
+     "meaningEN": "The doctor is bandaging his hand."
+    },
+    {
+     "id": "ex-5",
+     "german": "Das Zimmer ist uns zu klein.",
+     "meaningFA": "این اتاق برای ما زیادی کوچک است.",
+     "meaningEN": "The room is too small for us."
+    },
+    {
+     "id": "ex-6",
+     "german": "Jemand hat ihr das Fahrrad gestohlen.",
+     "meaningFA": "یک نفر دوچرخه‌اش را دزدیده است.",
+     "meaningEN": "Someone stole her bicycle."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vier Arten des freien Dativs",
+     "titleFA": "چهار نوع Dativ آزاد",
+     "titleEN": "Four types of free dative",
+     "style": "simple",
+     "columns": [
+      "Art",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Vorteil",
+       "cells": [
+        "Ich kaufe dir ein Eis. (= für dich)"
+       ]
+      },
+      {
+       "rowLabel": "Nachteil",
+       "cells": [
+        "Mir ist die Vase zerbrochen. (= Pech)"
+       ]
+      },
+      {
+       "rowLabel": "Körper",
+       "cells": [
+        "Er putzt dem Kind die Nase."
+       ]
+      },
+      {
+       "rowLabel": "Urteil",
+       "cells": [
+        "Das ist mir zu schwer. (= finde ich)"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "dativ-akkusativ-ergaenzung",
+    "dativergaenzung"
+   ],
+   "exerciseSlugs": [
+    "ex-freidat-1",
+    "ex-freidat-2",
+    "ex-freidat-3",
+    "ex-freidat-4",
+    "ex-freidat-5",
+    "ex-freidat-6",
+    "ex-freidat-7",
+    "ex-freidat-8"
+   ]
+  },
+  {
+   "id": "akkusativ-dativ-im-passiv",
+   "slug": "akkusativ-dativ-im-passiv",
+   "titleDE": "Akkusativ und Dativ im Passiv: Mir wird geholfen",
+   "titleFA": "Akkusativ و Dativ در مجهول: Mir wird geholfen",
+   "titleEN": "Accusative and Dative in the Passive: Mir wird geholfen",
+   "levels": [
+    "B2"
+   ],
+   "category": "passiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Der Akkusativ wird zum Subjekt",
+     "headingFA": "Akkusativ فاعل می‌شود",
+     "headingEN": "The accusative becomes the subject",
+     "bodyDE": "Die Akkusativergänzung wird bei der Bildung des Passivs zum Subjekt: Sie liest den Roman. – Der Roman wird gelesen.",
+     "bodyFA": "متمم Akkusativ در ساخت مجهول به فاعل تبدیل می‌شود: den Roman ⇐ Der Roman.",
+     "bodyEN": "The accusative complement becomes the subject when forming the passive: den Roman → Der Roman."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Dativ bleibt Dativ",
+     "headingFA": "Dativ همان Dativ می‌ماند",
+     "headingEN": "The dative stays dative",
+     "bodyDE": "Im Passiv mit 'werden' wird ein Dativobjekt nie zum Subjekt. Der Satz hat dann kein Subjekt, und das Verb steht immer in der 3. Person Singular: Man hilft den Kindern. – Den Kindern wird geholfen. Falsch: Die Kinder werden geholfen.",
+     "bodyFA": "در مجهول با «werden» مفعول Dativ هیچ‌وقت فاعل نمی‌شود. جمله فاعل ندارد و فعل همیشه سوم‌شخص مفرد است: Den Kindern wird geholfen. (به بچه‌ها کمک می‌شود.) غلط: Die Kinder werden geholfen.",
+     "bodyEN": "In the passive with 'werden', a dative object never becomes the subject. The sentence then has no subject and the verb is always third person singular: Den Kindern wird geholfen. (The children are being helped.) Wrong: Die Kinder werden geholfen."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "'es' nur am Satzanfang",
+     "headingFA": "es فقط اول جمله",
+     "headingEN": "'es' only at the beginning",
+     "bodyDE": "Wenn nichts anderes am Satzanfang steht, kommt 'es': Es wurde mir nicht geantwortet. Steht der Dativ vorn, fällt 'es' weg: Mir wurde nicht geantwortet.",
+     "bodyFA": "اگر چیز دیگری اول جمله نباشد، «es» می‌آید: Es wurde mir nicht geantwortet. اگر Dativ اول بیاید، «es» حذف می‌شود: Mir wurde nicht geantwortet. (به من جواب داده نشد.)",
+     "bodyEN": "If nothing else is at the beginning, use 'es': Es wurde mir nicht geantwortet. If the dative comes first, 'es' disappears: Mir wurde nicht geantwortet. (I was not given an answer.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Zwei Objekte",
+     "headingFA": "دو مفعول",
+     "headingEN": "Two objects",
+     "bodyDE": "Bei Verben mit Dativ und Akkusativ wird nur der Akkusativ zum Subjekt: Man bietet mir den Job an. – Der Job wird mir angeboten. Oder: Mir wird der Job angeboten.",
+     "bodyFA": "در فعل‌های دومفعولی فقط Akkusativ فاعل می‌شود: Der Job wird mir angeboten. یا: Mir wird der Job angeboten. (این کار به من پیشنهاد می‌شود.)",
+     "bodyEN": "With verbs that take dative and accusative, only the accusative becomes the subject: Der Job wird mir angeboten. Or: Mir wird der Job angeboten. (I'm offered the job.)"
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Passiv mit 'bekommen'",
+     "headingFA": "مجهول با bekommen",
+     "headingEN": "Passive with 'bekommen'",
+     "bodyDE": "Soll die Person Subjekt sein, benutzt man bekommen + Partizip II: Ich bekomme den Job angeboten. Das geht fast nur bei Verben mit Dativ und Akkusativ.",
+     "bodyFA": "اگر بخواهیم شخص فاعل باشد، bekommen + Partizip II می‌آید: Ich bekomme den Job angeboten. این شکل تقریباً فقط با فعل‌های دومفعولی (Dativ + Akkusativ) ممکن است.",
+     "bodyEN": "If the person is to be the subject, use bekommen + past participle: Ich bekomme den Job angeboten. This works almost only with verbs that take both dative and accusative."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Den Opfern wird geholfen.",
+     "meaningFA": "به قربانیان کمک می‌شود.",
+     "meaningEN": "The victims are being helped."
+    },
+    {
+     "id": "ex-2",
+     "german": "Mir wurde ein neuer Laptop angeboten.",
+     "meaningFA": "یک لپ‌تاپ جدید به من پیشنهاد شد.",
+     "meaningEN": "I was offered a new laptop."
+    },
+    {
+     "id": "ex-3",
+     "german": "Dem Kunden wurde nicht geantwortet.",
+     "meaningFA": "به مشتری جواب داده نشد.",
+     "meaningEN": "The customer did not get an answer."
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Verträge werden unterschrieben.",
+     "meaningFA": "قراردادها امضا می‌شوند.",
+     "meaningEN": "The contracts are being signed."
+    },
+    {
+     "id": "ex-5",
+     "german": "Sie hat die Regeln erklärt bekommen.",
+     "meaningFA": "قاعده‌ها را برایش توضیح داده‌اند.",
+     "meaningEN": "She had the rules explained to her."
+    },
+    {
+     "id": "ex-6",
+     "german": "Es wurde mir nicht geglaubt.",
+     "meaningFA": "حرفم را باور نکردند.",
+     "meaningEN": "I was not believed."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vom Aktiv zum Passiv",
+     "titleFA": "از معلوم به مجهول",
+     "titleEN": "From active to passive",
+     "style": "simple",
+     "columns": [
+      "Objekt",
+      "Aktiv",
+      "Passiv"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "Man fragt mich.",
+        "Ich werde gefragt."
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "Man hilft mir.",
+        "Mir wird geholfen."
+       ]
+      },
+      {
+       "rowLabel": "Dativ + Akkusativ",
+       "cells": [
+        "Man zeigt mir den Weg.",
+        "Mir wird der Weg gezeigt."
+       ]
+      },
+      {
+       "rowLabel": "mit 'bekommen'",
+       "cells": [
+        "Man zeigt mir den Weg.",
+        "Ich bekomme den Weg gezeigt."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "vorgangspassiv",
+    "dativ-akkusativ-ergaenzung"
+   ],
+   "exerciseSlugs": [
+    "ex-akk-4",
+    "ex-dapassiv-1",
+    "ex-dapassiv-2",
+    "ex-dapassiv-3",
+    "ex-dapassiv-4",
+    "ex-dapassiv-5",
+    "ex-dapassiv-6",
+    "ex-dapassiv-7",
+    "ex-dapassiv-8"
+   ]
+  },
+  {
+   "id": "zwei-akkusative",
+   "slug": "zwei-akkusative",
+   "titleDE": "Zwei Akkusative und Kasus mit Bedeutungswechsel",
+   "titleFA": "دو Akkusativ و تغییر معنی با حالت",
+   "titleEN": "Two Accusatives and Case with a Change of Meaning",
+   "levels": [
+    "C1"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Verben mit zwei Akkusativen",
+     "headingFA": "فعل‌های با دو Akkusativ",
+     "headingEN": "Verbs with two accusatives",
+     "bodyDE": "Ganz wenige Verben haben Person UND Sache im Akkusativ: jemanden etwas lehren, jemanden etwas kosten. Sie hat mich die Geduld gelehrt. Das hat ihn den Job gekostet. Manchmal liest man hier auch einen Dativ; mit dem Akkusativ ist man auf der sicheren Seite.",
+     "bodyFA": "خیلی کم پیش می‌آید که شخص و چیز هر دو Akkusativ باشند: jemanden etwas lehren (چیزی را به کسی آموختن) و jemanden etwas kosten (برای کسی به قیمت چیزی تمام شدن). گاهی در متن‌ها Dativ هم دیده می‌شود، ولی با Akkusativ همیشه درست است.",
+     "bodyEN": "Very few verbs take both person AND thing in the accusative: jemanden etwas lehren (to teach someone something), jemanden etwas kosten (to cost someone something). You sometimes see a dative here, but the accusative is always safe."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "lehren oder beibringen?",
+     "headingFA": "lehren یا beibringen؟",
+     "headingEN": "lehren or beibringen?",
+     "bodyDE": "Im Alltag sagt man meist 'beibringen' mit Dativ und Akkusativ: Er bringt mir das Kochen bei. 'lehren' mit zwei Akkusativen klingt gehoben: Er lehrt mich das Kochen.",
+     "bodyFA": "در زندگی روزمره بیشتر «beibringen» با Dativ + Akkusativ می‌گویند: Er bringt mir das Kochen bei. «lehren» با دو Akkusativ رسمی و ادبی است: Er lehrt mich das Kochen.",
+     "bodyEN": "In everyday German people mostly say 'beibringen' with dative and accusative: Er bringt mir das Kochen bei. 'lehren' with two accusatives sounds elevated: Er lehrt mich das Kochen."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Jemanden etwas nennen",
+     "headingFA": "کسی را چیزی نامیدن",
+     "headingEN": "Calling someone something",
+     "bodyDE": "Bei nennen und schimpfen beschreibt der zweite Akkusativ den ersten: Sie nannte ihn einen Lügner. Im Passiv stehen beide im Nominativ: Er wurde ein Lügner genannt.",
+     "bodyFA": "در nennen (نامیدن) و schimpfen (ناسزا گفتن) Akkusativ دوم همان اولی را توصیف می‌کند: Sie nannte ihn einen Lügner. (او را دروغگو خواند.) در مجهول هر دو Nominativ می‌شوند: Er wurde ein Lügner genannt.",
+     "bodyEN": "With nennen and schimpfen the second accusative describes the first: Sie nannte ihn einen Lügner. In the passive both are nominative: Er wurde ein Lügner genannt."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Anderer Kasus, andere Bedeutung",
+     "headingFA": "حالت دیگر، معنی دیگر",
+     "headingEN": "Different case, different meaning",
+     "bodyDE": "Bei einigen Verben entscheidet der Kasus über die Bedeutung: Ich traue ihm. (= Ich vertraue ihm.) – Der Pfarrer traut das Paar. (= Er verheiratet es.) Siehe Tabelle.",
+     "bodyFA": "در بعضی فعل‌ها حالت، معنی را تعیین می‌کند: Ich traue ihm. (به او اعتماد دارم.) ولی Der Pfarrer traut das Paar. (کشیش آن زوج را عقد می‌کند.) جدول را ببین.",
+     "bodyEN": "With some verbs the case decides the meaning: Ich traue ihm. (I trust him.) – Der Pfarrer traut das Paar. (The priest marries the couple.) See the table."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Das Leben hat mich Geduld gelehrt.",
+     "meaningFA": "زندگی به من صبر آموخت.",
+     "meaningEN": "Life has taught me patience."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Fehler hat ihn den Job gekostet.",
+     "meaningFA": "این اشتباه به قیمت شغلش تمام شد.",
+     "meaningEN": "The mistake cost him his job."
+    },
+    {
+     "id": "ex-3",
+     "german": "Sie nannte ihn einen Lügner.",
+     "meaningFA": "او را دروغگو خواند.",
+     "meaningEN": "She called him a liar."
+    },
+    {
+     "id": "ex-4",
+     "german": "Diese Sache geht dich nichts an.",
+     "meaningFA": "این موضوع به تو ربطی ندارد.",
+     "meaningEN": "This matter is none of your business.",
+     "noteDE": "jemanden angehen = Akkusativ.",
+     "noteFA": "jemanden angehen = Akkusativ.",
+     "noteEN": "jemanden angehen = accusative."
+    },
+    {
+     "id": "ex-5",
+     "german": "Fettes Essen bekommt mir nicht.",
+     "meaningFA": "غذای چرب به من نمی‌سازد.",
+     "meaningEN": "Fatty food doesn't agree with me."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ich traue diesem Angebot nicht.",
+     "meaningFA": "به این پیشنهاد اعتماد ندارم.",
+     "meaningEN": "I don't trust this offer."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Der Kasus ändert die Bedeutung",
+     "titleFA": "حالت معنی را عوض می‌کند",
+     "titleEN": "The case changes the meaning",
+     "style": "simple",
+     "columns": [
+      "Beispiel",
+      "Kasus",
+      "Bedeutung"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Ich traue dir.",
+       "cells": [
+        "Dativ",
+        "vertrauen"
+       ]
+      },
+      {
+       "rowLabel": "Er traut das Paar.",
+       "cells": [
+        "Akkusativ",
+        "verheiraten"
+       ]
+      },
+      {
+       "rowLabel": "Sie kündigt ihm.",
+       "cells": [
+        "Dativ",
+        "entlassen"
+       ]
+      },
+      {
+       "rowLabel": "Er kündigt das Abo.",
+       "cells": [
+        "Akkusativ",
+        "beenden"
+       ]
+      },
+      {
+       "rowLabel": "Ich versichere dir …",
+       "cells": [
+        "Dativ",
+        "fest sagen"
+       ]
+      },
+      {
+       "rowLabel": "Sie versichert das Auto.",
+       "cells": [
+        "Akkusativ",
+        "Versicherung"
+       ]
+      },
+      {
+       "rowLabel": "Milch bekommt mir nicht.",
+       "cells": [
+        "Dativ",
+        "vertragen"
+       ]
+      },
+      {
+       "rowLabel": "Ich bekomme Post.",
+       "cells": [
+        "Akkusativ",
+        "erhalten"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "verbpaare-dativ-akkusativ",
+    "akkusativ-dativ-im-passiv"
+   ],
+   "exerciseSlugs": [
+    "ex-zweiakk-1",
+    "ex-zweiakk-2",
+    "ex-zweiakk-3",
+    "ex-zweiakk-4",
+    "ex-zweiakk-5",
+    "ex-zweiakk-6",
+    "ex-zweiakk-7",
+    "ex-zweiakk-8",
+    "ex-zweiakk-9"
    ]
   }
  ],
@@ -634,23 +2339,137 @@
    "explanationAfterAnswerEN": "'suchen' requires an accusative complement."
   },
   {
-   "id": "ex-akk-4",
+   "id": "ex-akk-5",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "Ich sehe ___ Mann.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "der",
+     "den",
+     "dem",
+     "des"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Maskulinum im Akkusativ: der → den.",
+   "explanationAfterAnswerFA": "مذکر در Akkusativ: der ⇐ den.",
+   "explanationAfterAnswerEN": "Masculine in the accusative: der → den."
+  },
+  {
+   "id": "ex-akk-6",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Brauchst du ___ Kuli?",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "'brauchen' + Akkusativ; der Kuli → einen Kuli.",
+   "explanationAfterAnswerFA": "«brauchen» با Akkusativ؛ der Kuli ⇐ einen Kuli.",
+   "explanationAfterAnswerEN": "'brauchen' + accusative; der Kuli → einen Kuli."
+  },
+  {
+   "id": "ex-akk-7",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "matching",
+   "promptDE": "Wen oder was? Ordne das Fragewort zu.",
+   "promptFA": "Wen یا Was؟ کلمه‌ی پرسشی هر جمله را پیدا کن.",
+   "promptEN": "Wen or was? Match each sentence with its question word.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich frage den Lehrer.",
+      "right": "Wen?"
+     },
+     {
+      "left": "Ich lese den Text.",
+      "right": "Was?"
+     },
+     {
+      "left": "Sie kennt meine Schwester.",
+      "right": "Wen?"
+     },
+     {
+      "left": "Er trinkt einen Kaffee.",
+      "right": "Was?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: wen? · Sache: was?",
+   "explanationAfterAnswerFA": "شخص: wen? · چیز: was?",
+   "explanationAfterAnswerEN": "Person: wen? · thing: was?"
+  },
+  {
+   "id": "ex-akk-8",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist Anna. Kennst du ___?",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihr",
+     "ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Anna = sie; im Akkusativ auch 'sie'.",
+   "explanationAfterAnswerFA": "Anna یعنی sie؛ در Akkusativ هم «sie» می‌ماند.",
+   "explanationAfterAnswerEN": "Anna = sie; the accusative is also 'sie'."
+  },
+  {
+   "id": "ex-akk-9",
    "lessonSlug": "akkusativergaenzung",
    "type": "transform",
-   "promptDE": "Wandle den Satz ins Passiv um.",
-   "promptFA": "جمله را به مجهول تبدیل کن.",
-   "promptEN": "Transform into the passive.",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
    "payload": {
     "type": "transform",
-    "sourceSentence": "Sie liest den Roman.",
-    "instructionDE": "Passiv-Form.",
-    "instructionFA": "به شکل مجهول تبدیل کن.",
-    "instructionEN": "Transform to passive.",
-    "correctAnswer": "Der Roman wird gelesen."
+    "sourceSentence": "Das ist der Schlüssel.",
+    "instructionDE": "Schreib den Satz neu. Beginne mit 'Ich suche …'.",
+    "instructionFA": "جمله را از نو بنویس. شروع کن با «Ich suche …». کل جمله را بنویس.",
+    "instructionEN": "Rewrite the sentence. Begin with 'Ich suche …'. Write the whole sentence.",
+    "correctAnswer": "Ich suche den Schlüssel."
    },
-   "explanationAfterAnswerDE": "Die Akkusativergänzung wird im Passiv zum Subjekt.",
-   "explanationAfterAnswerFA": "متمم Akkusativ در مجهول به فاعل تبدیل می‌شود.",
-   "explanationAfterAnswerEN": "The accusative complement becomes the subject in the passive."
+   "explanationAfterAnswerDE": "'suchen' + Akkusativ: der → den.",
+   "explanationAfterAnswerFA": "«suchen» با Akkusativ: der ⇐ den.",
+   "explanationAfterAnswerEN": "'suchen' + accusative: der → den."
+  },
+  {
+   "id": "ex-akk-10",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "Das ist ___ Laptop.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "einen",
+     "ein",
+     "einem",
+     "eines"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Nach 'sein' steht der Nominativ, nicht der Akkusativ.",
+   "explanationAfterAnswerFA": "بعد از «sein» حالت Nominativ می‌آید، نه Akkusativ.",
+   "explanationAfterAnswerEN": "After 'sein' use the nominative, not the accusative."
   },
   {
    "id": "ex-dat-1",
@@ -708,22 +2527,22 @@
       "right": "Dativ"
      },
      {
-      "left": "gratulieren",
-      "right": "Dativ"
+      "left": "besuchen",
+      "right": "Akkusativ"
      },
      {
       "left": "gehören",
       "right": "Dativ"
      },
      {
-      "left": "widersprechen",
-      "right": "Dativ"
+      "left": "kaufen",
+      "right": "Akkusativ"
      }
     ]
    },
-   "explanationAfterAnswerDE": "Diese Verben verlangen ausschließlich eine Dativergänzung.",
-   "explanationAfterAnswerFA": "این افعال منحصراً به متمم Dativ نیاز دارند.",
-   "explanationAfterAnswerEN": "These verbs require exclusively a dative complement."
+   "explanationAfterAnswerDE": "danken und gehören verlangen den Dativ, besuchen und kaufen den Akkusativ.",
+   "explanationAfterAnswerFA": "danken و gehören حالت Dativ می‌خواهند، besuchen و kaufen حالت Akkusativ.",
+   "explanationAfterAnswerEN": "danken and gehören require the dative, besuchen and kaufen the accusative."
   },
   {
    "id": "ex-dat-4",
@@ -748,6 +2567,137 @@
    "explanationAfterAnswerDE": "'danken' + Dativ + 'für' + Akkusativ.",
    "explanationAfterAnswerFA": "«danken» + Dativ + «für» + Akkusativ.",
    "explanationAfterAnswerEN": "'danken' + dative + 'für' + accusative."
+  },
+  {
+   "id": "ex-dat-5",
+   "lessonSlug": "dativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Schuhe ___ mir gut.",
+    "correctAnswer": "gefallen",
+    "alternatives": [
+     "gefällt",
+     "gefalle"
+    ]
+   },
+   "explanationAfterAnswerDE": "Subjekt ist 'die Schuhe' (Plural).",
+   "explanationAfterAnswerFA": "فاعل «die Schuhe» است (جمع).",
+   "explanationAfterAnswerEN": "The subject is 'die Schuhe' (plural)."
+  },
+  {
+   "id": "ex-dat-6",
+   "lessonSlug": "dativergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "Das Auto gehört ___ Lehrerin.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "meine",
+     "meiner",
+     "meinem",
+     "meinen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "'gehören' + Dativ, feminin: meiner.",
+   "explanationAfterAnswerFA": "«gehören» با Dativ، مؤنث: meiner.",
+   "explanationAfterAnswerEN": "'gehören' + dative, feminine: meiner."
+  },
+  {
+   "id": "ex-dat-7",
+   "lessonSlug": "dativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Lehrer antwortet den ___.",
+    "correctAnswer": "Kindern",
+    "alternatives": [
+     "Kinder",
+     "Kind"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "explanationAfterAnswerFA": "Dativ جمع: اسم یک -n می‌گیرد.",
+   "explanationAfterAnswerEN": "Dative plural: the noun adds -n."
+  },
+  {
+   "id": "ex-dat-8",
+   "lessonSlug": "dativergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich mag das Kleid.",
+    "instructionDE": "Benutze das Verb 'gefallen'. Beginne mit 'Das Kleid …'. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل «gefallen» بنویس. شروع کن با «Das Kleid …». کل جمله را بنویس.",
+    "instructionEN": "Use the verb 'gefallen'. Begin with 'Das Kleid …'. Write the whole sentence.",
+    "correctAnswer": "Das Kleid gefällt mir."
+   },
+   "explanationAfterAnswerDE": "Die Sache wird Subjekt, die Person steht im Dativ.",
+   "explanationAfterAnswerFA": "چیز فاعل می‌شود و شخص در Dativ می‌آید.",
+   "explanationAfterAnswerEN": "The thing becomes the subject, the person is in the dative."
+  },
+  {
+   "id": "ex-dat-9",
+   "lessonSlug": "dativergaenzung",
+   "type": "matching",
+   "promptDE": "Nominativ und Dativ: Was gehört zusammen?",
+   "promptFA": "Nominativ و Dativ: کدام با کدام است؟",
+   "promptEN": "Nominative and dative: what belongs together?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Arzt",
+      "right": "dem Arzt"
+     },
+     {
+      "left": "die Ärztin",
+      "right": "der Ärztin"
+     },
+     {
+      "left": "die Ärzte",
+      "right": "den Ärzten"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin dem · feminin der · Plural den + -n.",
+   "explanationAfterAnswerFA": "مذکر dem · مؤنث der · جمع den به‌همراه -n.",
+   "explanationAfterAnswerEN": "masculine dem · feminine der · plural den + -n."
+  },
+  {
+   "id": "ex-dat-10",
+   "lessonSlug": "dativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Rücken",
+     "weh",
+     "Meiner",
+     "der",
+     "tut",
+     "Mutter"
+    ],
+    "correctSentence": "Meiner Mutter tut der Rücken weh."
+   },
+   "explanationAfterAnswerDE": "'wehtun' ist trennbar; die Person steht im Dativ.",
+   "explanationAfterAnswerFA": "«wehtun» جداشدنی است؛ شخص در Dativ می‌آید.",
+   "explanationAfterAnswerEN": "'wehtun' is separable; the person is in the dative."
   },
   {
    "id": "ex-datakk-1",
@@ -780,9 +2730,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Ich gebe meinem Freund das Buch.",
-    "instructionDE": "Beide Objekte durch Pronomen ersetzen.",
-    "instructionFA": "هر دو مفعول را با ضمیر جایگزین کن.",
-    "instructionEN": "Replace both objects with pronouns.",
+    "instructionDE": "Beide Objekte durch Pronomen ersetzen. Schreib den ganzen Satz.",
+    "instructionFA": "هر دو مفعول را با ضمیر جایگزین کن. کل جمله را بنویس.",
+    "instructionEN": "Replace both objects with pronouns. Write the whole sentence.",
     "correctAnswer": "Ich gebe es ihm."
    },
    "explanationAfterAnswerDE": "Bei zwei Pronomen steht Akkusativ vor Dativ.",
@@ -793,12 +2743,12 @@
    "id": "ex-datakk-3",
    "lessonSlug": "dativ-akkusativ-ergaenzung",
    "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Reihenfolge.",
-   "promptFA": "ترتیب درست را کامل کن.",
-   "promptEN": "Complete with the correct order.",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Wir zeigen ___ unsere neue Wohnung. (den Gästen)",
+    "sentenceWithBlank": "Wir zeigen ___ unsere neue Wohnung.",
     "correctAnswer": "den Gästen",
     "alternatives": [
      "die Gäste",
@@ -831,6 +2781,136 @@
    "explanationAfterAnswerDE": "'bringen' + Dativ (uns) + Akkusativ (die Rechnung).",
    "explanationAfterAnswerFA": "«bringen» + Dativ (uns) + Akkusativ (die Rechnung).",
    "explanationAfterAnswerEN": "'bringen' + dative (uns) + accusative (die Rechnung)."
+  },
+  {
+   "id": "ex-datakk-5",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "Das ist dein Stift. Ich gebe ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "dir ihn",
+     "dich ihm",
+     "ihn dir",
+     "ihm dich"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: Akkusativ (ihn) vor Dativ (dir).",
+   "explanationAfterAnswerFA": "دو ضمیر: اول Akkusativ (ihn)، بعد Dativ (dir).",
+   "explanationAfterAnswerEN": "Two pronouns: accusative (ihn) before dative (dir)."
+  },
+  {
+   "id": "ex-datakk-6",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie erklärt ___ die Regel.",
+    "correctAnswer": "dem Schüler",
+    "alternatives": [
+     "den Schüler",
+     "der Schüler"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem erklärt sie die Regel? – Dativ.",
+   "explanationAfterAnswerFA": "به چه کسی قاعده را توضیح می‌دهد؟ Dativ.",
+   "explanationAfterAnswerEN": "To whom does she explain the rule? – Dative."
+  },
+  {
+   "id": "ex-datakk-7",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "transform",
+   "promptDE": "Ersetze durch ein Pronomen.",
+   "promptFA": "با ضمیر جایگزین کن.",
+   "promptEN": "Replace with a pronoun.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich zeige meiner Schwester das Foto.",
+    "instructionDE": "Ersetze nur 'das Foto' durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "فقط به‌جای «das Foto» ضمیر بگذار و کل جمله را بنویس.",
+    "instructionEN": "Replace only 'das Foto' with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Ich zeige es meiner Schwester."
+   },
+   "explanationAfterAnswerDE": "Das Pronomen steht vor dem Nomen.",
+   "explanationAfterAnswerFA": "ضمیر قبل از اسم می‌آید.",
+   "explanationAfterAnswerEN": "The pronoun comes before the noun."
+  },
+  {
+   "id": "ex-datakk-8",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "transform",
+   "promptDE": "Ersetze durch ein Pronomen.",
+   "promptFA": "با ضمیر جایگزین کن.",
+   "promptEN": "Replace with a pronoun.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich zeige meiner Schwester das Foto.",
+    "instructionDE": "Ersetze nur 'meiner Schwester' durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "فقط به‌جای «meiner Schwester» ضمیر بگذار و کل جمله را بنویس.",
+    "instructionEN": "Replace only 'meiner Schwester' with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Ich zeige ihr das Foto."
+   },
+   "explanationAfterAnswerDE": "meine Schwester = sie; Dativ: ihr.",
+   "explanationAfterAnswerFA": "meine Schwester یعنی sie؛ در Dativ: ihr.",
+   "explanationAfterAnswerEN": "meine Schwester = sie; dative: ihr."
+  },
+  {
+   "id": "ex-datakk-9",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "matching",
+   "promptDE": "'Ich schicke meinem Chef eine E-Mail.' Welcher Kasus ist das?",
+   "promptFA": "«Ich schicke meinem Chef eine E-Mail.» هر قسمت در چه حالتی است؟",
+   "promptEN": "'Ich schicke meinem Chef eine E-Mail.' Which case is each part?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich",
+      "right": "Nominativ (Wer?)"
+     },
+     {
+      "left": "meinem Chef",
+      "right": "Dativ (Wem?)"
+     },
+     {
+      "left": "eine E-Mail",
+      "right": "Akkusativ (Was?)"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer schickt? Wem? Was?",
+   "explanationAfterAnswerFA": "چه کسی می‌فرستد؟ به چه کسی؟ چه چیزی را؟",
+   "explanationAfterAnswerEN": "Who sends? To whom? What?"
+  },
+  {
+   "id": "ex-datakk-10",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ein",
+     "Wir",
+     "Vater",
+     "schenken",
+     "unserem",
+     "Buch"
+    ],
+    "correctSentence": "Wir schenken unserem Vater ein Buch."
+   },
+   "explanationAfterAnswerDE": "Zwei Nomen: Dativ vor Akkusativ.",
+   "explanationAfterAnswerFA": "دو اسم: Dativ قبل از Akkusativ.",
+   "explanationAfterAnswerEN": "Two nouns: dative before accusative."
   },
   {
    "id": "ex-praep-1",
@@ -928,6 +3008,1498 @@
    "explanationAfterAnswerDE": "'sich kümmern um' + Akkusativ.",
    "explanationAfterAnswerFA": "«sich kümmern um» + Akkusativ.",
    "explanationAfterAnswerEN": "'sich kümmern um' + accusative."
+  },
+  {
+   "id": "ex-daterst-1",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "multipleChoice",
+   "promptDE": "Kannst du ___ helfen?",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ich",
+     "mich",
+     "mir",
+     "mein"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "'helfen' + Dativ: ich → mir.",
+   "explanationAfterAnswerFA": "«helfen» با Dativ: ich ⇐ mir.",
+   "explanationAfterAnswerEN": "'helfen' + dative: ich → mir."
+  },
+  {
+   "id": "ex-daterst-2",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "multipleChoice",
+   "promptDE": "Frau Keller, wie geht es ___?",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sie",
+     "Ihr",
+     "Ihnen",
+     "Ihren"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Höflich im Dativ: Ihnen.",
+   "explanationAfterAnswerFA": "شکل مؤدبانه در Dativ: Ihnen.",
+   "explanationAfterAnswerEN": "Polite form in the dative: Ihnen."
+  },
+  {
+   "id": "ex-daterst-3",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du hast Geburtstag! Ich schenke ___ eine Tasse.",
+    "correctAnswer": "dir",
+    "alternatives": [
+     "dich",
+     "du"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem schenke ich etwas? – Dir (Dativ).",
+   "explanationAfterAnswerFA": "به چه کسی هدیه می‌دهم؟ dir (حالت Dativ).",
+   "explanationAfterAnswerEN": "Whom do I give it to? – dir (dative)."
+  },
+  {
+   "id": "ex-daterst-4",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "matching",
+   "promptDE": "Nominativ und Dativ: Was gehört zusammen?",
+   "promptFA": "Nominativ و Dativ: کدام با کدام است؟",
+   "promptEN": "Nominative and dative: what belongs together?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich",
+      "right": "mir"
+     },
+     {
+      "left": "du",
+      "right": "dir"
+     },
+     {
+      "left": "er",
+      "right": "ihm"
+     },
+     {
+      "left": "wir",
+      "right": "uns"
+     },
+     {
+      "left": "Sie",
+      "right": "Ihnen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Formen lernt man auswendig.",
+   "explanationAfterAnswerFA": "این شکل‌ها را باید حفظ کرد.",
+   "explanationAfterAnswerEN": "These forms have to be memorized."
+  },
+  {
+   "id": "ex-daterst-5",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "multipleChoice",
+   "promptDE": "Das ist Tom. Die Uhr gefällt ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ihn",
+     "er",
+     "ihr",
+     "ihm"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Tom = er; Dativ: ihm.",
+   "explanationAfterAnswerFA": "Tom یعنی er؛ در Dativ: ihm.",
+   "explanationAfterAnswerEN": "Tom = er; dative: ihm."
+  },
+  {
+   "id": "ex-daterst-6",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "dir",
+     "Buch",
+     "Ich",
+     "das",
+     "gebe"
+    ],
+    "correctSentence": "Ich gebe dir das Buch."
+   },
+   "explanationAfterAnswerDE": "Erst die Person (Dativ), dann die Sache (Akkusativ).",
+   "explanationAfterAnswerFA": "اول شخص (Dativ)، بعد چیز (Akkusativ).",
+   "explanationAfterAnswerEN": "First the person (dative), then the thing (accusative)."
+  },
+  {
+   "id": "ex-daterst-7",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "transform",
+   "promptDE": "Ersetze durch ein Pronomen.",
+   "promptFA": "با ضمیر جایگزین کن.",
+   "promptEN": "Replace with a pronoun.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich helfe meinem Bruder.",
+    "instructionDE": "Ersetze 'meinem Bruder' durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای «meinem Bruder» ضمیر بگذار و کل جمله را بنویس.",
+    "instructionEN": "Replace 'meinem Bruder' with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Ich helfe ihm."
+   },
+   "explanationAfterAnswerDE": "mein Bruder = er; Dativ: ihm.",
+   "explanationAfterAnswerFA": "mein Bruder یعنی er؛ در Dativ: ihm.",
+   "explanationAfterAnswerEN": "mein Bruder = er; dative: ihm."
+  },
+  {
+   "id": "ex-daterst-8",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Oje, das tut ___ leid!",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Fester Satz: Das tut mir leid.",
+   "explanationAfterAnswerFA": "جمله‌ی ثابت: Das tut mir leid.",
+   "explanationAfterAnswerEN": "Fixed phrase: Das tut mir leid."
+  },
+  {
+   "id": "ex-datakkwahl-1",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Ich rufe ___ heute Abend an.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "dir",
+     "dich",
+     "du",
+     "dein"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "jemanden anrufen = Akkusativ.",
+   "explanationAfterAnswerFA": "jemanden anrufen = Akkusativ.",
+   "explanationAfterAnswerEN": "jemanden anrufen = accusative."
+  },
+  {
+   "id": "ex-datakkwahl-2",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Frag bitte ___ Lehrer!",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "jemanden fragen = Akkusativ.",
+   "explanationAfterAnswerFA": "jemanden fragen = Akkusativ.",
+   "explanationAfterAnswerEN": "jemanden fragen = accusative."
+  },
+  {
+   "id": "ex-datakkwahl-3",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "matching",
+   "promptDE": "'jemanden' oder 'jemandem'? Ordne zu.",
+   "promptFA": "jemanden یا jemandem؟ وصل کن.",
+   "promptEN": "'jemanden' or 'jemandem'? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "besuchen",
+      "right": "jemanden"
+     },
+     {
+      "left": "helfen",
+      "right": "jemandem"
+     },
+     {
+      "left": "anrufen",
+      "right": "jemanden"
+     },
+     {
+      "left": "antworten",
+      "right": "jemandem"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "jemanden = Akkusativ, jemandem = Dativ.",
+   "explanationAfterAnswerFA": "jemanden = Akkusativ، jemandem = Dativ.",
+   "explanationAfterAnswerEN": "jemanden = accusative, jemandem = dative."
+  },
+  {
+   "id": "ex-datakkwahl-4",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat ___ Freundin geheiratet.",
+    "correctAnswer": "seine",
+    "alternatives": [
+     "seiner",
+     "seinem"
+    ]
+   },
+   "explanationAfterAnswerDE": "jemanden heiraten = Akkusativ.",
+   "explanationAfterAnswerFA": "jemanden heiraten = Akkusativ.",
+   "explanationAfterAnswerEN": "jemanden heiraten = accusative."
+  },
+  {
+   "id": "ex-datakkwahl-5",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "___ hast du gefragt? – Meinen Chef.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wem",
+     "Wer",
+     "Wen",
+     "Wessen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Antwort 'meinen Chef' ist Akkusativ ⇒ Wen?",
+   "explanationAfterAnswerFA": "جواب «meinen Chef» حالت Akkusativ است ⇐ Wen?",
+   "explanationAfterAnswerEN": "The answer 'meinen Chef' is accusative ⇒ Wen?"
+  },
+  {
+   "id": "ex-datakkwahl-6",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "___ hast du geantwortet? – Meinem Chef.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wen",
+     "Wem",
+     "Wer",
+     "Wessen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Die Antwort 'meinem Chef' ist Dativ ⇒ Wem?",
+   "explanationAfterAnswerFA": "جواب «meinem Chef» حالت Dativ است ⇐ Wem?",
+   "explanationAfterAnswerEN": "The answer 'meinem Chef' is dative ⇒ Wem?"
+  },
+  {
+   "id": "ex-datakkwahl-7",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich helfe dir.",
+    "instructionDE": "Schreib den Satz mit dem Verb 'verstehen' (Präsens).",
+    "instructionFA": "همین جمله را با فعل «verstehen» (زمان حال) بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with the verb 'verstehen' (present tense).",
+    "correctAnswer": "Ich verstehe dich."
+   },
+   "explanationAfterAnswerDE": "jemandem helfen, aber: jemanden verstehen.",
+   "explanationAfterAnswerFA": "jemandem helfen، ولی jemanden verstehen.",
+   "explanationAfterAnswerEN": "jemandem helfen, but: jemanden verstehen."
+  },
+  {
+   "id": "ex-datakkwahl-8",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "besuchen",
+     "unsere",
+     "möchten",
+     "Wir",
+     "Lehrerin"
+    ],
+    "correctSentence": "Wir möchten unsere Lehrerin besuchen."
+   },
+   "explanationAfterAnswerDE": "'besuchen' + Akkusativ; der Infinitiv steht am Ende.",
+   "explanationAfterAnswerFA": "«besuchen» با Akkusativ؛ مصدر آخر جمله می‌آید.",
+   "explanationAfterAnswerEN": "'besuchen' + accusative; the infinitive goes to the end."
+  },
+  {
+   "id": "ex-datakkwahl-9",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hörst du ___ bitte zu?",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "jemandem zuhören = Dativ.",
+   "explanationAfterAnswerFA": "jemandem zuhören = Dativ.",
+   "explanationAfterAnswerEN": "jemandem zuhören = dative."
+  },
+  {
+   "id": "ex-dastell-1",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Hat Lisa den Schlüssel? – Ja, ich habe ___ schon gegeben.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ihr ihn",
+     "ihn ihr",
+     "sie ihm",
+     "ihm sie"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "der Schlüssel = ihn, Lisa = ihr; Akkusativ zuerst.",
+   "explanationAfterAnswerFA": "der Schlüssel یعنی ihn و Lisa یعنی ihr؛ اول Akkusativ.",
+   "explanationAfterAnswerEN": "der Schlüssel = ihn, Lisa = ihr; accusative first."
+  },
+  {
+   "id": "ex-dastell-2",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "mir",
+     "Kannst",
+     "erklären",
+     "es",
+     "du"
+    ],
+    "correctSentence": "Kannst du es mir erklären?"
+   },
+   "explanationAfterAnswerDE": "Subjekt – Akkusativ – Dativ.",
+   "explanationAfterAnswerFA": "فاعل – Akkusativ – Dativ.",
+   "explanationAfterAnswerEN": "Subject – accusative – dative."
+  },
+  {
+   "id": "ex-dastell-3",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Ersetze durch ein Pronomen.",
+   "promptFA": "با ضمیر جایگزین کن.",
+   "promptEN": "Replace with a pronoun.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe meiner Kollegin den Bericht geschickt.",
+    "instructionDE": "Ersetze beide Objekte durch Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای هر دو مفعول ضمیر بگذار و کل جمله را بنویس.",
+    "instructionEN": "Replace both objects with pronouns. Write the whole sentence.",
+    "correctAnswer": "Ich habe ihn ihr geschickt."
+   },
+   "explanationAfterAnswerDE": "den Bericht → ihn, meiner Kollegin → ihr.",
+   "explanationAfterAnswerFA": "den Bericht ⇐ ihn، meiner Kollegin ⇐ ihr.",
+   "explanationAfterAnswerEN": "den Bericht → ihn, meiner Kollegin → ihr."
+  },
+  {
+   "id": "ex-dastell-4",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Ersetze durch ein Pronomen.",
+   "promptFA": "با ضمیر جایگزین کن.",
+   "promptEN": "Replace with a pronoun.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er will den Kindern die Geschichte vorlesen.",
+    "instructionDE": "Ersetze beide Objekte durch Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای هر دو مفعول ضمیر بگذار و کل جمله را بنویس.",
+    "instructionEN": "Replace both objects with pronouns. Write the whole sentence.",
+    "correctAnswer": "Er will sie ihnen vorlesen."
+   },
+   "explanationAfterAnswerDE": "die Geschichte → sie, den Kindern → ihnen.",
+   "explanationAfterAnswerFA": "die Geschichte ⇐ sie، den Kindern ⇐ ihnen.",
+   "explanationAfterAnswerEN": "die Geschichte → sie, den Kindern → ihnen."
+  },
+  {
+   "id": "ex-dastell-5",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Gestern hat ___ ein Paket geschickt.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mir sie",
+     "sie mich",
+     "mich sie",
+     "sie mir"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Das Subjekt-Pronomen (sie) steht immer zuerst.",
+   "explanationAfterAnswerFA": "ضمیرِ فاعل (sie) همیشه اول می‌آید.",
+   "explanationAfterAnswerEN": "The subject pronoun (sie) always comes first."
+  },
+  {
+   "id": "ex-dastell-6",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Reihenfolge.",
+   "promptFA": "ترتیب درست را کامل کن.",
+   "promptEN": "Complete with the correct order.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich weiß nicht, ob ___ schon gezeigt hat.",
+    "correctAnswer": "er es ihr",
+    "alternatives": [
+     "es er ihr",
+     "er ihr es"
+    ]
+   },
+   "explanationAfterAnswerDE": "Subjekt – Akkusativ – Dativ, auch im Nebensatz.",
+   "explanationAfterAnswerFA": "فاعل – Akkusativ – Dativ، در جمله‌ی وابسته هم.",
+   "explanationAfterAnswerEN": "Subject – accusative – dative, also in a subordinate clause."
+  },
+  {
+   "id": "ex-dastell-7",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist FALSCH?",
+   "promptFA": "کدام جمله غلط است؟",
+   "promptEN": "Which sentence is WRONG?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich gebe es dir.",
+     "Ich gebe dir das.",
+     "Ich gebe dir es.",
+     "Ich gebe dir das Buch."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "'es' steht vor dem Dativ: Ich gebe es dir.",
+   "explanationAfterAnswerFA": "«es» قبل از Dativ می‌آید: Ich gebe es dir.",
+   "explanationAfterAnswerEN": "'es' comes before the dative: Ich gebe es dir."
+  },
+  {
+   "id": "ex-dastell-8",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich schicke dir das Foto.",
+    "instructionDE": "Ersetze 'das Foto' durch ein Pronomen und setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای «das Foto» ضمیر بگذار و جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Replace 'das Foto' with a pronoun and put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe es dir geschickt."
+   },
+   "explanationAfterAnswerDE": "Die Reihenfolge der Pronomen bleibt gleich.",
+   "explanationAfterAnswerFA": "ترتیب ضمیرها عوض نمی‌شود.",
+   "explanationAfterAnswerEN": "The order of the pronouns stays the same."
+  },
+  {
+   "id": "ex-verbpaar-1",
+   "lessonSlug": "verbpaare-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Könnten Sie bitte ___ beantworten?",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "auf meine E-Mail",
+     "meiner E-Mail",
+     "meine E-Mail",
+     "zu meiner E-Mail"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "etwas beantworten = Akkusativ, ohne Präposition.",
+   "explanationAfterAnswerFA": "etwas beantworten = Akkusativ، بدون حرف اضافه.",
+   "explanationAfterAnswerEN": "etwas beantworten = accusative, no preposition."
+  },
+  {
+   "id": "ex-verbpaar-2",
+   "lessonSlug": "verbpaare-dativ-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Schwester unterstützt ___ beim Umzug.",
+    "correctAnswer": "mich",
+    "alternatives": [
+     "mir",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "jemanden unterstützen = Akkusativ.",
+   "explanationAfterAnswerFA": "jemanden unterstützen = Akkusativ.",
+   "explanationAfterAnswerEN": "jemanden unterstützen = accusative."
+  },
+  {
+   "id": "ex-verbpaar-3",
+   "lessonSlug": "verbpaare-dativ-akkusativ",
+   "type": "matching",
+   "promptDE": "Welchen Kasus hat das Objekt? Ordne zu.",
+   "promptFA": "مفعول این فعل در چه حالتی است؟ وصل کن.",
+   "promptEN": "Which case does the object take? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "folgen",
+      "right": "Dativ"
+     },
+     {
+      "left": "verfolgen",
+      "right": "Akkusativ"
+     },
+     {
+      "left": "drohen",
+      "right": "Dativ"
+     },
+     {
+      "left": "bedrohen",
+      "right": "Akkusativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit 'be-' und 'ver-' steht hier der Akkusativ.",
+   "explanationAfterAnswerFA": "اینجا با «be-» و «ver-» حالت Akkusativ می‌آید.",
+   "explanationAfterAnswerEN": "Here the verbs with 'be-' and 'ver-' take the accusative."
+  },
+  {
+   "id": "ex-verbpaar-4",
+   "lessonSlug": "verbpaare-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich helfe meinem Kollegen.",
+    "instructionDE": "Schreib den Satz mit dem Verb 'unterstützen'. Schreib den ganzen Satz.",
+    "instructionFA": "همین جمله را با فعل «unterstützen» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with the verb 'unterstützen'. Write the whole sentence.",
+    "correctAnswer": "Ich unterstütze meinen Kollegen."
+   },
+   "explanationAfterAnswerDE": "Dativ (meinem) → Akkusativ (meinen).",
+   "explanationAfterAnswerFA": "Dativ (meinem) ⇐ Akkusativ (meinen).",
+   "explanationAfterAnswerEN": "Dative (meinem) → accusative (meinen)."
+  },
+  {
+   "id": "ex-verbpaar-5",
+   "lessonSlug": "verbpaare-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich antworte auf Ihre Frage.",
+    "instructionDE": "Schreib den Satz mit dem Verb 'beantworten'. Schreib den ganzen Satz.",
+    "instructionFA": "همین جمله را با فعل «beantworten» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with the verb 'beantworten'. Write the whole sentence.",
+    "correctAnswer": "Ich beantworte Ihre Frage."
+   },
+   "explanationAfterAnswerDE": "auf etwas antworten = etwas beantworten.",
+   "explanationAfterAnswerFA": "auf etwas antworten = etwas beantworten.",
+   "explanationAfterAnswerEN": "auf etwas antworten = etwas beantworten."
+  },
+  {
+   "id": "ex-verbpaar-6",
+   "lessonSlug": "verbpaare-dativ-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Frau Klein hat Angst: Ein Mann ist ___ bis nach Hause gefolgt.",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihre"
+    ]
+   },
+   "explanationAfterAnswerDE": "jemandem folgen = Dativ.",
+   "explanationAfterAnswerFA": "jemandem folgen = Dativ.",
+   "explanationAfterAnswerEN": "jemandem folgen = dative."
+  },
+  {
+   "id": "ex-verbpaar-7",
+   "lessonSlug": "verbpaare-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Der Kellner ___ die Gäste.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "dient",
+     "hilft",
+     "antwortet",
+     "bedient"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "'die Gäste' ist Akkusativ; nur 'bedienen' passt.",
+   "explanationAfterAnswerFA": "«die Gäste» حالت Akkusativ است؛ فقط «bedienen» جور می‌آید.",
+   "explanationAfterAnswerEN": "'die Gäste' is accusative; only 'bedienen' fits."
+  },
+  {
+   "id": "ex-verbpaar-8",
+   "lessonSlug": "verbpaare-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Ich ___ dir, früher ins Bett zu gehen.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "berate",
+     "rate",
+     "unterstütze",
+     "bitte"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "'dir' ist Dativ; jemandem raten.",
+   "explanationAfterAnswerFA": "«dir» حالت Dativ است؛ jemandem raten.",
+   "explanationAfterAnswerEN": "'dir' is dative; jemandem raten."
+  },
+  {
+   "id": "ex-verbpaar-9",
+   "lessonSlug": "verbpaare-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Kollegen",
+     "mir",
+     "helfen",
+     "Meine",
+     "immer"
+    ],
+    "correctSentence": "Meine Kollegen helfen mir immer."
+   },
+   "explanationAfterAnswerDE": "jemandem helfen; das kurze Pronomen steht direkt nach dem Verb.",
+   "explanationAfterAnswerFA": "jemandem helfen؛ ضمیر کوتاه درست بعد از فعل می‌آید.",
+   "explanationAfterAnswerEN": "jemandem helfen; the short pronoun comes right after the verb."
+  },
+  {
+   "id": "ex-datpraef-1",
+   "lessonSlug": "dativverben-mit-praefix",
+   "type": "multipleChoice",
+   "promptDE": "Ich kann ___ leider nicht zustimmen.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ihre Meinung",
+     "zu Ihrer Meinung",
+     "Ihren Meinung",
+     "Ihrer Meinung"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "etwas (Dativ) zustimmen: der Meinung.",
+   "explanationAfterAnswerFA": "zustimmen با Dativ: der Meinung.",
+   "explanationAfterAnswerEN": "zustimmen + dative: der Meinung."
+  },
+  {
+   "id": "ex-datpraef-2",
+   "lessonSlug": "dativverben-mit-praefix",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ist ___ Gewerkschaft beigetreten.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "beitreten + Dativ; feminin: der.",
+   "explanationAfterAnswerFA": "beitreten با Dativ؛ مؤنث: der.",
+   "explanationAfterAnswerEN": "beitreten + dative; feminine: der."
+  },
+  {
+   "id": "ex-datpraef-3",
+   "lessonSlug": "dativverben-mit-praefix",
+   "type": "multipleChoice",
+   "promptDE": "Warte, mir ist gerade etwas Wichtiges ___!",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gefallen",
+     "eingefallen",
+     "verfallen",
+     "entlassen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Mir fällt etwas ein = ich habe eine Idee / erinnere mich.",
+   "explanationAfterAnswerFA": "Mir fällt etwas ein = چیزی به ذهنم می‌رسد.",
+   "explanationAfterAnswerEN": "Mir fällt etwas ein = something comes to my mind."
+  },
+  {
+   "id": "ex-datpraef-4",
+   "lessonSlug": "dativverben-mit-praefix",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich widerspreche meinem Chef.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe meinem Chef widersprochen."
+   },
+   "explanationAfterAnswerDE": "Untrennbar: Partizip ohne 'ge-'.",
+   "explanationAfterAnswerFA": "جدانشدنی: Partizip بدون «ge-».",
+   "explanationAfterAnswerEN": "Inseparable: participle without 'ge-'."
+  },
+  {
+   "id": "ex-datpraef-5",
+   "lessonSlug": "dativverben-mit-praefix",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das fällt mir auf.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Das ist mir aufgefallen."
+   },
+   "explanationAfterAnswerDE": "auffallen bildet das Perfekt mit 'sein'.",
+   "explanationAfterAnswerFA": "auffallen در Perfekt با «sein» می‌آید.",
+   "explanationAfterAnswerEN": "auffallen forms the perfect with 'sein'."
+  },
+  {
+   "id": "ex-datpraef-6",
+   "lessonSlug": "dativverben-mit-praefix",
+   "type": "matching",
+   "promptDE": "Perfekt mit 'haben' oder 'sein'? Ordne zu.",
+   "promptFA": "Perfekt با haben یا sein؟ وصل کن.",
+   "promptEN": "Perfect with 'haben' or 'sein'? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "beitreten",
+      "right": "sein"
+     },
+     {
+      "left": "zustimmen",
+      "right": "haben"
+     },
+     {
+      "left": "entkommen",
+      "right": "sein"
+     },
+     {
+      "left": "widersprechen",
+      "right": "haben"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Bewegung oder Veränderung: sein.",
+   "explanationAfterAnswerFA": "حرکت یا تغییر حالت: sein.",
+   "explanationAfterAnswerEN": "Movement or change of state: sein."
+  },
+  {
+   "id": "ex-datpraef-7",
+   "lessonSlug": "dativverben-mit-praefix",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Dieb konnte ___ Polizei entkommen.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "entkommen + Dativ; feminin: der.",
+   "explanationAfterAnswerFA": "entkommen با Dativ؛ مؤنث: der.",
+   "explanationAfterAnswerEN": "entkommen + dative; feminine: der."
+  },
+  {
+   "id": "ex-datpraef-8",
+   "lessonSlug": "dativverben-mit-praefix",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Versuchung",
+     "sollten",
+     "der",
+     "widerstehen",
+     "Wir"
+    ],
+    "correctSentence": "Wir sollten der Versuchung widerstehen."
+   },
+   "explanationAfterAnswerDE": "widerstehen + Dativ.",
+   "explanationAfterAnswerFA": "widerstehen با Dativ.",
+   "explanationAfterAnswerEN": "widerstehen + dative."
+  },
+  {
+   "id": "ex-datpraef-9",
+   "lessonSlug": "dativverben-mit-praefix",
+   "type": "multipleChoice",
+   "promptDE": "Die Fotos sind ___ wirklich gut gelungen.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "dich",
+     "dir",
+     "du",
+     "dein"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Etwas gelingt jemandem (Dativ).",
+   "explanationAfterAnswerFA": "چیزی برای کسی (Dativ) خوب از آب درمی‌آید.",
+   "explanationAfterAnswerEN": "Something works out for someone (dative)."
+  },
+  {
+   "id": "ex-freidat-1",
+   "lessonSlug": "freier-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich kaufe ein Eis für dich.",
+    "instructionDE": "Benutze den Dativ statt 'für dich'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای «für dich» از Dativ استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Use the dative instead of 'für dich'. Write the whole sentence.",
+    "correctAnswer": "Ich kaufe dir ein Eis."
+   },
+   "explanationAfterAnswerDE": "Dativ des Vorteils: für dich = dir.",
+   "explanationAfterAnswerFA": "Dativ به نفع کسی: für dich = dir.",
+   "explanationAfterAnswerEN": "Dative of benefit: für dich = dir."
+  },
+  {
+   "id": "ex-freidat-2",
+   "lessonSlug": "freier-dativ",
+   "type": "multipleChoice",
+   "promptDE": "Die Mutter wäscht ___ die Haare.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das Kind",
+     "des Kindes",
+     "dem Kind",
+     "den Kind"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Körperteil: Die Person steht im Dativ.",
+   "explanationAfterAnswerFA": "عضو بدن: شخص در Dativ می‌آید.",
+   "explanationAfterAnswerEN": "Part of the body: the person is in the dative."
+  },
+  {
+   "id": "ex-freidat-3",
+   "lessonSlug": "freier-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dieser Koffer ist ___ zu schwer.",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "'zu' + Adjektiv: Urteil im Dativ.",
+   "explanationAfterAnswerFA": "«zu» + صفت: نظر شخص در Dativ.",
+   "explanationAfterAnswerEN": "'zu' + adjective: judgement in the dative."
+  },
+  {
+   "id": "ex-freidat-4",
+   "lessonSlug": "freier-dativ",
+   "type": "matching",
+   "promptDE": "Welche Art Dativ ist das? Ordne zu.",
+   "promptFA": "این چه نوع Dativ است؟ وصل کن.",
+   "promptEN": "Which type of dative is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Sie backt mir einen Kuchen.",
+      "right": "Vorteil"
+     },
+     {
+      "left": "Mir ist der Computer abgestürzt.",
+      "right": "Nachteil"
+     },
+     {
+      "left": "Er massiert mir den Rücken.",
+      "right": "Körper"
+     },
+     {
+      "left": "Der Film ist mir zu lang.",
+      "right": "Urteil"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Vorteil = für mich · Nachteil = Pech · Körper = Besitzer · Urteil = meine Meinung.",
+   "explanationAfterAnswerFA": "Vorteil = به نفع من · Nachteil = بدشانسی من · Körper = صاحب عضو بدن · Urteil = نظر من.",
+   "explanationAfterAnswerEN": "Vorteil = for me · Nachteil = bad luck · Körper = owner · Urteil = my opinion."
+  },
+  {
+   "id": "ex-freidat-5",
+   "lessonSlug": "freier-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Friseurin schneidet meine Haare.",
+    "instructionDE": "Drück den Besitzer mit dem Dativ aus (ohne 'meine'). Schreib den ganzen Satz.",
+    "instructionFA": "صاحب مو را با Dativ بگو (بدون «meine»). کل جمله را بنویس.",
+    "instructionEN": "Express the owner with the dative (without 'meine'). Write the whole sentence.",
+    "correctAnswer": "Die Friseurin schneidet mir die Haare."
+   },
+   "explanationAfterAnswerDE": "meine Haare → mir … die Haare.",
+   "explanationAfterAnswerFA": "meine Haare ⇐ mir … die Haare.",
+   "explanationAfterAnswerEN": "meine Haare → mir … die Haare."
+  },
+  {
+   "id": "ex-freidat-6",
+   "lessonSlug": "freier-dativ",
+   "type": "multipleChoice",
+   "promptDE": "In welchem Satz kann man den Dativ weglassen?",
+   "promptFA": "در کدام جمله می‌شود Dativ را حذف کرد؟",
+   "promptEN": "In which sentence can the dative be left out?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Buch gehört mir.",
+     "Er ähnelt seinem Vater.",
+     "Sie öffnet mir die Tür.",
+     "Ich begegne ihr oft."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "'öffnen' braucht den Dativ nicht: Sie öffnet die Tür.",
+   "explanationAfterAnswerFA": "«öffnen» به Dativ نیاز ندارد: Sie öffnet die Tür.",
+   "explanationAfterAnswerEN": "'öffnen' does not need the dative: Sie öffnet die Tür."
+  },
+  {
+   "id": "ex-freidat-7",
+   "lessonSlug": "freier-dativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Brille",
+     "ist",
+     "die",
+     "Ihm",
+     "kaputtgegangen"
+    ],
+    "correctSentence": "Ihm ist die Brille kaputtgegangen."
+   },
+   "explanationAfterAnswerDE": "Dativ des Nachteils; Perfekt mit 'sein'.",
+   "explanationAfterAnswerFA": "Dativ به ضرر کسی؛ Perfekt با «sein».",
+   "explanationAfterAnswerEN": "Dative of disadvantage; perfect with 'sein'."
+  },
+  {
+   "id": "ex-freidat-8",
+   "lessonSlug": "freier-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jemand hat ___ das Portemonnaie gestohlen.",
+    "correctAnswer": "meinem Vater",
+    "alternatives": [
+     "meinen Vater",
+     "mein Vater"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem wurde etwas gestohlen? – Dativ.",
+   "explanationAfterAnswerFA": "از چه کسی دزدیده شد؟ Dativ.",
+   "explanationAfterAnswerEN": "Who was robbed? – Dative."
+  },
+  {
+   "id": "ex-akk-4",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "key": "akkusativergaenzung/ex-akk-4",
+   "type": "transform",
+   "promptDE": "Wandle den Satz ins Passiv um.",
+   "promptFA": "جمله را به مجهول تبدیل کن.",
+   "promptEN": "Transform into the passive.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie liest den Roman.",
+    "instructionDE": "Schreib den Satz im Passiv (Präsens, ohne 'von …').",
+    "instructionFA": "به شکل مجهول تبدیل کن (زمان حال، بدون «von …»). کل جمله را بنویس.",
+    "instructionEN": "Transform into the passive (present, without 'von …'). Write the whole sentence.",
+    "correctAnswer": "Der Roman wird gelesen."
+   },
+   "explanationAfterAnswerDE": "Die Akkusativergänzung wird im Passiv zum Subjekt.",
+   "explanationAfterAnswerFA": "متمم Akkusativ در مجهول به فاعل تبدیل می‌شود.",
+   "explanationAfterAnswerEN": "The accusative complement becomes the subject in the passive."
+  },
+  {
+   "id": "ex-dapassiv-1",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "multipleChoice",
+   "promptDE": "___ wird sofort geholfen.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die Patientin",
+     "Eine Patientin",
+     "Der Patientin",
+     "Sie"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der Dativ bleibt im Passiv Dativ: der Patientin.",
+   "explanationAfterAnswerFA": "Dativ در مجهول هم Dativ می‌ماند.",
+   "explanationAfterAnswerEN": "The dative stays dative in the passive."
+  },
+  {
+   "id": "ex-dapassiv-2",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Den Gästen ___ für den Besuch gedankt.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "wurde",
+     "wurden",
+     "waren",
+     "haben"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Kein Subjekt ⇒ 3. Person Singular: wurde.",
+   "explanationAfterAnswerFA": "فاعل ندارد ⇐ سوم‌شخص مفرد: wurde.",
+   "explanationAfterAnswerEN": "No subject ⇒ third person singular: wurde."
+  },
+  {
+   "id": "ex-dapassiv-3",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hilft den Kindern.",
+    "instructionDE": "Schreib den Satz im Passiv (Präsens). Beginne mit 'Den Kindern …'.",
+    "instructionFA": "جمله را به مجهول (زمان حال) ببر. شروع کن با «Den Kindern …». کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive (present). Begin with 'Den Kindern …'.",
+    "correctAnswer": "Den Kindern wird geholfen."
+   },
+   "explanationAfterAnswerDE": "Dativ bleibt; das Verb steht im Singular.",
+   "explanationAfterAnswerFA": "Dativ می‌ماند؛ فعل مفرد است.",
+   "explanationAfterAnswerEN": "The dative stays; the verb is singular."
+  },
+  {
+   "id": "ex-dapassiv-4",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man bietet mir eine Stelle an.",
+    "instructionDE": "Benutze 'bekommen' + Partizip II (Präsens). Beginne mit 'Ich …'.",
+    "instructionFA": "با «bekommen» + Partizip II (زمان حال) بنویس. شروع کن با «Ich …». کل جمله را بنویس.",
+    "instructionEN": "Use 'bekommen' + past participle (present). Begin with 'Ich …'.",
+    "correctAnswer": "Ich bekomme eine Stelle angeboten."
+   },
+   "explanationAfterAnswerDE": "Die Person im Dativ wird mit 'bekommen' zum Subjekt.",
+   "explanationAfterAnswerFA": "شخصِ Dativ با «bekommen» فاعل می‌شود.",
+   "explanationAfterAnswerEN": "With 'bekommen' the dative person becomes the subject."
+  },
+  {
+   "id": "ex-dapassiv-5",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er war zu schnell und hat den Führerschein ___ bekommen.",
+    "correctAnswer": "entzogen",
+    "alternatives": [
+     "entziehen",
+     "entzieht"
+    ]
+   },
+   "explanationAfterAnswerDE": "bekommen + Partizip II.",
+   "explanationAfterAnswerFA": "bekommen + Partizip II.",
+   "explanationAfterAnswerEN": "bekommen + past participle."
+  },
+  {
+   "id": "ex-dapassiv-6",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich wurde nicht geantwortet.",
+     "Mich wurde nicht geantwortet.",
+     "Ich bin nicht geantwortet worden.",
+     "Mir wurde nicht geantwortet."
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "jemandem antworten: Der Dativ bleibt.",
+   "explanationAfterAnswerFA": "jemandem antworten: Dativ می‌ماند.",
+   "explanationAfterAnswerEN": "jemandem antworten: the dative stays."
+  },
+  {
+   "id": "ex-dapassiv-7",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wurde",
+     "Dem",
+     "zugestimmt",
+     "Antrag",
+     "nicht"
+    ],
+    "correctSentence": "Dem Antrag wurde nicht zugestimmt."
+   },
+   "explanationAfterAnswerDE": "zustimmen + Dativ; Passiv ohne Subjekt.",
+   "explanationAfterAnswerFA": "zustimmen با Dativ؛ مجهول بدون فاعل.",
+   "explanationAfterAnswerEN": "zustimmen + dative; passive without a subject."
+  },
+  {
+   "id": "ex-dapassiv-8",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "matching",
+   "promptDE": "Welcher Passivsatz passt? Ordne zu.",
+   "promptFA": "کدام جمله‌ی مجهول جور است؟ وصل کن.",
+   "promptEN": "Which passive sentence matches?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Man lobt uns.",
+      "right": "Wir werden gelobt."
+     },
+     {
+      "left": "Man glaubt uns.",
+      "right": "Uns wird geglaubt."
+     },
+     {
+      "left": "Man sucht uns.",
+      "right": "Wir werden gesucht."
+     },
+     {
+      "left": "Man droht uns.",
+      "right": "Uns wird gedroht."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "loben, suchen + Akkusativ · glauben, drohen + Dativ.",
+   "explanationAfterAnswerFA": "loben و suchen با Akkusativ · glauben و drohen با Dativ.",
+   "explanationAfterAnswerEN": "loben, suchen + accusative · glauben, drohen + dative."
+  },
+  {
+   "id": "ex-zweiakk-1",
+   "lessonSlug": "zwei-akkusative",
+   "type": "multipleChoice",
+   "promptDE": "Er nannte mich ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "einem Feigling",
+     "einen Feigling",
+     "eines Feiglings",
+     "zu einem Feigling"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "jemanden etwas nennen: zweimal Akkusativ.",
+   "explanationAfterAnswerFA": "jemanden etwas nennen: دو بار Akkusativ.",
+   "explanationAfterAnswerEN": "jemanden etwas nennen: accusative twice."
+  },
+  {
+   "id": "ex-zweiakk-2",
+   "lessonSlug": "zwei-akkusative",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Unfall hat ___ fast das Leben gekostet.",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "er",
+     "seiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "jemanden etwas kosten: zweimal Akkusativ.",
+   "explanationAfterAnswerFA": "jemanden etwas kosten: دو بار Akkusativ.",
+   "explanationAfterAnswerEN": "jemanden etwas kosten: accusative twice."
+  },
+  {
+   "id": "ex-zweiakk-3",
+   "lessonSlug": "zwei-akkusative",
+   "type": "matching",
+   "promptDE": "Was bedeutet das Verb hier? Ordne zu.",
+   "promptFA": "فعل در این جمله یعنی چه؟ وصل کن.",
+   "promptEN": "What does the verb mean here? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Der Chef kündigt ihr.",
+      "right": "jemanden entlassen"
+     },
+     {
+      "left": "Sie kündigt das Abo.",
+      "right": "etwas beenden"
+     },
+     {
+      "left": "Er traut ihr nicht.",
+      "right": "jemandem glauben"
+     },
+     {
+      "left": "Ein Beamter traut die beiden.",
+      "right": "jemanden verheiraten"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Kasus zeigt, welche Bedeutung gemeint ist.",
+   "explanationAfterAnswerFA": "حالت نشان می‌دهد کدام معنی منظور است.",
+   "explanationAfterAnswerEN": "The case shows which meaning is intended."
+  },
+  {
+   "id": "ex-zweiakk-4",
+   "lessonSlug": "zwei-akkusative",
+   "type": "multipleChoice",
+   "promptDE": "Der Arzt versicherte ___, dass alles in Ordnung sei.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mich",
+     "ich",
+     "mir",
+     "meiner"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "jemandem versichern, dass … = fest sagen: Dativ.",
+   "explanationAfterAnswerFA": "jemandem versichern, dass … = اطمینان دادن: Dativ.",
+   "explanationAfterAnswerEN": "jemandem versichern, dass … = to assure: dative."
+  },
+  {
+   "id": "ex-zweiakk-5",
+   "lessonSlug": "zwei-akkusative",
+   "type": "multipleChoice",
+   "promptDE": "Wir haben ___ gegen Diebstahl versichert.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "dem Fahrrad",
+     "das Fahrrad",
+     "des Fahrrads",
+     "am Fahrrad"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "etwas versichern = eine Versicherung haben: Akkusativ.",
+   "explanationAfterAnswerFA": "etwas versichern = بیمه کردن: Akkusativ.",
+   "explanationAfterAnswerEN": "etwas versichern = to insure: accusative."
+  },
+  {
+   "id": "ex-zweiakk-6",
+   "lessonSlug": "zwei-akkusative",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er bringt mir das Kochen bei.",
+    "instructionDE": "Schreib den Satz mit dem Verb 'lehren'. Schreib den ganzen Satz.",
+    "instructionFA": "همین جمله را با فعل «lehren» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with the verb 'lehren'. Write the whole sentence.",
+    "correctAnswer": "Er lehrt mich das Kochen."
+   },
+   "explanationAfterAnswerDE": "beibringen: Dativ (mir) – lehren: Akkusativ (mich).",
+   "explanationAfterAnswerFA": "beibringen با Dativ (mir) – lehren با Akkusativ (mich).",
+   "explanationAfterAnswerEN": "beibringen: dative (mir) – lehren: accusative (mich)."
+  },
+  {
+   "id": "ex-zweiakk-7",
+   "lessonSlug": "zwei-akkusative",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man nennt ihn einen Helden.",
+    "instructionDE": "Schreib den Satz im Passiv (Präsens). Beginne mit 'Er …'.",
+    "instructionFA": "جمله را به مجهول (زمان حال) ببر. شروع کن با «Er …». کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive (present). Begin with 'Er …'.",
+    "correctAnswer": "Er wird ein Held genannt."
+   },
+   "explanationAfterAnswerDE": "Beide Akkusative werden zum Nominativ.",
+   "explanationAfterAnswerFA": "هر دو Akkusativ به Nominativ تبدیل می‌شوند.",
+   "explanationAfterAnswerEN": "Both accusatives become nominative."
+  },
+  {
+   "id": "ex-zweiakk-8",
+   "lessonSlug": "zwei-akkusative",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Vermieter hat ___ zum Jahresende gekündigt.",
+    "correctAnswer": "dem Mieter",
+    "alternatives": [
+     "der Mieter",
+     "des Mieters"
+    ]
+   },
+   "explanationAfterAnswerDE": "jemandem kündigen = Dativ. (In Österreich hört man auch: jemanden kündigen.)",
+   "explanationAfterAnswerFA": "jemandem kündigen = Dativ. (در اتریش jemanden kündigen هم شنیده می‌شود.)",
+   "explanationAfterAnswerEN": "jemandem kündigen = dative. (In Austria you also hear: jemanden kündigen.)"
+  },
+  {
+   "id": "ex-zweiakk-9",
+   "lessonSlug": "zwei-akkusative",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "angehen",
+     "dich",
+     "Das",
+     "nichts",
+     "sollte"
+    ],
+    "correctSentence": "Das sollte dich nichts angehen."
+   },
+   "explanationAfterAnswerDE": "jemanden angehen = Akkusativ.",
+   "explanationAfterAnswerFA": "jemanden angehen = Akkusativ.",
+   "explanationAfterAnswerEN": "jemanden angehen = accusative."
   }
  ]
 }

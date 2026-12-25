@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../features/home/screens/home_screen.dart';
 import '../../features/leitner/screens/deck_screen.dart';
+import '../../features/grammatik/screens/deck_grammatik_screen.dart';
 import '../../features/grammatik/screens/grammar_exercise_screen.dart';
 import '../../features/grammatik/screens/grammar_quiz_screen.dart';
 import '../../features/grammatik/screens/grammatik_filter_screen.dart';
@@ -65,7 +66,6 @@ import '../../features/wortschatz/screens/type_words_screen.dart';
 import '../../features/wortschatz/screens/word_detail_screen.dart';
 import '../../features/wortschatz/screens/wortschatz_home_screen.dart';
 import '../../features/konnektoren/screens/konnektoren_grammar_screen.dart';
-import '../../features/dativ_verben/screens/dativ_grammar_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart';
 import '../../features/reflexiv_verben/screens/reflexiv_grammar_screen.dart';
 import '../../features/trennbar_verben/screens/trennbar_grammar_screen.dart';
@@ -504,7 +504,7 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) => const DativGrammarScreen(),
+          builder: (ctx, _) => const DeckGrammatikScreen(deckId: 'dativ_verben'),
         ),
       ],
     ),

@@ -116,7 +116,7 @@ Prüfungen
 |---|---|---|
 | ۰ | ثبت در PLAN و MAP + این طرح | ✅ 2026-12-25 |
 | ۱ | ساختار: کاتالوگ موضوع، سطح واحد، شماره‌ی درس؛ صفحه‌ی Grammatik، سه دکمه‌ی Prüfungen، پوشه‌های Übungen، پوشه‌های لایتنر؛ پنهان کردن تمرین در گرامر داخل دک | ✅ 2026-12-25 (بند ۷ب) |
-| ۲ | گرامر دک‌های Auswendiglernen، **دک به دک**: سطح هر بخش، تقسیم، بازنویسی، تمرین هر درس؛ همان تمرین‌ها در دکمه‌ی Übung دک | [ ] **قدم بعدی** |
+| ۲ | گرامر دک‌های Auswendiglernen، **دک به دک**: سطح هر بخش، تقسیم، بازنویسی، تمرین هر درس؛ همان تمرین‌ها در دکمه‌ی Übung دک | [ ] **در حال انجام** (بند ۷ج): Dativ/Akkusativ ✅ |
 | ۳ | تمرین دک‌ها: موضوع و پوشه | [ ] |
 | ۴ | بقیه‌ی تمرین‌های لایتنر: کنترل و پوشه | [ ] |
 | ۵ | درس‌های موجود Grammatik و تمرین‌هایشان: تک‌سطحی کردن | [ ] |
@@ -138,6 +138,25 @@ Prüfungen
 - **فیلترها:** تمرین `uebungen_filter_screen.dart` (هفت تا؛ «مهارت» با تمرین‌های آزمونی می‌آید)، گرامر `grammatik_filter_screen.dart` (پنج تا)؛ ظاهر مشترک `core/widgets/filter_seite.dart` و `such_filter_zeile.dart`. **شکل جواب** هر نوع تمرین: `uebung_einordnung.dart` ⇐ نوع تازه‌ی تایپی یا چیدنی همان‌جا اضافه شود (نگهبان قرمز می‌شود).
 - **دکمه‌ی Übung هر دک:** درس‌های گرامر دک = فیلد `decks` در کاتالوگ (جای `deckGrammatikLektionen`).
 - **نگهبان:** `test/struktur_grammatik_uebungen_test.dart`.
+
+## ۷ج. مرحله‌ی ۲ — گرامر دک‌ها، دک به دک
+
+| دک | وضع | درس‌ها |
+|---|---|---|
+| Dativ und Akkusativ Verben | ✅ 2026-12-25 | ۱۱: A1 ۲ · A2 ۳ · B1 ۲ · B2 ۳ · C1 ۱ (۱۶۴ تمرین) |
+| Reflexivverben | [ ] **بعدی** | |
+| Trennbare und untrennbare Verben | [ ] | |
+| Unregelmäßige Verben | [ ] | |
+| Modalverben | [ ] | |
+| Positionsverben | [ ] | |
+| Verben mit Präpositionen | [ ] | |
+| Nomen · Verb · Adjektiv + Präposition | [ ] | |
+| Satzkonnektoren | [ ] | |
+| Nomen-Verb-Verbindungen | [ ] | |
+| 1010 · ÖSD B2 · ÖSD C1 · Goethe B2 Redemittel | [ ] | هر فصل یک درس (بند ۳) |
+
+**روال هر دک (الگو = دک اول):** (۱) درس‌ها در `assets/data/grammatik/*.json` و یک ردیف در کاتالوگ، در جای آموزشی درست: یک سطح، `decks`، و `reihe` اگر گرامر چند قسمت دارد · (۲) هر درس حداقل ۳ توضیح، ۱ جدول، ۶ مثال، ۸ تمرین نوشته‌شده · (۳) ردیف قدیمی دک در کاتالوگ حل می‌شود، متن قدیمی بازنویسی و هیچ نکته‌ای گم نمی‌شود · (۴) `zusammenfassung_fa/en` در `decks` کاتالوگ، مسیر گرامر دک ⇒ `DeckGrammatikScreen` · (۵) id دک در `_decks` در `test/deck_grammatik_lektionen_test.dart`.
+**⚠️ مثال‌های درس‌های قدیمی:** تعداد و نوعشان عوض نشود (کلید تمرین خودکار به آن‌ها وصل است). تمرینی که به درس دیگر می‌رود فیلد `key` = کلید قبلی می‌گیرد.
 
 ## ۸. ✅ تصمیم‌های Lukas (2026-12-25)
 

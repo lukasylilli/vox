@@ -94,6 +94,7 @@ class GrammatikUebung {
   const GrammatikUebung({
     required this.id,
     required this.lektionSlug,
+    this.festerSchluessel = '',
     required this.art,
     required this.aufgabeDe,
     required this.aufgabeFa,
@@ -142,6 +143,7 @@ class GrammatikUebung {
     final basis = GrammatikUebung(
       id: id,
       lektionSlug: slug,
+      festerSchluessel: text(j['key']),
       art: art,
       aufgabeDe: text(j['promptDE']),
       aufgabeFa: text(j['promptFA']),
@@ -234,6 +236,7 @@ class GrammatikUebung {
       GrammatikUebung(
         id: id,
         lektionSlug: lektionSlug,
+        festerSchluessel: festerSchluessel,
         art: art,
         aufgabeDe: aufgabeDe,
         aufgabeFa: aufgabeFa,
@@ -254,11 +257,16 @@ class GrammatikUebung {
   final String id, lektionSlug;
   final UebungsArt art;
 
+  /// Feld `key`: der Schlüssel einer Übung, die in eine andere Lektion
+  /// umgezogen ist (Stufe 2, 2026-12-25) — so bleibt ihr Leitner-Fortschritt.
+  final String festerSchluessel;
+
   /// Eindeutig über ALLE Lektionen. Die `id` allein ist es nicht: Die Quelle
   /// vergibt `ex-komp-1…4` zweimal (adjektive.json → komparativ-superlativ
   /// und nomen.json → komposita). Die Daten bleiben unverändert; eindeutig
   /// ist erst Lektion + id.
-  String get schluessel => '$lektionSlug/$id';
+  String get schluessel =>
+      festerSchluessel.isEmpty ? '$lektionSlug/$id' : festerSchluessel;
 
   /// Arbeitsauftrag (bei multipleChoice zugleich der Satz mit Lücke).
   final String aufgabeDe, aufgabeFa, aufgabeEn;

@@ -120,7 +120,9 @@ class AppRoutes {
   /// Grammatik-Seite, geöffnet von der Startseite eines Auswendiglernen-Decks:
   /// dieselbe Seite, aber ohne Übungs-Knopf oben (Lukas 2026-12-24) — die
   /// Deck-Startseite hat ihn schon. Aus dem Grammatik-Bereich bleibt er.
-  static String grammatikAusDeck(String route) => '$route?von=deck';
+  /// Links von dort zu weiteren Lektionen behalten das (`vomDeck`).
+  static String grammatikAusDeck(String route, {bool vomDeck = true}) =>
+      vomDeck ? '$route?von=deck' : route;
 
   static String uebungenThema(String thema) =>
       '$uebungen?thema=${Uri.encodeQueryComponent(thema)}';

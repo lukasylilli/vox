@@ -119,7 +119,10 @@ void main() {
           for (final e in mit('abschnitt_').evaluate())
             (e.widget.key! as ValueKey<String>).value,
         ];
-        expect(abschnitte, isNotEmpty);
+        // Deck mit Lektionen im Katalog (Stufe 2, 2026-12-25): Links statt
+        // Abschnitte — deck_grammatik_lektionen_test.dart.
+        final lektionen = mit('lektion_').evaluate().length;
+        expect(abschnitte.length + lektionen, greaterThan(0));
         for (final a in abschnitte) {
           final kachel = find.byKey(ValueKey(a));
           final vorher =

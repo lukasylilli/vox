@@ -311,7 +311,7 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 | صفحه | مکان اول | مکان دوم |
 |------|-----------|-----------|
 | `konnektoren_grammar_screen.dart` | Konnektoren home → grammar | Grammatik home → Konnektoren |
-| `dativ_grammar_screen.dart` | Dativ home → grammar | Grammatik home → Dativ |
+| `deck_grammatik_screen.dart` (`dativ_verben`؛ از 2026-12-25، دک‌های بعدی هم) | دک → Grammatik: فهرست درس‌های همان دک از کاتالوگ | درس‌ها در Grammatik، هر کدام در سطح خودش |
 | `nvv_grammar_screen.dart` | NVV home → grammar | Grammatik home → NVV |
 | `praepositionen_grammar_screen.dart` | Präp home → grammar | Grammatik home → Präp |
 | آزمون درس‌ها `buch:konnektoren` (به‌جای `konnektoren_quiz_screen.dart`، حذف 2026-12-17) | Konnektoren home → Prüfung | Prüfungen → Konnektoren |

@@ -32,6 +32,29 @@
 //   In LTR ändert sich nichts — dort ist „Anfang" schon links.
 import 'package:flutter/material.dart';
 
+final _persisch = RegExp('[\u0600-\u06FF]');
+const _wort = "-?[A-Za-zÄÖÜäöüß0-9][A-Za-zÄÖÜäöüß0-9'’-]*";
+final _deutscheStelle = RegExp(
+    '$_wort(?:(?: ?[,/] ?| [–+=] | … | |[!?]? – |[.!?] (?=[A-ZÄÖÜ]))$_wort)*'
+    r'(?: …|…|[!?])?(\.?)');
+
+/// Übersetzter Text ([text], persisch) mit deutschen Wörtern darin: jede
+/// deutsche Stelle wird für sich links-nach-rechts gesetzt (Unicode-Isolate),
+/// sonst springen Bindestrich und Satzzeichen auf die falsche Seite («bei-»
+/// als «-bei», «Ich stimme dir zu.» mit dem Punkt vorn). Text ohne Persisch
+/// bleibt, wie er ist.
+String deutschImText(String text) {
+  if (!text.contains(_persisch)) return text;
+  return text.replaceAllMapped(_deutscheStelle, (m) {
+    final punkt = m[1]!;
+    final stelle = m[0]!.substring(0, m[0]!.length - punkt.length);
+    // Der Punkt gehört nur zu einem deutschen SATZ.
+    return stelle.contains(' ')
+        ? '\u2066$stelle$punkt\u2069'
+        : '\u2066$stelle\u2069$punkt';
+  });
+}
+
 /// Hält eine deutsche Zeile in einer RTL-Oberfläche am LINKEN Rand
 /// (Nachtrag 2026-09-23). Eine Quelle für `DeutschText` und `KlickWortText`.
 ///

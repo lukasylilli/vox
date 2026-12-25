@@ -98,7 +98,8 @@ class _UebungKarteState extends State<UebungKarte> {
         ?.copyWith(fontWeight: FontWeight.w700, height: 1.5);
     final auftrag = u.aufgabeKey != null
         ? AppL10n.t(context, u.aufgabeKey!)
-        : AppL10n.meaning(context, fa: u.aufgabeFa, en: u.aufgabeEn);
+        : deutschImText(
+            AppL10n.meaning(context, fa: u.aufgabeFa, en: u.aufgabeEn));
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -356,7 +357,8 @@ class _UebungKarteState extends State<UebungKarte> {
               style: theme.textTheme.bodyMedium?.copyWith(color: cs.primary)),
         if (u.anweisungFa.isNotEmpty || u.anweisungEn.isNotEmpty)
           Text(
-            AppL10n.meaning(context, fa: u.anweisungFa, en: u.anweisungEn),
+            deutschImText(AppL10n.meaning(context,
+                fa: u.anweisungFa, en: u.anweisungEn)),
             style: theme.textTheme.bodySmall
                 ?.copyWith(color: cs.onSurfaceVariant),
           ),
@@ -566,8 +568,8 @@ class _Rueckmeldung extends StatelessWidget {
             _Deutsch(uebung.erklaerungDe, style: theme.textTheme.bodyMedium),
             const SizedBox(height: AppSizes.xs),
             Text(
-              AppL10n.meaning(context,
-                  fa: uebung.erklaerungFa, en: uebung.erklaerungEn),
+              deutschImText(AppL10n.meaning(context,
+                  fa: uebung.erklaerungFa, en: uebung.erklaerungEn)),
               style: theme.textTheme.bodySmall
                   ?.copyWith(color: cs.onSurfaceVariant, height: 1.6),
             ),

@@ -123,10 +123,11 @@ void main() {
       // B1/B2: je + 4 aus adjektive-als-nomen (Vier Fälle Fall 4, 2026-11-15).
       // Lukas-PDF Modalverben (2026-12-15): A1/A2 je + 17 (modalverben),
       // B1/B2/C1 je + 15 (modalverben-vertiefung, ohne die eine transform).
+      // Dativ/Akkusativ (2026-12-25): 11 Lektionen, jede genau ein Niveau.
       expect(groesse, {
-        'A1': 111, 'A2': 163, 'B1': 189, 'B2': 126, 'C1': 39, 'C2': 3,
+        'A1': 123, 'A2': 180, 'B1': 198, 'B2': 145, 'C1': 46, 'C2': 3,
       });
-      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 111,
+      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 123,
           reason: 'Kleinschreibung aus der Route');
       expect(niveauTest.vorrat('X9', lektionen, uebungen), isEmpty);
     });

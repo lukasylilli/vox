@@ -20,19 +20,34 @@ import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/vox_badge.dart';
 import '../../pruefungen/widgets/uebungen_link.dart';
 
-/// Ein Abschnitt: Titel, darunter (aufgeklappt) der Inhalt.
+/// Ein Abschnitt: Titel, darunter (aufgeklappt) der Inhalt. Mit [ziel] ist
+/// er eine eigene Lektion: antippen öffnet ihre Seite, nichts klappt auf.
 class GrammatikAbschnitt {
   const GrammatikAbschnitt({
     required this.id,
     required this.titel,
-    required this.inhalt,
+    required Widget this.inhalt,
     this.niveau = '',
     this.icon,
-  });
+  })  : ziel = null,
+        untertitel = '';
+
+  const GrammatikAbschnitt.lektion({
+    required this.id,
+    required this.titel,
+    required this.untertitel,
+    required String this.ziel,
+  })  : inhalt = null,
+        niveau = '',
+        icon = null;
 
   final String id;
   final String titel;
-  final Widget inhalt;
+  final Widget? inhalt;
+
+  /// Nur Lektionen: Adresse und zweite Zeile.
+  final String? ziel;
+  final String untertitel;
 
   /// A1 … C2; leer ⇒ statt des Niveaus das [icon].
   final String niveau;
@@ -286,6 +301,24 @@ class _AbschnittKachel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    if (a.ziel case final ziel?) {
+      return Card(
+        margin: const EdgeInsets.only(bottom: AppSizes.sm),
+        elevation: 0,
+        color: theme.colorScheme.surfaceContainerLow,
+        clipBehavior: Clip.antiAlias,
+        child: ListTile(
+          key: ValueKey('lektion_${a.id}'),
+          title: DeutschText(a.titel,
+              ganzeZeile: false,
+              style: theme.textTheme.titleSmall
+                  ?.copyWith(fontWeight: FontWeight.w700)),
+          subtitle: Text(deutschImText(a.untertitel)),
+          trailing: const Icon(Icons.chevron_right_rounded),
+          onTap: () => context.push(ziel),
+        ),
+      );
+    }
     return Card(
       margin: const EdgeInsets.only(bottom: AppSizes.sm),
       elevation: 0,
@@ -307,7 +340,7 @@ class _AbschnittKachel extends StatelessWidget {
         title: Text(a.titel,
             style: theme.textTheme.titleSmall
                 ?.copyWith(fontWeight: FontWeight.w700)),
-        children: [a.inhalt],
+        children: [a.inhalt!],
       ),
     );
   }

@@ -146,7 +146,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 27 | `praeteritum` | Das Präteritum | زمان Präteritum (گذشتهٔ ساده) | A2·B1 | tempus | praedikat | LIVE → `/grammatik/lektion/praeteritum` |
 | 28 | `hoeflichkeit-konjunktiv` | Höflichkeit mit Konjunktiv II | مؤدبانه‌گویی با کونیونکتیو II | A2·B1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/hoeflichkeit-konjunktiv` |
 | 29 | `dativergaenzung` | Die Dativergänzung | متمم Dativ | A2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativergaenzung` |
-| 30 | `dativ-akkusativ-ergaenzung` | Dativ- und Akkusativergänzung | متمم دوگانهٔ Dativ و Akkusativ | A2·B1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativ-akkusativ-ergaenzung` |
+| 30 | `dativ-akkusativ-ergaenzung` | Dativ- und Akkusativergänzung | متمم دوگانهٔ Dativ و Akkusativ | A2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativ-akkusativ-ergaenzung` |
 | 31 | `dass-saetze` | Dass-Sätze | جملات متممی با «dass» | A2·B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/dass-saetze` |
 | 32 | `indirekte-fragesaetze` | Indirekte Fragesätze | سؤالات غیرمستقیم | A2·B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/indirekte-fragesaetze` |
 | 33 | `komposita` | Komposita | اسم‌های مرکب | A2·B1 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/komposita` |
@@ -206,7 +206,14 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `passiv-ueberblick` | Passiv im Überblick | مجهول — ساخت، es، ۶ نوع مجهول | B1·B2 | passiv | praedikat | LIVE → `/grammatik/thema/passiv` |
 | — | `zu-dass` | zu und dass | دو فعل در یک جمله — zu، dass، um...zu، damit | A2·B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/thema/zu-dass` |
 | — | `konnektoren` | Konnektoren | کانکتورها و روابط جمله‌ای | B1·B2 | satzlehre | satzverbindung | LIVE → `/konnektoren/grammar` |
-| — | `dativ-verben` | Dativ- und Akkusativ-Verben | افعال با Dativ و Akkusativ | A2·B1 | verbergaenzungen | ergaenzungen | LIVE → `/dativ-verben/grammar` |
+| — | `dativ-erste-verben` | Dativ im Alltag: mir, dir, Ihnen | Dativ در زندگی روزمره: mir، dir، Ihnen | A1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativ-erste-verben` |
+| — | `dativ-oder-akkusativ` | Dativ oder Akkusativ? Häufige Fehler | Dativ یا Akkusativ؟ اشتباه‌های رایج | A2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativ-oder-akkusativ` |
+| — | `stellung-dativ-akkusativ` | Dativ und Akkusativ: Stellung im ganzen Satz | جای Dativ و Akkusativ در کل جمله | B1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/stellung-dativ-akkusativ` |
+| — | `verbpaare-dativ-akkusativ` | Verbpaare: antworten – beantworten, helfen – unterstützen | جفت‌فعل‌ها: antworten – beantworten، helfen – unterstützen | B1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/verbpaare-dativ-akkusativ` |
+| — | `dativverben-mit-praefix` | Dativverben mit Vorsilbe: zustimmen, widersprechen, entgehen | فعل‌های Dativ با پیشوند: zustimmen، widersprechen، entgehen | B2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativverben-mit-praefix` |
+| — | `freier-dativ` | Der freie Dativ: Er öffnet ihr die Tür | Dativ آزاد: Er öffnet ihr die Tür | B2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/freier-dativ` |
+| — | `akkusativ-dativ-im-passiv` | Akkusativ und Dativ im Passiv: Mir wird geholfen | Akkusativ و Dativ در مجهول: Mir wird geholfen | B2 | passiv | ergaenzungen | LIVE → `/grammatik/lektion/akkusativ-dativ-im-passiv` |
+| — | `zwei-akkusative` | Zwei Akkusative und Kasus mit Bedeutungswechsel | دو Akkusativ و تغییر معنی با حالت | C1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/zwei-akkusative` |
 | — | `verb-praep` | Verben mit Präpositionen | افعال با حرف اضافه‌ی ثابت | B1·B2 | praepositionen | ergaenzungen | LIVE → `/verb-praep/grammar` |
 | — | `praepositionen-cluster` | Präpositionen-Cluster (Verb/Adjektiv/Nomen) | فعل/صفت/اسم با حرف اضافه | B1·B2 | praepositionen | ergaenzungen | LIVE → `/praepositionen/grammar` |
 | — | `nvv` | Nomen-Verb-Verbindungen | ترکیب‌های اسم-فعل (NVV) | A2·B1·B2·C1 | wendungen | praedikat | LIVE → `/nvv/grammar` |
@@ -217,6 +224,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 
 | Datum | Stufe | Änderung |
 |---|---|---|
+| 2026-12-25 | Struktur 2 | Deck «Dativ und Akkusativ Verben»: Grammatik in 11 Lektionen mit je einem Niveau geteilt (8 neu, 3 erweitert, alle in `verbergaenzungen.json`); Eintrag `dativ-verben` aufgelöst; `/dativ-verben/grammar` = `DeckGrammatikScreen` (Lektionen aus dem Katalog). Neues Feld `reihe` (Teil 1, 2, 3 einer Grammatik). |
 | 2026-07-06 | G0/G1 | Map erstellt aus `old files Lukasalmani/1/Grammatik` (84 Kern-Lektionen extrahiert) + 9 Bestands-Einträge verknüpft. Katalog-Infrastruktur mit 4 Sortier-Ansichten implementiert. |
 | 2026-07-07 | G2 | `GrammatikLektionScreen` + Model + Controller + Route `/grammatik/lektion/:slug` gebaut. 4 echte Lektionen aus verben-grundlagen importiert (assets/data/grammatik/verben-grundlagen.json) → live geschaltet. Quelle ist teils unvollständig; G3–G6 extrahieren die restlichen 80 Lektionen. |
 | 2026-07-07 | — | Querschnitt (فاز B/L/L2): Grammatik-Screens auf VoxButton/VoxOptionButton umgestellt; alle UI-Labels der Grammatik-Screens laufen über AppL10n (FA/EN aus Settings); `grammatik_katalog.json`-Einträge haben `en`-Titel (Modell liest sie noch nicht — bei G2 mit einbauen: Eintrag-Untertitel locale-aware statt fix `fa`). |

@@ -10,12 +10,14 @@ import 'package:go_router/go_router.dart';
 import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
+import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_empty_state.dart';
 import '../controllers/grammar_catalog_controller.dart';
 import '../controllers/grammatik_lektion_controller.dart';
 import '../../../features/pruefungen/widgets/uebungen_link.dart' show grammatikVonDeck;
 import '../models/beispiel_uebungen.dart';
+import '../models/grammar_catalog.dart';
 import '../models/grammatik_lektion.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/klick_wort_text.dart';
@@ -56,10 +58,8 @@ class _LektionView extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     // Niveau und Nummer wie im Katalog.
-    final ort = ref
-        .watch(grammatikKatalogProvider)
-        .valueOrNull
-        ?.eintraege
+    final katalog = ref.watch(grammatikKatalogProvider).valueOrNull;
+    final ort = katalog?.eintraege
         .where((e) => e.slug == lek.slug)
         .firstOrNull;
     return Scaffold(
@@ -69,7 +69,8 @@ class _LektionView extends ConsumerWidget {
         children: [
           // Untertitel: aktive Zweitsprache
           Text(
-            AppL10n.meaning(context, fa: lek.titleFa, en: lek.titleEn),
+            deutschImText(
+                AppL10n.meaning(context, fa: lek.titleFa, en: lek.titleEn)),
             style: Theme.of(context).textTheme.titleMedium?.copyWith(
                   color: Theme.of(context).colorScheme.onSurfaceVariant,
                 ),
@@ -89,6 +90,8 @@ class _LektionView extends ConsumerWidget {
                   ),
               ],
             ),
+            if (katalog!.teile(ort) case final teile when teile.length > 1)
+              _Teile(teile: teile, hier: ort),
           ],
           const SizedBox(height: AppSizes.md),
 
@@ -119,6 +122,51 @@ class _LektionView extends ConsumerWidget {
             const SizedBox(height: AppSizes.md),
             _RelatedSection(slugs: lek.relatedSlugs),
           ],
+        ],
+      ),
+    );
+  }
+}
+
+// ─── Eine Grammatik in mehreren Teilen (je Teil ein Niveau) ──────────────────
+
+/// «Teil 2 von 3» und die Links zum vorigen und nächsten Teil (Lukas
+/// 2026-12-25). Vom Deck aus bleibt auch der andere Teil ohne Übungen.
+class _Teile extends StatelessWidget {
+  const _Teile({required this.teile, required this.hier});
+  final List<KatalogEintrag> teile;
+  final KatalogEintrag hier;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final i = teile.indexOf(hier);
+    Widget link(KatalogEintrag e, String text, IconData icon) => ListTile(
+          key: ValueKey('teil_${e.slug}'),
+          dense: true,
+          contentPadding: EdgeInsets.zero,
+          leading: Icon(icon, color: theme.colorScheme.primary),
+          title: Text('${AppL10n.t(context, text)} · '
+              '${e.niveau.toUpperCase()}'),
+          subtitle: DeutschText(e.de, ganzeZeile: false),
+          onTap: () => context.push(AppRoutes.grammatikAusDeck(e.route!,
+              vomDeck: grammatikVonDeck(context))),
+        );
+    return Padding(
+      padding: const EdgeInsets.only(top: AppSizes.sm),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+              AppL10n.tf(context, 'gk_teil', {
+                'n': Formatters.digits(i + 1),
+                'von': Formatters.digits(teile.length),
+              }),
+              style: theme.textTheme.labelLarge),
+          if (i > 0)
+            link(teile[i - 1], 'gk_teil_vorher', Icons.arrow_upward_rounded),
+          if (i + 1 < teile.length)
+            link(teile[i + 1], 'gk_teil_weiter', Icons.arrow_downward_rounded),
         ],
       ),
     );
@@ -193,7 +241,8 @@ class _Block extends StatelessWidget {
           const SizedBox(height: 6),
           // Aktive Zweitsprache
           Text(
-            AppL10n.meaning(context, fa: b.bodyFa, en: b.bodyEn),
+            deutschImText(
+                AppL10n.meaning(context, fa: b.bodyFa, en: b.bodyEn)),
             style: theme.textTheme.bodySmall?.copyWith(
               color : theme.colorScheme.onSurfaceVariant,
               height: 1.7,
@@ -227,15 +276,16 @@ class _ExampleTile extends StatelessWidget {
                   fontWeight: FontWeight.w600, height: 1.5)),
             const SizedBox(height: 2),
             Text(
-              AppL10n.meaning(context, fa: e.meaningFa, en: e.meaningEn),
+              deutschImText(
+                  AppL10n.meaning(context, fa: e.meaningFa, en: e.meaningEn)),
               style: theme.textTheme.bodySmall
                   ?.copyWith(color: cs.onSurfaceVariant),
             ),
             if (e.hasNote) ...[
               const SizedBox(height: 4),
               Text(
-                AppL10n.meaning(context,
-                    fa: e.noteFa ?? '', en: e.noteEn ?? e.noteDe ?? ''),
+                deutschImText(AppL10n.meaning(context,
+                    fa: e.noteFa ?? '', en: e.noteEn ?? e.noteDe ?? '')),
                 style: theme.textTheme.labelSmall?.copyWith(
                   color: cs.primary, fontStyle: FontStyle.italic),
               ),
@@ -267,7 +317,9 @@ class _TableCard extends StatelessWidget {
             DeutschText(t.titleDe,
                 style: theme.textTheme.titleSmall
                     ?.copyWith(fontWeight: FontWeight.w700)),
-            Text(AppL10n.meaning(context, fa: t.titleFa, en: t.titleEn),
+            Text(
+                deutschImText(
+                    AppL10n.meaning(context, fa: t.titleFa, en: t.titleEn)),
                 style: theme.textTheme.bodySmall
                     ?.copyWith(color: cs.onSurfaceVariant)),
             const SizedBox(height: AppSizes.sm),
@@ -282,6 +334,7 @@ class _TableCard extends StatelessWidget {
               child: SingleChildScrollView(
               scrollDirection: Axis.horizontal,
               child: DataTable(
+                horizontalMargin: 4,
                 columnSpacing: 20,
                 headingRowHeight: 34,
                 dataRowMinHeight: 30,
@@ -346,7 +399,9 @@ class _RelatedSection extends ConsumerWidget {
                   fa: lek.titleFa, en: lek.titleEn)),
               trailing: const Icon(Icons.chevron_right_rounded),
               onTap   : () =>
-                  context.push(AppRoutes.grammatikLektion(s)),
+                  context.push(AppRoutes.grammatikAusDeck(
+                      AppRoutes.grammatikLektion(s),
+                      vomDeck: grammatikVonDeck(context))),
               shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(16)),
             ),

@@ -133,17 +133,25 @@ class KatalogDeck {
     required this.id,
     this.schlagwoerter = const [],
     this.pruefungen = const [],
+    this.zusammenfassungFa = '',
+    this.zusammenfassungEn = '',
   });
 
   factory KatalogDeck.fromJson(Map<String, dynamic> j) => KatalogDeck(
         id: j['id'] as String,
         schlagwoerter: _texte(j['schlagwoerter']),
         pruefungen: _texte(j['pruefungen']),
+        zusammenfassungFa: j['zusammenfassung_fa'] as String? ?? '',
+        zusammenfassungEn: j['zusammenfassung_en'] as String? ?? '',
       );
 
   final String id;
   final List<String> schlagwoerter;
   final List<String> pruefungen;
+
+  /// Kurzer Text oben auf der Grammatik-Seite des Decks
+  /// (screens/deck_grammatik_screen.dart).
+  final String zusammenfassungFa, zusammenfassungEn;
 }
 
 List<String> _texte(Object? l) =>
@@ -167,6 +175,7 @@ class KatalogEintrag {
     this.schlagwoerter = const [],
     this.decks = const [],
     this.pruefungen = const [],
+    this.reihe,
     this.nummer = 0,
   });
 
@@ -184,6 +193,7 @@ class KatalogEintrag {
         schlagwoerter: _texte(j['schlagwoerter']),
         decks    : _texte(j['decks']),
         pruefungen: _texte(j['pruefungen']),
+        reihe    : j['reihe'] as String?,
         nummer   : nummer,
       );
 
@@ -209,6 +219,11 @@ class KatalogEintrag {
 
   /// Schlüssel aus [pruefungNamen].
   final List<String> pruefungen;
+
+  /// Eine Grammatik in mehreren Teilen, je Teil ein Niveau (Lukas
+  /// 2026-12-25): alle Lektionen mit derselben [reihe] gehören zusammen
+  /// ([GrammatikKatalog.teile]).
+  final String? reihe;
 
   /// «Lektion n» im Niveau [niveau], ab 1 (Reihenfolge des Katalogs). Kommt
   /// eine Lektion dazu, rücken die nächsten weiter — Fortschritt hängt nie
@@ -286,6 +301,25 @@ class GrammatikKatalog {
   /// Lektionen des Niveaus in der Reihenfolge ihrer Nummern.
   List<KatalogEintrag> byNiveau(String level) =>
       eintraege.where((e) => e.niveau == level).toList();
+
+  static const _niveaus = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+
+  /// Lektionen, sortiert nach Niveau, darin nach Nummer.
+  List<KatalogEintrag> _geordnet(bool Function(KatalogEintrag) passt) => [
+        for (final n in _niveaus)
+          for (final e in eintraege)
+            if (e.niveau == n && passt(e)) e,
+      ];
+
+  /// Alle Lektionen eines Auswendiglernen-Decks (Buch-id), von leicht nach
+  /// schwer.
+  List<KatalogEintrag> byDeck(String deck) =>
+      _geordnet((e) => e.decks.contains(deck));
+
+  /// Alle Teile der Reihe von [e], von leicht nach schwer (ohne Reihe: nur
+  /// [e] selbst).
+  List<KatalogEintrag> teile(KatalogEintrag e) =>
+      e.reihe == null ? [e] : _geordnet((x) => x.reihe == e.reihe);
 
   List<KatalogEintrag> byThema(String id) =>
       eintraege.where((e) => e.thema == id).toList();

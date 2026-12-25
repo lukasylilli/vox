@@ -110,17 +110,18 @@ void main() {
       };
 
   group('Daten', () {
-    test('alle 345 Übungen werden gelesen, keine fällt weg', () {
+    test('alle 468 Übungen werden gelesen, keine fällt weg', () {
       // 336 (alte Quelle) + 6 (Buch-Lektion 1 → personalpronomen) + 3 (Buch-Lektion 2 → konjugation-praesens), L.6.
       // + 4 (adjektive-als-nomen, Vier Fälle Fall 4, 2026-11-15).
       // + 33 (modalverben, Übungen aus Lukas' PDF «Modalverben», 2026-12-15).
-      expect(roh.length, 382);
+      // + 86 (Deck Dativ und Akkusativ Verben, 11 Lektionen, 2026-12-25).
+      expect(roh.length, 468);
       final fehlend = [
         for (var i = 0; i < roh.length; i++)
           if (uebungen[i] == null) roh[i]['id'],
       ];
       expect(fehlend, isEmpty, reason: 'nicht lesbar: $fehlend');
-      expect(gueltig.map((u) => u.schluessel).toSet().length, 382,
+      expect(gueltig.map((u) => u.schluessel).toSet().length, 468,
           reason: 'Lektion + id doppelt');
     });
 
@@ -142,17 +143,17 @@ void main() {
       // (konjugation-praesens) zwei multipleChoice und eine fillBlank; aus
       // adjektive-als-nomen (2026-11-15) drei multipleChoice und eine fillBlank;
       // modalverben (Lukas-PDF, 2026-12-15) 27 fillBlank, 5 multipleChoice,
-      // 1 transform.
+      // 1 transform; Dativ/Akkusativ (2026-12-25) 27 · 20 · 10 · 19 · 10.
       int zahl(UebungsArt a) => gueltig.where((u) => u.art == a).length;
-      expect(zahl(UebungsArt.multipleChoice), 96);
-      expect(zahl(UebungsArt.fillBlank), 113);
-      expect(zahl(UebungsArt.wordOrder), 68);
-      expect(zahl(UebungsArt.transform), 53);
-      expect(zahl(UebungsArt.matching), 52);
+      expect(zahl(UebungsArt.multipleChoice), 123);
+      expect(zahl(UebungsArt.fillBlank), 133);
+      expect(zahl(UebungsArt.wordOrder), 78);
+      expect(zahl(UebungsArt.transform), 72);
+      expect(zahl(UebungsArt.matching), 62);
     });
 
     test('jede Lektion hat genau ihre exerciseSlugs', () {
-      expect(lektionenRoh.length, 86);
+      expect(lektionenRoh.length, 94);
       for (final l in lektionenRoh) {
         final slug = l['slug'] as String;
         final erwartet = (l['exerciseSlugs'] as List).cast<String>();
@@ -257,8 +258,12 @@ void main() {
 
     test('matching: gleiche rechte Werte', () {
       final dat = hole('ex-dat-3');
-      expect(dat.rechteWerte, ['Dativ']);
+      expect(dat.rechteWerte, ['Akkusativ', 'Dativ']);
       expect(dat.pruefeZuordnung({for (final p in dat.paare) p.links: 'Dativ'}),
+          isFalse);
+      expect(
+          dat.pruefeZuordnung(
+              {for (final p in dat.paare) p.links: p.rechts}),
           isTrue);
       final wennals = hole('ex-wennals-3');
       expect(wennals.rechteWerte, ['als', 'wenn']);

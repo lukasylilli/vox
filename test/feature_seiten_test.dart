@@ -23,7 +23,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:vox/core/l10n/app_l10n.dart';
 import 'package:vox/features/dativ_verben/controllers/dativ_verben_controller.dart';
-import 'package:vox/features/dativ_verben/screens/dativ_grammar_screen.dart';
+import 'package:vox/features/grammatik/controllers/grammar_catalog_controller.dart';
+import 'package:vox/features/grammatik/screens/deck_grammatik_screen.dart';
 import 'package:vox/features/fragen/screens/fragen_screen.dart';
 import 'package:vox/features/konnektoren/controllers/konnektoren_controller.dart';
 import 'package:vox/features/konnektoren/screens/konnektoren_grammar_screen.dart';
@@ -72,7 +73,8 @@ void main() {
     await _laden(quelle, 'konnektoren_rich', konnektorenRichProvider);
     await _laden(quelle, 'konnektoren_grammar', konnektorenGrammarProvider);
     await _laden(quelle, 'dativ_verben', dativVerbenProvider);
-    await _laden(quelle, 'dativ_grammar', dativGrammarProvider);
+    final katalog = await quelle.read(grammatikKatalogProvider.future);
+    _fest.add(grammatikKatalogProvider.overrideWith((ref) => katalog));
     await _laden(quelle, 'reflexiv_verben', reflexivVerbenProvider);
     await _laden(quelle, 'reflexiv_grammar', reflexivGrammarProvider);
     await _laden(quelle, 'trennbar_verben', trennbarVerbenProvider);
@@ -100,7 +102,6 @@ void main() {
       'konnektoren_rich',
       'konnektoren_grammar',
       'dativ_verben',
-      'dativ_grammar',
       'reflexiv_verben',
       'reflexiv_grammar',
       'trennbar_verben',
@@ -127,7 +128,8 @@ void main() {
   group('Seiten — bauen sich ohne Ausnahme auf', () {
     final seiten = <String, Widget Function()>{
       'Konnektoren · Grammatik': () => const KonnektorenGrammarScreen(),
-      'Dativ-Verben · Grammatik': () => const DativGrammarScreen(),
+      'Dativ-Verben · Grammatik': () =>
+          const DeckGrammatikScreen(deckId: 'dativ_verben'),
       'NVV · Grammatik': () => const GrammarTopicScreen(topicId: 'nvv'),
       'Reflexive Verben · Grammatik': () => const ReflexivGrammarScreen(),
       'Trennbare Verben · Grammatik': () => const TrennbarGrammarScreen(),
