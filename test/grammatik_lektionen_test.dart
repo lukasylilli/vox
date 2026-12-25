@@ -16,6 +16,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/core/l10n/app_l10n.dart';
+import 'package:vox/core/widgets/vox_button.dart';
 import 'package:vox/features/grammatik/controllers/grammatik_lektion_controller.dart';
 import 'package:vox/features/grammatik/models/grammatik_lektion.dart';
 import 'package:vox/features/grammatik/models/grammatik_uebung.dart';
@@ -152,19 +153,14 @@ void main() {
         expect(find.text(lek.titleDe), findsWidgets, reason: lek.slug);
         expect(find.byType(DataTable), findsNWidgets(lek.tables.length),
             reason: '${lek.slug}: jede Tabelle wird gezeichnet');
-        // Übungsknopf nur am Ende der Lektion (Lukas 2026-12-25)
         final quelle = uebungen[lek.slug]?.length ?? 0;
         expect(quelle, greaterThan(0), reason: '${lek.slug}: keine Übungen');
         // G7c: + je Beispielsatz eine erzeugte Übung
-        final n = uebungenProDurchgang(lek, quelle);
-        expect(n, quelle + lek.examples.length, reason: lek.slug);
-        final label = sprache == 'fa'
-            ? 'تمرین ($n)'
-            : 'Practise ($n)';
-        expect(find.text(label), findsOneWidget, reason: lek.slug);
-        // Daneben die Prüfung dieser Lektion (Lukas 2026-12-25)
-        expect(find.byKey(const ValueKey('lektion_pruefung')), findsOneWidget,
+        expect(uebungenProDurchgang(lek, quelle), quelle + lek.examples.length,
             reason: lek.slug);
+        // Übung und Prüfung stehen auf der Startseite davor (Lukas
+        // 2026-12-25), nie im Text: grammatik_ordner_test.dart.
+        expect(find.byType(VoxButton), findsNothing, reason: lek.slug);
       }
     });
   }

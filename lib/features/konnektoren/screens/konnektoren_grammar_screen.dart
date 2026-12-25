@@ -32,7 +32,6 @@ class KonnektorenGrammarScreen extends ConsumerWidget {
         error  : (e, _) => Center(child: Text('$e')),
         data   : (g) => GrammatikGeruest(
           zusammenfassung: AppL10n.t(context, 'connectors_intro'),
-          uebungsThema: 'konnektoren',
           spezial: [for (final l in spezialLektionenLesen(g)) SpezialLektion(l)],
           kapitel: [
             GrammatikKapitel(

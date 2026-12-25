@@ -11,6 +11,7 @@ import 'package:go_router/go_router.dart';
 import 'package:vox/core/l10n/app_l10n.dart';
 import 'package:vox/core/router/app_router.dart';
 import 'package:vox/features/auswendiglernen/data/auswendig_decks.dart';
+import 'package:vox/features/grammatik/screens/deck_grammatik_screen.dart';
 import 'package:vox/features/grammatik/widgets/grammatik_geruest.dart';
 
 void main() {
@@ -79,7 +80,9 @@ void main() {
             ),
           ));
           for (var i = 0;
-              i < 60 && find.byType(GrammatikGeruest).evaluate().isEmpty;
+              i < 60 &&
+                  find.byType(GrammatikGeruest).evaluate().isEmpty &&
+                  find.byKey(const ValueKey('ordner_a2')).evaluate().isEmpty;
               i++) {
             await Future<void>.delayed(const Duration(milliseconds: 30));
             await tester.pump(const Duration(milliseconds: 50));
@@ -87,6 +90,13 @@ void main() {
           await Future<void>.delayed(const Duration(milliseconds: 100));
         });
         await tester.pumpAndSettle();
+        // Deck mit Lektionen im Katalog (Stufe 2): Ordner je Niveau statt
+        // Kapitel — deck_grammatik_lektionen_test.dart.
+        if (find.byType(DeckGrammatikScreen).evaluate().isNotEmpty) {
+          expect(find.byKey(const ValueKey('ordner_a2')), findsOneWidget);
+          expect(tester.takeException(), isNull);
+          return;
+        }
         expect(find.byType(GrammatikGeruest), findsOneWidget);
 
         Finder mit(String vorne) => find.byWidgetPredicate((w) =>
@@ -97,11 +107,6 @@ void main() {
             find.byKey(const ValueKey('kapitel_spezial')).evaluate().isEmpty,
             const {
               'praepositionen',
-              'dativ_verben',
-              // Ihre «آموزش ویژه» sind jetzt eigene Lektionen (2026-12-25).
-              'reflexiv_verben',
-              'trennbar_verben',
-              'unregelm_verben',
               'verb_praep',
             }.contains(d.id),
             reason: d.id);
@@ -122,10 +127,7 @@ void main() {
           for (final e in mit('abschnitt_').evaluate())
             (e.widget.key! as ValueKey<String>).value,
         ];
-        // Deck mit Lektionen im Katalog (Stufe 2, 2026-12-25): Links statt
-        // Abschnitte — deck_grammatik_lektionen_test.dart.
-        final lektionen = mit('lektion_').evaluate().length;
-        expect(abschnitte.length + lektionen, greaterThan(0));
+        expect(abschnitte, isNotEmpty);
         for (final a in abschnitte) {
           final kachel = find.byKey(ValueKey(a));
           final vorher =

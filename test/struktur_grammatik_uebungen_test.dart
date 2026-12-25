@@ -60,16 +60,17 @@ void main() {
   });
 
   group('Grammatik-Katalog', () {
-    test('Lektionen je Niveau ab 1, ohne Lücke', () {
-      var summe = 0;
-      for (final n in const ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']) {
-        final l = katalog.byNiveau(n);
-        expect([for (final e in l) e.nummer],
-            [for (var i = 1; i <= l.length; i++) i], reason: n);
-        summe += l.length;
+    test('Lektionen je Ordner und Niveau ab 1, ohne Lücke', () {
+      final je = <String, List<int>>{};
+      for (final e in katalog.eintraege) {
+        (je['${e.ordner}|${e.niveau}'] ??= []).add(e.nummer);
       }
-      expect(summe, katalog.eintraege.length,
-          reason: 'jede Lektion steht in genau einem Niveau');
+      for (final MapEntry(:key, :value) in je.entries) {
+        expect(value, [for (var i = 1; i <= value.length; i++) i], reason: key);
+      }
+      expect([for (final n in katalogNiveaus) ...katalog.byNiveau(n)],
+          katalog.eintraege,
+          reason: 'jede Lektion genau einmal, von leicht nach schwer');
     });
 
     test('Themen und Decks gibt es wirklich', () {
@@ -180,12 +181,16 @@ void main() {
       }
     });
 
-    test('Grammatik-Ordner tragen dieselbe Nummer wie der Bereich Grammatik',
-        () {
+    test('Grammatik liegt in denselben Ordnern wie der Bereich Grammatik', () {
       for (final e in katalog.eintraege) {
         final d = o.deck('std:uebungen:${e.niveau}:grammatik:${e.slug}');
         if (d == null) continue; // Lektion ohne eigene Übungen
-        expect(d.name, startsWith('Lektion ${e.nummer} · '), reason: e.slug);
+        expect([for (final x in o.pfad(d.id)) x.name], [
+          e.niveau.toUpperCase(),
+          'Grammatik',
+          katalog.ordnerVon(e)!.de,
+          'Lektion ${e.nummer} · ${e.de}',
+        ], reason: e.slug);
       }
     });
 
@@ -365,6 +370,8 @@ void main() {
         await tester.enterText(find.byType(TextField), '');
         await tester.pumpAndSettle();
         await tester.tap(find.byIcon(Icons.tune_rounded));
+        await tester.pumpAndSettle();
+        await tester.tap(find.text('Niveau'));
         await tester.pumpAndSettle();
         await tester.tap(find.textContaining('B2').first);
         await tester.pumpAndSettle();

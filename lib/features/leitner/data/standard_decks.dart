@@ -101,8 +101,9 @@ const standardPraefixSubdecks = {
 /// Regel Lukas 2026-12-22 und 2026-12-25,
 /// docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md):
 ///   Übungen › A1 … C2                           (genau diese sechs Ordner)
-///     › Grammatik › Lektion n · <Titel>         (Nummer wie im Bereich
-///                                                Grammatik)
+///     › Grammatik › <Ordner> › Lektion n · <Titel>
+///                                               (Ordner und Nummer wie im
+///                                                Bereich Grammatik)
 ///     › Auswendiglernen › <Deck> A2 › Lektion n (Wort-Übungen des Decks)
 ///                       › <Deck> A2 › Quiz · Lektion n (feste Übungen)
 ///     › Wörter › Lektion n                      (Karten ohne Deck)
@@ -146,6 +147,11 @@ String uebungenDeckOrdnerName(String deck, String name, String niveau,
   if (p != null) return p.niveau == niveau ? p.name : name;
   return mehrere ? '$name ${niveau.toUpperCase()}' : name;
 }
+
+/// id eines Grammatik-Ordners («Reflexive Verben») unter `…:a2:grammatik`.
+/// Die Lektionen darin behalten ihre alte id (`…:a2:grammatik:<slug>`).
+String uebungenGrammatikOrdnerId(String eltern, String ordner) =>
+    '$eltern:ordner-$ordner';
 
 /// «Lektion 3 · Nebensätze» — Ordner einer Grammatik-Lektion.
 String uebungenGrammatikOrdnerName(int nummer, String titel) =>
@@ -461,7 +467,9 @@ void _uebungenOrdner({
   final fest = <String, Map<String, Map<String, (String, List<String>)>>>{};
   final einheiten = <String, Map<String, int>>{};
   final gesehen = <String>{};
-  // Grammatik in der Reihenfolge der Lektionsnummern.
+  // Grammatik-Lektion (slug) → ihr Ordner; '' = keiner.
+  final ordnerVon = <String, ({String id, String name})>{};
+  // Grammatik in der Reihenfolge des Katalogs.
   for (final f in festeGeordnet(feste)) {
     if (!festeGruppen.containsKey(f.gruppe) ||
         !_niveaus.contains(f.niveau) ||
@@ -472,6 +480,7 @@ void _uebungenOrdner({
     final String name;
     if (f.gruppe == festeGruppeGrammatik) {
       unter = f.unter;
+      ordnerVon[unter] = (id: f.ordner, name: f.ordnerName);
       name = uebungenGrammatikOrdnerName(
           f.nummer, f.unterName.isEmpty ? f.unter : f.unterName);
     } else {
@@ -515,6 +524,8 @@ void _uebungenOrdner({
   StandardDeck ordner(String id, String name, String eltern, int ordnung) =>
       StandardDeck(id, name, eltern: eltern, ordnung: ordnung, virtuell: true);
 
+  final grammatikOrdner = <String>{};
+
   /// Inhalt eines Ordners: Lektionen der Wort-Übungen, dahinter die festen.
   void inhalt(String id, String n, String thema) {
     if (wort[n]?[thema] case final l?) lektionen(id, l);
@@ -523,8 +534,18 @@ void _uebungenOrdner({
         in (fest[n]?[thema] ?? const <String, (String, List<String>)>{})
             .entries) {
       final fid = '$id:${e.key}';
+      var eltern = id;
+      if (thema == festeGruppeGrammatik) {
+        final o = ordnerVon[e.key]!;
+        if (o.id.isNotEmpty) {
+          eltern = uebungenGrammatikOrdnerId(id, o.id);
+          if (grammatikOrdner.add(eltern)) {
+            decks.add(ordner(eltern, o.name, id, 1000 + q++));
+          }
+        }
+      }
       // Hinter Teilen und Lektionen des Decks.
-      decks.add(ordner(fid, e.value.$1, id, 1000 + q++));
+      decks.add(ordner(fid, e.value.$1, eltern, 1000 + q++));
       woerter[fid] = e.value.$2;
     }
   }

@@ -79,6 +79,9 @@ List<({GrammatikUebung uebung, FesteUebungEingabe eingabe})> deckUebungen(
             niveau: niveau,
             einheit: '${e.id}',
             nummer: 0,
+            platz: 0,
+            ordner: '',
+            ordnerName: '',
             decks: const [],
           ),
         ));

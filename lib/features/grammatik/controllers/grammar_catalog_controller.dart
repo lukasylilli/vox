@@ -1,6 +1,6 @@
 // FILE: lib/features/grammatik/controllers/grammar_catalog_controller.dart
 // DEPS: grammar_catalog.dart, shared_preferences
-// PURPOSE: Katalog laden (Asset) + Sortier-Ansicht des Nutzers persistieren.
+// PURPOSE: Katalog laden (Asset) + gewählte Ansicht der Ordner speichern.
 import 'dart:convert';
 
 import 'package:flutter/services.dart' show rootBundle;
@@ -9,6 +9,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/grammar_catalog.dart';
 import '../models/grammatik_filter.dart';
+import '../models/grammatik_ordner.dart';
 
 // ── Katalog ───────────────────────────────────────────────────────────────────
 
@@ -17,39 +18,35 @@ final grammatikKatalogProvider = FutureProvider<GrammatikKatalog>((ref) async {
   return GrammatikKatalog.fromJson(jsonDecode(raw) as Map<String, dynamic>);
 });
 
-// ── Sortier-Ansicht (Niveau / Thema / Lektionen / Satzglieder / A–Z) ─────────
+// ── Ansicht: wie die Ordner liegen (Filterseite, Lukas 2026-12-25) ───────────
 
-// alphabetisch = Glossar A–Z (G8, 2026-11-16). Neue Werte nur ANHÄNGEN —
-// der Name steht in den Einstellungen des Nutzers (`grammatik_sort_mode`).
-enum GrammatikSortMode { niveau, thema, lektionen, satzglieder, alphabetisch }
+const _ansichtKey = 'grammatik_sort_mode';
 
-const _sortModeKey = 'grammatik_sort_mode';
-
-class GrammatikSortModeNotifier extends StateNotifier<GrammatikSortMode> {
-  GrammatikSortModeNotifier() : super(GrammatikSortMode.niveau) {
+class GrammatikAnsichtNotifier extends StateNotifier<GrammatikAnsicht> {
+  GrammatikAnsichtNotifier() : super(GrammatikAnsicht.standard) {
     _load();
   }
 
   Future<void> _load() async {
     final prefs = await SharedPreferences.getInstance();
-    final saved = prefs.getString(_sortModeKey);
-    if (saved == null) return;
-    state = GrammatikSortMode.values.firstWhere(
+    final saved = prefs.getString(_ansichtKey);
+    if (saved == null || !mounted) return;
+    state = GrammatikAnsicht.values.firstWhere(
       (m) => m.name == saved,
-      orElse: () => GrammatikSortMode.niveau,
+      orElse: () => GrammatikAnsicht.standard,
     );
   }
 
-  Future<void> set(GrammatikSortMode mode) async {
-    state = mode;
+  Future<void> set(GrammatikAnsicht ansicht) async {
+    state = ansicht;
     final prefs = await SharedPreferences.getInstance();
-    await prefs.setString(_sortModeKey, mode.name);
+    await prefs.setString(_ansichtKey, ansicht.name);
   }
 }
 
-final grammatikSortModeProvider =
-    StateNotifierProvider<GrammatikSortModeNotifier, GrammatikSortMode>(
-        (_) => GrammatikSortModeNotifier());
+final grammatikAnsichtProvider =
+    StateNotifierProvider<GrammatikAnsichtNotifier, GrammatikAnsicht>(
+        (_) => GrammatikAnsichtNotifier());
 
 // ── Filter (Niveau · Thema · Lektion · Deck · Prüfung, Lukas 2026-12-25) ─────
 
@@ -63,7 +60,7 @@ class GrammatikFilterNotifier extends StateNotifier<GrammatikFilter> {
 }
 
 /// Gilt, solange der Bereich offen ist (autoDispose): neu geöffnet beginnt
-/// er bei den Niveaus.
+/// er bei den Ordnern.
 final grammatikFilterProvider = StateNotifierProvider.autoDispose<
     GrammatikFilterNotifier,
     GrammatikFilter>((_) => GrammatikFilterNotifier());

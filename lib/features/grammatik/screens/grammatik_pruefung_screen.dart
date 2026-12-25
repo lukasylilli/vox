@@ -3,8 +3,8 @@
 //          Prüfungen › Prüfung › Grammatikprüfung.
 //          · [GrammatikPruefungenScreen]: Ordner je Niveau, darin die Lektionen;
 //          · [GrammatikPruefungScreen]: die Prüfung EINER Lektion — dieselbe
-//            Seite (eine Adresse) aus dieser Liste und vom Knopf am Ende der
-//            Lektion im Bereich Grammatik.
+//            Seite (eine Adresse) aus dieser Liste und vom Knopf auf der
+//            Startseite der Lektion im Bereich Grammatik.
 //          Regeln wie jede VOX-Prüfung (PruefungsAblauf): Zeit je Frage, keine
 //          Lösung, Punkte nur am Ende (Selbstlernen), Leitner unberührt.
 import 'dart:math';
@@ -25,9 +25,11 @@ import '../../leitner/data/lektion_pruefung.dart' show lektionSekundenJeFrage;
 import '../../pruefungen/controllers/pruefungs_ergebnisse_controller.dart';
 import '../../pruefungen/widgets/pruefungs_ablauf.dart';
 import '../../pruefungen/widgets/pruefungs_ordner.dart';
+import '../controllers/grammar_catalog_controller.dart';
 import '../controllers/grammatik_pruefung_controller.dart';
 import '../models/grammatik_uebung.dart';
 import '../widgets/uebung_karte.dart';
+import 'grammatik_niveautest_screen.dart' show NiveauTestKarte;
 
 class GrammatikPruefungenScreen extends ConsumerWidget {
   const GrammatikPruefungenScreen({super.key});
@@ -36,6 +38,7 @@ class GrammatikPruefungenScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final beste = besteGrammatikErgebnisse(
         ref.watch(pruefungsErgebnisseProvider).valueOrNull ?? const []);
+    final katalog = ref.watch(grammatikKatalogProvider).valueOrNull;
     return Scaffold(
       appBar: AppBar(title: Text(AppL10n.t(context, 'gp_titel'))),
       body: ref.watch(grammatikPruefungenProvider).when(
@@ -58,7 +61,28 @@ class GrammatikPruefungenScreen extends ConsumerWidget {
                           .length,
                       offen: i == 0,
                       children: [
-                        for (final p in value)
+                        NiveauTestKarte(level: key),
+                        for (final (j, p) in value.indexed) ...[
+                          // Ordner wie im Bereich Grammatik; die Nummer
+                          // beginnt in jedem bei 1.
+                          if (j == 0 ||
+                              value[j - 1].lektion.ordner != p.lektion.ordner)
+                            Padding(
+                              padding: const EdgeInsets.fromLTRB(AppSizes.md,
+                                  AppSizes.sm, AppSizes.md, 0),
+                              child: DeutschText(
+                                katalog?.ordnerVon(p.lektion)?.de ?? '',
+                                ganzeZeile: false,
+                                style: Theme.of(context)
+                                    .textTheme
+                                    .titleSmall
+                                    ?.copyWith(
+                                        fontWeight: FontWeight.w800,
+                                        color: Theme.of(context)
+                                            .colorScheme
+                                            .primary),
+                              ),
+                            ),
                           PruefungsZeile(
                             key: ValueKey('gp_${p.lektion.slug}'),
                             nummer: p.lektion.nummer,
@@ -71,6 +95,7 @@ class GrammatikPruefungenScreen extends ConsumerWidget {
                             onTap: () => context.push(
                                 AppRoutes.grammatikPruefung(p.lektion.slug)),
                           ),
+                        ],
                       ],
                     ),
                 ],
@@ -106,6 +131,8 @@ class GrammatikPruefungScreen extends ConsumerWidget {
         ref.watch(pruefungsErgebnisseProvider).valueOrNull ?? const [])[slug];
     final theme = Theme.of(context);
     final l = p.lektion;
+    final ort = ref.watch(grammatikKatalogProvider).valueOrNull?.ortVon(l) ??
+        'Lektion ${l.nummer}';
     return Scaffold(
       appBar: AppBar(title: Text(titel)),
       body: ListView(
@@ -128,14 +155,14 @@ class GrammatikPruefungScreen extends ConsumerWidget {
             children: [
               for (final t in [
                 l.niveau.toUpperCase(),
-                'Lektion ${l.nummer}',
+                ort,
                 AppL10n.tf(context, 'gp_fragen_n',
                     {'n': Formatters.digits(p.fragen.length)}),
                 if (beste != null)
                   AppL10n.tf(context, 'gp_beste',
                       {'p': Formatters.percent(beste)}),
               ])
-                Chip(label: Text(t), visualDensity: VisualDensity.compact),
+                Chip(label: Text('\u2068$t\u2069'), visualDensity: VisualDensity.compact),
             ],
           ),
           const SizedBox(height: AppSizes.md),
@@ -147,20 +174,20 @@ class GrammatikPruefungScreen extends ConsumerWidget {
             label: AppL10n.t(context, 'lektion_start'),
             expand: true,
             size: VoxButtonSize.large,
-            onPressed: () => _starten(context, ref, p),
+            onPressed: () => _starten(context, ref, p, ort),
           ),
         ],
       ),
     );
   }
 
-  void _starten(BuildContext context, WidgetRef ref, GrammatikPruefung p) {
+  void _starten(
+      BuildContext context, WidgetRef ref, GrammatikPruefung p, String ort) {
     final fragen = [...p.fragen]..shuffle(zufall ?? Random());
     final speicher = ref.read(pruefungsErgebnisseProvider.notifier);
     Navigator.of(context).push(MaterialPageRoute<void>(
       builder: (_) => PruefungsAblauf(
-        titel: '${p.lektion.niveau.toUpperCase()} · '
-            'Lektion ${p.lektion.nummer}',
+        titel: '${p.lektion.niveau.toUpperCase()} · $ort',
         anzahl: fragen.length,
         sekundenJeFrage: lektionSekundenJeFrage,
         frage: (_, i, antwort) => UebungKarte(

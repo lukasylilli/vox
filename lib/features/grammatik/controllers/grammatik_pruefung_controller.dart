@@ -18,7 +18,8 @@ typedef GrammatikPruefung = ({
   List<GrammatikUebung> fragen,
 });
 
-/// slug → Prüfung, in der Reihenfolge des Katalogs (Niveau, Nummer).
+/// slug → Prüfung, in der Reihenfolge des Katalogs (Niveau, Ordner,
+/// Nummer).
 /// Lektionen ohne Übung haben keine Prüfung.
 final grammatikPruefungenProvider =
     FutureProvider<Map<String, GrammatikPruefung>>((ref) async {
@@ -28,15 +29,9 @@ final grammatikPruefungenProvider =
   for (final u in alle.values) {
     (je[u.lektionSlug] ??= []).add(u);
   }
-  final lektionen = [
-    for (final e in katalog.eintraege)
-      if (je.containsKey(e.slug)) e,
-  ]..sort((a, b) {
-      final n = a.niveau.compareTo(b.niveau);
-      return n != 0 ? n : a.nummer.compareTo(b.nummer);
-    });
   return {
-    for (final e in lektionen) e.slug: (lektion: e, fragen: je[e.slug]!),
+    for (final e in katalog.eintraege)
+      if (je[e.slug] case final fragen?) e.slug: (lektion: e, fragen: fragen),
   };
 });
 

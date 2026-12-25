@@ -589,7 +589,7 @@ class AdjektivNomenVerweis extends StatelessWidget {
         key: const ValueKey('adjektiv_nomen_verweis'),
         borderRadius: BorderRadius.circular(14),
         onTap: () =>
-            context.push(AppRoutes.grammatikLektion(adjektivNomenLektion)),
+            context.push(AppRoutes.grammatikStart(adjektivNomenLektion)),
         child: Padding(
           padding: const EdgeInsets.all(12),
           child: Row(

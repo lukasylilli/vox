@@ -1,6 +1,8 @@
 // FILE: lib/features/grammatik/screens/grammatik_filter_screen.dart
 // PHASE: Struktur Grammatik/Übungen, Stufe 1 (Lukas 2026-12-25)
 // PURPOSE: Filterseite des Bereichs Grammatik (core/widgets/filter_seite.dart):
+//          oben, wie die Ordner liegen ([GrammatikAnsicht]; Lukas
+//          2026-12-25: alles auf EINER Seite hinter dem Filterknopf), dann
 //          Niveau · Thema · Lektion · Deck · Prüfung, jeder Knopf mit Zahl.
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -13,6 +15,7 @@ import '../../auswendiglernen/data/auswendig_decks.dart';
 import '../controllers/grammar_catalog_controller.dart';
 import '../models/grammar_catalog.dart';
 import '../models/grammatik_filter.dart';
+import '../models/grammatik_ordner.dart';
 
 /// Beschriftung eines Filterwerts (Knopf und Chip). [chip]: mit «Deck», wo
 /// ein Deck wie ein Thema heißt (Konnektoren).
@@ -41,6 +44,14 @@ class GrammatikFilterScreen extends ConsumerWidget {
   /// Suche der Startseite (klein) — damit die Zahlen zur Liste passen.
   final String suche;
 
+  static const _ansichten = {
+    GrammatikAnsicht.thema: 'Thema › Niveau',
+    GrammatikAnsicht.niveau: 'Niveau › Thema',
+    GrammatikAnsicht.lektionen: 'Lektionen',
+    GrammatikAnsicht.satzglieder: 'Satzglieder',
+    GrammatikAnsicht.alphabetisch: 'A–Z',
+  };
+
   static String _titel(GrammatikBereich b) => switch (b) {
         GrammatikBereich.niveau => 'Niveau',
         GrammatikBereich.thema => 'uebungen_filter_thema',
@@ -54,6 +65,7 @@ class GrammatikFilterScreen extends ConsumerWidget {
     final k = ref.watch(grammatikKatalogProvider).valueOrNull;
     final filter = ref.watch(grammatikFilterProvider);
     final notifier = ref.read(grammatikFilterProvider.notifier);
+    final ansicht = ref.watch(grammatikAnsichtProvider);
 
     List<String> werte(GrammatikKatalog k, GrammatikBereich b) => switch (b) {
           GrammatikBereich.niveau => const ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
@@ -79,12 +91,23 @@ class GrammatikFilterScreen extends ConsumerWidget {
                   grammatikFiltern(k, filter, suche: suche).length),
             }),
       drawer: [
+        FilterDrawer(
+          id: 'ansicht',
+          label: 'grammatik_ansicht',
+          selected: {ansicht.name}, // immer genau eine, darum immer offen
+          onToggle: (w) => ref
+              .read(grammatikAnsichtProvider.notifier)
+              .set(GrammatikAnsicht.values.byName(w)),
+          options: [
+            for (final MapEntry(key: a, value: name) in _ansichten.entries)
+              FilterOption(value: a.name, label: name, uebersetzen: false),
+          ],
+        ),
         if (k != null)
           for (final b in GrammatikBereich.values)
             FilterDrawer(
               id: b.name,
               label: _titel(b),
-              offen: b == GrammatikBereich.niveau,
               selected: filter.werte(b),
               onToggle: (w) => notifier.umschalten(b, w),
               options: [

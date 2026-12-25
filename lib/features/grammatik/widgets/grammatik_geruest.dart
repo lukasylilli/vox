@@ -1,7 +1,8 @@
 // FILE: lib/features/grammatik/widgets/grammatik_geruest.dart
 // PURPOSE: DAS gemeinsame Gerüst jeder Grammatik-Themenseite (von Lukas
-//          bestätigter Entwurf 2026-12-24): kurze Zusammenfassung, Übungen,
-//          dann KAPITEL (Ordner) mit ihren Abschnitten. Zuerst «آموزش ویژه»,
+//          bestätigter Entwurf 2026-12-24): kurze Zusammenfassung,
+//          dann KAPITEL (Ordner) mit ihren Abschnitten. Übungen stehen nie
+//          hier, sondern auf der Startseite davor (Lukas 2026-12-25). Zuerst «آموزش ویژه»,
 //          offen ist beim Start das erste Kapitel danach; Abschnitte sind zu.
 //          Seiten mit eigenen Tabellen/Karten geben nur ihren Inhalt herein —
 //          Aussehen und Bedienung kommen immer von hier.
@@ -10,44 +11,26 @@
 //          fehlt es, ordnet [kapitelAusJson] nach Niveau.
 //          Wächter: test/grammatik_kapitel_test.dart.
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
 
-import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/vox_badge.dart';
-import '../../pruefungen/widgets/uebungen_link.dart';
 
-/// Ein Abschnitt: Titel, darunter (aufgeklappt) der Inhalt. Mit [ziel] ist
-/// er eine eigene Lektion: antippen öffnet ihre Seite, nichts klappt auf.
+/// Ein Abschnitt: Titel, darunter (aufgeklappt) der Inhalt.
 class GrammatikAbschnitt {
   const GrammatikAbschnitt({
     required this.id,
     required this.titel,
-    required Widget this.inhalt,
+    required this.inhalt,
     this.niveau = '',
     this.icon,
-  })  : ziel = null,
-        untertitel = '';
-
-  const GrammatikAbschnitt.lektion({
-    required this.id,
-    required this.titel,
-    required this.untertitel,
-    required String this.ziel,
-  })  : inhalt = null,
-        niveau = '',
-        icon = null;
+  });
 
   final String id;
   final String titel;
-  final Widget? inhalt;
-
-  /// Nur Lektionen: Adresse und zweite Zeile.
-  final String? ziel;
-  final String untertitel;
+  final Widget inhalt;
 
   /// A1 … C2; leer ⇒ statt des Niveaus das [icon].
   final String niveau;
@@ -176,9 +159,6 @@ class GrammatikGeruest extends StatelessWidget {
     required this.kapitel,
     this.zusammenfassung = '',
     this.spezial = const [],
-    this.uebungsThema,
-    this.uebungsTitel = '',
-    this.weitereUebungen = const [],
   });
 
   final List<GrammatikKapitel> kapitel;
@@ -188,16 +168,9 @@ class GrammatikGeruest extends StatelessWidget {
   /// geben ihre Karte herein.
   final List<Widget> spezial;
 
-  /// Thema in Prüfungen::Übungen; vom Deck aus nicht gezeigt (dort steht der
-  /// Knopf schon eine Seite davor, Lukas 2026-12-24).
-  final String? uebungsThema;
-  final String uebungsTitel;
-  final List<Widget> weitereUebungen;
-
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final vomDeck = grammatikVonDeck(context);
     final voll = [for (final k in kapitel) if (k.abschnitte.isNotEmpty) k];
     return ListView(
       padding: const EdgeInsets.fromLTRB(
@@ -230,22 +203,6 @@ class GrammatikGeruest extends StatelessWidget {
             offen: i == 0,
             kinder: [for (final a in k.abschnitte) _AbschnittKachel(a)],
           ),
-        // Übungen am Ende der Seite (Lukas 2026-12-25).
-        if (!vomDeck) ...[
-          if (uebungsThema case final thema?)
-            Card(
-              key: ValueKey('thema_deck_uebungen_$thema'),
-              margin: const EdgeInsets.only(bottom: AppSizes.sm),
-              child: ListTile(
-                leading: const Icon(Icons.fitness_center_rounded),
-                title: Text(AppL10n.t(context, 'thema_uebungen')),
-                subtitle: uebungsTitel.isEmpty ? null : Text(uebungsTitel),
-                trailing: const Icon(Icons.chevron_right_rounded),
-                onTap: () => context.push(AppRoutes.uebungenThema(thema)),
-              ),
-            ),
-          ...weitereUebungen,
-        ],
       ],
     );
   }
@@ -301,24 +258,6 @@ class _AbschnittKachel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    if (a.ziel case final ziel?) {
-      return Card(
-        margin: const EdgeInsets.only(bottom: AppSizes.sm),
-        elevation: 0,
-        color: theme.colorScheme.surfaceContainerLow,
-        clipBehavior: Clip.antiAlias,
-        child: ListTile(
-          key: ValueKey('lektion_${a.id}'),
-          title: DeutschText(a.titel,
-              ganzeZeile: false,
-              style: theme.textTheme.titleSmall
-                  ?.copyWith(fontWeight: FontWeight.w700)),
-          subtitle: Text(deutschImText(a.untertitel)),
-          trailing: const Icon(Icons.chevron_right_rounded),
-          onTap: () => context.push(ziel),
-        ),
-      );
-    }
     return Card(
       margin: const EdgeInsets.only(bottom: AppSizes.sm),
       elevation: 0,
@@ -340,7 +279,7 @@ class _AbschnittKachel extends StatelessWidget {
         title: Text(a.titel,
             style: theme.textTheme.titleSmall
                 ?.copyWith(fontWeight: FontWeight.w700)),
-        children: [a.inhalt!],
+        children: [a.inhalt],
       ),
     );
   }

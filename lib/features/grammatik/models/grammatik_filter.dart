@@ -49,15 +49,12 @@ bool _suchePasst(KatalogEintrag e, String suche) =>
     suche.isEmpty ||
     [e.de, e.fa, e.en].any((t) => t.toLowerCase().contains(suche));
 
-const _niveaus = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
-
-/// Treffer, geordnet nach Niveau und Lektion.
+/// Treffer, in der Reihenfolge des Katalogs (Niveau, Ordner, Lektion).
 List<KatalogEintrag> grammatikFiltern(GrammatikKatalog k, GrammatikFilter f,
         {String suche = ''}) =>
     [
-      for (final n in _niveaus)
-        for (final e in k.byNiveau(n))
-          if (f.passt(e) && _suchePasst(e, suche)) e,
+      for (final e in k.eintraege)
+        if (f.passt(e) && _suchePasst(e, suche)) e,
     ];
 
 /// Zahl je Knopf eines Bereichs, mit den übrigen Filtern und der Suche.

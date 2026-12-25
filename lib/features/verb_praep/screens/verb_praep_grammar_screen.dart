@@ -28,7 +28,6 @@ class VerbPraepGrammarScreen extends ConsumerWidget {
         error  : (e, _) => Center(child: Text('$e')),
         data   : (data) => GrammatikGeruest(
           zusammenfassung: AppL10n.loc(context, data, 'summary'),
-          uebungsThema: 'verben_mit_praepositionen',
           kapitel: kapitelMitInhalt(context, data,
               inhalt: (s) =>
                   _buildSection(context, s['section_id'] as String, s)),

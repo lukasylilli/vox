@@ -109,10 +109,6 @@ void main() {
         overrides: [
           grammarTopicProvider(asset).overrideWith((ref) async =>
               [for (final s in abschnitte) GrammarTopicSection.fromJson(s)]),
-          grammarTopicUebungProvider(asset)
-              .overrideWith((ref) async => const []),
-          grammarTopicDeckUebungProvider(asset).overrideWith(
-              (ref) async => roh['uebungen_thema'] as Map<String, dynamic>),
           grammarTopicAufbauProvider(asset).overrideWith((ref) async => roh),
           grammarTopicSpezialProvider(asset)
               .overrideWith((ref) async => spezialLektionenLesen(roh)),

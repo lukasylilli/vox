@@ -79,14 +79,12 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
   // ── Grammatik: der Katalog (Lektionen + Themen), nur was es schon gibt ──
   final katalog = await ref.watch(grammatikKatalogProvider.future);
   for (final e in katalog.eintraege) {
-    final route = e.route;
-    if (route == null) continue;
     eintraege.add(SuchEintrag(
       bereich: SuchBereich.grammatik,
       titel: e.de,
       fa: e.fa,
       en: e.en,
-      route: route,
+      route: AppRoutes.grammatikStart(e.slug),
       niveau: e.niveau.toUpperCase(),
     ));
   }

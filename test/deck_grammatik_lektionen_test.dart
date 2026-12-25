@@ -7,7 +7,6 @@
 //   · jede Lektion hat genau EIN Niveau (Katalog = Inhalt), mehrere
 //     Erklärungen, eine Tabelle, mindestens 8 geschriebene Übungen;
 //   · nichts aus der alten Deck-Grammatik ist verloren;
-//   · Reihen («Teil 2 von 3») steigen im Niveau;
 //   · eine umgezogene Übung behält ihren Schlüssel (Leitner-Fortschritt);
 //   · Seite des Decks: dieselben Lektionen, von dort nirgends Übungen.
 import 'dart:convert';
@@ -293,22 +292,6 @@ void main() {
     expect(deutschImText('Only English.'), 'Only English.');
   });
 
-  test('Reihen: Teile steigen im Niveau', () {
-    const ordnung = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
-    final reihen = {for (final e in katalog.eintraege) ?e.reihe};
-    expect(reihen, isNotEmpty);
-    for (final r in reihen) {
-      final teile =
-          katalog.teile(katalog.eintraege.firstWhere((e) => e.reihe == r));
-      expect(teile.length, greaterThan(1), reason: r);
-      for (var i = 1; i < teile.length; i++) {
-        expect(ordnung.indexOf(teile[i].niveau),
-            greaterThan(ordnung.indexOf(teile[i - 1].niveau)),
-            reason: r);
-      }
-    }
-  });
-
   test('umgezogene Übung behält ihren Schlüssel; Beispiel-Übungen gleich', () {
     final u = uebungen['akkusativ-dativ-im-passiv']!
         .firstWhere((u) => u.id == 'ex-akk-4');
@@ -384,7 +367,7 @@ void main() {
   });
 
   for (final sprache in const ['fa', 'en']) {
-    testWidgets('Deck ⇒ Lektion ⇒ nächster Teil, nirgends Übungen ($sprache)',
+    testWidgets('Deck ⇒ Niveau-Ordner ⇒ Lektion, nirgends Übungen ($sprache)',
         (tester) async {
       tester.view.physicalSize = const Size(390, 9000);
       tester.view.devicePixelRatio = 1;
@@ -419,33 +402,41 @@ void main() {
         ),
       ));
       await tester.pumpAndSettle();
-      final uebungsKnopf = find.byIcon(Icons.edit_note_rounded);
-      for (final n in const ['A2', 'B1', 'B2', 'C1']) {
-        await tester.tap(find.byKey(ValueKey('kapitel_niveau_$n')));
-        await tester.pumpAndSettle();
+      void keineUebungen() {
+        for (final x in const ['uebung', 'pruefung']) {
+          expect(find.byKey(ValueKey('lektion_start_$x')), findsNothing);
+        }
+        expect(find.byIcon(Icons.fitness_center_rounded), findsNothing);
       }
-      final hier = katalog.byDeck('dativ_akkusativ_verben');
-      for (final e in hier) {
-        expect(find.byKey(ValueKey('lektion_${e.slug}')), findsOneWidget);
-      }
-      expect(find.byIcon(Icons.fitness_center_rounded), findsNothing);
 
-      await tester
-          .tap(find.byKey(const ValueKey('lektion_dativ-erste-verben')));
+      final hier = katalog.byDeck('dativ_akkusativ_verben');
+      for (final n in const ['a1', 'a2', 'b1', 'b2', 'c1']) {
+        keineUebungen();
+        await tester.tap(find.byKey(ValueKey('ordner_$n')));
+        await tester.pumpAndSettle();
+        // Nur die Lektionen dieses Niveaus — jede für sich erreichbar.
+        for (final e in hier) {
+          expect(find.byKey(ValueKey('lektion_${e.slug}')),
+              e.niveau == n ? findsOneWidget : findsNothing,
+              reason: '$n ${e.slug}');
+        }
+        if (n != 'c1') {
+          router.pop();
+          await tester.pumpAndSettle();
+        }
+      }
+      router.pop();
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const ValueKey('ordner_a2')));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const ValueKey('lektion_dativergaenzung')));
       await tester.pumpAndSettle();
       expect(find.byType(GrammatikLektionScreen), findsOneWidget);
-      expect(uebungsKnopf, findsNothing);
-      await tester.tap(find.byKey(const ValueKey('teil_dativergaenzung')));
-      await tester.pumpAndSettle();
       expect(find.text('Die Dativergänzung'), findsWidgets);
-      expect(uebungsKnopf, findsNothing);
-      expect(find.byKey(const ValueKey('teil_dativverben-mit-praefix')),
-          findsOneWidget);
-
-      // Aus dem Bereich Grammatik: Übungen am Ende der Lektion.
-      router.go(AppRoutes.grammatikLektion('dativergaenzung'));
-      await tester.pumpAndSettle();
-      expect(uebungsKnopf, findsOneWidget);
+      keineUebungen();
+      // Kein Weg zur nächsten Lektion über einen Knopf (Lukas 2026-12-25).
+      expect(find.textContaining('قسمت'), findsNothing);
+      expect(find.textContaining('Next part'), findsNothing);
       expect(tester.takeException(), isNull);
     });
   }

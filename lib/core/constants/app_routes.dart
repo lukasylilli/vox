@@ -48,11 +48,17 @@ class AppRoutes {
   static const grammatikLesson   = '/grammatik/lesson/:lessonId';
   static const grammatikFilter   = '/grammatik/filter';
 
-  /// Katalog-Ansicht (G1): view = niveau|thema|satzglied
-  static String grammatikKatalog(String view, String key) =>
-      '/grammatik/katalog/$view/$key';
+  /// Ein Ordner des Bereichs Grammatik (Lukas 2026-12-25), z. B. `thema`,
+  /// [verben, reflexive_verben, a2]. ansicht = GrammatikAnsicht.name.
+  static String grammatikOrdner(String ansicht, List<String> pfad) =>
+      '/grammatik/ordner/$ansicht?pfad=${pfad.join('/')}';
 
-  /// Lektion-Content-Screen (G2)
+  /// Startseite einer Lektion: Grammatik · Übungen · Prüfung (Lukas
+  /// 2026-12-25). Hierhin führt jeder Link auf eine Grammatik, außer aus
+  /// einem Deck ([grammatikAusDeck]).
+  static String grammatikStart(String slug) => '/grammatik/start/$slug';
+
+  /// Nur der Text einer Lektion (G2)
   static String grammatikLektion(String slug) => '/grammatik/lektion/$slug';
   /// G7b: kombinierter Niveau-Test (level = a1…c2).
   static String grammatikNiveauTest(String level) =>
@@ -122,11 +128,11 @@ class AppRoutes {
   /// NVV in Prüfungen::Übungen (früher eigenes Quiz, Lukas 2026-12-17).
   static String get uebungenNvv => uebungenThema('nomen_verb_verbindungen');
   /// Grammatik-Seite, geöffnet von der Startseite eines Auswendiglernen-Decks:
-  /// dieselbe Seite, aber ohne Übungs-Knopf oben (Lukas 2026-12-24) — die
-  /// Deck-Startseite hat ihn schon. Aus dem Grammatik-Bereich bleibt er.
-  /// Links von dort zu weiteren Lektionen behalten das (`vomDeck`).
-  static String grammatikAusDeck(String route, {bool vomDeck = true}) =>
-      vomDeck ? '$route?von=deck' : route;
+  /// Links von dort zu weiteren Lektionen führen direkt zum Text, nicht zur
+  /// Startseite der Lektion — Übung und Prüfung hat die Deck-Startseite schon
+  /// (Lukas 2026-12-24/25). [niveau] = Ordner der Deck-Grammatik.
+  static String grammatikAusDeck(String route, {String? niveau}) =>
+      '$route?von=deck${niveau == null ? '' : '&niveau=$niveau'}';
 
   static String uebungenThema(String thema) =>
       '$uebungen?thema=${Uri.encodeQueryComponent(thema)}';

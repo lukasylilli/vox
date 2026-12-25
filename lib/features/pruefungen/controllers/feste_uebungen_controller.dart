@@ -31,17 +31,16 @@ final festeUebungenProvider =
 
   // Grammatik: Niveau, Nummer und Decks der Lektion aus dem Katalog —
   // dieselbe Einordnung wie im Bereich Grammatik.
-  final katalog = {
-    for (final e in (await ref.watch(grammatikKatalogProvider.future)).eintraege)
-      e.slug: e,
+  final katalog = await ref.watch(grammatikKatalogProvider.future);
+  final orte = {
+    for (final (i, e) in katalog.eintraege.indexed) e.slug: (platz: i, e: e),
   };
   final lektionen = await ref.watch(grammatikLektionenProvider.future);
   final grammatik = await ref.watch(grammatikAlleUebungenProvider.future);
   for (final u in grammatik.values) {
     final lek = lektionen[u.lektionSlug];
-    final ort = katalog[u.lektionSlug];
-    final niveau = festesNiveau(ort?.niveau ?? '');
-    if (lek == null || ort == null || niveau.isEmpty) continue;
+    final ort = orte[u.lektionSlug];
+    if (lek == null || ort == null) continue;
     dazu((
       uebung: u,
       eingabe: (
@@ -50,10 +49,13 @@ final festeUebungenProvider =
         unter: u.lektionSlug,
         unterName: lek.titleDe,
         art: u.art.name,
-        niveau: niveau,
+        niveau: ort.e.niveau,
         einheit: u.lektionSlug,
-        nummer: ort.nummer,
-        decks: ort.decks,
+        nummer: ort.e.nummer,
+        platz: ort.platz,
+        ordner: ort.e.ordner,
+        ordnerName: katalog.ordnerVon(ort.e)?.de ?? '',
+        decks: ort.e.decks,
       ),
     ));
   }

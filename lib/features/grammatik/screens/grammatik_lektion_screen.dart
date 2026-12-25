@@ -2,7 +2,9 @@
 // DEPS: grammatik_lektion_controller.dart, app_l10n.dart
 // PURPOSE: Rendert eine Grammatik-Lektion aus Content-JSON (Stufe G2).
 //          Route /grammatik/lektion/:slug — Blocks + Beispiele + Tabellen +
-//          verwandte Lektionen. Deutsch fest, FA/EN aus Settings.
+//          verwandte Lektionen. Deutsch fest, FA/EN aus Settings. NUR die
+//          Grammatik: Übungen und Prüfung stehen auf der Startseite davor
+//          (grammatik_start_screen.dart, Lukas 2026-12-25).
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -10,14 +12,11 @@ import 'package:go_router/go_router.dart';
 import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
-import '../../../core/utils/formatters.dart';
-import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_empty_state.dart';
 import '../controllers/grammar_catalog_controller.dart';
 import '../controllers/grammatik_lektion_controller.dart';
 import '../../../features/pruefungen/widgets/uebungen_link.dart' show grammatikVonDeck;
 import '../models/beispiel_uebungen.dart';
-import '../models/grammar_catalog.dart';
 import '../models/grammatik_lektion.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/klick_wort_text.dart';
@@ -82,16 +81,14 @@ class _LektionView extends ConsumerWidget {
               children: [
                 for (final t in [
                   ort.niveau.toUpperCase(),
-                  'Lektion ${ort.nummer}',
+                  katalog!.ortVon(ort),
                 ])
                   Chip(
-                    label: Text(t),
+                    label: Text(t, textDirection: TextDirection.ltr),
                     visualDensity: VisualDensity.compact,
                   ),
               ],
             ),
-            if (katalog!.teile(ort) case final teile when teile.length > 1)
-              _Teile(teile: teile, hier: ort),
           ],
           const SizedBox(height: AppSizes.md),
 
@@ -113,10 +110,6 @@ class _LektionView extends ConsumerWidget {
             ...lek.examples.map((e) => _ExampleTile(e)),
           ],
 
-          // ── Übungen dieser Lektion: am Ende, nicht vom Deck aus (dort
-          // steht der Knopf eine Seite davor; Lukas 2026-12-25)
-          if (!grammatikVonDeck(context)) _UebungStart(slug: lek.slug),
-
           // ── Verwandte Lektionen ──────────────────────────────────
           if (lek.relatedSlugs.isNotEmpty) ...[
             const SizedBox(height: AppSizes.md),
@@ -128,106 +121,11 @@ class _LektionView extends ConsumerWidget {
   }
 }
 
-// ─── Eine Grammatik in mehreren Teilen (je Teil ein Niveau) ──────────────────
-
-/// «Teil 2 von 3» und die Links zum vorigen und nächsten Teil (Lukas
-/// 2026-12-25). Vom Deck aus bleibt auch der andere Teil ohne Übungen.
-class _Teile extends StatelessWidget {
-  const _Teile({required this.teile, required this.hier});
-  final List<KatalogEintrag> teile;
-  final KatalogEintrag hier;
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final i = teile.indexOf(hier);
-    Widget link(KatalogEintrag e, String text, IconData icon) => ListTile(
-          key: ValueKey('teil_${e.slug}'),
-          dense: true,
-          contentPadding: EdgeInsets.zero,
-          leading: Icon(icon, color: theme.colorScheme.primary),
-          title: Text('${AppL10n.t(context, text)} · '
-              '${e.niveau.toUpperCase()}'),
-          subtitle: DeutschText(e.de, ganzeZeile: false),
-          onTap: () => context.push(AppRoutes.grammatikAusDeck(e.route!,
-              vomDeck: grammatikVonDeck(context))),
-        );
-    return Padding(
-      padding: const EdgeInsets.only(top: AppSizes.sm),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-              AppL10n.tf(context, 'gk_teil', {
-                'n': Formatters.digits(i + 1),
-                'von': Formatters.digits(teile.length),
-              }),
-              style: theme.textTheme.labelLarge),
-          if (i > 0)
-            link(teile[i - 1], 'gk_teil_vorher', Icons.arrow_upward_rounded),
-          if (i + 1 < teile.length)
-            link(teile[i + 1], 'gk_teil_weiter', Icons.arrow_downward_rounded),
-        ],
-      ),
-    );
-  }
-}
-
-// ─── G7a: Einstieg in die Übungen ────────────────────────────────────────────
-
 /// Zahl der Übungen einer Lektion: die der Quelle + je Beispielsatz eine
 /// feste (G7c, [BeispielUebungen.fest]) — genau die Übungen dieser Lektion in
 /// Prüfungen::Übungen.
 int uebungenProDurchgang(GrammatikLektion lek, int quellUebungen) =>
     quellUebungen + BeispielUebungen.anzahl(lek);
-
-/// Knöpfe „Übung (n)" und „Prüfung" — nur, wenn die Lektion Übungen hat.
-class _UebungStart extends ConsumerWidget {
-  const _UebungStart({required this.slug});
-  final String slug;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final quelle = ref.watch(grammatikLektionUebungenProvider(slug)).valueOrNull;
-    final lek = ref.watch(grammatikLektionProvider(slug)).valueOrNull;
-    // G7c: Quell-Übungen + je Beispielsatz eine erzeugte
-    final n = quelle == null || lek == null
-        ? 0
-        : uebungenProDurchgang(lek, quelle.length);
-    if (n == 0) return const SizedBox.shrink();
-    // Stufe 2 «alte Übungen ordnen» (Lukas 2026-12-17): keine eigene
-    // Übungsseite — dieselben Übungen in Prüfungen::Übungen, nur diese Lektion.
-    // Daneben (Lukas 2026-12-25) die Prüfung genau dieser Lektion — dieselbe
-    // Seite wie in Prüfungen › Prüfung › Grammatikprüfung.
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: AppSizes.md),
-      child: Row(
-        children: [
-          Expanded(
-            child: VoxButton.primary(
-              key: const ValueKey('lektion_uebung'),
-              label: AppL10n.tf(
-                  context, 'uebung_start', {'n': Formatters.digits(n)}),
-              icon: Icons.edit_note_rounded,
-              expand: true,
-              onPressed: () => context.push(AppRoutes.uebungenGrammatik(slug)),
-            ),
-          ),
-          const SizedBox(width: AppSizes.sm),
-          Expanded(
-            child: VoxButton.secondary(
-              key: const ValueKey('lektion_pruefung'),
-              label: AppL10n.t(context, 'gp_knopf'),
-              icon: Icons.assignment_turned_in_rounded,
-              expand: true,
-              onPressed: () => context.push(AppRoutes.grammatikPruefung(slug)),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
 
 // ─── Erklärblock ─────────────────────────────────────────────────────────────
 
@@ -417,9 +315,12 @@ class _RelatedSection extends ConsumerWidget {
                   fa: lek.titleFa, en: lek.titleEn)),
               trailing: const Icon(Icons.chevron_right_rounded),
               onTap   : () =>
-                  context.push(AppRoutes.grammatikAusDeck(
-                      AppRoutes.grammatikLektion(s),
-                      vomDeck: grammatikVonDeck(context))),
+                  // Vom Deck aus direkt der Text (Übung und Prüfung stehen
+                  // auf der Deck-Startseite), sonst die Startseite.
+                  context.push(grammatikVonDeck(context)
+                      ? AppRoutes.grammatikAusDeck(
+                          AppRoutes.grammatikLektion(s))
+                      : AppRoutes.grammatikStart(s)),
               shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(16)),
             ),

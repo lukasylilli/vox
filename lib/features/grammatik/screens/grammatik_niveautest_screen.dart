@@ -4,8 +4,8 @@
 // PURPOSE: Kombinierter Niveau-Test — Route /grammatik/quiz-niveau/:level
 //          (AppRoutes.grammatikNiveauTest). Erst eine Einführung (Anzahl,
 //          Bestehensgrenze), dann die Fragen; „آزمون تازه" zieht neue Fragen.
-//          Einstieg: Karte oben in der Niveau-Ansicht des Katalogs
-//          (NiveauTestKarte).
+//          Einstieg: Karte oben im Niveau-Ordner der Ansicht «Niveau» und
+//          in Prüfungen › Prüfung › Grammatikprüfung (NiveauTestKarte).
 // T.1 (2026-09-25): Am Ende wird das Ergebnis gespeichert
 //          (`pruefungsErgebnisseProvider`, Art `grammatik_niveau`) — nur
 //          Punkte, nie die Antworten.
@@ -26,6 +26,7 @@ import '../../pruefungen/controllers/pruefungs_ergebnisse_controller.dart';
 import '../controllers/grammatik_lektion_controller.dart';
 import '../models/grammatik_lektion.dart';
 import '../models/grammatik_niveautest.dart';
+import '../models/grammatik_ordner.dart';
 import '../models/grammatik_uebung.dart';
 import '../widgets/uebungs_sitzung.dart';
 
@@ -118,7 +119,8 @@ class _GrammatikNiveauTestScreenState
     if (context.canPop()) {
       context.pop();
     } else {
-      context.go(AppRoutes.grammatikKatalog('niveau', _niveau.toLowerCase()));
+      context.go(AppRoutes.grammatikOrdner(
+          GrammatikAnsicht.niveau.name, [_niveau.toLowerCase()]));
     }
   }
 

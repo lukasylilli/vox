@@ -22,6 +22,7 @@ import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/utils/formatters.dart';
+import '../../../core/widgets/ordner_zeile.dart';
 import '../../../core/widgets/such_filter_zeile.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../grammatik/controllers/grammar_catalog_controller.dart'
@@ -188,8 +189,13 @@ class _Treffer extends ConsumerWidget {
     /// Überschrift = Ordner: Deck · Lektion bzw. Grammatik · Lektion.
     String teilVon(UebungEintrag x) {
       if (x.istGrammatik) {
-        return 'Grammatik · '
-            '${uebungenGrammatikOrdnerName(x.lektion, textVon(x))}';
+        return [
+          'Grammatik',
+          if (fest[x.fest]?.eingabe.ordnerName case final o?
+              when o.isNotEmpty)
+            o,
+          uebungenGrammatikOrdnerName(x.lektion, textVon(x)),
+        ].join(' · ');
       }
       final o = k.ort(x, decks);
       if (o == null) {
@@ -284,17 +290,8 @@ class UebungenOrdnerScreen extends ConsumerWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (pfad.length > 1)
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
-              child: Text(
-                pfad.take(pfad.length - 1).map((d) => d.name).join(' › '),
-                key: const ValueKey('uebungen_pfad'),
-                textDirection: TextDirection.ltr,
-                textAlign: TextAlign.left,
-                style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    color: Theme.of(context).colorScheme.onSurfaceVariant),
-              ),
-            ),
+            OrdnerPfad([for (final d in pfad.take(pfad.length - 1)) d.name],
+                key: const ValueKey('uebungen_pfad')),
           Expanded(child: UebungenOrdnerInhalt(id: id)),
         ],
       ),
@@ -342,40 +339,20 @@ class UebungenOrdnerInhalt extends ConsumerWidget {
                   key: const ValueKey('uebungen_ordner'),
                   padding: const EdgeInsets.all(AppSizes.md),
                   itemCount: kinder.length,
-                  itemBuilder: (_, i) => _OrdnerZeile(
-                      deck: kinder[i], anzahl: o.anzahl(kinder[i].id)),
+                  itemBuilder: (_, i) => OrdnerZeile(
+                    key: ValueKey('uebungen_ordner_${kinder[i].id}'),
+                    name: kinder[i].name,
+                    untertitel: AppL10n.tf(context, 'deck_uebungen_n',
+                        {'n': Formatters.digits(o.anzahl(kinder[i].id))}),
+                    onTap: () =>
+                        context.push(AppRoutes.uebungenOrdner(kinder[i].id)),
+                  ),
                 ),
         ),
         if (id != UebungenOrdner.wurzel) _StartKnopf(liste: liste),
       ],
     );
   }
-}
-
-class _OrdnerZeile extends StatelessWidget {
-  const _OrdnerZeile({required this.deck, required this.anzahl});
-  final StandardDeck deck;
-  final int anzahl;
-
-  @override
-  Widget build(BuildContext context) => Card(
-        margin: const EdgeInsets.only(bottom: AppSizes.sm),
-        child: ListTile(
-          key: ValueKey('uebungen_ordner_${deck.id}'),
-          leading: Icon(Icons.folder_outlined,
-              color: Theme.of(context).colorScheme.primary),
-          title: Text(deck.name,
-              textDirection: TextDirection.ltr,
-              textAlign: AppL10n.isFa(context) ? TextAlign.right : null,
-              style: const TextStyle(fontWeight: FontWeight.w600)),
-          subtitle: Text(AppL10n.tf(context, 'deck_uebungen_n',
-              {'n': Formatters.digits(anzahl)})),
-          trailing: const Icon(Icons.chevron_right_rounded),
-          onTap: () => context.push(AppRoutes.uebungenOrdner(deck.id)),
-          shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(AppSizes.radiusLg)),
-        ),
-      );
 }
 
 // ─── Texte ───────────────────────────────────────────────────────────────────

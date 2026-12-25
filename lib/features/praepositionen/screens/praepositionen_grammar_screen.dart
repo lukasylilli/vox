@@ -24,7 +24,6 @@ class PraepositonenGrammarScreen extends StatelessWidget {
                 en: 'In German, many verbs, adjectives and nouns require a specific preposition. '
                     'These combinations are fixed and must be memorised — there is no general rule. '
                     'The preposition changes the meaning of the verb and determines the case (Kasus).'),
-        uebungsThema: 'nomen_verb_adjektiv_praeposition',
         kapitel: [
             GrammatikKapitel(
               id: 'grundlagen',

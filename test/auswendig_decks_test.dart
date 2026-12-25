@@ -148,21 +148,21 @@ void main() {
     });
   }
 
-  // Lukas 2026-12-24: vom Deck aus kein zweiter Übungs-Knopf auf der
-  // Grammatik-Seite; aus dem Grammatik-Bereich bleibt er (Regel 2026-12-17).
+  // Lukas 2026-12-24/25: auf einer Grammatik-Seite steht nie ein Übungs-Knopf
+  // — er steht eine Seite davor (Deck- bzw. Lektions-Startseite).
   for (final d in live.where((d) => d.grammatik != null)) {
-    testWidgets('Grammatik von ${d.id}: Übungs-Knopf nur ohne Deck davor',
+    testWidgets('Grammatik von ${d.id}: nirgends ein Übungs-Knopf',
         (tester) async {
       tester.view.physicalSize = const Size(1000, 4000);
       tester.view.devicePixelRatio = 1.0;
       addTearDown(tester.view.reset);
       final knopf = find.byWidgetPredicate((w) =>
           w.key is ValueKey<String> &&
-          RegExp('^(thema_uebungen_|thema_deck_uebungen_)')
+          RegExp('^(thema_uebungen_|thema_deck_uebungen_|lektion_start_)')
               .hasMatch((w.key! as ValueKey<String>).value));
-      for (final (ziel, zahl) in [
-        (AppRoutes.grammatikAusDeck(d.grammatik!), findsNothing),
-        (d.grammatik!, findsWidgets),
+      for (final ziel in [
+        AppRoutes.grammatikAusDeck(d.grammatik!),
+        d.grammatik!,
       ]) {
         final treffer = appRouter.configuration.findMatch(Uri.parse(d.grammatik!));
         final route = treffer.last.route;
@@ -189,7 +189,9 @@ void main() {
           }
         });
         expect(find.byType(Scaffold), findsWidgets);
-        expect(knopf, zahl, reason: ziel);
+        expect(knopf, findsNothing, reason: ziel);
+        expect(find.byIcon(Icons.fitness_center_rounded), findsNothing,
+            reason: ziel);
       }
     });
   }

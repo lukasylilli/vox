@@ -57,8 +57,16 @@ typedef FesteUebungEingabe = ({
   /// Grammatik: die Lektion.
   String einheit,
 
-  /// Grammatik: «Lektion n» im Niveau (KatalogEintrag.nummer); Deck: 0
+  /// Grammatik: «Lektion n» im Ordner (KatalogEintrag.nummer); Deck: 0
   int nummer,
+
+  /// Grammatik: Platz der Lektion im Katalog — die eine Reihenfolge; Deck: 0
+  int platz,
+
+  /// Grammatik: Ordner (KatalogOrdner.id) und sein deutscher Name, z. B.
+  /// «Reflexive Verben»; Deck: ''
+  String ordner,
+  String ordnerName,
 
   /// Grammatik: Auswendiglernen-Decks (Buch-ids) der Lektion — ihr
   /// Übungs-Knopf zeigt auch diese Übung (Lukas 2026-12-25); Deck: leer.
@@ -73,12 +81,12 @@ String festesNiveau(String roh) {
   return _niveaus.contains(n) ? n : '';
 }
 
-/// Dieselben Übungen, die der Grammatik nach Lektionsnummer (sonst bleibt
-/// die Reihenfolge der Quelle).
+/// Dieselben Übungen, die der Grammatik in der Reihenfolge des Katalogs
+/// (sonst bleibt die Reihenfolge der Quelle).
 List<FesteUebungEingabe> festeGeordnet(Iterable<FesteUebungEingabe> feste) {
   final liste = feste.indexed.toList()
     ..sort((a, b) {
-      final n = a.$2.nummer.compareTo(b.$2.nummer);
+      final n = a.$2.platz.compareTo(b.$2.platz);
       return n != 0 ? n : a.$1.compareTo(b.$1);
     });
   return [for (final f in liste) f.$2];

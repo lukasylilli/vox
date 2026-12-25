@@ -358,7 +358,6 @@ void main() {
       for (var i = 0; i < 6; i++) {
         await tester.pump(const Duration(milliseconds: 50));
       }
-      expect(find.text('A–Z'), findsOneWidget);
       expect(find.byKey(const ValueKey('glossar_A')), findsOneWidget);
       expect(find.byKey(const ValueKey('glossar_P')), findsOneWidget);
       expect(

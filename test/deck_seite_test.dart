@@ -119,7 +119,7 @@ void main() {
       });
       FesteUebungEingabe f(String key, String unter) => (
             schluessel: key, gruppe: 'grammatik', unter: unter,
-            unterName: unter, art: 'fillBlank', niveau: 'b1', einheit: unter, nummer: 0, decks: const [],
+            unterName: unter, art: 'fillBlank', niveau: 'b1', einheit: unter, nummer: 0, platz: 0, ordner: '', ordnerName: '', decks: const [],
           );
       final katalog = uebungenKatalogBerechnen(std: std, byId: _index, feste: [
         f('nebensatz/ex-1', 'nebensatz'),

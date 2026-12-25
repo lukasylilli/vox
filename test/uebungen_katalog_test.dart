@@ -207,6 +207,9 @@ void main() {
         niveau: niveau,
         einheit: einheit.isEmpty ? unter : einheit,
         nummer: nummer,
+        platz: nummer,
+        ordner: '',
+        ordnerName: '',
         decks: decks,
       );
   final feste = [

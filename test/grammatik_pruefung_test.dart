@@ -17,6 +17,7 @@ import 'package:vox/features/grammatik/controllers/grammatik_pruefung_controller
 import 'package:vox/features/grammatik/models/grammatik_uebung.dart';
 import 'package:vox/features/grammatik/screens/grammatik_lektion_screen.dart';
 import 'package:vox/features/grammatik/screens/grammatik_pruefung_screen.dart';
+import 'package:vox/features/grammatik/screens/grammatik_start_screen.dart';
 import 'package:vox/features/grammatik/widgets/uebung_karte.dart';
 import 'package:vox/features/leitner/data/lektion_pruefung.dart';
 import 'package:vox/features/pruefungen/controllers/pruefungs_ergebnisse_controller.dart';
@@ -89,6 +90,10 @@ void main() {
       final katalog = echt.read(grammatikKatalogProvider).value!;
       final router = GoRouter(initialLocation: start, routes: [
         GoRoute(
+            path: '/grammatik/start/:slug',
+            builder: (_, s) =>
+                GrammatikStartScreen(slug: s.pathParameters['slug']!)),
+        GoRoute(
             path: '/grammatik/lektion/:slug',
             builder: (_, s) =>
                 GrammatikLektionScreen(slug: s.pathParameters['slug']!)),
@@ -160,19 +165,13 @@ void main() {
       expect(_gemerkt, isEmpty);
     });
 
-    testWidgets('Ende der Lektion: Knopf neben der Übung ⇒ dieselbe Seite',
+    testWidgets('Startseite der Lektion: Knopf «Prüfung» ⇒ dieselbe Seite',
         (tester) async {
-      tester.view.physicalSize = const Size(390 * 3, 844 * 3);
-      tester.view.devicePixelRatio = 3;
-      addTearDown(tester.view.reset);
-      await oeffnen(tester, AppRoutes.grammatikLektion(_slug));
-      final knopf = find.byKey(const ValueKey('lektion_pruefung'));
-      await tester.scrollUntilVisible(knopf, 400,
-          scrollable: find.byType(Scrollable).first);
-      await tester.pumpAndSettle();
-      expect(tester.getCenter(knopf).dy,
-          tester.getCenter(find.byKey(const ValueKey('lektion_uebung'))).dy);
-      await tester.tap(knopf);
+      await oeffnen(tester, AppRoutes.grammatikStart(_slug));
+      for (final x in const ['grammatik', 'uebung', 'pruefung']) {
+        expect(find.byKey(ValueKey('lektion_start_$x')), findsOneWidget);
+      }
+      await tester.tap(find.byKey(const ValueKey('lektion_start_pruefung')));
       await tester.pumpAndSettle();
       expect(tester.widget<GrammatikPruefungScreen>(
               find.byType(GrammatikPruefungScreen)).slug,
@@ -185,8 +184,8 @@ void main() {
       await tester.fling(
           find.byType(Scrollable).first, const Offset(0, -20000), 20000);
       await tester.pumpAndSettle();
-      expect(find.byKey(const ValueKey('lektion_pruefung')), findsNothing);
-      expect(find.byKey(const ValueKey('lektion_uebung')), findsNothing);
+      expect(find.byKey(const ValueKey('lektion_start_pruefung')), findsNothing);
+      expect(find.byKey(const ValueKey('lektion_start_uebung')), findsNothing);
     });
   });
 }

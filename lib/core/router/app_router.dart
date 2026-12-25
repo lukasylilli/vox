@@ -11,10 +11,12 @@ import '../../features/grammatik/screens/grammar_exercise_screen.dart';
 import '../../features/grammatik/screens/grammar_quiz_screen.dart';
 import '../../features/grammatik/screens/grammatik_filter_screen.dart';
 import '../../features/grammatik/screens/grammatik_home_screen.dart';
-import '../../features/grammatik/screens/grammatik_katalog_screen.dart';
+import '../../features/grammatik/screens/grammatik_ordner_screen.dart';
+import '../../features/grammatik/screens/grammatik_start_screen.dart';
 import '../../features/grammatik/screens/grammatik_lektion_screen.dart';
 import '../../features/grammatik/screens/grammatik_niveautest_screen.dart';
 import '../../features/grammatik/screens/grammatik_pruefung_screen.dart';
+import '../../features/grammatik/models/grammatik_ordner.dart';
 import '../../features/grammatik/screens/lesson_detail_screen.dart';
 import '../../features/grammatik/screens/level_lessons_screen.dart';
 import '../../features/leitner/screens/leitner_home_screen.dart';
@@ -220,11 +222,31 @@ final appRouter = GoRouter(
               suche: state.uri.queryParameters['suche'] ?? ''),
         ),
         GoRoute(
-          path   : 'katalog/:view/:key',
-          builder: (ctx, state) => GrammatikKatalogScreen(
-            view : state.pathParameters['view']!,
-            keyId: state.pathParameters['key']!,
+          path   : 'ordner/:ansicht',
+          builder: (ctx, state) => GrammatikOrdnerScreen(
+            ansicht: GrammatikAnsicht.values
+                    .asNameMap()[state.pathParameters['ansicht']] ??
+                GrammatikAnsicht.standard,
+            pfad: [
+              for (final t
+                  in (state.uri.queryParameters['pfad'] ?? '').split('/'))
+                if (t.isNotEmpty) t,
+            ],
           ),
+        ),
+        GoRoute(
+          path   : 'start/:slug',
+          builder: (ctx, state) =>
+              GrammatikStartScreen(slug: state.pathParameters['slug']!),
+        ),
+        // Adresse bis 2026-12-25 (view = niveau|thema|satzglied).
+        GoRoute(
+          path    : 'katalog/:view/:key',
+          redirect: (ctx, state) => AppRoutes.grammatikOrdner(
+              state.pathParameters['view'] == 'satzglied'
+                  ? GrammatikAnsicht.satzglieder.name
+                  : state.pathParameters['view']!,
+              [state.pathParameters['key']!]),
         ),
         GoRoute(
           path   : 'thema/:topicId',
@@ -515,7 +537,9 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) => const DeckGrammatikScreen(deckId: 'dativ_verben'),
+          builder: (ctx, state) => DeckGrammatikScreen(
+              deckId: 'dativ_verben',
+              niveau: state.uri.queryParameters['niveau']),
         ),
       ],
     ),
@@ -567,8 +591,9 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) => 
-              const DeckGrammatikScreen(deckId: 'reflexiv_verben'),
+          builder: (ctx, state) => DeckGrammatikScreen(
+              deckId: 'reflexiv_verben',
+              niveau: state.uri.queryParameters['niveau']),
         ),
         // Lukas 2026-12-08: das alte Quiz ist ersetzt durch die Prüfung nach
         // Lektionen (AppRoutes.lektionen), die Detailseite durch die Wortkarte.
@@ -582,8 +607,9 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) => 
-              const DeckGrammatikScreen(deckId: 'trennbar_verben'),
+          builder: (ctx, state) => DeckGrammatikScreen(
+              deckId: 'trennbar_verben',
+              niveau: state.uri.queryParameters['niveau']),
         ),
         // Lukas 2026-12-09 (Deck ⑤, 4و): das alte Quiz ist ersetzt durch die
         // Prüfung nach Lektionen, die Detailseite durch die Wortkarte.
@@ -751,8 +777,9 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) =>
-              const DeckGrammatikScreen(deckId: 'unregelm_verben'),
+          builder: (ctx, state) => DeckGrammatikScreen(
+              deckId: 'unregelm_verben',
+              niveau: state.uri.queryParameters['niveau']),
         ),
         // Lukas 2026-12-09 (Deck ⑥, 4ط): das alte Quiz ist ersetzt durch die
         // Prüfung nach Lektionen, die Detailseite durch die Wortkarte.
