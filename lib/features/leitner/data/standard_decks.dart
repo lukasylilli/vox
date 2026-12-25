@@ -211,6 +211,13 @@ class StandardDecks {
   /// Nur für das Umräumen alter Einstellungen (uebungen_umzug.dart).
   final Map<String, List<String>> uebungenJeNiveau;
 
+  /// Alle Wörter von [deck] samt seiner Teile und Lektionen, in Reihenfolge —
+  /// allein aus den Daten, also auch ohne dass der Leitner je offen war.
+  List<String> alleWoerter(String deck) => {
+        for (final MapEntry(:key, :value) in woerter.entries)
+          if (key == deck || key.startsWith('$deck:')) ...value,
+      }.toList();
+
   static const leer = StandardDecks([], {});
 }
 

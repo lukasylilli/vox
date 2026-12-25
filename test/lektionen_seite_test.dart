@@ -10,9 +10,12 @@ import 'package:vox/features/grammatik/controllers/grammatik_pruefung_controller
 import 'package:vox/features/grammatik/models/grammar_catalog.dart';
 import 'package:vox/features/leitner/controllers/leitner_controller.dart';
 import 'package:vox/features/leitner/data/lektion_pruefung.dart';
+import 'package:vox/features/leitner/data/standard_decks.dart';
+import 'package:vox/features/leitner/data/uebung_fragen.dart';
 import 'package:vox/features/leitner/screens/lektion_pruefung_screen.dart';
 import 'package:vox/features/pruefungen/controllers/pruefungs_ergebnisse_controller.dart';
 import 'package:vox/features/selbstlernen/screens/pruefungs_ergebnisse_screen.dart';
+import 'package:vox/features/vokabular/controllers/vokabular_controller.dart';
 
 const _buch = 'std:buch:modalverben';
 
@@ -82,6 +85,27 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('lektion_niveau_C1')));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('lektion_C1_1')), findsOneWidget);
+  });
+
+  // 2026-12-26: die Seite war leer, bis der Nutzer den Leitner einmal geöffnet
+  // hatte. Die Lektionen kommen allein aus den Daten.
+  test('Lektionen brauchen keine angelegten Leitner-Decks', () async {
+    final c = ProviderContainer(overrides: [
+      standardDecksProvider.overrideWith((ref) async => const StandardDecks(
+          [], {'$_buch:l001': ['a', 'b'], '$_buch:l002': ['c'], 'std:x': ['z']})),
+      uebungTabelleProvider.overrideWith((ref) async => {
+            for (final id in ['a', 'b', 'c', 'z']) id: [uebungenNeu.first],
+          }),
+      vokabIndexByIdProvider.overrideWith((ref) async => {
+            for (final id in ['a', 'b', 'c', 'z']) id: {'id': id, 'niveau': 'A1'},
+          }),
+    ]);
+    addTearDown(c.dispose);
+    expect(await c.read(lektionenProvider(_buch).future), {
+      'A1': [
+        ['a', 'b', 'c'],
+      ],
+    });
   });
 
   // Lukas 2026-12-26: Auswendiglernen › Deck › Prüfung zeigt auch die

@@ -46,10 +46,7 @@ Map<String, dynamic> _k(String id, String wortart, String niveau,
     };
 
 /// Wörter eines Standard-Decks = die seiner Lektionen, in Reihenfolge.
-List<String> _woerter(StandardDecks s, String deck) => <String>[
-      for (final e in s.woerter.entries)
-        if (e.key.startsWith('$deck:')) ...e.value,
-    ];
+List<String> _woerter(StandardDecks s, String deck) => s.alleWoerter(deck);
 
 /// [n] Nomen auf A1, ids n000, n001, ….
 List<Map<String, dynamic>> _viele(int n, [int ab = 0]) => [

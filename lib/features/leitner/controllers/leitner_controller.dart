@@ -176,14 +176,16 @@ final heuteMitUebungenProvider =
 final lektionenProvider =
     FutureProvider.family<Map<String, List<List<String>>>, String>(
         (ref, buchDeckId) async {
-  final r = await ref.watch(deckRechnerProvider.future);
+  // Aus den Daten, nicht aus den Leitner-Decks des Nutzers: die gibt es erst,
+  // wenn der Leitner einmal offen war (2026-12-26: Prüfung war bis dahin leer).
+  final std = await ref.watch(standardDecksProvider.future);
   final tabelle = await ref.watch(uebungTabelleProvider.future);
   // Aufdecken (selbst bewertet) ist keine Prüfungsfrage.
   bool hat(String id) =>
       tabelle[id]?.any((u) => !uebungenAufdecken.contains(u)) ?? false;
   final byId = await ref.watch(vokabIndexByIdProvider.future);
   return lektionenJeNiveau(
-    [for (final id in r.alleWoerter(buchDeckId)) if (hat(id)) id],
+    [for (final id in std.alleWoerter(buchDeckId)) if (hat(id)) id],
     (id) => byId[id]?['niveau'] as String?,
   );
 });
