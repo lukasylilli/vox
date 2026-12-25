@@ -139,6 +139,45 @@ class UebungenKatalog {
   final Map<String, Set<String>> _themen;
   final Map<String, Set<String>> _pruefungen;
 
+  /// Werte jedes Eintrags je Bereich (Index wie [eintraege] bzw.
+  /// [UebungenBereich.values]) — EINMAL gerechnet: Filter und Zahlen laufen
+  /// bei jedem Antippen über alle ~59.000 Übungen. Gleiche Werte teilen sich
+  /// eine Liste.
+  late final List<List<List<String>>> _werte = () {
+    final je = <String, List<List<String>>>{}; // Schlüssel|Niveau
+    final art = <String, ({List<String> art, List<String> form})>{};
+    return [
+      for (final e in eintraege)
+        () {
+          final kopf = je['${e.schluessel}|${e.niveau}'] ??= [
+            for (final b in UebungenBereich.values)
+              b == UebungenBereich.art || b == UebungenBereich.form
+                  ? const <String>[]
+                  : uebungWerte(e, this, b).toList(growable: false),
+          ];
+          final a = art[e.uebung] ??= (
+            art: [e.uebung],
+            form: [uebungFormVon(e.uebung).name],
+          );
+          return [
+            for (final b in UebungenBereich.values)
+              switch (b) {
+                UebungenBereich.art => a.art,
+                UebungenBereich.form => a.form,
+                _ => kopf[b.index],
+              },
+          ];
+        }(),
+    ];
+  }();
+
+  /// Werte des Eintrags Nr. [i]; mit gewählten [decks] gilt die Lektion in
+  /// diesen.
+  List<String> _werteVon(int i, UebungenBereich b, Set<String> decks) =>
+      b == UebungenBereich.lektion && decks.isNotEmpty
+          ? uebungWerte(eintraege[i], this, b, decks).toList(growable: false)
+          : _werte[i][b.index];
+
   /// Decks, deren Übungs-Knopf [e] zeigt.
   Set<String> decksVon(UebungEintrag e) =>
       (e.istFest ? _festeDecks[e.fest] : decksJeWort[e.wortId]) ?? const {};
@@ -488,24 +527,11 @@ class UebungenFilter {
     return mit(b, s);
   }
 
-  /// Passt [e]?
-  bool passt(UebungEintrag e, UebungenKatalog k) =>
-      _passtNicht(e, k, decks, hoechstens: 0) != null;
-
-  /// Die Bereiche, an denen [e] scheitert — null, wenn mehr als
-  /// [hoechstens].
-  List<UebungenBereich>? _passtNicht(
-      UebungEintrag e, UebungenKatalog k, Set<String> decks,
-      {required int hoechstens}) {
-    final aus = <UebungenBereich>[];
-    for (final b in UebungenBereich.values) {
-      final w = werte(b);
-      if (w.isEmpty || uebungWerte(e, k, b, decks).any(w.contains)) continue;
-      if (aus.length >= hoechstens) return null;
-      aus.add(b);
-    }
-    return aus;
-  }
+  /// Bereiche mit gewählten Werten.
+  List<(UebungenBereich, Set<String>)> get _aktiv => [
+        for (final b in UebungenBereich.values)
+          if (werte(b).isNotEmpty) (b, werte(b)),
+      ];
 }
 
 /// Werte eines Eintrags in einem Bereich ([decks] = gewählte Decks: dann
@@ -544,9 +570,10 @@ List<UebungEintrag> uebungenFiltern(
   String Function(UebungEintrag e)? textVon,
 }) {
   final decks = f.decks;
+  final aktiv = f._aktiv;
   final liste = [
-    for (final e in k.eintraege)
-      if (f._passtNicht(e, k, decks, hoechstens: 0) != null &&
+    for (final (i, e) in k.eintraege.indexed)
+      if (aktiv.every((a) => k._werteVon(i, a.$1, decks).any(a.$2.contains)) &&
           _suchePasst(e, suche, textVon))
         e,
   ];
@@ -579,14 +606,32 @@ Map<UebungenBereich, Map<String, int>> uebungenAnzahlen(
 }) {
   final z = {for (final b in UebungenBereich.values) b: <String, int>{}};
   final decks = f.decks;
-  for (final e in k.eintraege) {
+  final aktiv = f._aktiv;
+  void zaehlen(int i, UebungenBereich b) {
+    final m = z[b]!;
+    for (final w in k._werteVon(i, b, decks)) {
+      m[w] = (m[w] ?? 0) + 1;
+    }
+  }
+
+  for (final (i, e) in k.eintraege.indexed) {
     // Scheitert nur EIN Bereich, zählt der Eintrag genau dort.
-    final nicht = f._passtNicht(e, k, decks, hoechstens: 1);
-    if (nicht == null || !_suchePasst(e, suche, textVon)) continue;
-    for (final b in nicht.isEmpty ? UebungenBereich.values : nicht) {
-      final m = z[b]!;
-      for (final w in uebungWerte(e, k, b, decks)) {
-        m[w] = (m[w] ?? 0) + 1;
+    UebungenBereich? nicht;
+    var mehrere = false;
+    for (final (b, w) in aktiv) {
+      if (k._werteVon(i, b, decks).any(w.contains)) continue;
+      if (nicht != null) {
+        mehrere = true;
+        break;
+      }
+      nicht = b;
+    }
+    if (mehrere || !_suchePasst(e, suche, textVon)) continue;
+    if (nicht != null) {
+      zaehlen(i, nicht);
+    } else {
+      for (final b in UebungenBereich.values) {
+        zaehlen(i, b);
       }
     }
   }
