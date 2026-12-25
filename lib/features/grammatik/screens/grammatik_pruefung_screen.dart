@@ -4,7 +4,8 @@
 //          · [GrammatikPruefungenScreen]: Ordner je Niveau, darin die Lektionen;
 //          · [GrammatikPruefungScreen]: die Prüfung EINER Lektion — dieselbe
 //            Seite (eine Adresse) aus dieser Liste und vom Knopf auf der
-//            Startseite der Lektion im Bereich Grammatik.
+//            Startseite der Lektion im Bereich Grammatik und von der Seite
+//            «Prüfung» des Decks, zu dem die Lektion gehört.
 //          Regeln wie jede VOX-Prüfung (PruefungsAblauf): Zeit je Frage, keine
 //          Lösung, Punkte nur am Ende (Selbstlernen), Leitner unberührt.
 import 'dart:math';
@@ -27,6 +28,7 @@ import '../../pruefungen/widgets/pruefungs_ablauf.dart';
 import '../../pruefungen/widgets/pruefungs_ordner.dart';
 import '../controllers/grammar_catalog_controller.dart';
 import '../controllers/grammatik_pruefung_controller.dart';
+import '../models/grammar_catalog.dart';
 import '../models/grammatik_uebung.dart';
 import '../widgets/uebung_karte.dart';
 import 'grammatik_niveautest_screen.dart' show NiveauTestKarte;
@@ -44,66 +46,79 @@ class GrammatikPruefungenScreen extends ConsumerWidget {
       body: ref.watch(grammatikPruefungenProvider).when(
             loading: () => const Center(child: CircularProgressIndicator()),
             error: (e, _) => Center(child: Text('$e')),
-            data: (alle) {
-              final je = <String, List<GrammatikPruefung>>{};
-              for (final p in alle.values) {
-                (je[p.lektion.niveau.toUpperCase()] ??= []).add(p);
-              }
-              return ListView(
-                padding: const EdgeInsets.all(AppSizes.md),
-                children: [
-                  for (final (i, MapEntry(:key, :value)) in je.entries.indexed)
-                    PruefungsOrdner(
-                      niveau: key,
-                      anzahl: value.length,
-                      gemacht: value
-                          .where((p) => beste.containsKey(p.lektion.slug))
-                          .length,
-                      offen: i == 0,
-                      children: [
-                        NiveauTestKarte(level: key),
-                        for (final (j, p) in value.indexed) ...[
-                          // Ordner wie im Bereich Grammatik; die Nummer
-                          // beginnt in jedem bei 1.
-                          if (j == 0 ||
-                              value[j - 1].lektion.ordner != p.lektion.ordner)
-                            Padding(
-                              padding: const EdgeInsets.fromLTRB(AppSizes.md,
-                                  AppSizes.sm, AppSizes.md, 0),
-                              child: DeutschText(
-                                katalog?.ordnerVon(p.lektion)?.de ?? '',
-                                ganzeZeile: false,
-                                style: Theme.of(context)
-                                    .textTheme
-                                    .titleSmall
-                                    ?.copyWith(
-                                        fontWeight: FontWeight.w800,
-                                        color: Theme.of(context)
-                                            .colorScheme
-                                            .primary),
-                              ),
-                            ),
-                          PruefungsZeile(
-                            key: ValueKey('gp_${p.lektion.slug}'),
-                            nummer: p.lektion.nummer,
-                            // Ganzer Titel als eine Links-nach-rechts-Einheit
-                            // («Das Verb 'sein'» behält sein Schlusszeichen).
-                            titel: Text('\u2066${p.lektion.de}\u2069'),
-                            untertitel: AppL10n.tf(context, 'gp_fragen_n',
-                                {'n': Formatters.digits(p.fragen.length)}),
-                            ergebnis: beste[p.lektion.slug],
-                            onTap: () => context.push(
-                                AppRoutes.grammatikPruefung(p.lektion.slug)),
-                          ),
-                        ],
-                      ],
-                    ),
-                ],
-              );
-            },
+            data: (alle) => ListView(
+              padding: const EdgeInsets.all(AppSizes.md),
+              children: grammatikPruefungsOrdner(
+                context,
+                alle.values,
+                katalog: katalog,
+                beste: beste,
+                ersterOffen: true,
+                niveauTest: true,
+              ),
+            ),
           ),
     );
   }
+}
+
+/// Die Prüfungen [pruefungen] als Ordner je Niveau — dieselben Zeilen in
+/// Prüfungen › Prüfung › Grammatikprüfung (alle) und auf der Seite «Prüfung»
+/// eines Auswendiglernen-Decks (nur die seiner Grammatik, Lukas 2026-12-26).
+List<Widget> grammatikPruefungsOrdner(
+  BuildContext context,
+  Iterable<GrammatikPruefung> pruefungen, {
+  required GrammatikKatalog? katalog,
+  required Map<String, double> beste,
+  bool ersterOffen = false,
+  bool niveauTest = false,
+}) {
+  final je = <String, List<GrammatikPruefung>>{};
+  for (final p in pruefungen) {
+    (je[p.lektion.niveau.toUpperCase()] ??= []).add(p);
+  }
+  final theme = Theme.of(context);
+  return [
+    for (final (i, MapEntry(:key, :value)) in je.entries.indexed)
+      PruefungsOrdner(
+        bereich: 'grammatik',
+        niveau: key,
+        anzahl: value.length,
+        gemacht: value.where((p) => beste.containsKey(p.lektion.slug)).length,
+        offen: ersterOffen && i == 0,
+        children: [
+          if (niveauTest) NiveauTestKarte(level: key),
+          for (final (j, p) in value.indexed) ...[
+            // Ordner wie im Bereich Grammatik; die Nummer beginnt in jedem
+            // bei 1.
+            if (j == 0 || value[j - 1].lektion.ordner != p.lektion.ordner)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(
+                    AppSizes.md, AppSizes.sm, AppSizes.md, 0),
+                child: DeutschText(
+                  katalog?.ordnerVon(p.lektion)?.de ?? '',
+                  ganzeZeile: false,
+                  style: theme.textTheme.titleSmall?.copyWith(
+                      fontWeight: FontWeight.w800,
+                      color: theme.colorScheme.primary),
+                ),
+              ),
+            PruefungsZeile(
+              key: ValueKey('gp_${p.lektion.slug}'),
+              nummer: p.lektion.nummer,
+              // Ganzer Titel als eine Links-nach-rechts-Einheit
+              // («Das Verb 'sein'» behält sein Schlusszeichen).
+              titel: Text('\u2066${p.lektion.de}\u2069'),
+              untertitel: AppL10n.tf(context, 'gp_fragen_n',
+                  {'n': Formatters.digits(p.fragen.length)}),
+              ergebnis: beste[p.lektion.slug],
+              onTap: () =>
+                  context.push(AppRoutes.grammatikPruefung(p.lektion.slug)),
+            ),
+          ],
+        ],
+      ),
+  ];
 }
 
 class GrammatikPruefungScreen extends ConsumerWidget {

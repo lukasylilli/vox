@@ -6,6 +6,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/core/backup/pruefungs_ergebnis.dart';
 import 'package:vox/core/l10n/app_l10n.dart';
+import 'package:vox/features/grammatik/controllers/grammatik_pruefung_controller.dart';
+import 'package:vox/features/grammatik/models/grammar_catalog.dart';
 import 'package:vox/features/leitner/controllers/leitner_controller.dart';
 import 'package:vox/features/leitner/data/lektion_pruefung.dart';
 import 'package:vox/features/leitner/screens/lektion_pruefung_screen.dart';
@@ -33,9 +35,11 @@ class _Ergebnisse extends PruefungsErgebnisseNotifier {
       ];
 }
 
-Widget _app(Widget seite) => ProviderScope(
+Widget _app(Widget seite, {Map<String, GrammatikPruefung> grammatik = const {}}) =>
+    ProviderScope(
       overrides: [
         pruefungsErgebnisseProvider.overrideWith(_Ergebnisse.new),
+        grammatikPruefungenProvider.overrideWith((ref) async => grammatik),
         lektionenProvider(_buch).overrideWith((ref) async => {
               'A1': [
                 [for (var i = 0; i < 20; i++) 'a$i'],
@@ -78,6 +82,35 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('lektion_niveau_C1')));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('lektion_C1_1')), findsOneWidget);
+  });
+
+  // Lukas 2026-12-26: Auswendiglernen › Deck › Prüfung zeigt auch die
+  // Grammatikprüfungen dieses Decks — und nur die; ohne solche nichts.
+  testWidgets('Grammatikprüfungen des Decks, fremde nicht', (tester) async {
+    await tester.pumpWidget(_app(const LektionenScreen(buchDeckId: _buch)));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('pruefung_bereich_Grammatik')), findsNothing);
+
+    KatalogEintrag lektion(String slug, List<String> decks) => KatalogEintrag(
+          slug: slug, de: slug, fa: slug, en: slug, niveaus: const ['b1'],
+          thema: 'verben', satzglied: 'praedikat', lektion: null,
+          route: null, nummer: 1, decks: decks,
+        );
+    await tester.pumpWidget(const SizedBox());
+    await tester.pumpWidget(_app(const LektionenScreen(buchDeckId: _buch),
+        grammatik: {
+          'meine': (lektion: lektion('meine', ['modalverben']), fragen: const []),
+          'fremde': (lektion: lektion('fremde', ['konnektoren']), fragen: const []),
+          'ohne': (lektion: lektion('ohne', const []), fragen: const []),
+        }));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('pruefung_bereich_Grammatik')), findsOneWidget);
+    expect(find.byKey(const ValueKey('lektion_niveau_A1')), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('grammatik_niveau_B1')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('gp_meine')), findsOneWidget);
+    expect(find.byKey(const ValueKey('gp_fremde')), findsNothing);
+    expect(find.byKey(const ValueKey('gp_ohne')), findsNothing);
   });
 
   testWidgets('Selbstlernen zeigt alte Ergebnisse weiter, gekennzeichnet',

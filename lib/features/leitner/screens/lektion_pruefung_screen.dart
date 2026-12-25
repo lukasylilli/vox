@@ -1,7 +1,9 @@
 // FILE: lib/features/leitner/screens/lektion_pruefung_screen.dart
 // PHASE: X.5 — Entscheidung 8c (Lukas 2026-12-07, docs/zukunft/UEBUNGEN.md)
 // PURPOSE: Prüfung nach Lektionen eines Buch-Decks — wie eine echte Prüfung:
-//          · [LektionenScreen]: Ordner je Niveau (Lukas 2026-12-24), darin
+//          · [LektionenScreen]: Prüfungen eines Decks — Karten und, wenn das
+//            Deck Grammatik-Lektionen hat, deren Grammatikprüfungen (Lukas
+//            2026-12-26). Ordner je Niveau (Lukas 2026-12-24), darin
 //            die Lektionen (je 20 Karten) mit bestem Ergebnis; erreichbar aus Auswendiglernen (Deck-Seite) UND aus
 //            Prüfungen.
 //          · [LektionsPruefungScreen]: alle Fragen der Lektion (dieselben wie
@@ -23,6 +25,10 @@ import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_dialog.dart';
 import '../../auswendiglernen/data/auswendig_decks.dart';
+import '../../grammatik/controllers/grammar_catalog_controller.dart';
+import '../../grammatik/controllers/grammatik_pruefung_controller.dart';
+import '../../grammatik/screens/grammatik_pruefung_screen.dart'
+    show grammatikPruefungsOrdner;
 import '../../pruefungen/controllers/pruefungs_ergebnisse_controller.dart';
 import '../../pruefungen/widgets/pruefungs_ablauf.dart';
 import '../../pruefungen/widgets/pruefungs_ordner.dart';
@@ -60,29 +66,83 @@ class LektionenScreen extends ConsumerWidget {
       if (e.art != pruefungsArtLektion || s == null) continue;
       if (e.anteil >= (beste[s] ?? 0)) beste[s] = e.anteil;
     }
+    // Prüfungen der Grammatik dieses Decks (Lukas 2026-12-26): dieselben wie
+    // in Prüfungen › Grammatikprüfung. Ein Deck ohne Grammatik-Lektionen hat
+    // keine — dann steht hier auch nichts davon.
+    final thema = buchDeckId.split(':').last;
+    final grammatik = ref.watch(grammatikPruefungenProvider);
+    final deckGrammatik = [
+      for (final p in grammatik.valueOrNull?.values ??
+          const <GrammatikPruefung>[])
+        if (p.lektion.decks.contains(thema)) p,
+    ];
     return Scaffold(
       appBar: AppBar(title: Text(buchTitel(buchDeckId))),
-      body: lektionen.when(
-        loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => Center(child: Text('$e')),
-        data: (l) => l.isEmpty
-            ? Center(child: Text(AppL10n.t(context, 'lektion_keine')))
-            : ListView(
-                padding: const EdgeInsets.all(AppSizes.md),
-                children: [
-                  for (final (i, e) in l.entries.indexed)
-                    _NiveauOrdner(
-                      buchDeckId: buchDeckId,
-                      niveau: e.key,
-                      lektionen: e.value,
-                      beste: beste,
-                      offen: i == 0,
+      body: lektionen.isLoading || grammatik.isLoading
+          ? const Center(child: CircularProgressIndicator())
+          : lektionen.when(
+              loading: () => const SizedBox.shrink(),
+              error: (e, _) => Center(child: Text('$e')),
+              data: (l) => l.isEmpty && deckGrammatik.isEmpty
+                  ? Center(child: Text(AppL10n.t(context, 'lektion_keine')))
+                  : ListView(
+                      padding: const EdgeInsets.all(AppSizes.md),
+                      children: [
+                        if (deckGrammatik.isNotEmpty && l.isNotEmpty)
+                          _Bereich('Wörter und Sätze',
+                              AppL10n.t(context, 'pruefung_karten')),
+                        for (final (i, e) in l.entries.indexed)
+                          _NiveauOrdner(
+                            buchDeckId: buchDeckId,
+                            niveau: e.key,
+                            lektionen: e.value,
+                            beste: beste,
+                            // Mit zwei Bereichen alles zu: beide sind sofort
+                            // zu sehen.
+                            offen: i == 0 && deckGrammatik.isEmpty,
+                          ),
+                        if (deckGrammatik.isNotEmpty) ...[
+                          _Bereich('Grammatik', AppL10n.t(context, 'gp_titel')),
+                          ...grammatikPruefungsOrdner(
+                            context,
+                            deckGrammatik,
+                            katalog: ref
+                                .watch(grammatikKatalogProvider)
+                                .valueOrNull,
+                            beste: besteGrammatikErgebnisse(ergebnisse),
+                          ),
+                        ],
+                      ],
                     ),
-                ],
-              ),
-      ),
+            ),
     );
   }
+}
+
+/// Überschrift über den Ordnern eines Bereichs (Karten · Grammatik).
+class _Bereich extends StatelessWidget {
+  const _Bereich(this.titleDe, this.titel);
+  final String titleDe;
+  final String titel;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+        key: ValueKey('pruefung_bereich_$titleDe'),
+        padding: const EdgeInsets.fromLTRB(
+            AppSizes.xs, AppSizes.sm, AppSizes.xs, AppSizes.sm),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(titleDe,
+                textDirection: TextDirection.ltr,
+                style: Theme.of(context)
+                    .textTheme
+                    .titleMedium
+                    ?.copyWith(fontWeight: FontWeight.w800)),
+            Text(titel, style: Theme.of(context).textTheme.bodySmall),
+          ],
+        ),
+      );
 }
 
 /// Ein Niveau-Ordner mit den Lektionen dieses Niveaus.

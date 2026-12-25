@@ -12,12 +12,16 @@ import '../../../core/widgets/vox_badge.dart';
 class PruefungsOrdner extends StatelessWidget {
   const PruefungsOrdner({
     super.key,
+    this.bereich = 'lektion',
     required this.niveau,
     required this.anzahl,
     required this.gemacht,
     required this.offen,
     required this.children,
   });
+
+  /// Vorsilbe des Schlüssels: `lektion` (Karten) oder `grammatik`.
+  final String bereich;
 
   /// '' = ohne Niveau.
   final String niveau;
@@ -33,7 +37,7 @@ class PruefungsOrdner extends StatelessWidget {
         clipBehavior: Clip.antiAlias,
         margin: const EdgeInsets.only(bottom: AppSizes.sm),
         child: ExpansionTile(
-          key: ValueKey('lektion_niveau_$niveau'),
+          key: ValueKey('${bereich}_niveau_$niveau'),
           initiallyExpanded: offen,
           shape: const Border(),
           leading: niveau.isEmpty

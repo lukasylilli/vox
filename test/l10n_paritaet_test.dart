@@ -60,6 +60,7 @@ void main() {
     'pomo_sound_sub',
     // G7a — Grammatik-Übungen (2026-09-16)
     'grammatik_ansicht',
+    'pruefung_karten',
     'ls_grammatik',
     'ls_uebung',
     'ls_pruefung',
