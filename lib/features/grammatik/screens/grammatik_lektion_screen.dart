@@ -12,7 +12,9 @@ import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_empty_state.dart';
+import '../controllers/grammar_catalog_controller.dart';
 import '../controllers/grammatik_lektion_controller.dart';
+import '../../../features/pruefungen/widgets/uebungen_link.dart' show grammatikVonDeck;
 import '../models/beispiel_uebungen.dart';
 import '../models/grammatik_lektion.dart';
 import '../../../core/widgets/deutsch_text.dart';
@@ -53,6 +55,13 @@ class _LektionView extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    // Niveau und Nummer wie im Katalog.
+    final ort = ref
+        .watch(grammatikKatalogProvider)
+        .valueOrNull
+        ?.eintraege
+        .where((e) => e.slug == lek.slug)
+        .firstOrNull;
     return Scaffold(
       appBar: AppBar(title: DeutschText(lek.titleDe, ganzeZeile: false)),
       body: ListView(
@@ -65,22 +74,23 @@ class _LektionView extends ConsumerWidget {
                   color: Theme.of(context).colorScheme.onSurfaceVariant,
                 ),
           ),
-          if (lek.levels.isNotEmpty) ...[
+          if (ort != null) ...[
             const SizedBox(height: 8),
             Wrap(
               spacing: 6,
-              children: lek.levels
-                  .map((n) => Chip(
-                        label: Text(n),
-                        visualDensity: VisualDensity.compact,
-                      ))
-                  .toList(),
+              children: [
+                for (final t in [
+                  ort.niveau.toUpperCase(),
+                  'Lektion ${ort.nummer}',
+                ])
+                  Chip(
+                    label: Text(t),
+                    visualDensity: VisualDensity.compact,
+                  ),
+              ],
             ),
           ],
           const SizedBox(height: AppSizes.md),
-
-          // ── G7a: Übungen (oben kurz, unten groß) ─────────────────
-          _UebungStart(slug: lek.slug, gross: false),
 
           // ── Erklärblöcke ─────────────────────────────────────────
           ...lek.explanationBlocks.map((b) => _Block(b)),
@@ -100,8 +110,9 @@ class _LektionView extends ConsumerWidget {
             ...lek.examples.map((e) => _ExampleTile(e)),
           ],
 
-          // ── G7a: Übungen nach dem Lesen ──────────────────────────
-          _UebungStart(slug: lek.slug, gross: true),
+          // ── Übungen dieser Lektion: am Ende, nicht vom Deck aus (dort
+          // steht der Knopf eine Seite davor; Lukas 2026-12-25)
+          if (!grammatikVonDeck(context)) _UebungStart(slug: lek.slug),
 
           // ── Verwandte Lektionen ──────────────────────────────────
           if (lek.relatedSlugs.isNotEmpty) ...[
@@ -124,9 +135,8 @@ int uebungenProDurchgang(GrammatikLektion lek, int quellUebungen) =>
 
 /// Knopf „Diese Lektion üben (n)" — nur, wenn die Lektion Übungen hat.
 class _UebungStart extends ConsumerWidget {
-  const _UebungStart({required this.slug, required this.gross});
+  const _UebungStart({required this.slug});
   final String slug;
-  final bool gross;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -142,23 +152,13 @@ class _UebungStart extends ConsumerWidget {
     // Übungsseite — dieselben Übungen in Prüfungen::Übungen, nur diese Lektion.
     void los() => context.push(AppRoutes.uebungenGrammatik(slug));
     return Padding(
-      padding: EdgeInsets.only(
-          top: gross ? AppSizes.md : 0, bottom: AppSizes.md),
-      child: gross
-          ? VoxButton.primary(
-              label: label,
-              icon: Icons.edit_note_rounded,
-              expand: true,
-              onPressed: los,
-            )
-          : Align(
-              alignment: AlignmentDirectional.centerStart,
-              child: VoxButton.tonal(
-                label: label,
-                icon: Icons.edit_note_rounded,
-                onPressed: los,
-              ),
-            ),
+      padding: const EdgeInsets.symmetric(vertical: AppSizes.md),
+      child: VoxButton.primary(
+        label: label,
+        icon: Icons.edit_note_rounded,
+        expand: true,
+        onPressed: los,
+      ),
     );
   }
 }

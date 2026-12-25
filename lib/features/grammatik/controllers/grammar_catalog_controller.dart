@@ -8,6 +8,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/grammar_catalog.dart';
+import '../models/grammatik_filter.dart';
 
 // ── Katalog ───────────────────────────────────────────────────────────────────
 
@@ -49,3 +50,20 @@ class GrammatikSortModeNotifier extends StateNotifier<GrammatikSortMode> {
 final grammatikSortModeProvider =
     StateNotifierProvider<GrammatikSortModeNotifier, GrammatikSortMode>(
         (_) => GrammatikSortModeNotifier());
+
+// ── Filter (Niveau · Thema · Lektion · Deck · Prüfung, Lukas 2026-12-25) ─────
+
+class GrammatikFilterNotifier extends StateNotifier<GrammatikFilter> {
+  GrammatikFilterNotifier() : super(GrammatikFilter.leer);
+
+  void umschalten(GrammatikBereich b, String wert) =>
+      state = state.umschalten(b, wert);
+
+  void allesLoeschen() => state = GrammatikFilter.leer;
+}
+
+/// Gilt, solange der Bereich offen ist (autoDispose): neu geöffnet beginnt
+/// er bei den Niveaus.
+final grammatikFilterProvider = StateNotifierProvider.autoDispose<
+    GrammatikFilterNotifier,
+    GrammatikFilter>((_) => GrammatikFilterNotifier());

@@ -8,6 +8,7 @@ import '../../features/home/screens/home_screen.dart';
 import '../../features/leitner/screens/deck_screen.dart';
 import '../../features/grammatik/screens/grammar_exercise_screen.dart';
 import '../../features/grammatik/screens/grammar_quiz_screen.dart';
+import '../../features/grammatik/screens/grammatik_filter_screen.dart';
 import '../../features/grammatik/screens/grammatik_home_screen.dart';
 import '../../features/grammatik/screens/grammatik_katalog_screen.dart';
 import '../../features/grammatik/screens/grammatik_lektion_screen.dart';
@@ -19,6 +20,7 @@ import '../../features/auswendiglernen/screens/auswendiglernen_home_screen.dart'
 import '../../features/pruefungen/screens/exam_simulation_screen.dart';
 import '../../features/pruefungen/screens/exam_type_screen.dart';
 import '../../features/pruefungen/screens/pruefungen_home_screen.dart';
+import '../../features/pruefungen/screens/pruefungen_pruefung_screen.dart';
 import '../../features/pruefungen/screens/uebungen_filter_screen.dart';
 import '../../features/pruefungen/screens/uebungen_screen.dart';
 import '../../features/selbstlernen/screens/leitfaden_screen.dart';
@@ -215,6 +217,11 @@ final appRouter = GoRouter(
           ],
         ),
         GoRoute(
+          path   : 'filter',
+          builder: (ctx, state) => GrammatikFilterScreen(
+              suche: state.uri.queryParameters['suche'] ?? ''),
+        ),
+        GoRoute(
           path   : 'katalog/:view/:key',
           builder: (ctx, state) => GrammatikKatalogScreen(
             view : state.pathParameters['view']!,
@@ -407,7 +414,16 @@ final appRouter = GoRouter(
               builder: (ctx, state) => UebungenFilterScreen(
                   suche: state.uri.queryParameters['suche'] ?? ''),
             ),
+            GoRoute(
+              path   : 'ordner',
+              builder: (ctx, state) => UebungenOrdnerScreen(
+                  id: state.uri.queryParameters['id'] ?? ''),
+            ),
           ],
+        ),
+        GoRoute(
+          path   : 'pruefung',
+          builder: (ctx, _) => const PruefungenPruefungScreen(),
         ),
         GoRoute(
           path   : ':type',

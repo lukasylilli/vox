@@ -96,25 +96,60 @@ const standardPraefixSubdecks = {
   'doppelform': 'Doppelformen',
 };
 
-/// «Übungen» — EINE Sammlung Übungen, im Leitner IMMER zuerst nach Niveau
-/// (feste Regel Lukas 2026-12-22, docs/zukunft/UEBUNGEN.md «🗂️ پوشه‌بندی»):
-///   Übungen › A1 … C2                         (genau diese sechs Ordner)
-///     › <Deck> A2 › Lektion n                 (Wort-Übungen des Decks)
-///     › <Deck> A2 › Quiz · Lektion n          (feste Übungen des Decks)
-///     › Weitere Wörter A2 › Lektion n         (Karten ohne Deck)
-///     › Grammatik A2 › <Grammatik-Lektion>
+/// «Übungen» — EINE Sammlung Übungen, im Leitner UND in Prüfungen::Übungen
+/// in denselben Ordnern: immer zuerst das Niveau, darin die Bereiche (feste
+/// Regel Lukas 2026-12-22 und 2026-12-25,
+/// docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md):
+///   Übungen › A1 … C2                           (genau diese sechs Ordner)
+///     › Grammatik › Lektion n · <Titel>         (Nummer wie im Bereich
+///                                                Grammatik)
+///     › Auswendiglernen › <Deck> A2 › Lektion n (Wort-Übungen des Decks)
+///                       › <Deck> A2 › Quiz · Lektion n (feste Übungen)
+///     › Wörter › Lektion n                      (Karten ohne Deck)
+/// Später dazu: Prüfungsübungen je Anbieter (ÖSD, Goethe …).
 /// Hat ein Deck Übungen auf mehreren Niveaus, hat es in jedem Niveau einen
-/// eigenen Ordner, und das Niveau steht im Namen; sonst nur den Namen. Eine
+/// eigenen Ordner, und das Niveau steht im Namen; sonst nur den Namen (die
+/// Prüfungs-Decks: [uebungenPruefungsDecks]). Eine
 /// Karte, die zu zwei Decks gehört, liegt in beiden Ordnern (ein
 /// Fortschritt). Geübt werden hier NUR Übungen, nie die Wortkarte
 /// («Bedeutung») — leitner_controller.dart. Der Katalog
 /// (pruefungen/data/uebungen_katalog.dart) liest die Lektionen hier ab.
+/// Die ids der Ordner sind älter als die Bereiche und bleiben, damit die
+/// Einstellungen der Nutzer gültig bleiben: `…:a2:<deck>` liegt unter
+/// `…:a2:auswendiglernen`, «Wörter» hat die id `…:a2:weitere`.
 const standardUebungenName = 'Übungen';
 const standardUebungenSchluessel = 'uebungen';
 
-/// Ordner für Übungskarten, die in keinem Deck (Buch) liegen.
+/// Bereich «Wörter»: Übungskarten, die in keinem Deck (Buch) liegen.
 const uebungenOhneDeck = 'weitere';
-const uebungenOhneDeckName = 'Weitere Wörter';
+const uebungenOhneDeckName = 'Wörter';
+
+/// Bereich «Auswendiglernen»: die Decks eines Niveaus.
+const uebungenAuswendig = 'auswendiglernen';
+const uebungenAuswendigName = 'Auswendiglernen';
+
+/// Prüfungs-Decks: in ihrem eigenen Niveau heißt der Ordner kurz «ÖSD
+/// Redemittel» (Lukas 2026-12-25 — nicht nur «ÖSD», so heißen später die
+/// Prüfungsübungen); einzelne Karten anderer Niveaus liegen dort unter dem
+/// vollen Deck-Namen («Goethe B2 Redemittel»).
+const uebungenPruefungsDecks = <String, ({String niveau, String name})>{
+  'redemittel_goethe_b2': (niveau: 'b2', name: 'Goethe Redemittel'),
+  'redemittel_oesd_b2': (niveau: 'b2', name: 'ÖSD Redemittel'),
+  'redemittel_oesd_c1': (niveau: 'c1', name: 'ÖSD Redemittel'),
+};
+
+/// Name des Ordners eines Decks im Niveau [niveau]; [mehrere] = das Deck hat
+/// Übungen auf mehreren Niveaus.
+String uebungenDeckOrdnerName(String deck, String name, String niveau,
+    {required bool mehrere}) {
+  final p = uebungenPruefungsDecks[deck];
+  if (p != null) return p.niveau == niveau ? p.name : name;
+  return mehrere ? '$name ${niveau.toUpperCase()}' : name;
+}
+
+/// «Lektion 3 · Nebensätze» — Ordner einer Grammatik-Lektion.
+String uebungenGrammatikOrdnerName(int nummer, String titel) =>
+    nummer > 0 ? 'Lektion $nummer · $titel' : titel;
 
 /// Gehört das Deck (samt Lektionen/Teilen) zu «Übungen»?
 bool istUebungenDeck(String id) =>
@@ -405,7 +440,8 @@ StandardDecks standardDecksBerechnen({
   return StandardDecks(mitLektionen, lektionWoerter, gruppen, uebungenJeNiveau);
 }
 
-/// Baut «Übungen › Niveau › Deck › Lektion» (Regel: [standardUebungenName]).
+/// Baut «Übungen › Niveau › Bereich › Deck › Lektion» (Regel:
+/// [standardUebungenName]).
 /// Wurzel und Niveaus sind echte Decks (Zeile in der Datenbank), alles
 /// darunter virtuell und «erben»: stellt der Nutzer A2 auf Wiederholung,
 /// zählen alle Decks von A2.
@@ -425,7 +461,8 @@ void _uebungenOrdner({
   final fest = <String, Map<String, Map<String, (String, List<String>)>>>{};
   final einheiten = <String, Map<String, int>>{};
   final gesehen = <String>{};
-  for (final f in feste) {
+  // Grammatik in der Reihenfolge der Lektionsnummern.
+  for (final f in festeGeordnet(feste)) {
     if (!festeGruppen.containsKey(f.gruppe) ||
         !_niveaus.contains(f.niveau) ||
         !gesehen.add(f.schluessel)) {
@@ -435,7 +472,8 @@ void _uebungenOrdner({
     final String name;
     if (f.gruppe == festeGruppeGrammatik) {
       unter = f.unter;
-      name = f.unterName.isEmpty ? f.unter : f.unterName;
+      name = uebungenGrammatikOrdnerName(
+          f.nummer, f.unterName.isEmpty ? f.unter : f.unterName);
     } else {
       final e = einheiten['${f.gruppe}|${f.niveau}'] ??= {};
       final n = e.putIfAbsent(f.einheit, () => e.length) ~/ lektionGroesse + 1;
@@ -464,40 +502,62 @@ void _uebungenOrdner({
   }
   if (wort.isEmpty && fest.isEmpty) return;
 
-  // Ordner in einem Niveau: Decks, weitere Wörter, Grammatik, übrige Quiz.
-  final namen = <String, String>{
+  // Bereiche in einem Niveau: Grammatik · Auswendiglernen (Decks: Bücher,
+  // dann übrige Quiz) · Wörter.
+  final deckNamen = <String, String>{
     for (final b in buecher) b.id: b.name,
-    uebungenOhneDeck: uebungenOhneDeckName,
     for (final MapEntry(:key, :value) in festeGruppen.entries)
-      if (!buchIds.contains(key)) key: value,
+      if (key != festeGruppeGrammatik && !buchIds.contains(key)) key: value,
   };
   bool gibtEs(String n, String thema) =>
       (wort[n]?.containsKey(thema) ?? false) ||
       (fest[n]?.containsKey(thema) ?? false);
+  StandardDeck ordner(String id, String name, String eltern, int ordnung) =>
+      StandardDeck(id, name, eltern: eltern, ordnung: ordnung, virtuell: true);
+
+  /// Inhalt eines Ordners: Lektionen der Wort-Übungen, dahinter die festen.
+  void inhalt(String id, String n, String thema) {
+    if (wort[n]?[thema] case final l?) lektionen(id, l);
+    var q = 0;
+    for (final e
+        in (fest[n]?[thema] ?? const <String, (String, List<String>)>{})
+            .entries) {
+      final fid = '$id:${e.key}';
+      // Hinter Teilen und Lektionen des Decks.
+      decks.add(ordner(fid, e.value.$1, id, 1000 + q++));
+      woerter[fid] = e.value.$2;
+    }
+  }
 
   decks.add(const StandardDeck(wurzel, standardUebungenName, ordnung: 1006));
   for (final (i, n) in _niveaus.indexed) {
-    if (!namen.keys.any((t) => gibtEs(n, t))) continue;
+    final hier = [for (final d in deckNamen.keys) if (gibtEs(n, d)) d];
+    final grammatik = gibtEs(n, festeGruppeGrammatik);
+    final rest = gibtEs(n, uebungenOhneDeck);
+    if (hier.isEmpty && !grammatik && !rest) continue;
     final nid = '$wurzel:$n';
     decks.add(StandardDeck(nid, n.toUpperCase(), eltern: wurzel, ordnung: i));
-    for (final (k, MapEntry(key: thema, value: name))
-        in namen.entries.indexed) {
-      if (!gibtEs(n, thema)) continue;
-      final id = '$nid:$thema';
-      final mehrere = _niveaus.where((x) => gibtEs(x, thema)).length > 1;
-      decks.add(StandardDeck(id, mehrere ? '$name ${n.toUpperCase()}' : name,
-          eltern: nid, ordnung: k, virtuell: true));
-      if (wort[n]?[thema] case final l?) lektionen(id, l);
-      var q = 0;
-      for (final e in (fest[n]?[thema] ??
-              const <String, (String, List<String>)>{})
-          .entries) {
-        final fid = '$id:${e.key}';
-        // Hinter Teilen und Lektionen des Decks.
-        decks.add(StandardDeck(fid, e.value.$1,
-            eltern: id, ordnung: 1000 + q++, virtuell: true));
-        woerter[fid] = e.value.$2;
+    if (grammatik) {
+      const g = festeGruppeGrammatik;
+      decks.add(ordner('$nid:$g', festeGruppen[g]!, nid, 0));
+      inhalt('$nid:$g', n, g);
+    }
+    if (hier.isNotEmpty) {
+      final aid = '$nid:$uebungenAuswendig';
+      decks.add(ordner(aid, uebungenAuswendigName, nid, 1));
+      for (final (k, d) in hier.indexed) {
+        final mehrere = _niveaus.where((x) => gibtEs(x, d)).length > 1;
+        decks.add(ordner(
+            '$nid:$d',
+            uebungenDeckOrdnerName(d, deckNamen[d]!, n, mehrere: mehrere),
+            aid,
+            k));
+        inhalt('$nid:$d', n, d);
       }
+    }
+    if (rest) {
+      decks.add(ordner('$nid:$uebungenOhneDeck', uebungenOhneDeckName, nid, 9));
+      inhalt('$nid:$uebungenOhneDeck', n, uebungenOhneDeck);
     }
   }
 }

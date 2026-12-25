@@ -195,21 +195,6 @@ class GrammatikGeruest extends StatelessWidget {
             child: Text(zusammenfassung,
                 style: theme.textTheme.bodyMedium?.copyWith(height: 1.7)),
           ),
-        if (!vomDeck) ...[
-          if (uebungsThema case final thema?)
-            Card(
-              key: ValueKey('thema_deck_uebungen_$thema'),
-              margin: const EdgeInsets.only(bottom: AppSizes.sm),
-              child: ListTile(
-                leading: const Icon(Icons.fitness_center_rounded),
-                title: Text(AppL10n.t(context, 'thema_uebungen')),
-                subtitle: uebungsTitel.isEmpty ? null : Text(uebungsTitel),
-                trailing: const Icon(Icons.chevron_right_rounded),
-                onTap: () => context.push(AppRoutes.uebungenThema(thema)),
-              ),
-            ),
-          ...weitereUebungen,
-        ],
         if (spezial.isNotEmpty)
           _Ordner(
             id: 'spezial',
@@ -230,6 +215,22 @@ class GrammatikGeruest extends StatelessWidget {
             offen: i == 0,
             kinder: [for (final a in k.abschnitte) _AbschnittKachel(a)],
           ),
+        // Übungen am Ende der Seite (Lukas 2026-12-25).
+        if (!vomDeck) ...[
+          if (uebungsThema case final thema?)
+            Card(
+              key: ValueKey('thema_deck_uebungen_$thema'),
+              margin: const EdgeInsets.only(bottom: AppSizes.sm),
+              child: ListTile(
+                leading: const Icon(Icons.fitness_center_rounded),
+                title: Text(AppL10n.t(context, 'thema_uebungen')),
+                subtitle: uebungsTitel.isEmpty ? null : Text(uebungsTitel),
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () => context.push(AppRoutes.uebungenThema(thema)),
+              ),
+            ),
+          ...weitereUebungen,
+        ],
       ],
     );
   }

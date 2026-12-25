@@ -7,7 +7,7 @@
 //          Übung und ist hier NICHT betroffen; umgezogen werden nur die
 //          EINSTELLUNGEN (Wiederholung/Notizbuch, Limits), damit begonnene
 //          Übungen weiter drankommen. Rein (ohne Flutter, ohne Datenbank).
-import '../../pruefungen/data/feste_uebungen.dart' show festeGruppen;
+import '../../pruefungen/data/feste_uebungen.dart' show festeGruppeGrammatik, festeGruppen;
 import 'standard_decks.dart';
 
 final _alteLektion = RegExp(r'^std:uebungen:([abc][12]):([lt])(\d+)$');
@@ -66,4 +66,31 @@ List<String> neueUebungenDecks(
       ],
   };
   return [for (final k in kandidaten) if (da.contains(k)) k];
+}
+
+final _lektionVorn = RegExp(r'^Lektion \d+ · ');
+
+/// Name eines Übungs-Ordners, dessen Zeile der Nutzer schon in der Datenbank
+/// hat ([gespeichert]): ein selbst vergebener Name bleibt; ein früherer Name
+/// der App weicht dem heutigen ([heute]) — «Grammatik B1» ⇒ «Grammatik»,
+/// «Nebensätze» ⇒ «Lektion 5 · Nebensätze» (die Nummer kann sich mit jeder
+/// neuen Lektion ändern), «Weitere Wörter A1» ⇒ «Wörter».
+String uebungenOrdnerName(String id, String gespeichert, String heute) {
+  if (gespeichert == heute) return heute;
+  final t = id.split(':');
+  final deck = t.length > 3 ? t[3] : '';
+  final niveau = t.length > 2 ? t[2].toUpperCase() : '';
+  final ohneNiveau = gespeichert.endsWith(' $niveau')
+      ? gespeichert.substring(0, gespeichert.length - niveau.length - 1)
+      : gespeichert;
+  final frueher = switch (deck) {
+    _ when t.length == 5 && deck == festeGruppeGrammatik =>
+      gespeichert.replaceFirst(_lektionVorn, '') ==
+          heute.replaceFirst(_lektionVorn, ''),
+    _ when t.length != 4 => false,
+    festeGruppeGrammatik => ohneNiveau == 'Grammatik',
+    uebungenOhneDeck => ohneNiveau == 'Weitere Wörter',
+    _ => ohneNiveau == festeGruppen[deck],
+  };
+  return frueher ? heute : gespeichert;
 }

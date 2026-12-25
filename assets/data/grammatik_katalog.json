@@ -1,1523 +1,190 @@
 {
- "version": 1,
- "updated": "2026-09-16",
- "themen": [
-  {
-   "id": "verben",
-   "de": "Verben",
-   "fa": "فعل",
-   "en": "Verbs"
-  },
-  {
-   "id": "tempus",
-   "de": "Tempus",
-   "fa": "زمان‌ها",
-   "en": "Tenses"
-  },
-  {
-   "id": "passiv",
-   "de": "Passiv",
-   "fa": "مجهول",
-   "en": "Passive Voice"
-  },
-  {
-   "id": "konjunktiv",
-   "de": "Konjunktiv",
-   "fa": "کونیونکتیو",
-   "en": "Subjunctive"
-  },
-  {
-   "id": "verbergaenzungen",
-   "de": "Verbergänzungen",
-   "fa": "متمم فعل",
-   "en": "Verb Complements"
-  },
-  {
-   "id": "ergaenzungssaetze",
-   "de": "Ergänzungssätze",
-   "fa": "جملات متممی",
-   "en": "Complement Clauses"
-  },
-  {
-   "id": "nomen",
-   "de": "Nomen",
-   "fa": "اسم",
-   "en": "Nouns"
-  },
-  {
-   "id": "artikel",
-   "de": "Artikel",
-   "fa": "آرتیکل",
-   "en": "Articles"
-  },
-  {
-   "id": "adjektive",
-   "de": "Adjektive",
-   "fa": "صفت",
-   "en": "Adjectives"
-  },
-  {
-   "id": "adverbien",
-   "de": "Adverbien",
-   "fa": "قید",
-   "en": "Adverbs"
-  },
-  {
-   "id": "pronomen",
-   "de": "Pronomen",
-   "fa": "ضمیر",
-   "en": "Pronouns"
-  },
-  {
-   "id": "praepositionen",
-   "de": "Präpositionen",
-   "fa": "حرف‌اضافه",
-   "en": "Prepositions"
-  },
-  {
-   "id": "satzlehre",
-   "de": "Satzlehre",
-   "fa": "ساختار جمله",
-   "en": "Sentence Structure"
-  },
-  {
-   "id": "nebensaetze",
-   "de": "Nebensätze",
-   "fa": "جملات وابسته",
-   "en": "Subordinate Clauses"
-  },
-  {
-   "id": "wendungen",
-   "de": "Feste Verbindungen & Redemittel",
-   "fa": "ترکیب‌های ثابت و عبارت‌های کاربردی",
-   "en": "Fixed Expressions"
-  }
- ],
- "satzglieder": [
-  {
-   "id": "praedikat",
-   "de": "Prädikat & Verbformen",
-   "fa": "گزاره و شکل‌های فعل",
-   "en": "Predicate & verb forms"
-  },
-  {
-   "id": "ergaenzungen",
-   "de": "Ergänzungen — Subjekt & Objekte",
-   "fa": "متمم‌ها — نهاد و مفعول‌ها",
-   "en": "Complements — subject & objects"
-  },
-  {
-   "id": "nominalgruppe",
-   "de": "Nominalgruppe — Nomen, Artikel, Pronomen",
-   "fa": "گروه اسمی — اسم، آرتیکل، ضمیر",
-   "en": "Noun phrase — nouns, articles, pronouns"
-  },
-  {
-   "id": "attribute",
-   "de": "Attribute",
-   "fa": "وابسته‌های اسم — صفت و بند موصولی",
-   "en": "Attributes"
-  },
-  {
-   "id": "angaben",
-   "de": "Angaben — Ort, Zeit, Art",
-   "fa": "قیدها و توضیحات جمله",
-   "en": "Adverbials — place, time, manner"
-  },
-  {
-   "id": "satzverbindung",
-   "de": "Satzverbindung & Nebensätze",
-   "fa": "پیوند جمله‌ها",
-   "en": "Clause linking & subordinate clauses"
-  },
-  {
-   "id": "sonstiges",
-   "de": "Wendungen & Sonstiges",
-   "fa": "عبارت‌ها و سایر",
-   "en": "Expressions & other"
-  }
- ],
- "eintraege": [
-  {
-   "slug": "konjugation-praesens",
-   "de": "Konjugation im Präsens",
-   "fa": "صرف فعل در زمان حال",
-   "en": "Conjugation in Present Tense",
-   "niveaus": [
-    "a1"
-   ],
-   "thema": "verben",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/konjugation-praesens",
-   "lektion": 1
-  },
-  {
-   "slug": "verb-sein",
-   "de": "Das Verb 'sein'",
-   "fa": "فعل «sein» (بودن)",
-   "en": "The Verb 'sein' (to be)",
-   "niveaus": [
-    "a1"
-   ],
-   "thema": "verben",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/verb-sein",
-   "lektion": 2
-  },
-  {
-   "slug": "verb-haben",
-   "de": "Das Verb 'haben'",
-   "fa": "فعل «haben» (داشتن)",
-   "en": "The Verb 'haben' (to have)",
-   "niveaus": [
-    "a1"
-   ],
-   "thema": "verben",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/verb-haben",
-   "lektion": 3
-  },
-  {
-   "slug": "regelmaessige-verben",
-   "de": "Regelmäßige Verben",
-   "fa": "افعال باقاعده",
-   "en": "Regular Verbs",
-   "niveaus": [
-    "a1"
-   ],
-   "thema": "verben",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/regelmaessige-verben",
-   "lektion": 4
-  },
-  {
-   "slug": "trennbare-verben",
-   "de": "Trennbare Verben",
-   "fa": "افعال جداشدنی",
-   "en": "Separable Verbs",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "verben",
-   "satzglied": "praedikat",
-   "route": "/trennbar/grammar",
-   "lektion": 5
-  },
-  {
-   "slug": "modalverben",
-   "de": "Modalverben",
-   "fa": "افعال وجهی",
-   "en": "Modal Verbs",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "verben",
-   "satzglied": "praedikat",
-   "route": "/modalverben/grammar",
-   "lektion": 6
-  },
-  {
-   "slug": "positionsverben",
-   "de": "Positionsverben (liegen · legen …)",
-   "fa": "افعال موقعیت (liegen · legen …)",
-   "en": "Position verbs (liegen · legen …)",
-   "niveaus": [
-    "a1",
-    "a2",
-    "b1"
-   ],
-   "thema": "verben",
-   "satzglied": "praedikat",
-   "route": "/positionsverben/grammar",
-   "lektion": null
-  },
-  {
-   "slug": "modalverben-vertiefung",
-   "de": "Modalverben – Vertiefung",
-   "fa": "افعال وجهی – پیشرفته",
-   "en": "Modal Verbs – Advanced",
-   "niveaus": [
-    "b1",
-    "b2",
-    "c1"
-   ],
-   "thema": "verben",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/modalverben-vertiefung",
-   "lektion": 86
-  },
-  {
-   "slug": "imperativ",
-   "de": "Der Imperativ",
-   "fa": "حالت امری",
-   "en": "The Imperative",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "verben",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/imperativ",
-   "lektion": 7
-  },
-  {
-   "slug": "perfekt",
-   "de": "Das Perfekt",
-   "fa": "زمان Perfekt (گذشتهٔ نقلی)",
-   "en": "The Perfect Tense",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "tempus",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/perfekt",
-   "lektion": 8
-  },
-  {
-   "slug": "nominativergaenzung",
-   "de": "Die Nominativergänzung",
-   "fa": "متمم Nominativ",
-   "en": "The Nominative Complement",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "verbergaenzungen",
-   "satzglied": "ergaenzungen",
-   "route": "/grammatik/lektion/nominativergaenzung",
-   "lektion": 9
-  },
-  {
-   "slug": "akkusativergaenzung",
-   "de": "Die Akkusativergänzung",
-   "fa": "متمم Akkusativ",
-   "en": "The Accusative Complement",
-   "niveaus": [
-    "a1"
-   ],
-   "thema": "verbergaenzungen",
-   "satzglied": "ergaenzungen",
-   "route": "/grammatik/lektion/akkusativergaenzung",
-   "lektion": 10
-  },
-  {
-   "slug": "genusbestimmung",
-   "de": "Genusbestimmung",
-   "fa": "تشخیص جنسیت دستوری اسم",
-   "en": "Determining Grammatical Gender",
-   "niveaus": [
-    "a1"
-   ],
-   "thema": "nomen",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/genusbestimmung",
-   "lektion": 11
-  },
-  {
-   "slug": "pluralbildung",
-   "de": "Die Pluralbildung",
-   "fa": "ساخت شکل جمع اسم",
-   "en": "Forming the Plural",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "nomen",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/pluralbildung",
-   "lektion": 12
-  },
-  {
-   "slug": "bestimmter-unbestimmter-artikel",
-   "de": "Bestimmter und unbestimmter Artikel",
-   "fa": "آرتیکل معین و نامعین",
-   "en": "Definite and Indefinite Article",
-   "niveaus": [
-    "a1"
-   ],
-   "thema": "artikel",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/bestimmter-unbestimmter-artikel",
-   "lektion": 13
-  },
-  {
-   "slug": "possessivartikel",
-   "de": "Der Possessivartikel",
-   "fa": "آرتیکل ملکی",
-   "en": "The Possessive Article",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "artikel",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/possessivartikel",
-   "lektion": 14
-  },
-  {
-   "slug": "zahlwoerter",
-   "de": "Zahlwörter",
-   "fa": "اعداد",
-   "en": "Numerals",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "adjektive",
-   "satzglied": "attribute",
-   "route": "/grammatik/lektion/zahlwoerter",
-   "lektion": 15
-  },
-  {
-   "slug": "lokaladverbien",
-   "de": "Lokaladverbien",
-   "fa": "قید مکان",
-   "en": "Adverbs of Place",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "adverbien",
-   "satzglied": "angaben",
-   "route": "/grammatik/lektion/lokaladverbien",
-   "lektion": 16
-  },
-  {
-   "slug": "temporaladverbien",
-   "de": "Temporaladverbien",
-   "fa": "قید زمان",
-   "en": "Adverbs of Time",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "adverbien",
-   "satzglied": "angaben",
-   "route": "/grammatik/lektion/temporaladverbien",
-   "lektion": 17
-  },
-  {
-   "slug": "personalpronomen",
-   "de": "Personalpronomen",
-   "fa": "ضمیر شخصی",
-   "en": "Personal Pronouns",
-   "niveaus": [
-    "a1"
-   ],
-   "thema": "pronomen",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/personalpronomen",
-   "lektion": 18
-  },
-  {
-   "slug": "praepositionen-akkusativ",
-   "de": "Präpositionen mit Akkusativ",
-   "fa": "حرف‌اضافه با Akkusativ",
-   "en": "Prepositions with the Accusative",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "praepositionen",
-   "satzglied": "angaben",
-   "route": "/grammatik/lektion/praepositionen-akkusativ",
-   "lektion": 19
-  },
-  {
-   "slug": "praepositionen-dativ",
-   "de": "Präpositionen mit Dativ",
-   "fa": "حرف‌اضافه با Dativ",
-   "en": "Prepositions with the Dative",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "praepositionen",
-   "satzglied": "angaben",
-   "route": "/grammatik/lektion/praepositionen-dativ",
-   "lektion": 20
-  },
-  {
-   "slug": "fragewoerter",
-   "de": "Fragewörter",
-   "fa": "کلمات پرسشی",
-   "en": "Question Words",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "satzlehre",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/fragewoerter",
-   "lektion": 21
-  },
-  {
-   "slug": "die-vier-faelle",
-   "de": "Die vier Fälle (Kasus)",
-   "fa": "چهار حالت دستوری (Kasus)",
-   "en": "The Four Cases",
-   "niveaus": [
-    "a1",
-    "a2",
-    "b1"
-   ],
-   "thema": "satzlehre",
-   "satzglied": "ergaenzungen",
-   "route": "/grammatik/thema/kasus",
-   "lektion": 22
-  },
-  {
-   "slug": "negation-verneinung",
-   "de": "Negation (Verneinung)",
-   "fa": "نفی (Verneinung)",
-   "en": "Negation",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "satzlehre",
-   "satzglied": "angaben",
-   "route": "/grammatik/lektion/negation-verneinung",
-   "lektion": 23
-  },
-  {
-   "slug": "satzarten",
-   "de": "Satzarten",
-   "fa": "انواع جمله",
-   "en": "Sentence Types",
-   "niveaus": [
-    "a1",
-    "a2"
-   ],
-   "thema": "satzlehre",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/satzarten",
-   "lektion": 24
-  },
-  {
-   "slug": "unregelmaessige-verben",
-   "de": "Unregelmäßige Verben",
-   "fa": "افعال بی‌قاعده",
-   "en": "Irregular Verbs",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "verben",
-   "satzglied": "praedikat",
-   "route": "/unregelm-verben/grammar",
-   "lektion": 25
-  },
-  {
-   "slug": "reflexive-verben",
-   "de": "Reflexive Verben",
-   "fa": "افعال انعکاسی",
-   "en": "Reflexive Verbs",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "verben",
-   "satzglied": "praedikat",
-   "route": "/reflexiv/grammar",
-   "lektion": 26
-  },
-  {
-   "slug": "praeteritum",
-   "de": "Das Präteritum",
-   "fa": "زمان Präteritum (گذشتهٔ ساده)",
-   "en": "The Simple Past (Präteritum)",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "tempus",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/praeteritum",
-   "lektion": 27
-  },
-  {
-   "slug": "hoeflichkeit-konjunktiv",
-   "de": "Höflichkeit mit Konjunktiv II",
-   "fa": "مؤدبانه‌گویی با کونیونکتیو II",
-   "en": "Politeness with Konjunktiv II",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "konjunktiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/hoeflichkeit-konjunktiv",
-   "lektion": 28
-  },
-  {
-   "slug": "dativergaenzung",
-   "de": "Die Dativergänzung",
-   "fa": "متمم Dativ",
-   "en": "The Dative Complement",
-   "niveaus": [
-    "a2"
-   ],
-   "thema": "verbergaenzungen",
-   "satzglied": "ergaenzungen",
-   "route": "/grammatik/lektion/dativergaenzung",
-   "lektion": 29
-  },
-  {
-   "slug": "dativ-akkusativ-ergaenzung",
-   "de": "Dativ- und Akkusativergänzung",
-   "fa": "متمم دوگانهٔ Dativ و Akkusativ",
-   "en": "Dative and Accusative Complement",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "verbergaenzungen",
-   "satzglied": "ergaenzungen",
-   "route": "/grammatik/lektion/dativ-akkusativ-ergaenzung",
-   "lektion": 30
-  },
-  {
-   "slug": "dass-saetze",
-   "de": "Dass-Sätze",
-   "fa": "جملات متممی با «dass»",
-   "en": "Dass-Clauses",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "ergaenzungssaetze",
-   "satzglied": "ergaenzungen",
-   "route": "/grammatik/lektion/dass-saetze",
-   "lektion": 31
-  },
-  {
-   "slug": "indirekte-fragesaetze",
-   "de": "Indirekte Fragesätze",
-   "fa": "سؤالات غیرمستقیم",
-   "en": "Indirect Questions",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "ergaenzungssaetze",
-   "satzglied": "ergaenzungen",
-   "route": "/grammatik/lektion/indirekte-fragesaetze",
-   "lektion": 32
-  },
-  {
-   "slug": "komposita",
-   "de": "Komposita",
-   "fa": "اسم‌های مرکب",
-   "en": "Compound Nouns",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "nomen",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/komposita",
-   "lektion": 33
-  },
-  {
-   "slug": "nullartikel",
-   "de": "Der Nullartikel",
-   "fa": "بدون آرتیکل (Nullartikel)",
-   "en": "The Zero Article",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "artikel",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/nullartikel",
-   "lektion": 34
-  },
-  {
-   "slug": "demonstrativartikel",
-   "de": "Der Demonstrativartikel",
-   "fa": "آرتیکل اشاره",
-   "en": "The Demonstrative Article",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "artikel",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/demonstrativartikel",
-   "lektion": 35
-  },
-  {
-   "slug": "indefinitartikel",
-   "de": "Der Indefinitartikel",
-   "fa": "آرتیکل نامعین کمّی",
-   "en": "The Indefinite Quantity Article",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "artikel",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/indefinitartikel",
-   "lektion": 36
-  },
-  {
-   "slug": "interrogativartikel",
-   "de": "Der Interrogativartikel",
-   "fa": "آرتیکل پرسشی",
-   "en": "The Interrogative Article",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "artikel",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/interrogativartikel",
-   "lektion": 37
-  },
-  {
-   "slug": "adjektivdeklination",
-   "de": "Die Adjektivdeklination",
-   "fa": "صرف صفت (Adjektivdeklination)",
-   "en": "Adjective Declension",
-   "niveaus": [
-    "a2",
-    "b1",
-    "b2"
-   ],
-   "thema": "adjektive",
-   "satzglied": "attribute",
-   "route": "/grammatik/lektion/adjektivdeklination",
-   "lektion": 38
-  },
-  {
-   "slug": "komparativ-superlativ",
-   "de": "Komparativ und Superlativ",
-   "fa": "صفت تفضیلی و عالی",
-   "en": "Comparative and Superlative",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "adjektive",
-   "satzglied": "attribute",
-   "route": "/grammatik/lektion/komparativ-superlativ",
-   "lektion": 39
-  },
-  {
-   "slug": "modaladverbien",
-   "de": "Modaladverbien",
-   "fa": "قید حالت/کیفیت",
-   "en": "Adverbs of Manner",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "adverbien",
-   "satzglied": "angaben",
-   "route": "/grammatik/lektion/modaladverbien",
-   "lektion": 40
-  },
-  {
-   "slug": "indefinitpronomen",
-   "de": "Indefinitpronomen",
-   "fa": "ضمیر نامعین",
-   "en": "Indefinite Pronouns",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "pronomen",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/indefinitpronomen",
-   "lektion": 41
-  },
-  {
-   "slug": "wechselpraepositionen",
-   "de": "Wechselpräpositionen",
-   "fa": "حرف‌اضافهٔ دوگانه (Wechselpräpositionen)",
-   "en": "Two-Way Prepositions",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "praepositionen",
-   "satzglied": "angaben",
-   "route": "/grammatik/lektion/wechselpraepositionen",
-   "lektion": 42
-  },
-  {
-   "slug": "lokale-temporale-praepositionen",
-   "de": "Lokale und temporale Präpositionen",
-   "fa": "حرف‌اضافهٔ مکانی و زمانی",
-   "en": "Local and Temporal Prepositions",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "praepositionen",
-   "satzglied": "angaben",
-   "route": "/grammatik/lektion/lokale-temporale-praepositionen",
-   "lektion": 43
-  },
-  {
-   "slug": "konjunktionen",
-   "de": "Konjunktionen (koordinierend)",
-   "fa": "حروف ربط هم‌پایه‌ساز",
-   "en": "Coordinating Conjunctions",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "satzlehre",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/konjunktionen",
-   "lektion": 44
-  },
-  {
-   "slug": "nebensaetze-einfuehrung",
-   "de": "Einführung in Nebensätze",
-   "fa": "مقدمهٔ جملات وابسته (Nebensätze)",
-   "en": "Introduction to Subordinate Clauses",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "satzlehre",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/nebensaetze-einfuehrung",
-   "lektion": 45
-  },
-  {
-   "slug": "kausalsaetze",
-   "de": "Kausalsätze",
-   "fa": "جملات علّی (بیان دلیل)",
-   "en": "Causal Clauses",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/kausalsaetze",
-   "lektion": 46
-  },
-  {
-   "slug": "konditionalsaetze",
-   "de": "Konditionalsätze (real)",
-   "fa": "جملات شرطی (واقعی)",
-   "en": "Real Conditional Clauses",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/konditionalsaetze",
-   "lektion": 47
-  },
-  {
-   "slug": "wenn-als",
-   "de": "Wenn oder als?",
-   "fa": "تفاوت «wenn» و «als»",
-   "en": "Wenn or als?",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/wenn-als",
-   "lektion": 48
-  },
-  {
-   "slug": "waehrend-temporal",
-   "de": "Während (temporal)",
-   "fa": "«während» (به‌معنای زمانی)",
-   "en": "Während (temporal)",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/waehrend-temporal",
-   "lektion": 49
-  },
-  {
-   "slug": "bevor-nachdem",
-   "de": "Bevor und nachdem",
-   "fa": "«bevor» و «nachdem»",
-   "en": "Bevor and nachdem",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/bevor-nachdem",
-   "lektion": 50
-  },
-  {
-   "slug": "plusquamperfekt",
-   "de": "Das Plusquamperfekt",
-   "fa": "زمان ماقبل ماضی (Plusquamperfekt)",
-   "en": "The Past Perfect (Plusquamperfekt)",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "tempus",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/plusquamperfekt",
-   "lektion": 51
-  },
-  {
-   "slug": "futur-1",
-   "de": "Das Futur I",
-   "fa": "زمان آیندهٔ ساده (Futur I)",
-   "en": "The Future Tense (Futur I)",
-   "niveaus": [
-    "b1"
-   ],
-   "thema": "tempus",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/futur-1",
-   "lektion": 52
-  },
-  {
-   "slug": "vorgangspassiv",
-   "de": "Das Vorgangspassiv",
-   "fa": "مجهول جریانی (Vorgangspassiv)",
-   "en": "The Process Passive",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "passiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/vorgangspassiv",
-   "lektion": 53
-  },
-  {
-   "slug": "zustandspassiv",
-   "de": "Das Zustandspassiv",
-   "fa": "مجهول حالتی (Zustandspassiv)",
-   "en": "The State Passive",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "passiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/zustandspassiv",
-   "lektion": 54
-  },
-  {
-   "slug": "konjunktiv-2-gegenwart",
-   "de": "Konjunktiv II – Gegenwart",
-   "fa": "کونیونکتیو II — زمان حال",
-   "en": "Konjunktiv II – Present",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "konjunktiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/konjunktiv-2-gegenwart",
-   "lektion": 55
-  },
-  {
-   "slug": "wunschsaetze",
-   "de": "Wunschsätze",
-   "fa": "جملات آرزویی",
-   "en": "Wish Sentences",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "konjunktiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/wunschsaetze",
-   "lektion": 56
-  },
-  {
-   "slug": "irreale-bedingungssaetze",
-   "de": "Irreale Bedingungssätze",
-   "fa": "جملات شرطی غیرواقعی",
-   "en": "Unreal Conditional Sentences",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "konjunktiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/irreale-bedingungssaetze",
-   "lektion": 57
-  },
-  {
-   "slug": "praepositionalergaenzung",
-   "de": "Die Präpositionalergänzung",
-   "fa": "متمم حرف‌اضافه‌ای",
-   "en": "The Prepositional Complement",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "verbergaenzungen",
-   "satzglied": "ergaenzungen",
-   "route": "/grammatik/lektion/praepositionalergaenzung",
-   "lektion": 58
-  },
-  {
-   "slug": "infinitivsaetze",
-   "de": "Infinitivsätze mit 'zu'",
-   "fa": "جملات مصدری با «zu»",
-   "en": "Infinitive Clauses with 'zu'",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "ergaenzungssaetze",
-   "satzglied": "ergaenzungen",
-   "route": "/grammatik/lektion/infinitivsaetze",
-   "lektion": 59
-  },
-  {
-   "slug": "n-deklination",
-   "de": "Die n-Deklination",
-   "fa": "صرف اسم با -n (n-Deklination)",
-   "en": "The n-Declension",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "nomen",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/n-deklination",
-   "lektion": 60
-  },
-  {
-   "slug": "genitiv",
-   "de": "Der Genitiv",
-   "fa": "حالت Genitiv (مالکیت)",
-   "en": "The Genitive Case",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "nomen",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/genitiv",
-   "lektion": 61
-  },
-  {
-   "slug": "partizipien-als-adjektive",
-   "de": "Partizipien als Adjektive",
-   "fa": "Partizip به‌عنوان صفت",
-   "en": "Participles as Adjectives",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "adjektive",
-   "satzglied": "attribute",
-   "route": "/grammatik/lektion/partizipien-als-adjektive",
-   "lektion": 62
-  },
-  {
-   "slug": "partikeln",
-   "de": "Partikeln (Modalpartikeln)",
-   "fa": "واژه‌های تأکیدی (Partikeln)",
-   "en": "Modal Particles",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "adverbien",
-   "satzglied": "angaben",
-   "route": "/grammatik/lektion/partikeln",
-   "lektion": 63
-  },
-  {
-   "slug": "demonstrativpronomen",
-   "de": "Demonstrativpronomen",
-   "fa": "ضمیر اشاره",
-   "en": "Demonstrative Pronouns",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "pronomen",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/demonstrativpronomen",
-   "lektion": 64
-  },
-  {
-   "slug": "relativpronomen-relativsaetze",
-   "de": "Relativpronomen und Relativsätze",
-   "fa": "ضمیر موصولی و جملات موصولی",
-   "en": "Relative Pronouns and Relative Clauses",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "pronomen",
-   "satzglied": "attribute",
-   "route": "/grammatik/lektion/relativpronomen-relativsaetze",
-   "lektion": 65
-  },
-  {
-   "slug": "pronomen-es",
-   "de": "Das Pronomen 'es'",
-   "fa": "ضمیر «es»",
-   "en": "The Pronoun 'es'",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "pronomen",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/pronomen-es",
-   "lektion": 66
-  },
-  {
-   "slug": "praepositionen-genitiv",
-   "de": "Präpositionen mit Genitiv",
-   "fa": "حرف‌اضافه با Genitiv",
-   "en": "Prepositions with the Genitive",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "praepositionen",
-   "satzglied": "angaben",
-   "route": "/grammatik/lektion/praepositionen-genitiv",
-   "lektion": 67
-  },
-  {
-   "slug": "attribute",
-   "de": "Attribute",
-   "fa": "صفات و وابسته‌های توصیفی (Attribute)",
-   "en": "Attributes",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "satzlehre",
-   "satzglied": "attribute",
-   "route": "/grammatik/lektion/attribute",
-   "lektion": 68
-  },
-  {
-   "slug": "satzverbindende-adverbien",
-   "de": "Satzverbindende Adverbien",
-   "fa": "قیدهای ربطی",
-   "en": "Connecting Adverbs",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "satzlehre",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/satzverbindende-adverbien",
-   "lektion": 69
-  },
-  {
-   "slug": "angaben",
-   "de": "Angaben",
-   "fa": "قیدهای اضافی (Angaben)",
-   "en": "Adjuncts (Angaben)",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "satzlehre",
-   "satzglied": "angaben",
-   "route": "/grammatik/lektion/angaben",
-   "lektion": 70
-  },
-  {
-   "slug": "konzessivsaetze",
-   "de": "Konzessivsätze",
-   "fa": "جملات امتیازی/تقابلی (وجود مانع)",
-   "en": "Concessive Clauses",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/konzessivsaetze",
-   "lektion": 71
-  },
-  {
-   "slug": "finalsaetze",
-   "de": "Finalsätze",
-   "fa": "جملات هدف (غایی)",
-   "en": "Purpose Clauses",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/finalsaetze",
-   "lektion": 72
-  },
-  {
-   "slug": "adversativsaetze",
-   "de": "Adversativsätze",
-   "fa": "جملات تقابلی",
-   "en": "Adversative Clauses",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/adversativsaetze",
-   "lektion": 73
-  },
-  {
-   "slug": "seitdem-sobald",
-   "de": "Seitdem und sobald",
-   "fa": "«seitdem» و «sobald»",
-   "en": "Seitdem and sobald",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/seitdem-sobald",
-   "lektion": 74
-  },
-  {
-   "slug": "solange-bis",
-   "de": "Solange und bis",
-   "fa": "«solange» و «bis»",
-   "en": "Solange and bis",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/solange-bis",
-   "lektion": 75
-  },
-  {
-   "slug": "futur-2",
-   "de": "Das Futur II",
-   "fa": "زمان آیندهٔ کامل (Futur II)",
-   "en": "The Future Perfect (Futur II)",
-   "niveaus": [
-    "b2",
-    "c1"
-   ],
-   "thema": "tempus",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/futur-2",
-   "lektion": 76
-  },
-  {
-   "slug": "passiversatz",
-   "de": "Passiversatzformen",
-   "fa": "جایگزین‌های مجهول",
-   "en": "Passive Substitutes",
-   "niveaus": [
-    "b2",
-    "c1"
-   ],
-   "thema": "passiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/passiversatz",
-   "lektion": 77
-  },
-  {
-   "slug": "nicht-passivfaehige-verben",
-   "de": "Nicht passivfähige Verben",
-   "fa": "افعال غیرقابل‌مجهول‌شدن",
-   "en": "Verbs That Cannot Form the Passive",
-   "niveaus": [
-    "b2"
-   ],
-   "thema": "passiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/nicht-passivfaehige-verben",
-   "lektion": 78
-  },
-  {
-   "slug": "konjunktiv-2-vergangenheit",
-   "de": "Konjunktiv II – Vergangenheit",
-   "fa": "کونیونکتیو II — زمان گذشته",
-   "en": "Konjunktiv II – Past",
-   "niveaus": [
-    "b2",
-    "c1"
-   ],
-   "thema": "konjunktiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/konjunktiv-2-vergangenheit",
-   "lektion": 79
-  },
-  {
-   "slug": "irreale-vergleichssaetze",
-   "de": "Irreale Vergleichssätze",
-   "fa": "جملات مقایسه‌ای غیرواقعی",
-   "en": "Unreal Comparative Clauses",
-   "niveaus": [
-    "b2",
-    "c1"
-   ],
-   "thema": "konjunktiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/irreale-vergleichssaetze",
-   "lektion": 80
-  },
-  {
-   "slug": "nominalisierung",
-   "de": "Nominalisierung",
-   "fa": "اسم‌سازی از فعل و صفت",
-   "en": "Nominalization",
-   "niveaus": [
-    "b2",
-    "c1"
-   ],
-   "thema": "nomen",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/nominalisierung",
-   "lektion": 81
-  },
-  {
-   "slug": "adjektive-als-nomen",
-   "de": "Adjektive als Nomen",
-   "fa": "صفت به‌جای اسم",
-   "en": "Adjectives as nouns",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "nomen",
-   "satzglied": "nominalgruppe",
-   "route": "/grammatik/lektion/adjektive-als-nomen",
-   "lektion": 85
-  },
-  {
-   "slug": "modalsaetze",
-   "de": "Modalsätze",
-   "fa": "جملات حالت/شیوه",
-   "en": "Modal Clauses",
-   "niveaus": [
-    "b2",
-    "c1"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/modalsaetze",
-   "lektion": 82
-  },
-  {
-   "slug": "konsekutivsaetze",
-   "de": "Konsekutivsätze",
-   "fa": "جملات نتیجه‌ای",
-   "en": "Consecutive Clauses",
-   "niveaus": [
-    "b2",
-    "c1"
-   ],
-   "thema": "nebensaetze",
-   "satzglied": "satzverbindung",
-   "route": "/grammatik/lektion/konsekutivsaetze",
-   "lektion": 83
-  },
-  {
-   "slug": "konjunktiv-1",
-   "de": "Konjunktiv I – Indirekte Rede",
-   "fa": "کونیونکتیو I — نقل قول غیرمستقیم",
-   "en": "Konjunktiv I – Reported Speech",
-   "niveaus": [
-    "c1",
-    "c2"
-   ],
-   "thema": "konjunktiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/lektion/konjunktiv-1",
-   "lektion": 84
-  },
-  {
-   "slug": "tempusformen-ueberblick",
-   "de": "Tempusformen im Überblick",
-   "fa": "کدام زمان برای کدام کار؟",
-   "en": "Tenses at a Glance",
-   "niveaus": [
-    "a2",
-    "b1",
-    "b2"
-   ],
-   "thema": "tempus",
-   "satzglied": "praedikat",
-   "route": "/grammatik/thema/tempusformen",
-   "lektion": null
-  },
-  {
-   "slug": "passiv-ueberblick",
-   "de": "Passiv im Überblick",
-   "fa": "مجهول — ساخت، es، ۶ نوع مجهول",
-   "en": "Passive at a Glance",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "passiv",
-   "satzglied": "praedikat",
-   "route": "/grammatik/thema/passiv",
-   "lektion": null
-  },
-  {
-   "slug": "zu-dass",
-   "de": "zu und dass",
-   "fa": "دو فعل در یک جمله — zu، dass، um...zu، damit",
-   "en": "zu and dass",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "ergaenzungssaetze",
-   "satzglied": "ergaenzungen",
-   "route": "/grammatik/thema/zu-dass",
-   "lektion": null
-  },
-  {
-   "slug": "konnektoren",
-   "de": "Konnektoren",
-   "fa": "کانکتورها و روابط جمله‌ای",
-   "en": "Connectors",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "satzlehre",
-   "satzglied": "satzverbindung",
-   "route": "/konnektoren/grammar",
-   "lektion": null
-  },
-  {
-   "slug": "dativ-verben",
-   "de": "Dativ- und Akkusativ-Verben",
-   "fa": "افعال با Dativ و Akkusativ",
-   "en": "Dative and Accusative Verbs",
-   "niveaus": [
-    "a2",
-    "b1"
-   ],
-   "thema": "verbergaenzungen",
-   "satzglied": "ergaenzungen",
-   "route": "/dativ-verben/grammar",
-   "lektion": null
-  },
-  {
-   "slug": "verb-praep",
-   "de": "Verben mit Präpositionen",
-   "fa": "افعال با حرف اضافه‌ی ثابت",
-   "en": "Verbs with Prepositions",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "praepositionen",
-   "satzglied": "ergaenzungen",
-   "route": "/verb-praep/grammar",
-   "lektion": null
-  },
-  {
-   "slug": "praepositionen-cluster",
-   "de": "Präpositionen-Cluster (Verb/Adjektiv/Nomen)",
-   "fa": "فعل/صفت/اسم با حرف اضافه",
-   "en": "Preposition Clusters (Verb/Adjective/Noun)",
-   "niveaus": [
-    "b1",
-    "b2"
-   ],
-   "thema": "praepositionen",
-   "satzglied": "ergaenzungen",
-   "route": "/praepositionen/grammar",
-   "lektion": null
-  },
-  {
-   "slug": "nvv",
-   "de": "Nomen-Verb-Verbindungen",
-   "fa": "ترکیب‌های اسم-فعل (NVV)",
-   "en": "Noun-Verb Combinations",
-   "niveaus": [
-    "a2",
-    "b1",
-    "b2",
-    "c1"
-   ],
-   "thema": "wendungen",
-   "satzglied": "praedikat",
-   "route": "/nvv/grammar",
-   "lektion": null
-  },
-  {
-   "slug": "redemittel-1010",
-   "de": "Redemittel (1010)",
-   "fa": "آموزش ردمیتل‌ها: الگوهای جمله، لحن، همه‌ی موضوع‌ها و نمونه‌متن‌ها",
-   "en": "Redemittel: Sentence Patterns, Tone, All Topics and Sample Texts",
-   "niveaus": [
-    "a2",
-    "b1",
-    "b2",
-    "c1"
-   ],
-   "thema": "wendungen",
-   "satzglied": "sonstiges",
-   "route": "/redemittel-1010/grammar",
-   "lektion": null
-  },
-  {
-   "slug": "redemittel-goethe-b2",
-   "de": "Goethe-Zertifikat B2: Redemittel und Prüfung",
-   "fa": "آموزش آزمون Goethe B2: ردمیتل‌ها، نمونه‌متن‌ها و گرامر",
-   "en": "Goethe B2 Exam: Phrases, Sample Texts and Grammar",
-   "niveaus": [
-    "b2"
-   ],
-   "thema": "wendungen",
-   "satzglied": "sonstiges",
-   "route": "/redemittel-goethe-b2/grammar",
-   "lektion": null
-  },
-  {
-   "slug": "redemittel-oesd-b2",
-   "de": "ÖSD B2: Redemittel und Prüfung",
-   "fa": "آموزش آزمون ÖSD B2: ردمیتل‌ها، نمونه‌متن‌ها و گرامر",
-   "en": "ÖSD B2 Exam: Phrases, Sample Texts and Grammar",
-   "niveaus": [
-    "b2"
-   ],
-   "thema": "wendungen",
-   "satzglied": "sonstiges",
-   "route": "/redemittel-oesd-b2/grammar",
-   "lektion": null
-  },
-  {
-   "slug": "redemittel-oesd-c1",
-   "de": "ÖSD C1: Redemittel und Prüfung",
-   "fa": "آموزش آزمون ÖSD C1: ردمیتل‌ها، نمونه‌متن‌ها و گرامر",
-   "en": "ÖSD C1 Exam: Phrases, Sample Texts and Grammar",
-   "niveaus": [
-    "c1"
-   ],
-   "thema": "wendungen",
-   "satzglied": "sonstiges",
-   "route": "/redemittel-oesd-c1/grammar",
-   "lektion": null
-  }
- ]
+  "version": 1,
+  "updated": "2026-12-25",
+  "themen": [
+    {"id": "verben", "de": "Verben", "fa": "فعل", "en": "Verbs"},
+    {"id": "tempus", "de": "Tempus", "fa": "زمان‌ها", "en": "Tenses"},
+    {"id": "passiv", "de": "Passiv", "fa": "مجهول", "en": "Passive Voice"},
+    {"id": "konjunktiv", "de": "Konjunktiv", "fa": "کونیونکتیو", "en": "Subjunctive"},
+    {"id": "verbergaenzungen", "de": "Verbergänzungen", "fa": "متمم فعل", "en": "Verb Complements"},
+    {"id": "ergaenzungssaetze", "de": "Ergänzungssätze", "fa": "جملات متممی", "en": "Complement Clauses"},
+    {"id": "nomen", "de": "Nomen", "fa": "اسم", "en": "Nouns"},
+    {"id": "artikel", "de": "Artikel", "fa": "آرتیکل", "en": "Articles"},
+    {"id": "adjektive", "de": "Adjektive", "fa": "صفت", "en": "Adjectives"},
+    {"id": "adverbien", "de": "Adverbien", "fa": "قید", "en": "Adverbs"},
+    {"id": "pronomen", "de": "Pronomen", "fa": "ضمیر", "en": "Pronouns"},
+    {"id": "praepositionen", "de": "Präpositionen", "fa": "حرف‌اضافه", "en": "Prepositions"},
+    {"id": "satzlehre", "de": "Satzlehre", "fa": "ساختار جمله", "en": "Sentence Structure"},
+    {"id": "nebensaetze", "de": "Nebensätze", "fa": "جملات وابسته", "en": "Subordinate Clauses"},
+    {"id": "wendungen", "de": "Feste Verbindungen & Redemittel", "fa": "ترکیب‌های ثابت و عبارت‌های کاربردی", "en": "Fixed Expressions"}
+  ],
+  "schlagwoerter": [
+    {"id": "nominativ", "thema": "satzlehre", "de": "Nominativ", "fa": "حالت Nominativ", "en": "Nominative"},
+    {"id": "akkusativ", "thema": "satzlehre", "de": "Akkusativ", "fa": "حالت Akkusativ", "en": "Accusative"},
+    {"id": "dativ", "thema": "satzlehre", "de": "Dativ", "fa": "حالت Dativ", "en": "Dative"},
+    {"id": "genitiv", "thema": "satzlehre", "de": "Genitiv", "fa": "حالت Genitiv", "en": "Genitive"},
+    {"id": "praesens", "thema": "tempus", "de": "Präsens", "fa": "زمان حال", "en": "Present tense"},
+    {"id": "perfekt", "thema": "tempus", "de": "Perfekt", "fa": "Perfekt (گذشته)", "en": "Perfect"},
+    {"id": "praeteritum", "thema": "tempus", "de": "Präteritum", "fa": "Präteritum (گذشته‌ی ساده)", "en": "Simple past"},
+    {"id": "plusquamperfekt", "thema": "tempus", "de": "Plusquamperfekt", "fa": "Plusquamperfekt (ماقبل گذشته)", "en": "Past perfect"},
+    {"id": "futur", "thema": "tempus", "de": "Futur", "fa": "زمان آینده", "en": "Future"},
+    {"id": "modalverben", "thema": "verben", "de": "Modalverben", "fa": "افعال وجهی", "en": "Modal verbs"},
+    {"id": "trennbar", "thema": "verben", "de": "Trennbare Verben", "fa": "افعال جداشدنی", "en": "Separable verbs"},
+    {"id": "reflexiv", "thema": "verben", "de": "Reflexive Verben", "fa": "افعال انعکاسی", "en": "Reflexive verbs"},
+    {"id": "unregelmaessig", "thema": "verben", "de": "Unregelmäßige Verben", "fa": "افعال بی‌قاعده", "en": "Irregular verbs"},
+    {"id": "positionsverben", "thema": "verben", "de": "Positionsverben", "fa": "افعال مکان و جابه‌جایی", "en": "Position verbs"},
+    {"id": "verb_praeposition", "thema": "praepositionen", "de": "Verb + Präposition", "fa": "فعل + حرف اضافه", "en": "Verb + preposition"},
+    {"id": "imperativ", "thema": "verben", "de": "Imperativ", "fa": "حالت امری", "en": "Imperative"},
+    {"id": "passiv", "thema": "passiv", "de": "Passiv", "fa": "مجهول", "en": "Passive"},
+    {"id": "konjunktiv_2", "thema": "konjunktiv", "de": "Konjunktiv II", "fa": "Konjunktiv II", "en": "Konjunktiv II"},
+    {"id": "konjunktiv_1", "thema": "konjunktiv", "de": "Konjunktiv I · Indirekte Rede", "fa": "Konjunktiv I و نقل قول", "en": "Konjunktiv I · Reported speech"},
+    {"id": "infinitiv", "thema": "ergaenzungssaetze", "de": "Infinitiv mit zu", "fa": "مصدر با zu", "en": "Infinitive with zu"},
+    {"id": "nomen", "thema": "nomen", "de": "Nomen", "fa": "اسم", "en": "Nouns"},
+    {"id": "artikel", "thema": "artikel", "de": "Artikel", "fa": "آرتیکل", "en": "Articles"},
+    {"id": "pronomen", "thema": "pronomen", "de": "Pronomen", "fa": "ضمیر", "en": "Pronouns"},
+    {"id": "adjektive", "thema": "adjektive", "de": "Adjektive", "fa": "صفت", "en": "Adjectives"},
+    {"id": "adverbien", "thema": "adverbien", "de": "Adverbien", "fa": "قید", "en": "Adverbs"},
+    {"id": "partikeln", "thema": "adverbien", "de": "Partikeln", "fa": "واژه‌های تأکیدی", "en": "Particles"},
+    {"id": "praepositionen", "thema": "praepositionen", "de": "Präpositionen", "fa": "حرف اضافه", "en": "Prepositions"},
+    {"id": "wechselpraepositionen", "thema": "praepositionen", "de": "Wechselpräpositionen", "fa": "حرف اضافه‌ی دوگانه", "en": "Two-way prepositions"},
+    {"id": "satzbau", "thema": "satzlehre", "de": "Satzbau", "fa": "ساختار جمله", "en": "Sentence structure"},
+    {"id": "fragen", "thema": "satzlehre", "de": "Fragen", "fa": "جمله‌ی سؤالی", "en": "Questions"},
+    {"id": "negation", "thema": "satzlehre", "de": "Negation", "fa": "منفی کردن", "en": "Negation"},
+    {"id": "konnektoren", "thema": "satzlehre", "de": "Konnektoren", "fa": "کلمه‌های ربط", "en": "Connectors"},
+    {"id": "nebensatz", "thema": "nebensaetze", "de": "Nebensatz", "fa": "جمله‌ی وابسته", "en": "Subordinate clause"},
+    {"id": "relativsatz", "thema": "nebensaetze", "de": "Relativsatz", "fa": "جمله‌ی موصولی", "en": "Relative clause"},
+    {"id": "grund_folge", "thema": "nebensaetze", "de": "Grund und Folge", "fa": "دلیل و نتیجه", "en": "Cause and effect"},
+    {"id": "bedingung", "thema": "nebensaetze", "de": "Bedingung", "fa": "شرط", "en": "Condition"},
+    {"id": "gegensatz", "thema": "nebensaetze", "de": "Gegensatz", "fa": "تضاد", "en": "Contrast"},
+    {"id": "ziel", "thema": "nebensaetze", "de": "Ziel und Zweck", "fa": "هدف", "en": "Purpose"},
+    {"id": "zeitsatz", "thema": "nebensaetze", "de": "Zeit im Nebensatz", "fa": "جمله‌ی زمانی", "en": "Time clauses"},
+    {"id": "nvv", "thema": "wendungen", "de": "Nomen-Verb-Verbindungen", "fa": "ترکیب اسم و فعل", "en": "Noun-verb combinations"},
+    {"id": "redemittel", "thema": "wendungen", "de": "Redemittel", "fa": "عبارت‌های کاربردی", "en": "Useful phrases"}
+  ],
+  "decks": [
+    {"id": "konnektoren", "schlagwoerter": ["konnektoren"]},
+    {"id": "dativ_akkusativ_verben", "schlagwoerter": []},
+    {"id": "reflexivverben", "schlagwoerter": ["reflexiv"]},
+    {"id": "trennbare_untrennbare_verben", "schlagwoerter": ["trennbar"]},
+    {"id": "unregelmaessige_verben", "schlagwoerter": ["unregelmaessig"]},
+    {"id": "modalverben", "schlagwoerter": ["modalverben"]},
+    {"id": "positionsverben", "schlagwoerter": ["positionsverben", "wechselpraepositionen"]},
+    {"id": "verben_mit_praepositionen", "schlagwoerter": ["verb_praeposition"]},
+    {"id": "nomen_verb_adjektiv_praeposition", "schlagwoerter": ["verb_praeposition"]},
+    {"id": "nomen_verb_verbindungen", "schlagwoerter": ["nvv"]},
+    {"id": "redemittel_1010", "schlagwoerter": ["redemittel"]},
+    {"id": "redemittel_goethe_b2", "schlagwoerter": ["redemittel"], "pruefungen": ["goethe"]},
+    {"id": "redemittel_oesd_b2", "schlagwoerter": ["redemittel"], "pruefungen": ["oesd"]},
+    {"id": "redemittel_oesd_c1", "schlagwoerter": ["redemittel"], "pruefungen": ["oesd"]}
+  ],
+  "satzglieder": [
+    {"id": "praedikat", "de": "Prädikat & Verbformen", "fa": "گزاره و شکل‌های فعل", "en": "Predicate & verb forms"},
+    {"id": "ergaenzungen", "de": "Ergänzungen — Subjekt & Objekte", "fa": "متمم‌ها — نهاد و مفعول‌ها", "en": "Complements — subject & objects"},
+    {"id": "nominalgruppe", "de": "Nominalgruppe — Nomen, Artikel, Pronomen", "fa": "گروه اسمی — اسم، آرتیکل، ضمیر", "en": "Noun phrase — nouns, articles, pronouns"},
+    {"id": "attribute", "de": "Attribute", "fa": "وابسته‌های اسم — صفت و بند موصولی", "en": "Attributes"},
+    {"id": "angaben", "de": "Angaben — Ort, Zeit, Art", "fa": "قیدها و توضیحات جمله", "en": "Adverbials — place, time, manner"},
+    {"id": "satzverbindung", "de": "Satzverbindung & Nebensätze", "fa": "پیوند جمله‌ها", "en": "Clause linking & subordinate clauses"},
+    {"id": "sonstiges", "de": "Wendungen & Sonstiges", "fa": "عبارت‌ها و سایر", "en": "Expressions & other"}
+  ],
+  "eintraege": [
+    {"slug": "konjugation-praesens", "de": "Konjugation im Präsens", "fa": "صرف فعل در زمان حال", "en": "Conjugation in Present Tense", "niveaus": ["a1"], "thema": "verben", "satzglied": "praedikat", "route": "/grammatik/lektion/konjugation-praesens", "lektion": 1, "schlagwoerter": ["praesens"]},
+    {"slug": "verb-sein", "de": "Das Verb 'sein'", "fa": "فعل «sein» (بودن)", "en": "The Verb 'sein' (to be)", "niveaus": ["a1"], "thema": "verben", "satzglied": "praedikat", "route": "/grammatik/lektion/verb-sein", "lektion": 2, "schlagwoerter": ["praesens", "unregelmaessig"]},
+    {"slug": "verb-haben", "de": "Das Verb 'haben'", "fa": "فعل «haben» (داشتن)", "en": "The Verb 'haben' (to have)", "niveaus": ["a1"], "thema": "verben", "satzglied": "praedikat", "route": "/grammatik/lektion/verb-haben", "lektion": 3, "schlagwoerter": ["praesens", "unregelmaessig"]},
+    {"slug": "regelmaessige-verben", "de": "Regelmäßige Verben", "fa": "افعال باقاعده", "en": "Regular Verbs", "niveaus": ["a1"], "thema": "verben", "satzglied": "praedikat", "route": "/grammatik/lektion/regelmaessige-verben", "lektion": 4, "schlagwoerter": ["praesens"]},
+    {"slug": "trennbare-verben", "de": "Trennbare Verben", "fa": "افعال جداشدنی", "en": "Separable Verbs", "niveaus": ["a1", "a2"], "thema": "verben", "satzglied": "praedikat", "route": "/trennbar/grammar", "lektion": 5, "schlagwoerter": ["trennbar"], "decks": ["trennbare_untrennbare_verben"]},
+    {"slug": "modalverben", "de": "Modalverben", "fa": "افعال وجهی", "en": "Modal Verbs", "niveaus": ["a1", "a2"], "thema": "verben", "satzglied": "praedikat", "route": "/modalverben/grammar", "lektion": 6, "schlagwoerter": ["modalverben"], "decks": ["modalverben"]},
+    {"slug": "positionsverben", "de": "Positionsverben (liegen · legen …)", "fa": "افعال موقعیت (liegen · legen …)", "en": "Position verbs (liegen · legen …)", "niveaus": ["a1", "a2", "b1"], "thema": "verben", "satzglied": "praedikat", "route": "/positionsverben/grammar", "lektion": null, "schlagwoerter": ["positionsverben", "wechselpraepositionen", "akkusativ", "dativ"], "decks": ["positionsverben"]},
+    {"slug": "modalverben-vertiefung", "de": "Modalverben – Vertiefung", "fa": "افعال وجهی – پیشرفته", "en": "Modal Verbs – Advanced", "niveaus": ["b1", "b2", "c1"], "thema": "verben", "satzglied": "praedikat", "route": "/grammatik/lektion/modalverben-vertiefung", "lektion": 86, "schlagwoerter": ["modalverben"], "decks": ["modalverben"]},
+    {"slug": "imperativ", "de": "Der Imperativ", "fa": "حالت امری", "en": "The Imperative", "niveaus": ["a1", "a2"], "thema": "verben", "satzglied": "praedikat", "route": "/grammatik/lektion/imperativ", "lektion": 7, "schlagwoerter": ["imperativ"]},
+    {"slug": "perfekt", "de": "Das Perfekt", "fa": "زمان Perfekt (گذشتهٔ نقلی)", "en": "The Perfect Tense", "niveaus": ["a1", "a2"], "thema": "tempus", "satzglied": "praedikat", "route": "/grammatik/lektion/perfekt", "lektion": 8, "schlagwoerter": ["perfekt"]},
+    {"slug": "nominativergaenzung", "de": "Die Nominativergänzung", "fa": "متمم Nominativ", "en": "The Nominative Complement", "niveaus": ["a1", "a2"], "thema": "verbergaenzungen", "satzglied": "ergaenzungen", "route": "/grammatik/lektion/nominativergaenzung", "lektion": 9, "schlagwoerter": ["nominativ"]},
+    {"slug": "akkusativergaenzung", "de": "Die Akkusativergänzung", "fa": "متمم Akkusativ", "en": "The Accusative Complement", "niveaus": ["a1"], "thema": "verbergaenzungen", "satzglied": "ergaenzungen", "route": "/grammatik/lektion/akkusativergaenzung", "lektion": 10, "schlagwoerter": ["akkusativ"], "decks": ["dativ_akkusativ_verben"]},
+    {"slug": "genusbestimmung", "de": "Genusbestimmung", "fa": "تشخیص جنسیت دستوری اسم", "en": "Determining Grammatical Gender", "niveaus": ["a1"], "thema": "nomen", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/genusbestimmung", "lektion": 11, "schlagwoerter": ["nomen", "artikel"]},
+    {"slug": "pluralbildung", "de": "Die Pluralbildung", "fa": "ساخت شکل جمع اسم", "en": "Forming the Plural", "niveaus": ["a1", "a2"], "thema": "nomen", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/pluralbildung", "lektion": 12, "schlagwoerter": ["nomen"]},
+    {"slug": "bestimmter-unbestimmter-artikel", "de": "Bestimmter und unbestimmter Artikel", "fa": "آرتیکل معین و نامعین", "en": "Definite and Indefinite Article", "niveaus": ["a1"], "thema": "artikel", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/bestimmter-unbestimmter-artikel", "lektion": 13, "schlagwoerter": ["artikel"]},
+    {"slug": "possessivartikel", "de": "Der Possessivartikel", "fa": "آرتیکل ملکی", "en": "The Possessive Article", "niveaus": ["a1", "a2"], "thema": "artikel", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/possessivartikel", "lektion": 14, "schlagwoerter": ["artikel", "pronomen"]},
+    {"slug": "zahlwoerter", "de": "Zahlwörter", "fa": "اعداد", "en": "Numerals", "niveaus": ["a1", "a2"], "thema": "adjektive", "satzglied": "attribute", "route": "/grammatik/lektion/zahlwoerter", "lektion": 15, "schlagwoerter": ["adjektive"]},
+    {"slug": "lokaladverbien", "de": "Lokaladverbien", "fa": "قید مکان", "en": "Adverbs of Place", "niveaus": ["a1", "a2"], "thema": "adverbien", "satzglied": "angaben", "route": "/grammatik/lektion/lokaladverbien", "lektion": 16, "schlagwoerter": ["adverbien"]},
+    {"slug": "temporaladverbien", "de": "Temporaladverbien", "fa": "قید زمان", "en": "Adverbs of Time", "niveaus": ["a1", "a2"], "thema": "adverbien", "satzglied": "angaben", "route": "/grammatik/lektion/temporaladverbien", "lektion": 17, "schlagwoerter": ["adverbien"]},
+    {"slug": "personalpronomen", "de": "Personalpronomen", "fa": "ضمیر شخصی", "en": "Personal Pronouns", "niveaus": ["a1"], "thema": "pronomen", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/personalpronomen", "lektion": 18, "schlagwoerter": ["pronomen"]},
+    {"slug": "praepositionen-akkusativ", "de": "Präpositionen mit Akkusativ", "fa": "حرف‌اضافه با Akkusativ", "en": "Prepositions with the Accusative", "niveaus": ["a1", "a2"], "thema": "praepositionen", "satzglied": "angaben", "route": "/grammatik/lektion/praepositionen-akkusativ", "lektion": 19, "schlagwoerter": ["praepositionen", "akkusativ"]},
+    {"slug": "praepositionen-dativ", "de": "Präpositionen mit Dativ", "fa": "حرف‌اضافه با Dativ", "en": "Prepositions with the Dative", "niveaus": ["a1", "a2"], "thema": "praepositionen", "satzglied": "angaben", "route": "/grammatik/lektion/praepositionen-dativ", "lektion": 20, "schlagwoerter": ["praepositionen", "dativ"]},
+    {"slug": "fragewoerter", "de": "Fragewörter", "fa": "کلمات پرسشی", "en": "Question Words", "niveaus": ["a1", "a2"], "thema": "satzlehre", "satzglied": "satzverbindung", "route": "/grammatik/lektion/fragewoerter", "lektion": 21, "schlagwoerter": ["fragen"]},
+    {"slug": "die-vier-faelle", "de": "Die vier Fälle (Kasus)", "fa": "چهار حالت دستوری (Kasus)", "en": "The Four Cases", "niveaus": ["a1", "a2", "b1"], "thema": "satzlehre", "satzglied": "ergaenzungen", "route": "/grammatik/thema/kasus", "lektion": 22, "schlagwoerter": ["nominativ", "akkusativ", "dativ", "genitiv"]},
+    {"slug": "negation-verneinung", "de": "Negation (Verneinung)", "fa": "نفی (Verneinung)", "en": "Negation", "niveaus": ["a1", "a2"], "thema": "satzlehre", "satzglied": "angaben", "route": "/grammatik/lektion/negation-verneinung", "lektion": 23, "schlagwoerter": ["negation"]},
+    {"slug": "satzarten", "de": "Satzarten", "fa": "انواع جمله", "en": "Sentence Types", "niveaus": ["a1", "a2"], "thema": "satzlehre", "satzglied": "satzverbindung", "route": "/grammatik/lektion/satzarten", "lektion": 24, "schlagwoerter": ["satzbau", "fragen"]},
+    {"slug": "unregelmaessige-verben", "de": "Unregelmäßige Verben", "fa": "افعال بی‌قاعده", "en": "Irregular Verbs", "niveaus": ["a2", "b1"], "thema": "verben", "satzglied": "praedikat", "route": "/unregelm-verben/grammar", "lektion": 25, "schlagwoerter": ["unregelmaessig"], "decks": ["unregelmaessige_verben"]},
+    {"slug": "reflexive-verben", "de": "Reflexive Verben", "fa": "افعال انعکاسی", "en": "Reflexive Verbs", "niveaus": ["a2", "b1"], "thema": "verben", "satzglied": "praedikat", "route": "/reflexiv/grammar", "lektion": 26, "schlagwoerter": ["reflexiv"], "decks": ["reflexivverben"]},
+    {"slug": "praeteritum", "de": "Das Präteritum", "fa": "زمان Präteritum (گذشتهٔ ساده)", "en": "The Simple Past (Präteritum)", "niveaus": ["a2", "b1"], "thema": "tempus", "satzglied": "praedikat", "route": "/grammatik/lektion/praeteritum", "lektion": 27, "schlagwoerter": ["praeteritum"]},
+    {"slug": "hoeflichkeit-konjunktiv", "de": "Höflichkeit mit Konjunktiv II", "fa": "مؤدبانه‌گویی با کونیونکتیو II", "en": "Politeness with Konjunktiv II", "niveaus": ["a2", "b1"], "thema": "konjunktiv", "satzglied": "praedikat", "route": "/grammatik/lektion/hoeflichkeit-konjunktiv", "lektion": 28, "schlagwoerter": ["konjunktiv_2"]},
+    {"slug": "dativergaenzung", "de": "Die Dativergänzung", "fa": "متمم Dativ", "en": "The Dative Complement", "niveaus": ["a2"], "thema": "verbergaenzungen", "satzglied": "ergaenzungen", "route": "/grammatik/lektion/dativergaenzung", "lektion": 29, "schlagwoerter": ["dativ"], "decks": ["dativ_akkusativ_verben"]},
+    {"slug": "dativ-akkusativ-ergaenzung", "de": "Dativ- und Akkusativergänzung", "fa": "متمم دوگانهٔ Dativ و Akkusativ", "en": "Dative and Accusative Complement", "niveaus": ["a2", "b1"], "thema": "verbergaenzungen", "satzglied": "ergaenzungen", "route": "/grammatik/lektion/dativ-akkusativ-ergaenzung", "lektion": 30, "schlagwoerter": ["dativ", "akkusativ"], "decks": ["dativ_akkusativ_verben"]},
+    {"slug": "dass-saetze", "de": "Dass-Sätze", "fa": "جملات متممی با «dass»", "en": "Dass-Clauses", "niveaus": ["a2", "b1"], "thema": "ergaenzungssaetze", "satzglied": "ergaenzungen", "route": "/grammatik/lektion/dass-saetze", "lektion": 31, "schlagwoerter": ["nebensatz"]},
+    {"slug": "indirekte-fragesaetze", "de": "Indirekte Fragesätze", "fa": "سؤالات غیرمستقیم", "en": "Indirect Questions", "niveaus": ["a2", "b1"], "thema": "ergaenzungssaetze", "satzglied": "ergaenzungen", "route": "/grammatik/lektion/indirekte-fragesaetze", "lektion": 32, "schlagwoerter": ["nebensatz", "fragen"]},
+    {"slug": "komposita", "de": "Komposita", "fa": "اسم‌های مرکب", "en": "Compound Nouns", "niveaus": ["a2", "b1"], "thema": "nomen", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/komposita", "lektion": 33, "schlagwoerter": ["nomen"]},
+    {"slug": "nullartikel", "de": "Der Nullartikel", "fa": "بدون آرتیکل (Nullartikel)", "en": "The Zero Article", "niveaus": ["a2", "b1"], "thema": "artikel", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/nullartikel", "lektion": 34, "schlagwoerter": ["artikel"]},
+    {"slug": "demonstrativartikel", "de": "Der Demonstrativartikel", "fa": "آرتیکل اشاره", "en": "The Demonstrative Article", "niveaus": ["a2", "b1"], "thema": "artikel", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/demonstrativartikel", "lektion": 35, "schlagwoerter": ["artikel"]},
+    {"slug": "indefinitartikel", "de": "Der Indefinitartikel", "fa": "آرتیکل نامعین کمّی", "en": "The Indefinite Quantity Article", "niveaus": ["a2", "b1"], "thema": "artikel", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/indefinitartikel", "lektion": 36, "schlagwoerter": ["artikel"]},
+    {"slug": "interrogativartikel", "de": "Der Interrogativartikel", "fa": "آرتیکل پرسشی", "en": "The Interrogative Article", "niveaus": ["a2", "b1"], "thema": "artikel", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/interrogativartikel", "lektion": 37, "schlagwoerter": ["artikel", "fragen"]},
+    {"slug": "adjektivdeklination", "de": "Die Adjektivdeklination", "fa": "صرف صفت (Adjektivdeklination)", "en": "Adjective Declension", "niveaus": ["a2", "b1", "b2"], "thema": "adjektive", "satzglied": "attribute", "route": "/grammatik/lektion/adjektivdeklination", "lektion": 38, "schlagwoerter": ["adjektive"]},
+    {"slug": "komparativ-superlativ", "de": "Komparativ und Superlativ", "fa": "صفت تفضیلی و عالی", "en": "Comparative and Superlative", "niveaus": ["a2", "b1"], "thema": "adjektive", "satzglied": "attribute", "route": "/grammatik/lektion/komparativ-superlativ", "lektion": 39, "schlagwoerter": ["adjektive"]},
+    {"slug": "modaladverbien", "de": "Modaladverbien", "fa": "قید حالت/کیفیت", "en": "Adverbs of Manner", "niveaus": ["a2", "b1"], "thema": "adverbien", "satzglied": "angaben", "route": "/grammatik/lektion/modaladverbien", "lektion": 40, "schlagwoerter": ["adverbien"]},
+    {"slug": "indefinitpronomen", "de": "Indefinitpronomen", "fa": "ضمیر نامعین", "en": "Indefinite Pronouns", "niveaus": ["a2", "b1"], "thema": "pronomen", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/indefinitpronomen", "lektion": 41, "schlagwoerter": ["pronomen"]},
+    {"slug": "wechselpraepositionen", "de": "Wechselpräpositionen", "fa": "حرف‌اضافهٔ دوگانه (Wechselpräpositionen)", "en": "Two-Way Prepositions", "niveaus": ["a2", "b1"], "thema": "praepositionen", "satzglied": "angaben", "route": "/grammatik/lektion/wechselpraepositionen", "lektion": 42, "schlagwoerter": ["wechselpraepositionen", "praepositionen", "akkusativ", "dativ"], "decks": ["positionsverben"]},
+    {"slug": "lokale-temporale-praepositionen", "de": "Lokale und temporale Präpositionen", "fa": "حرف‌اضافهٔ مکانی و زمانی", "en": "Local and Temporal Prepositions", "niveaus": ["a2", "b1"], "thema": "praepositionen", "satzglied": "angaben", "route": "/grammatik/lektion/lokale-temporale-praepositionen", "lektion": 43, "schlagwoerter": ["praepositionen"]},
+    {"slug": "konjunktionen", "de": "Konjunktionen (koordinierend)", "fa": "حروف ربط هم‌پایه‌ساز", "en": "Coordinating Conjunctions", "niveaus": ["a2", "b1"], "thema": "satzlehre", "satzglied": "satzverbindung", "route": "/grammatik/lektion/konjunktionen", "lektion": 44, "schlagwoerter": ["konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "nebensaetze-einfuehrung", "de": "Einführung in Nebensätze", "fa": "مقدمهٔ جملات وابسته (Nebensätze)", "en": "Introduction to Subordinate Clauses", "niveaus": ["a2", "b1"], "thema": "satzlehre", "satzglied": "satzverbindung", "route": "/grammatik/lektion/nebensaetze-einfuehrung", "lektion": 45, "schlagwoerter": ["nebensatz", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "kausalsaetze", "de": "Kausalsätze", "fa": "جملات علّی (بیان دلیل)", "en": "Causal Clauses", "niveaus": ["a2", "b1"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/kausalsaetze", "lektion": 46, "schlagwoerter": ["nebensatz", "grund_folge", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "konditionalsaetze", "de": "Konditionalsätze (real)", "fa": "جملات شرطی (واقعی)", "en": "Real Conditional Clauses", "niveaus": ["a2", "b1"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/konditionalsaetze", "lektion": 47, "schlagwoerter": ["nebensatz", "bedingung", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "wenn-als", "de": "Wenn oder als?", "fa": "تفاوت «wenn» و «als»", "en": "Wenn or als?", "niveaus": ["a2", "b1"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/wenn-als", "lektion": 48, "schlagwoerter": ["nebensatz", "zeitsatz", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "waehrend-temporal", "de": "Während (temporal)", "fa": "«während» (به‌معنای زمانی)", "en": "Während (temporal)", "niveaus": ["a2", "b1"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/waehrend-temporal", "lektion": 49, "schlagwoerter": ["nebensatz", "zeitsatz", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "bevor-nachdem", "de": "Bevor und nachdem", "fa": "«bevor» و «nachdem»", "en": "Bevor and nachdem", "niveaus": ["a2", "b1"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/bevor-nachdem", "lektion": 50, "schlagwoerter": ["nebensatz", "zeitsatz", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "plusquamperfekt", "de": "Das Plusquamperfekt", "fa": "زمان ماقبل ماضی (Plusquamperfekt)", "en": "The Past Perfect (Plusquamperfekt)", "niveaus": ["b1", "b2"], "thema": "tempus", "satzglied": "praedikat", "route": "/grammatik/lektion/plusquamperfekt", "lektion": 51, "schlagwoerter": ["plusquamperfekt"]},
+    {"slug": "futur-1", "de": "Das Futur I", "fa": "زمان آیندهٔ ساده (Futur I)", "en": "The Future Tense (Futur I)", "niveaus": ["b1"], "thema": "tempus", "satzglied": "praedikat", "route": "/grammatik/lektion/futur-1", "lektion": 52, "schlagwoerter": ["futur"]},
+    {"slug": "vorgangspassiv", "de": "Das Vorgangspassiv", "fa": "مجهول جریانی (Vorgangspassiv)", "en": "The Process Passive", "niveaus": ["b1", "b2"], "thema": "passiv", "satzglied": "praedikat", "route": "/grammatik/lektion/vorgangspassiv", "lektion": 53, "schlagwoerter": ["passiv"]},
+    {"slug": "zustandspassiv", "de": "Das Zustandspassiv", "fa": "مجهول حالتی (Zustandspassiv)", "en": "The State Passive", "niveaus": ["b1", "b2"], "thema": "passiv", "satzglied": "praedikat", "route": "/grammatik/lektion/zustandspassiv", "lektion": 54, "schlagwoerter": ["passiv"]},
+    {"slug": "konjunktiv-2-gegenwart", "de": "Konjunktiv II – Gegenwart", "fa": "کونیونکتیو II — زمان حال", "en": "Konjunktiv II – Present", "niveaus": ["b1", "b2"], "thema": "konjunktiv", "satzglied": "praedikat", "route": "/grammatik/lektion/konjunktiv-2-gegenwart", "lektion": 55, "schlagwoerter": ["konjunktiv_2"]},
+    {"slug": "wunschsaetze", "de": "Wunschsätze", "fa": "جملات آرزویی", "en": "Wish Sentences", "niveaus": ["b1", "b2"], "thema": "konjunktiv", "satzglied": "praedikat", "route": "/grammatik/lektion/wunschsaetze", "lektion": 56, "schlagwoerter": ["konjunktiv_2"]},
+    {"slug": "irreale-bedingungssaetze", "de": "Irreale Bedingungssätze", "fa": "جملات شرطی غیرواقعی", "en": "Unreal Conditional Sentences", "niveaus": ["b1", "b2"], "thema": "konjunktiv", "satzglied": "praedikat", "route": "/grammatik/lektion/irreale-bedingungssaetze", "lektion": 57, "schlagwoerter": ["konjunktiv_2", "bedingung", "nebensatz"]},
+    {"slug": "praepositionalergaenzung", "de": "Die Präpositionalergänzung", "fa": "متمم حرف‌اضافه‌ای", "en": "The Prepositional Complement", "niveaus": ["b1", "b2"], "thema": "verbergaenzungen", "satzglied": "ergaenzungen", "route": "/grammatik/lektion/praepositionalergaenzung", "lektion": 58, "schlagwoerter": ["verb_praeposition"], "decks": ["verben_mit_praepositionen", "nomen_verb_adjektiv_praeposition"]},
+    {"slug": "infinitivsaetze", "de": "Infinitivsätze mit 'zu'", "fa": "جملات مصدری با «zu»", "en": "Infinitive Clauses with 'zu'", "niveaus": ["b1", "b2"], "thema": "ergaenzungssaetze", "satzglied": "ergaenzungen", "route": "/grammatik/lektion/infinitivsaetze", "lektion": 59, "schlagwoerter": ["infinitiv"]},
+    {"slug": "n-deklination", "de": "Die n-Deklination", "fa": "صرف اسم با -n (n-Deklination)", "en": "The n-Declension", "niveaus": ["b1", "b2"], "thema": "nomen", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/n-deklination", "lektion": 60, "schlagwoerter": ["nomen"]},
+    {"slug": "genitiv", "de": "Der Genitiv", "fa": "حالت Genitiv (مالکیت)", "en": "The Genitive Case", "niveaus": ["b1", "b2"], "thema": "nomen", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/genitiv", "lektion": 61, "schlagwoerter": ["genitiv"]},
+    {"slug": "partizipien-als-adjektive", "de": "Partizipien als Adjektive", "fa": "Partizip به‌عنوان صفت", "en": "Participles as Adjectives", "niveaus": ["b1", "b2"], "thema": "adjektive", "satzglied": "attribute", "route": "/grammatik/lektion/partizipien-als-adjektive", "lektion": 62, "schlagwoerter": ["adjektive"]},
+    {"slug": "partikeln", "de": "Partikeln (Modalpartikeln)", "fa": "واژه‌های تأکیدی (Partikeln)", "en": "Modal Particles", "niveaus": ["b1", "b2"], "thema": "adverbien", "satzglied": "angaben", "route": "/grammatik/lektion/partikeln", "lektion": 63, "schlagwoerter": ["partikeln"]},
+    {"slug": "demonstrativpronomen", "de": "Demonstrativpronomen", "fa": "ضمیر اشاره", "en": "Demonstrative Pronouns", "niveaus": ["b1", "b2"], "thema": "pronomen", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/demonstrativpronomen", "lektion": 64, "schlagwoerter": ["pronomen"]},
+    {"slug": "relativpronomen-relativsaetze", "de": "Relativpronomen und Relativsätze", "fa": "ضمیر موصولی و جملات موصولی", "en": "Relative Pronouns and Relative Clauses", "niveaus": ["b1", "b2"], "thema": "pronomen", "satzglied": "attribute", "route": "/grammatik/lektion/relativpronomen-relativsaetze", "lektion": 65, "schlagwoerter": ["relativsatz", "nebensatz", "pronomen"]},
+    {"slug": "pronomen-es", "de": "Das Pronomen 'es'", "fa": "ضمیر «es»", "en": "The Pronoun 'es'", "niveaus": ["b1", "b2"], "thema": "pronomen", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/pronomen-es", "lektion": 66, "schlagwoerter": ["pronomen"]},
+    {"slug": "praepositionen-genitiv", "de": "Präpositionen mit Genitiv", "fa": "حرف‌اضافه با Genitiv", "en": "Prepositions with the Genitive", "niveaus": ["b1", "b2"], "thema": "praepositionen", "satzglied": "angaben", "route": "/grammatik/lektion/praepositionen-genitiv", "lektion": 67, "schlagwoerter": ["praepositionen", "genitiv"]},
+    {"slug": "attribute", "de": "Attribute", "fa": "صفات و وابسته‌های توصیفی (Attribute)", "en": "Attributes", "niveaus": ["b1", "b2"], "thema": "satzlehre", "satzglied": "attribute", "route": "/grammatik/lektion/attribute", "lektion": 68, "schlagwoerter": ["satzbau"]},
+    {"slug": "satzverbindende-adverbien", "de": "Satzverbindende Adverbien", "fa": "قیدهای ربطی", "en": "Connecting Adverbs", "niveaus": ["b1", "b2"], "thema": "satzlehre", "satzglied": "satzverbindung", "route": "/grammatik/lektion/satzverbindende-adverbien", "lektion": 69, "schlagwoerter": ["konnektoren", "adverbien"], "decks": ["konnektoren"]},
+    {"slug": "angaben", "de": "Angaben", "fa": "قیدهای اضافی (Angaben)", "en": "Adjuncts (Angaben)", "niveaus": ["b1", "b2"], "thema": "satzlehre", "satzglied": "angaben", "route": "/grammatik/lektion/angaben", "lektion": 70, "schlagwoerter": ["satzbau"]},
+    {"slug": "konzessivsaetze", "de": "Konzessivsätze", "fa": "جملات امتیازی/تقابلی (وجود مانع)", "en": "Concessive Clauses", "niveaus": ["b1", "b2"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/konzessivsaetze", "lektion": 71, "schlagwoerter": ["nebensatz", "gegensatz", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "finalsaetze", "de": "Finalsätze", "fa": "جملات هدف (غایی)", "en": "Purpose Clauses", "niveaus": ["b1", "b2"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/finalsaetze", "lektion": 72, "schlagwoerter": ["nebensatz", "ziel", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "adversativsaetze", "de": "Adversativsätze", "fa": "جملات تقابلی", "en": "Adversative Clauses", "niveaus": ["b1", "b2"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/adversativsaetze", "lektion": 73, "schlagwoerter": ["nebensatz", "gegensatz", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "seitdem-sobald", "de": "Seitdem und sobald", "fa": "«seitdem» و «sobald»", "en": "Seitdem and sobald", "niveaus": ["b1", "b2"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/seitdem-sobald", "lektion": 74, "schlagwoerter": ["nebensatz", "zeitsatz", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "solange-bis", "de": "Solange und bis", "fa": "«solange» و «bis»", "en": "Solange and bis", "niveaus": ["b1", "b2"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/solange-bis", "lektion": 75, "schlagwoerter": ["nebensatz", "zeitsatz", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "futur-2", "de": "Das Futur II", "fa": "زمان آیندهٔ کامل (Futur II)", "en": "The Future Perfect (Futur II)", "niveaus": ["b2", "c1"], "thema": "tempus", "satzglied": "praedikat", "route": "/grammatik/lektion/futur-2", "lektion": 76, "schlagwoerter": ["futur"]},
+    {"slug": "passiversatz", "de": "Passiversatzformen", "fa": "جایگزین‌های مجهول", "en": "Passive Substitutes", "niveaus": ["b2", "c1"], "thema": "passiv", "satzglied": "praedikat", "route": "/grammatik/lektion/passiversatz", "lektion": 77, "schlagwoerter": ["passiv"]},
+    {"slug": "nicht-passivfaehige-verben", "de": "Nicht passivfähige Verben", "fa": "افعال غیرقابل‌مجهول‌شدن", "en": "Verbs That Cannot Form the Passive", "niveaus": ["b2"], "thema": "passiv", "satzglied": "praedikat", "route": "/grammatik/lektion/nicht-passivfaehige-verben", "lektion": 78, "schlagwoerter": ["passiv"]},
+    {"slug": "konjunktiv-2-vergangenheit", "de": "Konjunktiv II – Vergangenheit", "fa": "کونیونکتیو II — زمان گذشته", "en": "Konjunktiv II – Past", "niveaus": ["b2", "c1"], "thema": "konjunktiv", "satzglied": "praedikat", "route": "/grammatik/lektion/konjunktiv-2-vergangenheit", "lektion": 79, "schlagwoerter": ["konjunktiv_2"]},
+    {"slug": "irreale-vergleichssaetze", "de": "Irreale Vergleichssätze", "fa": "جملات مقایسه‌ای غیرواقعی", "en": "Unreal Comparative Clauses", "niveaus": ["b2", "c1"], "thema": "konjunktiv", "satzglied": "praedikat", "route": "/grammatik/lektion/irreale-vergleichssaetze", "lektion": 80, "schlagwoerter": ["konjunktiv_2", "nebensatz"]},
+    {"slug": "nominalisierung", "de": "Nominalisierung", "fa": "اسم‌سازی از فعل و صفت", "en": "Nominalization", "niveaus": ["b2", "c1"], "thema": "nomen", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/nominalisierung", "lektion": 81, "schlagwoerter": ["nomen"]},
+    {"slug": "adjektive-als-nomen", "de": "Adjektive als Nomen", "fa": "صفت به‌جای اسم", "en": "Adjectives as nouns", "niveaus": ["b1", "b2"], "thema": "nomen", "satzglied": "nominalgruppe", "route": "/grammatik/lektion/adjektive-als-nomen", "lektion": 85, "schlagwoerter": ["nomen", "adjektive"]},
+    {"slug": "modalsaetze", "de": "Modalsätze", "fa": "جملات حالت/شیوه", "en": "Modal Clauses", "niveaus": ["b2", "c1"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/modalsaetze", "lektion": 82, "schlagwoerter": ["nebensatz", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "konsekutivsaetze", "de": "Konsekutivsätze", "fa": "جملات نتیجه‌ای", "en": "Consecutive Clauses", "niveaus": ["b2", "c1"], "thema": "nebensaetze", "satzglied": "satzverbindung", "route": "/grammatik/lektion/konsekutivsaetze", "lektion": 83, "schlagwoerter": ["nebensatz", "grund_folge", "konnektoren"], "decks": ["konnektoren"]},
+    {"slug": "konjunktiv-1", "de": "Konjunktiv I – Indirekte Rede", "fa": "کونیونکتیو I — نقل قول غیرمستقیم", "en": "Konjunktiv I – Reported Speech", "niveaus": ["c1", "c2"], "thema": "konjunktiv", "satzglied": "praedikat", "route": "/grammatik/lektion/konjunktiv-1", "lektion": 84, "schlagwoerter": ["konjunktiv_1"]},
+    {"slug": "tempusformen-ueberblick", "de": "Tempusformen im Überblick", "fa": "کدام زمان برای کدام کار؟", "en": "Tenses at a Glance", "niveaus": ["a2", "b1", "b2"], "thema": "tempus", "satzglied": "praedikat", "route": "/grammatik/thema/tempusformen", "lektion": null, "schlagwoerter": ["praesens", "perfekt", "praeteritum", "plusquamperfekt", "futur"]},
+    {"slug": "passiv-ueberblick", "de": "Passiv im Überblick", "fa": "مجهول — ساخت، es، ۶ نوع مجهول", "en": "Passive at a Glance", "niveaus": ["b1", "b2"], "thema": "passiv", "satzglied": "praedikat", "route": "/grammatik/thema/passiv", "lektion": null, "schlagwoerter": ["passiv"]},
+    {"slug": "zu-dass", "de": "zu und dass", "fa": "دو فعل در یک جمله — zu، dass، um...zu، damit", "en": "zu and dass", "niveaus": ["a2", "b1"], "thema": "ergaenzungssaetze", "satzglied": "ergaenzungen", "route": "/grammatik/thema/zu-dass", "lektion": null, "schlagwoerter": ["infinitiv", "nebensatz", "ziel"]},
+    {"slug": "konnektoren", "de": "Konnektoren", "fa": "کانکتورها و روابط جمله‌ای", "en": "Connectors", "niveaus": ["b1", "b2"], "thema": "satzlehre", "satzglied": "satzverbindung", "route": "/konnektoren/grammar", "lektion": null, "schlagwoerter": ["konnektoren", "nebensatz"], "decks": ["konnektoren"]},
+    {"slug": "dativ-verben", "de": "Dativ- und Akkusativ-Verben", "fa": "افعال با Dativ و Akkusativ", "en": "Dative and Accusative Verbs", "niveaus": ["a2", "b1"], "thema": "verbergaenzungen", "satzglied": "ergaenzungen", "route": "/dativ-verben/grammar", "lektion": null, "schlagwoerter": ["dativ", "akkusativ"], "decks": ["dativ_akkusativ_verben"]},
+    {"slug": "verb-praep", "de": "Verben mit Präpositionen", "fa": "افعال با حرف اضافه‌ی ثابت", "en": "Verbs with Prepositions", "niveaus": ["b1", "b2"], "thema": "praepositionen", "satzglied": "ergaenzungen", "route": "/verb-praep/grammar", "lektion": null, "schlagwoerter": ["verb_praeposition"], "decks": ["verben_mit_praepositionen"]},
+    {"slug": "praepositionen-cluster", "de": "Präpositionen-Cluster (Verb/Adjektiv/Nomen)", "fa": "فعل/صفت/اسم با حرف اضافه", "en": "Preposition Clusters (Verb/Adjective/Noun)", "niveaus": ["b1", "b2"], "thema": "praepositionen", "satzglied": "ergaenzungen", "route": "/praepositionen/grammar", "lektion": null, "schlagwoerter": ["verb_praeposition"], "decks": ["nomen_verb_adjektiv_praeposition"]},
+    {"slug": "nvv", "de": "Nomen-Verb-Verbindungen", "fa": "ترکیب‌های اسم-فعل (NVV)", "en": "Noun-Verb Combinations", "niveaus": ["a2", "b1", "b2", "c1"], "thema": "wendungen", "satzglied": "praedikat", "route": "/nvv/grammar", "lektion": null, "schlagwoerter": ["nvv"], "decks": ["nomen_verb_verbindungen"]},
+    {"slug": "redemittel-1010", "de": "Redemittel (1010)", "fa": "آموزش ردمیتل‌ها: الگوهای جمله، لحن، همه‌ی موضوع‌ها و نمونه‌متن‌ها", "en": "Redemittel: Sentence Patterns, Tone, All Topics and Sample Texts", "niveaus": ["a2", "b1", "b2", "c1"], "thema": "wendungen", "satzglied": "sonstiges", "route": "/redemittel-1010/grammar", "lektion": null, "schlagwoerter": ["redemittel"], "decks": ["redemittel_1010"]},
+    {"slug": "redemittel-goethe-b2", "de": "Goethe-Zertifikat B2: Redemittel und Prüfung", "fa": "آموزش آزمون Goethe B2: ردمیتل‌ها، نمونه‌متن‌ها و گرامر", "en": "Goethe B2 Exam: Phrases, Sample Texts and Grammar", "niveaus": ["b2"], "thema": "wendungen", "satzglied": "sonstiges", "route": "/redemittel-goethe-b2/grammar", "lektion": null, "schlagwoerter": ["redemittel"], "decks": ["redemittel_goethe_b2"], "pruefungen": ["goethe"]},
+    {"slug": "redemittel-oesd-b2", "de": "ÖSD B2: Redemittel und Prüfung", "fa": "آموزش آزمون ÖSD B2: ردمیتل‌ها، نمونه‌متن‌ها و گرامر", "en": "ÖSD B2 Exam: Phrases, Sample Texts and Grammar", "niveaus": ["b2"], "thema": "wendungen", "satzglied": "sonstiges", "route": "/redemittel-oesd-b2/grammar", "lektion": null, "schlagwoerter": ["redemittel"], "decks": ["redemittel_oesd_b2"], "pruefungen": ["oesd"]},
+    {"slug": "redemittel-oesd-c1", "de": "ÖSD C1: Redemittel und Prüfung", "fa": "آموزش آزمون ÖSD C1: ردمیتل‌ها، نمونه‌متن‌ها و گرامر", "en": "ÖSD C1 Exam: Phrases, Sample Texts and Grammar", "niveaus": ["c1"], "thema": "wendungen", "satzglied": "sonstiges", "route": "/redemittel-oesd-c1/grammar", "lektion": null, "schlagwoerter": ["redemittel"], "decks": ["redemittel_oesd_c1"], "pruefungen": ["oesd"]}
+  ]
 }

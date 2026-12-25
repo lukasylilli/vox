@@ -87,7 +87,7 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
       fa: e.fa,
       en: e.en,
       route: route,
-      niveau: e.niveaus.map((n) => n.toUpperCase()).join(' · '),
+      niveau: e.niveau.toUpperCase(),
     ));
   }
   // Vom Nutzer importierte Lektionen (Datenbank; sonst leer).

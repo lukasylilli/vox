@@ -11,6 +11,7 @@ import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/constants/vox_colors.dart';
 import '../controllers/grammar_catalog_controller.dart';
+import '../controllers/grammar_controller.dart';
 import '../models/grammar_catalog.dart';
 import '../widgets/katalog_eintrag_tile.dart';
 import 'grammatik_niveautest_screen.dart';
@@ -59,12 +60,17 @@ class GrammatikKatalogScreen extends ConsumerWidget {
             children: [
               // G7b: Niveau-Test oben in der Niveau-Ansicht
               if (view == 'niveau') NiveauTestKarte(level: keyId),
-              // Thema-Ansicht: flache Liste · sonst nach Thema gruppiert
-              if (view == 'thema')
+              // Niveau: Lektion 1, 2, 3 … · Thema: flache Liste · Satzglied:
+              // nach Thema gruppiert
+              if (view == 'niveau' || view == 'thema')
                 ...eintraege.map((e) => KatalogEintragTile(eintrag: e))
               else
                 ..._grouped(context, katalog, eintraege),
-              if (view == 'niveau') ...[
+              // Nur, wer früher eigene Lektionen eingetragen hat.
+              if (view == 'niveau' &&
+                  (ref.watch(lessonsByLevelProvider(keyId)).valueOrNull ??
+                          const [])
+                      .isNotEmpty) ...[
                 const SizedBox(height: AppSizes.sm),
                 _DbLektionenCard(level: keyId),
               ],

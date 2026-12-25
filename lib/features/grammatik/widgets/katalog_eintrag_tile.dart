@@ -21,7 +21,7 @@ class KatalogEintragTile extends StatelessWidget {
 
   final KatalogEintrag eintrag;
 
-  /// Ohne Icon zeigt das Leading die Lektionsnummer (falls vorhanden).
+  /// Ohne Icon zeigt das Leading die Nummer der Lektion in ihrem Niveau.
   final IconData? leadingIcon;
   final Color?    leadingColor;
 
@@ -39,7 +39,7 @@ class KatalogEintragTile extends StatelessWidget {
           child: leadingIcon != null
               ? Icon(leadingIcon, color: color, size: 20)
               : Text(
-                  '${eintrag.lektion ?? '•'}',
+                  '${eintrag.nummer}',
                   style: TextStyle(
                     color     : color,
                     fontWeight: FontWeight.w800,
@@ -64,11 +64,8 @@ class KatalogEintragTile extends StatelessWidget {
         trailing: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            for (final n in eintrag.niveaus) ...[
-              VoxBadge.level(n, small: true),
-              const SizedBox(width: 3),
-            ],
-            const SizedBox(width: 2),
+            VoxBadge.level(eintrag.niveau, small: true),
+            const SizedBox(width: 5),
             live
                 ? const Icon(Icons.chevron_right_rounded)
                 : Icon(

@@ -61,13 +61,13 @@ void main() => test('Übungsbericht', () {
           uebungenKatalogBerechnen(std: std, byId: byId, buecher: buecher);
       AppL10n.activeLang = 'fa';
       final themen = _thema.isEmpty
-          ? {for (final s in kat.themenJeWort.values) ...s}
+          ? {for (final s in kat.decksJeWort.values) ...s}
           : {_thema};
       for (final t in themen.toList()..sort()) {
         final jeArt = <String, int>{};
         final woerter = <String>{};
         for (final e in kat.eintraege) {
-          if (!(kat.themenJeWort[e.wortId]?.contains(t) ?? false)) continue;
+          if (!(kat.decksJeWort[e.wortId]?.contains(t) ?? false)) continue;
           jeArt[e.uebung] = (jeArt[e.uebung] ?? 0) + 1;
           woerter.add(e.wortId);
         }

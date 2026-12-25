@@ -11,6 +11,7 @@
 //
 // [leitnerEintraegeProvider] ist die einzige Liste, aus der Zähler, Fächer,
 // Statistik und Wiederholung lesen.
+import 'package:drift/drift.dart' show Value;
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -220,15 +221,37 @@ final deckListeProvider = FutureProvider<List<Deck>>((ref) async {
   final weg = ref.watch(geloeschteDeckIdsProvider).valueOrNull ?? const {};
   final nachId = {for (final d in zeilen) d.id: d};
   final stdEltern = {for (final d in std.decks) d.id: d.eltern};
-  final ergebnis = [...zeilen];
+  // Ordner unter «Übungen», an denen der Nutzer etwas eingestellt hat, haben
+  // eine Zeile: Ort und Name kommen trotzdem aus der heutigen Ordnung (seit
+  // 2026-12-25 liegt ein Deck in «Auswendiglernen», nicht direkt im Niveau).
+  final uebungsOrdner = {
+    for (final v in std.decks)
+      if (v.virtuell && istUebungenDeck(v.id)) v.id,
+  };
+  final ergebnis = [
+    for (final z in zeilen) if (!uebungsOrdner.contains(z.id)) z,
+  ];
   // Baum-Reihenfolge von std.decks: Eltern vor Kindern ⇒ Modus vererbbar.
   for (final v in std.decks) {
-    if (!v.virtuell || nachId.containsKey(v.id) || weg.contains(v.id)) {
+    final zeile = uebungsOrdner.contains(v.id) ? nachId[v.id] : null;
+    if (!v.virtuell ||
+        (zeile == null &&
+            (nachId.containsKey(v.id) || weg.contains(v.id)))) {
       continue;
     }
     String? eltern = v.eltern;
     while (eltern != null && !nachId.containsKey(eltern)) {
       eltern = stdEltern[eltern];
+    }
+    if (zeile != null) {
+      final heute = zeile.copyWith(
+        name: uebungenOrdnerName(v.id, zeile.name, v.name),
+        elternId: Value(eltern),
+        ordnung: v.ordnung,
+      );
+      nachId[v.id] = heute;
+      ergebnis.add(heute);
+      continue;
     }
     final deck = Deck(
       id: v.id,

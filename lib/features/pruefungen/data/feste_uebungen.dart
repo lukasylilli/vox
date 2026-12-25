@@ -33,15 +33,6 @@ const festeGruppen = <String, String>{
   'redemittel_1010': '1010 Redemittel',
 };
 
-/// Auswendiglernen-Deck (Thema) → Grammatik-Lektionen (slug), deren Übungen
-/// auch unter dem Thema des Decks stehen (Lukas 2026-12-24: der Übungs-Knopf
-/// des Decks Modalverben zeigt auch die Grammatik-Übungen). Nur eine zweite
-/// Zuordnung: jede Übung bleibt EINMAL in der Sammlung, im Leitner weiter
-/// unter «Übungen › Niveau › Grammatik».
-const deckGrammatikLektionen = <String, Set<String>>{
-  'modalverben': {'modalverben', 'modalverben-vertiefung'},
-};
-
 /// Eine feste Übung, eingeordnet — in der Reihenfolge ihrer Quelle.
 typedef FesteUebungEingabe = ({
   /// «<quelle>/<id>» (GrammatikUebung.schluessel)
@@ -65,6 +56,13 @@ typedef FesteUebungEingabe = ({
   /// Wofür die Übung ist — Deck: der Eintrag (Lektionen zu 20 Einträgen);
   /// Grammatik: die Lektion.
   String einheit,
+
+  /// Grammatik: «Lektion n» im Niveau (KatalogEintrag.nummer); Deck: 0
+  int nummer,
+
+  /// Grammatik: Auswendiglernen-Decks (Buch-ids) der Lektion — ihr
+  /// Übungs-Knopf zeigt auch diese Übung (Lukas 2026-12-25); Deck: leer.
+  List<String> decks,
 });
 
 const _niveaus = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
@@ -73,4 +71,15 @@ const _niveaus = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 String festesNiveau(String roh) {
   final n = roh.trim().toLowerCase();
   return _niveaus.contains(n) ? n : '';
+}
+
+/// Dieselben Übungen, die der Grammatik nach Lektionsnummer (sonst bleibt
+/// die Reihenfolge der Quelle).
+List<FesteUebungEingabe> festeGeordnet(Iterable<FesteUebungEingabe> feste) {
+  final liste = feste.indexed.toList()
+    ..sort((a, b) {
+      final n = a.$2.nummer.compareTo(b.$2.nummer);
+      return n != 0 ? n : a.$1.compareTo(b.$1);
+    });
+  return [for (final f in liste) f.$2];
 }

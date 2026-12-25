@@ -97,6 +97,61 @@ class KatalogSatzglied {
       };
 }
 
+/// Ein Thema des Filters «Thema» (Dativ, Nebensatz, Konjunktiv II …) — EINE
+/// Liste für Grammatik UND Übungen (Lukas 2026-12-25). [thema] = das
+/// Oberthema der Ansicht «Thema».
+@immutable
+class Schlagwort {
+  const Schlagwort({
+    required this.id,
+    required this.thema,
+    required this.de,
+    required this.fa,
+    required this.en,
+  });
+
+  factory Schlagwort.fromJson(Map<String, dynamic> j) => Schlagwort(
+        id: j['id'] as String,
+        thema: j['thema'] as String,
+        de: j['de'] as String,
+        fa: j['fa'] as String,
+        en: j['en'] as String,
+      );
+
+  final String id;
+  final String thema;
+  final String de;
+  final String fa;
+  final String en;
+}
+
+/// Themen und Prüfungen aller Übungen eines Auswendiglernen-Decks
+/// ([id] = Buch-id, z. B. `redemittel_oesd_b2`).
+@immutable
+class KatalogDeck {
+  const KatalogDeck({
+    required this.id,
+    this.schlagwoerter = const [],
+    this.pruefungen = const [],
+  });
+
+  factory KatalogDeck.fromJson(Map<String, dynamic> j) => KatalogDeck(
+        id: j['id'] as String,
+        schlagwoerter: _texte(j['schlagwoerter']),
+        pruefungen: _texte(j['pruefungen']),
+      );
+
+  final String id;
+  final List<String> schlagwoerter;
+  final List<String> pruefungen;
+}
+
+List<String> _texte(Object? l) =>
+    l is List ? l.cast<String>() : const <String>[];
+
+/// Prüfungsanbieter des Filters «Prüfung»: id → Name.
+const pruefungNamen = <String, String>{'oesd': 'ÖSD', 'goethe': 'Goethe'};
+
 @immutable
 class KatalogEintrag {
   const KatalogEintrag({
@@ -109,9 +164,14 @@ class KatalogEintrag {
     required this.satzglied,
     required this.lektion,
     required this.route,
+    this.schlagwoerter = const [],
+    this.decks = const [],
+    this.pruefungen = const [],
+    this.nummer = 0,
   });
 
-  factory KatalogEintrag.fromJson(Map<String, dynamic> j) => KatalogEintrag(
+  factory KatalogEintrag.fromJson(Map<String, dynamic> j, {int nummer = 0}) =>
+      KatalogEintrag(
         slug     : j['slug'] as String,
         de       : j['de'] as String,
         fa       : j['fa'] as String,
@@ -121,17 +181,42 @@ class KatalogEintrag {
         satzglied: j['satzglied'] as String,
         lektion  : j['lektion'] as int?,
         route    : j['route'] as String?,
+        schlagwoerter: _texte(j['schlagwoerter']),
+        decks    : _texte(j['decks']),
+        pruefungen: _texte(j['pruefungen']),
+        nummer   : nummer,
       );
 
   final String  slug;
   final String  de;
   final String  fa;
   final String  en;
-  final List<String> niveaus;   // lowercase: a1..c2
+  /// a1 … c2. Mehr als eines ⇒ die Lektion ist noch in Teile je Niveau zu
+  /// teilen (docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md, Stufe 2 und 5);
+  /// bis dahin steht sie nur unter [niveau].
+  final List<String> niveaus;
   final String  thema;          // KatalogThema.id
   final String  satzglied;      // KatalogSatzglied.id
   final int?    lektion;        // Position im linearen Lernpfad; null = Vertiefung
   final String? route;          // null = noch kein Inhalt → "به‌زودی"
+
+  /// Themen des Filters (ids von [Schlagwort]).
+  final List<String> schlagwoerter;
+
+  /// Auswendiglernen-Decks (Buch-ids), zu denen die Lektion gehört: ihr
+  /// Übungs-Knopf zeigt auch die Übungen dieser Lektion.
+  final List<String> decks;
+
+  /// Schlüssel aus [pruefungNamen].
+  final List<String> pruefungen;
+
+  /// «Lektion n» im Niveau [niveau], ab 1 (Reihenfolge des Katalogs). Kommt
+  /// eine Lektion dazu, rücken die nächsten weiter — Fortschritt hängt nie
+  /// an der Nummer, sondern am [slug].
+  final int nummer;
+
+  /// DAS Niveau der Lektion (Lukas 2026-12-25: jede Lektion genau eines).
+  String get niveau => niveaus.first;
 
   bool get isLive => route != null;
 }
@@ -142,6 +227,8 @@ class GrammatikKatalog {
     required this.themen,
     required this.satzglieder,
     required this.eintraege,
+    this.schlagwoerter = const [],
+    this.decks = const [],
   });
 
   factory GrammatikKatalog.fromJson(Map<String, dynamic> j) => GrammatikKatalog(
@@ -153,15 +240,34 @@ class GrammatikKatalog {
             .cast<Map<String, dynamic>>()
             .map(KatalogSatzglied.fromJson)
             .toList(),
-        eintraege: (j['eintraege'] as List<dynamic>)
-            .cast<Map<String, dynamic>>()
-            .map(KatalogEintrag.fromJson)
-            .toList(),
+        eintraege: _nummerieren(
+            (j['eintraege'] as List<dynamic>).cast<Map<String, dynamic>>()),
+        schlagwoerter: [
+          for (final s in (j['schlagwoerter'] as List?) ?? const [])
+            Schlagwort.fromJson(s as Map<String, dynamic>),
+        ],
+        decks: [
+          for (final d in (j['decks'] as List?) ?? const [])
+            KatalogDeck.fromJson(d as Map<String, dynamic>),
+        ],
       );
+
+  static List<KatalogEintrag> _nummerieren(List<Map<String, dynamic>> roh) {
+    final je = <String, int>{};
+    return [
+      for (final e in roh)
+        KatalogEintrag.fromJson(e,
+            nummer: je.update((e['niveaus'] as List).first as String,
+                (n) => n + 1,
+                ifAbsent: () => 1)),
+    ];
+  }
 
   final List<KatalogThema>     themen;
   final List<KatalogSatzglied> satzglieder;
   final List<KatalogEintrag>   eintraege;
+  final List<Schlagwort>       schlagwoerter;
+  final List<KatalogDeck>      decks;
 
   KatalogThema? thema(String id) {
     for (final t in themen) {
@@ -177,18 +283,15 @@ class GrammatikKatalog {
     return null;
   }
 
+  /// Lektionen des Niveaus in der Reihenfolge ihrer Nummern.
   List<KatalogEintrag> byNiveau(String level) =>
-      eintraege.where((e) => e.niveaus.contains(level)).toList();
+      eintraege.where((e) => e.niveau == level).toList();
 
   List<KatalogEintrag> byThema(String id) =>
       eintraege.where((e) => e.thema == id).toList();
 
   List<KatalogEintrag> bySatzglied(String id) =>
       eintraege.where((e) => e.satzglied == id).toList();
-
-  /// Kern-Lernpfad (Lektion 1..n), bereits sortiert im JSON abgelegt.
-  List<KatalogEintrag> get lektionen =>
-      eintraege.where((e) => e.lektion != null).toList();
 
   /// Glossar A–Z (G8, 2026-11-16): alle Einträge nach deutschem Titel,
   /// gruppiert nach Anfangsbuchstabe. Sortiert wie im Wörterbuch: ein
@@ -216,9 +319,6 @@ class GrammatikKatalog {
     return gruppen;
   }
 
-  /// Unnummerierte Einträge — „Vertiefung & Überblick".
-  List<KatalogEintrag> get vertiefung =>
-      eintraege.where((e) => e.lektion == null).toList();
 }
 
 const _katalogArtikel = {'der', 'die', 'das'};

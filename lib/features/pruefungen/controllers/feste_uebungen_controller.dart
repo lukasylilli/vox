@@ -9,6 +9,8 @@
 //          die Reihenfolge der Quelle.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../grammatik/controllers/grammar_catalog_controller.dart'
+    show grammatikKatalogProvider;
 import '../../grammatik/controllers/grammatik_lektion_controller.dart'
     show grammatikAlleUebungenProvider, grammatikLektionenProvider;
 import '../../grammatik/models/grammatik_uebung.dart';
@@ -27,13 +29,19 @@ final festeUebungenProvider =
   final out = <String, FesteUebung>{};
   void dazu(FesteUebung f) => out.putIfAbsent(f.eingabe.schluessel, () => f);
 
-  // Grammatik: Niveau = erstes Niveau der Lektion.
+  // Grammatik: Niveau, Nummer und Decks der Lektion aus dem Katalog —
+  // dieselbe Einordnung wie im Bereich Grammatik.
+  final katalog = {
+    for (final e in (await ref.watch(grammatikKatalogProvider.future)).eintraege)
+      e.slug: e,
+  };
   final lektionen = await ref.watch(grammatikLektionenProvider.future);
   final grammatik = await ref.watch(grammatikAlleUebungenProvider.future);
   for (final u in grammatik.values) {
     final lek = lektionen[u.lektionSlug];
-    final niveau = festesNiveau(lek?.levels.firstOrNull ?? '');
-    if (lek == null || niveau.isEmpty) continue;
+    final ort = katalog[u.lektionSlug];
+    final niveau = festesNiveau(ort?.niveau ?? '');
+    if (lek == null || ort == null || niveau.isEmpty) continue;
     dazu((
       uebung: u,
       eingabe: (
@@ -44,6 +52,8 @@ final festeUebungenProvider =
         art: u.art.name,
         niveau: niveau,
         einheit: u.lektionSlug,
+        nummer: ort.nummer,
+        decks: ort.decks,
       ),
     ));
   }

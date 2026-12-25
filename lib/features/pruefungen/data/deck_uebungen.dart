@@ -78,6 +78,8 @@ List<({GrammatikUebung uebung, FesteUebungEingabe eingabe})> deckUebungen(
             art: u.art.name,
             niveau: niveau,
             einheit: '${e.id}',
+            nummer: 0,
+            decks: const [],
           ),
         ));
     for (final art in arten) {

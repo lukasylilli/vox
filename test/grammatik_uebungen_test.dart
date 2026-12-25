@@ -587,6 +587,8 @@ void main() {
               art: u.art.name,
               niveau: 'a1',
               einheit: u.lektionSlug,
+              nummer: 1,
+              decks: const [],
             ),
           ),
       };

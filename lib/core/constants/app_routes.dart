@@ -46,6 +46,7 @@ class AppRoutes {
   static const grammatik         = '/grammatik';
   static const grammatikLevel    = '/grammatik/:level';
   static const grammatikLesson   = '/grammatik/lesson/:lessonId';
+  static const grammatikFilter   = '/grammatik/filter';
 
   /// Katalog-Ansicht (G1): view = niveau|thema|satzglied
   static String grammatikKatalog(String view, String key) =>
@@ -109,6 +110,11 @@ class AppRoutes {
   // Auswendiglernen und Grammatik verlinken nur hierher (mit Thema).
   static const uebungen       = '/pruefungen/uebungen';
   static const uebungenFilter = '/pruefungen/uebungen/filter';
+  /// Ein Ordner von Prüfungen::Übungen (id wie das Leitner-Deck).
+  static String uebungenOrdner(String id) =>
+      '$uebungen/ordner?id=${Uri.encodeQueryComponent(id)}';
+  /// «Prüfung» in Prüfungen: Prüfungen der Anbieter und nach Lektionen.
+  static const pruefungenPruefung = '/pruefungen/pruefung';
   /// NVV in Prüfungen::Übungen (früher eigenes Quiz, Lukas 2026-12-17).
   static String get uebungenNvv => uebungenThema('nomen_verb_verbindungen');
   /// Grammatik-Seite, geöffnet von der Startseite eines Auswendiglernen-Decks:

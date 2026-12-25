@@ -162,8 +162,7 @@ void main() {
               .hasMatch((w.key! as ValueKey<String>).value));
       for (final (ziel, zahl) in [
         (AppRoutes.grammatikAusDeck(d.grammatik!), findsNothing),
-        // Positionsverben hatte nie einen Knopf auf der Grammatik-Seite.
-        if (d.id != 'positionsverben') (d.grammatik!, findsWidgets),
+        (d.grammatik!, findsWidgets),
       ]) {
         final treffer = appRouter.configuration.findMatch(Uri.parse(d.grammatik!));
         final route = treffer.last.route;

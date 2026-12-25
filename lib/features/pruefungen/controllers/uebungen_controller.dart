@@ -1,9 +1,9 @@
 // FILE: lib/features/pruefungen/controllers/uebungen_controller.dart
 // PHASE: Übungen — eine Sammlung, vier Orte (Lukas 2026-12-17)
 // PURPOSE: Provider für Prüfungen::Übungen: die Sammlung
-//          (data/uebungen_katalog.dart) und die gewählten Filter.
+//          (data/uebungen_katalog.dart), ihre Ordner und die Filter.
 //          Die Filter gelten für die Seite; ein Link aus Auswendiglernen oder
-//          Grammatik setzt sie neu (nur das Thema, z. B. konnektoren).
+//          Grammatik setzt sie neu (nur das Deck, z. B. konnektoren).
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/feste_uebungen.dart';
@@ -12,9 +12,13 @@ import '../../leitner/controllers/leitner_controller.dart'
     show standardDecksProvider, uebungTabelleProvider;
 import '../../leitner/data/standard_decks.dart' show istUebungenDeck;
 import '../../leitner/data/uebung_fragen.dart' show uebungenDeckNiveau;
+import '../../auswendiglernen/data/auswendig_decks.dart';
+import '../../grammatik/controllers/grammar_catalog_controller.dart'
+    show grammatikKatalogProvider;
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../wortschatz/controllers/wortschatz_filter_controller.dart'
     show voxBuecherProvider;
+import '../data/uebung_einordnung.dart' show bereichDeck;
 import '../data/uebungen_katalog.dart';
 
 /// Die Sammlung aller Übungen — dieselben Lektionen wie die Leitner-Decks
@@ -25,14 +29,31 @@ final uebungenKatalogProvider = FutureProvider<UebungenKatalog>((ref) async {
   final byId = await ref.watch(vokabIndexByIdProvider.future);
   final buecher = await ref.watch(voxBuecherProvider.future);
   final feste = await ref.watch(festeUebungenProvider.future);
+  final katalog = await ref.watch(grammatikKatalogProvider.future);
   return uebungenKatalogBerechnen(
     std: std,
     byId: byId,
     tabelle: await ref.watch(uebungTabelleProvider.future),
     buecher: [for (final b in buecher) (id: b.id, name: b.name, woerter: b.karten)],
     feste: [for (final f in feste.values) f.eingabe],
+    einordnung: UebungenEinordnung(
+      deckThemen: {for (final d in katalog.decks) d.id: d.schlagwoerter},
+      deckPruefungen: {for (final d in katalog.decks) d.id: d.pruefungen},
+      lektionThemen: {
+        for (final e in katalog.eintraege) e.slug: e.schlagwoerter,
+      },
+      lektionPruefungen: {
+        for (final e in katalog.eintraege) e.slug: e.pruefungen,
+      },
+    ),
   );
 });
+
+/// Die Ordner von Prüfungen::Übungen (Niveau › Bereich › Deck › Lektion) —
+/// derselbe Baum wie im Leitner, ohne Fortschritt.
+final uebungenOrdnerProvider = FutureProvider<UebungenOrdner>((ref) async =>
+    UebungenOrdner.berechnen(await ref.watch(standardDecksProvider.future),
+        await ref.watch(uebungenKatalogProvider.future)));
 
 /// Die Übungen EINES Übungs-Decks im Leitner (ohne Subdecks), in der
 /// Reihenfolge der Sammlung — für die Seite des Decks (Lukas 2026-12-18:
@@ -75,14 +96,20 @@ final uebungenGrammatikThemenProvider =
   ];
 });
 
-/// Buch-Themen in der Reihenfolge von buecher.json, mit Namen.
-final uebungenThemenProvider =
+/// Decks mit Übungen, in der Reihenfolge von buecher.json, mit demselben
+/// Namen wie in Auswendiglernen.
+final uebungenDecksProvider =
     FutureProvider<List<({String id, String name})>>((ref) async {
   final k = await ref.watch(uebungenKatalogProvider.future);
   final buecher = await ref.watch(voxBuecherProvider.future);
-  final name = {...festeGruppen, for (final b in buecher) b.id: b.name};
+  final name = {
+    ...festeGruppen,
+    for (final b in buecher) b.id: b.name,
+    for (final d in [...lernDecks, ...pruefungsDecks])
+      if (d.thema case final t?) t: d.titleDe,
+  };
   return [
-    for (final id in k.themen([for (final b in buecher) b.id]))
+    for (final id in k.decks([for (final b in buecher) b.id]))
       (id: id, name: name[id] ?? id),
   ];
 });
@@ -98,8 +125,9 @@ class UebungenFilterNotifier extends StateNotifier<UebungenFilter> {
 
   void allesLoeschen() => state = UebungenFilter.leer;
 
-  /// Link aus Auswendiglernen/Grammatik: nur dieses Thema.
-  void nurThema(String thema) => state = UebungenFilter(themen: {thema});
+  /// Link aus Auswendiglernen/Grammatik: nur dieses Deck.
+  void nurDeck(String deck) =>
+      state = UebungenFilter(bereiche: {bereichDeck(deck)});
 
   /// Link aus einer Grammatik-Lektion: nur ihre Übungen.
   void nurGrammatik(String slug) => state = UebungenFilter(grammatik: {slug});
