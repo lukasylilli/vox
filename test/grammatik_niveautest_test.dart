@@ -124,8 +124,9 @@ void main() {
       // Lukas-PDF Modalverben (2026-12-15): A1/A2 je + 17 (modalverben),
       // B1/B2/C1 je + 15 (modalverben-vertiefung, ohne die eine transform).
       // Dativ/Akkusativ (2026-12-25): 11 Lektionen, jede genau ein Niveau.
+      // Reflexivverben (2026-12-25): 10 Lektionen, ebenso.
       expect(groesse, {
-        'A1': 123, 'A2': 180, 'B1': 198, 'B2': 145, 'C1': 46, 'C2': 3,
+        'A1': 123, 'A2': 204, 'B1': 214, 'B2': 158, 'C1': 53, 'C2': 3,
       });
       expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 123,
           reason: 'Kleinschreibung aus der Route');

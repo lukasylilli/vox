@@ -9,8 +9,3 @@ final reflexivVerbenProvider = FutureProvider<List<ReflexivVerb>>((ref) async {
   final list = (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
   return list.map(ReflexivVerb.fromJson).toList();
 });
-
-final reflexivGrammarProvider = FutureProvider<Map<String, dynamic>>((ref) async {
-  final raw = await rootBundle.loadString('assets/data/reflexiv_grammar.json');
-  return (jsonDecode(raw) as Map<String, dynamic>);
-});

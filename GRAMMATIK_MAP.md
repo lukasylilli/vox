@@ -142,7 +142,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 23 | `negation-verneinung` | Negation (Verneinung) | نفی (Verneinung) | A1·A2 | satzlehre | angaben | LIVE → `/grammatik/lektion/negation-verneinung` |
 | 24 | `satzarten` | Satzarten | انواع جمله | A1·A2 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/satzarten` |
 | 25 | `unregelmaessige-verben` | Unregelmäßige Verben | افعال بی‌قاعده | A2·B1 | verben | praedikat | LIVE → `/unregelm-verben/grammar` |
-| 26 | `reflexive-verben` | Reflexive Verben | افعال انعکاسی | A2·B1 | verben | praedikat | LIVE → `/reflexiv/grammar` |
+| 26 | `reflexive-verben` | Reflexive Verben | افعال انعکاسی | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexive-verben` |
 | 27 | `praeteritum` | Das Präteritum | زمان Präteritum (گذشتهٔ ساده) | A2·B1 | tempus | praedikat | LIVE → `/grammatik/lektion/praeteritum` |
 | 28 | `hoeflichkeit-konjunktiv` | Höflichkeit mit Konjunktiv II | مؤدبانه‌گویی با کونیونکتیو II | A2·B1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/hoeflichkeit-konjunktiv` |
 | 29 | `dativergaenzung` | Die Dativergänzung | متمم Dativ | A2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativergaenzung` |
@@ -206,6 +206,15 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `passiv-ueberblick` | Passiv im Überblick | مجهول — ساخت، es، ۶ نوع مجهول | B1·B2 | passiv | praedikat | LIVE → `/grammatik/thema/passiv` |
 | — | `zu-dass` | zu und dass | دو فعل در یک جمله — zu، dass، um...zu، damit | A2·B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/thema/zu-dass` |
 | — | `konnektoren` | Konnektoren | کانکتورها و روابط جمله‌ای | B1·B2 | satzlehre | satzverbindung | LIVE → `/konnektoren/grammar` |
+| — | `reflexiv-mit-ohne-sich` | Mit oder ohne 'sich'? sich waschen – das Auto waschen | با sich یا بدون sich؟ sich waschen – das Auto waschen | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-mit-ohne-sich` |
+| — | `reflexivpronomen-dativ` | mich oder mir? Ich wasche mir die Hände | mich یا mir؟ Ich wasche mir die Hände | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexivpronomen-dativ` |
+| — | `reflexiv-perfekt-modalverb` | Reflexive Verben im Satz: Perfekt, Modalverb, Imperativ | فعل انعکاسی در جمله: Perfekt، فعل وجهی، امر | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-perfekt-modalverb` |
+| — | `reflexiv-praepositionen` | Reflexive Verben mit Präposition: sich freuen auf / über | فعل انعکاسی با حرف اضافه: sich freuen auf / über | B1 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-praepositionen` |
+| — | `reflexiv-stellung` | Stellung von 'sich' im Nebensatz und mit 'zu' | جای sich در جمله‌ی وابسته و با zu | B1 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-stellung` |
+| — | `reziproke-verben` | sich = einander: Wir treffen uns | sich به معنی یکدیگر: Wir treffen uns | B1 | verben | praedikat | LIVE → `/grammatik/lektion/reziproke-verben` |
+| — | `reflexiv-bedeutungswechsel` | Mit 'sich' eine andere Bedeutung: verlassen – sich verlassen auf | با sich معنی دیگر: verlassen – sich verlassen auf | B2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-bedeutungswechsel` |
+| — | `reflexiv-statt-passiv` | 'sich' statt Passiv: Die Tür öffnet sich | sich به‌جای مجهول: Die Tür öffnet sich | B2 | passiv | praedikat | LIVE → `/grammatik/lektion/reflexiv-statt-passiv` |
+| — | `reflexiv-gehoben` | Reflexive Verben in gehobener Sprache: sich einer Sache bedienen | فعل انعکاسی در زبان رسمی: sich einer Sache bedienen | C1 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-gehoben` |
 | — | `dativ-erste-verben` | Dativ im Alltag: mir, dir, Ihnen | Dativ در زندگی روزمره: mir، dir، Ihnen | A1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativ-erste-verben` |
 | — | `dativ-oder-akkusativ` | Dativ oder Akkusativ? Häufige Fehler | Dativ یا Akkusativ؟ اشتباه‌های رایج | A2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativ-oder-akkusativ` |
 | — | `stellung-dativ-akkusativ` | Dativ und Akkusativ: Stellung im ganzen Satz | جای Dativ و Akkusativ در کل جمله | B1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/stellung-dativ-akkusativ` |
@@ -224,6 +233,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 
 | Datum | Stufe | Änderung |
 |---|---|---|
+| 2026-12-25 | Struktur 2 | Deck «Reflexivverben»: 10 Lektionen mit je einem Niveau (9 neu, `reflexive-verben` erweitert, alle in `verben-erweitert.json`); `/reflexiv/grammar` = `DeckGrammatikScreen`. |
 | 2026-12-25 | Struktur 2 | Deck «Dativ und Akkusativ Verben»: Grammatik in 11 Lektionen mit je einem Niveau geteilt (8 neu, 3 erweitert, alle in `verbergaenzungen.json`); Eintrag `dativ-verben` aufgelöst; `/dativ-verben/grammar` = `DeckGrammatikScreen` (Lektionen aus dem Katalog). Neues Feld `reihe` (Teil 1, 2, 3 einer Grammatik). |
 | 2026-07-06 | G0/G1 | Map erstellt aus `old files Lukasalmani/1/Grammatik` (84 Kern-Lektionen extrahiert) + 9 Bestands-Einträge verknüpft. Katalog-Infrastruktur mit 4 Sortier-Ansichten implementiert. |
 | 2026-07-07 | G2 | `GrammatikLektionScreen` + Model + Controller + Route `/grammatik/lektion/:slug` gebaut. 4 echte Lektionen aus verben-grundlagen importiert (assets/data/grammatik/verben-grundlagen.json) → live geschaltet. Quelle ist teils unvollständig; G3–G6 extrahieren die restlichen 80 Lektionen. |

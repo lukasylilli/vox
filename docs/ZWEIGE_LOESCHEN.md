@@ -6,7 +6,7 @@
 
 **از 2026-12-09:** شاخه‌های موقتی که Claude می‌سازد با پیشوند `temp/` نام‌گذاری می‌شوند (مثلاً `temp/deck6-code`) ⇒ هر شاخه‌ی `temp/…` بعد از نشستن روی main برای پاک کردن است. Claude بعد از هر ادغام شاخه را به این فهرست اضافه می‌کند. وقتی Lukas شاخه‌ها را پاک کرد، فهرست خالی می‌شود.
 
-## فهرست (114 شاخه)
+## فهرست (115 شاخه)
 
 - `audit/paket-8-v5`
 - `buchdeck-mutter`
@@ -134,3 +134,4 @@
 - `temp/konnektoren-grammatik` (2026-12-24 gemergt: Grammatik der Konnektoren vollständig)
 - `temp/struktur-grammatik-uebungen` (2026-12-25 gemergt: Struktur Grammatik/Übungen, Stufe 1)
 - `temp/dativ-akkusativ-grammatik` (2026-12-25 gemergt: Grammatik des Decks Dativ und Akkusativ Verben)
+- `temp/reflexiv-grammatik` (2026-12-25 gemergt: Grammatik des Decks Reflexivverben)

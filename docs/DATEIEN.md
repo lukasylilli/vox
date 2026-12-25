@@ -931,7 +931,7 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 انتقال تنظیم پوشه‌های قدیمی «Übungen» به ترتیب تازه (سطح › دک › درس)؛ پیشرفت را نمی‌خواند و عوض نمی‌کند (فقط می‌بیند کدام کارت شروع شده).
 
 #### lib/features/grammatik/screens/deck_grammatik_screen.dart [x] ✅ (2026-12-25)
-گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `zusammenfassung_fa/en` در `decks` کاتالوگ. فعلاً: `dativ_verben` (جای `dativ_grammar_screen.dart`، حذف شد). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
+گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `zusammenfassung_fa/en` در `decks` کاتالوگ. فعلاً: `dativ_verben` و `reflexiv_verben` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
 قسمت‌های یک گرامر («قسمت ۲ از ۳»): فیلد `reihe` در کاتالوگ. تمرینی که به درس دیگری رفت: فیلد `key` = کلید قبلی ⇒ پیشرفت لایتنر می‌ماند.
 
 #### lib/features/grammatik/widgets/grammatik_geruest.dart [x] ✅ (2026-12-24)

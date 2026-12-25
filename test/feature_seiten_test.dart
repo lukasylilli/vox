@@ -34,7 +34,6 @@ import 'package:vox/features/grammatik/screens/grammar_topic_screen.dart';
 import 'package:vox/features/nvv/controllers/nvv_controller.dart';
 import 'package:vox/features/redemittel/controllers/redemittel_controller.dart';
 import 'package:vox/features/reflexiv_verben/controllers/reflexiv_controller.dart';
-import 'package:vox/features/reflexiv_verben/screens/reflexiv_grammar_screen.dart';
 import 'package:vox/features/schreiben/screens/schreiben_home_screen.dart';
 import 'package:vox/features/sozialmedien/screens/sozialmedien_screen.dart';
 import 'package:vox/features/sprechen/screens/sprechen_home_screen.dart';
@@ -76,7 +75,6 @@ void main() {
     final katalog = await quelle.read(grammatikKatalogProvider.future);
     _fest.add(grammatikKatalogProvider.overrideWith((ref) => katalog));
     await _laden(quelle, 'reflexiv_verben', reflexivVerbenProvider);
-    await _laden(quelle, 'reflexiv_grammar', reflexivGrammarProvider);
     await _laden(quelle, 'trennbar_verben', trennbarVerbenProvider);
     await _laden(quelle, 'trennbar_grammar', trennbarGrammarProvider);
     await _laden(quelle, 'unregelm_verben', unregelVerbenProvider);
@@ -103,7 +101,6 @@ void main() {
       'konnektoren_grammar',
       'dativ_verben',
       'reflexiv_verben',
-      'reflexiv_grammar',
       'trennbar_verben',
       'trennbar_grammar',
       'unregelm_verben',
@@ -131,7 +128,8 @@ void main() {
       'Dativ-Verben · Grammatik': () =>
           const DeckGrammatikScreen(deckId: 'dativ_verben'),
       'NVV · Grammatik': () => const GrammarTopicScreen(topicId: 'nvv'),
-      'Reflexive Verben · Grammatik': () => const ReflexivGrammarScreen(),
+      'Reflexive Verben · Grammatik': () =>
+          const DeckGrammatikScreen(deckId: 'reflexiv_verben'),
       'Trennbare Verben · Grammatik': () => const TrennbarGrammarScreen(),
       'Verb + Präposition · Grammatik': () => const VerbPraepGrammarScreen(),
       'Redemittel 10×10 · Grammatik': () =>

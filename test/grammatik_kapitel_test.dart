@@ -92,13 +92,14 @@ void main() {
         Finder mit(String vorne) => find.byWidgetPredicate((w) =>
             w.key is ValueKey<String> &&
             (w.key! as ValueKey<String>).value.startsWith(vorne));
-        // Jedes fertige Deck hat seine «آموزش ویژه», außer den dreien, die
-        // nie eine hatten.
+        // Jedes fertige Deck hat seine «آموزش ویژه», außer diesen.
         expect(
             find.byKey(const ValueKey('kapitel_spezial')).evaluate().isEmpty,
             const {
               'praepositionen',
               'dativ_verben',
+              // Ihre «آموزش ویژه» sind jetzt eigene Lektionen (2026-12-25).
+              'reflexiv_verben',
               'verb_praep',
             }.contains(d.id),
             reason: d.id);

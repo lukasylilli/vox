@@ -3,7 +3,7 @@
 //        docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md)
 //
 // Wächter für Decks, deren Grammatik aus Lektionen des Katalogs besteht
-// (bisher: Dativ und Akkusativ Verben):
+// (bisher: Dativ und Akkusativ Verben, Reflexivverben):
 //   · jede Lektion hat genau EIN Niveau (Katalog = Inhalt), mehrere
 //     Erklärungen, eine Tabelle, mindestens 8 geschriebene Übungen;
 //   · nichts aus der alten Deck-Grammatik ist verloren;
@@ -31,7 +31,7 @@ import 'package:vox/features/grammatik/models/grammatik_uebung.dart';
 import 'package:vox/features/grammatik/screens/grammatik_lektion_screen.dart';
 import 'package:vox/features/wortschatz/controllers/word_controller.dart';
 
-const _decks = ['dativ_akkusativ_verben'];
+const _decks = ['dativ_akkusativ_verben', 'reflexivverben'];
 
 Map<String, dynamic> _lies(String pfad) =>
     jsonDecode(File(pfad).readAsStringSync()) as Map<String, dynamic>;
@@ -135,6 +135,39 @@ void main() {
     }
   });
 
+  test('Alte Deck-Grammatik Reflexivverben: alles in den Lektionen', () {
+    final alt = _lies('assets/data/reflexiv_grammar.json');
+    final text = jsonEncode([
+      for (final e in katalog.byDeck('reflexivverben')) roh[e.slug],
+    ]);
+    final abschnitte = {
+      for (final s in alt['sections'] as List)
+        (s as Map)['section_id'] as String: s,
+    };
+    for (final g
+        in abschnitte['prepositions_with_reflexive']!['groups'] as List) {
+      for (final e in (g as Map)['examples'] as List) {
+        expect(text, contains((e as Map)['example_de']));
+      }
+    }
+    for (final p
+        in abschnitte['akkusativ_vs_dativ_pronoun']!['comparison_pairs']
+            as List) {
+      expect(text, contains(((p as Map)['akkusativ'] as Map)['de']));
+      expect(text, contains((p['dativ'] as Map)['de']));
+    }
+    for (final id in const ['reciprocal', 'partizip_perfekt']) {
+      for (final e in abschnitte[id]!['examples'] as List) {
+        expect(text, contains((e as Map)['de']));
+      }
+    }
+    for (final r in abschnitte['word_order']!['rules'] as List) {
+      for (final e in (r as Map)['examples'] as List) {
+        expect(text, contains((e as Map)['de']));
+      }
+    }
+  });
+
   test('Deutsch im persischen Text: jede Stelle für sich isoliert', () {
     String zeigen(String s) => deutschImText(s)
         .replaceAll('\u2066', '[')
@@ -170,6 +203,14 @@ void main() {
     expect(u.schluessel, 'akkusativergaenzung/ex-akk-4');
     // Schlüssel vor dem Umbau (2026-12-25) — der Leitner hängt daran.
     const vorher = <String, List<String>>{
+      'reflexive-verben': [
+        'bsp-1-matching',
+        'bsp-2-wordOrder',
+        'bsp-3-satzWahl',
+        'bsp-4-wordOrder',
+        'bsp-5-richtigFalsch',
+        'bsp-6-wordOrder',
+      ],
       'akkusativergaenzung': [
         'bsp-1-matching',
         'bsp-2-satzWahl',

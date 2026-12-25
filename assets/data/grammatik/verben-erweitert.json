@@ -8,7 +8,16 @@
    "reflexive-verben — افعال انعکاسی",
    "modalverben — افعال وجهی",
    "modalverben-vertiefung — افعال وجهی – پیشرفته",
-   "imperativ — امر"
+   "imperativ — امر",
+   "reflexiv-mit-ohne-sich — با sich یا بدون sich؟ sich waschen – das Auto waschen",
+   "reflexivpronomen-dativ — mich یا mir؟ Ich wasche mir die Hände",
+   "reflexiv-perfekt-modalverb — فعل انعکاسی در جمله: Perfekt، فعل وجهی، امر",
+   "reflexiv-praepositionen — فعل انعکاسی با حرف اضافه: sich freuen auf / über",
+   "reflexiv-stellung — جای sich در جمله‌ی وابسته و با zu",
+   "reziproke-verben — sich به معنی یکدیگر: Wir treffen uns",
+   "reflexiv-bedeutungswechsel — با sich معنی دیگر: verlassen – sich verlassen auf",
+   "reflexiv-statt-passiv — sich به‌جای مجهول: Die Tür öffnet sich",
+   "reflexiv-gehoben — فعل انعکاسی در زبان رسمی: sich einer Sache bedienen"
   ]
  },
  "lessons": [
@@ -235,8 +244,7 @@
    "titleFA": "افعال انعکاسی",
    "titleEN": "Reflexive Verbs",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -249,6 +257,33 @@
      "bodyDE": "Reflexive Verben brauchen ein Reflexivpronomen (mich, dich, sich, uns, euch, sich), das sich auf das Subjekt bezieht. Manche Verben sind immer reflexiv (sich freuen), andere nur manchmal (sich waschen / jemanden waschen).",
      "bodyFA": "افعال انعکاسی به یک ضمیر انعکاسی (mich، dich، sich، uns، euch، sich) نیاز دارند که به فاعل برمی‌گردد. برخی فعل‌ها همیشه انعکاسی‌اند (sich freuen)، برخی فقط گاهی (sich waschen / jemanden waschen).",
      "bodyEN": "Reflexive verbs need a reflexive pronoun (mich, dich, sich, uns, euch, sich) that refers back to the subject. Some verbs are always reflexive (sich freuen), others only sometimes (sich waschen / jemanden waschen)."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Eine Person, zwei Rollen",
+     "headingFA": "یک نفر، دو نقش",
+     "headingEN": "One person, two roles",
+     "bodyDE": "Subjekt und Objekt sind dieselbe Person. Ich wasche mich: Ich wasche, und ich werde gewaschen. Ich setze mich: Ich bringe mich selbst auf den Stuhl.",
+     "bodyFA": "فاعل و مفعول یک نفرند؛ کار به خود فاعل برمی‌گردد. Ich wasche mich. یعنی «خودم را می‌شویم». Ich setze mich. یعنی «می‌نشینم»؛ کلمه به کلمه: «خودم را می‌نشانم».",
+     "bodyEN": "Subject and object are the same person. Ich wasche mich. = I wash myself. Ich setze mich. = I sit down (literally: I seat myself)."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Das Pronomen nicht vergessen",
+     "headingFA": "ضمیر را جا نینداز",
+     "headingEN": "Don't forget the pronoun",
+     "bodyDE": "Ohne Pronomen ist der Satz falsch. Richtig: Ich beeile mich. Er erholt sich. Wir freuen uns. Falsch: Ich beeile. Er erholt. Wir freuen.",
+     "bodyFA": "این رایج‌ترین اشتباه است، چون در فارسی «خودم» نمی‌گوییم: «عجله می‌کنم» ولی Ich beeile mich. بدون ضمیر، جمله‌ی آلمانی غلط است.",
+     "bodyEN": "This is the most common mistake, because many languages need no pronoun here: 'I hurry', but Ich beeile mich. Without the pronoun the German sentence is wrong."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "er, sie, es, Sie: immer 'sich'",
+     "headingFA": "er، sie، es، Sie: همیشه sich",
+     "headingEN": "er, sie, es, Sie: always 'sich'",
+     "bodyDE": "In der 3. Person und bei 'Sie' heißt das Reflexivpronomen immer 'sich', auch klein geschrieben: Setzen Sie sich! Falsch ist: Er freut ihn. Richtig ist: Er freut sich.",
+     "bodyFA": "در سوم‌شخص و با «Sie» ضمیر همیشه «sich» است و با حرف کوچک نوشته می‌شود: Setzen Sie sich! (بفرمایید بنشینید!) غلط: Er freut ihn. درست: Er freut sich.",
+     "bodyEN": "In the third person and with 'Sie' the pronoun is always 'sich', written with a small letter: Setzen Sie sich! (Please sit down!) Wrong: Er freut ihn. Right: Er freut sich."
     }
    ],
    "examples": [
@@ -337,17 +372,133 @@
        ]
       }
      ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "'sich freuen' in allen Personen",
+     "titleFA": "صرف sich freuen",
+     "titleEN": "'sich freuen' in all persons",
+     "style": "simple",
+     "columns": [
+      "",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "Ich freue mich."
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "Du freust dich."
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "Er freut sich."
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "Wir freuen uns."
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "Ihr freut euch."
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "Sie freuen sich."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-3",
+     "titleDE": "Wichtige reflexive Verben",
+     "titleFA": "فعل‌های انعکاسی مهم",
+     "titleEN": "Important reflexive verbs",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "sich ausruhen",
+       "cells": [
+        "Ich ruhe mich aus."
+       ]
+      },
+      {
+       "rowLabel": "sich bedanken",
+       "cells": [
+        "Wir bedanken uns."
+       ]
+      },
+      {
+       "rowLabel": "sich beeilen",
+       "cells": [
+        "Beeil dich!"
+       ]
+      },
+      {
+       "rowLabel": "sich entschuldigen",
+       "cells": [
+        "Er entschuldigt sich."
+       ]
+      },
+      {
+       "rowLabel": "sich fühlen",
+       "cells": [
+        "Ich fühle mich gut."
+       ]
+      },
+      {
+       "rowLabel": "sich interessieren",
+       "cells": [
+        "Interessiert ihr euch für Kunst?"
+       ]
+      },
+      {
+       "rowLabel": "sich langweilen",
+       "cells": [
+        "Sie langweilt sich."
+       ]
+      },
+      {
+       "rowLabel": "sich setzen",
+       "cells": [
+        "Setzen Sie sich bitte!"
+       ]
+      }
+     ]
     }
    ],
    "relatedSlugs": [
-    "trennbare-verben",
-    "reflexivpronomen"
+    "reflexiv-mit-ohne-sich",
+    "reflexivpronomen-dativ"
    ],
    "exerciseSlugs": [
     "ex-reflex-1",
     "ex-reflex-2",
     "ex-reflex-3",
-    "ex-reflex-4"
+    "ex-reflex-4",
+    "ex-reflex-5",
+    "ex-reflex-6",
+    "ex-reflex-7",
+    "ex-reflex-8",
+    "ex-reflex-9",
+    "ex-reflex-10"
    ]
   },
   {
@@ -679,6 +830,1627 @@
     "ex-imp-3",
     "ex-imp-4"
    ]
+  },
+  {
+   "id": "reflexiv-mit-ohne-sich",
+   "slug": "reflexiv-mit-ohne-sich",
+   "titleDE": "Mit oder ohne 'sich'? sich waschen – das Auto waschen",
+   "titleFA": "با sich یا بدون sich؟ sich waschen – das Auto waschen",
+   "titleEN": "With or without 'sich'? sich waschen – das Auto waschen",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Immer mit 'sich'",
+     "headingFA": "همیشه با sich",
+     "headingEN": "Always with 'sich'",
+     "bodyDE": "Einige Verben gibt es nur mit Reflexivpronomen: sich beeilen, sich erholen, sich erkälten, sich verlaufen, sich verspäten. Man nennt sie echte reflexive Verben.",
+     "bodyFA": "بعضی فعل‌ها فقط با ضمیر انعکاسی وجود دارند: sich beeilen (عجله کردن)، sich erholen (استراحت کردن و سر حال آمدن)، sich erkälten (سرما خوردن)، sich verlaufen (گم شدن)، sich verspäten (دیر کردن). به این‌ها echte reflexive Verben می‌گویند.",
+     "bodyEN": "Some verbs only exist with a reflexive pronoun: sich beeilen (to hurry), sich erholen (to recover), sich erkälten (to catch a cold), sich verlaufen (to get lost), sich verspäten (to be late). They are called true reflexive verbs."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Mal mit, mal ohne",
+     "headingFA": "گاهی با، گاهی بدون",
+     "headingEN": "Sometimes with, sometimes without",
+     "bodyDE": "Andere Verben können sich auf mich selbst oder auf eine andere Person oder Sache beziehen: Ich wasche mich. – Ich wasche das Auto. Ich ärgere mich. – Er ärgert mich.",
+     "bodyFA": "بعضی فعل‌ها هم برای خود شخص می‌آیند و هم برای کس یا چیز دیگر: Ich wasche mich. (خودم را می‌شویم.) – Ich wasche das Auto. (ماشین را می‌شویم.) · Ich ärgere mich. (حرص می‌خورم.) – Er ärgert mich. (او اذیتم می‌کند.)",
+     "bodyEN": "Other verbs can refer to myself or to another person or thing: Ich wasche mich. (I wash myself.) – Ich wasche das Auto. (I wash the car.) · Ich ärgere mich. (I'm annoyed.) – Er ärgert mich. (He annoys me.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Der Test",
+     "headingFA": "آزمون ساده",
+     "headingEN": "The test",
+     "bodyDE": "Setze eine andere Person ein. Klappt es? Ich wasche das Kind. Ja ⇒ mal mit, mal ohne 'sich'. Ich beeile Klaus. Nein ⇒ immer mit 'sich'.",
+     "bodyFA": "به‌جای ضمیر، یک شخص دیگر بگذار. Ich wasche das Kind. درست است ⇐ گاهی با sich، گاهی بدون. Ich beeile Klaus. غلط است ⇐ همیشه با sich.",
+     "bodyEN": "Put in another person. Ich wasche das Kind. works ⇒ sometimes with, sometimes without 'sich'. Ich beeile Klaus. does not work ⇒ always with 'sich'."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "So steht es im Wörterbuch",
+     "headingFA": "در لغت‌نامه",
+     "headingEN": "In the dictionary",
+     "bodyDE": "Lerne ein Verb, das immer 'sich' braucht, gleich zusammen mit 'sich': nicht 'beeilen', sondern 'sich beeilen'.",
+     "bodyFA": "فعلی را که همیشه sich می‌خواهد، از اول با sich حفظ کن: نه «beeilen»، بلکه «sich beeilen». در لغت‌نامه هم همین‌طور آمده است.",
+     "bodyEN": "Learn a verb that always needs 'sich' together with it: not 'beeilen' but 'sich beeilen'. Dictionaries show it this way too."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich ziehe das Kind an.",
+     "meaningFA": "به بچه لباس می‌پوشانم.",
+     "meaningEN": "I dress the child."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich ziehe mich an.",
+     "meaningFA": "لباس می‌پوشم.",
+     "meaningEN": "I get dressed."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ich habe mich erkältet.",
+     "meaningFA": "سرما خوردم.",
+     "meaningEN": "I caught a cold.",
+     "noteDE": "Immer mit 'sich'.",
+     "noteFA": "همیشه با sich.",
+     "noteEN": "Always with 'sich'."
+    },
+    {
+     "id": "ex-4",
+     "german": "Mein Bruder ärgert seine Schwester.",
+     "meaningFA": "برادرم خواهرش را اذیت می‌کند.",
+     "meaningEN": "My brother annoys his sister."
+    },
+    {
+     "id": "ex-5",
+     "german": "Wir haben uns verlaufen.",
+     "meaningFA": "گم شدیم.",
+     "meaningEN": "We got lost.",
+     "noteDE": "Immer mit 'sich'.",
+     "noteFA": "همیشه با sich.",
+     "noteEN": "Always with 'sich'."
+    },
+    {
+     "id": "ex-6",
+     "german": "Das Kind hat sich verändert.",
+     "meaningFA": "بچه تغییر کرده است.",
+     "meaningEN": "The child has changed."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Mal mit, mal ohne",
+     "titleFA": "گاهی با، گاهی بدون",
+     "titleEN": "Sometimes with, sometimes without",
+     "style": "simple",
+     "columns": [
+      "mit 'sich'",
+      "ohne 'sich'"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Ich wasche mich.",
+       "cells": [
+        "Ich wasche das Auto."
+       ]
+      },
+      {
+       "rowLabel": "Sie kämmt sich.",
+       "cells": [
+        "Sie kämmt das Kind."
+       ]
+      },
+      {
+       "rowLabel": "Ich ärgere mich über ihn.",
+       "cells": [
+        "Er ärgert mich."
+       ]
+      },
+      {
+       "rowLabel": "Er hat sich verändert.",
+       "cells": [
+        "Wir haben etwas verändert."
+       ]
+      },
+      {
+       "rowLabel": "Ich melde mich an.",
+       "cells": [
+        "Ich melde meinen Sohn an."
+       ]
+      },
+      {
+       "rowLabel": "Sie versteckt sich.",
+       "cells": [
+        "Sie versteckt das Geschenk."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Immer mit 'sich'",
+     "titleFA": "همیشه با sich",
+     "titleEN": "Always with 'sich'",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "sich beeilen",
+       "cells": [
+        "Ich beeile mich."
+       ]
+      },
+      {
+       "rowLabel": "sich erholen",
+       "cells": [
+        "Er erholt sich im Urlaub."
+       ]
+      },
+      {
+       "rowLabel": "sich erkälten",
+       "cells": [
+        "Sie hat sich erkältet."
+       ]
+      },
+      {
+       "rowLabel": "sich verlaufen",
+       "cells": [
+        "Wir haben uns verlaufen."
+       ]
+      },
+      {
+       "rowLabel": "sich verspäten",
+       "cells": [
+        "Der Zug verspätet sich."
+       ]
+      },
+      {
+       "rowLabel": "sich verlieben",
+       "cells": [
+        "Er hat sich verliebt."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "reflexive-verben",
+    "reflexivpronomen-dativ"
+   ],
+   "exerciseSlugs": [
+    "ex-reflohne-1",
+    "ex-reflohne-2",
+    "ex-reflohne-3",
+    "ex-reflohne-4",
+    "ex-reflohne-5",
+    "ex-reflohne-6",
+    "ex-reflohne-7",
+    "ex-reflohne-8"
+   ]
+  },
+  {
+   "id": "reflexivpronomen-dativ",
+   "slug": "reflexivpronomen-dativ",
+   "titleDE": "mich oder mir? Ich wasche mir die Hände",
+   "titleFA": "mich یا mir؟ Ich wasche mir die Hände",
+   "titleEN": "mich or mir? Ich wasche mir die Hände",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Eine Frage genügt",
+     "headingFA": "یک سؤال کافی است",
+     "headingEN": "One question is enough",
+     "bodyDE": "Gibt es außer dem Pronomen noch ein Objekt im Akkusativ? Nein ⇒ mich / dich: Ich wasche mich. Ja ⇒ mir / dir: Ich wasche mir die Hände.",
+     "bodyFA": "بپرس: «غیر از ضمیر، مفعول Akkusativ دیگری هم هست؟» نه ⇐ mich / dich (Akkusativ). بله ⇐ mir / dir (Dativ). در جمله‌ی دوم «die Hände» مفعول Akkusativ است، پس ضمیر Dativ می‌شود.",
+     "bodyEN": "Ask: is there another accusative object besides the pronoun? No ⇒ mich / dich (accusative). Yes ⇒ mir / dir (dative). In the second sentence 'die Hände' is the accusative object, so the pronoun is dative."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Nur 'ich' und 'du' sind verschieden",
+     "headingFA": "فقط ich و du فرق دارند",
+     "headingEN": "Only 'ich' and 'du' differ",
+     "bodyDE": "mich / mir und dich / dir sind verschieden. sich, uns und euch bleiben gleich: Er verbrennt sich. Er verbrennt sich die Finger.",
+     "bodyFA": "فقط mich / mir و dich / dir با هم فرق دارند. sich، uns و euch در هر دو حالت یکی هستند، پس آنجا نمی‌شود اشتباه کرد.",
+     "bodyEN": "Only mich / mir and dich / dir differ. sich, uns and euch are the same in both cases, so you cannot go wrong there."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Körper und Kleidung",
+     "headingFA": "بدن و لباس",
+     "headingEN": "Body and clothes",
+     "bodyDE": "Bei Körperteilen und Kleidung sagt man auf Deutsch meist 'mir die …', nicht 'meine …': Ich putze mir die Zähne. Du ziehst dir die Jacke an.",
+     "bodyFA": "برای اعضای بدن و لباس معمولاً «mir die …» می‌گوییم، نه «meine …»: Ich putze mir die Zähne. (دندان‌هایم را مسواک می‌زنم.) Du ziehst dir die Jacke an. (ژاکتت را می‌پوشی.)",
+     "bodyEN": "With body parts and clothes German usually says 'mir die …', not 'meine …': Ich putze mir die Zähne. (I brush my teeth.) Du ziehst dir die Jacke an. (You put on your jacket.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Diese Verben haben immer den Dativ",
+     "headingFA": "این فعل‌ها همیشه Dativ دارند",
+     "headingEN": "These verbs always take the dative",
+     "bodyDE": "sich etwas merken, sich etwas ansehen, sich etwas wünschen, sich etwas überlegen, sich etwas leisten, sich etwas vorstellen, sich etwas einprägen, sich etwas aneignen: Hier gibt es immer 'etwas', also mir / dir.",
+     "bodyFA": "این فعل‌ها همیشه یک «چیز» دارند، پس همیشه mir / dir: sich etwas merken (به خاطر سپردن)، ansehen (تماشا کردن)، wünschen (آرزو کردن)، überlegen (فکر کردن درباره‌ی چیزی)، leisten (از پس خرج چیزی برآمدن)، vorstellen (تصور کردن)، einprägen (خوب حفظ کردن)، aneignen (یاد گرفتن، به دست آوردن).",
+     "bodyEN": "These verbs always have a 'something', so always mir / dir: sich etwas merken (to remember), ansehen (to watch), wünschen (to wish for), überlegen (to think over), leisten (to afford), vorstellen (to imagine), einprägen (to memorize), aneignen (to acquire)."
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Achtung: Präposition ist kein Objekt",
+     "headingFA": "دام: حرف اضافه مفعول نیست",
+     "headingEN": "Careful: a preposition is not an object",
+     "bodyDE": "Ich freue mich auf den Urlaub. 'auf den Urlaub' ist kein Akkusativobjekt, denn es hat eine Präposition. Darum: mich, nicht mir.",
+     "bodyFA": "در «Ich freue mich auf den Urlaub» عبارت «auf den Urlaub» مفعول مستقیم نیست، چون حرف اضافه دارد. پس mich، نه mir.",
+     "bodyEN": "In 'Ich freue mich auf den Urlaub', 'auf den Urlaub' is not a direct object because it has a preposition. So: mich, not mir."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich wasche mir die Hände.",
+     "meaningFA": "دست‌هایم را می‌شویم.",
+     "meaningEN": "I wash my hands."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich ziehe mir eine Jacke an.",
+     "meaningFA": "یک کاپشن می‌پوشم.",
+     "meaningEN": "I put on a jacket."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ich kann mir keine Namen merken.",
+     "meaningFA": "اسم‌ها یادم نمی‌ماند.",
+     "meaningEN": "I can't remember names."
+    },
+    {
+     "id": "ex-4",
+     "german": "Du kämmst dir die Haare.",
+     "meaningFA": "موهایت را شانه می‌کنی.",
+     "meaningEN": "You comb your hair."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich sehe mir einen Film an.",
+     "meaningFA": "یک فیلم تماشا می‌کنم.",
+     "meaningEN": "I'm watching a film."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ich gönne mir eine Pause.",
+     "meaningFA": "به خودم یک استراحت می‌دهم.",
+     "meaningEN": "I'm treating myself to a break."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Reflexivpronomen: Akkusativ und Dativ",
+     "titleFA": "ضمیر انعکاسی: Akkusativ و Dativ",
+     "titleEN": "Reflexive pronouns: accusative and dative",
+     "style": "simple",
+     "columns": [
+      "Person",
+      "Akkusativ",
+      "Dativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "mich",
+        "mir"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "dich",
+        "dir"
+       ]
+      },
+      {
+       "rowLabel": "er / sie / es",
+       "cells": [
+        "sich",
+        "sich"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "uns",
+        "uns"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "euch",
+        "euch"
+       ]
+      },
+      {
+       "rowLabel": "sie / Sie",
+       "cells": [
+        "sich",
+        "sich"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Ohne und mit Akkusativobjekt",
+     "titleFA": "بدون و با مفعول Akkusativ",
+     "titleEN": "Without and with an accusative object",
+     "style": "simple",
+     "columns": [
+      "ohne Objekt",
+      "mit Objekt"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Ich wasche mich.",
+       "cells": [
+        "Ich wasche mir die Hände."
+       ]
+      },
+      {
+       "rowLabel": "Ich kämme mich.",
+       "cells": [
+        "Ich kämme mir die Haare."
+       ]
+      },
+      {
+       "rowLabel": "Du ziehst dich an.",
+       "cells": [
+        "Du ziehst dir die Jacke an."
+       ]
+      },
+      {
+       "rowLabel": "Er rasiert sich.",
+       "cells": [
+        "Er rasiert sich das Gesicht."
+       ]
+      },
+      {
+       "rowLabel": "Er verbrennt sich.",
+       "cells": [
+        "Er verbrennt sich die Finger."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "reflexive-verben",
+    "dativ-akkusativ-ergaenzung"
+   ],
+   "exerciseSlugs": [
+    "ex-refldat-1",
+    "ex-refldat-2",
+    "ex-refldat-3",
+    "ex-refldat-4",
+    "ex-refldat-5",
+    "ex-refldat-6",
+    "ex-refldat-7",
+    "ex-refldat-8",
+    "ex-refldat-9"
+   ]
+  },
+  {
+   "id": "reflexiv-perfekt-modalverb",
+   "slug": "reflexiv-perfekt-modalverb",
+   "titleDE": "Reflexive Verben im Satz: Perfekt, Modalverb, Imperativ",
+   "titleFA": "فعل انعکاسی در جمله: Perfekt، فعل وجهی، امر",
+   "titleEN": "Reflexive Verbs in the Sentence: Perfect, Modal Verb, Imperative",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Wo steht das Pronomen?",
+     "headingFA": "جای ضمیر کجاست؟",
+     "headingEN": "Where does the pronoun go?",
+     "bodyDE": "Das Reflexivpronomen steht direkt nach dem konjugierten Verb: Ich freue mich. Steht 'ich', 'du', 'er' … nach dem Verb, kommt das Reflexivpronomen danach: Heute freue ich mich.",
+     "bodyFA": "ضمیر انعکاسی درست بعد از فعل صرف‌شده می‌آید: Ich freue mich. اگر فاعل (ich، du، er …) بعد از فعل باشد، ضمیر انعکاسی بعد از فاعل می‌آید: Heute freue ich mich.",
+     "bodyEN": "The reflexive pronoun comes right after the conjugated verb: Ich freue mich. If the subject (ich, du, er …) follows the verb, the reflexive pronoun comes after it: Heute freue ich mich."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Perfekt immer mit 'haben'",
+     "headingFA": "Perfekt همیشه با haben",
+     "headingEN": "Perfect always with 'haben'",
+     "bodyDE": "Alle reflexiven Verben bilden das Perfekt mit 'haben', auch bei Bewegung: Ich habe mich gesetzt. Vergleiche: Ich bin gelaufen. – Ich habe mich verlaufen.",
+     "bodyFA": "همه‌ی فعل‌های انعکاسی در Perfekt با «haben» می‌آیند، حتی اگر حرکت باشد: Ich habe mich gesetzt. (نشستم.) مقایسه کن: Ich bin gelaufen. (دویدم.) – Ich habe mich verlaufen. (گم شدم.)",
+     "bodyEN": "All reflexive verbs form the perfect with 'haben', even with movement: Ich habe mich gesetzt. (I sat down.) Compare: Ich bin gelaufen. (I ran.) – Ich habe mich verlaufen. (I got lost.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Mit Modalverb",
+     "headingFA": "با فعل وجهی",
+     "headingEN": "With a modal verb",
+     "bodyDE": "Das Modalverb steht auf Position 2, der Infinitiv am Ende. Das Reflexivpronomen bleibt vorn: Ich muss mich beeilen.",
+     "bodyFA": "فعل وجهی در جای دوم و مصدر آخر جمله است، ولی ضمیر انعکاسی جلو می‌ماند: Ich muss mich beeilen. (باید عجله کنم.)",
+     "bodyEN": "The modal verb is in position 2, the infinitive at the end. The reflexive pronoun stays near the front: Ich muss mich beeilen. (I have to hurry.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Trennbare Verben und Imperativ",
+     "headingFA": "فعل جداشدنی و امر",
+     "headingEN": "Separable verbs and imperative",
+     "bodyDE": "sich ausruhen: Ich ruhe mich aus. Ich habe mich ausgeruht. Imperativ: Beeil dich! Beeilt euch! Beeilen Sie sich!",
+     "bodyFA": "در فعل جداشدنی ضمیر وسط می‌ماند: Ich ruhe mich aus. در امر، ضمیر بعد از فعل می‌آید، با «Sie» بعد از Sie: Beeil dich! · Beeilt euch! · Beeilen Sie sich! (عجله کن / کنید!)",
+     "bodyEN": "With a separable verb the pronoun stays in the middle: Ich ruhe mich aus. In the imperative it follows the verb, with 'Sie' it follows Sie: Beeil dich! · Beeilt euch! · Beeilen Sie sich! (Hurry up!)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Heute freue ich mich.",
+     "meaningFA": "امروز خوشحالم.",
+     "meaningEN": "Today I'm happy."
+    },
+    {
+     "id": "ex-2",
+     "german": "Er hat sich verletzt.",
+     "meaningFA": "آسیب دید.",
+     "meaningEN": "He injured himself."
+    },
+    {
+     "id": "ex-3",
+     "german": "Du sollst dich anmelden.",
+     "meaningFA": "باید ثبت‌نام کنی.",
+     "meaningEN": "You should register."
+    },
+    {
+     "id": "ex-4",
+     "german": "Wir haben uns gut unterhalten.",
+     "meaningFA": "خوب صحبت کردیم.",
+     "meaningEN": "We had a good chat."
+    },
+    {
+     "id": "ex-5",
+     "german": "Er will sich erholen.",
+     "meaningFA": "می‌خواهد استراحت کند.",
+     "meaningEN": "He wants to recuperate."
+    },
+    {
+     "id": "ex-6",
+     "german": "Hast du dich schon bedankt?",
+     "meaningFA": "تشکر کرده‌ای؟",
+     "meaningEN": "Have you already said thank you?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Alle Satzarten",
+     "titleFA": "همه‌ی شکل‌های جمله",
+     "titleEN": "All sentence types",
+     "style": "simple",
+     "columns": [
+      "Satz",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Präsens",
+       "cells": [
+        "Ich beeile mich."
+       ]
+      },
+      {
+       "rowLabel": "Zeit vorn",
+       "cells": [
+        "Heute beeile ich mich."
+       ]
+      },
+      {
+       "rowLabel": "Frage",
+       "cells": [
+        "Beeilst du dich?"
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "Ich habe mich beeilt."
+       ]
+      },
+      {
+       "rowLabel": "Modalverb",
+       "cells": [
+        "Ich muss mich beeilen."
+       ]
+      },
+      {
+       "rowLabel": "Imperativ",
+       "cells": [
+        "Beeil dich!"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "reflexive-verben",
+    "perfekt"
+   ],
+   "exerciseSlugs": [
+    "ex-reflsatz-1",
+    "ex-reflsatz-2",
+    "ex-reflsatz-3",
+    "ex-reflsatz-4",
+    "ex-reflsatz-5",
+    "ex-reflsatz-6",
+    "ex-reflsatz-7",
+    "ex-reflsatz-8",
+    "ex-reflsatz-9"
+   ]
+  },
+  {
+   "id": "reflexiv-praepositionen",
+   "slug": "reflexiv-praepositionen",
+   "titleDE": "Reflexive Verben mit Präposition: sich freuen auf / über",
+   "titleFA": "فعل انعکاسی با حرف اضافه: sich freuen auf / über",
+   "titleEN": "Reflexive Verbs with Prepositions: sich freuen auf / über",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Verb, Pronomen und Präposition gehören zusammen",
+     "headingFA": "فعل، ضمیر و حرف اضافه یک واحدند",
+     "headingEN": "Verb, pronoun and preposition belong together",
+     "bodyDE": "Viele reflexive Verben haben eine feste Präposition. Es gibt keine Regel dafür. Lerne alles zusammen: sich kümmern um, sich erinnern an, sich interessieren für.",
+     "bodyFA": "خیلی از فعل‌های انعکاسی حرف اضافه‌ی ثابت دارند و قاعده‌ای برایش نیست. همه را با هم حفظ کن: sich kümmern um (مراقبت کردن از)، sich erinnern an (به یاد آوردن)، sich interessieren für (علاقه داشتن به).",
+     "bodyEN": "Many reflexive verbs have a fixed preposition, and there is no rule for it. Learn everything together: sich kümmern um (to take care of), sich erinnern an (to remember), sich interessieren für (to be interested in)."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Zwei verschiedene Fragen",
+     "headingFA": "دو سؤال جدا",
+     "headingEN": "Two separate questions",
+     "bodyDE": "Der Kasus nach der Präposition hat nichts mit dem Reflexivpronomen zu tun: Ich (mich = Akkusativ) verabrede mich mit ihr (mit + Dativ).",
+     "bodyFA": "حالتِ بعد از حرف اضافه ربطی به حالت ضمیر انعکاسی ندارد: در «Ich verabrede mich mit ihr» ضمیر «mich» حالت Akkusativ است، ولی بعد از «mit» حالت Dativ می‌آید.",
+     "bodyEN": "The case after the preposition has nothing to do with the reflexive pronoun: in 'Ich verabrede mich mit ihr', 'mich' is accusative, but 'mit' takes the dative."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "sich freuen auf oder über?",
+     "headingFA": "auf یا über؟",
+     "headingEN": "auf or über?",
+     "bodyDE": "auf: Es kommt noch. Ich freue mich auf das Wochenende. über: Es ist schon da oder schon passiert. Ich freue mich über das Geschenk.",
+     "bodyFA": "auf برای چیزی که هنوز نیامده: Ich freue mich auf das Wochenende. (منتظر آخر هفته‌ام.) über برای چیزی که همین حالا هست یا اتفاق افتاده: Ich freue mich über das Geschenk. (از هدیه خوشحالم.)",
+     "bodyEN": "auf: it is still to come. Ich freue mich auf das Wochenende. (I'm looking forward to the weekend.) über: it is already here or has happened. Ich freue mich über das Geschenk. (I'm happy about the gift.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Fragen: Worauf? Auf wen?",
+     "headingFA": "سؤال: Worauf? یا Auf wen?",
+     "headingEN": "Questions: Worauf? Auf wen?",
+     "bodyDE": "Bei Sachen fragt man mit wo(r)-: Worauf freust du dich? – Auf den Urlaub. Ich freue mich darauf. Bei Personen: Auf wen freust du dich? – Auf Maria. Ich freue mich auf sie.",
+     "bodyFA": "برای چیزها با wo(r)- می‌پرسیم و با da(r)- جواب می‌دهیم: Worauf? – Darauf. برای آدم‌ها حرف اضافه + wen / wem و ضمیر می‌آید: Auf wen? – Auf sie.",
+     "bodyEN": "For things use wo(r)- in the question and da(r)- in the answer: Worauf? – Darauf. For people use the preposition + wen / wem and a pronoun: Auf wen? – Auf sie."
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Häufige Fehler",
+     "headingFA": "اشتباه‌های رایج",
+     "headingEN": "Common mistakes",
+     "bodyDE": "Ich erinnere mich an Maria. (nicht: von) Ich kümmere mich um die Kinder. (nicht: für) Das wirkt sich auf die Noten aus. (nicht: an)",
+     "bodyFA": "حرف اضافه را از فارسی ترجمه نکن: sich erinnern an، نه von · sich kümmern um، نه für · sich auswirken auf، نه an.",
+     "bodyEN": "Don't translate the preposition from your language: sich erinnern an, not von · sich kümmern um, not für · sich auswirken auf, not an."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich freue mich auf das Wochenende.",
+     "meaningFA": "منتظر آخر هفته هستم.",
+     "meaningEN": "I'm looking forward to the weekend."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich freue mich über das Geschenk.",
+     "meaningFA": "از هدیه خوشحالم.",
+     "meaningEN": "I'm happy about the gift."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ich erinnere mich an Maria.",
+     "meaningFA": "ماریا را به یاد می‌آورم.",
+     "meaningEN": "I remember Maria."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich kümmere mich um die Kinder.",
+     "meaningFA": "از بچه‌ها مراقبت می‌کنم.",
+     "meaningEN": "I take care of the children."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich verabschiede mich von euch.",
+     "meaningFA": "از شما خداحافظی می‌کنم.",
+     "meaningEN": "I say goodbye to you."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wofür interessierst du dich?",
+     "meaningFA": "به چه چیزی علاقه داری؟",
+     "meaningEN": "What are you interested in?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Präposition mit Akkusativ",
+     "titleFA": "حرف اضافه با Akkusativ",
+     "titleEN": "Preposition with accusative",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "konzentrieren auf",
+       "cells": [
+        "Konzentrier dich auf die Aufgabe."
+       ]
+      },
+      {
+       "rowLabel": "vorbereiten auf",
+       "cells": [
+        "Ich bereite mich auf die Prüfung vor."
+       ]
+      },
+      {
+       "rowLabel": "auswirken auf",
+       "cells": [
+        "Das wirkt sich auf die Noten aus."
+       ]
+      },
+      {
+       "rowLabel": "wundern über",
+       "cells": [
+        "Ich wundere mich über sein Verhalten."
+       ]
+      },
+      {
+       "rowLabel": "ärgern über",
+       "cells": [
+        "Ich ärgere mich über den Stau."
+       ]
+      },
+      {
+       "rowLabel": "interessieren für",
+       "cells": [
+        "Ich interessiere mich für Musik."
+       ]
+      },
+      {
+       "rowLabel": "einsetzen für",
+       "cells": [
+        "Sie setzt sich für Gerechtigkeit ein."
+       ]
+      },
+      {
+       "rowLabel": "kümmern um",
+       "cells": [
+        "Ich kümmere mich um die Kinder."
+       ]
+      },
+      {
+       "rowLabel": "bemühen um",
+       "cells": [
+        "Er bemüht sich um eine Lösung."
+       ]
+      },
+      {
+       "rowLabel": "erinnern an",
+       "cells": [
+        "Ich erinnere mich an sie."
+       ]
+      },
+      {
+       "rowLabel": "gewöhnen an",
+       "cells": [
+        "Ich gewöhne mich ans Klima."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Präposition mit Dativ",
+     "titleFA": "حرف اضافه با Dativ",
+     "titleEN": "Preposition with dative",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "befassen mit",
+       "cells": [
+        "Ich befasse mich mit diesem Thema."
+       ]
+      },
+      {
+       "rowLabel": "verabreden mit",
+       "cells": [
+        "Ich verabrede mich mit ihr."
+       ]
+      },
+      {
+       "rowLabel": "unterhalten mit",
+       "cells": [
+        "Ich unterhalte mich gern mit ihm."
+       ]
+      },
+      {
+       "rowLabel": "erkundigen nach",
+       "cells": [
+        "Ich erkundige mich nach dem Termin."
+       ]
+      },
+      {
+       "rowLabel": "sehnen nach",
+       "cells": [
+        "Sie sehnt sich nach ihrer Heimat."
+       ]
+      },
+      {
+       "rowLabel": "trennen von",
+       "cells": [
+        "Sie trennt sich von ihm."
+       ]
+      },
+      {
+       "rowLabel": "verabschieden von",
+       "cells": [
+        "Ich verabschiede mich von euch."
+       ]
+      },
+      {
+       "rowLabel": "zurückziehen aus",
+       "cells": [
+        "Sie zieht sich aus dem Job zurück."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "praepositionalergaenzung",
+    "reflexive-verben"
+   ],
+   "exerciseSlugs": [
+    "ex-reflpraep-1",
+    "ex-reflpraep-2",
+    "ex-reflpraep-3",
+    "ex-reflpraep-4",
+    "ex-reflpraep-5",
+    "ex-reflpraep-6",
+    "ex-reflpraep-7",
+    "ex-reflpraep-8",
+    "ex-reflpraep-9"
+   ]
+  },
+  {
+   "id": "reflexiv-stellung",
+   "slug": "reflexiv-stellung",
+   "titleDE": "Stellung von 'sich' im Nebensatz und mit 'zu'",
+   "titleFA": "جای sich در جمله‌ی وابسته و با zu",
+   "titleEN": "Position of 'sich' in Subordinate Clauses and with 'zu'",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Nach dem Subjekt-Pronomen",
+     "headingFA": "بعد از ضمیرِ فاعل",
+     "headingEN": "After the subject pronoun",
+     "bodyDE": "Im Nebensatz steht das Verb am Ende, das Reflexivpronomen direkt nach er, sie, wir …: Ich weiß, dass er sich freut. Weil wir uns beeilen müssen, gehen wir jetzt.",
+     "bodyFA": "در جمله‌ی وابسته فعل آخر می‌رود و ضمیر انعکاسی درست بعد از فاعل (er، sie، wir …) می‌آید: dass er sich freut · weil wir uns beeilen müssen.",
+     "bodyEN": "In a subordinate clause the verb goes to the end and the reflexive pronoun comes right after er, sie, wir …: dass er sich freut · weil wir uns beeilen müssen."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Subjekt = Nomen: zwei Möglichkeiten",
+     "headingFA": "فاعل اسم باشد: دو حالت",
+     "headingEN": "Subject = noun: two options",
+     "bodyDE": "Ist das Subjekt ein Nomen, kann 'sich' davor oder danach stehen. Davor ist sehr häufig: Gestern hat sich mein Bruder verletzt. Auch richtig: Gestern hat mein Bruder sich verletzt.",
+     "bodyFA": "اگر فاعل اسم باشد، «sich» می‌تواند قبل یا بعد از آن بیاید. قبل از آن خیلی رایج است: Gestern hat sich mein Bruder verletzt. (دیروز برادرم آسیب دید.) ولی قبل از er / sie هرگز.",
+     "bodyEN": "If the subject is a noun, 'sich' can come before or after it. Before is very common: Gestern hat sich mein Bruder verletzt. But never before er / sie."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Infinitiv mit 'zu'",
+     "headingFA": "مصدر با zu",
+     "headingEN": "Infinitive with 'zu'",
+     "bodyDE": "Das Reflexivpronomen steht am Anfang der Infinitivgruppe und passt zur Person: Ich versuche, mich zu konzentrieren. Sie hat vergessen, sich anzumelden.",
+     "bodyFA": "ضمیر انعکاسی اول گروه مصدری می‌آید و با شخص جور می‌شود: Ich versuche, mich zu konzentrieren. (سعی می‌کنم تمرکز کنم.) Sie hat vergessen, sich anzumelden. (یادش رفت ثبت‌نام کند.)",
+     "bodyEN": "The reflexive pronoun comes at the beginning of the infinitive group and matches the person: Ich versuche, mich zu konzentrieren. (I'm trying to concentrate.) Sie hat vergessen, sich anzumelden. (She forgot to register.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Zwei Pronomen: es mir, es sich",
+     "headingFA": "دو ضمیر: es mir، es sich",
+     "headingEN": "Two pronouns: es mir, es sich",
+     "bodyDE": "Ein Akkusativpronomen steht vor dem Reflexivpronomen im Dativ: Ich merke mir den Namen. – Ich merke ihn mir. Er merkt es sich.",
+     "bodyFA": "ضمیر Akkusativ قبل از ضمیر انعکاسیِ Dativ می‌آید: Ich merke mir den Namen. ⇐ Ich merke ihn mir. (آن را به خاطر می‌سپارم.)",
+     "bodyEN": "An accusative pronoun comes before the reflexive pronoun in the dative: Ich merke mir den Namen. ⇒ Ich merke ihn mir. (I'll remember it.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich weiß, dass er sich freut.",
+     "meaningFA": "می‌دانم که او خوشحال است.",
+     "meaningEN": "I know that he is happy."
+    },
+    {
+     "id": "ex-2",
+     "german": "Weil wir uns beeilen müssen, gehen wir jetzt.",
+     "meaningFA": "چون باید عجله کنیم، الان می‌رویم.",
+     "meaningEN": "Because we need to hurry, we're leaving now."
+    },
+    {
+     "id": "ex-3",
+     "german": "Gestern hat sich mein Bruder verletzt.",
+     "meaningFA": "دیروز برادرم آسیب دید.",
+     "meaningEN": "My brother injured himself yesterday."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich versuche, mich zu konzentrieren.",
+     "meaningFA": "سعی می‌کنم تمرکز کنم.",
+     "meaningEN": "I'm trying to concentrate."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich habe es mir gemerkt.",
+     "meaningFA": "آن را به خاطر سپرده‌ام.",
+     "meaningEN": "I've memorized it."
+    },
+    {
+     "id": "ex-6",
+     "german": "Über das Ergebnis freue ich mich sehr.",
+     "meaningFA": "از نتیجه خیلی خوشحالم.",
+     "meaningEN": "I'm very happy about the result."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Wo steht 'sich'?",
+     "titleFA": "sich کجا می‌آید؟",
+     "titleEN": "Where does 'sich' go?",
+     "style": "simple",
+     "columns": [
+      "Satz",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "mit Pronomen",
+       "cells": [
+        "…, dass er sich freut."
+       ]
+      },
+      {
+       "rowLabel": "mit Nomen",
+       "cells": [
+        "…, dass sich Tom freut."
+       ]
+      },
+      {
+       "rowLabel": "Modalverb",
+       "cells": [
+        "…, weil er sich beeilen muss."
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "…, weil er sich beeilt hat."
+       ]
+      },
+      {
+       "rowLabel": "mit 'zu'",
+       "cells": [
+        "Er hofft, sich zu erholen."
+       ]
+      },
+      {
+       "rowLabel": "trennbar + 'zu'",
+       "cells": [
+        "Er vergisst, sich anzumelden."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "nebensaetze-einfuehrung",
+    "infinitivsaetze"
+   ],
+   "exerciseSlugs": [
+    "ex-reflstell-1",
+    "ex-reflstell-2",
+    "ex-reflstell-3",
+    "ex-reflstell-4",
+    "ex-reflstell-5",
+    "ex-reflstell-6",
+    "ex-reflstell-7",
+    "ex-reflstell-8"
+   ]
+  },
+  {
+   "id": "reziproke-verben",
+   "slug": "reziproke-verben",
+   "titleDE": "sich = einander: Wir treffen uns",
+   "titleFA": "sich به معنی یکدیگر: Wir treffen uns",
+   "titleEN": "sich = einander: Wir treffen uns",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Ich dich und du mich",
+     "headingFA": "من تو را و تو مرا",
+     "headingEN": "Me to you and you to me",
+     "bodyDE": "'uns', 'euch' und 'sich' können auch 'einander' bedeuten. Das Subjekt ist dann Plural: Wir treffen uns. = Ich treffe dich, und du triffst mich.",
+     "bodyFA": "«uns»، «euch» و «sich» می‌توانند معنی «یکدیگر / همدیگر» هم بدهند. آن‌وقت فاعل جمع است: Wir treffen uns. (همدیگر را می‌بینیم.)",
+     "bodyEN": "'uns', 'euch' and 'sich' can also mean 'each other'. The subject is then plural: Wir treffen uns. (We meet each other.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "'einander' statt 'sich'",
+     "headingFA": "einander به‌جای sich",
+     "headingEN": "'einander' instead of 'sich'",
+     "bodyDE": "Man kann 'einander' einsetzen: Sie helfen einander. Das klingt etwas formeller. 'sich' und 'einander' stehen nie zusammen.",
+     "bodyFA": "می‌شود «einander» گفت که کمی رسمی‌تر است: Sie helfen einander. (به یکدیگر کمک می‌کنند.) sich و einander هیچ‌وقت با هم نمی‌آیند.",
+     "bodyEN": "You can use 'einander', which sounds slightly more formal: Sie helfen einander. 'sich' and 'einander' never appear together."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nach Präposition nur 'einander'",
+     "headingFA": "بعد از حرف اضافه فقط einander",
+     "headingEN": "After a preposition only 'einander'",
+     "bodyDE": "Mit Präposition benutzt man '-einander', in einem Wort: Sie sprechen miteinander. Wir warten aufeinander. Ihr denkt aneinander.",
+     "bodyFA": "با حرف اضافه فقط «einander» می‌آید و سر هم نوشته می‌شود: miteinander (با هم)، aufeinander (منتظر هم)، aneinander (به هم).",
+     "bodyEN": "With a preposition only 'einander' is used, written as one word: miteinander, aufeinander, aneinander."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "sich treffen mit",
+     "headingFA": "sich treffen mit",
+     "headingEN": "sich treffen mit",
+     "bodyDE": "Ist nur eine Person das Subjekt, braucht man 'mit': Anna und ich treffen uns. = Ich treffe mich mit Anna.",
+     "bodyFA": "اگر فقط یک نفر فاعل باشد، «mit» لازم است: Anna und ich treffen uns. = Ich treffe mich mit Anna. (با آنا قرار دارم.)",
+     "bodyEN": "If only one person is the subject, you need 'mit': Anna und ich treffen uns. = Ich treffe mich mit Anna."
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Wenn es unklar ist: gegenseitig",
+     "headingFA": "اگر معلوم نیست: gegenseitig",
+     "headingEN": "If it is unclear: gegenseitig",
+     "bodyDE": "'Sie waschen sich' kann zwei Dinge bedeuten. Mit 'gegenseitig' ist es klar: Sie waschen sich gegenseitig die Haare.",
+     "bodyFA": "«Sie waschen sich» دو معنی دارد: هر کس خودش را، یا همدیگر را. با «gegenseitig» (متقابلاً) روشن می‌شود: Sie waschen sich gegenseitig die Haare.",
+     "bodyEN": "'Sie waschen sich' can mean two things: each washes himself, or they wash each other. 'gegenseitig' makes it clear."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wir treffen uns morgen.",
+     "meaningFA": "فردا با هم ملاقات می‌کنیم.",
+     "meaningEN": "We're meeting tomorrow."
+    },
+    {
+     "id": "ex-2",
+     "german": "Sie streiten sich jeden Tag.",
+     "meaningFA": "هر روز با هم دعوا می‌کنند.",
+     "meaningEN": "They argue every day."
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir verstehen uns gut.",
+     "meaningFA": "خوب با هم کنار می‌آییم.",
+     "meaningEN": "We get on well."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie kennen sich seit Jahren.",
+     "meaningFA": "سال‌هاست که همدیگر را می‌شناسند.",
+     "meaningEN": "They've known each other for years."
+    },
+    {
+     "id": "ex-5",
+     "german": "Sie haben sich verabredet.",
+     "meaningFA": "با هم قرار گذاشتند.",
+     "meaningEN": "They arranged to meet."
+    },
+    {
+     "id": "ex-6",
+     "german": "Die Nachbarn helfen einander.",
+     "meaningFA": "همسایه‌ها به یکدیگر کمک می‌کنند.",
+     "meaningEN": "The neighbours help each other."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Präposition + einander",
+     "titleFA": "حرف اضافه + einander",
+     "titleEN": "Preposition + einander",
+     "style": "simple",
+     "columns": [
+      "Wort",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "miteinander",
+       "cells": [
+        "Sie reden miteinander."
+       ]
+      },
+      {
+       "rowLabel": "aufeinander",
+       "cells": [
+        "Wir warten aufeinander."
+       ]
+      },
+      {
+       "rowLabel": "voneinander",
+       "cells": [
+        "Sie lernen voneinander."
+       ]
+      },
+      {
+       "rowLabel": "füreinander",
+       "cells": [
+        "Wir sind füreinander da."
+       ]
+      },
+      {
+       "rowLabel": "aneinander",
+       "cells": [
+        "Sie denken aneinander."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "reflexiv-praepositionen",
+    "reflexiv-mit-ohne-sich"
+   ],
+   "exerciseSlugs": [
+    "ex-rezi-1",
+    "ex-rezi-2",
+    "ex-rezi-3",
+    "ex-rezi-4",
+    "ex-rezi-5",
+    "ex-rezi-6",
+    "ex-rezi-7",
+    "ex-rezi-8",
+    "ex-rezi-9"
+   ]
+  },
+  {
+   "id": "reflexiv-bedeutungswechsel",
+   "slug": "reflexiv-bedeutungswechsel",
+   "titleDE": "Mit 'sich' eine andere Bedeutung: verlassen – sich verlassen auf",
+   "titleFA": "با sich معنی دیگر: verlassen – sich verlassen auf",
+   "titleEN": "A Different Meaning with 'sich': verlassen – sich verlassen auf",
+   "levels": [
+    "B2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Nicht nur 'mich selbst'",
+     "headingFA": "فقط «خودم» نیست",
+     "headingEN": "Not just 'myself'",
+     "bodyDE": "Bei manchen Verben ist die Bedeutung mit 'sich' ganz anders. 'sich' heißt dann nicht 'sich selbst': Ich verlasse das Haus. (= weggehen) – Ich verlasse mich auf ihn. (= vertrauen)",
+     "bodyFA": "در بعضی فعل‌ها با «sich» معنی کاملاً عوض می‌شود و دیگر «خودم» نیست: Ich verlasse das Haus. (خانه را ترک می‌کنم.) – Ich verlasse mich auf ihn. (روی او حساب می‌کنم.)",
+     "bodyEN": "With some verbs the meaning is completely different with 'sich' and no longer 'myself': Ich verlasse das Haus. (I'm leaving the house.) – Ich verlasse mich auf ihn. (I'm relying on him.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "vorstellen: drei Bedeutungen",
+     "headingFA": "vorstellen: سه معنی",
+     "headingEN": "vorstellen: three meanings",
+     "bodyDE": "Ich stelle mich vor. (= Ich sage meinen Namen.) Ich stelle dir meinen Chef vor. (= Ich mache euch bekannt.) Ich stelle mir ein Haus am Meer vor. (= Ich denke es mir.)",
+     "bodyFA": "mich vorstellen: خودم را معرفی می‌کنم · jemandem jemanden vorstellen: کسی را به کسی معرفی کردن · mir etwas vorstellen: چیزی را تصور کردن. پس mich و mir اینجا معنی را عوض می‌کنند.",
+     "bodyEN": "mich vorstellen: to introduce myself · jemandem jemanden vorstellen: to introduce someone to someone · mir etwas vorstellen: to imagine something. So mich or mir changes the meaning here."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "versprechen, aufhalten, verstellen",
+     "headingFA": "versprechen، aufhalten، verstellen",
+     "headingEN": "versprechen, aufhalten, verstellen",
+     "bodyDE": "Sie verspricht mir Hilfe. (= zusagen) – Sie hat sich versprochen. (= falsch gesprochen) Ich halte dich nicht auf. (= stören) – Er hält sich in Wien auf. (= dort sein) Er verstellt sich. (= Er spielt etwas vor.)",
+     "bodyFA": "versprechen: قول دادن – sich versprechen: اشتباهی چیزی گفتن · aufhalten: کسی را معطل کردن – sich aufhalten: جایی بودن · verstellen: جابه‌جا یا تنظیم کردن – sich verstellen: تظاهر کردن.",
+     "bodyEN": "versprechen: to promise – sich versprechen: to make a slip of the tongue · aufhalten: to hold up – sich aufhalten: to stay somewhere · verstellen: to adjust, to move – sich verstellen: to pretend."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Hier ist 'sich' fest",
+     "headingFA": "اینجا sich ثابت است",
+     "headingEN": "Here 'sich' is fixed",
+     "bodyDE": "In der neuen Bedeutung kann man 'sich' nicht durch eine andere Person ersetzen. Lerne die beiden Verben wie zwei verschiedene Wörter.",
+     "bodyFA": "در معنی تازه نمی‌شود sich را با کس دیگری عوض کرد. این دو را مثل دو کلمه‌ی جدا یاد بگیر.",
+     "bodyEN": "In the new meaning you cannot replace 'sich' with another person. Learn the two verbs like two different words."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich verlasse das Haus.",
+     "meaningFA": "خانه را ترک می‌کنم.",
+     "meaningEN": "I'm leaving the house."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich verlasse mich auf ihn.",
+     "meaningFA": "روی او حساب می‌کنم.",
+     "meaningEN": "I'm relying on him."
+    },
+    {
+     "id": "ex-3",
+     "german": "Stell dir vor, wir gewinnen!",
+     "meaningFA": "تصور کن ببریم!",
+     "meaningEN": "Imagine we win!"
+    },
+    {
+     "id": "ex-4",
+     "german": "Entschuldigung, ich habe mich versprochen.",
+     "meaningFA": "ببخشید، اشتباهی گفتم.",
+     "meaningEN": "Sorry, I misspoke."
+    },
+    {
+     "id": "ex-5",
+     "german": "Er hält sich gerade in Wien auf.",
+     "meaningFA": "الان در وین است.",
+     "meaningEN": "He is currently staying in Vienna."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ich erinnere dich an den Termin.",
+     "meaningFA": "قرار را به تو یادآوری می‌کنم.",
+     "meaningEN": "I'll remind you of the appointment.",
+     "noteDE": "Ohne 'sich': jemanden erinnern an.",
+     "noteFA": "بدون sich: یادآوری کردن به کسی.",
+     "noteEN": "Without 'sich': to remind someone."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Ohne und mit 'sich'",
+     "titleFA": "بدون و با sich",
+     "titleEN": "Without and with 'sich'",
+     "style": "simple",
+     "columns": [
+      "ohne 'sich'",
+      "mit 'sich'"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Ich verlasse ihn.",
+       "cells": [
+        "Ich verlasse mich auf ihn."
+       ]
+      },
+      {
+       "rowLabel": "Sie verspricht uns viel.",
+       "cells": [
+        "Sie verspricht sich oft."
+       ]
+      },
+      {
+       "rowLabel": "Der Lärm hält mich auf.",
+       "cells": [
+        "Ich halte mich hier auf."
+       ]
+      },
+      {
+       "rowLabel": "Er verstellt den Stuhl.",
+       "cells": [
+        "Er verstellt sich."
+       ]
+      },
+      {
+       "rowLabel": "Ich erinnere dich daran.",
+       "cells": [
+        "Ich erinnere mich daran."
+       ]
+      },
+      {
+       "rowLabel": "Der Clown unterhält uns.",
+       "cells": [
+        "Wir unterhalten uns."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "reflexiv-mit-ohne-sich",
+    "reflexiv-praepositionen"
+   ],
+   "exerciseSlugs": [
+    "ex-reflbed-1",
+    "ex-reflbed-2",
+    "ex-reflbed-3",
+    "ex-reflbed-4",
+    "ex-reflbed-5",
+    "ex-reflbed-6",
+    "ex-reflbed-7",
+    "ex-reflbed-8"
+   ]
+  },
+  {
+   "id": "reflexiv-statt-passiv",
+   "slug": "reflexiv-statt-passiv",
+   "titleDE": "'sich' statt Passiv: Die Tür öffnet sich",
+   "titleFA": "sich به‌جای مجهول: Die Tür öffnet sich",
+   "titleEN": "'sich' Instead of the Passive: Die Tür öffnet sich",
+   "levels": [
+    "B2"
+   ],
+   "category": "passiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Es passiert von selbst",
+     "headingFA": "خودبه‌خود اتفاق می‌افتد",
+     "headingEN": "It happens by itself",
+     "bodyDE": "Mit 'sich' ist keine Person wichtig: Die Tür öffnet sich. Im Passiv denkt man an jemanden, der es tut: Die Tür wird geöffnet.",
+     "bodyFA": "با «sich» کسی کار را انجام نمی‌دهد؛ خودش می‌شود: Die Tür öffnet sich. (در باز می‌شود.) در مجهول کسی پشت کار هست: Die Tür wird geöffnet. (در را باز می‌کنند.)",
+     "bodyEN": "With 'sich' nobody in particular does it; it happens: Die Tür öffnet sich. (The door opens.) In the passive somebody is behind it: Die Tür wird geöffnet. (The door is being opened.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Veränderungen",
+     "headingFA": "تغییرها",
+     "headingEN": "Changes",
+     "bodyDE": "Viele Verben für Veränderung stehen so: sich ändern, sich verändern, sich verbessern, sich entwickeln. Die Lage hat sich verbessert.",
+     "bodyFA": "خیلی از فعل‌های تغییر این‌طورند: sich ändern، sich verändern (تغییر کردن)، sich verbessern (بهتر شدن)، sich entwickeln (پیشرفت کردن).",
+     "bodyEN": "Many verbs of change work this way: sich ändern, sich verändern (to change), sich verbessern (to improve), sich entwickeln (to develop)."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Mit leicht, gut, schwer",
+     "headingFA": "با leicht، gut، schwer",
+     "headingEN": "With leicht, gut, schwer",
+     "bodyDE": "Mit einem Adverb sagt man, wie einfach etwas geht: Das Buch liest sich leicht. = Man kann es leicht lesen. Ohne Adverb ist der Satz falsch.",
+     "bodyFA": "با یک قید می‌گوییم کاری چقدر آسان یا خوب پیش می‌رود: Das Buch liest sich leicht. (این کتاب راحت خوانده می‌شود.) بدون قید، جمله ناقص است.",
+     "bodyEN": "With an adverb you say how easily something works: Das Buch liest sich leicht. (The book is easy to read.) Without the adverb the sentence is wrong."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "sich lassen + Infinitiv",
+     "headingFA": "sich lassen + مصدر",
+     "headingEN": "sich lassen + infinitive",
+     "bodyDE": "'sich lassen' bedeutet 'kann … werden': Das Problem lässt sich lösen. = Das Problem kann gelöst werden. Der Infinitiv steht ohne 'zu'.",
+     "bodyFA": "«sich lassen» یعنی «می‌شود …»: Das Problem lässt sich lösen. (این مشکل حل‌شدنی است.) مصدر بدون «zu» می‌آید، نه Partizip.",
+     "bodyEN": "'sich lassen' means 'can be …': Das Problem lässt sich lösen. (The problem can be solved.) The infinitive has no 'zu', and it is not a participle."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Tür öffnet sich.",
+     "meaningFA": "در باز می‌شود.",
+     "meaningEN": "The door opens."
+    },
+    {
+     "id": "ex-2",
+     "german": "Das Buch liest sich leicht.",
+     "meaningFA": "این کتاب راحت خوانده می‌شود.",
+     "meaningEN": "The book is easy to read."
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Problem lässt sich lösen.",
+     "meaningFA": "این مشکل قابل حل است.",
+     "meaningEN": "The problem can be solved."
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Lage hat sich verbessert.",
+     "meaningFA": "وضعیت بهتر شده است.",
+     "meaningEN": "The situation has improved."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Roman verkauft sich gut.",
+     "meaningFA": "این رمان خوب فروش می‌رود.",
+     "meaningEN": "The novel is selling well."
+    },
+    {
+     "id": "ex-6",
+     "german": "Hier lebt es sich gut.",
+     "meaningFA": "اینجا خوب می‌شود زندگی کرد.",
+     "meaningEN": "Life is good here."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Ein Gedanke, mehrere Formen",
+     "titleFA": "یک فکر، چند شکل",
+     "titleEN": "One idea, several forms",
+     "style": "simple",
+     "columns": [
+      "Form",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Passiv",
+       "cells": [
+        "Das Fenster wird geöffnet."
+       ]
+      },
+      {
+       "rowLabel": "von selbst",
+       "cells": [
+        "Das Fenster öffnet sich."
+       ]
+      },
+      {
+       "rowLabel": "mit Adverb",
+       "cells": [
+        "Das Fenster öffnet sich leicht."
+       ]
+      },
+      {
+       "rowLabel": "sich lassen",
+       "cells": [
+        "Das Fenster lässt sich öffnen."
+       ]
+      },
+      {
+       "rowLabel": "können + Passiv",
+       "cells": [
+        "Das Fenster kann geöffnet werden."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "passiversatz",
+    "vorgangspassiv"
+   ],
+   "exerciseSlugs": [
+    "ex-reflpass-1",
+    "ex-reflpass-2",
+    "ex-reflpass-3",
+    "ex-reflpass-4",
+    "ex-reflpass-5",
+    "ex-reflpass-6",
+    "ex-reflpass-7",
+    "ex-reflpass-8"
+   ]
+  },
+  {
+   "id": "reflexiv-gehoben",
+   "slug": "reflexiv-gehoben",
+   "titleDE": "Reflexive Verben in gehobener Sprache: sich einer Sache bedienen",
+   "titleFA": "فعل انعکاسی در زبان رسمی: sich einer Sache bedienen",
+   "titleEN": "Reflexive Verbs in Formal German: sich einer Sache bedienen",
+   "levels": [
+    "C1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Mit Genitiv",
+     "headingFA": "با Genitiv",
+     "headingEN": "With the genitive",
+     "bodyDE": "In formellen Texten haben einige reflexive Verben ein Genitivobjekt: sich einer Sache bedienen (benutzen), sich der Stimme enthalten (nicht abstimmen), sich großer Beliebtheit erfreuen (sehr beliebt sein), sich einer Sache vergewissern (prüfen).",
+     "bodyFA": "در متن‌های رسمی بعضی فعل‌های انعکاسی مفعول Genitiv دارند: sich bedienen (از چیزی استفاده کردن)، sich der Stimme enthalten (رأی ممتنع دادن)، sich großer Beliebtheit erfreuen (خیلی محبوب بودن)، sich vergewissern (از چیزی مطمئن شدن).",
+     "bodyEN": "In formal texts some reflexive verbs take a genitive object: sich bedienen (to make use of), sich der Stimme enthalten (to abstain), sich großer Beliebtheit erfreuen (to be very popular), sich vergewissern (to make sure of)."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Partizip I: 'sich' bleibt",
+     "headingFA": "Partizip I: ‏sich می‌ماند",
+     "headingEN": "Present participle: 'sich' stays",
+     "bodyDE": "Vor dem Nomen bleibt 'sich' beim Partizip I stehen: die Welt, die sich verändert → die sich verändernde Welt. Weitere Angaben stehen dazwischen: die sich schnell verändernde Welt.",
+     "bodyFA": "قبل از اسم، در Partizip I کلمه‌ی «sich» می‌ماند: die sich verändernde Welt (دنیای در حال تغییر). توضیح‌های دیگر بین sich و Partizip می‌آیند: die sich schnell verändernde Welt.",
+     "bodyEN": "Before a noun, 'sich' stays with the present participle: die sich verändernde Welt (the changing world). Other details go in between: die sich schnell verändernde Welt."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Partizip II: 'sich' fällt weg",
+     "headingFA": "Partizip II: ‏sich حذف می‌شود",
+     "headingEN": "Past participle: 'sich' disappears",
+     "bodyDE": "Beim Partizip II gibt es kein 'sich': ein Mann, der sich verliebt hat → ein verliebter Mann. Auch als Zustand mit 'sein': Er hat sich erkältet. → Er ist erkältet.",
+     "bodyFA": "در Partizip II کلمه‌ی «sich» نمی‌آید: ein verliebter Mann (مردی عاشق). حالت با «sein» هم همین‌طور است: Er hat sich erkältet. (سرما خورده.) ⇐ Er ist erkältet. (سرماخورده است.)",
+     "bodyEN": "The past participle has no 'sich': ein verliebter Mann (a man in love). The same goes for the state with 'sein': Er hat sich erkältet. (He caught a cold.) ⇒ Er ist erkältet. (He has a cold.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Typisch für Berichte",
+     "headingFA": "ویژه‌ی گزارش و خبر",
+     "headingEN": "Typical of reports",
+     "bodyDE": "In Berichten und Nachrichten liest man oft: sich ereignen (passieren), sich befinden (sein), sich belaufen auf (betragen), sich handeln um (sein). Es handelt sich um einen Irrtum.",
+     "bodyFA": "در خبر و گزارش زیاد می‌آید: sich ereignen (رخ دادن)، sich befinden (قرار داشتن)، sich belaufen auf (بالغ شدن بر)، es handelt sich um (موضوع عبارت است از).",
+     "bodyEN": "Reports and news often use: sich ereignen (to happen), sich befinden (to be located), sich belaufen auf (to amount to), es handelt sich um (it is a matter of)."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Er bedient sich eines Tricks.",
+     "meaningFA": "او از یک حقه استفاده می‌کند.",
+     "meaningEN": "He makes use of a trick."
+    },
+    {
+     "id": "ex-2",
+     "german": "Zwei Mitglieder enthielten sich der Stimme.",
+     "meaningFA": "دو عضو رأی ممتنع دادند.",
+     "meaningEN": "Two members abstained."
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Fest erfreut sich großer Beliebtheit.",
+     "meaningFA": "این جشن خیلی محبوب است.",
+     "meaningEN": "The festival is very popular."
+    },
+    {
+     "id": "ex-4",
+     "german": "Wir leben in einer sich verändernden Welt.",
+     "meaningFA": "در دنیایی در حال تغییر زندگی می‌کنیم.",
+     "meaningEN": "We live in a changing world."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Unfall ereignete sich auf der Autobahn.",
+     "meaningFA": "تصادف در اتوبان رخ داد.",
+     "meaningEN": "The accident happened on the motorway."
+    },
+    {
+     "id": "ex-6",
+     "german": "Es handelt sich um einen Irrtum.",
+     "meaningFA": "موضوع یک اشتباه است.",
+     "meaningEN": "It is a mistake."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vom Relativsatz zum Partizip",
+     "titleFA": "از جمله‌ی موصولی به Partizip",
+     "titleEN": "From relative clause to participle",
+     "style": "simple",
+     "columns": [
+      "Relativsatz",
+      "Partizip"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Preise, die sich ändern",
+       "cells": [
+        "sich ändernde Preise"
+       ]
+      },
+      {
+       "rowLabel": "Paare, die sich streiten",
+       "cells": [
+        "sich streitende Paare"
+       ]
+      },
+      {
+       "rowLabel": "Gäste, die sich verspätet haben",
+       "cells": [
+        "verspätete Gäste"
+       ]
+      },
+      {
+       "rowLabel": "Leute, die sich verliebt haben",
+       "cells": [
+        "verliebte Leute"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Mit Genitiv",
+     "titleFA": "با Genitiv",
+     "titleEN": "With the genitive",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "einfacher gesagt"
+     ],
+     "rows": [
+      {
+       "rowLabel": "sich einer Sache bedienen",
+       "cells": [
+        "etwas benutzen"
+       ]
+      },
+      {
+       "rowLabel": "sich der Stimme enthalten",
+       "cells": [
+        "nicht abstimmen"
+       ]
+      },
+      {
+       "rowLabel": "sich einer Sache erfreuen",
+       "cells": [
+        "etwas haben, genießen"
+       ]
+      },
+      {
+       "rowLabel": "sich einer Sache vergewissern",
+       "cells": [
+        "etwas prüfen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "genitiv",
+    "partizipien-als-adjektive"
+   ],
+   "exerciseSlugs": [
+    "ex-reflgeh-1",
+    "ex-reflgeh-2",
+    "ex-reflgeh-3",
+    "ex-reflgeh-4",
+    "ex-reflgeh-5",
+    "ex-reflgeh-6",
+    "ex-reflgeh-7",
+    "ex-reflgeh-8",
+    "ex-reflgeh-9"
+   ]
   }
  ],
  "exercises": [
@@ -954,6 +2726,128 @@
    "explanationAfterAnswerEN": "Each person has its own reflexive pronoun (except er/sie/es/sie/Sie = sich)."
   },
   {
+   "id": "ex-reflex-5",
+   "lessonSlug": "reflexive-verben",
+   "type": "multipleChoice",
+   "promptDE": "Wir haben wenig Zeit. Beeil ___!",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sich",
+     "dich",
+     "dir",
+     "uns"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Imperativ mit 'du' ⇒ dich.",
+   "explanationAfterAnswerFA": "امر با «du» ⇐ dich.",
+   "explanationAfterAnswerEN": "Imperative with 'du' ⇒ dich."
+  },
+  {
+   "id": "ex-reflex-6",
+   "lessonSlug": "reflexive-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Reflexivpronomen.",
+   "promptFA": "ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Complete with the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr Weber freut ___ über den Besuch.",
+    "correctAnswer": "sich",
+    "alternatives": [
+     "ihn",
+     "sie"
+    ]
+   },
+   "explanationAfterAnswerDE": "3. Person ⇒ sich.",
+   "explanationAfterAnswerFA": "سوم‌شخص ⇐ sich.",
+   "explanationAfterAnswerEN": "Third person ⇒ sich."
+  },
+  {
+   "id": "ex-reflex-7",
+   "lessonSlug": "reflexive-verben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich beeile.",
+     "Ich beeile sich.",
+     "Ich beeile mich.",
+     "Ich beeile mir."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "'sich beeilen' braucht immer ein Reflexivpronomen: ich ⇒ mich.",
+   "explanationAfterAnswerFA": "«sich beeilen» همیشه ضمیر انعکاسی می‌خواهد: ich ⇐ mich.",
+   "explanationAfterAnswerEN": "'sich beeilen' always needs a reflexive pronoun: ich ⇒ mich."
+  },
+  {
+   "id": "ex-reflex-8",
+   "lessonSlug": "reflexive-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich langweile mich.",
+    "instructionDE": "Schreib den Satz mit 'wir'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با «wir» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with 'wir'. Write the whole sentence.",
+    "correctAnswer": "Wir langweilen uns."
+   },
+   "explanationAfterAnswerDE": "wir ⇒ uns.",
+   "explanationAfterAnswerFA": "wir ⇐ uns.",
+   "explanationAfterAnswerEN": "wir ⇒ uns."
+  },
+  {
+   "id": "ex-reflex-9",
+   "lessonSlug": "reflexive-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er ruht sich aus.",
+    "instructionDE": "Schreib den Satz mit 'du'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با «du» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with 'du'. Write the whole sentence.",
+    "correctAnswer": "Du ruhst dich aus."
+   },
+   "explanationAfterAnswerDE": "du ⇒ dich.",
+   "explanationAfterAnswerFA": "du ⇐ dich.",
+   "explanationAfterAnswerEN": "du ⇒ dich."
+  },
+  {
+   "id": "ex-reflex-10",
+   "lessonSlug": "reflexive-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "euch",
+     "Sport",
+     "ihr",
+     "für",
+     "Interessiert"
+    ],
+    "correctSentence": "Interessiert ihr euch für Sport?"
+   },
+   "explanationAfterAnswerDE": "Erst das Subjekt (ihr), dann das Reflexivpronomen (euch).",
+   "explanationAfterAnswerFA": "اول فاعل (ihr)، بعد ضمیر انعکاسی (euch).",
+   "explanationAfterAnswerEN": "First the subject (ihr), then the reflexive pronoun (euch)."
+  },
+  {
    "id": "ex-modal-1",
    "lessonSlug": "modalverben",
    "type": "multipleChoice",
@@ -1047,87 +2941,6 @@
    "explanationAfterAnswerDE": "Jedes Modalverb hat eine eigene Grundbedeutung.",
    "explanationAfterAnswerFA": "هر فعل وجهی معنای پایهٔ مخصوص خودش را دارد.",
    "explanationAfterAnswerEN": "Each modal verb has its own basic meaning."
-  },
-  {
-   "id": "ex-imp-1",
-   "lessonSlug": "imperativ",
-   "type": "multipleChoice",
-   "promptDE": "___ bitte das Licht aus!",
-   "promptFA": "کدام گزینه درست است؟",
-   "promptEN": "Choose the correct option.",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "Machst",
-     "Mach",
-     "Macht",
-     "Machen"
-    ],
-    "correctIndex": 1
-   },
-   "explanationAfterAnswerDE": "Imperativ für 'du': Verbstamm ohne Endung.",
-   "explanationAfterAnswerFA": "امر برای «du»: ریشهٔ فعل بدون پایانه.",
-   "explanationAfterAnswerEN": "Imperative for 'du': verb stem without ending."
-  },
-  {
-   "id": "ex-imp-2",
-   "lessonSlug": "imperativ",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die Imperativform.",
-   "promptFA": "شکل امری را کامل کن.",
-   "promptEN": "Complete with the imperative form.",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "___ (nehmen) doch noch etwas Kuchen!",
-    "correctAnswer": "Nimm",
-    "alternatives": [
-     "Nehme",
-     "Nehmt"
-    ]
-   },
-   "explanationAfterAnswerDE": "Bei 'nehmen' bleibt der e→i-Wechsel im Imperativ 'du' erhalten: Nimm!",
-   "explanationAfterAnswerFA": "در فعل «nehmen»، تغییر e→i در حالت امر «du» باقی می‌ماند: Nimm!",
-   "explanationAfterAnswerEN": "In 'nehmen', the e→i change is kept in the 'du' imperative: Nimm!"
-  },
-  {
-   "id": "ex-imp-3",
-   "lessonSlug": "imperativ",
-   "type": "transform",
-   "promptDE": "Wandle in die 'Sie'-Form des Imperativs um.",
-   "promptFA": "به شکل امری «Sie» تبدیل کن.",
-   "promptEN": "Transform into the 'Sie' imperative form.",
-   "payload": {
-    "type": "transform",
-    "sourceSentence": "Warten Sie kurz.",
-    "instructionDE": "Bereits korrekt — bestätige die Struktur.",
-    "instructionFA": "جمله را با ساختار 'Seien Sie so freundlich und ...' گسترش بده.",
-    "instructionEN": "Expand using 'Seien Sie so freundlich und ...'",
-    "correctAnswer": "Seien Sie so freundlich und warten Sie kurz."
-   },
-   "explanationAfterAnswerDE": "Die höfliche Bitte wird oft mit 'Seien Sie so freundlich und ...' eingeleitet.",
-   "explanationAfterAnswerFA": "درخواست مؤدبانه اغلب با «Seien Sie so freundlich und ...» شروع می‌شود.",
-   "explanationAfterAnswerEN": "A polite request is often introduced with 'Seien Sie so freundlich und ...'"
-  },
-  {
-   "id": "ex-imp-4",
-   "lessonSlug": "imperativ",
-   "type": "wordOrder",
-   "promptDE": "Bilde einen richtigen Imperativsatz.",
-   "promptFA": "جملهٔ امری را به‌درستی بچین.",
-   "promptEN": "Form a correct imperative sentence.",
-   "payload": {
-    "type": "wordOrder",
-    "shuffledWords": [
-     "eure",
-     "nicht",
-     "Hausaufgaben",
-     "Vergesst"
-    ],
-    "correctSentence": "Vergesst eure Hausaufgaben nicht!"
-   },
-   "explanationAfterAnswerDE": "Imperativ für 'ihr': Verbstamm + -t, ohne Personalpronomen.",
-   "explanationAfterAnswerFA": "امر برای «ihr»: ریشهٔ فعل + -t، بدون ضمیر شخصی.",
-   "explanationAfterAnswerEN": "Imperative for 'ihr': verb stem + -t, without a personal pronoun."
   },
   {
    "id": "ex-modal-5",
@@ -1250,45 +3063,6 @@
    "explanationAfterAnswerEN": "Präteritum without umlaut: musste (müsste = Konjunktiv II)."
   },
   {
-   "id": "ex-modalv-1",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "transform",
-   "promptDE": "Forme den Satz um.",
-   "promptFA": "جمله را تبدیل کن.",
-   "promptEN": "Transform the sentence.",
-   "payload": {
-    "type": "transform",
-    "sourceSentence": "Sie konnte das Buch nicht finden.",
-    "instructionDE": "Perfekt",
-    "instructionFA": "به Perfekt تبدیل کن.",
-    "instructionEN": "Change to Perfekt.",
-    "correctAnswer": "Sie hat das Buch nicht finden können."
-   },
-   "explanationAfterAnswerDE": "Perfekt mit zweitem Verb: hat … finden können (nicht gekonnt).",
-   "explanationAfterAnswerFA": "Perfekt با فعل دوم: hat … finden können (نه gekonnt).",
-   "explanationAfterAnswerEN": "Perfekt with a second verb: hat … finden können (not gekonnt)."
-  },
-  {
-   "id": "ex-modalv-2",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form (Konjunktiv II).",
-   "promptFA": "شکل درست را کامل کن (Konjunktiv II، حالت فرضی).",
-   "promptEN": "Complete with the correct form (Konjunktiv II).",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Wenn ich mehr Zeit hätte, ___ (mögen) ich ein neues Hobby ausprobieren.",
-    "correctAnswer": "möchte",
-    "alternatives": [
-     "mochte",
-     "mag"
-    ]
-   },
-   "explanationAfterAnswerDE": "Konjunktiv II von mögen: möchte.",
-   "explanationAfterAnswerFA": "Konjunktiv II از mögen: möchte.",
-   "explanationAfterAnswerEN": "Konjunktiv II of mögen: möchte."
-  },
-  {
    "id": "ex-modal-11",
    "lessonSlug": "modalverben",
    "type": "fillBlank",
@@ -1309,146 +3083,6 @@
    "explanationAfterAnswerEN": "Präteritum: wir sollten."
   },
   {
-   "id": "ex-modalv-3",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
-   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
-   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Er hat gesagt, er ___ (dürfen) morgen nicht mitkommen.",
-    "correctAnswer": "dürfe",
-    "alternatives": [
-     "dürfen",
-     "dürft"
-    ]
-   },
-   "explanationAfterAnswerDE": "Konjunktiv I: er dürfe (umgangssprachlich auch: er darf / dürfte).",
-   "explanationAfterAnswerFA": "Konjunktiv I: er dürfe (در گفتار: er darf یا dürfte هم می‌گویند).",
-   "explanationAfterAnswerEN": "Konjunktiv I: er dürfe (colloquially also: er darf / dürfte)."
-  },
-  {
-   "id": "ex-modalv-4",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
-   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
-   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Ich habe es nicht gekonnt, aber du ___ es ___ (können).",
-    "correctAnswer": "hast … gekonnt",
-    "alternatives": [
-     "hast … können",
-     "hast … gekannt"
-    ]
-   },
-   "explanationAfterAnswerDE": "Ohne zweites Verb: Partizip II gekonnt.",
-   "explanationAfterAnswerFA": "بدون فعل دوم: Partizip II یعنی gekonnt.",
-   "explanationAfterAnswerEN": "Without a second verb: participle gekonnt."
-  },
-  {
-   "id": "ex-modalv-5",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
-   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
-   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Er hat nicht gemusst, aber ich ___ ___ (müssen).",
-    "correctAnswer": "habe gemusst",
-    "alternatives": [
-     "habe müssen",
-     "bin gemusst"
-    ]
-   },
-   "explanationAfterAnswerDE": "Ohne zweites Verb: habe gemusst.",
-   "explanationAfterAnswerFA": "بدون فعل دوم: habe gemusst.",
-   "explanationAfterAnswerEN": "Without a second verb: habe gemusst."
-  },
-  {
-   "id": "ex-modalv-6",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
-   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
-   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Wir haben es gewollt, aber meine Eltern ___ es nicht ___ (wollen).",
-    "correctAnswer": "haben … gewollt",
-    "alternatives": [
-     "haben … wollen",
-     "hat … gewollt"
-    ]
-   },
-   "explanationAfterAnswerDE": "meine Eltern = sie (Plural): haben … gewollt.",
-   "explanationAfterAnswerFA": "meine Eltern = sie (جمع): haben … gewollt.",
-   "explanationAfterAnswerEN": "meine Eltern = they: haben … gewollt."
-  },
-  {
-   "id": "ex-modalv-7",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
-   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
-   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Du hast es gedurft, aber ich ___ es nicht ___ (dürfen).",
-    "correctAnswer": "habe … gedurft",
-    "alternatives": [
-     "habe … dürfen",
-     "bin … gedurft"
-    ]
-   },
-   "explanationAfterAnswerDE": "Partizip II von dürfen: gedurft.",
-   "explanationAfterAnswerFA": "Partizip II از dürfen: gedurft.",
-   "explanationAfterAnswerEN": "Participle of dürfen: gedurft."
-  },
-  {
-   "id": "ex-modalv-8",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze das Partizip II.",
-   "promptFA": "Partizip II را کامل کن.",
-   "promptEN": "Complete with the participle.",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Die Kinder haben den Film gemocht, aber wir haben ihn nicht ___ (mögen).",
-    "correctAnswer": "gemocht",
-    "alternatives": [
-     "mögen",
-     "gemögt"
-    ]
-   },
-   "explanationAfterAnswerDE": "Partizip II von mögen: gemocht.",
-   "explanationAfterAnswerFA": "Partizip II از mögen: gemocht.",
-   "explanationAfterAnswerEN": "Participle of mögen: gemocht."
-  },
-  {
-   "id": "ex-modalv-9",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن. (حدس قوی: «حتماً»)",
-   "promptEN": "Complete with the correct form. (strong guess: \"must be\")",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Das ___ (müssen) wahr sein, es gibt keine andere Erklärung.",
-    "correctAnswer": "muss",
-    "alternatives": [
-     "musst",
-     "müssen"
-    ]
-   },
-   "explanationAfterAnswerDE": "muss = ich bin mir fast sicher.",
-   "explanationAfterAnswerFA": "muss = تقریباً مطمئنم (حتماً).",
-   "explanationAfterAnswerEN": "muss = I'm almost sure."
-  },
-  {
    "id": "ex-modal-12",
    "lessonSlug": "modalverben",
    "type": "fillBlank",
@@ -1467,146 +3101,6 @@
    "explanationAfterAnswerDE": "nicht dürfen = verboten.",
    "explanationAfterAnswerFA": "nicht dürfen = ممنوع است.",
    "explanationAfterAnswerEN": "nicht dürfen = not allowed."
-  },
-  {
-   "id": "ex-modalv-10",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form (Konjunktiv II).",
-   "promptFA": "شکل درست را کامل کن (احتمال: «ممکن است»).",
-   "promptEN": "Complete with the correct form (possibility: \"could\").",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Er ___ (können) das geschafft haben, er ist sehr talentiert.",
-    "correctAnswer": "könnte",
-    "alternatives": [
-     "konnte",
-     "könnt"
-    ]
-   },
-   "explanationAfterAnswerDE": "könnte + Infinitiv Perfekt = Vermutung über die Vergangenheit.",
-   "explanationAfterAnswerFA": "könnte + مصدر Perfekt = حدس درباره‌ی گذشته.",
-   "explanationAfterAnswerEN": "könnte + perfect infinitive = guess about the past."
-  },
-  {
-   "id": "ex-modalv-11",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
-   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
-   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Sie bat, der Gast ___ (mögen) morgen pünktlich kommen.",
-    "correctAnswer": "möge",
-    "alternatives": [
-     "mag",
-     "mochte"
-    ]
-   },
-   "explanationAfterAnswerDE": "Höfliche Bitte in der indirekten Rede: möge (sehr förmlich).",
-   "explanationAfterAnswerFA": "خواهش مؤدبانه در نقل قول: möge (خیلی رسمی).",
-   "explanationAfterAnswerEN": "Polite request in reported speech: möge (very formal)."
-  },
-  {
-   "id": "ex-modalv-12",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن. (شایعه: «می‌گویند»)",
-   "promptEN": "Complete with the correct form. (rumour: \"is said to\")",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Man sagt, er ___ (sollen) gestern hier gewesen sein.",
-    "correctAnswer": "soll",
-    "alternatives": [
-     "sollst",
-     "sollen"
-    ]
-   },
-   "explanationAfterAnswerDE": "soll + Infinitiv Perfekt = man sagt, dass er … war.",
-   "explanationAfterAnswerFA": "soll + مصدر Perfekt = می‌گویند که … بوده.",
-   "explanationAfterAnswerEN": "soll + perfect infinitive = people say he was …"
-  },
-  {
-   "id": "ex-modalv-13",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
-   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
-   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Sie sagt, sie ___ (müssen) morgen arbeiten.",
-    "correctAnswer": "müsse",
-    "alternatives": [
-     "müssen",
-     "musst"
-    ]
-   },
-   "explanationAfterAnswerDE": "Konjunktiv I: sie müsse.",
-   "explanationAfterAnswerFA": "Konjunktiv I: sie müsse.",
-   "explanationAfterAnswerEN": "Konjunktiv I: sie müsse."
-  },
-  {
-   "id": "ex-modalv-14",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
-   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
-   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Er behauptet, er ___ (können) die Aufgabe lösen.",
-    "correctAnswer": "könne",
-    "alternatives": [
-     "kannst",
-     "können"
-    ]
-   },
-   "explanationAfterAnswerDE": "Konjunktiv I: er könne.",
-   "explanationAfterAnswerFA": "Konjunktiv I: er könne.",
-   "explanationAfterAnswerEN": "Konjunktiv I: er könne."
-  },
-  {
-   "id": "ex-modalv-15",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
-   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
-   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Sie erklärt, sie ___ (dürfen) das nicht tun.",
-    "correctAnswer": "dürfe",
-    "alternatives": [
-     "dürft",
-     "dürfen"
-    ]
-   },
-   "explanationAfterAnswerDE": "Konjunktiv I: sie dürfe.",
-   "explanationAfterAnswerFA": "Konjunktiv I: sie dürfe.",
-   "explanationAfterAnswerEN": "Konjunktiv I: sie dürfe."
-  },
-  {
-   "id": "ex-modalv-16",
-   "lessonSlug": "modalverben-vertiefung",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
-   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
-   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Man sagt, er ___ (sollen) ein großartiger Musiker sein.",
-    "correctAnswer": "solle",
-    "alternatives": [
-     "sollst",
-     "sollen"
-    ]
-   },
-   "explanationAfterAnswerDE": "Konjunktiv I: er solle (umgangssprachlich auch: er soll).",
-   "explanationAfterAnswerFA": "Konjunktiv I: er solle (در گفتار: er soll هم می‌گویند).",
-   "explanationAfterAnswerEN": "Konjunktiv I: er solle (colloquially also: er soll)."
   },
   {
    "id": "ex-modal-13",
@@ -1782,6 +3276,2078 @@
    "explanationAfterAnswerDE": "„tun“ fällt weg: Das dürft ihr nicht (tun).",
    "explanationAfterAnswerFA": "«tun» حذف شده: Das dürft ihr nicht (tun).",
    "explanationAfterAnswerEN": "\"tun\" is dropped: Das dürft ihr nicht (tun)."
+  },
+  {
+   "id": "ex-modalv-1",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تبدیل کن.",
+   "promptEN": "Transform the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie konnte das Buch nicht finden.",
+    "instructionDE": "Perfekt",
+    "instructionFA": "به Perfekt تبدیل کن.",
+    "instructionEN": "Change to Perfekt.",
+    "correctAnswer": "Sie hat das Buch nicht finden können."
+   },
+   "explanationAfterAnswerDE": "Perfekt mit zweitem Verb: hat … finden können (nicht gekonnt).",
+   "explanationAfterAnswerFA": "Perfekt با فعل دوم: hat … finden können (نه gekonnt).",
+   "explanationAfterAnswerEN": "Perfekt with a second verb: hat … finden können (not gekonnt)."
+  },
+  {
+   "id": "ex-modalv-2",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (Konjunktiv II).",
+   "promptFA": "شکل درست را کامل کن (Konjunktiv II، حالت فرضی).",
+   "promptEN": "Complete with the correct form (Konjunktiv II).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn ich mehr Zeit hätte, ___ (mögen) ich ein neues Hobby ausprobieren.",
+    "correctAnswer": "möchte",
+    "alternatives": [
+     "mochte",
+     "mag"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv II von mögen: möchte.",
+   "explanationAfterAnswerFA": "Konjunktiv II از mögen: möchte.",
+   "explanationAfterAnswerEN": "Konjunktiv II of mögen: möchte."
+  },
+  {
+   "id": "ex-modalv-3",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat gesagt, er ___ (dürfen) morgen nicht mitkommen.",
+    "correctAnswer": "dürfe",
+    "alternatives": [
+     "dürfen",
+     "dürft"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv I: er dürfe (umgangssprachlich auch: er darf / dürfte).",
+   "explanationAfterAnswerFA": "Konjunktiv I: er dürfe (در گفتار: er darf یا dürfte هم می‌گویند).",
+   "explanationAfterAnswerEN": "Konjunktiv I: er dürfe (colloquially also: er darf / dürfte)."
+  },
+  {
+   "id": "ex-modalv-4",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
+   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
+   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe es nicht gekonnt, aber du ___ es ___ (können).",
+    "correctAnswer": "hast … gekonnt",
+    "alternatives": [
+     "hast … können",
+     "hast … gekannt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: Partizip II gekonnt.",
+   "explanationAfterAnswerFA": "بدون فعل دوم: Partizip II یعنی gekonnt.",
+   "explanationAfterAnswerEN": "Without a second verb: participle gekonnt."
+  },
+  {
+   "id": "ex-modalv-5",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
+   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
+   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat nicht gemusst, aber ich ___ ___ (müssen).",
+    "correctAnswer": "habe gemusst",
+    "alternatives": [
+     "habe müssen",
+     "bin gemusst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: habe gemusst.",
+   "explanationAfterAnswerFA": "بدون فعل دوم: habe gemusst.",
+   "explanationAfterAnswerEN": "Without a second verb: habe gemusst."
+  },
+  {
+   "id": "ex-modalv-6",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
+   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
+   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben es gewollt, aber meine Eltern ___ es nicht ___ (wollen).",
+    "correctAnswer": "haben … gewollt",
+    "alternatives": [
+     "haben … wollen",
+     "hat … gewollt"
+    ]
+   },
+   "explanationAfterAnswerDE": "meine Eltern = sie (Plural): haben … gewollt.",
+   "explanationAfterAnswerFA": "meine Eltern = sie (جمع): haben … gewollt.",
+   "explanationAfterAnswerEN": "meine Eltern = they: haben … gewollt."
+  },
+  {
+   "id": "ex-modalv-7",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Perfekt (ohne zweites Verb).",
+   "promptFA": "Perfekt را کامل کن (بدون فعل دوم ⇐ Partizip).",
+   "promptEN": "Complete the Perfekt (no second verb ⇒ participle).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du hast es gedurft, aber ich ___ es nicht ___ (dürfen).",
+    "correctAnswer": "habe … gedurft",
+    "alternatives": [
+     "habe … dürfen",
+     "bin … gedurft"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip II von dürfen: gedurft.",
+   "explanationAfterAnswerFA": "Partizip II از dürfen: gedurft.",
+   "explanationAfterAnswerEN": "Participle of dürfen: gedurft."
+  },
+  {
+   "id": "ex-modalv-8",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "Partizip II را کامل کن.",
+   "promptEN": "Complete with the participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder haben den Film gemocht, aber wir haben ihn nicht ___ (mögen).",
+    "correctAnswer": "gemocht",
+    "alternatives": [
+     "mögen",
+     "gemögt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip II von mögen: gemocht.",
+   "explanationAfterAnswerFA": "Partizip II از mögen: gemocht.",
+   "explanationAfterAnswerEN": "Participle of mögen: gemocht."
+  },
+  {
+   "id": "ex-modalv-9",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (حدس قوی: «حتماً»)",
+   "promptEN": "Complete with the correct form. (strong guess: \"must be\")",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ___ (müssen) wahr sein, es gibt keine andere Erklärung.",
+    "correctAnswer": "muss",
+    "alternatives": [
+     "musst",
+     "müssen"
+    ]
+   },
+   "explanationAfterAnswerDE": "muss = ich bin mir fast sicher.",
+   "explanationAfterAnswerFA": "muss = تقریباً مطمئنم (حتماً).",
+   "explanationAfterAnswerEN": "muss = I'm almost sure."
+  },
+  {
+   "id": "ex-modalv-10",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (Konjunktiv II).",
+   "promptFA": "شکل درست را کامل کن (احتمال: «ممکن است»).",
+   "promptEN": "Complete with the correct form (possibility: \"could\").",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ (können) das geschafft haben, er ist sehr talentiert.",
+    "correctAnswer": "könnte",
+    "alternatives": [
+     "konnte",
+     "könnt"
+    ]
+   },
+   "explanationAfterAnswerDE": "könnte + Infinitiv Perfekt = Vermutung über die Vergangenheit.",
+   "explanationAfterAnswerFA": "könnte + مصدر Perfekt = حدس درباره‌ی گذشته.",
+   "explanationAfterAnswerEN": "könnte + perfect infinitive = guess about the past."
+  },
+  {
+   "id": "ex-modalv-11",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie bat, der Gast ___ (mögen) morgen pünktlich kommen.",
+    "correctAnswer": "möge",
+    "alternatives": [
+     "mag",
+     "mochte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Höfliche Bitte in der indirekten Rede: möge (sehr förmlich).",
+   "explanationAfterAnswerFA": "خواهش مؤدبانه در نقل قول: möge (خیلی رسمی).",
+   "explanationAfterAnswerEN": "Polite request in reported speech: möge (very formal)."
+  },
+  {
+   "id": "ex-modalv-12",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (شایعه: «می‌گویند»)",
+   "promptEN": "Complete with the correct form. (rumour: \"is said to\")",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Man sagt, er ___ (sollen) gestern hier gewesen sein.",
+    "correctAnswer": "soll",
+    "alternatives": [
+     "sollst",
+     "sollen"
+    ]
+   },
+   "explanationAfterAnswerDE": "soll + Infinitiv Perfekt = man sagt, dass er … war.",
+   "explanationAfterAnswerFA": "soll + مصدر Perfekt = می‌گویند که … بوده.",
+   "explanationAfterAnswerEN": "soll + perfect infinitive = people say he was …"
+  },
+  {
+   "id": "ex-modalv-13",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie sagt, sie ___ (müssen) morgen arbeiten.",
+    "correctAnswer": "müsse",
+    "alternatives": [
+     "müssen",
+     "musst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv I: sie müsse.",
+   "explanationAfterAnswerFA": "Konjunktiv I: sie müsse.",
+   "explanationAfterAnswerEN": "Konjunktiv I: sie müsse."
+  },
+  {
+   "id": "ex-modalv-14",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er behauptet, er ___ (können) die Aufgabe lösen.",
+    "correctAnswer": "könne",
+    "alternatives": [
+     "kannst",
+     "können"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv I: er könne.",
+   "explanationAfterAnswerFA": "Konjunktiv I: er könne.",
+   "explanationAfterAnswerEN": "Konjunktiv I: er könne."
+  },
+  {
+   "id": "ex-modalv-15",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie erklärt, sie ___ (dürfen) das nicht tun.",
+    "correctAnswer": "dürfe",
+    "alternatives": [
+     "dürft",
+     "dürfen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv I: sie dürfe.",
+   "explanationAfterAnswerFA": "Konjunktiv I: sie dürfe.",
+   "explanationAfterAnswerEN": "Konjunktiv I: sie dürfe."
+  },
+  {
+   "id": "ex-modalv-16",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (indirekte Rede).",
+   "promptFA": "شکل درست را در نقل قول غیرمستقیم کامل کن (Konjunktiv I).",
+   "promptEN": "Complete with the correct form (indirect speech, Konjunktiv I).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Man sagt, er ___ (sollen) ein großartiger Musiker sein.",
+    "correctAnswer": "solle",
+    "alternatives": [
+     "sollst",
+     "sollen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv I: er solle (umgangssprachlich auch: er soll).",
+   "explanationAfterAnswerFA": "Konjunktiv I: er solle (در گفتار: er soll هم می‌گویند).",
+   "explanationAfterAnswerEN": "Konjunktiv I: er solle (colloquially also: er soll)."
+  },
+  {
+   "id": "ex-imp-1",
+   "lessonSlug": "imperativ",
+   "type": "multipleChoice",
+   "promptDE": "___ bitte das Licht aus!",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Machst",
+     "Mach",
+     "Macht",
+     "Machen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Imperativ für 'du': Verbstamm ohne Endung.",
+   "explanationAfterAnswerFA": "امر برای «du»: ریشهٔ فعل بدون پایانه.",
+   "explanationAfterAnswerEN": "Imperative for 'du': verb stem without ending."
+  },
+  {
+   "id": "ex-imp-2",
+   "lessonSlug": "imperativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Imperativform.",
+   "promptFA": "شکل امری را کامل کن.",
+   "promptEN": "Complete with the imperative form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ (nehmen) doch noch etwas Kuchen!",
+    "correctAnswer": "Nimm",
+    "alternatives": [
+     "Nehme",
+     "Nehmt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bei 'nehmen' bleibt der e→i-Wechsel im Imperativ 'du' erhalten: Nimm!",
+   "explanationAfterAnswerFA": "در فعل «nehmen»، تغییر e→i در حالت امر «du» باقی می‌ماند: Nimm!",
+   "explanationAfterAnswerEN": "In 'nehmen', the e→i change is kept in the 'du' imperative: Nimm!"
+  },
+  {
+   "id": "ex-imp-3",
+   "lessonSlug": "imperativ",
+   "type": "transform",
+   "promptDE": "Wandle in die 'Sie'-Form des Imperativs um.",
+   "promptFA": "به شکل امری «Sie» تبدیل کن.",
+   "promptEN": "Transform into the 'Sie' imperative form.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Warten Sie kurz.",
+    "instructionDE": "Bereits korrekt — bestätige die Struktur.",
+    "instructionFA": "جمله را با ساختار 'Seien Sie so freundlich und ...' گسترش بده.",
+    "instructionEN": "Expand using 'Seien Sie so freundlich und ...'",
+    "correctAnswer": "Seien Sie so freundlich und warten Sie kurz."
+   },
+   "explanationAfterAnswerDE": "Die höfliche Bitte wird oft mit 'Seien Sie so freundlich und ...' eingeleitet.",
+   "explanationAfterAnswerFA": "درخواست مؤدبانه اغلب با «Seien Sie so freundlich und ...» شروع می‌شود.",
+   "explanationAfterAnswerEN": "A polite request is often introduced with 'Seien Sie so freundlich und ...'"
+  },
+  {
+   "id": "ex-imp-4",
+   "lessonSlug": "imperativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Imperativsatz.",
+   "promptFA": "جملهٔ امری را به‌درستی بچین.",
+   "promptEN": "Form a correct imperative sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "eure",
+     "nicht",
+     "Hausaufgaben",
+     "Vergesst"
+    ],
+    "correctSentence": "Vergesst eure Hausaufgaben nicht!"
+   },
+   "explanationAfterAnswerDE": "Imperativ für 'ihr': Verbstamm + -t, ohne Personalpronomen.",
+   "explanationAfterAnswerFA": "امر برای «ihr»: ریشهٔ فعل + -t، بدون ضمیر شخصی.",
+   "explanationAfterAnswerEN": "Imperative for 'ihr': verb stem + -t, without a personal pronoun."
+  },
+  {
+   "id": "ex-reflohne-1",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "multipleChoice",
+   "promptDE": "Das Auto ist schmutzig. Ich wasche ___ morgen.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mich",
+     "es",
+     "mir",
+     "sich"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Nicht ich, sondern das Auto wird gewaschen ⇒ es.",
+   "explanationAfterAnswerFA": "ماشین شسته می‌شود، نه من ⇐ es.",
+   "explanationAfterAnswerEN": "The car gets washed, not me ⇒ es."
+  },
+  {
+   "id": "ex-reflohne-2",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "multipleChoice",
+   "promptDE": "Das Baby ist noch klein. Die Mutter zieht ___ an.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sich",
+     "ihm",
+     "es",
+     "er"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Mutter zieht das Baby an ⇒ es.",
+   "explanationAfterAnswerFA": "مادر به بچه لباس می‌پوشاند ⇐ es.",
+   "explanationAfterAnswerEN": "The mother dresses the baby ⇒ es."
+  },
+  {
+   "id": "ex-reflohne-3",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "matching",
+   "promptDE": "Immer mit 'sich' oder nicht? Ordne zu.",
+   "promptFA": "همیشه با sich یا نه؟ وصل کن.",
+   "promptEN": "Always with 'sich' or not? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "beeilen",
+      "right": "immer mit 'sich'"
+     },
+     {
+      "left": "waschen",
+      "right": "mit oder ohne 'sich'"
+     },
+     {
+      "left": "erkälten",
+      "right": "immer mit 'sich'"
+     },
+     {
+      "left": "verstecken",
+      "right": "mit oder ohne 'sich'"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Man kann das Auto waschen und ein Geschenk verstecken, aber niemanden 'beeilen'.",
+   "explanationAfterAnswerFA": "می‌شود ماشین را شست و هدیه را قایم کرد، ولی نمی‌شود کسی را «beeilen» کرد.",
+   "explanationAfterAnswerEN": "You can wash the car and hide a present, but you cannot 'beeilen' anybody."
+  },
+  {
+   "id": "ex-reflohne-4",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Reflexivpronomen.",
+   "promptFA": "ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Complete with the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du niest ja! Hast du ___ erkältet?",
+    "correctAnswer": "dich",
+    "alternatives": [
+     "dir",
+     "es"
+    ]
+   },
+   "explanationAfterAnswerDE": "du ⇒ dich.",
+   "explanationAfterAnswerFA": "du ⇐ dich.",
+   "explanationAfterAnswerEN": "du ⇒ dich."
+  },
+  {
+   "id": "ex-reflohne-5",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Lass Anna in Ruhe! Warum ärgerst du ___ immer?",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "sich",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "jemanden ärgern: Anna ⇒ sie.",
+   "explanationAfterAnswerFA": "jemanden ärgern: Anna ⇐ sie.",
+   "explanationAfterAnswerEN": "jemanden ärgern: Anna ⇒ sie."
+  },
+  {
+   "id": "ex-reflohne-6",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist FALSCH?",
+   "promptFA": "کدام جمله غلط است؟",
+   "promptEN": "Which sentence is WRONG?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich wasche meinen Bruder.",
+     "Ich ärgere meinen Bruder.",
+     "Ich ziehe meinen Bruder an.",
+     "Ich beeile meinen Bruder."
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "'sich beeilen' geht nur mit Reflexivpronomen.",
+   "explanationAfterAnswerFA": "«sich beeilen» فقط با ضمیر انعکاسی می‌آید.",
+   "explanationAfterAnswerEN": "'sich beeilen' only works with a reflexive pronoun."
+  },
+  {
+   "id": "ex-reflohne-7",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie versteckt das Geschenk.",
+    "instructionDE": "Ersetze 'das Geschenk' durch das Reflexivpronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای «das Geschenk» ضمیر انعکاسی بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace 'das Geschenk' with the reflexive pronoun. Write the whole sentence.",
+    "correctAnswer": "Sie versteckt sich."
+   },
+   "explanationAfterAnswerDE": "Jetzt versteckt sie nicht das Geschenk, sondern sich selbst.",
+   "explanationAfterAnswerFA": "حالا هدیه را نه، بلکه خودش را قایم می‌کند.",
+   "explanationAfterAnswerEN": "Now she hides herself, not the present."
+  },
+  {
+   "id": "ex-reflohne-8",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "uns",
+     "verlaufen",
+     "Wir",
+     "Wald",
+     "im",
+     "haben"
+    ],
+    "correctSentence": "Wir haben uns im Wald verlaufen."
+   },
+   "explanationAfterAnswerDE": "Das Reflexivpronomen steht direkt nach 'haben'.",
+   "explanationAfterAnswerFA": "ضمیر انعکاسی درست بعد از «haben» می‌آید.",
+   "explanationAfterAnswerEN": "The reflexive pronoun comes right after 'haben'."
+  },
+  {
+   "id": "ex-refldat-1",
+   "lessonSlug": "reflexivpronomen-dativ",
+   "type": "multipleChoice",
+   "promptDE": "Ich putze ___ die Zähne.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mich",
+     "mir",
+     "sich",
+     "dich"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "'die Zähne' ist Akkusativ ⇒ mir.",
+   "explanationAfterAnswerFA": "«die Zähne» حالت Akkusativ است ⇐ mir.",
+   "explanationAfterAnswerEN": "'die Zähne' is accusative ⇒ mir."
+  },
+  {
+   "id": "ex-refldat-2",
+   "lessonSlug": "reflexivpronomen-dativ",
+   "type": "multipleChoice",
+   "promptDE": "Es ist kalt. Zieh ___ warm an!",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "dir",
+     "sich",
+     "dich",
+     "mich"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Kein anderes Objekt ⇒ dich.",
+   "explanationAfterAnswerFA": "مفعول دیگری نیست ⇐ dich.",
+   "explanationAfterAnswerEN": "No other object ⇒ dich."
+  },
+  {
+   "id": "ex-refldat-3",
+   "lessonSlug": "reflexivpronomen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Reflexivpronomen.",
+   "promptFA": "ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Complete with the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ist kalt. Zieh ___ eine Jacke an!",
+    "correctAnswer": "dir",
+    "alternatives": [
+     "dich",
+     "sich"
+    ]
+   },
+   "explanationAfterAnswerDE": "'eine Jacke' ist Akkusativ ⇒ dir.",
+   "explanationAfterAnswerFA": "«eine Jacke» حالت Akkusativ است ⇐ dir.",
+   "explanationAfterAnswerEN": "'eine Jacke' is accusative ⇒ dir."
+  },
+  {
+   "id": "ex-refldat-4",
+   "lessonSlug": "reflexivpronomen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Reflexivpronomen.",
+   "promptFA": "ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Complete with the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich freue ___ auf den Urlaub.",
+    "correctAnswer": "mich",
+    "alternatives": [
+     "mir",
+     "sich"
+    ]
+   },
+   "explanationAfterAnswerDE": "'auf den Urlaub' ist kein Akkusativobjekt ⇒ mich.",
+   "explanationAfterAnswerFA": "«auf den Urlaub» مفعول مستقیم نیست ⇐ mich.",
+   "explanationAfterAnswerEN": "'auf den Urlaub' is not a direct object ⇒ mich."
+  },
+  {
+   "id": "ex-refldat-5",
+   "lessonSlug": "reflexivpronomen-dativ",
+   "type": "matching",
+   "promptDE": "Welches Pronomen fehlt? Ordne zu.",
+   "promptFA": "کدام ضمیر کم است؟ وصل کن.",
+   "promptEN": "Which pronoun is missing? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich wasche ___ die Haare.",
+      "right": "mir"
+     },
+     {
+      "left": "Ich wasche ___.",
+      "right": "mich"
+     },
+     {
+      "left": "Du kämmst ___ die Haare.",
+      "right": "dir"
+     },
+     {
+      "left": "Du kämmst ___.",
+      "right": "dich"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit 'die Haare' ⇒ Dativ, ohne ⇒ Akkusativ.",
+   "explanationAfterAnswerFA": "با «die Haare» ⇐ Dativ، بدون آن ⇐ Akkusativ.",
+   "explanationAfterAnswerEN": "With 'die Haare' ⇒ dative, without ⇒ accusative."
+  },
+  {
+   "id": "ex-refldat-6",
+   "lessonSlug": "reflexivpronomen-dativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "deine",
+     "mir",
+     "merken",
+     "Ich",
+     "Nummer",
+     "kann",
+     "nicht"
+    ],
+    "correctSentence": "Ich kann mir deine Nummer nicht merken."
+   },
+   "explanationAfterAnswerDE": "sich etwas merken: mir + Akkusativ.",
+   "explanationAfterAnswerFA": "sich etwas merken: mir + Akkusativ.",
+   "explanationAfterAnswerEN": "sich etwas merken: mir + accusative."
+  },
+  {
+   "id": "ex-refldat-7",
+   "lessonSlug": "reflexivpronomen-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich wasche mich.",
+    "instructionDE": "Ergänze 'die Füße'. Schreib den ganzen Satz.",
+    "instructionFA": "«die Füße» را به جمله اضافه کن. کل جمله را بنویس.",
+    "instructionEN": "Add 'die Füße'. Write the whole sentence.",
+    "correctAnswer": "Ich wasche mir die Füße."
+   },
+   "explanationAfterAnswerDE": "Jetzt gibt es ein Akkusativobjekt ⇒ mir.",
+   "explanationAfterAnswerFA": "حالا مفعول Akkusativ هست ⇐ mir.",
+   "explanationAfterAnswerEN": "Now there is an accusative object ⇒ mir."
+  },
+  {
+   "id": "ex-refldat-8",
+   "lessonSlug": "reflexivpronomen-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er sieht sich das Foto an.",
+    "instructionDE": "Schreib den Satz mit 'ich'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با «ich» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with 'ich'. Write the whole sentence.",
+    "correctAnswer": "Ich sehe mir das Foto an."
+   },
+   "explanationAfterAnswerDE": "sich etwas ansehen ⇒ mir.",
+   "explanationAfterAnswerFA": "sich etwas ansehen ⇐ mir.",
+   "explanationAfterAnswerEN": "sich etwas ansehen ⇒ mir."
+  },
+  {
+   "id": "ex-refldat-9",
+   "lessonSlug": "reflexivpronomen-dativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist FALSCH?",
+   "promptFA": "کدام جمله غلط است؟",
+   "promptEN": "Which sentence is WRONG?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich merke mir das.",
+     "Ich wasche mich die Hände.",
+     "Ich ziehe mich an.",
+     "Ich kaufe mir ein Eis."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Mit 'die Hände' ⇒ mir: Ich wasche mir die Hände.",
+   "explanationAfterAnswerFA": "با «die Hände» ⇐ mir: Ich wasche mir die Hände.",
+   "explanationAfterAnswerEN": "With 'die Hände' ⇒ mir: Ich wasche mir die Hände."
+  },
+  {
+   "id": "ex-reflsatz-1",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "multipleChoice",
+   "promptDE": "Ich ___ mich auf das Sofa gesetzt.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "bin",
+     "habe",
+     "hat",
+     "werde"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Reflexive Verben: Perfekt mit 'haben'.",
+   "explanationAfterAnswerFA": "فعل انعکاسی: Perfekt با «haben».",
+   "explanationAfterAnswerEN": "Reflexive verbs: perfect with 'haben'."
+  },
+  {
+   "id": "ex-reflsatz-2",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "beeilen",
+     "uns",
+     "müssen",
+     "Wir"
+    ],
+    "correctSentence": "Wir müssen uns beeilen."
+   },
+   "explanationAfterAnswerDE": "Der Infinitiv steht am Ende.",
+   "explanationAfterAnswerFA": "مصدر آخر جمله می‌آید.",
+   "explanationAfterAnswerEN": "The infinitive goes to the end."
+  },
+  {
+   "id": "ex-reflsatz-3",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "erholt",
+     "du",
+     "gut",
+     "dich",
+     "Hast"
+    ],
+    "correctSentence": "Hast du dich gut erholt?"
+   },
+   "explanationAfterAnswerDE": "Verb – Subjekt – Reflexivpronomen.",
+   "explanationAfterAnswerFA": "فعل – فاعل – ضمیر انعکاسی.",
+   "explanationAfterAnswerEN": "Verb – subject – reflexive pronoun."
+  },
+  {
+   "id": "ex-reflsatz-4",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich ruhe mich aus.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe mich ausgeruht."
+   },
+   "explanationAfterAnswerDE": "Trennbar: aus-ge-ruht; mit 'haben'.",
+   "explanationAfterAnswerFA": "جداشدنی: aus-ge-ruht؛ با «haben».",
+   "explanationAfterAnswerEN": "Separable: aus-ge-ruht; with 'haben'."
+  },
+  {
+   "id": "ex-reflsatz-5",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er meldet sich an.",
+    "instructionDE": "Benutze 'müssen' (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "با «müssen» (زمان حال) بنویس. کل جمله را بنویس.",
+    "instructionEN": "Use 'müssen' (present). Write the whole sentence.",
+    "correctAnswer": "Er muss sich anmelden."
+   },
+   "explanationAfterAnswerDE": "Der Infinitiv steht zusammen am Ende.",
+   "explanationAfterAnswerFA": "مصدر یک‌تکه آخر جمله می‌آید.",
+   "explanationAfterAnswerEN": "The infinitive goes to the end as one word."
+  },
+  {
+   "id": "ex-reflsatz-6",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich fühle mich heute gut.",
+    "instructionDE": "Beginne mit 'Heute …'. Schreib den ganzen Satz.",
+    "instructionFA": "شروع کن با «Heute …». کل جمله را بنویس.",
+    "instructionEN": "Begin with 'Heute …'. Write the whole sentence.",
+    "correctAnswer": "Heute fühle ich mich gut."
+   },
+   "explanationAfterAnswerDE": "Erst 'ich', dann 'mich'.",
+   "explanationAfterAnswerFA": "اول «ich»، بعد «mich».",
+   "explanationAfterAnswerEN": "First 'ich', then 'mich'."
+  },
+  {
+   "id": "ex-reflsatz-7",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Gestern ich habe mich verletzt.",
+     "Gestern habe mich ich verletzt.",
+     "Gestern bin ich mich verletzt.",
+     "Gestern habe ich mich verletzt."
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, dann ich + mich.",
+   "explanationAfterAnswerFA": "فعل در جای دوم، بعد ich + mich.",
+   "explanationAfterAnswerEN": "Verb in position 2, then ich + mich."
+  },
+  {
+   "id": "ex-reflsatz-8",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Reflexivpronomen.",
+   "promptFA": "ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Complete with the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kinder, setzt ___ bitte!",
+    "correctAnswer": "euch",
+    "alternatives": [
+     "sich",
+     "dich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Imperativ mit 'ihr' ⇒ euch.",
+   "explanationAfterAnswerFA": "امر با «ihr» ⇐ euch.",
+   "explanationAfterAnswerEN": "Imperative with 'ihr' ⇒ euch."
+  },
+  {
+   "id": "ex-reflsatz-9",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "matching",
+   "promptDE": "Zu wem sagt man das? Ordne zu.",
+   "promptFA": "این را به چه کسی می‌گوییم؟ وصل کن.",
+   "promptEN": "Who do you say this to? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Beeil dich!",
+      "right": "zu einem Freund"
+     },
+     {
+      "left": "Beeilt euch!",
+      "right": "zu zwei Freunden"
+     },
+     {
+      "left": "Beeilen Sie sich!",
+      "right": "zu einer fremden Person"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "du ⇒ dich · ihr ⇒ euch · Sie ⇒ sich.",
+   "explanationAfterAnswerFA": "du ⇐ dich · ihr ⇐ euch · Sie ⇐ sich.",
+   "explanationAfterAnswerEN": "du ⇒ dich · ihr ⇒ euch · Sie ⇒ sich."
+  },
+  {
+   "id": "ex-reflpraep-1",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "multipleChoice",
+   "promptDE": "Morgen fahren wir ans Meer. Ich freue mich schon ___!",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "darüber",
+     "daran",
+     "darauf",
+     "dafür"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Es kommt noch ⇒ auf ⇒ darauf.",
+   "explanationAfterAnswerFA": "هنوز نیامده ⇐ auf ⇐ darauf.",
+   "explanationAfterAnswerEN": "It is still to come ⇒ auf ⇒ darauf."
+  },
+  {
+   "id": "ex-reflpraep-2",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "multipleChoice",
+   "promptDE": "Danke für die Blumen! Ich habe mich sehr ___ gefreut.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "darauf",
+     "darüber",
+     "damit",
+     "davon"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Die Blumen sind schon da ⇒ über ⇒ darüber.",
+   "explanationAfterAnswerFA": "گل‌ها رسیده‌اند ⇐ über ⇐ darüber.",
+   "explanationAfterAnswerEN": "The flowers are already here ⇒ über ⇒ darüber."
+  },
+  {
+   "id": "ex-reflpraep-3",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "matching",
+   "promptDE": "Welche Präposition passt? Ordne zu.",
+   "promptFA": "کدام حرف اضافه؟ وصل کن.",
+   "promptEN": "Which preposition? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sich erinnern",
+      "right": "an"
+     },
+     {
+      "left": "sich kümmern",
+      "right": "um"
+     },
+     {
+      "left": "sich interessieren",
+      "right": "für"
+     },
+     {
+      "left": "sich verabschieden",
+      "right": "von"
+     },
+     {
+      "left": "sich verabreden",
+      "right": "mit"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Paare lernt man auswendig.",
+   "explanationAfterAnswerFA": "این جفت‌ها را باید حفظ کرد.",
+   "explanationAfterAnswerEN": "These pairs have to be memorized."
+  },
+  {
+   "id": "ex-reflpraep-4",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat sich ___ dem Preis erkundigt.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "für",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich erkundigen nach + Dativ.",
+   "explanationAfterAnswerFA": "sich erkundigen nach + Dativ.",
+   "explanationAfterAnswerEN": "sich erkundigen nach + dative."
+  },
+  {
+   "id": "ex-reflpraep-5",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich gewöhne mich langsam an ___ Lärm.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich gewöhnen an + Akkusativ.",
+   "explanationAfterAnswerFA": "sich gewöhnen an + Akkusativ.",
+   "explanationAfterAnswerEN": "sich gewöhnen an + accusative."
+  },
+  {
+   "id": "ex-reflpraep-6",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat sich von ___ Freund getrennt.",
+    "correctAnswer": "ihrem",
+    "alternatives": [
+     "ihren",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "von + Dativ.",
+   "explanationAfterAnswerFA": "von + Dativ.",
+   "explanationAfterAnswerEN": "von + dative."
+  },
+  {
+   "id": "ex-reflpraep-7",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "transform",
+   "promptDE": "Bilde eine Frage.",
+   "promptFA": "سؤال بساز.",
+   "promptEN": "Form a question.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich interessiere mich für Musik.",
+    "instructionDE": "Stell die Frage nach 'für Musik' mit 'du'. Schreib den ganzen Satz.",
+    "instructionFA": "با «du» بپرس: سؤالی که جوابش «für Musik» است. کل جمله را بنویس.",
+    "instructionEN": "Ask for 'für Musik', using 'du'. Write the whole sentence.",
+    "correctAnswer": "Wofür interessierst du dich?"
+   },
+   "explanationAfterAnswerDE": "Sache ⇒ wo + für.",
+   "explanationAfterAnswerFA": "چیز ⇐ wo + für.",
+   "explanationAfterAnswerEN": "Thing ⇒ wo + für."
+  },
+  {
+   "id": "ex-reflpraep-8",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "transform",
+   "promptDE": "Ersetze durch ein Pronomen.",
+   "promptFA": "با ضمیر جایگزین کن.",
+   "promptEN": "Replace with a pronoun.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich verabschiede mich von meiner Chefin.",
+    "instructionDE": "Ersetze 'meiner Chefin' durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای «meiner Chefin» ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace 'meiner Chefin' with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Ich verabschiede mich von ihr."
+   },
+   "explanationAfterAnswerDE": "Person ⇒ von + Pronomen, nicht 'davon'.",
+   "explanationAfterAnswerFA": "آدم ⇐ von + ضمیر، نه «davon».",
+   "explanationAfterAnswerEN": "Person ⇒ von + pronoun, not 'davon'."
+  },
+  {
+   "id": "ex-reflpraep-9",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "uns",
+     "vor",
+     "Prüfung",
+     "Wir",
+     "auf",
+     "bereiten",
+     "die"
+    ],
+    "correctSentence": "Wir bereiten uns auf die Prüfung vor."
+   },
+   "explanationAfterAnswerDE": "Die Vorsilbe 'vor' steht am Ende.",
+   "explanationAfterAnswerFA": "پیشوند «vor» آخر جمله می‌آید.",
+   "explanationAfterAnswerEN": "The prefix 'vor' goes to the end."
+  },
+  {
+   "id": "ex-reflstell-1",
+   "lessonSlug": "reflexiv-stellung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat sich verspätet.",
+    "instructionDE": "Verbinde mit 'Ich glaube, dass sie …'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را وصل کن: «Ich glaube, dass sie …». کل جمله را بنویس.",
+    "instructionEN": "Connect: 'Ich glaube, dass sie …'. Write the whole sentence.",
+    "correctAnswer": "Ich glaube, dass sie sich verspätet hat."
+   },
+   "explanationAfterAnswerDE": "sie + sich, das konjugierte Verb am Ende.",
+   "explanationAfterAnswerFA": "sie + sich، فعل صرف‌شده آخر جمله.",
+   "explanationAfterAnswerEN": "sie + sich, the conjugated verb at the end."
+  },
+  {
+   "id": "ex-reflstell-2",
+   "lessonSlug": "reflexiv-stellung",
+   "type": "multipleChoice",
+   "promptDE": "Sie geht nach Hause, weil ___ nicht wohlfühlt.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sich sie",
+     "sie sich",
+     "ihr sich",
+     "sich ihr"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Subjekt-Pronomen immer vor dem Reflexivpronomen.",
+   "explanationAfterAnswerFA": "ضمیر فاعل همیشه قبل از ضمیر انعکاسی.",
+   "explanationAfterAnswerEN": "The subject pronoun always comes before the reflexive pronoun."
+  },
+  {
+   "id": "ex-reflstell-3",
+   "lessonSlug": "reflexiv-stellung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Reflexivpronomen.",
+   "promptFA": "ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Complete with the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Arzt hat mir geraten, ___ auszuruhen.",
+    "correctAnswer": "mich",
+    "alternatives": [
+     "sich",
+     "mir"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich soll mich ausruhen ⇒ mich.",
+   "explanationAfterAnswerFA": "من باید استراحت کنم ⇐ mich.",
+   "explanationAfterAnswerEN": "I should rest ⇒ mich."
+  },
+  {
+   "id": "ex-reflstell-4",
+   "lessonSlug": "reflexiv-stellung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe vergessen: Ich muss mich anmelden.",
+    "instructionDE": "Benutze 'zu'. Beginne mit 'Ich habe vergessen, …'. Schreib den ganzen Satz.",
+    "instructionFA": "با «zu» بنویس. شروع کن با «Ich habe vergessen, …». کل جمله را بنویس.",
+    "instructionEN": "Use 'zu'. Begin with 'Ich habe vergessen, …'. Write the whole sentence.",
+    "correctAnswer": "Ich habe vergessen, mich anzumelden."
+   },
+   "explanationAfterAnswerDE": "Trennbar: an-zu-melden.",
+   "explanationAfterAnswerFA": "جداشدنی: an-zu-melden.",
+   "explanationAfterAnswerEN": "Separable: an-zu-melden."
+  },
+  {
+   "id": "ex-reflstell-5",
+   "lessonSlug": "reflexiv-stellung",
+   "type": "multipleChoice",
+   "promptDE": "Den neuen Code? Ich habe ___ gemerkt.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mir ihn",
+     "ihn mich",
+     "ihn mir",
+     "mich ihn"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Akkusativ (ihn) vor Dativ (mir).",
+   "explanationAfterAnswerFA": "Akkusativ (ihn) قبل از Dativ (mir).",
+   "explanationAfterAnswerEN": "Accusative (ihn) before dative (mir)."
+  },
+  {
+   "id": "ex-reflstell-6",
+   "lessonSlug": "reflexiv-stellung",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist FALSCH?",
+   "promptFA": "کدام جمله غلط است؟",
+   "promptEN": "Which sentence is WRONG?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Gestern hat sich Tom verletzt.",
+     "Gestern hat Tom sich verletzt.",
+     "Gestern hat er sich verletzt.",
+     "Gestern hat sich er verletzt."
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Vor 'er' darf 'sich' nicht stehen.",
+   "explanationAfterAnswerFA": "«sich» قبل از «er» نمی‌آید.",
+   "explanationAfterAnswerEN": "'sich' cannot come before 'er'."
+  },
+  {
+   "id": "ex-reflstell-7",
+   "lessonSlug": "reflexiv-stellung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Reflexivpronomen.",
+   "promptFA": "ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Complete with the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir hoffen, dass ihr ___ bald meldet.",
+    "correctAnswer": "euch",
+    "alternatives": [
+     "sich",
+     "uns"
+    ]
+   },
+   "explanationAfterAnswerDE": "ihr ⇒ euch.",
+   "explanationAfterAnswerFA": "ihr ⇐ euch.",
+   "explanationAfterAnswerEN": "ihr ⇒ euch."
+  },
+  {
+   "id": "ex-reflstell-8",
+   "lessonSlug": "reflexiv-stellung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "zu",
+     "Ich",
+     "konzentrieren",
+     "versuche",
+     "mich"
+    ],
+    "correctSentence": "Ich versuche, mich zu konzentrieren."
+   },
+   "explanationAfterAnswerDE": "Das Reflexivpronomen beginnt die Infinitivgruppe.",
+   "explanationAfterAnswerFA": "ضمیر انعکاسی اول گروه مصدری است.",
+   "explanationAfterAnswerEN": "The reflexive pronoun begins the infinitive group."
+  },
+  {
+   "id": "ex-rezi-1",
+   "lessonSlug": "reziproke-verben",
+   "type": "multipleChoice",
+   "promptDE": "'Tom und Eva lieben sich.' Was bedeutet das?",
+   "promptFA": "این جمله یعنی چه؟",
+   "promptEN": "What does this sentence mean?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Tom liebt nur Tom.",
+     "Tom liebt Eva, aber sie liebt ihn nicht.",
+     "Tom liebt Eva, und Eva liebt Tom.",
+     "Eva liebt nur Eva."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "sich = einander.",
+   "explanationAfterAnswerFA": "sich = einander.",
+   "explanationAfterAnswerEN": "sich = einander."
+  },
+  {
+   "id": "ex-rezi-2",
+   "lessonSlug": "reziproke-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir kennen ___ schon seit der Schule.",
+    "correctAnswer": "uns",
+    "alternatives": [
+     "sich",
+     "euch"
+    ]
+   },
+   "explanationAfterAnswerDE": "wir ⇒ uns.",
+   "explanationAfterAnswerFA": "wir ⇐ uns.",
+   "explanationAfterAnswerEN": "wir ⇒ uns."
+  },
+  {
+   "id": "ex-rezi-3",
+   "lessonSlug": "reziproke-verben",
+   "type": "multipleChoice",
+   "promptDE": "Die Nachbarn sprechen nicht mehr ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sich",
+     "einander",
+     "aneinander",
+     "miteinander"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "sprechen mit ⇒ miteinander.",
+   "explanationAfterAnswerFA": "sprechen mit ⇐ miteinander.",
+   "explanationAfterAnswerEN": "sprechen mit ⇒ miteinander."
+  },
+  {
+   "id": "ex-rezi-4",
+   "lessonSlug": "reziproke-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Anna und ich treffen uns.",
+    "instructionDE": "Beginne mit 'Ich …' und benutze 'mit'. Schreib den ganzen Satz.",
+    "instructionFA": "شروع کن با «Ich …» و از «mit» استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Begin with 'Ich …' and use 'mit'. Write the whole sentence.",
+    "correctAnswer": "Ich treffe mich mit Anna."
+   },
+   "explanationAfterAnswerDE": "Eine Person als Subjekt ⇒ mich + mit.",
+   "explanationAfterAnswerFA": "یک نفر فاعل ⇐ mich + mit.",
+   "explanationAfterAnswerEN": "One person as subject ⇒ mich + mit."
+  },
+  {
+   "id": "ex-rezi-5",
+   "lessonSlug": "reziproke-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie helfen sich.",
+    "instructionDE": "Benutze 'einander'. Schreib den ganzen Satz.",
+    "instructionFA": "با «einander» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Use 'einander'. Write the whole sentence.",
+    "correctAnswer": "Sie helfen einander."
+   },
+   "explanationAfterAnswerDE": "'einander' ersetzt 'sich'.",
+   "explanationAfterAnswerFA": "«einander» جای «sich» می‌آید.",
+   "explanationAfterAnswerEN": "'einander' replaces 'sich'."
+  },
+  {
+   "id": "ex-rezi-6",
+   "lessonSlug": "reziproke-verben",
+   "type": "matching",
+   "promptDE": "Welches Wort passt? Ordne zu.",
+   "promptFA": "کدام کلمه جور است؟ وصل کن.",
+   "promptEN": "Which word fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "reden",
+      "right": "miteinander"
+     },
+     {
+      "left": "warten",
+      "right": "aufeinander"
+     },
+     {
+      "left": "denken",
+      "right": "aneinander"
+     },
+     {
+      "left": "sorgen",
+      "right": "füreinander"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Die feste Präposition des Verbs + einander.",
+   "explanationAfterAnswerFA": "حرف اضافه‌ی ثابت فعل + einander.",
+   "explanationAfterAnswerEN": "The verb's fixed preposition + einander."
+  },
+  {
+   "id": "ex-rezi-7",
+   "lessonSlug": "reziproke-verben",
+   "type": "multipleChoice",
+   "promptDE": "___ haben sich vor der Tür begrüßt.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Der Nachbar",
+     "Die Nachbarn",
+     "Ihr",
+     "Ich"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "'haben sich' braucht ein Subjekt im Plural (3. Person).",
+   "explanationAfterAnswerFA": "«haben sich» فاعل جمع سوم‌شخص می‌خواهد.",
+   "explanationAfterAnswerEN": "'haben sich' needs a third person plural subject."
+  },
+  {
+   "id": "ex-rezi-8",
+   "lessonSlug": "reziproke-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr versteht ___ wirklich gut, oder?",
+    "correctAnswer": "euch",
+    "alternatives": [
+     "sich",
+     "uns"
+    ]
+   },
+   "explanationAfterAnswerDE": "ihr ⇒ euch.",
+   "explanationAfterAnswerFA": "ihr ⇐ euch.",
+   "explanationAfterAnswerEN": "ihr ⇒ euch."
+  },
+  {
+   "id": "ex-rezi-9",
+   "lessonSlug": "reziproke-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sich",
+     "Kinder",
+     "schon",
+     "streiten",
+     "Die",
+     "wieder"
+    ],
+    "correctSentence": "Die Kinder streiten sich schon wieder."
+   },
+   "explanationAfterAnswerDE": "'sich' steht direkt nach dem Verb.",
+   "explanationAfterAnswerFA": "«sich» درست بعد از فعل می‌آید.",
+   "explanationAfterAnswerEN": "'sich' comes right after the verb."
+  },
+  {
+   "id": "ex-reflbed-1",
+   "lessonSlug": "reflexiv-bedeutungswechsel",
+   "type": "multipleChoice",
+   "promptDE": "Lena ist sehr zuverlässig. Auf sie kann man ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "verlassen",
+     "sich verlassen",
+     "sich versprechen",
+     "sich vorstellen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sich verlassen auf = vertrauen.",
+   "explanationAfterAnswerFA": "sich verlassen auf = حساب کردن روی کسی.",
+   "explanationAfterAnswerEN": "sich verlassen auf = to rely on."
+  },
+  {
+   "id": "ex-reflbed-2",
+   "lessonSlug": "reflexiv-bedeutungswechsel",
+   "type": "matching",
+   "promptDE": "Was bedeutet das Verb hier? Ordne zu.",
+   "promptFA": "فعل در این جمله یعنی چه؟ وصل کن.",
+   "promptEN": "What does the verb mean here? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er hat seine Familie verlassen.",
+      "right": "weggehen"
+     },
+     {
+      "left": "Er verlässt sich auf seine Familie.",
+      "right": "vertrauen"
+     },
+     {
+      "left": "Er verspricht sich oft.",
+      "right": "falsch sprechen"
+     },
+     {
+      "left": "Er verspricht uns zu viel.",
+      "right": "etwas zusagen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit 'sich' ändert sich die Bedeutung.",
+   "explanationAfterAnswerFA": "با «sich» معنی عوض می‌شود.",
+   "explanationAfterAnswerEN": "With 'sich' the meaning changes."
+  },
+  {
+   "id": "ex-reflbed-3",
+   "lessonSlug": "reflexiv-bedeutungswechsel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Reflexivpronomen.",
+   "promptFA": "ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Complete with the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Leben ohne Musik kann ich ___ nicht vorstellen.",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "sich"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich (Dativ) etwas vorstellen = sich etwas denken.",
+   "explanationAfterAnswerFA": "sich (Dativ) etwas vorstellen = تصور کردن.",
+   "explanationAfterAnswerEN": "sich (dative) etwas vorstellen = to imagine."
+  },
+  {
+   "id": "ex-reflbed-4",
+   "lessonSlug": "reflexiv-bedeutungswechsel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Reflexivpronomen.",
+   "promptFA": "ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Complete with the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Darf ich ___ vorstellen? Mein Name ist Klein.",
+    "correctAnswer": "mich",
+    "alternatives": [
+     "mir",
+     "sich"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich (Akkusativ) vorstellen = den eigenen Namen sagen.",
+   "explanationAfterAnswerFA": "sich (Akkusativ) vorstellen = خود را معرفی کردن.",
+   "explanationAfterAnswerEN": "sich (accusative) vorstellen = to introduce oneself."
+  },
+  {
+   "id": "ex-reflbed-5",
+   "lessonSlug": "reflexiv-bedeutungswechsel",
+   "type": "multipleChoice",
+   "promptDE": "Ein Stau hat ___ aufgehalten, darum kommen wir so spät.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sich",
+     "wir",
+     "uns",
+     "unser"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der Stau hat uns gestört ⇒ ohne 'sich'.",
+   "explanationAfterAnswerFA": "ترافیک ما را معطل کرد ⇐ بدون «sich».",
+   "explanationAfterAnswerEN": "The traffic jam held us up ⇒ without 'sich'."
+  },
+  {
+   "id": "ex-reflbed-6",
+   "lessonSlug": "reflexiv-bedeutungswechsel",
+   "type": "multipleChoice",
+   "promptDE": "Er ist gar nicht krank. Er ___ nur.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "verstellt sich",
+     "verstellt ihn",
+     "stellt sich vor",
+     "verspricht sich"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "sich verstellen = etwas vorspielen.",
+   "explanationAfterAnswerFA": "sich verstellen = تظاهر کردن.",
+   "explanationAfterAnswerEN": "sich verstellen = to pretend."
+  },
+  {
+   "id": "ex-reflbed-7",
+   "lessonSlug": "reflexiv-bedeutungswechsel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich vertraue dir.",
+    "instructionDE": "Benutze 'sich verlassen auf' (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "با «sich verlassen auf» (زمان حال) بنویس. کل جمله را بنویس.",
+    "instructionEN": "Use 'sich verlassen auf' (present). Write the whole sentence.",
+    "correctAnswer": "Ich verlasse mich auf dich."
+   },
+   "explanationAfterAnswerDE": "auf + Akkusativ ⇒ auf dich.",
+   "explanationAfterAnswerFA": "auf + Akkusativ ⇐ auf dich.",
+   "explanationAfterAnswerEN": "auf + accusative ⇒ auf dich."
+  },
+  {
+   "id": "ex-reflbed-8",
+   "lessonSlug": "reflexiv-bedeutungswechsel",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sich",
+     "Sie",
+     "Wetter",
+     "unterhalten",
+     "das",
+     "über"
+    ],
+    "correctSentence": "Sie unterhalten sich über das Wetter."
+   },
+   "explanationAfterAnswerDE": "sich unterhalten über = sprechen über.",
+   "explanationAfterAnswerFA": "sich unterhalten über = صحبت کردن درباره‌ی.",
+   "explanationAfterAnswerEN": "sich unterhalten über = to talk about."
+  },
+  {
+   "id": "ex-reflpass-1",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "multipleChoice",
+   "promptDE": "'Das Auto kann leicht repariert werden.' Welcher Satz bedeutet das Gleiche?",
+   "promptFA": "کدام جمله همین معنی را دارد؟",
+   "promptEN": "Which sentence means the same?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Auto lässt leicht reparieren.",
+     "Das Auto lässt sich leicht reparieren.",
+     "Das Auto lässt sich leicht repariert.",
+     "Das Auto repariert sich."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sich lassen + Infinitiv.",
+   "explanationAfterAnswerFA": "sich lassen + مصدر.",
+   "explanationAfterAnswerEN": "sich lassen + infinitive."
+  },
+  {
+   "id": "ex-reflpass-2",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Fehler kann erklärt werden.",
+    "instructionDE": "Benutze 'sich lassen' (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "با «sich lassen» (زمان حال) بنویس. کل جمله را بنویس.",
+    "instructionEN": "Use 'sich lassen' (present). Write the whole sentence.",
+    "correctAnswer": "Der Fehler lässt sich erklären."
+   },
+   "explanationAfterAnswerDE": "kann … erklärt werden = lässt sich erklären.",
+   "explanationAfterAnswerFA": "kann … erklärt werden = lässt sich erklären.",
+   "explanationAfterAnswerEN": "kann … erklärt werden = lässt sich erklären."
+  },
+  {
+   "id": "ex-reflpass-3",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man kann diesen Text leicht lesen.",
+    "instructionDE": "Benutze 'sich lesen'. Beginne mit 'Dieser Text …'. Schreib den ganzen Satz.",
+    "instructionFA": "با «sich lesen» بنویس. شروع کن با «Dieser Text …». کل جمله را بنویس.",
+    "instructionEN": "Use 'sich lesen'. Begin with 'Dieser Text …'. Write the whole sentence.",
+    "correctAnswer": "Dieser Text liest sich leicht."
+   },
+   "explanationAfterAnswerDE": "Die Sache wird Subjekt.",
+   "explanationAfterAnswerFA": "چیز فاعل می‌شود.",
+   "explanationAfterAnswerEN": "The thing becomes the subject."
+  },
+  {
+   "id": "ex-reflpass-4",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der alte Schrank ließ ___ nicht öffnen.",
+    "correctAnswer": "sich",
+    "alternatives": [
+     "ihn",
+     "es"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich lassen + Infinitiv.",
+   "explanationAfterAnswerFA": "sich lassen + مصدر.",
+   "explanationAfterAnswerEN": "sich lassen + infinitive."
+  },
+  {
+   "id": "ex-reflpass-5",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "matching",
+   "promptDE": "Von selbst oder durch eine Person? Ordne zu.",
+   "promptFA": "خودبه‌خود یا به دست کسی؟ وصل کن.",
+   "promptEN": "By itself or by a person? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Das Wetter ändert sich.",
+      "right": "von selbst"
+     },
+     {
+      "left": "Das Gesetz wird geändert.",
+      "right": "durch eine Person"
+     },
+     {
+      "left": "Der Himmel verdunkelt sich.",
+      "right": "von selbst"
+     },
+     {
+      "left": "Der Raum wird verdunkelt.",
+      "right": "durch eine Person"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "'sich' ⇒ von selbst, 'werden' ⇒ jemand tut es.",
+   "explanationAfterAnswerFA": "«sich» ⇐ خودبه‌خود، «werden» ⇐ کسی انجام می‌دهد.",
+   "explanationAfterAnswerEN": "'sich' ⇒ by itself, 'werden' ⇒ somebody does it."
+  },
+  {
+   "id": "ex-reflpass-6",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Die Preise ___ stark verändert.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sind sich",
+     "haben sich",
+     "werden sich",
+     "haben"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sich verändern: Perfekt mit 'haben'.",
+   "explanationAfterAnswerFA": "sich verändern: Perfekt با «haben».",
+   "explanationAfterAnswerEN": "sich verändern: perfect with 'haben'."
+  },
+  {
+   "id": "ex-reflpass-7",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Bei Regen ___ Schirme besser.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "verkaufen",
+     "werden sich",
+     "verkaufen sich",
+     "sind"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Schirme sind das Subjekt ⇒ verkaufen sich.",
+   "explanationAfterAnswerFA": "چترها فاعل‌اند ⇐ verkaufen sich.",
+   "explanationAfterAnswerEN": "The umbrellas are the subject ⇒ verkaufen sich."
+  },
+  {
+   "id": "ex-reflpass-8",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "leicht",
+     "sich",
+     "Fehler",
+     "finden",
+     "lässt",
+     "Der"
+    ],
+    "correctSentence": "Der Fehler lässt sich leicht finden."
+   },
+   "explanationAfterAnswerDE": "lässt + sich … Infinitiv am Ende.",
+   "explanationAfterAnswerFA": "lässt + sich … مصدر آخر جمله.",
+   "explanationAfterAnswerEN": "lässt + sich … infinitive at the end."
+  },
+  {
+   "id": "ex-reflgeh-1",
+   "lessonSlug": "reflexiv-gehoben",
+   "type": "multipleChoice",
+   "promptDE": "Der Autor bedient sich ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "einem Bild",
+     "einer einfachen Sprache",
+     "eine einfache Sprache",
+     "mit einfacher Sprache"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sich bedienen + Genitiv.",
+   "explanationAfterAnswerFA": "sich bedienen + Genitiv.",
+   "explanationAfterAnswerEN": "sich bedienen + genitive."
+  },
+  {
+   "id": "ex-reflgeh-2",
+   "lessonSlug": "reflexiv-gehoben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zwei Abgeordnete enthielten sich ___ Stimme.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich enthalten + Genitiv; feminin: der.",
+   "explanationAfterAnswerFA": "sich enthalten + Genitiv؛ مؤنث: der.",
+   "explanationAfterAnswerEN": "sich enthalten + genitive; feminine: der."
+  },
+  {
+   "id": "ex-reflgeh-3",
+   "lessonSlug": "reflexiv-gehoben",
+   "type": "multipleChoice",
+   "promptDE": "Forscher untersuchen das sich schnell ___ Klima.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "veränderte",
+     "verändernde",
+     "verändert",
+     "verändern"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Mit 'sich' vor dem Nomen ⇒ Partizip I.",
+   "explanationAfterAnswerFA": "با «sich» قبل از اسم ⇐ Partizip I.",
+   "explanationAfterAnswerEN": "With 'sich' before the noun ⇒ present participle."
+  },
+  {
+   "id": "ex-reflgeh-4",
+   "lessonSlug": "reflexiv-gehoben",
+   "type": "multipleChoice",
+   "promptDE": "Der Zug hat sich verspätet. Alle warten auf den ___ Zug.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sich verspäteten",
+     "sich verspätenden",
+     "verspäteten",
+     "verspätenden"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Partizip II ⇒ ohne 'sich'.",
+   "explanationAfterAnswerFA": "Partizip II ⇐ بدون «sich».",
+   "explanationAfterAnswerEN": "Past participle ⇒ without 'sich'."
+  },
+  {
+   "id": "ex-reflgeh-5",
+   "lessonSlug": "reflexiv-gehoben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir leben in einer Welt, die sich verändert.",
+    "instructionDE": "Ersetze den Relativsatz durch ein Partizip I vor 'Welt'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی موصولی، Partizip I قبل از «Welt» بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with a present participle before 'Welt'. Write the whole sentence.",
+    "correctAnswer": "Wir leben in einer sich verändernden Welt."
+   },
+   "explanationAfterAnswerDE": "'sich' bleibt beim Partizip I.",
+   "explanationAfterAnswerFA": "«sich» در Partizip I می‌ماند.",
+   "explanationAfterAnswerEN": "'sich' stays with the present participle."
+  },
+  {
+   "id": "ex-reflgeh-6",
+   "lessonSlug": "reflexiv-gehoben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat sich verliebt.",
+    "instructionDE": "Beschreib den Zustand jetzt, mit 'sein' (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "حالت الانش را با «sein» (زمان حال) بگو. کل جمله را بنویس.",
+    "instructionEN": "Describe the state now, with 'sein' (present). Write the whole sentence.",
+    "correctAnswer": "Sie ist verliebt."
+   },
+   "explanationAfterAnswerDE": "Zustand: sein + Partizip II ohne 'sich'.",
+   "explanationAfterAnswerFA": "حالت: sein + Partizip II بدون «sich».",
+   "explanationAfterAnswerEN": "State: sein + past participle without 'sich'."
+  },
+  {
+   "id": "ex-reflgeh-7",
+   "lessonSlug": "reflexiv-gehoben",
+   "type": "matching",
+   "promptDE": "Welche Ergänzung braucht das Verb? Ordne zu.",
+   "promptFA": "این فعل چه متممی می‌خواهد؟ وصل کن.",
+   "promptEN": "Which complement does the verb need? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sich bedienen",
+      "right": "Genitiv"
+     },
+     {
+      "left": "sich befassen",
+      "right": "mit + Dativ"
+     },
+     {
+      "left": "sich belaufen",
+      "right": "auf + Akkusativ"
+     },
+     {
+      "left": "sich vergewissern",
+      "right": "Genitiv"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Gehobene Verben haben oft den Genitiv.",
+   "explanationAfterAnswerFA": "فعل‌های رسمی اغلب Genitiv دارند.",
+   "explanationAfterAnswerEN": "Formal verbs often take the genitive."
+  },
+  {
+   "id": "ex-reflgeh-8",
+   "lessonSlug": "reflexiv-gehoben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Schaden beläuft sich ___ 5000 Euro.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "über",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich belaufen auf = betragen.",
+   "explanationAfterAnswerFA": "sich belaufen auf = بالغ شدن بر.",
+   "explanationAfterAnswerEN": "sich belaufen auf = to amount to."
+  },
+  {
+   "id": "ex-reflgeh-9",
+   "lessonSlug": "reflexiv-gehoben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "großer",
+     "Stadt",
+     "sich",
+     "Die",
+     "Beliebtheit",
+     "erfreut"
+    ],
+    "correctSentence": "Die Stadt erfreut sich großer Beliebtheit."
+   },
+   "explanationAfterAnswerDE": "sich erfreuen + Genitiv.",
+   "explanationAfterAnswerFA": "sich erfreuen + Genitiv.",
+   "explanationAfterAnswerEN": "sich erfreuen + genitive."
   }
  ]
 }
