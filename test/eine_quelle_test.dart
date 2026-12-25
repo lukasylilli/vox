@@ -200,6 +200,7 @@ void main() {
         'assets/data/dativ_akkusativ_grammar.json',
         'assets/data/reflexiv_grammar.json',
         'assets/data/trennbar_grammar.json',
+        'assets/data/unregelm_verb_grammar.json',
       };
       for (final d in dateien) {
         expect(wo(d), hasLength(nurQuelle.contains(d) ? 0 : 1), reason: d);
@@ -264,7 +265,6 @@ void main() {
         'redemittel_goethe_b2_grammar.json',
         'redemittel_oesd_b2_grammar.json',
         'redemittel_oesd_c1_grammar.json',
-        'unregelm_verb_grammar.json',
       });
     });
   });

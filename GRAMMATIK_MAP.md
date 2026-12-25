@@ -141,7 +141,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 22 | `die-vier-faelle` | Die vier Fälle (Kasus) | چهار حالت دستوری (Kasus) | A1·A2·B1 | satzlehre | ergaenzungen | LIVE → `/grammatik/thema/kasus` |
 | 23 | `negation-verneinung` | Negation (Verneinung) | نفی (Verneinung) | A1·A2 | satzlehre | angaben | LIVE → `/grammatik/lektion/negation-verneinung` |
 | 24 | `satzarten` | Satzarten | انواع جمله | A1·A2 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/satzarten` |
-| 25 | `unregelmaessige-verben` | Unregelmäßige Verben | افعال بی‌قاعده | A2·B1 | verben | praedikat | LIVE → `/unregelm-verben/grammar` |
+| 25 | `unregelmaessige-verben` | Unregelmäßige Verben: die drei Stammformen | افعال بی‌قاعده: سه شکل اصلی | A2 | verben | praedikat | LIVE → `/grammatik/lektion/unregelmaessige-verben` |
 | 26 | `reflexive-verben` | Reflexive Verben | افعال انعکاسی | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexive-verben` |
 | 27 | `praeteritum` | Das Präteritum | زمان Präteritum (گذشتهٔ ساده) | A2·B1 | tempus | praedikat | LIVE → `/grammatik/lektion/praeteritum` |
 | 28 | `hoeflichkeit-konjunktiv` | Höflichkeit mit Konjunktiv II | مؤدبانه‌گویی با کونیونکتیو II | A2·B1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/hoeflichkeit-konjunktiv` |
@@ -240,6 +240,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 
 | Datum | Stufe | Änderung |
 |---|---|---|
+| 2026-12-25 | Struktur 2 | Deck «Unregelmäßige Verben»: 13 Lektionen mit je einem Niveau (12 neu, `unregelmaessige-verben` erweitert, alle in `verben-erweitert.json`); `/unregelm-verben/grammar` = `DeckGrammatikScreen`; früheres Mini-Quiz = Übung in `ablaut-gruppen`. |
 | 2026-12-25 | Struktur 2 | Deck «Trennbare und untrennbare Verben»: 8 Lektionen mit je einem Niveau (7 neu, `trennbare-verben` erweitert, alle in `verben-erweitert.json`); `/trennbar/grammar` = `DeckGrammatikScreen`. Titel im Katalog = Titel der Lektion (Wächter `test/eine_quelle_test.dart`). |
 | 2026-12-25 | Struktur 2 | Deck «Reflexivverben»: 10 Lektionen mit je einem Niveau (9 neu, `reflexive-verben` erweitert, alle in `verben-erweitert.json`); `/reflexiv/grammar` = `DeckGrammatikScreen`. |
 | 2026-12-25 | Struktur 2 | Deck «Dativ und Akkusativ Verben»: Grammatik in 11 Lektionen mit je einem Niveau geteilt (8 neu, 3 erweitert, alle in `verbergaenzungen.json`); Eintrag `dativ-verben` aufgelöst; `/dativ-verben/grammar` = `DeckGrammatikScreen` (Lektionen aus dem Katalog). Neues Feld `reihe` (Teil 1, 2, 3 einer Grammatik). |

@@ -39,7 +39,6 @@ import 'package:vox/features/sozialmedien/screens/sozialmedien_screen.dart';
 import 'package:vox/features/sprechen/screens/sprechen_home_screen.dart';
 import 'package:vox/features/trennbar_verben/controllers/trennbar_controller.dart';
 import 'package:vox/features/unregelm_verben/controllers/unregelm_controller.dart';
-import 'package:vox/features/unregelm_verben/screens/unregelm_grammar_screen.dart';
 import 'package:vox/features/verb_praep/controllers/verb_praep_controller.dart';
 import 'package:vox/features/verb_praep/screens/verb_praep_grammar_screen.dart';
 import 'package:vox/features/vokabular/controllers/vokabular_controller.dart';
@@ -76,7 +75,6 @@ void main() {
     await _laden(quelle, 'reflexiv_verben', reflexivVerbenProvider);
     await _laden(quelle, 'trennbar_verben', trennbarVerbenProvider);
     await _laden(quelle, 'unregelm_verben', unregelVerbenProvider);
-    await _laden(quelle, 'unregelm_grammar', unregelVerbenGrammarProvider);
     await _laden(quelle, 'verb_praep', verbPraepProvider);
     await _laden(quelle, 'verb_praep_grammar', verbPraepGrammarProvider);
     await _laden(quelle, 'modalverben', modalVerbenProvider);
@@ -101,7 +99,6 @@ void main() {
       'reflexiv_verben',
       'trennbar_verben',
       'unregelm_verben',
-      'unregelm_grammar',
       'verb_praep',
       'verb_praep_grammar',
       'modalverben',
@@ -132,7 +129,8 @@ void main() {
       'Verb + Präposition · Grammatik': () => const VerbPraepGrammarScreen(),
       'Redemittel 10×10 · Grammatik': () =>
           const GrammarTopicScreen(topicId: 'redemittel_1010'),
-      'Unregelmäßige Verben · Grammatik': () => const UnregelmGrammarScreen(),
+      'Unregelmäßige Verben · Grammatik': () =>
+          const DeckGrammatikScreen(deckId: 'unregelm_verben'),
       'Sprechen': () => const SprechenHomeScreen(),
       'Schreiben': () => const SchreibenHomeScreen(),
       'Fragen': () => const FragenScreen(),

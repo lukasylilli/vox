@@ -3,7 +3,7 @@
 //        docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md)
 //
 // Wächter für Decks, deren Grammatik aus Lektionen des Katalogs besteht
-// (bisher: Dativ und Akkusativ Verben, Reflexivverben, Trennbare Verben):
+// (bisher: Dativ und Akkusativ, Reflexiv, Trennbare, Unregelmäßige Verben):
 //   · jede Lektion hat genau EIN Niveau (Katalog = Inhalt), mehrere
 //     Erklärungen, eine Tabelle, mindestens 8 geschriebene Übungen;
 //   · nichts aus der alten Deck-Grammatik ist verloren;
@@ -35,6 +35,7 @@ const _decks = [
   'dativ_akkusativ_verben',
   'reflexivverben',
   'trennbare_untrennbare_verben',
+  'unregelmaessige_verben',
 ];
 
 Map<String, dynamic> _lies(String pfad) =>
@@ -202,6 +203,81 @@ void main() {
     }
   });
 
+  test('Alte Deck-Grammatik Unregelmäßige Verben: alles in den Lektionen', () {
+    final alt = _lies('assets/data/unregelm_verb_grammar.json');
+    final hier = katalog.byDeck('unregelmaessige_verben');
+    final text = jsonEncode([for (final e in hier) roh[e.slug]]);
+    final a = {
+      for (final s in (alt['sections'] as List).cast<Map<String, dynamic>>())
+        s['section_id'] as String: s,
+    };
+    List<Map<String, dynamic>> liste(Object? o) =>
+        (o as List).cast<Map<String, dynamic>>();
+    // Stammformen, Lautgruppen (gemischte Verben haben ihre eigene Lektion).
+    for (final v in liste(a['three_principal_parts']!['examples'])) {
+      for (final f in const ['infinitiv', 'praeteritum', 'partizip_ii']) {
+        expect(text, contains(v[f]));
+      }
+    }
+    for (final g in liste(a['ablaut_patterns']!['groups'])) {
+      if (g['pattern'] != 'dental') expect(text, contains(g['pattern']));
+      for (final v in liste(g['examples'])) {
+        for (final f in const ['infinitiv', 'praeteritum', 'partizip_ii']) {
+          expect(text, contains(v[f]));
+        }
+      }
+    }
+    for (final r in liste(a['partizip_ii_formation']!['rules'])) {
+      for (final e in liste(r['examples'])) {
+        expect(text, contains(e['infinitiv']));
+        expect(text, contains((e['partizip_ii'] as String)
+                .split(' (')
+                .first
+                .replaceAll('-', '')));
+      }
+    }
+    for (final g in liste(a['praesens_vowel_change']!['change_groups'])) {
+      for (final e in liste(g['examples'])) {
+        expect(text, contains(jsonEncode([e['ich'], e['du'], e['er']])));
+      }
+    }
+    for (final t in const ['conjugation_table', 'prateritum_table']) {
+      for (final z in (a['modal_verbs']![t] as Map)['rows'] as List) {
+        for (final form in z as List) {
+          expect(text, contains(form));
+        }
+      }
+    }
+    for (final v in liste(a['fully_irregular']!['verbs'])) {
+      expect(text,
+          contains((v['example_de'] as String).split(' (').first));
+    }
+    for (final f in liste(a['compound_verbs']!['base_verb_families'])) {
+      for (final v in (f['compounds'] as List).cast<String>()) {
+        expect(text, contains(v.split(' ').first));
+      }
+    }
+    // Häufige Fehler: die richtigen Sätze (der Rest steht als Regel da).
+    for (final e in liste(liste(a['common_mistakes']!['mistakes'])
+        .firstWhere((m) => m['mistake_id'] == 'wissen_vs_kennen')['examples'])) {
+      expect(text, contains((e['correct'] as String).replaceFirst('✅ ', '')));
+    }
+    final spezial = liste(alt['spezial_lektionen']);
+    for (final l in spezial) {
+      for (final e in liste(l['examples'])) {
+        expect(text, contains(e['de']));
+      }
+    }
+    // Das frühere Mini-Quiz ist jetzt eine echte Übung.
+    final paare = {
+      for (final u in uebungen['ablaut-gruppen']!)
+        for (final p in u.paare) p.links: p.rechts,
+    };
+    for (final q in liste(spezial.first['quiz'])) {
+      expect(paare[q['de']], q['antwort']);
+    }
+  });
+
   test('Deutsch im persischen Text: jede Stelle für sich isoliert', () {
     String zeigen(String s) => deutschImText(s)
         .replaceAll('\u2066', '[')
@@ -212,6 +288,8 @@ void main() {
         'جدا می‌شوند: [Ich stimme dir zu.] ولی نه.');
     expect(zeigen('مذکر: dem. جمع یک -n دارد (Wem? به کی؟)'),
         'مذکر: [dem]. جمع یک [-n] دارد ([Wem?] به کی؟)');
+    expect(zeigen('تغییر a→ä در fahren؛ e → i: sprechen، er spricht.'),
+        'تغییر [a→ä] در [fahren]؛ [e → i]: [sprechen]، [er spricht.]');
     expect(deutschImText('Only English.'), 'Only English.');
   });
 
@@ -240,6 +318,13 @@ void main() {
             .firstWhere((u) => u.id == 'ex-trenn-4')
             .schluessel,
         'trennbare-verben/ex-trenn-4');
+    for (final id in const ['ex-unreg-1', 'ex-unreg-2']) {
+      expect(
+          uebungen['unregelmaessig-praesens']!
+              .firstWhere((u) => u.id == id)
+              .schluessel,
+          'unregelmaessige-verben/$id');
+    }
     // Schlüssel vor dem Umbau (2026-12-25) — der Leitner hängt daran.
     const vorher = <String, List<String>>{
       'trennbare-verben': [
@@ -249,6 +334,14 @@ void main() {
         'bsp-4-richtigFalsch',
         'bsp-5-bedeutung',
         'bsp-6-wordOrder',
+      ],
+      'unregelmaessige-verben': [
+        'bsp-1-satzWahl',
+        'bsp-2-bedeutung',
+        'bsp-3-satzWahl',
+        'bsp-4-satzWahl',
+        'bsp-5-matching',
+        'bsp-6-matching',
       ],
       'reflexive-verben': [
         'bsp-1-matching',

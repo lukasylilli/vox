@@ -15,10 +15,3 @@ final unregelVerbenProvider = FutureProvider<List<UnregelmVerb>>((ref) async {
       .map((e) => UnregelmVerb.fromJson(e as Map<String, dynamic>))
       .toList();
 });
-
-final unregelVerbenGrammarProvider =
-    FutureProvider<Map<String, dynamic>>((ref) async {
-  final raw = await rootBundle.loadString(
-      'assets/data/unregelm_verb_grammar.json');
-  return json.decode(raw) as Map<String, dynamic>;
-});

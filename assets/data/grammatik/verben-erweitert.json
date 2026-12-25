@@ -3,12 +3,12 @@
   "fileDescription": "Verben – Erweitert: Unregelmäßige Verben, Trennbare Verben, Reflexive Verben, Modalverben, Imperativ",
   "lastUpdatedStage": 4,
   "lessons": [
-   "unregelmaessige-verben — افعال بی‌قاعده",
+   "unregelmaessige-verben — افعال بی‌قاعده: سه شکل اصلی",
    "trennbare-verben — افعال جداشدنی",
    "reflexive-verben — افعال انعکاسی",
    "modalverben — افعال وجهی",
    "modalverben-vertiefung — افعال وجهی – پیشرفته",
-   "imperativ — امر",
+   "imperativ — حالت امری",
    "reflexiv-mit-ohne-sich — با sich یا بدون sich؟ sich waschen – das Auto waschen",
    "reflexivpronomen-dativ — mich یا mir؟ Ich wasche mir die Hände",
    "reflexiv-perfekt-modalverb — فعل انعکاسی در جمله: Perfekt، فعل وجهی، امر",
@@ -24,31 +24,69 @@
    "vorsilben-bedeutung-trennbar — ab-، an-، auf-، aus-، ein-، zu- یعنی چه؟",
    "vorsilben-bedeutung-untrennbar — be-، ent-، er-، ver-، zer-، miss- یعنی چه؟",
    "wechselpraefixe — گاهی جدا، گاهی نه: übersetzen، umfahren، wiederholen",
-   "doppelte-vorsilben — دو پیشوند و حالت‌های ویژه: anerkennen، beauftragen، missverstehen"
+   "doppelte-vorsilben — دو پیشوند و حالت‌های ویژه: anerkennen، beauftragen، missverstehen",
+   "unregelmaessig-praesens — du fährst، er isst: تغییر صدا در زمان حال",
+   "partizip-unregelmaessig — ساخت Partizip II: gesprochen، gebracht، bekommen",
+   "perfekt-haben-oder-sein — Perfekt: haben یا sein؟",
+   "sein-haben-werden-wissen — کاملاً بی‌قاعده: sein، haben، werden، wissen، tun",
+   "wissen-oder-kennen — wissen یا kennen؟",
+   "praeteritum-unregelmaessig — Präteritum فعل‌های بی‌قاعده: ich ging، du gingst، sie brachten",
+   "ablaut-gruppen — گروه‌های صدا (Ablaut): trinken – trank – getrunken",
+   "gemischte-verben — فعل‌های مختلط: bringen، denken، kennen، nennen، rennen",
+   "verbfamilien — خانواده‌ی فعل‌ها: ankommen مثل kommen",
+   "zwei-partizipien — geworden یا worden؟ gekonnt یا können؟",
+   "perfekt-haben-und-sein — گاهی haben، گاهی sein: gefahren، gezogen، umgezogen",
+   "stark-oder-schwach — قوی یا باقاعده؟ hing – hängte، erschrak – erschreckte"
   ]
  },
  "lessons": [
   {
    "id": "unregelmaessige-verben",
    "slug": "unregelmaessige-verben",
-   "titleDE": "Unregelmäßige Verben",
-   "titleFA": "افعال بی‌قاعده",
-   "titleEN": "Irregular Verbs",
+   "titleDE": "Unregelmäßige Verben: die drei Stammformen",
+   "titleFA": "افعال بی‌قاعده: سه شکل اصلی",
+   "titleEN": "Irregular Verbs: the Three Principal Parts",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "verben",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": "Stammvokalwechsel",
-     "headingFA": "تغییر مصوت ریشه",
-     "headingEN": "Stem Vowel Change",
-     "bodyDE": "Viele unregelmäßige Verben ändern ihren Stammvokal in der 2. und 3. Person Singular Präsens (e→i, e→ie, a→ä) sowie im Präteritum und Partizip II.",
-     "bodyFA": "بسیاری از افعال بی‌قاعده در دوم و سوم شخص مفرد زمان حال (e→i، e→ie، a→ä) و همچنین در Präteritum و Partizip II مصوت ریشه‌شان تغییر می‌کند.",
-     "bodyEN": "Many irregular verbs change their stem vowel in the 2nd and 3rd person singular present tense (e→i, e→ie, a→ä) as well as in the simple past and Partizip II."
+     "headingDE": "Was ist hier unregelmäßig?",
+     "headingFA": "چه چیزی اینجا بی‌قاعده است؟",
+     "headingEN": "What is irregular here?",
+     "bodyDE": "Regelmäßige Verben behalten ihren Vokal: machen – machte – gemacht. Unregelmäßige Verben ändern ihn oft: im Präsens bei 'du' und 'er' (e→i, e→ie, a→ä) und vor allem im Präteritum und im Partizip II: fahren – fuhr – gefahren.",
+     "bodyFA": "فعل باقاعده صدایش را نگه می‌دارد: machen – machte – gemacht. فعل بی‌قاعده معمولاً عوضش می‌کند: در زمان حال برای du و er (e→i، e→ie، a→ä) و مهم‌تر از آن در Präteritum و Partizip II: fahren – fuhr – gefahren.",
+     "bodyEN": "Regular verbs keep their vowel: machen – machte – gemacht. Irregular verbs often change it: in the present with 'du' and 'er' (e→i, e→ie, a→ä), and above all in the Präteritum and Partizip II: fahren – fuhr – gefahren."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Drei Formen reichen",
+     "headingFA": "سه شکل کافی است",
+     "headingEN": "Three forms are enough",
+     "bodyDE": "Lerne jedes unregelmäßige Verb mit drei Formen: Infinitiv – Präteritum (er) – Partizip II. Daraus baust du alle anderen Zeiten.",
+     "bodyFA": "هر فعل بی‌قاعده را با سه شکل یاد بگیر: مصدر، Präteritum (شکل er) و Partizip II. بقیه‌ی زمان‌ها از همین سه شکل ساخته می‌شوند.",
+     "bodyEN": "Learn every irregular verb with three forms: infinitive – Präteritum (er) – Partizip II. All other tenses are built from these."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Vier Arten",
+     "headingFA": "چهار نوع",
+     "headingEN": "Four types",
+     "bodyDE": "Stark: neuer Vokal, Partizip mit -en (fahren – gefahren). Gemischt: neuer Vokal, aber Endung -t (bringen – gebracht). Modalverben: können – konnte – gekonnt. Ganz unregelmäßig: sein – war – gewesen.",
+     "bodyFA": "قوی (stark): صدا عوض می‌شود و Partizip آخرش -en دارد (fahren – gefahren). مختلط (gemischt): صدا عوض می‌شود ولی آخرش -t است (bringen – gebracht). فعل‌های وجهی: können – konnte – gekonnt. کاملاً بی‌قاعده: sein – war – gewesen.",
+     "bodyEN": "Strong: new vowel, participle in -en (fahren – gefahren). Mixed: new vowel but ending -t (bringen – gebracht). Modal verbs: können – konnte – gekonnt. Fully irregular: sein – war – gewesen."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "So lernst du leichter",
+     "headingFA": "این‌طور راحت‌تر یاد می‌گیری",
+     "headingEN": "How to learn them more easily",
+     "bodyDE": "Sprich die drei Formen immer zusammen, wie einen kleinen Reim: finden – fand – gefunden. Lerne das Hilfsverb gleich mit: fahren – fuhr – ist gefahren.",
+     "bodyFA": "همیشه هر سه شکل را پشت سر هم بلند بگو، مثل یک شعر کوتاه: finden – fand – gefunden. فعل کمکی را هم همان‌جا یاد بگیر: fahren – fuhr – ist gefahren.",
+     "bodyEN": "Always say the three forms together, like a little rhyme: finden – fand – gefunden. Learn the auxiliary with them: fahren – fuhr – ist gefahren."
     }
    ],
    "examples": [
@@ -64,7 +102,7 @@
     {
      "id": "ex-2",
      "german": "Er isst gern Pizza.",
-     "meaningFA": "او پیتزا دوست دارد بخورد.",
+     "meaningFA": "او پیتزا خوردن را دوست دارد.",
      "meaningEN": "He likes to eat pizza."
     },
     {
@@ -155,17 +193,87 @@
        ]
       }
      ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Die drei Stammformen",
+     "titleFA": "سه شکل اصلی",
+     "titleEN": "The three principal parts",
+     "style": "simple",
+     "columns": [
+      "Infinitiv",
+      "Präteritum (er)",
+      "Partizip II",
+      "Art"
+     ],
+     "rows": [
+      {
+       "rowLabel": "fahren",
+       "cells": [
+        "fuhr",
+        "gefahren",
+        "stark"
+       ]
+      },
+      {
+       "rowLabel": "sehen",
+       "cells": [
+        "sah",
+        "gesehen",
+        "stark"
+       ]
+      },
+      {
+       "rowLabel": "kommen",
+       "cells": [
+        "kam",
+        "gekommen",
+        "stark"
+       ]
+      },
+      {
+       "rowLabel": "bringen",
+       "cells": [
+        "brachte",
+        "gebracht",
+        "gemischt"
+       ]
+      },
+      {
+       "rowLabel": "können",
+       "cells": [
+        "konnte",
+        "gekonnt",
+        "Modalverb"
+       ]
+      },
+      {
+       "rowLabel": "sein",
+       "cells": [
+        "war",
+        "gewesen",
+        "ganz unregelmäßig"
+       ]
+      }
+     ]
     }
    ],
    "relatedSlugs": [
     "regelmaessige-verben",
-    "trennbare-verben"
+    "unregelmaessig-praesens",
+    "partizip-unregelmaessig",
+    "ablaut-gruppen"
    ],
    "exerciseSlugs": [
-    "ex-unreg-1",
-    "ex-unreg-2",
     "ex-unreg-3",
-    "ex-unreg-4"
+    "ex-unreg-4",
+    "ex-unregform-1",
+    "ex-unregform-2",
+    "ex-unregform-3",
+    "ex-unregform-4",
+    "ex-unregform-5",
+    "ex-unregform-6",
+    "ex-unregform-7"
    ]
   },
   {
@@ -3898,12 +4006,2730 @@
     "ex-doppelvor-8",
     "ex-doppelvor-9"
    ]
+  },
+  {
+   "id": "unregelmaessig-praesens",
+   "slug": "unregelmaessig-praesens",
+   "titleDE": "du fährst, er isst: Vokalwechsel im Präsens",
+   "titleFA": "du fährst، er isst: تغییر صدا در زمان حال",
+   "titleEN": "du fährst, er isst: Vowel Change in the Present",
+   "levels": [
+    "A1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Nur bei 'du' und 'er/sie/es'",
+     "headingFA": "فقط برای du و er/sie/es",
+     "headingEN": "Only with 'du' and 'er/sie/es'",
+     "bodyDE": "Manche Verben ändern im Präsens den Vokal. Das passiert nur bei 'du' und 'er/sie/es': ich fahre, du fährst, er fährt – aber wir fahren, ihr fahrt, sie fahren.",
+     "bodyFA": "در بعضی فعل‌ها صدای وسط فعل در زمان حال عوض می‌شود، ولی فقط برای du و er/sie/es: ich fahre، du fährst، er fährt. بقیه‌ی شخص‌ها عادی‌اند: wir fahren، ihr fahrt.",
+     "bodyEN": "Some verbs change their vowel in the present, but only with 'du' and 'er/sie/es': ich fahre, du fährst, er fährt. The other persons are normal: wir fahren, ihr fahrt."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Vier Muster",
+     "headingFA": "چهار الگو",
+     "headingEN": "Four patterns",
+     "bodyDE": "a → ä: schlafen, du schläfst. e → i: sprechen, du sprichst. e → ie: sehen, du siehst. au → äu: laufen, du läufst.",
+     "bodyFA": "a → ä: schlafen، du schläfst. e → i: sprechen، du sprichst. e → ie: sehen، du siehst. au → äu: laufen، du läufst.",
+     "bodyEN": "a → ä: schlafen, du schläfst. e → i: sprechen, du sprichst. e → ie: sehen, du siehst. au → äu: laufen, du läufst."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Viele Verben bleiben gleich",
+     "headingFA": "خیلی از فعل‌ها عوض نمی‌شوند",
+     "headingEN": "Many verbs stay the same",
+     "bodyDE": "Nicht jedes unregelmäßige Verb ändert sich im Präsens. kommen, trinken, bleiben und gehen sind hier ganz normal: du kommst, er trinkt, sie bleibt.",
+     "bodyFA": "هر فعل بی‌قاعده‌ای در زمان حال عوض نمی‌شود. kommen، trinken، bleiben و gehen اینجا کاملاً عادی‌اند: du kommst، er trinkt، sie bleibt. (بی‌قاعدگی‌شان در گذشته است.)",
+     "bodyEN": "Not every irregular verb changes in the present. kommen, trinken, bleiben and gehen are normal here: du kommst, er trinkt, sie bleibt. (They are irregular in the past.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Achtung: du = er",
+     "headingFA": "حواست باشد: du = er",
+     "headingEN": "Careful: du = er",
+     "bodyDE": "Endet der Stamm auf s, ss oder ß, sind 'du' und 'er' gleich: du liest – er liest, du isst – er isst, du lässt – er lässt. Bei 'nehmen' ändert sich noch mehr: du nimmst, er nimmt.",
+     "bodyFA": "اگر آخر ریشه‌ی فعل s، ss یا ß باشد، شکل du و er یکی است: du liest – er liest، du isst – er isst، du lässt – er lässt. در nehmen املا هم عوض می‌شود: du nimmst، er nimmt.",
+     "bodyEN": "If the stem ends in s, ss or ß, 'du' and 'er' look the same: du liest – er liest, du isst – er isst, du lässt – er lässt. With 'nehmen' the spelling changes too: du nimmst, er nimmt."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Er spricht sehr gut Deutsch.",
+     "meaningFA": "او خیلی خوب آلمانی حرف می‌زند.",
+     "meaningEN": "He speaks German very well.",
+     "noteDE": "e → i",
+     "noteFA": "e → i",
+     "noteEN": "e → i"
+    },
+    {
+     "id": "ex-2",
+     "german": "Sie fährt nach Hause.",
+     "meaningFA": "او به خانه می‌رود.",
+     "meaningEN": "She is going home.",
+     "noteDE": "a → ä",
+     "noteFA": "a → ä",
+     "noteEN": "a → ä"
+    },
+    {
+     "id": "ex-3",
+     "german": "Siehst du den Bus?",
+     "meaningFA": "اتوبوس را می‌بینی؟",
+     "meaningEN": "Do you see the bus?",
+     "noteDE": "e → ie",
+     "noteFA": "e → ie",
+     "noteEN": "e → ie"
+    },
+    {
+     "id": "ex-4",
+     "german": "Mein Sohn schläft noch.",
+     "meaningFA": "پسرم هنوز خواب است.",
+     "meaningEN": "My son is still asleep.",
+     "noteDE": "a → ä",
+     "noteFA": "a → ä",
+     "noteEN": "a → ä"
+    },
+    {
+     "id": "ex-5",
+     "german": "Meine Schwester läuft jeden Morgen im Park.",
+     "meaningFA": "خواهرم هر روز صبح در پارک می‌دود.",
+     "meaningEN": "My sister runs in the park every morning.",
+     "noteDE": "au → äu",
+     "noteFA": "au → äu",
+     "noteEN": "au → äu"
+    },
+    {
+     "id": "ex-6",
+     "german": "Hilfst du mir bitte?",
+     "meaningFA": "لطفاً کمکم می‌کنی؟",
+     "meaningEN": "Will you help me, please?",
+     "noteDE": "e → i",
+     "noteFA": "e → i",
+     "noteEN": "e → i"
+    },
+    {
+     "id": "ex-7",
+     "german": "Mein Mann kommt um sechs nach Hause.",
+     "meaningFA": "شوهرم ساعت شش به خانه می‌آید.",
+     "meaningEN": "My husband comes home at six.",
+     "noteDE": "kein Wechsel",
+     "noteFA": "بدون تغییر",
+     "noteEN": "no change"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Mit Vokalwechsel",
+     "titleFA": "با تغییر صدا",
+     "titleEN": "With vowel change",
+     "style": "simple",
+     "columns": [
+      "Infinitiv",
+      "ich",
+      "du",
+      "er/sie/es"
+     ],
+     "rows": [
+      {
+       "rowLabel": "fahren",
+       "cells": [
+        "fahre",
+        "fährst",
+        "fährt"
+       ]
+      },
+      {
+       "rowLabel": "tragen",
+       "cells": [
+        "trage",
+        "trägst",
+        "trägt"
+       ]
+      },
+      {
+       "rowLabel": "schlafen",
+       "cells": [
+        "schlafe",
+        "schläfst",
+        "schläft"
+       ]
+      },
+      {
+       "rowLabel": "lassen",
+       "cells": [
+        "lasse",
+        "lässt",
+        "lässt"
+       ]
+      },
+      {
+       "rowLabel": "sprechen",
+       "cells": [
+        "spreche",
+        "sprichst",
+        "spricht"
+       ]
+      },
+      {
+       "rowLabel": "helfen",
+       "cells": [
+        "helfe",
+        "hilfst",
+        "hilft"
+       ]
+      },
+      {
+       "rowLabel": "nehmen",
+       "cells": [
+        "nehme",
+        "nimmst",
+        "nimmt"
+       ]
+      },
+      {
+       "rowLabel": "essen",
+       "cells": [
+        "esse",
+        "isst",
+        "isst"
+       ]
+      },
+      {
+       "rowLabel": "vergessen",
+       "cells": [
+        "vergesse",
+        "vergisst",
+        "vergisst"
+       ]
+      },
+      {
+       "rowLabel": "sehen",
+       "cells": [
+        "sehe",
+        "siehst",
+        "sieht"
+       ]
+      },
+      {
+       "rowLabel": "lesen",
+       "cells": [
+        "lese",
+        "liest",
+        "liest"
+       ]
+      },
+      {
+       "rowLabel": "empfehlen",
+       "cells": [
+        "empfehle",
+        "empfiehlst",
+        "empfiehlt"
+       ]
+      },
+      {
+       "rowLabel": "laufen",
+       "cells": [
+        "laufe",
+        "läufst",
+        "läuft"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Ohne Vokalwechsel",
+     "titleFA": "بدون تغییر صدا",
+     "titleEN": "Without vowel change",
+     "style": "simple",
+     "columns": [
+      "Infinitiv",
+      "ich",
+      "du",
+      "er/sie/es"
+     ],
+     "rows": [
+      {
+       "rowLabel": "bleiben",
+       "cells": [
+        "bleibe",
+        "bleibst",
+        "bleibt"
+       ]
+      },
+      {
+       "rowLabel": "trinken",
+       "cells": [
+        "trinke",
+        "trinkst",
+        "trinkt"
+       ]
+      },
+      {
+       "rowLabel": "kommen",
+       "cells": [
+        "komme",
+        "kommst",
+        "kommt"
+       ]
+      },
+      {
+       "rowLabel": "gehen",
+       "cells": [
+        "gehe",
+        "gehst",
+        "geht"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "konjugation-praesens",
+    "regelmaessige-verben",
+    "unregelmaessige-verben"
+   ],
+   "exerciseSlugs": [
+    "ex-unreg-1",
+    "ex-unreg-2",
+    "ex-unregpr-1",
+    "ex-unregpr-2",
+    "ex-unregpr-3",
+    "ex-unregpr-4",
+    "ex-unregpr-5",
+    "ex-unregpr-6",
+    "ex-unregpr-7",
+    "ex-unregpr-8",
+    "ex-unregpr-9"
+   ]
+  },
+  {
+   "id": "partizip-unregelmaessig",
+   "slug": "partizip-unregelmaessig",
+   "titleDE": "Partizip II: gesprochen, gebracht, bekommen",
+   "titleFA": "ساخت Partizip II: gesprochen، gebracht، bekommen",
+   "titleEN": "Partizip II: gesprochen, gebracht, bekommen",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Starke Verben: ge-…-en",
+     "headingFA": "فعل قوی: ge-…-en",
+     "headingEN": "Strong verbs: ge-…-en",
+     "bodyDE": "Das Partizip endet auf -en. Der Vokal ist manchmal neu (sprechen – gesprochen, bleiben – geblieben), manchmal wie im Infinitiv (fahren – gefahren).",
+     "bodyFA": "آخر Partizip همیشه -en است. صدا گاهی عوض می‌شود (sprechen – gesprochen، bleiben – geblieben) و گاهی مثل مصدر می‌ماند (fahren – gefahren).",
+     "bodyEN": "The participle ends in -en. The vowel is sometimes new (sprechen – gesprochen, bleiben – geblieben), sometimes the same as in the infinitive (fahren – gefahren)."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Gemischte Verben: ge-…-t",
+     "headingFA": "فعل مختلط: ge-…-t",
+     "headingEN": "Mixed verbs: ge-…-t",
+     "bodyDE": "Neuer Vokal, aber die Endung -t wie bei regelmäßigen Verben: denken – gedacht, bringen – gebracht, kennen – gekannt.",
+     "bodyFA": "صدا عوض می‌شود، ولی آخرش مثل فعل باقاعده -t است: denken – gedacht، bringen – gebracht، kennen – gekannt.",
+     "bodyEN": "New vowel, but the ending -t like regular verbs: denken – gedacht, bringen – gebracht, kennen – gekannt."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Untrennbare Vorsilbe: kein 'ge'",
+     "headingFA": "پیشوند جدانشدنی: بدون ge",
+     "headingEN": "Inseparable prefix: no 'ge'",
+     "bodyDE": "Nach be-, emp-, ent-, er-, ge-, miss-, ver-, zer- kommt kein 'ge' dazu: bekommen – bekommen, verstehen – verstanden, erfahren – erfahren. Falsch ist 'begekommen' oder 'vergestanden'.",
+     "bodyFA": "بعد از be-، emp-، ent-، er-، ge-، miss-، ver-، zer- دیگر ge نمی‌آید: bekommen – bekommen، verstehen – verstanden، erfahren – erfahren. شکل‌هایی مثل «begekommen» یا «vergestanden» غلط‌اند.",
+     "bodyEN": "After be-, emp-, ent-, er-, ge-, miss-, ver-, zer- no 'ge' is added: bekommen – bekommen, verstehen – verstanden, erfahren – erfahren. 'begekommen' or 'vergestanden' are wrong."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Trennbare Vorsilbe: 'ge' in der Mitte",
+     "headingFA": "پیشوند جداشدنی: ge وسط",
+     "headingEN": "Separable prefix: 'ge' in the middle",
+     "bodyDE": "'ge' steht zwischen Vorsilbe und Verb: ankommen – angekommen, mitbringen – mitgebracht, einschlafen – eingeschlafen, aufstehen – aufgestanden.",
+     "bodyFA": "«ge» بین پیشوند و فعل می‌آید: ankommen – angekommen، mitbringen – mitgebracht، einschlafen – eingeschlafen، aufstehen – aufgestanden.",
+     "bodyEN": "'ge' goes between prefix and verb: ankommen – angekommen, mitbringen – mitgebracht, einschlafen – eingeschlafen, aufstehen – aufgestanden."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich habe bekommen, was ich wollte.",
+     "meaningFA": "چیزی را که می‌خواستم گرفتم.",
+     "meaningEN": "I got what I wanted.",
+     "noteDE": "untrennbar: kein 'ge'",
+     "noteFA": "جدانشدنی: بدون ge",
+     "noteEN": "inseparable: no 'ge'"
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich habe das nicht verstanden.",
+     "meaningFA": "این را نفهمیدم.",
+     "meaningEN": "I didn't understand that.",
+     "noteDE": "untrennbar: kein 'ge'",
+     "noteFA": "جدانشدنی: بدون ge",
+     "noteEN": "inseparable: no 'ge'"
+    },
+    {
+     "id": "ex-3",
+     "german": "Hast du deine Mutter angerufen?",
+     "meaningFA": "به مادرت زنگ زدی؟",
+     "meaningEN": "Did you call your mother?",
+     "noteDE": "trennbar: an-ge-rufen",
+     "noteFA": "جداشدنی: an-ge-rufen",
+     "noteEN": "separable: an-ge-rufen"
+    },
+    {
+     "id": "ex-4",
+     "german": "Wir haben lange gesprochen.",
+     "meaningFA": "مدت زیادی حرف زدیم.",
+     "meaningEN": "We talked for a long time.",
+     "noteDE": "stark",
+     "noteFA": "قوی",
+     "noteEN": "strong"
+    },
+    {
+     "id": "ex-5",
+     "german": "Sie hat Kuchen mitgebracht.",
+     "meaningFA": "او کیک با خودش آورده.",
+     "meaningEN": "She brought some cake.",
+     "noteDE": "gemischt, trennbar",
+     "noteFA": "مختلط، جداشدنی",
+     "noteEN": "mixed, separable"
+    },
+    {
+     "id": "ex-6",
+     "german": "Daran habe ich nicht gedacht.",
+     "meaningFA": "به این فکر نکرده بودم.",
+     "meaningEN": "I didn't think of that.",
+     "noteDE": "gemischt",
+     "noteFA": "مختلط",
+     "noteEN": "mixed"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "So wird das Partizip II gebaut",
+     "titleFA": "Partizip II این‌طور ساخته می‌شود",
+     "titleEN": "How the Partizip II is built",
+     "style": "simple",
+     "columns": [
+      "Bau",
+      "Infinitiv",
+      "Partizip II"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ge-…-en",
+       "cells": [
+        "fahren",
+        "gefahren"
+       ]
+      },
+      {
+       "rowLabel": "ge-…-en",
+       "cells": [
+        "sprechen",
+        "gesprochen"
+       ]
+      },
+      {
+       "rowLabel": "ge-…-en",
+       "cells": [
+        "bleiben",
+        "geblieben"
+       ]
+      },
+      {
+       "rowLabel": "ge-…-t",
+       "cells": [
+        "denken",
+        "gedacht"
+       ]
+      },
+      {
+       "rowLabel": "ge-…-t",
+       "cells": [
+        "bringen",
+        "gebracht"
+       ]
+      },
+      {
+       "rowLabel": "ge-…-t",
+       "cells": [
+        "kennen",
+        "gekannt"
+       ]
+      },
+      {
+       "rowLabel": "ohne ge",
+       "cells": [
+        "bekommen",
+        "bekommen"
+       ]
+      },
+      {
+       "rowLabel": "ohne ge",
+       "cells": [
+        "verstehen",
+        "verstanden"
+       ]
+      },
+      {
+       "rowLabel": "ohne ge",
+       "cells": [
+        "erfahren",
+        "erfahren"
+       ]
+      },
+      {
+       "rowLabel": "-ge- in der Mitte",
+       "cells": [
+        "ankommen",
+        "angekommen"
+       ]
+      },
+      {
+       "rowLabel": "-ge- in der Mitte",
+       "cells": [
+        "mitbringen",
+        "mitgebracht"
+       ]
+      },
+      {
+       "rowLabel": "-ge- in der Mitte",
+       "cells": [
+        "einschlafen",
+        "eingeschlafen"
+       ]
+      },
+      {
+       "rowLabel": "-ge- in der Mitte",
+       "cells": [
+        "aufstehen",
+        "aufgestanden"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "perfekt",
+    "unregelmaessige-verben",
+    "trennbar-perfekt",
+    "perfekt-haben-oder-sein"
+   ],
+   "exerciseSlugs": [
+    "ex-unregpart-1",
+    "ex-unregpart-2",
+    "ex-unregpart-3",
+    "ex-unregpart-4",
+    "ex-unregpart-5",
+    "ex-unregpart-6",
+    "ex-unregpart-7",
+    "ex-unregpart-8",
+    "ex-unregpart-9"
+   ]
+  },
+  {
+   "id": "perfekt-haben-oder-sein",
+   "slug": "perfekt-haben-oder-sein",
+   "titleDE": "Perfekt: haben oder sein?",
+   "titleFA": "Perfekt: haben یا sein؟",
+   "titleEN": "Perfect: haben or sein?",
+   "levels": [
+    "A2"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Frage 1: Gibt es ein Akkusativobjekt?",
+     "headingFA": "سؤال ۱: مفعول مستقیم دارد؟",
+     "headingEN": "Question 1: Is there an accusative object?",
+     "bodyDE": "Ja ⇒ haben: Ich habe das Buch gelesen. Auch 'mich', 'dich', 'sich' zählt: Wir haben uns gefreut.",
+     "bodyFA": "اگر مفعول Akkusativ دارد ⇐ haben: Ich habe das Buch gelesen. ضمیر mich، dich، sich هم حساب می‌شود، پس فعل‌های انعکاسی haben می‌گیرند: Wir haben uns gefreut.",
+     "bodyEN": "Yes ⇒ haben: Ich habe das Buch gelesen. 'mich', 'dich', 'sich' count too, so reflexive verbs take haben: Wir haben uns gefreut."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Frage 2: Neuer Ort oder neuer Zustand?",
+     "headingFA": "سؤال ۲: جا یا حالت عوض می‌شود؟",
+     "headingEN": "Question 2: New place or new state?",
+     "bodyDE": "Ja ⇒ sein. Neuer Ort: gehen, fahren, fliegen, kommen, laufen, rennen, reiten, steigen, fallen. Neuer Zustand: einschlafen, aufwachsen, sterben, aussterben, verschwinden, werden.",
+     "bodyFA": "اگر مفعول ندارد و جا یا حالت عوض می‌شود ⇐ sein. جای تازه: gehen، fahren، fliegen، kommen، laufen، rennen، reiten، steigen، fallen. حالت تازه: einschlafen، aufwachsen، sterben، aussterben، verschwinden، werden.",
+     "bodyEN": "Yes ⇒ sein. New place: gehen, fahren, fliegen, kommen, laufen, rennen, reiten, steigen, fallen. New state: einschlafen, aufwachsen, sterben, aussterben, verschwinden, werden."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Zweimal nein? Dann 'haben'",
+     "headingFA": "هر دو جواب نه؟ پس haben",
+     "headingEN": "Two times no? Then 'haben'",
+     "bodyDE": "schlafen, liegen, sitzen und stehen beschreiben keine Veränderung: Er hat geschlafen. Ich habe lange gesessen. Die meisten Verben haben 'haben'.",
+     "bodyFA": "در schlafen، liegen، sitzen و stehen هیچ‌چیز عوض نمی‌شود: Er hat geschlafen. Ich habe lange gesessen. بیشتر فعل‌ها با haben می‌آیند؛ اگر واقعاً نمی‌دانی، haben احتمالش بیشتر است.",
+     "bodyEN": "schlafen, liegen, sitzen and stehen describe no change: Er hat geschlafen. Ich habe lange gesessen. Most verbs take 'haben'; if you really don't know, haben is the better guess."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Zwei Ausnahmen: sein und bleiben",
+     "headingFA": "دو استثنا: sein و bleiben",
+     "headingEN": "Two exceptions: sein and bleiben",
+     "bodyDE": "Nichts bewegt sich, trotzdem 'sein': Ich bin krank gewesen. Ich bin zu Hause geblieben.",
+     "bodyFA": "هیچ حرکت یا تغییری نیست، ولی با sein می‌آیند: Ich bin krank gewesen. (مریض بودم.) Ich bin zu Hause geblieben. (در خانه ماندم.)",
+     "bodyEN": "Nothing moves or changes, yet they take 'sein': Ich bin krank gewesen. (I was ill.) Ich bin zu Hause geblieben. (I stayed at home.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich bin gestern nach Berlin gefahren.",
+     "meaningFA": "دیروز به برلین رفتم.",
+     "meaningEN": "I went to Berlin yesterday.",
+     "noteDE": "neuer Ort",
+     "noteFA": "جای تازه",
+     "noteEN": "new place"
+    },
+    {
+     "id": "ex-2",
+     "german": "Er hat das Buch gelesen.",
+     "meaningFA": "او کتاب را خواند.",
+     "meaningEN": "He read the book.",
+     "noteDE": "Akkusativobjekt",
+     "noteFA": "مفعول Akkusativ",
+     "noteEN": "accusative object"
+    },
+    {
+     "id": "ex-3",
+     "german": "Er ist um 23 Uhr eingeschlafen.",
+     "meaningFA": "ساعت ۲۳ خوابش برد.",
+     "meaningEN": "He fell asleep at 11 pm.",
+     "noteDE": "neuer Zustand",
+     "noteFA": "حالت تازه",
+     "noteEN": "new state"
+    },
+    {
+     "id": "ex-4",
+     "german": "Er hat acht Stunden geschlafen.",
+     "meaningFA": "هشت ساعت خوابید.",
+     "meaningEN": "He slept for eight hours.",
+     "noteDE": "keine Veränderung",
+     "noteFA": "بدون تغییر",
+     "noteEN": "no change"
+    },
+    {
+     "id": "ex-5",
+     "german": "Das Kind ist auf dem Land aufgewachsen.",
+     "meaningFA": "بچه در روستا بزرگ شد.",
+     "meaningEN": "The child grew up in the country.",
+     "noteDE": "neuer Zustand",
+     "noteFA": "حالت تازه",
+     "noteEN": "new state"
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir haben uns sehr gefreut.",
+     "meaningFA": "خیلی خوشحال شدیم.",
+     "meaningEN": "We were very happy.",
+     "noteDE": "sich ⇒ haben",
+     "noteFA": "sich ⇒ haben",
+     "noteEN": "sich ⇒ haben"
+    },
+    {
+     "id": "ex-7",
+     "german": "Ich bin zu Hause geblieben.",
+     "meaningFA": "در خانه ماندم.",
+     "meaningEN": "I stayed at home.",
+     "noteDE": "Ausnahme",
+     "noteFA": "استثنا",
+     "noteEN": "exception"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "haben oder sein?",
+     "titleFA": "haben یا sein؟",
+     "titleEN": "haben or sein?",
+     "style": "simple",
+     "columns": [
+      "Perfekt mit",
+      "Wann?",
+      "Verben"
+     ],
+     "rows": [
+      {
+       "rowLabel": "haben",
+       "cells": [
+        "mit Akkusativ",
+        "sehen, lesen, essen, nehmen"
+       ]
+      },
+      {
+       "rowLabel": "haben",
+       "cells": [
+        "mit 'sich'",
+        "sich freuen, sich erholen, sich erinnern"
+       ]
+      },
+      {
+       "rowLabel": "haben",
+       "cells": [
+        "keine Veränderung",
+        "schlafen, liegen, stehen, sitzen"
+       ]
+      },
+      {
+       "rowLabel": "sein",
+       "cells": [
+        "neuer Ort",
+        "gehen, fahren, fliegen, kommen"
+       ]
+      },
+      {
+       "rowLabel": "sein",
+       "cells": [
+        "neuer Zustand",
+        "einschlafen, sterben, wachsen, werden"
+       ]
+      },
+      {
+       "rowLabel": "sein",
+       "cells": [
+        "Ausnahme",
+        "sein, bleiben"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "perfekt",
+    "partizip-unregelmaessig",
+    "perfekt-haben-und-sein"
+   ],
+   "exerciseSlugs": [
+    "ex-unreghs-1",
+    "ex-unreghs-2",
+    "ex-unreghs-3",
+    "ex-unreghs-4",
+    "ex-unreghs-5",
+    "ex-unreghs-6",
+    "ex-unreghs-7",
+    "ex-unreghs-8",
+    "ex-unreghs-9"
+   ]
+  },
+  {
+   "id": "sein-haben-werden-wissen",
+   "slug": "sein-haben-werden-wissen",
+   "titleDE": "Ganz unregelmäßig: sein, haben, werden, wissen, tun",
+   "titleFA": "کاملاً بی‌قاعده: sein، haben، werden، wissen، tun",
+   "titleEN": "Fully Irregular: sein, haben, werden, wissen, tun",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Diese Verben passen in kein Muster",
+     "headingFA": "این فعل‌ها در هیچ الگویی جا نمی‌شوند",
+     "headingEN": "These verbs fit no pattern",
+     "bodyDE": "sein, haben, werden, wissen und tun lernst du am besten einzeln. Bei 'sein' ändert sich sogar das ganze Wort: bin – war – gewesen.",
+     "bodyFA": "sein، haben، werden، wissen و tun را بهتر است جدا حفظ کنی. در sein حتی کل کلمه عوض می‌شود: bin – war – gewesen.",
+     "bodyEN": "sein, haben, werden, wissen and tun are best learned one by one. With 'sein' the whole word changes: bin – war – gewesen."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "wissen: wie ein Modalverb",
+     "headingFA": "wissen: مثل فعل‌های وجهی",
+     "headingEN": "wissen: like a modal verb",
+     "bodyDE": "Bei 'ich' und 'er' gibt es keine Endung: ich weiß, er weiß – genau wie ich kann, er kann. Im Plural: wir wissen, ihr wisst.",
+     "bodyFA": "برای ich و er هیچ پایانی ندارد: ich weiß، er weiß؛ درست مثل ich kann، er kann. در جمع: wir wissen، ihr wisst.",
+     "bodyEN": "With 'ich' and 'er' there is no ending: ich weiß, er weiß – just like ich kann, er kann. Plural: wir wissen, ihr wisst."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "In der Vergangenheit: war und hatte",
+     "headingFA": "در گذشته: war و hatte",
+     "headingEN": "In the past: war and hatte",
+     "bodyDE": "Bei 'sein' und 'haben' benutzt man auch beim Sprechen meistens das Präteritum: Ich war krank. Ich hatte keine Zeit.",
+     "bodyFA": "برای sein و haben در گفت‌وگو هم معمولاً Präteritum می‌آید، نه Perfekt: Ich war krank. (مریض بودم.) Ich hatte keine Zeit. (وقت نداشتم.)",
+     "bodyEN": "With 'sein' and 'haben' people mostly use the Präteritum, even in conversation: Ich war krank. (I was ill.) Ich hatte keine Zeit. (I had no time.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "gehen und tun",
+     "headingFA": "gehen و tun",
+     "headingEN": "gehen and tun",
+     "bodyDE": "gehen – ging – gegangen sieht sehr unregelmäßig aus, die Endungen sind aber normal. tun: ich tue, du tust, er tut – tat – getan. Genauso: wehtun, leidtun (Es tut mir leid).",
+     "bodyFA": "gehen – ging – gegangen خیلی فرق می‌کند، ولی پایان‌هایش عادی است. tun: ich tue، du tust، er tut – tat – getan. همین‌طور wehtun و leidtun: Es tut mir leid. (متأسفم.)",
+     "bodyEN": "gehen – ging – gegangen looks very irregular, but its endings are normal. tun: ich tue, du tust, er tut – tat – getan. Likewise wehtun, leidtun: Es tut mir leid. (I'm sorry.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich war gestern in der Stadt.",
+     "meaningFA": "دیروز در شهر بودم.",
+     "meaningEN": "I was in town yesterday."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich hatte früher ein Auto.",
+     "meaningFA": "قبلاً یک ماشین داشتم.",
+     "meaningEN": "I used to have a car."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ich bin gestern früh nach Hause gegangen.",
+     "meaningFA": "دیروز زود به خانه رفتم.",
+     "meaningEN": "I went home early yesterday."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich weiß es nicht.",
+     "meaningFA": "نمی‌دانم.",
+     "meaningEN": "I don't know."
+    },
+    {
+     "id": "ex-5",
+     "german": "Mein Bruder wird Arzt.",
+     "meaningFA": "برادرم پزشک می‌شود.",
+     "meaningEN": "My brother is going to be a doctor."
+    },
+    {
+     "id": "ex-6",
+     "german": "Mir tat der Kopf weh.",
+     "meaningFA": "سرم درد می‌کرد.",
+     "meaningEN": "My head hurt."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Präsens",
+     "titleFA": "زمان حال",
+     "titleEN": "Present",
+     "style": "simple",
+     "columns": [
+      "",
+      "sein",
+      "haben",
+      "werden",
+      "wissen",
+      "tun"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "bin",
+        "habe",
+        "werde",
+        "weiß",
+        "tue"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "bist",
+        "hast",
+        "wirst",
+        "weißt",
+        "tust"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "ist",
+        "hat",
+        "wird",
+        "weiß",
+        "tut"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "sind",
+        "haben",
+        "werden",
+        "wissen",
+        "tun"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "seid",
+        "habt",
+        "werdet",
+        "wisst",
+        "tut"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "sind",
+        "haben",
+        "werden",
+        "wissen",
+        "tun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Präteritum und Partizip II",
+     "titleFA": "Präteritum و Partizip II",
+     "titleEN": "Präteritum and Partizip II",
+     "style": "simple",
+     "columns": [
+      "",
+      "sein",
+      "haben",
+      "werden",
+      "wissen",
+      "tun"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "war",
+        "hatte",
+        "wurde",
+        "wusste",
+        "tat"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "warst",
+        "hattest",
+        "wurdest",
+        "wusstest",
+        "tatst"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "war",
+        "hatte",
+        "wurde",
+        "wusste",
+        "tat"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "waren",
+        "hatten",
+        "wurden",
+        "wussten",
+        "taten"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "wart",
+        "hattet",
+        "wurdet",
+        "wusstet",
+        "tatet"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "waren",
+        "hatten",
+        "wurden",
+        "wussten",
+        "taten"
+       ]
+      },
+      {
+       "rowLabel": "Partizip II",
+       "cells": [
+        "ist gewesen",
+        "hat gehabt",
+        "ist geworden",
+        "hat gewusst",
+        "hat getan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-3",
+     "titleDE": "Zum Vergleich: Modalverben im Präsens",
+     "titleFA": "برای مقایسه: فعل‌های وجهی در زمان حال",
+     "titleEN": "For comparison: modal verbs in the present",
+     "style": "simple",
+     "columns": [
+      "",
+      "können",
+      "müssen",
+      "sollen",
+      "wollen",
+      "dürfen",
+      "mögen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "kann",
+        "muss",
+        "soll",
+        "will",
+        "darf",
+        "mag"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "kannst",
+        "musst",
+        "sollst",
+        "willst",
+        "darfst",
+        "magst"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "kann",
+        "muss",
+        "soll",
+        "will",
+        "darf",
+        "mag"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "können",
+        "müssen",
+        "sollen",
+        "wollen",
+        "dürfen",
+        "mögen"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "könnt",
+        "müsst",
+        "sollt",
+        "wollt",
+        "dürft",
+        "mögt"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "können",
+        "müssen",
+        "sollen",
+        "wollen",
+        "dürfen",
+        "mögen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "verb-sein",
+    "verb-haben",
+    "modalverben",
+    "unregelmaessige-verben"
+   ],
+   "exerciseSlugs": [
+    "ex-unregganz-1",
+    "ex-unregganz-2",
+    "ex-unregganz-3",
+    "ex-unregganz-4",
+    "ex-unregganz-5",
+    "ex-unregganz-6",
+    "ex-unregganz-7",
+    "ex-unregganz-8",
+    "ex-unregganz-9"
+   ]
+  },
+  {
+   "id": "wissen-oder-kennen",
+   "slug": "wissen-oder-kennen",
+   "titleDE": "wissen oder kennen?",
+   "titleFA": "wissen یا kennen؟",
+   "titleEN": "wissen or kennen?",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "kennen: Person, Ort, Sache",
+     "headingFA": "kennen: آدم، جا، چیز",
+     "headingEN": "kennen: person, place, thing",
+     "bodyDE": "Nach 'kennen' steht immer ein Akkusativobjekt: Ich kenne Herrn Müller. Kennst du Graz? Wir kennen das Lied.",
+     "bodyFA": "kennen یعنی «شناختن، آشنا بودن». بعدش همیشه یک مفعول Akkusativ می‌آید: Ich kenne Herrn Müller. Kennst du Graz? Wir kennen das Lied.",
+     "bodyEN": "kennen means to be familiar with someone or something. It always has an accusative object: Ich kenne Herrn Müller. Kennst du Graz? Wir kennen das Lied."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "wissen: Information",
+     "headingFA": "wissen: اطلاعات",
+     "headingEN": "wissen: information",
+     "bodyDE": "Nach 'wissen' steht oft ein Nebensatz: Ich weiß, wo er wohnt. Oder ein kleines Wort: Ich weiß das. Ich weiß es nicht.",
+     "bodyFA": "wissen یعنی «دانستن». بعدش معمولاً یک جمله می‌آید (با wo، wann، dass، ob …): Ich weiß, wo er wohnt. یا یک کلمه‌ی کوتاه: Ich weiß das. Ich weiß es nicht.",
+     "bodyEN": "wissen means to know a fact. It is often followed by a clause (wo, wann, dass, ob …): Ich weiß, wo er wohnt. Or by a small word: Ich weiß das. Ich weiß es nicht."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Und 'können'?",
+     "headingFA": "و können؟",
+     "headingEN": "And 'können'?",
+     "bodyDE": "Für Sprachen und Fähigkeiten benutzt man 'können': Ich kann Deutsch. Sie kann gut schwimmen.",
+     "bodyFA": "برای زبان و مهارت نه wissen می‌آید و نه kennen، بلکه können: Ich kann Deutsch. (آلمانی بلدم.) Sie kann gut schwimmen. (خوب شنا بلد است.)",
+     "bodyEN": "For languages and skills use neither of them but 'können': Ich kann Deutsch. (I know German.) Sie kann gut schwimmen. (She can swim well.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Die Formen",
+     "headingFA": "شکل‌ها",
+     "headingEN": "The forms",
+     "bodyDE": "kennen – kannte – hat gekannt. wissen – wusste – hat gewusst. Für den ersten Kontakt sagt man 'kennenlernen': Wir haben uns in Wien kennengelernt.",
+     "bodyFA": "kennen – kannte – hat gekannt. wissen – wusste – hat gewusst. برای «آشنا شدن» kennenlernen می‌گویند: Wir haben uns in Wien kennengelernt.",
+     "bodyEN": "kennen – kannte – hat gekannt. wissen – wusste – hat gewusst. For getting to know someone use 'kennenlernen': Wir haben uns in Wien kennengelernt."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich kenne Herrn Müller.",
+     "meaningFA": "آقای مولر را می‌شناسم.",
+     "meaningEN": "I know Mr Müller."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich weiß, wo er wohnt.",
+     "meaningFA": "می‌دانم کجا زندگی می‌کند.",
+     "meaningEN": "I know where he lives."
+    },
+    {
+     "id": "ex-3",
+     "german": "Kennst du ein gutes Restaurant?",
+     "meaningFA": "رستوران خوبی می‌شناسی؟",
+     "meaningEN": "Do you know a good restaurant?"
+    },
+    {
+     "id": "ex-4",
+     "german": "Weißt du, wie spät es ist?",
+     "meaningFA": "می‌دانی ساعت چند است؟",
+     "meaningEN": "Do you know what time it is?"
+    },
+    {
+     "id": "ex-5",
+     "german": "Das wusste ich nicht.",
+     "meaningFA": "این را نمی‌دانستم.",
+     "meaningEN": "I didn't know that."
+    },
+    {
+     "id": "ex-6",
+     "german": "Meine Tochter kann schon gut Deutsch.",
+     "meaningFA": "دخترم دیگر خوب آلمانی بلد است.",
+     "meaningEN": "My daughter already knows German well."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Was steht nach dem Verb?",
+     "titleFA": "بعد از فعل چه می‌آید؟",
+     "titleEN": "What follows the verb?",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "danach",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "kennen",
+       "cells": [
+        "Person",
+        "Ich kenne deinen Bruder."
+       ]
+      },
+      {
+       "rowLabel": "kennen",
+       "cells": [
+        "Ort",
+        "Ich kenne Salzburg gut."
+       ]
+      },
+      {
+       "rowLabel": "kennen",
+       "cells": [
+        "Sache",
+        "Kennst du den Film?"
+       ]
+      },
+      {
+       "rowLabel": "wissen",
+       "cells": [
+        "Nebensatz",
+        "Ich weiß, dass er kommt."
+       ]
+      },
+      {
+       "rowLabel": "wissen",
+       "cells": [
+        "das, es, nichts, viel",
+        "Ich weiß nichts."
+       ]
+      },
+      {
+       "rowLabel": "können",
+       "cells": [
+        "Sprache, Fähigkeit",
+        "Ich kann Englisch."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "indirekte-fragesaetze",
+    "gemischte-verben",
+    "sein-haben-werden-wissen"
+   ],
+   "exerciseSlugs": [
+    "ex-unregwk-1",
+    "ex-unregwk-2",
+    "ex-unregwk-3",
+    "ex-unregwk-4",
+    "ex-unregwk-5",
+    "ex-unregwk-6",
+    "ex-unregwk-7",
+    "ex-unregwk-8",
+    "ex-unregwk-9"
+   ]
+  },
+  {
+   "id": "praeteritum-unregelmaessig",
+   "slug": "praeteritum-unregelmaessig",
+   "titleDE": "Präteritum: ich ging, du gingst, sie brachten",
+   "titleFA": "Präteritum فعل‌های بی‌قاعده: ich ging، du gingst، sie brachten",
+   "titleEN": "Präteritum: ich ging, du gingst, sie brachten",
+   "levels": [
+    "B1"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Starke Verben: 'ich' und 'er' ohne Endung",
+     "headingFA": "فعل قوی: ich و er بدون پایان",
+     "headingEN": "Strong verbs: 'ich' and 'er' without ending",
+     "bodyDE": "Der Vokal ist neu, die Endungen sind: ich ging, du gingst, er ging, wir gingen, ihr gingt, sie gingen. 'ich' und 'er' sind immer gleich.",
+     "bodyFA": "صدا عوض می‌شود و پایان‌ها این‌هاست: ich ging، du gingst، er ging، wir gingen، ihr gingt، sie gingen. شکل ich و er همیشه یکی است و هیچ پایانی ندارد (نه «er gingt»).",
+     "bodyEN": "The vowel is new and the endings are: ich ging, du gingst, er ging, wir gingen, ihr gingt, sie gingen. 'ich' and 'er' are always the same and have no ending (not 'er gingt')."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Gemischte Verben und Modalverben: mit -te",
+     "headingFA": "فعل مختلط و وجهی: با -te",
+     "headingEN": "Mixed and modal verbs: with -te",
+     "bodyDE": "Hier kommt die Endung der regelmäßigen Verben dazu: ich brachte, du brachtest, wir brachten. Ebenso: dachte, kannte, wusste, konnte, musste.",
+     "bodyFA": "اینجا پایان فعل‌های باقاعده هم اضافه می‌شود: ich brachte، du brachtest، wir brachten. همین‌طور: dachte، kannte، wusste، konnte، musste.",
+     "bodyEN": "Here the regular endings are added: ich brachte, du brachtest, wir brachten. Likewise: dachte, kannte, wusste, konnte, musste."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Ein 'e' zum Sprechen",
+     "headingFA": "یک e برای راحتی تلفظ",
+     "headingEN": "An extra 'e' for pronunciation",
+     "bodyDE": "Endet der Stamm auf -d oder -t, steht bei 'ihr' ein 'e': ihr fandet, ihr hieltet. Bei 'du' hört man beides: du fandst oder du fandest.",
+     "bodyFA": "اگر ریشه به -d یا -t ختم شود، برای ihr یک e می‌آید: ihr fandet، ihr hieltet. برای du هر دو شکل هست: du fandst یا du fandest.",
+     "bodyEN": "If the stem ends in -d or -t, 'ihr' gets an 'e': ihr fandet, ihr hieltet. With 'du' both forms exist: du fandst or du fandest."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Wann benutzt man es?",
+     "headingFA": "کی به کار می‌رود؟",
+     "headingEN": "When is it used?",
+     "bodyDE": "In Berichten, Geschichten und Zeitungen. Beim Sprechen nimmt man meistens das Perfekt – außer bei sein, haben, Modalverben und oft bei 'es gab', 'ich wusste', 'ich dachte'.",
+     "bodyFA": "در گزارش، داستان و روزنامه. در گفت‌وگو معمولاً Perfekt می‌آید، به‌جز sein، haben، فعل‌های وجهی و خیلی وقت‌ها es gab، ich wusste و ich dachte.",
+     "bodyEN": "In reports, stories and newspapers. In conversation people mostly use the perfect, except with sein, haben, modal verbs and often 'es gab', 'ich wusste', 'ich dachte'."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Gestern trank ich zu viel Kaffee.",
+     "meaningFA": "دیروز زیادی قهوه خوردم.",
+     "meaningEN": "Yesterday I drank too much coffee."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Zug kam pünktlich an.",
+     "meaningFA": "قطار سر وقت رسید.",
+     "meaningEN": "The train arrived on time."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ihr fandet den Weg sofort.",
+     "meaningFA": "شما فوراً راه را پیدا کردید.",
+     "meaningEN": "You found the way immediately."
+    },
+    {
+     "id": "ex-4",
+     "german": "Damals gab es hier kein Internet.",
+     "meaningFA": "آن زمان اینجا اینترنت نبود.",
+     "meaningEN": "Back then there was no internet here."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich dachte, du bist krank.",
+     "meaningFA": "فکر کردم مریضی.",
+     "meaningEN": "I thought you were ill."
+    },
+    {
+     "id": "ex-6",
+     "german": "Die Gäste blieben bis Mitternacht.",
+     "meaningFA": "مهمان‌ها تا نیمه‌شب ماندند.",
+     "meaningEN": "The guests stayed until midnight."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Endungen im Präteritum",
+     "titleFA": "پایان‌ها در Präteritum",
+     "titleEN": "Endings in the Präteritum",
+     "style": "simple",
+     "columns": [
+      "",
+      "gehen",
+      "kommen",
+      "finden",
+      "bringen",
+      "können"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "ging",
+        "kam",
+        "fand",
+        "brachte",
+        "konnte"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "gingst",
+        "kamst",
+        "fandest",
+        "brachtest",
+        "konntest"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "ging",
+        "kam",
+        "fand",
+        "brachte",
+        "konnte"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "gingen",
+        "kamen",
+        "fanden",
+        "brachten",
+        "konnten"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "gingt",
+        "kamt",
+        "fandet",
+        "brachtet",
+        "konntet"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "gingen",
+        "kamen",
+        "fanden",
+        "brachten",
+        "konnten"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "praeteritum",
+    "ablaut-gruppen",
+    "gemischte-verben"
+   ],
+   "exerciseSlugs": [
+    "ex-unregprt-1",
+    "ex-unregprt-2",
+    "ex-unregprt-3",
+    "ex-unregprt-4",
+    "ex-unregprt-5",
+    "ex-unregprt-6",
+    "ex-unregprt-7",
+    "ex-unregprt-8",
+    "ex-unregprt-9"
+   ]
+  },
+  {
+   "id": "ablaut-gruppen",
+   "slug": "ablaut-gruppen",
+   "titleDE": "Lautgruppen: trinken – trank – getrunken",
+   "titleFA": "گروه‌های صدا (Ablaut): trinken – trank – getrunken",
+   "titleEN": "Vowel Groups: trinken – trank – getrunken",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Verben in Gruppen lernen",
+     "headingFA": "فعل‌ها را گروهی یاد بگیر",
+     "headingEN": "Learn verbs in groups",
+     "bodyDE": "Starke Verben wechseln ihren Vokal nicht zufällig. 'i-a-u' heißt: i im Infinitiv, a im Präteritum, u im Partizip II. Kennst du trinken – trank – getrunken, dann kannst du auch finden – fand – gefunden.",
+     "bodyFA": "صدای فعل‌های قوی اتفاقی عوض نمی‌شود. «i-a-u» یعنی در مصدر i، در Präteritum a و در Partizip II u. اگر trinken – trank – getrunken را بلدی، finden – fand – gefunden را هم بلدی.",
+     "bodyEN": "Strong verbs do not change their vowel at random. 'i-a-u' means: i in the infinitive, a in the Präteritum, u in the Partizip II. If you know trinken – trank – getrunken, you also know finden – fand – gefunden."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Die größten Gruppen",
+     "headingFA": "بزرگ‌ترین گروه‌ها",
+     "headingEN": "The biggest groups",
+     "bodyDE": "In diesem Deck sind es: e-a-o (23 Verben), a-ie-a (15), ie-o-o (15), e-a-e (14), ei-ie-ie (13), a-u-a (13), o-a-o (11), i-a-u (10), ei-i-i (7), e-i-a (6). Fang mit den großen an.",
+     "bodyFA": "در همین دک: e-a-o (۲۳ فعل)، a-ie-a (۱۵)، ie-o-o (۱۵)، e-a-e (۱۴)، ei-ie-ie (۱۳)، a-u-a (۱۳)، o-a-o (۱۱)، i-a-u (۱۰)، ei-i-i (۷)، e-i-a (۶). از گروه‌های بزرگ شروع کن.",
+     "bodyEN": "In this deck: e-a-o (23 verbs), a-ie-a (15), ie-o-o (15), e-a-e (14), ei-ie-ie (13), a-u-a (13), o-a-o (11), i-a-u (10), ei-i-i (7), e-i-a (6). Start with the big ones."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Leicht zu verwechseln",
+     "headingFA": "راحت اشتباه می‌شوند",
+     "headingEN": "Easy to confuse",
+     "bodyDE": "ei-ie-ie hat ein langes ie: bleiben – blieb – geblieben. ei-i-i hat ein kurzes i, danach steht ein doppelter Konsonant: streiten – stritt – gestritten. Und: e-a-e (lesen – gelesen), aber e-a-o (nehmen – genommen).",
+     "bodyFA": "ei-ie-ie صدای کشیده دارد: bleiben – blieb – geblieben. ei-i-i صدای کوتاه دارد و بعدش معمولاً حرف دوتایی می‌آید: streiten – stritt – gestritten. همین‌طور e-a-e (lesen – gelesen) با e-a-o (nehmen – genommen) فرق دارد.",
+     "bodyEN": "ei-ie-ie has a long ie: bleiben – blieb – geblieben. ei-i-i has a short i, usually followed by a double consonant: streiten – stritt – gestritten. Also: e-a-e (lesen – gelesen) versus e-a-o (nehmen – genommen)."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Die Gruppe hilft auch im Präsens",
+     "headingFA": "گروه در زمان حال هم کمک می‌کند",
+     "headingEN": "The group also helps in the present",
+     "bodyDE": "Bei a-u-a und a-ie-a wird a oft zu ä (er fährt, er schläft). Bei e-a-e und e-a-o wird e meistens zu i oder ie (er hilft, er liest). Verben mit ei, ie oder i ändern sich im Präsens nicht.",
+     "bodyFA": "در a-u-a و a-ie-a معمولاً a به ä تبدیل می‌شود (er fährt، er schläft). در e-a-e و e-a-o معمولاً e به i یا ie تبدیل می‌شود (er hilft، er liest). فعل‌های با ei، ie یا i در زمان حال عوض نمی‌شوند.",
+     "bodyEN": "In a-u-a and a-ie-a, a often becomes ä (er fährt, er schläft). In e-a-e and e-a-o, e mostly becomes i or ie (er hilft, er liest). Verbs with ei, ie or i do not change in the present."
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Nicht jedes Verb hat eine Gruppe",
+     "headingFA": "هر فعلی گروه ندارد",
+     "headingEN": "Not every verb has a group",
+     "bodyDE": "bringen, denken und kennen sind gemischt. sein, haben, werden, tun, wissen und die Modalverben lernst du einzeln. In der Liste dieses Decks steht die Lautgruppe unter jeder Karte.",
+     "bodyFA": "bringen، denken و kennen مختلط‌اند. sein، haben، werden، tun، wissen و فعل‌های وجهی را جدا یاد می‌گیری. در فهرست همین دک، گروه صدای هر فعل زیر کارتش نوشته شده است.",
+     "bodyEN": "bringen, denken and kennen are mixed. sein, haben, werden, tun, wissen and the modal verbs are learned individually. In this deck's list the vowel group is shown under each card."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Sie hat mir eine lange Nachricht geschrieben.",
+     "meaningFA": "او برایم پیام بلندی نوشت.",
+     "meaningEN": "She wrote me a long message.",
+     "noteDE": "ei-ie-ie",
+     "noteFA": "ei-ie-ie",
+     "noteEN": "ei-ie-ie"
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir haben den Schlüssel gefunden.",
+     "meaningFA": "کلید را پیدا کردیم.",
+     "meaningEN": "We found the key.",
+     "noteDE": "i-a-u",
+     "noteFA": "i-a-u",
+     "noteEN": "i-a-u"
+    },
+    {
+     "id": "ex-3",
+     "german": "Mein Handy ist verschwunden.",
+     "meaningFA": "موبایلم ناپدید شده.",
+     "meaningEN": "My phone has disappeared.",
+     "noteDE": "i-a-u",
+     "noteFA": "i-a-u",
+     "noteEN": "i-a-u"
+    },
+    {
+     "id": "ex-4",
+     "german": "Die beiden haben sich gestritten.",
+     "meaningFA": "آن دو با هم دعوا کردند.",
+     "meaningEN": "The two of them had an argument.",
+     "noteDE": "ei-i-i",
+     "noteFA": "ei-i-i",
+     "noteEN": "ei-i-i"
+    },
+    {
+     "id": "ex-5",
+     "german": "Unsere Mannschaft hat das Spiel verloren.",
+     "meaningFA": "تیم ما بازی را باخت.",
+     "meaningEN": "Our team lost the match.",
+     "noteDE": "ie-o-o",
+     "noteFA": "ie-o-o",
+     "noteEN": "ie-o-o"
+    },
+    {
+     "id": "ex-6",
+     "german": "Wer hat dir geholfen?",
+     "meaningFA": "کی به تو کمک کرد؟",
+     "meaningEN": "Who helped you?",
+     "noteDE": "e-a-o",
+     "noteFA": "e-a-o",
+     "noteEN": "e-a-o"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die Lautgruppen",
+     "titleFA": "گروه‌های صدا",
+     "titleEN": "The vowel groups",
+     "style": "simple",
+     "columns": [
+      "Gruppe",
+      "Infinitiv – Präteritum – Partizip II"
+     ],
+     "rows": [
+      {
+       "rowLabel": "a-u-a",
+       "cells": [
+        "fahren – fuhr – gefahren"
+       ]
+      },
+      {
+       "rowLabel": "a-u-a",
+       "cells": [
+        "tragen – trug – getragen"
+       ]
+      },
+      {
+       "rowLabel": "a-u-a",
+       "cells": [
+        "wachsen – wuchs – gewachsen"
+       ]
+      },
+      {
+       "rowLabel": "a-u-a",
+       "cells": [
+        "waschen – wusch – gewaschen"
+       ]
+      },
+      {
+       "rowLabel": "a-ie-a",
+       "cells": [
+        "fallen – fiel – gefallen"
+       ]
+      },
+      {
+       "rowLabel": "a-ie-a",
+       "cells": [
+        "halten – hielt – gehalten"
+       ]
+      },
+      {
+       "rowLabel": "a-ie-a",
+       "cells": [
+        "schlafen – schlief – geschlafen"
+       ]
+      },
+      {
+       "rowLabel": "a-ie-a",
+       "cells": [
+        "lassen – ließ – gelassen"
+       ]
+      },
+      {
+       "rowLabel": "e-a-e",
+       "cells": [
+        "sehen – sah – gesehen"
+       ]
+      },
+      {
+       "rowLabel": "e-a-e",
+       "cells": [
+        "lesen – las – gelesen"
+       ]
+      },
+      {
+       "rowLabel": "e-a-e",
+       "cells": [
+        "essen – aß – gegessen"
+       ]
+      },
+      {
+       "rowLabel": "e-a-e",
+       "cells": [
+        "vergessen – vergaß – vergessen"
+       ]
+      },
+      {
+       "rowLabel": "e-a-o",
+       "cells": [
+        "sprechen – sprach – gesprochen"
+       ]
+      },
+      {
+       "rowLabel": "e-a-o",
+       "cells": [
+        "helfen – half – geholfen"
+       ]
+      },
+      {
+       "rowLabel": "e-a-o",
+       "cells": [
+        "treffen – traf – getroffen"
+       ]
+      },
+      {
+       "rowLabel": "e-a-o",
+       "cells": [
+        "sterben – starb – gestorben"
+       ]
+      },
+      {
+       "rowLabel": "e-a-o",
+       "cells": [
+        "nehmen – nahm – genommen"
+       ]
+      },
+      {
+       "rowLabel": "e-a-o",
+       "cells": [
+        "werfen – warf – geworfen"
+       ]
+      },
+      {
+       "rowLabel": "ei-ie-ie",
+       "cells": [
+        "bleiben – blieb – geblieben"
+       ]
+      },
+      {
+       "rowLabel": "ei-ie-ie",
+       "cells": [
+        "schreiben – schrieb – geschrieben"
+       ]
+      },
+      {
+       "rowLabel": "ei-ie-ie",
+       "cells": [
+        "steigen – stieg – gestiegen"
+       ]
+      },
+      {
+       "rowLabel": "ei-ie-ie",
+       "cells": [
+        "scheinen – schien – geschienen"
+       ]
+      },
+      {
+       "rowLabel": "ei-i-i",
+       "cells": [
+        "reiten – ritt – geritten"
+       ]
+      },
+      {
+       "rowLabel": "ei-i-i",
+       "cells": [
+        "streiten – stritt – gestritten"
+       ]
+      },
+      {
+       "rowLabel": "ei-i-i",
+       "cells": [
+        "leiden – litt – gelitten"
+       ]
+      },
+      {
+       "rowLabel": "ei-i-i",
+       "cells": [
+        "beißen – biss – gebissen"
+       ]
+      },
+      {
+       "rowLabel": "i-a-u",
+       "cells": [
+        "finden – fand – gefunden"
+       ]
+      },
+      {
+       "rowLabel": "i-a-u",
+       "cells": [
+        "trinken – trank – getrunken"
+       ]
+      },
+      {
+       "rowLabel": "i-a-u",
+       "cells": [
+        "verschwinden – verschwand – verschwunden"
+       ]
+      },
+      {
+       "rowLabel": "i-a-o",
+       "cells": [
+        "beginnen – begann – begonnen"
+       ]
+      },
+      {
+       "rowLabel": "i-a-o",
+       "cells": [
+        "gewinnen – gewann – gewonnen"
+       ]
+      },
+      {
+       "rowLabel": "i-a-o",
+       "cells": [
+        "schwimmen – schwamm – geschwommen"
+       ]
+      },
+      {
+       "rowLabel": "ie-o-o",
+       "cells": [
+        "fliegen – flog – geflogen"
+       ]
+      },
+      {
+       "rowLabel": "ie-o-o",
+       "cells": [
+        "schließen – schloss – geschlossen"
+       ]
+      },
+      {
+       "rowLabel": "ie-o-o",
+       "cells": [
+        "verlieren – verlor – verloren"
+       ]
+      },
+      {
+       "rowLabel": "ie-o-o",
+       "cells": [
+        "ziehen – zog – gezogen"
+       ]
+      },
+      {
+       "rowLabel": "o-a-o",
+       "cells": [
+        "kommen – kam – gekommen"
+       ]
+      },
+      {
+       "rowLabel": "o-a-o",
+       "cells": [
+        "bekommen – bekam – bekommen"
+       ]
+      },
+      {
+       "rowLabel": "e-i-a",
+       "cells": [
+        "gehen – ging – gegangen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "unregelmaessige-verben",
+    "praeteritum-unregelmaessig",
+    "verbfamilien"
+   ],
+   "exerciseSlugs": [
+    "ex-unregabl-1",
+    "ex-unregabl-2",
+    "ex-unregabl-3",
+    "ex-unregabl-4",
+    "ex-unregabl-5",
+    "ex-unregabl-6",
+    "ex-unregabl-7",
+    "ex-unregabl-8",
+    "ex-unregabl-9",
+    "ex-unregabl-10"
+   ]
+  },
+  {
+   "id": "gemischte-verben",
+   "slug": "gemischte-verben",
+   "titleDE": "Gemischte Verben: bringen, denken, kennen, nennen, rennen",
+   "titleFA": "فعل‌های مختلط: bringen، denken، kennen، nennen، rennen",
+   "titleEN": "Mixed Verbs: bringen, denken, kennen, nennen, rennen",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Halb stark, halb regelmäßig",
+     "headingFA": "نیمه قوی، نیمه باقاعده",
+     "headingEN": "Half strong, half regular",
+     "bodyDE": "Gemischte Verben wechseln den Vokal wie starke Verben, haben aber die Endungen der regelmäßigen: kennen – kannte – gekannt. Das Partizip endet auf -t, nie auf -en.",
+     "bodyFA": "فعل مختلط مثل فعل قوی صدایش عوض می‌شود، ولی پایان‌هایش مثل فعل باقاعده است: kennen – kannte – gekannt. آخر Partizip همیشه -t است، هرگز -en.",
+     "bodyEN": "Mixed verbs change their vowel like strong verbs but take the regular endings: kennen – kannte – gekannt. The participle ends in -t, never in -en."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Eine kurze Liste",
+     "headingFA": "یک فهرست کوتاه",
+     "headingEN": "A short list",
+     "bodyDE": "Es gibt nur wenige, aber man braucht sie jeden Tag: bringen, denken, kennen, nennen, rennen, brennen. Dazu kommen wissen und die Modalverben mit einem ähnlichen Muster: wusste, konnte.",
+     "bodyFA": "تعدادشان کم است ولی هر روز لازم می‌شوند: bringen، denken، kennen، nennen، rennen، brennen. wissen و فعل‌های وجهی هم الگوی مشابهی دارند: wusste، konnte.",
+     "bodyEN": "There are only a few, but you need them every day: bringen, denken, kennen, nennen, rennen, brennen. wissen and the modal verbs follow a similar pattern: wusste, konnte."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "bringen und denken: ein 'ch'",
+     "headingFA": "bringen و denken: با ch",
+     "headingEN": "bringen and denken: a 'ch'",
+     "bodyDE": "Bei zwei Verben ändern sich auch die Konsonanten: bringen – brachte – gebracht, denken – dachte – gedacht.",
+     "bodyFA": "در این دو فعل حرف‌های بی‌صدا هم عوض می‌شوند: bringen – brachte – gebracht، denken – dachte – gedacht.",
+     "bodyEN": "In these two verbs the consonants change as well: bringen – brachte – gebracht, denken – dachte – gedacht."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Mit Vorsilbe genauso",
+     "headingFA": "با پیشوند هم همین‌طور",
+     "headingEN": "The same with a prefix",
+     "bodyDE": "mitbringen – mitgebracht, verbringen – verbracht, nachdenken – nachgedacht, erkennen – erkannt, ernennen – ernannt.",
+     "bodyFA": "mitbringen – mitgebracht، verbringen – verbracht، nachdenken – nachgedacht، erkennen – erkannt، ernennen – ernannt.",
+     "bodyEN": "mitbringen – mitgebracht, verbringen – verbracht, nachdenken – nachgedacht, erkennen – erkannt, ernennen – ernannt."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Er brachte seiner Frau Blumen.",
+     "meaningFA": "برای همسرش گل آورد.",
+     "meaningEN": "He brought his wife flowers."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich habe oft an dich gedacht.",
+     "meaningFA": "خیلی به تو فکر کردم.",
+     "meaningEN": "I often thought of you."
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir kannten uns schon lange.",
+     "meaningFA": "ما مدت‌ها بود همدیگر را می‌شناختیم.",
+     "meaningEN": "We had known each other for a long time."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie nannten ihren Sohn Emil.",
+     "meaningFA": "اسم پسرشان را امیل گذاشتند.",
+     "meaningEN": "They named their son Emil."
+    },
+    {
+     "id": "ex-5",
+     "german": "Das Kind ist über die Straße gerannt.",
+     "meaningFA": "بچه از خیابان دوید آن طرف.",
+     "meaningEN": "The child ran across the street."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wo habt ihr den Urlaub verbracht?",
+     "meaningFA": "تعطیلات را کجا گذراندید؟",
+     "meaningEN": "Where did you spend your holiday?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die gemischten Verben",
+     "titleFA": "فعل‌های مختلط",
+     "titleEN": "The mixed verbs",
+     "style": "simple",
+     "columns": [
+      "Infinitiv",
+      "Präteritum (er)",
+      "Partizip II"
+     ],
+     "rows": [
+      {
+       "rowLabel": "bringen",
+       "cells": [
+        "brachte",
+        "gebracht"
+       ]
+      },
+      {
+       "rowLabel": "denken",
+       "cells": [
+        "dachte",
+        "gedacht"
+       ]
+      },
+      {
+       "rowLabel": "kennen",
+       "cells": [
+        "kannte",
+        "gekannt"
+       ]
+      },
+      {
+       "rowLabel": "nennen",
+       "cells": [
+        "nannte",
+        "genannt"
+       ]
+      },
+      {
+       "rowLabel": "rennen",
+       "cells": [
+        "rannte",
+        "ist gerannt"
+       ]
+      },
+      {
+       "rowLabel": "brennen",
+       "cells": [
+        "brannte",
+        "gebrannt"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "wissen-oder-kennen",
+    "ablaut-gruppen",
+    "praeteritum-unregelmaessig"
+   ],
+   "exerciseSlugs": [
+    "ex-unregmix-1",
+    "ex-unregmix-2",
+    "ex-unregmix-3",
+    "ex-unregmix-4",
+    "ex-unregmix-5",
+    "ex-unregmix-6",
+    "ex-unregmix-7",
+    "ex-unregmix-8",
+    "ex-unregmix-9"
+   ]
+  },
+  {
+   "id": "verbfamilien",
+   "slug": "verbfamilien",
+   "titleDE": "Verbfamilien: ankommen wie kommen",
+   "titleFA": "خانواده‌ی فعل‌ها: ankommen مثل kommen",
+   "titleEN": "Verb Families: ankommen like kommen",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Ein Verb lernen, zehn können",
+     "headingFA": "یک فعل یاد بگیر، ده تا بلد باش",
+     "headingEN": "Learn one verb, know ten",
+     "bodyDE": "Ein Verb mit Vorsilbe hat dieselben Formen wie das einfache Verb: kommen – kam – gekommen, also ankommen – kam an – angekommen. verstehen geht wie stehen, unterschreiben wie schreiben.",
+     "bodyFA": "فعل پیشونددار همان شکل‌های فعل ساده را دارد: kommen – kam – gekommen، پس ankommen – kam an – angekommen. verstehen مثل stehen است و unterschreiben مثل schreiben.",
+     "bodyEN": "A verb with a prefix has the same forms as the simple verb: kommen – kam – gekommen, so ankommen – kam an – angekommen. verstehen works like stehen, unterschreiben like schreiben."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Nur 'ge' ist anders",
+     "headingFA": "فقط ge فرق می‌کند",
+     "headingEN": "Only 'ge' is different",
+     "bodyDE": "Trennbar: 'ge' in der Mitte (abgefahren). Untrennbar: kein 'ge' (erfahren). Der Vokal bleibt in der ganzen Familie gleich.",
+     "bodyFA": "جداشدنی: ge وسط می‌آید (abgefahren). جدانشدنی: ge ندارد (erfahren). صدا در همه‌ی خانواده یکی است.",
+     "bodyEN": "Separable: 'ge' in the middle (abgefahren). Inseparable: no 'ge' (erfahren). The vowel stays the same in the whole family."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Das Hilfsverb kann wechseln",
+     "headingFA": "فعل کمکی ممکن است عوض شود",
+     "headingEN": "The auxiliary can change",
+     "bodyDE": "Es kommt auf die Bedeutung an. kommen: Ich bin gekommen. bekommen ist keine Bewegung und hat ein Objekt: Ich habe ein Paket bekommen. stehen: hat gestanden, aber aufstehen: ist aufgestanden.",
+     "bodyFA": "به معنی بستگی دارد. kommen: Ich bin gekommen. ولی bekommen حرکت نیست و مفعول دارد: Ich habe ein Paket bekommen. stehen با haben می‌آید، ولی aufstehen با sein: Ich bin aufgestanden.",
+     "bodyEN": "It depends on the meaning. kommen: Ich bin gekommen. But bekommen is not a movement and has an object: Ich habe ein Paket bekommen. stehen takes haben, but aufstehen takes sein: Ich bin aufgestanden."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Vorsicht: ähnlich, aber nicht verwandt",
+     "headingFA": "حواست باشد: شبیه ولی ناهم‌خانواده",
+     "headingEN": "Careful: similar but not related",
+     "bodyDE": "Einige Verben sehen verwandt aus, sind es aber nicht: beantragen und beauftragen gehören nicht zu 'tragen', sondern zu 'der Antrag' und 'der Auftrag'. Sie sind regelmäßig: beantragt, beauftragt.",
+     "bodyFA": "بعضی فعل‌ها فقط شبیه‌اند: beantragen و beauftragen از tragen نیستند، از der Antrag و der Auftrag ساخته شده‌اند و باقاعده‌اند: beantragt، beauftragt.",
+     "bodyEN": "Some verbs only look related: beantragen and beauftragen do not belong to 'tragen' but to 'der Antrag' and 'der Auftrag'. They are regular: beantragt, beauftragt."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich habe ein Paket bekommen.",
+     "meaningFA": "یک بسته دریافت کردم.",
+     "meaningEN": "I received a parcel.",
+     "noteDE": "kommen-Familie, aber 'haben'",
+     "noteFA": "خانواده‌ی kommen، ولی با haben",
+     "noteEN": "kommen family, but 'haben'"
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Bus ist schon abgefahren.",
+     "meaningFA": "اتوبوس دیگر رفته.",
+     "meaningEN": "The bus has already left.",
+     "noteDE": "fahren-Familie",
+     "noteFA": "خانواده‌ی fahren",
+     "noteEN": "fahren family"
+    },
+    {
+     "id": "ex-3",
+     "german": "Mein Kollege hat die Aufgabe übernommen.",
+     "meaningFA": "همکارم کار را به عهده گرفت.",
+     "meaningEN": "My colleague took over the task.",
+     "noteDE": "nehmen-Familie",
+     "noteFA": "خانواده‌ی nehmen",
+     "noteEN": "nehmen family"
+    },
+    {
+     "id": "ex-4",
+     "german": "Mein Computer ist kaputtgegangen.",
+     "meaningFA": "کامپیوترم خراب شد.",
+     "meaningEN": "My computer broke.",
+     "noteDE": "gehen-Familie",
+     "noteFA": "خانواده‌ی gehen",
+     "noteEN": "gehen family"
+    },
+    {
+     "id": "ex-5",
+     "german": "Wir haben den Abend zusammen verbracht.",
+     "meaningFA": "شب را با هم گذراندیم.",
+     "meaningEN": "We spent the evening together.",
+     "noteDE": "bringen-Familie",
+     "noteFA": "خانواده‌ی bringen",
+     "noteEN": "bringen family"
+    },
+    {
+     "id": "ex-6",
+     "german": "Diesen Fehler habe ich übersehen.",
+     "meaningFA": "این اشتباه از چشمم افتاد.",
+     "meaningEN": "I overlooked this mistake.",
+     "noteDE": "sehen-Familie",
+     "noteFA": "خانواده‌ی sehen",
+     "noteEN": "sehen family"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Sechs große Familien",
+     "titleFA": "شش خانواده‌ی بزرگ",
+     "titleEN": "Six big families",
+     "style": "simple",
+     "columns": [
+      "Grundverb",
+      "Familie"
+     ],
+     "rows": [
+      {
+       "rowLabel": "fahren – fuhr – gefahren",
+       "cells": [
+        "abfahren, losfahren, wegfahren, zurückfahren, erfahren"
+       ]
+      },
+      {
+       "rowLabel": "kommen – kam – gekommen",
+       "cells": [
+        "ankommen, zurückkommen, mitkommen, vorbeikommen, hinzukommen, reinkommen, weiterkommen, bekommen"
+       ]
+      },
+      {
+       "rowLabel": "nehmen – nahm – genommen",
+       "cells": [
+        "abnehmen, annehmen, aufnehmen, einnehmen, mitnehmen, übernehmen, unternehmen, zunehmen, zurücknehmen"
+       ]
+      },
+      {
+       "rowLabel": "gehen – ging – gegangen",
+       "cells": [
+        "weggehen, ausgehen, zurückgehen, weitergehen, kaputtgehen"
+       ]
+      },
+      {
+       "rowLabel": "bringen – brachte – gebracht",
+       "cells": [
+        "mitbringen, beibringen, zurückbringen, verbringen"
+       ]
+      },
+      {
+       "rowLabel": "sehen – sah – gesehen",
+       "cells": [
+        "ansehen, fernsehen, wiedersehen, übersehen, voraussehen"
+       ]
+      },
+      {
+       "rowLabel": "empfehlen – empfahl – empfohlen",
+       "cells": [
+        "weiterempfehlen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "ablaut-gruppen",
+    "partizip-unregelmaessig",
+    "trennbar-oder-untrennbar"
+   ],
+   "exerciseSlugs": [
+    "ex-unregfam-1",
+    "ex-unregfam-2",
+    "ex-unregfam-3",
+    "ex-unregfam-4",
+    "ex-unregfam-5",
+    "ex-unregfam-6",
+    "ex-unregfam-7",
+    "ex-unregfam-8",
+    "ex-unregfam-9"
+   ]
+  },
+  {
+   "id": "zwei-partizipien",
+   "slug": "zwei-partizipien",
+   "titleDE": "geworden oder worden? gekonnt oder können?",
+   "titleFA": "geworden یا worden؟ gekonnt یا können؟",
+   "titleEN": "geworden or worden? gekonnt or können?",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "werden als Vollverb: geworden",
+     "headingFA": "werden به معنی «شدن»: geworden",
+     "headingEN": "werden as a main verb: geworden",
+     "bodyDE": "'werden' mit einem Nomen oder Adjektiv hat das Partizip 'geworden': Er ist Arzt geworden. Es ist kalt geworden.",
+     "bodyFA": "وقتی werden خودش فعل اصلی است (با اسم یا صفت: چیزی شدن)، Partizip آن geworden است: Er ist Arzt geworden. Es ist kalt geworden.",
+     "bodyEN": "When 'werden' is the main verb (with a noun or adjective), its participle is 'geworden': Er ist Arzt geworden. Es ist kalt geworden."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "werden im Passiv: worden",
+     "headingFA": "werden در مجهول: worden",
+     "headingEN": "werden in the passive: worden",
+     "bodyDE": "Steht schon ein anderes Partizip im Satz, fällt 'ge' weg: Das Haus wurde gebaut. ⇒ Das Haus ist gebaut worden.",
+     "bodyFA": "اگر در جمله از قبل یک Partizip دیگر باشد (جمله‌ی مجهول)، ge حذف می‌شود: Das Haus wurde gebaut. ⇐ در Perfekt: Das Haus ist gebaut worden.",
+     "bodyEN": "If there is already another participle in the sentence (passive), 'ge' is dropped: Das Haus wurde gebaut. ⇒ perfect: Das Haus ist gebaut worden."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Modalverb allein: gekonnt, gemusst",
+     "headingFA": "فعل وجهی تنها: gekonnt، gemusst",
+     "headingEN": "Modal verb alone: gekonnt, gemusst",
+     "bodyDE": "Ohne zweites Verb hat das Modalverb ein normales Partizip: Ich habe das gemusst. Das habe ich nicht gewollt.",
+     "bodyFA": "اگر فعل دیگری همراهش نباشد، فعل وجهی Partizip عادی دارد: Ich habe das gemusst. Das habe ich nicht gewollt.",
+     "bodyEN": "Without a second verb the modal verb has a normal participle: Ich habe das gemusst. Das habe ich nicht gewollt."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Modalverb mit Infinitiv: zwei Infinitive",
+     "headingFA": "فعل وجهی با مصدر: دو مصدر",
+     "headingEN": "Modal verb with infinitive: two infinitives",
+     "bodyDE": "Mit einem zweiten Verb steht statt des Partizips der Infinitiv, und zwar ganz am Ende: Ich habe das tun müssen. Genauso bei 'lassen': Ich habe mein Auto reparieren lassen. Beim Sprechen ist das Präteritum einfacher: Ich musste das tun.",
+     "bodyFA": "اگر فعل دیگری همراهش باشد، به‌جای Partizip خود مصدر می‌آید، آن هم آخر جمله: Ich habe das tun müssen. برای lassen هم همین‌طور: Ich habe mein Auto reparieren lassen. در گفت‌وگو Präteritum راحت‌تر است: Ich musste das tun.",
+     "bodyEN": "With a second verb, the infinitive replaces the participle and goes to the very end: Ich habe das tun müssen. The same with 'lassen': Ich habe mein Auto reparieren lassen. In conversation the Präteritum is easier: Ich musste das tun."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Mein Sohn ist Lehrer geworden.",
+     "meaningFA": "پسرم معلم شد.",
+     "meaningEN": "My son became a teacher.",
+     "noteDE": "Vollverb",
+     "noteFA": "فعل اصلی",
+     "noteEN": "main verb"
+    },
+    {
+     "id": "ex-2",
+     "german": "Das Haus wurde gebaut.",
+     "meaningFA": "خانه ساخته شد.",
+     "meaningEN": "The house was built.",
+     "noteDE": "Passiv im Präteritum",
+     "noteFA": "مجهول در Präteritum",
+     "noteEN": "passive, Präteritum"
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Haus ist 1990 gebaut worden.",
+     "meaningFA": "خانه در سال ۱۹۹۰ ساخته شد.",
+     "meaningEN": "The house was built in 1990.",
+     "noteDE": "Passiv im Perfekt",
+     "noteFA": "مجهول در Perfekt",
+     "noteEN": "passive, perfect"
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich habe das nicht gewollt.",
+     "meaningFA": "من این را نمی‌خواستم.",
+     "meaningEN": "I didn't want that.",
+     "noteDE": "Modalverb allein",
+     "noteFA": "فعل وجهی تنها",
+     "noteEN": "modal verb alone"
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich habe lange warten müssen.",
+     "meaningFA": "مجبور شدم مدت زیادی صبر کنم.",
+     "meaningEN": "I had to wait for a long time.",
+     "noteDE": "zwei Infinitive",
+     "noteFA": "دو مصدر",
+     "noteEN": "two infinitives"
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir haben die Wohnung renovieren lassen.",
+     "meaningFA": "دادیم خانه را بازسازی کنند.",
+     "meaningEN": "We had the flat renovated.",
+     "noteDE": "lassen mit Infinitiv",
+     "noteFA": "lassen با مصدر",
+     "noteEN": "lassen with infinitive"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Modalverben: Präteritum und Partizip II",
+     "titleFA": "فعل‌های وجهی: Präteritum و Partizip II",
+     "titleEN": "Modal verbs: Präteritum and Partizip II",
+     "style": "simple",
+     "columns": [
+      "Infinitiv",
+      "Präteritum (ich/er)",
+      "Partizip II (allein)",
+      "mit Infinitiv"
+     ],
+     "rows": [
+      {
+       "rowLabel": "können",
+       "cells": [
+        "konnte",
+        "gekonnt",
+        "kommen können"
+       ]
+      },
+      {
+       "rowLabel": "müssen",
+       "cells": [
+        "musste",
+        "gemusst",
+        "kommen müssen"
+       ]
+      },
+      {
+       "rowLabel": "sollen",
+       "cells": [
+        "sollte",
+        "gesollt",
+        "kommen sollen"
+       ]
+      },
+      {
+       "rowLabel": "wollen",
+       "cells": [
+        "wollte",
+        "gewollt",
+        "kommen wollen"
+       ]
+      },
+      {
+       "rowLabel": "dürfen",
+       "cells": [
+        "durfte",
+        "gedurft",
+        "kommen dürfen"
+       ]
+      },
+      {
+       "rowLabel": "mögen",
+       "cells": [
+        "mochte",
+        "gemocht",
+        "kommen mögen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "werden: zwei Partizipien",
+     "titleFA": "werden: دو Partizip",
+     "titleEN": "werden: two participles",
+     "style": "simple",
+     "columns": [
+      "",
+      "Partizip II",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Vollverb",
+       "cells": [
+        "geworden",
+        "Es ist dunkel geworden."
+       ]
+      },
+      {
+       "rowLabel": "Passiv",
+       "cells": [
+        "worden",
+        "Ich bin eingeladen worden."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "modalverben-vertiefung",
+    "vorgangspassiv",
+    "sein-haben-werden-wissen"
+   ],
+   "exerciseSlugs": [
+    "ex-unregzwp-1",
+    "ex-unregzwp-2",
+    "ex-unregzwp-3",
+    "ex-unregzwp-4",
+    "ex-unregzwp-5",
+    "ex-unregzwp-6",
+    "ex-unregzwp-7",
+    "ex-unregzwp-8",
+    "ex-unregzwp-9"
+   ]
+  },
+  {
+   "id": "perfekt-haben-und-sein",
+   "slug": "perfekt-haben-und-sein",
+   "titleDE": "Mal haben, mal sein: gefahren, gezogen, umgezogen",
+   "titleFA": "گاهی haben، گاهی sein: gefahren، gezogen، umgezogen",
+   "titleEN": "Sometimes haben, sometimes sein: gefahren, gezogen, umgezogen",
+   "levels": [
+    "B2"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Ein Verb, zwei Hilfsverben",
+     "headingFA": "یک فعل، دو فعل کمکی",
+     "headingEN": "One verb, two auxiliaries",
+     "bodyDE": "Manche Verben gibt es mit und ohne Akkusativobjekt. Ohne Objekt (Bewegung) ⇒ sein: Ich bin nach Wien gefahren. Mit Objekt ⇒ haben: Ich habe das Auto in die Garage gefahren.",
+     "bodyFA": "بعضی فعل‌ها هم با مفعول می‌آیند و هم بدون مفعول. بدون مفعول (حرکت) ⇐ sein: Ich bin nach Wien gefahren. با مفعول ⇐ haben: Ich habe das Auto in die Garage gefahren.",
+     "bodyEN": "Some verbs exist with and without an accusative object. Without an object (movement) ⇒ sein: Ich bin nach Wien gefahren. With an object ⇒ haben: Ich habe das Auto in die Garage gefahren."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Oft ändert sich die Bedeutung",
+     "headingFA": "خیلی وقت‌ها معنی هم عوض می‌شود",
+     "headingEN": "Often the meaning changes",
+     "bodyDE": "ziehen: Wir sind nach München gezogen (neuer Wohnort). Ich habe den Wagen gezogen (mit Kraft). umziehen: Wir sind nach Graz umgezogen. Ich habe mich umgezogen (andere Kleidung).",
+     "bodyFA": "ziehen: Wir sind nach München gezogen. (به مونیخ اسباب‌کشی کردیم.) Ich habe den Wagen gezogen. (گاری را کشیدم.) umziehen: Wir sind nach Graz umgezogen. (اسباب‌کشی) Ich habe mich umgezogen. (لباس عوض کردم.)",
+     "bodyEN": "ziehen: Wir sind nach München gezogen (new home). Ich habe den Wagen gezogen (by force). umziehen: Wir sind nach Graz umgezogen. Ich habe mich umgezogen (changed clothes)."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Perfekt mit 'sein', obwohl ein Dativ da ist",
+     "headingFA": "با sein، حتی وقتی Dativ دارد",
+     "headingEN": "Perfect with 'sein' even with a dative",
+     "bodyDE": "Ein Dativ ändert nichts: Ich bin ihm gefolgt. Ich bin ihr begegnet. Das ist mir gelungen. So etwas ist mir noch nie passiert.",
+     "bodyFA": "Dativ چیزی را عوض نمی‌کند؛ فقط Akkusativ مهم است: Ich bin ihm gefolgt. Ich bin ihr begegnet. Das ist mir gelungen. So etwas ist mir noch nie passiert.",
+     "bodyEN": "A dative changes nothing; only the accusative matters: Ich bin ihm gefolgt. Ich bin ihr begegnet. Das ist mir gelungen. So etwas ist mir noch nie passiert."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "liegen, sitzen, stehen",
+     "headingFA": "liegen، sitzen، stehen",
+     "headingEN": "liegen, sitzen, stehen",
+     "bodyDE": "Im Standarddeutschen mit 'haben': Ich habe lange gesessen. (In Österreich, Süddeutschland und der Schweiz hört man auch 'sein': Ich bin lange gesessen.)",
+     "bodyFA": "در آلمانی معیار با haben: Ich habe lange gesessen. (در اتریش، جنوب آلمان و سوئیس با sein هم شنیده می‌شود: Ich bin lange gesessen.) در تمرین‌های اینجا همیشه haben درست است.",
+     "bodyEN": "In standard German with 'haben': Ich habe lange gesessen. (In Austria, southern Germany and Switzerland you also hear 'sein': Ich bin lange gesessen.) In the exercises here, haben is always correct."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wir sind nach Graz umgezogen.",
+     "meaningFA": "به گراتس اسباب‌کشی کردیم.",
+     "meaningEN": "We moved to Graz.",
+     "noteDE": "neuer Ort",
+     "noteFA": "جای تازه",
+     "noteEN": "new place"
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich habe mich schnell umgezogen.",
+     "meaningFA": "زود لباسم را عوض کردم.",
+     "meaningEN": "I changed my clothes quickly.",
+     "noteDE": "mich = Akkusativ",
+     "noteFA": "mich = Akkusativ",
+     "noteEN": "mich = Akkusativ"
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir sind nach München gezogen.",
+     "meaningFA": "به مونیخ اسباب‌کشی کردیم.",
+     "meaningEN": "We moved to Munich.",
+     "noteDE": "neuer Ort",
+     "noteFA": "جای تازه",
+     "noteEN": "new place"
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich habe den Wagen gezogen.",
+     "meaningFA": "گاری را کشیدم.",
+     "meaningEN": "I pulled the cart.",
+     "noteDE": "Akkusativobjekt",
+     "noteFA": "مفعول Akkusativ",
+     "noteEN": "accusative object"
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich habe das Auto in die Garage gefahren.",
+     "meaningFA": "ماشین را به گاراژ بردم.",
+     "meaningEN": "I drove the car into the garage.",
+     "noteDE": "Akkusativobjekt",
+     "noteFA": "مفعول Akkusativ",
+     "noteEN": "accusative object"
+    },
+    {
+     "id": "ex-6",
+     "german": "Der Hund ist mir bis nach Hause gefolgt.",
+     "meaningFA": "سگ تا خانه دنبالم آمد.",
+     "meaningEN": "The dog followed me all the way home.",
+     "noteDE": "Dativ ändert nichts",
+     "noteFA": "Dativ چیزی را عوض نمی‌کند",
+     "noteEN": "the dative changes nothing"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zwei Bedeutungen, zwei Hilfsverben",
+     "titleFA": "دو معنی، دو فعل کمکی",
+     "titleEN": "Two meanings, two auxiliaries",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "mit sein",
+      "mit haben"
+     ],
+     "rows": [
+      {
+       "rowLabel": "fahren",
+       "cells": [
+        "Ich bin nach Wien gefahren.",
+        "Ich habe den Bus gefahren."
+       ]
+      },
+      {
+       "rowLabel": "fliegen",
+       "cells": [
+        "Wir sind nach Rom geflogen.",
+        "Der Pilot hat die Maschine geflogen."
+       ]
+      },
+      {
+       "rowLabel": "ziehen",
+       "cells": [
+        "Sie ist aufs Land gezogen.",
+        "Er hat einen Zahn gezogen."
+       ]
+      },
+      {
+       "rowLabel": "umziehen",
+       "cells": [
+        "Wir sind umgezogen.",
+        "Ich habe mich umgezogen."
+       ]
+      },
+      {
+       "rowLabel": "ausziehen",
+       "cells": [
+        "Er ist zu Hause ausgezogen.",
+        "Er hat die Jacke ausgezogen."
+       ]
+      },
+      {
+       "rowLabel": "brechen",
+       "cells": [
+        "Das Eis ist gebrochen.",
+        "Er hat sein Wort gebrochen."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "perfekt-haben-oder-sein",
+    "stark-oder-schwach",
+    "reflexiv-bedeutungswechsel"
+   ],
+   "exerciseSlugs": [
+    "ex-unregbed-1",
+    "ex-unregbed-2",
+    "ex-unregbed-3",
+    "ex-unregbed-4",
+    "ex-unregbed-5",
+    "ex-unregbed-6",
+    "ex-unregbed-7",
+    "ex-unregbed-8",
+    "ex-unregbed-9"
+   ]
+  },
+  {
+   "id": "stark-oder-schwach",
+   "slug": "stark-oder-schwach",
+   "titleDE": "Stark oder schwach? hing – hängte, erschrak – erschreckte",
+   "titleFA": "قوی یا باقاعده؟ hing – hängte، erschrak – erschreckte",
+   "titleEN": "Strong or Weak? hing – hängte, erschrak – erschreckte",
+   "levels": [
+    "B2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Ein Infinitiv, zwei Verben",
+     "headingFA": "یک مصدر، دو فعل",
+     "headingEN": "One infinitive, two verbs",
+     "bodyDE": "Einige Verben haben zwei Reihen von Formen: eine starke und eine regelmäßige (schwache). Meistens entscheidet die Bedeutung, welche richtig ist.",
+     "bodyFA": "بعضی فعل‌ها دو ردیف شکل دارند: یکی قوی و یکی باقاعده (schwach). معمولاً معنی تعیین می‌کند کدام درست است.",
+     "bodyEN": "Some verbs have two sets of forms: a strong one and a regular (weak) one. Usually the meaning decides which is correct."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Ohne Objekt stark, mit Objekt schwach",
+     "headingFA": "بدون مفعول قوی، با مفعول باقاعده",
+     "headingEN": "Strong without an object, weak with one",
+     "bodyDE": "Das Bild hing an der Wand. – Ich hängte das Bild an die Wand. Ich erschrak. – Der Hund erschreckte mich. Das starke Verb beschreibt, was ist oder geschieht; das schwache, was jemand tut.",
+     "bodyFA": "Das Bild hing an der Wand. (عکس به دیوار بود.) Ich hängte das Bild an die Wand. (عکس را به دیوار زدم.) Ich erschrak. (ترسیدم.) Der Hund erschreckte mich. (سگ مرا ترساند.) شکل قوی می‌گوید چه هست یا چه می‌شود؛ شکل باقاعده می‌گوید کسی چه می‌کند.",
+     "bodyEN": "Das Bild hing an der Wand. (The picture was hanging.) – Ich hängte das Bild an die Wand. (I hung the picture.) Ich erschrak. (I got a fright.) – Der Hund erschreckte mich. (The dog scared me.) The strong form says what is or happens; the weak one what someone does."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Ganz andere Bedeutung",
+     "headingFA": "معنی کاملاً متفاوت",
+     "headingEN": "A completely different meaning",
+     "bodyDE": "schaffen: Der Künstler schuf ein Werk (neu machen), aber: Ich schaffte die Prüfung (Erfolg haben). bewegen: Was bewog dich dazu? (Grund), aber: Er bewegte den Arm (Bewegung).",
+     "bodyFA": "schaffen: Der Künstler schuf ein Werk. (خلق کرد) ولی Ich schaffte die Prüfung. (از پسش برآمدم) bewegen: Was bewog dich dazu? (چه چیزی تو را به این کار واداشت؟) ولی Er bewegte den Arm. (دستش را تکان داد.)",
+     "bodyEN": "schaffen: Der Künstler schuf ein Werk (created), but: Ich schaffte die Prüfung (managed). bewegen: Was bewog dich dazu? (what made you do it?), but: Er bewegte den Arm (moved)."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Zwei Formen, gleiche Bedeutung",
+     "headingFA": "دو شکل، یک معنی",
+     "headingEN": "Two forms, same meaning",
+     "bodyDE": "Bei 'backen' ist die alte starke Form 'buk' selten; heute sagt man 'backte', aber weiter 'gebacken'. Bei 'senden' (schicken) sind sandte/gesandt und sendete/gesendet möglich; im Radio und Fernsehen nur 'gesendet'.",
+     "bodyFA": "در backen شکل قدیمی buk کم‌کاربرد شده؛ امروز backte می‌گویند، ولی Partizip همچنان gebacken است. senden به معنی «فرستادن» هر دو را دارد: sandte/gesandt و sendete/gesendet؛ برای پخش رادیو و تلویزیون فقط gesendet.",
+     "bodyEN": "With 'backen' the old strong form 'buk' is rare; today people say 'backte', but still 'gebacken'. With 'senden' (to send) both sandte/gesandt and sendete/gesendet are possible; for radio and TV only 'gesendet'."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Das Bild hing jahrelang im Flur.",
+     "meaningFA": "عکس سال‌ها در راهرو آویزان بود.",
+     "meaningEN": "The picture hung in the hallway for years.",
+     "noteDE": "stark",
+     "noteFA": "قوی",
+     "noteEN": "strong"
+    },
+    {
+     "id": "ex-2",
+     "german": "Sie hängte den Mantel in den Schrank.",
+     "meaningFA": "پالتو را در کمد آویزان کرد.",
+     "meaningEN": "She hung the coat in the wardrobe.",
+     "noteDE": "schwach",
+     "noteFA": "باقاعده",
+     "noteEN": "weak"
+    },
+    {
+     "id": "ex-3",
+     "german": "Ich bin furchtbar erschrocken.",
+     "meaningFA": "خیلی ترسیدم.",
+     "meaningEN": "I got a terrible fright.",
+     "noteDE": "stark",
+     "noteFA": "قوی",
+     "noteEN": "strong"
+    },
+    {
+     "id": "ex-4",
+     "german": "Du hast mich erschreckt!",
+     "meaningFA": "من را ترساندی!",
+     "meaningEN": "You scared me!",
+     "noteDE": "schwach",
+     "noteFA": "باقاعده",
+     "noteEN": "weak"
+    },
+    {
+     "id": "ex-5",
+     "german": "Mozart schuf über 600 Werke.",
+     "meaningFA": "موتسارت بیش از ۶۰۰ اثر خلق کرد.",
+     "meaningEN": "Mozart created over 600 works.",
+     "noteDE": "stark",
+     "noteFA": "قوی",
+     "noteEN": "strong"
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir haben den letzten Zug noch geschafft.",
+     "meaningFA": "به آخرین قطار رسیدیم.",
+     "meaningEN": "We just managed to catch the last train.",
+     "noteDE": "schwach",
+     "noteFA": "باقاعده",
+     "noteEN": "weak"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zwei Reihen von Formen",
+     "titleFA": "دو ردیف شکل",
+     "titleEN": "Two sets of forms",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "stark",
+      "schwach"
+     ],
+     "rows": [
+      {
+       "rowLabel": "hängen",
+       "cells": [
+        "hing – gehangen (wo?)",
+        "hängte – gehängt (wohin?)"
+       ]
+      },
+      {
+       "rowLabel": "erschrecken",
+       "cells": [
+        "erschrak – ist erschrocken (Angst bekommen)",
+        "erschreckte – hat erschreckt (Angst machen)"
+       ]
+      },
+      {
+       "rowLabel": "schaffen",
+       "cells": [
+        "schuf – geschaffen (neu machen)",
+        "schaffte – geschafft (Erfolg haben)"
+       ]
+      },
+      {
+       "rowLabel": "bewegen",
+       "cells": [
+        "bewog – bewogen (Grund sein)",
+        "bewegte – bewegt (Position ändern)"
+       ]
+      },
+      {
+       "rowLabel": "schleifen",
+       "cells": [
+        "schliff – geschliffen (scharf machen)",
+        "schleifte – geschleift (über den Boden ziehen)"
+       ]
+      },
+      {
+       "rowLabel": "wiegen",
+       "cells": [
+        "wog – gewogen (Gewicht)",
+        "wiegte – gewiegt (ein Baby schaukeln)"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "positionsverben",
+    "perfekt-haben-und-sein",
+    "ablaut-gruppen"
+   ],
+   "exerciseSlugs": [
+    "ex-unregsts-1",
+    "ex-unregsts-2",
+    "ex-unregsts-3",
+    "ex-unregsts-4",
+    "ex-unregsts-5",
+    "ex-unregsts-6",
+    "ex-unregsts-7",
+    "ex-unregsts-8",
+    "ex-unregsts-9"
+   ]
   }
  ],
  "exercises": [
   {
    "id": "ex-unreg-1",
-   "lessonSlug": "unregelmaessige-verben",
+   "lessonSlug": "unregelmaessig-praesens",
+   "key": "unregelmaessige-verben/ex-unreg-1",
    "type": "multipleChoice",
    "promptDE": "Sie ___ jeden Morgen zur Arbeit.",
    "promptFA": "کدام گزینه درست است؟",
@@ -3924,7 +6750,8 @@
   },
   {
    "id": "ex-unreg-2",
-   "lessonSlug": "unregelmaessige-verben",
+   "lessonSlug": "unregelmaessig-praesens",
+   "key": "unregelmaessige-verben/ex-unreg-2",
    "type": "fillBlank",
    "promptDE": "Ergänze die richtige Form.",
    "promptFA": "شکل درست را کامل کن.",
@@ -3952,9 +6779,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Ich helfe meinem Nachbarn.",
-    "instructionDE": "Präteritum-Form.",
-    "instructionFA": "به شکل Präteritum تبدیل کن.",
-    "instructionEN": "Transform to simple past.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
     "correctAnswer": "Ich half meinem Nachbarn."
    },
    "explanationAfterAnswerDE": "Präteritum von 'helfen' ist 'half'.",
@@ -8327,6 +11154,2577 @@
    "explanationAfterAnswerDE": "stattfinden: findet … statt.",
    "explanationAfterAnswerFA": "stattfinden: findet … statt.",
    "explanationAfterAnswerEN": "stattfinden: findet … statt."
+  },
+  {
+   "id": "ex-unregpr-1",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "multipleChoice",
+   "promptDE": "Du ___ sehr schnell.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sprechst",
+     "sprichst",
+     "spricht",
+     "sprecht"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sprechen: e → i. ('Ihr sprecht', aber 'du sprichst'.)",
+   "explanationAfterAnswerFA": "sprechen: e → i. («ihr sprecht» ولی «du sprichst».)",
+   "explanationAfterAnswerEN": "sprechen: e → i. ('ihr sprecht' but 'du sprichst'.)"
+  },
+  {
+   "id": "ex-unregpr-2",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "multipleChoice",
+   "promptDE": "Ihr ___ morgen nach Wien.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "fährt",
+     "fahrt",
+     "fährst",
+     "fahren"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Bei 'ihr' gibt es keinen Umlaut: ihr fahrt.",
+   "explanationAfterAnswerFA": "برای «ihr» هیچ تغییری نیست: ihr fahrt.",
+   "explanationAfterAnswerEN": "With 'ihr' there is no umlaut: ihr fahrt."
+  },
+  {
+   "id": "ex-unregpr-3",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Vater ___ abends die Zeitung.",
+    "correctAnswer": "liest",
+    "alternatives": [
+     "lest",
+     "lese"
+    ]
+   },
+   "explanationAfterAnswerDE": "lesen: e → ie, er liest.",
+   "explanationAfterAnswerFA": "lesen: e → ie، er liest.",
+   "explanationAfterAnswerEN": "lesen: e → ie, er liest."
+  },
+  {
+   "id": "ex-unregpr-4",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Welchen Bus ___ du?",
+    "correctAnswer": "nimmst",
+    "alternatives": [
+     "nehmst",
+     "nimmt"
+    ]
+   },
+   "explanationAfterAnswerDE": "nehmen: ich nehme, du nimmst, er nimmt.",
+   "explanationAfterAnswerFA": "nehmen: ich nehme، du nimmst، er nimmt.",
+   "explanationAfterAnswerEN": "nehmen: ich nehme, du nimmst, er nimmt."
+  },
+  {
+   "id": "ex-unregpr-5",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Oma ___ immer ihre Brille.",
+    "correctAnswer": "vergisst",
+    "alternatives": [
+     "vergesst",
+     "vergessen"
+    ]
+   },
+   "explanationAfterAnswerDE": "vergessen: e → i.",
+   "explanationAfterAnswerFA": "vergessen: e → i.",
+   "explanationAfterAnswerEN": "vergessen: e → i."
+  },
+  {
+   "id": "ex-unregpr-6",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "matching",
+   "promptDE": "Wie ändert sich der Vokal? Ordne zu.",
+   "promptFA": "صدا چطور عوض می‌شود؟ وصل کن.",
+   "promptEN": "How does the vowel change? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "schlafen",
+      "right": "a → ä"
+     },
+     {
+      "left": "helfen",
+      "right": "e → i"
+     },
+     {
+      "left": "sehen",
+      "right": "e → ie"
+     },
+     {
+      "left": "laufen",
+      "right": "au → äu"
+     },
+     {
+      "left": "trinken",
+      "right": "kein Wechsel"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "er schläft, er hilft, er sieht, er läuft – aber er trinkt.",
+   "explanationAfterAnswerFA": "er schläft، er hilft، er sieht، er läuft؛ ولی er trinkt.",
+   "explanationAfterAnswerEN": "er schläft, er hilft, er sieht, er läuft – but er trinkt."
+  },
+  {
+   "id": "ex-unregpr-7",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich trage eine Brille.",
+    "instructionDE": "Beginne mit 'Er'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Er» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Er'. Write the whole sentence.",
+    "correctAnswer": "Er trägt eine Brille."
+   },
+   "explanationAfterAnswerDE": "tragen: a → ä.",
+   "explanationAfterAnswerFA": "tragen: a → ä.",
+   "explanationAfterAnswerEN": "tragen: a → ä."
+  },
+  {
+   "id": "ex-unregpr-8",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich helfe meiner Mutter.",
+    "instructionDE": "Beginne mit 'Sara'. ('meiner Mutter' bleibt.) Schreib den ganzen Satz.",
+    "instructionFA": "با «Sara» شروع کن. («meiner Mutter» همان بماند.) کل جمله را بنویس.",
+    "instructionEN": "Start with 'Sara'. (Keep 'meiner Mutter'.) Write the whole sentence.",
+    "correctAnswer": "Sara hilft meiner Mutter."
+   },
+   "explanationAfterAnswerDE": "helfen: e → i.",
+   "explanationAfterAnswerFA": "helfen: e → i.",
+   "explanationAfterAnswerEN": "helfen: e → i."
+  },
+  {
+   "id": "ex-unregpr-9",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "lange",
+     "Vater",
+     "schläft",
+     "Mein",
+     "sehr"
+    ],
+    "correctSentence": "Mein Vater schläft sehr lange."
+   },
+   "explanationAfterAnswerDE": "schlafen: a → ä.",
+   "explanationAfterAnswerFA": "schlafen: a → ä.",
+   "explanationAfterAnswerEN": "schlafen: a → ä."
+  },
+  {
+   "id": "ex-unregform-1",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "multipleChoice",
+   "promptDE": "fahren – ___ – gefahren",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "fahrte",
+     "fuhr",
+     "fuhrte",
+     "fahr"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "fahren – fuhr – gefahren.",
+   "explanationAfterAnswerFA": "fahren – fuhr – gefahren.",
+   "explanationAfterAnswerEN": "fahren – fuhr – gefahren."
+  },
+  {
+   "id": "ex-unregform-2",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "multipleChoice",
+   "promptDE": "sehen – sah – ___",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gesehen",
+     "geseht",
+     "gesahen",
+     "gesieht"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Stark: Partizip mit -en.",
+   "explanationAfterAnswerFA": "فعل قوی: Partizip با -en.",
+   "explanationAfterAnswerEN": "Strong: participle in -en."
+  },
+  {
+   "id": "ex-unregform-3",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "matching",
+   "promptDE": "Welche Art ist das Verb? Ordne zu.",
+   "promptFA": "این فعل از کدام نوع است؟ وصل کن.",
+   "promptEN": "Which type of verb is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "kommen – kam – gekommen",
+      "right": "stark"
+     },
+     {
+      "left": "denken – dachte – gedacht",
+      "right": "gemischt"
+     },
+     {
+      "left": "müssen – musste – gemusst",
+      "right": "Modalverb"
+     },
+     {
+      "left": "spielen – spielte – gespielt",
+      "right": "regelmäßig"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "stark: -en · gemischt: neuer Vokal und -t · regelmäßig: gleicher Vokal und -t.",
+   "explanationAfterAnswerFA": "قوی: -en · مختلط: صدای تازه و -t · باقاعده: همان صدا و -t.",
+   "explanationAfterAnswerEN": "strong: -en · mixed: new vowel and -t · regular: same vowel and -t."
+  },
+  {
+   "id": "ex-unregform-4",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "matching",
+   "promptDE": "Wie heißt das Präteritum? Ordne zu.",
+   "promptFA": "Präteritum کدام است؟ وصل کن.",
+   "promptEN": "What is the Präteritum? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "finden",
+      "right": "fand"
+     },
+     {
+      "left": "schreiben",
+      "right": "schrieb"
+     },
+     {
+      "left": "trinken",
+      "right": "trank"
+     },
+     {
+      "left": "bringen",
+      "right": "brachte"
+     },
+     {
+      "left": "sein",
+      "right": "war"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Lerne immer alle drei Formen zusammen.",
+   "explanationAfterAnswerFA": "همیشه هر سه شکل را با هم یاد بگیر.",
+   "explanationAfterAnswerEN": "Always learn all three forms together."
+  },
+  {
+   "id": "ex-unregform-5",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Lehrer ___ gestern sehr leise.",
+    "correctAnswer": "sprach",
+    "alternatives": [
+     "sprechte",
+     "sprich"
+    ]
+   },
+   "explanationAfterAnswerDE": "sprechen – sprach – gesprochen.",
+   "explanationAfterAnswerFA": "sprechen – sprach – gesprochen.",
+   "explanationAfterAnswerEN": "sprechen – sprach – gesprochen."
+  },
+  {
+   "id": "ex-unregform-6",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir sehen einen Film.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Wir sahen einen Film."
+   },
+   "explanationAfterAnswerDE": "sehen – sah – gesehen.",
+   "explanationAfterAnswerFA": "sehen – sah – gesehen.",
+   "explanationAfterAnswerEN": "sehen – sah – gesehen."
+  },
+  {
+   "id": "ex-unregform-7",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Buch",
+     "Wir",
+     "gelesen",
+     "haben",
+     "das"
+    ],
+    "correctSentence": "Wir haben das Buch gelesen."
+   },
+   "explanationAfterAnswerDE": "lesen – las – gelesen.",
+   "explanationAfterAnswerFA": "lesen – las – gelesen.",
+   "explanationAfterAnswerEN": "lesen – las – gelesen."
+  },
+  {
+   "id": "ex-unregpart-1",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "multipleChoice",
+   "promptDE": "Hast du gut ___?",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "geschlaft",
+     "geschlafen",
+     "geschliefen",
+     "schlafen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "schlafen – schlief – geschlafen.",
+   "explanationAfterAnswerFA": "schlafen – schlief – geschlafen.",
+   "explanationAfterAnswerEN": "schlafen – schlief – geschlafen."
+  },
+  {
+   "id": "ex-unregpart-2",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "multipleChoice",
+   "promptDE": "Ich habe dir etwas ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gebringt",
+     "gebracht",
+     "gebringen",
+     "gebrachten"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "bringen ist gemischt: gebracht.",
+   "explanationAfterAnswerFA": "bringen مختلط است: gebracht.",
+   "explanationAfterAnswerEN": "bringen is mixed: gebracht."
+  },
+  {
+   "id": "ex-unregpart-3",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe meinen Schlüssel ___.",
+    "correctAnswer": "vergessen",
+    "alternatives": [
+     "gevergessen",
+     "vergesst"
+    ]
+   },
+   "explanationAfterAnswerDE": "ver- ⇒ kein 'ge'.",
+   "explanationAfterAnswerFA": "ver- ⇐ بدون «ge».",
+   "explanationAfterAnswerEN": "ver- ⇒ no 'ge'."
+  },
+  {
+   "id": "ex-unregpart-4",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben den Weg nicht ___.",
+    "correctAnswer": "gefunden",
+    "alternatives": [
+     "gefindet",
+     "gefanden"
+    ]
+   },
+   "explanationAfterAnswerDE": "finden – fand – gefunden.",
+   "explanationAfterAnswerFA": "finden – fand – gefunden.",
+   "explanationAfterAnswerEN": "finden – fand – gefunden."
+  },
+  {
+   "id": "ex-unregpart-5",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Kind ist endlich ___.",
+    "correctAnswer": "eingeschlafen",
+    "alternatives": [
+     "geeinschlafen",
+     "eingeschlaft"
+    ]
+   },
+   "explanationAfterAnswerDE": "ein-ge-schlafen.",
+   "explanationAfterAnswerFA": "ein-ge-schlafen.",
+   "explanationAfterAnswerEN": "ein-ge-schlafen."
+  },
+  {
+   "id": "ex-unregpart-6",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "matching",
+   "promptDE": "Wie ist das Partizip gebaut? Ordne zu.",
+   "promptFA": "این Partizip چطور ساخته شده؟ وصل کن.",
+   "promptEN": "How is the participle built? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "genommen",
+      "right": "ge-…-en"
+     },
+     {
+      "left": "genannt",
+      "right": "ge-…-t"
+     },
+     {
+      "left": "besprochen",
+      "right": "ohne ge"
+     },
+     {
+      "left": "teilgenommen",
+      "right": "-ge- in der Mitte"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "nehmen, nennen, besprechen, teilnehmen.",
+   "explanationAfterAnswerFA": "nehmen، nennen، besprechen، teilnehmen.",
+   "explanationAfterAnswerEN": "nehmen, nennen, besprechen, teilnehmen."
+  },
+  {
+   "id": "ex-unregpart-7",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er schreibt eine E-Mail.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Er hat eine E-Mail geschrieben."
+   },
+   "explanationAfterAnswerDE": "schreiben – schrieb – geschrieben.",
+   "explanationAfterAnswerFA": "schreiben – schrieb – geschrieben.",
+   "explanationAfterAnswerEN": "schreiben – schrieb – geschrieben."
+  },
+  {
+   "id": "ex-unregpart-8",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich verstehe dich.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe dich verstanden."
+   },
+   "explanationAfterAnswerDE": "ver- ⇒ kein 'ge'.",
+   "explanationAfterAnswerFA": "ver- ⇐ بدون «ge».",
+   "explanationAfterAnswerEN": "ver- ⇒ no 'ge'."
+  },
+  {
+   "id": "ex-unregpart-9",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Suppe",
+     "Er",
+     "die",
+     "gegessen",
+     "hat"
+    ],
+    "correctSentence": "Er hat die Suppe gegessen."
+   },
+   "explanationAfterAnswerDE": "essen – aß – gegessen.",
+   "explanationAfterAnswerFA": "essen – aß – gegessen.",
+   "explanationAfterAnswerEN": "essen – aß – gegessen."
+  },
+  {
+   "id": "ex-unreghs-1",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "multipleChoice",
+   "promptDE": "Ich ___ gestern früh eingeschlafen.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "habe",
+     "bin",
+     "hatte",
+     "werde"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand ⇒ sein.",
+   "explanationAfterAnswerFA": "حالت تازه ⇐ sein.",
+   "explanationAfterAnswerEN": "New state ⇒ sein."
+  },
+  {
+   "id": "ex-unreghs-2",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "multipleChoice",
+   "promptDE": "Wir ___ einen Film gesehen.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sind",
+     "haben",
+     "waren",
+     "werden"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "'einen Film' = Akkusativ ⇒ haben.",
+   "explanationAfterAnswerFA": "«einen Film» = Akkusativ ⇐ haben.",
+   "explanationAfterAnswerEN": "'einen Film' = accusative ⇒ haben."
+  },
+  {
+   "id": "ex-unreghs-3",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Tasse ___ vom Tisch gefallen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "fallen: neuer Ort ⇒ sein.",
+   "explanationAfterAnswerFA": "fallen: جا عوض شد ⇐ sein.",
+   "explanationAfterAnswerEN": "fallen: new place ⇒ sein."
+  },
+  {
+   "id": "ex-unreghs-4",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sara ___ lange am Bahnhof gestanden.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "stehen: keine Veränderung ⇒ haben.",
+   "explanationAfterAnswerFA": "stehen: تغییری نیست ⇐ haben.",
+   "explanationAfterAnswerEN": "stehen: no change ⇒ haben."
+  },
+  {
+   "id": "ex-unreghs-5",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr am Sonntag zu Hause geblieben?",
+    "correctAnswer": "Seid",
+    "alternatives": [
+     "Habt",
+     "Sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "bleiben ist eine Ausnahme: immer 'sein'.",
+   "explanationAfterAnswerFA": "bleiben استثناست: همیشه «sein».",
+   "explanationAfterAnswerEN": "bleiben is an exception: always 'sein'."
+  },
+  {
+   "id": "ex-unreghs-6",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "matching",
+   "promptDE": "haben oder sein? Ordne zu.",
+   "promptFA": "haben یا sein؟ وصل کن.",
+   "promptEN": "haben or sein? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "essen",
+      "right": "haben"
+     },
+     {
+      "left": "fliegen",
+      "right": "sein"
+     },
+     {
+      "left": "sterben",
+      "right": "sein"
+     },
+     {
+      "left": "trinken",
+      "right": "haben"
+     },
+     {
+      "left": "verschwinden",
+      "right": "sein"
+     },
+     {
+      "left": "sitzen",
+      "right": "haben"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Neuer Ort oder neuer Zustand ⇒ sein, sonst haben.",
+   "explanationAfterAnswerFA": "جا یا حالت تازه ⇐ sein، وگرنه haben.",
+   "explanationAfterAnswerEN": "New place or new state ⇒ sein, otherwise haben."
+  },
+  {
+   "id": "ex-unreghs-7",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Meine Freundin kommt um acht.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Meine Freundin ist um acht gekommen."
+   },
+   "explanationAfterAnswerDE": "kommen ⇒ sein.",
+   "explanationAfterAnswerFA": "kommen ⇐ sein.",
+   "explanationAfterAnswerEN": "kommen ⇒ sein."
+  },
+  {
+   "id": "ex-unreghs-8",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er trinkt einen Tee.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Er hat einen Tee getrunken."
+   },
+   "explanationAfterAnswerDE": "'einen Tee' = Akkusativ ⇒ haben.",
+   "explanationAfterAnswerFA": "«einen Tee» = Akkusativ ⇐ haben.",
+   "explanationAfterAnswerEN": "'einen Tee' = accusative ⇒ haben."
+  },
+  {
+   "id": "ex-unreghs-9",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "nach",
+     "Sie",
+     "gegangen",
+     "Hause",
+     "ist"
+    ],
+    "correctSentence": "Sie ist nach Hause gegangen."
+   },
+   "explanationAfterAnswerDE": "gehen ⇒ sein.",
+   "explanationAfterAnswerFA": "gehen ⇐ sein.",
+   "explanationAfterAnswerEN": "gehen ⇒ sein."
+  },
+  {
+   "id": "ex-unregganz-1",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "multipleChoice",
+   "promptDE": "Er ___ die Antwort nicht.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "weißt",
+     "wisst",
+     "weiß",
+     "wisse"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "ich weiß, er weiß – ohne Endung.",
+   "explanationAfterAnswerFA": "ich weiß، er weiß؛ بدون پایان.",
+   "explanationAfterAnswerEN": "ich weiß, er weiß – no ending."
+  },
+  {
+   "id": "ex-unregganz-2",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "multipleChoice",
+   "promptDE": "Du ___ bald gesund.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "werdst",
+     "wirst",
+     "wird",
+     "werdest"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "werden: ich werde, du wirst, er wird.",
+   "explanationAfterAnswerFA": "werden: ich werde، du wirst، er wird.",
+   "explanationAfterAnswerEN": "werden: ich werde, du wirst, er wird."
+  },
+  {
+   "id": "ex-unregganz-3",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gestern ___ wir müde.",
+    "correctAnswer": "waren",
+    "alternatives": [
+     "wart",
+     "war"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein im Präteritum: wir waren.",
+   "explanationAfterAnswerFA": "sein در Präteritum: wir waren.",
+   "explanationAfterAnswerEN": "sein in the Präteritum: wir waren."
+  },
+  {
+   "id": "ex-unregganz-4",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Letzte Woche ___ ich keine Zeit.",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "habte",
+     "hattet"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben im Präteritum: ich hatte.",
+   "explanationAfterAnswerFA": "haben در Präteritum: ich hatte.",
+   "explanationAfterAnswerEN": "haben in the Präteritum: ich hatte."
+  },
+  {
+   "id": "ex-unregganz-5",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das habe ich nicht ___.",
+    "correctAnswer": "gewusst",
+    "alternatives": [
+     "gewissen",
+     "geweißt"
+    ]
+   },
+   "explanationAfterAnswerDE": "wissen – wusste – gewusst.",
+   "explanationAfterAnswerFA": "wissen – wusste – gewusst.",
+   "explanationAfterAnswerEN": "wissen – wusste – gewusst."
+  },
+  {
+   "id": "ex-unregganz-6",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "matching",
+   "promptDE": "Wie heißt das Partizip II? Ordne zu.",
+   "promptFA": "Partizip II کدام است؟ وصل کن.",
+   "promptEN": "What is the Partizip II? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sein",
+      "right": "gewesen"
+     },
+     {
+      "left": "haben",
+      "right": "gehabt"
+     },
+     {
+      "left": "werden",
+      "right": "geworden"
+     },
+     {
+      "left": "tun",
+      "right": "getan"
+     },
+     {
+      "left": "gehen",
+      "right": "gegangen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Formen musst du auswendig lernen.",
+   "explanationAfterAnswerFA": "این شکل‌ها را باید حفظ کرد.",
+   "explanationAfterAnswerEN": "These forms have to be memorised."
+  },
+  {
+   "id": "ex-unregganz-7",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin krank.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Ich war krank."
+   },
+   "explanationAfterAnswerDE": "sein – war – gewesen.",
+   "explanationAfterAnswerFA": "sein – war – gewesen.",
+   "explanationAfterAnswerEN": "sein – war – gewesen."
+  },
+  {
+   "id": "ex-unregganz-8",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben ein Problem.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Wir hatten ein Problem."
+   },
+   "explanationAfterAnswerDE": "haben – hatte – gehabt.",
+   "explanationAfterAnswerFA": "haben – hatte – gehabt.",
+   "explanationAfterAnswerEN": "haben – hatte – gehabt."
+  },
+  {
+   "id": "ex-unregganz-9",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "tut",
+     "sehr",
+     "mir",
+     "Es",
+     "leid"
+    ],
+    "correctSentence": "Es tut mir sehr leid."
+   },
+   "explanationAfterAnswerDE": "leidtun ist trennbar: 'leid' am Ende.",
+   "explanationAfterAnswerFA": "leidtun جدا می‌شود: «leid» آخر جمله.",
+   "explanationAfterAnswerEN": "leidtun is separable: 'leid' at the end."
+  },
+  {
+   "id": "ex-unregwk-1",
+   "lessonSlug": "wissen-oder-kennen",
+   "type": "multipleChoice",
+   "promptDE": "___ du meine Schwester?",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Weißt",
+     "Kennst",
+     "Kannst",
+     "Kennt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Person ⇒ kennen.",
+   "explanationAfterAnswerFA": "آدم ⇐ kennen.",
+   "explanationAfterAnswerEN": "Person ⇒ kennen."
+  },
+  {
+   "id": "ex-unregwk-2",
+   "lessonSlug": "wissen-oder-kennen",
+   "type": "multipleChoice",
+   "promptDE": "Ich ___ nicht, wann der Zug kommt.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "kenne",
+     "weiß",
+     "kann",
+     "weißt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Nebensatz mit 'wann' ⇒ wissen.",
+   "explanationAfterAnswerFA": "جمله با «wann» ⇐ wissen.",
+   "explanationAfterAnswerEN": "Clause with 'wann' ⇒ wissen."
+  },
+  {
+   "id": "ex-unregwk-3",
+   "lessonSlug": "wissen-oder-kennen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Mann ___ Wien sehr gut.",
+    "correctAnswer": "kennt",
+    "alternatives": [
+     "weiß",
+     "kann"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ort ⇒ kennen.",
+   "explanationAfterAnswerFA": "جا ⇐ kennen.",
+   "explanationAfterAnswerEN": "Place ⇒ kennen."
+  },
+  {
+   "id": "ex-unregwk-4",
+   "lessonSlug": "wissen-oder-kennen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr, dass morgen frei ist?",
+    "correctAnswer": "Wisst",
+    "alternatives": [
+     "Kennt",
+     "Könnt"
+    ]
+   },
+   "explanationAfterAnswerDE": "'dass' ⇒ wissen.",
+   "explanationAfterAnswerFA": "«dass» ⇐ wissen.",
+   "explanationAfterAnswerEN": "'dass' ⇒ wissen."
+  },
+  {
+   "id": "ex-unregwk-5",
+   "lessonSlug": "wissen-oder-kennen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Kollegin ___ drei Sprachen.",
+    "correctAnswer": "kann",
+    "alternatives": [
+     "weiß",
+     "könnt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sprachen ⇒ können.",
+   "explanationAfterAnswerFA": "زبان ⇐ können.",
+   "explanationAfterAnswerEN": "Languages ⇒ können."
+  },
+  {
+   "id": "ex-unregwk-6",
+   "lessonSlug": "wissen-oder-kennen",
+   "type": "matching",
+   "promptDE": "wissen, kennen oder können? Ordne zu.",
+   "promptFA": "wissen، kennen یا können؟ وصل کن.",
+   "promptEN": "wissen, kennen or können? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "…, wo du arbeitest",
+      "right": "wissen"
+     },
+     {
+      "left": "… deinen Chef",
+      "right": "kennen"
+     },
+     {
+      "left": "… gut kochen",
+      "right": "können"
+     },
+     {
+      "left": "… das alte Haus",
+      "right": "kennen"
+     },
+     {
+      "left": "…, ob er kommt",
+      "right": "wissen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Nebensatz: wissen · Person/Sache: kennen · Fähigkeit: können.",
+   "explanationAfterAnswerFA": "جمله: wissen · آدم/چیز: kennen · مهارت: können.",
+   "explanationAfterAnswerEN": "Clause: wissen · person/thing: kennen · skill: können."
+  },
+  {
+   "id": "ex-unregwk-7",
+   "lessonSlug": "wissen-oder-kennen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich weiß das.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Ich wusste das."
+   },
+   "explanationAfterAnswerDE": "wissen – wusste – gewusst.",
+   "explanationAfterAnswerFA": "wissen – wusste – gewusst.",
+   "explanationAfterAnswerEN": "wissen – wusste – gewusst."
+  },
+  {
+   "id": "ex-unregwk-8",
+   "lessonSlug": "wissen-oder-kennen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich kenne den Mann.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Ich kannte den Mann."
+   },
+   "explanationAfterAnswerDE": "kennen – kannte – gekannt.",
+   "explanationAfterAnswerFA": "kennen – kannte – gekannt.",
+   "explanationAfterAnswerEN": "kennen – kannte – gekannt."
+  },
+  {
+   "id": "ex-unregwk-9",
+   "lessonSlug": "wissen-oder-kennen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wohnt",
+     "nicht",
+     "wo",
+     "Ich",
+     "er",
+     "weiß"
+    ],
+    "correctSentence": "Ich weiß nicht, wo er wohnt."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Verb am Ende.",
+   "explanationAfterAnswerFA": "در جمله‌ی وابسته فعل آخر می‌آید.",
+   "explanationAfterAnswerEN": "In the subordinate clause the verb goes to the end."
+  },
+  {
+   "id": "ex-unregprt-1",
+   "lessonSlug": "praeteritum-unregelmaessig",
+   "type": "multipleChoice",
+   "promptDE": "Er ___ um neun ins Bett.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gingt",
+     "ging",
+     "gingte",
+     "gehte"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "'er' hat keine Endung: er ging.",
+   "explanationAfterAnswerFA": "«er» پایانی ندارد: er ging.",
+   "explanationAfterAnswerEN": "'er' has no ending: er ging."
+  },
+  {
+   "id": "ex-unregprt-2",
+   "lessonSlug": "praeteritum-unregelmaessig",
+   "type": "multipleChoice",
+   "promptDE": "Die Kinder ___ im Garten.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "schlief",
+     "schlieft",
+     "schliefen",
+     "schliefte"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "sie (Plural) ⇒ -en.",
+   "explanationAfterAnswerFA": "sie (جمع) ⇐ -en.",
+   "explanationAfterAnswerEN": "sie (plural) ⇒ -en."
+  },
+  {
+   "id": "ex-unregprt-3",
+   "lessonSlug": "praeteritum-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du ___ sehr müde aus.",
+    "correctAnswer": "sahst",
+    "alternatives": [
+     "sah",
+     "sehtest"
+    ]
+   },
+   "explanationAfterAnswerDE": "du ⇒ -st: du sahst aus.",
+   "explanationAfterAnswerFA": "du ⇐ -st: du sahst aus.",
+   "explanationAfterAnswerEN": "du ⇒ -st: du sahst aus."
+  },
+  {
+   "id": "ex-unregprt-4",
+   "lessonSlug": "praeteritum-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Eltern ___ mir ein Paket mit.",
+    "correctAnswer": "brachten",
+    "alternatives": [
+     "brachte",
+     "brachen"
+    ]
+   },
+   "explanationAfterAnswerDE": "mitbringen: sie brachten … mit.",
+   "explanationAfterAnswerFA": "mitbringen: sie brachten … mit.",
+   "explanationAfterAnswerEN": "mitbringen: sie brachten … mit."
+  },
+  {
+   "id": "ex-unregprt-5",
+   "lessonSlug": "praeteritum-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr ___ gestern sehr lange.",
+    "correctAnswer": "spracht",
+    "alternatives": [
+     "sprachen",
+     "sprecht"
+    ]
+   },
+   "explanationAfterAnswerDE": "ihr ⇒ -t: ihr spracht.",
+   "explanationAfterAnswerFA": "ihr ⇐ -t: ihr spracht.",
+   "explanationAfterAnswerEN": "ihr ⇒ -t: ihr spracht."
+  },
+  {
+   "id": "ex-unregprt-6",
+   "lessonSlug": "praeteritum-unregelmaessig",
+   "type": "matching",
+   "promptDE": "Welche Person passt? Ordne zu.",
+   "promptFA": "کدام شخص مناسب است؟ وصل کن.",
+   "promptEN": "Which person fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "halfst",
+      "right": "du"
+     },
+     {
+      "left": "half",
+      "right": "er"
+     },
+     {
+      "left": "halft",
+      "right": "ihr"
+     },
+     {
+      "left": "halfen",
+      "right": "wir"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "-st: du · ohne Endung: er · -t: ihr · -en: wir.",
+   "explanationAfterAnswerFA": "-st: du · بدون پایان: er · -t: ihr · -en: wir.",
+   "explanationAfterAnswerEN": "-st: du · no ending: er · -t: ihr · -en: wir."
+  },
+  {
+   "id": "ex-unregprt-7",
+   "lessonSlug": "praeteritum-unregelmaessig",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Arzt schreibt ein Rezept.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Der Arzt schrieb ein Rezept."
+   },
+   "explanationAfterAnswerDE": "schreiben – schrieb – geschrieben.",
+   "explanationAfterAnswerFA": "schreiben – schrieb – geschrieben.",
+   "explanationAfterAnswerEN": "schreiben – schrieb – geschrieben."
+  },
+  {
+   "id": "ex-unregprt-8",
+   "lessonSlug": "praeteritum-unregelmaessig",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Film beginnt um acht.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Der Film begann um acht."
+   },
+   "explanationAfterAnswerDE": "beginnen – begann – begonnen.",
+   "explanationAfterAnswerFA": "beginnen – begann – begonnen.",
+   "explanationAfterAnswerEN": "beginnen – begann – begonnen."
+  },
+  {
+   "id": "ex-unregprt-9",
+   "lessonSlug": "praeteritum-unregelmaessig",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Bus",
+     "nahmen",
+     "den",
+     "Wir",
+     "letzten"
+    ],
+    "correctSentence": "Wir nahmen den letzten Bus."
+   },
+   "explanationAfterAnswerDE": "nehmen – nahm – genommen.",
+   "explanationAfterAnswerFA": "nehmen – nahm – genommen.",
+   "explanationAfterAnswerEN": "nehmen – nahm – genommen."
+  },
+  {
+   "id": "ex-unregabl-1",
+   "lessonSlug": "ablaut-gruppen",
+   "type": "matching",
+   "promptDE": "Welche Lautgruppe? Ordne zu.",
+   "promptFA": "کدام گروه صدا؟ وصل کن.",
+   "promptEN": "Which vowel group? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "trinken",
+      "right": "i-a-u"
+     },
+     {
+      "left": "schreiben",
+      "right": "ei-ie-ie"
+     },
+     {
+      "left": "fliegen",
+      "right": "ie-o-o"
+     },
+     {
+      "left": "sprechen",
+      "right": "e-a-o"
+     },
+     {
+      "left": "fahren",
+      "right": "a-u-a"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "trank – getrunken, schrieb – geschrieben, flog – geflogen, sprach – gesprochen, fuhr – gefahren.",
+   "explanationAfterAnswerFA": "trank – getrunken، schrieb – geschrieben، flog – geflogen، sprach – gesprochen، fuhr – gefahren.",
+   "explanationAfterAnswerEN": "trank – getrunken, schrieb – geschrieben, flog – geflogen, sprach – gesprochen, fuhr – gefahren."
+  },
+  {
+   "id": "ex-unregabl-2",
+   "lessonSlug": "ablaut-gruppen",
+   "type": "matching",
+   "promptDE": "Welche Lautgruppe? Ordne zu.",
+   "promptFA": "کدام گروه صدا؟ وصل کن.",
+   "promptEN": "Which vowel group? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sehen",
+      "right": "e-a-e"
+     },
+     {
+      "left": "schlafen",
+      "right": "a-ie-a"
+     },
+     {
+      "left": "kommen",
+      "right": "o-a-o"
+     },
+     {
+      "left": "beißen",
+      "right": "ei-i-i"
+     },
+     {
+      "left": "helfen",
+      "right": "e-a-o"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "sah – gesehen, schlief – geschlafen, kam – gekommen, biss – gebissen, half – geholfen.",
+   "explanationAfterAnswerFA": "sah – gesehen، schlief – geschlafen، kam – gekommen، biss – gebissen، half – geholfen.",
+   "explanationAfterAnswerEN": "sah – gesehen, schlief – geschlafen, kam – gekommen, biss – gebissen, half – geholfen."
+  },
+  {
+   "id": "ex-unregabl-3",
+   "lessonSlug": "ablaut-gruppen",
+   "type": "multipleChoice",
+   "promptDE": "Welches Verb gehört in die Gruppe 'trinken – trank – getrunken'?",
+   "promptFA": "کدام فعل هم‌گروه «trinken – trank – getrunken» است؟",
+   "promptEN": "Which verb belongs to the group 'trinken – trank – getrunken'?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "beginnen",
+     "finden",
+     "fliegen",
+     "bitten"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "finden – fand – gefunden. (beginnen: begonnen, bitten: gebeten.)",
+   "explanationAfterAnswerFA": "finden – fand – gefunden. (beginnen: begonnen، bitten: gebeten.)",
+   "explanationAfterAnswerEN": "finden – fand – gefunden. (beginnen: begonnen, bitten: gebeten.)"
+  },
+  {
+   "id": "ex-unregabl-4",
+   "lessonSlug": "ablaut-gruppen",
+   "type": "multipleChoice",
+   "promptDE": "Welches Verb gehört in die Gruppe 'bleiben – blieb – geblieben'?",
+   "promptFA": "کدام فعل هم‌گروه «bleiben – blieb – geblieben» است؟",
+   "promptEN": "Which verb belongs to the group 'bleiben – blieb – geblieben'?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "leiden",
+     "reiten",
+     "steigen",
+     "heißen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "steigen – stieg – gestiegen. (leiden: litt, reiten: ritt, heißen: geheißen.)",
+   "explanationAfterAnswerFA": "steigen – stieg – gestiegen. (leiden: litt، reiten: ritt، heißen: geheißen.)",
+   "explanationAfterAnswerEN": "steigen – stieg – gestiegen. (leiden: litt, reiten: ritt, heißen: geheißen.)"
+  },
+  {
+   "id": "ex-unregabl-5",
+   "lessonSlug": "ablaut-gruppen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Schwimmerin hat Gold ___.",
+    "correctAnswer": "gewonnen",
+    "alternatives": [
+     "gewunnen",
+     "gewannen"
+    ]
+   },
+   "explanationAfterAnswerDE": "gewinnen – gewann – gewonnen (i-a-o).",
+   "explanationAfterAnswerFA": "gewinnen – gewann – gewonnen (i-a-o).",
+   "explanationAfterAnswerEN": "gewinnen – gewann – gewonnen (i-a-o)."
+  },
+  {
+   "id": "ex-unregabl-6",
+   "lessonSlug": "ablaut-gruppen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Hund hat den Briefträger ___.",
+    "correctAnswer": "gebissen",
+    "alternatives": [
+     "gebiessen",
+     "gebeißt"
+    ]
+   },
+   "explanationAfterAnswerDE": "beißen – biss – gebissen (ei-i-i).",
+   "explanationAfterAnswerFA": "beißen – biss – gebissen (ei-i-i).",
+   "explanationAfterAnswerEN": "beißen – biss – gebissen (ei-i-i)."
+  },
+  {
+   "id": "ex-unregabl-7",
+   "lessonSlug": "ablaut-gruppen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ___ das Fenster und ging.",
+    "correctAnswer": "schloss",
+    "alternatives": [
+     "schließte",
+     "schliess"
+    ]
+   },
+   "explanationAfterAnswerDE": "schließen – schloss – geschlossen (ie-o-o).",
+   "explanationAfterAnswerFA": "schließen – schloss – geschlossen (ie-o-o).",
+   "explanationAfterAnswerEN": "schließen – schloss – geschlossen (ie-o-o)."
+  },
+  {
+   "id": "ex-unregabl-8",
+   "lessonSlug": "ablaut-gruppen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er zieht die Tür zu.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Er zog die Tür zu."
+   },
+   "explanationAfterAnswerDE": "ziehen – zog – gezogen.",
+   "explanationAfterAnswerFA": "ziehen – zog – gezogen.",
+   "explanationAfterAnswerEN": "ziehen – zog – gezogen."
+  },
+  {
+   "id": "ex-unregabl-9",
+   "lessonSlug": "ablaut-gruppen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir treffen unsere Nachbarn.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Wir haben unsere Nachbarn getroffen."
+   },
+   "explanationAfterAnswerDE": "treffen – traf – getroffen.",
+   "explanationAfterAnswerFA": "treffen – traf – getroffen.",
+   "explanationAfterAnswerEN": "treffen – traf – getroffen."
+  },
+  {
+   "id": "ex-unregabl-10",
+   "lessonSlug": "ablaut-gruppen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "gewachsen",
+     "schnell",
+     "Kind",
+     "Das",
+     "ist"
+    ],
+    "correctSentence": "Das Kind ist schnell gewachsen."
+   },
+   "explanationAfterAnswerDE": "wachsen – wuchs – gewachsen (a-u-a).",
+   "explanationAfterAnswerFA": "wachsen – wuchs – gewachsen (a-u-a).",
+   "explanationAfterAnswerEN": "wachsen – wuchs – gewachsen (a-u-a)."
+  },
+  {
+   "id": "ex-unregmix-1",
+   "lessonSlug": "gemischte-verben",
+   "type": "multipleChoice",
+   "promptDE": "Ich habe ihn sofort ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "erkennt",
+     "erkannt",
+     "erkannen",
+     "geerkannt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "erkennen – erkannte – erkannt (ohne 'ge').",
+   "explanationAfterAnswerFA": "erkennen – erkannte – erkannt (بدون «ge»).",
+   "explanationAfterAnswerEN": "erkennen – erkannte – erkannt (no 'ge')."
+  },
+  {
+   "id": "ex-unregmix-2",
+   "lessonSlug": "gemischte-verben",
+   "type": "multipleChoice",
+   "promptDE": "Woran hast du ___?",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gedenkt",
+     "gedachten",
+     "gedacht",
+     "gedanken"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "denken – dachte – gedacht.",
+   "explanationAfterAnswerFA": "denken – dachte – gedacht.",
+   "explanationAfterAnswerEN": "denken – dachte – gedacht."
+  },
+  {
+   "id": "ex-unregmix-3",
+   "lessonSlug": "gemischte-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Haus ___ die ganze Nacht.",
+    "correctAnswer": "brannte",
+    "alternatives": [
+     "brennte",
+     "brann"
+    ]
+   },
+   "explanationAfterAnswerDE": "brennen – brannte – gebrannt.",
+   "explanationAfterAnswerFA": "brennen – brannte – gebrannt.",
+   "explanationAfterAnswerEN": "brennen – brannte – gebrannt."
+  },
+  {
+   "id": "ex-unregmix-4",
+   "lessonSlug": "gemischte-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kellnerin ___ uns die Speisekarte.",
+    "correctAnswer": "brachte",
+    "alternatives": [
+     "bringte",
+     "brach"
+    ]
+   },
+   "explanationAfterAnswerDE": "bringen – brachte – gebracht. ('brach' kommt von 'brechen'.)",
+   "explanationAfterAnswerFA": "bringen – brachte – gebracht. («brach» از «brechen» است.)",
+   "explanationAfterAnswerEN": "bringen – brachte – gebracht. ('brach' comes from 'brechen'.)"
+  },
+  {
+   "id": "ex-unregmix-5",
+   "lessonSlug": "gemischte-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Damals ___ ich hier niemanden.",
+    "correctAnswer": "kannte",
+    "alternatives": [
+     "kennte",
+     "kannt"
+    ]
+   },
+   "explanationAfterAnswerDE": "kennen – kannte – gekannt.",
+   "explanationAfterAnswerFA": "kennen – kannte – gekannt.",
+   "explanationAfterAnswerEN": "kennen – kannte – gekannt."
+  },
+  {
+   "id": "ex-unregmix-6",
+   "lessonSlug": "gemischte-verben",
+   "type": "matching",
+   "promptDE": "Stark, gemischt oder regelmäßig? Ordne zu.",
+   "promptFA": "قوی، مختلط یا باقاعده؟ وصل کن.",
+   "promptEN": "Strong, mixed or regular? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "nennen",
+      "right": "gemischt"
+     },
+     {
+      "left": "singen",
+      "right": "stark"
+     },
+     {
+      "left": "lernen",
+      "right": "regelmäßig"
+     },
+     {
+      "left": "denken",
+      "right": "gemischt"
+     },
+     {
+      "left": "nehmen",
+      "right": "stark"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "genannt, gedacht (gemischt) · gesungen, genommen (stark) · gelernt (regelmäßig).",
+   "explanationAfterAnswerFA": "genannt، gedacht (مختلط) · gesungen، genommen (قوی) · gelernt (باقاعده).",
+   "explanationAfterAnswerEN": "genannt, gedacht (mixed) · gesungen, genommen (strong) · gelernt (regular)."
+  },
+  {
+   "id": "ex-unregmix-7",
+   "lessonSlug": "gemischte-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich denke lange nach.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe lange nachgedacht."
+   },
+   "explanationAfterAnswerDE": "nach-ge-dacht.",
+   "explanationAfterAnswerFA": "nach-ge-dacht.",
+   "explanationAfterAnswerEN": "nach-ge-dacht."
+  },
+  {
+   "id": "ex-unregmix-8",
+   "lessonSlug": "gemischte-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er rennt zum Bus.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Er ist zum Bus gerannt."
+   },
+   "explanationAfterAnswerDE": "rennen: gemischt, Perfekt mit 'sein'.",
+   "explanationAfterAnswerFA": "rennen: مختلط، Perfekt با «sein».",
+   "explanationAfterAnswerEN": "rennen: mixed, perfect with 'sein'."
+  },
+  {
+   "id": "ex-unregmix-9",
+   "lessonSlug": "gemischte-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "einen",
+     "mitgebracht",
+     "Er",
+     "mir",
+     "hat",
+     "Kaffee"
+    ],
+    "correctSentence": "Er hat mir einen Kaffee mitgebracht."
+   },
+   "explanationAfterAnswerDE": "mit-ge-bracht.",
+   "explanationAfterAnswerFA": "mit-ge-bracht.",
+   "explanationAfterAnswerEN": "mit-ge-bracht."
+  },
+  {
+   "id": "ex-unregfam-1",
+   "lessonSlug": "verbfamilien",
+   "type": "matching",
+   "promptDE": "Wie heißt das Grundverb? Ordne zu.",
+   "promptFA": "فعل پایه کدام است؟ وصل کن.",
+   "promptEN": "What is the base verb? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "verbracht",
+      "right": "bringen"
+     },
+     {
+      "left": "erfahren",
+      "right": "fahren"
+     },
+     {
+      "left": "unternommen",
+      "right": "nehmen"
+     },
+     {
+      "left": "verstanden",
+      "right": "stehen"
+     },
+     {
+      "left": "ausgegangen",
+      "right": "gehen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Vokal zeigt dir die Familie.",
+   "explanationAfterAnswerFA": "صدا خانواده را نشان می‌دهد.",
+   "explanationAfterAnswerEN": "The vowel shows you the family."
+  },
+  {
+   "id": "ex-unregfam-2",
+   "lessonSlug": "verbfamilien",
+   "type": "multipleChoice",
+   "promptDE": "Er ___ gestern von seiner Reise zurück.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "kam",
+     "kommte",
+     "kamte",
+     "käm"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "zurückkommen wie kommen: kam zurück.",
+   "explanationAfterAnswerFA": "zurückkommen مثل kommen: kam zurück.",
+   "explanationAfterAnswerEN": "zurückkommen like kommen: kam zurück."
+  },
+  {
+   "id": "ex-unregfam-3",
+   "lessonSlug": "verbfamilien",
+   "type": "multipleChoice",
+   "promptDE": "Wir ___ eine Einladung bekommen.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sind",
+     "haben",
+     "waren",
+     "seid"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "bekommen: keine Bewegung ⇒ haben.",
+   "explanationAfterAnswerFA": "bekommen: حرکت نیست ⇐ haben.",
+   "explanationAfterAnswerEN": "bekommen: no movement ⇒ haben."
+  },
+  {
+   "id": "ex-unregfam-4",
+   "lessonSlug": "verbfamilien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du den Vertrag ___?",
+    "correctAnswer": "unterschrieben",
+    "alternatives": [
+     "untergeschrieben",
+     "unterschreibt"
+    ]
+   },
+   "explanationAfterAnswerDE": "untrennbar ⇒ kein 'ge'; Vokal wie 'geschrieben'.",
+   "explanationAfterAnswerFA": "جدانشدنی ⇐ بدون «ge»؛ صدا مثل «geschrieben».",
+   "explanationAfterAnswerEN": "inseparable ⇒ no 'ge'; vowel as in 'geschrieben'."
+  },
+  {
+   "id": "ex-unregfam-5",
+   "lessonSlug": "verbfamilien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe fünf Kilo ___.",
+    "correctAnswer": "abgenommen",
+    "alternatives": [
+     "abgenehmt",
+     "geabnommen"
+    ]
+   },
+   "explanationAfterAnswerDE": "ab-ge-nommen.",
+   "explanationAfterAnswerFA": "ab-ge-nommen.",
+   "explanationAfterAnswerEN": "ab-ge-nommen."
+  },
+  {
+   "id": "ex-unregfam-6",
+   "lessonSlug": "verbfamilien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat gestern ein Visum ___.",
+    "correctAnswer": "beantragt",
+    "alternatives": [
+     "beantragen",
+     "beangetragen"
+    ]
+   },
+   "explanationAfterAnswerDE": "beantragen kommt von 'der Antrag' und ist regelmäßig.",
+   "explanationAfterAnswerFA": "beantragen از «der Antrag» می‌آید و باقاعده است.",
+   "explanationAfterAnswerEN": "beantragen comes from 'der Antrag' and is regular."
+  },
+  {
+   "id": "ex-unregfam-7",
+   "lessonSlug": "verbfamilien",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Zug fährt pünktlich ab.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Der Zug ist pünktlich abgefahren."
+   },
+   "explanationAfterAnswerDE": "ab-ge-fahren, mit 'sein'.",
+   "explanationAfterAnswerFA": "ab-ge-fahren، با «sein».",
+   "explanationAfterAnswerEN": "ab-ge-fahren, with 'sein'."
+  },
+  {
+   "id": "ex-unregfam-8",
+   "lessonSlug": "verbfamilien",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mein Bruder bringt mir das Schwimmen bei.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Mein Bruder brachte mir das Schwimmen bei."
+   },
+   "explanationAfterAnswerDE": "beibringen wie bringen: brachte … bei.",
+   "explanationAfterAnswerFA": "beibringen مثل bringen: brachte … bei.",
+   "explanationAfterAnswerEN": "beibringen like bringen: brachte … bei."
+  },
+  {
+   "id": "ex-unregfam-9",
+   "lessonSlug": "verbfamilien",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "es",
+     "Sie",
+     "erfahren",
+     "gestern",
+     "hat"
+    ],
+    "correctSentence": "Sie hat es gestern erfahren."
+   },
+   "explanationAfterAnswerDE": "erfahren: untrennbar, Partizip ohne 'ge'.",
+   "explanationAfterAnswerFA": "erfahren: جدانشدنی، Partizip بدون «ge».",
+   "explanationAfterAnswerEN": "erfahren: inseparable, participle without 'ge'."
+  },
+  {
+   "id": "ex-unregzwp-1",
+   "lessonSlug": "zwei-partizipien",
+   "type": "multipleChoice",
+   "promptDE": "Sie ist gestern operiert ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "geworden",
+     "worden",
+     "gewurden",
+     "werden"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Passiv: 'operiert' ist schon ein Partizip ⇒ worden.",
+   "explanationAfterAnswerFA": "مجهول: «operiert» خودش Partizip است ⇐ worden.",
+   "explanationAfterAnswerEN": "Passive: 'operiert' is already a participle ⇒ worden."
+  },
+  {
+   "id": "ex-unregzwp-2",
+   "lessonSlug": "zwei-partizipien",
+   "type": "multipleChoice",
+   "promptDE": "Das Wetter ist besser ___.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "geworden",
+     "worden",
+     "gewesen worden",
+     "wurde"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "'besser' ist ein Adjektiv ⇒ Vollverb ⇒ geworden.",
+   "explanationAfterAnswerFA": "«besser» صفت است ⇐ فعل اصلی ⇐ geworden.",
+   "explanationAfterAnswerEN": "'besser' is an adjective ⇒ main verb ⇒ geworden."
+  },
+  {
+   "id": "ex-unregzwp-3",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe gestern nicht kommen ___.",
+    "correctAnswer": "können",
+    "alternatives": [
+     "gekonnt",
+     "konnte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit 'kommen' ⇒ Infinitiv.",
+   "explanationAfterAnswerFA": "همراه «kommen» ⇐ مصدر.",
+   "explanationAfterAnswerEN": "With 'kommen' ⇒ infinitive."
+  },
+  {
+   "id": "ex-unregzwp-4",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mathe habe ich nie ___.",
+    "correctAnswer": "gekonnt",
+    "alternatives": [
+     "können",
+     "gekönnt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kein zweites Verb ⇒ Partizip.",
+   "explanationAfterAnswerFA": "فعل دومی نیست ⇐ Partizip.",
+   "explanationAfterAnswerEN": "No second verb ⇒ participle."
+  },
+  {
+   "id": "ex-unregzwp-5",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Fahrrad ist gestohlen ___.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "wurden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt ⇒ worden.",
+   "explanationAfterAnswerFA": "مجهول در Perfekt ⇐ worden.",
+   "explanationAfterAnswerEN": "Passive in the perfect ⇒ worden."
+  },
+  {
+   "id": "ex-unregzwp-6",
+   "lessonSlug": "zwei-partizipien",
+   "type": "matching",
+   "promptDE": "Welches Wort fehlt am Ende? Ordne zu.",
+   "promptFA": "آخر جمله کدام کلمه می‌آید؟ وصل کن.",
+   "promptEN": "Which word is missing at the end? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er ist krank …",
+      "right": "geworden"
+     },
+     {
+      "left": "Der Brief ist geschickt …",
+      "right": "worden"
+     },
+     {
+      "left": "Sie hat arbeiten …",
+      "right": "müssen"
+     },
+     {
+      "left": "Das habe ich nicht …",
+      "right": "gemusst"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Adjektiv: geworden · Passiv: worden · mit Infinitiv: müssen · allein: gemusst.",
+   "explanationAfterAnswerFA": "صفت: geworden · مجهول: worden · با مصدر: müssen · تنها: gemusst.",
+   "explanationAfterAnswerEN": "Adjective: geworden · passive: worden · with infinitive: müssen · alone: gemusst."
+  },
+  {
+   "id": "ex-unregzwp-7",
+   "lessonSlug": "zwei-partizipien",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich musste lange arbeiten.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe lange arbeiten müssen."
+   },
+   "explanationAfterAnswerDE": "Zwei Infinitive am Ende.",
+   "explanationAfterAnswerFA": "دو مصدر آخر جمله.",
+   "explanationAfterAnswerEN": "Two infinitives at the end."
+  },
+  {
+   "id": "ex-unregzwp-8",
+   "lessonSlug": "zwei-partizipien",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Patient wurde untersucht.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Der Patient ist untersucht worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: ist … worden.",
+   "explanationAfterAnswerFA": "مجهول در Perfekt: ist … worden.",
+   "explanationAfterAnswerEN": "Passive in the perfect: ist … worden."
+  },
+  {
+   "id": "ex-unregzwp-9",
+   "lessonSlug": "zwei-partizipien",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "dürfen",
+     "Er",
+     "nicht",
+     "hat",
+     "mitkommen"
+    ],
+    "correctSentence": "Er hat nicht mitkommen dürfen."
+   },
+   "explanationAfterAnswerDE": "'dürfen' steht als Infinitiv am Ende.",
+   "explanationAfterAnswerFA": "«dürfen» به شکل مصدر آخر جمله می‌آید.",
+   "explanationAfterAnswerEN": "'dürfen' goes to the end as an infinitive."
+  },
+  {
+   "id": "ex-unregbed-1",
+   "lessonSlug": "perfekt-haben-und-sein",
+   "type": "multipleChoice",
+   "promptDE": "Der Zahnarzt ___ mir einen Zahn gezogen.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ist",
+     "hat",
+     "wird",
+     "sei"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "'einen Zahn' = Akkusativ ⇒ haben.",
+   "explanationAfterAnswerFA": "«einen Zahn» = Akkusativ ⇐ haben.",
+   "explanationAfterAnswerEN": "'einen Zahn' = accusative ⇒ haben."
+  },
+  {
+   "id": "ex-unregbed-2",
+   "lessonSlug": "perfekt-haben-und-sein",
+   "type": "multipleChoice",
+   "promptDE": "Meine Tochter ___ letztes Jahr von zu Hause ausgezogen.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hat",
+     "ist",
+     "wurde",
+     "habe"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "ausziehen = die Wohnung verlassen ⇒ sein.",
+   "explanationAfterAnswerFA": "ausziehen = از خانه رفتن ⇐ sein.",
+   "explanationAfterAnswerEN": "ausziehen = to move out ⇒ sein."
+  },
+  {
+   "id": "ex-unregbed-3",
+   "lessonSlug": "perfekt-haben-und-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Warum ___ du die Schuhe nicht ausgezogen?",
+    "correctAnswer": "hast",
+    "alternatives": [
+     "bist",
+     "wirst"
+    ]
+   },
+   "explanationAfterAnswerDE": "'die Schuhe' = Akkusativ ⇒ haben.",
+   "explanationAfterAnswerFA": "«die Schuhe» = Akkusativ ⇐ haben.",
+   "explanationAfterAnswerEN": "'die Schuhe' = accusative ⇒ haben."
+  },
+  {
+   "id": "ex-unregbed-4",
+   "lessonSlug": "perfekt-haben-und-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gestern ___ ich meinem alten Lehrer begegnet.",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "habe",
+     "wurde"
+    ]
+   },
+   "explanationAfterAnswerDE": "begegnen: Dativ, Perfekt mit 'sein'.",
+   "explanationAfterAnswerFA": "begegnen: Dativ، Perfekt با «sein».",
+   "explanationAfterAnswerEN": "begegnen: dative, perfect with 'sein'."
+  },
+  {
+   "id": "ex-unregbed-5",
+   "lessonSlug": "perfekt-haben-und-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Kuchen ___ mir gut gelungen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "gelingen ⇒ sein, auch mit Dativ.",
+   "explanationAfterAnswerFA": "gelingen ⇐ sein، حتی با Dativ.",
+   "explanationAfterAnswerEN": "gelingen ⇒ sein, even with a dative."
+  },
+  {
+   "id": "ex-unregbed-6",
+   "lessonSlug": "perfekt-haben-und-sein",
+   "type": "matching",
+   "promptDE": "haben oder sein? Ordne zu.",
+   "promptFA": "haben یا sein؟ وصل کن.",
+   "promptEN": "haben or sein? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "… den Lastwagen gefahren",
+      "right": "haben"
+     },
+     {
+      "left": "… mit dem Lastwagen gefahren",
+      "right": "sein"
+     },
+     {
+      "left": "… in eine neue Wohnung gezogen",
+      "right": "sein"
+     },
+     {
+      "left": "… das Boot ans Ufer gezogen",
+      "right": "haben"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Nur ein Akkusativobjekt ändert das Hilfsverb; 'mit dem Lastwagen' ist keins.",
+   "explanationAfterAnswerFA": "فقط مفعول Akkusativ فعل کمکی را عوض می‌کند؛ «mit dem Lastwagen» مفعول نیست.",
+   "explanationAfterAnswerEN": "Only an accusative object changes the auxiliary; 'mit dem Lastwagen' is not one."
+  },
+  {
+   "id": "ex-unregbed-7",
+   "lessonSlug": "perfekt-haben-und-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Pilotin fliegt die Maschine.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Die Pilotin hat die Maschine geflogen."
+   },
+   "explanationAfterAnswerDE": "'die Maschine' = Akkusativ ⇒ haben.",
+   "explanationAfterAnswerFA": "«die Maschine» = Akkusativ ⇐ haben.",
+   "explanationAfterAnswerEN": "'die Maschine' = accusative ⇒ haben."
+  },
+  {
+   "id": "ex-unregbed-8",
+   "lessonSlug": "perfekt-haben-und-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir folgen dem Weg.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Wir sind dem Weg gefolgt."
+   },
+   "explanationAfterAnswerDE": "folgen + Dativ ⇒ sein.",
+   "explanationAfterAnswerFA": "folgen + Dativ ⇐ sein.",
+   "explanationAfterAnswerEN": "folgen + dative ⇒ sein."
+  },
+  {
+   "id": "ex-unregbed-9",
+   "lessonSlug": "perfekt-haben-und-sein",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "nie",
+     "passiert",
+     "mir",
+     "ist",
+     "Das",
+     "noch"
+    ],
+    "correctSentence": "Das ist mir noch nie passiert."
+   },
+   "explanationAfterAnswerDE": "passieren ⇒ sein.",
+   "explanationAfterAnswerFA": "passieren ⇐ sein.",
+   "explanationAfterAnswerEN": "passieren ⇒ sein."
+  },
+  {
+   "id": "ex-unregsts-1",
+   "lessonSlug": "stark-oder-schwach",
+   "type": "multipleChoice",
+   "promptDE": "Die Lampe ___ früher über dem Tisch.",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hängte",
+     "hing",
+     "hang",
+     "hangte"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wo? Kein Objekt ⇒ stark: hing.",
+   "explanationAfterAnswerFA": "کجا؟ بدون مفعول ⇐ قوی: hing.",
+   "explanationAfterAnswerEN": "Where? No object ⇒ strong: hing."
+  },
+  {
+   "id": "ex-unregsts-2",
+   "lessonSlug": "stark-oder-schwach",
+   "type": "multipleChoice",
+   "promptDE": "Hast du die Wäsche schon auf die Leine ___?",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gehangen",
+     "gehängt",
+     "gehingt",
+     "gehungen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "'die Wäsche' = Objekt ⇒ schwach: gehängt.",
+   "explanationAfterAnswerFA": "«die Wäsche» مفعول است ⇐ باقاعده: gehängt.",
+   "explanationAfterAnswerEN": "'die Wäsche' = object ⇒ weak: gehängt."
+  },
+  {
+   "id": "ex-unregsts-3",
+   "lessonSlug": "stark-oder-schwach",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Als es knallte, ___ sie heftig.",
+    "correctAnswer": "erschrak",
+    "alternatives": [
+     "erschreckte",
+     "erschrickte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie bekommt selbst Angst ⇒ stark: erschrak.",
+   "explanationAfterAnswerFA": "خودش می‌ترسد ⇐ قوی: erschrak.",
+   "explanationAfterAnswerEN": "She gets scared herself ⇒ strong: erschrak."
+  },
+  {
+   "id": "ex-unregsts-4",
+   "lessonSlug": "stark-oder-schwach",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Endlich habe ich die Prüfung ___!",
+    "correctAnswer": "geschafft",
+    "alternatives": [
+     "geschaffen",
+     "geschufen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Erfolg haben ⇒ schwach: geschafft.",
+   "explanationAfterAnswerFA": "از پس کاری برآمدن ⇐ باقاعده: geschafft.",
+   "explanationAfterAnswerEN": "To succeed ⇒ weak: geschafft."
+  },
+  {
+   "id": "ex-unregsts-5",
+   "lessonSlug": "stark-oder-schwach",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Hebamme hat das Baby ___: 3400 Gramm.",
+    "correctAnswer": "gewogen",
+    "alternatives": [
+     "gewiegt",
+     "gewagt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gewicht ⇒ stark: gewogen.",
+   "explanationAfterAnswerFA": "وزن ⇐ قوی: gewogen.",
+   "explanationAfterAnswerEN": "Weight ⇒ strong: gewogen."
+  },
+  {
+   "id": "ex-unregsts-6",
+   "lessonSlug": "stark-oder-schwach",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل مناسب است؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "neue Arbeitsplätze …",
+      "right": "geschaffen"
+     },
+     {
+      "left": "die Arbeit rechtzeitig …",
+      "right": "geschafft"
+     },
+     {
+      "left": "das Messer …",
+      "right": "geschliffen"
+     },
+     {
+      "left": "den Sack über den Boden …",
+      "right": "geschleift"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "neu machen: geschaffen · Erfolg: geschafft · scharf machen: geschliffen · ziehen: geschleift.",
+   "explanationAfterAnswerFA": "ایجاد کردن: geschaffen · موفق شدن: geschafft · تیز کردن: geschliffen · روی زمین کشیدن: geschleift.",
+   "explanationAfterAnswerEN": "create: geschaffen · manage: geschafft · sharpen: geschliffen · drag: geschleift."
+  },
+  {
+   "id": "ex-unregsts-7",
+   "lessonSlug": "stark-oder-schwach",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Mantel hängt im Schrank.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Der Mantel hing im Schrank."
+   },
+   "explanationAfterAnswerDE": "Wo? ⇒ stark: hing.",
+   "explanationAfterAnswerFA": "کجا؟ ⇐ قوی: hing.",
+   "explanationAfterAnswerEN": "Where? ⇒ strong: hing."
+  },
+  {
+   "id": "ex-unregsts-8",
+   "lessonSlug": "stark-oder-schwach",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Lärm erschreckt die Kinder.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Der Lärm erschreckte die Kinder."
+   },
+   "explanationAfterAnswerDE": "'die Kinder' = Objekt ⇒ schwach.",
+   "explanationAfterAnswerFA": "«die Kinder» مفعول است ⇐ باقاعده.",
+   "explanationAfterAnswerEN": "'die Kinder' = object ⇒ weak."
+  },
+  {
+   "id": "ex-unregsts-9",
+   "lessonSlug": "stark-oder-schwach",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "bewogen",
+     "Was",
+     "dich",
+     "Kündigung",
+     "hat",
+     "zur"
+    ],
+    "correctSentence": "Was hat dich zur Kündigung bewogen?"
+   },
+   "explanationAfterAnswerDE": "Grund ⇒ stark: bewogen.",
+   "explanationAfterAnswerFA": "دلیل ⇐ قوی: bewogen.",
+   "explanationAfterAnswerEN": "Reason ⇒ strong: bewogen."
   }
  ]
 }

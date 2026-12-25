@@ -101,6 +101,7 @@ void main() {
               // Ihre «آموزش ویژه» sind jetzt eigene Lektionen (2026-12-25).
               'reflexiv_verben',
               'trennbar_verben',
+              'unregelm_verben',
               'verb_praep',
             }.contains(d.id),
             reason: d.id);

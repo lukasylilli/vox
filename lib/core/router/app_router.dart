@@ -69,7 +69,6 @@ import '../../features/wortschatz/screens/wortschatz_home_screen.dart';
 import '../../features/konnektoren/screens/konnektoren_grammar_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart';
 import '../../features/verb_praep/screens/verb_praep_grammar_screen.dart';
-import '../../features/unregelm_verben/screens/unregelm_grammar_screen.dart';
 import '../../features/grammatik/screens/grammar_topic_screen.dart';
 import '../../features/vokabular/screens/wort_seite_screen.dart';
 import '../constants/app_routes.dart';
@@ -752,7 +751,8 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) => const UnregelmGrammarScreen(),
+          builder: (ctx, _) =>
+              const DeckGrammatikScreen(deckId: 'unregelm_verben'),
         ),
         // Lukas 2026-12-09 (Deck ⑥, 4ط): das alte Quiz ist ersetzt durch die
         // Prüfung nach Lektionen, die Detailseite durch die Wortkarte.

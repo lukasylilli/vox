@@ -35,13 +35,14 @@ import 'package:flutter/material.dart';
 final _persisch = RegExp('[\u0600-\u06FF]');
 const _wort = "-?[A-Za-zÄÖÜäöüß0-9][A-Za-zÄÖÜäöüß0-9'’-]*";
 final _deutscheStelle = RegExp(
-    '$_wort(?:(?: ?[,/] ?| [–+=] | … | |[!?]? – |[.!?] (?=[A-ZÄÖÜ]))$_wort)*'
+    '$_wort(?:(?: ?[,/→] ?| [–+=] | … | |[!?]? – |[.!?] (?=[A-ZÄÖÜ]))$_wort)*'
     r'(?: …|…|[!?])?(\.?)');
 
 /// Übersetzter Text ([text], persisch) mit deutschen Wörtern darin: jede
 /// deutsche Stelle wird für sich links-nach-rechts gesetzt (Unicode-Isolate),
 /// sonst springen Bindestrich und Satzzeichen auf die falsche Seite («bei-»
-/// als «-bei», «Ich stimme dir zu.» mit dem Punkt vorn). Text ohne Persisch
+/// als «-bei», «Ich stimme dir zu.» mit dem Punkt vorn; «a → ä» stünde als
+/// «ä → a» da, also verkehrt herum). Text ohne Persisch
 /// bleibt, wie er ist.
 String deutschImText(String text) {
   if (!text.contains(_persisch)) return text;

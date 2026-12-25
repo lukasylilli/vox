@@ -126,10 +126,11 @@ void main() {
       // Dativ/Akkusativ (2026-12-25): 11 Lektionen, jede genau ein Niveau.
       // Reflexivverben (2026-12-25): 10 Lektionen, ebenso.
       // Trennbare und untrennbare Verben (2026-12-25): 8 Lektionen, ebenso.
+      // Unregelmäßige Verben (2026-12-25): 13 Lektionen, ebenso.
       expect(groesse, {
-        'A1': 128, 'A2': 213, 'B1': 228, 'B2': 172, 'C1': 60, 'C2': 3,
+        'A1': 137, 'A2': 245, 'B1': 261, 'B2': 186, 'C1': 60, 'C2': 3,
       });
-      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 128,
+      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 137,
           reason: 'Kleinschreibung aus der Route');
       expect(niveauTest.vorrat('X9', lektionen, uebungen), isEmpty);
     });
