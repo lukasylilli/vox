@@ -26,6 +26,7 @@
 | روال دور کلمه — فایل‌ها و پیشرفت | `docs/WORTROUTINE.md` (بخش دوم) | فقط در کار کلمه |
 | تاریخچه‌ی تغییرهای MAP | `docs/MAP_VERLAUF.md` | هنگام نیاز |
 | وضعیت و قدم‌های باز | `PLAN.md` | اول هر چت |
+| ساختار Grammatik و Prüfungen › Übungen (طرح) | `docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md` | قبل از کار روی Grammatik، Prüfungen یا پوشه‌ی تمرین‌ها |
 
 ارجاع‌های قدیمی مثل «PROJECT_MAP.md → wortschatz_grammatikon.dart» حالا در `docs/DATEIEN.md` هستند.
 
@@ -322,6 +323,8 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 **📋 فهرست دک‌ها:** **فهرست هر دک Auswendiglernen = خود صفحه‌ی Wortschatz با فیلتر همان دک، و هرگز چیز بیشتری نشان نمی‌دهد** (Lukas، 2026-12-06 و 2026-12-22: «همیشه این صفحه، همان Wortschatz ولی با فیلتر مربوطه هست، هیچ وقت چیز بیشتری نشان نمیدهد») ⇒ `wortschatz_list_screen.dart` با `buch` (فیلتر دک: `deckFilterProvider`، جدا از فیلتر «همه‌ی کلمه‌ها»).
 
 **🗂️ تمرین‌ها — یک مجموعه، چهار جا (Lukas، 2026-12-17؛ ساختار ✅ 2026-12-17: `pruefungen/data/uebungen_katalog.dart` منبع واحد، `uebungen_screen.dart`، لینک `uebungen_link.dart`، دک‌های `std:uebungen:*`):** همه‌ی تمرین‌ها یک جای اصلی دارند: صفحه‌ی **`Prüfungen::Übungen`** (ظاهر مثل Wortschatz: فهرست + فیلتر/مرتب‌سازی بر اساس سطح، درس، موضوع، نوع تمرین). سه جای دیگر صفحه‌ی تازه نمی‌سازند و فقط لینک می‌دهند: Grammatik (دکمه‌ی «تمرین» هر موضوع ⇒ `Prüfungen::Übungen::<موضوع>`، مثلاً Nebensatz) · Auswendiglernen (دکمه‌ی تمرین هر دک ⇒ `Prüfungen::Übungen::<دک>`، مثلاً Konnektoren) · Wortschatz::Leitner (همان تمرین‌ها با سطح/درس Prüfungen؛ قوانین مرور: تصمیم ۸ در `docs/zukunft/UEBUNGEN.md`). **در هیچ جای دیگر تمرین جداگانه ساخته یا نمایش داده نمی‌شود**؛ لایتنر فقط ترتیب را عوض می‌کند (سطح A1–C2، بعد درس): Deckهای آماده «Übungen › سطح › درس» (درس ۲۰ کلمه، دفترچه/مرور)، و **همین تقسیم در Prüfungen::Übungen فیلتر است**. شکل هر تمرین ثابت؛ جعبه فقط در لایتنر. تمرین‌های قدیمی که جداگانه یا جای اشتباه‌اند به همین ساختار منتقل می‌شوند. جزئیات: `docs/zukunft/UEBUNGEN.md` بخش «🗂️ قوانین Lukas (2026-12-17)».
+
+**🧭 ساختار تازه‌ی Grammatik و Prüfungen › Übungen (Lukas، 2026-12-25 — طرح، ⛔ هنوز ساخته نشده؛ `docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md`):** دو جای اصلی: هر گرامر در Grammatik، هر تمرین در Prüfungen › Übungen؛ دک‌های Auswendiglernen، لایتنر و آخر هر درس گرامر فقط همان را نشان می‌دهند. ترتیب همه‌جا: سطح A1–C2 ⇐ دسته (Grammatik · Auswendiglernen · آزمون‌ها · Wörter) ⇐ Lektion. هر درس گرامر فقط یک سطح دارد؛ گرامر چندسطحی = چند درس به هم وصل. یک فهرست موضوع مشترک برای گرامر و تمرین. Prüfungen = آموزش · تمرین · آزمون.
 
 **🎚️ سطح تمرین (Lukas، 2026-12-21، deck ⑥ «۴ف»):** سطح هر تمرین = سطح کلمه، **مگر** نوع تمرین حداقل سطح داشته باشد (`uebungMindestNiveau` در `leitner/data/uebung_fragen.dart`: Konjunktiv II ⇒ B2، Konjunktiv I ⇒ C1) ⇐ سطح = بالاتریِ این دو (`uebungNiveau`). همین قاعده در هر سه جا: `uebungen_katalog.dart` (فیلتر سطح/درس)، `standard_decks.dart` (کلمه در «Übungen › B2» هم می‌آید — `uebungZusatzNiveaus`)، `leitner_controller.dart` (در دک «Übungen › سطح» فقط تمرین‌های همان سطح).
 
