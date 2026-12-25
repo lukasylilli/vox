@@ -54,7 +54,7 @@ class AppL10n {
   static const _s = <String, Map<String, String>>{
     'fa': {
       // فاز G / G7a — تمرین‌های درس گرامر
-      'uebung_start'        : 'تمرین این درس ({n})',
+      'uebung_start'        : 'تمرین ({n})',
       'uebung_progress'     : 'تمرین {i} از {n}',
       'uebung_result'       : '{r} از {n} درست',
       'uebung_repeat'       : 'دوباره از اول',
@@ -533,6 +533,11 @@ class AppL10n {
       'leitner_art_karten'  : 'فقط کارت‌های لایتنر',
       'leitner_art_uebungen': 'فقط همه‌ی تمرین‌ها',
       'leitner_art_eine'    : 'یک تمرین مشخص',
+      'gp_titel'            : 'آزمون گرامری',
+      'gp_sub'              : 'آزمون گرامری: هر درس گرامر یک آزمون',
+      'gp_knopf'            : 'آزمون',
+      'gp_fragen_n'         : '{n} سؤال',
+      'gp_beste'            : 'بهترین: {p}',
       'lektion_pruefung'    : 'آزمون درس‌ها',
       'lektion_n'           : 'درس {n}',
       'lektion_woerter_n'   : '{n} کلمه',
@@ -1093,7 +1098,7 @@ class AppL10n {
     },
     'en': {
       // Phase G / G7a — grammar lesson exercises
-      'uebung_start'        : 'Practise this lesson ({n})',
+      'uebung_start'        : 'Practise ({n})',
       'uebung_progress'     : 'Exercise {i} of {n}',
       'uebung_result'       : '{r} of {n} correct',
       'uebung_repeat'       : 'Start again',
@@ -1568,6 +1573,11 @@ class AppL10n {
       'leitner_art_karten'  : 'Leitner cards only',
       'leitner_art_uebungen': 'All exercises only',
       'leitner_art_eine'    : 'One specific exercise',
+      'gp_titel'            : 'Grammar test',
+      'gp_sub'              : 'One test for every grammar lesson',
+      'gp_knopf'            : 'Test',
+      'gp_fragen_n'         : 'Questions: {n}',
+      'gp_beste'            : 'Best: {p}',
       'lektion_pruefung'    : 'Lesson tests',
       'lektion_n'           : 'Lesson {n}',
       'lektion_woerter_n'   : '{n} words',

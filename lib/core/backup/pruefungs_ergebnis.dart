@@ -41,6 +41,9 @@ import 'dart:math' show Random;
 /// alte Kennungen werden nie umbenannt (sonst verwaist ihre Geschichte).
 const String pruefungsArtGrammatikNiveau = 'grammatik_niveau';
 
+/// Prüfung einer Grammatik-Lektion (2026-12-25); `niveau` = slug der Lektion.
+const String pruefungsArtGrammatikLektion = 'grammatik_lektion';
+
 /// Bekannte Teile. Ein Simulator darf eigene Teil-Namen verwenden (z. B. die
 /// Modulnamen eines Instituts); diese sind nur die gemeinsamen Fertigkeiten.
 const String teilLesen = 'lesen';

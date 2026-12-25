@@ -24,6 +24,7 @@ import 'package:vox/core/database/app_database.dart';
 import 'package:vox/features/auswendiglernen/data/auswendig_decks.dart';
 import 'package:vox/features/grammatik/controllers/grammar_catalog_controller.dart';
 import 'package:vox/features/grammatik/controllers/grammatik_lektion_controller.dart';
+import 'package:vox/features/grammatik/controllers/grammatik_pruefung_controller.dart';
 import 'package:vox/features/grammatik/models/grammar_catalog.dart';
 import 'package:vox/features/grammatik/models/grammatik_uebung.dart';
 import 'package:vox/features/grammatik/screens/grammatik_lektion_screen.dart'
@@ -126,6 +127,13 @@ void main() {
       // Überall dieselbe Frage mit dem neuen Text.
       final frage = uebungKarteFuer(uebungFest, key, const {}, fest)!;
       expect(frage.fest!.satz, _neuerSatz);
+      // 5 Grammatikprüfung der Lektion (Liste und Lektionsende: eine Adresse).
+      final pr = (await c.read(grammatikPruefungenProvider.future))[_slug]!;
+      expect(pr.fragen.where((u) => u.schluessel == key).single.satz,
+          _neuerSatz);
+      // … genau die Übungen dieser Lektion, nicht mehr.
+      expect(pr.fragen.map((u) => u.schluessel).toSet(),
+          lektion.map((e) => e.schluessel).toSet());
     }
     // Name der Lektion: eine Quelle für Ordner und Leitner.
     final deckName = std.decks.firstWhere((d) => d.id == ordnerId).name;
@@ -205,6 +213,8 @@ void main() {
         'GrammatikLektionScreen(',
         'LektionenScreen(',
         'LektionsPruefungScreen(',
+        'GrammatikPruefungenScreen(',
+        'GrammatikPruefungScreen(',
       ]) {
         expect(
             [
@@ -219,7 +229,14 @@ void main() {
       expect(wo(RegExp(r'\bUebungKarte\(')).toSet(), {
         'lib/features/grammatik/widgets/uebung_karte.dart',
         'lib/features/grammatik/widgets/uebungs_sitzung.dart',
+        'lib/features/grammatik/screens/grammatik_pruefung_screen.dart',
         'lib/features/leitner/screens/uebung_sitzung_screen.dart',
+      });
+      // Zeit, Abbruch, Ergebnis: ein Ablauf für alle Prüfungen mit Uhr.
+      expect(wo(RegExp(r'\bPruefungsAblauf\(')).toSet(), {
+        'lib/features/pruefungen/widgets/pruefungs_ablauf.dart',
+        'lib/features/leitner/screens/lektion_pruefung_screen.dart',
+        'lib/features/grammatik/screens/grammatik_pruefung_screen.dart',
       });
       expect(wo(RegExp(r'\bUebungFrageAnsicht\(')).toSet(), {
         'lib/features/leitner/screens/leitner_review_screen.dart',

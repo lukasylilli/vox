@@ -136,3 +136,4 @@
 - `temp/dativ-akkusativ-grammatik` (2026-12-25 gemergt: Grammatik des Decks Dativ und Akkusativ Verben)
 - `temp/reflexiv-grammatik` (2026-12-25 gemergt: Grammatik des Decks Reflexivverben)
 - `temp/trennbar-grammatik` (2026-12-25 gemergt: Grammatik des Decks Trennbare und untrennbare Verben + Wächter «eine Quelle»)
+- `temp/grammatik-pruefung` (2026-12-25 gemergt: Grammatikprüfung)

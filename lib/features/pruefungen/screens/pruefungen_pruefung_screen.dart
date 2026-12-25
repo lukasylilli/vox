@@ -78,6 +78,19 @@ class PruefungenPruefungScreen extends StatelessWidget {
                 ),
               )),
 
+          // Lukas 2026-12-25: Grammatikprüfung — hier ist die Quelle; am Ende
+          // jeder Grammatik-Lektion öffnet derselbe Weg nur ihre Prüfung.
+          const Divider(),
+          const SizedBox(height: AppSizes.sm),
+          _TopicQuizTile(
+            key    : const ValueKey('grammatikpruefung'),
+            icon   : Icons.menu_book_rounded,
+            color  : const Color(0xFF00695C),
+            titleDe: 'Grammatikprüfung',
+            titleFa: AppL10n.t(context, 'gp_sub'),
+            onTap  : () => context.push(AppRoutes.grammatikPruefungen),
+          ),
+
           // Lukas 2026-12-07: Prüfung nach Lektionen der Buch-Decks — dieselbe
           // Seite wie in Auswendiglernen (ersetzt das alte Präpositionen-Quiz).
           const SizedBox(height: AppSizes.sm),
@@ -273,6 +286,7 @@ class _OrgCard extends StatelessWidget {
 
 class _TopicQuizTile extends StatelessWidget {
   const _TopicQuizTile({
+    super.key,
     required this.icon,
     required this.color,
     required this.titleDe,

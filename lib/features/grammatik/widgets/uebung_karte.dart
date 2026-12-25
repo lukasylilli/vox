@@ -33,10 +33,15 @@ class UebungKarte extends StatefulWidget {
     super.key,
     required this.uebung,
     required this.onGeprueft,
+    this.pruefung = false,
   });
 
   final GrammatikUebung uebung;
   final ValueChanged<bool> onGeprueft;
+
+  /// Prüfung: die Lösung wird nie gezeigt — keine Rückmeldung, kein
+  /// „Lösung ansehen"; der Aufrufer geht sofort weiter.
+  final bool pruefung;
 
   @override
   State<UebungKarte> createState() => _UebungKarteState();
@@ -45,6 +50,7 @@ class UebungKarte extends StatefulWidget {
 class _UebungKarteState extends State<UebungKarte> {
   /// null = noch nicht bewertet.
   bool? _richtig;
+  bool _abgegeben = false;
 
   // Auswahl (multipleChoice / fillBlank)
   late final List<String> _optionen;
@@ -83,8 +89,9 @@ class _UebungKarteState extends State<UebungKarte> {
   }
 
   void _bewerte(bool richtig) {
-    if (_richtig != null) return;
-    setState(() => _richtig = richtig);
+    if (_abgegeben) return;
+    _abgegeben = true;
+    if (!widget.pruefung) setState(() => _richtig = richtig);
     widget.onGeprueft(richtig);
   }
 
@@ -397,12 +404,14 @@ class _UebungKarteState extends State<UebungKarte> {
                       : () => _bewerte(u.pruefeUmformung(_eingabe.text)),
                 ),
               ),
-              const SizedBox(width: AppSizes.sm),
               // Lösung ansehen zählt als nicht gelöst.
-              VoxButton.text(
-                label: AppL10n.t(context, 'show_answer'),
-                onPressed: () => _bewerte(false),
-              ),
+              if (!widget.pruefung) ...[
+                const SizedBox(width: AppSizes.sm),
+                VoxButton.text(
+                  label: AppL10n.t(context, 'show_answer'),
+                  onPressed: () => _bewerte(false),
+                ),
+              ],
             ],
           ),
         ],

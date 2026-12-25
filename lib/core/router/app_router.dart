@@ -14,6 +14,7 @@ import '../../features/grammatik/screens/grammatik_home_screen.dart';
 import '../../features/grammatik/screens/grammatik_katalog_screen.dart';
 import '../../features/grammatik/screens/grammatik_lektion_screen.dart';
 import '../../features/grammatik/screens/grammatik_niveautest_screen.dart';
+import '../../features/grammatik/screens/grammatik_pruefung_screen.dart';
 import '../../features/grammatik/screens/lesson_detail_screen.dart';
 import '../../features/grammatik/screens/level_lessons_screen.dart';
 import '../../features/leitner/screens/leitner_home_screen.dart';
@@ -422,6 +423,19 @@ final appRouter = GoRouter(
         GoRoute(
           path   : 'pruefung',
           builder: (ctx, _) => const PruefungenPruefungScreen(),
+          routes : [
+            GoRoute(
+              path   : 'grammatik',
+              builder: (ctx, _) => const GrammatikPruefungenScreen(),
+              routes : [
+                GoRoute(
+                  path   : ':slug',
+                  builder: (ctx, state) => GrammatikPruefungScreen(
+                      slug: state.pathParameters['slug']!),
+                ),
+              ],
+            ),
+          ],
         ),
         GoRoute(
           path   : ':type',

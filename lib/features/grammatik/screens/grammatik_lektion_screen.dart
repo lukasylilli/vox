@@ -181,7 +181,7 @@ class _Teile extends StatelessWidget {
 int uebungenProDurchgang(GrammatikLektion lek, int quellUebungen) =>
     quellUebungen + BeispielUebungen.anzahl(lek);
 
-/// Knopf „Diese Lektion üben (n)" — nur, wenn die Lektion Übungen hat.
+/// Knöpfe „Übung (n)" und „Prüfung" — nur, wenn die Lektion Übungen hat.
 class _UebungStart extends ConsumerWidget {
   const _UebungStart({required this.slug});
   final String slug;
@@ -195,17 +195,35 @@ class _UebungStart extends ConsumerWidget {
         ? 0
         : uebungenProDurchgang(lek, quelle.length);
     if (n == 0) return const SizedBox.shrink();
-    final label = AppL10n.tf(context, 'uebung_start', {'n': '$n'});
     // Stufe 2 «alte Übungen ordnen» (Lukas 2026-12-17): keine eigene
     // Übungsseite — dieselben Übungen in Prüfungen::Übungen, nur diese Lektion.
-    void los() => context.push(AppRoutes.uebungenGrammatik(slug));
+    // Daneben (Lukas 2026-12-25) die Prüfung genau dieser Lektion — dieselbe
+    // Seite wie in Prüfungen › Prüfung › Grammatikprüfung.
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: AppSizes.md),
-      child: VoxButton.primary(
-        label: label,
-        icon: Icons.edit_note_rounded,
-        expand: true,
-        onPressed: los,
+      child: Row(
+        children: [
+          Expanded(
+            child: VoxButton.primary(
+              key: const ValueKey('lektion_uebung'),
+              label: AppL10n.tf(
+                  context, 'uebung_start', {'n': Formatters.digits(n)}),
+              icon: Icons.edit_note_rounded,
+              expand: true,
+              onPressed: () => context.push(AppRoutes.uebungenGrammatik(slug)),
+            ),
+          ),
+          const SizedBox(width: AppSizes.sm),
+          Expanded(
+            child: VoxButton.secondary(
+              key: const ValueKey('lektion_pruefung'),
+              label: AppL10n.t(context, 'gp_knopf'),
+              icon: Icons.assignment_turned_in_rounded,
+              expand: true,
+              onPressed: () => context.push(AppRoutes.grammatikPruefung(slug)),
+            ),
+          ),
+        ],
       ),
     );
   }

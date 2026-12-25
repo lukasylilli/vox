@@ -159,9 +159,12 @@ void main() {
         final n = uebungenProDurchgang(lek, quelle);
         expect(n, quelle + lek.examples.length, reason: lek.slug);
         final label = sprache == 'fa'
-            ? 'تمرین این درس ($n)'
-            : 'Practise this lesson ($n)';
+            ? 'تمرین ($n)'
+            : 'Practise ($n)';
         expect(find.text(label), findsOneWidget, reason: lek.slug);
+        // Daneben die Prüfung dieser Lektion (Lukas 2026-12-25)
+        expect(find.byKey(const ValueKey('lektion_pruefung')), findsOneWidget,
+            reason: lek.slug);
       }
     });
   }

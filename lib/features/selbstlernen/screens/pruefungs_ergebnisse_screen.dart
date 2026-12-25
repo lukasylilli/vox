@@ -1,7 +1,8 @@
 // FILE: lib/features/selbstlernen/screens/pruefungs_ergebnisse_screen.dart
 // PHASE: X.5 — Entscheidung 8c (Lukas 2026-12-07): «نمره در Selbstlernen
 //        ثبت می‌شود» — hier stehen die Ergebnisse aller abgeschlossenen
-//        Prüfungen (Lektionsprüfungen der Buch-Decks, Grammatik-Niveau-Test),
+//        Prüfungen (Lektionsprüfungen der Buch-Decks, Grammatikprüfung,
+//        Grammatik-Niveau-Test),
 //        neueste zuerst. Nur Anzeige; gespeichert wird beim Prüfungsende
 //        (`pruefungsErgebnisseProvider`, Teil der Sicherung).
 import 'package:flutter/material.dart';
@@ -11,6 +12,8 @@ import '../../../core/backup/pruefungs_ergebnis.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/utils/formatters.dart';
+import '../../grammatik/controllers/grammar_catalog_controller.dart';
+import '../../grammatik/models/grammar_catalog.dart';
 import '../../leitner/data/lektion_pruefung.dart';
 import '../../leitner/screens/lektion_pruefung_screen.dart' show buchTitel;
 import '../../pruefungen/controllers/pruefungs_ergebnisse_controller.dart';
@@ -18,7 +21,8 @@ import '../../pruefungen/controllers/pruefungs_ergebnisse_controller.dart';
 class PruefungsErgebnisseScreen extends ConsumerWidget {
   const PruefungsErgebnisseScreen({super.key});
 
-  String _titel(BuildContext context, PruefungsErgebnis e) {
+  String _titel(BuildContext context, PruefungsErgebnis e,
+      GrammatikKatalog? grammatik) {
     if (e.art == pruefungsArtLektion) {
       final l = lektionAusSchluessel(e.niveau);
       if (l != null) {
@@ -36,12 +40,20 @@ class PruefungsErgebnisseScreen extends ConsumerWidget {
     if (e.art == pruefungsArtGrammatikNiveau) {
       return 'Grammatik ${e.niveau ?? ''}'.trim();
     }
+    if (e.art == pruefungsArtGrammatikLektion) {
+      final l =
+          grammatik?.eintraege.where((x) => x.slug == e.niveau).firstOrNull;
+      return l == null
+          ? 'Grammatikprüfung'
+          : 'Grammatikprüfung · ${l.niveau.toUpperCase()} · ${l.de}';
+    }
     return e.art;
   }
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final liste = ref.watch(pruefungsErgebnisseProvider);
+    final grammatik = ref.watch(grammatikKatalogProvider).valueOrNull;
     return Scaffold(
       appBar: AppBar(title: Text(AppL10n.t(context, 'ergebnisse_titel'))),
       body: liste.when(
@@ -66,7 +78,7 @@ class PruefungsErgebnisseScreen extends ConsumerWidget {
               final e = neu[i];
               return Card(
                 child: ListTile(
-                  title: Text(_titel(context, e)),
+                  title: Text(_titel(context, e, grammatik)),
                   subtitle: Text(Formatters.relativeDate(e.am.toLocal())),
                   trailing: Column(
                     mainAxisAlignment: MainAxisAlignment.center,

@@ -9,7 +9,8 @@
 //            richtige Antwort wird nie gezeigt. Nur wer bis zur letzten Frage
 //            geht, bekommt ein Ergebnis (Punkte, in Selbstlernen sichtbar);
 //            Abbrechen speichert nichts. Der Leitner bleibt unberührt.
-import 'dart:async';
+//            Uhr, Abbruch und Ergebnis: PruefungsAblauf (gemeinsam mit der
+//            Grammatikprüfung).
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -19,11 +20,12 @@ import '../../../core/backup/pruefungs_ergebnis.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/utils/formatters.dart';
-import '../../../core/widgets/vox_badge.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_dialog.dart';
 import '../../auswendiglernen/data/auswendig_decks.dart';
 import '../../pruefungen/controllers/pruefungs_ergebnisse_controller.dart';
+import '../../pruefungen/widgets/pruefungs_ablauf.dart';
+import '../../pruefungen/widgets/pruefungs_ordner.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../controllers/leitner_controller.dart';
 import '../data/lektion_pruefung.dart';
@@ -83,8 +85,7 @@ class LektionenScreen extends ConsumerWidget {
   }
 }
 
-/// Ein Niveau-Ordner: Zahl der Lektionen, wie viele geschafft sind, und die
-/// Lektionen dieses Niveaus.
+/// Ein Niveau-Ordner mit den Lektionen dieses Niveaus.
 class _NiveauOrdner extends StatelessWidget {
   const _NiveauOrdner({
     required this.buchDeckId,
@@ -104,32 +105,20 @@ class _NiveauOrdner extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    String schluessel(int nr) => lektionsSchluessel(buchDeckId, niveau, nr);
-    final gemacht = [
-      for (var nr = 1; nr <= lektionen.length; nr++)
-        if (beste.containsKey(schluessel(nr))) nr,
-    ].length;
-    return Card(
-      clipBehavior: Clip.antiAlias,
-      margin: const EdgeInsets.only(bottom: AppSizes.sm),
-      child: ExpansionTile(
-        key: ValueKey('lektion_niveau_$niveau'),
-        initiallyExpanded: offen,
-        shape: const Border(),
-        leading: niveau.isEmpty
-            ? const Icon(Icons.more_horiz_rounded)
-            : VoxBadge.level(niveau),
-        title: Text(AppL10n.tf(context, 'lektionen_n',
-            {'n': Formatters.digits(lektionen.length)})),
-        subtitle: gemacht == 0
-            ? null
-            : Text(AppL10n.tf(context, 'lektionen_gemacht_n',
-                {'n': Formatters.digits(gemacht)})),
-        children: [
-          for (var nr = 1; nr <= lektionen.length; nr++)
-            _zeile(context, nr, beste[schluessel(nr)]),
-        ],
-      ),
+    double? ergebnis(int nr) =>
+        beste[lektionsSchluessel(buchDeckId, niveau, nr)];
+    return PruefungsOrdner(
+      niveau: niveau,
+      anzahl: lektionen.length,
+      gemacht: [
+        for (var nr = 1; nr <= lektionen.length; nr++)
+          if (ergebnis(nr) != null) nr,
+      ].length,
+      offen: offen,
+      children: [
+        for (var nr = 1; nr <= lektionen.length; nr++)
+          _zeile(context, nr, ergebnis(nr)),
+      ],
     );
   }
 
@@ -137,16 +126,13 @@ class _NiveauOrdner extends StatelessWidget {
     final karten = lektionen[nr - 1];
     final name =
         AppL10n.tf(context, 'lektion_n', {'n': Formatters.digits(nr)});
-    return ListTile(
+    return PruefungsZeile(
       key: ValueKey('lektion_${niveau}_$nr'),
-      leading: CircleAvatar(child: Text(Formatters.digits(nr))),
-      title: Text(name),
-      subtitle: Text(AppL10n.tf(context, 'lektion_woerter_n',
-          {'n': Formatters.digits(karten.length)})),
-      trailing: ergebnis == null
-          ? const Icon(Icons.play_arrow_rounded)
-          : Text(Formatters.percent(ergebnis),
-              style: Theme.of(context).textTheme.titleMedium),
+      nummer: nr,
+      titel: Text(name),
+      untertitel: AppL10n.tf(context, 'lektion_woerter_n',
+          {'n': Formatters.digits(karten.length)}),
+      ergebnis: ergebnis,
       onTap: () async {
         final ok = await VoxDialog.confirm(
           context,
@@ -186,14 +172,7 @@ class LektionsPruefungScreen extends ConsumerStatefulWidget {
 
 class _LektionsPruefungScreenState
     extends ConsumerState<LektionsPruefungScreen> {
-  List<UebungFrage> _fragen = [];
-  bool _geladen = false;
-  int _i = 0;
-  int _richtig = 0;
-  int _rest = lektionSekundenJeFrage;
-  Timer? _uhr;
-  DateTime? _beginn;
-  bool _fertig = false;
+  List<UebungFrage>? _fragen;
 
   @override
   void initState() {
@@ -201,83 +180,27 @@ class _LektionsPruefungScreenState
     _laden();
   }
 
-  @override
-  void dispose() {
-    _uhr?.cancel();
-    super.dispose();
-  }
-
   Future<void> _laden() async {
     final byId = await ref.read(vokabIndexByIdProvider.future);
     final f = lektionsFragen(widget.karten, byId, zufall: Random());
-    if (!mounted) return;
-    setState(() {
-      _fragen = f;
-      _geladen = true;
-      _beginn = DateTime.now();
-    });
-    _uhrStarten();
-  }
-
-  void _uhrStarten() {
-    _uhr?.cancel();
-    _rest = lektionSekundenJeFrage;
-    if (_i >= _fragen.length) return;
-    _uhr = Timer.periodic(const Duration(seconds: 1), (_) {
-      if (!mounted) return;
-      if (_rest <= 1) {
-        _antworten(null); // Zeit um ⇒ falsch
-      } else {
-        setState(() => _rest--);
-      }
-    });
-  }
-
-  void _antworten(String? a) {
-    if (_i >= _fragen.length) return;
-    final ok = a != null && _fragen[_i].richtig(a);
-    setState(() {
-      if (ok) _richtig++;
-      _i++;
-    });
-    if (_i >= _fragen.length) {
-      _uhr?.cancel();
-      _speichern();
-    } else {
-      _uhrStarten();
-    }
+    if (mounted) setState(() => _fragen = f);
   }
 
   /// Nur am Ende — wer vorher geht, für den wird nichts gespeichert.
-  void _speichern() {
-    if (_fertig) return;
-    _fertig = true;
-    final jetzt = DateTime.now();
-    final n = _fragen.length;
+  void _speichern(int n, int richtig, int dauer) {
     ref.read(pruefungsErgebnisseProvider.notifier).merken(PruefungsErgebnis(
           id: neuePruefungsId(),
           art: pruefungsArtLektion,
           niveau: lektionsSchluessel(
               widget.buchDeckId, widget.niveau, widget.nummer),
           fassung: 2, // 2 = Lektionen je Niveau (2026-12-24)
-          am: jetzt.toUtc(),
-          dauerSekunden:
-              _beginn == null ? null : jetzt.difference(_beginn!).inSeconds,
+          am: DateTime.now().toUtc(),
+          dauerSekunden: dauer,
           zeitLimitSekunden: n * lektionSekundenJeFrage,
-          punkte: _richtig,
+          punkte: richtig,
           maxPunkte: n,
-          teile: {teilWortschatz: PruefungsTeil(punkte: _richtig, maxPunkte: n)},
+          teile: {teilWortschatz: PruefungsTeil(punkte: richtig, maxPunkte: n)},
         ));
-  }
-
-  Future<bool> _verlassenErlaubt() async {
-    if (!_geladen || _fragen.isEmpty || _i >= _fragen.length) return true;
-    return VoxDialog.confirm(
-      context,
-      title: AppL10n.t(context, 'lektion_abbrechen_titel'),
-      message: AppL10n.t(context, 'lektion_abbrechen_text'),
-      confirmLabel: 'lektion_abbrechen_ja',
-    );
   }
 
   @override
@@ -285,135 +208,82 @@ class _LektionsPruefungScreenState
     final titel = '${buchTitel(widget.buchDeckId)} · '
         '${widget.niveau.isEmpty ? '' : '${widget.niveau} · '}'
         '${AppL10n.tf(context, 'lektion_n', {'n': Formatters.digits(widget.nummer)})}';
-    if (!_geladen) {
+    final fragen = _fragen;
+    if (fragen == null) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
-    if (_fragen.isEmpty) {
+    if (fragen.isEmpty) {
       return Scaffold(
         appBar: AppBar(title: Text(titel)),
         body: Center(child: Text(AppL10n.t(context, 'lektion_keine'))),
       );
     }
-    if (_i >= _fragen.length) {
-      return Scaffold(
-        appBar: AppBar(title: Text(titel)),
-        body: Center(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              const Icon(Icons.emoji_events_rounded, size: 64),
-              const SizedBox(height: AppSizes.md),
-              Text(
-                  '${Formatters.digits(_richtig)} / '
-                  '${Formatters.digits(_fragen.length)}',
-                  key: const ValueKey('lektion_ergebnis'),
-                  style: Theme.of(context).textTheme.headlineMedium),
-              Text(Formatters.percent(_richtig / _fragen.length)),
-              const SizedBox(height: AppSizes.sm),
-              Text(AppL10n.t(context, 'lektion_gespeichert'),
-                  textAlign: TextAlign.center),
-              const SizedBox(height: AppSizes.lg),
-              VoxButton.primary(
-                label: AppL10n.t(context, 'uebung_fertig'),
-                onPressed: () => Navigator.of(context).maybePop(),
-              ),
-            ],
-          ),
-        ),
-      );
-    }
+    return PruefungsAblauf(
+      titel: titel,
+      anzahl: fragen.length,
+      sekundenJeFrage: lektionSekundenJeFrage,
+      frage: (context, i, antwort) => _frage(context, i, fragen[i], antwort),
+      onFertig: (richtig, dauer) => _speichern(fragen.length, richtig, dauer),
+    );
+  }
 
-    final f = _fragen[_i];
+  Widget _frage(BuildContext context, int i, UebungFrage f,
+      ValueChanged<bool> antwort) {
+    void antworten(String a) => antwort(f.richtig(a));
     final theme = Theme.of(context);
     final fa = AppL10n.isFa(context);
-    return PopScope(
-      canPop: false,
-      onPopInvokedWithResult: (didPop, _) async {
-        if (didPop) return;
-        if (await _verlassenErlaubt() && context.mounted) {
-          _uhr?.cancel();
-          Navigator.of(context).pop();
-        }
-      },
-      child: Scaffold(
-        appBar: AppBar(
-          title: Text('$titel · ${Formatters.digits(_i + 1)}/'
-              '${Formatters.digits(_fragen.length)}'),
-          bottom: PreferredSize(
-            preferredSize: const Size.fromHeight(4),
-            child: LinearProgressIndicator(value: _i / _fragen.length),
-          ),
-        ),
-        body: ListView(
-          padding: const EdgeInsets.all(AppSizes.lg),
-          children: [
-            Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Icon(Icons.timer_outlined,
-                    color: _rest <= 10 ? Colors.red.shade700 : null),
-                const SizedBox(width: 4),
-                Text(Formatters.digits(_rest),
-                    key: const ValueKey('lektion_uhr'),
-                    style: theme.textTheme.titleMedium?.copyWith(
-                        color: _rest <= 10 ? Colors.red.shade700 : null,
-                        fontWeight: FontWeight.w800)),
-              ],
-            ),
-            const SizedBox(height: AppSizes.sm),
-            Text(AppL10n.t(context, 'uebung_${f.uebung}'),
-                textAlign: TextAlign.center,
-                style: theme.textTheme.labelLarge),
-            if (f.hinweis != null) ...[
-              const SizedBox(height: AppSizes.sm),
-              Text(f.hinweis![fa ? 'fa' : 'en'] ?? f.hinweis!.values.first,
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.bodyMedium),
-            ],
-            const SizedBox(height: AppSizes.md),
-            Text(f.frage,
-                textAlign: TextAlign.center,
-                textDirection: TextDirection.ltr,
-                style: theme.textTheme.headlineSmall
-                    ?.copyWith(fontWeight: FontWeight.w800)),
-            // Regel Lukas 2026-12-20: was genau getippt wird.
-            if (f.antwortForm case final form?) ...[
-              const SizedBox(height: AppSizes.sm),
-              Text(form[fa ? 'fa' : 'en'] ?? '',
-                  key: const ValueKey('pruefung_antwortform'),
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.bodyMedium?.copyWith(
-                      color: theme.colorScheme.primary,
-                      fontWeight: FontWeight.w600)),
-            ],
-            const SizedBox(height: AppSizes.lg),
-            // Lukas 2026-12-07: offensichtliche Antworten werden getippt,
-            // die Reihenfolge mit Bausteinen gelegt.
-            if (f.schreiben)
-              UebungTippFeld(
-                  key: ValueKey('tipp_$_i'),
-                  felder: f.felder,
-                  onAntwort: _antworten)
-            else if (f.ordnen)
-              UebungBausteine(
-                  key: ValueKey('bausteine_$_i'),
-                  bausteine: f.bausteine,
-                  onAntwort: _antworten)
-            else
-            for (final o in f.optionen)
-              Padding(
-                padding: const EdgeInsets.only(bottom: AppSizes.sm),
-                child: VoxButton.secondary(
-                  key: ValueKey('lektion_option_$o'),
-                  label: f.zeige(o, fa),
-                  expand: true,
-                  size: VoxButtonSize.large,
-                  onPressed: () => _antworten(o),
-                ),
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(AppL10n.t(context, 'uebung_${f.uebung}'),
+            textAlign: TextAlign.center, style: theme.textTheme.labelLarge),
+        if (f.hinweis != null) ...[
+          const SizedBox(height: AppSizes.sm),
+          Text(f.hinweis![fa ? 'fa' : 'en'] ?? f.hinweis!.values.first,
+              textAlign: TextAlign.center, style: theme.textTheme.bodyMedium),
+        ],
+        const SizedBox(height: AppSizes.md),
+        Text(f.frage,
+            textAlign: TextAlign.center,
+            textDirection: TextDirection.ltr,
+            style: theme.textTheme.headlineSmall
+                ?.copyWith(fontWeight: FontWeight.w800)),
+        // Regel Lukas 2026-12-20: was genau getippt wird.
+        if (f.antwortForm case final form?) ...[
+          const SizedBox(height: AppSizes.sm),
+          Text(form[fa ? 'fa' : 'en'] ?? '',
+              key: const ValueKey('pruefung_antwortform'),
+              textAlign: TextAlign.center,
+              style: theme.textTheme.bodyMedium?.copyWith(
+                  color: theme.colorScheme.primary,
+                  fontWeight: FontWeight.w600)),
+        ],
+        const SizedBox(height: AppSizes.lg),
+        // Lukas 2026-12-07: offensichtliche Antworten werden getippt,
+        // die Reihenfolge mit Bausteinen gelegt.
+        if (f.schreiben)
+          UebungTippFeld(
+              key: ValueKey('tipp_$i'),
+              felder: f.felder,
+              onAntwort: antworten)
+        else if (f.ordnen)
+          UebungBausteine(
+              key: ValueKey('bausteine_$i'),
+              bausteine: f.bausteine,
+              onAntwort: antworten)
+        else
+          for (final o in f.optionen)
+            Padding(
+              padding: const EdgeInsets.only(bottom: AppSizes.sm),
+              child: VoxButton.secondary(
+                key: ValueKey('lektion_option_$o'),
+                label: f.zeige(o, fa),
+                expand: true,
+                size: VoxButtonSize.large,
+                onPressed: () => antworten(o),
               ),
-          ],
-        ),
-      ),
+            ),
+      ],
     );
   }
 }

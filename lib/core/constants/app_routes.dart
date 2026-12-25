@@ -115,6 +115,10 @@ class AppRoutes {
       '$uebungen/ordner?id=${Uri.encodeQueryComponent(id)}';
   /// «Prüfung» in Prüfungen: Prüfungen der Anbieter und nach Lektionen.
   static const pruefungenPruefung = '/pruefungen/pruefung';
+  /// Grammatikprüfung (Lukas 2026-12-25): Liste und die Prüfung einer Lektion —
+  /// dieselbe Adresse aus der Liste und vom Ende der Lektion.
+  static const grammatikPruefungen = '/pruefungen/pruefung/grammatik';
+  static String grammatikPruefung(String slug) => '$grammatikPruefungen/$slug';
   /// NVV in Prüfungen::Übungen (früher eigenes Quiz, Lukas 2026-12-17).
   static String get uebungenNvv => uebungenThema('nomen_verb_verbindungen');
   /// Grammatik-Seite, geöffnet von der Startseite eines Auswendiglernen-Decks:
