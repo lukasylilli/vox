@@ -30,6 +30,7 @@ class KlickWortText extends StatefulWidget {
     this.maxLines,
     this.overflow,
     this.markiert = false,
+    this.betont,
     this.auswaehlbar = false,
     this.ganzeZeile = true,
   });
@@ -45,6 +46,10 @@ class KlickWortText extends StatefulWidget {
   /// Wörter sichtbar als antippbar zeigen (Primärfarbe + Unterstreichung).
   /// Aus: der Text sieht normal aus, das Antippen funktioniert trotzdem.
   final bool markiert;
+
+  /// Stil der mit `**…**` eingefassten Wörter; die Sternchen selbst werden
+  /// nie gezeigt. `null` ⇒ Sternchen haben keine Bedeutung.
+  final TextStyle? betont;
 
   /// Text lässt sich markieren/kopieren (Leser). Das Antippen eines Worts
   /// bleibt dasselbe.
@@ -65,6 +70,9 @@ class _KlickWortTextState extends State<KlickWortText> {
   /// Erkennern, die in `build` entstehen).
   final List<TapGestureRecognizer> _erkenner = [];
 
+  /// Je Token: steht es zwischen `**…**`?
+  late List<bool> _istBetont;
+
   @override
   void initState() {
     super.initState();
@@ -74,7 +82,10 @@ class _KlickWortTextState extends State<KlickWortText> {
   @override
   void didUpdateWidget(KlickWortText alt) {
     super.didUpdateWidget(alt);
-    if (alt.data != widget.data) _aufbauen();
+    if (alt.data != widget.data ||
+        (alt.betont == null) != (widget.betont == null)) {
+      _aufbauen();
+    }
   }
 
   @override
@@ -92,7 +103,20 @@ class _KlickWortTextState extends State<KlickWortText> {
 
   void _aufbauen() {
     _freigeben();
-    _tokens = zerlegeText(widget.data);
+    if (widget.betont == null) {
+      _tokens = zerlegeText(widget.data);
+      _istBetont = List.filled(_tokens.length, false);
+    } else {
+      _tokens = [];
+      _istBetont = [];
+      final stuecke = widget.data.split('**');
+      for (var i = 0; i < stuecke.length; i++) {
+        for (final t in zerlegeText(stuecke[i])) {
+          _tokens.add(t);
+          _istBetont.add(i.isOdd);
+        }
+      }
+    }
     for (final t in _tokens) {
       if (!t.istWort) continue;
       final wort = t.text;
@@ -116,12 +140,14 @@ class _KlickWortTextState extends State<KlickWortText> {
 
     var wortNr = 0;
     final spans = <TextSpan>[
-      for (final t in _tokens)
+      for (final (i, t) in _tokens.indexed)
         if (t.istWort)
           TextSpan(
-              text: t.text, style: wortStil, recognizer: _erkenner[wortNr++])
+              text: t.text,
+              style: _istBetont[i] ? widget.betont : wortStil,
+              recognizer: _erkenner[wortNr++])
         else
-          TextSpan(text: t.text),
+          TextSpan(text: t.text, style: _istBetont[i] ? widget.betont : null),
     ];
     final wurzel = TextSpan(children: spans);
 

@@ -110,7 +110,11 @@ void main() {
     for (final l in lektionen.values) {
       final felder = <String>[
         l.titleDe, l.titleFa, l.titleEn,
-        for (final b in l.explanationBlocks) ...[b.bodyDe, b.bodyFa, b.bodyEn],
+        for (final b in l.explanationBlocks) ...[
+          b.bodyDe,
+          for (final t in b.teile)
+            if (t.richtig != false) ...[t.fa, t.en],
+        ],
         for (final e in l.examples) ...[e.german, e.meaningFa, e.meaningEn],
         for (final t in l.tables) ...[t.titleDe, t.titleFa, t.titleEn],
       ];

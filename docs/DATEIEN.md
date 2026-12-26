@@ -942,6 +942,9 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `zusammenfassung_fa/en` در `decks` کاتالوگ. فعلاً: `dativ_verben`، `reflexiv_verben`، `trennbar_verben`، `unregelm_verben`، `modalverben`، `positionsverben`، `verb_praep` و `praepositionen` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
 هر سطح یک پوشه (`?niveau=a2`)؛ همان ردیف‌های بخش Grammatik. تمرینی که به درس دیگری رفت: فیلد `key` = کلید قبلی ⇒ پیشرفت لایتنر می‌ماند.
 
+#### lib/features/grammatik/widgets/erklaerung_teile.dart [x] ✅ (2026-12-26)
+توضیح درس گرامر = تکه‌ها: متن به زبان کاربر و کارت جمله‌ی آلمانی (`SatzKarte`؛ تنها جایی که کارت جمله رسم می‌شود). داده: `teile` در `explanationBlocks`. قاعده: REGELN ۳.۱۲.
+
 #### lib/features/grammatik/widgets/grammatik_geruest.dart [x] ✅ (2026-12-24)
 اسکلت مشترک همه‌ی صفحه‌های موضوع گرامر (طرح تأییدشده‌ی Lukas): خلاصه، کارت تمرین (از داخل دک نه)، «آموزش ویژه»، فصل‌ها (`kapitel` در JSON: id، title_fa/en، icon، sections؛ بدون آن بر اساس سطح). استفاده: `grammar_topic_screen.dart` و ۷ صفحه‌ی `*_grammar_screen.dart` که فقط محتوایشان را می‌دهند. نگهبان: test/grammatik_kapitel_test.dart.
 

@@ -4,6 +4,59 @@
 //          Deutsch (DE) unantastbar; FA/EN über AppL10n.meaning gerendert.
 import 'package:flutter/foundation.dart';
 
+/// Ein Wort aus dem Satz mit kurzer Erklärung (letzte Zeile einer Satzkarte).
+@immutable
+class GrammatikAnalyse {
+  const GrammatikAnalyse(
+      {required this.de, required this.fa, required this.en});
+
+  factory GrammatikAnalyse.fromJson(Map<String, dynamic> j) =>
+      GrammatikAnalyse(
+        de: j['de'] as String? ?? '',
+        fa: j['fa'] as String? ?? '',
+        en: j['en'] as String? ?? '',
+      );
+
+  final String de, fa, en;
+}
+
+/// Ein Stück einer Erklärung: entweder Text in der Sprache des Nutzers oder
+/// eine Satzkarte (Lukas 2026-12-26, docs/REGELN.md 3.12: ein deutscher Satz
+/// steht nie mitten im persischen oder englischen Text).
+@immutable
+class GrammatikTeil {
+  const GrammatikTeil({
+    this.de = '',
+    required this.fa,
+    required this.en,
+    this.richtig,
+    this.analyse = const [],
+  });
+
+  factory GrammatikTeil.fromJson(Map<String, dynamic> j) => GrammatikTeil(
+        de: j['de'] as String? ?? '',
+        fa: j['fa'] as String? ?? '',
+        en: j['en'] as String? ?? '',
+        richtig: j['richtig'] as bool?,
+        analyse: (j['analyse'] as List<dynamic>? ?? [])
+            .cast<Map<String, dynamic>>()
+            .map(GrammatikAnalyse.fromJson)
+            .toList(),
+      );
+
+  /// Deutscher Satz; `**Wort**` = hervorgehoben. Leer ⇒ reiner Text.
+  final String de;
+
+  /// Text bzw. Übersetzung des Satzes (bei einem falschen Satz evtl. leer).
+  final String fa, en;
+
+  /// `true` ✅ · `false` ❌ · `null` gewöhnlicher Beispielsatz.
+  final bool? richtig;
+  final List<GrammatikAnalyse> analyse;
+
+  bool get istSatz => de.isNotEmpty;
+}
+
 @immutable
 class GrammatikExplanationBlock {
   const GrammatikExplanationBlock({
@@ -11,8 +64,7 @@ class GrammatikExplanationBlock {
     this.headingFa,
     this.headingEn,
     required this.bodyDe,
-    required this.bodyFa,
-    required this.bodyEn,
+    required this.teile,
   });
 
   factory GrammatikExplanationBlock.fromJson(Map<String, dynamic> j) =>
@@ -21,12 +73,25 @@ class GrammatikExplanationBlock {
         headingFa: j['headingFA'] as String?,
         headingEn: j['headingEN'] as String?,
         bodyDe   : j['bodyDE'] as String? ?? '',
-        bodyFa   : j['bodyFA'] as String? ?? '',
-        bodyEn   : j['bodyEN'] as String? ?? '',
+        teile    : [
+          if (j['teile'] case final List<dynamic> t)
+            for (final x in t) GrammatikTeil.fromJson(x as Map<String, dynamic>)
+          else
+            // Noch nicht umgestellte Lektion: ein einziges Textstück. Die
+            // Liste steht in test/grammatik_satzkarten_test.dart.
+            GrammatikTeil(
+                fa: j['bodyFA'] as String? ?? '',
+                en: j['bodyEN'] as String? ?? ''),
+        ],
       );
 
   final String? headingDe, headingFa, headingEn;
-  final String  bodyDe, bodyFa, bodyEn;
+
+  /// Die ganze Erklärung auf Deutsch (hinter dem Knopf).
+  final String  bodyDe;
+
+  /// Dieselbe Erklärung in der Sprache des Nutzers, Sätze als Karten.
+  final List<GrammatikTeil> teile;
 
   bool get hasHeading => (headingDe ?? '').isNotEmpty;
 }

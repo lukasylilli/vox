@@ -16,7 +16,7 @@
    "freier-dativ — Dativ آزاد: Er öffnet ihr die Tür",
    "akkusativ-dativ-im-passiv — Akkusativ و Dativ در مجهول: Mir wird geholfen",
    "zwei-akkusative — دو Akkusativ و تغییر معنی با حالت",
-   "verb-praep-erste — Ich warte auf den Bus: اولین فعل‌ها با حرف اضافه",
+   "verb-praep-erste — اولین فعل‌ها با حرف اضافه",
    "verb-praep-akkusativ — denken an، lachen über، sich kümmern um: حرف اضافه با Akkusativ",
    "verb-praep-dativ — träumen von، passen zu، anfangen mit: حرف اضافه با Dativ",
    "verb-praep-fragen — Worauf wartest du? یا Auf wen wartest du؟",
@@ -2319,8 +2319,8 @@
    "id": "verb-praep-erste",
    "slug": "verb-praep-erste",
    "titleDE": "Ich warte auf den Bus: erste Verben mit Präposition",
-   "titleFA": "Ich warte auf den Bus: اولین فعل‌ها با حرف اضافه",
-   "titleEN": "Ich warte auf den Bus: First Verbs with Prepositions",
+   "titleFA": "اولین فعل‌ها با حرف اضافه",
+   "titleEN": "First Verbs with Prepositions",
    "levels": [
     "A1"
    ],
@@ -2333,8 +2333,59 @@
      "headingFA": "فعل و حرف اضافه یک جفت‌اند",
      "headingEN": "Verb and preposition are a pair",
      "bodyDE": "Manche Verben haben immer dieselbe Präposition: warten auf, danken für, helfen bei. Lerne beide Wörter zusammen, wie ein Wort. Richtig: Ich warte auf den Bus. Falsch: Ich warte für den Bus.",
-     "bodyFA": "بعضی فعل‌ها همیشه یک حرف اضافه‌ی ثابت دارند: warten auf (منتظر بودن)، danken für (تشکر کردن بابت)، helfen bei (کمک کردن در). هر دو را با هم یاد بگیر، مثل یک کلمه. درست: Ich warte auf den Bus. غلط: Ich warte für den Bus.",
-     "bodyEN": "Some verbs always have the same preposition: warten auf (to wait for), danken für (to thank for), helfen bei (to help with). Learn both words together, like one word. Correct: Ich warte auf den Bus. Wrong: Ich warte für den Bus."
+     "teile": [
+      {
+       "fa": "بعضی فعل‌ها همیشه یک حرف اضافه‌ی ثابت دارند. هر دو را با هم یاد بگیر، مثل یک کلمه.",
+       "en": "Some verbs always have the same preposition. Learn both words together, like one word."
+      },
+      {
+       "de": "Ich **warte auf** den Bus.",
+       "fa": "منتظر اتوبوسم.",
+       "en": "I'm waiting for the bus.",
+       "richtig": true,
+       "analyse": [
+        {
+         "de": "warten auf",
+         "fa": "منتظر بودن",
+         "en": "to wait for"
+        }
+       ]
+      },
+      {
+       "de": "Ich warte **für** den Bus.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "دو فعل مهم دیگر:",
+       "en": "Two more important verbs:"
+      },
+      {
+       "de": "Ich **danke** dir **für** die Blumen.",
+       "fa": "برای گل‌ها از تو ممنونم.",
+       "en": "Thank you for the flowers.",
+       "analyse": [
+        {
+         "de": "danken für",
+         "fa": "تشکر کردن بابت",
+         "en": "to thank for"
+        }
+       ]
+      },
+      {
+       "de": "Er **hilft** mir **bei** der Arbeit.",
+       "fa": "او در کار به من کمک می‌کند.",
+       "en": "He helps me with the work.",
+       "analyse": [
+        {
+         "de": "helfen bei",
+         "fa": "کمک کردن در",
+         "en": "to help with"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -2342,8 +2393,33 @@
      "headingFA": "از فارسی ترجمه نکن",
      "headingEN": "Do not translate from your language",
      "bodyDE": "Die Präposition ist in jeder Sprache anders. Auf Deutsch dankt man für etwas und fragt nach etwas: Ich danke Ihnen für die Hilfe. Ich frage nach dem Weg.",
-     "bodyFA": "حرف اضافه در هر زبان فرق دارد. در فارسی «از کسی برای چیزی تشکر می‌کنیم» و «راه را می‌پرسیم»، ولی در آلمانی: Ich danke Ihnen für die Hilfe. (برای کمکتان ممنونم.) Ich frage nach dem Weg. (راه را می‌پرسم.)",
-     "bodyEN": "The preposition is different in every language. In English you wait 'for' something and ask 'about' something. In German: Ich warte auf den Bus. Ich frage nach dem Weg. (I ask for directions.)"
+     "teile": [
+      {
+       "fa": "حرف اضافه در هر زبان فرق دارد. در فارسی راه را می‌پرسیم، بدون حرف اضافه. در آلمانی nach لازم است.",
+       "en": "The preposition is different in every language. In English you ask for directions. In German you need nach."
+      },
+      {
+       "de": "Ich **frage nach** dem Weg.",
+       "fa": "راه را می‌پرسم.",
+       "en": "I ask for directions.",
+       "analyse": [
+        {
+         "de": "fragen nach",
+         "fa": "پرسیدن درباره‌ی",
+         "en": "to ask about"
+        }
+       ]
+      },
+      {
+       "fa": "برای تشکر، بعد از für چیزی می‌آید که بابتش ممنونی.",
+       "en": "When you thank someone, für comes before the thing you are thankful for."
+      },
+      {
+       "de": "Ich **danke** Ihnen **für** die Hilfe.",
+       "fa": "برای کمکتان ممنونم.",
+       "en": "Thank you for your help."
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -2351,8 +2427,40 @@
      "headingFA": "آرتیکل بعد از حرف اضافه",
      "headingEN": "The article after the preposition",
      "bodyDE": "Nach für steht immer der Akkusativ. Auch bei warten auf und sich freuen auf steht der Akkusativ: für den Kurs, auf den Bus. Nach mit, nach und bei steht immer der Dativ: mit dem Chef, nach dem Weg, bei der Arbeit.",
-     "bodyFA": "بعد از für همیشه Akkusativ می‌آید. در warten auf و sich freuen auf هم Akkusativ است: für den Kurs، auf den Bus. بعد از mit، nach و bei همیشه Dativ می‌آید: mit dem Chef، nach dem Weg، bei der Arbeit.",
-     "bodyEN": "für always takes the accusative. warten auf and sich freuen auf also take the accusative: für den Kurs, auf den Bus. mit, nach and bei always take the dative: mit dem Chef, nach dem Weg, bei der Arbeit."
+     "teile": [
+      {
+       "fa": "بعد از für همیشه Akkusativ می‌آید. در warten auf و sich freuen auf هم Akkusativ است.",
+       "en": "für always takes the accusative. warten auf and sich freuen auf also take the accusative."
+      },
+      {
+       "de": "Ich warte auf **den** Bus.",
+       "fa": "منتظر اتوبوسم.",
+       "en": "I'm waiting for the bus.",
+       "analyse": [
+        {
+         "de": "den Bus",
+         "fa": "شکل Akkusativ از der Bus",
+         "en": "accusative of der Bus"
+        }
+       ]
+      },
+      {
+       "fa": "بعد از mit، nach و bei همیشه Dativ می‌آید.",
+       "en": "mit, nach and bei always take the dative."
+      },
+      {
+       "de": "Ich spreche mit **dem** Chef.",
+       "fa": "با رئیس صحبت می‌کنم.",
+       "en": "I'm talking to the boss.",
+       "analyse": [
+        {
+         "de": "dem Chef",
+         "fa": "شکل Dativ از der Chef",
+         "en": "dative of der Chef"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -2360,8 +2468,24 @@
      "headingFA": "شکل کوتاه: beim",
      "headingEN": "Short form: beim",
      "bodyDE": "bei + dem = beim: Hilfst du mir beim Kochen? So sagt man, bei welcher Arbeit jemand hilft.",
-     "bodyFA": "bei + dem می‌شود beim: Hilfst du mir beim Kochen? (در آشپزی کمکم می‌کنی؟) این‌طور می‌گوییم در چه کاری کمک می‌کنیم.",
-     "bodyEN": "bei + dem = beim: Hilfst du mir beim Kochen? (Will you help me with the cooking?) This is how you say what someone helps with."
+     "teile": [
+      {
+       "fa": "bei + dem کوتاه می‌شود و beim می‌شود. این‌طور می‌گوییم در چه کاری کمک می‌کنیم.",
+       "en": "bei + dem becomes beim. This is how you say what someone helps with."
+      },
+      {
+       "de": "Hilfst du mir **beim** Kochen?",
+       "fa": "در آشپزی کمکم می‌کنی؟",
+       "en": "Will you help me with the cooking?",
+       "analyse": [
+        {
+         "de": "beim",
+         "fa": "bei + dem",
+         "en": "bei + dem"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [

@@ -17,6 +17,9 @@ import 'package:vox/core/l10n/app_l10n.dart';
 void main() {
   // Die Schlüssel aus فاز S. Wächst die Liste, wächst der Schutz.
   const schluessel = [
+    // Grammatik: deutsche Erklärung hinter einem Knopf (2026-12-26)
+    'erkl_deutsch_an',
+    'erkl_deutsch_aus',
     // فاز F.1b — Suche: Hinweis «gebeugte Form» (2026-10-14)
     'such_form_etikett',
     'such_meintest_du',

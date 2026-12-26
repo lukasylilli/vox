@@ -18,6 +18,7 @@ import '../controllers/grammatik_lektion_controller.dart';
 import '../../../features/pruefungen/widgets/uebungen_link.dart' show grammatikVonDeck;
 import '../models/beispiel_uebungen.dart';
 import '../models/grammatik_lektion.dart';
+import '../widgets/erklaerung_teile.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/klick_wort_text.dart';
 
@@ -93,7 +94,7 @@ class _LektionView extends ConsumerWidget {
           const SizedBox(height: AppSizes.md),
 
           // ── Erklärblöcke ─────────────────────────────────────────
-          ...lek.explanationBlocks.map((b) => _Block(b)),
+          _Erklaerungen(lek.explanationBlocks),
 
           // ── Tabellen ─────────────────────────────────────────────
           // Unstimmige Tabelle nie zeichnen (DataTable stürzt sonst ab) —
@@ -129,41 +130,90 @@ int uebungenProDurchgang(GrammatikLektion lek, int quellUebungen) =>
 
 // ─── Erklärblock ─────────────────────────────────────────────────────────────
 
+/// Alle Erklärungen; ein Knopf zeigt sie zusätzlich auf Deutsch
+/// (Lukas 2026-12-26).
+class _Erklaerungen extends StatefulWidget {
+  const _Erklaerungen(this.bloecke);
+  final List<GrammatikExplanationBlock> bloecke;
+
+  @override
+  State<_Erklaerungen> createState() => _ErklaerungenState();
+}
+
+class _ErklaerungenState extends State<_Erklaerungen> {
+  bool _mitDeutsch = false;
+
+  @override
+  Widget build(BuildContext context) => Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          OutlinedButton.icon(
+            key: const ValueKey('knopf_erklaerung_deutsch'),
+            onPressed: () => setState(() => _mitDeutsch = !_mitDeutsch),
+            icon: Icon(_mitDeutsch
+                ? Icons.visibility_off_outlined
+                : Icons.translate_rounded),
+            label: Text(AppL10n.t(context,
+                _mitDeutsch ? 'erkl_deutsch_aus' : 'erkl_deutsch_an')),
+          ),
+          const SizedBox(height: AppSizes.md),
+          for (final b in widget.bloecke) _Block(b, mitDeutsch: _mitDeutsch),
+        ],
+      );
+}
+
 class _Block extends StatelessWidget {
-  const _Block(this.b);
+  const _Block(this.b, {required this.mitDeutsch});
   final GrammatikExplanationBlock b;
+
+  /// Zusätzlich dieselbe Erklärung auf Deutsch zeigen.
+  final bool mitDeutsch;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final fett =
+        theme.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700);
     return Padding(
-      padding: const EdgeInsets.only(bottom: AppSizes.md),
+      padding: const EdgeInsets.only(bottom: AppSizes.lg),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          if (b.hasHeading)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 4),
-              child: DeutschText(
-                b.headingDe!,
-                style: theme.textTheme.titleSmall
-                    ?.copyWith(fontWeight: FontWeight.w700),
+          if (b.hasHeading) ...[
+            // Rand und Punkt folgen der Sprache: Persisch rechts, Englisch
+            // links; Deutsch immer links (DeutschText).
+            Text(
+              deutschImText(AppL10n.meaning(context,
+                  fa: b.headingFa ?? b.headingDe!,
+                  en: b.headingEn ?? b.headingDe!)),
+              style: fett,
+            ),
+            const SizedBox(height: 6),
+          ],
+          ErklaerungTeile(b.teile),
+          if (mitDeutsch)
+            Container(
+              key: const ValueKey('erklaerung_deutsch'),
+              width: double.infinity,
+              margin: const EdgeInsets.only(top: AppSizes.sm),
+              padding: const EdgeInsets.all(AppSizes.sm),
+              decoration: BoxDecoration(
+                border: Border.all(color: theme.colorScheme.outlineVariant),
+                borderRadius: BorderRadius.circular(AppSizes.radiusSm),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (b.hasHeading)
+                    DeutschText(b.headingDe!,
+                        style: theme.textTheme.titleSmall
+                            ?.copyWith(fontWeight: FontWeight.w700)),
+                  // L.5f: jedes Wort antippbar (Popup → Wort-Seite)
+                  KlickWortText(b.bodyDe,
+                      style: theme.textTheme.bodyMedium?.copyWith(height: 1.7)),
+                ],
               ),
             ),
-          // Deutsch fest — LTR, sonst rutscht der Schlusspunkt nach links;
-          // L.5f: jedes Wort antippbar (Popup → Wort-Seite)
-          KlickWortText(b.bodyDe,
-              style: theme.textTheme.bodyMedium?.copyWith(height: 1.7)),
-          const SizedBox(height: 6),
-          // Aktive Zweitsprache
-          Text(
-            deutschImText(
-                AppL10n.meaning(context, fa: b.bodyFa, en: b.bodyEn)),
-            style: theme.textTheme.bodySmall?.copyWith(
-              color : theme.colorScheme.onSurfaceVariant,
-              height: 1.7,
-            ),
-          ),
         ],
       ),
     );

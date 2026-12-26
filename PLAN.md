@@ -47,6 +47,10 @@
 
 ## ⏭️ قدم بعدی
 
+- **▶️ اول از همه (Lukas، 2026-12-26) — کارت جمله در همه‌ی درس‌های Grammatik** (قاعده: REGELN ۳.۱۲):
+  - ✅ مرحله‌ی ۱: کارت، دکمه‌ی توضیح آلمانی، نگهبان و درس نمونه `verb-praep-erste` (A1).
+  - **⏭️ مرحله‌ی ۲:** ۱۷۶ درس دیگر، پوشه به پوشه، تک به تک بازنویسی (فهرست باز: `_offen` در `test/grammatik_satzkarten_test.dart`)، با عنوان‌ها و سرتیترها. اول پوشه‌های Verben mit Präposition و Nomen und Adjektive mit Präposition.
+  - مرحله‌ی ۳: متن تمرین‌ها و توضیح جواب‌ها (حدود ۱۰۰ متن). مرحله‌ی ۴: گرامر دک‌های باقی‌مانده از اول با همین روش (Satzkonnektoren بعد از مرحله‌ی ۳).
 - **▶️ قدم بعدی: نقطه‌ی ۳ «🧭 ترتیب کارها» — ساختار Grammatik و Prüfungen › Übungen (پیام Lukas، 2026-12-25)** ⇒ طرح کامل، ده مرحله و متن پیام: `docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md`.
   - ✅ **طرح تأیید شد (Lukas، 2026-12-25)؛ تصمیم‌ها در بند ۸ همان فایل.** ✅ **مرحله‌ی ۱ (ساختار) ساخته و منتشر شد (2026-12-25)**؛ جزئیات بند ۷ب.
   - **⏭️ حالا مرحله‌ی ۲: گرامر دک‌های Auswendiglernen، دک به دک** (بدون پرسیدن، هر چت یک دک؛ ✅ Dativ und Akkusativ Verben، ✅ Reflexivverben، ✅ Trennbare und untrennbare Verben، ✅ Unregelmäßige Verben، 2026-12-25، ✅ Modalverben، ✅ Positionsverben، ✅ Verben mit Präpositionen، ✅ Nomen · Verb · Adjektiv + Präposition، 2026-12-26؛ **بعدی: Satzkonnektoren**؛ جدول دک‌ها و روال: بند ۷ج همان فایل): هر بخش یک سطح، تقسیم به درس‌های تک‌سطحی در کاتالوگ گرامر، بازنویسی بدون حذف، تمرین هر درس.
