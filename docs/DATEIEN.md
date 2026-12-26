@@ -857,8 +857,7 @@ screens/
                                              SearchBar + FilterAccordion (Niveau، Wortart، Kasus) + FilterChipBar + ListView
                                              AppBar: grammar + quiz icon buttons (no FAB)
   ~~praep_cluster_detail_screen.dart~~ حذف شد (2026-12-06، Prinzip 9): فهرست deck = `auswendiglernen/widgets/deck_karten_liste.dart`، لمس ⇒ صفحه‌ی کامل کارت
-  praepositionen_grammar_screen.dart   [x]  — قانون Präpositionen، جدول حرف اضافه+کازوس، نکات
-                                             route: /praepositionen/grammar ← Grammatik home ارجاع می‌دهد
+  گرامر (2026-12-26): `DeckGrammatikScreen` (۱۹ درس کاتالوگ، A1→C1) — route: /praepositionen/grammar؛ `praepositionen_grammar_screen.dart` حذف شد (متنش در کد بود؛ فهرست کاملش در `test/deck_grammatik_lektionen_test.dart`)
   ~~praepositionen_quiz_screen.dart~~ حذف شد (2026-12-17، ۲الف تمرین‌ها): هیچ مسیری به آن نبود
 controllers/
   praepositionen_controller.dart       [x]  — praepClusterProvider، PraepFilter، filteredPraepProvider
@@ -940,7 +939,7 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 `models/grammatik_ordner.dart` (درخت پوشه‌ها، ۵ مدل نمایش) · `widgets/ordner_inhalt.dart` (ردیف‌ها) · `screens/grammatik_ordner_screen.dart` (`/grammatik/ordner/:ansicht?pfad=…`، جای `grammatik_katalog_screen.dart`) · `screens/grammatik_start_screen.dart` (`/grammatik/start/:slug`، سه دکمه) · `core/widgets/ordner_zeile.dart` (ردیف پوشه و مسیر، مشترک با Prüfungen › Übungen). نگهبان: `test/grammatik_ordner_test.dart`.
 
 #### lib/features/grammatik/screens/deck_grammatik_screen.dart [x] ✅ (2026-12-25)
-گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `zusammenfassung_fa/en` در `decks` کاتالوگ. فعلاً: `dativ_verben`، `reflexiv_verben`، `trennbar_verben`، `unregelm_verben`، `modalverben`، `positionsverben` و `verb_praep` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
+گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `zusammenfassung_fa/en` در `decks` کاتالوگ. فعلاً: `dativ_verben`، `reflexiv_verben`، `trennbar_verben`، `unregelm_verben`، `modalverben`، `positionsverben`، `verb_praep` و `praepositionen` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
 هر سطح یک پوشه (`?niveau=a2`)؛ همان ردیف‌های بخش Grammatik. تمرینی که به درس دیگری رفت: فیلد `key` = کلید قبلی ⇒ پیشرفت لایتنر می‌ماند.
 
 #### lib/features/grammatik/widgets/grammatik_geruest.dart [x] ✅ (2026-12-24)

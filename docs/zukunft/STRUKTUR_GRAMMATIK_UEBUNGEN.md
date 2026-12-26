@@ -116,7 +116,7 @@ Prüfungen
 |---|---|---|
 | ۰ | ثبت در PLAN و MAP + این طرح | ✅ 2026-12-25 |
 | ۱ | ساختار: کاتالوگ موضوع، سطح واحد، شماره‌ی درس؛ صفحه‌ی Grammatik، سه دکمه‌ی Prüfungen، پوشه‌های Übungen، پوشه‌های لایتنر؛ پنهان کردن تمرین در گرامر داخل دک | ✅ 2026-12-25 (بند ۷ب) |
-| ۲ | گرامر دک‌های Auswendiglernen، **دک به دک**: سطح هر بخش، تقسیم، بازنویسی، تمرین هر درس؛ همان تمرین‌ها در دکمه‌ی Übung دک | [ ] **در حال انجام** (بند ۷ج): Dativ/Akkusativ ✅ · Reflexivverben ✅ · Trennbar ✅ · Unregelmäßig ✅ · Modalverben ✅ · Positionsverben ✅ · Verben mit Präpositionen ✅ |
+| ۲ | گرامر دک‌های Auswendiglernen، **دک به دک**: سطح هر بخش، تقسیم، بازنویسی، تمرین هر درس؛ همان تمرین‌ها در دکمه‌ی Übung دک | [ ] **در حال انجام** (بند ۷ج): Dativ/Akkusativ ✅ · Reflexivverben ✅ · Trennbar ✅ · Unregelmäßig ✅ · Modalverben ✅ · Positionsverben ✅ · Verben mit Präpositionen ✅ · Nomen · Verb · Adjektiv + Präposition ✅ |
 | ۳ | تمرین دک‌ها: موضوع و پوشه | [ ] |
 | ۴ | بقیه‌ی تمرین‌های لایتنر: کنترل و پوشه | [ ] |
 | ۵ | درس‌های موجود Grammatik و تمرین‌هایشان: تک‌سطحی کردن | [ ] |
@@ -149,13 +149,13 @@ Prüfungen
 | Unregelmäßige Verben | ✅ 2026-12-25 | ۱۳: A1 ۱ · A2 ۵ · B1 ۵ · B2 ۲ (۲۰۰ تمرین) |
 | Modalverben | ✅ 2026-12-26 | ۱۹: A1 ۲ · A2 ۶ · B1 ۴ · B2 ۳ · C1 ۳ · C2 ۱ (۲۸۹ تمرین) |
 | Positionsverben | ✅ 2026-12-26 | ۱۲: A1 ۱ · A2 ۵ · B1 ۵ · B2 ۱ (۱۸۸ تمرین) |
-| Verben mit Präpositionen | ✅ 2026-12-26 | ۱۷: A1 ۱ · A2 ۴ · B1 ۸ · B2 ۳ · C1 ۱ (۲۸۵ تمرین؛ یک درس مشترک با Reflexivverben) |
-| Nomen · Verb · Adjektiv + Präposition | [ ] **بعدی** | درس مشترک از قبل: `praepositionalergaenzung`؛ پوشه: `feste_praepositionen` |
-| Satzkonnektoren | [ ] | |
+| Verben mit Präpositionen | ✅ 2026-12-26 | ۱۷: A1 ۱ · A2 ۴ · B1 ۸ · B2 ۳ · C1 ۱ (۲۸۷ تمرین؛ یک درس مشترک با Reflexivverben) |
+| Nomen · Verb · Adjektiv + Präposition | ✅ 2026-12-26 | ۱۹: A1 ۱ · A2 ۴ · B1 ۹ · B2 ۴ · C1 ۱ (۳۱۸ تمرین؛ ۷ درس فعل مشترک با Verben mit Präpositionen) |
+| Satzkonnektoren | [ ] **بعدی** | |
 | Nomen-Verb-Verbindungen | [ ] | |
 | 1010 · ÖSD B2 · ÖSD C1 · Goethe B2 Redemittel | [ ] | هر فصل یک درس (بند ۳) |
 
-**روال هر دک (الگو = دک اول):** (۱) درس‌ها در `assets/data/grammatik/*.json` و یک ردیف در کاتالوگ، در جای آموزشی درست: یک سطح، `ordner` (پوشه، بند ۷ه)، `decks` · (۲) هر درس حداقل ۳ توضیح، ۱ جدول، ۶ مثال، ۸ تمرین نوشته‌شده · (۳) ردیف قدیمی دک در کاتالوگ حل می‌شود، متن قدیمی بازنویسی و هیچ نکته‌ای گم نمی‌شود · (۴) `zusammenfassung_fa/en` در `decks` کاتالوگ، مسیر گرامر دک ⇒ `DeckGrammatikScreen` · (۵) id دک در `_decks` در `test/deck_grammatik_lektionen_test.dart` · (۶) «آزمون کوچک» داخل گرامر قدیمی ⇒ تمرین واقعی درس، و نام فایل از فهرست `test/eine_quelle_test.dart` حذف (قاعده‌ی «یک منبع، یک کد»، REGELN ۳.۱۱).
+**روال هر دک (الگو = دک اول):** (۱) درس‌ها در `assets/data/grammatik/*.json` و یک ردیف در کاتالوگ، در جای آموزشی درست: یک سطح، `ordner` (پوشه، بند ۷ه)، `decks` · (۲) هر درس حداقل ۳ توضیح، ۱ جدول، ۶ مثال، ۸ تمرین نوشته‌شده؛ تمرین تایپی همیشه می‌گوید «کل جمله را بنویس» یا «کل عبارت را بنویس» · (۳) ردیف قدیمی دک در کاتالوگ حل می‌شود، متن قدیمی بازنویسی و هیچ نکته‌ای گم نمی‌شود · (۴) `zusammenfassung_fa/en` در `decks` کاتالوگ، مسیر گرامر دک ⇒ `DeckGrammatikScreen` · (۵) id دک در `_decks` در `test/deck_grammatik_lektionen_test.dart` · (۶) «آزمون کوچک» داخل گرامر قدیمی ⇒ تمرین واقعی درس، و نام فایل از فهرست `test/eine_quelle_test.dart` حذف (قاعده‌ی «یک منبع، یک کد»، REGELN ۳.۱۱).
 **⚠️ مثال‌های درس‌های قدیمی:** تعداد و نوعشان عوض نشود (کلید تمرین خودکار به آن‌ها وصل است). تمرینی که به درس دیگر می‌رود فیلد `key` = کلید قبلی می‌گیرد.
 
 ## ۷د. منبع‌های گرامر از Lukas (2026-12-25) — روال مرحله‌ی ۷

@@ -123,6 +123,8 @@ void main() {
           const DeckGrammatikScreen(deckId: 'reflexiv_verben'),
       'Trennbare Verben · Grammatik': () =>
           const DeckGrammatikScreen(deckId: 'trennbar_verben'),
+      'Nomen · Verb · Adjektiv + Präposition · Grammatik': () =>
+          const DeckGrammatikScreen(deckId: 'praepositionen'),
       'Verb + Präposition · Grammatik': () =>
           const DeckGrammatikScreen(deckId: 'verb_praep'),
       'Redemittel 10×10 · Grammatik': () =>

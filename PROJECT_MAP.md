@@ -82,7 +82,7 @@
 | `lib/features/modalverben/` | 2 |
 | `lib/features/more/` | 13 |
 | `lib/features/nvv/` | 2 |
-| `lib/features/praepositionen/` | 3 |
+| `lib/features/praepositionen/` | 2 |
 | `lib/features/pruefungen/` | 7 |
 | `lib/features/redemittel/` | 7 |
 | `lib/features/reflexiv_verben/` | 3 |
@@ -311,9 +311,8 @@ Screen‌ها فقط این کامپوننت‌ها را **صدا می‌زنن�
 | صفحه | مکان اول | مکان دوم |
 |------|-----------|-----------|
 | `konnektoren_grammar_screen.dart` | Konnektoren home → grammar | Grammatik home → Konnektoren |
-| `deck_grammatik_screen.dart` (`dativ_verben`، `reflexiv_verben`، `trennbar_verben`، `unregelm_verben`، `modalverben`، `positionsverben`، `verb_praep`؛ از 2026-12-25، دک‌های بعدی هم) | دک → Grammatik: فهرست درس‌های همان دک از کاتالوگ | درس‌ها در Grammatik، هر کدام در سطح خودش |
+| `deck_grammatik_screen.dart` (`dativ_verben`، `reflexiv_verben`، `trennbar_verben`، `unregelm_verben`، `modalverben`، `positionsverben`، `verb_praep`، `praepositionen`؛ از 2026-12-25، دک‌های بعدی هم) | دک → Grammatik: فهرست درس‌های همان دک از کاتالوگ | درس‌ها در Grammatik، هر کدام در سطح خودش |
 | `nvv_grammar_screen.dart` | NVV home → grammar | Grammatik home → NVV |
-| `praepositionen_grammar_screen.dart` | Präp home → grammar | Grammatik home → Präp |
 | آزمون درس‌ها `buch:konnektoren` (به‌جای `konnektoren_quiz_screen.dart`، حذف 2026-12-17) | Konnektoren home → Prüfung | Prüfungen → Konnektoren |
 | `dativ_verben_quiz_screen.dart` | Dativ home → quiz | Prüfungen → Dativ quiz |
 | تمرین‌های NVV و Redemittel (به‌جای `nvv_quiz_screen.dart` و `redemittel_1010_quiz_screen.dart`، حذف 2026-12-17) | دکمه‌ی 🏋 دک | Prüfungen::Übungen (موضوع = دک) · لایتنر «Übungen › دک › سطح › درس» |

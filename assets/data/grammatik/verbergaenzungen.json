@@ -22,7 +22,7 @@
    "verb-praep-fragen — Worauf wartest du? یا Auf wen wartest du؟",
    "verb-praep-darauf — Ich freue mich darauf: darauf، darüber، davon",
    "verb-praep-gruppen-akkusativ — فعل‌ها در گروه‌ها: auf، für، über، an، um، gegen + Akkusativ",
-   "verb-praep-gruppen-dativ — فعل‌ها در گروه‌ها: mit، von، nach، zu، bei، aus، an، vor + Dativ",
+   "verb-praep-gruppen-dativ — فعل‌ها در گروه‌ها: mit، von، nach، zu، bei، aus، an، in، vor + Dativ",
    "verb-praep-person-und-sache — sich bei jemandem über etwas beschweren: آدم و موضوع با هم",
    "verb-praep-satzstellung — Ich habe lange auf dich gewartet: جای حرف اضافه در جمله",
    "verb-praep-dass-zu — Ich freue mich darauf, dass … / darauf, … zu …",
@@ -3574,9 +3574,9 @@
      "headingDE": "um + Akkusativ",
      "headingFA": "um + Akkusativ",
      "headingEN": "um + accusative",
-     "bodyDE": "Frage: Worum? bitten um, sich bewerben um, sich kümmern um, sich streiten um, sich handeln um.",
-     "bodyFA": "سؤال: Worum? bitten um (خواهش یا درخواست کردن)، sich bewerben um (درخواست کار دادن برای)، sich kümmern um (رسیدگی یا مراقبت کردن از)، sich streiten um (دعوا کردن سر)، sich handeln um (موضوع … بودن).",
-     "bodyEN": "Question: Worum? bitten um (to ask for), sich bewerben um (to apply for), sich kümmern um (to look after), sich streiten um (to fight over), sich handeln um (to be about)."
+     "bodyDE": "Frage: Worum? bitten um, sich bewerben um, sich kümmern um, sich streiten um, sich handeln um, kämpfen um.",
+     "bodyFA": "سؤال: Worum? bitten um (خواهش یا درخواست کردن)، sich bewerben um (درخواست کار دادن برای)، sich kümmern um (رسیدگی یا مراقبت کردن از)، sich streiten um (دعوا کردن سر)، sich handeln um (موضوع … بودن)، kämpfen um (جنگیدن برای به دست آوردن).",
+     "bodyEN": "Question: Worum? bitten um (to ask for), sich bewerben um (to apply for), sich kümmern um (to look after), sich streiten um (to fight over), sich handeln um (to be about), kämpfen um (to fight for (to get or keep))."
     },
     {
      "id": "block-7",
@@ -3998,6 +3998,12 @@
        "cells": [
         "Es handelt sich um einen Fehler."
        ]
+      },
+      {
+       "rowLabel": "kämpfen um",
+       "cells": [
+        "Sie kämpft um ihren Arbeitsplatz."
+       ]
       }
      ]
     },
@@ -4054,9 +4060,9 @@
   {
    "id": "verb-praep-gruppen-dativ",
    "slug": "verb-praep-gruppen-dativ",
-   "titleDE": "Verben in Gruppen: mit, von, nach, zu, bei, aus, an, vor + Dativ",
-   "titleFA": "فعل‌ها در گروه‌ها: mit، von، nach، zu، bei، aus، an، vor + Dativ",
-   "titleEN": "Verbs in Groups: mit, von, nach, zu, bei, aus, an, vor + Dative",
+   "titleDE": "Verben in Gruppen: mit, von, nach, zu, bei, aus, an, in, vor + Dativ",
+   "titleFA": "فعل‌ها در گروه‌ها: mit، von، nach، zu، bei، aus، an، in، vor + Dativ",
+   "titleEN": "Verbs in Groups: mit, von, nach, zu, bei, aus, an, in, vor + Dative",
    "levels": [
     "B1"
    ],
@@ -4086,27 +4092,27 @@
      "headingDE": "nach + Dativ",
      "headingFA": "nach + Dativ",
      "headingEN": "nach + dative",
-     "bodyDE": "Frage: Wonach? Nach wem? fragen nach, suchen nach, sich sehnen nach, sich erkundigen nach.",
-     "bodyFA": "سؤال: Wonach? Nach wem? fragen nach (پرسیدن درباره‌ی، سراغ گرفتن)، suchen nach (دنبال چیزی یا کسی گشتن)، sich sehnen nach (دلتنگ و مشتاق بودن برای)، sich erkundigen nach (پرس‌وجو کردن درباره‌ی).",
-     "bodyEN": "Question: Wonach? Nach wem? fragen nach (to ask about), suchen nach (to look for), sich sehnen nach (to long for), sich erkundigen nach (to enquire about)."
+     "bodyDE": "Frage: Wonach? Nach wem? fragen nach, suchen nach, sich sehnen nach, sich erkundigen nach, riechen nach.",
+     "bodyFA": "سؤال: Wonach? Nach wem? fragen nach (پرسیدن درباره‌ی، سراغ گرفتن)، suchen nach (دنبال چیزی یا کسی گشتن)، sich sehnen nach (دلتنگ و مشتاق بودن برای)، sich erkundigen nach (پرس‌وجو کردن درباره‌ی)، riechen nach (بوی … دادن).",
+     "bodyEN": "Question: Wonach? Nach wem? fragen nach (to ask about), suchen nach (to look for), sich sehnen nach (to long for), sich erkundigen nach (to enquire about), riechen nach (to smell of)."
     },
     {
      "id": "block-4",
      "headingDE": "zu + Dativ",
      "headingFA": "zu + Dativ",
      "headingEN": "zu + dative",
-     "bodyDE": "Frage: Wozu? Zu wem? gehören zu, passen zu, gratulieren zu, raten zu, beitragen zu.",
-     "bodyFA": "سؤال: Wozu? Zu wem? gehören zu (عضو یا جزء … بودن)، passen zu (به هم آمدن با)، gratulieren zu (تبریک گفتن بابت)، raten zu (توصیه کردن)، beitragen zu (کمک کردن به، سهم داشتن در).",
-     "bodyEN": "Question: Wozu? Zu wem? gehören zu (to belong to), passen zu (to go well with), gratulieren zu (to congratulate on), raten zu (to advise), beitragen zu (to contribute to)."
+     "bodyDE": "Frage: Wozu? Zu wem? gehören zu, passen zu, gratulieren zu, raten zu, beitragen zu, führen zu.",
+     "bodyFA": "سؤال: Wozu? Zu wem? gehören zu (عضو یا جزء … بودن)، passen zu (به هم آمدن با)، gratulieren zu (تبریک گفتن بابت)، raten zu (توصیه کردن)، beitragen zu (کمک کردن به، سهم داشتن در)، führen zu (منجر شدن به).",
+     "bodyEN": "Question: Wozu? Zu wem? gehören zu (to belong to), passen zu (to go well with), gratulieren zu (to congratulate on), raten zu (to advise), beitragen zu (to contribute to), führen zu (to lead to)."
     },
     {
      "id": "block-5",
      "headingDE": "bei, aus + Dativ",
      "headingFA": "bei, aus + Dativ",
      "headingEN": "bei, aus + dative",
-     "bodyDE": "Frage: Wobei? Bei wem? Woraus? helfen bei, sich bedanken bei, bestehen aus.",
-     "bodyFA": "سؤال: Wobei? Bei wem? Woraus? helfen bei (کمک کردن در)، sich bedanken bei (تشکر کردن از کسی)، bestehen aus (تشکیل شدن از).",
-     "bodyEN": "Question: Wobei? Bei wem? Woraus? helfen bei (to help with), sich bedanken bei (to thank a person), bestehen aus (to consist of)."
+     "bodyDE": "Frage: Wobei? Bei wem? Woraus? helfen bei, sich bedanken bei, bestehen aus, bleiben bei.",
+     "bodyFA": "سؤال: Wobei? Bei wem? Woraus? helfen bei (کمک کردن در)، sich bedanken bei (تشکر کردن از کسی)، bestehen aus (تشکیل شدن از)، bleiben bei (ماندن بر سر).",
+     "bodyEN": "Question: Wobei? Bei wem? Woraus? helfen bei (to help with), sich bedanken bei (to thank a person), bestehen aus (to consist of), bleiben bei (to stick to)."
     },
     {
      "id": "block-6",
@@ -4125,6 +4131,15 @@
      "bodyDE": "Frage: Wovor? Vor wem? warnen vor, sich fürchten vor, sich schützen vor.",
      "bodyFA": "سؤال: Wovor? Vor wem? warnen vor (هشدار دادن درباره‌ی)، sich fürchten vor (ترسیدن از)، sich schützen vor (خود را حفظ کردن از).",
      "bodyEN": "Question: Wovor? Vor wem? warnen vor (to warn about), sich fürchten vor (to be afraid of), sich schützen vor (to protect oneself from)."
+    },
+    {
+     "id": "block-8",
+     "headingDE": "in + Dativ",
+     "headingFA": "in + Dativ",
+     "headingEN": "in + dative",
+     "bodyDE": "Frage: Worin? bestehen in, sich unterscheiden in, sich irren in.",
+     "bodyFA": "سؤال: Worin? bestehen in (عبارت بودن از)، sich unterscheiden in (فرق داشتن در)، sich irren in (اشتباه کردن درباره‌ی).",
+     "bodyEN": "Question: Worin? bestehen in (to consist in), sich unterscheiden in (to differ in), sich irren in (to be wrong about)."
     }
    ],
    "examples": [
@@ -4319,6 +4334,12 @@
        "cells": [
         "Ich erkundige mich nach dem Preis."
        ]
+      },
+      {
+       "rowLabel": "riechen nach",
+       "cells": [
+        "Hier riecht es nach Kaffee."
+       ]
       }
      ]
     },
@@ -4362,6 +4383,12 @@
        "cells": [
         "Jeder kann zum Klimaschutz beitragen."
        ]
+      },
+      {
+       "rowLabel": "führen zu",
+       "cells": [
+        "Stress führt zu Krankheiten."
+       ]
       }
      ]
     },
@@ -4392,6 +4419,12 @@
        "rowLabel": "bestehen aus",
        "cells": [
         "Das Team besteht aus zehn Mitgliedern."
+       ]
+      },
+      {
+       "rowLabel": "bleiben bei",
+       "cells": [
+        "Ich bleibe bei meiner Meinung."
        ]
       }
      ]
@@ -4454,6 +4487,37 @@
        "rowLabel": "sich schützen vor",
        "cells": [
         "Schütz dich vor der Sonne!"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-8",
+     "titleDE": "in + Dativ",
+     "titleFA": "in + Dativ",
+     "titleEN": "in + Dativ",
+     "style": "simple",
+     "columns": [
+      "Verb + Präposition",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "bestehen in",
+       "cells": [
+        "Die Aufgabe besteht im Zuhören."
+       ]
+      },
+      {
+       "rowLabel": "sich unterscheiden in",
+       "cells": [
+        "Die Modelle unterscheiden sich im Preis."
+       ]
+      },
+      {
+       "rowLabel": "sich irren in",
+       "cells": [
+        "Ich habe mich in der Person geirrt."
        ]
       }
      ]
@@ -5321,6 +5385,15 @@
      "bodyDE": "Manchmal ist der Unterschied klein: sich bewerben um eine Stelle oder auf eine Anzeige oder Stelle, beginnen mit und anfangen mit, sich informieren über und sich erkundigen nach. Hier kannst du meistens beide Formen benutzen, aber der Kasus bleibt fest.",
      "bodyFA": "گاهی تفاوت کم است: sich bewerben um eine Stelle یا auf eine Anzeige / Stelle (درخواست کار دادن)، beginnen mit و anfangen mit (شروع کردن)، sich informieren über و sich erkundigen nach (پرس‌وجو کردن). اینجا معمولاً هر دو درست‌اند، ولی حالت بعد از هر حرف اضافه ثابت است.",
      "bodyEN": "Sometimes the difference is small: sich bewerben um eine Stelle or auf eine Anzeige / Stelle (to apply for), beginnen mit and anfangen mit (to start with), sich informieren über and sich erkundigen nach (to enquire about). You can usually use either, but the case after each preposition stays fixed."
+    },
+    {
+     "id": "block-6",
+     "headingDE": "denken, warten, bestehen, sich unterscheiden",
+     "headingFA": "denken، warten، bestehen، sich unterscheiden",
+     "headingEN": "denken, warten, bestehen, sich unterscheiden",
+     "bodyDE": "denken an: Jemand oder etwas ist im Kopf. Ich denke an dich. denken über: eine Meinung haben. Wie denkst du über den Plan? warten auf: bis etwas kommt. warten mit: etwas noch nicht anfangen. Wir warten mit dem Essen auf dich. bestehen in + Dativ: Die Schwierigkeit besteht in der Aussprache. sich unterscheiden in: Sie unterscheiden sich in der Größe. sich unterscheiden von: Er unterscheidet sich von seinem Bruder.",
+     "bodyFA": "denken an یعنی به کسی یا چیزی فکر کردن: Ich denke an dich. (به تو فکر می‌کنم.) denken über یعنی نظر داشتن: Wie denkst du über den Plan? (نظرت درباره‌ی برنامه چیست؟) warten auf یعنی منتظر آمدن چیزی بودن. warten mit یعنی کاری را هنوز شروع نکردن: Wir warten mit dem Essen auf dich. (برای شروع غذا منتظر تو می‌مانیم.) bestehen in + Dativ یعنی عبارت بودن از: Die Schwierigkeit besteht in der Aussprache. (سختی‌اش در تلفظ است.) sich unterscheiden in یعنی فرق داشتن در: Sie unterscheiden sich in der Größe. (در اندازه فرق دارند.) sich unterscheiden von یعنی فرق داشتن با: Er unterscheidet sich von seinem Bruder. (با برادرش فرق دارد.)",
+     "bodyEN": "denken an: someone or something is on your mind. Ich denke an dich. (I'm thinking of you.) denken über: to have an opinion. Wie denkst du über den Plan? (What do you think about the plan?) warten auf: until something comes. warten mit: to hold off starting something. Wir warten mit dem Essen auf dich. (We won't start eating until you're here.) bestehen in + dative (to consist in): Die Schwierigkeit besteht in der Aussprache. (The difficulty lies in the pronunciation.) sich unterscheiden in (to differ in): Sie unterscheiden sich in der Größe. (They differ in size.) sich unterscheiden von (to differ from): Er unterscheidet sich von seinem Bruder. (He is different from his brother.)"
     }
    ],
    "examples": [
@@ -5456,6 +5529,27 @@
         "an die Behörde schreiben (Empfänger)",
         "über den Krieg schreiben (Thema)"
        ]
+      },
+      {
+       "rowLabel": "denken",
+       "cells": [
+        "an die Kinder denken (im Kopf haben)",
+        "über den Plan gut denken (Meinung)"
+       ]
+      },
+      {
+       "rowLabel": "warten",
+       "cells": [
+        "auf den Zug warten (bis er kommt)",
+        "mit dem Essen warten (noch nicht anfangen)"
+       ]
+      },
+      {
+       "rowLabel": "sich unterscheiden",
+       "cells": [
+        "sich in der Farbe unterscheiden (Merkmal)",
+        "sich von anderen unterscheiden (Vergleich)"
+       ]
       }
      ]
     }
@@ -5475,7 +5569,9 @@
     "ex-vpbed-7",
     "ex-vpbed-8",
     "ex-vpbed-9",
-    "ex-vpbed-10"
+    "ex-vpbed-10",
+    "ex-vpbed-11",
+    "ex-vpbed-12"
    ]
   },
   {
@@ -11163,6 +11259,46 @@
    "explanationAfterAnswerDE": "sich sorgen um = Angst um jemanden haben",
    "explanationAfterAnswerFA": "sich sorgen um = نگران کسی بودن",
    "explanationAfterAnswerEN": "sich sorgen um = to worry about"
+  },
+  {
+   "id": "ex-vpbed-11",
+   "lessonSlug": "verb-praep-bedeutung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: همه هستند، فقط پدربزرگ نیست. هنوز غذا را شروع نمی‌کنیم.)",
+   "promptEN": "Complete with the correct form. (Meaning: Everyone is here, only Grandpa is missing. We are holding off on the meal.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Alle sind da, nur Opa fehlt. Wir warten noch ___ dem Essen.",
+    "correctAnswer": "mit",
+    "alternatives": [
+     "auf",
+     "bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "noch nicht anfangen ⇒ warten mit + Dativ",
+   "explanationAfterAnswerFA": "هنوز شروع نکردن ⇐ warten mit + Dativ",
+   "explanationAfterAnswerEN": "not starting yet ⇒ warten mit + dative"
+  },
+  {
+   "id": "ex-vpbed-12",
+   "lessonSlug": "verb-praep-bedeutung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دوقلوها فقط در رنگ مو فرق دارند.)",
+   "promptEN": "Complete with the correct form. (Meaning: The twins differ only in hair colour.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Zwillinge unterscheiden sich nur ___ der Haarfarbe.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "von",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Merkmal ⇒ sich unterscheiden in + Dativ",
+   "explanationAfterAnswerFA": "ویژگی ⇐ sich unterscheiden in + Dativ",
+   "explanationAfterAnswerEN": "feature ⇒ sich unterscheiden in + dative"
   },
   {
    "id": "ex-vprel-1",

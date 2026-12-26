@@ -4,7 +4,8 @@
 //
 // Wächter für Decks, deren Grammatik aus Lektionen des Katalogs besteht
 // (bisher: Dativ und Akkusativ, Reflexiv, Trennbare, Unregelmäßige,
-// Modalverben, Positionsverben, Verben mit Präpositionen):
+// Modalverben, Positionsverben, Verben mit Präpositionen, Nomen · Verb ·
+// Adjektiv + Präposition):
 //   · jede Lektion hat genau EIN Niveau (Katalog = Inhalt), mehrere
 //     Erklärungen, eine Tabelle, mindestens 8 geschriebene Übungen;
 //   · nichts aus der alten Deck-Grammatik ist verloren;
@@ -39,6 +40,7 @@ const _decks = [
   'modalverben',
   'positionsverben',
   'verben_mit_praepositionen',
+  'nomen_verb_adjektiv_praeposition',
 ];
 
 Map<String, dynamic> _lies(String pfad) =>
@@ -104,8 +106,10 @@ void main() {
                   isFalse,
                   reason: '${u.schluessel}: Lösung steht im Satz');
             case UebungsArt.transform:
-              // Getippt: der Auftrag sagt immer, dass ein ganzer Satz kommt.
-              expect(u.anweisungFa, contains('کل جمله را بنویس'),
+              // Getippt: der Auftrag sagt immer, was zu schreiben ist — ein
+              // ganzer Satz oder eine ganze Wortgruppe.
+              expect(u.anweisungFa,
+                  matches(RegExp('کل (جمله|عبارت) را بنویس')),
                   reason: u.schluessel);
             default:
           }
@@ -376,6 +380,33 @@ void main() {
                 .split(' → ')
                 .first));
       }
+    }
+    expect({for (final e in hier) e.niveau}, {'a1', 'a2', 'b1', 'b2', 'c1'});
+  });
+
+  // Die alte Seite stand fest im Code (praepositionen_grammar_screen.dart,
+  // gelöscht 2026-12-26) — hier ihr ganzer Inhalt.
+  test('Alte Deck-Grammatik Nomen · Verb · Adjektiv + Präposition: alles da',
+      () {
+    final hier = katalog.byDeck('nomen_verb_adjektiv_praeposition');
+    final text = jsonEncode([for (final e in hier) roh[e.slug]]);
+    for (final x in const [
+      'denken an', 'glauben an', 'sich erinnern an', 'warten auf', //
+      'hoffen auf', 'achten auf', 'sich freuen auf', 'danken für',
+      'sich interessieren für', 'sorgen für', 'sprechen über',
+      'nachdenken über', 'sich ärgern über', 'bitten um', 'kämpfen um',
+      'sich handeln um', 'abhängen von', 'träumen von',
+      'sich verabschieden von', 'beginnen mit', 'aufhören mit',
+      'zufrieden mit', 'helfen bei', 'bleiben bei', 'bestehen in',
+      'sich unterscheiden in', 'suchen nach', 'fragen nach', 'riechen nach',
+      'gehören zu', 'beitragen zu', 'führen zu',
+      // andere Präposition, andere Bedeutung
+      'denken über', 'warten mit',
+      // Fragen, auch nach Personen
+      'Woran denkst du?', 'Worauf wartest du?', 'Womit bist du', //
+      'An wen', 'Auf wen', 'Mit wem',
+    ]) {
+      expect(text, contains(x));
     }
     expect({for (final e in hier) e.niveau}, {'a1', 'a2', 'b1', 'b2', 'c1'});
   });

@@ -143,3 +143,4 @@
 - `temp/modalverben-grammatik` (2026-12-26 gemergt: Grammatik des Decks Modalverben)
 - `temp/positionsverben-grammatik` (2026-12-26 gemergt: Grammatik des Decks Positionsverben)
 - `temp/verb-praep-grammatik` (2026-12-26 gemergt: Grammatik des Decks Verben mit Präpositionen)
+- `temp/nomen-adjektiv-praep-grammatik` (2026-12-26 gemergt: Grammatik des Decks Nomen · Verb · Adjektiv + Präposition)
