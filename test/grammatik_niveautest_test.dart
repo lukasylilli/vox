@@ -132,9 +132,9 @@ void main() {
       // Verben mit Präpositionen (2026-12-26): 17 Lektionen, ebenso.
       // Nomen · Verb · Adjektiv + Präposition (2026-12-26): 19 Lektionen.
       // Satzkonnektoren (28), Nomen-Verb-Verbindungen (11) und
-      // Goethe B2 (40) , ÖSD B2 (38) und ÖSD C1 Redemittel (47), 2026-12-26.
+      // Goethe B2 (40), ÖSD B2 (38), ÖSD C1 (47) und 1010 (62), 2026-12-26.
       expect(groesse, {
-        'A1': 156, 'A2': 382, 'B1': 421, 'B2': 356, 'C1': 144, 'C2': 9,
+        'A1': 156, 'A2': 395, 'B1': 460, 'B2': 373, 'C1': 147, 'C2': 9,
       });
       expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 156,
           reason: 'Kleinschreibung aus der Route');

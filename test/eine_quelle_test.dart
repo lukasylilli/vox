@@ -208,6 +208,7 @@ void main() {
         'assets/data/konnektoren_grammar.json',
         'assets/data/nvv_grammar.json',
         'assets/data/redemittel_goethe_b2_grammar.json',
+        'assets/data/redemittel_1010_grammar.json',
         'assets/data/redemittel_oesd_c1_grammar.json',
         'assets/data/redemittel_oesd_b2_grammar.json',
       };
@@ -258,16 +259,14 @@ void main() {
     // Kleine Quiz IN einer Grammatik-Seite stehen sonst nirgends. Jedes Deck
     // verliert seines, wenn seine Grammatik Lektionen bekommt (Stufe 2) —
     // die Liste darf nur kürzer werden.
-    test('Mini-Quiz: nur noch in den Decks, die auf Stufe 2 warten', () {
+    test('kein Mini-Quiz mehr nur in einer Grammatik-Seite', () {
       final mit = <String>{};
       for (final f in Directory('assets/data').listSync().whereType<File>()) {
         final p = f.path.replaceAll('\\', '/');
         if (!p.endsWith('_grammar.json') || wo(p).isEmpty) continue;
         if (f.readAsStringSync().contains('"quiz"')) mit.add(p.split('/').last);
       }
-      expect(mit, {
-        'redemittel_1010_grammar.json',
-      });
+      expect(mit, isEmpty);
     });
   });
 

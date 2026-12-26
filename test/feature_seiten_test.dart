@@ -29,7 +29,6 @@ import 'package:vox/features/fragen/screens/fragen_screen.dart';
 import 'package:vox/features/konnektoren/controllers/konnektoren_controller.dart';
 import 'package:vox/features/modalverben/controllers/modalverben_controller.dart';
 import 'package:vox/features/positionsverben/controllers/positionsverben_controller.dart';
-import 'package:vox/features/grammatik/screens/grammar_topic_screen.dart';
 import 'package:vox/features/nvv/controllers/nvv_controller.dart';
 import 'package:vox/features/redemittel/controllers/redemittel_controller.dart';
 import 'package:vox/features/reflexiv_verben/controllers/reflexiv_controller.dart';
@@ -126,7 +125,7 @@ void main() {
       'Verb + Präposition · Grammatik': () =>
           const DeckGrammatikScreen(deckId: 'verb_praep'),
       'Redemittel 10×10 · Grammatik': () =>
-          const GrammarTopicScreen(topicId: 'redemittel_1010'),
+          const DeckGrammatikScreen(deckId: 'redemittel_1010'),
       'Unregelmäßige Verben · Grammatik': () =>
           const DeckGrammatikScreen(deckId: 'unregelm_verben'),
       'Sprechen': () => const SprechenHomeScreen(),

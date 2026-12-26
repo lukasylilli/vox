@@ -100,10 +100,4 @@ const grammarTopics = <String, GrammarTopicMeta>{
     titleFa  : 'gt_kasus',
     assetPath: 'assets/data/kasus_grammar.json',
   ),
-  'redemittel_1010': GrammarTopicMeta(
-    titleDe  : 'Redemittel: Grammatik',
-    titleFa  : 'redemittel_1010_grammar_title',
-    assetPath: 'assets/data/redemittel_1010_grammar.json',
-    deck     : 'redemittel_1010',
-  ),
 };

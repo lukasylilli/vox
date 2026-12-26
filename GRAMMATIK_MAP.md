@@ -231,8 +231,10 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `akkusativ-dativ-im-passiv` | Akkusativ und Dativ im Passiv: Mir wird geholfen | Akkusativ و Dativ در مجهول | B2 | passiv | ergaenzungen | LIVE → `/grammatik/lektion/akkusativ-dativ-im-passiv` |
 | — | `zwei-akkusative` | Zwei Akkusative und Kasus mit Bedeutungswechsel | دو Akkusativ و تغییر معنی با حالت | C1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/zwei-akkusative` |
 | — | `nvv` | Nomen-Verb-Verbindungen | ترکیب‌های اسم-فعل (NVV) | A2·B1·B2·C1 | wendungen | praedikat | LIVE → `/nvv/grammar` |
-| — | `redemittel-1010` | Redemittel (1010) | آموزش ردمیتل‌ها — ۱۱ الگوی جمله، لحن، همه‌ی ۹۴ بخش دک، نمونه‌متن‌ها (`redemittel_1010_grammar.json`, 2026-12-24) | A2·B1·B2·C1 | wendungen | sonstiges | LIVE → `/redemittel-1010/grammar` |
-| — | `redemittel-goethe-b2` | Goethe-Zertifikat B2: Redemittel und Prüfung | آموزش آزمون Goethe B2 — جزوه‌ی Lukas، ۳۸ بخش (`redemittel_goethe_b2_grammar.json`, 2026-12-24) | B2 | wendungen | sonstiges | LIVE → `/redemittel-goethe-b2/grammar` |
+| — | `redemittel-*` (62) | 1010 Redemittel | هر فصل یک درس (`assets/data/grammatik/redemittel-1010.json`, 2026-12-26) | A2·B1·B2·C1 | wendungen | — | LIVE ✅ |
+| — | `goethe-b2-*` (40) | Goethe B2: Redemittel | هر فصل جزوه یک درس (`assets/data/grammatik/redemittel-goethe-b2.json`, 2026-12-26) | B2 | wendungen | — | LIVE ✅ |
+| — | `oesd-b2-*` (38) | ÖSD B2: Redemittel | هر فصل جزوه یک درس (`assets/data/grammatik/redemittel-oesd-b2.json`, 2026-12-26) | B2 | wendungen | — | LIVE ✅ |
+| — | `oesd-c1-*` (47) | ÖSD C1: Redemittel | هر فصل جزوه یک درس (`assets/data/grammatik/redemittel-oesd-c1.json`, 2026-12-26) | C1 | wendungen | — | LIVE ✅ |
 
 ## 7. Änderungsprotokoll
 

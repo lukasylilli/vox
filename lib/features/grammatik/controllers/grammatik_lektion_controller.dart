@@ -39,6 +39,7 @@ const grammatikContentFiles = <String>[
   'assets/data/grammatik/redemittel-goethe-b2.json',
   'assets/data/grammatik/redemittel-oesd-b2.json',
   'assets/data/grammatik/redemittel-oesd-c1.json',
+  'assets/data/grammatik/redemittel-1010.json',
 ];
 
 /// slug → GrammatikLektion (aus allen Content-Dateien gemerged).

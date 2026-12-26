@@ -168,8 +168,8 @@ void main() {
       expect(find.byKey(const ValueKey('lektion_reflexive-verben')),
           findsOneWidget);
 
-      // Thema ohne eigene Übungen: die seines Decks, nie ein leerer Knopf.
-      router.go(AppRoutes.grammatikStart('redemittel-1010'));
+      // Lektion eines Skript-Decks: eigene Übungen, nie ein leerer Knopf.
+      router.go(AppRoutes.grammatikStart('redemittel-so-lernst-du'));
       await tester.pumpAndSettle();
       expect(find.byIcon(Icons.lock_outline_rounded), findsNothing);
       // Alte Adresse führt weiter.
