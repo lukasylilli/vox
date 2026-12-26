@@ -12,6 +12,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
+import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_empty_state.dart';
 import '../controllers/grammar_catalog_controller.dart';
 import '../controllers/grammatik_lektion_controller.dart';
@@ -147,14 +148,18 @@ class _ErklaerungenState extends State<_Erklaerungen> {
   Widget build(BuildContext context) => Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          OutlinedButton.icon(
+          KeyedSubtree(
             key: const ValueKey('knopf_erklaerung_deutsch'),
-            onPressed: () => setState(() => _mitDeutsch = !_mitDeutsch),
-            icon: Icon(_mitDeutsch
-                ? Icons.visibility_off_outlined
-                : Icons.translate_rounded),
-            label: Text(AppL10n.t(context,
-                _mitDeutsch ? 'erkl_deutsch_aus' : 'erkl_deutsch_an')),
+            child: VoxButton.secondary(
+              onPressed: () => setState(() => _mitDeutsch = !_mitDeutsch),
+              icon: _mitDeutsch
+                  ? Icons.visibility_off_outlined
+                  : Icons.translate_rounded,
+              label: AppL10n.t(context,
+                  _mitDeutsch ? 'erkl_deutsch_aus' : 'erkl_deutsch_an'),
+              size: VoxButtonSize.small,
+              expand: false,
+            ),
           ),
           const SizedBox(height: AppSizes.md),
           for (final b in widget.bloecke) _Block(b, mitDeutsch: _mitDeutsch),
