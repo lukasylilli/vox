@@ -68,7 +68,6 @@ import '../../features/wortschatz/screens/wortschatz_list_screen.dart';
 import '../../features/wortschatz/screens/type_words_screen.dart';
 import '../../features/wortschatz/screens/word_detail_screen.dart';
 import '../../features/wortschatz/screens/wortschatz_home_screen.dart';
-import '../../features/konnektoren/screens/konnektoren_grammar_screen.dart';
 import '../../features/grammatik/screens/grammar_topic_screen.dart';
 import '../../features/vokabular/screens/wort_seite_screen.dart';
 import '../constants/app_routes.dart';
@@ -520,7 +519,9 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) => const KonnektorenGrammarScreen(),
+          builder: (ctx, state) => DeckGrammatikScreen(
+              deckId: 'konnektoren',
+              niveau: state.uri.queryParameters['niveau']),
         ),
         // Lukas 2026-12-16 (Deck ⑧, ۴ک (ج)): altes Quiz und alte Detailseite
         // ersetzt durch Wortkarte, freie Übung und Prüfung nach Lektionen.
@@ -549,7 +550,9 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) => const GrammarTopicScreen(topicId: 'nvv'),
+          builder: (ctx, state) => DeckGrammatikScreen(
+              deckId: 'nvv',
+              niveau: state.uri.queryParameters['niveau']),
         ),
         GoRoute(
           // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung

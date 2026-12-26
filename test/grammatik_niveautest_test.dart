@@ -131,10 +131,11 @@ void main() {
       // früheren Zählungen je Niveau oben gelten für die alten zwei).
       // Verben mit Präpositionen (2026-12-26): 17 Lektionen, ebenso.
       // Nomen · Verb · Adjektiv + Präposition (2026-12-26): 19 Lektionen.
+      // Satzkonnektoren (28) und Nomen-Verb-Verbindungen (11), 2026-12-26.
       expect(groesse, {
-        'A1': 152, 'A2': 362, 'B1': 414, 'B2': 246, 'C1': 81, 'C2': 9,
+        'A1': 156, 'A2': 382, 'B1': 421, 'B2': 262, 'C1': 87, 'C2': 9,
       });
-      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 152,
+      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 156,
           reason: 'Kleinschreibung aus der Route');
       expect(niveauTest.vorrat('X9', lektionen, uebungen), isEmpty);
     });

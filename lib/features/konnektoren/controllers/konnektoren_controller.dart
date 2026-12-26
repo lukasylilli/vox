@@ -29,9 +29,3 @@ final konnektorenRichProvider =
   }
   return map;
 });
-
-final konnektorenGrammarProvider =
-    FutureProvider<Map<String, dynamic>>((ref) async {
-  final raw = await rootBundle.loadString('assets/data/konnektoren_grammar.json');
-  return jsonDecode(raw) as Map<String, dynamic>;
-});

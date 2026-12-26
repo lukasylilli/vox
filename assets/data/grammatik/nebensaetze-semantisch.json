@@ -20,46 +20,109 @@
    "titleFA": "جملات علّی (بیان دلیل)",
    "titleEN": "Causal Clauses",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "nebensaetze",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Kausalsätze geben einen Grund an und werden mit 'weil' oder 'da' eingeleitet. 'da' steht oft am Satzanfang und wirkt formeller; 'weil' ist die häufigste Form.",
+     "headingDE": "weil: der Grund",
+     "headingFA": "دلیل با weil",
+     "headingEN": "weil: the reason",
+     "bodyDE": "Kausalsätze geben einen Grund an. Die häufigste Konjunktion ist weil. Sie antwortet auf die Frage Warum? Das Verb steht am Ende.",
      "teile": [
       {
-       "fa": "جمله‌ی علت می‌گوید چرا. با weil یا da شروع می‌شود و فعل آخر می‌آید:",
-       "en": "A causal clause says why. It starts with weil or da, and the verb goes to the end:"
+       "fa": "جمله‌ی علت می‌گوید چرا. معمول‌ترین کلمه weil است و فعل آخر می‌آید:",
+       "en": "A causal clause says why. The most common word is weil, and the verb goes to the end:"
       },
       {
        "de": "Ich bleibe zu Hause, **weil** ich krank **bin**.",
        "fa": "در خانه می‌مانم، چون مریضم.",
-       "en": "I'm staying at home because I'm ill.",
-       "analyse": [
-        {
-         "de": "weil",
-         "fa": "از همه رایج‌تر",
-         "en": "the most common"
-        }
-       ]
+       "en": "I'm staying at home because I'm ill."
+      },
+      {
+       "de": "Ich bleibe hier, **weil** es **regnet**.",
+       "fa": "اینجا می‌مانم، چون باران می‌بارد.",
+       "en": "I'm staying here because it is raining."
+      },
+      {
+       "fa": "در گفتار، جواب سؤال «چرا؟» می‌تواند فقط همین جمله باشد.",
+       "en": "In conversation this clause alone can answer the question \"why?\"."
+      },
+      {
+       "de": "Warum lernst du? **Weil** ich morgen eine Prüfung **habe**.",
+       "fa": "چرا درس می‌خوانی؟ چون فردا امتحان دارم.",
+       "en": "Why are you studying? Because I have an exam tomorrow."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "da: ein bekannter Grund",
+     "headingFA": "دلیل معلوم با da",
+     "headingEN": "da: a known reason",
+     "bodyDE": "da steht oft am Satzanfang und wirkt formeller. Es nennt einen Grund, den alle schon kennen. Auf Warum? antwortet man nicht mit da.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی da بیشتر اول جمله و در نوشته می‌آید. دلیلی را می‌گوید که همه می‌دانند. جواب «چرا؟» با da شروع نمی‌شود.",
+       "en": "da is mostly used at the beginning and in writing. It gives a reason everyone already knows. You don't answer \"why?\" with da."
       },
       {
        "de": "**Da** es **regnet**, nehmen wir den Bus.",
        "fa": "چون باران می‌بارد، با اتوبوس می‌رویم.",
-       "en": "As it is raining, we're taking the bus.",
+       "en": "As it is raining, we're taking the bus."
+      },
+      {
+       "de": "**Da** der Chef krank **ist**, fällt die Sitzung aus.",
+       "fa": "از آنجا که رئیس مریض است، جلسه برگزار نمی‌شود.",
+       "en": "As the boss is ill, the meeting is cancelled."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "weil oder denn?",
+     "headingFA": "کدام یکی: weil یا denn؟",
+     "headingEN": "weil or denn?",
+     "bodyDE": "Beide nennen den Grund. Nach weil steht das Verb am Ende, nach denn bleibt es auf Position 2. Ein Satz mit denn kann nicht am Anfang stehen.",
+     "teile": [
+      {
+       "fa": "هر دو یعنی «چون». فقط جای فعل فرق دارد.",
+       "en": "Both mean \"because\". Only the place of the verb is different."
+      },
+      {
+       "de": "Ich lerne heute, **weil** ich morgen eine Prüfung **habe**.",
+       "fa": "امروز درس می‌خوانم، چون فردا امتحان دارم.",
+       "en": "I'm studying today because I have an exam tomorrow.",
        "analyse": [
         {
-         "de": "da",
-         "fa": "رسمی‌تر، بیشتر اول جمله",
-         "en": "more formal, often at the start"
+         "de": "weil",
+         "fa": "فعل آخر",
+         "en": "verb at the end"
         }
        ]
+      },
+      {
+       "de": "Ich lerne heute, **denn** ich **habe** morgen eine Prüfung.",
+       "fa": "امروز درس می‌خوانم، چون فردا امتحان دارم.",
+       "en": "I'm studying today because I have an exam tomorrow.",
+       "analyse": [
+        {
+         "de": "denn",
+         "fa": "فعل در جای دوم",
+         "en": "verb in second position"
+        }
+       ]
+      },
+      {
+       "fa": "جمله با denn نمی‌تواند اول بیاید؛ با weil می‌تواند.",
+       "en": "A clause with denn cannot come first; one with weil can."
+      },
+      {
+       "de": "**Weil** ich müde bin, gehe ich früh ins Bett.",
+       "fa": "چون خسته‌ام، زود به رختخواب می‌روم.",
+       "en": "Because I am tired, I am going to bed early."
       }
      ]
     }
@@ -102,15 +165,58 @@
      "meaningEN": "We're celebrating today because it's our colleague's birthday."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "weil, da, denn",
+     "titleFA": "سه کلمه برای دلیل",
+     "titleEN": "Three words for a reason",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Am Satzanfang?",
+      "Stil"
+     ],
+     "rows": [
+      {
+       "rowLabel": "weil",
+       "cells": [
+        "am Ende",
+        "ja",
+        "überall"
+       ]
+      },
+      {
+       "rowLabel": "da",
+       "cells": [
+        "am Ende",
+        "ja, sehr oft",
+        "eher geschrieben"
+       ]
+      },
+      {
+       "rowLabel": "denn",
+       "cells": [
+        "Position 2",
+        "nein",
+        "überall"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
-    "konsekutivsaetze"
+    "konsekutivsaetze",
+    "grund-vier-wege",
+    "deshalb-trotzdem-dann"
    ],
    "exerciseSlugs": [
     "ex-kausal-1",
     "ex-kausal-2",
     "ex-kausal-3",
-    "ex-kausal-4"
+    "ex-kausal-4",
+    "ex-kausal-5",
+    "ex-kausal-6"
    ]
   },
   {
@@ -120,18 +226,17 @@
    "titleFA": "جملات امتیازی/تقابلی (وجود مانع)",
    "titleEN": "Concessive Clauses",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "nebensaetze",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Konzessivsätze drücken einen Gegensatz aus: obwohl etwas gilt, passiert trotzdem etwas anderes. Eingeleitet mit 'obwohl', 'obgleich', 'obschon' (formeller).",
+     "headingDE": "obwohl: ein Hindernis, das nicht hindert",
+     "headingFA": "مانعی که مانع نمی‌شود: obwohl",
+     "headingEN": "obwohl: an obstacle that doesn't stop you",
+     "bodyDE": "Konzessivsätze drücken einen Gegensatz aus: Etwas spricht dagegen, aber es passiert doch. Eingeleitet wird mit obwohl, das Verb steht am Ende.",
      "teile": [
       {
        "fa": "یک مانع هست، ولی کار باز هم انجام می‌شود. با obwohl شروع می‌شود و فعل آخر می‌آید:",
@@ -146,10 +251,149 @@
        "de": "**Obwohl** es **regnet**, spielen die Kinder draußen.",
        "fa": "با اینکه باران می‌بارد، بچه‌ها بیرون بازی می‌کنند.",
        "en": "Although it is raining, the children are playing outside."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Ein Gedanke, drei Strukturen",
+     "headingFA": "یک فکر، سه ساختار",
+     "headingEN": "One idea, three structures",
+     "bodyDE": "obwohl nennt den Gegengrund, trotzdem die unerwartete Folge, trotz steht vor einem Nomen im Genitiv.",
+     "teile": [
+      {
+       "fa": "این سه جمله یک چیز می‌گویند.",
+       "en": "These three sentences say the same thing."
       },
       {
-       "fa": "کلمه‌های obgleich و obschon همین معنی را دارند، ولی رسمی‌ترند.",
-       "en": "obgleich and obschon mean the same but are more formal."
+       "de": "**Obwohl** er müde **ist**, arbeitet er weiter.",
+       "fa": "با اینکه خسته است، به کار ادامه می‌دهد.",
+       "en": "Although he is tired, he goes on working.",
+       "analyse": [
+        {
+         "de": "obwohl",
+         "fa": "قبل از مانع، فعل آخر",
+         "en": "before the obstacle, verb at the end"
+        }
+       ]
+      },
+      {
+       "de": "Er ist müde, **trotzdem arbeitet** er weiter.",
+       "fa": "او خسته است، با این حال به کار ادامه می‌دهد.",
+       "en": "He is tired; nevertheless he goes on working.",
+       "analyse": [
+        {
+         "de": "trotzdem",
+         "fa": "قبل از نتیجه، بعدش فعل",
+         "en": "before the result, then the verb"
+        }
+       ]
+      },
+      {
+       "de": "**Trotz seiner Müdigkeit** arbeitet er weiter.",
+       "fa": "با وجود خستگی‌اش به کار ادامه می‌دهد.",
+       "en": "Despite his tiredness he goes on working.",
+       "analyse": [
+        {
+         "de": "trotz",
+         "fa": "با اسم در Genitiv",
+         "en": "with a noun in the genitive"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "obwohl und trotzdem nicht verwechseln",
+     "headingFA": "obwohl و trotzdem را عوض نکن",
+     "headingEN": "Don't mix up obwohl and trotzdem",
+     "bodyDE": "obwohl steht vor dem Problem, trotzdem vor dem Ergebnis. Beide zusammen in einem Gedanken sind nicht nötig, und aber passt nicht dazu.",
+     "teile": [
+      {
+       "fa": "قبل از مانع obwohl می‌آید، قبل از نتیجه trotzdem.",
+       "en": "obwohl goes before the obstacle, trotzdem before the result."
+      },
+      {
+       "de": "Obwohl es regnet, **gehe ich** raus.",
+       "fa": "با اینکه باران می‌بارد، بیرون می‌روم.",
+       "en": "Although it's raining, I'm going out.",
+       "richtig": true
+      },
+      {
+       "de": "Obwohl es regnet, **aber** ich gehe raus.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "در فارسی «با اینکه … ولی …» عادی است. در آلمانی obwohl و aber با هم نمی‌آیند.",
+       "en": "In German obwohl and aber are never used together for one idea."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "auch wenn und selbst wenn",
+     "headingFA": "حتی اگر: auch wenn و selbst wenn",
+     "headingEN": "auch wenn and selbst wenn",
+     "bodyDE": "obwohl beschreibt eine Tatsache. auch wenn und selbst wenn beschreiben etwas, was vielleicht passiert: „even if“.",
+     "teile": [
+      {
+       "fa": "با obwohl از یک واقعیت می‌گوییم. با auch wenn و selbst wenn از چیزی که شاید پیش بیاید.",
+       "en": "obwohl is about a fact. auch wenn and selbst wenn are about something that may happen."
+      },
+      {
+       "de": "Ich komme, **auch wenn** es spät **wird**.",
+       "fa": "می‌آیم، حتی اگر دیر شود.",
+       "en": "I'll come even if it gets late."
+      },
+      {
+       "de": "**Selbst wenn** er **anruft**, bleibe ich hier.",
+       "fa": "حتی اگر زنگ بزند، اینجا می‌مانم.",
+       "en": "Even if he calls, I'll stay here."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Stil: neutral oder formell?",
+     "headingFA": "لحن: خنثی یا رسمی؟",
+     "headingEN": "Style: neutral or formal?",
+     "bodyDE": "trotzdem ist neutral, dennoch etwas formeller. obgleich und obschon bedeuten obwohl, sind aber formeller. allerdings schränkt etwas ein, immerhin nennt etwas Positives.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها در لحن یا معنی کمی فرق دارند:",
+       "en": "These words differ a little in style or meaning:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "dennoch",
+         "fa": "با این حال، کمی رسمی‌تر",
+         "en": "nevertheless, slightly more formal"
+        },
+        {
+         "de": "obgleich, obschon",
+         "fa": "با اینکه، رسمی",
+         "en": "although, formal"
+        },
+        {
+         "de": "allerdings",
+         "fa": "البته، اما",
+         "en": "however, though"
+        },
+        {
+         "de": "immerhin",
+         "fa": "دست‌کم، باز هم خوب است",
+         "en": "at least, after all"
+        }
+       ]
+      },
+      {
+       "de": "Das Hotel ist schön. **Allerdings** ist es weit weg.",
+       "fa": "هتل قشنگ است. البته دور است.",
+       "en": "The hotel is nice. It is far away, though."
       }
      ]
     }
@@ -192,10 +436,53 @@
      "meaningEN": "She smiled although she was sad."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "obwohl, trotzdem, trotz",
+     "titleFA": "سه ساختار",
+     "titleEN": "Three structures",
+     "style": "simple",
+     "columns": [
+      "Danach",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "obwohl",
+       "cells": [
+        "Nebensatz, Verb am Ende",
+        "Obwohl er müde ist, …"
+       ]
+      },
+      {
+       "rowLabel": "trotzdem",
+       "cells": [
+        "Verb, dann Subjekt",
+        "Trotzdem arbeitet er weiter."
+       ]
+      },
+      {
+       "rowLabel": "trotz",
+       "cells": [
+        "Nomen im Genitiv",
+        "Trotz des Regens …"
+       ]
+      },
+      {
+       "rowLabel": "auch wenn",
+       "cells": [
+        "Nebensatz, etwas Mögliches",
+        "Auch wenn es regnet, …"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "adversativsaetze",
-    "satzverbindende-adverbien"
+    "deshalb-trotzdem-dann",
+    "praepositionen-statt-nebensatz"
    ],
    "exerciseSlugs": [
     "ex-konzess-1",
@@ -211,35 +498,49 @@
    "titleFA": "جملات هدف (غایی)",
    "titleEN": "Purpose Clauses",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "nebensaetze",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Finalsätze geben einen Zweck oder ein Ziel an. Mit 'damit' bei unterschiedlichem Subjekt in Haupt- und Nebensatz; mit 'um ... zu' + Infinitiv bei gleichem Subjekt.",
+     "headingDE": "um … zu: ein Subjekt",
+     "headingFA": "یک فاعل: um … zu",
+     "headingEN": "One subject: the pattern with um … zu",
+     "bodyDE": "Finalsätze geben einen Zweck oder ein Ziel an. Mit um … zu + Infinitiv bei gleichem Subjekt. In diesem Teil steht kein Subjekt.",
      "teile": [
       {
-       "fa": "جمله‌ی هدف می‌گوید برای چه. اگر فاعل هر دو قسمت یکی باشد، um … zu می‌آید:",
-       "en": "A purpose clause says what for. If both parts have the same subject, use um … zu:"
+       "fa": "جمله‌ی هدف می‌گوید برای چه. اگر فاعل هر دو قسمت یکی باشد، um … zu می‌آید و فاعل دوباره گفته نمی‌شود:",
+       "en": "A purpose clause says what for. If both parts have the same subject, use um … zu; the subject is not repeated:"
       },
       {
-       "de": "Ich lerne Deutsch, **um** in Wien **zu arbeiten**.",
-       "fa": "آلمانی یاد می‌گیرم تا در وین کار کنم.",
-       "en": "I'm learning German in order to work in Vienna.",
+       "de": "Ich lerne Deutsch, **um** in Österreich **zu arbeiten**.",
+       "fa": "آلمانی یاد می‌گیرم تا در اتریش کار کنم.",
+       "en": "I am learning German in order to work in Austria.",
        "analyse": [
         {
          "de": "um … zu",
-         "fa": "فاعل یکی است",
-         "en": "same subject"
+         "fa": "فاعل یکی است: ich",
+         "en": "same subject: ich"
         }
        ]
       },
+      {
+       "de": "Ich lerne Deutsch, um **ich** in Österreich zu arbeiten.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "damit: zwei Subjekte",
+     "headingFA": "دو فاعل: damit",
+     "headingEN": "damit: two subjects",
+     "bodyDE": "Mit damit bei unterschiedlichem Subjekt in Haupt- und Nebensatz. Das Verb steht am Ende.",
+     "teile": [
       {
        "fa": "اگر فاعل‌ها فرق کنند، damit لازم است:",
        "en": "If the subjects are different, you need damit:"
@@ -255,6 +556,71 @@
          "en": "two subjects: ich and du"
         }
        ]
+      },
+      {
+       "fa": "اگر فاعل یکی باشد، damit هم درست است؛ um … zu طبیعی‌تر است.",
+       "en": "With the same subject damit is also correct, but um … zu sounds more natural."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Wo steht zu?",
+     "headingFA": "جای zu",
+     "headingEN": "Where does zu go?",
+     "bodyDE": "zu steht direkt vor dem Infinitiv. Bei trennbaren Verben steht es in der Mitte: aufzustehen. Bei Modalverben steht es dazwischen: schlafen zu können.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی zu درست قبل از مصدر می‌آید. در فعل جداشدنی وسط آن می‌نشیند.",
+       "en": "zu stands right before the infinitive. With separable verbs it goes in the middle."
+      },
+      {
+       "de": "Ich gehe jetzt schlafen, um früh **aufzustehen**.",
+       "fa": "الان می‌روم بخوابم تا زود بیدار شوم.",
+       "en": "I'm going to bed now in order to get up early.",
+       "analyse": [
+        {
+         "de": "aufzustehen",
+         "fa": "auf + zu + stehen",
+         "en": "auf + zu + stehen"
+        }
+       ]
+      },
+      {
+       "de": "Er trinkt Tee, um besser **schlafen zu können**.",
+       "fa": "چای می‌نوشد تا بتواند بهتر بخوابد.",
+       "en": "He drinks tea in order to be able to sleep better."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Ziel oder Grund?",
+     "headingFA": "هدف یا دلیل؟",
+     "headingEN": "Purpose or reason?",
+     "bodyDE": "um … zu und damit blicken nach vorn: Was will ich erreichen? weil blickt zurück: Was ist der Grund? wollen und möchten stehen nicht im Finalsatz.",
+     "teile": [
+      {
+       "fa": "هدف در آینده است؛ دلیل از قبل هست. در جمله‌ی هدف wollen و möchten نمی‌آید، چون خود um یعنی «خواستن».",
+       "en": "A purpose lies ahead; a reason is already there. wollen and möchten are not used in a purpose clause."
+      },
+      {
+       "de": "Ich spare, **um** ein Auto **zu kaufen**.",
+       "fa": "پس‌انداز می‌کنم تا ماشین بخرم.",
+       "en": "I'm saving in order to buy a car.",
+       "richtig": true
+      },
+      {
+       "de": "Ich spare, **weil** ich ein Auto kaufen **möchte**.",
+       "fa": "پس‌انداز می‌کنم، چون می‌خواهم ماشین بخرم.",
+       "en": "I'm saving because I want to buy a car.",
+       "richtig": true
+      },
+      {
+       "de": "Ich spare, um ein Auto kaufen **zu möchten**.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -311,9 +677,50 @@
      "meaningEN": "The teacher repeats the rule so that everyone understands it."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "um … zu oder damit?",
+     "titleFA": "کدام یکی؟",
+     "titleEN": "Which one?",
+     "style": "simple",
+     "columns": [
+      "Subjekt",
+      "Verb",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "um … zu",
+       "cells": [
+        "gleich",
+        "zu + Infinitiv",
+        "…, um Geld zu sparen."
+       ]
+      },
+      {
+       "rowLabel": "damit",
+       "cells": [
+        "verschieden",
+        "Verb am Ende",
+        "…, damit du mich verstehst."
+       ]
+      },
+      {
+       "rowLabel": "weil",
+       "cells": [
+        "egal",
+        "Verb am Ende",
+        "…, weil ich sparen möchte."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
-    "infinitivsaetze"
+    "infinitivsaetze",
+    "ohne-statt-zu",
+    "kausalsaetze"
    ],
    "exerciseSlugs": [
     "ex-final-1",
@@ -329,7 +736,6 @@
    "titleFA": "جملات تقابلی",
    "titleEN": "Adversative Clauses",
    "levels": [
-    "B1",
     "B2"
    ],
    "category": "nebensaetze",
@@ -337,19 +743,19 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Adversativsätze stellen zwei Sachverhalte gegenüber, oft mit 'während' (als Gegensatz, nicht Zeit) oder 'wohingegen'. Sie unterscheiden sich von Konzessivsätzen: hier gibt es keinen Widerspruch, nur einen Kontrast.",
+     "headingDE": "während und wohingegen",
+     "headingFA": "در حالی که: während و wohingegen",
+     "headingEN": "während and wohingegen",
+     "bodyDE": "Adversativsätze stellen zwei Sachverhalte gegenüber, oft mit während (als Gegensatz, nicht Zeit) oder wohingegen. Anders als bei Konzessivsätzen gibt es keinen Widerspruch, nur einen Kontrast.",
      "teile": [
       {
        "fa": "دو چیز را در برابر هم می‌گذاریم، بدون اینکه یکی مانع دیگری باشد:",
        "en": "We contrast two things; neither is an obstacle to the other:"
       },
       {
-       "de": "**Während** ich Tee **trinke**, mag mein Mann nur Kaffee.",
-       "fa": "من چای می‌خورم، در حالی که شوهرم فقط قهوه دوست دارد.",
-       "en": "While I drink tea, my husband only likes coffee."
+       "de": "**Während** ich früh **aufstehe**, schläft mein Bruder lange.",
+       "fa": "در حالی که من زود بیدار می‌شوم، برادرم زیاد می‌خوابد.",
+       "en": "Whereas I get up early, my brother sleeps late."
       },
       {
        "de": "Sie ist sehr ruhig, **wohingegen** ihr Bruder viel **redet**.",
@@ -358,14 +764,103 @@
        "analyse": [
         {
          "de": "wohingegen",
-         "fa": "رسمی‌تر",
-         "en": "more formal"
+         "fa": "رسمی‌تر، همیشه بخش دوم",
+         "en": "more formal, always the second part"
         }
        ]
       },
       {
        "fa": "کلمه‌ی während معنی زمانی هم دارد؛ از متن معلوم می‌شود.",
        "en": "während can also have a temporal meaning; the context makes it clear."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "dagegen, hingegen, jedoch",
+     "headingFA": "در مقابل: dagegen، hingegen، jedoch",
+     "headingEN": "dagegen, hingegen, jedoch",
+     "bodyDE": "Diese Adverbien stellen zwei Hauptsätze gegenüber. dagegen ist neutral, hingegen und demgegenüber sind formeller, jedoch heißt „aber“ und ist formeller als aber.",
+     "teile": [
+      {
+       "fa": "این قیدها دو جمله‌ی اصلی را مقایسه می‌کنند. خیلی وقت‌ها وسط جمله می‌آیند، بعد از کلمه‌ای که مقایسه می‌شود.",
+       "en": "These adverbs contrast two main clauses. They often stand in the middle, after the word being compared."
+      },
+      {
+       "de": "Anna liebt den Sommer. Ihr Mann **dagegen** mag den Winter.",
+       "fa": "آنا عاشق تابستان است. شوهرش در مقابل زمستان را دوست دارد.",
+       "en": "Anna loves summer. Her husband, on the other hand, likes winter.",
+       "analyse": [
+        {
+         "de": "dagegen",
+         "fa": "در مقابل، خنثی",
+         "en": "in contrast, neutral"
+        },
+        {
+         "de": "hingegen, demgegenüber",
+         "fa": "در مقابل، رسمی",
+         "en": "in contrast, formal"
+        },
+        {
+         "de": "jedoch",
+         "fa": "اما، رسمی‌تر از aber",
+         "en": "however, more formal than aber"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Anstelle: stattdessen, statt",
+     "headingFA": "به‌جایش: stattdessen و statt",
+     "headingEN": "Instead: stattdessen, statt",
+     "bodyDE": "stattdessen ist ein Adverb: Das Verb folgt direkt. statt, anstatt und anstelle stehen vor einem Nomen im Genitiv. statt … zu hat ein Subjekt, statt dass zwei.",
+     "teile": [
+      {
+       "fa": "قید stattdessen به جمله‌ی قبل برمی‌گردد.",
+       "en": "The adverb stattdessen refers back to the previous sentence."
+      },
+      {
+       "de": "Er lernt nicht. **Stattdessen spielt** er Fußball.",
+       "fa": "او درس نمی‌خواند. به‌جایش فوتبال بازی می‌کند.",
+       "en": "He isn't studying. Instead he is playing football."
+      },
+      {
+       "fa": "با اسم statt یا anstelle می‌آید، با Genitiv.",
+       "en": "With a noun use statt or anstelle and the genitive."
+      },
+      {
+       "de": "**Statt eines Autos** kauft sie ein Fahrrad.",
+       "fa": "به‌جای ماشین، دوچرخه می‌خرد.",
+       "en": "She is buying a bicycle instead of a car."
+      },
+      {
+       "fa": "با مصدر:",
+       "en": "With an infinitive:"
+      },
+      {
+       "de": "**Statt zu kochen**, bestellen wir Pizza.",
+       "fa": "به‌جای آشپزی، پیتزا سفارش می‌دهیم.",
+       "en": "Instead of cooking, we order pizza."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "vielmehr: genauer gesagt",
+     "headingFA": "درست‌تر بگوییم: vielmehr",
+     "headingEN": "vielmehr: more precisely",
+     "bodyDE": "vielmehr korrigiert die Aussage davor. Der erste Satz ist oft verneint.",
+     "teile": [
+      {
+       "fa": "با vielmehr حرف قبلی را اصلاح می‌کنیم. جمله‌ی اول معمولاً منفی است.",
+       "en": "vielmehr corrects what was said before. The first sentence is usually negative."
+      },
+      {
+       "de": "Das ist kein Problem. Es ist **vielmehr** eine Chance.",
+       "fa": "این مشکل نیست، بلکه در واقع یک فرصت است.",
+       "en": "That isn't a problem. Rather, it's an opportunity."
       }
      ]
     }
@@ -408,10 +903,67 @@
      "meaningEN": "We prefer traveling by train, while our friends prefer flying."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Gegensatz ausdrücken",
+     "titleFA": "بیان تضاد",
+     "titleEN": "Expressing contrast",
+     "style": "simple",
+     "columns": [
+      "Danach",
+      "Stil"
+     ],
+     "rows": [
+      {
+       "rowLabel": "während",
+       "cells": [
+        "Verb am Ende",
+        "neutral"
+       ]
+      },
+      {
+       "rowLabel": "wohingegen",
+       "cells": [
+        "Verb am Ende",
+        "formell"
+       ]
+      },
+      {
+       "rowLabel": "dagegen",
+       "cells": [
+        "Verb oder Mitte",
+        "neutral"
+       ]
+      },
+      {
+       "rowLabel": "hingegen, demgegenüber",
+       "cells": [
+        "Verb oder Mitte",
+        "formell"
+       ]
+      },
+      {
+       "rowLabel": "stattdessen",
+       "cells": [
+        "Verb",
+        "neutral"
+       ]
+      },
+      {
+       "rowLabel": "statt, anstelle",
+       "cells": [
+        "Nomen im Genitiv",
+        "neutral"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "konzessivsaetze",
-    "temporalsaetze"
+    "ohne-statt-zu",
+    "waehrend-temporal"
    ],
    "exerciseSlugs": [
     "ex-advers-1",
@@ -427,28 +979,59 @@
    "titleFA": "جملات حالت/شیوه",
    "titleEN": "Modal Clauses",
    "levels": [
-    "B2",
-    "C1"
+    "B2"
    ],
    "category": "nebensaetze",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Modalsätze beschreiben, wie etwas geschieht. Sie werden mit 'indem' (Mittel/Methode) oder 'ohne dass' (fehlende Begleitumstände) eingeleitet.",
+     "headingDE": "indem: das Mittel",
+     "headingFA": "وسیله و روش: indem",
+     "headingEN": "indem: the means",
+     "bodyDE": "Modalsätze beschreiben, wie etwas geschieht. indem nennt das Mittel oder die Methode und antwortet auf Wie? Beide Teile haben meist dasselbe Subjekt.",
      "teile": [
       {
        "fa": "جمله‌ی حالت می‌گوید کاری چطور انجام می‌شود. indem وسیله یا روش را نشان می‌دهد:",
-       "en": "A modal clause says how something is done. indem shows the means or method:"
+       "en": "A modal clause says how something is done. indem gives the means or method:"
       },
       {
        "de": "Man lernt Wörter, **indem** man sie oft **wiederholt**.",
        "fa": "کلمه‌ها را با تکرار زیاد یاد می‌گیریم.",
        "en": "You learn words by repeating them often."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "dadurch, dass",
+     "headingFA": "از این راه که: dadurch, dass",
+     "headingEN": "dadurch, dass",
+     "bodyDE": "dadurch, dass nennt eine Ursache oder ein Mittel. Die Subjekte dürfen verschieden sein. dadurch kann auch am Anfang des Hauptsatzes stehen.",
+     "teile": [
+      {
+       "fa": "ترکیب dadurch, dass هم روش و هم علت را نشان می‌دهد. فاعل‌ها می‌توانند فرق کنند.",
+       "en": "dadurch, dass gives a means or a cause. The subjects can be different."
       },
+      {
+       "de": "**Dadurch, dass** der Zug ausfiel, kam ich zu spät.",
+       "fa": "به این خاطر که قطار لغو شد، دیر رسیدم.",
+       "en": "Because the train was cancelled, I was late."
+      },
+      {
+       "de": "Er übt täglich. **Dadurch** wird er besser.",
+       "fa": "او هر روز تمرین می‌کند. از این راه بهتر می‌شود.",
+       "en": "He practises every day. This makes him better."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "ohne dass",
+     "headingFA": "بدون اینکه: ohne dass",
+     "headingEN": "ohne dass",
+     "bodyDE": "ohne dass zeigt, dass etwas Erwartetes nicht passiert. Bei gleichem Subjekt ist ohne … zu kürzer.",
+     "teile": [
       {
        "fa": "با ohne dass چیزی که انتظارش می‌رود اتفاق نمی‌افتد:",
        "en": "With ohne dass something you would expect does not happen:"
@@ -457,6 +1040,45 @@
        "de": "Er ging, **ohne dass** ich es **merkte**.",
        "fa": "رفت، بدون اینکه من متوجه شوم.",
        "en": "He left without my noticing."
+      },
+      {
+       "fa": "اگر فاعل یکی باشد، ohne … zu کوتاه‌تر است.",
+       "en": "With the same subject ohne … zu is shorter."
+      },
+      {
+       "de": "Er ging, **ohne** sich **zu verabschieden**.",
+       "fa": "رفت بدون اینکه خداحافظی کند.",
+       "en": "He left without saying goodbye."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "als ob: Es sieht nur so aus",
+     "headingFA": "انگار: als ob",
+     "headingEN": "als ob: it only looks that way",
+     "bodyDE": "als ob und als wenn beschreiben einen Eindruck, der nicht stimmt oder nicht sicher ist. Meist steht der Konjunktiv II. Bei als allein folgt das Verb direkt: als wäre er krank.",
+     "teile": [
+      {
+       "fa": "چیزی فقط این‌طور به نظر می‌رسد. معمولاً با Konjunktiv II می‌آید. als wenn همان معنی را دارد.",
+       "en": "Something only seems to be so. It usually takes Konjunktiv II. als wenn means the same."
+      },
+      {
+       "de": "Er tut so, **als ob** er krank **wäre**.",
+       "fa": "طوری رفتار می‌کند که انگار مریض است.",
+       "en": "He acts as if he were ill."
+      },
+      {
+       "de": "Er tut so, **als wäre** er krank.",
+       "fa": "طوری رفتار می‌کند که انگار مریض است.",
+       "en": "He acts as if he were ill.",
+       "analyse": [
+        {
+         "de": "als wäre",
+         "fa": "بدون ob، فعل بلافاصله",
+         "en": "without ob, the verb at once"
+        }
+       ]
       }
      ]
     }
@@ -499,8 +1121,59 @@
      "meaningEN": "They left without saying goodbye."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Wie geschieht etwas?",
+     "titleFA": "چطور؟",
+     "titleEN": "How?",
+     "style": "simple",
+     "columns": [
+      "Bedeutung",
+      "Verb"
+     ],
+     "rows": [
+      {
+       "rowLabel": "indem",
+       "cells": [
+        "با، از راه · by …ing",
+        "am Ende"
+       ]
+      },
+      {
+       "rowLabel": "dadurch, dass",
+       "cells": [
+        "از این راه که · by the fact that",
+        "am Ende"
+       ]
+      },
+      {
+       "rowLabel": "ohne dass",
+       "cells": [
+        "بدون اینکه · without",
+        "am Ende"
+       ]
+      },
+      {
+       "rowLabel": "als ob, als wenn",
+       "cells": [
+        "انگار · as if",
+        "am Ende, meist Konjunktiv II"
+       ]
+      },
+      {
+       "rowLabel": "als",
+       "cells": [
+        "انگار · as if",
+        "direkt nach als"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "ohne-statt-zu",
+    "finalsaetze",
     "kausalsaetze"
    ],
    "exerciseSlugs": [
@@ -517,22 +1190,21 @@
    "titleFA": "جملات شرطی (واقعی)",
    "titleEN": "Real Conditional Clauses",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "nebensaetze",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Reale Konditionalsätze (im Gegensatz zu irrealen, siehe Konjunktiv) beschreiben mögliche, realistische Bedingungen mit 'wenn' im Indikativ.",
+     "headingDE": "wenn: eine mögliche Bedingung",
+     "headingFA": "شرط ممکن با wenn",
+     "headingEN": "wenn: a possible condition",
+     "bodyDE": "Reale Konditionalsätze beschreiben mögliche, realistische Bedingungen mit wenn im Indikativ. Das Verb steht am Ende.",
      "teile": [
       {
        "fa": "شرطی که ممکن و واقعی است. wenn با شکل عادی فعل می‌آید و فعل آخر است:",
-       "en": "A condition that is possible and real. wenn takes the normal verb form, with the verb at the end:"
+       "en": "A condition that is possible and real. wenn takes the normal verb form, and the verb goes to the end:"
       },
       {
        "de": "**Wenn** es morgen **regnet**, bleiben wir zu Hause.",
@@ -543,10 +1215,88 @@
        "de": "Ruf mich an, **wenn** du Hilfe **brauchst**!",
        "fa": "اگر کمک لازم داشتی، به من زنگ بزن!",
        "en": "Call me if you need help!"
-      },
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Steht wenn zuerst, folgt das Verb",
+     "headingFA": "وقتی wenn اول است، فعل بلافاصله می‌آید",
+     "headingEN": "If wenn comes first, the verb follows",
+     "bodyDE": "Beginnt der Satz mit wenn, beginnt der Hauptsatz nach dem Komma mit dem Verb. In der Umgangssprache steht oft dann dazwischen.",
+     "teile": [
       {
        "fa": "اگر wenn اول بیاید، جمله‌ی دوم با فعل شروع می‌شود.",
-       "en": "If wenn comes first, the second part starts with the verb."
+       "en": "If wenn comes first, the second clause starts with the verb."
+      },
+      {
+       "de": "Wenn ich Zeit habe, **komme** ich.",
+       "fa": "اگر وقت داشته باشم، می‌آیم.",
+       "en": "If I have time, I'll come."
+      },
+      {
+       "fa": "گاهی dann هم می‌آید. فعل باز هم درست بعد از آن است.",
+       "en": "Sometimes dann is added. The verb still follows directly."
+      },
+      {
+       "de": "Wenn du willst, **dann komme** ich mit.",
+       "fa": "اگر بخواهی، من هم می‌آیم.",
+       "en": "If you like, I'll come along."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Zukunft: Präsens genügt",
+     "headingFA": "آینده: زمان حال کافی است",
+     "headingEN": "Future: the present tense is enough",
+     "bodyDE": "Auch für die Zukunft steht meist das Präsens: Wenn ich morgen Zeit habe, rufe ich dich an. werden ist nicht nötig.",
+     "teile": [
+      {
+       "fa": "برای آینده هم در هر دو جمله زمان حال می‌آید. werden لازم نیست.",
+       "en": "For the future, too, both clauses take the present tense. You don't need werden."
+      },
+      {
+       "de": "Wenn ich morgen Zeit **habe**, **rufe** ich dich **an**.",
+       "fa": "اگر فردا وقت داشته باشم، به تو زنگ می‌زنم.",
+       "en": "If I have time tomorrow, I'll call you."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "wenn hat zwei Bedeutungen",
+     "headingFA": "دو معنی wenn",
+     "headingEN": "wenn has two meanings",
+     "bodyDE": "wenn heißt „if“ und „when“. Ist etwas sicher, geht es um die Zeit; ist es offen, geht es um eine Bedingung.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی wenn هم «اگر» است و هم «وقتی». اگر چیزی حتمی است، معنی زمان دارد؛ اگر معلوم نیست، شرط است.",
+       "en": "wenn means both \"if\" and \"when\". If something is certain, it is about time; if it is open, it is a condition."
+      },
+      {
+       "de": "**Wenn** ich nach Hause komme, koche ich.",
+       "fa": "وقتی به خانه برسم، آشپزی می‌کنم.",
+       "en": "When I get home, I'll cook.",
+       "analyse": [
+        {
+         "de": "wenn",
+         "fa": "حتمی: زمان",
+         "en": "certain: time"
+        }
+       ]
+      },
+      {
+       "de": "**Wenn** ich im Lotto gewinne, kaufe ich ein Haus.",
+       "fa": "اگر در لاتاری برنده شوم، خانه می‌خرم.",
+       "en": "If I win the lottery, I'll buy a house.",
+       "analyse": [
+        {
+         "de": "wenn",
+         "fa": "نامعلوم: شرط",
+         "en": "open: condition"
+        }
+       ]
       }
      ]
     }
@@ -589,16 +1339,60 @@
      "meaningEN": "If one practices regularly, one learns faster."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Sätze mit wenn",
+     "titleFA": "جمله با wenn",
+     "titleEN": "Sentences with wenn",
+     "style": "simple",
+     "columns": [
+      "Beispiel",
+      "Verb im Hauptsatz"
+     ],
+     "rows": [
+      {
+       "rowLabel": "wenn am Ende",
+       "cells": [
+        "Ich komme, wenn ich Zeit habe.",
+        "komme auf Position 2"
+       ]
+      },
+      {
+       "rowLabel": "wenn am Anfang",
+       "cells": [
+        "Wenn ich Zeit habe, komme ich.",
+        "komme direkt nach dem Komma"
+       ]
+      },
+      {
+       "rowLabel": "mit dann",
+       "cells": [
+        "Wenn ich Zeit habe, dann komme ich.",
+        "komme direkt nach dann"
+       ]
+      },
+      {
+       "rowLabel": "Aufforderung",
+       "cells": [
+        "Wenn du Zeit hast, ruf an!",
+        "ruf direkt nach dem Komma"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "irreale-bedingungssaetze",
-    "temporalsaetze"
+    "wenn-als",
+    "falls-sofern-sonst"
    ],
    "exerciseSlugs": [
     "ex-konditional-1",
     "ex-konditional-2",
     "ex-konditional-3",
-    "ex-konditional-4"
+    "ex-konditional-4",
+    "ex-konditional-5"
    ]
   },
   {
@@ -608,36 +1402,150 @@
    "titleFA": "جملات نتیجه‌ای",
    "titleEN": "Consecutive Clauses",
    "levels": [
-    "B2",
-    "C1"
+    "B2"
    ],
    "category": "nebensaetze",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Konsekutivsätze geben eine Folge/ein Ergebnis an. Eingeleitet mit 'sodass' (zusammen) oder 'so ... dass' (getrennt, mit Adjektiv/Adverb in der Mitte).",
+     "headingDE": "sodass: das Ergebnis",
+     "headingFA": "نتیجه: sodass",
+     "headingEN": "sodass: the result",
+     "bodyDE": "Konsekutivsätze geben eine Folge an. Sie werden mit sodass (auch: so dass) eingeleitet und stehen immer nach dem Hauptsatz.",
      "teile": [
       {
-       "fa": "جمله‌ی نتیجه می‌گوید حاصل کار چه شد. با sodass شروع می‌شود:",
-       "en": "A consecutive clause gives the result. It starts with sodass:"
+       "fa": "جمله‌ی نتیجه می‌گوید حاصل کار چه شد. همیشه بعد از جمله‌ی اصلی می‌آید. so dass با فاصله هم درست است.",
+       "en": "A result clause says what happened as a consequence. It always follows the main clause. so dass, two words, is also correct."
       },
       {
        "de": "Es regnete stark, **sodass** wir nass **wurden**.",
        "fa": "باران شدیدی بارید، طوری که خیس شدیم.",
        "en": "It rained heavily, so we got wet."
-      },
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "so + Adjektiv, dass",
+     "headingFA": "آن‌قدر … که: so … dass",
+     "headingEN": "so + adjective, dass",
+     "bodyDE": "Steht so vor einem Adjektiv oder Adverb, folgt nach dem Komma nur dass. Das betont den Grad.",
+     "teile": [
       {
-       "fa": "یا so قبل از صفت می‌آید و dass بعد از ویرگول:",
-       "en": "Or so comes before an adjective and dass after the comma:"
+       "fa": "کلمه‌ی so قبل از صفت می‌آید و dass بعد از ویرگول. شدت را نشان می‌دهد.",
+       "en": "so comes before the adjective, and dass after the comma. It stresses the degree."
       },
       {
        "de": "Er war **so** müde, **dass** er sofort einschlief.",
        "fa": "آن‌قدر خسته بود که فوراً خوابش برد.",
        "en": "He was so tired that he fell asleep at once."
+      },
+      {
+       "fa": "قبل از اسم solch می‌آید.",
+       "en": "Before a noun use solch-."
+      },
+      {
+       "de": "Ich hatte **solchen** Hunger, **dass** ich alles aß.",
+       "fa": "آن‌قدر گرسنه بودم که همه را خوردم.",
+       "en": "I was so hungry that I ate everything."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "sodass oder damit?",
+     "headingFA": "نتیجه یا هدف؟",
+     "headingEN": "Result or purpose?",
+     "bodyDE": "sodass nennt, was wirklich passiert ist. damit nennt, was man erreichen will.",
+     "teile": [
+      {
+       "fa": "با sodass نتیجه‌ی واقعی را می‌گوییم، با damit هدف را.",
+       "en": "sodass gives the actual result, damit the aim."
+      },
+      {
+       "de": "Er sprach laut, **sodass** alle ihn hörten.",
+       "fa": "بلند حرف زد، طوری که همه صدایش را شنیدند.",
+       "en": "He spoke loudly, so everyone heard him.",
+       "analyse": [
+        {
+         "de": "sodass",
+         "fa": "نتیجه",
+         "en": "result"
+        }
+       ]
+      },
+      {
+       "de": "Er sprach laut, **damit** alle ihn hörten.",
+       "fa": "بلند حرف زد تا همه صدایش را بشنوند.",
+       "en": "He spoke loudly so that everyone could hear him.",
+       "analyse": [
+        {
+         "de": "damit",
+         "fa": "هدف",
+         "en": "purpose"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Folge mit Adverb: folglich, somit",
+     "headingFA": "نتیجه با قید: folglich و somit",
+     "headingEN": "Result with an adverb: folglich, somit",
+     "bodyDE": "also und deshalb sind alltäglich. somit, folglich, infolgedessen, demzufolge und demnach sind formell. Nach allen folgt das Verb.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها نتیجه را در جمله‌ی اصلی می‌گویند. بعد از همه فعل می‌آید:",
+       "en": "These words give the result in a main clause. The verb follows all of them:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "also, deshalb",
+         "fa": "پس، برای همین؛ روزمره",
+         "en": "so, that's why; everyday"
+        },
+        {
+         "de": "somit, folglich",
+         "fa": "در نتیجه؛ رسمی",
+         "en": "thus, consequently; formal"
+        },
+        {
+         "de": "infolgedessen, demzufolge",
+         "fa": "در پی آن؛ رسمی",
+         "en": "as a result; formal"
+        },
+        {
+         "de": "demnach",
+         "fa": "بنابراین؛ رسمی",
+         "en": "accordingly; formal"
+        }
+       ]
+      },
+      {
+       "de": "Die Kosten steigen. **Folglich** müssen wir sparen.",
+       "fa": "هزینه‌ها بالا می‌روند. در نتیجه باید صرفه‌جویی کنیم.",
+       "en": "Costs are rising. Consequently we have to save."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "zu … als dass",
+     "headingFA": "بیش از حد: zu … als dass",
+     "headingEN": "Too much: the pattern with zu … als dass",
+     "bodyDE": "zu + Adjektiv, als dass bedeutet: Es ist nicht möglich. Meist steht der Konjunktiv II. Der Satz mit um … zu ist einfacher.",
+     "teile": [
+      {
+       "fa": "یعنی «آن‌قدر … است که نمی‌شود». معمولاً با Konjunktiv II می‌آید.",
+       "en": "It means that something is too much for the rest to be possible. It usually takes Konjunktiv II."
+      },
+      {
+       "de": "Das ist **zu** schön, **als dass** es wahr sein könnte.",
+       "fa": "این قشنگ‌تر از آن است که حقیقت داشته باشد.",
+       "en": "That's too good to be true."
       }
      ]
     }
@@ -680,15 +1588,1146 @@
      "meaningEN": "We had little time, so we shortened the meeting."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Folge ausdrücken",
+     "titleFA": "بیان نتیجه",
+     "titleEN": "Expressing a result",
+     "style": "simple",
+     "columns": [
+      "Form",
+      "Stil"
+     ],
+     "rows": [
+      {
+       "rowLabel": "sodass",
+       "cells": [
+        "Nebensatz, Verb am Ende",
+        "neutral"
+       ]
+      },
+      {
+       "rowLabel": "so … dass",
+       "cells": [
+        "Adjektiv nach so, Verb am Ende",
+        "neutral"
+       ]
+      },
+      {
+       "rowLabel": "deshalb, also",
+       "cells": [
+        "Hauptsatz, Verb folgt",
+        "Alltag"
+       ]
+      },
+      {
+       "rowLabel": "folglich, somit",
+       "cells": [
+        "Hauptsatz, Verb folgt",
+        "formell"
+       ]
+      },
+      {
+       "rowLabel": "zu … als dass",
+       "cells": [
+        "Nebensatz, meist Konjunktiv II",
+        "gehoben"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
-    "kausalsaetze"
+    "kausalsaetze",
+    "finalsaetze",
+    "konnektoren-schriftsprache"
    ],
    "exerciseSlugs": [
     "ex-konsekut-1",
     "ex-konsekut-2",
     "ex-konsekut-3",
     "ex-konsekut-4"
+   ]
+  },
+  {
+   "id": "ohne-statt-zu",
+   "slug": "ohne-statt-zu",
+   "titleDE": "ohne … zu und statt … zu",
+   "titleFA": "بدون اینکه و به‌جای اینکه: ohne … zu و statt … zu",
+   "titleEN": "ohne … zu and statt … zu",
+   "levels": [
+    "B1"
+   ],
+   "category": "nebensaetze",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "ohne … zu: Etwas passiert nicht",
+     "headingFA": "بدون اینکه: ohne … zu",
+     "headingEN": "ohne … zu: something does not happen",
+     "bodyDE": "ohne … zu + Infinitiv heißt: Man macht das eine und das andere nicht. Beide Teile haben dasselbe Subjekt, deshalb wird es nicht wiederholt.",
+     "teile": [
+      {
+       "fa": "یک کار انجام می‌شود، کار دیگر نه. فاعل هر دو یکی است و دوباره گفته نمی‌شود.",
+       "en": "One thing happens, the other doesn't. Both have the same subject, and it is not repeated."
+      },
+      {
+       "de": "Er ging weg, **ohne** etwas **zu sagen**.",
+       "fa": "او رفت بدون اینکه چیزی بگوید.",
+       "en": "He left without saying anything."
+      },
+      {
+       "fa": "خود ohne منفی است؛ nicht اضافه نکن.",
+       "en": "ohne is already negative; don't add nicht."
+      },
+      {
+       "de": "Er ging weg, ohne **nicht** etwas zu sagen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "statt … zu: das eine, nicht das andere",
+     "headingFA": "به‌جای اینکه: statt … zu",
+     "headingEN": "statt … zu: one thing, not the other",
+     "bodyDE": "statt … zu (auch anstatt … zu) heißt: Man macht nicht das Erwartete, sondern etwas anderes.",
+     "teile": [
+      {
+       "fa": "به‌جای کاری که انتظارش می‌رود، کار دیگری انجام می‌شود. anstatt همان معنی را دارد.",
+       "en": "Something else is done instead of what was expected. anstatt means the same."
+      },
+      {
+       "de": "**Statt zu kochen**, bestellen wir Pizza.",
+       "fa": "به‌جای آشپزی، پیتزا سفارش می‌دهیم.",
+       "en": "Instead of cooking, we order pizza."
+      },
+      {
+       "de": "Er spielt am Handy, **anstatt zu lernen**.",
+       "fa": "به‌جای درس خواندن، با موبایل بازی می‌کند.",
+       "en": "He's playing on his phone instead of studying."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Drei Paare mit zu",
+     "headingFA": "سه جفت با zu",
+     "headingEN": "Three pairs with zu",
+     "bodyDE": "um, ohne und statt funktionieren gleich: Komma, dann das Wort, am Ende zu + Infinitiv. Im Nebensatz steht kein Subjekt.",
+     "teile": [
+      {
+       "fa": "این سه مثل هم ساخته می‌شوند: ویرگول، کلمه، و آخر جمله zu با مصدر.",
+       "en": "These three work the same way: comma, the word, and zu + infinitive at the end."
+      },
+      {
+       "analyse": [
+        {
+         "de": "um … zu",
+         "fa": "تا، برای اینکه",
+         "en": "in order to"
+        },
+        {
+         "de": "ohne … zu",
+         "fa": "بدون اینکه",
+         "en": "without …ing"
+        },
+        {
+         "de": "statt … zu, anstatt … zu",
+         "fa": "به‌جای اینکه",
+         "en": "instead of …ing"
+        }
+       ]
+      },
+      {
+       "de": "Sie ging schlafen, **ohne** das Licht **auszumachen**.",
+       "fa": "او رفت بخوابد بدون اینکه چراغ را خاموش کند.",
+       "en": "She went to bed without turning off the light.",
+       "analyse": [
+        {
+         "de": "auszumachen",
+         "fa": "aus + zu + machen",
+         "en": "aus + zu + machen"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Zwei Subjekte: dass",
+     "headingFA": "دو فاعل: dass",
+     "headingEN": "Two subjects: dass",
+     "bodyDE": "Sind die Subjekte verschieden, steht statt zu ein dass-Satz: ohne dass, statt dass. Das Verb steht am Ende.",
+     "teile": [
+      {
+       "fa": "اگر فاعل‌ها فرق دارند، dass می‌آید و فعل آخر جمله است.",
+       "en": "If the subjects are different, use dass; the verb goes to the end."
+      },
+      {
+       "de": "Er ging, **ohne dass** ich es **merkte**.",
+       "fa": "رفت، بدون اینکه من متوجه شوم.",
+       "en": "He left without my noticing.",
+       "analyse": [
+        {
+         "de": "ohne dass",
+         "fa": "دو فاعل: er و ich",
+         "en": "two subjects: er and ich"
+        }
+       ]
+      },
+      {
+       "de": "Ich mache alles allein, **statt dass** du mir **hilfst**.",
+       "fa": "همه‌ی کارها را تنها می‌کنم، به‌جای اینکه تو کمکم کنی.",
+       "en": "I do everything on my own instead of you helping me."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Sie hat bezahlt, ohne nach dem Preis zu fragen.",
+     "meaningFA": "او پول داد بدون اینکه قیمت را بپرسد.",
+     "meaningEN": "She paid without asking the price."
+    },
+    {
+     "id": "ex-2",
+     "german": "Statt den Bus zu nehmen, gehen wir zu Fuß.",
+     "meaningFA": "به‌جای اینکه سوار اتوبوس شویم، پیاده می‌رویم.",
+     "meaningEN": "Instead of taking the bus, we're walking."
+    },
+    {
+     "id": "ex-3",
+     "german": "Man kann nicht reich werden, ohne zu arbeiten.",
+     "meaningFA": "بدون کار کردن نمی‌شود پولدار شد.",
+     "meaningEN": "You can't get rich without working."
+    },
+    {
+     "id": "ex-4",
+     "german": "Anstatt anzurufen, hat er eine Nachricht geschrieben.",
+     "meaningFA": "به‌جای زنگ زدن، پیام نوشت.",
+     "meaningEN": "Instead of calling, he wrote a message."
+    },
+    {
+     "id": "ex-5",
+     "german": "Das Kind lief über die Straße, ohne zu schauen.",
+     "meaningFA": "بچه بدون اینکه نگاه کند از خیابان رد شد.",
+     "meaningEN": "The child ran across the road without looking."
+    },
+    {
+     "id": "ex-6",
+     "german": "Sie half mir, ohne dass ich sie fragte.",
+     "meaningFA": "او به من کمک کرد بدون اینکه از او بخواهم.",
+     "meaningEN": "She helped me without my asking her."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "zu oder dass?",
+     "titleFA": "zu یا dass؟",
+     "titleEN": "zu or dass?",
+     "style": "simple",
+     "columns": [
+      "gleiches Subjekt",
+      "verschiedene Subjekte"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Ziel",
+       "cells": [
+        "um … zu",
+        "damit"
+       ]
+      },
+      {
+       "rowLabel": "fehlt",
+       "cells": [
+        "ohne … zu",
+        "ohne dass"
+       ]
+      },
+      {
+       "rowLabel": "Ersatz",
+       "cells": [
+        "statt … zu",
+        "statt dass"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "finalsaetze",
+    "infinitivsaetze",
+    "modalsaetze"
+   ],
+   "exerciseSlugs": [
+    "ex-ohnestatt-1",
+    "ex-ohnestatt-2",
+    "ex-ohnestatt-3",
+    "ex-ohnestatt-4"
+   ]
+  },
+  {
+   "id": "grund-vier-wege",
+   "slug": "grund-vier-wege",
+   "titleDE": "weil, denn, deshalb, wegen: ein Grund, vier Wege",
+   "titleFA": "یک دلیل، چهار ساختار: weil، denn، deshalb، wegen",
+   "titleEN": "weil, denn, deshalb, wegen: One Reason, Four Ways",
+   "levels": [
+    "B1"
+   ],
+   "category": "nebensaetze",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Eine Bedeutung, vier Strukturen",
+     "headingFA": "یک معنی، چهار ساختار",
+     "headingEN": "One meaning, four structures",
+     "bodyDE": "weil + Verb am Ende, denn + normaler Hauptsatz, deshalb + Verb + Subjekt, wegen + Nomen im Genitiv. Die ersten zwei und wegen stehen beim Grund, deshalb steht bei der Folge.",
+     "teile": [
+      {
+       "fa": "این چهار جمله یک چیز می‌گویند. ساختارشان فرق دارد.",
+       "en": "These four sentences say the same thing. Their structure is different."
+      },
+      {
+       "de": "Ich bleibe hier, **weil** es **regnet**.",
+       "fa": "اینجا می‌مانم، چون باران می‌بارد.",
+       "en": "I'm staying here because it is raining.",
+       "analyse": [
+        {
+         "de": "weil",
+         "fa": "دلیل، فعل آخر",
+         "en": "reason, verb at the end"
+        }
+       ]
+      },
+      {
+       "de": "Ich bleibe hier, **denn** es **regnet**.",
+       "fa": "اینجا می‌مانم، چون باران می‌بارد.",
+       "en": "I'm staying here because it is raining.",
+       "analyse": [
+        {
+         "de": "denn",
+         "fa": "دلیل، جمله‌ی عادی",
+         "en": "reason, normal clause"
+        }
+       ]
+      },
+      {
+       "de": "Es regnet, **deshalb bleibe** ich hier.",
+       "fa": "باران می‌بارد، برای همین اینجا می‌مانم.",
+       "en": "It is raining, so I'm staying here.",
+       "analyse": [
+        {
+         "de": "deshalb",
+         "fa": "نتیجه، بعدش فعل",
+         "en": "result, then the verb"
+        }
+       ]
+      },
+      {
+       "de": "**Wegen des Regens** bleibe ich hier.",
+       "fa": "به خاطر باران اینجا می‌مانم.",
+       "en": "Because of the rain I'm staying here.",
+       "analyse": [
+        {
+         "de": "wegen",
+         "fa": "دلیل، اسم در Genitiv",
+         "en": "reason, noun in the genitive"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "deshalb steht bei der Folge",
+     "headingFA": "deshalb کنار نتیجه است",
+     "headingEN": "deshalb goes with the result",
+     "bodyDE": "weil nennt den Grund, deshalb die Folge. Vertauscht man die beiden, stimmt der Sinn nicht mehr.",
+     "teile": [
+      {
+       "fa": "بعد از weil دلیل می‌آید، بعد از deshalb نتیجه. اگر جایشان را عوض کنی، معنی غلط می‌شود.",
+       "en": "After weil comes the reason, after deshalb the result. If you swap them, the meaning is wrong."
+      },
+      {
+       "de": "Ich bin müde, **deshalb** gehe ich schlafen.",
+       "fa": "خسته‌ام، برای همین می‌روم بخوابم.",
+       "en": "I'm tired, so I'm going to bed.",
+       "richtig": true
+      },
+      {
+       "de": "Ich gehe schlafen, **deshalb** bin ich müde.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "wegen: kein Satz, nur ein Nomen",
+     "headingFA": "بعد از wegen جمله نمی‌آید",
+     "headingEN": "wegen: a noun, not a clause",
+     "bodyDE": "Nach wegen steht nie ein Satz, nur ein Nomen mit Artikel im Genitiv: wegen des Wetters, wegen der Kälte. In der Umgangssprache hört man auch den Dativ.",
+     "teile": [
+      {
+       "fa": "بعد از wegen فقط اسم می‌آید.",
+       "en": "Only a noun comes after wegen."
+      },
+      {
+       "de": "**Wegen des Wetters** fahren wir nicht.",
+       "fa": "به خاطر هوا نمی‌رویم.",
+       "en": "We're not going because of the weather.",
+       "richtig": true
+      },
+      {
+       "de": "**Wegen** das Wetter ist schlecht, fahren wir nicht.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "در گفتار wegen با Dativ هم شنیده می‌شود. در آزمون و نوشتار Genitiv بنویس.",
+       "en": "In speech you will also hear wegen with the dative. Use the genitive in exams and in writing."
+      },
+      {
+       "fa": "با ضمیر:",
+       "en": "With pronouns:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "meinetwegen",
+         "fa": "به خاطر من",
+         "en": "because of me"
+        },
+        {
+         "de": "deinetwegen",
+         "fa": "به خاطر تو",
+         "en": "because of you"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "dank: ein guter Grund",
+     "headingFA": "دلیل خوب: dank",
+     "headingEN": "dank: a good reason",
+     "bodyDE": "wegen ist neutral oder negativ. dank nennt eine gute Ursache. aufgrund ist formell und steht oft in Texten.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی wegen خنثی یا منفی است. dank برای دلیل خوب می‌آید. aufgrund رسمی است.",
+       "en": "wegen is neutral or negative. dank is for a good reason. aufgrund is formal."
+      },
+      {
+       "de": "**Dank** deiner Hilfe habe ich die Prüfung bestanden.",
+       "fa": "به لطف کمک تو در امتحان قبول شدم.",
+       "en": "Thanks to your help I passed the exam."
+      },
+      {
+       "de": "**Aufgrund** der Kälte bleibt die Schule zu.",
+       "fa": "به دلیل سرما مدرسه بسته می‌ماند.",
+       "en": "Due to the cold the school remains closed."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Weil der Kurs voll ist, muss ich warten.",
+     "meaningFA": "چون دوره پر است، باید منتظر بمانم.",
+     "meaningEN": "Because the course is full, I have to wait."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Kurs ist voll, deshalb muss ich warten.",
+     "meaningFA": "دوره پر است، برای همین باید منتظر بمانم.",
+     "meaningEN": "The course is full, so I have to wait."
+    },
+    {
+     "id": "ex-3",
+     "german": "Wegen einer Baustelle kommt der Bus später.",
+     "meaningFA": "به خاطر کارگاه ساختمانی، اتوبوس دیرتر می‌آید.",
+     "meaningEN": "Because of roadworks the bus is coming later."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich rufe an, denn ich habe eine Frage.",
+     "meaningFA": "زنگ می‌زنم، چون یک سؤال دارم.",
+     "meaningEN": "I'm calling because I have a question."
+    },
+    {
+     "id": "ex-5",
+     "german": "Dank der neuen Straße sind wir schneller da.",
+     "meaningFA": "به لطف جاده‌ی جدید زودتر می‌رسیم.",
+     "meaningEN": "Thanks to the new road we get there faster."
+    },
+    {
+     "id": "ex-6",
+     "german": "Sie hat Zahnschmerzen, darum geht sie zum Arzt.",
+     "meaningFA": "دندان‌درد دارد، به این دلیل پیش دکتر می‌رود.",
+     "meaningEN": "She has toothache, so she's going to the doctor."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vier Wege",
+     "titleFA": "چهار راه",
+     "titleEN": "Four ways",
+     "style": "simple",
+     "columns": [
+      "steht bei …",
+      "Danach",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "weil, da",
+       "cells": [
+        "Grund",
+        "Verb am Ende",
+        "…, weil es regnet."
+       ]
+      },
+      {
+       "rowLabel": "denn",
+       "cells": [
+        "Grund",
+        "Subjekt + Verb",
+        "…, denn es regnet."
+       ]
+      },
+      {
+       "rowLabel": "deshalb, daher",
+       "cells": [
+        "Folge",
+        "Verb + Subjekt",
+        "…, deshalb bleibe ich hier."
+       ]
+      },
+      {
+       "rowLabel": "wegen, aufgrund",
+       "cells": [
+        "Grund",
+        "Nomen im Genitiv",
+        "wegen des Regens"
+       ]
+      },
+      {
+       "rowLabel": "dank",
+       "cells": [
+        "guter Grund",
+        "Nomen",
+        "dank deiner Hilfe"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "kausalsaetze",
+    "deshalb-trotzdem-dann",
+    "praepositionen-statt-nebensatz"
+   ],
+   "exerciseSlugs": [
+    "ex-grundv-1",
+    "ex-grundv-2",
+    "ex-grundv-3",
+    "ex-grundv-4"
+   ]
+  },
+  {
+   "id": "praepositionen-statt-nebensatz",
+   "slug": "praepositionen-statt-nebensatz",
+   "titleDE": "wegen, trotz, während: Präposition statt Nebensatz",
+   "titleFA": "حرف اضافه به‌جای جمله‌ی وابسته: wegen، trotz، während",
+   "titleEN": "wegen, trotz, während: Preposition instead of a Clause",
+   "levels": [
+    "B2"
+   ],
+   "category": "nebensaetze",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Nomen statt Satz",
+     "headingFA": "اسم به‌جای جمله",
+     "headingEN": "A noun instead of a clause",
+     "bodyDE": "Eine Präposition mit Nomen kann einen ganzen Nebensatz ersetzen. Das ist kürzer und typisch für Texte. Danach steht nie ein Verb mit Subjekt.",
+     "teile": [
+      {
+       "fa": "حرف اضافه با اسم می‌تواند جای یک جمله‌ی کامل را بگیرد. کوتاه‌تر است و در متن‌ها زیاد می‌آید.",
+       "en": "A preposition with a noun can replace a whole clause. It is shorter and common in texts."
+      },
+      {
+       "de": "**Weil** es stürmt, fahren keine Züge.",
+       "fa": "چون طوفان است، قطاری حرکت نمی‌کند.",
+       "en": "Because it is stormy, no trains are running."
+      },
+      {
+       "de": "**Wegen des Sturms** fahren keine Züge.",
+       "fa": "به خاطر طوفان قطاری حرکت نمی‌کند.",
+       "en": "Because of the storm no trains are running."
+      },
+      {
+       "de": "**Trotz des Regens** spielen die Kinder draußen.",
+       "fa": "با وجود باران، بچه‌ها بیرون بازی می‌کنند.",
+       "en": "Despite the rain the children are playing outside."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Mit Genitiv",
+     "headingFA": "با Genitiv",
+     "headingEN": "With the genitive",
+     "bodyDE": "Die meisten dieser Präpositionen brauchen den Genitiv. Sie nennen Grund, Gegengrund, Ersatz, Zeit oder Mittel.",
+     "teile": [
+      {
+       "fa": "بیشتر این حرف‌های اضافه Genitiv می‌گیرند:",
+       "en": "Most of these prepositions take the genitive:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "wegen, aufgrund, infolge",
+         "fa": "به خاطر، به دلیل، در پی",
+         "en": "because of, due to, as a result of"
+        },
+        {
+         "de": "angesichts, mangels",
+         "fa": "با توجه به، به علت نبودن",
+         "en": "in view of, for lack of"
+        },
+        {
+         "de": "trotz, ungeachtet",
+         "fa": "با وجود",
+         "en": "despite"
+        },
+        {
+         "de": "statt, anstatt, anstelle",
+         "fa": "به‌جای",
+         "en": "instead of"
+        },
+        {
+         "de": "während, innerhalb, außerhalb",
+         "fa": "در طول، در عرض، خارج از",
+         "en": "during, within, outside"
+        },
+        {
+         "de": "anlässlich",
+         "fa": "به مناسبت",
+         "en": "on the occasion of"
+        },
+        {
+         "de": "mithilfe, anhand, mittels",
+         "fa": "به کمک، بر اساس، به وسیله‌ی",
+         "en": "with the help of, on the basis of, by means of"
+        },
+        {
+         "de": "bezüglich, hinsichtlich",
+         "fa": "درباره‌ی، از نظر",
+         "en": "regarding, with regard to"
+        }
+       ]
+      },
+      {
+       "de": "**Innerhalb einer Woche** war alles fertig.",
+       "fa": "در عرض یک هفته همه چیز آماده بود.",
+       "en": "Everything was ready within a week."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Mit Dativ",
+     "headingFA": "با Dativ",
+     "headingEN": "With the dative",
+     "bodyDE": "gemäß, nach, zufolge, außer und binnen stehen mit Dativ. zufolge steht nach dem Nomen, gemäß oft auch.",
+     "teile": [
+      {
+       "fa": "این‌ها Dativ می‌گیرند:",
+       "en": "These take the dative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "gemäß, nach, zufolge",
+         "fa": "طبقِ",
+         "en": "according to"
+        },
+        {
+         "de": "außer",
+         "fa": "به‌جز",
+         "en": "except"
+        },
+        {
+         "de": "binnen",
+         "fa": "در عرضِ",
+         "en": "within"
+        }
+       ]
+      },
+      {
+       "fa": "کلمه‌ی zufolge بعد از اسم می‌آید.",
+       "en": "zufolge comes after the noun."
+      },
+      {
+       "de": "**Dem Bericht zufolge** steigen die Preise.",
+       "fa": "طبق گزارش، قیمت‌ها بالا می‌روند.",
+       "en": "According to the report, prices are rising."
+      },
+      {
+       "de": "**Außer meinem Bruder** waren alle da.",
+       "fa": "به‌جز برادرم همه بودند.",
+       "en": "Everyone was there except my brother."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Zwei Formen möglich: laut, dank, entlang",
+     "headingFA": "دو شکل ممکن: laut، dank، entlang",
+     "headingEN": "Two forms possible: laut, dank, entlang",
+     "bodyDE": "Nach laut und dank sind Dativ und Genitiv möglich. entlang steht meist nach dem Nomen und dann mit Akkusativ: den Fluss entlang.",
+     "teile": [
+      {
+       "fa": "بعد از laut و dank هر دو حالت Dativ و Genitiv درست است.",
+       "en": "After laut and dank both the dative and the genitive are correct."
+      },
+      {
+       "de": "**Laut dem Bericht** gibt es weniger Unfälle.",
+       "fa": "طبق گزارش تصادف کمتر شده است.",
+       "en": "According to the report there are fewer accidents.",
+       "analyse": [
+        {
+         "de": "laut dem Bericht · laut des Berichts",
+         "fa": "هر دو درست",
+         "en": "both correct"
+        }
+       ]
+      },
+      {
+       "fa": "کلمه‌ی entlang معمولاً بعد از اسم می‌آید و Akkusativ می‌گیرد.",
+       "en": "entlang usually comes after the noun and takes the accusative."
+      },
+      {
+       "de": "Wir gehen **den Fluss entlang**.",
+       "fa": "کنار رودخانه راه می‌رویم.",
+       "en": "We're walking along the river."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Genitiv oder Dativ nach wegen und trotz?",
+     "headingFA": "کدام حالت بعد از wegen و trotz؟",
+     "headingEN": "Which case after wegen and trotz?",
+     "bodyDE": "In der Umgangssprache hört man wegen dem Wetter. In Prüfungen und Texten schreibt man den Genitiv: wegen des Wetters.",
+     "teile": [
+      {
+       "fa": "در گفتار wegen و trotz با Dativ هم شنیده می‌شوند. در آزمون و نوشتار Genitiv بنویس.",
+       "en": "In speech you will also hear wegen and trotz with the dative. Use the genitive in exams and in writing."
+      },
+      {
+       "de": "**Wegen des schlechten Wetters** bleiben wir hier.",
+       "fa": "به خاطر هوای بد اینجا می‌مانیم.",
+       "en": "Because of the bad weather we're staying here."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Trotz der hohen Preise war das Restaurant voll.",
+     "meaningFA": "با وجود قیمت‌های بالا، رستوران پر بود.",
+     "meaningEN": "Despite the high prices the restaurant was full."
+    },
+    {
+     "id": "ex-2",
+     "german": "Während des Unterrichts sind die Handys aus.",
+     "meaningFA": "در طول کلاس موبایل‌ها خاموش‌اند.",
+     "meaningEN": "During the lesson phones are switched off."
+    },
+    {
+     "id": "ex-3",
+     "german": "Statt eines Briefes schickte er eine E-Mail.",
+     "meaningFA": "به‌جای نامه یک ایمیل فرستاد.",
+     "meaningEN": "Instead of a letter he sent an e-mail."
+    },
+    {
+     "id": "ex-4",
+     "german": "Aufgrund eines Fehlers wurde die Rechnung geändert.",
+     "meaningFA": "به دلیل یک اشتباه، صورت‌حساب تغییر کرد.",
+     "meaningEN": "Due to a mistake the bill was changed."
+    },
+    {
+     "id": "ex-5",
+     "german": "Mithilfe einer App lernt sie neue Wörter.",
+     "meaningFA": "به کمک یک اپ کلمه‌های تازه یاد می‌گیرد.",
+     "meaningEN": "She learns new words with the help of an app."
+    },
+    {
+     "id": "ex-6",
+     "german": "Meiner Meinung nach ist das falsch.",
+     "meaningFA": "به نظر من این غلط است.",
+     "meaningEN": "In my opinion this is wrong."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vom Nebensatz zur Präposition",
+     "titleFA": "از جمله به حرف اضافه",
+     "titleEN": "From clause to preposition",
+     "style": "simple",
+     "columns": [
+      "Nebensatz",
+      "Präposition + Nomen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Grund",
+       "cells": [
+        "weil es regnet",
+        "wegen des Regens"
+       ]
+      },
+      {
+       "rowLabel": "Gegengrund",
+       "cells": [
+        "obwohl es regnet",
+        "trotz des Regens"
+       ]
+      },
+      {
+       "rowLabel": "Zeit",
+       "cells": [
+        "während er arbeitet",
+        "während der Arbeit"
+       ]
+      },
+      {
+       "rowLabel": "Zeit",
+       "cells": [
+        "bevor wir essen",
+        "vor dem Essen"
+       ]
+      },
+      {
+       "rowLabel": "Zeit",
+       "cells": [
+        "nachdem er angekommen ist",
+        "nach seiner Ankunft"
+       ]
+      },
+      {
+       "rowLabel": "Ersatz",
+       "cells": [
+        "statt dass er schreibt",
+        "statt eines Briefes"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "grund-vier-wege",
+    "konzessivsaetze",
+    "praepositionen-genitiv"
+   ],
+   "exerciseSlugs": [
+    "ex-praepst-1",
+    "ex-praepst-2",
+    "ex-praepst-3",
+    "ex-praepst-4"
+   ]
+  },
+  {
+   "id": "falls-sofern-sonst",
+   "slug": "falls-sofern-sonst",
+   "titleDE": "falls, sofern, sonst, es sei denn",
+   "titleFA": "شرط و وگرنه: falls، sofern، sonst، es sei denn",
+   "titleEN": "falls, sofern, sonst, es sei denn",
+   "levels": [
+    "B2"
+   ],
+   "category": "nebensaetze",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "falls und sofern",
+     "headingFA": "در صورتی که: falls و sofern",
+     "headingEN": "falls and sofern",
+     "bodyDE": "wenn ist die häufigste Konjunktion. falls bedeutet, dass wir nicht wissen, ob es passiert. sofern ist formell und heißt „unter der Voraussetzung, dass“.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی falls یعنی «در صورتی که»؛ معلوم نیست پیش می‌آید یا نه.",
+       "en": "falls means \"in case\"; we are not sure it will happen."
+      },
+      {
+       "de": "**Falls** du Zeit **hast**, hilf mir bitte.",
+       "fa": "اگر احیاناً وقت داری، لطفاً به من کمک کن.",
+       "en": "If you happen to have time, please help me."
+      },
+      {
+       "fa": "کلمه‌ی sofern رسمی است و یعنی «به شرطی که».",
+       "en": "sofern is formal and means \"provided that\"."
+      },
+      {
+       "de": "Wir beginnen um neun, **sofern** alle da **sind**.",
+       "fa": "ساعت نه شروع می‌کنیم، به شرطی که همه باشند.",
+       "en": "We'll start at nine provided that everyone is here."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Bedingung ohne wenn",
+     "headingFA": "شرط بدون wenn",
+     "headingEN": "A condition without wenn",
+     "bodyDE": "In Texten fehlt wenn oft. Dann beginnt der Satz mit dem Verb: Hast du Fragen, ruf an.",
+     "teile": [
+      {
+       "fa": "در نوشته گاهی wenn حذف می‌شود و جمله با فعل شروع می‌شود.",
+       "en": "In writing wenn is sometimes left out, and the sentence starts with the verb."
+      },
+      {
+       "de": "**Haben** Sie Fragen, rufen Sie uns an.",
+       "fa": "اگر سؤالی دارید، به ما زنگ بزنید.",
+       "en": "If you have any questions, call us."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "vorausgesetzt und angenommen",
+     "headingFA": "به شرط اینکه و فرض کنیم: vorausgesetzt و angenommen",
+     "headingEN": "vorausgesetzt and angenommen",
+     "bodyDE": "Nach vorausgesetzt und angenommen folgt ein dass-Satz oder ein normaler Hauptsatz. je nachdem steht mit ob oder einem Fragewort.",
+     "teile": [
+      {
+       "fa": "بعد از این دو هم dass می‌آید و هم جمله‌ی عادی.",
+       "en": "After these two you can use dass or a normal clause."
+      },
+      {
+       "de": "Ich komme, **vorausgesetzt, dass** ich frei **habe**.",
+       "fa": "می‌آیم، به شرط اینکه تعطیل باشم.",
+       "en": "I'll come, provided I have the day off."
+      },
+      {
+       "de": "**Angenommen**, du **gewinnst**: Was machst du?",
+       "fa": "فرض کن برنده شوی: چه کار می‌کنی؟",
+       "en": "Suppose you win: what will you do?"
+      },
+      {
+       "fa": "ترکیب je nachdem یعنی «بسته به اینکه» و با ob یا wie می‌آید.",
+       "en": "je nachdem means \"depending on\" and is used with ob or wie."
+      },
+      {
+       "de": "Wir fahren oder bleiben, **je nachdem, wie** das Wetter **ist**.",
+       "fa": "می‌رویم یا می‌مانیم، بسته به اینکه هوا چطور باشد.",
+       "en": "We'll go or stay, depending on what the weather is like."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "sonst und andernfalls",
+     "headingFA": "وگرنه: sonst و andernfalls",
+     "headingEN": "sonst and andernfalls",
+     "bodyDE": "sonst nennt die Folge, wenn etwas nicht passiert. Das Verb folgt direkt. andernfalls ist formeller. ansonsten heißt auch „abgesehen davon“.",
+     "teile": [
+      {
+       "fa": "این قیدها می‌گویند اگر کاری نشود چه می‌شود. بعدشان فعل می‌آید.",
+       "en": "These adverbs say what happens otherwise. The verb follows them."
+      },
+      {
+       "de": "Beeil dich, **sonst verpassen** wir den Zug.",
+       "fa": "عجله کن، وگرنه قطار را از دست می‌دهیم.",
+       "en": "Hurry up, otherwise we will miss the train.",
+       "analyse": [
+        {
+         "de": "sonst",
+         "fa": "خنثی و رایج",
+         "en": "neutral and common"
+        },
+        {
+         "de": "andernfalls",
+         "fa": "رسمی‌تر",
+         "en": "more formal"
+        },
+        {
+         "de": "ansonsten",
+         "fa": "وگرنه، و هم «غیر از این»",
+         "en": "otherwise, and also \"apart from that\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "es sei denn und außer wenn",
+     "headingFA": "مگر اینکه: es sei denn و außer wenn",
+     "headingEN": "es sei denn and außer wenn",
+     "bodyDE": "es sei denn hat zwei Strukturen: mit normalem Hauptsatz oder mit dass und Verb am Ende. außer wenn ist einfacher und alltäglich.",
+     "teile": [
+      {
+       "fa": "ترکیب es sei denn یعنی «مگر اینکه» و دو ساختار دارد.",
+       "en": "es sei denn means \"unless\" and has two structures."
+      },
+      {
+       "de": "Wir gehen wandern, **es sei denn**, es regnet.",
+       "fa": "می‌رویم کوه‌پیمایی، مگر اینکه باران ببارد.",
+       "en": "We are going hiking unless it rains.",
+       "analyse": [
+        {
+         "de": "es regnet",
+         "fa": "جمله‌ی عادی",
+         "en": "normal clause"
+        }
+       ]
+      },
+      {
+       "de": "Wir gehen wandern, **es sei denn, dass** es **regnet**.",
+       "fa": "می‌رویم کوه‌پیمایی، مگر اینکه باران ببارد.",
+       "en": "We are going hiking unless it rains.",
+       "analyse": [
+        {
+         "de": "dass",
+         "fa": "فعل آخر",
+         "en": "verb at the end"
+        }
+       ]
+      },
+      {
+       "de": "Ich fahre Rad, **außer wenn** es **schneit**.",
+       "fa": "دوچرخه‌سواری می‌کنم، مگر وقتی که برف ببارد.",
+       "en": "I cycle except when it snows."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Falls er anruft, sag ihm bitte Bescheid.",
+     "meaningFA": "اگر احیاناً زنگ زد، لطفاً به او خبر بده.",
+     "meaningEN": "If he happens to call, please let him know."
+    },
+    {
+     "id": "ex-2",
+     "german": "Sofern nichts dazwischenkommt, sehen wir uns am Montag.",
+     "meaningFA": "اگر چیزی پیش نیاید، دوشنبه همدیگر را می‌بینیم.",
+     "meaningEN": "Provided nothing comes up, we'll see each other on Monday."
+    },
+    {
+     "id": "ex-3",
+     "german": "Zieh dich warm an, sonst wirst du krank.",
+     "meaningFA": "لباس گرم بپوش، وگرنه مریض می‌شوی.",
+     "meaningEN": "Dress warmly, otherwise you'll get ill."
+    },
+    {
+     "id": "ex-4",
+     "german": "Bitte zahlen Sie bis Freitag, andernfalls verlieren Sie den Platz.",
+     "meaningFA": "لطفاً تا جمعه پرداخت کنید، وگرنه جایتان را از دست می‌دهید.",
+     "meaningEN": "Please pay by Friday, otherwise you will lose your place."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich helfe dir gern, vorausgesetzt, dass du mich rechtzeitig fragst.",
+     "meaningFA": "با کمال میل کمکت می‌کنم، به شرط اینکه به‌موقع بگویی.",
+     "meaningEN": "I'm happy to help you, provided you ask me in time."
+    },
+    {
+     "id": "ex-6",
+     "german": "Er kommt immer zu Fuß, es sei denn, er ist spät dran.",
+     "meaningFA": "او همیشه پیاده می‌آید، مگر اینکه دیرش شده باشد.",
+     "meaningEN": "He always comes on foot unless he's running late."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Bedingung und Ausnahme",
+     "titleFA": "شرط و استثنا",
+     "titleEN": "Condition and exception",
+     "style": "simple",
+     "columns": [
+      "Bedeutung",
+      "Danach"
+     ],
+     "rows": [
+      {
+       "rowLabel": "wenn",
+       "cells": [
+        "اگر · if",
+        "Verb am Ende"
+       ]
+      },
+      {
+       "rowLabel": "falls",
+       "cells": [
+        "در صورتی که · in case",
+        "Verb am Ende"
+       ]
+      },
+      {
+       "rowLabel": "sofern",
+       "cells": [
+        "به شرطی که · provided that",
+        "Verb am Ende"
+       ]
+      },
+      {
+       "rowLabel": "sonst, andernfalls",
+       "cells": [
+        "وگرنه · otherwise",
+        "Verb, dann Subjekt"
+       ]
+      },
+      {
+       "rowLabel": "es sei denn",
+       "cells": [
+        "مگر اینکه · unless",
+        "Hauptsatz oder dass"
+       ]
+      },
+      {
+       "rowLabel": "außer wenn",
+       "cells": [
+        "مگر وقتی که · except when",
+        "Verb am Ende"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "konditionalsaetze",
+    "irreale-bedingungssaetze"
+   ],
+   "exerciseSlugs": [
+    "ex-falls-1",
+    "ex-falls-2",
+    "ex-falls-3",
+    "ex-falls-4"
    ]
   }
  ],
@@ -752,9 +2791,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Sie ist müde. Sie hat die ganze Nacht gearbeitet.",
-    "instructionDE": "Mit 'weil' verbinden.",
-    "instructionFA": "با «weil» وصل کن.",
-    "instructionEN": "Connect with 'weil'.",
+    "instructionDE": "Mit 'weil' verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «weil» وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'weil'. Write the whole sentence.",
     "correctAnswer": "Sie ist müde, weil sie die ganze Nacht gearbeitet hat."
    },
    "explanationAfterAnswerDE": "Im Nebensatz mit 'weil' steht das Verb am Ende.",
@@ -830,9 +2869,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Er kam zur Arbeit. Er war krank.",
-    "instructionDE": "Mit 'obwohl' verbinden.",
-    "instructionFA": "با «obwohl» وصل کن.",
-    "instructionEN": "Connect with 'obwohl'.",
+    "instructionDE": "Mit 'obwohl' verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «obwohl» وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'obwohl'. Write the whole sentence.",
     "correctAnswer": "Er kam zur Arbeit, obwohl er krank war."
    },
    "explanationAfterAnswerDE": "'obwohl' verbindet einen Gegensatz.",
@@ -929,9 +2968,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Sie erklärt es langsam. Die Kinder verstehen es.",
-    "instructionDE": "Mit 'damit' verbinden.",
-    "instructionFA": "با «damit» وصل کن.",
-    "instructionEN": "Connect with 'damit'.",
+    "instructionDE": "Mit 'damit' verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «damit» وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'damit'. Write the whole sentence.",
     "correctAnswer": "Sie erklärt es langsam, damit die Kinder es verstehen."
    },
    "explanationAfterAnswerDE": "Bei unterschiedlichem Subjekt verwendet man 'damit', nicht 'um ... zu'.",
@@ -1137,9 +3176,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Er verließ den Raum. Niemand bemerkte es.",
-    "instructionDE": "Mit 'ohne dass' verbinden.",
-    "instructionFA": "با «ohne dass» وصل کن.",
-    "instructionEN": "Connect with 'ohne dass'.",
+    "instructionDE": "Mit 'ohne dass' verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «ohne dass» وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'ohne dass'. Write the whole sentence.",
     "correctAnswer": "Er verließ den Raum, ohne dass jemand es bemerkte."
    },
    "explanationAfterAnswerDE": "'ohne dass' zeigt eine fehlende Begleitumstand an.",
@@ -1238,9 +3277,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Es wird kalt. Ich ziehe eine Jacke an.",
-    "instructionDE": "Mit 'wenn' verbinden.",
-    "instructionFA": "با «wenn» وصل کن.",
-    "instructionEN": "Connect with 'wenn'.",
+    "instructionDE": "Mit 'wenn' verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «wenn» وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'wenn'. Write the whole sentence.",
     "correctAnswer": "Wenn es kalt wird, ziehe ich eine Jacke an."
    },
    "explanationAfterAnswerDE": "Bei 'wenn' zuerst folgt das Verb des Hauptsatzes direkt danach.",
@@ -1340,9 +3379,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Er war müde. Er schlief sofort ein.",
-    "instructionDE": "Mit 'so müde, dass' verbinden.",
-    "instructionFA": "با «so müde, dass» وصل کن.",
-    "instructionEN": "Connect with 'so müde, dass'.",
+    "instructionDE": "Mit 'so müde, dass' verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «so müde, dass» وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'so müde, dass'. Write the whole sentence.",
     "correctAnswer": "Er war so müde, dass er sofort einschlief."
    },
    "explanationAfterAnswerDE": "'so' + Adjektiv + 'dass' zeigt eine starke Folge.",
@@ -1403,6 +3442,570 @@
     {
      "fa": "«sodass» + فعل در انتهای جملهٔ پیرو.",
      "en": "'sodass' + verb at the end of the subordinate clause."
+    }
+   ]
+  },
+  {
+   "id": "ex-kausal-5",
+   "lessonSlug": "kausalsaetze",
+   "type": "multipleChoice",
+   "promptDE": "Ich bleibe zu Hause, weil ___.",
+   "promptFA": "خانه می‌مانم، چون بیمارم. کدام درست است؟",
+   "promptEN": "I'm staying at home because I'm ill. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ich krank bin",
+     "ich bin krank",
+     "bin ich krank"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "weil",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "weil",
+       "fa": "فعل آخر می‌آید",
+       "en": "the verb goes to the end"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-kausal-6",
+   "lessonSlug": "kausalsaetze",
+   "type": "multipleChoice",
+   "promptDE": "Ich bleibe zu Hause, denn ___.",
+   "promptFA": "خانه می‌مانم، چون بیمارم. کدام درست است؟",
+   "promptEN": "I'm staying at home, because I'm ill. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ich bin krank",
+     "ich krank bin",
+     "bin ich krank"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "denn",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "denn",
+       "fa": "ترتیب عادی جمله",
+       "en": "normal word order"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konditional-5",
+   "lessonSlug": "konditionalsaetze",
+   "type": "multipleChoice",
+   "promptDE": "___ ich morgen Zeit habe, rufe ich dich an.",
+   "promptFA": "اگر فردا وقت داشته باشم، به تو زنگ می‌زنم. کدام درست است؟",
+   "promptEN": "If I have time tomorrow, I'll call you. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wenn",
+     "Als",
+     "Ob"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "wenn",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wenn",
+       "fa": "آینده و شرط",
+       "en": "future and condition"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-ohnestatt-1",
+   "lessonSlug": "ohne-statt-zu",
+   "type": "multipleChoice",
+   "promptDE": "Er verließ das Haus, ohne die Tür ___.",
+   "promptFA": "او از خانه رفت بدون اینکه در را قفل کند. کدام درست است؟",
+   "promptEN": "He left the house without locking the door. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "abzuschließen",
+     "zu abschließen",
+     "abschließen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "abzuschließen",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "abzuschließen",
+       "fa": "وسط فعل جداشدنی zu می‌آید",
+       "en": "zu goes inside the separable verb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-ohnestatt-2",
+   "lessonSlug": "ohne-statt-zu",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به‌جای درس خواندن، تلویزیون تماشا می‌کند.)",
+   "promptEN": "Complete with the correct form. (Meaning: Instead of studying, she's watching TV.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ zu lernen, sieht sie fern.",
+    "correctAnswer": "Statt",
+    "alternatives": [
+     "Ohne dass",
+     "Damit"
+    ]
+   },
+   "explanationAfterAnswerDE": "statt … zu",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "statt … zu",
+       "fa": "به‌جای اینکه",
+       "en": "instead of …ing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-ohnestatt-3",
+   "lessonSlug": "ohne-statt-zu",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به خانه رفت بدون اینکه خداحافظی کند.)",
+   "promptEN": "Complete with the correct form. (Meaning: He went home without saying goodbye.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ging nach Hause, ___ sich zu verabschieden.",
+    "correctAnswer": "ohne",
+    "alternatives": [
+     "damit",
+     "ohne dass"
+    ]
+   },
+   "explanationAfterAnswerDE": "ohne … zu",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ohne … zu",
+       "fa": "فاعل یکی است",
+       "en": "same subject"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-ohnestatt-4",
+   "lessonSlug": "ohne-statt-zu",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: به‌جای کار کردن، می‌خوابد.)",
+   "promptEN": "Form a correct sentence. (Meaning: Instead of working, he is sleeping.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "schläft",
+     "arbeiten",
+     "Statt",
+     "zu",
+     "er"
+    ],
+    "correctSentence": "Statt zu arbeiten, schläft er."
+   },
+   "explanationAfterAnswerDE": "statt … zu",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "statt … zu",
+       "fa": "بعد از ویرگول فعل می‌آید",
+       "en": "the verb follows the comma"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-grundv-1",
+   "lessonSlug": "grund-vier-wege",
+   "type": "multipleChoice",
+   "promptDE": "___ des Staus kommen wir zu spät.",
+   "promptFA": "به خاطر ترافیک دیر می‌رسیم. کدام درست است؟",
+   "promptEN": "Because of the traffic jam we'll be late. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Weil",
+     "Wegen",
+     "Denn"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "wegen",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wegen",
+       "fa": "بعدش اسم آمده است",
+       "en": "a noun follows"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-grundv-2",
+   "lessonSlug": "grund-vier-wege",
+   "type": "multipleChoice",
+   "promptDE": "Der Zug hatte Verspätung, ___ bin ich zu spät.",
+   "promptFA": "قطار تأخیر داشت، برای همین دیر کردم. کدام درست است؟",
+   "promptEN": "The train was delayed, so I'm late. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "denn",
+     "weil",
+     "deshalb"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "deshalb",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "deshalb",
+       "fa": "نتیجه؛ فعل بلافاصله بعدش",
+       "en": "result; the verb follows at once"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-grundv-3",
+   "lessonSlug": "grund-vier-wege",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به لطف پزشکان خوب، دوباره سالم است.)",
+   "promptEN": "Complete with the correct form. (Meaning: Thanks to the good doctors he is healthy again.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ der guten Ärzte ist er wieder gesund.",
+    "correctAnswer": "Dank",
+    "alternatives": [
+     "Weil",
+     "Deshalb"
+    ]
+   },
+   "explanationAfterAnswerDE": "dank",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "dank",
+       "fa": "دلیل خوب، با اسم",
+       "en": "a good reason, with a noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-grundv-4",
+   "lessonSlug": "grund-vier-wege",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: به خاطر گرما در خانه می‌مانیم.)",
+   "promptEN": "Form a correct sentence. (Meaning: Because of the heat we're staying indoors.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wir",
+     "Wegen",
+     "bleiben",
+     "im",
+     "Hitze",
+     "Haus",
+     "der"
+    ],
+    "correctSentence": "Wegen der Hitze bleiben wir im Haus."
+   },
+   "explanationAfterAnswerDE": "wegen",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wegen",
+       "fa": "با اسم در Genitiv",
+       "en": "with a noun in the genitive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-praepst-1",
+   "lessonSlug": "praepositionen-statt-nebensatz",
+   "type": "multipleChoice",
+   "promptDE": "___ des Regens gehen wir spazieren.",
+   "promptFA": "با وجود باران می‌رویم قدم بزنیم. کدام درست است؟",
+   "promptEN": "Despite the rain we're going for a walk. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Trotz",
+     "Obwohl",
+     "Trotzdem"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "trotz",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "trotz",
+       "fa": "بعدش اسم در Genitiv است",
+       "en": "a noun in the genitive follows"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-praepst-2",
+   "lessonSlug": "praepositionen-statt-nebensatz",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: طبق گفته‌ی دکتر باید در رختخواب بماند.)",
+   "promptEN": "Complete with the correct form. (Meaning: According to the doctor she has to stay in bed.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dem Arzt ___ muss sie im Bett bleiben.",
+    "correctAnswer": "zufolge",
+    "alternatives": [
+     "laut",
+     "wegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "zufolge",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zufolge",
+       "fa": "بعد از اسم می‌آید",
+       "en": "comes after the noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-praepst-3",
+   "lessonSlug": "praepositionen-statt-nebensatz",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به خاطر سروصدا نمی‌توانم بخوابم.)",
+   "promptEN": "Complete with the correct form. (Meaning: I can't sleep because of the noise.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wegen ___ Lärms kann ich nicht schlafen.",
+    "correctAnswer": "des",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "des Lärms",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "des Lärms",
+       "fa": "شکل Genitiv از der Lärm",
+       "en": "genitive of der Lärm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-praepst-4",
+   "lessonSlug": "praepositionen-statt-nebensatz",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: با وجود سرما در دریاچه شنا می‌کنند.)",
+   "promptEN": "Form a correct sentence. (Meaning: Despite the cold they're swimming in the lake.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "im",
+     "schwimmen",
+     "sie",
+     "der",
+     "Kälte",
+     "Trotz",
+     "See"
+    ],
+    "correctSentence": "Trotz der Kälte schwimmen sie im See."
+   },
+   "explanationAfterAnswerDE": "trotz",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "trotz",
+       "fa": "با Genitiv",
+       "en": "with the genitive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-falls-1",
+   "lessonSlug": "falls-sofern-sonst",
+   "type": "multipleChoice",
+   "promptDE": "Nimm einen Schirm mit, ___ wirst du nass.",
+   "promptFA": "چتر ببر، وگرنه خیس می‌شوی. کدام درست است؟",
+   "promptEN": "Take an umbrella, otherwise you'll get wet. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "falls",
+     "sonst",
+     "sofern"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sonst",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sonst",
+       "fa": "بعدش فعل",
+       "en": "the verb follows"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-falls-2",
+   "lessonSlug": "falls-sofern-sonst",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: ساعت هشت آنجا هستم، مگر اینکه اتوبوس را از دست بدهم.)",
+   "promptEN": "Complete with the correct form. (Meaning: I'll be there at eight unless I miss the bus.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin um acht da, ___, ich verpasse den Bus.",
+    "correctAnswer": "es sei denn",
+    "alternatives": [
+     "außer wenn",
+     "falls"
+    ]
+   },
+   "explanationAfterAnswerDE": "es sei denn",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "es sei denn",
+       "fa": "بعدش جمله‌ی عادی",
+       "en": "followed by a normal clause"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-falls-3",
+   "lessonSlug": "falls-sofern-sonst",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در صورتی که کمک لازم دارید، خبر بدهید.)",
+   "promptEN": "Complete with the correct form. (Meaning: If you need help, get in touch.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie Hilfe brauchen, melden Sie sich.",
+    "correctAnswer": "Falls",
+    "alternatives": [
+     "Sonst",
+     "Es sei denn"
+    ]
+   },
+   "explanationAfterAnswerDE": "falls",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "falls",
+       "fa": "فعل آخر جمله است",
+       "en": "the verb is at the end"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-falls-4",
+   "lessonSlug": "falls-sofern-sonst",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: اگر باران ببارد، اینجا می‌مانیم.)",
+   "promptEN": "Form a correct sentence. (Meaning: If it rains, we'll stay here.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wir",
+     "bleiben",
+     "regnet",
+     "es",
+     "Falls",
+     "hier"
+    ],
+    "correctSentence": "Falls es regnet, bleiben wir hier."
+   },
+   "explanationAfterAnswerDE": "falls",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "falls",
+       "fa": "جمله‌ی اصلی با فعل شروع می‌شود",
+       "en": "the main clause starts with the verb"
+      }
+     ]
     }
    ]
   }

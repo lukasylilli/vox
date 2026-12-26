@@ -116,7 +116,7 @@ Prüfungen
 |---|---|---|
 | ۰ | ثبت در PLAN و MAP + این طرح | ✅ 2026-12-25 |
 | ۱ | ساختار: کاتالوگ موضوع، سطح واحد، شماره‌ی درس؛ صفحه‌ی Grammatik، سه دکمه‌ی Prüfungen، پوشه‌های Übungen، پوشه‌های لایتنر؛ پنهان کردن تمرین در گرامر داخل دک | ✅ 2026-12-25 (بند ۷ب) |
-| ۲ | گرامر دک‌های Auswendiglernen، **دک به دک**: سطح هر بخش، تقسیم، بازنویسی، تمرین هر درس؛ همان تمرین‌ها در دکمه‌ی Übung دک | [ ] **در حال انجام** (بند ۷ج): Dativ/Akkusativ ✅ · Reflexivverben ✅ · Trennbar ✅ · Unregelmäßig ✅ · Modalverben ✅ · Positionsverben ✅ · Verben mit Präpositionen ✅ · Nomen · Verb · Adjektiv + Präposition ✅ |
+| ۲ | گرامر دک‌های Auswendiglernen، **دک به دک**: سطح هر بخش، تقسیم، بازنویسی، تمرین هر درس؛ همان تمرین‌ها در دکمه‌ی Übung دک | [ ] **در حال انجام** (بند ۷ج): Dativ/Akkusativ ✅ · Reflexivverben ✅ · Trennbar ✅ · Unregelmäßig ✅ · Modalverben ✅ · Positionsverben ✅ · Verben mit Präpositionen ✅ · Nomen · Verb · Adjektiv + Präposition ✅ · Satzkonnektoren ✅ (متن) · Nomen-Verb-Verbindungen ✅ (متن) |
 | ۳ | تمرین دک‌ها: موضوع و پوشه | [ ] |
 | ۴ | بقیه‌ی تمرین‌های لایتنر: کنترل و پوشه | [ ] |
 | ۵ | درس‌های موجود Grammatik و تمرین‌هایشان: تک‌سطحی کردن | [ ] |
@@ -151,9 +151,11 @@ Prüfungen
 | Positionsverben | ✅ 2026-12-26 | ۱۲: A1 ۱ · A2 ۵ · B1 ۵ · B2 ۱ (۱۸۸ تمرین) |
 | Verben mit Präpositionen | ✅ 2026-12-26 | ۱۷: A1 ۱ · A2 ۴ · B1 ۸ · B2 ۳ · C1 ۱ (۲۸۷ تمرین؛ یک درس مشترک با Reflexivverben) |
 | Nomen · Verb · Adjektiv + Präposition | ✅ 2026-12-26 | ۱۹: A1 ۱ · A2 ۴ · B1 ۹ · B2 ۴ · C1 ۱ (۳۱۸ تمرین؛ ۷ درس فعل مشترک با Verben mit Präpositionen) |
-| Satzkonnektoren | [ ] **بعدی** | |
-| Nomen-Verb-Verbindungen | [ ] | |
-| 1010 · ÖSD B2 · ÖSD C1 · Goethe B2 Redemittel | [ ] | هر فصل یک درس (بند ۳) |
+| Satzkonnektoren | ✅ متن 2026-12-26 · تمرین تازه [ ] | ۲۸: A1 ۱ · A2 ۷ · B1 ۱۲ · B2 ۷ · C1 ۱ (۲۹۰ تمرین؛ در هر درس دست‌کم ۴ نوشته‌شده، هدف ۸) |
+| Nomen-Verb-Verbindungen | ✅ متن 2026-12-26 · تمرین تازه [ ] | ۱۱: A2 ۲ · B1 ۳ · B2 ۴ · C1 ۲ (۱۱۲ تمرین؛ هدف ۸ نوشته‌شده در هر درس) |
+| 1010 · ÖSD B2 · ÖSD C1 · Goethe B2 Redemittel | [ ] **بعدی** (اول متن) | هر فصل یک درس (بند ۳) |
+
+**ترتیب تازه (Lukas، 2026-12-26):** «اولویت با اپدیت متن تمام گرامر هاست، بعد از اتمام درس و متون گرامری بقیه چیز هارو انجام بده» ⇒ اول متن همه‌ی دک‌ها، بعد تمرین‌های تازه. دک‌هایی که تمرینشان هنوز کم است در `_uebungenWachsen` (`test/deck_grammatik_lektionen_test.dart`) هستند؛ این فهرست فقط کوتاه‌تر می‌شود.
 
 **روال هر دک (الگو = دک اول):** (۱) درس‌ها در `assets/data/grammatik/*.json` و یک ردیف در کاتالوگ، در جای آموزشی درست: یک سطح، `ordner` (پوشه، بند ۷ه)، `decks` · (۲) هر درس حداقل ۳ توضیح، ۱ جدول، ۶ مثال، ۸ تمرین نوشته‌شده؛ تمرین تایپی همیشه می‌گوید «کل جمله را بنویس» یا «کل عبارت را بنویس» · (۳) ردیف قدیمی دک در کاتالوگ حل می‌شود، متن قدیمی بازنویسی و هیچ نکته‌ای گم نمی‌شود · (۴) `einleitung` (کارت جمله، REGELN ۳.۱۲) در `decks` کاتالوگ، مسیر گرامر دک ⇒ `DeckGrammatikScreen` · (۵) id دک در `_decks` در `test/deck_grammatik_lektionen_test.dart` · (۶) «آزمون کوچک» داخل گرامر قدیمی ⇒ تمرین واقعی درس، و نام فایل از فهرست `test/eine_quelle_test.dart` حذف (قاعده‌ی «یک منبع، یک کد»، REGELN ۳.۱۱).
 **⚠️ مثال‌های درس‌های قدیمی:** تعداد و نوعشان عوض نشود (کلید تمرین خودکار به آن‌ها وصل است). تمرینی که به درس دیگر می‌رود فیلد `key` = کلید قبلی می‌گیرد.

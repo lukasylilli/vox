@@ -18,22 +18,21 @@
    "titleFA": "تفاوت «wenn» و «als»",
    "titleEN": "Wenn or als?",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "nebensaetze",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "'als' wird für ein einmaliges Ereignis in der Vergangenheit verwendet. 'wenn' wird für wiederholte Ereignisse (Vergangenheit, Gegenwart, Zukunft) oder für ein einmaliges Ereignis in Gegenwart/Zukunft verwendet.",
+     "headingDE": "als: einmal in der Vergangenheit",
+     "headingFA": "یک بار در گذشته: als",
+     "headingEN": "als: once in the past",
+     "bodyDE": "als steht für ein einmaliges Ereignis oder eine einmalige Zeit in der Vergangenheit.",
      "teile": [
       {
        "fa": "با als از چیزی می‌گوییم که در گذشته فقط یک بار اتفاق افتاده است:",
-       "en": "als is for something that happened once in the past:"
+       "en": "als is for something that happened only once in the past:"
       },
       {
        "de": "**Als** ich nach Wien **kam**, war ich 20.",
@@ -41,25 +40,48 @@
        "en": "When I came to Vienna, I was 20."
       },
       {
-       "fa": "با wenn از چیزی می‌گوییم که تکرار می‌شود، یا در حال و آینده است:",
-       "en": "wenn is for something repeated, or for the present and the future:"
+       "de": "**Als** wir in Wien **ankamen**, regnete es.",
+       "fa": "وقتی به وین رسیدیم، باران می‌آمد.",
+       "en": "When we arrived in Vienna, it was raining."
       },
       {
-       "de": "(Immer) **wenn** es **regnete**, blieb ich zu Hause.",
-       "fa": "هر وقت باران می‌بارید، در خانه می‌ماندم.",
-       "en": "Whenever it rained, I stayed at home.",
+       "fa": "یک دوره‌ی زندگی هم یک بار حساب می‌شود، حتی اگر چند سال طول کشیده باشد.",
+       "en": "A period of life also counts as once, even if it lasted for years."
+      },
+      {
+       "de": "**Als** ich klein **war**, wohnten wir in Teheran.",
+       "fa": "وقتی کوچک بودم، در تهران زندگی می‌کردیم.",
+       "en": "When I was little, we lived in Tehran."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "wenn: immer wieder oder jetzt und später",
+     "headingFA": "تکرار، حال یا آینده: wenn",
+     "headingEN": "wenn: repeatedly, now or later",
+     "bodyDE": "wenn steht für wiederholte Ereignisse (auch in der Vergangenheit) und für alles in Gegenwart und Zukunft.",
+     "teile": [
+      {
+       "fa": "با wenn از چیزی می‌گوییم که تکرار می‌شود، یا در حال و آینده است:",
+       "en": "wenn is for something that happens again and again, or is in the present or future:"
+      },
+      {
+       "de": "(Immer) **wenn** es **regnete**, blieben wir zu Hause.",
+       "fa": "هر وقت باران می‌بارید، در خانه می‌ماندیم.",
+       "en": "Whenever it rained, we stayed at home.",
        "analyse": [
         {
-         "de": "immer",
+         "de": "immer wenn",
          "fa": "تکرار در گذشته",
-         "en": "repeated in the past"
+         "en": "repetition in the past"
         }
        ]
       },
       {
        "de": "**Wenn** ich zu Hause **bin**, rufe ich dich an.",
        "fa": "وقتی به خانه رسیدم، به تو زنگ می‌زنم.",
-       "en": "When I'm home, I'll call you.",
+       "en": "When I get home, I'll call you.",
        "analyse": [
         {
          "de": "wenn",
@@ -67,6 +89,39 @@
          "en": "future"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "ob: eine offene Frage",
+     "headingFA": "سؤال غیرمستقیم: ob",
+     "headingEN": "ob: an open question",
+     "bodyDE": "ob leitet eine indirekte Ja/Nein-Frage ein: Ich weiß nicht, ob er kommt. wenn passt hier nicht.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی ob یعنی «آیا» و در سؤال غیرمستقیم می‌آید؛ بعد از wissen، fragen یا sagen.",
+       "en": "ob means \"whether\" and is used in indirect questions, after wissen, fragen or sagen."
+      },
+      {
+       "de": "Ich weiß nicht, **ob** er **kommt**.",
+       "fa": "نمی‌دانم می‌آید یا نه.",
+       "en": "I don't know whether he's coming."
+      },
+      {
+       "de": "Kannst du mir sagen, **ob** der Bus schon weg **ist**?",
+       "fa": "می‌توانی بگویی اتوبوس رفته است یا نه؟",
+       "en": "Can you tell me whether the bus has already left?"
+      },
+      {
+       "de": "Ich weiß nicht, **wenn** er kommt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "در انگلیسی if دو ترجمه دارد: شرط با wenn و «آیا» با ob.",
+       "en": "English \"if\" has two translations: wenn for a condition, ob for \"whether\"."
       }
      ]
     }
@@ -136,25 +191,41 @@
    "tables": [
     {
      "id": "table-1",
-     "titleDE": "wenn vs. als",
-     "titleFA": "تفاوت wenn و als",
-     "titleEN": "wenn vs. als",
+     "titleDE": "als, wenn oder ob?",
+     "titleFA": "کدام یکی؟",
+     "titleEN": "Which one?",
      "style": "simple",
      "columns": [
-      "Konjunktion",
-      "Verwendung"
+      "Wann?",
+      "Beispiel"
      ],
      "rows": [
       {
        "rowLabel": "als",
        "cells": [
-        "einmalig, Vergangenheit"
+        "einmal, Vergangenheit",
+        "Als ich acht war, …"
        ]
       },
       {
        "rowLabel": "wenn",
        "cells": [
-        "wiederholt (jede Zeit) oder einmalig (Gegenwart/Zukunft)"
+        "immer wieder, jede Zeit",
+        "Immer wenn es regnete, …"
+       ]
+      },
+      {
+       "rowLabel": "wenn",
+       "cells": [
+        "jetzt oder später",
+        "Wenn ich Zeit habe, …"
+       ]
+      },
+      {
+       "rowLabel": "ob",
+       "cells": [
+        "indirekte Frage",
+        "Ich weiß nicht, ob …"
        ]
       }
      ]
@@ -162,13 +233,17 @@
    ],
    "relatedSlugs": [
     "konditionalsaetze",
+    "indirekte-fragesaetze",
     "praeteritum"
    ],
    "exerciseSlugs": [
     "ex-wennals-1",
     "ex-wennals-2",
     "ex-wennals-3",
-    "ex-wennals-4"
+    "ex-wennals-4",
+    "ex-wennals-5",
+    "ex-wennals-6",
+    "ex-wennals-7"
    ]
   },
   {
@@ -178,7 +253,6 @@
    "titleFA": "«während» (به‌معنای زمانی)",
    "titleEN": "Während (temporal)",
    "levels": [
-    "A2",
     "B1"
    ],
    "category": "nebensaetze",
@@ -186,28 +260,102 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "'während' zeigt Gleichzeitigkeit zweier Handlungen an: eine Handlung passiert, solange die andere andauert. Nicht zu verwechseln mit dem adversativen 'während' (siehe Adversativsätze).",
+     "headingDE": "während + Nebensatz",
+     "headingFA": "جمله با während",
+     "headingEN": "während + clause",
+     "bodyDE": "während zeigt Gleichzeitigkeit: Eine Handlung passiert, solange die andere andauert. Das Verb steht am Ende.",
      "teile": [
       {
-       "fa": "با während دو کار هم‌زمان اتفاق می‌افتند:",
-       "en": "With während two actions happen at the same time:"
+       "fa": "با während دو کار هم‌زمان اتفاق می‌افتند. فعل آخر می‌آید:",
+       "en": "With während two things happen at the same time. The verb goes to the end:"
       },
       {
        "de": "**Während** ich **koche**, höre ich Musik.",
        "fa": "موقع آشپزی موسیقی گوش می‌دهم.",
-       "en": "While I cook, I listen to music."
+       "en": "I listen to music while I'm cooking."
       },
       {
        "de": "Das Telefon klingelte, **während** wir **aßen**.",
        "fa": "وقتی غذا می‌خوردیم، تلفن زنگ زد.",
        "en": "The phone rang while we were eating."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "während + Nomen",
+     "headingFA": "während با اسم",
+     "headingEN": "während + noun",
+     "bodyDE": "während ist auch eine Präposition. Dann folgt ein Nomen im Genitiv: während des Essens, während der Arbeit.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی während حرف اضافه هم هست. آن‌وقت فقط اسم می‌آید، در حالت Genitiv.",
+       "en": "während is also a preposition. Then only a noun follows, in the genitive."
       },
       {
-       "fa": "کلمه‌ی während گاهی هم دو چیز را در برابر هم می‌گذارد؛ آن درس جداست.",
-       "en": "während can also contrast two things; there is a separate lesson for that."
+       "de": "**Während des Essens** klingelte das Telefon.",
+       "fa": "وسط غذا تلفن زنگ زد.",
+       "en": "The phone rang during the meal.",
+       "analyse": [
+        {
+         "de": "das Essen",
+         "fa": "während des Essens",
+         "en": "während des Essens"
+        },
+        {
+         "de": "die Arbeit",
+         "fa": "während der Arbeit",
+         "en": "während der Arbeit"
+        },
+        {
+         "de": "die Ferien",
+         "fa": "während der Ferien",
+         "en": "während der Ferien"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "währenddessen: in dieser Zeit",
+     "headingFA": "währenddessen: در همین مدت",
+     "headingEN": "währenddessen: in the meantime",
+     "bodyDE": "währenddessen ist ein Adverb. Es steht oft auf Position 1, danach folgt das Verb.",
+     "teile": [
+      {
+       "fa": "قید währenddessen به جمله‌ی قبل برمی‌گردد و یعنی «در همین مدت». بعدش فعل می‌آید.",
+       "en": "The adverb währenddessen refers back to the previous sentence. The verb follows it."
+      },
+      {
+       "de": "Ich koche. **Währenddessen deckt** mein Mann den Tisch.",
+       "fa": "من آشپزی می‌کنم. در همین مدت شوهرم میز را می‌چیند.",
+       "en": "I'm cooking. Meanwhile my husband is setting the table."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Zeit oder Gegensatz?",
+     "headingFA": "زمان یا مقایسه؟",
+     "headingEN": "Time or contrast?",
+     "bodyDE": "während kann auch einen Gegensatz zeigen. Dann passiert nichts gleichzeitig, sondern zwei Dinge werden verglichen.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی während گاهی دو چیز را در برابر هم می‌گذارد. آن‌وقت دیگر حرف زمان نیست.",
+       "en": "Sometimes während contrasts two things. Then it is not about time."
+      },
+      {
+       "de": "**Während** ich früh **aufstehe**, schläft mein Bruder lange.",
+       "fa": "در حالی که من زود بیدار می‌شوم، برادرم زیاد می‌خوابد.",
+       "en": "Whereas I get up early, my brother sleeps late.",
+       "analyse": [
+        {
+         "de": "während",
+         "fa": "مقایسه، نه زمان",
+         "en": "contrast, not time"
+        }
+       ]
       }
      ]
     }
@@ -250,9 +398,45 @@
      "meaningEN": "An important email arrived during the meeting."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Dreimal „gleichzeitig“",
+     "titleFA": "سه راه برای هم‌زمانی",
+     "titleEN": "Three ways to say \"at the same time\"",
+     "style": "simple",
+     "columns": [
+      "Danach",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "während",
+       "cells": [
+        "Nebensatz, Verb am Ende",
+        "während ich koche"
+       ]
+      },
+      {
+       "rowLabel": "während",
+       "cells": [
+        "Nomen im Genitiv",
+        "während des Essens"
+       ]
+      },
+      {
+       "rowLabel": "währenddessen",
+       "cells": [
+        "Verb auf Position 2",
+        "Währenddessen deckt er den Tisch."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
-    "adversativsaetze"
+    "adversativsaetze",
+    "bevor-nachdem"
    ],
    "exerciseSlugs": [
     "ex-waehrend-1",
@@ -268,7 +452,6 @@
    "titleFA": "«bevor» و «nachdem»",
    "titleEN": "Bevor and nachdem",
    "levels": [
-    "A2",
     "B1"
    ],
    "category": "nebensaetze",
@@ -276,10 +459,10 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": "Zeitliche Abfolge",
-     "headingFA": "ترتیب زمانی",
-     "headingEN": "Temporal Sequence",
-     "bodyDE": "'bevor' zeigt an, dass etwas vor einem anderen Ereignis passiert; 'nachdem' zeigt an, dass etwas danach passiert. Bei 'nachdem' muss der Nebensatz in einer früheren Zeitstufe stehen (Plusquamperfekt vor Präteritum, Perfekt vor Präsens).",
+     "headingDE": "bevor: Der Hauptsatz passiert zuerst",
+     "headingFA": "با bevor کار جمله‌ی اصلی زودتر است",
+     "headingEN": "bevor: the main clause happens first",
+     "bodyDE": "bevor zeigt an, dass etwas vor einem anderen Ereignis passiert. ehe bedeutet dasselbe und klingt etwas gehobener.",
      "teile": [
       {
        "fa": "با bevor کار جمله‌ی اصلی زودتر اتفاق می‌افتد:",
@@ -291,13 +474,26 @@
        "en": "Before I eat, I wash my hands."
       },
       {
+       "fa": "کلمه‌ی ehe همان معنی را دارد، ولی ادبی‌تر است.",
+       "en": "ehe means the same but sounds more literary."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "nachdem: eine Zeitstufe zurück",
+     "headingFA": "با nachdem یک زمان عقب‌تر",
+     "headingEN": "nachdem: one tense further back",
+     "bodyDE": "nachdem zeigt an, dass etwas danach passiert. Der Nebensatz steht in einer früheren Zeitstufe: Perfekt vor Präsens, Plusquamperfekt vor Präteritum.",
+     "teile": [
+      {
        "fa": "با nachdem کار جمله‌ی وابسته زودتر است. برای همین یک زمان عقب‌تر می‌آید:",
-       "en": "With nachdem the action in the subordinate clause happens first. So it is one tense further back:"
+       "en": "With nachdem the subordinate clause happens first, so it takes an earlier tense:"
       },
       {
-       "de": "**Nachdem** ich **gegessen habe**, gehe ich spazieren.",
-       "fa": "بعد از غذا به پیاده‌روی می‌روم.",
-       "en": "After I have eaten, I go for a walk.",
+       "de": "**Nachdem** ich **gegessen habe**, gehe ich los.",
+       "fa": "بعد از اینکه غذا خوردم، راه می‌افتم.",
+       "en": "After I've eaten, I'll set off.",
        "analyse": [
         {
          "de": "gegessen habe · gehe",
@@ -307,9 +503,9 @@
        ]
       },
       {
-       "de": "**Nachdem** ich **gegessen hatte**, ging ich spazieren.",
-       "fa": "بعد از غذا به پیاده‌روی رفتم.",
-       "en": "After I had eaten, I went for a walk.",
+       "de": "**Nachdem** ich **gegessen hatte**, ging ich los.",
+       "fa": "بعد از اینکه غذا خورده بودم، راه افتادم.",
+       "en": "After I had eaten, I set off.",
        "analyse": [
         {
          "de": "gegessen hatte · ging",
@@ -317,6 +513,106 @@
          "en": "past perfect before simple past"
         }
        ]
+      },
+      {
+       "de": "Nachdem ich **esse**, gehe ich los.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Satz, Adverb oder Nomen?",
+     "headingFA": "جمله، قید یا اسم؟",
+     "headingEN": "Clause, adverb or noun?",
+     "bodyDE": "Für „vorher“ und „nachher“ gibt es je drei Wörter: bevor + Satz, vorher + Verb, vor + Dativ; nachdem + Satz, danach + Verb, nach + Dativ.",
+     "teile": [
+      {
+       "fa": "برای «قبل» سه نوع کلمه هست. معنی یکی است، ساختار فرق دارد.",
+       "en": "There are three kinds of words for \"before\". The meaning is the same, the structure is different."
+      },
+      {
+       "de": "**Bevor** wir essen, waschen wir uns die Hände.",
+       "fa": "قبل از اینکه غذا بخوریم، دست‌هایمان را می‌شوییم.",
+       "en": "Before we eat, we wash our hands.",
+       "analyse": [
+        {
+         "de": "bevor",
+         "fa": "جمله، فعل آخر",
+         "en": "clause, verb at the end"
+        }
+       ]
+      },
+      {
+       "de": "Wir essen gleich. **Vorher** waschen wir uns die Hände.",
+       "fa": "الان غذا می‌خوریم. قبلش دست‌هایمان را می‌شوییم.",
+       "en": "We are about to eat. Before that we wash our hands.",
+       "analyse": [
+        {
+         "de": "vorher",
+         "fa": "قید، بعدش فعل",
+         "en": "adverb, then the verb"
+        }
+       ]
+      },
+      {
+       "de": "**Vor** dem Essen waschen wir uns die Hände.",
+       "fa": "قبل از غذا دست‌هایمان را می‌شوییم.",
+       "en": "We wash our hands before the meal.",
+       "analyse": [
+        {
+         "de": "vor",
+         "fa": "اسم در Dativ",
+         "en": "noun in the dative"
+        }
+       ]
+      },
+      {
+       "fa": "برای «بعد» هم همین سه نوع هست:",
+       "en": "There are the same three kinds for \"after\":"
+      },
+      {
+       "analyse": [
+        {
+         "de": "nachdem",
+         "fa": "جمله، فعل آخر",
+         "en": "clause, verb at the end"
+        },
+        {
+         "de": "danach, anschließend, dann",
+         "fa": "قید، بعدش فعل",
+         "en": "adverb, then the verb"
+        },
+        {
+         "de": "nach",
+         "fa": "اسم در Dativ",
+         "en": "noun in the dative"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Der Reihe nach erzählen",
+     "headingFA": "تعریف کردن به ترتیب",
+     "headingEN": "Telling things in order",
+     "bodyDE": "In einer Geschichte zeigen diese Adverbien die Reihenfolge: zuerst, dann, danach, schließlich, zuletzt. zuvor bedeutet dasselbe wie vorher und steht meist in Texten.",
+     "teile": [
+      {
+       "fa": "در داستان این کلمه‌ها ترتیب را نشان می‌دهند. بعد از هر کدام فعل می‌آید.",
+       "en": "In a story these words show the order. The verb follows each of them."
+      },
+      {
+       "de": "**Zuerst** packten wir, **danach** riefen wir ein Taxi, **schließlich** fuhren wir los.",
+       "fa": "اول وسایل را جمع کردیم، بعد تاکسی خواستیم و در آخر راه افتادیم.",
+       "en": "First we packed, after that we called a taxi, and finally we set off."
+      },
+      {
+       "fa": "کلمه‌ی zuvor یعنی همان vorher و بیشتر نوشتاری است.",
+       "en": "zuvor means the same as vorher and is mostly written."
       }
      ]
     }
@@ -366,9 +662,49 @@
      "meaningEN": "After we had signed the contract, we started the work."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "vorher und nachher",
+     "titleFA": "قبل و بعد",
+     "titleEN": "Before and after",
+     "style": "simple",
+     "columns": [
+      "+ Satz (Verb am Ende)",
+      "Adverb + Verb",
+      "+ Nomen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "قبل · before",
+       "cells": [
+        "bevor, ehe",
+        "vorher, zuvor",
+        "vor + Dativ"
+       ]
+      },
+      {
+       "rowLabel": "بعد · after",
+       "cells": [
+        "nachdem",
+        "danach, anschließend, dann",
+        "nach + Dativ"
+       ]
+      },
+      {
+       "rowLabel": "هم‌زمان · at the same time",
+       "cells": [
+        "während",
+        "währenddessen",
+        "während + Genitiv"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "plusquamperfekt",
+    "waehrend-temporal",
     "perfekt"
    ],
    "exerciseSlugs": [
@@ -385,36 +721,118 @@
    "titleFA": "«seitdem» و «sobald»",
    "titleEN": "Seitdem and sobald",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "nebensaetze",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "'seitdem' zeigt den Beginn eines Zustands an, der bis jetzt andauert. 'sobald' zeigt an, dass etwas unmittelbar nach einem anderen Ereignis geschieht.",
+     "headingDE": "seitdem: Anfang früher, noch heute",
+     "headingFA": "از وقتی که: seitdem",
+     "headingEN": "seitdem: started earlier, still true",
+     "bodyDE": "seitdem (kurz: seit) zeigt den Beginn eines Zustands an, der bis jetzt andauert. Deshalb steht im Hauptsatz meist das Präsens.",
      "teile": [
       {
-       "fa": "با seitdem چیزی شروع شده و تا حالا ادامه دارد:",
-       "en": "With seitdem something began and is still going on:"
+       "fa": "با seitdem یا seit چیزی شروع شده و تا حالا ادامه دارد. برای همین جمله‌ی اصلی معمولاً زمان حال است.",
+       "en": "With seitdem or seit something started and is still going on. That is why the main clause is usually in the present."
       },
       {
        "de": "**Seitdem** ich hier **wohne**, bin ich glücklich.",
        "fa": "از وقتی اینجا زندگی می‌کنم، خوشحالم.",
-       "en": "Since I've been living here, I've been happy."
+       "en": "I have been happy since I've lived here."
       },
       {
+       "de": "**Seit** er in Wien **arbeitet**, sehe ich ihn selten.",
+       "fa": "از وقتی در وین کار می‌کند، کم می‌بینمش.",
+       "en": "Since he started working in Vienna, I rarely see him."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Präsens oder Perfekt nach seitdem?",
+     "headingFA": "کدام زمان بعد از seitdem؟",
+     "headingEN": "Which tense after seitdem?",
+     "bodyDE": "Dauert die Handlung noch an, steht das Präsens. War sie ein einzelner Moment, steht das Perfekt.",
+     "teile": [
+      {
+       "fa": "اگر کار هنوز ادامه دارد، زمان حال می‌آید. اگر یک لحظه بود و تمام شد، Perfekt می‌آید.",
+       "en": "If the action is still going on, use the present. If it was a single moment, use the perfect."
+      },
+      {
+       "de": "Seitdem ich Deutsch **lerne**, lese ich mehr.",
+       "fa": "از وقتی آلمانی یاد می‌گیرم، بیشتر می‌خوانم.",
+       "en": "Since I've been learning German, I've been reading more.",
+       "analyse": [
+        {
+         "de": "lerne",
+         "fa": "هنوز ادامه دارد",
+         "en": "still going on"
+        }
+       ]
+      },
+      {
+       "de": "Seitdem sie **umgezogen ist**, fährt sie Rad.",
+       "fa": "از وقتی اسباب‌کشی کرده، دوچرخه‌سواری می‌کند.",
+       "en": "Since she moved, she's been cycling.",
+       "analyse": [
+        {
+         "de": "umgezogen ist",
+         "fa": "یک بار و تمام شد",
+         "en": "once and finished"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "sobald: gleich danach",
+     "headingFA": "به‌محض اینکه: sobald",
+     "headingEN": "sobald: straight after",
+     "bodyDE": "sobald zeigt an, dass etwas unmittelbar nach einem anderen Ereignis geschieht. kaum dass bedeutet fast dasselbe und steht vor allem in Texten.",
+     "teile": [
+      {
        "fa": "با sobald چیزی درست بعد از چیز دیگری اتفاق می‌افتد:",
-       "en": "With sobald something happens immediately after something else:"
+       "en": "With sobald something happens straight after something else:"
       },
       {
        "de": "**Sobald** der Zug **kommt**, steigen wir ein.",
        "fa": "همین که قطار بیاید، سوار می‌شویم.",
-       "en": "As soon as the train comes, we'll get on."
+       "en": "We'll get on as soon as the train comes."
+      },
+      {
+       "de": "Ruf mich an, **sobald** du zu Hause **bist**.",
+       "fa": "به‌محض اینکه خانه رسیدی به من زنگ بزن.",
+       "en": "Call me as soon as you are home."
+      },
+      {
+       "fa": "ترکیب kaum dass تقریباً همین معنی را دارد و بیشتر در متن می‌آید.",
+       "en": "kaum dass means almost the same and is mostly used in texts."
+      },
+      {
+       "de": "**Kaum dass** er saß, klingelte das Telefon.",
+       "fa": "هنوز ننشسته بود که تلفن زنگ زد.",
+       "en": "He had hardly sat down when the phone rang."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "seitdem und seither als Adverb",
+     "headingFA": "قید: seitdem و seither",
+     "headingEN": "seitdem and seither as adverbs",
+     "bodyDE": "seitdem kann auch allein stehen. Dann ist es ein Adverb und das Verb folgt direkt. seither bedeutet dasselbe.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی seitdem می‌تواند قید هم باشد؛ آن‌وقت فعل بلافاصله بعدش می‌آید. seither همان معنی را دارد.",
+       "en": "seitdem can also be an adverb; then the verb follows directly. seither means the same."
+      },
+      {
+       "de": "Sie hat den Job gewechselt. **Seitdem ist** sie zufrieden.",
+       "fa": "او کارش را عوض کرده است. از آن موقع راضی است.",
+       "en": "She changed jobs. Since then she has been happy."
       }
      ]
     }
@@ -457,10 +875,58 @@
      "meaningEN": "As soon as you arrive, please send me a message."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "seitdem, sobald",
+     "titleFA": "دو کلمه‌ی زمانی",
+     "titleEN": "Two time words",
+     "style": "simple",
+     "columns": [
+      "Bedeutung",
+      "Zeit im Nebensatz",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "seitdem, seit",
+       "cells": [
+        "از وقتی که · since",
+        "Präsens: dauert an",
+        "seitdem ich hier wohne"
+       ]
+      },
+      {
+       "rowLabel": "seitdem, seit",
+       "cells": [
+        "از وقتی که · since",
+        "Perfekt: ein Moment",
+        "seitdem er umgezogen ist"
+       ]
+      },
+      {
+       "rowLabel": "sobald",
+       "cells": [
+        "به‌محض اینکه · as soon as",
+        "Präsens oder Perfekt",
+        "sobald ich Zeit habe"
+       ]
+      },
+      {
+       "rowLabel": "kaum dass",
+       "cells": [
+        "هنوز … که · hardly",
+        "meist Vergangenheit",
+        "kaum dass er saß"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "perfekt",
-    "praesens"
+    "solange-bis",
+    "bevor-nachdem"
    ],
    "exerciseSlugs": [
     "ex-seitsobald-1",
@@ -476,36 +942,117 @@
    "titleFA": "«solange» و «bis»",
    "titleEN": "Solange and bis",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "nebensaetze",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "'solange' zeigt an, dass zwei Handlungen gleich lange dauern. 'bis' zeigt einen Endpunkt in der Zeit an: eine Handlung dauert an, bis etwas anderes passiert.",
+     "headingDE": "solange: gleich lange",
+     "headingFA": "به همان اندازه: solange",
+     "headingEN": "solange: for just as long",
+     "bodyDE": "solange zeigt an, dass zwei Handlungen gleich lange dauern.",
      "teile": [
       {
        "fa": "با solange دو کار به یک اندازه طول می‌کشند:",
-       "en": "With solange two actions last equally long:"
+       "en": "With solange two things last equally long:"
       },
       {
        "de": "**Solange** es **regnet**, bleiben wir hier.",
        "fa": "تا وقتی باران می‌بارد، اینجا می‌مانیم.",
-       "en": "As long as it is raining, we'll stay here."
-      },
+       "en": "As long as it's raining, we'll stay here."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "bis: ein Endpunkt",
+     "headingFA": "نقطه‌ی پایان: bis",
+     "headingEN": "bis: an end point",
+     "bodyDE": "bis zeigt einen Endpunkt in der Zeit an: Eine Handlung dauert an, bis etwas anderes passiert. bis ist auch Präposition: bis Montag, bis zum Abend.",
+     "teile": [
       {
        "fa": "با bis کاری تا یک لحظه‌ی مشخص ادامه دارد:",
-       "en": "With bis an action goes on up to a certain moment:"
+       "en": "With bis something goes on up to a certain moment:"
       },
       {
        "de": "Wir warten, **bis** der Regen **aufhört**.",
        "fa": "صبر می‌کنیم تا باران بند بیاید.",
        "en": "We'll wait until the rain stops."
+      },
+      {
+       "fa": "کلمه‌ی bis قبل از اسم هم می‌آید.",
+       "en": "bis can also come before a noun."
+      },
+      {
+       "de": "Ich arbeite **bis** Freitag.",
+       "fa": "تا جمعه کار می‌کنم.",
+       "en": "I'm working until Friday."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Die ganze Zeit oder nur das Ende?",
+     "headingFA": "مراقب «تا» باش",
+     "headingEN": "Two words, two pictures",
+     "bodyDE": "solange beschreibt die ganze Strecke, bis nur ihr Ende. Beide Sätze können dieselbe Situation beschreiben.",
+     "teile": [
+      {
+       "fa": "در فارسی هر دو را می‌شود با «تا» گفت. solange کل مدت را نشان می‌دهد، bis فقط آخرش را.",
+       "en": "solange shows the whole stretch of time, bis only its end."
+      },
+      {
+       "de": "Bleib im Bett, **solange** du Fieber **hast**.",
+       "fa": "تا وقتی تب داری، در رختخواب بمان.",
+       "en": "Stay in bed as long as you have a temperature.",
+       "analyse": [
+        {
+         "de": "solange",
+         "fa": "کل مدت تب",
+         "en": "the whole time of the fever"
+        }
+       ]
+      },
+      {
+       "de": "Bleib im Bett, **bis** du gesund **bist**.",
+       "fa": "در رختخواب بمان تا خوب شوی.",
+       "en": "Stay in bed until you're well.",
+       "analyse": [
+        {
+         "de": "bis",
+         "fa": "لحظه‌ی خوب شدن",
+         "en": "the moment of getting well"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "solange oder so lange? sooft",
+     "headingFA": "solange یا so lange؟ و sooft",
+     "headingEN": "solange or so lange? And sooft",
+     "bodyDE": "Als Konjunktion schreibt man solange zusammen. Getrennt heißt so lange „eine so lange Zeit“. sooft bedeutet „jedes Mal, wenn“.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی ربط solange سرهم نوشته می‌شود. so lange با فاصله یعنی «این‌قدر طولانی».",
+       "en": "The connector solange is one word. so lange, two words, means \"such a long time\"."
+      },
+      {
+       "de": "Warum dauert das **so lange**?",
+       "fa": "چرا این‌قدر طول می‌کشد؟",
+       "en": "Why is it taking so long?"
+      },
+      {
+       "fa": "کلمه‌ی sooft یعنی «هر بار که» و آن هم سرهم است.",
+       "en": "sooft means \"every time\" and is also one word."
+      },
+      {
+       "de": "**Sooft** ich ihn **sehe**, lacht er.",
+       "fa": "هر بار که او را می‌بینم، می‌خندد.",
+       "en": "Every time I see him, he's laughing."
       }
      ]
     }
@@ -548,8 +1095,44 @@
      "meaningEN": "Please stay until I come back."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "solange, bis, sooft",
+     "titleFA": "سه کلمه",
+     "titleEN": "Three words",
+     "style": "simple",
+     "columns": [
+      "Bedeutung",
+      "Bild"
+     ],
+     "rows": [
+      {
+       "rowLabel": "solange",
+       "cells": [
+        "تا وقتی که · as long as",
+        "die ganze Zeit"
+       ]
+      },
+      {
+       "rowLabel": "bis",
+       "cells": [
+        "تا اینکه · until",
+        "der Endpunkt"
+       ]
+      },
+      {
+       "rowLabel": "sooft",
+       "cells": [
+        "هر بار که · every time",
+        "jede Wiederholung"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "seitdem-sobald",
     "konditionalsaetze"
    ],
    "exerciseSlugs": [
@@ -716,9 +1299,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Wir arbeiten. Die Kinder spielen im Garten.",
-    "instructionDE": "Mit 'während' verbinden.",
-    "instructionFA": "با «während» وصل کن.",
-    "instructionEN": "Connect with 'während'.",
+    "instructionDE": "Mit 'während' verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «während» وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'während'. Write the whole sentence.",
     "correctAnswer": "Während wir arbeiten, spielen die Kinder im Garten."
    },
    "explanationAfterAnswerDE": "'während' zeigt zwei gleichzeitige Handlungen.",
@@ -817,9 +1400,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Sie aß. Sie räumte die Küche auf.",
-    "instructionDE": "Mit 'nachdem' und Plusquamperfekt verbinden.",
-    "instructionFA": "با «nachdem» و Plusquamperfekt وصل کن.",
-    "instructionEN": "Connect with 'nachdem' and the Plusquamperfekt.",
+    "instructionDE": "Mit 'nachdem' und Plusquamperfekt verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «nachdem» و Plusquamperfekt وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'nachdem' and the Plusquamperfekt. Write the whole sentence.",
     "correctAnswer": "Nachdem sie gegessen hatte, räumte sie die Küche auf."
    },
    "explanationAfterAnswerDE": "Bei 'nachdem' steht der Nebensatz in einer früheren Zeitstufe.",
@@ -945,9 +1528,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Das Essen ist fertig. Wir rufen alle zu Tisch.",
-    "instructionDE": "Mit 'sobald' verbinden.",
-    "instructionFA": "با «sobald» وصل کن.",
-    "instructionEN": "Connect with 'sobald'.",
+    "instructionDE": "Mit 'sobald' verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «sobald» وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'sobald'. Write the whole sentence.",
     "correctAnswer": "Sobald das Essen fertig ist, rufen wir alle zu Tisch."
    },
    "explanationAfterAnswerDE": "'sobald' zeigt: unmittelbar danach passiert etwas.",
@@ -1048,9 +1631,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Sie übte. Sie konnte das Lied perfekt.",
-    "instructionDE": "Mit 'bis' verbinden.",
-    "instructionFA": "با «bis» وصل کن.",
-    "instructionEN": "Connect with 'bis'.",
+    "instructionDE": "Mit 'bis' verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «bis» وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'bis'. Write the whole sentence.",
     "correctAnswer": "Sie übte, bis sie das Lied perfekt konnte."
    },
    "explanationAfterAnswerDE": "'bis' zeigt: die Handlung dauert an, bis etwas anderes passiert.",
@@ -1084,6 +1667,91 @@
     {
      "fa": "«bis» + Präsens نقطهٔ پایانی یک کنش را نشان می‌دهد.",
      "en": "'bis' + present tense indicates the endpoint of an action."
+    }
+   ]
+  },
+  {
+   "id": "ex-wennals-5",
+   "lessonSlug": "wenn-als",
+   "type": "multipleChoice",
+   "promptDE": "___ ich gestern nach Hause kam, war niemand da.",
+   "promptFA": "دیروز وقتی به خانه آمدم، کسی نبود. کدام درست است؟",
+   "promptEN": "When I came home yesterday, nobody was there. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wenn",
+     "Als"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "als",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "als",
+       "fa": "یک بار در گذشته",
+       "en": "once in the past"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-wennals-6",
+   "lessonSlug": "wenn-als",
+   "type": "multipleChoice",
+   "promptDE": "Ich weiß nicht, ___ sie heute kommt.",
+   "promptFA": "نمی‌دانم آیا امروز می‌آید. کدام درست است؟",
+   "promptEN": "I don't know whether she's coming today. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "wenn",
+     "ob",
+     "als"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "ob",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ob",
+       "fa": "سؤال غیرمستقیم",
+       "en": "indirect question"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-wennals-7",
+   "lessonSlug": "wenn-als",
+   "type": "multipleChoice",
+   "promptDE": "Früher war ich immer froh, ___ meine Oma uns besuchte.",
+   "promptFA": "قدیم هر بار که مادربزرگم به ما سر می‌زد، خوشحال می‌شدم. کدام درست است؟",
+   "promptEN": "In the past I was always happy whenever my grandma visited us. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "als",
+     "wenn"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "wenn",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wenn",
+       "fa": "تکرار در گذشته",
+       "en": "repeated in the past"
+      }
+     ]
     }
    ]
   }

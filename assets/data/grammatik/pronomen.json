@@ -671,8 +671,7 @@
    "titleFA": "ضمیر موصولی و جملات موصولی",
    "titleEN": "Relative Pronouns and Relative Clauses",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "pronomen",
    "parentSlug": null,
@@ -681,16 +680,21 @@
      "id": "block-1",
      "headingDE": "Bildung",
      "headingFA": "ساختار",
-     "headingEN": "Formation",
-     "bodyDE": "Relativsätze geben zusätzliche Informationen zu einem Nomen. Das Relativpronomen (der, die, das) stimmt im Genus/Numerus mit dem Bezugswort überein, sein Kasus hängt von seiner Funktion im Nebensatz ab. Das Verb steht am Satzende.",
+     "headingEN": "How it is formed",
+     "bodyDE": "Relativsätze geben zusätzliche Informationen zu einem Nomen. Das Relativpronomen (der, die, das) stimmt in Genus und Numerus mit dem Bezugswort überein, sein Kasus hängt von seiner Funktion im Nebensatz ab. Das Verb steht am Satzende.",
      "teile": [
       {
-       "fa": "جمله‌ی موصولی درباره‌ی یک اسم توضیح می‌دهد. فعلش آخر می‌آید.",
-       "en": "A relative clause gives more information about a noun. Its verb goes to the end."
+       "fa": "جمله‌ی موصولی درباره‌ی یک اسم توضیح می‌دهد. فعلش آخر می‌آید و دو طرفش ویرگول هست.",
+       "en": "A relative clause gives more information about a noun. Its verb goes to the end, and it is set off by commas."
       },
       {
-       "fa": "جنس و تعداد ضمیر از اسمِ قبل می‌آید؛ حالتش از نقشش در جمله‌ی موصولی:",
-       "en": "The pronoun takes its gender and number from the noun before it, and its case from its role in the relative clause:"
+       "de": "Der Film, **den** wir gesehen haben, war lustig.",
+       "fa": "فیلمی که دیدیم خنده‌دار بود.",
+       "en": "The film we saw was funny."
+      },
+      {
+       "fa": "قدم ۱: جنس و تعداد ضمیر از اسمِ قبل می‌آید. قدم ۲: حالتش از نقشش در جمله‌ی موصولی.",
+       "en": "Step 1: the gender and number of the pronoun come from the noun before it. Step 2: its case comes from its role in the relative clause."
       },
       {
        "de": "Der Mann, **der** dort steht, ist mein Chef.",
@@ -725,6 +729,96 @@
          "de": "dem",
          "fa": "بعد از helfen: Dativ",
          "en": "after helfen: dative"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Kasus kommt nicht vom Nomen",
+     "headingFA": "حالت از اسم نمی‌آید",
+     "headingEN": "The case does not come from the noun",
+     "bodyDE": "Häufiger Fehler: Man übernimmt den Kasus des Nomens. Frage immer das Verb im Relativsatz: Ich sehe wen? Also den.",
+     "teile": [
+      {
+       "fa": "اشتباه رایج این است که حالت را از اسم کپی کنیم. از فعلِ جمله‌ی موصولی بپرس چه حالتی می‌خواهد.",
+       "en": "A common mistake is to copy the case from the noun. Ask the verb in the relative clause which case it needs."
+      },
+      {
+       "de": "Das ist der Mann, **den** ich sehe.",
+       "fa": "این همان مردی است که می‌بینم.",
+       "en": "That's the man I see.",
+       "richtig": true
+      },
+      {
+       "de": "Das ist der Mann, **der** ich sehe.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Das ist die Kollegin, **der** ich geholfen habe.",
+       "fa": "این همان همکاری است که به او کمک کرده‌ام.",
+       "en": "This is the colleague I helped.",
+       "analyse": [
+        {
+         "de": "der",
+         "fa": "helfen با Dativ، مؤنث",
+         "en": "helfen takes the dative, feminine"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "dessen und deren",
+     "headingFA": "مالِ او: dessen و deren",
+     "headingEN": "dessen and deren",
+     "bodyDE": "Im Genitiv heißt das Relativpronomen dessen (maskulin, neutrum) oder deren (feminin, Plural). Danach steht das Nomen ohne Artikel.",
+     "teile": [
+      {
+       "fa": "برای «که مالِ او» dessen یا deren می‌آید. اسم بعد از آن آرتیکل ندارد.",
+       "en": "dessen or deren means \"whose\". The noun after it has no article."
+      },
+      {
+       "de": "Der Mann, **dessen** Auto rot ist, wohnt hier.",
+       "fa": "مردی که ماشینش قرمز است اینجا زندگی می‌کند.",
+       "en": "The man whose car is red lives here."
+      },
+      {
+       "de": "Die Frau, **deren** Sohn krank ist, ruft an.",
+       "fa": "خانمی که پسرش مریض است زنگ می‌زند.",
+       "en": "The woman whose son is ill is calling."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Mit Präposition",
+     "headingFA": "با حرف اضافه",
+     "headingEN": "With a preposition",
+     "bodyDE": "Hat das Verb eine Präposition, steht sie vor dem Relativpronomen und bestimmt den Kasus: die Firma, für die ich arbeite. Im Plural Dativ heißt es denen.",
+     "teile": [
+      {
+       "fa": "حرف اضافه قبل از ضمیر می‌آید و حالت را تعیین می‌کند.",
+       "en": "The preposition stands before the pronoun and decides the case."
+      },
+      {
+       "de": "Die Firma, **für die** ich arbeite, ist klein.",
+       "fa": "شرکتی که برایش کار می‌کنم کوچک است.",
+       "en": "The company I work for is small."
+      },
+      {
+       "de": "Die Freunde, **mit denen** ich reise, sind nett.",
+       "fa": "دوستانی که با آن‌ها سفر می‌کنم مهربان‌اند.",
+       "en": "The friends I travel with are nice.",
+       "analyse": [
+        {
+         "de": "denen",
+         "fa": "Dativ جمع",
+         "en": "dative plural"
         }
        ]
       }
@@ -837,8 +931,9 @@
     }
    ],
    "relatedSlugs": [
+    "relativsaetze-was-wer-wo",
     "demonstrativpronomen",
-    "praepositionalergaenzung"
+    "verb-praep-relativsatz"
    ],
    "exerciseSlugs": [
     "ex-relsaetze-1",
@@ -984,6 +1079,239 @@
     "ex-es-2",
     "ex-es-3",
     "ex-es-4"
+   ]
+  },
+  {
+   "id": "relativsaetze-was-wer-wo",
+   "slug": "relativsaetze-was-wer-wo",
+   "titleDE": "Relativsätze mit was, wer und wo",
+   "titleFA": "جمله‌ی موصولی با was، wer و wo",
+   "titleEN": "Relative Clauses with was, wer and wo",
+   "levels": [
+    "B1"
+   ],
+   "category": "pronomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "alles, was",
+     "headingFA": "هر چیزی که: was",
+     "headingEN": "alles, was",
+     "bodyDE": "Nach alles, etwas, nichts, vieles und das steht das Relativpronomen was, nicht das.",
+     "teile": [
+      {
+       "fa": "بعد از alles، etwas، nichts، vieles و das ضمیر موصولی was است.",
+       "en": "After alles, etwas, nichts, vieles and das the relative pronoun is was."
+      },
+      {
+       "de": "Das ist alles, **was** ich weiß.",
+       "fa": "این همه‌ی چیزی است که می‌دانم.",
+       "en": "That is all I know."
+      },
+      {
+       "de": "Es gibt nichts, **was** ihm gefällt.",
+       "fa": "هیچ چیزی نیست که از آن خوشش بیاید.",
+       "en": "There is nothing he likes."
+      },
+      {
+       "de": "Das ist alles, **das** ich weiß.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "was bezieht sich auf den ganzen Satz",
+     "headingFA": "was برای کل جمله",
+     "headingEN": "was for the whole sentence",
+     "bodyDE": "was kann sich auch auf den ganzen Satz davor beziehen: Er kommt nicht, was ich schade finde.",
+     "teile": [
+      {
+       "fa": "گاهی was به کل جمله‌ی قبل برمی‌گردد، نه به یک اسم.",
+       "en": "Sometimes was refers to the whole clause before it, not to a noun."
+      },
+      {
+       "de": "Er hat angerufen, **was** mich sehr gefreut hat.",
+       "fa": "او زنگ زد که خیلی خوشحالم کرد.",
+       "en": "He called, which made me very happy."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "wer: jeder, der",
+     "headingFA": "هر کس که: wer",
+     "headingEN": "wer: whoever",
+     "bodyDE": "wer und was können ohne Bezugswort stehen. wer bedeutet „jeder, der“, was bedeutet „alles, was“. Der Nebensatz steht dann meist zuerst.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی wer بدون اسم می‌آید و یعنی «هر کس که». جمله‌اش معمولاً اول می‌آید و بعد از ویرگول فعل است.",
+       "en": "wer stands without a noun and means \"whoever\". Its clause usually comes first, and the verb follows the comma."
+      },
+      {
+       "de": "**Wer** will, **kann** mitkommen.",
+       "fa": "هر کس بخواهد می‌تواند بیاید.",
+       "en": "Whoever wants to can come along."
+      },
+      {
+       "de": "**Was** du sagst, **stimmt**.",
+       "fa": "چیزی که می‌گویی درست است.",
+       "en": "What you say is right."
+      },
+      {
+       "fa": "اگر حالت دو جمله فرق کند، der، den یا dem دوباره می‌آید.",
+       "en": "If the case is different in the two clauses, der, den or dem is added."
+      },
+      {
+       "de": "**Wer** fragt, **dem** helfe ich gern.",
+       "fa": "هر کس بپرسد، با کمال میل به او کمک می‌کنم.",
+       "en": "I'm happy to help anyone who asks."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "wo und woher: Orte",
+     "headingFA": "برای جا: wo",
+     "headingEN": "wo and woher: places",
+     "bodyDE": "Bei Orten kann statt in + Relativpronomen auch wo stehen. Nach Städte- und Ländernamen ohne Artikel steht immer wo.",
+     "teile": [
+      {
+       "fa": "برای جا می‌توان به‌جای in der از wo استفاده کرد.",
+       "en": "For places you can use wo instead of in der."
+      },
+      {
+       "de": "Die Stadt, **in der** ich wohne, ist klein.",
+       "fa": "شهری که در آن زندگی می‌کنم کوچک است.",
+       "en": "The town I live in is small."
+      },
+      {
+       "de": "Die Stadt, **wo** ich wohne, ist klein.",
+       "fa": "شهری که آنجا زندگی می‌کنم کوچک است.",
+       "en": "The town where I live is small."
+      },
+      {
+       "fa": "بعد از اسم شهر یا کشور بدون آرتیکل فقط wo درست است.",
+       "en": "After the name of a town or country without an article only wo is correct."
+      },
+      {
+       "de": "Sie zieht nach Wien, **wo** ihre Schwester wohnt.",
+       "fa": "او به وین می‌رود، جایی که خواهرش زندگی می‌کند.",
+       "en": "She's moving to Vienna, where her sister lives."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "welcher statt der",
+     "headingFA": "welcher به‌جای der",
+     "headingEN": "welcher instead of der",
+     "bodyDE": "welcher, welche, welches bedeuten dasselbe wie der, die, das. Man findet sie in Texten, wenn der oder die sonst doppelt stünde. Im Gespräch klingen sie steif.",
+     "teile": [
+      {
+       "fa": "شکل‌های welcher، welche و welches همان معنی der، die و das را دارند، ولی نوشتاری و کمترند.",
+       "en": "welcher, welche and welches mean the same as der, die and das but are written style and less common."
+      },
+      {
+       "de": "Die, **welche** die Prüfung bestehen, feiern.",
+       "fa": "کسانی که در امتحان قبول می‌شوند جشن می‌گیرند.",
+       "en": "Those who pass the exam celebrate."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Alles, was er erzählt, ist wahr.",
+     "meaningFA": "هر چه تعریف می‌کند راست است.",
+     "meaningEN": "Everything he says is true."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich habe etwas gefunden, was dir gehört.",
+     "meaningFA": "چیزی پیدا کرده‌ام که مال توست.",
+     "meaningEN": "I've found something that belongs to you."
+    },
+    {
+     "id": "ex-3",
+     "german": "Wer zu spät kommt, muss warten.",
+     "meaningFA": "هر کس دیر بیاید باید منتظر بماند.",
+     "meaningEN": "Anyone who comes late has to wait."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie hat die Prüfung bestanden, was uns alle freut.",
+     "meaningFA": "او در امتحان قبول شد که همه‌ی ما را خوشحال می‌کند.",
+     "meaningEN": "She passed the exam, which makes us all happy."
+    },
+    {
+     "id": "ex-5",
+     "german": "Das Café, wo wir uns getroffen haben, ist zu.",
+     "meaningFA": "کافه‌ای که در آن همدیگر را دیدیم بسته است.",
+     "meaningEN": "The café where we met is closed."
+    },
+    {
+     "id": "ex-6",
+     "german": "Er fährt nach Graz, wo er studiert hat.",
+     "meaningFA": "او به Graz می‌رود، جایی که درس خوانده است.",
+     "meaningEN": "He's going to Graz, where he studied."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "was, wer oder wo?",
+     "titleFA": "کدام یکی؟",
+     "titleEN": "Which one?",
+     "style": "simple",
+     "columns": [
+      "Wann?",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "was",
+       "cells": [
+        "nach alles, etwas, nichts, das",
+        "alles, was ich weiß"
+       ]
+      },
+      {
+       "rowLabel": "was",
+       "cells": [
+        "für den ganzen Satz",
+        "…, was mich freut."
+       ]
+      },
+      {
+       "rowLabel": "wer",
+       "cells": [
+        "ohne Nomen, für Personen",
+        "Wer will, kann mitkommen."
+       ]
+      },
+      {
+       "rowLabel": "wo",
+       "cells": [
+        "für Orte",
+        "die Stadt, wo ich wohne"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "relativpronomen-relativsaetze"
+   ],
+   "exerciseSlugs": [
+    "ex-relwas-1",
+    "ex-relwas-2",
+    "ex-relwas-3",
+    "ex-relwas-4"
    ]
   }
  ],
@@ -1368,9 +1696,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Das ist die Firma. Ihre Produkte sind sehr bekannt.",
-    "instructionDE": "Mit 'deren' verbinden.",
-    "instructionFA": "با «deren» وصل کن.",
-    "instructionEN": "Connect with 'deren'.",
+    "instructionDE": "Mit 'deren' verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «deren» وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'deren'. Write the whole sentence.",
     "correctAnswer": "Das ist die Firma, deren Produkte sehr bekannt sind."
    },
    "explanationAfterAnswerDE": "'deren' ersetzt einen possessiven Bezug (Genitiv).",
@@ -1697,6 +2025,126 @@
     {
      "fa": "با «Sie» فعل مثل حالت wir صرف می‌شود: «kommen».",
      "en": "With 'Sie' the verb takes the same form as with 'wir': 'kommen'."
+    }
+   ]
+  },
+  {
+   "id": "ex-relwas-1",
+   "lessonSlug": "relativsaetze-was-wer-wo",
+   "type": "multipleChoice",
+   "promptDE": "Ich glaube nichts, ___ er sagt.",
+   "promptFA": "هیچ چیزی را که می‌گوید باور نمی‌کنم. کدام درست است؟",
+   "promptEN": "I don't believe anything he says. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das",
+     "was",
+     "wo"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "nichts, was",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "nichts, was",
+       "fa": "بعد از nichts همیشه was",
+       "en": "was after nichts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-relwas-2",
+   "lessonSlug": "relativsaetze-was-wer-wo",
+   "type": "multipleChoice",
+   "promptDE": "___ Fragen hat, soll sich melden.",
+   "promptFA": "هر کس سؤال دارد، خبر بدهد. کدام درست است؟",
+   "promptEN": "Anyone who has questions should get in touch. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Was",
+     "Der",
+     "Wer"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "wer",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wer",
+       "fa": "هر کس که",
+       "en": "whoever"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-relwas-3",
+   "lessonSlug": "relativsaetze-was-wer-wo",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به برلین می‌رویم، جایی که عمویم زندگی می‌کند.)",
+   "promptEN": "Complete with the correct form. (Meaning: We're going to Berlin, where my uncle lives.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir fahren nach Berlin, ___ mein Onkel lebt.",
+    "correctAnswer": "wo",
+    "alternatives": [
+     "das",
+     "was"
+    ]
+   },
+   "explanationAfterAnswerDE": "wo",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wo",
+       "fa": "بعد از اسم شهر",
+       "en": "after the name of a town"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-relwas-4",
+   "lessonSlug": "relativsaetze-was-wer-wo",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: این چیزی است که نمی‌فهمم.)",
+   "promptEN": "Form a correct sentence. (Meaning: That is something I don't understand.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ich",
+     "Das",
+     "was",
+     "etwas",
+     "nicht",
+     "verstehe",
+     "ist"
+    ],
+    "correctSentence": "Das ist etwas, was ich nicht verstehe."
+   },
+   "explanationAfterAnswerDE": "etwas, was",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "etwas, was",
+       "fa": "بعد از etwas",
+       "en": "after etwas"
+      }
+     ]
     }
    ]
   }

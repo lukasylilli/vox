@@ -254,7 +254,6 @@ class AppL10n {
       'sort_sentence'       : 'جمله را مرتب کن:',
       'play_piece'          : 'پخش قطعه',
       // Grammar screen titles
-      'nvv_grammar_title'        : 'قواعد گرامری NVV',
       'oesd_b2_grammar_title'    : 'آموزش آزمون ÖSD B2',
       'oesd_c1_grammar_title'    : 'آموزش آزمون ÖSD C1',
       'goethe_b2_grammar_title'  : 'آموزش آزمون Goethe B2',
@@ -1289,7 +1288,6 @@ class AppL10n {
       'sort_sentence'       : 'Sort the sentence:',
       'play_piece'          : 'Play clip',
       // Grammar screen titles
-      'nvv_grammar_title'        : 'NVV Grammar',
       'oesd_b2_grammar_title'    : 'ÖSD B2 exam guide',
       'oesd_c1_grammar_title'    : 'ÖSD C1 exam guide',
       'goethe_b2_grammar_title'  : 'Goethe B2 exam guide',

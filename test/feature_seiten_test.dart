@@ -27,7 +27,6 @@ import 'package:vox/features/grammatik/controllers/grammar_catalog_controller.da
 import 'package:vox/features/grammatik/screens/deck_grammatik_screen.dart';
 import 'package:vox/features/fragen/screens/fragen_screen.dart';
 import 'package:vox/features/konnektoren/controllers/konnektoren_controller.dart';
-import 'package:vox/features/konnektoren/screens/konnektoren_grammar_screen.dart';
 import 'package:vox/features/modalverben/controllers/modalverben_controller.dart';
 import 'package:vox/features/positionsverben/controllers/positionsverben_controller.dart';
 import 'package:vox/features/grammatik/screens/grammar_topic_screen.dart';
@@ -67,7 +66,6 @@ void main() {
     final quelle = ProviderContainer();
     await _laden(quelle, 'konnektoren', konnektorenProvider);
     await _laden(quelle, 'konnektoren_rich', konnektorenRichProvider);
-    await _laden(quelle, 'konnektoren_grammar', konnektorenGrammarProvider);
     await _laden(quelle, 'dativ_verben', dativVerbenProvider);
     final katalog = await quelle.read(grammatikKatalogProvider.future);
     _fest.add(grammatikKatalogProvider.overrideWith((ref) => katalog));
@@ -92,7 +90,6 @@ void main() {
     for (final name in const [
       'konnektoren',
       'konnektoren_rich',
-      'konnektoren_grammar',
       'dativ_verben',
       'reflexiv_verben',
       'trennbar_verben',
@@ -115,10 +112,11 @@ void main() {
 
   group('Seiten — bauen sich ohne Ausnahme auf', () {
     final seiten = <String, Widget Function()>{
-      'Konnektoren · Grammatik': () => const KonnektorenGrammarScreen(),
+      'Konnektoren · Grammatik': () =>
+          const DeckGrammatikScreen(deckId: 'konnektoren'),
       'Dativ-Verben · Grammatik': () =>
           const DeckGrammatikScreen(deckId: 'dativ_verben'),
-      'NVV · Grammatik': () => const GrammarTopicScreen(topicId: 'nvv'),
+      'NVV · Grammatik': () => const DeckGrammatikScreen(deckId: 'nvv'),
       'Reflexive Verben · Grammatik': () =>
           const DeckGrammatikScreen(deckId: 'reflexiv_verben'),
       'Trennbare Verben · Grammatik': () =>

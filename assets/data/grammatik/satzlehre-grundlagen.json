@@ -156,22 +156,21 @@
    "titleFA": "حروف ربط هم‌پایه‌ساز",
    "titleEN": "Coordinating Conjunctions",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "satzlehre",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Die koordinierenden Konjunktionen (und, oder, aber, denn, sondern) verbinden zwei gleichrangige Hauptsätze, ohne die Wortstellung im zweiten Satz zu verändern (Verb bleibt an Position 2).",
+     "headingDE": "Position 0: Nichts ändert sich",
+     "headingFA": "جایگاه صفر: چیزی عوض نمی‌شود",
+     "headingEN": "Position 0: nothing changes",
+     "bodyDE": "Die koordinierenden Konjunktionen (und, oder, aber, denn, sondern, doch) verbinden zwei gleichrangige Hauptsätze. Sie stehen zwischen den Sätzen und zählen nicht als Satzglied. Das Verb bleibt an Position 2.",
      "teile": [
       {
-       "fa": "این حرف‌های ربط دو جمله‌ی اصلی را به هم وصل می‌کنند. ترتیب کلمه‌ها عوض نمی‌شود:",
-       "en": "These conjunctions join two main clauses. The word order does not change:"
+       "fa": "این حرف‌های ربط دو جمله‌ی اصلی را به هم وصل می‌کنند. بین دو جمله می‌ایستند و جزو هیچ‌کدام حساب نمی‌شوند؛ برای همین فعل در جای دوم می‌ماند.",
+       "en": "These conjunctions join two main clauses. They stand between the clauses and do not count as part of either, so the verb stays in second position."
       },
       {
        "analyse": [
@@ -199,6 +198,11 @@
          "de": "sondern",
          "fa": "بلکه",
          "en": "but rather"
+        },
+        {
+         "de": "doch",
+         "fa": "اما، بیشتر نوشتاری",
+         "en": "but, mostly written"
         }
        ]
       },
@@ -213,18 +217,115 @@
          "en": "the verb stays in second position"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "aber oder sondern?",
+     "headingFA": "کدام یکی: aber یا sondern؟",
+     "headingEN": "aber or sondern?",
+     "bodyDE": "aber stellt zwei Dinge nebeneinander, beide stimmen. sondern steht nur nach nicht, kein oder nie und ersetzt das Falsche durch das Richtige.",
+     "teile": [
+      {
+       "fa": "با aber هر دو چیز درست‌اند و کنار هم می‌ایستند.",
+       "en": "With aber both things are true and stand side by side."
+      },
+      {
+       "de": "Die Wohnung ist klein, **aber** gemütlich.",
+       "fa": "خانه کوچک است، اما دنج.",
+       "en": "The flat is small but cosy."
+      },
+      {
+       "fa": "کلمه‌ی sondern فقط بعد از nicht، kein یا nie می‌آید. چیز نادرست را با چیز درست عوض می‌کند.",
+       "en": "sondern comes only after nicht, kein or nie. It replaces the wrong thing with the right one."
+      },
+      {
+       "de": "Das ist nicht mein Handy, **sondern** das von Anna.",
+       "fa": "این موبایل من نیست، بلکه مال آناست.",
+       "en": "This isn't my phone but Anna's."
+      },
+      {
+       "de": "Er ist nicht faul, **sondern** müde.",
+       "fa": "تنبل نیست، بلکه خسته است.",
+       "en": "He isn't lazy, he's tired."
+      },
+      {
+       "de": "Wir fahren nicht mit dem Auto, **sondern** mit dem Zug.",
+       "fa": "ما با ماشین نمی‌رویم، بلکه با قطار.",
+       "en": "We are not going by car but by train."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nach einer Negation passt manchmal auch aber",
+     "headingFA": "بعد از منفی گاهی aber هم درست است",
+     "headingEN": "After a negation aber is sometimes right too",
+     "bodyDE": "Ersetzt der zweite Teil den ersten nicht, bleibt es bei aber: Er ist nicht reich, aber glücklich. „Glücklich“ ist kein Ersatz für „reich“.",
+     "teile": [
+      {
+       "fa": "اگر بخش دوم جای بخش اول را نمی‌گیرد، aber می‌ماند. خوشحال بودن جای پولدار بودن را نمی‌گیرد؛ فقط کنارش می‌آید.",
+       "en": "If the second part does not replace the first, use aber. Being happy does not replace being rich; it is just added."
+      },
+      {
+       "de": "Er ist nicht reich, **aber** glücklich.",
+       "fa": "پولدار نیست، ولی خوشحال است.",
+       "en": "He isn't rich, but he is happy."
+      },
+      {
+       "fa": "این سؤال کمک می‌کند: آیا بخش دوم اصلاحِ بخش اول است؟ اگر بله، sondern.",
+       "en": "This question helps: does the second part correct the first? If so, use sondern."
       },
       {
        "de": "Er kommt nicht heute, **sondern** morgen.",
        "fa": "امروز نه، بلکه فردا می‌آید.",
-       "en": "He is not coming today but tomorrow.",
+       "en": "He's not coming today but tomorrow.",
        "analyse": [
         {
          "de": "sondern",
-         "fa": "بعد از منفی",
-         "en": "after a negative"
+         "fa": "فردا جای امروز را می‌گیرد",
+         "en": "tomorrow replaces today"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Komma und die Stelle von aber",
+     "headingFA": "ویرگول و جای aber",
+     "headingEN": "The comma and the place of aber",
+     "bodyDE": "Vor aber, denn, sondern und doch steht ein Komma, vor und und oder ist es nicht nötig. aber kann auch in der Mitte des Satzes stehen: Er kommt aber später. Nach aber steht kein Komma.",
+     "teile": [
+      {
+       "fa": "قبل از aber، denn، sondern و doch ویرگول می‌آید. قبل از und و oder لازم نیست.",
+       "en": "A comma goes before aber, denn, sondern and doch. It is not needed before und and oder."
+      },
+      {
+       "fa": "کلمه‌ی aber وسط جمله هم می‌آید.",
+       "en": "aber can also stand in the middle of the clause."
+      },
+      {
+       "de": "Anna ist schon da. Er kommt **aber** später.",
+       "fa": "آنا اینجاست، اما او دیرتر می‌آید.",
+       "en": "Anna is already here, but he is coming later."
+      },
+      {
+       "fa": "بعد از aber هرگز ویرگول نگذار.",
+       "en": "Never put a comma after aber."
+      },
+      {
+       "de": "**Aber** er kommt.",
+       "fa": "اما او می‌آید.",
+       "en": "But he is coming.",
+       "richtig": true
+      },
+      {
+       "de": "Aber, er kommt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -270,57 +371,79 @@
    "tables": [
     {
      "id": "table-1",
-     "titleDE": "Die fünf koordinierenden Konjunktionen",
-     "titleFA": "پنج حرف ربط هم‌پایه‌ساز",
-     "titleEN": "The Five Coordinating Conjunctions",
+     "titleDE": "Konjunktionen auf Position 0",
+     "titleFA": "حرف‌های ربط در جایگاه صفر",
+     "titleEN": "Conjunctions in position 0",
      "style": "simple",
      "columns": [
-      "Konjunktion",
-      "Bedeutung"
+      "Bedeutung",
+      "Komma davor?",
+      "Wann?"
      ],
      "rows": [
       {
        "rowLabel": "und",
        "cells": [
-        "پیوند ساده"
+        "و · and",
+        "nicht nötig",
+        "etwas kommt dazu"
        ]
       },
       {
        "rowLabel": "oder",
        "cells": [
-        "انتخاب"
+        "یا · or",
+        "nicht nötig",
+        "eine Wahl"
        ]
       },
       {
        "rowLabel": "aber",
        "cells": [
-        "تضاد"
+        "اما · but",
+        "ja",
+        "beides stimmt"
        ]
       },
       {
        "rowLabel": "denn",
        "cells": [
-        "دلیل"
+        "چون · because",
+        "ja",
+        "der Grund"
        ]
       },
       {
        "rowLabel": "sondern",
        "cells": [
-        "جایگزینی بعد از نفی"
+        "بلکه · but rather",
+        "ja",
+        "nur nach nicht, kein, nie"
+       ]
+      },
+      {
+       "rowLabel": "doch",
+       "cells": [
+        "اما · but",
+        "ja",
+        "meist geschrieben"
        ]
       }
      ]
     }
    ],
    "relatedSlugs": [
-    "satzverbindende-adverbien",
-    "nebensaetze-einfuehrung"
+    "und-oder-aber-denn",
+    "drei-positionen",
+    "zweiteilige-konnektoren"
    ],
    "exerciseSlugs": [
     "ex-konj-1",
     "ex-konj-2",
     "ex-konj-3",
-    "ex-konj-4"
+    "ex-konj-4",
+    "ex-konj-5",
+    "ex-konj-6"
    ]
   },
   {
@@ -330,46 +453,26 @@
    "titleFA": "قیدهای ربطی",
    "titleEN": "Connecting Adverbs",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "satzlehre",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Satzverbindende Adverbien (deshalb, trotzdem, außerdem, dann, also) verbinden zwei Hauptsätze logisch, verhalten sich aber wie normale Adverbien: sie können an Position 1 stehen, wodurch das Verb an Position 2 folgt.",
+     "headingDE": "Position 1 oder Mitte",
+     "headingFA": "جای اول یا وسط",
+     "headingEN": "Position 1 or the middle",
+     "bodyDE": "Satzverbindende Adverbien (deshalb, trotzdem, außerdem, dann, also) verbinden zwei Hauptsätze logisch. Sie können auf Position 1 stehen, dann folgt das Verb, oder in der Mitte.",
      "teile": [
       {
        "fa": "این قیدها دو جمله‌ی اصلی را از نظر معنی به هم وصل می‌کنند. اگر اول بیایند، فعل درست بعد از آن‌هاست:",
-       "en": "These adverbs link the meaning of two main clauses. If they come first, the verb follows immediately:"
-      },
-      {
-       "de": "Ich bin krank. **Deshalb bleibe** ich zu Hause.",
-       "fa": "مریضم. برای همین در خانه می‌مانم.",
-       "en": "I'm ill. That's why I'm staying at home.",
-       "analyse": [
-        {
-         "de": "deshalb",
-         "fa": "برای همین",
-         "en": "that's why"
-        }
-       ]
+       "en": "These adverbs link two main clauses in meaning. If they come first, the verb follows directly:"
       },
       {
        "de": "Es regnet. **Trotzdem gehen** wir raus.",
        "fa": "باران می‌بارد. با این حال بیرون می‌رویم.",
-       "en": "It's raining. We're going out anyway.",
-       "analyse": [
-        {
-         "de": "trotzdem",
-         "fa": "با این حال",
-         "en": "nevertheless"
-        }
-       ]
+       "en": "It's raining. We're going out anyway."
       },
       {
        "fa": "وسط جمله هم می‌آیند:",
@@ -378,7 +481,129 @@
       {
        "de": "Ich bleibe **deshalb** zu Hause.",
        "fa": "برای همین در خانه می‌مانم.",
-       "en": "That's why I'm staying at home."
+       "en": "So I'm staying at home."
+      },
+      {
+       "fa": "بین دو جمله نقطه، نقطه‌ویرگول یا ویرگول می‌آید.",
+       "en": "Put a full stop, a semicolon or a comma between the two clauses."
+      },
+      {
+       "de": "Ich bin müde, **deshalb gehe** ich schlafen.",
+       "fa": "خسته‌ام، برای همین می‌روم بخوابم.",
+       "en": "I'm tired, so I'm going to bed."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Noch etwas dazu: außerdem",
+     "headingFA": "یک نکته‌ی اضافه: außerdem",
+     "headingEN": "Adding something: außerdem",
+     "bodyDE": "außerdem fügt einen neuen Punkt hinzu und passt überall. zudem ist formeller. darüber hinaus betont den neuen Punkt. ebenfalls heißt „auch“, dazu heißt „zusätzlich“.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی außerdem یعنی «علاوه بر این» و همه‌جا درست است.",
+       "en": "außerdem means \"besides\" and is right everywhere."
+      },
+      {
+       "de": "Der Kurs ist gut. **Außerdem** ist er billig.",
+       "fa": "دوره خوب است. علاوه بر این ارزان است.",
+       "en": "The course is good. Besides, it is cheap."
+      },
+      {
+       "de": "Die Wohnung ist hell. **Außerdem** liegt sie zentral.",
+       "fa": "خانه نورگیر است. علاوه بر این در مرکز شهر است.",
+       "en": "The flat is bright. Besides, it is central."
+      },
+      {
+       "de": "Sie arbeitet viel. **Darüber hinaus** studiert sie noch.",
+       "fa": "او زیاد کار می‌کند. فراتر از آن، هنوز درس هم می‌خواند.",
+       "en": "She works a lot. On top of that she is also studying."
+      },
+      {
+       "de": "Mein Freund kommt **ebenfalls** aus dem Iran.",
+       "fa": "دوست من هم اهل ایران است.",
+       "en": "My friend is from Iran too."
+      },
+      {
+       "fa": "چند کلمه‌ی دیگر برای اضافه کردن:",
+       "en": "More words for adding something:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "zudem",
+         "fa": "علاوه بر این، رسمی‌تر",
+         "en": "besides, more formal"
+        },
+        {
+         "de": "ebenso",
+         "fa": "به همان اندازه، همان‌طور",
+         "en": "just as, likewise"
+        },
+        {
+         "de": "dazu",
+         "fa": "به همراه آن، علاوه بر آن",
+         "en": "with it, in addition"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "also und sonst",
+     "headingFA": "پس و وگرنه: also و sonst",
+     "headingEN": "also and sonst",
+     "bodyDE": "also zieht einen Schluss: „so, therefore“. sonst nennt, was andernfalls passiert.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی also یعنی «پس». sonst یعنی «وگرنه». بعد از هر دو فعل می‌آید.",
+       "en": "also means \"so\". sonst means \"otherwise\". The verb follows both."
+      },
+      {
+       "de": "Der Laden ist zu, **also gehen** wir nach Hause.",
+       "fa": "مغازه بسته است، پس به خانه می‌رویم.",
+       "en": "The shop is closed, so we're going home."
+      },
+      {
+       "de": "Beeil dich, **sonst verpassen** wir den Zug.",
+       "fa": "عجله کن، وگرنه قطار را از دست می‌دهیم.",
+       "en": "Hurry up, otherwise we will miss the train."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "nämlich, jedoch, doch: die Ausnahmen",
+     "headingFA": "استثناها: nämlich، jedoch، doch",
+     "headingEN": "The exceptions: nämlich, jedoch, doch",
+     "bodyDE": "nämlich nennt den Grund und steht nie am Satzanfang. jedoch und doch erlauben zwei Stellungen: jedoch kam er nicht oder jedoch er kam nicht. Die erste ist häufiger.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی nämlich دلیل را می‌گوید، ولی هیچ‌وقت اول جمله نمی‌آید.",
+       "en": "nämlich gives the reason but never comes first."
+      },
+      {
+       "de": "Ich bleibe hier. Ich bin **nämlich** müde.",
+       "fa": "اینجا می‌مانم، آخر خسته‌ام.",
+       "en": "I'm staying here. I'm tired, you see.",
+       "richtig": true
+      },
+      {
+       "de": "Ich bleibe hier. **Nämlich** ich bin müde.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "بعد از jedoch و doch دو ترتیب درست است. فعل بلافاصله، رایج‌تر است.",
+       "en": "After jedoch and doch two orders are correct. The verb straight after it is more common."
+      },
+      {
+       "de": "Wir warteten lange, **jedoch kam** er nicht.",
+       "fa": "مدت زیادی منتظر ماندیم، اما او نیامد.",
+       "en": "We waited a long time, but he didn't come."
       }
      ]
     }
@@ -421,9 +646,67 @@
      "meaningEN": "We had little time, yet we managed everything."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Adverbien nach Bedeutung",
+     "titleFA": "قیدها بر اساس معنی",
+     "titleEN": "Adverbs by meaning",
+     "style": "simple",
+     "columns": [
+      "Adverbien",
+      "Bedeutung"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Folge",
+       "cells": [
+        "deshalb, deswegen, daher, darum, also",
+        "نتیجه · result"
+       ]
+      },
+      {
+       "rowLabel": "Gegengrund",
+       "cells": [
+        "trotzdem, dennoch",
+        "با این حال · nevertheless"
+       ]
+      },
+      {
+       "rowLabel": "Gegensatz",
+       "cells": [
+        "jedoch, allerdings, dagegen, hingegen",
+        "در مقابل · contrast"
+       ]
+      },
+      {
+       "rowLabel": "Zusatz",
+       "cells": [
+        "außerdem, zudem, darüber hinaus, ebenfalls",
+        "اضافه · addition"
+       ]
+      },
+      {
+       "rowLabel": "Zeit",
+       "cells": [
+        "zuerst, dann, danach, schließlich",
+        "زمان · time"
+       ]
+      },
+      {
+       "rowLabel": "sonst",
+       "cells": [
+        "sonst, andernfalls",
+        "وگرنه · otherwise"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
-    "konjunktionen"
+    "deshalb-trotzdem-dann",
+    "konjunktionen",
+    "konnektoren-schriftsprache"
    ],
    "exerciseSlugs": [
     "ex-satzverb-1",
@@ -594,36 +877,161 @@
    "titleFA": "مقدمهٔ جملات وابسته (Nebensätze)",
    "titleEN": "Introduction to Subordinate Clauses",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "satzlehre",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Nebensätze werden von einer subordinierenden Konjunktion (weil, dass, wenn, obwohl usw.) eingeleitet und stehen nicht allein. Das konjugierte Verb steht immer am Ende. Sie können vor oder nach dem Hauptsatz stehen.",
+     "headingDE": "Das Verb geht ans Ende",
+     "headingFA": "فعل به آخر می‌رود",
+     "headingEN": "The verb goes to the end",
+     "bodyDE": "Nebensätze werden von einer subordinierenden Konjunktion (weil, dass, wenn, obwohl usw.) eingeleitet und stehen nicht allein. Das konjugierte Verb steht immer am Ende.",
      "teile": [
       {
-       "fa": "جمله‌ی وابسته با کلمه‌ای مثل weil، dass، wenn یا obwohl شروع می‌شود و تنها نمی‌آید. فعل صرف‌شده همیشه آخر است:",
-       "en": "A subordinate clause starts with a word like weil, dass, wenn or obwohl and cannot stand alone. The conjugated verb is always at the end:"
+       "fa": "جمله‌ی وابسته (Nebensatz) با کلمه‌ای مثل weil، dass، wenn یا obwohl شروع می‌شود و تنها نمی‌آید. فعل صرف‌شده همیشه آخر است.",
+       "en": "A subordinate clause (Nebensatz) starts with a word like weil, dass, wenn or obwohl and never stands alone. The conjugated verb is always at the end."
       },
       {
        "de": "Ich komme später, **weil** ich noch **arbeite**.",
        "fa": "دیرتر می‌آیم، چون هنوز کار می‌کنم.",
-       "en": "I'll come later because I'm still working."
+       "en": "I'm coming later because I'm still working."
       },
       {
-       "fa": "می‌تواند اول هم بیاید. آن‌وقت جمله‌ی اصلی با فعل شروع می‌شود:",
-       "en": "It can also come first. Then the main clause starts with the verb:"
+       "de": "Ich komme später, weil ich **arbeite** noch.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "قبل از کلمه‌ی ربط همیشه ویرگول می‌آید.",
+       "en": "There is always a comma before the connector."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Nebensatz kommt zuerst",
+     "headingFA": "جمله‌ی وابسته اول می‌آید",
+     "headingEN": "The subordinate clause comes first",
+     "bodyDE": "Der Nebensatz kann vor oder nach dem Hauptsatz stehen. Steht er zuerst, beginnt der Hauptsatz nach dem Komma mit dem Verb.",
+     "teile": [
+      {
+       "fa": "جمله‌ی وابسته می‌تواند اول بیاید. آن‌وقت جمله‌ی اصلی بعد از ویرگول با فعل شروع می‌شود؛ یعنی دو فعل کنار هم می‌ایستند.",
+       "en": "The subordinate clause can come first. Then the main clause starts with the verb after the comma, so the two verbs stand side by side."
       },
       {
        "de": "**Weil** ich noch **arbeite**, **komme** ich später.",
        "fa": "چون هنوز کار می‌کنم، دیرتر می‌آیم.",
-       "en": "Because I'm still working, I'll come later."
+       "en": "Because I'm still working, I'm coming later.",
+       "analyse": [
+        {
+         "de": "arbeite, komme",
+         "fa": "فعل، ویرگول، فعل",
+         "en": "verb, comma, verb"
+        }
+       ]
+      },
+      {
+       "de": "**Obwohl** es **regnet**, **gehen** wir spazieren.",
+       "fa": "با اینکه باران می‌بارد، می‌رویم قدم بزنیم.",
+       "en": "Although it is raining, we are going for a walk."
+      },
+      {
+       "de": "Weil ich noch arbeite, **ich komme** später.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Zwei Verben im Nebensatz",
+     "headingFA": "دو فعل در جمله‌ی وابسته",
+     "headingEN": "Two verbs in the subordinate clause",
+     "bodyDE": "Bei Perfekt und Modalverb steht das konjugierte Verb ganz am Ende, Partizip und Infinitiv stehen direkt davor. Trennbare Verben schreibt man zusammen: weil der Zug um acht ankommt.",
+     "teile": [
+      {
+       "fa": "در Perfekt و با فعل وجهی، فعل صرف‌شده آخرِ آخر است. Partizip یا مصدر درست قبل از آن می‌آید.",
+       "en": "With the perfect and with modal verbs the conjugated verb comes last of all. The participle or infinitive stands right before it."
+      },
+      {
+       "de": "Ich bin müde, weil ich gestern **gearbeitet habe**.",
+       "fa": "خسته‌ام، چون دیروز کار کرده‌ام.",
+       "en": "I'm tired because I worked yesterday."
+      },
+      {
+       "de": "Er kommt später, weil er noch **arbeiten muss**.",
+       "fa": "او دیرتر می‌آید، چون هنوز باید کار کند.",
+       "en": "He is coming later because he still has to work."
+      },
+      {
+       "fa": "فعل جداشدنی در جمله‌ی وابسته یک کلمه است.",
+       "en": "A separable verb is one word in a subordinate clause."
+      },
+      {
+       "de": "Ich warte, weil der Zug gleich **ankommt**.",
+       "fa": "منتظرم، چون قطار الان می‌رسد.",
+       "en": "I'm waiting because the train is about to arrive."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Diese Wörter leiten Nebensätze ein",
+     "headingFA": "این کلمه‌ها فعل را به آخر می‌برند",
+     "headingEN": "These words send the verb to the end",
+     "bodyDE": "Lerne diese Wörter als Gruppe: weil, da, obwohl, wenn, als, bevor, nachdem, damit, sodass, dass, ob. Nach allen steht das Verb am Ende.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها را با هم یاد بگیر. بعد از همه‌شان فعل آخر می‌آید:",
+       "en": "Learn these words as a group. After all of them the verb goes to the end:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "weil, da",
+         "fa": "دلیل",
+         "en": "reason"
+        },
+        {
+         "de": "obwohl",
+         "fa": "با اینکه",
+         "en": "although"
+        },
+        {
+         "de": "wenn, falls",
+         "fa": "شرط",
+         "en": "condition"
+        },
+        {
+         "de": "als, bevor, nachdem, bis",
+         "fa": "زمان",
+         "en": "time"
+        },
+        {
+         "de": "damit",
+         "fa": "هدف",
+         "en": "purpose"
+        },
+        {
+         "de": "sodass",
+         "fa": "نتیجه",
+         "en": "result"
+        },
+        {
+         "de": "dass, ob",
+         "fa": "بعد از wissen، glauben، fragen",
+         "en": "after wissen, glauben, fragen"
+        }
+       ]
+      },
+      {
+       "de": "Ruf mich an, **sobald** du zu Hause **bist**.",
+       "fa": "به‌محض اینکه خانه رسیدی به من زنگ بزن.",
+       "en": "Call me as soon as you are home."
       }
      ]
     }
@@ -673,17 +1081,1975 @@
      "meaningEN": "I don't know if he's coming today."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Wo steht das Verb?",
+     "titleFA": "جای فعل",
+     "titleEN": "Where does the verb go?",
+     "style": "simple",
+     "columns": [
+      "Beispiel",
+      "Verb"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Hauptsatz",
+       "cells": [
+        "Ich bin müde.",
+        "Position 2"
+       ]
+      },
+      {
+       "rowLabel": "Nebensatz",
+       "cells": [
+        "…, weil ich müde bin.",
+        "am Ende"
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "…, weil ich gearbeitet habe.",
+        "habe ganz am Ende"
+       ]
+      },
+      {
+       "rowLabel": "Modalverb",
+       "cells": [
+        "…, weil ich arbeiten muss.",
+        "muss ganz am Ende"
+       ]
+      },
+      {
+       "rowLabel": "Nebensatz zuerst",
+       "cells": [
+        "Weil ich müde bin, gehe ich.",
+        "bin, gehe"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "dass-saetze",
     "konjunktionen",
-    "temporalsaetze"
+    "kausalsaetze",
+    "drei-positionen"
    ],
    "exerciseSlugs": [
     "ex-nebeneinf-1",
     "ex-nebeneinf-2",
     "ex-nebeneinf-3",
-    "ex-nebeneinf-4"
+    "ex-nebeneinf-4",
+    "ex-nebeneinf-5",
+    "ex-nebeneinf-6"
+   ]
+  },
+  {
+   "id": "und-oder-aber-denn",
+   "slug": "und-oder-aber-denn",
+   "titleDE": "und, oder, aber, denn: zwei Sätze verbinden",
+   "titleFA": "وصل کردن دو جمله: und، oder، aber، denn",
+   "titleEN": "Joining Two Sentences: und, oder, aber, denn",
+   "levels": [
+    "A1"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Vier kleine Wörter",
+     "headingFA": "چهار کلمه‌ی کوچک",
+     "headingEN": "Four small words",
+     "bodyDE": "Mit und, oder, aber und denn verbindest du zwei Sätze. und fügt etwas hinzu, oder nennt eine Wahl, aber zeigt einen Gegensatz, denn nennt den Grund.",
+     "teile": [
+      {
+       "fa": "با این چهار کلمه دو جمله را به هم وصل می‌کنیم:",
+       "en": "These four words join two sentences:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "und",
+         "fa": "و",
+         "en": "and"
+        },
+        {
+         "de": "oder",
+         "fa": "یا",
+         "en": "or"
+        },
+        {
+         "de": "aber",
+         "fa": "اما، ولی",
+         "en": "but"
+        },
+        {
+         "de": "denn",
+         "fa": "چون",
+         "en": "because"
+        }
+       ]
+      },
+      {
+       "de": "Ich komme aus dem Iran, **und** ich wohne in Wien.",
+       "fa": "اهل ایرانم و در وین زندگی می‌کنم.",
+       "en": "I come from Iran and I live in Vienna."
+      },
+      {
+       "de": "Trinkst du Tee, **oder** möchtest du Kaffee?",
+       "fa": "چای می‌خوری یا قهوه می‌خواهی؟",
+       "en": "Do you drink tea, or would you like coffee?"
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Die Wortstellung bleibt gleich",
+     "headingFA": "ترتیب کلمه‌ها عوض نمی‌شود",
+     "headingEN": "The word order stays the same",
+     "bodyDE": "Nach und, oder, aber und denn bleibt der Satz normal: zuerst das Subjekt, dann das Verb.",
+     "teile": [
+      {
+       "fa": "بعد از این کلمه‌ها جمله مثل همیشه است: اول فاعل، بعد فعل.",
+       "en": "After these words the sentence is normal: first the subject, then the verb."
+      },
+      {
+       "de": "Ich mag Tee, **aber** ich trinke lieber Kaffee.",
+       "fa": "چای دوست دارم، اما قهوه را ترجیح می‌دهم.",
+       "en": "I like tea, but I prefer coffee.",
+       "analyse": [
+        {
+         "de": "ich trinke",
+         "fa": "فاعل، بعد فعل",
+         "en": "subject, then verb"
+        }
+       ]
+      },
+      {
+       "de": "Sie bleibt zu Hause, **denn** sie ist krank.",
+       "fa": "او در خانه می‌ماند، چون مریض است.",
+       "en": "She is staying at home because she is ill.",
+       "analyse": [
+        {
+         "de": "sie ist",
+         "fa": "فاعل، بعد فعل",
+         "en": "subject, then verb"
+        }
+       ]
+      },
+      {
+       "de": "Sie bleibt zu Hause, denn sie krank **ist**.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Was wiederholt wird, kann wegfallen",
+     "headingFA": "کلمه‌ی تکراری را حذف کن",
+     "headingEN": "Leave out what is repeated",
+     "bodyDE": "Ist das Subjekt gleich, sagst du es nach und oder oder meist nur einmal: Ich koche und höre Musik. Nach denn steht das Subjekt immer.",
+     "teile": [
+      {
+       "fa": "اگر فاعل یکی است، بعد از und و oder معمولاً دوباره گفته نمی‌شود.",
+       "en": "If the subject is the same, it is usually not repeated after und and oder."
+      },
+      {
+       "de": "Ich koche **und** höre Musik.",
+       "fa": "آشپزی می‌کنم و موسیقی گوش می‌دهم.",
+       "en": "I cook and listen to music."
+      },
+      {
+       "fa": "این کلمه‌ها دو اسم یا دو صفت را هم به هم وصل می‌کنند.",
+       "en": "They also join two nouns or two adjectives."
+      },
+      {
+       "de": "Die Wohnung ist klein, **aber** schön.",
+       "fa": "خانه کوچک است، ولی قشنگ.",
+       "en": "The flat is small but nice."
+      },
+      {
+       "fa": "بعد از denn فاعل را همیشه بگو.",
+       "en": "After denn always say the subject."
+      },
+      {
+       "de": "Ich esse etwas, **denn** ich habe Hunger.",
+       "fa": "چیزی می‌خورم، چون گرسنه‌ام.",
+       "en": "I'm eating something because I'm hungry."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Das Komma",
+     "headingFA": "ویرگول",
+     "headingEN": "The comma",
+     "bodyDE": "Vor aber und denn steht ein Komma. Vor und und oder ist es nicht nötig. Nach aber steht nie ein Komma.",
+     "teile": [
+      {
+       "fa": "قبل از aber و denn ویرگول می‌آید. قبل از und و oder لازم نیست.",
+       "en": "Put a comma before aber and denn. You don't need one before und and oder."
+      },
+      {
+       "de": "Ich habe Zeit, **aber** ich habe kein Geld.",
+       "fa": "وقت دارم، اما پول ندارم.",
+       "en": "I have time, but I have no money.",
+       "richtig": true
+      },
+      {
+       "de": "Ich habe Zeit aber, ich habe kein Geld.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Mein Bruder ist Koch und meine Schwester ist Lehrerin.",
+     "meaningFA": "برادرم آشپز است و خواهرم معلم است.",
+     "meaningEN": "My brother is a cook and my sister is a teacher."
+    },
+    {
+     "id": "ex-2",
+     "german": "Kommst du heute oder kommst du morgen?",
+     "meaningFA": "امروز می‌آیی یا فردا می‌آیی؟",
+     "meaningEN": "Are you coming today or are you coming tomorrow?"
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Hotel ist teuer, aber das Zimmer ist klein.",
+     "meaningFA": "هتل گران است، اما اتاق کوچک است.",
+     "meaningEN": "The hotel is expensive, but the room is small."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich lerne Deutsch, denn ich arbeite in Österreich.",
+     "meaningFA": "آلمانی یاد می‌گیرم، چون در اتریش کار می‌کنم.",
+     "meaningEN": "I'm learning German because I work in Austria."
+    },
+    {
+     "id": "ex-5",
+     "german": "Wir kaufen Brot, Käse und Obst.",
+     "meaningFA": "نان، پنیر و میوه می‌خریم.",
+     "meaningEN": "We're buying bread, cheese and fruit."
+    },
+    {
+     "id": "ex-6",
+     "german": "Er ist müde, aber er kann nicht schlafen.",
+     "meaningFA": "خسته است، اما نمی‌تواند بخوابد.",
+     "meaningEN": "He is tired, but he can't sleep."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "und, oder, aber, denn",
+     "titleFA": "چهار کلمه‌ی ربط",
+     "titleEN": "The four words",
+     "style": "simple",
+     "columns": [
+      "Bedeutung",
+      "Komma davor?",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "und",
+       "cells": [
+        "و · and",
+        "nicht nötig",
+        "Ich lese und er kocht."
+       ]
+      },
+      {
+       "rowLabel": "oder",
+       "cells": [
+        "یا · or",
+        "nicht nötig",
+        "Bleibst du oder gehst du?"
+       ]
+      },
+      {
+       "rowLabel": "aber",
+       "cells": [
+        "اما · but",
+        "ja",
+        "Es ist kalt, aber es ist schön."
+       ]
+      },
+      {
+       "rowLabel": "denn",
+       "cells": [
+        "چون · because",
+        "ja",
+        "Ich gehe, denn es ist spät."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "konjunktionen",
+    "drei-positionen"
+   ],
+   "exerciseSlugs": [
+    "ex-konju-1",
+    "ex-konju-2",
+    "ex-konju-3",
+    "ex-konju-4"
+   ]
+  },
+  {
+   "id": "deshalb-trotzdem-dann",
+   "slug": "deshalb-trotzdem-dann",
+   "titleDE": "deshalb, trotzdem, dann: das Verb kommt sofort",
+   "titleFA": "فعل بلافاصله می‌آید: deshalb، trotzdem، dann",
+   "titleEN": "deshalb, trotzdem, dann: the Verb Follows at Once",
+   "levels": [
+    "A2"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Diese Wörter stehen auf Position 1",
+     "headingFA": "این کلمه‌ها جای اول را می‌گیرند",
+     "headingEN": "These words take position 1",
+     "bodyDE": "deshalb, trotzdem und dann sind Adverbien. Sie nehmen die erste Stelle im Satz ein. Danach kommt das Verb, dann das Subjekt.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها قیدند و خودشان جای اول جمله را پر می‌کنند. پس فعل درست بعد از آن‌ها می‌آید و فاعل بعد از فعل.",
+       "en": "These words are adverbs and fill the first position themselves. So the verb comes right after them, and the subject after the verb."
+      },
+      {
+       "de": "Ich bin krank, **deshalb bleibe** ich zu Hause.",
+       "fa": "مریضم، برای همین در خانه می‌مانم.",
+       "en": "I'm ill, so I'm staying at home.",
+       "analyse": [
+        {
+         "de": "deshalb",
+         "fa": "جای ۱",
+         "en": "position 1"
+        },
+        {
+         "de": "bleibe",
+         "fa": "جای ۲: فعل",
+         "en": "position 2: verb"
+        },
+        {
+         "de": "ich",
+         "fa": "بعد از فعل",
+         "en": "after the verb"
+        }
+       ]
+      },
+      {
+       "de": "Ich bin krank, deshalb **ich bleibe** zu Hause.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "deshalb: die Folge",
+     "headingFA": "نتیجه: deshalb",
+     "headingEN": "deshalb: the result",
+     "bodyDE": "deshalb nennt die Folge, nicht den Grund. Der Grund steht im Satz davor. deswegen, daher und darum bedeuten dasselbe.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی deshalb یعنی «برای همین». دلیل در جمله‌ی قبل است و نتیجه بعد از deshalb می‌آید.",
+       "en": "deshalb means \"that's why\". The reason is in the sentence before, and the result comes after deshalb."
+      },
+      {
+       "de": "Der Bus fährt nicht. **Deshalb gehe** ich zu Fuß.",
+       "fa": "اتوبوس نمی‌آید. برای همین پیاده می‌روم.",
+       "en": "The bus is not running. That is why I am walking."
+      },
+      {
+       "de": "Es regnet, **deshalb bleibe** ich hier.",
+       "fa": "باران می‌بارد، برای همین اینجا می‌مانم.",
+       "en": "It is raining, so I'm staying here."
+      },
+      {
+       "fa": "این سه کلمه همان معنی را دارند:",
+       "en": "These three words mean the same:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "deswegen",
+         "fa": "برای همین",
+         "en": "that's why"
+        },
+        {
+         "de": "daher",
+         "fa": "از این رو",
+         "en": "therefore"
+        },
+        {
+         "de": "darum",
+         "fa": "به این دلیل",
+         "en": "for that reason"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "trotzdem: anders als erwartet",
+     "headingFA": "خلاف انتظار: trotzdem",
+     "headingEN": "trotzdem: not as expected",
+     "bodyDE": "trotzdem bedeutet: Es gibt ein Problem, aber es passiert doch. Auch hier folgt das Verb direkt.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی trotzdem یعنی «با این حال». مانعی هست، ولی کار باز هم انجام می‌شود.",
+       "en": "trotzdem means \"nevertheless\". There is an obstacle, but it happens anyway."
+      },
+      {
+       "de": "Es ist kalt, **trotzdem trägt** er keine Jacke.",
+       "fa": "هوا سرد است، با این حال او کاپشن نمی‌پوشد.",
+       "en": "It is cold; nevertheless he is not wearing a jacket."
+      },
+      {
+       "de": "Er ist müde, **trotzdem arbeitet** er weiter.",
+       "fa": "او خسته است، با این حال به کار ادامه می‌دهد.",
+       "en": "He is tired; nevertheless he goes on working."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "zuerst, dann, danach: die Reihenfolge",
+     "headingFA": "ترتیب کارها",
+     "headingEN": "zuerst, dann, danach: the order of events",
+     "bodyDE": "Mit zuerst, dann, danach und schließlich erzählst du der Reihe nach. Nach jedem dieser Wörter steht das Verb.",
+     "teile": [
+      {
+       "fa": "با این کلمه‌ها کارها را به ترتیب تعریف می‌کنیم. بعد از هر کدام فعل می‌آید.",
+       "en": "With these words you tell things in order. The verb follows each of them."
+      },
+      {
+       "analyse": [
+        {
+         "de": "zuerst",
+         "fa": "اول",
+         "en": "first"
+        },
+        {
+         "de": "dann",
+         "fa": "بعد",
+         "en": "then"
+        },
+        {
+         "de": "danach",
+         "fa": "بعد از آن",
+         "en": "after that"
+        },
+        {
+         "de": "schließlich, zuletzt",
+         "fa": "در آخر",
+         "en": "finally"
+        }
+       ]
+      },
+      {
+       "de": "**Zuerst dusche** ich, **dann frühstücke** ich.",
+       "fa": "اول دوش می‌گیرم، بعد صبحانه می‌خورم.",
+       "en": "First I shower, then I have breakfast."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Auch in der Mitte",
+     "headingFA": "وسط جمله هم ممکن است",
+     "headingEN": "Also in the middle",
+     "bodyDE": "Steht das Adverb nicht am Anfang, bleibt die normale Reihenfolge: Ich gehe trotzdem.",
+     "teile": [
+      {
+       "fa": "اگر جمله با فاعل شروع شود، این کلمه بعد از فعل می‌آید و معنی همان است.",
+       "en": "If the sentence starts with the subject, the word comes after the verb. The meaning is the same."
+      },
+      {
+       "de": "Es regnet. Ich gehe **trotzdem** spazieren.",
+       "fa": "باران می‌بارد. با این حال می‌روم قدم بزنم.",
+       "en": "It's raining. I'm going for a walk anyway."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich habe Hunger, deshalb mache ich eine Pause.",
+     "meaningFA": "گرسنه‌ام، برای همین استراحت می‌کنم.",
+     "meaningEN": "I'm hungry, so I'm taking a break."
+    },
+    {
+     "id": "ex-2",
+     "german": "Das Handy ist teuer, trotzdem kauft sie es.",
+     "meaningFA": "موبایل گران است، با این حال آن را می‌خرد.",
+     "meaningEN": "The phone is expensive; nevertheless she is buying it."
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir essen zuerst, danach gehen wir ins Kino.",
+     "meaningFA": "اول غذا می‌خوریم، بعد از آن به سینما می‌رویم.",
+     "meaningEN": "We'll eat first; after that we'll go to the cinema."
+    },
+    {
+     "id": "ex-4",
+     "german": "Mein Auto ist kaputt, darum fahre ich mit dem Bus.",
+     "meaningFA": "ماشینم خراب است، به این دلیل با اتوبوس می‌روم.",
+     "meaningEN": "My car has broken down; that's why I'm taking the bus."
+    },
+    {
+     "id": "ex-5",
+     "german": "Er hat wenig Zeit. Trotzdem hilft er uns.",
+     "meaningFA": "وقت کمی دارد. با این حال به ما کمک می‌کند.",
+     "meaningEN": "He has little time. Even so, he is helping us."
+    },
+    {
+     "id": "ex-6",
+     "german": "Zuerst lese ich den Text, dann beantworte ich die Fragen.",
+     "meaningFA": "اول متن را می‌خوانم، بعد به سؤال‌ها جواب می‌دهم.",
+     "meaningEN": "First I read the text, then I answer the questions."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Position 1 und 2",
+     "titleFA": "جای اول و دوم",
+     "titleEN": "Positions 1 and 2",
+     "style": "simple",
+     "columns": [
+      "Position 2",
+      "Danach",
+      "Bedeutung"
+     ],
+     "rows": [
+      {
+       "rowLabel": "deshalb",
+       "cells": [
+        "bleibe",
+        "ich zu Hause",
+        "برای همین · that's why"
+       ]
+      },
+      {
+       "rowLabel": "trotzdem",
+       "cells": [
+        "gehe",
+        "ich spazieren",
+        "با این حال · nevertheless"
+       ]
+      },
+      {
+       "rowLabel": "dann",
+       "cells": [
+        "koche",
+        "ich",
+        "بعد · then"
+       ]
+      },
+      {
+       "rowLabel": "danach",
+       "cells": [
+        "essen",
+        "wir",
+        "بعد از آن · after that"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "drei-positionen",
+    "satzverbindende-adverbien",
+    "kausalsaetze"
+   ],
+   "exerciseSlugs": [
+    "ex-deshtr-1",
+    "ex-deshtr-2",
+    "ex-deshtr-3",
+    "ex-deshtr-4"
+   ]
+  },
+  {
+   "id": "drei-positionen",
+   "slug": "drei-positionen",
+   "titleDE": "aber, weil, deshalb: Wo steht das Verb?",
+   "titleFA": "جای فعل بعد از aber، weil و deshalb",
+   "titleEN": "aber, weil, deshalb: Where Does the Verb Go?",
+   "levels": [
+    "A2"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Drei Gruppen, drei Stellen",
+     "headingFA": "سه گروه، سه جا",
+     "headingEN": "Three groups, three places",
+     "bodyDE": "Jeder Konnektor bestimmt, wo das Verb im nächsten Satz steht. Es gibt drei Gruppen. Lerne zu jedem Konnektor auch seine Gruppe.",
+     "teile": [
+      {
+       "fa": "هر کلمه‌ی ربط جای فعل را در جمله‌ی بعدی تعیین می‌کند. سه گروه هست. هر کلمه را همراه گروهش یاد بگیر.",
+       "en": "Every connector decides where the verb goes in the next clause. There are three groups. Learn each word together with its group."
+      },
+      {
+       "analyse": [
+        {
+         "de": "aber, und, oder, denn, sondern",
+         "fa": "چیزی عوض نمی‌شود",
+         "en": "nothing changes"
+        },
+        {
+         "de": "weil, dass, wenn, obwohl, als, ob",
+         "fa": "فعل آخر",
+         "en": "verb at the end"
+        },
+        {
+         "de": "deshalb, trotzdem, dann, danach",
+         "fa": "فعل بلافاصله",
+         "en": "verb at once"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Gruppe 1: aber",
+     "headingFA": "گروه ۱: aber",
+     "headingEN": "Group 1: aber",
+     "bodyDE": "Bei aber, und, oder, denn und sondern bleibt alles normal: Subjekt, dann Verb.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی ربط بیرون از جمله می‌ایستد. بعدش مثل همیشه: فاعل، بعد فعل.",
+       "en": "The connector stands outside the clause. After it, everything is normal: subject, then verb."
+      },
+      {
+       "de": "Ich möchte kommen, **aber** ich **habe** keine Zeit.",
+       "fa": "می‌خواهم بیایم، اما وقت ندارم.",
+       "en": "I'd like to come, but I have no time."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Gruppe 2: weil",
+     "headingFA": "گروه ۲: weil",
+     "headingEN": "Group 2: weil",
+     "bodyDE": "Nach weil, dass, wenn, obwohl, als und ob steht das konjugierte Verb am Ende. Kommt der Nebensatz zuerst, beginnt der Hauptsatz mit dem Verb.",
+     "teile": [
+      {
+       "fa": "فعل صرف‌شده به آخر جمله می‌رود.",
+       "en": "The conjugated verb goes to the end."
+      },
+      {
+       "de": "Ich bleibe zu Hause, **weil** ich krank **bin**.",
+       "fa": "در خانه می‌مانم، چون مریضم.",
+       "en": "I'm staying at home because I'm ill."
+      },
+      {
+       "fa": "اگر این جمله اول بیاید، جمله‌ی اصلی با فعل شروع می‌شود.",
+       "en": "If this clause comes first, the main clause starts with the verb."
+      },
+      {
+       "de": "Weil ich krank **bin**, **bleibe** ich zu Hause.",
+       "fa": "چون مریضم، در خانه می‌مانم.",
+       "en": "Because I'm ill, I'm staying at home."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Gruppe 3: deshalb",
+     "headingFA": "گروه ۳: deshalb",
+     "headingEN": "Group 3: deshalb",
+     "bodyDE": "deshalb, trotzdem, dann, also und danach nehmen Position 1 ein. Das Verb folgt direkt, das Subjekt kommt danach.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی ربط خودش جای اول را می‌گیرد؛ فعل بلافاصله بعد از آن می‌آید و فاعل بعد از فعل.",
+       "en": "The connector takes the first position; the verb comes right after it and the subject after the verb."
+      },
+      {
+       "de": "Ich bin krank, **deshalb bleibe** ich zu Hause.",
+       "fa": "مریضم، برای همین در خانه می‌مانم.",
+       "en": "I'm ill, so I'm staying at home."
+      },
+      {
+       "de": "Ich bin krank, deshalb **ich bleibe** zu Hause.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Ein Gedanke, drei Sätze",
+     "headingFA": "یک فکر، سه جمله",
+     "headingEN": "One idea, three sentences",
+     "bodyDE": "denn, weil und deshalb verbinden denselben Grund mit derselben Folge. Nur die Stelle des Verbs ist anders.",
+     "teile": [
+      {
+       "fa": "این سه جمله یک چیز می‌گویند. فقط جای فعل فرق دارد.",
+       "en": "These three sentences say the same thing. Only the place of the verb is different."
+      },
+      {
+       "de": "Ich lerne heute, **denn** ich **habe** morgen eine Prüfung.",
+       "fa": "امروز درس می‌خوانم، چون فردا امتحان دارم.",
+       "en": "I'm studying today because I have an exam tomorrow."
+      },
+      {
+       "de": "Ich lerne heute, **weil** ich morgen eine Prüfung **habe**.",
+       "fa": "امروز درس می‌خوانم، چون فردا امتحان دارم.",
+       "en": "I'm studying today because I have an exam tomorrow."
+      },
+      {
+       "de": "Ich habe morgen eine Prüfung, **deshalb lerne** ich heute.",
+       "fa": "فردا امتحان دارم، به همین دلیل امروز درس می‌خوانم.",
+       "en": "I have an exam tomorrow, so I'm studying today."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich habe Hunger, aber der Kühlschrank ist leer.",
+     "meaningFA": "گرسنه‌ام، اما یخچال خالی است.",
+     "meaningEN": "I'm hungry, but the fridge is empty."
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir nehmen ein Taxi, weil der Zug nicht fährt.",
+     "meaningFA": "تاکسی می‌گیریم، چون قطار حرکت نمی‌کند.",
+     "meaningEN": "We're taking a taxi because the train isn't running."
+    },
+    {
+     "id": "ex-3",
+     "german": "Der Zug fährt nicht, deshalb nehmen wir ein Taxi.",
+     "meaningFA": "قطار حرکت نمی‌کند، برای همین تاکسی می‌گیریم.",
+     "meaningEN": "The train isn't running, so we're taking a taxi."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich glaube, dass sie recht hat.",
+     "meaningFA": "فکر می‌کنم حق با اوست.",
+     "meaningEN": "I think that she's right."
+    },
+    {
+     "id": "ex-5",
+     "german": "Er hat Fieber, trotzdem geht er zur Arbeit.",
+     "meaningFA": "تب دارد، با این حال سر کار می‌رود.",
+     "meaningEN": "He has a temperature; nevertheless he goes to work."
+    },
+    {
+     "id": "ex-6",
+     "german": "Obwohl die Schuhe teuer sind, kaufe ich sie.",
+     "meaningFA": "با اینکه کفش‌ها گران‌اند، آن‌ها را می‌خرم.",
+     "meaningEN": "Although the shoes are expensive, I'm buying them."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Drei Gruppen",
+     "titleFA": "سه گروه",
+     "titleEN": "Three groups",
+     "style": "simple",
+     "columns": [
+      "Konnektoren",
+      "Verb",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Gruppe 1",
+       "cells": [
+        "aber, und, oder, denn, sondern",
+        "Position 2",
+        "…, denn ich bin krank."
+       ]
+      },
+      {
+       "rowLabel": "Gruppe 2",
+       "cells": [
+        "weil, dass, wenn, obwohl, als, ob",
+        "am Ende",
+        "…, weil ich krank bin."
+       ]
+      },
+      {
+       "rowLabel": "Gruppe 3",
+       "cells": [
+        "deshalb, trotzdem, dann, danach",
+        "direkt nach dem Konnektor",
+        "…, deshalb bleibe ich hier."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "konjunktionen",
+    "nebensaetze-einfuehrung",
+    "deshalb-trotzdem-dann"
+   ],
+   "exerciseSlugs": [
+    "ex-dreipos-1",
+    "ex-dreipos-2",
+    "ex-dreipos-3",
+    "ex-dreipos-4"
+   ]
+  },
+  {
+   "id": "konnektoren-fehler",
+   "slug": "konnektoren-fehler",
+   "titleDE": "Häufige Fehler mit Konnektoren",
+   "titleFA": "اشتباه‌های رایج با کلمه‌های ربط",
+   "titleEN": "Common Mistakes with Connectors",
+   "levels": [
+    "B1"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Das Verb nach weil und nach deshalb",
+     "headingFA": "فعل بعد از weil و بعد از deshalb",
+     "headingEN": "The verb after weil and after deshalb",
+     "bodyDE": "Nach weil steht das Verb am Ende. Nach deshalb steht das Verb sofort, nicht das Subjekt.",
+     "teile": [
+      {
+       "fa": "بعد از weil فعل آخر می‌آید، نه در جای دوم.",
+       "en": "After weil the verb goes to the end, not to second position."
+      },
+      {
+       "de": "Ich schlafe, weil ich **bin** müde.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich schlafe, weil ich müde **bin**.",
+       "fa": "می‌خوابم، چون خسته‌ام.",
+       "en": "I'm sleeping because I'm tired.",
+       "richtig": true
+      },
+      {
+       "fa": "بعد از deshalb بلافاصله فعل می‌آید، نه فاعل.",
+       "en": "After deshalb the verb comes at once, not the subject."
+      },
+      {
+       "de": "Deshalb **ich bleibe** hier.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Deshalb **bleibe ich** hier.",
+       "fa": "برای همین اینجا می‌مانم.",
+       "en": "That's why I'm staying here.",
+       "richtig": true
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Nur ein Konnektor für einen Gedanken",
+     "headingFA": "برای یک فکر فقط یک کلمه",
+     "headingEN": "Only one connector for one idea",
+     "bodyDE": "Ein Gedanke braucht nur einen Konnektor. obwohl und aber oder weil und deshalb passen nicht zusammen.",
+     "teile": [
+      {
+       "fa": "دو کلمه‌ی ربط برای یک فکر با هم نمی‌آیند. در فارسی «چون … برای همین …» عادی است، در آلمانی نه.",
+       "en": "Two connectors are not used for one idea."
+      },
+      {
+       "de": "Obwohl es regnet, **aber** ich gehe.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Obwohl es regnet, **gehe ich**.",
+       "fa": "با اینکه باران می‌بارد، می‌روم.",
+       "en": "Although it's raining, I'm going.",
+       "richtig": true
+      },
+      {
+       "de": "Weil ich krank bin, **deshalb** bleibe ich hier.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Weil ich krank bin, **bleibe ich** hier.",
+       "fa": "چون مریضم، اینجا می‌مانم.",
+       "en": "Because I'm ill, I'm staying here.",
+       "richtig": true
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "wegen, weder und je",
+     "headingFA": "سه کلمه‌ی دیگر: wegen، weder و je",
+     "headingEN": "wegen, weder and je",
+     "bodyDE": "Nach wegen steht ein Nomen, kein Satz. weder ist schon negativ. Nach je steht ein Komparativ.",
+     "teile": [
+      {
+       "fa": "بعد از wegen اسم می‌آید، نه جمله.",
+       "en": "A noun comes after wegen, not a clause."
+      },
+      {
+       "de": "Ich bleibe hier, **wegen es regnet**.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich bleibe **wegen des Regens** hier.",
+       "fa": "به خاطر باران اینجا می‌مانم.",
+       "en": "I'm staying here because of the rain.",
+       "richtig": true
+      },
+      {
+       "fa": "خود weder منفی است؛ nicht اضافه نکن.",
+       "en": "weder is already negative; don't add nicht."
+      },
+      {
+       "de": "Ich habe weder **nicht** Zeit noch Geld.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich habe **weder** Zeit **noch** Geld.",
+       "fa": "نه وقت دارم نه پول.",
+       "en": "I have neither time nor money.",
+       "richtig": true
+      },
+      {
+       "fa": "بعد از je صفت برتر می‌آید.",
+       "en": "A comparative comes after je."
+      },
+      {
+       "de": "**Je viel** du lernst, desto besser sprichst du.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "**Je mehr** du lernst, desto besser sprichst du.",
+       "fa": "هر چه بیشتر یاد بگیری، بهتر حرف می‌زنی.",
+       "en": "The more you learn, the better you speak.",
+       "richtig": true
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Der Kasus im Relativsatz",
+     "headingFA": "حالت در جمله‌ی موصولی",
+     "headingEN": "The case in a relative clause",
+     "bodyDE": "Der Kasus des Relativpronomens kommt vom Verb im Relativsatz, nicht vom Nomen davor.",
+     "teile": [
+      {
+       "fa": "حالت ضمیر موصولی از فعلِ جمله‌ی خودش می‌آید، نه از اسم قبل.",
+       "en": "The case of the relative pronoun comes from the verb in its own clause, not from the noun before."
+      },
+      {
+       "de": "Der Mann, **der** ich sehe, ist Arzt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Der Mann, **den** ich sehe, ist Arzt.",
+       "fa": "مردی که می‌بینم پزشک است.",
+       "en": "The man I see is a doctor.",
+       "richtig": true
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "als oder wenn, dass oder das",
+     "headingFA": "als یا wenn، dass یا das",
+     "headingEN": "als or wenn, dass or das",
+     "bodyDE": "Für etwas Einmaliges in der Vergangenheit steht als, nicht wenn. dass leitet einen Nebensatz ein, das ist Artikel oder Pronomen. Kannst du dieses oder welches einsetzen, schreibst du das.",
+     "teile": [
+      {
+       "fa": "برای یک بار در گذشته als می‌آید، نه wenn.",
+       "en": "For something that happened once in the past use als, not wenn."
+      },
+      {
+       "de": "**Wenn** ich ein Kind war, wohnte ich in Shiraz.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "**Als** ich ein Kind war, wohnte ich in Shiraz.",
+       "fa": "وقتی بچه بودم، در شیراز زندگی می‌کردم.",
+       "en": "When I was a child, I lived in Shiraz.",
+       "richtig": true
+      },
+      {
+       "fa": "اگر بتوانی به‌جایش dieses یا welches بگذاری، با یک s بنویس.",
+       "en": "If you can replace it with dieses or welches, write it with one s."
+      },
+      {
+       "de": "Ich weiß, **dass** du recht hast.",
+       "fa": "می‌دانم که حق با توست.",
+       "en": "I know that you're right."
+      },
+      {
+       "de": "Das Buch, **das** ich lese, ist gut.",
+       "fa": "کتابی که می‌خوانم خوب است.",
+       "en": "The book I'm reading is good."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Weil ich keine Zeit habe, komme ich nicht.",
+     "meaningFA": "چون وقت ندارم، نمی‌آیم.",
+     "meaningEN": "Because I have no time, I'm not coming."
+    },
+    {
+     "id": "ex-2",
+     "german": "Deshalb hat er den Kurs gewechselt.",
+     "meaningFA": "برای همین دوره‌اش را عوض کرد.",
+     "meaningEN": "That's why he changed courses."
+    },
+    {
+     "id": "ex-3",
+     "german": "Obwohl sie müde ist, lernt sie noch.",
+     "meaningFA": "با اینکه خسته است، هنوز درس می‌خواند.",
+     "meaningEN": "Although she is tired, she is still studying."
+    },
+    {
+     "id": "ex-4",
+     "german": "Wegen des Streiks fährt kein Bus.",
+     "meaningFA": "به خاطر اعتصاب هیچ اتوبوسی نمی‌رود.",
+     "meaningEN": "No buses are running because of the strike."
+    },
+    {
+     "id": "ex-5",
+     "german": "Als ich ankam, war das Geschäft zu.",
+     "meaningFA": "وقتی رسیدم، مغازه بسته بود.",
+     "meaningEN": "When I arrived, the shop was closed."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ich hoffe, dass das Wetter gut wird.",
+     "meaningFA": "امیدوارم هوا خوب شود.",
+     "meaningEN": "I hope that the weather will be good."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Falsch und richtig",
+     "titleFA": "غلط و درست",
+     "titleEN": "Wrong and right",
+     "style": "simple",
+     "columns": [
+      "❌",
+      "✅"
+     ],
+     "rows": [
+      {
+       "rowLabel": "weil",
+       "cells": [
+        "weil ich bin müde",
+        "weil ich müde bin"
+       ]
+      },
+      {
+       "rowLabel": "deshalb",
+       "cells": [
+        "deshalb ich bleibe",
+        "deshalb bleibe ich"
+       ]
+      },
+      {
+       "rowLabel": "obwohl",
+       "cells": [
+        "Obwohl …, aber ich gehe",
+        "Obwohl …, gehe ich"
+       ]
+      },
+      {
+       "rowLabel": "je",
+       "cells": [
+        "je viel",
+        "je mehr"
+       ]
+      },
+      {
+       "rowLabel": "weder",
+       "cells": [
+        "weder nicht … noch",
+        "weder … noch"
+       ]
+      },
+      {
+       "rowLabel": "wegen",
+       "cells": [
+        "wegen es regnet",
+        "wegen des Regens"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "drei-positionen",
+    "nebensaetze-einfuehrung",
+    "relativpronomen-relativsaetze"
+   ],
+   "exerciseSlugs": [
+    "ex-konfeh-1",
+    "ex-konfeh-2",
+    "ex-konfeh-3",
+    "ex-konfeh-4"
+   ]
+  },
+  {
+   "id": "zweiteilige-konnektoren",
+   "slug": "zweiteilige-konnektoren",
+   "titleDE": "Zweiteilige Konnektoren: sowohl … als auch, weder … noch",
+   "titleFA": "کلمه‌های ربط دوبخشی",
+   "titleEN": "Two-Part Connectors: sowohl … als auch, weder … noch",
+   "levels": [
+    "B2"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Zusätzlich: nicht nur … sondern auch, sowohl … als auch",
+     "headingFA": "هر دو با هم",
+     "headingEN": "Both together",
+     "bodyDE": "Beide Teile sind nötig. nicht nur … sondern auch betont den zweiten Teil. sowohl … als auch verbindet zwei gleich wichtige Wörter, ohne Komma.",
+     "teile": [
+      {
+       "fa": "هر دو بخش لازم است. nicht nur … sondern auch بخش دوم را پررنگ می‌کند و ویرگول دارد.",
+       "en": "Both parts are needed. nicht nur … sondern auch stresses the second part and has a comma."
+      },
+      {
+       "de": "Sie spricht **nicht nur** Deutsch, **sondern auch** Französisch.",
+       "fa": "او نه‌تنها آلمانی، بلکه فرانسوی هم حرف می‌زند.",
+       "en": "She speaks not only German but also French."
+      },
+      {
+       "fa": "با sowohl … als auch دو چیز هم‌ارزش وصل می‌شوند، بدون ویرگول.",
+       "en": "sowohl … als auch joins two equal things, without a comma."
+      },
+      {
+       "de": "Er kann **sowohl** kochen **als auch** backen.",
+       "fa": "او هم آشپزی بلد است هم شیرینی‌پزی.",
+       "en": "He can both cook and bake."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Beides nicht: weder … noch",
+     "headingFA": "هیچ‌کدام: weder … noch",
+     "headingEN": "Neither: weder … noch",
+     "bodyDE": "weder … noch ist schon negativ, nicht oder kein kommt nicht dazu. Steht noch vor einem ganzen Satz, folgt das Verb direkt.",
+     "teile": [
+      {
+       "fa": "خودش منفی است؛ nicht یا kein اضافه نکن.",
+       "en": "It is already negative; don't add nicht or kein."
+      },
+      {
+       "de": "Er hat **weder** angerufen **noch** geschrieben.",
+       "fa": "او نه زنگ زده و نه نوشته است.",
+       "en": "He has neither called nor written."
+      },
+      {
+       "fa": "اگر بعد از noch جمله‌ی کامل بیاید، فعل بلافاصله بعدش است.",
+       "en": "If a full clause follows noch, the verb comes directly after it."
+      },
+      {
+       "de": "Er hat **weder** Zeit, **noch hat** er Geld.",
+       "fa": "او نه وقت دارد و نه پول.",
+       "en": "He has neither time nor money."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Eine Wahl: entweder … oder",
+     "headingFA": "انتخاب: entweder … oder",
+     "headingEN": "A choice: entweder … oder",
+     "bodyDE": "entweder … oder nennt zwei Möglichkeiten, nur eine gilt. Nach oder bleibt die normale Reihenfolge. Nach entweder am Satzanfang folgt meist das Verb.",
+     "teile": [
+      {
+       "fa": "دو امکان هست و فقط یکی درست است. بعد از oder ترتیب عادی می‌ماند.",
+       "en": "There are two options, and only one applies. After oder the order stays normal."
+      },
+      {
+       "de": "**Entweder** fahren wir ans Meer, **oder** wir bleiben zu Hause.",
+       "fa": "یا به دریا می‌رویم یا در خانه می‌مانیم.",
+       "en": "Either we go to the sea or we stay at home."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Einschränkung: zwar … aber",
+     "headingFA": "درست است که … اما: zwar … aber",
+     "headingEN": "Conceding a point: zwar … aber",
+     "bodyDE": "zwar gibt etwas zu, aber schränkt es ein. zwar steht nach dem Verb oder auf Position 1.",
+     "teile": [
+      {
+       "fa": "با zwar چیزی را قبول می‌کنیم، با aber محدودش می‌کنیم.",
+       "en": "With zwar you admit something, with aber you limit it."
+      },
+      {
+       "de": "Das Hotel ist **zwar** teuer, **aber** sehr schön.",
+       "fa": "هتل درست است که گران است، اما خیلی قشنگ است.",
+       "en": "The hotel is expensive, it's true, but very nice."
+      },
+      {
+       "de": "Er ist **zwar** jung, **aber** er hat viel Erfahrung.",
+       "fa": "درست است که جوان است، اما تجربه‌ی زیادی دارد.",
+       "en": "He may be young, but he has a lot of experience."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Zwei Seiten: einerseits … andererseits",
+     "headingFA": "دو روی یک موضوع: einerseits … andererseits",
+     "headingEN": "Two sides: einerseits … andererseits",
+     "bodyDE": "einerseits und andererseits sind Adverbien. Stehen sie am Anfang, folgt das Verb direkt. teils … teils und mal … mal zeigen einen Wechsel.",
+     "teile": [
+      {
+       "fa": "این دو قیدند: اول جمله که بیایند، فعل بلافاصله بعدشان است.",
+       "en": "These two are adverbs: when they come first, the verb follows directly."
+      },
+      {
+       "de": "**Einerseits möchte** ich reisen, **andererseits muss** ich sparen.",
+       "fa": "از یک طرف می‌خواهم سفر کنم، از طرف دیگر باید پس‌انداز کنم.",
+       "en": "On the one hand I'd like to travel; on the other hand I have to save."
+      },
+      {
+       "fa": "برای تغییر پی‌درپی:",
+       "en": "For things that alternate:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "teils … teils",
+         "fa": "قسمتی … قسمتی",
+         "en": "partly … partly"
+        },
+        {
+         "de": "mal … mal",
+         "fa": "گاهی … گاهی",
+         "en": "sometimes … sometimes"
+        }
+       ]
+      },
+      {
+       "de": "**Mal** regnet es, **mal** scheint die Sonne.",
+       "fa": "گاهی باران می‌بارد، گاهی آفتاب است.",
+       "en": "Sometimes it rains, sometimes the sun shines."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Das Angebot ist sowohl günstig als auch gut.",
+     "meaningFA": "پیشنهاد هم به‌صرفه است هم خوب.",
+     "meaningEN": "The offer is both inexpensive and good."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich mag weder Fisch noch Fleisch.",
+     "meaningFA": "من نه ماهی دوست دارم نه گوشت.",
+     "meaningEN": "I like neither fish nor meat."
+    },
+    {
+     "id": "ex-3",
+     "german": "Entweder du sagst es ihm, oder ich sage es.",
+     "meaningFA": "یا تو به او می‌گویی یا من می‌گویم.",
+     "meaningEN": "Either you tell him or I will."
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Prüfung war zwar schwer, aber fair.",
+     "meaningFA": "امتحان درست است که سخت بود، اما عادلانه بود.",
+     "meaningEN": "The exam was hard but fair."
+    },
+    {
+     "id": "ex-5",
+     "german": "Sie arbeitet nicht nur schnell, sondern auch genau.",
+     "meaningFA": "او نه‌تنها سریع، بلکه دقیق هم کار می‌کند.",
+     "meaningEN": "She works not only fast but also accurately."
+    },
+    {
+     "id": "ex-6",
+     "german": "Einerseits ist die Stadt teuer, andererseits gibt es viele Jobs.",
+     "meaningFA": "از یک طرف شهر گران است، از طرف دیگر کار زیاد هست.",
+     "meaningEN": "On the one hand the city is expensive; on the other hand there are many jobs."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zweiteilige Konnektoren",
+     "titleFA": "کلمه‌های دوبخشی",
+     "titleEN": "Two-part connectors",
+     "style": "simple",
+     "columns": [
+      "Bedeutung",
+      "Komma?"
+     ],
+     "rows": [
+      {
+       "rowLabel": "nicht nur … sondern auch",
+       "cells": [
+        "نه‌تنها … بلکه · not only … but also",
+        "ja"
+       ]
+      },
+      {
+       "rowLabel": "sowohl … als auch",
+       "cells": [
+        "هم … هم · both … and",
+        "nein"
+       ]
+      },
+      {
+       "rowLabel": "weder … noch",
+       "cells": [
+        "نه … نه · neither … nor",
+        "nein, vor ganzem Satz ja"
+       ]
+      },
+      {
+       "rowLabel": "entweder … oder",
+       "cells": [
+        "یا … یا · either … or",
+        "nur vor ganzem Satz möglich"
+       ]
+      },
+      {
+       "rowLabel": "zwar … aber",
+       "cells": [
+        "درست است که … اما · admittedly … but",
+        "ja"
+       ]
+      },
+      {
+       "rowLabel": "einerseits … andererseits",
+       "cells": [
+        "از یک طرف … از طرف دیگر · on the one hand … on the other",
+        "ja"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "konjunktionen",
+    "je-desto",
+    "adversativsaetze"
+   ],
+   "exerciseSlugs": [
+    "ex-zweit-1",
+    "ex-zweit-2",
+    "ex-zweit-3",
+    "ex-zweit-4"
+   ]
+  },
+  {
+   "id": "je-desto",
+   "slug": "je-desto",
+   "titleDE": "je …, desto …: Je mehr ich übe, desto besser …",
+   "titleFA": "هر چه … بیشتر، … : je … desto",
+   "titleEN": "je …, desto …: The More, the Better",
+   "levels": [
+    "B2"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Zwei Komparative",
+     "headingFA": "دو صفت برتر",
+     "headingEN": "Two comparatives",
+     "bodyDE": "je und desto stehen immer mit einem Komparativ: je mehr, desto besser. Beide Dinge verändern sich zusammen.",
+     "teile": [
+      {
+       "fa": "بعد از je و بعد از desto همیشه صفت برتر می‌آید. دو چیز با هم تغییر می‌کنند.",
+       "en": "A comparative always follows je and desto. Two things change together."
+      },
+      {
+       "de": "**Je mehr** du liest, **desto mehr** Wörter kennst du.",
+       "fa": "هر چه بیشتر بخوانی، کلمه‌های بیشتری بلدی.",
+       "en": "The more you read, the more words you know."
+      },
+      {
+       "de": "**Je viel** du liest, desto mehr Wörter kennst du.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wo stehen die Verben?",
+     "headingFA": "جای دو فعل",
+     "headingEN": "Where do the verbs go?",
+     "bodyDE": "Der Satz mit je ist ein Nebensatz: Verb am Ende. Nach desto + Komparativ folgt sofort das Verb, dann das Subjekt.",
+     "teile": [
+      {
+       "fa": "جمله‌ی je وابسته است: فعل آخر. در جمله‌ی desto فعل بلافاصله بعد از صفت می‌آید.",
+       "en": "The je clause is a subordinate clause: verb at the end. In the desto clause the verb comes right after the comparative."
+      },
+      {
+       "de": "Je mehr ich **übe**, desto besser **spreche** ich.",
+       "fa": "هر چه بیشتر تمرین کنم، بهتر حرف می‌زنم.",
+       "en": "The more I practise, the better I speak.",
+       "analyse": [
+        {
+         "de": "übe",
+         "fa": "آخر جمله‌ی اول",
+         "en": "end of the first clause"
+        },
+        {
+         "de": "spreche",
+         "fa": "بلافاصله بعد از besser",
+         "en": "right after besser"
+        }
+       ]
+      },
+      {
+       "de": "Je mehr ich übe, desto besser **ich spreche**.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "desto oder umso",
+     "headingFA": "desto یا umso",
+     "headingEN": "desto or umso",
+     "bodyDE": "umso bedeutet dasselbe wie desto. umso kann auch allein stehen: umso besser!",
+     "teile": [
+      {
+       "fa": "کلمه‌ی umso همان معنی desto را دارد.",
+       "en": "umso means the same as desto."
+      },
+      {
+       "de": "Je früher du kommst, **umso** besser ist es.",
+       "fa": "هر چه زودتر بیایی، بهتر است.",
+       "en": "The earlier you come, the better."
+      },
+      {
+       "fa": "در گفتار umso تنها هم می‌آید.",
+       "en": "In conversation umso can stand alone."
+      },
+      {
+       "de": "Du kommst mit? **Umso** besser!",
+       "fa": "تو هم می‌آیی؟ چه بهتر!",
+       "en": "You're coming too? So much the better!"
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Mit Nomen und kurz",
+     "headingFA": "با اسم و شکل کوتاه",
+     "headingEN": "With a noun, and short",
+     "bodyDE": "Gehört zum Komparativ ein Nomen, bleibt es dabei: desto mehr Zeit habe ich. In kurzen Sprüchen fehlen die Verben: Je älter, desto besser.",
+     "teile": [
+      {
+       "fa": "اگر صفت برتر اسم دارد، اسم کنارش می‌ماند و فعل بعد از اسم می‌آید.",
+       "en": "If the comparative goes with a noun, the noun stays next to it and the verb comes after it."
+      },
+      {
+       "de": "Je schneller wir arbeiten, desto mehr Zeit **haben** wir.",
+       "fa": "هر چه سریع‌تر کار کنیم، وقت بیشتری داریم.",
+       "en": "The faster we work, the more time we have."
+      },
+      {
+       "fa": "در عبارت‌های کوتاه فعل حذف می‌شود.",
+       "en": "In short sayings the verbs are left out."
+      },
+      {
+       "de": "Je älter, desto besser.",
+       "fa": "هر چه قدیمی‌تر، بهتر.",
+       "en": "The older, the better."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Der Komparativ im Überblick",
+     "headingFA": "صفت برتر در یک نگاه",
+     "headingEN": "The comparative at a glance",
+     "bodyDE": "Einige Komparative sind unregelmäßig. Diese braucht man mit je und desto besonders oft.",
+     "teile": [
+      {
+       "fa": "این شکل‌های بی‌قاعده با je و desto زیاد می‌آیند:",
+       "en": "These irregular forms are very common with je and desto:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "viel · mehr",
+         "fa": "زیاد، بیشتر",
+         "en": "much, more"
+        },
+        {
+         "de": "gut · besser",
+         "fa": "خوب، بهتر",
+         "en": "good, better"
+        },
+        {
+         "de": "gern · lieber",
+         "fa": "با میل، با میل بیشتر",
+         "en": "gladly, rather"
+        },
+        {
+         "de": "hoch · höher",
+         "fa": "بلند، بلندتر",
+         "en": "high, higher"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Je länger ich warte, desto nervöser werde ich.",
+     "meaningFA": "هر چه بیشتر صبر می‌کنم، عصبی‌تر می‌شوم.",
+     "meaningEN": "The longer I wait, the more nervous I get."
+    },
+    {
+     "id": "ex-2",
+     "german": "Je größer die Wohnung ist, desto höher ist die Miete.",
+     "meaningFA": "هر چه خانه بزرگ‌تر باشد، اجاره بیشتر است.",
+     "meaningEN": "The bigger the flat is, the higher the rent is."
+    },
+    {
+     "id": "ex-3",
+     "german": "Je später der Abend wird, desto mehr Gäste kommen.",
+     "meaningFA": "هر چه شب دیرتر می‌شود، مهمان‌های بیشتری می‌آیند.",
+     "meaningEN": "The later the evening gets, the more guests come."
+    },
+    {
+     "id": "ex-4",
+     "german": "Je öfter wir uns treffen, umso besser verstehen wir uns.",
+     "meaningFA": "هر چه بیشتر همدیگر را ببینیم، بهتر کنار می‌آییم.",
+     "meaningEN": "The more often we meet, the better we get on."
+    },
+    {
+     "id": "ex-5",
+     "german": "Je weniger Zucker du isst, desto gesünder lebst du.",
+     "meaningFA": "هر چه کمتر شکر بخوری، سالم‌تر زندگی می‌کنی.",
+     "meaningEN": "The less sugar you eat, the healthier you live."
+    },
+    {
+     "id": "ex-6",
+     "german": "Je kälter es wird, desto lieber bleibe ich zu Hause.",
+     "meaningFA": "هر چه سردتر می‌شود، بیشتر دوست دارم در خانه بمانم.",
+     "meaningEN": "The colder it gets, the more I like staying at home."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "je und desto",
+     "titleFA": "ساختار je و desto",
+     "titleEN": "The structure of je and desto",
+     "style": "simple",
+     "columns": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "rows": [
+      {
+       "rowLabel": "je-Satz",
+       "cells": [
+        "je",
+        "mehr",
+        "ich",
+        "übe"
+       ]
+      },
+      {
+       "rowLabel": "desto-Satz",
+       "cells": [
+        "desto",
+        "besser",
+        "spreche",
+        "ich"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "komparativ-superlativ",
+    "zweiteilige-konnektoren"
+   ],
+   "exerciseSlugs": [
+    "ex-jedest-1",
+    "ex-jedest-2",
+    "ex-jedest-3",
+    "ex-jedest-4"
+   ]
+  },
+  {
+   "id": "konnektoren-schriftsprache",
+   "slug": "konnektoren-schriftsprache",
+   "titleDE": "Konnektoren der Schriftsprache: zumal, wenngleich, folglich",
+   "titleFA": "کلمه‌های ربط زبان نوشتاری: zumal، wenngleich، folglich",
+   "titleEN": "Connectors in Formal Writing: zumal, wenngleich, folglich",
+   "levels": [
+    "C1"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Gleiche Bedeutung, anderer Stil",
+     "headingFA": "همان معنی، لحن دیگر",
+     "headingEN": "Same meaning, different style",
+     "bodyDE": "In Berichten, Aufsätzen und Prüfungen wählt man oft formellere Konnektoren. Im Gespräch wirken sie steif.",
+     "teile": [
+      {
+       "fa": "در گزارش، مقاله و آزمون کلمه‌های رسمی‌تر می‌آیند. در گفت‌وگو خشک به نظر می‌رسند.",
+       "en": "Reports, essays and exams use more formal connectors. In conversation they sound stiff."
+      },
+      {
+       "analyse": [
+        {
+         "de": "obwohl · obgleich, obschon, obzwar, wenngleich",
+         "fa": "با اینکه",
+         "en": "although"
+        },
+        {
+         "de": "trotzdem · gleichwohl, nichtsdestotrotz",
+         "fa": "با این حال",
+         "en": "nevertheless"
+        },
+        {
+         "de": "deshalb · folglich, somit, mithin",
+         "fa": "در نتیجه",
+         "en": "consequently"
+        },
+        {
+         "de": "außerdem · ferner, des Weiteren",
+         "fa": "علاوه بر این",
+         "en": "furthermore"
+        }
+       ]
+      },
+      {
+       "de": "**Wenngleich** die Kosten hoch **sind**, lohnt sich das Projekt.",
+       "fa": "با اینکه هزینه‌ها بالاست، این پروژه می‌ارزد.",
+       "en": "Although the costs are high, the project is worthwhile."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "zumal: ein zusätzlicher Grund",
+     "headingFA": "به‌خصوص که: zumal",
+     "headingEN": "zumal: an additional reason",
+     "bodyDE": "zumal nennt einen besonders wichtigen zusätzlichen Grund. Der Satz steht nach dem Hauptsatz, das Verb am Ende.",
+     "teile": [
+      {
+       "fa": "با zumal یک دلیل اضافه و مهم می‌آوریم. همیشه بعد از جمله‌ی اصلی می‌آید.",
+       "en": "zumal adds an especially important reason. It always follows the main clause."
+      },
+      {
+       "de": "Ich bleibe zu Hause, **zumal** es stark **regnet**.",
+       "fa": "در خانه می‌مانم، به‌خصوص که باران شدیدی می‌بارد.",
+       "en": "I'm staying at home, especially as it's raining hard."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "insofern, soweit, soviel",
+     "headingFA": "تا آنجا که: insofern، soweit، soviel",
+     "headingEN": "insofern, soweit, soviel",
+     "bodyDE": "insofern … als begründet und schränkt zugleich ein. soweit und soviel nennen die Grenze des eigenen Wissens. Als Konjunktionen schreibt man sie zusammen.",
+     "teile": [
+      {
+       "fa": "کلمه‌های soweit و soviel نشان می‌دهند تا چه حد مطمئنیم. سرهم نوشته می‌شوند.",
+       "en": "soweit and soviel show how far our knowledge goes. They are written as one word."
+      },
+      {
+       "de": "**Soviel** ich **weiß**, ist er verreist.",
+       "fa": "تا جایی که می‌دانم، به سفر رفته است.",
+       "en": "As far as I know, he's away."
+      },
+      {
+       "fa": "ترکیب insofern … als یعنی «از این نظر که».",
+       "en": "insofern … als means \"in so far as\"."
+      },
+      {
+       "de": "Das ist **insofern** wichtig, **als** es alle betrifft.",
+       "fa": "این از این نظر مهم است که به همه مربوط می‌شود.",
+       "en": "This is important in so far as it affects everyone."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "indes, freilich, zumindest: Nuancen",
+     "headingFA": "ظرافت‌ها: indes، freilich، zumindest",
+     "headingEN": "Nuances: indes, freilich, zumindest",
+     "bodyDE": "indes und indessen heißen „aber“ oder „inzwischen“. freilich gibt etwas zu. zumindest und jedenfalls begrenzen eine Aussage auf das Sichere.",
+     "teile": [
+      {
+       "fa": "این قیدها حرف را دقیق‌تر یا محدودتر می‌کنند:",
+       "en": "These adverbs make a statement more precise or limit it:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "indes, indessen",
+         "fa": "اما، در این میان",
+         "en": "however, meanwhile"
+        },
+        {
+         "de": "freilich",
+         "fa": "البته، قبول دارم",
+         "en": "admittedly"
+        },
+        {
+         "de": "zumindest",
+         "fa": "دست‌کم",
+         "en": "at least"
+        },
+        {
+         "de": "jedenfalls",
+         "fa": "به هر حال",
+         "en": "in any case"
+        },
+        {
+         "de": "beziehungsweise",
+         "fa": "یا به عبارت دقیق‌تر",
+         "en": "or rather, respectively"
+        }
+       ]
+      },
+      {
+       "de": "Der Plan ist gut. **Freilich** kostet er viel Geld.",
+       "fa": "طرح خوب است. البته هزینه‌ی زیادی دارد.",
+       "en": "The plan is good. Admittedly, it costs a lot of money."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Präpositionen der Amtssprache",
+     "headingFA": "حرف‌های اضافه‌ی زبان اداری",
+     "headingEN": "Prepositions in official language",
+     "bodyDE": "mangels, zwecks, seitens, kraft und um … willen stehen mit Genitiv und kommen vor allem in Behördentexten vor.",
+     "teile": [
+      {
+       "fa": "این‌ها Genitiv می‌گیرند و بیشتر در متن‌های اداری می‌آیند:",
+       "en": "These take the genitive and are mainly found in official texts:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "mangels",
+         "fa": "به علت نبودن",
+         "en": "for lack of"
+        },
+        {
+         "de": "zwecks",
+         "fa": "به منظور",
+         "en": "for the purpose of"
+        },
+        {
+         "de": "seitens",
+         "fa": "از طرف",
+         "en": "on the part of"
+        },
+        {
+         "de": "kraft",
+         "fa": "به موجب",
+         "en": "by virtue of"
+        },
+        {
+         "de": "um … willen",
+         "fa": "به خاطر",
+         "en": "for the sake of"
+        }
+       ]
+      },
+      {
+       "de": "**Mangels** Beweisen wurde er freigesprochen.",
+       "fa": "به علت نبود مدرک تبرئه شد.",
+       "en": "He was acquitted for lack of evidence.",
+       "analyse": [
+        {
+         "de": "Beweisen",
+         "fa": "جمع بدون آرتیکل: Dativ",
+         "en": "plural without an article: dative"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Obgleich die Zeit knapp war, wurde alles fertig.",
+     "meaningFA": "با اینکه وقت کم بود، همه چیز آماده شد.",
+     "meaningEN": "Although time was short, everything was finished."
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Firma wächst; folglich sucht sie neue Mitarbeiter.",
+     "meaningFA": "شرکت رشد می‌کند؛ در نتیجه دنبال کارمند تازه است.",
+     "meaningEN": "The company is growing; consequently it is looking for new staff."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ferner ist zu beachten, dass die Frist bald endet.",
+     "meaningFA": "علاوه بر این باید توجه داشت که مهلت به‌زودی تمام می‌شود.",
+     "meaningEN": "Furthermore, it should be noted that the deadline is approaching."
+    },
+    {
+     "id": "ex-4",
+     "german": "Er sagte ab, zumal er krank war.",
+     "meaningFA": "او لغو کرد، به‌خصوص که مریض بود.",
+     "meaningEN": "He cancelled, especially as he was ill."
+    },
+    {
+     "id": "ex-5",
+     "german": "Soweit ich sehe, gibt es keine Fehler.",
+     "meaningFA": "تا جایی که می‌بینم، اشتباهی نیست.",
+     "meaningEN": "As far as I can see, there are no mistakes."
+    },
+    {
+     "id": "ex-6",
+     "german": "Um des Friedens willen gab sie nach.",
+     "meaningFA": "به خاطر حفظ آرامش کوتاه آمد.",
+     "meaningEN": "For the sake of peace she gave in."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Alltag und Schriftsprache",
+     "titleFA": "روزمره و نوشتاری",
+     "titleEN": "Everyday and formal",
+     "style": "simple",
+     "columns": [
+      "Alltag",
+      "Schriftsprache"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Gegengrund",
+       "cells": [
+        "obwohl",
+        "obgleich, obschon, obzwar, wenngleich"
+       ]
+      },
+      {
+       "rowLabel": "trotzdem",
+       "cells": [
+        "trotzdem",
+        "dennoch, gleichwohl, nichtsdestotrotz"
+       ]
+      },
+      {
+       "rowLabel": "Folge",
+       "cells": [
+        "deshalb, also",
+        "folglich, somit, mithin, infolgedessen"
+       ]
+      },
+      {
+       "rowLabel": "Zusatz",
+       "cells": [
+        "außerdem",
+        "zudem, ferner, des Weiteren"
+       ]
+      },
+      {
+       "rowLabel": "Bedingung",
+       "cells": [
+        "wenn",
+        "sofern"
+       ]
+      },
+      {
+       "rowLabel": "sonst",
+       "cells": [
+        "sonst",
+        "andernfalls"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "konzessivsaetze",
+    "konsekutivsaetze",
+    "satzverbindende-adverbien",
+    "praepositionen-statt-nebensatz"
+   ],
+   "exerciseSlugs": [
+    "ex-konsch-1",
+    "ex-konsch-2",
+    "ex-konsch-3",
+    "ex-konsch-4"
    ]
   }
  ],
@@ -967,9 +3333,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Der Zug fällt aus. Wir nehmen den Bus.",
-    "instructionDE": "Mit 'also' verbinden.",
-    "instructionFA": "با «also» وصل کن.",
-    "instructionEN": "Connect with 'also'.",
+    "instructionDE": "Mit 'also' verbinden. Schreib den ganzen Satz.",
+    "instructionFA": "با «also» وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'also'. Write the whole sentence.",
     "correctAnswer": "Der Zug fällt aus, also nehmen wir den Bus."
    },
    "explanationAfterAnswerDE": "Nach 'also' folgt das Verb direkt (Position 2).",
@@ -1157,9 +3523,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Ich bleibe zu Hause, weil ich erkältet bin.",
-    "instructionDE": "Mit 'Weil' beginnen.",
-    "instructionFA": "با «Weil» شروع کن.",
-    "instructionEN": "Start with 'Weil'.",
+    "instructionDE": "Mit 'Weil' beginnen. Schreib den ganzen Satz.",
+    "instructionFA": "با «Weil» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Weil'. Write the whole sentence.",
     "correctAnswer": "Weil ich erkältet bin, bleibe ich zu Hause."
    },
    "explanationAfterAnswerDE": "Nach dem Nebensatz folgt sofort das Verb des Hauptsatzes.",
@@ -1219,6 +3585,952 @@
     {
      "fa": "در جملهٔ وابسته با «ob»، فعل در انتها می‌آید.",
      "en": "In a subordinate clause with 'ob', the verb goes at the end."
+    }
+   ]
+  },
+  {
+   "id": "ex-konju-1",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "multipleChoice",
+   "promptDE": "Ich gehe nach Hause, ___ ich bin müde.",
+   "promptFA": "به خانه می‌روم، چون خسته‌ام. کدام درست است؟ کدام درست است؟",
+   "promptEN": "I'm going home because I'm tired. Which one is correct? Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "oder",
+     "denn",
+     "aber"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "denn",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "denn",
+       "fa": "دلیل را می‌گوید",
+       "en": "gives the reason"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konju-2",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: برنج می‌خواهی یا ماکارونی؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Would you like rice or pasta?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Möchtest du Reis ___ Nudeln?",
+    "correctAnswer": "oder",
+    "alternatives": [
+     "aber",
+     "denn"
+    ]
+   },
+   "explanationAfterAnswerDE": "oder",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "oder",
+       "fa": "یا، برای انتخاب",
+       "en": "or, for a choice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konju-3",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: سوپ داغ است، اما خوشمزه است.)",
+   "promptEN": "Complete with the correct form. (Meaning: The soup is hot, but it tastes good.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Suppe ist heiß, ___ sie schmeckt gut.",
+    "correctAnswer": "aber",
+    "alternatives": [
+     "denn",
+     "oder"
+    ]
+   },
+   "explanationAfterAnswerDE": "aber",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "aber",
+       "fa": "تضاد دو چیز",
+       "en": "a contrast"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konju-4",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: آب می‌خورم، چون تشنه‌ام.)",
+   "promptEN": "Form a correct sentence. (Meaning: I'm drinking water because I'm thirsty.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Durst",
+     "habe",
+     "denn",
+     "trinke",
+     "Wasser",
+     "Ich",
+     "ich"
+    ],
+    "correctSentence": "Ich trinke Wasser, denn ich habe Durst."
+   },
+   "explanationAfterAnswerDE": "denn",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "denn",
+       "fa": "بعدش فاعل، بعد فعل",
+       "en": "then the subject, then the verb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konj-5",
+   "lessonSlug": "konjunktionen",
+   "type": "multipleChoice",
+   "promptDE": "Das ist nicht Tee, ___ Kaffee.",
+   "promptFA": "این چای نیست، بلکه قهوه است. کدام درست است؟",
+   "promptEN": "This isn't tea, it's coffee. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "aber",
+     "sondern"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sondern",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sondern",
+       "fa": "بعد از منفی، جایگزین چیز نادرست",
+       "en": "after a negation, replacing the wrong thing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konj-6",
+   "lessonSlug": "konjunktionen",
+   "type": "multipleChoice",
+   "promptDE": "Das Auto ist alt, ___ es fährt noch gut.",
+   "promptFA": "ماشین قدیمی است، اما هنوز خوب کار می‌کند. کدام درست است؟",
+   "promptEN": "The car is old, but it still runs well. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "aber",
+     "sondern"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "aber",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "aber",
+       "fa": "منفی نیست و هر دو درست‌اند",
+       "en": "no negation, both are true"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nebeneinf-5",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "multipleChoice",
+   "promptDE": "___ es regnet, gehen wir spazieren.",
+   "promptFA": "با اینکه باران می‌آید، قدم می‌زنیم. کدام درست است؟",
+   "promptEN": "Although it's raining, we're going for a walk. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Obwohl",
+     "Trotzdem"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "obwohl",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "obwohl",
+       "fa": "فعل آخر جمله است",
+       "en": "the verb is at the end"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nebeneinf-6",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "multipleChoice",
+   "promptDE": "Weil ich müde war, ___ früh ins Bett.",
+   "promptFA": "چون خسته بودم، زود خوابیدم. کدام درست است؟",
+   "promptEN": "Because I was tired, I went to bed early. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ich ging",
+     "ging ich"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "ging ich",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ging ich",
+       "fa": "جمله‌ی اصلی با فعل شروع می‌شود",
+       "en": "the main clause starts with the verb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-deshtr-1",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "multipleChoice",
+   "promptDE": "Ich bin krank, deshalb ___ zu Hause.",
+   "promptFA": "بیمارم، به همین دلیل خانه می‌مانم. کدام درست است؟",
+   "promptEN": "I'm ill, so I'm staying at home. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ich bleibe",
+     "bleibe ich"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "deshalb",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "deshalb",
+       "fa": "بعدش بلافاصله فعل",
+       "en": "the verb follows at once"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-deshtr-2",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "multipleChoice",
+   "promptDE": "Es regnet, ___ gehen wir spazieren.",
+   "promptFA": "باران می‌آید، با این حال قدم می‌زنیم. کدام درست است؟",
+   "promptEN": "It's raining; nevertheless we're going for a walk. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "obwohl",
+     "trotzdem"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "trotzdem",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "trotzdem",
+       "fa": "فعل بلافاصله بعد از آن است",
+       "en": "the verb comes right after it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-deshtr-3",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: پول ندارم، برای همین آن را نمی‌خرم.)",
+   "promptEN": "Complete with the correct form. (Meaning: I have no money, so I'm not buying it.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe kein Geld, ___ kaufe ich das nicht.",
+    "correctAnswer": "deshalb",
+    "alternatives": [
+     "trotzdem",
+     "weil"
+    ]
+   },
+   "explanationAfterAnswerDE": "deshalb",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "deshalb",
+       "fa": "نتیجه",
+       "en": "result"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-deshtr-4",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: دیر است، با این حال او هنوز کار می‌کند.)",
+   "promptEN": "Form a correct sentence. (Meaning: It's late; nevertheless she is still working.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "noch",
+     "spät",
+     "Es",
+     "sie",
+     "ist",
+     "trotzdem",
+     "arbeitet"
+    ],
+    "correctSentence": "Es ist spät, trotzdem arbeitet sie noch."
+   },
+   "explanationAfterAnswerDE": "trotzdem",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "trotzdem",
+       "fa": "بعدش فعل، بعد فاعل",
+       "en": "then the verb, then the subject"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-dreipos-1",
+   "lessonSlug": "drei-positionen",
+   "type": "multipleChoice",
+   "promptDE": "Er ist müde, ___ er arbeitet weiter.",
+   "promptFA": "خسته است، اما به کار ادامه می‌دهد. کدام درست است؟",
+   "promptEN": "He is tired, but he goes on working. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "trotzdem",
+     "obwohl",
+     "aber"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "aber",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "aber",
+       "fa": "بعدش فاعل، بعد فعل",
+       "en": "then the subject, then the verb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-dreipos-2",
+   "lessonSlug": "drei-positionen",
+   "type": "multipleChoice",
+   "promptDE": "Sie lernt viel, ___ sie bald eine Prüfung hat.",
+   "promptFA": "زیاد درس می‌خواند، چون به‌زودی امتحان دارد. کدام درست است؟",
+   "promptEN": "She studies a lot because she has an exam soon. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "denn",
+     "weil",
+     "deshalb"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "weil",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "weil",
+       "fa": "فعل آخر جمله است",
+       "en": "the verb is at the end"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-dreipos-3",
+   "lessonSlug": "drei-positionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: سرد است، برای همین کاپشن می‌پوشم.)",
+   "promptEN": "Complete with the correct form. (Meaning: It's cold, so I'm putting on a jacket.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ist kalt, ___ ziehe ich eine Jacke an.",
+    "correctAnswer": "deshalb",
+    "alternatives": [
+     "denn",
+     "weil"
+    ]
+   },
+   "explanationAfterAnswerDE": "deshalb",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "deshalb",
+       "fa": "فعل بلافاصله بعد از آن است",
+       "en": "the verb comes right after it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-dreipos-4",
+   "lessonSlug": "drei-positionen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: نمی‌آیم، چون باید کار کنم.)",
+   "promptEN": "Form a correct sentence. (Meaning: I'm not coming because I have to work.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "nicht",
+     "ich",
+     "komme",
+     "Ich",
+     "arbeiten",
+     "weil",
+     "muss"
+    ],
+    "correctSentence": "Ich komme nicht, weil ich arbeiten muss."
+   },
+   "explanationAfterAnswerDE": "weil",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "weil",
+       "fa": "فعل صرف‌شده آخرِ آخر",
+       "en": "the conjugated verb comes last"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konfeh-1",
+   "lessonSlug": "konnektoren-fehler",
+   "type": "multipleChoice",
+   "promptDE": "Er sagt, ___ er keine Zeit hat.",
+   "promptFA": "می‌گوید که وقت ندارد. کدام درست است؟",
+   "promptEN": "He says that he has no time. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das",
+     "dass"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "dass",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "dass",
+       "fa": "جمله‌ی وابسته را شروع می‌کند",
+       "en": "introduces a subordinate clause"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konfeh-2",
+   "lessonSlug": "konnektoren-fehler",
+   "type": "multipleChoice",
+   "promptDE": "___ ich jung war, hatte ich lange Haare.",
+   "promptFA": "وقتی جوان بودم، موهای بلند داشتم. کدام درست است؟",
+   "promptEN": "When I was young, I had long hair. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wenn",
+     "Als"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "als",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "als",
+       "fa": "یک دوره در گذشته",
+       "en": "one period in the past"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konfeh-3",
+   "lessonSlug": "konnektoren-fehler",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: با اینکه دیر است، او هنوز کار می‌کند.)",
+   "promptEN": "Complete with the correct form. (Meaning: Although it's late, she is still working.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Obwohl es spät ist, ___ noch.",
+    "correctAnswer": "arbeitet sie",
+    "alternatives": [
+     "aber sie arbeitet",
+     "sie arbeitet"
+    ]
+   },
+   "explanationAfterAnswerDE": "arbeitet sie",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "arbeitet sie",
+       "fa": "فعل بلافاصله بعد از ویرگول، بدون aber",
+       "en": "the verb right after the comma, without aber"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konfeh-4",
+   "lessonSlug": "konnektoren-fehler",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: برای همین امروز نمی‌توانم بیایم.)",
+   "promptEN": "Form a correct sentence. (Meaning: That's why I can't come today.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "nicht",
+     "kommen",
+     "kann",
+     "Deshalb",
+     "ich",
+     "heute"
+    ],
+    "correctSentence": "Deshalb kann ich heute nicht kommen."
+   },
+   "explanationAfterAnswerDE": "deshalb",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "deshalb",
+       "fa": "بعدش فعل، بعد فاعل",
+       "en": "then the verb, then the subject"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-zweit-1",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "multipleChoice",
+   "promptDE": "Wir haben ___ Brot noch Milch.",
+   "promptFA": "نه نان داریم نه شیر. کدام درست است؟",
+   "promptEN": "We have neither bread nor milk. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "weder",
+     "kein",
+     "entweder"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "weder … noch",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "weder … noch",
+       "fa": "نه … نه",
+       "en": "neither … nor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-zweit-2",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فیلم درست است که طولانی بود، اما هیجان‌انگیز بود.)",
+   "promptEN": "Complete with the correct form. (Meaning: The film was long, admittedly, but exciting.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Film war ___ lang, aber spannend.",
+    "correctAnswer": "zwar",
+    "alternatives": [
+     "weder",
+     "sowohl"
+    ]
+   },
+   "explanationAfterAnswerDE": "zwar … aber",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zwar … aber",
+       "fa": "درست است که … اما",
+       "en": "admittedly … but"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-zweit-3",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او نه‌تنها باهوش، بلکه مهربان هم هست.)",
+   "promptEN": "Complete with the correct form. (Meaning: She is not only clever but also kind.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ist nicht nur klug, ___ auch nett.",
+    "correctAnswer": "sondern",
+    "alternatives": [
+     "aber",
+     "als"
+    ]
+   },
+   "explanationAfterAnswerDE": "nicht nur … sondern auch",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "nicht nur … sondern auch",
+       "fa": "نه‌تنها … بلکه",
+       "en": "not only … but also"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-zweit-4",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: او نه قهوه می‌خورد نه چای.)",
+   "promptEN": "Form a correct sentence. (Meaning: He drinks neither coffee nor tea.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Kaffee",
+     "trinkt",
+     "noch",
+     "Er",
+     "Tee",
+     "weder"
+    ],
+    "correctSentence": "Er trinkt weder Kaffee noch Tee."
+   },
+   "explanationAfterAnswerDE": "weder … noch",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "weder … noch",
+       "fa": "بدون nicht",
+       "en": "without nicht"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-jedest-1",
+   "lessonSlug": "je-desto",
+   "type": "multipleChoice",
+   "promptDE": "Je länger du wartest, desto teurer ___.",
+   "promptFA": "هر چه بیشتر صبر کنی، گران‌تر می‌شود. کدام درست است؟",
+   "promptEN": "The longer you wait, the more expensive it gets. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "es wird",
+     "wird es"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "wird es",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wird es",
+       "fa": "بعد از صفت برتر، اول فعل",
+       "en": "after the comparative, first the verb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-jedest-2",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: هر چه کمتر بخوابم، خسته‌ترم.)",
+   "promptEN": "Complete with the correct form. (Meaning: The less I sleep, the more tired I am.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je ___ ich schlafe, desto müder bin ich.",
+    "correctAnswer": "weniger",
+    "alternatives": [
+     "wenig",
+     "am wenigsten"
+    ]
+   },
+   "explanationAfterAnswerDE": "weniger",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "weniger",
+       "fa": "صفت برتر لازم است",
+       "en": "a comparative is needed"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-jedest-3",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: هر چه تندتر برانی، زودتر می‌رسیم.)",
+   "promptEN": "Complete with the correct form. (Meaning: The faster you drive, the sooner we'll be there.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je schneller du fährst, ___ früher sind wir da.",
+    "correctAnswer": "desto",
+    "alternatives": [
+     "je",
+     "als"
+    ]
+   },
+   "explanationAfterAnswerDE": "desto",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "desto",
+       "fa": "جفتِ je است",
+       "en": "the partner of je"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-jedest-4",
+   "lessonSlug": "je-desto",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: هر چه بیشتر می‌خورد، چاق‌تر می‌شود.)",
+   "promptEN": "Form a correct sentence. (Meaning: The more he eats, the fatter he gets.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "desto",
+     "mehr",
+     "isst",
+     "Je",
+     "er",
+     "dicker",
+     "wird",
+     "er"
+    ],
+    "correctSentence": "Je mehr er isst, desto dicker wird er."
+   },
+   "explanationAfterAnswerDE": "wird",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wird",
+       "fa": "بلافاصله بعد از dicker",
+       "en": "right after dicker"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konsch-1",
+   "lessonSlug": "konnektoren-schriftsprache",
+   "type": "multipleChoice",
+   "promptDE": "Wir nehmen den Zug, ___ die Straßen glatt sind.",
+   "promptFA": "با قطار می‌رویم، به‌خصوص که جاده‌ها لغزنده است. کدام درست است؟",
+   "promptEN": "We're taking the train, especially as the roads are icy. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "zumal",
+     "folglich",
+     "ferner"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "zumal",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zumal",
+       "fa": "دلیل اضافه، فعل آخر",
+       "en": "an additional reason, verb at the end"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konsch-2",
+   "lessonSlug": "konnektoren-schriftsprache",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تا جایی که می‌دانم، هنوز در Linz زندگی می‌کند.)",
+   "promptEN": "Complete with the correct form. (Meaning: As far as I know, she still lives in Linz.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich weiß, wohnt sie noch in Linz.",
+    "correctAnswer": "Soviel",
+    "alternatives": [
+     "Zumal",
+     "Folglich"
+    ]
+   },
+   "explanationAfterAnswerDE": "soviel",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "soviel",
+       "fa": "تا جایی که",
+       "en": "as far as"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konsch-3",
+   "lessonSlug": "konnektoren-schriftsprache",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: قرارداد باطل است؛ در نتیجه چیزی پرداخت نمی‌کنیم.)",
+   "promptEN": "Complete with the correct form. (Meaning: The contract is invalid; consequently we won't pay anything.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Vertrag ist ungültig; ___ zahlen wir nichts.",
+    "correctAnswer": "folglich",
+    "alternatives": [
+     "wenngleich",
+     "zumal"
+    ]
+   },
+   "explanationAfterAnswerDE": "folglich",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "folglich",
+       "fa": "نتیجه، بعدش فعل",
+       "en": "result, then the verb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konsch-4",
+   "lessonSlug": "konnektoren-schriftsprache",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: با اینکه ثروتمند است، ساده زندگی می‌کند.)",
+   "promptEN": "Form a correct sentence. (Meaning: Although he is rich, he lives simply.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "lebt",
+     "er",
+     "er",
+     "Wenngleich",
+     "einfach",
+     "ist",
+     "reich"
+    ],
+    "correctSentence": "Wenngleich er reich ist, lebt er einfach."
+   },
+   "explanationAfterAnswerDE": "wenngleich",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wenngleich",
+       "fa": "شکل رسمی obwohl",
+       "en": "the formal form of obwohl"
+      }
+     ]
     }
    ]
   }

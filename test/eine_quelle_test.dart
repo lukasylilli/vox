@@ -205,6 +205,8 @@ void main() {
         'assets/data/modalverben_grammar.json',
         'assets/data/positionsverben_grammar.json',
         'assets/data/verb_praep_grammar.json',
+        'assets/data/konnektoren_grammar.json',
+        'assets/data/nvv_grammar.json',
       };
       for (final d in dateien) {
         expect(wo(d), hasLength(nurQuelle.contains(d) ? 0 : 1), reason: d);
@@ -261,8 +263,6 @@ void main() {
         if (f.readAsStringSync().contains('"quiz"')) mit.add(p.split('/').last);
       }
       expect(mit, {
-        'konnektoren_grammar.json',
-        'nvv_grammar.json',
         'redemittel_1010_grammar.json',
         'redemittel_goethe_b2_grammar.json',
         'redemittel_oesd_b2_grammar.json',

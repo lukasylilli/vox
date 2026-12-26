@@ -169,7 +169,7 @@ void main() {
           findsOneWidget);
 
       // Thema ohne eigene Übungen: die seines Decks, nie ein leerer Knopf.
-      router.go(AppRoutes.grammatikStart('nvv'));
+      router.go(AppRoutes.grammatikStart('redemittel-1010'));
       await tester.pumpAndSettle();
       expect(find.byIcon(Icons.lock_outline_rounded), findsNothing);
       // Alte Adresse führt weiter.
