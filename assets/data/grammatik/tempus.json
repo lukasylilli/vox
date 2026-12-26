@@ -87,8 +87,17 @@
      "meaningFA": "او هفتهٔ پیش به برلین رفت.",
      "meaningEN": "She went to Berlin last week.",
      "noteDE": "Bewegungsverb → 'sein'.",
-     "noteFA": "فعل حرکتی → 'sein'.",
-     "noteEN": "Verb of motion → 'sein'."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sein",
+         "fa": "فعل حرکتی",
+         "en": "Verb of motion"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -102,8 +111,17 @@
      "meaningFA": "من امروز صبح بیدار شدم.",
      "meaningEN": "I woke up this morning.",
      "noteDE": "Zustandsänderung → 'sein'.",
-     "noteFA": "تغییر حالت → 'sein'.",
-     "noteEN": "Change of state → 'sein'."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sein",
+         "fa": "تغییر حالت",
+         "en": "Change of state"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -523,8 +541,12 @@
      "meaningFA": "او احتمالاً الان خانه است.",
      "meaningEN": "He is probably already home.",
      "noteDE": "Vermutung über die Gegenwart.",
-     "noteFA": "حدس دربارهٔ زمان حال.",
-     "noteEN": "Assumption about the present."
+     "note": [
+      {
+       "fa": "حدس دربارهٔ زمان حال.",
+       "en": "Assumption about the present."
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -598,8 +620,12 @@
      "meaningFA": "او احتمالاً قبلاً رسیده بوده است.",
      "meaningEN": "She has probably already arrived.",
      "noteDE": "Vermutung über die Vergangenheit.",
-     "noteFA": "حدس دربارهٔ گذشته.",
-     "noteEN": "Assumption about the past."
+     "note": [
+      {
+       "fa": "حدس دربارهٔ گذشته.",
+       "en": "Assumption about the past."
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -658,8 +684,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'fahren' ist ein Bewegungsverb → Perfekt mit 'sein'.",
-   "explanationAfterAnswerFA": "«fahren» فعل حرکتی است → Perfekt با «sein».",
-   "explanationAfterAnswerEN": "'fahren' is a verb of motion → Perfect with 'sein'."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "fahren",
+       "fa": "حرکت: Perfekt با sein",
+       "en": "movement: perfect with sein"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-perfekt-2",
@@ -678,8 +713,17 @@
     ]
    },
    "explanationAfterAnswerDE": "'aufwachen' beschreibt eine Zustandsänderung → 'sein'.",
-   "explanationAfterAnswerFA": "«aufwachen» تغییر حالت است → «sein».",
-   "explanationAfterAnswerEN": "'aufwachen' describes a change of state → 'sein'."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "aufwachen",
+       "fa": "تغییر حالت: Perfekt با sein",
+       "en": "change of state: perfect with sein"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-perfekt-3",
@@ -701,8 +745,12 @@
     "correctSentence": "Wir haben gestern einen Film gesehen."
    },
    "explanationAfterAnswerDE": "Hilfsverb an Position 2, Partizip II am Satzende.",
-   "explanationAfterAnswerFA": "فعل کمکی در جایگاه دوم، Partizip II در انتهای جمله.",
-   "explanationAfterAnswerEN": "Auxiliary verb in position 2, Partizip II at the end."
+   "erklaerung": [
+    {
+     "fa": "فعل کمکی در جایگاه دوم، Partizip II در انتهای جمله.",
+     "en": "Auxiliary verb in position 2, Partizip II at the end."
+    }
+   ]
   },
   {
    "id": "ex-perfekt-4",
@@ -720,8 +768,12 @@
     "correctAnswer": "Die Firma hat neue Mitarbeiter eingestellt."
    },
    "explanationAfterAnswerDE": "'einstellen' ist trennbar: ein-ge-stellt.",
-   "explanationAfterAnswerFA": "«einstellen» فعل جداشدنی است: ein-ge-stellt.",
-   "explanationAfterAnswerEN": "'einstellen' is separable: ein-ge-stellt."
+   "erklaerung": [
+    {
+     "fa": "«einstellen» فعل جداشدنی است: ein-ge-stellt.",
+     "en": "'einstellen' is separable: ein-ge-stellt."
+    }
+   ]
   },
   {
    "id": "ex-praet-1",
@@ -741,8 +793,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Präteritum von 'haben' bei 'wir' ist 'hatten'.",
-   "explanationAfterAnswerFA": "Präteritum فعل «haben» برای «wir»، «hatten» است.",
-   "explanationAfterAnswerEN": "The Präteritum of 'haben' for 'wir' is 'hatten'."
+   "erklaerung": [
+    {
+     "fa": "Präteritum فعل «haben» برای «wir»، «hatten» است.",
+     "en": "The Präteritum of 'haben' for 'wir' is 'hatten'."
+    }
+   ]
   },
   {
    "id": "ex-praet-2",
@@ -761,8 +817,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Bei 'sie' (Singular) lautet die Form 'war'.",
-   "explanationAfterAnswerFA": "برای «sie» (مفرد) شکل درست «war» است.",
-   "explanationAfterAnswerEN": "For 'sie' (singular), the form is 'war'."
+   "erklaerung": [
+    {
+     "fa": "برای «sie» (مفرد) شکل درست «war» است.",
+     "en": "For 'sie' (singular), the form is 'war'."
+    }
+   ]
   },
   {
    "id": "ex-praet-3",
@@ -793,8 +853,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Unregelmäßige Verben ändern ihren Stamm im Präteritum.",
-   "explanationAfterAnswerFA": "افعال بی‌قاعده ریشه‌شان در Präteritum تغییر می‌کند.",
-   "explanationAfterAnswerEN": "Irregular verbs change their stem in the simple past."
+   "erklaerung": [
+    {
+     "fa": "افعال بی‌قاعده ریشه‌شان در Präteritum تغییر می‌کند.",
+     "en": "Irregular verbs change their stem in the simple past."
+    }
+   ]
   },
   {
    "id": "ex-praet-4",
@@ -816,8 +880,12 @@
     "correctSentence": "Wir gingen jeden Sommer ans Meer."
    },
    "explanationAfterAnswerDE": "Präteritum von 'gehen' ist 'gingen' (wir).",
-   "explanationAfterAnswerFA": "Präteritum فعل «gehen» برای «wir»، «gingen» است.",
-   "explanationAfterAnswerEN": "The Präteritum of 'gehen' for 'wir' is 'gingen'."
+   "erklaerung": [
+    {
+     "fa": "Präteritum فعل «gehen» برای «wir»، «gingen» است.",
+     "en": "The Präteritum of 'gehen' for 'wir' is 'gingen'."
+    }
+   ]
   },
   {
    "id": "ex-plusq-1",
@@ -837,8 +905,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Plusquamperfekt: 'hatte' + Partizip II für die Vorvergangenheit.",
-   "explanationAfterAnswerFA": "Plusquamperfekt: «hatte» + Partizip II برای گذشتهٔ پیش از گذشته.",
-   "explanationAfterAnswerEN": "Plusquamperfekt: 'hatte' + Partizip II for the past-before-past."
+   "erklaerung": [
+    {
+     "fa": "Plusquamperfekt: «hatte» + Partizip II برای گذشتهٔ پیش از گذشته.",
+     "en": "Plusquamperfekt: 'hatte' + Partizip II for the past-before-past."
+    }
+   ]
   },
   {
    "id": "ex-plusq-2",
@@ -857,8 +929,17 @@
     ]
    },
    "explanationAfterAnswerDE": "'ankommen' ist ein Bewegungsverb → 'sein' im Plusquamperfekt.",
-   "explanationAfterAnswerFA": "«ankommen» فعل حرکتی است → «sein» در Plusquamperfekt.",
-   "explanationAfterAnswerEN": "'ankommen' is a verb of motion → 'sein' in the Plusquamperfekt."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ankommen",
+       "fa": "حرکت: Plusquamperfekt با sein",
+       "en": "movement: past perfect with sein"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-plusq-3",
@@ -876,8 +957,12 @@
     "correctAnswer": "Ich hatte meine Schlüssel vergessen und musste zurückgehen."
    },
    "explanationAfterAnswerDE": "Das erste Ereignis (vergessen) steht im Plusquamperfekt.",
-   "explanationAfterAnswerFA": "رویداد اول (فراموش کردن) در Plusquamperfekt می‌آید.",
-   "explanationAfterAnswerEN": "The first event (forgetting) is in the Plusquamperfekt."
+   "erklaerung": [
+    {
+     "fa": "رویداد اول (فراموش کردن) در Plusquamperfekt می‌آید.",
+     "en": "The first event (forgetting) is in the Plusquamperfekt."
+    }
+   ]
   },
   {
    "id": "ex-plusq-4",
@@ -899,8 +984,12 @@
     "correctSentence": "Sie hatte den Brief nicht gelesen."
    },
    "explanationAfterAnswerDE": "Plusquamperfekt: 'hatte' an Position 2, Partizip II am Ende.",
-   "explanationAfterAnswerFA": "Plusquamperfekt: «hatte» در جایگاه دوم، Partizip II در انتها.",
-   "explanationAfterAnswerEN": "Plusquamperfekt: 'hatte' in position 2, Partizip II at the end."
+   "erklaerung": [
+    {
+     "fa": "Plusquamperfekt: «hatte» در جایگاه دوم، Partizip II در انتها.",
+     "en": "Plusquamperfekt: 'hatte' in position 2, Partizip II at the end."
+    }
+   ]
   },
   {
    "id": "ex-fut1-1",
@@ -920,8 +1009,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "Bei 'ich' lautet die Form von 'werden' 'werde'.",
-   "explanationAfterAnswerFA": "برای «ich» شکل «werden»، «werde» است.",
-   "explanationAfterAnswerEN": "For 'ich', the form of 'werden' is 'werde'."
+   "erklaerung": [
+    {
+     "fa": "برای «ich» شکل «werden»، «werde» است.",
+     "en": "For 'ich', the form of 'werden' is 'werde'."
+    }
+   ]
   },
   {
    "id": "ex-fut1-2",
@@ -940,8 +1033,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Bei Plural-Subjekten (Preise) lautet die Form 'werden'.",
-   "explanationAfterAnswerFA": "برای فاعل جمع (Preise) شکل «werden» درست است.",
-   "explanationAfterAnswerEN": "For plural subjects (Preise), the form is 'werden'."
+   "erklaerung": [
+    {
+     "fa": "برای فاعل جمع (Preise) شکل «werden» درست است.",
+     "en": "For plural subjects (Preise), the form is 'werden'."
+    }
+   ]
   },
   {
    "id": "ex-fut1-3",
@@ -964,8 +1061,12 @@
     "correctSentence": "Wir werden das Haus bis Sommer renovieren."
    },
    "explanationAfterAnswerDE": "'werden' an Position 2, der Infinitiv am Satzende.",
-   "explanationAfterAnswerFA": "«werden» در جایگاه دوم، مصدر در انتهای جمله.",
-   "explanationAfterAnswerEN": "'werden' in position 2, the infinitive at the end."
+   "erklaerung": [
+    {
+     "fa": "«werden» در جایگاه دوم، مصدر در انتهای جمله.",
+     "en": "'werden' in position 2, the infinitive at the end."
+    }
+   ]
   },
   {
    "id": "ex-fut1-4",
@@ -983,8 +1084,12 @@
     "correctAnswer": "Sie wird die Prüfung sicher bestehen."
    },
    "explanationAfterAnswerDE": "'werden' + Infinitiv drückt die Zukunft aus.",
-   "explanationAfterAnswerFA": "«werden» + مصدر آینده را بیان می‌کند.",
-   "explanationAfterAnswerEN": "'werden' + infinitive expresses the future."
+   "erklaerung": [
+    {
+     "fa": "«werden» + مصدر آینده را بیان می‌کند.",
+     "en": "'werden' + infinitive expresses the future."
+    }
+   ]
   },
   {
    "id": "ex-fut2-1",
@@ -1004,8 +1109,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "Bei 'wir' lautet die Form von 'werden' 'werden'.",
-   "explanationAfterAnswerFA": "برای «wir» شکل «werden»، «werden» است.",
-   "explanationAfterAnswerEN": "For 'wir', the form of 'werden' is 'werden'."
+   "erklaerung": [
+    {
+     "fa": "برای «wir» شکل «werden»، «werden» است.",
+     "en": "For 'wir', the form of 'werden' is 'werden'."
+    }
+   ]
   },
   {
    "id": "ex-fut2-2",
@@ -1024,8 +1133,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Partizip II von 'ankommen' ist 'angekommen'.",
-   "explanationAfterAnswerFA": "Partizip II فعل «ankommen»، «angekommen» است.",
-   "explanationAfterAnswerEN": "The Partizip II of 'ankommen' is 'angekommen'."
+   "erklaerung": [
+    {
+     "fa": "Partizip II فعل «ankommen»، «angekommen» است.",
+     "en": "The Partizip II of 'ankommen' is 'angekommen'."
+    }
+   ]
   },
   {
    "id": "ex-fut2-3",
@@ -1049,8 +1162,12 @@
     "correctSentence": "Er wird das Buch bis morgen gelesen haben."
    },
    "explanationAfterAnswerDE": "Futur II: 'werden' ... Partizip II + haben/sein.",
-   "explanationAfterAnswerFA": "Futur II: «werden» ... Partizip II + haben/sein.",
-   "explanationAfterAnswerEN": "Futur II: 'werden' ... Partizip II + haben/sein."
+   "erklaerung": [
+    {
+     "fa": "ساخت Futur II: فعل werden در جای دوم؛ آخر جمله Partizip II با haben یا sein.",
+     "en": "Futur II: werden in second position; at the end Partizip II with haben or sein."
+    }
+   ]
   },
   {
    "id": "ex-fut2-4",
@@ -1068,8 +1185,12 @@
     "correctAnswer": "Die Firma wird bis Jahresende expandiert haben."
    },
    "explanationAfterAnswerDE": "Futur II drückt eine abgeschlossene Handlung in der Zukunft aus.",
-   "explanationAfterAnswerFA": "Futur II کنش تمام‌شده در آینده را بیان می‌کند.",
-   "explanationAfterAnswerEN": "Futur II expresses a completed action in the future."
+   "erklaerung": [
+    {
+     "fa": "Futur II کنش تمام‌شده در آینده را بیان می‌کند.",
+     "en": "Futur II expresses a completed action in the future."
+    }
+   ]
   }
  ]
 }

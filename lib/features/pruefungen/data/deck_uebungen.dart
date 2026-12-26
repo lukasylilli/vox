@@ -158,8 +158,6 @@ GrammatikUebung? _luecke(String gruppe, DeckEintrag e) {
     aufgabeFa: 'جای خالی را کامل کنید — «${e.fa.trim()}»',
     aufgabeEn: 'Fill in the gap — “${e.en.trim()}”',
     erklaerungDe: '',
-    erklaerungFa: '',
-    erklaerungEn: '',
     satz: '${satz.substring(0, i)}___${satz.substring(i + l.length)}',
     // Lösung vorn — UebungKarte mischt fillBlank mit festem Samen.
     optionen: [l, ...falsch],

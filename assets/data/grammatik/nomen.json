@@ -84,8 +84,17 @@
      "meaningFA": "آپارتمان",
      "meaningEN": "the apartment",
      "noteDE": "Endung -ung → feminin.",
-     "noteFA": "پسوند -ung → مؤنث.",
-     "noteEN": "Ending -ung → feminine."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "-ung",
+         "fa": "همیشه مؤنث",
+         "en": "always feminine"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -93,8 +102,17 @@
      "meaningFA": "آزادی",
      "meaningEN": "the freedom",
      "noteDE": "Endung -heit → feminin.",
-     "noteFA": "پسوند -heit → مؤنث.",
-     "noteEN": "Ending -heit → feminine."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "-heit",
+         "fa": "همیشه مؤنث",
+         "en": "always feminine"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -102,8 +120,17 @@
      "meaningFA": "دختر",
      "meaningEN": "the girl",
      "noteDE": "Endung -chen → immer neutrum.",
-     "noteFA": "پسوند -chen → همیشه خنثی.",
-     "noteEN": "Ending -chen → always neuter."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "-chen",
+         "fa": "همیشه خنثی",
+         "en": "always neuter"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -111,8 +138,17 @@
      "meaningFA": "معلم مرد",
      "meaningEN": "the (male) teacher",
      "noteDE": "Endung -er bei Personen → meist maskulin.",
-     "noteFA": "پسوند -er برای اشخاص → اغلب مذکر.",
-     "noteEN": "Ending -er for people → mostly masculine."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "-er",
+         "fa": "برای اشخاص، اغلب مذکر",
+         "en": "for people, mostly masculine"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -120,8 +156,17 @@
      "meaningFA": "امکان",
      "meaningEN": "the possibility",
      "noteDE": "Endung -keit → feminin.",
-     "noteFA": "پسوند -keit → مؤنث.",
-     "noteEN": "Ending -keit → feminine."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "-keit",
+         "fa": "همیشه مؤنث",
+         "en": "always feminine"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -299,8 +344,12 @@
      "meaningFA": "سیب → سیب‌ها",
      "meaningEN": "apple → apples",
      "noteDE": "Umlaut ohne Endung.",
-     "noteFA": "Umlaut بدون پایانه.",
-     "noteEN": "Umlaut without an ending."
+     "note": [
+      {
+       "fa": "Umlaut بدون پایانه.",
+       "en": "Umlaut without an ending."
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -448,8 +497,12 @@
      "meaningFA": "کار + مکان → محل کار",
      "meaningEN": "work + place → workplace",
      "noteDE": "Fugenelement -s-.",
-     "noteFA": "عنصر پیوندی -s-.",
-     "noteEN": "Linking element -s-."
+     "note": [
+      {
+       "fa": "عنصر پیوندی -s-.",
+       "en": "Linking element -s-."
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -457,8 +510,12 @@
      "meaningFA": "خورشید + عینک → عینک آفتابی",
      "meaningEN": "sun + glasses → sunglasses",
      "noteDE": "Fugenelement -n-.",
-     "noteFA": "عنصر پیوندی -n-.",
-     "noteEN": "Linking element -n-."
+     "note": [
+      {
+       "fa": "عنصر پیوندی -n-.",
+       "en": "Linking element -n-."
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -589,8 +646,17 @@
      "meaningFA": "من آن دانشجو را خوب می‌شناسم.",
      "meaningEN": "I know the student well.",
      "noteDE": "Akkusativ: 'den Studenten'.",
-     "noteFA": "Akkusativ: «den Studenten».",
-     "noteEN": "Accusative: 'den Studenten'."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "den Studenten",
+         "fa": "Akkusativ",
+         "en": "accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -892,8 +958,12 @@
      "meaningFA": "خواندن برایم لذت زیادی دارد.",
      "meaningEN": "Reading is a lot of fun for me.",
      "noteDE": "Infinitiv als Nomen (immer neutrum).",
-     "noteFA": "مصدر به‌عنوان اسم (همیشه خنثی).",
-     "noteEN": "Infinitive as a noun (always neuter)."
+     "note": [
+      {
+       "fa": "مصدر به‌عنوان اسم (همیشه خنثی).",
+       "en": "Infinitive as a noun (always neuter)."
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -1168,8 +1238,17 @@
      "meaningFA": "برادرم کارمند یک بانک است.",
      "meaningEN": "My brother is an employee at a bank.",
      "noteDE": "Ohne Artikel, ein Mann ⇒ -er.",
-     "noteFA": "بدون آرتیکل، یک مرد ⇒ -er.",
-     "noteEN": "No article, one man ⇒ -er."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "-er",
+         "fa": "بدون آرتیکل، یک مرد",
+         "en": "No article, one man"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -1183,8 +1262,17 @@
      "meaningFA": "همه‌ی کارمندان در دسامبر پول بیشتری می‌گیرند.",
      "meaningEN": "All employees get more money in December.",
      "noteDE": "Plural nach alle ⇒ -en.",
-     "noteFA": "جمع بعد از alle ⇒ -en.",
-     "noteEN": "Plural after alle ⇒ -en."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "-en",
+         "fa": "جمع بعد از alle",
+         "en": "Plural after alle"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -1192,8 +1280,17 @@
      "meaningFA": "دیروز یک آشنا (مرد) از وین را دیدم.",
      "meaningEN": "Yesterday I met an acquaintance from Vienna.",
      "noteDE": "Akkusativ maskulin ⇒ -en.",
-     "noteFA": "Akkusativ مذکر ⇒ -en.",
-     "noteEN": "Accusative masculine ⇒ -en."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "-en",
+         "fa": "Akkusativ مذکر",
+         "en": "Accusative masculine"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -1207,8 +1304,17 @@
      "meaningFA": "خبر تازه‌ای هست؟",
      "meaningEN": "Is there anything new?",
      "noteDE": "Nach etwas: das Neue ⇒ etwas Neues.",
-     "noteFA": "بعد از etwas: das Neue ⇒ etwas Neues.",
-     "noteEN": "After etwas: das Neue ⇒ etwas Neues."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "etwas Neues",
+         "fa": "بعد از etwas: das Neue",
+         "en": "After etwas: das Neue"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -1291,8 +1397,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Wörter auf -heit sind feminin: die Freiheit.",
-   "explanationAfterAnswerFA": "کلمات با پسوند -heit مؤنث‌اند: die Freiheit.",
-   "explanationAfterAnswerEN": "Words ending in -heit are feminine: die Freiheit."
+   "erklaerung": [
+    {
+     "fa": "کلمات با پسوند -heit مؤنث‌اند: die Freiheit.",
+     "en": "Words ending in -heit are feminine: die Freiheit."
+    }
+   ]
   },
   {
    "id": "ex-genus-2",
@@ -1323,8 +1433,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Diese Endungen zeigen fast immer das gleiche Genus an.",
-   "explanationAfterAnswerFA": "این پسوندها تقریباً همیشه یک جنسیت را نشان می‌دهند.",
-   "explanationAfterAnswerEN": "These endings almost always indicate the same gender."
+   "erklaerung": [
+    {
+     "fa": "این پسوندها تقریباً همیشه یک جنسیت را نشان می‌دهند.",
+     "en": "These endings almost always indicate the same gender."
+    }
+   ]
   },
   {
    "id": "ex-genus-3",
@@ -1343,8 +1457,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Wörter auf -chen sind immer neutrum: das Mädchen.",
-   "explanationAfterAnswerFA": "کلمات با پسوند -chen همیشه خنثی‌اند: das Mädchen.",
-   "explanationAfterAnswerEN": "Words ending in -chen are always neuter: das Mädchen."
+   "erklaerung": [
+    {
+     "fa": "کلمات با پسوند -chen همیشه خنثی‌اند: das Mädchen.",
+     "en": "Words ending in -chen are always neuter: das Mädchen."
+    }
+   ]
   },
   {
    "id": "ex-genus-4",
@@ -1365,8 +1483,17 @@
     "correctSentence": "Der Lehrer ist sehr freundlich."
    },
    "explanationAfterAnswerDE": "'Lehrer' (Person, männlich) → maskulin: der Lehrer.",
-   "explanationAfterAnswerFA": "«Lehrer» (شخص، مرد) → مذکر: der Lehrer.",
-   "explanationAfterAnswerEN": "'Lehrer' (person, male) → masculine: der Lehrer."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Lehrer",
+       "fa": "شخص مرد: مذکر",
+       "en": "a male person: masculine"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-plural-1",
@@ -1386,8 +1513,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Plural von 'Buch' ist 'Bücher' (-er + Umlaut).",
-   "explanationAfterAnswerFA": "جمع «Buch»، «Bücher» است (-er + Umlaut).",
-   "explanationAfterAnswerEN": "The plural of 'Buch' is 'Bücher' (-er + umlaut)."
+   "erklaerung": [
+    {
+     "fa": "جمع «Buch»، «Bücher» است (-er + Umlaut).",
+     "en": "The plural of 'Buch' is 'Bücher' (-er + umlaut)."
+    }
+   ]
   },
   {
    "id": "ex-plural-2",
@@ -1418,8 +1549,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Jedes Nomen hat eine eigene, meist unregelmäßige Pluralform.",
-   "explanationAfterAnswerFA": "هر اسم شکل جمع مخصوص خودش را دارد که اغلب بی‌قاعده است.",
-   "explanationAfterAnswerEN": "Each noun has its own, usually irregular plural form."
+   "erklaerung": [
+    {
+     "fa": "هر اسم شکل جمع مخصوص خودش را دارد که اغلب بی‌قاعده است.",
+     "en": "Each noun has its own, usually irregular plural form."
+    }
+   ]
   },
   {
    "id": "ex-plural-3",
@@ -1438,8 +1573,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Plural von 'Tisch' ist 'Tische' (-e).",
-   "explanationAfterAnswerFA": "جمع «Tisch»، «Tische» است (-e).",
-   "explanationAfterAnswerEN": "The plural of 'Tisch' is 'Tische' (-e)."
+   "erklaerung": [
+    {
+     "fa": "جمع «Tisch»، «Tische» است (-e).",
+     "en": "The plural of 'Tisch' is 'Tische' (-e)."
+    }
+   ]
   },
   {
    "id": "ex-plural-4",
@@ -1457,8 +1596,12 @@
     "correctAnswer": "Die Kinder spielen im Garten."
    },
    "explanationAfterAnswerDE": "Plural von 'Kind' ist 'Kinder'; das Verb wird ebenfalls angepasst.",
-   "explanationAfterAnswerFA": "جمع «Kind»، «Kinder» است؛ فعل هم متناسب تغییر می‌کند.",
-   "explanationAfterAnswerEN": "The plural of 'Kind' is 'Kinder'; the verb is adjusted accordingly."
+   "erklaerung": [
+    {
+     "fa": "جمع «Kind»، «Kinder» است؛ فعل هم متناسب تغییر می‌کند.",
+     "en": "The plural of 'Kind' is 'Kinder'; the verb is adjusted accordingly."
+    }
+   ]
   },
   {
    "id": "ex-komp-1",
@@ -1478,8 +1621,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "Kein Fugenelement nötig: Wasserflasche.",
-   "explanationAfterAnswerFA": "عنصر پیوندی نیاز نیست: Wasserflasche.",
-   "explanationAfterAnswerEN": "No linking element needed: Wasserflasche."
+   "erklaerung": [
+    {
+     "fa": "عنصر پیوندی نیاز نیست: Wasserflasche.",
+     "en": "No linking element needed: Wasserflasche."
+    }
+   ]
   },
   {
    "id": "ex-komp-2",
@@ -1497,8 +1644,12 @@
     "correctAnswer": "die Sonnenbrille"
    },
    "explanationAfterAnswerDE": "Fugenelement -n- verbindet die beiden Wörter.",
-   "explanationAfterAnswerFA": "عنصر پیوندی -n- دو کلمه را به هم وصل می‌کند.",
-   "explanationAfterAnswerEN": "The linking element -n- connects the two words."
+   "erklaerung": [
+    {
+     "fa": "عنصر پیوندی -n- دو کلمه را به هم وصل می‌کند.",
+     "en": "The linking element -n- connects the two words."
+    }
+   ]
   },
   {
    "id": "ex-komp-3",
@@ -1525,8 +1676,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Das letzte Wort bestimmt das Genus des gesamten Kompositums.",
-   "explanationAfterAnswerFA": "کلمهٔ آخر جنسیت کل اسم مرکب را تعیین می‌کند.",
-   "explanationAfterAnswerEN": "The last word determines the gender of the whole compound."
+   "erklaerung": [
+    {
+     "fa": "کلمهٔ آخر جنسیت کل اسم مرکب را تعیین می‌کند.",
+     "en": "The last word determines the gender of the whole compound."
+    }
+   ]
   },
   {
    "id": "ex-komp-4",
@@ -1545,8 +1700,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'Arbeitsplatz' verwendet das Fugenelement -s-.",
-   "explanationAfterAnswerFA": "«Arbeitsplatz» از عنصر پیوندی -s- استفاده می‌کند.",
-   "explanationAfterAnswerEN": "'Arbeitsplatz' uses the linking element -s-."
+   "erklaerung": [
+    {
+     "fa": "«Arbeitsplatz» از عنصر پیوندی -s- استفاده می‌کند.",
+     "en": "'Arbeitsplatz' uses the linking element -s-."
+    }
+   ]
   },
   {
    "id": "ex-ndekl-1",
@@ -1566,8 +1725,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Im Akkusativ bekommt 'der Student' die Endung -en.",
-   "explanationAfterAnswerFA": "در Akkusativ، «der Student» پایانهٔ -en می‌گیرد.",
-   "explanationAfterAnswerEN": "In the accusative, 'der Student' takes the ending -en."
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ، «der Student» پایانهٔ -en می‌گیرد.",
+     "en": "In the accusative, 'der Student' takes the ending -en."
+    }
+   ]
   },
   {
    "id": "ex-ndekl-2",
@@ -1586,8 +1749,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Im Dativ bekommt 'der Kollege' die Endung -n.",
-   "explanationAfterAnswerFA": "در Dativ، «der Kollege» پایانهٔ -n می‌گیرد.",
-   "explanationAfterAnswerEN": "In the dative, 'der Kollege' takes the ending -n."
+   "erklaerung": [
+    {
+     "fa": "در Dativ، «der Kollege» پایانهٔ -n می‌گیرد.",
+     "en": "In the dative, 'der Kollege' takes the ending -n."
+    }
+   ]
   },
   {
    "id": "ex-ndekl-3",
@@ -1618,8 +1785,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Nur der Nominativ Singular hat keine -n-Endung.",
-   "explanationAfterAnswerFA": "فقط Nominativ مفرد پایانهٔ -n ندارد.",
-   "explanationAfterAnswerEN": "Only the nominative singular has no -n ending."
+   "erklaerung": [
+    {
+     "fa": "فقط Nominativ مفرد پایانهٔ -n ندارد.",
+     "en": "Only the nominative singular has no -n ending."
+    }
+   ]
   },
   {
    "id": "ex-ndekl-4",
@@ -1642,8 +1813,12 @@
     "correctSentence": "Ich habe dem Nachbarn eine Frage gestellt."
    },
    "explanationAfterAnswerDE": "'Nachbar' folgt der n-Deklination im Dativ: dem Nachbarn.",
-   "explanationAfterAnswerFA": "«Nachbar» در Dativ از n-Deklination پیروی می‌کند: dem Nachbarn.",
-   "explanationAfterAnswerEN": "'Nachbar' follows the n-declension in the dative: dem Nachbarn."
+   "erklaerung": [
+    {
+     "fa": "«Nachbar» در Dativ از n-Deklination پیروی می‌کند: dem Nachbarn.",
+     "en": "'Nachbar' follows the n-declension in the dative: dem Nachbarn."
+    }
+   ]
   },
   {
    "id": "ex-genitiv-1",
@@ -1663,8 +1838,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Genitiv Maskulinum: 'meines' + Nomen mit -s.",
-   "explanationAfterAnswerFA": "Genitiv مذکر: «meines» + اسم با -s.",
-   "explanationAfterAnswerEN": "Genitive masculine: 'meines' + noun with -s."
+   "erklaerung": [
+    {
+     "fa": "Genitiv مذکر: «meines» + اسم با -s.",
+     "en": "Genitive masculine: 'meines' + noun with -s."
+    }
+   ]
   },
   {
    "id": "ex-genitiv-2",
@@ -1683,8 +1862,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Genitiv Maskulinum Artikel: 'des'.",
-   "explanationAfterAnswerFA": "آرتیکل Genitiv مذکر: «des».",
-   "explanationAfterAnswerEN": "Genitive masculine article: 'des'."
+   "erklaerung": [
+    {
+     "fa": "آرتیکل Genitiv مذکر: «des».",
+     "en": "Genitive masculine article: 'des'."
+    }
+   ]
   },
   {
    "id": "ex-genitiv-3",
@@ -1702,8 +1885,12 @@
     "correctAnswer": "Das ist die Idee von meinem Kollegen."
    },
    "explanationAfterAnswerDE": "'von' + Dativ ersetzt oft den Genitiv im Alltag.",
-   "explanationAfterAnswerFA": "«von» + Dativ اغلب در گفتار روزمره جایگزین Genitiv می‌شود.",
-   "explanationAfterAnswerEN": "'von' + dative often replaces the genitive in everyday speech."
+   "erklaerung": [
+    {
+     "fa": "«von» + Dativ اغلب در گفتار روزمره جایگزین Genitiv می‌شود.",
+     "en": "'von' + dative often replaces the genitive in everyday speech."
+    }
+   ]
   },
   {
    "id": "ex-genitiv-4",
@@ -1727,8 +1914,12 @@
     "correctSentence": "Wegen der Verspätung haben wir den Zug verpasst."
    },
    "explanationAfterAnswerDE": "'wegen' verlangt den Genitiv: 'der Verspätung'.",
-   "explanationAfterAnswerFA": "«wegen» به Genitiv نیاز دارد: «der Verspätung».",
-   "explanationAfterAnswerEN": "'wegen' requires the genitive: 'der Verspätung'."
+   "erklaerung": [
+    {
+     "fa": "«wegen» به Genitiv نیاز دارد: «der Verspätung».",
+     "en": "'wegen' requires the genitive: 'der Verspätung'."
+    }
+   ]
   },
   {
    "id": "ex-nomin-1",
@@ -1748,8 +1939,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Infinitiv als Nomen ist immer neutrum: das Lesen.",
-   "explanationAfterAnswerFA": "مصدر به‌عنوان اسم همیشه خنثی است: das Lesen.",
-   "explanationAfterAnswerEN": "The infinitive as a noun is always neuter: das Lesen."
+   "erklaerung": [
+    {
+     "fa": "مصدر به‌عنوان اسم همیشه خنثی است: das Lesen.",
+     "en": "The infinitive as a noun is always neuter: das Lesen."
+    }
+   ]
   },
   {
    "id": "ex-nomin-2",
@@ -1767,8 +1962,12 @@
     "correctAnswer": "die Bearbeitung"
    },
    "explanationAfterAnswerDE": "Verbstamm + -ung bildet ein feminines Nomen.",
-   "explanationAfterAnswerFA": "ریشهٔ فعل + -ung یک اسم مؤنث می‌سازد.",
-   "explanationAfterAnswerEN": "Verb stem + -ung forms a feminine noun."
+   "erklaerung": [
+    {
+     "fa": "ریشهٔ فعل + -ung یک اسم مؤنث می‌سازد.",
+     "en": "Verb stem + -ung forms a feminine noun."
+    }
+   ]
   },
   {
    "id": "ex-nomin-3",
@@ -1787,8 +1986,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Adjektiv + -heit bildet 'die Schönheit'.",
-   "explanationAfterAnswerFA": "صفت + -heit «die Schönheit» را می‌سازد.",
-   "explanationAfterAnswerEN": "Adjective + -heit forms 'die Schönheit'."
+   "erklaerung": [
+    {
+     "fa": "صفت + -heit «die Schönheit» را می‌سازد.",
+     "en": "Adjective + -heit forms 'die Schönheit'."
+    }
+   ]
   },
   {
    "id": "ex-nomin-4",
@@ -1810,8 +2013,12 @@
     "correctSentence": "Beim Kochen höre ich gern Musik."
    },
    "explanationAfterAnswerDE": "'beim' + nominalisierter Infinitiv drückt Gleichzeitigkeit aus.",
-   "explanationAfterAnswerFA": "«beim» + مصدر اسم‌شده هم‌زمانی را بیان می‌کند.",
-   "explanationAfterAnswerEN": "'beim' + nominalized infinitive expresses simultaneity."
+   "erklaerung": [
+    {
+     "fa": "«beim» + مصدر اسم‌شده هم‌زمانی را بیان می‌کند.",
+     "en": "'beim' + nominalized infinitive expresses simultaneity."
+    }
+   ]
   },
   {
    "id": "ex-adjnom-1",
@@ -1831,8 +2038,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Ohne Artikel, ein Mann: -er (Angestellter).",
-   "explanationAfterAnswerFA": "بدون آرتیکل، یک مرد: -er (Angestellter).",
-   "explanationAfterAnswerEN": "No article, one man: -er (Angestellter)."
+   "erklaerung": [
+    {
+     "fa": "بدون آرتیکل، یک مرد: -er (Angestellter).",
+     "en": "No article, one man: -er (Angestellter)."
+    }
+   ]
   },
   {
    "id": "ex-adjnom-2",
@@ -1851,8 +2062,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Akkusativ maskulin nach einen: -en.",
-   "explanationAfterAnswerFA": "Akkusativ مذکر بعد از einen: -en.",
-   "explanationAfterAnswerEN": "Accusative masculine after einen: -en."
+   "erklaerung": [
+    {
+     "fa": "Akkusativ مذکر بعد از einen: -en.",
+     "en": "Accusative masculine after einen: -en."
+    }
+   ]
   },
   {
    "id": "ex-adjnom-3",
@@ -1872,8 +2087,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Plural nach die: -en (die Erwachsenen).",
-   "explanationAfterAnswerFA": "جمع بعد از die: -en (die Erwachsenen).",
-   "explanationAfterAnswerEN": "Plural after die: -en (die Erwachsenen)."
+   "erklaerung": [
+    {
+     "fa": "جمع بعد از die: -en (die Erwachsenen).",
+     "en": "Plural after die: -en (die Erwachsenen)."
+    }
+   ]
   },
   {
    "id": "ex-adjnom-4",
@@ -1893,8 +2112,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Nach etwas: großes Nomen mit -es (etwas Neues).",
-   "explanationAfterAnswerFA": "بعد از etwas: اسم با حرف بزرگ و -es (etwas Neues).",
-   "explanationAfterAnswerEN": "After etwas: capitalised noun with -es (etwas Neues)."
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas: اسم با حرف بزرگ و -es (etwas Neues).",
+     "en": "After etwas: capitalised noun with -es (etwas Neues)."
+    }
+   ]
   }
  ]
 }

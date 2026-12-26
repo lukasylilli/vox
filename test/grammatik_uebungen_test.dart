@@ -180,10 +180,7 @@ void main() {
         for (final t in [u.aufgabeDe, u.aufgabeFa, u.aufgabeEn]) {
           expect(t.trim(), isNotEmpty, reason: '${u.id}: Auftrag leer');
         }
-        if (u.hatErklaerung) {
-          expect(u.erklaerungFa.trim(), isNotEmpty, reason: u.id);
-          expect(u.erklaerungEn.trim(), isNotEmpty, reason: u.id);
-        }
+        expect(u.hatErklaerung, isTrue, reason: '${u.id}: Erklärung fehlt');
       }
     });
   });
@@ -557,6 +554,8 @@ void main() {
               matching: find.text(zwei[0].loesung))
           .first);
       await tester.pump();
+      await tester.ensureVisible(find.byKey(uebungWeiterKey));
+      await tester.pump();
       await tester.tap(find.byKey(uebungWeiterKey));
       await tester.pump();
       expect(find.text('Exercise 2 of 2'), findsOneWidget);
@@ -566,6 +565,8 @@ void main() {
       await tester.tap(find
           .descendant(of: find.byType(OutlinedButton), matching: find.text(falsch))
           .first);
+      await tester.pump();
+      await tester.ensureVisible(find.byKey(uebungWeiterKey));
       await tester.pump();
       await tester.tap(find.byKey(uebungWeiterKey));
       await tester.pump();

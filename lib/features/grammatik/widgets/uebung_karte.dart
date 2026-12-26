@@ -21,6 +21,7 @@ import '../../../core/widgets/vox_button.dart';
 import '../models/beispiel_uebungen.dart';
 import '../models/grammatik_uebung.dart';
 import '../../../core/widgets/deutsch_text.dart';
+import 'erklaerung_teile.dart';
 
 /// Schlüssel des „Prüfen"-Knopfs (für Tests).
 const uebungPruefenKey = ValueKey<String>('uebung-pruefen');
@@ -509,13 +510,22 @@ class _UebungKarteState extends State<UebungKarte> {
 
 // ─── Rückmeldung nach dem Prüfen ─────────────────────────────────────────────
 
-class _Rueckmeldung extends StatelessWidget {
+class _Rueckmeldung extends StatefulWidget {
   const _Rueckmeldung({required this.uebung, required this.richtig});
   final GrammatikUebung uebung;
   final bool richtig;
 
   @override
+  State<_Rueckmeldung> createState() => _RueckmeldungState();
+}
+
+class _RueckmeldungState extends State<_Rueckmeldung> {
+  bool _mitDeutsch = false;
+
+  @override
   Widget build(BuildContext context) {
+    final uebung = widget.uebung;
+    final richtig = widget.richtig;
     final theme = Theme.of(context);
     final cs = theme.colorScheme;
     final farbe = richtig ? VoxColors.success : cs.error;
@@ -574,14 +584,24 @@ class _Rueckmeldung extends StatelessWidget {
           ],
           if (uebung.hatErklaerung) ...[
             const SizedBox(height: AppSizes.sm),
-            _Deutsch(uebung.erklaerungDe, style: theme.textTheme.bodyMedium),
-            const SizedBox(height: AppSizes.xs),
-            Text(
-              deutschImText(AppL10n.meaning(context,
-                  fa: uebung.erklaerungFa, en: uebung.erklaerungEn)),
-              style: theme.textTheme.bodySmall
-                  ?.copyWith(color: cs.onSurfaceVariant, height: 1.6),
-            ),
+            // Aussehen wie in der Lektion; Deutsch erst auf Knopfdruck
+            // (docs/REGELN.md 3.12).
+            ErklaerungTeile(uebung.erklaerung, inKarte: true),
+            if (uebung.erklaerungDe.isNotEmpty) ...[
+              const SizedBox(height: AppSizes.sm),
+              Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: DeutschKnopf(
+                  offen: _mitDeutsch,
+                  onPressed: () => setState(() => _mitDeutsch = !_mitDeutsch),
+                ),
+              ),
+              if (_mitDeutsch) ...[
+                const SizedBox(height: AppSizes.xs),
+                _Deutsch(uebung.erklaerungDe,
+                    style: theme.textTheme.bodyMedium),
+              ],
+            ],
           ],
         ],
       ),

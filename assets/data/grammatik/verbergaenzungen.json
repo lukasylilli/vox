@@ -82,8 +82,12 @@
      "meaningFA": "خواهرم پزشک است.",
      "meaningEN": "My sister is a doctor.",
      "noteDE": "'Ärztin' ist die zweite Nominativergänzung.",
-     "noteFA": "«Ärztin» متمم Nominativ دوم است.",
-     "noteEN": "'Ärztin' is the second nominative complement."
+     "note": [
+      {
+       "fa": "«Ärztin» متمم Nominativ دوم است.",
+       "en": "'Ärztin' is the second nominative complement."
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -832,8 +836,12 @@
      "meaningFA": "من آن را به او می‌دهم.",
      "meaningEN": "I give it to him.",
      "noteDE": "Zwei Pronomen: Akkusativ vor Dativ.",
-     "noteFA": "دو ضمیر: Akkusativ قبل از Dativ.",
-     "noteEN": "Two pronouns: accusative before dative."
+     "note": [
+      {
+       "fa": "دو ضمیر: Akkusativ قبل از Dativ.",
+       "en": "Two pronouns: accusative before dative."
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -1587,8 +1595,22 @@
      "meaningFA": "کتاب را به تو می‌دهم.",
      "meaningEN": "I give you the book.",
      "noteDE": "'dir' = Dativ, 'das Buch' = Akkusativ.",
-     "noteFA": "«dir» = Dativ، «das Buch» = Akkusativ.",
-     "noteEN": "'dir' = dative, 'das Buch' = accusative."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "dir",
+         "fa": "Dativ",
+         "en": "dative"
+        },
+        {
+         "de": "das Buch",
+         "fa": "Akkusativ",
+         "en": "accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -1878,8 +1900,17 @@
      "meaningFA": "به معلم جواب می‌دهم.",
      "meaningEN": "I answer the teacher.",
      "noteDE": "Aber: jemandem antworten = Dativ.",
-     "noteFA": "اما: jemandem antworten = Dativ.",
-     "noteEN": "But: jemandem antworten = dative."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "jemandem antworten",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -1887,8 +1918,17 @@
      "meaningFA": "به من گوش می‌دهید؟",
      "meaningEN": "Are you listening to me?",
      "noteDE": "jemandem zuhören = Dativ.",
-     "noteFA": "jemandem zuhören = Dativ.",
-     "noteEN": "jemandem zuhören = dative."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "jemandem zuhören",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -3472,8 +3512,17 @@
      "meaningFA": "این موضوع به تو ربطی ندارد.",
      "meaningEN": "This matter is none of your business.",
      "noteDE": "jemanden angehen = Akkusativ.",
-     "noteFA": "jemanden angehen = Akkusativ.",
-     "noteEN": "jemanden angehen = accusative."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "jemanden angehen",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -3756,8 +3805,17 @@
      "meaningFA": "یک ساعت است که منتظر اتوبوسم.",
      "meaningEN": "I've been waiting for the bus for an hour.",
      "noteDE": "warten auf + Akkusativ",
-     "noteFA": "warten auf + Akkusativ",
-     "noteEN": "warten auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "warten auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -3765,8 +3823,17 @@
      "meaningFA": "برای کمکتان از شما ممنونم.",
      "meaningEN": "I thank you for your help.",
      "noteDE": "danken für + Akkusativ",
-     "noteFA": "danken für + Akkusativ",
-     "noteEN": "danken für + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "danken für",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -3774,8 +3841,17 @@
      "meaningFA": "می‌توانی در تکلیف‌ها کمکم کنی؟",
      "meaningEN": "Can you help me with the homework?",
      "noteDE": "helfen bei + Dativ",
-     "noteFA": "helfen bei + Dativ",
-     "noteEN": "helfen bei + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "helfen bei",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -3783,8 +3859,17 @@
      "meaningFA": "خانمی راه را می‌پرسد.",
      "meaningEN": "A woman is asking for directions.",
      "noteDE": "fragen nach + Dativ",
-     "noteFA": "fragen nach + Dativ",
-     "noteEN": "fragen nach + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "fragen nach",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -3792,8 +3877,17 @@
      "meaningFA": "ما برای آخر هفته لحظه‌شماری می‌کنیم.",
      "meaningEN": "We're looking forward to the weekend.",
      "noteDE": "sich freuen auf + Akkusativ",
-     "noteFA": "sich freuen auf + Akkusativ",
-     "noteEN": "sich freuen auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich freuen auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -3801,8 +3895,17 @@
      "meaningFA": "برای اجاره پول لازم دارم.",
      "meaningEN": "I need money for the rent.",
      "noteDE": "brauchen für + Akkusativ",
-     "noteFA": "brauchen für + Akkusativ",
-     "noteEN": "brauchen für + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "brauchen für",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -3810,8 +3913,17 @@
      "meaningFA": "او با دکتر صحبت می‌کند.",
      "meaningEN": "She is talking to the doctor.",
      "noteDE": "sprechen mit + Dativ",
-     "noteFA": "sprechen mit + Dativ",
-     "noteEN": "sprechen mit + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sprechen mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -4049,8 +4161,17 @@
      "meaningFA": "آن‌ها به خانواده‌هایشان در وطن زیاد فکر می‌کنند.",
      "meaningEN": "They think a lot about their families back home.",
      "noteDE": "denken an + Akkusativ",
-     "noteFA": "denken an + Akkusativ",
-     "noteEN": "denken an + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "denken an",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -4058,8 +4179,17 @@
      "meaningFA": "امروز می‌توانی مواظب بچه‌ها باشی؟",
      "meaningEN": "Can you look after the children today?",
      "noteDE": "aufpassen auf + Akkusativ",
-     "noteFA": "aufpassen auf + Akkusativ",
-     "noteEN": "aufpassen auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "aufpassen auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -4067,8 +4197,17 @@
      "meaningFA": "به آن فیلم خیلی خندیدیم.",
      "meaningEN": "We laughed a lot about the film.",
      "noteDE": "lachen über + Akkusativ",
-     "noteFA": "lachen über + Akkusativ",
-     "noteEN": "lachen über + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "lachen über",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -4076,8 +4215,17 @@
      "meaningFA": "او درخواست یک وقت ملاقات می‌کند.",
      "meaningEN": "He is asking for an appointment.",
      "noteDE": "bitten um + Akkusativ",
-     "noteFA": "bitten um + Akkusativ",
-     "noteEN": "bitten um + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "bitten um",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -4085,8 +4233,17 @@
      "meaningFA": "به هوای بهتر امیدوارم.",
      "meaningEN": "I'm hoping for better weather.",
      "noteDE": "hoffen auf + Akkusativ",
-     "noteFA": "hoffen auf + Akkusativ",
-     "noteEN": "hoffen auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "hoffen auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -4094,8 +4251,17 @@
      "meaningFA": "لطفاً به ایمیل من جواب بدهید.",
      "meaningEN": "Please reply to my e-mail.",
      "noteDE": "antworten auf + Akkusativ",
-     "noteFA": "antworten auf + Akkusativ",
-     "noteEN": "antworten auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "antworten auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -4103,8 +4269,17 @@
      "meaningFA": "او از مادر پیرش نگهداری می‌کند.",
      "meaningEN": "He takes care of his elderly mother.",
      "noteDE": "sorgen für + Akkusativ",
-     "noteFA": "sorgen für + Akkusativ",
-     "noteEN": "sorgen für + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sorgen für",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-8",
@@ -4112,8 +4287,17 @@
      "meaningFA": "می‌خواهم در دوره ثبت‌نام کنم.",
      "meaningEN": "I would like to register for the course.",
      "noteDE": "sich anmelden für + Akkusativ",
-     "noteFA": "sich anmelden für + Akkusativ",
-     "noteEN": "sich anmelden für + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich anmelden für",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -4413,8 +4597,17 @@
      "meaningFA": "رؤیای یک سفر طولانی را دارم.",
      "meaningEN": "I dream of a long trip.",
      "noteDE": "träumen von + Dativ",
-     "noteFA": "träumen von + Dativ",
-     "noteEN": "träumen von + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "träumen von",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -4422,8 +4615,17 @@
      "meaningFA": "پیراهن خوب به شلوارت می‌آید.",
      "meaningEN": "The shirt goes well with your trousers.",
      "noteDE": "passen zu + Dativ",
-     "noteFA": "passen zu + Dativ",
-     "noteEN": "passen zu + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "passen zu",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -4431,8 +4633,17 @@
      "meaningFA": "تولدت مبارک!",
      "meaningEN": "Happy birthday to you!",
      "noteDE": "gratulieren zu + Dativ",
-     "noteFA": "gratulieren zu + Dativ",
-     "noteEN": "gratulieren zu + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "gratulieren zu",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -4440,8 +4651,17 @@
      "meaningFA": "درس خواندن را شروع کرده‌ای؟",
      "meaningEN": "Have you started studying yet?",
      "noteDE": "anfangen mit + Dativ",
-     "noteFA": "anfangen mit + Dativ",
-     "noteEN": "anfangen mit + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "anfangen mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -4449,8 +4669,17 @@
      "meaningFA": "بالاخره سیگار را کنار بگذار!",
      "meaningEN": "Finally stop smoking!",
      "noteDE": "aufhören mit + Dativ",
-     "noteFA": "aufhören mit + Dativ",
-     "noteEN": "aufhören mit + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "aufhören mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -4458,8 +4687,17 @@
      "meaningFA": "از سفرش به ژاپن تعریف می‌کند.",
      "meaningEN": "He is telling us about his trip to Japan.",
      "noteDE": "erzählen von + Dativ",
-     "noteFA": "erzählen von + Dativ",
-     "noteEN": "erzählen von + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "erzählen von",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -4467,8 +4705,17 @@
      "meaningFA": "او عضو تیم ماست.",
      "meaningEN": "She belongs to our team.",
      "noteDE": "gehören zu + Dativ",
-     "noteFA": "gehören zu + Dativ",
-     "noteEN": "gehören zu + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "gehören zu",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-8",
@@ -4476,8 +4723,17 @@
      "meaningFA": "از دوستانم خداحافظی می‌کنم.",
      "meaningEN": "I say goodbye to my friends.",
      "noteDE": "sich verabschieden von + Dativ",
-     "noteFA": "sich verabschieden von + Dativ",
-     "noteEN": "sich verabschieden von + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich verabschieden von",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -4696,8 +4952,12 @@
      "meaningFA": "منتظر چه هستی؟",
      "meaningEN": "What are you waiting for?",
      "noteDE": "Sache",
-     "noteFA": "چیز",
-     "noteEN": "thing"
+     "note": [
+      {
+       "fa": "چیز",
+       "en": "thing"
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -4705,8 +4965,12 @@
      "meaningFA": "منتظر کی هستی؟",
      "meaningEN": "Who are you waiting for?",
      "noteDE": "Person, Akkusativ",
-     "noteFA": "آدم، Akkusativ",
-     "noteEN": "person, accusative"
+     "note": [
+      {
+       "fa": "آدم، Akkusativ",
+       "en": "person, accusative"
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -4714,8 +4978,12 @@
      "meaningFA": "رؤیای چه چیزی را دارد؟",
      "meaningEN": "What does he dream of?",
      "noteDE": "Sache",
-     "noteFA": "چیز",
-     "noteEN": "thing"
+     "note": [
+      {
+       "fa": "چیز",
+       "en": "thing"
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -4723,8 +4991,12 @@
      "meaningFA": "با کی حرف زدی؟",
      "meaningEN": "Who did you talk to?",
      "noteDE": "Person, Dativ",
-     "noteFA": "آدم، Dativ",
-     "noteEN": "person, dative"
+     "note": [
+      {
+       "fa": "آدم، Dativ",
+       "en": "person, dative"
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -4732,8 +5004,12 @@
      "meaningFA": "به چه چیزی علاقه داری؟",
      "meaningEN": "What are you interested in?",
      "noteDE": "Sache",
-     "noteFA": "چیز",
-     "noteEN": "thing"
+     "note": [
+      {
+       "fa": "چیز",
+       "en": "thing"
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -4741,8 +5017,12 @@
      "meaningFA": "از چه چیزی عصبانی هستی؟",
      "meaningEN": "What are you annoyed about?",
      "noteDE": "Sache",
-     "noteFA": "چیز",
-     "noteEN": "thing"
+     "note": [
+      {
+       "fa": "چیز",
+       "en": "thing"
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -4750,8 +5030,12 @@
      "meaningFA": "سراغ کی را می‌گیری؟",
      "meaningEN": "Who are you asking about?",
      "noteDE": "Person, Dativ",
-     "noteFA": "آدم، Dativ",
-     "noteEN": "person, dative"
+     "note": [
+      {
+       "fa": "آدم، Dativ",
+       "en": "person, dative"
+      }
+     ]
     }
    ],
    "tables": [
@@ -5024,8 +5308,17 @@
      "meaningFA": "از این موضوع عصبانی‌ام.",
      "meaningEN": "I'm annoyed about it.",
      "noteDE": "darüber = über den Lärm",
-     "noteFA": "darüber = über den Lärm",
-     "noteEN": "darüber = über den Lärm"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "darüber · über den Lärm",
+         "fa": "هر دو یک معنی دارند",
+         "en": "both mean the same"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -5033,8 +5326,17 @@
      "meaningFA": "فردا مهمانی است. برایش لحظه‌شماری می‌کنم.",
      "meaningEN": "The party is tomorrow. I'm looking forward to it.",
      "noteDE": "darauf = auf die Party",
-     "noteFA": "darauf = auf die Party",
-     "noteEN": "darauf = auf die Party"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "darauf · auf die Party",
+         "fa": "هر دو یک معنی دارند",
+         "en": "both mean the same"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -5042,8 +5344,17 @@
      "meaningFA": "بله، اغلب رؤیایش را دارم.",
      "meaningEN": "Yes, I often dream of it.",
      "noteDE": "davon = von Reisen",
-     "noteFA": "davon = von Reisen",
-     "noteEN": "davon = von Reisen"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "davon · von Reisen",
+         "fa": "هر دو یک معنی دارند",
+         "en": "both mean the same"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -5051,8 +5362,17 @@
      "meaningFA": "موسیقی؟ به آن علاقه ندارم.",
      "meaningEN": "Music? I'm not interested in it.",
      "noteDE": "dafür = für Musik",
-     "noteFA": "dafür = für Musik",
-     "noteEN": "dafür = für Musik"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "dafür · für Musik",
+         "fa": "هر دو یک معنی دارند",
+         "en": "both mean the same"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -5060,8 +5380,17 @@
      "meaningFA": "علی مریض است. اغلب به او فکر می‌کنم.",
      "meaningEN": "Ali is ill. I often think of him.",
      "noteDE": "Person ⇒ an ihn",
-     "noteFA": "آدم ⇐ an ihn",
-     "noteEN": "person ⇒ an ihn"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "an ihn",
+         "fa": "آدم",
+         "en": "person"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -5069,8 +5398,17 @@
      "meaningFA": "ما این کار را شروع کرده‌ایم.",
      "meaningEN": "We've already started on it.",
      "noteDE": "damit = mit der Arbeit",
-     "noteFA": "damit = mit der Arbeit",
-     "noteEN": "damit = mit der Arbeit"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "damit · mit der Arbeit",
+         "fa": "هر دو یک معنی دارند",
+         "en": "both mean the same"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -5613,8 +5951,17 @@
      "meaningFA": "در رانندگی و رفت‌وآمد باید به قانون‌ها توجه کرد.",
      "meaningEN": "You must pay attention to the rules in traffic.",
      "noteDE": "achten auf + Akkusativ",
-     "noteFA": "achten auf + Akkusativ",
-     "noteEN": "achten auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "achten auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -5622,8 +5969,17 @@
      "meaningFA": "برای حقوقمان مبارزه می‌کنیم.",
      "meaningEN": "We are fighting for our rights.",
      "noteDE": "kämpfen für + Akkusativ",
-     "noteFA": "kämpfen für + Akkusativ",
-     "noteEN": "kämpfen für + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "kämpfen für",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -5631,8 +5987,17 @@
      "meaningFA": "او درباره‌ی نقاط قوتش فکر می‌کند.",
      "meaningEN": "He is thinking about his strengths.",
      "noteDE": "nachdenken über + Akkusativ",
-     "noteFA": "nachdenken über + Akkusativ",
-     "noteEN": "nachdenken über + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "nachdenken über",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -5640,8 +6005,17 @@
      "meaningFA": "خانم باور با علاقه جوانی‌اش را به یاد می‌آورد.",
      "meaningEN": "Ms Bauer likes to remember her youth.",
      "noteDE": "sich erinnern an + Akkusativ",
-     "noteFA": "sich erinnern an + Akkusativ",
-     "noteEN": "sich erinnern an + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich erinnern an",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -5649,8 +6023,17 @@
      "meaningFA": "همکارم برای شغل جدید درخواست داده است.",
      "meaningEN": "My colleague has applied for the new job.",
      "noteDE": "sich bewerben um + Akkusativ",
-     "noteFA": "sich bewerben um + Akkusativ",
-     "noteEN": "sich bewerben um + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich bewerben um",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -5658,8 +6041,17 @@
      "meaningFA": "واکسن آنفولانزا می‌زنم.",
      "meaningEN": "I'm getting vaccinated against the flu.",
      "noteDE": "impfen gegen + Akkusativ",
-     "noteFA": "impfen gegen + Akkusativ",
-     "noteEN": "impfen gegen + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "impfen gegen",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -5667,8 +6059,17 @@
      "meaningFA": "او می‌تواند روی دوستش حساب کند.",
      "meaningEN": "He can rely on his friend.",
      "noteDE": "sich verlassen auf + Akkusativ",
-     "noteFA": "sich verlassen auf + Akkusativ",
-     "noteEN": "sich verlassen auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich verlassen auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -6410,8 +6811,17 @@
      "meaningFA": "با یک مقدمه‌ی کوتاه شروع می‌کنیم.",
      "meaningEN": "We begin with a short introduction.",
      "noteDE": "beginnen mit + Dativ",
-     "noteFA": "beginnen mit + Dativ",
-     "noteEN": "beginnen mit + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "beginnen mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -6419,8 +6829,17 @@
      "meaningFA": "به موقعیت بستگی دارد.",
      "meaningEN": "That depends on the situation.",
      "noteDE": "abhängen von + Dativ",
-     "noteFA": "abhängen von + Dativ",
-     "noteEN": "abhängen von + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "abhängen von",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -6428,8 +6847,17 @@
      "meaningFA": "پلیس دنبال مجرم می‌گردد.",
      "meaningEN": "The police are looking for the culprit.",
      "noteDE": "suchen nach + Dativ",
-     "noteFA": "suchen nach + Dativ",
-     "noteEN": "suchen nach + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "suchen nach",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -6437,8 +6865,17 @@
      "meaningFA": "دکتر به من توصیه می‌کند بیشتر تحرک داشته باشم.",
      "meaningEN": "The doctor advises me to get more exercise.",
      "noteDE": "raten zu + Dativ",
-     "noteFA": "raten zu + Dativ",
-     "noteEN": "raten zu + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "raten zu",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -6446,8 +6883,17 @@
      "meaningFA": "تیم از ده عضو تشکیل شده است.",
      "meaningEN": "The team consists of ten members.",
      "noteDE": "bestehen aus + Dativ",
-     "noteFA": "bestehen aus + Dativ",
-     "noteEN": "bestehen aus + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "bestehen aus",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -6455,8 +6901,17 @@
      "meaningFA": "در دوره شرکت می‌کنم.",
      "meaningEN": "I'm taking part in the course.",
      "noteDE": "teilnehmen an + Dativ",
-     "noteFA": "teilnehmen an + Dativ",
-     "noteEN": "teilnehmen an + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "teilnehmen an",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -6464,8 +6919,17 @@
      "meaningFA": "خودت را از آفتاب حفظ کن!",
      "meaningEN": "Protect yourself from the sun!",
      "noteDE": "sich schützen vor + Dativ",
-     "noteFA": "sich schützen vor + Dativ",
-     "noteEN": "sich schützen vor + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich schützen vor",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -7020,8 +7484,22 @@
      "meaningFA": "پیش رئیس از سروصدا شکایت کردم.",
      "meaningEN": "I complained to the boss about the noise.",
      "noteDE": "sich beschweren bei + Dativ, über + Akkusativ",
-     "noteFA": "sich beschweren bei + Dativ, über + Akkusativ",
-     "noteEN": "sich beschweren bei + Dativ, über + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich beschweren bei",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        },
+        {
+         "de": "über",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -7029,8 +7507,17 @@
      "meaningFA": "می‌توانم از شما خواهشی بکنم؟",
      "meaningEN": "May I ask you a favour?",
      "noteDE": "jemanden bitten um",
-     "noteFA": "jemanden bitten um",
-     "noteEN": "jemanden bitten um"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "jemanden bitten um",
+         "fa": "شخص در Akkusativ",
+         "en": "the person is in the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -7038,8 +7525,17 @@
      "meaningFA": "لطفاً قرار را به من یادآوری کن!",
      "meaningEN": "Please remind me of the appointment!",
      "noteDE": "jemanden erinnern an",
-     "noteFA": "jemanden erinnern an",
-     "noteEN": "jemanden erinnern an"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "jemanden erinnern an",
+         "fa": "شخص در Akkusativ",
+         "en": "the person is in the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -7047,8 +7543,22 @@
      "meaningFA": "او بابت اشتباهش از ما عذرخواهی کرد.",
      "meaningEN": "He apologised to us for the mistake.",
      "noteDE": "sich entschuldigen bei + Dativ, für + Akkusativ",
-     "noteFA": "sich entschuldigen bei + Dativ, für + Akkusativ",
-     "noteEN": "sich entschuldigen bei + Dativ, für + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich entschuldigen bei",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        },
+        {
+         "de": "für",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -7056,8 +7566,17 @@
      "meaningFA": "دکتر درباره‌ی عوارض جانبی به او هشدار داد.",
      "meaningEN": "The doctor warned him about the side effects.",
      "noteDE": "jemanden warnen vor",
-     "noteFA": "jemanden warnen vor",
-     "noteEN": "jemanden warnen vor"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "jemanden warnen vor",
+         "fa": "شخص در Akkusativ",
+         "en": "the person is in the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -7065,8 +7584,22 @@
      "meaningFA": "با همسایه‌ها درباره‌ی جشن صحبت کردیم.",
      "meaningEN": "We talked to the neighbours about the party.",
      "noteDE": "sprechen mit + Dativ, über + Akkusativ",
-     "noteFA": "sprechen mit + Dativ, über + Akkusativ",
-     "noteEN": "sprechen mit + Dativ, über + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sprechen mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        },
+        {
+         "de": "über",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -7074,8 +7607,17 @@
      "meaningFA": "پدر و مادرم این شغل را به من توصیه کردند.",
      "meaningEN": "My parents advised me to go into this profession.",
      "noteDE": "jemandem raten zu",
-     "noteFA": "jemandem raten zu",
-     "noteEN": "jemandem raten zu"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "jemandem raten zu",
+         "fa": "شخص در Dativ",
+         "en": "the person is in the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -7332,8 +7874,12 @@
      "meaningFA": "دیروز مدت زیادی منتظر اتوبوس بودم.",
      "meaningEN": "I waited a long time for the bus yesterday.",
      "noteDE": "Perfekt: Ergänzung vor dem Partizip",
-     "noteFA": "Perfekt: متمم قبل از Partizip",
-     "noteEN": "perfect: complement before the participle"
+     "note": [
+      {
+       "fa": "Perfekt: متمم قبل از Partizip",
+       "en": "perfect: complement before the participle"
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -7341,8 +7887,12 @@
      "meaningFA": "او اغلب درباره‌ی آینده‌اش فکر می‌کند.",
      "meaningEN": "He often thinks about his future.",
      "noteDE": "Vorsilbe am Ende",
-     "noteFA": "پیشوند در آخر",
-     "noteEN": "prefix at the end"
+     "note": [
+      {
+       "fa": "پیشوند در آخر",
+       "en": "prefix at the end"
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -7350,8 +7900,12 @@
      "meaningFA": "او به سیاست علاقه ندارد.",
      "meaningEN": "She isn't interested in politics.",
      "noteDE": "nicht vor der Präposition",
-     "noteFA": "nicht قبل از حرف اضافه",
-     "noteEN": "nicht before the preposition"
+     "note": [
+      {
+       "fa": "nicht قبل از حرف اضافه",
+       "en": "nicht before the preposition"
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -7359,8 +7913,12 @@
      "meaningFA": "روی تو همیشه می‌توانم حساب کنم.",
      "meaningEN": "I can always rely on you.",
      "noteDE": "Betonung auf Platz 1",
-     "noteFA": "تأکید در جای اول",
-     "noteEN": "emphasis in position 1"
+     "note": [
+      {
+       "fa": "تأکید در جای اول",
+       "en": "emphasis in position 1"
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -7368,8 +7926,12 @@
      "meaningFA": "خسته‌ام، چون از بچه‌ها مراقبت کرده‌ام.",
      "meaningEN": "I'm tired because I've been taking care of the children.",
      "noteDE": "Nebensatz: Verb am Ende",
-     "noteFA": "جمله‌ی وابسته: فعل در آخر",
-     "noteEN": "subordinate clause: verb at the end"
+     "note": [
+      {
+       "fa": "جمله‌ی وابسته: فعل در آخر",
+       "en": "subordinate clause: verb at the end"
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -7377,8 +7939,12 @@
      "meaningFA": "می‌خواهیم با شما درباره‌ی قرارداد صحبت کنیم.",
      "meaningEN": "We would like to talk to you about the contract.",
      "noteDE": "erst mit + Person, dann über + Sache",
-     "noteFA": "اول mit + آدم، بعد über + موضوع",
-     "noteEN": "first mit + person, then über + thing"
+     "note": [
+      {
+       "fa": "اول mit + آدم، بعد über + موضوع",
+       "en": "first mit + person, then über + thing"
+      }
+     ]
     }
    ],
    "tables": [
@@ -7635,8 +8201,17 @@
      "meaningFA": "منتظرم که اتوبوس بیاید.",
      "meaningEN": "I'm waiting for the bus to come.",
      "noteDE": "zwei Subjekte ⇒ dass",
-     "noteFA": "دو فاعل ⇐ dass",
-     "noteEN": "two subjects ⇒ dass"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "dass",
+         "fa": "دو فاعل",
+         "en": "two subjects"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -7644,8 +8219,17 @@
      "meaningFA": "خوشحالم که به‌زودی مرخصی دارم.",
      "meaningEN": "I'm looking forward to having a holiday soon.",
      "noteDE": "darauf, dass …",
-     "noteFA": "darauf, dass …",
-     "noteEN": "darauf, dass …"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "darauf, dass …",
+         "fa": "این‌ها با هم می‌آیند",
+         "en": "these go together"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -7653,8 +8237,17 @@
      "meaningFA": "یادم هست که امتحان فرداست.",
      "meaningEN": "I'm bearing in mind that the exam is tomorrow.",
      "noteDE": "daran, dass …",
-     "noteFA": "daran, dass …",
-     "noteEN": "daran, dass …"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "daran, dass …",
+         "fa": "این‌ها با هم می‌آیند",
+         "en": "these go together"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -7662,8 +8255,17 @@
      "meaningFA": "رؤیایش این است که در وین زندگی کند.",
      "meaningEN": "She dreams of living in Vienna.",
      "noteDE": "gleiches Subjekt ⇒ zu + Infinitiv",
-     "noteFA": "فاعل یکسان ⇐ zu + مصدر",
-     "noteEN": "same subject ⇒ zu + infinitive"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "davon, zu",
+         "fa": "فاعل هر دو قسمت یکی است",
+         "en": "both parts have the same subject"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -7671,8 +8273,12 @@
      "meaningFA": "بستگی دارد چقدر وقت داشته باشیم.",
      "meaningEN": "It depends on how much time we have.",
      "noteDE": "indirekte Frage",
-     "noteFA": "سؤال غیرمستقیم",
-     "noteEN": "indirect question"
+     "note": [
+      {
+       "fa": "سؤال غیرمستقیم",
+       "en": "indirect question"
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -7680,8 +8286,17 @@
      "meaningFA": "او سیگار کشیدن را کنار گذاشته است.",
      "meaningEN": "He has stopped smoking.",
      "noteDE": "gleiches Subjekt ⇒ zu + Infinitiv",
-     "noteFA": "فاعل یکسان ⇐ zu + مصدر",
-     "noteEN": "same subject ⇒ zu + infinitive"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "damit, zu",
+         "fa": "فاعل هر دو قسمت یکی است",
+         "en": "both parts have the same subject"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -7689,8 +8304,17 @@
      "meaningFA": "لطفاً دقت کنید که در بسته باشد.",
      "meaningEN": "Please make sure that the door is closed.",
      "noteDE": "darauf, dass …",
-     "noteFA": "darauf, dass …",
-     "noteEN": "darauf, dass …"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "darauf, dass …",
+         "fa": "این‌ها با هم می‌آیند",
+         "en": "these go together"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -7995,8 +8619,12 @@
      "meaningFA": "به دوستم فکر می‌کنم.",
      "meaningEN": "I'm thinking of my friend.",
      "noteDE": "nicht: meinem",
-     "noteFA": "نه: meinem",
-     "noteEN": "not: meinem"
+     "note": [
+      {
+       "fa": "نه: meinem",
+       "en": "not: meinem"
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -8004,8 +8632,12 @@
      "meaningFA": "به صداقتش شک دارم.",
      "meaningEN": "I doubt his honesty.",
      "noteDE": "nicht: seine",
-     "noteFA": "نه: seine",
-     "noteEN": "not: seine"
+     "note": [
+      {
+       "fa": "نه: seine",
+       "en": "not: seine"
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -8013,8 +8645,12 @@
      "meaningFA": "رؤیای یک سفر را دارم.",
      "meaningEN": "I dream of a trip.",
      "noteDE": "nicht: über",
-     "noteFA": "نه: über",
-     "noteEN": "not: über"
+     "note": [
+      {
+       "fa": "نه: über",
+       "en": "not: über"
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -8022,8 +8658,12 @@
      "meaningFA": "منتظر کی هستید؟",
      "meaningEN": "Who are you waiting for?",
      "noteDE": "nicht: worauf",
-     "noteFA": "نه: worauf",
-     "noteEN": "not: worauf"
+     "note": [
+      {
+       "fa": "نه: worauf",
+       "en": "not: worauf"
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -8031,8 +8671,12 @@
      "meaningFA": "او از هدیه خوشحال است.",
      "meaningEN": "He is happy about the present.",
      "noteDE": "nicht: auf",
-     "noteFA": "نه: auf",
-     "noteEN": "not: auf"
+     "note": [
+      {
+       "fa": "نه: auf",
+       "en": "not: auf"
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -8040,8 +8684,12 @@
      "meaningFA": "فردا به تو زنگ می‌زنم.",
      "meaningEN": "I'll call you tomorrow.",
      "noteDE": "ohne Präposition",
-     "noteFA": "بدون حرف اضافه",
-     "noteEN": "without a preposition"
+     "note": [
+      {
+       "fa": "بدون حرف اضافه",
+       "en": "without a preposition"
+      }
+     ]
     }
    ],
    "tables": [
@@ -8404,8 +9052,12 @@
      "meaningFA": "او سال‌هاست رماتیسم دارد.",
      "meaningEN": "He has suffered from rheumatism for years.",
      "noteDE": "Krankheit",
-     "noteFA": "بیماری",
-     "noteEN": "illness"
+     "note": [
+      {
+       "fa": "بیماری",
+       "en": "illness"
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -8413,8 +9065,12 @@
      "meaningFA": "ساکنان محل از سروصدا رنج می‌برند.",
      "meaningEN": "The residents suffer from the noise.",
      "noteDE": "Belastung",
-     "noteFA": "فشار و آزار",
-     "noteEN": "burden"
+     "note": [
+      {
+       "fa": "فشار و آزار",
+       "en": "burden"
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -8422,8 +9078,17 @@
      "meaningFA": "مهمان روی اتاق بالکن‌دار اصرار دارد.",
      "meaningEN": "The guest insists on a room with a balcony.",
      "noteDE": "bestehen auf + Dativ",
-     "noteFA": "bestehen auf + Dativ",
-     "noteEN": "bestehen auf + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "bestehen auf",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -8431,8 +9096,12 @@
      "meaningFA": "نظرتان درباره‌ی این پیشنهاد چیست؟",
      "meaningEN": "What do you think of this suggestion?",
      "noteDE": "Meinung",
-     "noteFA": "نظر",
-     "noteEN": "opinion"
+     "note": [
+      {
+       "fa": "نظر",
+       "en": "opinion"
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -8440,8 +9109,17 @@
      "meaningFA": "فکر می‌کردم عاقل‌تر باشی.",
      "meaningEN": "I thought you were smarter.",
      "noteDE": "halten für + Akkusativ / Adjektiv",
-     "noteFA": "halten für + Akkusativ / Adjektiv",
-     "noteEN": "halten für + Akkusativ / Adjektiv"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "halten für",
+         "fa": "با Akkusativ یا صفت",
+         "en": "with the accusative or an adjective"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -8449,8 +9127,12 @@
      "meaningFA": "خواهر و برادرها سر خانه دعوا دارند.",
      "meaningEN": "The siblings are fighting over the house.",
      "noteDE": "Jeder will es haben.",
-     "noteFA": "هر کس آن را می‌خواهد.",
-     "noteEN": "Everyone wants it."
+     "note": [
+      {
+       "fa": "هر کس آن را می‌خواهد.",
+       "en": "Everyone wants it."
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -8458,8 +9140,12 @@
      "meaningFA": "او نگران پدر بیمارش است.",
      "meaningEN": "She is worried about her sick father.",
      "noteDE": "Angst haben",
-     "noteFA": "نگران بودن",
-     "noteEN": "to worry"
+     "note": [
+      {
+       "fa": "نگران بودن",
+       "en": "to worry"
+      }
+     ]
     }
    ],
    "tables": [
@@ -8742,8 +9428,22 @@
      "meaningFA": "این همان نامه‌ای است که منتظرش بودم.",
      "meaningEN": "This is the letter I was waiting for.",
      "noteDE": "warten auf + Akkusativ: der ⇒ den",
-     "noteFA": "warten auf + Akkusativ: der ⇐ den",
-     "noteEN": "warten auf + Akkusativ: der ⇒ den"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "warten auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        },
+        {
+         "de": "der · den",
+         "fa": "در Akkusativ",
+         "en": "in the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -8751,8 +9451,22 @@
      "meaningFA": "دکتری که با او صحبت کردیم خیلی مهربان بود.",
      "meaningEN": "The doctor we talked to was very nice.",
      "noteDE": "sprechen mit + Dativ: die ⇒ der",
-     "noteFA": "sprechen mit + Dativ: die ⇐ der",
-     "noteEN": "sprechen mit + Dativ: die ⇒ der"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sprechen mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        },
+        {
+         "de": "die · der",
+         "fa": "در Dativ",
+         "en": "in the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -8760,8 +9474,22 @@
      "meaningFA": "پروژه‌ای که رویش کار می‌کند دو سال طول می‌کشد.",
      "meaningEN": "The project she is working on takes two years.",
      "noteDE": "arbeiten an + Dativ: das ⇒ dem",
-     "noteFA": "arbeiten an + Dativ: das ⇐ dem",
-     "noteEN": "arbeiten an + Dativ: das ⇒ dem"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "arbeiten an",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        },
+        {
+         "de": "das · dem",
+         "fa": "در Dativ",
+         "en": "in the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -8769,8 +9497,17 @@
      "meaningFA": "او دوستانی دارد که می‌تواند رویشان حساب کند.",
      "meaningEN": "He has friends he can rely on.",
      "noteDE": "Plural, Akkusativ ⇒ die",
-     "noteFA": "جمع، Akkusativ ⇐ die",
-     "noteEN": "plural, accusative ⇒ die"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die",
+         "fa": "جمع، Akkusativ",
+         "en": "plural, accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -8778,8 +9515,17 @@
      "meaningFA": "این دقیقاً همان چیزی است که همیشه رؤیایش را داشتم.",
      "meaningEN": "That's exactly what I've always dreamed of.",
      "noteDE": "nach das ⇒ wovon",
-     "noteFA": "بعد از das ⇐ wovon",
-     "noteEN": "after das ⇒ wovon"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "wovon",
+         "fa": "بعد از das",
+         "en": "after das"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -8787,8 +9533,17 @@
      "meaningFA": "او لغو کرد، چیزی که هیچ‌کس انتظارش را نداشت.",
      "meaningEN": "She cancelled, which nobody had expected.",
      "noteDE": "ganzer Satz ⇒ womit",
-     "noteFA": "کل جمله ⇐ womit",
-     "noteEN": "whole clause ⇒ womit"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "womit",
+         "fa": "کل جمله",
+         "en": "whole clause"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -8992,8 +9747,12 @@
      "meaningFA": "فردا درباره‌ی پیشنهاد رأی‌گیری می‌شود.",
      "meaningEN": "The proposal will be voted on tomorrow.",
      "noteDE": "kein Subjekt",
-     "noteFA": "بدون فاعل",
-     "noteEN": "no subject"
+     "note": [
+      {
+       "fa": "بدون فاعل",
+       "en": "no subject"
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -9001,8 +9760,12 @@
      "meaningFA": "به خواسته‌های شما توجه می‌شود.",
      "meaningEN": "Your wishes are taken into consideration.",
      "noteDE": "Subjekt: Rücksicht",
-     "noteFA": "فاعل: Rücksicht",
-     "noteEN": "subject: Rücksicht"
+     "note": [
+      {
+       "fa": "فاعل: Rücksicht",
+       "en": "subject: Rücksicht"
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -9010,8 +9773,17 @@
      "meaningFA": "روی پل جدید هنوز کار می‌شود.",
      "meaningEN": "Work is still being done on the new bridge.",
      "noteDE": "arbeiten an + Dativ",
-     "noteFA": "arbeiten an + Dativ",
-     "noteEN": "arbeiten an + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "arbeiten an",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -9019,8 +9791,17 @@
      "meaningFA": "ساخت‌وساز شروع شده است.",
      "meaningEN": "Construction has already begun.",
      "noteDE": "beginnen mit + Dativ",
-     "noteFA": "beginnen mit + Dativ",
-     "noteEN": "beginnen mit + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "beginnen mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -9028,8 +9809,12 @@
      "meaningFA": "به بیماران درباره‌ی خطرها هشدار داده می‌شود.",
      "meaningEN": "The patients are warned about the risks.",
      "noteDE": "Subjekt: die Patienten",
-     "noteFA": "فاعل: die Patienten",
-     "noteEN": "subject: die Patienten"
+     "note": [
+      {
+       "fa": "فاعل: die Patienten",
+       "en": "subject: die Patienten"
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -9037,8 +9822,12 @@
      "meaningFA": "درباره‌ی این هنوز باید صحبت شود.",
      "meaningEN": "This still has to be discussed.",
      "noteDE": "mit Modalverb",
-     "noteFA": "با فعل وجهی",
-     "noteEN": "with a modal verb"
+     "note": [
+      {
+       "fa": "با فعل وجهی",
+       "en": "with a modal verb"
+      }
+     ]
     }
    ],
    "tables": [
@@ -9347,8 +10136,17 @@
      "meaningFA": "تصمیم ما بر پایه‌ی داده‌های دقیق است.",
      "meaningEN": "Our decision is based on precise data.",
      "noteDE": "beruhen auf + Dativ",
-     "noteFA": "beruhen auf + Dativ",
-     "noteEN": "beruhen auf + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "beruhen auf",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -9356,8 +10154,17 @@
      "meaningFA": "او سابقه‌ی کاری چندساله دارد.",
      "meaningEN": "She has many years of professional experience.",
      "noteDE": "verfügen über + Akkusativ",
-     "noteFA": "verfügen über + Akkusativ",
-     "noteEN": "verfügen über + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "verfügen über",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -9365,8 +10172,17 @@
      "meaningFA": "این سیاستمدار به تحقیق تازه‌ای استناد می‌کند.",
      "meaningEN": "The politician cites a new study.",
      "noteDE": "sich berufen auf + Akkusativ",
-     "noteFA": "sich berufen auf + Akkusativ",
-     "noteEN": "sich berufen auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich berufen auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -9374,8 +10190,17 @@
      "meaningFA": "پزشکان این ناراحتی‌ها را ناشی از استرس می‌دانند.",
      "meaningEN": "Doctors attribute the symptoms to stress.",
      "noteDE": "zurückführen auf + Akkusativ",
-     "noteFA": "zurückführen auf + Akkusativ",
-     "noteEN": "zurückführen auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "zurückführen auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -9383,8 +10208,17 @@
      "meaningFA": "این رفتار خلاف مقررات ساختمان است.",
      "meaningEN": "This behaviour violates the house rules.",
      "noteDE": "verstoßen gegen + Akkusativ",
-     "noteFA": "verstoßen gegen + Akkusativ",
-     "noteEN": "verstoßen gegen + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "verstoßen gegen",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -9392,8 +10226,17 @@
      "meaningFA": "نویسنده عمیقاً به تاریخ کشور می‌پردازد.",
      "meaningEN": "The author deals in depth with the country's history.",
      "noteDE": "sich auseinandersetzen mit + Dativ",
-     "noteFA": "sich auseinandersetzen mit + Dativ",
-     "noteEN": "sich auseinandersetzen mit + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich auseinandersetzen mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -9506,8 +10349,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "Bei Berufsbezeichnungen nach 'sein' steht meist kein Artikel.",
-   "explanationAfterAnswerFA": "در اسم شغل بعد از «sein» معمولاً آرتیکل نمی‌آید.",
-   "explanationAfterAnswerEN": "With professions after 'sein', an article is usually omitted."
+   "erklaerung": [
+    {
+     "fa": "در اسم شغل بعد از «sein» معمولاً آرتیکل نمی‌آید.",
+     "en": "With professions after 'sein', an article is usually omitted."
+    }
+   ]
   },
   {
    "id": "ex-nom-2",
@@ -9526,8 +10373,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'werden' + Nominativergänzung drückt eine zukünftige Rolle aus.",
-   "explanationAfterAnswerFA": "«werden» + متمم Nominativ نقش آینده را بیان می‌کند.",
-   "explanationAfterAnswerEN": "'werden' + nominative complement expresses a future role."
+   "erklaerung": [
+    {
+     "fa": "«werden» + متمم Nominativ نقش آینده را بیان می‌کند.",
+     "en": "'werden' + nominative complement expresses a future role."
+    }
+   ]
   },
   {
    "id": "ex-nom-3",
@@ -9548,8 +10399,12 @@
     "correctSentence": "Unser neuer Kollege heißt Thomas."
    },
    "explanationAfterAnswerDE": "'heißen' verlangt eine Nominativergänzung als Namen.",
-   "explanationAfterAnswerFA": "«heißen» به متمم Nominativ به‌عنوان اسم نیاز دارد.",
-   "explanationAfterAnswerEN": "'heißen' requires a nominative complement as a name."
+   "erklaerung": [
+    {
+     "fa": "«heißen» به متمم Nominativ به‌عنوان اسم نیاز دارد.",
+     "en": "'heißen' requires a nominative complement as a name."
+    }
+   ]
   },
   {
    "id": "ex-nom-4",
@@ -9580,8 +10435,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Diese Verben verbinden Subjekt und Nominativergänzung.",
-   "explanationAfterAnswerFA": "این افعال فاعل را به متمم Nominativ وصل می‌کنند.",
-   "explanationAfterAnswerEN": "These verbs link the subject to the nominative complement."
+   "erklaerung": [
+    {
+     "fa": "این افعال فاعل را به متمم Nominativ وصل می‌کنند.",
+     "en": "These verbs link the subject to the nominative complement."
+    }
+   ]
   },
   {
    "id": "ex-akk-1",
@@ -9601,8 +10460,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Maskulinum im Akkusativ: 'einen'.",
-   "explanationAfterAnswerFA": "مذکر در Akkusativ: «einen».",
-   "explanationAfterAnswerEN": "Masculine in the accusative: 'einen'."
+   "erklaerung": [
+    {
+     "fa": "مذکر در Akkusativ: «einen».",
+     "en": "Masculine in the accusative: 'einen'."
+    }
+   ]
   },
   {
    "id": "ex-akk-2",
@@ -9621,8 +10484,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Maskulinum im Akkusativ: 'diesen'.",
-   "explanationAfterAnswerFA": "مذکر در Akkusativ: «diesen».",
-   "explanationAfterAnswerEN": "Masculine in the accusative: 'diesen'."
+   "erklaerung": [
+    {
+     "fa": "مذکر در Akkusativ: «diesen».",
+     "en": "Masculine in the accusative: 'diesen'."
+    }
+   ]
   },
   {
    "id": "ex-akk-3",
@@ -9643,8 +10510,12 @@
     "correctSentence": "Die Firma sucht neue Mitarbeiter."
    },
    "explanationAfterAnswerDE": "'suchen' verlangt eine Akkusativergänzung.",
-   "explanationAfterAnswerFA": "«suchen» به متمم Akkusativ نیاز دارد.",
-   "explanationAfterAnswerEN": "'suchen' requires an accusative complement."
+   "erklaerung": [
+    {
+     "fa": "«suchen» به متمم Akkusativ نیاز دارد.",
+     "en": "'suchen' requires an accusative complement."
+    }
+   ]
   },
   {
    "id": "ex-akk-5",
@@ -9664,8 +10535,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Maskulinum im Akkusativ: der → den.",
-   "explanationAfterAnswerFA": "مذکر در Akkusativ: der ⇐ den.",
-   "explanationAfterAnswerEN": "Masculine in the accusative: der → den."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "den",
+       "fa": "مذکر در Akkusativ: der",
+       "en": "Masculine in the accusative: der"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-akk-6",
@@ -9684,8 +10564,17 @@
     ]
    },
    "explanationAfterAnswerDE": "'brauchen' + Akkusativ; der Kuli → einen Kuli.",
-   "explanationAfterAnswerFA": "«brauchen» با Akkusativ؛ der Kuli ⇐ einen Kuli.",
-   "explanationAfterAnswerEN": "'brauchen' + accusative; der Kuli → einen Kuli."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "einen Kuli",
+       "fa": "brauchen با Akkusativ؛ der Kuli",
+       "en": "brauchen + accusative; der Kuli"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-akk-7",
@@ -9716,8 +10605,22 @@
     ]
    },
    "explanationAfterAnswerDE": "Person: wen? · Sache: was?",
-   "explanationAfterAnswerFA": "شخص: wen? · چیز: was?",
-   "explanationAfterAnswerEN": "Person: wen? · thing: was?"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wen?",
+       "fa": "شخص",
+       "en": "person"
+      },
+      {
+       "de": "was?",
+       "fa": "چیز",
+       "en": "thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-akk-8",
@@ -9736,8 +10639,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Anna = sie; im Akkusativ auch 'sie'.",
-   "explanationAfterAnswerFA": "Anna یعنی sie؛ در Akkusativ هم «sie» می‌ماند.",
-   "explanationAfterAnswerEN": "Anna = sie; the accusative is also 'sie'."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Anna · sie",
+       "fa": "در Akkusativ هم sie می‌ماند",
+       "en": "stays sie in the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-akk-9",
@@ -9755,8 +10667,17 @@
     "correctAnswer": "Ich suche den Schlüssel."
    },
    "explanationAfterAnswerDE": "'suchen' + Akkusativ: der → den.",
-   "explanationAfterAnswerFA": "«suchen» با Akkusativ: der ⇐ den.",
-   "explanationAfterAnswerEN": "'suchen' + accusative: der → den."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "den",
+       "fa": "suchen با Akkusativ: der",
+       "en": "suchen + accusative: der"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-akk-10",
@@ -9776,8 +10697,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Nach 'sein' steht der Nominativ, nicht der Akkusativ.",
-   "explanationAfterAnswerFA": "بعد از «sein» حالت Nominativ می‌آید، نه Akkusativ.",
-   "explanationAfterAnswerEN": "After 'sein' use the nominative, not the accusative."
+   "erklaerung": [
+    {
+     "fa": "بعد از «sein» حالت Nominativ می‌آید، نه Akkusativ.",
+     "en": "After 'sein' use the nominative, not the accusative."
+    }
+   ]
   },
   {
    "id": "ex-dat-1",
@@ -9797,8 +10722,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "'helfen' verlangt Dativ: 'meinem'.",
-   "explanationAfterAnswerFA": "«helfen» به Dativ نیاز دارد: «meinem».",
-   "explanationAfterAnswerEN": "'helfen' requires the dative: 'meinem'."
+   "erklaerung": [
+    {
+     "fa": "«helfen» به Dativ نیاز دارد: «meinem».",
+     "en": "'helfen' requires the dative: 'meinem'."
+    }
+   ]
   },
   {
    "id": "ex-dat-2",
@@ -9817,8 +10746,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'gefallen' verlangt Dativ: 'mir'.",
-   "explanationAfterAnswerFA": "«gefallen» به Dativ نیاز دارد: «mir».",
-   "explanationAfterAnswerEN": "'gefallen' requires the dative: 'mir'."
+   "erklaerung": [
+    {
+     "fa": "«gefallen» به Dativ نیاز دارد: «mir».",
+     "en": "'gefallen' requires the dative: 'mir'."
+    }
+   ]
   },
   {
    "id": "ex-dat-3",
@@ -9849,8 +10782,12 @@
     ]
    },
    "explanationAfterAnswerDE": "danken und gehören verlangen den Dativ, besuchen und kaufen den Akkusativ.",
-   "explanationAfterAnswerFA": "danken و gehören حالت Dativ می‌خواهند، besuchen و kaufen حالت Akkusativ.",
-   "explanationAfterAnswerEN": "danken and gehören require the dative, besuchen and kaufen the accusative."
+   "erklaerung": [
+    {
+     "fa": "danken و gehören حالت Dativ می‌خواهند، besuchen و kaufen حالت Akkusativ.",
+     "en": "danken and gehören require the dative, besuchen and kaufen the accusative."
+    }
+   ]
   },
   {
    "id": "ex-dat-4",
@@ -9873,8 +10810,17 @@
     "correctSentence": "Wir danken unseren Lehrern für die Geduld."
    },
    "explanationAfterAnswerDE": "'danken' + Dativ + 'für' + Akkusativ.",
-   "explanationAfterAnswerFA": "«danken» + Dativ + «für» + Akkusativ.",
-   "explanationAfterAnswerEN": "'danken' + dative + 'für' + accusative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "danken + Dativ + für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-dat-5",
@@ -9893,8 +10839,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Subjekt ist 'die Schuhe' (Plural).",
-   "explanationAfterAnswerFA": "فاعل «die Schuhe» است (جمع).",
-   "explanationAfterAnswerEN": "The subject is 'die Schuhe' (plural)."
+   "erklaerung": [
+    {
+     "fa": "فاعل «die Schuhe» است (جمع).",
+     "en": "The subject is 'die Schuhe' (plural)."
+    }
+   ]
   },
   {
    "id": "ex-dat-6",
@@ -9914,8 +10864,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'gehören' + Dativ, feminin: meiner.",
-   "explanationAfterAnswerFA": "«gehören» با Dativ، مؤنث: meiner.",
-   "explanationAfterAnswerEN": "'gehören' + dative, feminine: meiner."
+   "erklaerung": [
+    {
+     "fa": "«gehören» با Dativ، مؤنث: meiner.",
+     "en": "'gehören' + dative, feminine: meiner."
+    }
+   ]
   },
   {
    "id": "ex-dat-7",
@@ -9934,8 +10888,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
-   "explanationAfterAnswerFA": "Dativ جمع: اسم یک -n می‌گیرد.",
-   "explanationAfterAnswerEN": "Dative plural: the noun adds -n."
+   "erklaerung": [
+    {
+     "fa": "Dativ جمع: اسم یک -n می‌گیرد.",
+     "en": "Dative plural: the noun adds -n."
+    }
+   ]
   },
   {
    "id": "ex-dat-8",
@@ -9953,8 +10911,12 @@
     "correctAnswer": "Das Kleid gefällt mir."
    },
    "explanationAfterAnswerDE": "Die Sache wird Subjekt, die Person steht im Dativ.",
-   "explanationAfterAnswerFA": "چیز فاعل می‌شود و شخص در Dativ می‌آید.",
-   "explanationAfterAnswerEN": "The thing becomes the subject, the person is in the dative."
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل می‌شود و شخص در Dativ می‌آید.",
+     "en": "The thing becomes the subject, the person is in the dative."
+    }
+   ]
   },
   {
    "id": "ex-dat-9",
@@ -9981,8 +10943,27 @@
     ]
    },
    "explanationAfterAnswerDE": "maskulin dem · feminin der · Plural den + -n.",
-   "explanationAfterAnswerFA": "مذکر dem · مؤنث der · جمع den به‌همراه -n.",
-   "explanationAfterAnswerEN": "masculine dem · feminine der · plural den + -n."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "dem",
+       "fa": "مذکر",
+       "en": "masculine"
+      },
+      {
+       "de": "der",
+       "fa": "مؤنث",
+       "en": "feminine"
+      },
+      {
+       "de": "den … -n",
+       "fa": "جمع",
+       "en": "plural"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-dat-10",
@@ -10004,8 +10985,12 @@
     "correctSentence": "Meiner Mutter tut der Rücken weh."
    },
    "explanationAfterAnswerDE": "'wehtun' ist trennbar; die Person steht im Dativ.",
-   "explanationAfterAnswerFA": "«wehtun» جداشدنی است؛ شخص در Dativ می‌آید.",
-   "explanationAfterAnswerEN": "'wehtun' is separable; the person is in the dative."
+   "erklaerung": [
+    {
+     "fa": "«wehtun» جداشدنی است؛ شخص در Dativ می‌آید.",
+     "en": "'wehtun' is separable; the person is in the dative."
+    }
+   ]
   },
   {
    "id": "ex-datakk-1",
@@ -10025,8 +11010,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "'geben' + Dativ (Person) + Akkusativ (Sache): 'meinem Freund'.",
-   "explanationAfterAnswerFA": "«geben» + Dativ (شخص) + Akkusativ (شیء): «meinem Freund».",
-   "explanationAfterAnswerEN": "'geben' + dative (person) + accusative (thing): 'meinem Freund'."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "meinem Freund",
+       "fa": "شخص: Dativ",
+       "en": "person: dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datakk-2",
@@ -10044,8 +11038,12 @@
     "correctAnswer": "Ich gebe es ihm."
    },
    "explanationAfterAnswerDE": "Bei zwei Pronomen steht Akkusativ vor Dativ.",
-   "explanationAfterAnswerFA": "در دو ضمیر، Akkusativ قبل از Dativ می‌آید.",
-   "explanationAfterAnswerEN": "With two pronouns, accusative comes before dative."
+   "erklaerung": [
+    {
+     "fa": "در دو ضمیر، Akkusativ قبل از Dativ می‌آید.",
+     "en": "With two pronouns, accusative comes before dative."
+    }
+   ]
   },
   {
    "id": "ex-datakk-3",
@@ -10064,8 +11062,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Bei zwei Nomen steht Dativ (den Gästen) vor Akkusativ.",
-   "explanationAfterAnswerFA": "در دو اسم، Dativ (den Gästen) قبل از Akkusativ می‌آید.",
-   "explanationAfterAnswerEN": "With two nouns, dative (den Gästen) comes before accusative."
+   "erklaerung": [
+    {
+     "fa": "در دو اسم، Dativ (den Gästen) قبل از Akkusativ می‌آید.",
+     "en": "With two nouns, dative (den Gästen) comes before accusative."
+    }
+   ]
   },
   {
    "id": "ex-datakk-4",
@@ -10087,8 +11089,22 @@
     "correctSentence": "Der Kellner bringt uns die Rechnung."
    },
    "explanationAfterAnswerDE": "'bringen' + Dativ (uns) + Akkusativ (die Rechnung).",
-   "explanationAfterAnswerFA": "«bringen» + Dativ (uns) + Akkusativ (die Rechnung).",
-   "explanationAfterAnswerEN": "'bringen' + dative (uns) + accusative (die Rechnung)."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "uns",
+       "fa": "شخص: Dativ",
+       "en": "person: dative"
+      },
+      {
+       "de": "die Rechnung",
+       "fa": "چیز: Akkusativ",
+       "en": "thing: accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datakk-5",
@@ -10108,8 +11124,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Zwei Pronomen: Akkusativ (ihn) vor Dativ (dir).",
-   "explanationAfterAnswerFA": "دو ضمیر: اول Akkusativ (ihn)، بعد Dativ (dir).",
-   "explanationAfterAnswerEN": "Two pronouns: accusative (ihn) before dative (dir)."
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ (ihn)، بعد Dativ (dir).",
+     "en": "Two pronouns: accusative (ihn) before dative (dir)."
+    }
+   ]
   },
   {
    "id": "ex-datakk-6",
@@ -10128,8 +11148,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Wem erklärt sie die Regel? – Dativ.",
-   "explanationAfterAnswerFA": "به چه کسی قاعده را توضیح می‌دهد؟ Dativ.",
-   "explanationAfterAnswerEN": "To whom does she explain the rule? – Dative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "dem Schüler",
+       "fa": "به چه کسی؟ Dativ",
+       "en": "to whom? Dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datakk-7",
@@ -10147,8 +11176,12 @@
     "correctAnswer": "Ich zeige es meiner Schwester."
    },
    "explanationAfterAnswerDE": "Das Pronomen steht vor dem Nomen.",
-   "explanationAfterAnswerFA": "ضمیر قبل از اسم می‌آید.",
-   "explanationAfterAnswerEN": "The pronoun comes before the noun."
+   "erklaerung": [
+    {
+     "fa": "ضمیر قبل از اسم می‌آید.",
+     "en": "The pronoun comes before the noun."
+    }
+   ]
   },
   {
    "id": "ex-datakk-8",
@@ -10166,16 +11199,25 @@
     "correctAnswer": "Ich zeige ihr das Foto."
    },
    "explanationAfterAnswerDE": "meine Schwester = sie; Dativ: ihr.",
-   "explanationAfterAnswerFA": "meine Schwester یعنی sie؛ در Dativ: ihr.",
-   "explanationAfterAnswerEN": "meine Schwester = sie; dative: ihr."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "meiner Schwester · ihr",
+       "fa": "Dativ",
+       "en": "dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datakk-9",
    "lessonSlug": "dativ-akkusativ-ergaenzung",
    "type": "matching",
    "promptDE": "'Ich schicke meinem Chef eine E-Mail.' Welcher Kasus ist das?",
-   "promptFA": "«Ich schicke meinem Chef eine E-Mail.» هر قسمت در چه حالتی است؟",
-   "promptEN": "'Ich schicke meinem Chef eine E-Mail.' Which case is each part?",
+   "promptFA": "هر قسمت این جمله در چه حالتی است؟",
+   "promptEN": "Which case is each part of this sentence?",
    "payload": {
     "type": "matching",
     "pairs": [
@@ -10194,8 +11236,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Wer schickt? Wem? Was?",
-   "explanationAfterAnswerFA": "چه کسی می‌فرستد؟ به چه کسی؟ چه چیزی را؟",
-   "explanationAfterAnswerEN": "Who sends? To whom? What?"
+   "erklaerung": [
+    {
+     "fa": "چه کسی می‌فرستد؟ به چه کسی؟ چه چیزی را؟",
+     "en": "Who sends? To whom? What?"
+    }
+   ]
   },
   {
    "id": "ex-datakk-10",
@@ -10217,8 +11263,12 @@
     "correctSentence": "Wir schenken unserem Vater ein Buch."
    },
    "explanationAfterAnswerDE": "Zwei Nomen: Dativ vor Akkusativ.",
-   "explanationAfterAnswerFA": "دو اسم: Dativ قبل از Akkusativ.",
-   "explanationAfterAnswerEN": "Two nouns: dative before accusative."
+   "erklaerung": [
+    {
+     "fa": "دو اسم: Dativ قبل از Akkusativ.",
+     "en": "Two nouns: dative before accusative."
+    }
+   ]
   },
   {
    "id": "ex-praep-1",
@@ -10238,8 +11288,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'warten auf' + Akkusativ ist eine feste Kombination.",
-   "explanationAfterAnswerFA": "«warten auf» + Akkusativ یک ترکیب ثابت است.",
-   "explanationAfterAnswerEN": "'warten auf' + accusative is a fixed combination."
+   "erklaerung": [
+    {
+     "fa": "«warten auf» + Akkusativ یک ترکیب ثابت است.",
+     "en": "'warten auf' + accusative is a fixed combination."
+    }
+   ]
   },
   {
    "id": "ex-praep-2",
@@ -10258,8 +11312,17 @@
     ]
    },
    "explanationAfterAnswerDE": "'sich interessieren für' + Akkusativ.",
-   "explanationAfterAnswerFA": "«sich interessieren für» + Akkusativ.",
-   "explanationAfterAnswerEN": "'sich interessieren für' + accusative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich interessieren für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-praep-3",
@@ -10290,8 +11353,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Diese Kombinationen müssen auswendig gelernt werden.",
-   "explanationAfterAnswerFA": "این ترکیب‌ها باید حفظ شوند.",
-   "explanationAfterAnswerEN": "These combinations must be memorized."
+   "erklaerung": [
+    {
+     "fa": "این ترکیب‌ها باید حفظ شوند.",
+     "en": "These combinations must be memorized."
+    }
+   ]
   },
   {
    "id": "ex-praep-4",
@@ -10314,8 +11381,17 @@
     "correctSentence": "Sie kümmert sich um ihre kranke Nachbarin."
    },
    "explanationAfterAnswerDE": "'sich kümmern um' + Akkusativ.",
-   "explanationAfterAnswerFA": "«sich kümmern um» + Akkusativ.",
-   "explanationAfterAnswerEN": "'sich kümmern um' + accusative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich kümmern um",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-praep-5",
@@ -10334,8 +11410,17 @@
     ]
    },
    "explanationAfterAnswerDE": "teilnehmen an + Dativ",
-   "explanationAfterAnswerFA": "teilnehmen an + Dativ",
-   "explanationAfterAnswerEN": "teilnehmen an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "teilnehmen an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-praep-6",
@@ -10354,8 +11439,17 @@
     ]
    },
    "explanationAfterAnswerDE": "sich erinnern an + Akkusativ",
-   "explanationAfterAnswerFA": "sich erinnern an + Akkusativ",
-   "explanationAfterAnswerEN": "sich erinnern an + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich erinnern an",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-praep-7",
@@ -10375,8 +11469,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Wo? Das ist ein Ort ⇒ Dativ",
-   "explanationAfterAnswerFA": "Wo? مکان است ⇐ Dativ",
-   "explanationAfterAnswerEN": "Wo? It is a place ⇒ dative"
+   "erklaerung": [
+    {
+     "fa": "اینجا auf مکان را نشان می‌دهد (Wo?)، پس Dativ می‌آید.",
+     "en": "Here auf shows a place (Wo?), so the dative follows."
+    }
+   ]
   },
   {
    "id": "ex-praep-8",
@@ -10396,8 +11494,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "zweifeln an + Dativ",
-   "explanationAfterAnswerFA": "zweifeln an + Dativ",
-   "explanationAfterAnswerEN": "zweifeln an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zweifeln an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-praep-9",
@@ -10432,8 +11539,27 @@
     ]
    },
    "explanationAfterAnswerDE": "über ⇒ Akkusativ, vor ⇒ Dativ, an ⇒ lernen",
-   "explanationAfterAnswerFA": "über ⇐ Akkusativ، vor ⇐ Dativ، an ⇐ حفظ کردنی",
-   "explanationAfterAnswerEN": "über ⇒ accusative, vor ⇒ dative, an ⇒ learn by heart"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "vor",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "an",
+       "fa": "باید حفظ کرد",
+       "en": "learn by heart"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-praep-10",
@@ -10451,8 +11577,22 @@
     "correctAnswer": "Ich arbeite an der Präsentation."
    },
    "explanationAfterAnswerDE": "arbeiten an + Dativ: die Präsentation ⇒ der Präsentation",
-   "explanationAfterAnswerFA": "arbeiten an + Dativ: die Präsentation ⇐ der Präsentation",
-   "explanationAfterAnswerEN": "arbeiten an + Dativ: die Präsentation ⇒ der Präsentation"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "arbeiten an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "die Präsentation · der Präsentation",
+       "fa": "در Dativ",
+       "en": "in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-praep-11",
@@ -10474,8 +11614,17 @@
     "correctSentence": "Ich wundere mich über sein Verhalten."
    },
    "explanationAfterAnswerDE": "sich wundern über + Akkusativ",
-   "explanationAfterAnswerFA": "sich wundern über + Akkusativ",
-   "explanationAfterAnswerEN": "sich wundern über + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich wundern über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-daterst-1",
@@ -10495,8 +11644,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "'helfen' + Dativ: ich → mir.",
-   "explanationAfterAnswerFA": "«helfen» با Dativ: ich ⇐ mir.",
-   "explanationAfterAnswerEN": "'helfen' + dative: ich → mir."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "mir",
+       "fa": "helfen با Dativ: ich",
+       "en": "helfen + dative: ich"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-daterst-2",
@@ -10516,8 +11674,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Höflich im Dativ: Ihnen.",
-   "explanationAfterAnswerFA": "شکل مؤدبانه در Dativ: Ihnen.",
-   "explanationAfterAnswerEN": "Polite form in the dative: Ihnen."
+   "erklaerung": [
+    {
+     "fa": "شکل مؤدبانه در Dativ: Ihnen.",
+     "en": "Polite form in the dative: Ihnen."
+    }
+   ]
   },
   {
    "id": "ex-daterst-3",
@@ -10536,8 +11698,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Wem schenke ich etwas? – Dir (Dativ).",
-   "explanationAfterAnswerFA": "به چه کسی هدیه می‌دهم؟ dir (حالت Dativ).",
-   "explanationAfterAnswerEN": "Whom do I give it to? – dir (dative)."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "dir",
+       "fa": "به چه کسی؟ Dativ",
+       "en": "to whom? Dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-daterst-4",
@@ -10572,8 +11743,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Diese Formen lernt man auswendig.",
-   "explanationAfterAnswerFA": "این شکل‌ها را باید حفظ کرد.",
-   "explanationAfterAnswerEN": "These forms have to be memorized."
+   "erklaerung": [
+    {
+     "fa": "این شکل‌ها را باید حفظ کرد.",
+     "en": "These forms have to be memorized."
+    }
+   ]
   },
   {
    "id": "ex-daterst-5",
@@ -10593,8 +11768,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "Tom = er; Dativ: ihm.",
-   "explanationAfterAnswerFA": "Tom یعنی er؛ در Dativ: ihm.",
-   "explanationAfterAnswerEN": "Tom = er; dative: ihm."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Tom · ihm",
+       "fa": "Dativ",
+       "en": "dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-daterst-6",
@@ -10615,8 +11799,12 @@
     "correctSentence": "Ich gebe dir das Buch."
    },
    "explanationAfterAnswerDE": "Erst die Person (Dativ), dann die Sache (Akkusativ).",
-   "explanationAfterAnswerFA": "اول شخص (Dativ)، بعد چیز (Akkusativ).",
-   "explanationAfterAnswerEN": "First the person (dative), then the thing (accusative)."
+   "erklaerung": [
+    {
+     "fa": "اول شخص (Dativ)، بعد چیز (Akkusativ).",
+     "en": "First the person (dative), then the thing (accusative)."
+    }
+   ]
   },
   {
    "id": "ex-daterst-7",
@@ -10634,8 +11822,17 @@
     "correctAnswer": "Ich helfe ihm."
    },
    "explanationAfterAnswerDE": "mein Bruder = er; Dativ: ihm.",
-   "explanationAfterAnswerFA": "mein Bruder یعنی er؛ در Dativ: ihm.",
-   "explanationAfterAnswerEN": "mein Bruder = er; dative: ihm."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "meinem Bruder · ihm",
+       "fa": "Dativ",
+       "en": "dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-daterst-8",
@@ -10654,8 +11851,20 @@
     ]
    },
    "explanationAfterAnswerDE": "Fester Satz: Das tut mir leid.",
-   "explanationAfterAnswerFA": "جمله‌ی ثابت: Das tut mir leid.",
-   "explanationAfterAnswerEN": "Fixed phrase: Das tut mir leid."
+   "erklaerung": [
+    {
+     "de": "Das tut **mir** leid.",
+     "fa": "متأسفم.",
+     "en": "I'm sorry.",
+     "analyse": [
+      {
+       "de": "mir",
+       "fa": "جمله‌ی ثابت: همیشه Dativ",
+       "en": "fixed phrase: always dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datakkwahl-1",
@@ -10675,8 +11884,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "jemanden anrufen = Akkusativ.",
-   "explanationAfterAnswerFA": "jemanden anrufen = Akkusativ.",
-   "explanationAfterAnswerEN": "jemanden anrufen = accusative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemanden anrufen",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datakkwahl-2",
@@ -10695,8 +11913,17 @@
     ]
    },
    "explanationAfterAnswerDE": "jemanden fragen = Akkusativ.",
-   "explanationAfterAnswerFA": "jemanden fragen = Akkusativ.",
-   "explanationAfterAnswerEN": "jemanden fragen = accusative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemanden fragen",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datakkwahl-3",
@@ -10727,8 +11954,22 @@
     ]
    },
    "explanationAfterAnswerDE": "jemanden = Akkusativ, jemandem = Dativ.",
-   "explanationAfterAnswerFA": "jemanden = Akkusativ، jemandem = Dativ.",
-   "explanationAfterAnswerEN": "jemanden = accusative, jemandem = dative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemanden",
+       "fa": "Akkusativ",
+       "en": "accusative"
+      },
+      {
+       "de": "jemandem",
+       "fa": "Dativ",
+       "en": "dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datakkwahl-4",
@@ -10747,8 +11988,17 @@
     ]
    },
    "explanationAfterAnswerDE": "jemanden heiraten = Akkusativ.",
-   "explanationAfterAnswerFA": "jemanden heiraten = Akkusativ.",
-   "explanationAfterAnswerEN": "jemanden heiraten = accusative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemanden heiraten",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datakkwahl-5",
@@ -10768,8 +12018,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Die Antwort 'meinen Chef' ist Akkusativ ⇒ Wen?",
-   "explanationAfterAnswerFA": "جواب «meinen Chef» حالت Akkusativ است ⇐ Wen?",
-   "explanationAfterAnswerEN": "The answer 'meinen Chef' is accusative ⇒ Wen?"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Wen?",
+       "fa": "جواب meinen Chef حالت Akkusativ است",
+       "en": "The answer meinen Chef is accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datakkwahl-6",
@@ -10789,8 +12048,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Die Antwort 'meinem Chef' ist Dativ ⇒ Wem?",
-   "explanationAfterAnswerFA": "جواب «meinem Chef» حالت Dativ است ⇐ Wem?",
-   "explanationAfterAnswerEN": "The answer 'meinem Chef' is dative ⇒ Wem?"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Wem?",
+       "fa": "جواب meinem Chef حالت Dativ است",
+       "en": "The answer meinem Chef is dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datakkwahl-7",
@@ -10808,8 +12076,12 @@
     "correctAnswer": "Ich verstehe dich."
    },
    "explanationAfterAnswerDE": "jemandem helfen, aber: jemanden verstehen.",
-   "explanationAfterAnswerFA": "jemandem helfen، ولی jemanden verstehen.",
-   "explanationAfterAnswerEN": "jemandem helfen, but: jemanden verstehen."
+   "erklaerung": [
+    {
+     "fa": "jemandem helfen، ولی jemanden verstehen.",
+     "en": "jemandem helfen, but: jemanden verstehen."
+    }
+   ]
   },
   {
    "id": "ex-datakkwahl-8",
@@ -10830,8 +12102,12 @@
     "correctSentence": "Wir möchten unsere Lehrerin besuchen."
    },
    "explanationAfterAnswerDE": "'besuchen' + Akkusativ; der Infinitiv steht am Ende.",
-   "explanationAfterAnswerFA": "«besuchen» با Akkusativ؛ مصدر آخر جمله می‌آید.",
-   "explanationAfterAnswerEN": "'besuchen' + accusative; the infinitive goes to the end."
+   "erklaerung": [
+    {
+     "fa": "«besuchen» با Akkusativ؛ مصدر آخر جمله می‌آید.",
+     "en": "'besuchen' + accusative; the infinitive goes to the end."
+    }
+   ]
   },
   {
    "id": "ex-datakkwahl-9",
@@ -10850,8 +12126,17 @@
     ]
    },
    "explanationAfterAnswerDE": "jemandem zuhören = Dativ.",
-   "explanationAfterAnswerFA": "jemandem zuhören = Dativ.",
-   "explanationAfterAnswerEN": "jemandem zuhören = dative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemandem zuhören",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-dastell-1",
@@ -10871,8 +12156,22 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "der Schlüssel = ihn, Lisa = ihr; Akkusativ zuerst.",
-   "explanationAfterAnswerFA": "der Schlüssel یعنی ihn و Lisa یعنی ihr؛ اول Akkusativ.",
-   "explanationAfterAnswerEN": "der Schlüssel = ihn, Lisa = ihr; accusative first."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "den Schlüssel · ihn",
+       "fa": "Akkusativ: اول",
+       "en": "accusative: first"
+      },
+      {
+       "de": "Lisa · ihr",
+       "fa": "Dativ: بعد",
+       "en": "dative: second"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-dastell-2",
@@ -10893,8 +12192,12 @@
     "correctSentence": "Kannst du es mir erklären?"
    },
    "explanationAfterAnswerDE": "Subjekt – Akkusativ – Dativ.",
-   "explanationAfterAnswerFA": "فاعل – Akkusativ – Dativ.",
-   "explanationAfterAnswerEN": "Subject – accusative – dative."
+   "erklaerung": [
+    {
+     "fa": "ترتیب: اول فاعل، بعد Akkusativ، بعد Dativ.",
+     "en": "Order: subject, then accusative, then dative."
+    }
+   ]
   },
   {
    "id": "ex-dastell-3",
@@ -10912,8 +12215,22 @@
     "correctAnswer": "Ich habe ihn ihr geschickt."
    },
    "explanationAfterAnswerDE": "den Bericht → ihn, meiner Kollegin → ihr.",
-   "explanationAfterAnswerFA": "den Bericht ⇐ ihn، meiner Kollegin ⇐ ihr.",
-   "explanationAfterAnswerEN": "den Bericht → ihn, meiner Kollegin → ihr."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "den Bericht · ihn",
+       "fa": "Akkusativ: اول",
+       "en": "accusative: first"
+      },
+      {
+       "de": "meiner Kollegin · ihr",
+       "fa": "Dativ: بعد",
+       "en": "dative: second"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-dastell-4",
@@ -10931,8 +12248,22 @@
     "correctAnswer": "Er will sie ihnen vorlesen."
    },
    "explanationAfterAnswerDE": "die Geschichte → sie, den Kindern → ihnen.",
-   "explanationAfterAnswerFA": "die Geschichte ⇐ sie، den Kindern ⇐ ihnen.",
-   "explanationAfterAnswerEN": "die Geschichte → sie, den Kindern → ihnen."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Geschichte · sie",
+       "fa": "Akkusativ: اول",
+       "en": "accusative: first"
+      },
+      {
+       "de": "den Kindern · ihnen",
+       "fa": "Dativ: بعد",
+       "en": "dative: second"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-dastell-5",
@@ -10952,8 +12283,12 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "Das Subjekt-Pronomen (sie) steht immer zuerst.",
-   "explanationAfterAnswerFA": "ضمیرِ فاعل (sie) همیشه اول می‌آید.",
-   "explanationAfterAnswerEN": "The subject pronoun (sie) always comes first."
+   "erklaerung": [
+    {
+     "fa": "ضمیرِ فاعل (sie) همیشه اول می‌آید.",
+     "en": "The subject pronoun (sie) always comes first."
+    }
+   ]
   },
   {
    "id": "ex-dastell-6",
@@ -10972,8 +12307,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Subjekt – Akkusativ – Dativ, auch im Nebensatz.",
-   "explanationAfterAnswerFA": "فاعل – Akkusativ – Dativ، در جمله‌ی وابسته هم.",
-   "explanationAfterAnswerEN": "Subject – accusative – dative, also in a subordinate clause."
+   "erklaerung": [
+    {
+     "fa": "ترتیب در جمله‌ی وابسته هم همان است: فاعل، Akkusativ، Dativ.",
+     "en": "The order is the same in a subordinate clause: subject, accusative, dative."
+    }
+   ]
   },
   {
    "id": "ex-dastell-7",
@@ -10993,8 +12332,21 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "'es' steht vor dem Dativ: Ich gebe es dir.",
-   "explanationAfterAnswerFA": "«es» قبل از Dativ می‌آید: Ich gebe es dir.",
-   "explanationAfterAnswerEN": "'es' comes before the dative: Ich gebe es dir."
+   "erklaerung": [
+    {
+     "de": "Ich gebe **es dir**.",
+     "fa": "آن را به تو می‌دهم.",
+     "en": "I give it to you.",
+     "richtig": true,
+     "analyse": [
+      {
+       "de": "es",
+       "fa": "قبل از Dativ",
+       "en": "before the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-dastell-8",
@@ -11012,8 +12364,12 @@
     "correctAnswer": "Ich habe es dir geschickt."
    },
    "explanationAfterAnswerDE": "Die Reihenfolge der Pronomen bleibt gleich.",
-   "explanationAfterAnswerFA": "ترتیب ضمیرها عوض نمی‌شود.",
-   "explanationAfterAnswerEN": "The order of the pronouns stays the same."
+   "erklaerung": [
+    {
+     "fa": "ترتیب ضمیرها عوض نمی‌شود.",
+     "en": "The order of the pronouns stays the same."
+    }
+   ]
   },
   {
    "id": "ex-verbpaar-1",
@@ -11033,8 +12389,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "etwas beantworten = Akkusativ, ohne Präposition.",
-   "explanationAfterAnswerFA": "etwas beantworten = Akkusativ، بدون حرف اضافه.",
-   "explanationAfterAnswerEN": "etwas beantworten = accusative, no preposition."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "etwas beantworten",
+       "fa": "Akkusativ، بدون حرف اضافه",
+       "en": "accusative, no preposition"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-verbpaar-2",
@@ -11053,8 +12418,17 @@
     ]
    },
    "explanationAfterAnswerDE": "jemanden unterstützen = Akkusativ.",
-   "explanationAfterAnswerFA": "jemanden unterstützen = Akkusativ.",
-   "explanationAfterAnswerEN": "jemanden unterstützen = accusative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemanden unterstützen",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-verbpaar-3",
@@ -11085,8 +12459,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Mit 'be-' und 'ver-' steht hier der Akkusativ.",
-   "explanationAfterAnswerFA": "اینجا با «be-» و «ver-» حالت Akkusativ می‌آید.",
-   "explanationAfterAnswerEN": "Here the verbs with 'be-' and 'ver-' take the accusative."
+   "erklaerung": [
+    {
+     "fa": "اینجا با «be-» و «ver-» حالت Akkusativ می‌آید.",
+     "en": "Here the verbs with 'be-' and 'ver-' take the accusative."
+    }
+   ]
   },
   {
    "id": "ex-verbpaar-4",
@@ -11104,8 +12482,22 @@
     "correctAnswer": "Ich unterstütze meinen Kollegen."
    },
    "explanationAfterAnswerDE": "Dativ (meinem) → Akkusativ (meinen).",
-   "explanationAfterAnswerFA": "Dativ (meinem) ⇐ Akkusativ (meinen).",
-   "explanationAfterAnswerEN": "Dative (meinem) → accusative (meinen)."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "meinem Kollegen",
+       "fa": "Dativ با helfen",
+       "en": "dative with helfen"
+      },
+      {
+       "de": "meinen Kollegen",
+       "fa": "Akkusativ با unterstützen",
+       "en": "accusative with unterstützen"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-verbpaar-5",
@@ -11123,8 +12515,17 @@
     "correctAnswer": "Ich beantworte Ihre Frage."
    },
    "explanationAfterAnswerDE": "auf etwas antworten = etwas beantworten.",
-   "explanationAfterAnswerFA": "auf etwas antworten = etwas beantworten.",
-   "explanationAfterAnswerEN": "auf etwas antworten = etwas beantworten."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "auf etwas antworten · etwas beantworten",
+       "fa": "هر دو یک معنی دارند",
+       "en": "both mean the same"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-verbpaar-6",
@@ -11143,8 +12544,17 @@
     ]
    },
    "explanationAfterAnswerDE": "jemandem folgen = Dativ.",
-   "explanationAfterAnswerFA": "jemandem folgen = Dativ.",
-   "explanationAfterAnswerEN": "jemandem folgen = dative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemandem folgen",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-verbpaar-7",
@@ -11164,8 +12574,12 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "'die Gäste' ist Akkusativ; nur 'bedienen' passt.",
-   "explanationAfterAnswerFA": "«die Gäste» حالت Akkusativ است؛ فقط «bedienen» جور می‌آید.",
-   "explanationAfterAnswerEN": "'die Gäste' is accusative; only 'bedienen' fits."
+   "erklaerung": [
+    {
+     "fa": "«die Gäste» حالت Akkusativ است؛ فقط «bedienen» جور می‌آید.",
+     "en": "'die Gäste' is accusative; only 'bedienen' fits."
+    }
+   ]
   },
   {
    "id": "ex-verbpaar-8",
@@ -11185,8 +12599,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'dir' ist Dativ; jemandem raten.",
-   "explanationAfterAnswerFA": "«dir» حالت Dativ است؛ jemandem raten.",
-   "explanationAfterAnswerEN": "'dir' is dative; jemandem raten."
+   "erklaerung": [
+    {
+     "fa": "«dir» حالت Dativ است؛ jemandem raten.",
+     "en": "'dir' is dative; jemandem raten."
+    }
+   ]
   },
   {
    "id": "ex-verbpaar-9",
@@ -11207,8 +12625,12 @@
     "correctSentence": "Meine Kollegen helfen mir immer."
    },
    "explanationAfterAnswerDE": "jemandem helfen; das kurze Pronomen steht direkt nach dem Verb.",
-   "explanationAfterAnswerFA": "jemandem helfen؛ ضمیر کوتاه درست بعد از فعل می‌آید.",
-   "explanationAfterAnswerEN": "jemandem helfen; the short pronoun comes right after the verb."
+   "erklaerung": [
+    {
+     "fa": "jemandem helfen؛ ضمیر کوتاه درست بعد از فعل می‌آید.",
+     "en": "jemandem helfen; the short pronoun comes right after the verb."
+    }
+   ]
   },
   {
    "id": "ex-datpraef-1",
@@ -11228,8 +12650,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "etwas (Dativ) zustimmen: der Meinung.",
-   "explanationAfterAnswerFA": "zustimmen با Dativ: der Meinung.",
-   "explanationAfterAnswerEN": "zustimmen + dative: der Meinung."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zustimmen",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datpraef-2",
@@ -11248,8 +12679,12 @@
     ]
    },
    "explanationAfterAnswerDE": "beitreten + Dativ; feminin: der.",
-   "explanationAfterAnswerFA": "beitreten با Dativ؛ مؤنث: der.",
-   "explanationAfterAnswerEN": "beitreten + dative; feminine: der."
+   "erklaerung": [
+    {
+     "fa": "beitreten با Dativ؛ مؤنث: der.",
+     "en": "beitreten + dative; feminine: der."
+    }
+   ]
   },
   {
    "id": "ex-datpraef-3",
@@ -11269,8 +12704,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Mir fällt etwas ein = ich habe eine Idee / erinnere mich.",
-   "explanationAfterAnswerFA": "Mir fällt etwas ein = چیزی به ذهنم می‌رسد.",
-   "explanationAfterAnswerEN": "Mir fällt etwas ein = something comes to my mind."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Mir fällt etwas ein",
+       "fa": "چیزی به ذهنم می‌رسد",
+       "en": "something comes to my mind"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-datpraef-4",
@@ -11288,8 +12732,12 @@
     "correctAnswer": "Ich habe meinem Chef widersprochen."
    },
    "explanationAfterAnswerDE": "Untrennbar: Partizip ohne 'ge-'.",
-   "explanationAfterAnswerFA": "جدانشدنی: Partizip بدون «ge-».",
-   "explanationAfterAnswerEN": "Inseparable: participle without 'ge-'."
+   "erklaerung": [
+    {
+     "fa": "جدانشدنی: Partizip بدون «ge-».",
+     "en": "Inseparable: participle without 'ge-'."
+    }
+   ]
   },
   {
    "id": "ex-datpraef-5",
@@ -11307,8 +12755,12 @@
     "correctAnswer": "Das ist mir aufgefallen."
    },
    "explanationAfterAnswerDE": "auffallen bildet das Perfekt mit 'sein'.",
-   "explanationAfterAnswerFA": "auffallen در Perfekt با «sein» می‌آید.",
-   "explanationAfterAnswerEN": "auffallen forms the perfect with 'sein'."
+   "erklaerung": [
+    {
+     "fa": "auffallen در Perfekt با «sein» می‌آید.",
+     "en": "auffallen forms the perfect with 'sein'."
+    }
+   ]
   },
   {
    "id": "ex-datpraef-6",
@@ -11339,8 +12791,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Bewegung oder Veränderung: sein.",
-   "explanationAfterAnswerFA": "حرکت یا تغییر حالت: sein.",
-   "explanationAfterAnswerEN": "Movement or change of state: sein."
+   "erklaerung": [
+    {
+     "fa": "حرکت یا تغییر حالت: sein.",
+     "en": "Movement or change of state: sein."
+    }
+   ]
   },
   {
    "id": "ex-datpraef-7",
@@ -11359,8 +12815,12 @@
     ]
    },
    "explanationAfterAnswerDE": "entkommen + Dativ; feminin: der.",
-   "explanationAfterAnswerFA": "entkommen با Dativ؛ مؤنث: der.",
-   "explanationAfterAnswerEN": "entkommen + dative; feminine: der."
+   "erklaerung": [
+    {
+     "fa": "entkommen با Dativ؛ مؤنث: der.",
+     "en": "entkommen + dative; feminine: der."
+    }
+   ]
   },
   {
    "id": "ex-datpraef-8",
@@ -11381,8 +12841,12 @@
     "correctSentence": "Wir sollten der Versuchung widerstehen."
    },
    "explanationAfterAnswerDE": "widerstehen + Dativ.",
-   "explanationAfterAnswerFA": "widerstehen با Dativ.",
-   "explanationAfterAnswerEN": "widerstehen + dative."
+   "erklaerung": [
+    {
+     "fa": "widerstehen با Dativ.",
+     "en": "widerstehen + dative."
+    }
+   ]
   },
   {
    "id": "ex-datpraef-9",
@@ -11402,8 +12866,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Etwas gelingt jemandem (Dativ).",
-   "explanationAfterAnswerFA": "چیزی برای کسی (Dativ) خوب از آب درمی‌آید.",
-   "explanationAfterAnswerEN": "Something works out for someone (dative)."
+   "erklaerung": [
+    {
+     "fa": "چیزی برای کسی (Dativ) خوب از آب درمی‌آید.",
+     "en": "Something works out for someone (dative)."
+    }
+   ]
   },
   {
    "id": "ex-freidat-1",
@@ -11421,8 +12889,17 @@
     "correctAnswer": "Ich kaufe dir ein Eis."
    },
    "explanationAfterAnswerDE": "Dativ des Vorteils: für dich = dir.",
-   "explanationAfterAnswerFA": "Dativ به نفع کسی: für dich = dir.",
-   "explanationAfterAnswerEN": "Dative of benefit: für dich = dir."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "für dich · dir",
+       "fa": "هر دو: به نفع تو",
+       "en": "both: for your benefit"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-freidat-2",
@@ -11442,8 +12919,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Körperteil: Die Person steht im Dativ.",
-   "explanationAfterAnswerFA": "عضو بدن: شخص در Dativ می‌آید.",
-   "explanationAfterAnswerEN": "Part of the body: the person is in the dative."
+   "erklaerung": [
+    {
+     "fa": "عضو بدن: شخص در Dativ می‌آید.",
+     "en": "Part of the body: the person is in the dative."
+    }
+   ]
   },
   {
    "id": "ex-freidat-3",
@@ -11462,8 +12943,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'zu' + Adjektiv: Urteil im Dativ.",
-   "explanationAfterAnswerFA": "«zu» + صفت: نظر شخص در Dativ.",
-   "explanationAfterAnswerEN": "'zu' + adjective: judgement in the dative."
+   "erklaerung": [
+    {
+     "fa": "«zu» + صفت: نظر شخص در Dativ.",
+     "en": "'zu' + adjective: judgement in the dative."
+    }
+   ]
   },
   {
    "id": "ex-freidat-4",
@@ -11494,8 +12979,32 @@
     ]
    },
    "explanationAfterAnswerDE": "Vorteil = für mich · Nachteil = Pech · Körper = Besitzer · Urteil = meine Meinung.",
-   "explanationAfterAnswerFA": "Vorteil = به نفع من · Nachteil = بدشانسی من · Körper = صاحب عضو بدن · Urteil = نظر من.",
-   "explanationAfterAnswerEN": "Vorteil = for me · Nachteil = bad luck · Körper = owner · Urteil = my opinion."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Vorteil",
+       "fa": "به نفع من",
+       "en": "for my benefit"
+      },
+      {
+       "de": "Nachteil",
+       "fa": "بدشانسی من",
+       "en": "bad luck for me"
+      },
+      {
+       "de": "Körper",
+       "fa": "صاحب عضو بدن",
+       "en": "owner of the body part"
+      },
+      {
+       "de": "Urteil",
+       "fa": "نظر من",
+       "en": "my opinion"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-freidat-5",
@@ -11513,8 +13022,17 @@
     "correctAnswer": "Die Friseurin schneidet mir die Haare."
    },
    "explanationAfterAnswerDE": "meine Haare → mir … die Haare.",
-   "explanationAfterAnswerFA": "meine Haare ⇐ mir … die Haare.",
-   "explanationAfterAnswerEN": "meine Haare → mir … die Haare."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "meine Haare · mir die Haare",
+       "fa": "صاحب عضو بدن در Dativ",
+       "en": "the owner of the body part is in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-freidat-6",
@@ -11534,8 +13052,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "'öffnen' braucht den Dativ nicht: Sie öffnet die Tür.",
-   "explanationAfterAnswerFA": "«öffnen» به Dativ نیاز ندارد: Sie öffnet die Tür.",
-   "explanationAfterAnswerEN": "'öffnen' does not need the dative: Sie öffnet die Tür."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "öffnen",
+       "fa": "به Dativ نیاز ندارد",
+       "en": "does not need the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-freidat-7",
@@ -11556,8 +13083,12 @@
     "correctSentence": "Ihm ist die Brille kaputtgegangen."
    },
    "explanationAfterAnswerDE": "Dativ des Nachteils; Perfekt mit 'sein'.",
-   "explanationAfterAnswerFA": "Dativ به ضرر کسی؛ Perfekt با «sein».",
-   "explanationAfterAnswerEN": "Dative of disadvantage; perfect with 'sein'."
+   "erklaerung": [
+    {
+     "fa": "Dativ به ضرر کسی؛ Perfekt با «sein».",
+     "en": "Dative of disadvantage; perfect with 'sein'."
+    }
+   ]
   },
   {
    "id": "ex-freidat-8",
@@ -11576,8 +13107,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Wem wurde etwas gestohlen? – Dativ.",
-   "explanationAfterAnswerFA": "از چه کسی دزدیده شد؟ Dativ.",
-   "explanationAfterAnswerEN": "Who was robbed? – Dative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "meinem Vater",
+       "fa": "از چه کسی دزدیده شد؟ Dativ",
+       "en": "who was robbed? Dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-akk-4",
@@ -11596,8 +13136,12 @@
     "correctAnswer": "Der Roman wird gelesen."
    },
    "explanationAfterAnswerDE": "Die Akkusativergänzung wird im Passiv zum Subjekt.",
-   "explanationAfterAnswerFA": "متمم Akkusativ در مجهول به فاعل تبدیل می‌شود.",
-   "explanationAfterAnswerEN": "The accusative complement becomes the subject in the passive."
+   "erklaerung": [
+    {
+     "fa": "متمم Akkusativ در مجهول به فاعل تبدیل می‌شود.",
+     "en": "The accusative complement becomes the subject in the passive."
+    }
+   ]
   },
   {
    "id": "ex-dapassiv-1",
@@ -11617,8 +13161,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Der Dativ bleibt im Passiv Dativ: der Patientin.",
-   "explanationAfterAnswerFA": "Dativ در مجهول هم Dativ می‌ماند.",
-   "explanationAfterAnswerEN": "The dative stays dative in the passive."
+   "erklaerung": [
+    {
+     "fa": "Dativ در مجهول هم Dativ می‌ماند.",
+     "en": "The dative stays dative in the passive."
+    }
+   ]
   },
   {
    "id": "ex-dapassiv-2",
@@ -11638,8 +13186,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "Kein Subjekt ⇒ 3. Person Singular: wurde.",
-   "explanationAfterAnswerFA": "فاعل ندارد ⇐ سوم‌شخص مفرد: wurde.",
-   "explanationAfterAnswerEN": "No subject ⇒ third person singular: wurde."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wurde",
+       "fa": "فاعل ندارد: سوم‌شخص مفرد",
+       "en": "no subject: third person singular"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-dapassiv-3",
@@ -11657,8 +13214,12 @@
     "correctAnswer": "Den Kindern wird geholfen."
    },
    "explanationAfterAnswerDE": "Dativ bleibt; das Verb steht im Singular.",
-   "explanationAfterAnswerFA": "Dativ می‌ماند؛ فعل مفرد است.",
-   "explanationAfterAnswerEN": "The dative stays; the verb is singular."
+   "erklaerung": [
+    {
+     "fa": "Dativ می‌ماند؛ فعل مفرد است.",
+     "en": "The dative stays; the verb is singular."
+    }
+   ]
   },
   {
    "id": "ex-dapassiv-4",
@@ -11676,8 +13237,12 @@
     "correctAnswer": "Ich bekomme eine Stelle angeboten."
    },
    "explanationAfterAnswerDE": "Die Person im Dativ wird mit 'bekommen' zum Subjekt.",
-   "explanationAfterAnswerFA": "شخصِ Dativ با «bekommen» فاعل می‌شود.",
-   "explanationAfterAnswerEN": "With 'bekommen' the dative person becomes the subject."
+   "erklaerung": [
+    {
+     "fa": "شخصِ Dativ با «bekommen» فاعل می‌شود.",
+     "en": "With 'bekommen' the dative person becomes the subject."
+    }
+   ]
   },
   {
    "id": "ex-dapassiv-5",
@@ -11696,8 +13261,17 @@
     ]
    },
    "explanationAfterAnswerDE": "bekommen + Partizip II.",
-   "explanationAfterAnswerFA": "bekommen + Partizip II.",
-   "explanationAfterAnswerEN": "bekommen + past participle."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "bekommen",
+       "fa": "با Partizip II",
+       "en": "with the past participle"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-dapassiv-6",
@@ -11717,8 +13291,12 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "jemandem antworten: Der Dativ bleibt.",
-   "explanationAfterAnswerFA": "jemandem antworten: Dativ می‌ماند.",
-   "explanationAfterAnswerEN": "jemandem antworten: the dative stays."
+   "erklaerung": [
+    {
+     "fa": "jemandem antworten: Dativ می‌ماند.",
+     "en": "jemandem antworten: the dative stays."
+    }
+   ]
   },
   {
    "id": "ex-dapassiv-7",
@@ -11739,8 +13317,12 @@
     "correctSentence": "Dem Antrag wurde nicht zugestimmt."
    },
    "explanationAfterAnswerDE": "zustimmen + Dativ; Passiv ohne Subjekt.",
-   "explanationAfterAnswerFA": "zustimmen با Dativ؛ مجهول بدون فاعل.",
-   "explanationAfterAnswerEN": "zustimmen + dative; passive without a subject."
+   "erklaerung": [
+    {
+     "fa": "zustimmen با Dativ؛ مجهول بدون فاعل.",
+     "en": "zustimmen + dative; passive without a subject."
+    }
+   ]
   },
   {
    "id": "ex-dapassiv-8",
@@ -11771,8 +13353,22 @@
     ]
    },
    "explanationAfterAnswerDE": "loben, suchen + Akkusativ · glauben, drohen + Dativ.",
-   "explanationAfterAnswerFA": "loben و suchen با Akkusativ · glauben و drohen با Dativ.",
-   "explanationAfterAnswerEN": "loben, suchen + accusative · glauben, drohen + dative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "loben, suchen",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "glauben, drohen",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-zweiakk-1",
@@ -11792,8 +13388,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "jemanden etwas nennen: zweimal Akkusativ.",
-   "explanationAfterAnswerFA": "jemanden etwas nennen: دو بار Akkusativ.",
-   "explanationAfterAnswerEN": "jemanden etwas nennen: accusative twice."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemanden etwas nennen",
+       "fa": "دو بار Akkusativ",
+       "en": "accusative twice"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-zweiakk-2",
@@ -11812,8 +13417,17 @@
     ]
    },
    "explanationAfterAnswerDE": "jemanden etwas kosten: zweimal Akkusativ.",
-   "explanationAfterAnswerFA": "jemanden etwas kosten: دو بار Akkusativ.",
-   "explanationAfterAnswerEN": "jemanden etwas kosten: accusative twice."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemanden etwas kosten",
+       "fa": "دو بار Akkusativ",
+       "en": "accusative twice"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-zweiakk-3",
@@ -11844,8 +13458,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Der Kasus zeigt, welche Bedeutung gemeint ist.",
-   "explanationAfterAnswerFA": "حالت نشان می‌دهد کدام معنی منظور است.",
-   "explanationAfterAnswerEN": "The case shows which meaning is intended."
+   "erklaerung": [
+    {
+     "fa": "حالت نشان می‌دهد کدام معنی منظور است.",
+     "en": "The case shows which meaning is intended."
+    }
+   ]
   },
   {
    "id": "ex-zweiakk-4",
@@ -11865,8 +13483,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "jemandem versichern, dass … = fest sagen: Dativ.",
-   "explanationAfterAnswerFA": "jemandem versichern, dass … = اطمینان دادن: Dativ.",
-   "explanationAfterAnswerEN": "jemandem versichern, dass … = to assure: dative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemandem versichern, dass …",
+       "fa": "اطمینان دادن: Dativ",
+       "en": "to assure: dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-zweiakk-5",
@@ -11886,8 +13513,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "etwas versichern = eine Versicherung haben: Akkusativ.",
-   "explanationAfterAnswerFA": "etwas versichern = بیمه کردن: Akkusativ.",
-   "explanationAfterAnswerEN": "etwas versichern = to insure: accusative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "etwas versichern",
+       "fa": "بیمه کردن: Akkusativ",
+       "en": "to insure: accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-zweiakk-6",
@@ -11905,8 +13541,22 @@
     "correctAnswer": "Er lehrt mich das Kochen."
    },
    "explanationAfterAnswerDE": "beibringen: Dativ (mir) – lehren: Akkusativ (mich).",
-   "explanationAfterAnswerFA": "beibringen با Dativ (mir) – lehren با Akkusativ (mich).",
-   "explanationAfterAnswerEN": "beibringen: dative (mir) – lehren: accusative (mich)."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "beibringen",
+       "fa": "با Dativ (mir)",
+       "en": "with the dative (mir)"
+      },
+      {
+       "de": "lehren",
+       "fa": "با Akkusativ (mich)",
+       "en": "with the accusative (mich)"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-zweiakk-7",
@@ -11924,8 +13574,12 @@
     "correctAnswer": "Er wird ein Held genannt."
    },
    "explanationAfterAnswerDE": "Beide Akkusative werden zum Nominativ.",
-   "explanationAfterAnswerFA": "هر دو Akkusativ به Nominativ تبدیل می‌شوند.",
-   "explanationAfterAnswerEN": "Both accusatives become nominative."
+   "erklaerung": [
+    {
+     "fa": "هر دو Akkusativ به Nominativ تبدیل می‌شوند.",
+     "en": "Both accusatives become nominative."
+    }
+   ]
   },
   {
    "id": "ex-zweiakk-8",
@@ -11944,8 +13598,17 @@
     ]
    },
    "explanationAfterAnswerDE": "jemandem kündigen = Dativ. (In Österreich hört man auch: jemanden kündigen.)",
-   "explanationAfterAnswerFA": "jemandem kündigen = Dativ. (در اتریش jemanden kündigen هم شنیده می‌شود.)",
-   "explanationAfterAnswerEN": "jemandem kündigen = dative. (In Austria you also hear: jemanden kündigen.)"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemandem kündigen",
+       "fa": "Dativ. (در اتریش jemanden kündigen هم شنیده می‌شود.)",
+       "en": "dative. (In Austria you also hear: jemanden kündigen.)"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-zweiakk-9",
@@ -11966,8 +13629,17 @@
     "correctSentence": "Das sollte dich nichts angehen."
    },
    "explanationAfterAnswerDE": "jemanden angehen = Akkusativ.",
-   "explanationAfterAnswerFA": "jemanden angehen = Akkusativ.",
-   "explanationAfterAnswerEN": "jemanden angehen = accusative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemanden angehen",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vperst-1",
@@ -11987,8 +13659,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "warten auf + Akkusativ",
-   "explanationAfterAnswerFA": "warten auf + Akkusativ",
-   "explanationAfterAnswerEN": "warten auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "warten auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vperst-2",
@@ -12008,8 +13689,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "danken für + Akkusativ",
-   "explanationAfterAnswerFA": "danken für + Akkusativ",
-   "explanationAfterAnswerEN": "danken für + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "danken für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vperst-3",
@@ -12029,8 +13719,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "fragen nach + Dativ",
-   "explanationAfterAnswerFA": "fragen nach + Dativ",
-   "explanationAfterAnswerEN": "fragen nach + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "fragen nach",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vperst-4",
@@ -12049,8 +13748,17 @@
     ]
    },
    "explanationAfterAnswerDE": "helfen bei + Dativ",
-   "explanationAfterAnswerFA": "helfen bei + Dativ",
-   "explanationAfterAnswerEN": "helfen bei + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "helfen bei",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vperst-5",
@@ -12069,8 +13777,22 @@
     ]
    },
    "explanationAfterAnswerDE": "warten auf + Akkusativ: der Zug ⇒ den Zug",
-   "explanationAfterAnswerFA": "warten auf + Akkusativ: der Zug ⇐ den Zug",
-   "explanationAfterAnswerEN": "warten auf + Akkusativ: der Zug ⇒ den Zug"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "warten auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "der Zug · den Zug",
+       "fa": "در Akkusativ",
+       "en": "in the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vperst-6",
@@ -12089,8 +13811,22 @@
     ]
    },
    "explanationAfterAnswerDE": "mit + Dativ: der Chef ⇒ dem Chef",
-   "explanationAfterAnswerFA": "mit + Dativ: der Chef ⇐ dem Chef",
-   "explanationAfterAnswerEN": "mit + Dativ: der Chef ⇒ dem Chef"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "der Chef · dem Chef",
+       "fa": "در Dativ",
+       "en": "in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vperst-7",
@@ -12121,8 +13857,32 @@
     ]
    },
    "explanationAfterAnswerDE": "warten auf · danken für · helfen bei · fragen nach",
-   "explanationAfterAnswerFA": "warten auf · danken für · helfen bei · fragen nach",
-   "explanationAfterAnswerEN": "warten auf · danken für · helfen bei · fragen nach"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "warten auf",
+       "fa": "Akkusativ می‌گیرد",
+       "en": "takes the accusative"
+      },
+      {
+       "de": "danken für",
+       "fa": "تشکر کردن بابت",
+       "en": "to thank for"
+      },
+      {
+       "de": "helfen bei",
+       "fa": "کمک کردن در",
+       "en": "to help with"
+      },
+      {
+       "de": "fragen nach",
+       "fa": "پرسیدن درباره‌ی",
+       "en": "to ask about"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vperst-8",
@@ -12144,8 +13904,17 @@
     "correctSentence": "Ich freue mich auf den Urlaub."
    },
    "explanationAfterAnswerDE": "sich freuen auf + Akkusativ",
-   "explanationAfterAnswerFA": "sich freuen auf + Akkusativ",
-   "explanationAfterAnswerEN": "sich freuen auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich freuen auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vperst-9",
@@ -12166,8 +13935,17 @@
     "correctSentence": "Hilfst du mir beim Kochen?"
    },
    "explanationAfterAnswerDE": "bei + dem = beim",
-   "explanationAfterAnswerFA": "bei + dem = beim",
-   "explanationAfterAnswerEN": "bei + dem = beim"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "beim",
+       "fa": "کوتاه‌شده‌ی bei + dem",
+       "en": "short for bei + dem"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vperst-10",
@@ -12185,8 +13963,22 @@
     "correctAnswer": "Ich warte auf die Lehrerin."
    },
    "explanationAfterAnswerDE": "warten auf + Akkusativ: die Lehrerin",
-   "explanationAfterAnswerFA": "warten auf + Akkusativ: die Lehrerin",
-   "explanationAfterAnswerEN": "warten auf + Akkusativ: die Lehrerin"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "warten auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "die Lehrerin",
+       "fa": "مؤنث: عوض نمی‌شود",
+       "en": "feminine: does not change"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpakk-1",
@@ -12206,8 +13998,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "denken an + Akkusativ",
-   "explanationAfterAnswerFA": "denken an + Akkusativ",
-   "explanationAfterAnswerEN": "denken an + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "denken an",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpakk-2",
@@ -12227,8 +14028,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "lachen über + Akkusativ",
-   "explanationAfterAnswerFA": "lachen über + Akkusativ",
-   "explanationAfterAnswerEN": "lachen über + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "lachen über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpakk-3",
@@ -12248,8 +14058,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "bitten um + Akkusativ",
-   "explanationAfterAnswerFA": "bitten um + Akkusativ",
-   "explanationAfterAnswerEN": "bitten um + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "bitten um",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpakk-4",
@@ -12268,8 +14087,17 @@
     ]
    },
    "explanationAfterAnswerDE": "aufpassen auf + Akkusativ",
-   "explanationAfterAnswerFA": "aufpassen auf + Akkusativ",
-   "explanationAfterAnswerEN": "aufpassen auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "aufpassen auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpakk-5",
@@ -12288,8 +14116,22 @@
     ]
    },
    "explanationAfterAnswerDE": "denken an + Akkusativ: der Bruder ⇒ seinen Bruder",
-   "explanationAfterAnswerFA": "denken an + Akkusativ: der Bruder ⇐ seinen Bruder",
-   "explanationAfterAnswerEN": "denken an + Akkusativ: der Bruder ⇒ seinen Bruder"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "denken an",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "der Bruder · seinen Bruder",
+       "fa": "در Akkusativ",
+       "en": "in the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpakk-6",
@@ -12308,8 +14150,17 @@
     ]
    },
    "explanationAfterAnswerDE": "antworten auf + Akkusativ",
-   "explanationAfterAnswerFA": "antworten auf + Akkusativ",
-   "explanationAfterAnswerEN": "antworten auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "antworten auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpakk-7",
@@ -12328,8 +14179,17 @@
     ]
    },
    "explanationAfterAnswerDE": "ausgeben für + Akkusativ",
-   "explanationAfterAnswerFA": "ausgeben für + Akkusativ",
-   "explanationAfterAnswerEN": "ausgeben für + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ausgeben für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpakk-8",
@@ -12364,8 +14224,37 @@
     ]
    },
    "explanationAfterAnswerDE": "glauben an · bitten um · aufpassen auf · sorgen für · sich ärgern über",
-   "explanationAfterAnswerFA": "glauben an · bitten um · aufpassen auf · sorgen für · sich ärgern über",
-   "explanationAfterAnswerEN": "glauben an · bitten um · aufpassen auf · sorgen für · sich ärgern über"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "glauben an",
+       "fa": "باور داشتن به",
+       "en": "to believe in"
+      },
+      {
+       "de": "bitten um",
+       "fa": "خواهش یا درخواست کردن",
+       "en": "to ask for"
+      },
+      {
+       "de": "aufpassen auf",
+       "fa": "مواظب بودن",
+       "en": "to look after"
+      },
+      {
+       "de": "sorgen für",
+       "fa": "نگهداری یا تأمین کردن",
+       "en": "to take care of"
+      },
+      {
+       "de": "sich ärgern über",
+       "fa": "عصبانی بودن از",
+       "en": "to be annoyed about"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpakk-9",
@@ -12387,8 +14276,17 @@
     "correctSentence": "Wir reden über den neuen Lehrer."
    },
    "explanationAfterAnswerDE": "reden über + Akkusativ",
-   "explanationAfterAnswerFA": "reden über + Akkusativ",
-   "explanationAfterAnswerEN": "reden über + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "reden über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpakk-10",
@@ -12410,8 +14308,17 @@
     "correctSentence": "Kannst du auf die Kinder aufpassen?"
    },
    "explanationAfterAnswerDE": "aufpassen auf + Akkusativ",
-   "explanationAfterAnswerFA": "aufpassen auf + Akkusativ",
-   "explanationAfterAnswerEN": "aufpassen auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "aufpassen auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpakk-11",
@@ -12429,8 +14336,22 @@
     "correctAnswer": "Ich denke an meinen Vater."
    },
    "explanationAfterAnswerDE": "an + Akkusativ: mein Vater ⇒ meinen Vater",
-   "explanationAfterAnswerFA": "an + Akkusativ: mein Vater ⇐ meinen Vater",
-   "explanationAfterAnswerEN": "an + Akkusativ: mein Vater ⇒ meinen Vater"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "an",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "mein Vater · meinen Vater",
+       "fa": "در Akkusativ",
+       "en": "in the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdat-1",
@@ -12450,8 +14371,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "träumen von + Dativ",
-   "explanationAfterAnswerFA": "träumen von + Dativ",
-   "explanationAfterAnswerEN": "träumen von + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "träumen von",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdat-2",
@@ -12471,8 +14401,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "passen zu + Dativ",
-   "explanationAfterAnswerFA": "passen zu + Dativ",
-   "explanationAfterAnswerEN": "passen zu + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "passen zu",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdat-3",
@@ -12492,8 +14431,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "anfangen mit + Dativ",
-   "explanationAfterAnswerFA": "anfangen mit + Dativ",
-   "explanationAfterAnswerEN": "anfangen mit + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "anfangen mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdat-4",
@@ -12512,8 +14460,22 @@
     ]
    },
    "explanationAfterAnswerDE": "von + Dativ Plural ⇒ seinen Kindern",
-   "explanationAfterAnswerFA": "von + Dativ Plural ⇐ seinen Kindern",
-   "explanationAfterAnswerEN": "von + Dativ Plural ⇒ seinen Kindern"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "von",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "seinen Kindern",
+       "fa": "Dativ جمع",
+       "en": "dative plural"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdat-5",
@@ -12532,8 +14494,17 @@
     ]
    },
    "explanationAfterAnswerDE": "zu + der Prüfung = zur Prüfung",
-   "explanationAfterAnswerFA": "zu + der Prüfung = zur Prüfung",
-   "explanationAfterAnswerEN": "zu + der Prüfung = zur Prüfung"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zur Prüfung",
+       "fa": "کوتاه‌شده‌ی zu + der",
+       "en": "short for zu + der"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdat-6",
@@ -12552,8 +14523,17 @@
     ]
    },
    "explanationAfterAnswerDE": "sich bedanken bei + Person im Dativ",
-   "explanationAfterAnswerFA": "sich bedanken bei + Person im Dativ",
-   "explanationAfterAnswerEN": "sich bedanken bei + Person im Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich bedanken bei",
+       "fa": "با شخص در Dativ",
+       "en": "with a person in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdat-7",
@@ -12572,8 +14552,22 @@
     ]
    },
    "explanationAfterAnswerDE": "mit + Dativ: der Lärm ⇒ dem Lärm",
-   "explanationAfterAnswerFA": "mit + Dativ: der Lärm ⇐ dem Lärm",
-   "explanationAfterAnswerEN": "mit + Dativ: der Lärm ⇒ dem Lärm"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "der Lärm · dem Lärm",
+       "fa": "در Dativ",
+       "en": "in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdat-8",
@@ -12604,8 +14598,32 @@
     ]
    },
    "explanationAfterAnswerDE": "träumen von · passen zu · aufhören mit · sich bedanken bei",
-   "explanationAfterAnswerFA": "träumen von · passen zu · aufhören mit · sich bedanken bei",
-   "explanationAfterAnswerEN": "träumen von · passen zu · aufhören mit · sich bedanken bei"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "träumen von",
+       "fa": "رؤیای چیزی را داشتن",
+       "en": "to dream of"
+      },
+      {
+       "de": "passen zu",
+       "fa": "به هم آمدن",
+       "en": "that two things go together"
+      },
+      {
+       "de": "aufhören mit",
+       "fa": "دست کشیدن از",
+       "en": "to stop doing"
+      },
+      {
+       "de": "sich bedanken bei",
+       "fa": "تشکر کردن از کسی",
+       "en": "to thank a person"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdat-9",
@@ -12627,8 +14645,17 @@
     "correctSentence": "Ich fange mit der Arbeit an."
    },
    "explanationAfterAnswerDE": "anfangen ist trennbar ⇒ an steht am Ende",
-   "explanationAfterAnswerFA": "anfangen جداشدنی است ⇐ an آخر جمله می‌آید",
-   "explanationAfterAnswerEN": "anfangen is separable ⇒ an goes to the end"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "anfangen",
+       "fa": "جداشدنی: an آخر جمله می‌آید",
+       "en": "separable: an goes to the end"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdat-10",
@@ -12646,8 +14673,17 @@
     "correctAnswer": "Sie gehört zum Team."
    },
    "explanationAfterAnswerDE": "zu + dem = zum",
-   "explanationAfterAnswerFA": "zu + dem = zum",
-   "explanationAfterAnswerEN": "zu + dem = zum"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zum",
+       "fa": "کوتاه‌شده‌ی zu + dem",
+       "en": "short for zu + dem"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdat-11",
@@ -12665,8 +14701,22 @@
     "correctAnswer": "Ich träume von einer Wohnung."
    },
    "explanationAfterAnswerDE": "von + Dativ: eine Wohnung ⇒ einer Wohnung",
-   "explanationAfterAnswerFA": "von + Dativ: eine Wohnung ⇐ einer Wohnung",
-   "explanationAfterAnswerEN": "von + Dativ: eine Wohnung ⇒ einer Wohnung"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "von",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "eine Wohnung · einer Wohnung",
+       "fa": "در Dativ",
+       "en": "in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfrag-1",
@@ -12686,8 +14736,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Sache ⇒ worauf",
-   "explanationAfterAnswerFA": "چیز ⇐ worauf",
-   "explanationAfterAnswerEN": "Thing ⇒ worauf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "worauf",
+       "fa": "چیز",
+       "en": "Thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfrag-2",
@@ -12707,8 +14766,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "Person, warten auf + Akkusativ ⇒ auf wen",
-   "explanationAfterAnswerFA": "آدم، warten auf + Akkusativ ⇐ auf wen",
-   "explanationAfterAnswerEN": "Person, warten auf + accusative ⇒ auf wen"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "auf wen",
+       "fa": "آدم، warten auf + Akkusativ",
+       "en": "Person, warten auf + accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfrag-3",
@@ -12728,8 +14796,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "Person, mit + Dativ ⇒ mit wem",
-   "explanationAfterAnswerFA": "آدم، mit + Dativ ⇐ mit wem",
-   "explanationAfterAnswerEN": "Person, mit + dative ⇒ mit wem"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "mit wem",
+       "fa": "آدم، mit + Dativ",
+       "en": "Person, mit + dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfrag-4",
@@ -12748,8 +14825,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Sache, denken an ⇒ woran",
-   "explanationAfterAnswerFA": "چیز، denken an ⇐ woran",
-   "explanationAfterAnswerEN": "Thing, denken an ⇒ woran"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "woran",
+       "fa": "چیز، denken an",
+       "en": "Thing, denken an"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfrag-5",
@@ -12768,8 +14854,22 @@
     ]
    },
    "explanationAfterAnswerDE": "von + Dativ ⇒ von wem",
-   "explanationAfterAnswerFA": "von + Dativ ⇒ von wem",
-   "explanationAfterAnswerEN": "von + Dativ ⇒ von wem"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "von",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "von wem",
+       "fa": "Dativ",
+       "en": "dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfrag-6",
@@ -12788,8 +14888,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Sache, sich interessieren für ⇒ wofür",
-   "explanationAfterAnswerFA": "چیز، sich interessieren für ⇐ wofür",
-   "explanationAfterAnswerEN": "Thing, sich interessieren für ⇒ wofür"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wofür",
+       "fa": "چیز، sich interessieren für",
+       "en": "Thing, sich interessieren für"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfrag-7",
@@ -12820,8 +14929,22 @@
     ]
    },
    "explanationAfterAnswerDE": "wo(r)- ⇒ Sache; Präposition + wen/wem ⇒ Person",
-   "explanationAfterAnswerFA": "wo(r)- ⇐ چیز؛ حرف اضافه + wen/wem ⇐ آدم",
-   "explanationAfterAnswerEN": "wo(r)- ⇒ thing; preposition + wen/wem ⇒ person"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "worauf, womit",
+       "fa": "برای چیز",
+       "en": "for things"
+      },
+      {
+       "de": "auf wen, mit wem",
+       "fa": "برای آدم",
+       "en": "for people"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfrag-8",
@@ -12839,8 +14962,17 @@
     "correctAnswer": "Wovon träumt er?"
    },
    "explanationAfterAnswerDE": "Sache ⇒ wo + von",
-   "explanationAfterAnswerFA": "چیز ⇐ wo + von",
-   "explanationAfterAnswerEN": "Thing ⇒ wo + von"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wo + von",
+       "fa": "چیز",
+       "en": "Thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfrag-9",
@@ -12858,8 +14990,17 @@
     "correctAnswer": "An wen denkt sie?"
    },
    "explanationAfterAnswerDE": "Person + Akkusativ ⇒ an wen",
-   "explanationAfterAnswerFA": "آدم + Akkusativ ⇐ an wen",
-   "explanationAfterAnswerEN": "Person + accusative ⇒ an wen"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "an wen",
+       "fa": "آدم + Akkusativ",
+       "en": "Person + accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfrag-10",
@@ -12881,8 +15022,17 @@
     "correctSentence": "Worüber habt ihr so lange gesprochen?"
    },
    "explanationAfterAnswerDE": "wor + über = worüber",
-   "explanationAfterAnswerFA": "wor + über = worüber",
-   "explanationAfterAnswerEN": "wor + über = worüber"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "worüber",
+       "fa": "کوتاه‌شده‌ی wor + über",
+       "en": "short for wor + über"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpda-1",
@@ -12902,8 +15052,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Sache, denken an ⇒ daran",
-   "explanationAfterAnswerFA": "چیز، denken an ⇐ daran",
-   "explanationAfterAnswerEN": "Thing, denken an ⇒ daran"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "daran",
+       "fa": "چیز، denken an",
+       "en": "Thing, denken an"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpda-2",
@@ -12923,8 +15082,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Person ⇒ über + Akkusativ-Pronomen",
-   "explanationAfterAnswerFA": "آدم ⇐ über + ضمیر Akkusativ",
-   "explanationAfterAnswerEN": "Person ⇒ über + accusative pronoun"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "über sie",
+       "fa": "آدم: حرف اضافه + ضمیر",
+       "en": "person: preposition + pronoun"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpda-3",
@@ -12944,8 +15112,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "sich ärgern über ⇒ darüber",
-   "explanationAfterAnswerFA": "sich ärgern über ⇐ darüber",
-   "explanationAfterAnswerEN": "sich ärgern über ⇒ darüber"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich ärgern über · darüber",
+       "fa": "به‌جای حرف اضافه + چیز",
+       "en": "instead of preposition + thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpda-4",
@@ -12964,8 +15141,17 @@
     ]
    },
    "explanationAfterAnswerDE": "sich freuen auf ⇒ darauf",
-   "explanationAfterAnswerFA": "sich freuen auf ⇐ darauf",
-   "explanationAfterAnswerEN": "sich freuen auf ⇒ darauf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich freuen auf · darauf",
+       "fa": "به‌جای حرف اضافه + چیز",
+       "en": "instead of preposition + thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpda-5",
@@ -12984,8 +15170,17 @@
     ]
    },
    "explanationAfterAnswerDE": "sich kümmern um ⇒ darum",
-   "explanationAfterAnswerFA": "sich kümmern um ⇐ darum",
-   "explanationAfterAnswerEN": "sich kümmern um ⇒ darum"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich kümmern um · darum",
+       "fa": "به‌جای حرف اضافه + چیز",
+       "en": "instead of preposition + thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpda-6",
@@ -13004,8 +15199,17 @@
     ]
    },
    "explanationAfterAnswerDE": "aufhören mit ⇒ damit",
-   "explanationAfterAnswerFA": "aufhören mit ⇐ damit",
-   "explanationAfterAnswerEN": "aufhören mit ⇒ damit"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "aufhören mit · damit",
+       "fa": "به‌جای حرف اضافه + چیز",
+       "en": "instead of preposition + thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpda-7",
@@ -13040,8 +15244,22 @@
     ]
    },
    "explanationAfterAnswerDE": "Sache ⇒ da(r)-, Person ⇒ Pronomen",
-   "explanationAfterAnswerFA": "چیز ⇐ da(r)-، آدم ⇐ ضمیر",
-   "explanationAfterAnswerEN": "Thing ⇒ da(r)-, person ⇒ pronoun"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "darauf, damit",
+       "fa": "برای چیز",
+       "en": "for things"
+      },
+      {
+       "de": "auf ihn, mit ihm",
+       "fa": "برای آدم",
+       "en": "for people"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpda-8",
@@ -13059,8 +15277,17 @@
     "correctAnswer": "Ich interessiere mich dafür."
    },
    "explanationAfterAnswerDE": "für ⇒ dafür",
-   "explanationAfterAnswerFA": "für ⇐ dafür",
-   "explanationAfterAnswerEN": "für ⇒ dafür"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "für · dafür",
+       "fa": "به‌جای حرف اضافه + چیز",
+       "en": "instead of preposition + thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpda-9",
@@ -13078,8 +15305,17 @@
     "correctAnswer": "Sie wartet auf ihn."
    },
    "explanationAfterAnswerDE": "Person ⇒ auf ihn, nicht darauf",
-   "explanationAfterAnswerFA": "آدم ⇐ auf ihn، نه darauf",
-   "explanationAfterAnswerEN": "Person ⇒ auf ihn, not darauf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "auf ihn",
+       "fa": "آدم، پس نه darauf",
+       "en": "a person, so not darauf"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpda-10",
@@ -13100,8 +15336,17 @@
     "correctSentence": "Kannst du mir dabei helfen?"
    },
    "explanationAfterAnswerDE": "helfen bei ⇒ dabei",
-   "explanationAfterAnswerFA": "helfen bei ⇐ dabei",
-   "explanationAfterAnswerEN": "helfen bei ⇒ dabei"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "helfen bei · dabei",
+       "fa": "به‌جای حرف اضافه + چیز",
+       "en": "instead of preposition + thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpga-1",
@@ -13121,8 +15366,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "verzichten auf + Akkusativ",
-   "explanationAfterAnswerFA": "verzichten auf + Akkusativ",
-   "explanationAfterAnswerEN": "verzichten auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "verzichten auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpga-2",
@@ -13142,8 +15396,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "sich beschweren über + Akkusativ",
-   "explanationAfterAnswerFA": "sich beschweren über + Akkusativ",
-   "explanationAfterAnswerEN": "sich beschweren über + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich beschweren über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpga-3",
@@ -13163,8 +15426,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "sich entscheiden für + Akkusativ",
-   "explanationAfterAnswerFA": "sich entscheiden für + Akkusativ",
-   "explanationAfterAnswerEN": "sich entscheiden für + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich entscheiden für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpga-4",
@@ -13183,8 +15455,22 @@
     ]
    },
    "explanationAfterAnswerDE": "sich gewöhnen an ⇒ Partizip gewöhnt; gewohnt kommt von wohnen oder ist ein Adjektiv.",
-   "explanationAfterAnswerFA": "sich gewöhnen an ⇐ Partizip آن gewöhnt است؛ gewohnt از wohnen می‌آید یا صفت است.",
-   "explanationAfterAnswerEN": "sich gewöhnen an ⇒ participle gewöhnt; gewohnt comes from wohnen or is an adjective."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "gewöhnt",
+       "fa": "از sich gewöhnen an",
+       "en": "from sich gewöhnen an"
+      },
+      {
+       "de": "gewohnt",
+       "fa": "از wohnen، یا صفت",
+       "en": "from wohnen, or an adjective"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpga-5",
@@ -13203,8 +15489,17 @@
     ]
    },
    "explanationAfterAnswerDE": "achten auf + Akkusativ",
-   "explanationAfterAnswerFA": "achten auf + Akkusativ",
-   "explanationAfterAnswerEN": "achten auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "achten auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpga-6",
@@ -13223,8 +15518,17 @@
     ]
    },
    "explanationAfterAnswerDE": "sich handeln um + Akkusativ",
-   "explanationAfterAnswerFA": "sich handeln um + Akkusativ",
-   "explanationAfterAnswerEN": "sich handeln um + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich handeln um",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpga-7",
@@ -13243,8 +15547,17 @@
     ]
    },
    "explanationAfterAnswerDE": "nachdenken über + Akkusativ",
-   "explanationAfterAnswerFA": "nachdenken über + Akkusativ",
-   "explanationAfterAnswerEN": "nachdenken über + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "nachdenken über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpga-8",
@@ -13283,8 +15596,42 @@
     ]
    },
    "explanationAfterAnswerDE": "sich bewerben um · sich verlassen auf · sich erinnern an · berichten über · impfen gegen · sich einsetzen für",
-   "explanationAfterAnswerFA": "sich bewerben um · sich verlassen auf · sich erinnern an · berichten über · impfen gegen · sich einsetzen für",
-   "explanationAfterAnswerEN": "sich bewerben um · sich verlassen auf · sich erinnern an · berichten über · impfen gegen · sich einsetzen für"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich bewerben um",
+       "fa": "درخواست کار دادن برای",
+       "en": "to apply for"
+      },
+      {
+       "de": "sich verlassen auf",
+       "fa": "حساب کردن روی",
+       "en": "to rely on"
+      },
+      {
+       "de": "sich erinnern an",
+       "fa": "به یاد آوردن",
+       "en": "to remember"
+      },
+      {
+       "de": "berichten über",
+       "fa": "گزارش دادن درباره‌ی",
+       "en": "to report on"
+      },
+      {
+       "de": "impfen gegen",
+       "fa": "واکسن زدن علیه",
+       "en": "to vaccinate against"
+      },
+      {
+       "de": "sich einsetzen für",
+       "fa": "تلاش کردن در راه",
+       "en": "to stand up for"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpga-9",
@@ -13307,8 +15654,17 @@
     "correctSentence": "Die Kinder streiten sich um das Spielzeug."
    },
    "explanationAfterAnswerDE": "sich streiten um + Akkusativ",
-   "explanationAfterAnswerFA": "sich streiten um + Akkusativ",
-   "explanationAfterAnswerEN": "sich streiten um + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich streiten um",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpga-10",
@@ -13326,8 +15682,22 @@
     "correctAnswer": "Ich verlasse mich auf meinen Kollegen."
    },
    "explanationAfterAnswerDE": "sich verlassen auf + Akkusativ: der Kollege ⇒ den Kollegen",
-   "explanationAfterAnswerFA": "sich verlassen auf + Akkusativ: der Kollege ⇐ den Kollegen",
-   "explanationAfterAnswerEN": "sich verlassen auf + Akkusativ: der Kollege ⇒ den Kollegen"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich verlassen auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "der Kollege · den Kollegen",
+       "fa": "در Akkusativ",
+       "en": "in the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgd-1",
@@ -13347,8 +15717,22 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "abhängen von + Dativ: von + dem = vom",
-   "explanationAfterAnswerFA": "abhängen von + Dativ: von + dem = vom",
-   "explanationAfterAnswerEN": "abhängen von + Dativ: von + dem = vom"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "abhängen von",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "vom",
+       "fa": "von + dem",
+       "en": "von + dem"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgd-2",
@@ -13368,8 +15752,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "rechnen mit + Dativ",
-   "explanationAfterAnswerFA": "rechnen mit + Dativ",
-   "explanationAfterAnswerEN": "rechnen mit + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "rechnen mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgd-3",
@@ -13389,8 +15782,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "bestehen aus + Dativ",
-   "explanationAfterAnswerFA": "bestehen aus + Dativ",
-   "explanationAfterAnswerEN": "bestehen aus + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "bestehen aus",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgd-4",
@@ -13409,8 +15811,22 @@
     ]
    },
    "explanationAfterAnswerDE": "teilnehmen an + Dativ: die Besprechung ⇒ der Besprechung",
-   "explanationAfterAnswerFA": "teilnehmen an + Dativ: die Besprechung ⇐ der Besprechung",
-   "explanationAfterAnswerEN": "teilnehmen an + Dativ: die Besprechung ⇒ der Besprechung"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "teilnehmen an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "die Besprechung · der Besprechung",
+       "fa": "در Dativ",
+       "en": "in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgd-5",
@@ -13429,8 +15845,17 @@
     ]
    },
    "explanationAfterAnswerDE": "warnen vor + Dativ",
-   "explanationAfterAnswerFA": "warnen vor + Dativ",
-   "explanationAfterAnswerEN": "warnen vor + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "warnen vor",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgd-6",
@@ -13449,8 +15874,17 @@
     ]
    },
    "explanationAfterAnswerDE": "sich erkundigen nach + Dativ",
-   "explanationAfterAnswerFA": "sich erkundigen nach + Dativ",
-   "explanationAfterAnswerEN": "sich erkundigen nach + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich erkundigen nach",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgd-7",
@@ -13469,8 +15903,22 @@
     ]
    },
    "explanationAfterAnswerDE": "vergleichen mit + Dativ: die Lösung ⇒ der Lösung",
-   "explanationAfterAnswerFA": "vergleichen mit + Dativ: die Lösung ⇐ der Lösung",
-   "explanationAfterAnswerEN": "vergleichen mit + Dativ: die Lösung ⇒ der Lösung"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "vergleichen mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "die Lösung · der Lösung",
+       "fa": "در Dativ",
+       "en": "in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgd-8",
@@ -13509,8 +15957,42 @@
     ]
    },
    "explanationAfterAnswerDE": "profitieren von · sich beschäftigen mit · suchen nach · beitragen zu · zweifeln an · sich fürchten vor",
-   "explanationAfterAnswerFA": "profitieren von · sich beschäftigen mit · suchen nach · beitragen zu · zweifeln an · sich fürchten vor",
-   "explanationAfterAnswerEN": "profitieren von · sich beschäftigen mit · suchen nach · beitragen zu · zweifeln an · sich fürchten vor"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "profitieren von",
+       "fa": "سود بردن از",
+       "en": "to benefit from"
+      },
+      {
+       "de": "sich beschäftigen mit",
+       "fa": "مشغول بودن به",
+       "en": "to occupy oneself with"
+      },
+      {
+       "de": "suchen nach",
+       "fa": "دنبال چیزی یا کسی گشتن",
+       "en": "to look for"
+      },
+      {
+       "de": "beitragen zu",
+       "fa": "کمک کردن به، سهم داشتن در",
+       "en": "to contribute to"
+      },
+      {
+       "de": "zweifeln an",
+       "fa": "شک داشتن به",
+       "en": "to doubt"
+      },
+      {
+       "de": "sich fürchten vor",
+       "fa": "ترسیدن از",
+       "en": "to be afraid of"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgd-9",
@@ -13531,8 +16013,17 @@
     "correctSentence": "Jeder kann zum Klimaschutz beitragen."
    },
    "explanationAfterAnswerDE": "beitragen zu + Dativ",
-   "explanationAfterAnswerFA": "beitragen zu + Dativ",
-   "explanationAfterAnswerEN": "beitragen zu + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "beitragen zu",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgd-10",
@@ -13550,8 +16041,17 @@
     "correctAnswer": "Ich arbeite an einer Präsentation."
    },
    "explanationAfterAnswerDE": "arbeiten an + Dativ",
-   "explanationAfterAnswerFA": "arbeiten an + Dativ",
-   "explanationAfterAnswerEN": "arbeiten an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "arbeiten an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpps-1",
@@ -13571,8 +16071,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "sich bedanken bei + Person",
-   "explanationAfterAnswerFA": "sich bedanken bei + Person",
-   "explanationAfterAnswerEN": "sich bedanken bei + Person"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich bedanken bei",
+       "fa": "با شخص",
+       "en": "with a person"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpps-2",
@@ -13592,8 +16101,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "jemanden erinnern an ⇒ mich",
-   "explanationAfterAnswerFA": "jemanden erinnern an ⇐ mich",
-   "explanationAfterAnswerEN": "jemanden erinnern an ⇒ mich"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemanden erinnern an · mich",
+       "fa": "آدم در Dativ یا با حرف اضافه",
+       "en": "person in the dative or with a preposition"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpps-3",
@@ -13613,8 +16131,22 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "diskutieren mit + Person, über + Akkusativ",
-   "explanationAfterAnswerFA": "diskutieren mit + Person, über + Akkusativ",
-   "explanationAfterAnswerEN": "diskutieren mit + Person, über + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "diskutieren mit",
+       "fa": "با شخص",
+       "en": "with a person"
+      },
+      {
+       "de": "über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpps-4",
@@ -13633,8 +16165,17 @@
     ]
    },
    "explanationAfterAnswerDE": "jemandem gratulieren zu ⇒ ihr",
-   "explanationAfterAnswerFA": "jemandem gratulieren zu ⇐ ihr",
-   "explanationAfterAnswerEN": "jemandem gratulieren zu ⇒ ihr"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemandem gratulieren zu · ihr",
+       "fa": "آدم در Dativ یا با حرف اضافه",
+       "en": "person in the dative or with a preposition"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpps-5",
@@ -13653,8 +16194,17 @@
     ]
    },
    "explanationAfterAnswerDE": "jemanden bitten um",
-   "explanationAfterAnswerFA": "jemanden bitten um",
-   "explanationAfterAnswerEN": "jemanden bitten um"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemanden bitten um",
+       "fa": "شخص در Akkusativ",
+       "en": "the person is in the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpps-6",
@@ -13673,8 +16223,22 @@
     ]
    },
    "explanationAfterAnswerDE": "sich beschweren bei + Person, über + Sache",
-   "explanationAfterAnswerFA": "sich beschweren bei + Person, über + Sache",
-   "explanationAfterAnswerEN": "sich beschweren bei + Person, über + Sache"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich beschweren bei",
+       "fa": "با شخص",
+       "en": "with a person"
+      },
+      {
+       "de": "sich beschweren über",
+       "fa": "با موضوع",
+       "en": "with the topic"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpps-7",
@@ -13705,8 +16269,32 @@
     ]
    },
    "explanationAfterAnswerDE": "dir danken · dich bitten · sich bei dir bedanken · sich mit dir unterhalten",
-   "explanationAfterAnswerFA": "dir danken · dich bitten · sich bei dir bedanken · sich mit dir unterhalten",
-   "explanationAfterAnswerEN": "dir danken · dich bitten · sich bei dir bedanken · sich mit dir unterhalten"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "dir danken",
+       "fa": "از تو تشکر کردن (Dativ)",
+       "en": "to thank you (dative)"
+      },
+      {
+       "de": "dich bitten",
+       "fa": "از تو خواهش کردن (Akkusativ)",
+       "en": "to ask you (accusative)"
+      },
+      {
+       "de": "sich bei dir bedanken",
+       "fa": "از تو تشکر کردن (با bei)",
+       "en": "to thank you (with bei)"
+      },
+      {
+       "de": "sich mit dir unterhalten",
+       "fa": "با تو گپ زدن (با mit)",
+       "en": "to chat with you (with mit)"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpps-8",
@@ -13724,8 +16312,22 @@
     "correctAnswer": "Ich bedanke mich bei Ihnen für das Geschenk."
    },
    "explanationAfterAnswerDE": "danken + Dativ ⇒ sich bedanken bei",
-   "explanationAfterAnswerFA": "danken + Dativ ⇐ sich bedanken bei",
-   "explanationAfterAnswerEN": "danken + Dativ ⇒ sich bedanken bei"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "danken",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "sich bedanken bei",
+       "fa": "با شخص در Dativ",
+       "en": "with a person in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpps-9",
@@ -13748,8 +16350,17 @@
     "correctSentence": "Darf ich Sie nach Ihrem Alter fragen?"
    },
    "explanationAfterAnswerDE": "jemanden fragen nach + Dativ",
-   "explanationAfterAnswerFA": "jemanden fragen nach + Dativ",
-   "explanationAfterAnswerEN": "jemanden fragen nach + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "jemanden fragen nach",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpps-10",
@@ -13771,8 +16382,17 @@
     "correctSentence": "Hast du dich bei ihr entschuldigt?"
    },
    "explanationAfterAnswerDE": "sich entschuldigen bei + Dativ",
-   "explanationAfterAnswerFA": "sich entschuldigen bei + Dativ",
-   "explanationAfterAnswerEN": "sich entschuldigen bei + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich entschuldigen bei",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpstell-1",
@@ -13792,8 +16412,12 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "aufpassen ist trennbar: Präposition auf + Vorsilbe auf",
-   "explanationAfterAnswerFA": "aufpassen جداشدنی است: حرف اضافه‌ی auf + پیشوند auf",
-   "explanationAfterAnswerEN": "aufpassen is separable: preposition auf + prefix auf"
+   "erklaerung": [
+    {
+     "fa": "aufpassen جداشدنی است: حرف اضافه‌ی auf + پیشوند auf",
+     "en": "aufpassen is separable: preposition auf + prefix auf"
+    }
+   ]
   },
   {
    "id": "ex-vpstell-2",
@@ -13813,8 +16437,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "nicht steht vor der Präposition.",
-   "explanationAfterAnswerFA": "nicht قبل از حرف اضافه می‌آید.",
-   "explanationAfterAnswerEN": "nicht comes before the preposition."
+   "erklaerung": [
+    {
+     "fa": "nicht قبل از حرف اضافه می‌آید.",
+     "en": "nicht comes before the preposition."
+    }
+   ]
   },
   {
    "id": "ex-vpstell-3",
@@ -13833,8 +16461,17 @@
     ]
    },
    "explanationAfterAnswerDE": "nachdenken ⇒ nachgedacht",
-   "explanationAfterAnswerFA": "nachdenken ⇐ nachgedacht",
-   "explanationAfterAnswerEN": "nachdenken ⇒ nachgedacht"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "nachdenken · nachgedacht",
+       "fa": "در Perfekt",
+       "en": "in the perfect"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpstell-4",
@@ -13853,8 +16490,17 @@
     ]
    },
    "explanationAfterAnswerDE": "teilnehmen ⇒ teil am Ende",
-   "explanationAfterAnswerFA": "teilnehmen ⇐ teil در آخر",
-   "explanationAfterAnswerEN": "teilnehmen ⇒ teil at the end"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "teilnehmen",
+       "fa": "پیشوند teil آخر جمله می‌آید",
+       "en": "the prefix teil goes to the end"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpstell-5",
@@ -13876,8 +16522,12 @@
     "correctSentence": "Wir müssen über das Problem reden."
    },
    "explanationAfterAnswerDE": "Ergänzung kurz vor dem Infinitiv",
-   "explanationAfterAnswerFA": "متمم درست قبل از مصدر",
-   "explanationAfterAnswerEN": "complement just before the infinitive"
+   "erklaerung": [
+    {
+     "fa": "متمم درست قبل از مصدر",
+     "en": "complement just before the infinitive"
+    }
+   ]
   },
   {
    "id": "ex-vpstell-6",
@@ -13900,8 +16550,12 @@
     "correctSentence": "Sie hat sich auf das Gespräch vorbereitet."
    },
    "explanationAfterAnswerDE": "Ergänzung vor dem Partizip",
-   "explanationAfterAnswerFA": "متمم قبل از Partizip",
-   "explanationAfterAnswerEN": "complement before the participle"
+   "erklaerung": [
+    {
+     "fa": "متمم قبل از Partizip",
+     "en": "complement before the participle"
+    }
+   ]
   },
   {
    "id": "ex-vpstell-7",
@@ -13919,8 +16573,12 @@
     "correctAnswer": "Ich habe auf ihn gewartet."
    },
    "explanationAfterAnswerDE": "Das Partizip steht am Ende.",
-   "explanationAfterAnswerFA": "Partizip آخر جمله می‌آید.",
-   "explanationAfterAnswerEN": "The participle goes to the end."
+   "erklaerung": [
+    {
+     "fa": "Partizip آخر جمله می‌آید.",
+     "en": "The participle goes to the end."
+    }
+   ]
   },
   {
    "id": "ex-vpstell-8",
@@ -13938,8 +16596,12 @@
     "correctAnswer": "Auf dich kann ich mich verlassen."
    },
    "explanationAfterAnswerDE": "Platz 1: Ergänzung, Platz 2: Verb",
-   "explanationAfterAnswerFA": "جای ۱: متمم، جای ۲: فعل",
-   "explanationAfterAnswerEN": "position 1: complement, position 2: verb"
+   "erklaerung": [
+    {
+     "fa": "جای ۱: متمم، جای ۲: فعل",
+     "en": "position 1: complement, position 2: verb"
+    }
+   ]
   },
   {
    "id": "ex-vpstell-9",
@@ -13957,8 +16619,12 @@
     "correctAnswer": "Er denkt nicht über den Umzug nach."
    },
    "explanationAfterAnswerDE": "nicht steht vor der Präposition.",
-   "explanationAfterAnswerFA": "nicht قبل از حرف اضافه می‌آید.",
-   "explanationAfterAnswerEN": "nicht comes before the preposition."
+   "erklaerung": [
+    {
+     "fa": "nicht قبل از حرف اضافه می‌آید.",
+     "en": "nicht comes before the preposition."
+    }
+   ]
   },
   {
    "id": "ex-vpstell-10",
@@ -13976,8 +16642,12 @@
     "correctAnswer": "Ich bleibe zu Hause, weil ich mich um meinen Sohn kümmere."
    },
    "explanationAfterAnswerDE": "Nebensatz: Verb am Ende",
-   "explanationAfterAnswerFA": "جمله‌ی وابسته: فعل در آخر",
-   "explanationAfterAnswerEN": "subordinate clause: verb at the end"
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی وابسته: فعل در آخر",
+     "en": "subordinate clause: verb at the end"
+    }
+   ]
   },
   {
    "id": "ex-vpdass-1",
@@ -13997,8 +16667,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "sich verlassen auf ⇒ darauf",
-   "explanationAfterAnswerFA": "sich verlassen auf ⇐ darauf",
-   "explanationAfterAnswerEN": "sich verlassen auf ⇒ darauf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich verlassen auf · darauf",
+       "fa": "به‌جای حرف اضافه + چیز",
+       "en": "instead of preposition + thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdass-2",
@@ -14018,8 +16697,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "abhängen von ⇒ davon",
-   "explanationAfterAnswerFA": "abhängen von ⇐ davon",
-   "explanationAfterAnswerEN": "abhängen von ⇒ davon"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "abhängen von · davon",
+       "fa": "به‌جای حرف اضافه + چیز",
+       "en": "instead of preposition + thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdass-3",
@@ -14039,8 +16727,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "zu + Infinitiv",
-   "explanationAfterAnswerFA": "zu + Infinitiv",
-   "explanationAfterAnswerEN": "zu + Infinitiv"
+   "erklaerung": [
+    {
+     "fa": "بعد از این شکل zu با مصدر می‌آید.",
+     "en": "This form is followed by zu + infinitive."
+    }
+   ]
   },
   {
    "id": "ex-vpdass-4",
@@ -14059,8 +16751,17 @@
     ]
    },
    "explanationAfterAnswerDE": "denken an ⇒ daran",
-   "explanationAfterAnswerFA": "denken an ⇐ daran",
-   "explanationAfterAnswerEN": "denken an ⇒ daran"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "denken an · daran",
+       "fa": "به‌جای حرف اضافه + چیز",
+       "en": "instead of preposition + thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdass-5",
@@ -14079,8 +16780,17 @@
     ]
    },
    "explanationAfterAnswerDE": "sich kümmern um ⇒ darum",
-   "explanationAfterAnswerFA": "sich kümmern um ⇐ darum",
-   "explanationAfterAnswerEN": "sich kümmern um ⇒ darum"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich kümmern um · darum",
+       "fa": "به‌جای حرف اضافه + چیز",
+       "en": "instead of preposition + thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdass-6",
@@ -14099,8 +16809,17 @@
     ]
    },
    "explanationAfterAnswerDE": "indirekte Frage ⇒ wie",
-   "explanationAfterAnswerFA": "سؤال غیرمستقیم ⇐ wie",
-   "explanationAfterAnswerEN": "indirect question ⇒ wie"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wie",
+       "fa": "سؤال غیرمستقیم",
+       "en": "indirect question"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdass-7",
@@ -14131,8 +16850,32 @@
     ]
    },
    "explanationAfterAnswerDE": "träumen von · sich interessieren für · sich beschweren über · anfangen mit",
-   "explanationAfterAnswerFA": "träumen von · sich interessieren für · sich beschweren über · anfangen mit",
-   "explanationAfterAnswerEN": "träumen von · sich interessieren für · sich beschweren über · anfangen mit"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "träumen von",
+       "fa": "رؤیای چیزی را داشتن",
+       "en": "to dream of"
+      },
+      {
+       "de": "sich interessieren für",
+       "fa": "علاقه داشتن به",
+       "en": "to be interested in"
+      },
+      {
+       "de": "sich beschweren über",
+       "fa": "شکایت کردن از",
+       "en": "to complain about"
+      },
+      {
+       "de": "anfangen mit",
+       "fa": "شروع کردن",
+       "en": "to start with"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdass-8",
@@ -14150,8 +16893,17 @@
     "correctAnswer": "Ich warte darauf, dass du anrufst."
    },
    "explanationAfterAnswerDE": "warten auf ⇒ darauf, dass …",
-   "explanationAfterAnswerFA": "warten auf ⇐ darauf, dass …",
-   "explanationAfterAnswerEN": "warten auf ⇒ darauf, dass …"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "warten auf · darauf, dass …",
+       "fa": "به‌جای حرف اضافه + چیز",
+       "en": "instead of preposition + thing"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpdass-9",
@@ -14169,8 +16921,12 @@
     "correctAnswer": "Er träumt davon, eine Weltreise zu machen."
    },
    "explanationAfterAnswerDE": "gleiches Subjekt ⇒ zu + Infinitiv",
-   "explanationAfterAnswerFA": "فاعل یکسان ⇐ zu + مصدر",
-   "explanationAfterAnswerEN": "same subject ⇒ zu + infinitive"
+   "erklaerung": [
+    {
+     "fa": "فاعل هر دو قسمت یکی است، پس zu با مصدر می‌آید.",
+     "en": "Both parts have the same subject, so use zu + infinitive."
+    }
+   ]
   },
   {
    "id": "ex-vpdass-10",
@@ -14193,8 +16949,17 @@
     "correctSentence": "Ich freue mich darauf, dass du kommst."
    },
    "explanationAfterAnswerDE": "darauf, dass …",
-   "explanationAfterAnswerFA": "darauf, dass …",
-   "explanationAfterAnswerEN": "darauf, dass …"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "darauf, dass …",
+       "fa": "این‌ها با هم می‌آیند",
+       "en": "these go together"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfehl-1",
@@ -14214,8 +16979,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "warten auf + Akkusativ",
-   "explanationAfterAnswerFA": "warten auf + Akkusativ",
-   "explanationAfterAnswerEN": "warten auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "warten auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfehl-2",
@@ -14235,8 +17009,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "heiraten + Akkusativ",
-   "explanationAfterAnswerFA": "heiraten + Akkusativ",
-   "explanationAfterAnswerEN": "heiraten + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "heiraten",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfehl-3",
@@ -14256,8 +17039,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Das Paket ist schon da ⇒ über",
-   "explanationAfterAnswerFA": "بسته رسیده است ⇐ über",
-   "explanationAfterAnswerEN": "The parcel is already here ⇒ über"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "über",
+       "fa": "بسته رسیده است",
+       "en": "The parcel is already here"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfehl-4",
@@ -14276,8 +17068,17 @@
     ]
    },
    "explanationAfterAnswerDE": "teilnehmen an + Dativ",
-   "explanationAfterAnswerFA": "teilnehmen an + Dativ",
-   "explanationAfterAnswerEN": "teilnehmen an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "teilnehmen an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfehl-5",
@@ -14296,8 +17097,17 @@
     ]
    },
    "explanationAfterAnswerDE": "ohne auf ⇒ beantworten",
-   "explanationAfterAnswerFA": "بدون auf ⇐ beantworten",
-   "explanationAfterAnswerEN": "without auf ⇒ beantworten"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "beantworten",
+       "fa": "بدون auf",
+       "en": "without auf"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfehl-6",
@@ -14316,8 +17126,17 @@
     ]
    },
    "explanationAfterAnswerDE": "denken an + Akkusativ",
-   "explanationAfterAnswerFA": "denken an + Akkusativ",
-   "explanationAfterAnswerEN": "denken an + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "denken an",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfehl-7",
@@ -14348,8 +17167,32 @@
     ]
    },
    "explanationAfterAnswerDE": "auf den Zug warten · den Arzt anrufen · an dem Kurs teilnehmen · von der Zukunft träumen",
-   "explanationAfterAnswerFA": "auf den Zug warten · den Arzt anrufen · an dem Kurs teilnehmen · von der Zukunft träumen",
-   "explanationAfterAnswerEN": "auf den Zug warten · den Arzt anrufen · an dem Kurs teilnehmen · von der Zukunft träumen"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "auf den Zug warten",
+       "fa": "منتظر قطار بودن",
+       "en": "to wait for the train"
+      },
+      {
+       "de": "den Arzt anrufen",
+       "fa": "به دکتر زنگ زدن (بدون حرف اضافه)",
+       "en": "to call the doctor (no preposition)"
+      },
+      {
+       "de": "an dem Kurs teilnehmen",
+       "fa": "شرکت کردن در کلاس",
+       "en": "to take part in the course"
+      },
+      {
+       "de": "von der Zukunft träumen",
+       "fa": "رؤیای آینده را داشتن",
+       "en": "to dream of the future"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfehl-8",
@@ -14367,8 +17210,17 @@
     "correctAnswer": "Auf wen wartet ihr?"
    },
    "explanationAfterAnswerDE": "Person ⇒ auf wen",
-   "explanationAfterAnswerFA": "آدم ⇐ auf wen",
-   "explanationAfterAnswerEN": "person ⇒ auf wen"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "auf wen",
+       "fa": "آدم",
+       "en": "person"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfehl-9",
@@ -14386,8 +17238,17 @@
     "correctAnswer": "Ich interessiere mich für Geschichte."
    },
    "explanationAfterAnswerDE": "sich interessieren für",
-   "explanationAfterAnswerFA": "sich interessieren für",
-   "explanationAfterAnswerEN": "sich interessieren für"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich interessieren für",
+       "fa": "شکل درست",
+       "en": "the correct form"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpfehl-10",
@@ -14405,8 +17266,22 @@
     "correctAnswer": "Wir fangen mit der Übung an."
    },
    "explanationAfterAnswerDE": "mit + Dativ: die Übung ⇒ der Übung",
-   "explanationAfterAnswerFA": "mit + Dativ: die Übung ⇐ der Übung",
-   "explanationAfterAnswerEN": "mit + Dativ: die Übung ⇒ der Übung"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "die Übung · der Übung",
+       "fa": "در Dativ",
+       "en": "in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpbed-1",
@@ -14426,8 +17301,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Krankheit ⇒ leiden an",
-   "explanationAfterAnswerFA": "بیماری ⇐ leiden an",
-   "explanationAfterAnswerEN": "illness ⇒ leiden an"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "leiden an",
+       "fa": "بیماری",
+       "en": "illness"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpbed-2",
@@ -14447,8 +17331,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "unbedingt wollen ⇒ bestehen auf + Dativ",
-   "explanationAfterAnswerFA": "اصرار داشتن ⇐ bestehen auf + Dativ",
-   "explanationAfterAnswerEN": "to insist ⇒ bestehen auf + dative"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "bestehen auf",
+       "fa": "اصرار داشتن، با Dativ",
+       "en": "to insist, with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpbed-3",
@@ -14468,8 +17361,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "Meinung ⇒ halten von",
-   "explanationAfterAnswerFA": "نظر ⇐ halten von",
-   "explanationAfterAnswerEN": "opinion ⇒ halten von"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "halten von",
+       "fa": "نظر",
+       "en": "opinion"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpbed-4",
@@ -14488,8 +17390,12 @@
     ]
    },
    "explanationAfterAnswerDE": "halten für; als passt nur zu ansehen als.",
-   "explanationAfterAnswerFA": "halten für؛ als فقط با ansehen می‌آید.",
-   "explanationAfterAnswerEN": "halten für; als only goes with ansehen als."
+   "erklaerung": [
+    {
+     "fa": "halten für؛ als فقط با ansehen می‌آید.",
+     "en": "halten für; als only goes with ansehen als."
+    }
+   ]
   },
   {
    "id": "ex-vpbed-5",
@@ -14508,8 +17414,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Material ⇒ bestehen aus",
-   "explanationAfterAnswerFA": "جنس ⇐ bestehen aus",
-   "explanationAfterAnswerEN": "material ⇒ bestehen aus"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "bestehen aus",
+       "fa": "جنس",
+       "en": "material"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpbed-6",
@@ -14528,8 +17443,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Jeder will ihn haben ⇒ um",
-   "explanationAfterAnswerFA": "هر کدام آن را می‌خواهد ⇐ um",
-   "explanationAfterAnswerEN": "Each wants it ⇒ um"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "um",
+       "fa": "هر کدام آن را می‌خواهد",
+       "en": "Each wants it"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpbed-7",
@@ -14548,8 +17472,17 @@
     ]
    },
    "explanationAfterAnswerDE": "auf eine Idee kommen",
-   "explanationAfterAnswerFA": "auf eine Idee kommen",
-   "explanationAfterAnswerEN": "auf eine Idee kommen"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "auf eine Idee kommen",
+       "fa": "شکل درست",
+       "en": "the correct form"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpbed-8",
@@ -14584,8 +17517,37 @@
     ]
    },
    "explanationAfterAnswerDE": "leiden an · leiden unter · halten von · bestehen auf · sich sorgen um",
-   "explanationAfterAnswerFA": "leiden an · leiden unter · halten von · bestehen auf · sich sorgen um",
-   "explanationAfterAnswerEN": "leiden an · leiden unter · halten von · bestehen auf · sich sorgen um"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "leiden an",
+       "fa": "بیماری داشتن",
+       "en": "to have an illness"
+      },
+      {
+       "de": "leiden unter",
+       "fa": "از چیزی رنج بردن",
+       "en": "something is a burden"
+      },
+      {
+       "de": "halten von",
+       "fa": "نظر داشتن",
+       "en": "to have an opinion of"
+      },
+      {
+       "de": "bestehen auf",
+       "fa": "اصرار داشتن بر",
+       "en": "to insist on"
+      },
+      {
+       "de": "sich sorgen um",
+       "fa": "نگران بودن برای",
+       "en": "to worry about"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpbed-9",
@@ -14603,8 +17565,17 @@
     "correctAnswer": "Ich halte ihn für einen Lügner."
    },
    "explanationAfterAnswerDE": "halten für + Akkusativ",
-   "explanationAfterAnswerFA": "halten für + Akkusativ",
-   "explanationAfterAnswerEN": "halten für + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "halten für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpbed-10",
@@ -14626,8 +17597,17 @@
     "correctSentence": "Sie sorgt sich um ihre Eltern."
    },
    "explanationAfterAnswerDE": "sich sorgen um = Angst um jemanden haben",
-   "explanationAfterAnswerFA": "sich sorgen um = نگران کسی بودن",
-   "explanationAfterAnswerEN": "sich sorgen um = to worry about"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich sorgen um",
+       "fa": "نگران کسی بودن",
+       "en": "to worry about"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpbed-11",
@@ -14646,8 +17626,17 @@
     ]
    },
    "explanationAfterAnswerDE": "noch nicht anfangen ⇒ warten mit + Dativ",
-   "explanationAfterAnswerFA": "هنوز شروع نکردن ⇐ warten mit + Dativ",
-   "explanationAfterAnswerEN": "not starting yet ⇒ warten mit + dative"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "warten mit",
+       "fa": "هنوز شروع نکردن، با Dativ",
+       "en": "not starting yet, with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpbed-12",
@@ -14666,8 +17655,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Merkmal ⇒ sich unterscheiden in + Dativ",
-   "explanationAfterAnswerFA": "ویژگی ⇐ sich unterscheiden in + Dativ",
-   "explanationAfterAnswerEN": "feature ⇒ sich unterscheiden in + dative"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich unterscheiden in",
+       "fa": "ویژگی، با Dativ",
+       "en": "feature, with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vprel-1",
@@ -14687,8 +17685,22 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "warten auf + Akkusativ, der Zug ⇒ auf den",
-   "explanationAfterAnswerFA": "warten auf + Akkusativ, der Zug ⇐ auf den",
-   "explanationAfterAnswerEN": "warten auf + Akkusativ, der Zug ⇒ auf den"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "warten auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "auf den",
+       "fa": "Akkusativ برای der Zug",
+       "en": "accusative of der Zug"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vprel-2",
@@ -14708,8 +17720,22 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "sich streiten mit + Dativ, die Kollegin ⇒ mit der",
-   "explanationAfterAnswerFA": "sich streiten mit + Dativ, die Kollegin ⇐ mit der",
-   "explanationAfterAnswerEN": "sich streiten mit + Dativ, die Kollegin ⇒ mit der"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich streiten mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "mit der",
+       "fa": "Dativ برای die Kollegin",
+       "en": "dative of die Kollegin"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vprel-3",
@@ -14729,8 +17755,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "nach nichts ⇒ wo + vor",
-   "explanationAfterAnswerFA": "بعد از nichts ⇐ wo + vor",
-   "explanationAfterAnswerEN": "after nichts ⇒ wo + vor"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wo + vor",
+       "fa": "بعد از nichts",
+       "en": "after nichts"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vprel-4",
@@ -14749,8 +17784,22 @@
     ]
    },
    "explanationAfterAnswerDE": "erzählen von + Dativ, das Buch ⇒ von dem",
-   "explanationAfterAnswerFA": "erzählen von + Dativ, das Buch ⇐ von dem",
-   "explanationAfterAnswerEN": "erzählen von + Dativ, das Buch ⇒ von dem"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "erzählen von",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "von dem",
+       "fa": "Dativ برای das Buch",
+       "en": "dative of das Buch"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vprel-5",
@@ -14769,8 +17818,22 @@
     ]
    },
    "explanationAfterAnswerDE": "sich beschweren über + Akkusativ Plural ⇒ über die",
-   "explanationAfterAnswerFA": "sich beschweren über + Akkusativ Plural ⇐ über die",
-   "explanationAfterAnswerEN": "sich beschweren über + Akkusativ Plural ⇒ über die"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich beschweren über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "über die",
+       "fa": "Akkusativ جمع",
+       "en": "accusative plural"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vprel-6",
@@ -14789,8 +17852,22 @@
     ]
    },
    "explanationAfterAnswerDE": "mit + Dativ Plural ⇒ mit denen",
-   "explanationAfterAnswerFA": "mit + Dativ Plural ⇐ mit denen",
-   "explanationAfterAnswerEN": "mit + Dativ Plural ⇒ mit denen"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "mit denen",
+       "fa": "Dativ جمع",
+       "en": "dative plural"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vprel-7",
@@ -14809,8 +17886,17 @@
     ]
    },
    "explanationAfterAnswerDE": "nach vieles ⇒ wo + mit",
-   "explanationAfterAnswerFA": "بعد از vieles ⇐ wo + mit",
-   "explanationAfterAnswerEN": "after vieles ⇒ wo + mit"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wo + mit",
+       "fa": "بعد از vieles",
+       "en": "after vieles"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vprel-8",
@@ -14841,8 +17927,32 @@
     ]
    },
    "explanationAfterAnswerDE": "denken an + Akk. · sich freuen auf + Akk. · teilnehmen an + Dat. · alles ⇒ woran",
-   "explanationAfterAnswerFA": "denken an + Akk. · sich freuen auf + Akk. · teilnehmen an + Dat. · alles ⇐ woran",
-   "explanationAfterAnswerEN": "denken an + Akk. · sich freuen auf + Akk. · teilnehmen an + Dat. · alles ⇒ woran"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "denken an",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "sich freuen auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "teilnehmen an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "woran",
+       "fa": "بعد از alles",
+       "en": "after alles"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vprel-9",
@@ -14860,8 +17970,22 @@
     "correctAnswer": "Das ist die Stelle, um die ich mich beworben habe."
    },
    "explanationAfterAnswerDE": "sich bewerben um + Akkusativ, die Stelle ⇒ um die",
-   "explanationAfterAnswerFA": "sich bewerben um + Akkusativ, die Stelle ⇐ um die",
-   "explanationAfterAnswerEN": "sich bewerben um + Akkusativ, die Stelle ⇒ um die"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich bewerben um",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "um die",
+       "fa": "Akkusativ برای die Stelle",
+       "en": "accusative of die Stelle"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vprel-10",
@@ -14879,8 +18003,22 @@
     "correctAnswer": "Das ist der Kollege, von dem ich dir erzählt habe."
    },
    "explanationAfterAnswerDE": "erzählen von + Dativ, der Kollege ⇒ von dem",
-   "explanationAfterAnswerFA": "erzählen von + Dativ, der Kollege ⇐ von dem",
-   "explanationAfterAnswerEN": "erzählen von + Dativ, der Kollege ⇒ von dem"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "erzählen von",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "von dem",
+       "fa": "Dativ برای der Kollege",
+       "en": "dative of der Kollege"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vppass-1",
@@ -14900,8 +18038,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "warten auf + Akkusativ, auch im Passiv",
-   "explanationAfterAnswerFA": "warten auf + Akkusativ، در مجهول هم",
-   "explanationAfterAnswerEN": "warten auf + accusative, in the passive too"
+   "erklaerung": [
+    {
+     "fa": "warten auf + Akkusativ، در مجهول هم",
+     "en": "warten auf + accusative, in the passive too"
+    }
+   ]
   },
   {
    "id": "ex-vppass-2",
@@ -14921,8 +18063,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "kein Subjekt ⇒ Singular",
-   "explanationAfterAnswerFA": "بدون فاعل ⇐ مفرد",
-   "explanationAfterAnswerEN": "no subject ⇒ singular"
+   "erklaerung": [
+    {
+     "fa": "فاعل نیست، پس فعل مفرد است.",
+     "en": "There is no subject, so the verb is singular."
+    }
+   ]
   },
   {
    "id": "ex-vppass-3",
@@ -14942,8 +18088,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Subjekt: die Bewohner ⇒ Plural",
-   "explanationAfterAnswerFA": "فاعل: die Bewohner ⇐ جمع",
-   "explanationAfterAnswerEN": "subject: die Bewohner ⇒ plural"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Bewohner",
+       "fa": "فاعل جمع، پس فعل جمع",
+       "en": "plural subject, so a plural verb"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vppass-4",
@@ -14962,8 +18117,12 @@
     ]
    },
    "explanationAfterAnswerDE": "warten auf + Akkusativ, auch im Passiv",
-   "explanationAfterAnswerFA": "warten auf + Akkusativ، در مجهول هم",
-   "explanationAfterAnswerEN": "warten auf + accusative, in the passive too"
+   "erklaerung": [
+    {
+     "fa": "warten auf + Akkusativ، در مجهول هم",
+     "en": "warten auf + accusative, in the passive too"
+    }
+   ]
   },
   {
    "id": "ex-vppass-5",
@@ -14982,8 +18141,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Platz 1 ist leer ⇒ es",
-   "explanationAfterAnswerFA": "جای اول خالی است ⇐ es",
-   "explanationAfterAnswerEN": "position 1 is empty ⇒ es"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "es",
+       "fa": "جای اول خالی است",
+       "en": "position 1 is empty"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vppass-6",
@@ -15002,8 +18170,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Passiv Perfekt ⇒ worden",
-   "explanationAfterAnswerFA": "Perfekt مجهول ⇐ worden",
-   "explanationAfterAnswerEN": "perfect passive ⇒ worden"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "worden",
+       "fa": "Perfekt مجهول",
+       "en": "perfect passive"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vppass-7",
@@ -15034,8 +18211,17 @@
     ]
    },
    "explanationAfterAnswerDE": "ohne Subjekt ⇒ wird",
-   "explanationAfterAnswerFA": "بدون فاعل ⇐ wird",
-   "explanationAfterAnswerEN": "without a subject ⇒ wird"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wird",
+       "fa": "بدون فاعل",
+       "en": "without a subject"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vppass-8",
@@ -15053,8 +18239,12 @@
     "correctAnswer": "Über das Gesetz wird diskutiert."
    },
    "explanationAfterAnswerDE": "Präposition und Kasus bleiben.",
-   "explanationAfterAnswerFA": "حرف اضافه و حالت می‌مانند.",
-   "explanationAfterAnswerEN": "Preposition and case stay."
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه و حالت می‌مانند.",
+     "en": "Preposition and case stay."
+    }
+   ]
   },
   {
    "id": "ex-vppass-9",
@@ -15072,8 +18262,12 @@
     "correctAnswer": "Die Kunden werden vor Betrug gewarnt."
    },
    "explanationAfterAnswerDE": "Akkusativobjekt ⇒ Subjekt",
-   "explanationAfterAnswerFA": "مفعول Akkusativ ⇐ فاعل",
-   "explanationAfterAnswerEN": "accusative object ⇒ subject"
+   "erklaerung": [
+    {
+     "fa": "مفعول Akkusativ در مجهول فاعل می‌شود.",
+     "en": "In the passive the accusative object becomes the subject."
+    }
+   ]
   },
   {
    "id": "ex-vppass-10",
@@ -15095,8 +18289,17 @@
     "correctSentence": "Auf dieses Thema wird später eingegangen."
    },
    "explanationAfterAnswerDE": "eingehen auf + Akkusativ",
-   "explanationAfterAnswerFA": "eingehen auf + Akkusativ",
-   "explanationAfterAnswerEN": "eingehen auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "eingehen auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgeh-1",
@@ -15116,8 +18319,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "basieren auf + Dativ",
-   "explanationAfterAnswerFA": "basieren auf + Dativ",
-   "explanationAfterAnswerEN": "basieren auf + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "basieren auf",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgeh-2",
@@ -15137,8 +18349,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "verfügen über + Akkusativ",
-   "explanationAfterAnswerFA": "verfügen über + Akkusativ",
-   "explanationAfterAnswerEN": "verfügen über + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "verfügen über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgeh-3",
@@ -15158,8 +18379,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "verstoßen gegen + Akkusativ",
-   "explanationAfterAnswerFA": "verstoßen gegen + Akkusativ",
-   "explanationAfterAnswerEN": "verstoßen gegen + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "verstoßen gegen",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgeh-4",
@@ -15178,8 +18408,17 @@
     ]
    },
    "explanationAfterAnswerDE": "hinweisen auf + Akkusativ",
-   "explanationAfterAnswerFA": "hinweisen auf + Akkusativ",
-   "explanationAfterAnswerEN": "hinweisen auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "hinweisen auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgeh-5",
@@ -15198,8 +18437,17 @@
     ]
    },
    "explanationAfterAnswerDE": "zurückführen auf + Akkusativ",
-   "explanationAfterAnswerFA": "zurückführen auf + Akkusativ",
-   "explanationAfterAnswerEN": "zurückführen auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zurückführen auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgeh-6",
@@ -15218,8 +18466,17 @@
     ]
    },
    "explanationAfterAnswerDE": "haften für + Akkusativ",
-   "explanationAfterAnswerFA": "haften für + Akkusativ",
-   "explanationAfterAnswerEN": "haften für + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "haften für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgeh-7",
@@ -15258,8 +18515,42 @@
     ]
    },
    "explanationAfterAnswerDE": "resultieren aus · beitragen zu · sich auseinandersetzen mit · absehen von · verfügen über · abzielen auf",
-   "explanationAfterAnswerFA": "resultieren aus · beitragen zu · sich auseinandersetzen mit · absehen von · verfügen über · abzielen auf",
-   "explanationAfterAnswerEN": "resultieren aus · beitragen zu · sich auseinandersetzen mit · absehen von · verfügen über · abzielen auf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "resultieren aus",
+       "fa": "ناشی شدن از",
+       "en": "to result from"
+      },
+      {
+       "de": "beitragen zu",
+       "fa": "کمک کردن به، سهم داشتن در",
+       "en": "to contribute to"
+      },
+      {
+       "de": "sich auseinandersetzen mit",
+       "fa": "عمیق پرداختن به",
+       "en": "to deal with"
+      },
+      {
+       "de": "absehen von",
+       "fa": "صرف‌نظر کردن از",
+       "en": "to refrain from"
+      },
+      {
+       "de": "verfügen über",
+       "fa": "در اختیار داشتن",
+       "en": "to have at one's disposal"
+      },
+      {
+       "de": "abzielen auf",
+       "fa": "هدف گرفتن",
+       "en": "to aim at"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgeh-8",
@@ -15277,8 +18568,17 @@
     "correctAnswer": "Die Schule verfügt über zwei Turnhallen."
    },
    "explanationAfterAnswerDE": "haben ⇒ verfügen über",
-   "explanationAfterAnswerFA": "haben ⇐ verfügen über",
-   "explanationAfterAnswerEN": "haben ⇒ verfügen über"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "haben · verfügen über",
+       "fa": "همین معنی در زبان رسمی",
+       "en": "the same meaning in formal language"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgeh-9",
@@ -15296,8 +18596,17 @@
     "correctAnswer": "Die Theorie beruht auf einem Experiment."
    },
    "explanationAfterAnswerDE": "beruhen auf + Dativ",
-   "explanationAfterAnswerFA": "beruhen auf + Dativ",
-   "explanationAfterAnswerEN": "beruhen auf + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "beruhen auf",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-vpgeh-10",
@@ -15319,8 +18628,17 @@
     "correctSentence": "Ich beziehe mich auf Ihr Schreiben."
    },
    "explanationAfterAnswerDE": "sich beziehen auf + Akkusativ",
-   "explanationAfterAnswerFA": "sich beziehen auf + Akkusativ",
-   "explanationAfterAnswerEN": "sich beziehen auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich beziehen auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

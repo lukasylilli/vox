@@ -45,6 +45,12 @@ class GrammatikTeil {
             .toList(),
       );
 
+  /// Eine ganze Erklärung (`teile`, `erklaerung`, `note`, `einleitung`).
+  static List<GrammatikTeil> liste(Object? j) => [
+        for (final x in j as List<dynamic>? ?? const [])
+          GrammatikTeil.fromJson(x as Map<String, dynamic>),
+      ];
+
   /// Deutscher Satz; `**Wort**` = hervorgehoben. Leer ⇒ reiner Text.
   final String de;
 
@@ -75,10 +81,7 @@ class GrammatikExplanationBlock {
         headingFa: j['headingFA'] as String?,
         headingEn: j['headingEN'] as String?,
         bodyDe   : j['bodyDE'] as String? ?? '',
-        teile    : [
-          for (final x in j['teile'] as List<dynamic>? ?? const [])
-            GrammatikTeil.fromJson(x as Map<String, dynamic>),
-        ],
+        teile    : GrammatikTeil.liste(j['teile']),
       );
 
   final String? headingDe, headingFa, headingEn;
@@ -99,8 +102,7 @@ class GrammatikExample {
     required this.meaningFa,
     required this.meaningEn,
     this.noteDe,
-    this.noteFa,
-    this.noteEn,
+    this.note = const [],
   });
 
   factory GrammatikExample.fromJson(Map<String, dynamic> j) => GrammatikExample(
@@ -108,14 +110,14 @@ class GrammatikExample {
         meaningFa: j['meaningFA'] as String? ?? '',
         meaningEn: j['meaningEN'] as String? ?? '',
         noteDe   : j['noteDE'] as String?,
-        noteFa   : j['noteFA'] as String?,
-        noteEn   : j['noteEN'] as String?,
+        note     : GrammatikTeil.liste(j['note']),
       );
 
   final String  german, meaningFa, meaningEn;
-  final String? noteDe, noteFa, noteEn;
+  final String? noteDe;
 
-  bool get hasNote => (noteDe ?? '').isNotEmpty;
+  /// Hinweis zum Satz, gleiche Form wie eine Erklärung (REGELN 3.12).
+  final List<GrammatikTeil> note;
 }
 
 @immutable

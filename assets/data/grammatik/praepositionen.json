@@ -460,8 +460,17 @@
      "meaningFA": "من کتاب را روی میز می‌گذارم.",
      "meaningEN": "I put the book on the table.",
      "noteDE": "Bewegung → Akkusativ.",
-     "noteFA": "حرکت → Akkusativ.",
-     "noteEN": "Motion → accusative."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "auf den Tisch",
+         "fa": "حرکت: Akkusativ",
+         "en": "motion: accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -469,8 +478,17 @@
      "meaningFA": "کتاب روی میز است.",
      "meaningEN": "The book is lying on the table.",
      "noteDE": "Position → Dativ.",
-     "noteFA": "موقعیت → Dativ.",
-     "noteEN": "Position → dative."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "auf dem Tisch",
+         "fa": "موقعیت: Dativ",
+         "en": "position: dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -867,8 +885,12 @@
      "meaningFA": "ما دوشنبه به هامبورگ می‌رویم.",
      "meaningEN": "We're traveling to Hamburg on Monday.",
      "noteDE": "'am' für Wochentage.",
-     "noteFA": "«am» برای روزهای هفته.",
-     "noteEN": "'am' for days of the week."
+     "note": [
+      {
+       "fa": "«am» برای روزهای هفته.",
+       "en": "'am' for days of the week."
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -876,8 +898,12 @@
      "meaningFA": "در تابستان دوست داریم سفر کنیم.",
      "meaningEN": "We like to travel in summer.",
      "noteDE": "'im' für Jahreszeiten/Monate.",
-     "noteFA": "«im» برای فصل‌ها/ماه‌ها.",
-     "noteEN": "'im' for seasons/months."
+     "note": [
+      {
+       "fa": "«im» برای فصل‌ها/ماه‌ها.",
+       "en": "'im' for seasons/months."
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -885,8 +911,12 @@
      "meaningFA": "کلاس ساعت هشت شروع می‌شود.",
      "meaningEN": "Class starts at eight o'clock.",
      "noteDE": "'um' für Uhrzeiten.",
-     "noteFA": "«um» برای ساعت.",
-     "noteEN": "'um' for clock times."
+     "note": [
+      {
+       "fa": "«um» برای ساعت.",
+       "en": "'um' for clock times."
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -1151,8 +1181,12 @@
      "meaningFA": "بچه‌ها در حیاط مدرسه می‌دوند.",
      "meaningEN": "The children are running around in the playground.",
      "noteDE": "Sie bleiben dort: Dativ",
-     "noteFA": "همان‌جا می‌مانند: Dativ",
-     "noteEN": "they stay there: dative"
+     "note": [
+      {
+       "fa": "همان‌جا می‌مانند: Dativ",
+       "en": "they stay there: dative"
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -1160,8 +1194,12 @@
      "meaningFA": "بچه‌ها به حیاط مدرسه می‌دوند.",
      "meaningEN": "The children run into the playground.",
      "noteDE": "Ziel: Akkusativ",
-     "noteFA": "مقصد: Akkusativ",
-     "noteEN": "destination: accusative"
+     "note": [
+      {
+       "fa": "مقصد: Akkusativ",
+       "en": "destination: accusative"
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -1169,8 +1207,17 @@
      "meaningFA": "هلیکوپتر روی بیمارستان فرود آمد.",
      "meaningEN": "The helicopter landed on the hospital.",
      "noteDE": "landen: Dativ",
-     "noteFA": "landen: Dativ",
-     "noteEN": "landen: dative"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "landen",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -1178,8 +1225,17 @@
      "meaningFA": "قبل از عمل نباید چیزی خورد.",
      "meaningEN": "You must not eat anything before the operation.",
      "noteDE": "Wann? Dativ",
-     "noteFA": "Wann? Dativ",
-     "noteEN": "Wann? dative"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "vor der Operation",
+         "fa": "Wann? با Dativ",
+         "en": "Wann? with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -1187,8 +1243,17 @@
      "meaningFA": "یک ماه دیگر کار جدیدم شروع می‌شود.",
      "meaningEN": "My new job starts in a month.",
      "noteDE": "Wann? Dativ",
-     "noteFA": "Wann? Dativ",
-     "noteEN": "Wann? dative"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "in einem Monat",
+         "fa": "Wann? با Dativ",
+         "en": "Wann? with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -1196,8 +1261,12 @@
      "meaningFA": "در تعطیلات پیش پدر و مادرم می‌رویم.",
      "meaningEN": "We're going to my parents' over the holidays.",
      "noteDE": "über + Zeit: Akkusativ",
-     "noteFA": "über + زمان: Akkusativ",
-     "noteEN": "über + time: accusative"
+     "note": [
+      {
+       "fa": "über + زمان: Akkusativ",
+       "en": "über + time: accusative"
+      }
+     ]
     }
    ],
    "tables": [
@@ -1433,8 +1502,17 @@
      "meaningFA": "از خانه‌ی جدیدم راضی‌ام.",
      "meaningEN": "I'm satisfied with my new flat.",
      "noteDE": "zufrieden mit + Dativ",
-     "noteFA": "zufrieden mit + Dativ",
-     "noteEN": "zufrieden mit + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "zufrieden mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -1442,8 +1520,17 @@
      "meaningFA": "پدر و مادر به پسرشان افتخار می‌کنند.",
      "meaningEN": "The parents are proud of their son.",
      "noteDE": "stolz auf + Akkusativ",
-     "noteFA": "stolz auf + Akkusativ",
-     "noteEN": "stolz auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "stolz auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -1451,8 +1538,17 @@
      "meaningFA": "از خبر خوب خوشحالیم.",
      "meaningEN": "We are glad about the good news.",
      "noteDE": "froh über + Akkusativ",
-     "noteFA": "froh über + Akkusativ",
-     "noteEN": "froh über + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "froh über",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -1460,8 +1556,17 @@
      "meaningFA": "از من عصبانی هستی؟",
      "meaningEN": "Are you angry with me?",
      "noteDE": "böse auf + Akkusativ",
-     "noteFA": "böse auf + Akkusativ",
-     "noteEN": "böse auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "böse auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -1469,8 +1574,17 @@
      "meaningFA": "او عاشق همکارش است.",
      "meaningEN": "He is in love with his colleague.",
      "noteDE": "verliebt in + Akkusativ",
-     "noteFA": "verliebt in + Akkusativ",
-     "noteEN": "verliebt in + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "verliebt in",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -1478,8 +1592,17 @@
      "meaningFA": "برای کمکت خیلی سپاسگزارم.",
      "meaningEN": "I am very grateful for your help.",
      "noteDE": "dankbar für + Akkusativ",
-     "noteFA": "dankbar für + Akkusativ",
-     "noteEN": "dankbar für + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "dankbar für",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -1487,8 +1610,17 @@
      "meaningFA": "به این ماشین علاقه‌مندید؟",
      "meaningEN": "Are you interested in the car?",
      "noteDE": "interessiert an + Dativ",
-     "noteFA": "interessiert an + Dativ",
-     "noteEN": "interessiert an + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "interessiert an",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -1737,8 +1869,17 @@
      "meaningFA": "هنوز جوابی برای ایمیلم نگرفته‌ام.",
      "meaningEN": "I still don't have a reply to my e-mail.",
      "noteDE": "die Antwort auf + Akkusativ",
-     "noteFA": "die Antwort auf + Akkusativ",
-     "noteEN": "die Antwort auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Antwort auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -1746,8 +1887,17 @@
      "meaningFA": "ممنون که مرا به عروسی‌ات دعوت کردی!",
      "meaningEN": "Thank you for the invitation to your wedding!",
      "noteDE": "die Einladung zu + Dativ",
-     "noteFA": "die Einladung zu + Dativ",
-     "noteEN": "die Einladung zu + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Einladung zu",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -1755,8 +1905,17 @@
      "meaningFA": "بچه از سگ می‌ترسد.",
      "meaningEN": "The child is afraid of the dog.",
      "noteDE": "die Angst vor + Dativ",
-     "noteFA": "die Angst vor + Dativ",
-     "noteEN": "die Angst vor + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Angst vor",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -1764,8 +1923,17 @@
      "meaningFA": "هوس قهوه داری؟",
      "meaningEN": "Do you fancy a coffee?",
      "noteDE": "Lust auf + Akkusativ",
-     "noteFA": "Lust auf + Akkusativ",
-     "noteEN": "Lust auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "Lust auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -1773,8 +1941,17 @@
      "meaningFA": "رؤیای من برای خانه‌ای کنار دریا هنوز زنده است.",
      "meaningEN": "My dream of a house by the sea is still alive.",
      "noteDE": "der Traum von + Dativ",
-     "noteFA": "der Traum von + Dativ",
-     "noteEN": "der Traum von + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "der Traum von",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -1782,8 +1959,17 @@
      "meaningFA": "خواهش او برای کمک خیلی مؤدبانه بود.",
      "meaningEN": "His request for help was very polite.",
      "noteDE": "die Bitte um + Akkusativ",
-     "noteFA": "die Bitte um + Akkusativ",
-     "noteEN": "die Bitte um + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Bitte um",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -1791,8 +1977,17 @@
      "meaningFA": "پیدا کردن خانه طول می‌کشد.",
      "meaningEN": "The search for a flat takes a long time.",
      "noteDE": "die Suche nach + Dativ",
-     "noteFA": "die Suche nach + Dativ",
-     "noteEN": "die Suche nach + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Suche nach",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -2086,8 +2281,12 @@
      "meaningFA": "از موفقیتت خوشحالم.",
      "meaningEN": "I am happy about your success.",
      "noteDE": "Verb",
-     "noteFA": "فعل",
-     "noteEN": "verb"
+     "note": [
+      {
+       "fa": "فعل",
+       "en": "verb"
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -2095,8 +2294,12 @@
      "meaningFA": "خوشحالی از موفقیت زیاد بود.",
      "meaningEN": "The joy about the success was great.",
      "noteDE": "Nomen",
-     "noteFA": "اسم",
-     "noteEN": "noun"
+     "note": [
+      {
+       "fa": "اسم",
+       "en": "noun"
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -2104,8 +2307,12 @@
      "meaningFA": "همه از نتیجه خوشحال بودند.",
      "meaningEN": "Everyone was happy about the result.",
      "noteDE": "Adjektiv",
-     "noteFA": "صفت",
-     "noteEN": "adjective"
+     "note": [
+      {
+       "fa": "صفت",
+       "en": "adjective"
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -2113,8 +2320,12 @@
      "meaningFA": "او از نظر مالی به پدر و مادرش وابسته است.",
      "meaningEN": "He is financially dependent on his parents.",
      "noteDE": "Adjektiv",
-     "noteFA": "صفت",
-     "noteEN": "adjective"
+     "note": [
+      {
+       "fa": "صفت",
+       "en": "adjective"
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -2122,8 +2333,12 @@
      "meaningFA": "خوب برای امتحان آماده‌ای؟",
      "meaningEN": "Are you well prepared for the exam?",
      "noteDE": "Partizip als Adjektiv",
-     "noteFA": "Partizip به‌جای صفت",
-     "noteEN": "participle as adjective"
+     "note": [
+      {
+       "fa": "Partizip به‌جای صفت",
+       "en": "participle as adjective"
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -2131,8 +2346,12 @@
      "meaningFA": "خاطره‌ی آن تابستان زیباست.",
      "meaningEN": "The memory of that summer is beautiful.",
      "noteDE": "Nomen",
-     "noteFA": "اسم",
-     "noteEN": "noun"
+     "note": [
+      {
+       "fa": "اسم",
+       "en": "noun"
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -2140,8 +2359,12 @@
      "meaningFA": "دیگر به سروصدا عادت کرده‌ام.",
      "meaningEN": "I am already used to the noise.",
      "noteDE": "Partizip als Adjektiv",
-     "noteFA": "Partizip به‌جای صفت",
-     "noteEN": "participle as adjective"
+     "note": [
+      {
+       "fa": "Partizip به‌جای صفت",
+       "en": "participle as adjective"
+      }
+     ]
     }
    ],
    "tables": [
@@ -2434,8 +2657,17 @@
      "meaningFA": "به این شغل علاقه دارم.",
      "meaningEN": "I'm interested in the job.",
      "noteDE": "Verb: für + Akkusativ",
-     "noteFA": "Verb: für + Akkusativ",
-     "noteEN": "Verb: für + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sich interessieren für",
+         "fa": "فعل: با Akkusativ",
+         "en": "verb: with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -2443,8 +2675,17 @@
      "meaningFA": "هنوز به خانه علاقه دارید؟",
      "meaningEN": "Are you still interested in the flat?",
      "noteDE": "Nomen: an + Dativ",
-     "noteFA": "Nomen: an + Dativ",
-     "noteEN": "Nomen: an + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "das Interesse an",
+         "fa": "اسم: با Dativ",
+         "en": "noun: with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -2452,8 +2693,17 @@
      "meaningFA": "مشتری‌های زیادی به این پیشنهاد علاقه‌مندند.",
      "meaningEN": "Many customers are interested in the offer.",
      "noteDE": "Adjektiv: an + Dativ",
-     "noteFA": "Adjektiv: an + Dativ",
-     "noteEN": "Adjektiv: an + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "interessiert an",
+         "fa": "صفت: با Dativ",
+         "en": "adjective: with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -2461,8 +2711,17 @@
      "meaningFA": "از شهر خیلی خوشمان آمد.",
      "meaningEN": "We loved the city.",
      "noteDE": "begeistert von + Dativ",
-     "noteFA": "begeistert von + Dativ",
-     "noteEN": "begeistert von + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "begeistert von",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -2470,8 +2729,17 @@
      "meaningFA": "شور و شوق او برای موسیقی مسری است.",
      "meaningEN": "Her enthusiasm for music is infectious.",
      "noteDE": "die Begeisterung für + Akkusativ",
-     "noteFA": "die Begeisterung für + Akkusativ",
-     "noteEN": "die Begeisterung für + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Begeisterung für",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -2479,8 +2747,17 @@
      "meaningFA": "انتظارها از مربی جدید زیاد است.",
      "meaningEN": "Expectations of the new coach are high.",
      "noteDE": "die Erwartung an + Akkusativ",
-     "noteFA": "die Erwartung an + Akkusativ",
-     "noteEN": "die Erwartung an + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Erwartung an",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -2488,8 +2765,17 @@
      "meaningFA": "اعتمادم به پزشکان زیاد است.",
      "meaningEN": "My trust in the doctors is great.",
      "noteDE": "das Vertrauen in + Akkusativ",
-     "noteFA": "das Vertrauen in + Akkusativ",
-     "noteEN": "das Vertrauen in + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "das Vertrauen in",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -2868,8 +3154,17 @@
      "meaningFA": "مشتاقم جوابت را بدانم.",
      "meaningEN": "I can't wait to hear your answer.",
      "noteDE": "gespannt auf + Akkusativ",
-     "noteFA": "gespannt auf + Akkusativ",
-     "noteEN": "gespannt auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "gespannt auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -2877,8 +3172,17 @@
      "meaningFA": "وین به قهوه‌خانه‌هایش معروف است.",
      "meaningEN": "Vienna is known for its coffee houses.",
      "noteDE": "bekannt für + Akkusativ",
-     "noteFA": "bekannt für + Akkusativ",
-     "noteEN": "bekannt für + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "bekannt für",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -2886,8 +3190,17 @@
      "meaningFA": "با این پیشنهاد موافقیم.",
      "meaningEN": "We agree with the suggestion.",
      "noteDE": "einverstanden mit + Dativ",
-     "noteFA": "einverstanden mit + Dativ",
-     "noteEN": "einverstanden mit + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "einverstanden mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -2895,8 +3208,17 @@
      "meaningFA": "او به برنامه‌اش اعتقاد دارد.",
      "meaningEN": "He is convinced of his plan.",
      "noteDE": "überzeugt von + Dativ",
-     "noteFA": "überzeugt von + Dativ",
-     "noteEN": "überzeugt von + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "überzeugt von",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -2904,8 +3226,17 @@
      "meaningFA": "چه کسی مقصر دعواست؟",
      "meaningEN": "Who is to blame for the argument?",
      "noteDE": "schuld an + Dativ",
-     "noteFA": "schuld an + Dativ",
-     "noteEN": "schuld an + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "schuld an",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -2913,8 +3244,17 @@
      "meaningFA": "او با بیماران خیلی مهربان است.",
      "meaningEN": "She is very friendly to the patients.",
      "noteDE": "freundlich zu + Dativ",
-     "noteFA": "freundlich zu + Dativ",
-     "noteEN": "freundlich zu + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "freundlich zu",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -2922,8 +3262,17 @@
      "meaningFA": "این کافه‌ی کوچک نزد گردشگران محبوب است.",
      "meaningEN": "The little café is popular with tourists.",
      "noteDE": "beliebt bei + Dativ",
-     "noteFA": "beliebt bei + Dativ",
-     "noteEN": "beliebt bei + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "beliebt bei",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -3541,8 +3890,17 @@
      "meaningFA": "دلیل تأخیر برف بود.",
      "meaningEN": "The reason for the delay was snow.",
      "noteDE": "der Grund für + Akkusativ",
-     "noteFA": "der Grund für + Akkusativ",
-     "noteEN": "der Grund für + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "der Grund für",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -3550,8 +3908,17 @@
      "meaningFA": "درباره‌ی دوره اطلاعات لازم دارم.",
      "meaningEN": "I need information about the course.",
      "noteDE": "die Information über + Akkusativ",
-     "noteFA": "die Information über + Akkusativ",
-     "noteEN": "die Information über + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Information über",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -3559,8 +3926,17 @@
      "meaningFA": "تجربه‌ی کار با سالمندان دارید؟",
      "meaningEN": "Do you have experience with elderly people?",
      "noteDE": "die Erfahrung mit + Dativ",
-     "noteFA": "die Erfahrung mit + Dativ",
-     "noteEN": "die Erfahrung mit + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Erfahrung mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -3568,8 +3944,17 @@
      "meaningFA": "شرکت در دوره رایگان است.",
      "meaningEN": "Participation in the course is free.",
      "noteDE": "die Teilnahme an + Dativ",
-     "noteFA": "die Teilnahme an + Dativ",
-     "noteEN": "die Teilnahme an + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Teilnahme an",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -3577,8 +3962,17 @@
      "meaningFA": "درخواستش برای آن شغل موفق بود.",
      "meaningEN": "Her application for the job was successful.",
      "noteDE": "die Bewerbung um + Akkusativ",
-     "noteFA": "die Bewerbung um + Akkusativ",
-     "noteEN": "die Bewerbung um + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Bewerbung um",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -3586,8 +3980,17 @@
      "meaningFA": "او برای مادربزرگش احترام زیادی قائل است.",
      "meaningEN": "He has great respect for his grandma.",
      "noteDE": "der Respekt vor + Dativ",
-     "noteFA": "der Respekt vor + Dativ",
-     "noteEN": "der Respekt vor + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "der Respekt vor",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-7",
@@ -3595,8 +3998,17 @@
      "meaningFA": "واکنشش به خبر آرام بود.",
      "meaningEN": "His reaction to the news was calm.",
      "noteDE": "die Reaktion auf + Akkusativ",
-     "noteFA": "die Reaktion auf + Akkusativ",
-     "noteEN": "die Reaktion auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Reaktion auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -4067,8 +4479,12 @@
      "meaningFA": "از چه چیزی راضی نیستی؟",
      "meaningEN": "What are you not satisfied with?",
      "noteDE": "Sache",
-     "noteFA": "چیز",
-     "noteEN": "thing"
+     "note": [
+      {
+       "fa": "چیز",
+       "en": "thing"
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -4076,8 +4492,12 @@
      "meaningFA": "او از کی این‌قدر عصبانی است؟",
      "meaningEN": "Who is he so furious with?",
      "noteDE": "Person",
-     "noteFA": "آدم",
-     "noteEN": "person"
+     "note": [
+      {
+       "fa": "آدم",
+       "en": "person"
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -4085,8 +4505,17 @@
      "meaningFA": "افتخار می‌کنم که آلمانی حرف می‌زنم.",
      "meaningEN": "I am proud that I speak German.",
      "noteDE": "stolz darauf, dass …",
-     "noteFA": "stolz darauf, dass …",
-     "noteEN": "stolz darauf, dass …"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "stolz darauf, dass …",
+         "fa": "این‌ها با هم می‌آیند",
+         "en": "these go together"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -4094,8 +4523,17 @@
      "meaningFA": "او می‌ترسد شغلش را از دست بدهد.",
      "meaningEN": "She is afraid of losing her job.",
      "noteDE": "Angst davor, … zu …",
-     "noteFA": "Angst davor, … zu …",
-     "noteEN": "Angst davor, … zu …"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "Angst davor, … zu …",
+         "fa": "این‌ها با هم می‌آیند",
+         "en": "these go together"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -4103,8 +4541,17 @@
      "meaningFA": "ما مسئولیم که همه‌چیز درست کار کند.",
      "meaningEN": "We are responsible for everything working.",
      "noteDE": "dafür verantwortlich, dass …",
-     "noteFA": "dafür verantwortlich, dass …",
-     "noteEN": "dafür verantwortlich, dass …"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "dafür verantwortlich, dass …",
+         "fa": "این‌ها با هم می‌آیند",
+         "en": "these go together"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -4112,8 +4559,17 @@
      "meaningFA": "او عادت دارد زود بیدار شود.",
      "meaningEN": "He is used to getting up early.",
      "noteDE": "daran gewöhnt, … zu …",
-     "noteFA": "daran gewöhnt, … zu …",
-     "noteEN": "daran gewöhnt, … zu …"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "daran gewöhnt, … zu …",
+         "fa": "این‌ها با هم می‌آیند",
+         "en": "these go together"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -4409,8 +4865,12 @@
      "meaningFA": "از تو راضی‌ام.",
      "meaningEN": "I'm satisfied with you.",
      "noteDE": "nicht: von",
-     "noteFA": "نه: von",
-     "noteEN": "not: von"
+     "note": [
+      {
+       "fa": "نه: von",
+       "en": "not: von"
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -4418,8 +4878,12 @@
      "meaningFA": "او همیشه با من مهربان است.",
      "meaningEN": "He is always nice to me.",
      "noteDE": "nicht: mit",
-     "noteFA": "نه: mit",
-     "noteEN": "not: mit"
+     "note": [
+      {
+       "fa": "نه: mit",
+       "en": "not: mit"
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -4427,8 +4891,17 @@
      "meaningFA": "خاله‌ام با یک ایتالیایی ازدواج کرده است.",
      "meaningEN": "My aunt is married to an Italian.",
      "noteDE": "verheiratet mit + Dativ",
-     "noteFA": "verheiratet mit + Dativ",
-     "noteEN": "verheiratet mit + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "verheiratet mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -4436,8 +4909,12 @@
      "meaningFA": "به هنر علاقه‌مندید؟",
      "meaningEN": "Are you interested in art?",
      "noteDE": "nicht: für",
-     "noteFA": "نه: für",
-     "noteEN": "not: für"
+     "note": [
+      {
+       "fa": "نه: für",
+       "en": "not: für"
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -4445,8 +4922,17 @@
      "meaningFA": "از کی با او دوستی؟",
      "meaningEN": "How long have you been friends with her?",
      "noteDE": "befreundet mit + Dativ",
-     "noteFA": "befreundet mit + Dativ",
-     "noteEN": "befreundet mit + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "befreundet mit",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -4454,8 +4940,12 @@
      "meaningFA": "از تو نمی‌ترسم.",
      "meaningEN": "I'm not afraid of you.",
      "noteDE": "nicht: von",
-     "noteFA": "نه: von",
-     "noteEN": "not: von"
+     "note": [
+      {
+       "fa": "نه: von",
+       "en": "not: von"
+      }
+     ]
     }
    ],
    "tables": [
@@ -4678,8 +5168,12 @@
      "meaningFA": "او از حقوقش راضی نیست.",
      "meaningEN": "He is not satisfied with his salary.",
      "noteDE": "Ergänzung vor dem Adjektiv",
-     "noteFA": "متمم قبل از صفت",
-     "noteEN": "complement before the adjective"
+     "note": [
+      {
+       "fa": "متمم قبل از صفت",
+       "en": "complement before the adjective"
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -4687,8 +5181,12 @@
      "meaningFA": "همه به روش جدید اعتقاد داشتند.",
      "meaningEN": "Everyone was convinced of the new method.",
      "noteDE": "Ergänzung nach dem Adjektiv",
-     "noteFA": "متمم بعد از صفت",
-     "noteEN": "complement after the adjective"
+     "note": [
+      {
+       "fa": "متمم بعد از صفت",
+       "en": "complement after the adjective"
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -4696,8 +5194,12 @@
      "meaningFA": "او استعفا می‌دهد، چون مسئول همه‌چیز است.",
      "meaningEN": "She is resigning because she is responsible for everything.",
      "noteDE": "Nebensatz",
-     "noteFA": "جمله‌ی وابسته",
-     "noteEN": "subordinate clause"
+     "note": [
+      {
+       "fa": "جمله‌ی وابسته",
+       "en": "subordinate clause"
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -4705,8 +5207,12 @@
      "meaningFA": "این تمرینی مناسب مبتدی‌هاست.",
      "meaningEN": "This is an exercise suitable for beginners.",
      "noteDE": "erweitertes Attribut",
-     "noteFA": "صفت گسترده",
-     "noteEN": "extended attribute"
+     "note": [
+      {
+       "fa": "صفت گسترده",
+       "en": "extended attribute"
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -4714,8 +5220,12 @@
      "meaningFA": "همکاری که مسئول خرید است مریض است.",
      "meaningEN": "The colleague in charge of purchasing is ill.",
      "noteDE": "erweitertes Attribut",
-     "noteFA": "صفت گسترده",
-     "noteEN": "extended attribute"
+     "note": [
+      {
+       "fa": "صفت گسترده",
+       "en": "extended attribute"
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -4723,8 +5233,12 @@
      "meaningFA": "دنبال کارآموزی علاقه‌مند به فن‌آوری می‌گردیم.",
      "meaningEN": "We are looking for an apprentice interested in technology.",
      "noteDE": "erweitertes Attribut",
-     "noteFA": "صفت گسترده",
-     "noteEN": "extended attribute"
+     "note": [
+      {
+       "fa": "صفت گسترده",
+       "en": "extended attribute"
+      }
+     ]
     }
    ],
    "tables": [
@@ -4973,8 +5487,17 @@
      "meaningFA": "عشقش به طبیعت از کودکی شروع شد.",
      "meaningEN": "His love of nature began in childhood.",
      "noteDE": "die Liebe zu + Dativ",
-     "noteFA": "die Liebe zu + Dativ",
-     "noteEN": "die Liebe zu + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Liebe zu",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -4982,8 +5505,17 @@
      "meaningFA": "آرزوی داشتن خانه‌ی خود قابل درک است.",
      "meaningEN": "The wish for a flat of one's own is understandable.",
      "noteDE": "der Wunsch nach + Dativ",
-     "noteFA": "der Wunsch nach + Dativ",
-     "noteEN": "der Wunsch nach + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "der Wunsch nach",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -4991,8 +5523,17 @@
      "meaningFA": "هوا بر حال ما تأثیر زیادی دارد.",
      "meaningEN": "The weather has a great influence on our mood.",
      "noteDE": "der Einfluss auf + Akkusativ",
-     "noteFA": "der Einfluss auf + Akkusativ",
-     "noteEN": "der Einfluss auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "der Einfluss auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -5000,8 +5541,17 @@
      "meaningFA": "انتقاد از دولت بیشتر می‌شود.",
      "meaningEN": "Criticism of the government is growing louder.",
      "noteDE": "die Kritik an + Dativ",
-     "noteFA": "die Kritik an + Dativ",
-     "noteEN": "die Kritik an + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Kritik an",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -5009,8 +5559,17 @@
      "meaningFA": "بعد از دیدار با خاله‌اش خسته بود.",
      "meaningEN": "She was tired after visiting her aunt.",
      "noteDE": "der Besuch bei + Dativ",
-     "noteFA": "der Besuch bei + Dativ",
-     "noteEN": "der Besuch bei + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "der Besuch bei",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -5018,8 +5577,17 @@
      "meaningFA": "نیاز به نیروی پرستاری بیشتر می‌شود.",
      "meaningEN": "The need for nursing staff is rising.",
      "noteDE": "der Bedarf an + Dativ",
-     "noteFA": "der Bedarf an + Dativ",
-     "noteEN": "der Bedarf an + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "der Bedarf an",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -5265,8 +5833,12 @@
      "meaningFA": "ترس بچه‌ها از سگ زیاد است.",
      "meaningEN": "The children's fear of the dog is great.",
      "noteDE": "Genitiv + Präposition",
-     "noteFA": "Genitiv + حرف اضافه",
-     "noteEN": "genitive + preposition"
+     "note": [
+      {
+       "fa": "Genitiv + حرف اضافه",
+       "en": "genitive + preposition"
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -5274,8 +5846,12 @@
      "meaningFA": "شرکت او در جلسه مهم است.",
      "meaningEN": "His participation in the meeting is important.",
      "noteDE": "Possessivartikel",
-     "noteFA": "صفت ملکی",
-     "noteEN": "possessive article"
+     "note": [
+      {
+       "fa": "صفت ملکی",
+       "en": "possessive article"
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -5283,8 +5859,17 @@
      "meaningFA": "به خاطر حساسیتش به مغزها کیک نمی‌خورد.",
      "meaningEN": "Because of her nut allergy she doesn't eat cake.",
      "noteDE": "wegen + Genitiv",
-     "noteFA": "wegen + Genitiv",
-     "noteEN": "wegen + Genitiv"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "wegen",
+         "fa": "با Genitiv",
+         "en": "with the genitive"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -5292,8 +5877,17 @@
      "meaningFA": "بعد از جدایی از شوهرش اسباب‌کشی کرد.",
      "meaningEN": "After separating from her husband she moved.",
      "noteDE": "nach + Dativ",
-     "noteFA": "nach + Dativ",
-     "noteEN": "nach + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "nach",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -5301,8 +5895,17 @@
      "meaningFA": "با وجود علاقه‌اش به پزشکی، حقوق می‌خواند.",
      "meaningEN": "Despite his interest in medicine he is studying law.",
      "noteDE": "trotz + Genitiv",
-     "noteFA": "trotz + Genitiv",
-     "noteEN": "trotz + Genitiv"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "trotz",
+         "fa": "با Genitiv",
+         "en": "with the genitive"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -5310,8 +5913,12 @@
      "meaningFA": "امید خانواده به پیدا کردن خانه بیشتر می‌شود.",
      "meaningEN": "The family's hope of finding a flat is growing.",
      "noteDE": "Genitiv + Präposition",
-     "noteFA": "Genitiv + حرف اضافه",
-     "noteEN": "genitive + preposition"
+     "note": [
+      {
+       "fa": "Genitiv + حرف اضافه",
+       "en": "genitive + preposition"
+      }
+     ]
     }
    ],
    "tables": [
@@ -5636,8 +6243,17 @@
      "meaningFA": "خیلی‌ها به فن‌آوری جدید بدگمان‌اند.",
      "meaningEN": "Many people are suspicious of the new technology.",
      "noteDE": "misstrauisch gegenüber + Dativ",
-     "noteFA": "misstrauisch gegenüber + Dativ",
-     "noteEN": "misstrauisch gegenüber + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "misstrauisch gegenüber",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -5645,8 +6261,17 @@
      "meaningFA": "هر کارمندی حق مرخصی با حقوق دارد.",
      "meaningEN": "Every employee is entitled to paid holiday.",
      "noteDE": "der Anspruch auf + Akkusativ",
-     "noteFA": "der Anspruch auf + Akkusativ",
-     "noteEN": "der Anspruch auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "der Anspruch auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -5654,8 +6279,17 @@
      "meaningFA": "کمبود نیروی پرستاری مشکل بزرگی است.",
      "meaningEN": "The shortage of nursing staff is a big problem.",
      "noteDE": "der Mangel an + Dativ",
-     "noteFA": "der Mangel an + Dativ",
-     "noteEN": "der Mangel an + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "der Mangel an",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -5663,8 +6297,17 @@
      "meaningFA": "عدس سرشار از آهن است.",
      "meaningEN": "Lentils are rich in iron.",
      "noteDE": "reich an + Dativ",
-     "noteFA": "reich an + Dativ",
-     "noteEN": "reich an + Dativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "reich an",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -5672,8 +6315,17 @@
      "meaningFA": "شهروندان از این تصمیم خشمگین‌اند.",
      "meaningEN": "The citizens are outraged at the decision.",
      "noteDE": "empört über + Akkusativ",
-     "noteFA": "empört über + Akkusativ",
-     "noteEN": "empört über + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "empört über",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-6",
@@ -5681,8 +6333,17 @@
      "meaningFA": "تخصص گرفتنش در بیماری‌های کودکان درست بود.",
      "meaningEN": "Her specialization in childhood diseases was the right choice.",
      "noteDE": "die Spezialisierung auf + Akkusativ",
-     "noteFA": "die Spezialisierung auf + Akkusativ",
-     "noteEN": "die Spezialisierung auf + Akkusativ"
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "die Spezialisierung auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -5816,8 +6477,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "'für' verlangt immer den Akkusativ.",
-   "explanationAfterAnswerFA": "«für» همیشه به Akkusativ نیاز دارد.",
-   "explanationAfterAnswerEN": "'für' always requires the accusative."
+   "erklaerung": [
+    {
+     "fa": "«für» همیشه به Akkusativ نیاز دارد.",
+     "en": "'für' always requires the accusative."
+    }
+   ]
   },
   {
    "id": "ex-akkpraep-2",
@@ -5836,8 +6501,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'durch' + Akkusativ zeigt eine Bewegung hindurch.",
-   "explanationAfterAnswerFA": "«durch» + Akkusativ حرکت از میان چیزی را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'durch' + accusative indicates movement through something."
+   "erklaerung": [
+    {
+     "fa": "«durch» + Akkusativ حرکت از میان چیزی را نشان می‌دهد.",
+     "en": "'durch' + accusative indicates movement through something."
+    }
+   ]
   },
   {
    "id": "ex-akkpraep-3",
@@ -5864,8 +6533,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Diese Präpositionen verlangen immer Akkusativ.",
-   "explanationAfterAnswerFA": "این حروف‌اضافه همیشه به Akkusativ نیاز دارند.",
-   "explanationAfterAnswerEN": "These prepositions always require the accusative."
+   "erklaerung": [
+    {
+     "fa": "این حروف‌اضافه همیشه به Akkusativ نیاز دارند.",
+     "en": "These prepositions always require the accusative."
+    }
+   ]
   },
   {
    "id": "ex-akkpraep-4",
@@ -5886,8 +6559,12 @@
     "correctSentence": "Ich trinke Kaffee ohne Zucker."
    },
    "explanationAfterAnswerDE": "'ohne' + Akkusativ (hier ohne Artikel bei unzählbarem Nomen).",
-   "explanationAfterAnswerFA": "«ohne» + Akkusativ (اینجا بدون آرتیکل چون اسم غیرقابل‌شمارش است).",
-   "explanationAfterAnswerEN": "'ohne' + accusative (here without an article for the uncountable noun)."
+   "erklaerung": [
+    {
+     "fa": "«ohne» + Akkusativ (اینجا بدون آرتیکل چون اسم غیرقابل‌شمارش است).",
+     "en": "'ohne' + accusative (here without an article for the uncountable noun)."
+    }
+   ]
   },
   {
    "id": "ex-datpraep-1",
@@ -5907,8 +6584,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'aus' + Dativ zeigt eine Herkunft an.",
-   "explanationAfterAnswerFA": "«aus» + Dativ اصلیت را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'aus' + dative indicates origin."
+   "erklaerung": [
+    {
+     "fa": "«aus» + Dativ اصلیت را نشان می‌دهد.",
+     "en": "'aus' + dative indicates origin."
+    }
+   ]
   },
   {
    "id": "ex-datpraep-2",
@@ -5927,8 +6608,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'mit' + Dativ zeigt ein Mittel/Werkzeug an.",
-   "explanationAfterAnswerFA": "«mit» + Dativ وسیله را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'mit' + dative indicates a means/tool."
+   "erklaerung": [
+    {
+     "fa": "«mit» + Dativ وسیله را نشان می‌دهد.",
+     "en": "'mit' + dative indicates a means/tool."
+    }
+   ]
   },
   {
    "id": "ex-datpraep-3",
@@ -5955,8 +6640,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Diese Präpositionen verlangen immer Dativ.",
-   "explanationAfterAnswerFA": "این حروف‌اضافه همیشه به Dativ نیاز دارند.",
-   "explanationAfterAnswerEN": "These prepositions always require the dative."
+   "erklaerung": [
+    {
+     "fa": "این حروف‌اضافه همیشه به Dativ نیاز دارند.",
+     "en": "These prepositions always require the dative."
+    }
+   ]
   },
   {
    "id": "ex-datpraep-4",
@@ -5978,8 +6667,12 @@
     "correctSentence": "Nach dem Essen gehen wir spazieren."
    },
    "explanationAfterAnswerDE": "'nach' + Dativ zeigt eine zeitliche Abfolge an.",
-   "explanationAfterAnswerFA": "«nach» + Dativ ترتیب زمانی را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'nach' + dative indicates a sequence in time."
+   "erklaerung": [
+    {
+     "fa": "«nach» + Dativ ترتیب زمانی را نشان می‌دهد.",
+     "en": "'nach' + dative indicates a sequence in time."
+    }
+   ]
   },
   {
    "id": "ex-wechsel-1",
@@ -5999,8 +6692,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Bewegung (wohin?) → Akkusativ: 'den Tisch'.",
-   "explanationAfterAnswerFA": "حرکت (به کجا؟) → Akkusativ: «den Tisch».",
-   "explanationAfterAnswerEN": "Motion (where to?) → accusative: 'den Tisch'."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "auf den Tisch",
+       "fa": "حرکت (به کجا؟): Akkusativ",
+       "en": "motion (where to?): accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wechsel-2",
@@ -6019,8 +6721,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Position (wo?) → Dativ: 'dem Tisch'.",
-   "explanationAfterAnswerFA": "موقعیت (کجا؟) → Dativ: «dem Tisch».",
-   "explanationAfterAnswerEN": "Position (where?) → dative: 'dem Tisch'."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "auf dem Tisch",
+       "fa": "موقعیت (کجا؟): Dativ",
+       "en": "position (where?): dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wechsel-3",
@@ -6038,8 +6749,17 @@
     "correctAnswer": "Wir hängen das Bild an die Wand."
    },
    "explanationAfterAnswerDE": "Bewegung → Akkusativ: 'die Wand'.",
-   "explanationAfterAnswerFA": "حرکت → Akkusativ: «die Wand».",
-   "explanationAfterAnswerEN": "Motion → accusative: 'die Wand'."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "an die Wand",
+       "fa": "حرکت (به کجا؟): Akkusativ",
+       "en": "motion (where to?): accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wechsel-4",
@@ -6062,8 +6782,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Dies ist die Grundregel der Wechselpräpositionen.",
-   "explanationAfterAnswerFA": "این قاعدهٔ پایهٔ حروف‌اضافهٔ دوگانه است.",
-   "explanationAfterAnswerEN": "This is the basic rule of two-way prepositions."
+   "erklaerung": [
+    {
+     "fa": "این قاعدهٔ پایهٔ حروف‌اضافهٔ دوگانه است.",
+     "en": "This is the basic rule of two-way prepositions."
+    }
+   ]
   },
   {
    "id": "ex-poswp-1",
@@ -6083,8 +6807,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Wo? ⇒ Dativ: der Garten – in dem Garten.",
-   "explanationAfterAnswerFA": "Wo? ⇐ Dativ: der Garten – in dem Garten.",
-   "explanationAfterAnswerEN": "Wo? ⇒ dative: der Garten – in dem Garten."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Garten · in dem Garten",
+       "fa": "Wo? پس Dativ",
+       "en": "Wo? so dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswp-2",
@@ -6104,8 +6837,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Wohin? in + das = ins.",
-   "explanationAfterAnswerFA": "Wohin? ⇐ in + das = ins.",
-   "explanationAfterAnswerEN": "Wohin? in + das = ins."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ins",
+       "fa": "Wohin? پس in + das",
+       "en": "Wohin? so in + das"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswp-3",
@@ -6124,8 +6866,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Wohin? ⇒ Akkusativ: unter den Tisch.",
-   "explanationAfterAnswerFA": "Wohin? ⇐ Akkusativ: unter den Tisch.",
-   "explanationAfterAnswerEN": "Wohin? ⇒ accusative: unter den Tisch."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "unter den Tisch",
+       "fa": "Wohin? پس Akkusativ",
+       "en": "Wohin? so accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswp-4",
@@ -6144,8 +6895,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Wo? Plural Dativ: den Häusern.",
-   "explanationAfterAnswerFA": "Wo? Dativ جمع: den Häusern.",
-   "explanationAfterAnswerEN": "Wo? Dative plural: den Häusern."
+   "erklaerung": [
+    {
+     "fa": "Wo? Dativ جمع: den Häusern.",
+     "en": "Wo? Dative plural: den Häusern."
+    }
+   ]
   },
   {
    "id": "ex-poswp-5",
@@ -6176,8 +6931,22 @@
     ]
    },
    "explanationAfterAnswerDE": "ans = an das (Akkusativ) · am = an dem (Dativ).",
-   "explanationAfterAnswerFA": "ans = an das (Akkusativ) · am = an dem (Dativ).",
-   "explanationAfterAnswerEN": "ans = an das (accusative) · am = an dem (dative)."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ans",
+       "fa": "an + das: Akkusativ",
+       "en": "an + das: accusative"
+      },
+      {
+       "de": "am",
+       "fa": "an + dem: Dativ",
+       "en": "an + dem: dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswp-6",
@@ -6199,8 +6968,17 @@
     "correctSentence": "Der Arzt geht in das Zimmer."
    },
    "explanationAfterAnswerDE": "Wohin? ⇒ Akkusativ: in das Zimmer.",
-   "explanationAfterAnswerFA": "Wohin? ⇐ Akkusativ: in das Zimmer.",
-   "explanationAfterAnswerEN": "Wohin? ⇒ accusative: in das Zimmer."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "in das Zimmer",
+       "fa": "Wohin? پس Akkusativ",
+       "en": "Wohin? so accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswp-7",
@@ -6218,8 +6996,12 @@
     "correctAnswer": "Wir sind in der Stadt."
    },
    "explanationAfterAnswerDE": "Jetzt fragt man: Wo? ⇒ Dativ.",
-   "explanationAfterAnswerFA": "حالا سؤال Wo? است ⇐ Dativ.",
-   "explanationAfterAnswerEN": "Now the question is Wo? ⇒ dative."
+   "erklaerung": [
+    {
+     "fa": "حالا سؤال Wo? است، پس Dativ می‌آید.",
+     "en": "Now the question is Wo?, so the dative follows."
+    }
+   ]
   },
   {
    "id": "ex-genpraep-1",
@@ -6239,8 +7021,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "'wegen' + Genitiv drückt einen Grund aus.",
-   "explanationAfterAnswerFA": "«wegen» + Genitiv دلیل را بیان می‌کند.",
-   "explanationAfterAnswerEN": "'wegen' + genitive expresses a reason."
+   "erklaerung": [
+    {
+     "fa": "«wegen» + Genitiv دلیل را بیان می‌کند.",
+     "en": "'wegen' + genitive expresses a reason."
+    }
+   ]
   },
   {
    "id": "ex-genpraep-2",
@@ -6259,8 +7045,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'trotz' drückt einen Gegensatz aus.",
-   "explanationAfterAnswerFA": "«trotz» تضاد را بیان می‌کند.",
-   "explanationAfterAnswerEN": "'trotz' expresses a contrast."
+   "erklaerung": [
+    {
+     "fa": "«trotz» تضاد را بیان می‌کند.",
+     "en": "'trotz' expresses a contrast."
+    }
+   ]
   },
   {
    "id": "ex-genpraep-3",
@@ -6291,8 +7081,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Diese Genitivpräpositionen haben je eine eigene logische Funktion.",
-   "explanationAfterAnswerFA": "هر یک از این حروف‌اضافهٔ Genitiv کارکرد منطقی مخصوص خودش را دارد.",
-   "explanationAfterAnswerEN": "Each of these genitive prepositions has its own logical function."
+   "erklaerung": [
+    {
+     "fa": "هر یک از این حروف‌اضافهٔ Genitiv کارکرد منطقی مخصوص خودش را دارد.",
+     "en": "Each of these genitive prepositions has its own logical function."
+    }
+   ]
   },
   {
    "id": "ex-genpraep-4",
@@ -6316,8 +7110,12 @@
     "correctSentence": "Innerhalb einer Woche muss die Aufgabe fertig sein."
    },
    "explanationAfterAnswerDE": "'innerhalb' + Genitiv zeigt einen Zeitrahmen an.",
-   "explanationAfterAnswerFA": "«innerhalb» + Genitiv یک بازهٔ زمانی را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'innerhalb' + genitive indicates a time frame."
+   "erklaerung": [
+    {
+     "fa": "«innerhalb» + Genitiv یک بازهٔ زمانی را نشان می‌دهد.",
+     "en": "'innerhalb' + genitive indicates a time frame."
+    }
+   ]
   },
   {
    "id": "ex-loktemp-1",
@@ -6337,8 +7135,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'am' wird für Wochentage verwendet.",
-   "explanationAfterAnswerFA": "«am» برای روزهای هفته استفاده می‌شود.",
-   "explanationAfterAnswerEN": "'am' is used for days of the week."
+   "erklaerung": [
+    {
+     "fa": "«am» برای روزهای هفته استفاده می‌شود.",
+     "en": "'am' is used for days of the week."
+    }
+   ]
   },
   {
    "id": "ex-loktemp-2",
@@ -6357,8 +7159,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'um' wird für Uhrzeiten verwendet.",
-   "explanationAfterAnswerFA": "«um» برای ساعت استفاده می‌شود.",
-   "explanationAfterAnswerEN": "'um' is used for clock times."
+   "erklaerung": [
+    {
+     "fa": "«um» برای ساعت استفاده می‌شود.",
+     "en": "'um' is used for clock times."
+    }
+   ]
   },
   {
    "id": "ex-loktemp-3",
@@ -6389,8 +7195,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Jede temporale Präposition hat einen festen Anwendungsbereich.",
-   "explanationAfterAnswerFA": "هر حرف‌اضافهٔ زمانی حوزهٔ کاربرد ثابت خودش را دارد.",
-   "explanationAfterAnswerEN": "Each temporal preposition has a fixed area of use."
+   "erklaerung": [
+    {
+     "fa": "هر حرف‌اضافهٔ زمانی حوزهٔ کاربرد ثابت خودش را دارد.",
+     "en": "Each temporal preposition has a fixed area of use."
+    }
+   ]
   },
   {
    "id": "ex-loktemp-4",
@@ -6414,8 +7224,12 @@
     "correctSentence": "Nach der Arbeit treffen wir uns im Café."
    },
    "explanationAfterAnswerDE": "'nach' + Dativ zeigt eine zeitliche Abfolge; 'im Café' zeigt den Ort.",
-   "explanationAfterAnswerFA": "«nach» + Dativ ترتیب زمانی و «im Café» مکان را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'nach' + dative shows a time sequence; 'im Café' shows the place."
+   "erklaerung": [
+    {
+     "fa": "«nach» + Dativ ترتیب زمانی و «im Café» مکان را نشان می‌دهد.",
+     "en": "'nach' + dative shows a time sequence; 'im Café' shows the place."
+    }
+   ]
   },
   {
    "id": "ex-poswx-1",
@@ -6435,8 +7249,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "ankommen ⇒ Wo? ⇒ Dativ.",
-   "explanationAfterAnswerFA": "ankommen ⇐ Wo? ⇐ Dativ.",
-   "explanationAfterAnswerEN": "ankommen ⇒ Wo? ⇒ dative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ankommen",
+       "fa": "سؤال Wo? است، پس Dativ",
+       "en": "the question is Wo?, so dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswx-2",
@@ -6456,8 +7279,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Bewegung, aber kein neues Ziel ⇒ Dativ.",
-   "explanationAfterAnswerFA": "حرکت هست، ولی مقصد تازه نیست ⇐ Dativ.",
-   "explanationAfterAnswerEN": "Movement, but no new destination ⇒ dative."
+   "erklaerung": [
+    {
+     "fa": "حرکت هست، ولی مقصد تازه نیست. پس Dativ می‌آید.",
+     "en": "There is movement, but no new destination. So the dative follows."
+    }
+   ]
   },
   {
    "id": "ex-poswx-3",
@@ -6477,8 +7304,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Wann? ⇒ Dativ: vor einer Woche.",
-   "explanationAfterAnswerFA": "Wann? ⇐ Dativ: vor einer Woche.",
-   "explanationAfterAnswerEN": "Wann? ⇒ dative: vor einer Woche."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "vor einer Woche",
+       "fa": "Wann? پس Dativ",
+       "en": "Wann? so dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswx-4",
@@ -6497,8 +7333,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Ziel ⇒ Akkusativ: in die Küche.",
-   "explanationAfterAnswerFA": "مقصد ⇐ Akkusativ: in die Küche.",
-   "explanationAfterAnswerEN": "Destination ⇒ accusative: in die Küche."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "in die Küche",
+       "fa": "مقصد: Akkusativ",
+       "en": "destination: accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswx-5",
@@ -6517,8 +7362,17 @@
     ]
    },
    "explanationAfterAnswerDE": "parken ⇒ Wo? ⇒ Dativ.",
-   "explanationAfterAnswerFA": "parken ⇐ Wo? ⇐ Dativ.",
-   "explanationAfterAnswerEN": "parken ⇒ Wo? ⇒ dative."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "parken",
+       "fa": "سؤال Wo? است، پس Dativ",
+       "en": "the question is Wo?, so dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswx-6",
@@ -6549,8 +7403,27 @@
     ]
    },
    "explanationAfterAnswerDE": "Ziel: Akkusativ · Ort und Zeit: Dativ · warten auf: lernen.",
-   "explanationAfterAnswerFA": "مقصد: Akkusativ · مکان و زمان: Dativ · warten auf: یاد گرفتنی.",
-   "explanationAfterAnswerEN": "Destination: accusative · place and time: dative · warten auf: learn it."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Akkusativ",
+       "fa": "برای مقصد",
+       "en": "for a destination"
+      },
+      {
+       "de": "Dativ",
+       "fa": "برای مکان و زمان",
+       "en": "for place and time"
+      },
+      {
+       "de": "warten auf",
+       "fa": "باید حفظ کرد",
+       "en": "learn by heart"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswx-7",
@@ -6568,8 +7441,17 @@
     "correctAnswer": "Der Hund läuft in dem Garten."
    },
    "explanationAfterAnswerDE": "Wo? ⇒ in dem Garten (kurz: im Garten)",
-   "explanationAfterAnswerFA": "Wo? ⇐ in dem Garten (کوتاه: im Garten)",
-   "explanationAfterAnswerEN": "Wo? ⇒ in dem Garten (short: im Garten)"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "im Garten",
+       "fa": "Wo? پس in + dem",
+       "en": "Wo? so in + dem"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswx-8",
@@ -6587,8 +7469,17 @@
     "correctAnswer": "Das Konzert ist in einer Woche."
    },
    "explanationAfterAnswerDE": "Wann? ⇒ Dativ: in einer Woche",
-   "explanationAfterAnswerFA": "Wann? ⇐ Dativ: in einer Woche",
-   "explanationAfterAnswerEN": "Wann? ⇒ dative: in einer Woche"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "in einer Woche",
+       "fa": "Wann? پس Dativ",
+       "en": "Wann? so dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-poswx-9",
@@ -6611,8 +7502,21 @@
     "correctSentence": "Das Flugzeug ist auf der Autobahn gelandet."
    },
    "explanationAfterAnswerDE": "landen ⇒ Wo? ⇒ Dativ, Partizip am Ende.",
-   "explanationAfterAnswerFA": "landen ⇐ Wo? ⇐ Dativ، Partizip آخر جمله.",
-   "explanationAfterAnswerEN": "landen ⇒ Wo? ⇒ dative, participle at the end."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "landen",
+       "fa": "سؤال Wo? است، پس Dativ",
+       "en": "the question is Wo?, so dative"
+      }
+     ]
+    },
+    {
+     "fa": "شکل Partizip آخر جمله می‌آید.",
+     "en": "The participle goes to the end."
+    }
+   ]
   },
   {
    "id": "ex-adjpr-1",
@@ -6632,8 +7536,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "zufrieden mit + Dativ",
-   "explanationAfterAnswerFA": "zufrieden mit + Dativ",
-   "explanationAfterAnswerEN": "zufrieden mit + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zufrieden mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjpr-2",
@@ -6653,8 +7566,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "stolz auf + Akkusativ",
-   "explanationAfterAnswerFA": "stolz auf + Akkusativ",
-   "explanationAfterAnswerEN": "stolz auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "stolz auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjpr-3",
@@ -6674,8 +7596,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "verliebt in + Akkusativ",
-   "explanationAfterAnswerFA": "verliebt in + Akkusativ",
-   "explanationAfterAnswerEN": "verliebt in + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "verliebt in",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjpr-4",
@@ -6694,8 +7625,17 @@
     ]
    },
    "explanationAfterAnswerDE": "wütend auf + Akkusativ",
-   "explanationAfterAnswerFA": "wütend auf + Akkusativ",
-   "explanationAfterAnswerEN": "wütend auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wütend auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjpr-5",
@@ -6714,8 +7654,17 @@
     ]
    },
    "explanationAfterAnswerDE": "dankbar für + Akkusativ",
-   "explanationAfterAnswerFA": "dankbar für + Akkusativ",
-   "explanationAfterAnswerEN": "dankbar für + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "dankbar für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjpr-6",
@@ -6734,8 +7683,22 @@
     ]
    },
    "explanationAfterAnswerDE": "fertig mit + Dativ: das Putzen ⇒ dem Putzen",
-   "explanationAfterAnswerFA": "fertig mit + Dativ: das Putzen ⇐ dem Putzen",
-   "explanationAfterAnswerEN": "fertig mit + Dativ: das Putzen ⇒ dem Putzen"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "fertig mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "das Putzen · dem Putzen",
+       "fa": "در Dativ",
+       "en": "in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjpr-7",
@@ -6770,8 +7733,37 @@
     ]
    },
    "explanationAfterAnswerDE": "verheiratet mit · böse auf · froh über · interessiert an · dankbar für",
-   "explanationAfterAnswerFA": "verheiratet mit · böse auf · froh über · interessiert an · dankbar für",
-   "explanationAfterAnswerEN": "verheiratet mit · böse auf · froh über · interessiert an · dankbar für"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "verheiratet mit",
+       "fa": "همسرِ",
+       "en": "married to"
+      },
+      {
+       "de": "böse auf",
+       "fa": "عصبانی از (نه von)",
+       "en": "angry with"
+      },
+      {
+       "de": "froh über",
+       "fa": "خوشحال از",
+       "en": "glad about"
+      },
+      {
+       "de": "interessiert an",
+       "fa": "Dativ می‌گیرد",
+       "en": "takes the dative"
+      },
+      {
+       "de": "dankbar für",
+       "fa": "سپاسگزار بابت",
+       "en": "grateful for"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjpr-8",
@@ -6792,8 +7784,17 @@
     "correctSentence": "Worauf bist du so stolz?"
    },
    "explanationAfterAnswerDE": "stolz auf ⇒ worauf",
-   "explanationAfterAnswerFA": "stolz auf ⇒ worauf",
-   "explanationAfterAnswerEN": "stolz auf ⇒ worauf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "stolz auf · worauf",
+       "fa": "کلمه‌ی سؤالی",
+       "en": "question word"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjpr-9",
@@ -6814,8 +7815,22 @@
     "correctSentence": "Auf wen bist du böse?"
    },
    "explanationAfterAnswerDE": "böse auf + Akkusativ ⇒ auf wen",
-   "explanationAfterAnswerFA": "böse auf + Akkusativ ⇒ auf wen",
-   "explanationAfterAnswerEN": "böse auf + Akkusativ ⇒ auf wen"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "böse auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "auf wen",
+       "fa": "Akkusativ",
+       "en": "accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjpr-10",
@@ -6833,8 +7848,22 @@
     "correctAnswer": "Ich bin stolz auf meinen Bruder."
    },
    "explanationAfterAnswerDE": "stolz auf + Akkusativ: mein Bruder ⇒ meinen Bruder",
-   "explanationAfterAnswerFA": "stolz auf + Akkusativ: mein Bruder ⇐ meinen Bruder",
-   "explanationAfterAnswerEN": "stolz auf + Akkusativ: mein Bruder ⇒ meinen Bruder"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "stolz auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "mein Bruder · meinen Bruder",
+       "fa": "در Akkusativ",
+       "en": "in the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nompr-1",
@@ -6854,8 +7883,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "die Antwort auf + Akkusativ",
-   "explanationAfterAnswerFA": "die Antwort auf + Akkusativ",
-   "explanationAfterAnswerEN": "die Antwort auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Antwort auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nompr-2",
@@ -6875,8 +7913,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "die Angst vor + Dativ",
-   "explanationAfterAnswerFA": "die Angst vor + Dativ",
-   "explanationAfterAnswerEN": "die Angst vor + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Angst vor",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nompr-3",
@@ -6896,8 +7943,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "Lust auf + Akkusativ",
-   "explanationAfterAnswerFA": "Lust auf + Akkusativ",
-   "explanationAfterAnswerEN": "Lust auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Lust auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nompr-4",
@@ -6916,8 +7972,17 @@
     ]
    },
    "explanationAfterAnswerDE": "das Interesse an + Dativ",
-   "explanationAfterAnswerFA": "das Interesse an + Dativ",
-   "explanationAfterAnswerEN": "das Interesse an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "das Interesse an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nompr-5",
@@ -6936,8 +8001,22 @@
     ]
    },
    "explanationAfterAnswerDE": "das Treffen mit + Dativ: die Lehrerin ⇒ der Lehrerin",
-   "explanationAfterAnswerFA": "das Treffen mit + Dativ: die Lehrerin ⇐ der Lehrerin",
-   "explanationAfterAnswerEN": "das Treffen mit + Dativ: die Lehrerin ⇒ der Lehrerin"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "das Treffen mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "die Lehrerin · der Lehrerin",
+       "fa": "در Dativ",
+       "en": "in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nompr-6",
@@ -6956,8 +8035,17 @@
     ]
    },
    "explanationAfterAnswerDE": "zu + dem Grillfest = zum Grillfest",
-   "explanationAfterAnswerFA": "zu + dem Grillfest = zum Grillfest",
-   "explanationAfterAnswerEN": "zu + dem Grillfest = zum Grillfest"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zum Grillfest",
+       "fa": "کوتاه‌شده‌ی zu + dem",
+       "en": "short for zu + dem"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nompr-7",
@@ -6992,8 +8080,37 @@
     ]
    },
    "explanationAfterAnswerDE": "der Traum von · die Suche nach · die Bitte um · die Freude über · die Hoffnung auf",
-   "explanationAfterAnswerFA": "der Traum von · die Suche nach · die Bitte um · die Freude über · die Hoffnung auf",
-   "explanationAfterAnswerEN": "der Traum von · die Suche nach · die Bitte um · die Freude über · die Hoffnung auf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Traum von",
+       "fa": "رؤیای",
+       "en": "the dream of"
+      },
+      {
+       "de": "die Suche nach",
+       "fa": "جست‌وجوی",
+       "en": "the search for"
+      },
+      {
+       "de": "die Bitte um",
+       "fa": "درخواستِ",
+       "en": "the request for"
+      },
+      {
+       "de": "die Freude über",
+       "fa": "خوشحالی از",
+       "en": "joy about"
+      },
+      {
+       "de": "die Hoffnung auf",
+       "fa": "امید به",
+       "en": "hope of"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nompr-8",
@@ -7016,8 +8133,17 @@
     "correctSentence": "Der Traum von einer Weltreise ist alt."
    },
    "explanationAfterAnswerDE": "der Traum von + Dativ",
-   "explanationAfterAnswerFA": "der Traum von + Dativ",
-   "explanationAfterAnswerEN": "der Traum von + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Traum von",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nompr-9",
@@ -7040,8 +8166,17 @@
     "correctSentence": "Die Suche nach dem Schlüssel dauert lange."
    },
    "explanationAfterAnswerDE": "die Suche nach + Dativ",
-   "explanationAfterAnswerFA": "die Suche nach + Dativ",
-   "explanationAfterAnswerEN": "die Suche nach + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Suche nach",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nompr-10",
@@ -7059,8 +8194,22 @@
     "correctAnswer": "Ich habe Angst vor dem Zahnarzt."
    },
    "explanationAfterAnswerDE": "die Angst vor + Dativ: der Zahnarzt ⇒ dem Zahnarzt",
-   "explanationAfterAnswerFA": "die Angst vor + Dativ: der Zahnarzt ⇐ dem Zahnarzt",
-   "explanationAfterAnswerEN": "die Angst vor + Dativ: der Zahnarzt ⇒ dem Zahnarzt"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Angst vor",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "der Zahnarzt · dem Zahnarzt",
+       "fa": "در Dativ",
+       "en": "in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfgl-1",
@@ -7080,8 +8229,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "sich erinnern an ⇒ die Erinnerung an",
-   "explanationAfterAnswerFA": "sich erinnern an ⇐ die Erinnerung an",
-   "explanationAfterAnswerEN": "sich erinnern an ⇒ die Erinnerung an"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich erinnern an · die Erinnerung an",
+       "fa": "همان حرف اضافه",
+       "en": "the same preposition"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfgl-2",
@@ -7101,8 +8259,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "teilnehmen an ⇒ die Teilnahme an",
-   "explanationAfterAnswerFA": "teilnehmen an ⇐ die Teilnahme an",
-   "explanationAfterAnswerEN": "teilnehmen an ⇒ die Teilnahme an"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "teilnehmen an · die Teilnahme an",
+       "fa": "همان حرف اضافه",
+       "en": "the same preposition"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfgl-3",
@@ -7122,8 +8289,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "sein + Adjektiv ⇒ abhängig",
-   "explanationAfterAnswerFA": "sein + صفت ⇐ abhängig",
-   "explanationAfterAnswerEN": "sein + adjective ⇒ abhängig"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "abhängig",
+       "fa": "sein + صفت",
+       "en": "sein + adjective"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfgl-4",
@@ -7142,8 +8318,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Partizip als Adjektiv",
-   "explanationAfterAnswerFA": "Partizip به‌جای صفت",
-   "explanationAfterAnswerEN": "participle as adjective"
+   "erklaerung": [
+    {
+     "fa": "Partizip به‌جای صفت",
+     "en": "participle as adjective"
+    }
+   ]
   },
   {
    "id": "ex-wfgl-5",
@@ -7162,8 +8342,17 @@
     ]
    },
    "explanationAfterAnswerDE": "hoffen auf ⇒ die Hoffnung auf",
-   "explanationAfterAnswerFA": "hoffen auf ⇐ die Hoffnung auf",
-   "explanationAfterAnswerEN": "hoffen auf ⇒ die Hoffnung auf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "hoffen auf · die Hoffnung auf",
+       "fa": "همان حرف اضافه",
+       "en": "the same preposition"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfgl-6",
@@ -7182,8 +8371,17 @@
     ]
    },
    "explanationAfterAnswerDE": "danken für ⇒ der Dank für",
-   "explanationAfterAnswerFA": "danken für ⇐ der Dank für",
-   "explanationAfterAnswerEN": "danken für ⇒ der Dank für"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "danken für · der Dank für",
+       "fa": "همان حرف اضافه",
+       "en": "the same preposition"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfgl-7",
@@ -7218,8 +8416,37 @@
     ]
    },
    "explanationAfterAnswerDE": "der Ärger über · der Gedanke an · die Bitte um · die Trennung von · die Teilnahme an",
-   "explanationAfterAnswerFA": "der Ärger über · der Gedanke an · die Bitte um · die Trennung von · die Teilnahme an",
-   "explanationAfterAnswerEN": "der Ärger über · der Gedanke an · die Bitte um · die Trennung von · die Teilnahme an"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Ärger über",
+       "fa": "اسم",
+       "en": "noun"
+      },
+      {
+       "de": "der Gedanke an",
+       "fa": "فکرِ",
+       "en": "the thought of"
+      },
+      {
+       "de": "die Bitte um",
+       "fa": "درخواستِ",
+       "en": "the request for"
+      },
+      {
+       "de": "die Trennung von",
+       "fa": "جدایی از",
+       "en": "separation from"
+      },
+      {
+       "de": "die Teilnahme an",
+       "fa": "شرکت در",
+       "en": "participation in"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfgl-8",
@@ -7237,8 +8464,17 @@
     "correctAnswer": "Ich bin verärgert über den Fehler."
    },
    "explanationAfterAnswerDE": "sich ärgern über ⇒ verärgert über",
-   "explanationAfterAnswerFA": "sich ärgern über ⇐ verärgert über",
-   "explanationAfterAnswerEN": "sich ärgern über ⇒ verärgert über"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich ärgern über · verärgert über",
+       "fa": "همان حرف اضافه",
+       "en": "the same preposition"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfgl-9",
@@ -7256,8 +8492,17 @@
     "correctAnswer": "Sie ist mit einem Projekt beschäftigt."
    },
    "explanationAfterAnswerDE": "sich beschäftigen mit ⇒ beschäftigt mit",
-   "explanationAfterAnswerFA": "sich beschäftigen mit ⇐ beschäftigt mit",
-   "explanationAfterAnswerEN": "sich beschäftigen mit ⇒ beschäftigt mit"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich beschäftigen mit · beschäftigt mit",
+       "fa": "همان حرف اضافه",
+       "en": "the same preposition"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfgl-10",
@@ -7280,8 +8525,17 @@
     "correctSentence": "Die Freude über das Geschenk war groß."
    },
    "explanationAfterAnswerDE": "sich freuen über ⇒ die Freude über",
-   "explanationAfterAnswerFA": "sich freuen über ⇐ die Freude über",
-   "explanationAfterAnswerEN": "sich freuen über ⇒ die Freude über"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich freuen über · die Freude über",
+       "fa": "همان حرف اضافه",
+       "en": "the same preposition"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfan-1",
@@ -7301,8 +8555,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "interessiert an + Dativ",
-   "explanationAfterAnswerFA": "interessiert an + Dativ",
-   "explanationAfterAnswerEN": "interessiert an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "interessiert an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfan-2",
@@ -7322,8 +8585,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "begeistert von + Dativ",
-   "explanationAfterAnswerFA": "begeistert von + Dativ",
-   "explanationAfterAnswerEN": "begeistert von + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "begeistert von",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfan-3",
@@ -7343,8 +8615,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "sich begeistern für + Akkusativ",
-   "explanationAfterAnswerFA": "sich begeistern für + Akkusativ",
-   "explanationAfterAnswerEN": "sich begeistern für + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich begeistern für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfan-4",
@@ -7363,8 +8644,17 @@
     ]
    },
    "explanationAfterAnswerDE": "sich interessieren für + Akkusativ",
-   "explanationAfterAnswerFA": "sich interessieren für + Akkusativ",
-   "explanationAfterAnswerEN": "sich interessieren für + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich interessieren für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfan-5",
@@ -7383,8 +8673,17 @@
     ]
    },
    "explanationAfterAnswerDE": "die Einstellung zu + Dativ",
-   "explanationAfterAnswerFA": "die Einstellung zu + Dativ",
-   "explanationAfterAnswerEN": "die Einstellung zu + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Einstellung zu",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfan-6",
@@ -7403,8 +8702,17 @@
     ]
    },
    "explanationAfterAnswerDE": "die Enttäuschung über + Akkusativ",
-   "explanationAfterAnswerFA": "die Enttäuschung über + Akkusativ",
-   "explanationAfterAnswerEN": "die Enttäuschung über + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Enttäuschung über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfan-7",
@@ -7423,8 +8731,17 @@
     ]
    },
    "explanationAfterAnswerDE": "die Erwartung an + Akkusativ",
-   "explanationAfterAnswerFA": "die Erwartung an + Akkusativ",
-   "explanationAfterAnswerEN": "die Erwartung an + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Erwartung an",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfan-8",
@@ -7459,8 +8776,37 @@
     ]
    },
    "explanationAfterAnswerDE": "interessiert an · begeistert von · die Begeisterung für · die Einstellung zu · die Enttäuschung über",
-   "explanationAfterAnswerFA": "interessiert an · begeistert von · die Begeisterung für · die Einstellung zu · die Enttäuschung über",
-   "explanationAfterAnswerEN": "interessiert an · begeistert von · die Begeisterung für · die Einstellung zu · die Enttäuschung über"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "interessiert an",
+       "fa": "Dativ می‌گیرد",
+       "en": "takes the dative"
+      },
+      {
+       "de": "begeistert von",
+       "fa": "شیفته‌ی",
+       "en": "enthusiastic about"
+      },
+      {
+       "de": "die Begeisterung für",
+       "fa": "اشتیاق به",
+       "en": "enthusiasm for"
+      },
+      {
+       "de": "die Einstellung zu",
+       "fa": "نگرش به",
+       "en": "attitude to"
+      },
+      {
+       "de": "die Enttäuschung über",
+       "fa": "ناامیدی از",
+       "en": "disappointment at"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfan-9",
@@ -7478,8 +8824,22 @@
     "correctAnswer": "Ich bin an der Reise interessiert."
    },
    "explanationAfterAnswerDE": "interessiert an + Dativ: die Reise ⇒ der Reise",
-   "explanationAfterAnswerFA": "interessiert an + Dativ: die Reise ⇐ der Reise",
-   "explanationAfterAnswerEN": "interessiert an + Dativ: die Reise ⇒ der Reise"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "interessiert an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "die Reise · der Reise",
+       "fa": "در Dativ",
+       "en": "in the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wfan-10",
@@ -7502,8 +8862,17 @@
     "correctSentence": "Das Interesse an dem Kurs ist groß."
    },
    "explanationAfterAnswerDE": "das Interesse an + Dativ",
-   "explanationAfterAnswerFA": "das Interesse an + Dativ",
-   "explanationAfterAnswerEN": "das Interesse an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "das Interesse an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjgr-1",
@@ -7523,8 +8892,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "neidisch auf + Akkusativ",
-   "explanationAfterAnswerFA": "neidisch auf + Akkusativ",
-   "explanationAfterAnswerEN": "neidisch auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "neidisch auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjgr-2",
@@ -7544,8 +8922,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "zuständig für + Akkusativ",
-   "explanationAfterAnswerFA": "zuständig für + Akkusativ",
-   "explanationAfterAnswerEN": "zuständig für + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zuständig für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjgr-3",
@@ -7565,8 +8952,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "beliebt bei + Dativ",
-   "explanationAfterAnswerFA": "beliebt bei + Dativ",
-   "explanationAfterAnswerEN": "beliebt bei + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "beliebt bei",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjgr-4",
@@ -7586,8 +8982,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "gewöhnt an + Akkusativ",
-   "explanationAfterAnswerFA": "gewöhnt an + Akkusativ",
-   "explanationAfterAnswerEN": "gewöhnt an + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "gewöhnt an",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjgr-5",
@@ -7606,8 +9011,17 @@
     ]
    },
    "explanationAfterAnswerDE": "einverstanden mit + Dativ",
-   "explanationAfterAnswerFA": "einverstanden mit + Dativ",
-   "explanationAfterAnswerEN": "einverstanden mit + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "einverstanden mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjgr-6",
@@ -7626,8 +9040,17 @@
     ]
    },
    "explanationAfterAnswerDE": "freundlich zu + Dativ",
-   "explanationAfterAnswerFA": "freundlich zu + Dativ",
-   "explanationAfterAnswerEN": "freundlich zu + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "freundlich zu",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjgr-7",
@@ -7646,8 +9069,17 @@
     ]
    },
    "explanationAfterAnswerDE": "traurig über + Akkusativ",
-   "explanationAfterAnswerFA": "traurig über + Akkusativ",
-   "explanationAfterAnswerEN": "traurig über + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "traurig über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjgr-8",
@@ -7686,8 +9118,42 @@
     ]
    },
    "explanationAfterAnswerDE": "überzeugt von · verantwortlich für · schuld an · verwandt mit · erstaunt über · gespannt auf",
-   "explanationAfterAnswerFA": "überzeugt von · verantwortlich für · schuld an · verwandt mit · erstaunt über · gespannt auf",
-   "explanationAfterAnswerEN": "überzeugt von · verantwortlich für · schuld an · verwandt mit · erstaunt über · gespannt auf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "überzeugt von",
+       "fa": "مطمئن از، معتقد به",
+       "en": "convinced of"
+      },
+      {
+       "de": "verantwortlich für",
+       "fa": "مسئول",
+       "en": "responsible for"
+      },
+      {
+       "de": "schuld an",
+       "fa": "مقصر در",
+       "en": "to blame for"
+      },
+      {
+       "de": "verwandt mit",
+       "fa": "خویشاوندِ",
+       "en": "related to"
+      },
+      {
+       "de": "erstaunt über",
+       "fa": "متعجب از",
+       "en": "surprised at"
+      },
+      {
+       "de": "gespannt auf",
+       "fa": "مشتاق و کنجکاو برای",
+       "en": "excited to see"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjgr-9",
@@ -7708,8 +9174,17 @@
     "correctSentence": "Wofür ist diese Stadt bekannt?"
    },
    "explanationAfterAnswerDE": "bekannt für ⇒ wofür",
-   "explanationAfterAnswerFA": "bekannt für ⇐ wofür",
-   "explanationAfterAnswerEN": "bekannt für ⇒ wofür"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "bekannt für · wofür",
+       "fa": "کلمه‌ی سؤالی",
+       "en": "question word"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjgr-10",
@@ -7727,8 +9202,22 @@
     "correctAnswer": "Die Stadt ist bekannt für ihren Dom."
    },
    "explanationAfterAnswerDE": "bekannt für + Akkusativ: der Dom ⇒ ihren Dom",
-   "explanationAfterAnswerFA": "bekannt für + Akkusativ: der Dom ⇐ ihren Dom",
-   "explanationAfterAnswerEN": "bekannt für + Akkusativ: der Dom ⇒ ihren Dom"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "bekannt für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "der Dom · ihren Dom",
+       "fa": "در Akkusativ",
+       "en": "in the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomgr-1",
@@ -7748,8 +9237,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "der Grund für + Akkusativ",
-   "explanationAfterAnswerFA": "der Grund für + Akkusativ",
-   "explanationAfterAnswerEN": "der Grund für + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Grund für",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomgr-2",
@@ -7769,8 +9267,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "der Bericht über + Akkusativ",
-   "explanationAfterAnswerFA": "der Bericht über + Akkusativ",
-   "explanationAfterAnswerEN": "der Bericht über + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Bericht über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomgr-3",
@@ -7790,8 +9297,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "die Erfahrung mit + Dativ",
-   "explanationAfterAnswerFA": "die Erfahrung mit + Dativ",
-   "explanationAfterAnswerEN": "die Erfahrung mit + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Erfahrung mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomgr-4",
@@ -7810,8 +9326,17 @@
     ]
    },
    "explanationAfterAnswerDE": "die Sehnsucht nach + Dativ",
-   "explanationAfterAnswerFA": "die Sehnsucht nach + Dativ",
-   "explanationAfterAnswerEN": "die Sehnsucht nach + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Sehnsucht nach",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomgr-5",
@@ -7830,8 +9355,17 @@
     ]
    },
    "explanationAfterAnswerDE": "die Erinnerung an + Akkusativ",
-   "explanationAfterAnswerFA": "die Erinnerung an + Akkusativ",
-   "explanationAfterAnswerEN": "die Erinnerung an + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Erinnerung an",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomgr-6",
@@ -7850,8 +9384,17 @@
     ]
    },
    "explanationAfterAnswerDE": "der Zweifel an + Dativ",
-   "explanationAfterAnswerFA": "der Zweifel an + Dativ",
-   "explanationAfterAnswerEN": "der Zweifel an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Zweifel an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomgr-7",
@@ -7870,8 +9413,17 @@
     ]
    },
    "explanationAfterAnswerDE": "die Warnung vor + Dativ",
-   "explanationAfterAnswerFA": "die Warnung vor + Dativ",
-   "explanationAfterAnswerEN": "die Warnung vor + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Warnung vor",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomgr-8",
@@ -7910,8 +9462,42 @@
     ]
    },
    "explanationAfterAnswerDE": "die Reaktion auf · die Bewerbung um · der Beitrag zu · der Protest gegen · der Respekt vor · die Beschwerde über",
-   "explanationAfterAnswerFA": "die Reaktion auf · die Bewerbung um · der Beitrag zu · der Protest gegen · der Respekt vor · die Beschwerde über",
-   "explanationAfterAnswerEN": "die Reaktion auf · die Bewerbung um · der Beitrag zu · der Protest gegen · der Respekt vor · die Beschwerde über"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Reaktion auf",
+       "fa": "واکنش به",
+       "en": "reaction to"
+      },
+      {
+       "de": "die Bewerbung um",
+       "fa": "درخواست کار برای",
+       "en": "application for"
+      },
+      {
+       "de": "der Beitrag zu",
+       "fa": "سهم در",
+       "en": "contribution to"
+      },
+      {
+       "de": "der Protest gegen",
+       "fa": "اعتراض به",
+       "en": "protest against"
+      },
+      {
+       "de": "der Respekt vor",
+       "fa": "احترام به",
+       "en": "respect for"
+      },
+      {
+       "de": "die Beschwerde über",
+       "fa": "شکایت از",
+       "en": "complaint about"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomgr-9",
@@ -7934,8 +9520,17 @@
     "correctSentence": "Die Vorbereitung auf die Prüfung dauert Monate."
    },
    "explanationAfterAnswerDE": "die Vorbereitung auf + Akkusativ",
-   "explanationAfterAnswerFA": "die Vorbereitung auf + Akkusativ",
-   "explanationAfterAnswerEN": "die Vorbereitung auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Vorbereitung auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomgr-10",
@@ -7953,8 +9548,22 @@
     "correctAnswer": "Das ist die Antwort auf den Brief."
    },
    "explanationAfterAnswerDE": "die Antwort auf + Akkusativ: der Brief ⇒ den Brief",
-   "explanationAfterAnswerFA": "die Antwort auf + Akkusativ: der Brief ⇐ den Brief",
-   "explanationAfterAnswerEN": "die Antwort auf + Akkusativ: der Brief ⇒ den Brief"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Antwort auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "der Brief · den Brief",
+       "fa": "در Akkusativ",
+       "en": "in the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nadass-1",
@@ -7974,8 +9583,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "die Angst vor ⇒ wovor",
-   "explanationAfterAnswerFA": "die Angst vor ⇐ wovor",
-   "explanationAfterAnswerEN": "die Angst vor ⇒ wovor"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Angst vor · wovor",
+       "fa": "کلمه‌ی سؤالی",
+       "en": "question word"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nadass-2",
@@ -7995,8 +9613,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "Person + Dativ ⇒ mit wem",
-   "explanationAfterAnswerFA": "آدم + Dativ ⇐ mit wem",
-   "explanationAfterAnswerEN": "person + dative ⇒ mit wem"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "mit wem",
+       "fa": "آدم + Dativ",
+       "en": "person + dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nadass-3",
@@ -8016,8 +9643,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "stolz auf ⇒ darauf",
-   "explanationAfterAnswerFA": "stolz auf ⇐ darauf",
-   "explanationAfterAnswerEN": "stolz auf ⇒ darauf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "stolz auf · darauf",
+       "fa": "قبل از جمله‌ی بعدی",
+       "en": "before the clause that follows"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nadass-4",
@@ -8036,8 +9672,17 @@
     ]
    },
    "explanationAfterAnswerDE": "schuld an ⇒ daran",
-   "explanationAfterAnswerFA": "schuld an ⇐ daran",
-   "explanationAfterAnswerEN": "schuld an ⇒ daran"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "schuld an · daran",
+       "fa": "قبل از جمله‌ی بعدی",
+       "en": "before the clause that follows"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nadass-5",
@@ -8056,8 +9701,17 @@
     ]
    },
    "explanationAfterAnswerDE": "einverstanden mit ⇒ damit",
-   "explanationAfterAnswerFA": "einverstanden mit ⇐ damit",
-   "explanationAfterAnswerEN": "einverstanden mit ⇒ damit"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "einverstanden mit · damit",
+       "fa": "قبل از جمله‌ی بعدی",
+       "en": "before the clause that follows"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nadass-6",
@@ -8076,8 +9730,17 @@
     ]
    },
    "explanationAfterAnswerDE": "überzeugt davon, dass …",
-   "explanationAfterAnswerFA": "überzeugt davon, dass …",
-   "explanationAfterAnswerEN": "überzeugt davon, dass …"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "überzeugt davon, dass …",
+       "fa": "این‌ها با هم می‌آیند",
+       "en": "these go together"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nadass-7",
@@ -8108,8 +9771,32 @@
     ]
    },
    "explanationAfterAnswerDE": "Angst vor · gewöhnt an · verantwortlich für · zufrieden mit",
-   "explanationAfterAnswerFA": "Angst vor · gewöhnt an · verantwortlich für · zufrieden mit",
-   "explanationAfterAnswerEN": "Angst vor · gewöhnt an · verantwortlich für · zufrieden mit"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Angst vor",
+       "fa": "Dativ می‌گیرد",
+       "en": "takes the dative"
+      },
+      {
+       "de": "gewöhnt an",
+       "fa": "عادت‌کرده به",
+       "en": "used to"
+      },
+      {
+       "de": "verantwortlich für",
+       "fa": "مسئول",
+       "en": "responsible for"
+      },
+      {
+       "de": "zufrieden mit",
+       "fa": "راضی از",
+       "en": "satisfied with"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nadass-8",
@@ -8127,8 +9814,17 @@
     "correctAnswer": "Ich bin froh darüber, dass du anrufst."
    },
    "explanationAfterAnswerDE": "froh über ⇒ darüber, dass …",
-   "explanationAfterAnswerFA": "froh über ⇐ darüber, dass …",
-   "explanationAfterAnswerEN": "froh über ⇒ darüber, dass …"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "froh über · darüber, dass …",
+       "fa": "قبل از جمله‌ی بعدی",
+       "en": "before the clause that follows"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nadass-9",
@@ -8146,8 +9842,17 @@
     "correctAnswer": "Er hat Angst davor, zu fliegen."
    },
    "explanationAfterAnswerDE": "Angst vor ⇒ davor, … zu …",
-   "explanationAfterAnswerFA": "Angst vor ⇐ davor, … zu …",
-   "explanationAfterAnswerEN": "Angst vor ⇒ davor, … zu …"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Angst vor · davor, … zu …",
+       "fa": "قبل از جمله‌ی بعدی",
+       "en": "before the clause that follows"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nadass-10",
@@ -8169,8 +9874,17 @@
     "correctSentence": "Worauf bist du am meisten stolz?"
    },
    "explanationAfterAnswerDE": "stolz auf ⇒ worauf",
-   "explanationAfterAnswerFA": "stolz auf ⇐ worauf",
-   "explanationAfterAnswerEN": "stolz auf ⇒ worauf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "stolz auf · worauf",
+       "fa": "کلمه‌ی سؤالی",
+       "en": "question word"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nafehl-1",
@@ -8190,8 +9904,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "nett zu + Dativ",
-   "explanationAfterAnswerFA": "nett zu + Dativ",
-   "explanationAfterAnswerEN": "nett zu + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "nett zu",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nafehl-2",
@@ -8211,8 +9934,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "stolz auf + Akkusativ",
-   "explanationAfterAnswerFA": "stolz auf + Akkusativ",
-   "explanationAfterAnswerEN": "stolz auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "stolz auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nafehl-3",
@@ -8232,8 +9964,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "zufrieden mit + Dativ",
-   "explanationAfterAnswerFA": "zufrieden mit + Dativ",
-   "explanationAfterAnswerEN": "zufrieden mit + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zufrieden mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nafehl-4",
@@ -8252,8 +9993,17 @@
     ]
    },
    "explanationAfterAnswerDE": "die Angst vor + Dativ",
-   "explanationAfterAnswerFA": "die Angst vor + Dativ",
-   "explanationAfterAnswerEN": "die Angst vor + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Angst vor",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nafehl-5",
@@ -8272,8 +10022,17 @@
     ]
    },
    "explanationAfterAnswerDE": "befreundet mit + Dativ",
-   "explanationAfterAnswerFA": "befreundet mit + Dativ",
-   "explanationAfterAnswerEN": "befreundet mit + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "befreundet mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nafehl-6",
@@ -8292,8 +10051,17 @@
     ]
    },
    "explanationAfterAnswerDE": "das Interesse an + Dativ",
-   "explanationAfterAnswerFA": "das Interesse an + Dativ",
-   "explanationAfterAnswerEN": "das Interesse an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "das Interesse an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nafehl-7",
@@ -8324,8 +10092,22 @@
     ]
    },
    "explanationAfterAnswerDE": "Nomen ⇒ haben, Adjektiv ⇒ sein",
-   "explanationAfterAnswerFA": "اسم ⇐ haben، صفت ⇐ sein",
-   "explanationAfterAnswerEN": "noun ⇒ haben, adjective ⇒ sein"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "haben",
+       "fa": "با اسم",
+       "en": "with a noun"
+      },
+      {
+       "de": "sein",
+       "fa": "با صفت",
+       "en": "with an adjective"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nafehl-8",
@@ -8343,8 +10125,17 @@
     "correctAnswer": "Ich bin an Technik interessiert."
    },
    "explanationAfterAnswerDE": "interessiert an + Dativ",
-   "explanationAfterAnswerFA": "interessiert an + Dativ",
-   "explanationAfterAnswerEN": "interessiert an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "interessiert an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nafehl-9",
@@ -8362,8 +10153,17 @@
     "correctAnswer": "Sie ist in ihren Kollegen verliebt."
    },
    "explanationAfterAnswerDE": "verliebt in + Akkusativ",
-   "explanationAfterAnswerFA": "verliebt in + Akkusativ",
-   "explanationAfterAnswerEN": "verliebt in + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "verliebt in",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nafehl-10",
@@ -8384,8 +10184,17 @@
     "correctSentence": "Wovor hat das Kind Angst?"
    },
    "explanationAfterAnswerDE": "die Angst vor ⇒ wovor",
-   "explanationAfterAnswerFA": "die Angst vor ⇐ wovor",
-   "explanationAfterAnswerEN": "die Angst vor ⇒ wovor"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Angst vor · wovor",
+       "fa": "کلمه‌ی سؤالی",
+       "en": "question word"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjst-1",
@@ -8405,8 +10214,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Artikel + Ergänzung + Adjektiv + Nomen",
-   "explanationAfterAnswerFA": "آرتیکل + متمم + صفت + اسم",
-   "explanationAfterAnswerEN": "article + complement + adjective + noun"
+   "erklaerung": [
+    {
+     "fa": "آرتیکل + متمم + صفت + اسم",
+     "en": "article + complement + adjective + noun"
+    }
+   ]
   },
   {
    "id": "ex-adjst-2",
@@ -8426,8 +10239,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "die + Adjektiv (feminin, Nominativ) ⇒ -e",
-   "explanationAfterAnswerFA": "die + صفت (مؤنث، Nominativ) ⇐ -e",
-   "explanationAfterAnswerEN": "die + adjective (feminine, nominative) ⇒ -e"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "-e",
+       "fa": "die + صفت (مؤنث، Nominativ)",
+       "en": "die + adjective (feminine, nominative)"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjst-3",
@@ -8447,8 +10269,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Nebensatz: Verb ganz am Ende",
-   "explanationAfterAnswerFA": "جمله‌ی وابسته: فعل کاملاً آخر",
-   "explanationAfterAnswerEN": "subordinate clause: verb at the very end"
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی وابسته: فعل کاملاً آخر",
+     "en": "subordinate clause: verb at the very end"
+    }
+   ]
   },
   {
    "id": "ex-adjst-4",
@@ -8467,8 +10293,17 @@
     ]
    },
    "explanationAfterAnswerDE": "den + Adjektiv ⇒ -en",
-   "explanationAfterAnswerFA": "den + صفت ⇐ -en",
-   "explanationAfterAnswerEN": "den + adjective ⇒ -en"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "-en",
+       "fa": "den + صفت",
+       "en": "den + adjective"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjst-5",
@@ -8487,8 +10322,17 @@
     ]
    },
    "explanationAfterAnswerDE": "stolz auf + Akkusativ",
-   "explanationAfterAnswerFA": "stolz auf + Akkusativ",
-   "explanationAfterAnswerEN": "stolz auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "stolz auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjst-6",
@@ -8507,8 +10351,17 @@
     ]
    },
    "explanationAfterAnswerDE": "einverstanden mit + Dativ",
-   "explanationAfterAnswerFA": "einverstanden mit + Dativ",
-   "explanationAfterAnswerEN": "einverstanden mit + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "einverstanden mit",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-adjst-7",
@@ -8535,8 +10388,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Artikel und Endung zeigen das Genus.",
-   "explanationAfterAnswerFA": "آرتیکل و پایانه جنس را نشان می‌دهند.",
-   "explanationAfterAnswerEN": "The article and ending show the gender."
+   "erklaerung": [
+    {
+     "fa": "آرتیکل و پایانه جنس را نشان می‌دهند.",
+     "en": "The article and ending show the gender."
+    }
+   ]
   },
   {
    "id": "ex-adjst-8",
@@ -8554,8 +10411,12 @@
     "correctAnswer": "die für ihre Musik berühmte Stadt"
    },
    "explanationAfterAnswerDE": "Ergänzung vor das Adjektiv, Endung -e",
-   "explanationAfterAnswerFA": "متمم قبل از صفت، پایانه‌ی -e",
-   "explanationAfterAnswerEN": "complement before the adjective, ending -e"
+   "erklaerung": [
+    {
+     "fa": "متمم قبل از صفت، پایانه‌ی -e",
+     "en": "complement before the adjective, ending -e"
+    }
+   ]
   },
   {
    "id": "ex-adjst-9",
@@ -8573,8 +10434,12 @@
     "correctAnswer": "die Firmen, die an dem Projekt interessiert sind"
    },
    "explanationAfterAnswerDE": "Relativsatz: Verb am Ende",
-   "explanationAfterAnswerFA": "جمله‌ی موصولی: فعل در آخر",
-   "explanationAfterAnswerEN": "relative clause: verb at the end"
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی موصولی: فعل در آخر",
+     "en": "relative clause: verb at the end"
+    }
+   ]
   },
   {
    "id": "ex-adjst-10",
@@ -8597,8 +10462,12 @@
     "correctSentence": "Auf wen ist der Vater so stolz?"
    },
    "explanationAfterAnswerDE": "Frage: Präposition + wen am Anfang",
-   "explanationAfterAnswerFA": "سؤال: حرف اضافه + wen در اول",
-   "explanationAfterAnswerEN": "question: preposition + wen at the beginning"
+   "erklaerung": [
+    {
+     "fa": "سؤال: حرف اضافه + wen در اول",
+     "en": "question: preposition + wen at the beginning"
+    }
+   ]
   },
   {
    "id": "ex-nomobj-1",
@@ -8618,8 +10487,17 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "die Forderung nach + Dativ",
-   "explanationAfterAnswerFA": "die Forderung nach + Dativ",
-   "explanationAfterAnswerEN": "die Forderung nach + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Forderung nach",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomobj-2",
@@ -8639,8 +10517,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "der Einfluss auf + Akkusativ",
-   "explanationAfterAnswerFA": "der Einfluss auf + Akkusativ",
-   "explanationAfterAnswerEN": "der Einfluss auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Einfluss auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomobj-3",
@@ -8660,8 +10547,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "die Liebe zu + Dativ",
-   "explanationAfterAnswerFA": "die Liebe zu + Dativ",
-   "explanationAfterAnswerEN": "die Liebe zu + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Liebe zu",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomobj-4",
@@ -8680,8 +10576,17 @@
     ]
    },
    "explanationAfterAnswerDE": "die Kritik an + Dativ",
-   "explanationAfterAnswerFA": "die Kritik an + Dativ",
-   "explanationAfterAnswerEN": "die Kritik an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Kritik an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomobj-5",
@@ -8700,8 +10605,17 @@
     ]
    },
    "explanationAfterAnswerDE": "nach + Dativ Plural ⇒ -en",
-   "explanationAfterAnswerFA": "nach + Dativ Plural ⇐ -en",
-   "explanationAfterAnswerEN": "nach + Dativ Plural ⇒ -en"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "nach",
+       "fa": "با Dativ جمع: اسم -en می‌گیرد",
+       "en": "with the dative plural: the noun takes -en"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomobj-6",
@@ -8720,8 +10634,17 @@
     ]
    },
    "explanationAfterAnswerDE": "der Hass auf + Akkusativ",
-   "explanationAfterAnswerFA": "der Hass auf + Akkusativ",
-   "explanationAfterAnswerEN": "der Hass auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Hass auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomobj-7",
@@ -8756,8 +10679,37 @@
     ]
    },
    "explanationAfterAnswerDE": "der Wunsch nach · die Abneigung gegen · der Bedarf an · der Hass auf · die Liebe zu",
-   "explanationAfterAnswerFA": "der Wunsch nach · die Abneigung gegen · der Bedarf an · der Hass auf · die Liebe zu",
-   "explanationAfterAnswerEN": "der Wunsch nach · die Abneigung gegen · der Bedarf an · der Hass auf · die Liebe zu"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Wunsch nach",
+       "fa": "آرزوی",
+       "en": "the wish for"
+      },
+      {
+       "de": "die Abneigung gegen",
+       "fa": "بیزاری از؛ Akkusativ",
+       "en": "dislike of; accusative"
+      },
+      {
+       "de": "der Bedarf an",
+       "fa": "نیاز به",
+       "en": "need for"
+      },
+      {
+       "de": "der Hass auf",
+       "fa": "نفرت از؛ Akkusativ",
+       "en": "hatred of; accusative"
+      },
+      {
+       "de": "die Liebe zu",
+       "fa": "عشق به؛ Dativ",
+       "en": "love of; dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomobj-8",
@@ -8775,8 +10727,22 @@
     "correctAnswer": "ihre Kritik an dem Gesetz"
    },
    "explanationAfterAnswerDE": "kritisieren + Akkusativ ⇒ die Kritik an + Dativ",
-   "explanationAfterAnswerFA": "kritisieren + Akkusativ ⇐ die Kritik an + Dativ",
-   "explanationAfterAnswerEN": "kritisieren + Akkusativ ⇒ die Kritik an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "kritisieren",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "die Kritik an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomobj-9",
@@ -8794,8 +10760,22 @@
     "correctAnswer": "sein Wunsch nach Freiheit"
    },
    "explanationAfterAnswerDE": "sich wünschen + Akkusativ ⇒ der Wunsch nach + Dativ",
-   "explanationAfterAnswerFA": "sich wünschen + Akkusativ ⇐ der Wunsch nach + Dativ",
-   "explanationAfterAnswerEN": "sich wünschen + Akkusativ ⇒ der Wunsch nach + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich wünschen",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      },
+      {
+       "de": "der Wunsch nach",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomobj-10",
@@ -8818,8 +10798,17 @@
     "correctSentence": "Der Besuch bei den Großeltern war schön."
    },
    "explanationAfterAnswerDE": "der Besuch bei + Dativ",
-   "explanationAfterAnswerFA": "der Besuch bei + Dativ",
-   "explanationAfterAnswerEN": "der Besuch bei + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Besuch bei",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomstil-1",
@@ -8839,8 +10828,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Person ⇒ Genitiv",
-   "explanationAfterAnswerFA": "شخص ⇐ Genitiv",
-   "explanationAfterAnswerEN": "person ⇒ genitive"
+   "erklaerung": [
+    {
+     "fa": "شخص در سبک اسمی در Genitiv می‌آید.",
+     "en": "In nominal style the person is in the genitive."
+    }
+   ]
   },
   {
    "id": "ex-nomstil-2",
@@ -8860,8 +10853,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "vor einer Nomengruppe ⇒ wegen",
-   "explanationAfterAnswerFA": "قبل از عبارت اسمی ⇐ wegen",
-   "explanationAfterAnswerEN": "before a noun phrase ⇒ wegen"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wegen",
+       "fa": "قبل از عبارت اسمی",
+       "en": "before a noun phrase"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomstil-3",
@@ -8880,8 +10882,17 @@
     ]
    },
    "explanationAfterAnswerDE": "die Beschwerde über + Akkusativ",
-   "explanationAfterAnswerFA": "die Beschwerde über + Akkusativ",
-   "explanationAfterAnswerEN": "die Beschwerde über + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Beschwerde über",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomstil-4",
@@ -8900,8 +10911,17 @@
     ]
    },
    "explanationAfterAnswerDE": "er ⇒ seine; sich fällt weg",
-   "explanationAfterAnswerFA": "er ⇐ seine؛ sich حذف می‌شود",
-   "explanationAfterAnswerEN": "er ⇒ seine; sich disappears"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "er · seine",
+       "fa": "ضمیر ملکی؛ sich حذف می‌شود",
+       "en": "possessive; sich disappears"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomstil-5",
@@ -8920,8 +10940,17 @@
     ]
    },
    "explanationAfterAnswerDE": "die Abhängigkeit von + Dativ",
-   "explanationAfterAnswerFA": "die Abhängigkeit von + Dativ",
-   "explanationAfterAnswerEN": "die Abhängigkeit von + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Abhängigkeit von",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomstil-6",
@@ -8952,8 +10981,22 @@
     ]
    },
    "explanationAfterAnswerDE": "er ⇒ sein(e), sie ⇒ ihr(e)",
-   "explanationAfterAnswerFA": "er ⇐ sein(e)، sie ⇐ ihr(e)",
-   "explanationAfterAnswerEN": "er ⇒ sein(e), sie ⇒ ihr(e)"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "er · sein, seine",
+       "fa": "مالِ او (مرد)",
+       "en": "his"
+      },
+      {
+       "de": "sie · ihr, ihre",
+       "fa": "مالِ او (زن)",
+       "en": "her"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomstil-7",
@@ -8971,8 +11014,12 @@
     "correctAnswer": "die Furcht der Schüler vor der Prüfung"
    },
    "explanationAfterAnswerDE": "Genitiv Plural: der Schüler",
-   "explanationAfterAnswerFA": "Genitiv جمع: der Schüler",
-   "explanationAfterAnswerEN": "genitive plural: der Schüler"
+   "erklaerung": [
+    {
+     "fa": "Genitiv جمع: der Schüler",
+     "en": "genitive plural: der Schüler"
+    }
+   ]
   },
   {
    "id": "ex-nomstil-8",
@@ -8990,8 +11037,17 @@
     "correctAnswer": "seine Hoffnung auf eine Antwort"
    },
    "explanationAfterAnswerDE": "hoffen auf ⇒ die Hoffnung auf",
-   "explanationAfterAnswerFA": "hoffen auf ⇐ die Hoffnung auf",
-   "explanationAfterAnswerEN": "hoffen auf ⇒ die Hoffnung auf"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "hoffen auf · die Hoffnung auf",
+       "fa": "همان حرف اضافه",
+       "en": "the same preposition"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomstil-9",
@@ -9009,8 +11065,22 @@
     "correctAnswer": "Wegen ihres Interesses an Politik liest sie viel."
    },
    "explanationAfterAnswerDE": "das Interesse an + Dativ; Genitiv: ihres Interesses",
-   "explanationAfterAnswerFA": "das Interesse an + Dativ; Genitiv: ihres Interesses",
-   "explanationAfterAnswerEN": "das Interesse an + Dativ; Genitiv: ihres Interesses"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "das Interesse an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "ihres Interesses",
+       "fa": "Genitiv",
+       "en": "genitive"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nomstil-10",
@@ -9035,8 +11105,12 @@
     "correctSentence": "Die Suche der Polizei nach dem Täter geht weiter."
    },
    "explanationAfterAnswerDE": "Nomen + Genitiv + Präposition",
-   "explanationAfterAnswerFA": "اسم + Genitiv + حرف اضافه",
-   "explanationAfterAnswerEN": "noun + genitive + preposition"
+   "erklaerung": [
+    {
+     "fa": "اسم + Genitiv + حرف اضافه",
+     "en": "noun + genitive + preposition"
+    }
+   ]
   },
   {
    "id": "ex-nageh-1",
@@ -9056,8 +11130,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "aufgeschlossen gegenüber + Dativ",
-   "explanationAfterAnswerFA": "aufgeschlossen gegenüber + Dativ",
-   "explanationAfterAnswerEN": "aufgeschlossen gegenüber + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "aufgeschlossen gegenüber",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nageh-2",
@@ -9077,8 +11160,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "der Antrag auf + Akkusativ",
-   "explanationAfterAnswerFA": "der Antrag auf + Akkusativ",
-   "explanationAfterAnswerEN": "der Antrag auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Antrag auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nageh-3",
@@ -9098,8 +11190,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "arm an + Dativ",
-   "explanationAfterAnswerFA": "arm an + Dativ",
-   "explanationAfterAnswerEN": "arm an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "arm an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nageh-4",
@@ -9118,8 +11219,17 @@
     ]
    },
    "explanationAfterAnswerDE": "der Einspruch gegen + Akkusativ",
-   "explanationAfterAnswerFA": "der Einspruch gegen + Akkusativ",
-   "explanationAfterAnswerEN": "der Einspruch gegen + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Einspruch gegen",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nageh-5",
@@ -9138,8 +11248,17 @@
     ]
    },
    "explanationAfterAnswerDE": "frei von + Dativ",
-   "explanationAfterAnswerFA": "frei von + Dativ",
-   "explanationAfterAnswerEN": "frei von + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "frei von",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nageh-6",
@@ -9158,8 +11277,12 @@
     ]
    },
    "explanationAfterAnswerDE": "gegenüber + Dativ, Pronomen davor",
-   "explanationAfterAnswerFA": "gegenüber + Dativ، ضمیر قبل از آن",
-   "explanationAfterAnswerEN": "gegenüber + dative, pronoun before it"
+   "erklaerung": [
+    {
+     "fa": "gegenüber + Dativ، ضمیر قبل از آن",
+     "en": "gegenüber + dative, pronoun before it"
+    }
+   ]
   },
   {
    "id": "ex-nageh-7",
@@ -9198,8 +11321,42 @@
     ]
    },
    "explanationAfterAnswerDE": "der Mangel an · der Anspruch auf · die Tendenz zu · empört über · charakteristisch für · vergleichbar mit",
-   "explanationAfterAnswerFA": "der Mangel an · der Anspruch auf · die Tendenz zu · empört über · charakteristisch für · vergleichbar mit",
-   "explanationAfterAnswerEN": "der Mangel an · der Anspruch auf · die Tendenz zu · empört über · charakteristisch für · vergleichbar mit"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Mangel an",
+       "fa": "کمبودِ",
+       "en": "lack of"
+      },
+      {
+       "de": "der Anspruch auf",
+       "fa": "حق داشتن بر",
+       "en": "entitlement to"
+      },
+      {
+       "de": "die Tendenz zu",
+       "fa": "گرایش به",
+       "en": "tendency towards"
+      },
+      {
+       "de": "empört über",
+       "fa": "خشمگین از",
+       "en": "outraged at"
+      },
+      {
+       "de": "charakteristisch für",
+       "fa": "ویژه‌ی",
+       "en": "characteristic of"
+      },
+      {
+       "de": "vergleichbar mit",
+       "fa": "قابل مقایسه با",
+       "en": "comparable with"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nageh-8",
@@ -9217,8 +11374,22 @@
     "correctAnswer": "Das Obst ist reich an Vitaminen."
    },
    "explanationAfterAnswerDE": "reich an + Dativ Plural ⇒ Vitaminen",
-   "explanationAfterAnswerFA": "reich an + Dativ Plural ⇐ Vitaminen",
-   "explanationAfterAnswerEN": "reich an + Dativ Plural ⇒ Vitaminen"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "reich an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      },
+      {
+       "de": "Vitaminen",
+       "fa": "Dativ جمع",
+       "en": "dative plural"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nageh-9",
@@ -9236,8 +11407,17 @@
     "correctAnswer": "der Mangel an Personal in den Schulen"
    },
    "explanationAfterAnswerDE": "der Mangel an + Dativ",
-   "explanationAfterAnswerFA": "der Mangel an + Dativ",
-   "explanationAfterAnswerEN": "der Mangel an + Dativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Mangel an",
+       "fa": "با Dativ",
+       "en": "with the dative"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-nageh-10",
@@ -9260,8 +11440,17 @@
     "correctSentence": "Der Anspruch auf Urlaub gilt für alle."
    },
    "explanationAfterAnswerDE": "der Anspruch auf + Akkusativ",
-   "explanationAfterAnswerFA": "der Anspruch auf + Akkusativ",
-   "explanationAfterAnswerEN": "der Anspruch auf + Akkusativ"
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Anspruch auf",
+       "fa": "با Akkusativ",
+       "en": "with the accusative"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

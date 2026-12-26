@@ -78,8 +78,17 @@
      "meaningFA": "وقتی هشت ساله بودم، به وین اسباب‌کشی کردیم.",
      "meaningEN": "When I was eight years old, we moved to Vienna.",
      "noteDE": "Einmaliges Ereignis in der Vergangenheit → 'als'.",
-     "noteFA": "رویداد یک‌بار در گذشته → «als».",
-     "noteEN": "One-time event in the past → 'als'."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "als",
+         "fa": "یک بار در گذشته",
+         "en": "once in the past"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -87,8 +96,17 @@
      "meaningFA": "وقتی خسته‌ام، یک قهوه می‌نوشم.",
      "meaningEN": "When I'm tired, I drink a coffee.",
      "noteDE": "Wiederholtes Ereignis → 'wenn'.",
-     "noteFA": "رویداد تکراری → «wenn».",
-     "noteEN": "Repeated event → 'wenn'."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "wenn",
+         "fa": "چیزی که تکرار می‌شود",
+         "en": "something that is repeated"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -316,8 +334,12 @@
      "meaningFA": "بعد از اینکه غذا خورده بود، آشپزخانه را مرتب کرد.",
      "meaningEN": "After she had eaten, she tidied up the kitchen.",
      "noteDE": "Plusquamperfekt (gegessen hatte) vor Präteritum (räumte auf).",
-     "noteFA": "Plusquamperfekt (gegessen hatte) قبل از Präteritum (räumte auf).",
-     "noteEN": "Plusquamperfekt (gegessen hatte) before Präteritum (räumte auf)."
+     "note": [
+      {
+       "fa": "Plusquamperfekt (gegessen hatte) قبل از Präteritum (räumte auf).",
+       "en": "Plusquamperfekt (gegessen hatte) before Präteritum (räumte auf)."
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -557,8 +579,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Einmaliges Ereignis in der Vergangenheit → 'als'.",
-   "explanationAfterAnswerFA": "رویداد یک‌بار در گذشته → «als».",
-   "explanationAfterAnswerEN": "One-time event in the past → 'als'."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "als",
+       "fa": "یک بار در گذشته",
+       "en": "once in the past"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wennals-2",
@@ -577,8 +608,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Wiederholtes Ereignis → 'wenn'.",
-   "explanationAfterAnswerFA": "رویداد تکراری → «wenn».",
-   "explanationAfterAnswerEN": "Repeated event → 'wenn'."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wenn",
+       "fa": "چیزی که تکرار می‌شود",
+       "en": "something that is repeated"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-wennals-3",
@@ -605,8 +645,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Die Wahl hängt von Häufigkeit und Zeitstufe ab.",
-   "explanationAfterAnswerFA": "انتخاب به تکرار و زمان‌بندی بستگی دارد.",
-   "explanationAfterAnswerEN": "The choice depends on frequency and tense."
+   "erklaerung": [
+    {
+     "fa": "انتخاب به تکرار و زمان‌بندی بستگی دارد.",
+     "en": "The choice depends on frequency and tense."
+    }
+   ]
   },
   {
    "id": "ex-wennals-4",
@@ -630,8 +674,12 @@
     "correctSentence": "Als sie in Hamburg ankam, regnete es stark."
    },
    "explanationAfterAnswerDE": "Bei 'als' zuerst folgt das Verb des Hauptsatzes direkt danach.",
-   "explanationAfterAnswerFA": "وقتی «als» اول بیاید، فعل جملهٔ اصلی بلافاصله بعدش می‌آید.",
-   "explanationAfterAnswerEN": "When 'als' comes first, the main clause verb follows directly."
+   "erklaerung": [
+    {
+     "fa": "وقتی «als» اول بیاید، فعل جملهٔ اصلی بلافاصله بعدش می‌آید.",
+     "en": "When 'als' comes first, the main clause verb follows directly."
+    }
+   ]
   },
   {
    "id": "ex-waehrend-1",
@@ -651,8 +699,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'während' zeigt Gleichzeitigkeit an.",
-   "explanationAfterAnswerFA": "«während» هم‌زمانی را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'während' indicates simultaneity."
+   "erklaerung": [
+    {
+     "fa": "«während» هم‌زمانی را نشان می‌دهد.",
+     "en": "'während' indicates simultaneity."
+    }
+   ]
   },
   {
    "id": "ex-waehrend-2",
@@ -670,8 +722,12 @@
     "correctAnswer": "Während wir arbeiten, spielen die Kinder im Garten."
    },
    "explanationAfterAnswerDE": "'während' zeigt zwei gleichzeitige Handlungen.",
-   "explanationAfterAnswerFA": "«während» دو کنش هم‌زمان را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'während' shows two simultaneous actions."
+   "erklaerung": [
+    {
+     "fa": "«während» دو کنش هم‌زمان را نشان می‌دهد.",
+     "en": "'während' shows two simultaneous actions."
+    }
+   ]
   },
   {
    "id": "ex-waehrend-3",
@@ -690,8 +746,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'während' + Genitiv als Präposition.",
-   "explanationAfterAnswerFA": "«während» + Genitiv به‌عنوان حرف‌اضافه.",
-   "explanationAfterAnswerEN": "'während' + genitive as a preposition."
+   "erklaerung": [
+    {
+     "fa": "«während» + Genitiv به‌عنوان حرف‌اضافه.",
+     "en": "'während' + genitive as a preposition."
+    }
+   ]
   },
   {
    "id": "ex-waehrend-4",
@@ -715,8 +775,12 @@
     "correctSentence": "Er telefonierte, während er zur Arbeit fuhr."
    },
    "explanationAfterAnswerDE": "'während' verbindet zwei gleichzeitige Handlungen.",
-   "explanationAfterAnswerFA": "«während» دو کنش هم‌زمان را به هم وصل می‌کند.",
-   "explanationAfterAnswerEN": "'während' connects two simultaneous actions."
+   "erklaerung": [
+    {
+     "fa": "«während» دو کنش هم‌زمان را به هم وصل می‌کند.",
+     "en": "'während' connects two simultaneous actions."
+    }
+   ]
   },
   {
    "id": "ex-bevornach-1",
@@ -736,8 +800,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'bevor' zeigt an, dass etwas vorher passiert.",
-   "explanationAfterAnswerFA": "«bevor» نشان می‌دهد چیزی قبل‌تر اتفاق می‌افتد.",
-   "explanationAfterAnswerEN": "'bevor' indicates that something happens beforehand."
+   "erklaerung": [
+    {
+     "fa": "«bevor» نشان می‌دهد چیزی قبل‌تر اتفاق می‌افتد.",
+     "en": "'bevor' indicates that something happens beforehand."
+    }
+   ]
   },
   {
    "id": "ex-bevornach-2",
@@ -755,8 +823,12 @@
     "correctAnswer": "Nachdem sie gegessen hatte, räumte sie die Küche auf."
    },
    "explanationAfterAnswerDE": "Bei 'nachdem' steht der Nebensatz in einer früheren Zeitstufe.",
-   "explanationAfterAnswerFA": "در «nachdem»، جملهٔ پیرو در زمان قبلی‌تری می‌آید.",
-   "explanationAfterAnswerEN": "With 'nachdem', the subordinate clause is in an earlier tense."
+   "erklaerung": [
+    {
+     "fa": "در «nachdem»، جملهٔ پیرو در زمان قبلی‌تری می‌آید.",
+     "en": "With 'nachdem', the subordinate clause is in an earlier tense."
+    }
+   ]
   },
   {
    "id": "ex-bevornach-3",
@@ -775,8 +847,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'bevor' zeigt eine Handlung vor einer anderen an.",
-   "explanationAfterAnswerFA": "«bevor» یک کنش قبل از دیگری را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'bevor' indicates an action before another one."
+   "erklaerung": [
+    {
+     "fa": "«bevor» یک کنش قبل از دیگری را نشان می‌دهد.",
+     "en": "'bevor' indicates an action before another one."
+    }
+   ]
   },
   {
    "id": "ex-bevornach-4",
@@ -803,8 +879,12 @@
     "correctSentence": "Nachdem wir den Vertrag unterschrieben hatten, begannen wir mit der Arbeit."
    },
    "explanationAfterAnswerDE": "Plusquamperfekt im Nebensatz, Präteritum im Hauptsatz.",
-   "explanationAfterAnswerFA": "Plusquamperfekt در جملهٔ پیرو، Präteritum در جملهٔ اصلی.",
-   "explanationAfterAnswerEN": "Plusquamperfekt in the subordinate clause, Präteritum in the main clause."
+   "erklaerung": [
+    {
+     "fa": "Plusquamperfekt در جملهٔ پیرو، Präteritum در جملهٔ اصلی.",
+     "en": "Plusquamperfekt in the subordinate clause, Präteritum in the main clause."
+    }
+   ]
   },
   {
    "id": "ex-seitsobald-1",
@@ -824,8 +904,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'seitdem' zeigt den Beginn eines andauernden Zustands.",
-   "explanationAfterAnswerFA": "«seitdem» شروع یک حالت ادامه‌دار را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'seitdem' indicates the start of an ongoing state."
+   "erklaerung": [
+    {
+     "fa": "«seitdem» شروع یک حالت ادامه‌دار را نشان می‌دهد.",
+     "en": "'seitdem' indicates the start of an ongoing state."
+    }
+   ]
   },
   {
    "id": "ex-seitsobald-2",
@@ -844,8 +928,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'sobald' zeigt eine unmittelbare Folge an.",
-   "explanationAfterAnswerFA": "«sobald» یک پیامد فوری را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'sobald' indicates an immediate consequence."
+   "erklaerung": [
+    {
+     "fa": "«sobald» یک پیامد فوری را نشان می‌دهد.",
+     "en": "'sobald' indicates an immediate consequence."
+    }
+   ]
   },
   {
    "id": "ex-seitsobald-3",
@@ -863,8 +951,12 @@
     "correctAnswer": "Sobald das Essen fertig ist, rufen wir alle zu Tisch."
    },
    "explanationAfterAnswerDE": "'sobald' zeigt: unmittelbar danach passiert etwas.",
-   "explanationAfterAnswerFA": "«sobald» نشان می‌دهد: بلافاصله بعد از آن چیزی اتفاق می‌افتد.",
-   "explanationAfterAnswerEN": "'sobald' shows: something happens immediately after."
+   "erklaerung": [
+    {
+     "fa": "«sobald» نشان می‌دهد: بلافاصله بعد از آن چیزی اتفاق می‌افتد.",
+     "en": "'sobald' shows: something happens immediately after."
+    }
+   ]
   },
   {
    "id": "ex-seitsobald-4",
@@ -890,8 +982,12 @@
     "correctSentence": "Seitdem er das Rauchen aufgegeben hat, fühlt er sich besser."
    },
    "explanationAfterAnswerDE": "'seitdem' + Perfekt zeigt einen Zustand seit einem Zeitpunkt.",
-   "explanationAfterAnswerFA": "«seitdem» + Perfekt یک حالت از یک زمان مشخص را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'seitdem' + Perfekt shows a state since a point in time."
+   "erklaerung": [
+    {
+     "fa": "«seitdem» + Perfekt یک حالت از یک زمان مشخص را نشان می‌دهد.",
+     "en": "'seitdem' + Perfekt shows a state since a point in time."
+    }
+   ]
   },
   {
    "id": "ex-solangebis-1",
@@ -911,8 +1007,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'bis' zeigt einen Endpunkt an.",
-   "explanationAfterAnswerFA": "«bis» نقطهٔ پایانی را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'bis' indicates an endpoint."
+   "erklaerung": [
+    {
+     "fa": "«bis» نقطهٔ پایانی را نشان می‌دهد.",
+     "en": "'bis' indicates an endpoint."
+    }
+   ]
   },
   {
    "id": "ex-solangebis-2",
@@ -931,8 +1031,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'solange' zeigt eine gleiche Dauer zweier Handlungen.",
-   "explanationAfterAnswerFA": "«solange» مدت زمان یکسان دو کنش را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'solange' shows an equal duration of two actions."
+   "erklaerung": [
+    {
+     "fa": "«solange» مدت زمان یکسان دو کنش را نشان می‌دهد.",
+     "en": "'solange' shows an equal duration of two actions."
+    }
+   ]
   },
   {
    "id": "ex-solangebis-3",
@@ -950,8 +1054,12 @@
     "correctAnswer": "Sie übte, bis sie das Lied perfekt konnte."
    },
    "explanationAfterAnswerDE": "'bis' zeigt: die Handlung dauert an, bis etwas anderes passiert.",
-   "explanationAfterAnswerFA": "«bis» نشان می‌دهد: کنش ادامه دارد تا چیز دیگری اتفاق بیفتد.",
-   "explanationAfterAnswerEN": "'bis' shows: the action continues until something else happens."
+   "erklaerung": [
+    {
+     "fa": "«bis» نشان می‌دهد: کنش ادامه دارد تا چیز دیگری اتفاق بیفتد.",
+     "en": "'bis' shows: the action continues until something else happens."
+    }
+   ]
   },
   {
    "id": "ex-solangebis-4",
@@ -972,8 +1080,12 @@
     "correctSentence": "Bleib bitte, bis ich zurückkomme."
    },
    "explanationAfterAnswerDE": "'bis' + Präsens zeigt den Endpunkt einer Handlung an.",
-   "explanationAfterAnswerFA": "«bis» + Präsens نقطهٔ پایانی یک کنش را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'bis' + present tense indicates the endpoint of an action."
+   "erklaerung": [
+    {
+     "fa": "«bis» + Präsens نقطهٔ پایانی یک کنش را نشان می‌دهد.",
+     "en": "'bis' + present tense indicates the endpoint of an action."
+    }
+   ]
   }
  ]
 }

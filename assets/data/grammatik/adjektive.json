@@ -90,8 +90,12 @@
      "meaningFA": "همکار جدید خیلی مهربان است.",
      "meaningEN": "The new colleague is very friendly.",
      "noteDE": "Typ 1: nach 'der'.",
-     "noteFA": "نوع ۱: بعد از «der».",
-     "noteEN": "Type 1: after 'der'."
+     "note": [
+      {
+       "fa": "نوع ۱: بعد از «der».",
+       "en": "Type 1: after 'der'."
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -99,8 +103,12 @@
      "meaningFA": "یک همکار جدید امروز شروع کرده است.",
      "meaningEN": "A new colleague started today.",
      "noteDE": "Typ 2: nach 'ein'.",
-     "noteFA": "نوع ۲: بعد از «ein».",
-     "noteEN": "Type 2: after 'ein'."
+     "note": [
+      {
+       "fa": "نوع ۲: بعد از «ein».",
+       "en": "Type 2: after 'ein'."
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -108,8 +116,12 @@
      "meaningFA": "قهوهٔ تازه بهترین طعم را دارد.",
      "meaningEN": "Fresh coffee tastes best.",
      "noteDE": "Typ 3: ohne Artikel.",
-     "noteFA": "نوع ۳: بدون آرتیکل.",
-     "noteEN": "Type 3: without an article."
+     "note": [
+      {
+       "fa": "نوع ۳: بدون آرتیکل.",
+       "en": "Type 3: without an article."
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -687,8 +699,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "Typ 1 (nach 'der') Maskulinum Nominativ: Endung -e.",
-   "explanationAfterAnswerFA": "نوع ۱ (بعد از «der») مذکر Nominativ: پایانهٔ -e.",
-   "explanationAfterAnswerEN": "Type 1 (after 'der') masculine nominative: ending -e."
+   "erklaerung": [
+    {
+     "fa": "نوع ۱ (بعد از «der») مذکر Nominativ: پایانهٔ -e.",
+     "en": "Type 1 (after 'der') masculine nominative: ending -e."
+    }
+   ]
   },
   {
    "id": "ex-adjdekl-2",
@@ -707,8 +723,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Typ 2 (nach 'ein') Maskulinum Nominativ: Endung -er.",
-   "explanationAfterAnswerFA": "نوع ۲ (بعد از «ein») مذکر Nominativ: پایانهٔ -er.",
-   "explanationAfterAnswerEN": "Type 2 (after 'ein') masculine nominative: ending -er."
+   "erklaerung": [
+    {
+     "fa": "نوع ۲ (بعد از «ein») مذکر Nominativ: پایانهٔ -er.",
+     "en": "Type 2 (after 'ein') masculine nominative: ending -er."
+    }
+   ]
   },
   {
    "id": "ex-adjdekl-3",
@@ -726,8 +746,12 @@
     "correctAnswer": "Frischer Kaffee schmeckt gut."
    },
    "explanationAfterAnswerDE": "Typ 3 Maskulinum Nominativ: Endung -er (starke Deklination).",
-   "explanationAfterAnswerFA": "نوع ۳ مذکر Nominativ: پایانهٔ -er (صرف قوی).",
-   "explanationAfterAnswerEN": "Type 3 masculine nominative: ending -er (strong declension)."
+   "erklaerung": [
+    {
+     "fa": "نوع ۳ مذکر Nominativ: پایانهٔ -er (صرف قوی).",
+     "en": "Type 3 masculine nominative: ending -er (strong declension)."
+    }
+   ]
   },
   {
    "id": "ex-adjdekl-4",
@@ -754,8 +778,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Jeder Typ hat eine eigene Endungstabelle.",
-   "explanationAfterAnswerFA": "هر نوع جدول پایانهٔ مخصوص خودش را دارد.",
-   "explanationAfterAnswerEN": "Each type has its own ending table."
+   "erklaerung": [
+    {
+     "fa": "هر نوع جدول پایانهٔ مخصوص خودش را دارد.",
+     "en": "Each type has its own ending table."
+    }
+   ]
   },
   {
    "id": "ex-komp-1",
@@ -775,8 +803,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Komparativ mit Umlaut: groß → größer.",
-   "explanationAfterAnswerFA": "صفت تفضیلی با Umlaut: groß → größer.",
-   "explanationAfterAnswerEN": "Comparative with umlaut: groß → größer."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "größer",
+       "fa": "صفت تفضیلی با Umlaut: groß",
+       "en": "Comparative with umlaut: groß"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-komp-2",
@@ -795,8 +832,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Superlativ prädikativ: am + -sten.",
-   "explanationAfterAnswerFA": "صفت عالی به‌صورت مسندی: am + -sten.",
-   "explanationAfterAnswerEN": "Predicative superlative: am + -sten."
+   "erklaerung": [
+    {
+     "fa": "صفت عالی به‌صورت مسندی: am + -sten.",
+     "en": "Predicative superlative: am + -sten."
+    }
+   ]
   },
   {
    "id": "ex-komp-3",
@@ -827,8 +868,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Diese Adjektive haben unregelmäßige Steigerungsformen.",
-   "explanationAfterAnswerFA": "این صفت‌ها شکل مقایسه‌ای بی‌قاعده دارند.",
-   "explanationAfterAnswerEN": "These adjectives have irregular comparison forms."
+   "erklaerung": [
+    {
+     "fa": "این صفت‌ها شکل مقایسه‌ای بی‌قاعده دارند.",
+     "en": "These adjectives have irregular comparison forms."
+    }
+   ]
   },
   {
    "id": "ex-komp-4",
@@ -846,8 +891,12 @@
     "correctAnswer": "Das ist die interessanteste Idee."
    },
    "explanationAfterAnswerDE": "Attributiver Superlativ: der/die/das + -ste + Adjektivendung.",
-   "explanationAfterAnswerFA": "صفت عالی وصفی: der/die/das + -ste + پایانهٔ صفت.",
-   "explanationAfterAnswerEN": "Attributive superlative: der/die/das + -ste + adjective ending."
+   "erklaerung": [
+    {
+     "fa": "صفت عالی وصفی: der/die/das + -ste + پایانهٔ صفت.",
+     "en": "Attributive superlative: der/die/das + -ste + adjective ending."
+    }
+   ]
   },
   {
    "id": "ex-partadj-1",
@@ -867,8 +916,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Partizip I + Adjektivendung: schlafende.",
-   "explanationAfterAnswerFA": "Partizip I + پایانهٔ صفت: schlafende.",
-   "explanationAfterAnswerEN": "Partizip I + adjective ending: schlafende."
+   "erklaerung": [
+    {
+     "fa": "Partizip I + پایانهٔ صفت: schlafende.",
+     "en": "Partizip I + adjective ending: schlafende."
+    }
+   ]
   },
   {
    "id": "ex-partadj-2",
@@ -887,8 +940,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Partizip II (passive Bedeutung) + Adjektivendung: reparierte.",
-   "explanationAfterAnswerFA": "Partizip II (معنای منفعل) + پایانهٔ صفت: reparierte.",
-   "explanationAfterAnswerEN": "Partizip II (passive meaning) + adjective ending: reparierte."
+   "erklaerung": [
+    {
+     "fa": "Partizip II (معنای منفعل) + پایانهٔ صفت: reparierte.",
+     "en": "Partizip II (passive meaning) + adjective ending: reparierte."
+    }
+   ]
   },
   {
    "id": "ex-partadj-3",
@@ -911,8 +968,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Partizip I ist aktiv, Partizip II ist meist passiv/abgeschlossen.",
-   "explanationAfterAnswerFA": "Partizip I فعال است، Partizip II اغلب منفعل/تمام‌شده است.",
-   "explanationAfterAnswerEN": "Partizip I is active; Partizip II is mostly passive/completed."
+   "erklaerung": [
+    {
+     "fa": "Partizip I فعال است، Partizip II اغلب منفعل/تمام‌شده است.",
+     "en": "Partizip I is active; Partizip II is mostly passive/completed."
+    }
+   ]
   },
   {
    "id": "ex-partadj-4",
@@ -933,8 +994,12 @@
     "correctSentence": "Das gekochte Gemüse schmeckt frisch."
    },
    "explanationAfterAnswerDE": "Partizip II 'gekocht' + Adjektivendung -e (Typ 1, neutrum).",
-   "explanationAfterAnswerFA": "Partizip II «gekocht» + پایانهٔ صفت -e (نوع ۱، خنثی).",
-   "explanationAfterAnswerEN": "Partizip II 'gekocht' + adjective ending -e (Type 1, neuter)."
+   "erklaerung": [
+    {
+     "fa": "Partizip II «gekocht» + پایانهٔ صفت -e (نوع ۱، خنثی).",
+     "en": "Partizip II 'gekocht' + adjective ending -e (Type 1, neuter)."
+    }
+   ]
   },
   {
    "id": "ex-zahl-1",
@@ -954,8 +1019,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Ordinalzahl wie Adjektiv dekliniert: Typ 2 Maskulinum: erster.",
-   "explanationAfterAnswerFA": "عدد ترتیبی مانند صفت صرف می‌شود: نوع ۲ مذکر: erster.",
-   "explanationAfterAnswerEN": "Ordinal number declined like an adjective: Type 2 masculine: erster."
+   "erklaerung": [
+    {
+     "fa": "عدد ترتیبی مانند صفت صرف می‌شود: نوع ۲ مذکر: erster.",
+     "en": "Ordinal number declined like an adjective: Type 2 masculine: erster."
+    }
+   ]
   },
   {
    "id": "ex-zahl-2",
@@ -974,8 +1043,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Nach 'im' (in dem) Dativ: 'zweiten'.",
-   "explanationAfterAnswerFA": "بعد از «im» (in dem) در Dativ: «zweiten».",
-   "explanationAfterAnswerEN": "After 'im' (in dem), dative: 'zweiten'."
+   "erklaerung": [
+    {
+     "fa": "بعد از «im» (in dem) در Dativ: «zweiten».",
+     "en": "After 'im' (in dem), dative: 'zweiten'."
+    }
+   ]
   },
   {
    "id": "ex-zahl-3",
@@ -1006,8 +1079,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Ordinalzahlen bis 19 bekommen -te, ab 20 -ste.",
-   "explanationAfterAnswerFA": "اعداد ترتیبی تا ۱۹ پایانهٔ -te و از ۲۰ به بعد -ste می‌گیرند.",
-   "explanationAfterAnswerEN": "Ordinal numbers up to 19 take -te, from 20 onward -ste."
+   "erklaerung": [
+    {
+     "fa": "اعداد ترتیبی تا ۱۹ پایانهٔ -te و از ۲۰ به بعد -ste می‌گیرند.",
+     "en": "Ordinal numbers up to 19 take -te, from 20 onward -ste."
+    }
+   ]
   },
   {
    "id": "ex-zahl-4",
@@ -1030,8 +1107,12 @@
     "correctSentence": "Ich habe eine Schwester und einen Bruder."
    },
    "explanationAfterAnswerDE": "'eins' wird wie ein unbestimmter Artikel dekliniert: 'eine' (fem.), 'einen' (mask. Akk.).",
-   "explanationAfterAnswerFA": "«eins» مانند آرتیکل نامعین صرف می‌شود: «eine» (مؤنث)، «einen» (مذکر در Akkusativ).",
-   "explanationAfterAnswerEN": "'eins' is declined like the indefinite article: 'eine' (fem.), 'einen' (masc. accusative)."
+   "erklaerung": [
+    {
+     "fa": "«eins» مانند آرتیکل نامعین صرف می‌شود: «eine» (مؤنث)، «einen» (مذکر در Akkusativ).",
+     "en": "'eins' is declined like the indefinite article: 'eine' (fem.), 'einen' (masc. accusative)."
+    }
+   ]
   }
  ]
 }

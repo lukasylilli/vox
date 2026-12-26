@@ -513,8 +513,12 @@
      "meaningFA": "این که واضح است!",
      "meaningEN": "That's obvious, isn't it!",
      "noteDE": "'doch' betont Selbstverständlichkeit.",
-     "noteFA": "«doch» بدیهی‌بودن را تأکید می‌کند.",
-     "noteEN": "'doch' emphasizes something obvious."
+     "note": [
+      {
+       "fa": "«doch» بدیهی‌بودن را تأکید می‌کند.",
+       "en": "'doch' emphasizes something obvious."
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -522,8 +526,12 @@
      "meaningFA": "یه سری بزن!",
      "meaningEN": "Come by sometime!",
      "noteDE": "'mal' macht die Bitte lockerer.",
-     "noteFA": "«mal» درخواست را غیررسمی‌تر می‌کند.",
-     "noteEN": "'mal' makes the request more casual."
+     "note": [
+      {
+       "fa": "«mal» درخواست را غیررسمی‌تر می‌کند.",
+       "en": "'mal' makes the request more casual."
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -625,8 +633,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "'dort' antwortet auf 'wo?' und ist ein Lokaladverb.",
-   "explanationAfterAnswerFA": "«dort» به «wo?» پاسخ می‌دهد و قید مکان است.",
-   "explanationAfterAnswerEN": "'dort' answers 'where?' and is an adverb of place."
+   "erklaerung": [
+    {
+     "fa": "«dort» به «wo?» پاسخ می‌دهد و قید مکان است.",
+     "en": "'dort' answers 'where?' and is an adverb of place."
+    }
+   ]
   },
   {
    "id": "ex-lokal-2",
@@ -645,8 +657,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'unten' beschreibt eine Position.",
-   "explanationAfterAnswerFA": "«unten» یک موقعیت را توصیف می‌کند.",
-   "explanationAfterAnswerEN": "'unten' describes a position."
+   "erklaerung": [
+    {
+     "fa": "«unten» یک موقعیت را توصیف می‌کند.",
+     "en": "'unten' describes a position."
+    }
+   ]
   },
   {
    "id": "ex-lokal-3",
@@ -673,8 +689,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Diese Lokaladverbien bilden Gegensatzpaare.",
-   "explanationAfterAnswerFA": "این قیدهای مکان جفت‌های متضاد می‌سازند.",
-   "explanationAfterAnswerEN": "These adverbs of place form opposite pairs."
+   "erklaerung": [
+    {
+     "fa": "این قیدهای مکان جفت‌های متضاد می‌سازند.",
+     "en": "These adverbs of place form opposite pairs."
+    }
+   ]
   },
   {
    "id": "ex-lokal-4",
@@ -695,8 +715,12 @@
     "correctSentence": "Wir gehen heute nach draußen."
    },
    "explanationAfterAnswerDE": "'nach draußen' zeigt eine Richtung an.",
-   "explanationAfterAnswerFA": "«nach draußen» یک جهت را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'nach draußen' indicates a direction."
+   "erklaerung": [
+    {
+     "fa": "«nach draußen» یک جهت را نشان می‌دهد.",
+     "en": "'nach draußen' indicates a direction."
+    }
+   ]
   },
   {
    "id": "ex-tempadv-1",
@@ -716,8 +740,17 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "'nie' antwortet auf 'wann?' (nie = zu keinem Zeitpunkt).",
-   "explanationAfterAnswerFA": "«nie» به «wann?» پاسخ می‌دهد (nie = هیچ‌وقت).",
-   "explanationAfterAnswerEN": "'nie' answers 'when?' (nie = at no point in time)."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "nie",
+       "fa": "هیچ‌وقت؛ جواب wann? (کی؟)",
+       "en": "never; answers wann? (when?)"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-tempadv-2",
@@ -736,8 +769,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'bald' zeigt einen nahen Zeitpunkt in der Zukunft an.",
-   "explanationAfterAnswerFA": "«bald» یک زمان نزدیک در آینده را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "'bald' indicates a near point in the future."
+   "erklaerung": [
+    {
+     "fa": "«bald» یک زمان نزدیک در آینده را نشان می‌دهد.",
+     "en": "'bald' indicates a near point in the future."
+    }
+   ]
   },
   {
    "id": "ex-tempadv-3",
@@ -768,8 +805,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Diese Adverbien bilden eine Skala der Häufigkeit.",
-   "explanationAfterAnswerFA": "این قیدها یک مقیاس تکرار را می‌سازند.",
-   "explanationAfterAnswerEN": "These adverbs form a scale of frequency."
+   "erklaerung": [
+    {
+     "fa": "این قیدها یک مقیاس تکرار را می‌سازند.",
+     "en": "These adverbs form a scale of frequency."
+    }
+   ]
   },
   {
    "id": "ex-tempadv-4",
@@ -791,8 +832,12 @@
     "correctSentence": "Er kommt immer pünktlich zur Arbeit."
    },
    "explanationAfterAnswerDE": "Temporaladverbien stehen oft direkt nach dem Verb.",
-   "explanationAfterAnswerFA": "قید زمان اغلب مستقیم بعد از فعل می‌آید.",
-   "explanationAfterAnswerEN": "Adverbs of time often come right after the verb."
+   "erklaerung": [
+    {
+     "fa": "قید زمان اغلب مستقیم بعد از فعل می‌آید.",
+     "en": "Adverbs of time often come right after the verb."
+    }
+   ]
   },
   {
    "id": "ex-modadv-1",
@@ -812,8 +857,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "'schnell' antwortet auf 'wie?' und ist ein Modaladverb.",
-   "explanationAfterAnswerFA": "«schnell» به «wie?» پاسخ می‌دهد و قید حالت است.",
-   "explanationAfterAnswerEN": "'schnell' answers 'how?' and is an adverb of manner."
+   "erklaerung": [
+    {
+     "fa": "«schnell» به «wie?» پاسخ می‌دهد و قید حالت است.",
+     "en": "'schnell' answers 'how?' and is an adverb of manner."
+    }
+   ]
   },
   {
    "id": "ex-modadv-2",
@@ -832,8 +881,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'leider' drückt Bedauern über die Art der Handlung aus.",
-   "explanationAfterAnswerFA": "«leider» تأسف دربارهٔ نحوهٔ انجام کنش را بیان می‌کند.",
-   "explanationAfterAnswerEN": "'leider' expresses regret about the manner of the action."
+   "erklaerung": [
+    {
+     "fa": "«leider» تأسف دربارهٔ نحوهٔ انجام کنش را بیان می‌کند.",
+     "en": "'leider' expresses regret about the manner of the action."
+    }
+   ]
   },
   {
    "id": "ex-modadv-3",
@@ -851,8 +904,12 @@
     "correctAnswer": "Er arbeitet sorgfältig."
    },
    "explanationAfterAnswerDE": "Im Deutschen sind Adjektiv und Adverb oft formgleich.",
-   "explanationAfterAnswerFA": "در آلمانی، صفت و قید اغلب شکل یکسانی دارند.",
-   "explanationAfterAnswerEN": "In German, adjectives and adverbs often have the same form."
+   "erklaerung": [
+    {
+     "fa": "در آلمانی، صفت و قید اغلب شکل یکسانی دارند.",
+     "en": "In German, adjectives and adverbs often have the same form."
+    }
+   ]
   },
   {
    "id": "ex-modadv-4",
@@ -873,8 +930,12 @@
     "correctSentence": "Er hört gern klassische Musik."
    },
    "explanationAfterAnswerDE": "'gern' steht meist direkt nach dem konjugierten Verb.",
-   "explanationAfterAnswerFA": "«gern» معمولاً مستقیم بعد از فعل صرف‌شده می‌آید.",
-   "explanationAfterAnswerEN": "'gern' usually comes right after the conjugated verb."
+   "erklaerung": [
+    {
+     "fa": "«gern» معمولاً مستقیم بعد از فعل صرف‌شده می‌آید.",
+     "en": "'gern' usually comes right after the conjugated verb."
+    }
+   ]
   },
   {
    "id": "ex-partik-1",
@@ -894,8 +955,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "'doch mal' macht eine Aufforderung freundlicher.",
-   "explanationAfterAnswerFA": "«doch mal» درخواست را دوستانه‌تر می‌کند.",
-   "explanationAfterAnswerEN": "'doch mal' makes a request friendlier."
+   "erklaerung": [
+    {
+     "fa": "«doch mal» درخواست را دوستانه‌تر می‌کند.",
+     "en": "'doch mal' makes a request friendlier."
+    }
+   ]
   },
   {
    "id": "ex-partik-2",
@@ -914,8 +979,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'wohl' drückt eine Vermutung aus.",
-   "explanationAfterAnswerFA": "«wohl» حدس را بیان می‌کند.",
-   "explanationAfterAnswerEN": "'wohl' expresses an assumption."
+   "erklaerung": [
+    {
+     "fa": "«wohl» حدس را بیان می‌کند.",
+     "en": "'wohl' expresses an assumption."
+    }
+   ]
   },
   {
    "id": "ex-partik-3",
@@ -946,8 +1015,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Jede Partikel trägt eine eigene Sprechhaltung.",
-   "explanationAfterAnswerFA": "هر واژهٔ تأکیدی نگرش گفتاری مخصوص خودش را دارد.",
-   "explanationAfterAnswerEN": "Each particle carries its own speaker attitude."
+   "erklaerung": [
+    {
+     "fa": "هر واژهٔ تأکیدی نگرش گفتاری مخصوص خودش را دارد.",
+     "en": "Each particle carries its own speaker attitude."
+    }
+   ]
   },
   {
    "id": "ex-partik-4",
@@ -965,8 +1038,12 @@
     "correctAnswer": "So ist es halt."
    },
    "explanationAfterAnswerDE": "'halt' drückt eine gewisse Resignation aus.",
-   "explanationAfterAnswerFA": "«halt» نوعی تسلیم را بیان می‌کند.",
-   "explanationAfterAnswerEN": "'halt' expresses a kind of resignation."
+   "erklaerung": [
+    {
+     "fa": "«halt» نوعی تسلیم را بیان می‌کند.",
+     "en": "'halt' expresses a kind of resignation."
+    }
+   ]
   }
  ]
 }

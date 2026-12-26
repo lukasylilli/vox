@@ -6,6 +6,8 @@
 //
 //   · Muster ist die Lektion `verb-praep-erste` (A1). ALLE Lektionen jedes
 //     Niveaus und Decks sehen so aus, neue von Anfang an: keine Ausnahmeliste;
+//   · dieselbe Regel für jede Übung (`erklaerung`, Aufträge) und jeden Hinweis
+//     zu einem Beispiel (`note`);
 //   · dieselbe Regel für die kurze Einleitung auf der Grammatik-Seite eines
 //     Decks (`einleitung` im Katalog);
 //   · Schlussprüfung: jede Lektion und jede Einleitung wird fa/en auf einem
@@ -106,6 +108,7 @@ void _pruefeTeile(String wo, List<GrammatikTeil> teile) {
       expect(t.en, isNotEmpty, reason: ort);
       expect(t.fa + t.en, isNot(contains('**')), reason: ort);
       expect(t.fa, isNot(matches(_reihe)), reason: '$ort ⇒ Wortliste');
+      expect(t.fa, isNot(matches('[⇐⇒→↔]')), reason: '$ort ⇒ in Worten');
       continue;
     }
     expect(t.de, isNot(contains(_persisch)), reason: ort);
@@ -146,6 +149,11 @@ void main() {
         (l as Map<String, dynamic>)['slug'] as String: l,
   };
 
+  final uebungenRoh = [
+    for (final f in grammatikContentFiles)
+      ...((jsonDecode(File(f).readAsStringSync()) as Map)['exercises'] as List)
+          .cast<Map<String, dynamic>>(),
+  ];
   final katalog = GrammatikKatalog.fromJson(
       jsonDecode(File('assets/data/grammatik_katalog.json').readAsStringSync())
           as Map<String, dynamic>);
@@ -195,6 +203,36 @@ void main() {
     }
   });
 
+  test('jede Übung und jeder Hinweis zu einem Beispiel: dieselbe Regel', () {
+    for (final x in uebungenRoh) {
+      final id = '${x['lessonSlug']}/${x['id']}';
+      expect(
+          x.keys,
+          isNot(anyOf(contains('explanationAfterAnswerFA'),
+              contains('explanationAfterAnswerEN'))),
+          reason: '$id: Erklärung nur in `erklaerung`');
+      _pruefeTeile(id, GrammatikTeil.liste(x['erklaerung']));
+      final p = x['payload'] as Map<String, dynamic>;
+      for (final fa in [x['promptFA'], p['instructionFA'] ?? '']) {
+        expect(saetzeImPersischen(fa as String), isEmpty, reason: '$id: $fa');
+        expect(fa, isNot(matches(_reihe)), reason: '$id: $fa');
+        if (fa.isNotEmpty) expect(fa, contains(_persisch), reason: id);
+      }
+      for (final en in [x['promptEN'], p['instructionEN'] ?? '']) {
+        expect(saetzeImEnglischen(en as String), isEmpty, reason: '$id: $en');
+      }
+    }
+    for (final l in roh.values) {
+      for (final e in (l['examples'] as List).cast<Map<String, dynamic>>()) {
+        expect(e.keys, isNot(anyOf(contains('noteFA'), contains('noteEN'))),
+            reason: '${l['slug']}: Hinweis nur in `note`');
+        if (e['note'] != null) {
+          _pruefeTeile('${l['slug']} ${e['id']}', GrammatikTeil.liste(e['note']));
+        }
+      }
+    }
+  });
+
   test('Einleitung jedes Decks mit eigenen Lektionen: dieselbe Regel', () {
     var n = 0;
     for (final d in katalog.decks) {
@@ -234,6 +272,27 @@ void main() {
         expect(find.byType(SatzKarte),
             findsNWidgets(teile.where((t) => t.istSatz || t.istListe).length),
             reason: ort);
+      }
+      // Erklärungen der Übungen und Hinweise der Beispiele.
+      final kurz = <String, List<GrammatikTeil>>{
+        for (final x in uebungenRoh)
+          '${x['lessonSlug']}/${x['id']}': GrammatikTeil.liste(x['erklaerung']),
+        for (final l in lektionen.values)
+          for (final e in l.examples)
+            if (e.note.isNotEmpty) '${l.slug}: ${e.german}': e.note,
+      };
+      for (final MapEntry(key: ort, value: teile) in kurz.entries) {
+        await tester.pumpWidget(_app(
+            sprache,
+            Scaffold(
+              body: SingleChildScrollView(
+                child: Padding(
+                  padding: const EdgeInsets.all(32),
+                  child: ErklaerungTeile(teile, inKarte: true),
+                ),
+              ),
+            )));
+        expect(tester.takeException(), isNull, reason: ort);
       }
     });
   }

@@ -38,8 +38,9 @@ GrammatikUebung _frage(int i) => GrammatikUebung.ausJson({
         'alternatives': ['schlecht'],
       },
       'explanationAfterAnswerDE': 'Erklärung',
-      'explanationAfterAnswerFA': 'توضیح',
-      'explanationAfterAnswerEN': 'why',
+      'erklaerung': [
+        {'fa': 'توضیح', 'en': 'why'}
+      ],
     })!;
 
 final _gemerkt = <PruefungsErgebnis>[];

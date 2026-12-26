@@ -153,8 +153,12 @@
      "meaningFA": "او هر روز آلمانی یاد می‌گیرد.",
      "meaningEN": "She learns German every day.",
      "noteDE": "Endung -t bei 'sie' (3. Person Singular).",
-     "noteFA": "پایانهٔ -t برای «sie» (سوم شخص مفرد).",
-     "noteEN": "Ending -t for 'sie' (3rd person singular)."
+     "note": [
+      {
+       "fa": "پایانهٔ -t برای «sie» (سوم شخص مفرد).",
+       "en": "Ending -t for 'sie' (3rd person singular)."
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -192,8 +196,17 @@
      "meaningFA": "مدت زیادی است منتظر اتوبوس هستی؟",
      "meaningEN": "Have you been waiting for the bus for a long time?",
      "noteDE": "Stamm 'wart-' endet auf -t ⇒ zusätzliches -e- vor -st: wart-e-st.",
-     "noteFA": "ریشه‌ی «wart-» به -t ختم می‌شود ⇒ قبل از -st یک -e- اضافه می‌شود: wart-e-st.",
-     "noteEN": "Stem 'wart-' ends in -t ⇒ extra -e- before -st: wart-e-st."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "wart-e-st",
+         "fa": "ریشه به -t ختم می‌شود، پس یک e اضافه می‌شود",
+         "en": "the stem ends in -t, so an e is added"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-8",
@@ -201,8 +214,17 @@
      "meaningFA": "نام او توبیاس است و کنار من می‌نشیند.",
      "meaningEN": "His name is Tobias and he sits next to me.",
      "noteDE": "Stämme 'heiß-' und 'sitz-' enden auf -ß/-z ⇒ bei 'er' nur -t, kein doppeltes -s-.",
-     "noteFA": "ریشه‌های «heiß-» و «sitz-» به -ß/-z ختم می‌شوند ⇒ برای «er» فقط -t می‌آید.",
-     "noteEN": "Stems 'heiß-' and 'sitz-' end in -ß/-z ⇒ only -t for 'er', no extra -s-."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "heiß-t, sitz-t",
+         "fa": "برای er فقط پایانه‌ی -t",
+         "en": "er takes only -t"
+        }
+       ]
+      }
+     ]
     }
    ],
    "tables": [
@@ -676,8 +698,17 @@
      "meaningFA": "او دیروز پنجره را تمیز کرد.",
      "meaningEN": "She cleaned the window yesterday.",
      "noteDE": "Partizip II: ge + putz + t.",
-     "noteFA": "Partizip II: ge + putz + t.",
-     "noteEN": "Partizip II: ge + putz + t."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "ge-putz-t",
+         "fa": "Partizip II فعل باقاعده",
+         "en": "Partizip II of a regular verb"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -741,8 +772,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Bei 'sie' (3. Person Singular) verwendet man die Endung -t.",
-   "explanationAfterAnswerFA": "برای «sie» (سوم شخص مفرد) از پایانهٔ -t استفاده می‌شود.",
-   "explanationAfterAnswerEN": "For 'sie' (3rd person singular), the ending -t is used."
+   "erklaerung": [
+    {
+     "fa": "برای «sie» (سوم شخص مفرد) از پایانهٔ -t استفاده می‌شود.",
+     "en": "For 'sie' (3rd person singular), the ending -t is used."
+    }
+   ]
   },
   {
    "id": "ex-konjugation-2",
@@ -762,8 +797,12 @@
     "correctSentence": "Wir wohnen in Hamburg."
    },
    "explanationAfterAnswerDE": "Das Verb steht immer an zweiter Position im Hauptsatz.",
-   "explanationAfterAnswerFA": "فعل همیشه در جایگاه دوم جملهٔ اصلی قرار می‌گیرد.",
-   "explanationAfterAnswerEN": "The verb always occupies the second position in a main clause."
+   "erklaerung": [
+    {
+     "fa": "فعل همیشه در جایگاه دوم جملهٔ اصلی قرار می‌گیرد.",
+     "en": "The verb always occupies the second position in a main clause."
+    }
+   ]
   },
   {
    "id": "ex-konjugation-3",
@@ -782,8 +821,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Bei 'ich' verwendet man die Endung -e.",
-   "explanationAfterAnswerFA": "برای «ich» از پایانهٔ -e استفاده می‌شود.",
-   "explanationAfterAnswerEN": "For 'ich', the ending -e is used."
+   "erklaerung": [
+    {
+     "fa": "برای «ich» از پایانهٔ -e استفاده می‌شود.",
+     "en": "For 'ich', the ending -e is used."
+    }
+   ]
   },
   {
    "id": "ex-konjugation-4",
@@ -814,8 +857,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Jede Person hat im Präsens eine feste Endung.",
-   "explanationAfterAnswerFA": "هر شخص در زمان حال یک پایانهٔ ثابت دارد.",
-   "explanationAfterAnswerEN": "Each person has a fixed ending in the present tense."
+   "erklaerung": [
+    {
+     "fa": "هر شخص در زمان حال یک پایانهٔ ثابت دارد.",
+     "en": "Each person has a fixed ending in the present tense."
+    }
+   ]
   },
   {
    "id": "ex-sein-1",
@@ -835,8 +882,12 @@
     "correctIndex": 3
    },
    "explanationAfterAnswerDE": "Bei 'wir' verwendet man 'sind'.",
-   "explanationAfterAnswerFA": "برای «wir» از «sind» استفاده می‌شود.",
-   "explanationAfterAnswerEN": "For 'wir', 'sind' is used."
+   "erklaerung": [
+    {
+     "fa": "برای «wir» از «sind» استفاده می‌شود.",
+     "en": "For 'wir', 'sind' is used."
+    }
+   ]
   },
   {
    "id": "ex-sein-2",
@@ -855,8 +906,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Bei 'ihr' lautet die Form 'seid' (nicht 'seit'!).",
-   "explanationAfterAnswerFA": "برای «ihr» شکل درست «seid» است (نه «seit»!).",
-   "explanationAfterAnswerEN": "For 'ihr', the form is 'seid' (not 'seit'!)."
+   "erklaerung": [
+    {
+     "fa": "برای «ihr» شکل درست «seid» است (نه «seit»!).",
+     "en": "For 'ihr', the form is 'seid' (not 'seit'!)."
+    }
+   ]
   },
   {
    "id": "ex-sein-3",
@@ -877,8 +932,12 @@
     "correctSentence": "Die Kinder sind im Garten."
    },
    "explanationAfterAnswerDE": "Das Verb 'sind' steht an zweiter Position.",
-   "explanationAfterAnswerFA": "فعل «sind» در جایگاه دوم قرار می‌گیرد.",
-   "explanationAfterAnswerEN": "The verb 'sind' occupies the second position."
+   "erklaerung": [
+    {
+     "fa": "فعل «sind» در جایگاه دوم قرار می‌گیرد.",
+     "en": "The verb 'sind' occupies the second position."
+    }
+   ]
   },
   {
    "id": "ex-sein-4",
@@ -896,8 +955,12 @@
     "correctAnswer": "Wir sind in der Küche."
    },
    "explanationAfterAnswerDE": "Bei 'wir' verwendet man immer 'sind'.",
-   "explanationAfterAnswerFA": "برای «wir» همیشه از «sind» استفاده می‌شود.",
-   "explanationAfterAnswerEN": "For 'wir', 'sind' is always used."
+   "erklaerung": [
+    {
+     "fa": "برای «wir» همیشه از «sind» استفاده می‌شود.",
+     "en": "For 'wir', 'sind' is always used."
+    }
+   ]
   },
   {
    "id": "ex-haben-1",
@@ -917,8 +980,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Bei 'ihr' verwendet man 'habt'.",
-   "explanationAfterAnswerFA": "برای «ihr» از «habt» استفاده می‌شود.",
-   "explanationAfterAnswerEN": "For 'ihr', 'habt' is used."
+   "erklaerung": [
+    {
+     "fa": "برای «ihr» از «habt» استفاده می‌شود.",
+     "en": "For 'ihr', 'habt' is used."
+    }
+   ]
   },
   {
    "id": "ex-haben-2",
@@ -937,8 +1004,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Bei 'er/sie/es' lautet die Form 'hat'.",
-   "explanationAfterAnswerFA": "برای «er/sie/es» شکل درست «hat» است.",
-   "explanationAfterAnswerEN": "For 'er/sie/es', the form is 'hat'."
+   "erklaerung": [
+    {
+     "fa": "برای «er/sie/es» شکل درست «hat» است.",
+     "en": "For 'er/sie/es', the form is 'hat'."
+    }
+   ]
   },
   {
    "id": "ex-haben-3",
@@ -958,8 +1029,12 @@
     "correctSentence": "Wir haben viel Zeit."
    },
    "explanationAfterAnswerDE": "Das Verb 'haben' steht an zweiter Position.",
-   "explanationAfterAnswerFA": "فعل «haben» در جایگاه دوم قرار می‌گیرد.",
-   "explanationAfterAnswerEN": "The verb 'haben' occupies the second position."
+   "erklaerung": [
+    {
+     "fa": "فعل «haben» در جایگاه دوم قرار می‌گیرد.",
+     "en": "The verb 'haben' occupies the second position."
+    }
+   ]
   },
   {
    "id": "ex-haben-4",
@@ -990,8 +1065,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Jede Person hat eine eigene Form von 'haben'.",
-   "explanationAfterAnswerFA": "هر شخص شکل مخصوص خودش را از «haben» دارد.",
-   "explanationAfterAnswerEN": "Each person has its own form of 'haben'."
+   "erklaerung": [
+    {
+     "fa": "هر شخص شکل مخصوص خودش را از «haben» دارد.",
+     "en": "Each person has its own form of 'haben'."
+    }
+   ]
   },
   {
    "id": "ex-regelmaessig-1",
@@ -1011,8 +1090,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Partizip II von 'planen': ge + plan + t.",
-   "explanationAfterAnswerFA": "Partizip II فعل «planen»: ge + plan + t.",
-   "explanationAfterAnswerEN": "Partizip II of 'planen': ge + plan + t."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ge-plan-t",
+       "fa": "Partizip II از planen",
+       "en": "Partizip II of planen"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-regelmaessig-2",
@@ -1031,8 +1119,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Partizip II von 'suchen': ge + such + t.",
-   "explanationAfterAnswerFA": "Partizip II فعل «suchen»: ge + such + t.",
-   "explanationAfterAnswerEN": "Partizip II of 'suchen': ge + such + t."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ge-such-t",
+       "fa": "Partizip II از suchen",
+       "en": "Partizip II of suchen"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-regelmaessig-3",
@@ -1054,8 +1151,12 @@
     "correctSentence": "Hast du die Tür schon geöffnet?"
    },
    "explanationAfterAnswerDE": "Im Perfekt steht das Hilfsverb an Position 2, das Partizip II am Satzende.",
-   "explanationAfterAnswerFA": "در Perfekt، فعل کمکی در جایگاه دوم و Partizip II در انتهای جمله می‌آید.",
-   "explanationAfterAnswerEN": "In the Perfect tense, the auxiliary verb is in position 2, and the Partizip II is at the end."
+   "erklaerung": [
+    {
+     "fa": "در Perfekt، فعل کمکی در جایگاه دوم و Partizip II در انتهای جمله می‌آید.",
+     "en": "In the Perfect tense, the auxiliary verb is in position 2, and the Partizip II is at the end."
+    }
+   ]
   },
   {
    "id": "ex-regelmaessig-4",
@@ -1073,8 +1174,12 @@
     "correctAnswer": "Die Kollegen haben das Meeting organisiert."
    },
    "explanationAfterAnswerDE": "Regelmäßige Verben bilden das Perfekt mit 'haben' + Partizip II (ge-...-t).",
-   "explanationAfterAnswerFA": "افعال باقاعده Perfekt را با «haben» + Partizip II (ge-...-t) می‌سازند.",
-   "explanationAfterAnswerEN": "Regular verbs form the Perfect tense with 'haben' + Partizip II (ge-...-t)."
+   "erklaerung": [
+    {
+     "fa": "افعال باقاعده Perfekt را با «haben» + Partizip II (ge-...-t) می‌سازند.",
+     "en": "Regular verbs form the Perfect tense with 'haben' + Partizip II (ge-...-t)."
+    }
+   ]
   },
   {
    "id": "ex-konjugation-5",
@@ -1094,8 +1199,17 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Stamm 'arbeit-' endet auf -t ⇒ zusätzliches -e- vor -st: arbeit-e-st.",
-   "explanationAfterAnswerFA": "ریشه‌ی «arbeit-» به -t ختم می‌شود ⇒ قبل از -st یک -e- اضافه می‌شود: arbeit-e-st.",
-   "explanationAfterAnswerEN": "Stem 'arbeit-' ends in -t ⇒ extra -e- before -st: arbeit-e-st."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "arbeit-e-st",
+       "fa": "ریشه به -t ختم می‌شود، پس یک e اضافه می‌شود",
+       "en": "the stem ends in -t, so an e is added"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-konjugation-6",
@@ -1114,8 +1228,17 @@
     ]
    },
    "explanationAfterAnswerDE": "Stamm 'heiß-' endet auf -ß ⇒ bei 'du' nur -t: heiß-t.",
-   "explanationAfterAnswerFA": "ریشه‌ی «heiß-» به -ß ختم می‌شود ⇒ برای «du» فقط -t: heiß-t.",
-   "explanationAfterAnswerEN": "Stem 'heiß-' ends in -ß ⇒ only -t for 'du': heiß-t."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "heiß-t",
+       "fa": "ریشه به -ß ختم می‌شود، پس برای du فقط -t",
+       "en": "the stem ends in -ß, so du takes only -t"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ex-konjugation-7",
@@ -1135,8 +1258,17 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Stamm 'regn-' endet auf -n nach Konsonant ⇒ zusätzliches -e- vor -t: regn-e-t.",
-   "explanationAfterAnswerFA": "ریشه‌ی «regn-» بعد از صامت به -n ختم می‌شود ⇒ قبل از -t یک -e- اضافه می‌شود: regn-e-t.",
-   "explanationAfterAnswerEN": "Stem 'regn-' ends in -n after a consonant ⇒ extra -e- before -t: regn-e-t."
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "regn-e-t",
+       "fa": "ریشه به یک حرف بی‌صدا و -n ختم می‌شود، پس یک e اضافه می‌شود",
+       "en": "the stem ends in a consonant + -n, so an e is added"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

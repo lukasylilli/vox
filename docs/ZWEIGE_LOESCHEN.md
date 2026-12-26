@@ -146,3 +146,4 @@
 - `temp/nomen-adjektiv-praep-grammatik` (2026-12-26 gemergt: Grammatik des Decks Nomen · Verb · Adjektiv + Präposition)
 - `temp/grammatik-satzkarten` (2026-12-26 gemergt: Satzkarten in den Grammatik-Lektionen, Stufe 1)
 - `temp/grammatik-satzkarten-2` (2026-12-26 gemergt: Satzkarten in allen Lektionen und Deck-Einleitungen, Stufe 2)
+- `temp/uebungen-satzkarten` (2026-12-26 gemergt: Satzkarten in Übungen und Beispiel-Hinweisen, Stufe 3)

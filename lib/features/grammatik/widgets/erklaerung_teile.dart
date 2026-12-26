@@ -18,11 +18,16 @@ import '../../../core/constants/vox_colors.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/klick_wort_text.dart';
+import '../../../core/widgets/vox_button.dart';
 import '../models/grammatik_lektion.dart';
 
 class ErklaerungTeile extends StatelessWidget {
-  const ErklaerungTeile(this.teile, {super.key});
+  const ErklaerungTeile(this.teile, {super.key, this.inKarte = false});
   final List<GrammatikTeil> teile;
+
+  /// Steht schon auf einer Karte (Beispielsatz, Rückmeldung einer Übung):
+  /// Wortlisten dann ohne eigenen Rahmen.
+  final bool inKarte;
 
   @override
   Widget build(BuildContext context) {
@@ -31,7 +36,13 @@ class ErklaerungTeile extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         for (final t in teile)
-          if (t.istSatz || t.istListe)
+          if (t.istListe && inKarte)
+            for (final a in t.analyse)
+              Padding(
+                padding: const EdgeInsets.only(top: 6),
+                child: WortZeile(a),
+              )
+          else if (t.istSatz || t.istListe)
             SatzKarte(t)
           else
             Padding(
@@ -81,7 +92,7 @@ class SatzKarte extends StatelessWidget {
           for (final (i, a) in satz.analyse.indexed)
             Padding(
               padding: EdgeInsets.only(top: i == 0 && satz.istListe ? 0 : 6),
-              child: _WortZeile(a),
+              child: WortZeile(a),
             ),
         ],
       ),
@@ -121,8 +132,8 @@ class SatzKarte extends StatelessWidget {
 
 /// Ein deutsches Wort (oder eine kurze Verbindung) im Kästchen, daneben die
 /// Bedeutung. Lange Verbindungen brechen um, statt hinauszuragen.
-class _WortZeile extends StatelessWidget {
-  const _WortZeile(this.a);
+class WortZeile extends StatelessWidget {
+  const WortZeile(this.a, {super.key});
   final GrammatikAnalyse a;
 
   @override
@@ -156,4 +167,24 @@ class _WortZeile extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Zeigt oder verbirgt die Erklärung auf Deutsch (Lektion und Übung).
+class DeutschKnopf extends StatelessWidget {
+  const DeutschKnopf({super.key, required this.offen, required this.onPressed});
+  final bool offen;
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) => KeyedSubtree(
+        key: const ValueKey('knopf_erklaerung_deutsch'),
+        child: VoxButton.secondary(
+          onPressed: onPressed,
+          icon: offen ? Icons.visibility_off_outlined : Icons.translate_rounded,
+          label: AppL10n.t(
+              context, offen ? 'erkl_deutsch_aus' : 'erkl_deutsch_an'),
+          size: VoxButtonSize.small,
+          expand: false,
+        ),
+      );
 }

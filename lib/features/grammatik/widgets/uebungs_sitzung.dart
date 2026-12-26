@@ -90,6 +90,8 @@ class _UebungsSitzungState extends State<UebungsSitzung> {
     final u = widget.uebungen[_index];
     final theme = Theme.of(context);
     return ListView(
+      // Neue Übung ⇒ wieder ganz oben (die Rückmeldung davor kann lang sein).
+      key: ValueKey('uebung-$_durchgang-$_index'),
       padding: const EdgeInsets.all(AppSizes.md),
       children: [
         Text(

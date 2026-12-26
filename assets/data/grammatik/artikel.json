@@ -78,8 +78,12 @@
      "meaningFA": "من یک سگ می‌بینم. سگ قهوه‌ای است.",
      "meaningEN": "I see a dog. The dog is brown.",
      "noteDE": "Erste Erwähnung: unbestimmt; zweite: bestimmt.",
-     "noteFA": "اولین ذکر: نامعین؛ دومین: معین.",
-     "noteEN": "First mention: indefinite; second: definite."
+     "note": [
+      {
+       "fa": "اولین ذکر: نامعین؛ دومین: معین.",
+       "en": "First mention: indefinite; second: definite."
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -111,8 +115,12 @@
      "meaningFA": "بچه‌ها به توجه زیادی نیاز دارند.",
      "meaningEN": "Children need a lot of attention.",
      "noteDE": "Plural: kein Artikel bei allgemeiner Aussage.",
-     "noteFA": "جمع: بدون آرتیکل در گفتهٔ کلی.",
-     "noteEN": "Plural: no article for general statements."
+     "note": [
+      {
+       "fa": "جمع: بدون آرتیکل در گفتهٔ کلی.",
+       "en": "Plural: no article for general statements."
+      }
+     ]
     }
    ],
    "tables": [
@@ -273,8 +281,12 @@
      "meaningFA": "او مهندس است.",
      "meaningEN": "He is an engineer.",
      "noteDE": "Beruf nach 'sein': kein Artikel.",
-     "noteFA": "شغل بعد از «sein»: بدون آرتیکل.",
-     "noteEN": "Profession after 'sein': no article."
+     "note": [
+      {
+       "fa": "شغل بعد از «sein»: بدون آرتیکل.",
+       "en": "Profession after 'sein': no article."
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -881,8 +893,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Erste Erwähnung: unbestimmter Artikel; zweite: bestimmter Artikel.",
-   "explanationAfterAnswerFA": "اولین ذکر: آرتیکل نامعین؛ دومین: معین.",
-   "explanationAfterAnswerEN": "First mention: indefinite article; second: definite article."
+   "erklaerung": [
+    {
+     "fa": "اولین ذکر: آرتیکل نامعین؛ دومین: معین.",
+     "en": "First mention: indefinite article; second: definite article."
+    }
+   ]
   },
   {
    "id": "ex-bestimm-2",
@@ -901,8 +917,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'Fahrrad' ist neutrum: 'ein' im Akkusativ.",
-   "explanationAfterAnswerFA": "«Fahrrad» خنثی است: «ein» در Akkusativ.",
-   "explanationAfterAnswerEN": "'Fahrrad' is neuter: 'ein' in the accusative."
+   "erklaerung": [
+    {
+     "fa": "«Fahrrad» خنثی است: «ein» در Akkusativ.",
+     "en": "'Fahrrad' is neuter: 'ein' in the accusative."
+    }
+   ]
   },
   {
    "id": "ex-bestimm-3",
@@ -929,8 +949,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Maskulinum und Neutrum teilen sich die Form 'ein' im Nominativ.",
-   "explanationAfterAnswerFA": "مذکر و خنثی در Nominativ شکل «ein» را مشترک دارند.",
-   "explanationAfterAnswerEN": "Masculine and neuter share the form 'ein' in the nominative."
+   "erklaerung": [
+    {
+     "fa": "مذکر و خنثی در Nominativ شکل «ein» را مشترک دارند.",
+     "en": "Masculine and neuter share the form 'ein' in the nominative."
+    }
+   ]
   },
   {
    "id": "ex-bestimm-4",
@@ -950,8 +974,12 @@
     "correctSentence": "Wir kaufen eine Wohnung."
    },
    "explanationAfterAnswerDE": "'Wohnung' ist feminin: 'eine' im Akkusativ.",
-   "explanationAfterAnswerFA": "«Wohnung» مؤنث است: «eine» در Akkusativ.",
-   "explanationAfterAnswerEN": "'Wohnung' is feminine: 'eine' in the accusative."
+   "erklaerung": [
+    {
+     "fa": "«Wohnung» مؤنث است: «eine» در Akkusativ.",
+     "en": "'Wohnung' is feminine: 'eine' in the accusative."
+    }
+   ]
   },
   {
    "id": "ex-null-1",
@@ -971,8 +999,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "Bei Berufen nach 'sein' wird kein Artikel verwendet.",
-   "explanationAfterAnswerFA": "در شغل بعد از «sein» آرتیکل استفاده نمی‌شود.",
-   "explanationAfterAnswerEN": "No article is used with professions after 'sein'."
+   "erklaerung": [
+    {
+     "fa": "در شغل بعد از «sein» آرتیکل استفاده نمی‌شود.",
+     "en": "No article is used with professions after 'sein'."
+    }
+   ]
   },
   {
    "id": "ex-null-2",
@@ -991,8 +1023,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Bei Stoffnamen im allgemeinen Sinn wird kein Artikel verwendet.",
-   "explanationAfterAnswerFA": "در اسم‌های ماده به معنای کلی آرتیکل استفاده نمی‌شود.",
-   "explanationAfterAnswerEN": "No article is used with substance names in a general sense."
+   "erklaerung": [
+    {
+     "fa": "در اسم‌های ماده به معنای کلی آرتیکل استفاده نمی‌شود.",
+     "en": "No article is used with substance names in a general sense."
+    }
+   ]
   },
   {
    "id": "ex-null-3",
@@ -1019,8 +1055,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Diese drei Fälle sind die häufigsten Nullartikel-Kontexte.",
-   "explanationAfterAnswerFA": "این سه مورد پرکاربردترین موقعیت‌های بدون آرتیکل هستند.",
-   "explanationAfterAnswerEN": "These three cases are the most common zero-article contexts."
+   "erklaerung": [
+    {
+     "fa": "این سه مورد پرکاربردترین موقعیت‌های بدون آرتیکل هستند.",
+     "en": "These three cases are the most common zero-article contexts."
+    }
+   ]
   },
   {
    "id": "ex-null-4",
@@ -1040,8 +1080,12 @@
     "correctSentence": "Hunde sind treue Tiere."
    },
    "explanationAfterAnswerDE": "Allgemeine Pluralaussagen brauchen keinen Artikel.",
-   "explanationAfterAnswerFA": "گفته‌های کلی جمع به آرتیکل نیاز ندارند.",
-   "explanationAfterAnswerEN": "General plural statements need no article."
+   "erklaerung": [
+    {
+     "fa": "گفته‌های کلی جمع به آرتیکل نیاز ندارند.",
+     "en": "General plural statements need no article."
+    }
+   ]
   },
   {
    "id": "ex-poss-1",
@@ -1061,8 +1105,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Bei 'du' verwendet man den Possessivartikel 'dein'.",
-   "explanationAfterAnswerFA": "برای «du» از آرتیکل ملکی «dein» استفاده می‌شود.",
-   "explanationAfterAnswerEN": "For 'du', the possessive article 'dein' is used."
+   "erklaerung": [
+    {
+     "fa": "برای «du» از آرتیکل ملکی «dein» استفاده می‌شود.",
+     "en": "For 'du', the possessive article 'dein' is used."
+    }
+   ]
   },
   {
    "id": "ex-poss-2",
@@ -1081,8 +1129,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'Ausweis' ist maskulin im Akkusativ: 'euren'.",
-   "explanationAfterAnswerFA": "«Ausweis» مذکر در Akkusativ است: «euren».",
-   "explanationAfterAnswerEN": "'Ausweis' is masculine in the accusative: 'euren'."
+   "erklaerung": [
+    {
+     "fa": "«Ausweis» مذکر در Akkusativ است: «euren».",
+     "en": "'Ausweis' is masculine in the accusative: 'euren'."
+    }
+   ]
   },
   {
    "id": "ex-poss-3",
@@ -1113,8 +1165,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Jede Person hat einen eigenen Possessivartikel.",
-   "explanationAfterAnswerFA": "هر شخص آرتیکل ملکی مخصوص خودش را دارد.",
-   "explanationAfterAnswerEN": "Each person has its own possessive article."
+   "erklaerung": [
+    {
+     "fa": "هر شخص آرتیکل ملکی مخصوص خودش را دارد.",
+     "en": "Each person has its own possessive article."
+    }
+   ]
   },
   {
    "id": "ex-poss-4",
@@ -1135,8 +1191,12 @@
     "correctSentence": "Unser Haus liegt am Stadtrand."
    },
    "explanationAfterAnswerDE": "'Haus' ist neutrum: 'unser' bleibt unverändert im Nominativ.",
-   "explanationAfterAnswerFA": "«Haus» خنثی است: «unser» در Nominativ بدون تغییر می‌ماند.",
-   "explanationAfterAnswerEN": "'Haus' is neuter: 'unser' stays unchanged in the nominative."
+   "erklaerung": [
+    {
+     "fa": "«Haus» خنثی است: «unser» در Nominativ بدون تغییر می‌ماند.",
+     "en": "'Haus' is neuter: 'unser' stays unchanged in the nominative."
+    }
+   ]
   },
   {
    "id": "ex-demo-1",
@@ -1156,8 +1216,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'Rock' ist maskulin: 'dieser' im Nominativ.",
-   "explanationAfterAnswerFA": "«Rock» مذکر است: «dieser» در Nominativ.",
-   "explanationAfterAnswerEN": "'Rock' is masculine: 'dieser' in the nominative."
+   "erklaerung": [
+    {
+     "fa": "«Rock» مذکر است: «dieser» در Nominativ.",
+     "en": "'Rock' is masculine: 'dieser' in the nominative."
+    }
+   ]
   },
   {
    "id": "ex-demo-2",
@@ -1176,8 +1240,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'Film' ist maskulin im Akkusativ: 'diesen'.",
-   "explanationAfterAnswerFA": "«Film» مذکر در Akkusativ است: «diesen».",
-   "explanationAfterAnswerEN": "'Film' is masculine in the accusative: 'diesen'."
+   "erklaerung": [
+    {
+     "fa": "«Film» مذکر در Akkusativ است: «diesen».",
+     "en": "'Film' is masculine in the accusative: 'diesen'."
+    }
+   ]
   },
   {
    "id": "ex-demo-3",
@@ -1204,8 +1272,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'dieser' wird wie der bestimmte Artikel dekliniert.",
-   "explanationAfterAnswerFA": "«dieser» مانند آرتیکل معین صرف می‌شود.",
-   "explanationAfterAnswerEN": "'dieser' is declined like the definite article."
+   "erklaerung": [
+    {
+     "fa": "«dieser» مانند آرتیکل معین صرف می‌شود.",
+     "en": "'dieser' is declined like the definite article."
+    }
+   ]
   },
   {
    "id": "ex-demo-4",
@@ -1226,8 +1298,12 @@
     "correctSentence": "Dieses Café ist mein Lieblingsort."
    },
    "explanationAfterAnswerDE": "'Café' ist neutrum: 'dieses' im Nominativ.",
-   "explanationAfterAnswerFA": "«Café» خنثی است: «dieses» در Nominativ.",
-   "explanationAfterAnswerEN": "'Café' is neuter: 'dieses' in the nominative."
+   "erklaerung": [
+    {
+     "fa": "«Café» خنثی است: «dieses» در Nominativ.",
+     "en": "'Café' is neuter: 'dieses' in the nominative."
+    }
+   ]
   },
   {
    "id": "ex-indef-1",
@@ -1247,8 +1323,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'jeder' bezieht sich auf Singular und bedeutet 'alle einzeln'.",
-   "explanationAfterAnswerFA": "«jeder» به مفرد اشاره دارد و به معنای «همه به‌صورت تک‌تک» است.",
-   "explanationAfterAnswerEN": "'jeder' refers to the singular and means 'each one'."
+   "erklaerung": [
+    {
+     "fa": "«jeder» به مفرد اشاره دارد و به معنای «همه به‌صورت تک‌تک» است.",
+     "en": "'jeder' refers to the singular and means 'each one'."
+    }
+   ]
   },
   {
    "id": "ex-indef-2",
@@ -1267,8 +1347,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'Zeit' ist feminin: 'keine' im Akkusativ.",
-   "explanationAfterAnswerFA": "«Zeit» مؤنث است: «keine» در Akkusativ.",
-   "explanationAfterAnswerEN": "'Zeit' is feminine: 'keine' in the accusative."
+   "erklaerung": [
+    {
+     "fa": "«Zeit» مؤنث است: «keine» در Akkusativ.",
+     "en": "'Zeit' is feminine: 'keine' in the accusative."
+    }
+   ]
   },
   {
    "id": "ex-indef-3",
@@ -1295,8 +1379,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Jeder Indefinitartikel hat eine eigene Nuance.",
-   "explanationAfterAnswerFA": "هر آرتیکل نامعین یک نوانس (سایه‌معنایی) مخصوص خودش دارد.",
-   "explanationAfterAnswerEN": "Each indefinite article has its own nuance."
+   "erklaerung": [
+    {
+     "fa": "هر آرتیکل نامعین یک نوانس (سایه‌معنایی) مخصوص خودش دارد.",
+     "en": "Each indefinite article has its own nuance."
+    }
+   ]
   },
   {
    "id": "ex-indef-4",
@@ -1316,8 +1404,12 @@
     "correctSentence": "Einige Kollegen kommen später."
    },
    "explanationAfterAnswerDE": "'einige' + Plural-Nomen ohne weitere Endung.",
-   "explanationAfterAnswerFA": "«einige» + اسم جمع بدون پایانهٔ دیگر.",
-   "explanationAfterAnswerEN": "'einige' + plural noun without further ending."
+   "erklaerung": [
+    {
+     "fa": "«einige» + اسم جمع بدون پایانهٔ دیگر.",
+     "en": "'einige' + plural noun without further ending."
+    }
+   ]
   },
   {
    "id": "ex-interr-1",
@@ -1337,8 +1429,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'Zug' ist maskulin: 'welcher' im Nominativ.",
-   "explanationAfterAnswerFA": "«Zug» مذکر است: «welcher» در Nominativ.",
-   "explanationAfterAnswerEN": "'Zug' is masculine: 'welcher' in the nominative."
+   "erklaerung": [
+    {
+     "fa": "«Zug» مذکر است: «welcher» در Nominativ.",
+     "en": "'Zug' is masculine: 'welcher' in the nominative."
+    }
+   ]
   },
   {
    "id": "ex-interr-2",
@@ -1357,8 +1453,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'mit' verlangt Dativ; 'Bus' ist maskulin: 'welchem'.",
-   "explanationAfterAnswerFA": "«mit» به Dativ نیاز دارد؛ «Bus» مذکر است: «welchem».",
-   "explanationAfterAnswerEN": "'mit' requires the dative; 'Bus' is masculine: 'welchem'."
+   "erklaerung": [
+    {
+     "fa": "«mit» به Dativ نیاز دارد؛ «Bus» مذکر است: «welchem».",
+     "en": "'mit' requires the dative; 'Bus' is masculine: 'welchem'."
+    }
+   ]
   },
   {
    "id": "ex-interr-3",
@@ -1385,8 +1485,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'welcher' wird wie der bestimmte Artikel dekliniert.",
-   "explanationAfterAnswerFA": "«welcher» مانند آرتیکل معین صرف می‌شود.",
-   "explanationAfterAnswerEN": "'welcher' is declined like the definite article."
+   "erklaerung": [
+    {
+     "fa": "«welcher» مانند آرتیکل معین صرف می‌شود.",
+     "en": "'welcher' is declined like the definite article."
+    }
+   ]
   },
   {
    "id": "ex-interr-4",
@@ -1409,8 +1513,12 @@
     "correctSentence": "Welches Buch hast du gerade gelesen?"
    },
    "explanationAfterAnswerDE": "'Buch' ist neutrum: 'welches' im Akkusativ.",
-   "explanationAfterAnswerFA": "«Buch» خنثی است: «welches» در Akkusativ.",
-   "explanationAfterAnswerEN": "'Buch' is neuter: 'welches' in the accusative."
+   "erklaerung": [
+    {
+     "fa": "«Buch» خنثی است: «welches» در Akkusativ.",
+     "en": "'Buch' is neuter: 'welches' in the accusative."
+    }
+   ]
   }
  ]
 }

@@ -56,8 +56,9 @@ GrammatikUebung _uebung(String id) => GrammatikUebung.ausJson({
         'alternatives': ['geaufräumt', 'aufräumt'],
       },
       'explanationAfterAnswerDE': 'x',
-      'explanationAfterAnswerFA': 'x',
-      'explanationAfterAnswerEN': 'x',
+      'erklaerung': [
+        {'fa': 'x', 'en': 'x'}
+      ],
     })!;
 
 void main() {

@@ -173,10 +173,7 @@ class KatalogDeck {
         id: j['id'] as String,
         schlagwoerter: _texte(j['schlagwoerter']),
         pruefungen: _texte(j['pruefungen']),
-        einleitung: [
-          for (final t in j['einleitung'] as List<dynamic>? ?? const [])
-            GrammatikTeil.fromJson(t as Map<String, dynamic>),
-        ],
+        einleitung: GrammatikTeil.liste(j['einleitung']),
       );
 
   final String id;

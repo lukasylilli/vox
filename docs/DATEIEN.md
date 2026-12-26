@@ -943,7 +943,7 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 هر سطح یک پوشه (`?niveau=a2`)؛ همان ردیف‌های بخش Grammatik. تمرینی که به درس دیگری رفت: فیلد `key` = کلید قبلی ⇒ پیشرفت لایتنر می‌ماند.
 
 #### lib/features/grammatik/widgets/erklaerung_teile.dart [x] ✅ (2026-12-26)
-توضیح درس گرامر = تکه‌ها: متن به زبان کاربر و کارت جمله‌ی آلمانی یا فهرست کلمه (`SatzKarte`؛ تنها جایی که کارت جمله رسم می‌شود). داده: `teile` در `explanationBlocks`. قاعده: REGELN ۳.۱۲.
+توضیح درس گرامر = تکه‌ها: متن به زبان کاربر و کارت جمله‌ی آلمانی یا فهرست کلمه (`SatzKarte`؛ تنها جایی که کارت جمله رسم می‌شود). داده: `teile` در `explanationBlocks`، `erklaerung` در تمرین‌ها، `note` در مثال‌ها، `einleitung` در کاتالوگ (`GrammatikTeil.liste`). `DeutschKnopf` = دکمه‌ی توضیح آلمانی (درس و تمرین). قاعده: REGELN ۳.۱۲.
 
 #### lib/features/grammatik/widgets/deck_einleitung.dart [x] ✅ (2026-12-26)
 معرفی کوتاه بالای گرامر هر دک، همان ظاهر درس؛ داده: `einleitung` در `decks` کاتالوگ. استفاده: `deck_grammatik_screen.dart`، `grammar_topic_screen.dart` (فیلد `deck`)، `konnektoren_grammar_screen.dart`.

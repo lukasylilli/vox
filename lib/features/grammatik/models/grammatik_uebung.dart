@@ -28,6 +28,7 @@
 // mit drei zusätzlichen Arten (bedeutung · satzWahl · richtigFalsch), die es
 // in der Quelle nicht gibt.
 // Rein (ohne Flutter): tool/vokab_index.dart rechnet damit beim Bauen.
+import 'grammatik_lektion.dart';
 
 /// Fester Samen für [Random] aus einem Text (FNV-1a, 31 Bit) — auf jeder
 /// Plattform und in jeder Version gleich (anders als `String.hashCode`).
@@ -100,8 +101,7 @@ class GrammatikUebung {
     required this.aufgabeFa,
     required this.aufgabeEn,
     required this.erklaerungDe,
-    required this.erklaerungFa,
-    required this.erklaerungEn,
+    this.erklaerung = const [],
     this.satz = '',
     this.optionen = const [],
     this.loesung = '',
@@ -149,8 +149,7 @@ class GrammatikUebung {
       aufgabeFa: text(j['promptFA']),
       aufgabeEn: text(j['promptEN']),
       erklaerungDe: text(j['explanationAfterAnswerDE']),
-      erklaerungFa: text(j['explanationAfterAnswerFA']),
-      erklaerungEn: text(j['explanationAfterAnswerEN']),
+      erklaerung: GrammatikTeil.liste(j['erklaerung']),
     );
 
     switch (art) {
@@ -242,8 +241,7 @@ class GrammatikUebung {
         aufgabeFa: aufgabeFa,
         aufgabeEn: aufgabeEn,
         erklaerungDe: erklaerungDe,
-        erklaerungFa: erklaerungFa,
-        erklaerungEn: erklaerungEn,
+        erklaerung: erklaerung,
         satz: satz,
         optionen: optionen,
         loesung: loesung,
@@ -271,8 +269,10 @@ class GrammatikUebung {
   /// Arbeitsauftrag (bei multipleChoice zugleich der Satz mit Lücke).
   final String aufgabeDe, aufgabeFa, aufgabeEn;
 
-  /// Erklärung, die nach dem Prüfen gezeigt wird.
-  final String erklaerungDe, erklaerungFa, erklaerungEn;
+  /// Erklärung, die nach dem Prüfen gezeigt wird (in der Sprache des Nutzers mit Satzkarten wie in der Lektion,
+  /// docs/REGELN.md 3.12; auf Deutsch hinter dem Knopf).
+  final String erklaerungDe;
+  final List<GrammatikTeil> erklaerung;
 
   /// multipleChoice/fillBlank: Satz mit `___` · transform: Ausgangssatz.
   final String satz;
@@ -330,7 +330,7 @@ class GrammatikUebung {
       art != UebungsArt.transform &&
       !(ausBeispiel && art == UebungsArt.wordOrder);
 
-  bool get hatErklaerung => erklaerungDe.trim().isNotEmpty;
+  bool get hatErklaerung => erklaerung.isNotEmpty;
 
   // ── Prüfen ──────────────────────────────────────────────────────────────
 

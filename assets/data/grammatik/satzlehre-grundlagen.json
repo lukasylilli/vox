@@ -93,8 +93,12 @@
      "meaningFA": "ما امروز گرامر یاد می‌گیریم.",
      "meaningEN": "We are learning grammar today.",
      "noteDE": "Aussagesatz: Verb an Position 2.",
-     "noteFA": "جملهٔ خبری: فعل در جایگاه دوم.",
-     "noteEN": "Declarative sentence: verb in position 2."
+     "note": [
+      {
+       "fa": "جملهٔ خبری: فعل در جایگاه دوم.",
+       "en": "Declarative sentence: verb in position 2."
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -102,8 +106,12 @@
      "meaningFA": "امشب همراه می‌آیی؟",
      "meaningEN": "Are you coming along tonight?",
      "noteDE": "Ja/Nein-Frage: Verb an Position 1.",
-     "noteFA": "سؤال بله/خیر: فعل در جایگاه اول.",
-     "noteEN": "Yes/no question: verb in position 1."
+     "note": [
+      {
+       "fa": "سؤال بله/خیر: فعل در جایگاه اول.",
+       "en": "Yes/no question: verb in position 1."
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -509,8 +517,32 @@
      "meaningFA": "ما فردا به دلیل تعطیلات با قطار به برلین می‌رویم.",
      "meaningEN": "We're traveling to Berlin by train tomorrow because of the holidays.",
      "noteDE": "morgen(te) - wegen der Ferien(ka) - mit dem Zug(mo) - nach Berlin(lo).",
-     "noteFA": "morgen(te) - wegen der Ferien(ka) - mit dem Zug(mo) - nach Berlin(lo).",
-     "noteEN": "morgen(te) - wegen der Ferien(ka) - mit dem Zug(mo) - nach Berlin(lo)."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "morgen",
+         "fa": "te: زمان",
+         "en": "te: time"
+        },
+        {
+         "de": "wegen der Ferien",
+         "fa": "ka: علت",
+         "en": "ka: reason"
+        },
+        {
+         "de": "mit dem Zug",
+         "fa": "mo: شیوه",
+         "en": "mo: manner"
+        },
+        {
+         "de": "nach Berlin",
+         "fa": "lo: مکان",
+         "en": "lo: place"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -609,8 +641,12 @@
      "meaningFA": "چون سرما خورده‌ام، خانه می‌مانم.",
      "meaningEN": "Because I have a cold, I'm staying home.",
      "noteDE": "Bei Nebensatz zuerst: Verb + Subjekt im Hauptsatz direkt danach.",
-     "noteFA": "وقتی جملهٔ وابسته اول باشد: فعل + فاعل جملهٔ اصلی بلافاصله بعد از آن.",
-     "noteEN": "When the subordinate clause comes first: verb + subject of the main clause follows directly."
+     "note": [
+      {
+       "fa": "وقتی جملهٔ وابسته اول باشد: فعل + فاعل جملهٔ اصلی بلافاصله بعد از آن.",
+       "en": "When the subordinate clause comes first: verb + subject of the main clause follows directly."
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -670,8 +706,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Ja/Nein-Fragen beginnen mit dem Verb.",
-   "explanationAfterAnswerFA": "سؤالات بله/خیر با فعل شروع می‌شوند.",
-   "explanationAfterAnswerEN": "Yes/no questions start with the verb."
+   "erklaerung": [
+    {
+     "fa": "سؤالات بله/خیر با فعل شروع می‌شوند.",
+     "en": "Yes/no questions start with the verb."
+    }
+   ]
   },
   {
    "id": "ex-satzart-2",
@@ -698,8 +738,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Jede Satzart hat eine eigene Wortstellung.",
-   "explanationAfterAnswerFA": "هر نوع جمله ترتیب واژگان مخصوص خودش را دارد.",
-   "explanationAfterAnswerEN": "Each sentence type has its own word order."
+   "erklaerung": [
+    {
+     "fa": "هر نوع جمله ترتیب واژگان مخصوص خودش را دارد.",
+     "en": "Each sentence type has its own word order."
+    }
+   ]
   },
   {
    "id": "ex-satzart-3",
@@ -717,8 +761,12 @@
     "correctAnswer": "Kommst du heute Abend mit?"
    },
    "explanationAfterAnswerDE": "Bei Ja/Nein-Fragen steht das Verb am Satzanfang.",
-   "explanationAfterAnswerFA": "در سؤالات بله/خیر، فعل در ابتدای جمله می‌آید.",
-   "explanationAfterAnswerEN": "In yes/no questions, the verb goes at the start of the sentence."
+   "erklaerung": [
+    {
+     "fa": "در سؤالات بله/خیر، فعل در ابتدای جمله می‌آید.",
+     "en": "In yes/no questions, the verb goes at the start of the sentence."
+    }
+   ]
   },
   {
    "id": "ex-satzart-4",
@@ -740,8 +788,12 @@
     "correctSentence": "Die Sonne scheint heute sehr stark."
    },
    "explanationAfterAnswerDE": "Im Aussagesatz steht das Verb an Position 2.",
-   "explanationAfterAnswerFA": "در جملهٔ خبری، فعل در جایگاه دوم می‌آید.",
-   "explanationAfterAnswerEN": "In a declarative sentence, the verb is in position 2."
+   "erklaerung": [
+    {
+     "fa": "در جملهٔ خبری، فعل در جایگاه دوم می‌آید.",
+     "en": "In a declarative sentence, the verb is in position 2."
+    }
+   ]
   },
   {
    "id": "ex-konj-1",
@@ -761,8 +813,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'sondern' ersetzt eine Aussage nach einer Verneinung.",
-   "explanationAfterAnswerFA": "«sondern» بعد از نفی یک گفته را جایگزین می‌کند.",
-   "explanationAfterAnswerEN": "'sondern' replaces a statement after a negation."
+   "erklaerung": [
+    {
+     "fa": "«sondern» بعد از نفی یک گفته را جایگزین می‌کند.",
+     "en": "'sondern' replaces a statement after a negation."
+    }
+   ]
   },
   {
    "id": "ex-konj-2",
@@ -781,8 +837,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'denn' gibt einen Grund an.",
-   "explanationAfterAnswerFA": "«denn» دلیل را بیان می‌کند.",
-   "explanationAfterAnswerEN": "'denn' gives a reason."
+   "erklaerung": [
+    {
+     "fa": "«denn» دلیل را بیان می‌کند.",
+     "en": "'denn' gives a reason."
+    }
+   ]
   },
   {
    "id": "ex-konj-3",
@@ -813,8 +873,12 @@
     ]
    },
    "explanationAfterAnswerDE": "هر حرف ربط کارکرد منطقی مخصوص خودش را دارد.",
-   "explanationAfterAnswerFA": "هر حرف ربط کارکرد منطقی مخصوص خودش را دارد.",
-   "explanationAfterAnswerEN": "Each conjunction has its own logical function."
+   "erklaerung": [
+    {
+     "fa": "هر حرف ربط کارکرد منطقی مخصوص خودش را دارد.",
+     "en": "Each conjunction has its own logical function."
+    }
+   ]
   },
   {
    "id": "ex-konj-4",
@@ -837,8 +901,12 @@
     "correctSentence": "Sie ist müde, aber sie arbeitet weiter."
    },
    "explanationAfterAnswerDE": "Nach 'aber' bleibt die normale Wortstellung (Verb an Position 2).",
-   "explanationAfterAnswerFA": "بعد از «aber» ترتیب واژگان عادی حفظ می‌شود (فعل در جایگاه دوم).",
-   "explanationAfterAnswerEN": "After 'aber', normal word order is kept (verb in position 2)."
+   "erklaerung": [
+    {
+     "fa": "بعد از «aber» ترتیب واژگان عادی حفظ می‌شود (فعل در جایگاه دوم).",
+     "en": "After 'aber', normal word order is kept (verb in position 2)."
+    }
+   ]
   },
   {
    "id": "ex-satzverb-1",
@@ -858,8 +926,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "'deshalb' verbindet logisch und verlangt Verb an Position 2 direkt danach.",
-   "explanationAfterAnswerFA": "«deshalb» از نظر منطقی وصل می‌کند و بلافاصله بعدش فعل در جایگاه دوم می‌آید.",
-   "explanationAfterAnswerEN": "'deshalb' connects logically and requires the verb in position 2 right after it."
+   "erklaerung": [
+    {
+     "fa": "«deshalb» از نظر منطقی وصل می‌کند و بلافاصله بعدش فعل در جایگاه دوم می‌آید.",
+     "en": "'deshalb' connects logically and requires the verb in position 2 right after it."
+    }
+   ]
   },
   {
    "id": "ex-satzverb-2",
@@ -878,8 +950,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'trotzdem' drückt einen Gegensatz aus.",
-   "explanationAfterAnswerFA": "«trotzdem» تضاد را بیان می‌کند.",
-   "explanationAfterAnswerEN": "'trotzdem' expresses a contrast."
+   "erklaerung": [
+    {
+     "fa": "«trotzdem» تضاد را بیان می‌کند.",
+     "en": "'trotzdem' expresses a contrast."
+    }
+   ]
   },
   {
    "id": "ex-satzverb-3",
@@ -897,8 +973,12 @@
     "correctAnswer": "Der Zug fällt aus, also nehmen wir den Bus."
    },
    "explanationAfterAnswerDE": "Nach 'also' folgt das Verb direkt (Position 2).",
-   "explanationAfterAnswerFA": "بعد از «also» فعل بلافاصله می‌آید (جایگاه دوم).",
-   "explanationAfterAnswerEN": "After 'also', the verb comes directly (position 2)."
+   "erklaerung": [
+    {
+     "fa": "بعد از «also» فعل بلافاصله می‌آید (جایگاه دوم).",
+     "en": "After 'also', the verb comes directly (position 2)."
+    }
+   ]
   },
   {
    "id": "ex-satzverb-4",
@@ -921,8 +1001,12 @@
     "correctSentence": "Wir haben eingekauft, außerdem haben wir gekocht."
    },
    "explanationAfterAnswerDE": "'außerdem' steht an Position 1, das Verb folgt direkt danach.",
-   "explanationAfterAnswerFA": "«außerdem» در جایگاه اول می‌آید، فعل بلافاصله بعدش می‌آید.",
-   "explanationAfterAnswerEN": "'außerdem' is in position 1, the verb follows directly."
+   "erklaerung": [
+    {
+     "fa": "«außerdem» در جایگاه اول می‌آید، فعل بلافاصله بعدش می‌آید.",
+     "en": "'außerdem' is in position 1, the verb follows directly."
+    }
+   ]
   },
   {
    "id": "ex-angaben-1",
@@ -942,8 +1026,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "Die Regel ist Te-Ka-Mo-Lo.",
-   "explanationAfterAnswerFA": "قاعده Te-Ka-Mo-Lo است.",
-   "explanationAfterAnswerEN": "The rule is Te-Ka-Mo-Lo."
+   "erklaerung": [
+    {
+     "fa": "قاعده Te-Ka-Mo-Lo است.",
+     "en": "The rule is Te-Ka-Mo-Lo."
+    }
+   ]
   },
   {
    "id": "ex-angaben-2",
@@ -974,8 +1062,12 @@
     ]
    },
    "explanationAfterAnswerDE": "هر Angabe نوعی خاص از اطلاعات را نشان می‌دهد.",
-   "explanationAfterAnswerFA": "هر Angabe نوعی خاص از اطلاعات را نشان می‌دهد.",
-   "explanationAfterAnswerEN": "Each Angabe represents a specific type of information."
+   "erklaerung": [
+    {
+     "fa": "هر Angabe نوعی خاص از اطلاعات را نشان می‌دهد.",
+     "en": "Each Angabe represents a specific type of information."
+    }
+   ]
   },
   {
    "id": "ex-angaben-3",
@@ -999,8 +1091,12 @@
     "correctSentence": "Wir treffen uns nächste Woche schnell im Café."
    },
    "explanationAfterAnswerDE": "Temporal (nächste Woche) vor Modal (schnell) vor Lokal (im Café).",
-   "explanationAfterAnswerFA": "زمانی (nächste Woche) قبل از حالتی (schnell) قبل از مکانی (im Café).",
-   "explanationAfterAnswerEN": "Temporal (nächste Woche) before modal (schnell) before local (im Café)."
+   "erklaerung": [
+    {
+     "fa": "زمانی (nächste Woche) قبل از حالتی (schnell) قبل از مکانی (im Café).",
+     "en": "Temporal (nächste Woche) before modal (schnell) before local (im Café)."
+    }
+   ]
   },
   {
    "id": "ex-angaben-4",
@@ -1019,8 +1115,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Kausale Angabe (ka) steht nach der temporalen Angabe (te).",
-   "explanationAfterAnswerFA": "Angabe علّی (ka) بعد از Angabe زمانی (te) می‌آید.",
-   "explanationAfterAnswerEN": "The causal Angabe (ka) comes after the temporal Angabe (te)."
+   "erklaerung": [
+    {
+     "fa": "Angabe علّی (ka) بعد از Angabe زمانی (te) می‌آید.",
+     "en": "The causal Angabe (ka) comes after the temporal Angabe (te)."
+    }
+   ]
   },
   {
    "id": "ex-nebeneinf-1",
@@ -1040,8 +1140,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "Im Nebensatz mit 'weil' steht das Verb am Ende.",
-   "explanationAfterAnswerFA": "در جملهٔ وابسته با «weil»، فعل در انتها می‌آید.",
-   "explanationAfterAnswerEN": "In a subordinate clause with 'weil', the verb goes at the end."
+   "erklaerung": [
+    {
+     "fa": "در جملهٔ وابسته با «weil»، فعل در انتها می‌آید.",
+     "en": "In a subordinate clause with 'weil', the verb goes at the end."
+    }
+   ]
   },
   {
    "id": "ex-nebeneinf-2",
@@ -1059,8 +1163,12 @@
     "correctAnswer": "Weil ich erkältet bin, bleibe ich zu Hause."
    },
    "explanationAfterAnswerDE": "Nach dem Nebensatz folgt sofort das Verb des Hauptsatzes.",
-   "explanationAfterAnswerFA": "بعد از جملهٔ وابسته، بلافاصله فعل جملهٔ اصلی می‌آید.",
-   "explanationAfterAnswerEN": "After the subordinate clause, the verb of the main clause comes immediately."
+   "erklaerung": [
+    {
+     "fa": "بعد از جملهٔ وابسته، بلافاصله فعل جملهٔ اصلی می‌آید.",
+     "en": "After the subordinate clause, the verb of the main clause comes immediately."
+    }
+   ]
   },
   {
    "id": "ex-nebeneinf-3",
@@ -1079,8 +1187,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'obwohl' drückt einen Gegensatz aus.",
-   "explanationAfterAnswerFA": "«obwohl» تضاد را بیان می‌کند.",
-   "explanationAfterAnswerEN": "'obwohl' expresses a contrast."
+   "erklaerung": [
+    {
+     "fa": "«obwohl» تضاد را بیان می‌کند.",
+     "en": "'obwohl' expresses a contrast."
+    }
+   ]
   },
   {
    "id": "ex-nebeneinf-4",
@@ -1103,8 +1215,12 @@
     "correctSentence": "Ich weiß nicht, ob er heute kommt."
    },
    "explanationAfterAnswerDE": "Im Nebensatz mit 'ob' steht das Verb am Ende.",
-   "explanationAfterAnswerFA": "در جملهٔ وابسته با «ob»، فعل در انتها می‌آید.",
-   "explanationAfterAnswerEN": "In a subordinate clause with 'ob', the verb goes at the end."
+   "erklaerung": [
+    {
+     "fa": "در جملهٔ وابسته با «ob»، فعل در انتها می‌آید.",
+     "en": "In a subordinate clause with 'ob', the verb goes at the end."
+    }
+   ]
   }
  ]
 }

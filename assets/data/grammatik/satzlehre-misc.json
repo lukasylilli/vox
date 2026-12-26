@@ -278,8 +278,27 @@
      "meaningFA": "معلم قانون را به دانش‌آموزان توضیح می‌دهد.",
      "meaningEN": "The teacher explains the rule to the students.",
      "noteDE": "'der Lehrer'=Nominativ, 'den Schülern'=Dativ, 'die Regel'=Akkusativ.",
-     "noteFA": "«der Lehrer»=Nominativ، «den Schülern»=Dativ، «die Regel»=Akkusativ.",
-     "noteEN": "'der Lehrer'=nominative, 'den Schülern'=dative, 'die Regel'=accusative."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "der Lehrer",
+         "fa": "Nominativ",
+         "en": "nominative"
+        },
+        {
+         "de": "den Schülern",
+         "fa": "Dativ",
+         "en": "dative"
+        },
+        {
+         "de": "die Regel",
+         "fa": "Akkusativ",
+         "en": "accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -455,8 +474,17 @@
      "meaningFA": "من وقت ندارم.",
      "meaningEN": "I don't have time.",
      "noteDE": "'Zeit' ohne Artikel → 'keine'.",
-     "noteFA": "«Zeit» بدون آرتیکل → «keine».",
-     "noteEN": "'Zeit' without an article → 'keine'."
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "keine Zeit",
+         "fa": "کلمه‌ی Zeit آرتیکل ندارد",
+         "en": "Zeit has no article"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -582,8 +610,12 @@
      "meaningFA": "مهندس باتجربه مشکل را سریع حل کرد.",
      "meaningEN": "The experienced engineer solved the problem quickly.",
      "noteDE": "Adjektivattribut vor dem Nomen.",
-     "noteFA": "وابستهٔ صفتی قبل از اسم.",
-     "noteEN": "Adjective attribute before the noun."
+     "note": [
+      {
+       "fa": "وابستهٔ صفتی قبل از اسم.",
+       "en": "Adjective attribute before the noun."
+      }
+     ]
     },
     {
      "id": "ex-2",
@@ -591,8 +623,12 @@
      "meaningFA": "نتیجهٔ بررسی شگفت‌انگیز بود.",
      "meaningEN": "The result of the investigation was surprising.",
      "noteDE": "Genitivattribut.",
-     "noteFA": "وابستهٔ Genitiv.",
-     "noteEN": "Genitive attribute."
+     "note": [
+      {
+       "fa": "وابستهٔ Genitiv.",
+       "en": "Genitive attribute."
+      }
+     ]
     },
     {
      "id": "ex-3",
@@ -600,8 +636,12 @@
      "meaningFA": "بحث دربارهٔ قانون جدید طولانی بود.",
      "meaningEN": "The discussion about the new law took a long time.",
      "noteDE": "Präpositionalattribut.",
-     "noteFA": "وابستهٔ حرف‌اضافه‌ای.",
-     "noteEN": "Prepositional attribute."
+     "note": [
+      {
+       "fa": "وابستهٔ حرف‌اضافه‌ای.",
+       "en": "Prepositional attribute."
+      }
+     ]
     },
     {
      "id": "ex-4",
@@ -609,8 +649,12 @@
      "meaningFA": "کارمندی که دیروز شروع کرد سریع یاد می‌گیرد.",
      "meaningEN": "The employee who started yesterday learns quickly.",
      "noteDE": "Relativsatz als Attribut.",
-     "noteFA": "جملهٔ موصولی به‌عنوان وابسته.",
-     "noteEN": "Relative clause as an attribute."
+     "note": [
+      {
+       "fa": "جملهٔ موصولی به‌عنوان وابسته.",
+       "en": "Relative clause as an attribute."
+      }
+     ]
     },
     {
      "id": "ex-5",
@@ -658,8 +702,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'wo' fragt nach einem Ort.",
-   "explanationAfterAnswerFA": "«wo» دربارهٔ یک مکان می‌پرسد.",
-   "explanationAfterAnswerEN": "'wo' asks about a location."
+   "erklaerung": [
+    {
+     "fa": "«wo» دربارهٔ یک مکان می‌پرسد.",
+     "en": "'wo' asks about a location."
+    }
+   ]
   },
   {
    "id": "ex-frag-2",
@@ -678,8 +726,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'wann' fragt nach einer Zeit.",
-   "explanationAfterAnswerFA": "«wann» دربارهٔ زمان می‌پرسد.",
-   "explanationAfterAnswerEN": "'wann' asks about a time."
+   "erklaerung": [
+    {
+     "fa": "«wann» دربارهٔ زمان می‌پرسد.",
+     "en": "'wann' asks about a time."
+    }
+   ]
   },
   {
    "id": "ex-frag-3",
@@ -710,8 +762,12 @@
     ]
    },
    "explanationAfterAnswerDE": "هر کلمهٔ پرسشی یک نوع اطلاعات خاص می‌طلبد.",
-   "explanationAfterAnswerFA": "هر کلمهٔ پرسشی نوع خاصی از اطلاعات را می‌خواهد.",
-   "explanationAfterAnswerEN": "Each question word asks for a specific type of information."
+   "erklaerung": [
+    {
+     "fa": "هر کلمهٔ پرسشی نوع خاصی از اطلاعات را می‌خواهد.",
+     "en": "Each question word asks for a specific type of information."
+    }
+   ]
   },
   {
    "id": "ex-frag-4",
@@ -731,8 +787,12 @@
     "correctSentence": "Wie funktioniert diese Maschine?"
    },
    "explanationAfterAnswerDE": "Nach dem Fragewort folgt direkt das konjugierte Verb.",
-   "explanationAfterAnswerFA": "بعد از کلمهٔ پرسشی، مستقیم فعل صرف‌شده می‌آید.",
-   "explanationAfterAnswerEN": "The conjugated verb follows directly after the question word."
+   "erklaerung": [
+    {
+     "fa": "بعد از کلمهٔ پرسشی، مستقیم فعل صرف‌شده می‌آید.",
+     "en": "The conjugated verb follows directly after the question word."
+    }
+   ]
   },
   {
    "id": "ex-kasus-1",
@@ -752,8 +812,12 @@
     "correctIndex": 1
    },
    "explanationAfterAnswerDE": "'erklären' + Dativ Plural: 'den Schülern'.",
-   "explanationAfterAnswerFA": "«erklären» + Dativ جمع: «den Schülern».",
-   "explanationAfterAnswerEN": "'erklären' + dative plural: 'den Schülern'."
+   "erklaerung": [
+    {
+     "fa": "«erklären» + Dativ جمع: «den Schülern».",
+     "en": "'erklären' + dative plural: 'den Schülern'."
+    }
+   ]
   },
   {
    "id": "ex-kasus-2",
@@ -784,8 +848,12 @@
     ]
    },
    "explanationAfterAnswerDE": "هر کاسوس یک سؤال مشخص دارد.",
-   "explanationAfterAnswerFA": "هر کاسوس یک سؤال مشخص دارد.",
-   "explanationAfterAnswerEN": "Each case has a specific question."
+   "erklaerung": [
+    {
+     "fa": "هر کاسوس یک سؤال مشخص دارد.",
+     "en": "Each case has a specific question."
+    }
+   ]
   },
   {
    "id": "ex-kasus-3",
@@ -804,8 +872,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'sehen' verlangt Akkusativ: 'den Hund'.",
-   "explanationAfterAnswerFA": "«sehen» به Akkusativ نیاز دارد: «den Hund».",
-   "explanationAfterAnswerEN": "'sehen' requires the accusative: 'den Hund'."
+   "erklaerung": [
+    {
+     "fa": "«sehen» به Akkusativ نیاز دارد: «den Hund».",
+     "en": "'sehen' requires the accusative: 'den Hund'."
+    }
+   ]
   },
   {
    "id": "ex-kasus-4",
@@ -823,8 +895,12 @@
     "correctAnswer": "Dativ"
    },
    "explanationAfterAnswerDE": "'helfen' verlangt immer den Dativ.",
-   "explanationAfterAnswerFA": "«helfen» همیشه به Dativ نیاز دارد.",
-   "explanationAfterAnswerEN": "'helfen' always requires the dative."
+   "erklaerung": [
+    {
+     "fa": "«helfen» همیشه به Dativ نیاز دارد.",
+     "en": "'helfen' always requires the dative."
+    }
+   ]
   },
   {
    "id": "ex-neg-1",
@@ -844,8 +920,12 @@
     "correctIndex": 2
    },
    "explanationAfterAnswerDE": "'Zeit' ist feminin ohne Artikel: 'keine'.",
-   "explanationAfterAnswerFA": "«Zeit» مؤنث و بدون آرتیکل است: «keine».",
-   "explanationAfterAnswerEN": "'Zeit' is feminine without an article: 'keine'."
+   "erklaerung": [
+    {
+     "fa": "«Zeit» مؤنث و بدون آرتیکل است: «keine».",
+     "en": "'Zeit' is feminine without an article: 'keine'."
+    }
+   ]
   },
   {
    "id": "ex-neg-2",
@@ -864,8 +944,12 @@
     ]
    },
    "explanationAfterAnswerDE": "Verben werden mit 'nicht' verneint.",
-   "explanationAfterAnswerFA": "فعل‌ها با «nicht» نفی می‌شوند.",
-   "explanationAfterAnswerEN": "Verbs are negated with 'nicht'."
+   "erklaerung": [
+    {
+     "fa": "فعل‌ها با «nicht» نفی می‌شوند.",
+     "en": "Verbs are negated with 'nicht'."
+    }
+   ]
   },
   {
    "id": "ex-neg-3",
@@ -892,8 +976,12 @@
     ]
    },
    "explanationAfterAnswerDE": "'kein' für Nomen ohne Artikel, 'nicht' für den Rest.",
-   "explanationAfterAnswerFA": "«kein» برای اسم بدون آرتیکل، «nicht» برای بقیه.",
-   "explanationAfterAnswerEN": "'kein' for nouns without an article, 'nicht' for everything else."
+   "erklaerung": [
+    {
+     "fa": "«kein» برای اسم بدون آرتیکل، «nicht» برای بقیه.",
+     "en": "'kein' for nouns without an article, 'nicht' for everything else."
+    }
+   ]
   },
   {
    "id": "ex-neg-4",
@@ -911,8 +999,12 @@
     "correctAnswer": "Er ist nicht müde."
    },
    "explanationAfterAnswerDE": "'nicht' steht meist nach dem konjugierten Verb bei Adjektiven.",
-   "explanationAfterAnswerFA": "«nicht» معمولاً بعد از فعل صرف‌شده در جملات با صفت می‌آید.",
-   "explanationAfterAnswerEN": "'nicht' usually comes after the conjugated verb with adjectives."
+   "erklaerung": [
+    {
+     "fa": "«nicht» معمولاً بعد از فعل صرف‌شده در جملات با صفت می‌آید.",
+     "en": "'nicht' usually comes after the conjugated verb with adjectives."
+    }
+   ]
   },
   {
    "id": "ex-attrib-1",
@@ -932,8 +1024,12 @@
     "correctIndex": 0
    },
    "explanationAfterAnswerDE": "Typ 1 (nach 'der') Maskulinum Nominativ: Endung -e.",
-   "explanationAfterAnswerFA": "نوع ۱ (بعد از «der») مذکر Nominativ: پایانهٔ -e.",
-   "explanationAfterAnswerEN": "Type 1 (after 'der') masculine nominative: ending -e."
+   "erklaerung": [
+    {
+     "fa": "نوع ۱ (بعد از «der») مذکر Nominativ: پایانهٔ -e.",
+     "en": "Type 1 (after 'der') masculine nominative: ending -e."
+    }
+   ]
   },
   {
    "id": "ex-attrib-2",
@@ -951,8 +1047,12 @@
     "correctAnswer": "Das Ergebnis der Untersuchung war überraschend."
    },
    "explanationAfterAnswerDE": "Das Genitivattribut folgt direkt dem Bezugsnomen.",
-   "explanationAfterAnswerFA": "وابستهٔ Genitiv بلافاصله بعد از اسم مرجع می‌آید.",
-   "explanationAfterAnswerEN": "The genitive attribute follows directly after the reference noun."
+   "erklaerung": [
+    {
+     "fa": "وابستهٔ Genitiv بلافاصله بعد از اسم مرجع می‌آید.",
+     "en": "The genitive attribute follows directly after the reference noun."
+    }
+   ]
   },
   {
    "id": "ex-attrib-3",
@@ -983,8 +1083,12 @@
     ]
    },
    "explanationAfterAnswerDE": "هر نوع وابسته اطلاعات را متفاوت به اسم اضافه می‌کند.",
-   "explanationAfterAnswerFA": "هر نوع وابسته اطلاعات را به‌شکلی متفاوت به اسم اضافه می‌کند.",
-   "explanationAfterAnswerEN": "Each attribute type adds information to the noun differently."
+   "erklaerung": [
+    {
+     "fa": "هر نوع وابسته اطلاعات را به‌شکلی متفاوت به اسم اضافه می‌کند.",
+     "en": "Each attribute type adds information to the noun differently."
+    }
+   ]
   },
   {
    "id": "ex-attrib-4",
@@ -1008,8 +1112,12 @@
     "correctSentence": "Ein Mann mit grauen Haaren betrat den Raum."
    },
    "explanationAfterAnswerDE": "Das Präpositionalattribut 'mit grauen Haaren' steht direkt nach dem Nomen 'Mann'.",
-   "explanationAfterAnswerFA": "وابستهٔ حرف‌اضافه‌ای «mit grauen Haaren» بلافاصله بعد از اسم «Mann» می‌آید.",
-   "explanationAfterAnswerEN": "The prepositional attribute 'mit grauen Haaren' comes directly after the noun 'Mann'."
+   "erklaerung": [
+    {
+     "fa": "وابستهٔ حرف‌اضافه‌ای «mit grauen Haaren» بلافاصله بعد از اسم «Mann» می‌آید.",
+     "en": "The prepositional attribute 'mit grauen Haaren' comes directly after the noun 'Mann'."
+    }
+   ]
   }
  ]
 }

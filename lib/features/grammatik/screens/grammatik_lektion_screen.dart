@@ -12,7 +12,6 @@ import 'package:go_router/go_router.dart';
 import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
-import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_empty_state.dart';
 import '../controllers/grammar_catalog_controller.dart';
 import '../controllers/grammatik_lektion_controller.dart';
@@ -148,18 +147,9 @@ class _ErklaerungenState extends State<_Erklaerungen> {
   Widget build(BuildContext context) => Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          KeyedSubtree(
-            key: const ValueKey('knopf_erklaerung_deutsch'),
-            child: VoxButton.secondary(
-              onPressed: () => setState(() => _mitDeutsch = !_mitDeutsch),
-              icon: _mitDeutsch
-                  ? Icons.visibility_off_outlined
-                  : Icons.translate_rounded,
-              label: AppL10n.t(context,
-                  _mitDeutsch ? 'erkl_deutsch_aus' : 'erkl_deutsch_an'),
-              size: VoxButtonSize.small,
-              expand: false,
-            ),
+          DeutschKnopf(
+            offen: _mitDeutsch,
+            onPressed: () => setState(() => _mitDeutsch = !_mitDeutsch),
           ),
           const SizedBox(height: AppSizes.md),
           for (final b in widget.bloecke) _Block(b, mitDeutsch: _mitDeutsch),
@@ -252,15 +242,7 @@ class _ExampleTile extends StatelessWidget {
               style: theme.textTheme.bodySmall
                   ?.copyWith(color: cs.onSurfaceVariant),
             ),
-            if (e.hasNote) ...[
-              const SizedBox(height: 4),
-              Text(
-                deutschImText(AppL10n.meaning(context,
-                    fa: e.noteFa ?? '', en: e.noteEn ?? e.noteDe ?? '')),
-                style: theme.textTheme.labelSmall?.copyWith(
-                  color: cs.primary, fontStyle: FontStyle.italic),
-              ),
-            ],
+            ErklaerungTeile(e.note, inKarte: true),
           ],
         ),
       ),
