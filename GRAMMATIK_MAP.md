@@ -205,7 +205,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `tempusformen-ueberblick` | Tempusformen im Überblick | کدام زمان برای کدام کار؟ | A2·B1·B2 | tempus | praedikat | LIVE → `/grammatik/thema/tempusformen` |
 | — | `passiv-ueberblick` | Passiv im Überblick | مجهول — ساخت، es، ۶ نوع مجهول | B1·B2 | passiv | praedikat | LIVE → `/grammatik/thema/passiv` |
 | — | `zu-dass` | zu und dass | دو فعل در یک جمله — zu، dass، um...zu، damit | A2·B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/thema/zu-dass` |
-| — | `konnektoren` | Konnektoren | کانکتورها و روابط جمله‌ای | B1·B2 | satzlehre | satzverbindung | LIVE → `/konnektoren/grammar` |
+| — | (از 2026-12-26 به ۲۸ درس تقسیم شد؛ NVV به ۱۱ درس) | Konnektoren, NVV | کانکتورها و NVV | A1–C1 | satzlehre · nebensaetze · wendungen | satzverbindung | LIVE → درس‌های `decks: konnektoren / nomen_verb_verbindungen` در کاتالوگ |
 | — | `reflexiv-mit-ohne-sich` | Mit oder ohne 'sich'? sich waschen – das Auto waschen | با sich یا بدون sich؟ | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-mit-ohne-sich` |
 | — | `reflexivpronomen-dativ` | mich oder mir? Ich wasche mir die Hände | کدام ضمیر: mich یا mir؟ | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexivpronomen-dativ` |
 | — | `reflexiv-perfekt-modalverb` | Reflexive Verben im Satz: Perfekt, Modalverb, Imperativ | فعل انعکاسی در جمله: Perfekt، فعل وجهی، امر | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-perfekt-modalverb` |

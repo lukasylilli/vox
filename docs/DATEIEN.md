@@ -798,7 +798,6 @@ screens/
   ~~konnektor_detail_screen.dart~~ و ~~konnektoren_quiz_screen.dart~~ و ~~widgets/highlighted_example_text.dart~~
                                         حذف شد (2026-12-17، deck ⑧ (ج)، Prinzip 9): جزئیات = کارت کلمه (جست‌وجو ⇒ `karte`)،
                                         آزمون = آزمون درس‌ها در Prüfungen
-  konnektoren_grammar_screen.dart[x]  — توضیحات گرامری Konnektoren؛ بالا «آموزش ویژه» (`spezial_lektionen`، 2026-12-17)
                                         تمرین‌ها (2026-12-17، deck ⑧ (د)): `leitner/data/konnektor_fragen.dart`
                                         + شش تمرین (2026-12-17، (و)): umgekehrt، schreiben، luecke، satzbau، verbstelle، artikel
 controllers/
@@ -813,7 +812,6 @@ models/
                                         WordOrderEffectExt: labelFa
                                         Konnektor.colorFor(ConnectorType, context) → Color
 widgets/
-  connector_type_badge.dart      [x]  — pill badge برای ConnectorType (small param)
 ```
 
 #### lib/features/dativ_verben/ [x]
