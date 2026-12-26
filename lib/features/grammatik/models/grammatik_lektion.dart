@@ -2,10 +2,10 @@
 // PURPOSE: Content-Modell einer Grammatik-Lektion (Stufe G2, GRAMMATIK_MAP.md).
 //          Quelle: assets/data/grammatik/<thema>.json (dreisprachig DE/FA/EN).
 //          Deutsch (DE) unantastbar; FA/EN über AppL10n.meaning gerendert.
-import 'package:flutter/foundation.dart';
+// Rein (ohne Flutter): grammatik_uebung.dart nutzt GrammatikTeil, und damit
+// rechnet tool/vokab_index.dart beim Bauen.
 
 /// Ein Wort aus dem Satz mit kurzer Erklärung (letzte Zeile einer Satzkarte).
-@immutable
 class GrammatikAnalyse {
   const GrammatikAnalyse(
       {required this.de, required this.fa, required this.en});
@@ -24,7 +24,6 @@ class GrammatikAnalyse {
 /// eine Satzkarte (Lukas 2026-12-26, docs/REGELN.md 3.12: ein deutscher Satz
 /// steht nie mitten im persischen oder englischen Text) oder eine Wortliste
 /// (nur [analyse], ohne [de], [fa], [en]).
-@immutable
 class GrammatikTeil {
   const GrammatikTeil({
     this.de = '',
@@ -65,7 +64,6 @@ class GrammatikTeil {
   bool get istListe => de.isEmpty && analyse.isNotEmpty;
 }
 
-@immutable
 class GrammatikExplanationBlock {
   const GrammatikExplanationBlock({
     this.headingDe,
@@ -95,7 +93,6 @@ class GrammatikExplanationBlock {
   bool get hasHeading => (headingDe ?? '').isNotEmpty;
 }
 
-@immutable
 class GrammatikExample {
   const GrammatikExample({
     required this.german,
@@ -120,7 +117,6 @@ class GrammatikExample {
   final List<GrammatikTeil> note;
 }
 
-@immutable
 class GrammatikTableRow {
   const GrammatikTableRow({required this.rowLabel, required this.cells});
 
@@ -134,7 +130,6 @@ class GrammatikTableRow {
   final List<String> cells;
 }
 
-@immutable
 class GrammatikTable {
   const GrammatikTable({
     required this.titleDe,
@@ -181,7 +176,6 @@ class GrammatikTable {
       rows.every((r) => r.cells.length + 1 == columns.length);
 }
 
-@immutable
 class GrammatikLektion {
   const GrammatikLektion({
     required this.slug,
