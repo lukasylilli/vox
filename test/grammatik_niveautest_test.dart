@@ -130,9 +130,9 @@ void main() {
       // Modalverben (2026-12-26): 19 Lektionen, A1 bis C2, ebenso (die
       // früheren Zählungen je Niveau oben gelten für die alten zwei).
       expect(groesse, {
-        'A1': 135, 'A2': 269, 'B1': 277, 'B2': 192, 'C1': 65, 'C2': 9,
+        'A1': 143, 'A2': 309, 'B1': 309, 'B2': 200, 'C1': 65, 'C2': 9,
       });
-      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 135,
+      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 143,
           reason: 'Kleinschreibung aus der Route');
       expect(niveauTest.vorrat('X9', lektionen, uebungen), isEmpty);
     });

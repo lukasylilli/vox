@@ -765,8 +765,9 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) =>
-              const GrammarTopicScreen(topicId: 'positionsverben'),
+          builder: (ctx, state) => DeckGrammatikScreen(
+              deckId: 'positionsverben',
+              niveau: state.uri.queryParameters['niveau']),
         ),
       ],
     ),

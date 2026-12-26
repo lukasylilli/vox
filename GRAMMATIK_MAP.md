@@ -158,7 +158,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 39 | `komparativ-superlativ` | Komparativ und Superlativ | صفت تفضیلی و عالی | A2·B1 | adjektive | attribute | LIVE → `/grammatik/lektion/komparativ-superlativ` |
 | 40 | `modaladverbien` | Modaladverbien | قید حالت/کیفیت | A2·B1 | adverbien | angaben | LIVE → `/grammatik/lektion/modaladverbien` |
 | 41 | `indefinitpronomen` | Indefinitpronomen | ضمیر نامعین | A2·B1 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/indefinitpronomen` |
-| 42 | `wechselpraepositionen` | Wechselpräpositionen | حرف‌اضافهٔ دوگانه (Wechselpräpositionen) | A2·B1 | praepositionen | angaben | LIVE → `/grammatik/lektion/wechselpraepositionen` |
+| 42 | `wechselpraepositionen` | Wechselpräpositionen: in die Küche – in der Küche | حرف‌های اضافه‌ی دوحالته | A2 | praepositionen | angaben | LIVE → `/grammatik/lektion/wechselpraepositionen` |
 | 43 | `lokale-temporale-praepositionen` | Lokale und temporale Präpositionen | حرف‌اضافهٔ مکانی و زمانی | A2·B1 | praepositionen | angaben | LIVE → `/grammatik/lektion/lokale-temporale-praepositionen` |
 | 44 | `konjunktionen` | Konjunktionen (koordinierend) | حروف ربط هم‌پایه‌ساز | A2·B1 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/konjunktionen` |
 | 45 | `nebensaetze-einfuehrung` | Einführung in Nebensätze | مقدمهٔ جملات وابسته (Nebensätze) | A2·B1 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/nebensaetze-einfuehrung` |
@@ -241,6 +241,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | Datum | Stufe | Änderung |
 |---|---|---|
 | 2026-12-25 | Ordner | Jede Lektion liegt in genau einem Ordner (`ordner` im Katalog, 54 Ordner); `thema` kommt vom Ordner, `reihe` entfällt; Nummer je Ordner und Niveau ab 1; Startseite je Lektion (`/grammatik/start/:slug`). |
+| 2026-12-26 | Struktur 2 | Deck «Positionsverben»: 12 Lektionen A1–B2 mit je einem Niveau (11 neu, `wechselpraepositionen` erweitert; `praepositionen.json`, `verben-erweitert.json`); `/positionsverben/grammar` = `DeckGrammatikScreen`; beide früheren Mini-Quiz = Übungen. |
 | 2026-12-26 | Struktur 2 | Deck «Modalverben»: 19 Lektionen A1–C2 mit je einem Niveau (17 neu, `modalverben` und `modalverben-vertiefung` erweitert, alle in `verben-erweitert.json`); `/modalverben/grammar` = `DeckGrammatikScreen`; beide früheren Mini-Quiz = Übungen. |
 | 2026-12-25 | Struktur 2 | Deck «Unregelmäßige Verben»: 13 Lektionen mit je einem Niveau (12 neu, `unregelmaessige-verben` erweitert, alle in `verben-erweitert.json`); `/unregelm-verben/grammar` = `DeckGrammatikScreen`; früheres Mini-Quiz = Übung in `ablaut-gruppen`. |
 | 2026-12-25 | Struktur 2 | Deck «Trennbare und untrennbare Verben»: 8 Lektionen mit je einem Niveau (7 neu, `trennbare-verben` erweitert, alle in `verben-erweitert.json`); `/trennbar/grammar` = `DeckGrammatikScreen`. Titel im Katalog = Titel der Lektion (Wächter `test/eine_quelle_test.dart`). |

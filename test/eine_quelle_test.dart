@@ -202,6 +202,7 @@ void main() {
         'assets/data/trennbar_grammar.json',
         'assets/data/unregelm_verb_grammar.json',
         'assets/data/modalverben_grammar.json',
+        'assets/data/positionsverben_grammar.json',
       };
       for (final d in dateien) {
         expect(wo(d), hasLength(nurQuelle.contains(d) ? 0 : 1), reason: d);
@@ -260,7 +261,6 @@ void main() {
       expect(mit, {
         'konnektoren_grammar.json',
         'nvv_grammar.json',
-        'positionsverben_grammar.json',
         'redemittel_1010_grammar.json',
         'redemittel_goethe_b2_grammar.json',
         'redemittel_oesd_b2_grammar.json',

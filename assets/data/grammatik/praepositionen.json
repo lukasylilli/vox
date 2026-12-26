@@ -5,9 +5,10 @@
   "lessons": [
    "praepositionen-akkusativ — حرف‌اضافه با Akkusativ",
    "praepositionen-dativ — حرف‌اضافه با Dativ",
-   "wechselpraepositionen — حرف‌اضافهٔ دوگانه (Wechselpräpositionen)",
+   "wechselpraepositionen — حرف‌های اضافه‌ی دوحالته: in die Küche – in der Küche",
    "praepositionen-genitiv — حرف‌اضافه با Genitiv",
-   "lokale-temporale-praepositionen — حرف‌اضافهٔ مکانی و زمانی"
+   "lokale-temporale-praepositionen — حرف‌اضافهٔ مکانی و زمانی",
+   "wechselpraepositionen-sonderfaelle — Ich laufe im Park – ich laufe in den Park: نگاه دقیق‌تر به دوحالته‌ها"
   ]
  },
  "lessons": [
@@ -160,12 +161,11 @@
   {
    "id": "wechselpraepositionen",
    "slug": "wechselpraepositionen",
-   "titleDE": "Wechselpräpositionen",
-   "titleFA": "حرف‌اضافهٔ دوگانه (Wechselpräpositionen)",
-   "titleEN": "Two-Way Prepositions",
+   "titleDE": "Wechselpräpositionen: in die Küche – in der Küche",
+   "titleFA": "حرف‌های اضافه‌ی دوحالته: in die Küche – in der Küche",
+   "titleEN": "Two-Way Prepositions: in die Küche – in der Küche",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "praepositionen",
    "parentSlug": null,
@@ -175,9 +175,45 @@
      "headingDE": "Regel: wohin vs. wo",
      "headingFA": "قاعده: wohin در مقابل wo",
      "headingEN": "Rule: wohin vs. wo",
-     "bodyDE": "Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen) stehen mit Akkusativ bei Bewegung/Richtung ('wohin?') und mit Dativ bei Position/Ort ('wo?').",
-     "bodyFA": "حرف‌اضافه‌های دوگانه (an، auf، hinter، in، neben، über، unter، vor، zwischen) در حرکت/جهت («به کجا؟») با Akkusativ و در موقعیت/مکان («کجا؟») با Dativ می‌آیند.",
-     "bodyEN": "Two-way prepositions (an, auf, hinter, in, neben, über, unter, vor, zwischen) take the accusative for motion/direction ('where to?') and the dative for position/location ('where?')."
+     "bodyDE": "Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen) stehen mit Akkusativ bei einem Ziel ('Wohin?') und mit Dativ bei einem Ort ('Wo?').",
+     "bodyFA": "حرف‌های اضافه‌ی دوحالته (an، auf، hinter، in، neben، über، unter، vor، zwischen) برای مقصد («به کجا؟» Wohin?) با Akkusativ و برای مکان («کجا؟» Wo?) با Dativ می‌آیند.",
+     "bodyEN": "Two-way prepositions (an, auf, hinter, in, neben, über, unter, vor, zwischen) take the accusative for a destination ('where to?') and the dative for a location ('where?')."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wohin? Es kommt an einen neuen Ort",
+     "headingFA": "Wohin? رفتن به جای تازه",
+     "headingEN": "Wohin? To a new place",
+     "bodyDE": "Vorher war die Person oder die Sache nicht dort: Sie geht in die Küche. Ich stelle den Koffer neben das Bett. Hier ändert sich der Ort ⇒ Akkusativ.",
+     "bodyFA": "آن آدم یا چیز قبلاً آنجا نبود و جایش عوض می‌شود ⇐ Akkusativ: Sie geht in die Küche. (به آشپزخانه می‌رود.) Ich stelle den Koffer neben das Bett. (چمدان را کنار تخت می‌گذارم.)",
+     "bodyEN": "The person or thing was not there before: Sie geht in die Küche. (She goes into the kitchen.) Ich stelle den Koffer neben das Bett. (I put the suitcase next to the bed.) The place changes ⇒ accusative."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Wo? Es ist schon dort",
+     "headingFA": "Wo? از قبل آنجاست",
+     "headingEN": "Wo? It is already there",
+     "bodyDE": "Der Ort bleibt gleich: Sie kocht in der Küche. Der Koffer steht neben dem Bett. ⇒ Dativ.",
+     "bodyFA": "جا همان می‌ماند ⇐ Dativ: Sie kocht in der Küche. (در آشپزخانه آشپزی می‌کند.) Der Koffer steht neben dem Bett. (چمدان کنار تخت است.)",
+     "bodyEN": "The place stays the same: Sie kocht in der Küche. (She is cooking in the kitchen.) Der Koffer steht neben dem Bett. (The suitcase is next to the bed.) ⇒ dative."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Kurzformen: ins, im, ans, am",
+     "headingFA": "شکل‌های کوتاه: ins، im، ans، am",
+     "headingEN": "Short forms: ins, im, ans, am",
+     "bodyDE": "in + das = ins, in + dem = im, an + das = ans, an + dem = am: Wir gehen ins Kino. Wir sitzen im Kino. Wir fahren ans Meer. Wir sind am Meer.",
+     "bodyFA": "in + das = ins، in + dem = im، an + das = ans، an + dem = am. مثال: Wir gehen ins Kino. (می‌رویم سینما.) Wir sitzen im Kino. (در سینما نشسته‌ایم.) Wir fahren ans Meer. (می‌رویم دریا.) Wir sind am Meer. (کنار دریا هستیم.)",
+     "bodyEN": "in + das = ins, in + dem = im, an + das = ans, an + dem = am: Wir gehen ins Kino. (We're going to the cinema.) Wir sitzen im Kino. (We're sitting in the cinema.) Wir fahren ans Meer. (We're going to the seaside.) Wir sind am Meer. (We're at the seaside.)"
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Nur diese neun",
+     "headingFA": "فقط همین نُه تا",
+     "headingEN": "Only these nine",
+     "bodyDE": "Die Regel Wo/Wohin gilt nicht für andere Präpositionen. 'zu', 'aus', 'bei', 'von', 'nach' haben immer Dativ, 'für', 'durch', 'gegen', 'ohne', 'um' immer Akkusativ: Ich gehe zum Arzt. (Wohin? – aber Dativ)",
+     "bodyFA": "قانون Wo/Wohin برای حرف‌های اضافه‌ی دیگر نیست. zu، aus، bei، von، nach همیشه Dativ و für، durch، gegen، ohne، um همیشه Akkusativ دارند: Ich gehe zum Arzt. (پیش دکتر می‌روم؛ سؤال Wohin? است، ولی zu همیشه Dativ می‌گیرد.)",
+     "bodyEN": "The Wo/Wohin rule is not for other prepositions. 'zu', 'aus', 'bei', 'von', 'nach' always take the dative, 'für', 'durch', 'gegen', 'ohne', 'um' always the accusative: Ich gehe zum Arzt. (I'm going to the doctor; the question is Wohin?, but it is still dative.)"
     }
    ],
    "examples": [
@@ -301,17 +337,68 @@
        ]
       }
      ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Der Artikel ändert sich",
+     "titleFA": "آرتیکل عوض می‌شود",
+     "titleEN": "The article changes",
+     "style": "simple",
+     "columns": [
+      "",
+      "Wohin? (Akkusativ)",
+      "Wo? (Dativ)"
+     ],
+     "rows": [
+      {
+       "rowLabel": "der Tisch",
+       "cells": [
+        "auf den Tisch",
+        "auf dem Tisch"
+       ]
+      },
+      {
+       "rowLabel": "das Bett",
+       "cells": [
+        "unter das Bett",
+        "unter dem Bett"
+       ]
+      },
+      {
+       "rowLabel": "die Tür",
+       "cells": [
+        "vor die Tür",
+        "vor der Tür"
+       ]
+      },
+      {
+       "rowLabel": "die Stühle (Plural)",
+       "cells": [
+        "zwischen die Stühle",
+        "zwischen den Stühlen"
+       ]
+      }
+     ]
     }
    ],
    "relatedSlugs": [
     "praepositionen-akkusativ",
-    "praepositionen-dativ"
+    "praepositionen-dativ",
+    "positionsverben-wohin",
+    "wechselpraepositionen-sonderfaelle"
    ],
    "exerciseSlugs": [
     "ex-wechsel-1",
     "ex-wechsel-2",
     "ex-wechsel-3",
-    "ex-wechsel-4"
+    "ex-wechsel-4",
+    "ex-poswp-1",
+    "ex-poswp-2",
+    "ex-poswp-3",
+    "ex-poswp-4",
+    "ex-poswp-5",
+    "ex-poswp-6",
+    "ex-poswp-7"
    ]
   },
   {
@@ -516,6 +603,186 @@
     "ex-loktemp-2",
     "ex-loktemp-3",
     "ex-loktemp-4"
+   ]
+  },
+  {
+   "id": "wechselpraepositionen-sonderfaelle",
+   "slug": "wechselpraepositionen-sonderfaelle",
+   "titleDE": "Ich laufe im Park – ich laufe in den Park: Wechselpräpositionen genauer",
+   "titleFA": "Ich laufe im Park – ich laufe in den Park: نگاه دقیق‌تر به دوحالته‌ها",
+   "titleEN": "Ich laufe im Park – ich laufe in den Park: A Closer Look",
+   "levels": [
+    "B1"
+   ],
+   "category": "praepositionen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Bewegung ist nicht immer Akkusativ",
+     "headingFA": "حرکت همیشه Akkusativ نیست",
+     "headingEN": "Movement is not always accusative",
+     "bodyDE": "Wichtig ist das Ziel, nicht die Bewegung. Ich laufe im Park. = Ich bin die ganze Zeit dort ⇒ Dativ. Ich laufe in den Park. = Ich war vorher nicht dort ⇒ Akkusativ.",
+     "bodyFA": "مهم مقصد است، نه خود حرکت. Ich laufe im Park. (در پارک می‌دوم؛ تمام مدت همان‌جا هستم ⇐ Dativ) Ich laufe in den Park. (می‌دوم و وارد پارک می‌شوم؛ قبلاً آنجا نبودم ⇐ Akkusativ)",
+     "bodyEN": "What matters is the destination, not the movement. Ich laufe im Park. (I'm running in the park; I am there the whole time ⇒ dative.) Ich laufe in den Park. (I'm running into the park; I wasn't there before ⇒ accusative.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "ankommen, landen, parken: Dativ",
+     "headingFA": "ankommen، landen، parken: با Dativ",
+     "headingEN": "ankommen, landen, parken: dative",
+     "bodyDE": "Bei diesen Verben fragt man auf Deutsch Wo?, nicht Wohin?: Wir sind am Bahnhof angekommen. Das Flugzeug landet auf dem Wasser. Ich parke vor dem Haus.",
+     "bodyFA": "در آلمانی با این فعل‌ها Wo? می‌پرسند، نه Wohin?، پس Dativ می‌آید: Wir sind am Bahnhof angekommen. (به ایستگاه رسیدیم.) Das Flugzeug landet auf dem Wasser. (هواپیما روی آب می‌نشیند.) Ich parke vor dem Haus. (جلوی خانه پارک می‌کنم.)",
+     "bodyEN": "With these verbs German asks Wo?, not Wohin?: Wir sind am Bahnhof angekommen. (We arrived at the station.) Das Flugzeug landet auf dem Wasser. (The plane lands on the water.) Ich parke vor dem Haus. (I park in front of the house.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Zeit: an, in, vor, zwischen + Dativ",
+     "headingFA": "زمان: an، in، vor، zwischen + Dativ",
+     "headingEN": "Time: an, in, vor, zwischen + dative",
+     "bodyDE": "Auf die Frage Wann? steht Dativ: am Montag, in der Nacht, in einer Woche, vor dem Essen, vor einem Jahr, zwischen den Feiertagen. Nur 'über' hat Akkusativ: über das Wochenende (= übers Wochenende).",
+     "bodyFA": "در جواب Wann? (کی؟) Dativ می‌آید: am Montag، in der Nacht، in einer Woche (یک هفته‌ی دیگر)، vor dem Essen، vor einem Jahr (یک سال پیش)، zwischen den Feiertagen. فقط über با Akkusativ است: über das Wochenende (در طول آخر هفته؛ کوتاهش übers Wochenende).",
+     "bodyEN": "To answer Wann? the dative is used: am Montag, in der Nacht, in einer Woche (in a week's time), vor dem Essen, vor einem Jahr (a year ago), zwischen den Feiertagen. Only 'über' takes the accusative: über das Wochenende (over the weekend; short: übers Wochenende)."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Feste Verbindungen: Wo/Wohin hilft nicht",
+     "headingFA": "ترکیب‌های ثابت: Wo/Wohin کمکی نمی‌کند",
+     "headingEN": "Fixed combinations: Wo/Wohin does not help",
+     "bodyDE": "Bei Verben mit fester Präposition muss man den Kasus lernen: warten auf + Akkusativ: Ich warte auf den Bus. teilnehmen an + Dativ: Sie nimmt an dem Kurs teil.",
+     "bodyFA": "در فعل‌هایی که حرف اضافه‌ی ثابت دارند، حالت را باید همراه فعل یاد گرفت: warten auf + Akkusativ: Ich warte auf den Bus. (منتظر اتوبوسم.) teilnehmen an + Dativ: Sie nimmt an dem Kurs teil. (در کلاس شرکت می‌کند.)",
+     "bodyEN": "With verbs that have a fixed preposition you have to learn the case: warten auf + accusative: Ich warte auf den Bus. (I'm waiting for the bus.) teilnehmen an + dative: Sie nimmt an dem Kurs teil. (She is taking part in the course.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Kinder rennen auf dem Schulhof herum.",
+     "meaningFA": "بچه‌ها در حیاط مدرسه می‌دوند.",
+     "meaningEN": "The children are running around in the playground.",
+     "noteDE": "Sie bleiben dort: Dativ",
+     "noteFA": "همان‌جا می‌مانند: Dativ",
+     "noteEN": "they stay there: dative"
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Kinder rennen auf den Schulhof.",
+     "meaningFA": "بچه‌ها به حیاط مدرسه می‌دوند.",
+     "meaningEN": "The children run into the playground.",
+     "noteDE": "Ziel: Akkusativ",
+     "noteFA": "مقصد: Akkusativ",
+     "noteEN": "destination: accusative"
+    },
+    {
+     "id": "ex-3",
+     "german": "Der Hubschrauber ist auf dem Krankenhaus gelandet.",
+     "meaningFA": "هلیکوپتر روی بیمارستان فرود آمد.",
+     "meaningEN": "The helicopter landed on the hospital.",
+     "noteDE": "landen: Dativ",
+     "noteFA": "landen: Dativ",
+     "noteEN": "landen: dative"
+    },
+    {
+     "id": "ex-4",
+     "german": "Vor der Operation darf man nichts essen.",
+     "meaningFA": "قبل از عمل نباید چیزی خورد.",
+     "meaningEN": "You must not eat anything before the operation.",
+     "noteDE": "Wann? Dativ",
+     "noteFA": "Wann? Dativ",
+     "noteEN": "Wann? dative"
+    },
+    {
+     "id": "ex-5",
+     "german": "In einem Monat beginnt mein neuer Job.",
+     "meaningFA": "یک ماه دیگر کار جدیدم شروع می‌شود.",
+     "meaningEN": "My new job starts in a month.",
+     "noteDE": "Wann? Dativ",
+     "noteFA": "Wann? Dativ",
+     "noteEN": "Wann? dative"
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir fahren über die Feiertage zu meinen Eltern.",
+     "meaningFA": "در تعطیلات پیش پدر و مادرم می‌رویم.",
+     "meaningEN": "We're going to my parents' over the holidays.",
+     "noteDE": "über + Zeit: Akkusativ",
+     "noteFA": "über + زمان: Akkusativ",
+     "noteEN": "über + time: accusative"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Welcher Kasus?",
+     "titleFA": "کدام حالت؟",
+     "titleEN": "Which case?",
+     "style": "simple",
+     "columns": [
+      "Frage",
+      "Kasus",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Wohin? (neues Ziel)",
+       "cells": [
+        "Akkusativ",
+        "Er schwimmt ans Ufer."
+       ]
+      },
+      {
+       "rowLabel": "Wo? (auch mit Bewegung)",
+       "cells": [
+        "Dativ",
+        "Er schwimmt im See."
+       ]
+      },
+      {
+       "rowLabel": "ankommen, landen, parken",
+       "cells": [
+        "Dativ",
+        "Er parkt in der Garage."
+       ]
+      },
+      {
+       "rowLabel": "Wann?",
+       "cells": [
+        "Dativ",
+        "Er kommt in der Nacht."
+       ]
+      },
+      {
+       "rowLabel": "über + Zeit",
+       "cells": [
+        "Akkusativ",
+        "Er bleibt über das Wochenende."
+       ]
+      },
+      {
+       "rowLabel": "feste Präposition",
+       "cells": [
+        "lernen!",
+        "Er wartet auf den Bus."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "wechselpraepositionen",
+    "lokale-temporale-praepositionen",
+    "praepositionalergaenzung"
+   ],
+   "exerciseSlugs": [
+    "ex-poswx-1",
+    "ex-poswx-2",
+    "ex-poswx-3",
+    "ex-poswx-4",
+    "ex-poswx-5",
+    "ex-poswx-6",
+    "ex-poswx-7",
+    "ex-poswx-8",
+    "ex-poswx-9"
    ]
   }
  ],
@@ -748,15 +1015,15 @@
    "id": "ex-wechsel-3",
    "lessonSlug": "wechselpraepositionen",
    "type": "transform",
-   "promptDE": "Wandle in eine Bewegung um (wohin?).",
-   "promptFA": "به حرکت (به کجا؟) تبدیل کن.",
-   "promptEN": "Transform into motion (where to?).",
+   "promptDE": "Wandle in eine Veränderung um (Wohin?).",
+   "promptFA": "به تغییر حالت (Wohin?) تبدیل کن.",
+   "promptEN": "Transform into a change (Wohin?).",
    "payload": {
     "type": "transform",
     "sourceSentence": "Das Bild hängt an der Wand.",
-    "instructionDE": "Bewegungs-Form mit Akkusativ.",
-    "instructionFA": "شکل حرکتی با Akkusativ.",
-    "instructionEN": "Motion form with accusative.",
+    "instructionDE": "Sag, was wir tun. Beginne mit 'Wir'. Schreib den ganzen Satz.",
+    "instructionFA": "بگو ما چه می‌کنیم؛ با Wir شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say what we do. Start with 'Wir'. Write the whole sentence.",
     "correctAnswer": "Wir hängen das Bild an die Wand."
    },
    "explanationAfterAnswerDE": "Bewegung → Akkusativ: 'die Wand'.",
@@ -786,6 +1053,162 @@
    "explanationAfterAnswerDE": "Dies ist die Grundregel der Wechselpräpositionen.",
    "explanationAfterAnswerFA": "این قاعدهٔ پایهٔ حروف‌اضافهٔ دوگانه است.",
    "explanationAfterAnswerEN": "This is the basic rule of two-way prepositions."
+  },
+  {
+   "id": "ex-poswp-1",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "multipleChoice",
+   "promptDE": "Die Kinder spielen in ___ Garten.",
+   "promptFA": "بچه‌ها در باغ‌اند و همان‌جا بازی می‌کنند. کدام درست است؟",
+   "promptEN": "The children are in the garden, playing there. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "der",
+     "den",
+     "dem",
+     "das"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Wo? ⇒ Dativ: der Garten – in dem Garten.",
+   "explanationAfterAnswerFA": "Wo? ⇐ Dativ: der Garten – in dem Garten.",
+   "explanationAfterAnswerEN": "Wo? ⇒ dative: der Garten – in dem Garten."
+  },
+  {
+   "id": "ex-poswp-2",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "multipleChoice",
+   "promptDE": "Kommst du heute Abend mit ___ Kino?",
+   "promptFA": "Wohin? به سینما. کدام درست است؟",
+   "promptEN": "Wohin? To the cinema. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "im",
+     "ins",
+     "in",
+     "am"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wohin? in + das = ins.",
+   "explanationAfterAnswerFA": "Wohin? ⇐ in + das = ins.",
+   "explanationAfterAnswerEN": "Wohin? in + das = ins."
+  },
+  {
+   "id": "ex-poswp-3",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "شکل درست را کامل کن. (معنی: سگ می‌دود زیر میز.)",
+   "promptEN": "Complete with the correct form. (Meaning: The dog runs under the table.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Hund läuft unter ___ Tisch und bleibt dort.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? ⇒ Akkusativ: unter den Tisch.",
+   "explanationAfterAnswerFA": "Wohin? ⇐ Akkusativ: unter den Tisch.",
+   "explanationAfterAnswerEN": "Wohin? ⇒ accusative: unter den Tisch."
+  },
+  {
+   "id": "ex-poswp-4",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "شکل درست را کامل کن. (معنی: بین خانه‌ها یک پارک کوچک هست.)",
+   "promptEN": "Complete with the correct form. (Meaning: There is a small park between the houses.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zwischen ___ Häusern ist ein kleiner Park.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? Plural Dativ: den Häusern.",
+   "explanationAfterAnswerFA": "Wo? Dativ جمع: den Häusern.",
+   "explanationAfterAnswerEN": "Wo? Dative plural: den Häusern."
+  },
+  {
+   "id": "ex-poswp-5",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "matching",
+   "promptDE": "Wohin oder wo? Ordne zu.",
+   "promptFA": "Wohin یا wo؟ وصل کن.",
+   "promptEN": "Wohin or wo? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ans Fenster",
+      "right": "Wohin?"
+     },
+     {
+      "left": "am Fenster",
+      "right": "Wo?"
+     },
+     {
+      "left": "hinter das Haus",
+      "right": "Wohin?"
+     },
+     {
+      "left": "hinter dem Haus",
+      "right": "Wo?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ans = an das (Akkusativ) · am = an dem (Dativ).",
+   "explanationAfterAnswerFA": "ans = an das (Akkusativ) · am = an dem (Dativ).",
+   "explanationAfterAnswerEN": "ans = an das (accusative) · am = an dem (dative)."
+  },
+  {
+   "id": "ex-poswp-6",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: دکتر به اتاق می‌رود.)",
+   "promptEN": "Form a correct sentence. (Meaning: The doctor goes into the room.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "das",
+     "in",
+     "Zimmer",
+     "geht",
+     "Der",
+     "Arzt"
+    ],
+    "correctSentence": "Der Arzt geht in das Zimmer."
+   },
+   "explanationAfterAnswerDE": "Wohin? ⇒ Akkusativ: in das Zimmer.",
+   "explanationAfterAnswerFA": "Wohin? ⇐ Akkusativ: in das Zimmer.",
+   "explanationAfterAnswerEN": "Wohin? ⇒ accusative: in das Zimmer."
+  },
+  {
+   "id": "ex-poswp-7",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir fahren in die Stadt.",
+    "instructionDE": "Ersetze 'fahren' durch 'sind'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای fahren بنویس sind. کل جمله را بنویس.",
+    "instructionEN": "Replace 'fahren' with 'sind'. Write the whole sentence.",
+    "correctAnswer": "Wir sind in der Stadt."
+   },
+   "explanationAfterAnswerDE": "Jetzt fragt man: Wo? ⇒ Dativ.",
+   "explanationAfterAnswerFA": "حالا سؤال Wo? است ⇐ Dativ.",
+   "explanationAfterAnswerEN": "Now the question is Wo? ⇒ dative."
   },
   {
    "id": "ex-genpraep-1",
@@ -982,6 +1405,203 @@
    "explanationAfterAnswerDE": "'nach' + Dativ zeigt eine zeitliche Abfolge; 'im Café' zeigt den Ort.",
    "explanationAfterAnswerFA": "«nach» + Dativ ترتیب زمانی و «im Café» مکان را نشان می‌دهد.",
    "explanationAfterAnswerEN": "'nach' + dative shows a time sequence; 'im Café' shows the place."
+  },
+  {
+   "id": "ex-poswx-1",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "Wir sind gestern Abend in ___ Hotel angekommen.",
+   "promptFA": "دیشب به هتل رسیدیم. کدام درست است؟",
+   "promptEN": "We arrived at the hotel last night. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das",
+     "den",
+     "dem",
+     "der"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "ankommen ⇒ Wo? ⇒ Dativ.",
+   "explanationAfterAnswerFA": "ankommen ⇐ Wo? ⇐ Dativ.",
+   "explanationAfterAnswerEN": "ankommen ⇒ Wo? ⇒ dative."
+  },
+  {
+   "id": "ex-poswx-2",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "Ich bin Schwimmerin und trainiere jeden Tag. Heute schwimme ich eine Stunde in ___ See.",
+   "promptFA": "یک ساعت در دریاچه شنا می‌کنم و همان‌جا می‌مانم. کدام درست است؟",
+   "promptEN": "I swim in the lake for an hour and stay there. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "den",
+     "dem",
+     "der",
+     "das"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Bewegung, aber kein neues Ziel ⇒ Dativ.",
+   "explanationAfterAnswerFA": "حرکت هست، ولی مقصد تازه نیست ⇐ Dativ.",
+   "explanationAfterAnswerEN": "Movement, but no new destination ⇒ dative."
+  },
+  {
+   "id": "ex-poswx-3",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "Vor ___ Woche war ich noch krank.",
+   "promptFA": "یک هفته پیش هنوز مریض بودم. کدام درست است؟",
+   "promptEN": "A week ago I was still ill. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "eine",
+     "einen",
+     "einer",
+     "einem"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Wann? ⇒ Dativ: vor einer Woche.",
+   "explanationAfterAnswerFA": "Wann? ⇐ Dativ: vor einer Woche.",
+   "explanationAfterAnswerEN": "Wann? ⇒ dative: vor einer Woche."
+  },
+  {
+   "id": "ex-poswx-4",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "شکل درست را کامل کن. (معنی: پرنده از پنجره به داخل آشپزخانه پرید.)",
+   "promptEN": "Complete with the correct form. (Meaning: The bird flew into the kitchen through the window.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Vogel ist durch das Fenster in ___ Küche geflogen.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ziel ⇒ Akkusativ: in die Küche.",
+   "explanationAfterAnswerFA": "مقصد ⇐ Akkusativ: in die Küche.",
+   "explanationAfterAnswerEN": "Destination ⇒ accusative: in die Küche."
+  },
+  {
+   "id": "ex-poswx-5",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "شکل درست را کامل کن. (معنی: لطفاً جلوی ورودی پارک نکنید!)",
+   "promptEN": "Complete with the correct form. (Meaning: Please do not park in front of the entrance!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bitte parken Sie nicht vor ___ Eingang!",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "parken ⇒ Wo? ⇒ Dativ.",
+   "explanationAfterAnswerFA": "parken ⇐ Wo? ⇐ Dativ.",
+   "explanationAfterAnswerEN": "parken ⇒ Wo? ⇒ dative."
+  },
+  {
+   "id": "ex-poswx-6",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "matching",
+   "promptDE": "Warum dieser Kasus? Ordne zu.",
+   "promptFA": "چرا این حالت؟ وصل کن.",
+   "promptEN": "Why this case? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wir gehen auf den Markt.",
+      "right": "neues Ziel: Akkusativ"
+     },
+     {
+      "left": "Wir tanzen auf der Straße.",
+      "right": "gleicher Ort: Dativ"
+     },
+     {
+      "left": "Wir treffen uns am Freitag.",
+      "right": "Zeit: Dativ"
+     },
+     {
+      "left": "Wir warten auf den Zug.",
+      "right": "feste Präposition"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ziel: Akkusativ · Ort und Zeit: Dativ · warten auf: lernen.",
+   "explanationAfterAnswerFA": "مقصد: Akkusativ · مکان و زمان: Dativ · warten auf: یاد گرفتنی.",
+   "explanationAfterAnswerEN": "Destination: accusative · place and time: dative · warten auf: learn it."
+  },
+  {
+   "id": "ex-poswx-7",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Hund läuft in den Garten.",
+    "instructionDE": "Der Hund ist schon im Garten und bleibt dort: Ändere den Kasus. Schreib den ganzen Satz.",
+    "instructionFA": "سگ از قبل در باغ است و همان‌جا می‌دود؛ حالت آرتیکل را عوض کن. کل جمله را بنویس.",
+    "instructionEN": "The dog is already in the garden and stays there: change the case. Write the whole sentence.",
+    "correctAnswer": "Der Hund läuft in dem Garten."
+   },
+   "explanationAfterAnswerDE": "Wo? ⇒ in dem Garten (kurz: im Garten)",
+   "explanationAfterAnswerFA": "Wo? ⇐ in dem Garten (کوتاه: im Garten)",
+   "explanationAfterAnswerEN": "Wo? ⇒ in dem Garten (short: im Garten)"
+  },
+  {
+   "id": "ex-poswx-8",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Konzert ist am Samstag.",
+    "instructionDE": "Ersetze 'am Samstag' durch 'in' + 'eine Woche'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای am Samstag بگو «یک هفته‌ی دیگر» با in. کل جمله را بنویس.",
+    "instructionEN": "Replace 'am Samstag' with 'in' + 'eine Woche'. Write the whole sentence.",
+    "correctAnswer": "Das Konzert ist in einer Woche."
+   },
+   "explanationAfterAnswerDE": "Wann? ⇒ Dativ: in einer Woche",
+   "explanationAfterAnswerFA": "Wann? ⇐ Dativ: in einer Woche",
+   "explanationAfterAnswerEN": "Wann? ⇒ dative: in einer Woche"
+  },
+  {
+   "id": "ex-poswx-9",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: هواپیما روی اتوبان فرود آمد.)",
+   "promptEN": "Form a correct sentence. (Meaning: The plane landed on the motorway.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "auf",
+     "ist",
+     "der",
+     "Das",
+     "gelandet",
+     "Flugzeug",
+     "Autobahn"
+    ],
+    "correctSentence": "Das Flugzeug ist auf der Autobahn gelandet."
+   },
+   "explanationAfterAnswerDE": "landen ⇒ Wo? ⇒ Dativ, Partizip am Ende.",
+   "explanationAfterAnswerFA": "landen ⇐ Wo? ⇐ Dativ، Partizip آخر جمله.",
+   "explanationAfterAnswerEN": "landen ⇒ Wo? ⇒ dative, participle at the end."
   }
  ]
 }

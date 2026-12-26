@@ -141,3 +141,4 @@
 - `temp/grammatik-ordner` (2026-12-25 gemergt: Ordner der Grammatik, Startseite je Lektion)
 - `temp/deck-grammatikpruefung` (2026-12-26 gemergt: Grammatikprüfungen auf der Prüfungsseite des Decks)
 - `temp/modalverben-grammatik` (2026-12-26 gemergt: Grammatik des Decks Modalverben)
+- `temp/positionsverben-grammatik` (2026-12-26 gemergt: Grammatik des Decks Positionsverben)

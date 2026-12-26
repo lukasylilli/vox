@@ -53,7 +53,17 @@
    "modalverben-vermutung — حدس زدن با افعال وجهی: Sie muss krank sein",
    "sollen-wollen-behauptung — Er soll reich sein – er will reich sein: شایعه و ادعا",
    "modalverben-ersatzformen — به‌جای فعل وجهی: ist zu tun، hat zu tun، lässt sich tun",
-   "modalverben-verbalkomplex — چند فعل پشت سر هم: weil es hätte repariert werden müssen"
+   "modalverben-verbalkomplex — چند فعل پشت سر هم: weil es hätte repariert werden müssen",
+   "positionsverben — liegen، stehen، sitzen، hängen: کجاست؟",
+   "positionsverben-wohin — legen، stellen، sich setzen، hängen: کجا می‌گذاریم؟",
+   "liegen-oder-legen — liegen یا legen؟ حالت یا تغییر حالت",
+   "liegen-oder-stehen — liegen یا stehen؟ legen یا stellen؟",
+   "positionsverben-perfekt — Perfekt: hat gelegen – hat gelegt",
+   "positionsverben-praeteritum — Präteritum: lag – legte، stand – stellte، saß – setzte",
+   "haengen-gehangen-gehaengt — hängen دو فعل است: hing، gehangen – hängte، gehängt",
+   "positionsverben-fehler — liegen، legen و بقیه: اشتباه‌های رایج",
+   "positionsverben-vorsilben — sich hinlegen، aufstehen، aufhängen: با پیشوند",
+   "positionsverben-uebertragen — zur Verfügung stehen یا stellen؟ معنی مجازی"
   ]
  },
  "lessons": [
@@ -9867,6 +9877,1807 @@
     "ex-mvkom-6",
     "ex-mvkom-7",
     "ex-mvkom-8"
+   ]
+  },
+  {
+   "id": "positionsverben",
+   "slug": "positionsverben",
+   "titleDE": "liegen, stehen, sitzen, hängen: Wo ist das?",
+   "titleFA": "liegen، stehen، sitzen، hängen: کجاست؟",
+   "titleEN": "liegen, stehen, sitzen, hängen: Where Is It?",
+   "levels": [
+    "A1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Vier Verben für: Es ist da",
+     "headingFA": "چهار فعل برای «آنجاست»",
+     "headingEN": "Four verbs for \"it is there\"",
+     "bodyDE": "Auf Deutsch sagt man nicht nur 'ist'. Man sagt auch, wie etwas da ist. liegen: flach, wie im Bett. Das Buch liegt auf dem Tisch. stehen: aufrecht, nach oben. Die Flasche steht auf dem Tisch.",
+     "bodyFA": "در فارسی می‌گوییم «کتاب روی میز است». آلمانی‌ها معمولاً می‌گویند چیزی چه‌جوری آنجاست. liegen یعنی خوابیده و صاف: Das Buch liegt auf dem Tisch. (کتاب روی میز است.) stehen یعنی ایستاده و رو به بالا: Die Flasche steht auf dem Tisch. (بطری روی میز است.)",
+     "bodyEN": "German doesn't only say 'ist'. It also says how something is there. liegen: flat, as in bed. Das Buch liegt auf dem Tisch. (The book is on the table.) stehen: upright. Die Flasche steht auf dem Tisch. (The bottle is on the table.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "sitzen und hängen",
+     "headingFA": "sitzen و hängen",
+     "headingEN": "sitzen and hängen",
+     "bodyDE": "sitzen: Menschen und Tiere. Ich sitze auf dem Stuhl. hängen: Etwas ist oben fest und berührt den Boden nicht. Das Bild hängt an der Wand.",
+     "bodyFA": "sitzen یعنی نشسته بودن، برای آدم و حیوان: Ich sitze auf dem Stuhl. (روی صندلی نشسته‌ام.) hängen یعنی آویزان بودن: Das Bild hängt an der Wand. (تابلو به دیوار آویزان است.)",
+     "bodyEN": "sitzen: people and animals. Ich sitze auf dem Stuhl. (I am sitting on the chair.) hängen: something is attached at the top and doesn't touch the floor. Das Bild hängt an der Wand. (The picture is hanging on the wall.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Die Frage heißt: Wo?",
+     "headingFA": "سؤال: Wo? (کجا؟)",
+     "headingEN": "The question is: Wo?",
+     "bodyDE": "Nach Wo? steht nach auf, an, in, unter, neben, vor, hinter … der Dativ: der Tisch – auf dem Tisch, die Wand – an der Wand, das Bett – in dem Bett (= im Bett). Der Schlüssel liegt unter der Fußmatte.",
+     "bodyFA": "در جواب Wo? بعد از auf، an، in، unter، neben، vor، hinter و مانند آن‌ها Dativ می‌آید: der Tisch – auf dem Tisch، die Wand – an der Wand، das Bett – in dem Bett که کوتاهش im Bett است. مثال: Der Schlüssel liegt unter der Fußmatte. (کلید زیر پادری است.)",
+     "bodyEN": "To answer Wo? the dative follows auf, an, in, unter, neben, vor, hinter …: der Tisch – auf dem Tisch, die Wand – an der Wand, das Bett – in dem Bett (= im Bett). Der Schlüssel liegt unter der Fußmatte. (The key is under the doormat.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "liegen für Orte",
+     "headingFA": "liegen برای جاها",
+     "headingEN": "liegen for places",
+     "bodyDE": "Auch Städte, Häuser und Länder 'liegen': Das Krankenhaus liegt im Zentrum. Dornbirn liegt in Österreich.",
+     "bodyFA": "شهر، ساختمان و کشور هم در آلمانی liegen می‌گیرند: Das Krankenhaus liegt im Zentrum. (بیمارستان در مرکز شهر است.) Dornbirn liegt in Österreich. (دورن‌بیرن در اتریش است.)",
+     "bodyEN": "Towns, buildings and countries also 'liegen': Das Krankenhaus liegt im Zentrum. (The hospital is in the centre.) Dornbirn liegt in Österreich. (Dornbirn is in Austria.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Das Handy liegt neben dem Bett.",
+     "meaningFA": "گوشی کنار تخت است.",
+     "meaningEN": "The phone is next to the bed.",
+     "noteDE": "flach",
+     "noteFA": "خوابیده",
+     "noteEN": "flat"
+    },
+    {
+     "id": "ex-2",
+     "german": "Das Fahrrad steht vor der Garage.",
+     "meaningFA": "دوچرخه جلوی گاراژ است.",
+     "meaningEN": "The bike is in front of the garage.",
+     "noteDE": "aufrecht",
+     "noteFA": "ایستاده",
+     "noteEN": "upright"
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Katze sitzt unter dem Tisch.",
+     "meaningFA": "گربه زیر میز نشسته است.",
+     "meaningEN": "The cat is sitting under the table.",
+     "noteDE": "Tier",
+     "noteFA": "حیوان",
+     "noteEN": "animal"
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Jacke hängt hinter der Tür.",
+     "meaningFA": "کاپشن پشت در آویزان است.",
+     "meaningEN": "The jacket is hanging behind the door.",
+     "noteDE": "oben fest",
+     "noteFA": "آویزان",
+     "noteEN": "hanging"
+    },
+    {
+     "id": "ex-5",
+     "german": "Oma liegt im Bett und schläft.",
+     "meaningFA": "مادربزرگ در تخت خوابیده است.",
+     "meaningEN": "Grandma is lying in bed, sleeping.",
+     "noteDE": "Person",
+     "noteFA": "آدم",
+     "noteEN": "person"
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir stehen an der Haltestelle.",
+     "meaningFA": "ما در ایستگاه ایستاده‌ایم.",
+     "meaningEN": "We are standing at the bus stop.",
+     "noteDE": "Person",
+     "noteFA": "آدم",
+     "noteEN": "person"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Formen im Präsens",
+     "titleFA": "صرف در زمان حال",
+     "titleEN": "Present tense forms",
+     "style": "simple",
+     "columns": [
+      "",
+      "liegen",
+      "stehen",
+      "sitzen",
+      "hängen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "liege",
+        "stehe",
+        "sitze",
+        "hänge"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "liegst",
+        "stehst",
+        "sitzt",
+        "hängst"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "liegt",
+        "steht",
+        "sitzt",
+        "hängt"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "liegen",
+        "stehen",
+        "sitzen",
+        "hängen"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "liegt",
+        "steht",
+        "sitzt",
+        "hängt"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "liegen",
+        "stehen",
+        "sitzen",
+        "hängen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "praepositionen-dativ",
+    "positionsverben-wohin",
+    "liegen-oder-stehen"
+   ],
+   "exerciseSlugs": [
+    "ex-posor-1",
+    "ex-posor-2",
+    "ex-posor-3",
+    "ex-posor-4",
+    "ex-posor-5",
+    "ex-posor-6",
+    "ex-posor-7",
+    "ex-posor-8",
+    "ex-posor-9"
+   ]
+  },
+  {
+   "id": "positionsverben-wohin",
+   "slug": "positionsverben-wohin",
+   "titleDE": "legen, stellen, sich setzen, hängen: Wohin kommt das?",
+   "titleFA": "legen، stellen، sich setzen، hängen: کجا می‌گذاریم؟",
+   "titleEN": "legen, stellen, sich setzen, hängen: Where Does It Go?",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Jemand tut etwas",
+     "headingFA": "کسی کاری می‌کند",
+     "headingEN": "Someone does something",
+     "bodyDE": "Diese Verben zeigen eine Veränderung: Eine Person bringt etwas an einen Ort. legen: Danach liegt es. Ich lege das Buch auf den Tisch. stellen: Danach steht es. Ich stelle die Flasche auf den Tisch.",
+     "bodyFA": "این فعل‌ها تغییر را نشان می‌دهند: کسی چیزی را جایی می‌گذارد. legen یعنی خوابیده گذاشتن: Ich lege das Buch auf den Tisch. (کتاب را روی میز می‌گذارم.) stellen یعنی ایستاده گذاشتن: Ich stelle die Flasche auf den Tisch. (بطری را روی میز می‌گذارم.)",
+     "bodyEN": "These verbs show a change: a person puts something somewhere. legen: afterwards it is lying. Ich lege das Buch auf den Tisch. (I put the book on the table.) stellen: afterwards it is standing. Ich stelle die Flasche auf den Tisch. (I put the bottle on the table.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "sich setzen und setzen",
+     "headingFA": "sich setzen و setzen",
+     "headingEN": "sich setzen and setzen",
+     "bodyDE": "sich setzen: ich selbst. Ich setze mich auf den Stuhl. setzen + Person: Ich helfe einer anderen Person. Die Mutter setzt das Kind auf den Stuhl.",
+     "bodyFA": "sich setzen یعنی خودم می‌نشینم: Ich setze mich auf den Stuhl. (روی صندلی می‌نشینم.) setzen + شخص یعنی کسی را نشاندن: Die Mutter setzt das Kind auf den Stuhl. (مادر بچه را روی صندلی می‌نشاند.)",
+     "bodyEN": "sich setzen: I do it myself. Ich setze mich auf den Stuhl. (I sit down on the chair.) setzen + person: to seat another person. Die Mutter setzt das Kind auf den Stuhl. (The mother sits the child on the chair.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "hängen: Danach hängt es",
+     "headingFA": "hängen: آویزان کردن",
+     "headingEN": "hängen: afterwards it hangs",
+     "bodyDE": "hängen + Objekt: Ich hänge das Bild an die Wand. Du hängst die Jacke hinter die Tür.",
+     "bodyFA": "hängen + مفعول یعنی آویزان کردن: Ich hänge das Bild an die Wand. (تابلو را به دیوار می‌زنم.) Du hängst die Jacke hinter die Tür. (کاپشن را پشت در آویزان می‌کنی.)",
+     "bodyEN": "hängen + object: Ich hänge das Bild an die Wand. (I hang the picture on the wall.) Du hängst die Jacke hinter die Tür. (You hang the jacket behind the door.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Zweimal Akkusativ",
+     "headingFA": "دو بار Akkusativ",
+     "headingEN": "Accusative twice",
+     "bodyDE": "Wen oder was? ⇒ Akkusativ. Wohin? ⇒ auch Akkusativ: Ich lege den Schlüssel auf den Schrank. Alle vier Verben sind regelmäßig: ich lege, du legst, er legt.",
+     "bodyFA": "مفعول (چه چیزی را؟) Akkusativ است و جواب Wohin? هم Akkusativ: Ich lege den Schlüssel auf den Schrank. (کلید را روی کمد می‌گذارم.) هر چهار فعل باقاعده‌اند: ich lege، du legst، er legt.",
+     "bodyEN": "What? ⇒ accusative. Wohin? ⇒ accusative too: Ich lege den Schlüssel auf den Schrank. (I put the key on the cupboard.) All four verbs are regular: ich lege, du legst, er legt."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wir legen den Schlüssel unter die Fußmatte.",
+     "meaningFA": "ما کلید را زیر پادری می‌گذاریم.",
+     "meaningEN": "We put the key under the doormat.",
+     "noteDE": "Danach liegt er dort.",
+     "noteFA": "بعدش آنجا خوابیده است",
+     "noteEN": "then it lies there"
+    },
+    {
+     "id": "ex-2",
+     "german": "Du stellst das Fahrrad vor die Garage.",
+     "meaningFA": "تو دوچرخه را جلوی گاراژ می‌گذاری.",
+     "meaningEN": "You put the bike in front of the garage.",
+     "noteDE": "Danach steht es dort.",
+     "noteFA": "بعدش آنجا ایستاده است",
+     "noteEN": "then it stands there"
+    },
+    {
+     "id": "ex-3",
+     "german": "Setzen Sie sich bitte ans Fenster!",
+     "meaningFA": "لطفاً کنار پنجره بنشینید!",
+     "meaningEN": "Please sit down by the window!",
+     "noteDE": "Sie selbst",
+     "noteFA": "خودتان",
+     "noteEN": "yourself"
+    },
+    {
+     "id": "ex-4",
+     "german": "Der Vater setzt seine Tochter in den Kindersitz.",
+     "meaningFA": "پدر دخترش را در صندلی کودک می‌نشاند.",
+     "meaningEN": "The father puts his daughter in the child seat.",
+     "noteDE": "eine andere Person",
+     "noteFA": "یک نفر دیگر",
+     "noteEN": "another person"
+    },
+    {
+     "id": "ex-5",
+     "german": "Hängst du den Mantel an den Haken?",
+     "meaningFA": "پالتو را به قلاب آویزان می‌کنی؟",
+     "meaningEN": "Will you hang the coat on the hook?",
+     "noteDE": "mit Objekt",
+     "noteFA": "با مفعول",
+     "noteEN": "with an object"
+    },
+    {
+     "id": "ex-6",
+     "german": "Er stellt die Schuhe unter das Bett.",
+     "meaningFA": "او کفش‌ها را زیر تخت می‌گذارد.",
+     "meaningEN": "He puts the shoes under the bed.",
+     "noteDE": "Danach stehen sie dort.",
+     "noteFA": "بعدش آنجا هستند",
+     "noteEN": "then they stand there"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vier Verben, eine Frage: Wohin?",
+     "titleFA": "چهار فعل، یک سؤال: Wohin?",
+     "titleEN": "Four verbs, one question: Wohin?",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "legen",
+       "cells": [
+        "flach",
+        "Ich lege das Heft auf den Tisch."
+       ]
+      },
+      {
+       "rowLabel": "stellen",
+       "cells": [
+        "aufrecht",
+        "Ich stelle das Glas auf den Tisch."
+       ]
+      },
+      {
+       "rowLabel": "sich setzen",
+       "cells": [
+        "ich selbst",
+        "Ich setze mich auf das Sofa."
+       ]
+      },
+      {
+       "rowLabel": "setzen",
+       "cells": [
+        "eine andere Person",
+        "Ich setze das Baby auf das Sofa."
+       ]
+      },
+      {
+       "rowLabel": "hängen",
+       "cells": [
+        "oben fest",
+        "Ich hänge das Hemd in den Schrank."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "positionsverben",
+    "wechselpraepositionen",
+    "liegen-oder-legen"
+   ],
+   "exerciseSlugs": [
+    "ex-poswo-1",
+    "ex-poswo-2",
+    "ex-poswo-3",
+    "ex-poswo-4",
+    "ex-poswo-5",
+    "ex-poswo-6",
+    "ex-poswo-7",
+    "ex-poswo-8",
+    "ex-poswo-9"
+   ]
+  },
+  {
+   "id": "liegen-oder-legen",
+   "slug": "liegen-oder-legen",
+   "titleDE": "liegen oder legen? Zustand oder Veränderung",
+   "titleFA": "liegen یا legen؟ حالت یا تغییر حالت",
+   "titleEN": "liegen or legen? State or Change",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Vier Paare",
+     "headingFA": "چهار جفت",
+     "headingEN": "Four pairs",
+     "bodyDE": "Zu jedem Zustand gehört eine Veränderung: liegen – legen, stehen – stellen, sitzen – sich setzen / setzen, hängen – hängen. Zuerst kommt die Veränderung, dann der Zustand: Ich lege das Buch auf den Tisch. Das Buch liegt auf dem Tisch.",
+     "bodyFA": "هر فعل «حالت» یک جفت «تغییر حالت» دارد: liegen – legen، stehen – stellen، sitzen – sich setzen / setzen، hängen – hängen. اول تغییر می‌آید، بعد حالت: Ich lege das Buch auf den Tisch. (کتاب را روی میز می‌گذارم.) Das Buch liegt auf dem Tisch. (کتاب روی میز است.)",
+     "bodyEN": "Every state has a matching change: liegen – legen, stehen – stellen, sitzen – sich setzen / setzen, hängen – hängen. First comes the change, then the state: Ich lege das Buch auf den Tisch. (I put the book on the table.) Das Buch liegt auf dem Tisch. (The book is on the table.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Zustand: Wo? + Dativ",
+     "headingFA": "حالت: Wo? + Dativ",
+     "headingEN": "State: Wo? + dative",
+     "bodyDE": "Etwas ist schon da. Es gibt kein Objekt: Ich sitze auf dem Stuhl. Die Flasche steht auf dem Tisch. Das Bild hängt an der Wand.",
+     "bodyFA": "چیزی از قبل آنجاست. مفعول ندارد: Ich sitze auf dem Stuhl. (روی صندلی نشسته‌ام.) Die Flasche steht auf dem Tisch. (بطری روی میز است.) Das Bild hängt an der Wand. (تابلو به دیوار است.)",
+     "bodyEN": "Something is already there. There is no object: Ich sitze auf dem Stuhl. (I'm sitting on the chair.) Die Flasche steht auf dem Tisch. (The bottle is on the table.) Das Bild hängt an der Wand. (The picture is on the wall.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Veränderung: Wohin? + Akkusativ",
+     "headingFA": "تغییر حالت: Wohin? + Akkusativ",
+     "headingEN": "Change: Wohin? + accusative",
+     "bodyDE": "Jemand bewegt etwas oder sich selbst. Es gibt immer ein Objekt oder 'mich, dich, sich': Ich setze mich auf den Stuhl. Ich stelle die Flasche auf den Tisch. Ich hänge das Bild an die Wand.",
+     "bodyFA": "کسی چیزی یا خودش را جابه‌جا می‌کند. همیشه مفعول یا mich، dich، sich هست: Ich setze mich auf den Stuhl. (روی صندلی می‌نشینم.) Ich stelle die Flasche auf den Tisch. (بطری را روی میز می‌گذارم.) Ich hänge das Bild an die Wand. (تابلو را به دیوار می‌زنم.)",
+     "bodyEN": "Someone moves something or themselves. There is always an object or 'mich, dich, sich': Ich setze mich auf den Stuhl. (I sit down on the chair.) Ich stelle die Flasche auf den Tisch. (I put the bottle on the table.) Ich hänge das Bild an die Wand. (I hang the picture on the wall.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Der schnelle Test",
+     "headingFA": "آزمایش سریع",
+     "headingEN": "The quick test",
+     "bodyDE": "Frag: Gibt es ein Objekt? Ja ⇒ legen, stellen, setzen, hängen + Akkusativ. Nein ⇒ liegen, stehen, sitzen, hängen + Dativ.",
+     "bodyFA": "از خودت بپرس: مفعول هست؟ (کسی چیزی را می‌گذارد؟) بله ⇐ legen، stellen، setzen، hängen + Akkusativ. نه ⇐ liegen، stehen، sitzen، hängen + Dativ.",
+     "bodyEN": "Ask: is there an object? Yes ⇒ legen, stellen, setzen, hängen + accusative. No ⇒ liegen, stehen, sitzen, hängen + dative."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Mutter legt das Baby auf die Decke. Jetzt liegt das Baby auf der Decke.",
+     "meaningFA": "مادر نوزاد را روی پتو می‌خواباند. حالا نوزاد روی پتو دراز کشیده است.",
+     "meaningEN": "The mother lays the baby on the blanket. Now the baby is lying on the blanket."
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Pflegerin setzt die Patientin auf den Bettrand. Die Patientin sitzt auf dem Bettrand.",
+     "meaningFA": "پرستار بیمار را لبه‌ی تخت می‌نشاند. بیمار لبه‌ی تخت نشسته است.",
+     "meaningEN": "The nurse sits the patient on the edge of the bed. The patient is sitting on the edge of the bed."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ich stelle die Milch neben die Butter. Die Milch steht neben der Butter.",
+     "meaningFA": "شیر را کنار کره می‌گذارم. شیر کنار کره است.",
+     "meaningEN": "I put the milk next to the butter. The milk is next to the butter."
+    },
+    {
+     "id": "ex-4",
+     "german": "Er hängt den Schlüssel an den Haken. Der Schlüssel hängt am Haken.",
+     "meaningFA": "او کلید را به قلاب آویزان می‌کند. کلید به قلاب آویزان است.",
+     "meaningEN": "He hangs the key on the hook. The key is hanging on the hook."
+    },
+    {
+     "id": "ex-5",
+     "german": "Leg dich auf das Sofa! – Ich liege schon auf dem Sofa.",
+     "meaningFA": "روی مبل دراز بکش! – همین الان روی مبل دراز کشیده‌ام.",
+     "meaningEN": "Lie down on the sofa! – I am already lying on the sofa."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wohin stellst du das Auto? – Es steht schon vor dem Haus.",
+     "meaningFA": "ماشین را کجا می‌گذاری؟ – همین الان جلوی خانه است.",
+     "meaningEN": "Where are you going to park the car? – It is already in front of the house."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zustand und Veränderung",
+     "titleFA": "حالت و تغییر حالت",
+     "titleEN": "State and change",
+     "style": "simple",
+     "columns": [
+      "",
+      "Wo? + Dativ",
+      "Wohin? + Akkusativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "flach",
+       "cells": [
+        "Es liegt auf dem Tisch.",
+        "Ich lege es auf den Tisch."
+       ]
+      },
+      {
+       "rowLabel": "aufrecht",
+       "cells": [
+        "Es steht auf dem Tisch.",
+        "Ich stelle es auf den Tisch."
+       ]
+      },
+      {
+       "rowLabel": "sitzend",
+       "cells": [
+        "Ich sitze auf dem Stuhl.",
+        "Ich setze mich auf den Stuhl."
+       ]
+      },
+      {
+       "rowLabel": "oben fest",
+       "cells": [
+        "Es hängt an der Wand.",
+        "Ich hänge es an die Wand."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "positionsverben",
+    "positionsverben-wohin",
+    "positionsverben-perfekt"
+   ],
+   "exerciseSlugs": [
+    "ex-poszv-1",
+    "ex-poszv-2",
+    "ex-poszv-3",
+    "ex-poszv-4",
+    "ex-poszv-5",
+    "ex-poszv-6",
+    "ex-poszv-7",
+    "ex-poszv-8",
+    "ex-poszv-9",
+    "ex-poszv-10"
+   ]
+  },
+  {
+   "id": "liegen-oder-stehen",
+   "slug": "liegen-oder-stehen",
+   "titleDE": "liegen oder stehen? legen oder stellen?",
+   "titleFA": "liegen یا stehen؟ legen یا stellen؟",
+   "titleEN": "liegen or stehen? legen or stellen?",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "stehen: auf den Füßen oder auf dem Boden",
+     "headingFA": "stehen: روی پا یا روی کف خودش",
+     "headingEN": "stehen: on its feet or base",
+     "bodyDE": "Dinge mit Füßen, Rädern oder einem festen Boden stehen: der Stuhl, das Auto, das Glas, die Lampe, der Teller. Der Schrank steht neben der Tür. Das Auto steht auf dem Parkplatz.",
+     "bodyFA": "چیزی که پایه، چرخ یا کف مشخص دارد stehen می‌گیرد: صندلی، ماشین، لیوان، چراغ، بشقاب. Der Schrank steht neben der Tür. (کمد کنار در است.) Das Auto steht auf dem Parkplatz. (ماشین در پارکینگ است.)",
+     "bodyEN": "Things with feet, wheels or a solid base stehen: the chair, the car, the glass, the lamp, the plate. Der Schrank steht neben der Tür. (The wardrobe is next to the door.) Das Auto steht auf dem Parkplatz. (The car is in the car park.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "liegen: flach oder ohne feste Form",
+     "headingFA": "liegen: صاف یا بی‌شکل",
+     "headingEN": "liegen: flat or without a firm shape",
+     "bodyDE": "Flache, weiche oder umgefallene Dinge liegen: das Handy, der Brief, der Teppich, der Pullover, der Schnee. Der Pullover liegt auf dem Boden.",
+     "bodyFA": "چیز صاف، نرم یا افتاده liegen می‌گیرد: گوشی، نامه، فرش، پلیور، برف. Der Pullover liegt auf dem Boden. (پلیور روی زمین است.)",
+     "bodyEN": "Flat, soft or fallen things liegen: the phone, the letter, the carpet, the jumper, the snow. Der Pullover liegt auf dem Boden. (The jumper is on the floor.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Ein Ding, zwei Verben",
+     "headingFA": "یک چیز، دو فعل",
+     "headingEN": "One thing, two verbs",
+     "bodyDE": "Manchmal ist beides möglich, aber das Bild ist anders: Das Buch steht im Regal. (aufrecht zwischen anderen Büchern) Das Buch liegt auf dem Tisch. (flach)",
+     "bodyFA": "گاهی هر دو می‌شود، ولی تصویر فرق دارد: Das Buch steht im Regal. (کتاب ایستاده در قفسه است.) Das Buch liegt auf dem Tisch. (کتاب خوابیده روی میز است.)",
+     "bodyEN": "Sometimes both are possible, but the picture is different: Das Buch steht im Regal. (upright on the shelf) Das Buch liegt auf dem Tisch. (flat on the table)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Texte stehen, Orte liegen",
+     "headingFA": "نوشته stehen، شهر liegen",
+     "headingEN": "Texts stehen, places liegen",
+     "bodyDE": "Was man lesen kann, steht irgendwo: Was steht in der Zeitung? Mein Name steht auf der Liste. Städte und Länder liegen: Bregenz liegt am Bodensee.",
+     "bodyFA": "هر چیزی که نوشته شده stehen می‌گیرد: Was steht in der Zeitung? (در روزنامه چه نوشته؟) Mein Name steht auf der Liste. (اسمم در فهرست هست.) شهر و کشور liegen می‌گیرند: Bregenz liegt am Bodensee. (برگنتس کنار دریاچه‌ی بودن‌زه است.)",
+     "bodyEN": "Anything written stehen: Was steht in der Zeitung? (What does the newspaper say?) Mein Name steht auf der Liste. (My name is on the list.) Towns and countries liegen: Bregenz liegt am Bodensee. (Bregenz is on Lake Constance.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Teller stehen schon auf dem Tisch.",
+     "meaningFA": "بشقاب‌ها از قبل روی میزند.",
+     "meaningEN": "The plates are already on the table.",
+     "noteDE": "fester Boden",
+     "noteFA": "کف دارد",
+     "noteEN": "has a base"
+    },
+    {
+     "id": "ex-2",
+     "german": "Messer und Gabel liegen neben dem Teller.",
+     "meaningFA": "چاقو و چنگال کنار بشقاب‌اند.",
+     "meaningEN": "The knife and fork are next to the plate.",
+     "noteDE": "flach",
+     "noteFA": "صاف",
+     "noteEN": "flat"
+    },
+    {
+     "id": "ex-3",
+     "german": "Auf dem Schild steht: Eintritt verboten.",
+     "meaningFA": "روی تابلو نوشته: ورود ممنوع.",
+     "meaningEN": "The sign says: No entry.",
+     "noteDE": "Text",
+     "noteFA": "نوشته",
+     "noteEN": "text"
+    },
+    {
+     "id": "ex-4",
+     "german": "Im Winter liegt hier viel Schnee.",
+     "meaningFA": "زمستان‌ها اینجا برف زیادی هست.",
+     "meaningEN": "There is a lot of snow here in winter.",
+     "noteDE": "ohne feste Form",
+     "noteFA": "بی‌شکل",
+     "noteEN": "no firm shape"
+    },
+    {
+     "id": "ex-5",
+     "german": "Stell den Koffer bitte in die Ecke!",
+     "meaningFA": "لطفاً چمدان را بگذار گوشه‌ی اتاق!",
+     "meaningEN": "Please put the suitcase in the corner!",
+     "noteDE": "aufrecht",
+     "noteFA": "ایستاده",
+     "noteEN": "upright"
+    },
+    {
+     "id": "ex-6",
+     "german": "Leg deine Hand auf den Bauch!",
+     "meaningFA": "دستت را روی شکمت بگذار!",
+     "meaningEN": "Put your hand on your stomach!",
+     "noteDE": "flach",
+     "noteFA": "صاف",
+     "noteEN": "flat"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Was steht, was liegt?",
+     "titleFA": "چه چیزی steht، چه چیزی liegt؟",
+     "titleEN": "What steht, what liegt?",
+     "style": "simple",
+     "columns": [
+      "steht / stellen",
+      "liegt / legen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "das Glas, die Tasse",
+       "cells": [
+        "der Löffel, das Messer"
+       ]
+      },
+      {
+       "rowLabel": "das Auto, das Fahrrad",
+       "cells": [
+        "der Teppich, die Decke"
+       ]
+      },
+      {
+       "rowLabel": "der Schrank, der Stuhl",
+       "cells": [
+        "der Brief, das Handy"
+       ]
+      },
+      {
+       "rowLabel": "ein Wort, ein Text",
+       "cells": [
+        "eine Stadt, ein Land"
+       ]
+      },
+      {
+       "rowLabel": "das Buch im Regal",
+       "cells": [
+        "das Buch auf dem Tisch"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "positionsverben",
+    "positionsverben-wohin",
+    "liegen-oder-legen"
+   ],
+   "exerciseSlugs": [
+    "ex-posls-1",
+    "ex-posls-2",
+    "ex-posls-3",
+    "ex-posls-4",
+    "ex-posls-5",
+    "ex-posls-6",
+    "ex-posls-7",
+    "ex-posls-8",
+    "ex-posls-9"
+   ]
+  },
+  {
+   "id": "positionsverben-perfekt",
+   "slug": "positionsverben-perfekt",
+   "titleDE": "Perfekt: hat gelegen – hat gelegt",
+   "titleFA": "Perfekt: hat gelegen – hat gelegt",
+   "titleEN": "Perfect: hat gelegen – hat gelegt",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Zustand: unregelmäßig, mit -en",
+     "headingFA": "حالت: بی‌قاعده، با -en",
+     "headingEN": "State: irregular, with -en",
+     "bodyDE": "liegen – hat gelegen, sitzen – hat gesessen, stehen – hat gestanden. Ich habe zwei Stunden im Bett gelegen. Die Patientin hat auf dem Bettrand gesessen.",
+     "bodyFA": "فعل‌های حالت بی‌قاعده‌اند: liegen – hat gelegen، sitzen – hat gesessen، stehen – hat gestanden. مثال: Ich habe zwei Stunden im Bett gelegen. (دو ساعت در تخت دراز کشیدم.) Die Patientin hat auf dem Bettrand gesessen. (بیمار لبه‌ی تخت نشسته بود.)",
+     "bodyEN": "liegen – hat gelegen, sitzen – hat gesessen, stehen – hat gestanden. Ich habe zwei Stunden im Bett gelegen. (I lay in bed for two hours.) Die Patientin hat auf dem Bettrand gesessen. (The patient sat on the edge of the bed.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Veränderung: regelmäßig, mit -t",
+     "headingFA": "تغییر حالت: باقاعده، با -t",
+     "headingEN": "Change: regular, with -t",
+     "bodyDE": "legen – hat gelegt, stellen – hat gestellt, sich setzen – hat sich gesetzt. Ich habe das Buch auf den Tisch gelegt. Ich habe mich auf das Sofa gesetzt. Die Pflegerin hat die Patientin auf den Bettrand gesetzt.",
+     "bodyFA": "فعل‌های تغییر حالت باقاعده‌اند: legen – hat gelegt، stellen – hat gestellt، sich setzen – hat sich gesetzt. مثال: Ich habe das Buch auf den Tisch gelegt. (کتاب را روی میز گذاشتم.) Ich habe mich auf das Sofa gesetzt. (روی مبل نشستم.) Die Pflegerin hat die Patientin auf den Bettrand gesetzt. (پرستار بیمار را لبه‌ی تخت نشاند.)",
+     "bodyEN": "legen – hat gelegt, stellen – hat gestellt, sich setzen – hat sich gesetzt. Ich habe das Buch auf den Tisch gelegt. (I put the book on the table.) Ich habe mich auf das Sofa gesetzt. (I sat down on the sofa.) Die Pflegerin hat die Patientin auf den Bettrand gesetzt. (The nurse sat the patient on the edge of the bed.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Immer 'haben'",
+     "headingFA": "همیشه haben",
+     "headingEN": "Always 'haben'",
+     "bodyDE": "Im Hochdeutschen bilden alle diese Verben das Perfekt mit 'haben': Er hat gesessen. Das Auto hat gestanden. (In Süddeutschland, Österreich und der Schweiz hört man auch 'ist gelegen, ist gesessen, ist gestanden'.)",
+     "bodyFA": "در Hochdeutsch همه‌ی این فعل‌ها Perfekt را با haben می‌سازند: Er hat gesessen. (او نشسته بود.) Das Auto hat gestanden. (ماشین ایستاده بود.) (در جنوب آلمان، اتریش و سوئیس ist gelegen، ist gesessen، ist gestanden هم می‌شنوی.)",
+     "bodyEN": "In standard German all these verbs form the perfect with 'haben': Er hat gesessen. (He sat.) Das Auto hat gestanden. (The car stood.) (In southern Germany, Austria and Switzerland you also hear 'ist gelegen, ist gesessen, ist gestanden'.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "gesessen oder gesetzt?",
+     "headingFA": "gesessen یا gesetzt؟",
+     "headingEN": "gesessen or gesetzt?",
+     "bodyDE": "Ich habe mich gesetzt. = Ich habe Platz genommen (eine Sekunde). Ich habe gesessen. = Ich war auf dem Stuhl (vielleicht eine Stunde). Vor 'gesessen' steht nie 'mich' oder 'sich'.",
+     "bodyFA": "Ich habe mich gesetzt. یعنی نشستم (یک لحظه). Ich habe gesessen. یعنی نشسته بودم (شاید یک ساعت). با gesessen هیچ‌وقت mich یا sich نمی‌آید.",
+     "bodyEN": "Ich habe mich gesetzt. = I took a seat (one second). Ich habe gesessen. = I was sitting (maybe for an hour). 'gesessen' never goes with 'mich' or 'sich'."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Flasche hat auf dem Tisch gestanden.",
+     "meaningFA": "بطری روی میز بود.",
+     "meaningEN": "The bottle was on the table.",
+     "noteDE": "Zustand",
+     "noteFA": "حالت",
+     "noteEN": "state"
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich habe die Flasche auf den Tisch gestellt.",
+     "meaningFA": "بطری را روی میز گذاشتم.",
+     "meaningEN": "I put the bottle on the table.",
+     "noteDE": "Veränderung",
+     "noteFA": "تغییر حالت",
+     "noteEN": "change"
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir haben im Bus ganz hinten gesessen.",
+     "meaningFA": "در اتوبوس ته ته نشسته بودیم.",
+     "meaningEN": "We sat right at the back of the bus.",
+     "noteDE": "Zustand",
+     "noteFA": "حالت",
+     "noteEN": "state"
+    },
+    {
+     "id": "ex-4",
+     "german": "Er hat sich neben mich gesetzt.",
+     "meaningFA": "او کنار من نشست.",
+     "meaningEN": "He sat down next to me.",
+     "noteDE": "Veränderung",
+     "noteFA": "تغییر حالت",
+     "noteEN": "change"
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Brief hat eine Woche im Briefkasten gelegen.",
+     "meaningFA": "نامه یک هفته در صندوق پست بوده.",
+     "meaningEN": "The letter lay in the letterbox for a week.",
+     "noteDE": "Zustand",
+     "noteFA": "حالت",
+     "noteEN": "state"
+    },
+    {
+     "id": "ex-6",
+     "german": "Wohin hast du meine Brille gelegt?",
+     "meaningFA": "عینکم را کجا گذاشتی؟",
+     "meaningEN": "Where did you put my glasses?",
+     "noteDE": "Veränderung",
+     "noteFA": "تغییر حالت",
+     "noteEN": "change"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Partizip II im Vergleich",
+     "titleFA": "مقایسه‌ی Partizip II",
+     "titleEN": "Participles compared",
+     "style": "simple",
+     "columns": [
+      "Zustand (Wo?)",
+      "Veränderung (Wohin?)"
+     ],
+     "rows": [
+      {
+       "rowLabel": "hat gelegen",
+       "cells": [
+        "hat gelegt"
+       ]
+      },
+      {
+       "rowLabel": "hat gestanden",
+       "cells": [
+        "hat gestellt"
+       ]
+      },
+      {
+       "rowLabel": "hat gesessen",
+       "cells": [
+        "hat sich gesetzt"
+       ]
+      },
+      {
+       "rowLabel": "hat gehangen",
+       "cells": [
+        "hat gehängt"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "liegen-oder-legen",
+    "perfekt-haben-oder-sein",
+    "haengen-gehangen-gehaengt",
+    "partizip-unregelmaessig"
+   ],
+   "exerciseSlugs": [
+    "ex-pospf-1",
+    "ex-pospf-2",
+    "ex-pospf-3",
+    "ex-pospf-4",
+    "ex-pospf-5",
+    "ex-pospf-6",
+    "ex-pospf-7",
+    "ex-pospf-8",
+    "ex-pospf-9",
+    "ex-pospf-10",
+    "ex-pospf-11",
+    "ex-pospf-12"
+   ]
+  },
+  {
+   "id": "positionsverben-praeteritum",
+   "slug": "positionsverben-praeteritum",
+   "titleDE": "Präteritum: lag – legte, stand – stellte, saß – setzte",
+   "titleFA": "Präteritum: lag – legte، stand – stellte، saß – setzte",
+   "titleEN": "Präteritum: lag – legte, stand – stellte, saß – setzte",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Zustand: neuer Vokal, keine Endung bei ich und er",
+     "headingFA": "حالت: صدای تازه، بدون پایانه برای ich و er",
+     "headingEN": "State: new vowel, no ending with ich and er",
+     "bodyDE": "liegen – lag, stehen – stand, sitzen – saß, hängen – hing. Auf dem Tisch lag ein Brief. Vor der Tür stand ein Polizist. Diese Formen benutzt man auch beim Sprechen oft.",
+     "bodyFA": "صدای وسط فعل عوض می‌شود: liegen – lag، stehen – stand، sitzen – saß، hängen – hing. مثال: Auf dem Tisch lag ein Brief. (روی میز نامه‌ای بود.) Vor der Tür stand ein Polizist. (جلوی در پلیسی ایستاده بود.) این شکل‌ها در گفت‌وگو هم زیاد می‌آیند.",
+     "bodyEN": "liegen – lag, stehen – stand, sitzen – saß, hängen – hing. Auf dem Tisch lag ein Brief. (There was a letter on the table.) Vor der Tür stand ein Polizist. (A policeman was standing outside the door.) These forms are also common in conversation."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Veränderung: -te",
+     "headingFA": "تغییر حالت: -te",
+     "headingEN": "Change: -te",
+     "bodyDE": "legen – legte, stellen – stellte, sich setzen – setzte sich, hängen – hängte. Sie legte den Brief auf den Tisch. Er stellte sich vor die Tür.",
+     "bodyFA": "باقاعده با -te ساخته می‌شوند: legen – legte، stellen – stellte، sich setzen – setzte sich، hängen – hängte. مثال: Sie legte den Brief auf den Tisch. (نامه را روی میز گذاشت.) Er stellte sich vor die Tür. (رفت و جلوی در ایستاد.)",
+     "bodyEN": "legen – legte, stellen – stellte, sich setzen – setzte sich, hängen – hängte. Sie legte den Brief auf den Tisch. (She put the letter on the table.) Er stellte sich vor die Tür. (He went and stood in front of the door.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Eine Geschichte braucht beide",
+     "headingFA": "داستان هر دو را لازم دارد",
+     "headingEN": "A story needs both",
+     "bodyDE": "Die Veränderung bringt die Handlung weiter, der Zustand beschreibt die Szene: Ein Mann kam herein und setzte sich ans Fenster. Dort saß er den ganzen Abend.",
+     "bodyFA": "تغییر حالت داستان را جلو می‌برد و حالت صحنه را توصیف می‌کند: Ein Mann kam herein und setzte sich ans Fenster. (مردی وارد شد و کنار پنجره نشست.) Dort saß er den ganzen Abend. (تمام شب آنجا نشسته بود.)",
+     "bodyEN": "The change moves the action forward, the state describes the scene: Ein Mann kam herein und setzte sich ans Fenster. (A man came in and sat down by the window.) Dort saß er den ganzen Abend. (He sat there all evening.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Vorsicht: legte ist nicht lag",
+     "headingFA": "مواظب باش: legte با lag فرق دارد",
+     "headingEN": "Careful: legte is not lag",
+     "bodyDE": "Ich legte mich ins Bett. = Ich ging ins Bett. Ich lag im Bett. = Ich war schon im Bett. Im Plusquamperfekt mit 'hatte': Ich hatte mich gerade ins Bett gelegt, da klingelte das Telefon.",
+     "bodyFA": "Ich legte mich ins Bett. یعنی رفتم در تخت دراز کشیدم. Ich lag im Bett. یعنی در تخت بودم. در Plusquamperfekt با hatte: Ich hatte mich gerade ins Bett gelegt, da klingelte das Telefon. (تازه در تخت دراز کشیده بودم که تلفن زنگ زد.)",
+     "bodyEN": "Ich legte mich ins Bett. = I went to bed. Ich lag im Bett. = I was already in bed. In the past perfect with 'hatte': Ich hatte mich gerade ins Bett gelegt, da klingelte das Telefon. (I had just gone to bed when the phone rang.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Früher stand hier eine alte Kirche.",
+     "meaningFA": "قبلاً اینجا کلیسایی قدیمی بود.",
+     "meaningEN": "There used to be an old church here.",
+     "noteDE": "Zustand",
+     "noteFA": "حالت",
+     "noteEN": "state"
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Kellner stellte zwei Gläser auf den Tisch.",
+     "meaningFA": "پیشخدمت دو لیوان روی میز گذاشت.",
+     "meaningEN": "The waiter put two glasses on the table.",
+     "noteDE": "Veränderung",
+     "noteFA": "تغییر حالت",
+     "noteEN": "change"
+    },
+    {
+     "id": "ex-3",
+     "german": "Überall lagen Bücher und Zeitungen.",
+     "meaningFA": "همه‌جا کتاب و روزنامه افتاده بود.",
+     "meaningEN": "There were books and newspapers everywhere.",
+     "noteDE": "Zustand",
+     "noteFA": "حالت",
+     "noteEN": "state"
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Ärztin legte die Hand auf seine Stirn.",
+     "meaningFA": "دکتر دستش را روی پیشانی او گذاشت.",
+     "meaningEN": "The doctor laid her hand on his forehead.",
+     "noteDE": "Veränderung",
+     "noteFA": "تغییر حالت",
+     "noteEN": "change"
+    },
+    {
+     "id": "ex-5",
+     "german": "Im Zug saßen wir neben einer Musikerin.",
+     "meaningFA": "در قطار کنار یک نوازنده نشسته بودیم.",
+     "meaningEN": "On the train we sat next to a musician.",
+     "noteDE": "Zustand",
+     "noteFA": "حالت",
+     "noteEN": "state"
+    },
+    {
+     "id": "ex-6",
+     "german": "Nach dem Essen setzten sich alle vor den Fernseher.",
+     "meaningFA": "بعد از غذا همه جلوی تلویزیون نشستند.",
+     "meaningEN": "After the meal everyone sat down in front of the TV.",
+     "noteDE": "Veränderung",
+     "noteFA": "تغییر حالت",
+     "noteEN": "change"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Alle Stammformen",
+     "titleFA": "همه‌ی شکل‌های اصلی",
+     "titleEN": "All principal parts",
+     "style": "simple",
+     "columns": [
+      "Infinitiv",
+      "Präteritum",
+      "Perfekt"
+     ],
+     "rows": [
+      {
+       "rowLabel": "liegen",
+       "cells": [
+        "lag",
+        "hat gelegen"
+       ]
+      },
+      {
+       "rowLabel": "legen",
+       "cells": [
+        "legte",
+        "hat gelegt"
+       ]
+      },
+      {
+       "rowLabel": "stehen",
+       "cells": [
+        "stand",
+        "hat gestanden"
+       ]
+      },
+      {
+       "rowLabel": "stellen",
+       "cells": [
+        "stellte",
+        "hat gestellt"
+       ]
+      },
+      {
+       "rowLabel": "sitzen",
+       "cells": [
+        "saß",
+        "hat gesessen"
+       ]
+      },
+      {
+       "rowLabel": "sich setzen",
+       "cells": [
+        "setzte sich",
+        "hat sich gesetzt"
+       ]
+      },
+      {
+       "rowLabel": "hängen (Wo?)",
+       "cells": [
+        "hing",
+        "hat gehangen"
+       ]
+      },
+      {
+       "rowLabel": "hängen (Wohin?)",
+       "cells": [
+        "hängte",
+        "hat gehängt"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Endungen im Präteritum",
+     "titleFA": "پایانه‌ها در Präteritum",
+     "titleEN": "Präteritum endings",
+     "style": "simple",
+     "columns": [
+      "",
+      "liegen",
+      "stehen",
+      "sitzen",
+      "legen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "lag",
+        "stand",
+        "saß",
+        "legte"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "lagst",
+        "standest",
+        "saßest",
+        "legtest"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "lag",
+        "stand",
+        "saß",
+        "legte"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "lagen",
+        "standen",
+        "saßen",
+        "legten"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "lagt",
+        "standet",
+        "saßt",
+        "legtet"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "lagen",
+        "standen",
+        "saßen",
+        "legten"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "positionsverben-perfekt",
+    "praeteritum-unregelmaessig",
+    "haengen-gehangen-gehaengt"
+   ],
+   "exerciseSlugs": [
+    "ex-pospr-1",
+    "ex-pospr-2",
+    "ex-pospr-3",
+    "ex-pospr-4",
+    "ex-pospr-5",
+    "ex-pospr-6",
+    "ex-pospr-7",
+    "ex-pospr-8",
+    "ex-pospr-9"
+   ]
+  },
+  {
+   "id": "haengen-gehangen-gehaengt",
+   "slug": "haengen-gehangen-gehaengt",
+   "titleDE": "hängen ist zwei Verben: hing, gehangen – hängte, gehängt",
+   "titleFA": "hängen دو فعل است: hing، gehangen – hängte، gehängt",
+   "titleEN": "hängen Is Two Verbs: hing, gehangen – hängte, gehängt",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Im Präsens gleich",
+     "headingFA": "در زمان حال یکی",
+     "headingEN": "The same in the present",
+     "bodyDE": "Das Bild hängt an der Wand. Er hängt das Bild an die Wand. Beide Male 'hängt'. Nur das Objekt und der Kasus zeigen den Unterschied: an der (Wo?) – an die (Wohin?).",
+     "bodyFA": "Das Bild hängt an der Wand. (تابلو به دیوار آویزان است.) Er hängt das Bild an die Wand. (تابلو را به دیوار می‌زند.) هر دو بار hängt است. فقط مفعول و حالت آرتیکل فرق را نشان می‌دهند: an der (Wo?) – an die (Wohin?).",
+     "bodyEN": "Das Bild hängt an der Wand. (The picture is hanging on the wall.) Er hängt das Bild an die Wand. (He hangs the picture on the wall.) Both times 'hängt'. Only the object and the case show the difference: an der (Wo?) – an die (Wohin?)."
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Zustand: hing – hat gehangen",
+     "headingFA": "حالت: hing – hat gehangen",
+     "headingEN": "State: hing – hat gehangen",
+     "bodyDE": "Ohne Objekt ist das Verb unregelmäßig: Das Bild hing früher im Wohnzimmer. Das Bild hat an der Wand gehangen.",
+     "bodyFA": "بدون مفعول، بی‌قاعده است: Das Bild hing früher im Wohnzimmer. (تابلو قبلاً در اتاق نشیمن آویزان بود.) Das Bild hat an der Wand gehangen. (تابلو به دیوار آویزان بوده.)",
+     "bodyEN": "Without an object the verb is irregular: Das Bild hing früher im Wohnzimmer. (The picture used to hang in the living room.) Das Bild hat an der Wand gehangen. (The picture hung on the wall.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Veränderung: hängte – hat gehängt",
+     "headingFA": "تغییر حالت: hängte – hat gehängt",
+     "headingEN": "Change: hängte – hat gehängt",
+     "bodyDE": "Mit Objekt ist das Verb regelmäßig: Ich hängte das Bild über das Sofa. Ich habe das Bild an die Wand gehängt.",
+     "bodyFA": "با مفعول، باقاعده است: Ich hängte das Bild über das Sofa. (تابلو را بالای مبل زدم.) Ich habe das Bild an die Wand gehängt. (تابلو را به دیوار زدم.)",
+     "bodyEN": "With an object the verb is regular: Ich hängte das Bild über das Sofa. (I hung the picture above the sofa.) Ich habe das Bild an die Wand gehängt. (I hung the picture on the wall.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "stecken: noch ein Verb mit zwei Bedeutungen",
+     "headingFA": "stecken: یک فعل دیگر با دو معنی",
+     "headingEN": "stecken: another verb with two meanings",
+     "bodyDE": "'stecken' ist für Dinge, die in etwas drin sind. Es ist in beiden Bedeutungen regelmäßig: Der Schlüssel steckt im Schloss. (Wo?) Ich stecke den Schlüssel ins Schloss. (Wohin?) Perfekt: hat gesteckt.",
+     "bodyFA": "stecken برای چیزی است که داخل چیز دیگری فرو رفته. در هر دو معنی باقاعده است: Der Schlüssel steckt im Schloss. (کلید در قفل است؛ Wo?) Ich stecke den Schlüssel ins Schloss. (کلید را در قفل می‌کنم؛ Wohin?) در Perfekt هر دو hat gesteckt می‌شوند.",
+     "bodyEN": "'stecken' is for things that are inside something. It is regular in both meanings: Der Schlüssel steckt im Schloss. (The key is in the lock. Wo?) Ich stecke den Schlüssel ins Schloss. (I put the key in the lock. Wohin?) Perfect: hat gesteckt."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Wäsche hing auf der Leine.",
+     "meaningFA": "لباس‌ها روی بند رخت آویزان بودند.",
+     "meaningEN": "The washing was hanging on the line.",
+     "noteDE": "Zustand",
+     "noteFA": "حالت",
+     "noteEN": "state"
+    },
+    {
+     "id": "ex-2",
+     "german": "Meine Mutter hängte die Wäsche auf die Leine.",
+     "meaningFA": "مادرم لباس‌ها را روی بند رخت آویزان کرد.",
+     "meaningEN": "My mother hung the washing on the line.",
+     "noteDE": "Veränderung",
+     "noteFA": "تغییر حالت",
+     "noteEN": "change"
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Bild hat jahrelang an der Wand gehangen.",
+     "meaningFA": "تابلو سال‌ها به دیوار آویزان بوده است.",
+     "meaningEN": "The picture hung on the wall for years.",
+     "noteDE": "Zustand",
+     "noteFA": "حالت",
+     "noteEN": "state"
+    },
+    {
+     "id": "ex-4",
+     "german": "Meine Jacke hat im Schrank gehangen. Ich habe sie in den Schrank gehängt.",
+     "meaningFA": "کاپشنم در کمد آویزان بود. آن را در کمد آویزان کرده بودم.",
+     "meaningEN": "My jacket was hanging in the wardrobe. I had hung it in the wardrobe.",
+     "noteDE": "beide Verben",
+     "noteFA": "هر دو فعل",
+     "noteEN": "both verbs"
+    },
+    {
+     "id": "ex-5",
+     "german": "Wer hat den Zettel an die Tür gehängt?",
+     "meaningFA": "چه کسی کاغذ را به در زده است؟",
+     "meaningEN": "Who put the note on the door?",
+     "noteDE": "Veränderung",
+     "noteFA": "تغییر حالت",
+     "noteEN": "change"
+    },
+    {
+     "id": "ex-6",
+     "german": "Dunkle Wolken hingen über der Stadt.",
+     "meaningFA": "ابرهای تیره بالای شهر بودند.",
+     "meaningEN": "Dark clouds hung over the city.",
+     "noteDE": "Zustand",
+     "noteFA": "حالت",
+     "noteEN": "state"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zwei Verben, ein Infinitiv",
+     "titleFA": "دو فعل، یک مصدر",
+     "titleEN": "Two verbs, one infinitive",
+     "style": "simple",
+     "columns": [
+      "",
+      "Zustand (Wo?)",
+      "Veränderung (Wohin?)"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Präsens",
+       "cells": [
+        "Es hängt an der Wand.",
+        "Ich hänge es an die Wand."
+       ]
+      },
+      {
+       "rowLabel": "Präteritum",
+       "cells": [
+        "Es hing an der Wand.",
+        "Ich hängte es an die Wand."
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "Es hat an der Wand gehangen.",
+        "Ich habe es an die Wand gehängt."
+       ]
+      },
+      {
+       "rowLabel": "Plusquamperfekt",
+       "cells": [
+        "Es hatte an der Wand gehangen.",
+        "Ich hatte es an die Wand gehängt."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "positionsverben-perfekt",
+    "positionsverben-praeteritum",
+    "stark-oder-schwach"
+   ],
+   "exerciseSlugs": [
+    "ex-posha-1",
+    "ex-posha-2",
+    "ex-posha-3",
+    "ex-posha-4",
+    "ex-posha-5",
+    "ex-posha-6",
+    "ex-posha-7",
+    "ex-posha-8",
+    "ex-posha-9",
+    "ex-posha-10"
+   ]
+  },
+  {
+   "id": "positionsverben-fehler",
+   "slug": "positionsverben-fehler",
+   "titleDE": "liegen, legen und Co.: häufige Fehler",
+   "titleFA": "liegen، legen و بقیه: اشتباه‌های رایج",
+   "titleEN": "liegen, legen and Co.: Common Mistakes",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Falscher Kasus",
+     "headingFA": "حالت غلط آرتیکل",
+     "headingEN": "Wrong case",
+     "bodyDE": "Falsch: Ich lege das Buch auf dem Tisch. Richtig: Ich lege das Buch auf den Tisch. (Wohin?) Falsch: Das Buch liegt auf den Tisch. Richtig: Das Buch liegt auf dem Tisch. (Wo?)",
+     "bodyFA": "غلط: Ich lege das Buch auf dem Tisch. درست: Ich lege das Buch auf den Tisch. (سؤال Wohin? است) · غلط: Das Buch liegt auf den Tisch. درست: Das Buch liegt auf dem Tisch. (سؤال Wo? است)",
+     "bodyEN": "Wrong: Ich lege das Buch auf dem Tisch. Right: Ich lege das Buch auf den Tisch. (Wohin?) Wrong: Das Buch liegt auf den Tisch. Right: Das Buch liegt auf dem Tisch. (Wo?)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Falsches Partizip",
+     "headingFA": "Partizip غلط",
+     "headingEN": "Wrong participle",
+     "bodyDE": "Falsch: Ich habe das Bild gehangen. Richtig: Ich habe das Bild gehängt. Falsch: Ich habe mich auf das Sofa gesessen. Richtig: Ich habe mich auf das Sofa gesetzt.",
+     "bodyFA": "غلط: Ich habe das Bild gehangen. درست: Ich habe das Bild gehängt. · غلط: Ich habe mich auf das Sofa gesessen. درست: Ich habe mich auf das Sofa gesetzt.",
+     "bodyEN": "Wrong: Ich habe das Bild gehangen. Right: Ich habe das Bild gehängt. Wrong: Ich habe mich auf das Sofa gesessen. Right: Ich habe mich auf das Sofa gesetzt."
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Falsches Hilfsverb",
+     "headingFA": "فعل کمکی غلط",
+     "headingEN": "Wrong auxiliary",
+     "bodyDE": "Im Hochdeutschen heißt es: Ich habe gelegen, ich habe gesessen, ich habe gestanden. (Ich bin gelegen, ich bin gesessen: in Süddeutschland und Österreich üblich.) In einer Prüfung bist du mit 'haben' auf der sicheren Seite.",
+     "bodyFA": "در Hochdeutsch: Ich habe gelegen، ich habe gesessen، ich habe gestanden. (Ich bin gelegen و ich bin gesessen در جنوب آلمان و اتریش رایج است.) در امتحان با haben خیالت راحت است.",
+     "bodyEN": "In standard German: Ich habe gelegen, ich habe gesessen, ich habe gestanden. (Ich bin gelegen, ich bin gesessen: common in southern Germany and Austria.) In an exam you are on the safe side with 'haben'."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "'sich' vergessen oder zu viel",
+     "headingFA": "sich جاافتاده یا اضافی",
+     "headingEN": "'sich' missing or too much",
+     "bodyDE": "Falsch: Ich setze auf den Stuhl. Richtig: Ich setze mich auf den Stuhl. Falsch: Ich sitze mich auf dem Stuhl. Richtig: Ich sitze auf dem Stuhl. Auch 'aufstehen' hat kein 'sich': Ich stehe auf.",
+     "bodyFA": "غلط: Ich setze auf den Stuhl. درست: Ich setze mich auf den Stuhl. · غلط: Ich sitze mich auf dem Stuhl. درست: Ich sitze auf dem Stuhl. فعل aufstehen هم sich ندارد: Ich stehe auf. (بلند می‌شوم.)",
+     "bodyEN": "Wrong: Ich setze auf den Stuhl. Right: Ich setze mich auf den Stuhl. Wrong: Ich sitze mich auf dem Stuhl. Right: Ich sitze auf dem Stuhl. 'aufstehen' has no 'sich' either: Ich stehe auf. (I get up.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Leg das Messer nicht auf den Stuhl!",
+     "meaningFA": "چاقو را روی صندلی نگذار!",
+     "meaningEN": "Don't put the knife on the chair!",
+     "noteDE": "Wohin? + Akkusativ",
+     "noteFA": "Wohin? + Akkusativ",
+     "noteEN": "Wohin? + accusative"
+    },
+    {
+     "id": "ex-2",
+     "german": "Das Messer liegt immer noch auf dem Stuhl.",
+     "meaningFA": "چاقو هنوز روی صندلی است.",
+     "meaningEN": "The knife is still on the chair.",
+     "noteDE": "Wo? + Dativ",
+     "noteFA": "Wo? + Dativ",
+     "noteEN": "Wo? + dative"
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir haben uns in die erste Reihe gesetzt.",
+     "meaningFA": "ما در ردیف اول نشستیم.",
+     "meaningEN": "We sat down in the front row.",
+     "noteDE": "mit sich: gesetzt",
+     "noteFA": "با sich: gesetzt",
+     "noteEN": "with sich: gesetzt"
+    },
+    {
+     "id": "ex-4",
+     "german": "Wir haben in der ersten Reihe gesessen.",
+     "meaningFA": "ما در ردیف اول نشسته بودیم.",
+     "meaningEN": "We were sitting in the front row.",
+     "noteDE": "ohne sich: gesessen",
+     "noteFA": "بدون sich: gesessen",
+     "noteEN": "without sich: gesessen"
+    },
+    {
+     "id": "ex-5",
+     "german": "Hast du die Medikamente in den Schrank gestellt?",
+     "meaningFA": "داروها را در کمد گذاشته‌ای؟",
+     "meaningEN": "Have you put the medicines in the cupboard?",
+     "noteDE": "mit Objekt: gestellt",
+     "noteFA": "با مفعول: gestellt",
+     "noteEN": "with an object: gestellt"
+    },
+    {
+     "id": "ex-6",
+     "german": "Warum hat der Rollstuhl im Flur gestanden?",
+     "meaningFA": "چرا ویلچر در راهرو بود؟",
+     "meaningEN": "Why was the wheelchair in the corridor?",
+     "noteDE": "ohne Objekt: gestanden",
+     "noteFA": "بدون مفعول: gestanden",
+     "noteEN": "without an object: gestanden"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Falsch und richtig",
+     "titleFA": "غلط و درست",
+     "titleEN": "Wrong and right",
+     "style": "simple",
+     "columns": [
+      "falsch",
+      "richtig"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Ich lege es auf dem Tisch.",
+       "cells": [
+        "Ich lege es auf den Tisch."
+       ]
+      },
+      {
+       "rowLabel": "Es liegt auf den Tisch.",
+       "cells": [
+        "Es liegt auf dem Tisch."
+       ]
+      },
+      {
+       "rowLabel": "Ich habe es gehangen.",
+       "cells": [
+        "Ich habe es gehängt."
+       ]
+      },
+      {
+       "rowLabel": "Ich habe mich gesessen.",
+       "cells": [
+        "Ich habe mich gesetzt."
+       ]
+      },
+      {
+       "rowLabel": "Ich setze auf den Stuhl.",
+       "cells": [
+        "Ich setze mich auf den Stuhl."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "liegen-oder-legen",
+    "positionsverben-perfekt",
+    "haengen-gehangen-gehaengt"
+   ],
+   "exerciseSlugs": [
+    "ex-posfe-1",
+    "ex-posfe-2",
+    "ex-posfe-3",
+    "ex-posfe-4",
+    "ex-posfe-5",
+    "ex-posfe-6",
+    "ex-posfe-7",
+    "ex-posfe-8",
+    "ex-posfe-9"
+   ]
+  },
+  {
+   "id": "positionsverben-vorsilben",
+   "slug": "positionsverben-vorsilben",
+   "titleDE": "sich hinlegen, aufstehen, aufhängen: Positionsverben mit Vorsilbe",
+   "titleFA": "sich hinlegen، aufstehen، aufhängen: با پیشوند",
+   "titleEN": "sich hinlegen, aufstehen, aufhängen: With Prefixes",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "hin-: ohne Ort",
+     "headingFA": "hin-: بدون گفتن جا",
+     "headingEN": "hin-: without a place",
+     "bodyDE": "legen, stellen und sich setzen brauchen einen Ort. Nennt man keinen, sagt man 'hin-': Ich lege mich hin. Setz dich bitte hin! Stell die Tasche einfach hin.",
+     "bodyFA": "legen، stellen و sich setzen معمولاً جا لازم دارند. وقتی جا را نمی‌گویی، hin- می‌آوری: Ich lege mich hin. (دراز می‌کشم.) Setz dich bitte hin! (لطفاً بنشین!) Stell die Tasche einfach hin. (کیف را همین‌جا بگذار.)",
+     "bodyEN": "legen, stellen and sich setzen need a place. If you don't name one, you use 'hin-': Ich lege mich hin. (I'm going to lie down.) Setz dich bitte hin! (Please sit down!) Stell die Tasche einfach hin. (Just put the bag down.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "auf-: nach oben oder offen",
+     "headingFA": "auf-: رو به بالا",
+     "headingEN": "auf-: upwards",
+     "bodyDE": "aufstehen: aus dem Bett oder vom Stuhl. Ich stehe um sechs auf. aufstellen: etwas aufrecht hinstellen. Wir stellen das Zelt auf. aufhängen: Häng bitte deine Jacke auf!",
+     "bodyFA": "aufstehen یعنی از تخت یا صندلی بلند شدن: Ich stehe um sechs auf. (ساعت شش بیدار می‌شوم.) aufstellen یعنی برپا کردن: Wir stellen das Zelt auf. (چادر را برپا می‌کنیم.) aufhängen یعنی آویزان کردن: Häng bitte deine Jacke auf! (لطفاً کاپشنت را آویزان کن!)",
+     "bodyEN": "aufstehen: to get up from bed or a chair. Ich stehe um sechs auf. (I get up at six.) aufstellen: to put something up. Wir stellen das Zelt auf. (We put up the tent.) aufhängen: Häng bitte deine Jacke auf! (Please hang up your jacket!)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Perfekt: 'ge' in der Mitte, aber Vorsicht: ist aufgestanden",
+     "headingFA": "Perfekt: ge در وسط، ولی ist aufgestanden",
+     "headingEN": "Perfect: 'ge' in the middle, but: ist aufgestanden",
+     "bodyDE": "hingelegt, hingesetzt, aufgestellt, aufgehängt: mit 'haben'. Aber 'aufstehen' ist eine Bewegung: Ich bin früh aufgestanden. (stehen: Ich habe gestanden.)",
+     "bodyFA": "hingelegt، hingesetzt، aufgestellt و aufgehängt با haben می‌آیند. ولی aufstehen حرکت است و sein می‌گیرد: Ich bin früh aufgestanden. (زود بیدار شدم.) خود stehen با haben است: Ich habe gestanden.",
+     "bodyEN": "hingelegt, hingesetzt, aufgestellt, aufgehängt: with 'haben'. But 'aufstehen' is a movement: Ich bin früh aufgestanden. (I got up early.) stehen itself takes haben: Ich habe gestanden."
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Weitere nützliche Verben",
+     "headingFA": "چند فعل مفید دیگر",
+     "headingEN": "More useful verbs",
+     "bodyDE": "etwas abstellen: Hier darf man keine Fahrräder abstellen. etwas anstellen: Stell bitte die Heizung an. sich anstellen: Wir müssen uns anstellen. (in der Schlange) auflegen: Sie hat einfach aufgelegt. (Telefon)",
+     "bodyFA": "abstellen یعنی جایی گذاشتن و رها کردن: Hier darf man keine Fahrräder abstellen. (اینجا نباید دوچرخه گذاشت.) anstellen یعنی روشن کردن: Stell bitte die Heizung an. (لطفاً شوفاژ را روشن کن.) sich anstellen یعنی در صف ایستادن: Wir müssen uns anstellen. (باید در صف بایستیم.) auflegen یعنی تلفن را قطع کردن: Sie hat einfach aufgelegt. (همین‌طوری قطع کرد.)",
+     "bodyEN": "abstellen: to leave something somewhere. Hier darf man keine Fahrräder abstellen. (No bikes to be left here.) anstellen: to turn on. Stell bitte die Heizung an. (Please turn on the heating.) sich anstellen: to queue. Wir müssen uns anstellen. (We have to queue.) auflegen: to hang up the phone. Sie hat einfach aufgelegt. (She just hung up.)"
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Patient möchte sich ein bisschen hinlegen.",
+     "meaningFA": "بیمار می‌خواهد کمی دراز بکشد.",
+     "meaningEN": "The patient would like to lie down for a bit.",
+     "noteDE": "sich hinlegen",
+     "noteFA": "sich hinlegen",
+     "noteEN": "to lie down"
+    },
+    {
+     "id": "ex-2",
+     "german": "Bleiben Sie sitzen, Sie müssen nicht aufstehen!",
+     "meaningFA": "بنشینید، لازم نیست بلند شوید!",
+     "meaningEN": "Stay seated, you don't have to get up!",
+     "noteDE": "aufstehen",
+     "noteFA": "aufstehen",
+     "noteEN": "to get up"
+    },
+    {
+     "id": "ex-3",
+     "german": "Wo kann ich mein Auto abstellen?",
+     "meaningFA": "ماشینم را کجا می‌توانم بگذارم؟",
+     "meaningEN": "Where can I leave my car?",
+     "noteDE": "abstellen",
+     "noteFA": "abstellen",
+     "noteEN": "to leave, park"
+    },
+    {
+     "id": "ex-4",
+     "german": "Im Dezember stellen wir einen Weihnachtsbaum auf.",
+     "meaningFA": "در دسامبر درخت کریسمس می‌گذاریم.",
+     "meaningEN": "In December we put up a Christmas tree.",
+     "noteDE": "aufstellen",
+     "noteFA": "aufstellen",
+     "noteEN": "to put up"
+    },
+    {
+     "id": "ex-5",
+     "german": "Hast du die Wäsche schon aufgehängt?",
+     "meaningFA": "لباس‌ها را پهن کرده‌ای؟",
+     "meaningEN": "Have you hung out the washing yet?",
+     "noteDE": "aufhängen",
+     "noteFA": "aufhängen",
+     "noteEN": "to hang up"
+    },
+    {
+     "id": "ex-6",
+     "german": "Alle haben sich hingesetzt und zugehört.",
+     "meaningFA": "همه نشستند و گوش دادند.",
+     "meaningEN": "Everyone sat down and listened.",
+     "noteDE": "sich hinsetzen",
+     "noteFA": "sich hinsetzen",
+     "noteEN": "to sit down"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Verb, Perfekt, Bedeutung",
+     "titleFA": "فعل، Perfekt، معنی",
+     "titleEN": "Verb, perfect, meaning",
+     "style": "simple",
+     "columns": [
+      "Infinitiv",
+      "Perfekt",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "sich hinlegen",
+       "cells": [
+        "hat sich hingelegt",
+        "Leg dich hin!"
+       ]
+      },
+      {
+       "rowLabel": "sich hinsetzen",
+       "cells": [
+        "hat sich hingesetzt",
+        "Setz dich hin!"
+       ]
+      },
+      {
+       "rowLabel": "hinstellen",
+       "cells": [
+        "hat hingestellt",
+        "Stell es hin!"
+       ]
+      },
+      {
+       "rowLabel": "aufstehen",
+       "cells": [
+        "ist aufgestanden",
+        "Steh auf!"
+       ]
+      },
+      {
+       "rowLabel": "aufhängen",
+       "cells": [
+        "hat aufgehängt",
+        "Häng es auf!"
+       ]
+      },
+      {
+       "rowLabel": "aufstellen",
+       "cells": [
+        "hat aufgestellt",
+        "Stell es auf!"
+       ]
+      },
+      {
+       "rowLabel": "abstellen",
+       "cells": [
+        "hat abgestellt",
+        "Stell es ab!"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "trennbare-verben",
+    "positionsverben-wohin",
+    "positionsverben-uebertragen"
+   ],
+   "exerciseSlugs": [
+    "ex-posvo-1",
+    "ex-posvo-2",
+    "ex-posvo-3",
+    "ex-posvo-4",
+    "ex-posvo-5",
+    "ex-posvo-6",
+    "ex-posvo-7",
+    "ex-posvo-8",
+    "ex-posvo-9"
+   ]
+  },
+  {
+   "id": "positionsverben-uebertragen",
+   "slug": "positionsverben-uebertragen",
+   "titleDE": "zur Verfügung stehen oder stellen? Positionsverben im übertragenen Sinn",
+   "titleFA": "zur Verfügung stehen یا stellen؟ معنی مجازی",
+   "titleEN": "zur Verfügung stehen or stellen? Figurative Uses",
+   "levels": [
+    "B2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Dasselbe Prinzip ohne Ort",
+     "headingFA": "همان قاعده، بدون مکان",
+     "headingEN": "The same principle without a place",
+     "bodyDE": "Auch in festen Ausdrücken zeigt das eine Verb den Zustand, das andere die Handlung: Der Raum steht zur Verfügung. (Er ist frei.) Die Firma stellt den Raum zur Verfügung. (Sie gibt ihn.)",
+     "bodyFA": "در ترکیب‌های ثابت هم یک فعل حالت را نشان می‌دهد و دیگری عمل را: Der Raum steht zur Verfügung. (اتاق در دسترس است.) Die Firma stellt den Raum zur Verfügung. (شرکت اتاق را در اختیار می‌گذارد.)",
+     "bodyEN": "In fixed expressions too, one verb shows the state and the other the action: Der Raum steht zur Verfügung. (The room is available.) Die Firma stellt den Raum zur Verfügung. (The company provides the room.)"
+    },
+    {
+     "id": "block-2",
+     "headingDE": "stellen und stehen",
+     "headingFA": "stellen و stehen",
+     "headingEN": "stellen and stehen",
+     "bodyDE": "eine Frage stellen: Darf ich Ihnen eine Frage stellen? einen Antrag stellen: Sie hat einen Antrag auf Kindergeld gestellt. etwas in Frage stellen: Niemand stellt das in Frage. Dazu der Zustand: Das steht außer Frage. Ich stehe unter Druck.",
+     "bodyFA": "eine Frage stellen یعنی سؤال پرسیدن: Darf ich Ihnen eine Frage stellen? (اجازه هست سؤالی بپرسم؟) einen Antrag stellen یعنی درخواست دادن: Sie hat einen Antrag auf Kindergeld gestellt. (او برای کمک‌هزینه‌ی فرزند درخواست داده.) etwas in Frage stellen یعنی زیر سؤال بردن: Niemand stellt das in Frage. (هیچ‌کس در آن شک ندارد.) برای حالت: Das steht außer Frage. (شکی در آن نیست.) Ich stehe unter Druck. (تحت فشارم.)",
+     "bodyEN": "eine Frage stellen: Darf ich Ihnen eine Frage stellen? (May I ask you a question?) einen Antrag stellen: Sie hat einen Antrag auf Kindergeld gestellt. (She has applied for child benefit.) etwas in Frage stellen: Niemand stellt das in Frage. (Nobody questions that.) And the state: Das steht außer Frage. (That is beyond question.) Ich stehe unter Druck. (I'm under pressure.)"
+    },
+    {
+     "id": "block-3",
+     "headingDE": "legen und liegen",
+     "headingFA": "legen و liegen",
+     "headingEN": "legen and liegen",
+     "bodyDE": "Wert auf etwas legen: Er legt großen Wert auf Pünktlichkeit. an etwas liegen (Grund): Das liegt am Wetter. jemandem liegt etwas am Herzen: Die Patienten liegen ihr am Herzen.",
+     "bodyFA": "Wert auf etwas legen یعنی اهمیت دادن: Er legt großen Wert auf Pünktlichkeit. (به وقت‌شناسی خیلی اهمیت می‌دهد.) an etwas liegen برای علت است: Das liegt am Wetter. (علتش هواست.) am Herzen liegen یعنی برای کسی مهم بودن: Die Patienten liegen ihr am Herzen. (بیماران برایش خیلی مهم‌اند.)",
+     "bodyEN": "Wert auf etwas legen: Er legt großen Wert auf Pünktlichkeit. (He attaches great importance to punctuality.) an etwas liegen (reason): Das liegt am Wetter. (That's because of the weather.) am Herzen liegen: Die Patienten liegen ihr am Herzen. (She cares deeply about the patients.)"
+    },
+    {
+     "id": "block-4",
+     "headingDE": "setzen, sitzen und hängen",
+     "headingFA": "setzen، sitzen و hängen",
+     "headingEN": "setzen, sitzen and hängen",
+     "bodyDE": "sich ein Ziel setzen: Ich habe mir ein Ziel gesetzt. in der Klemme sitzen: Er sitzt in der Klemme. (Er hat ein Problem.) an jemandem hängen: Sie hängt sehr an ihrer Oma. von etwas abhängen: Das hängt vom Preis ab. Das Perfekt ist 'hat abgehangen'.",
+     "bodyFA": "sich ein Ziel setzen یعنی هدف گذاشتن: Ich habe mir ein Ziel gesetzt. (برای خودم هدفی گذاشته‌ام.) in der Klemme sitzen یعنی در مخمصه بودن: Er sitzt in der Klemme. (گیر افتاده.) an jemandem hängen یعنی دل‌بسته‌ی کسی بودن: Sie hängt sehr an ihrer Oma. (به مادربزرگش خیلی وابسته است.) von etwas abhängen یعنی بستگی داشتن: Das hängt vom Preis ab. (به قیمتش بستگی دارد.) Perfekt آن hat abgehangen است.",
+     "bodyEN": "sich ein Ziel setzen: Ich habe mir ein Ziel gesetzt. (I have set myself a goal.) in der Klemme sitzen: Er sitzt in der Klemme. (He's in a fix.) an jemandem hängen: Sie hängt sehr an ihrer Oma. (She is very attached to her grandma.) von etwas abhängen: Das hängt vom Preis ab. (That depends on the price.) The perfect is 'hat abgehangen'."
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Für Fragen stehe ich Ihnen gern zur Verfügung.",
+     "meaningFA": "برای سؤال‌ها با کمال میل در خدمتم.",
+     "meaningEN": "I am happy to answer any questions.",
+     "noteDE": "Zustand",
+     "noteFA": "حالت",
+     "noteEN": "state"
+    },
+    {
+     "id": "ex-2",
+     "german": "Das Krankenhaus stellt uns die Kleidung zur Verfügung.",
+     "meaningFA": "بیمارستان لباس را در اختیار ما می‌گذارد.",
+     "meaningEN": "The hospital provides us with the clothing.",
+     "noteDE": "Handlung",
+     "noteFA": "عمل",
+     "noteEN": "action"
+    },
+    {
+     "id": "ex-3",
+     "german": "Woran liegt es, dass so viele kündigen?",
+     "meaningFA": "علت چیست که این‌همه نفر استعفا می‌دهند؟",
+     "meaningEN": "Why is it that so many people are quitting?",
+     "noteDE": "Grund",
+     "noteFA": "علت",
+     "noteEN": "reason"
+    },
+    {
+     "id": "ex-4",
+     "german": "Wir legen Wert auf eine gute Ausbildung.",
+     "meaningFA": "ما به آموزش خوب اهمیت می‌دهیم.",
+     "meaningEN": "We attach importance to good training.",
+     "noteDE": "wichtig finden",
+     "noteFA": "اهمیت دادن",
+     "noteEN": "to value"
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Erfolg hat vom Zufall abgehangen.",
+     "meaningFA": "موفقیت به شانس بستگی داشت.",
+     "meaningEN": "Success depended on chance.",
+     "noteDE": "abhängen von",
+     "noteFA": "abhängen von",
+     "noteEN": "to depend on"
+    },
+    {
+     "id": "ex-6",
+     "german": "Bei der Prüfung stand sie unter großem Druck.",
+     "meaningFA": "در امتحان تحت فشار زیادی بود.",
+     "meaningEN": "She was under great pressure in the exam.",
+     "noteDE": "Zustand",
+     "noteFA": "حالت",
+     "noteEN": "state"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zustand und Handlung",
+     "titleFA": "حالت و عمل",
+     "titleEN": "State and action",
+     "style": "simple",
+     "columns": [
+      "Zustand",
+      "Handlung"
+     ],
+     "rows": [
+      {
+       "rowLabel": "zur Verfügung stehen",
+       "cells": [
+        "zur Verfügung stellen"
+       ]
+      },
+      {
+       "rowLabel": "zur Diskussion stehen",
+       "cells": [
+        "zur Diskussion stellen"
+       ]
+      },
+      {
+       "rowLabel": "unter Druck stehen",
+       "cells": [
+        "unter Druck setzen"
+       ]
+      },
+      {
+       "rowLabel": "in Kraft sein",
+       "cells": [
+        "in Kraft setzen"
+       ]
+      },
+      {
+       "rowLabel": "außer Frage stehen",
+       "cells": [
+        "in Frage stellen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "liegen-oder-legen",
+    "stark-oder-schwach",
+    "nvv"
+   ],
+   "exerciseSlugs": [
+    "ex-posub-1",
+    "ex-posub-2",
+    "ex-posub-3",
+    "ex-posub-4",
+    "ex-posub-5",
+    "ex-posub-6",
+    "ex-posub-7",
+    "ex-posub-8",
+    "ex-posub-9",
+    "ex-posub-10"
    ]
   }
  ],
@@ -19859,6 +21670,2064 @@
    "explanationAfterAnswerDE": "'hat' steht vor den zwei Infinitiven.",
    "explanationAfterAnswerFA": "hat قبل از دو مصدر می‌آید.",
    "explanationAfterAnswerEN": "'hat' comes before the two infinitives."
+  },
+  {
+   "id": "ex-posor-1",
+   "lessonSlug": "positionsverben",
+   "type": "multipleChoice",
+   "promptDE": "Die Lampe ___ über dem Tisch an der Decke.",
+   "promptFA": "لامپ از سقف آویزان است. کدام درست است؟",
+   "promptEN": "The lamp is attached to the ceiling. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "liegt",
+     "sitzt",
+     "hängt",
+     "steht"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "an der Decke, oben fest ⇒ hängen.",
+   "explanationAfterAnswerFA": "از سقف آویزان ⇐ hängen.",
+   "explanationAfterAnswerEN": "Attached to the ceiling ⇒ hängen."
+  },
+  {
+   "id": "ex-posor-2",
+   "lessonSlug": "positionsverben",
+   "type": "multipleChoice",
+   "promptDE": "Der Patient ist müde. Er ___ im Bett.",
+   "promptFA": "بیمار در تخت دراز کشیده است. کدام درست است؟",
+   "promptEN": "The patient is in bed. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hängt",
+     "liegt",
+     "liegst",
+     "liegen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "im Bett ⇒ liegen, er liegt.",
+   "explanationAfterAnswerFA": "در تخت ⇐ liegen، er liegt.",
+   "explanationAfterAnswerEN": "in bed ⇒ liegen, er liegt."
+  },
+  {
+   "id": "ex-posor-3",
+   "lessonSlug": "positionsverben",
+   "type": "multipleChoice",
+   "promptDE": "Das Bild hängt an ___ Wand.",
+   "promptFA": "تابلو به دیوار است (Wo?). کدام درست است؟",
+   "promptEN": "The picture is on the wall (Wo?). Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die",
+     "den",
+     "dem",
+     "der"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Wo? ⇒ Dativ: die Wand – an der Wand.",
+   "explanationAfterAnswerFA": "Wo? ⇐ Dativ: die Wand – an der Wand.",
+   "explanationAfterAnswerEN": "Wo? ⇒ dative: die Wand – an der Wand."
+  },
+  {
+   "id": "ex-posor-4",
+   "lessonSlug": "positionsverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "شکل درست را کامل کن. (معنی: سگ جلوی خانه نشسته است.)",
+   "promptEN": "Complete with the correct form. (Meaning: The dog is sitting in front of the house.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Hund sitzt vor ___ Haus.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? ⇒ Dativ: das Haus – vor dem Haus.",
+   "explanationAfterAnswerFA": "Wo? ⇐ Dativ: das Haus – vor dem Haus.",
+   "explanationAfterAnswerEN": "Wo? ⇒ dative: das Haus – vor dem Haus."
+  },
+  {
+   "id": "ex-posor-5",
+   "lessonSlug": "positionsverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: زوریخ در سوئیس است.)",
+   "promptEN": "Complete with the correct form. (Meaning: Zurich is in Switzerland.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zürich ___ in der Schweiz.",
+    "correctAnswer": "liegt",
+    "alternatives": [
+     "steht",
+     "sitzt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Städte liegen.",
+   "explanationAfterAnswerFA": "برای شهرها liegen.",
+   "explanationAfterAnswerEN": "Towns take liegen."
+  },
+  {
+   "id": "ex-posor-6",
+   "lessonSlug": "positionsverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خیلی وقت است جلوی صندوق ایستاده‌ای؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Have you been standing at the checkout for long?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du schon lange an der Kasse?",
+    "correctAnswer": "Stehst",
+    "alternatives": [
+     "Steht",
+     "Stehen"
+    ]
+   },
+   "explanationAfterAnswerDE": "du stehst",
+   "explanationAfterAnswerFA": "du stehst",
+   "explanationAfterAnswerEN": "du stehst"
+  },
+  {
+   "id": "ex-posor-7",
+   "lessonSlug": "positionsverben",
+   "type": "matching",
+   "promptDE": "Was passt? Ordne zu.",
+   "promptFA": "کدام فعل می‌خورد؟ وصل کن.",
+   "promptEN": "What fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Der Mantel … am Haken.",
+      "right": "hängt"
+     },
+     {
+      "left": "Die Flasche … im Kühlschrank.",
+      "right": "steht"
+     },
+     {
+      "left": "Das Kind … auf dem Stuhl.",
+      "right": "sitzt"
+     },
+     {
+      "left": "Der Brief … auf dem Tisch.",
+      "right": "liegt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Haken: hängt · Flasche: steht · Stuhl: sitzt · Brief: liegt.",
+   "explanationAfterAnswerFA": "قلاب: hängt · بطری: steht · صندلی: sitzt · نامه: liegt.",
+   "explanationAfterAnswerEN": "hook: hängt · bottle: steht · chair: sitzt · letter: liegt."
+  },
+  {
+   "id": "ex-posor-8",
+   "lessonSlug": "positionsverben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: کفش‌ها زیر تخت‌اند.)",
+   "promptEN": "Form a correct sentence. (Meaning: The shoes are under the bed.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Bett",
+     "dem",
+     "Die",
+     "stehen",
+     "Schuhe",
+     "unter"
+    ],
+    "correctSentence": "Die Schuhe stehen unter dem Bett."
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, dann der Ort.",
+   "explanationAfterAnswerFA": "فعل جای دوم، بعد مکان.",
+   "explanationAfterAnswerEN": "Verb in position 2, then the place."
+  },
+  {
+   "id": "ex-posor-9",
+   "lessonSlug": "positionsverben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Buch ist auf dem Tisch.",
+    "instructionDE": "Ersetze 'ist' durch 'liegt' oder 'steht': Das Buch ist flach. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای ist یکی از liegt یا steht را بیاور؛ کتاب خوابیده است. کل جمله را بنویس.",
+    "instructionEN": "Replace 'ist' with 'liegt' or 'steht': the book is flat. Write the whole sentence.",
+    "correctAnswer": "Das Buch liegt auf dem Tisch."
+   },
+   "explanationAfterAnswerDE": "flach ⇒ liegt",
+   "explanationAfterAnswerFA": "خوابیده ⇐ liegt",
+   "explanationAfterAnswerEN": "flat ⇒ liegt"
+  },
+  {
+   "id": "ex-poswo-1",
+   "lessonSlug": "positionsverben-wohin",
+   "type": "multipleChoice",
+   "promptDE": "Ich ___ die Blumen in die Vase.",
+   "promptFA": "گل‌ها را (ایستاده) در گلدان می‌گذارم. کدام درست است؟",
+   "promptEN": "I put the flowers in the vase (upright). Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "lege",
+     "stelle",
+     "setze",
+     "hänge"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "aufrecht ⇒ stellen.",
+   "explanationAfterAnswerFA": "ایستاده ⇐ stellen.",
+   "explanationAfterAnswerEN": "upright ⇒ stellen."
+  },
+  {
+   "id": "ex-poswo-2",
+   "lessonSlug": "positionsverben-wohin",
+   "type": "multipleChoice",
+   "promptDE": "Bitte ___ Sie sich, der Arzt kommt gleich.",
+   "promptFA": "لطفاً بنشینید. کدام درست است؟",
+   "promptEN": "Please take a seat. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sitzen",
+     "stellen",
+     "setzen",
+     "hängen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "sich setzen: Setzen Sie sich!",
+   "explanationAfterAnswerFA": "sich setzen: Setzen Sie sich!",
+   "explanationAfterAnswerEN": "sich setzen: Setzen Sie sich!"
+  },
+  {
+   "id": "ex-poswo-3",
+   "lessonSlug": "positionsverben-wohin",
+   "type": "multipleChoice",
+   "promptDE": "Leg die Zeitung bitte auf ___ Stuhl!",
+   "promptFA": "روزنامه را روی صندلی بگذار (Wohin?). کدام درست است؟",
+   "promptEN": "Put the newspaper on the chair (Wohin?). Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "der",
+     "dem",
+     "die",
+     "den"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Wohin? ⇒ Akkusativ: auf den Stuhl.",
+   "explanationAfterAnswerFA": "Wohin? ⇐ Akkusativ: auf den Stuhl.",
+   "explanationAfterAnswerEN": "Wohin? ⇒ accusative: auf den Stuhl."
+  },
+  {
+   "id": "ex-poswo-4",
+   "lessonSlug": "positionsverben-wohin",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: لیزا حوله‌ی خیسش را روی شوفاژ آویزان می‌کند.)",
+   "promptEN": "Complete with the correct form. (Meaning: Lisa hangs her wet towel over the radiator.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Lisa ___ ihr nasses Handtuch über die Heizung.",
+    "correctAnswer": "hängt",
+    "alternatives": [
+     "liegt",
+     "sitzt"
+    ]
+   },
+   "explanationAfterAnswerDE": "mit Objekt: Sie hängt das Handtuch über …",
+   "explanationAfterAnswerFA": "با مفعول: Sie hängt das Handtuch über …",
+   "explanationAfterAnswerEN": "with an object: Sie hängt das Handtuch über …"
+  },
+  {
+   "id": "ex-poswo-5",
+   "lessonSlug": "positionsverben-wohin",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: ما سر میز می‌نشینیم.)",
+   "promptEN": "Complete with the correct form. (Meaning: We sit down at the table.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir setzen ___ an den Tisch.",
+    "correctAnswer": "uns",
+    "alternatives": [
+     "sich",
+     "euch"
+    ]
+   },
+   "explanationAfterAnswerDE": "wir setzen uns",
+   "explanationAfterAnswerFA": "wir setzen uns",
+   "explanationAfterAnswerEN": "wir setzen uns"
+  },
+  {
+   "id": "ex-poswo-6",
+   "lessonSlug": "positionsverben-wohin",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "شکل درست را کامل کن. (معنی: پرستار پانسمان را روی زخم می‌گذارد.)",
+   "promptEN": "Complete with the correct form. (Meaning: The nurse puts the dressing on the wound.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Pflegerin legt den Verband auf ___ Wunde.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? ⇒ Akkusativ: auf die Wunde.",
+   "explanationAfterAnswerFA": "Wohin? ⇐ Akkusativ: auf die Wunde.",
+   "explanationAfterAnswerEN": "Wohin? ⇒ accusative: auf die Wunde."
+  },
+  {
+   "id": "ex-poswo-7",
+   "lessonSlug": "positionsverben-wohin",
+   "type": "matching",
+   "promptDE": "Was ist danach? Ordne zu.",
+   "promptFA": "بعدش چه می‌شود؟ وصل کن.",
+   "promptEN": "What is the result? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich lege die Decke auf das Bett.",
+      "right": "Sie liegt auf dem Bett."
+     },
+     {
+      "left": "Ich stelle die Lampe neben das Bett.",
+      "right": "Sie steht neben dem Bett."
+     },
+     {
+      "left": "Ich hänge die Lampe über das Bett.",
+      "right": "Sie hängt über dem Bett."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "legen ⇒ liegt · stellen ⇒ steht · hängen ⇒ hängt.",
+   "explanationAfterAnswerFA": "legen ⇐ liegt · stellen ⇐ steht · hängen ⇐ hängt.",
+   "explanationAfterAnswerEN": "legen ⇒ liegt · stellen ⇒ steht · hängen ⇒ hängt."
+  },
+  {
+   "id": "ex-poswo-8",
+   "lessonSlug": "positionsverben-wohin",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: شیر را در یخچال می‌گذاری؟)",
+   "promptEN": "Form a correct sentence. (Meaning: Will you put the milk in the fridge?)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Kühlschrank",
+     "in",
+     "die",
+     "den",
+     "du",
+     "Milch",
+     "Stellst"
+    ],
+    "correctSentence": "Stellst du die Milch in den Kühlschrank?"
+   },
+   "explanationAfterAnswerDE": "Frage: Verb zuerst, dann Person, Sache, Ort.",
+   "explanationAfterAnswerFA": "سؤال: اول فعل، بعد شخص، چیز، جا.",
+   "explanationAfterAnswerEN": "Question: verb first, then person, thing, place."
+  },
+  {
+   "id": "ex-poswo-9",
+   "lessonSlug": "positionsverben-wohin",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Kind setzt sich auf den Stuhl.",
+    "instructionDE": "Beginne mit 'Ich'. Schreib den ganzen Satz.",
+    "instructionFA": "با Ich شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Ich'. Write the whole sentence.",
+    "correctAnswer": "Ich setze mich auf den Stuhl."
+   },
+   "explanationAfterAnswerDE": "ich setze mich",
+   "explanationAfterAnswerFA": "ich setze mich",
+   "explanationAfterAnswerEN": "ich setze mich"
+  },
+  {
+   "id": "ex-poszv-1",
+   "lessonSlug": "liegen-oder-legen",
+   "type": "multipleChoice",
+   "promptDE": "Das Handy ___ auf dem Tisch.",
+   "promptFA": "گوشی روی میز است. کدام درست است؟",
+   "promptEN": "The phone is on the table. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "liegt",
+     "legt"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Zustand, kein Objekt, auf dem ⇒ liegen.",
+   "explanationAfterAnswerFA": "حالت، بدون مفعول، auf dem (Dativ) ⇐ liegen.",
+   "explanationAfterAnswerEN": "State, no object, auf dem (dative) ⇒ liegen."
+  },
+  {
+   "id": "ex-poszv-2",
+   "lessonSlug": "liegen-oder-legen",
+   "type": "multipleChoice",
+   "promptDE": "Ich ___ das Handy auf den Tisch.",
+   "promptFA": "گوشی را روی میز می‌گذارم. کدام درست است؟",
+   "promptEN": "I put the phone on the table. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "liege",
+     "lege"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Objekt: das Handy, auf den ⇒ legen.",
+   "explanationAfterAnswerFA": "تغییر حالت، مفعول das Handy، auf den (Akkusativ) ⇐ legen.",
+   "explanationAfterAnswerEN": "Change, object das Handy, auf den (accusative) ⇒ legen."
+  },
+  {
+   "id": "ex-poszv-3",
+   "lessonSlug": "liegen-oder-legen",
+   "type": "multipleChoice",
+   "promptDE": "Wir ___ uns auf die Bank.",
+   "promptFA": "ما روی نیمکت می‌نشینیم. کدام درست است؟",
+   "promptEN": "We sit down on the bench. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sitzen",
+     "setzen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wohin? und 'uns' ⇒ sich setzen.",
+   "explanationAfterAnswerFA": "Wohin? و uns ⇐ sich setzen.",
+   "explanationAfterAnswerEN": "Wohin? and 'uns' ⇒ sich setzen."
+  },
+  {
+   "id": "ex-poszv-4",
+   "lessonSlug": "liegen-oder-legen",
+   "type": "multipleChoice",
+   "promptDE": "Die Gäste ___ an der Bar.",
+   "promptFA": "مهمان‌ها پشت بار نشسته‌اند. کدام درست است؟",
+   "promptEN": "The guests are sitting at the bar. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "setzen",
+     "sitzen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wo? an der Bar ⇒ sitzen.",
+   "explanationAfterAnswerFA": "Wo? + Dativ (an der) ⇐ sitzen.",
+   "explanationAfterAnswerEN": "Wo? + dative (an der) ⇒ sitzen."
+  },
+  {
+   "id": "ex-poszv-5",
+   "lessonSlug": "liegen-oder-legen",
+   "type": "multipleChoice",
+   "promptDE": "Er ___ die Vase neben den Fernseher.",
+   "promptFA": "او گلدان را کنار تلویزیون می‌گذارد. کدام درست است؟",
+   "promptEN": "He puts the vase next to the TV. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "steht",
+     "stellt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Objekt: die Vase, neben den ⇒ stellen.",
+   "explanationAfterAnswerFA": "تغییر حالت، Akkusativ (neben den) ⇐ stellen.",
+   "explanationAfterAnswerEN": "Change, accusative (neben den) ⇒ stellen."
+  },
+  {
+   "id": "ex-poszv-6",
+   "lessonSlug": "liegen-oder-legen",
+   "type": "matching",
+   "promptDE": "Zustand oder Veränderung? Ordne zu.",
+   "promptFA": "حالت یا تغییر حالت؟ وصل کن.",
+   "promptEN": "State or change? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Der Teppich liegt im Flur.",
+      "right": "Zustand"
+     },
+     {
+      "left": "Papa legt den Teppich in den Flur.",
+      "right": "Veränderung"
+     },
+     {
+      "left": "Die Uhr hängt über der Tür.",
+      "right": "Zustand"
+     },
+     {
+      "left": "Papa hängt die Uhr über die Tür.",
+      "right": "Veränderung"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne Objekt: Zustand. Mit Objekt: Veränderung.",
+   "explanationAfterAnswerFA": "بدون مفعول: حالت. با مفعول: تغییر حالت.",
+   "explanationAfterAnswerEN": "Without an object: state. With an object: change."
+  },
+  {
+   "id": "ex-poszv-7",
+   "lessonSlug": "liegen-oder-legen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: بنشین دیگر! چرا همه‌اش ایستاده‌ای؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Do sit down! Why are you standing the whole time?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Setz dich doch! Warum ___ du die ganze Zeit?",
+    "correctAnswer": "stehst",
+    "alternatives": [
+     "stellst",
+     "steht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wie bist du jetzt? ⇒ Zustand: du stehst.",
+   "explanationAfterAnswerFA": "الان در چه حالتی هستی؟ ⇐ du stehst.",
+   "explanationAfterAnswerEN": "How are you now? ⇒ state: du stehst."
+  },
+  {
+   "id": "ex-poszv-8",
+   "lessonSlug": "liegen-oder-legen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich stelle den Koffer unter das Bett.",
+    "instructionDE": "Sag, wo der Koffer jetzt ist. Beginne mit 'Der Koffer' und benutze 'stehen'. Schreib den ganzen Satz.",
+    "instructionFA": "بگو چمدان الان کجاست؛ با Der Koffer شروع کن و از stehen استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Say where the suitcase is now. Start with 'Der Koffer' and use 'stehen'. Write the whole sentence.",
+    "correctAnswer": "Der Koffer steht unter dem Bett."
+   },
+   "explanationAfterAnswerDE": "Wohin? das Bett ⇒ Wo? dem Bett",
+   "explanationAfterAnswerFA": "Wohin? das Bett ⇐ Wo? dem Bett",
+   "explanationAfterAnswerEN": "Wohin? das Bett ⇒ Wo? dem Bett"
+  },
+  {
+   "id": "ex-poszv-9",
+   "lessonSlug": "liegen-oder-legen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Tasche liegt auf dem Stuhl.",
+    "instructionDE": "Sag, was du tust. Beginne mit 'Ich' und benutze 'legen'. Schreib den ganzen Satz.",
+    "instructionFA": "بگو چه می‌کنی؛ با Ich شروع کن و از legen استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Say what you do. Start with 'Ich' and use 'legen'. Write the whole sentence.",
+    "correctAnswer": "Ich lege die Tasche auf den Stuhl."
+   },
+   "explanationAfterAnswerDE": "Wo? dem Stuhl ⇒ Wohin? den Stuhl",
+   "explanationAfterAnswerFA": "Wo? dem Stuhl ⇐ Wohin? den Stuhl",
+   "explanationAfterAnswerEN": "Wo? dem Stuhl ⇒ Wohin? den Stuhl"
+  },
+  {
+   "id": "ex-poszv-10",
+   "lessonSlug": "liegen-oder-legen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: عینکش را روی بینی‌اش می‌گذارد.)",
+   "promptEN": "Form a correct sentence. (Meaning: She puts her glasses on her nose.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ihre",
+     "setzt",
+     "Nase",
+     "Brille",
+     "Sie",
+     "die",
+     "auf"
+    ],
+    "correctSentence": "Sie setzt ihre Brille auf die Nase."
+   },
+   "explanationAfterAnswerDE": "Verb, Objekt, dann Wohin?",
+   "explanationAfterAnswerFA": "فعل، مفعول، بعد Wohin?",
+   "explanationAfterAnswerEN": "Verb, object, then Wohin?"
+  },
+  {
+   "id": "ex-posls-1",
+   "lessonSlug": "liegen-oder-stehen",
+   "type": "multipleChoice",
+   "promptDE": "Was ___ in dem Brief?",
+   "promptFA": "در نامه چه نوشته شده؟ کدام درست است؟",
+   "promptEN": "What does the letter say? Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "liegt",
+     "sitzt",
+     "steht",
+     "hängt"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Text ⇒ stehen.",
+   "explanationAfterAnswerFA": "نوشته ⇐ stehen.",
+   "explanationAfterAnswerEN": "Text ⇒ stehen."
+  },
+  {
+   "id": "ex-posls-2",
+   "lessonSlug": "liegen-oder-stehen",
+   "type": "multipleChoice",
+   "promptDE": "Der Bus ___ seit zehn Minuten an der Ampel.",
+   "promptFA": "اتوبوس ده دقیقه است پشت چراغ ایستاده. کدام درست است؟",
+   "promptEN": "The bus has been at the lights for ten minutes. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "steht",
+     "liegt",
+     "sitzt",
+     "stellt"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Räder ⇒ stehen.",
+   "explanationAfterAnswerFA": "چرخ دارد ⇐ stehen.",
+   "explanationAfterAnswerEN": "Wheels ⇒ stehen."
+  },
+  {
+   "id": "ex-posls-3",
+   "lessonSlug": "liegen-oder-stehen",
+   "type": "multipleChoice",
+   "promptDE": "Deine Socken ___ auf dem Boden!",
+   "promptFA": "جوراب‌هایت روی زمین‌اند! کدام درست است؟",
+   "promptEN": "Your socks are on the floor! Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "stehen",
+     "liegen",
+     "legen",
+     "sitzen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "weich, flach ⇒ liegen.",
+   "explanationAfterAnswerFA": "نرم و صاف ⇐ liegen.",
+   "explanationAfterAnswerEN": "soft, flat ⇒ liegen."
+  },
+  {
+   "id": "ex-posls-4",
+   "lessonSlug": "liegen-oder-stehen",
+   "type": "multipleChoice",
+   "promptDE": "___ du bitte die Gläser auf den Tisch?",
+   "promptFA": "می‌شود لیوان‌ها را روی میز بگذاری؟ کدام درست است؟",
+   "promptEN": "Could you put the glasses on the table? Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Legst",
+     "Stellst",
+     "Stehst",
+     "Liegst"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Gläser stehen ⇒ stellen.",
+   "explanationAfterAnswerFA": "لیوان steht ⇐ stellen.",
+   "explanationAfterAnswerEN": "Glasses stehen ⇒ stellen."
+  },
+  {
+   "id": "ex-posls-5",
+   "lessonSlug": "liegen-oder-stehen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دماسنج را خوابیده روی پاتختی می‌گذارم.)",
+   "promptEN": "Complete with the correct form. (Meaning: I put the thermometer flat on the bedside table.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ das Thermometer flach auf den Nachttisch.",
+    "correctAnswer": "lege",
+    "alternatives": [
+     "stelle",
+     "liege"
+    ]
+   },
+   "explanationAfterAnswerDE": "flach, mit Objekt ⇒ legen.",
+   "explanationAfterAnswerFA": "خوابیده و با مفعول ⇐ legen.",
+   "explanationAfterAnswerEN": "flat, with an object ⇒ legen."
+  },
+  {
+   "id": "ex-posls-6",
+   "lessonSlug": "liegen-oder-stehen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: اینسبروک در کوهستان است.)",
+   "promptEN": "Complete with the correct form. (Meaning: Innsbruck is in the mountains.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Innsbruck ___ in den Bergen.",
+    "correctAnswer": "liegt",
+    "alternatives": [
+     "steht",
+     "stellt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Städte liegen.",
+   "explanationAfterAnswerFA": "شهر ⇐ liegen.",
+   "explanationAfterAnswerEN": "Towns liegen."
+  },
+  {
+   "id": "ex-posls-7",
+   "lessonSlug": "liegen-oder-stehen",
+   "type": "matching",
+   "promptDE": "steht oder liegt? Ordne zu.",
+   "promptFA": "steht یا liegt؟ وصل کن.",
+   "promptEN": "steht or liegt? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Das Motorrad … vor dem Haus.",
+      "right": "steht"
+     },
+     {
+      "left": "Der Teppich … im Wohnzimmer.",
+      "right": "liegt"
+     },
+     {
+      "left": "Das Wort … im Wörterbuch.",
+      "right": "steht"
+     },
+     {
+      "left": "Der Löffel … in der Schublade.",
+      "right": "liegt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Räder und Text: steht · flach: liegt.",
+   "explanationAfterAnswerFA": "چرخ‌دار و نوشته: steht · صاف: liegt.",
+   "explanationAfterAnswerEN": "Wheels and text: steht · flat: liegt."
+  },
+  {
+   "id": "ex-posls-8",
+   "lessonSlug": "liegen-oder-stehen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: اسم تو در فهرست نیست.)",
+   "promptEN": "Form a correct sentence. (Meaning: Your name is not on the list.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "steht",
+     "Liste",
+     "auf",
+     "der",
+     "Name",
+     "Dein",
+     "nicht"
+    ],
+    "correctSentence": "Dein Name steht nicht auf der Liste."
+   },
+   "explanationAfterAnswerDE": "Text ⇒ stehen; 'nicht' vor dem Ort.",
+   "explanationAfterAnswerFA": "نوشته ⇐ stehen؛ nicht قبل از مکان.",
+   "explanationAfterAnswerEN": "Text ⇒ stehen; 'nicht' before the place."
+  },
+  {
+   "id": "ex-posls-9",
+   "lessonSlug": "liegen-oder-stehen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Flasche steht im Kühlschrank.",
+    "instructionDE": "Die Flasche ist umgefallen: Ändere das Verb. Schreib den ganzen Satz.",
+    "instructionFA": "بطری افتاده و خوابیده است؛ فعل را عوض کن. کل جمله را بنویس.",
+    "instructionEN": "The bottle has fallen over: change the verb. Write the whole sentence.",
+    "correctAnswer": "Die Flasche liegt im Kühlschrank."
+   },
+   "explanationAfterAnswerDE": "umgefallen = flach ⇒ liegt",
+   "explanationAfterAnswerFA": "افتاده = خوابیده ⇐ liegt",
+   "explanationAfterAnswerEN": "fallen over = flat ⇒ liegt"
+  },
+  {
+   "id": "ex-pospf-1",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "multipleChoice",
+   "promptDE": "Ich ___ gestern drei Stunden im Bett gelegen.",
+   "promptFA": "دیروز سه ساعت در تخت دراز کشیدم. در Hochdeutsch کدام درست است؟",
+   "promptEN": "Yesterday I lay in bed for three hours. Which one is correct in standard German?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "bin",
+     "habe"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Hochdeutsch: hat gelegen. (süddeutsch, österreichisch: ist gelegen)",
+   "explanationAfterAnswerFA": "Hochdeutsch: hat gelegen. (در جنوب آلمان و اتریش: ist gelegen)",
+   "explanationAfterAnswerEN": "Standard German: hat gelegen. (southern Germany and Austria: ist gelegen)"
+  },
+  {
+   "id": "ex-pospf-2",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "multipleChoice",
+   "promptDE": "Er ___ den ganzen Abend auf dem Sofa gesessen.",
+   "promptFA": "او تمام شب روی مبل نشسته بود. در Hochdeutsch کدام درست است؟",
+   "promptEN": "He sat on the sofa all evening. Which one is correct in standard German?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ist",
+     "hat"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Hochdeutsch: hat gesessen.",
+   "explanationAfterAnswerFA": "Hochdeutsch: hat gesessen.",
+   "explanationAfterAnswerEN": "Standard German: hat gesessen."
+  },
+  {
+   "id": "ex-pospf-3",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "multipleChoice",
+   "promptDE": "Das Auto ___ vor dem Krankenhaus gestanden.",
+   "promptFA": "ماشین جلوی بیمارستان بود. در Hochdeutsch کدام درست است؟",
+   "promptEN": "The car was in front of the hospital. Which one is correct in standard German?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ist",
+     "hat"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Hochdeutsch: hat gestanden.",
+   "explanationAfterAnswerFA": "Hochdeutsch: hat gestanden.",
+   "explanationAfterAnswerEN": "Standard German: hat gestanden."
+  },
+  {
+   "id": "ex-pospf-4",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "multipleChoice",
+   "promptDE": "Die Flasche ___ auf dem Tisch gestanden.",
+   "promptFA": "بطری روی میز بود. در Hochdeutsch کدام درست است؟",
+   "promptEN": "The bottle was on the table. Which one is correct in standard German?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hat",
+     "ist"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Hochdeutsch: hat gestanden.",
+   "explanationAfterAnswerFA": "Hochdeutsch: hat gestanden.",
+   "explanationAfterAnswerEN": "Standard German: hat gestanden."
+  },
+  {
+   "id": "ex-pospf-5",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "multipleChoice",
+   "promptDE": "Ich habe mich auf den Stuhl ___.",
+   "promptFA": "روی صندلی نشستم. کدام درست است؟",
+   "promptEN": "I sat down on the chair. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gesessen",
+     "gesetzt",
+     "gesitzt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sich setzen ⇒ hat sich gesetzt.",
+   "explanationAfterAnswerFA": "sich setzen ⇐ hat sich gesetzt.",
+   "explanationAfterAnswerEN": "sich setzen ⇒ hat sich gesetzt."
+  },
+  {
+   "id": "ex-pospf-6",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "multipleChoice",
+   "promptDE": "Das Buch hat auf dem Tisch ___.",
+   "promptFA": "کتاب روی میز بود. کدام درست است؟",
+   "promptEN": "The book was lying on the table. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gelegt",
+     "gelegen",
+     "geliegt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Zustand: liegen ⇒ hat gelegen.",
+   "explanationAfterAnswerFA": "حالت: liegen ⇐ hat gelegen.",
+   "explanationAfterAnswerEN": "State: liegen ⇒ hat gelegen."
+  },
+  {
+   "id": "ex-pospf-7",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: بچه‌ها کفش‌ها را جلوی در گذاشتند.)",
+   "promptEN": "Complete with the correct form. (Meaning: The children put the shoes outside the door.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder haben die Schuhe vor die Tür ___.",
+    "correctAnswer": "gestellt",
+    "alternatives": [
+     "gestanden",
+     "gestellen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Objekt: die Schuhe ⇒ stellen – gestellt.",
+   "explanationAfterAnswerFA": "مفعول: die Schuhe ⇐ stellen – gestellt.",
+   "explanationAfterAnswerEN": "Object: die Schuhe ⇒ stellen – gestellt."
+  },
+  {
+   "id": "ex-pospf-8",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: یک ساعت جلوی صندوق ایستادیم.)",
+   "promptEN": "Complete with the correct form. (Meaning: We stood at the checkout for an hour.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben eine Stunde an der Kasse ___.",
+    "correctAnswer": "gestanden",
+    "alternatives": [
+     "gestellt",
+     "gestehen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? kein Objekt ⇒ stehen – gestanden.",
+   "explanationAfterAnswerFA": "Wo? بدون مفعول ⇐ stehen – gestanden.",
+   "explanationAfterAnswerEN": "Wo? no object ⇒ stehen – gestanden."
+  },
+  {
+   "id": "ex-pospf-9",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "matching",
+   "promptDE": "Welches Partizip gehört dazu? Ordne zu.",
+   "promptFA": "هر مصدر کدام Partizip را دارد؟ وصل کن.",
+   "promptEN": "Which participle belongs to it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sitzen",
+      "right": "gesessen"
+     },
+     {
+      "left": "setzen",
+      "right": "gesetzt"
+     },
+     {
+      "left": "stehen",
+      "right": "gestanden"
+     },
+     {
+      "left": "stellen",
+      "right": "gestellt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Zustand: -en · Veränderung: -t.",
+   "explanationAfterAnswerFA": "حالت: -en · تغییر حالت: -t.",
+   "explanationAfterAnswerEN": "State: -en · change: -t."
+  },
+  {
+   "id": "ex-pospf-10",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich lege den Pass in die Tasche.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe den Pass in die Tasche gelegt."
+   },
+   "explanationAfterAnswerDE": "legen ⇒ habe … gelegt",
+   "explanationAfterAnswerFA": "legen ⇐ habe … gelegt",
+   "explanationAfterAnswerEN": "legen ⇒ habe … gelegt"
+  },
+  {
+   "id": "ex-pospf-11",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Katze liegt auf dem Sofa.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Die Katze hat auf dem Sofa gelegen."
+   },
+   "explanationAfterAnswerDE": "liegen ⇒ hat … gelegen",
+   "explanationAfterAnswerFA": "liegen ⇐ hat … gelegen",
+   "explanationAfterAnswerEN": "liegen ⇒ hat … gelegen"
+  },
+  {
+   "id": "ex-pospf-12",
+   "lessonSlug": "positionsverben-perfekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: او کنار پنجره نشست.)",
+   "promptEN": "Form a correct sentence. (Meaning: She sat down by the window.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "gesetzt",
+     "das",
+     "hat",
+     "Sie",
+     "an",
+     "Fenster",
+     "sich"
+    ],
+    "correctSentence": "Sie hat sich an das Fenster gesetzt."
+   },
+   "explanationAfterAnswerDE": "hat sich … gesetzt",
+   "explanationAfterAnswerFA": "hat sich … gesetzt",
+   "explanationAfterAnswerEN": "hat sich … gesetzt"
+  },
+  {
+   "id": "ex-pospr-1",
+   "lessonSlug": "positionsverben-praeteritum",
+   "type": "multipleChoice",
+   "promptDE": "Als ich nach Hause kam, ___ mein Bruder schon auf dem Sofa.",
+   "promptFA": "وقتی رسیدم، برادرم روی مبل دراز کشیده بود. کدام درست است؟",
+   "promptEN": "When I got home my brother was already on the sofa. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "legte",
+     "lag",
+     "gelegen",
+     "liegte"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Zustand ⇒ liegen – lag.",
+   "explanationAfterAnswerFA": "حالت ⇐ liegen – lag.",
+   "explanationAfterAnswerEN": "State ⇒ liegen – lag."
+  },
+  {
+   "id": "ex-pospr-2",
+   "lessonSlug": "positionsverben-praeteritum",
+   "type": "multipleChoice",
+   "promptDE": "Der Gast nahm den Stuhl und ___ ihn ans Fenster.",
+   "promptFA": "مهمان صندلی را برداشت و کنار پنجره گذاشت. کدام درست است؟",
+   "promptEN": "The guest took the chair and put it by the window. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "stand",
+     "stellte",
+     "stellt",
+     "gestellt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Objekt 'ihn' ⇒ stellen – stellte.",
+   "explanationAfterAnswerFA": "مفعول ihn ⇐ stellen – stellte.",
+   "explanationAfterAnswerEN": "Object 'ihn' ⇒ stellen – stellte."
+  },
+  {
+   "id": "ex-pospr-3",
+   "lessonSlug": "positionsverben-praeteritum",
+   "type": "multipleChoice",
+   "promptDE": "Wir ___ stundenlang im Wartezimmer.",
+   "promptFA": "ساعت‌ها در اتاق انتظار نشسته بودیم. کدام درست است؟",
+   "promptEN": "We sat in the waiting room for hours. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "setzten",
+     "sitzten",
+     "saßen",
+     "saßten"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Zustand ⇒ sitzen – wir saßen.",
+   "explanationAfterAnswerFA": "حالت ⇐ sitzen – wir saßen.",
+   "explanationAfterAnswerEN": "State ⇒ sitzen – wir saßen."
+  },
+  {
+   "id": "ex-pospr-4",
+   "lessonSlug": "positionsverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خسته بود و روی نیمکتی نشست.)",
+   "promptEN": "Complete with the correct form. (Meaning: She was tired and sat down on a bench.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie war müde und ___ sich auf eine Bank.",
+    "correctAnswer": "setzte",
+    "alternatives": [
+     "saß",
+     "setze"
+    ]
+   },
+   "explanationAfterAnswerDE": "mit 'sich' ⇒ setzen – setzte.",
+   "explanationAfterAnswerFA": "با sich ⇐ setzen – setzte.",
+   "explanationAfterAnswerEN": "with 'sich' ⇒ setzen – setzte."
+  },
+  {
+   "id": "ex-pospr-5",
+   "lessonSlug": "positionsverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum.",
+   "promptFA": "شکل درست را کامل کن. (معنی: مردم جلوی سینما در صف درازی ایستاده بودند.)",
+   "promptEN": "Complete with the correct form. (Meaning: People were standing in a long queue outside the cinema.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Leute ___ in einer langen Schlange vor dem Kino.",
+    "correctAnswer": "standen",
+    "alternatives": [
+     "stellten",
+     "standeten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zustand ⇒ stehen – sie standen.",
+   "explanationAfterAnswerFA": "حالت ⇐ stehen – sie standen.",
+   "explanationAfterAnswerEN": "State ⇒ stehen – sie standen."
+  },
+  {
+   "id": "ex-pospr-6",
+   "lessonSlug": "positionsverben-praeteritum",
+   "type": "matching",
+   "promptDE": "Präsens und Präteritum: Ordne zu.",
+   "promptFA": "حال را به گذشته وصل کن.",
+   "promptEN": "Present and past: match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "er liegt",
+      "right": "er lag"
+     },
+     {
+      "left": "er legt",
+      "right": "er legte"
+     },
+     {
+      "left": "er sitzt",
+      "right": "er saß"
+     },
+     {
+      "left": "er setzt sich",
+      "right": "er setzte sich"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "liegen/sitzen: neuer Vokal · legen/setzen: -te.",
+   "explanationAfterAnswerFA": "liegen و sitzen: صدای تازه · legen و setzen: -te.",
+   "explanationAfterAnswerEN": "liegen/sitzen: new vowel · legen/setzen: -te."
+  },
+  {
+   "id": "ex-pospr-7",
+   "lessonSlug": "positionsverben-praeteritum",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Hund liegt vor dem Ofen.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Der Hund lag vor dem Ofen."
+   },
+   "explanationAfterAnswerDE": "liegt ⇒ lag",
+   "explanationAfterAnswerFA": "liegt ⇐ lag",
+   "explanationAfterAnswerEN": "liegt ⇒ lag"
+  },
+  {
+   "id": "ex-pospr-8",
+   "lessonSlug": "positionsverben-praeteritum",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Lehrer stellt seine Tasche auf den Boden.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Der Lehrer stellte seine Tasche auf den Boden."
+   },
+   "explanationAfterAnswerDE": "stellt ⇒ stellte",
+   "explanationAfterAnswerFA": "stellt ⇐ stellte",
+   "explanationAfterAnswerEN": "stellt ⇒ stellte"
+  },
+  {
+   "id": "ex-pospr-9",
+   "lessonSlug": "positionsverben-praeteritum",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: پیرمرد تنها سر میز نشسته بود.)",
+   "promptEN": "Form a correct sentence. (Meaning: The old man was sitting alone at the table.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "am",
+     "allein",
+     "Tisch",
+     "saß",
+     "Mann",
+     "Der",
+     "alte"
+    ],
+    "correctSentence": "Der alte Mann saß allein am Tisch."
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2.",
+   "explanationAfterAnswerFA": "فعل جای دوم.",
+   "explanationAfterAnswerEN": "Verb in position 2."
+  },
+  {
+   "id": "ex-posha-1",
+   "lessonSlug": "haengen-gehangen-gehaengt",
+   "type": "multipleChoice",
+   "promptDE": "Die Wäsche ___ auf der Leine.",
+   "promptFA": "لباس‌ها روی بند رخت آویزان بودند. کدام درست است؟",
+   "promptEN": "The washing was hanging on the line. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hing",
+     "hängte"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Zustand in der Vergangenheit ⇒ hing.",
+   "explanationAfterAnswerFA": "حالت در گذشته ⇐ hängen (hing).",
+   "explanationAfterAnswerEN": "State in the past ⇒ hing."
+  },
+  {
+   "id": "ex-posha-2",
+   "lessonSlug": "haengen-gehangen-gehaengt",
+   "type": "multipleChoice",
+   "promptDE": "Das Bild ___ jahrelang an der Wand gehangen.",
+   "promptFA": "تابلو سال‌ها به دیوار آویزان بوده است. در Hochdeutsch کدام درست است؟",
+   "promptEN": "The picture hung on the wall for years. Which one is correct in standard German?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ist",
+     "hat"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Hochdeutsch: hat gehangen. (süddeutsch, österreichisch auch: ist gehangen)",
+   "explanationAfterAnswerFA": "Hochdeutsch: hat gehangen. (در جنوب آلمان و اتریش ist gehangen هم می‌گویند.)",
+   "explanationAfterAnswerEN": "Standard German: hat gehangen. (southern Germany and Austria also: ist gehangen)"
+  },
+  {
+   "id": "ex-posha-3",
+   "lessonSlug": "haengen-gehangen-gehaengt",
+   "type": "multipleChoice",
+   "promptDE": "Ich habe das Bild an die Wand ___.",
+   "promptFA": "تابلو را به دیوار آویزان کردم. کدام درست است؟",
+   "promptEN": "I hung the picture on the wall. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gehangen",
+     "gehängt",
+     "gehangt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Mit Objekt ⇒ hängte, gehängt.",
+   "explanationAfterAnswerFA": "با مفعول ⇐ hängte، gehängt.",
+   "explanationAfterAnswerEN": "With an object ⇒ hängte, gehängt."
+  },
+  {
+   "id": "ex-posha-4",
+   "lessonSlug": "haengen-gehangen-gehaengt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II von hängen.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تقویم همیشه کنار یخچال آویزان بوده.)",
+   "promptEN": "Complete with the correct form. (Meaning: The calendar always hung next to the fridge.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Kalender hat immer neben dem Kühlschrank ___.",
+    "correctAnswer": "gehangen",
+    "alternatives": [
+     "gehängt",
+     "gehingen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? kein Objekt ⇒ gehangen.",
+   "explanationAfterAnswerFA": "Wo? بدون مفعول ⇐ gehangen.",
+   "explanationAfterAnswerEN": "Wo? no object ⇒ gehangen."
+  },
+  {
+   "id": "ex-posha-5",
+   "lessonSlug": "haengen-gehangen-gehaengt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum.",
+   "promptFA": "شکل درست را کامل کن. (معنی: عید پاک بچه‌ها تخم‌مرغ رنگی به درخت آویزان کردند.)",
+   "promptEN": "Complete with the correct form. (Meaning: At Easter the children hung coloured eggs on the tree.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zu Ostern ___ die Kinder bunte Eier an den Baum.",
+    "correctAnswer": "hängten",
+    "alternatives": [
+     "hingen",
+     "hangen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Objekt: bunte Eier, Vergangenheit ⇒ hängten.",
+   "explanationAfterAnswerFA": "مفعول: bunte Eier، گذشته ⇐ hängten.",
+   "explanationAfterAnswerEN": "Object: bunte Eier, past ⇒ hängten."
+  },
+  {
+   "id": "ex-posha-6",
+   "lessonSlug": "haengen-gehangen-gehaengt",
+   "type": "matching",
+   "promptDE": "gehangen oder gehängt? Ordne zu.",
+   "promptFA": "gehangen یا gehängt؟ وصل کن.",
+   "promptEN": "gehangen or gehängt? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Der Mantel hat im Flur …",
+      "right": "gehangen"
+     },
+     {
+      "left": "Papa hat den Mantel in den Flur …",
+      "right": "gehängt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ohne Objekt: gehangen · mit Objekt: gehängt.",
+   "explanationAfterAnswerFA": "بدون مفعول: gehangen · با مفعول: gehängt.",
+   "explanationAfterAnswerEN": "without an object: gehangen · with an object: gehängt."
+  },
+  {
+   "id": "ex-posha-7",
+   "lessonSlug": "haengen-gehangen-gehaengt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Uhr hängt über der Tür.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Die Uhr hing über der Tür."
+   },
+   "explanationAfterAnswerDE": "Wo? ⇒ hing",
+   "explanationAfterAnswerFA": "Wo? ⇐ hing",
+   "explanationAfterAnswerEN": "Wo? ⇒ hing"
+  },
+  {
+   "id": "ex-posha-8",
+   "lessonSlug": "haengen-gehangen-gehaengt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hängt die Uhr über die Tür.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Sie hängte die Uhr über die Tür."
+   },
+   "explanationAfterAnswerDE": "Wohin? + Objekt ⇒ hängte",
+   "explanationAfterAnswerFA": "Wohin? + مفعول ⇐ hängte",
+   "explanationAfterAnswerEN": "Wohin? + object ⇒ hängte"
+  },
+  {
+   "id": "ex-posha-9",
+   "lessonSlug": "haengen-gehangen-gehaengt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Schlüssel steckt in der Tasche.",
+    "instructionDE": "Sag, was du tust. Beginne mit 'Ich'. Schreib den ganzen Satz.",
+    "instructionFA": "بگو چه می‌کنی؛ با Ich شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say what you do. Start with 'Ich'. Write the whole sentence.",
+    "correctAnswer": "Ich stecke den Schlüssel in die Tasche."
+   },
+   "explanationAfterAnswerDE": "Wo? der Tasche ⇒ Wohin? die Tasche",
+   "explanationAfterAnswerFA": "Wo? der Tasche ⇐ Wohin? die Tasche",
+   "explanationAfterAnswerEN": "Wo? der Tasche ⇒ Wohin? die Tasche"
+  },
+  {
+   "id": "ex-posha-10",
+   "lessonSlug": "haengen-gehangen-gehaengt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: پالتویت را در کمد آویزان کرده‌ای؟)",
+   "promptEN": "Form a correct sentence. (Meaning: Have you hung your coat in the wardrobe?)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Schrank",
+     "gehängt",
+     "den",
+     "in",
+     "deinen",
+     "du",
+     "Mantel",
+     "Hast"
+    ],
+    "correctSentence": "Hast du deinen Mantel in den Schrank gehängt?"
+   },
+   "explanationAfterAnswerDE": "hast … gehängt, Wohin? vor dem Partizip.",
+   "explanationAfterAnswerFA": "hast … gehängt، جواب Wohin? قبل از Partizip.",
+   "explanationAfterAnswerEN": "hast … gehängt, Wohin? before the participle."
+  },
+  {
+   "id": "ex-posfe-1",
+   "lessonSlug": "positionsverben-fehler",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "جمله‌ی درست را پیدا کن.",
+   "promptEN": "Find the correct sentence.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich habe die Jacke in den Schrank gehangen.",
+     "Ich habe die Jacke in den Schrank gehängt.",
+     "Ich habe die Jacke in dem Schrank gehängt.",
+     "Ich bin die Jacke in den Schrank gehängt."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Objekt ⇒ gehängt, Wohin? ⇒ in den Schrank.",
+   "explanationAfterAnswerFA": "مفعول ⇐ gehängt، Wohin? ⇐ in den Schrank.",
+   "explanationAfterAnswerEN": "Object ⇒ gehängt, Wohin? ⇒ in den Schrank."
+  },
+  {
+   "id": "ex-posfe-2",
+   "lessonSlug": "positionsverben-fehler",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz passt zu «Ich nehme Platz»?",
+   "promptFA": "کدام جمله یعنی «می‌نشینم»؟",
+   "promptEN": "Which sentence means \"I take a seat\"?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich sitze mich.",
+     "Ich setze.",
+     "Ich setze mich.",
+     "Ich stelle mich."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Platz nehmen = sich setzen.",
+   "explanationAfterAnswerFA": "Platz nehmen = sich setzen.",
+   "explanationAfterAnswerEN": "to take a seat = sich setzen."
+  },
+  {
+   "id": "ex-posfe-3",
+   "lessonSlug": "positionsverben-fehler",
+   "type": "multipleChoice",
+   "promptDE": "Der Schnee hat zwei Wochen auf ___ Dach gelegen.",
+   "promptFA": "برف دو هفته روی بام بود (Wo?). کدام درست است؟",
+   "promptEN": "The snow lay on the roof for two weeks (Wo?). Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das",
+     "den",
+     "dem",
+     "die"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "gelegen = Zustand ⇒ Wo? ⇒ Dativ.",
+   "explanationAfterAnswerFA": "gelegen = حالت ⇐ Wo? ⇐ Dativ.",
+   "explanationAfterAnswerEN": "gelegen = state ⇒ Wo? ⇒ dative."
+  },
+  {
+   "id": "ex-posfe-4",
+   "lessonSlug": "positionsverben-fehler",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل درست را کامل کن. (معنی: ببخشید، کیفتان را روی زمین گذاشتم.)",
+   "promptEN": "Complete with the correct form. (Meaning: Excuse me, I put your bag on the floor.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Entschuldigung, ich habe Ihre Tasche auf den Boden ___.",
+    "correctAnswer": "gestellt",
+    "alternatives": [
+     "gestanden",
+     "gestehen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Objekt: Ihre Tasche ⇒ gestellt.",
+   "explanationAfterAnswerFA": "مفعول: Ihre Tasche ⇐ gestellt.",
+   "explanationAfterAnswerEN": "Object: Ihre Tasche ⇒ gestellt."
+  },
+  {
+   "id": "ex-posfe-5",
+   "lessonSlug": "positionsverben-fehler",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل درست را کامل کن. (معنی: بعد از عمل سه روز فقط دراز کشیده بود.)",
+   "promptEN": "Complete with the correct form. (Meaning: After the operation he just lay there for three days.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nach der Operation hat er drei Tage nur ___.",
+    "correctAnswer": "gelegen",
+    "alternatives": [
+     "gelegt",
+     "geliegt"
+    ]
+   },
+   "explanationAfterAnswerDE": "kein Objekt, Zustand ⇒ gelegen.",
+   "explanationAfterAnswerFA": "بدون مفعول، حالت ⇐ gelegen.",
+   "explanationAfterAnswerEN": "no object, state ⇒ gelegen."
+  },
+  {
+   "id": "ex-posfe-6",
+   "lessonSlug": "positionsverben-fehler",
+   "type": "matching",
+   "promptDE": "Was gehört zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What belongs together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich habe mich an den Tisch …",
+      "right": "gesetzt"
+     },
+     {
+      "left": "Ich habe lange am Tisch …",
+      "right": "gesessen"
+     },
+     {
+      "left": "Ich habe den Teller auf den Tisch …",
+      "right": "gestellt"
+     },
+     {
+      "left": "Der Teller hat auf dem Tisch …",
+      "right": "gestanden"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "mich: gesetzt · am Tisch: gesessen · den Teller: gestellt · auf dem Tisch: gestanden.",
+   "explanationAfterAnswerFA": "mich: gesetzt · am Tisch: gesessen · den Teller: gestellt · auf dem Tisch: gestanden.",
+   "explanationAfterAnswerEN": "mich: gesetzt · am Tisch: gesessen · den Teller: gestellt · auf dem Tisch: gestanden."
+  },
+  {
+   "id": "ex-posfe-7",
+   "lessonSlug": "positionsverben-fehler",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe mich auf die Bank gesessen.",
+    "instructionDE": "Der Satz ist falsch. Korrigiere das Partizip. Schreib den ganzen Satz.",
+    "instructionFA": "جمله غلط است؛ Partizip را درست کن. کل جمله را بنویس.",
+    "instructionEN": "The sentence is wrong. Correct the participle. Write the whole sentence.",
+    "correctAnswer": "Ich habe mich auf die Bank gesetzt."
+   },
+   "explanationAfterAnswerDE": "mit 'mich' ⇒ gesetzt",
+   "explanationAfterAnswerFA": "با mich ⇐ gesetzt",
+   "explanationAfterAnswerEN": "with 'mich' ⇒ gesetzt"
+  },
+  {
+   "id": "ex-posfe-8",
+   "lessonSlug": "positionsverben-fehler",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Zeitung liegt unter den Stuhl.",
+    "instructionDE": "Der Satz ist falsch. Korrigiere den Artikel. Schreib den ganzen Satz.",
+    "instructionFA": "جمله غلط است؛ آرتیکل را درست کن. کل جمله را بنویس.",
+    "instructionEN": "The sentence is wrong. Correct the article. Write the whole sentence.",
+    "correctAnswer": "Die Zeitung liegt unter dem Stuhl."
+   },
+   "explanationAfterAnswerDE": "liegen ⇒ Wo? ⇒ Dativ",
+   "explanationAfterAnswerFA": "liegen ⇐ Wo? ⇐ Dativ",
+   "explanationAfterAnswerEN": "liegen ⇒ Wo? ⇒ dative"
+  },
+  {
+   "id": "ex-posfe-9",
+   "lessonSlug": "positionsverben-fehler",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: ما کنار هم ننشستیم.)",
+   "promptEN": "Form a correct sentence. (Meaning: We didn't sit down next to each other.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "nebeneinander",
+     "Wir",
+     "haben",
+     "nicht",
+     "uns",
+     "gesetzt"
+    ],
+    "correctSentence": "Wir haben uns nicht nebeneinander gesetzt."
+   },
+   "explanationAfterAnswerDE": "haben uns … gesetzt",
+   "explanationAfterAnswerFA": "haben uns … gesetzt",
+   "explanationAfterAnswerEN": "haben uns … gesetzt"
+  },
+  {
+   "id": "ex-posvo-1",
+   "lessonSlug": "positionsverben-vorsilben",
+   "type": "multipleChoice",
+   "promptDE": "Du siehst müde aus. Leg dich doch kurz ___!",
+   "promptFA": "خسته به نظر می‌رسی؛ کمی دراز بکش. کدام درست است؟",
+   "promptEN": "You look tired; lie down for a bit. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "auf",
+     "hin",
+     "an",
+     "ab"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sich hinlegen",
+   "explanationAfterAnswerFA": "sich hinlegen",
+   "explanationAfterAnswerEN": "sich hinlegen"
+  },
+  {
+   "id": "ex-posvo-2",
+   "lessonSlug": "positionsverben-vorsilben",
+   "type": "multipleChoice",
+   "promptDE": "Heute ___ ich erst um zehn aufgestanden.",
+   "promptFA": "امروز تازه ساعت ده بیدار شدم (Perfekt). کدام درست است؟",
+   "promptEN": "I only got up at ten today (perfect). Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "habe",
+     "war",
+     "bin",
+     "hatte"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "aufstehen = Bewegung ⇒ ist aufgestanden.",
+   "explanationAfterAnswerFA": "aufstehen = حرکت ⇐ ist aufgestanden.",
+   "explanationAfterAnswerEN": "aufstehen = movement ⇒ ist aufgestanden."
+  },
+  {
+   "id": "ex-posvo-3",
+   "lessonSlug": "positionsverben-vorsilben",
+   "type": "multipleChoice",
+   "promptDE": "An der Kasse muss man sich ___.",
+   "promptFA": "جلوی صندوق باید در صف ایستاد. کدام درست است؟",
+   "promptEN": "You have to queue at the checkout. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "aufstellen",
+     "anstellen",
+     "abstellen",
+     "hinhängen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sich anstellen = in der Schlange warten.",
+   "explanationAfterAnswerFA": "sich anstellen = در صف ایستادن.",
+   "explanationAfterAnswerEN": "sich anstellen = to queue."
+  },
+  {
+   "id": "ex-posvo-4",
+   "lessonSlug": "positionsverben-vorsilben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II von aufhängen.",
+   "promptFA": "شکل درست را کامل کن. (معنی: چه کسی پوسترها را در راهرو زده است؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Who put up the posters in the corridor?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wer hat die Plakate im Flur ___?",
+    "correctAnswer": "aufgehängt",
+    "alternatives": [
+     "aufgehangen",
+     "aufhängt"
+    ]
+   },
+   "explanationAfterAnswerDE": "mit Objekt ⇒ gehängt, 'auf' davor.",
+   "explanationAfterAnswerFA": "با مفعول ⇐ gehängt، auf جلوی آن.",
+   "explanationAfterAnswerEN": "with an object ⇒ gehängt, 'auf' in front."
+  },
+  {
+   "id": "ex-posvo-5",
+   "lessonSlug": "positionsverben-vorsilben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II von sich hinsetzen.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دیگر نمی‌توانستم بایستم، برای همین نشستم.)",
+   "promptEN": "Complete with the correct form. (Meaning: I couldn't stand any longer, so I sat down.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich konnte nicht mehr stehen, also habe ich mich ___.",
+    "correctAnswer": "hingesetzt",
+    "alternatives": [
+     "hingesessen",
+     "hinsetzt"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich hinsetzen ⇒ hingesetzt.",
+   "explanationAfterAnswerFA": "sich hinsetzen ⇐ hingesetzt.",
+   "explanationAfterAnswerEN": "sich hinsetzen ⇒ hingesetzt."
+  },
+  {
+   "id": "ex-posvo-6",
+   "lessonSlug": "positionsverben-vorsilben",
+   "type": "matching",
+   "promptDE": "Was bedeutet dasselbe? Ordne zu.",
+   "promptFA": "کدام‌ها هم‌معنی‌اند؟ وصل کن.",
+   "promptEN": "What means the same? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich stelle das Radio an.",
+      "right": "Ich mache es an."
+     },
+     {
+      "left": "Ich lege auf.",
+      "right": "Ich beende das Telefongespräch."
+     },
+     {
+      "left": "Ich lege mich hin.",
+      "right": "Ich ruhe mich im Liegen aus."
+     },
+     {
+      "left": "Ich stelle mich an.",
+      "right": "Ich warte in der Schlange."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "anstellen: anmachen · auflegen: Telefon · sich hinlegen: ausruhen · sich anstellen: Schlange.",
+   "explanationAfterAnswerFA": "anstellen: روشن کردن · auflegen: تلفن · sich hinlegen: دراز کشیدن · sich anstellen: صف.",
+   "explanationAfterAnswerEN": "anstellen: turn on · auflegen: phone · sich hinlegen: rest · sich anstellen: queue."
+  },
+  {
+   "id": "ex-posvo-7",
+   "lessonSlug": "positionsverben-vorsilben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich stehe früh auf.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich bin früh aufgestanden."
+   },
+   "explanationAfterAnswerDE": "bin … aufgestanden",
+   "explanationAfterAnswerFA": "bin … aufgestanden",
+   "explanationAfterAnswerEN": "bin … aufgestanden"
+  },
+  {
+   "id": "ex-posvo-8",
+   "lessonSlug": "positionsverben-vorsilben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er legt sich hin.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Er hat sich hingelegt."
+   },
+   "explanationAfterAnswerDE": "hat sich hingelegt",
+   "explanationAfterAnswerFA": "hat sich hingelegt",
+   "explanationAfterAnswerEN": "hat sich hingelegt"
+  },
+  {
+   "id": "ex-posvo-9",
+   "lessonSlug": "positionsverben-vorsilben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: می‌توانیم چادر را اینجا برپا کنیم؟)",
+   "promptEN": "Form a correct sentence. (Meaning: Can we put the tent up here?)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Zelt",
+     "wir",
+     "hier",
+     "das",
+     "aufstellen",
+     "Können"
+    ],
+    "correctSentence": "Können wir das Zelt hier aufstellen?"
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb bleibt das Verb zusammen am Ende.",
+   "explanationAfterAnswerFA": "با فعل وجهی، فعل سرِ هم آخر جمله می‌آید.",
+   "explanationAfterAnswerEN": "With a modal verb the verb stays together at the end."
+  },
+  {
+   "id": "ex-posub-1",
+   "lessonSlug": "positionsverben-uebertragen",
+   "type": "multipleChoice",
+   "promptDE": "Im Hotel ___ den Gästen ein Pool zur Verfügung.",
+   "promptFA": "در هتل استخری در اختیار مهمان‌هاست. کدام درست است؟",
+   "promptEN": "A pool is available to guests in the hotel. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "stellt",
+     "steht",
+     "liegt",
+     "setzt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Zustand ⇒ zur Verfügung stehen.",
+   "explanationAfterAnswerFA": "حالت ⇐ zur Verfügung stehen.",
+   "explanationAfterAnswerEN": "State ⇒ zur Verfügung stehen."
+  },
+  {
+   "id": "ex-posub-2",
+   "lessonSlug": "positionsverben-uebertragen",
+   "type": "multipleChoice",
+   "promptDE": "Die Stadt ___ den Familien Wohnungen zur Verfügung.",
+   "promptFA": "شهر برای خانواده‌ها خانه فراهم می‌کند. کدام درست است؟",
+   "promptEN": "The city provides flats for the families. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "steht",
+     "legt",
+     "stellt",
+     "sitzt"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Handlung mit Objekt ⇒ zur Verfügung stellen.",
+   "explanationAfterAnswerFA": "عمل با مفعول ⇐ zur Verfügung stellen.",
+   "explanationAfterAnswerEN": "Action with an object ⇒ zur Verfügung stellen."
+  },
+  {
+   "id": "ex-posub-3",
+   "lessonSlug": "positionsverben-uebertragen",
+   "type": "multipleChoice",
+   "promptDE": "Meine Chefin ___ großen Wert auf Sauberkeit.",
+   "promptFA": "رئیسم به تمیزی خیلی اهمیت می‌دهد. کدام درست است؟",
+   "promptEN": "My boss attaches great importance to cleanliness. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "stellt",
+     "setzt",
+     "liegt",
+     "legt"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Wert auf etwas legen",
+   "explanationAfterAnswerFA": "Wert auf etwas legen",
+   "explanationAfterAnswerEN": "Wert auf etwas legen"
+  },
+  {
+   "id": "ex-posub-4",
+   "lessonSlug": "positionsverben-uebertragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: قطار تأخیر دارد. علتش برف است.)",
+   "promptEN": "Complete with the correct form. (Meaning: The train is late. That is because of the snow.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Zug hat Verspätung. Das ___ am Schnee.",
+    "correctAnswer": "liegt",
+    "alternatives": [
+     "legt",
+     "steht"
+    ]
+   },
+   "explanationAfterAnswerDE": "an etwas liegen = der Grund sein.",
+   "explanationAfterAnswerFA": "an etwas liegen = علت بودن.",
+   "explanationAfterAnswerEN": "an etwas liegen = to be the reason."
+  },
+  {
+   "id": "ex-posub-5",
+   "lessonSlug": "positionsverben-uebertragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: درخواست را داده‌اید؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Have you already submitted the application?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Haben Sie den Antrag schon ___?",
+    "correctAnswer": "gestellt",
+    "alternatives": [
+     "gestanden",
+     "gelegt"
+    ]
+   },
+   "explanationAfterAnswerDE": "einen Antrag stellen ⇒ gestellt.",
+   "explanationAfterAnswerFA": "einen Antrag stellen ⇐ gestellt.",
+   "explanationAfterAnswerEN": "einen Antrag stellen ⇒ gestellt."
+  },
+  {
+   "id": "ex-posub-6",
+   "lessonSlug": "positionsverben-uebertragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II von abhängen.",
+   "promptFA": "شکل درست را کامل کن. (معنی: مدت‌ها همه‌چیز به تصمیم او بستگی داشت.)",
+   "promptEN": "Complete with the correct form. (Meaning: For a long time everything depended on her decision.)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Lange hat alles von ihrer Entscheidung ___.",
+    "correctAnswer": "abgehangen",
+    "alternatives": [
+     "abgehängt",
+     "abhängt"
+    ]
+   },
+   "explanationAfterAnswerDE": "abhängen von = Zustand ⇒ abgehangen.",
+   "explanationAfterAnswerFA": "abhängen von = حالت ⇐ abgehangen.",
+   "explanationAfterAnswerEN": "abhängen von = state ⇒ abgehangen."
+  },
+  {
+   "id": "ex-posub-7",
+   "lessonSlug": "positionsverben-uebertragen",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام فعل به کدام عبارت می‌خورد؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "eine Frage …",
+      "right": "stellen"
+     },
+     {
+      "left": "sich ein Ziel …",
+      "right": "setzen"
+     },
+     {
+      "left": "Wert auf etwas …",
+      "right": "legen"
+     },
+     {
+      "left": "unter Druck …",
+      "right": "stehen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage stellen · Ziel setzen · Wert legen · unter Druck stehen.",
+   "explanationAfterAnswerFA": "Frage stellen · Ziel setzen · Wert legen · unter Druck stehen.",
+   "explanationAfterAnswerEN": "Frage stellen · Ziel setzen · Wert legen · unter Druck stehen."
+  },
+  {
+   "id": "ex-posub-8",
+   "lessonSlug": "positionsverben-uebertragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Uns steht ein Auto zur Verfügung.",
+    "instructionDE": "Sag, wer das tut. Beginne mit 'Die Firma' und benutze 'stellen'. Schreib den ganzen Satz.",
+    "instructionFA": "بگو چه کسی این کار را می‌کند؛ با Die Firma شروع کن و از stellen استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Say who does it. Start with 'Die Firma' and use 'stellen'. Write the whole sentence.",
+    "correctAnswer": "Die Firma stellt uns ein Auto zur Verfügung."
+   },
+   "explanationAfterAnswerDE": "Zustand: stehen ⇒ Handlung: stellen",
+   "explanationAfterAnswerFA": "حالت: stehen ⇐ عمل: stellen",
+   "explanationAfterAnswerEN": "State: stehen ⇒ action: stellen"
+  },
+  {
+   "id": "ex-posub-9",
+   "lessonSlug": "positionsverben-uebertragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Wetter ist der Grund.",
+    "instructionDE": "Sag es mit 'liegen an'. Beginne mit 'Es'. Schreib den ganzen Satz.",
+    "instructionFA": "با liegen an بگو و با Es شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'liegen an'. Start with 'Es'. Write the whole sentence.",
+    "correctAnswer": "Es liegt am Wetter."
+   },
+   "explanationAfterAnswerDE": "an + dem Wetter = am Wetter",
+   "explanationAfterAnswerFA": "an + dem Wetter = am Wetter",
+   "explanationAfterAnswerEN": "an + dem Wetter = am Wetter"
+  },
+  {
+   "id": "ex-posub-10",
+   "lessonSlug": "positionsverben-uebertragen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: اجازه هست سؤالی از شما بپرسم؟)",
+   "promptEN": "Form a correct sentence. (Meaning: May I ask you a question?)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Ihnen",
+     "ich",
+     "eine",
+     "stellen",
+     "Darf",
+     "Frage"
+    ],
+    "correctSentence": "Darf ich Ihnen eine Frage stellen?"
+   },
+   "explanationAfterAnswerDE": "Dativ vor Akkusativ, Infinitiv am Ende.",
+   "explanationAfterAnswerFA": "Dativ قبل از Akkusativ، مصدر آخر جمله.",
+   "explanationAfterAnswerEN": "Dative before accusative, infinitive at the end."
   }
  ]
 }
