@@ -38,6 +38,7 @@ const grammatikContentFiles = <String>[
   // Skripte der Prüfungs-Decks: je Kapitel eine Lektion (2026-12-26).
   'assets/data/grammatik/redemittel-goethe-b2.json',
   'assets/data/grammatik/redemittel-oesd-b2.json',
+  'assets/data/grammatik/redemittel-oesd-c1.json',
 ];
 
 /// slug → GrammatikLektion (aus allen Content-Dateien gemerged).

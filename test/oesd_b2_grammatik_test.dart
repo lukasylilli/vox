@@ -2,7 +2,7 @@
 // geordnet, korrigiert und ergänzt — aber NICHTS gelöscht. Wächter: jede
 // deutsche Zeile des Wortlauts (docs/quellen/OESD_B2_SKRIPT.md) steht in
 // assets/data/redemittel_oesd_b2_grammar.json (als `de`, `original` oder
-// Überschrift `skript_titel`); Seite in fa und en ohne Fehler.
+// Überschrift `skript_titel`) und alles daraus in den Lektionen.
 import 'dart:convert';
 import 'dart:io';
 

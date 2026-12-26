@@ -254,7 +254,6 @@ class AppL10n {
       'sort_sentence'       : 'جمله را مرتب کن:',
       'play_piece'          : 'پخش قطعه',
       // Grammar screen titles
-      'oesd_c1_grammar_title'    : 'آموزش آزمون ÖSD C1',
       'gk_spezial': 'آموزش ویژه',
       'gk_abschnitte_n': '{n} بخش',
       'gk_niveau': 'سطح {n}',
@@ -1286,7 +1285,6 @@ class AppL10n {
       'sort_sentence'       : 'Sort the sentence:',
       'play_piece'          : 'Play clip',
       // Grammar screen titles
-      'oesd_c1_grammar_title'    : 'ÖSD C1 exam guide',
       'gk_spezial': 'Special lessons',
       'gk_abschnitte_n': 'Sections: {n}',
       'gk_niveau': 'Level {n}',

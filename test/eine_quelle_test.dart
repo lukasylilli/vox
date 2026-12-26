@@ -208,6 +208,7 @@ void main() {
         'assets/data/konnektoren_grammar.json',
         'assets/data/nvv_grammar.json',
         'assets/data/redemittel_goethe_b2_grammar.json',
+        'assets/data/redemittel_oesd_c1_grammar.json',
         'assets/data/redemittel_oesd_b2_grammar.json',
       };
       for (final d in dateien) {
@@ -266,7 +267,6 @@ void main() {
       }
       expect(mit, {
         'redemittel_1010_grammar.json',
-        'redemittel_oesd_c1_grammar.json',
       });
     });
   });

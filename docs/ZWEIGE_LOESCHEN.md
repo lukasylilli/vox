@@ -150,3 +150,4 @@
 - `temp/konn-nvv-grammatik` (2026-12-26 gemergt: Grammatik-Texte der Decks Satzkonnektoren und Nomen-Verb-Verbindungen)
 - `temp/goethe-b2-grammatik` (2026-12-26 gemergt: Grammatik-Lektionen des Decks Goethe B2 Redemittel)
 - `temp/oesd-b2-lektionen` (2026-12-26 gemergt: Grammatik-Lektionen des Decks ÖSD B2 Redemittel)
+- `temp/oesd-c1-lektionen` (2026-12-26 gemergt: Grammatik-Lektionen des Decks ÖSD C1 Redemittel)
