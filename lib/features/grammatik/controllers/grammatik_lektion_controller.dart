@@ -37,6 +37,7 @@ const grammatikContentFiles = <String>[
   'assets/data/grammatik/temporalsaetze.json',
   // Skripte der Prüfungs-Decks: je Kapitel eine Lektion (2026-12-26).
   'assets/data/grammatik/redemittel-goethe-b2.json',
+  'assets/data/grammatik/redemittel-oesd-b2.json',
 ];
 
 /// slug → GrammatikLektion (aus allen Content-Dateien gemerged).

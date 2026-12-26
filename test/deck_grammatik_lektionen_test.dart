@@ -44,6 +44,7 @@ const _decks = [
   'konnektoren',
   'nomen_verb_verbindungen',
   'redemittel_goethe_b2',
+  'redemittel_oesd_b2',
 ];
 
 /// Skript-Decks: je Kapitel eine Lektion. Die Redemittel selbst sind die
@@ -58,6 +59,7 @@ const _uebungenWachsen = {
   'konnektoren': 4,
   'nomen_verb_verbindungen': 4,
   'redemittel_goethe_b2': 1,
+  'redemittel_oesd_b2': 1,
 };
 
 Map<String, dynamic> _lies(String pfad) =>

@@ -100,12 +100,6 @@ const grammarTopics = <String, GrammarTopicMeta>{
     titleFa  : 'gt_kasus',
     assetPath: 'assets/data/kasus_grammar.json',
   ),
-  'redemittel_oesd_b2': GrammarTopicMeta(
-    titleDe  : 'ÖSD B2: Redemittel und Prüfung',
-    titleFa  : 'oesd_b2_grammar_title',
-    assetPath: 'assets/data/redemittel_oesd_b2_grammar.json',
-    deck     : 'redemittel_oesd_b2',
-  ),
   'redemittel_oesd_c1': GrammarTopicMeta(
     titleDe  : 'ÖSD C1: Redemittel und Prüfung',
     titleFa  : 'oesd_c1_grammar_title',

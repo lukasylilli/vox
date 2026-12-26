@@ -117,8 +117,9 @@ void main() {
           dativ.length);
       final oesd = grammatikFiltern(katalog,
           GrammatikFilter.leer.umschalten(GrammatikBereich.pruefung, 'oesd'));
-      expect(oesd.map((e) => e.slug),
-          ['redemittel-oesd-b2', 'redemittel-oesd-c1']);
+      // Je Kapitel der beiden ÖSD-Skripte eine Lektion (2026-12-26).
+      expect({for (final e in oesd) ...e.decks},
+          {'redemittel_oesd_b2', 'redemittel_oesd_c1'});
       expect(
           grammatikFiltern(katalog, GrammatikFilter.leer, suche: 'مجهول'),
           isNotEmpty);

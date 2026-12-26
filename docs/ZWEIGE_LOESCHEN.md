@@ -149,3 +149,4 @@
 - `temp/uebungen-satzkarten` (2026-12-26 gemergt: Satzkarten in Übungen und Beispiel-Hinweisen, Stufe 3)
 - `temp/konn-nvv-grammatik` (2026-12-26 gemergt: Grammatik-Texte der Decks Satzkonnektoren und Nomen-Verb-Verbindungen)
 - `temp/goethe-b2-grammatik` (2026-12-26 gemergt: Grammatik-Lektionen des Decks Goethe B2 Redemittel)
+- `temp/oesd-b2-grammatik` (2026-12-26 gemergt: Grammatik-Lektionen des Decks ÖSD B2 Redemittel)
