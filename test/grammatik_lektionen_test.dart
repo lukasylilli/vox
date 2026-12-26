@@ -164,7 +164,19 @@ void main() {
             reason: lek.slug);
         // Übung und Prüfung stehen auf der Startseite davor (Lukas
         // 2026-12-25), nie im Text: grammatik_ordner_test.dart.
-        expect(find.byType(VoxButton), findsNothing, reason: lek.slug);
+        // Einzig erlaubt: der Knopf für die deutsche Erklärung (Lukas
+        // 2026-12-26).
+        expect(
+            [
+              for (final b in tester.widgetList<VoxButton>(
+                  find.byType(VoxButton)))
+                if (b.label !=
+                    (sprache == 'fa'
+                        ? 'نمایش توضیح به آلمانی'
+                        : 'Show the explanation in German'))
+                  b.label,
+            ],
+            isEmpty, reason: lek.slug);
       }
     });
   }
