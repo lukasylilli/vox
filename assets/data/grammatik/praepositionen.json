@@ -5,22 +5,22 @@
   "lessons": [
    "praepositionen-akkusativ — حرف‌اضافه با Akkusativ",
    "praepositionen-dativ — حرف‌اضافه با Dativ",
-   "wechselpraepositionen — حرف‌های اضافه‌ی دوحالته: in die Küche – in der Küche",
+   "wechselpraepositionen — حرف‌های اضافه‌ی دوحالته",
    "praepositionen-genitiv — حرف‌اضافه با Genitiv",
    "lokale-temporale-praepositionen — حرف‌اضافهٔ مکانی و زمانی",
-   "wechselpraepositionen-sonderfaelle — Ich laufe im Park – ich laufe in den Park: نگاه دقیق‌تر به دوحالته‌ها",
-   "adjektiv-praep-erste — zufrieden mit، stolz auf، froh über: صفت با حرف اضافه",
-   "nomen-praep-erste — die Antwort auf، die Einladung zu، Angst vor: اسم با حرف اضافه",
-   "wortfamilie-praep-gleich — sich freuen über، die Freude über، froh über: یک خانواده، یک حرف اضافه",
-   "wortfamilie-praep-anders — sich interessieren für – das Interesse an: اینجا حرف اضافه عوض می‌شود",
+   "wechselpraepositionen-sonderfaelle — نگاه دقیق‌تر به دوحالته‌ها",
+   "adjektiv-praep-erste — صفت با حرف اضافه",
+   "nomen-praep-erste — اسم با حرف اضافه",
+   "wortfamilie-praep-gleich — یک خانواده، یک حرف اضافه",
+   "wortfamilie-praep-anders — اینجا حرف اضافه عوض می‌شود",
    "adjektiv-praep-gruppen — صفت‌ها در گروه‌ها: auf، über، für، mit، von، an، in، zu، bei",
    "nomen-praep-gruppen — اسم‌ها در گروه‌ها: auf، über، für، um، gegen، an، mit، von، nach، zu، vor",
-   "nomen-adjektiv-praep-dass — Worauf bist du stolz? Ich bin stolz darauf, dass …",
-   "nomen-adjektiv-praep-fehler — zufrieden mit، نه von: اشتباه‌های رایج در اسم و صفت",
-   "adjektiv-praep-stellung — mit dem Ergebnis zufrieden، der für Kinder geeignete Film: جای کلمه‌ها",
-   "nomen-praep-objekt — lieben – die Liebe zu: فعل حرف اضافه ندارد، اسم دارد",
-   "nomen-praep-nominalstil — die Angst der Kinder vor dem Hund: از جمله به عبارت اسمی",
-   "nomen-adjektiv-praep-gehoben — misstrauisch gegenüber، Anspruch auf، arm an: زبان رسمی"
+   "nomen-adjektiv-praep-dass — سؤال، darauf و جمله‌ی dass با اسم و صفت",
+   "nomen-adjektiv-praep-fehler — اشتباه‌های رایج در اسم و صفت",
+   "adjektiv-praep-stellung — جای کلمه‌ها",
+   "nomen-praep-objekt — فعل حرف اضافه ندارد، اسم دارد",
+   "nomen-praep-nominalstil — از جمله به عبارت اسمی",
+   "nomen-adjektiv-praep-gehoben — زبان رسمی"
   ]
  },
  "lessons": [
@@ -43,8 +43,65 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Diese Präpositionen verlangen immer den Akkusativ: für, durch, gegen, ohne, um, entlang (nachgestellt).",
-     "bodyFA": "این حروف‌اضافه همیشه به Akkusativ نیاز دارند: für، durch، gegen، ohne، um، entlang (پس از اسم می‌آید).",
-     "bodyEN": "These prepositions always require the accusative: für, durch, gegen, ohne, um, entlang (placed after the noun)."
+     "teile": [
+      {
+       "fa": "بعد از این حرف‌های اضافه همیشه Akkusativ می‌آید:",
+       "en": "These prepositions always take the accusative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "für",
+         "fa": "برای",
+         "en": "for"
+        },
+        {
+         "de": "durch",
+         "fa": "از میان",
+         "en": "through"
+        },
+        {
+         "de": "gegen",
+         "fa": "مخالفِ، به",
+         "en": "against"
+        },
+        {
+         "de": "ohne",
+         "fa": "بدون",
+         "en": "without"
+        },
+        {
+         "de": "um",
+         "fa": "دورِ، ساعتِ",
+         "en": "around, at (time)"
+        },
+        {
+         "de": "entlang",
+         "fa": "در طولِ",
+         "en": "along"
+        }
+       ]
+      },
+      {
+       "de": "Das Geschenk ist **für meinen** Bruder.",
+       "fa": "هدیه برای برادرم است.",
+       "en": "The present is for my brother."
+      },
+      {
+       "de": "Wir gehen **durch den** Park.",
+       "fa": "از میان پارک می‌رویم.",
+       "en": "We walk through the park."
+      },
+      {
+       "fa": "کلمه‌ی entlang بعد از اسم می‌آید:",
+       "en": "entlang comes after the noun:"
+      },
+      {
+       "de": "Wir gehen **den Fluss entlang**.",
+       "fa": "در طول رودخانه راه می‌رویم.",
+       "en": "We walk along the river."
+      }
+     ]
     }
    ],
    "examples": [
@@ -116,8 +173,66 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Diese Präpositionen verlangen immer den Dativ: aus, bei, mit, nach, seit, von, zu, gegenüber.",
-     "bodyFA": "این حروف‌اضافه همیشه به Dativ نیاز دارند: aus، bei، mit، nach، seit، von، zu، gegenüber.",
-     "bodyEN": "These prepositions always require the dative: aus, bei, mit, nach, seit, von, zu, gegenüber."
+     "teile": [
+      {
+       "fa": "بعد از این حرف‌های اضافه همیشه Dativ می‌آید:",
+       "en": "These prepositions always take the dative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "aus",
+         "fa": "از (داخل)",
+         "en": "out of, from"
+        },
+        {
+         "de": "bei",
+         "fa": "پیشِ، نزدِ",
+         "en": "at, near"
+        },
+        {
+         "de": "mit",
+         "fa": "با",
+         "en": "with"
+        },
+        {
+         "de": "nach",
+         "fa": "بعد از، به",
+         "en": "after, to"
+        },
+        {
+         "de": "seit",
+         "fa": "از (زمان)",
+         "en": "since, for"
+        },
+        {
+         "de": "von",
+         "fa": "از",
+         "en": "from, of"
+        },
+        {
+         "de": "zu",
+         "fa": "به، پیشِ",
+         "en": "to"
+        },
+        {
+         "de": "gegenüber",
+         "fa": "روبه‌روی",
+         "en": "opposite"
+        }
+       ]
+      },
+      {
+       "de": "Ich fahre **mit dem** Bus.",
+       "fa": "با اتوبوس می‌روم.",
+       "en": "I go by bus."
+      },
+      {
+       "de": "Sie wohnt **bei ihrer** Tante.",
+       "fa": "پیش خاله‌اش زندگی می‌کند.",
+       "en": "She lives with her aunt."
+      }
+     ]
     }
    ],
    "examples": [
@@ -174,8 +289,8 @@
    "id": "wechselpraepositionen",
    "slug": "wechselpraepositionen",
    "titleDE": "Wechselpräpositionen: in die Küche – in der Küche",
-   "titleFA": "حرف‌های اضافه‌ی دوحالته: in die Küche – in der Küche",
-   "titleEN": "Two-Way Prepositions: in die Küche – in der Küche",
+   "titleFA": "حرف‌های اضافه‌ی دوحالته",
+   "titleEN": "Two-Way Prepositions",
    "levels": [
     "A2"
    ],
@@ -188,8 +303,26 @@
      "headingFA": "قاعده: wohin در مقابل wo",
      "headingEN": "Rule: wohin vs. wo",
      "bodyDE": "Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen) stehen mit Akkusativ bei einem Ziel ('Wohin?') und mit Dativ bei einem Ort ('Wo?').",
-     "bodyFA": "حرف‌های اضافه‌ی دوحالته (an، auf، hinter، in، neben، über، unter، vor، zwischen) برای مقصد («به کجا؟» Wohin?) با Akkusativ و برای مکان («کجا؟» Wo?) با Dativ می‌آیند.",
-     "bodyEN": "Two-way prepositions (an, auf, hinter, in, neben, über, unter, vor, zwischen) take the accusative for a destination ('where to?') and the dative for a location ('where?')."
+     "teile": [
+      {
+       "fa": "حرف‌های اضافه‌ی دوحالته این نُه تا هستند: an، auf، hinter، in، neben، über، unter، vor، zwischen.",
+       "en": "There are nine two-way prepositions: an, auf, hinter, in, neben, über, unter, vor, zwischen."
+      },
+      {
+       "analyse": [
+        {
+         "de": "Wohin?",
+         "fa": "به کجا؟ مقصد: Akkusativ",
+         "en": "where to? Destination: accusative"
+        },
+        {
+         "de": "Wo?",
+         "fa": "کجا؟ مکان: Dativ",
+         "en": "where? Location: dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -197,8 +330,22 @@
      "headingFA": "Wohin? رفتن به جای تازه",
      "headingEN": "Wohin? To a new place",
      "bodyDE": "Vorher war die Person oder die Sache nicht dort: Sie geht in die Küche. Ich stelle den Koffer neben das Bett. Hier ändert sich der Ort ⇒ Akkusativ.",
-     "bodyFA": "آن آدم یا چیز قبلاً آنجا نبود و جایش عوض می‌شود ⇐ Akkusativ: Sie geht in die Küche. (به آشپزخانه می‌رود.) Ich stelle den Koffer neben das Bett. (چمدان را کنار تخت می‌گذارم.)",
-     "bodyEN": "The person or thing was not there before: Sie geht in die Küche. (She goes into the kitchen.) Ich stelle den Koffer neben das Bett. (I put the suitcase next to the bed.) The place changes ⇒ accusative."
+     "teile": [
+      {
+       "fa": "آن آدم یا چیز قبلاً آنجا نبود و جایش عوض می‌شود. پس Akkusativ می‌آید:",
+       "en": "The person or thing was not there before and changes place. So the accusative follows:"
+      },
+      {
+       "de": "Sie geht **in die** Küche.",
+       "fa": "به آشپزخانه می‌رود.",
+       "en": "She goes into the kitchen."
+      },
+      {
+       "de": "Ich stelle den Koffer **neben das** Bett.",
+       "fa": "چمدان را کنار تخت می‌گذارم.",
+       "en": "I put the suitcase next to the bed."
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -206,8 +353,22 @@
      "headingFA": "Wo? از قبل آنجاست",
      "headingEN": "Wo? It is already there",
      "bodyDE": "Der Ort bleibt gleich: Sie kocht in der Küche. Der Koffer steht neben dem Bett. ⇒ Dativ.",
-     "bodyFA": "جا همان می‌ماند ⇐ Dativ: Sie kocht in der Küche. (در آشپزخانه آشپزی می‌کند.) Der Koffer steht neben dem Bett. (چمدان کنار تخت است.)",
-     "bodyEN": "The place stays the same: Sie kocht in der Küche. (She is cooking in the kitchen.) Der Koffer steht neben dem Bett. (The suitcase is next to the bed.) ⇒ dative."
+     "teile": [
+      {
+       "fa": "جا همان می‌ماند. پس Dativ می‌آید:",
+       "en": "The place stays the same. So the dative follows:"
+      },
+      {
+       "de": "Sie kocht **in der** Küche.",
+       "fa": "در آشپزخانه آشپزی می‌کند.",
+       "en": "She cooks in the kitchen."
+      },
+      {
+       "de": "Der Koffer steht **neben dem** Bett.",
+       "fa": "چمدان کنار تخت است.",
+       "en": "The suitcase is next to the bed."
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -215,8 +376,56 @@
      "headingFA": "شکل‌های کوتاه: ins، im، ans، am",
      "headingEN": "Short forms: ins, im, ans, am",
      "bodyDE": "in + das = ins, in + dem = im, an + das = ans, an + dem = am: Wir gehen ins Kino. Wir sitzen im Kino. Wir fahren ans Meer. Wir sind am Meer.",
-     "bodyFA": "in + das = ins، in + dem = im، an + das = ans، an + dem = am. مثال: Wir gehen ins Kino. (می‌رویم سینما.) Wir sitzen im Kino. (در سینما نشسته‌ایم.) Wir fahren ans Meer. (می‌رویم دریا.) Wir sind am Meer. (کنار دریا هستیم.)",
-     "bodyEN": "in + das = ins, in + dem = im, an + das = ans, an + dem = am: Wir gehen ins Kino. (We're going to the cinema.) Wir sitzen im Kino. (We're sitting in the cinema.) Wir fahren ans Meer. (We're going to the seaside.) Wir sind am Meer. (We're at the seaside.)"
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "ins",
+         "fa": "in + das",
+         "en": "in + das"
+        },
+        {
+         "de": "im",
+         "fa": "in + dem",
+         "en": "in + dem"
+        },
+        {
+         "de": "ans",
+         "fa": "an + das",
+         "en": "an + das"
+        },
+        {
+         "de": "am",
+         "fa": "an + dem",
+         "en": "an + dem"
+        }
+       ]
+      },
+      {
+       "fa": "مثال:",
+       "en": "Examples:"
+      },
+      {
+       "de": "Wir gehen **ins** Kino.",
+       "fa": "می‌رویم سینما.",
+       "en": "We're going to the cinema."
+      },
+      {
+       "de": "Wir sitzen **im** Kino.",
+       "fa": "در سینما نشسته‌ایم.",
+       "en": "We're sitting in the cinema."
+      },
+      {
+       "de": "Wir fahren **ans** Meer.",
+       "fa": "می‌رویم دریا.",
+       "en": "We're going to the seaside."
+      },
+      {
+       "de": "Wir sind **am** Meer.",
+       "fa": "کنار دریا هستیم.",
+       "en": "We're at the seaside."
+      }
+     ]
     },
     {
      "id": "block-5",
@@ -224,8 +433,24 @@
      "headingFA": "فقط همین نُه تا",
      "headingEN": "Only these nine",
      "bodyDE": "Die Regel Wo/Wohin gilt nicht für andere Präpositionen. 'zu', 'aus', 'bei', 'von', 'nach' haben immer Dativ, 'für', 'durch', 'gegen', 'ohne', 'um' immer Akkusativ: Ich gehe zum Arzt. (Wohin? – aber Dativ)",
-     "bodyFA": "قانون Wo/Wohin برای حرف‌های اضافه‌ی دیگر نیست. zu، aus، bei، von، nach همیشه Dativ و für، durch، gegen، ohne، um همیشه Akkusativ دارند: Ich gehe zum Arzt. (پیش دکتر می‌روم؛ سؤال Wohin? است، ولی zu همیشه Dativ می‌گیرد.)",
-     "bodyEN": "The Wo/Wohin rule is not for other prepositions. 'zu', 'aus', 'bei', 'von', 'nach' always take the dative, 'für', 'durch', 'gegen', 'ohne', 'um' always the accusative: Ich gehe zum Arzt. (I'm going to the doctor; the question is Wohin?, but it is still dative.)"
+     "teile": [
+      {
+       "fa": "قانون Wo/Wohin برای حرف‌های اضافه‌ی دیگر نیست. zu، aus، bei، von، nach همیشه Dativ و für، durch، gegen، ohne، um همیشه Akkusativ دارند:",
+       "en": "The Wo/Wohin rule is not for other prepositions. 'zu', 'aus', 'bei', 'von', 'nach' always take the dative, 'für', 'durch', 'gegen', 'ohne', 'um' always the accusative:"
+      },
+      {
+       "de": "Ich gehe **zum** Arzt.",
+       "fa": "پیش دکتر می‌روم.",
+       "en": "I'm going to the doctor.",
+       "analyse": [
+        {
+         "de": "zum",
+         "fa": "سؤال Wohin? است، ولی zu همیشه Dativ می‌گیرد",
+         "en": "the question is Wohin?, but zu always takes the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -432,8 +657,60 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Diese Präpositionen verlangen den Genitiv, meist in formeller Sprache: wegen, trotz, während, statt, außerhalb, innerhalb. In der Umgangssprache wird oft der Dativ verwendet.",
-     "bodyFA": "این حروف‌اضافه به Genitiv نیاز دارند، معمولاً در زبان رسمی: wegen، trotz، während، statt، außerhalb، innerhalb. در گفتار روزمره اغلب از Dativ استفاده می‌شود.",
-     "bodyEN": "These prepositions require the genitive, mostly in formal language: wegen, trotz, während, statt, außerhalb, innerhalb. In colloquial speech, the dative is often used instead."
+     "teile": [
+      {
+       "fa": "بعد از این حرف‌های اضافه Genitiv می‌آید، بیشتر در زبان رسمی:",
+       "en": "These prepositions take the genitive, mostly in formal language:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "wegen",
+         "fa": "به خاطرِ",
+         "en": "because of"
+        },
+        {
+         "de": "trotz",
+         "fa": "با وجودِ",
+         "en": "despite"
+        },
+        {
+         "de": "während",
+         "fa": "در طولِ",
+         "en": "during"
+        },
+        {
+         "de": "statt",
+         "fa": "به‌جای",
+         "en": "instead of"
+        },
+        {
+         "de": "außerhalb",
+         "fa": "بیرونِ",
+         "en": "outside"
+        },
+        {
+         "de": "innerhalb",
+         "fa": "داخلِ",
+         "en": "inside, within"
+        }
+       ]
+      },
+      {
+       "de": "**Wegen des** Wetters bleiben wir zu Hause.",
+       "fa": "به خاطر هوا در خانه می‌مانیم.",
+       "en": "Because of the weather we're staying at home."
+      },
+      {
+       "de": "**Trotz des** Regens gehen wir spazieren.",
+       "fa": "با وجود باران به پیاده‌روی می‌رویم.",
+       "en": "Despite the rain we go for a walk."
+      },
+      {
+       "fa": "در گفت‌وگو خیلی وقت‌ها به‌جایش Dativ می‌شنوی.",
+       "en": "In conversation you often hear the dative instead."
+      }
+     ]
     }
    ],
    "examples": [
@@ -504,8 +781,83 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Manche Präpositionen zeigen speziell Ort (in, an, bei, nach, zu) oder Zeit (an, in, um, seit, bis) an. Die Bedeutung kann je nach Kontext unterschiedlich sein — z.B. 'in' für geschlossene Räume/Zeiträume, 'an' für Flächen/Tage.",
-     "bodyFA": "برخی حروف‌اضافه به‌طور خاص مکان (in، an، bei، nach، zu) یا زمان (an، in، um، seit، bis) را نشان می‌دهند. معنا بسته به بافت متفاوت است — مثلاً «in» برای فضاهای بسته/بازه‌های زمانی، «an» برای سطوح/روزها.",
-     "bodyEN": "Some prepositions specifically indicate place (in, an, bei, nach, zu) or time (an, in, um, seit, bis). The meaning can vary by context — e.g., 'in' for enclosed spaces/time periods, 'an' for surfaces/days."
+     "teile": [
+      {
+       "fa": "بعضی حرف‌های اضافه هم برای مکان می‌آیند و هم برای زمان. معنی از متن معلوم می‌شود:",
+       "en": "Some prepositions are used for both place and time. The context shows the meaning:"
+      },
+      {
+       "de": "Wir sind **im** Haus.",
+       "fa": "داخل خانه‌ایم.",
+       "en": "We are in the house.",
+       "analyse": [
+        {
+         "de": "in",
+         "fa": "مکان: فضای بسته",
+         "en": "place: an enclosed space"
+        }
+       ]
+      },
+      {
+       "de": "**Im** Sommer ist es heiß.",
+       "fa": "تابستان هوا گرم است.",
+       "en": "It is hot in summer.",
+       "analyse": [
+        {
+         "de": "in",
+         "fa": "زمان: ماه، فصل",
+         "en": "time: month, season"
+        }
+       ]
+      },
+      {
+       "de": "Das Bild hängt **an der** Wand.",
+       "fa": "تابلو به دیوار است.",
+       "en": "The picture is on the wall.",
+       "analyse": [
+        {
+         "de": "an",
+         "fa": "مکان: سطح",
+         "en": "place: a surface"
+        }
+       ]
+      },
+      {
+       "de": "**Am** Montag habe ich frei.",
+       "fa": "دوشنبه تعطیلم.",
+       "en": "I'm off on Monday.",
+       "analyse": [
+        {
+         "de": "an",
+         "fa": "زمان: روز",
+         "en": "time: a day"
+        }
+       ]
+      },
+      {
+       "fa": "فقط برای زمان:",
+       "en": "For time only:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "um acht Uhr",
+         "fa": "ساعت هشت",
+         "en": "at eight o'clock"
+        },
+        {
+         "de": "seit Mai",
+         "fa": "از ماه مه",
+         "en": "since May"
+        },
+        {
+         "de": "bis Freitag",
+         "fa": "تا جمعه",
+         "en": "until Friday"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -621,8 +973,8 @@
    "id": "wechselpraepositionen-sonderfaelle",
    "slug": "wechselpraepositionen-sonderfaelle",
    "titleDE": "Ich laufe im Park – ich laufe in den Park: Wechselpräpositionen genauer",
-   "titleFA": "Ich laufe im Park – ich laufe in den Park: نگاه دقیق‌تر به دوحالته‌ها",
-   "titleEN": "Ich laufe im Park – ich laufe in den Park: A Closer Look",
+   "titleFA": "نگاه دقیق‌تر به دوحالته‌ها",
+   "titleEN": "A Closer Look",
    "levels": [
     "B1"
    ],
@@ -635,8 +987,36 @@
      "headingFA": "حرکت همیشه Akkusativ نیست",
      "headingEN": "Movement is not always accusative",
      "bodyDE": "Wichtig ist das Ziel, nicht die Bewegung. Ich laufe im Park. = Ich bin die ganze Zeit dort ⇒ Dativ. Ich laufe in den Park. = Ich war vorher nicht dort ⇒ Akkusativ.",
-     "bodyFA": "مهم مقصد است، نه خود حرکت. Ich laufe im Park. (در پارک می‌دوم؛ تمام مدت همان‌جا هستم ⇐ Dativ) Ich laufe in den Park. (می‌دوم و وارد پارک می‌شوم؛ قبلاً آنجا نبودم ⇐ Akkusativ)",
-     "bodyEN": "What matters is the destination, not the movement. Ich laufe im Park. (I'm running in the park; I am there the whole time ⇒ dative.) Ich laufe in den Park. (I'm running into the park; I wasn't there before ⇒ accusative.)"
+     "teile": [
+      {
+       "fa": "مهم مقصد است، نه خود حرکت.",
+       "en": "What matters is the destination, not the movement."
+      },
+      {
+       "de": "Ich laufe **im** Park.",
+       "fa": "در پارک می‌دوم.",
+       "en": "I'm running in the park.",
+       "analyse": [
+        {
+         "de": "im",
+         "fa": "تمام مدت همان‌جا هستم: Dativ",
+         "en": "I am there the whole time: dative"
+        }
+       ]
+      },
+      {
+       "de": "Ich laufe **in den** Park.",
+       "fa": "می‌دوم و وارد پارک می‌شوم.",
+       "en": "I'm running into the park.",
+       "analyse": [
+        {
+         "de": "in den",
+         "fa": "قبلاً آنجا نبودم: Akkusativ",
+         "en": "I wasn't there before: accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -644,8 +1024,27 @@
      "headingFA": "ankommen، landen، parken: با Dativ",
      "headingEN": "ankommen, landen, parken: dative",
      "bodyDE": "Bei diesen Verben fragt man auf Deutsch Wo?, nicht Wohin?: Wir sind am Bahnhof angekommen. Das Flugzeug landet auf dem Wasser. Ich parke vor dem Haus.",
-     "bodyFA": "در آلمانی با این فعل‌ها Wo? می‌پرسند، نه Wohin?، پس Dativ می‌آید: Wir sind am Bahnhof angekommen. (به ایستگاه رسیدیم.) Das Flugzeug landet auf dem Wasser. (هواپیما روی آب می‌نشیند.) Ich parke vor dem Haus. (جلوی خانه پارک می‌کنم.)",
-     "bodyEN": "With these verbs German asks Wo?, not Wohin?: Wir sind am Bahnhof angekommen. (We arrived at the station.) Das Flugzeug landet auf dem Wasser. (The plane lands on the water.) Ich parke vor dem Haus. (I park in front of the house.)"
+     "teile": [
+      {
+       "fa": "در آلمانی با این فعل‌ها Wo? می‌پرسند، نه Wohin?، پس Dativ می‌آید:",
+       "en": "With these verbs German asks Wo?, not Wohin?:"
+      },
+      {
+       "de": "Wir sind **am** Bahnhof **angekommen**.",
+       "fa": "به ایستگاه رسیدیم.",
+       "en": "We have arrived at the station."
+      },
+      {
+       "de": "Das Flugzeug landet **auf dem** Wasser.",
+       "fa": "هواپیما روی آب می‌نشیند.",
+       "en": "The plane lands on the water."
+      },
+      {
+       "de": "Ich parke **vor dem** Haus.",
+       "fa": "جلوی خانه پارک می‌کنم.",
+       "en": "I park in front of the house."
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -653,8 +1052,59 @@
      "headingFA": "زمان: an، in، vor، zwischen + Dativ",
      "headingEN": "Time: an, in, vor, zwischen + dative",
      "bodyDE": "Auf die Frage Wann? steht Dativ: am Montag, in der Nacht, in einer Woche, vor dem Essen, vor einem Jahr, zwischen den Feiertagen. Nur 'über' hat Akkusativ: über das Wochenende (= übers Wochenende).",
-     "bodyFA": "در جواب Wann? (کی؟) Dativ می‌آید: am Montag، in der Nacht، in einer Woche (یک هفته‌ی دیگر)، vor dem Essen، vor einem Jahr (یک سال پیش)، zwischen den Feiertagen. فقط über با Akkusativ است: über das Wochenende (در طول آخر هفته؛ کوتاهش übers Wochenende).",
-     "bodyEN": "To answer Wann? the dative is used: am Montag, in der Nacht, in einer Woche (in a week's time), vor dem Essen, vor einem Jahr (a year ago), zwischen den Feiertagen. Only 'über' takes the accusative: über das Wochenende (over the weekend; short: übers Wochenende)."
+     "teile": [
+      {
+       "fa": "در جواب Wann? (کی؟) Dativ می‌آید:",
+       "en": "The answer to Wann? (when?) is in the dative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "am Montag",
+         "fa": "دوشنبه",
+         "en": "on Monday"
+        },
+        {
+         "de": "in der Nacht",
+         "fa": "شب",
+         "en": "at night"
+        },
+        {
+         "de": "in einer Woche",
+         "fa": "یک هفته‌ی دیگر",
+         "en": "in a week"
+        },
+        {
+         "de": "vor dem Essen",
+         "fa": "قبل از غذا",
+         "en": "before the meal"
+        },
+        {
+         "de": "vor einem Jahr",
+         "fa": "یک سال پیش",
+         "en": "a year ago"
+        },
+        {
+         "de": "zwischen den Feiertagen",
+         "fa": "بین دو تعطیلی",
+         "en": "between the holidays"
+        }
+       ]
+      },
+      {
+       "fa": "فقط über با Akkusativ است:",
+       "en": "Only über takes the accusative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "über das Wochenende",
+         "fa": "در طول آخر هفته (کوتاه: übers Wochenende)",
+         "en": "over the weekend (short: übers Wochenende)"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -662,8 +1112,36 @@
      "headingFA": "ترکیب‌های ثابت: Wo/Wohin کمکی نمی‌کند",
      "headingEN": "Fixed combinations: Wo/Wohin does not help",
      "bodyDE": "Bei Verben mit fester Präposition muss man den Kasus lernen: warten auf + Akkusativ: Ich warte auf den Bus. teilnehmen an + Dativ: Sie nimmt an dem Kurs teil.",
-     "bodyFA": "در فعل‌هایی که حرف اضافه‌ی ثابت دارند، حالت را باید همراه فعل یاد گرفت: warten auf + Akkusativ: Ich warte auf den Bus. (منتظر اتوبوسم.) teilnehmen an + Dativ: Sie nimmt an dem Kurs teil. (در کلاس شرکت می‌کند.)",
-     "bodyEN": "With verbs that have a fixed preposition you have to learn the case: warten auf + accusative: Ich warte auf den Bus. (I'm waiting for the bus.) teilnehmen an + dative: Sie nimmt an dem Kurs teil. (She is taking part in the course.)"
+     "teile": [
+      {
+       "fa": "در فعل‌هایی که حرف اضافه‌ی ثابت دارند، حالت را باید همراه فعل یاد گرفت:",
+       "en": "With verbs that have a fixed preposition, learn the case together with the verb:"
+      },
+      {
+       "de": "Ich **warte auf** den Bus.",
+       "fa": "منتظر اتوبوسم.",
+       "en": "I'm waiting for the bus.",
+       "analyse": [
+        {
+         "de": "warten auf",
+         "fa": "با Akkusativ",
+         "en": "with the accusative"
+        }
+       ]
+      },
+      {
+       "de": "Sie **nimmt an** dem Kurs **teil**.",
+       "fa": "در کلاس شرکت می‌کند.",
+       "en": "She takes part in the course.",
+       "analyse": [
+        {
+         "de": "teilnehmen an",
+         "fa": "با Dativ",
+         "en": "with the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -801,8 +1279,8 @@
    "id": "adjektiv-praep-erste",
    "slug": "adjektiv-praep-erste",
    "titleDE": "zufrieden mit, stolz auf, froh über: Adjektive mit Präposition",
-   "titleFA": "zufrieden mit، stolz auf، froh über: صفت با حرف اضافه",
-   "titleEN": "zufrieden mit, stolz auf, froh über: Adjectives with Prepositions",
+   "titleFA": "صفت با حرف اضافه",
+   "titleEN": "Adjectives with Prepositions",
    "levels": [
     "A2"
    ],
@@ -815,8 +1293,40 @@
      "headingFA": "sein + صفت + حرف اضافه",
      "headingEN": "sein + adjective + preposition",
      "bodyDE": "Auch Adjektive haben oft eine feste Präposition: zufrieden mit, stolz auf, froh über. Lerne Adjektiv und Präposition zusammen: Ich bin zufrieden mit meiner Arbeit.",
-     "bodyFA": "صفت‌ها هم خیلی وقت‌ها حرف اضافه‌ی ثابت دارند: zufrieden mit (راضی از)، stolz auf (مفتخر به)، froh über (خوشحال از). صفت و حرف اضافه را با هم یاد بگیر: Ich bin zufrieden mit meiner Arbeit. (از کارم راضی‌ام.)",
-     "bodyEN": "Adjectives often have a fixed preposition too: zufrieden mit (satisfied with), stolz auf (proud of), froh über (glad about). Learn adjective and preposition together: Ich bin zufrieden mit meiner Arbeit. (I'm satisfied with my work.)"
+     "teile": [
+      {
+       "fa": "صفت‌ها هم خیلی وقت‌ها حرف اضافه‌ی ثابت دارند:",
+       "en": "Adjectives often have a fixed preposition too:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "zufrieden mit",
+         "fa": "راضی از",
+         "en": "satisfied with"
+        },
+        {
+         "de": "stolz auf",
+         "fa": "مفتخر به",
+         "en": "proud of"
+        },
+        {
+         "de": "froh über",
+         "fa": "خوشحال از",
+         "en": "glad about"
+        }
+       ]
+      },
+      {
+       "fa": "صفت و حرف اضافه را با هم یاد بگیر:",
+       "en": "Learn adjective and preposition together:"
+      },
+      {
+       "de": "Ich bin **zufrieden mit** meiner Arbeit.",
+       "fa": "از کارم راضی‌ام.",
+       "en": "I'm satisfied with my work."
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -824,8 +1334,59 @@
      "headingFA": "Akkusativ یا Dativ؟",
      "headingEN": "Accusative or dative?",
      "bodyDE": "Nach auf, über und für steht bei diesen Adjektiven der Akkusativ: stolz auf den Sohn, dankbar für den Tipp. Nach mit und von steht der Dativ: zufrieden mit dem Hotel. Auch interessiert an hat den Dativ: interessiert an dem Haus. verliebt in hat den Akkusativ: verliebt in den Nachbarn.",
-     "bodyFA": "در این صفت‌ها بعد از auf، über و für حالت Akkusativ می‌آید: stolz auf den Sohn، dankbar für den Tipp. بعد از mit و von حالت Dativ می‌آید: zufrieden mit dem Hotel. interessiert an هم Dativ می‌گیرد: interessiert an dem Haus. ولی verliebt in حالت Akkusativ دارد: verliebt in den Nachbarn.",
-     "bodyEN": "With these adjectives auf, über and für take the accusative: stolz auf den Sohn, dankbar für den Tipp. mit and von take the dative: zufrieden mit dem Hotel. interessiert an also takes the dative: interessiert an dem Haus. verliebt in takes the accusative: verliebt in den Nachbarn."
+     "teile": [
+      {
+       "fa": "در این صفت‌ها بعد از auf، über و für حالت Akkusativ می‌آید:",
+       "en": "With these adjectives auf, über and für take the accusative:"
+      },
+      {
+       "de": "Er ist stolz **auf den** Sohn.",
+       "fa": "او به پسر افتخار می‌کند.",
+       "en": "He is proud of the son."
+      },
+      {
+       "de": "Ich bin dankbar **für den** Tipp.",
+       "fa": "برای راهنمایی سپاسگزارم.",
+       "en": "I am grateful for the tip."
+      },
+      {
+       "fa": "بعد از mit و von حالت Dativ می‌آید:",
+       "en": "mit and von take the dative:"
+      },
+      {
+       "de": "Wir sind zufrieden **mit dem** Hotel.",
+       "fa": "از هتل راضی هستیم.",
+       "en": "We are satisfied with the hotel."
+      },
+      {
+       "fa": "دو صفت مهم دیگر:",
+       "en": "Two more important adjectives:"
+      },
+      {
+       "de": "Sie ist **an dem** Haus **interessiert**.",
+       "fa": "او به آن خانه علاقه‌مند است.",
+       "en": "She is interested in the house.",
+       "analyse": [
+        {
+         "de": "interessiert an",
+         "fa": "Dativ می‌گیرد",
+         "en": "takes the dative"
+        }
+       ]
+      },
+      {
+       "de": "Sie ist **in den** Nachbarn **verliebt**.",
+       "fa": "او عاشق مرد همسایه است.",
+       "en": "She is in love with the neighbour.",
+       "analyse": [
+        {
+         "de": "verliebt in",
+         "fa": "Akkusativ می‌گیرد",
+         "en": "takes the accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -833,8 +1394,36 @@
      "headingFA": "از فارسی ترجمه نکن",
      "headingEN": "Do not translate from your language",
      "bodyDE": "zufrieden mit (nicht: von), böse auf (nicht: von), verliebt in (nicht: mit). Beispiel: Bist du böse auf mich?",
-     "bodyFA": "در فارسی می‌گوییم «راضی از»، «عصبانی از» و «عاشقِ»، ولی در آلمانی: zufrieden mit (نه von)، böse auf (نه von)، verliebt in (نه mit). مثال: Bist du böse auf mich? (از من عصبانی هستی؟)",
-     "bodyEN": "The preposition is often a surprise: böse auf (angry with), stolz auf (proud of), verliebt in (in love with). Example: Bist du böse auf mich? (Are you angry with me?)"
+     "teile": [
+      {
+       "fa": "در فارسی می‌گوییم «راضی از»، «عصبانی از» و «عاشقِ». در آلمانی حرف اضافه‌ی دیگری می‌آید:",
+       "en": "The preposition is often a surprise. In German it is:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "zufrieden mit",
+         "fa": "راضی از (نه von)",
+         "en": "satisfied with"
+        },
+        {
+         "de": "böse auf",
+         "fa": "عصبانی از (نه von)",
+         "en": "angry with"
+        },
+        {
+         "de": "verliebt in",
+         "fa": "عاشقِ (نه mit)",
+         "en": "in love with"
+        }
+       ]
+      },
+      {
+       "de": "Bist du **böse auf** mich?",
+       "fa": "از من عصبانی هستی؟",
+       "en": "Are you angry with me?"
+      }
+     ]
     }
    ],
    "examples": [
@@ -1010,8 +1599,8 @@
    "id": "nomen-praep-erste",
    "slug": "nomen-praep-erste",
    "titleDE": "die Antwort auf, die Einladung zu, Angst vor: Nomen mit Präposition",
-   "titleFA": "die Antwort auf، die Einladung zu، Angst vor: اسم با حرف اضافه",
-   "titleEN": "die Antwort auf, die Einladung zu, Angst vor: Nouns with Prepositions",
+   "titleFA": "اسم با حرف اضافه",
+   "titleEN": "Nouns with Prepositions",
    "levels": [
     "A2"
    ],
@@ -1024,8 +1613,35 @@
      "headingFA": "اسم + حرف اضافه",
      "headingEN": "Noun + preposition",
      "bodyDE": "Auch Nomen haben feste Präpositionen: die Antwort auf die Frage, die Einladung zur Party, die Angst vor dem Hund. Die Präposition steht direkt nach dem Nomen.",
-     "bodyFA": "اسم‌ها هم حرف اضافه‌ی ثابت دارند: die Antwort auf die Frage (جواب سؤال)، die Einladung zur Party (دعوت به مهمانی)، die Angst vor dem Hund (ترس از سگ). حرف اضافه درست بعد از اسم می‌آید.",
-     "bodyEN": "Nouns have fixed prepositions too: die Antwort auf die Frage (the answer to the question), die Einladung zur Party (the invitation to the party), die Angst vor dem Hund (the fear of the dog). The preposition comes right after the noun."
+     "teile": [
+      {
+       "fa": "اسم‌ها هم حرف اضافه‌ی ثابت دارند:",
+       "en": "Nouns have fixed prepositions too:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Antwort auf die Frage",
+         "fa": "جواب سؤال",
+         "en": "the answer to the question"
+        },
+        {
+         "de": "die Einladung zur Party",
+         "fa": "دعوت به مهمانی",
+         "en": "the invitation to the party"
+        },
+        {
+         "de": "die Angst vor dem Hund",
+         "fa": "ترس از سگ",
+         "en": "the fear of the dog"
+        }
+       ]
+      },
+      {
+       "fa": "حرف اضافه درست بعد از اسم می‌آید.",
+       "en": "The preposition comes right after the noun."
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -1033,8 +1649,36 @@
      "headingFA": "معمولاً مثل فعل",
      "headingEN": "Often the same as the verb",
      "bodyDE": "Kennst du das Verb, kennst du oft auch das Nomen: antworten auf ⇒ die Antwort auf, einladen zu ⇒ die Einladung zu, träumen von ⇒ der Traum von, bitten um ⇒ die Bitte um.",
-     "bodyFA": "اگر فعل را بلدی، معمولاً اسم را هم بلدی: antworten auf ⇐ die Antwort auf (جواب)، einladen zu ⇐ die Einladung zu (دعوت)، träumen von ⇐ der Traum von (رؤیا)، bitten um ⇐ die Bitte um (خواهش).",
-     "bodyEN": "If you know the verb, you often know the noun: antworten auf ⇒ die Antwort auf (answer), einladen zu ⇒ die Einladung zu (invitation), träumen von ⇒ der Traum von (dream), bitten um ⇒ die Bitte um (request)."
+     "teile": [
+      {
+       "fa": "اگر فعل را بلدی، معمولاً اسم را هم بلدی:",
+       "en": "If you know the verb, you often know the noun:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "antworten auf · die Antwort auf",
+         "fa": "جواب دادن · جواب",
+         "en": "to answer · answer"
+        },
+        {
+         "de": "einladen zu · die Einladung zu",
+         "fa": "دعوت کردن · دعوت",
+         "en": "to invite · invitation"
+        },
+        {
+         "de": "träumen von · der Traum von",
+         "fa": "رؤیا داشتن · رؤیا",
+         "en": "to dream · dream"
+        },
+        {
+         "de": "bitten um · die Bitte um",
+         "fa": "خواهش کردن · خواهش",
+         "en": "to ask for · request"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -1042,8 +1686,48 @@
      "headingFA": "haben + اسم: Angst، Lust، Interesse",
      "headingEN": "haben + noun: Angst, Lust, Interesse",
      "bodyDE": "Sehr oft steht das Nomen mit haben und ohne Artikel: Ich habe Angst vor Spinnen. (vor + Dativ) Hast du Lust auf ein Eis? (auf + Akkusativ) Sie hat Interesse an dem Kurs. (an + Dativ)",
-     "bodyFA": "خیلی وقت‌ها اسم با haben و بدون آرتیکل می‌آید: Ich habe Angst vor Spinnen. (از عنکبوت می‌ترسم؛ vor + Dativ) Hast du Lust auf ein Eis? (هوس بستنی داری؟ auf + Akkusativ) Sie hat Interesse an dem Kurs. (به دوره علاقه دارد؛ an + Dativ)",
-     "bodyEN": "The noun very often comes with haben and without an article: Ich habe Angst vor Spinnen. (I'm afraid of spiders; vor + dative) Hast du Lust auf ein Eis? (Do you fancy an ice cream? auf + accusative) Sie hat Interesse an dem Kurs. (She is interested in the course; an + dative)"
+     "teile": [
+      {
+       "fa": "خیلی وقت‌ها اسم با haben و بدون آرتیکل می‌آید:",
+       "en": "The noun very often comes with haben and without an article:"
+      },
+      {
+       "de": "Ich habe **Angst vor** Spinnen.",
+       "fa": "از عنکبوت می‌ترسم.",
+       "en": "I'm afraid of spiders.",
+       "analyse": [
+        {
+         "de": "Angst vor",
+         "fa": "Dativ می‌گیرد",
+         "en": "takes the dative"
+        }
+       ]
+      },
+      {
+       "de": "Hast du **Lust auf** ein Eis?",
+       "fa": "هوس بستنی داری؟",
+       "en": "Do you fancy an ice cream?",
+       "analyse": [
+        {
+         "de": "Lust auf",
+         "fa": "Akkusativ می‌گیرد",
+         "en": "takes the accusative"
+        }
+       ]
+      },
+      {
+       "de": "Sie hat **Interesse an** dem Kurs.",
+       "fa": "به دوره علاقه دارد.",
+       "en": "She is interested in the course.",
+       "analyse": [
+        {
+         "de": "Interesse an",
+         "fa": "Dativ می‌گیرد",
+         "en": "takes the dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1233,8 +1917,8 @@
    "id": "wortfamilie-praep-gleich",
    "slug": "wortfamilie-praep-gleich",
    "titleDE": "sich freuen über, die Freude über, froh über: eine Familie, eine Präposition",
-   "titleFA": "sich freuen über، die Freude über، froh über: یک خانواده، یک حرف اضافه",
-   "titleEN": "sich freuen über, die Freude über, froh über: One Family, One Preposition",
+   "titleFA": "یک خانواده، یک حرف اضافه",
+   "titleEN": "One Family, One Preposition",
    "levels": [
     "B1"
    ],
@@ -1247,8 +1931,35 @@
      "headingFA": "فعل، اسم، صفت: معمولاً یکسان",
      "headingEN": "Verb, noun, adjective: usually the same",
      "bodyDE": "In einer Wortfamilie bleibt die Präposition meistens gleich, und der Kasus auch: abhängen von, die Abhängigkeit von, abhängig von. So lernst du drei Wörter mit einer Präposition.",
-     "bodyFA": "در یک خانواده‌ی کلمه، حرف اضافه و حالت معمولاً یکسان می‌مانند: abhängen von (بستگی داشتن)، die Abhängigkeit von (وابستگی)، abhängig von (وابسته). این‌طور با یک حرف اضافه سه کلمه یاد می‌گیری.",
-     "bodyEN": "Within a word family the preposition usually stays the same, and so does the case: abhängen von (to depend on), die Abhängigkeit von (dependence on), abhängig von (dependent on). So you learn three words with one preposition."
+     "teile": [
+      {
+       "fa": "در یک خانواده‌ی کلمه، حرف اضافه و حالت معمولاً یکسان می‌مانند:",
+       "en": "Within a word family the preposition usually stays the same, and so does the case:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "abhängen von",
+         "fa": "بستگی داشتن",
+         "en": "to depend on"
+        },
+        {
+         "de": "die Abhängigkeit von",
+         "fa": "وابستگی",
+         "en": "dependence on"
+        },
+        {
+         "de": "abhängig von",
+         "fa": "وابسته",
+         "en": "dependent on"
+        }
+       ]
+      },
+      {
+       "fa": "این‌طور با یک حرف اضافه سه کلمه یاد می‌گیری.",
+       "en": "So you learn three words with one preposition."
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -1256,8 +1967,48 @@
      "headingFA": "جمله این‌طور ساخته می‌شود",
      "headingEN": "How the sentence is built",
      "bodyDE": "Verb: Ich ärgere mich über den Lärm. Nomen: Mein Ärger über den Lärm ist groß. Adjektiv mit sein: Ich bin verärgert über den Lärm. Beim Nomen und Adjektiv fällt sich weg.",
-     "bodyFA": "فعل: Ich ärgere mich über den Lärm. (از سروصدا عصبانی می‌شوم.) اسم: Mein Ärger über den Lärm ist groß. (عصبانیتم از سروصدا زیاد است.) صفت با sein: Ich bin verärgert über den Lärm. (از سروصدا عصبانی‌ام.) در اسم و صفت sich حذف می‌شود.",
-     "bodyEN": "Verb: Ich ärgere mich über den Lärm. (The noise annoys me.) Noun: Mein Ärger über den Lärm ist groß. (My annoyance at the noise is great.) Adjective with sein: Ich bin verärgert über den Lärm. (I'm annoyed about the noise.) sich disappears with the noun and the adjective."
+     "teile": [
+      {
+       "de": "Ich **ärgere mich über** den Lärm.",
+       "fa": "از سروصدا عصبانی می‌شوم.",
+       "en": "The noise annoys me.",
+       "analyse": [
+        {
+         "de": "sich ärgern über",
+         "fa": "فعل",
+         "en": "verb"
+        }
+       ]
+      },
+      {
+       "de": "Mein **Ärger über** den Lärm ist groß.",
+       "fa": "عصبانیتم از سروصدا زیاد است.",
+       "en": "My annoyance at the noise is great.",
+       "analyse": [
+        {
+         "de": "der Ärger über",
+         "fa": "اسم",
+         "en": "noun"
+        }
+       ]
+      },
+      {
+       "de": "Ich bin **verärgert über** den Lärm.",
+       "fa": "از سروصدا عصبانی‌ام.",
+       "en": "I'm annoyed about the noise.",
+       "analyse": [
+        {
+         "de": "verärgert über",
+         "fa": "صفت با sein",
+         "en": "adjective with sein"
+        }
+       ]
+      },
+      {
+       "fa": "در اسم و صفت sich حذف می‌شود.",
+       "en": "sich disappears with the noun and the adjective."
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -1265,8 +2016,36 @@
      "headingFA": "Partizip به‌جای صفت",
      "headingEN": "Participle as adjective",
      "bodyDE": "Oft ist das Adjektiv ein Partizip II: sich vorbereiten auf ⇒ gut vorbereitet auf, sich gewöhnen an ⇒ gewöhnt an, sich trennen von ⇒ getrennt von, sich konzentrieren auf ⇒ konzentriert auf.",
-     "bodyFA": "خیلی وقت‌ها صفت همان Partizip II است: sich vorbereiten auf ⇐ vorbereitet auf (آماده برای)، sich gewöhnen an ⇐ gewöhnt an (عادت‌کرده به)، sich trennen von ⇐ getrennt von (جدا از)، sich konzentrieren auf ⇐ konzentriert auf (متمرکز بر).",
-     "bodyEN": "The adjective is often a past participle: sich vorbereiten auf ⇒ vorbereitet auf (prepared for), sich gewöhnen an ⇒ gewöhnt an (used to), sich trennen von ⇒ getrennt von (separated from), sich konzentrieren auf ⇒ konzentriert auf (focused on)."
+     "teile": [
+      {
+       "fa": "خیلی وقت‌ها صفت همان Partizip II است:",
+       "en": "The adjective is often a past participle:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sich vorbereiten auf · vorbereitet auf",
+         "fa": "آماده برای",
+         "en": "prepared for"
+        },
+        {
+         "de": "sich gewöhnen an · gewöhnt an",
+         "fa": "عادت‌کرده به",
+         "en": "used to"
+        },
+        {
+         "de": "sich trennen von · getrennt von",
+         "fa": "جدا از",
+         "en": "separated from"
+        },
+        {
+         "de": "sich konzentrieren auf · konzentriert auf",
+         "fa": "متمرکز بر",
+         "en": "focused on"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -1274,8 +2053,30 @@
      "headingFA": "هر خانواده سه شکل ندارد",
      "headingEN": "Not every family has three forms",
      "bodyDE": "Manchmal gibt es nur zwei: hoffen auf und die Hoffnung auf; stolz auf und der Stolz auf. Manchmal gibt es nur eine: warten auf. Erfinde keine Formen, sondern schau ins Wörterbuch.",
-     "bodyFA": "گاهی فقط دو شکل هست: hoffen auf و die Hoffnung auf (امید)؛ stolz auf و der Stolz auf (افتخار). گاهی فقط یکی: warten auf. از خودت شکل نساز، در فرهنگ لغت نگاه کن.",
-     "bodyEN": "Sometimes there are only two: hoffen auf and die Hoffnung auf (hope); stolz auf and der Stolz auf (pride). Sometimes only one: warten auf. Don't invent forms; check a dictionary."
+     "teile": [
+      {
+       "fa": "گاهی فقط دو شکل هست:",
+       "en": "Sometimes there are only two forms:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "hoffen auf · die Hoffnung auf",
+         "fa": "امید",
+         "en": "hope"
+        },
+        {
+         "de": "stolz auf · der Stolz auf",
+         "fa": "افتخار",
+         "en": "pride"
+        }
+       ]
+      },
+      {
+       "fa": "گاهی فقط یکی، مثل warten auf. از خودت شکل نساز، در فرهنگ لغت نگاه کن.",
+       "en": "Sometimes only one, such as warten auf. Don't invent forms; check a dictionary."
+      }
+     ]
     }
    ],
    "examples": [
@@ -1465,8 +2266,8 @@
    "id": "wortfamilie-praep-anders",
    "slug": "wortfamilie-praep-anders",
    "titleDE": "sich interessieren für – das Interesse an: Hier wechselt die Präposition",
-   "titleFA": "sich interessieren für – das Interesse an: اینجا حرف اضافه عوض می‌شود",
-   "titleEN": "sich interessieren für – das Interesse an: Here the Preposition Changes",
+   "titleFA": "اینجا حرف اضافه عوض می‌شود",
+   "titleEN": "Here the Preposition Changes",
    "levels": [
     "B1"
    ],
@@ -1479,8 +2280,48 @@
      "headingFA": "interessieren، Interesse، interessiert",
      "headingEN": "interessieren, Interesse, interessiert",
      "bodyDE": "Das wichtigste Beispiel: Ich interessiere mich für den Job. Ich habe Interesse an dem Job. Ich bin an dem Job interessiert. Beim Verb steht für + Akkusativ, beim Adjektiv an + Dativ. Beim Nomen ist an üblich, für geht auch.",
-     "bodyFA": "مهم‌ترین مثال: Ich interessiere mich für den Job. Ich habe Interesse an dem Job. Ich bin an dem Job interessiert. (هر سه: به این شغل علاقه دارم.) با فعل für + Akkusativ می‌آید و با صفت an + Dativ. با اسم معمولاً an می‌آید، für هم ممکن است.",
-     "bodyEN": "The most important example: Ich interessiere mich für den Job. Ich habe Interesse an dem Job. Ich bin an dem Job interessiert. (All three: I'm interested in the job.) The verb takes für + accusative, the adjective an + dative. The noun usually takes an, but für is possible too."
+     "teile": [
+      {
+       "fa": "مهم‌ترین مثال: سه جمله با یک معنی، ولی با دو حرف اضافه.",
+       "en": "The most important example: three sentences with one meaning, but two prepositions."
+      },
+      {
+       "de": "Ich **interessiere mich für** den Job.",
+       "fa": "به این شغل علاقه دارم.",
+       "en": "I'm interested in the job.",
+       "analyse": [
+        {
+         "de": "sich interessieren",
+         "fa": "با فعل: für + Akkusativ",
+         "en": "für + accusative"
+        }
+       ]
+      },
+      {
+       "de": "Ich habe **Interesse an** dem Job.",
+       "fa": "به این شغل علاقه دارم.",
+       "en": "I'm interested in the job.",
+       "analyse": [
+        {
+         "de": "das Interesse",
+         "fa": "با اسم: معمولاً an + Dativ، گاهی für",
+         "en": "usually an + dative, sometimes für"
+        }
+       ]
+      },
+      {
+       "de": "Ich bin **an** dem Job **interessiert**.",
+       "fa": "به این شغل علاقه دارم.",
+       "en": "I'm interested in the job.",
+       "analyse": [
+        {
+         "de": "interessiert",
+         "fa": "با صفت: an + Dativ",
+         "en": "an + dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -1488,8 +2329,46 @@
      "headingFA": "begeistern و enttäuschen",
      "headingEN": "begeistern and enttäuschen",
      "bodyDE": "sich begeistern für, die Begeisterung für, aber: begeistert von. enttäuscht von oder über, aber: die Enttäuschung über. Beispiele: Ich bin begeistert von dem Film. Die Enttäuschung über das Ergebnis ist groß.",
-     "bodyFA": "sich begeistern für و die Begeisterung für (شور و شوق برای)، ولی begeistert von (شیفته‌ی). enttäuscht von یا über (ناامید از)، ولی die Enttäuschung über. مثال: Ich bin begeistert von dem Film. (از فیلم خیلی خوشم آمده.) Die Enttäuschung über das Ergebnis ist groß. (ناامیدی از نتیجه زیاد است.)",
-     "bodyEN": "sich begeistern für and die Begeisterung für (enthusiasm for), but begeistert von (enthusiastic about). enttäuscht von or über (disappointed), but die Enttäuschung über. Examples: Ich bin begeistert von dem Film. (I love the film.) Die Enttäuschung über das Ergebnis ist groß. (The disappointment at the result is great.)"
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "sich begeistern für · die Begeisterung für",
+         "fa": "شور و شوق برای",
+         "en": "enthusiasm for"
+        },
+        {
+         "de": "begeistert von",
+         "fa": "شیفته‌ی",
+         "en": "enthusiastic about"
+        },
+        {
+         "de": "enttäuscht von / über",
+         "fa": "ناامید از",
+         "en": "disappointed by"
+        },
+        {
+         "de": "die Enttäuschung über",
+         "fa": "ناامیدی از",
+         "en": "disappointment at"
+        }
+       ]
+      },
+      {
+       "fa": "مثال:",
+       "en": "Examples:"
+      },
+      {
+       "de": "Ich bin **begeistert von** dem Film.",
+       "fa": "از فیلم خیلی خوشم آمده.",
+       "en": "I love the film."
+      },
+      {
+       "de": "**Die Enttäuschung über** das Ergebnis ist groß.",
+       "fa": "ناامیدی از نتیجه زیاد است.",
+       "en": "The disappointment at the result is great."
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -1497,8 +2376,42 @@
      "headingFA": "رابطه‌ها: Vertrauen، Erwartung، Einstellung",
      "headingEN": "Relationships: Vertrauen, Erwartung, Einstellung",
      "bodyDE": "viel von jemandem erwarten, aber: die Erwartung an jemanden. sich einstellen auf (sich vorbereiten), aber: die Einstellung zu (Meinung). jemandem vertrauen oder auf etwas vertrauen, aber: das Vertrauen in oder zu.",
-     "bodyFA": "viel von jemandem erwarten (از کسی انتظار زیاد داشتن)، ولی die Erwartung an jemanden (انتظار از کسی). sich einstellen auf (خود را آماده کردن)، ولی die Einstellung zu (نگرش به). jemandem vertrauen یا auf etwas vertrauen (اعتماد کردن)، ولی das Vertrauen in یا zu (اعتماد به).",
-     "bodyEN": "viel von jemandem erwarten (to expect a lot from someone), but die Erwartung an jemanden (expectation of someone). sich einstellen auf (to prepare for), but die Einstellung zu (attitude to). jemandem vertrauen or auf etwas vertrauen (to trust), but das Vertrauen in or zu (trust in)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "viel von jemandem erwarten",
+         "fa": "از کسی انتظار زیاد داشتن",
+         "en": "to expect a lot from someone"
+        },
+        {
+         "de": "die Erwartung an jemanden",
+         "fa": "انتظار از کسی",
+         "en": "expectation of someone"
+        },
+        {
+         "de": "sich einstellen auf",
+         "fa": "خود را آماده کردن",
+         "en": "to prepare for"
+        },
+        {
+         "de": "die Einstellung zu",
+         "fa": "نگرش به",
+         "en": "attitude to"
+        },
+        {
+         "de": "jemandem vertrauen",
+         "fa": "اعتماد کردن به کسی",
+         "en": "to trust someone"
+        },
+        {
+         "de": "das Vertrauen in / zu",
+         "fa": "اعتماد به",
+         "en": "trust in"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -1506,8 +2419,12 @@
      "headingFA": "نکته برای یادگیری",
      "headingEN": "Learning tip",
      "bodyDE": "Schreib solche Familien auf eine Karte und markiere die andere Präposition. Lerne dazu einen kurzen Satz für jede Form.",
-     "bodyFA": "این خانواده‌ها را روی یک کارت بنویس و حرف اضافه‌ی متفاوت را علامت بزن. برای هر شکل یک جمله‌ی کوتاه هم یاد بگیر.",
-     "bodyEN": "Write such families on one card and highlight the different preposition. Learn a short sentence for each form."
+     "teile": [
+      {
+       "fa": "این خانواده‌ها را روی یک کارت بنویس و حرف اضافه‌ی متفاوت را علامت بزن. برای هر شکل یک جمله‌ی کوتاه هم یاد بگیر.",
+       "en": "Write such families on one card and highlight the different preposition. Learn a short sentence for each form."
+      }
+     ]
     }
    ],
    "examples": [
@@ -1676,8 +2593,52 @@
      "headingFA": "auf + Akkusativ",
      "headingEN": "auf + accusative",
      "bodyDE": "stolz auf, böse auf, wütend auf, eifersüchtig auf, neidisch auf, gespannt auf, neugierig auf, allergisch auf / gegen.",
-     "bodyFA": "stolz auf (مفتخر به)، böse auf (عصبانی از)، wütend auf (خیلی عصبانی از)، eifersüchtig auf (حسود به (در رابطه))، neidisch auf (حسود به (دارایی کسی))، gespannt auf (مشتاق و کنجکاو برای)، neugierig auf (کنجکاو درباره‌ی)، allergisch auf / gegen (حساس به).",
-     "bodyEN": "stolz auf (proud of), böse auf (angry with), wütend auf (furious with), eifersüchtig auf (jealous of), neidisch auf (envious of), gespannt auf (excited to see), neugierig auf (curious about), allergisch auf / gegen (allergic to)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "stolz auf",
+         "fa": "مفتخر به",
+         "en": "proud of"
+        },
+        {
+         "de": "böse auf",
+         "fa": "عصبانی از",
+         "en": "angry with"
+        },
+        {
+         "de": "wütend auf",
+         "fa": "خیلی عصبانی از",
+         "en": "furious with"
+        },
+        {
+         "de": "eifersüchtig auf",
+         "fa": "حسود به (در رابطه)",
+         "en": "jealous of"
+        },
+        {
+         "de": "neidisch auf",
+         "fa": "حسود به (دارایی کسی)",
+         "en": "envious of"
+        },
+        {
+         "de": "gespannt auf",
+         "fa": "مشتاق و کنجکاو برای",
+         "en": "excited to see"
+        },
+        {
+         "de": "neugierig auf",
+         "fa": "کنجکاو درباره‌ی",
+         "en": "curious about"
+        },
+        {
+         "de": "allergisch auf / gegen",
+         "fa": "حساس به",
+         "en": "allergic to"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -1685,8 +2646,42 @@
      "headingFA": "über + Akkusativ",
      "headingEN": "über + accusative",
      "bodyDE": "froh über, glücklich über, traurig über, verärgert über, erstaunt über, informiert über.",
-     "bodyFA": "froh über (خوشحال از)، glücklich über (خوشبخت و خوشحال از)، traurig über (غمگین از)، verärgert über (عصبانی از)، erstaunt über (متعجب از)، informiert über (باخبر از).",
-     "bodyEN": "froh über (glad about), glücklich über (happy about), traurig über (sad about), verärgert über (annoyed about), erstaunt über (surprised at), informiert über (informed about)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "froh über",
+         "fa": "خوشحال از",
+         "en": "glad about"
+        },
+        {
+         "de": "glücklich über",
+         "fa": "خوشبخت و خوشحال از",
+         "en": "happy about"
+        },
+        {
+         "de": "traurig über",
+         "fa": "غمگین از",
+         "en": "sad about"
+        },
+        {
+         "de": "verärgert über",
+         "fa": "عصبانی از",
+         "en": "annoyed about"
+        },
+        {
+         "de": "erstaunt über",
+         "fa": "متعجب از",
+         "en": "surprised at"
+        },
+        {
+         "de": "informiert über",
+         "fa": "باخبر از",
+         "en": "informed about"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -1694,8 +2689,42 @@
      "headingFA": "für + Akkusativ",
      "headingEN": "für + accusative",
      "bodyDE": "dankbar für, verantwortlich für, zuständig für, bekannt für, berühmt für, geeignet für.",
-     "bodyFA": "dankbar für (سپاسگزار بابت)، verantwortlich für (مسئول)، zuständig für (مسئول رسیدگی به)، bekannt für (معروف به)، berühmt für (مشهور به)، geeignet für (مناسب برای).",
-     "bodyEN": "dankbar für (grateful for), verantwortlich für (responsible for), zuständig für (in charge of), bekannt für (known for), berühmt für (famous for), geeignet für (suitable for)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "dankbar für",
+         "fa": "سپاسگزار بابت",
+         "en": "grateful for"
+        },
+        {
+         "de": "verantwortlich für",
+         "fa": "مسئول",
+         "en": "responsible for"
+        },
+        {
+         "de": "zuständig für",
+         "fa": "مسئول رسیدگی به",
+         "en": "in charge of"
+        },
+        {
+         "de": "bekannt für",
+         "fa": "معروف به",
+         "en": "known for"
+        },
+        {
+         "de": "berühmt für",
+         "fa": "مشهور به",
+         "en": "famous for"
+        },
+        {
+         "de": "geeignet für",
+         "fa": "مناسب برای",
+         "en": "suitable for"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -1703,8 +2732,42 @@
      "headingFA": "mit + Dativ",
      "headingEN": "mit + dative",
      "bodyDE": "zufrieden mit, einverstanden mit, verheiratet mit, verwandt mit, beschäftigt mit, vertraut mit.",
-     "bodyFA": "zufrieden mit (راضی از)، einverstanden mit (موافق با)، verheiratet mit (همسرِ)، verwandt mit (خویشاوندِ)، beschäftigt mit (مشغول به)، vertraut mit (آشنا با).",
-     "bodyEN": "zufrieden mit (satisfied with), einverstanden mit (in agreement with), verheiratet mit (married to), verwandt mit (related to), beschäftigt mit (busy with), vertraut mit (familiar with)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "zufrieden mit",
+         "fa": "راضی از",
+         "en": "satisfied with"
+        },
+        {
+         "de": "einverstanden mit",
+         "fa": "موافق با",
+         "en": "in agreement with"
+        },
+        {
+         "de": "verheiratet mit",
+         "fa": "همسرِ",
+         "en": "married to"
+        },
+        {
+         "de": "verwandt mit",
+         "fa": "خویشاوندِ",
+         "en": "related to"
+        },
+        {
+         "de": "beschäftigt mit",
+         "fa": "مشغول به",
+         "en": "busy with"
+        },
+        {
+         "de": "vertraut mit",
+         "fa": "آشنا با",
+         "en": "familiar with"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-5",
@@ -1712,8 +2775,37 @@
      "headingFA": "von + Dativ",
      "headingEN": "von + dative",
      "bodyDE": "abhängig von, begeistert von, überzeugt von, enttäuscht von, getrennt von.",
-     "bodyFA": "abhängig von (وابسته به)، begeistert von (شیفته‌ی)، überzeugt von (مطمئن از، معتقد به)، enttäuscht von (ناامید از)، getrennt von (جدا از).",
-     "bodyEN": "abhängig von (dependent on), begeistert von (enthusiastic about), überzeugt von (convinced of), enttäuscht von (disappointed by), getrennt von (separated from)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "abhängig von",
+         "fa": "وابسته به",
+         "en": "dependent on"
+        },
+        {
+         "de": "begeistert von",
+         "fa": "شیفته‌ی",
+         "en": "enthusiastic about"
+        },
+        {
+         "de": "überzeugt von",
+         "fa": "مطمئن از، معتقد به",
+         "en": "convinced of"
+        },
+        {
+         "de": "enttäuscht von",
+         "fa": "ناامید از",
+         "en": "disappointed by"
+        },
+        {
+         "de": "getrennt von",
+         "fa": "جدا از",
+         "en": "separated from"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-6",
@@ -1721,8 +2813,52 @@
      "headingFA": "an، in، zu، bei",
      "headingEN": "an, in, zu, bei",
      "bodyDE": "interessiert an + Dativ, schuld an + Dativ, gewöhnt an + Akkusativ, verliebt in + Akkusativ, gut in + Dativ, freundlich zu + Dativ, bereit zu + Dativ, beliebt bei + Dativ.",
-     "bodyFA": "interessiert an + Dativ (علاقه‌مند به)، schuld an + Dativ (مقصر در)، gewöhnt an + Akkusativ (عادت‌کرده به)، verliebt in + Akkusativ (عاشقِ)، gut in + Dativ (خوب در)، freundlich zu + Dativ (مهربان با)، bereit zu + Dativ (آماده برای)، beliebt bei + Dativ (محبوب نزد).",
-     "bodyEN": "interessiert an + dative (interested in), schuld an + dative (to blame for), gewöhnt an + accusative (used to), verliebt in + accusative (in love with), gut in + dative (good at), freundlich zu + dative (friendly to), bereit zu + dative (ready for), beliebt bei + dative (popular with)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "interessiert an + Dativ",
+         "fa": "علاقه‌مند به",
+         "en": "interested in"
+        },
+        {
+         "de": "schuld an + Dativ",
+         "fa": "مقصر در",
+         "en": "to blame for"
+        },
+        {
+         "de": "gewöhnt an + Akkusativ",
+         "fa": "عادت‌کرده به",
+         "en": "used to"
+        },
+        {
+         "de": "verliebt in + Akkusativ",
+         "fa": "عاشقِ",
+         "en": "in love with"
+        },
+        {
+         "de": "gut in + Dativ",
+         "fa": "خوب در",
+         "en": "good at"
+        },
+        {
+         "de": "freundlich zu + Dativ",
+         "fa": "مهربان با",
+         "en": "friendly to"
+        },
+        {
+         "de": "bereit zu + Dativ",
+         "fa": "آماده برای",
+         "en": "ready for"
+        },
+        {
+         "de": "beliebt bei + Dativ",
+         "fa": "محبوب نزد",
+         "en": "popular with"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -2140,8 +3276,42 @@
      "headingFA": "auf + Akkusativ",
      "headingEN": "auf + accusative",
      "bodyDE": "die Antwort auf, die Reaktion auf, die Hoffnung auf, die Vorbereitung auf, die Eifersucht auf, der Stolz auf.",
-     "bodyFA": "die Antwort auf (جواب به)، die Reaktion auf (واکنش به)، die Hoffnung auf (امید به)، die Vorbereitung auf (آمادگی برای)، die Eifersucht auf (حسادت به)، der Stolz auf (افتخار به).",
-     "bodyEN": "die Antwort auf (answer to), die Reaktion auf (reaction to), die Hoffnung auf (hope of), die Vorbereitung auf (preparation for), die Eifersucht auf (jealousy of), der Stolz auf (pride in)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "die Antwort auf",
+         "fa": "جواب به",
+         "en": "answer to"
+        },
+        {
+         "de": "die Reaktion auf",
+         "fa": "واکنش به",
+         "en": "reaction to"
+        },
+        {
+         "de": "die Hoffnung auf",
+         "fa": "امید به",
+         "en": "hope of"
+        },
+        {
+         "de": "die Vorbereitung auf",
+         "fa": "آمادگی برای",
+         "en": "preparation for"
+        },
+        {
+         "de": "die Eifersucht auf",
+         "fa": "حسادت به",
+         "en": "jealousy of"
+        },
+        {
+         "de": "der Stolz auf",
+         "fa": "افتخار به",
+         "en": "pride in"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -2149,8 +3319,37 @@
      "headingFA": "über + Akkusativ",
      "headingEN": "über + accusative",
      "bodyDE": "der Bericht über, die Diskussion über, die Information über, die Beschwerde über, der Ärger über.",
-     "bodyFA": "der Bericht über (گزارش درباره‌ی)، die Diskussion über (بحث درباره‌ی)، die Information über (اطلاعات درباره‌ی)، die Beschwerde über (شکایت از)، der Ärger über (عصبانیت از).",
-     "bodyEN": "der Bericht über (report on), die Diskussion über (discussion about), die Information über (information about), die Beschwerde über (complaint about), der Ärger über (annoyance at)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "der Bericht über",
+         "fa": "گزارش درباره‌ی",
+         "en": "report on"
+        },
+        {
+         "de": "die Diskussion über",
+         "fa": "بحث درباره‌ی",
+         "en": "discussion about"
+        },
+        {
+         "de": "die Information über",
+         "fa": "اطلاعات درباره‌ی",
+         "en": "information about"
+        },
+        {
+         "de": "die Beschwerde über",
+         "fa": "شکایت از",
+         "en": "complaint about"
+        },
+        {
+         "de": "der Ärger über",
+         "fa": "عصبانیت از",
+         "en": "annoyance at"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -2158,8 +3357,47 @@
      "headingFA": "für, um, gegen + Akkusativ",
      "headingEN": "für, um, gegen + accusative",
      "bodyDE": "die Verantwortung für, die Entscheidung für, der Grund für, die Entschuldigung für, die Bewerbung um, die Sorge um, der Protest gegen.",
-     "bodyFA": "die Verantwortung für (مسئولیتِ)، die Entscheidung für (انتخابِ)، der Grund für (دلیلِ)، die Entschuldigung für (عذرخواهی بابت)، die Bewerbung um (درخواست کار برای)، die Sorge um (نگرانی برای)، der Protest gegen (اعتراض به).",
-     "bodyEN": "die Verantwortung für (responsibility for), die Entscheidung für (decision in favour of), der Grund für (reason for), die Entschuldigung für (apology for), die Bewerbung um (application for), die Sorge um (worry about), der Protest gegen (protest against)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "die Verantwortung für",
+         "fa": "مسئولیتِ",
+         "en": "responsibility for"
+        },
+        {
+         "de": "die Entscheidung für",
+         "fa": "انتخابِ",
+         "en": "decision in favour of"
+        },
+        {
+         "de": "der Grund für",
+         "fa": "دلیلِ",
+         "en": "reason for"
+        },
+        {
+         "de": "die Entschuldigung für",
+         "fa": "عذرخواهی بابت",
+         "en": "apology for"
+        },
+        {
+         "de": "die Bewerbung um",
+         "fa": "درخواست کار برای",
+         "en": "application for"
+        },
+        {
+         "de": "die Sorge um",
+         "fa": "نگرانی برای",
+         "en": "worry about"
+        },
+        {
+         "de": "der Protest gegen",
+         "fa": "اعتراض به",
+         "en": "protest against"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -2167,8 +3405,42 @@
      "headingFA": "an + Akkusativ / Dativ",
      "headingEN": "an + accusative / dative",
      "bodyDE": "die Erinnerung an + Akkusativ, der Glaube an + Akkusativ, das Interesse an + Dativ, die Teilnahme an + Dativ, der Zweifel an + Dativ, die Arbeit an + Dativ.",
-     "bodyFA": "die Erinnerung an + Akkusativ (خاطره‌ی)، der Glaube an + Akkusativ (باور به)، das Interesse an + Dativ (علاقه به)، die Teilnahme an + Dativ (شرکت در)، der Zweifel an + Dativ (شک به)، die Arbeit an + Dativ (کار روی).",
-     "bodyEN": "die Erinnerung an + Akkusativ (memory of), der Glaube an + Akkusativ (belief in), das Interesse an + Dativ (interest in), die Teilnahme an + Dativ (participation in), der Zweifel an + Dativ (doubt about), die Arbeit an + Dativ (work on)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "die Erinnerung an + Akkusativ",
+         "fa": "خاطره‌ی",
+         "en": "memory of"
+        },
+        {
+         "de": "der Glaube an + Akkusativ",
+         "fa": "باور به",
+         "en": "belief in"
+        },
+        {
+         "de": "das Interesse an + Dativ",
+         "fa": "علاقه به",
+         "en": "interest in"
+        },
+        {
+         "de": "die Teilnahme an + Dativ",
+         "fa": "شرکت در",
+         "en": "participation in"
+        },
+        {
+         "de": "der Zweifel an + Dativ",
+         "fa": "شک به",
+         "en": "doubt about"
+        },
+        {
+         "de": "die Arbeit an + Dativ",
+         "fa": "کار روی",
+         "en": "work on"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-5",
@@ -2176,8 +3448,42 @@
      "headingFA": "mit, von, bei + Dativ",
      "headingEN": "mit, von, bei + dative",
      "bodyDE": "das Gespräch mit, die Erfahrung mit, der Vergleich mit, die Trennung von, die Abhängigkeit von, die Hilfe bei.",
-     "bodyFA": "das Gespräch mit (گفت‌وگو با)، die Erfahrung mit (تجربه در)، der Vergleich mit (مقایسه با)، die Trennung von (جدایی از)، die Abhängigkeit von (وابستگی به)، die Hilfe bei (کمک در).",
-     "bodyEN": "das Gespräch mit (conversation with), die Erfahrung mit (experience with), der Vergleich mit (comparison with), die Trennung von (separation from), die Abhängigkeit von (dependence on), die Hilfe bei (help with)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "das Gespräch mit",
+         "fa": "گفت‌وگو با",
+         "en": "conversation with"
+        },
+        {
+         "de": "die Erfahrung mit",
+         "fa": "تجربه در",
+         "en": "experience with"
+        },
+        {
+         "de": "der Vergleich mit",
+         "fa": "مقایسه با",
+         "en": "comparison with"
+        },
+        {
+         "de": "die Trennung von",
+         "fa": "جدایی از",
+         "en": "separation from"
+        },
+        {
+         "de": "die Abhängigkeit von",
+         "fa": "وابستگی به",
+         "en": "dependence on"
+        },
+        {
+         "de": "die Hilfe bei",
+         "fa": "کمک در",
+         "en": "help with"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-6",
@@ -2185,8 +3491,47 @@
      "headingFA": "nach, zu, vor + Dativ",
      "headingEN": "nach, zu, vor + dative",
      "bodyDE": "die Frage nach, die Sehnsucht nach, die Einladung zu, der Beitrag zu, die Angst vor, die Warnung vor, der Respekt vor.",
-     "bodyFA": "die Frage nach (سؤال درباره‌ی)، die Sehnsucht nach (دلتنگی برای)، die Einladung zu (دعوت به)، der Beitrag zu (سهم در)، die Angst vor (ترس از)، die Warnung vor (هشدار درباره‌ی)، der Respekt vor (احترام به).",
-     "bodyEN": "die Frage nach (question about), die Sehnsucht nach (longing for), die Einladung zu (invitation to), der Beitrag zu (contribution to), die Angst vor (fear of), die Warnung vor (warning about), der Respekt vor (respect for)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "die Frage nach",
+         "fa": "سؤال درباره‌ی",
+         "en": "question about"
+        },
+        {
+         "de": "die Sehnsucht nach",
+         "fa": "دلتنگی برای",
+         "en": "longing for"
+        },
+        {
+         "de": "die Einladung zu",
+         "fa": "دعوت به",
+         "en": "invitation to"
+        },
+        {
+         "de": "der Beitrag zu",
+         "fa": "سهم در",
+         "en": "contribution to"
+        },
+        {
+         "de": "die Angst vor",
+         "fa": "ترس از",
+         "en": "fear of"
+        },
+        {
+         "de": "die Warnung vor",
+         "fa": "هشدار درباره‌ی",
+         "en": "warning about"
+        },
+        {
+         "de": "der Respekt vor",
+         "fa": "احترام به",
+         "en": "respect for"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -2578,8 +3923,8 @@
    "id": "nomen-adjektiv-praep-dass",
    "slug": "nomen-adjektiv-praep-dass",
    "titleDE": "Worauf bist du stolz? Ich bin stolz darauf, dass …",
-   "titleFA": "Worauf bist du stolz? Ich bin stolz darauf, dass …",
-   "titleEN": "Worauf bist du stolz? Ich bin stolz darauf, dass …",
+   "titleFA": "سؤال، darauf و جمله‌ی dass با اسم و صفت",
+   "titleEN": "Questions, darauf and dass Clauses with Nouns and Adjectives",
    "levels": [
     "B1"
    ],
@@ -2592,8 +3937,36 @@
      "headingFA": "سؤال، مثل فعل",
      "headingEN": "Questions as with the verb",
      "bodyDE": "Für Sachen: wo(r)- + Präposition. Womit bist du zufrieden? Wovor hast du Angst? Für Personen: Präposition + wen oder wem. Auf wen bist du böse? Mit wem ist sie verheiratet?",
-     "bodyFA": "برای چیزها: wo(r)- + حرف اضافه. Womit bist du zufrieden? (از چه راضی هستی؟) Wovor hast du Angst? (از چه می‌ترسی؟) برای آدم‌ها: حرف اضافه + wen یا wem. Auf wen bist du böse? (از کی عصبانی هستی؟) Mit wem ist sie verheiratet? (همسرش کیست؟)",
-     "bodyEN": "For things: wo(r)- + preposition. Womit bist du zufrieden? (What are you satisfied with?) Wovor hast du Angst? (What are you afraid of?) For people: preposition + wen or wem. Auf wen bist du böse? (Who are you angry with?) Mit wem ist sie verheiratet? (Who is she married to?)"
+     "teile": [
+      {
+       "fa": "برای چیزها: wo(r)- + حرف اضافه.",
+       "en": "For things: wo(r)- + preposition."
+      },
+      {
+       "de": "**Womit** bist du zufrieden?",
+       "fa": "از چه راضی هستی؟",
+       "en": "What are you satisfied with?"
+      },
+      {
+       "de": "**Wovor** hast du Angst?",
+       "fa": "از چه می‌ترسی؟",
+       "en": "What are you afraid of?"
+      },
+      {
+       "fa": "برای آدم‌ها: حرف اضافه + wen یا wem.",
+       "en": "For people: preposition + wen or wem."
+      },
+      {
+       "de": "**Auf wen** bist du böse?",
+       "fa": "از کی عصبانی هستی؟",
+       "en": "Who are you angry with?"
+      },
+      {
+       "de": "**Mit wem** ist sie verheiratet?",
+       "fa": "همسرش کیست؟",
+       "en": "Who is she married to?"
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -2601,8 +3974,31 @@
      "headingFA": "جواب با da(r)-",
      "headingEN": "Answers with da(r)-",
      "bodyDE": "Ist die Sache bekannt, sagst du da(r)-: Ich habe den Test bestanden und bin stolz darauf. Morgen ist die Operation. Sie hat Angst davor. Personen bekommen ein Pronomen: Ich bin stolz auf sie.",
-     "bodyFA": "وقتی موضوع معلوم است، da(r)- می‌گویی: Ich habe den Test bestanden und bin stolz darauf. (در آزمون قبول شده‌ام و به آن افتخار می‌کنم.) Morgen ist die Operation. Sie hat Angst davor. (فردا عمل است. از آن می‌ترسد.) برای آدم ضمیر می‌آید: Ich bin stolz auf sie. (به او افتخار می‌کنم.)",
-     "bodyEN": "When the thing is known, use da(r)-: Ich habe den Test bestanden und bin stolz darauf. (I passed the test and am proud of it.) Morgen ist die Operation. Sie hat Angst davor. (The operation is tomorrow. She is afraid of it.) People get a pronoun: Ich bin stolz auf sie. (I'm proud of her.)"
+     "teile": [
+      {
+       "fa": "وقتی موضوع معلوم است، da(r)- می‌گویی:",
+       "en": "When the thing is known, use da(r)-:"
+      },
+      {
+       "de": "Ich habe den Test bestanden und bin stolz **darauf**.",
+       "fa": "در آزمون قبول شده‌ام و به آن افتخار می‌کنم.",
+       "en": "I passed the test and am proud of it."
+      },
+      {
+       "de": "Morgen ist die Operation. Sie hat Angst **davor**.",
+       "fa": "فردا عمل است. او از آن می‌ترسد.",
+       "en": "The operation is tomorrow. She is afraid of it."
+      },
+      {
+       "fa": "برای آدم ضمیر می‌آید:",
+       "en": "People get a pronoun:"
+      },
+      {
+       "de": "Ich bin stolz **auf sie**.",
+       "fa": "به او افتخار می‌کنم.",
+       "en": "I'm proud of her."
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -2610,8 +4006,26 @@
      "headingFA": "da(r)- + dass یا zu",
      "headingEN": "da(r)- + dass or zu",
      "bodyDE": "Folgt ein ganzer Satz, kündigt da(r)- ihn an: Ich bin froh darüber, dass du da bist. Er hat Angst davor, allein zu sein. Bei gleichem Subjekt steht oft zu + Infinitiv.",
-     "bodyFA": "اگر یک جمله‌ی کامل بیاید، da(r)- آن را اعلام می‌کند: Ich bin froh darüber, dass du da bist. (خوشحالم که اینجایی.) Er hat Angst davor, allein zu sein. (از تنها بودن می‌ترسد.) اگر فاعل یکی باشد معمولاً zu + مصدر می‌آید.",
-     "bodyEN": "If a whole clause follows, da(r)- announces it: Ich bin froh darüber, dass du da bist. (I'm glad you are here.) Er hat Angst davor, allein zu sein. (He is afraid of being alone.) With the same subject you often use zu + infinitive."
+     "teile": [
+      {
+       "fa": "اگر یک جمله‌ی کامل بیاید، da(r)- آن را اعلام می‌کند:",
+       "en": "If a whole clause follows, da(r)- announces it:"
+      },
+      {
+       "de": "Ich bin froh **darüber, dass** du da bist.",
+       "fa": "خوشحالم که اینجایی.",
+       "en": "I'm glad you are here."
+      },
+      {
+       "de": "Er hat Angst **davor**, allein **zu** sein.",
+       "fa": "از تنها بودن می‌ترسد.",
+       "en": "He is afraid of being alone."
+      },
+      {
+       "fa": "اگر فاعل یکی باشد معمولاً zu + مصدر می‌آید.",
+       "en": "With the same subject you often use zu + infinitive."
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -2619,8 +4033,31 @@
      "headingFA": "خیلی وقت‌ها بدون da(r)-",
      "headingEN": "Often without da(r)-",
      "bodyDE": "Bei vielen Adjektiven und Nomen kann da(r)- wegfallen: Ich bin froh (darüber), dass es klappt. Ich habe Angst (davor), zu spät zu kommen. Hast du Lust (darauf), ins Kino zu gehen? Beim Sprechen ist die kurze Form üblich.",
-     "bodyFA": "در خیلی از صفت‌ها و اسم‌ها da(r)- می‌تواند حذف شود: Ich bin froh (darüber), dass es klappt. (خوشحالم که درست می‌شود.) Ich habe Angst (davor), zu spät zu kommen. (می‌ترسم دیر برسم.) Hast du Lust (darauf), ins Kino zu gehen? (حال داری برویم سینما؟) در گفتار شکل کوتاه معمول است.",
-     "bodyEN": "With many adjectives and nouns da(r)- can be dropped: Ich bin froh (darüber), dass es klappt. (I'm glad it's working out.) Ich habe Angst (davor), zu spät zu kommen. (I'm afraid of being late.) Hast du Lust (darauf), ins Kino zu gehen? (Do you feel like going to the cinema?) The short form is normal in speech."
+     "teile": [
+      {
+       "fa": "در خیلی از صفت‌ها و اسم‌ها da(r)- می‌تواند حذف شود:",
+       "en": "With many adjectives and nouns da(r)- can be dropped:"
+      },
+      {
+       "de": "Ich bin froh **(darüber)**, dass es klappt.",
+       "fa": "خوشحالم که درست می‌شود.",
+       "en": "I'm glad it's working out."
+      },
+      {
+       "de": "Ich habe Angst **(davor)**, zu spät zu kommen.",
+       "fa": "می‌ترسم دیر برسم.",
+       "en": "I'm afraid of being late."
+      },
+      {
+       "de": "Hast du Lust **(darauf)**, ins Kino zu gehen?",
+       "fa": "حال داری برویم سینما؟",
+       "en": "Do you feel like going to the cinema?"
+      },
+      {
+       "fa": "در گفتار شکل کوتاه معمول است.",
+       "en": "The short form is normal in speech."
+      }
+     ]
     }
    ],
    "examples": [
@@ -2759,8 +4196,8 @@
    "id": "nomen-adjektiv-praep-fehler",
    "slug": "nomen-adjektiv-praep-fehler",
    "titleDE": "zufrieden mit, nicht von: häufige Fehler bei Nomen und Adjektiven",
-   "titleFA": "zufrieden mit، نه von: اشتباه‌های رایج در اسم و صفت",
-   "titleEN": "zufrieden mit, not von: Common Mistakes with Nouns and Adjectives",
+   "titleFA": "اشتباه‌های رایج در اسم و صفت",
+   "titleEN": "Common Mistakes with Nouns and Adjectives",
    "levels": [
     "B1"
    ],
@@ -2773,8 +4210,52 @@
      "headingFA": "همه‌چیز von نیست",
      "headingEN": "Not everything takes von",
      "bodyDE": "Falsch: zufrieden von, Angst von, stolz von. Richtig: Ich bin zufrieden mit dir. Ich habe Angst vor dir. Ich bin stolz auf dich. Nur einige Adjektive haben von: abhängig von, begeistert von, überzeugt von.",
-     "bodyFA": "کلمه‌ی «از» فارسی همیشه von نیست. غلط: zufrieden von، Angst von، stolz von. درست: Ich bin zufrieden mit dir. (از تو راضی‌ام.) Ich habe Angst vor dir. (از تو می‌ترسم.) Ich bin stolz auf dich. (به تو افتخار می‌کنم.) فقط بعضی صفت‌ها von دارند: abhängig von، begeistert von، überzeugt von.",
-     "bodyEN": "Don't use von for everything. Wrong: zufrieden von, Angst von, stolz von. Correct: Ich bin zufrieden mit dir. (I'm satisfied with you.) Ich habe Angst vor dir. (I'm afraid of you.) Ich bin stolz auf dich. (I'm proud of you.) Only some adjectives take von: abhängig von, begeistert von, überzeugt von."
+     "teile": [
+      {
+       "fa": "کلمه‌ی «از» فارسی همیشه von نیست.",
+       "en": "Don't use von for everything."
+      },
+      {
+       "de": "Ich bin zufrieden **von** dir.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich bin zufrieden **mit** dir.",
+       "fa": "از تو راضی‌ام.",
+       "en": "I'm satisfied with you.",
+       "richtig": true
+      },
+      {
+       "de": "Ich habe Angst **von** dir.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich habe Angst **vor** dir.",
+       "fa": "از تو می‌ترسم.",
+       "en": "I'm afraid of you.",
+       "richtig": true
+      },
+      {
+       "de": "Ich bin stolz **von** dir.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich bin stolz **auf** dich.",
+       "fa": "به تو افتخار می‌کنم.",
+       "en": "I'm proud of you.",
+       "richtig": true
+      },
+      {
+       "fa": "فقط بعضی صفت‌ها von دارند: abhängig von، begeistert von، überzeugt von.",
+       "en": "Only some adjectives take von: abhängig von, begeistert von, überzeugt von."
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -2782,8 +4263,49 @@
      "headingFA": "آدم‌ها و رابطه‌ها",
      "headingEN": "People and relationships",
      "bodyDE": "verheiratet mit, befreundet mit, verwandt mit (mit + Dativ), aber verliebt in (Akkusativ) und nett zu, freundlich zu (Dativ). Falsch: Er ist nett mit mir. Richtig: Er ist nett zu mir.",
-     "bodyFA": "verheiratet mit (متأهل با)، befreundet mit (دوست با) و verwandt mit (خویشاوند با) mit + Dativ دارند؛ ولی verliebt in (Akkusativ) و nett zu، freundlich zu (Dativ). غلط: Er ist nett mit mir. درست: Er ist nett zu mir. (او با من مهربان است.)",
-     "bodyEN": "verheiratet mit (married to), befreundet mit (friends with) and verwandt mit (related to) take mit + dative, but verliebt in (accusative) and nett zu, freundlich zu (dative). Wrong: Er ist nett mit mir. Correct: Er ist nett zu mir. (He is nice to me.)"
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "verheiratet mit",
+         "fa": "متأهل با؛ Dativ",
+         "en": "married to; dative"
+        },
+        {
+         "de": "befreundet mit",
+         "fa": "دوست با؛ Dativ",
+         "en": "friends with; dative"
+        },
+        {
+         "de": "verwandt mit",
+         "fa": "خویشاوند با؛ Dativ",
+         "en": "related to; dative"
+        },
+        {
+         "de": "verliebt in",
+         "fa": "عاشقِ؛ Akkusativ",
+         "en": "in love with; accusative"
+        },
+        {
+         "de": "nett zu, freundlich zu",
+         "fa": "مهربان با؛ Dativ",
+         "en": "nice to, friendly to; dative"
+        }
+       ]
+      },
+      {
+       "de": "Er ist **nett mit** mir.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Er ist **nett zu** mir.",
+       "fa": "او با من مهربان است.",
+       "en": "He is nice to me.",
+       "richtig": true
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -2791,8 +4313,42 @@
      "headingFA": "فعل یا صفت؟",
      "headingEN": "Verb or adjective?",
      "bodyDE": "Mische die Formen nicht. Falsch: Ich bin interessiert für Kunst. Richtig: Ich bin an Kunst interessiert. Oder: Ich interessiere mich für Kunst. Falsch: Ich bin Angst. Richtig: Ich habe Angst.",
-     "bodyFA": "شکل‌ها را قاطی نکن. غلط: Ich bin interessiert für Kunst. درست: Ich bin an Kunst interessiert. یا: Ich interessiere mich für Kunst. (به هنر علاقه دارم.) غلط: Ich bin Angst. درست: Ich habe Angst. (می‌ترسم.)",
-     "bodyEN": "Don't mix the forms. Wrong: Ich bin interessiert für Kunst. Correct: Ich bin an Kunst interessiert. Or: Ich interessiere mich für Kunst. (I'm interested in art.) Wrong: Ich bin Angst. Correct: Ich habe Angst. (I'm afraid.)"
+     "teile": [
+      {
+       "fa": "شکل‌ها را قاطی نکن.",
+       "en": "Don't mix the forms."
+      },
+      {
+       "de": "Ich bin interessiert **für** Kunst.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich bin **an** Kunst **interessiert**.",
+       "fa": "به هنر علاقه‌مندم.",
+       "en": "I'm interested in art.",
+       "richtig": true
+      },
+      {
+       "de": "Ich **interessiere mich für** Kunst.",
+       "fa": "به هنر علاقه دارم.",
+       "en": "I'm interested in art.",
+       "richtig": true
+      },
+      {
+       "de": "Ich **bin** Angst.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich **habe** Angst.",
+       "fa": "می‌ترسم.",
+       "en": "I'm afraid.",
+       "richtig": true
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -2800,8 +4356,50 @@
      "headingFA": "حالت اشتباه",
      "headingEN": "Wrong case",
      "bodyDE": "Falsch: stolz auf meinem Sohn. Richtig: stolz auf meinen Sohn. Falsch: Interesse an die Stelle. Richtig: Interesse an der Stelle. Lerne den Kasus immer mit: stolz auf + Akkusativ, Interesse an + Dativ.",
-     "bodyFA": "غلط: stolz auf meinem Sohn. درست: stolz auf meinen Sohn. (مفتخر به پسرم) غلط: Interesse an die Stelle. درست: Interesse an der Stelle. (علاقه به آن شغل) حالت را هم همیشه با آن حفظ کن: stolz auf + Akkusativ، Interesse an + Dativ.",
-     "bodyEN": "Wrong: stolz auf meinem Sohn. Correct: stolz auf meinen Sohn. (proud of my son) Wrong: Interesse an die Stelle. Correct: Interesse an der Stelle. (interest in the job) Always learn the case too: stolz auf + accusative, Interesse an + dative."
+     "teile": [
+      {
+       "de": "Ich bin stolz auf **meinem** Sohn.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich bin stolz auf **meinen** Sohn.",
+       "fa": "به پسرم افتخار می‌کنم.",
+       "en": "I'm proud of my son.",
+       "richtig": true,
+       "analyse": [
+        {
+         "de": "stolz auf",
+         "fa": "Akkusativ می‌گیرد",
+         "en": "takes the accusative"
+        }
+       ]
+      },
+      {
+       "de": "Ich habe Interesse an **die** Stelle.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich habe Interesse an **der** Stelle.",
+       "fa": "به آن شغل علاقه دارم.",
+       "en": "I'm interested in the job.",
+       "richtig": true,
+       "analyse": [
+        {
+         "de": "Interesse an",
+         "fa": "Dativ می‌گیرد",
+         "en": "takes the dative"
+        }
+       ]
+      },
+      {
+       "fa": "حالت را هم همیشه با کلمه حفظ کن.",
+       "en": "Always learn the case together with the word."
+      }
+     ]
     }
    ],
    "examples": [
@@ -2945,8 +4543,8 @@
    "id": "adjektiv-praep-stellung",
    "slug": "adjektiv-praep-stellung",
    "titleDE": "mit dem Ergebnis zufrieden, der für Kinder geeignete Film: Stellung",
-   "titleFA": "mit dem Ergebnis zufrieden، der für Kinder geeignete Film: جای کلمه‌ها",
-   "titleEN": "mit dem Ergebnis zufrieden, der für Kinder geeignete Film: Word Order",
+   "titleFA": "جای کلمه‌ها",
+   "titleEN": "Word Order",
    "levels": [
     "B2"
    ],
@@ -2959,8 +4557,26 @@
      "headingFA": "قبل یا بعد از صفت",
      "headingEN": "Before or after the adjective",
      "bodyDE": "Die Ergänzung kann vor oder nach dem Adjektiv stehen: Ich bin mit dem Ergebnis zufrieden. Ich bin zufrieden mit dem Ergebnis. Beides ist richtig. In Texten steht sie öfter davor, lange Ergänzungen und dass-Sätze stehen dahinter.",
-     "bodyFA": "متمم می‌تواند قبل یا بعد از صفت بیاید: Ich bin mit dem Ergebnis zufrieden. Ich bin zufrieden mit dem Ergebnis. (از نتیجه راضی‌ام.) هر دو درست‌اند. در متن بیشتر قبل از صفت می‌آید؛ متمم‌های طولانی و جمله‌ی dass بعد از آن می‌آیند.",
-     "bodyEN": "The complement can come before or after the adjective: Ich bin mit dem Ergebnis zufrieden. Ich bin zufrieden mit dem Ergebnis. (I'm satisfied with the result.) Both are correct. In written texts it is more often before; long complements and dass clauses come after."
+     "teile": [
+      {
+       "fa": "متمم می‌تواند قبل یا بعد از صفت بیاید:",
+       "en": "The complement can come before or after the adjective:"
+      },
+      {
+       "de": "Ich bin **mit dem Ergebnis zufrieden**.",
+       "fa": "از نتیجه راضی‌ام.",
+       "en": "I'm satisfied with the result."
+      },
+      {
+       "de": "Ich bin **zufrieden mit dem Ergebnis**.",
+       "fa": "از نتیجه راضی‌ام.",
+       "en": "I'm satisfied with the result."
+      },
+      {
+       "fa": "هر دو درست‌اند. در متن بیشتر قبل از صفت می‌آید؛ متمم‌های طولانی و جمله‌ی dass بعد از آن می‌آیند.",
+       "en": "Both are correct. In written texts it is more often before; long complements and dass clauses come after."
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -2968,8 +4584,31 @@
      "headingFA": "در جمله‌ی وابسته و با nicht",
      "headingEN": "In subordinate clauses and with nicht",
      "bodyDE": "Im Nebensatz steht das Verb ganz am Ende: …, weil sie mit dem Ergebnis zufrieden ist. nicht steht vor der Präposition oder vor dem Adjektiv: Sie ist nicht mit allem einverstanden. Sie ist mit dem Plan nicht einverstanden.",
-     "bodyFA": "در جمله‌ی وابسته فعل کاملاً آخر می‌آید: …, weil sie mit dem Ergebnis zufrieden ist. (چون از نتیجه راضی است.) nicht قبل از حرف اضافه یا قبل از صفت می‌آید: Sie ist nicht mit allem einverstanden. (با همه‌چیز موافق نیست.) Sie ist mit dem Plan nicht einverstanden. (با برنامه موافق نیست.)",
-     "bodyEN": "In a subordinate clause the verb goes to the very end: …, weil sie mit dem Ergebnis zufrieden ist. (because she is satisfied with the result) nicht comes before the preposition or before the adjective: Sie ist nicht mit allem einverstanden. (She doesn't agree with everything.) Sie ist mit dem Plan nicht einverstanden. (She doesn't agree with the plan.)"
+     "teile": [
+      {
+       "fa": "در جمله‌ی وابسته فعل کاملاً آخر می‌آید:",
+       "en": "In a subordinate clause the verb goes to the very end:"
+      },
+      {
+       "de": "Sie feiert, weil sie mit dem Ergebnis **zufrieden ist**.",
+       "fa": "او جشن می‌گیرد، چون از نتیجه راضی است.",
+       "en": "She is celebrating because she is satisfied with the result."
+      },
+      {
+       "fa": "nicht قبل از حرف اضافه یا قبل از صفت می‌آید:",
+       "en": "nicht comes before the preposition or before the adjective:"
+      },
+      {
+       "de": "Sie ist **nicht** mit allem einverstanden.",
+       "fa": "با همه‌چیز موافق نیست.",
+       "en": "She doesn't agree with everything."
+      },
+      {
+       "de": "Sie ist mit dem Plan **nicht** einverstanden.",
+       "fa": "با برنامه موافق نیست.",
+       "en": "She doesn't agree with the plan."
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -2977,8 +4616,36 @@
      "headingFA": "قبل از اسم: صفت گسترده",
      "headingEN": "Before the noun: extended attribute",
      "bodyDE": "Steht das Adjektiv vor einem Nomen, steht die Ergänzung zwischen Artikel und Adjektiv: ein Film, der für Kinder geeignet ist ⇒ ein für Kinder geeigneter Film. Das Adjektiv bekommt die normale Endung.",
-     "bodyFA": "وقتی صفت قبل از اسم می‌آید، متمم بین آرتیکل و صفت قرار می‌گیرد: ein Film, der für Kinder geeignet ist ⇐ ein für Kinder geeigneter Film. (فیلمی مناسب بچه‌ها) صفت پایانه‌ی معمولی می‌گیرد.",
-     "bodyEN": "When the adjective stands before a noun, the complement goes between article and adjective: ein Film, der für Kinder geeignet ist ⇒ ein für Kinder geeigneter Film. (a film suitable for children) The adjective takes its normal ending."
+     "teile": [
+      {
+       "fa": "وقتی صفت قبل از اسم می‌آید، متمم بین آرتیکل و صفت قرار می‌گیرد:",
+       "en": "When the adjective stands before a noun, the complement goes between article and adjective:"
+      },
+      {
+       "de": "Das ist ein Film, der **für Kinder geeignet** ist.",
+       "fa": "این فیلمی است که برای بچه‌ها مناسب است.",
+       "en": "This is a film that is suitable for children.",
+       "analyse": [
+        {
+         "de": "der … ist",
+         "fa": "جمله‌ی موصولی",
+         "en": "relative clause"
+        }
+       ]
+      },
+      {
+       "de": "Das ist ein **für Kinder geeigneter** Film.",
+       "fa": "این فیلمی مناسب بچه‌هاست.",
+       "en": "This is a film suitable for children.",
+       "analyse": [
+        {
+         "de": "geeigneter",
+         "fa": "صفت با پایانه‌ی معمولی",
+         "en": "adjective with its normal ending"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -2986,8 +4653,22 @@
      "headingFA": "این‌طور صفت‌های طولانی را باز کن",
      "headingEN": "How to unpack long attributes",
      "bodyDE": "Solche Formen findest du vor allem in Zeitungen und Fachtexten. Mach einen Relativsatz daraus: die von ihren Eltern abhängigen Jugendlichen ⇒ die Jugendlichen, die von ihren Eltern abhängig sind.",
-     "bodyFA": "این شکل‌ها بیشتر در روزنامه و متن تخصصی می‌آیند. از آن‌ها جمله‌ی موصولی بساز: die von ihren Eltern abhängigen Jugendlichen ⇐ die Jugendlichen, die von ihren Eltern abhängig sind. (نوجوانانی که به پدر و مادرشان وابسته‌اند)",
-     "bodyEN": "You mostly find such forms in newspapers and specialist texts. Turn them into a relative clause: die von ihren Eltern abhängigen Jugendlichen ⇒ die Jugendlichen, die von ihren Eltern abhängig sind. (the young people who are dependent on their parents)"
+     "teile": [
+      {
+       "fa": "این شکل‌ها بیشتر در روزنامه و متن تخصصی می‌آیند. از آن‌ها جمله‌ی موصولی بساز:",
+       "en": "You mostly find such forms in newspapers and specialist texts. Turn them into a relative clause:"
+      },
+      {
+       "de": "Wir helfen den **von ihren Eltern abhängigen** Jugendlichen.",
+       "fa": "به نوجوانان وابسته به پدر و مادرشان کمک می‌کنیم.",
+       "en": "We help the young people dependent on their parents."
+      },
+      {
+       "de": "Wir helfen den Jugendlichen, die **von ihren Eltern abhängig** sind.",
+       "fa": "به نوجوانانی کمک می‌کنیم که به پدر و مادرشان وابسته‌اند.",
+       "en": "We help the young people who are dependent on their parents."
+      }
+     ]
     }
    ],
    "examples": [
@@ -3113,8 +4794,8 @@
    "id": "nomen-praep-objekt",
    "slug": "nomen-praep-objekt",
    "titleDE": "lieben – die Liebe zu: Das Verb hat keine Präposition, das Nomen schon",
-   "titleFA": "lieben – die Liebe zu: فعل حرف اضافه ندارد، اسم دارد",
-   "titleEN": "lieben – die Liebe zu: No Preposition with the Verb, but with the Noun",
+   "titleFA": "فعل حرف اضافه ندارد، اسم دارد",
+   "titleEN": "No Preposition with the Verb, but with the Noun",
    "levels": [
     "B2"
    ],
@@ -3127,8 +4808,40 @@
      "headingFA": "از Akkusativ حرف اضافه می‌شود",
      "headingEN": "The accusative becomes a preposition",
      "bodyDE": "Viele Verben haben ein Akkusativobjekt ohne Präposition, das Nomen braucht aber eine: Er liebt die Musik. ⇒ seine Liebe zur Musik. Sie wünscht sich Ruhe. ⇒ ihr Wunsch nach Ruhe. Diese Präposition musst du mit dem Nomen lernen.",
-     "bodyFA": "خیلی از فعل‌ها مفعول Akkusativ بدون حرف اضافه دارند، ولی اسم حرف اضافه لازم دارد: Er liebt die Musik. ⇐ seine Liebe zur Musik. (عشقش به موسیقی) Sie wünscht sich Ruhe. ⇐ ihr Wunsch nach Ruhe. (آرزویش برای آرامش) این حرف اضافه را باید با خود اسم حفظ کنی.",
-     "bodyEN": "Many verbs have an accusative object without a preposition, but the noun needs one: Er liebt die Musik. ⇒ seine Liebe zur Musik. (his love of music) Sie wünscht sich Ruhe. ⇒ ihr Wunsch nach Ruhe. (her wish for peace and quiet) You have to learn this preposition with the noun."
+     "teile": [
+      {
+       "fa": "خیلی از فعل‌ها مفعول Akkusativ بدون حرف اضافه دارند، ولی اسم حرف اضافه لازم دارد:",
+       "en": "Many verbs have an accusative object without a preposition, but the noun needs one:"
+      },
+      {
+       "de": "Er **liebt die** Musik.",
+       "fa": "او موسیقی را دوست دارد.",
+       "en": "He loves music.",
+       "analyse": [
+        {
+         "de": "seine Liebe zur Musik",
+         "fa": "عشقش به موسیقی",
+         "en": "his love of music"
+        }
+       ]
+      },
+      {
+       "de": "Sie **wünscht sich** Ruhe.",
+       "fa": "او آرامش می‌خواهد.",
+       "en": "She wishes for peace and quiet.",
+       "analyse": [
+        {
+         "de": "ihr Wunsch nach Ruhe",
+         "fa": "آرزویش برای آرامش",
+         "en": "her wish for peace and quiet"
+        }
+       ]
+      },
+      {
+       "fa": "این حرف اضافه را باید با خود اسم حفظ کنی.",
+       "en": "You have to learn this preposition with the noun."
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -3136,8 +4849,36 @@
      "headingFA": "nach: Wunsch، Forderung، Verlangen",
      "headingEN": "nach: Wunsch, Forderung, Verlangen",
      "bodyDE": "Nomen mit der Bedeutung 'etwas haben wollen' haben oft nach + Dativ: der Wunsch nach Freiheit, die Forderung nach mehr Lohn, die Nachfrage nach Wohnungen, das Bedürfnis nach Sicherheit.",
-     "bodyFA": "اسم‌هایی با معنی «چیزی را خواستن» معمولاً nach + Dativ دارند: der Wunsch nach Freiheit (آرزوی آزادی)، die Forderung nach mehr Lohn (درخواست حقوق بیشتر)، die Nachfrage nach Wohnungen (تقاضا برای خانه)، das Bedürfnis nach Sicherheit (نیاز به امنیت).",
-     "bodyEN": "Nouns meaning 'wanting something' often take nach + dative: der Wunsch nach Freiheit (the wish for freedom), die Forderung nach mehr Lohn (the demand for higher pay), die Nachfrage nach Wohnungen (the demand for flats), das Bedürfnis nach Sicherheit (the need for security)."
+     "teile": [
+      {
+       "fa": "اسم‌هایی با معنی «چیزی را خواستن» معمولاً nach + Dativ دارند:",
+       "en": "Nouns meaning 'wanting something' often take nach + dative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Wunsch nach Freiheit",
+         "fa": "آرزوی آزادی",
+         "en": "the wish for freedom"
+        },
+        {
+         "de": "die Forderung nach mehr Lohn",
+         "fa": "درخواست حقوق بیشتر",
+         "en": "the demand for higher pay"
+        },
+        {
+         "de": "die Nachfrage nach Wohnungen",
+         "fa": "تقاضا برای خانه",
+         "en": "the demand for flats"
+        },
+        {
+         "de": "das Bedürfnis nach Sicherheit",
+         "fa": "نیاز به امنیت",
+         "en": "the need for security"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -3145,8 +4886,42 @@
      "headingFA": "احساس‌ها: zu، auf، vor، gegen",
      "headingEN": "Feelings: zu, auf, vor, gegen",
      "bodyDE": "die Liebe zu und die Freundschaft zu oder mit; der Hass auf und die Wut auf + Akkusativ; der Respekt vor + Dativ (jemanden respektieren); die Abneigung gegen + Akkusativ (etwas nicht mögen).",
-     "bodyFA": "die Liebe zu (عشق به) و die Freundschaft zu یا mit (دوستی با)؛ der Hass auf (نفرت از) و die Wut auf (خشم از) + Akkusativ؛ der Respekt vor + Dativ (احترام به؛ فعل: jemanden respektieren)؛ die Abneigung gegen + Akkusativ (بیزاری از).",
-     "bodyEN": "die Liebe zu (love of) and die Freundschaft zu or mit (friendship with); der Hass auf (hatred of) and die Wut auf (anger at) + accusative; der Respekt vor + dative (respect for; verb: jemanden respektieren); die Abneigung gegen + accusative (dislike of)."
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "die Liebe zu",
+         "fa": "عشق به؛ Dativ",
+         "en": "love of; dative"
+        },
+        {
+         "de": "die Freundschaft zu / mit",
+         "fa": "دوستی با؛ Dativ",
+         "en": "friendship with; dative"
+        },
+        {
+         "de": "der Hass auf",
+         "fa": "نفرت از؛ Akkusativ",
+         "en": "hatred of; accusative"
+        },
+        {
+         "de": "die Wut auf",
+         "fa": "خشم از؛ Akkusativ",
+         "en": "anger at; accusative"
+        },
+        {
+         "de": "der Respekt vor",
+         "fa": "احترام به؛ Dativ",
+         "en": "respect for; dative"
+        },
+        {
+         "de": "die Abneigung gegen",
+         "fa": "بیزاری از؛ Akkusativ",
+         "en": "dislike of; accusative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -3154,8 +4929,41 @@
      "headingFA": "Einfluss، Kritik، Besuch",
      "headingEN": "Einfluss, Kritik, Besuch",
      "bodyDE": "etwas beeinflussen ⇒ der Einfluss auf + Akkusativ. etwas kritisieren ⇒ die Kritik an + Dativ. jemanden besuchen ⇒ der Besuch bei + Dativ. etwas brauchen ⇒ der Bedarf an + Dativ. jemandem helfen ⇒ die Hilfe für + Akkusativ.",
-     "bodyFA": "etwas beeinflussen ⇐ der Einfluss auf + Akkusativ (تأثیر بر). etwas kritisieren ⇐ die Kritik an + Dativ (انتقاد از). jemanden besuchen ⇐ der Besuch bei + Dativ (دیدار با). etwas brauchen ⇐ der Bedarf an + Dativ (نیاز به). jemandem helfen ⇐ die Hilfe für + Akkusativ (کمک به).",
-     "bodyEN": "etwas beeinflussen ⇒ der Einfluss auf + accusative (influence on). etwas kritisieren ⇒ die Kritik an + dative (criticism of). jemanden besuchen ⇒ der Besuch bei + dative (visit to). etwas brauchen ⇒ der Bedarf an + dative (need for). jemandem helfen ⇒ die Hilfe für + accusative (help for)."
+     "teile": [
+      {
+       "fa": "فعل بدون حرف اضافه، اسم با حرف اضافه:",
+       "en": "The verb without, the noun with a preposition:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "beeinflussen · der Einfluss auf",
+         "fa": "تأثیر بر؛ Akkusativ",
+         "en": "influence on; accusative"
+        },
+        {
+         "de": "kritisieren · die Kritik an",
+         "fa": "انتقاد از؛ Dativ",
+         "en": "criticism of; dative"
+        },
+        {
+         "de": "besuchen · der Besuch bei",
+         "fa": "دیدار با؛ Dativ",
+         "en": "visit to; dative"
+        },
+        {
+         "de": "brauchen · der Bedarf an",
+         "fa": "نیاز به؛ Dativ",
+         "en": "need for; dative"
+        },
+        {
+         "de": "helfen · die Hilfe für",
+         "fa": "کمک به؛ Akkusativ",
+         "en": "help for; accusative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -3315,8 +5123,8 @@
    "id": "nomen-praep-nominalstil",
    "slug": "nomen-praep-nominalstil",
    "titleDE": "die Angst der Kinder vor dem Hund: vom Satz zur Nomengruppe",
-   "titleFA": "die Angst der Kinder vor dem Hund: از جمله به عبارت اسمی",
-   "titleEN": "die Angst der Kinder vor dem Hund: From Clause to Noun Phrase",
+   "titleFA": "از جمله به عبارت اسمی",
+   "titleEN": "From Clause to Noun Phrase",
    "levels": [
     "B2"
    ],
@@ -3329,8 +5137,29 @@
      "headingFA": "کی؟ Genitiv. از چه؟ حرف اضافه.",
      "headingEN": "Who? Genitive. Of what? Preposition.",
      "bodyDE": "In der Nomengruppe steht zuerst das Nomen, dann die Person im Genitiv, dann die Präposition: Die Kinder haben Angst vor dem Hund. ⇒ die Angst der Kinder vor dem Hund.",
-     "bodyFA": "در عبارت اسمی اول اسم می‌آید، بعد شخص در Genitiv و بعد حرف اضافه: Die Kinder haben Angst vor dem Hund. ⇐ die Angst der Kinder vor dem Hund. (ترس بچه‌ها از سگ)",
-     "bodyEN": "In the noun phrase the noun comes first, then the person in the genitive, then the preposition: Die Kinder haben Angst vor dem Hund. ⇒ die Angst der Kinder vor dem Hund. (the children's fear of the dog)"
+     "teile": [
+      {
+       "fa": "در عبارت اسمی اول اسم می‌آید، بعد شخص در Genitiv و بعد حرف اضافه:",
+       "en": "In the noun phrase the noun comes first, then the person in the genitive, then the preposition:"
+      },
+      {
+       "de": "Die Kinder haben **Angst vor** dem Hund.",
+       "fa": "بچه‌ها از سگ می‌ترسند.",
+       "en": "The children are afraid of the dog."
+      },
+      {
+       "de": "Die **Angst der Kinder vor** dem Hund ist groß.",
+       "fa": "ترس بچه‌ها از سگ زیاد است.",
+       "en": "The children's fear of the dog is great.",
+       "analyse": [
+        {
+         "de": "der Kinder",
+         "fa": "شخص در Genitiv",
+         "en": "the person in the genitive"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -3338,8 +5167,36 @@
      "headingFA": "ضمیر، صفت ملکی می‌شود",
      "headingEN": "Pronoun becomes possessive article",
      "bodyDE": "Ist die Person ein Pronomen, steht ein Possessivartikel vor dem Nomen: Er nimmt an dem Kurs teil. ⇒ seine Teilnahme an dem Kurs. Sie interessiert sich für Kunst. ⇒ ihr Interesse an Kunst.",
-     "bodyFA": "اگر شخص ضمیر باشد، صفت ملکی قبل از اسم می‌آید: Er nimmt an dem Kurs teil. ⇐ seine Teilnahme an dem Kurs. (شرکتش در دوره) Sie interessiert sich für Kunst. ⇐ ihr Interesse an Kunst. (علاقه‌اش به هنر)",
-     "bodyEN": "If the person is a pronoun, a possessive article goes before the noun: Er nimmt an dem Kurs teil. ⇒ seine Teilnahme an dem Kurs. (his participation in the course) Sie interessiert sich für Kunst. ⇒ ihr Interesse an Kunst. (her interest in art)"
+     "teile": [
+      {
+       "fa": "اگر شخص ضمیر باشد، صفت ملکی قبل از اسم می‌آید:",
+       "en": "If the person is a pronoun, a possessive article goes before the noun:"
+      },
+      {
+       "de": "**Er** nimmt an dem Kurs teil.",
+       "fa": "او در دوره شرکت می‌کند.",
+       "en": "He takes part in the course.",
+       "analyse": [
+        {
+         "de": "seine Teilnahme an dem Kurs",
+         "fa": "شرکتش در دوره",
+         "en": "his participation in the course"
+        }
+       ]
+      },
+      {
+       "de": "**Sie** interessiert sich für Kunst.",
+       "fa": "او به هنر علاقه دارد.",
+       "en": "She is interested in art.",
+       "analyse": [
+        {
+         "de": "ihr Interesse an Kunst",
+         "fa": "علاقه‌اش به هنر",
+         "en": "her interest in art"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -3347,8 +5204,32 @@
      "headingFA": "از جمله‌ی وابسته",
      "headingEN": "From a subordinate clause",
      "bodyDE": "Mit wegen, trotz, nach oder bei wird aus dem Nebensatz eine kurze Gruppe: Weil er Angst vor der Prüfung hatte, … ⇒ Wegen seiner Angst vor der Prüfung … Nachdem sie sich von ihm getrennt hatte, … ⇒ Nach der Trennung von ihm …",
-     "bodyFA": "با wegen، trotz، nach یا bei جمله‌ی وابسته به یک عبارت کوتاه تبدیل می‌شود: Weil er Angst vor der Prüfung hatte, … ⇐ Wegen seiner Angst vor der Prüfung … (به خاطر ترسش از امتحان) Nachdem sie sich von ihm getrennt hatte, … ⇐ Nach der Trennung von ihm … (بعد از جدایی از او)",
-     "bodyEN": "With wegen, trotz, nach or bei a subordinate clause becomes a short phrase: Weil er Angst vor der Prüfung hatte, … ⇒ Wegen seiner Angst vor der Prüfung … (because of his fear of the exam) Nachdem sie sich von ihm getrennt hatte, … ⇒ Nach der Trennung von ihm … (after separating from him)"
+     "teile": [
+      {
+       "fa": "با wegen، trotz، nach یا bei جمله‌ی وابسته به یک عبارت کوتاه تبدیل می‌شود:",
+       "en": "With wegen, trotz, nach or bei a subordinate clause becomes a short phrase:"
+      },
+      {
+       "de": "**Weil** er Angst vor der Prüfung hatte, schlief er schlecht.",
+       "fa": "چون از امتحان می‌ترسید، بد خوابید.",
+       "en": "Because he was afraid of the exam, he slept badly."
+      },
+      {
+       "de": "**Wegen seiner Angst** vor der Prüfung schlief er schlecht.",
+       "fa": "به خاطر ترسش از امتحان بد خوابید.",
+       "en": "Because of his fear of the exam he slept badly."
+      },
+      {
+       "de": "**Nachdem** sie sich von ihm getrennt hatte, zog sie um.",
+       "fa": "بعد از اینکه از او جدا شد، اسباب‌کشی کرد.",
+       "en": "After she had separated from him, she moved."
+      },
+      {
+       "de": "**Nach der Trennung** von ihm zog sie um.",
+       "fa": "بعد از جدایی از او اسباب‌کشی کرد.",
+       "en": "After separating from him she moved."
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -3356,8 +5237,25 @@
      "headingFA": "کی استفاده می‌شود؟",
      "headingEN": "When is it used?",
      "bodyDE": "Diesen Nominalstil findest du in Berichten, Zeitungen und Prüfungstexten. Beim Sprechen klingt der Satz mit Verb natürlicher. sich fällt im Nomen immer weg: sich vorbereiten ⇒ die Vorbereitung.",
-     "bodyFA": "این سبک اسمی در گزارش، روزنامه و متن‌های امتحانی می‌آید. در گفتار جمله با فعل طبیعی‌تر است. sich در اسم همیشه حذف می‌شود: sich vorbereiten ⇐ die Vorbereitung (آمادگی).",
-     "bodyEN": "You find this nominal style in reports, newspapers and exam texts. In speech the version with a verb sounds more natural. sich always disappears in the noun: sich vorbereiten ⇒ die Vorbereitung (preparation)."
+     "teile": [
+      {
+       "fa": "این سبک اسمی در گزارش، روزنامه و متن‌های امتحانی می‌آید. در گفتار جمله با فعل طبیعی‌تر است.",
+       "en": "You find this nominal style in reports, newspapers and exam texts. In speech the version with a verb sounds more natural."
+      },
+      {
+       "fa": "ضمیر sich در اسم همیشه حذف می‌شود:",
+       "en": "sich always disappears in the noun:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sich vorbereiten · die Vorbereitung",
+         "fa": "آماده شدن · آمادگی",
+         "en": "to prepare · preparation"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -3489,8 +5387,8 @@
    "id": "nomen-adjektiv-praep-gehoben",
    "slug": "nomen-adjektiv-praep-gehoben",
    "titleDE": "misstrauisch gegenüber, Anspruch auf, arm an: gehobene Sprache",
-   "titleFA": "misstrauisch gegenüber، Anspruch auf، arm an: زبان رسمی",
-   "titleEN": "misstrauisch gegenüber, Anspruch auf, arm an: Formal Language",
+   "titleFA": "زبان رسمی",
+   "titleEN": "Formal Language",
    "levels": [
     "C1"
    ],
@@ -3503,8 +5401,57 @@
      "headingFA": "نگرش به آدم‌ها و ایده‌ها: gegenüber",
      "headingEN": "Attitude to people and ideas: gegenüber",
      "bodyDE": "gegenüber + Dativ zeigt eine Haltung: misstrauisch gegenüber Fremden, aufgeschlossen gegenüber neuen Ideen, zurückhaltend gegenüber der Presse. Auch bei Nomen: das Misstrauen gegenüber den Medien. Ein Pronomen steht davor: Er war mir gegenüber misstrauisch. offen hat für: offen für Kritik.",
-     "bodyFA": "gegenüber + Dativ یک نگرش را نشان می‌دهد: misstrauisch gegenüber Fremden (بدگمان به غریبه‌ها)، aufgeschlossen gegenüber neuen Ideen (پذیرای ایده‌های نو)، zurückhaltend gegenüber der Presse (محتاط در برابر مطبوعات). با اسم هم می‌آید: das Misstrauen gegenüber den Medien (بی‌اعتمادی به رسانه‌ها). ضمیر قبل از آن می‌آید: Er war mir gegenüber misstrauisch. (به من بدگمان بود.) offen با für می‌آید: offen für Kritik (پذیرای انتقاد).",
-     "bodyEN": "gegenüber + dative shows an attitude: misstrauisch gegenüber Fremden (suspicious of strangers), aufgeschlossen gegenüber neuen Ideen (open to new ideas), zurückhaltend gegenüber der Presse (reserved towards the press). Also with nouns: das Misstrauen gegenüber den Medien (distrust of the media). A pronoun goes before it: Er war mir gegenüber misstrauisch. (He was suspicious of me.) offen takes für: offen für Kritik (open to criticism)."
+     "teile": [
+      {
+       "fa": "gegenüber + Dativ یک نگرش را نشان می‌دهد:",
+       "en": "gegenüber + dative shows an attitude:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "misstrauisch gegenüber Fremden",
+         "fa": "بدگمان به غریبه‌ها",
+         "en": "suspicious of strangers"
+        },
+        {
+         "de": "aufgeschlossen gegenüber neuen Ideen",
+         "fa": "پذیرای ایده‌های نو",
+         "en": "open to new ideas"
+        },
+        {
+         "de": "zurückhaltend gegenüber der Presse",
+         "fa": "محتاط در برابر مطبوعات",
+         "en": "reserved towards the press"
+        }
+       ]
+      },
+      {
+       "fa": "با اسم هم می‌آید:",
+       "en": "It also goes with nouns:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Misstrauen gegenüber",
+         "fa": "بی‌اعتمادی به",
+         "en": "distrust of"
+        }
+       ]
+      },
+      {
+       "fa": "ضمیر قبل از آن می‌آید:",
+       "en": "A pronoun goes before it:"
+      },
+      {
+       "de": "Er war **mir gegenüber** misstrauisch.",
+       "fa": "به من بدگمان بود.",
+       "en": "He was suspicious of me."
+      },
+      {
+       "fa": "offen با für می‌آید: offen für Kritik (پذیرای انتقاد).",
+       "en": "offen takes für: offen für Kritik (open to criticism)."
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -3512,8 +5459,68 @@
      "headingFA": "حقوق و اداره",
      "headingEN": "Law and administration",
      "bodyDE": "der Anspruch auf + Akkusativ: Sie haben Anspruch auf Urlaub. der Antrag auf + Akkusativ: ein Antrag auf Verlängerung. der Einspruch gegen + Akkusativ: Er legt Einspruch gegen den Bescheid ein. die Verpflichtung zu + Dativ: die Verpflichtung zur Zahlung. berechtigt zu + Dativ: Sie sind zum Rabatt berechtigt.",
-     "bodyFA": "der Anspruch auf + Akkusativ یعنی حق داشتن بر: Sie haben Anspruch auf Urlaub. (حق مرخصی دارید.) der Antrag auf + Akkusativ یعنی درخواست رسمی: ein Antrag auf Verlängerung (درخواست تمدید). der Einspruch gegen + Akkusativ یعنی اعتراض رسمی: Er legt Einspruch gegen den Bescheid ein. (به حکم اعتراض می‌کند.) die Verpflichtung zu + Dativ: die Verpflichtung zur Zahlung (تعهد به پرداخت). berechtigt zu + Dativ یعنی مجاز به: Sie sind zum Rabatt berechtigt. (حق تخفیف دارید.)",
-     "bodyEN": "der Anspruch auf + accusative (entitlement to): Sie haben Anspruch auf Urlaub. (You are entitled to holiday.) der Antrag auf + accusative (application for): ein Antrag auf Verlängerung (an application for an extension). der Einspruch gegen + accusative (objection to): Er legt Einspruch gegen den Bescheid ein. (He objects to the decision.) die Verpflichtung zu + dative (obligation to): die Verpflichtung zur Zahlung (the obligation to pay). berechtigt zu + dative (entitled to): Sie sind zum Rabatt berechtigt. (You are entitled to the discount.)"
+     "teile": [
+      {
+       "de": "Sie haben **Anspruch auf** Urlaub.",
+       "fa": "حق مرخصی دارید.",
+       "en": "You are entitled to holiday.",
+       "analyse": [
+        {
+         "de": "der Anspruch auf + Akkusativ",
+         "fa": "حق داشتن بر",
+         "en": "entitlement to"
+        }
+       ]
+      },
+      {
+       "de": "Sie stellt einen **Antrag auf** Verlängerung.",
+       "fa": "او درخواست تمدید می‌دهد.",
+       "en": "She applies for an extension.",
+       "analyse": [
+        {
+         "de": "der Antrag auf + Akkusativ",
+         "fa": "درخواست رسمی",
+         "en": "application for"
+        }
+       ]
+      },
+      {
+       "de": "Er legt **Einspruch gegen** den Bescheid **ein**.",
+       "fa": "به حکم اعتراض می‌کند.",
+       "en": "He objects to the decision.",
+       "analyse": [
+        {
+         "de": "der Einspruch gegen + Akkusativ",
+         "fa": "اعتراض رسمی",
+         "en": "objection to"
+        }
+       ]
+      },
+      {
+       "de": "Sie haben die **Verpflichtung zur** Zahlung.",
+       "fa": "شما تعهد به پرداخت دارید.",
+       "en": "You have an obligation to pay.",
+       "analyse": [
+        {
+         "de": "die Verpflichtung zu + Dativ",
+         "fa": "تعهد به",
+         "en": "obligation to"
+        }
+       ]
+      },
+      {
+       "de": "Sie sind **zum** Rabatt **berechtigt**.",
+       "fa": "حق تخفیف دارید.",
+       "en": "You are entitled to the discount.",
+       "analyse": [
+        {
+         "de": "berechtigt zu + Dativ",
+         "fa": "مجاز به",
+         "en": "entitled to"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -3521,8 +5528,53 @@
      "headingFA": "زیاد یا کم: reich an، arm an، frei von، Mangel an",
      "headingEN": "Much or little: reich an, arm an, frei von, Mangel an",
      "bodyDE": "an + Dativ: reich an Vitaminen, arm an Fett, der Mangel an Personal, der Überfluss an Waren. von + Dativ: frei von Zucker. Diese Formen stehen oft in Fachtexten und in der Werbung.",
-     "bodyFA": "an + Dativ: reich an Vitaminen (سرشار از ویتامین)، arm an Fett (کم‌چرب)، der Mangel an Personal (کمبود نیرو)، der Überfluss an Waren (فراوانی کالا). von + Dativ: frei von Zucker (بدون شکر). این شکل‌ها زیاد در متن تخصصی و تبلیغ می‌آیند.",
-     "bodyEN": "an + dative: reich an Vitaminen (rich in vitamins), arm an Fett (low in fat), der Mangel an Personal (lack of staff), der Überfluss an Waren (abundance of goods). von + dative: frei von Zucker (free of sugar). These forms are common in specialist texts and advertising."
+     "teile": [
+      {
+       "fa": "با an و Dativ:",
+       "en": "With an and the dative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "reich an Vitaminen",
+         "fa": "سرشار از ویتامین",
+         "en": "rich in vitamins"
+        },
+        {
+         "de": "arm an Fett",
+         "fa": "کم‌چرب",
+         "en": "low in fat"
+        },
+        {
+         "de": "der Mangel an Personal",
+         "fa": "کمبود نیرو",
+         "en": "lack of staff"
+        },
+        {
+         "de": "der Überfluss an Waren",
+         "fa": "فراوانی کالا",
+         "en": "abundance of goods"
+        }
+       ]
+      },
+      {
+       "fa": "با von هم Dativ می‌آید:",
+       "en": "von takes the dative too:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "frei von Zucker",
+         "fa": "بدون شکر",
+         "en": "free of sugar"
+        }
+       ]
+      },
+      {
+       "fa": "این شکل‌ها زیاد در متن تخصصی و تبلیغ می‌آیند.",
+       "en": "These forms are common in specialist texts and advertising."
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -3530,8 +5582,51 @@
      "headingFA": "از زبان علمی",
      "headingEN": "From academic language",
      "bodyDE": "die Tendenz zu + Dativ, der Verweis auf + Akkusativ, die Spezialisierung auf + Akkusativ, charakteristisch für + Akkusativ, vergleichbar mit + Dativ, empört über + Akkusativ. Beispiel: Diese Form ist charakteristisch für die gehobene Sprache.",
-     "bodyFA": "die Tendenz zu + Dativ (گرایش به)، der Verweis auf + Akkusativ (ارجاع به)، die Spezialisierung auf + Akkusativ (تخصص در)، charakteristisch für + Akkusativ (ویژه‌ی)، vergleichbar mit + Dativ (قابل مقایسه با)، empört über + Akkusativ (خشمگین از). مثال: Diese Form ist charakteristisch für die gehobene Sprache. (این شکل ویژه‌ی زبان رسمی است.)",
-     "bodyEN": "die Tendenz zu + dative (tendency towards), der Verweis auf + accusative (reference to), die Spezialisierung auf + accusative (specialization in), charakteristisch für + accusative (characteristic of), vergleichbar mit + dative (comparable with), empört über + accusative (outraged at). Example: Diese Form ist charakteristisch für die gehobene Sprache. (This form is characteristic of formal language.)"
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "die Tendenz zu + Dativ",
+         "fa": "گرایش به",
+         "en": "tendency towards"
+        },
+        {
+         "de": "der Verweis auf + Akkusativ",
+         "fa": "ارجاع به",
+         "en": "reference to"
+        },
+        {
+         "de": "die Spezialisierung auf + Akkusativ",
+         "fa": "تخصص در",
+         "en": "specialization in"
+        },
+        {
+         "de": "charakteristisch für + Akkusativ",
+         "fa": "ویژه‌ی",
+         "en": "characteristic of"
+        },
+        {
+         "de": "vergleichbar mit + Dativ",
+         "fa": "قابل مقایسه با",
+         "en": "comparable with"
+        },
+        {
+         "de": "empört über + Akkusativ",
+         "fa": "خشمگین از",
+         "en": "outraged at"
+        }
+       ]
+      },
+      {
+       "fa": "مثال:",
+       "en": "Example:"
+      },
+      {
+       "de": "Diese Form ist **charakteristisch für** die gehobene Sprache.",
+       "fa": "این شکل ویژه‌ی زبان رسمی است.",
+       "en": "This form is characteristic of formal language."
+      }
+     ]
     }
    ],
    "examples": [

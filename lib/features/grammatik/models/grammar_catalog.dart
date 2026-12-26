@@ -6,6 +6,8 @@
 //          Neuer Inhalt = 1 Eintrag in assets/data/grammatik_katalog.json.
 import 'package:flutter/material.dart';
 
+import 'grammatik_lektion.dart';
+
 @immutable
 class KatalogThema {
   const KatalogThema({
@@ -164,16 +166,17 @@ class KatalogDeck {
     required this.id,
     this.schlagwoerter = const [],
     this.pruefungen = const [],
-    this.zusammenfassungFa = '',
-    this.zusammenfassungEn = '',
+    this.einleitung = const [],
   });
 
   factory KatalogDeck.fromJson(Map<String, dynamic> j) => KatalogDeck(
         id: j['id'] as String,
         schlagwoerter: _texte(j['schlagwoerter']),
         pruefungen: _texte(j['pruefungen']),
-        zusammenfassungFa: j['zusammenfassung_fa'] as String? ?? '',
-        zusammenfassungEn: j['zusammenfassung_en'] as String? ?? '',
+        einleitung: [
+          for (final t in j['einleitung'] as List<dynamic>? ?? const [])
+            GrammatikTeil.fromJson(t as Map<String, dynamic>),
+        ],
       );
 
   final String id;
@@ -181,8 +184,9 @@ class KatalogDeck {
   final List<String> pruefungen;
 
   /// Kurzer Text oben auf der Grammatik-Seite des Decks
-  /// (screens/deck_grammatik_screen.dart).
-  final String zusammenfassungFa, zusammenfassungEn;
+  /// (screens/deck_grammatik_screen.dart) — gleiche Form und gleiche Regel
+  /// wie die Erklärung einer Lektion (docs/REGELN.md 3.12).
+  final List<GrammatikTeil> einleitung;
 }
 
 List<String> _texte(Object? l) =>

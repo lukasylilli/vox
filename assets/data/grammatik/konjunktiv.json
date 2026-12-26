@@ -32,8 +32,55 @@
      "headingFA": "ساختار",
      "headingEN": "Formation",
      "bodyDE": "Der Konjunktiv II wird meist mit 'würde' + Infinitiv gebildet. Bei häufigen Verben (sein, haben, können, müssen, wollen, dürfen) verwendet man lieber die einfache Form (wäre, hätte, könnte, müsste, wollte, dürfte).",
-     "bodyFA": "Konjunktiv II اغلب با «würde» + مصدر ساخته می‌شود. برای افعال پرکاربرد (sein، haben، können، müssen، wollen، dürfen) شکل ساده (wäre، hätte، könnte، müsste، wollte، dürfte) ترجیح داده می‌شود.",
-     "bodyEN": "Konjunktiv II is mostly formed with 'würde' + infinitive. For common verbs (sein, haben, können, müssen, wollen, dürfen), the simple form (wäre, hätte, könnte, müsste, wollte, dürfte) is preferred."
+     "teile": [
+      {
+       "fa": "شکل Konjunktiv II برای چیزی است که واقعی نیست یا فقط تصورش می‌کنیم. بیشتر فعل‌ها با würde + مصدر می‌آیند:",
+       "en": "Konjunktiv II is for something unreal or only imagined. Most verbs use würde + infinitive:"
+      },
+      {
+       "de": "Ich **würde** gern länger **schlafen**.",
+       "fa": "دلم می‌خواست بیشتر بخوابم.",
+       "en": "I'd like to sleep longer."
+      },
+      {
+       "fa": "فعل‌های پرکاربرد شکل خودشان را دارند:",
+       "en": "Common verbs have a form of their own:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sein · wäre",
+         "fa": "بودن",
+         "en": "to be"
+        },
+        {
+         "de": "haben · hätte",
+         "fa": "داشتن",
+         "en": "to have"
+        },
+        {
+         "de": "können · könnte",
+         "fa": "توانستن",
+         "en": "can"
+        },
+        {
+         "de": "müssen · müsste",
+         "fa": "مجبور بودن",
+         "en": "must"
+        },
+        {
+         "de": "dürfen · dürfte",
+         "fa": "اجازه داشتن",
+         "en": "may"
+        }
+       ]
+      },
+      {
+       "de": "Ich **hätte** gern mehr Zeit.",
+       "fa": "کاش وقت بیشتری داشتم.",
+       "en": "I'd like to have more time."
+      }
+     ]
     }
    ],
    "examples": [
@@ -189,8 +236,40 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Der Konjunktiv II der Vergangenheit wird mit 'hätte'/'wäre' + Partizip II gebildet. Er drückt aus, dass etwas in der Vergangenheit anders hätte sein können, aber nicht so war (Bedauern, Kritik).",
-     "bodyFA": "Konjunktiv II گذشته با «hätte»/«wäre» + Partizip II ساخته می‌شود. بیان می‌کند که چیزی در گذشته می‌توانست جور دیگری باشد اما نبود (افسوس، انتقاد).",
-     "bodyEN": "The past Konjunktiv II is formed with 'hätte'/'wäre' + Partizip II. It expresses that something in the past could have been different but wasn't (regret, criticism)."
+     "teile": [
+      {
+       "fa": "کاری که می‌توانست در گذشته جور دیگری باشد، ولی نشد. ساختش hätte یا wäre + Partizip II است:",
+       "en": "Something that could have been different in the past but wasn't. It is formed with hätte or wäre + Partizip II:"
+      },
+      {
+       "de": "Ich **hätte** dir **geholfen**.",
+       "fa": "کمکت می‌کردم.",
+       "en": "I would have helped you.",
+       "analyse": [
+        {
+         "de": "helfen",
+         "fa": "با haben",
+         "en": "with haben"
+        }
+       ]
+      },
+      {
+       "de": "Wir **wären** gern **gekommen**.",
+       "fa": "دوست داشتیم بیاییم.",
+       "en": "We would have liked to come.",
+       "analyse": [
+        {
+         "de": "kommen",
+         "fa": "با sein",
+         "en": "with sein"
+        }
+       ]
+      },
+      {
+       "fa": "برای افسوس یا انتقاد زیاد به کار می‌رود.",
+       "en": "It is often used for regret or criticism."
+      }
+     ]
     }
    ],
    "examples": [
@@ -262,8 +341,48 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Konjunktiv II wird häufig für höfliche Bitten, Fragen und Ratschläge verwendet, da er direkter Aussagen abmildert. 'Könnten Sie ...?' klingt höflicher als 'Können Sie ...?'.",
-     "bodyFA": "Konjunktiv II اغلب برای درخواست‌های مؤدبانه، سؤالات و توصیه‌ها استفاده می‌شود، چون لحن مستقیم را ملایم می‌کند. «Könnten Sie ...?» مؤدبانه‌تر از «Können Sie ...?» است.",
-     "bodyEN": "Konjunktiv II is often used for polite requests, questions, and advice, as it softens direct statements. 'Könnten Sie ...?' sounds more polite than 'Können Sie ...?'."
+     "teile": [
+      {
+       "fa": "با Konjunktiv II خواهش و سؤال مؤدبانه‌تر می‌شود، چون لحن را نرم می‌کند:",
+       "en": "Konjunktiv II makes requests and questions more polite, because it softens the tone:"
+      },
+      {
+       "de": "**Können** Sie mir helfen?",
+       "fa": "می‌توانید کمکم کنید؟",
+       "en": "Can you help me?",
+       "analyse": [
+        {
+         "de": "können",
+         "fa": "عادی",
+         "en": "neutral"
+        }
+       ]
+      },
+      {
+       "de": "**Könnten** Sie mir helfen?",
+       "fa": "ممکن است کمکم کنید؟",
+       "en": "Could you help me?",
+       "analyse": [
+        {
+         "de": "könnten",
+         "fa": "مؤدبانه‌تر",
+         "en": "more polite"
+        }
+       ]
+      },
+      {
+       "de": "Ich **hätte** gern einen Kaffee.",
+       "fa": "یک قهوه می‌خواستم.",
+       "en": "I'd like a coffee.",
+       "analyse": [
+        {
+         "de": "hätte gern",
+         "fa": "برای سفارش دادن",
+         "en": "for ordering"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -334,8 +453,35 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Wunschsätze drücken einen Wunsch aus, der (noch) nicht erfüllt ist. Sie werden oft mit 'Wenn ... nur ...!' oder 'Ich wünschte, ...' und Konjunktiv II eingeleitet.",
-     "bodyFA": "جملات آرزویی آرزویی را بیان می‌کنند که (هنوز) برآورده نشده. اغلب با «Wenn ... nur ...!» یا «Ich wünschte, ...» و Konjunktiv II شروع می‌شوند.",
-     "bodyEN": "Wish sentences express a wish that has not (yet) been fulfilled. They are often introduced with 'Wenn ... nur ...!' or 'Ich wünschte, ...' and the Konjunktiv II."
+     "teile": [
+      {
+       "fa": "آرزویی که (هنوز) برآورده نشده. با wenn و nur یا doch می‌آید و فعل آخر است:",
+       "en": "A wish that has not (yet) come true. It uses wenn with nur or doch, and the verb is at the end:"
+      },
+      {
+       "de": "**Wenn** ich **nur** mehr Zeit **hätte**!",
+       "fa": "کاش وقت بیشتری داشتم!",
+       "en": "If only I had more time!"
+      },
+      {
+       "fa": "بدون wenn هم می‌شود؛ آن‌وقت فعل اول می‌آید:",
+       "en": "It also works without wenn; then the verb comes first:"
+      },
+      {
+       "de": "**Hätte** ich **nur** mehr Zeit!",
+       "fa": "کاش وقت بیشتری داشتم!",
+       "en": "If only I had more time!"
+      },
+      {
+       "fa": "یا با ich wünschte:",
+       "en": "Or with ich wünschte:"
+      },
+      {
+       "de": "**Ich wünschte**, du **wärst** hier.",
+       "fa": "کاش اینجا بودی.",
+       "en": "I wish you were here."
+      }
+     ]
     }
    ],
    "examples": [
@@ -407,8 +553,40 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Irreale Bedingungssätze (mit 'wenn') beschreiben Bedingungen, die nicht real sind oder nicht erfüllt wurden. Gegenwart: Konjunktiv II Präsens in beiden Teilen. Vergangenheit: Konjunktiv II Perfekt in beiden Teilen.",
-     "bodyFA": "جملات شرطی غیرواقعی (با «wenn») شرایطی را توصیف می‌کنند که واقعی نیستند یا برآورده نشده‌اند. زمان حال: Konjunktiv II Präsens در هر دو بخش. گذشته: Konjunktiv II Perfekt در هر دو بخش.",
-     "bodyEN": "Unreal conditional sentences (with 'wenn') describe conditions that are not real or were not fulfilled. Present: Konjunktiv II present in both clauses. Past: Konjunktiv II perfect in both clauses."
+     "teile": [
+      {
+       "fa": "شرطی که واقعی نیست. در زمان حال هر دو قسمت Konjunktiv II دارند:",
+       "en": "A condition that is not real. In the present both parts use Konjunktiv II:"
+      },
+      {
+       "de": "Wenn ich Zeit **hätte**, **würde** ich dir helfen.",
+       "fa": "اگر وقت داشتم، کمکت می‌کردم.",
+       "en": "If I had time, I would help you.",
+       "analyse": [
+        {
+         "de": "heute",
+         "fa": "ولی وقت ندارم",
+         "en": "but I have no time"
+        }
+       ]
+      },
+      {
+       "fa": "در گذشته هر دو قسمت با hätte یا wäre + Partizip II می‌آیند:",
+       "en": "In the past both parts use hätte or wäre + Partizip II:"
+      },
+      {
+       "de": "Wenn ich Zeit **gehabt hätte**, **wäre** ich **gekommen**.",
+       "fa": "اگر وقت داشتم، می‌آمدم.",
+       "en": "If I had had time, I would have come.",
+       "analyse": [
+        {
+         "de": "damals",
+         "fa": "ولی وقت نداشتم",
+         "en": "but I had no time"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -510,8 +688,26 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Irreale Vergleichssätze mit 'als ob' oder 'als' + Konjunktiv II vergleichen eine reale Situation mit einer nicht realen (nur vermuteten) Situation.",
-     "bodyFA": "جملات مقایسه‌ای غیرواقعی با «als ob» یا «als» + Konjunktiv II یک موقعیت واقعی را با موقعیتی غیرواقعی (فقط فرضی) مقایسه می‌کنند.",
-     "bodyEN": "Unreal comparative clauses with 'als ob' or 'als' + Konjunktiv II compare a real situation with an unreal (only assumed) one."
+     "teile": [
+      {
+       "fa": "با als ob چیزی را مقایسه می‌کنیم که فقط به نظر می‌رسد، ولی واقعی نیست. فعل در Konjunktiv II و آخر جمله است:",
+       "en": "With als ob we compare with something that only seems to be so. The verb is in Konjunktiv II and at the end:"
+      },
+      {
+       "de": "Er tut so, **als ob** er schlafen **würde**.",
+       "fa": "طوری رفتار می‌کند که انگار خوابیده.",
+       "en": "He pretends to be asleep."
+      },
+      {
+       "fa": "با als تنها فعل درست بعد از آن می‌آید:",
+       "en": "With als alone the verb comes right after it:"
+      },
+      {
+       "de": "Sie sieht aus, **als wäre** sie müde.",
+       "fa": "به نظر می‌رسد خسته باشد.",
+       "en": "She looks as if she were tired."
+      }
+     ]
     }
    ],
    "examples": [
@@ -583,8 +779,40 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Der Konjunktiv I wird hauptsächlich für die indirekte Rede in formellen/journalistischen Texten verwendet, um zu zeigen, dass eine Aussage von jemand anderem stammt. Wenn Konjunktiv I mit Indikativ identisch ist, wird oft Konjunktiv II verwendet.",
-     "bodyFA": "Konjunktiv I عمدتاً برای نقل قول غیرمستقیم در متن‌های رسمی/روزنامه‌ای استفاده می‌شود تا نشان دهد گفته‌ای از کس دیگری است. اگر Konjunktiv I با Indikativ یکسان باشد، اغلب از Konjunktiv II استفاده می‌شود.",
-     "bodyEN": "Konjunktiv I is mainly used for reported speech in formal/journalistic texts, to show that a statement comes from someone else. If Konjunktiv I is identical to the indicative, Konjunktiv II is often used instead."
+     "teile": [
+      {
+       "fa": "شکل Konjunktiv I حرف کس دیگری را نقل می‌کند، بیشتر در اخبار و متن رسمی:",
+       "en": "Konjunktiv I reports what someone else said, mainly in the news and in formal texts:"
+      },
+      {
+       "de": "Der Minister sagt, er **habe** keine Zeit.",
+       "fa": "وزیر می‌گوید وقت ندارد.",
+       "en": "The minister says he has no time.",
+       "analyse": [
+        {
+         "de": "habe",
+         "fa": "نقل حرف",
+         "en": "reported speech"
+        }
+       ]
+      },
+      {
+       "fa": "اگر Konjunktiv I با شکل عادی یکی باشد، Konjunktiv II می‌آید:",
+       "en": "If Konjunktiv I looks like the normal form, Konjunktiv II is used:"
+      },
+      {
+       "de": "Sie sagen, sie **hätten** keine Zeit.",
+       "fa": "می‌گویند وقت ندارند.",
+       "en": "They say they have no time.",
+       "analyse": [
+        {
+         "de": "hätten",
+         "fa": "چون haben با شکل عادی یکی است",
+         "en": "because haben looks like the normal form"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [

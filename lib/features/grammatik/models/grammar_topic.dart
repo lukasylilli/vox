@@ -67,11 +67,16 @@ class GrammarTopicMeta {
     required this.titleDe,
     required this.titleFa,
     required this.assetPath,
+    this.deck,
   });
 
   final String titleDe;
   final String titleFa;
   final String assetPath;
+
+  /// Grammatik eines Auswendiglernen-Decks: `id` im Katalog; die Einleitung
+  /// oben kommt dann von dort (`einleitung`, docs/REGELN.md 3.12).
+  final String? deck;
 }
 
 const grammarTopics = <String, GrammarTopicMeta>{
@@ -99,25 +104,30 @@ const grammarTopics = <String, GrammarTopicMeta>{
     titleDe  : 'Nomen-Verb-Verbindungen',
     titleFa  : 'nvv_grammar_title',
     assetPath: 'assets/data/nvv_grammar.json',
+    deck     : 'nomen_verb_verbindungen',
   ),
   'redemittel_oesd_b2': GrammarTopicMeta(
     titleDe  : 'ÖSD B2: Redemittel und Prüfung',
     titleFa  : 'oesd_b2_grammar_title',
     assetPath: 'assets/data/redemittel_oesd_b2_grammar.json',
+    deck     : 'redemittel_oesd_b2',
   ),
   'redemittel_oesd_c1': GrammarTopicMeta(
     titleDe  : 'ÖSD C1: Redemittel und Prüfung',
     titleFa  : 'oesd_c1_grammar_title',
     assetPath: 'assets/data/redemittel_oesd_c1_grammar.json',
+    deck     : 'redemittel_oesd_c1',
   ),
   'redemittel_goethe_b2': GrammarTopicMeta(
     titleDe  : 'Goethe-Zertifikat B2: Redemittel und Prüfung',
     titleFa  : 'goethe_b2_grammar_title',
     assetPath: 'assets/data/redemittel_goethe_b2_grammar.json',
+    deck     : 'redemittel_goethe_b2',
   ),
   'redemittel_1010': GrammarTopicMeta(
     titleDe  : 'Redemittel: Grammatik',
     titleFa  : 'redemittel_1010_grammar_title',
     assetPath: 'assets/data/redemittel_1010_grammar.json',
+    deck     : 'redemittel_1010',
   ),
 };

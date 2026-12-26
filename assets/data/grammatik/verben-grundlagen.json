@@ -34,8 +34,51 @@
      "headingFA": "پایانه‌های شخصی فعل",
      "headingEN": "Personal Endings",
      "bodyDE": "Im Deutschen bekommt jedes Verb je nach Person eine andere Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Der Verbstamm bleibt meistens gleich.",
-     "bodyFA": "در زبان آلمانی هر فعل بسته به شخص، پایانهٔ متفاوتی می‌گیرد: ich -e، du -st، er/sie/es -t، wir -en، ihr -t، sie/Sie -en. ریشهٔ فعل معمولاً ثابت می‌ماند.",
-     "bodyEN": "In German, every verb takes a different ending depending on the person: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. The verb stem usually stays the same."
+     "teile": [
+      {
+       "fa": "در آلمانی هر فعل بسته به شخص پایانه‌ی متفاوتی می‌گیرد. ریشه‌ی فعل معمولاً ثابت می‌ماند. مثال با machen:",
+       "en": "In German every verb takes a different ending depending on the person. The stem usually stays the same. Example with machen:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ich mache",
+         "fa": "-e",
+         "en": "-e"
+        },
+        {
+         "de": "du machst",
+         "fa": "-st",
+         "en": "-st"
+        },
+        {
+         "de": "er/sie/es macht",
+         "fa": "-t",
+         "en": "-t"
+        },
+        {
+         "de": "wir machen",
+         "fa": "-en",
+         "en": "-en"
+        },
+        {
+         "de": "ihr macht",
+         "fa": "-t",
+         "en": "-t"
+        },
+        {
+         "de": "sie/Sie machen",
+         "fa": "-en",
+         "en": "-en"
+        }
+       ]
+      },
+      {
+       "de": "**Machst** du heute Pizza?",
+       "fa": "امروز پیتزا درست می‌کنی؟",
+       "en": "Are you making pizza today?"
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -43,8 +86,64 @@
      "headingFA": "استثناهای پایانه‌ی فعل",
      "headingEN": "Special Cases in the Ending",
      "bodyDE": "Endet der Verbstamm auf -t, -d oder auf -m/-n nach einem Konsonanten (arbeiten, warten, regnen), wird vor -st und -t ein zusätzliches -e- eingefügt: du arbeitest, er arbeitet. Endet der Stamm dagegen auf -s, -ß, -z oder -x (heißen, tanzen, sitzen), fällt bei 'du' das -s- der Endung weg, es bleibt nur -t: du heißt, du tanzt.",
-     "bodyFA": "اگر ریشه‌ی فعل به -t، -d یا به -m/-n بعد از یک صامت ختم شود (arbeiten، warten، regnen)، قبل از پایانه‌های -st و -t یک -e- اضافه می‌شود: du arbeitest، er arbeitet. اما اگر ریشه به -s، -ß، -z یا -x ختم شود (heißen، tanzen، sitzen)، برای «du» بخش -s پایانه حذف می‌شود و فقط -t می‌ماند: du heißt، du tanzt.",
-     "bodyEN": "If the verb stem ends in -t, -d, or in -m/-n after a consonant (arbeiten, warten, regnen), an extra -e- is inserted before -st and -t: du arbeitest, er arbeitet. If the stem instead ends in -s, -ß, -z, or -x (heißen, tanzen, sitzen), the -s- of the ending is dropped for 'du', leaving only -t: du heißt, du tanzt."
+     "teile": [
+      {
+       "fa": "اگر ریشه‌ی فعل به -t یا -d، یا به -m/-n بعد از یک حرف بی‌صدا ختم شود، قبل از -st و -t یک e اضافه می‌شود:",
+       "en": "If the verb stem ends in -t or -d, or in -m/-n after a consonant, an extra e is inserted before -st and -t:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "arbeiten · du arbeitest · er arbeitet",
+         "fa": "کار کردن",
+         "en": "to work"
+        },
+        {
+         "de": "warten · du wartest · er wartet",
+         "fa": "منتظر بودن",
+         "en": "to wait"
+        },
+        {
+         "de": "regnen · es regnet",
+         "fa": "باران باریدن",
+         "en": "to rain"
+        }
+       ]
+      },
+      {
+       "de": "Er **arbeitet** heute nicht.",
+       "fa": "او امروز کار نمی‌کند.",
+       "en": "He is not working today."
+      },
+      {
+       "fa": "اگر ریشه به -s، -ß، -z یا -x ختم شود، برای du فقط -t می‌آید:",
+       "en": "If the stem ends in -s, -ß, -z or -x, du takes only -t:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "heißen · du heißt",
+         "fa": "نام داشتن",
+         "en": "to be called"
+        },
+        {
+         "de": "tanzen · du tanzt",
+         "fa": "رقصیدن",
+         "en": "to dance"
+        },
+        {
+         "de": "sitzen · du sitzt",
+         "fa": "نشسته بودن",
+         "en": "to sit"
+        }
+       ]
+      },
+      {
+       "de": "Wie **heißt** du?",
+       "fa": "اسمت چیست؟",
+       "en": "What is your name?"
+      }
+     ]
     }
    ],
    "examples": [
@@ -245,8 +344,31 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "'sein' ist ein unregelmäßiges Verb und eines der wichtigsten Verben im Deutschen. Es wird auch als Hilfsverb im Perfekt bei Bewegungsverben verwendet.",
-     "bodyFA": "«sein» یک فعل بی‌قاعده و یکی از مهم‌ترین فعل‌های آلمانی است. همچنین به‌عنوان فعل کمکی در زمان Perfekt برای افعال حرکتی استفاده می‌شود.",
-     "bodyEN": "'sein' is an irregular verb and one of the most important verbs in German. It is also used as an auxiliary verb in the Perfect tense with verbs of motion."
+     "teile": [
+      {
+       "fa": "فعل sein (بودن) بی‌قاعده و یکی از مهم‌ترین فعل‌های آلمانی است:",
+       "en": "sein (to be) is irregular and one of the most important German verbs:"
+      },
+      {
+       "de": "Ich **bin** müde.",
+       "fa": "خسته‌ام.",
+       "en": "I'm tired."
+      },
+      {
+       "de": "Wir **sind** zu Hause.",
+       "fa": "در خانه هستیم.",
+       "en": "We're at home."
+      },
+      {
+       "fa": "در Perfekt هم فعل کمکی است، بیشتر برای حرکت:",
+       "en": "It is also a helping verb in the perfect, mostly for movement:"
+      },
+      {
+       "de": "Er **ist** nach Hause gegangen.",
+       "fa": "به خانه رفت.",
+       "en": "He went home."
+      }
+     ]
     }
    ],
    "examples": [
@@ -366,8 +488,31 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "'haben' ist neben 'sein' das zweite wichtige Hilfsverb im Deutschen. Es wird für Besitz verwendet und außerdem als Hilfsverb im Perfekt bei den meisten Verben.",
-     "bodyFA": "«haben» در کنار «sein»، دومین فعل کمکی مهم آلمانی است. برای بیان مالکیت به‌کار می‌رود و همچنین به‌عنوان فعل کمکی در زمان Perfekt برای اکثر فعل‌ها استفاده می‌شود.",
-     "bodyEN": "'haben' is, alongside 'sein', the second important auxiliary verb in German. It is used to express possession and also as the auxiliary verb in the Perfect tense for most verbs."
+     "teile": [
+      {
+       "fa": "فعل haben (داشتن) می‌گوید چه چیزی داریم:",
+       "en": "haben (to have) says what we have:"
+      },
+      {
+       "de": "Ich **habe** eine Schwester.",
+       "fa": "یک خواهر دارم.",
+       "en": "I have a sister."
+      },
+      {
+       "de": "**Hast** du Zeit?",
+       "fa": "وقت داری؟",
+       "en": "Do you have time?"
+      },
+      {
+       "fa": "در Perfekt فعل کمکی بیشتر فعل‌هاست:",
+       "en": "In the perfect it is the helping verb for most verbs:"
+      },
+      {
+       "de": "Ich **habe** gut geschlafen.",
+       "fa": "خوب خوابیدم.",
+       "en": "I slept well."
+      }
+     ]
     }
    ],
    "examples": [
@@ -487,8 +632,41 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Regelmäßige Verben folgen im Präsens, Präteritum und Perfekt einem festen Muster. Der Stamm bleibt gleich, nur die Endungen ändern sich. Im Perfekt bilden sie das Partizip II mit ge- + Stamm + -t.",
-     "bodyFA": "افعال باقاعده در زمان‌های Präsens، Präteritum و Perfekt از یک الگوی ثابت پیروی می‌کنند. ریشهٔ فعل تغییر نمی‌کند، فقط پایانه‌ها عوض می‌شوند. در Perfekt، Partizip II با ge- + ریشه + -t ساخته می‌شود.",
-     "bodyEN": "Regular verbs follow a fixed pattern in the Present, Simple Past, and Perfect tenses. The stem stays the same; only the endings change. In the Perfect tense, they form the Partizip II with ge- + stem + -t."
+     "teile": [
+      {
+       "fa": "فعل باقاعده همیشه از یک الگو پیروی می‌کند. ریشه عوض نمی‌شود، فقط پایانه عوض می‌شود. مثال با machen:",
+       "en": "A regular verb always follows the same pattern. The stem stays the same; only the endings change. Example with machen:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "er macht",
+         "fa": "Präsens: ریشه + -t",
+         "en": "present: stem + -t"
+        },
+        {
+         "de": "er machte",
+         "fa": "Präteritum: ریشه + -te",
+         "en": "simple past: stem + -te"
+        },
+        {
+         "de": "er hat gemacht",
+         "fa": "Perfekt: ge- + ریشه + -t",
+         "en": "perfect: ge- + stem + -t"
+        }
+       ]
+      },
+      {
+       "de": "Heute **kocht** sie Suppe.",
+       "fa": "امروز سوپ می‌پزد.",
+       "en": "Today she is cooking soup."
+      },
+      {
+       "de": "Gestern **hat** sie Nudeln **gekocht**.",
+       "fa": "دیروز ماکارونی پخت.",
+       "en": "Yesterday she cooked pasta."
+      }
+     ]
     }
    ],
    "examples": [

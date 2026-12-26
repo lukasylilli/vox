@@ -30,8 +30,48 @@
      "headingFA": "ساختار",
      "headingEN": "Formation",
      "bodyDE": "Das Perfekt wird mit 'haben' oder 'sein' (konjugiert) + Partizip II gebildet. Das Partizip II steht am Satzende. Die meisten Verben bilden das Perfekt mit 'haben'; Bewegungs- und Zustandsänderungsverben mit 'sein'.",
-     "bodyFA": "زمان Perfekt با «haben» یا «sein» (صرف‌شده) + Partizip II ساخته می‌شود. Partizip II در انتهای جمله می‌آید. اکثر افعال با «haben» و افعال حرکتی/تغییر حالت با «sein» ساخته می‌شوند.",
-     "bodyEN": "The Perfect tense is formed with 'haben' or 'sein' (conjugated) + Partizip II. The Partizip II goes to the end of the sentence. Most verbs use 'haben'; verbs of motion or change of state use 'sein'."
+     "teile": [
+      {
+       "fa": "زمان Perfekt در گفت‌وگو برای گذشته به کار می‌رود. ساختش haben یا sein + Partizip II است و Partizip آخر جمله می‌آید:",
+       "en": "In conversation the perfect is used for the past. It is formed with haben or sein + Partizip II, and the participle goes to the end:"
+      },
+      {
+       "de": "Ich **habe** eine Pizza **gegessen**.",
+       "fa": "یک پیتزا خوردم.",
+       "en": "I ate a pizza.",
+       "analyse": [
+        {
+         "de": "haben",
+         "fa": "بیشتر فعل‌ها",
+         "en": "most verbs"
+        }
+       ]
+      },
+      {
+       "de": "Wir **sind** nach Wien **gefahren**.",
+       "fa": "به وین رفتیم.",
+       "en": "We went to Vienna.",
+       "analyse": [
+        {
+         "de": "sein",
+         "fa": "حرکت به جای تازه",
+         "en": "movement to a new place"
+        }
+       ]
+      },
+      {
+       "de": "Das Kind **ist eingeschlafen**.",
+       "fa": "بچه خوابش برد.",
+       "en": "The child fell asleep.",
+       "analyse": [
+        {
+         "de": "sein",
+         "fa": "تغییر حالت",
+         "en": "a change of state"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -152,8 +192,45 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Das Präteritum wird vor allem in geschriebenen Texten und beim Erzählen verwendet, sowie fast immer bei 'sein', 'haben' und Modalverben (auch mündlich). Regelmäßige Verben bilden es mit -te, unregelmäßige mit Stammveränderung.",
-     "bodyFA": "Präteritum بیشتر در متن‌های نوشتاری و روایت به‌کار می‌رود، و تقریباً همیشه برای «sein»، «haben» و افعال وجهی (حتی در گفتار) استفاده می‌شود. افعال باقاعده با -te و بی‌قاعده با تغییر ریشه ساخته می‌شوند.",
-     "bodyEN": "The Präteritum is mainly used in written texts and narration, and almost always with 'sein', 'haben', and modal verbs (even in speech). Regular verbs form it with -te; irregular verbs change their stem."
+     "teile": [
+      {
+       "fa": "زمان Präteritum بیشتر در متن نوشته‌شده و داستان می‌آید:",
+       "en": "The Präteritum is mostly used in writing and stories:"
+      },
+      {
+       "de": "Die Frau **öffnete** die Tür.",
+       "fa": "زن در را باز کرد.",
+       "en": "The woman opened the door.",
+       "analyse": [
+        {
+         "de": "öffnen · öffnete",
+         "fa": "باقاعده: با -te",
+         "en": "regular: with -te"
+        }
+       ]
+      },
+      {
+       "de": "Der Mann **ging** nach Hause.",
+       "fa": "مرد به خانه رفت.",
+       "en": "The man went home.",
+       "analyse": [
+        {
+         "de": "gehen · ging",
+         "fa": "بی‌قاعده: ریشه عوض می‌شود",
+         "en": "irregular: the stem changes"
+        }
+       ]
+      },
+      {
+       "fa": "برای sein، haben و فعل‌های وجهی در گفت‌وگو هم همین زمان می‌آید:",
+       "en": "For sein, haben and the modal verbs it is used in conversation too:"
+      },
+      {
+       "de": "Gestern **war** ich krank und **konnte** nicht kommen.",
+       "fa": "دیروز مریض بودم و نتوانستم بیایم.",
+       "en": "I was ill yesterday and couldn't come."
+      }
+     ]
     }
    ],
    "examples": [
@@ -288,8 +365,22 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Das Plusquamperfekt beschreibt ein Ereignis, das vor einem anderen Ereignis in der Vergangenheit passiert ist ('Vorvergangenheit'). Es wird mit 'hatte'/'war' + Partizip II gebildet, oft mit 'nachdem' oder 'bevor'.",
-     "bodyFA": "Plusquamperfekt رویدادی را توصیف می‌کند که قبل از رویداد دیگری در گذشته اتفاق افتاده («گذشته پیش از گذشته»). با «hatte»/«war» + Partizip II ساخته می‌شود، اغلب همراه با «nachdem» یا «bevor».",
-     "bodyEN": "The Plusquamperfekt describes an event that happened before another event in the past ('past-before-past'). It is formed with 'hatte'/'war' + Partizip II, often together with 'nachdem' or 'bevor'."
+     "teile": [
+      {
+       "fa": "زمان Plusquamperfekt چیزی را می‌گوید که قبل از یک اتفاق دیگر در گذشته رخ داده است. ساختش hatte یا war + Partizip II است:",
+       "en": "The past perfect tells what happened before another event in the past. It is formed with hatte or war + Partizip II:"
+      },
+      {
+       "de": "Der Zug **war** schon **abgefahren**, als wir kamen.",
+       "fa": "وقتی رسیدیم، قطار رفته بود.",
+       "en": "The train had already left when we arrived."
+      },
+      {
+       "de": "Nachdem er **gegessen hatte**, ging er schlafen.",
+       "fa": "بعد از اینکه غذا خورد، رفت خوابید.",
+       "en": "After he had eaten, he went to bed."
+      }
+     ]
     }
    ],
    "examples": [
@@ -360,8 +451,45 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Das Futur I wird mit 'werden' (konjugiert) + Infinitiv gebildet. Es drückt eine Zukunftshandlung oder eine Vermutung aus. Im Alltag wird oft einfach das Präsens mit einer Zeitangabe verwendet.",
-     "bodyFA": "Futur I با «werden» (صرف‌شده) + مصدر ساخته می‌شود. کنش آینده یا حدس را بیان می‌کند. در گفتار روزمره اغلب فقط از Präsens همراه با یک قید زمان استفاده می‌شود.",
-     "bodyEN": "Futur I is formed with 'werden' (conjugated) + infinitive. It expresses a future action or an assumption. In everyday speech, the present tense with a time expression is often used instead."
+     "teile": [
+      {
+       "fa": "زمان Futur I آینده یا حدس را می‌گوید. ساختش werden + مصدر است:",
+       "en": "The Futur I expresses the future or a guess. It is formed with werden + infinitive:"
+      },
+      {
+       "de": "Ich **werde** dich **anrufen**.",
+       "fa": "به تو زنگ خواهم زد.",
+       "en": "I will call you.",
+       "analyse": [
+        {
+         "de": "werde",
+         "fa": "قول یا برنامه",
+         "en": "a promise or plan"
+        }
+       ]
+      },
+      {
+       "de": "Er **wird** wohl krank **sein**.",
+       "fa": "احتمالاً مریض است.",
+       "en": "He is probably ill.",
+       "analyse": [
+        {
+         "de": "wird wohl",
+         "fa": "حدس",
+         "en": "a guess"
+        }
+       ]
+      },
+      {
+       "fa": "در گفت‌وگو معمولاً زمان حال با یک کلمه‌ی زمان کافی است:",
+       "en": "In conversation the present with a time word is usually enough:"
+      },
+      {
+       "de": "**Morgen rufe** ich dich an.",
+       "fa": "فردا به تو زنگ می‌زنم.",
+       "en": "I'll call you tomorrow."
+      }
+     ]
     }
    ],
    "examples": [
@@ -435,8 +563,26 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Das Futur II wird mit 'werden' + Partizip II + 'haben'/'sein' gebildet. Es drückt aus, dass eine Handlung zu einem bestimmten Zeitpunkt in der Zukunft abgeschlossen sein wird, oder eine Vermutung über die Vergangenheit.",
-     "bodyFA": "Futur II با «werden» + Partizip II + «haben»/«sein» ساخته می‌شود. بیان می‌کند که کنشی در نقطه‌ای مشخص در آینده تمام‌شده خواهد بود، یا حدسی دربارهٔ گذشته است.",
-     "bodyEN": "Futur II is formed with 'werden' + Partizip II + 'haben'/'sein'. It expresses that an action will be completed at a certain point in the future, or an assumption about the past."
+     "teile": [
+      {
+       "fa": "زمان Futur II می‌گوید کاری تا یک لحظه در آینده تمام شده است. ساختش werden + Partizip II + haben یا sein است:",
+       "en": "The Futur II says that something will be finished by a certain moment. It is formed with werden + Partizip II + haben or sein:"
+      },
+      {
+       "de": "Bis Freitag **werde** ich alles **erledigt haben**.",
+       "fa": "تا جمعه همه‌ی کارها را تمام کرده‌ام.",
+       "en": "By Friday I will have finished everything."
+      },
+      {
+       "fa": "بیشتر وقت‌ها حدسی درباره‌ی گذشته است:",
+       "en": "More often it is a guess about the past:"
+      },
+      {
+       "de": "Sie **wird** den Bus **verpasst haben**.",
+       "fa": "احتمالاً به اتوبوس نرسیده است.",
+       "en": "She has probably missed the bus."
+      }
+     ]
     }
    ],
    "examples": [

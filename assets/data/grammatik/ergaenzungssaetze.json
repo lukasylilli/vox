@@ -28,8 +28,26 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "'dass'-Sätze sind Nebensätze, die als Objekt- oder Subjektergänzung dienen, oft nach Verben wie 'glauben', 'wissen', 'denken', 'hoffen'. Das konjugierte Verb steht am Ende des Nebensatzes.",
-     "bodyFA": "جملات «dass» جملات پیرو هستند که به‌عنوان متمم مفعولی یا فاعلی عمل می‌کنند، اغلب بعد از افعالی مثل «glauben»، «wissen»، «denken»، «hoffen». فعل صرف‌شده در انتهای جملهٔ پیرو می‌آید.",
-     "bodyEN": "'dass'-clauses are subordinate clauses that function as an object or subject complement, often after verbs like 'glauben', 'wissen', 'denken', 'hoffen'. The conjugated verb goes to the end of the subordinate clause."
+     "teile": [
+      {
+       "fa": "جمله‌ی dass بعد از فعل‌هایی مثل glauben، wissen، denken و hoffen می‌آید و محتوای فکر یا حرف را می‌گوید. فعل صرف‌شده آخر می‌رود:",
+       "en": "A dass-clause follows verbs like glauben, wissen, denken and hoffen and gives the content of the thought. The conjugated verb goes to the end:"
+      },
+      {
+       "de": "Ich glaube, **dass** er krank **ist**.",
+       "fa": "فکر می‌کنم که مریض است.",
+       "en": "I think that he is ill."
+      },
+      {
+       "de": "Wir hoffen, **dass** ihr bald **kommt**.",
+       "fa": "امیدواریم که زود بیایید.",
+       "en": "We hope that you'll come soon."
+      },
+      {
+       "fa": "قبل از dass همیشه ویرگول می‌آید.",
+       "en": "There is always a comma before dass."
+      }
+     ]
     }
    ],
    "examples": [
@@ -101,8 +119,50 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Infinitivsätze mit 'zu' werden verwendet, wenn Haupt- und Nebensatz das gleiche Subjekt haben. Sie sind eine kürzere Alternative zum 'dass'-Satz. Häufige Auslöser: 'es ist wichtig', 'versuchen', 'vorhaben', 'Lust haben'.",
-     "bodyFA": "جملات مصدری با «zu» زمانی استفاده می‌شوند که جملهٔ اصلی و پیرو فاعل یکسان داشته باشند. جایگزین کوتاه‌تری برای جملهٔ «dass» هستند. محرک‌های پرکاربرد: «es ist wichtig»، «versuchen»، «vorhaben»، «Lust haben».",
-     "bodyEN": "Infinitive clauses with 'zu' are used when the main and subordinate clause share the same subject. They are a shorter alternative to a 'dass'-clause. Common triggers: 'es ist wichtig', 'versuchen', 'vorhaben', 'Lust haben'."
+     "teile": [
+      {
+       "fa": "اگر فاعل هر دو قسمت یکی باشد، می‌شود به‌جای جمله‌ی dass کوتاه‌تر گفت: zu + مصدر، آخر جمله:",
+       "en": "If both parts have the same subject, you can say it more briefly than with dass: zu + infinitive at the end:"
+      },
+      {
+       "de": "Ich habe vor, einen Kurs **zu machen**.",
+       "fa": "قصد دارم یک دوره بگذرانم.",
+       "en": "I plan to take a course."
+      },
+      {
+       "de": "Es ist wichtig, genug **zu schlafen**.",
+       "fa": "مهم است که به اندازه‌ی کافی بخوابیم.",
+       "en": "It is important to get enough sleep."
+      },
+      {
+       "de": "Hast du Lust, ins Kino **zu gehen**?",
+       "fa": "حوصله داری به سینما برویم؟",
+       "en": "Do you feel like going to the cinema?"
+      },
+      {
+       "fa": "معمولاً بعد از این‌ها می‌آید:",
+       "en": "It often follows these:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "versuchen",
+         "fa": "سعی کردن",
+         "en": "to try"
+        },
+        {
+         "de": "vorhaben",
+         "fa": "قصد داشتن",
+         "en": "to plan"
+        },
+        {
+         "de": "Lust haben",
+         "fa": "حوصله داشتن",
+         "en": "to feel like"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -202,8 +262,49 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Indirekte Fragesätze berichten eine Frage, ohne ein Fragezeichen zu benötigen. Bei W-Fragen wird das Fragewort beibehalten (wer, was, wann...); bei Ja/Nein-Fragen wird 'ob' verwendet. Das Verb steht am Ende.",
-     "bodyFA": "سؤالات غیرمستقیم یک سؤال را نقل می‌کنند بدون نیاز به علامت سؤال. در سؤالات با کلمهٔ پرسشی (W-Fragen)، همان کلمه حفظ می‌شود (wer، was، wann...)؛ در سؤالات بله/خیر از «ob» استفاده می‌شود. فعل در انتها می‌آید.",
-     "bodyEN": "Indirect questions report a question without needing a question mark. With W-questions, the question word is kept (wer, was, wann...); with yes/no questions, 'ob' is used. The verb goes at the end."
+     "teile": [
+      {
+       "fa": "سؤال غیرمستقیم سؤالی را داخل جمله‌ی دیگری می‌گذارد. فعل آخر می‌آید.",
+       "en": "An indirect question puts a question inside another sentence. The verb goes to the end."
+      },
+      {
+       "fa": "کلمه‌ی پرسشی همان می‌ماند:",
+       "en": "The question word stays:"
+      },
+      {
+       "de": "**Wann** kommt der Zug?",
+       "fa": "قطار کی می‌آید؟",
+       "en": "When does the train come?",
+       "analyse": [
+        {
+         "de": "direkt",
+         "fa": "مستقیم",
+         "en": "direct"
+        }
+       ]
+      },
+      {
+       "de": "Weißt du, **wann** der Zug **kommt**?",
+       "fa": "می‌دانی قطار کی می‌آید؟",
+       "en": "Do you know when the train comes?",
+       "analyse": [
+        {
+         "de": "indirekt",
+         "fa": "غیرمستقیم",
+         "en": "indirect"
+        }
+       ]
+      },
+      {
+       "fa": "در سؤالِ بله یا خیر ob می‌آید:",
+       "en": "For yes/no questions use ob:"
+      },
+      {
+       "de": "Ich weiß nicht, **ob** er **kommt**.",
+       "fa": "نمی‌دانم می‌آید یا نه.",
+       "en": "I don't know whether he is coming."
+      }
+     ]
     }
    ],
    "examples": [

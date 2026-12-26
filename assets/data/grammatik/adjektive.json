@@ -30,8 +30,57 @@
      "headingFA": "سه نوع صرف",
      "headingEN": "Three Types",
      "bodyDE": "Attributive Adjektive (vor einem Nomen) bekommen eine Endung, die vom vorangehenden Artikel abhängt. Typ 1: nach bestimmtem Artikel (schwache Deklination). Typ 2: nach unbestimmtem Artikel/Possessivartikel (gemischte Deklination). Typ 3: ohne Artikel (starke Deklination).",
-     "bodyFA": "صفت‌های توصیفی (قبل از اسم) پایانه‌ای می‌گیرند که به آرتیکل قبل از آن‌ها بستگی دارد. نوع ۱: بعد از آرتیکل معین (صرف ضعیف). نوع ۲: بعد از آرتیکل نامعین/ملکی (صرف مختلط). نوع ۳: بدون آرتیکل (صرف قوی).",
-     "bodyEN": "Attributive adjectives (before a noun) take an ending that depends on the preceding article. Type 1: after the definite article (weak declension). Type 2: after the indefinite/possessive article (mixed declension). Type 3: without an article (strong declension)."
+     "teile": [
+      {
+       "fa": "صفت قبل از اسم یک پایانه می‌گیرد. این پایانه به آرتیکل قبل از آن بستگی دارد:",
+       "en": "An adjective before a noun takes an ending. The ending depends on the article before it:"
+      },
+      {
+       "de": "**Der neue** Tisch ist groß.",
+       "fa": "میز نو بزرگ است.",
+       "en": "The new table is big.",
+       "analyse": [
+        {
+         "de": "der neue",
+         "fa": "بعد از آرتیکل معین (صرف ضعیف)",
+         "en": "after the definite article (weak)"
+        }
+       ]
+      },
+      {
+       "de": "**Ein neuer** Tisch ist teuer.",
+       "fa": "یک میز نو گران است.",
+       "en": "A new table is expensive.",
+       "analyse": [
+        {
+         "de": "ein neuer",
+         "fa": "بعد از ein، kein، mein (صرف مختلط)",
+         "en": "after ein, kein, mein (mixed)"
+        }
+       ]
+      },
+      {
+       "de": "Ich trinke gern **kalten** Tee.",
+       "fa": "چای سرد دوست دارم.",
+       "en": "I like cold tea.",
+       "analyse": [
+        {
+         "de": "kalten",
+         "fa": "بدون آرتیکل (صرف قوی)",
+         "en": "without an article (strong)"
+        }
+       ]
+      },
+      {
+       "fa": "صفت بعد از sein پایانه نمی‌گیرد:",
+       "en": "After sein the adjective has no ending:"
+      },
+      {
+       "de": "Der Tisch ist **neu**.",
+       "fa": "میز نو است.",
+       "en": "The table is new."
+      }
+     ]
     }
    ],
    "examples": [
@@ -266,8 +315,56 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Der Komparativ wird mit -er gebildet (schnell → schneller), der Superlativ mit am + -sten (am schnellsten) oder der/die/das + -ste. Viele einsilbige Adjektive bekommen einen Umlaut (groß → größer).",
-     "bodyFA": "صفت تفضیلی با -er ساخته می‌شود (schnell → schneller)، صفت عالی با am + -sten (am schnellsten) یا der/die/das + -ste. بسیاری از صفت‌های تک‌هجایی Umlaut می‌گیرند (groß → größer).",
-     "bodyEN": "The comparative is formed with -er (schnell → schneller), the superlative with am + -sten (am schnellsten) or der/die/das + -ste. Many one-syllable adjectives take an umlaut (groß → größer)."
+     "teile": [
+      {
+       "fa": "صفت تفضیلی با -er ساخته می‌شود:",
+       "en": "The comparative is formed with -er:"
+      },
+      {
+       "de": "Der Zug ist **schneller als** der Bus.",
+       "fa": "قطار از اتوبوس سریع‌تر است.",
+       "en": "The train is faster than the bus.",
+       "analyse": [
+        {
+         "de": "schneller als",
+         "fa": "سریع‌تر از",
+         "en": "faster than"
+        }
+       ]
+      },
+      {
+       "fa": "صفت عالی با am و -sten، یا قبل از اسم با der/die/das و -ste:",
+       "en": "The superlative is formed with am and -sten, or before a noun with der/die/das and -ste:"
+      },
+      {
+       "de": "Das Flugzeug ist **am schnellsten**.",
+       "fa": "هواپیما از همه سریع‌تر است.",
+       "en": "The plane is the fastest."
+      },
+      {
+       "de": "Das ist **der schnellste** Zug.",
+       "fa": "این سریع‌ترین قطار است.",
+       "en": "This is the fastest train."
+      },
+      {
+       "fa": "خیلی از صفت‌های یک‌هجایی Umlaut می‌گیرند:",
+       "en": "Many one-syllable adjectives take an umlaut:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "groß · größer · am größten",
+         "fa": "بزرگ",
+         "en": "big"
+        },
+        {
+         "de": "alt · älter · am ältesten",
+         "fa": "پیر، قدیمی",
+         "en": "old"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -381,8 +478,44 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Partizip I (Verbstamm + -end) drückt eine aktive, gleichzeitige Handlung aus (der lachende Mann = der Mann, der lacht). Partizip II drückt eine passive/abgeschlossene Handlung aus (der reparierte Computer = der Computer, der repariert wurde).",
-     "bodyFA": "Partizip I (ریشهٔ فعل + -end) کنش فعال و هم‌زمان را بیان می‌کند (der lachende Mann = مردی که می‌خندد). Partizip II کنش منفعل/تمام‌شده را بیان می‌کند (der reparierte Computer = کامپیوتری که تعمیر شده).",
-     "bodyEN": "Partizip I (verb stem + -end) expresses an active, simultaneous action (der lachende Mann = the man who is laughing). Partizip II expresses a passive/completed action (der reparierte Computer = the computer that was repaired)."
+     "teile": [
+      {
+       "fa": "در Partizip I (مصدر + d) خود اسم کار را انجام می‌دهد، همین حالا:",
+       "en": "With the Partizip I (infinitive + d) the noun itself is doing the action, right now:"
+      },
+      {
+       "de": "Der **lachende** Mann ist mein Onkel.",
+       "fa": "مردی که می‌خندد عموی من است.",
+       "en": "The laughing man is my uncle.",
+       "analyse": [
+        {
+         "de": "lachend",
+         "fa": "در حال خندیدن",
+         "en": "laughing"
+        }
+       ]
+      },
+      {
+       "fa": "در Partizip II کار تمام شده یا روی اسم انجام شده است:",
+       "en": "With the Partizip II the action is finished or was done to the noun:"
+      },
+      {
+       "de": "Der **reparierte** Computer läuft wieder.",
+       "fa": "کامپیوتر تعمیرشده دوباره کار می‌کند.",
+       "en": "The repaired computer works again.",
+       "analyse": [
+        {
+         "de": "repariert",
+         "fa": "تعمیرشده",
+         "en": "repaired"
+        }
+       ]
+      },
+      {
+       "fa": "هر دو مثل صفت پایانه می‌گیرند.",
+       "en": "Both take adjective endings."
+      }
+     ]
     }
    ],
    "examples": [
@@ -454,8 +587,35 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Kardinalzahlen (eins, zwei, drei) zählen; sie werden nicht dekliniert (außer 'eins'). Ordinalzahlen (erste, zweite, dritte) beschreiben eine Reihenfolge und werden wie Adjektive dekliniert.",
-     "bodyFA": "اعداد اصلی (eins، zwei، drei) شمارش می‌کنند و صرف نمی‌شوند (به‌جز «eins»). اعداد ترتیبی (erste، zweite، dritte) ترتیب را توصیف می‌کنند و مانند صفت صرف می‌شوند.",
-     "bodyEN": "Cardinal numbers (eins, zwei, drei) count things; they are not declined (except 'eins'). Ordinal numbers (erste, zweite, dritte) describe an order and are declined like adjectives."
+     "teile": [
+      {
+       "fa": "عددهای اصلی (eins، zwei، drei) می‌شمارند و صرف نمی‌شوند:",
+       "en": "Cardinal numbers (eins, zwei, drei) count and do not change:"
+      },
+      {
+       "de": "Ich habe **drei** Kinder.",
+       "fa": "سه بچه دارم.",
+       "en": "I have three children."
+      },
+      {
+       "fa": "فقط eins قبل از اسم مثل آرتیکل ein صرف می‌شود:",
+       "en": "Only eins changes before a noun, like the article ein:"
+      },
+      {
+       "de": "Ich habe nur **einen** Bruder.",
+       "fa": "فقط یک برادر دارم.",
+       "en": "I have only one brother."
+      },
+      {
+       "fa": "عددهای ترتیبی (erste، zweite، dritte) ترتیب را نشان می‌دهند و مثل صفت صرف می‌شوند:",
+       "en": "Ordinal numbers (erste, zweite, dritte) show the order and take adjective endings:"
+      },
+      {
+       "de": "Heute ist der **dritte** Mai.",
+       "fa": "امروز سوم مه است.",
+       "en": "Today is the third of May."
+      }
+     ]
     }
    ],
    "examples": [

@@ -122,7 +122,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 3 | `verb-haben` | Das Verb 'haben' | فعل «haben» (داشتن) | A1 | verben | praedikat | LIVE → `/grammatik/lektion/verb-haben` |
 | 4 | `regelmaessige-verben` | Regelmäßige Verben | افعال باقاعده | A1 | verben | praedikat | LIVE → `/grammatik/lektion/regelmaessige-verben` |
 | 5 | `trennbare-verben` | Trennbare Verben | افعال جداشدنی | A1 | verben | praedikat | LIVE → `/grammatik/lektion/trennbare-verben` |
-| 6 | `modalverben` | Modalverben: Ich kann gut schwimmen | افعال وجهی: Ich kann gut schwimmen | A1 | verben | praedikat | LIVE → `/grammatik/lektion/modalverben` |
+| 6 | `modalverben` | Modalverben: Ich kann gut schwimmen | افعال وجهی | A1 | verben | praedikat | LIVE → `/grammatik/lektion/modalverben` |
 | 7 | `imperativ` | Der Imperativ | حالت امری | A1·A2 | verben | praedikat | LIVE → `/grammatik/lektion/imperativ` |
 | 8 | `perfekt` | Das Perfekt | زمان Perfekt (گذشتهٔ نقلی) | A1·A2 | tempus | praedikat | LIVE → `/grammatik/lektion/perfekt` |
 | 9 | `nominativergaenzung` | Die Nominativergänzung | متمم Nominativ | A1·A2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/nominativergaenzung` |
@@ -206,18 +206,18 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `passiv-ueberblick` | Passiv im Überblick | مجهول — ساخت، es، ۶ نوع مجهول | B1·B2 | passiv | praedikat | LIVE → `/grammatik/thema/passiv` |
 | — | `zu-dass` | zu und dass | دو فعل در یک جمله — zu، dass، um...zu، damit | A2·B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/thema/zu-dass` |
 | — | `konnektoren` | Konnektoren | کانکتورها و روابط جمله‌ای | B1·B2 | satzlehre | satzverbindung | LIVE → `/konnektoren/grammar` |
-| — | `reflexiv-mit-ohne-sich` | Mit oder ohne 'sich'? sich waschen – das Auto waschen | با sich یا بدون sich؟ sich waschen – das Auto waschen | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-mit-ohne-sich` |
-| — | `reflexivpronomen-dativ` | mich oder mir? Ich wasche mir die Hände | mich یا mir؟ Ich wasche mir die Hände | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexivpronomen-dativ` |
+| — | `reflexiv-mit-ohne-sich` | Mit oder ohne 'sich'? sich waschen – das Auto waschen | با sich یا بدون sich؟ | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-mit-ohne-sich` |
+| — | `reflexivpronomen-dativ` | mich oder mir? Ich wasche mir die Hände | کدام ضمیر: mich یا mir؟ | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexivpronomen-dativ` |
 | — | `reflexiv-perfekt-modalverb` | Reflexive Verben im Satz: Perfekt, Modalverb, Imperativ | فعل انعکاسی در جمله: Perfekt، فعل وجهی، امر | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-perfekt-modalverb` |
-| — | `reflexiv-praepositionen` | Reflexive Verben mit Präposition: sich freuen auf / über | فعل انعکاسی با حرف اضافه: sich freuen auf / über | B1 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-praepositionen` |
+| — | `reflexiv-praepositionen` | Reflexive Verben mit Präposition: sich freuen auf / über | فعل انعکاسی با حرف اضافه | B1 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-praepositionen` |
 | — | `reflexiv-stellung` | Stellung von 'sich' im Nebensatz und mit 'zu' | جای sich در جمله‌ی وابسته و با zu | B1 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-stellung` |
-| — | `reziproke-verben` | sich = einander: Wir treffen uns | sich به معنی یکدیگر: Wir treffen uns | B1 | verben | praedikat | LIVE → `/grammatik/lektion/reziproke-verben` |
-| — | `reflexiv-bedeutungswechsel` | Mit 'sich' eine andere Bedeutung: verlassen – sich verlassen auf | با sich معنی دیگر: verlassen – sich verlassen auf | B2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-bedeutungswechsel` |
-| — | `reflexiv-statt-passiv` | 'sich' statt Passiv: Die Tür öffnet sich | sich به‌جای مجهول: Die Tür öffnet sich | B2 | passiv | praedikat | LIVE → `/grammatik/lektion/reflexiv-statt-passiv` |
-| — | `reflexiv-gehoben` | Reflexive Verben in gehobener Sprache: sich einer Sache bedienen | فعل انعکاسی در زبان رسمی: sich einer Sache bedienen | C1 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-gehoben` |
+| — | `reziproke-verben` | sich = einander: Wir treffen uns | sich به معنی یکدیگر | B1 | verben | praedikat | LIVE → `/grammatik/lektion/reziproke-verben` |
+| — | `reflexiv-bedeutungswechsel` | Mit 'sich' eine andere Bedeutung: verlassen – sich verlassen auf | با sich معنی دیگر | B2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-bedeutungswechsel` |
+| — | `reflexiv-statt-passiv` | 'sich' statt Passiv: Die Tür öffnet sich | sich به‌جای مجهول | B2 | passiv | praedikat | LIVE → `/grammatik/lektion/reflexiv-statt-passiv` |
+| — | `reflexiv-gehoben` | Reflexive Verben in gehobener Sprache: sich einer Sache bedienen | فعل انعکاسی در زبان رسمی | C1 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-gehoben` |
 | — | `trennbar-oder-untrennbar` | Trennbar oder untrennbar? Die Vorsilben | جداشدنی یا جدانشدنی؟ پیشوندها | A2 | verben | praedikat | LIVE → `/grammatik/lektion/trennbar-oder-untrennbar` |
-| — | `trennbar-perfekt` | Perfekt: angerufen, aber verstanden | Perfekt: angerufen ولی verstanden | A2 | verben | praedikat | LIVE → `/grammatik/lektion/trennbar-perfekt` |
-| — | `trennbar-nebensatz-zu` | Nebensatz und 'zu': …, dass ich mitkomme – mitzukommen | جمله‌ی وابسته و zu: …, dass ich mitkomme – mitzukommen | B1 | verben | praedikat | LIVE → `/grammatik/lektion/trennbar-nebensatz-zu` |
+| — | `trennbar-perfekt` | Perfekt: angerufen, aber verstanden | angerufen ولی verstanden | A2 | verben | praedikat | LIVE → `/grammatik/lektion/trennbar-perfekt` |
+| — | `trennbar-nebensatz-zu` | Nebensatz und 'zu': …, dass ich mitkomme – mitzukommen | جمله‌ی وابسته و zu | B1 | verben | praedikat | LIVE → `/grammatik/lektion/trennbar-nebensatz-zu` |
 | — | `vorsilben-bedeutung-trennbar` | Was bedeuten ab-, an-, auf-, aus-, ein-, zu-? | ab-، an-، auf-، aus-، ein-، zu- یعنی چه؟ | B1 | verben | praedikat | LIVE → `/grammatik/lektion/vorsilben-bedeutung-trennbar` |
 | — | `vorsilben-bedeutung-untrennbar` | Was bedeuten be-, ent-, er-, ver-, zer-, miss-? | be-، ent-، er-، ver-، zer-، miss- یعنی چه؟ | B2 | verben | praedikat | LIVE → `/grammatik/lektion/vorsilben-bedeutung-untrennbar` |
 | — | `wechselpraefixe` | Mal trennbar, mal nicht: übersetzen, umfahren, wiederholen | گاهی جدا، گاهی نه: übersetzen، umfahren، wiederholen | B2 | verben | praedikat | LIVE → `/grammatik/lektion/wechselpraefixe` |
@@ -227,8 +227,8 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `stellung-dativ-akkusativ` | Dativ und Akkusativ: Stellung im ganzen Satz | جای Dativ و Akkusativ در کل جمله | B1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/stellung-dativ-akkusativ` |
 | — | `verbpaare-dativ-akkusativ` | Verbpaare: antworten – beantworten, helfen – unterstützen | جفت‌فعل‌ها: antworten – beantworten، helfen – unterstützen | B1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/verbpaare-dativ-akkusativ` |
 | — | `dativverben-mit-praefix` | Dativverben mit Vorsilbe: zustimmen, widersprechen, entgehen | فعل‌های Dativ با پیشوند: zustimmen، widersprechen، entgehen | B2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativverben-mit-praefix` |
-| — | `freier-dativ` | Der freie Dativ: Er öffnet ihr die Tür | Dativ آزاد: Er öffnet ihr die Tür | B2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/freier-dativ` |
-| — | `akkusativ-dativ-im-passiv` | Akkusativ und Dativ im Passiv: Mir wird geholfen | Akkusativ و Dativ در مجهول: Mir wird geholfen | B2 | passiv | ergaenzungen | LIVE → `/grammatik/lektion/akkusativ-dativ-im-passiv` |
+| — | `freier-dativ` | Der freie Dativ: Er öffnet ihr die Tür | حالت Dativ آزاد | B2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/freier-dativ` |
+| — | `akkusativ-dativ-im-passiv` | Akkusativ und Dativ im Passiv: Mir wird geholfen | Akkusativ و Dativ در مجهول | B2 | passiv | ergaenzungen | LIVE → `/grammatik/lektion/akkusativ-dativ-im-passiv` |
 | — | `zwei-akkusative` | Zwei Akkusative und Kasus mit Bedeutungswechsel | دو Akkusativ و تغییر معنی با حالت | C1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/zwei-akkusative` |
 | — | `nvv` | Nomen-Verb-Verbindungen | ترکیب‌های اسم-فعل (NVV) | A2·B1·B2·C1 | wendungen | praedikat | LIVE → `/nvv/grammar` |
 | — | `redemittel-1010` | Redemittel (1010) | آموزش ردمیتل‌ها — ۱۱ الگوی جمله، لحن، همه‌ی ۹۴ بخش دک، نمونه‌متن‌ها (`redemittel_1010_grammar.json`, 2026-12-24) | A2·B1·B2·C1 | wendungen | sonstiges | LIVE → `/redemittel-1010/grammar` |

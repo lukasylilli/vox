@@ -10,6 +10,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import '../../auswendiglernen/data/auswendig_decks.dart';
+import '../../grammatik/widgets/deck_einleitung.dart';
 import '../../grammatik/widgets/grammatik_geruest.dart';
 import '../controllers/konnektoren_controller.dart';
 import '../models/konnektor.dart';
@@ -31,7 +32,7 @@ class KonnektorenGrammarScreen extends ConsumerWidget {
         loading: () => const Center(child: CircularProgressIndicator()),
         error  : (e, _) => Center(child: Text('$e')),
         data   : (g) => GrammatikGeruest(
-          zusammenfassung: AppL10n.t(context, 'connectors_intro'),
+          einleitung: const DeckEinleitung('konnektoren'),
           spezial: [for (final l in spezialLektionenLesen(g)) SpezialLektion(l)],
           kapitel: [
             GrammatikKapitel(

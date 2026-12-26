@@ -29,8 +29,86 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Lokaladverbien beantworten die Frage 'wo?', 'wohin?' oder 'woher?' und beschreiben Ort oder Richtung. Beispiele: hier, dort, oben, unten, draußen, drinnen, nirgendwo.",
-     "bodyFA": "قید مکان به سؤال «کجا؟»، «به کجا؟» یا «از کجا؟» پاسخ می‌دهد و مکان یا جهت را توصیف می‌کند. مثال: hier، dort، oben، unten، draußen، drinnen، nirgendwo.",
-     "bodyEN": "Adverbs of place answer the question 'where?', 'where to?', or 'where from?' and describe location or direction. Examples: hier, dort, oben, unten, draußen, drinnen, nirgendwo."
+     "teile": [
+      {
+       "fa": "قید مکان می‌گوید چیزی کجاست، به کجا می‌رود یا از کجا می‌آید:",
+       "en": "An adverb of place says where something is, where it goes or where it comes from:"
+      },
+      {
+       "de": "Die Kinder spielen **draußen**.",
+       "fa": "بچه‌ها بیرون بازی می‌کنند.",
+       "en": "The children are playing outside.",
+       "analyse": [
+        {
+         "de": "Wo?",
+         "fa": "کجا؟",
+         "en": "where?"
+        }
+       ]
+      },
+      {
+       "de": "Geh bitte **nach oben**!",
+       "fa": "لطفاً برو بالا!",
+       "en": "Please go upstairs!",
+       "analyse": [
+        {
+         "de": "Wohin?",
+         "fa": "به کجا؟",
+         "en": "where to?"
+        }
+       ]
+      },
+      {
+       "de": "Er kommt **von dort**.",
+       "fa": "از آنجا می‌آید.",
+       "en": "He comes from there.",
+       "analyse": [
+        {
+         "de": "Woher?",
+         "fa": "از کجا؟",
+         "en": "where from?"
+        }
+       ]
+      },
+      {
+       "fa": "قیدهای مکانِ پرکاربرد:",
+       "en": "Common adverbs of place:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "hier",
+         "fa": "اینجا",
+         "en": "here"
+        },
+        {
+         "de": "dort",
+         "fa": "آنجا",
+         "en": "there"
+        },
+        {
+         "de": "oben",
+         "fa": "بالا",
+         "en": "upstairs, above"
+        },
+        {
+         "de": "unten",
+         "fa": "پایین",
+         "en": "downstairs, below"
+        },
+        {
+         "de": "drinnen",
+         "fa": "داخل",
+         "en": "inside"
+        },
+        {
+         "de": "nirgendwo",
+         "fa": "هیچ‌جا",
+         "en": "nowhere"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -101,8 +179,78 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Temporaladverbien beantworten die Frage 'wann?' und geben einen Zeitpunkt, eine Dauer oder eine Häufigkeit an. Beispiele: heute, morgen, gestern, oft, manchmal, immer, nie, bald.",
-     "bodyFA": "قید زمان به سؤال «کی؟» پاسخ می‌دهد و لحظه، مدت یا تکرار زمانی را نشان می‌دهد. مثال: heute، morgen، gestern، oft، manchmal، immer، nie، bald.",
-     "bodyEN": "Adverbs of time answer the question 'when?' and indicate a point in time, duration, or frequency. Examples: heute, morgen, gestern, oft, manchmal, immer, nie, bald."
+     "teile": [
+      {
+       "fa": "قید زمان می‌گوید کاری کی، چه مدت یا چند وقت یک بار اتفاق می‌افتد:",
+       "en": "An adverb of time says when, how long or how often something happens:"
+      },
+      {
+       "de": "**Morgen** habe ich frei.",
+       "fa": "فردا تعطیلم.",
+       "en": "I'm off tomorrow.",
+       "analyse": [
+        {
+         "de": "Wann?",
+         "fa": "کی؟",
+         "en": "when?"
+        }
+       ]
+      },
+      {
+       "de": "Wir gehen **oft** ins Kino.",
+       "fa": "زیاد به سینما می‌رویم.",
+       "en": "We often go to the cinema.",
+       "analyse": [
+        {
+         "de": "Wie oft?",
+         "fa": "هر چند وقت یک بار؟",
+         "en": "how often?"
+        }
+       ]
+      },
+      {
+       "fa": "قیدهای زمانِ پرکاربرد:",
+       "en": "Common adverbs of time:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "heute",
+         "fa": "امروز",
+         "en": "today"
+        },
+        {
+         "de": "gestern",
+         "fa": "دیروز",
+         "en": "yesterday"
+        },
+        {
+         "de": "bald",
+         "fa": "به‌زودی",
+         "en": "soon"
+        },
+        {
+         "de": "immer",
+         "fa": "همیشه",
+         "en": "always"
+        },
+        {
+         "de": "manchmal",
+         "fa": "گاهی",
+         "en": "sometimes"
+        },
+        {
+         "de": "nie",
+         "fa": "هیچ‌وقت",
+         "en": "never"
+        }
+       ]
+      },
+      {
+       "fa": "اگر قید اول جمله بیاید، فعل باز در جای دوم است.",
+       "en": "If the adverb comes first, the verb still stands in second position."
+      }
+     ]
     }
    ],
    "examples": [
@@ -174,8 +322,52 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Modaladverbien beantworten die Frage 'wie?' und beschreiben die Art und Weise einer Handlung. Viele werden aus Adjektiven gebildet (schnell, langsam, gern, leider, gewiss).",
-     "bodyFA": "قید حالت به سؤال «چگونه؟» پاسخ می‌دهد و شیوهٔ انجام کنش را توصیف می‌کند. بسیاری از صفت‌ها ساخته می‌شوند (schnell، langsam، gern، leider، gewiss).",
-     "bodyEN": "Adverbs of manner answer the question 'how?' and describe the way an action is carried out. Many are formed from adjectives (schnell, langsam, gern, leider, gewiss)."
+     "teile": [
+      {
+       "fa": "قید حالت می‌گوید کاری چطور انجام می‌شود یا گوینده درباره‌اش چه فکر می‌کند:",
+       "en": "An adverb of manner says how something is done or what the speaker thinks of it:"
+      },
+      {
+       "de": "Sie spricht **langsam**.",
+       "fa": "آهسته حرف می‌زند.",
+       "en": "She speaks slowly.",
+       "analyse": [
+        {
+         "de": "Wie?",
+         "fa": "چطور؟",
+         "en": "how?"
+        }
+       ]
+      },
+      {
+       "de": "Ich koche **gern**.",
+       "fa": "آشپزی را دوست دارم.",
+       "en": "I like cooking.",
+       "analyse": [
+        {
+         "de": "gern",
+         "fa": "با علاقه",
+         "en": "with pleasure"
+        }
+       ]
+      },
+      {
+       "de": "**Leider** habe ich keine Zeit.",
+       "fa": "متأسفانه وقت ندارم.",
+       "en": "Unfortunately I have no time.",
+       "analyse": [
+        {
+         "de": "leider",
+         "fa": "متأسفانه",
+         "en": "unfortunately"
+        }
+       ]
+      },
+      {
+       "fa": "خیلی از صفت‌ها بدون هیچ تغییری قید هم هستند، مثل schnell و langsam.",
+       "en": "Many adjectives are also used as adverbs without any change, such as schnell and langsam."
+      }
+     ]
     }
    ],
    "examples": [
@@ -246,8 +438,72 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Modalpartikeln (doch, ja, mal, eben, halt, wohl) verändern nicht die Grundbedeutung eines Satzes, sondern drücken eine Einstellung, Emotion oder Erwartung des Sprechers aus. Sie sind typisch für die gesprochene Sprache.",
-     "bodyFA": "واژه‌های تأکیدی (doch، ja، mal، eben، halt، wohl) معنای پایهٔ جمله را تغییر نمی‌دهند، بلکه نگرش، احساس یا انتظار گوینده را بیان می‌کنند. مشخصهٔ زبان محاوره هستند.",
-     "bodyEN": "Modal particles (doch, ja, mal, eben, halt, wohl) don't change the basic meaning of a sentence, but express the speaker's attitude, emotion, or expectation. They are typical of spoken language."
+     "teile": [
+      {
+       "fa": "واژه‌های تأکیدی معنی اصلی جمله را عوض نمی‌کنند؛ احساس یا انتظار گوینده را نشان می‌دهند. بیشتر در گفت‌وگو می‌آیند:",
+       "en": "Modal particles don't change the basic meaning; they show the speaker's feeling or expectation. They are typical of spoken language:"
+      },
+      {
+       "de": "Komm **mal** her!",
+       "fa": "یک لحظه بیا اینجا!",
+       "en": "Come here a moment!",
+       "analyse": [
+        {
+         "de": "mal",
+         "fa": "درخواست را ملایم می‌کند",
+         "en": "softens the request"
+        }
+       ]
+      },
+      {
+       "de": "Das ist **ja** toll!",
+       "fa": "چه عالی!",
+       "en": "That's great!",
+       "analyse": [
+        {
+         "de": "ja",
+         "fa": "تعجب",
+         "en": "surprise"
+        }
+       ]
+      },
+      {
+       "de": "Setz dich **doch**!",
+       "fa": "خب بنشین!",
+       "en": "Do sit down!",
+       "analyse": [
+        {
+         "de": "doch",
+         "fa": "تشویق دوستانه",
+         "en": "friendly encouragement"
+        }
+       ]
+      },
+      {
+       "de": "Er ist **wohl** krank.",
+       "fa": "احتمالاً مریض است.",
+       "en": "He is probably ill.",
+       "analyse": [
+        {
+         "de": "wohl",
+         "fa": "حدس",
+         "en": "a guess"
+        }
+       ]
+      },
+      {
+       "de": "Das ist **halt** so.",
+       "fa": "خب همین است دیگر.",
+       "en": "That's just how it is.",
+       "analyse": [
+        {
+         "de": "halt, eben",
+         "fa": "کاری نمی‌شود کرد",
+         "en": "nothing can be done"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [

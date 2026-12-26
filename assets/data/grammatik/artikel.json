@@ -30,8 +30,45 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Der bestimmte Artikel (der, die, das) wird verwendet, wenn etwas bekannt oder bereits erwähnt ist. Der unbestimmte Artikel (ein, eine) wird verwendet, wenn etwas neu oder unbestimmt ist. Im Plural gibt es keinen unbestimmten Artikel.",
-     "bodyFA": "آرتیکل معین (der، die، das) زمانی استفاده می‌شود که چیزی شناخته‌شده یا قبلاً ذکر شده باشد. آرتیکل نامعین (ein، eine) زمانی استفاده می‌شود که چیزی جدید یا نامشخص باشد. در جمع، آرتیکل نامعین وجود ندارد.",
-     "bodyEN": "The definite article (der, die, das) is used when something is known or already mentioned. The indefinite article (ein, eine) is used when something is new or unspecified. There is no indefinite article in the plural."
+     "teile": [
+      {
+       "fa": "آرتیکل نامعین (ein، eine) برای چیزی است که تازه یا نامشخص است. آرتیکل معین (der، die، das) برای چیزی است که دیگر می‌شناسیم:",
+       "en": "The indefinite article (ein, eine) is for something new or unspecific. The definite article (der, die, das) is for something we already know:"
+      },
+      {
+       "de": "Dort steht **ein** Auto.",
+       "fa": "آنجا یک ماشین هست.",
+       "en": "There is a car over there.",
+       "analyse": [
+        {
+         "de": "ein",
+         "fa": "تازه: اولین بار",
+         "en": "new: first mention"
+        }
+       ]
+      },
+      {
+       "de": "**Das** Auto gehört meiner Chefin.",
+       "fa": "آن ماشین مال رئیسم است.",
+       "en": "The car belongs to my boss.",
+       "analyse": [
+        {
+         "de": "das",
+         "fa": "دیگر معلوم است",
+         "en": "already known"
+        }
+       ]
+      },
+      {
+       "fa": "در جمع آرتیکل نامعین وجود ندارد:",
+       "en": "There is no indefinite article in the plural:"
+      },
+      {
+       "de": "Dort stehen **Autos**.",
+       "fa": "آنجا چند ماشین هست.",
+       "en": "There are cars over there."
+      }
+     ]
     }
    ],
    "examples": [
@@ -173,8 +210,60 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Kein Artikel wird verwendet bei: Ländernamen ohne Artikel, Berufen/Nationalitäten nach 'sein', unzählbaren Stoffnamen im allgemeinen Sinn, und Pluralformen bei allgemeinen Aussagen.",
-     "bodyFA": "بدون آرتیکل استفاده می‌شود در: نام کشورهای بدون آرتیکل، مشاغل/ملیت‌ها بعد از «sein»، اسم‌های غیرقابل‌شمارش در معنای کلی، و شکل جمع در گفته‌های کلی.",
-     "bodyEN": "No article is used with: country names without an article, professions/nationalities after 'sein', uncountable substance names in a general sense, and plural forms in general statements."
+     "teile": [
+      {
+       "fa": "گاهی اسم بدون هیچ آرتیکلی می‌آید:",
+       "en": "Sometimes a noun has no article at all:"
+      },
+      {
+       "de": "Sie ist **Ärztin**.",
+       "fa": "او پزشک است.",
+       "en": "She is a doctor.",
+       "analyse": [
+        {
+         "de": "Beruf",
+         "fa": "شغل بعد از sein",
+         "en": "a job after sein"
+        }
+       ]
+      },
+      {
+       "de": "Wir wohnen in **Österreich**.",
+       "fa": "در اتریش زندگی می‌کنیم.",
+       "en": "We live in Austria.",
+       "analyse": [
+        {
+         "de": "Land",
+         "fa": "بیشتر کشورها",
+         "en": "most countries"
+        }
+       ]
+      },
+      {
+       "de": "Ich trinke gern **Kaffee**.",
+       "fa": "قهوه دوست دارم.",
+       "en": "I like coffee.",
+       "analyse": [
+        {
+         "de": "Stoff",
+         "fa": "چیز غیرقابل‌شمارش",
+         "en": "something you can't count"
+        }
+       ]
+      },
+      {
+       "de": "**Hunde** sind treu.",
+       "fa": "سگ‌ها وفادارند.",
+       "en": "Dogs are loyal.",
+       "analyse": [
+        {
+         "de": "Plural",
+         "fa": "حرف کلی در جمع",
+         "en": "a general statement in the plural"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -248,8 +337,82 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Possessivartikel (mein, dein, sein, ihr, unser, euer, ihr/Ihr) zeigen Besitz an und werden wie 'ein' dekliniert. Sie stimmen im Genus und Kasus mit dem folgenden Nomen überein.",
-     "bodyFA": "آرتیکل‌های ملکی (mein، dein، sein، ihr، unser، euer، ihr/Ihr) مالکیت را نشان می‌دهند و مانند «ein» صرف می‌شوند. با جنسیت و کاسوس اسم بعدی هماهنگ می‌شوند.",
-     "bodyEN": "Possessive articles (mein, dein, sein, ihr, unser, euer, ihr/Ihr) indicate possession and are declined like 'ein'. They agree in gender and case with the following noun."
+     "teile": [
+      {
+       "fa": "آرتیکل ملکی می‌گوید چیزی مال کیست:",
+       "en": "The possessive article says who something belongs to:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ich · mein",
+         "fa": "مالِ من",
+         "en": "my"
+        },
+        {
+         "de": "du · dein",
+         "fa": "مالِ تو",
+         "en": "your"
+        },
+        {
+         "de": "er/es · sein",
+         "fa": "مالِ او",
+         "en": "his, its"
+        },
+        {
+         "de": "sie · ihr",
+         "fa": "مالِ او (زن)",
+         "en": "her"
+        },
+        {
+         "de": "wir · unser",
+         "fa": "مالِ ما",
+         "en": "our"
+        },
+        {
+         "de": "ihr · euer",
+         "fa": "مالِ شما",
+         "en": "your (plural)"
+        },
+        {
+         "de": "sie · ihr",
+         "fa": "مالِ آن‌ها",
+         "en": "their"
+        },
+        {
+         "de": "Sie · Ihr",
+         "fa": "مالِ شما (رسمی)",
+         "en": "your (formal)"
+        }
+       ]
+      },
+      {
+       "fa": "پایانه‌اش مثل ein است و با اسمِ بعد از خودش جور می‌شود:",
+       "en": "It takes the same endings as ein and agrees with the noun that follows:"
+      },
+      {
+       "de": "Das ist **mein** Bruder.",
+       "fa": "این برادر من است.",
+       "en": "This is my brother."
+      },
+      {
+       "de": "Das ist **meine** Schwester.",
+       "fa": "این خواهر من است.",
+       "en": "This is my sister."
+      },
+      {
+       "de": "Ich besuche **meinen** Bruder.",
+       "fa": "به دیدن برادرم می‌روم.",
+       "en": "I visit my brother.",
+       "analyse": [
+        {
+         "de": "meinen",
+         "fa": "Akkusativ، مثل einen",
+         "en": "accusative, like einen"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -376,8 +539,40 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Demonstrativartikel (dieser, jener, derjenige) weisen auf etwas Bestimmtes hin. 'dieser' ist der häufigste und wird wie der bestimmte Artikel dekliniert.",
-     "bodyFA": "آرتیکل‌های اشاره (dieser، jener، derjenige) به چیزی مشخص اشاره می‌کنند. «dieser» پرکاربردترین است و مانند آرتیکل معین صرف می‌شود.",
-     "bodyEN": "Demonstrative articles (dieser, jener, derjenige) point to something specific. 'dieser' is the most common and is declined like the definite article."
+     "teile": [
+      {
+       "fa": "آرتیکل اشاره به چیزی مشخص اشاره می‌کند. dieser از همه پرکاربردتر است و مثل der صرف می‌شود:",
+       "en": "A demonstrative article points to something specific. dieser is the most common and has the endings of der:"
+      },
+      {
+       "de": "**Dieser** Zug fährt nach Wien.",
+       "fa": "این قطار به وین می‌رود.",
+       "en": "This train goes to Vienna."
+      },
+      {
+       "de": "Ich nehme **diese** Jacke.",
+       "fa": "این ژاکت را برمی‌دارم.",
+       "en": "I'll take this jacket."
+      },
+      {
+       "fa": "دو تای دیگر بیشتر در نوشتار می‌آیند:",
+       "en": "Two others are used mainly in writing:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "jener",
+         "fa": "آن",
+         "en": "that"
+        },
+        {
+         "de": "derjenige",
+         "fa": "آن کسی که",
+         "en": "the one who"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -448,8 +643,60 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Indefinitartikel wie 'einige', 'manche', 'jeder', 'kein' geben eine unbestimmte Menge oder Auswahl an. 'jeder' bezieht sich auf Singular, 'einige'/'manche' meist auf Plural.",
-     "bodyFA": "آرتیکل‌های نامعین کمّی مثل «einige»، «manche»، «jeder»، «kein» مقدار یا انتخاب نامشخصی را نشان می‌دهند. «jeder» به مفرد اشاره می‌کند، «einige»/«manche» معمولاً به جمع.",
-     "bodyEN": "Indefinite quantity articles like 'einige', 'manche', 'jeder', 'kein' indicate an unspecified amount or selection. 'jeder' refers to the singular, 'einige'/'manche' usually to the plural."
+     "teile": [
+      {
+       "fa": "این کلمه‌ها مقدار یا انتخاب نامشخص را نشان می‌دهند:",
+       "en": "These words show an unspecific amount or choice:"
+      },
+      {
+       "de": "**Jeder** Gast bekommt ein Getränk.",
+       "fa": "هر مهمان یک نوشیدنی می‌گیرد.",
+       "en": "Every guest gets a drink.",
+       "analyse": [
+        {
+         "de": "jeder",
+         "fa": "هر؛ فقط مفرد",
+         "en": "every; singular only"
+        }
+       ]
+      },
+      {
+       "de": "**Einige** Gäste sind schon da.",
+       "fa": "چند مهمان آمده‌اند.",
+       "en": "Some guests are already here.",
+       "analyse": [
+        {
+         "de": "einige",
+         "fa": "چند تا؛ جمع",
+         "en": "some; plural"
+        }
+       ]
+      },
+      {
+       "de": "**Manche** Leute trinken keinen Kaffee.",
+       "fa": "بعضی‌ها قهوه نمی‌خورند.",
+       "en": "Some people don't drink coffee.",
+       "analyse": [
+        {
+         "de": "manche",
+         "fa": "بعضی‌ها",
+         "en": "some, certain"
+        }
+       ]
+      },
+      {
+       "de": "Wir haben **keine** Milch.",
+       "fa": "شیر نداریم.",
+       "en": "We have no milk.",
+       "analyse": [
+        {
+         "de": "kein",
+         "fa": "هیچ",
+         "en": "no, not any"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -521,8 +768,48 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Der Interrogativartikel 'welcher' (welcher, welche, welches) fragt nach einer bestimmten Auswahl aus einer Gruppe. Er wird wie der bestimmte Artikel dekliniert.",
-     "bodyFA": "آرتیکل پرسشی «welcher» (welcher، welche، welches) دربارهٔ انتخابی مشخص از یک گروه می‌پرسد. مانند آرتیکل معین صرف می‌شود.",
-     "bodyEN": "The interrogative article 'welcher' (welcher, welche, welches) asks about a specific choice from a group. It is declined like the definite article."
+     "teile": [
+      {
+       "fa": "با welcher می‌پرسیم کدام یک از یک گروه مشخص. مثل der صرف می‌شود:",
+       "en": "With welcher we ask which one of a specific group. It has the endings of der:"
+      },
+      {
+       "de": "**Welcher** Bus fährt zum Bahnhof?",
+       "fa": "کدام اتوبوس به ایستگاه می‌رود؟",
+       "en": "Which bus goes to the station?",
+       "analyse": [
+        {
+         "de": "der Bus",
+         "fa": "مذکر",
+         "en": "masculine"
+        }
+       ]
+      },
+      {
+       "de": "**Welche** Farbe gefällt dir?",
+       "fa": "از کدام رنگ خوشت می‌آید؟",
+       "en": "Which colour do you like?",
+       "analyse": [
+        {
+         "de": "die Farbe",
+         "fa": "مؤنث",
+         "en": "feminine"
+        }
+       ]
+      },
+      {
+       "de": "**Welches** Buch liest du?",
+       "fa": "کدام کتاب را می‌خوانی؟",
+       "en": "Which book are you reading?",
+       "analyse": [
+        {
+         "de": "das Buch",
+         "fa": "خنثی",
+         "en": "neuter"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [

@@ -30,8 +30,60 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Deutsche Sätze lassen sich in Aussagesätze (Verb an Position 2), Fragesätze (W-Frage oder Ja/Nein-Frage mit Verb an Position 1) und Aufforderungssätze (Imperativ) einteilen.",
-     "bodyFA": "جملات آلمانی به جملات خبری (فعل در جایگاه دوم)، جملات پرسشی (سؤال W یا سؤال بله/خیر با فعل در جایگاه اول) و جملات امری (Imperativ) تقسیم می‌شوند.",
-     "bodyEN": "German sentences can be divided into declarative sentences (verb in position 2), questions (W-question or yes/no question with the verb in position 1), and imperative sentences."
+     "teile": [
+      {
+       "fa": "در آلمانی جای فعل نشان می‌دهد جمله از چه نوعی است:",
+       "en": "In German the position of the verb shows the type of sentence:"
+      },
+      {
+       "de": "Du **kommst** heute.",
+       "fa": "تو امروز می‌آیی.",
+       "en": "You're coming today.",
+       "analyse": [
+        {
+         "de": "Aussage",
+         "fa": "خبری: فعل در جای دوم",
+         "en": "statement: verb second"
+        }
+       ]
+      },
+      {
+       "de": "Wann **kommst** du?",
+       "fa": "کی می‌آیی؟",
+       "en": "When are you coming?",
+       "analyse": [
+        {
+         "de": "W-Frage",
+         "fa": "سؤال با کلمه‌ی پرسشی: فعل در جای دوم",
+         "en": "W-question: verb second"
+        }
+       ]
+      },
+      {
+       "de": "**Kommst** du heute?",
+       "fa": "امروز می‌آیی؟",
+       "en": "Are you coming today?",
+       "analyse": [
+        {
+         "de": "Ja/Nein-Frage",
+         "fa": "سؤال بله یا خیر: فعل اول",
+         "en": "yes/no question: verb first"
+        }
+       ]
+      },
+      {
+       "de": "**Komm** bitte!",
+       "fa": "لطفاً بیا!",
+       "en": "Please come!",
+       "analyse": [
+        {
+         "de": "Imperativ",
+         "fa": "امری: فعل اول",
+         "en": "imperative: verb first"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -108,8 +160,65 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Die koordinierenden Konjunktionen (und, oder, aber, denn, sondern) verbinden zwei gleichrangige Hauptsätze, ohne die Wortstellung im zweiten Satz zu verändern (Verb bleibt an Position 2).",
-     "bodyFA": "حروف ربط هم‌پایه‌ساز (und، oder، aber، denn، sondern) دو جملهٔ اصلی هم‌پایه را به هم وصل می‌کنند، بدون تغییر ترتیب واژگان در جملهٔ دوم (فعل در جایگاه دوم می‌ماند).",
-     "bodyEN": "Coordinating conjunctions (und, oder, aber, denn, sondern) connect two equal main clauses without changing the word order in the second clause (the verb stays in position 2)."
+     "teile": [
+      {
+       "fa": "این حرف‌های ربط دو جمله‌ی اصلی را به هم وصل می‌کنند. ترتیب کلمه‌ها عوض نمی‌شود:",
+       "en": "These conjunctions join two main clauses. The word order does not change:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "und",
+         "fa": "و",
+         "en": "and"
+        },
+        {
+         "de": "oder",
+         "fa": "یا",
+         "en": "or"
+        },
+        {
+         "de": "aber",
+         "fa": "ولی",
+         "en": "but"
+        },
+        {
+         "de": "denn",
+         "fa": "چون",
+         "en": "because"
+        },
+        {
+         "de": "sondern",
+         "fa": "بلکه",
+         "en": "but rather"
+        }
+       ]
+      },
+      {
+       "de": "Ich bleibe hier, **denn** ich **bin** müde.",
+       "fa": "اینجا می‌مانم، چون خسته‌ام.",
+       "en": "I'm staying here because I'm tired.",
+       "analyse": [
+        {
+         "de": "denn",
+         "fa": "فعل در جای دوم می‌ماند",
+         "en": "the verb stays in second position"
+        }
+       ]
+      },
+      {
+       "de": "Er kommt nicht heute, **sondern** morgen.",
+       "fa": "امروز نه، بلکه فردا می‌آید.",
+       "en": "He is not coming today but tomorrow.",
+       "analyse": [
+        {
+         "de": "sondern",
+         "fa": "بعد از منفی",
+         "en": "after a negative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -225,8 +334,45 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Satzverbindende Adverbien (deshalb, trotzdem, außerdem, dann, also) verbinden zwei Hauptsätze logisch, verhalten sich aber wie normale Adverbien: sie können an Position 1 stehen, wodurch das Verb an Position 2 folgt.",
-     "bodyFA": "قیدهای ربطی (deshalb، trotzdem، außerdem، dann، also) دو جملهٔ اصلی را از نظر منطقی به هم وصل می‌کنند، اما مانند قید عادی رفتار می‌کنند: می‌توانند در جایگاه اول بیایند، که در این صورت فعل در جایگاه دوم می‌آید.",
-     "bodyEN": "Connecting adverbs (deshalb, trotzdem, außerdem, dann, also) logically link two main clauses but behave like normal adverbs: they can occupy position 1, causing the verb to follow in position 2."
+     "teile": [
+      {
+       "fa": "این قیدها دو جمله‌ی اصلی را از نظر معنی به هم وصل می‌کنند. اگر اول بیایند، فعل درست بعد از آن‌هاست:",
+       "en": "These adverbs link the meaning of two main clauses. If they come first, the verb follows immediately:"
+      },
+      {
+       "de": "Ich bin krank. **Deshalb bleibe** ich zu Hause.",
+       "fa": "مریضم. برای همین در خانه می‌مانم.",
+       "en": "I'm ill. That's why I'm staying at home.",
+       "analyse": [
+        {
+         "de": "deshalb",
+         "fa": "برای همین",
+         "en": "that's why"
+        }
+       ]
+      },
+      {
+       "de": "Es regnet. **Trotzdem gehen** wir raus.",
+       "fa": "باران می‌بارد. با این حال بیرون می‌رویم.",
+       "en": "It's raining. We're going out anyway.",
+       "analyse": [
+        {
+         "de": "trotzdem",
+         "fa": "با این حال",
+         "en": "nevertheless"
+        }
+       ]
+      },
+      {
+       "fa": "وسط جمله هم می‌آیند:",
+       "en": "They can also stand in the middle:"
+      },
+      {
+       "de": "Ich bleibe **deshalb** zu Hause.",
+       "fa": "برای همین در خانه می‌مانم.",
+       "en": "That's why I'm staying at home."
+      }
+     ]
     }
    ],
    "examples": [
@@ -297,8 +443,63 @@
      "headingFA": "ترتیب: Te-Ka-Mo-Lo",
      "headingEN": "Order: Te-Ka-Mo-Lo",
      "bodyDE": "Angaben sind optionale Zusatzinformationen (Zeit, Grund, Art/Weise, Ort). Die übliche Reihenfolge im Mittelfeld ist: Temporal (te) → Kausal (ka) → Modal (mo) → Lokal (lo).",
-     "bodyFA": "قیدهای اضافی اطلاعات جانبی اختیاری‌اند (زمان، دلیل، شیوه، مکان). ترتیب معمول در بخش میانی جمله: زمانی (te) → علّی (ka) → حالتی (mo) → مکانی (lo).",
-     "bodyEN": "Angaben are optional additional pieces of information (time, cause, manner, place). The usual order in the middle field is: temporal (te) → causal (ka) → modal (mo) → local (lo)."
+     "teile": [
+      {
+       "fa": "قید اضافی اطلاعات بیشتری می‌دهد و می‌شود حذفش کرد. ترتیب معمول وسط جمله این است:",
+       "en": "Adjuncts add information and can be left out. The usual order in the middle of the sentence is:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "temporal (te)",
+         "fa": "زمان: کی؟",
+         "en": "time: when?"
+        },
+        {
+         "de": "kausal (ka)",
+         "fa": "علت: چرا؟",
+         "en": "reason: why?"
+        },
+        {
+         "de": "modal (mo)",
+         "fa": "شیوه: چطور؟",
+         "en": "manner: how?"
+        },
+        {
+         "de": "lokal (lo)",
+         "fa": "مکان: کجا؟",
+         "en": "place: where?"
+        }
+       ]
+      },
+      {
+       "de": "Ich fahre **heute wegen des Regens mit dem Bus zur Arbeit**.",
+       "fa": "امروز به خاطر باران با اتوبوس سر کار می‌روم.",
+       "en": "Because of the rain I'm going to work by bus today.",
+       "analyse": [
+        {
+         "de": "heute",
+         "fa": "te: زمان",
+         "en": "te: time"
+        },
+        {
+         "de": "wegen des Regens",
+         "fa": "ka: علت",
+         "en": "ka: reason"
+        },
+        {
+         "de": "mit dem Bus",
+         "fa": "mo: شیوه",
+         "en": "mo: manner"
+        },
+        {
+         "de": "zur Arbeit",
+         "fa": "lo: مکان",
+         "en": "lo: place"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -373,8 +574,26 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Nebensätze werden von einer subordinierenden Konjunktion (weil, dass, wenn, obwohl usw.) eingeleitet und stehen nicht allein. Das konjugierte Verb steht immer am Ende. Sie können vor oder nach dem Hauptsatz stehen.",
-     "bodyFA": "جملات وابسته با یک حرف ربط تابع‌ساز (weil، dass، wenn، obwohl و...) معرفی می‌شوند و به‌تنهایی نمی‌آیند. فعل صرف‌شده همیشه در انتها می‌آید. می‌توانند قبل یا بعد از جملهٔ اصلی بیایند.",
-     "bodyEN": "Subordinate clauses are introduced by a subordinating conjunction (weil, dass, wenn, obwohl, etc.) and cannot stand alone. The conjugated verb always goes at the end. They can come before or after the main clause."
+     "teile": [
+      {
+       "fa": "جمله‌ی وابسته با کلمه‌ای مثل weil، dass، wenn یا obwohl شروع می‌شود و تنها نمی‌آید. فعل صرف‌شده همیشه آخر است:",
+       "en": "A subordinate clause starts with a word like weil, dass, wenn or obwohl and cannot stand alone. The conjugated verb is always at the end:"
+      },
+      {
+       "de": "Ich komme später, **weil** ich noch **arbeite**.",
+       "fa": "دیرتر می‌آیم، چون هنوز کار می‌کنم.",
+       "en": "I'll come later because I'm still working."
+      },
+      {
+       "fa": "می‌تواند اول هم بیاید. آن‌وقت جمله‌ی اصلی با فعل شروع می‌شود:",
+       "en": "It can also come first. Then the main clause starts with the verb:"
+      },
+      {
+       "de": "**Weil** ich noch **arbeite**, **komme** ich später.",
+       "fa": "چون هنوز کار می‌کنم، دیرتر می‌آیم.",
+       "en": "Because I'm still working, I'll come later."
+      }
+     ]
     }
    ],
    "examples": [

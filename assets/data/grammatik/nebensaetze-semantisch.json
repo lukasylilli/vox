@@ -32,8 +32,36 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Kausalsätze geben einen Grund an und werden mit 'weil' oder 'da' eingeleitet. 'da' steht oft am Satzanfang und wirkt formeller; 'weil' ist die häufigste Form.",
-     "bodyFA": "جملات علّی دلیل را بیان می‌کنند و با «weil» یا «da» معرفی می‌شوند. «da» اغلب در ابتدای جمله می‌آید و رسمی‌تر است؛ «weil» رایج‌ترین شکل است.",
-     "bodyEN": "Causal clauses give a reason and are introduced with 'weil' or 'da'. 'da' often comes at the start of the sentence and sounds more formal; 'weil' is the most common form."
+     "teile": [
+      {
+       "fa": "جمله‌ی علت می‌گوید چرا. با weil یا da شروع می‌شود و فعل آخر می‌آید:",
+       "en": "A causal clause says why. It starts with weil or da, and the verb goes to the end:"
+      },
+      {
+       "de": "Ich bleibe zu Hause, **weil** ich krank **bin**.",
+       "fa": "در خانه می‌مانم، چون مریضم.",
+       "en": "I'm staying at home because I'm ill.",
+       "analyse": [
+        {
+         "de": "weil",
+         "fa": "از همه رایج‌تر",
+         "en": "the most common"
+        }
+       ]
+      },
+      {
+       "de": "**Da** es **regnet**, nehmen wir den Bus.",
+       "fa": "چون باران می‌بارد، با اتوبوس می‌رویم.",
+       "en": "As it is raining, we're taking the bus.",
+       "analyse": [
+        {
+         "de": "da",
+         "fa": "رسمی‌تر، بیشتر اول جمله",
+         "en": "more formal, often at the start"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -104,8 +132,26 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Konzessivsätze drücken einen Gegensatz aus: obwohl etwas gilt, passiert trotzdem etwas anderes. Eingeleitet mit 'obwohl', 'obgleich', 'obschon' (formeller).",
-     "bodyFA": "جملات امتیازی یک تضاد را بیان می‌کنند: با اینکه چیزی صادق است، بازهم چیز دیگری اتفاق می‌افتد. با «obwohl»، «obgleich»، «obschon» (رسمی‌تر) معرفی می‌شوند.",
-     "bodyEN": "Concessive clauses express a contrast: although something is true, something else still happens. Introduced with 'obwohl', 'obgleich', 'obschon' (more formal)."
+     "teile": [
+      {
+       "fa": "یک مانع هست، ولی کار باز هم انجام می‌شود. با obwohl شروع می‌شود و فعل آخر می‌آید:",
+       "en": "There is an obstacle, but it happens anyway. The clause starts with obwohl, and the verb goes to the end:"
+      },
+      {
+       "de": "Er geht arbeiten, **obwohl** er krank **ist**.",
+       "fa": "سر کار می‌رود، با اینکه مریض است.",
+       "en": "He goes to work although he is ill."
+      },
+      {
+       "de": "**Obwohl** es **regnet**, spielen die Kinder draußen.",
+       "fa": "با اینکه باران می‌بارد، بچه‌ها بیرون بازی می‌کنند.",
+       "en": "Although it is raining, the children are playing outside."
+      },
+      {
+       "fa": "کلمه‌های obgleich و obschon همین معنی را دارند، ولی رسمی‌ترند.",
+       "en": "obgleich and obschon mean the same but are more formal."
+      }
+     ]
     }
    ],
    "examples": [
@@ -177,8 +223,40 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Finalsätze geben einen Zweck oder ein Ziel an. Mit 'damit' bei unterschiedlichem Subjekt in Haupt- und Nebensatz; mit 'um ... zu' + Infinitiv bei gleichem Subjekt.",
-     "bodyFA": "جملات هدف مقصود یا هدفی را بیان می‌کنند. با «damit» وقتی فاعل جملهٔ اصلی و پیرو متفاوت است؛ با «um ... zu» + مصدر وقتی فاعل یکسان است.",
-     "bodyEN": "Purpose clauses indicate a purpose or goal. With 'damit' when the subjects of the main and subordinate clause differ; with 'um ... zu' + infinitive when the subject is the same."
+     "teile": [
+      {
+       "fa": "جمله‌ی هدف می‌گوید برای چه. اگر فاعل هر دو قسمت یکی باشد، um … zu می‌آید:",
+       "en": "A purpose clause says what for. If both parts have the same subject, use um … zu:"
+      },
+      {
+       "de": "Ich lerne Deutsch, **um** in Wien **zu arbeiten**.",
+       "fa": "آلمانی یاد می‌گیرم تا در وین کار کنم.",
+       "en": "I'm learning German in order to work in Vienna.",
+       "analyse": [
+        {
+         "de": "um … zu",
+         "fa": "فاعل یکی است",
+         "en": "same subject"
+        }
+       ]
+      },
+      {
+       "fa": "اگر فاعل‌ها فرق کنند، damit لازم است:",
+       "en": "If the subjects are different, you need damit:"
+      },
+      {
+       "de": "Ich spreche langsam, **damit** du mich **verstehst**.",
+       "fa": "آهسته حرف می‌زنم تا حرفم را بفهمی.",
+       "en": "I speak slowly so that you understand me.",
+       "analyse": [
+        {
+         "de": "damit",
+         "fa": "دو فاعل: ich و du",
+         "en": "two subjects: ich and du"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -255,8 +333,33 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Adversativsätze stellen zwei Sachverhalte gegenüber, oft mit 'während' (als Gegensatz, nicht Zeit) oder 'wohingegen'. Sie unterscheiden sich von Konzessivsätzen: hier gibt es keinen Widerspruch, nur einen Kontrast.",
-     "bodyFA": "جملات تقابلی دو موضوع را در برابر هم قرار می‌دهند، اغلب با «während» (به‌معنای تقابل، نه زمان) یا «wohingegen». با جملات امتیازی فرق دارند: اینجا تضادی وجود ندارد، فقط تقابل است.",
-     "bodyEN": "Adversative clauses contrast two situations, often with 'während' (as a contrast, not time) or 'wohingegen'. They differ from concessive clauses: here there's no contradiction, just a contrast."
+     "teile": [
+      {
+       "fa": "دو چیز را در برابر هم می‌گذاریم، بدون اینکه یکی مانع دیگری باشد:",
+       "en": "We contrast two things; neither is an obstacle to the other:"
+      },
+      {
+       "de": "**Während** ich Tee **trinke**, mag mein Mann nur Kaffee.",
+       "fa": "من چای می‌خورم، در حالی که شوهرم فقط قهوه دوست دارد.",
+       "en": "While I drink tea, my husband only likes coffee."
+      },
+      {
+       "de": "Sie ist sehr ruhig, **wohingegen** ihr Bruder viel **redet**.",
+       "fa": "او خیلی آرام است، در حالی که برادرش زیاد حرف می‌زند.",
+       "en": "She is very quiet, whereas her brother talks a lot.",
+       "analyse": [
+        {
+         "de": "wohingegen",
+         "fa": "رسمی‌تر",
+         "en": "more formal"
+        }
+       ]
+      },
+      {
+       "fa": "کلمه‌ی während معنی زمانی هم دارد؛ از متن معلوم می‌شود.",
+       "en": "während can also have a temporal meaning; the context makes it clear."
+      }
+     ]
     }
    ],
    "examples": [
@@ -328,8 +431,26 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Modalsätze beschreiben, wie etwas geschieht. Sie werden mit 'indem' (Mittel/Methode) oder 'ohne dass' (fehlende Begleitumstände) eingeleitet.",
-     "bodyFA": "جملات حالت توضیح می‌دهند که چیزی چگونه اتفاق می‌افتد. با «indem» (وسیله/روش) یا «ohne dass» (نبود شرایط همراه) معرفی می‌شوند.",
-     "bodyEN": "Modal clauses describe how something happens. They are introduced with 'indem' (means/method) or 'ohne dass' (lack of accompanying circumstances)."
+     "teile": [
+      {
+       "fa": "جمله‌ی حالت می‌گوید کاری چطور انجام می‌شود. indem وسیله یا روش را نشان می‌دهد:",
+       "en": "A modal clause says how something is done. indem shows the means or method:"
+      },
+      {
+       "de": "Man lernt Wörter, **indem** man sie oft **wiederholt**.",
+       "fa": "کلمه‌ها را با تکرار زیاد یاد می‌گیریم.",
+       "en": "You learn words by repeating them often."
+      },
+      {
+       "fa": "با ohne dass چیزی که انتظارش می‌رود اتفاق نمی‌افتد:",
+       "en": "With ohne dass something you would expect does not happen:"
+      },
+      {
+       "de": "Er ging, **ohne dass** ich es **merkte**.",
+       "fa": "رفت، بدون اینکه من متوجه شوم.",
+       "en": "He left without my noticing."
+      }
+     ]
     }
    ],
    "examples": [
@@ -400,8 +521,26 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Reale Konditionalsätze (im Gegensatz zu irrealen, siehe Konjunktiv) beschreiben mögliche, realistische Bedingungen mit 'wenn' im Indikativ.",
-     "bodyFA": "جملات شرطی واقعی (برخلاف غیرواقعی که در Konjunktiv دیدیم) شرایط ممکن و واقع‌بینانه را با «wenn» در Indikativ توصیف می‌کنند.",
-     "bodyEN": "Real conditional clauses (as opposed to unreal ones, see Konjunktiv) describe possible, realistic conditions with 'wenn' in the indicative."
+     "teile": [
+      {
+       "fa": "شرطی که ممکن و واقعی است. wenn با شکل عادی فعل می‌آید و فعل آخر است:",
+       "en": "A condition that is possible and real. wenn takes the normal verb form, with the verb at the end:"
+      },
+      {
+       "de": "**Wenn** es morgen **regnet**, bleiben wir zu Hause.",
+       "fa": "اگر فردا باران ببارد، در خانه می‌مانیم.",
+       "en": "If it rains tomorrow, we'll stay at home."
+      },
+      {
+       "de": "Ruf mich an, **wenn** du Hilfe **brauchst**!",
+       "fa": "اگر کمک لازم داشتی، به من زنگ بزن!",
+       "en": "Call me if you need help!"
+      },
+      {
+       "fa": "اگر wenn اول بیاید، جمله‌ی دوم با فعل شروع می‌شود.",
+       "en": "If wenn comes first, the second part starts with the verb."
+      }
+     ]
     }
    ],
    "examples": [
@@ -473,8 +612,26 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Konsekutivsätze geben eine Folge/ein Ergebnis an. Eingeleitet mit 'sodass' (zusammen) oder 'so ... dass' (getrennt, mit Adjektiv/Adverb in der Mitte).",
-     "bodyFA": "جملات نتیجه‌ای پیامد/نتیجه‌ای را بیان می‌کنند. با «sodass» (یک‌کلمه) یا «so ... dass» (جدا، با صفت/قید در وسط) معرفی می‌شوند.",
-     "bodyEN": "Consecutive clauses indicate a consequence/result. Introduced with 'sodass' (one word) or 'so ... dass' (split, with an adjective/adverb in between)."
+     "teile": [
+      {
+       "fa": "جمله‌ی نتیجه می‌گوید حاصل کار چه شد. با sodass شروع می‌شود:",
+       "en": "A consecutive clause gives the result. It starts with sodass:"
+      },
+      {
+       "de": "Es regnete stark, **sodass** wir nass **wurden**.",
+       "fa": "باران شدیدی بارید، طوری که خیس شدیم.",
+       "en": "It rained heavily, so we got wet."
+      },
+      {
+       "fa": "یا so قبل از صفت می‌آید و dass بعد از ویرگول:",
+       "en": "Or so comes before an adjective and dass after the comma:"
+      },
+      {
+       "de": "Er war **so** müde, **dass** er sofort einschlief.",
+       "fa": "آن‌قدر خسته بود که فوراً خوابش برد.",
+       "en": "He was so tired that he fell asleep at once."
+      }
+     ]
     }
    ],
    "examples": [

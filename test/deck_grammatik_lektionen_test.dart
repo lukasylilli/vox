@@ -86,8 +86,7 @@ void main() {
         }
       }
       final info = katalog.decks.firstWhere((d) => d.id == deck);
-      expect(info.zusammenfassungFa, isNotEmpty);
-      expect(info.zusammenfassungEn, isNotEmpty);
+      expect(info.einleitung, isNotEmpty);
     });
 
     test('$deck: Übungen verraten die Antwort nicht', () {

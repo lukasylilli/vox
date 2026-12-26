@@ -30,8 +30,45 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "'als' wird für ein einmaliges Ereignis in der Vergangenheit verwendet. 'wenn' wird für wiederholte Ereignisse (Vergangenheit, Gegenwart, Zukunft) oder für ein einmaliges Ereignis in Gegenwart/Zukunft verwendet.",
-     "bodyFA": "«als» برای یک رویداد یک‌بار در گذشته استفاده می‌شود. «wenn» برای رویدادهای تکراری (گذشته، حال، آینده) یا یک رویداد یک‌بار در حال/آینده استفاده می‌شود.",
-     "bodyEN": "'als' is used for a one-time event in the past. 'wenn' is used for repeated events (past, present, future) or for a one-time event in the present/future."
+     "teile": [
+      {
+       "fa": "با als از چیزی می‌گوییم که در گذشته فقط یک بار اتفاق افتاده است:",
+       "en": "als is for something that happened once in the past:"
+      },
+      {
+       "de": "**Als** ich nach Wien **kam**, war ich 20.",
+       "fa": "وقتی به وین آمدم، بیست سالم بود.",
+       "en": "When I came to Vienna, I was 20."
+      },
+      {
+       "fa": "با wenn از چیزی می‌گوییم که تکرار می‌شود، یا در حال و آینده است:",
+       "en": "wenn is for something repeated, or for the present and the future:"
+      },
+      {
+       "de": "(Immer) **wenn** es **regnete**, blieb ich zu Hause.",
+       "fa": "هر وقت باران می‌بارید، در خانه می‌ماندم.",
+       "en": "Whenever it rained, I stayed at home.",
+       "analyse": [
+        {
+         "de": "immer",
+         "fa": "تکرار در گذشته",
+         "en": "repeated in the past"
+        }
+       ]
+      },
+      {
+       "de": "**Wenn** ich zu Hause **bin**, rufe ich dich an.",
+       "fa": "وقتی به خانه رسیدم، به تو زنگ می‌زنم.",
+       "en": "When I'm home, I'll call you.",
+       "analyse": [
+        {
+         "de": "wenn",
+         "fa": "آینده",
+         "en": "future"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -135,8 +172,26 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "'während' zeigt Gleichzeitigkeit zweier Handlungen an: eine Handlung passiert, solange die andere andauert. Nicht zu verwechseln mit dem adversativen 'während' (siehe Adversativsätze).",
-     "bodyFA": "«während» هم‌زمانی دو کنش را نشان می‌دهد: یک کنش در حالی اتفاق می‌افتد که دیگری ادامه دارد. با «während» تقابلی (نگاه کنید به جملات تقابلی) اشتباه نشود.",
-     "bodyEN": "'während' indicates simultaneity of two actions: one action happens while the other continues. Not to be confused with the adversative 'während' (see adversative clauses)."
+     "teile": [
+      {
+       "fa": "با während دو کار هم‌زمان اتفاق می‌افتند:",
+       "en": "With während two actions happen at the same time:"
+      },
+      {
+       "de": "**Während** ich **koche**, höre ich Musik.",
+       "fa": "موقع آشپزی موسیقی گوش می‌دهم.",
+       "en": "While I cook, I listen to music."
+      },
+      {
+       "de": "Das Telefon klingelte, **während** wir **aßen**.",
+       "fa": "وقتی غذا می‌خوردیم، تلفن زنگ زد.",
+       "en": "The phone rang while we were eating."
+      },
+      {
+       "fa": "کلمه‌ی während گاهی هم دو چیز را در برابر هم می‌گذارد؛ آن درس جداست.",
+       "en": "während can also contrast two things; there is a separate lesson for that."
+      }
+     ]
     }
    ],
    "examples": [
@@ -207,8 +262,45 @@
      "headingFA": "ترتیب زمانی",
      "headingEN": "Temporal Sequence",
      "bodyDE": "'bevor' zeigt an, dass etwas vor einem anderen Ereignis passiert; 'nachdem' zeigt an, dass etwas danach passiert. Bei 'nachdem' muss der Nebensatz in einer früheren Zeitstufe stehen (Plusquamperfekt vor Präteritum, Perfekt vor Präsens).",
-     "bodyFA": "«bevor» نشان می‌دهد چیزی قبل از رویداد دیگری اتفاق می‌افتد؛ «nachdem» نشان می‌دهد چیزی بعد از آن اتفاق می‌افتد. در «nachdem»، جملهٔ پیرو باید در زمان قبلی‌تری باشد (Plusquamperfekt قبل از Präteritum، Perfekt قبل از Präsens).",
-     "bodyEN": "'bevor' indicates something happens before another event; 'nachdem' indicates something happens after. With 'nachdem', the subordinate clause must be in an earlier tense (Plusquamperfekt before Präteritum, Perfekt before Präsens)."
+     "teile": [
+      {
+       "fa": "با bevor کار جمله‌ی اصلی زودتر اتفاق می‌افتد:",
+       "en": "With bevor the action in the main clause happens first:"
+      },
+      {
+       "de": "**Bevor** ich **esse**, wasche ich mir die Hände.",
+       "fa": "قبل از اینکه غذا بخورم، دست‌هایم را می‌شویم.",
+       "en": "Before I eat, I wash my hands."
+      },
+      {
+       "fa": "با nachdem کار جمله‌ی وابسته زودتر است. برای همین یک زمان عقب‌تر می‌آید:",
+       "en": "With nachdem the action in the subordinate clause happens first. So it is one tense further back:"
+      },
+      {
+       "de": "**Nachdem** ich **gegessen habe**, gehe ich spazieren.",
+       "fa": "بعد از غذا به پیاده‌روی می‌روم.",
+       "en": "After I have eaten, I go for a walk.",
+       "analyse": [
+        {
+         "de": "gegessen habe · gehe",
+         "fa": "Perfekt قبل از Präsens",
+         "en": "perfect before present"
+        }
+       ]
+      },
+      {
+       "de": "**Nachdem** ich **gegessen hatte**, ging ich spazieren.",
+       "fa": "بعد از غذا به پیاده‌روی رفتم.",
+       "en": "After I had eaten, I went for a walk.",
+       "analyse": [
+        {
+         "de": "gegessen hatte · ging",
+         "fa": "Plusquamperfekt قبل از Präteritum",
+         "en": "past perfect before simple past"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -283,8 +375,26 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "'seitdem' zeigt den Beginn eines Zustands an, der bis jetzt andauert. 'sobald' zeigt an, dass etwas unmittelbar nach einem anderen Ereignis geschieht.",
-     "bodyFA": "«seitdem» شروع حالتی را نشان می‌دهد که تا الان ادامه دارد. «sobald» نشان می‌دهد چیزی بلافاصله بعد از رویداد دیگری اتفاق می‌افتد.",
-     "bodyEN": "'seitdem' indicates the beginning of a state that continues until now. 'sobald' indicates that something happens immediately after another event."
+     "teile": [
+      {
+       "fa": "با seitdem چیزی شروع شده و تا حالا ادامه دارد:",
+       "en": "With seitdem something began and is still going on:"
+      },
+      {
+       "de": "**Seitdem** ich hier **wohne**, bin ich glücklich.",
+       "fa": "از وقتی اینجا زندگی می‌کنم، خوشحالم.",
+       "en": "Since I've been living here, I've been happy."
+      },
+      {
+       "fa": "با sobald چیزی درست بعد از چیز دیگری اتفاق می‌افتد:",
+       "en": "With sobald something happens immediately after something else:"
+      },
+      {
+       "de": "**Sobald** der Zug **kommt**, steigen wir ein.",
+       "fa": "همین که قطار بیاید، سوار می‌شویم.",
+       "en": "As soon as the train comes, we'll get on."
+      }
+     ]
     }
    ],
    "examples": [
@@ -356,8 +466,26 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "'solange' zeigt an, dass zwei Handlungen gleich lange dauern. 'bis' zeigt einen Endpunkt in der Zeit an: eine Handlung dauert an, bis etwas anderes passiert.",
-     "bodyFA": "«solange» نشان می‌دهد که دو کنش به یک اندازه طول می‌کشند. «bis» نقطهٔ پایانی در زمان را نشان می‌دهد: کنشی ادامه دارد تا چیز دیگری اتفاق بیفتد.",
-     "bodyEN": "'solange' indicates that two actions last for the same amount of time. 'bis' indicates an endpoint in time: an action continues until something else happens."
+     "teile": [
+      {
+       "fa": "با solange دو کار به یک اندازه طول می‌کشند:",
+       "en": "With solange two actions last equally long:"
+      },
+      {
+       "de": "**Solange** es **regnet**, bleiben wir hier.",
+       "fa": "تا وقتی باران می‌بارد، اینجا می‌مانیم.",
+       "en": "As long as it is raining, we'll stay here."
+      },
+      {
+       "fa": "با bis کاری تا یک لحظه‌ی مشخص ادامه دارد:",
+       "en": "With bis an action goes on up to a certain moment:"
+      },
+      {
+       "de": "Wir warten, **bis** der Regen **aufhört**.",
+       "fa": "صبر می‌کنیم تا باران بند بیاید.",
+       "en": "We'll wait until the rain stops."
+      }
+     ]
     }
    ],
    "examples": [

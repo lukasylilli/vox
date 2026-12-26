@@ -17,6 +17,7 @@ import '../../../core/widgets/vox_empty_state.dart';
 import '../../../core/widgets/vox_error_widget.dart';
 import '../../../core/widgets/vox_loading_widget.dart';
 import '../models/grammar_topic.dart';
+import '../widgets/deck_einleitung.dart';
 import '../widgets/grammatik_geruest.dart';
 import '../widgets/spezial_lektion.dart';
 import '../../../core/widgets/deutsch_text.dart';
@@ -83,7 +84,12 @@ class GrammarTopicScreen extends ConsumerWidget {
           : sections == null || aufbau == null
               ? const VoxLoadingWidget()
               : GrammatikGeruest(
-                  zusammenfassung: AppL10n.loc(context, aufbau, 'summary'),
+                  einleitung: DeckEinleitung.oderNull(meta.deck),
+                  // Ein Deck zeigt seine Einleitung aus dem Katalog; `summary_*`
+                  // bleibt in seiner Datei nur als Rohquelle.
+                  zusammenfassung: meta.deck == null
+                      ? AppL10n.loc(context, aufbau, 'summary')
+                      : '',
                   spezial: [for (final l in spezial) SpezialLektion(l)],
                   kapitel: kapitelAusJson(
                     context,

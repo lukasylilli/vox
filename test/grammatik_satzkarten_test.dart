@@ -4,9 +4,12 @@
 //          immer auf einer eigenen Karte (Feld `teile`, SatzKarte). Im Text
 //          selbst nur einzelne Wörter oder kurze Verbindungen (warten auf).
 //
-//   · jede Lektion, die nicht in [_offen] steht, hält die Regel ein — eine
-//     NEUE Lektion also von Anfang an;
-//   · [_offen] = noch nicht umgestellt; die Liste darf nur kürzer werden;
+//   · Muster ist die Lektion `verb-praep-erste` (A1). ALLE Lektionen jedes
+//     Niveaus und Decks sehen so aus, neue von Anfang an: keine Ausnahmeliste;
+//   · dieselbe Regel für die kurze Einleitung auf der Grammatik-Seite eines
+//     Decks (`einleitung` im Katalog);
+//   · Schlussprüfung: jede Lektion und jede Einleitung wird fa/en auf einem
+//     schmalen Handy gezeichnet, nichts ragt hinaus;
 //   · Karte: Deutsch links mit Punkt rechts, Persisch rechts-nach-links;
 //   · die deutsche Erklärung kommt erst auf Knopfdruck.
 import 'dart:convert';
@@ -24,185 +27,6 @@ import 'package:vox/features/grammatik/models/grammatik_lektion.dart';
 import 'package:vox/features/grammatik/screens/grammatik_lektion_screen.dart';
 import 'package:vox/features/grammatik/widgets/erklaerung_teile.dart';
 
-const _offen = <String>{
-  'adjektivdeklination',
-  'komparativ-superlativ',
-  'partizipien-als-adjektive',
-  'zahlwoerter',
-  'lokaladverbien',
-  'temporaladverbien',
-  'modaladverbien',
-  'partikeln',
-  'bestimmter-unbestimmter-artikel',
-  'nullartikel',
-  'possessivartikel',
-  'demonstrativartikel',
-  'indefinitartikel',
-  'interrogativartikel',
-  'dass-saetze',
-  'infinitivsaetze',
-  'indirekte-fragesaetze',
-  'konjunktiv-2-gegenwart',
-  'konjunktiv-2-vergangenheit',
-  'hoeflichkeit-konjunktiv',
-  'wunschsaetze',
-  'irreale-bedingungssaetze',
-  'irreale-vergleichssaetze',
-  'konjunktiv-1',
-  'kausalsaetze',
-  'konzessivsaetze',
-  'finalsaetze',
-  'adversativsaetze',
-  'modalsaetze',
-  'konditionalsaetze',
-  'konsekutivsaetze',
-  'genusbestimmung',
-  'pluralbildung',
-  'komposita',
-  'n-deklination',
-  'genitiv',
-  'nominalisierung',
-  'adjektive-als-nomen',
-  'vorgangspassiv',
-  'zustandspassiv',
-  'passiversatz',
-  'nicht-passivfaehige-verben',
-  'praepositionen-akkusativ',
-  'praepositionen-dativ',
-  'wechselpraepositionen',
-  'praepositionen-genitiv',
-  'lokale-temporale-praepositionen',
-  'wechselpraepositionen-sonderfaelle',
-  'adjektiv-praep-erste',
-  'nomen-praep-erste',
-  'wortfamilie-praep-gleich',
-  'wortfamilie-praep-anders',
-  'adjektiv-praep-gruppen',
-  'nomen-praep-gruppen',
-  'nomen-adjektiv-praep-dass',
-  'nomen-adjektiv-praep-fehler',
-  'adjektiv-praep-stellung',
-  'nomen-praep-objekt',
-  'nomen-praep-nominalstil',
-  'nomen-adjektiv-praep-gehoben',
-  'personalpronomen',
-  'demonstrativpronomen',
-  'indefinitpronomen',
-  'relativpronomen-relativsaetze',
-  'pronomen-es',
-  'satzarten',
-  'konjunktionen',
-  'satzverbindende-adverbien',
-  'angaben',
-  'nebensaetze-einfuehrung',
-  'fragewoerter',
-  'die-vier-faelle',
-  'negation-verneinung',
-  'attribute',
-  'wenn-als',
-  'waehrend-temporal',
-  'bevor-nachdem',
-  'seitdem-sobald',
-  'solange-bis',
-  'perfekt',
-  'praeteritum',
-  'plusquamperfekt',
-  'futur-1',
-  'futur-2',
-  'unregelmaessige-verben',
-  'trennbare-verben',
-  'reflexive-verben',
-  'modalverben',
-  'modalverben-vertiefung',
-  'imperativ',
-  'reflexiv-mit-ohne-sich',
-  'reflexivpronomen-dativ',
-  'reflexiv-perfekt-modalverb',
-  'reflexiv-praepositionen',
-  'reflexiv-stellung',
-  'reziproke-verben',
-  'reflexiv-bedeutungswechsel',
-  'reflexiv-statt-passiv',
-  'reflexiv-gehoben',
-  'trennbar-oder-untrennbar',
-  'trennbar-perfekt',
-  'trennbar-nebensatz-zu',
-  'vorsilben-bedeutung-trennbar',
-  'vorsilben-bedeutung-untrennbar',
-  'wechselpraefixe',
-  'doppelte-vorsilben',
-  'unregelmaessig-praesens',
-  'partizip-unregelmaessig',
-  'perfekt-haben-oder-sein',
-  'sein-haben-werden-wissen',
-  'wissen-oder-kennen',
-  'praeteritum-unregelmaessig',
-  'ablaut-gruppen',
-  'gemischte-verben',
-  'verbfamilien',
-  'zwei-partizipien',
-  'perfekt-haben-und-sein',
-  'stark-oder-schwach',
-  'moechten-wollen-moegen',
-  'modalverben-bedeutungen',
-  'muessen-oder-sollen',
-  'nicht-muessen-nicht-duerfen',
-  'modalverben-ohne-verb',
-  'modalverben-praeteritum',
-  'modalverben-nebensatz',
-  'modalverben-rat-konjunktiv',
-  'brauchen-statt-muessen',
-  'infinitiv-ohne-zu',
-  'haette-sollen',
-  'passiv-mit-modalverb',
-  'modalverben-indirekte-rede',
-  'modalverben-vermutung',
-  'sollen-wollen-behauptung',
-  'modalverben-ersatzformen',
-  'modalverben-verbalkomplex',
-  'positionsverben',
-  'positionsverben-wohin',
-  'liegen-oder-legen',
-  'liegen-oder-stehen',
-  'positionsverben-perfekt',
-  'positionsverben-praeteritum',
-  'haengen-gehangen-gehaengt',
-  'positionsverben-fehler',
-  'positionsverben-vorsilben',
-  'positionsverben-uebertragen',
-  'konjugation-praesens',
-  'verb-sein',
-  'verb-haben',
-  'regelmaessige-verben',
-  'nominativergaenzung',
-  'akkusativergaenzung',
-  'dativergaenzung',
-  'dativ-akkusativ-ergaenzung',
-  'praepositionalergaenzung',
-  'dativ-erste-verben',
-  'dativ-oder-akkusativ',
-  'stellung-dativ-akkusativ',
-  'verbpaare-dativ-akkusativ',
-  'dativverben-mit-praefix',
-  'freier-dativ',
-  'akkusativ-dativ-im-passiv',
-  'zwei-akkusative',
-  'verb-praep-akkusativ',
-  'verb-praep-dativ',
-  'verb-praep-fragen',
-  'verb-praep-darauf',
-  'verb-praep-gruppen-akkusativ',
-  'verb-praep-gruppen-dativ',
-  'verb-praep-person-und-sache',
-  'verb-praep-satzstellung',
-  'verb-praep-dass-zu',
-  'verb-praep-fehler',
-  'verb-praep-bedeutung',
-  'verb-praep-relativsatz',
-  'verb-praep-passiv',
-  'verb-praep-gehoben',
-};
-
 final _persisch = RegExp('[\u0600-\u06FF]');
 
 /// Deutsche Stellen im persischen Text, die zu lang für «ein Wort oder eine
@@ -216,6 +40,11 @@ List<String> saetzeImPersischen(String text) => [
               (_woerter(s[0]!) >= 3 && RegExp(r'^\s*[A-ZÄÖÜ].*[.!?]$').hasMatch(s[0]!)))
             s[0]!.trim(),
     ];
+
+/// Formenreihe (fahren – fuhr) oder drei übersetzte Wörter hintereinander:
+/// gehört auf eine Wortliste, nicht in den Text.
+final _reihe = RegExp('[A-Za-zäöüß] [–=] [A-Za-zäöüß]|'
+    '(?:[A-Za-zäöüß] \\([^()]*[\u0600-\u06FF][^()]*\\)[^()]*){3}');
 
 int _woerter(String s) =>
     RegExp(r"[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß'’-]*").allMatches(s).length;
@@ -250,6 +79,58 @@ bool _istDeutsch(String s) {
   return w.where(_deutsch.contains).length * 5 >= w.length * 2;
 }
 
+/// Die Regel für ein Stück Erklärung — Lektion und Deck-Einleitung gleich.
+void _pruefeTeile(String wo, List<GrammatikTeil> teile) {
+  expect(teile, isNotEmpty, reason: wo);
+  for (final t in teile) {
+    final ort = '$wo: ${t.de} ${t.fa}';
+    for (final fa in [t.fa, for (final a in t.analyse) a.fa]) {
+      expect(saetzeImPersischen(fa), isEmpty, reason: ort);
+    }
+    for (final en in [t.en, for (final a in t.analyse) a.en]) {
+      expect(saetzeImEnglischen(en), isEmpty, reason: ort);
+      expect(en, isNot(contains(_persisch)), reason: ort);
+    }
+    for (final a in t.analyse) {
+      expect(a.de.trim(), isNotEmpty, reason: ort);
+      expect(a.de, isNot(contains(_persisch)), reason: ort);
+      expect(a.fa, isNotEmpty, reason: '$ort ${a.de}');
+      expect(a.en, isNotEmpty, reason: '$ort ${a.de}');
+    }
+    if (t.istListe) {
+      expect(t.fa + t.en, isEmpty, reason: ort);
+      continue;
+    }
+    if (!t.istSatz) {
+      expect(t.fa, contains(_persisch), reason: ort);
+      expect(t.en, isNotEmpty, reason: ort);
+      expect(t.fa + t.en, isNot(contains('**')), reason: ort);
+      expect(t.fa, isNot(matches(_reihe)), reason: '$ort ⇒ Wortliste');
+      continue;
+    }
+    expect(t.de, isNot(contains(_persisch)), reason: ort);
+    expect('**'.allMatches(t.de).length.isEven, isTrue, reason: ort);
+    // Das Satzzeichen gehört zum deutschen Satz (auch vor einem “).
+    expect(t.de.replaceAll('*', ''), matches(r'[.!?…]“?$'), reason: ort);
+    if (t.richtig != false) {
+      expect(t.fa, contains(_persisch), reason: ort);
+      expect(t.fa, matches(r'[.!؟…]»?$'), reason: ort);
+      expect(t.en, matches(r'[.!?…]"?$'), reason: ort);
+    }
+  }
+}
+
+Widget _app(String sprache, Widget home) => MaterialApp(
+      locale: Locale(sprache),
+      supportedLocales: AppL10n.supportedLocales,
+      localizationsDelegates: const [
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
+      home: home,
+    );
+
 void main() {
   final lektionen = <String, GrammatikLektion>{
     for (final f in grammatikContentFiles)
@@ -264,6 +145,10 @@ void main() {
           as Map)['lessons'] as List)
         (l as Map<String, dynamic>)['slug'] as String: l,
   };
+
+  final katalog = GrammatikKatalog.fromJson(
+      jsonDecode(File('assets/data/grammatik_katalog.json').readAsStringSync())
+          as Map<String, dynamic>);
 
   test('der Wächter erkennt vermischten Text', () {
     expect(saetzeImPersischen('در جمله Ich bin müde. کلمه bin فعل است.'),
@@ -280,9 +165,8 @@ void main() {
         isEmpty);
   });
 
-  test('jede umgestellte (und jede neue) Lektion trennt die Sprachen', () {
+  test('jede Lektion trennt die Sprachen', () {
     for (final MapEntry(key: slug, value: l) in roh.entries) {
-      if (_offen.contains(slug)) continue;
       for (final b in (l['explanationBlocks'] as List)
           .cast<Map<String, dynamic>>()) {
         final ort = '$slug ${b['id']}';
@@ -301,44 +185,58 @@ void main() {
         expect(saetzeImEnglischen(en), isEmpty, reason: '$slug: $en');
       }
       for (final b in lek.explanationBlocks) {
-        for (final t in b.teile) {
-          final ort = '$slug: ${t.de} ${t.fa}';
-          for (final fa in [t.fa, for (final a in t.analyse) a.fa]) {
-            expect(saetzeImPersischen(fa), isEmpty, reason: ort);
-          }
-          for (final en in [t.en, for (final a in t.analyse) a.en]) {
-            expect(saetzeImEnglischen(en), isEmpty, reason: ort);
-            expect(en, isNot(contains(_persisch)), reason: ort);
-          }
-          if (!t.istSatz) {
-            expect(t.fa, contains(_persisch), reason: ort);
-            expect(t.en, isNotEmpty, reason: ort);
-            continue;
-          }
-          expect(t.de, isNot(contains(_persisch)), reason: ort);
-          expect('**'.allMatches(t.de).length.isEven, isTrue, reason: ort);
-          // Das Satzzeichen gehört zum deutschen Satz.
-          expect(t.de.replaceAll('*', ''), matches(r'[.!?…]$'), reason: ort);
-          if (t.richtig != false) {
-            expect(t.fa, contains(_persisch), reason: ort);
-            expect(t.fa, matches(r'[.!؟…]$'), reason: ort);
-            expect(t.en, matches(r'[.!?…]$'), reason: ort);
-          }
-        }
+        _pruefeTeile(slug, b.teile);
       }
+      expect(
+          [for (final b in lek.explanationBlocks) ...b.teile]
+              .where((t) => t.istSatz || t.istListe),
+          isNotEmpty,
+          reason: '$slug: keine Karte');
     }
   });
 
-  test('offene Liste: nur vorhandene, wirklich noch offene Lektionen', () {
-    for (final slug in _offen) {
-      expect(roh, contains(slug));
-      expect(
-          (roh[slug]!['explanationBlocks'] as List)
-              .every((b) => (b as Map).containsKey('teile')),
-          isFalse,
-          reason: '$slug ist umgestellt ⇒ aus _offen streichen');
+  test('Einleitung jedes Decks mit eigenen Lektionen: dieselbe Regel', () {
+    var n = 0;
+    for (final d in katalog.decks) {
+      if (katalog.byDeck(d.id).isEmpty) {
+        continue;
+      }
+      n++;
+      _pruefeTeile(d.id, d.einleitung);
+      expect(d.einleitung.where((t) => t.istSatz || t.istListe), isNotEmpty,
+          reason: '${d.id}: Einleitung ohne Karte');
     }
+    expect(n, greaterThanOrEqualTo(14));
   });
+
+  for (final sprache in const ['fa', 'en']) {
+    testWidgets('Schlussprüfung: alles wird gezeichnet ($sprache)',
+        (tester) async {
+      tester.view.physicalSize = const Size(320, 20000);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      final alles = <String, List<GrammatikTeil>>{
+        for (final l in lektionen.values)
+          l.slug: [for (final b in l.explanationBlocks) ...b.teile],
+        for (final d in katalog.decks)
+          if (d.einleitung.isNotEmpty) 'Deck ${d.id}': d.einleitung,
+      };
+      for (final MapEntry(key: ort, value: teile) in alles.entries) {
+        await tester.pumpWidget(ProviderScope(
+          child: _app(
+              sprache,
+              Scaffold(
+                body: SingleChildScrollView(child: ErklaerungTeile(teile)),
+              )),
+        ));
+        await tester.pump();
+        expect(tester.takeException(), isNull, reason: ort);
+        expect(find.byType(SatzKarte),
+            findsNWidgets(teile.where((t) => t.istSatz || t.istListe).length),
+            reason: ort);
+      }
+    });
+  }
 
   for (final sprache in const ['fa', 'en']) {
     testWidgets('Richtung, Rand und Punkt; Deutsch auf Knopfdruck ($sprache)',
@@ -351,21 +249,9 @@ void main() {
       await tester.pumpWidget(ProviderScope(
         overrides: [
           grammatikLektionenProvider.overrideWith((ref) => lektionen),
-          grammatikKatalogProvider.overrideWith((ref) =>
-              GrammatikKatalog.fromJson(jsonDecode(
-                  File('assets/data/grammatik_katalog.json')
-                      .readAsStringSync()) as Map<String, dynamic>)),
+          grammatikKatalogProvider.overrideWith((ref) => katalog),
         ],
-        child: MaterialApp(
-          locale: Locale(sprache),
-          supportedLocales: AppL10n.supportedLocales,
-          localizationsDelegates: const [
-            GlobalMaterialLocalizations.delegate,
-            GlobalWidgetsLocalizations.delegate,
-            GlobalCupertinoLocalizations.delegate,
-          ],
-          home: const GrammatikLektionScreen(slug: slug),
-        ),
+        child: _app(sprache, const GrammatikLektionScreen(slug: slug)),
       ));
       await tester.pumpAndSettle();
 

@@ -158,11 +158,15 @@ class GrammatikGeruest extends StatelessWidget {
     super.key,
     required this.kapitel,
     this.zusammenfassung = '',
+    this.einleitung,
     this.spezial = const [],
   });
 
   final List<GrammatikKapitel> kapitel;
   final String zusammenfassung;
+
+  /// Einleitung mit Satzkarten (`ErklaerungTeile`) statt [zusammenfassung].
+  final Widget? einleitung;
 
   /// «آموزش ویژه» — meist `SpezialLektion`; Seiten mit eigenem Mini-Quiz
   /// geben ihre Karte herein.
@@ -176,6 +180,7 @@ class GrammatikGeruest extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(
           AppSizes.md, AppSizes.sm, AppSizes.md, AppSizes.xl),
       children: [
+        ?einleitung,
         if (zusammenfassung.isNotEmpty)
           Padding(
             padding: const EdgeInsets.fromLTRB(

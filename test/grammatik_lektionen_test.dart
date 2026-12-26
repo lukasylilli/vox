@@ -113,7 +113,9 @@ void main() {
         for (final b in l.explanationBlocks) ...[
           b.bodyDe,
           for (final t in b.teile)
-            if (t.richtig != false) ...[t.fa, t.en],
+            if (t.istListe)
+              for (final a in t.analyse) ...[a.de, a.fa, a.en]
+            else if (t.richtig != false) ...[t.fa, t.en],
         ],
         for (final e in l.examples) ...[e.german, e.meaningFa, e.meaningEn],
         for (final t in l.tables) ...[t.titleDe, t.titleFa, t.titleEn],

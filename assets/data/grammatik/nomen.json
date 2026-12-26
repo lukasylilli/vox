@@ -31,8 +31,50 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Jedes deutsche Nomen hat ein grammatisches Geschlecht: maskulin (der), feminin (die) oder neutrum (das). Es gibt einige Regeln (z.B. Wörter auf -ung, -heit, -keit sind feminin; auf -chen, -lein sind neutrum), aber viele Ausnahmen müssen auswendig gelernt werden.",
-     "bodyFA": "هر اسم آلمانی یک جنسیت دستوری دارد: مذکر (der)، مؤنث (die) یا خنثی (das). قواعدی وجود دارد (مثلاً کلمات با پسوند -ung، -heit، -keit مؤنث‌اند؛ با -chen، -lein خنثی‌اند)، اما استثناهای زیادی باید حفظ شوند.",
-     "bodyEN": "Every German noun has a grammatical gender: masculine (der), feminine (die), or neuter (das). There are some rules (e.g. words ending in -ung, -heit, -keit are feminine; -chen, -lein are neuter), but many exceptions must be memorized."
+     "teile": [
+      {
+       "fa": "هر اسم آلمانی یک جنسیت دستوری دارد: der، die یا das. گاهی آخر کلمه نشانش می‌دهد:",
+       "en": "Every German noun has a gender: der, die or das. Sometimes the ending shows it:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Wohnung",
+         "fa": "-ung همیشه die",
+         "en": "-ung is always die"
+        },
+        {
+         "de": "die Freiheit",
+         "fa": "-heit همیشه die",
+         "en": "-heit is always die"
+        },
+        {
+         "de": "die Möglichkeit",
+         "fa": "-keit همیشه die",
+         "en": "-keit is always die"
+        },
+        {
+         "de": "das Mädchen",
+         "fa": "-chen همیشه das",
+         "en": "-chen is always das"
+        },
+        {
+         "de": "das Büchlein",
+         "fa": "-lein همیشه das",
+         "en": "-lein is always das"
+        }
+       ]
+      },
+      {
+       "de": "**Die** Wohnung ist hell. **Das** Mädchen wohnt dort.",
+       "fa": "خانه روشن است. دختر آنجا زندگی می‌کند.",
+       "en": "The flat is bright. The girl lives there."
+      },
+      {
+       "fa": "برای بقیه‌ی اسم‌ها قانون مطمئنی نیست. پس اسم را همیشه با آرتیکلش حفظ کن.",
+       "en": "For the other nouns there is no safe rule. So always learn a noun with its article."
+      }
+     ]
     }
    ],
    "examples": [
@@ -162,8 +204,68 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Es gibt mehrere Pluralendungen im Deutschen: -e, -er, -(e)n, -s oder keine Endung, oft zusammen mit Umlaut. Es gibt keine feste Regel; der Plural muss meist mit jedem Wort gelernt werden.",
-     "bodyFA": "پایانه‌های جمع متعددی در آلمانی وجود دارد: -e، -er، -(e)n، -s یا بدون پایانه، اغلب همراه با تغییر مصوت (Umlaut). قانون ثابتی وجود ندارد؛ شکل جمع باید معمولاً همراه با هر کلمه حفظ شود.",
-     "bodyEN": "There are several plural endings in German: -e, -er, -(e)n, -s, or none, often combined with an umlaut. There is no fixed rule; the plural usually has to be learned with each word."
+     "teile": [
+      {
+       "fa": "جمع در آلمانی چند شکل دارد:",
+       "en": "There are several ways to form the plural in German:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Tisch · die Tische",
+         "fa": "-e: میز",
+         "en": "-e: table"
+        },
+        {
+         "de": "das Kind · die Kinder",
+         "fa": "-er: بچه",
+         "en": "-er: child"
+        },
+        {
+         "de": "die Frau · die Frauen",
+         "fa": "-(e)n: زن",
+         "en": "-(e)n: woman"
+        },
+        {
+         "de": "das Auto · die Autos",
+         "fa": "-s: ماشین",
+         "en": "-s: car"
+        },
+        {
+         "de": "der Lehrer · die Lehrer",
+         "fa": "بدون پایانه: معلم",
+         "en": "no ending: teacher"
+        }
+       ]
+      },
+      {
+       "de": "Ich habe ein **Kind**, sie hat zwei **Kinder**.",
+       "fa": "من یک بچه دارم، او دو بچه دارد.",
+       "en": "I have one child, she has two children."
+      },
+      {
+       "fa": "خیلی وقت‌ها Umlaut هم اضافه می‌شود:",
+       "en": "Often an umlaut is added as well:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Stuhl · die Stühle",
+         "fa": "صندلی",
+         "en": "chair"
+        },
+        {
+         "de": "das Buch · die Bücher",
+         "fa": "کتاب",
+         "en": "book"
+        }
+       ]
+      },
+      {
+       "fa": "قانون ثابتی نیست؛ جمع را همراه هر کلمه حفظ کن. آرتیکل جمع همیشه die است.",
+       "en": "There is no fixed rule; learn the plural with each word. The plural article is always die."
+      }
+     ]
     }
    ],
    "examples": [
@@ -281,8 +383,56 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Deutsche Komposita bestehen aus zwei oder mehr Wörtern, die zu einem Nomen zusammengesetzt werden. Das letzte Wort bestimmt Genus und Plural des gesamten Kompositums; oft wird ein Fugenelement (-s-, -n-, -e-) eingefügt.",
-     "bodyFA": "اسم‌های مرکب آلمانی از دو یا چند کلمه تشکیل می‌شوند که به یک اسم واحد ترکیب می‌شوند. کلمهٔ آخر جنسیت و جمع کل کلمهٔ مرکب را تعیین می‌کند؛ اغلب یک عنصر پیوندی (-s-، -n-، -e-) اضافه می‌شود.",
-     "bodyEN": "German compound nouns consist of two or more words combined into one noun. The last word determines the gender and plural of the whole compound; a linking element (-s-, -n-, -e-) is often inserted."
+     "teile": [
+      {
+       "fa": "اسم مرکب از دو یا چند کلمه ساخته می‌شود. کلمه‌ی آخر آرتیکل و جمع را تعیین می‌کند:",
+       "en": "A compound noun is made of two or more words. The last word decides the article and the plural:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Haus + die Tür · die Haustür",
+         "fa": "در خانه",
+         "en": "front door"
+        },
+        {
+         "de": "der Tisch + die Lampe · die Tischlampe",
+         "fa": "چراغ رومیزی",
+         "en": "table lamp"
+        }
+       ]
+      },
+      {
+       "de": "**Die Haustür** ist offen.",
+       "fa": "در خانه باز است.",
+       "en": "The front door is open.",
+       "analyse": [
+        {
+         "de": "die Tür · die Haustür",
+         "fa": "آرتیکل از کلمه‌ی آخر می‌آید",
+         "en": "the article comes from the last word"
+        }
+       ]
+      },
+      {
+       "fa": "گاهی بین دو کلمه یک حرف پیوند می‌آید:",
+       "en": "Sometimes a linking letter joins the two words:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Arbeit + der Platz · der Arbeitsplatz",
+         "fa": "با s: محل کار",
+         "en": "with s: workplace"
+        },
+        {
+         "de": "die Straße + die Bahn · die Straßenbahn",
+         "fa": "با n: تراموا",
+         "en": "with n: tram"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -360,8 +510,76 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Manche maskuline Nomen (meist Personen- und Tierbezeichnungen) bekommen in allen Fällen außer Nominativ Singular die Endung -(e)n. Diese Nomen müssen einzeln gelernt werden (der Mensch, der Student, der Kollege, der Junge, der Herr).",
-     "bodyFA": "برخی اسم‌های مذکر (عمدتاً اسم اشخاص و حیوانات) در همهٔ حالات به‌جز Nominativ مفرد پایانهٔ -(e)n می‌گیرند. این اسم‌ها باید تک‌تک حفظ شوند (der Mensch، der Student، der Kollege، der Junge، der Herr).",
-     "bodyEN": "Some masculine nouns (mostly referring to people and animals) take the ending -(e)n in all cases except the nominative singular. These nouns must be learned individually (der Mensch, der Student, der Kollege, der Junge, der Herr)."
+     "teile": [
+      {
+       "fa": "بعضی اسم‌های مذکر، بیشتر آدم و حیوان، در همه‌ی حالت‌ها به‌جز Nominativ مفرد -n یا -en می‌گیرند:",
+       "en": "Some masculine nouns, mostly people and animals, take -n or -en in every case except the nominative singular:"
+      },
+      {
+       "de": "**Der Kollege** ist nett.",
+       "fa": "همکار مهربان است.",
+       "en": "The colleague is nice.",
+       "analyse": [
+        {
+         "de": "der Kollege",
+         "fa": "Nominativ",
+         "en": "nominative"
+        }
+       ]
+      },
+      {
+       "de": "Ich frage **den Kollegen**.",
+       "fa": "از همکار می‌پرسم.",
+       "en": "I ask the colleague.",
+       "analyse": [
+        {
+         "de": "den Kollegen",
+         "fa": "Akkusativ",
+         "en": "accusative"
+        }
+       ]
+      },
+      {
+       "de": "Ich helfe **dem Kollegen**.",
+       "fa": "به همکار کمک می‌کنم.",
+       "en": "I help the colleague.",
+       "analyse": [
+        {
+         "de": "dem Kollegen",
+         "fa": "Dativ",
+         "en": "dative"
+        }
+       ]
+      },
+      {
+       "fa": "این‌ها هم همین‌طورند:",
+       "en": "These work the same way:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Mensch",
+         "fa": "انسان",
+         "en": "human being"
+        },
+        {
+         "de": "der Student",
+         "fa": "دانشجو",
+         "en": "student"
+        },
+        {
+         "de": "der Junge",
+         "fa": "پسر",
+         "en": "boy"
+        },
+        {
+         "de": "der Herr",
+         "fa": "آقا",
+         "en": "gentleman"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -478,8 +696,45 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Der Genitiv drückt einen Besitz oder eine Zugehörigkeit aus ('wessen?'). Maskuline und neutrale Nomen bekommen im Singular die Endung -(e)s. Im Alltag wird der Genitiv oft durch 'von' + Dativ ersetzt.",
-     "bodyFA": "Genitiv مالکیت یا تعلق را بیان می‌کند («مال کیست؟»). اسم‌های مذکر و خنثی در مفرد پایانهٔ -(e)s می‌گیرند. در گفتار روزمره، Genitiv اغلب با «von» + Dativ جایگزین می‌شود.",
-     "bodyEN": "The genitive expresses possession or belonging ('whose?'). Masculine and neuter nouns take the ending -(e)s in the singular. In everyday speech, the genitive is often replaced by 'von' + dative."
+     "teile": [
+      {
+       "fa": "حالت Genitiv می‌گوید چیزی مال کیست. اسم مذکر و خنثی در مفرد -s یا -es می‌گیرد:",
+       "en": "The genitive says who something belongs to. Masculine and neuter nouns take -s or -es in the singular:"
+      },
+      {
+       "de": "Das ist das Auto **meines Vaters**.",
+       "fa": "این ماشین پدرم است.",
+       "en": "This is my father's car.",
+       "analyse": [
+        {
+         "de": "der Vater",
+         "fa": "مذکر: با -s",
+         "en": "masculine: with -s"
+        }
+       ]
+      },
+      {
+       "de": "Das ist die Tasche **meiner Mutter**.",
+       "fa": "این کیف مادرم است.",
+       "en": "This is my mother's bag.",
+       "analyse": [
+        {
+         "de": "die Mutter",
+         "fa": "مؤنث: بدون -s",
+         "en": "feminine: no -s"
+        }
+       ]
+      },
+      {
+       "fa": "در گفت‌وگو بیشتر von + Dativ می‌آید:",
+       "en": "In conversation von + dative is more common:"
+      },
+      {
+       "de": "Das ist das Auto **von meinem Vater**.",
+       "fa": "این ماشین پدرم است.",
+       "en": "This is my father's car."
+      }
+     ]
     }
    ],
    "examples": [
@@ -594,8 +849,40 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Aus Verben und Adjektiven können durch Nominalisierung Nomen gebildet werden, z.B. der Infinitiv als Neutrum (das Lesen), Verbstamm + -ung (die Bearbeitung), oder Adjektiv + -heit/-keit (die Schönheit). Diese Struktur ist typisch für formelle/wissenschaftliche Texte.",
-     "bodyFA": "از افعال و صفت‌ها می‌توان از طریق اسم‌سازی، اسم ساخت؛ مثلاً مصدر به‌عنوان خنثی (das Lesen)، ریشهٔ فعل + -ung (die Bearbeitung)، یا صفت + -heit/-keit (die Schönheit). این ساختار برای متن‌های رسمی/علمی معمول است.",
-     "bodyEN": "Nouns can be formed from verbs and adjectives through nominalization, e.g. the infinitive as neuter (das Lesen), verb stem + -ung (die Bearbeitung), or adjective + -heit/-keit (die Schönheit). This structure is typical of formal/academic texts."
+     "teile": [
+      {
+       "fa": "از فعل و صفت می‌شود اسم ساخت:",
+       "en": "You can make nouns from verbs and adjectives:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "lesen · das Lesen",
+         "fa": "مصدر، همیشه das",
+         "en": "infinitive, always das"
+        },
+        {
+         "de": "bearbeiten · die Bearbeitung",
+         "fa": "با -ung، همیشه die",
+         "en": "with -ung, always die"
+        },
+        {
+         "de": "schön · die Schönheit",
+         "fa": "با -heit یا -keit، همیشه die",
+         "en": "with -heit or -keit, always die"
+        }
+       ]
+      },
+      {
+       "fa": "این ساخت در متن‌های رسمی و علمی زیاد است:",
+       "en": "This is common in formal and academic texts:"
+      },
+      {
+       "de": "Die **Bearbeitung** dauert zwei Wochen.",
+       "fa": "رسیدگی دو هفته طول می‌کشد.",
+       "en": "Processing takes two weeks."
+      }
+     ]
     }
    ],
    "examples": [
@@ -666,11 +953,53 @@
     {
      "id": "block-1",
      "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingFA": "اسم‌هایی که صفت‌اند",
+     "headingEN": "Nouns that are adjectives",
      "bodyDE": "Manche Nomen sind eigentlich Adjektive oder Partizipien: der/die Angestellte, der/die Bekannte, der/die Deutsche, der/die Erwachsene, der/die Verwandte, der/die Abgeordnete. Man schreibt sie groß wie ein Nomen, aber man beugt sie wie ein Adjektiv.",
-     "bodyFA": "بعضی اسم‌ها در اصل صفت یا وجه وصفی‌اند: der/die Angestellte (کارمند)، der/die Bekannte (آشنا)، der/die Deutsche (آلمانی)، der/die Erwachsene (بزرگسال)، der/die Verwandte (خویشاوند)، der/die Abgeordnete (نماینده‌ی مجلس). مثل اسم با حرف بزرگ نوشته می‌شوند، اما مثل صفت صرف می‌شوند.",
-     "bodyEN": "Some nouns are really adjectives or participles: der/die Angestellte (employee), der/die Bekannte (acquaintance), der/die Deutsche (German), der/die Erwachsene (adult), der/die Verwandte (relative), der/die Abgeordnete (member of parliament). They are capitalised like nouns but declined like adjectives."
+     "teile": [
+      {
+       "fa": "بعضی اسم‌ها در اصل صفت یا وجه وصفی‌اند:",
+       "en": "Some nouns are really adjectives or participles:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der/die Angestellte",
+         "fa": "کارمند",
+         "en": "employee"
+        },
+        {
+         "de": "der/die Bekannte",
+         "fa": "آشنا",
+         "en": "acquaintance"
+        },
+        {
+         "de": "der/die Deutsche",
+         "fa": "آلمانی",
+         "en": "German"
+        },
+        {
+         "de": "der/die Erwachsene",
+         "fa": "بزرگسال",
+         "en": "adult"
+        },
+        {
+         "de": "der/die Verwandte",
+         "fa": "خویشاوند",
+         "en": "relative"
+        },
+        {
+         "de": "der/die Abgeordnete",
+         "fa": "نماینده‌ی مجلس",
+         "en": "member of parliament"
+        }
+       ]
+      },
+      {
+       "fa": "مثل اسم با حرف بزرگ نوشته می‌شوند، اما مثل صفت صرف می‌شوند.",
+       "en": "They are capitalised like nouns but declined like adjectives."
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -678,8 +1007,35 @@
      "headingFA": "یک کلمه، سه آرتیکل",
      "headingEN": "One word, three articles",
      "bodyDE": "Ein Wort — drei Artikel: der Angestellte (ein Mann), die Angestellte (eine Frau), die Angestellten (mehrere Personen). Deshalb stehen im Wörterbuch oft zwei Artikel: der/die Angestellte.",
-     "bodyFA": "یک کلمه، سه آرتیکل: der Angestellte (یک مرد)، die Angestellte (یک زن)، die Angestellten (چند نفر). برای همین در فرهنگ لغت معمولاً دو آرتیکل می‌آید: der/die Angestellte.",
-     "bodyEN": "One word, three articles: der Angestellte (a man), die Angestellte (a woman), die Angestellten (several people). That is why dictionaries often show two articles: der/die Angestellte."
+     "teile": [
+      {
+       "fa": "یک کلمه، سه آرتیکل:",
+       "en": "One word, three articles:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Angestellte",
+         "fa": "یک مرد",
+         "en": "a man"
+        },
+        {
+         "de": "die Angestellte",
+         "fa": "یک زن",
+         "en": "a woman"
+        },
+        {
+         "de": "die Angestellten",
+         "fa": "چند نفر",
+         "en": "several people"
+        }
+       ]
+      },
+      {
+       "fa": "برای همین در لغت‌نامه معمولاً دو آرتیکل می‌آید: der/die Angestellte.",
+       "en": "That is why dictionaries usually give two articles: der/die Angestellte."
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -687,8 +1043,62 @@
      "headingFA": "پایانه",
      "headingEN": "The ending",
      "bodyDE": "Die Endung hängt vom Artikel ab — genau wie beim Adjektiv vor einem Nomen. Nach der, die, das: meist -e, im Plural -en (der Angestellte, die Angestellten). Nach ein, eine: die Endung zeigt das Geschlecht (ein Angestellter, eine Angestellte). Ohne Artikel im Plural: Angestellte.",
-     "bodyFA": "پایانه به آرتیکل بستگی دارد — درست مثل صفتی که جلوی اسم می‌آید. بعد از der، die، das: معمولاً -e و در جمع -en (der Angestellte، die Angestellten). بعد از ein، eine: پایانه جنس را نشان می‌دهد (ein Angestellter، eine Angestellte). جمع بدون آرتیکل: Angestellte.",
-     "bodyEN": "The ending depends on the article — exactly like an adjective in front of a noun. After der, die, das: usually -e, in the plural -en (der Angestellte, die Angestellten). After ein, eine: the ending shows the gender (ein Angestellter, eine Angestellte). Plural without an article: Angestellte."
+     "teile": [
+      {
+       "fa": "پایانه به آرتیکل بستگی دارد، درست مثل صفتی که جلوی اسم می‌آید. بعد از der، die و das معمولاً -e و در جمع -en:",
+       "en": "The ending depends on the article, just like an adjective before a noun. After der, die and das usually -e, in the plural -en:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Angestellte",
+         "fa": "کارمند مرد",
+         "en": "the (male) employee"
+        },
+        {
+         "de": "die Angestellten",
+         "fa": "کارمندها",
+         "en": "the employees"
+        }
+       ]
+      },
+      {
+       "fa": "بعد از ein و eine پایانه جنس را نشان می‌دهد:",
+       "en": "After ein and eine the ending shows the gender:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ein Angestellter",
+         "fa": "یک کارمند مرد",
+         "en": "a (male) employee"
+        },
+        {
+         "de": "eine Angestellte",
+         "fa": "یک کارمند زن",
+         "en": "a (female) employee"
+        }
+       ]
+      },
+      {
+       "de": "Sie ist **Angestellte** bei der Post.",
+       "fa": "او کارمند پست است.",
+       "en": "She is an employee at the post office."
+      },
+      {
+       "fa": "جمع بدون آرتیکل -e دارد:",
+       "en": "The plural without an article has -e:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "Angestellte",
+         "fa": "کارمندها",
+         "en": "employees"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-4",
@@ -696,8 +1106,59 @@
      "headingFA": "چیزها و مفهوم‌ها: das Gute",
      "headingEN": "Things and ideas: das Gute",
      "bodyDE": "Auch für Dinge und Ideen gibt es solche Nomen, dann immer mit das: das Gute, das Neue, das Wichtigste. Nach etwas, nichts, viel, wenig: etwas Neues, nichts Gutes, viel Interessantes.",
-     "bodyFA": "برای چیزها و مفهوم‌ها هم چنین اسم‌هایی هست که همیشه با das می‌آیند: das Gute (خوبی)، das Neue (چیز تازه)، das Wichtigste (مهم‌ترین چیز). بعد از etwas، nichts، viel، wenig: etwas Neues (چیز تازه‌ای)، nichts Gutes (هیچ چیز خوبی)، viel Interessantes (چیزهای جالب زیادی).",
-     "bodyEN": "Such nouns also exist for things and ideas, then always with das: das Gute (the good), das Neue (the new), das Wichtigste (the most important thing). After etwas, nichts, viel, wenig: etwas Neues (something new), nichts Gutes (nothing good), viel Interessantes (a lot of interesting things)."
+     "teile": [
+      {
+       "fa": "برای چیزها و مفهوم‌ها هم چنین اسم‌هایی هست که همیشه با das می‌آیند:",
+       "en": "Such nouns also exist for things and ideas, then always with das:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Gute",
+         "fa": "خوبی",
+         "en": "the good"
+        },
+        {
+         "de": "das Neue",
+         "fa": "چیز تازه",
+         "en": "the new"
+        },
+        {
+         "de": "das Wichtigste",
+         "fa": "مهم‌ترین چیز",
+         "en": "the most important thing"
+        }
+       ]
+      },
+      {
+       "fa": "بعد از etwas، nichts، viel و wenig پایانه -es است:",
+       "en": "After etwas, nichts, viel and wenig the ending is -es:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "etwas Neues",
+         "fa": "چیز تازه‌ای",
+         "en": "something new"
+        },
+        {
+         "de": "nichts Gutes",
+         "fa": "هیچ چیز خوبی",
+         "en": "nothing good"
+        },
+        {
+         "de": "viel Interessantes",
+         "fa": "چیزهای جالب زیادی",
+         "en": "a lot of interesting things"
+        }
+       ]
+      },
+      {
+       "de": "Gibt es **etwas Neues**?",
+       "fa": "خبر تازه‌ای هست؟",
+       "en": "Is there anything new?"
+      }
+     ]
     }
    ],
    "examples": [

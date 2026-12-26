@@ -6,7 +6,8 @@
 //          Grammatik. Tippen öffnet direkt den Text: Übung und Prüfung stehen
 //          schon auf der Deck-Startseite. Kein eigener Inhalt.
 //          Weiteres Deck umstellen = seine Lektionen in den Katalog, Text
-//          `zusammenfassung_fa/en` im Katalog-Deck, Route hierher.
+//          `einleitung` (Satzkarten wie in der Lektion) im Katalog-Deck,
+//          Route hierher.
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -20,6 +21,7 @@ import '../../auswendiglernen/data/auswendig_decks.dart';
 import '../controllers/grammar_catalog_controller.dart';
 import '../models/grammar_catalog.dart';
 import '../models/grammatik_ordner.dart';
+import '../widgets/deck_einleitung.dart';
 import '../widgets/ordner_inhalt.dart';
 
 class DeckGrammatikScreen extends ConsumerWidget {
@@ -49,7 +51,6 @@ class DeckGrammatikScreen extends ConsumerWidget {
 
   Widget _inhalt(
       BuildContext context, GrammatikKatalog katalog, AuswendigDeck deck) {
-    final info = katalog.decks.firstWhere((d) => d.id == deck.thema);
     final n = niveau;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -64,19 +65,7 @@ class DeckGrammatikScreen extends ConsumerWidget {
             padding: const EdgeInsets.all(AppSizes.md),
             children: [
               if (n == null)
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(
-                      AppSizes.xs, 0, AppSizes.xs, AppSizes.md),
-                  child: Text(
-                    deutschImText(AppL10n.meaning(context,
-                        fa: info.zusammenfassungFa,
-                        en: info.zusammenfassungEn)),
-                    style: Theme.of(context)
-                        .textTheme
-                        .bodyMedium
-                        ?.copyWith(height: 1.7),
-                  ),
-                ),
+                DeckEinleitung(deck.thema!),
               ...grammatikOrdnerZeilen(
                 context,
                 katalog,

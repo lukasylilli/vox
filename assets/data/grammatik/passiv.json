@@ -29,8 +29,45 @@
      "headingFA": "ساختار",
      "headingEN": "Formation",
      "bodyDE": "Das Vorgangspassiv wird mit 'werden' (konjugiert) + Partizip II gebildet. Es betont den Vorgang/die Handlung, nicht wer sie ausführt. Der Handelnde kann mit 'von' + Dativ genannt werden.",
-     "bodyFA": "مجهول جریانی با «werden» (صرف‌شده) + Partizip II ساخته می‌شود. بر خودِ فرآیند/کنش تأکید دارد، نه اینکه چه کسی آن را انجام می‌دهد. عامل کنش می‌تواند با «von» + Dativ ذکر شود.",
-     "bodyEN": "The process passive is formed with 'werden' (conjugated) + Partizip II. It emphasizes the process/action, not who performs it. The agent can be mentioned with 'von' + Dativ."
+     "teile": [
+      {
+       "fa": "این مجهول خود کار را نشان می‌دهد، نه کسی که انجامش می‌دهد. ساختش werden + Partizip II است:",
+       "en": "This passive shows the action itself, not who does it. It is formed with werden + Partizip II:"
+      },
+      {
+       "de": "Der Kollege **repariert** das Auto.",
+       "fa": "همکار ماشین را تعمیر می‌کند.",
+       "en": "The colleague repairs the car.",
+       "analyse": [
+        {
+         "de": "Aktiv",
+         "fa": "معلوم",
+         "en": "active"
+        }
+       ]
+      },
+      {
+       "de": "Das Auto **wird repariert**.",
+       "fa": "ماشین تعمیر می‌شود.",
+       "en": "The car is being repaired.",
+       "analyse": [
+        {
+         "de": "Passiv",
+         "fa": "مجهول",
+         "en": "passive"
+        }
+       ]
+      },
+      {
+       "fa": "اگر بخواهیم کننده‌ی کار را بگوییم، von + Dativ می‌آید:",
+       "en": "To mention who does it, use von + dative:"
+      },
+      {
+       "de": "Das Auto wird **vom Kollegen** repariert.",
+       "fa": "ماشین را همکار تعمیر می‌کند.",
+       "en": "The car is being repaired by the colleague."
+      }
+     ]
     }
    ],
    "examples": [
@@ -148,8 +185,36 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Das Zustandspassiv wird mit 'sein' + Partizip II gebildet. Es beschreibt das Ergebnis/den Zustand nach einer abgeschlossenen Handlung, nicht den Vorgang selbst.",
-     "bodyFA": "مجهول حالتی با «sein» + Partizip II ساخته می‌شود. نتیجه/حالت پس از یک کنش تمام‌شده را توصیف می‌کند، نه خود فرآیند را.",
-     "bodyEN": "The state passive is formed with 'sein' + Partizip II. It describes the result/state after a completed action, not the process itself."
+     "teile": [
+      {
+       "fa": "این مجهول نتیجه را نشان می‌دهد: کار تمام شده و حالا وضع این است. ساختش sein + Partizip II است:",
+       "en": "This passive shows the result: the action is finished, and this is the state now. It is formed with sein + Partizip II:"
+      },
+      {
+       "de": "Die Tür **wird geöffnet**.",
+       "fa": "در باز می‌شود.",
+       "en": "The door is being opened.",
+       "analyse": [
+        {
+         "de": "wird",
+         "fa": "کار در جریان است",
+         "en": "the action is going on"
+        }
+       ]
+      },
+      {
+       "de": "Die Tür **ist geöffnet**.",
+       "fa": "در باز است.",
+       "en": "The door is open.",
+       "analyse": [
+        {
+         "de": "ist",
+         "fa": "نتیجه، حالا",
+         "en": "the result, now"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -252,8 +317,48 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Passiv kann auch ohne 'werden' ausgedrückt werden: mit 'sich lassen' + Infinitiv (Möglichkeit), 'sein' + zu + Infinitiv (Möglichkeit/Notwendigkeit), oder Adjektiven auf -bar/-lich.",
-     "bodyFA": "مجهول را می‌توان بدون «werden» هم بیان کرد: با «sich lassen» + مصدر (امکان)، «sein» + zu + مصدر (امکان/ضرورت)، یا صفت‌های با پسوند -bar/-lich.",
-     "bodyEN": "The passive can also be expressed without 'werden': with 'sich lassen' + infinitive (possibility), 'sein' + zu + infinitive (possibility/necessity), or adjectives ending in -bar/-lich."
+     "teile": [
+      {
+       "fa": "مجهول را بدون werden هم می‌شود گفت:",
+       "en": "You can express the passive without werden too:"
+      },
+      {
+       "de": "Das Problem **lässt sich lösen**.",
+       "fa": "این مشکل حل‌شدنی است.",
+       "en": "The problem can be solved.",
+       "analyse": [
+        {
+         "de": "sich lassen + Infinitiv",
+         "fa": "می‌شود انجامش داد",
+         "en": "it can be done"
+        }
+       ]
+      },
+      {
+       "de": "Das Problem **ist** leicht **zu lösen**.",
+       "fa": "این مشکل را راحت می‌شود حل کرد.",
+       "en": "The problem is easy to solve.",
+       "analyse": [
+        {
+         "de": "sein + zu + Infinitiv",
+         "fa": "می‌شود یا باید",
+         "en": "can or must be done"
+        }
+       ]
+      },
+      {
+       "de": "Das Problem ist **lösbar**.",
+       "fa": "این مشکل قابل‌حل است.",
+       "en": "The problem is solvable.",
+       "analyse": [
+        {
+         "de": "-bar",
+         "fa": "قابل …",
+         "en": "-able, -ible"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -362,8 +467,46 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Manche Verben können kein Passiv bilden: reflexive Verben, Verben ohne Akkusativobjekt (z.B. 'schlafen', 'bleiben'), sowie Verben wie 'haben', 'besitzen', 'kennen', 'wissen' in ihrer Grundbedeutung.",
-     "bodyFA": "برخی افعال نمی‌توانند مجهول ساخته شوند: افعال انعکاسی، افعال بدون مفعول Akkusativ (مثل «schlafen»، «bleiben»)، و افعالی مثل «haben»، «besitzen»، «kennen»، «wissen» در معنای پایه‌شان.",
-     "bodyEN": "Some verbs cannot form the passive: reflexive verbs, verbs without an accusative object (e.g. 'schlafen', 'bleiben'), and verbs like 'haben', 'besitzen', 'kennen', 'wissen' in their basic meaning."
+     "teile": [
+      {
+       "fa": "بعضی فعل‌ها مجهول ندارند:",
+       "en": "Some verbs have no passive:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sich freuen",
+         "fa": "فعل انعکاسی",
+         "en": "reflexive verb"
+        },
+        {
+         "de": "schlafen, bleiben",
+         "fa": "بدون مفعول Akkusativ",
+         "en": "without an accusative object"
+        },
+        {
+         "de": "haben, besitzen, kennen, wissen",
+         "fa": "داشتن و دانستن",
+         "en": "having and knowing"
+        }
+       ]
+      },
+      {
+       "fa": "مقایسه کن:",
+       "en": "Compare:"
+      },
+      {
+       "de": "Er **hat** ein Auto.",
+       "fa": "او ماشین دارد.",
+       "en": "He has a car."
+      },
+      {
+       "de": "Ein Auto **wird** von ihm **gehabt**.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [

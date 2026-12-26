@@ -29,8 +29,65 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "W-Fragewörter (wer, was, wann, wo, wie, warum, welcher) leiten offene Fragen ein und stehen am Satzanfang, gefolgt vom konjugierten Verb an Position 2.",
-     "bodyFA": "کلمات پرسشی W (wer، was، wann، wo، wie، warum، welcher) سؤالات باز را معرفی می‌کنند و در ابتدای جمله می‌آیند، به‌دنبال آن فعل صرف‌شده در جایگاه دوم.",
-     "bodyEN": "W-question words (wer, was, wann, wo, wie, warum, welcher) introduce open questions and appear at the start of the sentence, followed by the conjugated verb in position 2."
+     "teile": [
+      {
+       "fa": "کلمه‌ی پرسشی اول جمله می‌آید و فعل درست بعد از آن است:",
+       "en": "The question word comes first, and the verb follows immediately:"
+      },
+      {
+       "de": "**Wo wohnst** du?",
+       "fa": "کجا زندگی می‌کنی؟",
+       "en": "Where do you live?"
+      },
+      {
+       "de": "**Warum lernst** du Deutsch?",
+       "fa": "چرا آلمانی یاد می‌گیری؟",
+       "en": "Why are you learning German?"
+      },
+      {
+       "fa": "مهم‌ترین کلمه‌های پرسشی:",
+       "en": "The most important question words:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "wer",
+         "fa": "کی، چه کسی",
+         "en": "who"
+        },
+        {
+         "de": "was",
+         "fa": "چه",
+         "en": "what"
+        },
+        {
+         "de": "wann",
+         "fa": "چه وقت",
+         "en": "when"
+        },
+        {
+         "de": "wo",
+         "fa": "کجا",
+         "en": "where"
+        },
+        {
+         "de": "wie",
+         "fa": "چطور",
+         "en": "how"
+        },
+        {
+         "de": "warum",
+         "fa": "چرا",
+         "en": "why"
+        },
+        {
+         "de": "welcher",
+         "fa": "کدام",
+         "en": "which"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -158,8 +215,60 @@
      "headingFA": "مروری کلی",
      "headingEN": "Overview",
      "bodyDE": "Deutsch hat vier Fälle: Nominativ (Subjekt, wer/was?), Akkusativ (direktes Objekt, wen/was?), Dativ (indirektes Objekt, wem?), Genitiv (Besitz, wessen?). Jeder Kasus beeinflusst Artikel- und Adjektivendungen.",
-     "bodyFA": "آلمانی چهار حالت دارد: Nominativ (فاعل، چه کسی/چه چیزی؟)، Akkusativ (مفعول مستقیم، چه کسی را/چه چیزی را؟)، Dativ (مفعول غیرمستقیم، به چه کسی؟)، Genitiv (مالکیت، مال چه کسی؟). هر کاسوس روی پایانهٔ آرتیکل و صفت تأثیر می‌گذارد.",
-     "bodyEN": "German has four cases: nominative (subject, who/what?), accusative (direct object, whom/what?), dative (indirect object, to whom?), genitive (possession, whose?). Each case affects article and adjective endings."
+     "teile": [
+      {
+       "fa": "حالت نشان می‌دهد اسم در جمله چه نقشی دارد. آرتیکل و صفت با آن عوض می‌شوند:",
+       "en": "The case shows what role a noun has in the sentence. Articles and adjectives change with it:"
+      },
+      {
+       "de": "**Der Hund** schläft.",
+       "fa": "سگ خوابیده.",
+       "en": "The dog is sleeping.",
+       "analyse": [
+        {
+         "de": "Nominativ",
+         "fa": "فاعل. Wer? چه کسی؟",
+         "en": "subject. Wer? Who?"
+        }
+       ]
+      },
+      {
+       "de": "Ich sehe **den Hund**.",
+       "fa": "سگ را می‌بینم.",
+       "en": "I see the dog.",
+       "analyse": [
+        {
+         "de": "Akkusativ",
+         "fa": "مفعول مستقیم. Wen? چه کسی را؟",
+         "en": "direct object. Wen? Whom?"
+        }
+       ]
+      },
+      {
+       "de": "Ich gebe **dem Hund** Wasser.",
+       "fa": "به سگ آب می‌دهم.",
+       "en": "I give the dog water.",
+       "analyse": [
+        {
+         "de": "Dativ",
+         "fa": "مفعول غیرمستقیم. Wem? به چه کسی؟",
+         "en": "indirect object. Wem? To whom?"
+        }
+       ]
+      },
+      {
+       "de": "Das ist der Ball **des Hundes**.",
+       "fa": "این توپ سگ است.",
+       "en": "This is the dog's ball.",
+       "analyse": [
+        {
+         "de": "Genitiv",
+         "fa": "مالکیت. Wessen? مال چه کسی؟",
+         "en": "possession. Wessen? Whose?"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -279,8 +388,64 @@
      "headingFA": "nicht در مقابل kein",
      "headingEN": "nicht vs. kein",
      "bodyDE": "'kein' verneint ein Nomen mit unbestimmtem Artikel oder ohne Artikel. 'nicht' verneint Verben, Adjektive, Adverbien oder ein Nomen mit bestimmtem Artikel. 'nicht' steht oft am Satzende oder direkt vor dem verneinten Wort.",
-     "bodyFA": "«kein» یک اسم با آرتیکل نامعین یا بدون آرتیکل را نفی می‌کند. «nicht» فعل، صفت، قید یا اسم با آرتیکل معین را نفی می‌کند. «nicht» اغلب در انتهای جمله یا بلافاصله قبل از کلمهٔ نفی‌شده می‌آید.",
-     "bodyEN": "'kein' negates a noun with an indefinite article or no article. 'nicht' negates verbs, adjectives, adverbs, or a noun with a definite article. 'nicht' often comes at the end of the sentence or right before the negated word."
+     "teile": [
+      {
+       "fa": "با kein اسمی را منفی می‌کنیم که ein دارد یا آرتیکل ندارد:",
+       "en": "kein negates a noun with ein or without an article:"
+      },
+      {
+       "de": "Ich habe **kein** Auto.",
+       "fa": "ماشین ندارم.",
+       "en": "I don't have a car.",
+       "analyse": [
+        {
+         "de": "ein Auto",
+         "fa": "با ein",
+         "en": "with ein"
+        }
+       ]
+      },
+      {
+       "de": "Wir haben **keine** Zeit.",
+       "fa": "وقت نداریم.",
+       "en": "We have no time.",
+       "analyse": [
+        {
+         "de": "Zeit",
+         "fa": "بدون آرتیکل",
+         "en": "without an article"
+        }
+       ]
+      },
+      {
+       "fa": "با nicht بقیه را منفی می‌کنیم: فعل، صفت، قید و اسمی که آرتیکل معین دارد:",
+       "en": "nicht negates everything else: verbs, adjectives, adverbs and nouns with a definite article:"
+      },
+      {
+       "de": "Ich arbeite heute **nicht**.",
+       "fa": "امروز کار نمی‌کنم.",
+       "en": "I'm not working today.",
+       "analyse": [
+        {
+         "de": "nicht",
+         "fa": "فعل منفی: آخر جمله",
+         "en": "negates the verb: at the end"
+        }
+       ]
+      },
+      {
+       "de": "Das ist **nicht** teuer.",
+       "fa": "این گران نیست.",
+       "en": "That's not expensive.",
+       "analyse": [
+        {
+         "de": "nicht",
+         "fa": "قبل از صفت",
+         "en": "before the adjective"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -354,8 +519,60 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Attribute geben zusätzliche Informationen zu einem Nomen: als Adjektiv vor dem Nomen, als Genitivattribut, als Präpositionalattribut, oder als Relativsatz. Sie machen Sätze präziser und formeller.",
-     "bodyFA": "وابسته‌های توصیفی (Attribute) اطلاعات اضافی به یک اسم می‌دهند: به‌صورت صفت قبل از اسم، وابستهٔ Genitiv، وابستهٔ حرف‌اضافه‌ای، یا جملهٔ موصولی. جملات را دقیق‌تر و رسمی‌تر می‌کنند.",
-     "bodyEN": "Attributes add extra information to a noun: as an adjective before the noun, as a genitive attribute, as a prepositional attribute, or as a relative clause. They make sentences more precise and formal."
+     "teile": [
+      {
+       "fa": "وابسته‌ی توصیفی درباره‌ی یک اسم توضیح بیشتری می‌دهد. چهار شکل دارد:",
+       "en": "An attribute gives more information about a noun. There are four kinds:"
+      },
+      {
+       "de": "Das **alte** Haus steht leer.",
+       "fa": "خانه‌ی قدیمی خالی است.",
+       "en": "The old house is empty.",
+       "analyse": [
+        {
+         "de": "Adjektiv",
+         "fa": "صفت قبل از اسم",
+         "en": "adjective before the noun"
+        }
+       ]
+      },
+      {
+       "de": "Das Haus **meiner Eltern** steht leer.",
+       "fa": "خانه‌ی پدر و مادرم خالی است.",
+       "en": "My parents' house is empty.",
+       "analyse": [
+        {
+         "de": "Genitiv",
+         "fa": "اسم در Genitiv",
+         "en": "noun in the genitive"
+        }
+       ]
+      },
+      {
+       "de": "Das Haus **am See** steht leer.",
+       "fa": "خانه‌ی کنار دریاچه خالی است.",
+       "en": "The house by the lake is empty.",
+       "analyse": [
+        {
+         "de": "Präposition",
+         "fa": "حرف اضافه + اسم",
+         "en": "preposition + noun"
+        }
+       ]
+      },
+      {
+       "de": "Das Haus, **das wir gekauft haben**, steht leer.",
+       "fa": "خانه‌ای که خریدیم خالی است.",
+       "en": "The house we bought is empty.",
+       "analyse": [
+        {
+         "de": "Relativsatz",
+         "fa": "جمله‌ی موصولی",
+         "en": "relative clause"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [

@@ -1,7 +1,9 @@
 // FILE: lib/features/grammatik/widgets/erklaerung_teile.dart
 // PURPOSE: Erklärung einer Grammatik-Lektion: Text in der Sprache des Nutzers,
 //          jeder deutsche Satz auf einer eigenen Karte (Lukas 2026-12-26,
-//          docs/REGELN.md 3.12). Die EINE Stelle, die Satzkarten zeichnet.
+//          docs/REGELN.md 3.12), Wortlisten auf derselben Karte. Die EINE
+//          Stelle, die Satzkarten zeichnet — auch in der Einleitung eines
+//          Decks (deck_grammatik_screen.dart).
 //
 // Richtung: Deutsch immer links-nach-rechts am linken Rand, Punkt rechts
 // (KlickWortText). Persisch rechts-nach-links am rechten Rand, Punkt links;
@@ -29,7 +31,7 @@ class ErklaerungTeile extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         for (final t in teile)
-          if (t.istSatz)
+          if (t.istSatz || t.istListe)
             SatzKarte(t)
           else
             Padding(
@@ -53,15 +55,6 @@ class SatzKarte extends StatelessWidget {
     final theme = Theme.of(context);
     final cs = theme.colorScheme;
     final bedeutung = AppL10n.meaning(context, fa: satz.fa, en: satz.en);
-    final deutsch = KlickWortText(
-      satz.de,
-      style: theme.textTheme.titleMedium
-          ?.copyWith(fontWeight: FontWeight.w600, height: 1.6),
-      betont: TextStyle(
-        fontWeight: FontWeight.w800,
-        backgroundColor: cs.onSurface.withValues(alpha: 0.14),
-      ),
-    );
     return Container(
       width: double.infinity,
       margin: const EdgeInsets.symmetric(vertical: 6),
@@ -75,25 +68,7 @@ class SatzKarte extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          if (satz.richtig case final bool richtig)
-            // Zeichen und Satz stehen wie im Deutschen: links beginnend.
-            Row(
-              textDirection: TextDirection.ltr,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Padding(
-                  padding: const EdgeInsets.only(top: 4, right: 8),
-                  child: Icon(
-                    richtig ? Icons.check_circle : Icons.cancel,
-                    size: 20,
-                    color: richtig ? VoxColors.success : cs.error,
-                  ),
-                ),
-                Expanded(child: deutsch),
-              ],
-            )
-          else
-            deutsch,
+          if (satz.istSatz) _deutsch(theme, cs),
           if (bedeutung.isNotEmpty)
             SizedBox(
               width: double.infinity,
@@ -103,35 +78,80 @@ class SatzKarte extends StatelessWidget {
                     ?.copyWith(color: cs.onSurfaceVariant, height: 1.6),
               ),
             ),
-          for (final a in satz.analyse)
+          for (final (i, a) in satz.analyse.indexed)
             Padding(
-              padding: const EdgeInsets.only(top: 6),
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.center,
-                children: [
-                  Container(
-                    padding:
-                        const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                    decoration: BoxDecoration(
-                      color: cs.onSurface.withValues(alpha: 0.14),
-                      borderRadius: BorderRadius.circular(6),
-                    ),
-                    child: DeutschText(a.de,
-                        ganzeZeile: false,
-                        style: theme.textTheme.bodyMedium
-                            ?.copyWith(fontWeight: FontWeight.w700)),
-                  ),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      deutschImText(
-                          AppL10n.meaning(context, fa: a.fa, en: a.en)),
-                      style: theme.textTheme.bodyMedium?.copyWith(height: 1.6),
-                    ),
-                  ),
-                ],
-              ),
+              padding: EdgeInsets.only(top: i == 0 && satz.istListe ? 0 : 6),
+              child: _WortZeile(a),
             ),
+        ],
+      ),
+    );
+  }
+
+  Widget _deutsch(ThemeData theme, ColorScheme cs) {
+    final deutsch = KlickWortText(
+      satz.de,
+      style: theme.textTheme.titleMedium
+          ?.copyWith(fontWeight: FontWeight.w600, height: 1.6),
+      betont: TextStyle(
+        fontWeight: FontWeight.w800,
+        backgroundColor: cs.onSurface.withValues(alpha: 0.14),
+      ),
+    );
+    final richtig = satz.richtig;
+    if (richtig == null) return deutsch;
+    // Zeichen und Satz stehen wie im Deutschen: links beginnend.
+    return Row(
+      textDirection: TextDirection.ltr,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Padding(
+          padding: const EdgeInsets.only(top: 4, right: 8),
+          child: Icon(
+            richtig ? Icons.check_circle : Icons.cancel,
+            size: 20,
+            color: richtig ? VoxColors.success : cs.error,
+          ),
+        ),
+        Expanded(child: deutsch),
+      ],
+    );
+  }
+}
+
+/// Ein deutsches Wort (oder eine kurze Verbindung) im Kästchen, daneben die
+/// Bedeutung. Lange Verbindungen brechen um, statt hinauszuragen.
+class _WortZeile extends StatelessWidget {
+  const _WortZeile(this.a);
+  final GrammatikAnalyse a;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return LayoutBuilder(
+      builder: (context, c) => Row(
+        children: [
+          ConstrainedBox(
+            constraints: BoxConstraints(maxWidth: c.maxWidth * 0.58),
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+              decoration: BoxDecoration(
+                color: theme.colorScheme.onSurface.withValues(alpha: 0.14),
+                borderRadius: BorderRadius.circular(6),
+              ),
+              child: DeutschText(a.de,
+                  ganzeZeile: false,
+                  style: theme.textTheme.bodyMedium
+                      ?.copyWith(fontWeight: FontWeight.w700)),
+            ),
+          ),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(
+              deutschImText(AppL10n.meaning(context, fa: a.fa, en: a.en)),
+              style: theme.textTheme.bodyMedium?.copyWith(height: 1.6),
+            ),
+          ),
         ],
       ),
     );

@@ -26,11 +26,51 @@
     {
      "id": "block-1",
      "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingFA": "ضمیر شخصی چیست؟",
+     "headingEN": "What is a personal pronoun?",
      "bodyDE": "Personalpronomen (ich, du, er, sie, es, wir, ihr, sie/Sie) stehen anstelle eines Nomens und werden je nach Kasus (Nominativ, Akkusativ, Dativ) dekliniert.",
-     "bodyFA": "ضمایر شخصی (ich، du، er، sie، es، wir، ihr، sie/Sie) به‌جای یک اسم می‌آیند و بسته به کاسوس (Nominativ، Akkusativ، Dativ) صرف می‌شوند.",
-     "bodyEN": "Personal pronouns (ich, du, er, sie, es, wir, ihr, sie/Sie) stand in place of a noun and are declined depending on the case (nominative, accusative, dative)."
+     "teile": [
+      {
+       "fa": "ضمیر شخصی به‌جای یک اسم می‌آید و شکلش به حالت بستگی دارد:",
+       "en": "A personal pronoun stands in place of a noun, and its form depends on the case:"
+      },
+      {
+       "de": "**Er** kommt aus Wien.",
+       "fa": "او اهل وین است.",
+       "en": "He comes from Vienna.",
+       "analyse": [
+        {
+         "de": "er",
+         "fa": "Nominativ",
+         "en": "nominative"
+        }
+       ]
+      },
+      {
+       "de": "Ich kenne **ihn**.",
+       "fa": "او را می‌شناسم.",
+       "en": "I know him.",
+       "analyse": [
+        {
+         "de": "ihn",
+         "fa": "Akkusativ",
+         "en": "accusative"
+        }
+       ]
+      },
+      {
+       "de": "Ich helfe **ihm**.",
+       "fa": "به او کمک می‌کنم.",
+       "en": "I help him.",
+       "analyse": [
+        {
+         "de": "ihm",
+         "fa": "Dativ",
+         "en": "dative"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-2",
@@ -38,8 +78,31 @@
      "headingFA": "شخص، شمار و شکل خطاب",
      "headingEN": "Person, Number and Address",
      "bodyDE": "Im Singular gibt es drei Personen (ich, du, er/sie/es), im Plural ebenfalls drei (wir, ihr, sie). Für die Anrede stehen zwei Wege offen: du für eine vertraute Person und ihr für mehrere vertraute Personen; Sie — immer mit großem S — im Beruf und gegenüber Fremden, und zwar für eine Person genauso wie für mehrere.",
-     "bodyFA": "در مفرد سه شخص داریم (ich، du، er/sie/es) و در جمع هم سه تا (wir، ihr، sie). برای خطاب دو راه هست: du برای یک نفر که با او صمیمی هستیم و ihr برای چند نفر صمیمی؛ Sie — همیشه با S بزرگ — در محیط کاری و با افراد غریبه، هم برای یک نفر و هم برای چند نفر.",
-     "bodyEN": "There are three persons in the singular (ich, du, er/sie/es) and three in the plural (wir, ihr, sie). For addressing someone there are two ways: du for one familiar person and ihr for several; Sie — always capitalised — at work and with strangers, for one person as well as for several."
+     "teile": [
+      {
+       "fa": "در مفرد سه شخص داریم (ich، du، er/sie/es) و در جمع هم سه تا (wir، ihr، sie). برای خطاب این‌ها را داریم:",
+       "en": "There are three persons in the singular (ich, du, er/sie/es) and three in the plural (wir, ihr, sie). For addressing someone there are these:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "du",
+         "fa": "یک نفر که با او صمیمی هستیم",
+         "en": "one person you know well"
+        },
+        {
+         "de": "ihr",
+         "fa": "چند نفر صمیمی",
+         "en": "several people you know well"
+        },
+        {
+         "de": "Sie",
+         "fa": "رسمی، یک یا چند نفر، همیشه با S بزرگ",
+         "en": "formal, one or several people, always with a capital S"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "block-3",
@@ -47,8 +110,52 @@
      "headingFA": "ضمیر برای اشیاء",
      "headingEN": "Pronouns for Things",
      "bodyDE": "Auch Dinge bekommen ein Pronomen. Welches es ist, entscheidet der Artikel des Nomens: der wird zu er, die zu sie, das zu es; im Plural steht immer sie. Ein Tisch ist im Deutschen also er und eine Tür sie — mit dem Geschlecht einer Person hat das nichts zu tun.",
-     "bodyFA": "اشیاء هم ضمیر می‌گیرند. کدام ضمیر؟ آرتیکل همان اسم تعیین می‌کند: der می‌شود er، die می‌شود sie و das می‌شود es؛ در جمع همیشه sie. پس در آلمانی یک میز «er» است و یک در «sie» — این ربطی به جنسیت انسان ندارد.",
-     "bodyEN": "Things take pronouns too. Which one depends on the noun's article: der becomes er, die becomes sie, das becomes es; in the plural it is always sie. So a table is er in German and a door is sie — this has nothing to do with a person's gender."
+     "teile": [
+      {
+       "fa": "اشیاء هم ضمیر می‌گیرند. کدام ضمیر؟ آرتیکل همان اسم تعیین می‌کند و ربطی به جنسیت انسان ندارد:",
+       "en": "Things take pronouns too. The noun's article decides which one; it has nothing to do with a person's gender:"
+      },
+      {
+       "de": "Der Tisch ist neu. **Er** war teuer.",
+       "fa": "میز نو است. گران بود.",
+       "en": "The table is new. It was expensive.",
+       "analyse": [
+        {
+         "de": "der · er",
+         "fa": "مذکر",
+         "en": "masculine"
+        }
+       ]
+      },
+      {
+       "de": "Die Tür ist offen. **Sie** klemmt.",
+       "fa": "در باز است. گیر می‌کند.",
+       "en": "The door is open. It sticks.",
+       "analyse": [
+        {
+         "de": "die · sie",
+         "fa": "مؤنث",
+         "en": "feminine"
+        }
+       ]
+      },
+      {
+       "de": "Das Buch ist gut. **Es** ist spannend.",
+       "fa": "کتاب خوب است. هیجان‌انگیز است.",
+       "en": "The book is good. It is exciting.",
+       "analyse": [
+        {
+         "de": "das · es",
+         "fa": "خنثی",
+         "en": "neuter"
+        }
+       ]
+      },
+      {
+       "fa": "در جمع همیشه sie.",
+       "en": "In the plural it is always sie."
+      }
+     ]
     }
    ],
    "examples": [
@@ -319,8 +426,31 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Demonstrativpronomen (der, die, das als Pronomen, dieser, derjenige) betonen oder ersetzen ein bereits genanntes Nomen. Sie werden wie der bestimmte Artikel dekliniert, im Dativ Plural aber 'denen'.",
-     "bodyFA": "ضمایر اشاره (der، die، das به‌عنوان ضمیر، dieser، derjenige) اسمی که قبلاً ذکر شده را تأکید یا جایگزین می‌کنند. مانند آرتیکل معین صرف می‌شوند، اما در Dativ جمع «denen» است.",
-     "bodyEN": "Demonstrative pronouns (der, die, das as pronouns, dieser, derjenige) emphasize or replace a noun already mentioned. They are declined like the definite article, but 'denen' in the dative plural."
+     "teile": [
+      {
+       "fa": "ضمیر اشاره به‌جای اسمی می‌آید که قبلاً گفته شده و روی آن تأکید می‌کند. معمولاً اول جمله است:",
+       "en": "A demonstrative pronoun replaces a noun mentioned before and stresses it. It usually comes first:"
+      },
+      {
+       "de": "Kennst du den Film? – Ja, **der** ist super!",
+       "fa": "این فیلم را می‌شناسی؟ – بله، عالی است!",
+       "en": "Do you know the film? – Yes, it's great!"
+      },
+      {
+       "de": "Welche Jacke nimmst du? – **Diese** hier.",
+       "fa": "کدام ژاکت را برمی‌داری؟ – همین را.",
+       "en": "Which jacket are you taking? – This one."
+      },
+      {
+       "fa": "مثل آرتیکل معین صرف می‌شود؛ فقط در Dativ جمع denen است:",
+       "en": "It has the forms of the definite article; only the dative plural is denen:"
+      },
+      {
+       "de": "Die Nachbarn sind nett. Mit **denen** reden wir oft.",
+       "fa": "همسایه‌ها مهربان‌اند. با آن‌ها زیاد حرف می‌زنیم.",
+       "en": "The neighbours are nice. We often talk to them."
+      }
+     ]
     }
    ],
    "examples": [
@@ -392,8 +522,57 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "Indefinitpronomen (man, jemand, niemand, etwas, nichts, alle) beziehen sich auf unbestimmte Personen oder Dinge. 'man' wird nur im Nominativ verwendet und immer mit der 3. Person Singular konjugiert.",
-     "bodyFA": "ضمایر نامعین (man، jemand، niemand، etwas، nichts، alle) به اشخاص یا اشیای نامشخص اشاره می‌کنند. «man» فقط در Nominativ استفاده می‌شود و همیشه با سوم شخص مفرد صرف می‌شود.",
-     "bodyEN": "Indefinite pronouns (man, jemand, niemand, etwas, nichts, alle) refer to unspecified persons or things. 'man' is used only in the nominative and always conjugated with the 3rd person singular."
+     "teile": [
+      {
+       "fa": "ضمیر نامعین برای آدم یا چیزی است که مشخص نیست:",
+       "en": "An indefinite pronoun is for a person or thing that is not specified:"
+      },
+      {
+       "de": "**Jemand** hat angerufen.",
+       "fa": "کسی زنگ زد.",
+       "en": "Someone called.",
+       "analyse": [
+        {
+         "de": "jemand",
+         "fa": "کسی",
+         "en": "someone"
+        }
+       ]
+      },
+      {
+       "de": "Ich habe **niemanden** gesehen.",
+       "fa": "هیچ‌کس را ندیدم.",
+       "en": "I didn't see anyone.",
+       "analyse": [
+        {
+         "de": "niemand",
+         "fa": "هیچ‌کس",
+         "en": "no one"
+        }
+       ]
+      },
+      {
+       "de": "Möchtest du **etwas** trinken?",
+       "fa": "چیزی می‌نوشی؟",
+       "en": "Would you like something to drink?",
+       "analyse": [
+        {
+         "de": "etwas",
+         "fa": "چیزی",
+         "en": "something"
+        }
+       ]
+      },
+      {
+       "fa": "کلمه‌ی man یعنی مردم به طور کلی. فعلش همیشه سوم‌شخص مفرد است:",
+       "en": "man means people in general. Its verb is always third person singular:"
+      },
+      {
+       "de": "Hier **darf man** nicht rauchen.",
+       "fa": "اینجا نباید سیگار کشید.",
+       "en": "You are not allowed to smoke here."
+      }
+     ]
     }
    ],
    "examples": [
@@ -464,8 +643,52 @@
      "headingFA": "ساختار",
      "headingEN": "Formation",
      "bodyDE": "Relativsätze geben zusätzliche Informationen zu einem Nomen. Das Relativpronomen (der, die, das) stimmt im Genus/Numerus mit dem Bezugswort überein, sein Kasus hängt von seiner Funktion im Nebensatz ab. Das Verb steht am Satzende.",
-     "bodyFA": "جملات موصولی اطلاعات اضافی دربارهٔ یک اسم می‌دهند. ضمیر موصولی (der، die، das) در جنسیت/عدد با اسم مرجع هماهنگ است، کاسوسش به نقش آن در جملهٔ پیرو بستگی دارد. فعل در انتهای جمله می‌آید.",
-     "bodyEN": "Relative clauses give additional information about a noun. The relative pronoun (der, die, das) agrees in gender/number with the reference noun; its case depends on its function in the subordinate clause. The verb goes at the end."
+     "teile": [
+      {
+       "fa": "جمله‌ی موصولی درباره‌ی یک اسم توضیح می‌دهد. فعلش آخر می‌آید.",
+       "en": "A relative clause gives more information about a noun. Its verb goes to the end."
+      },
+      {
+       "fa": "جنس و تعداد ضمیر از اسمِ قبل می‌آید؛ حالتش از نقشش در جمله‌ی موصولی:",
+       "en": "The pronoun takes its gender and number from the noun before it, and its case from its role in the relative clause:"
+      },
+      {
+       "de": "Der Mann, **der** dort steht, ist mein Chef.",
+       "fa": "مردی که آنجا ایستاده رئیس من است.",
+       "en": "The man who is standing there is my boss.",
+       "analyse": [
+        {
+         "de": "der",
+         "fa": "فاعل: Nominativ",
+         "en": "subject: nominative"
+        }
+       ]
+      },
+      {
+       "de": "Der Mann, **den** ich grüße, ist mein Chef.",
+       "fa": "مردی که به او سلام می‌کنم رئیس من است.",
+       "en": "The man I'm greeting is my boss.",
+       "analyse": [
+        {
+         "de": "den",
+         "fa": "مفعول: Akkusativ",
+         "en": "object: accusative"
+        }
+       ]
+      },
+      {
+       "de": "Der Mann, **dem** ich helfe, ist mein Chef.",
+       "fa": "مردی که به او کمک می‌کنم رئیس من است.",
+       "en": "The man I'm helping is my boss.",
+       "analyse": [
+        {
+         "de": "dem",
+         "fa": "بعد از helfen: Dativ",
+         "en": "after helfen: dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -595,8 +818,60 @@
      "headingFA": null,
      "headingEN": null,
      "bodyDE": "'es' hat mehrere Funktionen: als Personalpronomen für neutrale Nomen, als unpersönliches Subjekt bei Wetter- und Zeitausdrücken, als Platzhalter am Satzanfang, und als Korrelat vor Nebensätzen.",
-     "bodyFA": "«es» چند کارکرد دارد: به‌عنوان ضمیر شخصی برای اسم‌های خنثی، به‌عنوان فاعل غیرشخصی در عبارات هوا و زمان، به‌عنوان جای‌نگهدار در ابتدای جمله، و به‌عنوان جانشین قبل از جملات پیرو.",
-     "bodyEN": "'es' has several functions: as a personal pronoun for neuter nouns, as an impersonal subject in weather and time expressions, as a placeholder at the start of a sentence, and as a correlate before subordinate clauses."
+     "teile": [
+      {
+       "fa": "کلمه‌ی es چهار کار مهم دارد:",
+       "en": "es has four important jobs:"
+      },
+      {
+       "de": "Das Kind schläft. **Es** ist müde.",
+       "fa": "بچه خوابیده. خسته است.",
+       "en": "The child is asleep. It is tired.",
+       "analyse": [
+        {
+         "de": "es",
+         "fa": "به‌جای اسم خنثی",
+         "en": "for a neuter noun"
+        }
+       ]
+      },
+      {
+       "de": "**Es** regnet.",
+       "fa": "باران می‌بارد.",
+       "en": "It is raining.",
+       "analyse": [
+        {
+         "de": "es",
+         "fa": "فاعل در آب‌وهوا و زمان",
+         "en": "subject for weather and time"
+        }
+       ]
+      },
+      {
+       "de": "**Es** wartet jemand auf dich.",
+       "fa": "کسی منتظرت است.",
+       "en": "Someone is waiting for you.",
+       "analyse": [
+        {
+         "de": "es",
+         "fa": "جای خالی اول جمله را پر می‌کند",
+         "en": "fills the first position"
+        }
+       ]
+      },
+      {
+       "de": "**Es** freut mich, dass du kommst.",
+       "fa": "خوشحالم که می‌آیی.",
+       "en": "I'm glad that you're coming.",
+       "analyse": [
+        {
+         "de": "es",
+         "fa": "نماینده‌ی جمله‌ی بعدی",
+         "en": "stands for the clause that follows"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [

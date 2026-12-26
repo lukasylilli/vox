@@ -22,13 +22,14 @@ class GrammatikAnalyse {
 
 /// Ein Stück einer Erklärung: entweder Text in der Sprache des Nutzers oder
 /// eine Satzkarte (Lukas 2026-12-26, docs/REGELN.md 3.12: ein deutscher Satz
-/// steht nie mitten im persischen oder englischen Text).
+/// steht nie mitten im persischen oder englischen Text) oder eine Wortliste
+/// (nur [analyse], ohne [de], [fa], [en]).
 @immutable
 class GrammatikTeil {
   const GrammatikTeil({
     this.de = '',
-    required this.fa,
-    required this.en,
+    this.fa = '',
+    this.en = '',
     this.richtig,
     this.analyse = const [],
   });
@@ -55,6 +56,7 @@ class GrammatikTeil {
   final List<GrammatikAnalyse> analyse;
 
   bool get istSatz => de.isNotEmpty;
+  bool get istListe => de.isEmpty && analyse.isNotEmpty;
 }
 
 @immutable
@@ -74,14 +76,8 @@ class GrammatikExplanationBlock {
         headingEn: j['headingEN'] as String?,
         bodyDe   : j['bodyDE'] as String? ?? '',
         teile    : [
-          if (j['teile'] case final List<dynamic> t)
-            for (final x in t) GrammatikTeil.fromJson(x as Map<String, dynamic>)
-          else
-            // Noch nicht umgestellte Lektion: ein einziges Textstück. Die
-            // Liste steht in test/grammatik_satzkarten_test.dart.
-            GrammatikTeil(
-                fa: j['bodyFA'] as String? ?? '',
-                en: j['bodyEN'] as String? ?? ''),
+          for (final x in j['teile'] as List<dynamic>? ?? const [])
+            GrammatikTeil.fromJson(x as Map<String, dynamic>),
         ],
       );
 
