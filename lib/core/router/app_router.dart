@@ -749,8 +749,9 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) =>
-              const GrammarTopicScreen(topicId: 'modalverben'),
+          builder: (ctx, state) => DeckGrammatikScreen(
+              deckId: 'modalverben',
+              niveau: state.uri.queryParameters['niveau']),
         ),
         // Lukas 2026-12-14 (Deck ⑦, ۴ی): die alte Detailseite ist ersetzt
         // durch die Wortkarte (Prinzip 9).

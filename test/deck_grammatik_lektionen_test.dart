@@ -3,7 +3,8 @@
 //        docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md)
 //
 // Wächter für Decks, deren Grammatik aus Lektionen des Katalogs besteht
-// (bisher: Dativ und Akkusativ, Reflexiv, Trennbare, Unregelmäßige Verben):
+// (bisher: Dativ und Akkusativ, Reflexiv, Trennbare, Unregelmäßige,
+// Modalverben):
 //   · jede Lektion hat genau EIN Niveau (Katalog = Inhalt), mehrere
 //     Erklärungen, eine Tabelle, mindestens 8 geschriebene Übungen;
 //   · nichts aus der alten Deck-Grammatik ist verloren;
@@ -35,6 +36,7 @@ const _decks = [
   'reflexivverben',
   'trennbare_untrennbare_verben',
   'unregelmaessige_verben',
+  'modalverben',
 ];
 
 Map<String, dynamic> _lies(String pfad) =>
@@ -277,6 +279,32 @@ void main() {
     }
   });
 
+  test('Alte Deck-Grammatik Modalverben: alles in den Lektionen', () {
+    final alt = _lies('assets/data/modalverben_grammar.json');
+    final hier = katalog.byDeck('modalverben');
+    final text = jsonEncode([for (final e in hier) roh[e.slug]]);
+    final alle = [for (final l in uebungen.values) ...l];
+    for (final s in [
+      ...alt['sections'] as List,
+      ...alt['spezial_lektionen'] as List,
+    ].cast<Map<String, dynamic>>()) {
+      for (final e in s['examples'] as List) {
+        expect(text, contains((e as Map)['de']), reason: s['section_id']);
+      }
+      // Das frühere Mini-Quiz ist jetzt eine echte Übung.
+      for (final q in (s['quiz'] as List?) ?? const []) {
+        expect(
+            alle.any((u) =>
+                u.satz == (q as Map)['de'] && u.loesung == q['antwort']),
+            isTrue,
+            reason: q['de']);
+      }
+    }
+    // Alle sechs Niveaus, wie in der alten Seite.
+    expect({for (final e in hier) e.niveau},
+        {'a1', 'a2', 'b1', 'b2', 'c1', 'c2'});
+  });
+
   test('Deutsch im persischen Text: jede Stelle für sich isoliert', () {
     String zeigen(String s) => deutschImText(s)
         .replaceAll('\u2066', '[')
@@ -310,6 +338,14 @@ void main() {
     }
     // Schlüssel vor dem Umbau (2026-12-25) — der Leitner hängt daran.
     const vorher = <String, List<String>>{
+      'modalverben': [
+        'bsp-1-matching',
+        'bsp-2-satzWahl',
+        'bsp-3-wordOrder',
+        'bsp-4-bedeutung',
+        'bsp-5-richtigFalsch',
+        'bsp-6-wordOrder',
+      ],
       'trennbare-verben': [
         'bsp-1-matching',
         'bsp-2-richtigFalsch',

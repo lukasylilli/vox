@@ -199,22 +199,23 @@ void main() {
     }
   });
 
-  test('Übungen aus Lukas\' PDF (2026-12-15): Lektion modalverben, verlinkt', () {
-    final g = jsonDecode(
-      File('assets/data/modalverben_grammar.json').readAsStringSync(),
-    ) as Map;
-    expect((g['uebungen_lektionen'] as List).map((x) => (x as Map)['lektion']),
-        ['modalverben', 'modalverben-vertiefung']);
+  test('Übungen aus Lukas\' PDF (2026-12-15): alle da, jede auf ihrem Niveau',
+      () {
     final v = jsonDecode(
       File('assets/data/grammatik/verben-erweitert.json').readAsStringSync(),
     ) as Map;
-    Map lek(String s) => (v['lessons'] as List).cast<Map>()
-        .firstWhere((x) => x['slug'] == s);
-    // A1–A2 in «modalverben», B1+ in «modalverben-vertiefung» (der
-    // Niveautest zieht Fragen nach dem Niveau der Lektion).
-    expect((lek('modalverben')['exerciseSlugs'] as List).length, 4 + 17);
-    expect((lek('modalverben-vertiefung')['exerciseSlugs'] as List).length, 16);
-    expect(lek('modalverben-vertiefung')['levels'], ['B1', 'B2', 'C1']);
+    // Seit 2026-12-26 in den Lektionen des Decks verteilt; der Schlüssel
+    // (Leitner-Fortschritt) ist der alte geblieben.
+    final da = {
+      for (final e in (v['exercises'] as List).cast<Map>())
+        e['key'] ?? '${e['lessonSlug']}/${e['id']}',
+    };
+    for (var i = 1; i <= 21; i++) {
+      expect(da, contains('modalverben/ex-modal-$i'));
+    }
+    for (var i = 1; i <= 16; i++) {
+      expect(da, contains('modalverben-vertiefung/ex-modalv-$i'));
+    }
     // «Du hast dürfen» aus der Vorlage ist korrigiert: gedurft.
     final texte = jsonEncode(v['exercises']);
     expect(texte, contains('gedurft'));

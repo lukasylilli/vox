@@ -940,7 +940,7 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 `models/grammatik_ordner.dart` (درخت پوشه‌ها، ۵ مدل نمایش) · `widgets/ordner_inhalt.dart` (ردیف‌ها) · `screens/grammatik_ordner_screen.dart` (`/grammatik/ordner/:ansicht?pfad=…`، جای `grammatik_katalog_screen.dart`) · `screens/grammatik_start_screen.dart` (`/grammatik/start/:slug`، سه دکمه) · `core/widgets/ordner_zeile.dart` (ردیف پوشه و مسیر، مشترک با Prüfungen › Übungen). نگهبان: `test/grammatik_ordner_test.dart`.
 
 #### lib/features/grammatik/screens/deck_grammatik_screen.dart [x] ✅ (2026-12-25)
-گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `zusammenfassung_fa/en` در `decks` کاتالوگ. فعلاً: `dativ_verben`، `reflexiv_verben`، `trennbar_verben` و `unregelm_verben` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
+گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `zusammenfassung_fa/en` در `decks` کاتالوگ. فعلاً: `dativ_verben`، `reflexiv_verben`، `trennbar_verben`، `unregelm_verben` و `modalverben` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
 هر سطح یک پوشه (`?niveau=a2`)؛ همان ردیف‌های بخش Grammatik. تمرینی که به درس دیگری رفت: فیلد `key` = کلید قبلی ⇒ پیشرفت لایتنر می‌ماند.
 
 #### lib/features/grammatik/widgets/grammatik_geruest.dart [x] ✅ (2026-12-24)
@@ -1014,16 +1014,15 @@ screens/
                                          route: /modalverben ← Auswendiglernen deck
   ~~modalverben_detail_screen.dart~~ حذف شد (2026-12-14، deck ⑦ (ج)، Prinzip 9): جزئیات =
                                          کارت کلمه (جست‌وجو ⇒ `karte`)؛ تمرین‌ها در `leitner/data/modal_fragen.dart`
-  modalverben_grammar_screen.dart [x]  — ۹ بخش A1→C2 با VoxBadge.level + ExpansionTile
-                                         route: /modalverben/grammar ← Grammatik home
+  گرامر (2026-12-26) = `DeckGrammatikScreen` (۱۹ درس کاتالوگ، A1→C2) — route: /modalverben/grammar
 controllers/
   modalverben_controller.dart     [x]  — modalVerbenProvider + modalGrammarProvider (JSON)
 models/
   modal_verb.dart                 [x]  — ModalVerb (+ `karte` = کارت معنی deck) + ModalVerbExample
 ```
-**Data:** modalverben_data.json (۷ فعل، همه زمان‌ها) + modalverben_grammar.json (۹ بخش A1–C2)
+**Data:** modalverben_data.json (۷ فعل، همه زمان‌ها) + modalverben_grammar.json (فقط منبع خام، نشان داده نمی‌شود)
 **⚠️ زبان:** این صفحات locale-aware هستند (fa **یا** en) — الگوی مرجع برای L10n-Audit
-**نکته:** صفحه گرامر آن به GrammarTopicScreen generic منتقل شد (2026-07-05)؛ از 2026-12-14 (deck ⑦ (د)) بالای آن دو درس «آموزش ویژه» از `spezial_lektionen` همان JSON، با ویجت مشترک `lib/features/grammatik/widgets/spezial_lektion.dart` (`SpezialLektion` + آزمون کوچک؛ هر موضوع generic که `spezial_lektionen` داشته باشد آن را نشان می‌دهد). deck ⑤ و ⑥ هنوز نسخه‌ی هم‌شکل خودشان را در صفحه‌ی گرامر خودشان دارند.
+**نکته (تا 2026-12-26؛ حالا هر دو «آموزش ویژه» درس‌های مستقل‌اند):** صفحه گرامر آن به GrammarTopicScreen generic منتقل شد (2026-07-05)؛ از 2026-12-14 (deck ⑦ (د)) بالای آن دو درس «آموزش ویژه» از `spezial_lektionen` همان JSON، با ویجت مشترک `lib/features/grammatik/widgets/spezial_lektion.dart` (`SpezialLektion` + آزمون کوچک؛ هر موضوع generic که `spezial_lektionen` داشته باشد آن را نشان می‌دهد). deck ⑤ و ⑥ هنوز نسخه‌ی هم‌شکل خودشان را در صفحه‌ی گرامر خودشان دارند.
 
 #### lib/features/grammatik/ — Grammatik-Themen (generisch) [x] ✅ (2026-07-05)
 ```
@@ -1044,7 +1043,6 @@ screens/
 | zu-dass | zu und dass | ۱۱ (B1–C1) | zu_dass_grammar.json |
 | tempusformen | Tempusformen | ۴ (B2–C1) | tempusformen_grammar.json |
 | kasus | Dativ oder Akkusativ | ۹ (A1–B1) | kasus_grammar.json |
-| modalverben | Modalverben | ۹ (A1–C2) | modalverben_grammar.json |
 
 ---
 

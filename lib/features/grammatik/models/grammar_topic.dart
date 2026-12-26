@@ -95,11 +95,6 @@ const grammarTopics = <String, GrammarTopicMeta>{
     titleFa  : 'gt_kasus',
     assetPath: 'assets/data/kasus_grammar.json',
   ),
-  'modalverben': GrammarTopicMeta(
-    titleDe  : 'Modalverben',
-    titleFa  : 'gt_modal',
-    assetPath: 'assets/data/modalverben_grammar.json',
-  ),
   'positionsverben': GrammarTopicMeta(
     titleDe  : 'Positionsverben (liegen · legen …)',
     titleFa  : 'gt_position',

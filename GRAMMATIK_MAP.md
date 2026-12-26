@@ -39,7 +39,7 @@ desselben Katalogs** (Referenz, keine Kopie — wie bei `words`).
 │      Eintrag-Tap:  route gesetzt → push(route) · sonst → „به‌زودی"-Snackbar
 │
 ├─ /grammatik/thema/:topicId      GrammarTopicScreen (generisch, Phase 15)
-│      live: passiv · zu-dass · tempusformen · kasus · modalverben
+│      live: passiv · zu-dass · tempusformen · kasus
 │
 ├─ /grammatik/lektion/:slug       [Stufe G2] GrammatikLektionScreen (parametrisch)
 │      rendert Content-JSON: explanationBlocks + examples + tables + related
@@ -122,7 +122,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 3 | `verb-haben` | Das Verb 'haben' | فعل «haben» (داشتن) | A1 | verben | praedikat | LIVE → `/grammatik/lektion/verb-haben` |
 | 4 | `regelmaessige-verben` | Regelmäßige Verben | افعال باقاعده | A1 | verben | praedikat | LIVE → `/grammatik/lektion/regelmaessige-verben` |
 | 5 | `trennbare-verben` | Trennbare Verben | افعال جداشدنی | A1 | verben | praedikat | LIVE → `/grammatik/lektion/trennbare-verben` |
-| 6 | `modalverben` | Modalverben | افعال وجهی | A1·A2 | verben | praedikat | LIVE → `/modalverben/grammar` |
+| 6 | `modalverben` | Modalverben: Ich kann gut schwimmen | افعال وجهی: Ich kann gut schwimmen | A1 | verben | praedikat | LIVE → `/grammatik/lektion/modalverben` |
 | 7 | `imperativ` | Der Imperativ | حالت امری | A1·A2 | verben | praedikat | LIVE → `/grammatik/lektion/imperativ` |
 | 8 | `perfekt` | Das Perfekt | زمان Perfekt (گذشتهٔ نقلی) | A1·A2 | tempus | praedikat | LIVE → `/grammatik/lektion/perfekt` |
 | 9 | `nominativergaenzung` | Die Nominativergänzung | متمم Nominativ | A1·A2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/nominativergaenzung` |
@@ -241,6 +241,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | Datum | Stufe | Änderung |
 |---|---|---|
 | 2026-12-25 | Ordner | Jede Lektion liegt in genau einem Ordner (`ordner` im Katalog, 54 Ordner); `thema` kommt vom Ordner, `reihe` entfällt; Nummer je Ordner und Niveau ab 1; Startseite je Lektion (`/grammatik/start/:slug`). |
+| 2026-12-26 | Struktur 2 | Deck «Modalverben»: 19 Lektionen A1–C2 mit je einem Niveau (17 neu, `modalverben` und `modalverben-vertiefung` erweitert, alle in `verben-erweitert.json`); `/modalverben/grammar` = `DeckGrammatikScreen`; beide früheren Mini-Quiz = Übungen. |
 | 2026-12-25 | Struktur 2 | Deck «Unregelmäßige Verben»: 13 Lektionen mit je einem Niveau (12 neu, `unregelmaessige-verben` erweitert, alle in `verben-erweitert.json`); `/unregelm-verben/grammar` = `DeckGrammatikScreen`; früheres Mini-Quiz = Übung in `ablaut-gruppen`. |
 | 2026-12-25 | Struktur 2 | Deck «Trennbare und untrennbare Verben»: 8 Lektionen mit je einem Niveau (7 neu, `trennbare-verben` erweitert, alle in `verben-erweitert.json`); `/trennbar/grammar` = `DeckGrammatikScreen`. Titel im Katalog = Titel der Lektion (Wächter `test/eine_quelle_test.dart`). |
 | 2026-12-25 | Struktur 2 | Deck «Reflexivverben»: 10 Lektionen mit je einem Niveau (9 neu, `reflexive-verben` erweitert, alle in `verben-erweitert.json`); `/reflexiv/grammar` = `DeckGrammatikScreen`. |

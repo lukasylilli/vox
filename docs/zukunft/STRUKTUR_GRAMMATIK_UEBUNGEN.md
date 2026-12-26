@@ -116,7 +116,7 @@ Prüfungen
 |---|---|---|
 | ۰ | ثبت در PLAN و MAP + این طرح | ✅ 2026-12-25 |
 | ۱ | ساختار: کاتالوگ موضوع، سطح واحد، شماره‌ی درس؛ صفحه‌ی Grammatik، سه دکمه‌ی Prüfungen، پوشه‌های Übungen، پوشه‌های لایتنر؛ پنهان کردن تمرین در گرامر داخل دک | ✅ 2026-12-25 (بند ۷ب) |
-| ۲ | گرامر دک‌های Auswendiglernen، **دک به دک**: سطح هر بخش، تقسیم، بازنویسی، تمرین هر درس؛ همان تمرین‌ها در دکمه‌ی Übung دک | [ ] **در حال انجام** (بند ۷ج): Dativ/Akkusativ ✅ · Reflexivverben ✅ · Trennbar ✅ · Unregelmäßig ✅ |
+| ۲ | گرامر دک‌های Auswendiglernen، **دک به دک**: سطح هر بخش، تقسیم، بازنویسی، تمرین هر درس؛ همان تمرین‌ها در دکمه‌ی Übung دک | [ ] **در حال انجام** (بند ۷ج): Dativ/Akkusativ ✅ · Reflexivverben ✅ · Trennbar ✅ · Unregelmäßig ✅ · Modalverben ✅ |
 | ۳ | تمرین دک‌ها: موضوع و پوشه | [ ] |
 | ۴ | بقیه‌ی تمرین‌های لایتنر: کنترل و پوشه | [ ] |
 | ۵ | درس‌های موجود Grammatik و تمرین‌هایشان: تک‌سطحی کردن | [ ] |
@@ -147,8 +147,8 @@ Prüfungen
 | Reflexivverben | ✅ 2026-12-25 | ۱۰: A2 ۴ · B1 ۳ · B2 ۲ · C1 ۱ (۱۴۷ تمرین) |
 | Trennbare und untrennbare Verben | ✅ 2026-12-25 | ۸: A1 ۱ · A2 ۲ · B1 ۲ · B2 ۲ · C1 ۱ (۱۲۱ تمرین) |
 | Unregelmäßige Verben | ✅ 2026-12-25 | ۱۳: A1 ۱ · A2 ۵ · B1 ۵ · B2 ۲ (۲۰۰ تمرین) |
-| Modalverben | [ ] **بعدی** | |
-| Positionsverben | [ ] | |
+| Modalverben | ✅ 2026-12-26 | ۱۹: A1 ۲ · A2 ۶ · B1 ۴ · B2 ۳ · C1 ۳ · C2 ۱ (۲۸۹ تمرین) |
+| Positionsverben | [ ] **بعدی** | |
 | Verben mit Präpositionen | [ ] | |
 | Nomen · Verb · Adjektiv + Präposition | [ ] | |
 | Satzkonnektoren | [ ] | |

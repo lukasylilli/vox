@@ -127,10 +127,12 @@ void main() {
       // Reflexivverben (2026-12-25): 10 Lektionen, ebenso.
       // Trennbare und untrennbare Verben (2026-12-25): 8 Lektionen, ebenso.
       // Unregelmäßige Verben (2026-12-25): 13 Lektionen, ebenso.
+      // Modalverben (2026-12-26): 19 Lektionen, A1 bis C2, ebenso (die
+      // früheren Zählungen je Niveau oben gelten für die alten zwei).
       expect(groesse, {
-        'A1': 137, 'A2': 245, 'B1': 261, 'B2': 186, 'C1': 60, 'C2': 3,
+        'A1': 135, 'A2': 269, 'B1': 277, 'B2': 192, 'C1': 65, 'C2': 9,
       });
-      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 137,
+      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 135,
           reason: 'Kleinschreibung aus der Route');
       expect(niveauTest.vorrat('X9', lektionen, uebungen), isEmpty);
     });
@@ -160,7 +162,7 @@ void main() {
       expect(eins.map((u) => u.schluessel).toList(),
           isNot(zwei.map((u) => u.schluessel).toList()));
       final c2 = niveauTest.ziehe(niveauTest.vorrat('C2', lektionen, uebungen), Random(1));
-      expect(c2.length, 3);
+      expect(c2.length, 9);
     });
   });
 
@@ -215,7 +217,7 @@ void main() {
       await tester.pump();
       expect(find.text('Level test C2'), findsOneWidget);
       expect(find.text('Level test X9'), findsNothing);
-      expect(find.text('3 random questions from the C2 lessons — pass mark 70%'),
+      expect(find.text('9 random questions from the C2 lessons — pass mark 70%'),
           findsOneWidget);
     });
   });
