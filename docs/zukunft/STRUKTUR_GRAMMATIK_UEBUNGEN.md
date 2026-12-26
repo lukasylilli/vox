@@ -148,7 +148,7 @@ Prüfungen
 | Trennbare und untrennbare Verben | ✅ 2026-12-25 | ۸: A1 ۱ · A2 ۲ · B1 ۲ · B2 ۲ · C1 ۱ (۱۲۱ تمرین) |
 | Unregelmäßige Verben | ✅ 2026-12-25 | ۱۳: A1 ۱ · A2 ۵ · B1 ۵ · B2 ۲ (۲۰۰ تمرین) |
 | Modalverben | ✅ 2026-12-26 | ۱۹: A1 ۲ · A2 ۶ · B1 ۴ · B2 ۳ · C1 ۳ · C2 ۱ (۲۸۹ تمرین) |
-| Positionsverben | ✅ 2026-12-26 | ۱۲: A1 ۱ · A2 ۵ · B1 ۵ · B2 ۱ ( تمرین) |
+| Positionsverben | ✅ 2026-12-26 | ۱۲: A1 ۱ · A2 ۵ · B1 ۵ · B2 ۱ (۱۸۸ تمرین) |
 | Verben mit Präpositionen | [ ] **بعدی** | |
 | Nomen · Verb · Adjektiv + Präposition | [ ] | |
 | Satzkonnektoren | [ ] | |
