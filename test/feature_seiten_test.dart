@@ -40,7 +40,6 @@ import 'package:vox/features/sprechen/screens/sprechen_home_screen.dart';
 import 'package:vox/features/trennbar_verben/controllers/trennbar_controller.dart';
 import 'package:vox/features/unregelm_verben/controllers/unregelm_controller.dart';
 import 'package:vox/features/verb_praep/controllers/verb_praep_controller.dart';
-import 'package:vox/features/verb_praep/screens/verb_praep_grammar_screen.dart';
 import 'package:vox/features/vokabular/controllers/vokabular_controller.dart';
 
 /// Geladene Werte je Datenquelle (Name ⇒ Anzahl) und die festen Overrides.
@@ -76,7 +75,6 @@ void main() {
     await _laden(quelle, 'trennbar_verben', trennbarVerbenProvider);
     await _laden(quelle, 'unregelm_verben', unregelVerbenProvider);
     await _laden(quelle, 'verb_praep', verbPraepProvider);
-    await _laden(quelle, 'verb_praep_grammar', verbPraepGrammarProvider);
     await _laden(quelle, 'modalverben', modalVerbenProvider);
     await _laden(quelle, 'positionsverben', positionKartenProvider);
     await _laden(quelle, 'nvv', nvvPhrasesProvider);
@@ -100,7 +98,6 @@ void main() {
       'trennbar_verben',
       'unregelm_verben',
       'verb_praep',
-      'verb_praep_grammar',
       'modalverben',
       'positionsverben',
       'nvv',
@@ -126,7 +123,8 @@ void main() {
           const DeckGrammatikScreen(deckId: 'reflexiv_verben'),
       'Trennbare Verben · Grammatik': () =>
           const DeckGrammatikScreen(deckId: 'trennbar_verben'),
-      'Verb + Präposition · Grammatik': () => const VerbPraepGrammarScreen(),
+      'Verb + Präposition · Grammatik': () =>
+          const DeckGrammatikScreen(deckId: 'verb_praep'),
       'Redemittel 10×10 · Grammatik': () =>
           const GrammarTopicScreen(topicId: 'redemittel_1010'),
       'Unregelmäßige Verben · Grammatik': () =>

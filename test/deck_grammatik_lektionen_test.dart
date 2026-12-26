@@ -4,7 +4,7 @@
 //
 // Wächter für Decks, deren Grammatik aus Lektionen des Katalogs besteht
 // (bisher: Dativ und Akkusativ, Reflexiv, Trennbare, Unregelmäßige,
-// Modalverben, Positionsverben):
+// Modalverben, Positionsverben, Verben mit Präpositionen):
 //   · jede Lektion hat genau EIN Niveau (Katalog = Inhalt), mehrere
 //     Erklärungen, eine Tabelle, mindestens 8 geschriebene Übungen;
 //   · nichts aus der alten Deck-Grammatik ist verloren;
@@ -38,6 +38,7 @@ const _decks = [
   'unregelmaessige_verben',
   'modalverben',
   'positionsverben',
+  'verben_mit_praepositionen',
 ];
 
 Map<String, dynamic> _lies(String pfad) =>
@@ -309,6 +310,76 @@ void main() {
     });
   }
 
+  test('Alte Deck-Grammatik Verben mit Präpositionen: alles in den Lektionen',
+      () {
+    final alt = _lies('assets/data/verb_praep_grammar.json');
+    final hier = katalog.byDeck('verben_mit_praepositionen');
+    final text = jsonEncode([for (final e in hier) roh[e.slug]]);
+    final a = {
+      for (final s in (alt['sections'] as List).cast<Map<String, dynamic>>())
+        s['section_id'] as String: s,
+    };
+    List<Map<String, dynamic>> liste(Object? o) =>
+        (o as List).cast<Map<String, dynamic>>();
+    // Jedes Verb jeder Gruppe, mit Fragewort.
+    for (final g in liste(a['preposition_groups']!['groups'])) {
+      expect(text, contains(g['wo_compound']));
+      for (final v in (g['verbs_fa'] as List).cast<String>()) {
+        expect(text, contains('"rowLabel":"${v.split(' = ').first}"'));
+      }
+    }
+    // Präpositionen mit festem und mit wechselndem Kasus.
+    final ergaenzung = jsonEncode(roh['praepositionalergaenzung']);
+    for (final g in liste(a['akkusativ_vs_dativ']!['groups'])) {
+      for (final p in (g['prepositions'] as List).cast<String>()) {
+        expect(ergaenzung, contains(RegExp('\\b$p\\b')), reason: p);
+      }
+      for (final e in liste(g['examples'])) {
+        expect(text, contains((e['verb'] as String).split(' +').first));
+      }
+    }
+    // wo(r)- und da(r)-: alle Formen der alten Seite.
+    for (final p in const [
+      'auf', 'über', 'an', 'um', 'aus', 'für', 'mit', 'von', 'zu', 'bei', //
+      'gegen', 'vor', 'nach',
+    ]) {
+      final r = 'aäoöuü'.contains(p[0]) ? 'r' : '';
+      expect(text, contains('wo$r$p'));
+      expect(text, contains('da$r$p'));
+    }
+    for (final regel in liste(a['question_formation']!['sub_rules'])) {
+      for (final e in liste(regel['examples'])) {
+        expect(text, contains((e['question'] as String).split(' ').first));
+      }
+    }
+    for (final z in liste(
+        (a['question_formation']!['summary_table'] as Map)['rows'])) {
+      expect(text, contains(z['example']));
+    }
+    // Vom Nomen zum dass-Satz: alle vier Schritte.
+    for (final e in liste(a['full_sentence_pattern']!['full_examples'])) {
+      expect(text, contains(e['step4']));
+    }
+    for (final e in liste(a['reflexive_with_prep']!['examples'])) {
+      expect(text, contains(e['de_da']));
+    }
+    // Häufige Fehler: die richtigen Sätze.
+    for (final m in liste(a['common_mistakes']!['mistakes'])) {
+      for (final e in liste(m['examples'])) {
+        final satz = (e['correct'] ?? e['de']) as String;
+        expect(
+            text,
+            contains(satz
+                .replaceFirst('✅ ', '')
+                .split(' (')
+                .first
+                .split(' → ')
+                .first));
+      }
+    }
+    expect({for (final e in hier) e.niveau}, {'a1', 'a2', 'b1', 'b2', 'c1'});
+  });
+
   test('Deutsch im persischen Text: jede Stelle für sich isoliert', () {
     String zeigen(String s) => deutschImText(s)
         .replaceAll('\u2066', '[')
@@ -342,6 +413,14 @@ void main() {
     }
     // Schlüssel vor dem Umbau (2026-12-25) — der Leitner hängt daran.
     const vorher = <String, List<String>>{
+      'praepositionalergaenzung': [
+        'bsp-1-satzWahl',
+        'bsp-2-wordOrder',
+        'bsp-3-wordOrder',
+        'bsp-4-richtigFalsch',
+        'bsp-5-bedeutung',
+        'bsp-6-richtigFalsch',
+      ],
       'wechselpraepositionen': [
         'bsp-1-matching',
         'bsp-2-wordOrder',

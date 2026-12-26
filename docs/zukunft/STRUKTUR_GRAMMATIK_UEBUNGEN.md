@@ -116,7 +116,7 @@ Prüfungen
 |---|---|---|
 | ۰ | ثبت در PLAN و MAP + این طرح | ✅ 2026-12-25 |
 | ۱ | ساختار: کاتالوگ موضوع، سطح واحد، شماره‌ی درس؛ صفحه‌ی Grammatik، سه دکمه‌ی Prüfungen، پوشه‌های Übungen، پوشه‌های لایتنر؛ پنهان کردن تمرین در گرامر داخل دک | ✅ 2026-12-25 (بند ۷ب) |
-| ۲ | گرامر دک‌های Auswendiglernen، **دک به دک**: سطح هر بخش، تقسیم، بازنویسی، تمرین هر درس؛ همان تمرین‌ها در دکمه‌ی Übung دک | [ ] **در حال انجام** (بند ۷ج): Dativ/Akkusativ ✅ · Reflexivverben ✅ · Trennbar ✅ · Unregelmäßig ✅ · Modalverben ✅ · Positionsverben ✅ |
+| ۲ | گرامر دک‌های Auswendiglernen، **دک به دک**: سطح هر بخش، تقسیم، بازنویسی، تمرین هر درس؛ همان تمرین‌ها در دکمه‌ی Übung دک | [ ] **در حال انجام** (بند ۷ج): Dativ/Akkusativ ✅ · Reflexivverben ✅ · Trennbar ✅ · Unregelmäßig ✅ · Modalverben ✅ · Positionsverben ✅ · Verben mit Präpositionen ✅ |
 | ۳ | تمرین دک‌ها: موضوع و پوشه | [ ] |
 | ۴ | بقیه‌ی تمرین‌های لایتنر: کنترل و پوشه | [ ] |
 | ۵ | درس‌های موجود Grammatik و تمرین‌هایشان: تک‌سطحی کردن | [ ] |
@@ -149,8 +149,8 @@ Prüfungen
 | Unregelmäßige Verben | ✅ 2026-12-25 | ۱۳: A1 ۱ · A2 ۵ · B1 ۵ · B2 ۲ (۲۰۰ تمرین) |
 | Modalverben | ✅ 2026-12-26 | ۱۹: A1 ۲ · A2 ۶ · B1 ۴ · B2 ۳ · C1 ۳ · C2 ۱ (۲۸۹ تمرین) |
 | Positionsverben | ✅ 2026-12-26 | ۱۲: A1 ۱ · A2 ۵ · B1 ۵ · B2 ۱ (۱۸۸ تمرین) |
-| Verben mit Präpositionen | [ ] **بعدی** | |
-| Nomen · Verb · Adjektiv + Präposition | [ ] | |
+| Verben mit Präpositionen | ✅ 2026-12-26 | ۱۷: A1 ۱ · A2 ۴ · B1 ۸ · B2 ۳ · C1 ۱ (۲۸۵ تمرین؛ یک درس مشترک با Reflexivverben) |
+| Nomen · Verb · Adjektiv + Präposition | [ ] **بعدی** | درس مشترک از قبل: `praepositionalergaenzung`؛ پوشه: `feste_praepositionen` |
 | Satzkonnektoren | [ ] | |
 | Nomen-Verb-Verbindungen | [ ] | |
 | 1010 · ÖSD B2 · ÖSD C1 · Goethe B2 Redemittel | [ ] | هر فصل یک درس (بند ۳) |

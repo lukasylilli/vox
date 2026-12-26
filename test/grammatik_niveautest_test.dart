@@ -129,10 +129,11 @@ void main() {
       // Unregelmäßige Verben (2026-12-25): 13 Lektionen, ebenso.
       // Modalverben (2026-12-26): 19 Lektionen, A1 bis C2, ebenso (die
       // früheren Zählungen je Niveau oben gelten für die alten zwei).
+      // Verben mit Präpositionen (2026-12-26): 17 Lektionen, ebenso.
       expect(groesse, {
-        'A1': 143, 'A2': 309, 'B1': 309, 'B2': 200, 'C1': 65, 'C2': 9,
+        'A1': 152, 'A2': 344, 'B1': 363, 'B2': 221, 'C1': 73, 'C2': 9,
       });
-      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 143,
+      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 152,
           reason: 'Kleinschreibung aus der Route');
       expect(niveauTest.vorrat('X9', lektionen, uebungen), isEmpty);
     });

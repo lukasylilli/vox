@@ -908,7 +908,7 @@ screens/
   ~~verb_praep_list_screen.dart~~ حذف شد (2026-12-22): فهرست دک = `wortschatz_list_screen.dart` با فیلتر دک
   ~~verb_praep_detail_screen.dart~~ حذف شد (2026-12-06، Prinzip 9): فهرست = `DeckKartenListe` (مادر + کارت‌های حرف اضافه، مثل «همه‌ی کلمه‌ها»)
   ~~verb_praep_quiz_screen.dart~~ حذف شد (2026-12-17، ۲الف تمرین‌ها): هیچ مسیری به آن نبود
-  verb_praep_grammar_screen.dart [x]  — گرامر — route: /verb-praep/grammar
+  گرامر (2026-12-26): `DeckGrammatikScreen` (۱۷ درس کاتالوگ، A1→C1) — route: /verb-praep/grammar؛ `verb_praep_grammar.json` فقط منبع خام؛ `verb_praep_grammar_screen.dart` و `widgets/prep_case_badge.dart` حذف شدند
   تمرین‌ها (2026-12-19، deck ② «۴م»): `leitner/data/vp_fragen.dart` (پنج نوع) + چهار نوع مشترک از `nva_fragen.dart`؛ جمله‌ها: `assets/data/verb_praep_uebungen.json` (فقط هنگام ساخت فهرست کلمه‌ها خوانده می‌شود ⇒ فیلد `vp`)؛ نگهبان `test/vp_fragen_test.dart`
   تمرین‌ها (2026-12-20، deck ③ «۴ن»): `leitner/data/da_fragen.dart` (نُه نوع؛ جدول دستور Begleiter/صفت/ضمیر در همین فایل) + پنج نوع قدیمی `kasus_fragen.dart`؛ جمله‌ها: `assets/data/dativ_akkusativ_uebungen.json` (`[[…]]` فعل، `<R:g|…>` نقش و جنس؛ فقط هنگام ساخت فهرست کلمه‌ها خوانده می‌شود ⇒ فیلد `da`)؛ نگهبان `test/da_fragen_test.dart`
   تمرین‌ها (2026-12-20، deck ④ «۴س»): `leitner/data/refl_satz_fragen.dart` (یازده نوع) + پنج نوع قدیمی `reflexiv_fragen.dart`؛ جمله‌ها: `assets/data/reflexiv_uebungen.json` (`[[…]]` فعل، `{P}` ضمیر، `{V}` حرف اضافه، `{T}` تکه‌ی جداشده، `{O}` مفعول؛ فقط هنگام ساخت فهرست کلمه‌ها خوانده می‌شود ⇒ فیلد `rf`)؛ نگهبان `test/refl_satz_fragen_test.dart`
@@ -940,7 +940,7 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 `models/grammatik_ordner.dart` (درخت پوشه‌ها، ۵ مدل نمایش) · `widgets/ordner_inhalt.dart` (ردیف‌ها) · `screens/grammatik_ordner_screen.dart` (`/grammatik/ordner/:ansicht?pfad=…`، جای `grammatik_katalog_screen.dart`) · `screens/grammatik_start_screen.dart` (`/grammatik/start/:slug`، سه دکمه) · `core/widgets/ordner_zeile.dart` (ردیف پوشه و مسیر، مشترک با Prüfungen › Übungen). نگهبان: `test/grammatik_ordner_test.dart`.
 
 #### lib/features/grammatik/screens/deck_grammatik_screen.dart [x] ✅ (2026-12-25)
-گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `zusammenfassung_fa/en` در `decks` کاتالوگ. فعلاً: `dativ_verben`، `reflexiv_verben`، `trennbar_verben`، `unregelm_verben`، `modalverben` و `positionsverben` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
+گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `zusammenfassung_fa/en` در `decks` کاتالوگ. فعلاً: `dativ_verben`، `reflexiv_verben`، `trennbar_verben`، `unregelm_verben`، `modalverben`، `positionsverben` و `verb_praep` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
 هر سطح یک پوشه (`?niveau=a2`)؛ همان ردیف‌های بخش Grammatik. تمرینی که به درس دیگری رفت: فیلد `key` = کلید قبلی ⇒ پیشرفت لایتنر می‌ماند.
 
 #### lib/features/grammatik/widgets/grammatik_geruest.dart [x] ✅ (2026-12-24)

@@ -174,7 +174,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 55 | `konjunktiv-2-gegenwart` | Konjunktiv II – Gegenwart | کونیونکتیو II — زمان حال | B1·B2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-2-gegenwart` |
 | 56 | `wunschsaetze` | Wunschsätze | جملات آرزویی | B1·B2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/wunschsaetze` |
 | 57 | `irreale-bedingungssaetze` | Irreale Bedingungssätze | جملات شرطی غیرواقعی | B1·B2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/irreale-bedingungssaetze` |
-| 58 | `praepositionalergaenzung` | Die Präpositionalergänzung | متمم حرف‌اضافه‌ای | B1·B2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/praepositionalergaenzung` |
+| 58 | `praepositionalergaenzung` | Die Präpositionalergänzung: denken an – teilnehmen an | متمم حرف‌اضافه‌ای | B1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/praepositionalergaenzung` |
 | 59 | `infinitivsaetze` | Infinitivsätze mit 'zu' | جملات مصدری با «zu» | B1·B2 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/infinitivsaetze` |
 | 60 | `n-deklination` | Die n-Deklination | صرف اسم با -n (n-Deklination) | B1·B2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/n-deklination` |
 | 61 | `genitiv` | Der Genitiv | حالت Genitiv (مالکیت) | B1·B2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/genitiv` |
@@ -230,7 +230,6 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `freier-dativ` | Der freie Dativ: Er öffnet ihr die Tür | Dativ آزاد: Er öffnet ihr die Tür | B2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/freier-dativ` |
 | — | `akkusativ-dativ-im-passiv` | Akkusativ und Dativ im Passiv: Mir wird geholfen | Akkusativ و Dativ در مجهول: Mir wird geholfen | B2 | passiv | ergaenzungen | LIVE → `/grammatik/lektion/akkusativ-dativ-im-passiv` |
 | — | `zwei-akkusative` | Zwei Akkusative und Kasus mit Bedeutungswechsel | دو Akkusativ و تغییر معنی با حالت | C1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/zwei-akkusative` |
-| — | `verb-praep` | Verben mit Präpositionen | افعال با حرف اضافه‌ی ثابت | B1·B2 | praepositionen | ergaenzungen | LIVE → `/verb-praep/grammar` |
 | — | `praepositionen-cluster` | Präpositionen-Cluster (Verb/Adjektiv/Nomen) | فعل/صفت/اسم با حرف اضافه | B1·B2 | praepositionen | ergaenzungen | LIVE → `/praepositionen/grammar` |
 | — | `nvv` | Nomen-Verb-Verbindungen | ترکیب‌های اسم-فعل (NVV) | A2·B1·B2·C1 | wendungen | praedikat | LIVE → `/nvv/grammar` |
 | — | `redemittel-1010` | Redemittel (1010) | آموزش ردمیتل‌ها — ۱۱ الگوی جمله، لحن، همه‌ی ۹۴ بخش دک، نمونه‌متن‌ها (`redemittel_1010_grammar.json`, 2026-12-24) | A2·B1·B2·C1 | wendungen | sonstiges | LIVE → `/redemittel-1010/grammar` |
@@ -241,6 +240,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | Datum | Stufe | Änderung |
 |---|---|---|
 | 2026-12-25 | Ordner | Jede Lektion liegt in genau einem Ordner (`ordner` im Katalog, 54 Ordner); `thema` kommt vom Ordner, `reihe` entfällt; Nummer je Ordner und Niveau ab 1; Startseite je Lektion (`/grammatik/start/:slug`). |
+| 2026-12-26 | Struktur 2 | Deck «Verben mit Präpositionen»: 17 Lektionen A1–C1 mit je einem Niveau (15 neu, `praepositionalergaenzung` erweitert, alle in `verbergaenzungen.json`; `reflexiv-praepositionen` gemeinsam mit Reflexivverben); Eintrag `verb-praep` aufgelöst; Ordner `praepositionalergaenzung` heißt «Verben mit Präposition»; `/verb-praep/grammar` = `DeckGrammatikScreen`. |
 | 2026-12-26 | Struktur 2 | Deck «Positionsverben»: 12 Lektionen A1–B2 mit je einem Niveau (11 neu, `wechselpraepositionen` erweitert; `praepositionen.json`, `verben-erweitert.json`); `/positionsverben/grammar` = `DeckGrammatikScreen`; beide früheren Mini-Quiz = Übungen. |
 | 2026-12-26 | Struktur 2 | Deck «Modalverben»: 19 Lektionen A1–C2 mit je einem Niveau (17 neu, `modalverben` und `modalverben-vertiefung` erweitert, alle in `verben-erweitert.json`); `/modalverben/grammar` = `DeckGrammatikScreen`; beide früheren Mini-Quiz = Übungen. |
 | 2026-12-25 | Struktur 2 | Deck «Unregelmäßige Verben»: 13 Lektionen mit je einem Niveau (12 neu, `unregelmaessige-verben` erweitert, alle in `verben-erweitert.json`); `/unregelm-verben/grammar` = `DeckGrammatikScreen`; früheres Mini-Quiz = Übung in `ablaut-gruppen`. |

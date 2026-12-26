@@ -203,6 +203,7 @@ void main() {
         'assets/data/unregelm_verb_grammar.json',
         'assets/data/modalverben_grammar.json',
         'assets/data/positionsverben_grammar.json',
+        'assets/data/verb_praep_grammar.json',
       };
       for (final d in dateien) {
         expect(wo(d), hasLength(nurQuelle.contains(d) ? 0 : 1), reason: d);

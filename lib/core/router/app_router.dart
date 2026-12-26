@@ -70,7 +70,6 @@ import '../../features/wortschatz/screens/word_detail_screen.dart';
 import '../../features/wortschatz/screens/wortschatz_home_screen.dart';
 import '../../features/konnektoren/screens/konnektoren_grammar_screen.dart';
 import '../../features/praepositionen/screens/praepositionen_grammar_screen.dart';
-import '../../features/verb_praep/screens/verb_praep_grammar_screen.dart';
 import '../../features/grammatik/screens/grammar_topic_screen.dart';
 import '../../features/vokabular/screens/wort_seite_screen.dart';
 import '../constants/app_routes.dart';
@@ -623,7 +622,9 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) => const VerbPraepGrammarScreen(),
+          builder: (ctx, state) => DeckGrammatikScreen(
+              deckId: 'verb_praep',
+              niveau: state.uri.queryParameters['niveau']),
         ),
         // Lukas 2026-12-07: das alte Quiz ist ersetzt durch die Prüfung nach
         // Lektionen (AppRoutes.lektionen).
