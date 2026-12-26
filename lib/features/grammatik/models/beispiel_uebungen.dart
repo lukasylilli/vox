@@ -262,7 +262,9 @@ abstract final class BeispielUebungen {
       a.meaningFa.trim() != b.meaningFa.trim() &&
       a.meaningEn.trim() != b.meaningEn.trim();
 
+  /// Ganze Mustertexte (mehrere Absätze) sind zum Lesen da, nie eine Übung.
   static bool _voll(GrammatikExample e) =>
+      !e.german.contains('\n') &&
       e.german.trim().isNotEmpty &&
       e.meaningFa.trim().isNotEmpty &&
       e.meaningEn.trim().isNotEmpty;

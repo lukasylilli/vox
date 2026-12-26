@@ -93,7 +93,11 @@ void main() {
         // Deck mit Lektionen im Katalog (Stufe 2): Ordner je Niveau statt
         // Kapitel — deck_grammatik_lektionen_test.dart.
         if (find.byType(DeckGrammatikScreen).evaluate().isNotEmpty) {
-          expect(find.byKey(const ValueKey('ordner_a2')), findsOneWidget);
+          // Prüfungs-Decks haben nur ihr eigenes Niveau (B2 oder C1).
+          expect(
+              ['a2', 'b2', 'c1'].any((n) =>
+                  find.byKey(ValueKey('ordner_$n')).evaluate().isNotEmpty),
+              isTrue);
           expect(tester.takeException(), isNull);
           return;
         }

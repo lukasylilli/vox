@@ -110,7 +110,7 @@ void main() {
       };
 
   group('Daten', () {
-    test('alle 1370 Übungen werden gelesen, keine fällt weg', () {
+    test('alle 1416 Übungen werden gelesen, keine fällt weg', () {
       // 336 (alte Quelle) + 6 (Buch-Lektion 1 → personalpronomen) + 3 (Buch-Lektion 2 → konjugation-praesens), L.6.
       // + 4 (adjektive-als-nomen, Vier Fälle Fall 4, 2026-11-15).
       // + 33 (modalverben, Übungen aus Lukas' PDF «Modalverben», 2026-12-15).
@@ -123,13 +123,13 @@ void main() {
       // + 159 (Deck Verben mit Präpositionen, 17 Lektionen, 2026-12-26).
       // + 122 (Deck Nomen · Verb · Adjektiv + Präposition, 12 neue Lektionen,
       //   2026-12-26).
-      expect(roh.length, 1370);
+      expect(roh.length, 1416);
       final fehlend = [
         for (var i = 0; i < roh.length; i++)
           if (uebungen[i] == null) roh[i]['id'],
       ];
       expect(fehlend, isEmpty, reason: 'nicht lesbar: $fehlend');
-      expect(gueltig.map((u) => u.schluessel).toSet().length, 1370,
+      expect(gueltig.map((u) => u.schluessel).toSet().length, 1416,
           reason: 'Lektion + id doppelt');
     });
 
@@ -154,7 +154,7 @@ void main() {
       // 1 transform; Dativ/Akkusativ (2026-12-25) 27 · 20 · 10 · 19 · 10;
       // Reflexivverben 27 · 18 · 11 · 19 · 8.
       int zahl(UebungsArt a) => gueltig.where((u) => u.art == a).length;
-      expect(zahl(UebungsArt.multipleChoice), 415);
+      expect(zahl(UebungsArt.multipleChoice), 461);
       expect(zahl(UebungsArt.fillBlank), 379);
       expect(zahl(UebungsArt.wordOrder), 192);
       expect(zahl(UebungsArt.transform), 233);
@@ -162,7 +162,7 @@ void main() {
     });
 
     test('jede Lektion hat genau ihre exerciseSlugs', () {
-      expect(lektionenRoh.length, 200);
+      expect(lektionenRoh.length, 240);
       for (final l in lektionenRoh) {
         final slug = l['slug'] as String;
         final erwartet = (l['exerciseSlugs'] as List).cast<String>();
@@ -315,10 +315,13 @@ void main() {
     test('je Beispielsatz genau eine Übung, jede Art kommt vor', () {
       for (final l in lektionen) {
         expect(l.examples, isNotEmpty, reason: l.slug);
-        expect(BeispielUebungen.anzahl(l), l.examples.length, reason: l.slug);
+        // Ganze Mustertexte (mehrere Absätze) sind zum Lesen, keine Übung.
+        final saetze =
+            l.examples.where((e) => !e.german.contains('\n')).length;
+        expect(BeispielUebungen.anzahl(l), saetze, reason: l.slug);
         for (final seed in const [1, 2, 3]) {
           final liste = BeispielUebungen.erzeuge(l, Random(seed));
-          expect(liste.length, l.examples.length, reason: l.slug);
+          expect(liste.length, saetze, reason: l.slug);
           expect(liste.map((u) => u.schluessel).toSet().length, liste.length,
               reason: '${l.slug}: doppelt');
           for (final u in liste) {

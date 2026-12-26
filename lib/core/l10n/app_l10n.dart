@@ -256,7 +256,6 @@ class AppL10n {
       // Grammar screen titles
       'oesd_b2_grammar_title'    : 'آموزش آزمون ÖSD B2',
       'oesd_c1_grammar_title'    : 'آموزش آزمون ÖSD C1',
-      'goethe_b2_grammar_title'  : 'آموزش آزمون Goethe B2',
       'gk_spezial': 'آموزش ویژه',
       'gk_abschnitte_n': '{n} بخش',
       'gk_niveau': 'سطح {n}',
@@ -1290,7 +1289,6 @@ class AppL10n {
       // Grammar screen titles
       'oesd_b2_grammar_title'    : 'ÖSD B2 exam guide',
       'oesd_c1_grammar_title'    : 'ÖSD C1 exam guide',
-      'goethe_b2_grammar_title'  : 'Goethe B2 exam guide',
       'gk_spezial': 'Special lessons',
       'gk_abschnitte_n': 'Sections: {n}',
       'gk_niveau': 'Level {n}',

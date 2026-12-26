@@ -2,17 +2,11 @@
 // geordnet, korrigiert und ergänzt — aber NICHTS gelöscht. Wächter: jede
 // deutsche Zeile des Wortlauts (docs/quellen/GOETHE_B2_SKRIPT.md) steht in
 // assets/data/redemittel_goethe_b2_grammar.json (als `de`, `original` oder
-// Überschrift `skript_titel`); Seite in fa und en ohne Fehler.
+// Überschrift `skript_titel`) und alles daraus in den Lektionen.
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vox/core/l10n/app_l10n.dart';
-import 'package:vox/features/grammatik/models/grammar_topic.dart';
-import 'package:vox/features/grammatik/screens/grammar_topic_screen.dart';
 import 'package:vox/features/grammatik/widgets/spezial_lektion.dart';
 
 String _norm(String s) =>
@@ -88,55 +82,39 @@ void main() {
     expect((roh['uebungen_thema'] as Map)['thema'], 'redemittel_goethe_b2');
   });
 
-  for (final sprache in const ['fa', 'en']) {
-    testWidgets('Seite: alle Abschnitte öffnen sich ($sprache)', (t) async {
-      t.view.physicalSize = const Size(390, 120000);
-      t.view.devicePixelRatio = 1.0;
-      addTearDown(t.view.reset);
-      final asset = grammarTopics['redemittel_goethe_b2']!.assetPath;
-      await t.pumpWidget(ProviderScope(
-        overrides: [
-          grammarTopicProvider(asset).overrideWith((ref) async =>
-              [for (final s in abschnitte) GrammarTopicSection.fromJson(s)]),
-          grammarTopicAufbauProvider(asset).overrideWith((ref) async => roh),
-          grammarTopicSpezialProvider(asset)
-              .overrideWith((ref) async => spezialLektionenLesen(roh)),
-        ],
-        child: MaterialApp(
-          locale: Locale(sprache),
-          supportedLocales: AppL10n.supportedLocales,
-          localizationsDelegates: const [
-            GlobalMaterialLocalizations.delegate,
-            GlobalWidgetsLocalizations.delegate,
-            GlobalCupertinoLocalizations.delegate,
-          ],
-          home: const GrammarTopicScreen(topicId: 'redemittel_goethe_b2'),
-        ),
-      ));
-      await t.pumpAndSettle();
-      // Kapitel (2026-12-24): die zugeklappten zuerst öffnen.
-      final kapitel = (roh['kapitel'] as List).cast<Map<String, dynamic>>();
-      for (final k in [
-        'spezial',
-        for (final k in kapitel.skip(1)) k['id'] as String,
-      ]) {
-        await t.tap(find
-            .descendant(
-                of: find.byKey(ValueKey('kapitel_$k')),
-                matching: find.byType(ListTile))
-            .first);
-        await t.pumpAndSettle();
-      }
-      expect(find.byType(SpezialLektion), findsNWidgets(2));
-      for (final s in abschnitte) {
-        final titel = find.text(s['title_$sprache'] as String);
-        expect(titel, findsOneWidget);
-        await t.tap(titel);
-        await t.pumpAndSettle();
-        expect(find.text(s['explanation_$sprache'] as String), findsOneWidget,
+  // Seit 2026-12-26 steht jedes Kapitel als Lektion im Bereich Grammatik
+  // (docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md); die Rohdatei wird nirgends
+  // mehr gezeigt. Jedes Redemittel, jedes Muster und jede Quizfrage ist dort.
+  test('jedes Kapitel des Skripts steht vollständig in den Lektionen', () {
+    final d = jsonDecode(
+        File('assets/data/grammatik/redemittel-goethe-b2.json')
+            .readAsStringSync()) as Map;
+    final lektionen = (d['lessons'] as List).cast<Map<String, dynamic>>();
+    final beispiele = {
+      for (final l in lektionen)
+        for (final e in (l['examples'] as List).cast<Map<String, dynamic>>())
+          (e['german'], e['meaningFA'], e['meaningEN']),
+    };
+    final fragen = {
+      for (final u in (d['exercises'] as List).cast<Map<String, dynamic>>())
+        if (u['type'] == 'multipleChoice')
+          (
+            u['promptDE'],
+            ((u['payload'] as Map)['options'] as List)[
+                (u['payload'] as Map)['correctIndex'] as int],
+          ),
+    };
+    final spezial = spezialLektionenLesen(roh);
+    expect(lektionen, hasLength(abschnitte.length + spezial.length));
+    for (final s in [...abschnitte, ...spezial]) {
+      for (final e in (s['examples'] as List).cast<Map<String, dynamic>>()) {
+        expect(beispiele, contains((e['de'], e['fa'], e['en'])),
             reason: '${s['section_id']}');
       }
-      expect(t.takeException(), isNull);
-    });
-  }
+      for (final f
+          in ((s['quiz'] as List?) ?? const []).cast<Map<String, dynamic>>()) {
+        expect(fragen, contains((f['de'], f['antwort'])));
+      }
+    }
+  });
 }

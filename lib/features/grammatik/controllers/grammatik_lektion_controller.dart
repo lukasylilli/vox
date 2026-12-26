@@ -35,6 +35,8 @@ const grammatikContentFiles = <String>[
   'assets/data/grammatik/satzlehre-grundlagen.json',
   'assets/data/grammatik/nebensaetze-semantisch.json',
   'assets/data/grammatik/temporalsaetze.json',
+  // Skripte der Prüfungs-Decks: je Kapitel eine Lektion (2026-12-26).
+  'assets/data/grammatik/redemittel-goethe-b2.json',
 ];
 
 /// slug → GrammatikLektion (aus allen Content-Dateien gemerged).

@@ -675,8 +675,9 @@ final appRouter = GoRouter(
       routes : [
         GoRoute(
           path   : 'grammar',
-          builder: (ctx, _) =>
-              const GrammarTopicScreen(topicId: 'redemittel_goethe_b2'),
+          builder: (ctx, state) => DeckGrammatikScreen(
+              deckId: 'goethe_b2',
+              niveau: state.uri.queryParameters['niveau']),
         ),
         GoRoute(
           // Lukas 2026-12-17: das alte Quiz ist in der EINEN Sammlung
