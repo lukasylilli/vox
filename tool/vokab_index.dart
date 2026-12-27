@@ -133,7 +133,8 @@ void main() {
   final byId = {for (final k in vokabIndexLesen(index)) k['id'] as String: k};
   final tabelle = uebungTabelleBerechnen(byId);
   Directory(uebungTabelleOrdner).createSync(recursive: true);
-  File(uebungTabelleDatei).writeAsStringSync(uebungTabelleSchreiben(tabelle));
+  File(uebungTabelleDatei).writeAsStringSync(
+      uebungTabelleSchreiben(tabelle, uebungFrageThemenBerechnen(tabelle, byId)));
   stdout.writeln('Übungstabelle: ${tabelle.length} Karten → $uebungTabelleDatei');
 
   // Gebeugte Formen → Karten (Wort-Popup: «aalartige» ⇒ «aalartig»).

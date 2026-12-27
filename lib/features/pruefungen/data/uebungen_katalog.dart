@@ -35,6 +35,7 @@ import '../../leitner/data/uebung_fragen.dart';
 import '../../leitner/data/uebung_tabelle.dart';
 import 'feste_uebungen.dart';
 import 'uebung_einordnung.dart';
+import 'uebung_themen.dart';
 
 /// Eine Übung der Sammlung.
 typedef UebungEintrag = ({
@@ -135,7 +136,8 @@ class UebungenKatalog {
   /// Grammatik-Lektion.
   final Map<String, Set<String>> _festeDecks;
 
-  /// Schlüssel (Karte / feste Übung) → Themen bzw. Prüfungen.
+  /// Feste Übung bzw. `wortId|übung` → Themen (was die Übung übt —
+  /// uebung_themen.dart); Karte bzw. feste Übung → Prüfungen.
   final Map<String, Set<String>> _themen;
   final Map<String, Set<String>> _pruefungen;
 
@@ -146,12 +148,15 @@ class UebungenKatalog {
   late final List<List<List<String>>> _werte = () {
     final je = <String, List<List<String>>>{}; // Schlüssel|Niveau
     final art = <String, ({List<String> art, List<String> form})>{};
+    final themen = Map<Set<String>, List<String>>.identity();
     return [
       for (final e in eintraege)
         () {
           final kopf = je['${e.schluessel}|${e.niveau}'] ??= [
             for (final b in UebungenBereich.values)
-              b == UebungenBereich.art || b == UebungenBereich.form
+              b == UebungenBereich.art ||
+                      b == UebungenBereich.form ||
+                      b == UebungenBereich.thema
                   ? const <String>[]
                   : uebungWerte(e, this, b).toList(growable: false),
           ];
@@ -164,6 +169,9 @@ class UebungenKatalog {
               switch (b) {
                 UebungenBereich.art => a.art,
                 UebungenBereich.form => a.form,
+                UebungenBereich.thema =>
+                  themen[themenVon(e)] ??=
+                      themenVon(e).toList(growable: false),
                 _ => kopf[b.index],
               },
           ];
@@ -183,7 +191,11 @@ class UebungenKatalog {
       (e.istFest ? _festeDecks[e.fest] : decksJeWort[e.wortId]) ?? const {};
 
   /// Themen (Dativ, Nebensatz …) von [e].
-  Set<String> themenVon(UebungEintrag e) => _themen[e.schluessel] ?? const {};
+  Set<String> themenVon(UebungEintrag e) =>
+      _themen[_themaSchluessel(e)] ?? const {};
+
+  static String _themaSchluessel(UebungEintrag e) =>
+      e.istFest ? e.fest : '${e.wortId}|${e.uebung}';
 
   /// Prüfungen (`oesd`, `goethe`) von [e].
   Set<String> pruefungenVon(UebungEintrag e) =>
@@ -301,13 +313,15 @@ class UebungenKatalog {
 /// entfernt: `konnektoren`) und den festen Übungen ([feste], in der
 /// Reihenfolge ihrer Quellen).
 /// [tabelle] = beim Bauen berechnete Übungsarten (uebung_tabelle.dart);
-/// ohne sie wird je Karte gerechnet (Tests, Werkzeuge).
+/// ohne sie wird je Karte gerechnet (Tests, Werkzeuge). [frageThemen] aus
+/// derselben Datei.
 UebungenKatalog uebungenKatalogBerechnen({
   required StandardDecks std,
   required Map<String, Map<String, dynamic>> byId,
   Iterable<StandardBuch> buecher = const [],
   Iterable<FesteUebungEingabe> feste = const [],
   UebungTabelle? tabelle,
+  UebungFrageThemen frageThemen = const {},
   UebungenEinordnung einordnung = const UebungenEinordnung(),
 }) {
   final woerter = <UebungEintrag>[];
@@ -435,13 +449,14 @@ UebungenKatalog uebungenKatalogBerechnen({
       if (rang.containsKey(w)) (decks[w] ??= {}).add(b.id);
     }
   }
+  // Gleiche Themen teilen sich eine Menge (~59.000 Wort-Übungen).
+  final gleich = <String, Set<String>>{};
   for (final e in woerter) {
-    if (themen.containsKey(e.wortId)) continue;
+    final t = uebungThemen(e.uebung, byId[e.wortId],
+        frageThemen[e.wortId]?[e.uebung] ?? const []);
+    themen['${e.wortId}|${e.uebung}'] = gleich[t.join(',')] ??= t;
+    if (pruefungen.containsKey(e.wortId)) continue;
     final d = decks[e.wortId] ?? const <String>{};
-    themen[e.wortId] = {
-      for (final x in d) ...?einordnung.deckThemen[x],
-      ...kasusThemen(byId[e.wortId]),
-    };
     pruefungen[e.wortId] = {
       for (final x in d) ...?einordnung.deckPruefungen[x],
     };

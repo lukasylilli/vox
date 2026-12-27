@@ -9,7 +9,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../data/feste_uebungen.dart';
 import 'feste_uebungen_controller.dart';
 import '../../leitner/controllers/leitner_controller.dart'
-    show standardDecksProvider, uebungTabelleProvider;
+    show standardDecksProvider, uebungFrageThemenProvider, uebungTabelleProvider;
 import '../../leitner/data/standard_decks.dart' show istUebungenDeck;
 import '../../leitner/data/uebung_fragen.dart' show uebungenDeckNiveau;
 import '../../auswendiglernen/data/auswendig_decks.dart';
@@ -34,6 +34,7 @@ final uebungenKatalogProvider = FutureProvider<UebungenKatalog>((ref) async {
     std: std,
     byId: byId,
     tabelle: await ref.watch(uebungTabelleProvider.future),
+    frageThemen: await ref.watch(uebungFrageThemenProvider.future),
     buecher: [for (final b in buecher) (id: b.id, name: b.name, woerter: b.karten)],
     feste: [for (final f in feste.values) f.eingabe],
     einordnung: UebungenEinordnung(

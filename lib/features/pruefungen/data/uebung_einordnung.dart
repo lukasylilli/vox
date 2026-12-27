@@ -1,10 +1,10 @@
 // FILE: lib/features/pruefungen/data/uebung_einordnung.dart
 // PHASE: Struktur Grammatik/Übungen, Stufe 1 (Lukas 2026-12-25,
 //        docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md)
-// PURPOSE: Einordnung einer Übung für die Filter «Antwortform», «Bereich»
-//          und «Thema» von Prüfungen::Übungen. Reines Dart.
+// PURPOSE: Einordnung einer Übung für die Filter «Antwortform» und «Bereich»
+//          von Prüfungen::Übungen (Thema: uebung_themen.dart). Reines Dart.
 //          Antwortform: steht je Übungsart FEST (jede Karte einer Art hat
-//          dieselbe Form) — Wächter: test/uebung_einordnung_test.dart prüft
+//          dieselbe Form) — Wächter: test/struktur_grammatik_uebungen_test.dart prüft
 //          diese Listen an den echten Karten. Neue Übungsart ⇒ hier eintragen,
 //          wenn sie nicht «Auswahl» ist.
 
@@ -55,16 +55,3 @@ UebungForm uebungFormVon(String uebung) => uebungenOrdnen.contains(uebung)
     : uebungenGetippt.contains(uebung)
         ? UebungForm.tippen
         : UebungForm.wahl;
-
-/// Themen, die die KARTE selbst nennt: der Kasus ihres Verbs oder ihrer
-/// Präposition (ids aus `schlagwoerter` in grammatik_katalog.json).
-Set<String> kasusThemen(Map<String, dynamic>? karte) {
-  final kasus = [
-    (karte?['praep_karte'] as Map?)?['kasus'],
-    (karte?['kasus_karte'] as Map?)?['typ'],
-  ].whereType<String>().join(' ');
-  return {
-    for (final k in const ['akkusativ', 'dativ', 'genitiv'])
-      if (kasus.contains(k)) k,
-  };
-}

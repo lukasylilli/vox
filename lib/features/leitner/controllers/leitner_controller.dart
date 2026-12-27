@@ -313,6 +313,11 @@ final uebungTabelleProvider = FutureProvider<UebungTabelle>((ref) async =>
     uebungTabelleLesen(
         await rootBundle.loadString(uebungTabelleDatei, cache: false)));
 
+/// Themen, die in den Aufgaben stehen (gefragte Zeit …) — dieselbe Datei.
+final uebungFrageThemenProvider = FutureProvider<UebungFrageThemen>(
+    (ref) async => uebungFrageThemenLesen(
+        await rootBundle.loadString(uebungTabelleDatei, cache: false)));
+
 /// Welche Standard-Decks es gibt und ihre Wörter — aus denselben Daten wie
 /// der Filter von «Alle Wörter» (leitner/data/standard_decks.dart).
 final standardDecksProvider = FutureProvider<StandardDecks>((ref) async {
