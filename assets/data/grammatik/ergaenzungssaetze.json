@@ -16,17 +16,16 @@
    "titleFA": "جملات متممی با «dass»",
    "titleEN": "Dass-Clauses",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "ergaenzungssaetze",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Wann kommt «dass»?",
+     "headingFA": "کی dass می‌آید؟",
+     "headingEN": "When do you use dass?",
      "bodyDE": "'dass'-Sätze sind Nebensätze, die als Objekt- oder Subjektergänzung dienen, oft nach Verben wie 'glauben', 'wissen', 'denken', 'hoffen'. Das konjugierte Verb steht am Ende des Nebensatzes.",
      "teile": [
       {
@@ -46,6 +45,100 @@
       {
        "fa": "قبل از dass همیشه ویرگول می‌آید.",
        "en": "There is always a comma before dass."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Das Verb steht ganz am Ende",
+     "headingFA": "فعل آخر آخر می‌رود",
+     "headingEN": "The verb goes to the very end",
+     "bodyDE": "Nach «dass» kommt zuerst das Subjekt, das konjugierte Verb steht am Ende. Trennbare Verben bleiben zusammen: …, dass er anruft. Beim Perfekt steht haben oder sein ganz am Ende.",
+     "teile": [
+      {
+       "fa": "جمله‌ی ساده را با جمله‌ی dass مقایسه کن:",
+       "en": "Compare the simple sentence with the dass clause:"
+      },
+      {
+       "de": "Er **kommt** heute.",
+       "fa": "او امروز می‌آید.",
+       "en": "He is coming today."
+      },
+      {
+       "de": "Ich weiß, dass er heute **kommt**.",
+       "fa": "می‌دانم که امروز می‌آید.",
+       "en": "I know that he is coming today."
+      },
+      {
+       "fa": "فعل جداشدنی دوباره به هم می‌چسبد:",
+       "en": "A separable verb is joined up again:"
+      },
+      {
+       "de": "Sie sagt, dass der Kurs um neun **anfängt**.",
+       "fa": "می‌گوید که کلاس ساعت نه شروع می‌شود.",
+       "en": "She says that the class starts at nine."
+      },
+      {
+       "fa": "در Perfekt فعل کمکی آخر می‌آید:",
+       "en": "In the Perfekt the auxiliary comes last:"
+      },
+      {
+       "de": "Ich glaube, dass sie schon gegessen **hat**.",
+       "fa": "فکر می‌کنم غذا خورده است.",
+       "en": "I think that she has already eaten."
+      },
+      {
+       "de": "Ich glaube, dass sie hat schon gegessen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Diese Ausdrücke kommen oft vor «dass»",
+     "headingFA": "این عبارت‌ها اغلب قبل از dass می‌آیند",
+     "headingEN": "These expressions often come before dass",
+     "bodyDE": "Man braucht «dass» nach Verben für Denken, Sagen und Fühlen und nach «Es ist» + Adjektiv: Es ist schön, dass … Es tut mir leid, dass …",
+     "teile": [
+      {
+       "fa": "این‌ها را یکجا حفظ کن:",
+       "en": "Learn these as a unit:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "Ich denke, dass …",
+         "fa": "فکر می‌کنم که",
+         "en": "I think that"
+        },
+        {
+         "de": "Ich hoffe, dass …",
+         "fa": "امیدوارم که",
+         "en": "I hope that"
+        },
+        {
+         "de": "Es ist schön, dass …",
+         "fa": "چه خوب است که",
+         "en": "It is nice that"
+        },
+        {
+         "de": "Es tut mir leid, dass …",
+         "fa": "متأسفم که",
+         "en": "I am sorry that"
+        }
+       ]
+      },
+      {
+       "de": "Es ist schön, **dass** du da bist.",
+       "fa": "چه خوب که اینجایی.",
+       "en": "It's nice that you're here."
+      },
+      {
+       "de": "Es tut mir leid, **dass** ich zu spät komme.",
+       "fa": "ببخشید که دیر می‌آیم.",
+       "en": "I'm sorry that I'm late."
       }
      ]
     }
@@ -88,8 +181,51 @@
      "meaningEN": "The boss says that the project has priority."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vom Hauptsatz zum dass-Satz",
+     "titleFA": "از جمله‌ی اصلی به جمله‌ی dass",
+     "titleEN": "From main clause to dass clause",
+     "style": "simple",
+     "columns": [
+      "Hauptsatz",
+      "dass-Satz"
+     ],
+     "rows": [
+      {
+       "rowLabel": "einfaches Verb",
+       "cells": [
+        "Er wohnt hier.",
+        "…, dass er hier wohnt."
+       ]
+      },
+      {
+       "rowLabel": "trennbares Verb",
+       "cells": [
+        "Er ruft an.",
+        "…, dass er anruft."
+       ]
+      },
+      {
+       "rowLabel": "Modalverb",
+       "cells": [
+        "Er muss arbeiten.",
+        "…, dass er arbeiten muss."
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "Er hat gewartet.",
+        "…, dass er gewartet hat."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "dass-saetze-genauer",
     "infinitivsaetze",
     "indirekte-fragesaetze"
    ],
@@ -97,7 +233,212 @@
     "ex-dass-1",
     "ex-dass-2",
     "ex-dass-3",
-    "ex-dass-4"
+    "ex-dass-4",
+    "ex-dass-5",
+    "ex-dass-6",
+    "ex-dass-7",
+    "ex-dass-8"
+   ]
+  },
+  {
+   "id": "dass-saetze-genauer",
+   "slug": "dass-saetze-genauer",
+   "titleDE": "Dass du da bist, freut mich: dass-Sätze genauer",
+   "titleFA": "جمله‌ی dass دقیق‌تر: اول جمله، با es، بدون dass",
+   "titleEN": "dass clauses in detail: at the start, with es, without dass",
+   "levels": [
+    "B1"
+   ],
+   "category": "ergaenzungssaetze",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Der dass-Satz am Anfang",
+     "headingFA": "جمله‌ی dass در اول جمله",
+     "headingEN": "The dass clause at the start",
+     "bodyDE": "Der dass-Satz kann vorne stehen. Er besetzt dann die Position 1, und nach dem Komma kommt sofort das Verb des Hauptsatzes: Dass du kommst, freut mich.",
+     "teile": [
+      {
+       "fa": "جمله‌ی dass جای اول را پر می‌کند. بعد از ویرگول بلافاصله فعل جمله‌ی اصلی می‌آید:",
+       "en": "The dass clause fills the first position. The verb of the main clause comes right after the comma:"
+      },
+      {
+       "de": "**Dass du da bist**, freut mich.",
+       "fa": "از اینکه اینجایی خوشحالم.",
+       "en": "I'm glad that you're here."
+      },
+      {
+       "de": "**Dass er lügt**, weiß jeder.",
+       "fa": "اینکه او دروغ می‌گوید را همه می‌دانند.",
+       "en": "Everybody knows that he is lying."
+      },
+      {
+       "de": "Dass er lügt, jeder weiß.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Das kleine «es» im Hauptsatz",
+     "headingFA": "کلمه‌ی کوچک es در جمله‌ی اصلی",
+     "headingEN": "The little es in the main clause",
+     "bodyDE": "Steht der dass-Satz hinten, vertritt «es» ihn oft im Hauptsatz: Es freut mich, dass … Steht der dass-Satz vorne, fällt «es» weg.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی es جای خالی را نگه می‌دارد تا جمله‌ی dass برسد:",
+       "en": "The word es holds the place until the dass clause arrives:"
+      },
+      {
+       "de": "**Es** stört mich, dass du immer zu spät kommst.",
+       "fa": "آزارم می‌دهد که همیشه دیر می‌آیی.",
+       "en": "It bothers me that you're always late."
+      },
+      {
+       "fa": "وقتی جمله‌ی dass اول باشد، دیگر es لازم نیست:",
+       "en": "When the dass clause comes first, es is no longer needed:"
+      },
+      {
+       "de": "Dass du immer zu spät kommst, **stört** mich.",
+       "fa": "اینکه همیشه دیر می‌آیی آزارم می‌دهد.",
+       "en": "That you're always late bothers me."
+      },
+      {
+       "de": "Dass du immer zu spät kommst, es stört mich.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Ohne «dass»: Ich glaube, er kommt",
+     "headingFA": "بدون dass",
+     "headingEN": "Without dass",
+     "bodyDE": "Nach glauben, denken, finden, hoffen, sagen und meinen kann «dass» fehlen. Der zweite Satz hat dann die normale Wortstellung: Verb auf Position 2.",
+     "teile": [
+      {
+       "fa": "در گفتار بعد از این فعل‌ها اغلب dass نمی‌آید. آن وقت فعل دوباره جای دوم است:",
+       "en": "In speech, dass is often dropped after these verbs. The verb then goes back to second position:"
+      },
+      {
+       "de": "Ich glaube, er **ist** krank.",
+       "fa": "فکر کنم مریض است.",
+       "en": "I think he's ill."
+      },
+      {
+       "de": "Sie sagt, sie **hat** keine Zeit.",
+       "fa": "می‌گوید وقت ندارد.",
+       "en": "She says she has no time."
+      },
+      {
+       "fa": "اگر جمله‌ی اصلی منفی باشد، dass لازم است:",
+       "en": "If the main clause is negative, you need dass:"
+      },
+      {
+       "de": "Ich glaube nicht, **dass** er kommt.",
+       "fa": "فکر نمی‌کنم بیاید.",
+       "en": "I don't think he's coming."
+      },
+      {
+       "de": "Ich glaube nicht, er kommt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Dass die Wohnung so klein ist, war mir nicht klar.",
+     "meaningFA": "اینکه خانه این‌قدر کوچک است را نمی‌دانستم.",
+     "meaningEN": "I hadn't realised that the flat was so small."
+    },
+    {
+     "id": "ex-2",
+     "german": "Es wundert mich, dass niemand etwas gesagt hat.",
+     "meaningFA": "تعجب می‌کنم که هیچ‌کس چیزی نگفت.",
+     "meaningEN": "It surprises me that nobody said anything."
+    },
+    {
+     "id": "ex-3",
+     "german": "Dass man hier nicht parken darf, steht auf dem Schild.",
+     "meaningFA": "روی تابلو نوشته که اینجا نباید پارک کرد.",
+     "meaningEN": "The sign says that parking is not allowed here."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich finde, wir sollten jetzt gehen.",
+     "meaningFA": "به نظرم حالا باید برویم.",
+     "meaningEN": "I think we should go now."
+    },
+    {
+     "id": "ex-5",
+     "german": "Er meint, das Hotel war zu teuer.",
+     "meaningFA": "به نظر او هتل خیلی گران بود.",
+     "meaningEN": "He thinks the hotel was too expensive."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ich denke nicht, dass das eine gute Idee ist.",
+     "meaningFA": "فکر نمی‌کنم فکر خوبی باشد.",
+     "meaningEN": "I don't think that's a good idea."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Drei Formen, eine Bedeutung",
+     "titleFA": "سه شکل، یک معنی",
+     "titleEN": "Three forms, one meaning",
+     "style": "simple",
+     "columns": [
+      "Beispiel",
+      "Verb im zweiten Teil"
+     ],
+     "rows": [
+      {
+       "rowLabel": "dass-Satz hinten",
+       "cells": [
+        "Ich hoffe, dass du gewinnst.",
+        "am Ende"
+       ]
+      },
+      {
+       "rowLabel": "dass-Satz vorne",
+       "cells": [
+        "Dass du gewinnst, hoffe ich sehr.",
+        "gleich nach dem Komma"
+       ]
+      },
+      {
+       "rowLabel": "ohne dass",
+       "cells": [
+        "Ich hoffe, du gewinnst.",
+        "Position 2"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "dass-saetze"
+   ],
+   "exerciseSlugs": [
+    "ex-dass-saetze-genauer-1",
+    "ex-dass-saetze-genauer-2",
+    "ex-dass-saetze-genauer-3",
+    "ex-dass-saetze-genauer-4",
+    "ex-dass-saetze-genauer-5",
+    "ex-dass-saetze-genauer-6",
+    "ex-dass-saetze-genauer-7",
+    "ex-dass-saetze-genauer-8"
    ]
   },
   {
@@ -238,6 +579,7 @@
     }
    ],
    "relatedSlugs": [
+    "zu-dass",
     "dass-saetze"
    ],
    "exerciseSlugs": [
@@ -248,13 +590,12 @@
    ]
   },
   {
-   "id": "indirekte-fragesaetze",
-   "slug": "indirekte-fragesaetze",
-   "titleDE": "Indirekte Fragesätze",
-   "titleFA": "سؤالات غیرمستقیم",
-   "titleEN": "Indirect Questions",
+   "id": "zu-dass",
+   "slug": "zu-dass",
+   "titleDE": "zu oder dass? Wer macht was?",
+   "titleFA": "zu یا dass؟ چه کسی چه کاری می‌کند؟",
+   "titleEN": "zu or dass? Who does what?",
    "levels": [
-    "A2",
     "B1"
    ],
    "category": "ergaenzungssaetze",
@@ -262,9 +603,209 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Dieselbe Person: zu + Infinitiv",
+     "headingFA": "یک نفر: zu و مصدر",
+     "headingEN": "The same person: zu + infinitive",
+     "bodyDE": "Machen beide Verben dieselbe Person, nimmt man meistens «zu» + Infinitiv: Ich hoffe, ich gewinne. – Ich hoffe zu gewinnen. Das zweite Subjekt fällt weg.",
+     "teile": [
+      {
+       "fa": "از خودت بپرس: هر دو کار را یک نفر می‌کند؟",
+       "en": "Ask yourself: does the same person do both things?"
+      },
+      {
+       "de": "Ich hoffe, die Prüfung **zu bestehen**.",
+       "fa": "امیدوارم در امتحان قبول شوم.",
+       "en": "I hope to pass the exam."
+      },
+      {
+       "de": "Sie hat vergessen, mich **anzurufen**.",
+       "fa": "یادش رفته به من زنگ بزند.",
+       "en": "She forgot to call me."
+      },
+      {
+       "de": "Ich hoffe, die Prüfung bestehen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Zwei Personen: dass",
+     "headingFA": "دو نفر: dass",
+     "headingEN": "Two people: dass",
+     "bodyDE": "Machen die Verben verschiedene Personen, braucht man «dass» mit einem eigenen Subjekt: Ich hoffe, dass du gewinnst.",
+     "teile": [
+      {
+       "fa": "نفر دوم باید گفته شود، پس dass لازم است:",
+       "en": "The second person has to be named, so you need dass:"
+      },
+      {
+       "de": "Ich hoffe, **dass du** die Prüfung bestehst.",
+       "fa": "امیدوارم در امتحان قبول شوی.",
+       "en": "I hope that you pass the exam."
+      },
+      {
+       "de": "Wir freuen uns, **dass ihr** uns besucht.",
+       "fa": "خوشحالیم که به دیدنمان می‌آیید.",
+       "en": "We're glad that you're visiting us."
+      },
+      {
+       "de": "Ich hoffe, du die Prüfung zu bestehen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nach wollen und möchten: ohne zu oder mit dass",
+     "headingFA": "بعد از wollen و möchten",
+     "headingEN": "After wollen and möchten",
+     "bodyDE": "Nach Modalverben steht der Infinitiv ohne «zu»: Ich will schlafen. Soll eine andere Person etwas tun, braucht man «dass»: Ich will, dass du schläfst. Das ist anders als im Englischen.",
+     "teile": [
+      {
+       "fa": "خودم می‌خواهم انجام بدهم: مصدر بدون zu. از کس دیگری می‌خواهم: dass:",
+       "en": "I want to do it myself: infinitive without zu. I want someone else to do it: dass:"
+      },
+      {
+       "de": "Ich möchte heute **kochen**.",
+       "fa": "امروز می‌خواهم آشپزی کنم.",
+       "en": "I'd like to cook today."
+      },
+      {
+       "de": "Ich möchte, **dass du** heute kochst.",
+       "fa": "می‌خواهم امروز تو آشپزی کنی.",
+       "en": "I'd like you to cook today."
+      },
+      {
+       "de": "Ich möchte dich heute kochen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Willst du, **dass** ich bleibe?",
+       "fa": "می‌خواهی بمانم؟",
+       "en": "Do you want me to stay?"
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Er hat Angst, seinen Job zu verlieren.",
+     "meaningFA": "می‌ترسد کارش را از دست بدهد.",
+     "meaningEN": "He is afraid of losing his job."
+    },
+    {
+     "id": "ex-2",
+     "german": "Meine Mutter will, dass ich mehr schlafe.",
+     "meaningFA": "مادرم می‌خواهد بیشتر بخوابم.",
+     "meaningEN": "My mother wants me to sleep more."
+    },
+    {
+     "id": "ex-3",
+     "german": "Es ist schön, dich zu sehen.",
+     "meaningFA": "از دیدنت خوشحالم.",
+     "meaningEN": "It's nice to see you."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich habe keine Lust, heute auszugehen.",
+     "meaningFA": "امروز حوصله‌ی بیرون رفتن ندارم.",
+     "meaningEN": "I don't feel like going out today."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Arzt möchte, dass ich weniger arbeite.",
+     "meaningFA": "پزشک می‌خواهد کمتر کار کنم.",
+     "meaningEN": "The doctor wants me to work less."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir haben beschlossen, eine Wohnung zu kaufen.",
+     "meaningFA": "تصمیم گرفتیم خانه بخریم.",
+     "meaningEN": "We have decided to buy a flat."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "zu oder dass?",
+     "titleFA": "zu یا dass؟",
+     "titleEN": "zu or dass?",
+     "style": "simple",
+     "columns": [
+      "dieselbe Person",
+      "zwei Personen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "hoffen",
+       "cells": [
+        "Ich hoffe zu gewinnen.",
+        "Ich hoffe, dass er gewinnt."
+       ]
+      },
+      {
+       "rowLabel": "sich freuen",
+       "cells": [
+        "Ich freue mich, hier zu sein.",
+        "Ich freue mich, dass du hier bist."
+       ]
+      },
+      {
+       "rowLabel": "Angst haben",
+       "cells": [
+        "Ich habe Angst zu fallen.",
+        "Ich habe Angst, dass du fällst."
+       ]
+      },
+      {
+       "rowLabel": "wollen",
+       "cells": [
+        "Ich will gehen.",
+        "Ich will, dass du gehst."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "infinitivsaetze"
+   ],
+   "exerciseSlugs": [
+    "ex-zu-dass-1",
+    "ex-zu-dass-2",
+    "ex-zu-dass-3",
+    "ex-zu-dass-4",
+    "ex-zu-dass-5",
+    "ex-zu-dass-6",
+    "ex-zu-dass-7",
+    "ex-zu-dass-8"
+   ]
+  },
+  {
+   "id": "indirekte-fragesaetze",
+   "slug": "indirekte-fragesaetze",
+   "titleDE": "Indirekte Fragesätze",
+   "titleFA": "سؤالات غیرمستقیم",
+   "titleEN": "Indirect Questions",
+   "levels": [
+    "A2"
+   ],
+   "category": "ergaenzungssaetze",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Eine Frage im Satz",
+     "headingFA": "سؤالی داخل جمله",
+     "headingEN": "A question inside a sentence",
      "bodyDE": "Indirekte Fragesätze berichten eine Frage, ohne ein Fragezeichen zu benötigen. Bei W-Fragen wird das Fragewort beibehalten (wer, was, wann...); bei Ja/Nein-Fragen wird 'ob' verwendet. Das Verb steht am Ende.",
      "teile": [
       {
@@ -307,6 +848,64 @@
        "de": "Ich weiß nicht, **ob** er **kommt**.",
        "fa": "نمی‌دانم می‌آید یا نه.",
        "en": "I don't know whether he is coming."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "W-Wort oder «ob»?",
+     "headingFA": "کلمه‌ی پرسشی یا ob؟",
+     "headingEN": "Question word or ob?",
+     "bodyDE": "Hat die direkte Frage ein Fragewort, bleibt es: Wo wohnt er? – …, wo er wohnt. Kann man mit ja oder nein antworten, nimmt man «ob».",
+     "teile": [
+      {
+       "fa": "اول سؤال مستقیم را بساز. کلمه‌ی پرسشی دارد؟ همان را بگذار. ندارد؟ ob بگذار:",
+       "en": "First make the direct question. Does it have a question word? Keep it. If not, use ob:"
+      },
+      {
+       "de": "Weißt du, **wo** er wohnt?",
+       "fa": "می‌دانی کجا زندگی می‌کند؟",
+       "en": "Do you know where he lives?"
+      },
+      {
+       "de": "Weißt du, **ob** er hier wohnt?",
+       "fa": "می‌دانی اینجا زندگی می‌کند یا نه؟",
+       "en": "Do you know whether he lives here?"
+      },
+      {
+       "de": "Weißt du, dass er hier wohnt oder nicht?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Höflicher fragen",
+     "headingFA": "مؤدبانه‌تر پرسیدن",
+     "headingEN": "Asking more politely",
+     "bodyDE": "Mit einer Einleitung klingt eine Frage freundlicher: Können Sie mir sagen, …? Wissen Sie, …? Das Verb steht am Ende. Ist der erste Teil eine Frage, steht am Ende ein Fragezeichen.",
+     "teile": [
+      {
+       "fa": "از غریبه‌ها این‌طور بپرس:",
+       "en": "Ask strangers like this:"
+      },
+      {
+       "de": "**Können Sie mir sagen**, wo die Post ist?",
+       "fa": "می‌توانید بگویید پست کجاست؟",
+       "en": "Can you tell me where the post office is?"
+      },
+      {
+       "de": "**Wissen Sie**, wann der nächste Bus fährt?",
+       "fa": "می‌دانید اتوبوس بعدی کی می‌رود؟",
+       "en": "Do you know when the next bus leaves?"
+      },
+      {
+       "de": "Können Sie mir sagen, wo ist die Post?",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -377,13 +976,209 @@
     }
    ],
    "relatedSlugs": [
+    "indirekte-fragen-genauer",
     "dass-saetze"
    ],
    "exerciseSlugs": [
     "ex-indfr-1",
     "ex-indfr-2",
     "ex-indfr-3",
-    "ex-indfr-4"
+    "ex-indfr-4",
+    "ex-indfr-5",
+    "ex-indfr-6",
+    "ex-indfr-7",
+    "ex-indfr-8"
+   ]
+  },
+  {
+   "id": "indirekte-fragen-genauer",
+   "slug": "indirekte-fragen-genauer",
+   "titleDE": "…, mit wem er spricht: indirekte Fragen genauer",
+   "titleFA": "سؤال غیرمستقیم دقیق‌تر",
+   "titleEN": "Indirect questions in detail",
+   "levels": [
+    "B1"
+   ],
+   "category": "ergaenzungssaetze",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Die Präposition kommt mit",
+     "headingFA": "حرف اضافه هم می‌آید",
+     "headingEN": "The preposition comes along",
+     "bodyDE": "Gehört eine Präposition zur Frage, steht sie auch im Nebensatz vor dem Fragewort: Mit wem spricht er? – …, mit wem er spricht. Bei Sachen steht wo(r)-: …, worauf du wartest.",
+     "teile": [
+      {
+       "fa": "حرف اضافه قبل از کلمه‌ی پرسشی می‌ماند، نه آخر جمله:",
+       "en": "The preposition stays in front of the question word, not at the end:"
+      },
+      {
+       "de": "Ich weiß nicht, **mit wem** sie spricht.",
+       "fa": "نمی‌دانم با چه کسی حرف می‌زند.",
+       "en": "I don't know who she is talking to."
+      },
+      {
+       "de": "Sag mir, **worauf** du wartest.",
+       "fa": "بگو منتظر چه هستی.",
+       "en": "Tell me what you are waiting for."
+      },
+      {
+       "de": "Ich weiß nicht, wem sie mit spricht.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "ob oder wenn?",
+     "headingFA": "ob یا wenn؟",
+     "headingEN": "ob or wenn?",
+     "bodyDE": "«ob» heißt: ja oder nein, ich weiß es nicht. «wenn» nennt eine Bedingung oder eine Zeit. Im Englischen steht oft beides Mal «if».",
+     "teile": [
+      {
+       "fa": "در فارسی برای هر دو «اگر» می‌گوییم. اگر بتوانی «یا نه» اضافه کنی، ob درست است:",
+       "en": "English often uses if for both. If you can add «or not», you need ob:"
+      },
+      {
+       "de": "Ich weiß nicht, **ob** er kommt.",
+       "fa": "نمی‌دانم می‌آید یا نه.",
+       "en": "I don't know whether he is coming."
+      },
+      {
+       "de": "Ich freue mich, **wenn** er kommt.",
+       "fa": "اگر بیاید خوشحال می‌شوم.",
+       "en": "I'm happy if he comes."
+      },
+      {
+       "de": "Ich weiß nicht, wenn er kommt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Fragen weitergeben und offen lassen",
+     "headingFA": "نقل سؤال و سؤال باز",
+     "headingEN": "Reporting a question, leaving it open",
+     "bodyDE": "Beim Weitergeben ändert sich die Person: «Hast du Zeit?» – Er fragt, ob ich Zeit habe. Eine indirekte Frage kann auch vorne stehen: Ob das stimmt, weiß ich nicht.",
+     "teile": [
+      {
+       "fa": "وقتی سؤال کسی را نقل می‌کنی، ضمیر عوض می‌شود:",
+       "en": "When you report someone's question, the pronoun changes:"
+      },
+      {
+       "de": "«Hast **du** Zeit?», fragt er.",
+       "fa": "«وقت داری؟» را می‌پرسد.",
+       "en": "\"Do you have time?\" he asks."
+      },
+      {
+       "de": "Er fragt, ob **ich** Zeit habe.",
+       "fa": "می‌پرسد وقت دارم یا نه.",
+       "en": "He asks whether I have time."
+      },
+      {
+       "fa": "سؤال غیرمستقیم می‌تواند اول بیاید. بعد از ویرگول فعل می‌آید:",
+       "en": "The indirect question can come first. The verb follows the comma:"
+      },
+      {
+       "de": "**Ob das stimmt**, weiß ich nicht.",
+       "fa": "نمی‌دانم درست است یا نه.",
+       "en": "I don't know whether that's true."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Niemand weiß, wofür er so viel Geld braucht.",
+     "meaningFA": "هیچ‌کس نمی‌داند این همه پول را برای چه می‌خواهد.",
+     "meaningEN": "Nobody knows what he needs so much money for."
+    },
+    {
+     "id": "ex-2",
+     "german": "Können Sie mir erklären, wie das funktioniert?",
+     "meaningFA": "می‌توانید توضیح بدهید چطور کار می‌کند؟",
+     "meaningEN": "Can you explain to me how this works?"
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Lehrerin fragt, ob wir alles verstanden haben.",
+     "meaningFA": "معلم می‌پرسد همه‌چیز را فهمیده‌ایم یا نه.",
+     "meaningEN": "The teacher asks whether we have understood everything."
+    },
+    {
+     "id": "ex-4",
+     "german": "Wann der Zug kommt, steht auf der Tafel.",
+     "meaningFA": "ساعت آمدن قطار روی تابلو نوشته شده است.",
+     "meaningEN": "The board says when the train is coming."
+    },
+    {
+     "id": "ex-5",
+     "german": "Mich interessiert, von wem du das gehört hast.",
+     "meaningFA": "برایم جالب است این را از چه کسی شنیده‌ای.",
+     "meaningEN": "I'm interested in who you heard that from."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ob wir am Sonntag wandern, hängt vom Wetter ab.",
+     "meaningFA": "اینکه یکشنبه کوه برویم یا نه به هوا بستگی دارد.",
+     "meaningEN": "Whether we go hiking on Sunday depends on the weather."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "ob, wenn, dass",
+     "titleFA": "ob، wenn، dass",
+     "titleEN": "ob, wenn, dass",
+     "style": "simple",
+     "columns": [
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ob",
+       "cells": [
+        "ja oder nein?",
+        "Ich frage, ob sie kommt."
+       ]
+      },
+      {
+       "rowLabel": "wenn",
+       "cells": [
+        "in diesem Fall, zu dieser Zeit",
+        "Ich koche, wenn sie kommt."
+       ]
+      },
+      {
+       "rowLabel": "dass",
+       "cells": [
+        "das ist so",
+        "Ich weiß, dass sie kommt."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "indirekte-fragesaetze"
+   ],
+   "exerciseSlugs": [
+    "ex-indirekte-fragen-genauer-1",
+    "ex-indirekte-fragen-genauer-2",
+    "ex-indirekte-fragen-genauer-3",
+    "ex-indirekte-fragen-genauer-4",
+    "ex-indirekte-fragen-genauer-5",
+    "ex-indirekte-fragen-genauer-6",
+    "ex-indirekte-fragen-genauer-7",
+    "ex-indirekte-fragen-genauer-8"
    ]
   }
  ],
@@ -488,6 +1283,320 @@
    ]
   },
   {
+   "id": "ex-dass-5",
+   "lessonSlug": "dass-saetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: می‌دانم که خیلی کار داری)",
+   "promptEN": "Complete with the correct form. (Meaning: I know that you have a lot to do)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich weiß, ___ du viel zu tun hast.",
+    "correctAnswer": "dass",
+    "alternatives": [
+     "das",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich weiß, dass du viel zu tun hast.",
+   "erklaerung": [
+    {
+     "de": "Ich weiß, dass du viel zu tun hast.",
+     "fa": "می‌دانم که خیلی کار داری.",
+     "en": "I know that you have a lot to do."
+    }
+   ]
+  },
+  {
+   "id": "ex-dass-6",
+   "lessonSlug": "dass-saetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: می‌گوید قطار الان حرکت می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: She says that the train is about to leave)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie sagt, dass der Zug gleich ___.",
+    "correctAnswer": "abfährt",
+    "alternatives": [
+     "fährt ab",
+     "abfahren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie sagt, dass der Zug gleich abfährt.",
+   "erklaerung": [
+    {
+     "de": "Sie sagt, dass der Zug gleich abfährt.",
+     "fa": "می‌گوید قطار الان حرکت می‌کند.",
+     "en": "She says that the train is about to leave."
+    }
+   ]
+  },
+  {
+   "id": "ex-dass-7",
+   "lessonSlug": "dass-saetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat keine Zeit.",
+    "instructionDE": "Beginne mit 'Ich glaube, dass'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Ich glaube, dass» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Ich glaube, dass'. Write the whole sentence.",
+    "correctAnswer": "Ich glaube, dass er keine Zeit hat."
+   },
+   "explanationAfterAnswerDE": "Ich glaube, dass er keine Zeit hat.",
+   "erklaerung": [
+    {
+     "de": "Ich glaube, dass er keine Zeit hat.",
+     "fa": "فکر می‌کنم وقت ندارد.",
+     "en": "I think that he has no time."
+    }
+   ]
+  },
+  {
+   "id": "ex-dass-8",
+   "lessonSlug": "dass-saetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: حیف که باید بروید)",
+   "promptEN": "Form a correct sentence. (Meaning: It's a pity that you have to go already)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "schade",
+     "ihr",
+     "dass",
+     "schon",
+     "Es",
+     "gehen",
+     "ist",
+     "müsst"
+    ],
+    "correctSentence": "Es ist schade, dass ihr schon gehen müsst."
+   },
+   "explanationAfterAnswerDE": "Es ist schade, dass ihr schon gehen müsst.",
+   "erklaerung": [
+    {
+     "de": "Es ist schade, dass ihr schon gehen müsst.",
+     "fa": "حیف که باید بروید.",
+     "en": "It's a pity that you have to go already."
+    }
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-genauer-1",
+   "lessonSlug": "dass-saetze-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Dass sie die Prüfung bestanden hat, ___ uns alle.",
+   "promptFA": "قبولی او در امتحان همه‌ی ما را خوشحال می‌کند. کدام درست است؟",
+   "promptEN": "We are all happy that she passed the exam. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das freut",
+     "freuen",
+     "freut",
+     "es freut"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "…, freut uns alle",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "…, freut uns alle",
+       "fa": "جمله‌ی dass اول است: بعد از ویرگول فقط فعل",
+       "en": "the dass clause comes first: only the verb after the comma"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-genauer-2",
+   "lessonSlug": "dass-saetze-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خوشحالم که از هدیه خوشت می‌آید)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm glad that you like the present)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ freut mich, dass dir das Geschenk gefällt.",
+    "correctAnswer": "Es",
+    "alternatives": [
+     "Das ist",
+     "Er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es freut mich, dass dir das Geschenk gefällt.",
+   "erklaerung": [
+    {
+     "de": "Es freut mich, dass dir das Geschenk gefällt.",
+     "fa": "خوشحالم که از هدیه خوشت می‌آید.",
+     "en": "I'm glad that you like the present."
+    }
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-genauer-3",
+   "lessonSlug": "dass-saetze-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خیلی خوب است که کمکم می‌کنی)",
+   "promptEN": "Complete with the correct form. (Meaning: I think it's great that you're helping me)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dass du mir hilfst, ___ ich toll.",
+    "correctAnswer": "finde",
+    "alternatives": [
+     "findet",
+     "es finde"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dass du mir hilfst, finde ich toll.",
+   "erklaerung": [
+    {
+     "de": "Dass du mir hilfst, finde ich toll.",
+     "fa": "خیلی خوب است که کمکم می‌کنی.",
+     "en": "I think it's great that you're helping me."
+    }
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-genauer-4",
+   "lessonSlug": "dass-saetze-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امیدوارم زود دوباره وقت داشته باشی)",
+   "promptEN": "Complete with the correct form. (Meaning: I hope you'll have time again soon)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich hoffe, du ___ bald wieder Zeit.",
+    "correctAnswer": "hast",
+    "alternatives": [
+     "haben",
+     "dass"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich hoffe, du hast bald wieder Zeit.",
+   "erklaerung": [
+    {
+     "de": "Ich hoffe, du hast bald wieder Zeit.",
+     "fa": "امیدوارم زود دوباره وقت داشته باشی.",
+     "en": "I hope you'll have time again soon."
+    }
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-genauer-5",
+   "lessonSlug": "dass-saetze-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فکر نمی‌کنیم درست باشد)",
+   "promptEN": "Complete with the correct form. (Meaning: We don't think that's true)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir glauben nicht, ___ das stimmt.",
+    "correctAnswer": "dass",
+    "alternatives": [
+     "das",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir glauben nicht, dass das stimmt.",
+   "erklaerung": [
+    {
+     "de": "Wir glauben nicht, dass das stimmt.",
+     "fa": "فکر نمی‌کنیم درست باشد.",
+     "en": "We don't think that's true."
+    }
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-genauer-6",
+   "lessonSlug": "dass-saetze-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es stört mich, dass du rauchst.",
+    "instructionDE": "Beginne mit 'Dass'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Dass» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Dass'. Write the whole sentence.",
+    "correctAnswer": "Dass du rauchst, stört mich."
+   },
+   "explanationAfterAnswerDE": "Dass du rauchst, stört mich.",
+   "erklaerung": [
+    {
+     "de": "Dass du rauchst, stört mich.",
+     "fa": "اینکه سیگار می‌کشی آزارم می‌دهد.",
+     "en": "It bothers me that you smoke."
+    }
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-genauer-7",
+   "lessonSlug": "dass-saetze-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich denke, dass sie recht hat.",
+    "instructionDE": "Sag es ohne 'dass'. Schreib den ganzen Satz.",
+    "instructionFA": "بدون «dass» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it without 'dass'. Write the whole sentence.",
+    "correctAnswer": "Ich denke, sie hat recht."
+   },
+   "explanationAfterAnswerDE": "Ich denke, sie hat recht.",
+   "erklaerung": [
+    {
+     "de": "Ich denke, sie hat recht.",
+     "fa": "فکر می‌کنم حق با اوست.",
+     "en": "I think she's right."
+    }
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-genauer-8",
+   "lessonSlug": "dass-saetze-genauer",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Dass er kommt,",
+      "right": "freut uns."
+     },
+     {
+      "left": "Ich glaube, er",
+      "right": "kommt heute."
+     },
+     {
+      "left": "Ich glaube, dass er",
+      "right": "heute kommt."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Dass er kommt, – freut uns. · Ich glaube, er – kommt heute. · Ich glaube, dass er – heute kommt.",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
    "id": "ex-inf-1",
    "lessonSlug": "infinitivsaetze",
    "type": "multipleChoice",
@@ -584,6 +1693,214 @@
     {
      "fa": "«zu» بلافاصله قبل از مصدر در انتهای جمله می‌آید.",
      "en": "'zu' goes directly before the infinitive at the end."
+    }
+   ]
+  },
+  {
+   "id": "ex-zu-dass-1",
+   "lessonSlug": "zu-dass",
+   "type": "multipleChoice",
+   "promptDE": "Meine Chefin will, ___ früher komme.",
+   "promptFA": "رئیسم می‌خواهد زودتر بیایم. کدام درست است؟",
+   "promptEN": "My boss wants me to come earlier. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "dass mich",
+     "dass ich",
+     "mich zu",
+     "ich"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Sie will, dass ich komme.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Sie will, dass ich komme.",
+       "fa": "دو نفرند: او می‌خواهد، من می‌آیم",
+       "en": "two people: she wants, I come"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-zu-dass-2",
+   "lessonSlug": "zu-dass",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: سعی می‌کند سر وقت باشد)",
+   "promptEN": "Complete with the correct form. (Meaning: He tries to be on time)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er versucht, pünktlich ___ sein.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "dass",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er versucht, pünktlich zu sein.",
+   "erklaerung": [
+    {
+     "de": "Er versucht, pünktlich zu sein.",
+     "fa": "سعی می‌کند سر وقت باشد.",
+     "en": "He tries to be on time."
+    }
+   ]
+  },
+  {
+   "id": "ex-zu-dass-3",
+   "lessonSlug": "zu-dass",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: می‌خواهم راستش را بگویی)",
+   "promptEN": "Complete with the correct form. (Meaning: I want you to tell the truth)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich möchte, ___ du die Wahrheit sagst.",
+    "correctAnswer": "dass",
+    "alternatives": [
+     "das",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich möchte, dass du die Wahrheit sagst.",
+   "erklaerung": [
+    {
+     "de": "Ich möchte, dass du die Wahrheit sagst.",
+     "fa": "می‌خواهم راستش را بگویی.",
+     "en": "I want you to tell the truth."
+    }
+   ]
+  },
+  {
+   "id": "ex-zu-dass-4",
+   "lessonSlug": "zu-dass",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: یادت بود پنجره را ببندی؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Did you remember to close the window?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du daran gedacht, das Fenster ___?",
+    "correctAnswer": "zuzumachen",
+    "alternatives": [
+     "zu zumachen",
+     "zumachen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hast du daran gedacht, das Fenster zuzumachen?",
+   "erklaerung": [
+    {
+     "de": "Hast du daran gedacht, das Fenster zuzumachen?",
+     "fa": "یادت بود پنجره را ببندی؟",
+     "en": "Did you remember to close the window?"
+    }
+   ]
+  },
+  {
+   "id": "ex-zu-dass-5",
+   "lessonSlug": "zu-dass",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امیدواریم به‌سلامت رسیده باشید)",
+   "promptEN": "Complete with the correct form. (Meaning: We hope that you have arrived safely)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir hoffen, dass ihr gut ___ seid.",
+    "correctAnswer": "angekommen",
+    "alternatives": [
+     "anzukommen",
+     "ankommen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir hoffen, dass ihr gut angekommen seid.",
+   "erklaerung": [
+    {
+     "de": "Wir hoffen, dass ihr gut angekommen seid.",
+     "fa": "امیدواریم به‌سلامت رسیده باشید.",
+     "en": "We hope that you have arrived safely."
+    }
+   ]
+  },
+  {
+   "id": "ex-zu-dass-6",
+   "lessonSlug": "zu-dass",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich hoffe, dass ich dich bald sehe.",
+    "instructionDE": "Sag es mit 'zu'. Schreib den ganzen Satz.",
+    "instructionFA": "با «zu» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'zu'. Write the whole sentence.",
+    "correctAnswer": "Ich hoffe, dich bald zu sehen."
+   },
+   "explanationAfterAnswerDE": "Ich hoffe, dich bald zu sehen.",
+   "erklaerung": [
+    {
+     "de": "Ich hoffe, dich bald zu sehen.",
+     "fa": "امیدوارم زود ببینمت.",
+     "en": "I hope to see you soon."
+    }
+   ]
+  },
+  {
+   "id": "ex-zu-dass-7",
+   "lessonSlug": "zu-dass",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du räumst dein Zimmer auf.",
+    "instructionDE": "Beginne mit 'Ich will, dass'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Ich will, dass» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Ich will, dass'. Write the whole sentence.",
+    "correctAnswer": "Ich will, dass du dein Zimmer aufräumst."
+   },
+   "explanationAfterAnswerDE": "Ich will, dass du dein Zimmer aufräumst.",
+   "erklaerung": [
+    {
+     "de": "Ich will, dass du dein Zimmer aufräumst.",
+     "fa": "می‌خواهم اتاقت را مرتب کنی.",
+     "en": "I want you to tidy your room."
+    }
+   ]
+  },
+  {
+   "id": "ex-zu-dass-8",
+   "lessonSlug": "zu-dass",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: می‌ترسد تنها به خانه برود)",
+   "promptEN": "Form a correct sentence. (Meaning: She is afraid to go home alone)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Sie",
+     "allein",
+     "nach",
+     "Angst",
+     "hat",
+     "Hause",
+     "zu",
+     "gehen"
+    ],
+    "correctSentence": "Sie hat Angst, allein nach Hause zu gehen."
+   },
+   "explanationAfterAnswerDE": "Sie hat Angst, allein nach Hause zu gehen.",
+   "erklaerung": [
+    {
+     "de": "Sie hat Angst, allein nach Hause zu gehen.",
+     "fa": "می‌ترسد تنها به خانه برود.",
+     "en": "She is afraid to go home alone."
     }
    ]
   },
@@ -685,6 +2002,326 @@
     {
      "fa": "در «wo» کلمهٔ پرسشی حفظ می‌شود، فعل در انتها می‌آید.",
      "en": "With 'wo', the question word is kept, and the verb goes at the end."
+    }
+   ]
+  },
+  {
+   "id": "ex-indfr-5",
+   "lessonSlug": "indirekte-fragesaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: می‌دانی امروز پست باز است یا نه؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Do you know whether the post office is open today?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Weißt du, ___ die Post heute offen ist?",
+    "correctAnswer": "ob",
+    "alternatives": [
+     "wenn",
+     "denn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Weißt du, ob die Post heute offen ist?",
+   "erklaerung": [
+    {
+     "de": "Weißt du, ob die Post heute offen ist?",
+     "fa": "می‌دانی امروز پست باز است یا نه؟",
+     "en": "Do you know whether the post office is open today?"
+    }
+   ]
+  },
+  {
+   "id": "ex-indfr-6",
+   "lessonSlug": "indirekte-fragesaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: یادم نیست ماشین را کجا پارک کرده‌ام)",
+   "promptEN": "Complete with the correct form. (Meaning: I don't remember where I parked the car)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich weiß nicht mehr, wo ich das Auto geparkt ___.",
+    "correctAnswer": "habe",
+    "alternatives": [
+     "bin",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich weiß nicht mehr, wo ich das Auto geparkt habe.",
+   "erklaerung": [
+    {
+     "de": "Ich weiß nicht mehr, wo ich das Auto geparkt habe.",
+     "fa": "یادم نیست ماشین را کجا پارک کرده‌ام.",
+     "en": "I don't remember where I parked the car."
+    }
+   ]
+  },
+  {
+   "id": "ex-indfr-7",
+   "lessonSlug": "indirekte-fragesaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wo ist der Schlüssel?",
+    "instructionDE": "Beginne mit 'Weißt du,'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Weißt du,» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Weißt du,'. Write the whole sentence.",
+    "correctAnswer": "Weißt du, wo der Schlüssel ist?"
+   },
+   "explanationAfterAnswerDE": "Weißt du, wo der Schlüssel ist?",
+   "erklaerung": [
+    {
+     "de": "Weißt du, wo der Schlüssel ist?",
+     "fa": "می‌دانی کلید کجاست؟",
+     "en": "Do you know where the key is?"
+    }
+   ]
+  },
+  {
+   "id": "ex-indfr-8",
+   "lessonSlug": "indirekte-fragesaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: می‌توانید بگویید کلاس کی شروع می‌شود؟)",
+   "promptEN": "Form a correct sentence. (Meaning: Can you tell me when the course starts?)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Können",
+     "mir",
+     "sagen",
+     "beginnt",
+     "der",
+     "Sie",
+     "wann",
+     "Kurs"
+    ],
+    "correctSentence": "Können Sie mir sagen, wann der Kurs beginnt?"
+   },
+   "explanationAfterAnswerDE": "Können Sie mir sagen, wann der Kurs beginnt?",
+   "erklaerung": [
+    {
+     "de": "Können Sie mir sagen, wann der Kurs beginnt?",
+     "fa": "می‌توانید بگویید کلاس کی شروع می‌شود؟",
+     "en": "Can you tell me when the course starts?"
+    }
+   ]
+  },
+  {
+   "id": "ex-indirekte-fragen-genauer-1",
+   "lessonSlug": "indirekte-fragen-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Weißt du noch, ___ du dich gestern so geärgert hast?",
+   "promptFA": "یادت هست دیروز از چه چیزی این‌قدر عصبانی شدی؟",
+   "promptEN": "Do you remember what you were so annoyed about yesterday?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "über wen es",
+     "worüber",
+     "über was für",
+     "dass"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sich ärgern über",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sich ärgern über",
+       "fa": "über با چیز worüber می‌شود",
+       "en": "über with a thing becomes worüber"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-indirekte-fragen-genauer-2",
+   "lessonSlug": "indirekte-fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: نمی‌دانم فردا وقت دارم یا نه)",
+   "promptEN": "Complete with the correct form. (Meaning: I don't know whether I'll have time tomorrow)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich weiß nicht, ___ ich morgen Zeit habe.",
+    "correctAnswer": "ob",
+    "alternatives": [
+     "wenn",
+     "dass"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich weiß nicht, ob ich morgen Zeit habe.",
+   "erklaerung": [
+    {
+     "de": "Ich weiß nicht, ob ich morgen Zeit habe.",
+     "fa": "نمی‌دانم فردا وقت دارم یا نه.",
+     "en": "I don't know whether I'll have time tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-indirekte-fragen-genauer-3",
+   "lessonSlug": "indirekte-fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: لطفاً بگو با چه کسی تلفنی حرف زدی)",
+   "promptEN": "Complete with the correct form. (Meaning: Please tell me who you were on the phone with)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sag mir bitte, mit ___ du telefoniert hast.",
+    "correctAnswer": "wem",
+    "alternatives": [
+     "wen",
+     "wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sag mir bitte, mit wem du telefoniert hast.",
+   "erklaerung": [
+    {
+     "de": "Sag mir bitte, mit wem du telefoniert hast.",
+     "fa": "لطفاً بگو با چه کسی تلفنی حرف زدی.",
+     "en": "Please tell me who you were on the phone with."
+    }
+   ]
+  },
+  {
+   "id": "ex-indirekte-fragen-genauer-4",
+   "lessonSlug": "indirekte-fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: هیچ‌کس نمی‌داند این‌همه منتظر چیست)",
+   "promptEN": "Complete with the correct form. (Meaning: Nobody knows what he has been waiting for all this time)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Niemand weiß, ___ er so lange wartet.",
+    "correctAnswer": "worauf",
+    "alternatives": [
+     "wofür",
+     "woran"
+    ]
+   },
+   "explanationAfterAnswerDE": "Niemand weiß, worauf er so lange wartet.",
+   "erklaerung": [
+    {
+     "de": "Niemand weiß, worauf er so lange wartet.",
+     "fa": "هیچ‌کس نمی‌داند این‌همه منتظر چیست.",
+     "en": "Nobody knows what he has been waiting for all this time."
+    }
+   ]
+  },
+  {
+   "id": "ex-indirekte-fragen-genauer-5",
+   "lessonSlug": "indirekte-fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: نمی‌دانم مغازه باز است یا نه)",
+   "promptEN": "Complete with the correct form. (Meaning: I don't know whether the shop is open)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ob das Geschäft offen hat, ___ ich nicht.",
+    "correctAnswer": "weiß",
+    "alternatives": [
+     "wissen",
+     "weißt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ob das Geschäft offen hat, weiß ich nicht.",
+   "erklaerung": [
+    {
+     "de": "Ob das Geschäft offen hat, weiß ich nicht.",
+     "fa": "نمی‌دانم مغازه باز است یا نه.",
+     "en": "I don't know whether the shop is open."
+    }
+   ]
+  },
+  {
+   "id": "ex-indirekte-fragen-genauer-6",
+   "lessonSlug": "indirekte-fragen-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Von wem ist der Brief?",
+    "instructionDE": "Beginne mit 'Ich weiß nicht,'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Ich weiß nicht,» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Ich weiß nicht,'. Write the whole sentence.",
+    "correctAnswer": "Ich weiß nicht, von wem der Brief ist."
+   },
+   "explanationAfterAnswerDE": "Ich weiß nicht, von wem der Brief ist.",
+   "erklaerung": [
+    {
+     "de": "Ich weiß nicht, von wem der Brief ist.",
+     "fa": "نمی‌دانم نامه از طرف چه کسی است.",
+     "en": "I don't know who the letter is from."
+    }
+   ]
+  },
+  {
+   "id": "ex-indirekte-fragen-genauer-7",
+   "lessonSlug": "indirekte-fragen-genauer",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich frage mich,",
+      "right": "ob er kommt."
+     },
+     {
+      "left": "Ich freue mich,",
+      "right": "wenn er kommt."
+     },
+     {
+      "left": "Ich bin sicher,",
+      "right": "dass er kommt."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich frage mich, – ob er kommt. · Ich freue mich, – wenn er kommt. · Ich bin sicher, – dass er kommt.",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-indirekte-fragen-genauer-8",
+   "lessonSlug": "indirekte-fragen-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: می‌خواهد بداند پول را برای چه لازم داریم)",
+   "promptEN": "Form a correct sentence. (Meaning: He wants to know what we need the money for)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wir",
+     "brauchen",
+     "das",
+     "möchte",
+     "Er",
+     "wofür",
+     "wissen",
+     "Geld"
+    ],
+    "correctSentence": "Er möchte wissen, wofür wir das Geld brauchen."
+   },
+   "explanationAfterAnswerDE": "Er möchte wissen, wofür wir das Geld brauchen.",
+   "erklaerung": [
+    {
+     "de": "Er möchte wissen, wofür wir das Geld brauchen.",
+     "fa": "می‌خواهد بداند پول را برای چه لازم داریم.",
+     "en": "He wants to know what we need the money for."
     }
    ]
   }

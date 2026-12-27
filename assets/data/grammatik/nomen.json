@@ -2385,17 +2385,16 @@
    "titleFA": "اسم‌های مرکب",
    "titleEN": "Compound Nouns",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "nomen",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Zwei Wörter, ein Nomen",
+     "headingFA": "دو کلمه، یک اسم",
+     "headingEN": "Two words, one noun",
      "bodyDE": "Deutsche Komposita bestehen aus zwei oder mehr Wörtern, die zu einem Nomen zusammengesetzt werden. Das letzte Wort bestimmt Genus und Plural des gesamten Kompositums; oft wird ein Fugenelement (-s-, -n-, -e-) eingefügt.",
      "teile": [
       {
@@ -2445,6 +2444,67 @@
          "en": "with n: tram"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Von hinten lesen",
+     "headingFA": "از آخر بخوان",
+     "headingEN": "Read it from the end",
+     "bodyDE": "Das letzte Wort sagt, was es ist. Das erste Wort beschreibt es genauer: Eine Haustür ist eine Tür. Ein Türschloss ist ein Schloss.",
+     "teile": [
+      {
+       "fa": "معنی اصلی در کلمه‌ی آخر است. با جابه‌جا شدن کلمه‌ها، معنی هم عوض می‌شود:",
+       "en": "The main meaning is in the last word. If you swap the words, the meaning changes:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Kartoffelsalat",
+         "fa": "سالاد سیب‌زمینی: نوعی سالاد",
+         "en": "potato salad: a kind of salad"
+        },
+        {
+         "de": "die Salatkartoffel",
+         "fa": "سیب‌زمینی مخصوص سالاد: نوعی سیب‌زمینی",
+         "en": "salad potato: a kind of potato"
+        }
+       ]
+      },
+      {
+       "de": "Der **Kartoffelsalat** schmeckt gut.",
+       "fa": "سالاد سیب‌زمینی خوشمزه است.",
+       "en": "The potato salad tastes good."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Ein Wort, großgeschrieben",
+     "headingFA": "یک کلمه، با حرف بزرگ",
+     "headingEN": "One word with a capital letter",
+     "bodyDE": "Komposita schreibt man zusammen, mit einem großen Buchstaben am Anfang: die Zahnbürste. Beim Sprechen betont man das erste Wort.",
+     "teile": [
+      {
+       "fa": "در آلمانی بین دو کلمه فاصله نمی‌گذاریم:",
+       "en": "In German there is no space between the two words:"
+      },
+      {
+       "de": "Wo ist meine **Zahnbürste**?",
+       "fa": "مسواکم کجاست؟",
+       "en": "Where is my toothbrush?"
+      },
+      {
+       "de": "Wo ist meine Zahn Bürste?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Wir treffen uns an der **Bushaltestelle**.",
+       "fa": "در ایستگاه اتوبوس همدیگر را می‌بینیم.",
+       "en": "We're meeting at the bus stop."
       }
      ]
     }
@@ -2501,8 +2561,58 @@
      "meaningEN": "station + street → station street"
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Artikel vom letzten Wort",
+     "titleFA": "آرتیکل از کلمه‌ی آخر",
+     "titleEN": "The article comes from the last word",
+     "style": "simple",
+     "columns": [
+      "zweites Wort",
+      "Kompositum"
+     ],
+     "rows": [
+      {
+       "rowLabel": "der Kaffee",
+       "cells": [
+        "die Tasse",
+        "die Kaffeetasse"
+       ]
+      },
+      {
+       "rowLabel": "die Hand",
+       "cells": [
+        "der Schuh",
+        "der Handschuh"
+       ]
+      },
+      {
+       "rowLabel": "der Regen",
+       "cells": [
+        "der Schirm",
+        "der Regenschirm"
+       ]
+      },
+      {
+       "rowLabel": "der Winter",
+       "cells": [
+        "die Jacke",
+        "die Winterjacke"
+       ]
+      },
+      {
+       "rowLabel": "das Obst",
+       "cells": [
+        "der Salat",
+        "der Obstsalat"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "komposita-genauer",
     "genusbestimmung",
     "pluralbildung"
    ],
@@ -2510,7 +2620,240 @@
     "ex-komp-1",
     "ex-komp-2",
     "ex-komp-3",
-    "ex-komp-4"
+    "ex-komp-4",
+    "ex-komposita-5",
+    "ex-komposita-6",
+    "ex-komposita-7",
+    "ex-komposita-8"
+   ]
+  },
+  {
+   "id": "komposita-genauer",
+   "slug": "komposita-genauer",
+   "titleDE": "Schlafzimmer, Großstadt, Zeitungsartikel: Wie baut man Komposita?",
+   "titleFA": "اسم مرکب چطور ساخته می‌شود؟",
+   "titleEN": "How are compounds built?",
+   "levels": [
+    "B1"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Nicht nur Nomen: Verb und Adjektiv vorne",
+     "headingFA": "فقط اسم نیست: فعل و صفت در اول",
+     "headingEN": "Not only nouns: verbs and adjectives in front",
+     "bodyDE": "Vorne kann auch ein Verb stehen, meistens ohne -en: schlafen + das Zimmer = das Schlafzimmer. Oder ein Adjektiv ohne Endung: groß + die Stadt = die Großstadt.",
+     "teile": [
+      {
+       "fa": "از فعل فقط ریشه می‌ماند و صفت هیچ پایانه‌ای نمی‌گیرد:",
+       "en": "Only the stem of the verb is left, and the adjective takes no ending:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "schlafen + das Zimmer · das Schlafzimmer",
+         "fa": "اتاق خواب",
+         "en": "bedroom"
+        },
+        {
+         "de": "waschen + die Maschine · die Waschmaschine",
+         "fa": "ماشین لباس‌شویی",
+         "en": "washing machine"
+        },
+        {
+         "de": "groß + die Stadt · die Großstadt",
+         "fa": "شهر بزرگ",
+         "en": "big city"
+        }
+       ]
+      },
+      {
+       "de": "Unsere **Waschmaschine** ist kaputt.",
+       "fa": "ماشین لباس‌شویی ما خراب است.",
+       "en": "Our washing machine is broken."
+      },
+      {
+       "de": "Unsere Waschenmaschine ist kaputt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Das -s- in der Mitte",
+     "headingFA": "حرف -s- در وسط",
+     "headingEN": "The -s- in the middle",
+     "bodyDE": "Nach -ung, -heit, -keit, -schaft, -ion, -tät und -ling steht fast immer ein -s-: die Zeitung + der Artikel = der Zeitungsartikel. Auch nach Arbeit, Geburt und Verkehr steht oft -s-.",
+     "teile": [
+      {
+       "fa": "بعد از این پایانه‌ها تقریباً همیشه -s- می‌آید:",
+       "en": "After these endings there is almost always an -s-:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Wohnung · die Wohnungstür",
+         "fa": "درِ آپارتمان",
+         "en": "the door of the flat"
+        },
+        {
+         "de": "die Gesundheit · das Gesundheitsamt",
+         "fa": "اداره‌ی بهداشت",
+         "en": "the health authority"
+        },
+        {
+         "de": "die Station · die Stationsleitung",
+         "fa": "مدیریت بخش",
+         "en": "the ward management"
+        }
+       ]
+      },
+      {
+       "de": "Ich suche seit Mai eine neue Wohnung und lese jede **Wohnungsanzeige**.",
+       "fa": "از ماه مه دنبال خانه‌ام و هر آگهی خانه را می‌خوانم.",
+       "en": "I've been looking for a new flat since May and read every housing ad."
+      },
+      {
+       "fa": "این -s- جمع یا مالکیت نیست، فقط دو کلمه را به هم وصل می‌کند.",
+       "en": "This -s- is neither a plural nor a possessive; it only links the two words."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "-n-, -en-, -er- und der Bindestrich",
+     "headingFA": "-n-، -en-، -er- و خط تیره",
+     "headingEN": "-n-, -en-, -er- and the hyphen",
+     "bodyDE": "Viele Nomen auf -e bekommen -n-: die Straßenbahn, das Küchenfenster. Manche sehen aus wie ein Plural: das Kinderzimmer, das Wörterbuch. Bei Abkürzungen steht ein Bindestrich: die U-Bahn, der Lkw-Fahrer.",
+     "teile": [
+      {
+       "fa": "برای این‌ها قانون کاملی نیست. کلمه را همان‌طور که هست حفظ کن:",
+       "en": "There is no complete rule here. Learn the word as it is:"
+      },
+      {
+       "de": "Das **Kinderzimmer** ist neben dem **Küchenfenster**.",
+       "fa": "اتاق بچه‌ها کنار پنجره‌ی آشپزخانه است.",
+       "en": "The children's room is next to the kitchen window."
+      },
+      {
+       "de": "Die **U-Bahn** kommt in zwei Minuten.",
+       "fa": "مترو دو دقیقه‌ی دیگر می‌آید.",
+       "en": "The underground is coming in two minutes."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Rotwein steht im Kühlschrank.",
+     "meaningFA": "شراب قرمز در یخچال است.",
+     "meaningEN": "The red wine is in the fridge."
+    },
+    {
+     "id": "ex-2",
+     "german": "In der Großstadt ist das Leben teuer.",
+     "meaningFA": "زندگی در شهر بزرگ گران است.",
+     "meaningEN": "Life is expensive in a big city."
+    },
+    {
+     "id": "ex-3",
+     "german": "Vor der Fahrprüfung hatte sie große Prüfungsangst.",
+     "meaningFA": "قبل از امتحان رانندگی خیلی اضطراب امتحان داشت.",
+     "meaningEN": "She was very anxious before her driving test."
+    },
+    {
+     "id": "ex-4",
+     "german": "Wir brauchen eine Taschenlampe für den Keller.",
+     "meaningFA": "برای زیرزمین چراغ‌قوه لازم داریم.",
+     "meaningEN": "We need a torch for the cellar."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Kinderarzt hat heute bis vier Uhr geöffnet.",
+     "meaningFA": "پزشک اطفال امروز تا ساعت چهار باز است.",
+     "meaningEN": "The paediatrician is open until four today."
+    },
+    {
+     "id": "ex-6",
+     "german": "Der Geburtstagskuchen steht schon auf dem Tisch.",
+     "meaningFA": "کیک تولد روی میز است.",
+     "meaningEN": "The birthday cake is already on the table."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Was steht in der Mitte?",
+     "titleFA": "وسط کلمه چه می‌آید؟",
+     "titleEN": "What goes in the middle?",
+     "style": "simple",
+     "columns": [
+      "Teile",
+      "Kompositum"
+     ],
+     "rows": [
+      {
+       "rowLabel": "nichts",
+       "cells": [
+        "das Haus + die Tür",
+        "die Haustür"
+       ]
+      },
+      {
+       "rowLabel": "-s-",
+       "cells": [
+        "die Prüfung + die Angst",
+        "die Prüfungsangst"
+       ]
+      },
+      {
+       "rowLabel": "-n-",
+       "cells": [
+        "die Tasche + die Lampe",
+        "die Taschenlampe"
+       ]
+      },
+      {
+       "rowLabel": "-er-",
+       "cells": [
+        "das Kind + der Arzt",
+        "der Kinderarzt"
+       ]
+      },
+      {
+       "rowLabel": "Verb ohne -en",
+       "cells": [
+        "parken + der Platz",
+        "der Parkplatz"
+       ]
+      },
+      {
+       "rowLabel": "Adjektiv",
+       "cells": [
+        "rot + der Wein",
+        "der Rotwein"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "komposita"
+   ],
+   "exerciseSlugs": [
+    "ex-komposita-genauer-1",
+    "ex-komposita-genauer-2",
+    "ex-komposita-genauer-3",
+    "ex-komposita-genauer-4",
+    "ex-komposita-genauer-5",
+    "ex-komposita-genauer-6",
+    "ex-komposita-genauer-7",
+    "ex-komposita-genauer-8"
    ]
   },
   {
@@ -5235,6 +5578,347 @@
     {
      "fa": "«Arbeitsplatz» از عنصر پیوندی -s- استفاده می‌کند.",
      "en": "'Arbeitsplatz' uses the linking element -s-."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-5",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: یک چتر لازم دارم)",
+   "promptEN": "Complete with the correct form. (Meaning: I need an umbrella)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich brauche einen ___.",
+    "correctAnswer": "Regenschirm",
+    "alternatives": [
+     "Schirmregen",
+     "Regen Schirm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich brauche einen Regenschirm.",
+   "erklaerung": [
+    {
+     "de": "Ich brauche einen Regenschirm.",
+     "fa": "یک چتر لازم دارم.",
+     "en": "I need an umbrella."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-6",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فنجان قهوه شکسته است)",
+   "promptEN": "Complete with the correct form. (Meaning: The coffee cup is broken)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Kaffeetasse ist kaputt.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Der",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Kaffeetasse ist kaputt.",
+   "erklaerung": [
+    {
+     "de": "Die Kaffeetasse ist kaputt.",
+     "fa": "فنجان قهوه شکسته است.",
+     "en": "The coffee cup is broken."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-7",
+   "lessonSlug": "komposita",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Hand + der Schuh",
+      "right": "der Handschuh"
+     },
+     {
+      "left": "der Winter + die Jacke",
+      "right": "die Winterjacke"
+     },
+     {
+      "left": "das Obst + der Salat",
+      "right": "der Obstsalat"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "die Hand + der Schuh – der Handschuh · der Winter + die Jacke – die Winterjacke · das Obst + der Salat – der Obstsalat",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-8",
+   "lessonSlug": "komposita",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: سالاد سیب‌زمینی در یخچال است)",
+   "promptEN": "Form a correct sentence. (Meaning: The potato salad is already in the fridge)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Kühlschrank",
+     "schon",
+     "Kartoffelsalat",
+     "Der",
+     "steht",
+     "im"
+    ],
+    "correctSentence": "Der Kartoffelsalat steht schon im Kühlschrank."
+   },
+   "explanationAfterAnswerDE": "Der Kartoffelsalat steht schon im Kühlschrank.",
+   "erklaerung": [
+    {
+     "de": "Der Kartoffelsalat steht schon im Kühlschrank.",
+     "fa": "سالاد سیب‌زمینی در یخچال است.",
+     "en": "The potato salad is already in the fridge."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-1",
+   "lessonSlug": "komposita-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Die ___ ist im Keller.",
+   "promptFA": "ماشین لباس‌شویی در زیرزمین است. کدام درست است؟",
+   "promptEN": "The washing machine is in the cellar. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wäschtmaschine",
+     "Waschenmaschine",
+     "Waschmaschine",
+     "Waschsmaschine"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "waschen: die Waschmaschine",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "waschen: die Waschmaschine",
+       "fa": "از فعل فقط ریشه می‌ماند",
+       "en": "only the stem of the verb is used"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-2",
+   "lessonSlug": "komposita-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در آپارتمان ما عصرها همیشه بسته است)",
+   "promptEN": "Complete with the correct form. (Meaning: The door of our flat is always closed in the evening)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unsere ___ ist abends immer zu.",
+    "correctAnswer": "Wohnungstür",
+    "alternatives": [
+     "Wohnungtür",
+     "Wohnungentür"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unsere Wohnungstür ist abends immer zu.",
+   "erklaerung": [
+    {
+     "de": "Unsere Wohnungstür ist abends immer zu.",
+     "fa": "در آپارتمان ما عصرها همیشه بسته است.",
+     "en": "The door of our flat is always closed in the evening."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-3",
+   "lessonSlug": "komposita-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: پارکینگ جلوی خانه پر است)",
+   "promptEN": "Complete with the correct form. (Meaning: The car park in front of the house is full)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der ___ vor dem Haus ist voll.",
+    "correctAnswer": "Parkplatz",
+    "alternatives": [
+     "Parkenplatz",
+     "Parksplatz"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Parkplatz vor dem Haus ist voll.",
+   "erklaerung": [
+    {
+     "de": "Der Parkplatz vor dem Haus ist voll.",
+     "fa": "پارکینگ جلوی خانه پر است.",
+     "en": "The car park in front of the house is full."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-4",
+   "lessonSlug": "komposita-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دخترم با تراموا به مدرسه می‌رود)",
+   "promptEN": "Complete with the correct form. (Meaning: My daughter takes the tram to school)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Tochter fährt mit der ___ zur Schule.",
+    "correctAnswer": "Straßenbahn",
+    "alternatives": [
+     "Straßebahn",
+     "Straßesbahn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Meine Tochter fährt mit der Straßenbahn zur Schule.",
+   "erklaerung": [
+    {
+     "de": "Meine Tochter fährt mit der Straßenbahn zur Schule.",
+     "fa": "دخترم با تراموا به مدرسه می‌رود.",
+     "en": "My daughter takes the tram to school."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-5",
+   "lessonSlug": "komposita-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این کلمه در فرهنگ لغت نیست)",
+   "promptEN": "Complete with the correct form. (Meaning: The word is not in the dictionary)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Wort steht nicht im ___.",
+    "correctAnswer": "Wörterbuch",
+    "alternatives": [
+     "Wortbuch",
+     "Wörtersbuch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Wort steht nicht im Wörterbuch.",
+   "erklaerung": [
+    {
+     "de": "Das Wort steht nicht im Wörterbuch.",
+     "fa": "این کلمه در فرهنگ لغت نیست.",
+     "en": "The word is not in the dictionary."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-6",
+   "lessonSlug": "komposita-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Prüfung + die Angst",
+      "right": "die Prüfungsangst"
+     },
+     {
+      "left": "die Tasche + die Lampe",
+      "right": "die Taschenlampe"
+     },
+     {
+      "left": "rot + der Wein",
+      "right": "der Rotwein"
+     },
+     {
+      "left": "das Kind + der Arzt",
+      "right": "der Kinderarzt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "die Prüfung + die Angst – die Prüfungsangst · die Tasche + die Lampe – die Taschenlampe · rot + der Wein – der Rotwein · das Kind + der Arzt – der Kinderarzt",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-7",
+   "lessonSlug": "komposita-genauer",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "nach -ung",
+      "right": "-s-"
+     },
+     {
+      "left": "das Wort auf -e (oft)",
+      "right": "-n-"
+     },
+     {
+      "left": "bei Abkürzungen",
+      "right": "Bindestrich"
+     },
+     {
+      "left": "das Adjektiv",
+      "right": "keine Endung"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "nach -ung – -s- · das Wort auf -e (oft) – -n- · bei Abkürzungen – Bindestrich · das Adjektiv – keine Endung",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-8",
+   "lessonSlug": "komposita-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: اتاق خواب ما از اتاق نشیمن کوچک‌تر است)",
+   "promptEN": "Form a correct sentence. (Meaning: Our bedroom is smaller than the living room)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Unser",
+     "Schlafzimmer",
+     "ist",
+     "als",
+     "kleiner",
+     "Wohnzimmer",
+     "das"
+    ],
+    "correctSentence": "Unser Schlafzimmer ist kleiner als das Wohnzimmer."
+   },
+   "explanationAfterAnswerDE": "Unser Schlafzimmer ist kleiner als das Wohnzimmer.",
+   "erklaerung": [
+    {
+     "de": "Unser Schlafzimmer ist kleiner als das Wohnzimmer.",
+     "fa": "اتاق خواب ما از اتاق نشیمن کوچک‌تر است.",
+     "en": "Our bedroom is smaller than the living room."
     }
    ]
   },

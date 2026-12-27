@@ -17,9 +17,7 @@
    "titleFA": "صرف صفت (Adjektivdeklination)",
    "titleEN": "Adjective Declension",
    "levels": [
-    "A2",
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "adjektive",
    "parentSlug": null,
@@ -79,6 +77,67 @@
        "de": "Der Tisch ist **neu**.",
        "fa": "میز نو است.",
        "en": "The table is new."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Eine Idee für alle drei Tabellen",
+     "headingFA": "یک فکر برای هر سه جدول",
+     "headingEN": "One idea behind all three tables",
+     "bodyDE": "Einer muss den Kasus zeigen: der Artikel oder das Adjektiv. Zeigt ihn der Artikel, hat das Adjektiv nur -e oder -en. Zeigt ihn niemand, bekommt das Adjektiv die Endung von «der».",
+     "teile": [
+      {
+       "fa": "قبل از هر صفت این را بپرس: آرتیکل حالت را نشان داده است یا نه؟",
+       "en": "Ask this before every adjective: does the article already show the case?"
+      },
+      {
+       "de": "Mit **dem** kalt**en** Wasser wasche ich mich nicht.",
+       "fa": "با آب سرد خودم را نمی‌شویم.",
+       "en": "I don't wash with the cold water."
+      },
+      {
+       "de": "Mit kalt**em** Wasser wasche ich mich nicht.",
+       "fa": "با آب سرد خودم را نمی‌شویم.",
+       "en": "I don't wash with cold water."
+      },
+      {
+       "fa": "در جمله‌ی دوم آرتیکل نیست، پس صفت خودش -em می‌گیرد.",
+       "en": "In the second sentence there is no article, so the adjective takes -em itself."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Dativ und Genitiv: fast immer -en",
+     "headingFA": "داتیو و گنیتیو: تقریباً همیشه -en",
+     "headingEN": "Dative and genitive: almost always -en",
+     "bodyDE": "Nach einem Artikel steht im Dativ, im Genitiv und im Plural immer -en. Nach der, die, das haben nur fünf Formen -e: der gute, die gute (zweimal) und das gute (zweimal).",
+     "teile": [
+      {
+       "fa": "بعد از آرتیکل در این حالت‌ها لازم نیست فکر کنی، همیشه -en:",
+       "en": "After an article you don't need to think in these cases, it is always -en:"
+      },
+      {
+       "de": "Ich fahre mit meiner **kleinen** Schwester.",
+       "fa": "با خواهر کوچکم می‌روم.",
+       "en": "I'm going with my little sister."
+      },
+      {
+       "de": "Das ist das Auto des **neuen** Chefs.",
+       "fa": "این ماشین رئیس تازه است.",
+       "en": "That's the new boss's car."
+      },
+      {
+       "de": "Wir helfen den **alten** Leuten.",
+       "fa": "به آدم‌های پیر کمک می‌کنیم.",
+       "en": "We help the old people."
+      },
+      {
+       "de": "Ich fahre mit meiner kleine Schwester.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -298,6 +357,8 @@
     }
    ],
    "relatedSlugs": [
+    "adjektivdeklination-genauer",
+    "adjektivendungen-anfang",
     "komparativ-superlativ",
     "bestimmter-unbestimmter-artikel"
    ],
@@ -305,7 +366,465 @@
     "ex-adjdekl-1",
     "ex-adjdekl-2",
     "ex-adjdekl-3",
-    "ex-adjdekl-4"
+    "ex-adjdekl-4",
+    "ex-adjdekl-5",
+    "ex-adjdekl-6",
+    "ex-adjdekl-7",
+    "ex-adjdekl-8"
+   ]
+  },
+  {
+   "id": "adjektivdeklination-genauer",
+   "slug": "adjektivdeklination-genauer",
+   "titleDE": "dunkle, hohe, Wiener, viele nette: Adjektivendungen genauer",
+   "titleFA": "پایانه‌های صفت دقیق‌تر: dunkle، hohe، Wiener",
+   "titleEN": "dunkle, hohe, Wiener, viele nette: finer points of adjective endings",
+   "levels": [
+    "B2"
+   ],
+   "category": "adjektive",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Der Stamm ändert sich: hoch, dunkel, teuer",
+     "headingFA": "ریشه عوض می‌شود: hoch، dunkel، teuer",
+     "headingEN": "The stem changes: hoch, dunkel, teuer",
+     "bodyDE": "Vor einer Endung wird hoch zu hoh-: ein hoher Berg. Adjektive auf -el verlieren das -e-: dunkel – dunkle. Bei -er nur nach au und eu: teuer – teure, sauer – saure.",
+     "teile": [
+      {
+       "fa": "وقتی پایانه می‌آید، این صفت‌ها کوتاه‌تر می‌شوند:",
+       "en": "These adjectives get shorter when an ending is added:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "hoch · der hohe Berg",
+         "fa": "بلند",
+         "en": "high"
+        },
+        {
+         "de": "dunkel · die dunkle Straße",
+         "fa": "تاریک",
+         "en": "dark"
+        },
+        {
+         "de": "teuer · das teure Auto",
+         "fa": "گران",
+         "en": "expensive"
+        }
+       ]
+      },
+      {
+       "de": "Das ist ein **hoher** Preis.",
+       "fa": "این قیمت بالایی است.",
+       "en": "That's a high price."
+      },
+      {
+       "de": "Er trägt eine **dunkle** Hose.",
+       "fa": "شلوار تیره پوشیده است.",
+       "en": "He's wearing dark trousers."
+      },
+      {
+       "de": "Das ist ein hocher Preis.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Nach viele, einige, alle, manche",
+     "headingFA": "بعد از viele، einige، alle، manche",
+     "headingEN": "After viele, einige, alle, manche",
+     "bodyDE": "viele, einige, wenige und mehrere wirken wie Adjektive: Das nächste Adjektiv hat dieselbe Endung: viele neue Ideen. alle, beide, diese, solche und keine wirken wie Artikel: alle neuen Ideen.",
+     "teile": [
+      {
+       "fa": "بعد از گروه اول، صفت همان پایانه را تکرار می‌کند:",
+       "en": "After the first group the adjective repeats the same ending:"
+      },
+      {
+       "de": "Er hat **viele gute** Ideen.",
+       "fa": "فکرهای خوب زیادی دارد.",
+       "en": "He has many good ideas."
+      },
+      {
+       "fa": "گروه دوم مثل آرتیکل است و صفت -en می‌گیرد:",
+       "en": "The second group works like an article and the adjective takes -en:"
+      },
+      {
+       "de": "**Alle guten** Ideen kamen von ihr.",
+       "fa": "همه‌ی فکرهای خوب از او بود.",
+       "en": "All the good ideas came from her."
+      },
+      {
+       "de": "Er hat viele guten Ideen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "چند صفت پشت سر هم همه یک پایانه دارند:",
+       "en": "Several adjectives in a row all have the same ending:"
+      },
+      {
+       "de": "Es war ein **langer, heißer** Sommer.",
+       "fa": "تابستانی طولانی و داغ بود.",
+       "en": "It was a long, hot summer."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Ohne Endung: Wiener, lila, rosa",
+     "headingFA": "بدون پایانه: Wiener، lila، rosa",
+     "headingEN": "No ending: Wiener, lila, rosa",
+     "bodyDE": "Von Städtenamen bildet man Adjektive auf -er. Man schreibt sie groß und sie ändern sich nie: der Wiener Flughafen. Auch lila, rosa und prima bekommen keine Endung.",
+     "teile": [
+      {
+       "fa": "این صفت‌ها در هر حالتی یک شکل دارند:",
+       "en": "These adjectives look the same in every case:"
+      },
+      {
+       "de": "Wir treffen uns am **Salzburger** Bahnhof.",
+       "fa": "در ایستگاه سالزبورگ همدیگر را می‌بینیم.",
+       "en": "We're meeting at Salzburg station."
+      },
+      {
+       "de": "Sie kauft ein **rosa** Kleid.",
+       "fa": "یک پیراهن صورتی می‌خرد.",
+       "en": "She is buying a pink dress."
+      },
+      {
+       "de": "Sie kauft ein rosaes Kleid.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Wiener Kaffee ist weltberühmt.",
+     "meaningFA": "قهوه‌ی وین شهرت جهانی دارد.",
+     "meaningEN": "Viennese coffee is world-famous."
+    },
+    {
+     "id": "ex-2",
+     "german": "Die hohen Kosten machen uns Sorgen.",
+     "meaningFA": "هزینه‌های بالا نگرانمان می‌کند.",
+     "meaningEN": "The high costs worry us."
+    },
+    {
+     "id": "ex-3",
+     "german": "Einige wichtige Unterlagen fehlen noch.",
+     "meaningFA": "چند مدرک مهم هنوز کم است.",
+     "meaningEN": "Some important documents are still missing."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich mag keine sauren Äpfel.",
+     "meaningFA": "سیب ترش دوست ندارم.",
+     "meaningEN": "I don't like sour apples."
+    },
+    {
+     "id": "ex-5",
+     "german": "Beide jungen Ärztinnen sprechen Persisch.",
+     "meaningFA": "هر دو پزشک جوان فارسی حرف می‌زنند.",
+     "meaningEN": "Both young doctors speak Persian."
+    },
+    {
+     "id": "ex-6",
+     "german": "In dunklen Räumen sieht man schlecht.",
+     "meaningFA": "در اتاق‌های تاریک آدم خوب نمی‌بیند.",
+     "meaningEN": "It's hard to see in dark rooms."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Welche Endung kommt danach?",
+     "titleFA": "بعدش کدام پایانه می‌آید؟",
+     "titleEN": "Which ending comes next?",
+     "style": "simple",
+     "columns": [
+      "Nominativ Plural",
+      "Dativ Plural"
+     ],
+     "rows": [
+      {
+       "rowLabel": "viele",
+       "cells": [
+        "viele kleine Fehler",
+        "mit vielen kleinen Fehlern"
+       ]
+      },
+      {
+       "rowLabel": "einige",
+       "cells": [
+        "einige kleine Fehler",
+        "mit einigen kleinen Fehlern"
+       ]
+      },
+      {
+       "rowLabel": "alle",
+       "cells": [
+        "alle kleinen Fehler",
+        "mit allen kleinen Fehlern"
+       ]
+      },
+      {
+       "rowLabel": "keine",
+       "cells": [
+        "keine kleinen Fehler",
+        "mit keinen kleinen Fehlern"
+       ]
+      },
+      {
+       "rowLabel": "kein Artikel",
+       "cells": [
+        "kleine Fehler",
+        "mit kleinen Fehlern"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "adjektivdeklination"
+   ],
+   "exerciseSlugs": [
+    "ex-adjektivdeklination-genauer-1",
+    "ex-adjektivdeklination-genauer-2",
+    "ex-adjektivdeklination-genauer-3",
+    "ex-adjektivdeklination-genauer-4",
+    "ex-adjektivdeklination-genauer-5",
+    "ex-adjektivdeklination-genauer-6",
+    "ex-adjektivdeklination-genauer-7",
+    "ex-adjektivdeklination-genauer-8"
+   ]
+  },
+  {
+   "id": "adjektivendungen-anfang",
+   "slug": "adjektivendungen-anfang",
+   "titleDE": "der neue Tisch, ein neuer Tisch: die ersten Adjektivendungen",
+   "titleFA": "اولین پایانه‌های صفت: der neue Tisch و ein neuer Tisch",
+   "titleEN": "der neue Tisch, ein neuer Tisch: your first adjective endings",
+   "levels": [
+    "A2"
+   ],
+   "category": "adjektive",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Vor dem Nomen: mit Endung",
+     "headingFA": "قبل از اسم: با پایانه",
+     "headingEN": "In front of the noun: with an ending",
+     "bodyDE": "Ein Adjektiv nach sein hat keine Endung: Der Tisch ist neu. Steht es vor dem Nomen, braucht es eine Endung: der neue Tisch.",
+     "teile": [
+      {
+       "fa": "جای صفت مهم است:",
+       "en": "The position of the adjective matters:"
+      },
+      {
+       "de": "Die Suppe ist **heiß**.",
+       "fa": "سوپ داغ است.",
+       "en": "The soup is hot."
+      },
+      {
+       "de": "Ich mag die **heiße** Suppe.",
+       "fa": "سوپ داغ را دوست دارم.",
+       "en": "I like the hot soup."
+      },
+      {
+       "de": "Ich mag die heiß Suppe.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Nach der, die, das",
+     "headingFA": "بعد از der، die، das",
+     "headingEN": "After der, die, das",
+     "bodyDE": "Der Artikel zeigt schon das Genus. Das Adjektiv hat im Nominativ Singular nur -e: der neue, die neue, das neue. Im Plural und nach «den» steht -en.",
+     "teile": [
+      {
+       "fa": "آرتیکل جنس اسم را نشان داده، پس صفت فقط -e می‌گیرد:",
+       "en": "The article already shows the gender, so the adjective only takes -e:"
+      },
+      {
+       "de": "**Der alte** Mann lacht.",
+       "fa": "پیرمرد می‌خندد.",
+       "en": "The old man is laughing."
+      },
+      {
+       "de": "**Das kleine** Kind schläft.",
+       "fa": "بچه‌ی کوچک خواب است.",
+       "en": "The little child is asleep."
+      },
+      {
+       "fa": "در جمع و بعد از den پایانه -en است:",
+       "en": "In the plural and after den it is -en:"
+      },
+      {
+       "de": "**Die kleinen** Kinder schlafen.",
+       "fa": "بچه‌های کوچک خواب‌اند.",
+       "en": "The little children are asleep."
+      },
+      {
+       "de": "Ich sehe **den alten** Mann.",
+       "fa": "پیرمرد را می‌بینم.",
+       "en": "I see the old man."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nach ein, mein, kein",
+     "headingFA": "بعد از ein، mein، kein",
+     "headingEN": "After ein, mein, kein",
+     "bodyDE": "«ein» zeigt das Genus nicht. Deshalb zeigt es das Adjektiv: ein neuer Tisch (der), ein neues Bett (das), eine neue Lampe (die). Nach «einen» steht -en.",
+     "teile": [
+      {
+       "fa": "حرف آخرِ der و das می‌رود روی صفت:",
+       "en": "The last letter of der and das moves onto the adjective:"
+      },
+      {
+       "de": "Das ist **ein guter** Film.",
+       "fa": "این فیلم خوبی است.",
+       "en": "This is a good film."
+      },
+      {
+       "de": "Das ist **ein gutes** Buch.",
+       "fa": "این کتاب خوبی است.",
+       "en": "This is a good book."
+      },
+      {
+       "de": "Das ist **eine gute** Idee.",
+       "fa": "فکر خوبی است.",
+       "en": "That's a good idea."
+      },
+      {
+       "de": "Ich habe **einen guten** Freund.",
+       "fa": "یک دوست خوب دارم.",
+       "en": "I have a good friend."
+      },
+      {
+       "de": "Das ist ein gute Film.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wir suchen eine helle Wohnung.",
+     "meaningFA": "دنبال یک خانه‌ی روشن هستیم.",
+     "meaningEN": "We are looking for a bright flat."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der rote Pullover ist schön.",
+     "meaningFA": "پلیور قرمز قشنگ است.",
+     "meaningEN": "The red jumper is nice."
+    },
+    {
+     "id": "ex-3",
+     "german": "Hast du einen schwarzen Stift?",
+     "meaningFA": "خودکار مشکی داری؟",
+     "meaningEN": "Do you have a black pen?"
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie hat ein altes Fahrrad.",
+     "meaningFA": "او یک دوچرخه‌ی قدیمی دارد.",
+     "meaningEN": "She has an old bicycle."
+    },
+    {
+     "id": "ex-5",
+     "german": "Die neuen Nachbarn sind nett.",
+     "meaningFA": "همسایه‌های تازه مهربان‌اند.",
+     "meaningEN": "The new neighbours are nice."
+    },
+    {
+     "id": "ex-6",
+     "german": "Das ist mein kleiner Bruder.",
+     "meaningFA": "این برادر کوچکم است.",
+     "meaningEN": "This is my little brother."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Nominativ und Akkusativ",
+     "titleFA": "Nominativ و Akkusativ",
+     "titleEN": "Nominative and accusative",
+     "style": "simple",
+     "columns": [
+      "nach der, die, das",
+      "nach ein, eine"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin, Nominativ",
+       "cells": [
+        "der kleine Hund",
+        "ein kleiner Hund"
+       ]
+      },
+      {
+       "rowLabel": "maskulin, Akkusativ",
+       "cells": [
+        "den kleinen Hund",
+        "einen kleinen Hund"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "die kleine Katze",
+        "eine kleine Katze"
+       ]
+      },
+      {
+       "rowLabel": "neutrum",
+       "cells": [
+        "das kleine Pferd",
+        "ein kleines Pferd"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "die kleinen Hunde",
+        "keine kleinen Hunde"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "adjektivdeklination"
+   ],
+   "exerciseSlugs": [
+    "ex-adjektivendungen-anfang-1",
+    "ex-adjektivendungen-anfang-2",
+    "ex-adjektivendungen-anfang-3",
+    "ex-adjektivendungen-anfang-4",
+    "ex-adjektivendungen-anfang-5",
+    "ex-adjektivendungen-anfang-6",
+    "ex-adjektivendungen-anfang-7",
+    "ex-adjektivendungen-anfang-8"
    ]
   },
   {
@@ -315,17 +834,16 @@
    "titleFA": "صفت تفضیلی و عالی",
    "titleEN": "Comparative and Superlative",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "adjektive",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Drei Stufen",
+     "headingFA": "سه درجه",
+     "headingEN": "Three degrees",
      "bodyDE": "Der Komparativ wird mit -er gebildet (schnell → schneller), der Superlativ mit am + -sten (am schnellsten) oder der/die/das + -ste. Viele einsilbige Adjektive bekommen einen Umlaut (groß → größer).",
      "teile": [
       {
@@ -375,6 +893,88 @@
          "en": "old"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "als oder wie?",
+     "headingFA": "als یا wie؟",
+     "headingEN": "als or wie?",
+     "bodyDE": "Ist etwas verschieden, nimmt man Komparativ + «als»: älter als. Ist es gleich, nimmt man «so» oder «genauso» + Adjektiv + «wie»: genauso alt wie. Nein heißt: nicht so alt wie.",
+     "teile": [
+      {
+       "fa": "فرق دارند؟ als. برابرند؟ wie.",
+       "en": "Different? Use als. The same? Use wie."
+      },
+      {
+       "de": "Ich bin **älter als** du.",
+       "fa": "من از تو بزرگ‌ترم.",
+       "en": "I'm older than you."
+      },
+      {
+       "de": "Ich bin **genauso alt wie** du.",
+       "fa": "هم‌سن توام.",
+       "en": "I'm as old as you."
+      },
+      {
+       "de": "Der Film ist **nicht so gut wie** das Buch.",
+       "fa": "فیلم به خوبی کتاب نیست.",
+       "en": "The film is not as good as the book."
+      },
+      {
+       "de": "Ich bin älter wie du.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Kleine Änderungen beim Schreiben",
+     "headingFA": "تغییرهای کوچک در نوشتن",
+     "headingEN": "Small spelling changes",
+     "bodyDE": "Nach -t, -d, -s, -ß und -z kommt im Superlativ -est: am ältesten, am heißesten. Ausnahme: am größten. teuer und dunkel verlieren ein -e-: teurer, dunkler.",
+     "teile": [
+      {
+       "fa": "برای تلفظ راحت‌تر یک -e- اضافه یا کم می‌شود:",
+       "en": "An -e- is added or dropped to make it easier to say:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "heiß · heißer · am heißesten",
+         "fa": "داغ",
+         "en": "hot"
+        },
+        {
+         "de": "teuer · teurer · am teuersten",
+         "fa": "گران",
+         "en": "expensive"
+        },
+        {
+         "de": "jung · jünger · am jüngsten",
+         "fa": "جوان",
+         "en": "young"
+        }
+       ]
+      },
+      {
+       "de": "Der August ist **am heißesten**.",
+       "fa": "ماه اوت از همه گرم‌تر است.",
+       "en": "August is the hottest month."
+      },
+      {
+       "de": "Das Hotel ist **teurer als** die Pension.",
+       "fa": "هتل از پانسیون گران‌تر است.",
+       "en": "The hotel is more expensive than the guest house."
+      },
+      {
+       "de": "Das Hotel ist mehr teuer als die Pension.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -462,13 +1062,232 @@
     }
    ],
    "relatedSlugs": [
+    "vergleiche-genauer",
     "adjektivdeklination"
    ],
    "exerciseSlugs": [
     "ex-komp-1",
     "ex-komp-2",
     "ex-komp-3",
-    "ex-komp-4"
+    "ex-komp-4",
+    "ex-komp-5",
+    "ex-komp-6",
+    "ex-komp-7",
+    "ex-komp-8"
+   ]
+  },
+  {
+   "id": "vergleiche-genauer",
+   "slug": "vergleiche-genauer",
+   "titleDE": "ein größeres Zimmer, immer besser, doppelt so teuer: genauer vergleichen",
+   "titleFA": "مقایسه‌ی دقیق‌تر: ein größeres Zimmer، immer besser، doppelt so teuer",
+   "titleEN": "a bigger room, better and better, twice as expensive: comparing in detail",
+   "levels": [
+    "B1"
+   ],
+   "category": "adjektive",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Komparativ und Superlativ vor dem Nomen",
+     "headingFA": "تفضیلی و عالی قبل از اسم",
+     "headingEN": "Comparative and superlative before a noun",
+     "bodyDE": "Vor dem Nomen brauchen beide Formen auch die Adjektivendung: groß + er + es = ein größeres Zimmer. Der Superlativ steht dort immer mit Artikel: das größte Zimmer.",
+     "teile": [
+      {
+       "fa": "اول -er یا -st، بعد پایانه‌ی صفت:",
+       "en": "First -er or -st, then the adjective ending:"
+      },
+      {
+       "de": "Wir brauchen ein **größeres** Zimmer.",
+       "fa": "اتاق بزرگ‌تری لازم داریم.",
+       "en": "We need a bigger room."
+      },
+      {
+       "de": "Das ist das **größte** Zimmer.",
+       "fa": "این بزرگ‌ترین اتاق است.",
+       "en": "This is the biggest room."
+      },
+      {
+       "de": "Ich suche einen **billigeren** Flug.",
+       "fa": "دنبال پرواز ارزان‌تری هستم.",
+       "en": "I'm looking for a cheaper flight."
+      },
+      {
+       "de": "Wir brauchen ein größer Zimmer.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wie groß ist der Unterschied?",
+     "headingFA": "فرق چقدر است؟",
+     "headingEN": "How big is the difference?",
+     "bodyDE": "Vor dem Komparativ stehen viel, etwas, ein bisschen: viel teurer. Mit Zahlen: doppelt so teuer wie, halb so groß wie, zehn Zentimeter größer als.",
+     "teile": [
+      {
+       "fa": "قبل از صفت تفضیلی viel می‌آید، نه sehr:",
+       "en": "Before a comparative use viel, not sehr:"
+      },
+      {
+       "de": "Die Miete ist hier **viel höher**.",
+       "fa": "اجاره اینجا خیلی بالاتر است.",
+       "en": "The rent is much higher here."
+      },
+      {
+       "de": "Wien ist **doppelt so teuer wie** mein Dorf.",
+       "fa": "وین دو برابر روستای من گران است.",
+       "en": "Vienna is twice as expensive as my village."
+      },
+      {
+       "de": "Er ist **zehn Zentimeter größer als** ich.",
+       "fa": "او ده سانت از من بلندتر است.",
+       "en": "He is ten centimetres taller than me."
+      },
+      {
+       "de": "Die Miete ist hier sehr höher.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "immer besser, einer der besten",
+     "headingFA": "immer besser و einer der besten",
+     "headingEN": "immer besser and einer der besten",
+     "bodyDE": "immer + Komparativ: Es wird Schritt für Schritt mehr. einer der + Superlativ im Plural: nicht allein die Nummer eins, aber ganz oben. Das Wort einer hat das Genus des Nomens.",
+     "teile": [
+      {
+       "fa": "برای چیزی که مدام بیشتر می‌شود:",
+       "en": "For something that keeps increasing:"
+      },
+      {
+       "de": "Dein Deutsch wird **immer besser**.",
+       "fa": "آلمانی‌ات روزبه‌روز بهتر می‌شود.",
+       "en": "Your German is getting better and better."
+      },
+      {
+       "de": "Dein Deutsch wird mehr und mehr gut.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "برای «یکی از بهترین‌ها»، اسم در جمع می‌آید:",
+       "en": "For «one of the best», the noun is in the plural:"
+      },
+      {
+       "de": "Das ist **einer der besten** Filme.",
+       "fa": "این یکی از بهترین فیلم‌هاست.",
+       "en": "This is one of the best films."
+      },
+      {
+       "de": "Wien ist **eine der schönsten** Städte.",
+       "fa": "وین یکی از زیباترین شهرهاست.",
+       "en": "Vienna is one of the most beautiful cities."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Gibt es keinen kürzeren Weg?",
+     "meaningFA": "راه کوتاه‌تری نیست؟",
+     "meaningEN": "Isn't there a shorter way?"
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Tage werden immer kürzer.",
+     "meaningFA": "روزها مدام کوتاه‌تر می‌شوند.",
+     "meaningEN": "The days are getting shorter and shorter."
+    },
+    {
+     "id": "ex-3",
+     "german": "Die neue Küche ist etwas kleiner als die alte.",
+     "meaningFA": "آشپزخانه‌ی تازه کمی کوچک‌تر از قبلی است.",
+     "meaningEN": "The new kitchen is a little smaller than the old one."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie ist eine der jüngsten Ärztinnen im Haus.",
+     "meaningFA": "او یکی از جوان‌ترین پزشک‌های اینجاست.",
+     "meaningEN": "She is one of the youngest doctors here."
+    },
+    {
+     "id": "ex-5",
+     "german": "Das zweite Angebot war deutlich besser.",
+     "meaningFA": "پیشنهاد دوم به‌وضوح بهتر بود.",
+     "meaningEN": "The second offer was clearly better."
+    },
+    {
+     "id": "ex-6",
+     "german": "Heute sind nur halb so viele Leute da wie gestern.",
+     "meaningFA": "امروز نصف دیروز آدم آمده است.",
+     "meaningEN": "There are only half as many people here as yesterday."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Formen vor dem Nomen",
+     "titleFA": "شکل‌ها قبل از اسم",
+     "titleEN": "Forms before a noun",
+     "style": "simple",
+     "columns": [
+      "Komparativ",
+      "Superlativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "der Weg (kurz)",
+       "cells": [
+        "ein kürzerer Weg",
+        "der kürzeste Weg"
+       ]
+      },
+      {
+       "rowLabel": "die Lösung (gut)",
+       "cells": [
+        "eine bessere Lösung",
+        "die beste Lösung"
+       ]
+      },
+      {
+       "rowLabel": "das Hemd (schön)",
+       "cells": [
+        "ein schöneres Hemd",
+        "das schönste Hemd"
+       ]
+      },
+      {
+       "rowLabel": "Plural (alt)",
+       "cells": [
+        "ältere Leute",
+        "die ältesten Leute"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "komparativ-superlativ"
+   ],
+   "exerciseSlugs": [
+    "ex-vergleiche-genauer-1",
+    "ex-vergleiche-genauer-2",
+    "ex-vergleiche-genauer-3",
+    "ex-vergleiche-genauer-4",
+    "ex-vergleiche-genauer-5",
+    "ex-vergleiche-genauer-6",
+    "ex-vergleiche-genauer-7",
+    "ex-vergleiche-genauer-8"
    ]
   },
   {
@@ -1188,6 +2007,546 @@
    ]
   },
   {
+   "id": "ex-adjdekl-5",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در آپارتمان کوچکی زندگی می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: She lives in a small flat)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie wohnt in einer ___ Wohnung.",
+    "correctAnswer": "kleinen",
+    "alternatives": [
+     "kleine",
+     "kleiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie wohnt in einer kleinen Wohnung.",
+   "erklaerung": [
+    {
+     "de": "Sie wohnt in einer kleinen Wohnung.",
+     "fa": "در آپارتمان کوچکی زندگی می‌کند.",
+     "en": "She lives in a small flat."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjdekl-6",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در هوای بد خانه می‌مانیم)",
+   "promptEN": "Complete with the correct form. (Meaning: In bad weather we stay at home)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bei ___ Wetter bleiben wir zu Hause.",
+    "correctAnswer": "schlechtem",
+    "alternatives": [
+     "schlechten",
+     "schlechtes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bei schlechtem Wetter bleiben wir zu Hause.",
+   "erklaerung": [
+    {
+     "de": "Bei schlechtem Wetter bleiben wir zu Hause.",
+     "fa": "در هوای بد خانه می‌مانیم.",
+     "en": "In bad weather we stay at home."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjdekl-7",
+   "lessonSlug": "adjektivdeklination",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich trinke den grünen Tee.",
+    "instructionDE": "Lass den Artikel weg. Schreib den ganzen Satz.",
+    "instructionFA": "آرتیکل را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out the article. Write the whole sentence.",
+    "correctAnswer": "Ich trinke grünen Tee."
+   },
+   "explanationAfterAnswerDE": "Ich trinke grünen Tee.",
+   "erklaerung": [
+    {
+     "de": "Ich trinke grünen Tee.",
+     "fa": "چای سبز می‌نوشم.",
+     "en": "I drink green tea."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjdekl-8",
+   "lessonSlug": "adjektivdeklination",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: نصیحت خوبی به من کرد)",
+   "promptEN": "Form a correct sentence. (Meaning: He gave me some good advice)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "mir",
+     "Rat",
+     "einen",
+     "Er",
+     "gegeben",
+     "hat",
+     "guten"
+    ],
+    "correctSentence": "Er hat mir einen guten Rat gegeben."
+   },
+   "explanationAfterAnswerDE": "Er hat mir einen guten Rat gegeben.",
+   "erklaerung": [
+    {
+     "de": "Er hat mir einen guten Rat gegeben.",
+     "fa": "نصیحت خوبی به من کرد.",
+     "en": "He gave me some good advice."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-genauer-1",
+   "lessonSlug": "adjektivdeklination-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Trotz der ___ Miete haben wir die Wohnung genommen.",
+   "promptFA": "با وجود اجاره‌ی بالا، خانه را گرفتیم. کدام درست است؟",
+   "promptEN": "We took the flat despite the high rent. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hohen",
+     "hochen",
+     "hohe",
+     "hoher"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "die hohe Miete: der hohen Miete",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die hohe Miete: der hohen Miete",
+       "fa": "گنیتیو با آرتیکل: -en؛ حرف c حذف می‌شود",
+       "en": "genitive with an article: -en; the letter c drops out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-genauer-2",
+   "lessonSlug": "adjektivdeklination-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در ساختمان بلندی زندگی می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: He lives in a tall building)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er wohnt in einem ___ Haus.",
+    "correctAnswer": "hohen",
+    "alternatives": [
+     "hochen",
+     "hohes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er wohnt in einem hohen Haus.",
+   "erklaerung": [
+    {
+     "de": "Er wohnt in einem hohen Haus.",
+     "fa": "در ساختمان بلندی زندگی می‌کند.",
+     "en": "He lives in a tall building."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-genauer-3",
+   "lessonSlug": "adjektivdeklination-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: شب تاریکی بود)",
+   "promptEN": "Complete with the correct form. (Meaning: It was a dark night)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es war eine ___ Nacht.",
+    "correctAnswer": "dunkle",
+    "alternatives": [
+     "dunkele",
+     "dunklen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es war eine dunkle Nacht.",
+   "erklaerung": [
+    {
+     "de": "Es war eine dunkle Nacht.",
+     "fa": "شب تاریکی بود.",
+     "en": "It was a dark night."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-genauer-4",
+   "lessonSlug": "adjektivdeklination-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: چند دوست قدیمی شنبه می‌آیند)",
+   "promptEN": "Complete with the correct form. (Meaning: Some old friends are coming on Saturday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Einige ___ Freunde kommen am Samstag.",
+    "correctAnswer": "alte",
+    "alternatives": [
+     "alten",
+     "alter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Einige alte Freunde kommen am Samstag.",
+   "erklaerung": [
+    {
+     "de": "Einige alte Freunde kommen am Samstag.",
+     "fa": "چند دوست قدیمی شنبه می‌آیند.",
+     "en": "Some old friends are coming on Saturday."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-genauer-5",
+   "lessonSlug": "adjektivdeklination-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: همه‌ی کافه‌های کوچک شهر را می‌شناسد)",
+   "promptEN": "Complete with the correct form. (Meaning: He knows all the little cafés in town)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er kennt alle ___ Cafés der Stadt.",
+    "correctAnswer": "kleinen",
+    "alternatives": [
+     "kleine",
+     "kleiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er kennt alle kleinen Cafés der Stadt.",
+   "erklaerung": [
+    {
+     "de": "Er kennt alle kleinen Cafés der Stadt.",
+     "fa": "همه‌ی کافه‌های کوچک شهر را می‌شناسد.",
+     "en": "He knows all the little cafés in town."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-genauer-6",
+   "lessonSlug": "adjektivdeklination-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Auto ist teuer.",
+    "instructionDE": "Beginne mit 'Das ist ein'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Das ist ein» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Das ist ein'. Write the whole sentence.",
+    "correctAnswer": "Das ist ein teures Auto."
+   },
+   "explanationAfterAnswerDE": "Das ist ein teures Auto.",
+   "erklaerung": [
+    {
+     "de": "Das ist ein teures Auto.",
+     "fa": "این ماشین گرانی است.",
+     "en": "That's an expensive car."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-genauer-7",
+   "lessonSlug": "adjektivdeklination-genauer",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "hoch",
+      "right": "ein hoher Berg"
+     },
+     {
+      "left": "dunkel",
+      "right": "ein dunkler Raum"
+     },
+     {
+      "left": "rosa",
+      "right": "ein rosa Hemd"
+     },
+     {
+      "left": "Wien",
+      "right": "ein Wiener Café"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "hoch – ein hoher Berg · dunkel – ein dunkler Raum · rosa – ein rosa Hemd · Wien – ein Wiener Café",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-genauer-8",
+   "lessonSlug": "adjektivdeklination-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: جوان‌های زیادی دنبال خانه‌ی ارزان‌اند)",
+   "promptEN": "Form a correct sentence. (Meaning: Many young people are looking for an affordable flat)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Wohnung",
+     "günstige",
+     "Viele",
+     "Leute",
+     "suchen",
+     "junge",
+     "eine"
+    ],
+    "correctSentence": "Viele junge Leute suchen eine günstige Wohnung."
+   },
+   "explanationAfterAnswerDE": "Viele junge Leute suchen eine günstige Wohnung.",
+   "erklaerung": [
+    {
+     "de": "Viele junge Leute suchen eine günstige Wohnung.",
+     "fa": "جوان‌های زیادی دنبال خانه‌ی ارزان‌اند.",
+     "en": "Many young people are looking for an affordable flat."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivendungen-anfang-1",
+   "lessonSlug": "adjektivendungen-anfang",
+   "type": "multipleChoice",
+   "promptDE": "Das ist ein ___ Hotel.",
+   "promptFA": "این هتل گرانی است. کدام درست است؟",
+   "promptEN": "This is an expensive hotel. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "teurer",
+     "teures",
+     "teuer",
+     "teure"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "das Hotel: ein teures Hotel",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "das Hotel: ein teures Hotel",
+       "fa": "das Hotel است؛ -s روی صفت می‌آید",
+       "en": "it is das Hotel; the -s goes onto the adjective"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivendungen-anfang-2",
+   "lessonSlug": "adjektivendungen-anfang",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: سگ کوچک خواب است)",
+   "promptEN": "Complete with the correct form. (Meaning: The little dog is asleep)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der ___ Hund schläft.",
+    "correctAnswer": "kleine",
+    "alternatives": [
+     "kleiner",
+     "klein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der kleine Hund schläft.",
+   "erklaerung": [
+    {
+     "de": "Der kleine Hund schläft.",
+     "fa": "سگ کوچک خواب است.",
+     "en": "The little dog is asleep."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivendungen-anfang-3",
+   "lessonSlug": "adjektivendungen-anfang",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: نشانی تازه‌ای دارم)",
+   "promptEN": "Complete with the correct form. (Meaning: I have a new address)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe eine ___ Adresse.",
+    "correctAnswer": "neue",
+    "alternatives": [
+     "neuen",
+     "neues"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe eine neue Adresse.",
+   "erklaerung": [
+    {
+     "de": "Ich habe eine neue Adresse.",
+     "fa": "نشانی تازه‌ای دارم.",
+     "en": "I have a new address."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivendungen-anfang-4",
+   "lessonSlug": "adjektivendungen-anfang",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: یک چمدان قرمز می‌خرد)",
+   "promptEN": "Complete with the correct form. (Meaning: He's buying a red suitcase)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er kauft einen ___ Koffer.",
+    "correctAnswer": "roten",
+    "alternatives": [
+     "roter",
+     "rote"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er kauft einen roten Koffer.",
+   "erklaerung": [
+    {
+     "de": "Er kauft einen roten Koffer.",
+     "fa": "یک چمدان قرمز می‌خرد.",
+     "en": "He's buying a red suitcase."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivendungen-anfang-5",
+   "lessonSlug": "adjektivendungen-anfang",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خانه‌های قدیمی قشنگ‌اند)",
+   "promptEN": "Complete with the correct form. (Meaning: The old houses are beautiful)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die ___ Häuser sind schön.",
+    "correctAnswer": "alten",
+    "alternatives": [
+     "alte",
+     "alter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die alten Häuser sind schön.",
+   "erklaerung": [
+    {
+     "de": "Die alten Häuser sind schön.",
+     "fa": "خانه‌های قدیمی قشنگ‌اند.",
+     "en": "The old houses are beautiful."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivendungen-anfang-6",
+   "lessonSlug": "adjektivendungen-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Film ist gut.",
+    "instructionDE": "Beginne mit 'Das ist ein'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Das ist ein» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Das ist ein'. Write the whole sentence.",
+    "correctAnswer": "Das ist ein guter Film."
+   },
+   "explanationAfterAnswerDE": "Das ist ein guter Film.",
+   "erklaerung": [
+    {
+     "de": "Das ist ein guter Film.",
+     "fa": "این فیلم خوبی است.",
+     "en": "This is a good film."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivendungen-anfang-7",
+   "lessonSlug": "adjektivendungen-anfang",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der (Tisch)",
+      "right": "neue Tisch"
+     },
+     {
+      "left": "ein (Tisch)",
+      "right": "neuer Tisch"
+     },
+     {
+      "left": "ein (Bett)",
+      "right": "neues Bett"
+     },
+     {
+      "left": "den (Tisch)",
+      "right": "neuen Tisch"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "der (Tisch) – neue Tisch · ein (Tisch) – neuer Tisch · ein (Bett) – neues Bett · den (Tisch) – neuen Tisch",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivendungen-anfang-8",
+   "lessonSlug": "adjektivendungen-anfang",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: برادر کوچکم فوتبال دوست دارد)",
+   "promptEN": "Form a correct sentence. (Meaning: My little brother likes playing football)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "spielt",
+     "kleiner",
+     "Fußball",
+     "Mein",
+     "Bruder",
+     "gern"
+    ],
+    "correctSentence": "Mein kleiner Bruder spielt gern Fußball."
+   },
+   "explanationAfterAnswerDE": "Mein kleiner Bruder spielt gern Fußball.",
+   "erklaerung": [
+    {
+     "de": "Mein kleiner Bruder spielt gern Fußball.",
+     "fa": "برادر کوچکم فوتبال دوست دارد.",
+     "en": "My little brother likes playing football."
+    }
+   ]
+  },
+  {
    "id": "ex-komp-1",
    "lessonSlug": "komparativ-superlativ",
    "type": "multipleChoice",
@@ -1297,6 +2656,329 @@
     {
      "fa": "صفت عالی وصفی: der/die/das + -ste + پایانهٔ صفت.",
      "en": "Attributive superlative: der/die/das + -ste + adjective ending."
+    }
+   ]
+  },
+  {
+   "id": "ex-komp-5",
+   "lessonSlug": "komparativ-superlativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خواهرم از من کوچک‌تر است)",
+   "promptEN": "Complete with the correct form. (Meaning: My sister is younger than me)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Schwester ist jünger ___ ich.",
+    "correctAnswer": "als",
+    "alternatives": [
+     "wie",
+     "denn wie"
+    ]
+   },
+   "explanationAfterAnswerDE": "Meine Schwester ist jünger als ich.",
+   "erklaerung": [
+    {
+     "de": "Meine Schwester ist jünger als ich.",
+     "fa": "خواهرم از من کوچک‌تر است.",
+     "en": "My sister is younger than me."
+    }
+   ]
+  },
+  {
+   "id": "ex-komp-6",
+   "lessonSlug": "komparativ-superlativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: چای به اندازه‌ی قهوه داغ است)",
+   "promptEN": "Complete with the correct form. (Meaning: The tea is just as hot as the coffee)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Tee ist genauso heiß ___ der Kaffee.",
+    "correctAnswer": "wie",
+    "alternatives": [
+     "als",
+     "dann"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Tee ist genauso heiß wie der Kaffee.",
+   "erklaerung": [
+    {
+     "de": "Der Tee ist genauso heiß wie der Kaffee.",
+     "fa": "چای به اندازه‌ی قهوه داغ است.",
+     "en": "The tea is just as hot as the coffee."
+    }
+   ]
+  },
+  {
+   "id": "ex-komp-7",
+   "lessonSlug": "komparativ-superlativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Bus ist billig.",
+    "instructionDE": "Vergleiche mit 'das Taxi'. Benutze den Komparativ. Schreib den ganzen Satz.",
+    "instructionFA": "با das Taxi مقایسه کن. از شکل تفضیلی استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Compare it with 'das Taxi'. Use the comparative. Write the whole sentence.",
+    "correctAnswer": "Der Bus ist billiger als das Taxi."
+   },
+   "explanationAfterAnswerDE": "Der Bus ist billiger als das Taxi.",
+   "erklaerung": [
+    {
+     "de": "Der Bus ist billiger als das Taxi.",
+     "fa": "اتوبوس از تاکسی ارزان‌تر است.",
+     "en": "The bus is cheaper than the taxi."
+    }
+   ]
+  },
+  {
+   "id": "ex-komp-8",
+   "lessonSlug": "komparativ-superlativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: آب‌سیب سرد را از همه بیشتر دوست دارم)",
+   "promptEN": "Form a correct sentence. (Meaning: I like cold apple juice best)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Apfelsaft",
+     "ich",
+     "liebsten",
+     "Am",
+     "trinke",
+     "kalten"
+    ],
+    "correctSentence": "Am liebsten trinke ich kalten Apfelsaft."
+   },
+   "explanationAfterAnswerDE": "Am liebsten trinke ich kalten Apfelsaft.",
+   "erklaerung": [
+    {
+     "de": "Am liebsten trinke ich kalten Apfelsaft.",
+     "fa": "آب‌سیب سرد را از همه بیشتر دوست دارم.",
+     "en": "I like cold apple juice best."
+    }
+   ]
+  },
+  {
+   "id": "ex-vergleiche-genauer-1",
+   "lessonSlug": "vergleiche-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Ich hätte gern eine ___ Wohnung.",
+   "promptFA": "خانه‌ی روشن‌تری می‌خواستم. کدام درست است؟",
+   "promptEN": "I'd like a brighter flat. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mehr helle",
+     "hellere",
+     "heller",
+     "helleren"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "hell + er + e: eine hellere Wohnung",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "hell + er + e: eine hellere Wohnung",
+       "fa": "die Wohnung: بعد از -er پایانه‌ی -e می‌آید",
+       "en": "die Wohnung: the ending -e follows -er"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-vergleiche-genauer-2",
+   "lessonSlug": "vergleiche-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دنبال میز بزرگ‌تری هستیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We are looking for a bigger table)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir suchen einen ___ Tisch.",
+    "correctAnswer": "größeren",
+    "alternatives": [
+     "größer",
+     "größerer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir suchen einen größeren Tisch.",
+   "erklaerung": [
+    {
+     "de": "Wir suchen einen größeren Tisch.",
+     "fa": "دنبال میز بزرگ‌تری هستیم.",
+     "en": "We are looking for a bigger table."
+    }
+   ]
+  },
+  {
+   "id": "ex-vergleiche-genauer-3",
+   "lessonSlug": "vergleiche-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: زندگی مدام گران‌تر می‌شود)",
+   "promptEN": "Complete with the correct form. (Meaning: Life is getting more and more expensive)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Leben wird immer ___.",
+    "correctAnswer": "teurer",
+    "alternatives": [
+     "teuer",
+     "am teuersten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Leben wird immer teurer.",
+   "erklaerung": [
+    {
+     "de": "Das Leben wird immer teurer.",
+     "fa": "زندگی مدام گران‌تر می‌شود.",
+     "en": "Life is getting more and more expensive."
+    }
+   ]
+  },
+  {
+   "id": "ex-vergleiche-genauer-4",
+   "lessonSlug": "vergleiche-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: برج دانوب خیلی از خانه‌ی ما بلندتر است)",
+   "promptEN": "Complete with the correct form. (Meaning: The Danube Tower is much taller than our building)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Donauturm ist ___ höher als unser Haus.",
+    "correctAnswer": "viel",
+    "alternatives": [
+     "sehr",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Donauturm ist viel höher als unser Haus.",
+   "erklaerung": [
+    {
+     "de": "Der Donauturm ist viel höher als unser Haus.",
+     "fa": "برج دانوب خیلی از خانه‌ی ما بلندتر است.",
+     "en": "The Danube Tower is much taller than our building."
+    }
+   ]
+  },
+  {
+   "id": "ex-vergleiche-genauer-5",
+   "lessonSlug": "vergleiche-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این یکی از قدیمی‌ترین درخت‌های پارک است)",
+   "promptEN": "Complete with the correct form. (Meaning: This is one of the oldest trees in the park)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist einer der ältesten ___ im Park.",
+    "correctAnswer": "Bäume",
+    "alternatives": [
+     "Baum",
+     "Baumes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das ist einer der ältesten Bäume im Park.",
+   "erklaerung": [
+    {
+     "de": "Das ist einer der ältesten Bäume im Park.",
+     "fa": "این یکی از قدیمی‌ترین درخت‌های پارک است.",
+     "en": "This is one of the oldest trees in the park."
+    }
+   ]
+  },
+  {
+   "id": "ex-vergleiche-genauer-6",
+   "lessonSlug": "vergleiche-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Dieses Hotel ist gut.",
+    "instructionDE": "Beginne mit 'Das ist das' und benutze den Superlativ. Schreib den ganzen Satz.",
+    "instructionFA": "با «Das ist das» شروع کن و شکل عالی را به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Das ist das' and use the superlative. Write the whole sentence.",
+    "correctAnswer": "Das ist das beste Hotel."
+   },
+   "explanationAfterAnswerDE": "Das ist das beste Hotel.",
+   "erklaerung": [
+    {
+     "de": "Das ist das beste Hotel.",
+     "fa": "این بهترین هتل است.",
+     "en": "This is the best hotel."
+    }
+   ]
+  },
+  {
+   "id": "ex-vergleiche-genauer-7",
+   "lessonSlug": "vergleiche-genauer",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "doppelt so teuer",
+      "right": "wie früher"
+     },
+     {
+      "left": "viel teurer",
+      "right": "als früher"
+     },
+     {
+      "left": "immer",
+      "right": "teurer"
+     },
+     {
+      "left": "einer der",
+      "right": "teuersten Orte"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "doppelt so teuer – wie früher · viel teurer – als früher · immer – teurer · einer der – teuersten Orte",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-vergleiche-genauer-8",
+   "lessonSlug": "vergleiche-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: راه او تا محل کار از من کوتاه‌تر است)",
+   "promptEN": "Form a correct sentence. (Meaning: She has a shorter way to work than I do)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "zur",
+     "Arbeit",
+     "hat",
+     "kürzeren",
+     "als",
+     "Weg",
+     "Sie",
+     "einen",
+     "ich"
+    ],
+    "correctSentence": "Sie hat einen kürzeren Weg zur Arbeit als ich."
+   },
+   "explanationAfterAnswerDE": "Sie hat einen kürzeren Weg zur Arbeit als ich.",
+   "erklaerung": [
+    {
+     "de": "Sie hat einen kürzeren Weg zur Arbeit als ich.",
+     "fa": "راه او تا محل کار از من کوتاه‌تر است.",
+     "en": "She has a shorter way to work than I do."
     }
    ]
   },

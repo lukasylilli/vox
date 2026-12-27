@@ -1012,17 +1012,16 @@
    "titleFA": "قید حالت/کیفیت",
    "titleEN": "Adverbs of Manner",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "adverbien",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Wie macht man es?",
+     "headingFA": "چطور انجام می‌شود؟",
+     "headingEN": "How is it done?",
      "bodyDE": "Modaladverbien beantworten die Frage 'wie?' und beschreiben die Art und Weise einer Handlung. Viele werden aus Adjektiven gebildet (schnell, langsam, gern, leider, gewiss).",
      "teile": [
       {
@@ -1070,6 +1069,88 @@
        "en": "Many adjectives are also used as adverbs without any change, such as schnell and langsam."
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "gern, lieber, am liebsten",
+     "headingFA": "gern، lieber، am liebsten",
+     "headingEN": "gern, lieber, am liebsten",
+     "bodyDE": "«gern» steht beim Verb und heißt: Es macht mir Freude. Vergleich: lieber (mehr als etwas anderes), am liebsten (Nummer eins). Bei Dingen allein sagt man «mögen».",
+     "teile": [
+      {
+       "fa": "کاری را دوست داری؟ فعل و gern. فقط چیزی را؟ mögen:",
+       "en": "Do you like doing something? Use a verb with gern. Just a thing? Use mögen:"
+      },
+      {
+       "de": "Ich trinke **gern** Tee.",
+       "fa": "چای دوست دارم.",
+       "en": "I like drinking tea."
+      },
+      {
+       "de": "Ich trinke **lieber** Kaffee **als** Tee.",
+       "fa": "قهوه را به چای ترجیح می‌دهم.",
+       "en": "I prefer coffee to tea."
+      },
+      {
+       "de": "**Am liebsten** trinke ich Wasser.",
+       "fa": "آب را از همه بیشتر دوست دارم.",
+       "en": "I like drinking water best."
+      },
+      {
+       "de": "Ich gern trinke Tee.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "leider, vielleicht, hoffentlich",
+     "headingFA": "leider، vielleicht، hoffentlich",
+     "headingEN": "leider, vielleicht, hoffentlich",
+     "bodyDE": "Diese Wörter zeigen, was der Sprecher denkt oder fühlt. Sie stehen oft auf Position 1. Danach kommt sofort das Verb: Hoffentlich regnet es nicht.",
+     "teile": [
+      {
+       "fa": "اگر اول جمله بیاید، فعل بلافاصله بعدش است:",
+       "en": "If it comes first, the verb follows immediately:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "leider",
+         "fa": "متأسفانه",
+         "en": "unfortunately"
+        },
+        {
+         "de": "vielleicht",
+         "fa": "شاید",
+         "en": "maybe"
+        },
+        {
+         "de": "hoffentlich",
+         "fa": "امیدوارم",
+         "en": "hopefully"
+        }
+       ]
+      },
+      {
+       "de": "**Vielleicht** komme ich später.",
+       "fa": "شاید دیرتر بیایم.",
+       "en": "Maybe I'll come later."
+      },
+      {
+       "de": "**Hoffentlich** regnet es morgen nicht.",
+       "fa": "امیدوارم فردا باران نیاید.",
+       "en": "Hopefully it won't rain tomorrow."
+      },
+      {
+       "de": "Vielleicht ich komme später.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -1110,15 +1191,293 @@
      "meaningEN": "The colleagues work very carefully."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Häufige Modaladverbien",
+     "titleFA": "قیدهای پرکاربرد",
+     "titleEN": "Common adverbs",
+     "style": "simple",
+     "columns": [
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "gern",
+       "cells": [
+        "mit Freude",
+        "Ich tanze gern."
+       ]
+      },
+      {
+       "rowLabel": "leider",
+       "cells": [
+        "Das ist schade.",
+        "Leider regnet es."
+       ]
+      },
+      {
+       "rowLabel": "vielleicht",
+       "cells": [
+        "Es ist möglich.",
+        "Vielleicht schläft er."
+       ]
+      },
+      {
+       "rowLabel": "hoffentlich",
+       "cells": [
+        "Ich wünsche es mir.",
+        "Hoffentlich klappt es."
+       ]
+      },
+      {
+       "rowLabel": "zusammen",
+       "cells": [
+        "nicht allein",
+        "Wir kochen zusammen."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "grad-und-satzadverbien",
     "komparativ-superlativ"
    ],
    "exerciseSlugs": [
     "ex-modadv-1",
     "ex-modadv-2",
     "ex-modadv-3",
-    "ex-modadv-4"
+    "ex-modadv-4",
+    "ex-modadv-5",
+    "ex-modadv-6",
+    "ex-modadv-7",
+    "ex-modadv-8"
+   ]
+  },
+  {
+   "id": "grad-und-satzadverbien",
+   "slug": "grad-und-satzadverbien",
+   "titleDE": "ziemlich, kaum, wahrscheinlich, glücklicherweise: Grad und Meinung",
+   "titleFA": "ziemlich، kaum، wahrscheinlich: درجه و نظر",
+   "titleEN": "ziemlich, kaum, wahrscheinlich: degree and opinion",
+   "levels": [
+    "B1"
+   ],
+   "category": "adverbien",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Wie sehr? etwas, ziemlich, sehr, zu",
+     "headingFA": "چقدر؟ etwas، ziemlich، sehr، zu",
+     "headingEN": "How much? etwas, ziemlich, sehr, zu",
+     "bodyDE": "Gradadverbien stehen direkt vor dem Adjektiv oder Adverb: ziemlich kalt, sehr schnell. «zu» heißt: mehr als gut ist. Es ist ein Problem.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی sehr فقط «خیلی» است، zu یعنی «بیش از حد»:",
+       "en": "sehr is just «very», but zu means «more than is good»:"
+      },
+      {
+       "de": "Der Koffer ist **sehr** schwer.",
+       "fa": "چمدان خیلی سنگین است.",
+       "en": "The suitcase is very heavy."
+      },
+      {
+       "de": "Der Koffer ist **zu** schwer, ich kann ihn nicht tragen.",
+       "fa": "چمدان زیادی سنگین است، نمی‌توانم حملش کنم.",
+       "en": "The suitcase is too heavy, I can't carry it."
+      },
+      {
+       "de": "Es ist **ziemlich** kalt.",
+       "fa": "هوا نسبتاً سرد است.",
+       "en": "It's quite cold."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "kaum, fast, wenigstens",
+     "headingFA": "kaum، fast، wenigstens",
+     "headingEN": "kaum, fast, wenigstens",
+     "bodyDE": "kaum = fast nicht; es ist schon negativ. fast = es fehlt nur wenig. wenigstens = das ist das Minimum und immerhin gut.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی kaum خودش منفی است و nicht لازم ندارد:",
+       "en": "kaum is already negative and needs no nicht:"
+      },
+      {
+       "de": "Ich kann dich **kaum** hören.",
+       "fa": "صدایت را به‌سختی می‌شنوم.",
+       "en": "I can hardly hear you."
+      },
+      {
+       "de": "Der Kuchen ist **fast** fertig.",
+       "fa": "کیک تقریباً آماده است.",
+       "en": "The cake is almost ready."
+      },
+      {
+       "de": "Ruf **wenigstens** an!",
+       "fa": "دست‌کم زنگ بزن!",
+       "en": "At least give me a call!"
+      },
+      {
+       "de": "Ich kann dich kaum nicht hören.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Meinung in einem Wort",
+     "headingFA": "نظر در یک کلمه",
+     "headingEN": "An opinion in one word",
+     "bodyDE": "Satzadverbien bewerten den ganzen Satz: sicher, wahrscheinlich, angeblich. Viele enden auf -weise: glücklicherweise, normalerweise, möglicherweise. Sie sind keine Adjektive und stehen nie vor einem Nomen.",
+     "teile": [
+      {
+       "fa": "از «حتماً» تا «شاید» مرتب شده است:",
+       "en": "Ordered from «certainly» to «possibly»:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sicher",
+         "fa": "حتماً",
+         "en": "certainly"
+        },
+        {
+         "de": "wahrscheinlich",
+         "fa": "احتمالاً",
+         "en": "probably"
+        },
+        {
+         "de": "möglicherweise",
+         "fa": "ممکن است",
+         "en": "possibly"
+        }
+       ]
+      },
+      {
+       "de": "**Wahrscheinlich** kommt er später.",
+       "fa": "احتمالاً دیرتر می‌آید.",
+       "en": "He'll probably come later."
+      },
+      {
+       "de": "**Glücklicherweise** ist nichts passiert.",
+       "fa": "خوشبختانه اتفاقی نیفتاد.",
+       "en": "Fortunately nothing happened."
+      },
+      {
+       "de": "**Normalerweise** stehe ich um sechs auf.",
+       "fa": "معمولاً ساعت شش بیدار می‌شوم.",
+       "en": "I normally get up at six."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Angeblich hat er im Lotto gewonnen.",
+     "meaningFA": "می‌گویند در لاتاری برنده شده است.",
+     "meaningEN": "He has supposedly won the lottery."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich habe letzte Nacht kaum geschlafen.",
+     "meaningFA": "دیشب تقریباً نخوابیدم.",
+     "meaningEN": "I hardly slept last night."
+    },
+    {
+     "id": "ex-3",
+     "german": "Der Film war ziemlich langweilig.",
+     "meaningFA": "فیلم نسبتاً خسته‌کننده بود.",
+     "meaningEN": "The film was rather boring."
+    },
+    {
+     "id": "ex-4",
+     "german": "Leider ist die Hose mir zu eng.",
+     "meaningFA": "متأسفانه شلوار برایم تنگ است.",
+     "meaningEN": "Unfortunately the trousers are too tight for me."
+    },
+    {
+     "id": "ex-5",
+     "german": "Sie hat sicher viel zu tun.",
+     "meaningFA": "حتماً خیلی کار دارد.",
+     "meaningEN": "She certainly has a lot to do."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir waren fast eine Stunde im Stau.",
+     "meaningFA": "تقریباً یک ساعت در ترافیک بودیم.",
+     "meaningEN": "We were stuck in traffic for almost an hour."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Von wenig bis zu viel",
+     "titleFA": "از کم تا زیادی",
+     "titleEN": "From a little to too much",
+     "style": "simple",
+     "columns": [
+      "Grad",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "kaum",
+       "cells": [
+        "fast nicht",
+        "Er schläft kaum."
+       ]
+      },
+      {
+       "rowLabel": "etwas",
+       "cells": [
+        "ein bisschen",
+        "Sie ist etwas müde."
+       ]
+      },
+      {
+       "rowLabel": "ziemlich",
+       "cells": [
+        "mehr als normal",
+        "Das ist ziemlich teuer."
+       ]
+      },
+      {
+       "rowLabel": "sehr",
+       "cells": [
+        "stark",
+        "Das ist sehr teuer."
+       ]
+      },
+      {
+       "rowLabel": "zu",
+       "cells": [
+        "mehr als gut ist",
+        "Das ist zu teuer."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "modaladverbien"
+   ],
+   "exerciseSlugs": [
+    "ex-grad-und-satzadverbien-1",
+    "ex-grad-und-satzadverbien-2",
+    "ex-grad-und-satzadverbien-3",
+    "ex-grad-und-satzadverbien-4",
+    "ex-grad-und-satzadverbien-5",
+    "ex-grad-und-satzadverbien-6",
+    "ex-grad-und-satzadverbien-7",
+    "ex-grad-und-satzadverbien-8"
    ]
   },
   {
@@ -2279,6 +2638,327 @@
     {
      "fa": "«gern» معمولاً مستقیم بعد از فعل صرف‌شده می‌آید.",
      "en": "'gern' usually comes right after the conjugated verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-modadv-5",
+   "lessonSlug": "modaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تنیس را به فوتبال ترجیح می‌دهم)",
+   "promptEN": "Complete with the correct form. (Meaning: I prefer playing tennis to football)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich spiele ___ Tennis als Fußball.",
+    "correctAnswer": "lieber",
+    "alternatives": [
+     "gern",
+     "am liebsten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich spiele lieber Tennis als Fußball.",
+   "erklaerung": [
+    {
+     "de": "Ich spiele lieber Tennis als Fußball.",
+     "fa": "تنیس را به فوتبال ترجیح می‌دهم.",
+     "en": "I prefer playing tennis to football."
+    }
+   ]
+  },
+  {
+   "id": "ex-modadv-6",
+   "lessonSlug": "modaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امیدوارم زود خوب شوی)",
+   "promptEN": "Complete with the correct form. (Meaning: I hope you'll get well soon)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ wirst du bald gesund.",
+    "correctAnswer": "Hoffentlich",
+    "alternatives": [
+     "Leider",
+     "Gern"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hoffentlich wirst du bald gesund.",
+   "erklaerung": [
+    {
+     "de": "Hoffentlich wirst du bald gesund.",
+     "fa": "امیدوارم زود خوب شوی.",
+     "en": "I hope you'll get well soon."
+    }
+   ]
+  },
+  {
+   "id": "ex-modadv-7",
+   "lessonSlug": "modaladverbien",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich kann nicht kommen.",
+    "instructionDE": "Beginne mit 'Leider'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Leider» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Leider'. Write the whole sentence.",
+    "correctAnswer": "Leider kann ich nicht kommen."
+   },
+   "explanationAfterAnswerDE": "Leider kann ich nicht kommen.",
+   "erklaerung": [
+    {
+     "de": "Leider kann ich nicht kommen.",
+     "fa": "متأسفانه نمی‌توانم بیایم.",
+     "en": "Unfortunately I can't come."
+    }
+   ]
+  },
+  {
+   "id": "ex-modadv-8",
+   "lessonSlug": "modaladverbien",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: شاید یکشنبه به گراتس برویم)",
+   "promptEN": "Form a correct sentence. (Meaning: Maybe we'll go to Graz on Sunday)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wir",
+     "Sonntag",
+     "nach",
+     "am",
+     "Vielleicht",
+     "fahren",
+     "Graz"
+    ],
+    "correctSentence": "Vielleicht fahren wir am Sonntag nach Graz."
+   },
+   "explanationAfterAnswerDE": "Vielleicht fahren wir am Sonntag nach Graz.",
+   "erklaerung": [
+    {
+     "de": "Vielleicht fahren wir am Sonntag nach Graz.",
+     "fa": "شاید یکشنبه به گراتس برویم.",
+     "en": "Maybe we'll go to Graz on Sunday."
+    }
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-1",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "multipleChoice",
+   "promptDE": "Die Suppe ist ___ heiß. Ich kann sie noch nicht essen.",
+   "promptFA": "سوپ زیادی داغ است. هنوز نمی‌توانم بخورمش. کدام درست است؟",
+   "promptEN": "The soup is too hot. I can't eat it yet. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "fast",
+     "kaum",
+     "zu",
+     "wenigstens"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "zu heiß",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zu heiß",
+       "fa": "بیش از حد است و مشکل درست می‌کند",
+       "en": "it is more than is good and causes a problem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-2",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این‌قدر سروصداست که صدایت را به‌سختی می‌فهمم)",
+   "promptEN": "Complete with the correct form. (Meaning: It's so loud, I can hardly understand you)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ist so laut, ich verstehe dich ___.",
+    "correctAnswer": "kaum",
+    "alternatives": [
+     "sehr",
+     "ziemlich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es ist so laut, ich verstehe dich kaum.",
+   "erklaerung": [
+    {
+     "de": "Es ist so laut, ich verstehe dich kaum.",
+     "fa": "این‌قدر سروصداست که صدایت را به‌سختی می‌فهمم.",
+     "en": "It's so loud, I can hardly understand you."
+    }
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-3",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کفش‌ها برایم کوچک‌اند، سایز ۴۰ لازم دارم)",
+   "promptEN": "Complete with the correct form. (Meaning: The shoes are too small for me, I need size 40)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Schuhe sind mir ___ klein, ich brauche Größe 40.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "kaum",
+     "wenigstens"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Schuhe sind mir zu klein, ich brauche Größe 40.",
+   "erklaerung": [
+    {
+     "de": "Die Schuhe sind mir zu klein, ich brauche Größe 40.",
+     "fa": "کفش‌ها برایم کوچک‌اند، سایز ۴۰ لازم دارم.",
+     "en": "The shoes are too small for me, I need size 40."
+    }
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-4",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تقریباً رسیده‌ایم، فقط دو دقیقه مانده)",
+   "promptEN": "Complete with the correct form. (Meaning: We're almost there, just two more minutes)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir sind ___ da, nur noch zwei Minuten.",
+    "correctAnswer": "fast",
+    "alternatives": [
+     "sehr",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir sind fast da, nur noch zwei Minuten.",
+   "erklaerung": [
+    {
+     "de": "Wir sind fast da, nur noch zwei Minuten.",
+     "fa": "تقریباً رسیده‌ایم، فقط دو دقیقه مانده.",
+     "en": "We're almost there, just two more minutes."
+    }
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-5",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خوشبختانه کسی آسیب ندید)",
+   "promptEN": "Complete with the correct form. (Meaning: Fortunately nobody was hurt)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ hat sich niemand verletzt.",
+    "correctAnswer": "Glücklicherweise",
+    "alternatives": [
+     "Glücklich",
+     "Glückliche"
+    ]
+   },
+   "explanationAfterAnswerDE": "Glücklicherweise hat sich niemand verletzt.",
+   "erklaerung": [
+    {
+     "de": "Glücklicherweise hat sich niemand verletzt.",
+     "fa": "خوشبختانه کسی آسیب ندید.",
+     "en": "Fortunately nobody was hurt."
+    }
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-6",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er kommt heute nicht.",
+    "instructionDE": "Beginne mit 'Wahrscheinlich'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Wahrscheinlich» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Wahrscheinlich'. Write the whole sentence.",
+    "correctAnswer": "Wahrscheinlich kommt er heute nicht."
+   },
+   "explanationAfterAnswerDE": "Wahrscheinlich kommt er heute nicht.",
+   "erklaerung": [
+    {
+     "de": "Wahrscheinlich kommt er heute nicht.",
+     "fa": "احتمالاً امروز نمی‌آید.",
+     "en": "He probably isn't coming today."
+    }
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-7",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "kaum",
+      "right": "fast nicht"
+     },
+     {
+      "left": "ziemlich",
+      "right": "mehr als normal"
+     },
+     {
+      "left": "wenigstens",
+      "right": "das Minimum"
+     },
+     {
+      "left": "angeblich",
+      "right": "man sagt es"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "kaum – fast nicht · ziemlich – mehr als normal · wenigstens – das Minimum · angeblich – man sagt es",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-8",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: معمولاً با دوچرخه می‌روم)",
+   "promptEN": "Form a correct sentence. (Meaning: I normally go by bike)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "fahre",
+     "mit",
+     "Normalerweise",
+     "ich",
+     "dem",
+     "Rad"
+    ],
+    "correctSentence": "Normalerweise fahre ich mit dem Rad."
+   },
+   "explanationAfterAnswerDE": "Normalerweise fahre ich mit dem Rad.",
+   "erklaerung": [
+    {
+     "de": "Normalerweise fahre ich mit dem Rad.",
+     "fa": "معمولاً با دوچرخه می‌روم.",
+     "en": "I normally go by bike."
     }
    ]
   },

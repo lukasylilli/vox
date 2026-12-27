@@ -156,3 +156,4 @@
 - `temp/artikel-lektionen` (2026-12-27 gemergt: Themen der Deck-Übungen und Lektionen zum Artikel)
 - `temp/leitner-ordner` (2026-12-27 gemergt: Bereich «Wörter» nach Gruppen, Übungslisten je Deck)
 - `temp/grammatik-a1-a2` (2026-12-27 gemergt: Stufe 5, Runde 1)
+- `temp/grammatik-a2-b1` (2026-12-27 gemergt: Stufe 5, Runde 2)

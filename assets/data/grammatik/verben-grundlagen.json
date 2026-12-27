@@ -363,9 +363,9 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Das Verb «sein»",
+     "headingFA": "فعل sein",
+     "headingEN": "The verb sein",
      "bodyDE": "'sein' ist ein unregelmäßiges Verb und eines der wichtigsten Verben im Deutschen. Es wird auch als Hilfsverb im Perfekt bei Bewegungsverben verwendet.",
      "teile": [
       {
@@ -390,6 +390,77 @@
        "de": "Er **ist** nach Hause gegangen.",
        "fa": "به خانه رفت.",
        "en": "He went home."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wozu braucht man «sein»?",
+     "headingFA": "کجا sein می‌آید؟",
+     "headingEN": "When do you use sein?",
+     "bodyDE": "Mit «sein» sagt man: Name, Beruf, Alter, Herkunft, Ort und Eigenschaft. Ich bin Lena. Ich bin 30 Jahre alt. Ich bin aus Graz.",
+     "teile": [
+      {
+       "fa": "با sein خودت را معرفی می‌کنی:",
+       "en": "You introduce yourself with sein:"
+      },
+      {
+       "de": "Ich **bin** Lena.",
+       "fa": "من لنا هستم.",
+       "en": "I'm Lena."
+      },
+      {
+       "de": "Ich **bin** 30 Jahre alt.",
+       "fa": "سی سالم است.",
+       "en": "I'm 30 years old."
+      },
+      {
+       "de": "Mein Bruder **ist** Koch.",
+       "fa": "برادرم آشپز است.",
+       "en": "My brother is a cook."
+      },
+      {
+       "fa": "در فارسی «گرسنه‌ام» می‌گوییم، ولی در آلمانی گرسنگی را «داریم»:",
+       "en": "In English you are hungry, but in German you have hunger:"
+      },
+      {
+       "de": "Ich **habe** Hunger.",
+       "fa": "گرسنه‌ام.",
+       "en": "I'm hungry."
+      },
+      {
+       "de": "Ich bin Hunger.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Frage und «nicht»",
+     "headingFA": "سؤال و منفی",
+     "headingEN": "Questions and nicht",
+     "bodyDE": "In der Ja/Nein-Frage steht «sein» am Anfang: Bist du müde? «nicht» steht nach «sein» und vor dem Adjektiv oder dem Ort: Ich bin nicht müde.",
+     "teile": [
+      {
+       "fa": "در سؤال، فعل اول می‌آید:",
+       "en": "In a question the verb comes first:"
+      },
+      {
+       "de": "**Bist** du zu Hause?",
+       "fa": "خانه‌ای؟",
+       "en": "Are you at home?"
+      },
+      {
+       "de": "Das Hotel **ist nicht** teuer.",
+       "fa": "هتل گران نیست.",
+       "en": "The hotel is not expensive."
+      },
+      {
+       "de": "Wo **seid** ihr?",
+       "fa": "کجایید؟",
+       "en": "Where are you?"
       }
      ]
     }
@@ -511,9 +582,9 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Das Verb «haben»",
+     "headingFA": "فعل haben",
+     "headingEN": "The verb haben",
      "bodyDE": "'haben' ist neben 'sein' das zweite wichtige Hilfsverb im Deutschen. Es wird für Besitz verwendet und außerdem als Hilfsverb im Perfekt bei den meisten Verben.",
      "teile": [
       {
@@ -538,6 +609,87 @@
        "de": "Ich **habe** gut geschlafen.",
        "fa": "خوب خوابیدم.",
        "en": "I slept well."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "«haben» braucht den Akkusativ",
+     "headingFA": "haben با آکوزاتیو می‌آید",
+     "headingEN": "haben takes the accusative",
+     "bodyDE": "Was man hat, steht im Akkusativ: einen Bruder, eine Schwester, ein Auto. Nur maskulin ändert sich: ein – einen, kein – keinen.",
+     "teile": [
+      {
+       "fa": "فقط آرتیکل مذکر عوض می‌شود:",
+       "en": "Only the masculine article changes:"
+      },
+      {
+       "de": "Ich habe **einen** Bruder.",
+       "fa": "یک برادر دارم.",
+       "en": "I have a brother."
+      },
+      {
+       "de": "Ich habe **eine** Katze.",
+       "fa": "یک گربه دارم.",
+       "en": "I have a cat."
+      },
+      {
+       "de": "Er hat **keinen** Computer.",
+       "fa": "او کامپیوتر ندارد.",
+       "en": "He doesn't have a computer."
+      },
+      {
+       "de": "Ich habe ein Bruder.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Feste Ausdrücke mit «haben»",
+     "headingFA": "عبارت‌های ثابت با haben",
+     "headingEN": "Fixed phrases with haben",
+     "bodyDE": "Viele Gefühle und Situationen sagt man mit «haben» und ohne Artikel: Hunger haben, Durst haben, Angst haben, Zeit haben, recht haben.",
+     "teile": [
+      {
+       "fa": "این‌ها در انگلیسی با be می‌آیند، در آلمانی با haben:",
+       "en": "English often uses be here; German uses haben:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "Hunger haben",
+         "fa": "گرسنه بودن",
+         "en": "to be hungry"
+        },
+        {
+         "de": "Durst haben",
+         "fa": "تشنه بودن",
+         "en": "to be thirsty"
+        },
+        {
+         "de": "Angst haben",
+         "fa": "ترسیدن",
+         "en": "to be afraid"
+        },
+        {
+         "de": "recht haben",
+         "fa": "حق داشتن",
+         "en": "to be right"
+        }
+       ]
+      },
+      {
+       "de": "Das Kind **hat** Durst.",
+       "fa": "بچه تشنه است.",
+       "en": "The child is thirsty."
+      },
+      {
+       "de": "Du **hast** recht.",
+       "fa": "حق با توست.",
+       "en": "You're right."
       }
      ]
     }
@@ -659,9 +811,9 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Ein Muster für viele Verben",
+     "headingFA": "یک الگو برای فعل‌های زیاد",
+     "headingEN": "One pattern for many verbs",
      "bodyDE": "Regelmäßige Verben folgen im Präsens, Präteritum und Perfekt einem festen Muster. Der Stamm bleibt gleich, nur die Endungen ändern sich. Im Perfekt bilden sie das Partizip II mit ge- + Stamm + -t.",
      "teile": [
       {
@@ -696,6 +848,69 @@
        "de": "Gestern **hat** sie Nudeln **gekocht**.",
        "fa": "دیروز ماکارونی پخت.",
        "en": "Yesterday she cooked pasta."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Die Endungen im Präsens",
+     "headingFA": "پایانه‌ها در زمان حال",
+     "headingEN": "The endings in the present tense",
+     "bodyDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Der Stamm ist das Verb ohne -en: lernen – lern.",
+     "teile": [
+      {
+       "fa": "اول -en را بردار، بعد پایانه را اضافه کن:",
+       "en": "First take off -en, then add the ending:"
+      },
+      {
+       "de": "Ich **lerne** Deutsch.",
+       "fa": "آلمانی یاد می‌گیرم.",
+       "en": "I'm learning German."
+      },
+      {
+       "de": "**Lernst** du auch Deutsch?",
+       "fa": "تو هم آلمانی یاد می‌گیری؟",
+       "en": "Are you learning German, too?"
+      },
+      {
+       "de": "Wir **lernen** zusammen.",
+       "fa": "با هم یاد می‌گیریم.",
+       "en": "We learn together."
+      },
+      {
+       "de": "Er lernen Deutsch.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Stamm auf -t oder -d: ein -e- mehr",
+     "headingFA": "ریشه با -t یا -d: یک -e- بیشتر",
+     "headingEN": "Stem in -t or -d: an extra -e-",
+     "bodyDE": "Bei arbeiten, warten, finden und öffnen kommt vor -st und -t ein -e-: du arbeitest, er wartet, ihr findet. So kann man es gut sprechen.",
+     "teile": [
+      {
+       "fa": "این -e- فقط برای راحت تلفظ کردن است:",
+       "en": "This -e- only makes it easier to pronounce:"
+      },
+      {
+       "de": "Er **arbeitet** im Büro.",
+       "fa": "او در دفتر کار می‌کند.",
+       "en": "He works in an office."
+      },
+      {
+       "de": "**Wartest** du schon lange?",
+       "fa": "خیلی وقت است منتظری؟",
+       "en": "Have you been waiting long?"
+      },
+      {
+       "de": "Er arbeitt im Büro.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -750,7 +965,70 @@
      "meaningEN": "The colleagues organized the meeting."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Regelmäßige Verben im Präsens",
+     "titleFA": "فعل‌های باقاعده در زمان حال",
+     "titleEN": "Regular verbs in the present tense",
+     "style": "simple",
+     "columns": [
+      "lernen",
+      "wohnen",
+      "arbeiten"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "lerne",
+        "wohne",
+        "arbeite"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "lernst",
+        "wohnst",
+        "arbeitest"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "lernt",
+        "wohnt",
+        "arbeitet"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "lernen",
+        "wohnen",
+        "arbeiten"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "lernt",
+        "wohnt",
+        "arbeitet"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "lernen",
+        "wohnen",
+        "arbeiten"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "konjugation-praesens"
    ],

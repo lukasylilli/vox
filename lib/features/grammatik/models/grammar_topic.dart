@@ -85,19 +85,16 @@ const grammarTopics = <String, GrammarTopicMeta>{
     titleFa  : 'gt_passiv',
     assetPath: 'assets/data/passiv_grammar.json',
   ),
-  'zu-dass': GrammarTopicMeta(
-    titleDe  : 'zu und dass',
-    titleFa  : 'gt_zu_dass',
-    assetPath: 'assets/data/zu_dass_grammar.json',
-  ),
-  'tempusformen': GrammarTopicMeta(
-    titleDe  : 'Tempusformen',
-    titleFa  : 'gt_tempus',
-    assetPath: 'assets/data/tempusformen_grammar.json',
-  ),
   'kasus': GrammarTopicMeta(
     titleDe  : 'Dativ oder Akkusativ',
     titleFa  : 'gt_kasus',
     assetPath: 'assets/data/kasus_grammar.json',
   ),
+};
+
+/// Frühere Themen-Seiten, die jetzt normale Lektionen sind (Stufe 5):
+/// alte Adressen `/grammatik/thema/<id>` führen zur Lektion.
+const grammarTopicZuLektion = <String, String>{
+  'zu-dass'     : 'zu-dass',
+  'tempusformen': 'tempusformen-ueberblick',
 };

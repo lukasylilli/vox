@@ -1516,17 +1516,16 @@
    "titleFA": "حرف‌اضافهٔ مکانی و زمانی",
    "titleEN": "Local and Temporal Prepositions",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "praepositionen",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Ort oder Zeit?",
+     "headingFA": "مکان یا زمان؟",
+     "headingEN": "Place or time?",
      "bodyDE": "Manche Präpositionen zeigen speziell Ort (in, an, bei, nach, zu) oder Zeit (an, in, um, seit, bis) an. Die Bedeutung kann je nach Kontext unterschiedlich sein — z.B. 'in' für geschlossene Räume/Zeiträume, 'an' für Flächen/Tage.",
      "teile": [
       {
@@ -1603,6 +1602,83 @@
          "en": "until Friday"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wann? am, im, um",
+     "headingFA": "کی؟ am، im، um",
+     "headingEN": "When? am, im, um",
+     "bodyDE": "am: Tag, Datum, Tageszeit (am Abend, aber: in der Nacht). im: Monat, Jahreszeit. um: Uhrzeit. Vor einer Jahreszahl steht nichts: Ich bin 1998 geboren.",
+     "teile": [
+      {
+       "fa": "از بزرگ به کوچک: ماه، روز، ساعت:",
+       "en": "From big to small: month, day, time:"
+      },
+      {
+       "de": "**Im** Mai haben wir Urlaub.",
+       "fa": "در ماه مه مرخصی داریم.",
+       "en": "We're on holiday in May."
+      },
+      {
+       "de": "**Am** Abend sehe ich fern.",
+       "fa": "عصر تلویزیون نگاه می‌کنم.",
+       "en": "I watch TV in the evening."
+      },
+      {
+       "de": "**In der** Nacht ist es ruhig.",
+       "fa": "شب آرام است.",
+       "en": "It's quiet at night."
+      },
+      {
+       "fa": "قبل از سال هیچ حرف اضافه‌ای نمی‌آید:",
+       "en": "There is no preposition before a year:"
+      },
+      {
+       "de": "Sie ist **1998** geboren.",
+       "fa": "او متولد ۱۹۹۸ است.",
+       "en": "She was born in 1998."
+      },
+      {
+       "de": "Sie ist in 1998 geboren.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Wo? in, an, auf, bei",
+     "headingFA": "کجا؟ in، an، auf، bei",
+     "headingEN": "Where? in, an, auf, bei",
+     "bodyDE": "in: innen (im Zimmer). an: am Rand, mit Kontakt (am Fenster, am See). auf: oben drauf oder auf einer Fläche (auf dem Tisch). bei: Person oder Firma (bei Oma).",
+     "teile": [
+      {
+       "fa": "به شکل جا فکر کن: داخل، کنار، روی سطح، پیش کسی:",
+       "en": "Think of the place: inside, at the edge, on top, at someone's place:"
+      },
+      {
+       "de": "Wir sitzen **am** Fenster.",
+       "fa": "کنار پنجره نشسته‌ایم.",
+       "en": "We're sitting by the window."
+      },
+      {
+       "de": "Das Handy liegt **auf dem** Tisch.",
+       "fa": "گوشی روی میز است.",
+       "en": "The phone is on the table."
+      },
+      {
+       "de": "Ich bin heute **bei** meiner Oma.",
+       "fa": "امروز پیش مادربزرگم هستم.",
+       "en": "I'm at my grandma's today."
+      },
+      {
+       "de": "Ich bin heute zu meiner Oma.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -1718,6 +1794,7 @@
     }
    ],
    "relatedSlugs": [
+    "ort-zeit-genauer",
     "temporaladverbien",
     "wechselpraepositionen"
    ],
@@ -1725,7 +1802,237 @@
     "ex-loktemp-1",
     "ex-loktemp-2",
     "ex-loktemp-3",
-    "ex-loktemp-4"
+    "ex-loktemp-4",
+    "ex-loktemp-5",
+    "ex-loktemp-6",
+    "ex-loktemp-7",
+    "ex-loktemp-8"
+   ]
+  },
+  {
+   "id": "ort-zeit-genauer",
+   "slug": "ort-zeit-genauer",
+   "titleDE": "innerhalb, während, gegenüber, von … bis: Ort und Zeit genauer",
+   "titleFA": "innerhalb، während، gegenüber: مکان و زمان دقیق‌تر",
+   "titleEN": "innerhalb, während, gegenüber: place and time in detail",
+   "levels": [
+    "B1"
+   ],
+   "category": "praepositionen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Dauer und Grenze einer Zeit",
+     "headingFA": "مدت و مرز زمان",
+     "headingEN": "Duration and time limits",
+     "bodyDE": "von … bis: Anfang und Ende. während + Genitiv: in dieser ganzen Zeit. innerhalb + Genitiv: nicht später als am Ende dieser Zeit. ab + Dativ: Beginn.",
+     "teile": [
+      {
+       "fa": "هر کدام یک سؤال دیگر را جواب می‌دهد:",
+       "en": "Each one answers a different question:"
+      },
+      {
+       "de": "Das Büro ist **von** acht **bis** zwölf Uhr offen.",
+       "fa": "دفتر از هشت تا دوازده باز است.",
+       "en": "The office is open from eight to twelve."
+      },
+      {
+       "de": "**Während** des Essens spricht er nie.",
+       "fa": "وسط غذا هیچ‌وقت حرف نمی‌زند.",
+       "en": "He never talks during meals."
+      },
+      {
+       "de": "Bitte antworten Sie **innerhalb** einer Woche.",
+       "fa": "لطفاً ظرف یک هفته جواب بدهید.",
+       "en": "Please reply within a week."
+      },
+      {
+       "de": "**Ab** Montag arbeite ich wieder.",
+       "fa": "از دوشنبه دوباره کار می‌کنم.",
+       "en": "I'm working again from Monday."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "in zwei Tagen oder nach zwei Tagen?",
+     "headingFA": "in یا nach؟",
+     "headingEN": "in or nach?",
+     "bodyDE": "Von heute aus gesehen: in + Dativ (Zukunft) und vor + Dativ (Vergangenheit). Von einem anderen Zeitpunkt aus: nach + Dativ, …später.",
+     "teile": [
+      {
+       "fa": "از همین حالا می‌شماری؟ برای آینده in بگو و برای گذشته vor:",
+       "en": "Counting from now? Use in for the future and vor for the past:"
+      },
+      {
+       "de": "Der Arzt kommt **in** zehn Minuten.",
+       "fa": "پزشک ده دقیقه‌ی دیگر می‌آید.",
+       "en": "The doctor is coming in ten minutes."
+      },
+      {
+       "de": "Der Arzt war **vor** zehn Minuten hier.",
+       "fa": "پزشک ده دقیقه پیش اینجا بود.",
+       "en": "The doctor was here ten minutes ago."
+      },
+      {
+       "fa": "در داستان گذشته، فاصله با nach گفته می‌شود:",
+       "en": "In a story about the past, the gap is expressed with nach:"
+      },
+      {
+       "de": "Er kam an und ging **nach** zehn Minuten wieder.",
+       "fa": "آمد و بعد از ده دقیقه دوباره رفت.",
+       "en": "He arrived and left again after ten minutes."
+      },
+      {
+       "de": "Der Arzt kommt nach zehn Minuten von jetzt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "gegenüber, außerhalb, an … vorbei",
+     "headingFA": "gegenüber، außerhalb، an … vorbei",
+     "headingEN": "gegenüber, außerhalb, an … vorbei",
+     "bodyDE": "gegenüber + Dativ: auf der anderen Seite. Beim Pronomen steht es hinten: mir gegenüber. außerhalb + Genitiv: nicht in. an + Dativ … vorbei: daneben weiter.",
+     "teile": [
+      {
+       "fa": "این‌ها برای نشانی دادن خیلی به کار می‌آیند:",
+       "en": "These are very useful for giving directions:"
+      },
+      {
+       "de": "Die Apotheke ist **gegenüber** dem Bahnhof.",
+       "fa": "داروخانه روبه‌روی ایستگاه است.",
+       "en": "The pharmacy is opposite the station."
+      },
+      {
+       "de": "Sie saß mir **gegenüber**.",
+       "fa": "روبه‌روی من نشسته بود.",
+       "en": "She was sitting opposite me."
+      },
+      {
+       "de": "Gehen Sie **an der** Kirche **vorbei**.",
+       "fa": "از کنار کلیسا رد شوید.",
+       "en": "Go past the church."
+      },
+      {
+       "de": "Das Haus liegt **außerhalb** der Stadt.",
+       "fa": "خانه بیرون شهر است.",
+       "en": "The house is outside the city."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Während der Fahrt darf man nicht aussteigen.",
+     "meaningFA": "در حال حرکت نباید پیاده شد.",
+     "meaningEN": "You must not get off while the vehicle is moving."
+    },
+    {
+     "id": "ex-2",
+     "german": "In drei Wochen beginnt mein neuer Job.",
+     "meaningFA": "سه هفته‌ی دیگر کار تازه‌ام شروع می‌شود.",
+     "meaningEN": "My new job starts in three weeks."
+    },
+    {
+     "id": "ex-3",
+     "german": "Gegenüber der Schule gibt es eine Bäckerei.",
+     "meaningFA": "روبه‌روی مدرسه یک نانوایی هست.",
+     "meaningEN": "There is a bakery opposite the school."
+    },
+    {
+     "id": "ex-4",
+     "german": "Außerhalb der Öffnungszeiten rufen Sie bitte diese Nummer an.",
+     "meaningFA": "بیرون از ساعت کاری لطفاً با این شماره تماس بگیرید.",
+     "meaningEN": "Outside opening hours please call this number."
+    },
+    {
+     "id": "ex-5",
+     "german": "Vom ersten bis zum zehnten Mai sind wir verreist.",
+     "meaningFA": "از یکم تا دهم مه در سفریم.",
+     "meaningEN": "We're away from the first to the tenth of May."
+    },
+    {
+     "id": "ex-6",
+     "german": "Der Bus fährt am Krankenhaus vorbei.",
+     "meaningFA": "اتوبوس از کنار بیمارستان رد می‌شود.",
+     "meaningEN": "The bus goes past the hospital."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Präposition und Kasus",
+     "titleFA": "حرف اضافه و حالت",
+     "titleEN": "Preposition and case",
+     "style": "simple",
+     "columns": [
+      "Kasus",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ab",
+       "cells": [
+        "Dativ",
+        "ab nächster Woche"
+       ]
+      },
+      {
+       "rowLabel": "vor, in, nach",
+       "cells": [
+        "Dativ",
+        "vor einem Jahr"
+       ]
+      },
+      {
+       "rowLabel": "während",
+       "cells": [
+        "Genitiv",
+        "während der Arbeit"
+       ]
+      },
+      {
+       "rowLabel": "innerhalb, außerhalb",
+       "cells": [
+        "Genitiv",
+        "innerhalb eines Jahres"
+       ]
+      },
+      {
+       "rowLabel": "gegenüber",
+       "cells": [
+        "Dativ",
+        "gegenüber dem Rathaus"
+       ]
+      },
+      {
+       "rowLabel": "an … vorbei",
+       "cells": [
+        "Dativ",
+        "an dem Haus vorbei"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "lokale-temporale-praepositionen"
+   ],
+   "exerciseSlugs": [
+    "ex-ort-zeit-genauer-1",
+    "ex-ort-zeit-genauer-2",
+    "ex-ort-zeit-genauer-3",
+    "ex-ort-zeit-genauer-4",
+    "ex-ort-zeit-genauer-5",
+    "ex-ort-zeit-genauer-6",
+    "ex-ort-zeit-genauer-7",
+    "ex-ort-zeit-genauer-8"
    ]
   },
   {
@@ -8588,6 +8895,330 @@
     {
      "fa": "«nach» + Dativ ترتیب زمانی و «im Café» مکان را نشان می‌دهد.",
      "en": "'nach' + dative shows a time sequence; 'im Café' shows the place."
+    }
+   ]
+  },
+  {
+   "id": "ex-loktemp-5",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: زمستان اینجا خیلی سرد است)",
+   "promptEN": "Complete with the correct form. (Meaning: It's very cold here in winter)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Winter ist es hier sehr kalt.",
+    "correctAnswer": "Im",
+    "alternatives": [
+     "Am",
+     "Um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Winter ist es hier sehr kalt.",
+   "erklaerung": [
+    {
+     "de": "Im Winter ist es hier sehr kalt.",
+     "fa": "زمستان اینجا خیلی سرد است.",
+     "en": "It's very cold here in winter."
+    }
+   ]
+  },
+  {
+   "id": "ex-loktemp-6",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: هنوز پیش پدر و مادرم زندگی می‌کنم)",
+   "promptEN": "Complete with the correct form. (Meaning: I still live with my parents)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich wohne noch ___ meinen Eltern.",
+    "correctAnswer": "bei",
+    "alternatives": [
+     "zu",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich wohne noch bei meinen Eltern.",
+   "erklaerung": [
+    {
+     "de": "Ich wohne noch bei meinen Eltern.",
+     "fa": "هنوز پیش پدر و مادرم زندگی می‌کنم.",
+     "en": "I still live with my parents."
+    }
+   ]
+  },
+  {
+   "id": "ex-loktemp-7",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Kurs ist am Montag.",
+    "instructionDE": "Ersetze 'Montag' durch 'Mai'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Montag از Mai استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Replace 'Montag' with 'Mai'. Write the whole sentence.",
+    "correctAnswer": "Der Kurs ist im Mai."
+   },
+   "explanationAfterAnswerDE": "Der Kurs ist im Mai.",
+   "erklaerung": [
+    {
+     "de": "Der Kurs ist im Mai.",
+     "fa": "کلاس در ماه مه است.",
+     "en": "The course is in May."
+    }
+   ]
+  },
+  {
+   "id": "ex-loktemp-8",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: عصر خانه‌ی آنا همدیگر را می‌بینیم)",
+   "promptEN": "Form a correct sentence. (Meaning: In the evening we're meeting at Anna's)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Abend",
+     "treffen",
+     "uns",
+     "wir",
+     "Am",
+     "Anna",
+     "bei"
+    ],
+    "correctSentence": "Am Abend treffen wir uns bei Anna."
+   },
+   "explanationAfterAnswerDE": "Am Abend treffen wir uns bei Anna.",
+   "erklaerung": [
+    {
+     "de": "Am Abend treffen wir uns bei Anna.",
+     "fa": "عصر خانه‌ی آنا همدیگر را می‌بینیم.",
+     "en": "In the evening we're meeting at Anna's."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-1",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Sie bekommen das Ergebnis ___ von drei Tagen.",
+   "promptFA": "نتیجه را ظرف سه روز می‌گیرید. کدام درست است؟",
+   "promptEN": "You will get the result within three days. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "innerhalb",
+     "gegenüber",
+     "außer",
+     "während"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "innerhalb von drei Tagen",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "innerhalb von drei Tagen",
+       "fa": "مرز زمان: نه دیرتر از سه روز",
+       "en": "a time limit: no later than three days"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-2",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: قطار پنج دقیقه‌ی دیگر حرکت می‌کند، عجله کن!)",
+   "promptEN": "Complete with the correct form. (Meaning: The train leaves in five minutes, hurry up!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Zug fährt ___ fünf Minuten ab, beeil dich!",
+    "correctAnswer": "in",
+    "alternatives": [
+     "vor",
+     "während"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Zug fährt in fünf Minuten ab, beeil dich!",
+   "erklaerung": [
+    {
+     "de": "Der Zug fährt in fünf Minuten ab, beeil dich!",
+     "fa": "قطار پنج دقیقه‌ی دیگر حرکت می‌کند، عجله کن!",
+     "en": "The train leaves in five minutes, hurry up!"
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-3",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در طول امتحان نباید حرف زد)",
+   "promptEN": "Complete with the correct form. (Meaning: You must not talk during the exam)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ der Prüfung darf man nicht sprechen.",
+    "correctAnswer": "Während",
+    "alternatives": [
+     "Gegenüber",
+     "Bis"
+    ]
+   },
+   "explanationAfterAnswerDE": "Während der Prüfung darf man nicht sprechen.",
+   "erklaerung": [
+    {
+     "de": "Während der Prüfung darf man nicht sprechen.",
+     "fa": "در طول امتحان نباید حرف زد.",
+     "en": "You must not talk during the exam."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-4",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: یک هفته پیش دیدمش)",
+   "promptEN": "Complete with the correct form. (Meaning: I met her a week ago)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe sie ___ einer Woche getroffen.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "ab",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe sie vor einer Woche getroffen.",
+   "erklaerung": [
+    {
+     "de": "Ich habe sie vor einer Woche getroffen.",
+     "fa": "یک هفته پیش دیدمش.",
+     "en": "I met her a week ago."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-5",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: روبه‌روی من می‌نشیند)",
+   "promptEN": "Complete with the correct form. (Meaning: He sits down opposite me)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er setzt sich mir ___.",
+    "correctAnswer": "gegenüber",
+    "alternatives": [
+     "innerhalb",
+     "vorbei"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er setzt sich mir gegenüber.",
+   "erklaerung": [
+    {
+     "de": "Er setzt sich mir gegenüber.",
+     "fa": "روبه‌روی من می‌نشیند.",
+     "en": "He sits down opposite me."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-6",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Bus fährt am Bahnhof vorbei.",
+    "instructionDE": "Ersetze 'Bahnhof' durch 'Schule'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Bahnhof از Schule استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Replace 'Bahnhof' with 'Schule'. Write the whole sentence.",
+    "correctAnswer": "Der Bus fährt an der Schule vorbei."
+   },
+   "explanationAfterAnswerDE": "Der Bus fährt an der Schule vorbei.",
+   "erklaerung": [
+    {
+     "de": "Der Bus fährt an der Schule vorbei.",
+     "fa": "اتوبوس از کنار مدرسه رد می‌شود.",
+     "en": "The bus goes past the school."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-7",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "matching",
+   "promptDE": "Welcher Kasus? Ordne zu.",
+   "promptFA": "کدام حالت؟ وصل کن.",
+   "promptEN": "Which case? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "während",
+      "right": "Genitiv"
+     },
+     {
+      "left": "gegenüber",
+      "right": "Dativ"
+     },
+     {
+      "left": "innerhalb",
+      "right": "Genitiv"
+     },
+     {
+      "left": "ab",
+      "right": "Dativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "während – Genitiv · gegenüber – Dativ · innerhalb – Genitiv · ab – Dativ",
+   "erklaerung": [
+    {
+     "fa": "هر ترکیب را همراه حالتش حفظ کن.",
+     "en": "Learn each phrase together with its case."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-8",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: داروخانه از هشت تا هجده باز است)",
+   "promptEN": "Form a correct sentence. (Meaning: The pharmacy is open from eight to six)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Apotheke",
+     "Die",
+     "bis",
+     "acht",
+     "ist",
+     "achtzehn",
+     "offen",
+     "Uhr",
+     "von"
+    ],
+    "correctSentence": "Die Apotheke ist von acht bis achtzehn Uhr offen."
+   },
+   "explanationAfterAnswerDE": "Die Apotheke ist von acht bis achtzehn Uhr offen.",
+   "erklaerung": [
+    {
+     "de": "Die Apotheke ist von acht bis achtzehn Uhr offen.",
+     "fa": "داروخانه از هشت تا هجده باز است.",
+     "en": "The pharmacy is open from eight to six."
     }
    ]
   },

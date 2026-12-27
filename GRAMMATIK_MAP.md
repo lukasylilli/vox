@@ -39,7 +39,7 @@ desselben Katalogs** (Referenz, keine Kopie — wie bei `words`).
 │      Eintrag-Tap:  route gesetzt → push(route) · sonst → „به‌زودی"-Snackbar
 │
 ├─ /grammatik/thema/:topicId      GrammarTopicScreen (generisch, Phase 15)
-│      live: passiv · zu-dass · tempusformen · kasus
+│      live: passiv · kasus (zu-dass, tempusformen ⇒ Umleitung zur Lektion)
 │
 ├─ /grammatik/lektion/:slug       [Stufe G2] GrammatikLektionScreen (parametrisch)
 │      rendert Content-JSON: explanationBlocks + examples + tables + related
@@ -202,9 +202,9 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 83 | `konsekutivsaetze` | Konsekutivsätze | جملات نتیجه‌ای | B2·C1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/konsekutivsaetze` |
 | 84 | `konjunktiv-1` | Konjunktiv I – Indirekte Rede | کونیونکتیو I — نقل قول غیرمستقیم | C1·C2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-1` |
 | 85 | `adjektive-als-nomen` | Adjektive als Nomen | صفت به‌جای اسم | B1·B2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/adjektive-als-nomen` — **neu 2026-11-15** (Vier Fälle, Fall 4; Text von Claude neu geschrieben; Wort-Seiten der/die-Nomen verlinken hierher) |
-| — | `tempusformen-ueberblick` | Tempusformen im Überblick | کدام زمان برای کدام کار؟ | A2·B1·B2 | tempus | praedikat | LIVE → `/grammatik/thema/tempusformen` |
+| — | `tempusformen-ueberblick` | Tempusformen im Überblick | کدام زمان برای کدام کار؟ | B1 | tempus | praedikat | LIVE → `/grammatik/lektion/tempusformen-ueberblick` |
 | — | `passiv-ueberblick` | Passiv im Überblick | مجهول — ساخت، es، ۶ نوع مجهول | B1·B2 | passiv | praedikat | LIVE → `/grammatik/thema/passiv` |
-| — | `zu-dass` | zu und dass | دو فعل در یک جمله — zu، dass، um...zu، damit | A2·B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/thema/zu-dass` |
+| — | `zu-dass` | zu oder dass? | zu یا dass؟ | B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/zu-dass` |
 | — | (از 2026-12-26 به ۲۸ درس تقسیم شد؛ NVV به ۱۱ درس) | Konnektoren, NVV | کانکتورها و NVV | A1–C1 | satzlehre · nebensaetze · wendungen | satzverbindung | LIVE → درس‌های `decks: konnektoren / nomen_verb_verbindungen` در کاتالوگ |
 | — | `reflexiv-mit-ohne-sich` | Mit oder ohne 'sich'? sich waschen – das Auto waschen | با sich یا بدون sich؟ | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-mit-ohne-sich` |
 | — | `reflexivpronomen-dativ` | mich oder mir? Ich wasche mir die Hände | کدام ضمیر: mich یا mir؟ | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexivpronomen-dativ` |

@@ -1032,7 +1032,7 @@ models/
 ```
 models/
   grammar_topic.dart          [x]  — GrammarTopicSection + GrammarTopicMeta
-                                     + **grammarTopics Register** (۵ موضوع)
+                                     + **grammarTopics Register** (۲ موضوع؛ `grammarTopicZuLektion` = نشانی‌های قدیمی)
                                      موضوع جدید = ۱ JSON + ۱ سطر اینجا!
 screens/
   grammar_topic_screen.dart   [x]  — یک صفحه generic برای همه موضوعات مستقل:
@@ -1044,8 +1044,6 @@ screens/
 | topicId | عنوان | بخش‌ها | داده |
 |---|---|---|---|
 | passiv | Passiv | ۹ (B1–C1) | passiv_grammar.json |
-| zu-dass | zu und dass | ۱۱ (B1–C1) | zu_dass_grammar.json |
-| tempusformen | Tempusformen | ۴ (B2–C1) | tempusformen_grammar.json |
 | kasus | Dativ oder Akkusativ | ۹ (A1–B1) | kasus_grammar.json |
 
 ---

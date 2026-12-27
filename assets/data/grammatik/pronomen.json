@@ -550,17 +550,16 @@
    "titleFA": "ضمیر نامعین",
    "titleEN": "Indefinite Pronouns",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "pronomen",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Wer oder was? Unbekannt",
+     "headingFA": "چه کسی یا چه چیزی؟ نامشخص",
+     "headingEN": "Who or what? Not known",
      "bodyDE": "Indefinitpronomen (man, jemand, niemand, etwas, nichts, alle) beziehen sich auf unbestimmte Personen oder Dinge. 'man' wird nur im Nominativ verwendet und immer mit der 3. Person Singular konjugiert.",
      "teile": [
       {
@@ -613,6 +612,68 @@
        "en": "You are not allowed to smoke here."
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Paare: jemand – niemand, etwas – nichts, alle – alles",
+     "headingFA": "جفت‌ها: jemand و niemand، etwas و nichts",
+     "headingEN": "Pairs: jemand and niemand, etwas and nichts",
+     "bodyDE": "Für Personen: jemand, niemand, alle. Für Dinge: etwas, nichts, alles. niemand und nichts sind schon negativ, es kommt kein «nicht» dazu.",
+     "teile": [
+      {
+       "fa": "در فارسی «هیچ‌کس نیامد» دو منفی دارد، در آلمانی فقط یکی:",
+       "en": "German needs only one negative word here:"
+      },
+      {
+       "de": "**Niemand** ist gekommen.",
+       "fa": "هیچ‌کس نیامد.",
+       "en": "Nobody came."
+      },
+      {
+       "de": "Niemand ist nicht gekommen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "**Alle** sind müde.",
+       "fa": "همه خسته‌اند.",
+       "en": "Everyone is tired."
+      },
+      {
+       "de": "**Alles** ist fertig.",
+       "fa": "همه‌چیز آماده است.",
+       "en": "Everything is ready."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "jemand im Akkusativ und Dativ",
+     "headingFA": "jemand در آکوزاتیو و داتیو",
+     "headingEN": "jemand in the accusative and dative",
+     "bodyDE": "jemand und niemand bekommen Endungen: Akkusativ -en, Dativ -em. etwas, nichts und man ändern sich nicht.",
+     "teile": [
+      {
+       "fa": "پایانه مثل den و dem است:",
+       "en": "The endings are like den and dem:"
+      },
+      {
+       "de": "Kennst du hier **jemanden**?",
+       "fa": "کسی را اینجا می‌شناسی؟",
+       "en": "Do you know anyone here?"
+      },
+      {
+       "de": "Ich habe mit **niemandem** gesprochen.",
+       "fa": "با هیچ‌کس حرف نزدم.",
+       "en": "I spoke to nobody."
+      },
+      {
+       "de": "Hast du **etwas** gehört?",
+       "fa": "چیزی شنیدی؟",
+       "en": "Did you hear something?"
+      }
+     ]
     }
    ],
    "examples": [
@@ -653,15 +714,278 @@
      "meaningEN": "Everyone was satisfied with the result."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Personen und Dinge",
+     "titleFA": "آدم‌ها و چیزها",
+     "titleEN": "People and things",
+     "style": "simple",
+     "columns": [
+      "Person",
+      "Sache"
+     ],
+     "rows": [
+      {
+       "rowLabel": "unbekannt",
+       "cells": [
+        "jemand",
+        "etwas"
+       ]
+      },
+      {
+       "rowLabel": "null",
+       "cells": [
+        "niemand",
+        "nichts"
+       ]
+      },
+      {
+       "rowLabel": "hundert Prozent",
+       "cells": [
+        "alle",
+        "alles"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "jemanden, niemanden",
+        "etwas, nichts, alles"
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "jemandem, niemandem",
+        "(mit) etwas, nichts, allem"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "indefinitpronomen-genauer",
     "indefinitartikel"
    ],
    "exerciseSlugs": [
     "ex-indefpron-1",
     "ex-indefpron-2",
     "ex-indefpron-3",
-    "ex-indefpron-4"
+    "ex-indefpron-4",
+    "ex-indefpron-5",
+    "ex-indefpron-6",
+    "ex-indefpron-7",
+    "ex-indefpron-8"
+   ]
+  },
+  {
+   "id": "indefinitpronomen-genauer",
+   "slug": "indefinitpronomen-genauer",
+   "titleDE": "einer, keins, welche, irgendwer: Pronomen statt Nomen",
+   "titleFA": "einer، keins، welche: ضمیر به‌جای اسم",
+   "titleEN": "einer, keins, welche, irgendwer: pronouns instead of nouns",
+   "levels": [
+    "B1"
+   ],
+   "category": "pronomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "einer, eine, eins – keiner, keine, keins",
+     "headingFA": "einer، eine، eins و keiner، keine، keins",
+     "headingEN": "einer, eine, eins and keiner, keine, keins",
+     "bodyDE": "Fällt das Nomen weg, zeigt «ein» das Genus selbst: ein Stift – einer, ein Buch – eins. Akkusativ maskulin: einen. Genauso: keiner, meiner, deiner.",
+     "teile": [
+      {
+       "fa": "وقتی اسم گفته نمی‌شود، ein و kein پایانه‌ی der و das را می‌گیرند:",
+       "en": "Without the noun, ein and kein take the endings of der and das:"
+      },
+      {
+       "de": "Ist das dein Schirm? Ja, das ist **meiner**.",
+       "fa": "این چتر توست؟ بله، مال من است.",
+       "en": "Is this your umbrella? Yes, it's mine."
+      },
+      {
+       "de": "Ich brauche ein Glas. Hier ist **eins**.",
+       "fa": "یک لیوان لازم دارم. اینجا یکی هست.",
+       "en": "I need a glass. Here's one."
+      },
+      {
+       "de": "**Keiner** von uns war schon dort.",
+       "fa": "هیچ‌کدام از ما آنجا نبوده است.",
+       "en": "None of us has been there."
+      },
+      {
+       "de": "Ich brauche ein Glas. Hier ist ein.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "welche: unbestimmte Menge",
+     "headingFA": "welche: مقدار نامشخص",
+     "headingEN": "welche: an unspecified amount",
+     "bodyDE": "Für den Plural und für nicht zählbare Nomen nimmt man «welche, welchen, welches»: Brauchst du Eier? – Nein, ich habe welche. Negativ: Ich habe keine.",
+     "teile": [
+      {
+       "fa": "به‌جای تکرار اسم، یک کلمه کافی است:",
+       "en": "One word is enough instead of repeating the noun:"
+      },
+      {
+       "de": "Haben wir noch Eier? Ja, es sind noch **welche** da.",
+       "fa": "هنوز تخم‌مرغ داریم؟ بله، چند تا هست.",
+       "en": "Do we have any eggs left? Yes, there are some."
+      },
+      {
+       "de": "Ich habe keinen Zucker. Hast du **welchen**?",
+       "fa": "شکر ندارم. تو داری؟",
+       "en": "I have no sugar. Do you have any?"
+      },
+      {
+       "de": "Ja, es sind noch einige von sie da.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "man – einen – einem, irgendwer, irgendwas",
+     "headingFA": "man، einen، einem و irgendwer",
+     "headingEN": "man, einen, einem and irgendwer",
+     "bodyDE": "«man» gibt es nur im Nominativ. Akkusativ: einen, Dativ: einem. Die Wörter mit irgend- heißen: Es ist egal oder unbekannt, wer, was, wo oder wann.",
+     "teile": [
+      {
+       "fa": "وقتی man فاعل نباشد، شکلش عوض می‌شود:",
+       "en": "When man is not the subject, its form changes:"
+      },
+      {
+       "de": "Wenn **man** krank ist, hilft **einem** der Arzt.",
+       "fa": "وقتی آدم مریض است، پزشک به او کمک می‌کند.",
+       "en": "When you're ill, the doctor helps you."
+      },
+      {
+       "de": "So ein Lärm macht **einen** verrückt.",
+       "fa": "چنین سروصدایی آدم را دیوانه می‌کند.",
+       "en": "Noise like that drives you crazy."
+      },
+      {
+       "de": "**Irgendwer** hat die Tür offen gelassen.",
+       "fa": "یک نفر در را باز گذاشته است.",
+       "en": "Somebody has left the door open."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Von den Nachbarn kenne ich keinen.",
+     "meaningFA": "از همسایه‌ها هیچ‌کدام را نمی‌شناسم.",
+     "meaningEN": "I don't know any of the neighbours."
+    },
+    {
+     "id": "ex-2",
+     "german": "Eine meiner Schwestern lebt in Tirol, die andere in Wien.",
+     "meaningFA": "یکی از خواهرهایم در تیرول زندگی می‌کند، آن یکی در وین.",
+     "meaningEN": "One of my sisters lives in Tyrol, the other in Vienna."
+    },
+    {
+     "id": "ex-3",
+     "german": "Irgendwann möchte ich Japan sehen.",
+     "meaningFA": "یک روزی می‌خواهم ژاپن را ببینم.",
+     "meaningEN": "I'd like to see Japan some day."
+    },
+    {
+     "id": "ex-4",
+     "german": "Dein Fahrrad ist neu, meins ist alt.",
+     "meaningFA": "دوچرخه‌ی تو نو است، مال من قدیمی.",
+     "meaningEN": "Your bicycle is new, mine is old."
+    },
+    {
+     "id": "ex-5",
+     "german": "Das kann einem jeden Tag passieren.",
+     "meaningFA": "این هر روز ممکن است برای آدم پیش بیاید.",
+     "meaningEN": "That can happen to you any day."
+    },
+    {
+     "id": "ex-6",
+     "german": "Hast du irgendwas Interessantes gelesen?",
+     "meaningFA": "چیز جالبی خوانده‌ای؟",
+     "meaningEN": "Have you read anything interesting?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "einer und keiner",
+     "titleFA": "einer و keiner",
+     "titleEN": "einer and keiner",
+     "style": "simple",
+     "columns": [
+      "maskulin",
+      "feminin",
+      "neutrum",
+      "Plural"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nominativ",
+       "cells": [
+        "einer",
+        "eine",
+        "eins",
+        "welche"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "einen",
+        "eine",
+        "eins",
+        "welche"
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "einem",
+        "einer",
+        "einem",
+        "welchen"
+       ]
+      },
+      {
+       "rowLabel": "Nominativ, negativ",
+       "cells": [
+        "keiner",
+        "keine",
+        "keins",
+        "keine"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "indefinitpronomen"
+   ],
+   "exerciseSlugs": [
+    "ex-indefinitpronomen-genauer-1",
+    "ex-indefinitpronomen-genauer-2",
+    "ex-indefinitpronomen-genauer-3",
+    "ex-indefinitpronomen-genauer-4",
+    "ex-indefinitpronomen-genauer-5",
+    "ex-indefinitpronomen-genauer-6",
+    "ex-indefinitpronomen-genauer-7",
+    "ex-indefinitpronomen-genauer-8"
    ]
   },
   {
@@ -1824,6 +2148,326 @@
     {
      "fa": "«nichts» مفعول را کاملاً نفی می‌کند.",
      "en": "'nichts' completely negates the object."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefpron-5",
+   "lessonSlug": "indefinitpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: گرسنه‌ام، می‌خواهم چیزی بخورم)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm hungry, I'd like to eat something)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe Hunger, ich möchte ___ essen.",
+    "correctAnswer": "etwas",
+    "alternatives": [
+     "jemand",
+     "alle"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe Hunger, ich möchte etwas essen.",
+   "erklaerung": [
+    {
+     "de": "Ich habe Hunger, ich möchte etwas essen.",
+     "fa": "گرسنه‌ام، می‌خواهم چیزی بخورم.",
+     "en": "I'm hungry, I'd like to eat something."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefpron-6",
+   "lessonSlug": "indefinitpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: با هیچ‌کس درباره‌اش حرف نزده است)",
+   "promptEN": "Complete with the correct form. (Meaning: She hasn't talked to anyone about it)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat mit ___ darüber gesprochen.",
+    "correctAnswer": "niemandem",
+    "alternatives": [
+     "niemand",
+     "niemanden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie hat mit niemandem darüber gesprochen.",
+   "erklaerung": [
+    {
+     "de": "Sie hat mit niemandem darüber gesprochen.",
+     "fa": "با هیچ‌کس درباره‌اش حرف نزده است.",
+     "en": "She hasn't talked to anyone about it."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefpron-7",
+   "lessonSlug": "indefinitpronomen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Jemand hat angerufen.",
+    "instructionDE": "Sag das Gegenteil. Schreib den ganzen Satz.",
+    "instructionFA": "برعکسش را بگو. کل جمله را بنویس.",
+    "instructionEN": "Say the opposite. Write the whole sentence.",
+    "correctAnswer": "Niemand hat angerufen."
+   },
+   "explanationAfterAnswerDE": "Niemand hat angerufen.",
+   "erklaerung": [
+    {
+     "de": "Niemand hat angerufen.",
+     "fa": "هیچ‌کس زنگ نزد.",
+     "en": "Nobody called."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefpron-8",
+   "lessonSlug": "indefinitpronomen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: در این اتاق نباید تلفن کرد)",
+   "promptEN": "Form a correct sentence. (Meaning: You are not allowed to phone in this room)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "In",
+     "man",
+     "nicht",
+     "darf",
+     "Zimmer",
+     "diesem",
+     "telefonieren"
+    ],
+    "correctSentence": "In diesem Zimmer darf man nicht telefonieren."
+   },
+   "explanationAfterAnswerDE": "In diesem Zimmer darf man nicht telefonieren.",
+   "erklaerung": [
+    {
+     "de": "In diesem Zimmer darf man nicht telefonieren.",
+     "fa": "در این اتاق نباید تلفن کرد.",
+     "en": "You are not allowed to phone in this room."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitpronomen-genauer-1",
+   "lessonSlug": "indefinitpronomen-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Hast du ein Ladegerät? – Nein, ich habe ___.",
+   "promptFA": "شارژر داری؟ نه، ندارم. کدام درست است؟",
+   "promptEN": "Do you have a charger? No, I don't have one. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "keiner",
+     "keinen",
+     "kein",
+     "keins"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "das Ladegerät: keins",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "das Ladegerät: keins",
+       "fa": "خنثی است و اسم حذف شده: keins",
+       "en": "it is neuter and the noun is missing: keins"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitpronomen-genauer-2",
+   "lessonSlug": "indefinitpronomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خودکار ندارم. تو داری؟)",
+   "promptEN": "Complete with the correct form. (Meaning: I don't have a pen. Do you have one?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe keinen Stift. Hast du ___?",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "einer",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe keinen Stift. Hast du einen?",
+   "erklaerung": [
+    {
+     "de": "Ich habe keinen Stift. Hast du einen?",
+     "fa": "خودکار ندارم. تو داری؟",
+     "en": "I don't have a pen. Do you have one?"
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitpronomen-genauer-3",
+   "lessonSlug": "indefinitpronomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این گوشی من نیست. مال من مشکی است)",
+   "promptEN": "Complete with the correct form. (Meaning: That's not my phone. Mine is black)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist nicht mein Handy. ___ ist schwarz.",
+    "correctAnswer": "Meins",
+    "alternatives": [
+     "Meiner",
+     "Mein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das ist nicht mein Handy. Meins ist schwarz.",
+   "erklaerung": [
+    {
+     "de": "Das ist nicht mein Handy. Meins ist schwarz.",
+     "fa": "این گوشی من نیست. مال من مشکی است.",
+     "en": "That's not my phone. Mine is black."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitpronomen-genauer-4",
+   "lessonSlug": "indefinitpronomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: گوجه لازم دارم. هنوز هست؟)",
+   "promptEN": "Complete with the correct form. (Meaning: I need tomatoes. Are there any left?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich brauche Tomaten. Sind noch ___ da?",
+    "correctAnswer": "welche",
+    "alternatives": [
+     "eine",
+     "welchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich brauche Tomaten. Sind noch welche da?",
+   "erklaerung": [
+    {
+     "de": "Ich brauche Tomaten. Sind noch welche da?",
+     "fa": "گوجه لازم دارم. هنوز هست؟",
+     "en": "I need tomatoes. Are there any left?"
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitpronomen-genauer-5",
+   "lessonSlug": "indefinitpronomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: هوا می‌تواند حال آدم را خراب کند)",
+   "promptEN": "Complete with the correct form. (Meaning: The weather can spoil your mood)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Wetter kann ___ die Laune verderben.",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "man",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Wetter kann einem die Laune verderben.",
+   "erklaerung": [
+    {
+     "de": "Das Wetter kann einem die Laune verderben.",
+     "fa": "هوا می‌تواند حال آدم را خراب کند.",
+     "en": "The weather can spoil your mood."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitpronomen-genauer-6",
+   "lessonSlug": "indefinitpronomen-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Kein Kollege war da.",
+    "instructionDE": "Lass das Nomen weg. Schreib den ganzen Satz.",
+    "instructionFA": "اسم را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out the noun. Write the whole sentence.",
+    "correctAnswer": "Keiner war da."
+   },
+   "explanationAfterAnswerDE": "Keiner war da.",
+   "erklaerung": [
+    {
+     "de": "Keiner war da.",
+     "fa": "هیچ‌کس نبود.",
+     "en": "Nobody was there."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitpronomen-genauer-7",
+   "lessonSlug": "indefinitpronomen-genauer",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ein Apfel",
+      "right": "einer"
+     },
+     {
+      "left": "ein Ei",
+      "right": "eins"
+     },
+     {
+      "left": "eine Birne",
+      "right": "eine"
+     },
+     {
+      "left": "Trauben",
+      "right": "welche"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ein Apfel – einer · ein Ei – eins · eine Birne – eine · Trauben – welche",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitpronomen-genauer-8",
+   "lessonSlug": "indefinitpronomen-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: یک نفر کیفم را پیدا کرده است)",
+   "promptEN": "Form a correct sentence. (Meaning: Somebody has found my bag)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Tasche",
+     "gefunden",
+     "hat",
+     "meine",
+     "Irgendwer"
+    ],
+    "correctSentence": "Irgendwer hat meine Tasche gefunden."
+   },
+   "explanationAfterAnswerDE": "Irgendwer hat meine Tasche gefunden.",
+   "erklaerung": [
+    {
+     "de": "Irgendwer hat meine Tasche gefunden.",
+     "fa": "یک نفر کیفم را پیدا کرده است.",
+     "en": "Somebody has found my bag."
     }
    ]
   },

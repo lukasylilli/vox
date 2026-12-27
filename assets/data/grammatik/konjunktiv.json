@@ -329,17 +329,16 @@
    "titleFA": "مؤدبانه‌گویی با کونیونکتیو II",
    "titleEN": "Politeness with Konjunktiv II",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "konjunktiv",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Der Konjunktiv macht den Satz weicher",
+     "headingFA": "Konjunktiv جمله را نرم‌تر می‌کند",
+     "headingEN": "The Konjunktiv softens a sentence",
      "bodyDE": "Konjunktiv II wird häufig für höfliche Bitten, Fragen und Ratschläge verwendet, da er direkter Aussagen abmildert. 'Könnten Sie ...?' klingt höflicher als 'Können Sie ...?'.",
      "teile": [
       {
@@ -383,6 +382,67 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Höflich bitten: könnten und würden",
+     "headingFA": "خواهش مؤدبانه: könnten و würden",
+     "headingEN": "Polite requests: könnten and würden",
+     "bodyDE": "könnten: Ist es möglich? würden: Ich bitte Sie darum. Beide Verben stehen mit einem Infinitiv am Satzende. Mit «bitte» klingt es noch freundlicher.",
+     "teile": [
+      {
+       "fa": "فعل دوم به شکل مصدر آخر جمله می‌آید:",
+       "en": "The second verb goes to the end as an infinitive:"
+      },
+      {
+       "de": "**Könnten** Sie das Fenster **öffnen**?",
+       "fa": "می‌شود پنجره را باز کنید؟",
+       "en": "Could you open the window?"
+      },
+      {
+       "de": "**Würdest** du mir bitte das Salz **geben**?",
+       "fa": "لطفاً نمک را به من می‌دهی؟",
+       "en": "Would you pass me the salt, please?"
+      },
+      {
+       "de": "Würdest du mir das Salz gibst?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Wünsche und Erlaubnis: hätte gern, möchte, dürfte",
+     "headingFA": "خواسته و اجازه: hätte gern، möchte، dürfte",
+     "headingEN": "Wishes and permission: hätte gern, möchte, dürfte",
+     "bodyDE": "Im Geschäft oder Restaurant sagt man: Ich hätte gern … oder Ich möchte … «Ich will …» klingt hart. Um Erlaubnis bittet man mit: Dürfte ich …?",
+     "teile": [
+      {
+       "fa": "در مغازه و رستوران این دو شکل مؤدبانه‌اند:",
+       "en": "In shops and restaurants these two forms are polite:"
+      },
+      {
+       "de": "Ich **hätte gern** ein Kilo Äpfel.",
+       "fa": "یک کیلو سیب می‌خواستم.",
+       "en": "I'd like a kilo of apples."
+      },
+      {
+       "de": "Wir **möchten** bitte bezahlen.",
+       "fa": "لطفاً می‌خواهیم حساب کنیم.",
+       "en": "We'd like to pay, please."
+      },
+      {
+       "fa": "برای اجازه گرفتن:",
+       "en": "To ask for permission:"
+      },
+      {
+       "de": "**Dürfte** ich hier sitzen?",
+       "fa": "اجازه هست اینجا بنشینم؟",
+       "en": "May I sit here?"
+      }
+     ]
     }
    ],
    "examples": [
@@ -423,7 +483,56 @@
      "meaningEN": "Would you please repeat that?"
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Direkt und höflich",
+     "titleFA": "مستقیم و مؤدبانه",
+     "titleEN": "Direct and polite",
+     "style": "simple",
+     "columns": [
+      "direkt",
+      "höflich"
+     ],
+     "rows": [
+      {
+       "rowLabel": "können",
+       "cells": [
+        "Können Sie warten?",
+        "Könnten Sie warten?"
+       ]
+      },
+      {
+       "rowLabel": "haben",
+       "cells": [
+        "Haben Sie Zeit?",
+        "Hätten Sie Zeit?"
+       ]
+      },
+      {
+       "rowLabel": "dürfen",
+       "cells": [
+        "Darf ich fragen?",
+        "Dürfte ich fragen?"
+       ]
+      },
+      {
+       "rowLabel": "wollen",
+       "cells": [
+        "Ich will Tee.",
+        "Ich hätte gern Tee."
+       ]
+      },
+      {
+       "rowLabel": "andere Verben",
+       "cells": [
+        "Warten Sie!",
+        "Würden Sie bitte warten?"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "konjunktiv-2-gegenwart"
    ],
@@ -431,7 +540,11 @@
     "ex-hoefl-1",
     "ex-hoefl-2",
     "ex-hoefl-3",
-    "ex-hoefl-4"
+    "ex-hoefl-4",
+    "ex-hoefl-5",
+    "ex-hoefl-6",
+    "ex-hoefl-7",
+    "ex-hoefl-8"
    ]
   },
   {
@@ -1229,6 +1342,108 @@
     {
      "fa": "Konjunktiv II گفته‌ها و سؤالات را مؤدبانه‌تر می‌کند.",
      "en": "Konjunktiv II makes statements and questions more polite."
+    }
+   ]
+  },
+  {
+   "id": "ex-hoefl-5",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: یک تکه کیک می‌خواستم)",
+   "promptEN": "Complete with the correct form. (Meaning: I'd like a piece of cake)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ gern ein Stück Kuchen.",
+    "correctAnswer": "hätte",
+    "alternatives": [
+     "habe",
+     "hatte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich hätte gern ein Stück Kuchen.",
+   "erklaerung": [
+    {
+     "de": "Ich hätte gern ein Stück Kuchen.",
+     "fa": "یک تکه کیک می‌خواستم.",
+     "en": "I'd like a piece of cake."
+    }
+   ]
+  },
+  {
+   "id": "ex-hoefl-6",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: می‌شود لطفاً در را برایم نگه دارید؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Would you hold the door for me, please?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie mir bitte die Tür aufhalten?",
+    "correctAnswer": "Würden",
+    "alternatives": [
+     "Werden",
+     "Wurden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Würden Sie mir bitte die Tür aufhalten?",
+   "erklaerung": [
+    {
+     "de": "Würden Sie mir bitte die Tür aufhalten?",
+     "fa": "می‌شود لطفاً در را برایم نگه دارید؟",
+     "en": "Would you hold the door for me, please?"
+    }
+   ]
+  },
+  {
+   "id": "ex-hoefl-7",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Können Sie das wiederholen?",
+    "instructionDE": "Frag höflicher, mit Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با Konjunktiv II مؤدبانه‌تر بپرس. کل جمله را بنویس.",
+    "instructionEN": "Ask more politely, using Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Könnten Sie das wiederholen?"
+   },
+   "explanationAfterAnswerDE": "Könnten Sie das wiederholen?",
+   "erklaerung": [
+    {
+     "de": "Könnten Sie das wiederholen?",
+     "fa": "می‌شود تکرارش کنید؟",
+     "en": "Could you repeat that?"
+    }
+   ]
+  },
+  {
+   "id": "ex-hoefl-8",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: اجازه هست یک لحظه چیزی بپرسم؟)",
+   "promptEN": "Form a correct sentence. (Meaning: May I ask you something quickly?)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "etwas",
+     "ich",
+     "fragen",
+     "kurz",
+     "Dürfte",
+     "Sie"
+    ],
+    "correctSentence": "Dürfte ich Sie kurz etwas fragen?"
+   },
+   "explanationAfterAnswerDE": "Dürfte ich Sie kurz etwas fragen?",
+   "erklaerung": [
+    {
+     "de": "Dürfte ich Sie kurz etwas fragen?",
+     "fa": "اجازه هست یک لحظه چیزی بپرسم؟",
+     "en": "May I ask you something quickly?"
     }
    ]
   },

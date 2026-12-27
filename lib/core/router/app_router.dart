@@ -16,6 +16,7 @@ import '../../features/grammatik/screens/grammatik_start_screen.dart';
 import '../../features/grammatik/screens/grammatik_lektion_screen.dart';
 import '../../features/grammatik/screens/grammatik_niveautest_screen.dart';
 import '../../features/grammatik/screens/grammatik_pruefung_screen.dart';
+import '../../features/grammatik/models/grammar_topic.dart';
 import '../../features/grammatik/models/grammatik_ordner.dart';
 import '../../features/grammatik/screens/lesson_detail_screen.dart';
 import '../../features/grammatik/screens/level_lessons_screen.dart';
@@ -246,8 +247,12 @@ final appRouter = GoRouter(
               [state.pathParameters['key']!]),
         ),
         GoRoute(
-          path   : 'thema/:topicId',
-          builder: (ctx, state) => GrammarTopicScreen(
+          path    : 'thema/:topicId',
+          redirect: (ctx, state) {
+            final slug = grammarTopicZuLektion[state.pathParameters['topicId']];
+            return slug == null ? null : AppRoutes.grammatikLektion(slug);
+          },
+          builder : (ctx, state) => GrammarTopicScreen(
               topicId: state.pathParameters['topicId']!),
         ),
         GoRoute(

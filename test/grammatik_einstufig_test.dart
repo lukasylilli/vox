@@ -10,16 +10,11 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:vox/features/grammatik/models/grammar_topic.dart';
 
-/// Noch mehrstufig bzw. unter 8 Übungen (Stand 2026-12-27, Runde 1 fertig:
-/// A1/A2).
+/// Noch mehrstufig bzw. unter 8 Übungen (Stand 2026-12-27, Runde 1 und 2
+/// fertig: A1/A2, A2/B1).
 const _offen = {
-  // A2/B1
-  'praeteritum', 'hoeflichkeit-konjunktiv', 'dass-saetze', //
-  'indirekte-fragesaetze', 'komposita', 'nullartikel', 'demonstrativartikel',
-  'indefinitartikel', 'interrogativartikel', 'adjektivdeklination',
-  'komparativ-superlativ', 'modaladverbien', 'indefinitpronomen',
-  'lokale-temporale-praepositionen', 'zu-dass', 'tempusformen-ueberblick',
   // B1/B2
   'plusquamperfekt', 'vorgangspassiv', 'zustandspassiv', 'passiv-ueberblick',
   'konjunktiv-2-gegenwart', 'wunschsaetze', 'irreale-bedingungssaetze',
@@ -80,5 +75,15 @@ void main() {
       for (final e in eintraege)
         if (_offen.contains(e['slug']) && fehler(e) == null) e['slug'],
     ], isEmpty, reason: 'fertig ⇒ aus _offen streichen');
+  });
+
+  test('frühere Themen-Seiten führen zu einer vorhandenen Lektion', () {
+    for (final MapEntry(key: thema, value: slug)
+        in grammarTopicZuLektion.entries) {
+      expect(grammarTopics, isNot(contains(thema)));
+      final e = eintraege.singleWhere((e) => e['slug'] == slug);
+      expect(e['route'], '/grammatik/lektion/$slug');
+      expect(niveaus, contains(slug));
+    }
   });
 }

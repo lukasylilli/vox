@@ -71,7 +71,7 @@
 - [x] **L.2d — تصمیم Lukas (2026-09-23 دور ۱۵):** deckهای بی‌محتوا **پنهان نمی‌شوند** — با دکمه‌ی قفل «به‌زودی» (R-3.3) می‌مانند
       ⚠️ شرط Lukas برای هر پرکردنِ بعدی: به‌روزرسانی هرگز داده‌ی کاربر را پاک نکند ⇒ همان نگهبان‌های L.1 (شناسه‌ها، مهاجرت، پشتیبان).
 - [~] **L.2d deckهای «به‌زودی» بدون محتوا (بعد از انتشار):** relativsatz · da_praepositionen · adjektive ·
-      adjektivdeklination · tempusformen (⚠️ `tempusformen_grammar.json` موجود است ولی deck خاموش) ·
+      adjektivdeklination · tempusformen (⚠️ درس Grammatik هست ولی deck خاموش) ·
       oesd_c1 · zusammenfassung · a2_zusammenfassung · feature.sprechen · feature.schreiben
       ⇒ برای هر کدام: منبع از Lukas ← ساخت، یا قبل از انتشار **پنهان** (`FeatureFlags`) — نسخه‌ی نهایی
       دکمه‌ی «به‌زودی» ندارد. **فهرست را با Lukas مرور کن.**
@@ -81,8 +81,8 @@
       ساخت + تست + انتشار، بعد منبع **بعدی** خواسته می‌شود. deckی که تا انتشار منبع نگیرد، قبل از انتشار **پنهان** می‌شود (`FeatureFlags`) —
       نسخه‌ی نهایی دکمه‌ی «به‌زودی» ندارد. ⚠️ این تنها کار باز L.2 است؛ کار بعدی Claude **L.3** است.
       🔎 **Audit کد (Claude، 2026-09-19) — وضعیت واقعی هر ۹ مورد، برای تصمیم Lukas (فقط واقعیت، نه تصمیم):**
-      · **tempusformen:** محتوا هست و **در Grammatik زنده است** (`tempusformen-ueberblick` ← `/grammatik/thema/tempusformen`،
-        ۴ بخش، سطح B2، `assets/data/tempusformen_grammar.json`). ولی deck «Tempusformen» در Auswendiglernen (برچسب سطح **C2**)
+      · **tempusformen:** محتوا هست و **در Grammatik زنده است** (`tempusformen-ueberblick`، از 2026-12-27 درس عادی در `assets/data/grammatik/tempus.json`،
+        B1، و قسمت سخت‌تر `tempusformen-genauer` B2). ولی deck «Tempusformen» در Auswendiglernen (برچسب سطح **C2**)
         محتوای خودش را ندارد و به همان صفحه هم وصل نیست. گزینه‌ها: پنهان‌کردن، یا وصل‌کردن به همان صفحه (اصل «یک محتوا، چند
         ورودی»). ⛔ تصمیم با Lukas — و برچسب C2 deck با سطح B2 محتوا نمی‌خواند.
       · **relativsatz · da_praepositionen · adjektive · adjektivdeklination · zusammenfassung · a2_zusammenfassung:** برای deck

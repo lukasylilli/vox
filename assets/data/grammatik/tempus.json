@@ -326,17 +326,16 @@
    "titleFA": "زمان Präteritum (گذشتهٔ ساده)",
    "titleEN": "The Simple Past (Präteritum)",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "tempus",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Wofür braucht man das Präteritum?",
+     "headingFA": "Präteritum به چه درد می‌خورد؟",
+     "headingEN": "What is the Präteritum for?",
      "bodyDE": "Das Präteritum wird vor allem in geschriebenen Texten und beim Erzählen verwendet, sowie fast immer bei 'sein', 'haben' und Modalverben (auch mündlich). Regelmäßige Verben bilden es mit -te, unregelmäßige mit Stammveränderung.",
      "teile": [
       {
@@ -375,6 +374,90 @@
        "de": "Gestern **war** ich krank und **konnte** nicht kommen.",
        "fa": "دیروز مریض بودم و نتوانستم بیایم.",
        "en": "I was ill yesterday and couldn't come."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Regelmäßige Verben: -te",
+     "headingFA": "فعل‌های باقاعده: -te",
+     "headingEN": "Regular verbs: -te",
+     "bodyDE": "Regelmäßige Verben bekommen -te nach dem Stamm: ich machte, du machtest, er machte. Endet der Stamm auf -t oder -d, kommt ein -e- dazu: ich arbeitete.",
+     "teile": [
+      {
+       "fa": "بعد از ریشه‌ی فعل -te می‌آید. شکل ich و er همیشه یکی است:",
+       "en": "Add -te to the stem. The forms for ich and er are always the same:"
+      },
+      {
+       "de": "Ich **wohnte** in Graz.",
+       "fa": "در گراتس زندگی می‌کردم.",
+       "en": "I lived in Graz."
+      },
+      {
+       "de": "Sie **wohnte** in Linz.",
+       "fa": "او در لینتس زندگی می‌کرد.",
+       "en": "She lived in Linz."
+      },
+      {
+       "fa": "اگر ریشه به -t یا -d ختم شود، یک -e- اضافه می‌شود:",
+       "en": "If the stem ends in -t or -d, an extra -e- is added:"
+      },
+      {
+       "de": "Mein Opa **arbeitete** in einer Fabrik.",
+       "fa": "پدربزرگم در یک کارخانه کار می‌کرد.",
+       "en": "My grandfather worked in a factory."
+      },
+      {
+       "de": "Mein Opa arbeitet früher in einer Fabrik.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Perfekt oder Präteritum?",
+     "headingFA": "Perfekt یا Präteritum؟",
+     "headingEN": "Perfekt or Präteritum?",
+     "bodyDE": "Beim Sprechen nimmt man meistens das Perfekt: Ich habe gekocht. Bei sein, haben und den Modalverben nimmt man auch beim Sprechen das Präteritum: Ich war müde.",
+     "teile": [
+      {
+       "fa": "در گفت‌وگو برای بیشتر فعل‌ها Perfekt می‌آید:",
+       "en": "In conversation most verbs use the Perfekt:"
+      },
+      {
+       "de": "Ich **habe** gestern Suppe **gekocht**.",
+       "fa": "دیروز سوپ پختم.",
+       "en": "I made soup yesterday."
+      },
+      {
+       "fa": "برای این سه گروه، شکل کوتاه طبیعی‌تر است:",
+       "en": "For these three groups the short form is more natural:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sein · war",
+         "fa": "بودن",
+         "en": "to be"
+        },
+        {
+         "de": "haben · hatte",
+         "fa": "داشتن",
+         "en": "to have"
+        },
+        {
+         "de": "können · konnte",
+         "fa": "توانستن",
+         "en": "can, to be able to"
+        }
+       ]
+      },
+      {
+       "de": "Ich **war** gestern müde und **hatte** Hunger.",
+       "fa": "دیروز خسته و گرسنه بودم.",
+       "en": "I was tired and hungry yesterday."
       }
      ]
     }
@@ -479,9 +562,73 @@
        ]
       }
      ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Regelmäßige Verben im Präteritum",
+     "titleFA": "فعل‌های باقاعده در Präteritum",
+     "titleEN": "Regular verbs in the Präteritum",
+     "style": "simple",
+     "columns": [
+      "machen",
+      "wohnen",
+      "arbeiten"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "machte",
+        "wohnte",
+        "arbeitete"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "machtest",
+        "wohntest",
+        "arbeitetest"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "machte",
+        "wohnte",
+        "arbeitete"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "machten",
+        "wohnten",
+        "arbeiteten"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "machtet",
+        "wohntet",
+        "arbeitetet"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "machten",
+        "wohnten",
+        "arbeiteten"
+       ]
+      }
+     ]
     }
    ],
    "relatedSlugs": [
+    "tempusformen-genauer",
+    "tempusformen-ueberblick",
     "perfekt",
     "plusquamperfekt"
    ],
@@ -489,7 +636,413 @@
     "ex-praet-1",
     "ex-praet-2",
     "ex-praet-3",
-    "ex-praet-4"
+    "ex-praet-4",
+    "ex-praet-5",
+    "ex-praet-6",
+    "ex-praet-7",
+    "ex-praet-8"
+   ]
+  },
+  {
+   "id": "tempusformen-genauer",
+   "slug": "tempusformen-genauer",
+   "titleDE": "Er wird im Stau stehen, bis morgen haben wir das: Zeiten mit besonderer Bedeutung",
+   "titleFA": "زمان‌ها با معنی خاص: حدس، پایان در آینده، روایت زنده",
+   "titleEN": "Tenses with a special meaning: guesses, finished in the future, vivid stories",
+   "levels": [
+    "B2"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Futur für Vermutungen",
+     "headingFA": "Futur برای حدس",
+     "headingEN": "The future tense for guesses",
+     "bodyDE": "«werden» zeigt oft keine Zukunft, sondern eine Vermutung. Futur I: über jetzt: Er wird im Stau stehen. Futur II: über die Vergangenheit: Er wird im Stau gestanden haben. Oft steht «wohl» dabei.",
+     "teile": [
+      {
+       "fa": "گوینده مطمئن نیست و حدس می‌زند:",
+       "en": "The speaker is not sure and is guessing:"
+      },
+      {
+       "de": "Er **wird** wohl noch im Stau **stehen**.",
+       "fa": "احتمالاً هنوز در ترافیک است.",
+       "en": "He is probably still stuck in traffic."
+      },
+      {
+       "de": "Sie **wird** den Bus **verpasst haben**.",
+       "fa": "حتماً اتوبوس را از دست داده است.",
+       "en": "She must have missed the bus."
+      },
+      {
+       "de": "Er ist nicht da. Er **wird** krank **sein**.",
+       "fa": "نیست. حتماً مریض است.",
+       "en": "He isn't here. He is probably ill."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "In der Zukunft fertig: Futur II oder Perfekt",
+     "headingFA": "تمام‌شده در آینده: Futur II یا Perfekt",
+     "headingEN": "Finished in the future: Futur II or Perfekt",
+     "bodyDE": "Etwas ist bis zu einem Punkt in der Zukunft fertig: Bis Freitag werde ich das gemacht haben. Im Alltag nimmt man dafür meistens das Perfekt mit Zeitangabe: Bis Freitag habe ich das gemacht.",
+     "teile": [
+      {
+       "fa": "هر دو درست‌اند. دومی در گفتار رایج‌تر است:",
+       "en": "Both are correct. The second is more common in speech:"
+      },
+      {
+       "de": "Bis Freitag **werde** ich den Bericht **geschrieben haben**.",
+       "fa": "تا جمعه گزارش را نوشته‌ام.",
+       "en": "I will have written the report by Friday."
+      },
+      {
+       "de": "Bis Freitag **habe** ich den Bericht **geschrieben**.",
+       "fa": "تا جمعه گزارش را نوشته‌ام.",
+       "en": "I'll have written the report by Friday."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Präsens in Geschichten und Schlagzeilen",
+     "headingFA": "Präsens در داستان و تیتر خبر",
+     "headingEN": "Present tense in stories and headlines",
+     "bodyDE": "Beim lebendigen Erzählen wechselt man oft ins Präsens: Ich gehe gestern durch den Park, plötzlich ruft jemand meinen Namen. Auch Schlagzeilen und Lebensläufe stehen oft im Präsens.",
+     "teile": [
+      {
+       "fa": "کار گذشته است، ولی شنونده آن را زنده می‌بیند:",
+       "en": "The event is in the past, but the listener sees it live:"
+      },
+      {
+       "de": "Ich sitze also im Zug, und plötzlich **geht** das Licht aus.",
+       "fa": "در قطار نشسته‌ام که یک‌دفعه چراغ خاموش می‌شود.",
+       "en": "So I'm sitting on the train and suddenly the light goes out."
+      },
+      {
+       "de": "1756 **kommt** Mozart in Salzburg zur Welt.",
+       "fa": "موتسارت سال ۱۷۵۶ در سالزبورگ به دنیا می‌آید.",
+       "en": "Mozart is born in Salzburg in 1756."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Das wird schon stimmen.",
+     "meaningFA": "لابد درست است.",
+     "meaningEN": "That's probably right."
+    },
+    {
+     "id": "ex-2",
+     "german": "Er wird seine Brille wieder vergessen haben.",
+     "meaningFA": "حتماً باز عینکش را جا گذاشته است.",
+     "meaningEN": "He has probably forgotten his glasses again."
+    },
+    {
+     "id": "ex-3",
+     "german": "In einer Stunde habe ich alles aufgeräumt.",
+     "meaningFA": "یک ساعت دیگر همه‌جا را مرتب کرده‌ام.",
+     "meaningEN": "I'll have tidied everything up in an hour."
+    },
+    {
+     "id": "ex-4",
+     "german": "Bis 2040 wird sich vieles verändert haben.",
+     "meaningFA": "تا سال ۲۰۴۰ خیلی چیزها عوض شده است.",
+     "meaningEN": "By 2040 many things will have changed."
+    },
+    {
+     "id": "ex-5",
+     "german": "Wo ist Tom? Er wird im Garten sein.",
+     "meaningFA": "تام کجاست؟ لابد در باغچه است.",
+     "meaningEN": "Where's Tom? He's probably in the garden."
+    },
+    {
+     "id": "ex-6",
+     "german": "Im Jahr 1989 fällt die Mauer in Berlin.",
+     "meaningFA": "سال ۱۹۸۹ دیوار برلین فرو می‌ریزد.",
+     "meaningEN": "In 1989 the Wall falls in Berlin."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Form und Bedeutung",
+     "titleFA": "شکل و معنی",
+     "titleEN": "Form and meaning",
+     "style": "simple",
+     "columns": [
+      "Beispiel",
+      "Bedeutung"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Futur I",
+       "cells": [
+        "Sie wird schlafen.",
+        "Vermutung über jetzt"
+       ]
+      },
+      {
+       "rowLabel": "Futur II",
+       "cells": [
+        "Sie wird geschlafen haben.",
+        "Vermutung über früher"
+       ]
+      },
+      {
+       "rowLabel": "Futur II mit bis",
+       "cells": [
+        "Bis acht wird sie gegessen haben.",
+        "dann fertig"
+       ]
+      },
+      {
+       "rowLabel": "Perfekt mit bis",
+       "cells": [
+        "Bis acht hat sie gegessen.",
+        "dann fertig, sicher"
+       ]
+      },
+      {
+       "rowLabel": "Präsens",
+       "cells": [
+        "Da geht die Tür auf.",
+        "lebendig erzählt"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "praeteritum"
+   ],
+   "exerciseSlugs": [
+    "ex-tempusformen-genauer-1",
+    "ex-tempusformen-genauer-2",
+    "ex-tempusformen-genauer-3",
+    "ex-tempusformen-genauer-4",
+    "ex-tempusformen-genauer-5",
+    "ex-tempusformen-genauer-6",
+    "ex-tempusformen-genauer-7",
+    "ex-tempusformen-genauer-8"
+   ]
+  },
+  {
+   "id": "tempusformen-ueberblick",
+   "slug": "tempusformen-ueberblick",
+   "titleDE": "Perfekt, Präteritum, Präsens, Futur: Welche Zeit nehme ich?",
+   "titleFA": "کدام زمان برای کدام کار؟",
+   "titleEN": "Which tense do I need?",
+   "levels": [
+    "B1"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Jetzt, immer und oft auch morgen: Präsens",
+     "headingFA": "حالا، همیشه و خیلی وقت‌ها فردا: Präsens",
+     "headingEN": "Now, always and often tomorrow, too: Präsens",
+     "bodyDE": "Das Präsens nimmt man für jetzt, für immer und mit einer Zeitangabe auch für die Zukunft: Morgen fahre ich nach Linz. Mit «seit» steht auch das Präsens.",
+     "teile": [
+      {
+       "fa": "یک زمان برای سه کار:",
+       "en": "One tense for three jobs:"
+      },
+      {
+       "de": "Ich **koche** gerade.",
+       "fa": "الان دارم آشپزی می‌کنم.",
+       "en": "I'm cooking right now."
+      },
+      {
+       "de": "Wasser **kocht** bei 100 Grad.",
+       "fa": "آب در صد درجه می‌جوشد.",
+       "en": "Water boils at 100 degrees."
+      },
+      {
+       "de": "Morgen **koche** ich für alle.",
+       "fa": "فردا برای همه آشپزی می‌کنم.",
+       "en": "Tomorrow I'll cook for everyone."
+      },
+      {
+       "fa": "کاری که شروع شده و هنوز ادامه دارد:",
+       "en": "Something that started in the past and still goes on:"
+      },
+      {
+       "de": "Ich **wohne** seit drei Jahren hier.",
+       "fa": "سه سال است اینجا زندگی می‌کنم.",
+       "en": "I have lived here for three years."
+      },
+      {
+       "de": "Ich habe seit drei Jahren hier gewohnt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Vorbei: Perfekt oder Präteritum",
+     "headingFA": "گذشته: Perfekt یا Präteritum",
+     "headingEN": "The past: Perfekt or Präteritum",
+     "bodyDE": "Die Bedeutung ist gleich. Perfekt: im Gespräch, in Nachrichten an Freunde. Präteritum: in Geschichten, Zeitungen und Berichten. War, hatte und die Modalverben stehen überall im Präteritum.",
+     "teile": [
+      {
+       "fa": "معنی یکی است، فقط جای استفاده فرق دارد:",
+       "en": "The meaning is the same, only the situation differs:"
+      },
+      {
+       "de": "Gestern **habe** ich Anna **getroffen**.",
+       "fa": "دیروز آنا را دیدم.",
+       "en": "I met Anna yesterday."
+      },
+      {
+       "de": "Eines Tages **traf** der König eine alte Frau.",
+       "fa": "روزی پادشاه پیرزنی را دید.",
+       "en": "One day the king met an old woman."
+      },
+      {
+       "de": "Ich **musste** gestern arbeiten.",
+       "fa": "دیروز باید کار می‌کردم.",
+       "en": "I had to work yesterday."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Davor und danach: Plusquamperfekt und Futur I",
+     "headingFA": "قبل‌تر و بعدتر: Plusquamperfekt و Futur I",
+     "headingEN": "Before that and after now: Plusquamperfekt and Futur I",
+     "bodyDE": "Plusquamperfekt: noch früher als etwas anderes in der Vergangenheit. Futur I: Plan, Versprechen, Vorhersage oder Vermutung, oft ohne Zeitangabe.",
+     "teile": [
+      {
+       "fa": "از دو کار گذشته، آن که اول بود Plusquamperfekt می‌گیرد:",
+       "en": "Of two past events, the earlier one takes the Plusquamperfekt:"
+      },
+      {
+       "de": "Als ich kam, **war** der Zug schon **abgefahren**.",
+       "fa": "وقتی رسیدم، قطار رفته بود.",
+       "en": "When I arrived, the train had already left."
+      },
+      {
+       "fa": "برای قول یا پیش‌بینی:",
+       "en": "For a promise or a prediction:"
+      },
+      {
+       "de": "Ich **werde** dir **helfen**.",
+       "fa": "کمکت می‌کنم.",
+       "en": "I will help you."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Nächste Woche besuchen wir unsere Eltern.",
+     "meaningFA": "هفته‌ی بعد به دیدن پدر و مادرمان می‌رویم.",
+     "meaningEN": "We're visiting our parents next week."
+    },
+    {
+     "id": "ex-2",
+     "german": "Sie arbeitet seit Januar in Dornbirn.",
+     "meaningFA": "از ژانویه در دورنبیرن کار می‌کند.",
+     "meaningEN": "She has been working in Dornbirn since January."
+    },
+    {
+     "id": "ex-3",
+     "german": "Es war einmal ein König, der hatte drei Töchter.",
+     "meaningFA": "یکی بود یکی نبود، پادشاهی سه دختر داشت.",
+     "meaningEN": "Once upon a time there was a king who had three daughters."
+    },
+    {
+     "id": "ex-4",
+     "german": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+     "meaningFA": "بعد از اینکه غذا خوردیم، رفتیم پیاده‌روی.",
+     "meaningEN": "After we had eaten, we went for a walk."
+    },
+    {
+     "id": "ex-5",
+     "german": "Das Wetter wird morgen besser werden.",
+     "meaningFA": "هوا فردا بهتر می‌شود.",
+     "meaningEN": "The weather will get better tomorrow."
+    },
+    {
+     "id": "ex-6",
+     "german": "Hast du schon mit dem Arzt gesprochen?",
+     "meaningFA": "با پزشک حرف زده‌ای؟",
+     "meaningEN": "Have you already spoken to the doctor?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Eine Handlung, fünf Zeiten",
+     "titleFA": "یک کار، پنج زمان",
+     "titleEN": "One action, five tenses",
+     "style": "simple",
+     "columns": [
+      "Form",
+      "Wann?"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Plusquamperfekt",
+       "cells": [
+        "ich hatte gelernt",
+        "noch früher als die Vergangenheit"
+       ]
+      },
+      {
+       "rowLabel": "Präteritum",
+       "cells": [
+        "ich lernte",
+        "vorbei, eher schriftlich"
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "ich habe gelernt",
+        "vorbei, eher mündlich"
+       ]
+      },
+      {
+       "rowLabel": "Präsens",
+       "cells": [
+        "ich lerne",
+        "jetzt, immer, bald"
+       ]
+      },
+      {
+       "rowLabel": "Futur I",
+       "cells": [
+        "ich werde lernen",
+        "später, Plan oder Vermutung"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "praeteritum"
+   ],
+   "exerciseSlugs": [
+    "ex-tempusformen-ueberblick-1",
+    "ex-tempusformen-ueberblick-2",
+    "ex-tempusformen-ueberblick-3",
+    "ex-tempusformen-ueberblick-4",
+    "ex-tempusformen-ueberblick-5",
+    "ex-tempusformen-ueberblick-6",
+    "ex-tempusformen-ueberblick-7",
+    "ex-tempusformen-ueberblick-8"
    ]
   },
   {
@@ -1122,6 +1675,549 @@
     {
      "fa": "Präteritum فعل «gehen» برای «wir»، «gingen» است.",
      "en": "The Präteritum of 'gehen' for 'wir' is 'gingen'."
+    }
+   ]
+  },
+  {
+   "id": "ex-praet-5",
+   "lessonSlug": "praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خاله‌ام قبلاً در پست کار می‌کرد)",
+   "promptEN": "Complete with the correct form. (Meaning: My aunt used to work at the post office)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Tante ___ früher bei der Post.",
+    "correctAnswer": "arbeitete",
+    "alternatives": [
+     "arbeitet",
+     "arbeitte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Meine Tante arbeitete früher bei der Post.",
+   "erklaerung": [
+    {
+     "de": "Meine Tante arbeitete früher bei der Post.",
+     "fa": "خاله‌ام قبلاً در پست کار می‌کرد.",
+     "en": "My aunt used to work at the post office."
+    }
+   ]
+  },
+  {
+   "id": "ex-praet-6",
+   "lessonSlug": "praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: هفته‌ی پیش شما در کلاس نبودید)",
+   "promptEN": "Complete with the correct form. (Meaning: You weren't in class last week)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Letzte Woche ___ ihr nicht im Kurs.",
+    "correctAnswer": "wart",
+    "alternatives": [
+     "wartet",
+     "seid"
+    ]
+   },
+   "explanationAfterAnswerDE": "Letzte Woche wart ihr nicht im Kurs.",
+   "erklaerung": [
+    {
+     "de": "Letzte Woche wart ihr nicht im Kurs.",
+     "fa": "هفته‌ی پیش شما در کلاس نبودید.",
+     "en": "You weren't in class last week."
+    }
+   ]
+  },
+  {
+   "id": "ex-praet-7",
+   "lessonSlug": "praeteritum",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat Angst.",
+    "instructionDE": "Setz den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Er hatte Angst."
+   },
+   "explanationAfterAnswerDE": "Er hatte Angst.",
+   "erklaerung": [
+    {
+     "de": "Er hatte Angst.",
+     "fa": "او می‌ترسید.",
+     "en": "He was afraid."
+    }
+   ]
+  },
+  {
+   "id": "ex-praet-8",
+   "lessonSlug": "praeteritum",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: در کودکی در روستای کوچکی زندگی می‌کرد)",
+   "promptEN": "Form a correct sentence. (Meaning: As a child he lived in a small village)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wohnte",
+     "kleinen",
+     "Als",
+     "Dorf",
+     "in",
+     "er",
+     "Kind",
+     "einem"
+    ],
+    "correctSentence": "Als Kind wohnte er in einem kleinen Dorf."
+   },
+   "explanationAfterAnswerDE": "Als Kind wohnte er in einem kleinen Dorf.",
+   "erklaerung": [
+    {
+     "de": "Als Kind wohnte er in einem kleinen Dorf.",
+     "fa": "در کودکی در روستای کوچکی زندگی می‌کرد.",
+     "en": "As a child he lived in a small village."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-genauer-1",
+   "lessonSlug": "tempusformen-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Die Nachbarn öffnen nicht. Sie ___ wohl verreist sein.",
+   "promptFA": "همسایه‌ها در را باز نمی‌کنند. لابد در سفرند. کدام درست است؟",
+   "promptEN": "The neighbours aren't opening the door. They are probably away. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "haben",
+     "sind",
+     "wurden",
+     "werden"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "sie werden wohl verreist sein",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sie werden wohl verreist sein",
+       "fa": "حدس با werden و مصدر",
+       "en": "a guess with werden and an infinitive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-genauer-2",
+   "lessonSlug": "tempusformen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: جواب نمی‌دهد. لابد هنوز خواب است)",
+   "promptEN": "Complete with the correct form. (Meaning: He isn't answering. He is probably still asleep)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er meldet sich nicht. Er wird wohl noch ___.",
+    "correctAnswer": "schlafen",
+    "alternatives": [
+     "geschlafen",
+     "schläft"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er meldet sich nicht. Er wird wohl noch schlafen.",
+   "erklaerung": [
+    {
+     "de": "Er meldet sich nicht. Er wird wohl noch schlafen.",
+     "fa": "جواب نمی‌دهد. لابد هنوز خواب است.",
+     "en": "He isn't answering. He is probably still asleep."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-genauer-3",
+   "lessonSlug": "tempusformen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: چراغ خاموش است. لابد رفته‌اند)",
+   "promptEN": "Complete with the correct form. (Meaning: The light is off. They have probably already left)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Licht ist aus. Sie werden schon ___ sein.",
+    "correctAnswer": "gegangen",
+    "alternatives": [
+     "gehen",
+     "gingen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Licht ist aus. Sie werden schon gegangen sein.",
+   "erklaerung": [
+    {
+     "de": "Das Licht ist aus. Sie werden schon gegangen sein.",
+     "fa": "چراغ خاموش است. لابد رفته‌اند.",
+     "en": "The light is off. They have probably already left."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-genauer-4",
+   "lessonSlug": "tempusformen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تا دوشنبه همه‌ی کارها را انجام داده‌ایم)",
+   "promptEN": "Complete with the correct form. (Meaning: We will have done everything by Monday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bis Montag ___ wir alles erledigt haben.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "sind",
+     "wurden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bis Montag werden wir alles erledigt haben.",
+   "erklaerung": [
+    {
+     "de": "Bis Montag werden wir alles erledigt haben.",
+     "fa": "تا دوشنبه همه‌ی کارها را انجام داده‌ایم.",
+     "en": "We will have done everything by Monday."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-genauer-5",
+   "lessonSlug": "tempusformen-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat den Zug verpasst.",
+    "instructionDE": "Mach daraus eine Vermutung mit 'werden'. Schreib den ganzen Satz.",
+    "instructionFA": "با «werden» به حدس تبدیلش کن. کل جمله را بنویس.",
+    "instructionEN": "Turn it into a guess with 'werden'. Write the whole sentence.",
+    "correctAnswer": "Sie wird den Zug verpasst haben."
+   },
+   "explanationAfterAnswerDE": "Sie wird den Zug verpasst haben.",
+   "erklaerung": [
+    {
+     "de": "Sie wird den Zug verpasst haben.",
+     "fa": "لابد قطار را از دست داده است.",
+     "en": "She has probably missed the train."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-genauer-6",
+   "lessonSlug": "tempusformen-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er ist müde.",
+    "instructionDE": "Mach daraus eine Vermutung mit 'werden'. Schreib den ganzen Satz.",
+    "instructionFA": "با «werden» به حدس تبدیلش کن. کل جمله را بنویس.",
+    "instructionEN": "Turn it into a guess with 'werden'. Write the whole sentence.",
+    "correctAnswer": "Er wird müde sein."
+   },
+   "explanationAfterAnswerDE": "Er wird müde sein.",
+   "erklaerung": [
+    {
+     "de": "Er wird müde sein.",
+     "fa": "لابد خسته است.",
+     "en": "He is probably tired."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-genauer-7",
+   "lessonSlug": "tempusformen-genauer",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "er wird schlafen",
+      "right": "Vermutung über jetzt"
+     },
+     {
+      "left": "er wird geschlafen haben",
+      "right": "Vermutung über früher"
+     },
+     {
+      "left": "bis zehn hat er geschlafen",
+      "right": "dann fertig"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "er wird schlafen – Vermutung über jetzt · er wird geschlafen haben – Vermutung über früher · bis zehn hat er geschlafen – dann fertig",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-genauer-8",
+   "lessonSlug": "tempusformen-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: دو ساعت دیگر نوشتن کار را تمام کرده‌ام)",
+   "promptEN": "Form a correct sentence. (Meaning: In two hours I'll have finished writing the paper)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "zwei",
+     "geschrieben",
+     "ich",
+     "Arbeit",
+     "die",
+     "habe",
+     "fertig",
+     "Stunden",
+     "In"
+    ],
+    "correctSentence": "In zwei Stunden habe ich die Arbeit fertig geschrieben."
+   },
+   "explanationAfterAnswerDE": "In zwei Stunden habe ich die Arbeit fertig geschrieben.",
+   "erklaerung": [
+    {
+     "de": "In zwei Stunden habe ich die Arbeit fertig geschrieben.",
+     "fa": "دو ساعت دیگر نوشتن کار را تمام کرده‌ام.",
+     "en": "In two hours I'll have finished writing the paper."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-ueberblick-1",
+   "lessonSlug": "tempusformen-ueberblick",
+   "type": "multipleChoice",
+   "promptDE": "Ich ___ seit zwei Jahren Deutsch und lerne immer weiter.",
+   "promptFA": "دو سال است آلمانی یاد می‌گیرم و همچنان ادامه می‌دهم. کدام درست است؟",
+   "promptEN": "I have been learning German for two years and I'm still going on. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "lerne",
+     "lernte",
+     "hatte gelernt",
+     "werde gelernt"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "seit + Präsens",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "seit + Präsens",
+       "fa": "کار هنوز ادامه دارد: Präsens",
+       "en": "it is still going on: Präsens"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-ueberblick-2",
+   "lessonSlug": "tempusformen-ueberblick",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: قبل از رفتن پیش پزشک، سه روز تب داشت)",
+   "promptEN": "Complete with the correct form. (Meaning: Before he went to the doctor, he had had a fever for three days)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bevor er zum Arzt ging, ___ er drei Tage lang Fieber gehabt.",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bevor er zum Arzt ging, hatte er drei Tage lang Fieber gehabt.",
+   "erklaerung": [
+    {
+     "de": "Bevor er zum Arzt ging, hatte er drei Tage lang Fieber gehabt.",
+     "fa": "قبل از رفتن پیش پزشک، سه روز تب داشت.",
+     "en": "Before he went to the doctor, he had had a fever for three days."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-ueberblick-3",
+   "lessonSlug": "tempusformen-ueberblick",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: وقتی به سینما رسیدیم، فیلم شروع شده بود)",
+   "promptEN": "Complete with the correct form. (Meaning: When we got to the cinema, the film had already started)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Als wir ins Kino kamen, hatte der Film schon ___.",
+    "correctAnswer": "angefangen",
+    "alternatives": [
+     "anfangen",
+     "anfing"
+    ]
+   },
+   "explanationAfterAnswerDE": "Als wir ins Kino kamen, hatte der Film schon angefangen.",
+   "erklaerung": [
+    {
+     "de": "Als wir ins Kino kamen, hatte der Film schon angefangen.",
+     "fa": "وقتی به سینما رسیدیم، فیلم شروع شده بود.",
+     "en": "When we got to the cinema, the film had already started."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-ueberblick-4",
+   "lessonSlug": "tempusformen-ueberblick",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: نگران نباش، هیچ‌وقت فراموشت نمی‌کنم)",
+   "promptEN": "Complete with the correct form. (Meaning: Don't worry, I will never forget you)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Keine Sorge, ich ___ dich nie vergessen.",
+    "correctAnswer": "werde",
+    "alternatives": [
+     "habe",
+     "bin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Keine Sorge, ich werde dich nie vergessen.",
+   "erklaerung": [
+    {
+     "de": "Keine Sorge, ich werde dich nie vergessen.",
+     "fa": "نگران نباش، هیچ‌وقت فراموشت نمی‌کنم.",
+     "en": "Don't worry, I will never forget you."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-ueberblick-5",
+   "lessonSlug": "tempusformen-ueberblick",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich lese das Buch.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect tense. Write the whole sentence.",
+    "correctAnswer": "Ich habe das Buch gelesen."
+   },
+   "explanationAfterAnswerDE": "Ich habe das Buch gelesen.",
+   "erklaerung": [
+    {
+     "de": "Ich habe das Buch gelesen.",
+     "fa": "کتاب را خواندم.",
+     "en": "I have read the book."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-ueberblick-6",
+   "lessonSlug": "tempusformen-ueberblick",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er kommt morgen.",
+    "instructionDE": "Setz den Satz ins Futur I. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Futur I ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into Futur I. Write the whole sentence.",
+    "correctAnswer": "Er wird morgen kommen."
+   },
+   "explanationAfterAnswerDE": "Er wird morgen kommen.",
+   "erklaerung": [
+    {
+     "de": "Er wird morgen kommen.",
+     "fa": "او فردا می‌آید.",
+     "en": "He will come tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-ueberblick-7",
+   "lessonSlug": "tempusformen-ueberblick",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich ging",
+      "right": "Präteritum"
+     },
+     {
+      "left": "ich bin gegangen",
+      "right": "Perfekt"
+     },
+     {
+      "left": "ich war gegangen",
+      "right": "Plusquamperfekt"
+     },
+     {
+      "left": "ich gehe",
+      "right": "Präsens"
+     },
+     {
+      "left": "ich werde gehen",
+      "right": "Futur I"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ich ging – Präteritum · ich bin gegangen – Perfekt · ich war gegangen – Plusquamperfekt · ich gehe – Präsens · ich werde gehen – Futur I",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempusformen-ueberblick-8",
+   "lessonSlug": "tempusformen-ueberblick",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: پنج سال است در این شهر زندگی می‌کنم)",
+   "promptEN": "Form a correct sentence. (Meaning: I have lived in this city for five years)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ich",
+     "Jahren",
+     "wohne",
+     "dieser",
+     "fünf",
+     "Stadt",
+     "in",
+     "Seit"
+    ],
+    "correctSentence": "Seit fünf Jahren wohne ich in dieser Stadt."
+   },
+   "explanationAfterAnswerDE": "Seit fünf Jahren wohne ich in dieser Stadt.",
+   "erklaerung": [
+    {
+     "de": "Seit fünf Jahren wohne ich in dieser Stadt.",
+     "fa": "پنج سال است در این شهر زندگی می‌کنم.",
+     "en": "I have lived in this city for five years."
     }
    ]
   },

@@ -26,9 +26,9 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Neu oder schon bekannt?",
+     "headingFA": "تازه یا آشنا؟",
+     "headingEN": "New or already known?",
      "bodyDE": "Der bestimmte Artikel (der, die, das) wird verwendet, wenn etwas bekannt oder bereits erwähnt ist. Der unbestimmte Artikel (ein, eine) wird verwendet, wenn etwas neu oder unbestimmt ist. Im Plural gibt es keinen unbestimmten Artikel.",
      "teile": [
       {
@@ -67,6 +67,68 @@
        "de": "Dort stehen **Autos**.",
        "fa": "آنجا چند ماشین هست.",
        "en": "There are cars over there."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Erst «ein», dann «der»",
+     "headingFA": "اول ein، بعد der",
+     "headingEN": "First ein, then der",
+     "bodyDE": "Beim ersten Mal sagt man «ein», beim zweiten Mal «der, die, das»: Da ist ein Mann. Der Mann ist groß. Der Artikel zeigt auch das Genus.",
+     "teile": [
+      {
+       "fa": "بار اول ein یا eine، بار دوم آرتیکل خودِ اسم:",
+       "en": "The first time ein or eine, the second time the noun's own article:"
+      },
+      {
+       "de": "Da ist **ein** Tisch. **Der** Tisch ist neu.",
+       "fa": "آنجا یک میز هست. میز نو است.",
+       "en": "There is a table. The table is new."
+      },
+      {
+       "de": "Da ist **eine** Lampe. **Die** Lampe ist neu.",
+       "fa": "آنجا یک چراغ هست. چراغ نو است.",
+       "en": "There is a lamp. The lamp is new."
+      },
+      {
+       "de": "Da ist **ein** Bett. **Das** Bett ist neu.",
+       "fa": "آنجا یک تخت هست. تخت نو است.",
+       "en": "There is a bed. The bed is new."
+      },
+      {
+       "de": "Da ist eine Tisch.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Immer «der, die, das»",
+     "headingFA": "همیشه با آرتیکل معین",
+     "headingEN": "Always the definite article",
+     "bodyDE": "Gibt es etwas nur einmal oder wissen beide, was gemeint ist, nimmt man «der, die, das»: die Sonne, der Bahnhof in dieser Stadt, die Küche zu Hause.",
+     "teile": [
+      {
+       "fa": "اگر فقط یکی هست یا هر دو نفر می‌دانند کدام:",
+       "en": "If there is only one, or both people know which one:"
+      },
+      {
+       "de": "**Die** Sonne scheint.",
+       "fa": "آفتاب است.",
+       "en": "The sun is shining."
+      },
+      {
+       "de": "Wo ist **der** Bahnhof?",
+       "fa": "ایستگاه کجاست؟",
+       "en": "Where is the station?"
+      },
+      {
+       "de": "Ich bin in **der** Küche.",
+       "fa": "در آشپزخانه‌ام.",
+       "en": "I'm in the kitchen."
       }
      ]
     }
@@ -210,17 +272,16 @@
    "titleFA": "بدون آرتیکل (Nullartikel)",
    "titleEN": "The Zero Article",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "artikel",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Nomen ohne Artikel",
+     "headingFA": "اسم بدون آرتیکل",
+     "headingEN": "Nouns without an article",
      "bodyDE": "Kein Artikel wird verwendet bei: Ländernamen ohne Artikel, Berufen/Nationalitäten nach 'sein', unzählbaren Stoffnamen im allgemeinen Sinn, und Pluralformen bei allgemeinen Aussagen.",
      "teile": [
       {
@@ -276,6 +337,74 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Berufe, Nationalitäten, Sprachen",
+     "headingFA": "شغل، ملیت، زبان",
+     "headingEN": "Jobs, nationalities, languages",
+     "bodyDE": "Nach sein und werden steht vor Berufen und Nationalitäten kein Artikel: Ich bin Koch. Sie wird Pilotin. Auch vor Sprachen steht keiner: Er lernt Deutsch.",
+     "teile": [
+      {
+       "fa": "برخلاف انگلیسی، قبل از شغل ein نمی‌آید:",
+       "en": "Unlike in English, there is no ein before a job:"
+      },
+      {
+       "de": "Mein Bruder ist **Koch**.",
+       "fa": "برادرم آشپز است.",
+       "en": "My brother is a cook."
+      },
+      {
+       "de": "Mein Bruder ist ein Koch.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Sie will **Pilotin** werden.",
+       "fa": "می‌خواهد خلبان شود.",
+       "en": "She wants to become a pilot."
+      },
+      {
+       "de": "Wir lernen **Deutsch**.",
+       "fa": "آلمانی یاد می‌گیریم.",
+       "en": "We are learning German."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Essen, Trinken, Material, Menge",
+     "headingFA": "غذا، نوشیدنی، جنس، مقدار",
+     "headingEN": "Food, drink, material, quantity",
+     "bodyDE": "Meint man etwas allgemein oder eine unbestimmte Menge, steht kein Artikel: Ich kaufe Brot. Auch nach Mengenwörtern nicht: ein Glas Wasser, ein Kilo Reis.",
+     "teile": [
+      {
+       "fa": "مقدار نامشخص بدون آرتیکل می‌آید. چیز مشخص آرتیکل دارد:",
+       "en": "An unspecified amount has no article. Something specific has one:"
+      },
+      {
+       "de": "Ich kaufe noch **Brot**.",
+       "fa": "نان هم می‌خرم.",
+       "en": "I'm going to buy some bread."
+      },
+      {
+       "de": "**Das** Brot ist alt.",
+       "fa": "این نان بیات است.",
+       "en": "The bread is old."
+      },
+      {
+       "de": "Ich möchte ein Glas **Wasser**.",
+       "fa": "یک لیوان آب می‌خواهم.",
+       "en": "I'd like a glass of water."
+      },
+      {
+       "de": "Ich möchte ein Glas von Wasser.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -323,15 +452,309 @@
      "meaningEN": "We need sugar for the cake."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Artikel oder kein Artikel?",
+     "titleFA": "با آرتیکل یا بدون آرتیکل؟",
+     "titleEN": "Article or no article?",
+     "style": "simple",
+     "columns": [
+      "ohne Artikel",
+      "mit Artikel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Beruf",
+       "cells": [
+        "Sie ist Lehrerin.",
+        "Die Lehrerin ist nett."
+       ]
+      },
+      {
+       "rowLabel": "Essen, Trinken",
+       "cells": [
+        "Ich trinke Milch.",
+        "Die Milch ist kalt."
+       ]
+      },
+      {
+       "rowLabel": "Stadt, Land",
+       "cells": [
+        "Wir fahren nach Italien.",
+        "Wir fahren in die Schweiz."
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "Ich habe Fragen.",
+        "Die Fragen sind schwer."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "nullartikel-genauer",
     "bestimmter-unbestimmter-artikel"
    ],
    "exerciseSlugs": [
     "ex-null-1",
     "ex-null-2",
     "ex-null-3",
-    "ex-null-4"
+    "ex-null-4",
+    "ex-null-5",
+    "ex-null-6",
+    "ex-null-7",
+    "ex-null-8"
+   ]
+  },
+  {
+   "id": "nullartikel-genauer",
+   "slug": "nullartikel-genauer",
+   "titleDE": "der Iran, das schöne Wien, mit Freude: Artikel oder nicht?",
+   "titleFA": "با آرتیکل یا بدون آن؟ حالت‌های دقیق‌تر",
+   "titleEN": "Article or not? The finer points",
+   "levels": [
+    "B1"
+   ],
+   "category": "artikel",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Länder mit Artikel",
+     "headingFA": "کشورهایی که آرتیکل دارند",
+     "headingEN": "Countries with an article",
+     "bodyDE": "Die meisten Länder haben keinen Artikel. Einige haben immer einen: die Schweiz, die Türkei, die Slowakei, der Iran, der Irak, die USA, die Niederlande. Auf die Frage Wohin? steht dann «in» + Akkusativ.",
+     "teile": [
+      {
+       "fa": "این کشورها را همراه آرتیکلشان حفظ کن:",
+       "en": "Learn these countries together with their article:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Schweiz · in die Schweiz",
+         "fa": "سوئیس",
+         "en": "Switzerland"
+        },
+        {
+         "de": "die Türkei · in die Türkei",
+         "fa": "ترکیه",
+         "en": "Turkey"
+        },
+        {
+         "de": "der Iran · in den Iran",
+         "fa": "ایران",
+         "en": "Iran"
+        },
+        {
+         "de": "die USA (Plural) · in die USA",
+         "fa": "آمریکا",
+         "en": "the USA"
+        }
+       ]
+      },
+      {
+       "de": "Im Sommer fliegen wir **in den Iran**.",
+       "fa": "تابستان به ایران پرواز می‌کنیم.",
+       "en": "We're flying to Iran in the summer."
+      },
+      {
+       "de": "Sie kommt **aus der Schweiz**.",
+       "fa": "او اهل سوئیس است.",
+       "en": "She is from Switzerland."
+      },
+      {
+       "de": "Sie kommt aus Schweiz.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Mit Adjektiv kommt der Artikel zurück",
+     "headingFA": "با صفت، آرتیکل برمی‌گردد",
+     "headingEN": "An adjective brings the article back",
+     "bodyDE": "Namen von Städten, Ländern und Personen haben keinen Artikel. Steht aber ein Adjektiv davor, braucht man ihn: Wien – das schöne Wien. Städte und Länder ohne Artikel sind dann neutrum.",
+     "teile": [
+      {
+       "fa": "شهر به‌تنهایی آرتیکل ندارد، با صفت das می‌گیرد:",
+       "en": "A city on its own has no article; with an adjective it takes das:"
+      },
+      {
+       "de": "Ich liebe **Wien**.",
+       "fa": "وین را دوست دارم.",
+       "en": "I love Vienna."
+      },
+      {
+       "de": "Ich liebe **das alte Wien**.",
+       "fa": "وین قدیم را دوست دارم.",
+       "en": "I love old Vienna."
+      },
+      {
+       "de": "**Die kleine Mina** kann schon lesen.",
+       "fa": "مینای کوچولو خواندن بلد است.",
+       "en": "Little Mina can already read."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Feste Ausdrücke ohne Artikel",
+     "headingFA": "عبارت‌های ثابت بدون آرتیکل",
+     "headingEN": "Fixed phrases without an article",
+     "bodyDE": "Viele kurze Ausdrücke haben keinen Artikel: zu Fuß, zu Hause, nach Hause, mit Absicht, aus Angst, ohne Grund, Tag und Nacht. Auch vor «als» + Beruf steht keiner: Er arbeitet als Kellner.",
+     "teile": [
+      {
+       "fa": "این‌ها را همین‌طور بدون آرتیکل حفظ کن:",
+       "en": "Learn these just as they are, without an article:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "zu Fuß",
+         "fa": "پیاده",
+         "en": "on foot"
+        },
+        {
+         "de": "aus Angst",
+         "fa": "از ترس",
+         "en": "out of fear"
+        },
+        {
+         "de": "mit Absicht",
+         "fa": "عمداً",
+         "en": "on purpose"
+        },
+        {
+         "de": "Tag und Nacht",
+         "fa": "شب و روز",
+         "en": "day and night"
+        }
+       ]
+      },
+      {
+       "de": "Er hat das nicht **mit Absicht** gemacht.",
+       "fa": "عمداً این کار را نکرد.",
+       "en": "He didn't do it on purpose."
+      },
+      {
+       "de": "Sie arbeitet **als Kellnerin**.",
+       "fa": "او پیشخدمت است.",
+       "en": "She works as a waitress."
+      },
+      {
+       "de": "Sie arbeitet als eine Kellnerin.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Mein Onkel lebt seit zehn Jahren in den USA.",
+     "meaningFA": "عمویم ده سال است در آمریکا زندگی می‌کند.",
+     "meaningEN": "My uncle has been living in the USA for ten years."
+    },
+    {
+     "id": "ex-2",
+     "german": "Im Winter fahren viele in die Schweiz zum Skifahren.",
+     "meaningFA": "زمستان خیلی‌ها برای اسکی به سوئیس می‌روند.",
+     "meaningEN": "In winter many people go to Switzerland to ski."
+    },
+    {
+     "id": "ex-3",
+     "german": "Aus Angst vor Hunden geht er nie in den Park.",
+     "meaningFA": "از ترس سگ هیچ‌وقت به پارک نمی‌رود.",
+     "meaningEN": "He never goes to the park because he is afraid of dogs."
+    },
+    {
+     "id": "ex-4",
+     "german": "Das moderne Berlin gefällt mir sehr.",
+     "meaningFA": "برلین مدرن را خیلی دوست دارم.",
+     "meaningEN": "I really like modern Berlin."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich gehe jeden Tag zu Fuß zur Arbeit.",
+     "meaningFA": "هر روز پیاده سر کار می‌روم.",
+     "meaningEN": "I walk to work every day."
+    },
+    {
+     "id": "ex-6",
+     "german": "Als Kind wollte ich Astronaut werden.",
+     "meaningFA": "در بچگی می‌خواستم فضانورد شوم.",
+     "meaningEN": "As a child I wanted to become an astronaut."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Länder: ohne und mit Artikel",
+     "titleFA": "کشورها: بدون آرتیکل و با آرتیکل",
+     "titleEN": "Countries without and with an article",
+     "style": "simple",
+     "columns": [
+      "Wohin?",
+      "Wo?",
+      "Woher?"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Italien",
+       "cells": [
+        "nach Italien",
+        "in Italien",
+        "aus Italien"
+       ]
+      },
+      {
+       "rowLabel": "die Türkei",
+       "cells": [
+        "in die Türkei",
+        "in der Türkei",
+        "aus der Türkei"
+       ]
+      },
+      {
+       "rowLabel": "der Iran",
+       "cells": [
+        "in den Iran",
+        "im Iran",
+        "aus dem Iran"
+       ]
+      },
+      {
+       "rowLabel": "die USA",
+       "cells": [
+        "in die USA",
+        "in den USA",
+        "aus den USA"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "nullartikel"
+   ],
+   "exerciseSlugs": [
+    "ex-nullartikel-genauer-1",
+    "ex-nullartikel-genauer-2",
+    "ex-nullartikel-genauer-3",
+    "ex-nullartikel-genauer-4",
+    "ex-nullartikel-genauer-5",
+    "ex-nullartikel-genauer-6",
+    "ex-nullartikel-genauer-7",
+    "ex-nullartikel-genauer-8"
    ]
   },
   {
@@ -829,17 +1252,16 @@
    "titleFA": "آرتیکل اشاره",
    "titleEN": "The Demonstrative Article",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "artikel",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Auf etwas zeigen: dieser",
+     "headingFA": "اشاره به چیزی: dieser",
+     "headingEN": "Pointing at something: dieser",
      "bodyDE": "Demonstrativartikel (dieser, jener, derjenige) weisen auf etwas Bestimmtes hin. 'dieser' ist der häufigste und wird wie der bestimmte Artikel dekliniert.",
      "teile": [
       {
@@ -873,6 +1295,72 @@
          "en": "the one who"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Die Endungen von «dieser»",
+     "headingFA": "پایانه‌های dieser",
+     "headingEN": "The endings of dieser",
+     "bodyDE": "«dieser» hat dieselben Endungen wie der bestimmte Artikel: der – dieser, die – diese, das – dieses, den – diesen, dem – diesem.",
+     "teile": [
+      {
+       "fa": "حرف آخر آرتیکل را نگاه کن، همان حرف آخر dieser هم می‌آید:",
+       "en": "Look at the last letter of the article; it is also the last letter of dieser:"
+      },
+      {
+       "de": "**Dieser** Mantel ist warm.",
+       "fa": "این پالتو گرم است.",
+       "en": "This coat is warm."
+      },
+      {
+       "de": "Ich kaufe **diesen** Mantel.",
+       "fa": "این پالتو را می‌خرم.",
+       "en": "I'm buying this coat."
+      },
+      {
+       "de": "Mit **diesem** Mantel frierst du nicht.",
+       "fa": "با این پالتو سردت نمی‌شود.",
+       "en": "You won't be cold with this coat."
+      },
+      {
+       "de": "Ich kaufe dieser Mantel.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "dieser hier, der da",
+     "headingFA": "این یکی، آن یکی",
+     "headingEN": "this one here, that one there",
+     "bodyDE": "Beim Sprechen sagt man oft «der … hier» und «der … da» und betont den Artikel. Mit Zeitwörtern heißt «dieser»: jetzt. diese Woche, dieses Jahr.",
+     "teile": [
+      {
+       "fa": "در گفتار با تأکید روی آرتیکل هم می‌شود اشاره کرد:",
+       "en": "In speech you can also point by stressing the article:"
+      },
+      {
+       "de": "**Das** Kleid **da** ist schöner.",
+       "fa": "آن پیراهن قشنگ‌تر است.",
+       "en": "That dress there is nicer."
+      },
+      {
+       "fa": "با زمان یعنی همین حالا:",
+       "en": "With time words it means the current one:"
+      },
+      {
+       "de": "**Diese Woche** habe ich viel Arbeit.",
+       "fa": "این هفته کار زیاد دارم.",
+       "en": "I have a lot of work this week."
+      },
+      {
+       "de": "**Dieses Jahr** fahren wir ans Meer.",
+       "fa": "امسال به دریا می‌رویم.",
+       "en": "We're going to the seaside this year."
       }
      ]
     }
@@ -915,15 +1403,275 @@
      "meaningEN": "I have already seen this movie."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die Endungen von dieser",
+     "titleFA": "پایانه‌های dieser",
+     "titleEN": "The endings of dieser",
+     "style": "simple",
+     "columns": [
+      "maskulin",
+      "feminin",
+      "neutrum",
+      "Plural"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nominativ",
+       "cells": [
+        "dieser",
+        "diese",
+        "dieses",
+        "diese"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "diesen",
+        "diese",
+        "dieses",
+        "diese"
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "diesem",
+        "dieser",
+        "diesem",
+        "diesen"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "derselbe-solcher-jener",
     "bestimmter-unbestimmter-artikel"
    ],
    "exerciseSlugs": [
     "ex-demo-1",
     "ex-demo-2",
     "ex-demo-3",
-    "ex-demo-4"
+    "ex-demo-4",
+    "ex-demo-5",
+    "ex-demo-6",
+    "ex-demo-7",
+    "ex-demo-8"
+   ]
+  },
+  {
+   "id": "derselbe-solcher-jener",
+   "slug": "derselbe-solcher-jener",
+   "titleDE": "derselbe, derjenige, solcher, jener",
+   "titleFA": "همان، آن کسی که، چنین، آن",
+   "titleEN": "derselbe, derjenige, solcher, jener",
+   "levels": [
+    "B1"
+   ],
+   "category": "artikel",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "derselbe: genau diese Person oder Sache",
+     "headingFA": "derselbe: دقیقاً همان",
+     "headingEN": "derselbe: exactly this one",
+     "bodyDE": "«derselbe» hat zwei Teile und beide ändern sich: der- wie der Artikel, -selbe wie ein Adjektiv: derselbe, denselben, demselben. Mit im, am, zum schreibt man getrennt: im selben Haus.",
+     "teile": [
+      {
+       "fa": "قسمت اول مثل آرتیکل است، قسمت دوم مثل صفت:",
+       "en": "The first part works like the article, the second like an adjective:"
+      },
+      {
+       "de": "Wir haben **denselben** Lehrer.",
+       "fa": "ما یک معلم داریم، همان یک نفر.",
+       "en": "We have the same teacher."
+      },
+      {
+       "de": "Sie wohnt in **derselben** Straße wie ich.",
+       "fa": "در همان خیابانی زندگی می‌کند که من.",
+       "en": "She lives in the same street as me."
+      },
+      {
+       "de": "Wir wohnen **im selben** Haus.",
+       "fa": "در یک ساختمان زندگی می‌کنیم.",
+       "en": "We live in the same building."
+      },
+      {
+       "de": "Wir haben derselbe Lehrer.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "همان چیز derselbe است. چیز دیگری که فقط شبیه آن است der gleiche است:",
+       "en": "One and the same thing is derselbe. A different one that is just like it is der gleiche:"
+      },
+      {
+       "de": "Wir haben **das gleiche** Handy.",
+       "fa": "گوشی‌هایمان مثل هم است.",
+       "en": "We have the same phone, one each."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "derjenige, der …: ein Relativsatz folgt",
+     "headingFA": "derjenige: بعدش جمله‌ی Relativ می‌آید",
+     "headingEN": "derjenige: a relative clause follows",
+     "bodyDE": "«derjenige» braucht immer einen Relativsatz: diejenigen, die zu spät kommen. Es steht vor allem in formellen Texten. Im Alltag sagt man: die, die … oder: wer …",
+     "teile": [
+      {
+       "fa": "یعنی «آن کسی که» یا «کسانی که» و بیشتر رسمی است:",
+       "en": "It means «the one who» or «those who» and is rather formal:"
+      },
+      {
+       "de": "**Diejenigen**, die früher gehen möchten, melden sich bitte.",
+       "fa": "کسانی که می‌خواهند زودتر بروند لطفاً خبر بدهند.",
+       "en": "Those who would like to leave earlier, please let us know."
+      },
+      {
+       "de": "**Derjenige**, der das getan hat, soll sich melden.",
+       "fa": "کسی که این کار را کرده خودش بگوید.",
+       "en": "Whoever did this should come forward."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "solche und jener",
+     "headingFA": "solche و jener",
+     "headingEN": "solche and jener",
+     "bodyDE": "«solche» heißt: von dieser Art. Im Singular sagt man meistens «so ein»: so ein Tag. «jener» heißt: der dort oder der von damals. Es steht fast nur in Büchern.",
+     "teile": [
+      {
+       "fa": "در مفرد so ein طبیعی‌تر است، در جمع solche:",
+       "en": "In the singular so ein is more natural, in the plural solche:"
+      },
+      {
+       "de": "**So einen** Fehler macht jeder.",
+       "fa": "چنین اشتباهی را همه می‌کنند.",
+       "en": "Everyone makes a mistake like that."
+      },
+      {
+       "de": "**Solche** Fehler macht jeder.",
+       "fa": "چنین اشتباه‌هایی را همه می‌کنند.",
+       "en": "Everyone makes mistakes like that."
+      },
+      {
+       "de": "In **jener** Nacht konnte niemand schlafen.",
+       "fa": "آن شب هیچ‌کس نتوانست بخوابد.",
+       "en": "Nobody could sleep that night."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Er trägt seit drei Tagen dasselbe Hemd.",
+     "meaningFA": "سه روز است همان پیراهن را می‌پوشد.",
+     "meaningEN": "He has been wearing the same shirt for three days."
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir sind am selben Tag geboren.",
+     "meaningFA": "ما در یک روز به دنیا آمده‌ایم.",
+     "meaningEN": "We were born on the same day."
+    },
+    {
+     "id": "ex-3",
+     "german": "Solche Preise kann ich nicht bezahlen.",
+     "meaningFA": "چنین قیمت‌هایی را نمی‌توانم بپردازم.",
+     "meaningEN": "I can't pay prices like that."
+    },
+    {
+     "id": "ex-4",
+     "german": "So ein Wetter hatten wir lange nicht.",
+     "meaningFA": "مدت‌ها بود چنین هوایی نداشتیم.",
+     "meaningEN": "We haven't had weather like this for a long time."
+    },
+    {
+     "id": "ex-5",
+     "german": "Diejenigen, die schon bezahlt haben, können gehen.",
+     "meaningFA": "کسانی که پول داده‌اند می‌توانند بروند.",
+     "meaningEN": "Those who have already paid can go."
+    },
+    {
+     "id": "ex-6",
+     "german": "Zu jener Zeit gab es noch kein Telefon.",
+     "meaningFA": "در آن زمان هنوز تلفن نبود.",
+     "meaningEN": "There was no telephone in those days."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "derselbe und derjenige",
+     "titleFA": "derselbe و derjenige",
+     "titleEN": "derselbe and derjenige",
+     "style": "simple",
+     "columns": [
+      "maskulin",
+      "feminin",
+      "neutrum",
+      "Plural"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nominativ",
+       "cells": [
+        "derselbe",
+        "dieselbe",
+        "dasselbe",
+        "dieselben"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "denselben",
+        "dieselbe",
+        "dasselbe",
+        "dieselben"
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "demselben",
+        "derselben",
+        "demselben",
+        "denselben"
+       ]
+      },
+      {
+       "rowLabel": "Nominativ",
+       "cells": [
+        "derjenige",
+        "diejenige",
+        "dasjenige",
+        "diejenigen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "demonstrativartikel"
+   ],
+   "exerciseSlugs": [
+    "ex-derselbe-solcher-jener-1",
+    "ex-derselbe-solcher-jener-2",
+    "ex-derselbe-solcher-jener-3",
+    "ex-derselbe-solcher-jener-4",
+    "ex-derselbe-solcher-jener-5",
+    "ex-derselbe-solcher-jener-6",
+    "ex-derselbe-solcher-jener-7",
+    "ex-derselbe-solcher-jener-8"
    ]
   },
   {
@@ -933,17 +1681,16 @@
    "titleFA": "آرتیکل نامعین کمّی",
    "titleEN": "The Indefinite Quantity Article",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "artikel",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Unbestimmte Mengen",
+     "headingFA": "مقدارهای نامشخص",
+     "headingEN": "Unspecified amounts",
      "bodyDE": "Indefinitartikel wie 'einige', 'manche', 'jeder', 'kein' geben eine unbestimmte Menge oder Auswahl an. 'jeder' bezieht sich auf Singular, 'einige'/'manche' meist auf Plural.",
      "teile": [
       {
@@ -999,6 +1746,69 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "jeder oder alle?",
+     "headingFA": "jeder یا alle؟",
+     "headingEN": "jeder or alle?",
+     "bodyDE": "«jeder» steht im Singular, «alle» im Plural. Die Bedeutung ist fast gleich: Jedes Kind bekommt ein Eis. Alle Kinder bekommen ein Eis. «jeder» hat die Endungen von «der».",
+     "teile": [
+      {
+       "fa": "معنی تقریباً یکی است، ولی فعل فرق می‌کند:",
+       "en": "The meaning is almost the same, but the verb is different:"
+      },
+      {
+       "de": "**Jedes** Kind **bekommt** ein Eis.",
+       "fa": "هر بچه یک بستنی می‌گیرد.",
+       "en": "Every child gets an ice cream."
+      },
+      {
+       "de": "**Alle** Kinder **bekommen** ein Eis.",
+       "fa": "همه‌ی بچه‌ها بستنی می‌گیرند.",
+       "en": "All the children get an ice cream."
+      },
+      {
+       "de": "Jede Kinder bekommen ein Eis.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "viel, wenig, ein paar",
+     "headingFA": "viel، wenig، ein paar",
+     "headingEN": "viel, wenig, ein paar",
+     "bodyDE": "Vor nicht zählbaren Nomen stehen «viel» und «wenig» ohne Endung: viel Zeit, wenig Geld. Vor dem Plural steht -e: viele Leute, wenige Fehler. «ein paar» heißt: einige.",
+     "teile": [
+      {
+       "fa": "قبل از چیزی که نمی‌شود شمرد، پایانه نمی‌آید:",
+       "en": "There is no ending before things you cannot count:"
+      },
+      {
+       "de": "Ich habe heute **viel** Zeit.",
+       "fa": "امروز وقت زیاد دارم.",
+       "en": "I have a lot of time today."
+      },
+      {
+       "de": "Hier wohnen **viele** Familien.",
+       "fa": "اینجا خانواده‌های زیادی زندگی می‌کنند.",
+       "en": "Many families live here."
+      },
+      {
+       "de": "Ich habe noch **ein paar** Fragen.",
+       "fa": "هنوز چند سؤال دارم.",
+       "en": "I still have a few questions."
+      },
+      {
+       "de": "Ich habe heute viele Zeit.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -1039,8 +1849,58 @@
      "meaningEN": "No room was still free."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Singular oder Plural?",
+     "titleFA": "مفرد یا جمع؟",
+     "titleEN": "Singular or plural?",
+     "style": "simple",
+     "columns": [
+      "Zahl",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "jeder",
+       "cells": [
+        "Singular",
+        "jeder Tag"
+       ]
+      },
+      {
+       "rowLabel": "alle",
+       "cells": [
+        "Plural",
+        "alle Tage"
+       ]
+      },
+      {
+       "rowLabel": "einige, ein paar",
+       "cells": [
+        "Plural",
+        "einige Tage, ein paar Tage"
+       ]
+      },
+      {
+       "rowLabel": "viel, wenig",
+       "cells": [
+        "nicht zählbar",
+        "viel Arbeit, wenig Schlaf"
+       ]
+      },
+      {
+       "rowLabel": "viele, wenige",
+       "cells": [
+        "Plural",
+        "viele Freunde, wenige Fehler"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "indefinitartikel-genauer",
     "bestimmter-unbestimmter-artikel",
     "demonstrativartikel"
    ],
@@ -1048,7 +1908,227 @@
     "ex-indef-1",
     "ex-indef-2",
     "ex-indef-3",
-    "ex-indef-4"
+    "ex-indef-4",
+    "ex-indef-5",
+    "ex-indef-6",
+    "ex-indef-7",
+    "ex-indef-8"
+   ]
+  },
+  {
+   "id": "indefinitartikel-genauer",
+   "slug": "indefinitartikel-genauer",
+   "titleDE": "beide, mehrere, irgendein, sämtliche: Mengen genauer",
+   "titleFA": "beide، mehrere، irgendein: مقدارها دقیق‌تر",
+   "titleEN": "beide, mehrere, irgendein: quantities in detail",
+   "levels": [
+    "B1"
+   ],
+   "category": "artikel",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "beide, mehrere, manche",
+     "headingFA": "beide، mehrere، manche",
+     "headingEN": "beide, mehrere, manche",
+     "bodyDE": "beide = zwei, die man schon kennt. mehrere = mehr als zwei. manche = nicht alle, nur ein Teil. Im Singular geht auch «mancher»: mancher Gast.",
+     "teile": [
+      {
+       "fa": "هر کدام مقدار دیگری را نشان می‌دهد:",
+       "en": "Each one shows a different amount:"
+      },
+      {
+       "de": "**Beide** Schwestern leben in Wien.",
+       "fa": "هر دو خواهر در وین زندگی می‌کنند.",
+       "en": "Both sisters live in Vienna."
+      },
+      {
+       "de": "Ich habe **mehrere** Bewerbungen geschrieben.",
+       "fa": "چندین درخواست کار نوشته‌ام.",
+       "en": "I've written several applications."
+      },
+      {
+       "de": "**Manche** Patienten brauchen mehr Zeit.",
+       "fa": "بعضی بیمارها وقت بیشتری لازم دارند.",
+       "en": "Some patients need more time."
+      },
+      {
+       "de": "Mehrere Leute als gestern sind da.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "irgendein: egal welcher",
+     "headingFA": "irgendein: فرقی ندارد کدام",
+     "headingEN": "irgendein: it doesn't matter which",
+     "bodyDE": "«irgendein» heißt: Es ist egal oder unbekannt, welcher. Es hat die Endungen von «ein». Im Plural sagt man «irgendwelche».",
+     "teile": [
+      {
+       "fa": "یعنی «یکی، هر کدام شد». پایانه‌اش مثل ein است:",
+       "en": "It means «some or other». It has the endings of ein:"
+      },
+      {
+       "de": "Gib mir **irgendeinen** Stift.",
+       "fa": "یک خودکار بده، هر کدام شد.",
+       "en": "Give me any pen."
+      },
+      {
+       "de": "Hast du **irgendwelche** Fragen?",
+       "fa": "سؤالی داری؟",
+       "en": "Do you have any questions?"
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Die Endung im Dativ und nach «alle»",
+     "headingFA": "پایانه در داتیو و بعد از alle",
+     "headingEN": "The ending in the dative and after alle",
+     "bodyDE": "Im Dativ Plural enden alle auf -en: mit allen Kollegen, in vielen Ländern, nach einigen Tagen. Nach alle und beide endet ein Adjektiv auf -en, nach viele, einige und mehrere auf -e.",
+     "teile": [
+      {
+       "fa": "در داتیو جمع همیشه -en می‌آید:",
+       "en": "In the dative plural the ending is always -en:"
+      },
+      {
+       "de": "Ich habe mit **allen** Nachbarn gesprochen.",
+       "fa": "با همه‌ی همسایه‌ها حرف زدم.",
+       "en": "I spoke to all the neighbours."
+      },
+      {
+       "de": "Nach **einigen** Tagen war sie wieder gesund.",
+       "fa": "بعد از چند روز دوباره خوب شد.",
+       "en": "After a few days she was well again."
+      },
+      {
+       "fa": "صفتِ بعد از این دو گروه فرق دارد:",
+       "en": "The adjective is different after these two groups:"
+      },
+      {
+       "de": "**Alle neuen** Schüler sind da.",
+       "fa": "همه‌ی شاگردهای تازه آمده‌اند.",
+       "en": "All the new pupils are here."
+      },
+      {
+       "de": "**Viele neue** Schüler sind da.",
+       "fa": "شاگردهای تازه‌ی زیادی آمده‌اند.",
+       "en": "Many new pupils are here."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die meisten Geschäfte haben am Sonntag geschlossen.",
+     "meaningFA": "بیشتر مغازه‌ها یکشنبه بسته‌اند.",
+     "meaningEN": "Most shops are closed on Sundays."
+    },
+    {
+     "id": "ex-2",
+     "german": "Mit beiden Händen geht es leichter.",
+     "meaningFA": "با دو دست آسان‌تر است.",
+     "meaningEN": "It's easier with both hands."
+    },
+    {
+     "id": "ex-3",
+     "german": "Irgendein Nachbar hört immer laute Musik.",
+     "meaningFA": "یکی از همسایه‌ها همیشه موسیقی بلند گوش می‌دهد.",
+     "meaningEN": "Some neighbour is always listening to loud music."
+    },
+    {
+     "id": "ex-4",
+     "german": "Mehrere kleine Firmen mussten schließen.",
+     "meaningFA": "چندین شرکت کوچک مجبور شدند تعطیل کنند.",
+     "meaningEN": "Several small companies had to close."
+    },
+    {
+     "id": "ex-5",
+     "german": "Bitte bringen Sie sämtliche Dokumente mit.",
+     "meaningFA": "لطفاً همه‌ی مدارک را بیاورید.",
+     "meaningEN": "Please bring all your documents."
+    },
+    {
+     "id": "ex-6",
+     "german": "In manchen Ländern isst man sehr spät zu Abend.",
+     "meaningFA": "در بعضی کشورها خیلی دیر شام می‌خورند.",
+     "meaningEN": "In some countries people have dinner very late."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Von null bis hundert Prozent",
+     "titleFA": "از صفر تا صد درصد",
+     "titleEN": "From zero to one hundred percent",
+     "style": "simple",
+     "columns": [
+      "Menge",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "keine",
+       "cells": [
+        "0 %",
+        "keine Gäste"
+       ]
+      },
+      {
+       "rowLabel": "wenige",
+       "cells": [
+        "nicht viel",
+        "wenige Gäste"
+       ]
+      },
+      {
+       "rowLabel": "einige, mehrere",
+       "cells": [
+        "ein paar",
+        "einige Gäste, mehrere Gäste"
+       ]
+      },
+      {
+       "rowLabel": "viele",
+       "cells": [
+        "eine große Zahl",
+        "viele Gäste"
+       ]
+      },
+      {
+       "rowLabel": "die meisten",
+       "cells": [
+        "mehr als die Hälfte",
+        "die meisten Gäste"
+       ]
+      },
+      {
+       "rowLabel": "alle, sämtliche",
+       "cells": [
+        "100 %",
+        "alle Gäste"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "indefinitartikel"
+   ],
+   "exerciseSlugs": [
+    "ex-indefinitartikel-genauer-1",
+    "ex-indefinitartikel-genauer-2",
+    "ex-indefinitartikel-genauer-3",
+    "ex-indefinitartikel-genauer-4",
+    "ex-indefinitartikel-genauer-5",
+    "ex-indefinitartikel-genauer-6",
+    "ex-indefinitartikel-genauer-7",
+    "ex-indefinitartikel-genauer-8"
    ]
   },
   {
@@ -1058,17 +2138,16 @@
    "titleFA": "آرتیکل پرسشی",
    "titleEN": "The Interrogative Article",
    "levels": [
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "artikel",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Fragen mit welcher",
+     "headingFA": "پرسیدن با welcher",
+     "headingEN": "Asking with welcher",
      "bodyDE": "Der Interrogativartikel 'welcher' (welcher, welche, welches) fragt nach einer bestimmten Auswahl aus einer Gruppe. Er wird wie der bestimmte Artikel dekliniert.",
      "teile": [
       {
@@ -1112,6 +2191,63 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Kasus: welcher, welchen, welchem",
+     "headingFA": "حالت: welcher، welchen، welchem",
+     "headingEN": "The case: welcher, welchen, welchem",
+     "bodyDE": "Die Endung zeigt den Kasus: Welcher Arzt hilft mir? Welchen Arzt kennst du? Zu welchem Arzt gehst du? Eine Präposition steht vor «welcher».",
+     "teile": [
+      {
+       "fa": "پایانه مثل آرتیکل معین است. حرف اضافه جلوتر می‌آید:",
+       "en": "The ending is like the definite article. A preposition comes first:"
+      },
+      {
+       "de": "**Welchen** Arzt kennst du?",
+       "fa": "کدام پزشک را می‌شناسی؟",
+       "en": "Which doctor do you know?"
+      },
+      {
+       "de": "**Zu welchem** Arzt gehst du?",
+       "fa": "پیش کدام پزشک می‌روی؟",
+       "en": "Which doctor do you go to?"
+      },
+      {
+       "de": "Welchem Arzt gehst du zu?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "So antwortet man",
+     "headingFA": "این‌طور جواب می‌دهیم",
+     "headingEN": "How to answer",
+     "bodyDE": "Auf «welcher» antwortet man mit einer bestimmten Sache: der rote, dieser hier. Wenn das Nomen klar ist, lässt man es weg: Welcher? Welche?",
+     "teile": [
+      {
+       "fa": "جواب چیز مشخصی است، پس با der یا dieser می‌آید:",
+       "en": "The answer is something specific, so use der or dieser:"
+      },
+      {
+       "de": "**Welche** Jacke gehört dir?",
+       "fa": "کدام کاپشن مال توست؟",
+       "en": "Which jacket is yours?"
+      },
+      {
+       "de": "**Die blaue.**",
+       "fa": "آن آبی.",
+       "en": "The blue one."
+      },
+      {
+       "de": "Nimm einen Apfel! **Welchen** möchtest du?",
+       "fa": "یک سیب بردار! کدام را می‌خواهی؟",
+       "en": "Take an apple! Which one would you like?"
+      }
+     ]
     }
    ],
    "examples": [
@@ -1152,15 +2288,265 @@
      "meaningEN": "Which movie do we want to watch tonight?"
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die Endungen von welcher",
+     "titleFA": "پایانه‌های welcher",
+     "titleEN": "The endings of welcher",
+     "style": "simple",
+     "columns": [
+      "maskulin",
+      "feminin",
+      "neutrum",
+      "Plural"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nominativ",
+       "cells": [
+        "welcher",
+        "welche",
+        "welches",
+        "welche"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "welchen",
+        "welche",
+        "welches",
+        "welche"
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "welchem",
+        "welcher",
+        "welchem",
+        "welchen"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "was-fuer-ein",
     "demonstrativartikel"
    ],
    "exerciseSlugs": [
     "ex-interr-1",
     "ex-interr-2",
     "ex-interr-3",
-    "ex-interr-4"
+    "ex-interr-4",
+    "ex-interr-5",
+    "ex-interr-6",
+    "ex-interr-7",
+    "ex-interr-8"
+   ]
+  },
+  {
+   "id": "was-fuer-ein",
+   "slug": "was-fuer-ein",
+   "titleDE": "welcher oder was für ein?",
+   "titleFA": "welcher یا was für ein؟",
+   "titleEN": "welcher or was für ein?",
+   "levels": [
+    "B1"
+   ],
+   "category": "artikel",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Zwei Fragen, zwei Antworten",
+     "headingFA": "دو سؤال، دو جواب",
+     "headingEN": "Two questions, two answers",
+     "bodyDE": "«welcher» fragt: Welcher von diesen? Die Antwort hat «der». «was für ein» fragt nach der Art oder Eigenschaft. Die Antwort hat «ein».",
+     "teile": [
+      {
+       "fa": "یکی از یک گروه مشخص را می‌خواهی؟ welcher. نوع یا ویژگی را می‌خواهی؟ was für ein:",
+       "en": "Do you want one out of a known group? Use welcher. Do you want the type? Use was für ein:"
+      },
+      {
+       "de": "**Welches** Auto gehört dir?",
+       "fa": "کدام ماشین مال توست؟",
+       "en": "Which car is yours?"
+      },
+      {
+       "de": "**Das** rote da.",
+       "fa": "آن قرمز.",
+       "en": "The red one over there."
+      },
+      {
+       "de": "**Was für ein** Auto möchtest du?",
+       "fa": "چه جور ماشینی می‌خواهی؟",
+       "en": "What kind of car would you like?"
+      },
+      {
+       "de": "**Ein** kleines, billiges.",
+       "fa": "یک ماشین کوچک و ارزان.",
+       "en": "A small, cheap one."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Kasus kommt nicht von «für»",
+     "headingFA": "حالت از für نمی‌آید",
+     "headingEN": "The case does not come from für",
+     "bodyDE": "In «was für ein» ist «für» keine echte Präposition. Der Kasus kommt vom Verb oder von einer Präposition davor: Was für einen Film siehst du? Mit was für einem Auto fährst du?",
+     "teile": [
+      {
+       "fa": "اینجا für آکوزاتیو نمی‌سازد. فعل یا حرف اضافه‌ی قبل تعیین می‌کند:",
+       "en": "Here für does not cause the accusative. The verb or a preceding preposition decides:"
+      },
+      {
+       "de": "Was für **ein** Hund ist das?",
+       "fa": "این چه نژاد سگی است؟",
+       "en": "What kind of dog is that?"
+      },
+      {
+       "de": "Was für **einen** Hund hast du?",
+       "fa": "چه جور سگی داری؟",
+       "en": "What kind of dog do you have?"
+      },
+      {
+       "de": "Mit was für **einem** Hund gehst du spazieren?",
+       "fa": "با چه جور سگی به پیاده‌روی می‌روی؟",
+       "en": "What kind of dog do you take for walks?"
+      },
+      {
+       "de": "Was für einen Hund ist das?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Plural, ohne Nomen, Ausruf",
+     "headingFA": "جمع، بدون اسم، تعجب",
+     "headingEN": "Plural, without a noun, exclamation",
+     "bodyDE": "Im Plural und bei nicht zählbaren Nomen fällt «ein» weg: Was für Bücher? Was für Musik? Ohne Nomen sagt man: Was für einer? Was für welche? Als Ausruf zeigt es Überraschung: Was für ein Tag!",
+     "teile": [
+      {
+       "fa": "در جمع ein حذف می‌شود:",
+       "en": "In the plural ein disappears:"
+      },
+      {
+       "de": "**Was für** Bücher liest du gern?",
+       "fa": "چه جور کتاب‌هایی دوست داری بخوانی؟",
+       "en": "What kind of books do you like to read?"
+      },
+      {
+       "fa": "همین عبارت برای تعجب هم می‌آید:",
+       "en": "The same phrase is used for exclamations:"
+      },
+      {
+       "de": "**Was für ein** schöner Tag!",
+       "fa": "چه روز قشنگی!",
+       "en": "What a beautiful day!"
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Was für eine Ausbildung hast du gemacht?",
+     "meaningFA": "چه دوره‌ی آموزشی‌ای گذرانده‌ای؟",
+     "meaningEN": "What kind of training did you do?"
+    },
+    {
+     "id": "ex-2",
+     "german": "Was für Sport machst du?",
+     "meaningFA": "چه ورزشی می‌کنی؟",
+     "meaningEN": "What kind of sport do you do?"
+    },
+    {
+     "id": "ex-3",
+     "german": "In was für einer Wohnung lebt ihr?",
+     "meaningFA": "در چه جور خانه‌ای زندگی می‌کنید؟",
+     "meaningEN": "What kind of flat do you live in?"
+    },
+    {
+     "id": "ex-4",
+     "german": "Welche von den drei Wohnungen gefällt dir?",
+     "meaningFA": "از این سه خانه کدام را می‌پسندی؟",
+     "meaningEN": "Which of the three flats do you like?"
+    },
+    {
+     "id": "ex-5",
+     "german": "Was für eine Überraschung!",
+     "meaningFA": "چه غافلگیری‌ای!",
+     "meaningEN": "What a surprise!"
+    },
+    {
+     "id": "ex-6",
+     "german": "Was für ein Mensch ist dein neuer Chef?",
+     "meaningFA": "رئیس تازه‌ات چه جور آدمی است؟",
+     "meaningEN": "What sort of person is your new boss?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "welcher und was für ein",
+     "titleFA": "welcher و was für ein",
+     "titleEN": "welcher and was für ein",
+     "style": "simple",
+     "columns": [
+      "Frage",
+      "Antwort"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Auswahl",
+       "cells": [
+        "Welchen Rock nimmst du?",
+        "Den schwarzen."
+       ]
+      },
+      {
+       "rowLabel": "Art",
+       "cells": [
+        "Was für einen Rock suchst du?",
+        "Einen langen."
+       ]
+      },
+      {
+       "rowLabel": "Plural, Auswahl",
+       "cells": [
+        "Welche Schuhe ziehst du an?",
+        "Die weißen."
+       ]
+      },
+      {
+       "rowLabel": "Plural, Art",
+       "cells": [
+        "Was für Schuhe brauchst du?",
+        "Bequeme."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "interrogativartikel"
+   ],
+   "exerciseSlugs": [
+    "ex-was-fuer-ein-1",
+    "ex-was-fuer-ein-2",
+    "ex-was-fuer-ein-3",
+    "ex-was-fuer-ein-4",
+    "ex-was-fuer-ein-5",
+    "ex-was-fuer-ein-6",
+    "ex-was-fuer-ein-7",
+    "ex-was-fuer-ein-8"
    ]
   }
  ],
@@ -1477,6 +2863,325 @@
     {
      "fa": "گفته‌های کلی جمع به آرتیکل نیاز ندارند.",
      "en": "General plural statements need no article."
+    }
+   ]
+  },
+  {
+   "id": "ex-null-5",
+   "lessonSlug": "nullartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در اتریش زندگی می‌کنیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We live in Austria)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir wohnen ___ Österreich.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "in der",
+     "im"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir wohnen in Österreich.",
+   "erklaerung": [
+    {
+     "de": "Wir wohnen in Österreich.",
+     "fa": "در اتریش زندگی می‌کنیم.",
+     "en": "We live in Austria."
+    }
+   ]
+  },
+  {
+   "id": "ex-null-6",
+   "lessonSlug": "nullartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: شغل مادرم پزشکی است)",
+   "promptEN": "Complete with the correct form. (Meaning: My mother is a doctor by profession)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Mutter ist ___ von Beruf.",
+    "correctAnswer": "Ärztin",
+    "alternatives": [
+     "die Ärztin",
+     "der Arzt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Meine Mutter ist Ärztin von Beruf.",
+   "erklaerung": [
+    {
+     "de": "Meine Mutter ist Ärztin von Beruf.",
+     "fa": "شغل مادرم پزشکی است.",
+     "en": "My mother is a doctor by profession."
+    }
+   ]
+  },
+  {
+   "id": "ex-null-7",
+   "lessonSlug": "nullartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich trinke ein Glas Milch.",
+    "instructionDE": "Ersetze 'Glas Milch' durch 'Tasse Kaffee'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Glas Milch از Tasse Kaffee استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Replace 'Glas Milch' with 'Tasse Kaffee'. Write the whole sentence.",
+    "correctAnswer": "Ich trinke eine Tasse Kaffee."
+   },
+   "explanationAfterAnswerDE": "Ich trinke eine Tasse Kaffee.",
+   "erklaerung": [
+    {
+     "de": "Ich trinke eine Tasse Kaffee.",
+     "fa": "یک فنجان قهوه می‌نوشم.",
+     "en": "I'm drinking a cup of coffee."
+    }
+   ]
+  },
+  {
+   "id": "ex-null-8",
+   "lessonSlug": "nullartikel",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: عمویم پیشخدمت است)",
+   "promptEN": "Form a correct sentence. (Meaning: My uncle works as a waiter)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "als",
+     "Mein",
+     "Kellner",
+     "arbeitet",
+     "Onkel"
+    ],
+    "correctSentence": "Mein Onkel arbeitet als Kellner."
+   },
+   "explanationAfterAnswerDE": "Mein Onkel arbeitet als Kellner.",
+   "erklaerung": [
+    {
+     "de": "Mein Onkel arbeitet als Kellner.",
+     "fa": "عمویم پیشخدمت است.",
+     "en": "My uncle works as a waiter."
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-genauer-1",
+   "lessonSlug": "nullartikel-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Nächstes Jahr ziehen wir ___ Türkei.",
+   "promptFA": "سال آینده به ترکیه می‌رویم. کدام درست است؟",
+   "promptEN": "We are moving to Turkey next year. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "in der",
+     "nach der",
+     "nach",
+     "in die"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "in die Türkei",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "in die Türkei",
+       "fa": "ترکیه آرتیکل دارد؛ Wohin با آکوزاتیو",
+       "en": "Turkey has an article; Wohin takes the accusative"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-genauer-2",
+   "lessonSlug": "nullartikel-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خانواده‌اش در ایران زندگی می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: His family lives in Iran)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seine Familie lebt ___ Iran.",
+    "correctAnswer": "im",
+    "alternatives": [
+     "in",
+     "in den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Seine Familie lebt im Iran.",
+   "erklaerung": [
+    {
+     "de": "Seine Familie lebt im Iran.",
+     "fa": "خانواده‌اش در ایران زندگی می‌کند.",
+     "en": "His family lives in Iran."
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-genauer-3",
+   "lessonSlug": "nullartikel-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فردا به آمریکا پرواز می‌کنم)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm flying to the USA tomorrow)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Morgen fliege ich ___ USA.",
+    "correctAnswer": "in die",
+    "alternatives": [
+     "nach",
+     "in den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Morgen fliege ich in die USA.",
+   "erklaerung": [
+    {
+     "de": "Morgen fliege ich in die USA.",
+     "fa": "فردا به آمریکا پرواز می‌کنم.",
+     "en": "I'm flying to the USA tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-genauer-4",
+   "lessonSlug": "nullartikel-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: من اهل ترکیه‌ام)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm from Turkey)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich komme aus ___ Türkei.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich komme aus der Türkei.",
+   "erklaerung": [
+    {
+     "de": "Ich komme aus der Türkei.",
+     "fa": "من اهل ترکیه‌ام.",
+     "en": "I'm from Turkey."
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-genauer-5",
+   "lessonSlug": "nullartikel-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: از سالزبورگ زیبا دیدن کردیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We visited beautiful Salzburg)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben ___ schöne Salzburg besucht.",
+    "correctAnswer": "das",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir haben das schöne Salzburg besucht.",
+   "erklaerung": [
+    {
+     "de": "Wir haben das schöne Salzburg besucht.",
+     "fa": "از سالزبورگ زیبا دیدن کردیم.",
+     "en": "We visited beautiful Salzburg."
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-genauer-6",
+   "lessonSlug": "nullartikel-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich fahre nach Italien.",
+    "instructionDE": "Ersetze 'Italien' durch 'die Schweiz'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Italien از die Schweiz استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Replace 'Italien' with 'die Schweiz'. Write the whole sentence.",
+    "correctAnswer": "Ich fahre in die Schweiz."
+   },
+   "explanationAfterAnswerDE": "Ich fahre in die Schweiz.",
+   "erklaerung": [
+    {
+     "de": "Ich fahre in die Schweiz.",
+     "fa": "به سوئیس می‌روم.",
+     "en": "I'm going to Switzerland."
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-genauer-7",
+   "lessonSlug": "nullartikel-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "zu",
+      "right": "Fuß"
+     },
+     {
+      "left": "aus",
+      "right": "Angst"
+     },
+     {
+      "left": "mit",
+      "right": "Absicht"
+     },
+     {
+      "left": "Tag und",
+      "right": "Nacht"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "zu – Fuß · aus – Angst · mit – Absicht · Tag und – Nacht",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-genauer-8",
+   "lessonSlug": "nullartikel-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: برادرم می‌خواهد بعدها خلبان شود)",
+   "promptEN": "Form a correct sentence. (Meaning: My brother wants to become a pilot one day)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Pilot",
+     "Bruder",
+     "werden",
+     "später",
+     "Mein",
+     "möchte"
+    ],
+    "correctSentence": "Mein Bruder möchte später Pilot werden."
+   },
+   "explanationAfterAnswerDE": "Mein Bruder möchte später Pilot werden.",
+   "erklaerung": [
+    {
+     "de": "Mein Bruder möchte später Pilot werden.",
+     "fa": "برادرم می‌خواهد بعدها خلبان شود.",
+     "en": "My brother wants to become a pilot one day."
     }
    ]
   },
@@ -2021,6 +3726,329 @@
    ]
   },
   {
+   "id": "ex-demo-5",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: با این اتوبوس به ایستگاه می‌رسی)",
+   "promptEN": "Complete with the correct form. (Meaning: This bus takes you to the station)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit ___ Bus kommst du zum Bahnhof.",
+    "correctAnswer": "diesem",
+    "alternatives": [
+     "dieser",
+     "diesen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit diesem Bus kommst du zum Bahnhof.",
+   "erklaerung": [
+    {
+     "de": "Mit diesem Bus kommst du zum Bahnhof.",
+     "fa": "با این اتوبوس به ایستگاه می‌رسی.",
+     "en": "This bus takes you to the station."
+    }
+   ]
+  },
+  {
+   "id": "ex-demo-6",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امسال به تعطیلات نمی‌رویم)",
+   "promptEN": "Complete with the correct form. (Meaning: We're not going on holiday this year)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Jahr machen wir keinen Urlaub.",
+    "correctAnswer": "Dieses",
+    "alternatives": [
+     "Dieser",
+     "Diese"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Jahr machen wir keinen Urlaub.",
+   "erklaerung": [
+    {
+     "de": "Dieses Jahr machen wir keinen Urlaub.",
+     "fa": "امسال به تعطیلات نمی‌رویم.",
+     "en": "We're not going on holiday this year."
+    }
+   ]
+  },
+  {
+   "id": "ex-demo-7",
+   "lessonSlug": "demonstrativartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich nehme die Schuhe.",
+    "instructionDE": "Ersetze den Artikel durch 'dies-'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای آرتیکل شکل درست dies- را بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the article with the right form of 'dies-'. Write the whole sentence.",
+    "correctAnswer": "Ich nehme diese Schuhe."
+   },
+   "explanationAfterAnswerDE": "Ich nehme diese Schuhe.",
+   "erklaerung": [
+    {
+     "de": "Ich nehme diese Schuhe.",
+     "fa": "این کفش‌ها را برمی‌دارم.",
+     "en": "I'll take these shoes."
+    }
+   ]
+  },
+  {
+   "id": "ex-demo-8",
+   "lessonSlug": "demonstrativartikel",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: این هفته متأسفانه وقت ندارم)",
+   "promptEN": "Form a correct sentence. (Meaning: Unfortunately I have no time this week)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Woche",
+     "keine",
+     "leider",
+     "habe",
+     "Diese",
+     "ich",
+     "Zeit"
+    ],
+    "correctSentence": "Diese Woche habe ich leider keine Zeit."
+   },
+   "explanationAfterAnswerDE": "Diese Woche habe ich leider keine Zeit.",
+   "erklaerung": [
+    {
+     "de": "Diese Woche habe ich leider keine Zeit.",
+     "fa": "این هفته متأسفانه وقت ندارم.",
+     "en": "Unfortunately I have no time this week."
+    }
+   ]
+  },
+  {
+   "id": "ex-derselbe-solcher-jener-1",
+   "lessonSlug": "derselbe-solcher-jener",
+   "type": "multipleChoice",
+   "promptDE": "Meine Freundin und ich arbeiten in ___ Firma.",
+   "promptFA": "من و دوستم در یک شرکت کار می‌کنیم. کدام درست است؟",
+   "promptEN": "My friend and I work for the same company. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "derselben",
+     "dieselbe",
+     "dieselben",
+     "demselben"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "in derselben Firma",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "in derselben Firma",
+       "fa": "die Firma در داتیو",
+       "en": "die Firma in the dative"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-derselbe-solcher-jener-2",
+   "lessonSlug": "derselbe-solcher-jener",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: معلممان همان معلم سال پیش است)",
+   "promptEN": "Complete with the correct form. (Meaning: We have the same teacher as last year)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben ___ Lehrerin wie letztes Jahr.",
+    "correctAnswer": "dieselbe",
+    "alternatives": [
+     "derselben",
+     "dasselbe"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir haben dieselbe Lehrerin wie letztes Jahr.",
+   "erklaerung": [
+    {
+     "de": "Wir haben dieselbe Lehrerin wie letztes Jahr.",
+     "fa": "معلممان همان معلم سال پیش است.",
+     "en": "We have the same teacher as last year."
+    }
+   ]
+  },
+  {
+   "id": "ex-derselbe-solcher-jener-3",
+   "lessonSlug": "derselbe-solcher-jener",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: سال‌هاست با همان کامپیوتر کار می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: He has been working with the same computer for years)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er arbeitet seit Jahren mit ___ Computer.",
+    "correctAnswer": "demselben",
+    "alternatives": [
+     "denselben",
+     "derselbe"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er arbeitet seit Jahren mit demselben Computer.",
+   "erklaerung": [
+    {
+     "de": "Er arbeitet seit Jahren mit demselben Computer.",
+     "fa": "سال‌هاست با همان کامپیوتر کار می‌کند.",
+     "en": "He has been working with the same computer for years."
+    }
+   ]
+  },
+  {
+   "id": "ex-derselbe-solcher-jener-4",
+   "lessonSlug": "derselbe-solcher-jener",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امروز دیگر کسی چنین کفش‌هایی نمی‌پوشد)",
+   "promptEN": "Complete with the correct form. (Meaning: Nobody wears shoes like that any more)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Schuhe trägt heute niemand mehr.",
+    "correctAnswer": "Solche",
+    "alternatives": [
+     "Solcher",
+     "So ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Solche Schuhe trägt heute niemand mehr.",
+   "erklaerung": [
+    {
+     "de": "Solche Schuhe trägt heute niemand mehr.",
+     "fa": "امروز دیگر کسی چنین کفش‌هایی نمی‌پوشد.",
+     "en": "Nobody wears shoes like that any more."
+    }
+   ]
+  },
+  {
+   "id": "ex-derselbe-solcher-jener-5",
+   "lessonSlug": "derselbe-solcher-jener",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کسانی که سؤال دارند لطفاً بمانند)",
+   "promptEN": "Complete with the correct form. (Meaning: Those who have questions, please stay here)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___, die Fragen haben, bleiben bitte hier.",
+    "correctAnswer": "Diejenigen",
+    "alternatives": [
+     "Derjenige",
+     "Dieselbe"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diejenigen, die Fragen haben, bleiben bitte hier.",
+   "erklaerung": [
+    {
+     "de": "Diejenigen, die Fragen haben, bleiben bitte hier.",
+     "fa": "کسانی که سؤال دارند لطفاً بمانند.",
+     "en": "Those who have questions, please stay here."
+    }
+   ]
+  },
+  {
+   "id": "ex-derselbe-solcher-jener-6",
+   "lessonSlug": "derselbe-solcher-jener",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir wohnen in einem Haus.",
+    "instructionDE": "Ersetze 'einem' durch 'derselb-'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای einem شکل درست derselb- را بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace 'einem' with the right form of 'derselb-'. Write the whole sentence.",
+    "correctAnswer": "Wir wohnen in demselben Haus."
+   },
+   "explanationAfterAnswerDE": "Wir wohnen in demselben Haus.",
+   "erklaerung": [
+    {
+     "de": "Wir wohnen in demselben Haus.",
+     "fa": "در همان خانه زندگی می‌کنیم.",
+     "en": "We live in the same house."
+    }
+   ]
+  },
+  {
+   "id": "ex-derselbe-solcher-jener-7",
+   "lessonSlug": "derselbe-solcher-jener",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "derselbe",
+      "right": "genau diese Person"
+     },
+     {
+      "left": "derjenige, der",
+      "right": "die Person, die …"
+     },
+     {
+      "left": "so ein",
+      "right": "von dieser Art"
+     },
+     {
+      "left": "jener",
+      "right": "der von damals"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "derselbe – genau diese Person · derjenige, der – die Person, die … · so ein – von dieser Art · jener – der von damals",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-derselbe-solcher-jener-8",
+   "lessonSlug": "derselbe-solcher-jener",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: هیچ‌وقت چنین تابستان داغی نداشتیم)",
+   "promptEN": "Form a correct sentence. (Meaning: We've never had such a hot summer)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "noch",
+     "einen",
+     "heißen",
+     "wir",
+     "Sommer",
+     "So",
+     "hatten",
+     "nie"
+    ],
+    "correctSentence": "So einen heißen Sommer hatten wir noch nie."
+   },
+   "explanationAfterAnswerDE": "So einen heißen Sommer hatten wir noch nie.",
+   "erklaerung": [
+    {
+     "de": "So einen heißen Sommer hatten wir noch nie.",
+     "fa": "هیچ‌وقت چنین تابستان داغی نداشتیم.",
+     "en": "We've never had such a hot summer."
+    }
+   ]
+  },
+  {
    "id": "ex-indef-1",
    "lessonSlug": "indefinitartikel",
    "type": "multipleChoice",
@@ -2123,6 +4151,327 @@
     {
      "fa": "«einige» + اسم جمع بدون پایانهٔ دیگر.",
      "en": "'einige' + plural noun without further ending."
+    }
+   ]
+  },
+  {
+   "id": "ex-indef-5",
+   "lessonSlug": "indefinitartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: همه‌ی پنجره‌ها بازند)",
+   "promptEN": "Complete with the correct form. (Meaning: All the windows are open)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Fenster sind offen.",
+    "correctAnswer": "Alle",
+    "alternatives": [
+     "Jedes",
+     "Jede"
+    ]
+   },
+   "explanationAfterAnswerDE": "Alle Fenster sind offen.",
+   "erklaerung": [
+    {
+     "de": "Alle Fenster sind offen.",
+     "fa": "همه‌ی پنجره‌ها بازند.",
+     "en": "All the windows are open."
+    }
+   ]
+  },
+  {
+   "id": "ex-indef-6",
+   "lessonSlug": "indefinitartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فقط کمی پول داریم)",
+   "promptEN": "Complete with the correct form. (Meaning: We only have a little money left)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben nur noch ___ Geld.",
+    "correctAnswer": "wenig",
+    "alternatives": [
+     "wenige",
+     "weniger als"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir haben nur noch wenig Geld.",
+   "erklaerung": [
+    {
+     "de": "Wir haben nur noch wenig Geld.",
+     "fa": "فقط کمی پول داریم.",
+     "en": "We only have a little money left."
+    }
+   ]
+  },
+  {
+   "id": "ex-indef-7",
+   "lessonSlug": "indefinitartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Jeder Gast bekommt einen Kaffee.",
+    "instructionDE": "Ersetze 'jeder Gast' durch 'alle Gäste'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای jeder Gast از alle Gäste استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Replace 'jeder Gast' with 'alle Gäste'. Write the whole sentence.",
+    "correctAnswer": "Alle Gäste bekommen einen Kaffee."
+   },
+   "explanationAfterAnswerDE": "Alle Gäste bekommen einen Kaffee.",
+   "erklaerung": [
+    {
+     "de": "Alle Gäste bekommen einen Kaffee.",
+     "fa": "همه‌ی مهمان‌ها یک قهوه می‌گیرند.",
+     "en": "All the guests get a coffee."
+    }
+   ]
+  },
+  {
+   "id": "ex-indef-8",
+   "lessonSlug": "indefinitartikel",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: هنوز چند سؤال دارم)",
+   "promptEN": "Form a correct sentence. (Meaning: I still have a few questions)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Fragen",
+     "paar",
+     "ein",
+     "Ich",
+     "noch",
+     "habe"
+    ],
+    "correctSentence": "Ich habe noch ein paar Fragen."
+   },
+   "explanationAfterAnswerDE": "Ich habe noch ein paar Fragen.",
+   "erklaerung": [
+    {
+     "de": "Ich habe noch ein paar Fragen.",
+     "fa": "هنوز چند سؤال دارم.",
+     "en": "I still have a few questions."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitartikel-genauer-1",
+   "lessonSlug": "indefinitartikel-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Wir haben mit ___ Kandidaten gesprochen, nicht nur mit einem.",
+   "promptFA": "با هر دو نامزد حرف زدیم، نه فقط با یکی. کدام درست است؟",
+   "promptEN": "We spoke to both candidates, not just one. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "beider",
+     "beiden",
+     "beide",
+     "beides"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "mit beiden Kandidaten",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "mit beiden Kandidaten",
+       "fa": "mit داتیو؛ جمع با -en",
+       "en": "mit takes the dative; plural with -en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitartikel-genauer-2",
+   "lessonSlug": "indefinitartikel-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فکری به ذهنت می‌رسد؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Do you have any idea?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du ___ Idee?",
+    "correctAnswer": "irgendeine",
+    "alternatives": [
+     "irgendein",
+     "irgendeinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hast du irgendeine Idee?",
+   "erklaerung": [
+    {
+     "de": "Hast du irgendeine Idee?",
+     "fa": "فکری به ذهنت می‌رسد؟",
+     "en": "Do you have any idea?"
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitartikel-genauer-3",
+   "lessonSlug": "indefinitartikel-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در چندین کشور زندگی کرده است)",
+   "promptEN": "Complete with the correct form. (Meaning: She has lived in several countries)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat in ___ Ländern gelebt.",
+    "correctAnswer": "mehreren",
+    "alternatives": [
+     "mehrere",
+     "mehrerer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie hat in mehreren Ländern gelebt.",
+   "erklaerung": [
+    {
+     "de": "Sie hat in mehreren Ländern gelebt.",
+     "fa": "در چندین کشور زندگی کرده است.",
+     "en": "She has lived in several countries."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitartikel-genauer-4",
+   "lessonSlug": "indefinitartikel-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: همه‌ی اتاق‌های بزرگ رفته‌اند)",
+   "promptEN": "Complete with the correct form. (Meaning: All the big rooms are already gone)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Alle ___ Zimmer sind schon weg.",
+    "correctAnswer": "großen",
+    "alternatives": [
+     "große",
+     "großer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Alle großen Zimmer sind schon weg.",
+   "erklaerung": [
+    {
+     "de": "Alle großen Zimmer sind schon weg.",
+     "fa": "همه‌ی اتاق‌های بزرگ رفته‌اند.",
+     "en": "All the big rooms are already gone."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitartikel-genauer-5",
+   "lessonSlug": "indefinitartikel-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: با آدم‌های خوب زیادی آشنا شدم)",
+   "promptEN": "Complete with the correct form. (Meaning: I met many nice people)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe viele ___ Leute kennengelernt.",
+    "correctAnswer": "nette",
+    "alternatives": [
+     "netten",
+     "netter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe viele nette Leute kennengelernt.",
+   "erklaerung": [
+    {
+     "de": "Ich habe viele nette Leute kennengelernt.",
+     "fa": "با آدم‌های خوب زیادی آشنا شدم.",
+     "en": "I met many nice people."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitartikel-genauer-6",
+   "lessonSlug": "indefinitartikel-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Viele Gäste sind schon da.",
+    "instructionDE": "Ersetze 'viele' durch 'die meisten'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای viele از die meisten استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Replace 'viele' with 'die meisten'. Write the whole sentence.",
+    "correctAnswer": "Die meisten Gäste sind schon da."
+   },
+   "explanationAfterAnswerDE": "Die meisten Gäste sind schon da.",
+   "erklaerung": [
+    {
+     "de": "Die meisten Gäste sind schon da.",
+     "fa": "بیشتر مهمان‌ها آمده‌اند.",
+     "en": "Most of the guests are already here."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitartikel-genauer-7",
+   "lessonSlug": "indefinitartikel-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "alle",
+      "right": "100 Prozent"
+     },
+     {
+      "left": "die meisten",
+      "right": "mehr als die Hälfte"
+     },
+     {
+      "left": "beide",
+      "right": "genau zwei"
+     },
+     {
+      "left": "keine",
+      "right": "0 Prozent"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "alle – 100 Prozent · die meisten – mehr als die Hälfte · beide – genau zwei · keine – 0 Prozent",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-indefinitartikel-genauer-8",
+   "lessonSlug": "indefinitartikel-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: با هر دو بچه به دریا می‌رویم)",
+   "promptEN": "Form a correct sentence. (Meaning: We're going to the seaside with both children)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "beiden",
+     "Mit",
+     "wir",
+     "fahren",
+     "Meer",
+     "Kindern",
+     "ans"
+    ],
+    "correctSentence": "Mit beiden Kindern fahren wir ans Meer."
+   },
+   "explanationAfterAnswerDE": "Mit beiden Kindern fahren wir ans Meer.",
+   "erklaerung": [
+    {
+     "de": "Mit beiden Kindern fahren wir ans Meer.",
+     "fa": "با هر دو بچه به دریا می‌رویم.",
+     "en": "We're going to the seaside with both children."
     }
    ]
   },
@@ -2232,6 +4581,327 @@
     {
      "fa": "«Buch» خنثی است: «welches» در Akkusativ.",
      "en": "'Buch' is neuter: 'welches' in the accusative."
+    }
+   ]
+  },
+  {
+   "id": "ex-interr-5",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به کدام کلاس می‌روی؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Which course are you taking?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Kurs besuchst du?",
+    "correctAnswer": "Welchen",
+    "alternatives": [
+     "Welcher",
+     "Welchem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Welchen Kurs besuchst du?",
+   "erklaerung": [
+    {
+     "de": "Welchen Kurs besuchst du?",
+     "fa": "به کدام کلاس می‌روی؟",
+     "en": "Which course are you taking?"
+    }
+   ]
+  },
+  {
+   "id": "ex-interr-6",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در کدام خیابان زندگی می‌کنید؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Which street do you live in?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In ___ Straße wohnt ihr?",
+    "correctAnswer": "welcher",
+    "alternatives": [
+     "welche",
+     "welchem"
+    ]
+   },
+   "explanationAfterAnswerDE": "In welcher Straße wohnt ihr?",
+   "erklaerung": [
+    {
+     "de": "In welcher Straße wohnt ihr?",
+     "fa": "در کدام خیابان زندگی می‌کنید؟",
+     "en": "Which street do you live in?"
+    }
+   ]
+  },
+  {
+   "id": "ex-interr-7",
+   "lessonSlug": "interrogativartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich nehme den blauen Pullover.",
+    "instructionDE": "Frag nach dem Pullover mit 'Welch-'. Benutze 'du'. Schreib den ganzen Satz.",
+    "instructionFA": "با Welch- بپرس کدام پلیور. از «du» استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Ask which jumper, with 'Welch-'. Use 'du'. Write the whole sentence.",
+    "correctAnswer": "Welchen Pullover nimmst du?"
+   },
+   "explanationAfterAnswerDE": "Welchen Pullover nimmst du?",
+   "erklaerung": [
+    {
+     "de": "Welchen Pullover nimmst du?",
+     "fa": "کدام پلیور را برمی‌داری؟",
+     "en": "Which jumper are you taking?"
+    }
+   ]
+  },
+  {
+   "id": "ex-interr-8",
+   "lessonSlug": "interrogativartikel",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: ماشین تازه‌ات چه رنگی است؟)",
+   "promptEN": "Form a correct sentence. (Meaning: What colour is your new car?)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "dein",
+     "Auto",
+     "hat",
+     "neues",
+     "Welche",
+     "Farbe"
+    ],
+    "correctSentence": "Welche Farbe hat dein neues Auto?"
+   },
+   "explanationAfterAnswerDE": "Welche Farbe hat dein neues Auto?",
+   "erklaerung": [
+    {
+     "de": "Welche Farbe hat dein neues Auto?",
+     "fa": "ماشین تازه‌ات چه رنگی است؟",
+     "en": "What colour is your new car?"
+    }
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-1",
+   "lessonSlug": "was-fuer-ein",
+   "type": "multipleChoice",
+   "promptDE": "___ Kuchen soll ich backen? – Einen mit Schokolade.",
+   "promptFA": "چه جور کیکی بپزم؟ یک کیک شکلاتی. کدام درست است؟",
+   "promptEN": "What kind of cake shall I bake? One with chocolate. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Was für ein",
+     "Was für eine",
+     "Was für einen",
+     "Was für einem"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Was für einen Kuchen …?",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Was für einen Kuchen …?",
+       "fa": "der Kuchen با backen: آکوزاتیو",
+       "en": "der Kuchen with backen: accusative"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-2",
+   "lessonSlug": "was-fuer-ein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دنبال چه جور کیفی هستید؟ یک کیف چرمی)",
+   "promptEN": "Complete with the correct form. (Meaning: What kind of bag are you looking for? A leather one)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was für ___ Tasche suchen Sie? – Eine aus Leder.",
+    "correctAnswer": "eine",
+    "alternatives": [
+     "ein",
+     "einer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Was für eine Tasche suchen Sie? – Eine aus Leder.",
+   "erklaerung": [
+    {
+     "de": "Was für eine Tasche suchen Sie? – Eine aus Leder.",
+     "fa": "دنبال چه جور کیفی هستید؟ یک کیف چرمی.",
+     "en": "What kind of bag are you looking for? A leather one."
+    }
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-3",
+   "lessonSlug": "was-fuer-ein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: با چه جور قطاری رفتید؟)",
+   "promptEN": "Complete with the correct form. (Meaning: What kind of train did you go on?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit was für ___ Zug seid ihr gefahren?",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "einen",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit was für einem Zug seid ihr gefahren?",
+   "erklaerung": [
+    {
+     "de": "Mit was für einem Zug seid ihr gefahren?",
+     "fa": "با چه جور قطاری رفتید؟",
+     "en": "What kind of train did you go on?"
+    }
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-4",
+   "lessonSlug": "was-fuer-ein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کدام یک از این دو کتاب مال توست؟ آن کلفت)",
+   "promptEN": "Complete with the correct form. (Meaning: Which of these two books is yours? The thick one)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ von diesen zwei Büchern gehört dir? – Das dicke.",
+    "correctAnswer": "Welches",
+    "alternatives": [
+     "Was für ein",
+     "Welcher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Welches von diesen zwei Büchern gehört dir? – Das dicke.",
+   "erklaerung": [
+    {
+     "de": "Welches von diesen zwei Büchern gehört dir? – Das dicke.",
+     "fa": "کدام یک از این دو کتاب مال توست؟ آن کلفت.",
+     "en": "Which of these two books is yours? The thick one."
+    }
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-5",
+   "lessonSlug": "was-fuer-ein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: چه جور موسیقی‌ای دوست داری؟)",
+   "promptEN": "Complete with the correct form. (Meaning: What kind of music do you like?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was für ___ hörst du gern?",
+    "correctAnswer": "Musik",
+    "alternatives": [
+     "eine Musik",
+     "einer Musik"
+    ]
+   },
+   "explanationAfterAnswerDE": "Was für Musik hörst du gern?",
+   "erklaerung": [
+    {
+     "de": "Was für Musik hörst du gern?",
+     "fa": "چه جور موسیقی‌ای دوست داری؟",
+     "en": "What kind of music do you like?"
+    }
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-6",
+   "lessonSlug": "was-fuer-ein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich suche einen warmen Mantel.",
+    "instructionDE": "Frag nach der Art. Benutze 'was für' und 'du'. Schreib den ganzen Satz.",
+    "instructionFA": "نوع آن را بپرس. از «was für» و «du» استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Ask about the type. Use 'was für' and 'du'. Write the whole sentence.",
+    "correctAnswer": "Was für einen Mantel suchst du?"
+   },
+   "explanationAfterAnswerDE": "Was für einen Mantel suchst du?",
+   "erklaerung": [
+    {
+     "de": "Was für einen Mantel suchst du?",
+     "fa": "دنبال چه جور پالتویی هستی؟",
+     "en": "What kind of coat are you looking for?"
+    }
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-7",
+   "lessonSlug": "was-fuer-ein",
+   "type": "matching",
+   "promptDE": "Was folgt auf das Redemittel? Ordne zu.",
+   "promptFA": "بعد از هر ردمیتل چه می‌آید؟ وصل کن.",
+   "promptEN": "What follows the phrase? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Welcher Rock?",
+      "right": "Der schwarze da."
+     },
+     {
+      "left": "Was für ein Rock?",
+      "right": "Ein langer aus Wolle."
+     },
+     {
+      "left": "Welche Schuhe?",
+      "right": "Die weißen da."
+     },
+     {
+      "left": "Was für Schuhe?",
+      "right": "Bequeme aus Leder."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Welcher Rock? – Der schwarze da. · Was für ein Rock? – Ein langer aus Wolle. · Welche Schuhe? – Die weißen da. · Was für Schuhe? – Bequeme aus Leder.",
+   "erklaerung": [
+    {
+     "fa": "هر ردمیتل را همراه ادامه‌اش حفظ کن.",
+     "en": "Learn each phrase together with what follows it."
+    }
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-8",
+   "lessonSlug": "was-fuer-ein",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: چه جور ماشینی خریده‌ای؟)",
+   "promptEN": "Form a correct sentence. (Meaning: What kind of car did you buy?)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "für",
+     "Auto",
+     "gekauft",
+     "hast",
+     "Was",
+     "du",
+     "ein"
+    ],
+    "correctSentence": "Was für ein Auto hast du gekauft?"
+   },
+   "explanationAfterAnswerDE": "Was für ein Auto hast du gekauft?",
+   "erklaerung": [
+    {
+     "de": "Was für ein Auto hast du gekauft?",
+     "fa": "چه جور ماشینی خریده‌ای؟",
+     "en": "What kind of car did you buy?"
     }
    ]
   }
