@@ -390,9 +390,12 @@ const katalogNiveaus = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 const _katalogArtikel = {'der', 'die', 'das'};
 
 /// Sortierschlüssel eines Katalog-Titels für das Glossar A–Z: klein, ohne
-/// führenden Artikel, Umlaute als Grundbuchstabe, ß als ss.
+/// führende Satzzeichen («'sich' statt Passiv» ⇒ S) und führenden Artikel, Umlaute als Grundbuchstabe, ß als ss.
 String katalogSortierSchluessel(String titel) {
-  var t = titel.trim().toLowerCase();
+  var t = titel
+      .toLowerCase()
+      .replaceFirst(RegExp(r'^[^a-z0-9äöüß]+'), '')
+      .trimRight();
   final leer = t.indexOf(' ');
   if (leer > 0 && _katalogArtikel.contains(t.substring(0, leer))) {
     t = t.substring(leer + 1).trimLeft();
