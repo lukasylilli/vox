@@ -27,14 +27,55 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Jedes deutsche Nomen hat ein grammatisches Geschlecht: maskulin (der), feminin (die) oder neutrum (das). Es gibt einige Regeln (z.B. Wörter auf -ung, -heit, -keit sind feminin; auf -chen, -lein sind neutrum), aber viele Ausnahmen müssen auswendig gelernt werden.",
+     "headingDE": "Jedes Nomen hat einen Artikel",
+     "headingFA": "هر اسم یک آرتیکل دارد",
+     "headingEN": "Every noun has an article",
+     "bodyDE": "Jedes deutsche Nomen hat ein Genus: maskulin (der), feminin (die) oder neutrum (das). Lerne Nomen und Artikel immer zusammen: nicht «Tisch», sondern «der Tisch».",
      "teile": [
       {
-       "fa": "هر اسم آلمانی یک جنسیت دستوری دارد: der، die یا das. گاهی آخر کلمه نشانش می‌دهد:",
-       "en": "Every German noun has a gender: der, die or das. Sometimes the ending shows it:"
+       "fa": "هر اسم آلمانی یکی از سه آرتیکل را دارد. آرتیکل بخشی از خود کلمه است.",
+       "en": "Every German noun has one of three articles. The article is part of the word."
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Tisch",
+         "fa": "der: مذکر",
+         "en": "der: masculine"
+        },
+        {
+         "de": "die Tür",
+         "fa": "die: مؤنث",
+         "en": "die: feminine"
+        },
+        {
+         "de": "das Buch",
+         "fa": "das: خنثی",
+         "en": "das: neuter"
+        }
+       ]
+      },
+      {
+       "fa": "این ربطی به خود چیز ندارد: میز مرد نیست و در زن نیست. پس اسم را همیشه با آرتیکلش یاد بگیر.",
+       "en": "It has nothing to do with the thing itself: a table is not male and a door is not female. So always learn a noun with its article."
+      },
+      {
+       "de": "**Der** Tisch ist neu, aber **die** Tür ist alt.",
+       "fa": "میز نو است، ولی در قدیمی است.",
+       "en": "The table is new, but the door is old."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Fünf Endungen, die immer stimmen",
+     "headingFA": "پنج پایان که همیشه درست‌اند",
+     "headingEN": "Five endings that are always right",
+     "bodyDE": "Wörter mit der Nachsilbe -ung, -heit oder -keit sind immer feminin. Wörter auf -chen und -lein sind immer neutrum, auch das Mädchen.",
+     "teile": [
+      {
+       "fa": "گاهی آخر کلمه آرتیکل را نشان می‌دهد. این پنج تا همیشه درست‌اند:",
+       "en": "Sometimes the end of the word shows the article. These five are always right:"
       },
       {
        "analyse": [
@@ -66,13 +107,97 @@
        ]
       },
       {
-       "de": "**Die** Wohnung ist hell. **Das** Mädchen wohnt dort.",
-       "fa": "خانه روشن است. دختر آنجا زندگی می‌کند.",
-       "en": "The flat is bright. The girl lives there."
+       "de": "**Die** Wohnung ist hell.",
+       "fa": "خانه روشن است.",
+       "en": "The flat is bright."
       },
       {
-       "fa": "برای بقیه‌ی اسم‌ها قانون مطمئنی نیست. پس اسم را همیشه با آرتیکلش حفظ کن.",
-       "en": "For the other nouns there is no safe rule. So always learn a noun with its article."
+       "de": "**Das** Mädchen wohnt dort.",
+       "fa": "دختر آنجا زندگی می‌کند.",
+       "en": "The girl lives there."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Menschen: der Mann, die Frau",
+     "headingFA": "آدم‌ها: مرد و زن",
+     "headingEN": "People: man and woman",
+     "bodyDE": "Bei Menschen hilft das Geschlecht: der Mann, der Vater; die Frau, die Mutter. Aus vielen Berufen wird mit -in die weibliche Form: der Lehrer, die Lehrerin. Aber: das Kind, das Mädchen.",
+     "teile": [
+      {
+       "fa": "برای آدم‌ها، مرد معمولاً der و زن معمولاً die می‌گیرد. در شغل‌ها شکل زن با -in ساخته می‌شود.",
+       "en": "For people, a man usually takes der and a woman usually takes die. For jobs, the female form is made with -in."
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Lehrer",
+         "fa": "معلم مرد",
+         "en": "male teacher"
+        },
+        {
+         "de": "die Lehrerin",
+         "fa": "معلم زن",
+         "en": "female teacher"
+        },
+        {
+         "de": "das Kind",
+         "fa": "بچه: das، چه پسر چه دختر",
+         "en": "child: das, boy or girl"
+        }
+       ]
+      },
+      {
+       "de": "**Die** Lehrerin fragt **das** Kind.",
+       "fa": "معلم (زن) از بچه می‌پرسد.",
+       "en": "The teacher asks the child."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Vorsicht mit -er",
+     "headingFA": "مواظب -er باش",
+     "headingEN": "Be careful with -er",
+     "bodyDE": "Viele Wörter auf -er sind maskulin, vor allem Personen und Geräte: der Lehrer, der Computer. Aber nicht alle: die Butter, die Mutter, das Fenster, das Zimmer. Und nicht jedes feminine Wort hat -ung: die Tür, die Stadt.",
+     "teile": [
+      {
+       "fa": "شخص و دستگاه با -er معمولاً der دارند. ولی هر کلمه‌ای که آخرش -er است der نیست.",
+       "en": "People and devices ending in -er usually take der. But not every word that ends in -er is der."
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Computer",
+         "fa": "دستگاه: der",
+         "en": "a device: der"
+        },
+        {
+         "de": "die Butter",
+         "fa": "کره: die",
+         "en": "butter: die"
+        },
+        {
+         "de": "das Fenster",
+         "fa": "پنجره: das",
+         "en": "window: das"
+        },
+        {
+         "de": "das Zimmer",
+         "fa": "اتاق: das",
+         "en": "room: das"
+        }
+       ]
+      },
+      {
+       "fa": "برعکسش هم درست نیست: خیلی از کلمه‌های مؤنث هیچ نشانه‌ای در آخرشان ندارند.",
+       "en": "The reverse is not true either: many feminine words have no special ending at all."
+      },
+      {
+       "de": "**Die** Stadt ist groß.",
+       "fa": "شهر بزرگ است.",
+       "en": "The city is big."
       }
      ]
     }
@@ -189,10 +314,10 @@
      ],
      "rows": [
       {
-       "rowLabel": "-ung, -heit, -keit, -schaft, -ion",
+       "rowLabel": "-ung, -heit, -keit",
        "cells": [
         "feminin",
-        "die Zeitung, die Nation"
+        "die Zeitung"
        ]
       },
       {
@@ -203,7 +328,7 @@
        ]
       },
       {
-       "rowLabel": "-er (bei Personen/Geräten)",
+       "rowLabel": "-er (Personen und Geräte, meistens)",
        "cells": [
         "maskulin",
         "der Computer"
@@ -220,6 +345,8 @@
     }
    ],
    "relatedSlugs": [
+    "genus-endungen",
+    "genus-gruppen",
     "pluralbildung",
     "bestimmter-unbestimmter-artikel"
    ],
@@ -227,7 +354,1462 @@
     "ex-genus-1",
     "ex-genus-2",
     "ex-genus-3",
-    "ex-genus-4"
+    "ex-genus-4",
+    "ex-genus-5",
+    "ex-genus-6",
+    "ex-genus-7",
+    "ex-genus-8",
+    "ex-genus-9",
+    "ex-genus-10"
+   ]
+  },
+  {
+   "id": "genus-endungen",
+   "slug": "genus-endungen",
+   "titleDE": "der, die oder das? Die Endungen",
+   "titleFA": "آرتیکل از روی آخر کلمه",
+   "titleEN": "The Article from the Ending",
+   "levels": [
+    "A2"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Diese Endungen: die",
+     "headingFA": "این پایان‌ها: die",
+     "headingEN": "These endings: die",
+     "bodyDE": "Feminin sind Nomen mit den Nachsilben -ung, -heit, -keit, -schaft, -tät und -ei: die Zeitung, die Gesundheit, die Mannschaft, die Universität, die Bäckerei. Bei kurzen Wörtern wie der Sprung ist -ung keine Nachsilbe. Fast immer feminin sind auch Nomen auf -ion, -ik, -ur, -enz und -anz: die Musik, die Kultur, die Konferenz.",
+     "teile": [
+      {
+       "fa": "کلمه‌هایی که با این پسوندها ساخته شده‌اند همیشه die دارند:",
+       "en": "Words made with these suffixes always take die:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Zeitung",
+         "fa": "-ung، روزنامه",
+         "en": "-ung, newspaper"
+        },
+        {
+         "de": "die Gesundheit",
+         "fa": "-heit، سلامتی",
+         "en": "-heit, health"
+        },
+        {
+         "de": "die Freundschaft",
+         "fa": "-schaft، دوستی",
+         "en": "-schaft, friendship"
+        },
+        {
+         "de": "die Universität",
+         "fa": "-tät، دانشگاه",
+         "en": "-tät, university"
+        },
+        {
+         "de": "die Bäckerei",
+         "fa": "-ei، نانوایی",
+         "en": "-ei, bakery"
+        }
+       ]
+      },
+      {
+       "fa": "در کلمه‌ی کوتاهی مثل der Sprung (پرش)، ung پسوند نیست و جزو خود کلمه است.",
+       "en": "In a short word like der Sprung (jump), ung is not a suffix but part of the word itself."
+      },
+      {
+       "fa": "این‌ها تقریباً همیشه die دارند:",
+       "en": "These almost always take die:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Information",
+         "fa": "-ion، اطلاع",
+         "en": "-ion, information"
+        },
+        {
+         "de": "die Musik",
+         "fa": "-ik، موسیقی",
+         "en": "-ik, music"
+        },
+        {
+         "de": "die Kultur",
+         "fa": "-ur، فرهنگ",
+         "en": "-ur, culture"
+        },
+        {
+         "de": "die Konferenz",
+         "fa": "-enz، کنفرانس",
+         "en": "-enz, conference"
+        }
+       ]
+      },
+      {
+       "de": "**Die** Universität ist im Zentrum.",
+       "fa": "دانشگاه در مرکز شهر است.",
+       "en": "The university is in the centre."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Diese Endungen: das",
+     "headingFA": "این پایان‌ها: das",
+     "headingEN": "These endings: das",
+     "bodyDE": "Neutrum sind Nomen mit den Nachsilben -chen und -lein (immer; der Kuchen hat keine Nachsilbe) und meistens die auf -um, -ment und -ma: das Museum, das Dokument, das Thema. Ausnahmen: der Moment, die Firma.",
+     "teile": [
+      {
+       "fa": "با -chen و -lein همیشه das است، با بقیه معمولاً:",
+       "en": "With -chen and -lein it is always das, with the others usually:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Brötchen",
+         "fa": "-chen همیشه das",
+         "en": "-chen is always das"
+        },
+        {
+         "de": "das Museum",
+         "fa": "-um معمولاً das",
+         "en": "-um is usually das"
+        },
+        {
+         "de": "das Dokument",
+         "fa": "-ment معمولاً das",
+         "en": "-ment is usually das"
+        },
+        {
+         "de": "das Thema",
+         "fa": "-ma معمولاً das",
+         "en": "-ma is usually das"
+        }
+       ]
+      },
+      {
+       "fa": "سه کلمه که باید مواظبشان باشی:",
+       "en": "Three words to watch out for:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Kuchen",
+         "fa": "کیک: اینجا chen پسوند نیست",
+         "en": "cake: here chen is not a suffix"
+        },
+        {
+         "de": "der Moment",
+         "fa": "لحظه: der",
+         "en": "moment: der"
+        },
+        {
+         "de": "die Firma",
+         "fa": "شرکت: die",
+         "en": "company: die"
+        }
+       ]
+      },
+      {
+       "de": "**Das** Museum ist heute geschlossen.",
+       "fa": "موزه امروز بسته است.",
+       "en": "The museum is closed today."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Diese Endungen: der",
+     "headingFA": "این پایان‌ها: der",
+     "headingEN": "These endings: der",
+     "bodyDE": "Maskulin sind Nomen auf -ling und -ismus, Personen auf -ist und meistens Nomen auf -or und -ig: der Frühling, der Tourismus, der Polizist, der Motor, der Honig. Ausnahme: das Labor.",
+     "teile": [
+      {
+       "fa": "با این پسوندها der می‌آید:",
+       "en": "With these suffixes you use der:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Frühling",
+         "fa": "-ling، بهار",
+         "en": "-ling, spring"
+        },
+        {
+         "de": "der Tourismus",
+         "fa": "-ismus، گردشگری",
+         "en": "-ismus, tourism"
+        },
+        {
+         "de": "der Polizist",
+         "fa": "-ist برای شخص، پلیس مرد",
+         "en": "-ist for a person, policeman"
+        },
+        {
+         "de": "der Motor",
+         "fa": "-or معمولاً der، موتور",
+         "en": "-or is usually der, engine"
+        },
+        {
+         "de": "der Honig",
+         "fa": "-ig معمولاً der، عسل",
+         "en": "-ig is usually der, honey"
+        }
+       ]
+      },
+      {
+       "fa": "استثنا:",
+       "en": "An exception:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Labor",
+         "fa": "آزمایشگاه: das",
+         "en": "laboratory: das"
+        }
+       ]
+      },
+      {
+       "de": "**Der** Frühling beginnt im März.",
+       "fa": "بهار در ماه مارس شروع می‌شود.",
+       "en": "Spring begins in March."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "-er und -e: oft, aber nicht immer",
+     "headingFA": "-er و -e: اغلب، نه همیشه",
+     "headingEN": "-er and -e: often, not always",
+     "bodyDE": "Personen und Geräte auf -er, die von einem Verb kommen, sind maskulin: fahren – der Fahrer, drucken – der Drucker. Andere Wörter auf -er können jeden Artikel haben. Wörter auf -e sind meistens feminin: die Lampe, die Straße. Ausnahmen: der Name, der Käse, das Ende, das Auge.",
+     "teile": [
+      {
+       "fa": "شخص یا دستگاهی که اسمش از فعل ساخته شده و آخرش -er دارد، همیشه der است:",
+       "en": "A person or device whose name comes from a verb and ends in -er is always der:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Fahrer",
+         "fa": "از fahren، راننده",
+         "en": "from fahren, driver"
+        },
+        {
+         "de": "der Drucker",
+         "fa": "از drucken، پرینتر",
+         "en": "from drucken, printer"
+        }
+       ]
+      },
+      {
+       "fa": "بقیه‌ی کلمه‌های -er هر آرتیکلی می‌توانند داشته باشند:",
+       "en": "Other words in -er can have any article:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Teller",
+         "fa": "بشقاب",
+         "en": "plate"
+        },
+        {
+         "de": "die Nummer",
+         "fa": "شماره",
+         "en": "number"
+        },
+        {
+         "de": "das Messer",
+         "fa": "چاقو",
+         "en": "knife"
+        }
+       ]
+      },
+      {
+       "fa": "کلمه‌هایی که آخرشان -e است، بیشتر وقت‌ها die دارند. این‌ها استثنا هستند:",
+       "en": "Words ending in -e mostly take die. These are exceptions:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Name",
+         "fa": "اسم",
+         "en": "name"
+        },
+        {
+         "de": "der Käse",
+         "fa": "پنیر",
+         "en": "cheese"
+        },
+        {
+         "de": "das Ende",
+         "fa": "پایان",
+         "en": "end"
+        },
+        {
+         "de": "das Auge",
+         "fa": "چشم",
+         "en": "eye"
+        }
+       ]
+      },
+      {
+       "de": "**Der** Drucker funktioniert nicht.",
+       "fa": "پرینتر کار نمی‌کند.",
+       "en": "The printer isn't working."
+      },
+      {
+       "de": "**Die** Lampe steht neben dem Bett.",
+       "fa": "چراغ کنار تخت است.",
+       "en": "The lamp is next to the bed."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Bäckerei öffnet um sechs Uhr.",
+     "meaningFA": "نانوایی ساعت شش باز می‌کند.",
+     "meaningEN": "The bakery opens at six o'clock."
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Musik ist zu laut.",
+     "meaningFA": "صدای موسیقی خیلی بلند است.",
+     "meaningEN": "The music is too loud."
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Dokument liegt auf dem Schreibtisch.",
+     "meaningFA": "سند روی میز تحریر است.",
+     "meaningEN": "The document is on the desk."
+    },
+    {
+     "id": "ex-4",
+     "german": "Der Tourismus ist wichtig für die Stadt.",
+     "meaningFA": "گردشگری برای شهر مهم است.",
+     "meaningEN": "Tourism is important for the city."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Fahrer wartet vor dem Haus.",
+     "meaningFA": "راننده جلوی خانه منتظر است.",
+     "meaningEN": "The driver is waiting in front of the house."
+    },
+    {
+     "id": "ex-6",
+     "german": "Das Messer ist sehr scharf.",
+     "meaningFA": "چاقو خیلی تیز است.",
+     "meaningEN": "The knife is very sharp."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Endung und Artikel",
+     "titleFA": "آخر کلمه و آرتیکل",
+     "titleEN": "Ending and article",
+     "style": "simple",
+     "columns": [
+      "Artikel",
+      "Wie sicher?",
+      "Ausnahmen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "-ung, -heit, -keit, -schaft, -tät, -ei",
+       "cells": [
+        "die",
+        "immer",
+        "—"
+       ]
+      },
+      {
+       "rowLabel": "-ion, -ik, -ur, -enz, -anz",
+       "cells": [
+        "die",
+        "fast immer",
+        "das Stadion, das Abitur"
+       ]
+      },
+      {
+       "rowLabel": "-e",
+       "cells": [
+        "die",
+        "meistens",
+        "der Name, der Käse, das Ende"
+       ]
+      },
+      {
+       "rowLabel": "-chen, -lein",
+       "cells": [
+        "das",
+        "immer",
+        "—"
+       ]
+      },
+      {
+       "rowLabel": "-um, -ment, -ma",
+       "cells": [
+        "das",
+        "meistens",
+        "der Moment, die Firma"
+       ]
+      },
+      {
+       "rowLabel": "-ling, -ismus, -ist (Person)",
+       "cells": [
+        "der",
+        "immer",
+        "—"
+       ]
+      },
+      {
+       "rowLabel": "-or, -ig",
+       "cells": [
+        "der",
+        "meistens",
+        "das Labor"
+       ]
+      },
+      {
+       "rowLabel": "-er (Verb: fahren, drucken)",
+       "cells": [
+        "der",
+        "immer",
+        "—"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "genusbestimmung",
+    "genus-gruppen",
+    "genus-ge-komposita"
+   ],
+   "exerciseSlugs": [
+    "ex-genus-endungen-1",
+    "ex-genus-endungen-2",
+    "ex-genus-endungen-3",
+    "ex-genus-endungen-4",
+    "ex-genus-endungen-5",
+    "ex-genus-endungen-6",
+    "ex-genus-endungen-7",
+    "ex-genus-endungen-8",
+    "ex-genus-endungen-9"
+   ]
+  },
+  {
+   "id": "genus-gruppen",
+   "slug": "genus-gruppen",
+   "titleDE": "der Montag, die Eins, das Gold: Artikel nach Bedeutung",
+   "titleFA": "آرتیکل از روی معنی",
+   "titleEN": "The Article from the Meaning",
+   "levels": [
+    "A2"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Zeit und Wetter: der",
+     "headingFA": "زمان و آب‌وهوا: der",
+     "headingEN": "Time and weather: der",
+     "bodyDE": "Maskulin sind Tage, Monate, Jahreszeiten und die meisten Tageszeiten: der Montag, der Mai, der Sommer, der Abend. Aber: die Nacht. Auch viele Wörter für Wetter und alle Himmelsrichtungen: der Regen, der Schnee, der Wind, der Norden. Aber: die Sonne, das Gewitter.",
+     "teile": [
+      {
+       "fa": "روز، ماه، فصل و بیشتر وقت‌های روز der دارند:",
+       "en": "Days, months, seasons and most times of the day take der:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Montag",
+         "fa": "روز هفته",
+         "en": "day of the week"
+        },
+        {
+         "de": "der Mai",
+         "fa": "ماه",
+         "en": "month"
+        },
+        {
+         "de": "der Sommer",
+         "fa": "فصل",
+         "en": "season"
+        },
+        {
+         "de": "der Abend",
+         "fa": "وقت روز",
+         "en": "time of day"
+        },
+        {
+         "de": "die Nacht",
+         "fa": "استثنا: شب",
+         "en": "exception: night"
+        }
+       ]
+      },
+      {
+       "fa": "باران، برف، باد و جهت‌های جغرافیایی هم همین‌طورند:",
+       "en": "Rain, snow, wind and the compass directions work the same way:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Regen",
+         "fa": "باران",
+         "en": "rain"
+        },
+        {
+         "de": "der Schnee",
+         "fa": "برف",
+         "en": "snow"
+        },
+        {
+         "de": "der Norden",
+         "fa": "شمال",
+         "en": "north"
+        },
+        {
+         "de": "die Sonne",
+         "fa": "استثنا: خورشید",
+         "en": "exception: sun"
+        }
+       ]
+      },
+      {
+       "de": "**Der** Sommer war dieses Jahr sehr heiß.",
+       "fa": "تابستان امسال خیلی گرم بود.",
+       "en": "Summer was very hot this year."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Zahlen und viele Blumen und Bäume: die",
+     "headingFA": "عددها، گل‌ها و درخت‌ها: die",
+     "headingEN": "Numbers, flowers and trees: die",
+     "bodyDE": "Zahlen als Nomen sind feminin: die Eins, die Million. Auch viele Blumen und Bäume: die Rose, die Tulpe, die Tanne. Aber: der Baum, der Ahorn.",
+     "teile": [
+      {
+       "fa": "عددی که اسم شده، مثل نمره، die دارد. بیشتر گل‌ها و درخت‌ها هم:",
+       "en": "A number used as a noun, like a mark, takes die. Most flowers and trees do, too:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Eins",
+         "fa": "عدد یک؛ در آلمان بهترین نمره",
+         "en": "the number one; the best mark in Germany"
+        },
+        {
+         "de": "die Million",
+         "fa": "میلیون",
+         "en": "million"
+        },
+        {
+         "de": "die Rose",
+         "fa": "گل رز",
+         "en": "rose"
+        },
+        {
+         "de": "die Tanne",
+         "fa": "درخت صنوبر",
+         "en": "fir tree"
+        },
+        {
+         "de": "der Baum",
+         "fa": "خود کلمه‌ی درخت: der",
+         "en": "the word tree itself: der"
+        }
+       ]
+      },
+      {
+       "de": "Sie hat **eine** Eins in Mathematik.",
+       "fa": "در ریاضی بهترین نمره را دارد.",
+       "en": "She has the top mark in maths."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Verben, Farben, Sprachen als Nomen: das",
+     "headingFA": "فعل، رنگ و زبان به‌صورت اسم: das",
+     "headingEN": "Verbs, colours, languages as nouns: das",
+     "bodyDE": "Ein Infinitiv als Nomen ist immer neutrum: das Essen, das Lernen. Auch Farben, Sprachen und Buchstaben: das Blau, das Deutsch, das A. Und die meisten Metalle: das Gold, das Silber.",
+     "teile": [
+      {
+       "fa": "وقتی مصدر فعل اسم می‌شود، همیشه das می‌گیرد و با حرف بزرگ نوشته می‌شود:",
+       "en": "When an infinitive becomes a noun, it always takes das and a capital letter:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Essen",
+         "fa": "از essen، غذا",
+         "en": "from essen, food"
+        },
+        {
+         "de": "das Lernen",
+         "fa": "از lernen، یاد گرفتن",
+         "en": "from lernen, learning"
+        }
+       ]
+      },
+      {
+       "fa": "رنگ، زبان، حرف الفبا و بیشتر فلزها هم das دارند:",
+       "en": "Colours, languages, letters and most metals also take das:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Blau",
+         "fa": "رنگ آبی",
+         "en": "the colour blue"
+        },
+        {
+         "de": "das Deutsch",
+         "fa": "زبان آلمانی",
+         "en": "the German language"
+        },
+        {
+         "de": "das Gold",
+         "fa": "طلا",
+         "en": "gold"
+        }
+       ]
+      },
+      {
+       "de": "**Das** Lernen macht heute Spaß.",
+       "fa": "یادگیری امروز لذت‌بخش است.",
+       "en": "Learning is fun today."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Diese Regeln sind Hilfen",
+     "headingFA": "این قاعده‌ها کمک‌اند",
+     "headingEN": "These rules are aids",
+     "bodyDE": "Die Bedeutung hilft oft, aber nicht immer: der Wein, der Sekt, aber das Bier. Hat ein Wort eine sichere Endung, gilt die Endung: das Mädchen, das Veilchen.",
+     "teile": [
+      {
+       "fa": "معنی اغلب کمک می‌کند، ولی استثنا هم دارد. نوشیدنی‌های الکلی معمولاً der دارند، ولی آبجو نه:",
+       "en": "The meaning often helps, but there are exceptions. Alcoholic drinks usually take der, but not beer:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Wein",
+         "fa": "شراب",
+         "en": "wine"
+        },
+        {
+         "de": "das Bier",
+         "fa": "استثنا: آبجو",
+         "en": "exception: beer"
+        }
+       ]
+      },
+      {
+       "fa": "اگر آخر کلمه نشانه‌ی مطمئنی دارد، همان مهم‌تر از معنی است:",
+       "en": "If the word has a safe ending, the ending is more important than the meaning:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Mädchen",
+         "fa": "آدم مؤنث، ولی -chen",
+         "en": "a female person, but -chen"
+        },
+        {
+         "de": "das Veilchen",
+         "fa": "گل بنفشه، ولی -chen",
+         "en": "a flower (violet), but -chen"
+        }
+       ]
+      },
+      {
+       "de": "**Das** Bier steht im Kühlschrank.",
+       "fa": "آبجو در یخچال است.",
+       "en": "The beer is in the fridge."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Freitag ist mein freier Tag.",
+     "meaningFA": "جمعه روز تعطیل من است.",
+     "meaningEN": "Friday is my day off."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Schnee liegt auf den Bergen.",
+     "meaningFA": "برف روی کوه‌هاست.",
+     "meaningEN": "The snow is on the mountains."
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Nacht war kurz.",
+     "meaningFA": "شب کوتاه بود.",
+     "meaningEN": "The night was short."
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Rose riecht wunderbar.",
+     "meaningFA": "گل رز بوی خیلی خوبی دارد.",
+     "meaningEN": "The rose smells wonderful."
+    },
+    {
+     "id": "ex-5",
+     "german": "Das Schwimmen tut mir gut.",
+     "meaningFA": "شنا برایم خوب است.",
+     "meaningEN": "Swimming does me good."
+    },
+    {
+     "id": "ex-6",
+     "german": "Das Gold ist sehr teuer geworden.",
+     "meaningFA": "طلا خیلی گران شده است.",
+     "meaningEN": "Gold has become very expensive."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Bedeutung und Artikel",
+     "titleFA": "معنی و آرتیکل",
+     "titleEN": "Meaning and article",
+     "style": "simple",
+     "columns": [
+      "Artikel",
+      "Beispiele",
+      "Ausnahmen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Tage, Monate, Jahreszeiten",
+       "cells": [
+        "der",
+        "der Freitag, der Juni, der Winter",
+        "das Frühjahr"
+       ]
+      },
+      {
+       "rowLabel": "Tageszeiten",
+       "cells": [
+        "der",
+        "der Morgen, der Abend",
+        "die Nacht"
+       ]
+      },
+      {
+       "rowLabel": "Wetter, Himmelsrichtungen",
+       "cells": [
+        "der",
+        "der Wind, der Süden",
+        "die Sonne, das Gewitter"
+       ]
+      },
+      {
+       "rowLabel": "Zahlen als Nomen",
+       "cells": [
+        "die",
+        "die Drei, die Million",
+        "das Dutzend"
+       ]
+      },
+      {
+       "rowLabel": "Blumen, Bäume",
+       "cells": [
+        "die",
+        "die Rose, die Tanne",
+        "der Baum, das Veilchen"
+       ]
+      },
+      {
+       "rowLabel": "Infinitive als Nomen",
+       "cells": [
+        "das",
+        "das Essen, das Schwimmen",
+        "—"
+       ]
+      },
+      {
+       "rowLabel": "Farben, Sprachen, Buchstaben",
+       "cells": [
+        "das",
+        "das Rot, das Persisch, das B",
+        "—"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "genusbestimmung",
+    "genus-endungen"
+   ],
+   "exerciseSlugs": [
+    "ex-genus-gruppen-1",
+    "ex-genus-gruppen-2",
+    "ex-genus-gruppen-3",
+    "ex-genus-gruppen-4",
+    "ex-genus-gruppen-5",
+    "ex-genus-gruppen-6",
+    "ex-genus-gruppen-7",
+    "ex-genus-gruppen-8",
+    "ex-genus-gruppen-9"
+   ]
+  },
+  {
+   "id": "genus-ge-komposita",
+   "slug": "genus-ge-komposita",
+   "titleDE": "die Haustür, das Gemüse, die EU: zusammengesetzte Wörter, Ge- und Fremdwörter",
+   "titleFA": "آرتیکل در کلمه‌ی مرکب، Ge- و کلمه‌ی خارجی",
+   "titleEN": "The Article in Compounds, Ge- Words and Loanwords",
+   "levels": [
+    "B1"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Das letzte Wort entscheidet",
+     "headingFA": "کلمه‌ی آخر تعیین می‌کند",
+     "headingEN": "The last word decides",
+     "bodyDE": "Ein zusammengesetztes Nomen hat immer den Artikel des letzten Wortes: das Haus + die Tür = die Haustür. Die Länge ist egal: der Krankenhausparkplatz, weil es der Platz heißt.",
+     "teile": [
+      {
+       "fa": "در کلمه‌ی مرکب فقط کلمه‌ی آخر مهم است. این قاعده همیشه درست است:",
+       "en": "In a compound only the last word counts. This rule is always right:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Haustür",
+         "fa": "از das Haus و die Tür",
+         "en": "from das Haus and die Tür"
+        },
+        {
+         "de": "der Schreibtisch",
+         "fa": "از schreiben و der Tisch",
+         "en": "from schreiben and der Tisch"
+        },
+        {
+         "de": "das Wörterbuch",
+         "fa": "از die Wörter و das Buch",
+         "en": "from die Wörter and das Buch"
+        }
+       ]
+      },
+      {
+       "de": "**Die** Haustür ist offen, obwohl niemand da ist.",
+       "fa": "در خانه باز است، با اینکه کسی نیست.",
+       "en": "The front door is open although nobody is there."
+      },
+      {
+       "de": "Wo ist hier **der** Krankenhausparkplatz?",
+       "fa": "پارکینگ بیمارستان کجاست؟",
+       "en": "Where is the hospital car park?"
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Nomen mit Ge-",
+     "headingFA": "اسم‌های با Ge-",
+     "headingEN": "Nouns with Ge-",
+     "bodyDE": "Viele Nomen mit Ge- bezeichnen eine Gruppe oder das Ergebnis einer Handlung und sind neutrum: das Gemüse, das Gepäck, das Gebäude, das Gespräch, das Geschenk. Häufige Ausnahmen: die Geschichte, die Gefahr, die Geburt, der Gedanke, der Geschmack.",
+     "teile": [
+      {
+       "fa": "اسم‌هایی که با Ge- شروع می‌شوند، اغلب das دارند:",
+       "en": "Nouns that start with Ge- often take das:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Gemüse",
+         "fa": "سبزی",
+         "en": "vegetables"
+        },
+        {
+         "de": "das Gepäck",
+         "fa": "بار سفر",
+         "en": "luggage"
+        },
+        {
+         "de": "das Gebäude",
+         "fa": "ساختمان",
+         "en": "building"
+        },
+        {
+         "de": "das Gespräch",
+         "fa": "گفتگو",
+         "en": "conversation"
+        }
+       ]
+      },
+      {
+       "fa": "این استثناها را حفظ کن:",
+       "en": "Learn these exceptions by heart:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Geschichte",
+         "fa": "داستان، تاریخ",
+         "en": "story, history"
+        },
+        {
+         "de": "die Gefahr",
+         "fa": "خطر",
+         "en": "danger"
+        },
+        {
+         "de": "der Gedanke",
+         "fa": "فکر",
+         "en": "thought"
+        },
+        {
+         "de": "der Geschmack",
+         "fa": "مزه، سلیقه",
+         "en": "taste"
+        }
+       ]
+      },
+      {
+       "de": "**Das** Gespräch hat eine Stunde gedauert.",
+       "fa": "گفتگو یک ساعت طول کشید.",
+       "en": "The conversation lasted an hour."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Abkürzungen",
+     "headingFA": "کوتاه‌شده‌ها",
+     "headingEN": "Abbreviations",
+     "bodyDE": "Eine Abkürzung hat den Artikel des vollen Wortes, bei Zusammensetzungen den des letzten Teils: die EU (die Union), der LKW (der Wagen), das BIP (das Produkt). Kurzwörter behalten den Artikel: das Auto (das Automobil), die Uni (die Universität).",
+     "teile": [
+      {
+       "fa": "آرتیکل کوتاه‌شده همان آرتیکل کلمه‌ی کامل است. در کلمه‌ی مرکب باز هم جزء آخر مهم است:",
+       "en": "An abbreviation has the article of the full word. In a compound the last part counts again:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die EU",
+         "fa": "از die Union",
+         "en": "from die Union"
+        },
+        {
+         "de": "der LKW",
+         "fa": "از der Wagen، کامیون",
+         "en": "from der Wagen, lorry"
+        },
+        {
+         "de": "die Uni",
+         "fa": "از die Universität",
+         "en": "from die Universität"
+        }
+       ]
+      },
+      {
+       "de": "**Die** EU hat neue Regeln beschlossen.",
+       "fa": "اتحادیه‌ی اروپا قاعده‌های تازه‌ای تصویب کرده است.",
+       "en": "The EU has adopted new rules."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Wörter aus dem Englischen",
+     "headingFA": "کلمه‌های انگلیسی",
+     "headingEN": "Words from English",
+     "bodyDE": "Oft hilft die Endung: der Computer (-er), das Training (-ing). Oft hilft auch ein ähnliches deutsches Wort: die E-Mail (die Post), das Ticket (das Billett). Sicher ist nur das Wörterbuch. (In Österreich und in der Schweiz hört man auch das E-Mail.)",
+     "teile": [
+      {
+       "fa": "گاهی آخر کلمه کمک می‌کند: -er معمولاً der و -ing معمولاً das است.",
+       "en": "Sometimes the ending helps: -er is usually der and -ing is usually das."
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Computer",
+         "fa": "-er، دستگاه",
+         "en": "-er, a device"
+        },
+        {
+         "de": "das Training",
+         "fa": "-ing، تمرین ورزشی",
+         "en": "-ing, training"
+        }
+       ]
+      },
+      {
+       "fa": "بقیه را باید حفظ کرد:",
+       "en": "The others have to be learned:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die E-Mail",
+         "fa": "ایمیل (در اتریش و سوئیس گاهی das)",
+         "en": "email (in Austria and Switzerland sometimes das)"
+        },
+        {
+         "de": "das Handy",
+         "fa": "موبایل",
+         "en": "mobile phone"
+        },
+        {
+         "de": "der Job",
+         "fa": "شغل",
+         "en": "job"
+        }
+       ]
+      },
+      {
+       "de": "**Das** Training beginnt um halb sieben.",
+       "fa": "تمرین ساعت شش و نیم شروع می‌شود.",
+       "en": "The training starts at half past six."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Das Wörterbuch hat mir sehr geholfen.",
+     "meaningFA": "فرهنگ لغت خیلی کمکم کرد.",
+     "meaningEN": "The dictionary helped me a lot."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Schreibtisch passt genau in die Ecke.",
+     "meaningFA": "میز تحریر دقیقاً در گوشه جا می‌شود.",
+     "meaningEN": "The desk fits exactly into the corner."
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Gemüse kommt direkt vom Bauernhof.",
+     "meaningFA": "سبزی مستقیم از مزرعه می‌آید.",
+     "meaningEN": "The vegetables come straight from the farm."
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Geschichte hat ein trauriges Ende.",
+     "meaningFA": "داستان پایان غمگینی دارد.",
+     "meaningEN": "The story has a sad ending."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der LKW steht seit gestern vor dem Haus.",
+     "meaningFA": "کامیون از دیروز جلوی خانه است.",
+     "meaningEN": "The lorry has been outside the house since yesterday."
+    },
+    {
+     "id": "ex-6",
+     "german": "Die E-Mail ist leider nicht angekommen.",
+     "meaningFA": "ایمیل متأسفانه نرسیده است.",
+     "meaningEN": "Unfortunately the email has not arrived."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Wie finde ich den Artikel?",
+     "titleFA": "آرتیکل را چطور پیدا کنم؟",
+     "titleEN": "How do I find the article?",
+     "style": "simple",
+     "columns": [
+      "Regel",
+      "Beispiel",
+      "Wie sicher?"
+     ],
+     "rows": [
+      {
+       "rowLabel": "zusammengesetztes Nomen",
+       "cells": [
+        "Artikel des letzten Wortes",
+        "der Schreibtisch",
+        "immer"
+       ]
+      },
+      {
+       "rowLabel": "Abkürzung",
+       "cells": [
+        "Artikel des vollen Wortes",
+        "die EU, der LKW",
+        "fast immer"
+       ]
+      },
+      {
+       "rowLabel": "Ge-",
+       "cells": [
+        "das",
+        "das Gepäck, das Gebäude",
+        "oft"
+       ]
+      },
+      {
+       "rowLabel": "englisches Wort auf -er",
+       "cells": [
+        "der",
+        "der Computer",
+        "meistens"
+       ]
+      },
+      {
+       "rowLabel": "englisches Wort auf -ing",
+       "cells": [
+        "das",
+        "das Training",
+        "meistens"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "genus-endungen",
+    "komposita",
+    "genus-zwei-artikel"
+   ],
+   "exerciseSlugs": [
+    "ex-genus-ge-komposita-1",
+    "ex-genus-ge-komposita-2",
+    "ex-genus-ge-komposita-3",
+    "ex-genus-ge-komposita-4",
+    "ex-genus-ge-komposita-5",
+    "ex-genus-ge-komposita-6",
+    "ex-genus-ge-komposita-7",
+    "ex-genus-ge-komposita-8",
+    "ex-genus-ge-komposita-9"
+   ]
+  },
+  {
+   "id": "genus-zwei-artikel",
+   "slug": "genus-zwei-artikel",
+   "titleDE": "der See oder die See? Ein Wort, zwei Artikel",
+   "titleFA": "یک کلمه با دو آرتیکل",
+   "titleEN": "One Word, Two Articles",
+   "levels": [
+    "B2"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Anderer Artikel, andere Bedeutung",
+     "headingFA": "آرتیکل دیگر، معنی دیگر",
+     "headingEN": "Different article, different meaning",
+     "bodyDE": "Einige Nomen haben zwei Artikel und zwei Bedeutungen: der See ist ein Gewässer im Land, die See ist das Meer. Der Leiter führt eine Gruppe, auf die Leiter steigt man.",
+     "teile": [
+      {
+       "fa": "بعضی کلمه‌ها با دو آرتیکل دو معنی کاملاً جدا دارند. اینجا آرتیکل غلط یعنی معنی غلط:",
+       "en": "Some words have two completely different meanings with two articles. Here the wrong article means the wrong meaning:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der See",
+         "fa": "دریاچه",
+         "en": "lake"
+        },
+        {
+         "de": "die See",
+         "fa": "دریا",
+         "en": "sea"
+        },
+        {
+         "de": "der Leiter",
+         "fa": "مدیر، سرپرست",
+         "en": "head, manager"
+        },
+        {
+         "de": "die Leiter",
+         "fa": "نردبان",
+         "en": "ladder"
+        },
+        {
+         "de": "die Steuer",
+         "fa": "مالیات",
+         "en": "tax"
+        },
+        {
+         "de": "das Steuer",
+         "fa": "فرمان ماشین",
+         "en": "steering wheel"
+        }
+       ]
+      },
+      {
+       "de": "Wir schwimmen lieber **im** See als im Meer.",
+       "fa": "شنا در دریاچه را به دریا ترجیح می‌دهیم.",
+       "en": "We prefer swimming in the lake to swimming in the sea."
+      },
+      {
+       "de": "**Die** Leiter steht noch im Keller.",
+       "fa": "نردبان هنوز در زیرزمین است.",
+       "en": "The ladder is still in the basement."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Oft verwechselt: Gehalt, Verdienst, Band",
+     "headingFA": "اغلب اشتباه می‌شود",
+     "headingEN": "Often confused",
+     "bodyDE": "Das Gehalt ist der Lohn, der Gehalt ist der Inhalt oder Anteil. Der Verdienst ist das verdiente Geld, das Verdienst eine große Leistung. Der Band ist ein Buch einer Reihe, das Band verbindet etwas, die Band macht Musik.",
+     "teile": [
+      {
+       "fa": "این سه کلمه در متن‌های رسمی زیاد می‌آیند:",
+       "en": "These three words are common in formal texts:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Gehalt",
+         "fa": "حقوق ماهانه",
+         "en": "salary"
+        },
+        {
+         "de": "der Gehalt",
+         "fa": "مقدار، محتوا",
+         "en": "content, proportion"
+        },
+        {
+         "de": "der Verdienst",
+         "fa": "درآمد",
+         "en": "earnings"
+        },
+        {
+         "de": "das Verdienst",
+         "fa": "خدمت بزرگ، شایستگی",
+         "en": "merit, great service"
+        },
+        {
+         "de": "der Band",
+         "fa": "جلد کتاب",
+         "en": "volume of a book"
+        },
+        {
+         "de": "das Band",
+         "fa": "نوار",
+         "en": "ribbon, tape"
+        }
+       ]
+      },
+      {
+       "de": "**Das** Gehalt wird am Monatsende überwiesen.",
+       "fa": "حقوق آخر ماه واریز می‌شود.",
+       "en": "The salary is transferred at the end of the month."
+      },
+      {
+       "de": "**Der** Gehalt an Zucker ist zu hoch.",
+       "fa": "مقدار قند زیاد است.",
+       "en": "The sugar content is too high."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Die Endungen -nis und -tum",
+     "headingFA": "پایان‌های -nis و -tum",
+     "headingEN": "The endings -nis and -tum",
+     "bodyDE": "Nomen auf -nis sind neutrum oder feminin: das Ergebnis, das Zeugnis, aber die Erlaubnis, die Kenntnis. Nomen auf -tum sind neutrum: das Wachstum, das Eigentum. Nur der Irrtum und der Reichtum sind maskulin.",
+     "teile": [
+      {
+       "fa": "با -nis فقط das یا die ممکن است، هرگز der. باید حفظ کرد:",
+       "en": "With -nis only das or die is possible, never der. You have to learn them:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Ergebnis",
+         "fa": "نتیجه",
+         "en": "result"
+        },
+        {
+         "de": "das Zeugnis",
+         "fa": "کارنامه، گواهی",
+         "en": "certificate, report"
+        },
+        {
+         "de": "die Erlaubnis",
+         "fa": "اجازه",
+         "en": "permission"
+        },
+        {
+         "de": "die Kenntnis",
+         "fa": "آگاهی، دانش",
+         "en": "knowledge"
+        }
+       ]
+      },
+      {
+       "fa": "با -tum تقریباً همیشه das است، جز دو کلمه:",
+       "en": "With -tum it is almost always das, except for two words:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Wachstum",
+         "fa": "رشد",
+         "en": "growth"
+        },
+        {
+         "de": "der Irrtum",
+         "fa": "اشتباه، برداشت غلط",
+         "en": "error, misconception"
+        },
+        {
+         "de": "der Reichtum",
+         "fa": "ثروت",
+         "en": "wealth"
+        }
+       ]
+      },
+      {
+       "de": "**Das** Ergebnis überrascht niemanden.",
+       "fa": "نتیجه کسی را غافلگیر نمی‌کند.",
+       "en": "The result surprises nobody."
+      },
+      {
+       "de": "**Der** Irrtum wurde schnell bemerkt.",
+       "fa": "اشتباه زود معلوم شد.",
+       "en": "The error was noticed quickly."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der See ist im Winter zugefroren.",
+     "meaningFA": "دریاچه در زمستان یخ می‌زند.",
+     "meaningEN": "The lake is frozen over in winter."
+    },
+    {
+     "id": "ex-2",
+     "german": "Die See war gestern sehr rau.",
+     "meaningFA": "دریا دیروز خیلی مواج بود.",
+     "meaningEN": "The sea was very rough yesterday."
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Steuer auf Benzin soll steigen.",
+     "meaningFA": "قرار است مالیات بنزین بالا برود.",
+     "meaningEN": "The tax on petrol is supposed to rise."
+    },
+    {
+     "id": "ex-4",
+     "german": "Der zweite Band erscheint im Herbst.",
+     "meaningFA": "جلد دوم پاییز منتشر می‌شود.",
+     "meaningEN": "The second volume will be published in autumn."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ohne Erlaubnis darf man hier nicht fotografieren.",
+     "meaningFA": "بدون اجازه نمی‌شود اینجا عکس گرفت.",
+     "meaningEN": "You are not allowed to take photos here without permission."
+    },
+    {
+     "id": "ex-6",
+     "german": "Das Wachstum der Wirtschaft hat sich verlangsamt.",
+     "meaningFA": "رشد اقتصاد کند شده است.",
+     "meaningEN": "Economic growth has slowed down."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zwei Artikel, zwei Bedeutungen",
+     "titleFA": "دو آرتیکل، دو معنی",
+     "titleEN": "Two articles, two meanings",
+     "style": "simple",
+     "columns": [
+      "der",
+      "die",
+      "das"
+     ],
+     "rows": [
+      {
+       "rowLabel": "See",
+       "cells": [
+        "Gewässer im Land",
+        "Meer",
+        "—"
+       ]
+      },
+      {
+       "rowLabel": "Leiter",
+       "cells": [
+        "Chef",
+        "zum Hochsteigen",
+        "—"
+       ]
+      },
+      {
+       "rowLabel": "Steuer",
+       "cells": [
+        "—",
+        "Geld für den Staat",
+        "im Auto"
+       ]
+      },
+      {
+       "rowLabel": "Gehalt",
+       "cells": [
+        "Anteil, Inhalt",
+        "—",
+        "Lohn"
+       ]
+      },
+      {
+       "rowLabel": "Verdienst",
+       "cells": [
+        "verdientes Geld",
+        "—",
+        "große Leistung"
+       ]
+      },
+      {
+       "rowLabel": "Band",
+       "cells": [
+        "Buch einer Reihe",
+        "Musikgruppe",
+        "Stoffstreifen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "genus-endungen",
+    "genus-ge-komposita"
+   ],
+   "exerciseSlugs": [
+    "ex-genus-zwei-artikel-1",
+    "ex-genus-zwei-artikel-2",
+    "ex-genus-zwei-artikel-3",
+    "ex-genus-zwei-artikel-4",
+    "ex-genus-zwei-artikel-5",
+    "ex-genus-zwei-artikel-6",
+    "ex-genus-zwei-artikel-7",
+    "ex-genus-zwei-artikel-8",
+    "ex-genus-zwei-artikel-9"
    ]
   },
   {
@@ -1492,6 +3074,1235 @@
        "en": "a male person: masculine"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-5",
+   "lessonSlug": "genusbestimmung",
+   "type": "multipleChoice",
+   "promptDE": "___ Fenster ist offen.",
+   "promptFA": "پنجره باز است. کدام درست است؟",
+   "promptEN": "The window is open. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das",
+     "Der",
+     "Die"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "das Fenster",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "das Fenster",
+       "fa": "با اینکه آخرش -er است",
+       "en": "although it ends in -er"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-6",
+   "lessonSlug": "genusbestimmung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: بچه خوابیده است)",
+   "promptEN": "Complete with the correct form. (Meaning: The child is already asleep)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Kind schläft schon.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Der",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Kind schläft schon.",
+   "erklaerung": [
+    {
+     "de": "Das Kind schläft schon.",
+     "fa": "بچه خوابیده است.",
+     "en": "The child is already asleep."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-7",
+   "lessonSlug": "genusbestimmung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کره در یخچال است)",
+   "promptEN": "Complete with the correct form. (Meaning: The butter is in the fridge)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Butter ist im Kühlschrank.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Der",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Butter ist im Kühlschrank.",
+   "erklaerung": [
+    {
+     "de": "Die Butter ist im Kühlschrank.",
+     "fa": "کره در یخچال است.",
+     "en": "The butter is in the fridge."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-8",
+   "lessonSlug": "genusbestimmung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: معلم (زن) در شهر زندگی می‌کند)",
+   "promptEN": "Form a correct sentence. (Meaning: The (female) teacher lives in the city)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "der",
+     "wohnt",
+     "in",
+     "Die",
+     "Stadt",
+     "Lehrerin"
+    ],
+    "correctSentence": "Die Lehrerin wohnt in der Stadt."
+   },
+   "explanationAfterAnswerDE": "Die Lehrerin wohnt in der Stadt.",
+   "erklaerung": [
+    {
+     "de": "Die Lehrerin wohnt in der Stadt.",
+     "fa": "معلم (زن) در شهر زندگی می‌کند.",
+     "en": "The (female) teacher lives in the city."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-9",
+   "lessonSlug": "genusbestimmung",
+   "type": "matching",
+   "promptDE": "Artikel und Nomen: Ordne zu.",
+   "promptFA": "آرتیکل هر اسم را پیدا کن.",
+   "promptEN": "Match the article to the noun.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Tisch",
+      "right": "der"
+     },
+     {
+      "left": "Zeitung",
+      "right": "die"
+     },
+     {
+      "left": "Fenster",
+      "right": "das"
+     },
+     {
+      "left": "Computer",
+      "right": "der"
+     },
+     {
+      "left": "Tür",
+      "right": "die"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Tisch – der · Zeitung – die · Fenster – das · Computer – der · Tür – die",
+   "erklaerung": [
+    {
+     "fa": "هر اسم را همراه آرتیکلش حفظ کن.",
+     "en": "Learn each noun together with its article."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-10",
+   "lessonSlug": "genusbestimmung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Lehrer ist sehr nett.",
+    "instructionDE": "Sag es über eine Frau. Schreib den ganzen Satz.",
+    "instructionFA": "آن را درباره‌ی یک زن بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it about a woman. Write the whole sentence.",
+    "correctAnswer": "Die Lehrerin ist sehr nett."
+   },
+   "explanationAfterAnswerDE": "Die Lehrerin ist sehr nett.",
+   "erklaerung": [
+    {
+     "de": "Die Lehrerin ist sehr nett.",
+     "fa": "معلم (زن) خیلی مهربان است.",
+     "en": "The (female) teacher is very nice."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-1",
+   "lessonSlug": "genus-endungen",
+   "type": "multipleChoice",
+   "promptDE": "___ Gesundheit ist das Wichtigste.",
+   "promptFA": "سلامتی مهم‌ترین چیز است. کدام درست است؟",
+   "promptEN": "Health is the most important thing. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das",
+     "Die",
+     "Der"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "die Gesundheit",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Gesundheit",
+       "fa": "-heit همیشه die",
+       "en": "-heit is always die"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-2",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: موضوع جالب است)",
+   "promptEN": "Complete with the correct form. (Meaning: The topic is interesting)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Thema ist interessant.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Der",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Thema ist interessant.",
+   "erklaerung": [
+    {
+     "de": "Das Thema ist interessant.",
+     "fa": "موضوع جالب است.",
+     "en": "The topic is interesting."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-3",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: لحظه عالی است)",
+   "promptEN": "Complete with the correct form. (Meaning: The moment is perfect)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Moment ist perfekt.",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Das",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Moment ist perfekt.",
+   "erklaerung": [
+    {
+     "de": "Der Moment ist perfekt.",
+     "fa": "لحظه عالی است.",
+     "en": "The moment is perfect."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-4",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: آزمایشگاه در طبقه‌ی دوم است)",
+   "promptEN": "Complete with the correct form. (Meaning: The laboratory is on the second floor)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Labor ist im zweiten Stock.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Der",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Labor ist im zweiten Stock.",
+   "erklaerung": [
+    {
+     "de": "Das Labor ist im zweiten Stock.",
+     "fa": "آزمایشگاه در طبقه‌ی دوم است.",
+     "en": "The laboratory is on the second floor."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-5",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: نانوایی کجاست؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Where is the bakery?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo ist ___ Bäckerei?",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo ist die Bäckerei?",
+   "erklaerung": [
+    {
+     "de": "Wo ist die Bäckerei?",
+     "fa": "نانوایی کجاست؟",
+     "en": "Where is the bakery?"
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-6",
+   "lessonSlug": "genus-endungen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: پلیس به یک خانم پیر کمک می‌کند)",
+   "promptEN": "Form a correct sentence. (Meaning: The policeman is helping an old woman)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "hilft",
+     "einer",
+     "alten",
+     "Der",
+     "Frau",
+     "Polizist"
+    ],
+    "correctSentence": "Der Polizist hilft einer alten Frau."
+   },
+   "explanationAfterAnswerDE": "Der Polizist hilft einer alten Frau.",
+   "erklaerung": [
+    {
+     "de": "Der Polizist hilft einer alten Frau.",
+     "fa": "پلیس به یک خانم پیر کمک می‌کند.",
+     "en": "The policeman is helping an old woman."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-7",
+   "lessonSlug": "genus-endungen",
+   "type": "matching",
+   "promptDE": "Artikel und Nomen: Ordne zu.",
+   "promptFA": "آرتیکل هر اسم را پیدا کن.",
+   "promptEN": "Match the article to the noun.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Freundschaft",
+      "right": "die"
+     },
+     {
+      "left": "Brötchen",
+      "right": "das"
+     },
+     {
+      "left": "Tourismus",
+      "right": "der"
+     },
+     {
+      "left": "Information",
+      "right": "die"
+     },
+     {
+      "left": "Museum",
+      "right": "das"
+     },
+     {
+      "left": "Honig",
+      "right": "der"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Freundschaft – die · Brötchen – das · Tourismus – der · Information – die · Museum – das · Honig – der",
+   "erklaerung": [
+    {
+     "fa": "هر اسم را همراه آرتیکلش حفظ کن.",
+     "en": "Learn each noun together with its article."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-8",
+   "lessonSlug": "genus-endungen",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "-heit",
+      "right": "die"
+     },
+     {
+      "left": "-lein",
+      "right": "das"
+     },
+     {
+      "left": "-ling",
+      "right": "der"
+     },
+     {
+      "left": "-schaft",
+      "right": "die"
+     },
+     {
+      "left": "-ismus",
+      "right": "der"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "-heit – die · -lein – das · -ling – der · -schaft – die · -ismus – der",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-9",
+   "lessonSlug": "genus-endungen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Lehrer hat eine Schwester.",
+    "instructionDE": "Sag 'kleine Schwester' mit einem Wort auf -chen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای خواهر کوچک، کلمه‌ای با -chen بگو. کل جمله را بنویس.",
+    "instructionEN": "Say 'little sister' with one word ending in -chen. Write the whole sentence.",
+    "correctAnswer": "Der Lehrer hat ein Schwesterchen."
+   },
+   "explanationAfterAnswerDE": "Der Lehrer hat ein Schwesterchen.",
+   "erklaerung": [
+    {
+     "de": "Der Lehrer hat ein Schwesterchen.",
+     "fa": "معلم یک خواهر کوچولو دارد.",
+     "en": "The teacher has a little sister."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-1",
+   "lessonSlug": "genus-gruppen",
+   "type": "multipleChoice",
+   "promptDE": "___ Regen hört bald auf.",
+   "promptFA": "باران زود بند می‌آید. کدام درست است؟",
+   "promptEN": "The rain will stop soon. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die",
+     "Das",
+     "Der"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "der Regen",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Regen",
+       "fa": "آب‌وهوا، اغلب der",
+       "en": "weather, often der"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-2",
+   "lessonSlug": "genus-gruppen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دوشنبه همیشه پراسترس است)",
+   "promptEN": "Complete with the correct form. (Meaning: Monday is always stressful)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Montag ist immer stressig.",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Die",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Montag ist immer stressig.",
+   "erklaerung": [
+    {
+     "de": "Der Montag ist immer stressig.",
+     "fa": "دوشنبه همیشه پراسترس است.",
+     "en": "Monday is always stressful."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-3",
+   "lessonSlug": "genus-gruppen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: شب خیلی سرد بود)",
+   "promptEN": "Complete with the correct form. (Meaning: The night was very cold)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Nacht war sehr kalt.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Der",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Nacht war sehr kalt.",
+   "erklaerung": [
+    {
+     "de": "Die Nacht war sehr kalt.",
+     "fa": "شب خیلی سرد بود.",
+     "en": "The night was very cold."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-4",
+   "lessonSlug": "genus-gruppen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: غذا آماده است)",
+   "promptEN": "Complete with the correct form. (Meaning: The food is ready)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Essen ist fertig.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Der",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Essen ist fertig.",
+   "erklaerung": [
+    {
+     "de": "Das Essen ist fertig.",
+     "fa": "غذا آماده است.",
+     "en": "The food is ready."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-5",
+   "lessonSlug": "genus-gruppen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امروز آفتاب نیست)",
+   "promptEN": "Complete with the correct form. (Meaning: The sun isn't shining today)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sonne scheint heute nicht.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Der",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Sonne scheint heute nicht.",
+   "erklaerung": [
+    {
+     "de": "Die Sonne scheint heute nicht.",
+     "fa": "امروز آفتاب نیست.",
+     "en": "The sun isn't shining today."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-6",
+   "lessonSlug": "genus-gruppen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: زمستان در کوه‌ها طولانی است)",
+   "promptEN": "Form a correct sentence. (Meaning: Winter in the mountains is long)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "lang",
+     "in",
+     "ist",
+     "den",
+     "Winter",
+     "Der",
+     "Bergen"
+    ],
+    "correctSentence": "Der Winter in den Bergen ist lang."
+   },
+   "explanationAfterAnswerDE": "Der Winter in den Bergen ist lang.",
+   "erklaerung": [
+    {
+     "de": "Der Winter in den Bergen ist lang.",
+     "fa": "زمستان در کوه‌ها طولانی است.",
+     "en": "Winter in the mountains is long."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-7",
+   "lessonSlug": "genus-gruppen",
+   "type": "matching",
+   "promptDE": "Artikel und Nomen: Ordne zu.",
+   "promptFA": "آرتیکل هر اسم را پیدا کن.",
+   "promptEN": "Match the article to the noun.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Schnee",
+      "right": "der"
+     },
+     {
+      "left": "Eins",
+      "right": "die"
+     },
+     {
+      "left": "Silber",
+      "right": "das"
+     },
+     {
+      "left": "Rose",
+      "right": "die"
+     },
+     {
+      "left": "Norden",
+      "right": "der"
+     },
+     {
+      "left": "Deutsch",
+      "right": "das"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Schnee – der · Eins – die · Silber – das · Rose – die · Norden – der · Deutsch – das",
+   "erklaerung": [
+    {
+     "fa": "هر اسم را همراه آرتیکلش حفظ کن.",
+     "en": "Learn each noun together with its article."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-8",
+   "lessonSlug": "genus-gruppen",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Monate",
+      "right": "der"
+     },
+     {
+      "left": "Zahlen als Nomen",
+      "right": "die"
+     },
+     {
+      "left": "Infinitive als Nomen",
+      "right": "das"
+     },
+     {
+      "left": "Tage",
+      "right": "der"
+     },
+     {
+      "left": "Farben",
+      "right": "das"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Monate – der · Zahlen als Nomen – die · Infinitive als Nomen – das · Tage – der · Farben – das",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-9",
+   "lessonSlug": "genus-gruppen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Schwimmen ist gesund.",
+    "instructionDE": "Beginne mit dem Artikel. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با آرتیکل شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with the article. Write the whole sentence.",
+    "correctAnswer": "Das Schwimmen ist gesund."
+   },
+   "explanationAfterAnswerDE": "Das Schwimmen ist gesund.",
+   "erklaerung": [
+    {
+     "de": "Das Schwimmen ist gesund.",
+     "fa": "شنا برای سلامتی خوب است.",
+     "en": "Swimming is healthy."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-ge-komposita-1",
+   "lessonSlug": "genus-ge-komposita",
+   "type": "multipleChoice",
+   "promptDE": "___ Gepäck ist noch im Zug.",
+   "promptFA": "بار سفر هنوز در قطار است. کدام درست است؟",
+   "promptEN": "The luggage is still on the train. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das",
+     "Die",
+     "Der"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "das Gepäck",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "das Gepäck",
+       "fa": "Ge-، اغلب das",
+       "en": "Ge-, often das"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-ge-komposita-2",
+   "lessonSlug": "genus-ge-komposita",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در خانه قفل نبود)",
+   "promptEN": "Complete with the correct form. (Meaning: The front door wasn't locked)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Haustür war nicht abgeschlossen.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Das",
+     "Der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Haustür war nicht abgeschlossen.",
+   "erklaerung": [
+    {
+     "de": "Die Haustür war nicht abgeschlossen.",
+     "fa": "در خانه قفل نبود.",
+     "en": "The front door wasn't locked."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-ge-komposita-3",
+   "lessonSlug": "genus-ge-komposita",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خطر هنوز تمام نشده است)",
+   "promptEN": "Complete with the correct form. (Meaning: The danger isn't over yet)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Gefahr ist noch nicht vorbei.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Das",
+     "Der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Gefahr ist noch nicht vorbei.",
+   "erklaerung": [
+    {
+     "de": "Die Gefahr ist noch nicht vorbei.",
+     "fa": "خطر هنوز تمام نشده است.",
+     "en": "The danger isn't over yet."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-ge-komposita-4",
+   "lessonSlug": "genus-ge-komposita",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کامیون راه را بسته است)",
+   "promptEN": "Complete with the correct form. (Meaning: The lorry is blocking the road)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ LKW blockiert die Straße.",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Das",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der LKW blockiert die Straße.",
+   "erklaerung": [
+    {
+     "de": "Der LKW blockiert die Straße.",
+     "fa": "کامیون راه را بسته است.",
+     "en": "The lorry is blocking the road."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-ge-komposita-5",
+   "lessonSlug": "genus-ge-komposita",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: ساختمان پارسال بازسازی شد)",
+   "promptEN": "Complete with the correct form. (Meaning: The building was renovated last year)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Gebäude wurde letztes Jahr renoviert.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Der",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Gebäude wurde letztes Jahr renoviert.",
+   "erklaerung": [
+    {
+     "de": "Das Gebäude wurde letztes Jahr renoviert.",
+     "fa": "ساختمان پارسال بازسازی شد.",
+     "en": "The building was renovated last year."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-ge-komposita-6",
+   "lessonSlug": "genus-ge-komposita",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: میز تحریر درست کنار پنجره است)",
+   "promptEN": "Form a correct sentence. (Meaning: The desk is right next to the window)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "direkt",
+     "am",
+     "Der",
+     "steht",
+     "Schreibtisch",
+     "Fenster"
+    ],
+    "correctSentence": "Der Schreibtisch steht direkt am Fenster."
+   },
+   "explanationAfterAnswerDE": "Der Schreibtisch steht direkt am Fenster.",
+   "erklaerung": [
+    {
+     "de": "Der Schreibtisch steht direkt am Fenster.",
+     "fa": "میز تحریر درست کنار پنجره است.",
+     "en": "The desk is right next to the window."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-ge-komposita-7",
+   "lessonSlug": "genus-ge-komposita",
+   "type": "matching",
+   "promptDE": "Artikel und Nomen: Ordne zu.",
+   "promptFA": "آرتیکل هر اسم را پیدا کن.",
+   "promptEN": "Match the article to the noun.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wörterbuch",
+      "right": "das"
+     },
+     {
+      "left": "Schreibtisch",
+      "right": "der"
+     },
+     {
+      "left": "Haustür",
+      "right": "die"
+     },
+     {
+      "left": "Geschichte",
+      "right": "die"
+     },
+     {
+      "left": "Gemüse",
+      "right": "das"
+     },
+     {
+      "left": "Gedanke",
+      "right": "der"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wörterbuch – das · Schreibtisch – der · Haustür – die · Geschichte – die · Gemüse – das · Gedanke – der",
+   "erklaerung": [
+    {
+     "fa": "هر اسم را همراه آرتیکلش حفظ کن.",
+     "en": "Learn each noun together with its article."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-ge-komposita-8",
+   "lessonSlug": "genus-ge-komposita",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die EU",
+      "right": "die Union"
+     },
+     {
+      "left": "der LKW",
+      "right": "der Wagen"
+     },
+     {
+      "left": "die Uni",
+      "right": "die Universität"
+     },
+     {
+      "left": "das BIP",
+      "right": "das Produkt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "die EU – die Union · der LKW – der Wagen · die Uni – die Universität · das BIP – das Produkt",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-ge-komposita-9",
+   "lessonSlug": "genus-ge-komposita",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Tür von dem Haus ist rot.",
+    "instructionDE": "Sag es mit einem zusammengesetzten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با یک کلمه‌ی مرکب بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with a compound noun. Write the whole sentence.",
+    "correctAnswer": "Die Haustür ist rot."
+   },
+   "explanationAfterAnswerDE": "Die Haustür ist rot.",
+   "erklaerung": [
+    {
+     "de": "Die Haustür ist rot.",
+     "fa": "در خانه قرمز است.",
+     "en": "The front door is red."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-zwei-artikel-1",
+   "lessonSlug": "genus-zwei-artikel",
+   "type": "multipleChoice",
+   "promptDE": "___ Leiter der Abteilung ist im Urlaub.",
+   "promptFA": "رئیس بخش در مرخصی است. کدام درست است؟",
+   "promptEN": "The head of the department is on holiday. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die",
+     "Der",
+     "Das"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "der Leiter",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "der Leiter",
+       "fa": "رئیس؛ با die یعنی نردبان",
+       "en": "head; with die it means ladder"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-zwei-artikel-2",
+   "lessonSlug": "genus-zwei-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: حقوق همیشه آخر ماه می‌آید)",
+   "promptEN": "Complete with the correct form. (Meaning: The salary always comes at the end of the month)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Gehalt kommt immer am Monatsende.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Der",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Gehalt kommt immer am Monatsende.",
+   "erklaerung": [
+    {
+     "de": "Das Gehalt kommt immer am Monatsende.",
+     "fa": "حقوق همیشه آخر ماه می‌آید.",
+     "en": "The salary always comes at the end of the month."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-zwei-artikel-3",
+   "lessonSlug": "genus-zwei-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فرمان ماشین ناگهان قفل شد)",
+   "promptEN": "Complete with the correct form. (Meaning: The steering wheel suddenly locked)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Steuer war plötzlich blockiert.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Die",
+     "Der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Steuer war plötzlich blockiert.",
+   "erklaerung": [
+    {
+     "de": "Das Steuer war plötzlich blockiert.",
+     "fa": "فرمان ماشین ناگهان قفل شد.",
+     "en": "The steering wheel suddenly locked."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-zwei-artikel-4",
+   "lessonSlug": "genus-zwei-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: مالیات دو درصد بالا رفت)",
+   "promptEN": "Complete with the correct form. (Meaning: The tax was raised by two per cent)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Steuer wurde um zwei Prozent erhöht.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Das",
+     "Der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Steuer wurde um zwei Prozent erhöht.",
+   "erklaerung": [
+    {
+     "de": "Die Steuer wurde um zwei Prozent erhöht.",
+     "fa": "مالیات دو درصد بالا رفت.",
+     "en": "The tax was raised by two per cent."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-zwei-artikel-5",
+   "lessonSlug": "genus-zwei-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: اجازه فقط تا جمعه اعتبار دارد)",
+   "promptEN": "Complete with the correct form. (Meaning: The permission is only valid until Friday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Erlaubnis gilt nur bis Freitag.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Der",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Erlaubnis gilt nur bis Freitag.",
+   "erklaerung": [
+    {
+     "de": "Die Erlaubnis gilt nur bis Freitag.",
+     "fa": "اجازه فقط تا جمعه اعتبار دارد.",
+     "en": "The permission is only valid until Friday."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-zwei-artikel-6",
+   "lessonSlug": "genus-zwei-artikel",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: ثروت کشور از نفت است)",
+   "promptEN": "Form a correct sentence. (Meaning: The country's wealth comes from oil)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Der",
+     "Öl",
+     "des",
+     "Reichtum",
+     "Landes",
+     "vom",
+     "kommt"
+    ],
+    "correctSentence": "Der Reichtum des Landes kommt vom Öl."
+   },
+   "explanationAfterAnswerDE": "Der Reichtum des Landes kommt vom Öl.",
+   "erklaerung": [
+    {
+     "de": "Der Reichtum des Landes kommt vom Öl.",
+     "fa": "ثروت کشور از نفت است.",
+     "en": "The country's wealth comes from oil."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-zwei-artikel-7",
+   "lessonSlug": "genus-zwei-artikel",
+   "type": "matching",
+   "promptDE": "Artikel und Nomen: Ordne zu.",
+   "promptFA": "آرتیکل هر اسم را پیدا کن.",
+   "promptEN": "Match the article to the noun.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Zeugnis",
+      "right": "das"
+     },
+     {
+      "left": "Kenntnis",
+      "right": "die"
+     },
+     {
+      "left": "Irrtum",
+      "right": "der"
+     },
+     {
+      "left": "Ergebnis",
+      "right": "das"
+     },
+     {
+      "left": "Wachstum",
+      "right": "das"
+     },
+     {
+      "left": "Reichtum",
+      "right": "der"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Zeugnis – das · Kenntnis – die · Irrtum – der · Ergebnis – das · Wachstum – das · Reichtum – der",
+   "erklaerung": [
+    {
+     "fa": "هر اسم را همراه آرتیکلش حفظ کن.",
+     "en": "Learn each noun together with its article."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-zwei-artikel-8",
+   "lessonSlug": "genus-zwei-artikel",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der See",
+      "right": "Wasser im Land"
+     },
+     {
+      "left": "die See",
+      "right": "Meer"
+     },
+     {
+      "left": "der Leiter",
+      "right": "Chef"
+     },
+     {
+      "left": "die Leiter",
+      "right": "zum Hochsteigen"
+     },
+     {
+      "left": "das Gehalt",
+      "right": "Lohn"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "der See – Wasser im Land · die See – Meer · der Leiter – Chef · die Leiter – zum Hochsteigen · das Gehalt – Lohn",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-zwei-artikel-9",
+   "lessonSlug": "genus-zwei-artikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Chef hat angerufen.",
+    "instructionDE": "Ersetze 'Chef' durch 'Leiter'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Chef بگو Leiter. کل جمله را بنویس.",
+    "instructionEN": "Replace 'Chef' with 'Leiter'. Write the whole sentence.",
+    "correctAnswer": "Der Leiter hat angerufen."
+   },
+   "explanationAfterAnswerDE": "Der Leiter hat angerufen.",
+   "erklaerung": [
+    {
+     "de": "Der Leiter hat angerufen.",
+     "fa": "رئیس زنگ زد.",
+     "en": "The head called."
     }
    ]
   },

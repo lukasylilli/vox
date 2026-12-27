@@ -666,7 +666,8 @@ screens/
                                       تایمر قرمز زیر ۳۰۰s، finish on expire
                                       ExamScoreWidget on done/expire
 data/
-  uebung_einordnung.dart       [x]  — (2026-12-25) شکل جواب هر نوع تمرین، بخش‌ها، موضوع از روی حالت (Kasus) کارت. تست: test/struktur_grammatik_uebungen_test.dart
+  uebung_einordnung.dart       [x]  — (2026-12-25) شکل جواب هر نوع تمرین، بخش‌ها. تست: test/struktur_grammatik_uebungen_test.dart
+  uebung_themen.dart           [x]  — (2026-12-27) تنها جای موضوع هر تمرین کلمه (نوع تمرین + کارت + خود سؤال). تست: test/uebung_themen_test.dart
   uebungen_katalog.dart        [x]  — (2026-12-17) **منبع واحد تمرین‌ها**: هر تمرین = (کارت، نوع)؛ سطح =
                                       سطح کارت؛ درس = همان درس ۲۰ کلمه‌ای دک لایتنر «Übungen › سطح»
                                       (از standard_decks خوانده می‌شود)؛ موضوع = Buch-Deck؛ فیلتر و عدد هر
