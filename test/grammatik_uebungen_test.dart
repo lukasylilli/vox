@@ -183,7 +183,7 @@ void main() {
     });
 
     test('jede Lektion hat genau ihre exerciseSlugs', () {
-      expect(lektionenRoh.length, 387);
+      expect(lektionenRoh.length, 391);
       for (final l in lektionenRoh) {
         final slug = l['slug'] as String;
         final erwartet = (l['exerciseSlugs'] as List).cast<String>();
