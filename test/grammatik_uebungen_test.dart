@@ -557,7 +557,8 @@ void main() {
       await tester.tap(find.text('Show Answer'));
       await tester.pump();
       expect(ergebnis, isFalse);
-      expect(find.text(u.loesung), findsOneWidget);
+      // Als Lösung und (seit den Satzkarten) noch einmal mit Übersetzung.
+      expect(find.text(u.loesung), findsWidgets);
     });
 
     testWidgets('Sitzung zählt und zeigt das Ergebnis', (tester) async {
