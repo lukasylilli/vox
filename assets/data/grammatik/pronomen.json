@@ -939,7 +939,11 @@
     "ex-relsaetze-1",
     "ex-relsaetze-2",
     "ex-relsaetze-3",
-    "ex-relsaetze-4"
+    "ex-relsaetze-4",
+    "ex-relsaetze-5",
+    "ex-relsaetze-6",
+    "ex-relsaetze-7",
+    "ex-relsaetze-8"
    ]
   },
   {
@@ -1311,7 +1315,11 @@
     "ex-relwas-1",
     "ex-relwas-2",
     "ex-relwas-3",
-    "ex-relwas-4"
+    "ex-relwas-4",
+    "ex-relwas-5",
+    "ex-relwas-6",
+    "ex-relwas-7",
+    "ex-relwas-8"
    ]
   }
  ],
@@ -1424,6 +1432,188 @@
     {
      "fa": "در دو ضمیر، Akkusativ قبل از Dativ می‌آید.",
      "en": "With two pronouns, accusative comes before dative."
+    }
+   ]
+  },
+  {
+   "id": "ex-pers-5",
+   "lessonSlug": "personalpronomen",
+   "type": "multipleChoice",
+   "promptDE": "Der Teppich ist neu. ___ liegt im Flur.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er",
+     "Sie",
+     "Es",
+     "Ihr"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "'der Teppich' ist maskulin, also steht dafür 'er'.",
+   "erklaerung": [
+    {
+     "fa": "«der Teppich» مذکر است، پس ضمیرش «er» می‌شود.",
+     "en": "'der Teppich' is masculine, so the pronoun is 'er'."
+    }
+   ]
+  },
+  {
+   "id": "ex-pers-6",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das passende Pronomen.",
+   "promptFA": "ضمیر مناسب را کامل کن.",
+   "promptEN": "Complete with the right pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jonas und Nina, kommt ___ mit?",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "du",
+     "Sie"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mehrere Personen, die man duzt ⇒ 'ihr'.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ihr",
+       "fa": "چند نفر که با آن‌ها صمیمی هستیم",
+       "en": "several people you address informally"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-pers-7",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das passende Pronomen.",
+   "promptFA": "ضمیر مناسب را کامل کن.",
+   "promptEN": "Complete with the right pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Wohnung ist klein, aber ___ ist sehr hell.",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "er",
+     "es"
+    ]
+   },
+   "explanationAfterAnswerDE": "'die Wohnung' ist feminin ⇒ 'sie'.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Wohnung · sie",
+       "fa": "مؤنث",
+       "en": "feminine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-pers-8",
+   "lessonSlug": "personalpronomen",
+   "type": "matching",
+   "promptDE": "Verbinde das Nomen mit seinem Pronomen.",
+   "promptFA": "هر اسم را به ضمیرش وصل کن.",
+   "promptEN": "Match each noun with its pronoun.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Tisch",
+      "right": "er"
+     },
+     {
+      "left": "die Tür",
+      "right": "sie"
+     },
+     {
+      "left": "das Fenster",
+      "right": "es"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Artikel entscheidet: der ⇒ er, die ⇒ sie, das ⇒ es.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل تعیین می‌کند:",
+     "en": "The article decides:"
+    },
+    {
+     "analyse": [
+      {
+       "de": "der · er",
+       "fa": "مذکر",
+       "en": "masculine"
+      },
+      {
+       "de": "die · sie",
+       "fa": "مؤنث",
+       "en": "feminine"
+      },
+      {
+       "de": "das · es",
+       "fa": "خنثی",
+       "en": "neuter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-pers-9",
+   "lessonSlug": "personalpronomen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "heute",
+     "später",
+     "Sie",
+     "kommt"
+    ],
+    "correctSentence": "Sie kommt heute später."
+   },
+   "explanationAfterAnswerDE": "Das Verb steht im Aussagesatz an zweiter Stelle.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی خبری، فعل در جایگاه دوم می‌آید.",
+     "en": "In a statement the verb comes second."
+    }
+   ]
+  },
+  {
+   "id": "ex-pers-10",
+   "lessonSlug": "personalpronomen",
+   "type": "transform",
+   "promptDE": "Schreib den Satz in der höflichen Anrede.",
+   "promptFA": "جمله را با خطاب مؤدبانه بنویس.",
+   "promptEN": "Rewrite the sentence using the polite form.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Kommst du heute mit?",
+    "instructionDE": "Benutze 'Sie' statt 'du'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را رسمی بگو، با Sie. کل جمله را بنویس.",
+    "instructionEN": "Say it formally, with Sie. Write the whole sentence.",
+    "correctAnswer": "Kommen Sie heute mit?"
+   },
+   "explanationAfterAnswerDE": "Bei 'Sie' steht das Verb in der Wir-Form: 'kommen'.",
+   "erklaerung": [
+    {
+     "fa": "با «Sie» فعل مثل حالت wir صرف می‌شود: «kommen».",
+     "en": "With 'Sie' the verb takes the same form as with 'wir': 'kommen'."
     }
    ]
   },
@@ -1740,6 +1930,123 @@
    ]
   },
   {
+   "id": "ex-relsaetze-5",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: مردی که به او کمک می‌کنم رئیس من است)",
+   "promptEN": "Complete with the correct form. (Meaning: The man I'm helping is my boss)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Mann, ___ ich helfe, ist mein Chef.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "dessen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Mann, dem ich helfe, ist mein Chef.",
+   "erklaerung": [
+    {
+     "de": "Der Mann, **dem** ich helfe, ist mein Chef.",
+     "fa": "مردی که به او کمک می‌کنم رئیس من است.",
+     "en": "The man I'm helping is my boss.",
+     "analyse": [
+      {
+       "de": "dem",
+       "fa": "بعد از helfen: Dativ",
+       "en": "after helfen: dative"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-relsaetze-6",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خانمی که پسرش مریض است زنگ می‌زند)",
+   "promptEN": "Complete with the correct form. (Meaning: The woman whose son is ill is calling)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Frau, ___ Sohn krank ist, ruft an.",
+    "correctAnswer": "deren",
+    "alternatives": [
+     "dessen",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Frau, deren Sohn krank ist, ruft an.",
+   "erklaerung": [
+    {
+     "de": "Die Frau, **deren** Sohn krank ist, ruft an.",
+     "fa": "خانمی که پسرش مریض است زنگ می‌زند.",
+     "en": "The woman whose son is ill is calling."
+    }
+   ]
+  },
+  {
+   "id": "ex-relsaetze-7",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Mann, … ich helfe",
+      "right": "dem"
+     },
+     {
+      "left": "der Mann, … ich sehe",
+      "right": "den"
+     },
+     {
+      "left": "die Freunde, mit … ich reise",
+      "right": "denen"
+     },
+     {
+      "left": "die Frau, … Sohn krank ist",
+      "right": "deren"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "der Mann, … ich helfe – dem · der Mann, … ich sehe – den · die Freunde, mit … ich reise – denen · die Frau, … Sohn krank ist – deren",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-relsaetze-8",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Mann steht dort. Er ist mein Chef.",
+    "instructionDE": "Mach daraus einen Satz mit einem Relativsatz. Beginne mit 'Der Mann'. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی موصولی یک جمله بساز و با «Der Mann» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make one sentence with a relative clause. Start with 'Der Mann'. Write the whole sentence.",
+    "correctAnswer": "Der Mann, der dort steht, ist mein Chef."
+   },
+   "explanationAfterAnswerDE": "Der Mann, der dort steht, ist mein Chef.",
+   "erklaerung": [
+    {
+     "de": "Der Mann, der dort steht, ist mein Chef.",
+     "fa": "مردی که آنجا ایستاده رئیس من است.",
+     "en": "The man who is standing there is my boss."
+    }
+   ]
+  },
+  {
    "id": "ex-es-1",
    "lessonSlug": "pronomen-es",
    "type": "multipleChoice",
@@ -1843,188 +2150,6 @@
     {
      "fa": "«es» به‌عنوان فاعل غیرشخصی برای صداها.",
      "en": "'es' as an impersonal subject for sounds."
-    }
-   ]
-  },
-  {
-   "id": "ex-pers-5",
-   "lessonSlug": "personalpronomen",
-   "type": "multipleChoice",
-   "promptDE": "Der Teppich ist neu. ___ liegt im Flur.",
-   "promptFA": "کدام گزینه درست است؟",
-   "promptEN": "Choose the correct option.",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "Er",
-     "Sie",
-     "Es",
-     "Ihr"
-    ],
-    "correctIndex": 0
-   },
-   "explanationAfterAnswerDE": "'der Teppich' ist maskulin, also steht dafür 'er'.",
-   "erklaerung": [
-    {
-     "fa": "«der Teppich» مذکر است، پس ضمیرش «er» می‌شود.",
-     "en": "'der Teppich' is masculine, so the pronoun is 'er'."
-    }
-   ]
-  },
-  {
-   "id": "ex-pers-6",
-   "lessonSlug": "personalpronomen",
-   "type": "fillBlank",
-   "promptDE": "Ergänze das passende Pronomen.",
-   "promptFA": "ضمیر مناسب را کامل کن.",
-   "promptEN": "Complete with the right pronoun.",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Jonas und Nina, kommt ___ mit?",
-    "correctAnswer": "ihr",
-    "alternatives": [
-     "du",
-     "Sie"
-    ]
-   },
-   "explanationAfterAnswerDE": "Mehrere Personen, die man duzt ⇒ 'ihr'.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "ihr",
-       "fa": "چند نفر که با آن‌ها صمیمی هستیم",
-       "en": "several people you address informally"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ex-pers-7",
-   "lessonSlug": "personalpronomen",
-   "type": "fillBlank",
-   "promptDE": "Ergänze das passende Pronomen.",
-   "promptFA": "ضمیر مناسب را کامل کن.",
-   "promptEN": "Complete with the right pronoun.",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Die Wohnung ist klein, aber ___ ist sehr hell.",
-    "correctAnswer": "sie",
-    "alternatives": [
-     "er",
-     "es"
-    ]
-   },
-   "explanationAfterAnswerDE": "'die Wohnung' ist feminin ⇒ 'sie'.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "die Wohnung · sie",
-       "fa": "مؤنث",
-       "en": "feminine"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ex-pers-8",
-   "lessonSlug": "personalpronomen",
-   "type": "matching",
-   "promptDE": "Verbinde das Nomen mit seinem Pronomen.",
-   "promptFA": "هر اسم را به ضمیرش وصل کن.",
-   "promptEN": "Match each noun with its pronoun.",
-   "payload": {
-    "type": "matching",
-    "pairs": [
-     {
-      "left": "der Tisch",
-      "right": "er"
-     },
-     {
-      "left": "die Tür",
-      "right": "sie"
-     },
-     {
-      "left": "das Fenster",
-      "right": "es"
-     }
-    ]
-   },
-   "explanationAfterAnswerDE": "Der Artikel entscheidet: der ⇒ er, die ⇒ sie, das ⇒ es.",
-   "erklaerung": [
-    {
-     "fa": "آرتیکل تعیین می‌کند:",
-     "en": "The article decides:"
-    },
-    {
-     "analyse": [
-      {
-       "de": "der · er",
-       "fa": "مذکر",
-       "en": "masculine"
-      },
-      {
-       "de": "die · sie",
-       "fa": "مؤنث",
-       "en": "feminine"
-      },
-      {
-       "de": "das · es",
-       "fa": "خنثی",
-       "en": "neuter"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ex-pers-9",
-   "lessonSlug": "personalpronomen",
-   "type": "wordOrder",
-   "promptDE": "Bilde einen richtigen Satz.",
-   "promptFA": "جمله را به‌درستی بچین.",
-   "promptEN": "Form a correct sentence.",
-   "payload": {
-    "type": "wordOrder",
-    "shuffledWords": [
-     "heute",
-     "später",
-     "Sie",
-     "kommt"
-    ],
-    "correctSentence": "Sie kommt heute später."
-   },
-   "explanationAfterAnswerDE": "Das Verb steht im Aussagesatz an zweiter Stelle.",
-   "erklaerung": [
-    {
-     "fa": "در جمله‌ی خبری، فعل در جایگاه دوم می‌آید.",
-     "en": "In a statement the verb comes second."
-    }
-   ]
-  },
-  {
-   "id": "ex-pers-10",
-   "lessonSlug": "personalpronomen",
-   "type": "transform",
-   "promptDE": "Schreib den Satz in der höflichen Anrede.",
-   "promptFA": "جمله را با خطاب مؤدبانه بنویس.",
-   "promptEN": "Rewrite the sentence using the polite form.",
-   "payload": {
-    "type": "transform",
-    "sourceSentence": "Kommst du heute mit?",
-    "instructionDE": "Benutze 'Sie' statt 'du'. Schreib den ganzen Satz.",
-    "instructionFA": "جمله را رسمی بگو، با Sie. کل جمله را بنویس.",
-    "instructionEN": "Say it formally, with Sie. Write the whole sentence.",
-    "correctAnswer": "Kommen Sie heute mit?"
-   },
-   "explanationAfterAnswerDE": "Bei 'Sie' steht das Verb in der Wir-Form: 'kommen'.",
-   "erklaerung": [
-    {
-     "fa": "با «Sie» فعل مثل حالت wir صرف می‌شود: «kommen».",
-     "en": "With 'Sie' the verb takes the same form as with 'wir': 'kommen'."
     }
    ]
   },
@@ -2145,6 +2270,116 @@
        "en": "after etwas"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ex-relwas-5",
+   "lessonSlug": "relativsaetze-was-wer-wo",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او زنگ زد که خیلی خوشحالم کرد)",
+   "promptEN": "Complete with the correct form. (Meaning: He called, which made me very happy)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat angerufen, ___ mich sehr gefreut hat.",
+    "correctAnswer": "was",
+    "alternatives": [
+     "das",
+     "welches"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er hat angerufen, was mich sehr gefreut hat.",
+   "erklaerung": [
+    {
+     "de": "Er hat angerufen, **was** mich sehr gefreut hat.",
+     "fa": "او زنگ زد که خیلی خوشحالم کرد.",
+     "en": "He called, which made me very happy."
+    }
+   ]
+  },
+  {
+   "id": "ex-relwas-6",
+   "lessonSlug": "relativsaetze-was-wer-wo",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او به وین می‌رود، جایی که خواهرش زندگی می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: She's moving to Vienna, where her sister lives)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie zieht nach Wien, ___ ihre Schwester wohnt.",
+    "correctAnswer": "wo",
+    "alternatives": [
+     "wohin",
+     "die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie zieht nach Wien, wo ihre Schwester wohnt.",
+   "erklaerung": [
+    {
+     "de": "Sie zieht nach Wien, **wo** ihre Schwester wohnt.",
+     "fa": "او به وین می‌رود، جایی که خواهرش زندگی می‌کند.",
+     "en": "She's moving to Vienna, where her sister lives."
+    }
+   ]
+  },
+  {
+   "id": "ex-relwas-7",
+   "lessonSlug": "relativsaetze-was-wer-wo",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "alles, …",
+      "right": "was"
+     },
+     {
+      "left": "… will, kann mitkommen.",
+      "right": "Wer"
+     },
+     {
+      "left": "nach Wien, … sie wohnt",
+      "right": "wo"
+     },
+     {
+      "left": "nichts, …",
+      "right": "was"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "alles, … – was · … will, kann mitkommen. – Wer · nach Wien, … sie wohnt – wo · nichts, … – was",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-relwas-8",
+   "lessonSlug": "relativsaetze-was-wer-wo",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Stadt ist klein. Ich wohne in der Stadt.",
+    "instructionDE": "Mach daraus einen Satz mit 'in der'. Beginne mit 'Die Stadt'. Schreib den ganzen Satz.",
+    "instructionFA": "با «in der» یک جمله بساز و با «Die Stadt» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make one sentence with 'in der'. Start with 'Die Stadt'. Write the whole sentence.",
+    "correctAnswer": "Die Stadt, in der ich wohne, ist klein."
+   },
+   "explanationAfterAnswerDE": "Die Stadt, in der ich wohne, ist klein.",
+   "erklaerung": [
+    {
+     "de": "Die Stadt, in der ich wohne, ist klein.",
+     "fa": "شهری که در آن زندگی می‌کنم کوچک است.",
+     "en": "The town I live in is small."
     }
    ]
   }

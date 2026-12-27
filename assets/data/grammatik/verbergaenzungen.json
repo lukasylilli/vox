@@ -10574,7 +10574,11 @@
     "ex-nvvwas-1",
     "ex-nvvwas-2",
     "ex-nvvwas-3",
-    "ex-nvvwas-4"
+    "ex-nvvwas-4",
+    "ex-nvvwas-5",
+    "ex-nvvwas-6",
+    "ex-nvvwas-7",
+    "ex-nvvwas-8"
    ]
   },
   {
@@ -10913,7 +10917,11 @@
     "ex-nvvhv-1",
     "ex-nvvhv-2",
     "ex-nvvhv-3",
-    "ex-nvvhv-4"
+    "ex-nvvhv-4",
+    "ex-nvvhv-5",
+    "ex-nvvhv-6",
+    "ex-nvvhv-7",
+    "ex-nvvhv-8"
    ]
   },
   {
@@ -11212,7 +11220,11 @@
     "ex-nvvart-1",
     "ex-nvvart-2",
     "ex-nvvart-3",
-    "ex-nvvart-4"
+    "ex-nvvart-4",
+    "ex-nvvart-5",
+    "ex-nvvart-6",
+    "ex-nvvart-7",
+    "ex-nvvart-8"
    ]
   },
   {
@@ -11437,7 +11449,11 @@
     "ex-nvvsatz-1",
     "ex-nvvsatz-2",
     "ex-nvvsatz-3",
-    "ex-nvvsatz-4"
+    "ex-nvvsatz-4",
+    "ex-nvvsatz-5",
+    "ex-nvvsatz-6",
+    "ex-nvvsatz-7",
+    "ex-nvvsatz-8"
    ]
   },
   {
@@ -11729,7 +11745,11 @@
     "ex-nvvfv-1",
     "ex-nvvfv-2",
     "ex-nvvfv-3",
-    "ex-nvvfv-4"
+    "ex-nvvfv-4",
+    "ex-nvvfv-5",
+    "ex-nvvfv-6",
+    "ex-nvvfv-7",
+    "ex-nvvfv-8"
    ]
   },
   {
@@ -11979,7 +11999,9 @@
     "ex-nvvst-3",
     "ex-nvvst-4",
     "ex-nvvst-5",
-    "ex-nvvst-6"
+    "ex-nvvst-6",
+    "ex-nvvst-7",
+    "ex-nvvst-8"
    ]
   },
   {
@@ -12287,7 +12309,11 @@
     "ex-nvvpr-1",
     "ex-nvvpr-2",
     "ex-nvvpr-3",
-    "ex-nvvpr-4"
+    "ex-nvvpr-4",
+    "ex-nvvpr-5",
+    "ex-nvvpr-6",
+    "ex-nvvpr-7",
+    "ex-nvvpr-8"
    ]
   },
   {
@@ -12534,7 +12560,11 @@
     "ex-nvvbd-1",
     "ex-nvvbd-2",
     "ex-nvvbd-3",
-    "ex-nvvbd-4"
+    "ex-nvvbd-4",
+    "ex-nvvbd-5",
+    "ex-nvvbd-6",
+    "ex-nvvbd-7",
+    "ex-nvvbd-8"
    ]
   },
   {
@@ -12806,7 +12836,11 @@
     "ex-nvvpas-1",
     "ex-nvvpas-2",
     "ex-nvvpas-3",
-    "ex-nvvpas-4"
+    "ex-nvvpas-4",
+    "ex-nvvpas-5",
+    "ex-nvvpas-6",
+    "ex-nvvpas-7",
+    "ex-nvvpas-8"
    ]
   },
   {
@@ -13077,7 +13111,11 @@
     "ex-nvvnom-1",
     "ex-nvvnom-2",
     "ex-nvvnom-3",
-    "ex-nvvnom-4"
+    "ex-nvvnom-4",
+    "ex-nvvnom-5",
+    "ex-nvvnom-6",
+    "ex-nvvnom-7",
+    "ex-nvvnom-8"
    ]
   },
   {
@@ -13347,7 +13385,11 @@
     "ex-nvvtf-1",
     "ex-nvvtf-2",
     "ex-nvvtf-3",
-    "ex-nvvtf-4"
+    "ex-nvvtf-4",
+    "ex-nvvtf-5",
+    "ex-nvvtf-6",
+    "ex-nvvtf-7",
+    "ex-nvvtf-8"
    ]
   }
  ],
@@ -21780,6 +21822,119 @@
    ]
   },
   {
+   "id": "ex-nvvwas-5",
+   "lessonSlug": "nvv-was-ist",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او یک سؤال جالب پرسید)",
+   "promptEN": "Complete with the correct form. (Meaning: She asked an interesting question)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ___ eine interessante Frage.",
+    "correctAnswer": "stellte",
+    "alternatives": [
+     "machte",
+     "nahm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie stellte eine interessante Frage.",
+   "erklaerung": [
+    {
+     "de": "Sie **stellte** eine interessante **Frage**.",
+     "fa": "او یک سؤال جالب پرسید.",
+     "en": "She asked an interesting question.",
+     "analyse": [
+      {
+       "de": "eine Frage stellen",
+       "fa": "پرسیدن؛ چیزی جایی گذاشته نمی‌شود",
+       "en": "to ask; nothing is put anywhere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvwas-6",
+   "lessonSlug": "nvv-was-ist",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فردا تصمیم می‌گیرم)",
+   "promptEN": "Complete with the correct form. (Meaning: I'll make a decision tomorrow)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ morgen eine Entscheidung.",
+    "correctAnswer": "treffe",
+    "alternatives": [
+     "mache",
+     "nehme"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich treffe morgen eine Entscheidung.",
+   "erklaerung": [
+    {
+     "de": "Ich **treffe** morgen **eine Entscheidung**.",
+     "fa": "فردا تصمیم می‌گیرم.",
+     "en": "I'll make a decision tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvwas-7",
+   "lessonSlug": "nvv-was-ist",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "eine Frage stellen",
+      "right": "fragen"
+     },
+     {
+      "left": "eine Entscheidung treffen",
+      "right": "entscheiden"
+     },
+     {
+      "left": "Bescheid geben",
+      "right": "informieren"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "eine Frage stellen – fragen · eine Entscheidung treffen – entscheiden · Bescheid geben – informieren",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvwas-8",
+   "lessonSlug": "nvv-was-ist",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich entscheide morgen.",
+    "instructionDE": "Sag es mit 'eine Entscheidung treffen'. Schreib den ganzen Satz.",
+    "instructionFA": "با «eine Entscheidung treffen» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'eine Entscheidung treffen'. Write the whole sentence.",
+    "correctAnswer": "Ich treffe morgen eine Entscheidung."
+   },
+   "explanationAfterAnswerDE": "Ich treffe morgen eine Entscheidung.",
+   "erklaerung": [
+    {
+     "de": "Ich treffe morgen eine Entscheidung.",
+     "fa": "فردا تصمیم می‌گیرم.",
+     "en": "I'll make a decision tomorrow."
+    }
+   ]
+  },
+  {
    "id": "ex-nvvhv-1",
    "lessonSlug": "nvv-haeufige-verben",
    "type": "multipleChoice",
@@ -21894,6 +22049,116 @@
        "en": "to make progress"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvhv-5",
+   "lessonSlug": "nvv-haeufige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تصمیم گرفته‌ای؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Have you made a decision yet?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du schon eine Entscheidung ___?",
+    "correctAnswer": "getroffen",
+    "alternatives": [
+     "gestellt",
+     "geführt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hast du schon eine Entscheidung getroffen?",
+   "erklaerung": [
+    {
+     "de": "Hast du schon eine **Entscheidung getroffen**?",
+     "fa": "تصمیم گرفته‌ای؟",
+     "en": "Have you made a decision yet?"
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvhv-6",
+   "lessonSlug": "nvv-haeufige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: رئیس با او گفت‌وگو می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: The boss is having a talk with him)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Chefin ___ ein Gespräch mit ihm.",
+    "correctAnswer": "führt",
+    "alternatives": [
+     "trifft",
+     "stellt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Chefin führt ein Gespräch mit ihm.",
+   "erklaerung": [
+    {
+     "de": "Die Chefin **führt** ein **Gespräch** mit ihm.",
+     "fa": "رئیس با او گفت‌وگو می‌کند.",
+     "en": "The boss is having a talk with him."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvhv-7",
+   "lessonSlug": "nvv-haeufige-verben",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Platz",
+      "right": "nehmen"
+     },
+     {
+      "left": "ein Gespräch",
+      "right": "führen"
+     },
+     {
+      "left": "Fortschritte",
+      "right": "machen"
+     },
+     {
+      "left": "eine Diagnose",
+      "right": "stellen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Platz – nehmen · ein Gespräch – führen · Fortschritte – machen · eine Diagnose – stellen",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvhv-8",
+   "lessonSlug": "nvv-haeufige-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Chefin spricht mit ihm.",
+    "instructionDE": "Sag es mit 'ein Gespräch führen'. Schreib den ganzen Satz.",
+    "instructionFA": "با «ein Gespräch führen» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'ein Gespräch führen'. Write the whole sentence.",
+    "correctAnswer": "Die Chefin führt ein Gespräch mit ihm."
+   },
+   "explanationAfterAnswerDE": "Die Chefin führt ein Gespräch mit ihm.",
+   "erklaerung": [
+    {
+     "de": "Die Chefin führt ein Gespräch mit ihm.",
+     "fa": "رئیس با او گفتگو می‌کند.",
+     "en": "The boss is having a talk with him."
     }
    ]
   },
@@ -22017,6 +22282,108 @@
    ]
   },
   {
+   "id": "ex-nvvart-5",
+   "lessonSlug": "nvv-artikel-negation",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: اتاق در اختیار شماست)",
+   "promptEN": "Complete with the correct form. (Meaning: The room is at your disposal)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Raum steht Ihnen ___ Verfügung.",
+    "correctAnswer": "zur",
+    "alternatives": [
+     "zu der",
+     "zum"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Raum steht Ihnen zur Verfügung.",
+   "erklaerung": [
+    {
+     "de": "Der Raum steht Ihnen **zur Verfügung**.",
+     "fa": "اتاق در اختیار شماست.",
+     "en": "The room is at your disposal."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvart-6",
+   "lessonSlug": "nvv-artikel-negation",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: هنوز وقتی تعیین نکرده‌ایم)",
+   "promptEN": "Complete with the correct form. (Meaning: We haven't made an appointment yet)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben noch ___ Termin vereinbart.",
+    "correctAnswer": "keinen",
+    "alternatives": [
+     "nicht",
+     "kein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir haben noch keinen Termin vereinbart.",
+   "erklaerung": [
+    {
+     "de": "Wir haben noch **keinen** Termin vereinbart.",
+     "fa": "هنوز وقتی تعیین نکرده‌ایم.",
+     "en": "We haven't made an appointment yet."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvart-7",
+   "lessonSlug": "nvv-artikel-negation",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: وزیر یک تصمیم مهم گرفت)",
+   "promptEN": "Form a correct sentence. (Meaning: The minister made an important decision)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Minister",
+     "Entscheidung",
+     "wichtige",
+     "traf",
+     "Der",
+     "eine"
+    ],
+    "correctSentence": "Der Minister traf eine wichtige Entscheidung."
+   },
+   "explanationAfterAnswerDE": "Der Minister traf eine wichtige Entscheidung.",
+   "erklaerung": [
+    {
+     "de": "Der Minister traf eine wichtige Entscheidung.",
+     "fa": "وزیر یک تصمیم مهم گرفت.",
+     "en": "The minister made an important decision."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvart-8",
+   "lessonSlug": "nvv-artikel-negation",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Vertrag tritt in Kraft.",
+    "instructionDE": "Verneine den Satz. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence negative. Write the whole sentence.",
+    "correctAnswer": "Der Vertrag tritt nicht in Kraft."
+   },
+   "explanationAfterAnswerDE": "Der Vertrag tritt nicht in Kraft.",
+   "erklaerung": [
+    {
+     "de": "Der Vertrag tritt nicht in Kraft.",
+     "fa": "قرارداد اجرایی نمی‌شود.",
+     "en": "The contract does not come into force."
+    }
+   ]
+  },
+  {
    "id": "ex-nvvsatz-1",
    "lessonSlug": "nvv-satzbau",
    "type": "multipleChoice",
@@ -22136,6 +22503,110 @@
    ]
   },
   {
+   "id": "ex-nvvsatz-5",
+   "lessonSlug": "nvv-satzbau",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: انتقادش را در نظر گرفتم)",
+   "promptEN": "Complete with the correct form. (Meaning: I took note of his criticism)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe seine Kritik zur Kenntnis ___.",
+    "correctAnswer": "genommen",
+    "alternatives": [
+     "nehmen",
+     "genehmigt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe seine Kritik zur Kenntnis genommen.",
+   "erklaerung": [
+    {
+     "de": "Ich habe seine Kritik **zur Kenntnis genommen**.",
+     "fa": "انتقادش را در نظر گرفتم.",
+     "en": "I took note of his criticism."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvsatz-6",
+   "lessonSlug": "nvv-satzbau",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: می‌دانم که نگران او هستی)",
+   "promptEN": "Complete with the correct form. (Meaning: I know that you're worried about him)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich weiß, dass du ___ Sorgen um ihn machst.",
+    "correctAnswer": "dir",
+    "alternatives": [
+     "dich",
+     "sich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich weiß, dass du dir Sorgen um ihn machst.",
+   "erklaerung": [
+    {
+     "de": "Ich weiß, dass du **dir** Sorgen um ihn machst.",
+     "fa": "می‌دانم که نگران او هستی.",
+     "en": "I know that you're worried about him."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvsatz-7",
+   "lessonSlug": "nvv-satzbau",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: مهم است که انتقاد را در نظر بگیریم)",
+   "promptEN": "Form a correct sentence. (Meaning: It's important to take note of criticism)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "zu",
+     "ist",
+     "Kritik",
+     "Kenntnis",
+     "Es",
+     "wichtig",
+     "nehmen",
+     "zur"
+    ],
+    "correctSentence": "Es ist wichtig, Kritik zur Kenntnis zu nehmen."
+   },
+   "explanationAfterAnswerDE": "Es ist wichtig, Kritik zur Kenntnis zu nehmen.",
+   "erklaerung": [
+    {
+     "de": "Es ist wichtig, Kritik zur Kenntnis zu nehmen.",
+     "fa": "مهم است که انتقاد را در نظر بگیریم.",
+     "en": "It's important to take note of criticism."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvsatz-8",
+   "lessonSlug": "nvv-satzbau",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich nehme seine Kritik zur Kenntnis.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect tense. Write the whole sentence.",
+    "correctAnswer": "Ich habe seine Kritik zur Kenntnis genommen."
+   },
+   "explanationAfterAnswerDE": "Ich habe seine Kritik zur Kenntnis genommen.",
+   "erklaerung": [
+    {
+     "de": "Ich habe seine Kritik zur Kenntnis genommen.",
+     "fa": "انتقادش را شنیده و در نظر گرفته‌ام.",
+     "en": "I have taken note of his criticism."
+    }
+   ]
+  },
+  {
    "id": "ex-nvvfv-1",
    "lessonSlug": "nvv-falsches-verb",
    "type": "multipleChoice",
@@ -22251,6 +22722,116 @@
        "en": "to take a photo"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvfv-5",
+   "lessonSlug": "nvv-falsches-verb",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: گرسنه‌ام)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm hungry)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ Hunger.",
+    "correctAnswer": "habe",
+    "alternatives": [
+     "bin",
+     "mache"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe Hunger.",
+   "erklaerung": [
+    {
+     "de": "Ich **habe** Hunger.",
+     "fa": "گرسنه‌ام.",
+     "en": "I'm hungry."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvfv-6",
+   "lessonSlug": "nvv-falsches-verb",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در اداره درخواست دادم)",
+   "promptEN": "Complete with the correct form. (Meaning: I submitted an application at the office)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe beim Amt einen Antrag ___.",
+    "correctAnswer": "gestellt",
+    "alternatives": [
+     "getroffen",
+     "gehalten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe beim Amt einen Antrag gestellt.",
+   "erklaerung": [
+    {
+     "de": "Ich habe beim Amt einen **Antrag gestellt**.",
+     "fa": "در اداره درخواست دادم.",
+     "en": "I submitted an application at the office."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvfv-7",
+   "lessonSlug": "nvv-falsches-verb",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "eine Rede",
+      "right": "halten"
+     },
+     {
+      "left": "einen Antrag beim Amt",
+      "right": "stellen"
+     },
+     {
+      "left": "eine Entscheidung",
+      "right": "treffen"
+     },
+     {
+      "left": "ein Foto",
+      "right": "machen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "eine Rede – halten · einen Antrag beim Amt – stellen · eine Entscheidung – treffen · ein Foto – machen",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvfv-8",
+   "lessonSlug": "nvv-falsches-verb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat eine Rede gemacht.",
+    "instructionDE": "Korrigiere das Verb. Schreib den ganzen Satz.",
+    "instructionFA": "فعل را درست کن. کل جمله را بنویس.",
+    "instructionEN": "Correct the verb. Write the whole sentence.",
+    "correctAnswer": "Er hat eine Rede gehalten."
+   },
+   "explanationAfterAnswerDE": "Er hat eine Rede gehalten.",
+   "erklaerung": [
+    {
+     "de": "Er hat eine Rede gehalten.",
+     "fa": "او سخنرانی کرد.",
+     "en": "He gave a speech."
     }
    ]
   },
@@ -22423,6 +23004,57 @@
    ]
   },
   {
+   "id": "ex-nvvst-7",
+   "lessonSlug": "nvv-stehen-stellen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: مشکل مطرح شد)",
+   "promptEN": "Form a correct sentence. (Meaning: The problem came up)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "zur",
+     "Problem",
+     "Sprache",
+     "Das",
+     "kam"
+    ],
+    "correctSentence": "Das Problem kam zur Sprache."
+   },
+   "explanationAfterAnswerDE": "Das Problem kam zur Sprache.",
+   "erklaerung": [
+    {
+     "de": "Das Problem kam zur Sprache.",
+     "fa": "مشکل مطرح شد.",
+     "en": "The problem came up."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvst-8",
+   "lessonSlug": "nvv-stehen-stellen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Schule stellt uns den Raum zur Verfügung.",
+    "instructionDE": "Sag es mit 'stehen'. Beginne mit 'Der Raum'. Schreib den ganzen Satz.",
+    "instructionFA": "با «stehen» بگو و با «Der Raum» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'stehen'. Start with 'Der Raum'. Write the whole sentence.",
+    "correctAnswer": "Der Raum steht uns zur Verfügung."
+   },
+   "explanationAfterAnswerDE": "Der Raum steht uns zur Verfügung.",
+   "erklaerung": [
+    {
+     "de": "Der Raum steht uns zur Verfügung.",
+     "fa": "اتاق در اختیار ماست.",
+     "en": "The room is available to us."
+    }
+   ]
+  },
+  {
    "id": "ex-nvvpr-1",
    "lessonSlug": "nvv-praepositionen",
    "type": "multipleChoice",
@@ -22539,6 +23171,116 @@
        "en": "with the accusative"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvpr-5",
+   "lessonSlug": "nvv-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او از برادرش در برابر انتقاد دفاع می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: She defends her brother against the criticism)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie nimmt ihren Bruder ___ der Kritik in Schutz.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "gegen",
+     "auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie nimmt ihren Bruder vor der Kritik in Schutz.",
+   "erklaerung": [
+    {
+     "de": "Sie **nimmt** ihren Bruder **vor** der Kritik **in Schutz**.",
+     "fa": "او از برادرش در برابر انتقاد دفاع می‌کند.",
+     "en": "She defends her brother against the criticism."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvpr-6",
+   "lessonSlug": "nvv-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به چه چیزی اشاره می‌کنی؟)",
+   "promptEN": "Complete with the correct form. (Meaning: What are you referring to?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ nimmst du Bezug?",
+    "correctAnswer": "Worauf",
+    "alternatives": [
+     "Woran",
+     "Worüber"
+    ]
+   },
+   "explanationAfterAnswerDE": "Worauf nimmst du Bezug?",
+   "erklaerung": [
+    {
+     "de": "**Worauf** nimmst du Bezug?",
+     "fa": "به چه چیزی اشاره می‌کنی؟",
+     "en": "What are you referring to?"
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvpr-7",
+   "lessonSlug": "nvv-praepositionen",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Achte auf die Präposition.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ به حرف اضافه دقت کن.",
+   "promptEN": "What goes together? Watch the preposition.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Rücksicht nehmen",
+      "right": "auf"
+     },
+     {
+      "left": "Kritik üben",
+      "right": "an"
+     },
+     {
+      "left": "sich Gedanken machen",
+      "right": "über"
+     },
+     {
+      "left": "in Schutz nehmen",
+      "right": "vor"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Rücksicht nehmen – auf · Kritik üben – an · sich Gedanken machen – über · in Schutz nehmen – vor",
+   "erklaerung": [
+    {
+     "fa": "هر ترکیب را همراه حرف اضافه‌اش حفظ کن.",
+     "en": "Learn each phrase together with its preposition."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvpr-8",
+   "lessonSlug": "nvv-praepositionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich kann dir helfen.",
+    "instructionDE": "Sag es mit 'Ich bin in der Lage'. Schreib den ganzen Satz.",
+    "instructionFA": "با «in der Lage» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'Ich bin in der Lage'. Write the whole sentence.",
+    "correctAnswer": "Ich bin in der Lage, dir zu helfen."
+   },
+   "explanationAfterAnswerDE": "Ich bin in der Lage, dir zu helfen.",
+   "erklaerung": [
+    {
+     "de": "Ich bin in der Lage, dir zu helfen.",
+     "fa": "می‌توانم کمکت کنم.",
+     "en": "I am able to help you."
     }
    ]
   },
@@ -22662,6 +23404,123 @@
    ]
   },
   {
+   "id": "ex-nvvbd-5",
+   "lessonSlug": "nvv-beginn-dauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خودت را به خطر می‌اندازی!)",
+   "promptEN": "Complete with the correct form. (Meaning: You're putting yourself in danger!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du ___ dich in Gefahr!",
+    "correctAnswer": "bringst",
+    "alternatives": [
+     "kommst",
+     "stehst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Du bringst dich in Gefahr!",
+   "erklaerung": [
+    {
+     "de": "Du **bringst** dich in Gefahr!",
+     "fa": "خودت را به خطر می‌اندازی!",
+     "en": "You're putting yourself in danger!",
+     "analyse": [
+      {
+       "de": "bringen",
+       "fa": "ایجاد، با مفعول",
+       "en": "causing, with an object"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvbd-6",
+   "lessonSlug": "nvv-beginn-dauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تکنسین دستگاه را راه می‌اندازد)",
+   "promptEN": "Complete with the correct form. (Meaning: The technician is starting up the machine)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Techniker ___ die Maschine in Betrieb.",
+    "correctAnswer": "nimmt",
+    "alternatives": [
+     "tritt",
+     "steht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Techniker nimmt die Maschine in Betrieb.",
+   "erklaerung": [
+    {
+     "de": "Der Techniker **nimmt** die Maschine **in Betrieb**.",
+     "fa": "تکنسین دستگاه را راه می‌اندازد.",
+     "en": "The technician is starting up the machine."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvbd-7",
+   "lessonSlug": "nvv-beginn-dauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "in Gefahr geraten",
+      "right": "Beginn"
+     },
+     {
+      "left": "in Gefahr sein",
+      "right": "Dauer"
+     },
+     {
+      "left": "in Kontakt treten",
+      "right": "Beginn"
+     },
+     {
+      "left": "in Kontakt stehen",
+      "right": "Dauer"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "in Gefahr geraten – Beginn · in Gefahr sein – Dauer · in Kontakt treten – Beginn · in Kontakt stehen – Dauer",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvbd-8",
+   "lessonSlug": "nvv-beginn-dauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Gesetz ist seit Mai in Kraft.",
+    "instructionDE": "Nenne den Beginn mit 'treten' im Perfekt und 'im Mai'. Schreib den ganzen Satz.",
+    "instructionFA": "شروعش را با «treten» در زمان Perfekt و با «im Mai» بگو. کل جمله را بنویس.",
+    "instructionEN": "Name the beginning with 'treten' in the perfect tense and 'im Mai'. Write the whole sentence.",
+    "correctAnswer": "Das Gesetz ist im Mai in Kraft getreten."
+   },
+   "explanationAfterAnswerDE": "Das Gesetz ist im Mai in Kraft getreten.",
+   "erklaerung": [
+    {
+     "de": "Das Gesetz ist im Mai in Kraft getreten.",
+     "fa": "قانون در ماه مه اجرایی شد.",
+     "en": "The law came into force in May."
+    }
+   ]
+  },
+  {
    "id": "ex-nvvpas-1",
    "lessonSlug": "nvv-passiv-bedeutung",
    "type": "multipleChoice",
@@ -22776,6 +23635,126 @@
        "en": "to be recognised"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvpas-5",
+   "lessonSlug": "nvv-passiv-bedeutung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کار او مورد تقدیر قرار گرفت)",
+   "promptEN": "Complete with the correct form. (Meaning: His work was recognised)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seine Arbeit ___ Anerkennung.",
+    "correctAnswer": "fand",
+    "alternatives": [
+     "nahm",
+     "kam"
+    ]
+   },
+   "explanationAfterAnswerDE": "Seine Arbeit fand Anerkennung.",
+   "erklaerung": [
+    {
+     "de": "Seine Arbeit **fand Anerkennung**.",
+     "fa": "کار او مورد تقدیر قرار گرفت.",
+     "en": "His work was recognised.",
+     "analyse": [
+      {
+       "de": "NVV",
+       "fa": "شکل معلوم",
+       "en": "active form"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvpas-6",
+   "lessonSlug": "nvv-passiv-bedeutung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این روش به کار گرفته شد)",
+   "promptEN": "Complete with the correct form. (Meaning: The method was applied)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Methode kam zur ___.",
+    "correctAnswer": "Anwendung",
+    "alternatives": [
+     "Anwenden",
+     "angewendet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Methode kam zur Anwendung.",
+   "erklaerung": [
+    {
+     "de": "Die Methode **kam zur Anwendung**.",
+     "fa": "این روش به کار گرفته شد.",
+     "en": "The method was applied.",
+     "analyse": [
+      {
+       "de": "kam",
+       "fa": "Präteritum، مثل wurde",
+       "en": "simple past, like wurde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvpas-7",
+   "lessonSlug": "nvv-passiv-bedeutung",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Anerkennung finden",
+      "right": "anerkannt werden"
+     },
+     {
+      "left": "zum Einsatz kommen",
+      "right": "eingesetzt werden"
+     },
+     {
+      "left": "zur Anwendung kommen",
+      "right": "angewendet werden"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Anerkennung finden – anerkannt werden · zum Einsatz kommen – eingesetzt werden · zur Anwendung kommen – angewendet werden",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvpas-8",
+   "lessonSlug": "nvv-passiv-bedeutung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Hier werden Roboter eingesetzt.",
+    "instructionDE": "Sag es mit 'zum Einsatz kommen'. Schreib den ganzen Satz.",
+    "instructionFA": "با «zum Einsatz kommen» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'zum Einsatz kommen'. Write the whole sentence.",
+    "correctAnswer": "Hier kommen Roboter zum Einsatz."
+   },
+   "explanationAfterAnswerDE": "Hier kommen Roboter zum Einsatz.",
+   "erklaerung": [
+    {
+     "de": "Hier kommen Roboter zum Einsatz.",
+     "fa": "اینجا از ربات استفاده می‌شود.",
+     "en": "Robots are used here."
     }
    ]
   },
@@ -22899,6 +23878,116 @@
    ]
   },
   {
+   "id": "ex-nvvnom-5",
+   "lessonSlug": "nvv-nominalstil",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: مطبوعات به‌شدت از وزیر انتقاد کردند)",
+   "promptEN": "Complete with the correct form. (Meaning: The press sharply criticised the minister)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Presse ___ scharfe Kritik an dem Minister.",
+    "correctAnswer": "übte",
+    "alternatives": [
+     "machte",
+     "stellte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Presse übte scharfe Kritik an dem Minister.",
+   "erklaerung": [
+    {
+     "de": "Die Presse **übte** scharfe **Kritik an** dem Minister.",
+     "fa": "مطبوعات به‌شدت از وزیر انتقاد کردند.",
+     "en": "The press sharply criticised the minister."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvnom-6",
+   "lessonSlug": "nvv-nominalstil",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: مدت زیادی مذاکره کردیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We negotiated for a long time)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben lange Verhandlungen ___.",
+    "correctAnswer": "geführt",
+    "alternatives": [
+     "getroffen",
+     "gestellt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir haben lange Verhandlungen geführt.",
+   "erklaerung": [
+    {
+     "de": "Wir haben lange **Verhandlungen geführt**.",
+     "fa": "مدت زیادی مذاکره کردیم.",
+     "en": "We negotiated for a long time."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvnom-7",
+   "lessonSlug": "nvv-nominalstil",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Kritik üben",
+      "right": "kritisieren"
+     },
+     {
+      "left": "Verhandlungen führen",
+      "right": "verhandeln"
+     },
+     {
+      "left": "Hilfe leisten",
+      "right": "helfen"
+     },
+     {
+      "left": "eine Entscheidung treffen",
+      "right": "entscheiden"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Kritik üben – kritisieren · Verhandlungen führen – verhandeln · Hilfe leisten – helfen · eine Entscheidung treffen – entscheiden",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvnom-8",
+   "lessonSlug": "nvv-nominalstil",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben schnell entschieden.",
+    "instructionDE": "Sag es mit 'eine schnelle Entscheidung'. Schreib den ganzen Satz.",
+    "instructionFA": "با «eine schnelle Entscheidung» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'eine schnelle Entscheidung'. Write the whole sentence.",
+    "correctAnswer": "Wir haben eine schnelle Entscheidung getroffen."
+   },
+   "explanationAfterAnswerDE": "Wir haben eine schnelle Entscheidung getroffen.",
+   "erklaerung": [
+    {
+     "de": "Wir haben eine schnelle Entscheidung getroffen.",
+     "fa": "تصمیم سریعی گرفتیم.",
+     "en": "We made a quick decision."
+    }
+   ]
+  },
+  {
    "id": "ex-nvvtf-1",
    "lessonSlug": "nvv-typische-fehler",
    "type": "multipleChoice",
@@ -23013,6 +24102,111 @@
        "en": "to keep a promise"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvtf-5",
+   "lessonSlug": "nvv-typische-fehler",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او از طرح انتقاد می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: He criticises the plan)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er übt Kritik an ___ Plan.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er übt Kritik an dem Plan.",
+   "erklaerung": [
+    {
+     "de": "Er übt Kritik an **dem** Plan.",
+     "fa": "او از طرح انتقاد می‌کند.",
+     "en": "He criticises the plan."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvtf-6",
+   "lessonSlug": "nvv-typische-fehler",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: مدت زیادی بحث کردیم و بعد تصمیم گرفتیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We discussed it for a long time and then made a decision)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben lange diskutiert und dann eine Entscheidung ___.",
+    "correctAnswer": "getroffen",
+    "alternatives": [
+     "gemacht",
+     "genommen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir haben lange diskutiert und dann eine Entscheidung getroffen.",
+   "erklaerung": [
+    {
+     "de": "Wir haben lange **diskutiert** und dann eine **Entscheidung getroffen**.",
+     "fa": "مدت زیادی بحث کردیم و بعد تصمیم گرفتیم.",
+     "en": "We discussed it for a long time and then made a decision."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvtf-7",
+   "lessonSlug": "nvv-typische-fehler",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: او از همکارش در برابر رئیس دفاع کرد)",
+   "promptEN": "Form a correct sentence. (Meaning: He defended his colleague against the boss)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "in",
+     "nahm",
+     "dem",
+     "Kollegin",
+     "Chef",
+     "Schutz",
+     "vor",
+     "seine",
+     "Er"
+    ],
+    "correctSentence": "Er nahm seine Kollegin vor dem Chef in Schutz."
+   },
+   "explanationAfterAnswerDE": "Er nahm seine Kollegin vor dem Chef in Schutz.",
+   "erklaerung": [
+    {
+     "de": "Er nahm seine Kollegin vor dem Chef in Schutz.",
+     "fa": "او از همکارش در برابر رئیس دفاع کرد.",
+     "en": "He defended his colleague against the boss."
+    }
+   ]
+  },
+  {
+   "id": "ex-nvvtf-8",
+   "lessonSlug": "nvv-typische-fehler",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin Angst.",
+    "instructionDE": "Korrigiere das Verb. Schreib den ganzen Satz.",
+    "instructionFA": "فعل را درست کن. کل جمله را بنویس.",
+    "instructionEN": "Correct the verb. Write the whole sentence.",
+    "correctAnswer": "Ich habe Angst."
+   },
+   "explanationAfterAnswerDE": "Ich habe Angst.",
+   "erklaerung": [
+    {
+     "de": "Ich habe Angst.",
+     "fa": "می‌ترسم.",
+     "en": "I am afraid."
     }
    ]
   }

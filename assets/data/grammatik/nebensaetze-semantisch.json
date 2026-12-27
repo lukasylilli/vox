@@ -216,7 +216,9 @@
     "ex-kausal-3",
     "ex-kausal-4",
     "ex-kausal-5",
-    "ex-kausal-6"
+    "ex-kausal-6",
+    "ex-kausal-7",
+    "ex-kausal-8"
    ]
   },
   {
@@ -488,7 +490,11 @@
     "ex-konzess-1",
     "ex-konzess-2",
     "ex-konzess-3",
-    "ex-konzess-4"
+    "ex-konzess-4",
+    "ex-konzess-5",
+    "ex-konzess-6",
+    "ex-konzess-7",
+    "ex-konzess-8"
    ]
   },
   {
@@ -726,7 +732,11 @@
     "ex-final-1",
     "ex-final-2",
     "ex-final-3",
-    "ex-final-4"
+    "ex-final-4",
+    "ex-final-5",
+    "ex-final-6",
+    "ex-final-7",
+    "ex-final-8"
    ]
   },
   {
@@ -969,7 +979,11 @@
     "ex-advers-1",
     "ex-advers-2",
     "ex-advers-3",
-    "ex-advers-4"
+    "ex-advers-4",
+    "ex-advers-5",
+    "ex-advers-6",
+    "ex-advers-7",
+    "ex-advers-8"
    ]
   },
   {
@@ -1180,7 +1194,11 @@
     "ex-modalsatz-1",
     "ex-modalsatz-2",
     "ex-modalsatz-3",
-    "ex-modalsatz-4"
+    "ex-modalsatz-4",
+    "ex-modalsatz-5",
+    "ex-modalsatz-6",
+    "ex-modalsatz-7",
+    "ex-modalsatz-8"
    ]
   },
   {
@@ -1392,7 +1410,10 @@
     "ex-konditional-2",
     "ex-konditional-3",
     "ex-konditional-4",
-    "ex-konditional-5"
+    "ex-konditional-5",
+    "ex-konditional-6",
+    "ex-konditional-7",
+    "ex-konditional-8"
    ]
   },
   {
@@ -1647,7 +1668,11 @@
     "ex-konsekut-1",
     "ex-konsekut-2",
     "ex-konsekut-3",
-    "ex-konsekut-4"
+    "ex-konsekut-4",
+    "ex-konsekut-5",
+    "ex-konsekut-6",
+    "ex-konsekut-7",
+    "ex-konsekut-8"
    ]
   },
   {
@@ -1871,7 +1896,11 @@
     "ex-ohnestatt-1",
     "ex-ohnestatt-2",
     "ex-ohnestatt-3",
-    "ex-ohnestatt-4"
+    "ex-ohnestatt-4",
+    "ex-ohnestatt-5",
+    "ex-ohnestatt-6",
+    "ex-ohnestatt-7",
+    "ex-ohnestatt-8"
    ]
   },
   {
@@ -2146,7 +2175,11 @@
     "ex-grundv-1",
     "ex-grundv-2",
     "ex-grundv-3",
-    "ex-grundv-4"
+    "ex-grundv-4",
+    "ex-grundv-5",
+    "ex-grundv-6",
+    "ex-grundv-7",
+    "ex-grundv-8"
    ]
   },
   {
@@ -2454,7 +2487,11 @@
     "ex-praepst-1",
     "ex-praepst-2",
     "ex-praepst-3",
-    "ex-praepst-4"
+    "ex-praepst-4",
+    "ex-praepst-5",
+    "ex-praepst-6",
+    "ex-praepst-7",
+    "ex-praepst-8"
    ]
   },
   {
@@ -2727,7 +2764,11 @@
     "ex-falls-1",
     "ex-falls-2",
     "ex-falls-3",
-    "ex-falls-4"
+    "ex-falls-4",
+    "ex-falls-5",
+    "ex-falls-6",
+    "ex-falls-7",
+    "ex-falls-8"
    ]
   }
  ],
@@ -2835,6 +2876,117 @@
    ]
   },
   {
+   "id": "ex-kausal-5",
+   "lessonSlug": "kausalsaetze",
+   "type": "multipleChoice",
+   "promptDE": "Ich bleibe zu Hause, weil ___.",
+   "promptFA": "خانه می‌مانم، چون بیمارم. کدام درست است؟",
+   "promptEN": "I'm staying at home because I'm ill. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ich krank bin",
+     "ich bin krank",
+     "bin ich krank"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "weil",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "weil",
+       "fa": "فعل آخر می‌آید",
+       "en": "the verb goes to the end"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-kausal-6",
+   "lessonSlug": "kausalsaetze",
+   "type": "multipleChoice",
+   "promptDE": "Ich bleibe zu Hause, denn ___.",
+   "promptFA": "خانه می‌مانم، چون بیمارم. کدام درست است؟",
+   "promptEN": "I'm staying at home, because I'm ill. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ich bin krank",
+     "ich krank bin",
+     "bin ich krank"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "denn",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "denn",
+       "fa": "ترتیب عادی جمله",
+       "en": "normal word order"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-kausal-7",
+   "lessonSlug": "kausalsaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: چون باران می‌بارد، با اتوبوس می‌رویم)",
+   "promptEN": "Form a correct sentence. (Meaning: As it is raining, we're taking the bus)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "es",
+     "Bus",
+     "regnet",
+     "den",
+     "wir",
+     "Da",
+     "nehmen"
+    ],
+    "correctSentence": "Da es regnet, nehmen wir den Bus."
+   },
+   "explanationAfterAnswerDE": "Da es regnet, nehmen wir den Bus.",
+   "erklaerung": [
+    {
+     "de": "Da es regnet, nehmen wir den Bus.",
+     "fa": "چون باران می‌بارد، با اتوبوس می‌رویم.",
+     "en": "As it is raining, we're taking the bus."
+    }
+   ]
+  },
+  {
+   "id": "ex-kausal-8",
+   "lessonSlug": "kausalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bleibe zu Hause, denn ich bin krank.",
+    "instructionDE": "Sag es mit 'weil'. Schreib den ganzen Satz.",
+    "instructionFA": "با «weil» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'weil'. Write the whole sentence.",
+    "correctAnswer": "Ich bleibe zu Hause, weil ich krank bin."
+   },
+   "explanationAfterAnswerDE": "Ich bleibe zu Hause, weil ich krank bin.",
+   "erklaerung": [
+    {
+     "de": "Ich bleibe zu Hause, weil ich krank bin.",
+     "fa": "خانه می‌مانم، چون مریضم.",
+     "en": "I'm staying at home because I'm ill."
+    }
+   ]
+  },
+  {
    "id": "ex-konzess-1",
    "lessonSlug": "konzessivsaetze",
    "type": "multipleChoice",
@@ -2930,6 +3082,123 @@
     {
      "fa": "فعل در انتهای جملهٔ پیرو با «obwohl» می‌آید.",
      "en": "The verb goes at the end of the 'obwohl' clause."
+    }
+   ]
+  },
+  {
+   "id": "ex-konzess-5",
+   "lessonSlug": "konzessivsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: با وجود خستگی‌اش به کار ادامه می‌دهد)",
+   "promptEN": "Complete with the correct form. (Meaning: Despite his tiredness he goes on working)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ seiner Müdigkeit arbeitet er weiter.",
+    "correctAnswer": "Trotz",
+    "alternatives": [
+     "Obwohl",
+     "Trotzdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trotz seiner Müdigkeit arbeitet er weiter.",
+   "erklaerung": [
+    {
+     "de": "**Trotz seiner Müdigkeit** arbeitet er weiter.",
+     "fa": "با وجود خستگی‌اش به کار ادامه می‌دهد.",
+     "en": "Despite his tiredness he goes on working.",
+     "analyse": [
+      {
+       "de": "trotz",
+       "fa": "با اسم در Genitiv",
+       "en": "with a noun in the genitive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konzess-6",
+   "lessonSlug": "konzessivsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: می‌آیم، حتی اگر دیر شود)",
+   "promptEN": "Complete with the correct form. (Meaning: I'll come even if it gets late)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich komme, auch ___ es spät wird.",
+    "correctAnswer": "wenn",
+    "alternatives": [
+     "als",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich komme, auch wenn es spät wird.",
+   "erklaerung": [
+    {
+     "de": "Ich komme, **auch wenn** es spät **wird**.",
+     "fa": "می‌آیم، حتی اگر دیر شود.",
+     "en": "I'll come even if it gets late."
+    }
+   ]
+  },
+  {
+   "id": "ex-konzess-7",
+   "lessonSlug": "konzessivsaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: با اینکه خسته است، به کار ادامه می‌دهد)",
+   "promptEN": "Form a correct sentence. (Meaning: Although he is tired, he goes on working)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Obwohl",
+     "er",
+     "er",
+     "ist",
+     "weiter",
+     "arbeitet",
+     "müde"
+    ],
+    "correctSentence": "Obwohl er müde ist, arbeitet er weiter."
+   },
+   "explanationAfterAnswerDE": "Obwohl er müde ist, arbeitet er weiter.",
+   "erklaerung": [
+    {
+     "de": "Obwohl er müde ist, arbeitet er weiter.",
+     "fa": "با اینکه خسته است، به کار ادامه می‌دهد.",
+     "en": "Although he is tired, he goes on working.",
+     "analyse": [
+      {
+       "de": "obwohl",
+       "fa": "قبل از مانع، فعل آخر",
+       "en": "before the obstacle, verb at the end"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konzess-8",
+   "lessonSlug": "konzessivsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er ist müde, trotzdem arbeitet er weiter.",
+    "instructionDE": "Sag es mit 'obwohl'. Beginne mit 'Obwohl'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Obwohl» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Obwohl'. Write the whole sentence.",
+    "correctAnswer": "Obwohl er müde ist, arbeitet er weiter."
+   },
+   "explanationAfterAnswerDE": "Obwohl er müde ist, arbeitet er weiter.",
+   "erklaerung": [
+    {
+     "de": "Obwohl er müde ist, arbeitet er weiter.",
+     "fa": "با اینکه خسته است، به کار ادامه می‌دهد.",
+     "en": "Although he is tired, he goes on working."
     }
    ]
   },
@@ -3030,6 +3299,139 @@
     {
      "fa": "«damit» + فاعل + ... + فعل در انتها.",
      "en": "'damit' + subject + ... + verb at the end."
+    }
+   ]
+  },
+  {
+   "id": "ex-final-5",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: آهسته حرف می‌زنم تا حرفم را بفهمی)",
+   "promptEN": "Complete with the correct form. (Meaning: I speak slowly so that you understand me)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich spreche langsam, ___ du mich verstehst.",
+    "correctAnswer": "damit",
+    "alternatives": [
+     "um",
+     "weil"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich spreche langsam, damit du mich verstehst.",
+   "erklaerung": [
+    {
+     "de": "Ich spreche langsam, **damit** du mich **verstehst**.",
+     "fa": "آهسته حرف می‌زنم تا حرفم را بفهمی.",
+     "en": "I speak slowly so that you understand me.",
+     "analyse": [
+      {
+       "de": "damit",
+       "fa": "دو فاعل: ich و du",
+       "en": "two subjects: ich and du"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-final-6",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: الان می‌روم بخوابم تا زود بیدار شوم)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm going to bed now in order to get up early)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich gehe jetzt schlafen, um früh ___.",
+    "correctAnswer": "aufzustehen",
+    "alternatives": [
+     "aufstehen",
+     "zu aufstehen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich gehe jetzt schlafen, um früh aufzustehen.",
+   "erklaerung": [
+    {
+     "de": "Ich gehe jetzt schlafen, um früh **aufzustehen**.",
+     "fa": "الان می‌روم بخوابم تا زود بیدار شوم.",
+     "en": "I'm going to bed now in order to get up early.",
+     "analyse": [
+      {
+       "de": "aufzustehen",
+       "fa": "auf + zu + stehen",
+       "en": "auf + zu + stehen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-final-7",
+   "lessonSlug": "finalsaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: آلمانی یاد می‌گیرم تا در اتریش کار کنم)",
+   "promptEN": "Form a correct sentence. (Meaning: I am learning German in order to work in Austria)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Ich",
+     "um",
+     "arbeiten",
+     "in",
+     "zu",
+     "Österreich",
+     "Deutsch",
+     "lerne"
+    ],
+    "correctSentence": "Ich lerne Deutsch, um in Österreich zu arbeiten."
+   },
+   "explanationAfterAnswerDE": "Ich lerne Deutsch, um in Österreich zu arbeiten.",
+   "erklaerung": [
+    {
+     "de": "Ich lerne Deutsch, um in Österreich zu arbeiten.",
+     "fa": "آلمانی یاد می‌گیرم تا در اتریش کار کنم.",
+     "en": "I am learning German in order to work in Austria.",
+     "analyse": [
+      {
+       "de": "um … zu",
+       "fa": "فاعل یکی است: ich",
+       "en": "same subject: ich"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-final-8",
+   "lessonSlug": "finalsaetze",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "um … zu",
+      "right": "gleiches Subjekt"
+     },
+     {
+      "left": "damit",
+      "right": "zwei Subjekte"
+     },
+     {
+      "left": "weil",
+      "right": "Grund"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "um … zu – gleiches Subjekt · damit – zwei Subjekte · weil – Grund",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
     }
    ]
   },
@@ -3142,6 +3544,109 @@
    ]
   },
   {
+   "id": "ex-advers-5",
+   "lessonSlug": "adversativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او درس نمی‌خواند. به‌جایش فوتبال بازی می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: He isn't studying. Instead he is playing football)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er lernt nicht. ___ spielt er Fußball.",
+    "correctAnswer": "Stattdessen",
+    "alternatives": [
+     "Wohingegen",
+     "Während"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er lernt nicht. Stattdessen spielt er Fußball.",
+   "erklaerung": [
+    {
+     "de": "Er lernt nicht. **Stattdessen spielt** er Fußball.",
+     "fa": "او درس نمی‌خواند. به‌جایش فوتبال بازی می‌کند.",
+     "en": "He isn't studying. Instead he is playing football."
+    }
+   ]
+  },
+  {
+   "id": "ex-advers-6",
+   "lessonSlug": "adversativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به‌جای آشپزی، پیتزا سفارش می‌دهیم)",
+   "promptEN": "Complete with the correct form. (Meaning: Instead of cooking, we order pizza)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Statt zu ___, bestellen wir Pizza.",
+    "correctAnswer": "kochen",
+    "alternatives": [
+     "gekocht",
+     "kocht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Statt zu kochen, bestellen wir Pizza.",
+   "erklaerung": [
+    {
+     "de": "**Statt zu kochen**, bestellen wir Pizza.",
+     "fa": "به‌جای آشپزی، پیتزا سفارش می‌دهیم.",
+     "en": "Instead of cooking, we order pizza."
+    }
+   ]
+  },
+  {
+   "id": "ex-advers-7",
+   "lessonSlug": "adversativsaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: به‌جای ماشین، دوچرخه می‌خرد)",
+   "promptEN": "Form a correct sentence. (Meaning: She is buying a bicycle instead of a car)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Fahrrad",
+     "Autos",
+     "sie",
+     "ein",
+     "eines",
+     "Statt",
+     "kauft"
+    ],
+    "correctSentence": "Statt eines Autos kauft sie ein Fahrrad."
+   },
+   "explanationAfterAnswerDE": "Statt eines Autos kauft sie ein Fahrrad.",
+   "erklaerung": [
+    {
+     "de": "Statt eines Autos kauft sie ein Fahrrad.",
+     "fa": "به‌جای ماشین، دوچرخه می‌خرد.",
+     "en": "She is buying a bicycle instead of a car."
+    }
+   ]
+  },
+  {
+   "id": "ex-advers-8",
+   "lessonSlug": "adversativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Anna liebt den Sommer, aber ihr Mann mag den Winter.",
+    "instructionDE": "Sag es mit 'während'. Beginne mit 'Während'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Während» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Während'. Write the whole sentence.",
+    "correctAnswer": "Während Anna den Sommer liebt, mag ihr Mann den Winter."
+   },
+   "explanationAfterAnswerDE": "Während Anna den Sommer liebt, mag ihr Mann den Winter.",
+   "erklaerung": [
+    {
+     "de": "Während Anna den Sommer liebt, mag ihr Mann den Winter.",
+     "fa": "آنا تابستان را دوست دارد، در حالی که شوهرش زمستان را.",
+     "en": "While Anna loves the summer, her husband likes the winter."
+    }
+   ]
+  },
+  {
    "id": "ex-modalsatz-1",
    "lessonSlug": "modalsaetze",
    "type": "multipleChoice",
@@ -3239,6 +3744,110 @@
     {
      "fa": "فعل در انتهای جملهٔ «ohne dass» می‌آید.",
      "en": "The verb goes at the end of the 'ohne dass' clause."
+    }
+   ]
+  },
+  {
+   "id": "ex-modalsatz-5",
+   "lessonSlug": "modalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به این خاطر که قطار لغو شد، دیر رسیدم)",
+   "promptEN": "Complete with the correct form. (Meaning: Because the train was cancelled, I was late)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___, dass der Zug ausfiel, kam ich zu spät.",
+    "correctAnswer": "Dadurch",
+    "alternatives": [
+     "Sodass",
+     "Indem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dadurch, dass der Zug ausfiel, kam ich zu spät.",
+   "erklaerung": [
+    {
+     "de": "**Dadurch, dass** der Zug ausfiel, kam ich zu spät.",
+     "fa": "به این خاطر که قطار لغو شد، دیر رسیدم.",
+     "en": "Because the train was cancelled, I was late."
+    }
+   ]
+  },
+  {
+   "id": "ex-modalsatz-6",
+   "lessonSlug": "modalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: طوری رفتار می‌کند که انگار مریض است)",
+   "promptEN": "Complete with the correct form. (Meaning: He acts as if he were ill)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er tut so, als ob er krank ___.",
+    "correctAnswer": "wäre",
+    "alternatives": [
+     "sein",
+     "war"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er tut so, als ob er krank wäre.",
+   "erklaerung": [
+    {
+     "de": "Er tut so, **als ob** er krank **wäre**.",
+     "fa": "طوری رفتار می‌کند که انگار مریض است.",
+     "en": "He acts as if he were ill."
+    }
+   ]
+  },
+  {
+   "id": "ex-modalsatz-7",
+   "lessonSlug": "modalsaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: کلمه‌ها را با تکرار زیاد یاد می‌گیریم)",
+   "promptEN": "Form a correct sentence. (Meaning: You learn words by repeating them often)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Wörter",
+     "Man",
+     "indem",
+     "sie",
+     "wiederholt",
+     "oft",
+     "man",
+     "lernt"
+    ],
+    "correctSentence": "Man lernt Wörter, indem man sie oft wiederholt."
+   },
+   "explanationAfterAnswerDE": "Man lernt Wörter, indem man sie oft wiederholt.",
+   "erklaerung": [
+    {
+     "de": "Man lernt Wörter, indem man sie oft wiederholt.",
+     "fa": "کلمه‌ها را با تکرار زیاد یاد می‌گیریم.",
+     "en": "You learn words by repeating them often."
+    }
+   ]
+  },
+  {
+   "id": "ex-modalsatz-8",
+   "lessonSlug": "modalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er ging. Er sagte kein Wort.",
+    "instructionDE": "Verbinde beide Sätze mit 'ohne' und 'zu'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با «ohne» و «zu» به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with 'ohne' and 'zu'. Write the whole sentence.",
+    "correctAnswer": "Er ging, ohne ein Wort zu sagen."
+   },
+   "explanationAfterAnswerDE": "Er ging, ohne ein Wort zu sagen.",
+   "erklaerung": [
+    {
+     "de": "Er ging, ohne ein Wort zu sagen.",
+     "fa": "بدون اینکه کلمه‌ای بگوید رفت.",
+     "en": "He left without saying a word."
     }
    ]
   },
@@ -3345,6 +3954,130 @@
    ]
   },
   {
+   "id": "ex-konditional-5",
+   "lessonSlug": "konditionalsaetze",
+   "type": "multipleChoice",
+   "promptDE": "___ ich morgen Zeit habe, rufe ich dich an.",
+   "promptFA": "اگر فردا وقت داشته باشم، به تو زنگ می‌زنم. کدام درست است؟",
+   "promptEN": "If I have time tomorrow, I'll call you. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wenn",
+     "Als",
+     "Ob"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "wenn",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wenn",
+       "fa": "آینده و شرط",
+       "en": "future and condition"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konditional-6",
+   "lessonSlug": "konditionalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: اگر وقت داشته باشم، می‌آیم)",
+   "promptEN": "Complete with the correct form. (Meaning: If I have time, I'll come)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn ich Zeit habe, ___ ich.",
+    "correctAnswer": "komme",
+    "alternatives": [
+     "kommt",
+     "gekommen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wenn ich Zeit habe, komme ich.",
+   "erklaerung": [
+    {
+     "de": "Wenn ich Zeit habe, **komme** ich.",
+     "fa": "اگر وقت داشته باشم، می‌آیم.",
+     "en": "If I have time, I'll come."
+    }
+   ]
+  },
+  {
+   "id": "ex-konditional-7",
+   "lessonSlug": "konditionalsaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: اگر در لاتاری برنده شوم، خانه می‌خرم)",
+   "promptEN": "Form a correct sentence. (Meaning: If I win the lottery, I'll buy a house)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Wenn",
+     "im",
+     "ich",
+     "Haus",
+     "ein",
+     "Lotto",
+     "gewinne",
+     "kaufe",
+     "ich"
+    ],
+    "correctSentence": "Wenn ich im Lotto gewinne, kaufe ich ein Haus."
+   },
+   "explanationAfterAnswerDE": "Wenn ich im Lotto gewinne, kaufe ich ein Haus.",
+   "erklaerung": [
+    {
+     "de": "Wenn ich im Lotto gewinne, kaufe ich ein Haus.",
+     "fa": "اگر در لاتاری برنده شوم، خانه می‌خرم.",
+     "en": "If I win the lottery, I'll buy a house.",
+     "analyse": [
+      {
+       "de": "wenn",
+       "fa": "نامعلوم: شرط",
+       "en": "open: condition"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konditional-8",
+   "lessonSlug": "konditionalsaetze",
+   "type": "matching",
+   "promptDE": "Was folgt auf das Redemittel? Ordne zu.",
+   "promptFA": "بعد از هر ردمیتل چه می‌آید؟ وصل کن.",
+   "promptEN": "What follows the phrase? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wenn du Hilfe brauchst, …",
+      "right": "ruf mich an!"
+     },
+     {
+      "left": "Wenn es regnet, …",
+      "right": "bleiben wir zu Hause."
+     },
+     {
+      "left": "Wenn du müde bist, …",
+      "right": "geh ins Bett!"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wenn du Hilfe brauchst, … – ruf mich an! · Wenn es regnet, … – bleiben wir zu Hause. · Wenn du müde bist, … – geh ins Bett!",
+   "erklaerung": [
+    {
+     "fa": "هر ردمیتل را همراه ادامه‌اش حفظ کن.",
+     "en": "Learn each phrase together with what follows it."
+    }
+   ]
+  },
+  {
    "id": "ex-konsekut-1",
    "lessonSlug": "konsekutivsaetze",
    "type": "multipleChoice",
@@ -3446,89 +4179,106 @@
    ]
   },
   {
-   "id": "ex-kausal-5",
-   "lessonSlug": "kausalsaetze",
-   "type": "multipleChoice",
-   "promptDE": "Ich bleibe zu Hause, weil ___.",
-   "promptFA": "خانه می‌مانم، چون بیمارم. کدام درست است؟",
-   "promptEN": "I'm staying at home because I'm ill. Which one is correct?",
+   "id": "ex-konsekut-5",
+   "lessonSlug": "konsekutivsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: آن‌قدر خسته بود که فوراً خوابش برد)",
+   "promptEN": "Complete with the correct form. (Meaning: He was so tired that he fell asleep at once)",
    "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "ich krank bin",
-     "ich bin krank",
-     "bin ich krank"
-    ],
-    "correctIndex": 0
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er war ___ müde, dass er sofort einschlief.",
+    "correctAnswer": "so",
+    "alternatives": [
+     "sodass",
+     "solche"
+    ]
    },
-   "explanationAfterAnswerDE": "weil",
+   "explanationAfterAnswerDE": "Er war so müde, dass er sofort einschlief.",
    "erklaerung": [
     {
-     "analyse": [
-      {
-       "de": "weil",
-       "fa": "فعل آخر می‌آید",
-       "en": "the verb goes to the end"
-      }
-     ]
+     "de": "Er war **so** müde, **dass** er sofort einschlief.",
+     "fa": "آن‌قدر خسته بود که فوراً خوابش برد.",
+     "en": "He was so tired that he fell asleep at once."
     }
    ]
   },
   {
-   "id": "ex-kausal-6",
-   "lessonSlug": "kausalsaetze",
-   "type": "multipleChoice",
-   "promptDE": "Ich bleibe zu Hause, denn ___.",
-   "promptFA": "خانه می‌مانم، چون بیمارم. کدام درست است؟",
-   "promptEN": "I'm staying at home, because I'm ill. Which one is correct?",
+   "id": "ex-konsekut-6",
+   "lessonSlug": "konsekutivsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: هزینه‌ها بالا می‌روند. در نتیجه باید صرفه‌جویی کنیم)",
+   "promptEN": "Complete with the correct form. (Meaning: Costs are rising. Consequently we have to save)",
    "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "ich bin krank",
-     "ich krank bin",
-     "bin ich krank"
-    ],
-    "correctIndex": 0
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kosten steigen. ___ müssen wir sparen.",
+    "correctAnswer": "Folglich",
+    "alternatives": [
+     "Sodass",
+     "Weil"
+    ]
    },
-   "explanationAfterAnswerDE": "denn",
+   "explanationAfterAnswerDE": "Die Kosten steigen. Folglich müssen wir sparen.",
    "erklaerung": [
     {
-     "analyse": [
-      {
-       "de": "denn",
-       "fa": "ترتیب عادی جمله",
-       "en": "normal word order"
-      }
-     ]
+     "de": "Die Kosten steigen. **Folglich** müssen wir sparen.",
+     "fa": "هزینه‌ها بالا می‌روند. در نتیجه باید صرفه‌جویی کنیم.",
+     "en": "Costs are rising. Consequently we have to save."
     }
    ]
   },
   {
-   "id": "ex-konditional-5",
-   "lessonSlug": "konditionalsaetze",
-   "type": "multipleChoice",
-   "promptDE": "___ ich morgen Zeit habe, rufe ich dich an.",
-   "promptFA": "اگر فردا وقت داشته باشم، به تو زنگ می‌زنم. کدام درست است؟",
-   "promptEN": "If I have time tomorrow, I'll call you. Which one is correct?",
+   "id": "ex-konsekut-7",
+   "lessonSlug": "konsekutivsaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: آن‌قدر گرسنه بودم که همه را خوردم)",
+   "promptEN": "Form a correct sentence. (Meaning: I was so hungry that I ate everything)",
    "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "Wenn",
-     "Als",
-     "Ob"
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ich",
+     "hatte",
+     "dass",
+     "Hunger",
+     "Ich",
+     "alles",
+     "aß",
+     "solchen"
     ],
-    "correctIndex": 0
+    "correctSentence": "Ich hatte solchen Hunger, dass ich alles aß."
    },
-   "explanationAfterAnswerDE": "wenn",
+   "explanationAfterAnswerDE": "Ich hatte solchen Hunger, dass ich alles aß.",
    "erklaerung": [
     {
-     "analyse": [
-      {
-       "de": "wenn",
-       "fa": "آینده و شرط",
-       "en": "future and condition"
-      }
-     ]
+     "de": "Ich hatte solchen Hunger, dass ich alles aß.",
+     "fa": "آن‌قدر گرسنه بودم که همه را خوردم.",
+     "en": "I was so hungry that I ate everything."
+    }
+   ]
+  },
+  {
+   "id": "ex-konsekut-8",
+   "lessonSlug": "konsekutivsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er war sehr müde. Er schlief sofort ein.",
+    "instructionDE": "Verbinde beide Sätze mit 'sodass'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با «sodass» به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with 'sodass'. Write the whole sentence.",
+    "correctAnswer": "Er war sehr müde, sodass er sofort einschlief."
+   },
+   "explanationAfterAnswerDE": "Er war sehr müde, sodass er sofort einschlief.",
+   "erklaerung": [
+    {
+     "de": "Er war sehr müde, sodass er sofort einschlief.",
+     "fa": "خیلی خسته بود، طوری که فوراً خوابش برد.",
+     "en": "He was very tired, so that he fell asleep at once."
     }
    ]
   },
@@ -3647,6 +4397,116 @@
        "en": "the verb follows the comma"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ex-ohnestatt-5",
+   "lessonSlug": "ohne-statt-zu",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به‌جای درس خواندن، با موبایل بازی می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: He's playing on his phone instead of studying)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er spielt am Handy, ___ zu lernen.",
+    "correctAnswer": "anstatt",
+    "alternatives": [
+     "um",
+     "damit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er spielt am Handy, anstatt zu lernen.",
+   "erklaerung": [
+    {
+     "de": "Er spielt am Handy, **anstatt zu lernen**.",
+     "fa": "به‌جای درس خواندن، با موبایل بازی می‌کند.",
+     "en": "He's playing on his phone instead of studying."
+    }
+   ]
+  },
+  {
+   "id": "ex-ohnestatt-6",
+   "lessonSlug": "ohne-statt-zu",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او رفت بخوابد بدون اینکه چراغ را خاموش کند)",
+   "promptEN": "Complete with the correct form. (Meaning: She went to bed without turning off the light)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ging schlafen, ohne das Licht ___.",
+    "correctAnswer": "auszumachen",
+    "alternatives": [
+     "ausmachen",
+     "zu ausmachen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie ging schlafen, ohne das Licht auszumachen.",
+   "erklaerung": [
+    {
+     "de": "Sie ging schlafen, **ohne** das Licht **auszumachen**.",
+     "fa": "او رفت بخوابد بدون اینکه چراغ را خاموش کند.",
+     "en": "She went to bed without turning off the light.",
+     "analyse": [
+      {
+       "de": "auszumachen",
+       "fa": "aus + zu + machen",
+       "en": "aus + zu + machen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-ohnestatt-7",
+   "lessonSlug": "ohne-statt-zu",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: او رفت بدون اینکه چیزی بگوید)",
+   "promptEN": "Form a correct sentence. (Meaning: He left without saying anything)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "etwas",
+     "weg",
+     "ging",
+     "zu",
+     "sagen",
+     "Er",
+     "ohne"
+    ],
+    "correctSentence": "Er ging weg, ohne etwas zu sagen."
+   },
+   "explanationAfterAnswerDE": "Er ging weg, ohne etwas zu sagen.",
+   "erklaerung": [
+    {
+     "de": "Er ging weg, ohne etwas zu sagen.",
+     "fa": "او رفت بدون اینکه چیزی بگوید.",
+     "en": "He left without saying anything."
+    }
+   ]
+  },
+  {
+   "id": "ex-ohnestatt-8",
+   "lessonSlug": "ohne-statt-zu",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er lernt nicht. Er spielt am Handy.",
+    "instructionDE": "Verbinde beide Sätze. Beginne mit 'Statt zu lernen'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را به هم وصل کن و با «Statt zu lernen» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences. Start with 'Statt zu lernen'. Write the whole sentence.",
+    "correctAnswer": "Statt zu lernen, spielt er am Handy."
+   },
+   "explanationAfterAnswerDE": "Statt zu lernen, spielt er am Handy.",
+   "erklaerung": [
+    {
+     "de": "Statt zu lernen, spielt er am Handy.",
+     "fa": "به جای درس خواندن با موبایل بازی می‌کند.",
+     "en": "Instead of studying, he plays on his phone."
     }
    ]
   },
@@ -3771,6 +4631,130 @@
    ]
   },
   {
+   "id": "ex-grundv-5",
+   "lessonSlug": "grund-vier-wege",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: اینجا می‌مانم، چون باران می‌بارد)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm staying here because it is raining)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bleibe hier, ___ es regnet.",
+    "correctAnswer": "denn",
+    "alternatives": [
+     "weil",
+     "deshalb"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich bleibe hier, denn es regnet.",
+   "erklaerung": [
+    {
+     "de": "Ich bleibe hier, **denn** es **regnet**.",
+     "fa": "اینجا می‌مانم، چون باران می‌بارد.",
+     "en": "I'm staying here because it is raining.",
+     "analyse": [
+      {
+       "de": "denn",
+       "fa": "دلیل، جمله‌ی عادی",
+       "en": "reason, normal clause"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-grundv-6",
+   "lessonSlug": "grund-vier-wege",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به خاطر باران اینجا می‌مانم)",
+   "promptEN": "Complete with the correct form. (Meaning: Because of the rain I'm staying here)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wegen des ___ bleibe ich hier.",
+    "correctAnswer": "Regens",
+    "alternatives": [
+     "Regen",
+     "Regnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wegen des Regens bleibe ich hier.",
+   "erklaerung": [
+    {
+     "de": "**Wegen des Regens** bleibe ich hier.",
+     "fa": "به خاطر باران اینجا می‌مانم.",
+     "en": "Because of the rain I'm staying here.",
+     "analyse": [
+      {
+       "de": "wegen",
+       "fa": "دلیل، اسم در Genitiv",
+       "en": "reason, noun in the genitive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-grundv-7",
+   "lessonSlug": "grund-vier-wege",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "weil",
+      "right": "Verb am Ende"
+     },
+     {
+      "left": "denn",
+      "right": "Verb nach dem Subjekt"
+     },
+     {
+      "left": "deshalb",
+      "right": "Verb direkt danach"
+     },
+     {
+      "left": "wegen",
+      "right": "nur mit Nomen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "weil – Verb am Ende · denn – Verb nach dem Subjekt · deshalb – Verb direkt danach · wegen – nur mit Nomen",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-grundv-8",
+   "lessonSlug": "grund-vier-wege",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin müde, deshalb gehe ich schlafen.",
+    "instructionDE": "Sag es mit 'weil'. Beginne mit 'Weil'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Weil» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Weil'. Write the whole sentence.",
+    "correctAnswer": "Weil ich müde bin, gehe ich schlafen."
+   },
+   "explanationAfterAnswerDE": "Weil ich müde bin, gehe ich schlafen.",
+   "erklaerung": [
+    {
+     "de": "Weil ich müde bin, gehe ich schlafen.",
+     "fa": "چون خسته‌ام، می‌روم بخوابم.",
+     "en": "Because I'm tired, I'm going to bed."
+    }
+   ]
+  },
+  {
    "id": "ex-praepst-1",
    "lessonSlug": "praepositionen-statt-nebensatz",
    "type": "multipleChoice",
@@ -3891,6 +4875,116 @@
    ]
   },
   {
+   "id": "ex-praepst-5",
+   "lessonSlug": "praepositionen-statt-nebensatz",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در عرض یک هفته همه چیز آماده بود)",
+   "promptEN": "Complete with the correct form. (Meaning: Everything was ready within a week)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ einer Woche war alles fertig.",
+    "correctAnswer": "Innerhalb",
+    "alternatives": [
+     "Während",
+     "Trotz"
+    ]
+   },
+   "explanationAfterAnswerDE": "Innerhalb einer Woche war alles fertig.",
+   "erklaerung": [
+    {
+     "de": "**Innerhalb einer Woche** war alles fertig.",
+     "fa": "در عرض یک هفته همه چیز آماده بود.",
+     "en": "Everything was ready within a week."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepst-6",
+   "lessonSlug": "praepositionen-statt-nebensatz",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به خاطر هوای بد اینجا می‌مانیم)",
+   "promptEN": "Complete with the correct form. (Meaning: Because of the bad weather we're staying here)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wegen des ___ Wetters bleiben wir hier.",
+    "correctAnswer": "schlechten",
+    "alternatives": [
+     "schlechte",
+     "schlechtem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wegen des schlechten Wetters bleiben wir hier.",
+   "erklaerung": [
+    {
+     "de": "**Wegen des schlechten Wetters** bleiben wir hier.",
+     "fa": "به خاطر هوای بد اینجا می‌مانیم.",
+     "en": "Because of the bad weather we're staying here."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepst-7",
+   "lessonSlug": "praepositionen-statt-nebensatz",
+   "type": "matching",
+   "promptDE": "Welcher Kasus? Ordne zu.",
+   "promptFA": "کدام حالت؟ وصل کن.",
+   "promptEN": "Which case? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "wegen",
+      "right": "Genitiv"
+     },
+     {
+      "left": "trotz",
+      "right": "Genitiv"
+     },
+     {
+      "left": "außer",
+      "right": "Dativ"
+     },
+     {
+      "left": "zufolge",
+      "right": "Dativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "wegen – Genitiv · trotz – Genitiv · außer – Dativ · zufolge – Dativ",
+   "erklaerung": [
+    {
+     "fa": "هر ترکیب را همراه حالتش حفظ کن.",
+     "en": "Learn each phrase together with its case."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepst-8",
+   "lessonSlug": "praepositionen-statt-nebensatz",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Weil es stürmt, fahren keine Züge.",
+    "instructionDE": "Sag es mit 'Wegen des Sturms'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Wegen des Sturms» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'Wegen des Sturms'. Write the whole sentence.",
+    "correctAnswer": "Wegen des Sturms fahren keine Züge."
+   },
+   "explanationAfterAnswerDE": "Wegen des Sturms fahren keine Züge.",
+   "erklaerung": [
+    {
+     "de": "Wegen des Sturms fahren keine Züge.",
+     "fa": "به خاطر توفان هیچ قطاری حرکت نمی‌کند.",
+     "en": "Because of the storm no trains are running."
+    }
+   ]
+  },
+  {
    "id": "ex-falls-1",
    "lessonSlug": "falls-sofern-sonst",
    "type": "multipleChoice",
@@ -4006,6 +5100,126 @@
        "en": "the main clause starts with the verb"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ex-falls-5",
+   "lessonSlug": "falls-sofern-sonst",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: ساعت نه شروع می‌کنیم، به شرطی که همه باشند)",
+   "promptEN": "Complete with the correct form. (Meaning: We'll start at nine provided that everyone is here)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir beginnen um neun, ___ alle da sind.",
+    "correctAnswer": "sofern",
+    "alternatives": [
+     "sonst",
+     "außer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir beginnen um neun, sofern alle da sind.",
+   "erklaerung": [
+    {
+     "de": "Wir beginnen um neun, **sofern** alle da **sind**.",
+     "fa": "ساعت نه شروع می‌کنیم، به شرطی که همه باشند.",
+     "en": "We'll start at nine provided that everyone is here."
+    }
+   ]
+  },
+  {
+   "id": "ex-falls-6",
+   "lessonSlug": "falls-sofern-sonst",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: می‌رویم یا می‌مانیم، بسته به اینکه هوا چطور باشد)",
+   "promptEN": "Complete with the correct form. (Meaning: We'll go or stay, depending on what the weather is like)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir fahren oder bleiben, je ___, wie das Wetter ist.",
+    "correctAnswer": "nachdem",
+    "alternatives": [
+     "bevor",
+     "damit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir fahren oder bleiben, je nachdem, wie das Wetter ist.",
+   "erklaerung": [
+    {
+     "de": "Wir fahren oder bleiben, **je nachdem, wie** das Wetter **ist**.",
+     "fa": "می‌رویم یا می‌مانیم، بسته به اینکه هوا چطور باشد.",
+     "en": "We'll go or stay, depending on what the weather is like."
+    }
+   ]
+  },
+  {
+   "id": "ex-falls-7",
+   "lessonSlug": "falls-sofern-sonst",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: عجله کن، وگرنه قطار را از دست می‌دهیم)",
+   "promptEN": "Form a correct sentence. (Meaning: Hurry up, otherwise we will miss the train)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sonst",
+     "dich",
+     "verpassen",
+     "Beeil",
+     "wir",
+     "den",
+     "Zug"
+    ],
+    "correctSentence": "Beeil dich, sonst verpassen wir den Zug."
+   },
+   "explanationAfterAnswerDE": "Beeil dich, sonst verpassen wir den Zug.",
+   "erklaerung": [
+    {
+     "de": "Beeil dich, sonst verpassen wir den Zug.",
+     "fa": "عجله کن، وگرنه قطار را از دست می‌دهیم.",
+     "en": "Hurry up, otherwise we will miss the train.",
+     "analyse": [
+      {
+       "de": "sonst",
+       "fa": "خنثی و رایج",
+       "en": "neutral and common"
+      },
+      {
+       "de": "andernfalls",
+       "fa": "رسمی‌تر",
+       "en": "more formal"
+      },
+      {
+       "de": "ansonsten",
+       "fa": "وگرنه، و هم «غیر از این»",
+       "en": "otherwise, and also \"apart from that\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-falls-8",
+   "lessonSlug": "falls-sofern-sonst",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn du Zeit hast, hilf mir bitte.",
+    "instructionDE": "Sag es mit 'Falls'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Falls» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'Falls'. Write the whole sentence.",
+    "correctAnswer": "Falls du Zeit hast, hilf mir bitte."
+   },
+   "explanationAfterAnswerDE": "Falls du Zeit hast, hilf mir bitte.",
+   "erklaerung": [
+    {
+     "de": "Falls du Zeit hast, hilf mir bitte.",
+     "fa": "اگر احیاناً وقت داری، لطفاً کمکم کن.",
+     "en": "If you happen to have time, please help me."
     }
    ]
   }

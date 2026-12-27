@@ -54,18 +54,6 @@ const _decks = [
 /// ein Kapitel kann auch kurz sein (Checkliste, Mustertext).
 bool _skript(String deck) => deck.startsWith('redemittel_');
 
-/// Decks, deren Texte fertig sind, deren geschriebene Übungen aber noch
-/// wachsen (Lukas 2026-12-26: «اولویت با اپدیت متن تمام گرامر هاست»). Die
-/// Liste darf nur kürzer werden; Ziel sind überall mindestens 8.
-const _uebungenWachsen = {
-  'konnektoren': 4,
-  'nomen_verb_verbindungen': 4,
-  'redemittel_goethe_b2': 1,
-  'redemittel_1010': 1,
-  'redemittel_oesd_c1': 1,
-  'redemittel_oesd_b2': 1,
-};
-
 Map<String, dynamic> _lies(String pfad) =>
     jsonDecode(File(pfad).readAsStringSync()) as Map<String, dynamic>;
 
@@ -105,7 +93,7 @@ void main() {
           expect(l.examples.length, greaterThanOrEqualTo(6), reason: e.slug);
         }
         expect(uebungen[e.slug]!.length,
-            greaterThanOrEqualTo(_uebungenWachsen[deck] ?? 8),
+            greaterThanOrEqualTo(8),
             reason: e.slug);
         for (final s in l.relatedSlugs) {
           expect(katalog.eintraege.map((x) => x.slug), contains(s));

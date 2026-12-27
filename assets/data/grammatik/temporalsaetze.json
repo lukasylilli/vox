@@ -243,7 +243,8 @@
     "ex-wennals-4",
     "ex-wennals-5",
     "ex-wennals-6",
-    "ex-wennals-7"
+    "ex-wennals-7",
+    "ex-wennals-8"
    ]
   },
   {
@@ -442,7 +443,11 @@
     "ex-waehrend-1",
     "ex-waehrend-2",
     "ex-waehrend-3",
-    "ex-waehrend-4"
+    "ex-waehrend-4",
+    "ex-waehrend-5",
+    "ex-waehrend-6",
+    "ex-waehrend-7",
+    "ex-waehrend-8"
    ]
   },
   {
@@ -711,7 +716,11 @@
     "ex-bevornach-1",
     "ex-bevornach-2",
     "ex-bevornach-3",
-    "ex-bevornach-4"
+    "ex-bevornach-4",
+    "ex-bevornach-5",
+    "ex-bevornach-6",
+    "ex-bevornach-7",
+    "ex-bevornach-8"
    ]
   },
   {
@@ -932,7 +941,11 @@
     "ex-seitsobald-1",
     "ex-seitsobald-2",
     "ex-seitsobald-3",
-    "ex-seitsobald-4"
+    "ex-seitsobald-4",
+    "ex-seitsobald-5",
+    "ex-seitsobald-6",
+    "ex-seitsobald-7",
+    "ex-seitsobald-8"
    ]
   },
   {
@@ -1139,7 +1152,11 @@
     "ex-solangebis-1",
     "ex-solangebis-2",
     "ex-solangebis-3",
-    "ex-solangebis-4"
+    "ex-solangebis-4",
+    "ex-solangebis-5",
+    "ex-solangebis-6",
+    "ex-solangebis-7",
+    "ex-solangebis-8"
    ]
   }
  ],
@@ -1265,6 +1282,115 @@
    ]
   },
   {
+   "id": "ex-wennals-5",
+   "lessonSlug": "wenn-als",
+   "type": "multipleChoice",
+   "promptDE": "___ ich gestern nach Hause kam, war niemand da.",
+   "promptFA": "دیروز وقتی به خانه آمدم، کسی نبود. کدام درست است؟",
+   "promptEN": "When I came home yesterday, nobody was there. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wenn",
+     "Als"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "als",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "als",
+       "fa": "یک بار در گذشته",
+       "en": "once in the past"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-wennals-6",
+   "lessonSlug": "wenn-als",
+   "type": "multipleChoice",
+   "promptDE": "Ich weiß nicht, ___ sie heute kommt.",
+   "promptFA": "نمی‌دانم آیا امروز می‌آید. کدام درست است؟",
+   "promptEN": "I don't know whether she's coming today. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "wenn",
+     "ob",
+     "als"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "ob",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ob",
+       "fa": "سؤال غیرمستقیم",
+       "en": "indirect question"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-wennals-7",
+   "lessonSlug": "wenn-als",
+   "type": "multipleChoice",
+   "promptDE": "Früher war ich immer froh, ___ meine Oma uns besuchte.",
+   "promptFA": "قدیم هر بار که مادربزرگم به ما سر می‌زد، خوشحال می‌شدم. کدام درست است؟",
+   "promptEN": "In the past I was always happy whenever my grandma visited us. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "als",
+     "wenn"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "wenn",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wenn",
+       "fa": "تکرار در گذشته",
+       "en": "repeated in the past"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-wennals-8",
+   "lessonSlug": "wenn-als",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich war klein. Wir wohnten in Teheran.",
+    "instructionDE": "Verbinde beide Sätze. Beginne mit 'Als'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را به هم وصل کن و با «Als» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences. Start with 'Als'. Write the whole sentence.",
+    "correctAnswer": "Als ich klein war, wohnten wir in Teheran."
+   },
+   "explanationAfterAnswerDE": "Als ich klein war, wohnten wir in Teheran.",
+   "erklaerung": [
+    {
+     "de": "Als ich klein war, wohnten wir in Teheran.",
+     "fa": "وقتی کوچک بودم، در تهران زندگی می‌کردیم.",
+     "en": "When I was little, we lived in Tehran."
+    }
+   ]
+  },
+  {
    "id": "ex-waehrend-1",
    "lessonSlug": "waehrend-temporal",
    "type": "multipleChoice",
@@ -1362,6 +1488,108 @@
     {
      "fa": "«während» دو کنش هم‌زمان را به هم وصل می‌کند.",
      "en": "'während' connects two simultaneous actions."
+    }
+   ]
+  },
+  {
+   "id": "ex-waehrend-5",
+   "lessonSlug": "waehrend-temporal",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: من آشپزی می‌کنم. در همین مدت شوهرم میز را می‌چیند)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm cooking. Meanwhile my husband is setting the table)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich koche. ___ deckt mein Mann den Tisch.",
+    "correctAnswer": "Währenddessen",
+    "alternatives": [
+     "Während",
+     "Solange"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich koche. Währenddessen deckt mein Mann den Tisch.",
+   "erklaerung": [
+    {
+     "de": "Ich koche. **Währenddessen deckt** mein Mann den Tisch.",
+     "fa": "من آشپزی می‌کنم. در همین مدت شوهرم میز را می‌چیند.",
+     "en": "I'm cooking. Meanwhile my husband is setting the table."
+    }
+   ]
+  },
+  {
+   "id": "ex-waehrend-6",
+   "lessonSlug": "waehrend-temporal",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در طول مسیر خوابیدم)",
+   "promptEN": "Complete with the correct form. (Meaning: I slept during the journey)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Während ___ Fahrt habe ich geschlafen.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Während der Fahrt habe ich geschlafen.",
+   "erklaerung": [
+    {
+     "de": "Während der Fahrt habe ich geschlafen.",
+     "fa": "در طول مسیر خوابیدم.",
+     "en": "I slept during the journey."
+    }
+   ]
+  },
+  {
+   "id": "ex-waehrend-7",
+   "lessonSlug": "waehrend-temporal",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: موقع آشپزی موسیقی گوش می‌دهم)",
+   "promptEN": "Form a correct sentence. (Meaning: I listen to music while I'm cooking)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ich",
+     "höre",
+     "Während",
+     "koche",
+     "ich",
+     "Musik"
+    ],
+    "correctSentence": "Während ich koche, höre ich Musik."
+   },
+   "explanationAfterAnswerDE": "Während ich koche, höre ich Musik.",
+   "erklaerung": [
+    {
+     "de": "Während ich koche, höre ich Musik.",
+     "fa": "موقع آشپزی موسیقی گوش می‌دهم.",
+     "en": "I listen to music while I'm cooking."
+    }
+   ]
+  },
+  {
+   "id": "ex-waehrend-8",
+   "lessonSlug": "waehrend-temporal",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Telefon klingelte während des Essens.",
+    "instructionDE": "Sag es mit einem Nebensatz. Beginne mit 'Während wir aßen'. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی پیرو بگو و با «Während wir aßen» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with a clause. Start with 'Während wir aßen'. Write the whole sentence.",
+    "correctAnswer": "Während wir aßen, klingelte das Telefon."
+   },
+   "explanationAfterAnswerDE": "Während wir aßen, klingelte das Telefon.",
+   "erklaerung": [
+    {
+     "de": "Während wir aßen, klingelte das Telefon.",
+     "fa": "وقتی غذا می‌خوردیم، تلفن زنگ زد.",
+     "en": "While we were eating, the phone rang."
     }
    ]
   },
@@ -1470,6 +1698,130 @@
    ]
   },
   {
+   "id": "ex-bevornach-5",
+   "lessonSlug": "bevor-nachdem",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: بعد از اینکه غذا خورده بودم، راه افتادم)",
+   "promptEN": "Complete with the correct form. (Meaning: After I had eaten, I set off)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem ich gegessen ___, ging ich los.",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "habe",
+     "war"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nachdem ich gegessen hatte, ging ich los.",
+   "erklaerung": [
+    {
+     "de": "**Nachdem** ich **gegessen hatte**, ging ich los.",
+     "fa": "بعد از اینکه غذا خورده بودم، راه افتادم.",
+     "en": "After I had eaten, I set off.",
+     "analyse": [
+      {
+       "de": "gegessen hatte · ging",
+       "fa": "Plusquamperfekt قبل از Präteritum",
+       "en": "past perfect before simple past"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-bevornach-6",
+   "lessonSlug": "bevor-nachdem",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: قبل از غذا دست‌هایمان را می‌شوییم)",
+   "promptEN": "Complete with the correct form. (Meaning: We wash our hands before the meal)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ dem Essen waschen wir uns die Hände.",
+    "correctAnswer": "Vor",
+    "alternatives": [
+     "Bevor",
+     "Vorher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Vor dem Essen waschen wir uns die Hände.",
+   "erklaerung": [
+    {
+     "de": "**Vor** dem Essen waschen wir uns die Hände.",
+     "fa": "قبل از غذا دست‌هایمان را می‌شوییم.",
+     "en": "We wash our hands before the meal.",
+     "analyse": [
+      {
+       "de": "vor",
+       "fa": "اسم در Dativ",
+       "en": "noun in the dative"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-bevornach-7",
+   "lessonSlug": "bevor-nachdem",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "bevor",
+      "right": "mit Nebensatz"
+     },
+     {
+      "left": "vor",
+      "right": "mit Nomen"
+     },
+     {
+      "left": "vorher",
+      "right": "mit Hauptsatz"
+     },
+     {
+      "left": "nachdem",
+      "right": "mit Nebensatz"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "bevor – mit Nebensatz · vor – mit Nomen · vorher – mit Hauptsatz · nachdem – mit Nebensatz",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-bevornach-8",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich esse. Dann gehe ich los.",
+    "instructionDE": "Verbinde beide Sätze. Beginne mit 'Nachdem'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را به هم وصل کن و با «Nachdem» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences. Start with 'Nachdem'. Write the whole sentence.",
+    "correctAnswer": "Nachdem ich gegessen habe, gehe ich los."
+   },
+   "explanationAfterAnswerDE": "Nachdem ich gegessen habe, gehe ich los.",
+   "erklaerung": [
+    {
+     "de": "Nachdem ich gegessen habe, gehe ich los.",
+     "fa": "بعد از اینکه غذا خوردم، راه می‌افتم.",
+     "en": "After I have eaten, I'll set off."
+    }
+   ]
+  },
+  {
    "id": "ex-seitsobald-1",
    "lessonSlug": "seitdem-sobald",
    "type": "multipleChoice",
@@ -1573,6 +1925,116 @@
    ]
   },
   {
+   "id": "ex-seitsobald-5",
+   "lessonSlug": "seitdem-sobald",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: از وقتی اسباب‌کشی کرده، دوچرخه‌سواری می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: Since she moved, she's been cycling)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seitdem sie ___ ist, fährt sie Rad.",
+    "correctAnswer": "umgezogen",
+    "alternatives": [
+     "umziehen",
+     "umzuziehen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Seitdem sie umgezogen ist, fährt sie Rad.",
+   "erklaerung": [
+    {
+     "de": "Seitdem sie **umgezogen ist**, fährt sie Rad.",
+     "fa": "از وقتی اسباب‌کشی کرده، دوچرخه‌سواری می‌کند.",
+     "en": "Since she moved, she's been cycling.",
+     "analyse": [
+      {
+       "de": "umgezogen ist",
+       "fa": "یک بار و تمام شد",
+       "en": "once and finished"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-seitsobald-6",
+   "lessonSlug": "seitdem-sobald",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به‌محض اینکه خانه رسیدی به من زنگ بزن)",
+   "promptEN": "Complete with the correct form. (Meaning: Call me as soon as you are home)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ruf mich an, ___ du zu Hause bist.",
+    "correctAnswer": "sobald",
+    "alternatives": [
+     "seitdem",
+     "trotzdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ruf mich an, sobald du zu Hause bist.",
+   "erklaerung": [
+    {
+     "de": "Ruf mich an, **sobald** du zu Hause **bist**.",
+     "fa": "به‌محض اینکه خانه رسیدی به من زنگ بزن.",
+     "en": "Call me as soon as you are home."
+    }
+   ]
+  },
+  {
+   "id": "ex-seitsobald-7",
+   "lessonSlug": "seitdem-sobald",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: همین که قطار بیاید، سوار می‌شویم)",
+   "promptEN": "Form a correct sentence. (Meaning: We'll get on as soon as the train comes)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "der",
+     "steigen",
+     "Zug",
+     "kommt",
+     "wir",
+     "Sobald",
+     "ein"
+    ],
+    "correctSentence": "Sobald der Zug kommt, steigen wir ein."
+   },
+   "explanationAfterAnswerDE": "Sobald der Zug kommt, steigen wir ein.",
+   "erklaerung": [
+    {
+     "de": "Sobald der Zug kommt, steigen wir ein.",
+     "fa": "همین که قطار بیاید، سوار می‌شویم.",
+     "en": "We'll get on as soon as the train comes."
+    }
+   ]
+  },
+  {
+   "id": "ex-seitsobald-8",
+   "lessonSlug": "seitdem-sobald",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er arbeitet seit einem Jahr in Wien. Ich sehe ihn selten.",
+    "instructionDE": "Verbinde beide Sätze. Beginne mit 'Seit er in Wien arbeitet'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را به هم وصل کن و با «Seit» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences. Start with 'Seit er in Wien arbeitet'. Write the whole sentence.",
+    "correctAnswer": "Seit er in Wien arbeitet, sehe ich ihn selten."
+   },
+   "explanationAfterAnswerDE": "Seit er in Wien arbeitet, sehe ich ihn selten.",
+   "erklaerung": [
+    {
+     "de": "Seit er in Wien arbeitet, sehe ich ihn selten.",
+     "fa": "از وقتی در وین کار می‌کند، کم می‌بینمش.",
+     "en": "Since he has been working in Vienna, I rarely see him."
+    }
+   ]
+  },
+  {
    "id": "ex-solangebis-1",
    "lessonSlug": "solange-bis",
    "type": "multipleChoice",
@@ -1671,87 +2133,118 @@
    ]
   },
   {
-   "id": "ex-wennals-5",
-   "lessonSlug": "wenn-als",
-   "type": "multipleChoice",
-   "promptDE": "___ ich gestern nach Hause kam, war niemand da.",
-   "promptFA": "دیروز وقتی به خانه آمدم، کسی نبود. کدام درست است؟",
-   "promptEN": "When I came home yesterday, nobody was there. Which one is correct?",
+   "id": "ex-solangebis-5",
+   "lessonSlug": "solange-bis",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تا وقتی تب داری، در رختخواب بمان)",
+   "promptEN": "Complete with the correct form. (Meaning: Stay in bed as long as you have a temperature)",
    "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "Wenn",
-     "Als"
-    ],
-    "correctIndex": 1
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bleib im Bett, ___ du Fieber hast.",
+    "correctAnswer": "solange",
+    "alternatives": [
+     "bis",
+     "bevor"
+    ]
    },
-   "explanationAfterAnswerDE": "als",
+   "explanationAfterAnswerDE": "Bleib im Bett, solange du Fieber hast.",
    "erklaerung": [
     {
+     "de": "Bleib im Bett, **solange** du Fieber **hast**.",
+     "fa": "تا وقتی تب داری، در رختخواب بمان.",
+     "en": "Stay in bed as long as you have a temperature.",
      "analyse": [
       {
-       "de": "als",
-       "fa": "یک بار در گذشته",
-       "en": "once in the past"
+       "de": "solange",
+       "fa": "کل مدت تب",
+       "en": "the whole time of the fever"
       }
      ]
     }
    ]
   },
   {
-   "id": "ex-wennals-6",
-   "lessonSlug": "wenn-als",
-   "type": "multipleChoice",
-   "promptDE": "Ich weiß nicht, ___ sie heute kommt.",
-   "promptFA": "نمی‌دانم آیا امروز می‌آید. کدام درست است؟",
-   "promptEN": "I don't know whether she's coming today. Which one is correct?",
+   "id": "ex-solangebis-6",
+   "lessonSlug": "solange-bis",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در رختخواب بمان تا خوب شوی)",
+   "promptEN": "Complete with the correct form. (Meaning: Stay in bed until you're well)",
    "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "wenn",
-     "ob",
-     "als"
-    ],
-    "correctIndex": 1
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bleib im Bett, ___ du gesund bist.",
+    "correctAnswer": "bis",
+    "alternatives": [
+     "solange",
+     "seit"
+    ]
    },
-   "explanationAfterAnswerDE": "ob",
+   "explanationAfterAnswerDE": "Bleib im Bett, bis du gesund bist.",
    "erklaerung": [
     {
+     "de": "Bleib im Bett, **bis** du gesund **bist**.",
+     "fa": "در رختخواب بمان تا خوب شوی.",
+     "en": "Stay in bed until you're well.",
      "analyse": [
       {
-       "de": "ob",
-       "fa": "سؤال غیرمستقیم",
-       "en": "indirect question"
+       "de": "bis",
+       "fa": "لحظه‌ی خوب شدن",
+       "en": "the moment of getting well"
       }
      ]
     }
    ]
   },
   {
-   "id": "ex-wennals-7",
-   "lessonSlug": "wenn-als",
-   "type": "multipleChoice",
-   "promptDE": "Früher war ich immer froh, ___ meine Oma uns besuchte.",
-   "promptFA": "قدیم هر بار که مادربزرگم به ما سر می‌زد، خوشحال می‌شدم. کدام درست است؟",
-   "promptEN": "In the past I was always happy whenever my grandma visited us. Which one is correct?",
+   "id": "ex-solangebis-7",
+   "lessonSlug": "solange-bis",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: صبر می‌کنیم تا باران بند بیاید)",
+   "promptEN": "Form a correct sentence. (Meaning: We'll wait until the rain stops)",
    "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "als",
-     "wenn"
+    "type": "wordOrder",
+    "shuffledWords": [
+     "warten",
+     "Wir",
+     "aufhört",
+     "bis",
+     "der",
+     "Regen"
     ],
-    "correctIndex": 1
+    "correctSentence": "Wir warten, bis der Regen aufhört."
    },
-   "explanationAfterAnswerDE": "wenn",
+   "explanationAfterAnswerDE": "Wir warten, bis der Regen aufhört.",
    "erklaerung": [
     {
-     "analyse": [
-      {
-       "de": "wenn",
-       "fa": "تکرار در گذشته",
-       "en": "repeated in the past"
-      }
-     ]
+     "de": "Wir warten, bis der Regen aufhört.",
+     "fa": "صبر می‌کنیم تا باران بند بیاید.",
+     "en": "We'll wait until the rain stops."
+    }
+   ]
+  },
+  {
+   "id": "ex-solangebis-8",
+   "lessonSlug": "solange-bis",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Regen hört auf. Wir warten so lange.",
+    "instructionDE": "Verbinde beide Sätze mit 'bis'. Beginne mit 'Wir warten'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با «bis» به هم وصل کن و با «Wir warten» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with 'bis'. Start with 'Wir warten'. Write the whole sentence.",
+    "correctAnswer": "Wir warten, bis der Regen aufhört."
+   },
+   "explanationAfterAnswerDE": "Wir warten, bis der Regen aufhört.",
+   "erklaerung": [
+    {
+     "de": "Wir warten, bis der Regen aufhört.",
+     "fa": "صبر می‌کنیم تا باران بند بیاید.",
+     "en": "We'll wait until the rain stops."
     }
    ]
   }
