@@ -106,7 +106,8 @@ const standardPraefixSubdecks = {
 ///                                                Bereich Grammatik)
 ///     › Auswendiglernen › <Deck> A2 › Lektion n (Wort-Übungen des Decks)
 ///                       › <Deck> A2 › Quiz · Lektion n (feste Übungen)
-///     › Wörter › Lektion n                      (Karten ohne Deck)
+///     › Wörter › Verben mit Präfix › Lektion n  (Karten ohne Deck, nach
+///                                               Gruppe: [uebungenWortGruppen])
 /// Später dazu: Prüfungsübungen je Anbieter (ÖSD, Goethe …).
 /// Hat ein Deck Übungen auf mehreren Niveaus, hat es in jedem Niveau einen
 /// eigenen Ordner, und das Niveau steht im Namen; sonst nur den Namen (die
@@ -117,13 +118,46 @@ const standardPraefixSubdecks = {
 /// (pruefungen/data/uebungen_katalog.dart) liest die Lektionen hier ab.
 /// Die ids der Ordner sind älter als die Bereiche und bleiben, damit die
 /// Einstellungen der Nutzer gültig bleiben: `…:a2:<deck>` liegt unter
-/// `…:a2:auswendiglernen`, «Wörter» hat die id `…:a2:weitere`.
+/// `…:a2:auswendiglernen`, «Wörter» hat die id `…:a2:weitere` und seine
+/// Gruppen `…:a2:weitere_praefix` ….
 const standardUebungenName = 'Übungen';
 const standardUebungenSchluessel = 'uebungen';
 
 /// Bereich «Wörter»: Übungskarten, die in keinem Deck (Buch) liegen.
 const uebungenOhneDeck = 'weitere';
 const uebungenOhneDeckName = 'Wörter';
+
+/// Gruppen im Bereich «Wörter» (Struktur Stufe 4, 2026-12-27; Lukas: «تا جای
+/// ممکن در لایتنر پوشه بندی باشه که همه چی قاطی نشه»): Ordner, Name und
+/// die Familien der Übungsarten (`trenn_art` ⇒ `trenn`). Eine Karte liegt in
+/// der ersten Gruppe, die passt. Der letzte Ordner fängt jede neue Familie
+/// auf — keine Übung geht verloren; der Wächter (test/leitner_ordner_test.dart)
+/// meldet, wenn dort etwas liegt und eine eigene Gruppe fehlt.
+const uebungenWortGruppen = <String, ({String name, Set<String> familien})>{
+  '${uebungenOhneDeck}_praefix': (
+    name: standardPraefixName,
+    familien: {'trenn', 'trenn2'},
+  ),
+  '${uebungenOhneDeck}_praeposition': (
+    name: 'Wörter mit Präposition',
+    familien: {'praep', 'familie', 'nva', 'vp'},
+  ),
+  '${uebungenOhneDeck}_kasus': (
+    name: 'Verben mit Dativ und Akkusativ',
+    familien: {'kasus', 'da', 'stammformen'},
+  ),
+  uebungenWortGruppeRest: (name: 'Weitere Übungen', familien: {}),
+};
+const uebungenWortGruppeRest = '${uebungenOhneDeck}_rest';
+
+/// Gruppe einer Karte ohne Deck nach ihren Übungsarten.
+String uebungenWortGruppe(Iterable<String> arten) {
+  final familien = {for (final a in arten) a.split('_').first};
+  for (final MapEntry(:key, :value) in uebungenWortGruppen.entries) {
+    if (value.familien.any(familien.contains)) return key;
+  }
+  return uebungenWortGruppeRest;
+}
 
 /// Bereich «Auswendiglernen»: die Decks eines Niveaus.
 const uebungenAuswendig = 'auswendiglernen';
@@ -227,12 +261,13 @@ class StandardDecks {
 /// [altWoerter] = Wörter der Tabelle `Words`; [buecher] = VOX-Bücher.
 /// Ein Subdeck ohne Wörter wird nicht angelegt — es entsteht von selbst,
 /// sobald es Wörter hat. Ein Eltern-Deck gibt es, wenn es ein Subdeck gibt.
+/// [mitUebung] = Karte → ihre Übungsarten (uebung_tabelle.dart).
 StandardDecks standardDecksBerechnen({
   required Iterable<Map<String, dynamic>> karten,
   required Iterable<StandardAltwort> altWoerter,
   required Iterable<StandardBuch> buecher,
   Map<String, int> reihenfolge = const {},
-  Set<String> mitUebung = const {},
+  Map<String, List<String>> mitUebung = const {},
   Map<String, Set<String>> uebungZusatzNiveaus = const {},
   Iterable<FesteUebungEingabe> feste = const [],
 }) {
@@ -256,7 +291,7 @@ StandardDecks standardDecksBerechnen({
     for (final t in kartenArtZuTyp[k['wortart']] ?? const <String>[]) {
       dazu('${standardDeckPraefix}wortart:$t', id);
     }
-    if (_niveaus.contains(niveau) && mitUebung.contains(id)) {
+    if (_niveaus.contains(niveau) && mitUebung.containsKey(id)) {
       dazu('$standardDeckPraefix$standardUebungenSchluessel:$niveau', id);
     }
     // Übungen mit Mindestniveau (Lukas 2026-12-21: Konjunktiv II ⇒ B2):
@@ -446,6 +481,7 @@ StandardDecks standardDecksBerechnen({
         ),
     ],
     feste: feste,
+    arten: mitUebung,
     decks: mitLektionen,
     woerter: lektionWoerter,
     lektionen: lektionenAnlegen,
@@ -462,6 +498,7 @@ void _uebungenOrdner({
   required Map<String, List<String>> jeNiveau,
   required List<StandardBuch> buecher,
   required Iterable<FesteUebungEingabe> feste,
+  required Map<String, List<String>> arten,
   required List<StandardDeck> decks,
   required Map<String, List<String>> woerter,
   required void Function(String deckId, List<String> geordnet) lektionen,
@@ -513,8 +550,10 @@ void _uebungenOrdner({
       m[b.id] = l;
       verteilt.addAll(l);
     }
-    final rest = [for (final w in alle) if (!verteilt.contains(w)) w];
-    if (rest.isNotEmpty) m[uebungenOhneDeck] = rest;
+    for (final w in alle) {
+      if (verteilt.contains(w)) continue;
+      (m[uebungenWortGruppe(arten[w] ?? const [])] ??= []).add(w);
+    }
   }
   if (wort.isEmpty && fest.isEmpty) return;
 
@@ -561,8 +600,8 @@ void _uebungenOrdner({
   for (final (i, n) in _niveaus.indexed) {
     final hier = [for (final d in deckNamen.keys) if (gibtEs(n, d)) d];
     final grammatik = gibtEs(n, festeGruppeGrammatik);
-    final rest = gibtEs(n, uebungenOhneDeck);
-    if (hier.isEmpty && !grammatik && !rest) continue;
+    final rest = [for (final g in uebungenWortGruppen.keys) if (gibtEs(n, g)) g];
+    if (hier.isEmpty && !grammatik && rest.isEmpty) continue;
     final nid = '$wurzel:$n';
     decks.add(StandardDeck(nid, n.toUpperCase(), eltern: wurzel, ordnung: i));
     if (grammatik) {
@@ -583,9 +622,13 @@ void _uebungenOrdner({
         inhalt('$nid:$d', n, d);
       }
     }
-    if (rest) {
-      decks.add(ordner('$nid:$uebungenOhneDeck', uebungenOhneDeckName, nid, 9));
-      inhalt('$nid:$uebungenOhneDeck', n, uebungenOhneDeck);
+    if (rest.isNotEmpty) {
+      final wid = '$nid:$uebungenOhneDeck';
+      decks.add(ordner(wid, uebungenOhneDeckName, nid, 9));
+      for (final (k, g) in rest.indexed) {
+        decks.add(ordner('$nid:$g', uebungenWortGruppen[g]!.name, wid, k));
+        inhalt('$nid:$g', n, g);
+      }
     }
   }
 }

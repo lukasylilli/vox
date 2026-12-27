@@ -16,7 +16,6 @@ import '../../../core/leitner/leitner_regeln.dart';
 import '../../../core/leitner/uebung_limits.dart';
 import '../../../core/utils/formatters.dart';
 import '../controllers/leitner_controller.dart';
-import '../data/uebung_fragen.dart' show uebungenNeu;
 import '../widgets/deck_dialoge.dart';
 
 class DeckUebungLimitsScreen extends ConsumerWidget {
@@ -112,7 +111,11 @@ class DeckUebungLimitsScreen extends ConsumerWidget {
           Text(AppL10n.t(context, 'uebung_limits_info'),
               style: theme.textTheme.bodyMedium),
           const SizedBox(height: AppSizes.md),
-          for (final u in uebungenNeu)
+          // Nur die Übungen, die es in diesem Deck gibt.
+          for (final u in ref
+                  .watch(uebungsArtenVonDeckProvider(deckId))
+                  .valueOrNull ??
+              const <String>[])
             Card(
               child: Padding(
                 padding: const EdgeInsets.symmetric(vertical: AppSizes.sm),

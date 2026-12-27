@@ -65,7 +65,8 @@ void main() {
   final byId = {for (final k in karten) k['id'] as String: k};
   final mitUebung = {
     for (final k in karten)
-      if (hatIrgendeineUebung(k, byId)) k['id'] as String,
+      if (uebungArtenVon(k, byId) case final a when a.isNotEmpty)
+        k['id'] as String: a,
   };
   final buecher = <StandardBuch>[
     (id: 'verben', name: 'Verben', woerter: ['v_a1_00', 'v_b1_0']),
@@ -99,12 +100,17 @@ void main() {
     // ohne Deck in «Wörter», keine geht verloren.
     expect(d['std:uebungen:a1:weitere']!.name, 'Wörter');
     expect(d['std:uebungen:a1:weitere']!.eltern, 'std:uebungen:a1');
-    expect(std.woerter['std:uebungen:a1:weitere:l1']!.length, 20);
-    expect(std.woerter['std:uebungen:a1:weitere:l2']!.length, 4);
+    // Darin nach Gruppen (Stufe 4, 2026-12-27).
+    expect(d['std:uebungen:a1:weitere_praeposition']!.name,
+        'Wörter mit Präposition');
+    expect(d['std:uebungen:a1:weitere_praeposition']!.eltern,
+        'std:uebungen:a1:weitere');
+    expect(std.woerter['std:uebungen:a1:weitere_praeposition:l1']!.length, 20);
+    expect(std.woerter['std:uebungen:a1:weitere_praeposition:l2']!.length, 4);
     expect({
       for (final e in std.woerter.entries)
         if (istUebungenDeck(e.key)) ...e.value,
-    }, mitUebung);
+    }, mitUebung.keys.toSet());
     expect(istUebungenDeck('std:uebungen:a1:verben:l1'), isTrue);
     expect(istStandardLektion('std:uebungen:a1:verben'), isTrue);
     expect(istStandardLektion('std:uebungen:a1'), isFalse);
@@ -137,7 +143,7 @@ void main() {
   });
 
   test('Katalog: dieselben Lektionen wie die Decks, feste Reihenfolge', () {
-    final a1l2 = std.woerter['std:uebungen:a1:weitere:l2']!;
+    final a1l2 = std.woerter['std:uebungen:a1:weitere_praeposition:l2']!;
     final imKatalog = {
       for (final e in k.eintraege)
         if (e.niveau == 'a1' && e.lektion == 2) e.wortId,
@@ -372,7 +378,7 @@ void main() {
     );
     final alteL2 = s2.uebungenJeNiveau['a1']!.skip(20).toList();
     expect(neueUebungenDecks('std:uebungen:a1:l2', s2, {alteL2.last}),
-        ['std:uebungen:a1:weitere:l2']);
+        ['std:uebungen:a1:weitere_praeposition:l2']);
     expect(neueUebungenDecks('std:uebungen:grammatik:b1:nebensatz', s2, {}),
         ['std:uebungen:b1:grammatik:nebensatz']);
     expect(neueUebungenDecks('std:uebungen:redemittel_1010:b1:l2', s2, {}),
@@ -404,8 +410,8 @@ void main() {
     await uebungenDecksUmziehen(dao, s2);
     final nach = {for (final d in await dao.decks()) d.id: d};
     expect(nach.keys.any(istAltesUebungenDeck), isFalse);
-    expect(nach['std:uebungen:a1:weitere:l2']!.modus, deckModusWiederholen);
-    expect(nach['std:uebungen:a1:weitere:l2']!.neuProTag, 3);
+    expect(nach['std:uebungen:a1:weitere_praeposition:l2']!.modus, deckModusWiederholen);
+    expect(nach['std:uebungen:a1:weitere_praeposition:l2']!.neuProTag, 3);
     expect(nach['std:uebungen:b1:grammatik']!.modus, deckModusWiederholen);
     expect((await dao.fortschritt(alteL2.last, uebungPraeposition))!.fach,
         vorher!.fach, reason: 'Fortschritt bleibt');
@@ -460,7 +466,8 @@ void main() {
           File(wortReihenfolgeAsset).readAsStringSync()),
       mitUebung: {
         for (final k in karten)
-          if (hatIrgendeineUebung(k, byId)) k['id'] as String,
+          if (uebungArtenVon(k, byId) case final a when a.isNotEmpty)
+            k['id'] as String: a,
       },
     );
     // Feste Regel Lukas 2026-12-22: unter «Übungen» nur A1 … C2, darunter
@@ -565,7 +572,7 @@ void main() {
     for (final d in const [
       'std:uebungen:b1:eins:l1',
       'std:uebungen:b1:zwei:l1',
-      'std:uebungen:a1:weitere:l2',
+      'std:uebungen:a1:weitere_praeposition:l2',
     ]) {
       expect(await zahl(d), greaterThan(0));
       expect(await zahl(d), (await c.read(deckUebungenProvider(d).future)).length,

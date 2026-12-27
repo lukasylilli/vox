@@ -340,7 +340,7 @@ final standardDecksProvider = FutureProvider<StandardDecks>((ref) async {
     reihenfolge: reihenfolge,
     feste: [for (final f in feste.values) f.eingabe],
     // «Übungen › Niveau › Deck › Lektion» (Lukas 2026-12-17).
-    mitUebung: tabelle.keys.toSet(),
+    mitUebung: tabelle,
     // Übungen mit Mindestniveau (Lukas 2026-12-21: Konjunktiv II ⇒ B2).
     uebungZusatzNiveaus: {
       for (final k in karten)
@@ -592,6 +592,24 @@ final uebungenJeDeckProvider =
     }
   }
   return ergebnis;
+});
+
+/// Übungsarten, die in einem «Übungen»-Deck samt Subdecks vorkommen, in
+/// fester Reihenfolge — für die Listen «eine bestimmte Übung» und «Limit je
+/// Übung» (Struktur Stufe 4, 2026-12-27: nur, was es dort gibt, statt aller
+/// ~150). Wort-Decks haben keine; `null` = alles, was im Leitner auf
+/// Wiederholung steht.
+final uebungsArtenVonDeckProvider =
+    FutureProvider.family<List<String>, String?>((ref, deckId) async {
+  final da = deckId == null
+      ? await ref.watch(_uebungenInWiederholungProvider.future)
+      : {
+          for (final x
+              in (await ref.watch(uebungenJeDeckProvider.future))[deckId] ??
+                  const <String>{})
+            x.substring(0, x.indexOf('|')),
+        };
+  return [for (final u in uebungenNeu) if (da.contains(u)) u];
 });
 
 /// Gehört die Übung [uebung] eines Worts von [wortNiveau] in einen Ordner

@@ -6,15 +6,19 @@
 //          Redemittel › B1 › Lektion 1». Der Fortschritt hängt an Karte und
 //          Übung und ist hier NICHT betroffen; umgezogen werden nur die
 //          EINSTELLUNGEN (Wiederholung/Notizbuch, Limits), damit begonnene
-//          Übungen weiter drankommen. Rein (ohne Flutter, ohne Datenbank).
+//          Übungen weiter drankommen. Seit 2026-12-27 genauso «Übungen › A2
+//          › Wörter › Lektion 3» ⇒ Wörter › <Gruppe> › Lektion n. Rein (ohne Flutter, ohne Datenbank).
 import '../../pruefungen/data/feste_uebungen.dart' show festeGruppeGrammatik, festeGruppen;
 import 'standard_decks.dart';
 
 final _alteLektion = RegExp(r'^std:uebungen:([abc][12]):([lt])(\d+)$');
+final _alteWortLektion =
+    RegExp('^std:uebungen:([abc][12]):$uebungenOhneDeck:([lt])(\\d+)\$');
 
-/// Gehört die id zur alten Ordnung (bis 2026-12-22)?
+/// Gehört die id zu einer alten Ordnung (bis 2026-12-22 bzw. «Wörter ›
+/// Lektion n» bis 2026-12-27)?
 bool istAltesUebungenDeck(String id) {
-  if (_alteLektion.hasMatch(id)) return true;
+  if (_alteLektion.hasMatch(id) || _alteWortLektion.hasMatch(id)) return true;
   if (!istUebungenDeck(id)) return false;
   final teile = id.split(':');
   return teile.length > 2 && festeGruppen.containsKey(teile[2]);
@@ -27,10 +31,19 @@ bool istAltesUebungenDeck(String id) {
 List<String> neueUebungenDecks(
     String id, StandardDecks std, Set<String> geuebt) {
   final da = {for (final d in std.decks) d.id};
-  final m = _alteLektion.firstMatch(id);
+  final wort = _alteWortLektion.firstMatch(id);
+  final m = wort ?? _alteLektion.firstMatch(id);
   if (m != null) {
     final n = m.group(1)!;
-    final alle = std.uebungenJeNiveau[n] ?? const <String>[];
+    final praefix = '$standardDeckPraefix$standardUebungenSchluessel:$n:';
+    var alle = std.uebungenJeNiveau[n] ?? const <String>[];
+    if (wort != null) {
+      final ohneDeck = {
+        for (final MapEntry(:key, :value) in std.woerter.entries)
+          if (key.startsWith('$praefix${uebungenOhneDeck}_')) ...value,
+      };
+      alle = [for (final w in alle) if (ohneDeck.contains(w)) w];
+    }
     final groesse =
         m.group(2) == 'l' ? lektionGroesse : lektionGroesse * lektionenJeTeil;
     final karten =
@@ -38,7 +51,6 @@ List<String> neueUebungenDecks(
     if (karten.isEmpty) return const [];
     final begonnen = [for (final w in karten) if (geuebt.contains(w)) w];
     final gesucht = begonnen.isEmpty ? [karten.first] : begonnen;
-    final praefix = '$standardDeckPraefix$standardUebungenSchluessel:$n:';
     final ziel = <String>{};
     for (final w in gesucht) {
       for (final MapEntry(:key, :value) in std.woerter.entries) {

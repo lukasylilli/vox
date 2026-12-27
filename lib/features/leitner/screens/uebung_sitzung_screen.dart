@@ -621,27 +621,38 @@ class _UebungAuswahl extends ConsumerWidget {
         children: [
           Text(AppL10n.t(context, 'uebungen_titel'),
               style: Theme.of(context).textTheme.titleMedium),
-          for (final u in uebungenNeu)
-            Consumer(builder: (context, ref, _) {
-              final n = ref
-                  .watch(uebungenGesamtSitzungProvider(
-                      (deckId: deckId, uebung: u)))
-                  .valueOrNull
-                  ?.length;
-              return ListTile(
-                key: ValueKey('uebung_wahl_$u'),
-                leading: const Icon(Icons.fitness_center_rounded),
-                title: Text(AppL10n.t(context, 'uebung_$u')),
-                trailing: Text(n == null ? '…' : '$n'),
-                enabled: (n ?? 0) > 0,
-                onTap: () {
-                  Navigator.of(context).pop();
-                  Navigator.of(context).push(MaterialPageRoute(
-                      builder: (_) =>
-                          UebungSitzungScreen(uebung: u, deckId: deckId)));
-                },
-              );
-            }),
+          // Nur Übungen, die es hier gibt; lange Listen lassen sich rollen.
+          Flexible(
+            child: ListView(
+              shrinkWrap: true,
+              children: [
+                for (final u in ref
+                        .watch(uebungsArtenVonDeckProvider(deckId))
+                        .valueOrNull ??
+                    const <String>[])
+                  Consumer(builder: (context, ref, _) {
+                    final n = ref
+                        .watch(uebungenGesamtSitzungProvider(
+                            (deckId: deckId, uebung: u)))
+                        .valueOrNull
+                        ?.length;
+                    return ListTile(
+                      key: ValueKey('uebung_wahl_$u'),
+                      leading: const Icon(Icons.fitness_center_rounded),
+                      title: Text(AppL10n.t(context, 'uebung_$u')),
+                      trailing: Text(n == null ? '…' : '$n'),
+                      enabled: (n ?? 0) > 0,
+                      onTap: () {
+                        Navigator.of(context).pop();
+                        Navigator.of(context).push(MaterialPageRoute(
+                            builder: (_) =>
+                                UebungSitzungScreen(uebung: u, deckId: deckId)));
+                      },
+                    );
+                  }),
+              ],
+            ),
+          ),
           Padding(
             padding: const EdgeInsets.all(AppSizes.md),
             child: Text(

@@ -14,6 +14,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/core/l10n/app_l10n.dart';
 import 'package:vox/features/leitner/data/standard_decks.dart';
 import 'package:vox/features/leitner/data/uebung_fragen.dart';
+import 'package:vox/features/leitner/data/uebung_tabelle.dart';
 import 'package:vox/features/leitner/data/wort_reihenfolge.dart';
 import 'package:vox/features/pruefungen/data/uebungen_katalog.dart';
 import 'package:vox/features/vokabular/data/vokab_index.dart';
@@ -38,7 +39,8 @@ void main() => test('Übungsbericht', () {
             wortReihenfolgeLesen(File(wortReihenfolgeAsset).readAsStringSync()),
         mitUebung: {
           for (final k in karten)
-            if (hatIrgendeineUebung(k, byId)) k['id'] as String,
+            if (uebungArtenVon(k, byId) case final a when a.isNotEmpty)
+              k['id'] as String: a,
         },
         // wie leitner_controller.dart: Übungen mit Mindestniveau
         uebungZusatzNiveaus: {

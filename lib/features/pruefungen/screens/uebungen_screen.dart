@@ -29,7 +29,7 @@ import '../../grammatik/controllers/grammar_catalog_controller.dart'
     show grammatikKatalogProvider;
 import '../../grammatik/models/grammar_catalog.dart' show pruefungNamen;
 import '../../leitner/data/standard_decks.dart'
-    show StandardDeck, uebungenGrammatikOrdnerName, uebungenOhneDeck, uebungenOhneDeckName;
+    show StandardDeck, uebungenGrammatikOrdnerName, uebungenOhneDeckName, uebungenWortGruppen;
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../controllers/feste_uebungen_controller.dart';
 import '../controllers/uebungen_controller.dart';
@@ -202,8 +202,9 @@ class _Treffer extends ConsumerWidget {
         final deck = deckName[x.gruppe] ?? festeGruppen[x.gruppe] ?? x.gruppe;
         return x.lektion > 0 ? '$deck · Quiz · Lektion ${x.lektion}' : deck;
       }
-      final deck = o.deck == uebungenOhneDeck
-          ? uebungenOhneDeckName
+      final gruppe = uebungenWortGruppen[o.deck];
+      final deck = gruppe != null
+          ? '$uebungenOhneDeckName · ${gruppe.name}'
           : deckName[o.deck] ?? o.deck;
       return '$deck · Lektion ${o.lektion}';
     }

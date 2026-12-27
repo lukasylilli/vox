@@ -154,3 +154,4 @@
 - `temp/1010-lektionen` (2026-12-26 gemergt: Grammatik-Lektionen des Decks 1010 Redemittel)
 - `temp/redemittel-uebungen` (2026-12-27 gemergt: Übungen für die Grammatik der letzten sechs Decks)
 - `temp/artikel-lektionen` (2026-12-27 gemergt: Themen der Deck-Übungen und Lektionen zum Artikel)
+- `temp/leitner-ordner` (2026-12-27 gemergt: Bereich «Wörter» nach Gruppen, Übungslisten je Deck)

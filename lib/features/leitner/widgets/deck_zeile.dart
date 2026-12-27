@@ -298,8 +298,9 @@ class DeckMenue extends ConsumerWidget {
                       {'n': Formatters.digits(deck.wiederholungProTag!)})),
             ),
           ),
-        // Lukas 2026-12-06/07: Tageslimits je Übung — eigene Seite.
-        if (wiederholen)
+        // Lukas 2026-12-06/07: Tageslimits je Übung — eigene Seite. Nur
+        // «Übungen»-Decks haben Übungen (Lukas 2026-12-17).
+        if (wiederholen && istUebungenDeck(deck.id))
           PopupMenuItem(
             key: ValueKey('deck_uebung_limits_${deck.id}'),
             value: 'uebung_limits',
