@@ -587,17 +587,16 @@
    "titleFA": "اعداد",
    "titleEN": "Numerals",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "adjektive",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Zählen und Reihenfolge",
+     "headingFA": "شمردن و ترتیب",
+     "headingEN": "Counting and order",
      "bodyDE": "Kardinalzahlen (eins, zwei, drei) zählen; sie werden nicht dekliniert (außer 'eins'). Ordinalzahlen (erste, zweite, dritte) beschreiben eine Reihenfolge und werden wie Adjektive dekliniert.",
      "teile": [
       {
@@ -626,6 +625,93 @@
        "de": "Heute ist der **dritte** Mai.",
        "fa": "امروز سوم مه است.",
        "en": "Today is the third of May."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Zahlen von 13 bis 99",
+     "headingFA": "عددهای ۱۳ تا ۹۹",
+     "headingEN": "Numbers from 13 to 99",
+     "bodyDE": "13 bis 19: Zahl + zehn (dreizehn; aber sechzehn, siebzehn). Zehner: -zig (zwanzig, vierzig; aber dreißig). Ab 21 kommt zuerst der Einer, dann «und»: einundzwanzig, fünfunddreißig.",
+     "teile": [
+      {
+       "fa": "از ۲۱ به بعد برعکس فارسی است: اول یکان، بعد دهگان، و همه یک کلمه‌اند:",
+       "en": "From 21 on, the ones come before the tens, and it is all one word:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "einundzwanzig",
+         "fa": "۲۱",
+         "en": "21"
+        },
+        {
+         "de": "fünfunddreißig",
+         "fa": "۳۵",
+         "en": "35"
+        },
+        {
+         "de": "achtundneunzig",
+         "fa": "۹۸",
+         "en": "98"
+        }
+       ]
+      },
+      {
+       "fa": "به این شکل‌ها دقت کن:",
+       "en": "Watch these forms:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sechzehn",
+         "fa": "۱۶، بدون s",
+         "en": "16, no s"
+        },
+        {
+         "de": "siebzehn",
+         "fa": "۱۷، بدون en",
+         "en": "17, no en"
+        },
+        {
+         "de": "dreißig",
+         "fa": "۳۰، با ß",
+         "en": "30, with ß"
+        }
+       ]
+      },
+      {
+       "de": "Mein Vater ist **fünfundfünfzig** Jahre alt.",
+       "fa": "پدرم پنجاه‌وپنج ساله است.",
+       "en": "My father is fifty-five years old."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Preis und Uhrzeit",
+     "headingFA": "قیمت و ساعت",
+     "headingEN": "Prices and time",
+     "bodyDE": "Preis: 3,50 € = drei Euro fünfzig. Uhrzeit: um acht Uhr; 8.30 Uhr = halb neun oder acht Uhr dreißig.",
+     "teile": [
+      {
+       "fa": "Euro در عدد جمع بسته نمی‌شود و وسط قیمت می‌آید:",
+       "en": "Euro has no plural after a number and goes in the middle of the price:"
+      },
+      {
+       "de": "Das kostet drei **Euro** fünfzig.",
+       "fa": "این سه یورو و پنجاه سنت می‌شود.",
+       "en": "That is three euros fifty."
+      },
+      {
+       "fa": "«هشت و نیم» در آلمانی «نیمِ نُه» است:",
+       "en": "Half past eight is literally half nine in German:"
+      },
+      {
+       "de": "Der Film beginnt um **halb neun**.",
+       "fa": "فیلم ساعت هشت و نیم شروع می‌شود.",
+       "en": "The film starts at half past eight."
       }
      ]
     }
@@ -668,15 +754,331 @@
      "meaningEN": "We invited twenty participants."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Wichtige Zahlen",
+     "titleFA": "عددهای مهم",
+     "titleEN": "Important numbers",
+     "style": "simple",
+     "columns": [
+      "Zahl",
+      "Wort"
+     ],
+     "rows": [
+      {
+       "rowLabel": "12",
+       "cells": [
+        "zwölf",
+        "ein Dutzend"
+       ]
+      },
+      {
+       "rowLabel": "16",
+       "cells": [
+        "sechzehn",
+        "ohne -s"
+       ]
+      },
+      {
+       "rowLabel": "17",
+       "cells": [
+        "siebzehn",
+        "ohne -en"
+       ]
+      },
+      {
+       "rowLabel": "21",
+       "cells": [
+        "einundzwanzig",
+        "ohne -s bei «ein»"
+       ]
+      },
+      {
+       "rowLabel": "30",
+       "cells": [
+        "dreißig",
+        "mit ß"
+       ]
+      },
+      {
+       "rowLabel": "100",
+       "cells": [
+        "hundert",
+        "auch: einhundert"
+       ]
+      },
+      {
+       "rowLabel": "1000",
+       "cells": [
+        "tausend",
+        "auch: eintausend"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "ordnungszahlen-datum",
     "adjektivdeklination"
    ],
    "exerciseSlugs": [
     "ex-zahl-1",
     "ex-zahl-2",
     "ex-zahl-3",
-    "ex-zahl-4"
+    "ex-zahl-4",
+    "ex-zahl-5",
+    "ex-zahl-6",
+    "ex-zahl-7",
+    "ex-zahl-8"
+   ]
+  },
+  {
+   "id": "ordnungszahlen-datum",
+   "slug": "ordnungszahlen-datum",
+   "titleDE": "der erste, am dritten Mai: Ordnungszahlen und Datum",
+   "titleFA": "عددهای ترتیبی و تاریخ",
+   "titleEN": "Ordinal Numbers and Dates",
+   "levels": [
+    "A2"
+   ],
+   "category": "adjektive",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Bildung: -te und -ste",
+     "headingFA": "ساخت: -te و -ste",
+     "headingEN": "Formation: -te and -ste",
+     "bodyDE": "Bis 19: Zahl + -te (der zweite, der vierte). Ab 20: Zahl + -ste (der zwanzigste). Unregelmäßig: der erste, der dritte, der siebte, der achte. In Ziffern steht ein Punkt: 3. = der dritte.",
+     "teile": [
+      {
+       "fa": "تا ۱۹ با -te و از ۲۰ به بعد با -ste:",
+       "en": "Up to 19 with -te, from 20 on with -ste:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der vierte",
+         "fa": "چهارم",
+         "en": "fourth"
+        },
+        {
+         "de": "der zwanzigste",
+         "fa": "بیستم",
+         "en": "twentieth"
+        }
+       ]
+      },
+      {
+       "fa": "این چهار تا فرق دارند:",
+       "en": "These four are different:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der erste",
+         "fa": "اول",
+         "en": "first"
+        },
+        {
+         "de": "der dritte",
+         "fa": "سوم",
+         "en": "third"
+        },
+        {
+         "de": "der siebte",
+         "fa": "هفتم",
+         "en": "seventh"
+        },
+        {
+         "de": "der achte",
+         "fa": "هشتم، فقط یک t",
+         "en": "eighth, only one t"
+        }
+       ]
+      },
+      {
+       "de": "Heute ist mein **erster** Tag.",
+       "fa": "امروز روز اول من است.",
+       "en": "Today is my first day."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Das Datum: der oder am?",
+     "headingFA": "تاریخ: der یا am؟",
+     "headingEN": "The date: der or am?",
+     "bodyDE": "Welcher Tag ist heute? Heute ist der dritte Mai. Wann? Am dritten Mai. Nach «am» steht der Dativ, darum -en.",
+     "teile": [
+      {
+       "fa": "برای «امروز چندم است» der می‌آید و برای «کی» am:",
+       "en": "For what date it is you use der, for when you use am:"
+      },
+      {
+       "de": "Heute ist **der dritte** Mai.",
+       "fa": "امروز سوم ماه مه است.",
+       "en": "Today is the third of May."
+      },
+      {
+       "de": "Ich habe **am dritten** Mai Geburtstag.",
+       "fa": "تولدم سوم ماه مه است.",
+       "en": "My birthday is on the third of May."
+      },
+      {
+       "de": "**Vom ersten bis zum zehnten** August haben wir Urlaub.",
+       "fa": "از اول تا دهم اوت مرخصی داریم.",
+       "en": "We are on holiday from the first to the tenth of August."
+      },
+      {
+       "de": "Ich habe am dritte Mai Geburtstag.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Reihenfolge, Stock und Jahr",
+     "headingFA": "ترتیب، طبقه و سال",
+     "headingEN": "Order, floor and year",
+     "bodyDE": "Ordnungszahlen stehen vor dem Nomen und haben Adjektivendungen: im zweiten Stock, die erste Straße links. Jahreszahlen haben im Deutschen kein «in»: Ich bin 1995 geboren.",
+     "teile": [
+      {
+       "fa": "عدد ترتیبی قبل از اسم می‌آید و مثل صفت پایان می‌گیرد:",
+       "en": "An ordinal comes before the noun and has adjective endings:"
+      },
+      {
+       "de": "Wir wohnen im **zweiten** Stock.",
+       "fa": "در طبقه‌ی دوم زندگی می‌کنیم.",
+       "en": "We live on the second floor."
+      },
+      {
+       "de": "Nehmen Sie die **erste** Straße links.",
+       "fa": "خیابان اول سمت چپ بروید.",
+       "en": "Take the first street on the left."
+      },
+      {
+       "fa": "سال بدون حرف اضافه می‌آید:",
+       "en": "The year has no preposition:"
+      },
+      {
+       "de": "Ich bin **1995** geboren.",
+       "fa": "متولد ۱۹۹۵ هستم.",
+       "en": "I was born in 1995."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Morgen ist der erste Dezember.",
+     "meaningFA": "فردا اول دسامبر است.",
+     "meaningEN": "Tomorrow is the first of December."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Kurs beginnt am siebten Oktober.",
+     "meaningFA": "دوره هفتم اکتبر شروع می‌شود.",
+     "meaningEN": "The course starts on the seventh of October."
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Büro ist im dritten Stock.",
+     "meaningFA": "دفتر در طبقه‌ی سوم است.",
+     "meaningEN": "The office is on the third floor."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie hat am zwanzigsten Juni geheiratet.",
+     "meaningFA": "او بیستم ژوئن ازدواج کرد.",
+     "meaningEN": "She got married on the twentieth of June."
+    },
+    {
+     "id": "ex-5",
+     "german": "Das ist schon meine zweite Tasse Kaffee.",
+     "meaningFA": "این دومین فنجان قهوه‌ی من است.",
+     "meaningEN": "This is already my second cup of coffee."
+    },
+    {
+     "id": "ex-6",
+     "german": "Mein Sohn geht in die vierte Klasse.",
+     "meaningFA": "پسرم کلاس چهارم است.",
+     "meaningEN": "My son is in fourth grade."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Ordnungszahlen",
+     "titleFA": "عددهای ترتیبی",
+     "titleEN": "Ordinal numbers",
+     "style": "simple",
+     "columns": [
+      "heute ist …",
+      "am …"
+     ],
+     "rows": [
+      {
+       "rowLabel": "1.",
+       "cells": [
+        "der erste",
+        "am ersten"
+       ]
+      },
+      {
+       "rowLabel": "3.",
+       "cells": [
+        "der dritte",
+        "am dritten"
+       ]
+      },
+      {
+       "rowLabel": "7.",
+       "cells": [
+        "der siebte",
+        "am siebten"
+       ]
+      },
+      {
+       "rowLabel": "8.",
+       "cells": [
+        "der achte",
+        "am achten"
+       ]
+      },
+      {
+       "rowLabel": "20.",
+       "cells": [
+        "der zwanzigste",
+        "am zwanzigsten"
+       ]
+      },
+      {
+       "rowLabel": "31.",
+       "cells": [
+        "der einunddreißigste",
+        "am einunddreißigsten"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "zahlwoerter"
+   ],
+   "exerciseSlugs": [
+    "ex-ordnungszahlen-datum-1",
+    "ex-ordnungszahlen-datum-2",
+    "ex-ordnungszahlen-datum-3",
+    "ex-ordnungszahlen-datum-4",
+    "ex-ordnungszahlen-datum-5",
+    "ex-ordnungszahlen-datum-6",
+    "ex-ordnungszahlen-datum-7",
+    "ex-ordnungszahlen-datum-8"
    ]
   }
  ],
@@ -1111,6 +1513,346 @@
     {
      "fa": "«eins» مانند آرتیکل نامعین صرف می‌شود: «eine» (مؤنث)، «einen» (مذکر در Akkusativ).",
      "en": "'eins' is declined like the indefinite article: 'eine' (fem.), 'einen' (masc. accusative)."
+    }
+   ]
+  },
+  {
+   "id": "ex-zahl-5",
+   "lessonSlug": "zahlwoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فیلم ساعت هشت و نیم شروع می‌شود)",
+   "promptEN": "Complete with the correct form. (Meaning: The film starts at half past eight)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Film beginnt um halb ___.",
+    "correctAnswer": "neun",
+    "alternatives": [
+     "acht",
+     "zehn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Film beginnt um halb neun.",
+   "erklaerung": [
+    {
+     "de": "Der Film beginnt um halb neun.",
+     "fa": "فیلم ساعت هشت و نیم شروع می‌شود.",
+     "en": "The film starts at half past eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-zahl-6",
+   "lessonSlug": "zahlwoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این سه یورو و پنجاه سنت می‌شود)",
+   "promptEN": "Complete with the correct form. (Meaning: That is three euros fifty)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das kostet drei ___ fünfzig.",
+    "correctAnswer": "Euro",
+    "alternatives": [
+     "Euros",
+     "Euren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das kostet drei Euro fünfzig.",
+   "erklaerung": [
+    {
+     "de": "Das kostet drei Euro fünfzig.",
+     "fa": "این سه یورو و پنجاه سنت می‌شود.",
+     "en": "That is three euros fifty."
+    }
+   ]
+  },
+  {
+   "id": "ex-zahl-7",
+   "lessonSlug": "zahlwoerter",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "16",
+      "right": "sechzehn"
+     },
+     {
+      "left": "60",
+      "right": "sechzig"
+     },
+     {
+      "left": "21",
+      "right": "einundzwanzig"
+     },
+     {
+      "left": "12",
+      "right": "zwölf"
+     },
+     {
+      "left": "30",
+      "right": "dreißig"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "16 – sechzehn · 60 – sechzig · 21 – einundzwanzig · 12 – zwölf · 30 – dreißig",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-zahl-8",
+   "lessonSlug": "zahlwoerter",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: دخترم هفده ساله است)",
+   "promptEN": "Form a correct sentence. (Meaning: My daughter is seventeen years old)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Tochter",
+     "alt",
+     "Meine",
+     "Jahre",
+     "siebzehn",
+     "ist"
+    ],
+    "correctSentence": "Meine Tochter ist siebzehn Jahre alt."
+   },
+   "explanationAfterAnswerDE": "Meine Tochter ist siebzehn Jahre alt.",
+   "erklaerung": [
+    {
+     "de": "Meine Tochter ist siebzehn Jahre alt.",
+     "fa": "دخترم هفده ساله است.",
+     "en": "My daughter is seventeen years old."
+    }
+   ]
+  },
+  {
+   "id": "ex-ordnungszahlen-datum-1",
+   "lessonSlug": "ordnungszahlen-datum",
+   "type": "multipleChoice",
+   "promptDE": "Der Termin ist am ___ März.",
+   "promptFA": "قرار هشتم مارس است. کدام درست است؟",
+   "promptEN": "The appointment is on the eighth of March. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "acht",
+     "achtten",
+     "achte",
+     "achten"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "am achten März",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "am achten März",
+       "fa": "بعد از am داتیو با -en",
+       "en": "after am, dative with -en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-ordnungszahlen-datum-2",
+   "lessonSlug": "ordnungszahlen-datum",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امروز سوم ماه مه است)",
+   "promptEN": "Complete with the correct form. (Meaning: Today is the third of May)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute ist der ___ Mai.",
+    "correctAnswer": "dritte",
+    "alternatives": [
+     "dreite",
+     "dritten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Heute ist der dritte Mai.",
+   "erklaerung": [
+    {
+     "de": "Heute ist der dritte Mai.",
+     "fa": "امروز سوم ماه مه است.",
+     "en": "Today is the third of May."
+    }
+   ]
+  },
+  {
+   "id": "ex-ordnungszahlen-datum-3",
+   "lessonSlug": "ordnungszahlen-datum",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تولدم هفتم ژوئیه است)",
+   "promptEN": "Complete with the correct form. (Meaning: My birthday is on the seventh of July)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe am ___ Juli Geburtstag.",
+    "correctAnswer": "siebten",
+    "alternatives": [
+     "siebte",
+     "sieben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe am siebten Juli Geburtstag.",
+   "erklaerung": [
+    {
+     "de": "Ich habe am siebten Juli Geburtstag.",
+     "fa": "تولدم هفتم ژوئیه است.",
+     "en": "My birthday is on the seventh of July."
+    }
+   ]
+  },
+  {
+   "id": "ex-ordnungszahlen-datum-4",
+   "lessonSlug": "ordnungszahlen-datum",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در طبقه‌ی اول زندگی می‌کنیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We live on the first floor)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir wohnen im ___ Stock.",
+    "correctAnswer": "ersten",
+    "alternatives": [
+     "erste",
+     "einsten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir wohnen im ersten Stock.",
+   "erklaerung": [
+    {
+     "de": "Wir wohnen im ersten Stock.",
+     "fa": "در طبقه‌ی اول زندگی می‌کنیم.",
+     "en": "We live on the first floor."
+    }
+   ]
+  },
+  {
+   "id": "ex-ordnungszahlen-datum-5",
+   "lessonSlug": "ordnungszahlen-datum",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: از اول تا دهم اوت مرخصی داریم)",
+   "promptEN": "Complete with the correct form. (Meaning: We are on holiday from the first to the tenth of August)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben vom ersten bis ___ zehnten August Urlaub.",
+    "correctAnswer": "zum",
+    "alternatives": [
+     "am",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir haben vom ersten bis zum zehnten August Urlaub.",
+   "erklaerung": [
+    {
+     "de": "Wir haben vom ersten bis zum zehnten August Urlaub.",
+     "fa": "از اول تا دهم اوت مرخصی داریم.",
+     "en": "We are on holiday from the first to the tenth of August."
+    }
+   ]
+  },
+  {
+   "id": "ex-ordnungszahlen-datum-6",
+   "lessonSlug": "ordnungszahlen-datum",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: دوره بیستم سپتامبر شروع می‌شود)",
+   "promptEN": "Form a correct sentence. (Meaning: The course starts on the twentieth of September)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Kurs",
+     "September",
+     "am",
+     "beginnt",
+     "zwanzigsten",
+     "Der"
+    ],
+    "correctSentence": "Der Kurs beginnt am zwanzigsten September."
+   },
+   "explanationAfterAnswerDE": "Der Kurs beginnt am zwanzigsten September.",
+   "erklaerung": [
+    {
+     "de": "Der Kurs beginnt am zwanzigsten September.",
+     "fa": "دوره بیستم سپتامبر شروع می‌شود.",
+     "en": "The course starts on the twentieth of September."
+    }
+   ]
+  },
+  {
+   "id": "ex-ordnungszahlen-datum-7",
+   "lessonSlug": "ordnungszahlen-datum",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "1.",
+      "right": "der erste"
+     },
+     {
+      "left": "3.",
+      "right": "der dritte"
+     },
+     {
+      "left": "7.",
+      "right": "der siebte"
+     },
+     {
+      "left": "8.",
+      "right": "der achte"
+     },
+     {
+      "left": "20.",
+      "right": "der zwanzigste"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "1. – der erste · 3. – der dritte · 7. – der siebte · 8. – der achte · 20. – der zwanzigste",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-ordnungszahlen-datum-8",
+   "lessonSlug": "ordnungszahlen-datum",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute ist der achte Juni.",
+    "instructionDE": "Beantworte damit die Frage 'Wann ist die Prüfung?'. Beginne mit 'Die Prüfung ist'. Schreib den ganzen Satz.",
+    "instructionFA": "با همین تاریخ بگو امتحان کی است. با «Die Prüfung ist» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use this date to say when the exam is. Start with 'Die Prüfung ist'. Write the whole sentence.",
+    "correctAnswer": "Die Prüfung ist am achten Juni."
+   },
+   "explanationAfterAnswerDE": "Die Prüfung ist am achten Juni.",
+   "erklaerung": [
+    {
+     "de": "Die Prüfung ist am achten Juni.",
+     "fa": "امتحان هشتم ژوئن است.",
+     "en": "The exam is on the eighth of June."
     }
    ]
   }

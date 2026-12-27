@@ -240,6 +240,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 
 | Datum | Stufe | Änderung |
 |---|---|---|
+| 2026-12-27 | Stufe 5, Runde 1 | 14 Lektionen A1/A2 einstufig und ergänzt, 10 neue A2-Lektionen (Liste: STRUKTUR 7ح); `die-vier-faelle` jetzt A2. |
 | 2026-12-27 | Artikel | Ordner «Genus und Plural»: `genusbestimmung` (A1) erweitert, neu `genus-endungen`, `genus-gruppen` (A2), `genus-ge-komposita` (B1), `genus-zwei-artikel` (B2), alle in `nomen.json`; Wächter `test/genus_lektionen_test.dart`. |
 | 2026-12-25 | Ordner | Jede Lektion liegt in genau einem Ordner (`ordner` im Katalog, 54 Ordner); `thema` kommt vom Ordner, `reihe` entfällt; Nummer je Ordner und Niveau ab 1; Startseite je Lektion (`/grammatik/start/:slug`). |
 | 2026-12-26 | Struktur 2 | Deck «Nomen · Verb · Adjektiv + Präposition»: 19 Lektionen A1–C1 mit je einem Niveau (12 neu in `praepositionen.json`, 7 gemeinsam mit «Verben mit Präpositionen»); Eintrag `praepositionen-cluster` aufgelöst; Ordner `feste_praepositionen` heißt «Nomen und Adjektive mit Präposition»; `/praepositionen/grammar` = `DeckGrammatikScreen`. |

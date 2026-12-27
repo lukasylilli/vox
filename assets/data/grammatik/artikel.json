@@ -196,7 +196,11 @@
     "ex-bestimm-1",
     "ex-bestimm-2",
     "ex-bestimm-3",
-    "ex-bestimm-4"
+    "ex-bestimm-4",
+    "ex-bestimm-5",
+    "ex-bestimm-6",
+    "ex-bestimm-7",
+    "ex-bestimm-8"
    ]
   },
   {
@@ -337,17 +341,16 @@
    "titleFA": "آرتیکل ملکی",
    "titleEN": "The Possessive Article",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "artikel",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Wem gehört das?",
+     "headingFA": "این مال کیست؟",
+     "headingEN": "Who does it belong to?",
      "bodyDE": "Possessivartikel (mein, dein, sein, ihr, unser, euer, ihr/Ihr) zeigen Besitz an und werden wie 'ein' dekliniert. Sie stimmen im Genus und Kasus mit dem folgenden Nomen überein.",
      "teile": [
       {
@@ -423,6 +426,76 @@
          "en": "accusative, like einen"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Die Endung: mein oder meine?",
+     "headingFA": "پایان: mein یا meine؟",
+     "headingEN": "The ending: mein or meine?",
+     "bodyDE": "Die Endung kommt vom Nomen, nicht vom Besitzer. Im Nominativ: maskulin und neutrum ohne Endung (mein Vater, mein Kind), feminin und Plural mit -e (meine Mutter, meine Kinder).",
+     "teile": [
+      {
+       "fa": "به اسمی که بعدش می‌آید نگاه کن:",
+       "en": "Look at the noun that follows:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "mein Vater",
+         "fa": "der، بدون پایان",
+         "en": "der, no ending"
+        },
+        {
+         "de": "mein Kind",
+         "fa": "das، بدون پایان",
+         "en": "das, no ending"
+        },
+        {
+         "de": "meine Mutter",
+         "fa": "die، با -e",
+         "en": "die, with -e"
+        },
+        {
+         "de": "meine Kinder",
+         "fa": "جمع، با -e",
+         "en": "plural, with -e"
+        }
+       ]
+      },
+      {
+       "de": "**Mein** Vater kocht, **meine** Mutter liest.",
+       "fa": "پدرم آشپزی می‌کند، مادرم کتاب می‌خواند.",
+       "en": "My father is cooking, my mother is reading."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "sein oder ihr?",
+     "headingFA": "sein یا ihr؟",
+     "headingEN": "sein or ihr?",
+     "bodyDE": "Für einen Mann sagt man «sein», für eine Frau «ihr»: Peter und seine Schwester, Anna und ihre Schwester. «Ihr» mit großem I ist die höfliche Form für «Sie».",
+     "teile": [
+      {
+       "fa": "در فارسی برای هر دو «ـَش» می‌گوییم، ولی در آلمانی فرق دارد:",
+       "en": "Persian uses one form for both, but German has two:"
+      },
+      {
+       "de": "Das ist Peter und das ist **seine** Schwester.",
+       "fa": "این پتر است و این خواهرش است.",
+       "en": "This is Peter and this is his sister."
+      },
+      {
+       "de": "Das ist Anna und das ist **ihre** Schwester.",
+       "fa": "این آنا است و این خواهرش است.",
+       "en": "This is Anna and this is her sister."
+      },
+      {
+       "de": "Wie ist **Ihr** Name?",
+       "fa": "اسم شما چیست؟",
+       "en": "What is your name?"
       }
      ]
     }
@@ -523,13 +596,230 @@
     }
    ],
    "relatedSlugs": [
+    "possessivartikel-endungen",
     "bestimmter-unbestimmter-artikel"
    ],
    "exerciseSlugs": [
     "ex-poss-1",
     "ex-poss-2",
     "ex-poss-3",
-    "ex-poss-4"
+    "ex-poss-4",
+    "ex-poss-5",
+    "ex-poss-6",
+    "ex-poss-7",
+    "ex-poss-8"
+   ]
+  },
+  {
+   "id": "possessivartikel-endungen",
+   "slug": "possessivartikel-endungen",
+   "titleDE": "meinen, meinem, meiner: Possessivartikel im Akkusativ und Dativ",
+   "titleFA": "meinen، meinem، meiner: مالکیت در آکوزاتیو و داتیو",
+   "titleEN": "Possessives in the Accusative and Dative",
+   "levels": [
+    "A2"
+   ],
+   "category": "artikel",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Akkusativ: nur maskulin ist anders",
+     "headingFA": "آکوزاتیو: فقط مذکر عوض می‌شود",
+     "headingEN": "Accusative: only masculine changes",
+     "bodyDE": "Im Akkusativ ändert sich nur die maskuline Form: mein Bruder – ich sehe meinen Bruder. Feminin, neutrum und Plural bleiben wie im Nominativ.",
+     "teile": [
+      {
+       "fa": "فقط der عوض می‌شود و -en می‌گیرد:",
+       "en": "Only der changes and takes -en:"
+      },
+      {
+       "de": "Ich besuche **meinen** Bruder.",
+       "fa": "به دیدن برادرم می‌روم.",
+       "en": "I'm visiting my brother."
+      },
+      {
+       "de": "Ich besuche **meine** Schwester.",
+       "fa": "به دیدن خواهرم می‌روم.",
+       "en": "I'm visiting my sister."
+      },
+      {
+       "de": "Suchst du **dein** Handy?",
+       "fa": "دنبال موبایلت می‌گردی؟",
+       "en": "Are you looking for your phone?"
+      },
+      {
+       "de": "Ich besuche mein Bruder.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Dativ: -em, -er, -en",
+     "headingFA": "داتیو: -em، -er و -en",
+     "headingEN": "Dative: -em, -er, -en",
+     "bodyDE": "Im Dativ: maskulin und neutrum -em, feminin -er, Plural -en (und -n am Nomen): mit meinem Vater, mit meiner Mutter, mit meinen Eltern.",
+     "teile": [
+      {
+       "fa": "بعد از mit، bei، von و فعل‌هایی مثل helfen داتیو می‌آید:",
+       "en": "After mit, bei, von and verbs like helfen you need the dative:"
+      },
+      {
+       "de": "Ich fahre mit **meinem** Vater.",
+       "fa": "با پدرم می‌روم.",
+       "en": "I'm going with my father."
+      },
+      {
+       "de": "Er wohnt bei **seiner** Mutter.",
+       "fa": "او پیش مادرش زندگی می‌کند.",
+       "en": "He lives with his mother."
+      },
+      {
+       "de": "Wir helfen **unseren** Kindern.",
+       "fa": "به بچه‌هایمان کمک می‌کنیم.",
+       "en": "We help our children."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "euer verliert ein e",
+     "headingFA": "euer یک e از دست می‌دهد",
+     "headingEN": "euer loses an e",
+     "bodyDE": "Bekommt «euer» eine Endung, fällt das zweite e weg: euer Auto, aber eure Wohnung, euren Hund, eurem Vater.",
+     "teile": [
+      {
+       "fa": "وقتی پایان می‌آید، e وسط حذف می‌شود:",
+       "en": "When an ending is added, the middle e drops out:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "euer Auto",
+         "fa": "بدون پایان",
+         "en": "no ending"
+        },
+        {
+         "de": "eure Wohnung",
+         "fa": "با -e",
+         "en": "with -e"
+        },
+        {
+         "de": "euren Hund",
+         "fa": "با -en",
+         "en": "with -en"
+        }
+       ]
+      },
+      {
+       "de": "Wo habt ihr **euren** Hund?",
+       "fa": "سگتان کجاست؟",
+       "en": "Where is your dog?"
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich habe meinen Schlüssel vergessen.",
+     "meaningFA": "کلیدم را جا گذاشته‌ام.",
+     "meaningEN": "I have forgotten my key."
+    },
+    {
+     "id": "ex-2",
+     "german": "Sie schreibt ihrer Freundin eine Nachricht.",
+     "meaningFA": "او برای دوستش پیام می‌نویسد.",
+     "meaningEN": "She is writing a message to her friend."
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir feiern mit unseren Nachbarn.",
+     "meaningFA": "با همسایه‌هایمان جشن می‌گیریم.",
+     "meaningEN": "We are celebrating with our neighbours."
+    },
+    {
+     "id": "ex-4",
+     "german": "Er verkauft sein altes Fahrrad nicht.",
+     "meaningFA": "او دوچرخه‌ی قدیمی‌اش را نمی‌فروشد.",
+     "meaningEN": "He isn't selling his old bike."
+    },
+    {
+     "id": "ex-5",
+     "german": "Kommt ihr mit eurem Auto?",
+     "meaningFA": "با ماشینتان می‌آیید؟",
+     "meaningEN": "Are you coming in your car?"
+    },
+    {
+     "id": "ex-6",
+     "german": "Haben Sie Ihren Ausweis dabei?",
+     "meaningFA": "کارت شناسایی‌تان همراهتان است؟",
+     "meaningEN": "Do you have your ID with you?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Endungen der Possessivartikel",
+     "titleFA": "پایان‌ها",
+     "titleEN": "Endings",
+     "style": "simple",
+     "columns": [
+      "Nominativ",
+      "Akkusativ",
+      "Dativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin",
+       "cells": [
+        "mein",
+        "meinen",
+        "meinem"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "meine",
+        "meine",
+        "meiner"
+       ]
+      },
+      {
+       "rowLabel": "neutrum",
+       "cells": [
+        "mein",
+        "mein",
+        "meinem"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "meine",
+        "meine",
+        "meinen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "possessivartikel"
+   ],
+   "exerciseSlugs": [
+    "ex-possessivartikel-endungen-1",
+    "ex-possessivartikel-endungen-2",
+    "ex-possessivartikel-endungen-3",
+    "ex-possessivartikel-endungen-4",
+    "ex-possessivartikel-endungen-5",
+    "ex-possessivartikel-endungen-6",
+    "ex-possessivartikel-endungen-7",
+    "ex-possessivartikel-endungen-8"
    ]
   },
   {
@@ -982,6 +1272,109 @@
    ]
   },
   {
+   "id": "ex-bestimm-5",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این یک چراغ است)",
+   "promptEN": "Complete with the correct form. (Meaning: This is a lamp)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist ___ Lampe.",
+    "correctAnswer": "eine",
+    "alternatives": [
+     "ein",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das ist eine Lampe.",
+   "erklaerung": [
+    {
+     "de": "Das ist eine Lampe.",
+     "fa": "این یک چراغ است.",
+     "en": "This is a lamp."
+    }
+   ]
+  },
+  {
+   "id": "ex-bestimm-6",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: آنجا یک ماشین هست. ماشین قرمز است)",
+   "promptEN": "Complete with the correct form. (Meaning: There is a car. The car is red)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Da steht ein Auto. ___ Auto ist rot.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Ein",
+     "Der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Da steht ein Auto. Das Auto ist rot.",
+   "erklaerung": [
+    {
+     "de": "Da steht ein Auto. Das Auto ist rot.",
+     "fa": "آنجا یک ماشین هست. ماشین قرمز است.",
+     "en": "There is a car. The car is red."
+    }
+   ]
+  },
+  {
+   "id": "ex-bestimm-7",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: یک سگ و یک گربه داریم)",
+   "promptEN": "Form a correct sentence. (Meaning: We have a dog and a cat)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Hund",
+     "einen",
+     "haben",
+     "Katze",
+     "und",
+     "Wir",
+     "eine"
+    ],
+    "correctSentence": "Wir haben einen Hund und eine Katze."
+   },
+   "explanationAfterAnswerDE": "Wir haben einen Hund und eine Katze.",
+   "erklaerung": [
+    {
+     "de": "Wir haben einen Hund und eine Katze.",
+     "fa": "یک سگ و یک گربه داریم.",
+     "en": "We have a dog and a cat."
+    }
+   ]
+  },
+  {
+   "id": "ex-bestimm-8",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist ein Hund.",
+    "instructionDE": "Setz den Satz in den Plural. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را جمع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the plural. Write the whole sentence.",
+    "correctAnswer": "Das sind Hunde."
+   },
+   "explanationAfterAnswerDE": "Das sind Hunde.",
+   "erklaerung": [
+    {
+     "de": "Das sind Hunde.",
+     "fa": "این‌ها سگ‌اند.",
+     "en": "These are dogs."
+    }
+   ]
+  },
+  {
    "id": "ex-null-1",
    "lessonSlug": "nullartikel",
    "type": "multipleChoice",
@@ -1195,6 +1588,328 @@
     {
      "fa": "«Haus» خنثی است: «unser» در Nominativ بدون تغییر می‌ماند.",
      "en": "'Haus' is neuter: 'unser' stays unchanged in the nominative."
+    }
+   ]
+  },
+  {
+   "id": "ex-poss-5",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این آنا است و این شوهرش است)",
+   "promptEN": "Complete with the correct form. (Meaning: This is Anna and this is her husband)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist Anna und das ist ___ Mann.",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sein",
+     "ihre"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das ist Anna und das ist ihr Mann.",
+   "erklaerung": [
+    {
+     "de": "Das ist Anna und das ist ihr Mann.",
+     "fa": "این آنا است و این شوهرش است.",
+     "en": "This is Anna and this is her husband."
+    }
+   ]
+  },
+  {
+   "id": "ex-poss-6",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: مادرم خیلی خوب آشپزی می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: My mother cooks very well)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Mutter kocht sehr gut.",
+    "correctAnswer": "Meine",
+    "alternatives": [
+     "Mein",
+     "Meinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Meine Mutter kocht sehr gut.",
+   "erklaerung": [
+    {
+     "de": "Meine Mutter kocht sehr gut.",
+     "fa": "مادرم خیلی خوب آشپزی می‌کند.",
+     "en": "My mother cooks very well."
+    }
+   ]
+  },
+  {
+   "id": "ex-poss-7",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: اسم شما چیست؟)",
+   "promptEN": "Complete with the correct form. (Meaning: What is your name, please?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie ist ___ Name, bitte?",
+    "correctAnswer": "Ihr",
+    "alternatives": [
+     "Sie",
+     "Ihre"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wie ist Ihr Name, bitte?",
+   "erklaerung": [
+    {
+     "de": "Wie ist Ihr Name, bitte?",
+     "fa": "اسم شما چیست؟",
+     "en": "What is your name, please?"
+    }
+   ]
+  },
+  {
+   "id": "ex-poss-8",
+   "lessonSlug": "possessivartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist mein Bruder.",
+    "instructionDE": "Sag es über deine Schwester. Schreib den ganzen Satz.",
+    "instructionFA": "آن را درباره‌ی خواهرت بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it about your sister. Write the whole sentence.",
+    "correctAnswer": "Das ist meine Schwester."
+   },
+   "explanationAfterAnswerDE": "Das ist meine Schwester.",
+   "erklaerung": [
+    {
+     "de": "Das ist meine Schwester.",
+     "fa": "این خواهرم است.",
+     "en": "This is my sister."
+    }
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-1",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "multipleChoice",
+   "promptDE": "Lea fährt mit ___ Bruder nach Linz.",
+   "promptFA": "لئا با برادرش به لینتس می‌رود. کدام درست است؟",
+   "promptEN": "Lea is going to Linz with her brother. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ihren",
+     "ihr",
+     "ihrem",
+     "seinem"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "mit ihrem Bruder",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "mit ihrem Bruder",
+       "fa": "لئا زن است؛ mit با داتیو",
+       "en": "Lea is a woman; mit takes the dative"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-2",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فردا به دیدن برادرم می‌روم)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm visiting my brother tomorrow)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich besuche morgen ___ Bruder.",
+    "correctAnswer": "meinen",
+    "alternatives": [
+     "mein",
+     "meinem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich besuche morgen meinen Bruder.",
+   "erklaerung": [
+    {
+     "de": "Ich besuche morgen meinen Bruder.",
+     "fa": "فردا به دیدن برادرم می‌روم.",
+     "en": "I'm visiting my brother tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-3",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او با مادرش به شهر می‌رود)",
+   "promptEN": "Complete with the correct form. (Meaning: He's going into town with his mother)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er fährt mit ___ Mutter in die Stadt.",
+    "correctAnswer": "seiner",
+    "alternatives": [
+     "seine",
+     "seinem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er fährt mit seiner Mutter in die Stadt.",
+   "erklaerung": [
+    {
+     "de": "Er fährt mit seiner Mutter in die Stadt.",
+     "fa": "او با مادرش به شهر می‌رود.",
+     "en": "He's going into town with his mother."
+    }
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-4",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به بچه‌هایمان در تکلیف کمک می‌کنیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We help our children with their homework)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir helfen ___ Kindern bei den Hausaufgaben.",
+    "correctAnswer": "unseren",
+    "alternatives": [
+     "unsere",
+     "unserem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir helfen unseren Kindern bei den Hausaufgaben.",
+   "erklaerung": [
+    {
+     "de": "Wir helfen unseren Kindern bei den Hausaufgaben.",
+     "fa": "به بچه‌هایمان در تکلیف کمک می‌کنیم.",
+     "en": "We help our children with their homework."
+    }
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-5",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: بچه‌ها، معلمتان کجاست؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Children, where is your teacher?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kinder, wo ist ___ Lehrerin?",
+    "correctAnswer": "eure",
+    "alternatives": [
+     "euer",
+     "euren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kinder, wo ist eure Lehrerin?",
+   "erklaerung": [
+    {
+     "de": "Kinder, wo ist eure Lehrerin?",
+     "fa": "بچه‌ها، معلمتان کجاست؟",
+     "en": "Children, where is your teacher?"
+    }
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-6",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: کلیدش را در دفتر جا گذاشته است)",
+   "promptEN": "Form a correct sentence. (Meaning: She has left her key at the office)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ihren",
+     "im",
+     "Büro",
+     "Sie",
+     "hat",
+     "vergessen",
+     "Schlüssel"
+    ],
+    "correctSentence": "Sie hat ihren Schlüssel im Büro vergessen."
+   },
+   "explanationAfterAnswerDE": "Sie hat ihren Schlüssel im Büro vergessen.",
+   "erklaerung": [
+    {
+     "de": "Sie hat ihren Schlüssel im Büro vergessen.",
+     "fa": "کلیدش را در دفتر جا گذاشته است.",
+     "en": "She has left her key at the office."
+    }
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-7",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "mit … Vater",
+      "right": "meinem"
+     },
+     {
+      "left": "mit … Mutter",
+      "right": "meiner"
+     },
+     {
+      "left": "mit … Eltern",
+      "right": "meinen"
+     },
+     {
+      "left": "Das ist … Vater.",
+      "right": "mein"
+     },
+     {
+      "left": "Das ist … Mutter.",
+      "right": "meine"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "mit … Vater – meinem · mit … Mutter – meiner · mit … Eltern – meinen · Das ist … Vater. – mein · Das ist … Mutter. – meine",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-8",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich sehe meine Schwester.",
+    "instructionDE": "Ersetze 'Schwester' durch 'Bruder'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Schwester بگو Bruder. کل جمله را بنویس.",
+    "instructionEN": "Replace 'Schwester' with 'Bruder'. Write the whole sentence.",
+    "correctAnswer": "Ich sehe meinen Bruder."
+   },
+   "explanationAfterAnswerDE": "Ich sehe meinen Bruder.",
+   "erklaerung": [
+    {
+     "de": "Ich sehe meinen Bruder.",
+     "fa": "برادرم را می‌بینم.",
+     "en": "I see my brother."
     }
    ]
   },

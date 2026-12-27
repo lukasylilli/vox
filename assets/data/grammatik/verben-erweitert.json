@@ -1697,17 +1697,16 @@
    "titleFA": "حالت امری",
    "titleEN": "The Imperative",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "verben",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Drei Formen: du, ihr, Sie",
+     "headingFA": "سه شکل: du، ihr و Sie",
+     "headingEN": "Three forms: du, ihr, Sie",
      "bodyDE": "Der Imperativ wird für Befehle, Bitten und Ratschläge verwendet. Er existiert für 'du', 'ihr' und 'Sie'. Bei 'du' fällt die Endung -st weg, bei starken Verben mit e→i/ie-Wechsel bleibt dieser erhalten.",
      "teile": [
       {
@@ -1767,6 +1766,89 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "So bildet man die Formen",
+     "headingFA": "ساختن هر شکل",
+     "headingEN": "How to make each form",
+     "bodyDE": "du: Präsensform ohne -st und ohne «du» (du kommst – komm!). ihr: Präsensform ohne «ihr» (ihr kommt – kommt!). Sie: Infinitiv + Sie (kommen Sie!).",
+     "teile": [
+      {
+       "fa": "از شکل Präsens شروع کن. برای du، ضمیر و -st را بردار:",
+       "en": "Start from the present tense. For du, drop the pronoun and -st:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "du machst · mach",
+         "fa": "انجام بده",
+         "en": "do"
+        },
+        {
+         "de": "du nimmst · nimm",
+         "fa": "بردار",
+         "en": "take"
+        },
+        {
+         "de": "du gibst · gib",
+         "fa": "بده",
+         "en": "give"
+        }
+       ]
+      },
+      {
+       "fa": "برای ihr فقط ضمیر حذف می‌شود. برای Sie ضمیر بعد از فعل می‌ماند:",
+       "en": "For ihr only the pronoun goes. For Sie the pronoun stays after the verb:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ihr macht · macht",
+         "fa": "انجام بدهید (به دوستان)",
+         "en": "do (to friends)"
+        },
+        {
+         "de": "Sie machen · machen Sie",
+         "fa": "انجام بدهید (رسمی)",
+         "en": "do (formal)"
+        }
+       ]
+      },
+      {
+       "de": "**Mach** bitte die Tür zu!",
+       "fa": "لطفاً در را ببند!",
+       "en": "Please close the door!"
+      },
+      {
+       "de": "**Warten Sie** hier, bitte!",
+       "fa": "لطفاً اینجا صبر کنید!",
+       "en": "Please wait here!"
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Höflich mit «bitte»",
+     "headingFA": "مؤدبانه با bitte",
+     "headingEN": "Polite with bitte",
+     "bodyDE": "Ein Imperativ ohne «bitte» klingt schnell unhöflich. «Bitte» steht am Anfang, in der Mitte oder am Ende. Im Imperativ steht das Verb auf Position 1.",
+     "teile": [
+      {
+       "fa": "فعل امر اول جمله می‌آید. با bitte جمله مؤدبانه می‌شود و جای آن آزاد است.",
+       "en": "The imperative comes first in the sentence. With bitte it sounds polite, and its position is free."
+      },
+      {
+       "de": "**Bitte** sprechen Sie langsam!",
+       "fa": "لطفاً آهسته صحبت کنید!",
+       "en": "Please speak slowly!"
+      },
+      {
+       "de": "Hilf mir **bitte**!",
+       "fa": "لطفاً کمکم کن!",
+       "en": "Please help me!"
+      }
+     ]
     }
    ],
    "examples": [
@@ -1807,15 +1889,360 @@
      "meaningEN": "Don't forget your homework (pl.)!"
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Imperativ: die drei Formen",
+     "titleFA": "سه شکل فعل امر",
+     "titleEN": "Imperative: the three forms",
+     "style": "simple",
+     "columns": [
+      "du",
+      "ihr",
+      "Sie"
+     ],
+     "rows": [
+      {
+       "rowLabel": "machen",
+       "cells": [
+        "mach",
+        "macht",
+        "machen Sie"
+       ]
+      },
+      {
+       "rowLabel": "nehmen",
+       "cells": [
+        "nimm",
+        "nehmt",
+        "nehmen Sie"
+       ]
+      },
+      {
+       "rowLabel": "sprechen",
+       "cells": [
+        "sprich",
+        "sprecht",
+        "sprechen Sie"
+       ]
+      },
+      {
+       "rowLabel": "geben",
+       "cells": [
+        "gib",
+        "gebt",
+        "geben Sie"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "imperativ-besonderheiten",
     "modalverben"
    ],
    "exerciseSlugs": [
     "ex-imp-1",
     "ex-imp-2",
     "ex-imp-3",
-    "ex-imp-4"
+    "ex-imp-4",
+    "ex-imp-5",
+    "ex-imp-6",
+    "ex-imp-7",
+    "ex-imp-8"
+   ]
+  },
+  {
+   "id": "imperativ-besonderheiten",
+   "slug": "imperativ-besonderheiten",
+   "titleDE": "Imperativ: Ruf an! Sei leise! Fahr langsam!",
+   "titleFA": "فعل امر: حالت‌های خاص",
+   "titleEN": "Imperative: Special Cases",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Trennbare Verben: die Vorsilbe am Ende",
+     "headingFA": "فعل‌های جداشدنی: پیشوند آخر جمله",
+     "headingEN": "Separable verbs: the prefix at the end",
+     "bodyDE": "Bei trennbaren Verben steht die Vorsilbe am Ende: aufstehen – Steh auf! Bei reflexiven Verben kommt das Pronomen dazu: Setz dich! Setzt euch! Setzen Sie sich!",
+     "teile": [
+      {
+       "fa": "پیشوند به آخر جمله می‌رود و ضمیر انعکاسی بعد از فعل می‌آید:",
+       "en": "The prefix goes to the end, and the reflexive pronoun follows the verb:"
+      },
+      {
+       "de": "**Ruf** mich morgen **an**!",
+       "fa": "فردا به من زنگ بزن!",
+       "en": "Call me tomorrow!"
+      },
+      {
+       "de": "**Setz dich** bitte!",
+       "fa": "لطفاً بنشین!",
+       "en": "Please sit down!"
+      },
+      {
+       "de": "**Setzen Sie sich** bitte!",
+       "fa": "لطفاً بنشینید!",
+       "en": "Please sit down!"
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "sein, haben und Verben mit ä",
+     "headingFA": "sein، haben و فعل‌های با ä",
+     "headingEN": "sein, haben and verbs with ä",
+     "bodyDE": "sein: sei, seid, seien Sie. haben: hab, habt, haben Sie. Verben mit a – ä bekommen im Imperativ keinen Umlaut: du fährst – fahr!",
+     "teile": [
+      {
+       "fa": "فعل sein شکل خاص خودش را دارد:",
+       "en": "The verb sein has its own forms:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sei",
+         "fa": "du",
+         "en": "du"
+        },
+        {
+         "de": "seid",
+         "fa": "ihr",
+         "en": "ihr"
+        },
+        {
+         "de": "seien Sie",
+         "fa": "Sie",
+         "en": "Sie"
+        }
+       ]
+      },
+      {
+       "de": "**Sei** bitte leise!",
+       "fa": "لطفاً ساکت باش!",
+       "en": "Please be quiet!"
+      },
+      {
+       "fa": "در فعل‌هایی مثل fahren نقطه‌های ä در امر نمی‌آید:",
+       "en": "In verbs like fahren the umlaut disappears in the imperative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "du fährst · fahr",
+         "fa": "رانندگی کن، برو",
+         "en": "drive, go"
+        },
+        {
+         "de": "du schläfst · schlaf",
+         "fa": "بخواب",
+         "en": "sleep"
+        },
+        {
+         "de": "du läufst · lauf",
+         "fa": "بدو",
+         "en": "run"
+        }
+       ]
+      },
+      {
+       "de": "**Fahr** nicht so schnell!",
+       "fa": "این‌قدر تند نرو!",
+       "en": "Don't drive so fast!"
+      },
+      {
+       "de": "Fährst nicht so schnell!",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Mit -e am Ende: warte, öffne",
+     "headingFA": "با -e در آخر: warte و öffne",
+     "headingEN": "With -e at the end: warte, öffne",
+     "bodyDE": "Endet der Stamm auf -t, -d oder auf schwer sprechbare Konsonanten + -n, bekommt «du» ein -e: warte, finde, öffne. Ebenso bei -ig: entschuldige.",
+     "teile": [
+      {
+       "fa": "اگر تلفظ بدون -e سخت باشد، -e می‌آید:",
+       "en": "If it would be hard to pronounce without -e, you add -e:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "warten · warte",
+         "fa": "صبر کن",
+         "en": "wait"
+        },
+        {
+         "de": "öffnen · öffne",
+         "fa": "باز کن",
+         "en": "open"
+        },
+        {
+         "de": "entschuldigen · entschuldige",
+         "fa": "ببخش",
+         "en": "excuse"
+        }
+       ]
+      },
+      {
+       "de": "**Warte** einen Moment!",
+       "fa": "یک لحظه صبر کن!",
+       "en": "Wait a moment!"
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Vorschlag und Ton: Gehen wir! Komm doch mal!",
+     "headingFA": "پیشنهاد و لحن",
+     "headingEN": "Suggestion and tone",
+     "bodyDE": "Mit «wir» macht man einen Vorschlag: Gehen wir! Kleine Wörter machen den Ton freundlicher: Komm doch mit! Schau mal!",
+     "teile": [
+      {
+       "fa": "با wir پیشنهاد می‌دهی. doch و mal امر را دوستانه‌تر می‌کنند:",
+       "en": "With wir you make a suggestion. doch and mal make an imperative friendlier:"
+      },
+      {
+       "de": "**Gehen wir** ins Kino!",
+       "fa": "برویم سینما!",
+       "en": "Let's go to the cinema!"
+      },
+      {
+       "de": "Komm **doch** mit!",
+       "fa": "خب تو هم بیا!",
+       "en": "Do come along!"
+      },
+      {
+       "de": "Schau **mal**!",
+       "fa": "یه نگاه بکن!",
+       "en": "Take a look!"
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Steh bitte sofort auf!",
+     "meaningFA": "لطفاً فوراً بلند شو!",
+     "meaningEN": "Please get up at once!"
+    },
+    {
+     "id": "ex-2",
+     "german": "Seid nicht so laut!",
+     "meaningFA": "این‌قدر سروصدا نکنید!",
+     "meaningEN": "Don't be so loud!"
+    },
+    {
+     "id": "ex-3",
+     "german": "Öffne bitte das Fenster!",
+     "meaningFA": "لطفاً پنجره را باز کن!",
+     "meaningEN": "Please open the window!"
+    },
+    {
+     "id": "ex-4",
+     "german": "Schlaf gut!",
+     "meaningFA": "خوب بخوابی!",
+     "meaningEN": "Sleep well!"
+    },
+    {
+     "id": "ex-5",
+     "german": "Entschuldigen Sie bitte die Störung!",
+     "meaningFA": "لطفاً بابت مزاحمت ببخشید!",
+     "meaningEN": "Please excuse the interruption!"
+    },
+    {
+     "id": "ex-6",
+     "german": "Fangen wir an!",
+     "meaningFA": "شروع کنیم!",
+     "meaningEN": "Let's start!"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Besondere Imperativformen",
+     "titleFA": "شکل‌های خاص امر",
+     "titleEN": "Special imperative forms",
+     "style": "simple",
+     "columns": [
+      "du",
+      "ihr",
+      "Sie"
+     ],
+     "rows": [
+      {
+       "rowLabel": "sein",
+       "cells": [
+        "sei",
+        "seid",
+        "seien Sie"
+       ]
+      },
+      {
+       "rowLabel": "haben",
+       "cells": [
+        "hab",
+        "habt",
+        "haben Sie"
+       ]
+      },
+      {
+       "rowLabel": "fahren",
+       "cells": [
+        "fahr",
+        "fahrt",
+        "fahren Sie"
+       ]
+      },
+      {
+       "rowLabel": "warten",
+       "cells": [
+        "warte",
+        "wartet",
+        "warten Sie"
+       ]
+      },
+      {
+       "rowLabel": "aufstehen",
+       "cells": [
+        "steh auf",
+        "steht auf",
+        "stehen Sie auf"
+       ]
+      },
+      {
+       "rowLabel": "sich setzen",
+       "cells": [
+        "setz dich",
+        "setzt euch",
+        "setzen Sie sich"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "imperativ"
+   ],
+   "exerciseSlugs": [
+    "ex-imperativ-besonderheiten-1",
+    "ex-imperativ-besonderheiten-2",
+    "ex-imperativ-besonderheiten-3",
+    "ex-imperativ-besonderheiten-4",
+    "ex-imperativ-besonderheiten-5",
+    "ex-imperativ-besonderheiten-6",
+    "ex-imperativ-besonderheiten-7",
+    "ex-imperativ-besonderheiten-8"
    ]
   },
   {
@@ -18484,67 +18911,6 @@
  ],
  "exercises": [
   {
-   "id": "ex-unreg-1",
-   "lessonSlug": "unregelmaessig-praesens",
-   "key": "unregelmaessige-verben/ex-unreg-1",
-   "type": "multipleChoice",
-   "promptDE": "Sie ___ jeden Morgen zur Arbeit.",
-   "promptFA": "کدام گزینه درست است؟",
-   "promptEN": "Choose the correct option.",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "fahrt",
-     "fährt",
-     "fahren",
-     "fahre"
-    ],
-    "correctIndex": 1
-   },
-   "explanationAfterAnswerDE": "Bei 'fahren' ändert sich a→ä bei 'du' und 'er/sie/es'.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "du fährst, er fährt",
-       "fa": "صدا عوض می‌شود: a به ä",
-       "en": "vowel change: a to ä"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ex-unreg-2",
-   "lessonSlug": "unregelmaessig-praesens",
-   "key": "unregelmaessige-verben/ex-unreg-2",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن.",
-   "promptEN": "Complete with the correct form.",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Er ___ (essen) gern Pizza.",
-    "correctAnswer": "isst",
-    "alternatives": [
-     "esst",
-     "essen"
-    ]
-   },
-   "explanationAfterAnswerDE": "Bei 'essen' ändert sich e→i bei 'er/sie/es'.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "er isst",
-       "fa": "صدا عوض می‌شود: e به i",
-       "en": "vowel change: e to i"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "ex-unreg-3",
    "lessonSlug": "unregelmaessige-verben",
    "type": "transform",
@@ -18600,6 +18966,240 @@
     {
      "fa": "Partizip II افعال بی‌قاعده باید حفظ شود.",
      "en": "The Partizip II of irregular verbs must be memorized."
+    }
+   ]
+  },
+  {
+   "id": "ex-unregform-1",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "multipleChoice",
+   "promptDE": "fahren – ___ – gefahren",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "fahrte",
+     "fuhr",
+     "fuhrte",
+     "fahr"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "fahren – fuhr – gefahren.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "fahren · fuhr · gefahren",
+       "fa": "سه شکل اصلی",
+       "en": "the three main forms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-unregform-2",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "multipleChoice",
+   "promptDE": "sehen – sah – ___",
+   "promptFA": "شکل درست را انتخاب کن.",
+   "promptEN": "Choose the correct form.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gesehen",
+     "geseht",
+     "gesahen",
+     "gesieht"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Stark: Partizip mit -en.",
+   "erklaerung": [
+    {
+     "fa": "فعل قوی: Partizip با -en.",
+     "en": "Strong: participle in -en."
+    }
+   ]
+  },
+  {
+   "id": "ex-unregform-3",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "matching",
+   "promptDE": "Welche Art ist das Verb? Ordne zu.",
+   "promptFA": "این فعل از کدام نوع است؟ وصل کن.",
+   "promptEN": "Which type of verb is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "kommen – kam – gekommen",
+      "right": "stark"
+     },
+     {
+      "left": "denken – dachte – gedacht",
+      "right": "gemischt"
+     },
+     {
+      "left": "müssen – musste – gemusst",
+      "right": "Modalverb"
+     },
+     {
+      "left": "spielen – spielte – gespielt",
+      "right": "regelmäßig"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "stark: -en · gemischt: neuer Vokal und -t · regelmäßig: gleicher Vokal und -t.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "-en",
+       "fa": "قوی",
+       "en": "strong"
+      },
+      {
+       "de": "-t, neuer Vokal",
+       "fa": "مختلط: صدای تازه",
+       "en": "mixed: new vowel"
+      },
+      {
+       "de": "-t, gleicher Vokal",
+       "fa": "باقاعده: همان صدا",
+       "en": "regular: same vowel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-unregform-4",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "matching",
+   "promptDE": "Wie heißt das Präteritum? Ordne zu.",
+   "promptFA": "Präteritum کدام است؟ وصل کن.",
+   "promptEN": "What is the Präteritum? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "finden",
+      "right": "fand"
+     },
+     {
+      "left": "schreiben",
+      "right": "schrieb"
+     },
+     {
+      "left": "trinken",
+      "right": "trank"
+     },
+     {
+      "left": "bringen",
+      "right": "brachte"
+     },
+     {
+      "left": "sein",
+      "right": "war"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Lerne immer alle drei Formen zusammen.",
+   "erklaerung": [
+    {
+     "fa": "همیشه هر سه شکل را با هم یاد بگیر.",
+     "en": "Always learn all three forms together."
+    }
+   ]
+  },
+  {
+   "id": "ex-unregform-5",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Lehrer ___ gestern sehr leise.",
+    "correctAnswer": "sprach",
+    "alternatives": [
+     "sprechte",
+     "sprich"
+    ]
+   },
+   "explanationAfterAnswerDE": "sprechen – sprach – gesprochen.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sprechen · sprach · gesprochen",
+       "fa": "سه شکل اصلی",
+       "en": "the three main forms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-unregform-6",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir sehen einen Film.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Wir sahen einen Film."
+   },
+   "explanationAfterAnswerDE": "sehen – sah – gesehen.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sehen · sah · gesehen",
+       "fa": "سه شکل اصلی",
+       "en": "the three main forms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-unregform-7",
+   "lessonSlug": "unregelmaessige-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Buch",
+     "Wir",
+     "gelesen",
+     "haben",
+     "das"
+    ],
+    "correctSentence": "Wir haben das Buch gelesen."
+   },
+   "explanationAfterAnswerDE": "lesen – las – gelesen.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "lesen · las · gelesen",
+       "fa": "سه شکل اصلی",
+       "en": "the three main forms"
+      }
+     ]
     }
    ]
   },
@@ -19898,6 +20498,334 @@
     {
      "fa": "امر برای «ihr»: ریشهٔ فعل + -t، بدون ضمیر شخصی.",
      "en": "Imperative for 'ihr': verb stem + -t, without a personal pronoun."
+    }
+   ]
+  },
+  {
+   "id": "ex-imp-5",
+   "lessonSlug": "imperativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: لطفاً بلندتر حرف بزن، صدایت را نمی‌شنوم!)",
+   "promptEN": "Complete with the correct form. (Meaning: Please speak louder, I can't hear you!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ bitte lauter, ich höre dich nicht!",
+    "correctAnswer": "Sprich",
+    "alternatives": [
+     "Sprichst",
+     "Sprecht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sprich bitte lauter, ich höre dich nicht!",
+   "erklaerung": [
+    {
+     "de": "Sprich bitte lauter, ich höre dich nicht!",
+     "fa": "لطفاً بلندتر حرف بزن، صدایت را نمی‌شنوم!",
+     "en": "Please speak louder, I can't hear you!"
+    }
+   ]
+  },
+  {
+   "id": "ex-imp-6",
+   "lessonSlug": "imperativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: لطفاً بنشینید!)",
+   "promptEN": "Complete with the correct form. (Meaning: Please take a seat!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie bitte Platz!",
+    "correctAnswer": "Nehmen",
+    "alternatives": [
+     "Nimm",
+     "Nehmt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nehmen Sie bitte Platz!",
+   "erklaerung": [
+    {
+     "de": "Nehmen Sie bitte Platz!",
+     "fa": "لطفاً بنشینید!",
+     "en": "Please take a seat!"
+    }
+   ]
+  },
+  {
+   "id": "ex-imp-7",
+   "lessonSlug": "imperativ",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "du",
+      "right": "mach"
+     },
+     {
+      "left": "ihr",
+      "right": "macht"
+     },
+     {
+      "left": "Sie",
+      "right": "machen Sie"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "du – mach · ihr – macht · Sie – machen Sie",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-imp-8",
+   "lessonSlug": "imperativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du gibst mir das Buch.",
+    "instructionDE": "Mach daraus einen Imperativ. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به جمله‌ی امری تبدیل کن. کل جمله را بنویس.",
+    "instructionEN": "Turn it into an imperative. Write the whole sentence.",
+    "correctAnswer": "Gib mir das Buch!"
+   },
+   "explanationAfterAnswerDE": "Gib mir das Buch!",
+   "erklaerung": [
+    {
+     "de": "Gib mir das Buch!",
+     "fa": "کتاب را به من بده!",
+     "en": "Give me the book!"
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-1",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "multipleChoice",
+   "promptDE": "___ bitte vorsichtig, Kinder!",
+   "promptFA": "لطفاً مراقب باشید، بچه‌ها! کدام درست است؟",
+   "promptEN": "Please be careful, children! Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sind",
+     "Seid",
+     "Sei",
+     "Seien Sie"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "seid",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "seid",
+       "fa": "امر فعل sein برای ihr",
+       "en": "imperative of sein for ihr"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-2",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: لوکاس، لطفاً ساکت باش، بچه خواب است!)",
+   "promptEN": "Complete with the correct form. (Meaning: Lukas, please be quiet, the baby is asleep!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Lukas, ___ bitte leise, das Baby schläft!",
+    "correctAnswer": "sei",
+    "alternatives": [
+     "bist",
+     "seid"
+    ]
+   },
+   "explanationAfterAnswerDE": "Lukas, sei bitte leise, das Baby schläft!",
+   "erklaerung": [
+    {
+     "de": "Lukas, sei bitte leise, das Baby schläft!",
+     "fa": "لوکاس، لطفاً ساکت باش، بچه خواب است!",
+     "en": "Lukas, please be quiet, the baby is asleep!"
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-3",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: آهسته برو، خیابان خیس است!)",
+   "promptEN": "Complete with the correct form. (Meaning: Drive slowly, the road is wet!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ langsam, die Straße ist nass!",
+    "correctAnswer": "Fahr",
+    "alternatives": [
+     "Fähr",
+     "Fährst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Fahr langsam, die Straße ist nass!",
+   "erklaerung": [
+    {
+     "de": "Fahr langsam, die Straße ist nass!",
+     "fa": "آهسته برو، خیابان خیس است!",
+     "en": "Drive slowly, the road is wet!"
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-4",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: بچه‌ها، لطفاً بنشینید!)",
+   "promptEN": "Complete with the correct form. (Meaning: Please sit down, children!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Setzt ___ bitte, Kinder!",
+    "correctAnswer": "euch",
+    "alternatives": [
+     "dich",
+     "sich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Setzt euch bitte, Kinder!",
+   "erklaerung": [
+    {
+     "de": "Setzt euch bitte, Kinder!",
+     "fa": "بچه‌ها، لطفاً بنشینید!",
+     "en": "Please sit down, children!"
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-5",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: لطفاً منتظر من بمان!)",
+   "promptEN": "Complete with the correct form. (Meaning: Please wait for me!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ bitte auf mich!",
+    "correctAnswer": "Warte",
+    "alternatives": [
+     "Wartest",
+     "Warten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Warte bitte auf mich!",
+   "erklaerung": [
+    {
+     "de": "Warte bitte auf mich!",
+     "fa": "لطفاً منتظر من بمان!",
+     "en": "Please wait for me!"
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-6",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: پنجره‌ی حمام را ببند!)",
+   "promptEN": "Form a correct sentence. (Meaning: Close the bathroom window!)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "das",
+     "im",
+     "Mach",
+     "Fenster",
+     "Bad",
+     "zu"
+    ],
+    "correctSentence": "Mach das Fenster im Bad zu!"
+   },
+   "explanationAfterAnswerDE": "Mach das Fenster im Bad zu!",
+   "erklaerung": [
+    {
+     "de": "Mach das Fenster im Bad zu!",
+     "fa": "پنجره‌ی حمام را ببند!",
+     "en": "Close the bathroom window!"
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-7",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sein (du)",
+      "right": "sei"
+     },
+     {
+      "left": "sein (ihr)",
+      "right": "seid"
+     },
+     {
+      "left": "haben (du)",
+      "right": "hab"
+     },
+     {
+      "left": "fahren (du)",
+      "right": "fahr"
+     },
+     {
+      "left": "warten (du)",
+      "right": "warte"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "sein (du) – sei · sein (ihr) – seid · haben (du) – hab · fahren (du) – fahr · warten (du) – warte",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-8",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du stehst jetzt auf.",
+    "instructionDE": "Mach daraus einen Imperativ. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به جمله‌ی امری تبدیل کن. کل جمله را بنویس.",
+    "instructionEN": "Turn it into an imperative. Write the whole sentence.",
+    "correctAnswer": "Steh jetzt auf!"
+   },
+   "explanationAfterAnswerDE": "Steh jetzt auf!",
+   "erklaerung": [
+    {
+     "de": "Steh jetzt auf!",
+     "fa": "حالا بلند شو!",
+     "en": "Get up now!"
     }
    ]
   },
@@ -24013,6 +24941,67 @@
    ]
   },
   {
+   "id": "ex-unreg-1",
+   "lessonSlug": "unregelmaessig-praesens",
+   "key": "unregelmaessige-verben/ex-unreg-1",
+   "type": "multipleChoice",
+   "promptDE": "Sie ___ jeden Morgen zur Arbeit.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "fahrt",
+     "fährt",
+     "fahren",
+     "fahre"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Bei 'fahren' ändert sich a→ä bei 'du' und 'er/sie/es'.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "du fährst, er fährt",
+       "fa": "صدا عوض می‌شود: a به ä",
+       "en": "vowel change: a to ä"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-unreg-2",
+   "lessonSlug": "unregelmaessig-praesens",
+   "key": "unregelmaessige-verben/ex-unreg-2",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ (essen) gern Pizza.",
+    "correctAnswer": "isst",
+    "alternatives": [
+     "esst",
+     "essen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bei 'essen' ändert sich e→i bei 'er/sie/es'.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "er isst",
+       "fa": "صدا عوض می‌شود: e به i",
+       "en": "vowel change: e to i"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "ex-unregpr-1",
    "lessonSlug": "unregelmaessig-praesens",
    "type": "multipleChoice",
@@ -24306,240 +25295,6 @@
        "de": "schlafen",
        "fa": "صدا عوض می‌شود: a به ä",
        "en": "vowel change: a to ä"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ex-unregform-1",
-   "lessonSlug": "unregelmaessige-verben",
-   "type": "multipleChoice",
-   "promptDE": "fahren – ___ – gefahren",
-   "promptFA": "شکل درست را انتخاب کن.",
-   "promptEN": "Choose the correct form.",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "fahrte",
-     "fuhr",
-     "fuhrte",
-     "fahr"
-    ],
-    "correctIndex": 1
-   },
-   "explanationAfterAnswerDE": "fahren – fuhr – gefahren.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "fahren · fuhr · gefahren",
-       "fa": "سه شکل اصلی",
-       "en": "the three main forms"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ex-unregform-2",
-   "lessonSlug": "unregelmaessige-verben",
-   "type": "multipleChoice",
-   "promptDE": "sehen – sah – ___",
-   "promptFA": "شکل درست را انتخاب کن.",
-   "promptEN": "Choose the correct form.",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "gesehen",
-     "geseht",
-     "gesahen",
-     "gesieht"
-    ],
-    "correctIndex": 0
-   },
-   "explanationAfterAnswerDE": "Stark: Partizip mit -en.",
-   "erklaerung": [
-    {
-     "fa": "فعل قوی: Partizip با -en.",
-     "en": "Strong: participle in -en."
-    }
-   ]
-  },
-  {
-   "id": "ex-unregform-3",
-   "lessonSlug": "unregelmaessige-verben",
-   "type": "matching",
-   "promptDE": "Welche Art ist das Verb? Ordne zu.",
-   "promptFA": "این فعل از کدام نوع است؟ وصل کن.",
-   "promptEN": "Which type of verb is it? Match.",
-   "payload": {
-    "type": "matching",
-    "pairs": [
-     {
-      "left": "kommen – kam – gekommen",
-      "right": "stark"
-     },
-     {
-      "left": "denken – dachte – gedacht",
-      "right": "gemischt"
-     },
-     {
-      "left": "müssen – musste – gemusst",
-      "right": "Modalverb"
-     },
-     {
-      "left": "spielen – spielte – gespielt",
-      "right": "regelmäßig"
-     }
-    ]
-   },
-   "explanationAfterAnswerDE": "stark: -en · gemischt: neuer Vokal und -t · regelmäßig: gleicher Vokal und -t.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "-en",
-       "fa": "قوی",
-       "en": "strong"
-      },
-      {
-       "de": "-t, neuer Vokal",
-       "fa": "مختلط: صدای تازه",
-       "en": "mixed: new vowel"
-      },
-      {
-       "de": "-t, gleicher Vokal",
-       "fa": "باقاعده: همان صدا",
-       "en": "regular: same vowel"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ex-unregform-4",
-   "lessonSlug": "unregelmaessige-verben",
-   "type": "matching",
-   "promptDE": "Wie heißt das Präteritum? Ordne zu.",
-   "promptFA": "Präteritum کدام است؟ وصل کن.",
-   "promptEN": "What is the Präteritum? Match.",
-   "payload": {
-    "type": "matching",
-    "pairs": [
-     {
-      "left": "finden",
-      "right": "fand"
-     },
-     {
-      "left": "schreiben",
-      "right": "schrieb"
-     },
-     {
-      "left": "trinken",
-      "right": "trank"
-     },
-     {
-      "left": "bringen",
-      "right": "brachte"
-     },
-     {
-      "left": "sein",
-      "right": "war"
-     }
-    ]
-   },
-   "explanationAfterAnswerDE": "Lerne immer alle drei Formen zusammen.",
-   "erklaerung": [
-    {
-     "fa": "همیشه هر سه شکل را با هم یاد بگیر.",
-     "en": "Always learn all three forms together."
-    }
-   ]
-  },
-  {
-   "id": "ex-unregform-5",
-   "lessonSlug": "unregelmaessige-verben",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن.",
-   "promptEN": "Complete with the correct form.",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Der Lehrer ___ gestern sehr leise.",
-    "correctAnswer": "sprach",
-    "alternatives": [
-     "sprechte",
-     "sprich"
-    ]
-   },
-   "explanationAfterAnswerDE": "sprechen – sprach – gesprochen.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "sprechen · sprach · gesprochen",
-       "fa": "سه شکل اصلی",
-       "en": "the three main forms"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ex-unregform-6",
-   "lessonSlug": "unregelmaessige-verben",
-   "type": "transform",
-   "promptDE": "Forme den Satz um.",
-   "promptFA": "جمله را تغییر بده.",
-   "promptEN": "Rewrite the sentence.",
-   "payload": {
-    "type": "transform",
-    "sourceSentence": "Wir sehen einen Film.",
-    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
-    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
-    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
-    "correctAnswer": "Wir sahen einen Film."
-   },
-   "explanationAfterAnswerDE": "sehen – sah – gesehen.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "sehen · sah · gesehen",
-       "fa": "سه شکل اصلی",
-       "en": "the three main forms"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ex-unregform-7",
-   "lessonSlug": "unregelmaessige-verben",
-   "type": "wordOrder",
-   "promptDE": "Bilde einen richtigen Satz.",
-   "promptFA": "جمله را به‌درستی بچین.",
-   "promptEN": "Form a correct sentence.",
-   "payload": {
-    "type": "wordOrder",
-    "shuffledWords": [
-     "Buch",
-     "Wir",
-     "gelesen",
-     "haben",
-     "das"
-    ],
-    "correctSentence": "Wir haben das Buch gelesen."
-   },
-   "explanationAfterAnswerDE": "lesen – las – gelesen.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "lesen · las · gelesen",
-       "fa": "سه شکل اصلی",
-       "en": "the three main forms"
       }
      ]
     }

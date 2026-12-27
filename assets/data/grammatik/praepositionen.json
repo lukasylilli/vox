@@ -31,17 +31,16 @@
    "titleFA": "حرف‌اضافه با Akkusativ",
    "titleEN": "Prepositions with the Accusative",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "praepositionen",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Fünf Präpositionen und entlang",
+     "headingFA": "پنج حرف اضافه و entlang",
+     "headingEN": "Five prepositions and entlang",
      "bodyDE": "Diese Präpositionen verlangen immer den Akkusativ: für, durch, gegen, ohne, um, entlang (nachgestellt).",
      "teile": [
       {
@@ -102,6 +101,72 @@
        "en": "We walk along the river."
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Artikel nach für, ohne, durch",
+     "headingFA": "آرتیکل بعد از für، ohne و durch",
+     "headingEN": "The article after für, ohne, durch",
+     "bodyDE": "Nach diesen Präpositionen ändert sich nur der maskuline Artikel: der – den, ein – einen, mein – meinen. Feminin, neutrum und Plural bleiben gleich.",
+     "teile": [
+      {
+       "fa": "فقط der عوض می‌شود، بقیه مثل قبل می‌مانند:",
+       "en": "Only der changes, the others stay the same:"
+      },
+      {
+       "de": "Der Kaffee ist **für den** Chef.",
+       "fa": "قهوه برای رئیس است.",
+       "en": "The coffee is for the boss."
+      },
+      {
+       "de": "Die Blumen sind **für die** Lehrerin.",
+       "fa": "گل‌ها برای معلم است.",
+       "en": "The flowers are for the teacher."
+      },
+      {
+       "de": "Der Kaffee ist für der Chef.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "ضمیر هم در آکوزاتیو می‌آید:",
+       "en": "Pronouns are in the accusative, too:"
+      },
+      {
+       "de": "Ist das **für mich**?",
+       "fa": "این برای من است؟",
+       "en": "Is that for me?"
+      },
+      {
+       "de": "Ich gehe nicht **ohne dich**.",
+       "fa": "بدون تو نمی‌روم.",
+       "en": "I'm not going without you."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Bedeutung im Alltag",
+     "headingFA": "معنی در زندگی روزمره",
+     "headingEN": "Meaning in everyday life",
+     "bodyDE": "für = Ziel oder Person, ohne = nicht mit, durch = auf einer Seite hinein, auf der anderen hinaus, gegen = Kontakt oder nicht einverstanden, um = im Kreis oder Uhrzeit.",
+     "teile": [
+      {
+       "fa": "um برای ساعت هم می‌آید:",
+       "en": "um is also used for clock times:"
+      },
+      {
+       "de": "Der Kurs beginnt **um** neun Uhr.",
+       "fa": "کلاس ساعت نه شروع می‌شود.",
+       "en": "The class starts at nine o'clock."
+      },
+      {
+       "de": "Das Auto fährt **gegen** einen Baum.",
+       "fa": "ماشین به درخت می‌خورد.",
+       "en": "The car hits a tree."
+      }
+     ]
     }
    ],
    "examples": [
@@ -142,8 +207,56 @@
      "meaningEN": "The path runs along the river."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Akkusativ nach Präposition",
+     "titleFA": "آکوزاتیو بعد از حرف اضافه",
+     "titleEN": "Accusative after a preposition",
+     "style": "simple",
+     "columns": [
+      "bestimmt",
+      "unbestimmt",
+      "Pronomen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin",
+       "cells": [
+        "für den Mann",
+        "für einen Mann",
+        "für ihn"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "für die Frau",
+        "für eine Frau",
+        "für sie"
+       ]
+      },
+      {
+       "rowLabel": "neutrum",
+       "cells": [
+        "für das Kind",
+        "für ein Kind",
+        "für es"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "für die Kinder",
+        "für Kinder",
+        "für sie"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "bis-gegen-um",
     "akkusativergaenzung",
     "wechselpraepositionen"
    ],
@@ -151,7 +264,256 @@
     "ex-akkpraep-1",
     "ex-akkpraep-2",
     "ex-akkpraep-3",
-    "ex-akkpraep-4"
+    "ex-akkpraep-4",
+    "ex-akkpraep-5",
+    "ex-akkpraep-6",
+    "ex-akkpraep-7",
+    "ex-akkpraep-8"
+   ]
+  },
+  {
+   "id": "bis-gegen-um",
+   "slug": "bis-gegen-um",
+   "titleDE": "bis Freitag, gegen acht, um die Ecke: Akkusativ-Präpositionen genauer",
+   "titleFA": "bis، gegen، um و entlang دقیق‌تر",
+   "titleEN": "bis, gegen, um, entlang in Detail",
+   "levels": [
+    "A2"
+   ],
+   "category": "praepositionen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "bis: Ende einer Zeit oder Strecke",
+     "headingFA": "bis: پایان زمان یا راه",
+     "headingEN": "bis: end of a time or a route",
+     "bodyDE": "«Bis» nennt das Ende: bis Freitag, bis morgen, bis München. Vor einem Artikel steht meistens noch «zu»: bis zum Montag, bis zur Post. Dann gilt der Dativ von «zu».",
+     "teile": [
+      {
+       "fa": "بدون آرتیکل فقط bis می‌آید. با آرتیکل bis zum یا bis zur:",
+       "en": "Without an article you use only bis, with an article bis zum or bis zur:"
+      },
+      {
+       "de": "Ich arbeite **bis** Freitag.",
+       "fa": "تا جمعه کار می‌کنم.",
+       "en": "I'm working until Friday."
+      },
+      {
+       "de": "Wir fahren nur **bis** München.",
+       "fa": "فقط تا مونیخ می‌رویم.",
+       "en": "We're only going as far as Munich."
+      },
+      {
+       "de": "Gehen Sie **bis zur** Ampel.",
+       "fa": "تا چراغ راهنما بروید.",
+       "en": "Go as far as the traffic lights."
+      },
+      {
+       "de": "**Bis** morgen!",
+       "fa": "تا فردا!",
+       "en": "See you tomorrow!"
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "um oder gegen?",
+     "headingFA": "um یا gegen؟",
+     "headingEN": "um or gegen?",
+     "bodyDE": "um acht Uhr = genau acht Uhr. gegen acht Uhr = ungefähr acht Uhr. Beim Ort: um den Tisch = im Kreis, um die Ecke = auf der anderen Seite der Ecke.",
+     "teile": [
+      {
+       "fa": "um یعنی دقیق، gegen یعنی حدود:",
+       "en": "um means exactly, gegen means about:"
+      },
+      {
+       "de": "Der Zug fährt **um** acht Uhr.",
+       "fa": "قطار سر ساعت هشت می‌رود.",
+       "en": "The train leaves at eight o'clock."
+      },
+      {
+       "de": "Ich komme **gegen** acht Uhr.",
+       "fa": "حدود ساعت هشت می‌آیم.",
+       "en": "I'll come around eight."
+      },
+      {
+       "de": "Wir sitzen alle **um den** Tisch.",
+       "fa": "همه دور میز نشسته‌ایم.",
+       "en": "We are all sitting round the table."
+      },
+      {
+       "de": "Die Apotheke ist gleich **um die** Ecke.",
+       "fa": "داروخانه همین سر کوچه است.",
+       "en": "The pharmacy is just round the corner."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "entlang steht hinten",
+     "headingFA": "entlang بعد از اسم می‌آید",
+     "headingEN": "entlang comes after the noun",
+     "bodyDE": "«Entlang» steht meistens nach dem Nomen, und das Nomen steht im Akkusativ: die Straße entlang, den Fluss entlang.",
+     "teile": [
+      {
+       "fa": "این حرف اضافه برخلاف بقیه بعد از اسم می‌آید:",
+       "en": "Unlike the others, this preposition follows the noun:"
+      },
+      {
+       "de": "Gehen Sie **die Straße entlang**.",
+       "fa": "در امتداد خیابان بروید.",
+       "en": "Walk along the street."
+      },
+      {
+       "de": "Wir fahren mit dem Rad **den Fluss entlang**.",
+       "fa": "با دوچرخه در امتداد رودخانه می‌رویم.",
+       "en": "We cycle along the river."
+      },
+      {
+       "de": "Gehen Sie entlang die Straße.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "für: Dauer und Meinung",
+     "headingFA": "für: مدت و نظر",
+     "headingEN": "für: duration and opinion",
+     "bodyDE": "«Für» nennt auch eine geplante Dauer (für zwei Wochen), einen Preis (für zehn Euro) und die Zustimmung: Ich bin dafür. «Gegen» ist das Gegenteil: Ich bin dagegen.",
+     "teile": [
+      {
+       "fa": "برای مدت، قیمت و موافقت هم für می‌آید:",
+       "en": "für is also used for duration, price and agreement:"
+      },
+      {
+       "de": "Sie fährt **für** zwei Wochen nach Rom.",
+       "fa": "برای دو هفته به رم می‌رود.",
+       "en": "She's going to Rome for two weeks."
+      },
+      {
+       "de": "Ich habe das Buch **für** fünf Euro gekauft.",
+       "fa": "کتاب را پنج یورو خریدم.",
+       "en": "I bought the book for five euros."
+      },
+      {
+       "de": "Bist du **für** oder **gegen** den Plan?",
+       "fa": "با این برنامه موافقی یا مخالف؟",
+       "en": "Are you for or against the plan?"
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Laden hat bis zwanzig Uhr geöffnet.",
+     "meaningFA": "مغازه تا ساعت بیست باز است.",
+     "meaningEN": "The shop is open until eight p.m."
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir sind gegen Mittag zurück.",
+     "meaningFA": "حدود ظهر برمی‌گردیم.",
+     "meaningEN": "We'll be back around noon."
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Kinder laufen um das Haus.",
+     "meaningFA": "بچه‌ها دور خانه می‌دوند.",
+     "meaningEN": "The children are running round the house."
+    },
+    {
+     "id": "ex-4",
+     "german": "Der Bus fährt durch den Tunnel.",
+     "meaningFA": "اتوبوس از تونل رد می‌شود.",
+     "meaningEN": "The bus goes through the tunnel."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich brauche das Auto für einen Tag.",
+     "meaningFA": "ماشین را برای یک روز لازم دارم.",
+     "meaningEN": "I need the car for one day."
+    },
+    {
+     "id": "ex-6",
+     "german": "Laufen Sie immer diesen Weg entlang.",
+     "meaningFA": "همین راه را مستقیم بروید.",
+     "meaningEN": "Keep walking along this path."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zeit und Ort",
+     "titleFA": "زمان و جا",
+     "titleEN": "Time and place",
+     "style": "simple",
+     "columns": [
+      "Zeit",
+      "Ort"
+     ],
+     "rows": [
+      {
+       "rowLabel": "bis",
+       "cells": [
+        "bis Montag, bis zum Abend",
+        "bis Wien, bis zur Ampel"
+       ]
+      },
+      {
+       "rowLabel": "um",
+       "cells": [
+        "um neun Uhr (genau)",
+        "um den Park (im Kreis)"
+       ]
+      },
+      {
+       "rowLabel": "gegen",
+       "cells": [
+        "gegen neun Uhr (ungefähr)",
+        "gegen die Wand (Kontakt)"
+       ]
+      },
+      {
+       "rowLabel": "durch",
+       "cells": [
+        "durch das ganze Jahr",
+        "durch den Tunnel"
+       ]
+      },
+      {
+       "rowLabel": "entlang",
+       "cells": [
+        "—",
+        "den Fluss entlang"
+       ]
+      },
+      {
+       "rowLabel": "für",
+       "cells": [
+        "für drei Tage",
+        "—"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "praepositionen-akkusativ"
+   ],
+   "exerciseSlugs": [
+    "ex-bis-gegen-um-1",
+    "ex-bis-gegen-um-2",
+    "ex-bis-gegen-um-3",
+    "ex-bis-gegen-um-4",
+    "ex-bis-gegen-um-5",
+    "ex-bis-gegen-um-6",
+    "ex-bis-gegen-um-7",
+    "ex-bis-gegen-um-8"
    ]
   },
   {
@@ -161,17 +523,16 @@
    "titleFA": "حرف‌اضافه با Dativ",
    "titleEN": "Prepositions with the Dative",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "praepositionen",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Acht Präpositionen",
+     "headingFA": "هشت حرف اضافه",
+     "headingEN": "Eight prepositions",
      "bodyDE": "Diese Präpositionen verlangen immer den Dativ: aus, bei, mit, nach, seit, von, zu, gegenüber.",
      "teile": [
       {
@@ -233,6 +594,101 @@
        "en": "She lives with her aunt."
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Artikel: dem, der, den",
+     "headingFA": "آرتیکل: dem، der و den",
+     "headingEN": "The article: dem, der, den",
+     "bodyDE": "Im Dativ wird aus der und das «dem», aus die «der», im Plural «den» + -n am Nomen: mit dem Zug, mit der Bahn, mit den Kindern.",
+     "teile": [
+      {
+       "fa": "در داتیو همه‌ی آرتیکل‌ها عوض می‌شوند:",
+       "en": "In the dative all articles change:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Zug · mit dem Zug",
+         "fa": "der و das می‌شوند dem",
+         "en": "der and das become dem"
+        },
+        {
+         "de": "die Bahn · mit der Bahn",
+         "fa": "die می‌شود der",
+         "en": "die becomes der"
+        },
+        {
+         "de": "die Kinder · mit den Kindern",
+         "fa": "جمع می‌شود den",
+         "en": "plural becomes den"
+        }
+       ]
+      },
+      {
+       "de": "Ich fahre **mit der** U-Bahn.",
+       "fa": "با مترو می‌روم.",
+       "en": "I go by underground."
+      },
+      {
+       "de": "Ich fahre mit die U-Bahn.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Kurzformen: zum, zur, beim, vom",
+     "headingFA": "شکل‌های کوتاه",
+     "headingEN": "Short forms",
+     "bodyDE": "zu dem = zum, zu der = zur, bei dem = beim, von dem = vom. Diese Kurzformen benutzt man fast immer.",
+     "teile": [
+      {
+       "fa": "حرف اضافه و آرتیکل یکی می‌شوند:",
+       "en": "Preposition and article become one word:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "zu dem · zum",
+         "fa": "به",
+         "en": "to"
+        },
+        {
+         "de": "zu der · zur",
+         "fa": "به",
+         "en": "to"
+        },
+        {
+         "de": "bei dem · beim",
+         "fa": "پیش، نزد",
+         "en": "at"
+        },
+        {
+         "de": "von dem · vom",
+         "fa": "از",
+         "en": "from"
+        }
+       ]
+      },
+      {
+       "de": "Ich gehe **zum** Arzt.",
+       "fa": "می‌روم دکتر.",
+       "en": "I'm going to the doctor."
+      },
+      {
+       "de": "Gehst du **zur** Post?",
+       "fa": "به پست می‌روی؟",
+       "en": "Are you going to the post office?"
+      },
+      {
+       "de": "Sie ist **beim** Friseur.",
+       "fa": "او آرایشگاه است.",
+       "en": "She's at the hairdresser's."
+      }
+     ]
     }
    ],
    "examples": [
@@ -273,8 +729,56 @@
      "meaningEN": "The gift is from my sister."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Dativ nach Präposition",
+     "titleFA": "داتیو بعد از حرف اضافه",
+     "titleEN": "Dative after a preposition",
+     "style": "simple",
+     "columns": [
+      "bestimmt",
+      "unbestimmt",
+      "Pronomen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin",
+       "cells": [
+        "mit dem Mann",
+        "mit einem Mann",
+        "mit ihm"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "mit der Frau",
+        "mit einer Frau",
+        "mit ihr"
+       ]
+      },
+      {
+       "rowLabel": "neutrum",
+       "cells": [
+        "mit dem Kind",
+        "mit einem Kind",
+        "mit ihm"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "mit den Kindern",
+        "mit Kindern",
+        "mit ihnen"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "aus-von-nach-zu",
     "praepositionen-akkusativ",
     "wechselpraepositionen"
    ],
@@ -282,7 +786,232 @@
     "ex-datpraep-1",
     "ex-datpraep-2",
     "ex-datpraep-3",
-    "ex-datpraep-4"
+    "ex-datpraep-4",
+    "ex-datpraep-5",
+    "ex-datpraep-6",
+    "ex-datpraep-7",
+    "ex-datpraep-8"
+   ]
+  },
+  {
+   "id": "aus-von-nach-zu",
+   "slug": "aus-von-nach-zu",
+   "titleDE": "aus oder von, nach oder zu, seit oder vor?",
+   "titleFA": "aus یا von؟ nach یا zu؟ seit یا vor؟",
+   "titleEN": "aus or von, nach or zu, seit or vor?",
+   "levels": [
+    "A2"
+   ],
+   "category": "praepositionen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Woher? aus oder von",
+     "headingFA": "از کجا؟ aus یا von",
+     "headingEN": "Where from? aus or von",
+     "bodyDE": "aus = aus einem Raum, einer Stadt, einem Land: aus dem Haus, aus Wien. von = von einer Person, einem Punkt oder einer Aktivität: von der Ärztin, vom Bahnhof, von der Arbeit.",
+     "teile": [
+      {
+       "fa": "از داخل جایی: aus. از پیش کسی یا از یک نقطه: von.",
+       "en": "From inside a place: aus. From a person or a point: von."
+      },
+      {
+       "de": "Ich nehme die Milch **aus dem** Kühlschrank.",
+       "fa": "شیر را از یخچال برمی‌دارم.",
+       "en": "I take the milk out of the fridge."
+      },
+      {
+       "de": "Er kommt gerade **vom** Arzt.",
+       "fa": "تازه از دکتر می‌آید.",
+       "en": "He's just come from the doctor's."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wohin? nach oder zu",
+     "headingFA": "به کجا؟ nach یا zu",
+     "headingEN": "Where to? nach or zu",
+     "bodyDE": "nach + Stadt, Land ohne Artikel: nach Wien, nach Italien; auch nach Hause. zu + Person oder Ziel in der Nähe: zu Oma, zum Bahnhof. Länder mit Artikel haben «in»: in die Schweiz.",
+     "teile": [
+      {
+       "fa": "شهر و کشور بدون آرتیکل: nach. آدم و مقصد نزدیک: zu.",
+       "en": "City or country without an article: nach. People and nearby places: zu."
+      },
+      {
+       "de": "Wir fliegen **nach** Italien.",
+       "fa": "به ایتالیا می‌رویم.",
+       "en": "We're flying to Italy."
+      },
+      {
+       "de": "Am Sonntag fahren wir **zu** meiner Oma.",
+       "fa": "یکشنبه پیش مادربزرگم می‌رویم.",
+       "en": "On Sunday we're going to my grandma's."
+      },
+      {
+       "de": "Ich gehe jetzt **nach Hause**.",
+       "fa": "الان می‌روم خانه.",
+       "en": "I'm going home now."
+      },
+      {
+       "fa": "خانه دو شکل دارد: برای رفتن nach و برای بودن zu.",
+       "en": "Home has two forms: nach for going there, zu for being there."
+      },
+      {
+       "de": "Ich bin **zu Hause**.",
+       "fa": "خانه هستم.",
+       "en": "I'm at home."
+      },
+      {
+       "de": "Wir fliegen zu Italien.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Zeit: seit, vor, ab, nach",
+     "headingFA": "زمان: seit، vor، ab و nach",
+     "headingEN": "Time: seit, vor, ab, nach",
+     "bodyDE": "seit = hat angefangen und dauert noch: Verb im Präsens. vor = ist vorbei: Verb im Perfekt. ab = beginnt jetzt oder später. nach = später als.",
+     "teile": [
+      {
+       "fa": "در آلمانی با seit زمان حال می‌آید، چون هنوز ادامه دارد:",
+       "en": "With seit German uses the present tense, because it is still going on:"
+      },
+      {
+       "de": "Ich **lerne seit** einem Jahr Deutsch.",
+       "fa": "یک سال است که آلمانی یاد می‌گیرم.",
+       "en": "I have been learning German for a year."
+      },
+      {
+       "de": "Ich **habe vor** einem Jahr angefangen.",
+       "fa": "یک سال پیش شروع کردم.",
+       "en": "I started a year ago."
+      },
+      {
+       "de": "**Ab** Montag habe ich Urlaub.",
+       "fa": "از دوشنبه مرخصی دارم.",
+       "en": "From Monday on I'm on holiday."
+      },
+      {
+       "de": "Ich habe seit einem Jahr Deutsch gelernt und lerne noch.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Meine Nachbarin kommt aus Polen.",
+     "meaningFA": "همسایه‌ام اهل لهستان است.",
+     "meaningEN": "My neighbour comes from Poland."
+    },
+    {
+     "id": "ex-2",
+     "german": "Heute essen wir bei Freunden.",
+     "meaningFA": "امروز پیش دوستان غذا می‌خوریم.",
+     "meaningEN": "Today we're eating at friends' place."
+    },
+    {
+     "id": "ex-3",
+     "german": "Der Zug fährt nach Salzburg.",
+     "meaningFA": "قطار به سالزبورگ می‌رود.",
+     "meaningEN": "The train goes to Salzburg."
+    },
+    {
+     "id": "ex-4",
+     "german": "Seit zwei Wochen ist er krank.",
+     "meaningFA": "دو هفته است که مریض است.",
+     "meaningEN": "He has been ill for two weeks."
+    },
+    {
+     "id": "ex-5",
+     "german": "Vor drei Tagen war ich beim Zahnarzt.",
+     "meaningFA": "سه روز پیش دندان‌پزشکی بودم.",
+     "meaningEN": "Three days ago I was at the dentist's."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ab nächster Woche gilt der neue Plan.",
+     "meaningFA": "از هفته‌ی آینده برنامه‌ی تازه اجرا می‌شود.",
+     "meaningEN": "The new schedule applies from next week."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Welche Präposition?",
+     "titleFA": "کدام حرف اضافه؟",
+     "titleEN": "Which preposition?",
+     "style": "simple",
+     "columns": [
+      "Woher?",
+      "Wo?",
+      "Wohin?"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Stadt, Land",
+       "cells": [
+        "aus Wien",
+        "in Wien",
+        "nach Wien"
+       ]
+      },
+      {
+       "rowLabel": "Person",
+       "cells": [
+        "von Anna",
+        "bei Anna",
+        "zu Anna"
+       ]
+      },
+      {
+       "rowLabel": "Arzt",
+       "cells": [
+        "vom Arzt",
+        "beim Arzt",
+        "zum Arzt"
+       ]
+      },
+      {
+       "rowLabel": "Arbeit",
+       "cells": [
+        "von der Arbeit",
+        "bei der Arbeit",
+        "zur Arbeit"
+       ]
+      },
+      {
+       "rowLabel": "mein Zuhause",
+       "cells": [
+        "von zu Hause",
+        "zu Hause",
+        "nach Hause"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "praepositionen-dativ"
+   ],
+   "exerciseSlugs": [
+    "ex-aus-von-nach-zu-1",
+    "ex-aus-von-nach-zu-2",
+    "ex-aus-von-nach-zu-3",
+    "ex-aus-von-nach-zu-4",
+    "ex-aus-von-nach-zu-5",
+    "ex-aus-von-nach-zu-6",
+    "ex-aus-von-nach-zu-7",
+    "ex-aus-von-nach-zu-8"
    ]
   },
   {
@@ -6567,6 +7296,320 @@
    ]
   },
   {
+   "id": "ex-akkpraep-5",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: قهوه برای رئیس است)",
+   "promptEN": "Complete with the correct form. (Meaning: The coffee is for the boss)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Kaffee ist für ___ Chef.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Kaffee ist für den Chef.",
+   "erklaerung": [
+    {
+     "de": "Der Kaffee ist für den Chef.",
+     "fa": "قهوه برای رئیس است.",
+     "en": "The coffee is for the boss."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkpraep-6",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: بدون تو نمی‌روم)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm not going without you)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich gehe nicht ohne ___.",
+    "correctAnswer": "dich",
+    "alternatives": [
+     "dir",
+     "du"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich gehe nicht ohne dich.",
+   "erklaerung": [
+    {
+     "de": "Ich gehe nicht ohne dich.",
+     "fa": "بدون تو نمی‌روم.",
+     "en": "I'm not going without you."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkpraep-7",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کلاس ساعت نه شروع می‌شود)",
+   "promptEN": "Complete with the correct form. (Meaning: The class starts at nine o'clock)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Kurs beginnt ___ neun Uhr.",
+    "correctAnswer": "um",
+    "alternatives": [
+     "durch",
+     "für"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Kurs beginnt um neun Uhr.",
+   "erklaerung": [
+    {
+     "de": "Der Kurs beginnt um neun Uhr.",
+     "fa": "کلاس ساعت نه شروع می‌شود.",
+     "en": "The class starts at nine o'clock."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkpraep-8",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Geschenk ist für die Lehrerin.",
+    "instructionDE": "Ersetze 'die Lehrerin' durch 'der Lehrer'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای die Lehrerin از der Lehrer استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Replace 'die Lehrerin' with 'der Lehrer'. Write the whole sentence.",
+    "correctAnswer": "Das Geschenk ist für den Lehrer."
+   },
+   "explanationAfterAnswerDE": "Das Geschenk ist für den Lehrer.",
+   "erklaerung": [
+    {
+     "de": "Das Geschenk ist für den Lehrer.",
+     "fa": "هدیه برای معلم است.",
+     "en": "The present is for the teacher."
+    }
+   ]
+  },
+  {
+   "id": "ex-bis-gegen-um-1",
+   "lessonSlug": "bis-gegen-um",
+   "type": "multipleChoice",
+   "promptDE": "Fahren Sie bitte ___ Kreuzung.",
+   "promptFA": "لطفاً تا چهارراه بروید. کدام درست است؟",
+   "promptEN": "Please drive as far as the crossroads. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "bis die",
+     "bis zum",
+     "bis zur",
+     "bis"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "bis zur Kreuzung",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "bis zur Kreuzung",
+       "fa": "die Kreuzung، پس zur",
+       "en": "die Kreuzung, so zur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-bis-gegen-um-2",
+   "lessonSlug": "bis-gegen-um",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: حدود هشت می‌آیم، شاید هم هشت و ده دقیقه)",
+   "promptEN": "Complete with the correct form. (Meaning: I'll come around eight, maybe ten past eight)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich komme ___ acht, vielleicht auch zehn nach acht.",
+    "correctAnswer": "gegen",
+    "alternatives": [
+     "bis",
+     "durch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich komme gegen acht, vielleicht auch zehn nach acht.",
+   "erklaerung": [
+    {
+     "de": "Ich komme gegen acht, vielleicht auch zehn nach acht.",
+     "fa": "حدود هشت می‌آیم، شاید هم هشت و ده دقیقه.",
+     "en": "I'll come around eight, maybe ten past eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-bis-gegen-um-3",
+   "lessonSlug": "bis-gegen-um",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: از دوشنبه تا جمعه کلاس داریم)",
+   "promptEN": "Complete with the correct form. (Meaning: We have classes from Monday to Friday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben von Montag ___ Freitag Kurs.",
+    "correctAnswer": "bis",
+    "alternatives": [
+     "um",
+     "gegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir haben von Montag bis Freitag Kurs.",
+   "erklaerung": [
+    {
+     "de": "Wir haben von Montag bis Freitag Kurs.",
+     "fa": "از دوشنبه تا جمعه کلاس داریم.",
+     "en": "We have classes from Monday to Friday."
+    }
+   ]
+  },
+  {
+   "id": "ex-bis-gegen-um-4",
+   "lessonSlug": "bis-gegen-um",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تا چراغ راهنما بروید و بعد به چپ)",
+   "promptEN": "Complete with the correct form. (Meaning: Go as far as the traffic lights and then turn left)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gehen Sie bis ___ Ampel und dann nach links.",
+    "correctAnswer": "zur",
+    "alternatives": [
+     "die",
+     "zum"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gehen Sie bis zur Ampel und dann nach links.",
+   "erklaerung": [
+    {
+     "de": "Gehen Sie bis zur Ampel und dann nach links.",
+     "fa": "تا چراغ راهنما بروید و بعد به چپ.",
+     "en": "Go as far as the traffic lights and then turn left."
+    }
+   ]
+  },
+  {
+   "id": "ex-bis-gegen-um-5",
+   "lessonSlug": "bis-gegen-um",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در امتداد رودخانه می‌رویم)",
+   "promptEN": "Complete with the correct form. (Meaning: We're walking along the river)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir gehen den Fluss ___.",
+    "correctAnswer": "entlang",
+    "alternatives": [
+     "durch",
+     "gegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir gehen den Fluss entlang.",
+   "erklaerung": [
+    {
+     "de": "Wir gehen den Fluss entlang.",
+     "fa": "در امتداد رودخانه می‌رویم.",
+     "en": "We're walking along the river."
+    }
+   ]
+  },
+  {
+   "id": "ex-bis-gegen-um-6",
+   "lessonSlug": "bis-gegen-um",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: داروخانه همین سر کوچه است)",
+   "promptEN": "Form a correct sentence. (Meaning: The pharmacy is just round the corner)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "die",
+     "ist",
+     "gleich",
+     "Die",
+     "um",
+     "Ecke",
+     "Apotheke"
+    ],
+    "correctSentence": "Die Apotheke ist gleich um die Ecke."
+   },
+   "explanationAfterAnswerDE": "Die Apotheke ist gleich um die Ecke.",
+   "erklaerung": [
+    {
+     "de": "Die Apotheke ist gleich um die Ecke.",
+     "fa": "داروخانه همین سر کوچه است.",
+     "en": "The pharmacy is just round the corner."
+    }
+   ]
+  },
+  {
+   "id": "ex-bis-gegen-um-7",
+   "lessonSlug": "bis-gegen-um",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "um acht Uhr",
+      "right": "genau acht Uhr"
+     },
+     {
+      "left": "gegen acht Uhr",
+      "right": "ungefähr acht Uhr"
+     },
+     {
+      "left": "bis acht Uhr",
+      "right": "nicht länger als acht Uhr"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "um acht Uhr – genau acht Uhr · gegen acht Uhr – ungefähr acht Uhr · bis acht Uhr – nicht länger als acht Uhr",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-bis-gegen-um-8",
+   "lessonSlug": "bis-gegen-um",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin gegen den Plan.",
+    "instructionDE": "Sag das Gegenteil. Schreib den ganzen Satz.",
+    "instructionFA": "برعکسش را بگو. کل جمله را بنویس.",
+    "instructionEN": "Say the opposite. Write the whole sentence.",
+    "correctAnswer": "Ich bin für den Plan."
+   },
+   "explanationAfterAnswerDE": "Ich bin für den Plan.",
+   "erklaerung": [
+    {
+     "de": "Ich bin für den Plan.",
+     "fa": "با برنامه موافقم.",
+     "en": "I am in favour of the plan."
+    }
+   ]
+  },
+  {
    "id": "ex-datpraep-1",
    "lessonSlug": "praepositionen-dativ",
    "type": "multipleChoice",
@@ -6671,6 +7714,323 @@
     {
      "fa": "«nach» + Dativ ترتیب زمانی را نشان می‌دهد.",
      "en": "'nach' + dative indicates a sequence in time."
+    }
+   ]
+  },
+  {
+   "id": "ex-datpraep-5",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: با مترو می‌روم)",
+   "promptEN": "Complete with the correct form. (Meaning: I go by underground)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich fahre mit ___ U-Bahn.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich fahre mit der U-Bahn.",
+   "erklaerung": [
+    {
+     "de": "Ich fahre mit der U-Bahn.",
+     "fa": "با مترو می‌روم.",
+     "en": "I go by underground."
+    }
+   ]
+  },
+  {
+   "id": "ex-datpraep-6",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امروز می‌روم دکتر)",
+   "promptEN": "Complete with the correct form. (Meaning: Today I'm going to the doctor)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute gehe ich ___ Arzt.",
+    "correctAnswer": "zum",
+    "alternatives": [
+     "zur",
+     "beim"
+    ]
+   },
+   "explanationAfterAnswerDE": "Heute gehe ich zum Arzt.",
+   "erklaerung": [
+    {
+     "de": "Heute gehe ich zum Arzt.",
+     "fa": "امروز می‌روم دکتر.",
+     "en": "Today I'm going to the doctor."
+    }
+   ]
+  },
+  {
+   "id": "ex-datpraep-7",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: با بچه‌ها بازی می‌کنیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We're playing with the children)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir spielen mit den ___.",
+    "correctAnswer": "Kindern",
+    "alternatives": [
+     "Kinder",
+     "Kind"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir spielen mit den Kindern.",
+   "erklaerung": [
+    {
+     "de": "Wir spielen mit den Kindern.",
+     "fa": "با بچه‌ها بازی می‌کنیم.",
+     "en": "We're playing with the children."
+    }
+   ]
+  },
+  {
+   "id": "ex-datpraep-8",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich fahre mit dem Bus.",
+    "instructionDE": "Ersetze 'Bus' durch 'Bahn'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Bus بگو Bahn. کل جمله را بنویس.",
+    "instructionEN": "Replace 'Bus' with 'Bahn'. Write the whole sentence.",
+    "correctAnswer": "Ich fahre mit der Bahn."
+   },
+   "explanationAfterAnswerDE": "Ich fahre mit der Bahn.",
+   "erklaerung": [
+    {
+     "de": "Ich fahre mit der Bahn.",
+     "fa": "با قطار می‌روم.",
+     "en": "I go by train."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-1",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "multipleChoice",
+   "promptDE": "Ich wohne ___ fünf Jahren in Dornbirn.",
+   "promptFA": "پنج سال است که در دورنبیرن زندگی می‌کنم. کدام درست است؟",
+   "promptEN": "I have lived in Dornbirn for five years. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "seit",
+     "für",
+     "vor",
+     "ab"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "seit fünf Jahren",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "seit fünf Jahren",
+       "fa": "هنوز ادامه دارد، فعل در زمان حال",
+       "en": "still going on, verb in the present"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-2",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تابستان به ایتالیا می‌رویم)",
+   "promptEN": "Complete with the correct form. (Meaning: In summer we're flying to Italy)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Sommer fliegen wir ___ Italien.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "zu",
+     "bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Sommer fliegen wir nach Italien.",
+   "erklaerung": [
+    {
+     "de": "Im Sommer fliegen wir nach Italien.",
+     "fa": "تابستان به ایتالیا می‌رویم.",
+     "en": "In summer we're flying to Italy."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-3",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: یکشنبه پیش مادربزرگم می‌رویم)",
+   "promptEN": "Complete with the correct form. (Meaning: On Sunday we're going to my grandma's)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Sonntag fahren wir ___ meiner Oma.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "nach",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "Am Sonntag fahren wir zu meiner Oma.",
+   "erklaerung": [
+    {
+     "de": "Am Sonntag fahren wir zu meiner Oma.",
+     "fa": "یکشنبه پیش مادربزرگم می‌رویم.",
+     "en": "On Sunday we're going to my grandma's."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-4",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: مریض بود و تازه از دکتر می‌آید)",
+   "promptEN": "Complete with the correct form. (Meaning: He was ill and has just come from the doctor's)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er war krank und kommt gerade ___ Arzt.",
+    "correctAnswer": "vom",
+    "alternatives": [
+     "aus dem",
+     "zum"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er war krank und kommt gerade vom Arzt.",
+   "erklaerung": [
+    {
+     "de": "Er war krank und kommt gerade vom Arzt.",
+     "fa": "مریض بود و تازه از دکتر می‌آید.",
+     "en": "He was ill and has just come from the doctor's."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-5",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: یک سال پیش اینجا شروع کردم)",
+   "promptEN": "Complete with the correct form. (Meaning: I started here a year ago)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ einem Jahr habe ich hier angefangen.",
+    "correctAnswer": "Vor",
+    "alternatives": [
+     "Seit",
+     "Ab"
+    ]
+   },
+   "explanationAfterAnswerDE": "Vor einem Jahr habe ich hier angefangen.",
+   "erklaerung": [
+    {
+     "de": "Vor einem Jahr habe ich hier angefangen.",
+     "fa": "یک سال پیش اینجا شروع کردم.",
+     "en": "I started here a year ago."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-6",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: سه ماه است که آلمانی یاد می‌گیرم)",
+   "promptEN": "Form a correct sentence. (Meaning: I have been learning German for three months)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Deutsch",
+     "Seit",
+     "lerne",
+     "Monaten",
+     "ich",
+     "drei"
+    ],
+    "correctSentence": "Seit drei Monaten lerne ich Deutsch."
+   },
+   "explanationAfterAnswerDE": "Seit drei Monaten lerne ich Deutsch.",
+   "erklaerung": [
+    {
+     "de": "Seit drei Monaten lerne ich Deutsch.",
+     "fa": "سه ماه است که آلمانی یاد می‌گیرم.",
+     "en": "I have been learning German for three months."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-7",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich komme … Wien.",
+      "right": "aus"
+     },
+     {
+      "left": "Ich fahre … Wien.",
+      "right": "nach"
+     },
+     {
+      "left": "Ich fahre … Anna.",
+      "right": "zu"
+     },
+     {
+      "left": "Ich bin … Anna.",
+      "right": "bei"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich komme … Wien. – aus · Ich fahre … Wien. – nach · Ich fahre … Anna. – zu · Ich bin … Anna. – bei",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-8",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich gehe nach Hause.",
+    "instructionDE": "Sag es mit 'sein'. Schreib den ganzen Satz.",
+    "instructionFA": "با «sein» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'sein'. Write the whole sentence.",
+    "correctAnswer": "Ich bin zu Hause."
+   },
+   "explanationAfterAnswerDE": "Ich bin zu Hause.",
+   "erklaerung": [
+    {
+     "de": "Ich bin zu Hause.",
+     "fa": "خانه هستم.",
+     "en": "I'm at home."
     }
    ]
   },

@@ -18,17 +18,16 @@
    "titleFA": "انواع جمله",
    "titleEN": "Sentence Types",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "satzlehre",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Vier Arten von Sätzen",
+     "headingFA": "چهار نوع جمله",
+     "headingEN": "Four kinds of sentences",
      "bodyDE": "Deutsche Sätze lassen sich in Aussagesätze (Verb an Position 2), Fragesätze (W-Frage oder Ja/Nein-Frage mit Verb an Position 1) und Aufforderungssätze (Imperativ) einteilen.",
      "teile": [
       {
@@ -82,6 +81,63 @@
          "en": "imperative: verb first"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Das Verb: Position 1 oder 2",
+     "headingFA": "فعل: جای ۱ یا ۲",
+     "headingEN": "The verb: position 1 or 2",
+     "bodyDE": "Aussage und W-Frage: Verb auf Position 2. Ja/Nein-Frage und Imperativ: Verb auf Position 1. Position 1 kann auch mehrere Wörter haben: Am Montag um acht beginnt der Kurs.",
+     "teile": [
+      {
+       "fa": "جای دوم یعنی بخش دوم، نه کلمه‌ی دوم:",
+       "en": "Second position means the second part, not the second word:"
+      },
+      {
+       "de": "Am Montag um acht **beginnt** der Kurs.",
+       "fa": "دوشنبه ساعت هشت کلاس شروع می‌شود.",
+       "en": "On Monday at eight the course starts."
+      },
+      {
+       "de": "Wann **beginnt** der Kurs?",
+       "fa": "کلاس کی شروع می‌شود؟",
+       "en": "When does the course start?"
+      },
+      {
+       "de": "**Beginnt** der Kurs heute?",
+       "fa": "کلاس امروز شروع می‌شود؟",
+       "en": "Does the course start today?"
+      },
+      {
+       "de": "Am Montag der Kurs beginnt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Punkt, Fragezeichen, Ausrufezeichen",
+     "headingFA": "نقطه، علامت سؤال، علامت تعجب",
+     "headingEN": "Full stop, question mark, exclamation mark",
+     "bodyDE": "Aussage: Punkt. Frage: Fragezeichen, die Stimme geht bei Ja/Nein-Fragen nach oben. Aufforderung: Ausrufezeichen oder Punkt. Im Deutschen braucht die Frage kein Extrawort.",
+     "teile": [
+      {
+       "fa": "در آلمانی برای «آیا» کلمه‌ای نیست؛ فقط فعل اول می‌آید:",
+       "en": "German has no extra word for yes/no questions; the verb simply comes first:"
+      },
+      {
+       "de": "**Hast** du Zeit?",
+       "fa": "وقت داری؟",
+       "en": "Do you have time?"
+      },
+      {
+       "de": "**Sprechen** Sie Englisch?",
+       "fa": "انگلیسی صحبت می‌کنید؟",
+       "en": "Do you speak English?"
       }
      ]
     }
@@ -138,7 +194,54 @@
      "meaningEN": "How long does the meeting last?"
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Wo steht das Verb?",
+     "titleFA": "فعل کجاست؟",
+     "titleEN": "Where is the verb?",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Beispiel",
+      "Zeichen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Aussage",
+       "cells": [
+        "Position 2",
+        "Er kommt heute.",
+        "."
+       ]
+      },
+      {
+       "rowLabel": "W-Frage",
+       "cells": [
+        "Position 2",
+        "Wann kommt er?",
+        "?"
+       ]
+      },
+      {
+       "rowLabel": "Ja/Nein-Frage",
+       "cells": [
+        "Position 1",
+        "Kommt er heute?",
+        "?"
+       ]
+      },
+      {
+       "rowLabel": "Aufforderung",
+       "cells": [
+        "Position 1",
+        "Komm heute!",
+        "!"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "fragewoerter"
    ],
@@ -146,7 +249,11 @@
     "ex-satzart-1",
     "ex-satzart-2",
     "ex-satzart-3",
-    "ex-satzart-4"
+    "ex-satzart-4",
+    "ex-satzart-5",
+    "ex-satzart-6",
+    "ex-satzart-7",
+    "ex-satzart-8"
    ]
   },
   {
@@ -3194,6 +3301,112 @@
     {
      "fa": "در جملهٔ خبری، فعل در جایگاه دوم می‌آید.",
      "en": "In a declarative sentence, the verb is in position 2."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzart-5",
+   "lessonSlug": "satzarten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دوشنبه کلاس شروع می‌شود)",
+   "promptEN": "Complete with the correct form. (Meaning: The course starts on Monday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Montag ___ der Kurs.",
+    "correctAnswer": "beginnt",
+    "alternatives": [
+     "beginnen",
+     "der beginnt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Am Montag beginnt der Kurs.",
+   "erklaerung": [
+    {
+     "de": "Am Montag beginnt der Kurs.",
+     "fa": "دوشنبه کلاس شروع می‌شود.",
+     "en": "The course starts on Monday."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzart-6",
+   "lessonSlug": "satzarten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: انگلیسی صحبت می‌کنید؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Do you speak English?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie Englisch?",
+    "correctAnswer": "Sprechen",
+    "alternatives": [
+     "Spricht",
+     "Sprecht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sprechen Sie Englisch?",
+   "erklaerung": [
+    {
+     "de": "Sprechen Sie Englisch?",
+     "fa": "انگلیسی صحبت می‌کنید؟",
+     "en": "Do you speak English?"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzart-7",
+   "lessonSlug": "satzarten",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Aussage",
+      "right": "Verb auf Position 2"
+     },
+     {
+      "left": "Ja/Nein-Frage",
+      "right": "Verb auf Position 1"
+     },
+     {
+      "left": "W-Frage",
+      "right": "Verb nach dem Fragewort"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Aussage – Verb auf Position 2 · Ja/Nein-Frage – Verb auf Position 1 · W-Frage – Verb nach dem Fragewort",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzart-8",
+   "lessonSlug": "satzarten",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du hast Zeit.",
+    "instructionDE": "Mach daraus eine Ja/Nein-Frage. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به سؤال بله یا نه تبدیل کن. کل جمله را بنویس.",
+    "instructionEN": "Turn it into a yes/no question. Write the whole sentence.",
+    "correctAnswer": "Hast du Zeit?"
+   },
+   "explanationAfterAnswerDE": "Hast du Zeit?",
+   "erklaerung": [
+    {
+     "de": "Hast du Zeit?",
+     "fa": "وقت داری؟",
+     "en": "Do you have time?"
     }
    ]
   },

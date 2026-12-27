@@ -345,7 +345,8 @@
     "ex-konjugation-4",
     "ex-konjugation-5",
     "ex-konjugation-6",
-    "ex-konjugation-7"
+    "ex-konjugation-7",
+    "ex-konjugation-8"
    ]
   },
   {
@@ -489,7 +490,11 @@
     "ex-sein-1",
     "ex-sein-2",
     "ex-sein-3",
-    "ex-sein-4"
+    "ex-sein-4",
+    "ex-sein-5",
+    "ex-sein-6",
+    "ex-sein-7",
+    "ex-sein-8"
    ]
   },
   {
@@ -633,7 +638,11 @@
     "ex-haben-1",
     "ex-haben-2",
     "ex-haben-3",
-    "ex-haben-4"
+    "ex-haben-4",
+    "ex-haben-5",
+    "ex-haben-6",
+    "ex-haben-7",
+    "ex-haben-8"
    ]
   },
   {
@@ -749,7 +758,11 @@
     "ex-regelmaessig-1",
     "ex-regelmaessig-2",
     "ex-regelmaessig-3",
-    "ex-regelmaessig-4"
+    "ex-regelmaessig-4",
+    "ex-regelmaessig-5",
+    "ex-regelmaessig-6",
+    "ex-regelmaessig-7",
+    "ex-regelmaessig-8"
    ]
   }
  ],
@@ -865,6 +878,119 @@
    ]
   },
   {
+   "id": "ex-konjugation-5",
+   "lessonSlug": "konjugation-praesens",
+   "type": "multipleChoice",
+   "promptDE": "Wähle die richtige Form: Du ___ (arbeiten) heute lange.",
+   "promptFA": "شکل درست را انتخاب کن: Du ___ (arbeiten) heute lange.",
+   "promptEN": "Choose the correct form: Du ___ (arbeiten) heute lange.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "arbeitst",
+     "arbeitest",
+     "arbeitet",
+     "arbeiten"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Stamm 'arbeit-' endet auf -t ⇒ zusätzliches -e- vor -st: arbeit-e-st.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "arbeit-e-st",
+       "fa": "ریشه به -t ختم می‌شود، پس یک e اضافه می‌شود",
+       "en": "the stem ends in -t, so an e is added"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konjugation-6",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von 'heißen'.",
+   "promptFA": "شکل درست فعل «heißen» را کامل کن.",
+   "promptEN": "Complete the correct form of 'heißen'.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie ___ du?",
+    "correctAnswer": "heißt",
+    "alternatives": [
+     "heißst",
+     "heißest"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm 'heiß-' endet auf -ß ⇒ bei 'du' nur -t: heiß-t.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "heiß-t",
+       "fa": "ریشه به -ß ختم می‌شود، پس برای du فقط -t",
+       "en": "the stem ends in -ß, so du takes only -t"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konjugation-7",
+   "lessonSlug": "konjugation-praesens",
+   "type": "multipleChoice",
+   "promptDE": "Was ist richtig? Es ___ (regnen) heute wieder.",
+   "promptFA": "کدام گزینه درست است؟ Es ___ (regnen) heute wieder.",
+   "promptEN": "Which is correct? Es ___ (regnen) heute wieder.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "regnt",
+     "regent",
+     "regnet",
+     "regnest"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Stamm 'regn-' endet auf -n nach Konsonant ⇒ zusätzliches -e- vor -t: regn-e-t.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "regn-e-t",
+       "fa": "ریشه به یک حرف بی‌صدا و -n ختم می‌شود، پس یک e اضافه می‌شود",
+       "en": "the stem ends in a consonant + -n, so an e is added"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-konjugation-8",
+   "lessonSlug": "konjugation-praesens",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich wohne in Linz.",
+    "instructionDE": "Sag es mit 'er'. Schreib den ganzen Satz.",
+    "instructionFA": "با «er» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'er'. Write the whole sentence.",
+    "correctAnswer": "Er wohnt in Linz."
+   },
+   "explanationAfterAnswerDE": "Er wohnt in Linz.",
+   "erklaerung": [
+    {
+     "de": "Er wohnt in Linz.",
+     "fa": "او در لینتس زندگی می‌کند.",
+     "en": "He lives in Linz."
+    }
+   ]
+  },
+  {
    "id": "ex-sein-1",
    "lessonSlug": "verb-sein",
    "type": "multipleChoice",
@@ -959,6 +1085,120 @@
     {
      "fa": "برای «wir» همیشه از «sind» استفاده می‌شود.",
      "en": "For 'wir', 'sind' is always used."
+    }
+   ]
+  },
+  {
+   "id": "ex-sein-5",
+   "lessonSlug": "verb-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امروز خیلی خسته‌ام)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm very tired today)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ heute sehr müde.",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "ist",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich bin heute sehr müde.",
+   "erklaerung": [
+    {
+     "de": "Ich bin heute sehr müde.",
+     "fa": "امروز خیلی خسته‌ام.",
+     "en": "I'm very tired today."
+    }
+   ]
+  },
+  {
+   "id": "ex-sein-6",
+   "lessonSlug": "verb-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: اهل کجایی؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Where are you from?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Woher ___ du?",
+    "correctAnswer": "bist",
+    "alternatives": [
+     "seid",
+     "bin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Woher bist du?",
+   "erklaerung": [
+    {
+     "de": "Woher bist du?",
+     "fa": "اهل کجایی؟",
+     "en": "Where are you from?"
+    }
+   ]
+  },
+  {
+   "id": "ex-sein-7",
+   "lessonSlug": "verb-sein",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich",
+      "right": "bin"
+     },
+     {
+      "left": "du",
+      "right": "bist"
+     },
+     {
+      "left": "er",
+      "right": "ist"
+     },
+     {
+      "left": "wir",
+      "right": "sind"
+     },
+     {
+      "left": "ihr",
+      "right": "seid"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ich – bin · du – bist · er – ist · wir – sind · ihr – seid",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-sein-8",
+   "lessonSlug": "verb-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie ist im Büro.",
+    "instructionDE": "Mach daraus eine Ja/Nein-Frage. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به سؤال بله یا نه تبدیل کن. کل جمله را بنویس.",
+    "instructionEN": "Turn it into a yes/no question. Write the whole sentence.",
+    "correctAnswer": "Ist sie im Büro?"
+   },
+   "explanationAfterAnswerDE": "Ist sie im Büro?",
+   "erklaerung": [
+    {
+     "de": "Ist sie im Büro?",
+     "fa": "او در دفتر است؟",
+     "en": "Is she in the office?"
     }
    ]
   },
@@ -1073,6 +1313,107 @@
    ]
   },
   {
+   "id": "ex-haben-5",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امروز وقت داری؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Do you have time today?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du heute Zeit?",
+    "correctAnswer": "Hast",
+    "alternatives": [
+     "Habt",
+     "Hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hast du heute Zeit?",
+   "erklaerung": [
+    {
+     "de": "Hast du heute Zeit?",
+     "fa": "امروز وقت داری؟",
+     "en": "Do you have time today?"
+    }
+   ]
+  },
+  {
+   "id": "ex-haben-6",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خواهرم دو بچه دارد)",
+   "promptEN": "Complete with the correct form. (Meaning: My sister has two children)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Schwester ___ zwei Kinder.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "habt",
+     "haben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Meine Schwester hat zwei Kinder.",
+   "erklaerung": [
+    {
+     "de": "Meine Schwester hat zwei Kinder.",
+     "fa": "خواهرم دو بچه دارد.",
+     "en": "My sister has two children."
+    }
+   ]
+  },
+  {
+   "id": "ex-haben-7",
+   "lessonSlug": "verb-haben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: امروز کلاس نداریم)",
+   "promptEN": "Form a correct sentence. (Meaning: We have no lessons today)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "heute",
+     "haben",
+     "Wir",
+     "Unterricht",
+     "keinen"
+    ],
+    "correctSentence": "Wir haben heute keinen Unterricht."
+   },
+   "explanationAfterAnswerDE": "Wir haben heute keinen Unterricht.",
+   "erklaerung": [
+    {
+     "de": "Wir haben heute keinen Unterricht.",
+     "fa": "امروز کلاس نداریم.",
+     "en": "We have no lessons today."
+    }
+   ]
+  },
+  {
+   "id": "ex-haben-8",
+   "lessonSlug": "verb-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe ein Fahrrad.",
+    "instructionDE": "Sag es mit 'er'. Schreib den ganzen Satz.",
+    "instructionFA": "با «er» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'er'. Write the whole sentence.",
+    "correctAnswer": "Er hat ein Fahrrad."
+   },
+   "explanationAfterAnswerDE": "Er hat ein Fahrrad.",
+   "erklaerung": [
+    {
+     "de": "Er hat ein Fahrrad.",
+     "fa": "او دوچرخه دارد.",
+     "en": "He has a bicycle."
+    }
+   ]
+  },
+  {
    "id": "ex-regelmaessig-1",
    "lessonSlug": "regelmaessige-verben",
    "type": "multipleChoice",
@@ -1182,91 +1523,112 @@
    ]
   },
   {
-   "id": "ex-konjugation-5",
-   "lessonSlug": "konjugation-praesens",
-   "type": "multipleChoice",
-   "promptDE": "Wähle die richtige Form: Du ___ (arbeiten) heute lange.",
-   "promptFA": "شکل درست را انتخاب کن: Du ___ (arbeiten) heute lange.",
-   "promptEN": "Choose the correct form: Du ___ (arbeiten) heute lange.",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "arbeitst",
-     "arbeitest",
-     "arbeitet",
-     "arbeiten"
-    ],
-    "correctIndex": 1
-   },
-   "explanationAfterAnswerDE": "Stamm 'arbeit-' endet auf -t ⇒ zusätzliches -e- vor -st: arbeit-e-st.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "arbeit-e-st",
-       "fa": "ریشه به -t ختم می‌شود، پس یک e اضافه می‌شود",
-       "en": "the stem ends in -t, so an e is added"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ex-konjugation-6",
-   "lessonSlug": "konjugation-praesens",
+   "id": "ex-regelmaessig-5",
+   "lessonSlug": "regelmaessige-verben",
    "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form von 'heißen'.",
-   "promptFA": "شکل درست فعل «heißen» را کامل کن.",
-   "promptEN": "Complete the correct form of 'heißen'.",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او در هامبورگ کار کرده است)",
+   "promptEN": "Complete with the correct form. (Meaning: He worked in Hamburg)",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Wie ___ du?",
-    "correctAnswer": "heißt",
+    "sentenceWithBlank": "Er hat in Hamburg ___.",
+    "correctAnswer": "gearbeitet",
     "alternatives": [
-     "heißst",
-     "heißest"
+     "gearbeit",
+     "arbeiten"
     ]
    },
-   "explanationAfterAnswerDE": "Stamm 'heiß-' endet auf -ß ⇒ bei 'du' nur -t: heiß-t.",
+   "explanationAfterAnswerDE": "Er hat in Hamburg gearbeitet.",
    "erklaerung": [
     {
-     "analyse": [
-      {
-       "de": "heiß-t",
-       "fa": "ریشه به -ß ختم می‌شود، پس برای du فقط -t",
-       "en": "the stem ends in -ß, so du takes only -t"
-      }
-     ]
+     "de": "Er hat in Hamburg gearbeitet.",
+     "fa": "او در هامبورگ کار کرده است.",
+     "en": "He worked in Hamburg."
     }
    ]
   },
   {
-   "id": "ex-konjugation-7",
-   "lessonSlug": "konjugation-praesens",
-   "type": "multipleChoice",
-   "promptDE": "Was ist richtig? Es ___ (regnen) heute wieder.",
-   "promptFA": "کدام گزینه درست است؟ Es ___ (regnen) heute wieder.",
-   "promptEN": "Which is correct? Es ___ (regnen) heute wieder.",
+   "id": "ex-regelmaessig-6",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دیروز پیتزا خریدیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We bought pizza yesterday)",
    "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "regnt",
-     "regent",
-     "regnet",
-     "regnest"
-    ],
-    "correctIndex": 2
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben gestern Pizza ___.",
+    "correctAnswer": "gekauft",
+    "alternatives": [
+     "kaufen",
+     "gekaufen"
+    ]
    },
-   "explanationAfterAnswerDE": "Stamm 'regn-' endet auf -n nach Konsonant ⇒ zusätzliches -e- vor -t: regn-e-t.",
+   "explanationAfterAnswerDE": "Wir haben gestern Pizza gekauft.",
    "erklaerung": [
     {
-     "analyse": [
-      {
-       "de": "regn-e-t",
-       "fa": "ریشه به یک حرف بی‌صدا و -n ختم می‌شود، پس یک e اضافه می‌شود",
-       "en": "the stem ends in a consonant + -n, so an e is added"
-      }
-     ]
+     "de": "Wir haben gestern Pizza gekauft.",
+     "fa": "دیروز پیتزا خریدیم.",
+     "en": "We bought pizza yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-regelmaessig-7",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "machen",
+      "right": "gemacht"
+     },
+     {
+      "left": "öffnen",
+      "right": "geöffnet"
+     },
+     {
+      "left": "aufräumen",
+      "right": "aufgeräumt"
+     },
+     {
+      "left": "organisieren",
+      "right": "organisiert"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "machen – gemacht · öffnen – geöffnet · aufräumen – aufgeräumt · organisieren – organisiert",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-regelmaessig-8",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie putzt das Fenster.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect tense. Write the whole sentence.",
+    "correctAnswer": "Sie hat das Fenster geputzt."
+   },
+   "explanationAfterAnswerDE": "Sie hat das Fenster geputzt.",
+   "erklaerung": [
+    {
+     "de": "Sie hat das Fenster geputzt.",
+     "fa": "او پنجره را تمیز کرد.",
+     "en": "She cleaned the window."
     }
    ]
   }

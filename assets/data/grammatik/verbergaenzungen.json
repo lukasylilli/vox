@@ -41,17 +41,16 @@
    "titleFA": "متمم Nominativ",
    "titleEN": "The Nominative Complement",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "verbergaenzungen",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Subjekt und zweiter Nominativ",
+     "headingFA": "فاعل و نومیناتیو دوم",
+     "headingEN": "Subject and second nominative",
      "bodyDE": "Die Nominativergänzung ist meist das Subjekt des Satzes. Manche Verben (sein, werden, bleiben, heißen) haben zusätzlich eine zweite Nominativergänzung, die eine Eigenschaft des Subjekts beschreibt.",
      "teile": [
       {
@@ -71,6 +70,71 @@
        "de": "Er ist **ein guter Lehrer**.",
        "fa": "او معلم خوبی است.",
        "en": "He is a good teacher."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Das Subjekt: Wer oder was?",
+     "headingFA": "فاعل: چه کسی یا چه چیزی؟",
+     "headingEN": "The subject: who or what?",
+     "bodyDE": "Das Subjekt steht im Nominativ. Man fragt: Wer? (Person) oder Was? (Sache). Das Verb richtet sich nach dem Subjekt: Das Kind spielt. Die Kinder spielen.",
+     "teile": [
+      {
+       "fa": "فاعل کننده‌ی کار است و شکل فعل را تعیین می‌کند:",
+       "en": "The subject does the action and decides the form of the verb:"
+      },
+      {
+       "de": "**Das Kind** spielt im Garten.",
+       "fa": "بچه در باغچه بازی می‌کند.",
+       "en": "The child is playing in the garden."
+      },
+      {
+       "de": "**Die Kinder** spielen im Garten.",
+       "fa": "بچه‌ها در باغچه بازی می‌کنند.",
+       "en": "The children are playing in the garden."
+      },
+      {
+       "fa": "فاعل همیشه اول جمله نیست:",
+       "en": "The subject is not always first:"
+      },
+      {
+       "de": "Heute kommt **mein Bruder**.",
+       "fa": "امروز برادرم می‌آید.",
+       "en": "My brother is coming today."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nach sein, werden, bleiben, heißen",
+     "headingFA": "بعد از sein، werden، bleiben و heißen",
+     "headingEN": "After sein, werden, bleiben, heißen",
+     "bodyDE": "Nach sein, werden, bleiben und heißen steht kein Akkusativ, sondern noch einmal der Nominativ: Das ist der Chef. Beruf und Nationalität stehen ohne Artikel: Sie ist Ärztin.",
+     "teile": [
+      {
+       "fa": "بعد از این فعل‌ها آکوزاتیو نمی‌آید:",
+       "en": "After these verbs there is no accusative:"
+      },
+      {
+       "de": "Das ist **der** neue Kollege.",
+       "fa": "این همکار تازه است.",
+       "en": "This is the new colleague."
+      },
+      {
+       "de": "Das ist den neuen Kollegen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "شغل و ملیت بدون آرتیکل می‌آید:",
+       "en": "Jobs and nationalities have no article:"
+      },
+      {
+       "de": "Er ist **Koch**.",
+       "fa": "او آشپز است.",
+       "en": "He is a cook."
       }
      ]
     }
@@ -120,7 +184,54 @@
      "meaningEN": "The children get tired quickly."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Artikel im Nominativ",
+     "titleFA": "آرتیکل‌ها در نومیناتیو",
+     "titleEN": "Articles in the nominative",
+     "style": "simple",
+     "columns": [
+      "bestimmt",
+      "unbestimmt",
+      "negativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin",
+       "cells": [
+        "der Mann",
+        "ein Mann",
+        "kein Mann"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "die Frau",
+        "eine Frau",
+        "keine Frau"
+       ]
+      },
+      {
+       "rowLabel": "neutrum",
+       "cells": [
+        "das Kind",
+        "ein Kind",
+        "kein Kind"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "die Kinder",
+        "Kinder",
+        "keine Kinder"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "akkusativergaenzung",
     "dativergaenzung"
@@ -129,7 +240,11 @@
     "ex-nom-1",
     "ex-nom-2",
     "ex-nom-3",
-    "ex-nom-4"
+    "ex-nom-4",
+    "ex-nom-5",
+    "ex-nom-6",
+    "ex-nom-7",
+    "ex-nom-8"
    ]
   },
   {
@@ -13502,6 +13617,108 @@
     {
      "fa": "این افعال فاعل را به متمم Nominativ وصل می‌کنند.",
      "en": "These verbs link the subject to the nominative complement."
+    }
+   ]
+  },
+  {
+   "id": "ex-nom-5",
+   "lessonSlug": "nominativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این همکار تازه است)",
+   "promptEN": "Complete with the correct form. (Meaning: This is the new colleague)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist ___ neue Kollege.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "den",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das ist der neue Kollege.",
+   "erklaerung": [
+    {
+     "de": "Das ist der neue Kollege.",
+     "fa": "این همکار تازه است.",
+     "en": "This is the new colleague."
+    }
+   ]
+  },
+  {
+   "id": "ex-nom-6",
+   "lessonSlug": "nominativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امروز پدر و مادرم می‌آیند)",
+   "promptEN": "Complete with the correct form. (Meaning: My parents are coming today)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute ___ meine Eltern.",
+    "correctAnswer": "kommen",
+    "alternatives": [
+     "kommt",
+     "komme"
+    ]
+   },
+   "explanationAfterAnswerDE": "Heute kommen meine Eltern.",
+   "erklaerung": [
+    {
+     "de": "Heute kommen meine Eltern.",
+     "fa": "امروز پدر و مادرم می‌آیند.",
+     "en": "My parents are coming today."
+    }
+   ]
+  },
+  {
+   "id": "ex-nom-7",
+   "lessonSlug": "nominativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: برادرم آشپز خوبی است)",
+   "promptEN": "Form a correct sentence. (Meaning: My brother is a good cook)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "guter",
+     "ein",
+     "Mein",
+     "ist",
+     "Koch",
+     "Bruder"
+    ],
+    "correctSentence": "Mein Bruder ist ein guter Koch."
+   },
+   "explanationAfterAnswerDE": "Mein Bruder ist ein guter Koch.",
+   "erklaerung": [
+    {
+     "de": "Mein Bruder ist ein guter Koch.",
+     "fa": "برادرم آشپز خوبی است.",
+     "en": "My brother is a good cook."
+    }
+   ]
+  },
+  {
+   "id": "ex-nom-8",
+   "lessonSlug": "nominativergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Kind spielt im Garten.",
+    "instructionDE": "Setz das Subjekt in den Plural. Schreib den ganzen Satz.",
+    "instructionFA": "فاعل را جمع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the subject into the plural. Write the whole sentence.",
+    "correctAnswer": "Die Kinder spielen im Garten."
+   },
+   "explanationAfterAnswerDE": "Die Kinder spielen im Garten.",
+   "erklaerung": [
+    {
+     "de": "Die Kinder spielen im Garten.",
+     "fa": "بچه‌ها در باغچه بازی می‌کنند.",
+     "en": "The children are playing in the garden."
     }
    ]
   },

@@ -18,8 +18,7 @@
    "titleFA": "زمان Perfekt (گذشتهٔ نقلی)",
    "titleEN": "The Perfect Tense",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "tempus",
    "parentSlug": null,
@@ -70,6 +69,131 @@
          "en": "a change of state"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Das Partizip II: gemacht, gesehen",
+     "headingFA": "شکل سوم فعل: gemacht، gesehen",
+     "headingEN": "The past participle: gemacht, gesehen",
+     "bodyDE": "Regelmäßige Verben: ge- + Stamm + -t (gemacht). Viele unregelmäßige Verben: ge- + Stamm + -en (gesehen), oft mit anderem Vokal (getrunken). Verben auf -ieren haben kein ge-: telefoniert.",
+     "teile": [
+      {
+       "fa": "فعل‌های باقاعده ge- و -t می‌گیرند:",
+       "en": "Regular verbs take ge- and -t:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "machen · gemacht",
+         "fa": "انجام دادن",
+         "en": "do, make"
+        },
+        {
+         "de": "lernen · gelernt",
+         "fa": "یاد گرفتن",
+         "en": "learn"
+        }
+       ]
+      },
+      {
+       "fa": "خیلی از فعل‌های بی‌قاعده ge- و -en می‌گیرند. این‌ها را حفظ کن:",
+       "en": "Many irregular verbs take ge- and -en. Learn them by heart:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sehen · gesehen",
+         "fa": "دیدن",
+         "en": "see"
+        },
+        {
+         "de": "trinken · getrunken",
+         "fa": "نوشیدن",
+         "en": "drink"
+        },
+        {
+         "de": "gehen · gegangen",
+         "fa": "رفتن",
+         "en": "go"
+        }
+       ]
+      },
+      {
+       "fa": "فعل‌های -ieren بدون ge- هستند:",
+       "en": "Verbs in -ieren have no ge-:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "telefonieren · telefoniert",
+         "fa": "تلفنی حرف زدن",
+         "en": "talk on the phone"
+        }
+       ]
+      },
+      {
+       "de": "Ich habe heute viel **gelernt**.",
+       "fa": "امروز زیاد درس خواندم.",
+       "en": "I studied a lot today."
+      },
+      {
+       "de": "Hast du schon Kaffee **getrunken**?",
+       "fa": "قهوه خورده‌ای؟",
+       "en": "Have you had coffee yet?"
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Der Satz: zwei Teile",
+     "headingFA": "جمله: دو بخش",
+     "headingEN": "The sentence: two parts",
+     "bodyDE": "haben oder sein steht auf Position 2, das Partizip II ganz am Ende. In der Ja/Nein-Frage steht haben oder sein am Anfang.",
+     "teile": [
+      {
+       "fa": "فعل کمکی جای دوم است و Partizip آخر جمله. همه چیز دیگر بین این دو می‌آید:",
+       "en": "The helping verb is in second position and the participle at the end. Everything else goes in between:"
+      },
+      {
+       "de": "Wir **haben** am Samstag Fußball **gespielt**.",
+       "fa": "شنبه فوتبال بازی کردیم.",
+       "en": "We played football on Saturday."
+      },
+      {
+       "de": "**Bist** du gestern ins Kino **gegangen**?",
+       "fa": "دیروز سینما رفتی؟",
+       "en": "Did you go to the cinema yesterday?"
+      },
+      {
+       "de": "Wir haben gespielt am Samstag Fußball.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Wann benutzt man das Perfekt?",
+     "headingFA": "کی از Perfekt استفاده می‌کنیم؟",
+     "headingEN": "When do we use the perfect?",
+     "bodyDE": "Im Gespräch und in Nachrichten erzählt man Vergangenes meistens im Perfekt. Nur bei sein und haben sagt man oft «war» und «hatte».",
+     "teile": [
+      {
+       "fa": "در صحبت روزمره گذشته را با Perfekt می‌گویند. فقط برای sein و haben معمولاً war و hatte می‌آید.",
+       "en": "In everyday speech the past is told in the perfect. Only for sein and haben people usually say war and hatte."
+      },
+      {
+       "de": "Gestern **habe** ich lange **geschlafen**.",
+       "fa": "دیروز زیاد خوابیدم.",
+       "en": "I slept a long time yesterday."
+      },
+      {
+       "de": "Ich **war** müde.",
+       "fa": "خسته بودم.",
+       "en": "I was tired."
       }
      ]
     }
@@ -188,7 +312,11 @@
     "ex-perfekt-1",
     "ex-perfekt-2",
     "ex-perfekt-3",
-    "ex-perfekt-4"
+    "ex-perfekt-4",
+    "ex-perfekt-5",
+    "ex-perfekt-6",
+    "ex-perfekt-7",
+    "ex-perfekt-8"
    ]
   },
   {
@@ -772,6 +900,116 @@
     {
      "fa": "«einstellen» فعل جداشدنی است: ein-ge-stellt.",
      "en": "'einstellen' is separable: ein-ge-stellt."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-5",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: امروز زیاد درس خواندم)",
+   "promptEN": "Complete with the correct form. (Meaning: I studied a lot today)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe heute viel ___.",
+    "correctAnswer": "gelernt",
+    "alternatives": [
+     "lernen",
+     "gelernen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe heute viel gelernt.",
+   "erklaerung": [
+    {
+     "de": "Ich habe heute viel gelernt.",
+     "fa": "امروز زیاد درس خواندم.",
+     "en": "I studied a lot today."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-6",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: روزنامه را خوانده‌ای؟)",
+   "promptEN": "Complete with the correct form. (Meaning: Have you read the newspaper?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du die Zeitung ___?",
+    "correctAnswer": "gelesen",
+    "alternatives": [
+     "gelest",
+     "lesen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hast du die Zeitung gelesen?",
+   "erklaerung": [
+    {
+     "de": "Hast du die Zeitung gelesen?",
+     "fa": "روزنامه را خوانده‌ای؟",
+     "en": "Have you read the newspaper?"
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-7",
+   "lessonSlug": "perfekt",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "machen",
+      "right": "gemacht"
+     },
+     {
+      "left": "trinken",
+      "right": "getrunken"
+     },
+     {
+      "left": "sehen",
+      "right": "gesehen"
+     },
+     {
+      "left": "telefonieren",
+      "right": "telefoniert"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "machen – gemacht · trinken – getrunken · sehen – gesehen · telefonieren – telefoniert",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-8",
+   "lessonSlug": "perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir spielen Fußball.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect tense. Write the whole sentence.",
+    "correctAnswer": "Wir haben Fußball gespielt."
+   },
+   "explanationAfterAnswerDE": "Wir haben Fußball gespielt.",
+   "erklaerung": [
+    {
+     "de": "Wir haben Fußball gespielt.",
+     "fa": "فوتبال بازی کردیم.",
+     "en": "We played football."
     }
    ]
   },

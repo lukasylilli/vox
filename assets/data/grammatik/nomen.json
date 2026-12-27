@@ -1819,17 +1819,16 @@
    "titleFA": "ساخت شکل جمع اسم",
    "titleEN": "Forming the Plural",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "nomen",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Fünf Möglichkeiten",
+     "headingFA": "پنج حالت",
+     "headingEN": "Five possibilities",
      "bodyDE": "Es gibt mehrere Pluralendungen im Deutschen: -e, -er, -(e)n, -s oder keine Endung, oft zusammen mit Umlaut. Es gibt keine feste Regel; der Plural muss meist mit jedem Wort gelernt werden.",
      "teile": [
       {
@@ -1891,6 +1890,81 @@
       {
        "fa": "قانون ثابتی نیست؛ جمع را همراه هر کلمه حفظ کن. آرتیکل جمع همیشه die است.",
        "en": "There is no fixed rule; learn the plural with each word. The plural article is always die."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Artikel im Plural: die",
+     "headingFA": "آرتیکل جمع: die",
+     "headingEN": "The plural article: die",
+     "bodyDE": "Im Plural ist der bestimmte Artikel für alle Nomen «die». «Ein» hat keinen Plural: ein Buch – Bücher. Die Verneinung ist «keine»: keine Bücher.",
+     "teile": [
+      {
+       "fa": "در جمع فرقی نمی‌کند مفرد der، die یا das بوده است:",
+       "en": "In the plural it makes no difference whether the singular was der, die or das:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Tisch · die Tische",
+         "fa": "میز",
+         "en": "table"
+        },
+        {
+         "de": "die Lampe · die Lampen",
+         "fa": "چراغ",
+         "en": "lamp"
+        },
+        {
+         "de": "das Buch · die Bücher",
+         "fa": "کتاب",
+         "en": "book"
+        }
+       ]
+      },
+      {
+       "fa": "کلمه‌ی ein جمع ندارد:",
+       "en": "The word ein has no plural:"
+      },
+      {
+       "de": "Ich kaufe **ein** Buch.",
+       "fa": "یک کتاب می‌خرم.",
+       "en": "I'm buying a book."
+      },
+      {
+       "de": "Ich kaufe **Bücher**.",
+       "fa": "کتاب می‌خرم (چند تا).",
+       "en": "I'm buying books."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nach Zahlen: zwei Kinder",
+     "headingFA": "بعد از عدد: zwei Kinder",
+     "headingEN": "After numbers: zwei Kinder",
+     "bodyDE": "Nach Zahlen ab zwei steht der Plural: zwei Kinder, drei Stühle. Das Verb steht dann auch im Plural.",
+     "teile": [
+      {
+       "fa": "در فارسی بعد از عدد اسم مفرد می‌ماند، ولی در آلمانی جمع می‌شود:",
+       "en": "In Persian the noun stays singular after a number, but in German it is plural:"
+      },
+      {
+       "de": "Hier **sind** drei **Stühle**.",
+       "fa": "اینجا سه صندلی هست.",
+       "en": "There are three chairs here."
+      },
+      {
+       "de": "Hier ist drei Stuhl.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Meine Schwester hat zwei **Kinder**.",
+       "fa": "خواهرم دو بچه دارد.",
+       "en": "My sister has two children."
       }
      ]
     }
@@ -1986,13 +2060,322 @@
     }
    ],
    "relatedSlugs": [
+    "plural-regeln",
     "genusbestimmung"
    ],
    "exerciseSlugs": [
     "ex-plural-1",
     "ex-plural-2",
     "ex-plural-3",
-    "ex-plural-4"
+    "ex-plural-4",
+    "ex-plural-5",
+    "ex-plural-6",
+    "ex-plural-7",
+    "ex-plural-8"
+   ]
+  },
+  {
+   "id": "plural-regeln",
+   "slug": "plural-regeln",
+   "titleDE": "Plural: Welche Endung passt?",
+   "titleFA": "جمع: کدام پایان؟",
+   "titleEN": "Plural: Which Ending?",
+   "levels": [
+    "A2"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Feminine Nomen: fast immer -n oder -en",
+     "headingFA": "مؤنث: تقریباً همیشه -n یا -en",
+     "headingEN": "Feminine nouns: almost always -n or -en",
+     "bodyDE": "Die meisten femininen Nomen haben -n oder -en: die Lampe – die Lampen, die Wohnung – die Wohnungen. Nomen auf -in verdoppeln das n: die Lehrerin – die Lehrerinnen. Einige kurze Wörter haben Umlaut + -e: die Stadt – die Städte.",
+     "teile": [
+      {
+       "fa": "برای اسم‌های die این قاعده خیلی کمک می‌کند:",
+       "en": "This rule helps a lot with die nouns:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Lampe · die Lampen",
+         "fa": "-n بعد از -e",
+         "en": "-n after -e"
+        },
+        {
+         "de": "die Wohnung · die Wohnungen",
+         "fa": "-en",
+         "en": "-en"
+        },
+        {
+         "de": "die Lehrerin · die Lehrerinnen",
+         "fa": "-nen با دو n",
+         "en": "-nen with double n"
+        },
+        {
+         "de": "die Stadt · die Städte",
+         "fa": "استثنا: کلمه‌ی کوتاه",
+         "en": "exception: a short word"
+        }
+       ]
+      },
+      {
+       "de": "In diesem Haus gibt es zehn **Wohnungen**.",
+       "fa": "در این ساختمان ده آپارتمان هست.",
+       "en": "There are ten flats in this building."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Ohne Endung: -er, -el, -en, -chen",
+     "headingFA": "بدون پایان: -er، -el، -en و -chen",
+     "headingEN": "No ending: -er, -el, -en, -chen",
+     "bodyDE": "Maskuline und neutrale Nomen auf -er, -el, -en und alle Nomen auf -chen bekommen keine Endung, manchmal aber einen Umlaut: der Computer – die Computer, der Apfel – die Äpfel, das Mädchen – die Mädchen.",
+     "teile": [
+      {
+       "fa": "این اسم‌ها در جمع چیزی نمی‌گیرند. فقط آرتیکل، و گاهی Umlaut، نشان می‌دهد که جمع‌اند:",
+       "en": "These nouns add nothing in the plural. Only the article, and sometimes an umlaut, shows the plural:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Computer · die Computer",
+         "fa": "کامپیوتر",
+         "en": "computer"
+        },
+        {
+         "de": "der Apfel · die Äpfel",
+         "fa": "سیب، با Umlaut",
+         "en": "apple, with umlaut"
+        },
+        {
+         "de": "das Mädchen · die Mädchen",
+         "fa": "دختر",
+         "en": "girl"
+        }
+       ]
+      },
+      {
+       "de": "**Die Mädchen** spielen Tennis.",
+       "fa": "دخترها تنیس بازی می‌کنند.",
+       "en": "The girls are playing tennis."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "-s, -e und -er",
+     "headingFA": "-s، -e و -er",
+     "headingEN": "-s, -e and -er",
+     "bodyDE": "Wörter auf -a, -o, -i und viele Fremdwörter haben -s: das Auto – die Autos, das Hotel – die Hotels. Viele maskuline Nomen haben -e: der Tag – die Tage. Kurze neutrale Nomen haben oft -er: das Kind – die Kinder, das Haus – die Häuser.",
+     "teile": [
+      {
+       "fa": "کلمه‌هایی که آخرشان a، o یا i است و خیلی از کلمه‌های خارجی -s می‌گیرند:",
+       "en": "Words ending in a, o or i and many foreign words take -s:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Foto · die Fotos",
+         "fa": "عکس",
+         "en": "photo"
+        },
+        {
+         "de": "das Hotel · die Hotels",
+         "fa": "هتل",
+         "en": "hotel"
+        }
+       ]
+      },
+      {
+       "fa": "خیلی از اسم‌های der، -e می‌گیرند و خیلی از اسم‌های کوتاه das، -er:",
+       "en": "Many der nouns take -e, and many short das nouns take -er:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Tag · die Tage",
+         "fa": "روز",
+         "en": "day"
+        },
+        {
+         "de": "das Haus · die Häuser",
+         "fa": "خانه",
+         "en": "house"
+        }
+       ]
+      },
+      {
+       "de": "Wir bleiben fünf **Tage** in Wien.",
+       "fa": "پنج روز در وین می‌مانیم.",
+       "en": "We're staying in Vienna for five days."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Nur Plural und Dativ Plural",
+     "headingFA": "فقط جمع، و داتیو جمع",
+     "headingEN": "Plural only, and dative plural",
+     "bodyDE": "Einige Wörter gibt es nur im Plural: die Leute, die Eltern, die Ferien. Im Dativ Plural bekommt das Nomen noch ein -n: mit den Kindern. Nicht bei -n und -s: mit den Autos.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها مفرد ندارند:",
+       "en": "These words have no singular:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Leute",
+         "fa": "مردم",
+         "en": "people"
+        },
+        {
+         "de": "die Eltern",
+         "fa": "پدر و مادر",
+         "en": "parents"
+        },
+        {
+         "de": "die Ferien",
+         "fa": "تعطیلات",
+         "en": "holidays"
+        }
+       ]
+      },
+      {
+       "fa": "بعد از داتیو جمع یک -n اضافه می‌شود:",
+       "en": "In the dative plural an extra -n is added:"
+      },
+      {
+       "de": "Ich spiele mit den **Kindern**.",
+       "fa": "با بچه‌ها بازی می‌کنم.",
+       "en": "I'm playing with the children."
+      },
+      {
+       "de": "Meine **Eltern** wohnen in Graz.",
+       "fa": "پدر و مادرم در گراتس زندگی می‌کنند.",
+       "en": "My parents live in Graz."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Ärztinnen arbeiten heute bis acht Uhr.",
+     "meaningFA": "خانم‌دکترها امروز تا ساعت هشت کار می‌کنند.",
+     "meaningEN": "The doctors are working until eight today."
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Züge fahren alle zehn Minuten.",
+     "meaningFA": "قطارها هر ده دقیقه می‌روند.",
+     "meaningEN": "The trains run every ten minutes."
+    },
+    {
+     "id": "ex-3",
+     "german": "Im Regal stehen viele Bücher.",
+     "meaningFA": "در قفسه کتاب‌های زیادی هست.",
+     "meaningEN": "There are many books on the shelf."
+    },
+    {
+     "id": "ex-4",
+     "german": "Am Samstag kaufen wir frische Brötchen.",
+     "meaningFA": "شنبه نان کوچک تازه می‌خریم.",
+     "meaningEN": "On Saturday we buy fresh rolls."
+    },
+    {
+     "id": "ex-5",
+     "german": "Die Leute warten vor dem Museum.",
+     "meaningFA": "مردم جلوی موزه منتظرند.",
+     "meaningEN": "People are waiting outside the museum."
+    },
+    {
+     "id": "ex-6",
+     "german": "Er hilft den Nachbarn im Garten.",
+     "meaningFA": "او به همسایه‌ها در باغچه کمک می‌کند.",
+     "meaningEN": "He helps the neighbours in the garden."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Welche Endung?",
+     "titleFA": "کدام پایان؟",
+     "titleEN": "Which ending?",
+     "style": "simple",
+     "columns": [
+      "Plural",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "feminin, auch -ung, -heit, -keit",
+       "cells": [
+        "-(e)n",
+        "die Zeitung – die Zeitungen"
+       ]
+      },
+      {
+       "rowLabel": "feminin auf -in",
+       "cells": [
+        "-nen",
+        "die Ärztin – die Ärztinnen"
+       ]
+      },
+      {
+       "rowLabel": "maskulin/neutrum auf -er, -el, -en",
+       "cells": [
+        "— (oft Umlaut)",
+        "der Vogel – die Vögel"
+       ]
+      },
+      {
+       "rowLabel": "alle auf -chen",
+       "cells": [
+        "—",
+        "das Brötchen – die Brötchen"
+       ]
+      },
+      {
+       "rowLabel": "auf -a, -o, -i",
+       "cells": [
+        "-s",
+        "das Taxi – die Taxis"
+       ]
+      },
+      {
+       "rowLabel": "viele maskuline Nomen",
+       "cells": [
+        "-e (oft Umlaut)",
+        "der Zug – die Züge"
+       ]
+      },
+      {
+       "rowLabel": "viele kurze neutrale Nomen",
+       "cells": [
+        "-er (Umlaut, wenn möglich)",
+        "das Bild – die Bilder"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "pluralbildung"
+   ],
+   "exerciseSlugs": [
+    "ex-plural-regeln-1",
+    "ex-plural-regeln-2",
+    "ex-plural-regeln-3",
+    "ex-plural-regeln-4",
+    "ex-plural-regeln-5",
+    "ex-plural-regeln-6",
+    "ex-plural-regeln-7",
+    "ex-plural-regeln-8"
    ]
   },
   {
@@ -4411,6 +4794,343 @@
     {
      "fa": "جمع «Kind»، «Kinder» است؛ فعل هم متناسب تغییر می‌کند.",
      "en": "The plural of 'Kind' is 'Kinder'; the verb is adjusted accordingly."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-5",
+   "lessonSlug": "pluralbildung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دو بچه دارم)",
+   "promptEN": "Complete with the correct form. (Meaning: I have two children)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe zwei ___.",
+    "correctAnswer": "Kinder",
+    "alternatives": [
+     "Kind",
+     "Kinds"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe zwei Kinder.",
+   "erklaerung": [
+    {
+     "de": "Ich habe zwei Kinder.",
+     "fa": "دو بچه دارم.",
+     "en": "I have two children."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-6",
+   "lessonSlug": "pluralbildung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: ماشین‌ها نو هستند)",
+   "promptEN": "Complete with the correct form. (Meaning: The cars are new)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Autos sind neu.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Das",
+     "Der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Autos sind neu.",
+   "erklaerung": [
+    {
+     "de": "Die Autos sind neu.",
+     "fa": "ماشین‌ها نو هستند.",
+     "en": "The cars are new."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-7",
+   "lessonSlug": "pluralbildung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: اینجا سه صندلی قدیمی هست)",
+   "promptEN": "Form a correct sentence. (Meaning: There are three old chairs here)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "stehen",
+     "Stühle",
+     "Hier",
+     "drei",
+     "alte"
+    ],
+    "correctSentence": "Hier stehen drei alte Stühle."
+   },
+   "explanationAfterAnswerDE": "Hier stehen drei alte Stühle.",
+   "erklaerung": [
+    {
+     "de": "Hier stehen drei alte Stühle.",
+     "fa": "اینجا سه صندلی قدیمی هست.",
+     "en": "There are three old chairs here."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-8",
+   "lessonSlug": "pluralbildung",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Tisch",
+      "right": "die Tische"
+     },
+     {
+      "left": "das Buch",
+      "right": "die Bücher"
+     },
+     {
+      "left": "die Lampe",
+      "right": "die Lampen"
+     },
+     {
+      "left": "das Auto",
+      "right": "die Autos"
+     },
+     {
+      "left": "der Lehrer",
+      "right": "die Lehrer"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "der Tisch – die Tische · das Buch – die Bücher · die Lampe – die Lampen · das Auto – die Autos · der Lehrer – die Lehrer",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-1",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Meine zwei ___ sind sehr nett.",
+   "promptFA": "دو همکار (خانم) من خیلی مهربان‌اند. کدام درست است؟",
+   "promptEN": "My two (female) colleagues are very nice. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Kolleginen",
+     "Kolleginnen",
+     "Kollegins",
+     "Kollegin"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "die Kolleginnen",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "die Kolleginnen",
+       "fa": "-in در جمع -innen می‌شود",
+       "en": "-in becomes -innen in the plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-2",
+   "lessonSlug": "plural-regeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: در این ساختمان ده آپارتمان هست)",
+   "promptEN": "Complete with the correct form. (Meaning: There are ten flats in this building)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In diesem Haus gibt es zehn ___.",
+    "correctAnswer": "Wohnungen",
+    "alternatives": [
+     "Wohnunge",
+     "Wohnungs"
+    ]
+   },
+   "explanationAfterAnswerDE": "In diesem Haus gibt es zehn Wohnungen.",
+   "erklaerung": [
+    {
+     "de": "In diesem Haus gibt es zehn Wohnungen.",
+     "fa": "در این ساختمان ده آپارتمان هست.",
+     "en": "There are ten flats in this building."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-3",
+   "lessonSlug": "plural-regeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: سه خواهر و یک برادر دارم)",
+   "promptEN": "Complete with the correct form. (Meaning: I have three sisters and one brother)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe drei ___ und einen Bruder.",
+    "correctAnswer": "Schwestern",
+    "alternatives": [
+     "Schwester",
+     "Schwesters"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe drei Schwestern und einen Bruder.",
+   "erklaerung": [
+    {
+     "de": "Ich habe drei Schwestern und einen Bruder.",
+     "fa": "سه خواهر و یک برادر دارم.",
+     "en": "I have three sisters and one brother."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-4",
+   "lessonSlug": "plural-regeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: با بچه‌ها بازی می‌کنیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We're playing with the children)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir spielen mit den ___.",
+    "correctAnswer": "Kindern",
+    "alternatives": [
+     "Kinder",
+     "Kinds"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir spielen mit den Kindern.",
+   "erklaerung": [
+    {
+     "de": "Wir spielen mit den Kindern.",
+     "fa": "با بچه‌ها بازی می‌کنیم.",
+     "en": "We're playing with the children."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-5",
+   "lessonSlug": "plural-regeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: پدر و مادرم در روستا زندگی می‌کنند)",
+   "promptEN": "Complete with the correct form. (Meaning: My parents live in the country)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Eltern ___ auf dem Land.",
+    "correctAnswer": "wohnen",
+    "alternatives": [
+     "wohnt",
+     "wohne"
+    ]
+   },
+   "explanationAfterAnswerDE": "Meine Eltern wohnen auf dem Land.",
+   "erklaerung": [
+    {
+     "de": "Meine Eltern wohnen auf dem Land.",
+     "fa": "پدر و مادرم در روستا زندگی می‌کنند.",
+     "en": "My parents live in the country."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-6",
+   "lessonSlug": "plural-regeln",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: در شهر خانه‌های قشنگ زیادی هست)",
+   "promptEN": "Form a correct sentence. (Meaning: There are many beautiful houses in the city)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Stadt",
+     "viele",
+     "es",
+     "schöne",
+     "der",
+     "In",
+     "gibt",
+     "Häuser"
+    ],
+    "correctSentence": "In der Stadt gibt es viele schöne Häuser."
+   },
+   "explanationAfterAnswerDE": "In der Stadt gibt es viele schöne Häuser.",
+   "erklaerung": [
+    {
+     "de": "In der Stadt gibt es viele schöne Häuser.",
+     "fa": "در شهر خانه‌های قشنگ زیادی هست.",
+     "en": "There are many beautiful houses in the city."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-7",
+   "lessonSlug": "plural-regeln",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "-ung",
+      "right": "-en"
+     },
+     {
+      "left": "-in",
+      "right": "-nen"
+     },
+     {
+      "left": "-chen",
+      "right": "keine Endung"
+     },
+     {
+      "left": "-o (Auto)",
+      "right": "-s"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "-ung – -en · -in – -nen · -chen – keine Endung · -o (Auto) – -s",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-8",
+   "lessonSlug": "plural-regeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Lehrerin ist nett.",
+    "instructionDE": "Setz den Satz in den Plural. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را جمع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the plural. Write the whole sentence.",
+    "correctAnswer": "Die Lehrerinnen sind nett."
+   },
+   "explanationAfterAnswerDE": "Die Lehrerinnen sind nett.",
+   "erklaerung": [
+    {
+     "de": "Die Lehrerinnen sind nett.",
+     "fa": "خانم‌معلم‌ها مهربان‌اند.",
+     "en": "The teachers are nice."
     }
    ]
   },

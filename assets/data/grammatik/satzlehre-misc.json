@@ -17,17 +17,16 @@
    "titleFA": "کلمات پرسشی",
    "titleEN": "Question Words",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "satzlehre",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Fragen mit W-",
+     "headingFA": "سؤال با W-",
+     "headingEN": "Questions with W-",
      "bodyDE": "W-Fragewörter (wer, was, wann, wo, wie, warum, welcher) leiten offene Fragen ein und stehen am Satzanfang, gefolgt vom konjugierten Verb an Position 2.",
      "teile": [
       {
@@ -86,6 +85,67 @@
          "en": "which"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "wo, wohin oder woher?",
+     "headingFA": "wo، wohin یا woher؟",
+     "headingEN": "wo, wohin or woher?",
+     "bodyDE": "wo = Ort (Wo bist du?), wohin = Richtung (Wohin gehst du?), woher = Herkunft (Woher kommst du?).",
+     "teile": [
+      {
+       "fa": "در فارسی برای هر سه «کجا» داریم، در آلمانی سه کلمه:",
+       "en": "Persian has one word for all three, German has three:"
+      },
+      {
+       "de": "**Wo** bist du?",
+       "fa": "کجایی؟",
+       "en": "Where are you?"
+      },
+      {
+       "de": "**Wohin** fährst du?",
+       "fa": "کجا می‌روی؟",
+       "en": "Where are you going?"
+      },
+      {
+       "de": "**Woher** kommen Sie?",
+       "fa": "اهل کجا هستید؟",
+       "en": "Where do you come from?"
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "wer oder was, wann oder wie spät?",
+     "headingFA": "wer یا was، wann یا wie spät؟",
+     "headingEN": "wer or was, wann or wie spät?",
+     "bodyDE": "wer = Person, was = Sache. wann = Zeitpunkt, wie spät = Uhrzeit jetzt. wie = Art: Wie heißt du? Wie geht es dir?",
+     "teile": [
+      {
+       "fa": "مواظب باش: wer یعنی «چه کسی»، نه مثل where انگلیسی:",
+       "en": "Watch out: wer means who, not where:"
+      },
+      {
+       "de": "**Wer** ist das?",
+       "fa": "این کیست؟",
+       "en": "Who is that?"
+      },
+      {
+       "de": "**Was** ist das?",
+       "fa": "این چیست؟",
+       "en": "What is that?"
+      },
+      {
+       "de": "**Wie spät** ist es?",
+       "fa": "ساعت چند است؟",
+       "en": "What time is it?"
+      },
+      {
+       "de": "**Wie** heißen Sie?",
+       "fa": "اسمتان چیست؟",
+       "en": "What is your name?"
       }
      ]
     }
@@ -186,13 +246,243 @@
     }
    ],
    "relatedSlugs": [
+    "fragen-genauer",
     "indirekte-fragesaetze"
    ],
    "exerciseSlugs": [
     "ex-frag-1",
     "ex-frag-2",
     "ex-frag-3",
-    "ex-frag-4"
+    "ex-frag-4",
+    "ex-frag-5",
+    "ex-frag-6",
+    "ex-frag-7",
+    "ex-frag-8"
+   ]
+  },
+  {
+   "id": "fragen-genauer",
+   "slug": "fragen-genauer",
+   "titleDE": "wen, wem, wie viele, wie lange: genauer fragen",
+   "titleFA": "wen، wem، wie viele و wie lange: دقیق‌تر پرسیدن",
+   "titleEN": "Asking More Precisely",
+   "levels": [
+    "A2"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "wer, wen, wem, wessen",
+     "headingFA": "wer، wen، wem و wessen",
+     "headingEN": "wer, wen, wem, wessen",
+     "bodyDE": "«Wer» wird dekliniert wie «der»: Nominativ wer, Akkusativ wen, Dativ wem, Genitiv wessen. Der Kasus kommt vom Verb oder von der Präposition: Mit wem fährst du?",
+     "teile": [
+      {
+       "fa": "مثل der عوض می‌شود: der و wer، den و wen، dem و wem.",
+       "en": "It changes like der: der and wer, den and wen, dem and wem."
+      },
+      {
+       "de": "**Wen** besuchst du?",
+       "fa": "به دیدن چه کسی می‌روی؟",
+       "en": "Who are you visiting?"
+      },
+      {
+       "de": "**Wem** hilfst du?",
+       "fa": "به چه کسی کمک می‌کنی؟",
+       "en": "Who are you helping?"
+      },
+      {
+       "de": "**Mit wem** fährst du?",
+       "fa": "با چه کسی می‌روی؟",
+       "en": "Who are you going with?"
+      },
+      {
+       "de": "**Wessen** Jacke ist das?",
+       "fa": "این کاپشن کیست؟",
+       "en": "Whose jacket is this?"
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "wie viel oder wie viele?",
+     "headingFA": "wie viel یا wie viele؟",
+     "headingEN": "wie viel or wie viele?",
+     "bodyDE": "wie viel + Singular, nicht zählbar: Wie viel Geld? wie viele + Plural, zählbar: Wie viele Kinder?",
+     "teile": [
+      {
+       "fa": "چیزی که شمرده می‌شود جمع است و wie viele می‌گیرد:",
+       "en": "Things you can count are plural and take wie viele:"
+      },
+      {
+       "de": "**Wie viel** Zeit hast du?",
+       "fa": "چقدر وقت داری؟",
+       "en": "How much time do you have?"
+      },
+      {
+       "de": "**Wie viele** Geschwister hast du?",
+       "fa": "چند خواهر و برادر داری؟",
+       "en": "How many brothers and sisters do you have?"
+      },
+      {
+       "de": "Wie viel Geschwister hast du?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "wie lange, wie oft, wie weit",
+     "headingFA": "چه مدت، چند بار، چقدر راه",
+     "headingEN": "how long, how often, how far",
+     "bodyDE": "«Wie» + Adjektiv oder Adverb fragt nach Maß: wie lange (Dauer), wie oft (Häufigkeit), wie weit (Strecke), wie alt, wie groß. Beides bleibt zusammen am Satzanfang.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی wie با کلمه‌ی بعدی با هم اول جمله می‌مانند:",
+       "en": "wie and the next word stay together at the beginning:"
+      },
+      {
+       "de": "**Wie lange** dauert der Kurs?",
+       "fa": "دوره چه مدت طول می‌کشد؟",
+       "en": "How long does the course last?"
+      },
+      {
+       "de": "**Wie oft** gehst du schwimmen?",
+       "fa": "چند وقت یک بار شنا می‌روی؟",
+       "en": "How often do you go swimming?"
+      },
+      {
+       "de": "**Wie weit** ist es bis zum Bahnhof?",
+       "fa": "تا ایستگاه چقدر راه است؟",
+       "en": "How far is it to the station?"
+      },
+      {
+       "de": "Wie dauert lange der Kurs?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wen hast du zur Party eingeladen?",
+     "meaningFA": "چه کسی را به مهمانی دعوت کرده‌ای؟",
+     "meaningEN": "Who have you invited to the party?"
+    },
+    {
+     "id": "ex-2",
+     "german": "Wem gehört dieses Fahrrad?",
+     "meaningFA": "این دوچرخه مال کیست؟",
+     "meaningEN": "Who does this bike belong to?"
+    },
+    {
+     "id": "ex-3",
+     "german": "Für wen sind die Blumen?",
+     "meaningFA": "گل‌ها برای کیست؟",
+     "meaningEN": "Who are the flowers for?"
+    },
+    {
+     "id": "ex-4",
+     "german": "Wie viele Leute kommen heute Abend?",
+     "meaningFA": "امشب چند نفر می‌آیند؟",
+     "meaningEN": "How many people are coming tonight?"
+    },
+    {
+     "id": "ex-5",
+     "german": "Wie lange wohnst du schon hier?",
+     "meaningFA": "چه مدت است که اینجا زندگی می‌کنی؟",
+     "meaningEN": "How long have you lived here?"
+    },
+    {
+     "id": "ex-6",
+     "german": "Wie oft muss ich die Tabletten nehmen?",
+     "meaningFA": "قرص‌ها را روزی چند بار باید بخورم؟",
+     "meaningEN": "How often do I have to take the tablets?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Genauer fragen",
+     "titleFA": "دقیق‌تر پرسیدن",
+     "titleEN": "Asking more precisely",
+     "style": "simple",
+     "columns": [
+      "Frage nach",
+      "Antwort"
+     ],
+     "rows": [
+      {
+       "rowLabel": "wen?",
+       "cells": [
+        "Person, Akkusativ",
+        "den Chef"
+       ]
+      },
+      {
+       "rowLabel": "wem?",
+       "cells": [
+        "Person, Dativ",
+        "dem Chef"
+       ]
+      },
+      {
+       "rowLabel": "wessen?",
+       "cells": [
+        "Besitz",
+        "Annas Tasche"
+       ]
+      },
+      {
+       "rowLabel": "wie viel?",
+       "cells": [
+        "Menge",
+        "ein Liter"
+       ]
+      },
+      {
+       "rowLabel": "wie viele?",
+       "cells": [
+        "Anzahl",
+        "drei Stück"
+       ]
+      },
+      {
+       "rowLabel": "wie lange?",
+       "cells": [
+        "Dauer",
+        "zwei Stunden"
+       ]
+      },
+      {
+       "rowLabel": "wie oft?",
+       "cells": [
+        "Häufigkeit",
+        "zweimal pro Woche"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "fragewoerter"
+   ],
+   "exerciseSlugs": [
+    "ex-fragen-genauer-1",
+    "ex-fragen-genauer-2",
+    "ex-fragen-genauer-3",
+    "ex-fragen-genauer-4",
+    "ex-fragen-genauer-5",
+    "ex-fragen-genauer-6",
+    "ex-fragen-genauer-7",
+    "ex-fragen-genauer-8"
    ]
   },
   {
@@ -202,9 +492,7 @@
    "titleFA": "چهار حالت دستوری (Kasus)",
    "titleEN": "The Four Cases",
    "levels": [
-    "A1",
-    "A2",
-    "B1"
+    "A2"
    ],
    "category": "satzlehre",
    "parentSlug": null,
@@ -267,6 +555,89 @@
          "en": "possession. Wessen? Whose?"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Den Kasus finden: drei Schritte",
+     "headingFA": "پیدا کردن حالت: سه قدم",
+     "headingEN": "Finding the case: three steps",
+     "bodyDE": "1. Such das Verb. 2. Frag: Wer oder was tut das? = Nominativ. 3. Frag nach den anderen Teilen: Wen oder was? = Akkusativ, Wem? = Dativ. Nach Präpositionen entscheidet die Präposition.",
+     "teile": [
+      {
+       "fa": "اول فعل را پیدا کن، بعد با هر سؤال یک بخش جمله را:",
+       "en": "First find the verb, then use each question to find one part of the sentence:"
+      },
+      {
+       "de": "**Der Vater** kauft **dem Kind** **einen Ball**.",
+       "fa": "پدر برای بچه یک توپ می‌خرد.",
+       "en": "The father buys the child a ball."
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Vater",
+         "fa": "چه کسی؟ نومیناتیو",
+         "en": "who? nominative"
+        },
+        {
+         "de": "dem Kind",
+         "fa": "برای چه کسی؟ داتیو",
+         "en": "for whom? dative"
+        },
+        {
+         "de": "einen Ball",
+         "fa": "چه چیزی را؟ آکوزاتیو",
+         "en": "what? accusative"
+        }
+       ]
+      },
+      {
+       "fa": "بعد از حرف اضافه، خود حرف اضافه تعیین می‌کند:",
+       "en": "After a preposition, the preposition decides:"
+      },
+      {
+       "de": "Er spielt mit **dem Ball**.",
+       "fa": "او با توپ بازی می‌کند.",
+       "en": "He is playing with the ball."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Was ändert sich am Wort?",
+     "headingFA": "چه چیزی عوض می‌شود؟",
+     "headingEN": "What changes?",
+     "bodyDE": "Meistens zeigt nur der Artikel den Kasus. Am Nomen selbst sieht man: Genitiv maskulin/neutrum -s oder -es (des Hundes), Dativ Plural -n (den Kindern).",
+     "teile": [
+      {
+       "fa": "خود اسم تقریباً همیشه ثابت می‌ماند. فقط در دو جا پایان می‌گیرد:",
+       "en": "The noun itself hardly ever changes. It gets an ending in only two places:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "des Hundes",
+         "fa": "گنیتیو با -s یا -es",
+         "en": "genitive with -s or -es"
+        },
+        {
+         "de": "den Kindern",
+         "fa": "داتیو جمع با -n",
+         "en": "dative plural with -n"
+        }
+       ]
+      },
+      {
+       "de": "Das ist das Auto **des Lehrers**.",
+       "fa": "این ماشین معلم است.",
+       "en": "That's the teacher's car."
+      },
+      {
+       "de": "Ich lese **den Kindern** eine Geschichte vor.",
+       "fa": "برای بچه‌ها قصه می‌خوانم.",
+       "en": "I'm reading the children a story."
       }
      ]
     }
@@ -373,6 +744,57 @@
        ]
       }
      ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Alle Artikel",
+     "titleFA": "همه‌ی آرتیکل‌ها",
+     "titleEN": "All articles",
+     "style": "simple",
+     "columns": [
+      "maskulin",
+      "feminin",
+      "neutrum",
+      "Plural"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nominativ",
+       "cells": [
+        "der, ein",
+        "die, eine",
+        "das, ein",
+        "die"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "den, einen",
+        "die, eine",
+        "das, ein",
+        "die"
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "dem, einem",
+        "der, einer",
+        "dem, einem",
+        "den … -n"
+       ]
+      },
+      {
+       "rowLabel": "Genitiv",
+       "cells": [
+        "des, eines … -s",
+        "der, einer",
+        "des, eines … -s",
+        "der"
+       ]
+      }
+     ]
     }
    ],
    "relatedSlugs": [
@@ -385,7 +807,11 @@
     "ex-kasus-1",
     "ex-kasus-2",
     "ex-kasus-3",
-    "ex-kasus-4"
+    "ex-kasus-4",
+    "ex-kasus-5",
+    "ex-kasus-6",
+    "ex-kasus-7",
+    "ex-kasus-8"
    ]
   },
   {
@@ -395,8 +821,7 @@
    "titleFA": "نفی (Verneinung)",
    "titleEN": "Negation",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "satzlehre",
    "parentSlug": null,
@@ -465,6 +890,63 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "kein bekommt Endungen wie ein",
+     "headingFA": "kein مثل ein پایان می‌گیرد",
+     "headingEN": "kein takes endings like ein",
+     "bodyDE": "Nominativ: kein Mann, keine Frau, kein Kind, keine Kinder. Akkusativ: nur maskulin anders – keinen Mann. «Kein» steht direkt vor dem Nomen.",
+     "teile": [
+      {
+       "fa": "در آکوزاتیو فقط der عوض می‌شود:",
+       "en": "In the accusative only der changes:"
+      },
+      {
+       "de": "Ich habe **keinen** Hunger.",
+       "fa": "گرسنه نیستم.",
+       "en": "I'm not hungry."
+      },
+      {
+       "de": "Wir haben **keine** Milch.",
+       "fa": "شیر نداریم.",
+       "en": "We have no milk."
+      },
+      {
+       "de": "Er hat **kein** Geld.",
+       "fa": "او پول ندارد.",
+       "en": "He has no money."
+      },
+      {
+       "de": "Ich habe nicht Hunger.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "ja, nein, doch",
+     "headingFA": "ja، nein و doch",
+     "headingEN": "ja, nein, doch",
+     "bodyDE": "Auf eine negative Frage antwortet man positiv mit «doch», nicht mit «ja»: Hast du keinen Hunger? – Doch, ich habe Hunger.",
+     "teile": [
+      {
+       "fa": "اگر سؤال منفی باشد و جواب تو مثبت، می‌گویی doch:",
+       "en": "If the question is negative and your answer is positive, you say doch:"
+      },
+      {
+       "de": "Kommst du nicht mit? – **Doch**, ich komme mit.",
+       "fa": "نمی‌آیی؟ چرا، می‌آیم.",
+       "en": "Aren't you coming? – Yes, I am."
+      },
+      {
+       "de": "Kommst du nicht mit? – **Nein**, ich bin müde.",
+       "fa": "نمی‌آیی؟ نه، خسته‌ام.",
+       "en": "Aren't you coming? – No, I'm tired."
+      }
+     ]
     }
    ],
    "examples": [
@@ -517,15 +999,324 @@
      "meaningEN": "He's not tired, but hungry."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "nicht oder kein?",
+     "titleFA": "nicht یا kein؟",
+     "titleEN": "nicht or kein?",
+     "style": "simple",
+     "columns": [
+      "positiv",
+      "negativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ein + Nomen",
+       "cells": [
+        "Ich habe ein Auto.",
+        "Ich habe kein Auto."
+       ]
+      },
+      {
+       "rowLabel": "Nomen ohne Artikel",
+       "cells": [
+        "Ich trinke Tee.",
+        "Ich trinke keinen Tee."
+       ]
+      },
+      {
+       "rowLabel": "der, mein + Nomen",
+       "cells": [
+        "Das ist mein Auto.",
+        "Das ist nicht mein Auto."
+       ]
+      },
+      {
+       "rowLabel": "Verb",
+       "cells": [
+        "Ich schlafe.",
+        "Ich schlafe nicht."
+       ]
+      },
+      {
+       "rowLabel": "Adjektiv",
+       "cells": [
+        "Das ist teuer.",
+        "Das ist nicht teuer."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "negation-genauer",
     "die-vier-faelle"
    ],
    "exerciseSlugs": [
     "ex-neg-1",
     "ex-neg-2",
     "ex-neg-3",
-    "ex-neg-4"
+    "ex-neg-4",
+    "ex-neg-5",
+    "ex-neg-6",
+    "ex-neg-7",
+    "ex-neg-8"
+   ]
+  },
+  {
+   "id": "negation-genauer",
+   "slug": "negation-genauer",
+   "titleDE": "Wo steht nicht? Und: niemand, nichts, noch nicht, nicht mehr",
+   "titleFA": "جای nicht، و کلمه‌های منفی دیگر",
+   "titleEN": "The Position of nicht and Other Negative Words",
+   "levels": [
+    "A2"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Wo steht «nicht»?",
+     "headingFA": "جای nicht کجاست؟",
+     "headingEN": "Where does nicht go?",
+     "bodyDE": "«Nicht» steht am Satzende, aber vor: dem zweiten Verbteil, dem Adjektiv, Ort und Richtung und der Präposition. Ich habe nicht geschlafen. Ich gehe nicht ins Kino.",
+     "teile": [
+      {
+       "fa": "معمولاً آخر جمله است، ولی قبل از این بخش‌ها می‌آید:",
+       "en": "It usually comes at the end, but before these parts:"
+      },
+      {
+       "de": "Ich habe **nicht** geschlafen.",
+       "fa": "نخوابیده‌ام.",
+       "en": "I haven't slept."
+      },
+      {
+       "de": "Ich kann heute **nicht** kommen.",
+       "fa": "امروز نمی‌توانم بیایم.",
+       "en": "I can't come today."
+      },
+      {
+       "de": "Wir gehen **nicht** ins Kino.",
+       "fa": "سینما نمی‌رویم.",
+       "en": "We're not going to the cinema."
+      },
+      {
+       "de": "Ich warte **nicht** auf den Bus.",
+       "fa": "منتظر اتوبوس نیستم.",
+       "en": "I'm not waiting for the bus."
+      },
+      {
+       "fa": "مفعول با آرتیکل معین قبل از nicht می‌آید:",
+       "en": "An object with a definite article comes before nicht:"
+      },
+      {
+       "de": "Ich kenne den Mann **nicht**.",
+       "fa": "آن مرد را نمی‌شناسم.",
+       "en": "I don't know the man."
+      },
+      {
+       "de": "Ich habe geschlafen nicht.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "niemand, nichts, nie, nirgendwo",
+     "headingFA": "هیچ‌کس، هیچ‌چیز، هیچ‌وقت، هیچ‌جا",
+     "headingEN": "nobody, nothing, never, nowhere",
+     "bodyDE": "niemand ist das Gegenteil von jemand, nichts von etwas, nie von immer oder oft, nirgendwo von irgendwo. In einem Satz steht nur eine Verneinung.",
+     "teile": [
+      {
+       "fa": "در فارسی «هیچ‌کس نیامد» دو منفی دارد، در آلمانی فقط یکی:",
+       "en": "Persian uses two negatives here, German only one:"
+      },
+      {
+       "de": "**Niemand** ist gekommen.",
+       "fa": "هیچ‌کس نیامد.",
+       "en": "Nobody came."
+      },
+      {
+       "de": "Ich habe **nichts** gegessen.",
+       "fa": "هیچ‌چیز نخورده‌ام.",
+       "en": "I haven't eaten anything."
+      },
+      {
+       "de": "Er hat **nie** Zeit.",
+       "fa": "او هیچ‌وقت وقت ندارد.",
+       "en": "He never has time."
+      },
+      {
+       "de": "Niemand ist nicht gekommen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "noch nicht, nicht mehr, kein … mehr",
+     "headingFA": "هنوز نه، دیگر نه",
+     "headingEN": "not yet, no longer",
+     "bodyDE": "schon – noch nicht: Ich bin noch nicht fertig. noch – nicht mehr: Er wohnt nicht mehr hier. Mit Nomen: noch kein, kein … mehr: Wir haben kein Brot mehr.",
+     "teile": [
+      {
+       "fa": "با اسم، kein می‌آید:",
+       "en": "With a noun you use kein:"
+      },
+      {
+       "de": "Ich habe **noch keine** Antwort.",
+       "fa": "هنوز جوابی ندارم.",
+       "en": "I have no answer yet."
+      },
+      {
+       "de": "Wir haben **kein** Brot **mehr**.",
+       "fa": "دیگر نان نداریم.",
+       "en": "We have no bread left."
+      },
+      {
+       "de": "Sie wohnt **nicht mehr** in Wien.",
+       "fa": "او دیگر در وین زندگی نمی‌کند.",
+       "en": "She no longer lives in Vienna."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "nicht …, sondern …",
+     "headingFA": "نه این، بلکه آن",
+     "headingEN": "not this but that",
+     "bodyDE": "Mit «sondern» korrigiert man: nicht A, sondern B. Dann steht «nicht» oder «kein» direkt vor dem falschen Teil.",
+     "teile": [
+      {
+       "fa": "nicht درست قبل از بخش غلط می‌آید و بعد sondern چیز درست را می‌گوید:",
+       "en": "nicht comes right before the wrong part, then sondern gives the right one:"
+      },
+      {
+       "de": "Ich komme **nicht** heute, **sondern** morgen.",
+       "fa": "امروز نه، فردا می‌آیم.",
+       "en": "I'm not coming today but tomorrow."
+      },
+      {
+       "de": "Das ist **kein** Tee, **sondern** Kaffee.",
+       "fa": "این چای نیست، قهوه است.",
+       "en": "This isn't tea but coffee."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wir sind gestern nicht nach Hause gegangen.",
+     "meaningFA": "دیروز خانه نرفتیم.",
+     "meaningEN": "We didn't go home yesterday."
+    },
+    {
+     "id": "ex-2",
+     "german": "Hier kennt mich niemand.",
+     "meaningFA": "اینجا هیچ‌کس مرا نمی‌شناسد.",
+     "meaningEN": "Nobody knows me here."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ich verstehe leider nichts.",
+     "meaningFA": "متأسفانه هیچ نمی‌فهمم.",
+     "meaningEN": "Unfortunately I don't understand anything."
+    },
+    {
+     "id": "ex-4",
+     "german": "Der Bus ist noch nicht gekommen.",
+     "meaningFA": "اتوبوس هنوز نیامده است.",
+     "meaningEN": "The bus hasn't come yet."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich habe kein Geld mehr.",
+     "meaningFA": "دیگر پول ندارم.",
+     "meaningEN": "I have no money left."
+    },
+    {
+     "id": "ex-6",
+     "german": "Sie ist nicht meine Schwester, sondern meine Cousine.",
+     "meaningFA": "او خواهرم نیست، دخترعمویم است.",
+     "meaningEN": "She isn't my sister but my cousin."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Positiv und negativ",
+     "titleFA": "مثبت و منفی",
+     "titleEN": "Positive and negative",
+     "style": "simple",
+     "columns": [
+      "negativ",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "jemand",
+       "cells": [
+        "niemand",
+        "Niemand weiß das."
+       ]
+      },
+      {
+       "rowLabel": "etwas",
+       "cells": [
+        "nichts",
+        "Ich sehe nichts."
+       ]
+      },
+      {
+       "rowLabel": "immer, oft",
+       "cells": [
+        "nie",
+        "Sie kommt nie zu spät."
+       ]
+      },
+      {
+       "rowLabel": "irgendwo",
+       "cells": [
+        "nirgendwo",
+        "Ich finde ihn nirgendwo."
+       ]
+      },
+      {
+       "rowLabel": "schon",
+       "cells": [
+        "noch nicht",
+        "Er ist noch nicht da."
+       ]
+      },
+      {
+       "rowLabel": "noch",
+       "cells": [
+        "nicht mehr",
+        "Er ist nicht mehr da."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "negation-verneinung"
+   ],
+   "exerciseSlugs": [
+    "ex-negation-genauer-1",
+    "ex-negation-genauer-2",
+    "ex-negation-genauer-3",
+    "ex-negation-genauer-4",
+    "ex-negation-genauer-5",
+    "ex-negation-genauer-6",
+    "ex-negation-genauer-7",
+    "ex-negation-genauer-8"
    ]
   },
   {
@@ -795,6 +1586,323 @@
    ]
   },
   {
+   "id": "ex-frag-5",
+   "lessonSlug": "fragewoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: اهل کجا هستید؟ اهل ایران)",
+   "promptEN": "Complete with the correct form. (Meaning: Where do you come from? – From Iran)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ kommen Sie? – Aus dem Iran.",
+    "correctAnswer": "Woher",
+    "alternatives": [
+     "Wohin",
+     "Wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Woher kommen Sie? – Aus dem Iran.",
+   "erklaerung": [
+    {
+     "de": "Woher kommen Sie? – Aus dem Iran.",
+     "fa": "اهل کجا هستید؟ اهل ایران.",
+     "en": "Where do you come from? – From Iran."
+    }
+   ]
+  },
+  {
+   "id": "ex-frag-6",
+   "lessonSlug": "fragewoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کجا می‌روی؟ به برلین)",
+   "promptEN": "Complete with the correct form. (Meaning: Where are you going? – To Berlin)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ fährst du? – Nach Berlin.",
+    "correctAnswer": "Wohin",
+    "alternatives": [
+     "Woher",
+     "Wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin fährst du? – Nach Berlin.",
+   "erklaerung": [
+    {
+     "de": "Wohin fährst du? – Nach Berlin.",
+     "fa": "کجا می‌روی؟ به برلین.",
+     "en": "Where are you going? – To Berlin."
+    }
+   ]
+  },
+  {
+   "id": "ex-frag-7",
+   "lessonSlug": "fragewoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این کیست؟ برادرم است)",
+   "promptEN": "Complete with the correct form. (Meaning: Who is that? – That's my brother)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ist das? – Das ist mein Bruder.",
+    "correctAnswer": "Wer",
+    "alternatives": [
+     "Wo",
+     "Wie"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer ist das? – Das ist mein Bruder.",
+   "erklaerung": [
+    {
+     "de": "Wer ist das? – Das ist mein Bruder.",
+     "fa": "این کیست؟ برادرم است.",
+     "en": "Who is that? – That's my brother."
+    }
+   ]
+  },
+  {
+   "id": "ex-frag-8",
+   "lessonSlug": "fragewoerter",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich wohne in Wien.",
+    "instructionDE": "Frag nach dem Ort. Benutze 'du'. Schreib den ganzen Satz.",
+    "instructionFA": "جای زندگی را بپرس. از «du» استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Ask about the place. Use 'du'. Write the whole sentence.",
+    "correctAnswer": "Wo wohnst du?"
+   },
+   "explanationAfterAnswerDE": "Wo wohnst du?",
+   "erklaerung": [
+    {
+     "de": "Wo wohnst du?",
+     "fa": "کجا زندگی می‌کنی؟",
+     "en": "Where do you live?"
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-1",
+   "lessonSlug": "fragen-genauer",
+   "type": "multipleChoice",
+   "promptDE": "___ hast du das Buch gegeben?",
+   "promptFA": "کتاب را به چه کسی داده‌ای؟",
+   "promptEN": "Who did you give the book to?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wem",
+     "Wer",
+     "Wessen",
+     "Wen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "wem",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "wem",
+       "fa": "geben با داتیو برای شخص",
+       "en": "geben takes the dative for the person"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-2",
+   "lessonSlug": "fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به دیدن چه کسی می‌روی؟ عمویم)",
+   "promptEN": "Complete with the correct form. (Meaning: Who are you visiting? – My uncle)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ besuchst du? – Meinen Onkel.",
+    "correctAnswer": "Wen",
+    "alternatives": [
+     "Wer",
+     "Wem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen besuchst du? – Meinen Onkel.",
+   "erklaerung": [
+    {
+     "de": "Wen besuchst du? – Meinen Onkel.",
+     "fa": "به دیدن چه کسی می‌روی؟ عمویم.",
+     "en": "Who are you visiting? – My uncle."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-3",
+   "lessonSlug": "fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: با چه کسی می‌روی؟ با خواهرم)",
+   "promptEN": "Complete with the correct form. (Meaning: Who are you going with? – With my sister)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit ___ fährst du? – Mit meiner Schwester.",
+    "correctAnswer": "wem",
+    "alternatives": [
+     "wen",
+     "wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit wem fährst du? – Mit meiner Schwester.",
+   "erklaerung": [
+    {
+     "de": "Mit wem fährst du? – Mit meiner Schwester.",
+     "fa": "با چه کسی می‌روی؟ با خواهرم.",
+     "en": "Who are you going with? – With my sister."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-4",
+   "lessonSlug": "fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: چند بچه دارید؟)",
+   "promptEN": "Complete with the correct form. (Meaning: How many children do you have?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie ___ Kinder haben Sie?",
+    "correctAnswer": "viele",
+    "alternatives": [
+     "viel",
+     "oft"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wie viele Kinder haben Sie?",
+   "erklaerung": [
+    {
+     "de": "Wie viele Kinder haben Sie?",
+     "fa": "چند بچه دارید؟",
+     "en": "How many children do you have?"
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-5",
+   "lessonSlug": "fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فیلم چه مدت طول می‌کشد؟ دو ساعت)",
+   "promptEN": "Complete with the correct form. (Meaning: How long is the film? – Two hours)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie ___ dauert der Film? – Zwei Stunden.",
+    "correctAnswer": "lange",
+    "alternatives": [
+     "oft",
+     "weit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wie lange dauert der Film? – Zwei Stunden.",
+   "erklaerung": [
+    {
+     "de": "Wie lange dauert der Film? – Zwei Stunden.",
+     "fa": "فیلم چه مدت طول می‌کشد؟ دو ساعت.",
+     "en": "How long is the film? – Two hours."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-6",
+   "lessonSlug": "fragen-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: چند وقت یک بار باشگاه می‌روی؟)",
+   "promptEN": "Form a correct sentence. (Meaning: How often do you go to the gym?)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Wie",
+     "ins",
+     "du",
+     "oft",
+     "gehst",
+     "Fitnessstudio"
+    ],
+    "correctSentence": "Wie oft gehst du ins Fitnessstudio?"
+   },
+   "explanationAfterAnswerDE": "Wie oft gehst du ins Fitnessstudio?",
+   "erklaerung": [
+    {
+     "de": "Wie oft gehst du ins Fitnessstudio?",
+     "fa": "چند وقت یک بار باشگاه می‌روی؟",
+     "en": "How often do you go to the gym?"
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-7",
+   "lessonSlug": "fragen-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "wen?",
+      "right": "Akkusativ"
+     },
+     {
+      "left": "wem?",
+      "right": "Dativ"
+     },
+     {
+      "left": "wessen?",
+      "right": "Genitiv"
+     },
+     {
+      "left": "wer?",
+      "right": "Nominativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "wen? – Akkusativ · wem? – Dativ · wessen? – Genitiv · wer? – Nominativ",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-8",
+   "lessonSlug": "fragen-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich helfe meinem Nachbarn.",
+    "instructionDE": "Frag nach der Person. Benutze 'du'. Schreib den ganzen Satz.",
+    "instructionFA": "آن شخص را بپرس. از «du» استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Ask about the person. Use 'du'. Write the whole sentence.",
+    "correctAnswer": "Wem hilfst du?"
+   },
+   "explanationAfterAnswerDE": "Wem hilfst du?",
+   "erklaerung": [
+    {
+     "de": "Wem hilfst du?",
+     "fa": "به چه کسی کمک می‌کنی؟",
+     "en": "Who are you helping?"
+    }
+   ]
+  },
+  {
    "id": "ex-kasus-1",
    "lessonSlug": "die-vier-faelle",
    "type": "multipleChoice",
@@ -903,6 +2011,120 @@
    ]
   },
   {
+   "id": "ex-kasus-5",
+   "lessonSlug": "die-vier-faelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: پدر برای بچه یک توپ می‌خرد)",
+   "promptEN": "Complete with the correct form. (Meaning: The father buys the child a ball)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Vater kauft ___ Kind einen Ball.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "des"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Vater kauft dem Kind einen Ball.",
+   "erklaerung": [
+    {
+     "de": "Der Vater kauft dem Kind einen Ball.",
+     "fa": "پدر برای بچه یک توپ می‌خرد.",
+     "en": "The father buys the child a ball."
+    }
+   ]
+  },
+  {
+   "id": "ex-kasus-6",
+   "lessonSlug": "die-vier-faelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این ماشین معلم است)",
+   "promptEN": "Complete with the correct form. (Meaning: That's the teacher's car)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist das Auto ___ Lehrers.",
+    "correctAnswer": "des",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das ist das Auto des Lehrers.",
+   "erklaerung": [
+    {
+     "de": "Das ist das Auto des Lehrers.",
+     "fa": "این ماشین معلم است.",
+     "en": "That's the teacher's car."
+    }
+   ]
+  },
+  {
+   "id": "ex-kasus-7",
+   "lessonSlug": "die-vier-faelle",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: ماشین خواهرم قرمز است)",
+   "promptEN": "Form a correct sentence. (Meaning: My sister's car is red)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "rot",
+     "ist",
+     "Schwester",
+     "Auto",
+     "Das",
+     "meiner"
+    ],
+    "correctSentence": "Das Auto meiner Schwester ist rot."
+   },
+   "explanationAfterAnswerDE": "Das Auto meiner Schwester ist rot.",
+   "erklaerung": [
+    {
+     "de": "Das Auto meiner Schwester ist rot.",
+     "fa": "ماشین خواهرم قرمز است.",
+     "en": "My sister's car is red."
+    }
+   ]
+  },
+  {
+   "id": "ex-kasus-8",
+   "lessonSlug": "die-vier-faelle",
+   "type": "matching",
+   "promptDE": "Welcher Kasus? Ordne zu.",
+   "promptFA": "کدام حالت؟ وصل کن.",
+   "promptEN": "Which case? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Hund",
+      "right": "Nominativ"
+     },
+     {
+      "left": "den Hund",
+      "right": "Akkusativ"
+     },
+     {
+      "left": "dem Hund",
+      "right": "Dativ"
+     },
+     {
+      "left": "des Hundes",
+      "right": "Genitiv"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "der Hund – Nominativ · den Hund – Akkusativ · dem Hund – Dativ · des Hundes – Genitiv",
+   "erklaerung": [
+    {
+     "fa": "هر ترکیب را همراه حالتش حفظ کن.",
+     "en": "Learn each phrase together with its case."
+    }
+   ]
+  },
+  {
    "id": "ex-neg-1",
    "lessonSlug": "negation-verneinung",
    "type": "multipleChoice",
@@ -1003,6 +2225,330 @@
     {
      "fa": "«nicht» معمولاً بعد از فعل صرف‌شده در جملات با صفت می‌آید.",
      "en": "'nicht' usually comes after the conjugated verb with adjectives."
+    }
+   ]
+  },
+  {
+   "id": "ex-neg-5",
+   "lessonSlug": "negation-verneinung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: گرسنه نیستم)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm not hungry)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe ___ Hunger.",
+    "correctAnswer": "keinen",
+    "alternatives": [
+     "nicht",
+     "kein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe keinen Hunger.",
+   "erklaerung": [
+    {
+     "de": "Ich habe keinen Hunger.",
+     "fa": "گرسنه نیستم.",
+     "en": "I'm not hungry."
+    }
+   ]
+  },
+  {
+   "id": "ex-neg-6",
+   "lessonSlug": "negation-verneinung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: نمی‌آیی؟ چرا، می‌آیم!)",
+   "promptEN": "Complete with the correct form. (Meaning: Aren't you coming? – Yes, I am!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kommst du nicht mit? – ___, ich komme mit!",
+    "correctAnswer": "Doch",
+    "alternatives": [
+     "Ja",
+     "Nein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kommst du nicht mit? – Doch, ich komme mit!",
+   "erklaerung": [
+    {
+     "de": "Kommst du nicht mit? – Doch, ich komme mit!",
+     "fa": "نمی‌آیی؟ چرا، می‌آیم!",
+     "en": "Aren't you coming? – Yes, I am!"
+    }
+   ]
+  },
+  {
+   "id": "ex-neg-7",
+   "lessonSlug": "negation-verneinung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: متأسفانه هتل ارزان نیست)",
+   "promptEN": "Form a correct sentence. (Meaning: Unfortunately the hotel isn't cheap)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "billig",
+     "Das",
+     "Hotel",
+     "nicht",
+     "ist",
+     "leider"
+    ],
+    "correctSentence": "Das Hotel ist leider nicht billig."
+   },
+   "explanationAfterAnswerDE": "Das Hotel ist leider nicht billig.",
+   "erklaerung": [
+    {
+     "de": "Das Hotel ist leider nicht billig.",
+     "fa": "متأسفانه هتل ارزان نیست.",
+     "en": "Unfortunately the hotel isn't cheap."
+    }
+   ]
+  },
+  {
+   "id": "ex-neg-8",
+   "lessonSlug": "negation-verneinung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich trinke Kaffee.",
+    "instructionDE": "Verneine den Satz. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence negative. Write the whole sentence.",
+    "correctAnswer": "Ich trinke keinen Kaffee."
+   },
+   "explanationAfterAnswerDE": "Ich trinke keinen Kaffee.",
+   "erklaerung": [
+    {
+     "de": "Ich trinke keinen Kaffee.",
+     "fa": "قهوه نمی‌خورم.",
+     "en": "I don't drink coffee."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-1",
+   "lessonSlug": "negation-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Danke, ich möchte ___ Kaffee mehr.",
+   "promptFA": "ممنون، دیگر قهوه نمی‌خواهم. کدام درست است؟",
+   "promptEN": "Thanks, I don't want any more coffee. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nichts",
+     "keinen",
+     "nicht",
+     "kein"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "keinen Kaffee mehr",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "keinen Kaffee mehr",
+       "fa": "der Kaffee، آکوزاتیو",
+       "en": "der Kaffee, accusative"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-2",
+   "lessonSlug": "negation-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: اتوبوس هنوز نیامده، باید صبر کنیم)",
+   "promptEN": "Complete with the correct form. (Meaning: The bus isn't here yet, we have to wait)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Bus ist ___ nicht da, wir müssen warten.",
+    "correctAnswer": "noch",
+    "alternatives": [
+     "schon",
+     "mehr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Bus ist noch nicht da, wir müssen warten.",
+   "erklaerung": [
+    {
+     "de": "Der Bus ist noch nicht da, wir müssen warten.",
+     "fa": "اتوبوس هنوز نیامده، باید صبر کنیم.",
+     "en": "The bus isn't here yet, we have to wait."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-3",
+   "lessonSlug": "negation-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تاریک است، هیچ‌چیز نمی‌بینم)",
+   "promptEN": "Complete with the correct form. (Meaning: It's dark, I can't see anything)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ist dunkel, ich sehe ___.",
+    "correctAnswer": "nichts",
+    "alternatives": [
+     "niemand",
+     "kein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es ist dunkel, ich sehe nichts.",
+   "erklaerung": [
+    {
+     "de": "Es ist dunkel, ich sehe nichts.",
+     "fa": "تاریک است، هیچ‌چیز نمی‌بینم.",
+     "en": "It's dark, I can't see anything."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-4",
+   "lessonSlug": "negation-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: هیچ‌کس خانه نیست. همه در مرخصی‌اند)",
+   "promptEN": "Complete with the correct form. (Meaning: Nobody is at home. They are all on holiday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ist zu Hause. Alle sind im Urlaub.",
+    "correctAnswer": "Niemand",
+    "alternatives": [
+     "Nichts",
+     "Keinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Niemand ist zu Hause. Alle sind im Urlaub.",
+   "erklaerung": [
+    {
+     "de": "Niemand ist zu Hause. Alle sind im Urlaub.",
+     "fa": "هیچ‌کس خانه نیست. همه در مرخصی‌اند.",
+     "en": "Nobody is at home. They are all on holiday."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-5",
+   "lessonSlug": "negation-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این برادرم نیست، پسرعمویم است)",
+   "promptEN": "Complete with the correct form. (Meaning: That isn't my brother but my cousin)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist nicht mein Bruder, ___ mein Cousin.",
+    "correctAnswer": "sondern",
+    "alternatives": [
+     "aber",
+     "oder"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das ist nicht mein Bruder, sondern mein Cousin.",
+   "erklaerung": [
+    {
+     "de": "Das ist nicht mein Bruder, sondern mein Cousin.",
+     "fa": "این برادرم نیست، پسرعمویم است.",
+     "en": "That isn't my brother but my cousin."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-6",
+   "lessonSlug": "negation-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: امروز سینما نمی‌رویم)",
+   "promptEN": "Form a correct sentence. (Meaning: We're not going to the cinema today)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "nicht",
+     "gehen",
+     "heute",
+     "Kino",
+     "Wir",
+     "ins"
+    ],
+    "correctSentence": "Wir gehen heute nicht ins Kino."
+   },
+   "explanationAfterAnswerDE": "Wir gehen heute nicht ins Kino.",
+   "erklaerung": [
+    {
+     "de": "Wir gehen heute nicht ins Kino.",
+     "fa": "امروز سینما نمی‌رویم.",
+     "en": "We're not going to the cinema today."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-7",
+   "lessonSlug": "negation-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "jemand",
+      "right": "niemand"
+     },
+     {
+      "left": "etwas",
+      "right": "nichts"
+     },
+     {
+      "left": "immer",
+      "right": "nie"
+     },
+     {
+      "left": "irgendwo",
+      "right": "nirgendwo"
+     },
+     {
+      "left": "schon",
+      "right": "noch nicht"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "jemand – niemand · etwas – nichts · immer – nie · irgendwo – nirgendwo · schon – noch nicht",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-8",
+   "lessonSlug": "negation-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe gut geschlafen.",
+    "instructionDE": "Verneine den Satz. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence negative. Write the whole sentence.",
+    "correctAnswer": "Ich habe nicht gut geschlafen."
+   },
+   "explanationAfterAnswerDE": "Ich habe nicht gut geschlafen.",
+   "erklaerung": [
+    {
+     "de": "Ich habe nicht gut geschlafen.",
+     "fa": "خوب نخوابیدم.",
+     "en": "I didn't sleep well."
     }
    ]
   },

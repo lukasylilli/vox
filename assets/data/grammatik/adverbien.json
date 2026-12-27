@@ -17,17 +17,16 @@
    "titleFA": "قید مکان",
    "titleEN": "Adverbs of Place",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "adverbien",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Wo, wohin, woher?",
+     "headingFA": "کجا، به کجا، از کجا؟",
+     "headingEN": "Where, where to, where from?",
      "bodyDE": "Lokaladverbien beantworten die Frage 'wo?', 'wohin?' oder 'woher?' und beschreiben Ort oder Richtung. Beispiele: hier, dort, oben, unten, draußen, drinnen, nirgendwo.",
      "teile": [
       {
@@ -109,6 +108,87 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Die wichtigsten Wörter",
+     "headingFA": "مهم‌ترین کلمه‌ها",
+     "headingEN": "The most important words",
+     "bodyDE": "Lokaladverbien verändern sich nie. Sie stehen oft in Paaren: hier – dort, oben – unten, links – rechts, vorne – hinten, drinnen – draußen.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها هیچ پایانی نمی‌گیرند. آن‌ها را جفت‌جفت یاد بگیر:",
+       "en": "These words never take an ending. Learn them in pairs:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "links · rechts",
+         "fa": "چپ، راست",
+         "en": "left, right"
+        },
+        {
+         "de": "oben · unten",
+         "fa": "بالا، پایین",
+         "en": "up, down"
+        },
+        {
+         "de": "vorne · hinten",
+         "fa": "جلو، عقب",
+         "en": "at the front, at the back"
+        },
+        {
+         "de": "drinnen · draußen",
+         "fa": "داخل، بیرون",
+         "en": "inside, outside"
+        }
+       ]
+      },
+      {
+       "de": "Die Toilette ist **unten rechts**.",
+       "fa": "توالت پایین سمت راست است.",
+       "en": "The toilet is downstairs on the right."
+      },
+      {
+       "de": "Der Bahnhof ist gleich **da vorne**.",
+       "fa": "ایستگاه همین جلو است.",
+       "en": "The station is just up ahead."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Wohin? Mit «nach»",
+     "headingFA": "به کجا؟ با nach",
+     "headingEN": "Where to? With nach",
+     "bodyDE": "Bei einer Bewegung steht «nach» vor oben, unten, links, rechts, vorne, hinten: nach oben. Bei hier und dort heißt es: hierher, dorthin.",
+     "teile": [
+      {
+       "fa": "برای حرکت، nach اضافه می‌شود:",
+       "en": "For movement you add nach:"
+      },
+      {
+       "de": "Er ist **oben**.",
+       "fa": "او بالاست.",
+       "en": "He is upstairs."
+      },
+      {
+       "de": "Er geht **nach oben**.",
+       "fa": "او می‌رود بالا.",
+       "en": "He is going upstairs."
+      },
+      {
+       "de": "Gehen Sie hier **nach links**.",
+       "fa": "اینجا بروید سمت چپ.",
+       "en": "Turn left here."
+      },
+      {
+       "de": "Er geht oben.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -149,15 +229,300 @@
      "meaningEN": "Are you coming from here or from there?"
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Ort und Richtung",
+     "titleFA": "جا و جهت",
+     "titleEN": "Place and direction",
+     "style": "simple",
+     "columns": [
+      "Wo?",
+      "Wohin?"
+     ],
+     "rows": [
+      {
+       "rowLabel": "oben – unten",
+       "cells": [
+        "Sie ist oben.",
+        "Sie geht nach oben."
+       ]
+      },
+      {
+       "rowLabel": "links – rechts",
+       "cells": [
+        "Das Bad ist links.",
+        "Gehen Sie nach links."
+       ]
+      },
+      {
+       "rowLabel": "vorne – hinten",
+       "cells": [
+        "Er sitzt hinten.",
+        "Er geht nach hinten."
+       ]
+      },
+      {
+       "rowLabel": "hier – dort",
+       "cells": [
+        "Ich bin hier.",
+        "Komm hierher! Geh dorthin!"
+       ]
+      },
+      {
+       "rowLabel": "zu Hause – nach Hause",
+       "cells": [
+        "Ich bin zu Hause.",
+        "Ich gehe nach Hause."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "hin-her-ueberall",
     "temporaladverbien"
    ],
    "exerciseSlugs": [
     "ex-lokal-1",
     "ex-lokal-2",
     "ex-lokal-3",
-    "ex-lokal-4"
+    "ex-lokal-4",
+    "ex-lokal-5",
+    "ex-lokal-6",
+    "ex-lokal-7",
+    "ex-lokal-8"
+   ]
+  },
+  {
+   "id": "hin-her-ueberall",
+   "slug": "hin-her-ueberall",
+   "titleDE": "hin und her, überall, irgendwo: genauer über Orte sprechen",
+   "titleFA": "hin و her، überall و irgendwo: دقیق‌تر درباره‌ی جا",
+   "titleEN": "hin and her, everywhere, somewhere",
+   "levels": [
+    "A2"
+   ],
+   "category": "adverbien",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "hin: weg von mir, her: zu mir",
+     "headingFA": "hin: دور از من، her: به طرف من",
+     "headingEN": "hin: away from me, her: towards me",
+     "bodyDE": "«Hin» zeigt weg vom Sprecher, «her» zeigt zum Sprecher: Geh hin! Komm her! Auch in Fragen: Wo gehst du hin? Wo kommst du her?",
+     "teile": [
+      {
+       "fa": "از خودت بپرس: از من دور می‌شود یا به طرف من می‌آید؟",
+       "en": "Ask yourself: is it moving away from me or towards me?"
+      },
+      {
+       "de": "Komm bitte **her**!",
+       "fa": "لطفاً بیا اینجا!",
+       "en": "Come here, please!"
+      },
+      {
+       "de": "Das Konzert ist heute, gehst du **hin**?",
+       "fa": "کنسرت امروز است، می‌روی؟",
+       "en": "The concert is today, are you going?"
+      },
+      {
+       "fa": "در گفتار، کلمه‌ی پرسشی اغلب دو تکه می‌شود:",
+       "en": "In speech the question word is often split:"
+      },
+      {
+       "de": "**Wo** kommst du **her**?",
+       "fa": "اهل کجایی؟",
+       "en": "Where are you from?"
+      },
+      {
+       "de": "**Wo** gehst du **hin**?",
+       "fa": "کجا می‌روی؟",
+       "en": "Where are you going?"
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "rein, raus, rauf, runter",
+     "headingFA": "rein، raus، rauf، runter",
+     "headingEN": "rein, raus, rauf, runter",
+     "bodyDE": "In der Umgangssprache sagt man: rein, raus, rauf, runter. In der Schriftsprache steht: herein/hinein, heraus/hinaus, herauf/hinauf, herunter/hinunter.",
+     "teile": [
+      {
+       "fa": "در گفتار همه این شکل‌های کوتاه را می‌گویند:",
+       "en": "In speech everyone uses these short forms:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "rein",
+         "fa": "به داخل",
+         "en": "in"
+        },
+        {
+         "de": "raus",
+         "fa": "به بیرون",
+         "en": "out"
+        },
+        {
+         "de": "rauf",
+         "fa": "به بالا",
+         "en": "up"
+        },
+        {
+         "de": "runter",
+         "fa": "به پایین",
+         "en": "down"
+        }
+       ]
+      },
+      {
+       "de": "Kommen Sie **herein**!",
+       "fa": "بفرمایید تو!",
+       "en": "Come in!"
+      },
+      {
+       "de": "Ich bringe den Müll **raus**.",
+       "fa": "زباله را می‌برم بیرون.",
+       "en": "I'm taking the rubbish out."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "überall, irgendwo, nirgendwo",
+     "headingFA": "همه‌جا، یک جایی، هیچ‌جا",
+     "headingEN": "everywhere, somewhere, nowhere",
+     "bodyDE": "überall = an allen Orten, irgendwo = an einem Ort, aber man weiß nicht wo, nirgendwo/nirgends = an keinem Ort. «Nirgendwo» ist schon negativ: kein zweites «nicht».",
+     "teile": [
+      {
+       "fa": "در فارسی می‌گوییم «هیچ‌جا نیست» با دو منفی؛ در آلمانی فقط یکی:",
+       "en": "Persian uses two negatives here; German uses only one:"
+      },
+      {
+       "de": "Ich habe **überall** gesucht.",
+       "fa": "همه‌جا را گشتم.",
+       "en": "I have looked everywhere."
+      },
+      {
+       "de": "Mein Schlüssel liegt **irgendwo** in der Küche.",
+       "fa": "کلیدم یک جایی در آشپزخانه است.",
+       "en": "My key is somewhere in the kitchen."
+      },
+      {
+       "de": "Ich finde ihn **nirgendwo**.",
+       "fa": "هیچ‌جا پیدایش نمی‌کنم.",
+       "en": "I can't find it anywhere."
+      },
+      {
+       "de": "Ich finde ihn nicht nirgendwo.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Kommt schnell her, es gibt Kuchen!",
+     "meaningFA": "زود بیایید، کیک هست!",
+     "meaningEN": "Come here quickly, there's cake!"
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Hund läuft in den Garten hinaus.",
+     "meaningFA": "سگ به باغچه می‌دود.",
+     "meaningEN": "The dog runs out into the garden."
+    },
+    {
+     "id": "ex-3",
+     "german": "Fährst du auch zu der Messe hin?",
+     "meaningFA": "تو هم به نمایشگاه می‌روی؟",
+     "meaningEN": "Are you going to the trade fair, too?"
+    },
+    {
+     "id": "ex-4",
+     "german": "In der Stadt gibt es überall Cafés.",
+     "meaningFA": "در شهر همه‌جا کافه هست.",
+     "meaningEN": "There are cafés everywhere in the city."
+    },
+    {
+     "id": "ex-5",
+     "german": "Können wir uns irgendwo in Ruhe unterhalten?",
+     "meaningFA": "می‌توانیم یک جایی در آرامش حرف بزنیم؟",
+     "meaningEN": "Can we talk somewhere quietly?"
+    },
+    {
+     "id": "ex-6",
+     "german": "Heute war nirgends ein Taxi frei.",
+     "meaningFA": "امروز هیچ‌جا تاکسی خالی نبود.",
+     "meaningEN": "There was no free taxi anywhere today."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "hin oder her?",
+     "titleFA": "hin یا her؟",
+     "titleEN": "hin or her?",
+     "style": "simple",
+     "columns": [
+      "zum Sprecher (her)",
+      "weg vom Sprecher (hin)",
+      "gesprochen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ins Haus",
+       "cells": [
+        "herein",
+        "hinein",
+        "rein"
+       ]
+      },
+      {
+       "rowLabel": "aus dem Haus",
+       "cells": [
+        "heraus",
+        "hinaus",
+        "raus"
+       ]
+      },
+      {
+       "rowLabel": "nach oben",
+       "cells": [
+        "herauf",
+        "hinauf",
+        "rauf"
+       ]
+      },
+      {
+       "rowLabel": "nach unten",
+       "cells": [
+        "herunter",
+        "hinunter",
+        "runter"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "lokaladverbien"
+   ],
+   "exerciseSlugs": [
+    "ex-hin-her-ueberall-1",
+    "ex-hin-her-ueberall-2",
+    "ex-hin-her-ueberall-3",
+    "ex-hin-her-ueberall-4",
+    "ex-hin-her-ueberall-5",
+    "ex-hin-her-ueberall-6",
+    "ex-hin-her-ueberall-7",
+    "ex-hin-her-ueberall-8"
    ]
   },
   {
@@ -167,17 +532,16 @@
    "titleFA": "قید زمان",
    "titleEN": "Adverbs of Time",
    "levels": [
-    "A1",
-    "A2"
+    "A1"
    ],
    "category": "adverbien",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
+     "headingDE": "Wann und wie oft?",
+     "headingFA": "کی و چند بار؟",
+     "headingEN": "When and how often?",
      "bodyDE": "Temporaladverbien beantworten die Frage 'wann?' und geben einen Zeitpunkt, eine Dauer oder eine Häufigkeit an. Beispiele: heute, morgen, gestern, oft, manchmal, immer, nie, bald.",
      "teile": [
       {
@@ -251,6 +615,91 @@
        "en": "If the adverb comes first, the verb still stands in second position."
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wo steht das Zeitwort?",
+     "headingFA": "کلمه‌ی زمان کجا می‌آید؟",
+     "headingEN": "Where does the time word go?",
+     "bodyDE": "Die Zeitangabe steht auf Position 1 oder nach dem Verb. Steht sie auf Position 1, kommt sofort das Verb und dann das Subjekt: Heute arbeite ich.",
+     "teile": [
+      {
+       "fa": "اگر زمان اول بیاید، فعل باز هم جای دوم است و فاعل بعد از آن می‌آید:",
+       "en": "If the time comes first, the verb is still second and the subject follows:"
+      },
+      {
+       "de": "Ich arbeite **heute**.",
+       "fa": "امروز کار می‌کنم.",
+       "en": "I'm working today."
+      },
+      {
+       "de": "**Heute** arbeite ich.",
+       "fa": "امروز کار می‌کنم.",
+       "en": "Today I'm working."
+      },
+      {
+       "de": "Heute ich arbeite.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Von immer bis nie",
+     "headingFA": "از همیشه تا هیچ‌وقت",
+     "headingEN": "From always to never",
+     "bodyDE": "Häufigkeit von viel nach wenig: immer – meistens – oft – manchmal – selten – nie. «Nie» ist schon negativ: Ich trinke nie Bier.",
+     "teile": [
+      {
+       "fa": "از زیاد به کم:",
+       "en": "From most to least:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "immer",
+         "fa": "همیشه",
+         "en": "always"
+        },
+        {
+         "de": "meistens",
+         "fa": "بیشتر وقت‌ها",
+         "en": "usually"
+        },
+        {
+         "de": "oft",
+         "fa": "اغلب",
+         "en": "often"
+        },
+        {
+         "de": "manchmal",
+         "fa": "گاهی",
+         "en": "sometimes"
+        },
+        {
+         "de": "selten",
+         "fa": "به‌ندرت",
+         "en": "rarely"
+        },
+        {
+         "de": "nie",
+         "fa": "هیچ‌وقت",
+         "en": "never"
+        }
+       ]
+      },
+      {
+       "fa": "با nie دیگر nicht نمی‌آید:",
+       "en": "With nie you don't add nicht:"
+      },
+      {
+       "de": "Ich trinke **nie** Bier.",
+       "fa": "هیچ‌وقت آبجو نمی‌خورم.",
+       "en": "I never drink beer."
+      }
+     ]
     }
    ],
    "examples": [
@@ -291,8 +740,46 @@
      "meaningEN": "He always comes to work on time."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zeitwörter",
+     "titleFA": "کلمه‌های زمان",
+     "titleEN": "Time words",
+     "style": "simple",
+     "columns": [
+      "Wörter"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Vergangenheit",
+       "cells": [
+        "gestern, vorgestern"
+       ]
+      },
+      {
+       "rowLabel": "Gegenwart",
+       "cells": [
+        "heute, jetzt, gerade"
+       ]
+      },
+      {
+       "rowLabel": "Zukunft",
+       "cells": [
+        "morgen, übermorgen, bald, später"
+       ]
+      },
+      {
+       "rowLabel": "Häufigkeit",
+       "cells": [
+        "immer, meistens, oft, manchmal, selten, nie"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "zeitwoerter-genauer",
     "lokaladverbien",
     "wenn-als"
    ],
@@ -300,7 +787,222 @@
     "ex-tempadv-1",
     "ex-tempadv-2",
     "ex-tempadv-3",
-    "ex-tempadv-4"
+    "ex-tempadv-4",
+    "ex-tempadv-5",
+    "ex-tempadv-6",
+    "ex-tempadv-7",
+    "ex-tempadv-8"
+   ]
+  },
+  {
+   "id": "zeitwoerter-genauer",
+   "slug": "zeitwoerter-genauer",
+   "titleDE": "montags, vorher, schon, noch: genauer über Zeit sprechen",
+   "titleFA": "montags، vorher، schon و noch: دقیق‌تر درباره‌ی زمان",
+   "titleEN": "montags, vorher, schon, noch: Talking about Time",
+   "levels": [
+    "A2"
+   ],
+   "category": "adverbien",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "montags, abends: jede Woche, jeden Tag",
+     "headingFA": "montags و abends: هر هفته، هر روز",
+     "headingEN": "montags, abends: every week, every day",
+     "bodyDE": "Mit -s am Ende wird aus dem Nomen ein Adverb für etwas, das sich wiederholt: montags = jeden Montag, abends = jeden Abend. Man schreibt es klein.",
+     "teile": [
+      {
+       "fa": "کلمه با -s یعنی «هر …» و با حرف کوچک نوشته می‌شود:",
+       "en": "With -s the word means every … and is written with a small letter:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "montags",
+         "fa": "هر دوشنبه",
+         "en": "every Monday"
+        },
+        {
+         "de": "morgens",
+         "fa": "هر صبح",
+         "en": "every morning"
+        },
+        {
+         "de": "abends",
+         "fa": "هر شب",
+         "en": "every evening"
+        }
+       ]
+      },
+      {
+       "de": "**Montags** habe ich Deutschkurs.",
+       "fa": "دوشنبه‌ها کلاس آلمانی دارم.",
+       "en": "On Mondays I have a German class."
+      },
+      {
+       "de": "**Am Montag** habe ich einen Termin.",
+       "fa": "این دوشنبه قرار دارم.",
+       "en": "I have an appointment on Monday."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "vorher, nachher, damals, inzwischen",
+     "headingFA": "قبلش، بعدش، آن زمان، در این بین",
+     "headingEN": "before, afterwards, back then, meanwhile",
+     "bodyDE": "vorher = vor diesem Moment, nachher/danach = nach diesem Moment, damals = in einer Zeit, die lange vorbei ist, inzwischen = in der Zeit bis jetzt.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها اتفاق‌ها را به ترتیب می‌چینند:",
+       "en": "These words put events in order:"
+      },
+      {
+       "de": "Ich komme mit, aber **vorher** muss ich telefonieren.",
+       "fa": "می‌آیم، ولی قبلش باید تلفن کنم.",
+       "en": "I'll come along, but first I have to make a call."
+      },
+      {
+       "de": "**Damals** gab es keine Handys.",
+       "fa": "آن زمان موبایل نبود.",
+       "en": "Back then there were no mobile phones."
+      },
+      {
+       "de": "**Inzwischen** spricht sie sehr gut Deutsch.",
+       "fa": "در این مدت آلمانی‌اش خیلی خوب شده است.",
+       "en": "By now she speaks German very well."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "schon, noch, erst",
+     "headingFA": "schon، noch و erst",
+     "headingEN": "schon, noch, erst",
+     "bodyDE": "schon = früher als erwartet, noch = es dauert an, noch nicht = es kommt später, nicht mehr = es ist vorbei, erst = später oder weniger als erwartet.",
+     "teile": [
+      {
+       "fa": "این‌ها احساس گوینده را درباره‌ی زمان نشان می‌دهند:",
+       "en": "They show how the speaker feels about the time:"
+      },
+      {
+       "de": "Es ist **schon** zehn Uhr.",
+       "fa": "ساعت ده شده است (دیر است).",
+       "en": "It's already ten o'clock."
+      },
+      {
+       "de": "Es ist **erst** acht Uhr.",
+       "fa": "تازه ساعت هشت است (زود است).",
+       "en": "It's only eight o'clock."
+      },
+      {
+       "de": "Ich bin **noch nicht** fertig.",
+       "fa": "هنوز تمام نکرده‌ام.",
+       "en": "I'm not finished yet."
+      },
+      {
+       "de": "Er arbeitet **nicht mehr** hier.",
+       "fa": "او دیگر اینجا کار نمی‌کند.",
+       "en": "He no longer works here."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Abends lese ich meistens ein Buch.",
+     "meaningFA": "شب‌ها معمولاً کتاب می‌خوانم.",
+     "meaningEN": "In the evening I usually read a book."
+    },
+    {
+     "id": "ex-2",
+     "german": "Das Museum ist montags geschlossen.",
+     "meaningFA": "موزه دوشنبه‌ها بسته است.",
+     "meaningEN": "The museum is closed on Mondays."
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir essen zuerst und danach gehen wir spazieren.",
+     "meaningFA": "اول غذا می‌خوریم و بعدش قدم می‌زنیم.",
+     "meaningEN": "We'll eat first and then go for a walk."
+    },
+    {
+     "id": "ex-4",
+     "german": "Seine Tochter ist erst drei Jahre alt.",
+     "meaningFA": "دخترش تازه سه سالش است.",
+     "meaningEN": "His daughter is only three years old."
+    },
+    {
+     "id": "ex-5",
+     "german": "Hast du schon gegessen?",
+     "meaningFA": "غذا خورده‌ای؟",
+     "meaningEN": "Have you eaten yet?"
+    },
+    {
+     "id": "ex-6",
+     "german": "Damals haben wir in einem Dorf gewohnt.",
+     "meaningFA": "آن زمان در یک روستا زندگی می‌کردیم.",
+     "meaningEN": "At that time we lived in a village."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Paare",
+     "titleFA": "جفت‌ها",
+     "titleEN": "Pairs",
+     "style": "simple",
+     "columns": [
+      "Gegenteil",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "schon",
+       "cells": [
+        "noch nicht",
+        "Ich bin schon da. – Ich bin noch nicht da."
+       ]
+      },
+      {
+       "rowLabel": "noch",
+       "cells": [
+        "nicht mehr",
+        "Er schläft noch. – Er schläft nicht mehr."
+       ]
+      },
+      {
+       "rowLabel": "schon",
+       "cells": [
+        "erst",
+        "schon 40 – erst 18"
+       ]
+      },
+      {
+       "rowLabel": "vorher",
+       "cells": [
+        "nachher",
+        "Vorher essen wir. – Nachher essen wir."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "temporaladverbien"
+   ],
+   "exerciseSlugs": [
+    "ex-zeitwoerter-genauer-1",
+    "ex-zeitwoerter-genauer-2",
+    "ex-zeitwoerter-genauer-3",
+    "ex-zeitwoerter-genauer-4",
+    "ex-zeitwoerter-genauer-5",
+    "ex-zeitwoerter-genauer-6",
+    "ex-zeitwoerter-genauer-7",
+    "ex-zeitwoerter-genauer-8"
    ]
   },
   {
@@ -723,6 +1425,330 @@
    ]
   },
   {
+   "id": "ex-lokal-5",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او در طبقه‌ی اول است. من هم می‌روم بالا)",
+   "promptEN": "Complete with the correct form. (Meaning: He's on the first floor. I'm going up, too)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ist im ersten Stock. Ich gehe auch nach ___.",
+    "correctAnswer": "oben",
+    "alternatives": [
+     "hier",
+     "dort"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er ist im ersten Stock. Ich gehe auch nach oben.",
+   "erklaerung": [
+    {
+     "de": "Er ist im ersten Stock. Ich gehe auch nach oben.",
+     "fa": "او در طبقه‌ی اول است. من هم می‌روم بالا.",
+     "en": "He's on the first floor. I'm going up, too."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokal-6",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: بچه‌ها در باغچه بازی می‌کنند. بیرون‌اند)",
+   "promptEN": "Complete with the correct form. (Meaning: The children are playing in the garden. They are outside)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder spielen im Garten. Sie sind ___.",
+    "correctAnswer": "draußen",
+    "alternatives": [
+     "drinnen",
+     "nach draußen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Kinder spielen im Garten. Sie sind draußen.",
+   "erklaerung": [
+    {
+     "de": "Die Kinder spielen im Garten. Sie sind draußen.",
+     "fa": "بچه‌ها در باغچه بازی می‌کنند. بیرون‌اند.",
+     "en": "The children are playing in the garden. They are outside."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokal-7",
+   "lessonSlug": "lokaladverbien",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wo?",
+      "right": "oben"
+     },
+     {
+      "left": "Wohin?",
+      "right": "nach oben"
+     },
+     {
+      "left": "Woher?",
+      "right": "von oben"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? – oben · Wohin? – nach oben · Woher? – von oben",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokal-8",
+   "lessonSlug": "lokaladverbien",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie ist oben.",
+    "instructionDE": "Sag es mit 'gehen'. Schreib den ganzen Satz.",
+    "instructionFA": "با «gehen» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'gehen'. Write the whole sentence.",
+    "correctAnswer": "Sie geht nach oben."
+   },
+   "explanationAfterAnswerDE": "Sie geht nach oben.",
+   "erklaerung": [
+    {
+     "de": "Sie geht nach oben.",
+     "fa": "او می‌رود بالا.",
+     "en": "She is going upstairs."
+    }
+   ]
+  },
+  {
+   "id": "ex-hin-her-ueberall-1",
+   "lessonSlug": "hin-her-ueberall",
+   "type": "multipleChoice",
+   "promptDE": "Ich bin hier oben. Komm doch ___!",
+   "promptFA": "من اینجا بالا هستم. بیا بالا! کدام درست است؟",
+   "promptEN": "I'm up here. Come on up! Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "herauf",
+     "nirgendwo",
+     "hinunter",
+     "hinauf"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "herauf",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "herauf",
+       "fa": "به طرف گوینده، پس her",
+       "en": "towards the speaker, so her"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-hin-her-ueberall-2",
+   "lessonSlug": "hin-her-ueberall",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: من در باغچه‌ام. لطفاً بیا اینجا!)",
+   "promptEN": "Complete with the correct form. (Meaning: I'm in the garden. Come here, please!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin im Garten. Komm bitte ___!",
+    "correctAnswer": "her",
+    "alternatives": [
+     "hin",
+     "weg"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich bin im Garten. Komm bitte her!",
+   "erklaerung": [
+    {
+     "de": "Ich bin im Garten. Komm bitte her!",
+     "fa": "من در باغچه‌ام. لطفاً بیا اینجا!",
+     "en": "I'm in the garden. Come here, please!"
+    }
+   ]
+  },
+  {
+   "id": "ex-hin-her-ueberall-3",
+   "lessonSlug": "hin-her-ueberall",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: فردا در پارک جشن است. می‌روی؟)",
+   "promptEN": "Complete with the correct form. (Meaning: There's a party in the park tomorrow. Are you going?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Morgen ist ein Fest im Park. Gehst du ___?",
+    "correctAnswer": "hin",
+    "alternatives": [
+     "her",
+     "raus"
+    ]
+   },
+   "explanationAfterAnswerDE": "Morgen ist ein Fest im Park. Gehst du hin?",
+   "erklaerung": [
+    {
+     "de": "Morgen ist ein Fest im Park. Gehst du hin?",
+     "fa": "فردا در پارک جشن است. می‌روی؟",
+     "en": "There's a party in the park tomorrow. Are you going?"
+    }
+   ]
+  },
+  {
+   "id": "ex-hin-her-ueberall-4",
+   "lessonSlug": "hin-her-ueberall",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: همه‌جا را گشتم: حمام، آشپزخانه، ماشین)",
+   "promptEN": "Complete with the correct form. (Meaning: I've looked everywhere: in the bathroom, the kitchen, the car)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe ___ gesucht: im Bad, in der Küche, im Auto.",
+    "correctAnswer": "überall",
+    "alternatives": [
+     "nirgendwo",
+     "hin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe überall gesucht: im Bad, in der Küche, im Auto.",
+   "erklaerung": [
+    {
+     "de": "Ich habe überall gesucht: im Bad, in der Küche, im Auto.",
+     "fa": "همه‌جا را گشتم: حمام، آشپزخانه، ماشین.",
+     "en": "I've looked everywhere: in the bathroom, the kitchen, the car."
+    }
+   ]
+  },
+  {
+   "id": "ex-hin-her-ueberall-5",
+   "lessonSlug": "hin-her-ueberall",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کلید نیست، هیچ‌جا پیدایش نمی‌کنم)",
+   "promptEN": "Complete with the correct form. (Meaning: The key is gone, I can't find it anywhere)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Schlüssel ist weg, ich finde ihn ___.",
+    "correctAnswer": "nirgendwo",
+    "alternatives": [
+     "überall",
+     "hin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Schlüssel ist weg, ich finde ihn nirgendwo.",
+   "erklaerung": [
+    {
+     "de": "Der Schlüssel ist weg, ich finde ihn nirgendwo.",
+     "fa": "کلید نیست، هیچ‌جا پیدایش نمی‌کنم.",
+     "en": "The key is gone, I can't find it anywhere."
+    }
+   ]
+  },
+  {
+   "id": "ex-hin-her-ueberall-6",
+   "lessonSlug": "hin-her-ueberall",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: او تند از پله‌ها بالا می‌دود)",
+   "promptEN": "Form a correct sentence. (Meaning: He runs quickly up the stairs)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Er",
+     "Treppe",
+     "läuft",
+     "schnell",
+     "hinauf",
+     "die"
+    ],
+    "correctSentence": "Er läuft schnell die Treppe hinauf."
+   },
+   "explanationAfterAnswerDE": "Er läuft schnell die Treppe hinauf.",
+   "erklaerung": [
+    {
+     "de": "Er läuft schnell die Treppe hinauf.",
+     "fa": "او تند از پله‌ها بالا می‌دود.",
+     "en": "He runs quickly up the stairs."
+    }
+   ]
+  },
+  {
+   "id": "ex-hin-her-ueberall-7",
+   "lessonSlug": "hin-her-ueberall",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "rein",
+      "right": "in das Haus"
+     },
+     {
+      "left": "raus",
+      "right": "aus dem Haus"
+     },
+     {
+      "left": "rauf",
+      "right": "nach oben"
+     },
+     {
+      "left": "runter",
+      "right": "nach unten"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "rein – in das Haus · raus – aus dem Haus · rauf – nach oben · runter – nach unten",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-hin-her-ueberall-8",
+   "lessonSlug": "hin-her-ueberall",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Woher kommst du?",
+    "instructionDE": "Sag es mit 'Wo' und 'her'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Wo» و «her» بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'Wo' and 'her'. Write the whole sentence.",
+    "correctAnswer": "Wo kommst du her?"
+   },
+   "explanationAfterAnswerDE": "Wo kommst du her?",
+   "erklaerung": [
+    {
+     "de": "Wo kommst du her?",
+     "fa": "اهل کجایی؟",
+     "en": "Where are you from?"
+    }
+   ]
+  },
+  {
    "id": "ex-tempadv-1",
    "lessonSlug": "temporaladverbien",
    "type": "multipleChoice",
@@ -836,6 +1862,325 @@
     {
      "fa": "قید زمان اغلب مستقیم بعد از فعل می‌آید.",
      "en": "Adverbs of time often come right after the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempadv-5",
+   "lessonSlug": "temporaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: سیگار نمی‌کشم. هیچ‌وقت نکشیده‌ام)",
+   "promptEN": "Complete with the correct form. (Meaning: I don't smoke. I have never smoked)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich rauche nicht. Ich habe ___ geraucht.",
+    "correctAnswer": "nie",
+    "alternatives": [
+     "immer",
+     "oft"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich rauche nicht. Ich habe nie geraucht.",
+   "erklaerung": [
+    {
+     "de": "Ich rauche nicht. Ich habe nie geraucht.",
+     "fa": "سیگار نمی‌کشم. هیچ‌وقت نکشیده‌ام.",
+     "en": "I don't smoke. I have never smoked."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempadv-6",
+   "lessonSlug": "temporaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دیروز دوشنبه بود، امروز سه‌شنبه است)",
+   "promptEN": "Complete with the correct form. (Meaning: Yesterday was Monday, today is Tuesday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gestern war Montag, ___ ist Dienstag.",
+    "correctAnswer": "heute",
+    "alternatives": [
+     "morgen",
+     "vorgestern"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gestern war Montag, heute ist Dienstag.",
+   "erklaerung": [
+    {
+     "de": "Gestern war Montag, heute ist Dienstag.",
+     "fa": "دیروز دوشنبه بود، امروز سه‌شنبه است.",
+     "en": "Yesterday was Monday, today is Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempadv-7",
+   "lessonSlug": "temporaladverbien",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: فردا به سالزبورگ می‌رویم)",
+   "promptEN": "Form a correct sentence. (Meaning: Tomorrow we're going to Salzburg)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Salzburg",
+     "Morgen",
+     "wir",
+     "fahren",
+     "nach"
+    ],
+    "correctSentence": "Morgen fahren wir nach Salzburg."
+   },
+   "explanationAfterAnswerDE": "Morgen fahren wir nach Salzburg.",
+   "erklaerung": [
+    {
+     "de": "Morgen fahren wir nach Salzburg.",
+     "fa": "فردا به سالزبورگ می‌رویم.",
+     "en": "Tomorrow we're going to Salzburg."
+    }
+   ]
+  },
+  {
+   "id": "ex-tempadv-8",
+   "lessonSlug": "temporaladverbien",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich arbeite heute.",
+    "instructionDE": "Beginne mit 'Heute'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با «Heute» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Heute'. Write the whole sentence.",
+    "correctAnswer": "Heute arbeite ich."
+   },
+   "explanationAfterAnswerDE": "Heute arbeite ich.",
+   "erklaerung": [
+    {
+     "de": "Heute arbeite ich.",
+     "fa": "امروز کار می‌کنم.",
+     "en": "Today I'm working."
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-1",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Ich wohne ___ in Graz, ich bin letztes Jahr umgezogen.",
+   "promptFA": "دیگر در گراتس زندگی نمی‌کنم، پارسال اسباب‌کشی کردم. کدام درست است؟",
+   "promptEN": "I no longer live in Graz, I moved last year. Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "schon",
+     "nicht mehr",
+     "noch nicht",
+     "erst"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "nicht mehr",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "nicht mehr",
+       "fa": "تمام شده است",
+       "en": "it is over"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-2",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کلاس هر هفته است، همیشه دوشنبه‌ها)",
+   "promptEN": "Complete with the correct form. (Meaning: The class is every week, always on Mondays)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Kurs ist jede Woche, immer ___.",
+    "correctAnswer": "montags",
+    "alternatives": [
+     "am Montags",
+     "montag"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Kurs ist jede Woche, immer montags.",
+   "erklaerung": [
+    {
+     "de": "Der Kurs ist jede Woche, immer montags.",
+     "fa": "کلاس هر هفته است، همیشه دوشنبه‌ها.",
+     "en": "The class is every week, always on Mondays."
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-3",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: لطفاً صبر کن، هنوز تمام نکرده‌ام)",
+   "promptEN": "Complete with the correct form. (Meaning: Please wait, I'm not ready yet)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Warte bitte, ich bin ___ nicht fertig.",
+    "correctAnswer": "noch",
+    "alternatives": [
+     "schon",
+     "mehr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Warte bitte, ich bin noch nicht fertig.",
+   "erklaerung": [
+    {
+     "de": "Warte bitte, ich bin noch nicht fertig.",
+     "fa": "لطفاً صبر کن، هنوز تمام نکرده‌ام.",
+     "en": "Please wait, I'm not ready yet."
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-4",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او دیگر اینجا کار نمی‌کند، کار تازه دارد)",
+   "promptEN": "Complete with the correct form. (Meaning: He no longer works here, he has a new job)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er arbeitet nicht ___ hier, er hat eine neue Stelle.",
+    "correctAnswer": "mehr",
+    "alternatives": [
+     "noch",
+     "schon"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er arbeitet nicht mehr hier, er hat eine neue Stelle.",
+   "erklaerung": [
+    {
+     "de": "Er arbeitet nicht mehr hier, er hat eine neue Stelle.",
+     "fa": "او دیگر اینجا کار نمی‌کند، کار تازه دارد.",
+     "en": "He no longer works here, he has a new job."
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-5",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: مادربزرگم جوان بود. آن زمان اینترنت نبود)",
+   "promptEN": "Complete with the correct form. (Meaning: My grandma was young. Back then there was no internet)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Oma war jung. ___ gab es kein Internet.",
+    "correctAnswer": "Damals",
+    "alternatives": [
+     "Bald",
+     "Morgen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Meine Oma war jung. Damals gab es kein Internet.",
+   "erklaerung": [
+    {
+     "de": "Meine Oma war jung. Damals gab es kein Internet.",
+     "fa": "مادربزرگم جوان بود. آن زمان اینترنت نبود.",
+     "en": "My grandma was young. Back then there was no internet."
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-6",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: شب‌ها اغلب فیلم می‌بینیم)",
+   "promptEN": "Form a correct sentence. (Meaning: In the evening we often watch a film)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "oft",
+     "Abends",
+     "wir",
+     "sehen",
+     "einen",
+     "Film"
+    ],
+    "correctSentence": "Abends sehen wir oft einen Film."
+   },
+   "explanationAfterAnswerDE": "Abends sehen wir oft einen Film.",
+   "erklaerung": [
+    {
+     "de": "Abends sehen wir oft einen Film.",
+     "fa": "شب‌ها اغلب فیلم می‌بینیم.",
+     "en": "In the evening we often watch a film."
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-7",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها با هم می‌آیند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "schon",
+      "right": "noch nicht"
+     },
+     {
+      "left": "noch",
+      "right": "nicht mehr"
+     },
+     {
+      "left": "vorher",
+      "right": "nachher"
+     },
+     {
+      "left": "immer",
+      "right": "nie"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "schon – noch nicht · noch – nicht mehr · vorher – nachher · immer – nie",
+   "erklaerung": [
+    {
+     "fa": "این‌ها را با هم حفظ کن.",
+     "en": "Learn these together."
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-8",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er schläft noch.",
+    "instructionDE": "Verneine den Satz: Er ist jetzt wach. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را منفی کن: او حالا بیدار است. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence negative: he is awake now. Write the whole sentence.",
+    "correctAnswer": "Er schläft nicht mehr."
+   },
+   "explanationAfterAnswerDE": "Er schläft nicht mehr.",
+   "erklaerung": [
+    {
+     "de": "Er schläft nicht mehr.",
+     "fa": "او دیگر خواب نیست.",
+     "en": "He is no longer asleep."
     }
    ]
   },

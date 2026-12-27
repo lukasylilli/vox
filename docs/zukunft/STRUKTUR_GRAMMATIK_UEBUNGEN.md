@@ -119,7 +119,7 @@ Prüfungen
 | ۲ | گرامر دک‌های Auswendiglernen، **دک به دک**: سطح هر بخش، تقسیم، بازنویسی، تمرین هر درس؛ همان تمرین‌ها در دکمه‌ی Übung دک | ✅ 2026-12-27 (بند ۷ج)، متن و دست‌کم ۸ تمرین نوشته‌شده در هر درس: Dativ/Akkusativ ✅ · Reflexivverben ✅ · Trennbar ✅ · Unregelmäßig ✅ · Modalverben ✅ · Positionsverben ✅ · Verben mit Präpositionen ✅ · Nomen · Verb · Adjektiv + Präposition ✅ · Satzkonnektoren ✅ · Nomen-Verb-Verbindungen ✅ · Goethe B2 ✅ · ÖSD B2 ✅ · ÖSD C1 ✅ · 1010 ✅ |
 | ۳ | تمرین دک‌ها: موضوع و پوشه | ✅ 2026-12-27 (بند ۷و) |
 | ۴ | بقیه‌ی تمرین‌های لایتنر: کنترل و پوشه | ✅ 2026-12-27 (بند ۷ز) |
-| ۵ | درس‌های موجود Grammatik و تمرین‌هایشان: تک‌سطحی کردن | [ ] |
+| ۵ | درس‌های موجود Grammatik و تمرین‌هایشان: تک‌سطحی کردن | ⏳ دور ۱ (A1/A2) ✅ 2026-12-27؛ جدول دورها در بند ۷ح |
 | ۶ | مرور همه‌ی صفحه‌ها با Lukas: هر چیز در جای درست | [ ] |
 | ۷ | کامل کردن گرامر با منبع‌های Lukas (روال: بند ۷د) | [ ] |
 | ۸ | تمرین‌های تازه | [ ] |
@@ -205,6 +205,17 @@ Prüfungen
 - **تنظیم کاربر:** درس‌های قبلی `Wörter › Lektion n` خودکار به گروه درست می‌روند (`uebungen_umzug.dart`)؛ جعبه‌ها دست نمی‌خورند.
 - **«یک تمرین مشخص» و «سقف هر تمرین»** فقط تمرین‌های همان دک را نشان می‌دهند، نه همه‌ی حدود ۱۵۰ نوع را؛ فهرست بلند قابل اسکرول است.
 - نگهبان: `test/leitner_ordner_test.dart`.
+
+## ۷ح. مرحله‌ی ۵ — درس‌های موجود: تک‌سطحی و کامل (از 2026-12-27)
+
+**روال هر درس:** سطح پایین در همان درس می‌ماند و کامل می‌شود (دست‌کم ۳ توضیح، ۱ جدول، ۶ مثال، ۸ تمرین)؛ متن و مثال‌های قبلی و کلید تمرین‌ها دست نمی‌خورد. اگر سطح بالاتر واقعاً چیز تازه دارد ⇒ درس تازه در همان پوشه، اولین درس آن سطح. اگر موضوع قبلاً درس دیگری دارد، درس تکراری ساخته نمی‌شود. نگهبان: `test/grammatik_einstufig_test.dart` (فهرست `_offen` فقط کوتاه‌تر می‌شود).
+
+| دور | درس‌ها | وضع |
+|---|---|---|
+| ۱ | A1/A2: imperativ · perfekt · nominativergaenzung · pluralbildung · possessivartikel · zahlwoerter · lokaladverbien · temporaladverbien · praepositionen-akkusativ · praepositionen-dativ · fragewoerter · die-vier-faelle (⇒ A2، چون Dativ و Genitiv دارد) · negation-verneinung · satzarten. **۱۰ درس تازه‌ی A2:** imperativ-besonderheiten · plural-regeln · possessivartikel-endungen · ordnungszahlen-datum · hin-her-ueberall · zeitwoerter-genauer · bis-gegen-um · aus-von-nach-zu · fragen-genauer · negation-genauer. تمرین هم: konjugation-praesens · verb-sein · verb-haben · regelmaessige-verben · bestimmter-unbestimmter-artikel | ✅ 2026-12-27 |
+| ۲ | A2/B1 (۱۶): praeteritum · hoeflichkeit-konjunktiv · dass-saetze · indirekte-fragesaetze · komposita · nullartikel · demonstrativartikel · indefinitartikel · interrogativartikel · adjektivdeklination · komparativ-superlativ · modaladverbien · indefinitpronomen · lokale-temporale-praepositionen · zu-dass · tempusformen-ueberblick؛ متن چهار درس کوتاه A1 هم کامل شود: verb-sein · verb-haben · regelmaessige-verben · bestimmter-unbestimmter-artikel | [ ] |
+| ۳ | B1/B2 (۱۸ + futur-1 و nicht-passivfaehige-verben): زمان، Passiv، Konjunktiv II، Infinitiv، اسم، ضمیر، Attribute | [ ] |
+| ۴ | B2/C1/C2 (۶): futur-2 · passiversatz · konjunktiv-2-vergangenheit · irreale-vergleichssaetze · nominalisierung · konjunktiv-1 | [ ] |
 
 ## ۸. ✅ تصمیم‌های Lukas (2026-12-25)
 
