@@ -513,9 +513,11 @@ screens/
                                       (فهرست grammatikContentFiles، ۱۷ فایل). **۸۴ درس live** (G3–G6، 2026-09-16).
                                       ⚠️ GrammatikTable.fromJson دو شکل «columns» منبع را یکی می‌کند؛ istStimmig.
                                       تست: test/grammatik_lektionen_test.dart (رسم هر ۸۴ درس در EN/FA).
-  grammatik_niveautest_screen.dart [x] — G7b (2026-09-16): route /grammatik/quiz-niveau/:level — معرفی →
-                                      UebungsSitzung(bestehensQuote, onNochmal). + NiveauTestKarte (بالای
-                                      grammatik_katalog_screen در نمای niveau). بدون transform؛ نتیجه ذخیره نمی‌شود.
+  grammatik_niveautest_screen.dart [x] — G7b (2026-09-16): route /pruefungen/pruefung/grammatik/niveau/:level
+                                      (از 2026-12-27؛ نشانی قدیمی /grammatik/quiz-niveau/:level به آن می‌رود) — معرفی →
+                                      UebungsSitzung(bestehensQuote, onNochmal). + NiveauTestKarte: فقط در
+                                      Prüfungen › Prüfung › Grammatikprüfung، بالای پوشه‌ی هر سطح (نه در Grammatik).
+                                      بدون transform؛ فقط نمره ذخیره می‌شود. هشتگ‌ها: pruefungs_schlagwoerter.dart.
   ~~grammatik_uebung_screen.dart~~ حذف شد (2026-12-17، مرحله‌ی ۲الف تمرین‌ها): تمرین‌های درس در
                                       Prüfungen::Übungen (فیلتر «گرامر»)؛ دکمه‌ی «تمرین این درس (n)» در
                                       grammatik_lektion_screen (_UebungStart) فقط لینک ⇒ AppRoutes.uebungenGrammatik؛
@@ -666,6 +668,7 @@ screens/
                                       تایمر قرمز زیر ۳۰۰s، finish on expire
                                       ExamScoreWidget on done/expire
 data/
+  pruefungs_schlagwoerter.dart [x]  — (2026-12-27) هشتگ‌های یک آزمون: سطح، بخش، نوع، گستره، انتخاب سؤال، ناشر، موضوع + `passt` (فیلتر). نمایش: widgets/pruefungs_hashtags.dart. فعلاً شش آزمون سطح (`niveauPruefungenProvider`). تست: test/grammatik_niveautest_test.dart
   uebung_einordnung.dart       [x]  — (2026-12-25) شکل جواب هر نوع تمرین، بخش‌ها. تست: test/struktur_grammatik_uebungen_test.dart
   uebung_themen.dart           [x]  — (2026-12-27) تنها جای موضوع هر تمرین کلمه (نوع تمرین + کارت + خود سؤال). تست: test/uebung_themen_test.dart
   uebungen_katalog.dart        [x]  — (2026-12-17) **منبع واحد تمرین‌ها**: هر تمرین = (کارت، نوع)؛ سطح =

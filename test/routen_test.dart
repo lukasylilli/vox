@@ -10,6 +10,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:vox/core/constants/app_routes.dart';
 import 'package:vox/core/router/app_router.dart';
 
 void main() {
@@ -37,5 +38,18 @@ void main() {
     }
     expect(ohneSeite, isEmpty,
         reason: 'Adressen ohne Seite im Router:\n${ohneSeite.join('\n')}');
+  });
+
+  test('Niveau-Test: Adresse in Prüfungen, alte Adresse leitet weiter', () {
+    final dynamic konfiguration = appRouter.configuration;
+    for (final pfad in [
+      AppRoutes.grammatikNiveauTest('A1'),
+      '/grammatik/quiz-niveau/a1',
+    ]) {
+      expect(konfiguration.findMatch(Uri.parse(pfad)).isError, isFalse,
+          reason: pfad);
+    }
+    expect(AppRoutes.grammatikNiveauTest('A1'),
+        '/pruefungen/pruefung/grammatik/niveau/a1');
   });
 }

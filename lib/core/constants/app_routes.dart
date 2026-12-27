@@ -60,9 +60,6 @@ class AppRoutes {
 
   /// Nur der Text einer Lektion (G2)
   static String grammatikLektion(String slug) => '/grammatik/lektion/$slug';
-  /// G7b: kombinierter Niveau-Test (level = a1…c2).
-  static String grammatikNiveauTest(String level) =>
-      '/grammatik/quiz-niveau/${level.toLowerCase()}';
   /// G7a: Übungen einer Lektion — seit Stufe 2 «alte Übungen ordnen»
   /// (Lukas 2026-12-17) nur noch eine Weiterleitung nach
   /// Prüfungen::Übungen ([uebungenGrammatik]); der Pfad bleibt für alte Links.
@@ -125,6 +122,10 @@ class AppRoutes {
   /// dieselbe Adresse aus der Liste und vom Ende der Lektion.
   static const grammatikPruefungen = '/pruefungen/pruefung/grammatik';
   static String grammatikPruefung(String slug) => '$grammatikPruefungen/$slug';
+  /// Niveau-Test mit Zufallsfragen (level = a1…c2) — steht nur in Prüfungen
+  /// (Lukas 2026-12-27); `/grammatik/quiz-niveau/:level` leitet hierher.
+  static String grammatikNiveauTest(String level) =>
+      '$grammatikPruefungen/niveau/${level.toLowerCase()}';
   /// NVV in Prüfungen::Übungen (früher eigenes Quiz, Lukas 2026-12-17).
   static String get uebungenNvv => uebungenThema('nomen_verb_verbindungen');
   /// Grammatik-Seite, geöffnet von der Startseite eines Auswendiglernen-Decks:

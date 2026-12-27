@@ -6,6 +6,8 @@
 //   · Einstellungen = Quelle (10 Fragen, 70 %, A1–C2), unbrauchbare ⇒ kein Test
 //   · jedes Niveau hat Fragen, nur aus Lektionen dieses Niveaus, ohne transform
 //   · ein Durchgang zieht höchstens 10, keine doppelt; C2 hat nur 3
+//   · steht in Prüfungen › Prüfung › Grammatikprüfung, nicht in Grammatik,
+//     und trägt Schlagwörter (Lukas 2026-12-27)
 //   · Seite: Einführung → Fragen; Ergebnis „bestanden/nicht bestanden"
 import 'dart:convert';
 import 'dart:io';
@@ -16,13 +18,21 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/core/l10n/app_l10n.dart';
+import 'package:vox/features/grammatik/controllers/grammar_catalog_controller.dart';
+import 'package:vox/features/grammatik/controllers/grammar_controller.dart';
 import 'package:vox/features/grammatik/controllers/grammatik_lektion_controller.dart';
+import 'package:vox/features/grammatik/controllers/grammatik_pruefung_controller.dart';
+import 'package:vox/features/grammatik/models/grammar_catalog.dart';
 import 'package:vox/features/grammatik/models/grammatik_lektion.dart';
 import 'package:vox/features/grammatik/models/grammatik_niveautest.dart';
+import 'package:vox/features/grammatik/models/grammatik_ordner.dart';
 import 'package:vox/features/grammatik/models/grammatik_uebung.dart';
 import 'package:vox/features/grammatik/screens/grammatik_niveautest_screen.dart';
+import 'package:vox/features/grammatik/screens/grammatik_ordner_screen.dart';
+import 'package:vox/features/grammatik/screens/grammatik_pruefung_screen.dart';
 import 'package:vox/features/grammatik/widgets/uebung_karte.dart';
 import 'package:vox/features/grammatik/widgets/uebungs_sitzung.dart';
+import 'package:vox/features/pruefungen/data/pruefungs_schlagwoerter.dart';
 
 Map<String, dynamic> lies(String pfad) =>
     jsonDecode(File(pfad).readAsStringSync()) as Map<String, dynamic>;
@@ -59,7 +69,11 @@ void main() {
   }
   final niveauTest = GrammatikNiveauTest.ausJson(lies(grammatikNiveauTestDatei))!;
 
+  final katalog =
+      GrammatikKatalog.fromJson(lies('assets/data/grammatik_katalog.json'));
+
   List<Override> overrides() => [
+        grammatikKatalogProvider.overrideWith((ref) async => katalog),
         grammatikLektionenProvider.overrideWith((ref) async => lektionen),
         grammatikUebungenProvider.overrideWith((ref) async => uebungen),
         grammatikNiveauTestProvider.overrideWith((ref) async => niveauTest),
@@ -225,6 +239,99 @@ void main() {
       expect(find.text('9 random questions from the C2 lessons — pass mark 70%'),
           findsOneWidget);
     });
+  });
+
+  group('Ort und Schlagwörter (Lukas 2026-12-27)', () {
+    Future<Map<String, NiveauPruefung>> pruefungen() {
+      final c = ProviderContainer(overrides: overrides());
+      addTearDown(c.dispose);
+      return c.read(niveauPruefungenProvider.future);
+    }
+
+    test('jeder der sechs Tests trägt alle Merkmale', () async {
+      final p = await pruefungen();
+      expect(p.keys, katalogNiveaus);
+      final themen = {for (final s in katalog.schlagwoerter) s.id: s.de};
+      for (final MapEntry(key: n, value: t) in p.entries) {
+        final s = t.schlagwoerter;
+        for (final m in PruefungsMerkmal.values) {
+          expect(s.von(m), isNotEmpty, reason: '$n: ${m.name}');
+        }
+        expect(s.von(PruefungsMerkmal.niveau), {n});
+        expect(themen.keys, containsAll(s.von(PruefungsMerkmal.thema)));
+        // Jeder Wert hat einen Namen, jeder Name ist ein echter Hashtag.
+        final h = s.hashtags(themen: themen);
+        expect(h.length, s.werte.values.expand((w) => w).length);
+        expect(h.toSet().length, h.length);
+        for (final x in h) {
+          expect(x, matches(RegExp(r'^#[A-Za-z0-9ÄÖÜäöüß]+$')));
+        }
+      }
+    });
+
+    test('Themen = genau die der Lektionen, aus denen gezogen wird', () async {
+      final p = await pruefungen();
+      for (final n in p.keys) {
+        final slugs = {
+          for (final u in niveauTest.vorrat(n, lektionen, uebungen))
+            u.lektionSlug,
+        };
+        expect(p[n]!.schlagwoerter.von(PruefungsMerkmal.thema), {
+          for (final e in katalog.eintraege)
+            if (slugs.contains(e.slug)) ...e.schlagwoerter,
+        });
+      }
+    });
+
+    test('Filter: ein Wert je Merkmal genügt, alle Merkmale müssen passen',
+        () async {
+      final a1 = (await pruefungen())['a1']!.schlagwoerter;
+      const m = PruefungsMerkmal.values;
+      expect(a1.passt(const {}), isTrue);
+      expect(a1.passt({for (final x in m) x: const {}}), isTrue);
+      expect(a1.passt({PruefungsMerkmal.niveau: {'a1', 'b2'}}), isTrue);
+      expect(
+          a1.passt({
+            PruefungsMerkmal.niveau: {'b2'},
+            PruefungsMerkmal.auswahl: {'zufall'},
+          }),
+          isFalse);
+    });
+
+    for (final sprache in const ['fa', 'en']) {
+      testWidgets('in Prüfungen ja, in Grammatik nein ($sprache, schmal)',
+          (tester) async {
+        tester.view.physicalSize = const Size(360, 3000);
+        tester.view.devicePixelRatio = 1;
+        addTearDown(tester.view.reset);
+        final karte = find.byKey(const ValueKey('niveautest_a1'));
+
+        await tester.pumpWidget(app(const GrammatikPruefungenScreen(),
+            sprache: sprache, overrides: overrides()));
+        await tester.pumpAndSettle();
+        expect(karte, findsOneWidget);
+        for (final h in ['#A1', '#Grammatik', '#Niveautest', '#Zufallsfragen']) {
+          expect(find.descendant(of: karte, matching: find.text(h)),
+              findsOneWidget);
+        }
+        expect(tester.takeException(), isNull);
+
+        await tester.pumpWidget(const SizedBox());
+        await tester.pumpWidget(app(
+            const GrammatikOrdnerScreen(
+                ansicht: GrammatikAnsicht.niveau, pfad: ['a1']),
+            sprache: sprache,
+            overrides: [
+              ...overrides(),
+              lessonsByLevelProvider.overrideWith((ref, _) => Stream.value(const [])),
+            ]));
+        await tester.pump();
+        await tester.pump();
+        expect(find.byType(ListView), findsOneWidget);
+        expect(find.byType(NiveauTestKarte), findsNothing);
+        expect(tester.takeException(), isNull);
+      });
+    }
   });
 
   group('Ergebnis', () {

@@ -2,7 +2,8 @@
 // PURPOSE: Ein Ordner des Bereichs Grammatik als eigene Seite, z. B.
 //          Verben › Reflexive Verben › A2 (Lukas 2026-12-25). Route
 //          /grammatik/ordner/:ansicht?pfad=verben/reflexive_verben/a2.
-//          In einem Niveau-Ordner der Ansicht «Niveau» oben der Niveau-Test.
+//          Nur Grammatik: der Niveau-Test steht in Prüfungen › Prüfung ›
+//          Grammatikprüfung (Lukas 2026-12-27).
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -16,7 +17,6 @@ import '../controllers/grammar_controller.dart';
 import '../models/grammar_catalog.dart';
 import '../models/grammatik_ordner.dart';
 import '../widgets/ordner_inhalt.dart';
-import 'grammatik_niveautest_screen.dart';
 
 /// Zeilen des Ordners [pfad] im Bereich Grammatik.
 List<Widget> grammatikBereichZeilen(BuildContext context,
@@ -71,7 +71,6 @@ class GrammatikOrdnerScreen extends ConsumerWidget {
                     : ListView(
                         padding: const EdgeInsets.all(AppSizes.md),
                         children: [
-                          if (niveau != null) NiveauTestKarte(level: niveau),
                           ...zeilen,
                           // Nur, wer früher eigene Lektionen eingetragen hat.
                           if (niveau != null &&

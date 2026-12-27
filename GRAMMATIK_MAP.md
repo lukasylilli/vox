@@ -47,8 +47,8 @@ desselben Katalogs** (Referenz, keine Kopie — wie bei `words`).
 │
 ├─ /grammatik/lesson/:lessonId    LessonDetailScreen (DB-Lektionen, Alt-System)
 │      └─ /exercise · /quiz
-├─ /grammatik/quiz-niveau/:level  [G7b ✅] GrammatikNiveauTestScreen — Einführung → 10 Zufallsfragen → bestanden ab 70 %
-│      Einstieg: NiveauTestKarte oben in /grammatik/katalog/niveau/:key
+├─ /grammatik/quiz-niveau/:level  nur Weiterleitung → /pruefungen/pruefung/grammatik/niveau/:level (Niveau-Test, seit
+│      2026-12-27 nur in Prüfungen › Prüfung › Grammatikprüfung)
 └─ /grammatik/:level              LevelLessonsScreen (DB-Lektionen pro Niveau)
        erreichbar als „Lektionen & Übungen"-Kachel in der Niveau-Ansicht
 

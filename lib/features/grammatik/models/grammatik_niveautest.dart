@@ -19,7 +19,9 @@ import 'dart:math';
 
 import 'package:flutter/foundation.dart';
 
+import '../../pruefungen/data/pruefungs_schlagwoerter.dart';
 import 'beispiel_uebungen.dart';
+import 'grammar_catalog.dart';
 import 'grammatik_lektion.dart';
 import 'grammatik_uebung.dart';
 
@@ -84,6 +86,31 @@ class GrammatikNiveauTest {
             if (u.testTauglich) u,
       ],
     ];
+  }
+
+  /// Schlagwörter des Tests für [niveau] (Lukas 2026-12-27). Die Themen sind
+  /// die der Lektionen, aus denen er wirklich Fragen zieht ([vorrat]) — sie
+  /// wachsen also von selbst mit.
+  PruefungsSchlagwoerter schlagwoerter(
+      String niveau, List<GrammatikUebung> vorrat, GrammatikKatalog katalog) {
+    final slugs = {for (final u in vorrat) u.lektionSlug};
+    final themen = {
+      for (final e in katalog.eintraege)
+        if (slugs.contains(e.slug)) ...e.schlagwoerter,
+    };
+    return PruefungsSchlagwoerter({
+      PruefungsMerkmal.niveau: {niveau.toLowerCase()},
+      PruefungsMerkmal.bereich: const {'grammatik'},
+      PruefungsMerkmal.art: const {'niveautest'},
+      PruefungsMerkmal.umfang: const {'gemischt'},
+      PruefungsMerkmal.auswahl: const {'zufall'},
+      PruefungsMerkmal.anbieter: const {'vox'},
+      // Reihenfolge der Themenliste des Katalogs.
+      PruefungsMerkmal.thema: {
+        for (final s in katalog.schlagwoerter)
+          if (themen.contains(s.id)) s.id,
+      },
+    });
   }
 
   /// Fragen eines Durchgangs aus [vorrat]: höchstens [fragenProNiveau],

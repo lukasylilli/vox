@@ -4,9 +4,12 @@
 //          (grammatikAlleUebungenProvider, dieselben wie Prüfungen › Übungen)
 //          und nichts anderes. Es gibt keine eigenen Prüfungsdaten: eine
 //          geänderte oder neue Übung ist von selbst in der Prüfung.
+import 'dart:math' show min;
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/backup/pruefungs_ergebnis.dart';
+import '../../pruefungen/data/pruefungs_schlagwoerter.dart';
 import '../models/grammar_catalog.dart';
 import '../models/grammatik_uebung.dart';
 import 'grammar_catalog_controller.dart';
@@ -32,6 +35,34 @@ final grammatikPruefungenProvider =
   return {
     for (final e in katalog.eintraege)
       if (je[e.slug] case final fragen?) e.slug: (lektion: e, fragen: fragen),
+  };
+});
+
+/// Ein Niveau-Test in Prüfungen: Zahl der Fragen, Grenze, Schlagwörter.
+typedef NiveauPruefung = ({
+  int fragen,
+  int quoteProzent,
+  PruefungsSchlagwoerter schlagwoerter,
+});
+
+/// Niveau (`a1`…`c2`) → Niveau-Test, von leicht nach schwer. Niveaus ohne
+/// Fragen fehlen.
+final niveauPruefungenProvider =
+    FutureProvider<Map<String, NiveauPruefung>>((ref) async {
+  final test = await ref.watch(grammatikNiveauTestProvider.future);
+  if (test == null) return const {};
+  final katalog = await ref.watch(grammatikKatalogProvider.future);
+  final lektionen = await ref.watch(grammatikLektionenProvider.future);
+  final uebungen = await ref.watch(grammatikUebungenProvider.future);
+  return {
+    for (final n in test.niveaus)
+      if (test.vorrat(n, lektionen, uebungen) case final vorrat
+          when vorrat.isNotEmpty)
+        n.toLowerCase(): (
+          fragen: min(test.fragenProNiveau, vorrat.length),
+          quoteProzent: test.quoteProzent,
+          schlagwoerter: test.schlagwoerter(n, vorrat, katalog),
+        ),
   };
 });
 

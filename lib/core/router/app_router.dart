@@ -270,11 +270,12 @@ final appRouter = GoRouter(
             ),
           ],
         ),
-        // G7b: vor ':level' registrieren
+        // Alte Adresse des Niveau-Tests (seit 2026-12-27 in Prüfungen);
+        // vor ':level' registrieren.
         GoRoute(
-          path   : 'quiz-niveau/:level',
-          builder: (ctx, state) => GrammatikNiveauTestScreen(
-              level: state.pathParameters['level']!),
+          path    : 'quiz-niveau/:level',
+          redirect: (ctx, state) =>
+              AppRoutes.grammatikNiveauTest(state.pathParameters['level']!),
         ),
         GoRoute(
           path   : ':level',
@@ -451,6 +452,11 @@ final appRouter = GoRouter(
               path   : 'grammatik',
               builder: (ctx, _) => const GrammatikPruefungenScreen(),
               routes : [
+                GoRoute(
+                  path   : 'niveau/:level',
+                  builder: (ctx, state) => GrammatikNiveauTestScreen(
+                      level: state.pathParameters['level']!),
+                ),
                 GoRoute(
                   path   : ':slug',
                   builder: (ctx, state) => GrammatikPruefungScreen(

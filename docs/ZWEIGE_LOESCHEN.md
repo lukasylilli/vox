@@ -157,3 +157,4 @@
 - `temp/leitner-ordner` (2026-12-27 gemergt: Bereich «Wörter» nach Gruppen, Übungslisten je Deck)
 - `temp/grammatik-a1-a2` (2026-12-27 gemergt: Stufe 5, Runde 1)
 - `temp/grammatik-a2-b1` (2026-12-27 gemergt: Stufe 5, Runde 2)
+- `temp/niveautest-pruefung` (2026-12-27 gemergt: Niveau-Tests nur in Prüfungen, mit Schlagwörtern)

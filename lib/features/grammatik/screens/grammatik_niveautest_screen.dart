@@ -1,11 +1,13 @@
 // FILE: lib/features/grammatik/screens/grammatik_niveautest_screen.dart
 // PHASE: فاز G → G7b (2026-09-16)
 // DEPS: grammatik_niveautest.dart, uebungs_sitzung.dart
-// PURPOSE: Kombinierter Niveau-Test — Route /grammatik/quiz-niveau/:level
+// PURPOSE: Kombinierter Niveau-Test — Route
+//          /pruefungen/pruefung/grammatik/niveau/:level
 //          (AppRoutes.grammatikNiveauTest). Erst eine Einführung (Anzahl,
 //          Bestehensgrenze), dann die Fragen; „آزمون تازه" zieht neue Fragen.
-//          Einstieg: Karte oben im Niveau-Ordner der Ansicht «Niveau» und
-//          in Prüfungen › Prüfung › Grammatikprüfung (NiveauTestKarte).
+//          Einstieg nur in Prüfungen › Prüfung › Grammatikprüfung, im Ordner
+//          des Niveaus (NiveauTestKarte) — nicht im Bereich Grammatik
+//          (Lukas 2026-12-27). Schlagwörter: pruefungs_schlagwoerter.dart.
 // T.1 (2026-09-25): Am Ende wird das Ergebnis gespeichert
 //          (`pruefungsErgebnisseProvider`, Art `grammatik_niveau`) — nur
 //          Punkte, nie die Antworten.
@@ -23,10 +25,13 @@ import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_empty_state.dart';
 import '../../pruefungen/controllers/pruefungs_ergebnisse_controller.dart';
+import '../../pruefungen/widgets/pruefungs_hashtags.dart';
+import '../controllers/grammar_catalog_controller.dart';
 import '../controllers/grammatik_lektion_controller.dart';
+import '../controllers/grammatik_pruefung_controller.dart';
+import '../models/grammar_catalog.dart';
 import '../models/grammatik_lektion.dart';
 import '../models/grammatik_niveautest.dart';
-import '../models/grammatik_ordner.dart';
 import '../models/grammatik_uebung.dart';
 import '../widgets/uebungs_sitzung.dart';
 
@@ -119,8 +124,7 @@ class _GrammatikNiveauTestScreenState
     if (context.canPop()) {
       context.pop();
     } else {
-      context.go(AppRoutes.grammatikOrdner(
-          GrammatikAnsicht.niveau.name, [_niveau.toLowerCase()]));
+      context.go(AppRoutes.grammatikPruefungen);
     }
   }
 
@@ -139,6 +143,19 @@ class _GrammatikNiveauTestScreenState
         niveau: _niveau,
         test: daten.test!,
         anzahl: min(daten.test!.fragenProNiveau, daten.vorrat.length),
+        hashtags: ref
+                .watch(niveauPruefungenProvider)
+                .valueOrNull?[widget.level.toLowerCase()]
+                ?.schlagwoerter
+                .hashtags(themen: {
+              for (final s in ref
+                      .watch(grammatikKatalogProvider)
+                      .valueOrNull
+                      ?.schlagwoerter ??
+                  const <Schlagwort>[])
+                s.id: s.de,
+            }) ??
+            const [],
         onStart: () => _starte(daten.test!, daten),
       );
     } else {
@@ -161,12 +178,16 @@ class _Einfuehrung extends StatelessWidget {
     required this.niveau,
     required this.test,
     required this.anzahl,
+    required this.hashtags,
     required this.onStart,
   });
 
   final String niveau;
   final GrammatikNiveauTest test;
   final int anzahl;
+
+  /// Mit allen Themen.
+  final List<String> hashtags;
   final VoidCallback onStart;
 
   @override
@@ -202,13 +223,15 @@ class _Einfuehrung extends StatelessWidget {
           expand: true,
           onPressed: onStart,
         ),
+        const SizedBox(height: AppSizes.lg),
+        PruefungsHashtags(hashtags, zentriert: true),
       ],
     );
   }
 }
 
-/// Einstieg in der Niveau-Ansicht des Katalogs — nur, wenn es für das
-/// Niveau einen Test mit mindestens einer Frage gibt.
+/// Einstieg in Prüfungen › Prüfung › Grammatikprüfung, oben im Ordner des
+/// Niveaus — nur, wenn es für das Niveau einen Test gibt.
 class NiveauTestKarte extends ConsumerWidget {
   const NiveauTestKarte({super.key, required this.level});
 
@@ -217,13 +240,12 @@ class NiveauTestKarte extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final niveau = level.toUpperCase();
-    final daten = _testDaten(ref, niveau);
-    final test = daten?.test;
-    if (daten == null || test == null || daten.vorrat.isEmpty) {
-      return const SizedBox.shrink();
-    }
+    final test =
+        ref.watch(niveauPruefungenProvider).valueOrNull?[level.toLowerCase()];
+    if (test == null) return const SizedBox.shrink();
     final farbe = VoxColors.cefr(niveau);
     return Card(
+      key: ValueKey('niveautest_${level.toLowerCase()}'),
       margin: const EdgeInsets.only(bottom: AppSizes.md),
       child: ListTile(
         leading: CircleAvatar(
@@ -234,11 +256,18 @@ class NiveauTestKarte extends ConsumerWidget {
           AppL10n.tf(context, 'niveautest_title', {'x': niveau}),
           style: const TextStyle(fontWeight: FontWeight.w700),
         ),
-        subtitle: Text(AppL10n.tf(context, 'niveautest_sub', {
-          'n': '${min(test.fragenProNiveau, daten.vorrat.length)}',
-          'x': niveau,
-          'p': '${test.quoteProzent}',
-        })),
+        subtitle: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(AppL10n.tf(context, 'niveautest_sub', {
+              'n': '${test.fragen}',
+              'x': niveau,
+              'p': '${test.quoteProzent}',
+            })),
+            const SizedBox(height: AppSizes.xs),
+            PruefungsHashtags(test.schlagwoerter.hashtags()),
+          ],
+        ),
         trailing: const Icon(Icons.chevron_right_rounded),
         onTap: () => context.push(AppRoutes.grammatikNiveauTest(niveau)),
         shape: RoundedRectangleBorder(
