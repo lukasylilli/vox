@@ -27,6 +27,7 @@
 | تاریخچه‌ی تغییرهای MAP | `docs/MAP_VERLAUF.md` | هنگام نیاز |
 | وضعیت و قدم‌های باز | `PLAN.md` | اول هر چت |
 | ساختار Grammatik و Prüfungen › Übungen (طرح) | `docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md` | قبل از کار روی Grammatik، Prüfungen یا پوشه‌ی تمرین‌ها |
+| لایتنر: تمرین آزاد، تعیین محدودیت، مرور همه (ثبت 2026-12-27) | `docs/zukunft/LEITNER_EINSTELLUNGEN.md` | قبل از کار روی منو، سقف‌ها یا شروع مرور لایتنر |
 
 ارجاع‌های قدیمی مثل «PROJECT_MAP.md → wortschatz_grammatikon.dart» حالا در `docs/DATEIEN.md` هستند.
 
