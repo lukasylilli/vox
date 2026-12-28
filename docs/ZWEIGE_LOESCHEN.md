@@ -165,3 +165,4 @@
 - `temp/symbole-wortschatz` (2026-12-28 gemergt: Symbole aller Wortschatz-Wörter)
 - `temp/symbole-decks` (2026-12-28 gemergt: Symbole in den 14 Decks)
 - `temp/symbole-grammatik` (2026-12-28 gemergt: Symbole in den Grammatik-Lektionen)
+- `temp/grammatik-geruest` (2026-12-28 gemergt: Kapitel-Gerüst und Hashtags)

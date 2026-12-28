@@ -668,7 +668,7 @@ screens/
                                       تایمر قرمز زیر ۳۰۰s، finish on expire
                                       ExamScoreWidget on done/expire
 data/
-  pruefungs_schlagwoerter.dart [x]  — (2026-12-27) هشتگ‌های یک آزمون: سطح، بخش، نوع، گستره، انتخاب سؤال، ناشر، موضوع + `passt` (فیلتر). نمایش: widgets/pruefungs_hashtags.dart. فعلاً شش آزمون سطح (`niveauPruefungenProvider`). تست: test/grammatik_niveautest_test.dart
+  pruefungs_schlagwoerter.dart [x]  — (2026-12-27) هشتگ‌های یک آزمون: سطح، بخش، نوع، گستره، انتخاب سؤال، ناشر، موضوع + `passt` (فیلتر). نمایش: core/widgets/hashtags.dart. فعلاً شش آزمون سطح (`niveauPruefungenProvider`). تست: test/grammatik_niveautest_test.dart
   uebung_einordnung.dart       [x]  — (2026-12-25) شکل جواب هر نوع تمرین، بخش‌ها. تست: test/struktur_grammatik_uebungen_test.dart
   uebung_themen.dart           [x]  — (2026-12-27) تنها جای موضوع هر تمرین کلمه (نوع تمرین + کارت + خود سؤال). تست: test/uebung_themen_test.dart
   uebungen_katalog.dart        [x]  — (2026-12-17) **منبع واحد تمرین‌ها**: هر تمرین = (کارت، نوع)؛ سطح =
@@ -938,7 +938,7 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 جریان مشترک همه‌ی آزمون‌های ساعت‌دار (دک‌ها و گرامر): ۳۰ ثانیه برای هر سؤال، بدون نشان دادن جواب، خروج = بدون ثبت · پوشه‌ی سطح و ردیف درس.
 
 #### lib/features/grammatik — پوشه‌ها و صفحه‌ی ورودی [x] ✅ (2026-12-25)
-`models/grammatik_ordner.dart` (درخت پوشه‌ها، ۵ مدل نمایش) · `widgets/ordner_inhalt.dart` (ردیف‌ها) · `screens/grammatik_ordner_screen.dart` (`/grammatik/ordner/:ansicht?pfad=…`، جای `grammatik_katalog_screen.dart`) · `screens/grammatik_start_screen.dart` (`/grammatik/start/:slug`، سه دکمه) · `core/widgets/ordner_zeile.dart` (ردیف پوشه و مسیر، مشترک با Prüfungen › Übungen). نگهبان: `test/grammatik_ordner_test.dart`.
+`models/grammatik_ordner.dart` (درخت پوشه‌ها، ۶ مدل نمایش؛ `geruest` = سطح › بخش › فصل + Auswendiglernen، 2026-12-28) · `models/grammatik_hashtags.dart` (هشتگ‌های هر درس از کاتالوگ + جست‌وجو؛ `core/utils/hashtag.dart`، `core/widgets/hashtags.dart`؛ تست `test/grammatik_geruest_test.dart`) · `widgets/ordner_inhalt.dart` (ردیف‌ها) · `screens/grammatik_ordner_screen.dart` (`/grammatik/ordner/:ansicht?pfad=…`، جای `grammatik_katalog_screen.dart`) · `screens/grammatik_start_screen.dart` (`/grammatik/start/:slug`، سه دکمه) · `core/widgets/ordner_zeile.dart` (ردیف پوشه و مسیر، مشترک با Prüfungen › Übungen). نگهبان: `test/grammatik_ordner_test.dart`.
 
 #### lib/features/grammatik/screens/deck_grammatik_screen.dart [x] ✅ (2026-12-25)
 گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `einleitung` در `decks` کاتالوگ (REGELN ۳.۱۲). فعلاً: `dativ_verben`، `reflexiv_verben`، `trennbar_verben`، `unregelm_verben`، `modalverben`، `positionsverben`، `verb_praep` و `praepositionen` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.

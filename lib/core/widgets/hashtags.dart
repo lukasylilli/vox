@@ -1,12 +1,13 @@
-// FILE: lib/features/pruefungen/widgets/pruefungs_hashtags.dart
-// PURPOSE: Die Schlagwörter einer Prüfung als «#A1 #Grammatik …»
-//          (data/pruefungs_schlagwoerter.dart). Nur Anzeige.
+// FILE: lib/core/widgets/hashtags.dart
+// PURPOSE: Design System — «#A1 #Grammatik …» überall gleich: Prüfungen
+//          (pruefungs_schlagwoerter.dart) und Grammatik-Lektionen
+//          (grammatik_hashtags.dart). Nur Anzeige.
 import 'package:flutter/material.dart';
 
-import '../../../core/constants/app_sizes.dart';
+import '../constants/app_sizes.dart';
 
-class PruefungsHashtags extends StatelessWidget {
-  const PruefungsHashtags(this.hashtags, {super.key, this.zentriert = false});
+class Hashtags extends StatelessWidget {
+  const Hashtags(this.hashtags, {super.key, this.zentriert = false});
 
   final List<String> hashtags;
   final bool zentriert;

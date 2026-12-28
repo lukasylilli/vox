@@ -27,16 +27,9 @@ String grammatikBeschriftung(
       GrammatikBereich.thema =>
         k?.schlagwoerter.where((s) => s.id == wert).firstOrNull?.de ?? wert,
       GrammatikBereich.lektion => 'Lektion $wert',
-      GrammatikBereich.deck => '${chip ? 'Deck: ' : ''}${_deckName(wert)}',
+      GrammatikBereich.deck => '${chip ? 'Deck: ' : ''}${deckNameVonThema(wert)}',
       GrammatikBereich.pruefung => pruefungNamen[wert] ?? wert,
     };
-
-String _deckName(String id) =>
-    [...lernDecks, ...pruefungsDecks]
-        .where((d) => d.thema == id)
-        .firstOrNull
-        ?.titleDe ??
-    id;
 
 class GrammatikFilterScreen extends ConsumerWidget {
   const GrammatikFilterScreen({super.key, this.suche = ''});
@@ -47,6 +40,7 @@ class GrammatikFilterScreen extends ConsumerWidget {
   static const _ansichten = {
     GrammatikAnsicht.thema: 'Thema › Niveau',
     GrammatikAnsicht.niveau: 'Niveau › Thema',
+    GrammatikAnsicht.geruest: 'Niveau › Kapitel',
     GrammatikAnsicht.lektionen: 'Lektionen',
     GrammatikAnsicht.satzglieder: 'Satzglieder',
     GrammatikAnsicht.alphabetisch: 'A–Z',

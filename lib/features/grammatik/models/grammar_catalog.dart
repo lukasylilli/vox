@@ -130,6 +130,66 @@ class KatalogOrdner {
   final String en;
 }
 
+/// Ein Teil des Lehrgangs («Verben 1»): mehrere [KatalogKapitel]
+/// (docs/zukunft/GRAMMATIK_GERUEST.md).
+@immutable
+class KatalogTeil {
+  const KatalogTeil({
+    required this.id,
+    required this.de,
+    required this.fa,
+    required this.en,
+  });
+
+  factory KatalogTeil.fromJson(Map<String, dynamic> j) => KatalogTeil(
+        id: j['id'] as String,
+        de: j['de'] as String,
+        fa: j['fa'] as String,
+        en: j['en'] as String,
+      );
+
+  final String id;
+  final String de;
+  final String fa;
+  final String en;
+}
+
+/// Ein Kapitel des Lehrgangs («Imperativ»). Die Reihenfolge der Liste ist die
+/// Reihenfolge zum Lernen. Darf leer sein: das Gerüst steht vor dem Inhalt
+/// (Lukas 2026-12-28).
+@immutable
+class KatalogKapitel {
+  const KatalogKapitel({
+    required this.id,
+    required this.teil,
+    required this.niveaus,
+    required this.de,
+    required this.fa,
+    required this.en,
+  });
+
+  factory KatalogKapitel.fromJson(Map<String, dynamic> j) => KatalogKapitel(
+        id: j['id'] as String,
+        teil: j['teil'] as String,
+        niveaus: _texte(j['niveaus']),
+        de: j['de'] as String,
+        fa: j['fa'] as String,
+        en: j['en'] as String,
+      );
+
+  final String id;
+
+  /// KatalogTeil.id
+  final String teil;
+
+  /// Meist eines; zwei ⇒ das Kapitel steht in beiden Niveaus und jede seiner
+  /// Lektionen gehört zu genau einem davon.
+  final List<String> niveaus;
+  final String de;
+  final String fa;
+  final String en;
+}
+
 /// Ein Thema des Filters «Thema» (Dativ, Nebensatz, Konjunktiv II …) — EINE
 /// Liste für Grammatik UND Übungen (Lukas 2026-12-25). [thema] = das
 /// Oberthema der Ansicht «Thema».
@@ -209,10 +269,12 @@ class KatalogEintrag {
     this.pruefungen = const [],
     this.ordner = '',
     this.nummer = 0,
+    this.kapitel = '',
+    this.teil = '',
   });
 
   factory KatalogEintrag.fromJson(Map<String, dynamic> j,
-          {required String thema, int nummer = 0}) =>
+          {required String thema, int nummer = 0, String teil = ''}) =>
       KatalogEintrag(
         slug     : j['slug'] as String,
         de       : j['de'] as String,
@@ -228,6 +290,8 @@ class KatalogEintrag {
         pruefungen: _texte(j['pruefungen']),
         ordner   : j['ordner'] as String,
         nummer   : nummer,
+        kapitel  : j['kapitel'] as String? ?? '',
+        teil     : teil,
       );
 
   final String  slug;
@@ -262,6 +326,13 @@ class KatalogEintrag {
   /// nie an der Nummer, sondern am [slug].
   final int nummer;
 
+  /// KatalogKapitel.id; '' ⇒ noch nicht in den Lehrgang eingeordnet
+  /// (GRAMMATIK_GERUEST.md, Stufe 2).
+  final String kapitel;
+
+  /// KatalogTeil.id — vom Kapitel geerbt.
+  final String teil;
+
   /// DAS Niveau der Lektion (Lukas 2026-12-25: jede Lektion genau eines).
   String get niveau => niveaus.first;
 
@@ -275,6 +346,8 @@ class GrammatikKatalog {
     required this.satzglieder,
     required this.eintraege,
     this.ordner = const [],
+    this.teile = const [],
+    this.kapitel = const [],
     this.schlagwoerter = const [],
     this.decks = const [],
   });
@@ -283,11 +356,14 @@ class GrammatikKatalog {
     List<Map<String, dynamic>> liste(String feld) =>
         ((j[feld] as List?) ?? const []).cast<Map<String, dynamic>>();
     final ordner = liste('ordner').map(KatalogOrdner.fromJson).toList();
+    final kapitel = liste('kapitel').map(KatalogKapitel.fromJson).toList();
     return GrammatikKatalog(
       themen: liste('themen').map(KatalogThema.fromJson).toList(),
       satzglieder: liste('satzglieder').map(KatalogSatzglied.fromJson).toList(),
       ordner: ordner,
-      eintraege: _einordnen(liste('eintraege'), ordner),
+      teile: liste('teile').map(KatalogTeil.fromJson).toList(),
+      kapitel: kapitel,
+      eintraege: _einordnen(liste('eintraege'), ordner, kapitel),
       schlagwoerter: liste('schlagwoerter').map(Schlagwort.fromJson).toList(),
       decks: liste('decks').map(KatalogDeck.fromJson).toList(),
     );
@@ -297,13 +373,19 @@ class GrammatikKatalog {
   /// darin die Ordner so, wie sie im Katalog zuerst vorkommen, darin die
   /// Lektionen in Reihenfolge des Katalogs. EINE Reihenfolge für alle Orte.
   static List<KatalogEintrag> _einordnen(
-      List<Map<String, dynamic>> roh, List<KatalogOrdner> ordner) {
+      List<Map<String, dynamic>> roh,
+      List<KatalogOrdner> ordner,
+      List<KatalogKapitel> kapitel) {
     final thema = {for (final o in ordner) o.id: o.thema};
+    final teil = {for (final k in kapitel) k.id: k.teil};
     final je = <String, Map<String, List<KatalogEintrag>>>{};
     for (final e in roh) {
       final o = e['ordner'] as String;
       final l = (je[(e['niveaus'] as List).first as String] ??= {})[o] ??= [];
-      l.add(KatalogEintrag.fromJson(e, thema: thema[o]!, nummer: l.length + 1));
+      l.add(KatalogEintrag.fromJson(e,
+          thema: thema[o]!,
+          nummer: l.length + 1,
+          teil: teil[e['kapitel']] ?? ''));
     }
     return [
       for (final n in katalogNiveaus)
@@ -317,6 +399,10 @@ class GrammatikKatalog {
   /// Alle Lektionen, von leicht nach schwer ([_einordnen]).
   final List<KatalogEintrag>   eintraege;
   final List<KatalogOrdner>    ordner;
+
+  /// Lehrgang: Teile und Kapitel in Lernreihenfolge.
+  final List<KatalogTeil>      teile;
+  final List<KatalogKapitel>   kapitel;
   final List<Schlagwort>       schlagwoerter;
   final List<KatalogDeck>      decks;
 

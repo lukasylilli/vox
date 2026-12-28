@@ -35,8 +35,11 @@ List<Widget> grammatikOrdnerZeilen(
             if (AppL10n.meaning(context, fa: o.fa, en: o.en) case final t
                 when t.isNotEmpty)
               deutschImText(t),
-            AppL10n.tf(
-                context, 'lektionen_n', {'n': Formatters.digits(o.anzahl)}),
+            // Leer nur im Lehrgang: das Kapitel wartet auf seine Lektionen.
+            o.anzahl == 0
+                ? AppL10n.t(context, 'coming_soon')
+                : AppL10n.tf(context, 'lektionen_n',
+                    {'n': Formatters.digits(o.anzahl)}),
           ].join(' · '),
           onTap: () => onOrdner(o),
         ),
@@ -61,6 +64,10 @@ Widget? _symbol(BuildContext context, GrammatikKatalog k, OrdnerKnoten o) {
         null => null,
       };
     case OrdnerEbene.ordner:
+    case OrdnerEbene.teil:
+    case OrdnerEbene.kapitel:
+    case OrdnerEbene.bereich:
+    case OrdnerEbene.deck:
       return null;
   }
 }

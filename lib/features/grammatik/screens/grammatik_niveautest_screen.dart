@@ -17,6 +17,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/widgets/hashtags.dart';
 import '../../../core/backup/pruefungs_ergebnis.dart';
 import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
@@ -25,7 +26,6 @@ import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../../core/widgets/vox_empty_state.dart';
 import '../../pruefungen/controllers/pruefungs_ergebnisse_controller.dart';
-import '../../pruefungen/widgets/pruefungs_hashtags.dart';
 import '../controllers/grammar_catalog_controller.dart';
 import '../controllers/grammatik_lektion_controller.dart';
 import '../controllers/grammatik_pruefung_controller.dart';
@@ -224,7 +224,7 @@ class _Einfuehrung extends StatelessWidget {
           onPressed: onStart,
         ),
         const SizedBox(height: AppSizes.lg),
-        PruefungsHashtags(hashtags, zentriert: true),
+        Hashtags(hashtags, zentriert: true),
       ],
     );
   }
@@ -265,7 +265,7 @@ class NiveauTestKarte extends ConsumerWidget {
               'p': '${test.quoteProzent}',
             })),
             const SizedBox(height: AppSizes.xs),
-            PruefungsHashtags(test.schlagwoerter.hashtags()),
+            Hashtags(test.schlagwoerter.hashtags()),
           ],
         ),
         trailing: const Icon(Icons.chevron_right_rounded),

@@ -5,6 +5,7 @@
 //          · Deck · Prüfung. In einem Bereich ODER, zwischen Bereichen UND —
 //          dieselbe Regel wie Prüfungen::Übungen.
 import 'grammar_catalog.dart';
+import 'grammatik_hashtags.dart';
 
 enum GrammatikBereich { niveau, thema, lektion, deck, pruefung }
 
@@ -44,17 +45,12 @@ class GrammatikFilter {
           grammatikWerte(e, b).any(werte(b).contains));
 }
 
-/// [suche] (klein) im deutschen, persischen oder englischen Titel.
-bool _suchePasst(KatalogEintrag e, String suche) =>
-    suche.isEmpty ||
-    [e.de, e.fa, e.en].any((t) => t.toLowerCase().contains(suche));
-
 /// Treffer, in der Reihenfolge des Katalogs (Niveau, Ordner, Lektion).
 List<KatalogEintrag> grammatikFiltern(GrammatikKatalog k, GrammatikFilter f,
         {String suche = ''}) =>
     [
       for (final e in k.eintraege)
-        if (f.passt(e) && _suchePasst(e, suche)) e,
+        if (f.passt(e) && grammatikSuchePasst(k, e, suche)) e,
     ];
 
 /// Zahl je Knopf eines Bereichs, mit den übrigen Filtern und der Suche.
@@ -63,7 +59,7 @@ Map<String, int> grammatikAnzahlen(
     {String suche = ''}) {
   final z = <String, int>{};
   for (final e in k.eintraege) {
-    if (!f.passt(e, ohne: b) || !_suchePasst(e, suche)) continue;
+    if (!f.passt(e, ohne: b) || !grammatikSuchePasst(k, e, suche)) continue;
     for (final w in grammatikWerte(e, b)) {
       z[w] = (z[w] ?? 0) + 1;
     }

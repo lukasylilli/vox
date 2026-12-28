@@ -7,6 +7,7 @@
 //          Reines Dart. Werte sind feste ids; Themen = ids aus
 //          `schlagwoerter` in grammatik_katalog.json (dieselbe Liste wie bei
 //          Grammatik und Übungen).
+import '../../../core/utils/hashtag.dart';
 
 /// Wonach eine Prüfung eingeordnet wird — in Anzeige-Reihenfolge.
 enum PruefungsMerkmal { niveau, bereich, art, umfang, auswahl, anbieter, thema }
@@ -46,13 +47,6 @@ class PruefungsSchlagwoerter {
               _ => pruefungsMerkmalNamen[m]?[w],
             }
                 case final name?)
-              _hashtag(name),
+              hashtag(name),
       ];
 }
-
-/// Ein Wort ohne Leer- und Sonderzeichen: «Infinitiv mit zu» ⇒
-/// «#InfinitivMitZu».
-String _hashtag(String name) => '#${[
-      for (final w in name.split(RegExp(r'[^A-Za-z0-9ÄÖÜäöüß]+')))
-        if (w.isNotEmpty) w[0].toUpperCase() + w.substring(1),
-    ].join()}';

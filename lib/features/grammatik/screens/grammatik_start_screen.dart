@@ -16,12 +16,14 @@ import '../../../core/l10n/app_l10n.dart';
 import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/bereich_menue.dart';
 import '../../../core/widgets/deutsch_text.dart';
+import '../../../core/widgets/hashtags.dart';
 import '../../../core/widgets/ordner_zeile.dart';
 import '../../../core/widgets/vox_empty_state.dart';
 import '../../../core/widgets/vox_snack_bar.dart';
 import '../../auswendiglernen/data/auswendig_decks.dart';
 import '../controllers/grammar_catalog_controller.dart';
 import '../controllers/grammatik_pruefung_controller.dart';
+import '../models/grammatik_hashtags.dart';
 
 class GrammatikStartScreen extends ConsumerWidget {
   const GrammatikStartScreen({super.key, required this.slug});
@@ -82,6 +84,8 @@ class GrammatikStartScreen extends ConsumerWidget {
             titel: deutschImText(
                 AppL10n.meaning(context, fa: e.fa, en: e.en)),
           ),
+          const SizedBox(height: AppSizes.sm),
+          Hashtags(grammatikHashtags(k, e), zentriert: true),
           const SizedBox(height: AppSizes.md),
           zeile('grammatik', Icons.menu_book_rounded, 'Grammatik',
               AppL10n.t(context, 'ls_grammatik'), e.route),

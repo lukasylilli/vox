@@ -12,6 +12,7 @@ import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/ordner_zeile.dart';
+import '../../../core/widgets/vox_empty_state.dart';
 import '../controllers/grammar_catalog_controller.dart';
 import '../controllers/grammar_controller.dart';
 import '../models/grammar_catalog.dart';
@@ -24,7 +25,7 @@ List<Widget> grammatikBereichZeilen(BuildContext context,
     grammatikOrdnerZeilen(
       context,
       katalog,
-      ordnerInhalt(katalog, ansicht.ebenen, pfad),
+      ansichtInhalt(katalog, ansicht, pfad),
       ortZeigen: !ansicht.ebenen.contains(OrdnerEbene.ordner),
       onOrdner: (o) => context
           .push(AppRoutes.grammatikOrdner(ansicht.name, [...pfad, o.id])),
@@ -41,11 +42,12 @@ class GrammatikOrdnerScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final katalog = ref.watch(grammatikKatalogProvider);
     final namen = switch (katalog.valueOrNull) {
-      final k? => ordnerNamen(k, ansicht.ebenen, pfad),
+      final k? => ordnerNamen(k, ansicht.ebenenFuer(pfad), pfad),
       null => const <String>[],
     };
     final niveau =
-        pfad.length == 1 && ansicht.ebenen.firstOrNull == OrdnerEbene.niveau
+        pfad.length == 1 &&
+                ansicht.ebenenFuer(pfad).firstOrNull == OrdnerEbene.niveau
             ? pfad.single
             : null;
     return Scaffold(
@@ -67,7 +69,9 @@ class GrammatikOrdnerScreen extends ConsumerWidget {
                     key: const ValueKey('grammatik_pfad')),
               Expanded(
                 child: zeilen.isEmpty
-                    ? Center(child: Text(AppL10n.t(context, 'empty')))
+                    ? ansicht == GrammatikAnsicht.geruest
+                        ? const VoxEmptyState.comingSoon()
+                        : Center(child: Text(AppL10n.t(context, 'empty')))
                     : ListView(
                         padding: const EdgeInsets.all(AppSizes.md),
                         children: [

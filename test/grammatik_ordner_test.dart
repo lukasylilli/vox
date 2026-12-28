@@ -54,7 +54,8 @@ void main() {
     return out;
   }
 
-  for (final a in GrammatikAnsicht.values.where((a) => a.ebenen.isNotEmpty)) {
+  for (final a in GrammatikAnsicht.values.where((a) =>
+      a.ebenen.isNotEmpty && a != GrammatikAnsicht.geruest)) {
     test('Ansicht ${a.name}: jede Lektion in genau einem Ordner', () {
       final w = wege(a, const []);
       expect(w.keys.toSet(), {for (final e in katalog.eintraege) e.slug});

@@ -77,6 +77,14 @@ AuswendigDeck? auswendigDeck(String id) {
   return null;
 }
 
+/// Deutscher Name des Decks zu seinem Buch ([AuswendigDeck.thema]).
+String deckNameVonThema(String thema) =>
+    [...lernDecks, ...pruefungsDecks]
+        .where((d) => d.thema == thema)
+        .firstOrNull
+        ?.titleDe ??
+    thema;
+
 // ─── Lern-Decks ──────────────────────────────────────────────────────────────
 
 const lernDecks = [
