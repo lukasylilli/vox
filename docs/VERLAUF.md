@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-28 — منابع باقی‌مانده کامل ثبت شد** (Lukas): تلگرام «VIP lukasalmani files» + iCloud + پوشه‌ی «für VOX» در iCloud = منبع بخش‌های باقی‌مانده‌ی Grammatik و Auswendiglernen. PLAN «📦»، MAP، GRAMMATIK_GERUEST، WOERTER_ENDSTUFEN. فقط سند.
 - **2026-12-28 — علامت‌ها، مرحله‌ی ۲: همه‌ی کلمه‌های Wortschatz** (Lukas: «مرحله بعدی رو اجرا کن»): فعل اسم‌شده (۷۷)، صفت و Partizip اسم‌شده (۱۱۵)، deshalb و هم‌خانواده برای هر معنی جدا، جنس ضمیرها (er، dieser …)؛ لمس علامت در صفحه‌ی کلمه راهنما را روی همان علامت باز می‌کند. تازه: `wortgruppen.dart`، `vokabWortbildungSetzen`، `grammatikonEintragFuer`. JSON کلمه‌ها دست نخورد. نگهبان: `test/grammatikon_wortschatz_test.dart`. شاخه‌ی `temp/symbole-wortschatz`.
 - **2026-12-28 — علامت‌ها، مرحله‌ی ۱: شکل‌های تازه، فهرست، تست و راهنمای اشکال** (Lukas: «قبل از هر چیزی، راهنما»): ۶۶ علامت در `grammatikon_katalog.dart`، همه روی کاشی سفید؛ راهنما در Fragen › راهنمای اپ › راهنمای اشکال، فارسی و انگلیسی. `grammatikon_etiketten.dart` (بی‌استفاده) حذف شد. شاخه‌ی `temp/symbole-anleitung`.
 - **2026-12-28 — 🔷 طرح علامت‌های کلمه تأیید و ثبت شد** (Lukas): ۶۶ علامت (۶۰ از عکس‌های او + ۶ مخصوص اپ)، منطق هر شکل، کاشی سفید برای روشن و تاریک، مرحله‌ها ⇒ `docs/zukunft/SYMBOLE.md`. رنگ‌ها عوض نمی‌شوند.
