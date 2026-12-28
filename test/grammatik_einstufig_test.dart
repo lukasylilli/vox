@@ -3,22 +3,13 @@
 //        (docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md, Punkt 7ح)
 //
 // Wächter: jede Lektion hat genau EIN Niveau (in Katalog und Datei dasselbe)
-// und mindestens 8 geschriebene Übungen. Ausnahme sind nur die Lektionen in
-// [_offen] — die Liste wird mit jeder Runde kürzer, nie länger, und eine
-// fertige Lektion darf nicht darin bleiben.
+// und mindestens 8 geschriebene Übungen. Keine Ausnahmen: seit Runde 4
+// (2026-12-28) sind alle Lektionen fertig; neue müssen es von Anfang an sein.
 import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/features/grammatik/models/grammar_topic.dart';
-
-/// Noch mehrstufig bzw. unter 8 Übungen (Stand 2026-12-28, Runde 1 bis 3
-/// fertig: A1/A2, A2/B1, B1/B2).
-const _offen = {
-  // B2–C2
-  'futur-2', 'passiversatz', 'konjunktiv-2-vergangenheit',
-  'irreale-vergleichssaetze', 'nominalisierung', 'konjunktiv-1',
-};
 
 void main() {
   final katalog = jsonDecode(File('assets/data/grammatik_katalog.json')
@@ -53,21 +44,11 @@ void main() {
     return null;
   }
 
-  test('jede fertige Lektion: ein Niveau, mindestens 8 Übungen', () {
+  test('jede Lektion: ein Niveau, mindestens 8 Übungen', () {
     expect({
       for (final e in eintraege)
-        if (!_offen.contains(e['slug']))
-          if (fehler(e) case final f?) e['slug']: f,
+        if (fehler(e) case final f?) e['slug']: f,
     }, isEmpty);
-  });
-
-  test('die offene Liste enthält nur wirklich offene Lektionen', () {
-    final slugs = {for (final e in eintraege) e['slug']};
-    expect(slugs, containsAll(_offen));
-    expect([
-      for (final e in eintraege)
-        if (_offen.contains(e['slug']) && fehler(e) == null) e['slug'],
-    ], isEmpty, reason: 'fertig ⇒ aus _offen streichen');
   });
 
   test('frühere Themen-Seiten führen zu einer vorhandenen Lektion', () {

@@ -434,8 +434,7 @@
    "titleFA": "جایگزین‌های مجهول",
    "titleEN": "Passive Substitutes",
    "levels": [
-    "B2",
-    "C1"
+    "B2"
    ],
    "category": "passiv",
    "parentSlug": null,
@@ -486,6 +485,115 @@
          "en": "-able, -ible"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "sein + zu: können oder müssen?",
+     "headingFA": "sein + zu: می‌شود یا باید؟",
+     "headingEN": "sein + zu: can or must?",
+     "bodyDE": "Ob können oder müssen gemeint ist, zeigt der Satz: Wörter wie leicht, kaum, nicht sprechen für können, eine Frist oder Regel für müssen.",
+     "teile": [
+      {
+       "fa": "از بقیه‌ی جمله معلوم می‌شود:",
+       "en": "The rest of the sentence tells you:"
+      },
+      {
+       "de": "Die Schrift **ist kaum zu lesen**.",
+       "fa": "این خط را به‌سختی می‌شود خواند.",
+       "en": "The writing can hardly be read.",
+       "analyse": [
+        {
+         "de": "kaum",
+         "fa": "یعنی können",
+         "en": "means können"
+        }
+       ]
+      },
+      {
+       "de": "Die Rechnung **ist** bis Montag **zu bezahlen**.",
+       "fa": "صورت‌حساب باید تا دوشنبه پرداخت شود.",
+       "en": "The bill must be paid by Monday.",
+       "analyse": [
+        {
+         "de": "bis Montag",
+         "fa": "یعنی müssen",
+         "en": "means müssen"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "sich lassen: ohne zu",
+     "headingFA": "sich lassen: بدون zu",
+     "headingEN": "sich lassen: without zu",
+     "bodyDE": "Das Verb lassen richtet sich nach dem Subjekt: lässt sich, lassen sich. Der Infinitiv steht ohne zu am Ende.",
+     "teile": [
+      {
+       "fa": "فعل با فاعل جور می‌شود و مصدر zu ندارد:",
+       "en": "The verb agrees with the subject and the infinitive has no zu:"
+      },
+      {
+       "de": "Die Fenster **lassen sich** nicht **öffnen**.",
+       "fa": "پنجره‌ها باز نمی‌شوند.",
+       "en": "The windows can’t be opened."
+      },
+      {
+       "de": "Die Fenster lässt sich nicht öffnen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Die Fenster lassen sich nicht zu öffnen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Adjektive auf -bar und -lich",
+     "headingFA": "صفت با -bar و -lich",
+     "headingEN": "Adjectives in -bar and -lich",
+     "bodyDE": "Man hängt -bar an den Verbstamm. Bei einigen Verben heißt es -lich. Mit un- wird daraus das Gegenteil.",
+     "teile": [
+      {
+       "fa": "به ریشه‌ی فعل -bar اضافه می‌شود؛ un- منفی می‌کند:",
+       "en": "Add -bar to the verb stem; un- makes it negative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "trinken · trinkbar",
+         "fa": "نوشیدنی، قابل نوشیدن",
+         "en": "drinkable"
+        },
+        {
+         "de": "essen · essbar",
+         "fa": "خوردنی",
+         "en": "edible"
+        },
+        {
+         "de": "bezahlen · unbezahlbar",
+         "fa": "خیلی گران، قابل پرداخت نیست",
+         "en": "priceless, unaffordable"
+        },
+        {
+         "de": "verstehen · verständlich",
+         "fa": "قابل فهم",
+         "en": "understandable"
+        }
+       ]
+      },
+      {
+       "de": "Das Wasser aus diesem Brunnen ist **trinkbar**.",
+       "fa": "آب این چشمه خوردنی است.",
+       "en": "The water from this fountain is drinkable."
       }
      ]
     }
@@ -568,6 +676,7 @@
     }
    ],
    "relatedSlugs": [
+    "passiversatz-genauer",
     "vorgangspassiv",
     "zustandspassiv"
    ],
@@ -575,7 +684,11 @@
     "ex-passers-1",
     "ex-passers-2",
     "ex-passers-3",
-    "ex-passers-4"
+    "ex-passers-4",
+    "ex-passiversatz-5",
+    "ex-passiversatz-6",
+    "ex-passiversatz-7",
+    "ex-passiversatz-8"
    ]
   },
   {
@@ -1709,6 +1822,234 @@
     "ex-passiv-ohne-subjekt-7",
     "ex-passiv-ohne-subjekt-8"
    ]
+  },
+  {
+   "id": "passiversatz-genauer",
+   "slug": "passiversatz-genauer",
+   "titleDE": "die zu lösende Aufgabe, das gehört verboten: Passiversatz genauer",
+   "titleFA": "جایگزین‌های مجهول دقیق‌تر: zu + Partizip I، gehören، es gilt",
+   "titleEN": "Passive substitutes in detail: zu + Partizip I, gehören, es gilt",
+   "levels": [
+    "C1"
+   ],
+   "category": "passiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "zu + Partizip I vor dem Nomen",
+     "headingFA": "عبارت zu + Partizip I قبل از اسم",
+     "headingEN": "zu + Partizip I before the noun",
+     "bodyDE": "Aus sein + zu wird vor einem Nomen zu + Partizip I. Es bedeutet: Das muss oder kann gemacht werden. Bei trennbaren Verben steht zu in der Mitte.",
+     "teile": [
+      {
+       "fa": "معنی: چیزی که باید یا می‌شود انجام داد. پایانه‌ی صفت لازم است:",
+       "en": "Meaning: something that must or can be done. It needs an adjective ending:"
+      },
+      {
+       "de": "Die **zu lösende** Aufgabe ist schwer.",
+       "fa": "مسئله‌ای که باید حل شود سخت است.",
+       "en": "The problem to be solved is difficult."
+      },
+      {
+       "de": "Die zu lösen Aufgabe ist schwer.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "با فعل جداشدنی:",
+       "en": "With a separable verb:"
+      },
+      {
+       "de": "Die **abzugebenden** Unterlagen liegen hier.",
+       "fa": "مدارکی که باید تحویل داده شود اینجاست.",
+       "en": "The documents to be handed in are here."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "gehören, bleiben, gelten",
+     "headingFA": "gehören، bleiben، gelten",
+     "headingEN": "gehören, bleiben, gelten",
+     "bodyDE": "gehören + Partizip II drückt eine starke Meinung aus: Das sollte man tun. bleiben + zu heißt: Es ist noch nicht getan. es gilt + zu heißt: Das ist jetzt wichtig.",
+     "teile": [
+      {
+       "fa": "نظر تند، بیشتر در گفت‌وگو:",
+       "en": "A strong opinion, mostly in conversation:"
+      },
+      {
+       "de": "So etwas **gehört verboten**!",
+       "fa": "چنین چیزی باید ممنوع شود!",
+       "en": "That sort of thing ought to be banned!"
+      },
+      {
+       "fa": "هنوز معلوم نیست:",
+       "en": "Still open:"
+      },
+      {
+       "de": "Das Ergebnis **bleibt abzuwarten**.",
+       "fa": "باید منتظر نتیجه ماند.",
+       "en": "The result remains to be seen."
+      },
+      {
+       "fa": "الان مهم است:",
+       "en": "What matters now:"
+      },
+      {
+       "de": "Jetzt **gilt es**, Ruhe **zu bewahren**.",
+       "fa": "حالا باید آرامش را حفظ کرد.",
+       "en": "Now it is important to keep calm."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "-wert und -fähig",
+     "headingFA": "-wert و -fähig",
+     "headingEN": "-wert and -fähig",
+     "bodyDE": "-bar heißt: Man kann es tun. -wert heißt: Es lohnt sich. -fähig heißt: Etwas oder jemand ist dazu in der Lage.",
+     "teile": [
+      {
+       "fa": "سه پسوند با سه معنی:",
+       "en": "Three suffixes, three meanings:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "essbar",
+         "fa": "می‌شود خورد",
+         "en": "can be eaten"
+        },
+        {
+         "de": "sehenswert",
+         "fa": "به دیدنش می‌ارزد",
+         "en": "worth seeing"
+        },
+        {
+         "de": "lesenswert",
+         "fa": "به خواندنش می‌ارزد",
+         "en": "worth reading"
+        },
+        {
+         "de": "arbeitsfähig",
+         "fa": "توان کار دارد",
+         "en": "fit for work"
+        }
+       ]
+      },
+      {
+       "de": "Die Altstadt ist wirklich **sehenswert**.",
+       "fa": "بخش قدیمی شهر واقعاً دیدنی است.",
+       "en": "The old town is really worth seeing."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die noch zu klärenden Fragen stehen auf Seite zwei.",
+     "meaningFA": "سؤال‌هایی که هنوز باید روشن شوند در صفحه‌ی دو است.",
+     "meaningEN": "The questions still to be clarified are on page two."
+    },
+    {
+     "id": "ex-2",
+     "german": "Dieser Lärm gehört endlich abgestellt.",
+     "meaningFA": "این سروصدا باید بالاخره قطع شود.",
+     "meaningEN": "This noise ought to be stopped at last."
+    },
+    {
+     "id": "ex-3",
+     "german": "Es bleibt zu hoffen, dass alle gesund sind.",
+     "meaningFA": "فقط باید امیدوار بود که همه سالم باشند.",
+     "meaningEN": "It is to be hoped that everyone is well."
+    },
+    {
+     "id": "ex-4",
+     "german": "Es gilt, eine schnelle Lösung zu finden.",
+     "meaningFA": "باید سریع راه‌حلی پیدا کرد.",
+     "meaningEN": "A quick solution must be found."
+    },
+    {
+     "id": "ex-5",
+     "german": "Dein Vorschlag ist überlegenswert.",
+     "meaningFA": "پیشنهادت ارزش فکر کردن دارد.",
+     "meaningEN": "Your suggestion is worth considering."
+    },
+    {
+     "id": "ex-6",
+     "german": "Der Patient ist noch nicht transportfähig.",
+     "meaningFA": "بیمار هنوز قابل انتقال نیست.",
+     "meaningEN": "The patient is not yet fit to be moved."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Bedeutung der Formen",
+     "titleFA": "معنی هر شکل",
+     "titleEN": "What each form means",
+     "style": "simple",
+     "columns": [
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "zu + Partizip I",
+       "cells": [
+        "muss / kann getan werden",
+        "die zu zahlende Summe"
+       ]
+      },
+      {
+       "rowLabel": "gehört + Partizip II",
+       "cells": [
+        "sollte getan werden",
+        "Er gehört bestraft."
+       ]
+      },
+      {
+       "rowLabel": "bleibt + zu",
+       "cells": [
+        "ist noch nicht getan",
+        "Vieles bleibt zu tun."
+       ]
+      },
+      {
+       "rowLabel": "es gilt + zu",
+       "cells": [
+        "ist jetzt wichtig",
+        "Es gilt zu handeln."
+       ]
+      },
+      {
+       "rowLabel": "-wert",
+       "cells": [
+        "es lohnt sich",
+        "lobenswert"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "passiversatz",
+    "modalverben-ersatzformen",
+    "partizipialattribute"
+   ],
+   "exerciseSlugs": [
+    "ex-passiversatz-genauer-1",
+    "ex-passiversatz-genauer-2",
+    "ex-passiversatz-genauer-3",
+    "ex-passiversatz-genauer-4",
+    "ex-passiversatz-genauer-5",
+    "ex-passiversatz-genauer-6",
+    "ex-passiversatz-genauer-7",
+    "ex-passiversatz-genauer-8"
+   ]
   }
  ],
  "exercises": [
@@ -2232,6 +2573,109 @@
     {
      "fa": "همهٔ این ساختارها جایگزین مجهول کلاسیک با «werden» هستند.",
      "en": "All these forms replace the classic passive with 'werden'."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-5",
+   "lessonSlug": "passiversatz",
+   "type": "multipleChoice",
+   "promptDE": "Das Formular ist bis Freitag ___.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: این فرم باید تا جمعه تحویل داده شود)",
+   "promptEN": "Which option is correct? (Meaning: The form must be handed in by Friday)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "abgeben",
+     "abzugeben",
+     "zu abgeben",
+     "abgegeben zu"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das Formular ist bis Freitag abzugeben.",
+   "erklaerung": [
+    {
+     "de": "Das Formular ist bis Freitag abzugeben.",
+     "fa": "این فرم باید تا جمعه تحویل داده شود.",
+     "en": "The form must be handed in by Friday."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-6",
+   "lessonSlug": "passiversatz",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das passende Adjektiv.",
+   "promptFA": "صفت مناسب را کامل کن. (معنی: این قارچ‌ها خوردنی نیستند، سمی‌اند)",
+   "promptEN": "Complete with the right adjective. (Meaning: These mushrooms are not edible; they are poisonous)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Diese Pilze sind nicht ___, sie sind giftig. (essen)",
+    "correctAnswer": "essbar",
+    "alternatives": [
+     "esslich",
+     "gegessen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Pilze sind nicht essbar, sie sind giftig.",
+   "erklaerung": [
+    {
+     "de": "Diese Pilze sind nicht essbar, sie sind giftig.",
+     "fa": "این قارچ‌ها خوردنی نیستند، سمی‌اند.",
+     "en": "These mushrooms are not edible; they are poisonous."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-7",
+   "lessonSlug": "passiversatz",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Fenster kann nicht geöffnet werden.",
+    "instructionDE": "Schreib den Satz mit 'sich lassen'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با «sich lassen» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with 'sich lassen'. Write the whole sentence.",
+    "correctAnswer": "Das Fenster lässt sich nicht öffnen."
+   },
+   "explanationAfterAnswerDE": "Das Fenster lässt sich nicht öffnen.",
+   "erklaerung": [
+    {
+     "de": "Das Fenster lässt sich nicht öffnen.",
+     "fa": "این پنجره باز نمی‌شود.",
+     "en": "The window can’t be opened."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-8",
+   "lessonSlug": "passiversatz",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: پیدا کردن اشتباه آسان بود)",
+   "promptEN": "Form a correct sentence. (Meaning: The mistake was easy to find)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "war",
+     "Fehler",
+     "finden",
+     "zu",
+     "leicht",
+     "Der"
+    ],
+    "correctSentence": "Der Fehler war leicht zu finden."
+   },
+   "explanationAfterAnswerDE": "Der Fehler war leicht zu finden.",
+   "erklaerung": [
+    {
+     "de": "Der Fehler war leicht zu finden.",
+     "fa": "پیدا کردن اشتباه آسان بود.",
+     "en": "The mistake was easy to find."
     }
    ]
   },
@@ -3319,6 +3763,220 @@
      "de": "Die Nachbarn ärgern sich, weil so laut gefeiert wird.",
      "fa": "همسایه‌ها ناراحت‌اند، چون خیلی پرسروصدا جشن می‌گیرند.",
      "en": "The neighbours are annoyed because the party is so loud."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-1",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Die zu ___ Summe steht auf der Rechnung.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: مبلغی که باید پرداخت شود روی صورت‌حساب است)",
+   "promptEN": "Which option is correct? (Meaning: The amount to be paid is on the bill)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "zahlen",
+     "zahlenden",
+     "zahlende",
+     "gezahlte"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die zu zahlende Summe steht auf der Rechnung.",
+   "erklaerung": [
+    {
+     "de": "Die zu zahlende Summe steht auf der Rechnung.",
+     "fa": "مبلغی که باید پرداخت شود روی صورت‌حساب است.",
+     "en": "The amount to be paid is on the bill."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-2",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Wer vor Schulen rast, ___ bestraft.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: کسی که جلوی مدرسه تند می‌رود باید جریمه شود)",
+   "promptEN": "Which option is correct? (Meaning: Anyone who speeds near schools ought to be punished)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "bleibt",
+     "gehört",
+     "gilt",
+     "lässt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wer vor Schulen rast, gehört bestraft.",
+   "erklaerung": [
+    {
+     "de": "Wer vor Schulen rast, gehört bestraft.",
+     "fa": "کسی که جلوی مدرسه تند می‌رود باید جریمه شود.",
+     "en": "Anyone who speeds near schools ought to be punished."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-3",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Wort.",
+   "promptFA": "کلمه‌ی درست را کامل کن. (معنی: حالا باید خونسرد ماند)",
+   "promptEN": "Complete with the correct word. (Meaning: Now it is important to keep a cool head)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jetzt ___ es, einen kühlen Kopf zu bewahren.",
+    "correctAnswer": "gilt",
+    "alternatives": [
+     "gehört",
+     "lässt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Jetzt gilt es, einen kühlen Kopf zu bewahren.",
+   "erklaerung": [
+    {
+     "de": "Jetzt gilt es, einen kühlen Kopf zu bewahren.",
+     "fa": "حالا باید خونسرد ماند.",
+     "en": "Now it is important to keep a cool head."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-4",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das passende Adjektiv.",
+   "promptFA": "صفت مناسب را کامل کن. (معنی: این موزه واقعاً دیدنی است)",
+   "promptEN": "Complete with the right adjective. (Meaning: The museum is really worth seeing)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Museum ist wirklich ___. (sehen)",
+    "correctAnswer": "sehenswert",
+    "alternatives": [
+     "sehbar",
+     "sehfähig"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Museum ist wirklich sehenswert.",
+   "erklaerung": [
+    {
+     "de": "Das Museum ist wirklich sehenswert.",
+     "fa": "این موزه واقعاً دیدنی است.",
+     "en": "The museum is really worth seeing."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-5",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Probleme, die gelöst werden müssen, sind bekannt.",
+    "instructionDE": "Ersetze den Relativsatz durch zu + Partizip I. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی موصولی zu + Partizip I بیاور. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with zu + Partizip I. Write the whole sentence.",
+    "correctAnswer": "Die zu lösenden Probleme sind bekannt."
+   },
+   "explanationAfterAnswerDE": "Die zu lösenden Probleme sind bekannt.",
+   "erklaerung": [
+    {
+     "de": "Die zu lösenden Probleme sind bekannt.",
+     "fa": "مشکلاتی که باید حل شوند معلوم‌اند.",
+     "en": "The problems to be solved are known."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-6",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das sollte verboten werden.",
+    "instructionDE": "Schreib den Satz mit 'gehören'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با «gehören» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with 'gehören'. Write the whole sentence.",
+    "correctAnswer": "Das gehört verboten."
+   },
+   "explanationAfterAnswerDE": "Das gehört verboten.",
+   "erklaerung": [
+    {
+     "de": "Das gehört verboten.",
+     "fa": "این باید ممنوع شود.",
+     "en": "That ought to be banned."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-7",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "bleibt abzuwarten",
+      "right": "muss man abwarten"
+     },
+     {
+      "left": "gehört bestraft",
+      "right": "sollte man bestrafen"
+     },
+     {
+      "left": "ist lesenswert",
+      "right": "lohnt sich zu lesen"
+     },
+     {
+      "left": "ist essbar",
+      "right": "kann man essen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "bleibt abzuwarten – muss man abwarten · gehört bestraft – sollte man bestrafen · ist lesenswert – lohnt sich zu lesen · ist essbar – kann man essen",
+   "erklaerung": [
+    {
+     "fa": "سمت راست همان معنی را ساده می‌گوید.",
+     "en": "The right side says the same in simple words."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-8",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: باید دید این نقشه موفق می‌شود یا نه)",
+   "promptEN": "Form a correct sentence. (Meaning: It remains to be seen whether the plan will succeed)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "gelingt",
+     "der",
+     "bleibt",
+     "abzuwarten",
+     "Ob",
+     "Plan"
+    ],
+    "correctSentence": "Ob der Plan gelingt, bleibt abzuwarten."
+   },
+   "explanationAfterAnswerDE": "Ob der Plan gelingt, bleibt abzuwarten.",
+   "erklaerung": [
+    {
+     "de": "Ob der Plan gelingt, bleibt abzuwarten.",
+     "fa": "باید دید این نقشه موفق می‌شود یا نه.",
+     "en": "It remains to be seen whether the plan will succeed."
     }
    ]
   }

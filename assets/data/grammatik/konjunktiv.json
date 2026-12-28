@@ -338,8 +338,7 @@
    "titleFA": "کونیونکتیو II — زمان گذشته",
    "titleEN": "Konjunktiv II – Past",
    "levels": [
-    "B2",
-    "C1"
+    "B2"
    ],
    "category": "konjunktiv",
    "parentSlug": null,
@@ -384,6 +383,80 @@
        "en": "It is often used for regret or criticism."
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Drei Zeiten, eine Form",
+     "headingFA": "سه زمان، یک شکل",
+     "headingEN": "Three tenses, one form",
+     "bodyDE": "Im Indikativ gibt es Präteritum, Perfekt und Plusquamperfekt. Im Konjunktiv II gibt es für alle drei nur eine Form: hätte oder wäre + Partizip II.",
+     "teile": [
+      {
+       "fa": "هر سه گذشته در Konjunktiv II یک شکل دارند:",
+       "en": "All three past tenses share one form in the Konjunktiv II:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "er fragte · er hat gefragt · er hatte gefragt",
+         "fa": "er hätte gefragt",
+         "en": "er hätte gefragt"
+        },
+        {
+         "de": "er kam · er ist gekommen · er war gekommen",
+         "fa": "er wäre gekommen",
+         "en": "er wäre gekommen"
+        }
+       ]
+      },
+      {
+       "de": "Ich **wäre** gern länger **geblieben**.",
+       "fa": "دوست داشتم بیشتر بمانم.",
+       "en": "I would have liked to stay longer."
+      },
+      {
+       "de": "Ich hätte gern länger geblieben.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Die Bedingung in der Vergangenheit",
+     "headingFA": "شرط در گذشته",
+     "headingEN": "Conditions in the past",
+     "bodyDE": "In beiden Teilen steht der Konjunktiv II der Vergangenheit. Man denkt: Es war anders, deshalb ist es nicht passiert.",
+     "teile": [
+      {
+       "fa": "در هر دو قسمت hätte یا wäre می‌آید:",
+       "en": "Both parts have hätte or wäre:"
+      },
+      {
+       "de": "Wenn du **gefragt hättest**, **hätte** ich dir **geholfen**.",
+       "fa": "اگر پرسیده بودی، کمکت می‌کردم.",
+       "en": "If you had asked, I would have helped you.",
+       "analyse": [
+        {
+         "de": "gefragt hättest",
+         "fa": "نپرسیدی",
+         "en": "you did not ask"
+        },
+        {
+         "de": "hätte geholfen",
+         "fa": "کمک نکردم",
+         "en": "I did not help"
+        }
+       ]
+      },
+      {
+       "de": "Wenn du gefragt hast, hätte ich dir geholfen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -424,8 +497,52 @@
      "meaningEN": "I hadn't expected that."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vom Indikativ zum Konjunktiv II",
+     "titleFA": "از واقعیت به Konjunktiv II",
+     "titleEN": "From fact to Konjunktiv II",
+     "style": "simple",
+     "columns": [
+      "gedacht"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Ich habe geschlafen.",
+       "cells": [
+        "Ich hätte geschlafen."
+       ]
+      },
+      {
+       "rowLabel": "Wir sind gefahren.",
+       "cells": [
+        "Wir wären gefahren."
+       ]
+      },
+      {
+       "rowLabel": "Er war krank.",
+       "cells": [
+        "Er wäre krank gewesen."
+       ]
+      },
+      {
+       "rowLabel": "Sie hatte Glück.",
+       "cells": [
+        "Sie hätte Glück gehabt."
+       ]
+      },
+      {
+       "rowLabel": "Ich konnte nicht kommen.",
+       "cells": [
+        "Ich hätte nicht kommen können."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "konjunktiv-2-passiv",
     "konjunktiv-2-gegenwart",
     "irreale-bedingungssaetze"
    ],
@@ -433,7 +550,11 @@
     "ex-k2verg-1",
     "ex-k2verg-2",
     "ex-k2verg-3",
-    "ex-k2verg-4"
+    "ex-k2verg-4",
+    "ex-konjunktiv-2-vergangenheit-5",
+    "ex-konjunktiv-2-vergangenheit-6",
+    "ex-konjunktiv-2-vergangenheit-7",
+    "ex-konjunktiv-2-vergangenheit-8"
    ]
   },
   {
@@ -1076,8 +1197,7 @@
    "titleFA": "جملات مقایسه‌ای غیرواقعی",
    "titleEN": "Unreal Comparative Clauses",
    "levels": [
-    "B2",
-    "C1"
+    "B2"
    ],
    "category": "konjunktiv",
    "parentSlug": null,
@@ -1106,6 +1226,114 @@
        "de": "Sie sieht aus, **als wäre** sie müde.",
        "fa": "به نظر می‌رسد خسته باشد.",
        "en": "She looks as if she were tired."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Gleichzeitig oder vorher?",
+     "headingFA": "هم‌زمان یا قبل از آن؟",
+     "headingEN": "At the same time or before?",
+     "bodyDE": "Meint der Vergleich denselben Moment, steht der Konjunktiv II der Gegenwart. Liegt er davor, steht hätte oder wäre + Partizip II.",
+     "teile": [
+      {
+       "fa": "همان لحظه:",
+       "en": "The same moment:"
+      },
+      {
+       "de": "Er sieht aus, als ob er krank **wäre**.",
+       "fa": "طوری به نظر می‌رسد که انگار مریض است.",
+       "en": "He looks as if he were ill."
+      },
+      {
+       "fa": "قبل از آن:",
+       "en": "Before that:"
+      },
+      {
+       "de": "Er sieht aus, als ob er krank **gewesen wäre**.",
+       "fa": "طوری به نظر می‌رسد که انگار مریض بوده است.",
+       "en": "He looks as if he had been ill."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nach diesen Verben",
+     "headingFA": "بعد از این فعل‌ها",
+     "headingEN": "After these verbs",
+     "bodyDE": "Vor als ob stehen meist Verben, die einen Eindruck beschreiben. Der Vergleich sagt: Es wirkt so, aber es stimmt nicht.",
+     "teile": [
+      {
+       "fa": "این شروع‌ها زیاد می‌آیند:",
+       "en": "These openings are common:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "so tun",
+         "fa": "وانمود کردن",
+         "en": "to pretend"
+        },
+        {
+         "de": "aussehen",
+         "fa": "به نظر رسیدن",
+         "en": "to look"
+        },
+        {
+         "de": "sich fühlen",
+         "fa": "احساس کردن",
+         "en": "to feel"
+        },
+        {
+         "de": "es klingt",
+         "fa": "به گوش می‌رسد",
+         "en": "it sounds"
+        },
+        {
+         "de": "mir ist",
+         "fa": "انگار",
+         "en": "I have a feeling"
+        }
+       ]
+      },
+      {
+       "de": "Ich fühle mich, **als hätte** ich nicht geschlafen.",
+       "fa": "حس می‌کنم انگار نخوابیده‌ام.",
+       "en": "I feel as if I hadn’t slept."
+      },
+      {
+       "de": "Mir ist, **als hätte** ich das schon gehört.",
+       "fa": "انگار این را قبلاً شنیده‌ام.",
+       "en": "I feel as if I had heard that before."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Wo steht das Verb?",
+     "headingFA": "فعل کجا می‌آید؟",
+     "headingEN": "Where does the verb go?",
+     "bodyDE": "Nach als ob steht das Verb am Ende. Nach als allein steht es direkt dahinter. Beides darf man nicht mischen.",
+     "teile": [
+      {
+       "fa": "با als ob آخر، با als تنها بلافاصله:",
+       "en": "At the end after als ob, at once after als alone:"
+      },
+      {
+       "de": "Sie redet, **als ob** sie alles **wüsste**.",
+       "fa": "طوری حرف می‌زند که انگار همه چیز را می‌داند.",
+       "en": "She talks as if she knew everything."
+      },
+      {
+       "de": "Sie redet, **als wüsste** sie alles.",
+       "fa": "طوری حرف می‌زند که انگار همه چیز را می‌داند.",
+       "en": "She talks as if she knew everything."
+      },
+      {
+       "de": "Sie redet, als sie alles wüsste.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -1148,8 +1376,44 @@
      "meaningEN": "He behaves as if he were the boss."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "als ob und als",
+     "titleFA": "als ob و als",
+     "titleEN": "als ob and als",
+     "style": "simple",
+     "columns": [
+      "als ob",
+      "als"
+     ],
+     "rows": [
+      {
+       "rowLabel": "jetzt",
+       "cells": [
+        "als ob er reich wäre",
+        "als wäre er reich"
+       ]
+      },
+      {
+       "rowLabel": "vorher",
+       "cells": [
+        "als ob er geweint hätte",
+        "als hätte er geweint"
+       ]
+      },
+      {
+       "rowLabel": "mit würde",
+       "cells": [
+        "als ob es brennen würde",
+        "als würde es brennen"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "irreale-saetze-genauer",
     "konjunktiv-2-gegenwart",
     "konjunktiv-2-vergangenheit"
    ],
@@ -1157,7 +1421,11 @@
     "ex-irrvgl-1",
     "ex-irrvgl-2",
     "ex-irrvgl-3",
-    "ex-irrvgl-4"
+    "ex-irrvgl-4",
+    "ex-irreale-vergleichssaetze-5",
+    "ex-irreale-vergleichssaetze-6",
+    "ex-irreale-vergleichssaetze-7",
+    "ex-irreale-vergleichssaetze-8"
    ]
   },
   {
@@ -1167,8 +1435,7 @@
    "titleFA": "کونیونکتیو I — نقل قول غیرمستقیم",
    "titleEN": "Konjunktiv I – Reported Speech",
    "levels": [
-    "C1",
-    "C2"
+    "C1"
    ],
    "category": "konjunktiv",
    "parentSlug": null,
@@ -1211,6 +1478,113 @@
          "en": "because haben looks like the normal form"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "So bildet man die Form",
+     "headingFA": "این شکل چطور ساخته می‌شود",
+     "headingEN": "How to form it",
+     "bodyDE": "Man nimmt den Infinitivstamm und hängt -e an: er komme, sie wisse, man könne. Nur sein ist unregelmäßig: er sei. In der Praxis braucht man fast nur die 3. Person Singular.",
+     "teile": [
+      {
+       "fa": "ریشه‌ی مصدر + e؛ بدون هیچ تغییر دیگری:",
+       "en": "Infinitive stem + e, with no other change:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "kommen · er komme",
+         "fa": "آمدن",
+         "en": "to come"
+        },
+        {
+         "de": "wissen · sie wisse",
+         "fa": "دانستن",
+         "en": "to know"
+        },
+        {
+         "de": "können · man könne",
+         "fa": "توانستن",
+         "en": "can"
+        },
+        {
+         "de": "sein · er sei",
+         "fa": "بودن، بی‌قاعده",
+         "en": "to be, irregular"
+        }
+       ]
+      },
+      {
+       "de": "Er sagt, er **wisse** nichts davon.",
+       "fa": "می‌گوید چیزی از این نمی‌داند.",
+       "en": "He says he knows nothing about it."
+      },
+      {
+       "de": "Er sagt, er wisst nichts davon.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Vergangenheit und Zukunft",
+     "headingFA": "گذشته و آینده",
+     "headingEN": "Past and future",
+     "bodyDE": "Es gibt nur eine Vergangenheit: habe oder sei + Partizip II. Für die Zukunft steht werde + Infinitiv.",
+     "teile": [
+      {
+       "fa": "برای هر سه زمان گذشته یک شکل:",
+       "en": "One form for all three past tenses:"
+      },
+      {
+       "de": "Sie sagte, sie **habe** den Brief **gelesen**.",
+       "fa": "گفت نامه را خوانده است.",
+       "en": "She said she had read the letter."
+      },
+      {
+       "de": "Er sagte, er **sei** zu spät **gekommen**.",
+       "fa": "گفت دیر رسیده است.",
+       "en": "He said he had come too late."
+      },
+      {
+       "fa": "آینده:",
+       "en": "Future:"
+      },
+      {
+       "de": "Sie sagte, sie **werde** morgen **anrufen**.",
+       "fa": "گفت فردا زنگ می‌زند.",
+       "en": "She said she would call tomorrow."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Fragen und Aufforderungen",
+     "headingFA": "سؤال و درخواست",
+     "headingEN": "Questions and requests",
+     "bodyDE": "Eine Ja/Nein-Frage beginnt mit ob, eine W-Frage mit dem Fragewort. Aus einem Imperativ wird solle, aus einer höflichen Bitte möge.",
+     "teile": [
+      {
+       "fa": "سؤال با ob یا کلمه‌ی سؤالی:",
+       "en": "A question with ob or a question word:"
+      },
+      {
+       "de": "Sie fragte ihn, ob er Zeit **habe**.",
+       "fa": "از او پرسید وقت دارد یا نه.",
+       "en": "She asked him whether he had time."
+      },
+      {
+       "fa": "دستور با solle:",
+       "en": "An order with solle:"
+      },
+      {
+       "de": "Der Arzt sagte, er **solle** mehr trinken.",
+       "fa": "پزشک گفت بیشتر آب بخورد.",
+       "en": "The doctor said he should drink more."
       }
      ]
     }
@@ -1308,16 +1682,63 @@
        ]
       }
      ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Direkte und indirekte Rede",
+     "titleFA": "نقل مستقیم و غیرمستقیم",
+     "titleEN": "Direct and reported speech",
+     "style": "simple",
+     "columns": [
+      "Er sagt, …"
+     ],
+     "rows": [
+      {
+       "rowLabel": "„Ich komme.“",
+       "cells": [
+        "er komme."
+       ]
+      },
+      {
+       "rowLabel": "„Ich kam.“",
+       "cells": [
+        "er sei gekommen."
+       ]
+      },
+      {
+       "rowLabel": "„Ich habe gefragt.“",
+       "cells": [
+        "er habe gefragt."
+       ]
+      },
+      {
+       "rowLabel": "„Ich werde fragen.“",
+       "cells": [
+        "er werde fragen."
+       ]
+      },
+      {
+       "rowLabel": "„Komm!“",
+       "cells": [
+        "ich solle kommen."
+       ]
+      }
+     ]
     }
    ],
    "relatedSlugs": [
+    "konjunktiv-1-genauer",
     "konjunktiv-2-gegenwart"
    ],
    "exerciseSlugs": [
     "ex-k1-1",
     "ex-k1-2",
     "ex-k1-3",
-    "ex-k1-4"
+    "ex-k1-4",
+    "ex-konjunktiv-1-5",
+    "ex-konjunktiv-1-6",
+    "ex-konjunktiv-1-7",
+    "ex-konjunktiv-1-8"
    ]
   },
   {
@@ -1968,6 +2389,646 @@
     "ex-irreale-bedingung-genauer-7",
     "ex-irreale-bedingung-genauer-8"
    ]
+  },
+  {
+   "id": "konjunktiv-2-passiv",
+   "slug": "konjunktiv-2-passiv",
+   "titleDE": "Das wäre gemacht worden: Konjunktiv II im Passiv",
+   "titleFA": "شکل مجهول Konjunktiv II: würde gemacht، wäre gemacht worden",
+   "titleEN": "Konjunktiv II in the passive: würde gemacht, wäre gemacht worden",
+   "levels": [
+    "C1"
+   ],
+   "category": "konjunktiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Heute: würde + Partizip II",
+     "headingFA": "حال: würde + Partizip II",
+     "headingEN": "Now: würde + Partizip II",
+     "bodyDE": "Das Passiv hat schon werden. Im Konjunktiv II wird daraus würde: die Schule würde renoviert. Man hört auch würde renoviert werden, das ist etwas länger.",
+     "teile": [
+      {
+       "fa": "از wird می‌شود würde:",
+       "en": "wird becomes würde:"
+      },
+      {
+       "de": "Mit mehr Geld **würde** die Schule **renoviert**.",
+       "fa": "اگر پول بیشتری بود، مدرسه بازسازی می‌شد.",
+       "en": "With more money the school would be renovated."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Früher: wäre … worden",
+     "headingFA": "گذشته: wäre و worden",
+     "headingEN": "Past: wäre … worden",
+     "bodyDE": "In der Vergangenheit steht wäre + Partizip II + worden. Es heißt nie hätte, weil das Passiv sein braucht.",
+     "teile": [
+      {
+       "fa": "در مجهول همیشه wäre می‌آید، نه hätte:",
+       "en": "The passive always takes wäre, not hätte:"
+      },
+      {
+       "de": "Ohne den Zeugen **wäre** der Täter nie **gefunden worden**.",
+       "fa": "بدون شاهد، مجرم هیچ‌وقت پیدا نمی‌شد.",
+       "en": "Without the witness the culprit would never have been found."
+      },
+      {
+       "de": "Ohne den Zeugen hätte der Täter nie gefunden worden.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Mit Modalverb",
+     "headingFA": "با فعل وجهی",
+     "headingEN": "With a modal verb",
+     "bodyDE": "Heute: müsste repariert werden. Früher: hätte repariert werden müssen. Hier steht hätte, weil das Modalverb haben braucht.",
+     "teile": [
+      {
+       "fa": "حال:",
+       "en": "Now:"
+      },
+      {
+       "de": "Das Dach **müsste repariert werden**.",
+       "fa": "سقف باید تعمیر شود.",
+       "en": "The roof really ought to be repaired."
+      },
+      {
+       "fa": "گذشته؛ این بار با hätte:",
+       "en": "Past; this time with hätte:"
+      },
+      {
+       "de": "Das Dach **hätte** längst **repariert werden müssen**.",
+       "fa": "سقف باید مدت‌ها پیش تعمیر می‌شد.",
+       "en": "The roof should have been repaired long ago.",
+       "analyse": [
+        {
+         "de": "hätte … müssen",
+         "fa": "ولی تعمیر نشد",
+         "en": "but it was not"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ohne Voranmeldung würde man nicht behandelt.",
+     "meaningFA": "بدون وقت قبلی درمان نمی‌شدی.",
+     "meaningEN": "Without an appointment you would not be treated."
+    },
+    {
+     "id": "ex-2",
+     "german": "Beinahe wäre ich von einem Auto angefahren worden.",
+     "meaningFA": "نزدیک بود ماشینی به من بزند.",
+     "meaningEN": "I was nearly hit by a car."
+    },
+    {
+     "id": "ex-3",
+     "german": "Der Termin könnte auf Montag verschoben werden.",
+     "meaningFA": "می‌شود قرار را به دوشنبه انداخت.",
+     "meaningEN": "The appointment could be moved to Monday."
+    },
+    {
+     "id": "ex-4",
+     "german": "Du hättest vorher gefragt werden müssen.",
+     "meaningFA": "باید از قبل از تو می‌پرسیدند.",
+     "meaningEN": "You should have been asked beforehand."
+    },
+    {
+     "id": "ex-5",
+     "german": "Wäre er früher operiert worden, ginge es ihm heute besser.",
+     "meaningFA": "اگر زودتر عمل شده بود، امروز حالش بهتر بود.",
+     "meaningEN": "If he had been operated on earlier, he would be better today."
+    },
+    {
+     "id": "ex-6",
+     "german": "So ein Fehler dürfte nicht gemacht werden.",
+     "meaningFA": "چنین اشتباهی نباید پیش بیاید.",
+     "meaningEN": "Such a mistake should not be made."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die vier Formen",
+     "titleFA": "چهار شکل",
+     "titleEN": "The four forms",
+     "style": "simple",
+     "columns": [
+      "heute",
+      "früher"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ohne Modalverb",
+       "cells": [
+        "es würde gemacht",
+        "es wäre gemacht worden"
+       ]
+      },
+      {
+       "rowLabel": "mit Modalverb",
+       "cells": [
+        "es müsste gemacht werden",
+        "es hätte gemacht werden müssen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "konjunktiv-2-vergangenheit",
+    "haette-sollen",
+    "passiv-mit-modalverb"
+   ],
+   "exerciseSlugs": [
+    "ex-konjunktiv-2-passiv-1",
+    "ex-konjunktiv-2-passiv-2",
+    "ex-konjunktiv-2-passiv-3",
+    "ex-konjunktiv-2-passiv-4",
+    "ex-konjunktiv-2-passiv-5",
+    "ex-konjunktiv-2-passiv-6",
+    "ex-konjunktiv-2-passiv-7",
+    "ex-konjunktiv-2-passiv-8"
+   ]
+  },
+  {
+   "id": "irreale-saetze-genauer",
+   "slug": "irreale-saetze-genauer",
+   "titleDE": "als sei nichts passiert, zu kalt, als dass …: irreale Sätze genauer",
+   "titleFA": "جمله‌های غیرواقعی دقیق‌تر: als sei، zu و als dass، ohne dass",
+   "titleEN": "Unreal sentences in detail: als sei, als dass, ohne dass",
+   "levels": [
+    "C1"
+   ],
+   "category": "konjunktiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "als sei, als habe",
+     "headingFA": "als sei و als habe",
+     "headingEN": "als sei, als habe",
+     "bodyDE": "In Büchern und Zeitungen steht nach als oft auch der Konjunktiv I: als sei, als habe. Die Bedeutung ist dieselbe wie bei als wäre und als hätte.",
+     "teile": [
+      {
+       "fa": "در متن ادبی و روزنامه به‌جای wäre و hätte:",
+       "en": "In literary and newspaper style instead of wäre and hätte:"
+      },
+      {
+       "de": "Er tat, **als sei** nichts passiert.",
+       "fa": "طوری رفتار کرد که انگار هیچ اتفاقی نیفتاده است.",
+       "en": "He acted as if nothing had happened."
+      },
+      {
+       "de": "Sie lächelte, **als habe** sie es gewusst.",
+       "fa": "طوری لبخند زد که انگار می‌دانسته است.",
+       "en": "She smiled as if she had known."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "zu …, als dass …",
+     "headingFA": "zu و als dass",
+     "headingEN": "Too much for something to happen",
+     "bodyDE": "Der Satz sagt: Es ist so sehr der Fall, dass etwas nicht möglich ist. Nach als dass steht der Konjunktiv II. Der Sinn ist verneint, aber man schreibt kein nicht.",
+     "teile": [
+      {
+       "fa": "معنی جمله منفی است، ولی nicht نمی‌آید:",
+       "en": "The meaning is negative, but there is no nicht:"
+      },
+      {
+       "de": "Es ist **zu** kalt, **als dass** wir draußen sitzen **könnten**.",
+       "fa": "سردتر از آن است که بشود بیرون نشست.",
+       "en": "It is too cold for us to sit outside."
+      },
+      {
+       "de": "Es ist zu kalt, als dass wir draußen nicht sitzen könnten.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "با فاعل یکسان ساده‌تر است:",
+       "en": "With the same subject there is a simpler way:"
+      },
+      {
+       "de": "Ich bin zu müde, **um** noch **zu lesen**.",
+       "fa": "خسته‌تر از آنم که باز هم بخوانم.",
+       "en": "I am too tired to read any more."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "ohne dass und nicht dass",
+     "headingFA": "ohne dass و nicht dass",
+     "headingEN": "ohne dass and nicht dass",
+     "bodyDE": "Nach ohne dass steht oft der Konjunktiv II: Man hat etwas erwartet, aber es ist nicht passiert. Nicht dass ich wüsste ist eine feste Antwort und heißt: Soviel ich weiß, nein.",
+     "teile": [
+      {
+       "fa": "چیزی که انتظار می‌رفت و نشد:",
+       "en": "Something expected that did not happen:"
+      },
+      {
+       "de": "Er ging, **ohne dass** ich ihn **gesehen hätte**.",
+       "fa": "رفت، بدون اینکه من او را ببینم.",
+       "en": "He left without my having seen him."
+      },
+      {
+       "fa": "یک جواب ثابت:",
+       "en": "A fixed answer:"
+      },
+      {
+       "de": "**Nicht dass** ich **wüsste**.",
+       "fa": "تا جایی که می‌دانم نه.",
+       "en": "Not that I know of."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Es war still, als sei die ganze Stadt verlassen.",
+     "meaningFA": "ساکت بود، انگار همه از شهر رفته بودند.",
+     "meaningEN": "It was quiet, as if the whole town had been abandoned."
+    },
+    {
+     "id": "ex-2",
+     "german": "Er sprach, als habe er alles selbst erlebt.",
+     "meaningFA": "طوری حرف می‌زد که انگار همه را خودش تجربه کرده است.",
+     "meaningEN": "He spoke as if he had experienced it all himself."
+    },
+    {
+     "id": "ex-3",
+     "german": "Der Koffer ist zu schwer, als dass ein Kind ihn tragen könnte.",
+     "meaningFA": "چمدان سنگین‌تر از آن است که بچه‌ای بتواند ببرد.",
+     "meaningEN": "The suitcase is too heavy for a child to carry."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie half uns, ohne dass wir sie darum gebeten hätten.",
+     "meaningFA": "بدون اینکه از او خواسته باشیم کمکمان کرد.",
+     "meaningEN": "She helped us without our having asked her."
+    },
+    {
+     "id": "ex-5",
+     "german": "Er ist zu klug, als dass er darauf hereinfallen würde.",
+     "meaningFA": "باهوش‌تر از آن است که گول این را بخورد.",
+     "meaningEN": "He is too clever to fall for that."
+    },
+    {
+     "id": "ex-6",
+     "german": "Es gibt nichts, was ich lieber täte.",
+     "meaningFA": "هیچ کاری نیست که بیشتر از این دوست داشته باشم.",
+     "meaningEN": "There is nothing I would rather do."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Irreale Sätze",
+     "titleFA": "جمله‌های غیرواقعی",
+     "titleEN": "Unreal sentences",
+     "style": "simple",
+     "columns": [
+      "Modus",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "als",
+       "cells": [
+        "Konjunktiv II oder I",
+        "als wäre / als sei er taub"
+       ]
+      },
+      {
+       "rowLabel": "zu …, als dass",
+       "cells": [
+        "Konjunktiv II",
+        "zu jung, als dass er es verstünde"
+       ]
+      },
+      {
+       "rowLabel": "ohne dass",
+       "cells": [
+        "oft Konjunktiv II",
+        "ohne dass es jemand gemerkt hätte"
+       ]
+      },
+      {
+       "rowLabel": "nicht dass",
+       "cells": [
+        "Konjunktiv II",
+        "Nicht dass ich wüsste."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "irreale-vergleichssaetze",
+    "konsekutivsaetze",
+    "konjunktiv-1"
+   ],
+   "exerciseSlugs": [
+    "ex-irreale-saetze-genauer-1",
+    "ex-irreale-saetze-genauer-2",
+    "ex-irreale-saetze-genauer-3",
+    "ex-irreale-saetze-genauer-4",
+    "ex-irreale-saetze-genauer-5",
+    "ex-irreale-saetze-genauer-6",
+    "ex-irreale-saetze-genauer-7",
+    "ex-irreale-saetze-genauer-8"
+   ]
+  },
+  {
+   "id": "konjunktiv-1-genauer",
+   "slug": "konjunktiv-1-genauer",
+   "titleDE": "Es lebe das Brautpaar, man nehme, es sei denn: Konjunktiv I außerhalb der Rede",
+   "titleFA": "کاربرد Konjunktiv I بیرون از نقل قول: آرزو، دستور، ترکیب ثابت",
+   "titleEN": "Konjunktiv I outside reported speech: wishes, instructions, set phrases",
+   "levels": [
+    "C2"
+   ],
+   "category": "konjunktiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Wunsch und Anleitung",
+     "headingFA": "آرزو و دستورالعمل",
+     "headingEN": "Wishes and instructions",
+     "bodyDE": "In feierlichen Wünschen und in alten Rezepten steht der Konjunktiv I für: Es soll so sein. Mit wir ist es ein Vorschlag.",
+     "teile": [
+      {
+       "fa": "آرزوی رسمی:",
+       "en": "A solemn wish:"
+      },
+      {
+       "de": "Es **lebe** das Brautpaar!",
+       "fa": "زنده باد عروس و داماد!",
+       "en": "Long live the bride and groom!"
+      },
+      {
+       "de": "Er **ruhe** in Frieden.",
+       "fa": "روحش شاد.",
+       "en": "May he rest in peace."
+      },
+      {
+       "fa": "دستور پخت به سبک قدیمی:",
+       "en": "An old-fashioned recipe:"
+      },
+      {
+       "de": "Man **nehme** drei Eier und etwas Mehl.",
+       "fa": "سه تخم‌مرغ و کمی آرد بردارید.",
+       "en": "Take three eggs and some flour."
+      },
+      {
+       "fa": "پیشنهاد با wir:",
+       "en": "A suggestion with wir:"
+      },
+      {
+       "de": "**Seien** wir ehrlich.",
+       "fa": "بیایید روراست باشیم.",
+       "en": "Let’s be honest."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Feste Ausdrücke mit sei",
+     "headingFA": "ترکیب‌های ثابت با sei",
+     "headingEN": "Set phrases with sei",
+     "bodyDE": "Diese Ausdrücke lernt man als Ganzes. Nach es sei denn steht meist ein Hauptsatz und es bedeutet: außer wenn.",
+     "teile": [
+      {
+       "fa": "یکجا یاد بگیر:",
+       "en": "Learn them as a whole:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "Gott sei Dank",
+         "fa": "خدا را شکر",
+         "en": "thank God"
+        },
+        {
+         "de": "wie dem auch sei",
+         "fa": "به هر حال",
+         "en": "be that as it may"
+        },
+        {
+         "de": "es sei denn",
+         "fa": "مگر اینکه",
+         "en": "unless"
+        },
+        {
+         "de": "sei es … oder …",
+         "fa": "چه … چه …",
+         "en": "be it … or …"
+        },
+        {
+         "de": "koste es, was es wolle",
+         "fa": "به هر قیمتی",
+         "en": "whatever the cost"
+        }
+       ]
+      },
+      {
+       "de": "**Wie dem auch sei**, wir müssen jetzt los.",
+       "fa": "به هر حال، دیگر باید برویم.",
+       "en": "Be that as it may, we have to go now."
+      },
+      {
+       "de": "Ich komme mit, **es sei denn**, es regnet.",
+       "fa": "می‌آیم، مگر اینکه باران ببارد.",
+       "en": "I’ll come along unless it rains."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Fachtexte: hier sei erwähnt",
+     "headingFA": "متن علمی: hier sei erwähnt",
+     "headingEN": "Academic texts: hier sei erwähnt",
+     "bodyDE": "In wissenschaftlichen Texten führt sei + Partizip II einen Hinweis oder eine Annahme ein. Es klingt sachlicher als ich möchte.",
+     "teile": [
+      {
+       "fa": "به‌جای «می‌خواهم بگویم»:",
+       "en": "Instead of «I would like to say»:"
+      },
+      {
+       "de": "Hier **sei** nur ein Beispiel **genannt**.",
+       "fa": "اینجا فقط یک مثال ذکر می‌شود.",
+       "en": "Let just one example be mentioned here."
+      },
+      {
+       "de": "Gegeben **sei** ein Dreieck.",
+       "fa": "یک مثلث را در نظر بگیرید.",
+       "en": "Let a triangle be given."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "ist, sei oder wäre?",
+     "headingFA": "ist، sei یا wäre؟",
+     "headingEN": "ist, sei or wäre?",
+     "bodyDE": "In der Wiedergabe zeigt der Modus die Haltung. ist ist normal im Gespräch, sei bleibt neutral und distanziert, wäre kann Zweifel zeigen.",
+     "teile": [
+      {
+       "fa": "شکل فعل نظر گوینده را نشان می‌دهد:",
+       "en": "The verb form shows the speaker’s attitude:"
+      },
+      {
+       "de": "Er sagt, er **ist** krank.",
+       "fa": "می‌گوید مریض است.",
+       "en": "He says he is ill.",
+       "analyse": [
+        {
+         "de": "ist",
+         "fa": "گفت‌وگوی عادی",
+         "en": "everyday talk"
+        }
+       ]
+      },
+      {
+       "de": "Er sagt, er **sei** krank.",
+       "fa": "می‌گوید مریض است.",
+       "en": "He says he is ill.",
+       "analyse": [
+        {
+         "de": "sei",
+         "fa": "فقط نقل، بی‌طرف",
+         "en": "just reporting, neutral"
+        }
+       ]
+      },
+      {
+       "de": "Er sagt, er **wäre** krank.",
+       "fa": "می‌گوید مریض است.",
+       "en": "He says he is ill.",
+       "analyse": [
+        {
+         "de": "wäre",
+         "fa": "شاید باور نمی‌کنم",
+         "en": "perhaps I doubt it"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Möge das neue Jahr dir Glück bringen!",
+     "meaningFA": "امیدوارم سال نو برایت خوشبختی بیاورد!",
+     "meaningEN": "May the new year bring you happiness!"
+    },
+    {
+     "id": "ex-2",
+     "german": "Gott sei Dank ist niemand verletzt.",
+     "meaningFA": "خدا را شکر کسی زخمی نشده است.",
+     "meaningEN": "Thank God nobody is hurt."
+    },
+    {
+     "id": "ex-3",
+     "german": "Sie will gewinnen, koste es, was es wolle.",
+     "meaningFA": "می‌خواهد به هر قیمتی برنده شود.",
+     "meaningEN": "She wants to win, whatever the cost."
+    },
+    {
+     "id": "ex-4",
+     "german": "Es sei darauf hingewiesen, dass die Zahlen alt sind.",
+     "meaningFA": "لازم به یادآوری است که این عددها قدیمی‌اند.",
+     "meaningEN": "It should be noted that the figures are old."
+    },
+    {
+     "id": "ex-5",
+     "german": "Er hilft jedem, sei es bei Tag oder bei Nacht.",
+     "meaningFA": "به همه کمک می‌کند، چه روز چه شب.",
+     "meaningEN": "He helps everyone, be it by day or by night."
+    },
+    {
+     "id": "ex-6",
+     "german": "Man lasse den Teig eine Stunde ruhen.",
+     "meaningFA": "خمیر را یک ساعت استراحت بدهید.",
+     "meaningEN": "Let the dough rest for an hour."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Konjunktiv I ohne indirekte Rede",
+     "titleFA": "کاربردهای دیگر Konjunktiv I",
+     "titleEN": "Other uses of the Konjunktiv I",
+     "style": "simple",
+     "columns": [
+      "Beispiel",
+      "heute eher"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Wunsch",
+       "cells": [
+        "Möge es gelingen!",
+        "Hoffentlich gelingt es!"
+       ]
+      },
+      {
+       "rowLabel": "Rezept",
+       "cells": [
+        "Man nehme Salz.",
+        "Nehmen Sie Salz."
+       ]
+      },
+      {
+       "rowLabel": "Vorschlag",
+       "cells": [
+        "Gehen wir!",
+        "Lass uns gehen!"
+       ]
+      },
+      {
+       "rowLabel": "Fachtext",
+       "cells": [
+        "Es sei erwähnt, dass …",
+        "Ich möchte erwähnen, dass …"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "konjunktiv-1",
+    "falls-sofern-sonst",
+    "irreale-saetze-genauer"
+   ],
+   "exerciseSlugs": [
+    "ex-konjunktiv-1-genauer-1",
+    "ex-konjunktiv-1-genauer-2",
+    "ex-konjunktiv-1-genauer-3",
+    "ex-konjunktiv-1-genauer-4",
+    "ex-konjunktiv-1-genauer-5",
+    "ex-konjunktiv-1-genauer-6",
+    "ex-konjunktiv-1-genauer-7",
+    "ex-konjunktiv-1-genauer-8"
+   ]
   }
  ],
  "exercises": [
@@ -2279,6 +3340,117 @@
     {
      "fa": "در افعال وجهی در Konjunktiv II Perfekt، مصدر در انتها می‌آید.",
      "en": "With modal verbs in the past Konjunktiv II, the infinitive goes at the end."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-vergangenheit-5",
+   "lessonSlug": "konjunktiv-2-vergangenheit",
+   "type": "multipleChoice",
+   "promptDE": "Ohne Stau ___ wir pünktlich angekommen.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: اگر ترافیک نبود، سر وقت می‌رسیدیم)",
+   "promptEN": "Which option is correct? (Meaning: Without the traffic jam we would have arrived on time)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hätten",
+     "würden",
+     "wären",
+     "waren"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ohne Stau wären wir pünktlich angekommen.",
+   "erklaerung": [
+    {
+     "de": "Ohne Stau wären wir pünktlich angekommen.",
+     "fa": "اگر ترافیک نبود، سر وقت می‌رسیدیم.",
+     "en": "Without the traffic jam we would have arrived on time."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-vergangenheit-6",
+   "lessonSlug": "konjunktiv-2-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv II.",
+   "promptFA": "شکل Konjunktiv II را کامل کن. (معنی: اگر باران نباریده بود، به کوه‌پیمایی می‌رفتیم)",
+   "promptEN": "Complete with the Konjunktiv II form. (Meaning: If it hadn’t rained, we would have gone hiking)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn es nicht geregnet ___, wären wir gewandert.",
+    "correctAnswer": "hätte",
+    "alternatives": [
+     "wäre",
+     "hatte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wenn es nicht geregnet hätte, wären wir gewandert.",
+   "erklaerung": [
+    {
+     "de": "Wenn es nicht geregnet hätte, wären wir gewandert.",
+     "fa": "اگر باران نباریده بود، به کوه‌پیمایی می‌رفتیم.",
+     "en": "If it hadn’t rained, we would have gone hiking."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-vergangenheit-7",
+   "lessonSlug": "konjunktiv-2-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe dich nicht gesehen. Ich habe dich nicht gegrüßt.",
+    "instructionDE": "Schreib einen irrealen Bedingungssatz. Beginne mit 'Wenn ich dich gesehen'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی شرطی غیرواقعی بنویس. با «Wenn ich dich gesehen» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write an unreal conditional sentence. Start with 'Wenn ich dich gesehen'. Write the whole sentence.",
+    "correctAnswer": "Wenn ich dich gesehen hätte, hätte ich dich gegrüßt."
+   },
+   "explanationAfterAnswerDE": "Wenn ich dich gesehen hätte, hätte ich dich gegrüßt.",
+   "erklaerung": [
+    {
+     "de": "Wenn ich dich gesehen hätte, hätte ich dich gegrüßt.",
+     "fa": "اگر تو را دیده بودم، سلام می‌کردم.",
+     "en": "If I had seen you, I would have said hello."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-vergangenheit-8",
+   "lessonSlug": "konjunktiv-2-vergangenheit",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "er kam",
+      "right": "er wäre gekommen"
+     },
+     {
+      "left": "er fragte",
+      "right": "er hätte gefragt"
+     },
+     {
+      "left": "er ist geblieben",
+      "right": "er wäre geblieben"
+     },
+     {
+      "left": "er hat bezahlt",
+      "right": "er hätte bezahlt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "er kam – er wäre gekommen · er fragte – er hätte gefragt · er ist geblieben – er wäre geblieben · er hat bezahlt – er hätte bezahlt",
+   "erklaerung": [
+    {
+     "fa": "فعل کمکی همان فعل کمکی Perfekt است.",
+     "en": "The auxiliary is the same as in the Perfekt."
     }
    ]
   },
@@ -3009,6 +4181,117 @@
    ]
   },
   {
+   "id": "ex-irreale-vergleichssaetze-5",
+   "lessonSlug": "irreale-vergleichssaetze",
+   "type": "multipleChoice",
+   "promptDE": "Du siehst aus, als ___ du ein Gespenst gesehen.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: طوری به نظر می‌رسی که انگار روح دیده‌ای)",
+   "promptEN": "Which option is correct? (Meaning: You look as if you had seen a ghost)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hast",
+     "wärst",
+     "hättest",
+     "würdest"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Du siehst aus, als hättest du ein Gespenst gesehen.",
+   "erklaerung": [
+    {
+     "de": "Du siehst aus, als hättest du ein Gespenst gesehen.",
+     "fa": "طوری به نظر می‌رسی که انگار روح دیده‌ای.",
+     "en": "You look as if you had seen a ghost."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-vergleichssaetze-6",
+   "lessonSlug": "irreale-vergleichssaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv II.",
+   "promptFA": "شکل Konjunktiv II را کامل کن. (معنی: انگار کسی دارد گریه می‌کند)",
+   "promptEN": "Complete with the Konjunktiv II form. (Meaning: It sounds as if someone were crying)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es klingt, als ___ jemand weinen.",
+    "correctAnswer": "würde",
+    "alternatives": [
+     "wäre",
+     "hätte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es klingt, als würde jemand weinen.",
+   "erklaerung": [
+    {
+     "de": "Es klingt, als würde jemand weinen.",
+     "fa": "انگار کسی دارد گریه می‌کند.",
+     "en": "It sounds as if someone were crying."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-vergleichssaetze-7",
+   "lessonSlug": "irreale-vergleichssaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie ist nicht meine Chefin.",
+    "instructionDE": "Beginne mit 'Sie benimmt sich, als wäre'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Sie benimmt sich, als wäre» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Sie benimmt sich, als wäre'. Write the whole sentence.",
+    "correctAnswer": "Sie benimmt sich, als wäre sie meine Chefin."
+   },
+   "explanationAfterAnswerDE": "Sie benimmt sich, als wäre sie meine Chefin.",
+   "erklaerung": [
+    {
+     "de": "Sie benimmt sich, als wäre sie meine Chefin.",
+     "fa": "طوری رفتار می‌کند که انگار رئیس من است.",
+     "en": "She behaves as if she were my boss."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-vergleichssaetze-8",
+   "lessonSlug": "irreale-vergleichssaetze",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er ist arm, aber",
+      "right": "er lebt, als wäre er reich."
+     },
+     {
+      "left": "Er hat Hunger, aber",
+      "right": "er tut, als wäre er satt."
+     },
+     {
+      "left": "Sie kennt mich, aber",
+      "right": "sie tut, als hätte sie mich nie gesehen."
+     },
+     {
+      "left": "Ich habe geschlafen, aber",
+      "right": "ich fühle mich, als wäre ich wach gewesen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Er ist arm, aber – er lebt, als wäre er reich. · Er hat Hunger, aber – er tut, als wäre er satt. · Sie kennt mich, aber – sie tut, als hätte sie mich nie gesehen. · Ich habe geschlafen, aber – ich fühle mich, als wäre ich wach gewesen.",
+   "erklaerung": [
+    {
+     "fa": "قسمت اول واقعیت است و قسمت دوم ظاهر.",
+     "en": "The first part is the reality, the second the appearance."
+    }
+   ]
+  },
+  {
    "id": "ex-k1-1",
    "lessonSlug": "konjunktiv-1",
    "type": "multipleChoice",
@@ -3109,6 +4392,111 @@
     {
      "fa": "Konjunktiv I نقل قول مستقیم را به شکل گزارش‌شده تبدیل می‌کند.",
      "en": "Konjunktiv I converts direct speech into a reported form."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-5",
+   "lessonSlug": "konjunktiv-1",
+   "type": "multipleChoice",
+   "promptDE": "Er sagte, er ___ gestern krank gewesen.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: گفت دیروز مریض بوده است)",
+   "promptEN": "Which option is correct? (Meaning: He said he had been ill yesterday)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "habe",
+     "sei",
+     "werde",
+     "ist"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Er sagte, er sei gestern krank gewesen.",
+   "erklaerung": [
+    {
+     "de": "Er sagte, er sei gestern krank gewesen.",
+     "fa": "گفت دیروز مریض بوده است.",
+     "en": "He said he had been ill yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-6",
+   "lessonSlug": "konjunktiv-1",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv I.",
+   "promptFA": "شکل Konjunktiv I را کامل کن. (معنی: معلم از او پرسید همه چیز را فهمیده یا نه)",
+   "promptEN": "Complete with the Konjunktiv I form. (Meaning: The teacher asked him whether he had understood everything)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Lehrer fragte ihn, ob er alles verstanden ___.",
+    "correctAnswer": "habe",
+    "alternatives": [
+     "hat",
+     "sei"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Lehrer fragte ihn, ob er alles verstanden habe.",
+   "erklaerung": [
+    {
+     "de": "Der Lehrer fragte ihn, ob er alles verstanden habe.",
+     "fa": "معلم از او پرسید همه چیز را فهمیده یا نه.",
+     "en": "The teacher asked him whether he had understood everything."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-7",
+   "lessonSlug": "konjunktiv-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er sagte: „Ich kam zu spät.“",
+    "instructionDE": "Schreib die indirekte Rede im Konjunktiv I. Beginne mit 'Er sagte, er'. Schreib den ganzen Satz.",
+    "instructionFA": "نقل قول را با Konjunktiv I بنویس. با «Er sagte, er» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the reported speech in the Konjunktiv I. Start with 'Er sagte, er'. Write the whole sentence.",
+    "correctAnswer": "Er sagte, er sei zu spät gekommen."
+   },
+   "explanationAfterAnswerDE": "Er sagte, er sei zu spät gekommen.",
+   "erklaerung": [
+    {
+     "de": "Er sagte, er sei zu spät gekommen.",
+     "fa": "گفت دیر رسیده است.",
+     "en": "He said he had come too late."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-8",
+   "lessonSlug": "konjunktiv-1",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: خانم دکتر گفت در رختخواب بماند)",
+   "promptEN": "Form a correct sentence. (Meaning: The doctor said he should stay in bed)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "im",
+     "Bett",
+     "sagte",
+     "er",
+     "bleiben",
+     "solle",
+     "Die",
+     "Ärztin"
+    ],
+    "correctSentence": "Die Ärztin sagte, er solle im Bett bleiben."
+   },
+   "explanationAfterAnswerDE": "Die Ärztin sagte, er solle im Bett bleiben.",
+   "erklaerung": [
+    {
+     "de": "Die Ärztin sagte, er solle im Bett bleiben.",
+     "fa": "خانم دکتر گفت در رختخواب بماند.",
+     "en": "The doctor said he should stay in bed."
     }
    ]
   },
@@ -3755,6 +5143,654 @@
      "de": "Hätte ich das gewusst, wäre ich nicht gekommen.",
      "fa": "اگر این را می‌دانستم، نمی‌آمدم.",
      "en": "If I had known that, I would not have come."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-passiv-1",
+   "lessonSlug": "konjunktiv-2-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Mit Helm ___ er nicht verletzt worden.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: اگر کلاه ایمنی داشت، زخمی نمی‌شد)",
+   "promptEN": "Which option is correct? (Meaning: With a helmet he would not have been injured)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hätte",
+     "wäre",
+     "würde",
+     "war"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Mit Helm wäre er nicht verletzt worden.",
+   "erklaerung": [
+    {
+     "de": "Mit Helm wäre er nicht verletzt worden.",
+     "fa": "اگر کلاه ایمنی داشت، زخمی نمی‌شد.",
+     "en": "With a helmet he would not have been injured."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-passiv-2",
+   "lessonSlug": "konjunktiv-2-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Der Brief hätte gestern abgeschickt ___.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: نامه باید دیروز فرستاده می‌شد)",
+   "promptEN": "Which option is correct? (Meaning: The letter should have been sent yesterday)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "müssen werden",
+     "worden müssen",
+     "werden müssen",
+     "gemusst werden"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der Brief hätte gestern abgeschickt werden müssen.",
+   "erklaerung": [
+    {
+     "de": "Der Brief hätte gestern abgeschickt werden müssen.",
+     "fa": "نامه باید دیروز فرستاده می‌شد.",
+     "en": "The letter should have been sent yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-passiv-3",
+   "lessonSlug": "konjunktiv-2-passiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: اگر اتفاقی می‌افتاد، فوراً به پدر و مادر خبر می‌دادند)",
+   "promptEN": "Complete with the correct form. (Meaning: If anything happened, the parents would be informed at once)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn etwas passierte, würden die Eltern sofort ___. (informieren)",
+    "correctAnswer": "informiert",
+    "alternatives": [
+     "informieren",
+     "informierten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wenn etwas passierte, würden die Eltern sofort informiert.",
+   "erklaerung": [
+    {
+     "de": "Wenn etwas passierte, würden die Eltern sofort informiert.",
+     "fa": "اگر اتفاقی می‌افتاد، فوراً به پدر و مادر خبر می‌دادند.",
+     "en": "If anything happened, the parents would be informed at once."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-passiv-4",
+   "lessonSlug": "konjunktiv-2-passiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: بدون کمک، خانه هیچ‌وقت تمام نمی‌شد)",
+   "promptEN": "Complete with the correct form. (Meaning: Without help the house would never have been finished)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne Hilfe wäre das Haus nie fertig gebaut ___.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne Hilfe wäre das Haus nie fertig gebaut worden.",
+   "erklaerung": [
+    {
+     "de": "Ohne Hilfe wäre das Haus nie fertig gebaut worden.",
+     "fa": "بدون کمک، خانه هیچ‌وقت تمام نمی‌شد.",
+     "en": "Without help the house would never have been finished."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-passiv-5",
+   "lessonSlug": "konjunktiv-2-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hätte ihn fast übersehen.",
+    "instructionDE": "Setze den Satz ins Passiv. Beginne mit 'Er'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. با «Er» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive. Start with 'Er'. Write the whole sentence.",
+    "correctAnswer": "Er wäre fast übersehen worden."
+   },
+   "explanationAfterAnswerDE": "Er wäre fast übersehen worden.",
+   "erklaerung": [
+    {
+     "de": "Er wäre fast übersehen worden.",
+     "fa": "نزدیک بود او را نبینند.",
+     "en": "He was almost overlooked."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-passiv-6",
+   "lessonSlug": "konjunktiv-2-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man könnte den Termin verschieben.",
+    "instructionDE": "Setze den Satz ins Passiv. Beginne mit 'Der Termin'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. با «Der Termin» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive. Start with 'Der Termin'. Write the whole sentence.",
+    "correctAnswer": "Der Termin könnte verschoben werden."
+   },
+   "explanationAfterAnswerDE": "Der Termin könnte verschoben werden.",
+   "erklaerung": [
+    {
+     "de": "Der Termin könnte verschoben werden.",
+     "fa": "می‌شود قرار را عقب انداخت.",
+     "en": "The appointment could be postponed."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-passiv-7",
+   "lessonSlug": "konjunktiv-2-passiv",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "man würde es machen",
+      "right": "es würde gemacht"
+     },
+     {
+      "left": "man hätte es gemacht",
+      "right": "es wäre gemacht worden"
+     },
+     {
+      "left": "man müsste es machen",
+      "right": "es müsste gemacht werden"
+     },
+     {
+      "left": "man hätte es machen müssen",
+      "right": "es hätte gemacht werden müssen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "man würde es machen – es würde gemacht · man hätte es gemacht – es wäre gemacht worden · man müsste es machen – es müsste gemacht werden · man hätte es machen müssen – es hätte gemacht werden müssen",
+   "erklaerung": [
+    {
+     "fa": "هر جمله‌ی معلوم با مجهول خودش.",
+     "en": "Each active form with its passive."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-passiv-8",
+   "lessonSlug": "konjunktiv-2-passiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: به‌راحتی می‌شد جلوی این تصادف را گرفت)",
+   "promptEN": "Form a correct sentence. (Meaning: The accident could easily have been prevented)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "hätte",
+     "werden",
+     "Unfall",
+     "können",
+     "Der",
+     "leicht",
+     "verhindert"
+    ],
+    "correctSentence": "Der Unfall hätte leicht verhindert werden können."
+   },
+   "explanationAfterAnswerDE": "Der Unfall hätte leicht verhindert werden können.",
+   "erklaerung": [
+    {
+     "de": "Der Unfall hätte leicht verhindert werden können.",
+     "fa": "به‌راحتی می‌شد جلوی این تصادف را گرفت.",
+     "en": "The accident could easily have been prevented."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-saetze-genauer-1",
+   "lessonSlug": "irreale-saetze-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Sie nickte, als ___ sie alles verstanden.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: طوری سر تکان داد که انگار همه چیز را فهمیده است)",
+   "promptEN": "Which option is correct? (Meaning: She nodded as if she had understood everything)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "habe",
+     "sei",
+     "ist",
+     "würde"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Sie nickte, als habe sie alles verstanden.",
+   "erklaerung": [
+    {
+     "de": "Sie nickte, als habe sie alles verstanden.",
+     "fa": "طوری سر تکان داد که انگار همه چیز را فهمیده است.",
+     "en": "She nodded as if she had understood everything."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-saetze-genauer-2",
+   "lessonSlug": "irreale-saetze-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Das Angebot ist zu gut, ___ man es ablehnen könnte.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: این پیشنهاد بهتر از آن است که بشود ردش کرد)",
+   "promptEN": "Which option is correct? (Meaning: The offer is too good to refuse)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "als dass",
+     "ohne dass",
+     "so dass",
+     "damit"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das Angebot ist zu gut, als dass man es ablehnen könnte.",
+   "erklaerung": [
+    {
+     "de": "Das Angebot ist zu gut, als dass man es ablehnen könnte.",
+     "fa": "این پیشنهاد بهتر از آن است که بشود ردش کرد.",
+     "en": "The offer is too good to refuse."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-saetze-genauer-3",
+   "lessonSlug": "irreale-saetze-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv I.",
+   "promptFA": "شکل Konjunktiv I را کامل کن. (معنی: طوری رفتار کرد که انگار تنها در اتاق است)",
+   "promptEN": "Complete with the Konjunktiv I form. (Meaning: He acted as if he were alone in the room)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er tat, als ___ er allein im Raum.",
+    "correctAnswer": "sei",
+    "alternatives": [
+     "habe",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er tat, als sei er allein im Raum.",
+   "erklaerung": [
+    {
+     "de": "Er tat, als sei er allein im Raum.",
+     "fa": "طوری رفتار کرد که انگار تنها در اتاق است.",
+     "en": "He acted as if he were alone in the room."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-saetze-genauer-4",
+   "lessonSlug": "irreale-saetze-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv II.",
+   "promptFA": "شکل Konjunktiv II را کامل کن. (معنی: کسی زنگ زده؟ – تا جایی که می‌دانم نه)",
+   "promptEN": "Complete with the Konjunktiv II form. (Meaning: Did anyone call? – Not that I know of)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hat jemand angerufen? – Nicht dass ich ___.",
+    "correctAnswer": "wüsste",
+    "alternatives": [
+     "weiß",
+     "wusste"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hat jemand angerufen? – Nicht dass ich wüsste.",
+   "erklaerung": [
+    {
+     "de": "Hat jemand angerufen? – Nicht dass ich wüsste.",
+     "fa": "کسی زنگ زده؟ – تا جایی که می‌دانم نه.",
+     "en": "Did anyone call? – Not that I know of."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-saetze-genauer-5",
+   "lessonSlug": "irreale-saetze-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Wasser ist so kalt, dass man nicht baden kann.",
+    "instructionDE": "Schreib den Satz mit 'zu …, als dass'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با «zu» و «als dass» بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with 'zu' and 'als dass'. Write the whole sentence.",
+    "correctAnswer": "Das Wasser ist zu kalt, als dass man baden könnte."
+   },
+   "explanationAfterAnswerDE": "Das Wasser ist zu kalt, als dass man baden könnte.",
+   "erklaerung": [
+    {
+     "de": "Das Wasser ist zu kalt, als dass man baden könnte.",
+     "fa": "آب سردتر از آن است که بشود آب‌تنی کرد.",
+     "en": "The water is too cold to swim in."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-saetze-genauer-6",
+   "lessonSlug": "irreale-saetze-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er tat, als wäre er krank.",
+    "instructionDE": "Schreib den Satz mit dem Konjunktiv I. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با Konjunktiv I بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with the Konjunktiv I. Write the whole sentence.",
+    "correctAnswer": "Er tat, als sei er krank."
+   },
+   "explanationAfterAnswerDE": "Er tat, als sei er krank.",
+   "erklaerung": [
+    {
+     "de": "Er tat, als sei er krank.",
+     "fa": "وانمود کرد که مریض است.",
+     "en": "He pretended to be ill."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-saetze-genauer-7",
+   "lessonSlug": "irreale-saetze-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich bin zu müde, als dass",
+      "right": "ich noch lesen könnte."
+     },
+     {
+      "left": "Nicht dass",
+      "right": "ich wüsste."
+     },
+     {
+      "left": "Er tat, als",
+      "right": "sei er taub."
+     },
+     {
+      "left": "Es gibt nichts, was",
+      "right": "ich lieber täte."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich bin zu müde, als dass – ich noch lesen könnte. · Nicht dass – ich wüsste. · Er tat, als – sei er taub. · Es gibt nichts, was – ich lieber täte.",
+   "erklaerung": [
+    {
+     "fa": "هر شروع ادامه‌ی خودش را دارد.",
+     "en": "Each beginning has its own continuation."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-saetze-genauer-8",
+   "lessonSlug": "irreale-saetze-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: ناپدید شد، بدون اینکه کسی متوجه چیزی بشود)",
+   "promptEN": "Form a correct sentence. (Meaning: He disappeared without anyone noticing anything)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "hätte",
+     "verschwand",
+     "jemand",
+     "bemerkt",
+     "dass",
+     "etwas",
+     "Er",
+     "ohne"
+    ],
+    "correctSentence": "Er verschwand, ohne dass jemand etwas bemerkt hätte."
+   },
+   "explanationAfterAnswerDE": "Er verschwand, ohne dass jemand etwas bemerkt hätte.",
+   "erklaerung": [
+    {
+     "de": "Er verschwand, ohne dass jemand etwas bemerkt hätte.",
+     "fa": "ناپدید شد، بدون اینکه کسی متوجه چیزی بشود.",
+     "en": "He disappeared without anyone noticing anything."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-1",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Es ___ die Freiheit!",
+   "promptFA": "کدام گزینه درست است؟ (معنی: زنده باد آزادی!)",
+   "promptEN": "Which option is correct? (Meaning: Long live freedom!)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "lebt",
+     "lebe",
+     "lebte",
+     "leben"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Es lebe die Freiheit!",
+   "erklaerung": [
+    {
+     "de": "Es lebe die Freiheit!",
+     "fa": "زنده باد آزادی!",
+     "en": "Long live freedom!"
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-2",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Wie dem auch ___, wir fahren morgen.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: به هر حال، فردا می‌رویم)",
+   "promptEN": "Which option is correct? (Meaning: Be that as it may, we are leaving tomorrow)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ist",
+     "wäre",
+     "war",
+     "sei"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Wie dem auch sei, wir fahren morgen.",
+   "erklaerung": [
+    {
+     "de": "Wie dem auch sei, wir fahren morgen.",
+     "fa": "به هر حال، فردا می‌رویم.",
+     "en": "Be that as it may, we are leaving tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-3",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv I.",
+   "promptFA": "شکل Konjunktiv I را کامل کن. (معنی: دو تخم‌مرغ و کمی شکر بردارید)",
+   "promptEN": "Complete with the Konjunktiv I form. (Meaning: Take two eggs and some sugar)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Man ___ zwei Eier und etwas Zucker. (nehmen)",
+    "correctAnswer": "nehme",
+    "alternatives": [
+     "nimmt",
+     "nähme"
+    ]
+   },
+   "explanationAfterAnswerDE": "Man nehme zwei Eier und etwas Zucker.",
+   "erklaerung": [
+    {
+     "de": "Man nehme zwei Eier und etwas Zucker.",
+     "fa": "دو تخم‌مرغ و کمی شکر بردارید.",
+     "en": "Take two eggs and some sugar."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-4",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Wort.",
+   "promptFA": "کلمه‌ی درست را کامل کن. (معنی: در خانه می‌مانم، مگر اینکه به من احتیاج داشته باشی)",
+   "promptEN": "Complete with the correct word. (Meaning: I’m staying at home unless you need me)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bleibe zu Hause, es sei ___, du brauchst mich.",
+    "correctAnswer": "denn",
+    "alternatives": [
+     "dann",
+     "wenn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich bleibe zu Hause, es sei denn, du brauchst mich.",
+   "erklaerung": [
+    {
+     "de": "Ich bleibe zu Hause, es sei denn, du brauchst mich.",
+     "fa": "در خانه می‌مانم، مگر اینکه به من احتیاج داشته باشی.",
+     "en": "I’m staying at home unless you need me."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-5",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich möchte hier nur ein Beispiel nennen.",
+    "instructionDE": "Beginne mit 'Hier sei'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Hier sei» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Hier sei'. Write the whole sentence.",
+    "correctAnswer": "Hier sei nur ein Beispiel genannt."
+   },
+   "explanationAfterAnswerDE": "Hier sei nur ein Beispiel genannt.",
+   "erklaerung": [
+    {
+     "de": "Hier sei nur ein Beispiel genannt.",
+     "fa": "اینجا فقط یک مثال ذکر می‌شود.",
+     "en": "Let just one example be mentioned here."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-6",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir wollen ehrlich sein.",
+    "instructionDE": "Schreib den Vorschlag im Konjunktiv I. Beginne mit 'Seien'. Schreib den ganzen Satz.",
+    "instructionFA": "این پیشنهاد را با Konjunktiv I بنویس. با «Seien» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the suggestion in the Konjunktiv I. Start with 'Seien'. Write the whole sentence.",
+    "correctAnswer": "Seien wir ehrlich."
+   },
+   "explanationAfterAnswerDE": "Seien wir ehrlich.",
+   "erklaerung": [
+    {
+     "de": "Seien wir ehrlich.",
+     "fa": "بیایید روراست باشیم.",
+     "en": "Let’s be honest."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-7",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Gott sei",
+      "right": "Dank"
+     },
+     {
+      "left": "es sei",
+      "right": "denn"
+     },
+     {
+      "left": "koste es,",
+      "right": "was es wolle"
+     },
+     {
+      "left": "wie dem",
+      "right": "auch sei"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Gott sei – Dank · es sei – denn · koste es, – was es wolle · wie dem – auch sei",
+   "erklaerung": [
+    {
+     "fa": "هر ترکیب یک واحد ثابت است.",
+     "en": "Each phrase is a fixed unit."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-8",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: می‌آید، مگر اینکه مریض باشد)",
+   "promptEN": "Form a correct sentence. (Meaning: She is coming along unless she is ill)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sei",
+     "mit",
+     "denn",
+     "es",
+     "ist",
+     "Sie",
+     "krank",
+     "sie",
+     "kommt"
+    ],
+    "correctSentence": "Sie kommt mit, es sei denn, sie ist krank."
+   },
+   "explanationAfterAnswerDE": "Sie kommt mit, es sei denn, sie ist krank.",
+   "erklaerung": [
+    {
+     "de": "Sie kommt mit, es sei denn, sie ist krank.",
+     "fa": "می‌آید، مگر اینکه مریض باشد.",
+     "en": "She is coming along unless she is ill."
     }
    ]
   }

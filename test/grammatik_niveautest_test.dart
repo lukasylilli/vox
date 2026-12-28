@@ -149,7 +149,7 @@ void main() {
       // Goethe B2 (40), ÖSD B2 (38), ÖSD C1 (47) und 1010 (62), 2026-12-26;
       // seit 2026-12-27 mit mindestens 8 geschriebenen Übungen je Lektion.
       expect(groesse, {
-        'A1': 214, 'A2': 578, 'B1': 785, 'B2': 1034, 'C1': 446, 'C2': 9,
+        'A1': 214, 'A2': 578, 'B1': 785, 'B2': 1049, 'C1': 464, 'C2': 12,
       });
       expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 214,
           reason: 'Kleinschreibung aus der Route');
@@ -181,7 +181,7 @@ void main() {
       expect(eins.map((u) => u.schluessel).toList(),
           isNot(zwei.map((u) => u.schluessel).toList()));
       final c2 = niveauTest.ziehe(niveauTest.vorrat('C2', lektionen, uebungen), Random(1));
-      expect(c2.length, 9);
+      expect(c2.length, 10);
     });
   });
 
@@ -236,7 +236,7 @@ void main() {
       await tester.pump();
       expect(find.text('Level test C2'), findsOneWidget);
       expect(find.text('Level test X9'), findsNothing);
-      expect(find.text('9 random questions from the C2 lessons — pass mark 70%'),
+      expect(find.text('10 random questions from the C2 lessons — pass mark 70%'),
           findsOneWidget);
     });
   });

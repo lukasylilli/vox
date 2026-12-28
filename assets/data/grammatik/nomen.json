@@ -3355,8 +3355,7 @@
    "titleFA": "اسم‌سازی از فعل و صفت",
    "titleEN": "Nominalization",
    "levels": [
-    "B2",
-    "C1"
+    "B2"
    ],
    "category": "nomen",
    "parentSlug": null,
@@ -3399,6 +3398,128 @@
        "de": "Die **Bearbeitung** dauert zwei Wochen.",
        "fa": "رسیدگی دو هفته طول می‌کشد.",
        "en": "Processing takes two weeks."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Die Endung zeigt den Artikel",
+     "headingFA": "پایانه آرتیکل را نشان می‌دهد",
+     "headingEN": "The ending shows the article",
+     "bodyDE": "-ung, -heit, -keit, -ion, -tät und -schaft sind immer feminin. Der Infinitiv als Nomen ist immer neutral. Nomen nur aus dem Verbstamm sind meistens maskulin.",
+     "teile": [
+      {
+       "fa": "سه گروه:",
+       "en": "Three groups:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Prüfung · die Freiheit · die Diskussion",
+         "fa": "همیشه die",
+         "en": "always die"
+        },
+        {
+         "de": "das Essen · das Rauchen",
+         "fa": "مصدر: همیشه das",
+         "en": "infinitive: always das"
+        },
+        {
+         "de": "der Anfang · der Besuch · der Kauf",
+         "fa": "فقط ریشه: بیشتر der",
+         "en": "stem only: mostly der"
+        }
+       ]
+      },
+      {
+       "de": "**Das Rauchen** ist hier verboten.",
+       "fa": "سیگار کشیدن اینجا ممنوع است.",
+       "en": "Smoking is forbidden here."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "-heit oder -keit?",
+     "headingFA": "-heit یا -keit؟",
+     "headingEN": "-heit or -keit?",
+     "bodyDE": "Nach -ig, -lich, -sam und -bar steht -keit. Nach kurzen Adjektiven steht meistens -heit.",
+     "teile": [
+      {
+       "fa": "بعد از -ig، -lich، -sam و -bar همیشه -keit:",
+       "en": "After -ig, -lich, -sam and -bar always -keit:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "pünktlich · die Pünktlichkeit",
+         "fa": "وقت‌شناسی",
+         "en": "punctuality"
+        },
+        {
+         "de": "einsam · die Einsamkeit",
+         "fa": "تنهایی",
+         "en": "loneliness"
+        },
+        {
+         "de": "frei · die Freiheit",
+         "fa": "آزادی",
+         "en": "freedom"
+        },
+        {
+         "de": "gesund · die Gesundheit",
+         "fa": "سلامتی",
+         "en": "health"
+        }
+       ]
+      },
+      {
+       "de": "**Pünktlichkeit** ist hier sehr wichtig.",
+       "fa": "وقت‌شناسی اینجا خیلی مهم است.",
+       "en": "Punctuality is very important here."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "beim, zum, vor dem",
+     "headingFA": "beim، zum، vor dem",
+     "headingEN": "beim, zum, vor dem",
+     "bodyDE": "Mit einer Präposition ersetzt der Infinitiv als Nomen einen Nebensatz: beim = während, zum = um zu. Das Nomen schreibt man groß.",
+     "teile": [
+      {
+       "fa": "یک عبارت کوتاه به‌جای جمله‌ی فرعی:",
+       "en": "A short phrase instead of a subordinate clause:"
+      },
+      {
+       "de": "**Beim Essen** spricht er nicht.",
+       "fa": "موقع غذا خوردن حرف نمی‌زند.",
+       "en": "He doesn’t talk while eating.",
+       "analyse": [
+        {
+         "de": "beim",
+         "fa": "هم‌زمان",
+         "en": "at the same time"
+        }
+       ]
+      },
+      {
+       "de": "**Zum Lesen** brauche ich eine Brille.",
+       "fa": "برای خواندن عینک لازم دارم.",
+       "en": "I need glasses for reading.",
+       "analyse": [
+        {
+         "de": "zum",
+         "fa": "هدف",
+         "en": "purpose"
+        }
+       ]
+      },
+      {
+       "de": "Beim essen spricht er nicht.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -3448,15 +3569,76 @@
      "meaningEN": "The friendliness of the staff was impressive."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vom Verb und Adjektiv zum Nomen",
+     "titleFA": "از فعل و صفت به اسم",
+     "titleEN": "From verb and adjective to noun",
+     "style": "simple",
+     "columns": [
+      "Nomen",
+      "Artikel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "wohnen",
+       "cells": [
+        "Wohnung",
+        "die"
+       ]
+      },
+      {
+       "rowLabel": "lachen",
+       "cells": [
+        "Lachen",
+        "das"
+       ]
+      },
+      {
+       "rowLabel": "beginnen",
+       "cells": [
+        "Beginn",
+        "der"
+       ]
+      },
+      {
+       "rowLabel": "krank",
+       "cells": [
+        "Krankheit",
+        "die"
+       ]
+      },
+      {
+       "rowLabel": "möglich",
+       "cells": [
+        "Möglichkeit",
+        "die"
+       ]
+      },
+      {
+       "rowLabel": "diskutieren",
+       "cells": [
+        "Diskussion",
+        "die"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "nominalstil-umformen",
     "genusbestimmung"
    ],
    "exerciseSlugs": [
     "ex-nomin-1",
     "ex-nomin-2",
     "ex-nomin-3",
-    "ex-nomin-4"
+    "ex-nomin-4",
+    "ex-nominalisierung-5",
+    "ex-nominalisierung-6",
+    "ex-nominalisierung-7",
+    "ex-nominalisierung-8"
    ]
   },
   {
@@ -4489,6 +4671,231 @@
     "ex-adjektive-als-nomen-genauer-6",
     "ex-adjektive-als-nomen-genauer-7",
     "ex-adjektive-als-nomen-genauer-8"
+   ]
+  },
+  {
+   "id": "nominalstil-umformen",
+   "slug": "nominalstil-umformen",
+   "titleDE": "Vom Satz zum Nomen und zurück: der Nominalstil",
+   "titleFA": "تبدیل جمله به عبارت اسمی و برعکس (Nominalstil)",
+   "titleEN": "From sentence to noun phrase and back (nominal style)",
+   "levels": [
+    "C1"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Subjekt und Objekt werden Genitiv",
+     "headingFA": "فاعل و مفعول Genitiv می‌شوند",
+     "headingEN": "Subject and object become genitive",
+     "bodyDE": "Das Verb wird zum Nomen. Das Subjekt eines Verbs ohne Objekt oder der Akkusativ steht danach im Genitiv.",
+     "teile": [
+      {
+       "fa": "فاعل Genitiv می‌شود:",
+       "en": "The subject becomes genitive:"
+      },
+      {
+       "de": "Die Preise **steigen**.",
+       "fa": "قیمت‌ها بالا می‌رود.",
+       "en": "Prices are rising."
+      },
+      {
+       "de": "**Der Anstieg der Preise** macht vielen Sorgen.",
+       "fa": "بالا رفتن قیمت‌ها خیلی‌ها را نگران کرده است.",
+       "en": "The rise in prices worries many people."
+      },
+      {
+       "fa": "مفعول هم Genitiv می‌شود:",
+       "en": "The object becomes genitive too:"
+      },
+      {
+       "de": "Man **renoviert** die Schule.",
+       "fa": "مدرسه را بازسازی می‌کنند.",
+       "en": "They are renovating the school."
+      },
+      {
+       "de": "**Die Renovierung der Schule** dauert lange.",
+       "fa": "بازسازی مدرسه طول می‌کشد.",
+       "en": "The renovation of the school is taking a long time."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Was wird aus dem Rest?",
+     "headingFA": "بقیه‌ی جمله چه می‌شود؟",
+     "headingEN": "What happens to the rest?",
+     "bodyDE": "Gibt es Subjekt und Objekt, steht das Subjekt mit durch. Ein Pronomen wird zum Possessivartikel, ein Adverb zum Adjektiv. Eine feste Präposition bleibt.",
+     "teile": [
+      {
+       "fa": "کننده‌ی کار با durch می‌آید:",
+       "en": "The person who acts goes with durch:"
+      },
+      {
+       "de": "**Die Untersuchung des Kindes durch den Arzt** war kurz.",
+       "fa": "معاینه‌ی بچه به دست پزشک کوتاه بود.",
+       "en": "The doctor’s examination of the child was short."
+      },
+      {
+       "fa": "ضمیر آرتیکل ملکی می‌شود و قید صفت:",
+       "en": "The pronoun becomes a possessive, the adverb an adjective:"
+      },
+      {
+       "de": "Er **kam spät an**.",
+       "fa": "دیر رسید.",
+       "en": "He arrived late."
+      },
+      {
+       "de": "**Seine späte Ankunft** störte alle.",
+       "fa": "دیر رسیدنش مزاحم همه شد.",
+       "en": "His late arrival disturbed everyone."
+      },
+      {
+       "fa": "حرف اضافه‌ی ثابت می‌ماند:",
+       "en": "The fixed preposition stays:"
+      },
+      {
+       "de": "**Die Hoffnung auf Hilfe** ist klein.",
+       "fa": "امید به کمک کم است.",
+       "en": "There is little hope of help."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Zurück zum Verb",
+     "headingFA": "برگشت به فعل",
+     "headingEN": "Back to the verb",
+     "bodyDE": "Beim Lesen hilft der umgekehrte Weg: Man sucht das Verb im Nomen und fragt, wer was tut. Für die meisten eigenen Texte ist der Satz mit Verb klarer.",
+     "teile": [
+      {
+       "fa": "برای فهمیدن متن سخت، از اسم دوباره فعل بساز:",
+       "en": "To understand a difficult text, turn the noun back into a verb:"
+      },
+      {
+       "de": "**Nach der Abreise** der Gäste wurde es still.",
+       "fa": "بعد از رفتن مهمان‌ها ساکت شد.",
+       "en": "It became quiet after the guests’ departure."
+      },
+      {
+       "de": "Nachdem die Gäste **abgereist waren**, wurde es still.",
+       "fa": "بعد از اینکه مهمان‌ها رفتند، ساکت شد.",
+       "en": "After the guests had left, it became quiet."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Erhöhung der Mieten ärgert viele Menschen.",
+     "meaningFA": "بالا رفتن اجاره‌ها خیلی‌ها را ناراحت کرده است.",
+     "meaningEN": "The rise in rents annoys many people."
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Suche nach einer Wohnung dauerte ein Jahr.",
+     "meaningFA": "جست‌وجوی خانه یک سال طول کشید.",
+     "meaningEN": "The search for a flat took a year."
+    },
+    {
+     "id": "ex-3",
+     "german": "Bei der Ankunft des Zuges stand niemand am Bahnsteig.",
+     "meaningFA": "موقع رسیدن قطار کسی روی سکو نبود.",
+     "meaningEN": "Nobody was on the platform when the train arrived."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ihre schnelle Reaktion rettete das Kind.",
+     "meaningFA": "واکنش سریع او بچه را نجات داد.",
+     "meaningEN": "Her quick reaction saved the child."
+    },
+    {
+     "id": "ex-5",
+     "german": "Nach Abschluss der Untersuchung bekommen Sie einen Bericht.",
+     "meaningFA": "بعد از پایان معاینه یک گزارش می‌گیرید.",
+     "meaningEN": "You will receive a report once the examination is complete."
+    },
+    {
+     "id": "ex-6",
+     "german": "Die Teilnahme am Kurs ist kostenlos.",
+     "meaningFA": "شرکت در کلاس رایگان است.",
+     "meaningEN": "Taking part in the course is free."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Der Umbau",
+     "titleFA": "تبدیل جزءبه‌جزء",
+     "titleEN": "The conversion",
+     "style": "simple",
+     "columns": [
+      "im Satz",
+      "beim Nomen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Subjekt (ohne Objekt)",
+       "cells": [
+        "Der Zug fährt ab.",
+        "die Abfahrt des Zuges"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "Man kauft das Haus.",
+        "der Kauf des Hauses"
+       ]
+      },
+      {
+       "rowLabel": "Subjekt + Akkusativ",
+       "cells": [
+        "Die Firma kauft das Haus.",
+        "der Kauf des Hauses durch die Firma"
+       ]
+      },
+      {
+       "rowLabel": "Pronomen",
+       "cells": [
+        "Sie reist ab.",
+        "ihre Abreise"
+       ]
+      },
+      {
+       "rowLabel": "Adverb",
+       "cells": [
+        "Es ändert sich schnell.",
+        "die schnelle Änderung"
+       ]
+      },
+      {
+       "rowLabel": "Präposition",
+       "cells": [
+        "Man sucht nach Zeugen.",
+        "die Suche nach Zeugen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "nominalisierung",
+    "praepositionen-statt-nebensatz",
+    "nomen-praep-nominalstil"
+   ],
+   "exerciseSlugs": [
+    "ex-nominalstil-umformen-1",
+    "ex-nominalstil-umformen-2",
+    "ex-nominalstil-umformen-3",
+    "ex-nominalstil-umformen-4",
+    "ex-nominalstil-umformen-5",
+    "ex-nominalstil-umformen-6",
+    "ex-nominalstil-umformen-7",
+    "ex-nominalstil-umformen-8"
    ]
   }
  ],
@@ -7264,6 +7671,117 @@
    ]
   },
   {
+   "id": "ex-nominalisierung-5",
+   "lessonSlug": "nominalisierung",
+   "type": "multipleChoice",
+   "promptDE": "Seine ___ ist bekannt. (ehrlich)",
+   "promptFA": "کدام گزینه درست است؟ (معنی: صداقتش معروف است)",
+   "promptEN": "Which option is correct? (Meaning: He is known for his honesty)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ehrlichheit",
+     "Ehrlichung",
+     "Ehrlichkeit",
+     "Ehrlichnis"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Seine Ehrlichkeit ist bekannt.",
+   "erklaerung": [
+    {
+     "de": "Seine Ehrlichkeit ist bekannt.",
+     "fa": "صداقتش معروف است.",
+     "en": "He is known for his honesty."
+    }
+   ]
+  },
+  {
+   "id": "ex-nominalisierung-6",
+   "lessonSlug": "nominalisierung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Präposition.",
+   "promptFA": "حرف اضافه‌ی درست را کامل کن. (معنی: موقع شنا انگشترم را گم کردم)",
+   "promptEN": "Complete with the correct preposition. (Meaning: I lost my ring while swimming)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Schwimmen habe ich meinen Ring verloren.",
+    "correctAnswer": "Beim",
+    "alternatives": [
+     "Zum",
+     "Vom"
+    ]
+   },
+   "explanationAfterAnswerDE": "Beim Schwimmen habe ich meinen Ring verloren.",
+   "erklaerung": [
+    {
+     "de": "Beim Schwimmen habe ich meinen Ring verloren.",
+     "fa": "موقع شنا انگشترم را گم کردم.",
+     "en": "I lost my ring while swimming."
+    }
+   ]
+  },
+  {
+   "id": "ex-nominalisierung-7",
+   "lessonSlug": "nominalisierung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Während ich kochte, klingelte das Telefon.",
+    "instructionDE": "Ersetze den Nebensatz durch 'beim' + Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی فرعی «beim» + اسم بیاور. کل جمله را بنویس.",
+    "instructionEN": "Replace the subordinate clause with 'beim' + noun. Write the whole sentence.",
+    "correctAnswer": "Beim Kochen klingelte das Telefon."
+   },
+   "explanationAfterAnswerDE": "Beim Kochen klingelte das Telefon.",
+   "erklaerung": [
+    {
+     "de": "Beim Kochen klingelte das Telefon.",
+     "fa": "موقع آشپزی تلفن زنگ زد.",
+     "en": "The phone rang while I was cooking."
+    }
+   ]
+  },
+  {
+   "id": "ex-nominalisierung-8",
+   "lessonSlug": "nominalisierung",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "entwickeln",
+      "right": "die Entwicklung"
+     },
+     {
+      "left": "besuchen",
+      "right": "der Besuch"
+     },
+     {
+      "left": "frei",
+      "right": "die Freiheit"
+     },
+     {
+      "left": "möglich",
+      "right": "die Möglichkeit"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "entwickeln – die Entwicklung · besuchen – der Besuch · frei – die Freiheit · möglich – die Möglichkeit",
+   "erklaerung": [
+    {
+     "fa": "هر کلمه با اسم خودش.",
+     "en": "Each word with its noun."
+    }
+   ]
+  },
+  {
    "id": "ex-adjnom-1",
    "lessonSlug": "adjektive-als-nomen",
    "type": "multipleChoice",
@@ -8117,6 +8635,221 @@
      "de": "Der Verletzte liegt noch im Krankenhaus.",
      "fa": "مجروح هنوز در بیمارستان است.",
      "en": "The injured man is still in hospital."
+    }
+   ]
+  },
+  {
+   "id": "ex-nominalstil-umformen-1",
+   "lessonSlug": "nominalstil-umformen",
+   "type": "multipleChoice",
+   "promptDE": "Die Senkung ___ freut die Kunden.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: پایین آمدن قیمت‌ها مشتری‌ها را خوشحال می‌کند)",
+   "promptEN": "Which option is correct? (Meaning: The reduction in prices pleases the customers)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "den Preisen",
+     "die Preise",
+     "der Preise",
+     "des Preise"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Senkung der Preise freut die Kunden.",
+   "erklaerung": [
+    {
+     "de": "Die Senkung der Preise freut die Kunden.",
+     "fa": "پایین آمدن قیمت‌ها مشتری‌ها را خوشحال می‌کند.",
+     "en": "The reduction in prices pleases the customers."
+    }
+   ]
+  },
+  {
+   "id": "ex-nominalstil-umformen-2",
+   "lessonSlug": "nominalstil-umformen",
+   "type": "multipleChoice",
+   "promptDE": "Die Zerstörung der Stadt ___ das Feuer war total.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: آتش شهر را کاملاً نابود کرد)",
+   "promptEN": "Which option is correct? (Meaning: The destruction of the city by the fire was total)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "für",
+     "durch",
+     "mit",
+     "bei"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Die Zerstörung der Stadt durch das Feuer war total.",
+   "erklaerung": [
+    {
+     "de": "Die Zerstörung der Stadt durch das Feuer war total.",
+     "fa": "آتش شهر را کاملاً نابود کرد.",
+     "en": "The destruction of the city by the fire was total."
+    }
+   ]
+  },
+  {
+   "id": "ex-nominalstil-umformen-3",
+   "lessonSlug": "nominalstil-umformen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: زود رسیدنشان غافلگیرمان کرد)",
+   "promptEN": "Complete with the correct form. (Meaning: Their early arrival surprised us)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihre ___ Ankunft überraschte uns. (früh)",
+    "correctAnswer": "frühe",
+    "alternatives": [
+     "früh",
+     "früher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ihre frühe Ankunft überraschte uns.",
+   "erklaerung": [
+    {
+     "de": "Ihre frühe Ankunft überraschte uns.",
+     "fa": "زود رسیدنشان غافلگیرمان کرد.",
+     "en": "Their early arrival surprised us."
+    }
+   ]
+  },
+  {
+   "id": "ex-nominalstil-umformen-4",
+   "lessonSlug": "nominalstil-umformen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Präposition.",
+   "promptFA": "حرف اضافه‌ی درست را کامل کن. (معنی: ترس از امتحان طبیعی است)",
+   "promptEN": "Complete with the correct preposition. (Meaning: Being afraid of the exam is normal)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Angst ___ der Prüfung ist normal.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "von",
+     "über"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Angst vor der Prüfung ist normal.",
+   "erklaerung": [
+    {
+     "de": "Die Angst vor der Prüfung ist normal.",
+     "fa": "ترس از امتحان طبیعی است.",
+     "en": "Being afraid of the exam is normal."
+    }
+   ]
+  },
+  {
+   "id": "ex-nominalstil-umformen-5",
+   "lessonSlug": "nominalstil-umformen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Nachdem die Gäste abgereist waren, wurde es still.",
+    "instructionDE": "Ersetze den Nebensatz durch ein Nomen. Beginne mit 'Nach der Abreise'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی فرعی یک عبارت اسمی بیاور. با «Nach der Abreise» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Replace the subordinate clause with a noun phrase. Start with 'Nach der Abreise'. Write the whole sentence.",
+    "correctAnswer": "Nach der Abreise der Gäste wurde es still."
+   },
+   "explanationAfterAnswerDE": "Nach der Abreise der Gäste wurde es still.",
+   "erklaerung": [
+    {
+     "de": "Nach der Abreise der Gäste wurde es still.",
+     "fa": "بعد از رفتن مهمان‌ها ساکت شد.",
+     "en": "It became quiet after the guests’ departure."
+    }
+   ]
+  },
+  {
+   "id": "ex-nominalstil-umformen-6",
+   "lessonSlug": "nominalstil-umformen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Reparatur des Autos dauert lange.",
+    "instructionDE": "Schreib den Satz mit zu + Infinitiv. Beginne mit 'Es dauert lange'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با zu + مصدر بنویس. با «Es dauert lange» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with zu + infinitive. Start with 'Es dauert lange'. Write the whole sentence.",
+    "correctAnswer": "Es dauert lange, das Auto zu reparieren."
+   },
+   "explanationAfterAnswerDE": "Es dauert lange, das Auto zu reparieren.",
+   "erklaerung": [
+    {
+     "de": "Es dauert lange, das Auto zu reparieren.",
+     "fa": "تعمیر ماشین طول می‌کشد.",
+     "en": "It takes a long time to repair the car."
+    }
+   ]
+  },
+  {
+   "id": "ex-nominalstil-umformen-7",
+   "lessonSlug": "nominalstil-umformen",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Arzt kommt an",
+      "right": "die Ankunft des Arztes"
+     },
+     {
+      "left": "man bezahlt den Arzt",
+      "right": "die Bezahlung des Arztes"
+     },
+     {
+      "left": "man sucht nach dem Arzt",
+      "right": "die Suche nach dem Arzt"
+     },
+     {
+      "left": "man dankt dem Arzt",
+      "right": "der Dank an den Arzt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "der Arzt kommt an – die Ankunft des Arztes · man bezahlt den Arzt – die Bezahlung des Arztes · man sucht nach dem Arzt – die Suche nach dem Arzt · man dankt dem Arzt – der Dank an den Arzt",
+   "erklaerung": [
+    {
+     "fa": "ببین اسم با Genitiv می‌آید یا با حرف اضافه.",
+     "en": "See whether the noun takes a genitive or a preposition."
+    }
+   ]
+  },
+  {
+   "id": "ex-nominalstil-umformen-8",
+   "lessonSlug": "nominalstil-umformen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: ساخت این دارو چند سال طول کشید)",
+   "promptEN": "Form a correct sentence. (Meaning: The development of the medicine took several years)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Medikaments",
+     "dauerte",
+     "Entwicklung",
+     "mehrere",
+     "Jahre",
+     "Die",
+     "des"
+    ],
+    "correctSentence": "Die Entwicklung des Medikaments dauerte mehrere Jahre."
+   },
+   "explanationAfterAnswerDE": "Die Entwicklung des Medikaments dauerte mehrere Jahre.",
+   "erklaerung": [
+    {
+     "de": "Die Entwicklung des Medikaments dauerte mehrere Jahre.",
+     "fa": "ساخت این دارو چند سال طول کشید.",
+     "en": "The development of the medicine took several years."
     }
    ]
   }

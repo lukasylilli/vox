@@ -1521,8 +1521,7 @@
    "titleFA": "زمان آیندهٔ کامل (Futur II)",
    "titleEN": "The Future Perfect (Futur II)",
    "levels": [
-    "B2",
-    "C1"
+    "B2"
    ],
    "category": "tempus",
    "parentSlug": null,
@@ -1551,6 +1550,99 @@
        "de": "Sie **wird** den Bus **verpasst haben**.",
        "fa": "احتمالاً به اتوبوس نرسیده است.",
        "en": "She has probably missed the bus."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "haben oder sein, und wo?",
+     "headingFA": "haben یا sein، و کجا؟",
+     "headingEN": "haben or sein, and where?",
+     "bodyDE": "Das Hilfsverb ist dasselbe wie im Perfekt. Im Hauptsatz steht haben oder sein ganz am Ende, im Nebensatz steht danach noch die Form von werden.",
+     "teile": [
+      {
+       "fa": "فعل کمکی همان فعل کمکی Perfekt است و آخر جمله می‌آید:",
+       "en": "The auxiliary is the same as in the Perfekt and stands at the end:"
+      },
+      {
+       "de": "Er **wird** schon nach Hause **gegangen sein**.",
+       "fa": "احتمالاً دیگر به خانه رفته است.",
+       "en": "He will have gone home already."
+      },
+      {
+       "de": "Er wird schon nach Hause gegangen haben.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "در جمله‌ی فرعی wird آخرین کلمه است:",
+       "en": "In a subordinate clause wird is the last word:"
+      },
+      {
+       "de": "Ich denke, dass er schon **gegangen sein wird**.",
+       "fa": "فکر می‌کنم دیگر رفته باشد.",
+       "en": "I think he will have left already."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Fertig bis zu einem Zeitpunkt",
+     "headingFA": "تمام‌شده تا یک زمان معین",
+     "headingEN": "Finished by a certain time",
+     "bodyDE": "Für die Zukunft braucht das Futur II eine Zeitangabe, meist mit bis. Im Gespräch nimmt man dafür oft einfach das Perfekt.",
+     "teile": [
+      {
+       "fa": "معمولاً با bis می‌آید؛ در گفت‌وگو Perfekt هم کافی است:",
+       "en": "It usually goes with bis; in conversation the Perfekt is enough:"
+      },
+      {
+       "de": "Bis morgen **werde** ich das **erledigt haben**.",
+       "fa": "تا فردا این را انجام داده‌ام.",
+       "en": "I will have done it by tomorrow.",
+       "analyse": [
+        {
+         "de": "Futur II",
+         "fa": "نوشتاری",
+         "en": "written style"
+        }
+       ]
+      },
+      {
+       "de": "Bis morgen **habe** ich das **erledigt**.",
+       "fa": "تا فردا این را انجام داده‌ام.",
+       "en": "I’ll have it done by tomorrow.",
+       "analyse": [
+        {
+         "de": "Perfekt",
+         "fa": "گفت‌وگو",
+         "en": "conversation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Vermutung mit wohl, sicher, bestimmt",
+     "headingFA": "حدس با wohl، sicher، bestimmt",
+     "headingEN": "Guessing with wohl, sicher, bestimmt",
+     "bodyDE": "Ohne Zeitpunkt in der Zukunft ist das Futur II fast immer eine Vermutung über etwas, was schon passiert ist. Ein kleines Wort zeigt, wie sicher man ist.",
+     "teile": [
+      {
+       "fa": "درباره‌ی گذشته است، نه آینده:",
+       "en": "It is about the past, not the future:"
+      },
+      {
+       "de": "Er **wird** es **wohl vergessen haben**.",
+       "fa": "لابد فراموش کرده است.",
+       "en": "He has probably forgotten it."
+      },
+      {
+       "de": "Sie **wird bestimmt** im Stau **gestanden haben**.",
+       "fa": "حتماً در ترافیک مانده بوده.",
+       "en": "She must have been stuck in traffic."
       }
      ]
     }
@@ -1600,8 +1692,65 @@
      "meaningEN": "The company will have expanded by the end of the year."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Formen des Futur II",
+     "titleFA": "شکل‌های Futur II",
+     "titleEN": "Forms of the Futur II",
+     "style": "simple",
+     "columns": [
+      "mit haben",
+      "mit sein"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "werde gemacht haben",
+        "werde gekommen sein"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "wirst gemacht haben",
+        "wirst gekommen sein"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "wird gemacht haben",
+        "wird gekommen sein"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "werden gemacht haben",
+        "werden gekommen sein"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "werdet gemacht haben",
+        "werdet gekommen sein"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "werden gemacht haben",
+        "werden gekommen sein"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "futur-2-genauer",
     "futur-1",
     "perfekt"
    ],
@@ -1609,7 +1758,11 @@
     "ex-fut2-1",
     "ex-fut2-2",
     "ex-fut2-3",
-    "ex-fut2-4"
+    "ex-fut2-4",
+    "ex-futur-2-5",
+    "ex-futur-2-6",
+    "ex-futur-2-7",
+    "ex-futur-2-8"
    ]
   },
   {
@@ -1805,6 +1958,222 @@
     "ex-plusquamperfekt-genauer-6",
     "ex-plusquamperfekt-genauer-7",
     "ex-plusquamperfekt-genauer-8"
+   ]
+  },
+  {
+   "id": "futur-2-genauer",
+   "slug": "futur-2-genauer",
+   "titleDE": "Er wird seine Gründe gehabt haben: Futur II genauer",
+   "titleFA": "زمان Futur II دقیق‌تر: مجهول، فعل وجهی و میزان اطمینان",
+   "titleEN": "Futur II in detail: passive, modal verbs and degrees of certainty",
+   "levels": [
+    "C1"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Im Passiv: … worden sein",
+     "headingFA": "در مجهول: worden sein",
+     "headingEN": "In the passive: worden sein",
+     "bodyDE": "Das Futur II im Passiv hat vier Teile: wird + Partizip II + worden + sein. Man vermutet, dass etwas schon gemacht wurde.",
+     "teile": [
+      {
+       "fa": "حدس می‌زنیم کاری انجام شده است:",
+       "en": "We guess that something has been done:"
+      },
+      {
+       "de": "Das Paket **wird** schon **zugestellt worden sein**.",
+       "fa": "احتمالاً بسته را تحویل داده‌اند.",
+       "en": "The parcel will have been delivered already."
+      },
+      {
+       "de": "Das Paket wird schon zugestellt geworden sein.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Mit Modalverb: haben steht vorn",
+     "headingFA": "با فعل وجهی: haben جلوتر می‌آید",
+     "headingEN": "With a modal verb: haben comes earlier",
+     "bodyDE": "Mit einem Modalverb stehen am Ende zwei Infinitive. haben rückt vor diese beiden: wird … haben warten müssen.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی haben قبل از دو مصدر آخر می‌آید:",
+       "en": "haben comes before the last two infinitives:"
+      },
+      {
+       "de": "Sie **wird** lange **haben warten müssen**.",
+       "fa": "لابد مجبور شده مدت زیادی صبر کند.",
+       "en": "She will have had to wait a long time."
+      },
+      {
+       "de": "Sie wird lange warten gemusst haben.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Wie sicher bin ich?",
+     "headingFA": "چقدر مطمئنم؟",
+     "headingEN": "How certain am I?",
+     "bodyDE": "Dieselbe Vermutung geht auch mit Modalverben + Partizip II + haben oder sein. Mit schon klingt das Futur II beruhigend: Es wird schon alles richtig gewesen sein.",
+     "teile": [
+      {
+       "fa": "از «تقریباً مطمئن» تا «ممکن»:",
+       "en": "From «almost certain» to «possible»:"
+      },
+      {
+       "de": "Er **muss** es **gewusst haben**.",
+       "fa": "حتماً می‌دانسته است.",
+       "en": "He must have known.",
+       "analyse": [
+        {
+         "de": "muss",
+         "fa": "تقریباً مطمئنم",
+         "en": "almost certain"
+        }
+       ]
+      },
+      {
+       "de": "Er **dürfte** es **gewusst haben**.",
+       "fa": "به احتمال زیاد می‌دانسته است.",
+       "en": "He probably knew.",
+       "analyse": [
+        {
+         "de": "dürfte",
+         "fa": "محتمل",
+         "en": "probable"
+        }
+       ]
+      },
+      {
+       "de": "Er **könnte** es **gewusst haben**.",
+       "fa": "ممکن است می‌دانسته.",
+       "en": "He might have known.",
+       "analyse": [
+        {
+         "de": "könnte",
+         "fa": "ممکن",
+         "en": "possible"
+        }
+       ]
+      },
+      {
+       "fa": "برای آرام کردن کسی:",
+       "en": "To reassure somebody:"
+      },
+      {
+       "de": "Er **wird schon** seine Gründe **gehabt haben**.",
+       "fa": "لابد دلیلی داشته است.",
+       "en": "He’ll have had his reasons."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Das Haus wird um 1900 gebaut worden sein.",
+     "meaningFA": "این خانه احتمالاً حدود سال ۱۹۰۰ ساخته شده است.",
+     "meaningEN": "The house was probably built around 1900."
+    },
+    {
+     "id": "ex-2",
+     "german": "Er wird den Flug haben umbuchen müssen.",
+     "meaningFA": "لابد مجبور شده پروازش را عوض کند.",
+     "meaningEN": "He will have had to change his flight."
+    },
+    {
+     "id": "ex-3",
+     "german": "Man wird dich nicht erkannt haben.",
+     "meaningFA": "لابد تو را نشناخته‌اند.",
+     "meaningEN": "They probably didn’t recognise you."
+    },
+    {
+     "id": "ex-4",
+     "german": "Es wird schon nichts Schlimmes passiert sein.",
+     "meaningFA": "انشاءالله اتفاق بدی نیفتاده است.",
+     "meaningEN": "I’m sure nothing bad has happened."
+    },
+    {
+     "id": "ex-5",
+     "german": "Die Unterlagen dürften verloren gegangen sein.",
+     "meaningFA": "به احتمال زیاد مدارک گم شده است.",
+     "meaningEN": "The documents have probably been lost."
+    },
+    {
+     "id": "ex-6",
+     "german": "Bis zum Abend werden alle Gäste informiert worden sein.",
+     "meaningFA": "تا شب به همه‌ی مهمان‌ها خبر داده شده است.",
+     "meaningEN": "All guests will have been informed by the evening."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Alle Formen",
+     "titleFA": "همه‌ی شکل‌ها",
+     "titleEN": "All forms",
+     "style": "simple",
+     "columns": [
+      "Bauplan",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Aktiv mit haben",
+       "cells": [
+        "wird + Partizip II + haben",
+        "Man wird ihn gefragt haben."
+       ]
+      },
+      {
+       "rowLabel": "Aktiv mit sein",
+       "cells": [
+        "wird + Partizip II + sein",
+        "Er wird geflogen sein."
+       ]
+      },
+      {
+       "rowLabel": "Passiv",
+       "cells": [
+        "wird + Partizip II + worden sein",
+        "Er wird gefragt worden sein."
+       ]
+      },
+      {
+       "rowLabel": "Modalverb",
+       "cells": [
+        "wird + haben + zwei Infinitive",
+        "Er wird haben fragen müssen."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "futur-2",
+    "modalverben-vermutung",
+    "zwei-partizipien"
+   ],
+   "exerciseSlugs": [
+    "ex-futur-2-genauer-1",
+    "ex-futur-2-genauer-2",
+    "ex-futur-2-genauer-3",
+    "ex-futur-2-genauer-4",
+    "ex-futur-2-genauer-5",
+    "ex-futur-2-genauer-6",
+    "ex-futur-2-genauer-7",
+    "ex-futur-2-genauer-8"
    ]
   }
  ],
@@ -3215,6 +3584,117 @@
    ]
   },
   {
+   "id": "ex-futur-2-5",
+   "lessonSlug": "futur-2",
+   "type": "multipleChoice",
+   "promptDE": "Das Licht ist aus, die Kinder werden schon eingeschlafen ___.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: چراغ خاموش است، بچه‌ها احتمالاً خوابشان برده است)",
+   "promptEN": "Which option is correct? (Meaning: The light is off; the children will have fallen asleep already)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "haben",
+     "werden",
+     "sein",
+     "worden"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Das Licht ist aus, die Kinder werden schon eingeschlafen sein.",
+   "erklaerung": [
+    {
+     "de": "Das Licht ist aus, die Kinder werden schon eingeschlafen sein.",
+     "fa": "چراغ خاموش است، بچه‌ها احتمالاً خوابشان برده است.",
+     "en": "The light is off; the children will have fallen asleep already."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-6",
+   "lessonSlug": "futur-2",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تا تو بیایی، من غذا را پخته‌ام)",
+   "promptEN": "Complete with the correct form. (Meaning: I will have cooked by the time you come)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bis du kommst, ___ ich gekocht haben.",
+    "correctAnswer": "werde",
+    "alternatives": [
+     "wirst",
+     "habe"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bis du kommst, werde ich gekocht haben.",
+   "erklaerung": [
+    {
+     "de": "Bis du kommst, werde ich gekocht haben.",
+     "fa": "تا تو بیایی، من غذا را پخته‌ام.",
+     "en": "I will have cooked by the time you come."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-7",
+   "lessonSlug": "futur-2",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat das wohl nicht gewusst.",
+    "instructionDE": "Schreib die Vermutung im Futur II. Schreib den ganzen Satz.",
+    "instructionFA": "این حدس را در Futur II بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the guess in the Futur II. Write the whole sentence.",
+    "correctAnswer": "Sie wird das wohl nicht gewusst haben."
+   },
+   "explanationAfterAnswerDE": "Sie wird das wohl nicht gewusst haben.",
+   "erklaerung": [
+    {
+     "de": "Sie wird das wohl nicht gewusst haben.",
+     "fa": "لابد این را نمی‌دانسته است.",
+     "en": "She probably didn’t know that."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-8",
+   "lessonSlug": "futur-2",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Sie wird krank sein.",
+      "right": "Vermutung über jetzt"
+     },
+     {
+      "left": "Sie wird krank gewesen sein.",
+      "right": "Vermutung über früher"
+     },
+     {
+      "left": "Bis Mai wird sie umgezogen sein.",
+      "right": "fertig in der Zukunft"
+     },
+     {
+      "left": "Sie ist krank gewesen.",
+      "right": "sichere Vergangenheit"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie wird krank sein. – Vermutung über jetzt · Sie wird krank gewesen sein. – Vermutung über früher · Bis Mai wird sie umgezogen sein. – fertig in der Zukunft · Sie ist krank gewesen. – sichere Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "به زمان و به کلمه‌ی bis دقت کن.",
+     "en": "Look at the tense and at the word bis."
+    }
+   ]
+  },
+  {
    "id": "ex-plusquamperfekt-genauer-1",
    "lessonSlug": "plusquamperfekt-genauer",
    "type": "multipleChoice",
@@ -3428,6 +3908,221 @@
      "de": "Kaum hatte sie das Haus verlassen, begann es zu schneien.",
      "fa": "تازه از خانه بیرون رفته بود که برف گرفت.",
      "en": "She had hardly left the house when it started to snow."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-1",
+   "lessonSlug": "futur-2-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Der Brief wird inzwischen abgeschickt ___ sein.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: نامه احتمالاً تا حالا فرستاده شده است)",
+   "promptEN": "Which option is correct? (Meaning: The letter will have been sent by now)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "geworden",
+     "worden",
+     "werden",
+     "gehabt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der Brief wird inzwischen abgeschickt worden sein.",
+   "erklaerung": [
+    {
+     "de": "Der Brief wird inzwischen abgeschickt worden sein.",
+     "fa": "نامه احتمالاً تا حالا فرستاده شده است.",
+     "en": "The letter will have been sent by now."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-2",
+   "lessonSlug": "futur-2-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Er wird den ganzen Tag ___.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: لابد مجبور شده تمام روز کار کند)",
+   "promptEN": "Which option is correct? (Meaning: He will have had to work all day)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "arbeiten müssen haben",
+     "haben gearbeitet müssen",
+     "haben arbeiten müssen",
+     "gearbeitet haben gemusst"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Er wird den ganzen Tag haben arbeiten müssen.",
+   "erklaerung": [
+    {
+     "de": "Er wird den ganzen Tag haben arbeiten müssen.",
+     "fa": "لابد مجبور شده تمام روز کار کند.",
+     "en": "He will have had to work all day."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-3",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این کلیسا احتمالاً در قرون وسطی ساخته شده است)",
+   "promptEN": "Complete with the correct form. (Meaning: The church was probably built in the Middle Ages)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kirche wird im Mittelalter gebaut worden ___.",
+    "correctAnswer": "sein",
+    "alternatives": [
+     "haben",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Kirche wird im Mittelalter gebaut worden sein.",
+   "erklaerung": [
+    {
+     "de": "Die Kirche wird im Mittelalter gebaut worden sein.",
+     "fa": "این کلیسا احتمالاً در قرون وسطی ساخته شده است.",
+     "en": "The church was probably built in the Middle Ages."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-4",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: لابد دلیلی داشته است)",
+   "promptEN": "Complete with the correct form. (Meaning: She will have had her reasons)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie wird schon ihre Gründe gehabt ___.",
+    "correctAnswer": "haben",
+    "alternatives": [
+     "sein",
+     "worden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie wird schon ihre Gründe gehabt haben.",
+   "erklaerung": [
+    {
+     "de": "Sie wird schon ihre Gründe gehabt haben.",
+     "fa": "لابد دلیلی داشته است.",
+     "en": "She will have had her reasons."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-5",
+   "lessonSlug": "futur-2-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Vermutlich hat man den Dieb verhaftet.",
+    "instructionDE": "Schreib die Vermutung im Futur II Passiv, ohne 'vermutlich'. Beginne mit 'Der Dieb'. Schreib den ganzen Satz.",
+    "instructionFA": "این حدس را در Futur II مجهول و بدون «vermutlich» بنویس. با «Der Dieb» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the guess in the Futur II passive, without 'vermutlich'. Start with 'Der Dieb'. Write the whole sentence.",
+    "correctAnswer": "Der Dieb wird verhaftet worden sein."
+   },
+   "explanationAfterAnswerDE": "Der Dieb wird verhaftet worden sein.",
+   "erklaerung": [
+    {
+     "de": "Der Dieb wird verhaftet worden sein.",
+     "fa": "دزد احتمالاً دستگیر شده است.",
+     "en": "The thief will have been arrested."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-6",
+   "lessonSlug": "futur-2-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er musste wohl umkehren.",
+    "instructionDE": "Schreib die Vermutung im Futur II. Schreib den ganzen Satz.",
+    "instructionFA": "این حدس را در Futur II بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the guess in the Futur II. Write the whole sentence.",
+    "correctAnswer": "Er wird wohl haben umkehren müssen."
+   },
+   "explanationAfterAnswerDE": "Er wird wohl haben umkehren müssen.",
+   "erklaerung": [
+    {
+     "de": "Er wird wohl haben umkehren müssen.",
+     "fa": "لابد مجبور شده برگردد.",
+     "en": "He probably had to turn back."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-7",
+   "lessonSlug": "futur-2-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er hat es gewusst.",
+      "right": "sicher"
+     },
+     {
+      "left": "Er muss es gewusst haben.",
+      "right": "fast sicher"
+     },
+     {
+      "left": "Er dürfte es gewusst haben.",
+      "right": "wahrscheinlich"
+     },
+     {
+      "left": "Er könnte es gewusst haben.",
+      "right": "möglich"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Er hat es gewusst. – sicher · Er muss es gewusst haben. – fast sicher · Er dürfte es gewusst haben. – wahrscheinlich · Er könnte es gewusst haben. – möglich",
+   "erklaerung": [
+    {
+     "fa": "از کاملاً مطمئن تا فقط ممکن.",
+     "en": "From completely certain to merely possible."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-8",
+   "lessonSlug": "futur-2-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: این اشکال لابد مدت‌هاست برطرف شده است)",
+   "promptEN": "Form a correct sentence. (Meaning: The error will have been fixed long ago)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wird",
+     "Fehler",
+     "sein",
+     "behoben",
+     "worden",
+     "längst",
+     "Der"
+    ],
+    "correctSentence": "Der Fehler wird längst behoben worden sein."
+   },
+   "explanationAfterAnswerDE": "Der Fehler wird längst behoben worden sein.",
+   "erklaerung": [
+    {
+     "de": "Der Fehler wird längst behoben worden sein.",
+     "fa": "این اشکال لابد مدت‌هاست برطرف شده است.",
+     "en": "The error will have been fixed long ago."
     }
    ]
   }
