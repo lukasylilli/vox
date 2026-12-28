@@ -367,7 +367,7 @@ void main() {
         await oeffnen(tester, AppRoutes.grammatik, sprache);
         await tester.enterText(find.byType(TextField), 'perfekt');
         await tester.pumpAndSettle();
-        expect(find.text('Das Perfekt'), findsOneWidget);
+        expect(find.text('Das Perfekt mit haben: Ich habe gearbeitet'), findsOneWidget);
         await tester.enterText(find.byType(TextField), '');
         await tester.pumpAndSettle();
         await tester.tap(find.byIcon(Icons.tune_rounded));
