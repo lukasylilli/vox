@@ -5,6 +5,10 @@
 // Rein (ohne Flutter): grammatik_uebung.dart nutzt GrammatikTeil, und damit
 // rechnet tool/vokab_index.dart beim Bauen.
 
+/// `symbole` eines Satzes: «Wort=Code», siehe widgets/satz_symbole.dart.
+List<String> symboleAusJson(Object? j) =>
+    j is List ? j.whereType<String>().toList() : const [];
+
 /// Ein Wort aus dem Satz mit kurzer Erklärung (letzte Zeile einer Satzkarte).
 class GrammatikAnalyse {
   const GrammatikAnalyse(
@@ -31,6 +35,7 @@ class GrammatikTeil {
     this.en = '',
     this.richtig,
     this.analyse = const [],
+    this.symbole = const [],
   });
 
   factory GrammatikTeil.fromJson(Map<String, dynamic> j) => GrammatikTeil(
@@ -42,6 +47,7 @@ class GrammatikTeil {
             .cast<Map<String, dynamic>>()
             .map(GrammatikAnalyse.fromJson)
             .toList(),
+        symbole: symboleAusJson(j['symbole']),
       );
 
   /// Eine ganze Erklärung (`teile`, `erklaerung`, `note`, `einleitung`).
@@ -59,6 +65,9 @@ class GrammatikTeil {
   /// `true` ✅ · `false` ❌ · `null` gewöhnlicher Beispielsatz.
   final bool? richtig;
   final List<GrammatikAnalyse> analyse;
+
+  /// Wortsymbole unter dem Satz (Schreibweise: satz_symbole.dart).
+  final List<String> symbole;
 
   bool get istSatz => de.isNotEmpty;
   bool get istListe => de.isEmpty && analyse.isNotEmpty;
@@ -101,6 +110,7 @@ class GrammatikExample {
     this.meaningFaFluessig,
     this.noteDe,
     this.note = const [],
+    this.symbole = const [],
   });
 
   factory GrammatikExample.fromJson(Map<String, dynamic> j) => GrammatikExample(
@@ -110,6 +120,7 @@ class GrammatikExample {
         meaningFaFluessig: j['meaningFAFluessig'] as String?,
         noteDe   : j['noteDE'] as String?,
         note     : GrammatikTeil.liste(j['note']),
+        symbole  : symboleAusJson(j['symbole']),
       );
 
   final String  german, meaningFa, meaningEn;
@@ -124,6 +135,9 @@ class GrammatikExample {
 
   /// Hinweis zum Satz, gleiche Form wie eine Erklärung (REGELN 3.12).
   final List<GrammatikTeil> note;
+
+  /// Wortsymbole unter dem Satz (Schreibweise: satz_symbole.dart).
+  final List<String> symbole;
 }
 
 class GrammatikTableRow {

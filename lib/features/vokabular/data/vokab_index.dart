@@ -31,7 +31,7 @@
 import 'dart:convert';
 
 import '../../../core/grammatikon/wortgruppen.dart'
-    show hatUntrennbareVorsilbe, istGemischtesVerb, keinVerbAlsNomen;
+    show hatUntrennbareVorsilbe, istGemischtesVerb, keinPartizip, keinVerbAlsNomen;
 import '../../../core/wort/wort_form.dart' show ohneNomenArtikel;
 import 'vokab_schema.dart' show vokabBedeutungen, vokabId, vokabWortarten;
 
@@ -218,6 +218,8 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
 ///   'partizip1' — adjektivisch + Partizip I einer Verbkarte (der Reisende)
 ///   'partizip2' — adjektivisch + Partizip II einer Verbkarte (die Befragte)
 ///   'adjektiv'  — sonst adjektivisch (das Gute)
+/// Adjektive bekommen 'partizip1'/'partizip2', wenn sie genau das Partizip
+/// einer Verbkarte sind (spannend, interessiert an).
 /// Ohne passende Verbkarte bleibt es beim einfacheren Symbol — nie raten.
 /// Kommt die Verbkarte später dazu, ändert sich das Symbol von selbst.
 void vokabWortbildungSetzen(
@@ -234,8 +236,19 @@ void vokabWortbildungSetzen(
     }
   }
   for (final e in eintraege) {
-    if (e['wortart'] != 'nomen') continue;
     final wort = e['wort'] as String;
+    if (e['wortart'] == 'adjektiv') {
+      // Partizip als Adjektiv, auch mit Präposition: interessiert an.
+      final adjektiv = wort.split(' ').first;
+      if (keinPartizip.contains(adjektiv)) continue;
+      if (partizip1.contains(adjektiv)) {
+        e['wortbildung'] = 'partizip1';
+      } else if (partizip2.contains(adjektiv)) {
+        e['wortbildung'] = 'partizip2';
+      }
+      continue;
+    }
+    if (e['wortart'] != 'nomen') continue;
     final teile = wort.split(' ');
     // Ohne Artikel: Ortsname (Baden). Mit Präposition: das Treffen mit.
     if (teile.length != 2 && !(teile.length > 2 && e['praep_karte'] is Map)) {

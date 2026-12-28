@@ -22,6 +22,7 @@ import '../models/beispiel_uebungen.dart';
 import '../models/grammatik_uebung.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import 'erklaerung_teile.dart';
+import 'satz_symbole.dart';
 
 /// Schlüssel des „Prüfen"-Knopfs (für Tests).
 const uebungPruefenKey = ValueKey<String>('uebung-pruefen');
@@ -582,6 +583,7 @@ class _RueckmeldungState extends State<_Rueckmeldung> {
               style: theme.textTheme.bodyMedium,
             ),
           ],
+          SatzSymbole(uebung.symbole),
           if (uebung.hatErklaerung) ...[
             const SizedBox(height: AppSizes.sm),
             // Aussehen wie in der Lektion; Deutsch erst auf Knopfdruck

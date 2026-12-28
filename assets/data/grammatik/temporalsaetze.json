@@ -37,12 +37,18 @@
       {
        "de": "**Als** ich nach Wien **kam**, war ich 20.",
        "fa": "وقتی به وین آمدم، بیست سالم بود.",
-       "en": "When I came to Vienna, I was 20."
+       "en": "When I came to Vienna, I was 20.",
+       "symbole": [
+        "Als=konnektor_unterordnend"
+       ]
       },
       {
        "de": "**Als** wir in Wien **ankamen**, regnete es.",
        "fa": "وقتی به وین رسیدیم، باران می‌آمد.",
-       "en": "When we arrived in Vienna, it was raining."
+       "en": "When we arrived in Vienna, it was raining.",
+       "symbole": [
+        "Als=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "یک دوره‌ی زندگی هم یک بار حساب می‌شود، حتی اگر چند سال طول کشیده باشد.",
@@ -51,7 +57,10 @@
       {
        "de": "**Als** ich klein **war**, wohnten wir in Teheran.",
        "fa": "وقتی کوچک بودم، در تهران زندگی می‌کردیم.",
-       "en": "When I was little, we lived in Tehran."
+       "en": "When I was little, we lived in Tehran.",
+       "symbole": [
+        "Als=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -76,6 +85,9 @@
          "fa": "تکرار در گذشته",
          "en": "repetition in the past"
         }
+       ],
+       "symbole": [
+        "wenn=konnektor_unterordnend"
        ]
       },
       {
@@ -88,6 +100,9 @@
          "fa": "آینده",
          "en": "future"
         }
+       ],
+       "symbole": [
+        "Wenn=konnektor_unterordnend"
        ]
       }
      ]
@@ -106,12 +121,18 @@
       {
        "de": "Ich weiß nicht, **ob** er **kommt**.",
        "fa": "نمی‌دانم می‌آید یا نه.",
-       "en": "I don't know whether he's coming."
+       "en": "I don't know whether he's coming.",
+       "symbole": [
+        "ob=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Kannst du mir sagen, **ob** der Bus schon weg **ist**?",
        "fa": "می‌توانی بگویی اتوبوس رفته است یا نه؟",
-       "en": "Can you tell me whether the bus has already left?"
+       "en": "Can you tell me whether the bus has already left?",
+       "symbole": [
+        "ob=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ich weiß nicht, **wenn** er kommt.",
@@ -143,6 +164,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Als=konnektor_unterordnend"
      ]
     },
     {
@@ -162,33 +186,48 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Wenn=konnektor_unterordnend"
      ]
     },
     {
      "id": "ex-3",
      "german": "Als sie in Hamburg ankam, regnete es stark.",
      "meaningFA": "وقتی او به هامبورگ رسید، باران شدید می‌بارید.",
-     "meaningEN": "When she arrived in Hamburg, it was raining heavily."
+     "meaningEN": "When she arrived in Hamburg, it was raining heavily.",
+     "symbole": [
+      "Als=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Wenn wir uns nächstes Mal treffen, gehen wir ins Kino.",
      "meaningFA": "دفعهٔ بعد که همدیگر را ببینیم، به سینما می‌رویم.",
-     "meaningEN": "When we meet next time, we'll go to the cinema."
+     "meaningEN": "When we meet next time, we'll go to the cinema.",
+     "symbole": [
+      "Wenn=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Immer wenn er Musik hört, wird er ruhig.",
      "meaningFA": "هر وقت او موسیقی گوش می‌دهد، آرام می‌شود.",
      "meaningFAFluessig": "هر وقت موسیقی گوش می‌دهد، آرام می‌شود.",
-     "meaningEN": "Whenever he listens to music, he becomes calm."
+     "meaningEN": "Whenever he listens to music, he becomes calm.",
+     "symbole": [
+      "wenn=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Als der Film zu Ende war, verließen wir das Kino.",
      "meaningFA": "وقتی فیلم تمام شد، سینما را ترک کردیم.",
      "meaningFAFluessig": "وقتی فیلم تمام شد، از سینما بیرون آمدیم.",
-     "meaningEN": "When the movie ended, we left the cinema."
+     "meaningEN": "When the movie ended, we left the cinema.",
+     "symbole": [
+      "Als=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -276,12 +315,18 @@
       {
        "de": "**Während** ich **koche**, höre ich Musik.",
        "fa": "موقع آشپزی موسیقی گوش می‌دهم.",
-       "en": "I listen to music while I'm cooking."
+       "en": "I listen to music while I'm cooking.",
+       "symbole": [
+        "Während=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Das Telefon klingelte, **während** wir **aßen**.",
        "fa": "وقتی غذا می‌خوردیم، تلفن زنگ زد.",
-       "en": "The phone rang while we were eating."
+       "en": "The phone rang while we were eating.",
+       "symbole": [
+        "während=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -316,6 +361,9 @@
          "fa": "während der Ferien",
          "en": "während der Ferien"
         }
+       ],
+       "symbole": [
+        "Während=praep_genitiv"
        ]
       }
      ]
@@ -334,7 +382,10 @@
       {
        "de": "Ich koche. **Währenddessen deckt** mein Mann den Tisch.",
        "fa": "من آشپزی می‌کنم. در همین مدت شوهرم میز را می‌چیند.",
-       "en": "I'm cooking. Meanwhile my husband is setting the table."
+       "en": "I'm cooking. Meanwhile my husband is setting the table.",
+       "symbole": [
+        "Währenddessen=konnektor_adverb"
+       ]
       }
      ]
     },
@@ -359,6 +410,9 @@
          "fa": "مقایسه، نه زمان",
          "en": "contrast, not time"
         }
+       ],
+       "symbole": [
+        "Während=konnektor_unterordnend"
        ]
       }
      ]
@@ -370,42 +424,60 @@
      "german": "Während ich koche, hört mein Mann Musik.",
      "meaningFA": "در حالی که من آشپزی می‌کنم، همسرم موسیقی گوش می‌دهد.",
      "meaningFAFluessig": "وقتی من غذا می‌پزم، شوهرم موسیقی گوش می‌دهد.",
-     "meaningEN": "While I'm cooking, my husband listens to music."
+     "meaningEN": "While I'm cooking, my husband listens to music.",
+     "symbole": [
+      "Während=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sie las ein Buch, während sie auf den Bus wartete.",
      "meaningFA": "او یک کتاب می‌خواند، در حالی که منتظر اتوبوس بود.",
      "meaningFAFluessig": "وقتی منتظر اتوبوس بود، کتاب می‌خواند.",
-     "meaningEN": "She read a book while she was waiting for the bus."
+     "meaningEN": "She read a book while she was waiting for the bus.",
+     "symbole": [
+      "während=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Während wir arbeiten, spielen die Kinder im Garten.",
      "meaningFA": "در حالی که ما کار می‌کنیم، بچه‌ها در باغ بازی می‌کنند.",
      "meaningFAFluessig": "وقتی ما کار می‌کنیم، بچه‌ها در باغ بازی می‌کنند.",
-     "meaningEN": "While we work, the children play in the garden."
+     "meaningEN": "While we work, the children play in the garden.",
+     "symbole": [
+      "Während=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Während des Fluges schlief sie fast die ganze Zeit.",
      "meaningFA": "در طول پرواز، او تقریباً تمام مدت خوابید.",
      "meaningFAFluessig": "تقریباً تمام مدت پرواز خواب بود.",
-     "meaningEN": "During the flight, she slept almost the whole time."
+     "meaningEN": "During the flight, she slept almost the whole time.",
+     "symbole": [
+      "Während=praep_genitiv"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Er telefonierte, während er zur Arbeit fuhr.",
      "meaningFA": "او تلفن می‌زد، در حالی که به سر کار می‌رفت.",
      "meaningFAFluessig": "در راه کار با تلفن حرف می‌زد.",
-     "meaningEN": "He was on the phone while driving to work."
+     "meaningEN": "He was on the phone while driving to work.",
+     "symbole": [
+      "während=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Während des Meetings kam eine wichtige E-Mail an.",
      "meaningFA": "در طول جلسه، یک ایمیل مهم رسید.",
      "meaningFAFluessig": "وسط جلسه یک ایمیل مهم رسید.",
-     "meaningEN": "An important email arrived during the meeting."
+     "meaningEN": "An important email arrived during the meeting.",
+     "symbole": [
+      "Während=praep_genitiv"
+     ]
     }
    ],
    "tables": [
@@ -485,7 +557,10 @@
       {
        "de": "**Bevor** ich **esse**, wasche ich mir die Hände.",
        "fa": "قبل از اینکه غذا بخورم، دست‌هایم را می‌شویم.",
-       "en": "Before I eat, I wash my hands."
+       "en": "Before I eat, I wash my hands.",
+       "symbole": [
+        "Bevor=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "کلمه‌ی ehe همان معنی را دارد، ولی ادبی‌تر است.",
@@ -514,6 +589,9 @@
          "fa": "Perfekt قبل از Präsens",
          "en": "perfect before present"
         }
+       ],
+       "symbole": [
+        "Nachdem=konnektor_unterordnend"
        ]
       },
       {
@@ -526,6 +604,9 @@
          "fa": "Plusquamperfekt قبل از Präteritum",
          "en": "past perfect before simple past"
         }
+       ],
+       "symbole": [
+        "Nachdem=konnektor_unterordnend"
        ]
       },
       {
@@ -557,6 +638,9 @@
          "fa": "جمله، فعل آخر",
          "en": "clause, verb at the end"
         }
+       ],
+       "symbole": [
+        "Bevor=konnektor_unterordnend"
        ]
       },
       {
@@ -569,6 +653,9 @@
          "fa": "قید، بعدش فعل",
          "en": "adverb, then the verb"
         }
+       ],
+       "symbole": [
+        "Vorher=konnektor_adverb"
        ]
       },
       {
@@ -622,7 +709,12 @@
       {
        "de": "**Zuerst** packten wir, **danach** riefen wir ein Taxi, **schließlich** fuhren wir los.",
        "fa": "اول وسایل را جمع کردیم، بعد تاکسی خواستیم و در آخر راه افتادیم.",
-       "en": "First we packed, after that we called a taxi, and finally we set off."
+       "en": "First we packed, after that we called a taxi, and finally we set off.",
+       "symbole": [
+        "Zuerst=konnektor_adverb",
+        "danach=konnektor_adverb",
+        "schließlich=konnektor_adverb"
+       ]
       },
       {
        "fa": "کلمه‌ی zuvor یعنی همان vorher و بیشتر نوشتاری است.",
@@ -636,7 +728,10 @@
      "id": "ex-1",
      "german": "Bevor wir essen, waschen wir uns die Hände.",
      "meaningFA": "قبل از اینکه غذا بخوریم، دست‌هایمان را می‌شوییم.",
-     "meaningEN": "Before we eat, we wash our hands."
+     "meaningEN": "Before we eat, we wash our hands.",
+     "symbole": [
+      "Bevor=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
@@ -650,6 +745,9 @@
        "fa": "Plusquamperfekt (gegessen hatte) قبل از Präteritum (räumte auf).",
        "en": "Plusquamperfekt (gegessen hatte) before Präteritum (räumte auf)."
       }
+     ],
+     "symbole": [
+      "Nachdem=konnektor_unterordnend"
      ]
     },
     {
@@ -657,28 +755,40 @@
      "german": "Bevor du gehst, schalte bitte das Licht aus.",
      "meaningFA": "قبل از اینکه بروی، لطفاً چراغ را خاموش کن.",
      "meaningFAFluessig": "قبل از رفتن، لطفاً چراغ را خاموش کن.",
-     "meaningEN": "Before you leave, please turn off the light."
+     "meaningEN": "Before you leave, please turn off the light.",
+     "symbole": [
+      "Bevor=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Nachdem er die Prüfung bestanden hat, feiert er heute Abend.",
      "meaningFA": "بعد از اینکه امتحان را قبول شده است، امشب جشن می‌گیرد.",
      "meaningFAFluessig": "حالا که در امتحان قبول شده، امشب جشن می‌گیرد.",
-     "meaningEN": "After passing the exam, he's celebrating tonight."
+     "meaningEN": "After passing the exam, he's celebrating tonight.",
+     "symbole": [
+      "Nachdem=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Bevor die Firma expandierte, hatte sie nur zehn Mitarbeiter.",
      "meaningFA": "قبل از اینکه شرکت گسترش یابد، فقط ده کارمند داشت.",
      "meaningFAFluessig": "شرکت قبل از اینکه بزرگ شود، فقط ده کارمند داشت.",
-     "meaningEN": "Before the company expanded, it only had ten employees."
+     "meaningEN": "Before the company expanded, it only had ten employees.",
+     "symbole": [
+      "Bevor=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Nachdem wir den Vertrag unterschrieben hatten, begannen wir mit der Arbeit.",
      "meaningFA": "بعد از اینکه قرارداد را امضا کرده بودیم، کار را شروع کردیم.",
      "meaningFAFluessig": "بعد از امضای قرارداد، کار را شروع کردیم.",
-     "meaningEN": "After we had signed the contract, we started the work."
+     "meaningEN": "After we had signed the contract, we started the work.",
+     "symbole": [
+      "Nachdem=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -763,12 +873,18 @@
       {
        "de": "**Seitdem** ich hier **wohne**, bin ich glücklich.",
        "fa": "از وقتی اینجا زندگی می‌کنم، خوشحالم.",
-       "en": "I have been happy since I've lived here."
+       "en": "I have been happy since I've lived here.",
+       "symbole": [
+        "Seitdem=konnektor_unterordnend"
+       ]
       },
       {
        "de": "**Seit** er in Wien **arbeitet**, sehe ich ihn selten.",
        "fa": "از وقتی در وین کار می‌کند، کم می‌بینمش.",
-       "en": "Since he started working in Vienna, I rarely see him."
+       "en": "Since he started working in Vienna, I rarely see him.",
+       "symbole": [
+        "Seit=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -793,6 +909,9 @@
          "fa": "هنوز ادامه دارد",
          "en": "still going on"
         }
+       ],
+       "symbole": [
+        "Seitdem=konnektor_unterordnend"
        ]
       },
       {
@@ -805,6 +924,9 @@
          "fa": "یک بار و تمام شد",
          "en": "once and finished"
         }
+       ],
+       "symbole": [
+        "Seitdem=konnektor_unterordnend"
        ]
       }
      ]
@@ -823,12 +945,18 @@
       {
        "de": "**Sobald** der Zug **kommt**, steigen wir ein.",
        "fa": "همین که قطار بیاید، سوار می‌شویم.",
-       "en": "We'll get on as soon as the train comes."
+       "en": "We'll get on as soon as the train comes.",
+       "symbole": [
+        "Sobald=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ruf mich an, **sobald** du zu Hause **bist**.",
        "fa": "به‌محض اینکه خانه رسیدی به من زنگ بزن.",
-       "en": "Call me as soon as you are home."
+       "en": "Call me as soon as you are home.",
+       "symbole": [
+        "sobald=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "ترکیب kaum dass تقریباً همین معنی را دارد و بیشتر در متن می‌آید.",
@@ -837,7 +965,10 @@
       {
        "de": "**Kaum dass** er saß, klingelte das Telefon.",
        "fa": "هنوز ننشسته بود که تلفن زنگ زد.",
-       "en": "He had hardly sat down when the phone rang."
+       "en": "He had hardly sat down when the phone rang.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -865,41 +996,59 @@
      "id": "ex-1",
      "german": "Seitdem sie umgezogen ist, sehen wir uns seltener.",
      "meaningFA": "از وقتی او اسباب‌کشی کرده، کمتر همدیگر را می‌بینیم.",
-     "meaningEN": "Since she moved, we see each other less often."
+     "meaningEN": "Since she moved, we see each other less often.",
+     "symbole": [
+      "Seitdem=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sobald ich Zeit habe, rufe ich dich zurück.",
      "meaningFA": "به محض اینکه وقت داشته باشم، بهت زنگ می‌زنم.",
      "meaningFAFluessig": "همین که وقت کنم، بهت زنگ می‌زنم.",
-     "meaningEN": "As soon as I have time, I'll call you back."
+     "meaningEN": "As soon as I have time, I'll call you back.",
+     "symbole": [
+      "Sobald=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Seitdem er das Rauchen aufgegeben hat, fühlt er sich besser.",
      "meaningFA": "از وقتی سیگار را ترک کرده، حالش بهتر است.",
-     "meaningEN": "Since he quit smoking, he feels better."
+     "meaningEN": "Since he quit smoking, he feels better.",
+     "symbole": [
+      "Seitdem=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sobald das Essen fertig ist, rufen wir alle zu Tisch.",
      "meaningFA": "به محض اینکه غذا آماده شد، همه را برای غذا صدا می‌زنیم.",
      "meaningFAFluessig": "غذا که آماده شد، همه را سر میز صدا می‌زنیم.",
-     "meaningEN": "As soon as the food is ready, we'll call everyone to the table."
+     "meaningEN": "As soon as the food is ready, we'll call everyone to the table.",
+     "symbole": [
+      "Sobald=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Seitdem wir das neue System nutzen, arbeiten wir effizienter.",
      "meaningFA": "از وقتی از سیستم جدید استفاده می‌کنیم، کارآمدتر کار می‌کنیم.",
      "meaningFAFluessig": "از وقتی از سیستم جدید استفاده می‌کنیم، کارمان بهتر پیش می‌رود.",
-     "meaningEN": "Since we've been using the new system, we work more efficiently."
+     "meaningEN": "Since we've been using the new system, we work more efficiently.",
+     "symbole": [
+      "Seitdem=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Sobald du ankommst, schreib mir bitte eine Nachricht.",
      "meaningFA": "به محض اینکه رسیدی، لطفاً یک پیام بفرست.",
      "meaningFAFluessig": "همین که رسیدی، لطفاً بهم پیام بده.",
-     "meaningEN": "As soon as you arrive, please send me a message."
+     "meaningEN": "As soon as you arrive, please send me a message.",
+     "symbole": [
+      "Sobald=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -992,7 +1141,10 @@
       {
        "de": "**Solange** es **regnet**, bleiben wir hier.",
        "fa": "تا وقتی باران می‌بارد، اینجا می‌مانیم.",
-       "en": "As long as it's raining, we'll stay here."
+       "en": "As long as it's raining, we'll stay here.",
+       "symbole": [
+        "Solange=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -1010,7 +1162,10 @@
       {
        "de": "Wir warten, **bis** der Regen **aufhört**.",
        "fa": "صبر می‌کنیم تا باران بند بیاید.",
-       "en": "We'll wait until the rain stops."
+       "en": "We'll wait until the rain stops.",
+       "symbole": [
+        "bis=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "کلمه‌ی bis قبل از اسم هم می‌آید.",
@@ -1019,7 +1174,10 @@
       {
        "de": "Ich arbeite **bis** Freitag.",
        "fa": "تا جمعه کار می‌کنم.",
-       "en": "I'm working until Friday."
+       "en": "I'm working until Friday.",
+       "symbole": [
+        "bis=praep_akkusativ"
+       ]
       }
      ]
     },
@@ -1044,6 +1202,9 @@
          "fa": "کل مدت تب",
          "en": "the whole time of the fever"
         }
+       ],
+       "symbole": [
+        "solange=konnektor_unterordnend"
        ]
       },
       {
@@ -1056,6 +1217,9 @@
          "fa": "لحظه‌ی خوب شدن",
          "en": "the moment of getting well"
         }
+       ],
+       "symbole": [
+        "bis=konnektor_unterordnend"
        ]
       }
      ]
@@ -1083,7 +1247,10 @@
       {
        "de": "**Sooft** ich ihn **sehe**, lacht er.",
        "fa": "هر بار که او را می‌بینم، می‌خندد.",
-       "en": "Every time I see him, he's laughing."
+       "en": "Every time I see him, he's laughing.",
+       "symbole": [
+        "Sooft=konnektor_unterordnend"
+       ]
       }
      ]
     }
@@ -1094,39 +1261,57 @@
      "german": "Solange es regnet, bleiben wir drinnen.",
      "meaningFA": "تا وقتی باران می‌بارد، داخل می‌مانیم.",
      "meaningFAFluessig": "تا وقتی باران می‌آید، بیرون نمی‌رویم.",
-     "meaningEN": "As long as it's raining, we're staying inside."
+     "meaningEN": "As long as it's raining, we're staying inside.",
+     "symbole": [
+      "Solange=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wir warten hier, bis der Bus kommt.",
      "meaningFA": "ما اینجا منتظر می‌مانیم تا اتوبوس بیاید.",
-     "meaningEN": "We're waiting here until the bus comes."
+     "meaningEN": "We're waiting here until the bus comes.",
+     "symbole": [
+      "bis=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Solange du hier wohnst, musst du die Regeln respektieren.",
      "meaningFA": "تا وقتی اینجا زندگی می‌کنی، باید قوانین را رعایت کنی.",
-     "meaningEN": "As long as you live here, you must respect the rules."
+     "meaningEN": "As long as you live here, you must respect the rules.",
+     "symbole": [
+      "Solange=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sie übte, bis sie das Lied perfekt konnte.",
      "meaningFA": "او تمرین کرد تا اینکه آهنگ را کامل یاد گرفت.",
      "meaningFAFluessig": "آن‌قدر تمرین کرد تا آهنگ را بی‌نقص یاد گرفت.",
-     "meaningEN": "She practiced until she knew the song perfectly."
+     "meaningEN": "She practiced until she knew the song perfectly.",
+     "symbole": [
+      "bis=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Solange die Prüfung nicht bestanden ist, kann er nicht weitermachen.",
      "meaningFA": "تا وقتی امتحان قبول نشده، او نمی‌تواند ادامه دهد.",
      "meaningFAFluessig": "تا در امتحان قبول نشود، نمی‌تواند ادامه بدهد.",
-     "meaningEN": "As long as the exam isn't passed, he can't continue."
+     "meaningEN": "As long as the exam isn't passed, he can't continue.",
+     "symbole": [
+      "Solange=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Bleib bitte, bis ich zurückkomme.",
      "meaningFA": "لطفاً بمان تا برگردم.",
-     "meaningEN": "Please stay until I come back."
+     "meaningEN": "Please stay until I come back.",
+     "symbole": [
+      "bis=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -1210,6 +1395,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
    ]
   },
   {
@@ -1239,6 +1427,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
    ]
   },
   {
@@ -1300,6 +1491,9 @@
      "fa": "وقتی «als» اول بیاید، فعل جملهٔ اصلی بلافاصله بعدش می‌آید.",
      "en": "When 'als' comes first, the main clause verb follows directly."
     }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
    ]
   },
   {
@@ -1328,6 +1522,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
    ]
   },
   {
@@ -1357,6 +1554,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "ob=konnektor_unterordnend"
    ]
   },
   {
@@ -1385,6 +1585,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
    ]
   },
   {
@@ -1409,6 +1612,9 @@
      "fa": "وقتی کوچک بودم، در تهران زندگی می‌کردیم.",
      "en": "When I was little, we lived in Tehran."
     }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
    ]
   },
   {
@@ -1434,6 +1640,9 @@
      "fa": "«während» هم‌زمانی را نشان می‌دهد.",
      "en": "'während' indicates simultaneity."
     }
+   ],
+   "symbole": [
+    "Während=konnektor_unterordnend"
    ]
   },
   {
@@ -1457,6 +1666,9 @@
      "fa": "«während» دو کنش هم‌زمان را نشان می‌دهد.",
      "en": "'während' shows two simultaneous actions."
     }
+   ],
+   "symbole": [
+    "Während=konnektor_unterordnend"
    ]
   },
   {
@@ -1481,6 +1693,9 @@
      "fa": "«während» + Genitiv به‌عنوان حرف‌اضافه.",
      "en": "'während' + genitive as a preposition."
     }
+   ],
+   "symbole": [
+    "Während=praep_genitiv"
    ]
   },
   {
@@ -1510,6 +1725,9 @@
      "fa": "«während» دو کنش هم‌زمان را به هم وصل می‌کند.",
      "en": "'während' connects two simultaneous actions."
     }
+   ],
+   "symbole": [
+    "während=konnektor_unterordnend"
    ]
   },
   {
@@ -1535,6 +1753,9 @@
      "fa": "من آشپزی می‌کنم. در همین مدت شوهرم میز را می‌چیند.",
      "en": "I'm cooking. Meanwhile my husband is setting the table."
     }
+   ],
+   "symbole": [
+    "Währenddessen=konnektor_adverb"
    ]
   },
   {
@@ -1560,6 +1781,9 @@
      "fa": "در طول مسیر خوابیدم.",
      "en": "I slept during the journey."
     }
+   ],
+   "symbole": [
+    "Während=praep_genitiv"
    ]
   },
   {
@@ -1588,6 +1812,9 @@
      "fa": "موقع آشپزی موسیقی گوش می‌دهم.",
      "en": "I listen to music while I'm cooking."
     }
+   ],
+   "symbole": [
+    "Während=konnektor_unterordnend"
    ]
   },
   {
@@ -1612,6 +1839,9 @@
      "fa": "وقتی غذا می‌خوردیم، تلفن زنگ زد.",
      "en": "While we were eating, the phone rang."
     }
+   ],
+   "symbole": [
+    "Während=konnektor_unterordnend"
    ]
   },
   {
@@ -1637,6 +1867,9 @@
      "fa": "«bevor» نشان می‌دهد چیزی قبل‌تر اتفاق می‌افتد.",
      "en": "'bevor' indicates that something happens beforehand."
     }
+   ],
+   "symbole": [
+    "Bevor=konnektor_unterordnend"
    ]
   },
   {
@@ -1660,6 +1893,9 @@
      "fa": "در «nachdem»، جملهٔ پیرو در زمان قبلی‌تری می‌آید.",
      "en": "With 'nachdem', the subordinate clause is in an earlier tense."
     }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
    ]
   },
   {
@@ -1684,6 +1920,9 @@
      "fa": "«bevor» یک کنش قبل از دیگری را نشان می‌دهد.",
      "en": "'bevor' indicates an action before another one."
     }
+   ],
+   "symbole": [
+    "Bevor=konnektor_unterordnend"
    ]
   },
   {
@@ -1716,6 +1955,9 @@
      "fa": "Plusquamperfekt در جملهٔ پیرو، Präteritum در جملهٔ اصلی.",
      "en": "Plusquamperfekt in the subordinate clause, Präteritum in the main clause."
     }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
    ]
   },
   {
@@ -1748,6 +1990,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
    ]
   },
   {
@@ -1840,6 +2085,9 @@
      "fa": "بعد از اینکه غذا خوردم، راه می‌افتم.",
      "en": "After I have eaten, I'll set off."
     }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
    ]
   },
   {
@@ -1865,6 +2113,9 @@
      "fa": "«seitdem» شروع یک حالت ادامه‌دار را نشان می‌دهد.",
      "en": "'seitdem' indicates the start of an ongoing state."
     }
+   ],
+   "symbole": [
+    "Seitdem=konnektor_unterordnend"
    ]
   },
   {
@@ -1889,6 +2140,9 @@
      "fa": "«sobald» یک پیامد فوری را نشان می‌دهد.",
      "en": "'sobald' indicates an immediate consequence."
     }
+   ],
+   "symbole": [
+    "Sobald=konnektor_unterordnend"
    ]
   },
   {
@@ -1912,6 +2166,9 @@
      "fa": "«sobald» نشان می‌دهد: بلافاصله بعد از آن چیزی اتفاق می‌افتد.",
      "en": "'sobald' shows: something happens immediately after."
     }
+   ],
+   "symbole": [
+    "Sobald=konnektor_unterordnend"
    ]
   },
   {
@@ -1943,6 +2200,9 @@
      "fa": "«seitdem» + Perfekt یک حالت از یک زمان مشخص را نشان می‌دهد.",
      "en": "'seitdem' + Perfekt shows a state since a point in time."
     }
+   ],
+   "symbole": [
+    "Seitdem=konnektor_unterordnend"
    ]
   },
   {
@@ -1975,6 +2235,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Seitdem=konnektor_unterordnend"
    ]
   },
   {
@@ -2000,6 +2263,9 @@
      "fa": "به‌محض اینکه خانه رسیدی به من زنگ بزن.",
      "en": "Call me as soon as you are home."
     }
+   ],
+   "symbole": [
+    "sobald=konnektor_unterordnend"
    ]
   },
   {
@@ -2029,6 +2295,9 @@
      "fa": "همین که قطار بیاید، سوار می‌شویم.",
      "en": "We'll get on as soon as the train comes."
     }
+   ],
+   "symbole": [
+    "Sobald=konnektor_unterordnend"
    ]
   },
   {
@@ -2053,6 +2322,9 @@
      "fa": "از وقتی در وین کار می‌کند، کم می‌بینمش.",
      "en": "Since he has been working in Vienna, I rarely see him."
     }
+   ],
+   "symbole": [
+    "Seit=konnektor_unterordnend"
    ]
   },
   {
@@ -2078,6 +2350,9 @@
      "fa": "«bis» نقطهٔ پایانی را نشان می‌دهد.",
      "en": "'bis' indicates an endpoint."
     }
+   ],
+   "symbole": [
+    "bis=konnektor_unterordnend"
    ]
   },
   {
@@ -2102,6 +2377,9 @@
      "fa": "«solange» مدت زمان یکسان دو کنش را نشان می‌دهد.",
      "en": "'solange' shows an equal duration of two actions."
     }
+   ],
+   "symbole": [
+    "Solange=konnektor_unterordnend"
    ]
   },
   {
@@ -2125,6 +2403,9 @@
      "fa": "«bis» نشان می‌دهد: کنش ادامه دارد تا چیز دیگری اتفاق بیفتد.",
      "en": "'bis' shows: the action continues until something else happens."
     }
+   ],
+   "symbole": [
+    "bis=konnektor_unterordnend"
    ]
   },
   {
@@ -2151,6 +2432,9 @@
      "fa": "«bis» + Präsens نقطهٔ پایانی یک کنش را نشان می‌دهد.",
      "en": "'bis' + present tense indicates the endpoint of an action."
     }
+   ],
+   "symbole": [
+    "bis=konnektor_unterordnend"
    ]
   },
   {
@@ -2183,6 +2467,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "solange=konnektor_unterordnend"
    ]
   },
   {
@@ -2215,6 +2502,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "bis=konnektor_unterordnend"
    ]
   },
   {
@@ -2243,6 +2533,9 @@
      "fa": "صبر می‌کنیم تا باران بند بیاید.",
      "en": "We'll wait until the rain stops."
     }
+   ],
+   "symbole": [
+    "bis=konnektor_unterordnend"
    ]
   },
   {
@@ -2267,6 +2560,9 @@
      "fa": "صبر می‌کنیم تا باران بند بیاید.",
      "en": "We'll wait until the rain stops."
     }
+   ],
+   "symbole": [
+    "bis=konnektor_unterordnend"
    ]
   }
  ]

@@ -44,6 +44,10 @@
          "fa": "بیشتر فعل‌ها",
          "en": "most verbs"
         }
+       ],
+       "symbole": [
+        "habe=v.wl",
+        "gegessen=v.w.p2"
        ]
       },
       {
@@ -56,6 +60,10 @@
          "fa": "حرکت به جای تازه",
          "en": "movement to a new place"
         }
+       ],
+       "symbole": [
+        "sind=v.wl",
+        "gefahren=v.w.p2"
        ]
       },
       {
@@ -68,6 +76,10 @@
          "fa": "تغییر حالت",
          "en": "a change of state"
         }
+       ],
+       "symbole": [
+        "ist=v.wl",
+        "eingeschlafen=v.w.p2"
        ]
       }
      ]
@@ -136,12 +148,20 @@
       {
        "de": "Ich habe heute viel **gelernt**.",
        "fa": "امروز زیاد درس خواندم.",
-       "en": "I studied a lot today."
+       "en": "I studied a lot today.",
+       "symbole": [
+        "habe=v.wl",
+        "gelernt=v.k.p2"
+       ]
       },
       {
        "de": "Hast du schon Kaffee **getrunken**?",
        "fa": "قهوه خورده‌ای؟",
-       "en": "Have you had coffee yet?"
+       "en": "Have you had coffee yet?",
+       "symbole": [
+        "Hast=v.wl",
+        "getrunken=v.w.p2"
+       ]
       }
      ]
     },
@@ -159,12 +179,20 @@
       {
        "de": "Wir **haben** am Samstag Fußball **gespielt**.",
        "fa": "شنبه فوتبال بازی کردیم.",
-       "en": "We played football on Saturday."
+       "en": "We played football on Saturday.",
+       "symbole": [
+        "haben=v.wl",
+        "gespielt=v.k.p2"
+       ]
       },
       {
        "de": "**Bist** du gestern ins Kino **gegangen**?",
        "fa": "دیروز سینما رفتی؟",
-       "en": "Did you go to the cinema yesterday?"
+       "en": "Did you go to the cinema yesterday?",
+       "symbole": [
+        "Bist=v.wl",
+        "gegangen=v.w.p2"
+       ]
       },
       {
        "de": "Wir haben gespielt am Samstag Fußball.",
@@ -188,7 +216,11 @@
       {
        "de": "Gestern **habe** ich lange **geschlafen**.",
        "fa": "دیروز زیاد خوابیدم.",
-       "en": "I slept a long time yesterday."
+       "en": "I slept a long time yesterday.",
+       "symbole": [
+        "habe=v.wl",
+        "geschlafen=v.w.p2"
+       ]
       },
       {
        "de": "Ich **war** müde.",
@@ -203,7 +235,11 @@
      "id": "ex-1",
      "german": "Wir haben gestern einen Film gesehen.",
      "meaningFA": "ما دیروز یک فیلم دیدیم.",
-     "meaningEN": "We watched a movie yesterday."
+     "meaningEN": "We watched a movie yesterday.",
+     "symbole": [
+      "haben=v.wl",
+      "gesehen=v.w.p2"
+     ]
     },
     {
      "id": "ex-2",
@@ -221,6 +257,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "ist=v.wl",
+      "gefahren=v.w.p2"
      ]
     },
     {
@@ -228,7 +268,11 @@
      "german": "Hast du das Paket schon bekommen?",
      "meaningFA": "بسته را تا حالا دریافت کردی؟",
      "meaningFAFluessig": "بسته به دستت رسید؟",
-     "meaningEN": "Have you already received the package?"
+     "meaningEN": "Have you already received the package?",
+     "symbole": [
+      "Hast=v.wl",
+      "bekommen=v.w.p2"
+     ]
     },
     {
      "id": "ex-4",
@@ -246,6 +290,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "bin=v.wl",
+      "aufgewacht=v.k.p2"
      ]
     },
     {
@@ -253,14 +301,22 @@
      "german": "Ihr habt die Prüfung gut bestanden.",
      "meaningFA": "شما امتحان را خوب قبول شدید.",
      "meaningFAFluessig": "شما با نمره‌ی خوب در امتحان قبول شدید.",
-     "meaningEN": "You (pl.) passed the exam well."
+     "meaningEN": "You (pl.) passed the exam well.",
+     "symbole": [
+      "habt=v.wl",
+      "bestanden=v.w.p2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Firma hat neue Mitarbeiter eingestellt.",
      "meaningFA": "شرکت کارمندان جدید استخدام کرد.",
      "meaningFAFluessig": "شرکت چند کارمند تازه گرفته است.",
-     "meaningEN": "The company hired new employees."
+     "meaningEN": "The company hired new employees.",
+     "symbole": [
+      "hat=v.wl",
+      "eingestellt=v.k.p2"
+     ]
     }
    ],
    "tables": [
@@ -355,6 +411,9 @@
          "fa": "باقاعده: با -te",
          "en": "regular: with -te"
         }
+       ],
+       "symbole": [
+        "öffnete=v.k.pt"
        ]
       },
       {
@@ -367,6 +426,9 @@
          "fa": "بی‌قاعده: ریشه عوض می‌شود",
          "en": "irregular: the stem changes"
         }
+       ],
+       "symbole": [
+        "ging=v.w.pt"
        ]
       },
       {
@@ -376,7 +438,11 @@
       {
        "de": "Gestern **war** ich krank und **konnte** nicht kommen.",
        "fa": "دیروز مریض بودم و نتوانستم بیایم.",
-       "en": "I was ill yesterday and couldn't come."
+       "en": "I was ill yesterday and couldn't come.",
+       "symbole": [
+        "war=v.w.pt",
+        "konnte=v.w.pt"
+       ]
       }
      ]
     },
@@ -394,12 +460,18 @@
       {
        "de": "Ich **wohnte** in Graz.",
        "fa": "در گراتس زندگی می‌کردم.",
-       "en": "I lived in Graz."
+       "en": "I lived in Graz.",
+       "symbole": [
+        "wohnte=v.k.pt"
+       ]
       },
       {
        "de": "Sie **wohnte** in Linz.",
        "fa": "او در لینتس زندگی می‌کرد.",
-       "en": "She lived in Linz."
+       "en": "She lived in Linz.",
+       "symbole": [
+        "wohnte=v.k.pt"
+       ]
       },
       {
        "fa": "اگر ریشه به -t یا -d ختم شود، یک -e- اضافه می‌شود:",
@@ -408,7 +480,10 @@
       {
        "de": "Mein Opa **arbeitete** in einer Fabrik.",
        "fa": "پدربزرگم در یک کارخانه کار می‌کرد.",
-       "en": "My grandfather worked in a factory."
+       "en": "My grandfather worked in a factory.",
+       "symbole": [
+        "arbeitete=v.k.pt"
+       ]
       },
       {
        "de": "Mein Opa arbeitet früher in einer Fabrik.",
@@ -460,7 +535,11 @@
       {
        "de": "Ich **war** gestern müde und **hatte** Hunger.",
        "fa": "دیروز خسته و گرسنه بودم.",
-       "en": "I was tired and hungry yesterday."
+       "en": "I was tired and hungry yesterday.",
+       "symbole": [
+        "war=v.w.pt",
+        "hatte=v.w.pt"
+       ]
       }
      ]
     }
@@ -470,38 +549,56 @@
      "id": "ex-1",
      "german": "Er wohnte früher in München.",
      "meaningFA": "او قبلاً در مونیخ زندگی می‌کرد.",
-     "meaningEN": "He used to live in Munich."
+     "meaningEN": "He used to live in Munich.",
+     "symbole": [
+      "wohnte=v.k.pt"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wir hatten letztes Jahr wenig Zeit.",
      "meaningFA": "ما سال گذشته وقت کمی داشتیم.",
      "meaningFAFluessig": "پارسال کم وقت داشتیم.",
-     "meaningEN": "We had little time last year."
+     "meaningEN": "We had little time last year.",
+     "symbole": [
+      "hatten=v.w.pt"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Sie war als Kind sehr schüchtern.",
      "meaningFA": "او در کودکی خیلی خجالتی بود.",
-     "meaningEN": "She was very shy as a child."
+     "meaningEN": "She was very shy as a child.",
+     "symbole": [
+      "war=v.w.pt"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich konnte damals kein Wort Deutsch.",
      "meaningFA": "من آن‌موقع اصلاً آلمانی بلد نبودم.",
-     "meaningEN": "I couldn't speak a word of German back then."
+     "meaningEN": "I couldn't speak a word of German back then.",
+     "symbole": [
+      "konnte=v.w.pt"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Die Geschichte endete sehr traurig.",
      "meaningFA": "داستان خیلی غم‌انگیز تمام شد.",
-     "meaningEN": "The story ended very sadly."
+     "meaningEN": "The story ended very sadly.",
+     "symbole": [
+      "endete=v.k.pt"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wir gingen jeden Sommer ans Meer.",
      "meaningFA": "ما هر تابستان به دریا می‌رفتیم.",
-     "meaningEN": "We went to the sea every summer."
+     "meaningEN": "We went to the sea every summer.",
+     "symbole": [
+      "gingen=v.w.pt"
+     ]
     }
    ],
    "tables": [
@@ -673,17 +770,27 @@
       {
        "de": "Er **wird** wohl noch im Stau **stehen**.",
        "fa": "احتمالاً هنوز در ترافیک است.",
-       "en": "He is probably still stuck in traffic."
+       "en": "He is probably still stuck in traffic.",
+       "symbole": [
+        "wird=v.w.pr"
+       ]
       },
       {
        "de": "Sie **wird** den Bus **verpasst haben**.",
        "fa": "حتماً اتوبوس را از دست داده است.",
-       "en": "She must have missed the bus."
+       "en": "She must have missed the bus.",
+       "symbole": [
+        "wird=v.w.pr"
+       ]
       },
       {
        "de": "Er ist nicht da. Er **wird** krank **sein**.",
        "fa": "نیست. حتماً مریض است.",
-       "en": "He isn't here. He is probably ill."
+       "en": "He isn't here. He is probably ill.",
+       "symbole": [
+        "ist=v.w.pr",
+        "wird=v.w.pr"
+       ]
       }
      ]
     },
@@ -701,12 +808,20 @@
       {
        "de": "Bis Freitag **werde** ich den Bericht **geschrieben haben**.",
        "fa": "تا جمعه گزارش را نوشته‌ام.",
-       "en": "I will have written the report by Friday."
+       "en": "I will have written the report by Friday.",
+       "symbole": [
+        "werde=v.w.pr",
+        "geschrieben=v.w.p2"
+       ]
       },
       {
        "de": "Bis Freitag **habe** ich den Bericht **geschrieben**.",
        "fa": "تا جمعه گزارش را نوشته‌ام.",
-       "en": "I'll have written the report by Friday."
+       "en": "I'll have written the report by Friday.",
+       "symbole": [
+        "habe=v.w.pr",
+        "geschrieben=v.w.p2"
+       ]
       }
      ]
     },
@@ -724,12 +839,19 @@
       {
        "de": "Ich sitze also im Zug, und plötzlich **geht** das Licht aus.",
        "fa": "در قطار نشسته‌ام که یک‌دفعه چراغ خاموش می‌شود.",
-       "en": "So I'm sitting on the train and suddenly the light goes out."
+       "en": "So I'm sitting on the train and suddenly the light goes out.",
+       "symbole": [
+        "sitze=v.w.pr",
+        "geht … aus=v.w.pr"
+       ]
       },
       {
        "de": "1756 **kommt** Mozart in Salzburg zur Welt.",
        "fa": "موتسارت سال ۱۷۵۶ در سالزبورگ به دنیا می‌آید.",
-       "en": "Mozart is born in Salzburg in 1756."
+       "en": "Mozart is born in Salzburg in 1756.",
+       "symbole": [
+        "kommt=v.w.pr"
+       ]
       }
      ]
     }
@@ -739,31 +861,50 @@
      "id": "ex-1",
      "german": "Das wird schon stimmen.",
      "meaningFA": "لابد درست است.",
-     "meaningEN": "That's probably right."
+     "meaningEN": "That's probably right.",
+     "symbole": [
+      "wird=v.w.pr"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Er wird seine Brille wieder vergessen haben.",
      "meaningFA": "حتماً باز عینکش را جا گذاشته است.",
-     "meaningEN": "He has probably forgotten his glasses again."
+     "meaningEN": "He has probably forgotten his glasses again.",
+     "symbole": [
+      "wird=v.w.pr",
+      "vergessen=v.w.p2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "In einer Stunde habe ich alles aufgeräumt.",
      "meaningFA": "یک ساعت دیگر همه‌جا را مرتب کرده‌ام.",
-     "meaningEN": "I'll have tidied everything up in an hour."
+     "meaningEN": "I'll have tidied everything up in an hour.",
+     "symbole": [
+      "habe=v.w.pr",
+      "aufgeräumt=v.k.p2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Bis 2040 wird sich vieles verändert haben.",
      "meaningFA": "تا سال ۲۰۴۰ خیلی چیزها عوض شده است.",
-     "meaningEN": "By 2040 many things will have changed."
+     "meaningEN": "By 2040 many things will have changed.",
+     "symbole": [
+      "wird=v.w.pr",
+      "verändert=v.k.p2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wo ist Tom? Er wird im Garten sein.",
      "meaningFA": "تام کجاست؟ لابد در باغچه است.",
-     "meaningEN": "Where's Tom? He's probably in the garden."
+     "meaningEN": "Where's Tom? He's probably in the garden.",
+     "symbole": [
+      "ist=v.w.pr",
+      "wird=v.w.pr"
+     ]
     },
     {
      "id": "ex-6",
@@ -862,17 +1003,26 @@
       {
        "de": "Ich **koche** gerade.",
        "fa": "الان دارم آشپزی می‌کنم.",
-       "en": "I'm cooking right now."
+       "en": "I'm cooking right now.",
+       "symbole": [
+        "koche=v.k.pr"
+       ]
       },
       {
        "de": "Wasser **kocht** bei 100 Grad.",
        "fa": "آب در صد درجه می‌جوشد.",
-       "en": "Water boils at 100 degrees."
+       "en": "Water boils at 100 degrees.",
+       "symbole": [
+        "kocht=v.k.pr"
+       ]
       },
       {
        "de": "Morgen **koche** ich für alle.",
        "fa": "فردا برای همه آشپزی می‌کنم.",
-       "en": "Tomorrow I'll cook for everyone."
+       "en": "Tomorrow I'll cook for everyone.",
+       "symbole": [
+        "koche=v.k.pr"
+       ]
       },
       {
        "fa": "کاری که شروع شده و هنوز ادامه دارد:",
@@ -881,7 +1031,10 @@
       {
        "de": "Ich **wohne** seit drei Jahren hier.",
        "fa": "سه سال است اینجا زندگی می‌کنم.",
-       "en": "I have lived here for three years."
+       "en": "I have lived here for three years.",
+       "symbole": [
+        "wohne=v.k.pr"
+       ]
       },
       {
        "de": "Ich habe seit drei Jahren hier gewohnt.",
@@ -905,17 +1058,27 @@
       {
        "de": "Gestern **habe** ich Anna **getroffen**.",
        "fa": "دیروز آنا را دیدم.",
-       "en": "I met Anna yesterday."
+       "en": "I met Anna yesterday.",
+       "symbole": [
+        "habe=v.w.pr",
+        "getroffen=v.w.p2"
+       ]
       },
       {
        "de": "Eines Tages **traf** der König eine alte Frau.",
        "fa": "روزی پادشاه پیرزنی را دید.",
-       "en": "One day the king met an old woman."
+       "en": "One day the king met an old woman.",
+       "symbole": [
+        "traf=v.w.pt"
+       ]
       },
       {
        "de": "Ich **musste** gestern arbeiten.",
        "fa": "دیروز باید کار می‌کردم.",
-       "en": "I had to work yesterday."
+       "en": "I had to work yesterday.",
+       "symbole": [
+        "musste=v.w.pt"
+       ]
       }
      ]
     },
@@ -933,7 +1096,12 @@
       {
        "de": "Als ich kam, **war** der Zug schon **abgefahren**.",
        "fa": "وقتی رسیدم، قطار رفته بود.",
-       "en": "When I arrived, the train had already left."
+       "en": "When I arrived, the train had already left.",
+       "symbole": [
+        "kam=v.w.pt",
+        "war=v.w.pt",
+        "abgefahren=v.w.p2"
+       ]
       },
       {
        "fa": "برای قول یا پیش‌بینی:",
@@ -942,7 +1110,10 @@
       {
        "de": "Ich **werde** dir **helfen**.",
        "fa": "کمکت می‌کنم.",
-       "en": "I will help you."
+       "en": "I will help you.",
+       "symbole": [
+        "werde=v.w.pr"
+       ]
       }
      ]
     }
@@ -952,37 +1123,59 @@
      "id": "ex-1",
      "german": "Nächste Woche besuchen wir unsere Eltern.",
      "meaningFA": "هفته‌ی بعد به دیدن پدر و مادرمان می‌رویم.",
-     "meaningEN": "We're visiting our parents next week."
+     "meaningEN": "We're visiting our parents next week.",
+     "symbole": [
+      "besuchen=v.k.pr"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sie arbeitet seit Januar in Dornbirn.",
      "meaningFA": "از ژانویه در دورنبیرن کار می‌کند.",
-     "meaningEN": "She has been working in Dornbirn since January."
+     "meaningEN": "She has been working in Dornbirn since January.",
+     "symbole": [
+      "arbeitet=v.k.pr"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Es war einmal ein König, der hatte drei Töchter.",
      "meaningFA": "یکی بود یکی نبود، پادشاهی سه دختر داشت.",
-     "meaningEN": "Once upon a time there was a king who had three daughters."
+     "meaningEN": "Once upon a time there was a king who had three daughters.",
+     "symbole": [
+      "war=v.w.pt",
+      "hatte=v.w.pt"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Nachdem wir gegessen hatten, gingen wir spazieren.",
      "meaningFA": "بعد از اینکه غذا خوردیم، رفتیم پیاده‌روی.",
-     "meaningEN": "After we had eaten, we went for a walk."
+     "meaningEN": "After we had eaten, we went for a walk.",
+     "symbole": [
+      "gegessen=v.w.p2",
+      "hatten=v.w.pt",
+      "gingen=v.w.pt"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das Wetter wird morgen besser werden.",
      "meaningFA": "هوا فردا بهتر می‌شود.",
-     "meaningEN": "The weather will get better tomorrow."
+     "meaningEN": "The weather will get better tomorrow.",
+     "symbole": [
+      "wird=v.w.pr"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Hast du schon mit dem Arzt gesprochen?",
      "meaningFA": "با پزشک حرف زده‌ای؟",
-     "meaningEN": "Have you already spoken to the doctor?"
+     "meaningEN": "Have you already spoken to the doctor?",
+     "symbole": [
+      "Hast=v.w.pr",
+      "gesprochen=v.w.p2"
+     ]
     }
    ],
    "tables": [
@@ -1075,12 +1268,22 @@
       {
        "de": "Der Zug **war** schon **abgefahren**, als wir kamen.",
        "fa": "وقتی رسیدیم، قطار رفته بود.",
-       "en": "The train had already left when we arrived."
+       "en": "The train had already left when we arrived.",
+       "symbole": [
+        "war=v.w.pt",
+        "abgefahren=v.w.p2",
+        "kamen=v.w.pt"
+       ]
       },
       {
        "de": "Nachdem er **gegessen hatte**, ging er schlafen.",
        "fa": "بعد از اینکه غذا خورد، رفت خوابید.",
-       "en": "After he had eaten, he went to bed."
+       "en": "After he had eaten, he went to bed.",
+       "symbole": [
+        "gegessen=v.w.p2",
+        "hatte=v.w.pt",
+        "ging=v.w.pt"
+       ]
       }
      ]
     },
@@ -1112,7 +1315,11 @@
       {
        "de": "Er **war** schon nach Hause **gegangen**.",
        "fa": "او دیگر به خانه رفته بود.",
-       "en": "He had already gone home."
+       "en": "He had already gone home.",
+       "symbole": [
+        "war=v.w.pt",
+        "gegangen=v.w.p2"
+       ]
       },
       {
        "de": "Er hatte schon nach Hause gegangen.",
@@ -1148,12 +1355,21 @@
          "fa": "بعد",
          "en": "then"
         }
+       ],
+       "symbole": [
+        "war=v.w.pt",
+        "geschlafen=v.w.p2",
+        "hatte=v.w.pt"
        ]
       },
       {
        "de": "Ich **hatte** vorher noch nie Schnee **gesehen**.",
        "fa": "قبل از آن هیچ‌وقت برف ندیده بودم.",
-       "en": "I had never seen snow before."
+       "en": "I had never seen snow before.",
+       "symbole": [
+        "hatte=v.w.pt",
+        "gesehen=v.w.p2"
+       ]
       }
      ]
     }
@@ -1164,42 +1380,71 @@
      "german": "Nachdem er gegessen hatte, ging er spazieren.",
      "meaningFA": "بعد از اینکه غذا خورده بود، رفت پیاده‌روی.",
      "meaningFAFluessig": "بعد از اینکه غذا خورد، رفت قدم بزند.",
-     "meaningEN": "After he had eaten, he went for a walk."
+     "meaningEN": "After he had eaten, he went for a walk.",
+     "symbole": [
+      "gegessen=v.w.p2",
+      "hatte=v.w.pt",
+      "ging=v.w.pt"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wir waren schon angekommen, als es zu regnen begann.",
      "meaningFA": "ما قبلاً رسیده بودیم که باران شروع شد.",
      "meaningFAFluessig": "وقتی باران گرفت، ما دیگر رسیده بودیم.",
-     "meaningEN": "We had already arrived when it started to rain."
+     "meaningEN": "We had already arrived when it started to rain.",
+     "symbole": [
+      "waren=v.w.pt",
+      "angekommen=v.w.p2",
+      "begann=v.w.pt"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Sie hatte den Brief nicht gelesen, bevor sie antwortete.",
      "meaningFA": "او نامه را نخوانده بود قبل از اینکه جواب بدهد.",
      "meaningFAFluessig": "قبل از جواب دادن، نامه را نخوانده بود.",
-     "meaningEN": "She had not read the letter before she replied."
+     "meaningEN": "She had not read the letter before she replied.",
+     "symbole": [
+      "hatte=v.w.pt",
+      "gelesen=v.w.p2",
+      "antwortete=v.k.pt"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich hatte meine Schlüssel vergessen und musste zurückgehen.",
      "meaningFA": "من کلیدهایم را فراموش کرده بودم و مجبور شدم برگردم.",
      "meaningFAFluessig": "کلیدهایم را جا گذاشته بودم و مجبور شدم برگردم.",
-     "meaningEN": "I had forgotten my keys and had to go back."
+     "meaningEN": "I had forgotten my keys and had to go back.",
+     "symbole": [
+      "hatte=v.w.pt",
+      "vergessen=v.w.p2",
+      "musste=v.w.pt"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Ihr wart schon eingeschlafen, als wir nach Hause kamen.",
      "meaningFA": "شما قبلاً خوابتان برده بود که ما به خانه رسیدیم.",
      "meaningFAFluessig": "وقتی به خانه رسیدیم، شما خوابتان برده بود.",
-     "meaningEN": "You (pl.) had already fallen asleep when we came home."
+     "meaningEN": "You (pl.) had already fallen asleep when we came home.",
+     "symbole": [
+      "wart=v.w.pt",
+      "eingeschlafen=v.w.p2",
+      "kamen=v.w.pt"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Firma hatte das Projekt beendet, bevor das Budget endete.",
      "meaningFA": "شرکت پروژه را تمام کرده بود قبل از اینکه بودجه تمام شود.",
      "meaningFAFluessig": "شرکت قبل از تمام شدن بودجه، پروژه را تمام کرده بود.",
-     "meaningEN": "The company had finished the project before the budget ran out."
+     "meaningEN": "The company had finished the project before the budget ran out.",
+     "symbole": [
+      "hatte=v.w.pt",
+      "endete=v.k.pt"
+     ]
     }
    ],
    "tables": [
@@ -1308,6 +1553,10 @@
          "fa": "قول یا برنامه",
          "en": "a promise or plan"
         }
+       ],
+       "symbole": [
+        "werde=v.wl",
+        "anrufen=v.w.t"
        ]
       },
       {
@@ -1320,6 +1569,10 @@
          "fa": "حدس",
          "en": "a guess"
         }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "sein=v.wl"
        ]
       },
       {
@@ -1347,12 +1600,20 @@
       {
        "de": "Er **wird** morgen **kommen**.",
        "fa": "او فردا می‌آید.",
-       "en": "He will come tomorrow."
+       "en": "He will come tomorrow.",
+       "symbole": [
+        "wird=v.wl",
+        "kommen=v.w"
+       ]
       },
       {
        "de": "Ich glaube, dass er morgen **kommen wird**.",
        "fa": "فکر می‌کنم فردا بیاید.",
-       "en": "I think that he will come tomorrow."
+       "en": "I think that he will come tomorrow.",
+       "symbole": [
+        "kommen=v.w",
+        "wird=v.wl"
+       ]
       },
       {
        "fa": "با فعل وجهی دو مصدر آخر جمله می‌آید:",
@@ -1361,7 +1622,12 @@
       {
        "de": "Wir **werden** lange **warten müssen**.",
        "fa": "باید مدت زیادی صبر کنیم.",
-       "en": "We will have to wait a long time."
+       "en": "We will have to wait a long time.",
+       "symbole": [
+        "werden=v.wl",
+        "warten=v.k",
+        "müssen=v.wo"
+       ]
       }
      ]
     },
@@ -1386,6 +1652,9 @@
          "fa": "اسم: تغییر، «شدن»",
          "en": "noun: change, to become"
         }
+       ],
+       "symbole": [
+        "wird=v.wl"
        ]
       },
       {
@@ -1398,6 +1667,10 @@
          "fa": "مصدر: آینده",
          "en": "infinitive: future"
         }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "kochen=v.k"
        ]
       },
       {
@@ -1410,6 +1683,10 @@
          "fa": "Partizip II: مجهول",
          "en": "Partizip II: passive"
         }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "gekocht=v.k.p2"
        ]
       }
      ]
@@ -1421,28 +1698,44 @@
      "german": "Ich werde nächstes Jahr nach Kanada reisen.",
      "meaningFA": "من سال آینده به کانادا سفر خواهم کرد.",
      "meaningFAFluessig": "سال آینده به کانادا سفر می‌کنم.",
-     "meaningEN": "I will travel to Canada next year."
+     "meaningEN": "I will travel to Canada next year.",
+     "symbole": [
+      "werde=v.wl",
+      "reisen=v.k"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sie wird die Prüfung sicher bestehen.",
      "meaningFA": "او مطمئناً امتحان را قبول خواهد شد.",
      "meaningFAFluessig": "او حتماً در امتحان قبول می‌شود.",
-     "meaningEN": "She will surely pass the exam."
+     "meaningEN": "She will surely pass the exam.",
+     "symbole": [
+      "wird=v.wl",
+      "bestehen=v.w.u"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wir werden das Haus bis Sommer renovieren.",
      "meaningFA": "ما خانه را تا تابستان بازسازی خواهیم کرد.",
      "meaningFAFluessig": "خانه را تا تابستان بازسازی می‌کنیم.",
-     "meaningEN": "We will renovate the house by summer."
+     "meaningEN": "We will renovate the house by summer.",
+     "symbole": [
+      "werden=v.wl",
+      "renovieren=v.k"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Wirst du morgen Zeit haben?",
      "meaningFA": "فردا وقت خواهی داشت؟",
      "meaningFAFluessig": "فردا وقت داری؟",
-     "meaningEN": "Will you have time tomorrow?"
+     "meaningEN": "Will you have time tomorrow?",
+     "symbole": [
+      "Wirst=v.wl",
+      "haben=v.wl"
+     ]
     },
     {
      "id": "ex-5",
@@ -1456,6 +1749,10 @@
        "fa": "حدس دربارهٔ زمان حال.",
        "en": "Assumption about the present."
       }
+     ],
+     "symbole": [
+      "wird=v.wl",
+      "sein=v.wl"
      ]
     },
     {
@@ -1463,7 +1760,11 @@
      "german": "Die Preise werden im Herbst steigen.",
      "meaningFA": "قیمت‌ها در پاییز افزایش خواهند یافت.",
      "meaningFAFluessig": "قیمت‌ها پاییز بالا می‌رود.",
-     "meaningEN": "Prices will rise in autumn."
+     "meaningEN": "Prices will rise in autumn.",
+     "symbole": [
+      "werden=v.wl",
+      "steigen=v.w"
+     ]
     }
    ],
    "tables": [
@@ -1556,7 +1857,12 @@
       {
        "de": "Bis Freitag **werde** ich alles **erledigt haben**.",
        "fa": "تا جمعه همه‌ی کارها را تمام کرده‌ام.",
-       "en": "By Friday I will have finished everything."
+       "en": "By Friday I will have finished everything.",
+       "symbole": [
+        "werde=v.wl",
+        "erledigt=v.k.p2",
+        "haben=v.wl"
+       ]
       },
       {
        "fa": "بیشتر وقت‌ها حدسی درباره‌ی گذشته است:",
@@ -1565,7 +1871,11 @@
       {
        "de": "Sie **wird** den Bus **verpasst haben**.",
        "fa": "احتمالاً به اتوبوس نرسیده است.",
-       "en": "She has probably missed the bus."
+       "en": "She has probably missed the bus.",
+       "symbole": [
+        "wird=v.wl",
+        "haben=v.wl"
+       ]
       }
      ]
     },
@@ -1583,7 +1893,12 @@
       {
        "de": "Er **wird** schon nach Hause **gegangen sein**.",
        "fa": "احتمالاً دیگر به خانه رفته است.",
-       "en": "He will have gone home already."
+       "en": "He will have gone home already.",
+       "symbole": [
+        "wird=v.wl",
+        "gegangen=v.w.p2",
+        "sein=v.wl"
+       ]
       },
       {
        "de": "Er wird schon nach Hause gegangen haben.",
@@ -1598,7 +1913,12 @@
       {
        "de": "Ich denke, dass er schon **gegangen sein wird**.",
        "fa": "فکر می‌کنم دیگر رفته باشد.",
-       "en": "I think he will have left already."
+       "en": "I think he will have left already.",
+       "symbole": [
+        "gegangen=v.w.p2",
+        "sein=v.wl",
+        "wird=v.wl"
+       ]
       }
      ]
     },
@@ -1623,6 +1943,11 @@
          "fa": "نوشتاری",
          "en": "written style"
         }
+       ],
+       "symbole": [
+        "werde=v.wl",
+        "erledigt=v.k.p2",
+        "haben=v.wl"
        ]
       },
       {
@@ -1635,6 +1960,10 @@
          "fa": "گفت‌وگو",
          "en": "conversation"
         }
+       ],
+       "symbole": [
+        "habe=v.wl",
+        "erledigt=v.k.p2"
        ]
       }
      ]
@@ -1653,12 +1982,22 @@
       {
        "de": "Er **wird** es **wohl vergessen haben**.",
        "fa": "لابد فراموش کرده است.",
-       "en": "He has probably forgotten it."
+       "en": "He has probably forgotten it.",
+       "symbole": [
+        "wird=v.wl",
+        "vergessen=v.w.p2",
+        "haben=v.wl"
+       ]
       },
       {
        "de": "Sie **wird bestimmt** im Stau **gestanden haben**.",
        "fa": "حتماً در ترافیک مانده بوده.",
-       "en": "She must have been stuck in traffic."
+       "en": "She must have been stuck in traffic.",
+       "symbole": [
+        "wird=v.wl",
+        "gestanden=v.w.p2",
+        "haben=v.wl"
+       ]
       }
      ]
     }
@@ -1669,7 +2008,11 @@
      "german": "Bis nächsten Monat werden wir das Projekt beendet haben.",
      "meaningFA": "تا ماه بعد ما پروژه را تمام کرده خواهیم بود.",
      "meaningFAFluessig": "تا ماه بعد پروژه را تمام کرده‌ایم.",
-     "meaningEN": "By next month, we will have finished the project."
+     "meaningEN": "By next month, we will have finished the project.",
+     "symbole": [
+      "werden=v.wl",
+      "haben=v.wl"
+     ]
     },
     {
      "id": "ex-2",
@@ -1683,6 +2026,11 @@
        "fa": "حدس دربارهٔ گذشته.",
        "en": "Assumption about the past."
       }
+     ],
+     "symbole": [
+      "wird=v.wl",
+      "angekommen=v.w.p2",
+      "sein=v.wl"
      ]
     },
     {
@@ -1690,28 +2038,48 @@
      "german": "Er wird das Buch bis morgen gelesen haben.",
      "meaningFA": "او کتاب را تا فردا خوانده خواهد بود.",
      "meaningFAFluessig": "تا فردا کتاب را خوانده است.",
-     "meaningEN": "He will have read the book by tomorrow."
+     "meaningEN": "He will have read the book by tomorrow.",
+     "symbole": [
+      "wird=v.wl",
+      "gelesen=v.w.p2",
+      "haben=v.wl"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Werdet ihr die Prüfung bis dann bestanden haben?",
      "meaningFA": "شما تا آن‌موقع امتحان را قبول شده خواهید بود؟",
      "meaningFAFluessig": "تا آن موقع در امتحان قبول شده‌اید؟",
-     "meaningEN": "Will you (pl.) have passed the exam by then?"
+     "meaningEN": "Will you (pl.) have passed the exam by then?",
+     "symbole": [
+      "Werdet=v.wl",
+      "bestanden=v.w.p2",
+      "haben=v.wl"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wir werden umgezogen sein, bevor der Winter beginnt.",
      "meaningFA": "ما اسباب‌کشی کرده خواهیم بود قبل از شروع زمستان.",
      "meaningFAFluessig": "قبل از شروع زمستان اسباب‌کشی کرده‌ایم.",
-     "meaningEN": "We will have moved before winter begins."
+     "meaningEN": "We will have moved before winter begins.",
+     "symbole": [
+      "werden=v.wl",
+      "umgezogen=v.w.p2",
+      "sein=v.wl"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Firma wird bis Jahresende expandiert haben.",
      "meaningFA": "شرکت تا پایان سال گسترش یافته خواهد بود.",
      "meaningFAFluessig": "تا آخر سال شرکت بزرگ‌تر شده است.",
-     "meaningEN": "The company will have expanded by the end of the year."
+     "meaningEN": "The company will have expanded by the end of the year.",
+     "symbole": [
+      "wird=v.wl",
+      "expandiert=v.k.p2",
+      "haben=v.wl"
+     ]
     }
    ],
    "tables": [
@@ -1813,12 +2181,22 @@
       {
        "de": "Als wir ankamen, **war** das Zimmer schon **vergeben worden**.",
        "fa": "وقتی رسیدیم، اتاق را به کس دیگری داده بودند.",
-       "en": "When we arrived, the room had already been given away."
+       "en": "When we arrived, the room had already been given away.",
+       "symbole": [
+        "war=v.w.pt",
+        "vergeben=v.w.p2",
+        "worden=v.w.p2"
+       ]
       },
       {
        "de": "Die Straße **war gesperrt worden**.",
        "fa": "خیابان را بسته بودند.",
-       "en": "The street had been closed."
+       "en": "The street had been closed.",
+       "symbole": [
+        "war=v.w.pt",
+        "gesperrt=v.k.p2",
+        "worden=v.w.p2"
+       ]
       },
       {
        "de": "Die Straße war gesperrt geworden.",
@@ -1842,7 +2220,10 @@
       {
        "de": "Ich **hatte** lange **warten müssen**.",
        "fa": "مجبور شده بودم مدت زیادی صبر کنم.",
-       "en": "I had had to wait a long time."
+       "en": "I had had to wait a long time.",
+       "symbole": [
+        "hatte=v.w.pt"
+       ]
       },
       {
        "de": "Ich hatte lange warten gemusst.",
@@ -1857,7 +2238,11 @@
       {
        "de": "Sie war müde, weil sie nachts **hatte arbeiten müssen**.",
        "fa": "خسته بود، چون مجبور شده بود شب کار کند.",
-       "en": "She was tired because she had had to work at night."
+       "en": "She was tired because she had had to work at night.",
+       "symbole": [
+        "war=v.w.pt",
+        "hatte=v.w.pt"
+       ]
       }
      ]
     },
@@ -1875,12 +2260,22 @@
       {
        "de": "**Kaum hatte** ich mich **gesetzt**, da klingelte es.",
        "fa": "تازه نشسته بودم که زنگ زدند.",
-       "en": "I had hardly sat down when the bell rang."
+       "en": "I had hardly sat down when the bell rang.",
+       "symbole": [
+        "hatte=v.w.pt",
+        "gesetzt=v.k.p2",
+        "klingelte=v.k.pt"
+       ]
       },
       {
        "de": "**Kaum war** er **eingeschlafen**, da weinte das Baby.",
        "fa": "تازه خوابش برده بود که بچه گریه کرد.",
-       "en": "He had hardly fallen asleep when the baby cried."
+       "en": "He had hardly fallen asleep when the baby cried.",
+       "symbole": [
+        "war=v.w.pt",
+        "eingeschlafen=v.w.p2",
+        "weinte=v.k.pt"
+       ]
       }
      ]
     }
@@ -1890,37 +2285,62 @@
      "id": "ex-1",
      "german": "Der Patient war schon zweimal operiert worden.",
      "meaningFA": "بیمار قبلاً دو بار عمل شده بود.",
-     "meaningEN": "The patient had already been operated on twice."
+     "meaningEN": "The patient had already been operated on twice.",
+     "symbole": [
+      "war=v.w.pt",
+      "operiert=v.k.p2",
+      "worden=v.w.p2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wir hatten das Treffen verschieben müssen.",
      "meaningFA": "مجبور شده بودیم جلسه را عقب بیندازیم.",
-     "meaningEN": "We had had to postpone the meeting."
+     "meaningEN": "We had had to postpone the meeting.",
+     "symbole": [
+      "hatten=v.w.pt"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Kaum hatten wir das Zelt aufgebaut, begann es zu regnen.",
      "meaningFA": "تازه چادر را زده بودیم که باران گرفت.",
-     "meaningEN": "We had hardly put up the tent when it started to rain."
+     "meaningEN": "We had hardly put up the tent when it started to rain.",
+     "symbole": [
+      "hatten=v.w.pt",
+      "aufgebaut=v.k.p2",
+      "begann=v.w.pt"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Die Fenster waren kurz vorher geputzt worden.",
      "meaningFA": "پنجره‌ها را کمی قبل تمیز کرده بودند.",
-     "meaningEN": "The windows had been cleaned shortly before."
+     "meaningEN": "The windows had been cleaned shortly before.",
+     "symbole": [
+      "waren=v.w.pt",
+      "geputzt=v.k.p2",
+      "worden=v.w.p2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Sie hatte noch nie allein verreisen dürfen.",
      "meaningFA": "هیچ‌وقت اجازه نداشته بود تنها به سفر برود.",
-     "meaningEN": "She had never been allowed to travel alone."
+     "meaningEN": "She had never been allowed to travel alone.",
+     "symbole": [
+      "hatte=v.w.pt"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Mein Koffer war vertauscht worden.",
      "meaningFA": "چمدان مرا عوضی برده بودند.",
-     "meaningEN": "My suitcase had been switched by mistake."
+     "meaningEN": "My suitcase had been switched by mistake.",
+     "symbole": [
+      "war=v.w.pt",
+      "worden=v.w.p2"
+     ]
     }
    ],
    "tables": [
@@ -2008,7 +2428,13 @@
       {
        "de": "Das Paket **wird** schon **zugestellt worden sein**.",
        "fa": "احتمالاً بسته را تحویل داده‌اند.",
-       "en": "The parcel will have been delivered already."
+       "en": "The parcel will have been delivered already.",
+       "symbole": [
+        "wird=v.wl",
+        "zugestellt=v.k.p2",
+        "worden=v.w.p2",
+        "sein=v.wl"
+       ]
       },
       {
        "de": "Das Paket wird schon zugestellt geworden sein.",
@@ -2032,7 +2458,13 @@
       {
        "de": "Sie **wird** lange **haben warten müssen**.",
        "fa": "لابد مجبور شده مدت زیادی صبر کند.",
-       "en": "She will have had to wait a long time."
+       "en": "She will have had to wait a long time.",
+       "symbole": [
+        "wird=v.wl",
+        "haben=v.wl",
+        "warten=v.k",
+        "müssen=v.wo"
+       ]
       },
       {
        "de": "Sie wird lange warten gemusst haben.",
@@ -2063,6 +2495,10 @@
          "fa": "تقریباً مطمئنم",
          "en": "almost certain"
         }
+       ],
+       "symbole": [
+        "gewusst=v.w.p2",
+        "haben=v.wl"
        ]
       },
       {
@@ -2075,6 +2511,10 @@
          "fa": "محتمل",
          "en": "probable"
         }
+       ],
+       "symbole": [
+        "gewusst=v.w.p2",
+        "haben=v.wl"
        ]
       },
       {
@@ -2087,6 +2527,10 @@
          "fa": "ممکن",
          "en": "possible"
         }
+       ],
+       "symbole": [
+        "gewusst=v.w.p2",
+        "haben=v.wl"
        ]
       },
       {
@@ -2096,7 +2540,12 @@
       {
        "de": "Er **wird schon** seine Gründe **gehabt haben**.",
        "fa": "لابد دلیلی داشته است.",
-       "en": "He’ll have had his reasons."
+       "en": "He’ll have had his reasons.",
+       "symbole": [
+        "wird=v.wl",
+        "gehabt=v.w.p2",
+        "haben=v.wl"
+       ]
       }
      ]
     }
@@ -2106,37 +2555,67 @@
      "id": "ex-1",
      "german": "Das Haus wird um 1900 gebaut worden sein.",
      "meaningFA": "این خانه احتمالاً حدود سال ۱۹۰۰ ساخته شده است.",
-     "meaningEN": "The house was probably built around 1900."
+     "meaningEN": "The house was probably built around 1900.",
+     "symbole": [
+      "wird=v.wl",
+      "gebaut=v.k.p2",
+      "worden=v.w.p2",
+      "sein=v.wl"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Er wird den Flug haben umbuchen müssen.",
      "meaningFA": "لابد مجبور شده پروازش را عوض کند.",
-     "meaningEN": "He will have had to change his flight."
+     "meaningEN": "He will have had to change his flight.",
+     "symbole": [
+      "wird=v.wl",
+      "haben=v.wl",
+      "müssen=v.wo"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Man wird dich nicht erkannt haben.",
      "meaningFA": "لابد تو را نشناخته‌اند.",
-     "meaningEN": "They probably didn’t recognise you."
+     "meaningEN": "They probably didn’t recognise you.",
+     "symbole": [
+      "wird=v.wl",
+      "erkannt=v.h.p2",
+      "haben=v.wl"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Es wird schon nichts Schlimmes passiert sein.",
      "meaningFA": "انشاءالله اتفاق بدی نیفتاده است.",
-     "meaningEN": "I’m sure nothing bad has happened."
+     "meaningEN": "I’m sure nothing bad has happened.",
+     "symbole": [
+      "wird=v.wl",
+      "passiert=v.k.p2",
+      "sein=v.wl"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Die Unterlagen dürften verloren gegangen sein.",
      "meaningFA": "به احتمال زیاد مدارک گم شده است.",
-     "meaningEN": "The documents have probably been lost."
+     "meaningEN": "The documents have probably been lost.",
+     "symbole": [
+      "sein=v.wl"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Bis zum Abend werden alle Gäste informiert worden sein.",
      "meaningFA": "تا شب به همه‌ی مهمان‌ها خبر داده شده است.",
-     "meaningEN": "All guests will have been informed by the evening."
+     "meaningEN": "All guests will have been informed by the evening.",
+     "symbole": [
+      "werden=v.wl",
+      "informiert=v.k.p2",
+      "worden=v.w.p2",
+      "sein=v.wl"
+     ]
     }
    ],
    "tables": [
@@ -2228,6 +2707,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gefahren=v.w.p2"
    ]
   },
   {
@@ -2257,6 +2740,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "bin=v.wl",
+    "aufgewacht=v.k.p2"
    ]
   },
   {
@@ -2284,6 +2771,10 @@
      "fa": "فعل کمکی در جایگاه دوم، Partizip II در انتهای جمله.",
      "en": "Auxiliary verb in position 2, Partizip II at the end."
     }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "gesehen=v.w.p2"
    ]
   },
   {
@@ -2307,6 +2798,10 @@
      "fa": "«einstellen» فعل جداشدنی است: ein-ge-stellt.",
      "en": "'einstellen' is separable: ein-ge-stellt."
     }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "eingestellt=v.k.p2"
    ]
   },
   {
@@ -2332,6 +2827,10 @@
      "fa": "امروز زیاد درس خواندم.",
      "en": "I studied a lot today."
     }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "gelernt=v.k.p2"
    ]
   },
   {
@@ -2357,6 +2856,10 @@
      "fa": "روزنامه را خوانده‌ای؟",
      "en": "Have you read the newspaper?"
     }
+   ],
+   "symbole": [
+    "Hast=v.wl",
+    "gelesen=v.w.p2"
    ]
   },
   {
@@ -2417,6 +2920,10 @@
      "fa": "فوتبال بازی کردیم.",
      "en": "We played football."
     }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "gespielt=v.k.p2"
    ]
   },
   {
@@ -2442,6 +2949,9 @@
      "fa": "Präteritum فعل «haben» برای «wir»، «hatten» است.",
      "en": "The Präteritum of 'haben' for 'wir' is 'hatten'."
     }
+   ],
+   "symbole": [
+    "hatten=v.w.pt"
    ]
   },
   {
@@ -2466,6 +2976,9 @@
      "fa": "برای «sie» (مفرد) شکل درست «war» است.",
      "en": "For 'sie' (singular), the form is 'war'."
     }
+   ],
+   "symbole": [
+    "war=v.w.pt"
    ]
   },
   {
@@ -2529,6 +3042,9 @@
      "fa": "Präteritum فعل «gehen» برای «wir»، «gingen» است.",
      "en": "The Präteritum of 'gehen' for 'wir' is 'gingen'."
     }
+   ],
+   "symbole": [
+    "gingen=v.w.pt"
    ]
   },
   {
@@ -2554,6 +3070,9 @@
      "fa": "خاله‌ام قبلاً در پست کار می‌کرد.",
      "en": "My aunt used to work at the post office."
     }
+   ],
+   "symbole": [
+    "arbeitete=v.k.pt"
    ]
   },
   {
@@ -2579,6 +3098,9 @@
      "fa": "هفته‌ی پیش شما در کلاس نبودید.",
      "en": "You weren't in class last week."
     }
+   ],
+   "symbole": [
+    "wart=v.w.pt"
    ]
   },
   {
@@ -2603,6 +3125,9 @@
      "fa": "او می‌ترسید.",
      "en": "He was afraid."
     }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
    ]
   },
   {
@@ -2633,6 +3158,9 @@
      "fa": "در کودکی در روستای کوچکی زندگی می‌کرد.",
      "en": "As a child he lived in a small village."
     }
+   ],
+   "symbole": [
+    "wohnte=v.k.pt"
    ]
   },
   {
@@ -2663,6 +3191,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "werden=v.w.pr"
    ]
   },
   {
@@ -2688,6 +3219,10 @@
      "fa": "جواب نمی‌دهد. لابد هنوز خواب است.",
      "en": "He isn't answering. He is probably still asleep."
     }
+   ],
+   "symbole": [
+    "meldet=v.k.pr",
+    "wird=v.w.pr"
    ]
   },
   {
@@ -2713,6 +3248,11 @@
      "fa": "چراغ خاموش است. لابد رفته‌اند.",
      "en": "The light is off. They have probably already left."
     }
+   ],
+   "symbole": [
+    "ist=v.w.pr",
+    "werden=v.w.pr",
+    "gegangen=v.w.p2"
    ]
   },
   {
@@ -2738,6 +3278,10 @@
      "fa": "تا دوشنبه همه‌ی کارها را انجام داده‌ایم.",
      "en": "We will have done everything by Monday."
     }
+   ],
+   "symbole": [
+    "werden=v.w.pr",
+    "erledigt=v.k.p2"
    ]
   },
   {
@@ -2762,6 +3306,9 @@
      "fa": "لابد قطار را از دست داده است.",
      "en": "She has probably missed the train."
     }
+   ],
+   "symbole": [
+    "wird=v.w.pr"
    ]
   },
   {
@@ -2786,6 +3333,9 @@
      "fa": "لابد خسته است.",
      "en": "He is probably tired."
     }
+   ],
+   "symbole": [
+    "wird=v.w.pr"
    ]
   },
   {
@@ -2849,6 +3399,10 @@
      "fa": "دو ساعت دیگر نوشتن کار را تمام کرده‌ام.",
      "en": "In two hours I'll have finished writing the paper."
     }
+   ],
+   "symbole": [
+    "habe=v.w.pr",
+    "geschrieben=v.w.p2"
    ]
   },
   {
@@ -2879,6 +3433,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "lerne=v.k.pr"
    ]
   },
   {
@@ -2904,6 +3461,11 @@
      "fa": "قبل از رفتن پیش پزشک، سه روز تب داشت.",
      "en": "Before he went to the doctor, he had had a fever for three days."
     }
+   ],
+   "symbole": [
+    "ging=v.w.pt",
+    "hatte=v.w.pt",
+    "gehabt=v.w.p2"
    ]
   },
   {
@@ -2929,6 +3491,11 @@
      "fa": "وقتی به سینما رسیدیم، فیلم شروع شده بود.",
      "en": "When we got to the cinema, the film had already started."
     }
+   ],
+   "symbole": [
+    "kamen=v.w.pt",
+    "hatte=v.w.pt",
+    "angefangen=v.w.p2"
    ]
   },
   {
@@ -2954,6 +3521,10 @@
      "fa": "نگران نباش، هیچ‌وقت فراموشت نمی‌کنم.",
      "en": "Don't worry, I will never forget you."
     }
+   ],
+   "symbole": [
+    "werde=v.w.pr",
+    "vergessen=v.w.p2"
    ]
   },
   {
@@ -2978,6 +3549,10 @@
      "fa": "کتاب را خواندم.",
      "en": "I have read the book."
     }
+   ],
+   "symbole": [
+    "habe=v.w.pr",
+    "gelesen=v.w.p2"
    ]
   },
   {
@@ -3002,6 +3577,9 @@
      "fa": "او فردا می‌آید.",
      "en": "He will come tomorrow."
     }
+   ],
+   "symbole": [
+    "wird=v.w.pr"
    ]
   },
   {
@@ -3072,6 +3650,9 @@
      "fa": "پنج سال است در این شهر زندگی می‌کنم.",
      "en": "I have lived in this city for five years."
     }
+   ],
+   "symbole": [
+    "wohne=v.k.pr"
    ]
   },
   {
@@ -3097,6 +3678,11 @@
      "fa": "Plusquamperfekt: «hatte» + Partizip II برای گذشتهٔ پیش از گذشته.",
      "en": "Plusquamperfekt: 'hatte' + Partizip II for the past-before-past."
     }
+   ],
+   "symbole": [
+    "gegessen=v.w.p2",
+    "hatte=v.w.pt",
+    "ging=v.w.pt"
    ]
   },
   {
@@ -3126,6 +3712,11 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "waren=v.w.pt",
+    "angekommen=v.w.p2",
+    "begann=v.w.pt"
    ]
   },
   {
@@ -3149,6 +3740,11 @@
      "fa": "رویداد اول (فراموش کردن) در Plusquamperfekt می‌آید.",
      "en": "The first event (forgetting) is in the Plusquamperfekt."
     }
+   ],
+   "symbole": [
+    "hatte=v.w.pt",
+    "vergessen=v.w.p2",
+    "musste=v.w.pt"
    ]
   },
   {
@@ -3176,6 +3772,10 @@
      "fa": "Plusquamperfekt: «hatte» در جایگاه دوم، Partizip II در انتها.",
      "en": "Plusquamperfekt: 'hatte' in position 2, Partizip II at the end."
     }
+   ],
+   "symbole": [
+    "hatte=v.w.pt",
+    "gelesen=v.w.p2"
    ]
   },
   {
@@ -3202,6 +3802,11 @@
      "fa": "وقتی مهمان‌ها آمدند، همه چیز را آماده کرده بودم.",
      "en": "When the guests came, I had already prepared everything."
     }
+   ],
+   "symbole": [
+    "kamen=v.w.pt",
+    "hatte=v.w.pt",
+    "vorbereitet=v.k.p2"
    ]
   },
   {
@@ -3227,6 +3832,10 @@
      "fa": "او نگران بود، چون هیچ‌وقت پرواز نکرده بود.",
      "en": "She was nervous because she had never flown before."
     }
+   ],
+   "symbole": [
+    "war=v.w.pt",
+    "geflogen=v.w.p2"
    ]
   },
   {
@@ -3251,6 +3860,11 @@
      "fa": "بعد از اینکه خرید کرد، غذا پخت.",
      "en": "After he had done the shopping, he cooked."
     }
+   ],
+   "symbole": [
+    "eingekauft=v.k.p2",
+    "hatte=v.w.pt",
+    "kochte=v.k.pt"
    ]
   },
   {
@@ -3312,6 +3926,10 @@
      "fa": "برای «ich» شکل «werden»، «werde» است.",
      "en": "For 'ich', the form of 'werden' is 'werde'."
     }
+   ],
+   "symbole": [
+    "werde=v.wl",
+    "reisen=v.k"
    ]
   },
   {
@@ -3336,6 +3954,10 @@
      "fa": "برای فاعل جمع (Preise) شکل «werden» درست است.",
      "en": "For plural subjects (Preise), the form is 'werden'."
     }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "steigen=v.w"
    ]
   },
   {
@@ -3364,6 +3986,10 @@
      "fa": "«werden» در جایگاه دوم، مصدر در انتهای جمله.",
      "en": "'werden' in position 2, the infinitive at the end."
     }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "renovieren=v.k"
    ]
   },
   {
@@ -3387,6 +4013,10 @@
      "fa": "«werden» + مصدر آینده را بیان می‌کند.",
      "en": "'werden' + infinitive expresses the future."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "bestehen=v.w.u"
    ]
   },
   {
@@ -3412,6 +4042,9 @@
      "fa": "شما از پسش برمی‌آیید.",
      "en": "You will manage it."
     }
+   ],
+   "symbole": [
+    "werdet=v.wl"
    ]
   },
   {
@@ -3438,6 +4071,10 @@
      "fa": "فکر می‌کنم سر وقت بیاید.",
      "en": "I think that she will come on time."
     }
+   ],
+   "symbole": [
+    "kommen=v.w",
+    "wird=v.wl"
    ]
   },
   {
@@ -3502,6 +4139,11 @@
      "fa": "فردا باید زود بیدار شویم.",
      "en": "We will have to get up early tomorrow."
     }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "aufstehen=v.w.t",
+    "müssen=v.wo"
    ]
   },
   {
@@ -3527,6 +4169,10 @@
      "fa": "برای «wir» شکل «werden»، «werden» است.",
      "en": "For 'wir', the form of 'werden' is 'werden'."
     }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "haben=v.wl"
    ]
   },
   {
@@ -3551,6 +4197,11 @@
      "fa": "Partizip II فعل «ankommen»، «angekommen» است.",
      "en": "The Partizip II of 'ankommen' is 'angekommen'."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "angekommen=v.w.p2",
+    "sein=v.wl"
    ]
   },
   {
@@ -3580,6 +4231,11 @@
      "fa": "ساخت Futur II: فعل werden در جای دوم؛ آخر جمله Partizip II با haben یا sein.",
      "en": "Futur II: werden in second position; at the end Partizip II with haben or sein."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gelesen=v.w.p2",
+    "haben=v.wl"
    ]
   },
   {
@@ -3603,6 +4259,11 @@
      "fa": "Futur II کنش تمام‌شده در آینده را بیان می‌کند.",
      "en": "Futur II expresses a completed action in the future."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "expandiert=v.k.p2",
+    "haben=v.wl"
    ]
   },
   {
@@ -3629,6 +4290,12 @@
      "fa": "چراغ خاموش است، بچه‌ها احتمالاً خوابشان برده است.",
      "en": "The light is off; the children will have fallen asleep already."
     }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "werden=v.wl",
+    "eingeschlafen=v.w.p2",
+    "sein=v.wl"
    ]
   },
   {
@@ -3654,6 +4321,11 @@
      "fa": "تا تو بیایی، من غذا را پخته‌ام.",
      "en": "I will have cooked by the time you come."
     }
+   ],
+   "symbole": [
+    "werde=v.wl",
+    "gekocht=v.k.p2",
+    "haben=v.wl"
    ]
   },
   {
@@ -3678,6 +4350,11 @@
      "fa": "لابد این را نمی‌دانسته است.",
      "en": "She probably didn’t know that."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gewusst=v.w.p2",
+    "haben=v.wl"
    ]
   },
   {
@@ -3740,6 +4417,12 @@
      "fa": "وقتی به تعمیرگاه رسیدم، ماشین تعمیر شده بود.",
      "en": "The car had already been repaired when I got to the garage."
     }
+   ],
+   "symbole": [
+    "war=v.w.pt",
+    "repariert=v.k.p2",
+    "worden=v.w.p2",
+    "kam=v.w.pt"
    ]
   },
   {
@@ -3765,6 +4448,11 @@
      "fa": "صورت‌حساب مدت‌ها قبل پرداخت شده بود.",
      "en": "The bill had been paid long before."
     }
+   ],
+   "symbole": [
+    "war=v.w.pt",
+    "bezahlt=v.k.p2",
+    "worden=v.w.p2"
    ]
   },
   {
@@ -3790,6 +4478,9 @@
      "fa": "مجبور شده بود آخر هفته کار کند.",
      "en": "He had had to work at the weekend."
     }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
    ]
   },
   {
@@ -3815,6 +4506,11 @@
      "fa": "تازه در را بسته بودم که تلفن زنگ خورد.",
      "en": "I had hardly closed the door when the phone rang."
     }
+   ],
+   "symbole": [
+    "hatte=v.w.pt",
+    "geschlossen=v.w.p2",
+    "klingelte=v.k.pt"
    ]
   },
   {
@@ -3839,6 +4535,10 @@
      "fa": "دزد دستگیر شده بود.",
      "en": "The thief had been arrested."
     }
+   ],
+   "symbole": [
+    "war=v.w.pt",
+    "worden=v.w.p2"
    ]
   },
   {
@@ -3863,6 +4563,9 @@
      "fa": "مجبور شده بودم مدت زیادی بگردم.",
      "en": "I had had to search for a long time."
     }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
    ]
   },
   {
@@ -3931,6 +4634,11 @@
      "fa": "تازه از خانه بیرون رفته بود که برف گرفت.",
      "en": "She had hardly left the house when it started to snow."
     }
+   ],
+   "symbole": [
+    "hatte=v.w.pt",
+    "verlassen=v.w.p2",
+    "begann=v.w.pt"
    ]
   },
   {
@@ -3957,6 +4665,12 @@
      "fa": "نامه احتمالاً تا حالا فرستاده شده است.",
      "en": "The letter will have been sent by now."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "abgeschickt=v.k.p2",
+    "worden=v.w.p2",
+    "sein=v.wl"
    ]
   },
   {
@@ -3983,6 +4697,12 @@
      "fa": "لابد مجبور شده تمام روز کار کند.",
      "en": "He will have had to work all day."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "haben=v.wl",
+    "arbeiten=v.k",
+    "müssen=v.wo"
    ]
   },
   {
@@ -4008,6 +4728,12 @@
      "fa": "این کلیسا احتمالاً در قرون وسطی ساخته شده است.",
      "en": "The church was probably built in the Middle Ages."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gebaut=v.k.p2",
+    "worden=v.w.p2",
+    "sein=v.wl"
    ]
   },
   {
@@ -4033,6 +4759,11 @@
      "fa": "لابد دلیلی داشته است.",
      "en": "She will have had her reasons."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gehabt=v.w.p2",
+    "haben=v.wl"
    ]
   },
   {
@@ -4057,6 +4788,11 @@
      "fa": "دزد احتمالاً دستگیر شده است.",
      "en": "The thief will have been arrested."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "worden=v.w.p2",
+    "sein=v.wl"
    ]
   },
   {
@@ -4081,6 +4817,11 @@
      "fa": "لابد مجبور شده برگردد.",
      "en": "He probably had to turn back."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "haben=v.wl",
+    "müssen=v.wo"
    ]
   },
   {
@@ -4146,6 +4887,12 @@
      "fa": "این اشکال لابد مدت‌هاست برطرف شده است.",
      "en": "The error will have been fixed long ago."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "behoben=v.w.p2",
+    "worden=v.w.p2",
+    "sein=v.wl"
    ]
   }
  ]

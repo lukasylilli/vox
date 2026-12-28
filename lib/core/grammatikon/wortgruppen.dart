@@ -61,6 +61,10 @@ const Map<String, String> pronomenEndungGenus = {
 /// Pferd, nicht «fohlen»).
 const Set<String> keinVerbAlsNomen = {'das Fohlen'};
 
+/// Sieht wie ein Partizip aus, gehört aber nicht zu diesem Verb (gewohnt =
+/// «daran gewöhnt», nicht «wohnen»).
+const Set<String> keinPartizip = {'gewohnt'};
+
 /// Grundverben mit gemischter Konjugation (dachte, gedacht): Vokalwechsel wie
 /// stark, Endung wie schwach. Jedes Verb mit Vorsilbe davon ist es auch.
 const List<String> _gemischteGrundverben = [

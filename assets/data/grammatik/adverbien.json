@@ -43,6 +43,9 @@
          "fa": "کجا؟",
          "en": "where?"
         }
+       ],
+       "symbole": [
+        "draußen=adverb_grundform"
        ]
       },
       {
@@ -55,6 +58,9 @@
          "fa": "به کجا؟",
          "en": "where to?"
         }
+       ],
+       "symbole": [
+        "nach oben=adverb_grundform"
        ]
       },
       {
@@ -67,6 +73,9 @@
          "fa": "از کجا؟",
          "en": "where from?"
         }
+       ],
+       "symbole": [
+        "von dort=adverb_grundform"
        ]
       },
       {
@@ -147,12 +156,19 @@
       {
        "de": "Die Toilette ist **unten rechts**.",
        "fa": "توالت پایین سمت راست است.",
-       "en": "The toilet is downstairs on the right."
+       "en": "The toilet is downstairs on the right.",
+       "symbole": [
+        "unten=adverb_grundform",
+        "rechts=adverb_grundform"
+       ]
       },
       {
        "de": "Der Bahnhof ist gleich **da vorne**.",
        "fa": "ایستگاه همین جلو است.",
-       "en": "The station is just up ahead."
+       "en": "The station is just up ahead.",
+       "symbole": [
+        "da vorne=adverb_grundform"
+       ]
       }
      ]
     },
@@ -170,17 +186,26 @@
       {
        "de": "Er ist **oben**.",
        "fa": "او بالاست.",
-       "en": "He is upstairs."
+       "en": "He is upstairs.",
+       "symbole": [
+        "oben=adverb_grundform"
+       ]
       },
       {
        "de": "Er geht **nach oben**.",
        "fa": "او می‌رود بالا.",
-       "en": "He is going upstairs."
+       "en": "He is going upstairs.",
+       "symbole": [
+        "nach oben=adverb_grundform"
+       ]
       },
       {
        "de": "Gehen Sie hier **nach links**.",
        "fa": "اینجا بروید سمت چپ.",
-       "en": "Turn left here."
+       "en": "Turn left here.",
+       "symbole": [
+        "nach links=adverb_grundform"
+       ]
       },
       {
        "de": "Er geht oben.",
@@ -196,39 +221,59 @@
      "id": "ex-1",
      "german": "Die Schlüssel liegen dort auf dem Tisch.",
      "meaningFA": "کلیدها آنجا روی میز هستند.",
-     "meaningEN": "The keys are lying there on the table."
+     "meaningEN": "The keys are lying there on the table.",
+     "symbole": [
+      "dort=adverb_grundform"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wir gehen heute nach draußen.",
      "meaningFA": "ما امروز بیرون می‌رویم.",
-     "meaningEN": "We are going outside today."
+     "meaningEN": "We are going outside today.",
+     "symbole": [
+      "heute=adverb_grundform",
+      "nach draußen=adverb_grundform"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Oben im Regal findest du die Bücher.",
      "meaningFA": "بالای قفسه کتاب‌ها را پیدا می‌کنی.",
      "meaningFAFluessig": "کتاب‌ها را بالای قفسه پیدا می‌کنی.",
-     "meaningEN": "You'll find the books on top of the shelf."
+     "meaningEN": "You'll find the books on top of the shelf.",
+     "symbole": [
+      "Oben=adverb_grundform"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Er wartet unten vor dem Haus.",
      "meaningFA": "او پایین جلوی خانه منتظر است.",
-     "meaningEN": "He's waiting downstairs in front of the house."
+     "meaningEN": "He's waiting downstairs in front of the house.",
+     "symbole": [
+      "unten=adverb_grundform"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Nirgendwo war ein Parkplatz frei.",
      "meaningFA": "هیچ‌جا جای پارک خالی نبود.",
      "meaningFAFluessig": "هیچ‌جا جای پارک نبود.",
-     "meaningEN": "There was no free parking spot anywhere."
+     "meaningEN": "There was no free parking spot anywhere.",
+     "symbole": [
+      "Nirgendwo=adverb_grundform"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Kommst du von hier oder von dort?",
      "meaningFA": "از اینجا می‌آیی یا از آنجا؟",
-     "meaningEN": "Are you coming from here or from there?"
+     "meaningEN": "Are you coming from here or from there?",
+     "symbole": [
+      "von hier=adverb_grundform",
+      "von dort=adverb_grundform"
+     ]
     }
    ],
    "tables": [
@@ -322,12 +367,19 @@
       {
        "de": "Komm bitte **her**!",
        "fa": "لطفاً بیا اینجا!",
-       "en": "Come here, please!"
+       "en": "Come here, please!",
+       "symbole": [
+        "her=adverb_grundform"
+       ]
       },
       {
        "de": "Das Konzert ist heute, gehst du **hin**?",
        "fa": "کنسرت امروز است، می‌روی؟",
-       "en": "The concert is today, are you going?"
+       "en": "The concert is today, are you going?",
+       "symbole": [
+        "heute=adverb_grundform",
+        "hin=adverb_grundform"
+       ]
       },
       {
        "fa": "در گفتار، کلمه‌ی پرسشی اغلب دو تکه می‌شود:",
@@ -336,12 +388,18 @@
       {
        "de": "**Wo** kommst du **her**?",
        "fa": "اهل کجایی؟",
-       "en": "Where are you from?"
+       "en": "Where are you from?",
+       "symbole": [
+        "her=adverb_grundform"
+       ]
       },
       {
        "de": "**Wo** gehst du **hin**?",
        "fa": "کجا می‌روی؟",
-       "en": "Where are you going?"
+       "en": "Where are you going?",
+       "symbole": [
+        "hin=adverb_grundform"
+       ]
       }
      ]
     },
@@ -383,12 +441,18 @@
       {
        "de": "Kommen Sie **herein**!",
        "fa": "بفرمایید تو!",
-       "en": "Come in!"
+       "en": "Come in!",
+       "symbole": [
+        "herein=adverb_grundform"
+       ]
       },
       {
        "de": "Ich bringe den Müll **raus**.",
        "fa": "زباله را می‌برم بیرون.",
-       "en": "I'm taking the rubbish out."
+       "en": "I'm taking the rubbish out.",
+       "symbole": [
+        "raus=adverb_grundform"
+       ]
       }
      ]
     },
@@ -406,17 +470,26 @@
       {
        "de": "Ich habe **überall** gesucht.",
        "fa": "همه‌جا را گشتم.",
-       "en": "I have looked everywhere."
+       "en": "I have looked everywhere.",
+       "symbole": [
+        "überall=adverb_grundform"
+       ]
       },
       {
        "de": "Mein Schlüssel liegt **irgendwo** in der Küche.",
        "fa": "کلیدم یک جایی در آشپزخانه است.",
-       "en": "My key is somewhere in the kitchen."
+       "en": "My key is somewhere in the kitchen.",
+       "symbole": [
+        "irgendwo=adverb_grundform"
+       ]
       },
       {
        "de": "Ich finde ihn **nirgendwo**.",
        "fa": "هیچ‌جا پیدایش نمی‌کنم.",
-       "en": "I can't find it anywhere."
+       "en": "I can't find it anywhere.",
+       "symbole": [
+        "nirgendwo=adverb_grundform"
+       ]
       },
       {
        "de": "Ich finde ihn nicht nirgendwo.",
@@ -432,37 +505,57 @@
      "id": "ex-1",
      "german": "Kommt schnell her, es gibt Kuchen!",
      "meaningFA": "زود بیایید، کیک هست!",
-     "meaningEN": "Come here quickly, there's cake!"
+     "meaningEN": "Come here quickly, there's cake!",
+     "symbole": [
+      "schnell=adverb_grundform",
+      "her=adverb_grundform"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Der Hund läuft in den Garten hinaus.",
      "meaningFA": "سگ به باغچه می‌دود.",
-     "meaningEN": "The dog runs out into the garden."
+     "meaningEN": "The dog runs out into the garden.",
+     "symbole": [
+      "hinaus=adverb_grundform"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Fährst du auch zu der Messe hin?",
      "meaningFA": "تو هم به نمایشگاه می‌روی؟",
-     "meaningEN": "Are you going to the trade fair, too?"
+     "meaningEN": "Are you going to the trade fair, too?",
+     "symbole": [
+      "hin=adverb_grundform"
+     ]
     },
     {
      "id": "ex-4",
      "german": "In der Stadt gibt es überall Cafés.",
      "meaningFA": "در شهر همه‌جا کافه هست.",
-     "meaningEN": "There are cafés everywhere in the city."
+     "meaningEN": "There are cafés everywhere in the city.",
+     "symbole": [
+      "überall=adverb_grundform"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Können wir uns irgendwo in Ruhe unterhalten?",
      "meaningFA": "می‌توانیم یک جایی در آرامش حرف بزنیم؟",
-     "meaningEN": "Can we talk somewhere quietly?"
+     "meaningEN": "Can we talk somewhere quietly?",
+     "symbole": [
+      "irgendwo=adverb_grundform"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Heute war nirgends ein Taxi frei.",
      "meaningFA": "امروز هیچ‌جا تاکسی خالی نبود.",
-     "meaningEN": "There was no free taxi anywhere today."
+     "meaningEN": "There was no free taxi anywhere today.",
+     "symbole": [
+      "Heute=adverb_grundform",
+      "nirgends=adverb_grundform"
+     ]
     }
    ],
    "tables": [
@@ -560,6 +653,9 @@
          "fa": "کی؟",
          "en": "when?"
         }
+       ],
+       "symbole": [
+        "Morgen=adverb_grundform"
        ]
       },
       {
@@ -572,6 +668,9 @@
          "fa": "هر چند وقت یک بار؟",
          "en": "how often?"
         }
+       ],
+       "symbole": [
+        "oft=adverb_grundform"
        ]
       },
       {
@@ -632,12 +731,18 @@
       {
        "de": "Ich arbeite **heute**.",
        "fa": "امروز کار می‌کنم.",
-       "en": "I'm working today."
+       "en": "I'm working today.",
+       "symbole": [
+        "heute=adverb_grundform"
+       ]
       },
       {
        "de": "**Heute** arbeite ich.",
        "fa": "امروز کار می‌کنم.",
-       "en": "Today I'm working."
+       "en": "Today I'm working.",
+       "symbole": [
+        "Heute=adverb_grundform"
+       ]
       },
       {
        "de": "Heute ich arbeite.",
@@ -699,7 +804,10 @@
       {
        "de": "Ich trinke **nie** Bier.",
        "fa": "هیچ‌وقت آبجو نمی‌خورم.",
-       "en": "I never drink beer."
+       "en": "I never drink beer.",
+       "symbole": [
+        "nie=adverb_grundform"
+       ]
       }
      ]
     }
@@ -709,38 +817,56 @@
      "id": "ex-1",
      "german": "Wir treffen uns morgen um zehn Uhr.",
      "meaningFA": "ما فردا ساعت ده همدیگر را می‌بینیم.",
-     "meaningEN": "We're meeting tomorrow at ten o'clock."
+     "meaningEN": "We're meeting tomorrow at ten o'clock.",
+     "symbole": [
+      "morgen=adverb_grundform"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sie geht oft ins Fitnessstudio.",
      "meaningFA": "او اغلب به باشگاه می‌رود.",
-     "meaningEN": "She often goes to the gym."
+     "meaningEN": "She often goes to the gym.",
+     "symbole": [
+      "oft=adverb_grundform"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Ich habe das noch nie probiert.",
      "meaningFA": "من این را هرگز امتحان نکرده‌ام.",
-     "meaningEN": "I have never tried that."
+     "meaningEN": "I have never tried that.",
+     "symbole": [
+      "nie=adverb_grundform"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Bald beginnt der neue Kurs.",
      "meaningFA": "به‌زودی دورهٔ جدید شروع می‌شود.",
-     "meaningEN": "The new course starts soon."
+     "meaningEN": "The new course starts soon.",
+     "symbole": [
+      "Bald=adverb_grundform"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Manchmal arbeiten wir bis spät in die Nacht.",
      "meaningFA": "گاهی ما تا دیروقت شب کار می‌کنیم.",
      "meaningFAFluessig": "گاهی تا دیروقت شب کار می‌کنیم.",
-     "meaningEN": "Sometimes we work late into the night."
+     "meaningEN": "Sometimes we work late into the night.",
+     "symbole": [
+      "Manchmal=adverb_grundform"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Er kommt immer pünktlich zur Arbeit.",
      "meaningFA": "او همیشه سر وقت سر کار می‌آید.",
-     "meaningEN": "He always comes to work on time."
+     "meaningEN": "He always comes to work on time.",
+     "symbole": [
+      "immer=adverb_grundform"
+     ]
     }
    ],
    "tables": [
@@ -842,7 +968,10 @@
       {
        "de": "**Montags** habe ich Deutschkurs.",
        "fa": "دوشنبه‌ها کلاس آلمانی دارم.",
-       "en": "On Mondays I have a German class."
+       "en": "On Mondays I have a German class.",
+       "symbole": [
+        "Montags=adverb_grundform"
+       ]
       },
       {
        "de": "**Am Montag** habe ich einen Termin.",
@@ -865,17 +994,27 @@
       {
        "de": "Ich komme mit, aber **vorher** muss ich telefonieren.",
        "fa": "می‌آیم، ولی قبلش باید تلفن کنم.",
-       "en": "I'll come along, but first I have to make a call."
+       "en": "I'll come along, but first I have to make a call.",
+       "symbole": [
+        "vorher=adverb_grundform"
+       ]
       },
       {
        "de": "**Damals** gab es keine Handys.",
        "fa": "آن زمان موبایل نبود.",
-       "en": "Back then there were no mobile phones."
+       "en": "Back then there were no mobile phones.",
+       "symbole": [
+        "Damals=adverb_grundform"
+       ]
       },
       {
        "de": "**Inzwischen** spricht sie sehr gut Deutsch.",
        "fa": "در این مدت آلمانی‌اش خیلی خوب شده است.",
-       "en": "By now she speaks German very well."
+       "en": "By now she speaks German very well.",
+       "symbole": [
+        "Inzwischen=adverb_grundform",
+        "sehr=adverb_grundform"
+       ]
       }
      ]
     },
@@ -893,22 +1032,34 @@
       {
        "de": "Es ist **schon** zehn Uhr.",
        "fa": "ساعت ده شده است (دیر است).",
-       "en": "It's already ten o'clock."
+       "en": "It's already ten o'clock.",
+       "symbole": [
+        "schon=adverb_grundform"
+       ]
       },
       {
        "de": "Es ist **erst** acht Uhr.",
        "fa": "تازه ساعت هشت است (زود است).",
-       "en": "It's only eight o'clock."
+       "en": "It's only eight o'clock.",
+       "symbole": [
+        "erst=adverb_grundform"
+       ]
       },
       {
        "de": "Ich bin **noch nicht** fertig.",
        "fa": "هنوز تمام نکرده‌ام.",
-       "en": "I'm not finished yet."
+       "en": "I'm not finished yet.",
+       "symbole": [
+        "noch nicht=adverb_grundform"
+       ]
       },
       {
        "de": "Er arbeitet **nicht mehr** hier.",
        "fa": "او دیگر اینجا کار نمی‌کند.",
-       "en": "He no longer works here."
+       "en": "He no longer works here.",
+       "symbole": [
+        "nicht mehr=adverb_grundform"
+       ]
       }
      ]
     }
@@ -918,37 +1069,56 @@
      "id": "ex-1",
      "german": "Abends lese ich meistens ein Buch.",
      "meaningFA": "شب‌ها معمولاً کتاب می‌خوانم.",
-     "meaningEN": "In the evening I usually read a book."
+     "meaningEN": "In the evening I usually read a book.",
+     "symbole": [
+      "Abends=adverb_grundform"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Das Museum ist montags geschlossen.",
      "meaningFA": "موزه دوشنبه‌ها بسته است.",
-     "meaningEN": "The museum is closed on Mondays."
+     "meaningEN": "The museum is closed on Mondays.",
+     "symbole": [
+      "montags=adverb_grundform"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wir essen zuerst und danach gehen wir spazieren.",
      "meaningFA": "اول غذا می‌خوریم و بعدش قدم می‌زنیم.",
-     "meaningEN": "We'll eat first and then go for a walk."
+     "meaningEN": "We'll eat first and then go for a walk.",
+     "symbole": [
+      "zuerst=adverb_grundform",
+      "danach=adverb_grundform"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Seine Tochter ist erst drei Jahre alt.",
      "meaningFA": "دخترش تازه سه سالش است.",
-     "meaningEN": "His daughter is only three years old."
+     "meaningEN": "His daughter is only three years old.",
+     "symbole": [
+      "erst=adverb_grundform"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Hast du schon gegessen?",
      "meaningFA": "غذا خورده‌ای؟",
-     "meaningEN": "Have you eaten yet?"
+     "meaningEN": "Have you eaten yet?",
+     "symbole": [
+      "schon=adverb_grundform"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Damals haben wir in einem Dorf gewohnt.",
      "meaningFA": "آن زمان در یک روستا زندگی می‌کردیم.",
-     "meaningEN": "At that time we lived in a village."
+     "meaningEN": "At that time we lived in a village.",
+     "symbole": [
+      "Damals=adverb_grundform"
+     ]
     }
    ],
    "tables": [
@@ -1041,6 +1211,9 @@
          "fa": "چطور؟",
          "en": "how?"
         }
+       ],
+       "symbole": [
+        "langsam=adverb_grundform"
        ]
       },
       {
@@ -1053,6 +1226,9 @@
          "fa": "با علاقه",
          "en": "with pleasure"
         }
+       ],
+       "symbole": [
+        "gern=adverb_grundform"
        ]
       },
       {
@@ -1065,6 +1241,9 @@
          "fa": "متأسفانه",
          "en": "unfortunately"
         }
+       ],
+       "symbole": [
+        "Leider=adverb_grundform"
        ]
       },
       {
@@ -1087,17 +1266,26 @@
       {
        "de": "Ich trinke **gern** Tee.",
        "fa": "چای دوست دارم.",
-       "en": "I like drinking tea."
+       "en": "I like drinking tea.",
+       "symbole": [
+        "gern=adverb_grundform"
+       ]
       },
       {
        "de": "Ich trinke **lieber** Kaffee **als** Tee.",
        "fa": "قهوه را به چای ترجیح می‌دهم.",
-       "en": "I prefer coffee to tea."
+       "en": "I prefer coffee to tea.",
+       "symbole": [
+        "lieber=adverb_komparativ"
+       ]
       },
       {
        "de": "**Am liebsten** trinke ich Wasser.",
        "fa": "آب را از همه بیشتر دوست دارم.",
-       "en": "I like drinking water best."
+       "en": "I like drinking water best.",
+       "symbole": [
+        "Am liebsten=adverb_superlativ"
+       ]
       },
       {
        "de": "Ich gern trinke Tee.",
@@ -1140,12 +1328,19 @@
       {
        "de": "**Vielleicht** komme ich später.",
        "fa": "شاید دیرتر بیایم.",
-       "en": "Maybe I'll come later."
+       "en": "Maybe I'll come later.",
+       "symbole": [
+        "Vielleicht=adverb_grundform"
+       ]
       },
       {
        "de": "**Hoffentlich** regnet es morgen nicht.",
        "fa": "امیدوارم فردا باران نیاید.",
-       "en": "Hopefully it won't rain tomorrow."
+       "en": "Hopefully it won't rain tomorrow.",
+       "symbole": [
+        "Hoffentlich=adverb_grundform",
+        "morgen=adverb_grundform"
+       ]
       },
       {
        "de": "Vielleicht ich komme später.",
@@ -1162,42 +1357,62 @@
      "german": "Sie spricht sehr schnell Deutsch.",
      "meaningFA": "او خیلی سریع آلمانی صحبت می‌کند.",
      "meaningFAFluessig": "او خیلی تند آلمانی حرف می‌زند.",
-     "meaningEN": "She speaks German very quickly."
+     "meaningEN": "She speaks German very quickly.",
+     "symbole": [
+      "sehr=adverb_grundform",
+      "schnell=adverb_grundform"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wir fahren leider zu spät los.",
      "meaningFA": "متأسفانه ما دیر حرکت می‌کنیم.",
      "meaningFAFluessig": "متأسفانه خیلی دیر راه می‌افتیم.",
-     "meaningEN": "Unfortunately, we're leaving too late."
+     "meaningEN": "Unfortunately, we're leaving too late.",
+     "symbole": [
+      "leider=adverb_grundform"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Er hört gern klassische Musik.",
      "meaningFA": "او با کمال میل موسیقی کلاسیک گوش می‌دهد.",
      "meaningFAFluessig": "او به موسیقی کلاسیک گوش دادن را دوست دارد.",
-     "meaningEN": "He likes to listen to classical music."
+     "meaningEN": "He likes to listen to classical music.",
+     "symbole": [
+      "gern=adverb_grundform"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Das Ergebnis wird gewiss positiv sein.",
      "meaningFA": "نتیجه قطعاً مثبت خواهد بود.",
      "meaningFAFluessig": "نتیجه حتماً مثبت می‌شود.",
-     "meaningEN": "The result will certainly be positive."
+     "meaningEN": "The result will certainly be positive.",
+     "symbole": [
+      "gewiss=adverb_grundform"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Bitte fahr langsamer!",
      "meaningFA": "لطفاً آهسته‌تر رانندگی کن!",
      "meaningFAFluessig": "لطفاً آهسته‌تر برو!",
-     "meaningEN": "Please drive more slowly!"
+     "meaningEN": "Please drive more slowly!",
+     "symbole": [
+      "langsamer=adverb_komparativ"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Kollegen arbeiten sehr sorgfältig.",
      "meaningFA": "همکاران خیلی با دقت کار می‌کنند.",
      "meaningFAFluessig": "همکارها خیلی بادقت کار می‌کنند.",
-     "meaningEN": "The colleagues work very carefully."
+     "meaningEN": "The colleagues work very carefully.",
+     "symbole": [
+      "sehr=adverb_grundform",
+      "sorgfältig=adverb_grundform"
+     ]
     }
    ],
    "tables": [
@@ -1291,7 +1506,10 @@
       {
        "de": "Der Koffer ist **sehr** schwer.",
        "fa": "چمدان خیلی سنگین است.",
-       "en": "The suitcase is very heavy."
+       "en": "The suitcase is very heavy.",
+       "symbole": [
+        "sehr=adverb_grundform"
+       ]
       },
       {
        "de": "Der Koffer ist **zu** schwer, ich kann ihn nicht tragen.",
@@ -1301,7 +1519,10 @@
       {
        "de": "Es ist **ziemlich** kalt.",
        "fa": "هوا نسبتاً سرد است.",
-       "en": "It's quite cold."
+       "en": "It's quite cold.",
+       "symbole": [
+        "ziemlich=adverb_grundform"
+       ]
       }
      ]
     },
@@ -1319,17 +1540,26 @@
       {
        "de": "Ich kann dich **kaum** hören.",
        "fa": "صدایت را به‌سختی می‌شنوم.",
-       "en": "I can hardly hear you."
+       "en": "I can hardly hear you.",
+       "symbole": [
+        "kaum=adverb_grundform"
+       ]
       },
       {
        "de": "Der Kuchen ist **fast** fertig.",
        "fa": "کیک تقریباً آماده است.",
-       "en": "The cake is almost ready."
+       "en": "The cake is almost ready.",
+       "symbole": [
+        "fast=adverb_grundform"
+       ]
       },
       {
        "de": "Ruf **wenigstens** an!",
        "fa": "دست‌کم زنگ بزن!",
-       "en": "At least give me a call!"
+       "en": "At least give me a call!",
+       "symbole": [
+        "wenigstens=adverb_grundform"
+       ]
       },
       {
        "de": "Ich kann dich kaum nicht hören.",
@@ -1372,17 +1602,26 @@
       {
        "de": "**Wahrscheinlich** kommt er später.",
        "fa": "احتمالاً دیرتر می‌آید.",
-       "en": "He'll probably come later."
+       "en": "He'll probably come later.",
+       "symbole": [
+        "Wahrscheinlich=adverb_grundform"
+       ]
       },
       {
        "de": "**Glücklicherweise** ist nichts passiert.",
        "fa": "خوشبختانه اتفاقی نیفتاد.",
-       "en": "Fortunately nothing happened."
+       "en": "Fortunately nothing happened.",
+       "symbole": [
+        "Glücklicherweise=adverb_grundform"
+       ]
       },
       {
        "de": "**Normalerweise** stehe ich um sechs auf.",
        "fa": "معمولاً ساعت شش بیدار می‌شوم.",
-       "en": "I normally get up at six."
+       "en": "I normally get up at six.",
+       "symbole": [
+        "Normalerweise=adverb_grundform"
+       ]
       }
      ]
     }
@@ -1392,37 +1631,55 @@
      "id": "ex-1",
      "german": "Angeblich hat er im Lotto gewonnen.",
      "meaningFA": "می‌گویند در لاتاری برنده شده است.",
-     "meaningEN": "He has supposedly won the lottery."
+     "meaningEN": "He has supposedly won the lottery.",
+     "symbole": [
+      "Angeblich=adverb_grundform"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Ich habe letzte Nacht kaum geschlafen.",
      "meaningFA": "دیشب تقریباً نخوابیدم.",
-     "meaningEN": "I hardly slept last night."
+     "meaningEN": "I hardly slept last night.",
+     "symbole": [
+      "kaum=adverb_grundform"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Der Film war ziemlich langweilig.",
      "meaningFA": "فیلم نسبتاً خسته‌کننده بود.",
-     "meaningEN": "The film was rather boring."
+     "meaningEN": "The film was rather boring.",
+     "symbole": [
+      "ziemlich=adverb_grundform"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Leider ist die Hose mir zu eng.",
      "meaningFA": "متأسفانه شلوار برایم تنگ است.",
-     "meaningEN": "Unfortunately the trousers are too tight for me."
+     "meaningEN": "Unfortunately the trousers are too tight for me.",
+     "symbole": [
+      "Leider=adverb_grundform"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Sie hat sicher viel zu tun.",
      "meaningFA": "حتماً خیلی کار دارد.",
-     "meaningEN": "She certainly has a lot to do."
+     "meaningEN": "She certainly has a lot to do.",
+     "symbole": [
+      "sicher=adverb_grundform"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wir waren fast eine Stunde im Stau.",
      "meaningFA": "تقریباً یک ساعت در ترافیک بودیم.",
-     "meaningEN": "We were stuck in traffic for almost an hour."
+     "meaningEN": "We were stuck in traffic for almost an hour.",
+     "symbole": [
+      "fast=adverb_grundform"
+     ]
     }
    ],
    "tables": [
@@ -1522,6 +1779,9 @@
          "fa": "درخواست را ملایم می‌کند",
          "en": "softens the request"
         }
+       ],
+       "symbole": [
+        "mal=partikel"
        ]
       },
       {
@@ -1534,6 +1794,9 @@
          "fa": "تعجب",
          "en": "surprise"
         }
+       ],
+       "symbole": [
+        "ja=partikel"
        ]
       },
       {
@@ -1546,6 +1809,9 @@
          "fa": "تشویق دوستانه",
          "en": "friendly encouragement"
         }
+       ],
+       "symbole": [
+        "doch=partikel"
        ]
       },
       {
@@ -1558,6 +1824,9 @@
          "fa": "حدس",
          "en": "a guess"
         }
+       ],
+       "symbole": [
+        "wohl=partikel"
        ]
       },
       {
@@ -1570,6 +1839,9 @@
          "fa": "کاری نمی‌شود کرد",
          "en": "nothing can be done"
         }
+       ],
+       "symbole": [
+        "halt=partikel"
        ]
       }
      ]
@@ -1595,6 +1867,9 @@
          "fa": "علاقه",
          "en": "interest"
         }
+       ],
+       "symbole": [
+        "denn=partikel"
        ]
       },
       {
@@ -1607,6 +1882,9 @@
          "fa": "راستی",
          "en": "by the way"
         }
+       ],
+       "symbole": [
+        "eigentlich=partikel"
        ]
       }
      ]
@@ -1625,7 +1903,10 @@
       {
        "de": "Kannst du mir **mal** helfen?",
        "fa": "یک لحظه کمکم می‌کنی؟",
-       "en": "Can you help me for a second?"
+       "en": "Can you help me for a second?",
+       "symbole": [
+        "mal=partikel"
+       ]
       },
       {
        "de": "Mal kannst du mir helfen?",
@@ -1648,6 +1929,9 @@
        "fa": "«doch» بدیهی‌بودن را تأکید می‌کند.",
        "en": "'doch' emphasizes something obvious."
       }
+     ],
+     "symbole": [
+      "doch=partikel"
      ]
     },
     {
@@ -1661,32 +1945,48 @@
        "fa": "«mal» درخواست را غیررسمی‌تر می‌کند.",
        "en": "'mal' makes the request more casual."
       }
+     ],
+     "symbole": [
+      "doch=partikel",
+      "mal=partikel"
      ]
     },
     {
      "id": "ex-3",
      "german": "Das ist eben so.",
      "meaningFA": "همینه دیگه.",
-     "meaningEN": "That's just how it is."
+     "meaningEN": "That's just how it is.",
+     "symbole": [
+      "eben=partikel"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Er hat wohl recht.",
      "meaningFA": "احتمالاً او حق دارد.",
      "meaningFAFluessig": "گمانم حق با اوست.",
-     "meaningEN": "He's probably right."
+     "meaningEN": "He's probably right.",
+     "symbole": [
+      "wohl=partikel"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das kannst du ja versuchen.",
      "meaningFA": "خب می‌تونی امتحانش کنی.",
-     "meaningEN": "You can try that, then."
+     "meaningEN": "You can try that, then.",
+     "symbole": [
+      "ja=partikel"
+     ]
     },
     {
      "id": "ex-6",
      "german": "So ist es halt.",
      "meaningFA": "خب همینه دیگه.",
-     "meaningEN": "That's just the way it is."
+     "meaningEN": "That's just the way it is.",
+     "symbole": [
+      "halt=partikel"
+     ]
     }
    ],
    "tables": [
@@ -1782,6 +2082,9 @@
          "fa": "اجازه: راحت باش",
          "en": "permission"
         }
+       ],
+       "symbole": [
+        "ruhig=partikel"
        ]
       },
       {
@@ -1794,6 +2097,9 @@
          "fa": "هشدار",
          "en": "warning"
         }
+       ],
+       "symbole": [
+        "bloß=partikel"
        ]
       },
       {
@@ -1806,6 +2112,9 @@
          "fa": "با تأکید: هشدار",
          "en": "stressed: warning"
         }
+       ],
+       "symbole": [
+        "ja=partikel"
        ]
       }
      ]
@@ -1831,6 +2140,9 @@
          "fa": "تعجب، امید به «نه»",
          "en": "surprise, hoping for no"
         }
+       ],
+       "symbole": [
+        "etwa=partikel"
        ]
       },
       {
@@ -1843,6 +2155,9 @@
          "fa": "درماندگی",
          "en": "helplessness"
         }
+       ],
+       "symbole": [
+        "bloß=partikel"
        ]
       }
      ]
@@ -1861,12 +2176,18 @@
       {
        "de": "Du bist **aber** groß geworden!",
        "fa": "چقدر بزرگ شده‌ای!",
-       "en": "My, how you’ve grown!"
+       "en": "My, how you’ve grown!",
+       "symbole": [
+        "aber=partikel"
+       ]
       },
       {
        "de": "Das war **vielleicht** anstrengend!",
        "fa": "نمی‌دانی چقدر خسته‌کننده بود!",
-       "en": "That was really exhausting!"
+       "en": "That was really exhausting!",
+       "symbole": [
+        "vielleicht=partikel"
+       ]
       },
       {
        "fa": "برای دلداری:",
@@ -1875,7 +2196,10 @@
       {
        "de": "Das wird **schon** klappen.",
        "fa": "نگران نباش، درست می‌شود.",
-       "en": "It’ll work out, don’t worry."
+       "en": "It’ll work out, don’t worry.",
+       "symbole": [
+        "schon=partikel"
+       ]
       }
      ]
     }
@@ -1885,37 +2209,55 @@
      "id": "ex-1",
      "german": "Du kannst mich ruhig duzen.",
      "meaningFA": "راحت باش، می‌توانی به من تو بگویی.",
-     "meaningEN": "Feel free to call me by my first name."
+     "meaningEN": "Feel free to call me by my first name.",
+     "symbole": [
+      "ruhig=partikel"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Komm bloß nicht zu spät!",
      "meaningFA": "مبادا دیر بیایی!",
-     "meaningEN": "Don’t you dare be late!"
+     "meaningEN": "Don’t you dare be late!",
+     "symbole": [
+      "bloß=partikel"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Bist du etwa krank?",
      "meaningFA": "نکند مریضی؟",
-     "meaningEN": "You’re not ill, are you?"
+     "meaningEN": "You’re not ill, are you?",
+     "symbole": [
+      "etwa=partikel"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Keine Sorge, das wird schon.",
      "meaningFA": "نگران نباش، درست می‌شود.",
-     "meaningEN": "Don’t worry, it will be fine."
+     "meaningEN": "Don’t worry, it will be fine.",
+     "symbole": [
+      "schon=partikel"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wo habe ich bloß meine Brille hingelegt?",
      "meaningFA": "آخر عینکم را کجا گذاشته‌ام؟",
-     "meaningEN": "Where on earth did I put my glasses?"
+     "meaningEN": "Where on earth did I put my glasses?",
+     "symbole": [
+      "bloß=partikel"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Das ist aber eine schöne Überraschung!",
      "meaningFA": "چه غافلگیری قشنگی!",
-     "meaningEN": "What a lovely surprise!"
+     "meaningEN": "What a lovely surprise!",
+     "symbole": [
+      "aber=partikel"
+     ]
     }
    ],
    "tables": [
@@ -2008,6 +2350,9 @@
      "fa": "«dort» به «wo?» پاسخ می‌دهد و قید مکان است.",
      "en": "'dort' answers 'where?' and is an adverb of place."
     }
+   ],
+   "symbole": [
+    "dort=adverb_grundform"
    ]
   },
   {
@@ -2032,6 +2377,9 @@
      "fa": "«unten» یک موقعیت را توصیف می‌کند.",
      "en": "'unten' describes a position."
     }
+   ],
+   "symbole": [
+    "unten=adverb_grundform"
    ]
   },
   {
@@ -2090,6 +2438,10 @@
      "fa": "«nach draußen» یک جهت را نشان می‌دهد.",
      "en": "'nach draußen' indicates a direction."
     }
+   ],
+   "symbole": [
+    "heute=adverb_grundform",
+    "nach draußen=adverb_grundform"
    ]
   },
   {
@@ -2115,6 +2467,9 @@
      "fa": "او در طبقه‌ی اول است. من هم می‌روم بالا.",
      "en": "He's on the first floor. I'm going up, too."
     }
+   ],
+   "symbole": [
+    "nach oben=adverb_grundform"
    ]
   },
   {
@@ -2140,6 +2495,9 @@
      "fa": "بچه‌ها در باغچه بازی می‌کنند. بیرون‌اند.",
      "en": "The children are playing in the garden. They are outside."
     }
+   ],
+   "symbole": [
+    "draußen=adverb_grundform"
    ]
   },
   {
@@ -2196,6 +2554,9 @@
      "fa": "او می‌رود بالا.",
      "en": "She is going upstairs."
     }
+   ],
+   "symbole": [
+    "nach oben=adverb_grundform"
    ]
   },
   {
@@ -2226,6 +2587,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "oben=adverb_grundform"
    ]
   },
   {
@@ -2251,6 +2615,9 @@
      "fa": "من در باغچه‌ام. لطفاً بیا اینجا!",
      "en": "I'm in the garden. Come here, please!"
     }
+   ],
+   "symbole": [
+    "her=adverb_grundform"
    ]
   },
   {
@@ -2276,6 +2643,10 @@
      "fa": "فردا در پارک جشن است. می‌روی؟",
      "en": "There's a party in the park tomorrow. Are you going?"
     }
+   ],
+   "symbole": [
+    "Morgen=adverb_grundform",
+    "hin=adverb_grundform"
    ]
   },
   {
@@ -2301,6 +2672,9 @@
      "fa": "همه‌جا را گشتم: حمام، آشپزخانه، ماشین.",
      "en": "I've looked everywhere: in the bathroom, the kitchen, the car."
     }
+   ],
+   "symbole": [
+    "überall=adverb_grundform"
    ]
   },
   {
@@ -2326,6 +2700,9 @@
      "fa": "کلید نیست، هیچ‌جا پیدایش نمی‌کنم.",
      "en": "The key is gone, I can't find it anywhere."
     }
+   ],
+   "symbole": [
+    "nirgendwo=adverb_grundform"
    ]
   },
   {
@@ -2354,6 +2731,10 @@
      "fa": "او تند از پله‌ها بالا می‌دود.",
      "en": "He runs quickly up the stairs."
     }
+   ],
+   "symbole": [
+    "schnell=adverb_grundform",
+    "hinauf=adverb_grundform"
    ]
   },
   {
@@ -2414,6 +2795,9 @@
      "fa": "اهل کجایی؟",
      "en": "Where are you from?"
     }
+   ],
+   "symbole": [
+    "her=adverb_grundform"
    ]
   },
   {
@@ -2444,6 +2828,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "nie=adverb_grundform"
    ]
   },
   {
@@ -2468,6 +2855,9 @@
      "fa": "«bald» یک زمان نزدیک در آینده را نشان می‌دهد.",
      "en": "'bald' indicates a near point in the future."
     }
+   ],
+   "symbole": [
+    "Bald=adverb_grundform"
    ]
   },
   {
@@ -2531,6 +2921,9 @@
      "fa": "قید زمان اغلب مستقیم بعد از فعل می‌آید.",
      "en": "Adverbs of time often come right after the verb."
     }
+   ],
+   "symbole": [
+    "immer=adverb_grundform"
    ]
   },
   {
@@ -2556,6 +2949,9 @@
      "fa": "سیگار نمی‌کشم. هیچ‌وقت نکشیده‌ام.",
      "en": "I don't smoke. I have never smoked."
     }
+   ],
+   "symbole": [
+    "nie=adverb_grundform"
    ]
   },
   {
@@ -2581,6 +2977,10 @@
      "fa": "دیروز دوشنبه بود، امروز سه‌شنبه است.",
      "en": "Yesterday was Monday, today is Tuesday."
     }
+   ],
+   "symbole": [
+    "Gestern=adverb_grundform",
+    "heute=adverb_grundform"
    ]
   },
   {
@@ -2608,6 +3008,9 @@
      "fa": "فردا به سالزبورگ می‌رویم.",
      "en": "Tomorrow we're going to Salzburg."
     }
+   ],
+   "symbole": [
+    "Morgen=adverb_grundform"
    ]
   },
   {
@@ -2632,6 +3035,9 @@
      "fa": "امروز کار می‌کنم.",
      "en": "Today I'm working."
     }
+   ],
+   "symbole": [
+    "Heute=adverb_grundform"
    ]
   },
   {
@@ -2662,6 +3068,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "nicht mehr=adverb_grundform"
    ]
   },
   {
@@ -2687,6 +3096,10 @@
      "fa": "کلاس هر هفته است، همیشه دوشنبه‌ها.",
      "en": "The class is every week, always on Mondays."
     }
+   ],
+   "symbole": [
+    "immer=adverb_grundform",
+    "montags=adverb_grundform"
    ]
   },
   {
@@ -2712,6 +3125,9 @@
      "fa": "لطفاً صبر کن، هنوز تمام نکرده‌ام.",
      "en": "Please wait, I'm not ready yet."
     }
+   ],
+   "symbole": [
+    "noch nicht=adverb_grundform"
    ]
   },
   {
@@ -2737,6 +3153,9 @@
      "fa": "او دیگر اینجا کار نمی‌کند، کار تازه دارد.",
      "en": "He no longer works here, he has a new job."
     }
+   ],
+   "symbole": [
+    "nicht mehr=adverb_grundform"
    ]
   },
   {
@@ -2762,6 +3181,9 @@
      "fa": "مادربزرگم جوان بود. آن زمان اینترنت نبود.",
      "en": "My grandma was young. Back then there was no internet."
     }
+   ],
+   "symbole": [
+    "Damals=adverb_grundform"
    ]
   },
   {
@@ -2790,6 +3212,10 @@
      "fa": "شب‌ها اغلب فیلم می‌بینیم.",
      "en": "In the evening we often watch a film."
     }
+   ],
+   "symbole": [
+    "Abends=adverb_grundform",
+    "oft=adverb_grundform"
    ]
   },
   {
@@ -2850,6 +3276,9 @@
      "fa": "او دیگر خواب نیست.",
      "en": "He is no longer asleep."
     }
+   ],
+   "symbole": [
+    "nicht mehr=adverb_grundform"
    ]
   },
   {
@@ -2875,6 +3304,10 @@
      "fa": "«schnell» به «wie?» پاسخ می‌دهد و قید حالت است.",
      "en": "'schnell' answers 'how?' and is an adverb of manner."
     }
+   ],
+   "symbole": [
+    "sehr=adverb_grundform",
+    "schnell=adverb_grundform"
    ]
   },
   {
@@ -2899,6 +3332,9 @@
      "fa": "«leider» تأسف دربارهٔ نحوهٔ انجام کنش را بیان می‌کند.",
      "en": "'leider' expresses regret about the manner of the action."
     }
+   ],
+   "symbole": [
+    "leider=adverb_grundform"
    ]
   },
   {
@@ -2922,6 +3358,9 @@
      "fa": "در آلمانی، صفت و قید اغلب شکل یکسانی دارند.",
      "en": "In German, adjectives and adverbs often have the same form."
     }
+   ],
+   "symbole": [
+    "sorgfältig=adverb_grundform"
    ]
   },
   {
@@ -2948,6 +3387,9 @@
      "fa": "«gern» معمولاً مستقیم بعد از فعل صرف‌شده می‌آید.",
      "en": "'gern' usually comes right after the conjugated verb."
     }
+   ],
+   "symbole": [
+    "gern=adverb_grundform"
    ]
   },
   {
@@ -2973,6 +3415,9 @@
      "fa": "تنیس را به فوتبال ترجیح می‌دهم.",
      "en": "I prefer playing tennis to football."
     }
+   ],
+   "symbole": [
+    "lieber=adverb_komparativ"
    ]
   },
   {
@@ -2998,6 +3443,10 @@
      "fa": "امیدوارم زود خوب شوی.",
      "en": "I hope you'll get well soon."
     }
+   ],
+   "symbole": [
+    "Hoffentlich=adverb_grundform",
+    "bald=adverb_grundform"
    ]
   },
   {
@@ -3022,6 +3471,9 @@
      "fa": "متأسفانه نمی‌توانم بیایم.",
      "en": "Unfortunately I can't come."
     }
+   ],
+   "symbole": [
+    "Leider=adverb_grundform"
    ]
   },
   {
@@ -3051,6 +3503,9 @@
      "fa": "شاید یکشنبه به گراتس برویم.",
      "en": "Maybe we'll go to Graz on Sunday."
     }
+   ],
+   "symbole": [
+    "Vielleicht=adverb_grundform"
    ]
   },
   {
@@ -3081,6 +3536,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "noch nicht=adverb_grundform"
    ]
   },
   {
@@ -3106,6 +3564,9 @@
      "fa": "این‌قدر سروصداست که صدایت را به‌سختی می‌فهمم.",
      "en": "It's so loud, I can hardly understand you."
     }
+   ],
+   "symbole": [
+    "kaum=adverb_grundform"
    ]
   },
   {
@@ -3156,6 +3617,9 @@
      "fa": "تقریباً رسیده‌ایم، فقط دو دقیقه مانده.",
      "en": "We're almost there, just two more minutes."
     }
+   ],
+   "symbole": [
+    "fast=adverb_grundform"
    ]
   },
   {
@@ -3181,6 +3645,9 @@
      "fa": "خوشبختانه کسی آسیب ندید.",
      "en": "Fortunately nobody was hurt."
     }
+   ],
+   "symbole": [
+    "Glücklicherweise=adverb_grundform"
    ]
   },
   {
@@ -3205,6 +3672,10 @@
      "fa": "احتمالاً امروز نمی‌آید.",
      "en": "He probably isn't coming today."
     }
+   ],
+   "symbole": [
+    "Wahrscheinlich=adverb_grundform",
+    "heute=adverb_grundform"
    ]
   },
   {
@@ -3269,6 +3740,9 @@
      "fa": "معمولاً با دوچرخه می‌روم.",
      "en": "I normally go by bike."
     }
+   ],
+   "symbole": [
+    "Normalerweise=adverb_grundform"
    ]
   },
   {
@@ -3294,6 +3768,10 @@
      "fa": "«doch mal» درخواست را دوستانه‌تر می‌کند.",
      "en": "'doch mal' makes a request friendlier."
     }
+   ],
+   "symbole": [
+    "doch=partikel",
+    "mal=partikel"
    ]
   },
   {
@@ -3318,6 +3796,9 @@
      "fa": "«wohl» حدس را بیان می‌کند.",
      "en": "'wohl' expresses an assumption."
     }
+   ],
+   "symbole": [
+    "wohl=partikel"
    ]
   },
   {
@@ -3377,6 +3858,9 @@
      "fa": "«halt» نوعی تسلیم را بیان می‌کند.",
      "en": "'halt' expresses a kind of resignation."
     }
+   ],
+   "symbole": [
+    "halt=partikel"
    ]
   },
   {
@@ -3403,6 +3887,9 @@
      "fa": "اینجا چه شده؟",
      "en": "What has happened here?"
     }
+   ],
+   "symbole": [
+    "denn=partikel"
    ]
   },
   {
@@ -3428,6 +3915,9 @@
      "fa": "یک لحظه صبر کن!",
      "en": "Wait a second!"
     }
+   ],
+   "symbole": [
+    "mal=partikel"
    ]
   },
   {
@@ -3453,6 +3943,9 @@
      "fa": "من که این را قبلاً بهت گفته‌ام!",
      "en": "But I have already told you that!"
     }
+   ],
+   "symbole": [
+    "doch=partikel"
    ]
   },
   {
@@ -3480,6 +3973,9 @@
      "fa": "یک لحظه کمکم می‌کنی؟",
      "en": "Can you help me for a second?"
     }
+   ],
+   "symbole": [
+    "mal=partikel"
    ]
   },
   {
@@ -3506,6 +4002,9 @@
      "fa": "راحت بفرمایید تو، در باز است!",
      "en": "Do come in, the door is open!"
     }
+   ],
+   "symbole": [
+    "ruhig=partikel"
    ]
   },
   {
@@ -3532,6 +4031,9 @@
      "fa": "نکند همه‌ی بستنی را تنهایی خورده‌ای؟",
      "en": "Don’t tell me you ate all the ice cream by yourself?"
     }
+   ],
+   "symbole": [
+    "etwa=partikel"
    ]
   },
   {
@@ -3557,6 +4059,9 @@
      "fa": "مبادا به اجاق دست بزنی، داغ است!",
      "en": "Don’t you touch the stove, it’s hot!"
     }
+   ],
+   "symbole": [
+    "bloß=partikel"
    ]
   },
   {
@@ -3582,6 +4087,9 @@
      "fa": "نگران نباش، درست می‌شود.",
      "en": "Don’t worry, it’ll work out."
     }
+   ],
+   "symbole": [
+    "schon=partikel"
    ]
   },
   {
@@ -3606,6 +4114,9 @@
      "fa": "راحت باش، از من بپرس!",
      "en": "Feel free to ask me!"
     }
+   ],
+   "symbole": [
+    "ruhig=partikel"
    ]
   },
   {
@@ -3630,6 +4141,9 @@
      "fa": "نکند جدی می‌گویی؟",
      "en": "You’re not serious, are you?"
     }
+   ],
+   "symbole": [
+    "etwa=partikel"
    ]
   },
   {
@@ -3695,6 +4209,9 @@
      "fa": "آخر بدون موبایلم چه کار کنم؟",
      "en": "What on earth will I do without my phone?"
     }
+   ],
+   "symbole": [
+    "bloß=partikel"
    ]
   }
  ]

@@ -150,6 +150,7 @@ abstract final class BeispielUebungen {
           aufgabeKey: key,
           erklaerungDe: b.noteDe ?? '',
           erklaerung: b.note,
+          symbole: b.symbole,
           ausBeispiel: true,
           beispielDe: b.german,
           beispielFa: b.uebungFa,

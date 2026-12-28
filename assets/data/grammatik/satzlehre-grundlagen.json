@@ -325,6 +325,9 @@
          "fa": "فعل در جای دوم می‌ماند",
          "en": "the verb stays in second position"
         }
+       ],
+       "symbole": [
+        "denn=konnektor_nebenordnend"
        ]
       }
      ]
@@ -343,7 +346,10 @@
       {
        "de": "Die Wohnung ist klein, **aber** gemütlich.",
        "fa": "خانه کوچک است، اما دنج.",
-       "en": "The flat is small but cosy."
+       "en": "The flat is small but cosy.",
+       "symbole": [
+        "aber=konnektor_nebenordnend"
+       ]
       },
       {
        "fa": "کلمه‌ی sondern فقط بعد از nicht، kein یا nie می‌آید. چیز نادرست را با چیز درست عوض می‌کند.",
@@ -352,17 +358,26 @@
       {
        "de": "Das ist nicht mein Handy, **sondern** das von Anna.",
        "fa": "این موبایل من نیست، بلکه مال آناست.",
-       "en": "This isn't my phone but Anna's."
+       "en": "This isn't my phone but Anna's.",
+       "symbole": [
+        "sondern=konnektor_nebenordnend"
+       ]
       },
       {
        "de": "Er ist nicht faul, **sondern** müde.",
        "fa": "تنبل نیست، بلکه خسته است.",
-       "en": "He isn't lazy, he's tired."
+       "en": "He isn't lazy, he's tired.",
+       "symbole": [
+        "sondern=konnektor_nebenordnend"
+       ]
       },
       {
        "de": "Wir fahren nicht mit dem Auto, **sondern** mit dem Zug.",
        "fa": "ما با ماشین نمی‌رویم، بلکه با قطار.",
-       "en": "We are not going by car but by train."
+       "en": "We are not going by car but by train.",
+       "symbole": [
+        "sondern=konnektor_nebenordnend"
+       ]
       }
      ]
     },
@@ -380,7 +395,10 @@
       {
        "de": "Er ist nicht reich, **aber** glücklich.",
        "fa": "پولدار نیست، ولی خوشحال است.",
-       "en": "He isn't rich, but he is happy."
+       "en": "He isn't rich, but he is happy.",
+       "symbole": [
+        "aber=konnektor_nebenordnend"
+       ]
       },
       {
        "fa": "این سؤال کمک می‌کند: آیا بخش دوم اصلاحِ بخش اول است؟ اگر بله، sondern.",
@@ -396,6 +414,9 @@
          "fa": "فردا جای امروز را می‌گیرد",
          "en": "tomorrow replaces today"
         }
+       ],
+       "symbole": [
+        "sondern=konnektor_nebenordnend"
        ]
       }
      ]
@@ -418,7 +439,10 @@
       {
        "de": "Anna ist schon da. Er kommt **aber** später.",
        "fa": "آنا اینجاست، اما او دیرتر می‌آید.",
-       "en": "Anna is already here, but he is coming later."
+       "en": "Anna is already here, but he is coming later.",
+       "symbole": [
+        "aber=konnektor_nebenordnend"
+       ]
       },
       {
        "fa": "بعد از aber هرگز ویرگول نگذار.",
@@ -428,7 +452,10 @@
        "de": "**Aber** er kommt.",
        "fa": "اما او می‌آید.",
        "en": "But he is coming.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "Aber=konnektor_nebenordnend"
+       ]
       },
       {
        "de": "Aber, er kommt.",
@@ -445,40 +472,58 @@
      "german": "Ich koche und mein Mann deckt den Tisch.",
      "meaningFA": "من آشپزی می‌کنم و همسرم میز را می‌چیند.",
      "meaningFAFluessig": "من غذا می‌پزم و شوهرم میز را می‌چیند.",
-     "meaningEN": "I cook and my husband sets the table."
+     "meaningEN": "I cook and my husband sets the table.",
+     "symbole": [
+      "und=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wir bleiben zu Hause, denn es regnet stark.",
      "meaningFA": "ما خانه می‌مانیم، چون باران شدید می‌بارد.",
      "meaningFAFluessig": "خانه می‌مانیم، چون باران تندی می‌بارد.",
-     "meaningEN": "We're staying home, because it's raining heavily."
+     "meaningEN": "We're staying home, because it's raining heavily.",
+     "symbole": [
+      "denn=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Sie ist müde, aber sie arbeitet weiter.",
      "meaningFA": "او خسته است، اما به کارش ادامه می‌دهد.",
-     "meaningEN": "She is tired, but she keeps working."
+     "meaningEN": "She is tired, but she keeps working.",
+     "symbole": [
+      "aber=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Möchtest du Tee oder Kaffee?",
      "meaningFA": "چای می‌خواهی یا قهوه؟",
-     "meaningEN": "Would you like tea or coffee?"
+     "meaningEN": "Would you like tea or coffee?",
+     "symbole": [
+      "oder=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Er trinkt keinen Alkohol, sondern nur Wasser.",
      "meaningFA": "او الکل نمی‌نوشد، بلکه فقط آب می‌نوشد.",
      "meaningFAFluessig": "او الکل نمی‌خورد، فقط آب می‌خورد.",
-     "meaningEN": "He doesn't drink alcohol, but only water."
+     "meaningEN": "He doesn't drink alcohol, but only water.",
+     "symbole": [
+      "sondern=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wir gehen spazieren, und die Kinder spielen im Park.",
      "meaningFA": "ما پیاده‌روی می‌کنیم و بچه‌ها در پارک بازی می‌کنند.",
      "meaningFAFluessig": "ما قدم می‌زنیم و بچه‌ها در پارک بازی می‌کنند.",
-     "meaningEN": "We're going for a walk, and the children are playing in the park."
+     "meaningEN": "We're going for a walk, and the children are playing in the park.",
+     "symbole": [
+      "und=konnektor_nebenordnend"
+     ]
     }
    ],
    "tables": [
@@ -587,7 +632,10 @@
       {
        "de": "Es regnet. **Trotzdem gehen** wir raus.",
        "fa": "باران می‌بارد. با این حال بیرون می‌رویم.",
-       "en": "It's raining. We're going out anyway."
+       "en": "It's raining. We're going out anyway.",
+       "symbole": [
+        "Trotzdem=konnektor_adverb"
+       ]
       },
       {
        "fa": "وسط جمله هم می‌آیند:",
@@ -596,7 +644,10 @@
       {
        "de": "Ich bleibe **deshalb** zu Hause.",
        "fa": "برای همین در خانه می‌مانم.",
-       "en": "So I'm staying at home."
+       "en": "So I'm staying at home.",
+       "symbole": [
+        "deshalb=konnektor_adverb"
+       ]
       },
       {
        "fa": "بین دو جمله نقطه، نقطه‌ویرگول یا ویرگول می‌آید.",
@@ -605,7 +656,10 @@
       {
        "de": "Ich bin müde, **deshalb gehe** ich schlafen.",
        "fa": "خسته‌ام، برای همین می‌روم بخوابم.",
-       "en": "I'm tired, so I'm going to bed."
+       "en": "I'm tired, so I'm going to bed.",
+       "symbole": [
+        "deshalb=konnektor_adverb"
+       ]
       }
      ]
     },
@@ -623,22 +677,34 @@
       {
        "de": "Der Kurs ist gut. **Außerdem** ist er billig.",
        "fa": "دوره خوب است. علاوه بر این ارزان است.",
-       "en": "The course is good. Besides, it is cheap."
+       "en": "The course is good. Besides, it is cheap.",
+       "symbole": [
+        "Außerdem=konnektor_adverb"
+       ]
       },
       {
        "de": "Die Wohnung ist hell. **Außerdem** liegt sie zentral.",
        "fa": "خانه نورگیر است. علاوه بر این در مرکز شهر است.",
-       "en": "The flat is bright. Besides, it is central."
+       "en": "The flat is bright. Besides, it is central.",
+       "symbole": [
+        "Außerdem=konnektor_adverb"
+       ]
       },
       {
        "de": "Sie arbeitet viel. **Darüber hinaus** studiert sie noch.",
        "fa": "او زیاد کار می‌کند. فراتر از آن، هنوز درس هم می‌خواند.",
-       "en": "She works a lot. On top of that she is also studying."
+       "en": "She works a lot. On top of that she is also studying.",
+       "symbole": [
+        "Darüber hinaus=konnektor_adverb"
+       ]
       },
       {
        "de": "Mein Freund kommt **ebenfalls** aus dem Iran.",
        "fa": "دوست من هم اهل ایران است.",
-       "en": "My friend is from Iran too."
+       "en": "My friend is from Iran too.",
+       "symbole": [
+        "ebenfalls=konnektor_adverb"
+       ]
       },
       {
        "fa": "چند کلمه‌ی دیگر برای اضافه کردن:",
@@ -679,12 +745,18 @@
       {
        "de": "Der Laden ist zu, **also gehen** wir nach Hause.",
        "fa": "مغازه بسته است، پس به خانه می‌رویم.",
-       "en": "The shop is closed, so we're going home."
+       "en": "The shop is closed, so we're going home.",
+       "symbole": [
+        "also=konnektor_adverb"
+       ]
       },
       {
        "de": "Beeil dich, **sonst verpassen** wir den Zug.",
        "fa": "عجله کن، وگرنه قطار را از دست می‌دهیم.",
-       "en": "Hurry up, otherwise we will miss the train."
+       "en": "Hurry up, otherwise we will miss the train.",
+       "symbole": [
+        "sonst=konnektor_adverb"
+       ]
       }
      ]
     },
@@ -718,7 +790,10 @@
       {
        "de": "Wir warteten lange, **jedoch kam** er nicht.",
        "fa": "مدت زیادی منتظر ماندیم، اما او نیامد.",
-       "en": "We waited a long time, but he didn't come."
+       "en": "We waited a long time, but he didn't come.",
+       "symbole": [
+        "jedoch=konnektor_adverb"
+       ]
       }
      ]
     }
@@ -729,42 +804,60 @@
      "german": "Es regnet stark, deshalb bleiben wir zu Hause.",
      "meaningFA": "باران شدید می‌بارد، به همین دلیل ما خانه می‌مانیم.",
      "meaningFAFluessig": "باران تندی می‌بارد، برای همین خانه می‌مانیم.",
-     "meaningEN": "It's raining heavily, so we're staying home."
+     "meaningEN": "It's raining heavily, so we're staying home.",
+     "symbole": [
+      "deshalb=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sie ist krank, trotzdem geht sie zur Arbeit.",
      "meaningFA": "او بیمار است، با این حال به سر کار می‌رود.",
      "meaningFAFluessig": "مریض است، ولی باز هم سر کار می‌رود.",
-     "meaningEN": "She is sick, nevertheless she goes to work."
+     "meaningEN": "She is sick, nevertheless she goes to work.",
+     "symbole": [
+      "trotzdem=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wir haben eingekauft, außerdem haben wir gekocht.",
      "meaningFA": "ما خرید کردیم، علاوه بر این آشپزی هم کردیم.",
      "meaningFAFluessig": "خرید کردیم، تازه آشپزی هم کردیم.",
-     "meaningEN": "We went shopping, and besides that, we also cooked."
+     "meaningEN": "We went shopping, and besides that, we also cooked.",
+     "symbole": [
+      "außerdem=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Er hat gelernt, dann hat er die Prüfung bestanden.",
      "meaningFA": "او درس خواند، سپس امتحان را قبول شد.",
      "meaningFAFluessig": "درس خواند و بعد در امتحان قبول شد.",
-     "meaningEN": "He studied, then he passed the exam."
+     "meaningEN": "He studied, then he passed the exam.",
+     "symbole": [
+      "dann=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Der Zug fällt aus, also nehmen wir den Bus.",
      "meaningFA": "قطار کنسل شده، پس ما اتوبوس سوار می‌شویم.",
      "meaningFAFluessig": "قطار لغو شده، پس با اتوبوس می‌رویم.",
-     "meaningEN": "The train is cancelled, so we're taking the bus."
+     "meaningEN": "The train is cancelled, so we're taking the bus.",
+     "symbole": [
+      "also=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wir hatten wenig Zeit, dennoch haben wir alles geschafft.",
      "meaningFA": "وقت کمی داشتیم، با این وجود همه‌چیز را انجام دادیم.",
      "meaningFAFluessig": "وقتمان کم بود، ولی به همه‌ی کارها رسیدیم.",
-     "meaningEN": "We had little time, yet we managed everything."
+     "meaningEN": "We had little time, yet we managed everything.",
+     "symbole": [
+      "dennoch=konnektor_adverb"
+     ]
     }
    ],
    "tables": [
@@ -1140,7 +1233,10 @@
       {
        "de": "Ich komme später, **weil** ich noch **arbeite**.",
        "fa": "دیرتر می‌آیم، چون هنوز کار می‌کنم.",
-       "en": "I'm coming later because I'm still working."
+       "en": "I'm coming later because I'm still working.",
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ich komme später, weil ich **arbeite** noch.",
@@ -1175,12 +1271,18 @@
          "fa": "فعل، ویرگول، فعل",
          "en": "verb, comma, verb"
         }
+       ],
+       "symbole": [
+        "Weil=konnektor_unterordnend"
        ]
       },
       {
        "de": "**Obwohl** es **regnet**, **gehen** wir spazieren.",
        "fa": "با اینکه باران می‌بارد، می‌رویم قدم بزنیم.",
-       "en": "Although it is raining, we are going for a walk."
+       "en": "Although it is raining, we are going for a walk.",
+       "symbole": [
+        "Obwohl=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Weil ich noch arbeite, **ich komme** später.",
@@ -1204,12 +1306,18 @@
       {
        "de": "Ich bin müde, weil ich gestern **gearbeitet habe**.",
        "fa": "خسته‌ام، چون دیروز کار کرده‌ام.",
-       "en": "I'm tired because I worked yesterday."
+       "en": "I'm tired because I worked yesterday.",
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Er kommt später, weil er noch **arbeiten muss**.",
        "fa": "او دیرتر می‌آید، چون هنوز باید کار کند.",
-       "en": "He is coming later because he still has to work."
+       "en": "He is coming later because he still has to work.",
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "فعل جداشدنی در جمله‌ی وابسته یک کلمه است.",
@@ -1218,7 +1326,10 @@
       {
        "de": "Ich warte, weil der Zug gleich **ankommt**.",
        "fa": "منتظرم، چون قطار الان می‌رسد.",
-       "en": "I'm waiting because the train is about to arrive."
+       "en": "I'm waiting because the train is about to arrive.",
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -1275,7 +1386,10 @@
       {
        "de": "Ruf mich an, **sobald** du zu Hause **bist**.",
        "fa": "به‌محض اینکه خانه رسیدی به من زنگ بزن.",
-       "en": "Call me as soon as you are home."
+       "en": "Call me as soon as you are home.",
+       "symbole": [
+        "sobald=konnektor_unterordnend"
+       ]
       }
      ]
     }
@@ -1285,7 +1399,10 @@
      "id": "ex-1",
      "german": "Ich bleibe zu Hause, weil ich erkältet bin.",
      "meaningFA": "من خانه می‌مانم، چون سرما خورده‌ام.",
-     "meaningEN": "I'm staying home because I have a cold."
+     "meaningEN": "I'm staying home because I have a cold.",
+     "symbole": [
+      "weil=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
@@ -1298,6 +1415,9 @@
        "fa": "وقتی جملهٔ وابسته اول باشد: فعل + فاعل جملهٔ اصلی بلافاصله بعد از آن.",
        "en": "When the subordinate clause comes first: verb + subject of the main clause follows directly."
       }
+     ],
+     "symbole": [
+      "Weil=konnektor_unterordnend"
      ]
     },
     {
@@ -1305,27 +1425,39 @@
      "german": "Sie glaubt, dass er die Wahrheit sagt.",
      "meaningFA": "او فکر می‌کند که او حقیقت را می‌گوید.",
      "meaningFAFluessig": "او باور دارد که آن مرد راست می‌گوید.",
-     "meaningEN": "She believes that he's telling the truth."
+     "meaningEN": "She believes that he's telling the truth.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Wenn du Zeit hast, können wir uns treffen.",
      "meaningFA": "اگر وقت داری، می‌توانیم همدیگر را ببینیم.",
-     "meaningEN": "If you have time, we can meet up."
+     "meaningEN": "If you have time, we can meet up.",
+     "symbole": [
+      "Wenn=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Obwohl es regnet, gehen wir spazieren.",
      "meaningFA": "با اینکه باران می‌بارد، ما پیاده‌روی می‌کنیم.",
      "meaningFAFluessig": "با اینکه باران می‌آید، می‌رویم قدم بزنیم.",
-     "meaningEN": "Although it's raining, we're going for a walk."
+     "meaningEN": "Although it's raining, we're going for a walk.",
+     "symbole": [
+      "Obwohl=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Ich weiß nicht, ob er heute kommt.",
      "meaningFA": "نمی‌دانم آیا او امروز می‌آید.",
      "meaningFAFluessig": "نمی‌دانم امروز می‌آید یا نه.",
-     "meaningEN": "I don't know if he's coming today."
+     "meaningEN": "I don't know if he's coming today.",
+     "symbole": [
+      "ob=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -1445,12 +1577,18 @@
       {
        "de": "Ich komme aus dem Iran, **und** ich wohne in Wien.",
        "fa": "اهل ایرانم و در وین زندگی می‌کنم.",
-       "en": "I come from Iran and I live in Vienna."
+       "en": "I come from Iran and I live in Vienna.",
+       "symbole": [
+        "und=konnektor_nebenordnend"
+       ]
       },
       {
        "de": "Trinkst du Tee, **oder** möchtest du Kaffee?",
        "fa": "چای می‌خوری یا قهوه می‌خواهی؟",
-       "en": "Do you drink tea, or would you like coffee?"
+       "en": "Do you drink tea, or would you like coffee?",
+       "symbole": [
+        "oder=konnektor_nebenordnend"
+       ]
       }
      ]
     },
@@ -1475,6 +1613,9 @@
          "fa": "فاعل، بعد فعل",
          "en": "subject, then verb"
         }
+       ],
+       "symbole": [
+        "aber=konnektor_nebenordnend"
        ]
       },
       {
@@ -1487,6 +1628,9 @@
          "fa": "فاعل، بعد فعل",
          "en": "subject, then verb"
         }
+       ],
+       "symbole": [
+        "denn=konnektor_nebenordnend"
        ]
       },
       {
@@ -1511,7 +1655,10 @@
       {
        "de": "Ich koche **und** höre Musik.",
        "fa": "آشپزی می‌کنم و موسیقی گوش می‌دهم.",
-       "en": "I cook and listen to music."
+       "en": "I cook and listen to music.",
+       "symbole": [
+        "und=konnektor_nebenordnend"
+       ]
       },
       {
        "fa": "این کلمه‌ها دو اسم یا دو صفت را هم به هم وصل می‌کنند.",
@@ -1520,7 +1667,10 @@
       {
        "de": "Die Wohnung ist klein, **aber** schön.",
        "fa": "خانه کوچک است، ولی قشنگ.",
-       "en": "The flat is small but nice."
+       "en": "The flat is small but nice.",
+       "symbole": [
+        "aber=konnektor_nebenordnend"
+       ]
       },
       {
        "fa": "بعد از denn فاعل را همیشه بگو.",
@@ -1529,7 +1679,10 @@
       {
        "de": "Ich esse etwas, **denn** ich habe Hunger.",
        "fa": "چیزی می‌خورم، چون گرسنه‌ام.",
-       "en": "I'm eating something because I'm hungry."
+       "en": "I'm eating something because I'm hungry.",
+       "symbole": [
+        "denn=konnektor_nebenordnend"
+       ]
       }
      ]
     },
@@ -1548,7 +1701,10 @@
        "de": "Ich habe Zeit, **aber** ich habe kein Geld.",
        "fa": "وقت دارم، اما پول ندارم.",
        "en": "I have time, but I have no money.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "aber=konnektor_nebenordnend"
+       ]
       },
       {
        "de": "Ich habe Zeit aber, ich habe kein Geld.",
@@ -1564,37 +1720,55 @@
      "id": "ex-1",
      "german": "Mein Bruder ist Koch und meine Schwester ist Lehrerin.",
      "meaningFA": "برادرم آشپز است و خواهرم معلم است.",
-     "meaningEN": "My brother is a cook and my sister is a teacher."
+     "meaningEN": "My brother is a cook and my sister is a teacher.",
+     "symbole": [
+      "und=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Kommst du heute oder kommst du morgen?",
      "meaningFA": "امروز می‌آیی یا فردا می‌آیی؟",
-     "meaningEN": "Are you coming today or are you coming tomorrow?"
+     "meaningEN": "Are you coming today or are you coming tomorrow?",
+     "symbole": [
+      "oder=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Das Hotel ist teuer, aber das Zimmer ist klein.",
      "meaningFA": "هتل گران است، اما اتاق کوچک است.",
-     "meaningEN": "The hotel is expensive, but the room is small."
+     "meaningEN": "The hotel is expensive, but the room is small.",
+     "symbole": [
+      "aber=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich lerne Deutsch, denn ich arbeite in Österreich.",
      "meaningFA": "آلمانی یاد می‌گیرم، چون در اتریش کار می‌کنم.",
-     "meaningEN": "I'm learning German because I work in Austria."
+     "meaningEN": "I'm learning German because I work in Austria.",
+     "symbole": [
+      "denn=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wir kaufen Brot, Käse und Obst.",
      "meaningFA": "نان، پنیر و میوه می‌خریم.",
-     "meaningEN": "We're buying bread, cheese and fruit."
+     "meaningEN": "We're buying bread, cheese and fruit.",
+     "symbole": [
+      "und=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Er ist müde, aber er kann nicht schlafen.",
      "meaningFA": "خسته است، اما نمی‌تواند بخوابد.",
-     "meaningEN": "He is tired, but he can't sleep."
+     "meaningEN": "He is tired, but he can't sleep.",
+     "symbole": [
+      "aber=konnektor_nebenordnend"
+     ]
     }
    ],
    "tables": [
@@ -1703,6 +1877,9 @@
          "fa": "بعد از فعل",
          "en": "after the verb"
         }
+       ],
+       "symbole": [
+        "deshalb=konnektor_adverb"
        ]
       },
       {
@@ -1727,12 +1904,18 @@
       {
        "de": "Der Bus fährt nicht. **Deshalb gehe** ich zu Fuß.",
        "fa": "اتوبوس نمی‌آید. برای همین پیاده می‌روم.",
-       "en": "The bus is not running. That is why I am walking."
+       "en": "The bus is not running. That is why I am walking.",
+       "symbole": [
+        "Deshalb=konnektor_adverb"
+       ]
       },
       {
        "de": "Es regnet, **deshalb bleibe** ich hier.",
        "fa": "باران می‌بارد، برای همین اینجا می‌مانم.",
-       "en": "It is raining, so I'm staying here."
+       "en": "It is raining, so I'm staying here.",
+       "symbole": [
+        "deshalb=konnektor_adverb"
+       ]
       },
       {
        "fa": "این سه کلمه همان معنی را دارند:",
@@ -1773,12 +1956,18 @@
       {
        "de": "Es ist kalt, **trotzdem trägt** er keine Jacke.",
        "fa": "هوا سرد است، با این حال او کاپشن نمی‌پوشد.",
-       "en": "It is cold; nevertheless he is not wearing a jacket."
+       "en": "It is cold; nevertheless he is not wearing a jacket.",
+       "symbole": [
+        "trotzdem=konnektor_adverb"
+       ]
       },
       {
        "de": "Er ist müde, **trotzdem arbeitet** er weiter.",
        "fa": "او خسته است، با این حال به کار ادامه می‌دهد.",
-       "en": "He is tired; nevertheless he goes on working."
+       "en": "He is tired; nevertheless he goes on working.",
+       "symbole": [
+        "trotzdem=konnektor_adverb"
+       ]
       }
      ]
     },
@@ -1820,7 +2009,11 @@
       {
        "de": "**Zuerst dusche** ich, **dann frühstücke** ich.",
        "fa": "اول دوش می‌گیرم، بعد صبحانه می‌خورم.",
-       "en": "First I shower, then I have breakfast."
+       "en": "First I shower, then I have breakfast.",
+       "symbole": [
+        "Zuerst=konnektor_adverb",
+        "dann=konnektor_adverb"
+       ]
       }
      ]
     },
@@ -1838,7 +2031,10 @@
       {
        "de": "Es regnet. Ich gehe **trotzdem** spazieren.",
        "fa": "باران می‌بارد. با این حال می‌روم قدم بزنم.",
-       "en": "It's raining. I'm going for a walk anyway."
+       "en": "It's raining. I'm going for a walk anyway.",
+       "symbole": [
+        "trotzdem=konnektor_adverb"
+       ]
       }
      ]
     }
@@ -1848,37 +2044,57 @@
      "id": "ex-1",
      "german": "Ich habe Hunger, deshalb mache ich eine Pause.",
      "meaningFA": "گرسنه‌ام، برای همین استراحت می‌کنم.",
-     "meaningEN": "I'm hungry, so I'm taking a break."
+     "meaningEN": "I'm hungry, so I'm taking a break.",
+     "symbole": [
+      "deshalb=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Das Handy ist teuer, trotzdem kauft sie es.",
      "meaningFA": "موبایل گران است، با این حال آن را می‌خرد.",
-     "meaningEN": "The phone is expensive; nevertheless she is buying it."
+     "meaningEN": "The phone is expensive; nevertheless she is buying it.",
+     "symbole": [
+      "trotzdem=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wir essen zuerst, danach gehen wir ins Kino.",
      "meaningFA": "اول غذا می‌خوریم، بعد از آن به سینما می‌رویم.",
-     "meaningEN": "We'll eat first; after that we'll go to the cinema."
+     "meaningEN": "We'll eat first; after that we'll go to the cinema.",
+     "symbole": [
+      "zuerst=konnektor_adverb",
+      "danach=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Mein Auto ist kaputt, darum fahre ich mit dem Bus.",
      "meaningFA": "ماشینم خراب است، به این دلیل با اتوبوس می‌روم.",
-     "meaningEN": "My car has broken down; that's why I'm taking the bus."
+     "meaningEN": "My car has broken down; that's why I'm taking the bus.",
+     "symbole": [
+      "darum=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Er hat wenig Zeit. Trotzdem hilft er uns.",
      "meaningFA": "وقت کمی دارد. با این حال به ما کمک می‌کند.",
-     "meaningEN": "He has little time. Even so, he is helping us."
+     "meaningEN": "He has little time. Even so, he is helping us.",
+     "symbole": [
+      "Trotzdem=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Zuerst lese ich den Text, dann beantworte ich die Fragen.",
      "meaningFA": "اول متن را می‌خوانم، بعد به سؤال‌ها جواب می‌دهم.",
-     "meaningEN": "First I read the text, then I answer the questions."
+     "meaningEN": "First I read the text, then I answer the questions.",
+     "symbole": [
+      "Zuerst=konnektor_adverb",
+      "dann=konnektor_adverb"
+     ]
     }
    ],
    "tables": [
@@ -2003,7 +2219,10 @@
       {
        "de": "Ich möchte kommen, **aber** ich **habe** keine Zeit.",
        "fa": "می‌خواهم بیایم، اما وقت ندارم.",
-       "en": "I'd like to come, but I have no time."
+       "en": "I'd like to come, but I have no time.",
+       "symbole": [
+        "aber=konnektor_nebenordnend"
+       ]
       }
      ]
     },
@@ -2021,7 +2240,10 @@
       {
        "de": "Ich bleibe zu Hause, **weil** ich krank **bin**.",
        "fa": "در خانه می‌مانم، چون مریضم.",
-       "en": "I'm staying at home because I'm ill."
+       "en": "I'm staying at home because I'm ill.",
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "اگر این جمله اول بیاید، جمله‌ی اصلی با فعل شروع می‌شود.",
@@ -2030,7 +2252,10 @@
       {
        "de": "Weil ich krank **bin**, **bleibe** ich zu Hause.",
        "fa": "چون مریضم، در خانه می‌مانم.",
-       "en": "Because I'm ill, I'm staying at home."
+       "en": "Because I'm ill, I'm staying at home.",
+       "symbole": [
+        "Weil=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -2048,7 +2273,10 @@
       {
        "de": "Ich bin krank, **deshalb bleibe** ich zu Hause.",
        "fa": "مریضم، برای همین در خانه می‌مانم.",
-       "en": "I'm ill, so I'm staying at home."
+       "en": "I'm ill, so I'm staying at home.",
+       "symbole": [
+        "deshalb=konnektor_adverb"
+       ]
       },
       {
        "de": "Ich bin krank, deshalb **ich bleibe** zu Hause.",
@@ -2072,17 +2300,26 @@
       {
        "de": "Ich lerne heute, **denn** ich **habe** morgen eine Prüfung.",
        "fa": "امروز درس می‌خوانم، چون فردا امتحان دارم.",
-       "en": "I'm studying today because I have an exam tomorrow."
+       "en": "I'm studying today because I have an exam tomorrow.",
+       "symbole": [
+        "denn=konnektor_nebenordnend"
+       ]
       },
       {
        "de": "Ich lerne heute, **weil** ich morgen eine Prüfung **habe**.",
        "fa": "امروز درس می‌خوانم، چون فردا امتحان دارم.",
-       "en": "I'm studying today because I have an exam tomorrow."
+       "en": "I'm studying today because I have an exam tomorrow.",
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ich habe morgen eine Prüfung, **deshalb lerne** ich heute.",
        "fa": "فردا امتحان دارم، به همین دلیل امروز درس می‌خوانم.",
-       "en": "I have an exam tomorrow, so I'm studying today."
+       "en": "I have an exam tomorrow, so I'm studying today.",
+       "symbole": [
+        "deshalb=konnektor_adverb"
+       ]
       }
      ]
     }
@@ -2092,37 +2329,55 @@
      "id": "ex-1",
      "german": "Ich habe Hunger, aber der Kühlschrank ist leer.",
      "meaningFA": "گرسنه‌ام، اما یخچال خالی است.",
-     "meaningEN": "I'm hungry, but the fridge is empty."
+     "meaningEN": "I'm hungry, but the fridge is empty.",
+     "symbole": [
+      "aber=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wir nehmen ein Taxi, weil der Zug nicht fährt.",
      "meaningFA": "تاکسی می‌گیریم، چون قطار حرکت نمی‌کند.",
-     "meaningEN": "We're taking a taxi because the train isn't running."
+     "meaningEN": "We're taking a taxi because the train isn't running.",
+     "symbole": [
+      "weil=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Der Zug fährt nicht, deshalb nehmen wir ein Taxi.",
      "meaningFA": "قطار حرکت نمی‌کند، برای همین تاکسی می‌گیریم.",
-     "meaningEN": "The train isn't running, so we're taking a taxi."
+     "meaningEN": "The train isn't running, so we're taking a taxi.",
+     "symbole": [
+      "deshalb=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich glaube, dass sie recht hat.",
      "meaningFA": "فکر می‌کنم حق با اوست.",
-     "meaningEN": "I think that she's right."
+     "meaningEN": "I think that she's right.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Er hat Fieber, trotzdem geht er zur Arbeit.",
      "meaningFA": "تب دارد، با این حال سر کار می‌رود.",
-     "meaningEN": "He has a temperature; nevertheless he goes to work."
+     "meaningEN": "He has a temperature; nevertheless he goes to work.",
+     "symbole": [
+      "trotzdem=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Obwohl die Schuhe teuer sind, kaufe ich sie.",
      "meaningFA": "با اینکه کفش‌ها گران‌اند، آن‌ها را می‌خرم.",
-     "meaningEN": "Although the shoes are expensive, I'm buying them."
+     "meaningEN": "Although the shoes are expensive, I'm buying them.",
+     "symbole": [
+      "Obwohl=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -2214,7 +2469,10 @@
        "de": "Ich schlafe, weil ich müde **bin**.",
        "fa": "می‌خوابم، چون خسته‌ام.",
        "en": "I'm sleeping because I'm tired.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "بعد از deshalb بلافاصله فعل می‌آید، نه فاعل.",
@@ -2230,7 +2488,10 @@
        "de": "Deshalb **bleibe ich** hier.",
        "fa": "برای همین اینجا می‌مانم.",
        "en": "That's why I'm staying here.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "Deshalb=konnektor_adverb"
+       ]
       }
      ]
     },
@@ -2255,7 +2516,10 @@
        "de": "Obwohl es regnet, **gehe ich**.",
        "fa": "با اینکه باران می‌بارد، می‌روم.",
        "en": "Although it's raining, I'm going.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "Obwohl=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Weil ich krank bin, **deshalb** bleibe ich hier.",
@@ -2267,7 +2531,10 @@
        "de": "Weil ich krank bin, **bleibe ich** hier.",
        "fa": "چون مریضم، اینجا می‌مانم.",
        "en": "Because I'm ill, I'm staying here.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "Weil=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -2292,7 +2559,10 @@
        "de": "Ich bleibe **wegen des Regens** hier.",
        "fa": "به خاطر باران اینجا می‌مانم.",
        "en": "I'm staying here because of the rain.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "wegen=praep_genitiv"
+       ]
       },
       {
        "fa": "خود weder منفی است؛ nicht اضافه نکن.",
@@ -2308,7 +2578,10 @@
        "de": "Ich habe **weder** Zeit **noch** Geld.",
        "fa": "نه وقت دارم نه پول.",
        "en": "I have neither time nor money.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "weder … noch=konnektor_zweiteilig"
+       ]
       },
       {
        "fa": "بعد از je صفت برتر می‌آید.",
@@ -2324,7 +2597,10 @@
        "de": "**Je mehr** du lernst, desto besser sprichst du.",
        "fa": "هر چه بیشتر یاد بگیری، بهتر حرف می‌زنی.",
        "en": "The more you learn, the better you speak.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "Je … desto=konnektor_zweiteilig"
+       ]
       }
      ]
     },
@@ -2374,7 +2650,10 @@
        "de": "**Als** ich ein Kind war, wohnte ich in Shiraz.",
        "fa": "وقتی بچه بودم، در شیراز زندگی می‌کردم.",
        "en": "When I was a child, I lived in Shiraz.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "Als=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "اگر بتوانی به‌جایش dieses یا welches بگذاری، با یک s بنویس.",
@@ -2383,7 +2662,10 @@
       {
        "de": "Ich weiß, **dass** du recht hast.",
        "fa": "می‌دانم که حق با توست.",
-       "en": "I know that you're right."
+       "en": "I know that you're right.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Das Buch, **das** ich lese, ist gut.",
@@ -2398,37 +2680,55 @@
      "id": "ex-1",
      "german": "Weil ich keine Zeit habe, komme ich nicht.",
      "meaningFA": "چون وقت ندارم، نمی‌آیم.",
-     "meaningEN": "Because I have no time, I'm not coming."
+     "meaningEN": "Because I have no time, I'm not coming.",
+     "symbole": [
+      "Weil=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Deshalb hat er den Kurs gewechselt.",
      "meaningFA": "برای همین دوره‌اش را عوض کرد.",
-     "meaningEN": "That's why he changed courses."
+     "meaningEN": "That's why he changed courses.",
+     "symbole": [
+      "Deshalb=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Obwohl sie müde ist, lernt sie noch.",
      "meaningFA": "با اینکه خسته است، هنوز درس می‌خواند.",
-     "meaningEN": "Although she is tired, she is still studying."
+     "meaningEN": "Although she is tired, she is still studying.",
+     "symbole": [
+      "Obwohl=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Wegen des Streiks fährt kein Bus.",
      "meaningFA": "به خاطر اعتصاب هیچ اتوبوسی نمی‌رود.",
-     "meaningEN": "No buses are running because of the strike."
+     "meaningEN": "No buses are running because of the strike.",
+     "symbole": [
+      "Wegen=praep_genitiv"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Als ich ankam, war das Geschäft zu.",
      "meaningFA": "وقتی رسیدم، مغازه بسته بود.",
-     "meaningEN": "When I arrived, the shop was closed."
+     "meaningEN": "When I arrived, the shop was closed.",
+     "symbole": [
+      "Als=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Ich hoffe, dass das Wetter gut wird.",
      "meaningFA": "امیدوارم هوا خوب شود.",
-     "meaningEN": "I hope that the weather will be good."
+     "meaningEN": "I hope that the weather will be good.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -2530,7 +2830,10 @@
       {
        "de": "Sie spricht **nicht nur** Deutsch, **sondern auch** Französisch.",
        "fa": "او نه‌تنها آلمانی، بلکه فرانسوی هم حرف می‌زند.",
-       "en": "She speaks not only German but also French."
+       "en": "She speaks not only German but also French.",
+       "symbole": [
+        "nicht nur … sondern auch=konnektor_zweiteilig"
+       ]
       },
       {
        "fa": "با sowohl … als auch دو چیز هم‌ارزش وصل می‌شوند، بدون ویرگول.",
@@ -2539,7 +2842,10 @@
       {
        "de": "Er kann **sowohl** kochen **als auch** backen.",
        "fa": "او هم آشپزی بلد است هم شیرینی‌پزی.",
-       "en": "He can both cook and bake."
+       "en": "He can both cook and bake.",
+       "symbole": [
+        "sowohl … als auch=konnektor_zweiteilig"
+       ]
       }
      ]
     },
@@ -2557,7 +2863,10 @@
       {
        "de": "Er hat **weder** angerufen **noch** geschrieben.",
        "fa": "او نه زنگ زده و نه نوشته است.",
-       "en": "He has neither called nor written."
+       "en": "He has neither called nor written.",
+       "symbole": [
+        "weder … noch=konnektor_zweiteilig"
+       ]
       },
       {
        "fa": "اگر بعد از noch جمله‌ی کامل بیاید، فعل بلافاصله بعدش است.",
@@ -2566,7 +2875,10 @@
       {
        "de": "Er hat **weder** Zeit, **noch hat** er Geld.",
        "fa": "او نه وقت دارد و نه پول.",
-       "en": "He has neither time nor money."
+       "en": "He has neither time nor money.",
+       "symbole": [
+        "weder … noch=konnektor_zweiteilig"
+       ]
       }
      ]
     },
@@ -2584,7 +2896,10 @@
       {
        "de": "**Entweder** fahren wir ans Meer, **oder** wir bleiben zu Hause.",
        "fa": "یا به دریا می‌رویم یا در خانه می‌مانیم.",
-       "en": "Either we go to the sea or we stay at home."
+       "en": "Either we go to the sea or we stay at home.",
+       "symbole": [
+        "Entweder … oder=konnektor_zweiteilig"
+       ]
       }
      ]
     },
@@ -2602,12 +2917,18 @@
       {
        "de": "Das Hotel ist **zwar** teuer, **aber** sehr schön.",
        "fa": "هتل درست است که گران است، اما خیلی قشنگ است.",
-       "en": "The hotel is expensive, it's true, but very nice."
+       "en": "The hotel is expensive, it's true, but very nice.",
+       "symbole": [
+        "zwar … aber=konnektor_zweiteilig"
+       ]
       },
       {
        "de": "Er ist **zwar** jung, **aber** er hat viel Erfahrung.",
        "fa": "درست است که جوان است، اما تجربه‌ی زیادی دارد.",
-       "en": "He may be young, but he has a lot of experience."
+       "en": "He may be young, but he has a lot of experience.",
+       "symbole": [
+        "zwar … aber=konnektor_zweiteilig"
+       ]
       }
      ]
     },
@@ -2625,7 +2946,10 @@
       {
        "de": "**Einerseits möchte** ich reisen, **andererseits muss** ich sparen.",
        "fa": "از یک طرف می‌خواهم سفر کنم، از طرف دیگر باید پس‌انداز کنم.",
-       "en": "On the one hand I'd like to travel; on the other hand I have to save."
+       "en": "On the one hand I'd like to travel; on the other hand I have to save.",
+       "symbole": [
+        "Einerseits … andererseits=konnektor_zweiteilig"
+       ]
       },
       {
        "fa": "برای تغییر پی‌درپی:",
@@ -2648,7 +2972,10 @@
       {
        "de": "**Mal** regnet es, **mal** scheint die Sonne.",
        "fa": "گاهی باران می‌بارد، گاهی آفتاب است.",
-       "en": "Sometimes it rains, sometimes the sun shines."
+       "en": "Sometimes it rains, sometimes the sun shines.",
+       "symbole": [
+        "Mal … mal=konnektor_zweiteilig"
+       ]
       }
      ]
     }
@@ -2658,37 +2985,55 @@
      "id": "ex-1",
      "german": "Das Angebot ist sowohl günstig als auch gut.",
      "meaningFA": "پیشنهاد هم به‌صرفه است هم خوب.",
-     "meaningEN": "The offer is both inexpensive and good."
+     "meaningEN": "The offer is both inexpensive and good.",
+     "symbole": [
+      "sowohl … als auch=konnektor_zweiteilig"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Ich mag weder Fisch noch Fleisch.",
      "meaningFA": "من نه ماهی دوست دارم نه گوشت.",
-     "meaningEN": "I like neither fish nor meat."
+     "meaningEN": "I like neither fish nor meat.",
+     "symbole": [
+      "weder … noch=konnektor_zweiteilig"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Entweder du sagst es ihm, oder ich sage es.",
      "meaningFA": "یا تو به او می‌گویی یا من می‌گویم.",
-     "meaningEN": "Either you tell him or I will."
+     "meaningEN": "Either you tell him or I will.",
+     "symbole": [
+      "Entweder … oder=konnektor_zweiteilig"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Die Prüfung war zwar schwer, aber fair.",
      "meaningFA": "امتحان درست است که سخت بود، اما عادلانه بود.",
-     "meaningEN": "The exam was hard but fair."
+     "meaningEN": "The exam was hard but fair.",
+     "symbole": [
+      "zwar … aber=konnektor_zweiteilig"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Sie arbeitet nicht nur schnell, sondern auch genau.",
      "meaningFA": "او نه‌تنها سریع، بلکه دقیق هم کار می‌کند.",
-     "meaningEN": "She works not only fast but also accurately."
+     "meaningEN": "She works not only fast but also accurately.",
+     "symbole": [
+      "nicht nur … sondern auch=konnektor_zweiteilig"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Einerseits ist die Stadt teuer, andererseits gibt es viele Jobs.",
      "meaningFA": "از یک طرف شهر گران است، از طرف دیگر کار زیاد هست.",
-     "meaningEN": "On the one hand the city is expensive; on the other hand there are many jobs."
+     "meaningEN": "On the one hand the city is expensive; on the other hand there are many jobs.",
+     "symbole": [
+      "Einerseits … andererseits=konnektor_zweiteilig"
+     ]
     }
    ],
    "tables": [
@@ -2790,7 +3135,10 @@
       {
        "de": "**Je mehr** du liest, **desto mehr** Wörter kennst du.",
        "fa": "هر چه بیشتر بخوانی، کلمه‌های بیشتری بلدی.",
-       "en": "The more you read, the more words you know."
+       "en": "The more you read, the more words you know.",
+       "symbole": [
+        "Je … desto=konnektor_zweiteilig"
+       ]
       },
       {
        "de": "**Je viel** du liest, desto mehr Wörter kennst du.",
@@ -2826,6 +3174,9 @@
          "fa": "بلافاصله بعد از besser",
          "en": "right after besser"
         }
+       ],
+       "symbole": [
+        "Je … desto=konnektor_zweiteilig"
        ]
       },
       {
@@ -2850,7 +3201,10 @@
       {
        "de": "Je früher du kommst, **umso** besser ist es.",
        "fa": "هر چه زودتر بیایی، بهتر است.",
-       "en": "The earlier you come, the better."
+       "en": "The earlier you come, the better.",
+       "symbole": [
+        "Je … umso=konnektor_zweiteilig"
+       ]
       },
       {
        "fa": "در گفتار umso تنها هم می‌آید.",
@@ -2877,7 +3231,10 @@
       {
        "de": "Je schneller wir arbeiten, desto mehr Zeit **haben** wir.",
        "fa": "هر چه سریع‌تر کار کنیم، وقت بیشتری داریم.",
-       "en": "The faster we work, the more time we have."
+       "en": "The faster we work, the more time we have.",
+       "symbole": [
+        "Je … desto=konnektor_zweiteilig"
+       ]
       },
       {
        "fa": "در عبارت‌های کوتاه فعل حذف می‌شود.",
@@ -2886,7 +3243,10 @@
       {
        "de": "Je älter, desto besser.",
        "fa": "هر چه قدیمی‌تر، بهتر.",
-       "en": "The older, the better."
+       "en": "The older, the better.",
+       "symbole": [
+        "Je … desto=konnektor_zweiteilig"
+       ]
       }
      ]
     },
@@ -2933,37 +3293,55 @@
      "id": "ex-1",
      "german": "Je länger ich warte, desto nervöser werde ich.",
      "meaningFA": "هر چه بیشتر صبر می‌کنم، عصبی‌تر می‌شوم.",
-     "meaningEN": "The longer I wait, the more nervous I get."
+     "meaningEN": "The longer I wait, the more nervous I get.",
+     "symbole": [
+      "Je … desto=konnektor_zweiteilig"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Je größer die Wohnung ist, desto höher ist die Miete.",
      "meaningFA": "هر چه خانه بزرگ‌تر باشد، اجاره بیشتر است.",
-     "meaningEN": "The bigger the flat is, the higher the rent is."
+     "meaningEN": "The bigger the flat is, the higher the rent is.",
+     "symbole": [
+      "Je … desto=konnektor_zweiteilig"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Je später der Abend wird, desto mehr Gäste kommen.",
      "meaningFA": "هر چه شب دیرتر می‌شود، مهمان‌های بیشتری می‌آیند.",
-     "meaningEN": "The later the evening gets, the more guests come."
+     "meaningEN": "The later the evening gets, the more guests come.",
+     "symbole": [
+      "Je … desto=konnektor_zweiteilig"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Je öfter wir uns treffen, umso besser verstehen wir uns.",
      "meaningFA": "هر چه بیشتر همدیگر را ببینیم، بهتر کنار می‌آییم.",
-     "meaningEN": "The more often we meet, the better we get on."
+     "meaningEN": "The more often we meet, the better we get on.",
+     "symbole": [
+      "Je … umso=konnektor_zweiteilig"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Je weniger Zucker du isst, desto gesünder lebst du.",
      "meaningFA": "هر چه کمتر شکر بخوری، سالم‌تر زندگی می‌کنی.",
-     "meaningEN": "The less sugar you eat, the healthier you live."
+     "meaningEN": "The less sugar you eat, the healthier you live.",
+     "symbole": [
+      "Je … desto=konnektor_zweiteilig"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Je kälter es wird, desto lieber bleibe ich zu Hause.",
      "meaningFA": "هر چه سردتر می‌شود، بیشتر دوست دارم در خانه بمانم.",
-     "meaningEN": "The colder it gets, the more I like staying at home."
+     "meaningEN": "The colder it gets, the more I like staying at home.",
+     "symbole": [
+      "Je … desto=konnektor_zweiteilig"
+     ]
     }
    ],
    "tables": [
@@ -3066,7 +3444,10 @@
       {
        "de": "**Wenngleich** die Kosten hoch **sind**, lohnt sich das Projekt.",
        "fa": "با اینکه هزینه‌ها بالاست، این پروژه می‌ارزد.",
-       "en": "Although the costs are high, the project is worthwhile."
+       "en": "Although the costs are high, the project is worthwhile.",
+       "symbole": [
+        "Wenngleich=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -3084,7 +3465,10 @@
       {
        "de": "Ich bleibe zu Hause, **zumal** es stark **regnet**.",
        "fa": "در خانه می‌مانم، به‌خصوص که باران شدیدی می‌بارد.",
-       "en": "I'm staying at home, especially as it's raining hard."
+       "en": "I'm staying at home, especially as it's raining hard.",
+       "symbole": [
+        "zumal=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -3102,7 +3486,10 @@
       {
        "de": "**Soviel** ich **weiß**, ist er verreist.",
        "fa": "تا جایی که می‌دانم، به سفر رفته است.",
-       "en": "As far as I know, he's away."
+       "en": "As far as I know, he's away.",
+       "symbole": [
+        "Soviel=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "ترکیب insofern … als یعنی «از این نظر که».",
@@ -3111,7 +3498,10 @@
       {
        "de": "Das ist **insofern** wichtig, **als** es alle betrifft.",
        "fa": "این از این نظر مهم است که به همه مربوط می‌شود.",
-       "en": "This is important in so far as it affects everyone."
+       "en": "This is important in so far as it affects everyone.",
+       "symbole": [
+        "als=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -3158,7 +3548,10 @@
       {
        "de": "Der Plan ist gut. **Freilich** kostet er viel Geld.",
        "fa": "طرح خوب است. البته هزینه‌ی زیادی دارد.",
-       "en": "The plan is good. Admittedly, it costs a lot of money."
+       "en": "The plan is good. Admittedly, it costs a lot of money.",
+       "symbole": [
+        "Freilich=konnektor_adverb"
+       ]
       }
      ]
     },
@@ -3212,6 +3605,9 @@
          "fa": "جمع بدون آرتیکل: Dativ",
          "en": "plural without an article: dative"
         }
+       ],
+       "symbole": [
+        "Mangels=praep_genitiv"
        ]
       }
      ]
@@ -3222,31 +3618,46 @@
      "id": "ex-1",
      "german": "Obgleich die Zeit knapp war, wurde alles fertig.",
      "meaningFA": "با اینکه وقت کم بود، همه چیز آماده شد.",
-     "meaningEN": "Although time was short, everything was finished."
+     "meaningEN": "Although time was short, everything was finished.",
+     "symbole": [
+      "Obgleich=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die Firma wächst; folglich sucht sie neue Mitarbeiter.",
      "meaningFA": "شرکت رشد می‌کند؛ در نتیجه دنبال کارمند تازه است.",
-     "meaningEN": "The company is growing; consequently it is looking for new staff."
+     "meaningEN": "The company is growing; consequently it is looking for new staff.",
+     "symbole": [
+      "folglich=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Ferner ist zu beachten, dass die Frist bald endet.",
      "meaningFA": "علاوه بر این باید توجه داشت که مهلت به‌زودی تمام می‌شود.",
-     "meaningEN": "Furthermore, it should be noted that the deadline is approaching."
+     "meaningEN": "Furthermore, it should be noted that the deadline is approaching.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Er sagte ab, zumal er krank war.",
      "meaningFA": "او لغو کرد، به‌خصوص که مریض بود.",
-     "meaningEN": "He cancelled, especially as he was ill."
+     "meaningEN": "He cancelled, especially as he was ill.",
+     "symbole": [
+      "zumal=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Soweit ich sehe, gibt es keine Fehler.",
      "meaningFA": "تا جایی که می‌بینم، اشتباهی نیست.",
-     "meaningEN": "As far as I can see, there are no mistakes."
+     "meaningEN": "As far as I can see, there are no mistakes.",
+     "symbole": [
+      "Soweit=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
@@ -3788,6 +4199,9 @@
      "fa": "«sondern» بعد از نفی یک گفته را جایگزین می‌کند.",
      "en": "'sondern' replaces a statement after a negation."
     }
+   ],
+   "symbole": [
+    "sondern=konnektor_nebenordnend"
    ]
   },
   {
@@ -3812,6 +4226,9 @@
      "fa": "«denn» دلیل را بیان می‌کند.",
      "en": "'denn' gives a reason."
     }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
    ]
   },
   {
@@ -3876,6 +4293,9 @@
      "fa": "بعد از «aber» ترتیب واژگان عادی حفظ می‌شود (فعل در جایگاه دوم).",
      "en": "After 'aber', normal word order is kept (verb in position 2)."
     }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
    ]
   },
   {
@@ -3904,6 +4324,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "sondern=konnektor_nebenordnend"
    ]
   },
   {
@@ -3932,6 +4355,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
    ]
   },
   {
@@ -3964,6 +4390,9 @@
      "fa": "ما با ماشین نمی‌رویم، بلکه با قطار.",
      "en": "We are not going by car but by train."
     }
+   ],
+   "symbole": [
+    "sondern=konnektor_nebenordnend"
    ]
   },
   {
@@ -3988,6 +4417,9 @@
      "fa": "امروز نه، بلکه فردا می‌آید.",
      "en": "He's not coming today but tomorrow."
     }
+   ],
+   "symbole": [
+    "sondern=konnektor_nebenordnend"
    ]
   },
   {
@@ -4013,6 +4445,9 @@
      "fa": "«deshalb» از نظر منطقی وصل می‌کند و بلافاصله بعدش فعل در جایگاه دوم می‌آید.",
      "en": "'deshalb' connects logically and requires the verb in position 2 right after it."
     }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
    ]
   },
   {
@@ -4037,6 +4472,9 @@
      "fa": "«trotzdem» تضاد را بیان می‌کند.",
      "en": "'trotzdem' expresses a contrast."
     }
+   ],
+   "symbole": [
+    "trotzdem=konnektor_adverb"
    ]
   },
   {
@@ -4060,6 +4498,9 @@
      "fa": "بعد از «also» فعل بلافاصله می‌آید (جایگاه دوم).",
      "en": "After 'also', the verb comes directly (position 2)."
     }
+   ],
+   "symbole": [
+    "also=konnektor_adverb"
    ]
   },
   {
@@ -4088,6 +4529,9 @@
      "fa": "«außerdem» در جایگاه اول می‌آید، فعل بلافاصله بعدش می‌آید.",
      "en": "'außerdem' is in position 1, the verb follows directly."
     }
+   ],
+   "symbole": [
+    "außerdem=konnektor_adverb"
    ]
   },
   {
@@ -4113,6 +4557,9 @@
      "fa": "او زیاد کار می‌کند. فراتر از آن، هنوز درس هم می‌خواند.",
      "en": "She works a lot. On top of that she is also studying."
     }
+   ],
+   "symbole": [
+    "Darüber hinaus=konnektor_adverb"
    ]
   },
   {
@@ -4169,6 +4616,9 @@
      "fa": "مغازه بسته است، پس به خانه می‌رویم.",
      "en": "The shop is closed, so we're going home."
     }
+   ],
+   "symbole": [
+    "also=konnektor_adverb"
    ]
   },
   {
@@ -4193,6 +4643,9 @@
      "fa": "مریض است، با این حال سر کار می‌رود.",
      "en": "She is ill; still, she goes to work."
     }
+   ],
+   "symbole": [
+    "trotzdem=konnektor_adverb"
    ]
   },
   {
@@ -4442,6 +4895,9 @@
      "fa": "در جملهٔ وابسته با «weil»، فعل در انتها می‌آید.",
      "en": "In a subordinate clause with 'weil', the verb goes at the end."
     }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
    ]
   },
   {
@@ -4465,6 +4921,9 @@
      "fa": "بعد از جملهٔ وابسته، بلافاصله فعل جملهٔ اصلی می‌آید.",
      "en": "After the subordinate clause, the verb of the main clause comes immediately."
     }
+   ],
+   "symbole": [
+    "Weil=konnektor_unterordnend"
    ]
   },
   {
@@ -4489,6 +4948,9 @@
      "fa": "«obwohl» تضاد را بیان می‌کند.",
      "en": "'obwohl' expresses a contrast."
     }
+   ],
+   "symbole": [
+    "Obwohl=konnektor_unterordnend"
    ]
   },
   {
@@ -4517,6 +4979,9 @@
      "fa": "در جملهٔ وابسته با «ob»، فعل در انتها می‌آید.",
      "en": "In a subordinate clause with 'ob', the verb goes at the end."
     }
+   ],
+   "symbole": [
+    "ob=konnektor_unterordnend"
    ]
   },
   {
@@ -4545,6 +5010,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Obwohl=konnektor_unterordnend"
    ]
   },
   {
@@ -4573,6 +5041,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Weil=konnektor_unterordnend"
    ]
   },
   {
@@ -4602,6 +5073,9 @@
      "fa": "منتظرم، چون قطار الان می‌رسد.",
      "en": "I'm waiting because the train is about to arrive."
     }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
    ]
   },
   {
@@ -4626,6 +5100,9 @@
      "fa": "دیرتر می‌آیم، چون هنوز باید کار کنم.",
      "en": "I'll come later because I still have to work."
     }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
    ]
   },
   {
@@ -4655,6 +5132,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
    ]
   },
   {
@@ -4684,6 +5164,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "oder=konnektor_nebenordnend"
    ]
   },
   {
@@ -4713,6 +5196,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
    ]
   },
   {
@@ -4746,6 +5232,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
    ]
   },
   {
@@ -4771,6 +5260,9 @@
      "fa": "آشپزی می‌کنم و موسیقی گوش می‌دهم.",
      "en": "I cook and listen to music."
     }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
    ]
   },
   {
@@ -4796,6 +5288,9 @@
      "fa": "چیزی می‌خورم، چون گرسنه‌ام.",
      "en": "I'm eating something because I'm hungry."
     }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
    ]
   },
   {
@@ -4824,6 +5319,9 @@
      "fa": "خانه کوچک است، ولی قشنگ.",
      "en": "The flat is small but nice."
     }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
    ]
   },
   {
@@ -4848,6 +5346,9 @@
      "fa": "چای دوست دارم، ولی قهوه را ترجیح می‌دهم.",
      "en": "I like tea, but I prefer coffee."
     }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
    ]
   },
   {
@@ -4876,6 +5377,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
    ]
   },
   {
@@ -4904,6 +5408,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "trotzdem=konnektor_adverb"
    ]
   },
   {
@@ -4933,6 +5440,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
    ]
   },
   {
@@ -4966,6 +5476,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "trotzdem=konnektor_adverb"
    ]
   },
   {
@@ -4991,6 +5504,9 @@
      "fa": "اتوبوس نمی‌آید. برای همین پیاده می‌روم.",
      "en": "The bus is not running. That is why I am walking."
     }
+   ],
+   "symbole": [
+    "Deshalb=konnektor_adverb"
    ]
   },
   {
@@ -5016,6 +5532,9 @@
      "fa": "او خسته است، با این حال به کار ادامه می‌دهد.",
      "en": "He is tired; nevertheless he goes on working."
     }
+   ],
+   "symbole": [
+    "trotzdem=konnektor_adverb"
    ]
   },
   {
@@ -5046,6 +5565,9 @@
      "fa": "هوا سرد است، با این حال او کاپشن نمی‌پوشد.",
      "en": "It is cold; nevertheless he is not wearing a jacket."
     }
+   ],
+   "symbole": [
+    "trotzdem=konnektor_adverb"
    ]
   },
   {
@@ -5070,6 +5592,10 @@
      "fa": "اول صبحانه می‌خورم، بعد سر کار می‌روم.",
      "en": "First I have breakfast, then I go to work."
     }
+   ],
+   "symbole": [
+    "Zuerst=konnektor_adverb",
+    "dann=konnektor_adverb"
    ]
   },
   {
@@ -5099,6 +5625,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
    ]
   },
   {
@@ -5128,6 +5657,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
    ]
   },
   {
@@ -5157,6 +5689,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
    ]
   },
   {
@@ -5190,6 +5725,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
    ]
   },
   {
@@ -5215,6 +5753,9 @@
      "fa": "مریضم، برای همین در خانه می‌مانم.",
      "en": "I'm ill, so I'm staying at home."
     }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
    ]
   },
   {
@@ -5240,6 +5781,9 @@
      "fa": "امروز درس می‌خوانم، چون فردا امتحان دارم.",
      "en": "I'm studying today because I have an exam tomorrow."
     }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
    ]
   },
   {
@@ -5300,6 +5844,9 @@
      "fa": "امروز درس می‌خوانم، چون فردا امتحان دارم.",
      "en": "I'm studying today because I have an exam tomorrow."
     }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
    ]
   },
   {
@@ -5328,6 +5875,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -5356,6 +5906,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
    ]
   },
   {
@@ -5385,6 +5938,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Obwohl=konnektor_unterordnend"
    ]
   },
   {
@@ -5417,6 +5973,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Deshalb=konnektor_adverb"
    ]
   },
   {
@@ -5442,6 +6001,9 @@
      "fa": "به خاطر باران اینجا می‌مانم.",
      "en": "I'm staying here because of the rain."
     }
+   ],
+   "symbole": [
+    "wegen=praep_genitiv"
    ]
   },
   {
@@ -5467,6 +6029,9 @@
      "fa": "نه وقت دارم نه پول.",
      "en": "I have neither time nor money."
     }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
    ]
   },
   {
@@ -5495,6 +6060,9 @@
      "fa": "به خاطر باران اینجا می‌مانم.",
      "en": "I'm staying here because of the rain."
     }
+   ],
+   "symbole": [
+    "wegen=praep_genitiv"
    ]
   },
   {
@@ -5519,6 +6087,9 @@
      "fa": "چون مریضم، خانه می‌مانم.",
      "en": "Because I'm ill, I'm staying at home."
     }
+   ],
+   "symbole": [
+    "Weil=konnektor_unterordnend"
    ]
   },
   {
@@ -5548,6 +6119,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
    ]
   },
   {
@@ -5577,6 +6151,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "zwar … aber=konnektor_zweiteilig"
    ]
   },
   {
@@ -5606,6 +6183,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "nicht nur … sondern auch=konnektor_zweiteilig"
    ]
   },
   {
@@ -5638,6 +6218,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
    ]
   },
   {
@@ -5663,6 +6246,9 @@
      "fa": "او هم آشپزی بلد است هم شیرینی‌پزی.",
      "en": "He can both cook and bake."
     }
+   ],
+   "symbole": [
+    "sowohl … als auch=konnektor_zweiteilig"
    ]
   },
   {
@@ -5688,6 +6274,9 @@
      "fa": "یا به دریا می‌رویم یا در خانه می‌مانیم.",
      "en": "Either we go to the sea or we stay at home."
     }
+   ],
+   "symbole": [
+    "Entweder … oder=konnektor_zweiteilig"
    ]
   },
   {
@@ -5748,6 +6337,9 @@
      "fa": "نه وقت دارد و نه پول.",
      "en": "He has neither time nor money."
     }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
    ]
   },
   {
@@ -5776,6 +6368,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
    ]
   },
   {
@@ -5805,6 +6400,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
    ]
   },
   {
@@ -5834,6 +6432,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
    ]
   },
   {
@@ -5868,6 +6469,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
    ]
   },
   {
@@ -5905,6 +6509,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
    ]
   },
   {
@@ -5930,6 +6537,9 @@
      "fa": "هر چه زودتر بیایی، بهتر است.",
      "en": "The earlier you come, the better."
     }
+   ],
+   "symbole": [
+    "Je … umso=konnektor_zweiteilig"
    ]
   },
   {
@@ -5986,6 +6596,9 @@
      "fa": "هر چه بیشتر بخوانی، کلمه‌های بیشتری بلدی.",
      "en": "The more you read, the more words you know."
     }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
    ]
   },
   {
@@ -6015,6 +6628,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "zumal=konnektor_unterordnend"
    ]
   },
   {
@@ -6044,6 +6660,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Soviel=konnektor_unterordnend"
    ]
   },
   {
@@ -6073,6 +6692,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "folglich=konnektor_adverb"
    ]
   },
   {
@@ -6106,6 +6728,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Wenngleich=konnektor_unterordnend"
    ]
   },
   {
@@ -6131,6 +6756,9 @@
      "fa": "این از این نظر مهم است که به همه مربوط می‌شود.",
      "en": "This is important in so far as it affects everyone."
     }
+   ],
+   "symbole": [
+    "als=konnektor_unterordnend"
    ]
   },
   {
@@ -6163,6 +6791,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Mangels=praep_genitiv"
    ]
   },
   {
@@ -6219,6 +6850,9 @@
      "fa": "هرچند هزینه‌ها بالاست، پروژه می‌ارزد.",
      "en": "Although the costs are high, the project is worthwhile."
     }
+   ],
+   "symbole": [
+    "Wenngleich=konnektor_unterordnend"
    ]
   },
   {

@@ -19,6 +19,7 @@ import '../../../features/pruefungen/widgets/uebungen_link.dart' show grammatikV
 import '../models/beispiel_uebungen.dart';
 import '../models/grammatik_lektion.dart';
 import '../widgets/erklaerung_teile.dart';
+import '../widgets/satz_symbole.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/klick_wort_text.dart';
 
@@ -256,6 +257,7 @@ class _ExampleTile extends StatelessWidget {
                 style: theme.textTheme.bodySmall
                     ?.copyWith(color: cs.onSurfaceVariant),
               ),
+            SatzSymbole(e.symbole),
             ErklaerungTeile(e.note, inKarte: true),
           ],
         ),

@@ -55,7 +55,7 @@ class GrammatikonGruppe {
 }
 
 /// Der Eintrag, der das Symbol [d] eines Wortes erklärt (Antippen auf der
-/// Wort-Seite öffnet ihn in der Anleitung). Die Genusfarbe zählt nur, wenn
+/// Wort-Seite und in den Lektionen öffnet ihn in der Anleitung). Die Genusfarbe zählt nur, wenn
 /// zwei Einträge sonst gleich sind. Verb: die Anleitung erklärt Umriss und
 /// Präfix je einzeln — fehlt die genaue Verbindung, gilt das Präfix.
 GrammatikonEintrag? grammatikonEintragFuer(GrammatikonDescriptor d) {
@@ -80,9 +80,25 @@ GrammatikonEintrag? grammatikonEintragFuer(GrammatikonDescriptor d) {
       return e;
     }
   }
-  if (istVerb && d.innen != null) {
+  // Verbindungen, die keinen eigenen Eintrag haben, weil jeder Teil schon
+  // erklärt ist: verb + Präfix, Zeitform auf anderem Umriss, «einem» (Dativ
+  // des leeren Artikels), Endung mit dickem Rand.
+  final passt = <bool Function(GrammatikonDescriptor)>[
+    if (istVerb) ...[
+      if (d.innen != null) (s) => s.innen == d.innen,
+      if (d.marker != null) (s) => s.marker == d.marker,
+      if (d.fuellung.startsWith('streifen')) (s) => s.fuellung == d.fuellung,
+    ] else ...[
+      (s) =>
+          s.fuellung == d.fuellung &&
+          s.groesse == d.groesse &&
+          s.shape == d.shape,
+      (s) => s.fuellung == d.fuellung && s.groesse == d.groesse,
+    ],
+  ];
+  for (final p in passt) {
     for (final e in alle) {
-      if (e.symbol.innen == d.innen) return e;
+      if (p(e.symbol)) return e;
     }
   }
   return null;
@@ -505,6 +521,42 @@ const List<GrammatikonGruppe> grammatikonKatalog = [
         satzDe: 'Das Zimmer des **kleinen** Kindes ist hell.',
         satzFa: 'اتاق بچه‌ی کوچک روشن است.',
         satzEn: 'The small child’s room is bright.',
+      ),
+      GrammatikonEintrag(
+        id: 'partizip1_grundform',
+        wort: 'spannend',
+        name: 'Partizip I als Adjektiv',
+        symbol: GrammatikonDescriptor(
+          shape: 'quadrat',
+          fuellung: 'streifen_vertikal',
+          color: GrammatikonSpec.kontur,
+          groesse: 'mittel',
+        ),
+        logikFa:
+            'مربع خالی مثل klein، با خط‌های عمودی: این صفت از یک فعل آمده است (spannen می‌شود spannend). پایانه ندارد، پس رنگ هم ندارد.',
+        logikEn:
+            'An empty square like klein, with vertical lines: this adjective comes from a verb (spannen becomes spannend). It has no ending, so it has no colour.',
+        satzDe: 'Der Film ist **spannend**.',
+        satzFa: 'فیلم هیجان‌انگیز است.',
+        satzEn: 'The film is exciting.',
+      ),
+      GrammatikonEintrag(
+        id: 'partizip2_grundform',
+        wort: 'verliebt',
+        name: 'Partizip II als Adjektiv',
+        symbol: GrammatikonDescriptor(
+          shape: 'quadrat',
+          fuellung: 'streifen_diagonal',
+          color: GrammatikonSpec.kontur,
+          groesse: 'mittel',
+        ),
+        logikFa:
+            'مربع خالی با خط‌های مورب: این صفت هم از یک فعل آمده است، این بار از Partizip II (sich verlieben می‌شود verliebt).',
+        logikEn:
+            'An empty square with diagonal lines: this adjective also comes from a verb, this time from the past participle (sich verlieben becomes verliebt).',
+        satzDe: 'Sie ist **verliebt**.',
+        satzFa: 'او عاشق شده است.',
+        satzEn: 'She is in love.',
       ),
       GrammatikonEintrag(
         id: 'partizip1_adjektiv',

@@ -44,6 +44,9 @@
          "fa": "Nominativ",
          "en": "nominative"
         }
+       ],
+       "symbole": [
+        "Er=mNp"
        ]
       },
       {
@@ -56,6 +59,10 @@
          "fa": "Akkusativ",
          "en": "accusative"
         }
+       ],
+       "symbole": [
+        "Ich=-No",
+        "ihn=mAp"
        ]
       },
       {
@@ -68,6 +75,10 @@
          "fa": "Dativ",
          "en": "dative"
         }
+       ],
+       "symbole": [
+        "Ich=-No",
+        "ihm=mDp"
        ]
       }
      ]
@@ -125,6 +136,9 @@
          "fa": "مذکر",
          "en": "masculine"
         }
+       ],
+       "symbole": [
+        "Er=mNp"
        ]
       },
       {
@@ -137,6 +151,9 @@
          "fa": "مؤنث",
          "en": "feminine"
         }
+       ],
+       "symbole": [
+        "Sie=fNp"
        ]
       },
       {
@@ -149,6 +166,9 @@
          "fa": "خنثی",
          "en": "neuter"
         }
+       ],
+       "symbole": [
+        "Es=nNp"
        ]
       },
       {
@@ -175,38 +195,61 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Ich=-No",
+      "ihn=mAp"
      ]
     },
     {
      "id": "ex-2",
      "german": "Kannst du mir helfen?",
      "meaningFA": "می‌توانی به من کمک کنی؟",
-     "meaningEN": "Can you help me?"
+     "meaningEN": "Can you help me?",
+     "symbole": [
+      "du=-No",
+      "mir=-Do"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wir besuchen sie am Wochenende.",
      "meaningFA": "ما آخر هفته به او سر می‌زنیم.",
-     "meaningEN": "We are visiting her this weekend."
+     "meaningEN": "We are visiting her this weekend.",
+     "symbole": [
+      "Wir=-No"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Gehört das Buch euch?",
      "meaningFA": "این کتاب مال شماست؟",
-     "meaningEN": "Does this book belong to you (pl.)?"
+     "meaningEN": "Does this book belong to you (pl.)?",
+     "symbole": [
+      "euch=-Do"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Ich gebe es ihm morgen.",
      "meaningFA": "من فردا آن را به او می‌دهم.",
-     "meaningEN": "I'll give it to him tomorrow."
+     "meaningEN": "I'll give it to him tomorrow.",
+     "symbole": [
+      "Ich=-No",
+      "es=nAp",
+      "ihm=mDp"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Sie kennen uns schon lange.",
      "meaningFA": "آن‌ها ما را خیلی وقت است می‌شناسند.",
      "meaningFAFluessig": "آن‌ها خیلی وقت است ما را می‌شناسند.",
-     "meaningEN": "They have known us for a long time."
+     "meaningEN": "They have known us for a long time.",
+     "symbole": [
+      "Sie=pNp",
+      "uns=-Ao"
+     ]
     },
     {
      "id": "ex-7",
@@ -224,6 +267,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Er=mNp"
      ]
     },
     {
@@ -242,6 +288,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "sie=fNp"
      ]
     },
     {
@@ -260,6 +309,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "ihr=-No"
      ]
     },
     {
@@ -273,6 +325,9 @@
        "fa": "خطاب مؤدبانه: «Sie» همیشه با S بزرگ.",
        "en": "Polite address: 'Sie' always with a capital S."
       }
+     ],
+     "symbole": [
+      "Sie=-No"
      ]
     }
    ],
@@ -474,12 +529,18 @@
       {
        "de": "Kennst du den Film? – Ja, **der** ist super!",
        "fa": "این فیلم را می‌شناسی؟ – بله، عالی است!",
-       "en": "Do you know the film? – Yes, it's great!"
+       "en": "Do you know the film? – Yes, it's great!",
+       "symbole": [
+        "der=mNp"
+       ]
       },
       {
        "de": "Welche Jacke nimmst du? – **Diese** hier.",
        "fa": "کدام ژاکت را برمی‌داری؟ – همین را.",
-       "en": "Which jacket are you taking? – This one."
+       "en": "Which jacket are you taking? – This one.",
+       "symbole": [
+        "Diese=fAq"
+       ]
       },
       {
        "fa": "مثل آرتیکل معین صرف می‌شود؛ فقط در Dativ جمع denen است:",
@@ -488,7 +549,10 @@
       {
        "de": "Die Nachbarn sind nett. Mit **denen** reden wir oft.",
        "fa": "همسایه‌ها مهربان‌اند. با آن‌ها زیاد حرف می‌زنیم.",
-       "en": "The neighbours are nice. We often talk to them."
+       "en": "The neighbours are nice. We often talk to them.",
+       "symbole": [
+        "denen=pDp"
+       ]
       }
      ]
     },
@@ -506,12 +570,18 @@
       {
        "de": "Wo ist Paul? – **Der** ist im Garten.",
        "fa": "پاول کجاست؟ – در باغ است.",
-       "en": "Where is Paul? – He’s in the garden."
+       "en": "Where is Paul? – He’s in the garden.",
+       "symbole": [
+        "Der=mNp"
+       ]
       },
       {
        "de": "Und die Schuhe? – **Die** nehme ich.",
        "fa": "و کفش‌ها؟ – این‌ها را برمی‌دارم.",
-       "en": "And the shoes? – I’ll take them."
+       "en": "And the shoes? – I’ll take them.",
+       "symbole": [
+        "Die=pAp"
+       ]
       }
      ]
     },
@@ -529,7 +599,10 @@
       {
        "de": "Er hat gekündigt. **Das** wusste ich nicht.",
        "fa": "استعفا داده است. این را نمی‌دانستم.",
-       "en": "He has resigned. I didn’t know that."
+       "en": "He has resigned. I didn’t know that.",
+       "symbole": [
+        "Das=nAp"
+       ]
       },
       {
        "fa": "برای معرفی همیشه das، ولی فعل با اسم جور می‌شود:",
@@ -538,7 +611,10 @@
       {
        "de": "**Das sind** meine Eltern.",
        "fa": "این‌ها پدر و مادرم هستند.",
-       "en": "These are my parents."
+       "en": "These are my parents.",
+       "symbole": [
+        "Das=nNp"
+       ]
       },
       {
        "de": "Das ist meine Eltern.",
@@ -554,40 +630,59 @@
      "id": "ex-1",
      "german": "Kennst du den neuen Kollegen? – Den kenne ich gut.",
      "meaningFA": "همکار جدید را می‌شناسی؟ – او را خوب می‌شناسم.",
-     "meaningEN": "Do you know the new colleague? – I know him well."
+     "meaningEN": "Do you know the new colleague? – I know him well.",
+     "symbole": [
+      "Den=mAp"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Das ist genau das, was ich meinte.",
      "meaningFA": "این دقیقاً همان چیزی است که منظورم بود.",
      "meaningFAFluessig": "منظورم دقیقاً همین بود.",
-     "meaningEN": "That is exactly what I meant."
+     "meaningEN": "That is exactly what I meant.",
+     "symbole": [
+      "Das=nNp"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Diese Idee finde ich besser als jene.",
      "meaningFA": "این ایده را بهتر از آن می‌دانم.",
      "meaningFAFluessig": "به نظرم این ایده از آن یکی بهتر است.",
-     "meaningEN": "I find this idea better than that one."
+     "meaningEN": "I find this idea better than that one.",
+     "symbole": [
+      "jene=fAq"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Die Kollegen, mit denen ich arbeite, sind nett.",
      "meaningFA": "همکارانی که با آن‌ها کار می‌کنم مهربان هستند.",
-     "meaningEN": "The colleagues I work with are nice."
+     "meaningEN": "The colleagues I work with are nice.",
+     "symbole": [
+      "denen=pDp"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Derjenige, der das gemacht hat, soll sich melden.",
      "meaningFA": "کسی که این کار را کرده، اعلام کند.",
      "meaningFAFluessig": "هر کس این کار را کرده، خودش بگوید.",
-     "meaningEN": "Whoever did this should speak up."
+     "meaningEN": "Whoever did this should speak up.",
+     "symbole": [
+      "Derjenige=mNp",
+      "der=mNp"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Das Auto meiner Schwester ist schneller als das meines Bruders.",
      "meaningFA": "ماشین خواهرم سریع‌تر از ماشین برادرم است.",
-     "meaningEN": "My sister's car is faster than my brother's."
+     "meaningEN": "My sister's car is faster than my brother's.",
+     "symbole": [
+      "als das=nNp"
+     ]
     }
    ],
    "tables": [
@@ -683,6 +778,9 @@
          "fa": "کسی",
          "en": "someone"
         }
+       ],
+       "symbole": [
+        "Jemand=-No"
        ]
       },
       {
@@ -695,6 +793,9 @@
          "fa": "هیچ‌کس",
          "en": "no one"
         }
+       ],
+       "symbole": [
+        "niemanden=-Ao"
        ]
       },
       {
@@ -707,6 +808,9 @@
          "fa": "چیزی",
          "en": "something"
         }
+       ],
+       "symbole": [
+        "etwas=-Ao"
        ]
       },
       {
@@ -716,7 +820,10 @@
       {
        "de": "Hier **darf man** nicht rauchen.",
        "fa": "اینجا نباید سیگار کشید.",
-       "en": "You are not allowed to smoke here."
+       "en": "You are not allowed to smoke here.",
+       "symbole": [
+        "man=-No"
+       ]
       }
      ]
     },
@@ -734,7 +841,10 @@
       {
        "de": "**Niemand** ist gekommen.",
        "fa": "هیچ‌کس نیامد.",
-       "en": "Nobody came."
+       "en": "Nobody came.",
+       "symbole": [
+        "Niemand=-No"
+       ]
       },
       {
        "de": "Niemand ist nicht gekommen.",
@@ -745,12 +855,18 @@
       {
        "de": "**Alle** sind müde.",
        "fa": "همه خسته‌اند.",
-       "en": "Everyone is tired."
+       "en": "Everyone is tired.",
+       "symbole": [
+        "Alle=-No"
+       ]
       },
       {
        "de": "**Alles** ist fertig.",
        "fa": "همه‌چیز آماده است.",
-       "en": "Everything is ready."
+       "en": "Everything is ready.",
+       "symbole": [
+        "Alles=nNq"
+       ]
       }
      ]
     },
@@ -768,17 +884,26 @@
       {
        "de": "Kennst du hier **jemanden**?",
        "fa": "کسی را اینجا می‌شناسی؟",
-       "en": "Do you know anyone here?"
+       "en": "Do you know anyone here?",
+       "symbole": [
+        "jemanden=-Ao"
+       ]
       },
       {
        "de": "Ich habe mit **niemandem** gesprochen.",
        "fa": "با هیچ‌کس حرف نزدم.",
-       "en": "I spoke to nobody."
+       "en": "I spoke to nobody.",
+       "symbole": [
+        "niemandem=-Do"
+       ]
       },
       {
        "de": "Hast du **etwas** gehört?",
        "fa": "چیزی شنیدی؟",
-       "en": "Did you hear something?"
+       "en": "Did you hear something?",
+       "symbole": [
+        "etwas=-Ao"
+       ]
       }
      ]
     }
@@ -789,39 +914,57 @@
      "german": "Man muss diese Regeln kennen.",
      "meaningFA": "باید این قوانین را دانست.",
      "meaningFAFluessig": "باید این قاعده‌ها را بلد بود.",
-     "meaningEN": "One must know these rules."
+     "meaningEN": "One must know these rules.",
+     "symbole": [
+      "Man=-No"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Hat jemand meinen Regenschirm gesehen?",
      "meaningFA": "کسی چتر من را دیده؟",
      "meaningFAFluessig": "کسی چترم را ندیده؟",
-     "meaningEN": "Has anyone seen my umbrella?"
+     "meaningEN": "Has anyone seen my umbrella?",
+     "symbole": [
+      "jemand=-No"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Niemand hat die Antwort gewusst.",
      "meaningFA": "هیچ‌کس جواب را نمی‌دانست.",
-     "meaningEN": "Nobody knew the answer."
+     "meaningEN": "Nobody knew the answer.",
+     "symbole": [
+      "Niemand=-No"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich möchte noch etwas fragen.",
      "meaningFA": "می‌خواهم چیزی دیگر بپرسم.",
      "meaningFAFluessig": "یک سؤال دیگر هم دارم.",
-     "meaningEN": "I would like to ask something else."
+     "meaningEN": "I would like to ask something else.",
+     "symbole": [
+      "etwas=-Ao"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das hat nichts mit dir zu tun.",
      "meaningFA": "این ربطی به تو ندارد.",
-     "meaningEN": "That has nothing to do with you."
+     "meaningEN": "That has nothing to do with you.",
+     "symbole": [
+      "nichts=-Ao"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Alle waren mit dem Ergebnis zufrieden.",
      "meaningFA": "همه از نتیجه راضی بودند.",
-     "meaningEN": "Everyone was satisfied with the result."
+     "meaningEN": "Everyone was satisfied with the result.",
+     "symbole": [
+      "Alle=-No"
+     ]
     }
    ],
    "tables": [
@@ -915,17 +1058,26 @@
       {
        "de": "Ist das dein Schirm? Ja, das ist **meiner**.",
        "fa": "این چتر توست؟ بله، مال من است.",
-       "en": "Is this your umbrella? Yes, it's mine."
+       "en": "Is this your umbrella? Yes, it's mine.",
+       "symbole": [
+        "meiner=mNq"
+       ]
       },
       {
        "de": "Ich brauche ein Glas. Hier ist **eins**.",
        "fa": "یک لیوان لازم دارم. اینجا یکی هست.",
-       "en": "I need a glass. Here's one."
+       "en": "I need a glass. Here's one.",
+       "symbole": [
+        "eins=nNq"
+       ]
       },
       {
        "de": "**Keiner** von uns war schon dort.",
        "fa": "هیچ‌کدام از ما آنجا نبوده است.",
-       "en": "None of us has been there."
+       "en": "None of us has been there.",
+       "symbole": [
+        "Keiner=mNq"
+       ]
       },
       {
        "de": "Ich brauche ein Glas. Hier ist ein.",
@@ -949,12 +1101,18 @@
       {
        "de": "Haben wir noch Eier? Ja, es sind noch **welche** da.",
        "fa": "هنوز تخم‌مرغ داریم؟ بله، چند تا هست.",
-       "en": "Do we have any eggs left? Yes, there are some."
+       "en": "Do we have any eggs left? Yes, there are some.",
+       "symbole": [
+        "welche=pNq"
+       ]
       },
       {
        "de": "Ich habe keinen Zucker. Hast du **welchen**?",
        "fa": "شکر ندارم. تو داری؟",
-       "en": "I have no sugar. Do you have any?"
+       "en": "I have no sugar. Do you have any?",
+       "symbole": [
+        "welchen=mAq"
+       ]
       },
       {
        "de": "Ja, es sind noch einige von sie da.",
@@ -978,17 +1136,27 @@
       {
        "de": "Wenn **man** krank ist, hilft **einem** der Arzt.",
        "fa": "وقتی آدم مریض است، پزشک به او کمک می‌کند.",
-       "en": "When you're ill, the doctor helps you."
+       "en": "When you're ill, the doctor helps you.",
+       "symbole": [
+        "man=-No",
+        "einem=-Do"
+       ]
       },
       {
        "de": "So ein Lärm macht **einen** verrückt.",
        "fa": "چنین سروصدایی آدم را دیوانه می‌کند.",
-       "en": "Noise like that drives you crazy."
+       "en": "Noise like that drives you crazy.",
+       "symbole": [
+        "einen=-Ao"
+       ]
       },
       {
        "de": "**Irgendwer** hat die Tür offen gelassen.",
        "fa": "یک نفر در را باز گذاشته است.",
-       "en": "Somebody has left the door open."
+       "en": "Somebody has left the door open.",
+       "symbole": [
+        "Irgendwer=-No"
+       ]
       }
      ]
     }
@@ -998,13 +1166,19 @@
      "id": "ex-1",
      "german": "Von den Nachbarn kenne ich keinen.",
      "meaningFA": "از همسایه‌ها هیچ‌کدام را نمی‌شناسم.",
-     "meaningEN": "I don't know any of the neighbours."
+     "meaningEN": "I don't know any of the neighbours.",
+     "symbole": [
+      "keinen=mAq"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Eine meiner Schwestern lebt in Tirol, die andere in Wien.",
      "meaningFA": "یکی از خواهرهایم در تیرول زندگی می‌کند، آن یکی در وین.",
-     "meaningEN": "One of my sisters lives in Tyrol, the other in Vienna."
+     "meaningEN": "One of my sisters lives in Tyrol, the other in Vienna.",
+     "symbole": [
+      "Eine=fNq"
+     ]
     },
     {
      "id": "ex-3",
@@ -1016,19 +1190,28 @@
      "id": "ex-4",
      "german": "Dein Fahrrad ist neu, meins ist alt.",
      "meaningFA": "دوچرخه‌ی تو نو است، مال من قدیمی.",
-     "meaningEN": "Your bicycle is new, mine is old."
+     "meaningEN": "Your bicycle is new, mine is old.",
+     "symbole": [
+      "meins=nNq"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das kann einem jeden Tag passieren.",
      "meaningFA": "این هر روز ممکن است برای آدم پیش بیاید.",
-     "meaningEN": "That can happen to you any day."
+     "meaningEN": "That can happen to you any day.",
+     "symbole": [
+      "einem=-Do"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Hast du irgendwas Interessantes gelesen?",
      "meaningFA": "چیز جالبی خوانده‌ای؟",
-     "meaningEN": "Have you read anything interesting?"
+     "meaningEN": "Have you read anything interesting?",
+     "symbole": [
+      "irgendwas=-Ao"
+     ]
     }
    ],
    "tables": [
@@ -1124,7 +1307,10 @@
       {
        "de": "Der Film, **den** wir gesehen haben, war lustig.",
        "fa": "فیلمی که دیدیم خنده‌دار بود.",
-       "en": "The film we saw was funny."
+       "en": "The film we saw was funny.",
+       "symbole": [
+        "den=mAp"
+       ]
       },
       {
        "fa": "قدم ۱: جنس و تعداد ضمیر از اسمِ قبل می‌آید. قدم ۲: حالتش از نقشش در جمله‌ی موصولی.",
@@ -1140,6 +1326,9 @@
          "fa": "فاعل: Nominativ",
          "en": "subject: nominative"
         }
+       ],
+       "symbole": [
+        "der=mNp"
        ]
       },
       {
@@ -1152,6 +1341,9 @@
          "fa": "مفعول: Akkusativ",
          "en": "object: accusative"
         }
+       ],
+       "symbole": [
+        "den=mAp"
        ]
       },
       {
@@ -1164,6 +1356,9 @@
          "fa": "بعد از helfen: Dativ",
          "en": "after helfen: dative"
         }
+       ],
+       "symbole": [
+        "dem=mDp"
        ]
       }
      ]
@@ -1183,7 +1378,10 @@
        "de": "Das ist der Mann, **den** ich sehe.",
        "fa": "این همان مردی است که می‌بینم.",
        "en": "That's the man I see.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "den=mAp"
+       ]
       },
       {
        "de": "Das ist der Mann, **der** ich sehe.",
@@ -1201,6 +1399,9 @@
          "fa": "helfen با Dativ، مؤنث",
          "en": "helfen takes the dative, feminine"
         }
+       ],
+       "symbole": [
+        "der=fDp"
        ]
       }
      ]
@@ -1219,12 +1420,18 @@
       {
        "de": "Der Mann, **dessen** Auto rot ist, wohnt hier.",
        "fa": "مردی که ماشینش قرمز است اینجا زندگی می‌کند.",
-       "en": "The man whose car is red lives here."
+       "en": "The man whose car is red lives here.",
+       "symbole": [
+        "dessen=mGp"
+       ]
       },
       {
        "de": "Die Frau, **deren** Sohn krank ist, ruft an.",
        "fa": "خانمی که پسرش مریض است زنگ می‌زند.",
-       "en": "The woman whose son is ill is calling."
+       "en": "The woman whose son is ill is calling.",
+       "symbole": [
+        "deren=fGp"
+       ]
       }
      ]
     },
@@ -1242,7 +1449,10 @@
       {
        "de": "Die Firma, **für die** ich arbeite, ist klein.",
        "fa": "شرکتی که برایش کار می‌کنم کوچک است.",
-       "en": "The company I work for is small."
+       "en": "The company I work for is small.",
+       "symbole": [
+        "für die=praep_akkusativ+fAp"
+       ]
       },
       {
        "de": "Die Freunde, **mit denen** ich reise, sind nett.",
@@ -1254,6 +1464,9 @@
          "fa": "Dativ جمع",
          "en": "dative plural"
         }
+       ],
+       "symbole": [
+        "mit denen=praep_dativ+pDp"
        ]
       }
      ]
@@ -1271,6 +1484,9 @@
        "fa": "«der» در Nominativ (فاعل جملهٔ پیرو).",
        "en": "'der' in the nominative (subject of the clause)."
       }
+     ],
+     "symbole": [
+      "der=mNp"
      ]
     },
     {
@@ -1278,7 +1494,10 @@
      "german": "Das Buch, das ich gerade lese, ist spannend.",
      "meaningFA": "کتابی که تازه می‌خوانم جذاب است.",
      "meaningFAFluessig": "کتابی که الان دارم می‌خوانم هیجان‌انگیز است.",
-     "meaningEN": "The book that I'm reading is exciting."
+     "meaningEN": "The book that I'm reading is exciting.",
+     "symbole": [
+      "das=nAp"
+     ]
     },
     {
      "id": "ex-3",
@@ -1292,6 +1511,9 @@
        "fa": "«der» در Dativ (بعد از «helfen»).",
        "en": "'der' in the dative (after 'helfen')."
       }
+     ],
+     "symbole": [
+      "der=fDp"
      ]
     },
     {
@@ -1299,20 +1521,29 @@
      "german": "Die Kollegen, mit denen ich arbeite, sind hilfsbereit.",
      "meaningFA": "همکارانی که با آن‌ها کار می‌کنم کمک‌کننده هستند.",
      "meaningFAFluessig": "همکارانی که با آن‌ها کار می‌کنم اهل کمک‌اند.",
-     "meaningEN": "The colleagues I work with are helpful."
+     "meaningEN": "The colleagues I work with are helpful.",
+     "symbole": [
+      "mit denen=praep_dativ+pDp"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das ist die Firma, deren Produkte sehr bekannt sind.",
      "meaningFA": "این شرکتی است که محصولاتش خیلی معروف است.",
      "meaningFAFluessig": "این همان شرکتی است که محصولاتش خیلی معروف است.",
-     "meaningEN": "This is the company whose products are well known."
+     "meaningEN": "This is the company whose products are well known.",
+     "symbole": [
+      "deren=fGp"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Der Film, den wir gestern gesehen haben, war toll.",
      "meaningFA": "فیلمی که دیروز دیدیم عالی بود.",
-     "meaningEN": "The movie we watched yesterday was great."
+     "meaningEN": "The movie we watched yesterday was great.",
+     "symbole": [
+      "den=mAp"
+     ]
     }
    ],
    "tables": [
@@ -1417,6 +1648,9 @@
          "fa": "به‌جای اسم خنثی",
          "en": "for a neuter noun"
         }
+       ],
+       "symbole": [
+        "Es=nNp"
        ]
       },
       {
@@ -1500,12 +1734,18 @@
       {
        "de": "Ich weiß **es** nicht.",
        "fa": "نمی‌دانم.",
-       "en": "I don’t know."
+       "en": "I don’t know.",
+       "symbole": [
+        "es=nAp"
+       ]
       },
       {
        "de": "**Das** weiß ich nicht.",
        "fa": "این را نمی‌دانم.",
-       "en": "That I don’t know."
+       "en": "That I don’t know.",
+       "symbole": [
+        "Das=nAp"
+       ]
       },
       {
        "de": "Es weiß ich nicht.",
@@ -1561,7 +1801,10 @@
      "german": "Das Kind spielt draußen; es ist sehr glücklich.",
      "meaningFA": "بچه بیرون بازی می‌کند؛ او خیلی خوشحال است.",
      "meaningFAFluessig": "بچه بیرون بازی می‌کند و خیلی خوشحال است.",
-     "meaningEN": "The child is playing outside; it/he is very happy."
+     "meaningEN": "The child is playing outside; it/he is very happy.",
+     "symbole": [
+      "es=nNp"
+     ]
     },
     {
      "id": "ex-6",
@@ -1656,12 +1899,20 @@
       {
        "de": "Das ist alles, **was** ich weiß.",
        "fa": "این همه‌ی چیزی است که می‌دانم.",
-       "en": "That is all I know."
+       "en": "That is all I know.",
+       "symbole": [
+        "alles=nNq",
+        "was=-Ao"
+       ]
       },
       {
        "de": "Es gibt nichts, **was** ihm gefällt.",
        "fa": "هیچ چیزی نیست که از آن خوشش بیاید.",
-       "en": "There is nothing he likes."
+       "en": "There is nothing he likes.",
+       "symbole": [
+        "nichts=-Ao",
+        "was=-No"
+       ]
       },
       {
        "de": "Das ist alles, **das** ich weiß.",
@@ -1685,7 +1936,10 @@
       {
        "de": "Er hat angerufen, **was** mich sehr gefreut hat.",
        "fa": "او زنگ زد که خیلی خوشحالم کرد.",
-       "en": "He called, which made me very happy."
+       "en": "He called, which made me very happy.",
+       "symbole": [
+        "was=-No"
+       ]
       }
      ]
     },
@@ -1703,12 +1957,18 @@
       {
        "de": "**Wer** will, **kann** mitkommen.",
        "fa": "هر کس بخواهد می‌تواند بیاید.",
-       "en": "Whoever wants to can come along."
+       "en": "Whoever wants to can come along.",
+       "symbole": [
+        "Wer=-No"
+       ]
       },
       {
        "de": "**Was** du sagst, **stimmt**.",
        "fa": "چیزی که می‌گویی درست است.",
-       "en": "What you say is right."
+       "en": "What you say is right.",
+       "symbole": [
+        "Was=-Ao"
+       ]
       },
       {
        "fa": "اگر حالت دو جمله فرق کند، der، den یا dem دوباره می‌آید.",
@@ -1717,7 +1977,11 @@
       {
        "de": "**Wer** fragt, **dem** helfe ich gern.",
        "fa": "هر کس بپرسد، با کمال میل به او کمک می‌کنم.",
-       "en": "I'm happy to help anyone who asks."
+       "en": "I'm happy to help anyone who asks.",
+       "symbole": [
+        "Wer=-No",
+        "dem=mDp"
+       ]
       }
      ]
     },
@@ -1735,7 +1999,10 @@
       {
        "de": "Die Stadt, **in der** ich wohne, ist klein.",
        "fa": "شهری که در آن زندگی می‌کنم کوچک است.",
-       "en": "The town I live in is small."
+       "en": "The town I live in is small.",
+       "symbole": [
+        "in der=praep_wechsel+fDp"
+       ]
       },
       {
        "de": "Die Stadt, **wo** ich wohne, ist klein.",
@@ -1767,7 +2034,10 @@
       {
        "de": "Die, **welche** die Prüfung bestehen, feiern.",
        "fa": "کسانی که در امتحان قبول می‌شوند جشن می‌گیرند.",
-       "en": "Those who pass the exam celebrate."
+       "en": "Those who pass the exam celebrate.",
+       "symbole": [
+        "welche=pNq"
+       ]
       }
      ]
     }
@@ -1777,25 +2047,39 @@
      "id": "ex-1",
      "german": "Alles, was er erzählt, ist wahr.",
      "meaningFA": "هر چه تعریف می‌کند راست است.",
-     "meaningEN": "Everything he says is true."
+     "meaningEN": "Everything he says is true.",
+     "symbole": [
+      "Alles=nNq",
+      "was=-Ao"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Ich habe etwas gefunden, was dir gehört.",
      "meaningFA": "چیزی پیدا کرده‌ام که مال توست.",
-     "meaningEN": "I've found something that belongs to you."
+     "meaningEN": "I've found something that belongs to you.",
+     "symbole": [
+      "etwas=-Ao",
+      "was=-No"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wer zu spät kommt, muss warten.",
      "meaningFA": "هر کس دیر بیاید باید منتظر بماند.",
-     "meaningEN": "Anyone who comes late has to wait."
+     "meaningEN": "Anyone who comes late has to wait.",
+     "symbole": [
+      "Wer=-No"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sie hat die Prüfung bestanden, was uns alle freut.",
      "meaningFA": "او در امتحان قبول شد که همه‌ی ما را خوشحال می‌کند.",
-     "meaningEN": "She passed the exam, which makes us all happy."
+     "meaningEN": "She passed the exam, which makes us all happy.",
+     "symbole": [
+      "was=-No"
+     ]
     },
     {
      "id": "ex-5",
@@ -1916,6 +2200,9 @@
          "fa": "مادر ماریا",
          "en": "Maria’s mother"
         }
+       ],
+       "symbole": [
+        "deren=fGp"
        ]
       }
      ]
@@ -1934,12 +2221,18 @@
       {
        "de": "Das Klima hier ist milder als **das** in Wien.",
        "fa": "آب‌وهوای اینجا ملایم‌تر از وین است.",
-       "en": "The climate here is milder than that in Vienna."
+       "en": "The climate here is milder than that in Vienna.",
+       "symbole": [
+        "als das=nNp"
+       ]
       },
       {
        "de": "Meine Schuhe sind neuer als **die** von Tom.",
        "fa": "کفش‌های من از کفش‌های تام نوتر است.",
-       "en": "My shoes are newer than Tom’s."
+       "en": "My shoes are newer than Tom’s.",
+       "symbole": [
+        "als die=pNp"
+       ]
       },
       {
        "fa": "با das، was می‌شود «چیزی که»:",
@@ -1948,7 +2241,11 @@
       {
        "de": "**Das, was** du sagst, stimmt.",
        "fa": "چیزی که می‌گویی درست است.",
-       "en": "What you say is true."
+       "en": "What you say is true.",
+       "symbole": [
+        "Das=nNp",
+        "was=-Ao"
+       ]
       }
      ]
     },
@@ -1995,19 +2292,29 @@
      "id": "ex-1",
      "german": "Er sprach mit seinem Chef und dessen Frau.",
      "meaningFA": "با رئیسش و همسر رئیسش حرف زد.",
-     "meaningEN": "He spoke to his boss and his boss’s wife."
+     "meaningEN": "He spoke to his boss and his boss’s wife.",
+     "symbole": [
+      "dessen=mGp"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die Preise hier sind höher als die in Linz.",
      "meaningFA": "قیمت‌های اینجا بالاتر از لینتس است.",
-     "meaningEN": "Prices here are higher than those in Linz."
+     "meaningEN": "Prices here are higher than those in Linz.",
+     "symbole": [
+      "als die=pNp"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Das, was du erzählst, klingt spannend.",
      "meaningFA": "چیزی که تعریف می‌کنی هیجان‌انگیز است.",
-     "meaningEN": "What you are telling us sounds exciting."
+     "meaningEN": "What you are telling us sounds exciting.",
+     "symbole": [
+      "Das=nNp",
+      "was=-Ao"
+     ]
     },
     {
      "id": "ex-4",
@@ -2025,7 +2332,10 @@
      "id": "ex-6",
      "german": "Wir besuchten unsere Freunde und deren Eltern.",
      "meaningFA": "به دیدن دوستانمان و پدر و مادر آن‌ها رفتیم.",
-     "meaningEN": "We visited our friends and their parents."
+     "meaningEN": "We visited our friends and their parents.",
+     "symbole": [
+      "deren=pGp"
+     ]
     }
    ],
    "tables": [
@@ -2360,6 +2670,10 @@
      "fa": "«helfen» به Dativ نیاز دارد: «mir».",
      "en": "'helfen' requires the dative: 'mir'."
     }
+   ],
+   "symbole": [
+    "du=-No",
+    "mir=-Do"
    ]
   },
   {
@@ -2422,6 +2736,11 @@
      "fa": "در دو ضمیر، Akkusativ قبل از Dativ می‌آید.",
      "en": "With two pronouns, accusative comes before dative."
     }
+   ],
+   "symbole": [
+    "Ich=-No",
+    "es=nAp",
+    "ihm=mDp"
    ]
   },
   {
@@ -2447,6 +2766,9 @@
      "fa": "«der Teppich» مذکر است، پس ضمیرش «er» می‌شود.",
      "en": "'der Teppich' is masculine, so the pronoun is 'er'."
     }
+   ],
+   "symbole": [
+    "Er=mNp"
    ]
   },
   {
@@ -2476,6 +2798,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "ihr=-No"
    ]
   },
   {
@@ -2505,6 +2830,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "sie=fNp"
    ]
   },
   {
@@ -2581,6 +2909,9 @@
      "fa": "در جمله‌ی خبری، فعل در جایگاه دوم می‌آید.",
      "en": "In a statement the verb comes second."
     }
+   ],
+   "symbole": [
+    "Sie=fNp"
    ]
   },
   {
@@ -2604,6 +2935,9 @@
      "fa": "با «Sie» فعل مثل حالت wir صرف می‌شود: «kommen».",
      "en": "With 'Sie' the verb takes the same form as with 'wir': 'kommen'."
     }
+   ],
+   "symbole": [
+    "Sie=-No"
    ]
   },
   {
@@ -2653,6 +2987,9 @@
      "fa": "Dativ جمع ضمیر اشاره «denen» است.",
      "en": "The dative plural of the demonstrative pronoun is 'denen'."
     }
+   ],
+   "symbole": [
+    "denen=pDp"
    ]
   },
   {
@@ -2704,6 +3041,9 @@
      "fa": "«das» اسمی که قبلاً ذکر شده را جایگزین می‌کند.",
      "en": "'das' replaces the noun already mentioned."
     }
+   ],
+   "symbole": [
+    "Das=nAp"
    ]
   },
   {
@@ -2729,6 +3069,9 @@
      "fa": "کدام پلیور را برمی‌داری؟ – این را.",
      "en": "Which sweater are you taking? – This one."
     }
+   ],
+   "symbole": [
+    "Den=mAp"
    ]
   },
   {
@@ -2808,6 +3151,9 @@
      "fa": "این را نمی‌دانستم.",
      "en": "I didn’t know that."
     }
+   ],
+   "symbole": [
+    "Das=nAp"
    ]
   },
   {
@@ -2833,6 +3179,9 @@
      "fa": "«man» یک گفتهٔ کلی و نامشخص را بیان می‌کند.",
      "en": "'man' expresses a general, unspecified statement."
     }
+   ],
+   "symbole": [
+    "Man=-No"
    ]
   },
   {
@@ -2857,6 +3206,9 @@
      "fa": "«jemand» دربارهٔ شخصی نامشخص سؤال می‌کند.",
      "en": "'jemand' asks about an unspecified person."
     }
+   ],
+   "symbole": [
+    "jemand=-No"
    ]
   },
   {
@@ -2918,6 +3270,9 @@
      "fa": "«nichts» مفعول را کاملاً نفی می‌کند.",
      "en": "'nichts' completely negates the object."
     }
+   ],
+   "symbole": [
+    "nichts=-Ao"
    ]
   },
   {
@@ -2943,6 +3298,9 @@
      "fa": "گرسنه‌ام، می‌خواهم چیزی بخورم.",
      "en": "I'm hungry, I'd like to eat something."
     }
+   ],
+   "symbole": [
+    "etwas=-Ao"
    ]
   },
   {
@@ -2968,6 +3326,9 @@
      "fa": "با هیچ‌کس درباره‌اش حرف نزده است.",
      "en": "She hasn't talked to anyone about it."
     }
+   ],
+   "symbole": [
+    "niemandem=-Do"
    ]
   },
   {
@@ -2992,6 +3353,9 @@
      "fa": "هیچ‌کس زنگ نزد.",
      "en": "Nobody called."
     }
+   ],
+   "symbole": [
+    "Niemand=-No"
    ]
   },
   {
@@ -3021,6 +3385,9 @@
      "fa": "در این اتاق نباید تلفن کرد.",
      "en": "You are not allowed to phone in this room."
     }
+   ],
+   "symbole": [
+    "man=-No"
    ]
   },
   {
@@ -3076,6 +3443,9 @@
      "fa": "خودکار ندارم. تو داری؟",
      "en": "I don't have a pen. Do you have one?"
     }
+   ],
+   "symbole": [
+    "du einen=mAq"
    ]
   },
   {
@@ -3101,6 +3471,9 @@
      "fa": "این گوشی من نیست. مال من مشکی است.",
      "en": "That's not my phone. Mine is black."
     }
+   ],
+   "symbole": [
+    "Meins=nNq"
    ]
   },
   {
@@ -3126,6 +3499,9 @@
      "fa": "گوجه لازم دارم. هنوز هست؟",
      "en": "I need tomatoes. Are there any left?"
     }
+   ],
+   "symbole": [
+    "welche=pNq"
    ]
   },
   {
@@ -3151,6 +3527,9 @@
      "fa": "هوا می‌تواند حال آدم را خراب کند.",
      "en": "The weather can spoil your mood."
     }
+   ],
+   "symbole": [
+    "einem=-Do"
    ]
   },
   {
@@ -3175,6 +3554,9 @@
      "fa": "هیچ‌کس نبود.",
      "en": "Nobody was there."
     }
+   ],
+   "symbole": [
+    "Keiner=mNq"
    ]
   },
   {
@@ -3238,6 +3620,9 @@
      "fa": "یک نفر کیفم را پیدا کرده است.",
      "en": "Somebody has found my bag."
     }
+   ],
+   "symbole": [
+    "Irgendwer=-No"
    ]
   },
   {
@@ -3263,6 +3648,9 @@
      "fa": "«der» اینجا فاعل جملهٔ پیرو است (Nominativ).",
      "en": "'der' here is the subject of the subordinate clause (nominative)."
     }
+   ],
+   "symbole": [
+    "der=mNp"
    ]
   },
   {
@@ -3287,6 +3675,9 @@
      "fa": "«helfen» به Dativ نیاز دارد: «der» (مؤنث در Dativ).",
      "en": "'helfen' requires the dative: 'der' (feminine dative)."
     }
+   ],
+   "symbole": [
+    "der=fDp"
    ]
   },
   {
@@ -3310,6 +3701,9 @@
      "fa": "«deren» یک ارجاع ملکی (Genitiv) را جایگزین می‌کند.",
      "en": "'deren' replaces a possessive reference (genitive)."
     }
+   ],
+   "symbole": [
+    "deren=fGp"
    ]
   },
   {
@@ -3340,6 +3734,9 @@
      "fa": "فعل در انتهای جملهٔ موصولی می‌آید.",
      "en": "The verb goes at the end of the relative clause."
     }
+   ],
+   "symbole": [
+    "den=mAp"
    ]
   },
   {
@@ -3372,6 +3769,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "dem=mDp"
    ]
   },
   {
@@ -3397,6 +3797,9 @@
      "fa": "خانمی که پسرش مریض است زنگ می‌زند.",
      "en": "The woman whose son is ill is calling."
     }
+   ],
+   "symbole": [
+    "deren=fGp"
    ]
   },
   {
@@ -3457,6 +3860,9 @@
      "fa": "مردی که آنجا ایستاده رئیس من است.",
      "en": "The man who is standing there is my boss."
     }
+   ],
+   "symbole": [
+    "der=mNp"
    ]
   },
   {
@@ -3788,6 +4194,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "etwas=-No",
+    "was=-Ao"
    ]
   },
   {
@@ -3813,6 +4223,9 @@
      "fa": "او زنگ زد که خیلی خوشحالم کرد.",
      "en": "He called, which made me very happy."
     }
+   ],
+   "symbole": [
+    "was=-No"
    ]
   },
   {
@@ -3898,6 +4311,9 @@
      "fa": "شهری که در آن زندگی می‌کنم کوچک است.",
      "en": "The town I live in is small."
     }
+   ],
+   "symbole": [
+    "in der=praep_wechsel+fDp"
    ]
   },
   {
@@ -3975,6 +4391,9 @@
      "fa": "تام و خواهر تام را دیدم.",
      "en": "I met Tom and Tom’s sister."
     }
+   ],
+   "symbole": [
+    "dessen=mGp"
    ]
   },
   {
@@ -4000,6 +4419,10 @@
      "fa": "چیزی که می‌گوید مزخرف است.",
      "en": "What he says is nonsense."
     }
+   ],
+   "symbole": [
+    "Das=nNp",
+    "was=-Ao"
    ]
   },
   {
@@ -4024,6 +4447,9 @@
      "fa": "خیابان‌های گراتس پهن‌تر از لینتس است.",
      "en": "The streets in Graz are wider than those in Linz."
     }
+   ],
+   "symbole": [
+    "als die=pNp"
    ]
   },
   {
@@ -4114,6 +4540,9 @@
      "fa": "همسایه‌ها و بچه‌هایشان را دعوت می‌کنیم.",
      "en": "We are inviting our neighbours and their children."
     }
+   ],
+   "symbole": [
+    "deren=pGp"
    ]
   },
   {

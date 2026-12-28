@@ -263,7 +263,17 @@ class GrammatikonResolver {
               : null;
           return GrammatikonDescriptor(
             shape: farbe == null ? 'quadrat' : _formFuerKasus(ctx.kasus),
-            fuellung: farbe == null ? 'hohl' : 'endung',
+            // Partizip als Adjektiv (interessiert, spannend — Lukas
+            // 2026-12-28): dieselben Linien wie überall beim Partizip.
+            fuellung: switch (card['wortbildung']) {
+              'partizip1' => farbe == null
+                  ? 'streifen_vertikal'
+                  : 'streifen_vertikal_endung',
+              'partizip2' => farbe == null
+                  ? 'streifen_diagonal'
+                  : 'streifen_diagonal_endung',
+              _ => farbe == null ? 'hohl' : 'endung',
+            },
             color: farbe ?? kontur,
             groesse: 'mittel',
           );

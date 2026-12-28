@@ -944,6 +944,9 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `einleitung` در `decks` کاتالوگ (REGELN ۳.۱۲). فعلاً: `dativ_verben`، `reflexiv_verben`، `trennbar_verben`، `unregelm_verben`، `modalverben`، `positionsverben`، `verb_praep` و `praepositionen` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
 هر سطح یک پوشه (`?niveau=a2`)؛ همان ردیف‌های بخش Grammatik. تمرینی که به درس دیگری رفت: فیلد `key` = کلید قبلی ⇒ پیشرفت لایتنر می‌ماند.
 
+#### lib/features/grammatik/widgets/satz_symbole.dart [x] ✅ (2026-12-28)
+علامت‌های کلمه زیر جمله‌ی آلمانی (توضیح، مثال، تمرین بعد از جواب)؛ الفبای فیلد `symbole` بالای فایل. تست: `test/grammatik_symbole_test.dart`.
+
 #### lib/features/grammatik/widgets/erklaerung_teile.dart [x] ✅ (2026-12-26)
 توضیح درس گرامر = تکه‌ها: متن به زبان کاربر و کارت جمله‌ی آلمانی یا فهرست کلمه (`SatzKarte`؛ تنها جایی که کارت جمله رسم می‌شود). داده: `teile` در `explanationBlocks`، `erklaerung` در تمرین‌ها، `note` در مثال‌ها، `einleitung` در کاتالوگ (`GrammatikTeil.liste`). `DeutschKnopf` = دکمه‌ی توضیح آلمانی (درس و تمرین). قاعده: REGELN ۳.۱۲.
 
@@ -1099,7 +1102,7 @@ seed_wortschluessel.dart [x] — ⭐ **L.1e (2026-09-18) — تنها منبع**
     + widget `WortSymbol(card:, size:, kasus:, form:, genus:, numerus:, attributiv:)`.
     تست: `test/grammatikon_symbol_test.dart` (۳ تست سبز). **Flutter، نه React Native.**
     2026-12-28 (Lukas): همه‌ی شکل‌ها تازه شد، هر علامت روی کاشی سفید ⇒ `docs/zukunft/SYMBOLE.md`.
-  · `grammatikon_katalog.dart` [x] 2026-12-28 — فهرست کامل ۶۶ علامت با منطق، توضیح و مثال (فارسی و انگلیسی)؛ علامت تازه فقط اینجا ثبت می‌شود. تست `test/grammatikon_katalog_test.dart`: کم بودن، خالی بودن، شبیه بودن، روشن/تاریک. (فایل قدیمی `grammatikon_etiketten.dart` بدون استفاده بود و حذف شد.)
+  · `grammatikon_katalog.dart` [x] 2026-12-28 — فهرست کامل ۶۸ علامت با منطق، توضیح و مثال (فارسی و انگلیسی)؛ علامت تازه فقط اینجا ثبت می‌شود. تست `test/grammatikon_katalog_test.dart`: کم بودن، خالی بودن، شبیه بودن، روشن/تاریک. (فایل قدیمی `grammatikon_etiketten.dart` بدون استفاده بود و حذف شد.)
   · `../../features/vokabular/widgets/wort_symbol_knopf.dart` [x] 2026-12-28 — علامت بزرگ صفحه‌ی کلمه و کارت مادر؛ لمس ⇒ راهنمای اشکال روی همان علامت
   · `wortgruppen.dart` [x] 2026-12-28 — فهرست بسته‌ی قیدهای ربطی (برای هر کارت) و جنس ضمیرها؛ فقط `GrammatikonResolver` می‌خواند. تست `test/grammatikon_wortschatz_test.dart`
   · `lib/features/fragen/screens/app_anleitung_screen.dart` و `symbol_anleitung_screen.dart` [x] 2026-12-28 — Fragen › راهنمای اپ › راهنمای اشکال؛ فقط فهرست بالا را نشان می‌دهد.

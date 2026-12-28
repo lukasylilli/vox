@@ -1,7 +1,7 @@
 // FILE: test/grammatikon_katalog_test.dart
 // PURPOSE: Wächter zur Symbol-Liste (Lukas 2026-12-28: «یک تست خودکار هم بساز ک
 //          اگر علامتی کم بود یا دو علامت یکسان بود، خطا بدهد»):
-//          (1) alle 60 Symbole der Vorlage + 6 eigene stehen im Katalog,
+//          (1) alle 60 Symbole der Vorlage + 8 eigene stehen im Katalog,
 //          (2) jedes zeichnet wirklich etwas und bleibt auf seiner Kachel,
 //          (3) keine zwei sehen in Listengröße gleich aus — auch dann nicht,
 //              wenn sie nur die Farbe unterscheiden würde,
@@ -24,7 +24,7 @@ const _groesse = 34; // wie in der Wortliste (wort_card.dart)
 
 /// Anzahl je Gruppe laut docs/zukunft/SYMBOLE.md Punkt 4.
 const _soll = {
-  'nomen': 9, 'artikel': 6, 'adjektiv': 9, 'pronomen': 9, 'verb': 9,
+  'nomen': 9, 'artikel': 6, 'adjektiv': 11, 'pronomen': 9, 'verb': 9,
   'verbform': 7, 'adverb': 5, 'praeposition': 6, 'konnektor': 4, 'weitere': 2,
 };
 
@@ -63,8 +63,8 @@ double _unterschied(Uint8List a, Uint8List b) {
 void main() {
   test('kein Symbol fehlt', () {
     expect({for (final g in grammatikonKatalog) g.id: g.eintraege.length}, _soll);
-    expect(_alle.length, 66);
-    expect(_alle.map((e) => e.id).toSet().length, 66);
+    expect(_alle.length, 68);
+    expect(_alle.map((e) => e.id).toSet().length, 68);
   });
 
   testWidgets('jedes Symbol zeichnet etwas, keine zwei sehen gleich aus',

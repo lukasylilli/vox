@@ -60,7 +60,10 @@
       {
        "de": "**Der Mann** schläft.",
        "fa": "مرد خوابیده.",
-       "en": "The man is sleeping."
+       "en": "The man is sleeping.",
+       "symbole": [
+        "Der Mann=mNan"
+       ]
       },
       {
        "fa": "بعد از sein، werden، bleiben و heißen یک Nominativ دوم هم می‌آید که فاعل را توصیف می‌کند:",
@@ -69,7 +72,10 @@
       {
        "de": "Er ist **ein guter Lehrer**.",
        "fa": "او معلم خوبی است.",
-       "en": "He is a good teacher."
+       "en": "He is a good teacher.",
+       "symbole": [
+        "ein guter Lehrer=mNuen"
+       ]
       }
      ]
     },
@@ -87,12 +93,18 @@
       {
        "de": "**Das Kind** spielt im Garten.",
        "fa": "بچه در باغچه بازی می‌کند.",
-       "en": "The child is playing in the garden."
+       "en": "The child is playing in the garden.",
+       "symbole": [
+        "Das Kind=nNan"
+       ]
       },
       {
        "de": "**Die Kinder** spielen im Garten.",
        "fa": "بچه‌ها در باغچه بازی می‌کنند.",
-       "en": "The children are playing in the garden."
+       "en": "The children are playing in the garden.",
+       "symbole": [
+        "Die Kinder=pNan"
+       ]
       },
       {
        "fa": "فاعل همیشه اول جمله نیست:",
@@ -101,7 +113,10 @@
       {
        "de": "Heute kommt **mein Bruder**.",
        "fa": "امروز برادرم می‌آید.",
-       "en": "My brother is coming today."
+       "en": "My brother is coming today.",
+       "symbole": [
+        "mein Bruder=mNun"
+       ]
       }
      ]
     },
@@ -119,7 +134,10 @@
       {
        "de": "Das ist **der** neue Kollege.",
        "fa": "این همکار تازه است.",
-       "en": "This is the new colleague."
+       "en": "This is the new colleague.",
+       "symbole": [
+        "der neue Kollege=mNaen"
+       ]
       },
       {
        "de": "Das ist den neuen Kollegen.",
@@ -151,6 +169,9 @@
        "fa": "«Ärztin» متمم Nominativ دوم است.",
        "en": "'Ärztin' is the second nominative complement."
       }
+     ],
+     "symbole": [
+      "Meine Schwester=fNun"
      ]
     },
     {
@@ -164,27 +185,39 @@
      "german": "Das Wetter bleibt heute sonnig.",
      "meaningFA": "هوا امروز آفتابی می‌ماند.",
      "meaningFAFluessig": "امروز هوا آفتابی می‌ماند.",
-     "meaningEN": "The weather stays sunny today."
+     "meaningEN": "The weather stays sunny today.",
+     "symbole": [
+      "Das Wetter=nNan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Unser neuer Kollege heißt Thomas.",
      "meaningFA": "همکار جدیدمان توماس نام دارد.",
      "meaningFAFluessig": "اسم همکار جدیدمان توماس است.",
-     "meaningEN": "Our new colleague is called Thomas."
+     "meaningEN": "Our new colleague is called Thomas.",
+     "symbole": [
+      "Unser neuer Kollege=mNuen"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Diese Übung ist ziemlich schwer.",
      "meaningFA": "این تمرین نسبتاً سخت است.",
-     "meaningEN": "This exercise is quite difficult."
+     "meaningEN": "This exercise is quite difficult.",
+     "symbole": [
+      "Diese Übung=fNqn"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Kinder werden schnell müde.",
      "meaningFA": "بچه‌ها سریع خسته می‌شوند.",
      "meaningFAFluessig": "بچه‌ها زود خسته می‌شوند.",
-     "meaningEN": "The children get tired quickly."
+     "meaningEN": "The children get tired quickly.",
+     "symbole": [
+      "Die Kinder=pNan"
+     ]
     }
    ],
    "tables": [
@@ -283,6 +316,9 @@
          "fa": "چه کسی را؟",
          "en": "whom?"
         }
+       ],
+       "symbole": [
+        "den Lehrer=mAan"
        ]
       },
       {
@@ -295,6 +331,9 @@
          "fa": "چه چیزی را؟",
          "en": "what?"
         }
+       ],
+       "symbole": [
+        "einen Laptop=mAun"
        ]
       }
      ]
@@ -350,7 +389,10 @@
       {
        "de": "Das ist **ein Laptop**.",
        "fa": "این یک لپ‌تاپ است.",
-       "en": "This is a laptop."
+       "en": "This is a laptop.",
+       "symbole": [
+        "ein Laptop=mNun"
+       ]
       }
      ]
     }
@@ -360,38 +402,56 @@
      "id": "ex-1",
      "german": "Ich kaufe einen neuen Laptop.",
      "meaningFA": "من یک لپ‌تاپ جدید می‌خرم.",
-     "meaningEN": "I am buying a new laptop."
+     "meaningEN": "I am buying a new laptop.",
+     "symbole": [
+      "einen neuen Laptop=mAuen"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sie liest gerade einen spannenden Roman.",
      "meaningFA": "او دارد یک رمان جذاب می‌خواند.",
-     "meaningEN": "She is currently reading an exciting novel."
+     "meaningEN": "She is currently reading an exciting novel.",
+     "symbole": [
+      "einen spannenden Roman=mAuen"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wir besuchen unsere Großeltern am Wochenende.",
      "meaningFA": "ما آخر هفته پدربزرگ و مادربزرگمان را می‌بینیم.",
-     "meaningEN": "We are visiting our grandparents this weekend."
+     "meaningEN": "We are visiting our grandparents this weekend.",
+     "symbole": [
+      "unsere Großeltern=pAun"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Kennst du diesen Schauspieler?",
      "meaningFA": "این بازیگر را می‌شناسی؟",
-     "meaningEN": "Do you know this actor?"
+     "meaningEN": "Do you know this actor?",
+     "symbole": [
+      "diesen Schauspieler=mAqn"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Er trägt heute eine warme Jacke.",
      "meaningFA": "او امروز یک ژاکت گرم پوشیده است.",
-     "meaningEN": "He is wearing a warm jacket today."
+     "meaningEN": "He is wearing a warm jacket today.",
+     "symbole": [
+      "eine warme Jacke=fAuen"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Firma sucht neue Mitarbeiter.",
      "meaningFA": "شرکت به دنبال کارمندان جدید است.",
      "meaningFAFluessig": "شرکت دنبال نیروی تازه می‌گردد.",
-     "meaningEN": "The company is looking for new employees."
+     "meaningEN": "The company is looking for new employees.",
+     "symbole": [
+      "Die Firma=fNan"
+     ]
     }
    ],
    "tables": [
@@ -542,7 +602,10 @@
       {
        "de": "Ich helfe **dem Nachbarn**.",
        "fa": "به همسایه کمک می‌کنم.",
-       "en": "I help the neighbour."
+       "en": "I help the neighbour.",
+       "symbole": [
+        "dem Nachbarn=mDan"
+       ]
       }
      ]
     },
@@ -645,6 +708,9 @@
          "fa": "مفرد",
          "en": "singular"
         }
+       ],
+       "symbole": [
+        "Der Schuh=mNan"
        ]
       },
       {
@@ -657,6 +723,9 @@
          "fa": "جمع",
          "en": "plural"
         }
+       ],
+       "symbole": [
+        "Die Schuhe=pNan"
        ]
       }
      ]
@@ -668,41 +737,63 @@
      "german": "Ich helfe meinem Bruder bei den Hausaufgaben.",
      "meaningFA": "من به برادرم در تکالیف کمک می‌کنم.",
      "meaningFAFluessig": "در انجام تکالیف به برادرم کمک می‌کنم.",
-     "meaningEN": "I help my brother with his homework."
+     "meaningEN": "I help my brother with his homework.",
+     "symbole": [
+      "meinem Bruder=mDun",
+      "den Hausaufgaben=pDan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wir danken unseren Lehrern für die Geduld.",
      "meaningFA": "ما از معلم‌هایمان بابت صبرشان تشکر می‌کنیم.",
      "meaningFAFluessig": "از معلم‌هایمان به خاطر صبرشان تشکر می‌کنیم.",
-     "meaningEN": "We thank our teachers for their patience."
+     "meaningEN": "We thank our teachers for their patience.",
+     "symbole": [
+      "unseren Lehrern=pDun",
+      "die Geduld=fAan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Das neue Restaurant gefällt mir sehr.",
      "meaningFA": "رستوران جدید خیلی به من پسند می‌آید.",
      "meaningFAFluessig": "از رستوران جدید خیلی خوشم می‌آید.",
-     "meaningEN": "I like the new restaurant a lot."
+     "meaningEN": "I like the new restaurant a lot.",
+     "symbole": [
+      "Das neue Restaurant=nNaen"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Gratulierst du deiner Kollegin zum Geburtstag?",
      "meaningFA": "به همکارت برای تولدش تبریک می‌گویی؟",
      "meaningFAFluessig": "تولد همکارت را به او تبریک می‌گویی؟",
-     "meaningEN": "Are you congratulating your colleague on her birthday?"
+     "meaningEN": "Are you congratulating your colleague on her birthday?",
+     "symbole": [
+      "deiner Kollegin=fDun"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Der Kuchen schmeckt den Kindern.",
      "meaningFA": "بچه‌ها این کیک را دوست دارند.",
-     "meaningEN": "The children like the cake."
+     "meaningEN": "The children like the cake.",
+     "symbole": [
+      "Der Kuchen=mNan",
+      "den Kindern=pDan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Der Plan gehört meinem Team.",
      "meaningFA": "این برنامه متعلق به تیم من است.",
      "meaningFAFluessig": "این برنامه مال تیم من است.",
-     "meaningEN": "The plan belongs to my team."
+     "meaningEN": "The plan belongs to my team.",
+     "symbole": [
+      "Der Plan=mNan",
+      "meinem Team=nDun"
+     ]
     }
    ],
    "tables": [
@@ -890,6 +981,10 @@
          "fa": "Was? چه چیزی را؟",
          "en": "Was? What?"
         }
+       ],
+       "symbole": [
+        "dem Gast=mDan",
+        "das Zimmer=nAan"
        ]
       }
      ]
@@ -908,7 +1003,11 @@
       {
        "de": "Ich gebe **dem Kind** den Ball.",
        "fa": "توپ را به بچه می‌دهم.",
-       "en": "I give the child the ball."
+       "en": "I give the child the ball.",
+       "symbole": [
+        "dem Kind=nDan",
+        "den Ball=mAan"
+       ]
       },
       {
        "fa": "اگر یکی ضمیر باشد، ضمیر اول می‌آید:",
@@ -917,7 +1016,10 @@
       {
        "de": "Ich gebe **ihn** dem Kind.",
        "fa": "آن را به بچه می‌دهم.",
-       "en": "I give it to the child."
+       "en": "I give it to the child.",
+       "symbole": [
+        "dem Kind=nDan"
+       ]
       }
      ]
     },
@@ -952,7 +1054,11 @@
      "id": "ex-1",
      "german": "Ich gebe meinem Freund das Buch.",
      "meaningFA": "من کتاب را به دوستم می‌دهم.",
-     "meaningEN": "I give the book to my friend."
+     "meaningEN": "I give the book to my friend.",
+     "symbole": [
+      "meinem Freund=mDun",
+      "das Buch=nAan"
+     ]
     },
     {
      "id": "ex-2",
@@ -971,25 +1077,40 @@
      "id": "ex-3",
      "german": "Sie schenkt ihrer Mutter einen Blumenstrauß.",
      "meaningFA": "او به مادرش یک دسته گل هدیه می‌دهد.",
-     "meaningEN": "She gives her mother a bouquet of flowers."
+     "meaningEN": "She gives her mother a bouquet of flowers.",
+     "symbole": [
+      "ihrer Mutter=fDun",
+      "einen Blumenstrauß=mAun"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Wir zeigen den Gästen unsere neue Wohnung.",
      "meaningFA": "ما آپارتمان جدیدمان را به مهمانان نشان می‌دهیم.",
-     "meaningEN": "We show our new apartment to the guests."
+     "meaningEN": "We show our new apartment to the guests.",
+     "symbole": [
+      "den Gästen=pDan",
+      "unsere neue Wohnung=fAuen"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Kannst du mir deine Notizen schicken?",
      "meaningFA": "می‌توانی یادداشت‌هایت را برایم بفرستی؟",
-     "meaningEN": "Can you send me your notes?"
+     "meaningEN": "Can you send me your notes?",
+     "symbole": [
+      "deine Notizen=pAun"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Der Kellner bringt uns die Rechnung.",
      "meaningFA": "پیشخدمت صورت‌حساب را برایمان می‌آورد.",
-     "meaningEN": "The waiter brings us the bill."
+     "meaningEN": "The waiter brings us the bill.",
+     "symbole": [
+      "Der Kellner=mNan",
+      "die Rechnung=fAan"
+     ]
     }
    ],
    "tables": [
@@ -1154,6 +1275,9 @@
          "fa": "Akkusativ می‌گیرد",
          "en": "takes the accusative"
         }
+       ],
+       "symbole": [
+        "auf den Bus=praep_wechsel+mAan"
        ]
       },
       {
@@ -1166,6 +1290,9 @@
          "fa": "Akkusativ می‌گیرد",
          "en": "takes the accusative"
         }
+       ],
+       "symbole": [
+        "über den Brief=praep_wechsel+mAan"
        ]
       },
       {
@@ -1178,6 +1305,9 @@
          "fa": "Akkusativ می‌گیرد",
          "en": "takes the accusative"
         }
+       ],
+       "symbole": [
+        "für den Kurs=praep_akkusativ+mAan"
        ]
       }
      ]
@@ -1215,7 +1345,10 @@
       {
        "de": "Wir gehen den Fluss **entlang**.",
        "fa": "در امتداد رودخانه می‌رویم.",
-       "en": "We walk along the river."
+       "en": "We walk along the river.",
+       "symbole": [
+        "den Fluss entlang=mAan+praep_akkusativ"
+       ]
       }
      ]
     },
@@ -1284,12 +1417,18 @@
       {
        "de": "Ich **denke an** den Kurs.",
        "fa": "به دوره فکر می‌کنم.",
-       "en": "I'm thinking about the course."
+       "en": "I'm thinking about the course.",
+       "symbole": [
+        "an den Kurs=praep_wechsel+mAan"
+       ]
       },
       {
        "de": "Ich **nehme an** dem Kurs **teil**.",
        "fa": "در دوره شرکت می‌کنم.",
-       "en": "I'm taking part in the course."
+       "en": "I'm taking part in the course.",
+       "symbole": [
+        "an dem Kurs=praep_wechsel+mDan"
+       ]
       }
      ]
     },
@@ -1355,6 +1494,9 @@
          "fa": "متمم؛ حرف اضافه را فعل تعیین می‌کند",
          "en": "complement; the verb decides the preposition"
         }
+       ],
+       "symbole": [
+        "auf den Bus=praep_wechsel+mAan"
        ]
       },
       {
@@ -1367,6 +1509,9 @@
          "fa": "مکان؛ im Café یا vor der Tür هم ممکن است",
          "en": "a place; it could also be im Café or vor der Tür"
         }
+       ],
+       "symbole": [
+        "auf dem Bahnsteig=praep_wechsel+mDan"
        ]
       }
      ]
@@ -1377,14 +1522,20 @@
      "id": "ex-1",
      "german": "Wir warten auf den nächsten Bus.",
      "meaningFA": "ما منتظر اتوبوس بعدی هستیم.",
-     "meaningEN": "We are waiting for the next bus."
+     "meaningEN": "We are waiting for the next bus.",
+     "symbole": [
+      "auf den nächsten Bus=praep_wechsel+mAaen"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sie freut sich über das Geschenk.",
      "meaningFA": "او از هدیه خوشحال است.",
      "meaningFAFluessig": "از هدیه‌اش خوشحال است.",
-     "meaningEN": "She is happy about the gift."
+     "meaningEN": "She is happy about the gift.",
+     "symbole": [
+      "über das Geschenk=praep_wechsel+nAan"
+     ]
     },
     {
      "id": "ex-3",
@@ -1397,19 +1548,28 @@
      "german": "Er denkt oft an seine Kindheit.",
      "meaningFA": "او اغلب به کودکی‌اش فکر می‌کند.",
      "meaningFAFluessig": "او زیاد به بچگی‌اش فکر می‌کند.",
-     "meaningEN": "He often thinks about his childhood."
+     "meaningEN": "He often thinks about his childhood.",
+     "symbole": [
+      "an seine Kindheit=praep_wechsel+fAun"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wir sprechen morgen über das Projekt.",
      "meaningFA": "ما فردا دربارهٔ پروژه صحبت می‌کنیم.",
-     "meaningEN": "We will talk about the project tomorrow."
+     "meaningEN": "We will talk about the project tomorrow.",
+     "symbole": [
+      "über das Projekt=praep_wechsel+nAan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Sie kümmert sich um ihre kranke Nachbarin.",
      "meaningFA": "او مراقب همسایهٔ بیمارش است.",
-     "meaningEN": "She takes care of her sick neighbor."
+     "meaningEN": "She takes care of her sick neighbor.",
+     "symbole": [
+      "um ihre kranke Nachbarin=praep_akkusativ+fAuen"
+     ]
     }
    ],
    "tables": [
@@ -1658,6 +1818,9 @@
          "fa": "Akkusativ: Was? چه چیزی را؟",
          "en": "accusative: Was? What?"
         }
+       ],
+       "symbole": [
+        "das Buch=nAan"
        ]
       }
      ]
@@ -1707,13 +1870,19 @@
      "id": "ex-2",
      "german": "Ich danke Ihnen für die Hilfe.",
      "meaningFA": "از شما برای کمکتان تشکر می‌کنم.",
-     "meaningEN": "Thank you for your help."
+     "meaningEN": "Thank you for your help.",
+     "symbole": [
+      "die Hilfe=fAan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Die Schuhe gefallen mir.",
      "meaningFA": "از این کفش‌ها خوشم می‌آید.",
-     "meaningEN": "I like the shoes."
+     "meaningEN": "I like the shoes.",
+     "symbole": [
+      "Die Schuhe=pNan"
+     ]
     },
     {
      "id": "ex-4",
@@ -1736,13 +1905,19 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "das Buch=nAan"
      ]
     },
     {
      "id": "ex-5",
      "german": "Zeigst du mir dein Zimmer?",
      "meaningFA": "اتاقت را به من نشان می‌دهی؟",
-     "meaningEN": "Will you show me your room?"
+     "meaningEN": "Will you show me your room?",
+     "symbole": [
+      "dein Zimmer=nAun"
+     ]
     },
     {
      "id": "ex-6",
@@ -1978,6 +2153,9 @@
          "fa": "Akkusativ",
          "en": "accusative"
         }
+       ],
+       "symbole": [
+        "Den Lehrer=mAan"
        ]
       },
       {
@@ -1990,6 +2168,9 @@
          "fa": "Dativ",
          "en": "dative"
         }
+       ],
+       "symbole": [
+        "Dem Lehrer=mDan"
        ]
       }
      ]
@@ -2000,25 +2181,37 @@
      "id": "ex-1",
      "german": "Ich rufe meine Mutter an.",
      "meaningFA": "به مادرم زنگ می‌زنم.",
-     "meaningEN": "I'm calling my mother."
+     "meaningEN": "I'm calling my mother.",
+     "symbole": [
+      "meine Mutter=fAun"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Ich möchte den Lehrer fragen.",
      "meaningFA": "می‌خواهم از معلم بپرسم.",
-     "meaningEN": "I'd like to ask the teacher."
+     "meaningEN": "I'd like to ask the teacher.",
+     "symbole": [
+      "den Lehrer=mAan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wir besuchen unseren Onkel.",
      "meaningFA": "به دیدن عمویمان می‌رویم.",
-     "meaningEN": "We're visiting our uncle."
+     "meaningEN": "We're visiting our uncle.",
+     "symbole": [
+      "unseren Onkel=mAun"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sie heiratet einen Arzt.",
      "meaningFA": "او با یک پزشک ازدواج می‌کند.",
-     "meaningEN": "She is marrying a doctor."
+     "meaningEN": "She is marrying a doctor.",
+     "symbole": [
+      "einen Arzt=mAun"
+     ]
     },
     {
      "id": "ex-5",
@@ -2036,6 +2229,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "dem Lehrer=mDan"
      ]
     },
     {
@@ -2227,7 +2423,10 @@
       {
        "de": "Gestern hat **mir mein Vater** geholfen.",
        "fa": "دیروز پدرم کمکم کرد.",
-       "en": "My father helped me yesterday."
+       "en": "My father helped me yesterday.",
+       "symbole": [
+        "mein Vater=mNun"
+       ]
       },
       {
        "de": "Gestern hat **mein Vater mir** geholfen.",
@@ -2239,6 +2438,9 @@
          "fa": "این ترتیب هم درست است",
          "en": "this order is correct too"
         }
+       ],
+       "symbole": [
+        "mein Vater=mNun"
        ]
       },
       {
@@ -2266,7 +2468,10 @@
       {
        "de": "Was hast du mit dem Buch gemacht?",
        "fa": "با کتاب چه کردی؟",
-       "en": "What did you do with the book?"
+       "en": "What did you do with the book?",
+       "symbole": [
+        "dem Buch=nDan"
+       ]
       },
       {
        "de": "Ich habe **das Buch einem Freund** gegeben.",
@@ -2283,6 +2488,10 @@
          "fa": "شخصِ تازه: آخر",
          "en": "new: comes last"
         }
+       ],
+       "symbole": [
+        "das Buch=nAan",
+        "einem Freund=mDun"
        ]
       }
      ]
@@ -2347,13 +2556,21 @@
      "id": "ex-4",
      "german": "Gestern hat mir mein Vater ein Fahrrad geschenkt.",
      "meaningFA": "دیروز پدرم به من یک دوچرخه هدیه داد.",
-     "meaningEN": "Yesterday my father gave me a bicycle."
+     "meaningEN": "Yesterday my father gave me a bicycle.",
+     "symbole": [
+      "mein Vater=mNun",
+      "ein Fahrrad=nAun"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Ich habe das Buch einem Freund gegeben.",
      "meaningFA": "کتاب را به یک دوست دادم.",
-     "meaningEN": "I gave the book to a friend."
+     "meaningEN": "I gave the book to a friend.",
+     "symbole": [
+      "das Buch=nAan",
+      "einem Freund=mDun"
+     ]
     },
     {
      "id": "ex-6",
@@ -2473,6 +2690,9 @@
          "fa": "با چیز: Akkusativ",
          "en": "with a thing: accusative"
         }
+       ],
+       "symbole": [
+        "die Frage=fAan"
        ]
       },
       {
@@ -2482,7 +2702,10 @@
       {
        "de": "Ich beantworte **dir die Frage**.",
        "fa": "به سؤالت جواب می‌دهم.",
-       "en": "I'll answer the question for you."
+       "en": "I'll answer the question for you.",
+       "symbole": [
+        "die Frage=fAan"
+       ]
       }
      ]
     },
@@ -2599,31 +2822,48 @@
      "id": "ex-1",
      "german": "Ich beantworte deine Fragen.",
      "meaningFA": "به سؤال‌هایت جواب می‌دهم.",
-     "meaningEN": "I'll answer your questions."
+     "meaningEN": "I'll answer your questions.",
+     "symbole": [
+      "deine Fragen=pAun"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Meine Eltern unterstützen mich.",
      "meaningFA": "پدر و مادرم از من حمایت می‌کنند.",
-     "meaningEN": "My parents support me."
+     "meaningEN": "My parents support me.",
+     "symbole": [
+      "Meine Eltern=pNun"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Der Hund folgt seinem Besitzer.",
      "meaningFA": "سگ دنبال صاحبش می‌رود.",
-     "meaningEN": "The dog follows its owner."
+     "meaningEN": "The dog follows its owner.",
+     "symbole": [
+      "Der Hund=mNan",
+      "seinem Besitzer=mDun"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Die Polizei verfolgt den Dieb.",
      "meaningFA": "پلیس دزد را تعقیب می‌کند.",
-     "meaningEN": "The police are chasing the thief."
+     "meaningEN": "The police are chasing the thief.",
+     "symbole": [
+      "Die Polizei=fNan",
+      "den Dieb=mAan"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Ich rate dir zu einer Pause.",
      "meaningFA": "به تو توصیه می‌کنم استراحت کنی.",
-     "meaningEN": "I advise you to take a break."
+     "meaningEN": "I advise you to take a break.",
+     "symbole": [
+      "einer Pause=fDun"
+     ]
     },
     {
      "id": "ex-6",
@@ -2844,7 +3084,10 @@
       {
        "de": "Sein Name **ist mir** entfallen.",
        "fa": "اسمش از یادم رفته.",
-       "en": "His name has slipped my mind."
+       "en": "His name has slipped my mind.",
+       "symbole": [
+        "Sein Name=mNun"
+       ]
       }
      ]
     },
@@ -2886,37 +3129,58 @@
      "id": "ex-1",
      "german": "Diese Regel widerspricht der Logik.",
      "meaningFA": "این قانون با منطق در تضاد است.",
-     "meaningEN": "This rule contradicts logic."
+     "meaningEN": "This rule contradicts logic.",
+     "symbole": [
+      "Diese Regel=fNqn",
+      "der Logik=fDan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Ich stimme Ihrem Vorschlag zu.",
      "meaningFA": "با پیشنهادتان موافقم.",
-     "meaningEN": "I agree with your suggestion."
+     "meaningEN": "I agree with your suggestion.",
+     "symbole": [
+      "Ihrem Vorschlag=mDun"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Sie ist dem Verein beigetreten.",
      "meaningFA": "او عضو انجمن شد.",
-     "meaningEN": "She joined the club."
+     "meaningEN": "She joined the club.",
+     "symbole": [
+      "dem Verein=mDan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sein Name ist mir entfallen.",
      "meaningFA": "اسمش از یادم رفته است.",
-     "meaningEN": "His name has slipped my mind."
+     "meaningEN": "His name has slipped my mind.",
+     "symbole": [
+      "Sein Name=mNun"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Der Fahrer konnte dem Hund ausweichen.",
      "meaningFA": "راننده توانست به سگ نخورد.",
-     "meaningEN": "The driver managed to avoid the dog."
+     "meaningEN": "The driver managed to avoid the dog.",
+     "symbole": [
+      "Der Fahrer=mNan",
+      "dem Hund=mDan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Firma kommt den Kunden entgegen.",
      "meaningFA": "شرکت با مشتری‌ها راه می‌آید.",
-     "meaningEN": "The company is accommodating its customers."
+     "meaningEN": "The company is accommodating its customers.",
+     "symbole": [
+      "Die Firma=fNan",
+      "den Kunden=pDan"
+     ]
     }
    ],
    "tables": [
@@ -3025,6 +3289,9 @@
          "fa": "می‌شود حذفش کرد",
          "en": "can be left out"
         }
+       ],
+       "symbole": [
+        "die Tür=fAan"
        ]
       },
       {
@@ -3047,7 +3314,10 @@
       {
        "de": "Ich koche **dir** eine Suppe.",
        "fa": "برایت سوپ می‌پزم.",
-       "en": "I'll cook you a soup."
+       "en": "I'll cook you a soup.",
+       "symbole": [
+        "eine Suppe=fAun"
+       ]
       },
       {
        "fa": "همین جمله با für:",
@@ -3056,7 +3326,10 @@
       {
        "de": "Ich koche eine Suppe **für dich**.",
        "fa": "برایت سوپ می‌پزم.",
-       "en": "I'll cook a soup for you."
+       "en": "I'll cook a soup for you.",
+       "symbole": [
+        "eine Suppe=fAun"
+       ]
       }
      ]
     },
@@ -3074,7 +3347,10 @@
       {
        "de": "**Mir** ist das Glas heruntergefallen.",
        "fa": "لیوان از دستم افتاد.",
-       "en": "I dropped the glass."
+       "en": "I dropped the glass.",
+       "symbole": [
+        "das Glas=nNan"
+       ]
       },
       {
        "fa": "اینجا نمی‌شود «für mich» گفت. خیلی وقت‌ها یعنی: عمدی نبود.",
@@ -3096,7 +3372,11 @@
       {
        "de": "Die Ärztin verbindet **ihm die Hand**.",
        "fa": "پزشک دستش را باندپیچی می‌کند.",
-       "en": "The doctor bandages his hand."
+       "en": "The doctor bandages his hand.",
+       "symbole": [
+        "Die Ärztin=fNan",
+        "die Hand=fAan"
+       ]
       },
       {
        "fa": "اگر خود فاعل باشد، ضمیر انعکاسی می‌آید:",
@@ -3105,7 +3385,10 @@
       {
        "de": "Ich wasche **mir die Hände**.",
        "fa": "دست‌هایم را می‌شویم.",
-       "en": "I wash my hands."
+       "en": "I wash my hands.",
+       "symbole": [
+        "die Hände=pAan"
+       ]
       }
      ]
     },
@@ -3128,7 +3411,10 @@
       {
        "de": "Die Musik ist **ihr zu laut**.",
        "fa": "موسیقی برای او زیادی بلند است.",
-       "en": "The music is too loud for her."
+       "en": "The music is too loud for her.",
+       "symbole": [
+        "Die Musik=fNan"
+       ]
       }
      ]
     }
@@ -3138,37 +3424,57 @@
      "id": "ex-1",
      "german": "Er hält seiner Kollegin die Tür auf.",
      "meaningFA": "او در را برای همکارش باز نگه می‌دارد.",
-     "meaningEN": "He holds the door open for his colleague."
+     "meaningEN": "He holds the door open for his colleague.",
+     "symbole": [
+      "seiner Kollegin=fDun",
+      "die Tür=fAan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Soll ich dir einen Kaffee machen?",
      "meaningFA": "برایت یک قهوه درست کنم؟",
-     "meaningEN": "Shall I make you a coffee?"
+     "meaningEN": "Shall I make you a coffee?",
+     "symbole": [
+      "einen Kaffee=mAun"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Mir ist das Glas heruntergefallen.",
      "meaningFA": "لیوان از دستم افتاد.",
-     "meaningEN": "I dropped the glass."
+     "meaningEN": "I dropped the glass.",
+     "symbole": [
+      "das Glas=nNan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Die Ärztin verbindet ihm die Hand.",
      "meaningFA": "پزشک دستش را باندپیچی می‌کند.",
-     "meaningEN": "The doctor is bandaging his hand."
+     "meaningEN": "The doctor is bandaging his hand.",
+     "symbole": [
+      "Die Ärztin=fNan",
+      "die Hand=fAan"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das Zimmer ist uns zu klein.",
      "meaningFA": "این اتاق برای ما زیادی کوچک است.",
-     "meaningEN": "The room is too small for us."
+     "meaningEN": "The room is too small for us.",
+     "symbole": [
+      "Das Zimmer=nNan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Jemand hat ihr das Fahrrad gestohlen.",
      "meaningFA": "یک نفر دوچرخه‌اش را دزدیده است.",
-     "meaningEN": "Someone stole her bicycle."
+     "meaningEN": "Someone stole her bicycle.",
+     "symbole": [
+      "das Fahrrad=nAan"
+     ]
     }
    ],
    "tables": [
@@ -3270,6 +3576,10 @@
          "fa": "Nominativ",
          "en": "nominative"
         }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "gelesen=v.w.p2"
        ]
       }
      ]
@@ -3295,7 +3605,11 @@
        "de": "**Den Kindern** wird geholfen.",
        "fa": "به بچه‌ها کمک می‌شود.",
        "en": "The children are being helped.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "wird=v.wl",
+        "geholfen=v.w.p2"
+       ]
       }
      ]
     },
@@ -3313,7 +3627,11 @@
       {
        "de": "**Es** wurde mir nicht geantwortet.",
        "fa": "به من جواب داده نشد.",
-       "en": "I got no answer."
+       "en": "I got no answer.",
+       "symbole": [
+        "wurde=v.w.pt",
+        "geantwortet=v.k.p2"
+       ]
       },
       {
        "fa": "اگر Dativ اول بیاید، «es» حذف می‌شود:",
@@ -3322,7 +3640,11 @@
       {
        "de": "**Mir** wurde nicht geantwortet.",
        "fa": "به من جواب داده نشد.",
-       "en": "I got no answer."
+       "en": "I got no answer.",
+       "symbole": [
+        "wurde=v.w.pt",
+        "geantwortet=v.k.p2"
+       ]
       }
      ]
     },
@@ -3340,7 +3662,11 @@
       {
        "de": "**Der Job** wird mir angeboten.",
        "fa": "این کار به من پیشنهاد می‌شود.",
-       "en": "The job is offered to me."
+       "en": "The job is offered to me.",
+       "symbole": [
+        "wird=v.wl",
+        "angeboten=v.w.p2"
+       ]
       },
       {
        "fa": "یا:",
@@ -3349,7 +3675,11 @@
       {
        "de": "**Mir** wird der Job angeboten.",
        "fa": "این کار به من پیشنهاد می‌شود.",
-       "en": "I'm offered the job."
+       "en": "I'm offered the job.",
+       "symbole": [
+        "wird=v.wl",
+        "angeboten=v.w.p2"
+       ]
       }
      ]
     },
@@ -3367,7 +3697,10 @@
       {
        "de": "Ich **bekomme** den Job **angeboten**.",
        "fa": "این کار به من پیشنهاد می‌شود.",
-       "en": "I'm offered the job."
+       "en": "I'm offered the job.",
+       "symbole": [
+        "angeboten=v.w.p2"
+       ]
       },
       {
        "fa": "این شکل تقریباً فقط با فعل‌های دومفعولی (Dativ + Akkusativ) ممکن است.",
@@ -3381,37 +3714,62 @@
      "id": "ex-1",
      "german": "Den Opfern wird geholfen.",
      "meaningFA": "به قربانیان کمک می‌شود.",
-     "meaningEN": "The victims are being helped."
+     "meaningEN": "The victims are being helped.",
+     "symbole": [
+      "wird=v.wl",
+      "geholfen=v.w.p2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Mir wurde ein neuer Laptop angeboten.",
      "meaningFA": "یک لپ‌تاپ جدید به من پیشنهاد شد.",
-     "meaningEN": "I was offered a new laptop."
+     "meaningEN": "I was offered a new laptop.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "angeboten=v.w.p2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Dem Kunden wurde nicht geantwortet.",
      "meaningFA": "به مشتری جواب داده نشد.",
-     "meaningEN": "The customer did not get an answer."
+     "meaningEN": "The customer did not get an answer.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "geantwortet=v.k.p2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Die Verträge werden unterschrieben.",
      "meaningFA": "قراردادها امضا می‌شوند.",
-     "meaningEN": "The contracts are being signed."
+     "meaningEN": "The contracts are being signed.",
+     "symbole": [
+      "werden=v.wl",
+      "unterschrieben=v.w.p2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Sie hat die Regeln erklärt bekommen.",
      "meaningFA": "قاعده‌ها را برایش توضیح داده‌اند.",
-     "meaningEN": "She had the rules explained to her."
+     "meaningEN": "She had the rules explained to her.",
+     "symbole": [
+      "hat=v.wl",
+      "erklärt=v.k.p2",
+      "bekommen=v.w.p2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Es wurde mir nicht geglaubt.",
      "meaningFA": "حرفم را باور نکردند.",
-     "meaningEN": "I was not believed."
+     "meaningEN": "I was not believed.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "geglaubt=v.k.p2"
+     ]
     }
    ],
    "tables": [
@@ -3531,7 +3889,10 @@
       {
        "de": "Er **bringt mir** das Kochen **bei**.",
        "fa": "او به من آشپزی یاد می‌دهد.",
-       "en": "He teaches me how to cook."
+       "en": "He teaches me how to cook.",
+       "symbole": [
+        "das Kochen=nAav"
+       ]
       },
       {
        "fa": "«lehren» با دو Akkusativ رسمی و ادبی است:",
@@ -3540,7 +3901,10 @@
       {
        "de": "Er **lehrt mich** das Kochen.",
        "fa": "او به من آشپزی می‌آموزد.",
-       "en": "He teaches me how to cook."
+       "en": "He teaches me how to cook.",
+       "symbole": [
+        "das Kochen=nAav"
+       ]
       }
      ]
     },
@@ -3558,7 +3922,10 @@
       {
        "de": "Sie nannte **ihn einen Lügner**.",
        "fa": "او را دروغگو خواند.",
-       "en": "She called him a liar."
+       "en": "She called him a liar.",
+       "symbole": [
+        "einen Lügner=mAun"
+       ]
       },
       {
        "fa": "در مجهول هر دو Nominativ می‌شوند:",
@@ -3567,7 +3934,10 @@
       {
        "de": "**Er** wurde **ein Lügner** genannt.",
        "fa": "او دروغگو خوانده شد.",
-       "en": "He was called a liar."
+       "en": "He was called a liar.",
+       "symbole": [
+        "ein Lügner=mNun"
+       ]
       }
      ]
     },
@@ -3604,6 +3974,10 @@
          "fa": "عقد کردن",
          "en": "to marry (perform the ceremony)"
         }
+       ],
+       "symbole": [
+        "Der Pfarrer=mNan",
+        "das Paar=nAan"
        ]
       },
       {
@@ -3618,19 +3992,29 @@
      "id": "ex-1",
      "german": "Das Leben hat mich Geduld gelehrt.",
      "meaningFA": "زندگی به من صبر آموخت.",
-     "meaningEN": "Life has taught me patience."
+     "meaningEN": "Life has taught me patience.",
+     "symbole": [
+      "Das Leben=nNav"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Der Fehler hat ihn den Job gekostet.",
      "meaningFA": "این اشتباه به قیمت شغلش تمام شد.",
-     "meaningEN": "The mistake cost him his job."
+     "meaningEN": "The mistake cost him his job.",
+     "symbole": [
+      "Der Fehler=mNan",
+      "den Job=mAan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Sie nannte ihn einen Lügner.",
      "meaningFA": "او را دروغگو خواند.",
-     "meaningEN": "She called him a liar."
+     "meaningEN": "She called him a liar.",
+     "symbole": [
+      "einen Lügner=mAun"
+     ]
     },
     {
      "id": "ex-4",
@@ -3648,6 +4032,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Diese Sache=fNqn"
      ]
     },
     {
@@ -3660,7 +4047,10 @@
      "id": "ex-6",
      "german": "Ich traue diesem Angebot nicht.",
      "meaningFA": "به این پیشنهاد اعتماد ندارم.",
-     "meaningEN": "I don't trust this offer."
+     "meaningEN": "I don't trust this offer.",
+     "symbole": [
+      "diesem Angebot=nDqn"
+     ]
     }
    ],
    "tables": [
@@ -3785,6 +4175,9 @@
          "fa": "منتظر بودن",
          "en": "to wait for"
         }
+       ],
+       "symbole": [
+        "auf den Bus=praep_wechsel+mAan"
        ]
       },
       {
@@ -3807,6 +4200,9 @@
          "fa": "تشکر کردن بابت",
          "en": "to thank for"
         }
+       ],
+       "symbole": [
+        "für die Blumen=praep_akkusativ+pAan"
        ]
       },
       {
@@ -3819,6 +4215,9 @@
          "fa": "کمک کردن در",
          "en": "to help with"
         }
+       ],
+       "symbole": [
+        "bei der Arbeit=praep_dativ+fDan"
        ]
       }
      ]
@@ -3844,6 +4243,9 @@
          "fa": "پرسیدن درباره‌ی",
          "en": "to ask about"
         }
+       ],
+       "symbole": [
+        "nach dem Weg=praep_dativ+mDan"
        ]
       },
       {
@@ -3853,7 +4255,10 @@
       {
        "de": "Ich **danke** Ihnen **für** die Hilfe.",
        "fa": "برای کمکتان ممنونم.",
-       "en": "Thank you for your help."
+       "en": "Thank you for your help.",
+       "symbole": [
+        "für die Hilfe=praep_akkusativ+fAan"
+       ]
       }
      ]
     },
@@ -3878,6 +4283,9 @@
          "fa": "شکل Akkusativ از der Bus",
          "en": "accusative of der Bus"
         }
+       ],
+       "symbole": [
+        "auf den Bus=praep_wechsel+mAan"
        ]
       },
       {
@@ -3894,6 +4302,9 @@
          "fa": "شکل Dativ از der Chef",
          "en": "dative of der Chef"
         }
+       ],
+       "symbole": [
+        "mit dem Chef=praep_dativ+mDan"
        ]
       }
      ]
@@ -3919,6 +4330,9 @@
          "fa": "bei + dem",
          "en": "bei + dem"
         }
+       ],
+       "symbole": [
+        "beim Kochen=praep_artikel_dativ:n+nDv"
        ]
       }
      ]
@@ -3941,6 +4355,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "eine Stunde=fAun",
+      "auf den Bus=praep_wechsel+mAan"
      ]
     },
     {
@@ -3959,6 +4377,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "für Ihre Hilfe=praep_akkusativ+fAun"
      ]
     },
     {
@@ -3977,6 +4398,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "bei den Hausaufgaben=praep_dativ+pDan"
      ]
     },
     {
@@ -3995,6 +4419,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Eine Frau=fNun",
+      "nach dem Weg=praep_dativ+mDan"
      ]
     },
     {
@@ -4013,6 +4441,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "auf das Wochenende=praep_wechsel+nAan"
      ]
     },
     {
@@ -4031,6 +4462,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "für die Miete=praep_akkusativ+fAan"
      ]
     },
     {
@@ -4049,6 +4483,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "mit dem Arzt=praep_dativ+mDan"
      ]
     }
    ],
@@ -4160,17 +4597,27 @@
       {
        "de": "Wir geben viel Geld **für den Urlaub** aus.",
        "fa": "برای سفر پول زیادی خرج می‌کنیم.",
-       "en": "We spend a lot of money on the holiday."
+       "en": "We spend a lot of money on the holiday.",
+       "symbole": [
+        "für den Urlaub=praep_akkusativ+mAan"
+       ]
       },
       {
        "de": "Der Kunde bittet **um einen Stift**.",
        "fa": "مشتری یک خودکار می‌خواهد.",
-       "en": "The customer asks for a pen."
+       "en": "The customer asks for a pen.",
+       "symbole": [
+        "Der Kunde=mNan",
+        "um einen Stift=praep_akkusativ+mAun"
+       ]
       },
       {
        "de": "Ich bin **gegen den Plan**.",
        "fa": "مخالف این برنامه‌ام.",
-       "en": "I'm against the plan."
+       "en": "I'm against the plan.",
+       "symbole": [
+        "gegen den Plan=praep_akkusativ+mAan"
+       ]
       },
       {
        "fa": "حرف‌های durch، ohne و bis هم Akkusativ می‌گیرند.",
@@ -4234,12 +4681,18 @@
       {
        "de": "Ich **denke an** meinen Vater.",
        "fa": "به پدرم فکر می‌کنم.",
-       "en": "I'm thinking of my father."
+       "en": "I'm thinking of my father.",
+       "symbole": [
+        "an meinen Vater=praep_wechsel+mAun"
+       ]
       },
       {
        "de": "Sie **glaubt an** ihren Sohn.",
        "fa": "به پسرش ایمان دارد.",
-       "en": "She believes in her son."
+       "en": "She believes in her son.",
+       "symbole": [
+        "an ihren Sohn=praep_wechsel+mAun"
+       ]
       },
       {
        "fa": "ضمیر هم Akkusativ است:",
@@ -4266,7 +4719,10 @@
       {
        "de": "Ich denke **ans** Wochenende.",
        "fa": "به آخر هفته فکر می‌کنم.",
-       "en": "I'm thinking about the weekend."
+       "en": "I'm thinking about the weekend.",
+       "symbole": [
+        "ans Wochenende=praep_artikel_akkusativ:n+nAn"
+       ]
       },
       {
        "de": "Wir freuen uns **aufs** Essen.",
@@ -4297,6 +4753,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "an ihre Familien=praep_wechsel+pAun",
+      "in der Heimat=praep_wechsel+fDan"
      ]
     },
     {
@@ -4315,6 +4775,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "auf die Kinder=praep_wechsel+pAan"
      ]
     },
     {
@@ -4333,6 +4796,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "über den Film=praep_wechsel+mAan"
      ]
     },
     {
@@ -4351,6 +4817,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "um einen Termin=praep_akkusativ+mAun"
      ]
     },
     {
@@ -4405,6 +4874,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "für seine alte Mutter=praep_akkusativ+fAuen"
      ]
     },
     {
@@ -4423,6 +4895,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "für den Kurs=praep_akkusativ+mAan"
      ]
     }
    ],
@@ -4588,12 +5063,18 @@
       {
        "de": "Ich **träume von** einer Reise.",
        "fa": "رؤیای یک سفر را دارم.",
-       "en": "I dream of a trip."
+       "en": "I dream of a trip.",
+       "symbole": [
+        "von einer Reise=praep_dativ+fDun"
+       ]
       },
       {
        "de": "Sie **gehört zu** unserem Team.",
        "fa": "او عضو تیم ماست.",
-       "en": "She belongs to our team."
+       "en": "She belongs to our team.",
+       "symbole": [
+        "zu unserem Team=praep_dativ+nDun"
+       ]
       }
      ]
     },
@@ -4611,12 +5092,18 @@
       {
        "de": "Ich **fange mit** der Arbeit **an**.",
        "fa": "کار را شروع می‌کنم.",
-       "en": "I start work."
+       "en": "I start work.",
+       "symbole": [
+        "mit der Arbeit=praep_dativ+fDan"
+       ]
       },
       {
        "de": "Hör **mit** dem Rauchen **auf**!",
        "fa": "سیگار را کنار بگذار!",
-       "en": "Stop smoking!"
+       "en": "Stop smoking!",
+       "symbole": [
+        "mit dem Rauchen=praep_dativ+nDav"
+       ]
       },
       {
        "fa": "در Perfekt:",
@@ -4625,7 +5112,10 @@
       {
        "de": "Ich habe **mit** dem Lernen angefangen.",
        "fa": "درس خواندن را شروع کرده‌ام.",
-       "en": "I have started studying."
+       "en": "I have started studying.",
+       "symbole": [
+        "mit dem Lernen=praep_dativ+nDav"
+       ]
       }
      ]
     },
@@ -4643,7 +5133,10 @@
       {
        "de": "Ich **gratuliere** dir **zu** deinem Geburtstag.",
        "fa": "تولدت را تبریک می‌گویم.",
-       "en": "Happy birthday to you."
+       "en": "Happy birthday to you.",
+       "symbole": [
+        "zu deinem Geburtstag=praep_dativ+mDun"
+       ]
       },
       {
        "fa": "در sich bedanken bei بعد از bei شخص می‌آید:",
@@ -4664,6 +5157,10 @@
          "fa": "به هم آمدن",
          "en": "that two things go together"
         }
+       ],
+       "symbole": [
+        "Das Hemd=nNan",
+        "zu deiner Hose=praep_dativ+fDun"
        ]
       }
      ]
@@ -4706,12 +5203,18 @@
       {
        "de": "Ich gratuliere dir **zur** Hochzeit.",
        "fa": "ازدواجت را تبریک می‌گویم.",
-       "en": "Congratulations on your wedding."
+       "en": "Congratulations on your wedding.",
+       "symbole": [
+        "zur Hochzeit=praep_artikel_dativ:f+fDn"
+       ]
       },
       {
        "de": "Er erzählt **vom** Urlaub.",
        "fa": "از سفرش تعریف می‌کند.",
-       "en": "He is talking about his holiday."
+       "en": "He is talking about his holiday.",
+       "symbole": [
+        "vom Urlaub=praep_artikel_dativ:m+mDn"
+       ]
       }
      ]
     }
@@ -4733,6 +5236,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "von einer langen Reise=praep_dativ+fDuen"
      ]
     },
     {
@@ -4751,6 +5257,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Das Hemd=nNan",
+      "zu deiner Hose=praep_dativ+fDun"
      ]
     },
     {
@@ -4769,6 +5279,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "zu deinem Geburtstag=praep_dativ+mDun"
      ]
     },
     {
@@ -4787,6 +5300,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "mit dem Lernen=praep_dativ+nDav"
      ]
     },
     {
@@ -4805,6 +5321,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "mit dem Rauchen=praep_dativ+nDav"
      ]
     },
     {
@@ -4823,6 +5342,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "von seiner Reise=praep_dativ+fDun"
      ]
     },
     {
@@ -4841,6 +5363,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "zu unserem Team=praep_dativ+nDun"
      ]
     },
     {
@@ -4859,6 +5384,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "von meinen Freunden=praep_dativ+pDun"
      ]
     }
    ],
@@ -4982,7 +5510,10 @@
       {
        "de": "**Worauf** wartest du? – Auf den Bus.",
        "fa": "منتظر چه هستی؟",
-       "en": "What are you waiting for?"
+       "en": "What are you waiting for?",
+       "symbole": [
+        "Auf den Bus=praep_wechsel+mAan"
+       ]
       },
       {
        "fa": "اگر درباره‌ی آدم می‌پرسی، با حرف اضافه + wen یا wem:",
@@ -4991,7 +5522,10 @@
       {
        "de": "**Auf wen** wartest du? – Auf meinen Freund.",
        "fa": "منتظر کی هستی؟",
-       "en": "Who are you waiting for?"
+       "en": "Who are you waiting for?",
+       "symbole": [
+        "Auf meinen Freund=praep_wechsel+mAun"
+       ]
       }
      ]
     },
@@ -5053,7 +5587,10 @@
       {
        "de": "**Woran** denkt sie? – **An** die Prüfung.",
        "fa": "به چه فکر می‌کند؟ – به امتحان.",
-       "en": "What is she thinking about? – About the exam."
+       "en": "What is she thinking about? – About the exam.",
+       "symbole": [
+        "An die Prüfung=praep_wechsel+fAan"
+       ]
       },
       {
        "fa": "در گفتار این شکل هم شنیده می‌شود:",
@@ -5350,7 +5887,10 @@
       {
        "de": "Freust du dich **auf die Party**? – Ja, ich freue mich sehr **darauf**.",
        "fa": "برای مهمانی لحظه‌شماری می‌کنی؟ – بله، خیلی.",
-       "en": "Are you looking forward to the party? – Yes, very much."
+       "en": "Are you looking forward to the party? – Yes, very much.",
+       "symbole": [
+        "auf die Party=praep_wechsel+fAan"
+       ]
       },
       {
        "fa": "اینجا darauf یعنی auf die Party. این خیلی طبیعی‌تر از تکرار است.",
@@ -5385,7 +5925,10 @@
       {
        "de": "Ich denke **an die Prüfung**.",
        "fa": "به امتحان فکر می‌کنم.",
-       "en": "I'm thinking about the exam."
+       "en": "I'm thinking about the exam.",
+       "symbole": [
+        "an die Prüfung=praep_wechsel+fAan"
+       ]
       },
       {
        "de": "Ich denke **daran**.",
@@ -5418,7 +5961,10 @@
       {
        "de": "**Wovon** träumst du? – Von einer Reise. – **Davon** träume ich auch!",
        "fa": "رؤیای چه را داری؟ – سفر. – من هم رؤیای همین را دارم!",
-       "en": "What do you dream of? – A trip. – I dream of that too!"
+       "en": "What do you dream of? – A trip. – I dream of that too!",
+       "symbole": [
+        "Von einer Reise=praep_dativ+fDun"
+       ]
       },
       {
        "fa": "در گفتار شکل‌های کوتاه مثل drauf و drüber هم شنیده می‌شود.",
@@ -5462,6 +6008,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "die Party=fNan"
      ]
     },
     {
@@ -6087,6 +6636,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "auf die Regeln=praep_wechsel+pAan"
      ]
     },
     {
@@ -6105,6 +6657,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "für unsere Rechte=praep_akkusativ+pAun"
      ]
     },
     {
@@ -6123,6 +6678,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "über seine Stärken=praep_wechsel+pAun"
      ]
     },
     {
@@ -6141,6 +6699,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "an ihre Jugend=praep_wechsel+fAun"
      ]
     },
     {
@@ -6159,6 +6720,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Mein Kollege=mNun",
+      "um die neue Stelle=praep_akkusativ+fAaen"
      ]
     },
     {
@@ -6195,6 +6760,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "auf seinen Freund=praep_wechsel+mAun"
      ]
     }
    ],
@@ -6947,6 +7515,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "mit einer kurzen Einführung=praep_dativ+fDuen"
      ]
     },
     {
@@ -6965,6 +7536,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "von der Situation=praep_dativ+fDan"
      ]
     },
     {
@@ -6983,6 +7557,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Die Polizei=fNan",
+      "nach dem Täter=praep_dativ+mDan"
      ]
     },
     {
@@ -7001,6 +7579,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Der Arzt=mNan"
      ]
     },
     {
@@ -7019,6 +7600,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Das Team=nNan"
      ]
     },
     {
@@ -7037,6 +7621,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "an dem Kurs=praep_wechsel+mDan"
      ]
     },
     {
@@ -7055,6 +7642,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "vor der Sonne=praep_wechsel+fDan"
      ]
     }
    ],
@@ -7418,12 +8008,19 @@
       {
        "de": "Ich danke **dir für die Hilfe**.",
        "fa": "برای کمکت ممنونم.",
-       "en": "Thank you for your help."
+       "en": "Thank you for your help.",
+       "symbole": [
+        "für die Hilfe=praep_akkusativ+fAan"
+       ]
       },
       {
        "de": "Ich beschwere mich **beim Chef über den Lärm**.",
        "fa": "پیش رئیس از سروصدا شکایت می‌کنم.",
-       "en": "I complain to the boss about the noise."
+       "en": "I complain to the boss about the noise.",
+       "symbole": [
+        "beim Chef=praep_artikel_dativ:m+mDn",
+        "über den Lärm=praep_wechsel+mAan"
+       ]
       },
       {
        "fa": "کل الگو را یاد بگیر: sich beschweren bei + آدم، über + موضوع.",
@@ -7561,7 +8158,10 @@
       {
        "de": "Ich habe **mit ihm über das Projekt** gesprochen.",
        "fa": "با او درباره‌ی پروژه صحبت کردم.",
-       "en": "I talked to him about the project."
+       "en": "I talked to him about the project.",
+       "symbole": [
+        "über das Projekt=praep_wechsel+nAan"
+       ]
       }
      ]
     },
@@ -7586,6 +8186,9 @@
          "fa": "Dativ، بدون bei",
          "en": "dative, without bei"
         }
+       ],
+       "symbole": [
+        "für die Hilfe=praep_akkusativ+fAan"
        ]
       },
       {
@@ -7598,6 +8201,9 @@
          "fa": "با bei",
          "en": "with bei"
         }
+       ],
+       "symbole": [
+        "für die Hilfe=praep_akkusativ+fAan"
        ]
       }
      ]
@@ -7625,6 +8231,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "beim Chef=praep_artikel_dativ:m+mDn",
+      "über den Lärm=praep_wechsel+mAan"
      ]
     },
     {
@@ -7643,6 +8253,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "um einen Gefallen=praep_akkusativ+mAun"
      ]
     },
     {
@@ -7661,6 +8274,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "an den Termin=praep_wechsel+mAan"
      ]
     },
     {
@@ -7684,6 +8300,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "für den Fehler=praep_akkusativ+mAan"
      ]
     },
     {
@@ -7702,6 +8321,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Die Ärztin=fNan",
+      "vor den Nebenwirkungen=praep_wechsel+pDan"
      ]
     },
     {
@@ -7725,6 +8348,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "mit den Nachbarn=praep_dativ+pDan",
+      "über das Fest=praep_wechsel+nAan"
      ]
     },
     {
@@ -7743,6 +8370,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Meine Eltern=pNun",
+      "zu diesem Beruf=praep_dativ+mDqn"
      ]
     }
    ],
@@ -7897,12 +8528,18 @@
       {
        "de": "Ich habe gestern lange **auf den Bus** gewartet.",
        "fa": "دیروز مدت زیادی منتظر اتوبوس بودم.",
-       "en": "I waited a long time for the bus yesterday."
+       "en": "I waited a long time for the bus yesterday.",
+       "symbole": [
+        "auf den Bus=praep_wechsel+mAan"
+       ]
       },
       {
        "de": "Wir müssen heute **über das Problem** reden.",
        "fa": "امروز باید درباره‌ی مشکل حرف بزنیم.",
-       "en": "We have to talk about the problem today."
+       "en": "We have to talk about the problem today.",
+       "symbole": [
+        "über das Problem=praep_wechsel+nAan"
+       ]
       }
      ]
     },
@@ -7920,12 +8557,18 @@
       {
        "de": "Er denkt über seine Zukunft **nach**.",
        "fa": "درباره‌ی آینده‌اش فکر می‌کند.",
-       "en": "He is thinking about his future."
+       "en": "He is thinking about his future.",
+       "symbole": [
+        "über seine Zukunft=praep_wechsel+fAun"
+       ]
       },
       {
        "de": "Ich **nehme an** dem Kurs **teil**.",
        "fa": "در دوره شرکت می‌کنم.",
-       "en": "I'm taking part in the course."
+       "en": "I'm taking part in the course.",
+       "symbole": [
+        "an dem Kurs=praep_wechsel+mDan"
+       ]
       },
       {
        "fa": "پیشوند را با حرف اضافه اشتباه نگیر:",
@@ -7934,7 +8577,10 @@
       {
        "de": "Pass **auf** den Hund **auf**!",
        "fa": "مواظب سگ باش!",
-       "en": "Look after the dog!"
+       "en": "Look after the dog!",
+       "symbole": [
+        "auf den Hund=praep_wechsel+mAan"
+       ]
       },
       {
        "fa": "اولی حرف اضافه است و دومی پیشوند.",
@@ -7988,7 +8634,10 @@
       {
        "de": "Ich lerne viel, weil ich mich auf die Prüfung **vorbereite**.",
        "fa": "زیاد درس می‌خوانم، چون برای امتحان آماده می‌شوم.",
-       "en": "I'm studying a lot because I'm preparing for the exam."
+       "en": "I'm studying a lot because I'm preparing for the exam.",
+       "symbole": [
+        "auf die Prüfung=praep_wechsel+fAan"
+       ]
       }
      ]
     }
@@ -8005,6 +8654,9 @@
        "fa": "Perfekt: متمم قبل از Partizip",
        "en": "perfect: complement before the participle"
       }
+     ],
+     "symbole": [
+      "auf den Bus=praep_wechsel+mAan"
      ]
     },
     {
@@ -8018,6 +8670,9 @@
        "fa": "پیشوند در آخر",
        "en": "prefix at the end"
       }
+     ],
+     "symbole": [
+      "über seine Zukunft=praep_wechsel+fAun"
      ]
     },
     {
@@ -8057,6 +8712,9 @@
        "fa": "جمله‌ی وابسته: فعل در آخر",
        "en": "subordinate clause: verb at the end"
       }
+     ],
+     "symbole": [
+      "um die Kinder=praep_akkusativ+pAan"
      ]
     },
     {
@@ -8070,6 +8728,9 @@
        "fa": "اول mit + آدم، بعد über + موضوع",
        "en": "first mit + person, then über + thing"
       }
+     ],
+     "symbole": [
+      "über den Vertrag=praep_wechsel+mAan"
      ]
     }
    ],
@@ -8168,7 +8829,10 @@
       {
        "de": "Ich warte darauf, **dass** der Bus kommt.",
        "fa": "منتظرم که اتوبوس بیاید.",
-       "en": "I'm waiting for the bus to come."
+       "en": "I'm waiting for the bus to come.",
+       "symbole": [
+        "der Bus=mNan"
+       ]
       },
       {
        "fa": "اینجا da(r)- نشان می‌دهد که یک جمله در راه است.",
@@ -8227,7 +8891,10 @@
       {
        "de": "Denk daran, **wann** der Zug fährt!",
        "fa": "یادت باشد قطار کی می‌رود!",
-       "en": "Remember when the train leaves!"
+       "en": "Remember when the train leaves!",
+       "symbole": [
+        "der Zug=mNan"
+       ]
       }
      ]
     },
@@ -8252,6 +8919,9 @@
          "fa": "جمله",
          "en": "statement"
         }
+       ],
+       "symbole": [
+        "auf den Urlaub=praep_wechsel+mAan"
        ]
       },
       {
@@ -8337,6 +9007,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "der Bus=mNan"
      ]
     },
     {
@@ -8373,6 +9046,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "die Prüfung=fNan"
      ]
     },
     {
@@ -8440,6 +9116,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "die Tür=fNan"
      ]
     }
    ],
@@ -8535,7 +9214,10 @@
        "de": "Ich warte **auf** den Bus.",
        "fa": "منتظر اتوبوسم.",
        "en": "I'm waiting for the bus.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "auf den Bus=praep_wechsel+mAan"
+       ]
       },
       {
        "de": "Ich interessiere mich **an** Musik.",
@@ -8559,7 +9241,10 @@
        "de": "Ich **träume von** einer Reise.",
        "fa": "رؤیای یک سفر را دارم.",
        "en": "I dream of a trip.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "von einer Reise=praep_dativ+fDun"
+       ]
       }
      ]
     },
@@ -8587,6 +9272,9 @@
          "fa": "Akkusativ می‌گیرد",
          "en": "takes the accusative"
         }
+       ],
+       "symbole": [
+        "an meinen Freund=praep_wechsel+mAun"
        ]
       },
       {
@@ -8606,6 +9294,9 @@
          "fa": "همیشه Dativ",
          "en": "always dative"
         }
+       ],
+       "symbole": [
+        "mit der Arbeit=praep_dativ+fDan"
        ]
       },
       {
@@ -8625,6 +9316,9 @@
          "fa": "Dativ می‌گیرد",
          "en": "takes the dative"
         }
+       ],
+       "symbole": [
+        "an seiner Ehrlichkeit=praep_wechsel+fDun"
        ]
       }
      ]
@@ -8650,7 +9344,10 @@
        "de": "**Auf wen** wartest du? – Auf meinen Vater.",
        "fa": "منتظر کی هستی؟ – پدرم.",
        "en": "Who are you waiting for? – My father.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "Auf meinen Vater=praep_wechsel+mAun"
+       ]
       },
       {
        "fa": "و همین‌طور:",
@@ -8659,7 +9356,10 @@
       {
        "de": "**Für wen** interessierst du dich? – Für meinen Professor.",
        "fa": "به کی علاقه داری؟ – به استادم.",
-       "en": "Who are you interested in? – My professor."
+       "en": "Who are you interested in? – My professor.",
+       "symbole": [
+        "Für meinen Professor=praep_akkusativ+mAun"
+       ]
       }
      ]
     },
@@ -8677,7 +9377,10 @@
       {
        "de": "Ich **freue** mich **auf** die Party nächste Woche.",
        "fa": "برای مهمانی هفته‌ی بعد لحظه‌شماری می‌کنم.",
-       "en": "I'm looking forward to next week's party."
+       "en": "I'm looking forward to next week's party.",
+       "symbole": [
+        "auf die Party=praep_wechsel+fAan"
+       ]
       },
       {
        "fa": "über: همین حالا هست.",
@@ -8686,7 +9389,10 @@
       {
        "de": "Er **freut** sich **über** das Geschenk.",
        "fa": "از هدیه خوشحال است.",
-       "en": "He is happy about the present."
+       "en": "He is happy about the present.",
+       "symbole": [
+        "über das Geschenk=praep_wechsel+nAan"
+       ]
       },
       {
        "fa": "توضیح بیشتر در درس فعل‌های انعکاسی با حرف اضافه است.",
@@ -8733,7 +9439,10 @@
        "de": "Er **heiratet** meine Schwester.",
        "fa": "با خواهرم ازدواج می‌کند.",
        "en": "He is marrying my sister.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "meine Schwester=fAun"
+       ]
       }
      ]
     }
@@ -8750,6 +9459,9 @@
        "fa": "نه: meinem",
        "en": "not: meinem"
       }
+     ],
+     "symbole": [
+      "an meinen Freund=praep_wechsel+mAun"
      ]
     },
     {
@@ -8763,6 +9475,9 @@
        "fa": "نه: seine",
        "en": "not: seine"
       }
+     ],
+     "symbole": [
+      "an seiner Ehrlichkeit=praep_wechsel+fDun"
      ]
     },
     {
@@ -8776,6 +9491,9 @@
        "fa": "نه: über",
        "en": "not: über"
       }
+     ],
+     "symbole": [
+      "von einer Reise=praep_dativ+fDun"
      ]
     },
     {
@@ -8802,6 +9520,9 @@
        "fa": "نه: auf",
        "en": "not: auf"
       }
+     ],
+     "symbole": [
+      "über das Geschenk=praep_wechsel+nAan"
      ]
     },
     {
@@ -8919,12 +9640,18 @@
       {
        "de": "Das Team **besteht** aus zehn Mitgliedern.",
        "fa": "تیم از ده عضو تشکیل شده است.",
-       "en": "The team consists of ten members."
+       "en": "The team consists of ten members.",
+       "symbole": [
+        "Das Team=nNan"
+       ]
       },
       {
        "de": "Sie **besteht auf** einer Antwort.",
        "fa": "اصرار دارد جواب بگیرد.",
-       "en": "She insists on an answer."
+       "en": "She insists on an answer.",
+       "symbole": [
+        "auf einer Antwort=praep_wechsel+fDun"
+       ]
       },
       {
        "fa": "توجه: bestehen auf حالت Dativ می‌گیرد.",
@@ -8961,6 +9688,9 @@
          "fa": "از چیزی رنج بردن",
          "en": "something is a burden"
         }
+       ],
+       "symbole": [
+        "unter dem Stress=praep_wechsel+mDan"
        ]
       },
       {
@@ -8985,6 +9715,9 @@
          "fa": "نظر داشتن",
          "en": "to have an opinion of"
         }
+       ],
+       "symbole": [
+        "von der Idee=praep_dativ+fDan"
        ]
       }
      ]
@@ -9003,7 +9736,10 @@
       {
        "de": "Sie **streiten** sich **um** das Erbe.",
        "fa": "سر ارث دعوا می‌کنند.",
-       "en": "They're fighting over the inheritance."
+       "en": "They're fighting over the inheritance.",
+       "symbole": [
+        "um das Erbe=praep_akkusativ+nAan"
+       ]
       },
       {
        "fa": "kämpfen für برای یک هدف، gegen علیه یک دشمن، um برای چیزی که می‌خواهی به دست بیاوری یا نگه داری:",
@@ -9012,7 +9748,10 @@
       {
        "de": "Sie **kämpft um** ihren Arbeitsplatz.",
        "fa": "برای حفظ شغلش می‌جنگد.",
-       "en": "She's fighting to keep her job."
+       "en": "She's fighting to keep her job.",
+       "symbole": [
+        "um ihren Arbeitsplatz=praep_akkusativ+mAun"
+       ]
       },
       {
        "fa": "sorgen für یعنی نگهداری کردن از؛ sich sorgen um یعنی نگران کسی بودن.",
@@ -9034,7 +9773,10 @@
       {
        "de": "Wir **sprechen über** den Vertrag.",
        "fa": "درباره‌ی قرارداد صحبت می‌کنیم.",
-       "en": "We're discussing the contract."
+       "en": "We're discussing the contract.",
+       "symbole": [
+        "über den Vertrag=praep_wechsel+mAan"
+       ]
       },
       {
        "fa": "von: از چیزی یا کسی حرف زدن و اسم بردن:",
@@ -9043,7 +9785,10 @@
       {
        "de": "Sie **spricht** oft **von** ihrem Bruder.",
        "fa": "اغلب از برادرش حرف می‌زند.",
-       "en": "She often talks of her brother."
+       "en": "She often talks of her brother.",
+       "symbole": [
+        "von ihrem Bruder=praep_dativ+mDun"
+       ]
       },
       {
        "fa": "mit: طرف صحبت:",
@@ -9052,7 +9797,10 @@
       {
        "de": "Ich **spreche mit** dem Chef.",
        "fa": "با رئیس صحبت می‌کنم.",
-       "en": "I'm talking to the boss."
+       "en": "I'm talking to the boss.",
+       "symbole": [
+        "mit dem Chef=praep_dativ+mDan"
+       ]
       },
       {
        "fa": "erzählen و reden هم مشابه‌اند.",
@@ -9121,6 +9869,9 @@
          "fa": "نظر داشتن",
          "en": "to have an opinion"
         }
+       ],
+       "symbole": [
+        "über den Plan=praep_wechsel+mAan"
        ]
       },
       {
@@ -9130,7 +9881,10 @@
       {
        "de": "Wir **warten mit** dem Essen **auf** dich.",
        "fa": "برای شروع غذا منتظر تو می‌مانیم.",
-       "en": "We won't start eating until you're here."
+       "en": "We won't start eating until you're here.",
+       "symbole": [
+        "mit dem Essen=praep_dativ+nDav"
+       ]
       },
       {
        "de": "Die Schwierigkeit **besteht in** der Aussprache.",
@@ -9142,6 +9896,10 @@
          "fa": "عبارت بودن از",
          "en": "to consist in"
         }
+       ],
+       "symbole": [
+        "Die Schwierigkeit=fNan",
+        "in der Aussprache=praep_wechsel+fDan"
        ]
       },
       {
@@ -9154,6 +9912,9 @@
          "fa": "فرق داشتن در",
          "en": "to differ in"
         }
+       ],
+       "symbole": [
+        "in der Größe=praep_wechsel+fDan"
        ]
       },
       {
@@ -9166,6 +9927,9 @@
          "fa": "فرق داشتن با",
          "en": "to differ from"
         }
+       ],
+       "symbole": [
+        "von seinem Bruder=praep_dativ+mDun"
        ]
       }
      ]
@@ -9196,6 +9960,10 @@
        "fa": "فشار و آزار",
        "en": "burden"
       }
+     ],
+     "symbole": [
+      "Die Anwohner=pNan",
+      "unter dem Lärm=praep_wechsel+mDan"
      ]
     },
     {
@@ -9214,6 +9982,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Der Gast=mNan",
+      "auf einem Zimmer=praep_wechsel+nDun"
      ]
     },
     {
@@ -9227,6 +9999,9 @@
        "fa": "نظر",
        "en": "opinion"
       }
+     ],
+     "symbole": [
+      "von diesem Vorschlag=praep_dativ+mDqn"
      ]
     },
     {
@@ -9258,6 +10033,10 @@
        "fa": "هر کس آن را می‌خواهد.",
        "en": "Everyone wants it."
       }
+     ],
+     "symbole": [
+      "Die Geschwister=pNan",
+      "um das Haus=praep_akkusativ+nAan"
      ]
     },
     {
@@ -9271,6 +10050,9 @@
        "fa": "نگران بودن",
        "en": "to worry"
       }
+     ],
+     "symbole": [
+      "um ihren kranken Vater=praep_akkusativ+mAuen"
      ]
     }
    ],
@@ -9413,12 +10195,18 @@
       {
        "de": "Ich warte **auf** den Mann.",
        "fa": "منتظر آن مردم.",
-       "en": "I'm waiting for the man."
+       "en": "I'm waiting for the man.",
+       "symbole": [
+        "auf den Mann=praep_wechsel+mAan"
+       ]
       },
       {
        "de": "Das ist der Mann, **auf den** ich warte.",
        "fa": "این مردی است که منتظرش هستم.",
-       "en": "That is the man I'm waiting for."
+       "en": "That is the man I'm waiting for.",
+       "symbole": [
+        "der Mann=mNan"
+       ]
       },
       {
        "fa": "حرف اضافه هرگز تنها در آخر جمله نمی‌ماند.",
@@ -9447,6 +10235,9 @@
          "fa": "die Kollegin مؤنث، mit با Dativ",
          "en": "die Kollegin feminine, mit with dative"
         }
+       ],
+       "symbole": [
+        "die Kollegin=fNan"
        ]
       },
       {
@@ -9459,6 +10250,9 @@
          "fa": "der Kurs مذکر، teilnehmen an با Dativ",
          "en": "der Kurs masculine, teilnehmen an with dative"
         }
+       ],
+       "symbole": [
+        "der Kurs=mNan"
        ]
       },
       {
@@ -9475,6 +10269,9 @@
          "fa": "Akkusativ جمع",
          "en": "accusative plural"
         }
+       ],
+       "symbole": [
+        "die Kinder=pNan"
        ]
       },
       {
@@ -9487,6 +10284,9 @@
          "fa": "Dativ جمع",
          "en": "dative plural"
         }
+       ],
+       "symbole": [
+        "die Freunde=pNan"
        ]
       }
      ]
@@ -9533,7 +10333,10 @@
       {
        "de": "Er hat die Prüfung bestanden, **worüber** sich alle freuen.",
        "fa": "در امتحان قبول شده و همه از این موضوع خوشحال‌اند.",
-       "en": "He passed the exam, which everyone is happy about."
+       "en": "He passed the exam, which everyone is happy about.",
+       "symbole": [
+        "die Prüfung=fAan"
+       ]
       },
       {
        "fa": "بعد از اسم، در زبان خوب حرف اضافه + ضمیر معمول است:",
@@ -9542,7 +10345,10 @@
       {
        "de": "Das ist das Thema, **über das** wir sprechen.",
        "fa": "این موضوعی است که درباره‌اش حرف می‌زنیم.",
-       "en": "This is the topic we're talking about."
+       "en": "This is the topic we're talking about.",
+       "symbole": [
+        "das Thema=nNan"
+       ]
       }
      ]
     }
@@ -9569,6 +10375,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "der Brief=mNan"
      ]
     },
     {
@@ -9592,6 +10401,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Die Ärztin=fNan"
      ]
     },
     {
@@ -9615,6 +10427,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Das Projekt=nNan"
      ]
     },
     {
@@ -9767,12 +10582,18 @@
       {
        "de": "Man spricht **über den Plan**.",
        "fa": "درباره‌ی برنامه صحبت می‌کنند.",
-       "en": "People are talking about the plan."
+       "en": "People are talking about the plan.",
+       "symbole": [
+        "über den Plan=praep_wechsel+mAan"
+       ]
       },
       {
        "de": "**Über den Plan** wird gesprochen.",
        "fa": "درباره‌ی برنامه صحبت می‌شود.",
-       "en": "The plan is being talked about."
+       "en": "The plan is being talked about.",
+       "symbole": [
+        "Über den Plan=praep_wechsel+mAan"
+       ]
       },
       {
        "de": "Der Plan wird gesprochen.",
@@ -9796,12 +10617,18 @@
       {
        "de": "Über die Pläne **wurde** lange diskutiert.",
        "fa": "درباره‌ی برنامه‌ها مدت زیادی بحث شد.",
-       "en": "The plans were discussed for a long time."
+       "en": "The plans were discussed for a long time.",
+       "symbole": [
+        "Über die Pläne=praep_wechsel+pAan"
+       ]
       },
       {
        "de": "Auf die Kinder **wird** gut aufgepasst.",
        "fa": "از بچه‌ها خوب مراقبت می‌شود.",
-       "en": "The children are well looked after."
+       "en": "The children are well looked after.",
+       "symbole": [
+        "Auf die Kinder=praep_wechsel+pAan"
+       ]
       }
      ]
     },
@@ -9819,7 +10646,10 @@
       {
        "de": "**Es** wird über das Thema diskutiert.",
        "fa": "درباره‌ی موضوع بحث می‌شود.",
-       "en": "The topic is being discussed."
+       "en": "The topic is being discussed.",
+       "symbole": [
+        "über das Thema=praep_wechsel+nAan"
+       ]
       },
       {
        "fa": "اگر چیز دیگری اول بیاید، es حذف می‌شود:",
@@ -9828,7 +10658,10 @@
       {
        "de": "**Heute** wird über das Thema diskutiert.",
        "fa": "امروز درباره‌ی موضوع بحث می‌شود.",
-       "en": "Today the topic is being discussed."
+       "en": "Today the topic is being discussed.",
+       "symbole": [
+        "über das Thema=praep_wechsel+nAan"
+       ]
       }
      ]
     },
@@ -9846,22 +10679,34 @@
       {
        "de": "Man impft **die Kinder** gegen Masern.",
        "fa": "به بچه‌ها واکسن سرخک می‌زنند.",
-       "en": "They vaccinate the children against measles."
+       "en": "They vaccinate the children against measles.",
+       "symbole": [
+        "die Kinder=pAan"
+       ]
       },
       {
        "de": "**Die Kinder** werden gegen Masern geimpft.",
        "fa": "به بچه‌ها واکسن سرخک زده می‌شود.",
-       "en": "The children are vaccinated against measles."
+       "en": "The children are vaccinated against measles.",
+       "symbole": [
+        "Die Kinder=pNan"
+       ]
       },
       {
        "de": "Man hat **mich** nach meiner Adresse gefragt.",
        "fa": "نشانی‌ام را از من پرسیدند.",
-       "en": "They asked me for my address."
+       "en": "They asked me for my address.",
+       "symbole": [
+        "nach meiner Adresse=praep_dativ+fDun"
+       ]
       },
       {
        "de": "**Ich** bin nach meiner Adresse gefragt worden.",
        "fa": "نشانی‌ام از من پرسیده شد.",
-       "en": "I was asked for my address."
+       "en": "I was asked for my address.",
+       "symbole": [
+        "nach meiner Adresse=praep_dativ+fDun"
+       ]
       }
      ]
     }
@@ -9878,6 +10723,9 @@
        "fa": "بدون فاعل",
        "en": "no subject"
       }
+     ],
+     "symbole": [
+      "Über den Vorschlag=praep_wechsel+mAan"
      ]
     },
     {
@@ -9891,6 +10739,9 @@
        "fa": "فاعل: Rücksicht",
        "en": "subject: Rücksicht"
       }
+     ],
+     "symbole": [
+      "Auf Ihre Wünsche=praep_wechsel+pAun"
      ]
     },
     {
@@ -9909,6 +10760,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "An der neuen Brücke=praep_wechsel+fDaen"
      ]
     },
     {
@@ -9927,6 +10781,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Mit dem Bau=praep_dativ+mDan"
      ]
     },
     {
@@ -9940,6 +10797,10 @@
        "fa": "فاعل: die Patienten",
        "en": "subject: die Patienten"
       }
+     ],
+     "symbole": [
+      "Die Patienten=pNan",
+      "vor den Risiken=praep_wechsel+pDan"
      ]
     },
     {
@@ -10051,7 +10912,11 @@
       {
        "de": "Die Studie **beruht auf** einer Umfrage.",
        "fa": "تحقیق بر پایه‌ی یک نظرسنجی است.",
-       "en": "The study is based on a survey."
+       "en": "The study is based on a survey.",
+       "symbole": [
+        "Die Studie=fNan",
+        "auf einer Umfrage=praep_wechsel+fDun"
+       ]
       },
       {
        "de": "Man **führt** den Fehler **auf** Müdigkeit **zurück**.",
@@ -10063,6 +10928,9 @@
          "fa": "چیزی را ناشی از … دانستن",
          "en": "to attribute to"
         }
+       ],
+       "symbole": [
+        "den Fehler=mAan"
        ]
       },
       {
@@ -10100,6 +10968,9 @@
          "fa": "داشتن",
          "en": "to have"
         }
+       ],
+       "symbole": [
+        "Die Klinik=fNan"
        ]
       },
       {
@@ -10112,6 +10983,9 @@
          "fa": "استناد کردن به",
          "en": "to invoke"
         }
+       ],
+       "symbole": [
+        "auf das Gesetz=praep_wechsel+nAan"
        ]
       },
       {
@@ -10124,6 +10998,9 @@
          "fa": "توجه دادن به",
          "en": "to point out"
         }
+       ],
+       "symbole": [
+        "auf die neuen Regeln=praep_wechsel+pAaen"
        ]
       },
       {
@@ -10136,6 +11013,9 @@
          "fa": "اشاره داشتن به",
          "en": "to refer to"
         }
+       ],
+       "symbole": [
+        "auf Ihr Schreiben=praep_wechsel+nAun"
        ]
       }
      ]
@@ -10157,6 +11037,9 @@
          "fa": "هدف گرفتن",
          "en": "to aim at"
         }
+       ],
+       "symbole": [
+        "Die Maßnahme=fNan"
        ]
       },
       {
@@ -10169,6 +11052,9 @@
          "fa": "کمک کردن به",
          "en": "to contribute to"
         }
+       ],
+       "symbole": [
+        "zur Gesundheit=praep_artikel_dativ:f+fDn"
        ]
       },
       {
@@ -10193,6 +11079,9 @@
          "fa": "عمیق پرداختن به",
          "en": "to deal with in depth"
         }
+       ],
+       "symbole": [
+        "mit dem Thema=praep_dativ+nDan"
        ]
       }
      ]
@@ -10214,6 +11103,9 @@
          "fa": "نقض کردن",
          "en": "to violate"
         }
+       ],
+       "symbole": [
+        "gegen die Vorschriften=praep_akkusativ+pAan"
        ]
       },
       {
@@ -10226,6 +11118,9 @@
          "fa": "مسئول بودن در برابر",
          "en": "to be liable for"
         }
+       ],
+       "symbole": [
+        "für ihre Kinder=praep_akkusativ+pAun"
        ]
       },
       {
@@ -10238,6 +11133,10 @@
          "fa": "متعهد کردن به",
          "en": "to oblige to"
         }
+       ],
+       "symbole": [
+        "Der Vertrag=mNan",
+        "zur Zahlung=praep_artikel_dativ:f+fDn"
        ]
       },
       {
@@ -10250,6 +11149,9 @@
          "fa": "صرف‌نظر کردن از",
          "en": "to refrain from"
         }
+       ],
+       "symbole": [
+        "Von einer Strafe=praep_dativ+fDun"
        ]
       }
      ]
@@ -10272,6 +11174,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Unsere Entscheidung=fNun"
      ]
     },
     {
@@ -10308,6 +11213,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Der Politiker=mNan",
+      "auf eine neue Studie=praep_wechsel+fAuen"
      ]
     },
     {
@@ -10326,6 +11235,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "die Beschwerden=pAan"
      ]
     },
     {
@@ -10344,6 +11256,10 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Das Verhalten=nNav",
+      "gegen die Hausordnung=praep_akkusativ+fAan"
      ]
     },
     {
@@ -10362,6 +11278,11 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Der Autor=mNan",
+      "mit der Geschichte=praep_dativ+fDan",
+      "des Landes=nGan"
      ]
     }
    ],
@@ -13543,6 +14464,9 @@
      "fa": "در اسم شغل بعد از «sein» معمولاً آرتیکل نمی‌آید.",
      "en": "With professions after 'sein', an article is usually omitted."
     }
+   ],
+   "symbole": [
+    "Meine Schwester=fNun"
    ]
   },
   {
@@ -13593,6 +14517,9 @@
      "fa": "«heißen» به متمم Nominativ به‌عنوان اسم نیاز دارد.",
      "en": "'heißen' requires a nominative complement as a name."
     }
+   ],
+   "symbole": [
+    "Unser neuer Kollege=mNuen"
    ]
   },
   {
@@ -13654,6 +14581,9 @@
      "fa": "این همکار تازه است.",
      "en": "This is the new colleague."
     }
+   ],
+   "symbole": [
+    "der neue Kollege=mNaen"
    ]
   },
   {
@@ -13679,6 +14609,9 @@
      "fa": "امروز پدر و مادرم می‌آیند.",
      "en": "My parents are coming today."
     }
+   ],
+   "symbole": [
+    "meine Eltern=pNun"
    ]
   },
   {
@@ -13707,6 +14640,10 @@
      "fa": "برادرم آشپز خوبی است.",
      "en": "My brother is a good cook."
     }
+   ],
+   "symbole": [
+    "Mein Bruder=mNun",
+    "ein guter Koch=mNuen"
    ]
   },
   {
@@ -13731,6 +14668,9 @@
      "fa": "بچه‌ها در باغچه بازی می‌کنند.",
      "en": "The children are playing in the garden."
     }
+   ],
+   "symbole": [
+    "Die Kinder=pNan"
    ]
   },
   {
@@ -13756,6 +14696,9 @@
      "fa": "مذکر در Akkusativ: «einen».",
      "en": "Masculine in the accusative: 'einen'."
     }
+   ],
+   "symbole": [
+    "einen neuen Laptop=mAuen"
    ]
   },
   {
@@ -13780,6 +14723,9 @@
      "fa": "مذکر در Akkusativ: «diesen».",
      "en": "Masculine in the accusative: 'diesen'."
     }
+   ],
+   "symbole": [
+    "diesen Schauspieler=mAqn"
    ]
   },
   {
@@ -13806,6 +14752,9 @@
      "fa": "«suchen» به متمم Akkusativ نیاز دارد.",
      "en": "'suchen' requires an accusative complement."
     }
+   ],
+   "symbole": [
+    "Die Firma=fNan"
    ]
   },
   {
@@ -13836,6 +14785,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "den Mann=mAan"
    ]
   },
   {
@@ -13865,6 +14817,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "einen Kuli=mAun"
    ]
   },
   {
@@ -13968,6 +14923,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "den Schlüssel=mAan"
    ]
   },
   {
@@ -13993,6 +14951,9 @@
      "fa": "بعد از «sein» حالت Nominativ می‌آید، نه Akkusativ.",
      "en": "After 'sein' use the nominative, not the accusative."
     }
+   ],
+   "symbole": [
+    "ein Laptop=mNun"
    ]
   },
   {
@@ -14018,6 +14979,9 @@
      "fa": "«helfen» به Dativ نیاز دارد: «meinem».",
      "en": "'helfen' requires the dative: 'meinem'."
     }
+   ],
+   "symbole": [
+    "meinem Bruder=mDun"
    ]
   },
   {
@@ -14042,6 +15006,9 @@
      "fa": "«gefallen» به Dativ نیاز دارد: «mir».",
      "en": "'gefallen' requires the dative: 'mir'."
     }
+   ],
+   "symbole": [
+    "Das Restaurant=nNan"
    ]
   },
   {
@@ -14111,6 +15078,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "unseren Lehrern=pDun",
+    "die Geduld=fAan"
    ]
   },
   {
@@ -14135,6 +15106,9 @@
      "fa": "فاعل «die Schuhe» است (جمع).",
      "en": "The subject is 'die Schuhe' (plural)."
     }
+   ],
+   "symbole": [
+    "Die Schuhe=pNan"
    ]
   },
   {
@@ -14160,6 +15134,10 @@
      "fa": "«gehören» با Dativ، مؤنث: meiner.",
      "en": "'gehören' + dative, feminine: meiner."
     }
+   ],
+   "symbole": [
+    "Das Auto=nNan",
+    "meiner Lehrerin=fDun"
    ]
   },
   {
@@ -14184,6 +15162,10 @@
      "fa": "Dativ جمع: اسم یک -n می‌گیرد.",
      "en": "Dative plural: the noun adds -n."
     }
+   ],
+   "symbole": [
+    "Der Lehrer=mNan",
+    "den Kindern=pDan"
    ]
   },
   {
@@ -14207,6 +15189,9 @@
      "fa": "چیز فاعل می‌شود و شخص در Dativ می‌آید.",
      "en": "The thing becomes the subject, the person is in the dative."
     }
+   ],
+   "symbole": [
+    "Das Kleid=nNan"
    ]
   },
   {
@@ -14281,6 +15266,10 @@
      "fa": "«wehtun» جداشدنی است؛ شخص در Dativ می‌آید.",
      "en": "'wehtun' is separable; the person is in the dative."
     }
+   ],
+   "symbole": [
+    "Meiner Mutter=fDun",
+    "der Rücken=mNan"
    ]
   },
   {
@@ -14311,6 +15300,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "meinem Freund=mDun",
+    "das Buch=nAan"
    ]
   },
   {
@@ -14358,6 +15351,10 @@
      "fa": "در دو اسم، Dativ (den Gästen) قبل از Akkusativ می‌آید.",
      "en": "With two nouns, dative (den Gästen) comes before accusative."
     }
+   ],
+   "symbole": [
+    "den Gästen=pDan",
+    "unsere neue Wohnung=fAuen"
    ]
   },
   {
@@ -14395,6 +15392,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Kellner=mNan",
+    "die Rechnung=fAan"
    ]
   },
   {
@@ -14420,6 +15421,9 @@
      "fa": "دو ضمیر: اول Akkusativ (ihn)، بعد Dativ (dir).",
      "en": "Two pronouns: accusative (ihn) before dative (dir)."
     }
+   ],
+   "symbole": [
+    "dein Stift=mNun"
    ]
   },
   {
@@ -14449,6 +15453,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "dem Schüler=mDan",
+    "die Regel=fAan"
    ]
   },
   {
@@ -14472,6 +15480,9 @@
      "fa": "ضمیر قبل از اسم می‌آید.",
      "en": "The pronoun comes before the noun."
     }
+   ],
+   "symbole": [
+    "meiner Schwester=fDun"
    ]
   },
   {
@@ -14500,6 +15511,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "das Foto=nAan"
    ]
   },
   {
@@ -14559,6 +15573,10 @@
      "fa": "دو اسم: Dativ قبل از Akkusativ.",
      "en": "Two nouns: dative before accusative."
     }
+   ],
+   "symbole": [
+    "unserem Vater=mDun",
+    "ein Buch=nAun"
    ]
   },
   {
@@ -14584,6 +15602,9 @@
      "fa": "«warten auf» + Akkusativ یک ترکیب ثابت است.",
      "en": "'warten auf' + accusative is a fixed combination."
     }
+   ],
+   "symbole": [
+    "auf den nächsten Bus=praep_wechsel+mAaen"
    ]
   },
   {
@@ -14682,6 +15703,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "um ihre kranke Nachbarin=praep_akkusativ+fAuen"
    ]
   },
   {
@@ -14711,6 +15735,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an einem Kurs=praep_wechsel+mDun"
    ]
   },
   {
@@ -14740,6 +15767,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an ihren ersten Schultag=praep_wechsel+mAuen"
    ]
   },
   {
@@ -14765,6 +15795,10 @@
      "fa": "اینجا auf مکان را نشان می‌دهد (Wo?)، پس Dativ می‌آید.",
      "en": "Here auf shows a place (Wo?), so the dative follows."
     }
+   ],
+   "symbole": [
+    "auf dem Bahnsteig=praep_wechsel+mDan",
+    "Mein Zug=mNun"
    ]
   },
   {
@@ -14795,6 +15829,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an dem Plan=praep_wechsel+mDan"
    ]
   },
   {
@@ -14883,6 +15920,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an der Präsentation=praep_wechsel+fDan"
    ]
   },
   {
@@ -14915,6 +15955,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "über sein Verhalten=praep_wechsel+nAuv"
    ]
   },
   {
@@ -14999,6 +16042,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "eine Tasse=fAun"
    ]
   },
   {
@@ -15069,6 +16115,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Uhr=fNan"
    ]
   },
   {
@@ -15095,6 +16144,9 @@
      "fa": "اول شخص (Dativ)، بعد چیز (Akkusativ).",
      "en": "First the person (dative), then the thing (accusative)."
     }
+   ],
+   "symbole": [
+    "das Buch=nAan"
    ]
   },
   {
@@ -15214,6 +16266,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "den Lehrer=mAan"
    ]
   },
   {
@@ -15289,6 +16344,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "seine Freundin=fAun"
    ]
   },
   {
@@ -15398,6 +16456,9 @@
      "fa": "«besuchen» با Akkusativ؛ مصدر آخر جمله می‌آید.",
      "en": "'besuchen' + accusative; the infinitive goes to the end."
     }
+   ],
+   "symbole": [
+    "unsere Lehrerin=fAun"
    ]
   },
   {
@@ -15579,6 +16640,9 @@
      "fa": "ضمیرِ فاعل (sie) همیشه اول می‌آید.",
      "en": "The subject pronoun (sie) always comes first."
     }
+   ],
+   "symbole": [
+    "ein Paket=nNun"
    ]
   },
   {
@@ -15719,6 +16783,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Meine Schwester=fNun"
    ]
   },
   {
@@ -15788,6 +16855,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "meinen Kollegen=mAun"
    ]
   },
   {
@@ -15816,6 +16886,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Ihre Frage=fAun"
    ]
   },
   {
@@ -15845,6 +16918,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Ein Mann=mNun"
    ]
   },
   {
@@ -15870,6 +16946,10 @@
      "fa": "«die Gäste» حالت Akkusativ است؛ فقط «bedienen» جور می‌آید.",
      "en": "'die Gäste' is accusative; only 'bedienen' fits."
     }
+   ],
+   "symbole": [
+    "Der Kellner=mNan",
+    "die Gäste=pAan"
    ]
   },
   {
@@ -15921,6 +17001,9 @@
      "fa": "jemandem helfen؛ ضمیر کوتاه درست بعد از فعل می‌آید.",
      "en": "jemandem helfen; the short pronoun comes right after the verb."
     }
+   ],
+   "symbole": [
+    "Meine Kollegen=pNun"
    ]
   },
   {
@@ -15951,6 +17034,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Ihrer Meinung=fDun"
    ]
   },
   {
@@ -15975,6 +17061,9 @@
      "fa": "beitreten با Dativ؛ مؤنث: der.",
      "en": "beitreten + dative; feminine: der."
     }
+   ],
+   "symbole": [
+    "der Gewerkschaft=fDan"
    ]
   },
   {
@@ -16028,6 +17117,9 @@
      "fa": "جدانشدنی: Partizip بدون «ge-».",
      "en": "Inseparable: participle without 'ge-'."
     }
+   ],
+   "symbole": [
+    "meinem Chef=mDun"
    ]
   },
   {
@@ -16111,6 +17203,10 @@
      "fa": "entkommen با Dativ؛ مؤنث: der.",
      "en": "entkommen + dative; feminine: der."
     }
+   ],
+   "symbole": [
+    "Der Dieb=mNan",
+    "der Polizei=fDan"
    ]
   },
   {
@@ -16137,6 +17233,9 @@
      "fa": "widerstehen با Dativ.",
      "en": "widerstehen + dative."
     }
+   ],
+   "symbole": [
+    "der Versuchung=fDan"
    ]
   },
   {
@@ -16162,6 +17261,9 @@
      "fa": "چیزی برای کسی (Dativ) خوب از آب درمی‌آید.",
      "en": "Something works out for someone (dative)."
     }
+   ],
+   "symbole": [
+    "Die Fotos=pNan"
    ]
   },
   {
@@ -16190,6 +17292,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "ein Eis=nAun"
    ]
   },
   {
@@ -16215,6 +17320,11 @@
      "fa": "عضو بدن: شخص در Dativ می‌آید.",
      "en": "Part of the body: the person is in the dative."
     }
+   ],
+   "symbole": [
+    "Die Mutter=fNan",
+    "dem Kind=nDan",
+    "die Haare=pAan"
    ]
   },
   {
@@ -16239,6 +17349,9 @@
      "fa": "«zu» + صفت: نظر شخص در Dativ.",
      "en": "'zu' + adjective: judgement in the dative."
     }
+   ],
+   "symbole": [
+    "Dieser Koffer=mNqn"
    ]
   },
   {
@@ -16323,6 +17436,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Friseurin=fNan",
+    "die Haare=pAan"
    ]
   },
   {
@@ -16353,6 +17470,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "die Tür=fNan"
    ]
   },
   {
@@ -16379,6 +17499,9 @@
      "fa": "Dativ به ضرر کسی؛ Perfekt با «sein».",
      "en": "Dative of disadvantage; perfect with 'sein'."
     }
+   ],
+   "symbole": [
+    "die Brille=fNan"
    ]
   },
   {
@@ -16408,6 +17531,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "meinem Vater=mDun",
+    "das Portemonnaie=nAan"
    ]
   },
   {
@@ -16432,6 +17559,10 @@
      "fa": "متمم Akkusativ در مجهول به فاعل تبدیل می‌شود.",
      "en": "The accusative complement becomes the subject in the passive."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gelesen=v.w.p2"
    ]
   },
   {
@@ -16457,6 +17588,10 @@
      "fa": "Dativ در مجهول هم Dativ می‌ماند.",
      "en": "The dative stays dative in the passive."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "geholfen=v.w.p2"
    ]
   },
   {
@@ -16487,6 +17622,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gedankt=v.k.p2"
    ]
   },
   {
@@ -16510,6 +17649,10 @@
      "fa": "Dativ می‌ماند؛ فعل مفرد است.",
      "en": "The dative stays; the verb is singular."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "geholfen=v.w.p2"
    ]
   },
   {
@@ -16533,6 +17676,9 @@
      "fa": "شخصِ Dativ با «bekommen» فاعل می‌شود.",
      "en": "With 'bekommen' the dative person becomes the subject."
     }
+   ],
+   "symbole": [
+    "angeboten=v.w.p2"
    ]
   },
   {
@@ -16562,6 +17708,12 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "war=v.w.pt",
+    "hat=v.wl",
+    "entzogen=v.w.p2",
+    "bekommen=v.w.p2"
    ]
   },
   {
@@ -16587,6 +17739,10 @@
      "fa": "jemandem antworten: Dativ می‌ماند.",
      "en": "jemandem antworten: the dative stays."
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "geantwortet=v.k.p2"
    ]
   },
   {
@@ -16613,6 +17769,10 @@
      "fa": "zustimmen با Dativ؛ مجهول بدون فاعل.",
      "en": "zustimmen + dative; passive without a subject."
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "zugestimmt=v.k.p2"
    ]
   },
   {
@@ -16689,6 +17849,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "einen Feigling=mAun"
    ]
   },
   {
@@ -16718,6 +17881,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Unfall=mNan",
+    "das Leben=nAav"
    ]
   },
   {
@@ -16784,6 +17951,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Arzt=mNan"
    ]
   },
   {
@@ -16814,6 +17984,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "das Fahrrad=nAan"
    ]
   },
   {
@@ -16847,6 +18020,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "das Kochen=nAav"
    ]
   },
   {
@@ -16870,6 +18046,9 @@
      "fa": "هر دو Akkusativ به Nominativ تبدیل می‌شوند.",
      "en": "Both accusatives become nominative."
     }
+   ],
+   "symbole": [
+    "ein Held=mNun"
    ]
   },
   {
@@ -16899,6 +18078,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Vermieter=mNan",
+    "dem Mieter=mDan"
    ]
   },
   {
@@ -16960,6 +18143,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an der Haltestelle=praep_wechsel+fDan",
+    "auf den Bus=praep_wechsel+mAan"
    ]
   },
   {
@@ -16990,6 +18177,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "für das Geschenk=praep_akkusativ+nAan"
    ]
   },
   {
@@ -17020,6 +18210,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "nach dem Preis=praep_dativ+mDan"
    ]
   },
   {
@@ -17049,6 +18242,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Meine Schwester=fNun",
+    "bei der Arbeit=praep_dativ+fDan"
    ]
   },
   {
@@ -17083,6 +18280,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf den Zug=praep_wechsel+mAan"
    ]
   },
   {
@@ -17117,6 +18317,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "mit dem Chef=praep_dativ+mDan"
    ]
   },
   {
@@ -17205,6 +18408,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf den Urlaub=praep_wechsel+mAan"
    ]
   },
   {
@@ -17236,6 +18442,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "beim Kochen=praep_artikel_dativ:n+nDv"
    ]
   },
   {
@@ -17269,6 +18478,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf die Lehrerin=praep_wechsel+fAan"
    ]
   },
   {
@@ -17299,6 +18511,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Meine Oma=fAun"
    ]
   },
   {
@@ -17329,6 +18544,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Witz=mNan"
    ]
   },
   {
@@ -17359,6 +18577,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "um einen Stift=praep_akkusativ+mAun"
    ]
   },
   {
@@ -17388,6 +18609,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf den Hund=praep_wechsel+mAan"
    ]
   },
   {
@@ -17422,6 +18646,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an seinen Bruder=praep_wechsel+mAun"
    ]
   },
   {
@@ -17451,6 +18678,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf meine Frage=praep_wechsel+fAun"
    ]
   },
   {
@@ -17577,6 +18807,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "über den neuen Lehrer=praep_wechsel+mAaen"
    ]
   },
   {
@@ -17609,6 +18842,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf die Kinder=praep_wechsel+pAan"
    ]
   },
   {
@@ -17642,6 +18878,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an meinen Vater=praep_wechsel+mAun"
    ]
   },
   {
@@ -17672,6 +18911,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "von ihrer Heimat=praep_dativ+fDun"
    ]
   },
   {
@@ -17702,6 +18944,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Jacke=fNan",
+    "zu dem Rock=praep_dativ+mDan"
    ]
   },
   {
@@ -17766,6 +19012,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "von seinen Kindern=praep_dativ+pDun"
    ]
   },
   {
@@ -17824,6 +19073,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "bei meiner Kollegin=praep_dativ+fDun"
    ]
   },
   {
@@ -17858,6 +19110,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "mit dem Lärm=praep_dativ+mDan"
    ]
   },
   {
@@ -17946,6 +19201,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "mit der Arbeit=praep_dativ+fDan"
    ]
   },
   {
@@ -17974,6 +19232,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "zum Team=praep_artikel_dativ:n+nDn"
    ]
   },
   {
@@ -18007,6 +19268,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "von einer Wohnung=praep_dativ+fDun"
    ]
   },
   {
@@ -18126,6 +19390,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "An die Prüfung=praep_wechsel+fAan"
    ]
   },
   {
@@ -18160,6 +19427,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Von meinem Opa=praep_dativ+mDun"
    ]
   },
   {
@@ -18413,6 +19683,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Das Essen=nNav"
    ]
   },
   {
@@ -18442,6 +19715,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Urlaub=mNan"
    ]
   },
   {
@@ -18471,6 +19747,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Müll=mNan"
    ]
   },
   {
@@ -18697,6 +19976,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Gast=mNan",
+    "über das kalte Essen=praep_wechsel+nAaev"
    ]
   },
   {
@@ -18727,6 +20010,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "für das blaue Sofa=praep_akkusativ+nAaen"
    ]
   },
   {
@@ -18761,6 +20047,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an das neue Büro=praep_wechsel+nAaen"
    ]
   },
   {
@@ -18790,6 +20079,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf den Verkehr=praep_wechsel+mAan"
    ]
   },
   {
@@ -18819,6 +20111,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "um ein Missverständnis=praep_akkusativ+nAun"
    ]
   },
   {
@@ -18848,6 +20143,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "über die Antwort=praep_wechsel+fAan"
    ]
   },
   {
@@ -18955,6 +20253,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Kinder=pNan",
+    "um das Spielzeug=praep_akkusativ+nAan"
    ]
   },
   {
@@ -18988,6 +20290,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf meinen Kollegen=praep_wechsel+mAun"
    ]
   },
   {
@@ -19023,6 +20328,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "vom Wetter=praep_artikel_dativ:n+nDn"
    ]
   },
   {
@@ -19083,6 +20391,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Salat=mNan"
    ]
   },
   {
@@ -19117,6 +20428,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an der Besprechung=praep_wechsel+fDan"
    ]
   },
   {
@@ -19146,6 +20460,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Das Schild=nNan",
+    "vor dem Hund=praep_wechsel+mDan"
    ]
   },
   {
@@ -19175,6 +20493,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "nach den Öffnungszeiten=praep_dativ+pDan"
    ]
   },
   {
@@ -19209,6 +20530,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "deine Antwort=fAun",
+    "mit der Lösung=praep_dativ+fDan"
    ]
   },
   {
@@ -19314,6 +20639,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "zum Klimaschutz=praep_artikel_dativ:m+mDn"
    ]
   },
   {
@@ -19342,6 +20670,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an einer Präsentation=praep_wechsel+fDun"
    ]
   },
   {
@@ -19372,6 +20703,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "für die Einladung=praep_akkusativ+fAan"
    ]
   },
   {
@@ -19402,6 +20736,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an den Termin=praep_wechsel+mAan"
    ]
   },
   {
@@ -19437,6 +20774,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "mit dem Vermieter=praep_dativ+mDan",
+    "über die Miete=praep_wechsel+fAan"
    ]
   },
   {
@@ -19529,6 +20870,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "beim Kellner=praep_artikel_dativ:m+mDn",
+    "über die Suppe=praep_wechsel+fAan"
    ]
   },
   {
@@ -19618,6 +20963,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "für das Geschenk=praep_akkusativ+nAan"
    ]
   },
   {
@@ -19651,6 +20999,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "nach Ihrem Alter=praep_dativ+mDun"
    ]
   },
   {
@@ -19708,6 +21059,9 @@
      "fa": "aufpassen جداشدنی است: حرف اضافه‌ی auf + پیشوند auf",
      "en": "aufpassen is separable: preposition auf + prefix auf"
     }
+   ],
+   "symbole": [
+    "auf meine Nichte=praep_wechsel+fAun"
    ]
   },
   {
@@ -19762,6 +21116,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "über mein Angebot=praep_wechsel+nAun"
    ]
   },
   {
@@ -19791,6 +21148,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an einer Fortbildung=praep_wechsel+fDun"
    ]
   },
   {
@@ -19818,6 +21178,9 @@
      "fa": "متمم درست قبل از مصدر",
      "en": "complement just before the infinitive"
     }
+   ],
+   "symbole": [
+    "über das Problem=praep_wechsel+nAan"
    ]
   },
   {
@@ -19846,6 +21209,9 @@
      "fa": "متمم قبل از Partizip",
      "en": "complement before the participle"
     }
+   ],
+   "symbole": [
+    "auf das Gespräch=praep_wechsel+nAan"
    ]
   },
   {
@@ -19915,6 +21281,9 @@
      "fa": "nicht قبل از حرف اضافه می‌آید.",
      "en": "nicht comes before the preposition."
     }
+   ],
+   "symbole": [
+    "über den Umzug=praep_wechsel+mAan"
    ]
   },
   {
@@ -19938,6 +21307,9 @@
      "fa": "جمله‌ی وابسته: فعل در آخر",
      "en": "subordinate clause: verb at the end"
     }
+   ],
+   "symbole": [
+    "um meinen Sohn=praep_akkusativ+mAun"
    ]
   },
   {
@@ -20052,6 +21424,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "das Licht=nAan"
    ]
   },
   {
@@ -20110,6 +21485,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "das Geld=nAan"
    ]
   },
   {
@@ -20217,6 +21595,9 @@
      "fa": "فاعل هر دو قسمت یکی است، پس zu با مصدر می‌آید.",
      "en": "Both parts have the same subject, so use zu + infinitive."
     }
+   ],
+   "symbole": [
+    "eine Weltreise=fAun"
    ]
   },
   {
@@ -20280,6 +21661,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf deine Antwort=praep_wechsel+fAun"
    ]
   },
   {
@@ -20340,6 +21724,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "für das Paket=praep_akkusativ+nAan"
    ]
   },
   {
@@ -20369,6 +21756,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Alle Kollegen=pNqn",
+    "an der Sitzung=praep_wechsel+fDan"
    ]
   },
   {
@@ -20398,6 +21789,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "diese Frage=fNqn"
    ]
   },
   {
@@ -20427,6 +21821,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an unseren Urlaub=praep_wechsel+mAun"
    ]
   },
   {
@@ -20572,6 +21969,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "mit der Übung=praep_dativ+fDan"
    ]
   },
   {
@@ -20602,6 +22002,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "an dieser seltenen Krankheit=praep_wechsel+fDqen"
    ]
   },
   {
@@ -20632,6 +22035,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Kunde=mNan",
+    "auf seinem Recht=praep_wechsel+nDun"
    ]
   },
   {
@@ -20662,6 +22069,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "von meinem neuen Haarschnitt=praep_dativ+mDuen"
    ]
   },
   {
@@ -20686,6 +22096,9 @@
      "fa": "halten für؛ als فقط با ansehen می‌آید.",
      "en": "halten für; als only goes with ansehen als."
     }
+   ],
+   "symbole": [
+    "für eine gute Ärztin=praep_akkusativ+fAuen"
    ]
   },
   {
@@ -20715,6 +22128,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Dieser Tisch=mNqn"
    ]
   },
   {
@@ -20744,6 +22160,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "um den Knochen=praep_akkusativ+mAan"
    ]
   },
   {
@@ -20773,6 +22192,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf diese Idee=praep_wechsel+fAqn"
    ]
   },
   {
@@ -20866,6 +22288,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "für einen Lügner=praep_akkusativ+mAun"
    ]
   },
   {
@@ -20898,6 +22323,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "um ihre Eltern=praep_akkusativ+pAun"
    ]
   },
   {
@@ -20927,6 +22355,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "mit dem Essen=praep_dativ+nDav"
    ]
   },
   {
@@ -20956,6 +22387,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Zwillinge=pNan",
+    "in der Haarfarbe=praep_wechsel+fDan"
    ]
   },
   {
@@ -20991,6 +22426,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Zug=mNan"
    ]
   },
   {
@@ -21026,6 +22464,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Kollegin=fNan"
    ]
   },
   {
@@ -21090,6 +22531,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Das Buch=nNan"
    ]
   },
   {
@@ -21124,6 +22568,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Nachbarn=pNan"
    ]
   },
   {
@@ -21276,6 +22723,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "die Stelle=fNan"
    ]
   },
   {
@@ -21309,6 +22759,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "der Kollege=mNan"
    ]
   },
   {
@@ -21334,6 +22787,10 @@
      "fa": "warten auf + Akkusativ، در مجهول هم",
      "en": "warten auf + accusative, in the passive too"
     }
+   ],
+   "symbole": [
+    "Auf den Arzt=praep_wechsel+mAan",
+    "seit einer Stunde=praep_dativ+fDun"
    ]
   },
   {
@@ -21359,6 +22816,9 @@
      "fa": "فاعل نیست، پس فعل مفرد است.",
      "en": "There is no subject, so the verb is singular."
     }
+   ],
+   "symbole": [
+    "Über die neuen Regeln=praep_wechsel+pAaen"
    ]
   },
   {
@@ -21389,6 +22849,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Bewohner=pNan"
    ]
   },
   {
@@ -21413,6 +22876,9 @@
      "fa": "warten auf + Akkusativ، در مجهول هم",
      "en": "warten auf + accusative, in the passive too"
     }
+   ],
+   "symbole": [
+    "Auf die Antwort=praep_wechsel+fAan"
    ]
   },
   {
@@ -21442,6 +22908,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "über das Wetter=praep_wechsel+nAan"
    ]
   },
   {
@@ -21471,6 +22940,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "nach meinem Beruf=praep_dativ+mDun"
    ]
   },
   {
@@ -21535,6 +23007,9 @@
      "fa": "حرف اضافه و حالت می‌مانند.",
      "en": "Preposition and case stay."
     }
+   ],
+   "symbole": [
+    "Über das Gesetz=praep_wechsel+nAan"
    ]
   },
   {
@@ -21558,6 +23033,9 @@
      "fa": "مفعول Akkusativ در مجهول فاعل می‌شود.",
      "en": "In the passive the accusative object becomes the subject."
     }
+   ],
+   "symbole": [
+    "Die Kunden=pNan"
    ]
   },
   {
@@ -21590,6 +23068,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Auf dieses Thema=praep_wechsel+nAqn"
    ]
   },
   {
@@ -21620,6 +23101,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Film=mNan",
+    "auf einer wahren Begebenheit=praep_wechsel+fDuen"
    ]
   },
   {
@@ -21650,6 +23135,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Das Hotel=nNan",
+    "über einen eigenen Strand=praep_wechsel+mAuen"
    ]
   },
   {
@@ -21709,6 +23198,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf eine Änderung=praep_wechsel+fAun"
    ]
   },
   {
@@ -21738,6 +23230,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Unfall=mNan"
    ]
   },
   {
@@ -21767,6 +23262,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Mieter=mNan",
+    "für den Schaden=praep_akkusativ+mAan"
    ]
   },
   {
@@ -21869,6 +23368,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Schule=fNan"
    ]
   },
   {
@@ -21897,6 +23399,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Theorie=fNan",
+    "auf einem Experiment=praep_wechsel+nDun"
    ]
   },
   {
@@ -21929,6 +23435,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "auf Ihr Schreiben=praep_wechsel+nAun"
    ]
   },
   {

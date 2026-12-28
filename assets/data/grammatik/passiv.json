@@ -55,6 +55,10 @@
          "fa": "مجهول",
          "en": "passive"
         }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "repariert=v.k.p2"
        ]
       },
       {
@@ -64,7 +68,11 @@
       {
        "de": "Das Auto wird **vom Kollegen** repariert.",
        "fa": "ماشین را همکار تعمیر می‌کند.",
-       "en": "The car is being repaired by the colleague."
+       "en": "The car is being repaired by the colleague.",
+       "symbole": [
+        "wird=v.wl",
+        "repariert=v.k.p2"
+       ]
       }
      ]
     },
@@ -87,7 +95,11 @@
       {
        "de": "**Ein Spielplatz** wird gebaut.",
        "fa": "یک زمین بازی ساخته می‌شود.",
-       "en": "A playground is being built."
+       "en": "A playground is being built.",
+       "symbole": [
+        "wird=v.wl",
+        "gebaut=v.k.p2"
+       ]
       },
       {
        "de": "Einen Spielplatz wird gebaut.",
@@ -111,17 +123,30 @@
       {
        "de": "Das Haus **wurde** 1990 **gebaut**.",
        "fa": "این خانه سال ۱۹۹۰ ساخته شد.",
-       "en": "The house was built in 1990."
+       "en": "The house was built in 1990.",
+       "symbole": [
+        "wurde=v.w.pt",
+        "gebaut=v.k.p2"
+       ]
       },
       {
        "de": "Das Haus **ist** 1990 **gebaut worden**.",
        "fa": "این خانه سال ۱۹۹۰ ساخته شده است.",
-       "en": "The house was built in 1990."
+       "en": "The house was built in 1990.",
+       "symbole": [
+        "ist=v.wl",
+        "gebaut=v.k.p2",
+        "worden=v.w.p2"
+       ]
       },
       {
        "de": "Weißt du, wann das Haus **gebaut wurde**?",
        "fa": "می‌دانی این خانه کی ساخته شد؟",
-       "en": "Do you know when the house was built?"
+       "en": "Do you know when the house was built?",
+       "symbole": [
+        "gebaut=v.k.p2",
+        "wurde=v.w.pt"
+       ]
       }
      ]
     }
@@ -132,14 +157,22 @@
      "german": "Der Bericht wird von der Abteilung geschrieben.",
      "meaningFA": "گزارش توسط بخش نوشته می‌شود.",
      "meaningFAFluessig": "گزارش را بخش مربوط می‌نویسد.",
-     "meaningEN": "The report is written by the department."
+     "meaningEN": "The report is written by the department.",
+     "symbole": [
+      "wird=v.wl",
+      "geschrieben=v.w.p2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die Rechnung wurde gestern bezahlt.",
      "meaningFA": "فاکتور دیروز پرداخت شد.",
      "meaningFAFluessig": "صورت‌حساب دیروز پرداخت شد.",
-     "meaningEN": "The invoice was paid yesterday."
+     "meaningEN": "The invoice was paid yesterday.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "bezahlt=v.k.p2"
+     ]
     },
     {
      "id": "ex-3",
@@ -153,6 +186,11 @@
        "fa": "Perfekt Passiv: «worden» به‌جای «geworden».",
        "en": "Perfekt Passiv: 'worden' instead of 'geworden'."
       }
+     ],
+     "symbole": [
+      "ist=v.wl",
+      "vorgestellt=v.k.p2",
+      "worden=v.w.p2"
      ]
     },
     {
@@ -160,21 +198,33 @@
      "german": "Wird das Formular heute noch geprüft?",
      "meaningFA": "آیا فرم امروز بررسی خواهد شد؟",
      "meaningFAFluessig": "فرم را همین امروز بررسی می‌کنند؟",
-     "meaningEN": "Will the form still be checked today?"
+     "meaningEN": "Will the form still be checked today?",
+     "symbole": [
+      "Wird=v.wl",
+      "geprüft=v.k.p2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Die neuen Regeln werden nächste Woche eingeführt.",
      "meaningFA": "قوانین جدید هفتهٔ بعد معرفی خواهند شد.",
      "meaningFAFluessig": "قانون‌های تازه از هفته‌ی بعد اجرا می‌شود.",
-     "meaningEN": "The new rules will be introduced next week."
+     "meaningEN": "The new rules will be introduced next week.",
+     "symbole": [
+      "werden=v.wl",
+      "eingeführt=v.k.p2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Anfrage wurde vom Team schnell bearbeitet.",
      "meaningFA": "درخواست توسط تیم سریع پردازش شد.",
      "meaningFAFluessig": "تیم خیلی زود به درخواست رسیدگی کرد.",
-     "meaningEN": "The request was processed quickly by the team."
+     "meaningEN": "The request was processed quickly by the team.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "bearbeitet=v.k.p2"
+     ]
     }
    ],
    "tables": [
@@ -270,6 +320,10 @@
          "fa": "کار در جریان است",
          "en": "the action is going on"
         }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "geöffnet=v.k.p2"
        ]
       },
       {
@@ -282,6 +336,10 @@
          "fa": "نتیجه، حالا",
          "en": "the result, now"
         }
+       ],
+       "symbole": [
+        "ist=v.wl",
+        "geöffnet=v.k.p2"
        ]
       }
      ]
@@ -300,12 +358,22 @@
       {
        "de": "Der Tisch **wurde** gerade **gedeckt**, als ich kam.",
        "fa": "وقتی آمدم، داشتند میز را می‌چیدند.",
-       "en": "The table was being laid when I came."
+       "en": "The table was being laid when I came.",
+       "symbole": [
+        "wurde=v.w.pt",
+        "gedeckt=v.k.p2",
+        "kam=v.w.pt"
+       ]
       },
       {
        "de": "Der Tisch **war** schon **gedeckt**, als ich kam.",
        "fa": "وقتی آمدم، میز از قبل چیده شده بود.",
-       "en": "The table was already laid when I came."
+       "en": "The table was already laid when I came.",
+       "symbole": [
+        "war=v.w.pt",
+        "gedeckt=v.k.p2",
+        "kam=v.w.pt"
+       ]
       }
      ]
     },
@@ -330,6 +398,10 @@
          "fa": "حالا این‌طور است",
          "en": "that is how it is now"
         }
+       ],
+       "symbole": [
+        "ist=v.wl",
+        "geschlossen=v.w.p2"
        ]
       },
       {
@@ -342,6 +414,11 @@
          "fa": "کسی این کار را کرده است",
          "en": "somebody did it"
         }
+       ],
+       "symbole": [
+        "ist=v.wl",
+        "geschlossen=v.w.p2",
+        "worden=v.w.p2"
        ]
       }
      ]
@@ -353,41 +430,64 @@
      "german": "Der Laden ist schon geöffnet.",
      "meaningFA": "مغازه قبلاً باز است.",
      "meaningFAFluessig": "مغازه دیگر باز است.",
-     "meaningEN": "The shop is already open."
+     "meaningEN": "The shop is already open.",
+     "symbole": [
+      "ist=v.wl",
+      "geöffnet=v.k.p2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die Tür war fest verschlossen.",
      "meaningFA": "در محکم بسته بود.",
      "meaningFAFluessig": "در محکم قفل بود.",
-     "meaningEN": "The door was tightly closed."
+     "meaningEN": "The door was tightly closed.",
+     "symbole": [
+      "war=v.w.pt"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Das Zimmer ist bereits aufgeräumt.",
      "meaningFA": "اتاق از قبل مرتب شده است.",
      "meaningFAFluessig": "اتاق دیگر مرتب است.",
-     "meaningEN": "The room is already tidied up."
+     "meaningEN": "The room is already tidied up.",
+     "symbole": [
+      "ist=v.wl",
+      "aufgeräumt=v.k.p2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sind die Formulare schon ausgefüllt?",
      "meaningFA": "فرم‌ها تا حالا پر شده‌اند؟",
      "meaningFAFluessig": "فرم‌ها پر شده‌اند؟",
-     "meaningEN": "Are the forms already filled out?"
+     "meaningEN": "Are the forms already filled out?",
+     "symbole": [
+      "Sind=v.wl",
+      "ausgefüllt=v.k.p2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Der Vertrag ist unterschrieben.",
      "meaningFA": "قرارداد امضا شده است.",
-     "meaningEN": "The contract is signed."
+     "meaningEN": "The contract is signed.",
+     "symbole": [
+      "ist=v.wl",
+      "unterschrieben=v.w.p2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Fenster waren alle geschlossen.",
      "meaningFA": "همهٔ پنجره‌ها بسته بودند.",
      "meaningFAFluessig": "همه‌ی پنجره‌ها بسته بود.",
-     "meaningEN": "All the windows were closed."
+     "meaningEN": "All the windows were closed.",
+     "symbole": [
+      "waren=v.w.pt",
+      "geschlossen=v.w.p2"
+     ]
     }
    ],
    "tables": [
@@ -483,6 +583,9 @@
          "fa": "می‌شود یا باید",
          "en": "can or must be done"
         }
+       ],
+       "symbole": [
+        "ist=v.wl"
        ]
       },
       {
@@ -495,6 +598,9 @@
          "fa": "قابل …",
          "en": "-able, -ible"
         }
+       ],
+       "symbole": [
+        "ist=v.wl"
        ]
       }
      ]
@@ -520,6 +626,9 @@
          "fa": "یعنی können",
          "en": "means können"
         }
+       ],
+       "symbole": [
+        "ist=v.wl"
        ]
       },
       {
@@ -532,6 +641,9 @@
          "fa": "یعنی müssen",
          "en": "means müssen"
         }
+       ],
+       "symbole": [
+        "ist=v.wl"
        ]
       }
      ]
@@ -604,7 +716,10 @@
       {
        "de": "Das Wasser aus diesem Brunnen ist **trinkbar**.",
        "fa": "آب این چشمه خوردنی است.",
-       "en": "The water from this fountain is drinkable."
+       "en": "The water from this fountain is drinkable.",
+       "symbole": [
+        "ist=v.wl"
+       ]
       }
      ]
     }
@@ -622,14 +737,20 @@
      "german": "Der Termin ist noch zu verschieben.",
      "meaningFA": "قرار ملاقات هنوز قابل تعویق است.",
      "meaningFAFluessig": "هنوز می‌شود قرار را عقب انداخت.",
-     "meaningEN": "The appointment can still be postponed."
+     "meaningEN": "The appointment can still be postponed.",
+     "symbole": [
+      "ist=v.wl"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Das Problem ist kaum lösbar.",
      "meaningFA": "این مشکل به‌سختی قابل حل است.",
      "meaningFAFluessig": "این مشکل تقریباً حل‌شدنی نیست.",
-     "meaningEN": "The problem is barely solvable."
+     "meaningEN": "The problem is barely solvable.",
+     "symbole": [
+      "ist=v.wl"
+     ]
     },
     {
      "id": "ex-4",
@@ -643,14 +764,20 @@
      "german": "Der Text ist gut verständlich.",
      "meaningFA": "متن به‌خوبی قابل‌فهم است.",
      "meaningFAFluessig": "متن را راحت می‌شود فهمید.",
-     "meaningEN": "The text is well understandable."
+     "meaningEN": "The text is well understandable.",
+     "symbole": [
+      "ist=v.wl"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Diese Datei ist nicht zu öffnen.",
      "meaningFA": "این فایل قابل باز شدن نیست.",
      "meaningFAFluessig": "این فایل باز نمی‌شود.",
-     "meaningEN": "This file cannot be opened."
+     "meaningEN": "This file cannot be opened.",
+     "symbole": [
+      "ist=v.wl"
+     ]
     }
    ],
    "tables": [
@@ -757,7 +884,10 @@
       {
        "de": "Er **hat** ein Auto.",
        "fa": "او ماشین دارد.",
-       "en": "He has a car."
+       "en": "He has a car.",
+       "symbole": [
+        "hat=v.wl"
+       ]
       },
       {
        "de": "Ein Auto **wird** von ihm **gehabt**.",
@@ -848,6 +978,10 @@
          "fa": "وزن کردن: با مجهول",
          "en": "to weigh something: passive possible"
         }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "gewogen=v.w.p2"
        ]
       }
      ]
@@ -882,7 +1016,10 @@
      "id": "ex-5",
      "german": "Ich habe genug Zeit.",
      "meaningFA": "من وقت کافی دارم.",
-     "meaningEN": "I have enough time."
+     "meaningEN": "I have enough time.",
+     "symbole": [
+      "habe=v.wl"
+     ]
     },
     {
      "id": "ex-6",
@@ -988,6 +1125,10 @@
          "fa": "کسی که کار را می‌کند",
          "en": "the one who acts"
         }
+       ],
+       "symbole": [
+        "wurde=v.w.pt",
+        "gefasst=v.k.p2"
        ]
       },
       {
@@ -1000,6 +1141,9 @@
          "fa": "علت",
          "en": "the cause"
         }
+       ],
+       "symbole": [
+        "wurde=v.w.pt"
        ]
       },
       {
@@ -1012,6 +1156,10 @@
          "fa": "ابزار",
          "en": "the tool"
         }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "geschnitten=v.w.p2"
        ]
       }
      ]
@@ -1030,7 +1178,11 @@
       {
        "de": "Mein Rad wurde gestohlen.",
        "fa": "دوچرخه‌ام را دزدیدند.",
-       "en": "My bike was stolen."
+       "en": "My bike was stolen.",
+       "symbole": [
+        "wurde=v.w.pt",
+        "gestohlen=v.w.p2"
+       ]
       },
       {
        "de": "Mein Rad wurde von man gestohlen.",
@@ -1054,7 +1206,14 @@
       {
        "de": "Ich habe gehört, dass das Geschäft **geschlossen worden ist**.",
        "fa": "شنیدم که این مغازه بسته شده است.",
-       "en": "I have heard that the shop has been closed down."
+       "en": "I have heard that the shop has been closed down.",
+       "symbole": [
+        "habe=v.wl",
+        "gehört=v.k.p2",
+        "geschlossen=v.w.p2",
+        "worden=v.w.p2",
+        "ist=v.wl"
+       ]
       },
       {
        "de": "Ich habe gehört, dass das Geschäft ist geschlossen worden.",
@@ -1070,37 +1229,60 @@
      "id": "ex-1",
      "german": "Das Bild wurde von einem Kind gemalt.",
      "meaningFA": "این نقاشی را یک بچه کشیده است.",
-     "meaningEN": "The picture was painted by a child."
+     "meaningEN": "The picture was painted by a child.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "gemalt=v.k.p2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die Brücke wurde durch das Hochwasser beschädigt.",
      "meaningFA": "پل بر اثر سیل آسیب دید.",
-     "meaningEN": "The bridge was damaged by the flood."
+     "meaningEN": "The bridge was damaged by the flood.",
+     "symbole": [
+      "wurde=v.w.pt"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Die Wunde wird mit Wasser gereinigt.",
      "meaningFA": "زخم با آب تمیز می‌شود.",
-     "meaningEN": "The wound is cleaned with water."
+     "meaningEN": "The wound is cleaned with water.",
+     "symbole": [
+      "wird=v.wl",
+      "gereinigt=v.k.p2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Diese Krankheit wird durch Mücken übertragen.",
      "meaningFA": "این بیماری از راه پشه منتقل می‌شود.",
-     "meaningEN": "This disease is transmitted by mosquitoes."
+     "meaningEN": "This disease is transmitted by mosquitoes.",
+     "symbole": [
+      "wird=v.wl"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Sie wurde von allen gelobt.",
      "meaningFA": "همه از او تعریف کردند.",
-     "meaningEN": "She was praised by everyone."
+     "meaningEN": "She was praised by everyone.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "gelobt=v.k.p2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Ich weiß, dass der Brief gestern abgeschickt worden ist.",
      "meaningFA": "می‌دانم که نامه دیروز فرستاده شده است.",
-     "meaningEN": "I know that the letter was sent yesterday."
+     "meaningEN": "I know that the letter was sent yesterday.",
+     "symbole": [
+      "abgeschickt=v.k.p2",
+      "worden=v.w.p2",
+      "ist=v.wl"
+     ]
     }
    ],
    "tables": [
@@ -1191,6 +1373,10 @@
          "fa": "جور است: مجهول",
          "en": "works: passive"
         }
+       ],
+       "symbole": [
+        "ist=v.wl",
+        "bezahlt=v.k.p2"
        ]
       },
       {
@@ -1203,6 +1389,10 @@
          "fa": "خود قطار رسیده: Perfekt",
          "en": "the train did it: Perfekt"
         }
+       ],
+       "symbole": [
+        "ist=v.wl",
+        "angekommen=v.w.p2"
        ]
       }
      ]
@@ -1221,7 +1411,11 @@
       {
        "de": "Das Kind **wurde gelobt**.",
        "fa": "از بچه تعریف کردند.",
-       "en": "The child was praised."
+       "en": "The child was praised.",
+       "symbole": [
+        "wurde=v.w.pt",
+        "gelobt=v.k.p2"
+       ]
       },
       {
        "de": "Das Kind ist gelobt.",
@@ -1245,12 +1439,19 @@
       {
        "de": "Das Dorf **ist von Bergen umgeben**.",
        "fa": "دور روستا را کوه گرفته است.",
-       "en": "The village is surrounded by mountains."
+       "en": "The village is surrounded by mountains.",
+       "symbole": [
+        "ist=v.wl"
+       ]
       },
       {
        "de": "Ich **bin davon überzeugt**.",
        "fa": "به این باور دارم.",
-       "en": "I am convinced of it."
+       "en": "I am convinced of it.",
+       "symbole": [
+        "bin=v.wl",
+        "überzeugt=v.k.p2"
+       ]
       }
      ]
     }
@@ -1260,37 +1461,59 @@
      "id": "ex-1",
      "german": "Die Strecke ist bis Montag gesperrt.",
      "meaningFA": "این مسیر تا دوشنبه بسته است.",
-     "meaningEN": "The line is closed until Monday."
+     "meaningEN": "The line is closed until Monday.",
+     "symbole": [
+      "ist=v.wl",
+      "gesperrt=v.k.p2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Der Garten ist von einer Mauer umgeben.",
      "meaningFA": "دور باغ دیوار است.",
-     "meaningEN": "The garden is surrounded by a wall."
+     "meaningEN": "The garden is surrounded by a wall.",
+     "symbole": [
+      "ist=v.wl"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Das Museum war den ganzen Winter geschlossen.",
      "meaningFA": "موزه تمام زمستان بسته بود.",
-     "meaningEN": "The museum was closed all winter."
+     "meaningEN": "The museum was closed all winter.",
+     "symbole": [
+      "war=v.w.pt",
+      "geschlossen=v.w.p2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Bis morgen wird alles erledigt sein.",
      "meaningFA": "تا فردا همه چیز انجام شده است.",
-     "meaningEN": "Everything will be done by tomorrow."
+     "meaningEN": "Everything will be done by tomorrow.",
+     "symbole": [
+      "wird=v.wl",
+      "erledigt=v.k.p2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Der Platz neben mir ist besetzt.",
      "meaningFA": "صندلی کنار من پر است.",
-     "meaningEN": "The seat next to me is taken."
+     "meaningEN": "The seat next to me is taken.",
+     "symbole": [
+      "ist=v.wl"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Das Formular ist nicht unterschrieben.",
      "meaningFA": "این فرم امضا نشده است.",
-     "meaningEN": "The form is not signed."
+     "meaningEN": "The form is not signed.",
+     "symbole": [
+      "ist=v.wl",
+      "unterschrieben=v.w.p2"
+     ]
     }
    ],
    "tables": [
@@ -1390,7 +1613,11 @@
       {
        "de": "**Ein Brief** wird geschrieben.",
        "fa": "نامه‌ای نوشته می‌شود.",
-       "en": "A letter is being written."
+       "en": "A letter is being written.",
+       "symbole": [
+        "wird=v.wl",
+        "geschrieben=v.w.p2"
+       ]
       },
       {
        "de": "Einen Brief wird geschrieben.",
@@ -1419,7 +1646,11 @@
       {
        "de": "**Mir** wird geholfen.",
        "fa": "به من کمک می‌شود.",
-       "en": "I am being helped."
+       "en": "I am being helped.",
+       "symbole": [
+        "wird=v.wl",
+        "geholfen=v.w.p2"
+       ]
       },
       {
        "de": "Ich werde geholfen.",
@@ -1443,12 +1674,20 @@
       {
        "de": "**Es** wird getanzt.",
        "fa": "دارند می‌رقصند.",
-       "en": "There is dancing."
+       "en": "There is dancing.",
+       "symbole": [
+        "wird=v.wl",
+        "getanzt=v.k.p2"
+       ]
       },
       {
        "de": "**Heute** wird getanzt.",
        "fa": "امروز رقص هست.",
-       "en": "There is dancing today."
+       "en": "There is dancing today.",
+       "symbole": [
+        "wird=v.wl",
+        "getanzt=v.k.p2"
+       ]
       }
      ]
     },
@@ -1473,6 +1712,10 @@
          "fa": "کار در جریان",
          "en": "action in progress"
         }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "gebaut=v.k.p2"
        ]
       },
       {
@@ -1485,6 +1728,10 @@
          "fa": "نتیجه",
          "en": "result"
         }
+       ],
+       "symbole": [
+        "ist=v.wl",
+        "gebaut=v.k.p2"
        ]
       },
       {
@@ -1497,6 +1744,10 @@
          "fa": "با فعل وجهی",
          "en": "with a modal verb"
         }
+       ],
+       "symbole": [
+        "gebaut=v.k.p2",
+        "werden=v.wl"
        ]
       },
       {
@@ -1533,6 +1784,9 @@
          "fa": "گیرنده فاعل است",
          "en": "the receiver is the subject"
         }
+       ],
+       "symbole": [
+        "geliefert=v.k.p2"
        ]
       }
      ]
@@ -1543,37 +1797,62 @@
      "id": "ex-1",
      "german": "Hier wird ein neues Krankenhaus gebaut.",
      "meaningFA": "اینجا بیمارستان تازه‌ای ساخته می‌شود.",
-     "meaningEN": "A new hospital is being built here."
+     "meaningEN": "A new hospital is being built here.",
+     "symbole": [
+      "wird=v.wl",
+      "gebaut=v.k.p2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Ihm wurde für die Hilfe gedankt.",
      "meaningFA": "از او به خاطر کمکش تشکر کردند.",
-     "meaningEN": "He was thanked for his help."
+     "meaningEN": "He was thanked for his help.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "gedankt=v.k.p2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Der Tisch war schon gedeckt.",
      "meaningFA": "میز از قبل چیده شده بود.",
-     "meaningEN": "The table was already laid."
+     "meaningEN": "The table was already laid.",
+     "symbole": [
+      "war=v.w.pt",
+      "gedeckt=v.k.p2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Das Haus wird nächstes Jahr verkauft werden.",
      "meaningFA": "این خانه سال آینده فروخته خواهد شد.",
-     "meaningEN": "The house will be sold next year."
+     "meaningEN": "The house will be sold next year.",
+     "symbole": [
+      "wird=v.wl",
+      "verkauft=v.k.p2",
+      "werden=v.wl"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das Auto muss repariert werden.",
      "meaningFA": "ماشین باید تعمیر شود.",
-     "meaningEN": "The car must be repaired."
+     "meaningEN": "The car must be repaired.",
+     "symbole": [
+      "repariert=v.k.p2",
+      "werden=v.wl"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Es wurde bis Mitternacht getanzt.",
      "meaningFA": "تا نیمه‌شب رقصیدند.",
-     "meaningEN": "There was dancing until midnight."
+     "meaningEN": "There was dancing until midnight.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "getanzt=v.k.p2"
+     ]
     }
    ],
    "tables": [
@@ -1670,12 +1949,20 @@
       {
        "de": "Hier **wird** auch nachts **gearbeitet**.",
        "fa": "اینجا شب‌ها هم کار می‌کنند.",
-       "en": "People work here at night too."
+       "en": "People work here at night too.",
+       "symbole": [
+        "wird=v.wl",
+        "gearbeitet=v.k.p2"
+       ]
       },
       {
        "de": "Auf der Party **wurde** viel **gelacht**.",
        "fa": "در مهمانی زیاد خندیدند.",
-       "en": "There was a lot of laughter at the party."
+       "en": "There was a lot of laughter at the party.",
+       "symbole": [
+        "wurde=v.w.pt",
+        "gelacht=v.k.p2"
+       ]
       },
       {
        "de": "Auf der Party wurden viel gelacht.",
@@ -1699,12 +1986,20 @@
       {
        "de": "**Es** wurde lange diskutiert.",
        "fa": "مدت زیادی بحث کردند.",
-       "en": "There was a long discussion."
+       "en": "There was a long discussion.",
+       "symbole": [
+        "wurde=v.w.pt",
+        "diskutiert=v.k.p2"
+       ]
       },
       {
        "de": "Gestern wurde lange diskutiert.",
        "fa": "دیروز مدت زیادی بحث کردند.",
-       "en": "There was a long discussion yesterday."
+       "en": "There was a long discussion yesterday.",
+       "symbole": [
+        "wurde=v.w.pt",
+        "diskutiert=v.k.p2"
+       ]
       },
       {
        "de": "Gestern wurde es lange diskutiert.",
@@ -1715,7 +2010,11 @@
       {
        "de": "Ich freue mich, dass hier getanzt **wird**.",
        "fa": "خوشحالم که اینجا می‌رقصند.",
-       "en": "I am glad that there is dancing here."
+       "en": "I am glad that there is dancing here.",
+       "symbole": [
+        "getanzt=v.k.p2",
+        "wird=v.wl"
+       ]
       }
      ]
     },
@@ -1733,12 +2032,20 @@
       {
        "de": "Jetzt **wird geschlafen**!",
        "fa": "حالا وقت خواب است!",
-       "en": "Time to sleep now!"
+       "en": "Time to sleep now!",
+       "symbole": [
+        "wird=v.wl",
+        "geschlafen=v.w.p2"
+       ]
       },
       {
        "de": "Hier **wird** nicht **gerannt**!",
        "fa": "اینجا نمی‌دوند!",
-       "en": "No running here!"
+       "en": "No running here!",
+       "symbole": [
+        "wird=v.wl",
+        "gerannt=v.h.p2"
+       ]
       }
      ]
     }
@@ -1748,37 +2055,61 @@
      "id": "ex-1",
      "german": "Im Kurs wird viel gelacht.",
      "meaningFA": "در کلاس زیاد می‌خندیم.",
-     "meaningEN": "There is a lot of laughter in class."
+     "meaningEN": "There is a lot of laughter in class.",
+     "symbole": [
+      "wird=v.wl",
+      "gelacht=v.k.p2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Auf dem Fest wurde die ganze Nacht getanzt.",
      "meaningFA": "در جشن تمام شب رقصیدند.",
-     "meaningEN": "People danced all night at the party."
+     "meaningEN": "People danced all night at the party.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "getanzt=v.k.p2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Hier wird nicht telefoniert!",
      "meaningFA": "اینجا جای تلفن‌زدن نیست!",
-     "meaningEN": "No phone calls here!"
+     "meaningEN": "No phone calls here!",
+     "symbole": [
+      "wird=v.wl",
+      "telefoniert=v.k.p2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Es wird um Ruhe gebeten.",
      "meaningFA": "لطفاً سکوت را رعایت کنید.",
-     "meaningEN": "Quiet, please."
+     "meaningEN": "Quiet, please.",
+     "symbole": [
+      "wird=v.wl",
+      "gebeten=v.w.p2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "An der Tür wurde geklopft.",
      "meaningFA": "در زدند.",
-     "meaningEN": "There was a knock at the door."
+     "meaningEN": "There was a knock at the door.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "geklopft=v.k.p2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Sonntags wird bei uns lange geschlafen.",
      "meaningFA": "ما یکشنبه‌ها تا دیروقت می‌خوابیم.",
-     "meaningEN": "On Sundays we sleep late at our place."
+     "meaningEN": "On Sundays we sleep late at our place.",
+     "symbole": [
+      "wird=v.wl",
+      "geschlafen=v.w.p2"
+     ]
     }
    ],
    "tables": [
@@ -1866,7 +2197,10 @@
       {
        "de": "Die **zu lösende** Aufgabe ist schwer.",
        "fa": "مسئله‌ای که باید حل شود سخت است.",
-       "en": "The problem to be solved is difficult."
+       "en": "The problem to be solved is difficult.",
+       "symbole": [
+        "ist=v.wl"
+       ]
       },
       {
        "de": "Die zu lösen Aufgabe ist schwer.",
@@ -1899,7 +2233,10 @@
       {
        "de": "So etwas **gehört verboten**!",
        "fa": "چنین چیزی باید ممنوع شود!",
-       "en": "That sort of thing ought to be banned!"
+       "en": "That sort of thing ought to be banned!",
+       "symbole": [
+        "verboten=v.w.pt"
+       ]
       },
       {
        "fa": "هنوز معلوم نیست:",
@@ -1959,7 +2296,10 @@
       {
        "de": "Die Altstadt ist wirklich **sehenswert**.",
        "fa": "بخش قدیمی شهر واقعاً دیدنی است.",
-       "en": "The old town is really worth seeing."
+       "en": "The old town is really worth seeing.",
+       "symbole": [
+        "ist=v.wl"
+       ]
       }
      ]
     }
@@ -1981,7 +2321,10 @@
      "id": "ex-3",
      "german": "Es bleibt zu hoffen, dass alle gesund sind.",
      "meaningFA": "فقط باید امیدوار بود که همه سالم باشند.",
-     "meaningEN": "It is to be hoped that everyone is well."
+     "meaningEN": "It is to be hoped that everyone is well.",
+     "symbole": [
+      "sind=v.wl"
+     ]
     },
     {
      "id": "ex-4",
@@ -1993,13 +2336,19 @@
      "id": "ex-5",
      "german": "Dein Vorschlag ist überlegenswert.",
      "meaningFA": "پیشنهادت ارزش فکر کردن دارد.",
-     "meaningEN": "Your suggestion is worth considering."
+     "meaningEN": "Your suggestion is worth considering.",
+     "symbole": [
+      "ist=v.wl"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Der Patient ist noch nicht transportfähig.",
      "meaningFA": "بیمار هنوز قابل انتقال نیست.",
-     "meaningEN": "The patient is not yet fit to be moved."
+     "meaningEN": "The patient is not yet fit to be moved.",
+     "symbole": [
+      "ist=v.wl"
+     ]
     }
    ],
    "tables": [
@@ -2093,6 +2442,10 @@
      "fa": "مجهول جریانی در Präsens: «werden» + Partizip II.",
      "en": "Process passive in the present: 'werden' + Partizip II."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "geschrieben=v.w.p2"
    ]
   },
   {
@@ -2116,6 +2469,10 @@
      "fa": "مفعول Akkusativ به فاعل تبدیل می‌شود؛ عامل کنش با «von» می‌آید.",
      "en": "The accusative object becomes the subject; the agent follows with 'von'."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "bearbeitet=v.k.p2"
    ]
   },
   {
@@ -2140,6 +2497,11 @@
      "fa": "در Perfekt Passiv از «worden» استفاده می‌شود، نه «geworden».",
      "en": "In the Perfect passive, 'worden' is used, not 'geworden'."
     }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "vorgestellt=v.k.p2",
+    "worden=v.w.p2"
    ]
   },
   {
@@ -2168,6 +2530,10 @@
      "fa": "«werden» در جایگاه دوم، Partizip II در انتهای جمله.",
      "en": "'werden' in position 2, Partizip II at the end."
     }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "eingeführt=v.k.p2"
    ]
   },
   {
@@ -2194,6 +2560,9 @@
      "fa": "نامه‌ها دیروز فرستاده شدند.",
      "en": "The letters were sent yesterday."
     }
+   ],
+   "symbole": [
+    "wurden=v.w.pt"
    ]
   },
   {
@@ -2219,6 +2588,10 @@
      "fa": "این قصر کی ساخته شد؟",
      "en": "When was this castle built?"
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gebaut=v.k.p2"
    ]
   },
   {
@@ -2243,6 +2616,10 @@
      "fa": "آسانسور دارد تعمیر می‌شود.",
      "en": "The lift is being repaired."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "repariert=v.k.p2"
    ]
   },
   {
@@ -2304,6 +2681,10 @@
      "fa": "Zustandspassiv: «sein» + Partizip II نتیجه را توصیف می‌کند.",
      "en": "State passive: 'sein' + Partizip II describes the result."
     }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geöffnet=v.k.p2"
    ]
   },
   {
@@ -2355,6 +2736,10 @@
      "fa": "Zustandspassiv از «sein» به‌جای «werden» استفاده می‌کند.",
      "en": "The state passive uses 'sein' instead of 'werden'."
     }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "unterschrieben=v.w.p2"
    ]
   },
   {
@@ -2379,6 +2764,10 @@
      "fa": "Zustandspassiv در Präteritum: «war/waren» + Partizip II.",
      "en": "State passive in the past: 'war/waren' + Partizip II."
     }
+   ],
+   "symbole": [
+    "waren=v.w.pt",
+    "geschlossen=v.w.p2"
    ]
   },
   {
@@ -2404,6 +2793,10 @@
      "fa": "غذا آماده است و میز هم چیده شده.",
      "en": "The food is ready and the table is already laid."
     }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gedeckt=v.k.p2"
    ]
   },
   {
@@ -2430,6 +2823,10 @@
      "fa": "الان خیابان در حال تعمیر است و نمی‌شود رد شد.",
      "en": "The street is being repaired at the moment; you can’t drive through."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "repariert=v.k.p2"
    ]
   },
   {
@@ -2454,6 +2851,10 @@
      "fa": "ماشین فروخته شده است.",
      "en": "The car is sold."
     }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "verkauft=v.k.p2"
    ]
   },
   {
@@ -2483,6 +2884,10 @@
      "fa": "چمدان‌ها از دیروز بسته شده‌اند.",
      "en": "The suitcases have been packed since yesterday."
     }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "gepackt=v.k.p2"
    ]
   },
   {
@@ -2555,6 +2960,9 @@
      "fa": "صفت‌های با پسوند -lich اغلب «قابل درک است» را بیان می‌کنند.",
      "en": "Adjectives ending in -lich often express 'can be understood'."
     }
+   ],
+   "symbole": [
+    "ist=v.wl"
    ]
   },
   {
@@ -2617,6 +3025,9 @@
      "fa": "این فرم باید تا جمعه تحویل داده شود.",
      "en": "The form must be handed in by Friday."
     }
+   ],
+   "symbole": [
+    "ist=v.wl"
    ]
   },
   {
@@ -2642,6 +3053,9 @@
      "fa": "این قارچ‌ها خوردنی نیستند، سمی‌اند.",
      "en": "These mushrooms are not edible; they are poisonous."
     }
+   ],
+   "symbole": [
+    "sind=v.wl"
    ]
   },
   {
@@ -2694,6 +3108,9 @@
      "fa": "پیدا کردن اشتباه آسان بود.",
      "en": "The mistake was easy to find."
     }
+   ],
+   "symbole": [
+    "war=v.w.pt"
    ]
   },
   {
@@ -2778,6 +3195,9 @@
      "fa": "«kennen» در معنای پایه‌اش معمولاً مجهول نمی‌سازد.",
      "en": "'kennen' in its basic meaning usually does not form the passive."
     }
+   ],
+   "symbole": [
+    "ist=v.wl"
    ]
   },
   {
@@ -2853,6 +3273,10 @@
      "fa": "بسته را وزن می‌کنند.",
      "en": "The parcel is being weighed."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gewogen=v.w.p2"
    ]
   },
   {
@@ -2940,6 +3364,10 @@
      "fa": "این رمان را یک نویسنده‌ی جوان نوشته است.",
      "en": "The novel was written by a young author."
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "geschrieben=v.w.p2"
    ]
   },
   {
@@ -2966,6 +3394,9 @@
      "fa": "سقف بر اثر توفان آسیب دید.",
      "en": "The roof was damaged by the storm."
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt"
    ]
   },
   {
@@ -2991,6 +3422,10 @@
      "fa": "نان با چاقو بریده می‌شود.",
      "en": "The bread is cut with a knife."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "geschnitten=v.w.p2"
    ]
   },
   {
@@ -3016,6 +3451,11 @@
      "fa": "می‌گوید به او خبر نداده‌اند.",
      "en": "He says that he was not informed."
     }
+   ],
+   "symbole": [
+    "informiert=v.k.p2",
+    "worden=v.w.p2",
+    "ist=v.wl"
    ]
   },
   {
@@ -3040,6 +3480,10 @@
      "fa": "پسر را یک خانم دکتر معاینه می‌کند.",
      "en": "The boy is being examined by a doctor."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "untersucht=v.k.p2"
    ]
   },
   {
@@ -3064,6 +3508,9 @@
      "fa": "سالن بر اثر آتش‌سوزی نابود شد.",
      "en": "The hall was destroyed by a fire."
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt"
    ]
   },
   {
@@ -3132,6 +3579,13 @@
      "fa": "خوانده‌ام که موزه دوباره باز شده است.",
      "en": "I have read that the museum has been reopened."
     }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "gelesen=v.w.p2",
+    "eröffnet=v.k.p2",
+    "worden=v.w.p2",
+    "ist=v.wl"
    ]
   },
   {
@@ -3158,6 +3612,10 @@
      "fa": "بچه‌ها دیروز سگ را حمام کردند.",
      "en": "The dog was bathed by the children yesterday."
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gebadet=v.k.p2"
    ]
   },
   {
@@ -3183,6 +3641,9 @@
      "fa": "دور روستا جنگل است.",
      "en": "The village is surrounded by forests."
     }
+   ],
+   "symbole": [
+    "ist=v.wl"
    ]
   },
   {
@@ -3208,6 +3669,10 @@
      "fa": "تا جمعه کار انجام شده است.",
      "en": "The work will be finished by Friday."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "erledigt=v.k.p2"
    ]
   },
   {
@@ -3233,6 +3698,11 @@
      "fa": "راه مدت زیادی بسته بوده است.",
      "en": "The path was closed for a long time."
     }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gesperrt=v.k.p2",
+    "gewesen=v.w.p2"
    ]
   },
   {
@@ -3259,6 +3729,9 @@
      "fa": "در قفل است.",
      "en": "The door is locked."
     }
+   ],
+   "symbole": [
+    "ist=v.wl"
    ]
   },
   {
@@ -3283,6 +3756,10 @@
      "fa": "همه‌ی بلیت‌ها فروخته شده است.",
      "en": "All the tickets are sold."
     }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "verkauft=v.k.p2"
    ]
   },
   {
@@ -3350,6 +3827,10 @@
      "fa": "کاملاً مطمئنم که از پسش برمی‌آییم.",
      "en": "I am firmly convinced that we will manage it."
     }
+   ],
+   "symbole": [
+    "bin=v.wl",
+    "überzeugt=v.k.p2"
    ]
   },
   {
@@ -3376,6 +3857,10 @@
      "fa": "کمد امروز آورده می‌شود.",
      "en": "The wardrobe is being delivered today."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "geliefert=v.k.p2"
    ]
   },
   {
@@ -3402,6 +3887,10 @@
      "fa": "فوراً به بچه کمک کردند.",
      "en": "The child was helped at once."
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "geholfen=v.w.p2"
    ]
   },
   {
@@ -3427,6 +3916,10 @@
      "fa": "زیاد می‌خندند.",
      "en": "There is a lot of laughter."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gelacht=v.k.p2"
    ]
   },
   {
@@ -3452,6 +3945,10 @@
      "fa": "الان دارند پنجره‌ها را تمیز می‌کنند.",
      "en": "The windows are being cleaned right now."
     }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "geputzt=v.k.p2"
    ]
   },
   {
@@ -3476,6 +3973,10 @@
      "fa": "مغازه بسته می‌شود.",
      "en": "The shop is being closed."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "geschlossen=v.w.p2"
    ]
   },
   {
@@ -3500,6 +4001,10 @@
      "fa": "حرف شاهد را باور نکردند.",
      "en": "The witness was not believed."
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "geglaubt=v.k.p2"
    ]
   },
   {
@@ -3564,6 +4069,10 @@
      "fa": "در این شرکت زیاد کار می‌کنند.",
      "en": "People work a lot in this company."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gearbeitet=v.k.p2"
    ]
   },
   {
@@ -3590,6 +4099,10 @@
      "fa": "در جشن‌های ما همیشه زیاد آواز می‌خوانند.",
      "en": "There is always a lot of singing at our parties."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gesungen=v.w.p2"
    ]
   },
   {
@@ -3616,6 +4129,10 @@
      "fa": "دیروز زیاد رقصیدند.",
      "en": "There was a lot of dancing yesterday."
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "getanzt=v.k.p2"
    ]
   },
   {
@@ -3641,6 +4158,10 @@
      "fa": "دیگر بحث بس است!",
      "en": "No more discussion now!"
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "diskutiert=v.k.p2"
    ]
   },
   {
@@ -3666,6 +4187,10 @@
      "fa": "لطفاً تا جمعه جواب بدهید.",
      "en": "Please reply by Friday."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gebeten=v.w.p2"
    ]
   },
   {
@@ -3690,6 +4215,10 @@
      "fa": "اینجا یکشنبه‌ها هم کار می‌کنند.",
      "en": "People work here on Sundays too."
     }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gearbeitet=v.k.p2"
    ]
   },
   {
@@ -3714,6 +4243,10 @@
      "fa": "دیشب مدت زیادی دعوا کردند.",
      "en": "There was a long argument last night."
     }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gestritten=v.w.p2"
    ]
   },
   {
@@ -3781,6 +4314,10 @@
      "fa": "همسایه‌ها ناراحت‌اند، چون خیلی پرسروصدا جشن می‌گیرند.",
      "en": "The neighbours are annoyed because the party is so loud."
     }
+   ],
+   "symbole": [
+    "gefeiert=v.k.p2",
+    "wird=v.wl"
    ]
   },
   {
@@ -3883,6 +4420,9 @@
      "fa": "این موزه واقعاً دیدنی است.",
      "en": "The museum is really worth seeing."
     }
+   ],
+   "symbole": [
+    "ist=v.wl"
    ]
   },
   {
@@ -3907,6 +4447,10 @@
      "fa": "مشکلاتی که باید حل شوند معلوم‌اند.",
      "en": "The problems to be solved are known."
     }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "bekannt=v.h.p2"
    ]
   },
   {
@@ -3931,6 +4475,9 @@
      "fa": "این باید ممنوع شود.",
      "en": "That ought to be banned."
     }
+   ],
+   "symbole": [
+    "verboten=v.w.pt"
    ]
   },
   {

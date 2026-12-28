@@ -39,7 +39,10 @@
       {
        "de": "Ich **würde** gern länger **schlafen**.",
        "fa": "دلم می‌خواست بیشتر بخوابم.",
-       "en": "I'd like to sleep longer."
+       "en": "I'd like to sleep longer.",
+       "symbole": [
+        "würde=v.w.k2"
+       ]
       },
       {
        "fa": "فعل‌های پرکاربرد شکل خودشان را دارند:",
@@ -77,7 +80,10 @@
       {
        "de": "Ich **hätte** gern mehr Zeit.",
        "fa": "کاش وقت بیشتری داشتم.",
-       "en": "I'd like to have more time."
+       "en": "I'd like to have more time.",
+       "symbole": [
+        "hätte=v.w.k2"
+       ]
       }
      ]
     },
@@ -102,6 +108,9 @@
          "fa": "درخواست مؤدبانه",
          "en": "polite request"
         }
+       ],
+       "symbole": [
+        "Könnten=v.w.k2"
        ]
       },
       {
@@ -114,6 +123,9 @@
          "fa": "نصیحت",
          "en": "advice"
         }
+       ],
+       "symbole": [
+        "würde=v.w.k2"
        ]
       },
       {
@@ -126,6 +138,9 @@
          "fa": "تصور",
          "en": "imagining"
         }
+       ],
+       "symbole": [
+        "wäre=v.w.k2"
        ]
       }
      ]
@@ -187,6 +202,9 @@
          "fa": "هنوز نیست",
          "en": "it is not so yet"
         }
+       ],
+       "symbole": [
+        "wäre=v.w.k2"
        ]
       }
      ]
@@ -197,38 +215,56 @@
      "id": "ex-1",
      "german": "Ich würde gern mehr Sport machen.",
      "meaningFA": "دوست دارم بیشتر ورزش کنم.",
-     "meaningEN": "I would like to exercise more."
+     "meaningEN": "I would like to exercise more.",
+     "symbole": [
+      "würde=v.w.k2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "An deiner Stelle würde ich früher schlafen gehen.",
      "meaningFA": "جای تو بودم زودتر می‌خوابیدم.",
-     "meaningEN": "If I were you, I would go to sleep earlier."
+     "meaningEN": "If I were you, I would go to sleep earlier.",
+     "symbole": [
+      "würde=v.w.k2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wärst du bereit, uns zu helfen?",
      "meaningFA": "حاضری به ما کمک کنی؟",
-     "meaningEN": "Would you be willing to help us?"
+     "meaningEN": "Would you be willing to help us?",
+     "symbole": [
+      "Wärst=v.w.k2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Wir hätten gern einen Tisch für zwei Personen.",
      "meaningFA": "یک میز دونفره می‌خواستیم.",
-     "meaningEN": "We would like a table for two people."
+     "meaningEN": "We would like a table for two people.",
+     "symbole": [
+      "hätten=v.w.k2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Könntest du mir bitte das Salz geben?",
      "meaningFA": "می‌شه لطفاً نمک را بدهی؟",
-     "meaningEN": "Could you please pass me the salt?"
+     "meaningEN": "Could you please pass me the salt?",
+     "symbole": [
+      "Könntest=v.w.k2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Meine Kollegen müssten eigentlich schon da sein.",
      "meaningFA": "همکارانم در واقع باید تا الان رسیده باشند.",
      "meaningFAFluessig": "همکارانم الان دیگر باید رسیده باشند.",
-     "meaningEN": "My colleagues should actually already be here."
+     "meaningEN": "My colleagues should actually already be here.",
+     "symbole": [
+      "müssten=v.w.k2"
+     ]
     }
    ],
    "tables": [
@@ -365,6 +401,9 @@
          "fa": "با haben",
          "en": "with haben"
         }
+       ],
+       "symbole": [
+        "hätte=v.w.k2"
        ]
       },
       {
@@ -377,6 +416,9 @@
          "fa": "با sein",
          "en": "with sein"
         }
+       ],
+       "symbole": [
+        "wären=v.w.k2"
        ]
       },
       {
@@ -413,7 +455,10 @@
       {
        "de": "Ich **wäre** gern länger **geblieben**.",
        "fa": "دوست داشتم بیشتر بمانم.",
-       "en": "I would have liked to stay longer."
+       "en": "I would have liked to stay longer.",
+       "symbole": [
+        "wäre=v.w.k2"
+       ]
       },
       {
        "de": "Ich hätte gern länger geblieben.",
@@ -449,6 +494,10 @@
          "fa": "کمک نکردم",
          "en": "I did not help"
         }
+       ],
+       "symbole": [
+        "hättest=v.w.k2",
+        "hätte=v.w.k2"
        ]
       },
       {
@@ -465,40 +514,60 @@
      "id": "ex-1",
      "german": "Ich hätte das Angebot annehmen sollen.",
      "meaningFA": "باید آن پیشنهاد را قبول می‌کردم.",
-     "meaningEN": "I should have accepted the offer."
+     "meaningEN": "I should have accepted the offer.",
+     "symbole": [
+      "hätte=v.w.k2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wenn wir früher losgefahren wären, hätten wir den Zug erreicht.",
      "meaningFA": "اگر زودتر حرکت کرده بودیم، به قطار می‌رسیدیم.",
-     "meaningEN": "If we had left earlier, we would have caught the train."
+     "meaningEN": "If we had left earlier, we would have caught the train.",
+     "symbole": [
+      "wären=v.w.k2",
+      "hätten=v.w.k2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Sie hätte die Prüfung bestehen können, wenn sie mehr gelernt hätte.",
      "meaningFA": "او می‌توانست امتحان را قبول شود، اگر بیشتر درس خوانده بود.",
      "meaningFAFluessig": "اگر بیشتر درس خوانده بود، می‌توانست در امتحان قبول شود.",
-     "meaningEN": "She could have passed the exam if she had studied more."
+     "meaningEN": "She could have passed the exam if she had studied more.",
+     "symbole": [
+      "hätte=v.w.k2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Wärst du gestern zu Hause geblieben, hättest du das Problem vermieden.",
      "meaningFA": "اگر دیروز خانه مانده بودی، از آن مشکل جلوگیری می‌کردی.",
      "meaningFAFluessig": "اگر دیروز خانه مانده بودی، این مشکل پیش نمی‌آمد.",
-     "meaningEN": "If you had stayed home yesterday, you would have avoided the problem."
+     "meaningEN": "If you had stayed home yesterday, you would have avoided the problem.",
+     "symbole": [
+      "Wärst=v.w.k2",
+      "hättest=v.w.k2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wir hätten dich anrufen sollen.",
      "meaningFA": "باید بهت زنگ می‌زدیم.",
-     "meaningEN": "We should have called you."
+     "meaningEN": "We should have called you.",
+     "symbole": [
+      "hätten=v.w.k2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Das hätte ich nicht erwartet.",
      "meaningFA": "این را انتظار نداشتم.",
      "meaningFAFluessig": "انتظار این یکی را نداشتم.",
-     "meaningEN": "I hadn't expected that."
+     "meaningEN": "I hadn't expected that.",
+     "symbole": [
+      "hätte=v.w.k2"
+     ]
     }
    ],
    "tables": [
@@ -606,6 +675,9 @@
          "fa": "مؤدبانه‌تر",
          "en": "more polite"
         }
+       ],
+       "symbole": [
+        "Könnten=v.w.k2"
        ]
       },
       {
@@ -618,6 +690,9 @@
          "fa": "برای سفارش دادن",
          "en": "for ordering"
         }
+       ],
+       "symbole": [
+        "hätte=v.w.k2"
        ]
       }
      ]
@@ -636,12 +711,18 @@
       {
        "de": "**Könnten** Sie das Fenster **öffnen**?",
        "fa": "می‌شود پنجره را باز کنید؟",
-       "en": "Could you open the window?"
+       "en": "Could you open the window?",
+       "symbole": [
+        "Könnten=v.w.k2"
+       ]
       },
       {
        "de": "**Würdest** du mir bitte das Salz **geben**?",
        "fa": "لطفاً نمک را به من می‌دهی؟",
-       "en": "Would you pass me the salt, please?"
+       "en": "Would you pass me the salt, please?",
+       "symbole": [
+        "Würdest=v.w.k2"
+       ]
       },
       {
        "de": "Würdest du mir das Salz gibst?",
@@ -665,12 +746,18 @@
       {
        "de": "Ich **hätte gern** ein Kilo Äpfel.",
        "fa": "یک کیلو سیب می‌خواستم.",
-       "en": "I'd like a kilo of apples."
+       "en": "I'd like a kilo of apples.",
+       "symbole": [
+        "hätte=v.w.k2"
+       ]
       },
       {
        "de": "Wir **möchten** bitte bezahlen.",
        "fa": "لطفاً می‌خواهیم حساب کنیم.",
-       "en": "We'd like to pay, please."
+       "en": "We'd like to pay, please.",
+       "symbole": [
+        "möchten=v.w.k2"
+       ]
       },
       {
        "fa": "برای اجازه گرفتن:",
@@ -679,7 +766,10 @@
       {
        "de": "**Dürfte** ich hier sitzen?",
        "fa": "اجازه هست اینجا بنشینم؟",
-       "en": "May I sit here?"
+       "en": "May I sit here?",
+       "symbole": [
+        "Dürfte=v.w.k2"
+       ]
       }
      ]
     }
@@ -689,39 +779,57 @@
      "id": "ex-1",
      "german": "Könnten Sie mir bitte helfen?",
      "meaningFA": "می‌شه لطفاً به من کمک کنید؟",
-     "meaningEN": "Could you please help me?"
+     "meaningEN": "Could you please help me?",
+     "symbole": [
+      "Könnten=v.w.k2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Dürfte ich kurz stören?",
      "meaningFA": "می‌تونم یک لحظه مزاحم بشم؟",
-     "meaningEN": "May I interrupt for a moment?"
+     "meaningEN": "May I interrupt for a moment?",
+     "symbole": [
+      "Dürfte=v.w.k2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "An deiner Stelle würde ich einen Arzt aufsuchen.",
      "meaningFA": "جای تو بودم به دکتر مراجعه می‌کردم.",
-     "meaningEN": "If I were you, I would see a doctor."
+     "meaningEN": "If I were you, I would see a doctor.",
+     "symbole": [
+      "würde=v.w.k2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Hätten Sie einen Moment Zeit für mich?",
      "meaningFA": "یک لحظه وقت برای من دارید؟",
      "meaningFAFluessig": "یک لحظه برای من وقت دارید؟",
-     "meaningEN": "Would you have a moment for me?"
+     "meaningEN": "Would you have a moment for me?",
+     "symbole": [
+      "Hätten=v.w.k2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Ich hätte eine Frage.",
      "meaningFA": "یک سؤال داشتم.",
-     "meaningEN": "I would have a question."
+     "meaningEN": "I would have a question.",
+     "symbole": [
+      "hätte=v.w.k2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Würden Sie das bitte wiederholen?",
      "meaningFA": "می‌شه لطفاً آن را تکرار کنید؟",
      "meaningFAFluessig": "می‌شود لطفاً یک بار دیگر بگویید؟",
-     "meaningEN": "Would you please repeat that?"
+     "meaningEN": "Would you please repeat that?",
+     "symbole": [
+      "Würden=v.w.k2"
+     ]
     }
    ],
    "tables": [
@@ -814,7 +922,10 @@
       {
        "de": "**Wenn** ich **nur** mehr Zeit **hätte**!",
        "fa": "کاش وقت بیشتری داشتم!",
-       "en": "If only I had more time!"
+       "en": "If only I had more time!",
+       "symbole": [
+        "hätte=v.w.k2"
+       ]
       },
       {
        "fa": "بدون wenn هم می‌شود؛ آن‌وقت فعل اول می‌آید:",
@@ -823,7 +934,10 @@
       {
        "de": "**Hätte** ich **nur** mehr Zeit!",
        "fa": "کاش وقت بیشتری داشتم!",
-       "en": "If only I had more time!"
+       "en": "If only I had more time!",
+       "symbole": [
+        "Hätte=v.w.k2"
+       ]
       },
       {
        "fa": "یا با ich wünschte:",
@@ -832,7 +946,11 @@
       {
        "de": "**Ich wünschte**, du **wärst** hier.",
        "fa": "کاش اینجا بودی.",
-       "en": "I wish you were here."
+       "en": "I wish you were here.",
+       "symbole": [
+        "wünschte=v.k.k2",
+        "wärst=v.w.k2"
+       ]
       }
      ]
     },
@@ -859,7 +977,10 @@
       {
        "de": "**Hätte** ich **nur** mehr Geld!",
        "fa": "کاش پول بیشتری داشتم!",
-       "en": "If only I had more money!"
+       "en": "If only I had more money!",
+       "symbole": [
+        "Hätte=v.w.k2"
+       ]
       },
       {
        "fa": "واقعیت بدون nicht، آرزو با nicht:",
@@ -873,7 +994,10 @@
       {
        "de": "Wenn es **nur nicht** so kalt **wäre**!",
        "fa": "کاش این‌قدر سرد نبود!",
-       "en": "If only it weren’t so cold!"
+       "en": "If only it weren’t so cold!",
+       "symbole": [
+        "wäre=v.w.k2"
+       ]
       }
      ]
     },
@@ -891,12 +1015,18 @@
       {
        "de": "Wenn er **bloß** hier wäre!",
        "fa": "کاش او اینجا بود!",
-       "en": "If only he were here!"
+       "en": "If only he were here!",
+       "symbole": [
+        "wäre=v.w.k2"
+       ]
       },
       {
        "de": "Wenn sie **doch nur** anrufen würde!",
        "fa": "ای کاش زنگ می‌زد!",
-       "en": "If only she would call!"
+       "en": "If only she would call!",
+       "symbole": [
+        "würde=v.w.k2"
+       ]
       }
      ]
     }
@@ -906,38 +1036,58 @@
      "id": "ex-1",
      "german": "Wenn ich nur mehr Zeit hätte!",
      "meaningFA": "کاش وقت بیشتری داشتم!",
-     "meaningEN": "If only I had more time!"
+     "meaningEN": "If only I had more time!",
+     "symbole": [
+      "hätte=v.w.k2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Ich wünschte, ich könnte fliegen.",
      "meaningFA": "کاش می‌توانستم پرواز کنم.",
-     "meaningEN": "I wish I could fly."
+     "meaningEN": "I wish I could fly.",
+     "symbole": [
+      "wünschte=v.k.k2",
+      "könnte=v.w.k2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wäre das Wetter doch nur besser!",
      "meaningFA": "ای کاش هوا بهتر بود!",
-     "meaningEN": "If only the weather were better!"
+     "meaningEN": "If only the weather were better!",
+     "symbole": [
+      "Wäre=v.w.k2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Hätten wir doch früher angefangen!",
      "meaningFA": "ای کاش زودتر شروع کرده بودیم!",
-     "meaningEN": "If only we had started earlier!"
+     "meaningEN": "If only we had started earlier!",
+     "symbole": [
+      "Hätten=v.w.k2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Ich wünschte, du wärst hier.",
      "meaningFA": "کاش تو اینجا بودی.",
-     "meaningEN": "I wish you were here."
+     "meaningEN": "I wish you were here.",
+     "symbole": [
+      "wünschte=v.k.k2",
+      "wärst=v.w.k2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wenn er doch nur zuhören würde!",
      "meaningFA": "کاش او گوش می‌داد!",
      "meaningFAFluessig": "کاش به حرف آدم گوش می‌داد!",
-     "meaningEN": "If only he would listen!"
+     "meaningEN": "If only he would listen!",
+     "symbole": [
+      "würde=v.w.k2"
+     ]
     }
    ],
    "tables": [
@@ -1025,6 +1175,10 @@
          "fa": "ولی وقت ندارم",
          "en": "but I have no time"
         }
+       ],
+       "symbole": [
+        "hätte=v.w.k2",
+        "würde=v.w.k2"
        ]
       },
       {
@@ -1041,6 +1195,10 @@
          "fa": "ولی وقت نداشتم",
          "en": "but I had no time"
         }
+       ],
+       "symbole": [
+        "hätte=v.w.k2",
+        "wäre=v.w.k2"
        ]
       }
      ]
@@ -1078,6 +1236,10 @@
          "fa": "وقت ندارم",
          "en": "I have no time"
         }
+       ],
+       "symbole": [
+        "hätte=v.w.k2",
+        "würde=v.w.k2"
        ]
       }
      ]
@@ -1096,12 +1258,20 @@
       {
        "de": "Ich **würde** mitkommen, wenn ich nicht arbeiten müsste.",
        "fa": "اگر مجبور نبودم کار کنم، همراهتان می‌آمدم.",
-       "en": "I would come along if I didn’t have to work."
+       "en": "I would come along if I didn’t have to work.",
+       "symbole": [
+        "würde=v.w.k2",
+        "müsste=v.w.k2"
+       ]
       },
       {
        "de": "Wenn ich nicht arbeiten müsste, **würde** ich mitkommen.",
        "fa": "اگر مجبور نبودم کار کنم، همراهتان می‌آمدم.",
-       "en": "If I didn’t have to work, I would come along."
+       "en": "If I didn’t have to work, I would come along.",
+       "symbole": [
+        "müsste=v.w.k2",
+        "würde=v.w.k2"
+       ]
       },
       {
        "de": "Wenn ich nicht arbeiten müsste, ich würde mitkommen.",
@@ -1117,39 +1287,62 @@
      "id": "ex-1",
      "german": "Wenn ich reich wäre, würde ich um die Welt reisen.",
      "meaningFA": "اگر ثروتمند بودم، دور دنیا سفر می‌کردم.",
-     "meaningEN": "If I were rich, I would travel around the world."
+     "meaningEN": "If I were rich, I would travel around the world.",
+     "symbole": [
+      "wäre=v.w.k2",
+      "würde=v.w.k2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wenn sie mehr Geduld hätte, würde sie das Problem lösen.",
      "meaningFA": "اگر او صبر بیشتری داشت، مشکل را حل می‌کرد.",
      "meaningFAFluessig": "اگر حوصله‌ی بیشتری داشت، مشکل را حل می‌کرد.",
-     "meaningEN": "If she had more patience, she would solve the problem."
+     "meaningEN": "If she had more patience, she would solve the problem.",
+     "symbole": [
+      "hätte=v.w.k2",
+      "würde=v.w.k2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wenn wir das gewusst hätten, wären wir nicht gekommen.",
      "meaningFA": "اگر این را می‌دانستیم، نمی‌آمدیم.",
-     "meaningEN": "If we had known that, we wouldn't have come."
+     "meaningEN": "If we had known that, we wouldn't have come.",
+     "symbole": [
+      "hätten=v.w.k2",
+      "wären=v.w.k2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Wenn du früher aufgestanden wärst, hättest du den Bus nicht verpasst.",
      "meaningFA": "اگر زودتر بیدار شده بودی، اتوبوس را از دست نمی‌دادی.",
-     "meaningEN": "If you had gotten up earlier, you wouldn't have missed the bus."
+     "meaningEN": "If you had gotten up earlier, you wouldn't have missed the bus.",
+     "symbole": [
+      "wärst=v.w.k2",
+      "hättest=v.w.k2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wenn ich du wäre, würde ich das nicht machen.",
      "meaningFA": "اگر جای تو بودم، این کار را نمی‌کردم.",
-     "meaningEN": "If I were you, I wouldn't do that."
+     "meaningEN": "If I were you, I wouldn't do that.",
+     "symbole": [
+      "wäre=v.w.k2",
+      "würde=v.w.k2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wenn er die Regeln gekannt hätte, hätte er den Fehler vermieden.",
      "meaningFA": "اگر او قوانین را می‌دانست، از آن اشتباه اجتناب می‌کرد.",
      "meaningFAFluessig": "اگر قاعده‌ها را بلد بود، این اشتباه را نمی‌کرد.",
-     "meaningEN": "If he had known the rules, he would have avoided the mistake."
+     "meaningEN": "If he had known the rules, he would have avoided the mistake.",
+     "symbole": [
+      "hätte=v.w.k2"
+     ]
     }
    ],
    "tables": [
@@ -1225,7 +1418,10 @@
       {
        "de": "Er tut so, **als ob** er schlafen **würde**.",
        "fa": "طوری رفتار می‌کند که انگار خوابیده.",
-       "en": "He pretends to be asleep."
+       "en": "He pretends to be asleep.",
+       "symbole": [
+        "würde=v.w.k2"
+       ]
       },
       {
        "fa": "با als تنها فعل درست بعد از آن می‌آید:",
@@ -1234,7 +1430,10 @@
       {
        "de": "Sie sieht aus, **als wäre** sie müde.",
        "fa": "به نظر می‌رسد خسته باشد.",
-       "en": "She looks as if she were tired."
+       "en": "She looks as if she were tired.",
+       "symbole": [
+        "wäre=v.w.k2"
+       ]
       }
      ]
     },
@@ -1252,7 +1451,10 @@
       {
        "de": "Er sieht aus, als ob er krank **wäre**.",
        "fa": "طوری به نظر می‌رسد که انگار مریض است.",
-       "en": "He looks as if he were ill."
+       "en": "He looks as if he were ill.",
+       "symbole": [
+        "wäre=v.w.k2"
+       ]
       },
       {
        "fa": "قبل از آن:",
@@ -1261,7 +1463,10 @@
       {
        "de": "Er sieht aus, als ob er krank **gewesen wäre**.",
        "fa": "طوری به نظر می‌رسد که انگار مریض بوده است.",
-       "en": "He looks as if he had been ill."
+       "en": "He looks as if he had been ill.",
+       "symbole": [
+        "wäre=v.w.k2"
+       ]
       }
      ]
     },
@@ -1308,12 +1513,18 @@
       {
        "de": "Ich fühle mich, **als hätte** ich nicht geschlafen.",
        "fa": "حس می‌کنم انگار نخوابیده‌ام.",
-       "en": "I feel as if I hadn’t slept."
+       "en": "I feel as if I hadn’t slept.",
+       "symbole": [
+        "hätte=v.w.k2"
+       ]
       },
       {
        "de": "Mir ist, **als hätte** ich das schon gehört.",
        "fa": "انگار این را قبلاً شنیده‌ام.",
-       "en": "I feel as if I had heard that before."
+       "en": "I feel as if I had heard that before.",
+       "symbole": [
+        "hätte=v.w.k2"
+       ]
       }
      ]
     },
@@ -1331,12 +1542,18 @@
       {
        "de": "Sie redet, **als ob** sie alles **wüsste**.",
        "fa": "طوری حرف می‌زند که انگار همه چیز را می‌داند.",
-       "en": "She talks as if she knew everything."
+       "en": "She talks as if she knew everything.",
+       "symbole": [
+        "wüsste=v.w.k2"
+       ]
       },
       {
        "de": "Sie redet, **als wüsste** sie alles.",
        "fa": "طوری حرف می‌زند که انگار همه چیز را می‌داند.",
-       "en": "She talks as if she knew everything."
+       "en": "She talks as if she knew everything.",
+       "symbole": [
+        "wüsste=v.w.k2"
+       ]
       },
       {
        "de": "Sie redet, als sie alles wüsste.",
@@ -1353,42 +1570,60 @@
      "german": "Er tut so, als ob er alles wüsste.",
      "meaningFA": "او طوری رفتار می‌کند انگار همه‌چیز را می‌داند.",
      "meaningFAFluessig": "طوری وانمود می‌کند که انگار همه چیز را می‌داند.",
-     "meaningEN": "He acts as if he knew everything."
+     "meaningEN": "He acts as if he knew everything.",
+     "symbole": [
+      "wüsste=v.w.k2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sie sieht aus, als wäre sie krank.",
      "meaningFA": "او طوری به‌نظر می‌رسد انگار مریض است.",
      "meaningFAFluessig": "قیافه‌اش طوری است که انگار مریض است.",
-     "meaningEN": "She looks as if she were sick."
+     "meaningEN": "She looks as if she were sick.",
+     "symbole": [
+      "wäre=v.w.k2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Er spricht Deutsch, als ob er in Deutschland aufgewachsen wäre.",
      "meaningFA": "او آلمانی صحبت می‌کند انگار در آلمان بزرگ شده است.",
      "meaningFAFluessig": "طوری آلمانی حرف می‌زند که انگار در آلمان بزرگ شده.",
-     "meaningEN": "He speaks German as if he had grown up in Germany."
+     "meaningEN": "He speaks German as if he had grown up in Germany.",
+     "symbole": [
+      "wäre=v.w.k2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sie tat, als hätte sie nichts gehört.",
      "meaningFA": "او طوری رفتار کرد انگار چیزی نشنیده است.",
      "meaningFAFluessig": "خودش را به نشنیدن زد.",
-     "meaningEN": "She acted as if she had heard nothing."
+     "meaningEN": "She acted as if she had heard nothing.",
+     "symbole": [
+      "hätte=v.w.k2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Es scheint, als ob es gleich regnen würde.",
      "meaningFA": "به‌نظر می‌رسد انگار الان باران می‌بارد.",
      "meaningFAFluessig": "انگار الان است که باران بگیرد.",
-     "meaningEN": "It seems as if it's about to rain."
+     "meaningEN": "It seems as if it's about to rain.",
+     "symbole": [
+      "würde=v.w.k2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Er benimmt sich, als wäre er der Chef.",
      "meaningFA": "او طوری رفتار می‌کند انگار رئیس است.",
      "meaningFAFluessig": "طوری رفتار می‌کند که انگار رئیس است.",
-     "meaningEN": "He behaves as if he were the boss."
+     "meaningEN": "He behaves as if he were the boss.",
+     "symbole": [
+      "wäre=v.w.k2"
+     ]
     }
    ],
    "tables": [
@@ -1476,6 +1711,9 @@
          "fa": "نقل حرف",
          "en": "reported speech"
         }
+       ],
+       "symbole": [
+        "habe=v.w.k1"
        ]
       },
       {
@@ -1534,7 +1772,10 @@
       {
        "de": "Er sagt, er **wisse** nichts davon.",
        "fa": "می‌گوید چیزی از این نمی‌داند.",
-       "en": "He says he knows nothing about it."
+       "en": "He says he knows nothing about it.",
+       "symbole": [
+        "wisse=v.w.k1"
+       ]
       },
       {
        "de": "Er sagt, er wisst nichts davon.",
@@ -1558,12 +1799,18 @@
       {
        "de": "Sie sagte, sie **habe** den Brief **gelesen**.",
        "fa": "گفت نامه را خوانده است.",
-       "en": "She said she had read the letter."
+       "en": "She said she had read the letter.",
+       "symbole": [
+        "habe=v.w.k1"
+       ]
       },
       {
        "de": "Er sagte, er **sei** zu spät **gekommen**.",
        "fa": "گفت دیر رسیده است.",
-       "en": "He said he had come too late."
+       "en": "He said he had come too late.",
+       "symbole": [
+        "sei=v.w.k1"
+       ]
       },
       {
        "fa": "آینده:",
@@ -1572,7 +1819,10 @@
       {
        "de": "Sie sagte, sie **werde** morgen **anrufen**.",
        "fa": "گفت فردا زنگ می‌زند.",
-       "en": "She said she would call tomorrow."
+       "en": "She said she would call tomorrow.",
+       "symbole": [
+        "werde=v.w.k1"
+       ]
       }
      ]
     },
@@ -1590,7 +1840,10 @@
       {
        "de": "Sie fragte ihn, ob er Zeit **habe**.",
        "fa": "از او پرسید وقت دارد یا نه.",
-       "en": "She asked him whether he had time."
+       "en": "She asked him whether he had time.",
+       "symbole": [
+        "habe=v.w.k1"
+       ]
       },
       {
        "fa": "دستور با solle:",
@@ -1599,7 +1852,10 @@
       {
        "de": "Der Arzt sagte, er **solle** mehr trinken.",
        "fa": "پزشک گفت بیشتر آب بخورد.",
-       "en": "The doctor said he should drink more."
+       "en": "The doctor said he should drink more.",
+       "symbole": [
+        "solle=v.w.k1"
+       ]
       }
      ]
     }
@@ -1610,21 +1866,30 @@
      "german": "Der Sprecher sagte, die Lage sei stabil.",
      "meaningFA": "سخنگو گفت که وضعیت پایدار است.",
      "meaningFAFluessig": "سخنگو گفت اوضاع آرام است.",
-     "meaningEN": "The spokesperson said the situation was stable."
+     "meaningEN": "The spokesperson said the situation was stable.",
+     "symbole": [
+      "sei=v.w.k1"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sie behauptet, sie habe das Dokument nie gesehen.",
      "meaningFA": "او ادعا می‌کند که هرگز آن سند را ندیده است.",
      "meaningFAFluessig": "ادعا می‌کند هیچ‌وقت آن سند را ندیده است.",
-     "meaningEN": "She claims she has never seen the document."
+     "meaningEN": "She claims she has never seen the document.",
+     "symbole": [
+      "habe=v.w.k1"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Er erklärte, er werde das Angebot prüfen.",
      "meaningFA": "او اعلام کرد که پیشنهاد را بررسی خواهد کرد.",
      "meaningFAFluessig": "اعلام کرد که پیشنهاد را بررسی می‌کند.",
-     "meaningEN": "He stated that he would review the offer."
+     "meaningEN": "He stated that he would review the offer.",
+     "symbole": [
+      "werde=v.w.k1"
+     ]
     },
     {
      "id": "ex-4",
@@ -1638,14 +1903,20 @@
      "german": "Der Minister sagte, man müsse die Maßnahmen überdenken.",
      "meaningFA": "وزیر گفت که باید در اقدامات تجدیدنظر شود.",
      "meaningFAFluessig": "وزیر گفت باید درباره‌ی این اقدامات دوباره فکر کرد.",
-     "meaningEN": "The minister said that the measures needed to be reconsidered."
+     "meaningEN": "The minister said that the measures needed to be reconsidered.",
+     "symbole": [
+      "müsse=v.w.k1"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Sie berichteten, das Projekt sei erfolgreich gewesen.",
      "meaningFA": "آن‌ها گزارش دادند که پروژه موفق بوده است.",
      "meaningFAFluessig": "گزارش دادند که پروژه موفق بوده است.",
-     "meaningEN": "They reported that the project had been successful."
+     "meaningEN": "They reported that the project had been successful.",
+     "symbole": [
+      "sei=v.w.k1"
+     ]
     }
    ],
    "tables": [
@@ -1822,7 +2093,11 @@
       {
        "de": "Wenn er **käme**, wäre ich froh.",
        "fa": "اگر می‌آمد، خوشحال می‌شدم.",
-       "en": "If he came, I would be glad."
+       "en": "If he came, I would be glad.",
+       "symbole": [
+        "käme=v.w.k2",
+        "wäre=v.w.k2"
+       ]
       }
      ]
     },
@@ -1840,12 +2115,18 @@
       {
        "de": "Ich **wüsste** gern, wo er ist.",
        "fa": "دلم می‌خواهد بدانم کجاست.",
-       "en": "I would like to know where he is."
+       "en": "I would like to know where he is.",
+       "symbole": [
+        "wüsste=v.w.k2"
+       ]
       },
       {
        "de": "**Ginge** es auch morgen?",
        "fa": "فردا هم می‌شود؟",
-       "en": "Would tomorrow work too?"
+       "en": "Would tomorrow work too?",
+       "symbole": [
+        "Ginge=v.w.k2"
+       ]
       },
       {
        "de": "Ich **bräuchte** deine Hilfe.",
@@ -1859,7 +2140,10 @@
       {
        "de": "Ich **würde** dir gern **schreiben**.",
        "fa": "دوست دارم برایت بنویسم.",
-       "en": "I would like to write to you."
+       "en": "I would like to write to you.",
+       "symbole": [
+        "würde=v.w.k2"
+       ]
       }
      ]
     },
@@ -1877,7 +2161,10 @@
       {
        "de": "Mit mehr Zeit **würde** ich mehr **lernen**.",
        "fa": "اگر وقت بیشتری داشتم، بیشتر درس می‌خواندم.",
-       "en": "With more time I would study more."
+       "en": "With more time I would study more.",
+       "symbole": [
+        "würde=v.w.k2"
+       ]
       }
      ]
     }
@@ -1887,25 +2174,38 @@
      "id": "ex-1",
      "german": "Gäbe es hier einen Park, wäre das Viertel schöner.",
      "meaningFA": "اگر اینجا پارک بود، محله قشنگ‌تر می‌شد.",
-     "meaningEN": "If there were a park here, the area would be nicer."
+     "meaningEN": "If there were a park here, the area would be nicer.",
+     "symbole": [
+      "Gäbe=v.w.k2",
+      "wäre=v.w.k2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Ich wüsste gern, was sie denkt.",
      "meaningFA": "دوست دارم بدانم او چه فکری می‌کند.",
-     "meaningEN": "I would like to know what she is thinking."
+     "meaningEN": "I would like to know what she is thinking.",
+     "symbole": [
+      "wüsste=v.w.k2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Das käme für mich nicht infrage.",
      "meaningFA": "این برای من اصلاً مطرح نیست.",
-     "meaningEN": "That would be out of the question for me."
+     "meaningEN": "That would be out of the question for me.",
+     "symbole": [
+      "käme=v.w.k2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Am Montag ginge es besser.",
      "meaningFA": "دوشنبه بهتر می‌شد.",
-     "meaningEN": "Monday would be better."
+     "meaningEN": "Monday would be better.",
+     "symbole": [
+      "ginge=v.w.k2"
+     ]
     },
     {
      "id": "ex-5",
@@ -1917,7 +2217,10 @@
      "id": "ex-6",
      "german": "Ohne dich bliebe ich nicht hier.",
      "meaningFA": "بدون تو اینجا نمی‌ماندم.",
-     "meaningEN": "Without you I would not stay here."
+     "meaningEN": "Without you I would not stay here.",
+     "symbole": [
+      "bliebe … hier=v.w.k2"
+     ]
     }
    ],
    "tables": [
@@ -2041,17 +2344,26 @@
       {
        "de": "**Hätte** ich **nur gefragt**!",
        "fa": "کاش پرسیده بودم!",
-       "en": "If only I had asked!"
+       "en": "If only I had asked!",
+       "symbole": [
+        "Hätte=v.w.k2"
+       ]
       },
       {
        "de": "**Wäre** ich **bloß** zu Hause **geblieben**!",
        "fa": "کاش در خانه مانده بودم!",
-       "en": "If only I had stayed at home!"
+       "en": "If only I had stayed at home!",
+       "symbole": [
+        "Wäre=v.w.k2"
+       ]
       },
       {
        "de": "Wenn ich **doch** früher **aufgestanden wäre**!",
        "fa": "کاش زودتر بیدار شده بودم!",
-       "en": "If only I had got up earlier!"
+       "en": "If only I had got up earlier!",
+       "symbole": [
+        "wäre=v.w.k2"
+       ]
       }
      ]
     },
@@ -2076,6 +2388,9 @@
          "fa": "الان",
          "en": "now"
         }
+       ],
+       "symbole": [
+        "Hätte=v.w.k2"
        ]
       },
       {
@@ -2088,6 +2403,9 @@
          "fa": "آن موقع",
          "en": "then"
         }
+       ],
+       "symbole": [
+        "Hätte=v.w.k2"
        ]
       }
      ]
@@ -2106,17 +2424,29 @@
       {
        "de": "**Ich wünschte**, ich **hätte** ihn **gefragt**.",
        "fa": "کاش از او پرسیده بودم.",
-       "en": "I wish I had asked him."
+       "en": "I wish I had asked him.",
+       "symbole": [
+        "wünschte=v.k.k2",
+        "hätte=v.w.k2"
+       ]
       },
       {
        "de": "**Ich wollte**, es **wäre** schon Freitag.",
        "fa": "کاش جمعه بود.",
-       "en": "I wish it were Friday already."
+       "en": "I wish it were Friday already.",
+       "symbole": [
+        "wollte=v.w.k2",
+        "wäre=v.w.k2"
+       ]
       },
       {
        "de": "**Es wäre mir lieber**, wenn du bleiben würdest.",
        "fa": "بیشتر دوست داشتم بمانی.",
-       "en": "I would prefer you to stay."
+       "en": "I would prefer you to stay.",
+       "symbole": [
+        "wäre=v.w.k2",
+        "würdest=v.w.k2"
+       ]
       }
      ]
     }
@@ -2126,37 +2456,57 @@
      "id": "ex-1",
      "german": "Hätte ich nur auf dich gehört!",
      "meaningFA": "کاش به حرفت گوش داده بودم!",
-     "meaningEN": "If only I had listened to you!"
+     "meaningEN": "If only I had listened to you!",
+     "symbole": [
+      "Hätte=v.w.k2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wenn wir doch nur früher gebucht hätten!",
      "meaningFA": "کاش زودتر رزرو کرده بودیم!",
-     "meaningEN": "If only we had booked earlier!"
+     "meaningEN": "If only we had booked earlier!",
+     "symbole": [
+      "hätten=v.w.k2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wäre ich bloß nicht so müde gewesen!",
      "meaningFA": "کاش این‌قدر خسته نبودم آن روز!",
-     "meaningEN": "If only I hadn’t been so tired!"
+     "meaningEN": "If only I hadn’t been so tired!",
+     "symbole": [
+      "Wäre=v.w.k2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich wünschte, ich hätte nichts gesagt.",
      "meaningFA": "کاش چیزی نگفته بودم.",
-     "meaningEN": "I wish I had not said anything."
+     "meaningEN": "I wish I had not said anything.",
+     "symbole": [
+      "wünschte=v.k.k2",
+      "hätte=v.w.k2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Ich wollte, die Ferien wären länger.",
      "meaningFA": "کاش تعطیلات طولانی‌تر بود.",
-     "meaningEN": "I wish the holidays were longer."
+     "meaningEN": "I wish the holidays were longer.",
+     "symbole": [
+      "wollte=v.w.k2",
+      "wären=v.w.k2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Hätte er mich doch angerufen!",
      "meaningFA": "کاش به من زنگ زده بود!",
-     "meaningEN": "If only he had called me!"
+     "meaningEN": "If only he had called me!",
+     "symbole": [
+      "Hätte=v.w.k2"
+     ]
     }
    ],
    "tables": [
@@ -2239,12 +2589,20 @@
       {
        "de": "**Hätte** ich mehr Geld, würde ich weniger arbeiten.",
        "fa": "اگر پول بیشتری داشتم، کمتر کار می‌کردم.",
-       "en": "If I had more money, I would work less."
+       "en": "If I had more money, I would work less.",
+       "symbole": [
+        "Hätte=v.w.k2",
+        "würde=v.w.k2"
+       ]
       },
       {
        "de": "**Wäre** er hier, könnten wir anfangen.",
        "fa": "اگر او اینجا بود، می‌توانستیم شروع کنیم.",
-       "en": "If he were here, we could start."
+       "en": "If he were here, we could start.",
+       "symbole": [
+        "Wäre=v.w.k2",
+        "könnten=v.w.k2"
+       ]
       },
       {
        "de": "Wenn hätte ich mehr Geld, würde ich weniger arbeiten.",
@@ -2280,6 +2638,10 @@
          "fa": "امروز",
          "en": "today"
         }
+       ],
+       "symbole": [
+        "hätte=v.w.k2",
+        "wäre=v.w.k2"
        ]
       }
      ]
@@ -2298,17 +2660,26 @@
       {
        "de": "Ich war krank, **sonst wäre** ich gekommen.",
        "fa": "مریض بودم، وگرنه می‌آمدم.",
-       "en": "I was ill, otherwise I would have come."
+       "en": "I was ill, otherwise I would have come.",
+       "symbole": [
+        "wäre=v.w.k2"
+       ]
       },
       {
        "de": "**Ohne dich hätte** ich das nicht geschafft.",
        "fa": "بدون تو از پسش برنمی‌آمدم.",
-       "en": "I would not have managed that without you."
+       "en": "I would not have managed that without you.",
+       "symbole": [
+        "hätte=v.w.k2"
+       ]
       },
       {
        "de": "**Fast hätte** ich den Zug verpasst.",
        "fa": "نزدیک بود قطار را از دست بدهم.",
-       "en": "I almost missed the train."
+       "en": "I almost missed the train.",
+       "symbole": [
+        "hätte=v.w.k2"
+       ]
       }
      ]
     }
@@ -2318,37 +2689,57 @@
      "id": "ex-1",
      "german": "Wäre ich nicht so müde, würde ich noch mitkommen.",
      "meaningFA": "اگر این‌قدر خسته نبودم، من هم می‌آمدم.",
-     "meaningEN": "If I weren’t so tired, I would come along."
+     "meaningEN": "If I weren’t so tired, I would come along.",
+     "symbole": [
+      "Wäre=v.w.k2",
+      "würde=v.w.k2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Hätten wir früher gefragt, wüssten wir jetzt mehr.",
      "meaningFA": "اگر زودتر پرسیده بودیم، الان بیشتر می‌دانستیم.",
-     "meaningEN": "If we had asked earlier, we would know more now."
+     "meaningEN": "If we had asked earlier, we would know more now.",
+     "symbole": [
+      "Hätten=v.w.k2",
+      "wüssten=v.w.k2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Beinahe wäre ich gestürzt.",
      "meaningFA": "نزدیک بود بیفتم.",
-     "meaningEN": "I nearly fell."
+     "meaningEN": "I nearly fell.",
+     "symbole": [
+      "wäre=v.w.k2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ohne deine Hilfe hätte es viel länger gedauert.",
      "meaningFA": "بدون کمک تو خیلی بیشتر طول می‌کشید.",
-     "meaningEN": "It would have taken much longer without your help."
+     "meaningEN": "It would have taken much longer without your help.",
+     "symbole": [
+      "hätte=v.w.k2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Ich hatte keinen Schlüssel, sonst hätte ich aufgesperrt.",
      "meaningFA": "کلید نداشتم، وگرنه در را باز می‌کردم.",
-     "meaningEN": "I had no key, otherwise I would have unlocked the door."
+     "meaningEN": "I had no key, otherwise I would have unlocked the door.",
+     "symbole": [
+      "hätte=v.w.k2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wenn du gefrühstückt hättest, hättest du jetzt keinen Hunger.",
      "meaningFA": "اگر صبحانه خورده بودی، الان گرسنه نبودی.",
-     "meaningEN": "If you had had breakfast, you would not be hungry now."
+     "meaningEN": "If you had had breakfast, you would not be hungry now.",
+     "symbole": [
+      "hättest=v.w.k2"
+     ]
     }
    ],
    "tables": [
@@ -2437,7 +2828,10 @@
       {
        "de": "Mit mehr Geld **würde** die Schule **renoviert**.",
        "fa": "اگر پول بیشتری بود، مدرسه بازسازی می‌شد.",
-       "en": "With more money the school would be renovated."
+       "en": "With more money the school would be renovated.",
+       "symbole": [
+        "würde=v.w.k2"
+       ]
       }
      ]
     },
@@ -2455,7 +2849,10 @@
       {
        "de": "Ohne den Zeugen **wäre** der Täter nie **gefunden worden**.",
        "fa": "بدون شاهد، مجرم هیچ‌وقت پیدا نمی‌شد.",
-       "en": "Without the witness the culprit would never have been found."
+       "en": "Without the witness the culprit would never have been found.",
+       "symbole": [
+        "wäre=v.w.k2"
+       ]
       },
       {
        "de": "Ohne den Zeugen hätte der Täter nie gefunden worden.",
@@ -2479,7 +2876,10 @@
       {
        "de": "Das Dach **müsste repariert werden**.",
        "fa": "سقف باید تعمیر شود.",
-       "en": "The roof really ought to be repaired."
+       "en": "The roof really ought to be repaired.",
+       "symbole": [
+        "müsste=v.w.k2"
+       ]
       },
       {
        "fa": "گذشته؛ این بار با hätte:",
@@ -2495,6 +2895,9 @@
          "fa": "ولی تعمیر نشد",
          "en": "but it was not"
         }
+       ],
+       "symbole": [
+        "hätte=v.w.k2"
        ]
       }
      ]
@@ -2505,37 +2908,56 @@
      "id": "ex-1",
      "german": "Ohne Voranmeldung würde man nicht behandelt.",
      "meaningFA": "بدون وقت قبلی درمان نمی‌شدی.",
-     "meaningEN": "Without an appointment you would not be treated."
+     "meaningEN": "Without an appointment you would not be treated.",
+     "symbole": [
+      "würde=v.w.k2"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Beinahe wäre ich von einem Auto angefahren worden.",
      "meaningFA": "نزدیک بود ماشینی به من بزند.",
-     "meaningEN": "I was nearly hit by a car."
+     "meaningEN": "I was nearly hit by a car.",
+     "symbole": [
+      "wäre=v.w.k2"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Der Termin könnte auf Montag verschoben werden.",
      "meaningFA": "می‌شود قرار را به دوشنبه انداخت.",
-     "meaningEN": "The appointment could be moved to Monday."
+     "meaningEN": "The appointment could be moved to Monday.",
+     "symbole": [
+      "könnte=v.w.k2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Du hättest vorher gefragt werden müssen.",
      "meaningFA": "باید از قبل از تو می‌پرسیدند.",
-     "meaningEN": "You should have been asked beforehand."
+     "meaningEN": "You should have been asked beforehand.",
+     "symbole": [
+      "hättest=v.w.k2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wäre er früher operiert worden, ginge es ihm heute besser.",
      "meaningFA": "اگر زودتر عمل شده بود، امروز حالش بهتر بود.",
-     "meaningEN": "If he had been operated on earlier, he would be better today."
+     "meaningEN": "If he had been operated on earlier, he would be better today.",
+     "symbole": [
+      "Wäre=v.w.k2",
+      "ginge=v.w.k2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "So ein Fehler dürfte nicht gemacht werden.",
      "meaningFA": "چنین اشتباهی نباید پیش بیاید.",
-     "meaningEN": "Such a mistake should not be made."
+     "meaningEN": "Such a mistake should not be made.",
+     "symbole": [
+      "dürfte=v.w.k2"
+     ]
     }
    ],
    "tables": [
@@ -2632,7 +3054,10 @@
       {
        "de": "Es ist **zu** kalt, **als dass** wir draußen sitzen **könnten**.",
        "fa": "سردتر از آن است که بشود بیرون نشست.",
-       "en": "It is too cold for us to sit outside."
+       "en": "It is too cold for us to sit outside.",
+       "symbole": [
+        "könnten=v.w.k2"
+       ]
       },
       {
        "de": "Es ist zu kalt, als dass wir draußen nicht sitzen könnten.",
@@ -2665,7 +3090,10 @@
       {
        "de": "Er ging, **ohne dass** ich ihn **gesehen hätte**.",
        "fa": "رفت، بدون اینکه من او را ببینم.",
-       "en": "He left without my having seen him."
+       "en": "He left without my having seen him.",
+       "symbole": [
+        "hätte=v.w.k2"
+       ]
       },
       {
        "fa": "یک جواب ثابت:",
@@ -2674,7 +3102,10 @@
       {
        "de": "**Nicht dass** ich **wüsste**.",
        "fa": "تا جایی که می‌دانم نه.",
-       "en": "Not that I know of."
+       "en": "Not that I know of.",
+       "symbole": [
+        "wüsste=v.w.k2"
+       ]
       }
      ]
     }
@@ -2696,25 +3127,37 @@
      "id": "ex-3",
      "german": "Der Koffer ist zu schwer, als dass ein Kind ihn tragen könnte.",
      "meaningFA": "چمدان سنگین‌تر از آن است که بچه‌ای بتواند ببرد.",
-     "meaningEN": "The suitcase is too heavy for a child to carry."
+     "meaningEN": "The suitcase is too heavy for a child to carry.",
+     "symbole": [
+      "könnte=v.w.k2"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sie half uns, ohne dass wir sie darum gebeten hätten.",
      "meaningFA": "بدون اینکه از او خواسته باشیم کمکمان کرد.",
-     "meaningEN": "She helped us without our having asked her."
+     "meaningEN": "She helped us without our having asked her.",
+     "symbole": [
+      "hätten=v.w.k2"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Er ist zu klug, als dass er darauf hereinfallen würde.",
      "meaningFA": "باهوش‌تر از آن است که گول این را بخورد.",
-     "meaningEN": "He is too clever to fall for that."
+     "meaningEN": "He is too clever to fall for that.",
+     "symbole": [
+      "würde=v.w.k2"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Es gibt nichts, was ich lieber täte.",
      "meaningFA": "هیچ کاری نیست که بیشتر از این دوست داشته باشم.",
-     "meaningEN": "There is nothing I would rather do."
+     "meaningEN": "There is nothing I would rather do.",
+     "symbole": [
+      "täte=v.w.k2"
+     ]
     }
    ],
    "tables": [
@@ -2802,12 +3245,18 @@
       {
        "de": "Es **lebe** das Brautpaar!",
        "fa": "زنده باد عروس و داماد!",
-       "en": "Long live the bride and groom!"
+       "en": "Long live the bride and groom!",
+       "symbole": [
+        "lebe=v.k.k1"
+       ]
       },
       {
        "de": "Er **ruhe** in Frieden.",
        "fa": "روحش شاد.",
-       "en": "May he rest in peace."
+       "en": "May he rest in peace.",
+       "symbole": [
+        "ruhe=v.k.k1"
+       ]
       },
       {
        "fa": "دستور پخت به سبک قدیمی:",
@@ -2816,7 +3265,10 @@
       {
        "de": "Man **nehme** drei Eier und etwas Mehl.",
        "fa": "سه تخم‌مرغ و کمی آرد بردارید.",
-       "en": "Take three eggs and some flour."
+       "en": "Take three eggs and some flour.",
+       "symbole": [
+        "nehme=v.w.k1"
+       ]
       },
       {
        "fa": "پیشنهاد با wir:",
@@ -2825,7 +3277,10 @@
       {
        "de": "**Seien** wir ehrlich.",
        "fa": "بیایید روراست باشیم.",
-       "en": "Let’s be honest."
+       "en": "Let’s be honest.",
+       "symbole": [
+        "Seien=v.w.k1"
+       ]
       }
      ]
     },
@@ -2872,12 +3327,18 @@
       {
        "de": "**Wie dem auch sei**, wir müssen jetzt los.",
        "fa": "به هر حال، دیگر باید برویم.",
-       "en": "Be that as it may, we have to go now."
+       "en": "Be that as it may, we have to go now.",
+       "symbole": [
+        "sei=v.w.k1"
+       ]
       },
       {
        "de": "Ich komme mit, **es sei denn**, es regnet.",
        "fa": "می‌آیم، مگر اینکه باران ببارد.",
-       "en": "I’ll come along unless it rains."
+       "en": "I’ll come along unless it rains.",
+       "symbole": [
+        "sei=v.w.k1"
+       ]
       }
      ]
     },
@@ -2895,12 +3356,18 @@
       {
        "de": "Hier **sei** nur ein Beispiel **genannt**.",
        "fa": "اینجا فقط یک مثال ذکر می‌شود.",
-       "en": "Let just one example be mentioned here."
+       "en": "Let just one example be mentioned here.",
+       "symbole": [
+        "sei=v.w.k1"
+       ]
       },
       {
        "de": "Gegeben **sei** ein Dreieck.",
        "fa": "یک مثلث را در نظر بگیرید.",
-       "en": "Let a triangle be given."
+       "en": "Let a triangle be given.",
+       "symbole": [
+        "sei=v.w.k1"
+       ]
       }
      ]
     },
@@ -2937,6 +3404,9 @@
          "fa": "فقط نقل، بی‌طرف",
          "en": "just reporting, neutral"
         }
+       ],
+       "symbole": [
+        "sei=v.w.k1"
        ]
       },
       {
@@ -2959,37 +3429,56 @@
      "id": "ex-1",
      "german": "Möge das neue Jahr dir Glück bringen!",
      "meaningFA": "امیدوارم سال نو برایت خوشبختی بیاورد!",
-     "meaningEN": "May the new year bring you happiness!"
+     "meaningEN": "May the new year bring you happiness!",
+     "symbole": [
+      "Möge=v.w.k1"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Gott sei Dank ist niemand verletzt.",
      "meaningFA": "خدا را شکر کسی زخمی نشده است.",
-     "meaningEN": "Thank God nobody is hurt."
+     "meaningEN": "Thank God nobody is hurt.",
+     "symbole": [
+      "sei=v.w.k1"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Sie will gewinnen, koste es, was es wolle.",
      "meaningFA": "می‌خواهد به هر قیمتی برنده شود.",
-     "meaningEN": "She wants to win, whatever the cost."
+     "meaningEN": "She wants to win, whatever the cost.",
+     "symbole": [
+      "koste=v.k.k1",
+      "wolle=v.w.k1"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Es sei darauf hingewiesen, dass die Zahlen alt sind.",
      "meaningFA": "لازم به یادآوری است که این عددها قدیمی‌اند.",
-     "meaningEN": "It should be noted that the figures are old."
+     "meaningEN": "It should be noted that the figures are old.",
+     "symbole": [
+      "sei=v.w.k1"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Er hilft jedem, sei es bei Tag oder bei Nacht.",
      "meaningFA": "به همه کمک می‌کند، چه روز چه شب.",
-     "meaningEN": "He helps everyone, be it by day or by night."
+     "meaningEN": "He helps everyone, be it by day or by night.",
+     "symbole": [
+      "sei=v.w.k1"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Man lasse den Teig eine Stunde ruhen.",
      "meaningFA": "خمیر را یک ساعت استراحت بدهید.",
-     "meaningEN": "Let the dough rest for an hour."
+     "meaningEN": "Let the dough rest for an hour.",
+     "symbole": [
+      "lasse=v.w.k1"
+     ]
     }
    ],
    "tables": [
@@ -3076,6 +3565,9 @@
      "fa": "«würde» + مصدر Konjunktiv II را بیان می‌کند.",
      "en": "'würde' + infinitive expresses the Konjunktiv II."
     }
+   ],
+   "symbole": [
+    "würde=v.w.k2"
    ]
   },
   {
@@ -3100,6 +3592,9 @@
      "fa": "Konjunktiv II فعل «sein» برای «du»، «wärst» است.",
      "en": "The Konjunktiv II of 'sein' for 'du' is 'wärst'."
     }
+   ],
+   "symbole": [
+    "Wärst=v.w.k2"
    ]
   },
   {
@@ -3123,6 +3618,9 @@
      "fa": "«könntest» مؤدبانه‌تر از «kannst» به‌نظر می‌رسد.",
      "en": "'könntest' sounds more polite than 'kannst'."
     }
+   ],
+   "symbole": [
+    "Könntest=v.w.k2"
    ]
   },
   {
@@ -3185,6 +3683,9 @@
      "fa": "جای من بودی، چه کار می‌کردی؟",
      "en": "What would you do in my place?"
     }
+   ],
+   "symbole": [
+    "würdest=v.w.k2"
    ]
   },
   {
@@ -3210,6 +3711,9 @@
      "fa": "چند روز تعطیلی، واقعاً عالی می‌شد!",
      "en": "A few days off, that would be really great!"
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -3235,6 +3739,9 @@
      "fa": "ما ترجیح می‌دادیم در باغ بنشینیم.",
      "en": "We would rather sit in the garden."
     }
+   ],
+   "symbole": [
+    "würden=v.w.k2"
    ]
   },
   {
@@ -3264,6 +3771,9 @@
      "fa": "دوست دارم زبان تازه‌ای یاد بگیرم.",
      "en": "I would like to learn a new language."
     }
+   ],
+   "symbole": [
+    "würde=v.w.k2"
    ]
   },
   {
@@ -3289,6 +3799,9 @@
      "fa": "Konjunktiv II گذشته: «hätte» + Partizip II/مصدر.",
      "en": "Past Konjunktiv II: 'hätte' + Partizip II/infinitive."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -3312,6 +3825,10 @@
      "fa": "هر دو بخش در Konjunktiv II گذشته می‌آیند.",
      "en": "Both clauses are in the past Konjunktiv II."
     }
+   ],
+   "symbole": [
+    "wären=v.w.k2",
+    "hätten=v.w.k2"
    ]
   },
   {
@@ -3336,6 +3853,9 @@
      "fa": "Konjunktiv II گذشته برای «ich»، «hätte» است.",
      "en": "The past Konjunktiv II for 'ich' is 'hätte'."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -3362,6 +3882,9 @@
      "fa": "در افعال وجهی در Konjunktiv II Perfekt، مصدر در انتها می‌آید.",
      "en": "With modal verbs in the past Konjunktiv II, the infinitive goes at the end."
     }
+   ],
+   "symbole": [
+    "hätten=v.w.k2"
    ]
   },
   {
@@ -3388,6 +3911,9 @@
      "fa": "اگر ترافیک نبود، سر وقت می‌رسیدیم.",
      "en": "Without the traffic jam we would have arrived on time."
     }
+   ],
+   "symbole": [
+    "wären=v.w.k2"
    ]
   },
   {
@@ -3413,6 +3939,10 @@
      "fa": "اگر باران نباریده بود، به کوه‌پیمایی می‌رفتیم.",
      "en": "If it hadn’t rained, we would have gone hiking."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2",
+    "wären=v.w.k2"
    ]
   },
   {
@@ -3437,6 +3967,9 @@
      "fa": "اگر تو را دیده بودم، سلام می‌کردم.",
      "en": "If I had seen you, I would have said hello."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -3498,6 +4031,9 @@
      "fa": "«Könnten» شکل مؤدبانهٔ Konjunktiv II است.",
      "en": "'Könnten' is the polite Konjunktiv II form."
     }
+   ],
+   "symbole": [
+    "Könnten=v.w.k2"
    ]
   },
   {
@@ -3522,6 +4058,9 @@
      "fa": "«Dürfte» مؤدبانه‌تر از «Darf» است.",
      "en": "'Dürfte' sounds more polite than 'Darf'."
     }
+   ],
+   "symbole": [
+    "Dürfte=v.w.k2"
    ]
   },
   {
@@ -3545,6 +4084,9 @@
      "fa": "«würden» + مصدر شکل مؤدبانهٔ درخواست است.",
      "en": "'würden' + infinitive is a polite request form."
     }
+   ],
+   "symbole": [
+    "Würden=v.w.k2"
    ]
   },
   {
@@ -3602,6 +4144,9 @@
      "fa": "یک تکه کیک می‌خواستم.",
      "en": "I'd like a piece of cake."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -3627,6 +4172,9 @@
      "fa": "می‌شود لطفاً در را برایم نگه دارید؟",
      "en": "Would you hold the door for me, please?"
     }
+   ],
+   "symbole": [
+    "Würden=v.w.k2"
    ]
   },
   {
@@ -3651,6 +4199,9 @@
      "fa": "می‌شود تکرارش کنید؟",
      "en": "Could you repeat that?"
     }
+   ],
+   "symbole": [
+    "Könnten=v.w.k2"
    ]
   },
   {
@@ -3679,6 +4230,9 @@
      "fa": "اجازه هست یک لحظه چیزی بپرسم؟",
      "en": "May I ask you something quickly?"
     }
+   ],
+   "symbole": [
+    "Dürfte=v.w.k2"
    ]
   },
   {
@@ -3704,6 +4258,9 @@
      "fa": "جملات آرزویی با «wenn ... nur» از Konjunktiv II استفاده می‌کنند.",
      "en": "Wish sentences with 'wenn ... nur' use the Konjunktiv II."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -3727,6 +4284,10 @@
      "fa": "«Ich wünschte» + Konjunktiv II آرزوی برآورده‌نشده را بیان می‌کند.",
      "en": "'Ich wünschte' + Konjunktiv II expresses an unfulfilled wish."
     }
+   ],
+   "symbole": [
+    "wünschte=v.k.k2",
+    "könnte=v.w.k2"
    ]
   },
   {
@@ -3751,6 +4312,9 @@
      "fa": "جملات آرزویی اغلب با Konjunktiv II بدون «wenn» شروع می‌شوند.",
      "en": "Wish sentences often start with the Konjunktiv II without 'wenn'."
     }
+   ],
+   "symbole": [
+    "Wäre=v.w.k2"
    ]
   },
   {
@@ -3777,6 +4341,9 @@
      "fa": "در جملات آرزویی بدون «wenn»، فعل در ابتدای جمله می‌آید.",
      "en": "In wish sentences without 'wenn', the verb goes at the start."
     }
+   ],
+   "symbole": [
+    "Hätten=v.w.k2"
    ]
   },
   {
@@ -3802,6 +4369,9 @@
      "fa": "کاش می‌توانستم بهتر بخوابم!",
      "en": "If only I could sleep better!"
     }
+   ],
+   "symbole": [
+    "könnte=v.w.k2"
    ]
   },
   {
@@ -3828,6 +4398,10 @@
      "fa": "کاش وقت بیشتری داشتید.",
      "en": "I wish you had more time."
     }
+   ],
+   "symbole": [
+    "wünschte=v.k.k2",
+    "hättet=v.w.k2"
    ]
   },
   {
@@ -3852,6 +4426,9 @@
      "fa": "کاش او اینجا بود!",
      "en": "If only he were here!"
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -3913,6 +4490,10 @@
      "fa": "جملهٔ شرطی غیرواقعی حال: «wenn» + Konjunktiv II.",
      "en": "Present unreal conditional: 'wenn' + Konjunktiv II."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2",
+    "würde=v.w.k2"
    ]
   },
   {
@@ -3936,6 +4517,10 @@
      "fa": "ساختار کلاسیک: «Wenn ich ... wäre, würde ich ...».",
      "en": "Classic structure: 'Wenn ich ... wäre, würde ich ...'."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2",
+    "würde=v.w.k2"
    ]
   },
   {
@@ -3960,6 +4545,10 @@
      "fa": "جملهٔ شرطی غیرواقعی گذشته: «hätten» + Partizip II.",
      "en": "Past unreal conditional: 'hätten' + Partizip II."
     }
+   ],
+   "symbole": [
+    "hätten=v.w.k2",
+    "wären=v.w.k2"
    ]
   },
   {
@@ -4017,6 +4606,10 @@
      "fa": "اگر مریض نبودم، می‌آمدم.",
      "en": "If I weren’t ill, I would come along."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2",
+    "würde=v.w.k2"
    ]
   },
   {
@@ -4043,6 +4636,10 @@
      "fa": "اگر هوا بهتر بود، بیرون غذا می‌خوردیم.",
      "en": "If the weather were better, we would eat outside."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2",
+    "würden=v.w.k2"
    ]
   },
   {
@@ -4067,6 +4664,10 @@
      "fa": "اگر ماشین داشتم، به دریا می‌رفتم.",
      "en": "If I had a car, I would drive to the sea."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2",
+    "würde=v.w.k2"
    ]
   },
   {
@@ -4098,6 +4699,10 @@
      "fa": "اگر وقت بیشتری داشتم، کمکت می‌کردم.",
      "en": "I would help you if I had more time."
     }
+   ],
+   "symbole": [
+    "würde=v.w.k2",
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -4123,6 +4728,9 @@
      "fa": "«als ob» + Konjunktiv II حدسی غیرواقعی را بیان می‌کند.",
      "en": "'als ob' + Konjunktiv II expresses an unreal assumption."
     }
+   ],
+   "symbole": [
+    "wüsste=v.w.k2"
    ]
   },
   {
@@ -4146,6 +4754,9 @@
      "fa": "در «als» (بدون «ob»)، فعل بلافاصله بعد از «als» می‌آید.",
      "en": "With 'als' (without 'ob'), the verb comes directly after 'als'."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -4170,6 +4781,9 @@
      "fa": "Konjunktiv II گذشته بعد از «als»: «hätte» + Partizip II.",
      "en": "Past Konjunktiv II after 'als': 'hätte' + Partizip II."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -4199,6 +4813,9 @@
      "fa": "بعد از «als»، بلافاصله فعل صرف‌شده در Konjunktiv II می‌آید.",
      "en": "After 'als', the conjugated verb in Konjunktiv II comes directly."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -4225,6 +4842,9 @@
      "fa": "طوری به نظر می‌رسی که انگار روح دیده‌ای.",
      "en": "You look as if you had seen a ghost."
     }
+   ],
+   "symbole": [
+    "hättest=v.w.k2"
    ]
   },
   {
@@ -4250,6 +4870,9 @@
      "fa": "انگار کسی دارد گریه می‌کند.",
      "en": "It sounds as if someone were crying."
     }
+   ],
+   "symbole": [
+    "würde=v.w.k2"
    ]
   },
   {
@@ -4274,6 +4897,9 @@
      "fa": "طوری رفتار می‌کند که انگار رئیس من است.",
      "en": "She behaves as if she were my boss."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -4335,6 +4961,9 @@
      "fa": "Konjunktiv I برای نقل قول غیرمستقیم: «sei».",
      "en": "Konjunktiv I for reported speech: 'sei'."
     }
+   ],
+   "symbole": [
+    "sei=v.w.k1"
    ]
   },
   {
@@ -4358,6 +4987,9 @@
      "fa": "Konjunktiv I فعل «werden» برای «er»، «werde» است.",
      "en": "The Konjunktiv I of 'werden' for 'er' is 'werde'."
     }
+   ],
+   "symbole": [
+    "werde=v.w.k1"
    ]
   },
   {
@@ -4382,6 +5014,9 @@
      "fa": "Konjunktiv I فعل «haben» برای «sie» (مفرد)، «habe» است.",
      "en": "The Konjunktiv I of 'haben' for 'sie' (singular) is 'habe'."
     }
+   ],
+   "symbole": [
+    "habe=v.w.k1"
    ]
   },
   {
@@ -4440,6 +5075,9 @@
      "fa": "گفت دیروز مریض بوده است.",
      "en": "He said he had been ill yesterday."
     }
+   ],
+   "symbole": [
+    "sei=v.w.k1"
    ]
   },
   {
@@ -4465,6 +5103,9 @@
      "fa": "معلم از او پرسید همه چیز را فهمیده یا نه.",
      "en": "The teacher asked him whether he had understood everything."
     }
+   ],
+   "symbole": [
+    "habe=v.w.k1"
    ]
   },
   {
@@ -4489,6 +5130,9 @@
      "fa": "گفت دیر رسیده است.",
      "en": "He said he had come too late."
     }
+   ],
+   "symbole": [
+    "sei=v.w.k1"
    ]
   },
   {
@@ -4519,6 +5163,9 @@
      "fa": "خانم دکتر گفت در رختخواب بماند.",
      "en": "The doctor said he should stay in bed."
     }
+   ],
+   "symbole": [
+    "solle=v.w.k1"
    ]
   },
   {
@@ -4545,6 +5192,10 @@
      "fa": "اگر می‌دانستم، بهت می‌گفتم.",
      "en": "If I knew that, I would tell you."
     }
+   ],
+   "symbole": [
+    "wüsste=v.w.k2",
+    "würde=v.w.k2"
    ]
   },
   {
@@ -4571,6 +5222,10 @@
      "fa": "اگر اینجا نانوایی بود، لازم نبود این‌قدر دور بروم.",
      "en": "If there were a baker here, I would not have to drive so far."
     }
+   ],
+   "symbole": [
+    "Gäbe=v.w.k2",
+    "müsste=v.w.k2"
    ]
   },
   {
@@ -4621,6 +5276,9 @@
      "fa": "جمعه متأسفانه نمی‌شد.",
      "en": "Friday would not work, unfortunately."
     }
+   ],
+   "symbole": [
+    "ginge=v.w.k2"
    ]
   },
   {
@@ -4645,6 +5303,9 @@
      "fa": "او فقط کمی می‌ماند.",
      "en": "He would only stay a short time."
     }
+   ],
+   "symbole": [
+    "bliebe=v.w.k2"
    ]
   },
   {
@@ -4669,6 +5330,9 @@
      "fa": "به نظرم خوب می‌شد.",
      "en": "I would like that."
     }
+   ],
+   "symbole": [
+    "fände=v.w.k2"
    ]
   },
   {
@@ -4734,6 +5398,9 @@
      "fa": "چه خوب می‌شد اگر همه‌تان می‌آمدید.",
      "en": "It would be nice if you all came."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -4760,6 +5427,9 @@
      "fa": "کاش بیشتر درس خوانده بودم!",
      "en": "If only I had studied more!"
     }
+   ],
+   "symbole": [
+    "Hätte=v.w.k2"
    ]
   },
   {
@@ -4786,6 +5456,9 @@
      "fa": "کاش سر وقت راه افتاده بود!",
      "en": "If only she had set off on time!"
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -4811,6 +5484,10 @@
      "fa": "کاش حقیقت را به او گفته بودم.",
      "en": "I wish I had told her the truth."
     }
+   ],
+   "symbole": [
+    "wünschte=v.k.k2",
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -4836,6 +5513,9 @@
      "fa": "بیشتر دوست داشتم دیرتر غذا بخوریم.",
      "en": "I would prefer it if we ate later."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -4860,6 +5540,9 @@
      "fa": "کاش دیر نیامده بودم!",
      "en": "If only I hadn’t come too late!"
     }
+   ],
+   "symbole": [
+    "Wäre=v.w.k2"
    ]
   },
   {
@@ -4884,6 +5567,9 @@
      "fa": "کاش پرسیده بودیم!",
      "en": "If only we had asked!"
     }
+   ],
+   "symbole": [
+    "Hätten=v.w.k2"
    ]
   },
   {
@@ -4949,6 +5635,9 @@
      "fa": "کاش این را زودتر می‌دانستم!",
      "en": "If only I had known that earlier!"
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -4975,6 +5664,10 @@
      "fa": "اگر جای تو بودم، صبر می‌کردم.",
      "en": "If I were in your place, I would wait."
     }
+   ],
+   "symbole": [
+    "Wäre=v.w.k2",
+    "würde=v.w.k2"
    ]
   },
   {
@@ -5001,6 +5694,9 @@
      "fa": "اگر زودتر خوابیده بودی، الان این‌قدر خسته نبودی.",
      "en": "If you had gone to bed earlier, you would not be so tired now."
     }
+   ],
+   "symbole": [
+    "wärst=v.w.k2"
    ]
   },
   {
@@ -5026,6 +5722,9 @@
      "fa": "نزدیک بود قرار را فراموش کنم.",
      "en": "I almost forgot the appointment."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -5051,6 +5750,9 @@
      "fa": "مجبور بود کار کند، وگرنه می‌آمد.",
      "en": "He had to work, otherwise he would have come along."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -5075,6 +5777,10 @@
      "fa": "اگر اتاق بزرگ‌تر بود، می‌گرفتمش.",
      "en": "If the room were bigger, I would take it."
     }
+   ],
+   "symbole": [
+    "Wäre=v.w.k2",
+    "würde=v.w.k2"
    ]
   },
   {
@@ -5099,6 +5805,9 @@
      "fa": "نزدیک بود خوابم ببرد.",
      "en": "I almost fell asleep."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -5165,6 +5874,10 @@
      "fa": "اگر این را می‌دانستم، نمی‌آمدم.",
      "en": "If I had known that, I would not have come."
     }
+   ],
+   "symbole": [
+    "Hätte=v.w.k2",
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -5191,6 +5904,9 @@
      "fa": "اگر کلاه ایمنی داشت، زخمی نمی‌شد.",
      "en": "With a helmet he would not have been injured."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -5217,6 +5933,9 @@
      "fa": "نامه باید دیروز فرستاده می‌شد.",
      "en": "The letter should have been sent yesterday."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -5242,6 +5961,9 @@
      "fa": "اگر اتفاقی می‌افتاد، فوراً به پدر و مادر خبر می‌دادند.",
      "en": "If anything happened, the parents would be informed at once."
     }
+   ],
+   "symbole": [
+    "würden=v.w.k2"
    ]
   },
   {
@@ -5267,6 +5989,9 @@
      "fa": "بدون کمک، خانه هیچ‌وقت تمام نمی‌شد.",
      "en": "Without help the house would never have been finished."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -5291,6 +6016,9 @@
      "fa": "نزدیک بود او را نبینند.",
      "en": "He was almost overlooked."
     }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
    ]
   },
   {
@@ -5315,6 +6043,9 @@
      "fa": "می‌شود قرار را عقب انداخت.",
      "en": "The appointment could be postponed."
     }
+   ],
+   "symbole": [
+    "könnte=v.w.k2"
    ]
   },
   {
@@ -5380,6 +6111,9 @@
      "fa": "به‌راحتی می‌شد جلوی این تصادف را گرفت.",
      "en": "The accident could easily have been prevented."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -5432,6 +6166,9 @@
      "fa": "این پیشنهاد بهتر از آن است که بشود ردش کرد.",
      "en": "The offer is too good to refuse."
     }
+   ],
+   "symbole": [
+    "könnte=v.w.k2"
    ]
   },
   {
@@ -5482,6 +6219,9 @@
      "fa": "کسی زنگ زده؟ – تا جایی که می‌دانم نه.",
      "en": "Did anyone call? – Not that I know of."
     }
+   ],
+   "symbole": [
+    "wüsste=v.w.k2"
    ]
   },
   {
@@ -5506,6 +6246,9 @@
      "fa": "آب سردتر از آن است که بشود آب‌تنی کرد.",
      "en": "The water is too cold to swim in."
     }
+   ],
+   "symbole": [
+    "könnte=v.w.k2"
    ]
   },
   {
@@ -5596,6 +6339,9 @@
      "fa": "ناپدید شد، بدون اینکه کسی متوجه چیزی بشود.",
      "en": "He disappeared without anyone noticing anything."
     }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
    ]
   },
   {
@@ -5622,6 +6368,9 @@
      "fa": "زنده باد آزادی!",
      "en": "Long live freedom!"
     }
+   ],
+   "symbole": [
+    "lebe=v.k.k1"
    ]
   },
   {
@@ -5648,6 +6397,9 @@
      "fa": "به هر حال، فردا می‌رویم.",
      "en": "Be that as it may, we are leaving tomorrow."
     }
+   ],
+   "symbole": [
+    "sei=v.w.k1"
    ]
   },
   {
@@ -5673,6 +6425,9 @@
      "fa": "دو تخم‌مرغ و کمی شکر بردارید.",
      "en": "Take two eggs and some sugar."
     }
+   ],
+   "symbole": [
+    "nehme=v.w.k1"
    ]
   },
   {
@@ -5698,6 +6453,9 @@
      "fa": "در خانه می‌مانم، مگر اینکه به من احتیاج داشته باشی.",
      "en": "I’m staying at home unless you need me."
     }
+   ],
+   "symbole": [
+    "sei=v.w.k1"
    ]
   },
   {
@@ -5722,6 +6480,9 @@
      "fa": "اینجا فقط یک مثال ذکر می‌شود.",
      "en": "Let just one example be mentioned here."
     }
+   ],
+   "symbole": [
+    "sei=v.w.k1"
    ]
   },
   {
@@ -5746,6 +6507,9 @@
      "fa": "بیایید روراست باشیم.",
      "en": "Let’s be honest."
     }
+   ],
+   "symbole": [
+    "Seien=v.w.k1"
    ]
   },
   {
@@ -5813,6 +6577,9 @@
      "fa": "می‌آید، مگر اینکه مریض باشد.",
      "en": "She is coming along unless she is ill."
     }
+   ],
+   "symbole": [
+    "sei=v.w.k1"
    ]
   }
  ]

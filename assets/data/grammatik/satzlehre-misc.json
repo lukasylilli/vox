@@ -520,6 +520,9 @@
          "fa": "فاعل. Wer? چه کسی؟",
          "en": "subject. Wer? Who?"
         }
+       ],
+       "symbole": [
+        "Der Hund=mNan"
        ]
       },
       {
@@ -532,6 +535,9 @@
          "fa": "مفعول مستقیم. Wen? چه کسی را؟",
          "en": "direct object. Wen? Whom?"
         }
+       ],
+       "symbole": [
+        "den Hund=mAan"
        ]
       },
       {
@@ -544,6 +550,9 @@
          "fa": "مفعول غیرمستقیم. Wem? به چه کسی؟",
          "en": "indirect object. Wem? To whom?"
         }
+       ],
+       "symbole": [
+        "dem Hund=mDan"
        ]
       },
       {
@@ -556,6 +565,10 @@
          "fa": "مالکیت. Wessen? مال چه کسی؟",
          "en": "possession. Wessen? Whose?"
         }
+       ],
+       "symbole": [
+        "der Ball=mNan",
+        "des Hundes=mGan"
        ]
       }
      ]
@@ -574,7 +587,12 @@
       {
        "de": "**Der Vater** kauft **dem Kind** **einen Ball**.",
        "fa": "پدر برای بچه یک توپ می‌خرد.",
-       "en": "The father buys the child a ball."
+       "en": "The father buys the child a ball.",
+       "symbole": [
+        "Der Vater=mNan",
+        "dem Kind=nDan",
+        "einen Ball=mAun"
+       ]
       },
       {
        "analyse": [
@@ -602,7 +620,10 @@
       {
        "de": "Er spielt mit **dem Ball**.",
        "fa": "او با توپ بازی می‌کند.",
-       "en": "He is playing with the ball."
+       "en": "He is playing with the ball.",
+       "symbole": [
+        "dem Ball=mDan"
+       ]
       }
      ]
     },
@@ -634,12 +655,20 @@
       {
        "de": "Das ist das Auto **des Lehrers**.",
        "fa": "این ماشین معلم است.",
-       "en": "That's the teacher's car."
+       "en": "That's the teacher's car.",
+       "symbole": [
+        "das Auto=nNan",
+        "des Lehrers=mGan"
+       ]
       },
       {
        "de": "Ich lese **den Kindern** eine Geschichte vor.",
        "fa": "برای بچه‌ها قصه می‌خوانم.",
-       "en": "I'm reading the children a story."
+       "en": "I'm reading the children a story.",
+       "symbole": [
+        "den Kindern=pDan",
+        "eine Geschichte=fAun"
+       ]
       }
      ]
     }
@@ -672,25 +701,41 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Der Lehrer=mNan",
+      "den Schülern=pDan",
+      "die Regel=fAan"
      ]
     },
     {
      "id": "ex-2",
      "german": "Das Auto meiner Kollegin ist neu.",
      "meaningFA": "ماشین همکارم جدید است.",
-     "meaningEN": "My colleague's car is new."
+     "meaningEN": "My colleague's car is new.",
+     "symbole": [
+      "Das Auto=nNan",
+      "meiner Kollegin=fGun"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Ich sehe den Hund im Park.",
      "meaningFA": "من سگ را در پارک می‌بینم.",
-     "meaningEN": "I see the dog in the park."
+     "meaningEN": "I see the dog in the park.",
+     "symbole": [
+      "den Hund=mAan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sie gibt ihrem Bruder ein Geschenk.",
      "meaningFA": "او به برادرش یک هدیه می‌دهد.",
-     "meaningEN": "She gives her brother a gift."
+     "meaningEN": "She gives her brother a gift.",
+     "symbole": [
+      "ihrem Bruder=mDun",
+      "ein Geschenk=nAun"
+     ]
     },
     {
      "id": "ex-5",
@@ -702,7 +747,10 @@
      "id": "ex-6",
      "german": "Wir helfen unseren Nachbarn.",
      "meaningFA": "ما به همسایگانمان کمک می‌کنیم.",
-     "meaningEN": "We help our neighbors."
+     "meaningEN": "We help our neighbors.",
+     "symbole": [
+      "unseren Nachbarn=pDun"
+     ]
     }
    ],
    "tables": [
@@ -2247,6 +2295,11 @@
      "fa": "«erklären» + Dativ جمع: «den Schülern».",
      "en": "'erklären' + dative plural: 'den Schülern'."
     }
+   ],
+   "symbole": [
+    "Der Lehrer=mNan",
+    "den Schülern=pDan",
+    "die Regel=fAan"
    ]
   },
   {
@@ -2307,6 +2360,9 @@
      "fa": "«sehen» به Akkusativ نیاز دارد: «den Hund».",
      "en": "'sehen' requires the accusative: 'den Hund'."
     }
+   ],
+   "symbole": [
+    "den Hund=mAan"
    ]
   },
   {
@@ -2355,6 +2411,11 @@
      "fa": "پدر برای بچه یک توپ می‌خرد.",
      "en": "The father buys the child a ball."
     }
+   ],
+   "symbole": [
+    "Der Vater=mNan",
+    "dem Kind=nDan",
+    "einen Ball=mAun"
    ]
   },
   {
@@ -2380,6 +2441,10 @@
      "fa": "این ماشین معلم است.",
      "en": "That's the teacher's car."
     }
+   ],
+   "symbole": [
+    "das Auto=nNan",
+    "des Lehrers=mGan"
    ]
   },
   {
@@ -2408,6 +2473,10 @@
      "fa": "ماشین خواهرم قرمز است.",
      "en": "My sister's car is red."
     }
+   ],
+   "symbole": [
+    "Das Auto=nNan",
+    "meiner Schwester=fGun"
    ]
   },
   {

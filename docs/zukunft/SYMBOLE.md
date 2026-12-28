@@ -26,7 +26,7 @@
 | ۱ | شکل‌های تازه در کد + فهرست کامل + تست + **راهنما: Fragen › راهنمای اپ › راهنمای اشکال** (شکل، نام، منطق، مثال و توضیح، فارسی و انگلیسی) | ✅ 2026-12-28 |
 | ۲ | **همه‌ی کلمه‌های Wortschatz طبق این قاعده‌ها:** آرتیکل der آبی و کوچک · ضمیرها با رنگ درست یا بی‌رنگ · فعل اسم‌شده · صفت اسم‌شده · Partizip اسم‌شده · deshalb و هم‌خانواده · عددها. زدن روی علامت کلمه همان بخش راهنما را باز کند | ✅ 2026-12-28 |
 | ۳ | **دک‌های Auswendiglernen، یکی‌یکی** (۱۴ دک): هر جا به علامت مربوط است چک و اصلاح | ✅ 2026-12-28 |
-| ۴ | **بخش Grammatik:** هر درس موجود که به این قاعده‌ها مربوط است چک و اصلاح | [ ] |
+| ۴ | **بخش Grammatik:** هر درس موجود که به این قاعده‌ها مربوط است چک و اصلاح | ✅ 2026-12-28 |
 | ۵ | نمایش در صفحه‌ی کلمه: زمان‌های فعل، Imperativ، Partizip، Komparativ و Superlativ، صفت صرف‌شده، Kasus | [ ] |
 | ۶ | کارت برای aufs، zum و بقیه‌ی «حرف اضافه + آرتیکل» (im، am، ins، ans، beim، vom، zur …) طبق روال کلمه‌ها | [ ] |
 | ۷ | درس‌های گرامر با همین علامت‌ها (بند ۶) | با `GRAMMATIK_GERUEST.md` |
@@ -51,13 +51,13 @@
 - **حرف ربط:** فرورفتگی وسط = دو جمله‌ی برابر (denn) · آخر = فعل به آخر می‌رود (weil) · دو فرورفتگی = دو بخشی (weder … noch) · دایره + خط = Konjunktionaladverb (deshalb).
 - **عدد:** تاس با سه نقطه، برای همه‌ی عددها یکی.
 
-## ۴. فهرست همه‌ی علامت‌ها (۶۶)
+## ۴. فهرست همه‌ی علامت‌ها (۶۸)
 
 | گروه | علامت‌ها |
 |---|---|
 | اسم (۸) | Buch Nominativ · Akkusativ · Dativ · Genitiv · Essen · Gute · Lesende · Verletzte |
 | آرتیکل (۶) | das Nominativ · das Akkusativ · dem · des · ein Nominativ · ein Akkusativ |
-| صفت (۹) | klein · kleiner · kleinsten · kleines Nominativ · kleines Akkusativ · kleinem · kleinen Genitiv · kochendes · gekochtes |
+| صفت (۱۱) | klein · kleiner · kleinsten · kleines Nominativ · kleines Akkusativ · kleinem · kleinen Genitiv · kochendes · gekochtes · spannend · verliebt (دو تای آخر فقط اپ) |
 | ضمیر (۹) | ich · mich · mir · es Nominativ · es Akkusativ · ihm · meins Nominativ · meins Akkusativ · meinem |
 | فعل (۶) | lernen · sprechen · sein · können · abholen · anrufen |
 | شکل فعل (۷) | hast · hattest · habest · hättest · hab! · habend · gehabt |
@@ -66,7 +66,7 @@
 | ربط و Partikel (۴) | denn · weil · deshalb · nicht |
 | فقط اپ (۶) | drei · denken · bezahlen · umfahren · der/die Abgeordnete · weder … noch |
 
-۶۰ تای اول در عکس‌های Lukas هستند (صفحه‌ی Index)، ۶ تای آخر مخصوص اپ.
+۶۰ تا در عکس‌های Lukas هستند (صفحه‌ی Index)، ۸ تا مخصوص اپ: ۶ تای ردیف آخر و spannend / verliebt.
 **فرق با عکس، با تأیید Lukas:** صفت صرف‌شده (تکه‌ی رنگی به‌جای کاملاً پر) · Essen (دایره‌ی خاکستری به‌جای خط سیاه) · عدد (تاس).
 **حذف شد:** لبه‌ی سیاه ضخیم فعل‌های کاملاً بی‌قاعده (تصمیم 2026-12-16)؛ wissen و tun حالا مثل بقیه‌ی بی‌قاعده‌ها موج‌دارند. موج‌ها کمی تیزتر از عکس‌اند، چون در اندازه‌ی فهرست lernen، sprechen و denken زیادی شبیه بودند (تست نشان داد).
 
@@ -80,9 +80,14 @@
 - **deshalb و هم‌خانواده:** کارتشان الان `adverb` است؛ فهرست بسته‌ی قیدهای ربطی (deshalb، trotzdem، außerdem، dann …) و کنترل با کارت.
 - **ضمیر:** جنس از خود کلمه (er، dieser …)؛ بدون جنس ⇒ خالی.
 
+- **صفتی که Partizip است** (Lukas، 2026-12-28: «اره اضافه کن»): مربع خالی با خط عمودی (Partizip I: spannend، wütend؛ ۵۸ کارت) یا مورب (Partizip II: verliebt، interessiert an؛ ۱۷۱ کارت). فقط وقتی کلمه عیناً Partizip یک کارت فعل است؛ استثنا gewohnt (از wohnen نیست).
+
 ## ۶. قاعده برای درس‌های گرامر (Lukas، 2026-12-28)
 
 هر درس درباره‌ی **صفت صرف‌شده، فعل یا صفت یا Partizip اسم‌شده (Essen، Reisende)، deshalb و مانند آن**، زمان‌ها، Komparativ یا Kasus، چه خودمان بسازیم چه موضوعش از Grammatik aktiv بیاید، همین علامت‌ها را در توضیح، مثال و تمرین دارد. علامت از همین کد می‌آید.
+
+**روش (2026-12-28):** کنار هر جمله‌ی آلمانی در `assets/data/grammatik/*.json` (کارت توضیح، مثال، تمرین) فیلد `symbole` هست: فهرست «تکه‌ی جمله=کد»، مثل `den neuen Tisch=mAaen`. فقط نقش دستوری نوشته می‌شود، نه رنگ و شکل؛ رنگ و شکل را کد می‌سازد. الفبای کد بالای `lib/features/grammatik/widgets/satz_symbole.dart` است.
+**درس تازه:** `symbole` از همان اول نوشته می‌شود، فقط برای تکه‌هایی که موضوع درس‌اند؛ نامطمئن ⇒ نوشته نمی‌شود. جمله‌ی غلط علامت ندارد. در تمرین علامت‌ها فقط بعد از جواب دیده می‌شوند، در آزمون هرگز.
 
 ## ۷. الان کجاییم
 
@@ -102,6 +107,10 @@
 | Nomen-Verb-Verbindungen · ÖSD B2 · ÖSD C1 · 1010 · Goethe B2 | عبارت و جمله علامت ندارند (تصمیم 2026-12-06)؛ درست بود |
 
 - قاعده‌ها در `wortgruppen.dart`: `hatUntrennbareVorsilbe` و `istGemischtesVerb`، فقط از Partizip II خود کارت. روی کل Wortschatz هم اثر دارد: ۵۲۳ فعل جدانشدنی و ۱۱۵ فعل gemischt. فیلتر و تمرین «Untrennbar» عوض نشد (هنوز از فیلد `praefix`).
-- ❓ **باز، از Lukas پرسیده شد (2026-12-28):** صفت‌هایی که Partizip هستند (interessiert an، verliebt in؛ در دک Nomen·Verb·Adjektiv حدود ۳۰، در کل حدود ۲۳۰) الان مربع خالی‌اند. مربع خالی با خط‌های Partizip بگیرند؟ این علامت شماره‌ی ۶۷ است.
+- ✅ صفت‌های Partizip: Lukas جواب داد «اره اضافه کن» ⇒ علامت‌های ۶۷ و ۶۸ (بند ۵).
 
-⏭️ **مرحله‌ی ۴:** بخش Grammatik، هر درس موجود که به علامت‌ها مربوط است (بند ۶).
+مرحله‌ی ۴ ✅ (2026-12-28): ۲۲۰ درس Grammatik، ۳٬۹۸۲ جمله (توضیح، مثال، تمرین) علامت دارند؛ لمس علامت ⇒ راهنما. مثال‌هایی که اپ از آن‌ها تمرین می‌سازد، علامت را با خود می‌برند. نگهبان: `test/grammatik_symbole_test.dart` (کد خوانا، تکه در جمله، آرتیکل و Kasus و جنس درست، هر درسِ پوشه‌ی مربوط علامت دارد، جا شدن روی گوشی باریک).
+
+**بی‌علامت، چون موضوعشان علامت ندارد:** Reflexive Verben · Infinitiv mit zu · Satzarten/Fragen · Negation · Attribute/Angaben · Nomen-Verb-Verbindungen · چهار پوشه‌ی Redemittel · درس `pronomen-es-genauer`. فهرست بسته در همان تست.
+
+⏭️ **علامت‌ها فعلاً تمام؛** بعدی `GRAMMATIK_GERUEST.md` مرحله‌ی ۱. مرحله‌های ۵ و ۶ «در زمان مناسب» (بند ۲).

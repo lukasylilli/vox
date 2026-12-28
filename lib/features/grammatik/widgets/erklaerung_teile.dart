@@ -20,6 +20,7 @@ import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/klick_wort_text.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../models/grammatik_lektion.dart';
+import 'satz_symbole.dart';
 
 class ErklaerungTeile extends StatelessWidget {
   const ErklaerungTeile(this.teile, {super.key, this.inKarte = false});
@@ -89,6 +90,7 @@ class SatzKarte extends StatelessWidget {
                     ?.copyWith(color: cs.onSurfaceVariant, height: 1.6),
               ),
             ),
+          SatzSymbole(satz.symbole),
           for (final (i, a) in satz.analyse.indexed)
             Padding(
               padding: EdgeInsets.only(top: i == 0 && satz.istListe ? 0 : 6),

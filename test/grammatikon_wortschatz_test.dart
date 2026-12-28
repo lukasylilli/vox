@@ -65,6 +65,23 @@ void main() {
     expect(_symbol('nomen_angestellte').color, GrammatikonSpec.beideGenera);
   });
 
+  test('Partizip als Adjektiv: Linien im leeren Quadrat', () {
+    final karten = _index.values.where((e) => e['wortart'] == 'adjektiv');
+    String fuellung(String wort) => _symbol(
+            karten.firstWhere((e) => e['wort'] == wort)['id'] as String)
+        .fuellung;
+    for (final w in ['spannend', 'wütend', 'anstrengend']) {
+      expect(fuellung(w), 'streifen_vertikal', reason: w);
+    }
+    for (final w in ['interessiert an', 'verliebt', 'begeistert']) {
+      expect(fuellung(w), 'streifen_diagonal', reason: w);
+    }
+    // Kein Partizip dieser Bedeutung: normales Adjektiv.
+    for (final w in ['gewohnt', 'klein', 'leicht']) {
+      expect(fuellung(w), 'hohl', reason: w);
+    }
+  });
+
   test('deshalb und Verwandte: jede Karte gibt es, je Bedeutung getrennt', () {
     for (final id in konjunktionaladverbKarten) {
       expect(_symbol(id).shape, 'kreis_mit_linie', reason: id);

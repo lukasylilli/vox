@@ -102,6 +102,7 @@ class GrammatikUebung {
     required this.aufgabeEn,
     required this.erklaerungDe,
     this.erklaerung = const [],
+    this.symbole = const [],
     this.satz = '',
     this.optionen = const [],
     this.loesung = '',
@@ -150,6 +151,7 @@ class GrammatikUebung {
       aufgabeEn: text(j['promptEN']),
       erklaerungDe: text(j['explanationAfterAnswerDE']),
       erklaerung: GrammatikTeil.liste(j['erklaerung']),
+      symbole: symboleAusJson(j['symbole']),
     );
 
     switch (art) {
@@ -242,6 +244,7 @@ class GrammatikUebung {
         aufgabeEn: aufgabeEn,
         erklaerungDe: erklaerungDe,
         erklaerung: erklaerung,
+        symbole: symbole,
         satz: satz,
         optionen: optionen,
         loesung: loesung,
@@ -273,6 +276,9 @@ class GrammatikUebung {
   /// docs/REGELN.md 3.12; auf Deutsch hinter dem Knopf).
   final String erklaerungDe;
   final List<GrammatikTeil> erklaerung;
+
+  /// Wortsymbole des gelösten Satzes, erst nach der Antwort gezeigt.
+  final List<String> symbole;
 
   /// multipleChoice/fillBlank: Satz mit `___` · transform: Ausgangssatz.
   final String satz;

@@ -43,6 +43,9 @@
          "fa": "بعد از آرتیکل معین (صرف ضعیف)",
          "en": "after the definite article (weak)"
         }
+       ],
+       "symbole": [
+        "Der neue Tisch=mNaen"
        ]
       },
       {
@@ -55,6 +58,9 @@
          "fa": "بعد از ein، kein، mein (صرف مختلط)",
          "en": "after ein, kein, mein (mixed)"
         }
+       ],
+       "symbole": [
+        "Ein neuer Tisch=mNuen"
        ]
       },
       {
@@ -67,6 +73,9 @@
          "fa": "بدون آرتیکل (صرف قوی)",
          "en": "without an article (strong)"
         }
+       ],
+       "symbole": [
+        "kalten Tee=mAen"
        ]
       },
       {
@@ -76,7 +85,10 @@
       {
        "de": "Der Tisch ist **neu**.",
        "fa": "میز نو است.",
-       "en": "The table is new."
+       "en": "The table is new.",
+       "symbole": [
+        "Der Tisch=mNan"
+       ]
       }
      ]
     },
@@ -94,12 +106,18 @@
       {
        "de": "Mit **dem** kalt**en** Wasser wasche ich mich nicht.",
        "fa": "با آب سرد خودم را نمی‌شویم.",
-       "en": "I don't wash with the cold water."
+       "en": "I don't wash with the cold water.",
+       "symbole": [
+        "dem kalten Wasser=nDaen"
+       ]
       },
       {
        "de": "Mit kalt**em** Wasser wasche ich mich nicht.",
        "fa": "با آب سرد خودم را نمی‌شویم.",
-       "en": "I don't wash with cold water."
+       "en": "I don't wash with cold water.",
+       "symbole": [
+        "kaltem Wasser=nDen"
+       ]
       },
       {
        "fa": "در جمله‌ی دوم آرتیکل نیست، پس صفت خودش -em می‌گیرد.",
@@ -121,17 +139,27 @@
       {
        "de": "Ich fahre mit meiner **kleinen** Schwester.",
        "fa": "با خواهر کوچکم می‌روم.",
-       "en": "I'm going with my little sister."
+       "en": "I'm going with my little sister.",
+       "symbole": [
+        "meiner kleinen Schwester=fDuen"
+       ]
       },
       {
        "de": "Das ist das Auto des **neuen** Chefs.",
        "fa": "این ماشین رئیس تازه است.",
-       "en": "That's the new boss's car."
+       "en": "That's the new boss's car.",
+       "symbole": [
+        "das Auto=nNan",
+        "des neuen Chefs=mGaen"
+       ]
       },
       {
        "de": "Wir helfen den **alten** Leuten.",
        "fa": "به آدم‌های پیر کمک می‌کنیم.",
-       "en": "We help the old people."
+       "en": "We help the old people.",
+       "symbole": [
+        "den alten Leuten=pDaen"
+       ]
       },
       {
        "de": "Ich fahre mit meiner kleine Schwester.",
@@ -154,6 +182,9 @@
        "fa": "نوع ۱: بعد از «der».",
        "en": "Type 1: after 'der'."
       }
+     ],
+     "symbole": [
+      "Der neue Kollege=mNaen"
      ]
     },
     {
@@ -168,6 +199,9 @@
        "fa": "نوع ۲: بعد از «ein».",
        "en": "Type 2: after 'ein'."
       }
+     ],
+     "symbole": [
+      "Ein neuer Kollege=mNuen"
      ]
     },
     {
@@ -182,27 +216,39 @@
        "fa": "نوع ۳: بدون آرتیکل.",
        "en": "Type 3: without an article."
       }
+     ],
+     "symbole": [
+      "Frischer Kaffee=mNen"
      ]
     },
     {
      "id": "ex-4",
      "german": "Ich mag diese schönen Blumen.",
      "meaningFA": "من این گل‌های زیبا را دوست دارم.",
-     "meaningEN": "I like these beautiful flowers."
+     "meaningEN": "I like these beautiful flowers.",
+     "symbole": [
+      "diese schönen Blumen=pAqen"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Mit meinem alten Auto komme ich gut zurecht.",
      "meaningFA": "با ماشین قدیمی‌ام خوب کنار می‌آیم.",
      "meaningFAFluessig": "ماشین قدیمی‌ام کارم را خوب راه می‌اندازد.",
-     "meaningEN": "I get along well with my old car."
+     "meaningEN": "I get along well with my old car.",
+     "symbole": [
+      "meinem alten Auto=nDuen"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Kaltes Wasser hilft bei Kopfschmerzen.",
      "meaningFA": "آب سرد به سردرد کمک می‌کند.",
      "meaningFAFluessig": "آب سرد برای سردرد خوب است.",
-     "meaningEN": "Cold water helps with headaches."
+     "meaningEN": "Cold water helps with headaches.",
+     "symbole": [
+      "Kaltes Wasser=nNen"
+     ]
     }
    ],
    "tables": [
@@ -422,12 +468,18 @@
       {
        "de": "Das ist ein **hoher** Preis.",
        "fa": "این قیمت بالایی است.",
-       "en": "That's a high price."
+       "en": "That's a high price.",
+       "symbole": [
+        "ein hoher Preis=mNuen"
+       ]
       },
       {
        "de": "Er trägt eine **dunkle** Hose.",
        "fa": "شلوار تیره پوشیده است.",
-       "en": "He's wearing dark trousers."
+       "en": "He's wearing dark trousers.",
+       "symbole": [
+        "eine dunkle Hose=fAuen"
+       ]
       },
       {
        "de": "Das ist ein hocher Preis.",
@@ -451,7 +503,10 @@
       {
        "de": "Er hat **viele gute** Ideen.",
        "fa": "فکرهای خوب زیادی دارد.",
-       "en": "He has many good ideas."
+       "en": "He has many good ideas.",
+       "symbole": [
+        "gute Ideen=pAen"
+       ]
       },
       {
        "fa": "گروه دوم مثل آرتیکل است و صفت -en می‌گیرد:",
@@ -460,7 +515,10 @@
       {
        "de": "**Alle guten** Ideen kamen von ihr.",
        "fa": "همه‌ی فکرهای خوب از او بود.",
-       "en": "All the good ideas came from her."
+       "en": "All the good ideas came from her.",
+       "symbole": [
+        "Alle guten Ideen=pNqen"
+       ]
       },
       {
        "de": "Er hat viele guten Ideen.",
@@ -475,7 +533,10 @@
       {
        "de": "Es war ein **langer, heißer** Sommer.",
        "fa": "تابستانی طولانی و داغ بود.",
-       "en": "It was a long, hot summer."
+       "en": "It was a long, hot summer.",
+       "symbole": [
+        "ein langer, heißer Sommer=mNueen"
+       ]
       }
      ]
     },
@@ -520,31 +581,46 @@
      "id": "ex-2",
      "german": "Die hohen Kosten machen uns Sorgen.",
      "meaningFA": "هزینه‌های بالا نگرانمان می‌کند.",
-     "meaningEN": "The high costs worry us."
+     "meaningEN": "The high costs worry us.",
+     "symbole": [
+      "Die hohen Kosten=pNaen"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Einige wichtige Unterlagen fehlen noch.",
      "meaningFA": "چند مدرک مهم هنوز کم است.",
-     "meaningEN": "Some important documents are still missing."
+     "meaningEN": "Some important documents are still missing.",
+     "symbole": [
+      "wichtige Unterlagen=pNen"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich mag keine sauren Äpfel.",
      "meaningFA": "سیب ترش دوست ندارم.",
-     "meaningEN": "I don't like sour apples."
+     "meaningEN": "I don't like sour apples.",
+     "symbole": [
+      "keine sauren Äpfel=pAuen"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Beide jungen Ärztinnen sprechen Persisch.",
      "meaningFA": "هر دو پزشک جوان فارسی حرف می‌زنند.",
-     "meaningEN": "Both young doctors speak Persian."
+     "meaningEN": "Both young doctors speak Persian.",
+     "symbole": [
+      "Beide jungen Ärztinnen=pNqen"
+     ]
     },
     {
      "id": "ex-6",
      "german": "In dunklen Räumen sieht man schlecht.",
      "meaningFA": "در اتاق‌های تاریک آدم خوب نمی‌بیند.",
-     "meaningEN": "It's hard to see in dark rooms."
+     "meaningEN": "It's hard to see in dark rooms.",
+     "symbole": [
+      "dunklen Räumen=pDen"
+     ]
     }
    ],
    "tables": [
@@ -637,12 +713,18 @@
       {
        "de": "Die Suppe ist **heiß**.",
        "fa": "سوپ داغ است.",
-       "en": "The soup is hot."
+       "en": "The soup is hot.",
+       "symbole": [
+        "Die Suppe=fNan"
+       ]
       },
       {
        "de": "Ich mag die **heiße** Suppe.",
        "fa": "سوپ داغ را دوست دارم.",
-       "en": "I like the hot soup."
+       "en": "I like the hot soup.",
+       "symbole": [
+        "die heiße Suppe=fAaen"
+       ]
       },
       {
        "de": "Ich mag die heiß Suppe.",
@@ -666,12 +748,18 @@
       {
        "de": "**Der alte** Mann lacht.",
        "fa": "پیرمرد می‌خندد.",
-       "en": "The old man is laughing."
+       "en": "The old man is laughing.",
+       "symbole": [
+        "Der alte Mann=mNaen"
+       ]
       },
       {
        "de": "**Das kleine** Kind schläft.",
        "fa": "بچه‌ی کوچک خواب است.",
-       "en": "The little child is asleep."
+       "en": "The little child is asleep.",
+       "symbole": [
+        "Das kleine Kind=nNaen"
+       ]
       },
       {
        "fa": "در جمع و بعد از den پایانه -en است:",
@@ -680,12 +768,18 @@
       {
        "de": "**Die kleinen** Kinder schlafen.",
        "fa": "بچه‌های کوچک خواب‌اند.",
-       "en": "The little children are asleep."
+       "en": "The little children are asleep.",
+       "symbole": [
+        "Die kleinen Kinder=pNaen"
+       ]
       },
       {
        "de": "Ich sehe **den alten** Mann.",
        "fa": "پیرمرد را می‌بینم.",
-       "en": "I see the old man."
+       "en": "I see the old man.",
+       "symbole": [
+        "den alten Mann=mAaen"
+       ]
       }
      ]
     },
@@ -703,22 +797,34 @@
       {
        "de": "Das ist **ein guter** Film.",
        "fa": "این فیلم خوبی است.",
-       "en": "This is a good film."
+       "en": "This is a good film.",
+       "symbole": [
+        "ein guter Film=mNuen"
+       ]
       },
       {
        "de": "Das ist **ein gutes** Buch.",
        "fa": "این کتاب خوبی است.",
-       "en": "This is a good book."
+       "en": "This is a good book.",
+       "symbole": [
+        "ein gutes Buch=nNuen"
+       ]
       },
       {
        "de": "Das ist **eine gute** Idee.",
        "fa": "فکر خوبی است.",
-       "en": "That's a good idea."
+       "en": "That's a good idea.",
+       "symbole": [
+        "eine gute Idee=fNuen"
+       ]
       },
       {
        "de": "Ich habe **einen guten** Freund.",
        "fa": "یک دوست خوب دارم.",
-       "en": "I have a good friend."
+       "en": "I have a good friend.",
+       "symbole": [
+        "einen guten Freund=mAuen"
+       ]
       },
       {
        "de": "Das ist ein gute Film.",
@@ -734,37 +840,55 @@
      "id": "ex-1",
      "german": "Wir suchen eine helle Wohnung.",
      "meaningFA": "دنبال یک خانه‌ی روشن هستیم.",
-     "meaningEN": "We are looking for a bright flat."
+     "meaningEN": "We are looking for a bright flat.",
+     "symbole": [
+      "eine helle Wohnung=fAuen"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Der rote Pullover ist schön.",
      "meaningFA": "پلیور قرمز قشنگ است.",
-     "meaningEN": "The red jumper is nice."
+     "meaningEN": "The red jumper is nice.",
+     "symbole": [
+      "Der rote Pullover=mNaen"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Hast du einen schwarzen Stift?",
      "meaningFA": "خودکار مشکی داری؟",
-     "meaningEN": "Do you have a black pen?"
+     "meaningEN": "Do you have a black pen?",
+     "symbole": [
+      "einen schwarzen Stift=mAuen"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sie hat ein altes Fahrrad.",
      "meaningFA": "او یک دوچرخه‌ی قدیمی دارد.",
-     "meaningEN": "She has an old bicycle."
+     "meaningEN": "She has an old bicycle.",
+     "symbole": [
+      "ein altes Fahrrad=nAuen"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Die neuen Nachbarn sind nett.",
      "meaningFA": "همسایه‌های تازه مهربان‌اند.",
-     "meaningEN": "The new neighbours are nice."
+     "meaningEN": "The new neighbours are nice.",
+     "symbole": [
+      "Die neuen Nachbarn=pNaen"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Das ist mein kleiner Bruder.",
      "meaningFA": "این برادر کوچکم است.",
-     "meaningEN": "This is my little brother."
+     "meaningEN": "This is my little brother.",
+     "symbole": [
+      "mein kleiner Bruder=mNuen"
+     ]
     }
    ],
    "tables": [
@@ -864,6 +988,11 @@
          "fa": "سریع‌تر از",
          "en": "faster than"
         }
+       ],
+       "symbole": [
+        "Der Zug=mNan",
+        "schneller=adjektiv_komparativ",
+        "der Bus=mNan"
        ]
       },
       {
@@ -873,12 +1002,19 @@
       {
        "de": "Das Flugzeug ist **am schnellsten**.",
        "fa": "هواپیما از همه سریع‌تر است.",
-       "en": "The plane is the fastest."
+       "en": "The plane is the fastest.",
+       "symbole": [
+        "Das Flugzeug=nNan",
+        "am schnellsten=adjektiv_superlativ"
+       ]
       },
       {
        "de": "Das ist **der schnellste** Zug.",
        "fa": "این سریع‌ترین قطار است.",
-       "en": "This is the fastest train."
+       "en": "This is the fastest train.",
+       "symbole": [
+        "der schnellste Zug=mNaSn"
+       ]
       },
       {
        "fa": "خیلی از صفت‌های یک‌هجایی Umlaut می‌گیرند:",
@@ -914,7 +1050,10 @@
       {
        "de": "Ich bin **älter als** du.",
        "fa": "من از تو بزرگ‌ترم.",
-       "en": "I'm older than you."
+       "en": "I'm older than you.",
+       "symbole": [
+        "älter=adjektiv_komparativ"
+       ]
       },
       {
        "de": "Ich bin **genauso alt wie** du.",
@@ -924,7 +1063,11 @@
       {
        "de": "Der Film ist **nicht so gut wie** das Buch.",
        "fa": "فیلم به خوبی کتاب نیست.",
-       "en": "The film is not as good as the book."
+       "en": "The film is not as good as the book.",
+       "symbole": [
+        "Der Film=mNan",
+        "das Buch=nNan"
+       ]
       },
       {
        "de": "Ich bin älter wie du.",
@@ -967,12 +1110,21 @@
       {
        "de": "Der August ist **am heißesten**.",
        "fa": "ماه اوت از همه گرم‌تر است.",
-       "en": "August is the hottest month."
+       "en": "August is the hottest month.",
+       "symbole": [
+        "Der August=mNan",
+        "am heißesten=adjektiv_superlativ"
+       ]
       },
       {
        "de": "Das Hotel ist **teurer als** die Pension.",
        "fa": "هتل از پانسیون گران‌تر است.",
-       "en": "The hotel is more expensive than the guest house."
+       "en": "The hotel is more expensive than the guest house.",
+       "symbole": [
+        "Das Hotel=nNan",
+        "teurer=adjektiv_komparativ",
+        "die Pension=fNan"
+       ]
       },
       {
        "de": "Das Hotel ist mehr teuer als die Pension.",
@@ -988,40 +1140,60 @@
      "id": "ex-1",
      "german": "Dieses Auto ist schneller als meins.",
      "meaningFA": "این ماشین سریع‌تر از ماشین من است.",
-     "meaningEN": "This car is faster than mine."
+     "meaningEN": "This car is faster than mine.",
+     "symbole": [
+      "Dieses Auto=nNqn",
+      "schneller=adjektiv_komparativ"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Berlin ist größer als München.",
      "meaningFA": "برلین از مونیخ بزرگ‌تر است.",
-     "meaningEN": "Berlin is bigger than Munich."
+     "meaningEN": "Berlin is bigger than Munich.",
+     "symbole": [
+      "größer=adjektiv_komparativ"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Das ist die interessanteste Idee.",
      "meaningFA": "این جالب‌ترین ایده است.",
-     "meaningEN": "That is the most interesting idea."
+     "meaningEN": "That is the most interesting idea.",
+     "symbole": [
+      "die interessanteste Idee=fNaSn"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Er läuft am schnellsten im Team.",
      "meaningFA": "او سریع‌ترین دونده در تیم است.",
      "meaningFAFluessig": "او از همه‌ی تیم سریع‌تر می‌دود.",
-     "meaningEN": "He runs the fastest in the team."
+     "meaningEN": "He runs the fastest in the team.",
+     "symbole": [
+      "am schnellsten=adjektiv_superlativ"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Diese Übung ist genauso schwer wie die letzte.",
      "meaningFA": "این تمرین دقیقاً به همان اندازهٔ تمرین قبلی سخت است.",
      "meaningFAFluessig": "این تمرین به سختی تمرین قبلی است.",
-     "meaningEN": "This exercise is just as hard as the last one."
+     "meaningEN": "This exercise is just as hard as the last one.",
+     "symbole": [
+      "Diese Übung=fNqn"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Das war der beste Tag meines Lebens.",
      "meaningFA": "آن بهترین روز زندگی من بود.",
      "meaningFAFluessig": "بهترین روز زندگی‌ام بود.",
-     "meaningEN": "That was the best day of my life."
+     "meaningEN": "That was the best day of my life.",
+     "symbole": [
+      "der beste Tag=mNaSn",
+      "meines Lebens=nGun"
+     ]
     }
    ],
    "tables": [
@@ -1109,17 +1281,26 @@
       {
        "de": "Wir brauchen ein **größeres** Zimmer.",
        "fa": "اتاق بزرگ‌تری لازم داریم.",
-       "en": "We need a bigger room."
+       "en": "We need a bigger room.",
+       "symbole": [
+        "ein größeres Zimmer=nAuEn"
+       ]
       },
       {
        "de": "Das ist das **größte** Zimmer.",
        "fa": "این بزرگ‌ترین اتاق است.",
-       "en": "This is the biggest room."
+       "en": "This is the biggest room.",
+       "symbole": [
+        "das größte Zimmer=nNaSn"
+       ]
       },
       {
        "de": "Ich suche einen **billigeren** Flug.",
        "fa": "دنبال پرواز ارزان‌تری هستم.",
-       "en": "I'm looking for a cheaper flight."
+       "en": "I'm looking for a cheaper flight.",
+       "symbole": [
+        "einen billigeren Flug=mAuEn"
+       ]
       },
       {
        "de": "Wir brauchen ein größer Zimmer.",
@@ -1143,17 +1324,27 @@
       {
        "de": "Die Miete ist hier **viel höher**.",
        "fa": "اجاره اینجا خیلی بالاتر است.",
-       "en": "The rent is much higher here."
+       "en": "The rent is much higher here.",
+       "symbole": [
+        "Die Miete=fNan",
+        "höher=adjektiv_komparativ"
+       ]
       },
       {
        "de": "Wien ist **doppelt so teuer wie** mein Dorf.",
        "fa": "وین دو برابر روستای من گران است.",
-       "en": "Vienna is twice as expensive as my village."
+       "en": "Vienna is twice as expensive as my village.",
+       "symbole": [
+        "mein Dorf=nNun"
+       ]
       },
       {
        "de": "Er ist **zehn Zentimeter größer als** ich.",
        "fa": "او ده سانت از من بلندتر است.",
-       "en": "He is ten centimetres taller than me."
+       "en": "He is ten centimetres taller than me.",
+       "symbole": [
+        "größer=adjektiv_komparativ"
+       ]
       },
       {
        "de": "Die Miete ist hier sehr höher.",
@@ -1177,7 +1368,11 @@
       {
        "de": "Dein Deutsch wird **immer besser**.",
        "fa": "آلمانی‌ات روزبه‌روز بهتر می‌شود.",
-       "en": "Your German is getting better and better."
+       "en": "Your German is getting better and better.",
+       "symbole": [
+        "Dein Deutsch=nNun",
+        "besser=adjektiv_komparativ"
+       ]
       },
       {
        "de": "Dein Deutsch wird mehr und mehr gut.",
@@ -1192,12 +1387,18 @@
       {
        "de": "Das ist **einer der besten** Filme.",
        "fa": "این یکی از بهترین فیلم‌هاست.",
-       "en": "This is one of the best films."
+       "en": "This is one of the best films.",
+       "symbole": [
+        "der besten Filme=pGaSn"
+       ]
       },
       {
        "de": "Wien ist **eine der schönsten** Städte.",
        "fa": "وین یکی از زیباترین شهرهاست.",
-       "en": "Vienna is one of the most beautiful cities."
+       "en": "Vienna is one of the most beautiful cities.",
+       "symbole": [
+        "der schönsten Städte=pGaSn"
+       ]
       }
      ]
     }
@@ -1207,31 +1408,49 @@
      "id": "ex-1",
      "german": "Gibt es keinen kürzeren Weg?",
      "meaningFA": "راه کوتاه‌تری نیست؟",
-     "meaningEN": "Isn't there a shorter way?"
+     "meaningEN": "Isn't there a shorter way?",
+     "symbole": [
+      "keinen kürzeren Weg=mAuEn"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die Tage werden immer kürzer.",
      "meaningFA": "روزها مدام کوتاه‌تر می‌شوند.",
-     "meaningEN": "The days are getting shorter and shorter."
+     "meaningEN": "The days are getting shorter and shorter.",
+     "symbole": [
+      "Die Tage=pNan",
+      "kürzer=adjektiv_komparativ"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Die neue Küche ist etwas kleiner als die alte.",
      "meaningFA": "آشپزخانه‌ی تازه کمی کوچک‌تر از قبلی است.",
-     "meaningEN": "The new kitchen is a little smaller than the old one."
+     "meaningEN": "The new kitchen is a little smaller than the old one.",
+     "symbole": [
+      "Die neue Küche=fNaen",
+      "kleiner=adjektiv_komparativ"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sie ist eine der jüngsten Ärztinnen im Haus.",
      "meaningFA": "او یکی از جوان‌ترین پزشک‌های اینجاست.",
-     "meaningEN": "She is one of the youngest doctors here."
+     "meaningEN": "She is one of the youngest doctors here.",
+     "symbole": [
+      "der jüngsten Ärztinnen=pGaSn"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das zweite Angebot war deutlich besser.",
      "meaningFA": "پیشنهاد دوم به‌وضوح بهتر بود.",
-     "meaningEN": "The second offer was clearly better."
+     "meaningEN": "The second offer was clearly better.",
+     "symbole": [
+      "Das zweite Angebot=nNaen",
+      "besser=adjektiv_komparativ"
+     ]
     },
     {
      "id": "ex-6",
@@ -1330,6 +1549,10 @@
          "fa": "در حال خندیدن",
          "en": "laughing"
         }
+       ],
+       "symbole": [
+        "Der lachende Mann=mNaxn",
+        "mein Onkel=mNun"
        ]
       },
       {
@@ -1346,6 +1569,9 @@
          "fa": "تعمیرشده",
          "en": "repaired"
         }
+       ],
+       "symbole": [
+        "Der reparierte Computer=mNayn"
        ]
       },
       {
@@ -1382,7 +1608,10 @@
       {
        "de": "Vorsicht, das ist **kochendes** Wasser!",
        "fa": "مواظب باش، این آب در حال جوش است!",
-       "en": "Careful, that is boiling water!"
+       "en": "Careful, that is boiling water!",
+       "symbole": [
+        "kochendes Wasser=nNxn"
+       ]
       },
       {
        "de": "Vorsicht, das ist kochend Wasser!",
@@ -1406,12 +1635,18 @@
       {
        "de": "Das Buch, **das ich bestellt habe**, ist da.",
        "fa": "کتابی که سفارش دادم رسیده است.",
-       "en": "The book that I ordered is here."
+       "en": "The book that I ordered is here.",
+       "symbole": [
+        "Das Buch=nNan"
+       ]
       },
       {
        "de": "Das **bestellte** Buch ist da.",
        "fa": "کتاب سفارش‌داده‌شده رسیده است.",
-       "en": "The book ordered is here."
+       "en": "The book ordered is here.",
+       "symbole": [
+        "Das bestellte Buch=nNayn"
+       ]
       }
      ]
     }
@@ -1422,42 +1657,61 @@
      "german": "Der schlafende Hund liegt auf dem Sofa.",
      "meaningFA": "سگ خوابیده روی مبل است.",
      "meaningFAFluessig": "سگی که خوابیده روی مبل است.",
-     "meaningEN": "The sleeping dog is lying on the sofa."
+     "meaningEN": "The sleeping dog is lying on the sofa.",
+     "symbole": [
+      "Der schlafende Hund=mNaxn",
+      "dem Sofa=nDan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Das reparierte Fahrrad funktioniert wieder gut.",
      "meaningFA": "دوچرخهٔ تعمیرشده دوباره خوب کار می‌کند.",
      "meaningFAFluessig": "دوچرخه تعمیر شد و دوباره خوب کار می‌کند.",
-     "meaningEN": "The repaired bicycle works well again."
+     "meaningEN": "The repaired bicycle works well again.",
+     "symbole": [
+      "Das reparierte Fahrrad=nNayn"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Die wartende Menge wurde langsam ungeduldig.",
      "meaningFA": "جمعیت منتظر کم‌کم بی‌صبر شد.",
      "meaningFAFluessig": "جمعیتی که منتظر بود کم‌کم بی‌حوصله شد.",
-     "meaningEN": "The waiting crowd slowly became impatient."
+     "meaningEN": "The waiting crowd slowly became impatient.",
+     "symbole": [
+      "Die wartende Menge=fNaxn"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich habe den verlorenen Schlüssel gefunden.",
      "meaningFA": "من کلید گم‌شده را پیدا کردم.",
      "meaningFAFluessig": "کلیدی را که گم شده بود پیدا کردم.",
-     "meaningEN": "I found the lost key."
+     "meaningEN": "I found the lost key.",
+     "symbole": [
+      "den verlorenen Schlüssel=mAayn"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Die spielenden Kinder machten viel Lärm.",
      "meaningFA": "بچه‌های در حال بازی سروصدای زیادی می‌کردند.",
      "meaningFAFluessig": "بچه‌ها موقع بازی خیلی سروصدا می‌کردند.",
-     "meaningEN": "The playing children were making a lot of noise."
+     "meaningEN": "The playing children were making a lot of noise.",
+     "symbole": [
+      "Die spielenden Kinder=pNaxn"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Das gekochte Gemüse schmeckt frisch.",
      "meaningFA": "سبزی پخته‌شده تازه مزه می‌دهد.",
      "meaningFAFluessig": "سبزیجات پخته مزه‌ی تازه‌ای دارد.",
-     "meaningEN": "The cooked vegetables taste fresh."
+     "meaningEN": "The cooked vegetables taste fresh.",
+     "symbole": [
+      "Das gekochte Gemüse=nNayn"
+     ]
     }
    ],
    "tables": [
@@ -1552,7 +1806,10 @@
       {
        "de": "Ich habe **drei** Kinder.",
        "fa": "سه بچه دارم.",
-       "en": "I have three children."
+       "en": "I have three children.",
+       "symbole": [
+        "drei=zahlwort"
+       ]
       },
       {
        "fa": "فقط eins قبل از اسم مثل آرتیکل ein صرف می‌شود:",
@@ -1570,7 +1827,10 @@
       {
        "de": "Heute ist der **dritte** Mai.",
        "fa": "امروز سوم مه است.",
-       "en": "Today is the third of May."
+       "en": "Today is the third of May.",
+       "symbole": [
+        "dritte=zahlwort"
+       ]
       }
      ]
     },
@@ -1630,7 +1890,10 @@
       {
        "de": "Mein Vater ist **fünfundfünfzig** Jahre alt.",
        "fa": "پدرم پنجاه‌وپنج ساله است.",
-       "en": "My father is fifty-five years old."
+       "en": "My father is fifty-five years old.",
+       "symbole": [
+        "fünfundfünfzig=zahlwort"
+       ]
       }
      ]
     },
@@ -1648,7 +1911,10 @@
       {
        "de": "Das kostet drei **Euro** fünfzig.",
        "fa": "این سه یورو و پنجاه سنت می‌شود.",
-       "en": "That is three euros fifty."
+       "en": "That is three euros fifty.",
+       "symbole": [
+        "drei=zahlwort"
+       ]
       },
       {
        "fa": "«هشت و نیم» در آلمانی «نیمِ نُه» است:",
@@ -1657,7 +1923,10 @@
       {
        "de": "Der Film beginnt um **halb neun**.",
        "fa": "فیلم ساعت هشت و نیم شروع می‌شود.",
-       "en": "The film starts at half past eight."
+       "en": "The film starts at half past eight.",
+       "symbole": [
+        "halb neun=zahlwort"
+       ]
       }
      ]
     }
@@ -1667,20 +1936,29 @@
      "id": "ex-1",
      "german": "Wir haben drei Kinder.",
      "meaningFA": "ما سه بچه داریم.",
-     "meaningEN": "We have three children."
+     "meaningEN": "We have three children.",
+     "symbole": [
+      "drei=zahlwort"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Das ist mein erster Arbeitstag.",
      "meaningFA": "این اولین روز کاری من است.",
      "meaningFAFluessig": "امروز اولین روز کاری من است.",
-     "meaningEN": "This is my first day at work."
+     "meaningEN": "This is my first day at work.",
+     "symbole": [
+      "erster=zahlwort"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Sie wohnt im zweiten Stock.",
      "meaningFA": "او در طبقهٔ دوم زندگی می‌کند.",
-     "meaningEN": "She lives on the second floor."
+     "meaningEN": "She lives on the second floor.",
+     "symbole": [
+      "zweiten=zahlwort"
+     ]
     },
     {
      "id": "ex-4",
@@ -1693,14 +1971,20 @@
      "german": "Das Treffen ist am dritten Mai.",
      "meaningFA": "جلسه در سوم می است.",
      "meaningFAFluessig": "قرارمان سوم ماه مه است.",
-     "meaningEN": "The meeting is on the third of May."
+     "meaningEN": "The meeting is on the third of May.",
+     "symbole": [
+      "dritten=zahlwort"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wir haben zwanzig Teilnehmer eingeladen.",
      "meaningFA": "ما بیست شرکت‌کننده دعوت کردیم.",
      "meaningFAFluessig": "ما بیست نفر را دعوت کردیم.",
-     "meaningEN": "We invited twenty participants."
+     "meaningEN": "We invited twenty participants.",
+     "symbole": [
+      "zwanzig=zahlwort"
+     ]
     }
    ],
    "tables": [
@@ -1850,7 +2134,10 @@
       {
        "de": "Heute ist mein **erster** Tag.",
        "fa": "امروز روز اول من است.",
-       "en": "Today is my first day."
+       "en": "Today is my first day.",
+       "symbole": [
+        "erster=zahlwort"
+       ]
       }
      ]
     },
@@ -1868,17 +2155,27 @@
       {
        "de": "Heute ist **der dritte** Mai.",
        "fa": "امروز سوم ماه مه است.",
-       "en": "Today is the third of May."
+       "en": "Today is the third of May.",
+       "symbole": [
+        "dritte=zahlwort"
+       ]
       },
       {
        "de": "Ich habe **am dritten** Mai Geburtstag.",
        "fa": "تولدم سوم ماه مه است.",
-       "en": "My birthday is on the third of May."
+       "en": "My birthday is on the third of May.",
+       "symbole": [
+        "dritten=zahlwort"
+       ]
       },
       {
        "de": "**Vom ersten bis zum zehnten** August haben wir Urlaub.",
        "fa": "از اول تا دهم اوت مرخصی داریم.",
-       "en": "We are on holiday from the first to the tenth of August."
+       "en": "We are on holiday from the first to the tenth of August.",
+       "symbole": [
+        "ersten=zahlwort",
+        "zehnten=zahlwort"
+       ]
       },
       {
        "de": "Ich habe am dritte Mai Geburtstag.",
@@ -1902,12 +2199,18 @@
       {
        "de": "Wir wohnen im **zweiten** Stock.",
        "fa": "در طبقه‌ی دوم زندگی می‌کنیم.",
-       "en": "We live on the second floor."
+       "en": "We live on the second floor.",
+       "symbole": [
+        "zweiten=zahlwort"
+       ]
       },
       {
        "de": "Nehmen Sie die **erste** Straße links.",
        "fa": "خیابان اول سمت چپ بروید.",
-       "en": "Take the first street on the left."
+       "en": "Take the first street on the left.",
+       "symbole": [
+        "erste=zahlwort"
+       ]
       },
       {
        "fa": "سال بدون حرف اضافه می‌آید:",
@@ -1916,7 +2219,10 @@
       {
        "de": "Ich bin **1995** geboren.",
        "fa": "متولد ۱۹۹۵ هستم.",
-       "en": "I was born in 1995."
+       "en": "I was born in 1995.",
+       "symbole": [
+        "1995=zahlwort"
+       ]
       }
      ]
     }
@@ -1926,37 +2232,55 @@
      "id": "ex-1",
      "german": "Morgen ist der erste Dezember.",
      "meaningFA": "فردا اول دسامبر است.",
-     "meaningEN": "Tomorrow is the first of December."
+     "meaningEN": "Tomorrow is the first of December.",
+     "symbole": [
+      "erste=zahlwort"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Der Kurs beginnt am siebten Oktober.",
      "meaningFA": "دوره هفتم اکتبر شروع می‌شود.",
-     "meaningEN": "The course starts on the seventh of October."
+     "meaningEN": "The course starts on the seventh of October.",
+     "symbole": [
+      "siebten=zahlwort"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Das Büro ist im dritten Stock.",
      "meaningFA": "دفتر در طبقه‌ی سوم است.",
-     "meaningEN": "The office is on the third floor."
+     "meaningEN": "The office is on the third floor.",
+     "symbole": [
+      "dritten=zahlwort"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sie hat am zwanzigsten Juni geheiratet.",
      "meaningFA": "او بیستم ژوئن ازدواج کرد.",
-     "meaningEN": "She got married on the twentieth of June."
+     "meaningEN": "She got married on the twentieth of June.",
+     "symbole": [
+      "zwanzigsten=zahlwort"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das ist schon meine zweite Tasse Kaffee.",
      "meaningFA": "این دومین فنجان قهوه‌ی من است.",
-     "meaningEN": "This is already my second cup of coffee."
+     "meaningEN": "This is already my second cup of coffee.",
+     "symbole": [
+      "zweite=zahlwort"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Mein Sohn geht in die vierte Klasse.",
      "meaningFA": "پسرم کلاس چهارم است.",
-     "meaningEN": "My son is in fourth grade."
+     "meaningEN": "My son is in fourth grade.",
+     "symbole": [
+      "vierte=zahlwort"
+     ]
     }
    ],
    "tables": [
@@ -2056,7 +2380,10 @@
       {
        "de": "Das **gestern gekaufte** Auto ist schon kaputt.",
        "fa": "ماشینی که دیروز خریده شد خراب شده است.",
-       "en": "The car bought yesterday is already broken."
+       "en": "The car bought yesterday is already broken.",
+       "symbole": [
+        "gekaufte Auto=nNyn"
+       ]
       },
       {
        "de": "Das gekaufte gestern Auto ist schon kaputt.",
@@ -2071,7 +2398,10 @@
       {
        "de": "Das Auto, **das gestern gekauft wurde**, ist schon kaputt.",
        "fa": "ماشینی که دیروز خریده شد خراب شده است.",
-       "en": "The car that was bought yesterday is already broken."
+       "en": "The car that was bought yesterday is already broken.",
+       "symbole": [
+        "Das Auto=nNan"
+       ]
       }
      ]
     },
@@ -2089,12 +2419,18 @@
       {
        "de": "Die **im Wartezimmer sitzenden** Patienten werden ungeduldig.",
        "fa": "بیمارانی که در اتاق انتظار نشسته‌اند بی‌حوصله می‌شوند.",
-       "en": "The patients sitting in the waiting room are getting impatient."
+       "en": "The patients sitting in the waiting room are getting impatient.",
+       "symbole": [
+        "sitzenden Patienten=pNxn"
+       ]
       },
       {
        "de": "Das **sich schnell verbreitende** Virus macht vielen Sorgen.",
        "fa": "ویروسی که سریع پخش می‌شود خیلی‌ها را نگران کرده است.",
-       "en": "The rapidly spreading virus worries many people."
+       "en": "The rapidly spreading virus worries many people.",
+       "symbole": [
+        "verbreitende Virus=nNxn"
+       ]
       }
      ]
     },
@@ -2112,7 +2448,10 @@
       {
        "de": "Der **eben angekommene** Zug fährt gleich weiter.",
        "fa": "قطاری که تازه رسیده همین الان راه می‌افتد.",
-       "en": "The train that has just arrived is leaving again shortly."
+       "en": "The train that has just arrived is leaving again shortly.",
+       "symbole": [
+        "angekommene Zug=mNyn"
+       ]
       },
       {
        "de": "Das lange geschlafene Kind ist wieder wach.",
@@ -2128,37 +2467,57 @@
      "id": "ex-1",
      "german": "Die vor zwei Jahren gebaute Schule ist schon zu klein.",
      "meaningFA": "مدرسه‌ای که دو سال پیش ساخته شد همین حالا هم کوچک است.",
-     "meaningEN": "The school built two years ago is already too small."
+     "meaningEN": "The school built two years ago is already too small.",
+     "symbole": [
+      "gebaute Schule=fNyn"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Der am Fenster stehende Mann ist mein Chef.",
      "meaningFA": "مردی که کنار پنجره ایستاده رئیسم است.",
-     "meaningEN": "The man standing at the window is my boss."
+     "meaningEN": "The man standing at the window is my boss.",
+     "symbole": [
+      "stehende Mann=mNxn",
+      "mein Chef=mNun"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Die von mir bestellte Pizza ist kalt.",
      "meaningFA": "پیتزایی که من سفارش دادم سرد است.",
-     "meaningEN": "The pizza I ordered is cold."
+     "meaningEN": "The pizza I ordered is cold.",
+     "symbole": [
+      "bestellte Pizza=fNyn"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Alle bis Freitag eingereichten Anträge werden geprüft.",
      "meaningFA": "همه‌ی درخواست‌هایی که تا جمعه رسیده بررسی می‌شوند.",
-     "meaningEN": "All applications submitted by Friday will be checked."
+     "meaningEN": "All applications submitted by Friday will be checked.",
+     "symbole": [
+      "eingereichten Anträge=pNyn"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das laut weinende Kind suchte seine Mutter.",
      "meaningFA": "بچه‌ای که بلند گریه می‌کرد دنبال مادرش می‌گشت.",
-     "meaningEN": "The child crying loudly was looking for its mother."
+     "meaningEN": "The child crying loudly was looking for its mother.",
+     "symbole": [
+      "weinende Kind=nNxn",
+      "seine Mutter=fAun"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die gestern operierte Patientin darf schon aufstehen.",
      "meaningFA": "بیماری که دیروز عمل شد اجازه دارد بلند شود.",
-     "meaningEN": "The patient operated on yesterday is already allowed to get up."
+     "meaningEN": "The patient operated on yesterday is already allowed to get up.",
+     "symbole": [
+      "operierte Patientin=fNyn"
+     ]
     }
    ],
    "tables": [
@@ -2240,6 +2599,9 @@
      "fa": "نوع ۱ (بعد از «der») مذکر Nominativ: پایانهٔ -e.",
      "en": "Type 1 (after 'der') masculine nominative: ending -e."
     }
+   ],
+   "symbole": [
+    "Der neue Kollege=mNaen"
    ]
   },
   {
@@ -2264,6 +2626,9 @@
      "fa": "نوع ۲ (بعد از «ein») مذکر Nominativ: پایانهٔ -er.",
      "en": "Type 2 (after 'ein') masculine nominative: ending -er."
     }
+   ],
+   "symbole": [
+    "Ein neuer Kollege=mNuen"
    ]
   },
   {
@@ -2287,6 +2652,9 @@
      "fa": "نوع ۳ مذکر Nominativ: پایانهٔ -er (صرف قوی).",
      "en": "Type 3 masculine nominative: ending -er (strong declension)."
     }
+   ],
+   "symbole": [
+    "Frischer Kaffee=mNen"
    ]
   },
   {
@@ -2344,6 +2712,9 @@
      "fa": "در آپارتمان کوچکی زندگی می‌کند.",
      "en": "She lives in a small flat."
     }
+   ],
+   "symbole": [
+    "einer kleinen Wohnung=fDuen"
    ]
   },
   {
@@ -2369,6 +2740,9 @@
      "fa": "در هوای بد خانه می‌مانیم.",
      "en": "In bad weather we stay at home."
     }
+   ],
+   "symbole": [
+    "schlechtem Wetter=nDen"
    ]
   },
   {
@@ -2393,6 +2767,9 @@
      "fa": "چای سبز می‌نوشم.",
      "en": "I drink green tea."
     }
+   ],
+   "symbole": [
+    "grünen Tee=mAen"
    ]
   },
   {
@@ -2422,6 +2799,9 @@
      "fa": "نصیحت خوبی به من کرد.",
      "en": "He gave me some good advice."
     }
+   ],
+   "symbole": [
+    "einen guten Rat=mAuen"
    ]
   },
   {
@@ -2452,6 +2832,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "der hohen Miete=fGaen",
+    "die Wohnung=fAan"
    ]
   },
   {
@@ -2477,6 +2861,9 @@
      "fa": "در ساختمان بلندی زندگی می‌کند.",
      "en": "He lives in a tall building."
     }
+   ],
+   "symbole": [
+    "einem hohen Haus=nDuen"
    ]
   },
   {
@@ -2502,6 +2889,9 @@
      "fa": "شب تاریکی بود.",
      "en": "It was a dark night."
     }
+   ],
+   "symbole": [
+    "eine dunkle Nacht=fNuen"
    ]
   },
   {
@@ -2527,6 +2917,9 @@
      "fa": "چند دوست قدیمی شنبه می‌آیند.",
      "en": "Some old friends are coming on Saturday."
     }
+   ],
+   "symbole": [
+    "alte Freunde=pNen"
    ]
   },
   {
@@ -2552,6 +2945,10 @@
      "fa": "همه‌ی کافه‌های کوچک شهر را می‌شناسد.",
      "en": "He knows all the little cafés in town."
     }
+   ],
+   "symbole": [
+    "alle kleinen Cafés=pAqen",
+    "der Stadt=fGan"
    ]
   },
   {
@@ -2576,6 +2973,9 @@
      "fa": "این ماشین گرانی است.",
      "en": "That's an expensive car."
     }
+   ],
+   "symbole": [
+    "ein teures Auto=nNuen"
    ]
   },
   {
@@ -2641,6 +3041,10 @@
      "fa": "جوان‌های زیادی دنبال خانه‌ی ارزان‌اند.",
      "en": "Many young people are looking for an affordable flat."
     }
+   ],
+   "symbole": [
+    "junge Leute=pNen",
+    "eine günstige Wohnung=fAuen"
    ]
   },
   {
@@ -2671,6 +3075,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "ein teures Hotel=nNuen"
    ]
   },
   {
@@ -2696,6 +3103,9 @@
      "fa": "سگ کوچک خواب است.",
      "en": "The little dog is asleep."
     }
+   ],
+   "symbole": [
+    "Der kleine Hund=mNaen"
    ]
   },
   {
@@ -2721,6 +3131,9 @@
      "fa": "نشانی تازه‌ای دارم.",
      "en": "I have a new address."
     }
+   ],
+   "symbole": [
+    "eine neue Adresse=fAuen"
    ]
   },
   {
@@ -2746,6 +3159,9 @@
      "fa": "یک چمدان قرمز می‌خرد.",
      "en": "He's buying a red suitcase."
     }
+   ],
+   "symbole": [
+    "einen roten Koffer=mAuen"
    ]
   },
   {
@@ -2771,6 +3187,9 @@
      "fa": "خانه‌های قدیمی قشنگ‌اند.",
      "en": "The old houses are beautiful."
     }
+   ],
+   "symbole": [
+    "Die alten Häuser=pNaen"
    ]
   },
   {
@@ -2795,6 +3214,9 @@
      "fa": "این فیلم خوبی است.",
      "en": "This is a good film."
     }
+   ],
+   "symbole": [
+    "ein guter Film=mNuen"
    ]
   },
   {
@@ -2859,6 +3281,9 @@
      "fa": "برادر کوچکم فوتبال دوست دارد.",
      "en": "My little brother likes playing football."
     }
+   ],
+   "symbole": [
+    "Mein kleiner Bruder=mNuen"
    ]
   },
   {
@@ -2889,6 +3314,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "größer=adjektiv_komparativ"
    ]
   },
   {
@@ -2913,6 +3341,9 @@
      "fa": "صفت عالی به‌صورت مسندی: am + -sten.",
      "en": "Predicative superlative: am + -sten."
     }
+   ],
+   "symbole": [
+    "am schnellsten=adjektiv_superlativ"
    ]
   },
   {
@@ -2972,6 +3403,9 @@
      "fa": "صفت عالی وصفی: der/die/das + -ste + پایانهٔ صفت.",
      "en": "Attributive superlative: der/die/das + -ste + adjective ending."
     }
+   ],
+   "symbole": [
+    "die interessanteste Idee=fNaSn"
    ]
   },
   {
@@ -2997,6 +3431,10 @@
      "fa": "خواهرم از من کوچک‌تر است.",
      "en": "My sister is younger than me."
     }
+   ],
+   "symbole": [
+    "Meine Schwester=fNun",
+    "jünger=adjektiv_komparativ"
    ]
   },
   {
@@ -3022,6 +3460,10 @@
      "fa": "چای به اندازه‌ی قهوه داغ است.",
      "en": "The tea is just as hot as the coffee."
     }
+   ],
+   "symbole": [
+    "Der Tee=mNan",
+    "der Kaffee=mNan"
    ]
   },
   {
@@ -3046,6 +3488,11 @@
      "fa": "اتوبوس از تاکسی ارزان‌تر است.",
      "en": "The bus is cheaper than the taxi."
     }
+   ],
+   "symbole": [
+    "Der Bus=mNan",
+    "billiger=adjektiv_komparativ",
+    "das Taxi=nNan"
    ]
   },
   {
@@ -3074,6 +3521,9 @@
      "fa": "آب‌سیب سرد را از همه بیشتر دوست دارم.",
      "en": "I like cold apple juice best."
     }
+   ],
+   "symbole": [
+    "kalten Apfelsaft=mAen"
    ]
   },
   {
@@ -3104,6 +3554,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "eine hellere Wohnung=fAuEn"
    ]
   },
   {
@@ -3129,6 +3582,9 @@
      "fa": "دنبال میز بزرگ‌تری هستیم.",
      "en": "We are looking for a bigger table."
     }
+   ],
+   "symbole": [
+    "einen größeren Tisch=mAuEn"
    ]
   },
   {
@@ -3154,6 +3610,10 @@
      "fa": "زندگی مدام گران‌تر می‌شود.",
      "en": "Life is getting more and more expensive."
     }
+   ],
+   "symbole": [
+    "Das Leben=nNav",
+    "teurer=adjektiv_komparativ"
    ]
   },
   {
@@ -3179,6 +3639,11 @@
      "fa": "برج دانوب خیلی از خانه‌ی ما بلندتر است.",
      "en": "The Danube Tower is much taller than our building."
     }
+   ],
+   "symbole": [
+    "Der Donauturm=mNan",
+    "höher=adjektiv_komparativ",
+    "unser Haus=nNun"
    ]
   },
   {
@@ -3204,6 +3669,9 @@
      "fa": "این یکی از قدیمی‌ترین درخت‌های پارک است.",
      "en": "This is one of the oldest trees in the park."
     }
+   ],
+   "symbole": [
+    "der ältesten Bäume=pGaSn"
    ]
   },
   {
@@ -3228,6 +3696,9 @@
      "fa": "این بهترین هتل است.",
      "en": "This is the best hotel."
     }
+   ],
+   "symbole": [
+    "das beste Hotel=nNaSn"
    ]
   },
   {
@@ -3295,6 +3766,9 @@
      "fa": "راه او تا محل کار از من کوتاه‌تر است.",
      "en": "She has a shorter way to work than I do."
     }
+   ],
+   "symbole": [
+    "einen kürzeren Weg=mAuEn"
    ]
   },
   {
@@ -3320,6 +3794,10 @@
      "fa": "Partizip I + پایانهٔ صفت: schlafende.",
      "en": "Partizip I + adjective ending: schlafende."
     }
+   ],
+   "symbole": [
+    "Der schlafende Hund=mNaxn",
+    "dem Sofa=nDan"
    ]
   },
   {
@@ -3344,6 +3822,9 @@
      "fa": "Partizip II (معنای منفعل) + پایانهٔ صفت: reparierte.",
      "en": "Partizip II (passive meaning) + adjective ending: reparierte."
     }
+   ],
+   "symbole": [
+    "Das reparierte Fahrrad=nNayn"
    ]
   },
   {
@@ -3398,6 +3879,9 @@
      "fa": "Partizip II «gekocht» + پایانهٔ صفت -e (نوع ۱، خنثی).",
      "en": "Partizip II 'gekocht' + adjective ending -e (Type 1, neuter)."
     }
+   ],
+   "symbole": [
+    "Das gekochte Gemüse=nNayn"
    ]
   },
   {
@@ -3424,6 +3908,9 @@
      "fa": "لطفاً آب در حال جوش را از روی اجاق بردار!",
      "en": "Please take the boiling water off the stove!"
     }
+   ],
+   "symbole": [
+    "das kochende Wasser=nAaxn"
    ]
   },
   {
@@ -3449,6 +3936,9 @@
      "fa": "ماشین دزدیده‌شده دیروز پیدا شد.",
      "en": "The stolen car was found yesterday."
     }
+   ],
+   "symbole": [
+    "Das gestohlene Auto=nNayn"
    ]
   },
   {
@@ -3473,6 +3963,10 @@
      "fa": "مردی که خوابیده پدرم است.",
      "en": "The sleeping man is my father."
     }
+   ],
+   "symbole": [
+    "Der schlafende Mann=mNaxn",
+    "mein Vater=mNun"
    ]
   },
   {
@@ -3501,6 +3995,9 @@
      "fa": "کتاب‌های سفارش‌داده‌شده امروز رسیدند.",
      "en": "The books that were ordered arrived today."
     }
+   ],
+   "symbole": [
+    "Die bestellten Bücher=pNayn"
    ]
   },
   {
@@ -3526,6 +4023,9 @@
      "fa": "عدد ترتیبی مانند صفت صرف می‌شود: نوع ۲ مذکر: erster.",
      "en": "Ordinal number declined like an adjective: Type 2 masculine: erster."
     }
+   ],
+   "symbole": [
+    "erster=zahlwort"
    ]
   },
   {
@@ -3550,6 +4050,10 @@
      "fa": "بعد از «im» (in dem) در Dativ: «zweiten».",
      "en": "After 'im' (in dem), dative: 'zweiten'."
     }
+   ],
+   "symbole": [
+    "zweiten=zahlwort",
+    "zweite=zahlwort"
    ]
   },
   {
@@ -3639,6 +4143,9 @@
      "fa": "فیلم ساعت هشت و نیم شروع می‌شود.",
      "en": "The film starts at half past eight."
     }
+   ],
+   "symbole": [
+    "halb neun=zahlwort"
    ]
   },
   {
@@ -3664,6 +4171,9 @@
      "fa": "این سه یورو و پنجاه سنت می‌شود.",
      "en": "That is three euros fifty."
     }
+   ],
+   "symbole": [
+    "drei=zahlwort"
    ]
   },
   {
@@ -3732,6 +4242,9 @@
      "fa": "دخترم هفده ساله است.",
      "en": "My daughter is seventeen years old."
     }
+   ],
+   "symbole": [
+    "siebzehn=zahlwort"
    ]
   },
   {
@@ -3762,6 +4275,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "achten=zahlwort"
    ]
   },
   {
@@ -3787,6 +4303,9 @@
      "fa": "امروز سوم ماه مه است.",
      "en": "Today is the third of May."
     }
+   ],
+   "symbole": [
+    "dritte=zahlwort"
    ]
   },
   {
@@ -3812,6 +4331,9 @@
      "fa": "تولدم هفتم ژوئیه است.",
      "en": "My birthday is on the seventh of July."
     }
+   ],
+   "symbole": [
+    "siebten=zahlwort"
    ]
   },
   {
@@ -3837,6 +4359,9 @@
      "fa": "در طبقه‌ی اول زندگی می‌کنیم.",
      "en": "We live on the first floor."
     }
+   ],
+   "symbole": [
+    "ersten=zahlwort"
    ]
   },
   {
@@ -3862,6 +4387,10 @@
      "fa": "از اول تا دهم اوت مرخصی داریم.",
      "en": "We are on holiday from the first to the tenth of August."
     }
+   ],
+   "symbole": [
+    "ersten=zahlwort",
+    "zehnten=zahlwort"
    ]
   },
   {
@@ -3890,6 +4419,9 @@
      "fa": "دوره بیستم سپتامبر شروع می‌شود.",
      "en": "The course starts on the twentieth of September."
     }
+   ],
+   "symbole": [
+    "zwanzigsten=zahlwort"
    ]
   },
   {
@@ -3954,6 +4486,9 @@
      "fa": "امتحان هشتم ژوئن است.",
      "en": "The exam is on the eighth of June."
     }
+   ],
+   "symbole": [
+    "achten=zahlwort"
    ]
   },
   {
@@ -3980,6 +4515,10 @@
      "fa": "صورت‌حسابی که دیروز پرداخت شد روی میز است.",
      "en": "The bill paid yesterday is on the table."
     }
+   ],
+   "symbole": [
+    "bezahlte Rechnung=fNyn",
+    "dem Tisch=mDan"
    ]
   },
   {
@@ -4006,6 +4545,10 @@
      "fa": "سگی که در باغ پارس می‌کند مال همسایه‌هاست.",
      "en": "The dog barking in the garden belongs to the neighbours."
     }
+   ],
+   "symbole": [
+    "bellende Hund=mNxn",
+    "den Nachbarn=pDan"
    ]
   },
   {
@@ -4031,6 +4574,10 @@
      "fa": "نقاشی‌ای که بچه‌ها کشیده‌اند در مدرسه آویزان است.",
      "en": "The picture painted by children hangs in the school."
     }
+   ],
+   "symbole": [
+    "gemalte Bild=nNyn",
+    "der Schule=fDan"
    ]
   },
   {
@@ -4056,6 +4603,9 @@
      "fa": "شهری که دورش کوه است خیلی زیباست.",
      "en": "The town surrounded by mountains is very beautiful."
     }
+   ],
+   "symbole": [
+    "umgebene Stadt=fNyn"
    ]
   },
   {
@@ -4080,6 +4630,9 @@
      "fa": "دوچرخه‌ای که دیروز تعمیر شد دوباره خراب است.",
      "en": "The bike repaired yesterday is broken again."
     }
+   ],
+   "symbole": [
+    "reparierte Fahrrad=nNyn"
    ]
   },
   {
@@ -4104,6 +4657,10 @@
      "fa": "مردی که دم در منتظر است عمویم است.",
      "en": "The man waiting at the entrance is my uncle."
     }
+   ],
+   "symbole": [
+    "wartende Mann=mNxn",
+    "mein Onkel=mNun"
    ]
   },
   {
@@ -4170,6 +4727,9 @@
      "fa": "ژاکتی که از اینترنت خریدم اندازه‌ام نیست.",
      "en": "The jacket I bought online doesn’t fit me."
     }
+   ],
+   "symbole": [
+    "gekaufte Jacke=fNyn"
    ]
   }
  ]

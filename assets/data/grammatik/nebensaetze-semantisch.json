@@ -39,12 +39,18 @@
       {
        "de": "Ich bleibe zu Hause, **weil** ich krank **bin**.",
        "fa": "در خانه می‌مانم، چون مریضم.",
-       "en": "I'm staying at home because I'm ill."
+       "en": "I'm staying at home because I'm ill.",
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ich bleibe hier, **weil** es **regnet**.",
        "fa": "اینجا می‌مانم، چون باران می‌بارد.",
-       "en": "I'm staying here because it is raining."
+       "en": "I'm staying here because it is raining.",
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "در گفتار، جواب سؤال «چرا؟» می‌تواند فقط همین جمله باشد.",
@@ -53,7 +59,10 @@
       {
        "de": "Warum lernst du? **Weil** ich morgen eine Prüfung **habe**.",
        "fa": "چرا درس می‌خوانی؟ چون فردا امتحان دارم.",
-       "en": "Why are you studying? Because I have an exam tomorrow."
+       "en": "Why are you studying? Because I have an exam tomorrow.",
+       "symbole": [
+        "Weil=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -71,12 +80,18 @@
       {
        "de": "**Da** es **regnet**, nehmen wir den Bus.",
        "fa": "چون باران می‌بارد، با اتوبوس می‌رویم.",
-       "en": "As it is raining, we're taking the bus."
+       "en": "As it is raining, we're taking the bus.",
+       "symbole": [
+        "Da=konnektor_unterordnend"
+       ]
       },
       {
        "de": "**Da** der Chef krank **ist**, fällt die Sitzung aus.",
        "fa": "از آنجا که رئیس مریض است، جلسه برگزار نمی‌شود.",
-       "en": "As the boss is ill, the meeting is cancelled."
+       "en": "As the boss is ill, the meeting is cancelled.",
+       "symbole": [
+        "Da=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -101,6 +116,9 @@
          "fa": "فعل آخر",
          "en": "verb at the end"
         }
+       ],
+       "symbole": [
+        "weil=konnektor_unterordnend"
        ]
       },
       {
@@ -113,6 +131,9 @@
          "fa": "فعل در جای دوم",
          "en": "verb in second position"
         }
+       ],
+       "symbole": [
+        "denn=konnektor_nebenordnend"
        ]
       },
       {
@@ -122,7 +143,10 @@
       {
        "de": "**Weil** ich müde bin, gehe ich früh ins Bett.",
        "fa": "چون خسته‌ام، زود به رختخواب می‌روم.",
-       "en": "Because I am tired, I am going to bed early."
+       "en": "Because I am tired, I am going to bed early.",
+       "symbole": [
+        "Weil=konnektor_unterordnend"
+       ]
       }
      ]
     }
@@ -132,39 +156,57 @@
      "id": "ex-1",
      "german": "Ich lerne Deutsch, weil ich in Berlin arbeiten möchte.",
      "meaningFA": "من آلمانی یاد می‌گیرم، چون می‌خواهم در برلین کار کنم.",
-     "meaningEN": "I'm learning German because I want to work in Berlin."
+     "meaningEN": "I'm learning German because I want to work in Berlin.",
+     "symbole": [
+      "weil=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Da es spät war, sind wir nach Hause gefahren.",
      "meaningFA": "چون دیر شده بود، به خانه رفتیم.",
-     "meaningEN": "Since it was late, we drove home."
+     "meaningEN": "Since it was late, we drove home.",
+     "symbole": [
+      "Da=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Sie ist müde, weil sie die ganze Nacht gearbeitet hat.",
      "meaningFA": "او خسته است، چون تمام شب کار کرده است.",
-     "meaningEN": "She's tired because she worked all night."
+     "meaningEN": "She's tired because she worked all night.",
+     "symbole": [
+      "weil=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Weil das Wetter schlecht war, blieben wir im Hotel.",
      "meaningFA": "چون هوا بد بود، در هتل ماندیم.",
-     "meaningEN": "Because the weather was bad, we stayed at the hotel."
+     "meaningEN": "Because the weather was bad, we stayed at the hotel.",
+     "symbole": [
+      "Weil=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Da ich krank bin, kann ich heute nicht kommen.",
      "meaningFA": "چون من بیمارم، امروز نمی‌توانم بیایم.",
      "meaningFAFluessig": "چون مریضم، امروز نمی‌توانم بیایم.",
-     "meaningEN": "Since I'm sick, I can't come today."
+     "meaningEN": "Since I'm sick, I can't come today.",
+     "symbole": [
+      "Da=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wir feiern heute, weil unser Kollege Geburtstag hat.",
      "meaningFA": "ما امروز جشن می‌گیریم، چون تولد همکارمان است.",
      "meaningFAFluessig": "امروز جشن داریم، چون تولد همکارمان است.",
-     "meaningEN": "We're celebrating today because it's our colleague's birthday."
+     "meaningEN": "We're celebrating today because it's our colleague's birthday.",
+     "symbole": [
+      "weil=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -249,12 +291,18 @@
       {
        "de": "Er geht arbeiten, **obwohl** er krank **ist**.",
        "fa": "سر کار می‌رود، با اینکه مریض است.",
-       "en": "He goes to work although he is ill."
+       "en": "He goes to work although he is ill.",
+       "symbole": [
+        "obwohl=konnektor_unterordnend"
+       ]
       },
       {
        "de": "**Obwohl** es **regnet**, spielen die Kinder draußen.",
        "fa": "با اینکه باران می‌بارد، بچه‌ها بیرون بازی می‌کنند.",
-       "en": "Although it is raining, the children are playing outside."
+       "en": "Although it is raining, the children are playing outside.",
+       "symbole": [
+        "Obwohl=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -279,6 +327,9 @@
          "fa": "قبل از مانع، فعل آخر",
          "en": "before the obstacle, verb at the end"
         }
+       ],
+       "symbole": [
+        "Obwohl=konnektor_unterordnend"
        ]
       },
       {
@@ -291,6 +342,9 @@
          "fa": "قبل از نتیجه، بعدش فعل",
          "en": "before the result, then the verb"
         }
+       ],
+       "symbole": [
+        "trotzdem=konnektor_adverb"
        ]
       },
       {
@@ -303,6 +357,9 @@
          "fa": "با اسم در Genitiv",
          "en": "with a noun in the genitive"
         }
+       ],
+       "symbole": [
+        "Trotz=praep_genitiv"
        ]
       }
      ]
@@ -322,7 +379,10 @@
        "de": "Obwohl es regnet, **gehe ich** raus.",
        "fa": "با اینکه باران می‌بارد، بیرون می‌روم.",
        "en": "Although it's raining, I'm going out.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "Obwohl=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Obwohl es regnet, **aber** ich gehe raus.",
@@ -350,12 +410,18 @@
       {
        "de": "Ich komme, **auch wenn** es spät **wird**.",
        "fa": "می‌آیم، حتی اگر دیر شود.",
-       "en": "I'll come even if it gets late."
+       "en": "I'll come even if it gets late.",
+       "symbole": [
+        "wenn=konnektor_unterordnend"
+       ]
       },
       {
        "de": "**Selbst wenn** er **anruft**, bleibe ich hier.",
        "fa": "حتی اگر زنگ بزند، اینجا می‌مانم.",
-       "en": "Even if he calls, I'll stay here."
+       "en": "Even if he calls, I'll stay here.",
+       "symbole": [
+        "wenn=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -397,7 +463,10 @@
       {
        "de": "Das Hotel ist schön. **Allerdings** ist es weit weg.",
        "fa": "هتل قشنگ است. البته دور است.",
-       "en": "The hotel is nice. It is far away, though."
+       "en": "The hotel is nice. It is far away, though.",
+       "symbole": [
+        "Allerdings=konnektor_adverb"
+       ]
       }
      ]
     }
@@ -407,39 +476,57 @@
      "id": "ex-1",
      "german": "Obwohl es regnet, gehen wir spazieren.",
      "meaningFA": "با اینکه باران می‌بارد، پیاده‌روی می‌کنیم.",
-     "meaningEN": "Although it's raining, we're going for a walk."
+     "meaningEN": "Although it's raining, we're going for a walk.",
+     "symbole": [
+      "Obwohl=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Er kam zur Arbeit, obwohl er krank war.",
      "meaningFA": "او سر کار آمد، با اینکه بیمار بود.",
-     "meaningEN": "He came to work although he was sick."
+     "meaningEN": "He came to work although he was sick.",
+     "symbole": [
+      "obwohl=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Obgleich sie wenig Zeit hatte, half sie uns.",
      "meaningFA": "با اینکه وقت کمی داشت، به ما کمک کرد.",
-     "meaningEN": "Although she had little time, she helped us."
+     "meaningEN": "Although she had little time, she helped us.",
+     "symbole": [
+      "Obgleich=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Wir haben das Spiel gewonnen, obwohl wir schlecht gespielt haben.",
      "meaningFA": "ما بازی را بردیم، با اینکه بد بازی کردیم.",
      "meaningFAFluessig": "با اینکه بد بازی کردیم، بازی را بردیم.",
-     "meaningEN": "We won the game, even though we played badly."
+     "meaningEN": "We won the game, even though we played badly.",
+     "symbole": [
+      "obwohl=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Obwohl das Projekt schwierig war, haben wir es geschafft.",
      "meaningFA": "با اینکه پروژه سخت بود، موفق شدیم.",
      "meaningFAFluessig": "پروژه سخت بود، ولی از پسش برآمدیم.",
-     "meaningEN": "Although the project was difficult, we managed it."
+     "meaningEN": "Although the project was difficult, we managed it.",
+     "symbole": [
+      "Obwohl=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Sie lächelte, obwohl sie traurig war.",
      "meaningFA": "او لبخند زد، با اینکه غمگین بود.",
-     "meaningEN": "She smiled although she was sad."
+     "meaningEN": "She smiled although she was sad.",
+     "symbole": [
+      "obwohl=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -534,6 +621,9 @@
          "fa": "فاعل یکی است: ich",
          "en": "same subject: ich"
         }
+       ],
+       "symbole": [
+        "um=konnektor_unterordnend"
        ]
       },
       {
@@ -565,6 +655,9 @@
          "fa": "دو فاعل: ich و du",
          "en": "two subjects: ich and du"
         }
+       ],
+       "symbole": [
+        "damit=konnektor_unterordnend"
        ]
       },
       {
@@ -594,12 +687,18 @@
          "fa": "auf + zu + stehen",
          "en": "auf + zu + stehen"
         }
+       ],
+       "symbole": [
+        "um=konnektor_unterordnend"
        ]
       },
       {
        "de": "Er trinkt Tee, um besser **schlafen zu können**.",
        "fa": "چای می‌نوشد تا بتواند بهتر بخوابد.",
-       "en": "He drinks tea in order to be able to sleep better."
+       "en": "He drinks tea in order to be able to sleep better.",
+       "symbole": [
+        "um=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -618,13 +717,19 @@
        "de": "Ich spare, **um** ein Auto **zu kaufen**.",
        "fa": "پس‌انداز می‌کنم تا ماشین بخرم.",
        "en": "I'm saving in order to buy a car.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "um=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ich spare, **weil** ich ein Auto kaufen **möchte**.",
        "fa": "پس‌انداز می‌کنم، چون می‌خواهم ماشین بخرم.",
        "en": "I'm saving because I want to buy a car.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ich spare, um ein Auto kaufen **zu möchten**.",
@@ -648,6 +753,9 @@
        "fa": "فاعل یکسان: «um ... zu».",
        "en": "Same subject: 'um ... zu'."
       }
+     ],
+     "symbole": [
+      "um=konnektor_unterordnend"
      ]
     },
     {
@@ -662,34 +770,49 @@
        "fa": "فاعل متفاوت: «damit».",
        "en": "Different subject: 'damit'."
       }
+     ],
+     "symbole": [
+      "damit=konnektor_unterordnend"
      ]
     },
     {
      "id": "ex-3",
      "german": "Wir sparen Geld, um ein neues Auto zu kaufen.",
      "meaningFA": "ما پول پس‌انداز می‌کنیم تا یک ماشین جدید بخریم.",
-     "meaningEN": "We're saving money in order to buy a new car."
+     "meaningEN": "We're saving money in order to buy a new car.",
+     "symbole": [
+      "um=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Er schreibt Notizen, damit er nichts vergisst.",
      "meaningFA": "او یادداشت می‌نویسد تا چیزی را فراموش نکند.",
      "meaningFAFluessig": "یادداشت برمی‌دارد تا چیزی یادش نرود.",
-     "meaningEN": "He writes notes so that he doesn't forget anything."
+     "meaningEN": "He writes notes so that he doesn't forget anything.",
+     "symbole": [
+      "damit=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wir öffnen das Fenster, um frische Luft hereinzulassen.",
      "meaningFA": "ما پنجره را باز می‌کنیم تا هوای تازه وارد شود.",
      "meaningFAFluessig": "پنجره را باز می‌کنیم تا هوا عوض شود.",
-     "meaningEN": "We open the window to let in fresh air."
+     "meaningEN": "We open the window to let in fresh air.",
+     "symbole": [
+      "um=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Lehrerin wiederholt die Regel, damit alle sie verstehen.",
      "meaningFA": "معلم قانون را تکرار می‌کند تا همه آن را بفهمند.",
      "meaningFAFluessig": "معلم قاعده را تکرار می‌کند تا همه بفهمند.",
-     "meaningEN": "The teacher repeats the rule so that everyone understands it."
+     "meaningEN": "The teacher repeats the rule so that everyone understands it.",
+     "symbole": [
+      "damit=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -774,7 +897,10 @@
       {
        "de": "**Während** ich früh **aufstehe**, schläft mein Bruder lange.",
        "fa": "در حالی که من زود بیدار می‌شوم، برادرم زیاد می‌خوابد.",
-       "en": "Whereas I get up early, my brother sleeps late."
+       "en": "Whereas I get up early, my brother sleeps late.",
+       "symbole": [
+        "Während=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Sie ist sehr ruhig, **wohingegen** ihr Bruder viel **redet**.",
@@ -786,6 +912,9 @@
          "fa": "رسمی‌تر، همیشه بخش دوم",
          "en": "more formal, always the second part"
         }
+       ],
+       "symbole": [
+        "wohingegen=konnektor_unterordnend"
        ]
       },
       {
@@ -825,6 +954,9 @@
          "fa": "اما، رسمی‌تر از aber",
          "en": "however, more formal than aber"
         }
+       ],
+       "symbole": [
+        "dagegen=konnektor_adverb"
        ]
       }
      ]
@@ -843,7 +975,10 @@
       {
        "de": "Er lernt nicht. **Stattdessen spielt** er Fußball.",
        "fa": "او درس نمی‌خواند. به‌جایش فوتبال بازی می‌کند.",
-       "en": "He isn't studying. Instead he is playing football."
+       "en": "He isn't studying. Instead he is playing football.",
+       "symbole": [
+        "Stattdessen=konnektor_adverb"
+       ]
       },
       {
        "fa": "با اسم statt یا anstelle می‌آید، با Genitiv.",
@@ -852,7 +987,10 @@
       {
        "de": "**Statt eines Autos** kauft sie ein Fahrrad.",
        "fa": "به‌جای ماشین، دوچرخه می‌خرد.",
-       "en": "She is buying a bicycle instead of a car."
+       "en": "She is buying a bicycle instead of a car.",
+       "symbole": [
+        "Statt=praep_genitiv"
+       ]
       },
       {
        "fa": "با مصدر:",
@@ -861,7 +999,10 @@
       {
        "de": "**Statt zu kochen**, bestellen wir Pizza.",
        "fa": "به‌جای آشپزی، پیتزا سفارش می‌دهیم.",
-       "en": "Instead of cooking, we order pizza."
+       "en": "Instead of cooking, we order pizza.",
+       "symbole": [
+        "Statt=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -879,7 +1020,10 @@
       {
        "de": "Das ist kein Problem. Es ist **vielmehr** eine Chance.",
        "fa": "این مشکل نیست، بلکه در واقع یک فرصت است.",
-       "en": "That isn't a problem. Rather, it's an opportunity."
+       "en": "That isn't a problem. Rather, it's an opportunity.",
+       "symbole": [
+        "vielmehr=konnektor_adverb"
+       ]
       }
      ]
     }
@@ -890,42 +1034,60 @@
      "german": "Ich trinke gern Tee, während meine Schwester Kaffee bevorzugt.",
      "meaningFA": "من چای دوست دارم بنوشم، در حالی که خواهرم قهوه را ترجیح می‌دهد.",
      "meaningFAFluessig": "من چای دوست دارم، ولی خواهرم قهوه را ترجیح می‌دهد.",
-     "meaningEN": "I like drinking tea, while my sister prefers coffee."
+     "meaningEN": "I like drinking tea, while my sister prefers coffee.",
+     "symbole": [
+      "während=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Er arbeitet gern im Büro, wohingegen sie lieber von zu Hause arbeitet.",
      "meaningFA": "او دوست دارد در دفتر کار کند، در حالی که او ترجیح می‌دهد از خانه کار کند.",
      "meaningFAFluessig": "این آقا دوست دارد در دفتر کار کند، ولی آن خانم کار در خانه را ترجیح می‌دهد.",
-     "meaningEN": "He likes working in the office, whereas she prefers working from home."
+     "meaningEN": "He likes working in the office, whereas she prefers working from home.",
+     "symbole": [
+      "wohingegen=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Die Stadt ist laut, während das Dorf sehr ruhig ist.",
      "meaningFA": "شهر شلوغ است، در حالی که روستا خیلی آرام است.",
      "meaningFAFluessig": "شهر پرسروصداست، ولی روستا خیلی آرام است.",
-     "meaningEN": "The city is loud, while the village is very quiet."
+     "meaningEN": "The city is loud, while the village is very quiet.",
+     "symbole": [
+      "während=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Manche Leute mögen Sommer, während andere den Winter bevorzugen.",
      "meaningFA": "برخی افراد تابستان را دوست دارند، در حالی که برخی دیگر زمستان را ترجیح می‌دهند.",
      "meaningFAFluessig": "بعضی‌ها تابستان را دوست دارند، بعضی‌ها زمستان را.",
-     "meaningEN": "Some people like summer, while others prefer winter."
+     "meaningEN": "Some people like summer, while others prefer winter.",
+     "symbole": [
+      "während=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Sie ist sehr ordentlich, wohingegen ihr Bruder eher chaotisch ist.",
      "meaningFA": "او خیلی مرتب است، در حالی که برادرش تقریباً آشفته است.",
      "meaningFAFluessig": "او خیلی مرتب است، ولی برادرش کمی شلخته است.",
-     "meaningEN": "She is very tidy, whereas her brother is rather messy."
+     "meaningEN": "She is very tidy, whereas her brother is rather messy.",
+     "symbole": [
+      "wohingegen=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wir bevorzugen Reisen mit dem Zug, während unsere Freunde lieber fliegen.",
      "meaningFA": "ما سفر با قطار را ترجیح می‌دهیم، در حالی که دوستانمان ترجیح می‌دهند پرواز کنند.",
      "meaningFAFluessig": "ما سفر با قطار را ترجیح می‌دهیم، ولی دوستانمان هواپیما را.",
-     "meaningEN": "We prefer traveling by train, while our friends prefer flying."
+     "meaningEN": "We prefer traveling by train, while our friends prefer flying.",
+     "symbole": [
+      "während=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -1027,7 +1189,10 @@
       {
        "de": "Man lernt Wörter, **indem** man sie oft **wiederholt**.",
        "fa": "کلمه‌ها را با تکرار زیاد یاد می‌گیریم.",
-       "en": "You learn words by repeating them often."
+       "en": "You learn words by repeating them often.",
+       "symbole": [
+        "indem=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -1045,12 +1210,19 @@
       {
        "de": "**Dadurch, dass** der Zug ausfiel, kam ich zu spät.",
        "fa": "به این خاطر که قطار لغو شد، دیر رسیدم.",
-       "en": "Because the train was cancelled, I was late."
+       "en": "Because the train was cancelled, I was late.",
+       "symbole": [
+        "Dadurch=konnektor_adverb",
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Er übt täglich. **Dadurch** wird er besser.",
        "fa": "او هر روز تمرین می‌کند. از این راه بهتر می‌شود.",
-       "en": "He practises every day. This makes him better."
+       "en": "He practises every day. This makes him better.",
+       "symbole": [
+        "Dadurch=konnektor_adverb"
+       ]
       }
      ]
     },
@@ -1068,7 +1240,10 @@
       {
        "de": "Er ging, **ohne dass** ich es **merkte**.",
        "fa": "رفت، بدون اینکه من متوجه شوم.",
-       "en": "He left without my noticing."
+       "en": "He left without my noticing.",
+       "symbole": [
+        "ohne dass=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "اگر فاعل یکی باشد، ohne … zu کوتاه‌تر است.",
@@ -1077,7 +1252,10 @@
       {
        "de": "Er ging, **ohne** sich **zu verabschieden**.",
        "fa": "رفت بدون اینکه خداحافظی کند.",
-       "en": "He left without saying goodbye."
+       "en": "He left without saying goodbye.",
+       "symbole": [
+        "ohne=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -1095,7 +1273,10 @@
       {
        "de": "Er tut so, **als ob** er krank **wäre**.",
        "fa": "طوری رفتار می‌کند که انگار مریض است.",
-       "en": "He acts as if he were ill."
+       "en": "He acts as if he were ill.",
+       "symbole": [
+        "als ob=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Er tut so, **als wäre** er krank.",
@@ -1118,42 +1299,60 @@
      "german": "Sie verbesserte ihr Deutsch, indem sie jeden Tag Podcasts hörte.",
      "meaningFA": "او آلمانی‌اش را بهبود داد، با گوش‌دادن روزانه به پادکست.",
      "meaningFAFluessig": "او با گوش دادن هرروزه به پادکست آلمانی‌اش را بهتر کرد.",
-     "meaningEN": "She improved her German by listening to podcasts every day."
+     "meaningEN": "She improved her German by listening to podcasts every day.",
+     "symbole": [
+      "indem=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Er verließ den Raum, ohne dass jemand es bemerkte.",
      "meaningFA": "او اتاق را ترک کرد، بدون اینکه کسی متوجه شود.",
      "meaningFAFluessig": "از اتاق بیرون رفت، بدون اینکه کسی بفهمد.",
-     "meaningEN": "He left the room without anyone noticing."
+     "meaningEN": "He left the room without anyone noticing.",
+     "symbole": [
+      "ohne dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wir sparten Zeit, indem wir die Aufgaben aufteilten.",
      "meaningFA": "ما وقت پس‌انداز کردیم، با تقسیم کارها.",
      "meaningFAFluessig": "با تقسیم کارها در وقت صرفه‌جویی کردیم.",
-     "meaningEN": "We saved time by dividing up the tasks."
+     "meaningEN": "We saved time by dividing up the tasks.",
+     "symbole": [
+      "indem=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sie half uns, ohne dass wir sie darum gebeten hatten.",
      "meaningFA": "او به ما کمک کرد، بدون اینکه ما از او خواسته باشیم.",
      "meaningFAFluessig": "بدون اینکه از او بخواهیم، کمکمان کرد.",
-     "meaningEN": "She helped us without our having asked her to."
+     "meaningEN": "She helped us without our having asked her to.",
+     "symbole": [
+      "ohne dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Er löste das Problem, indem er einen Experten fragte.",
      "meaningFA": "او مشکل را حل کرد، با پرسیدن از یک متخصص.",
      "meaningFAFluessig": "با پرسیدن از یک متخصص مشکل را حل کرد.",
-     "meaningEN": "He solved the problem by asking an expert."
+     "meaningEN": "He solved the problem by asking an expert.",
+     "symbole": [
+      "indem=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Sie gingen weg, ohne dass sie sich verabschiedeten.",
      "meaningFA": "آن‌ها رفتند، بدون اینکه خداحافظی کنند.",
      "meaningFAFluessig": "بدون خداحافظی رفتند.",
-     "meaningEN": "They left without saying goodbye."
+     "meaningEN": "They left without saying goodbye.",
+     "symbole": [
+      "ohne dass=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -1248,12 +1447,18 @@
       {
        "de": "**Wenn** es morgen **regnet**, bleiben wir zu Hause.",
        "fa": "اگر فردا باران ببارد، در خانه می‌مانیم.",
-       "en": "If it rains tomorrow, we'll stay at home."
+       "en": "If it rains tomorrow, we'll stay at home.",
+       "symbole": [
+        "Wenn=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ruf mich an, **wenn** du Hilfe **brauchst**!",
        "fa": "اگر کمک لازم داشتی، به من زنگ بزن!",
-       "en": "Call me if you need help!"
+       "en": "Call me if you need help!",
+       "symbole": [
+        "wenn=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -1271,7 +1476,10 @@
       {
        "de": "Wenn ich Zeit habe, **komme** ich.",
        "fa": "اگر وقت داشته باشم، می‌آیم.",
-       "en": "If I have time, I'll come."
+       "en": "If I have time, I'll come.",
+       "symbole": [
+        "Wenn=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "گاهی dann هم می‌آید. فعل باز هم درست بعد از آن است.",
@@ -1280,7 +1488,11 @@
       {
        "de": "Wenn du willst, **dann komme** ich mit.",
        "fa": "اگر بخواهی، من هم می‌آیم.",
-       "en": "If you like, I'll come along."
+       "en": "If you like, I'll come along.",
+       "symbole": [
+        "Wenn=konnektor_unterordnend",
+        "dann=konnektor_adverb"
+       ]
       }
      ]
     },
@@ -1298,7 +1510,10 @@
       {
        "de": "Wenn ich morgen Zeit **habe**, **rufe** ich dich **an**.",
        "fa": "اگر فردا وقت داشته باشم، به تو زنگ می‌زنم.",
-       "en": "If I have time tomorrow, I'll call you."
+       "en": "If I have time tomorrow, I'll call you.",
+       "symbole": [
+        "Wenn=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -1323,6 +1538,9 @@
          "fa": "حتمی: زمان",
          "en": "certain: time"
         }
+       ],
+       "symbole": [
+        "Wenn=konnektor_unterordnend"
        ]
       },
       {
@@ -1335,6 +1553,9 @@
          "fa": "نامعلوم: شرط",
          "en": "open: condition"
         }
+       ],
+       "symbole": [
+        "Wenn=konnektor_unterordnend"
        ]
       }
      ]
@@ -1345,40 +1566,58 @@
      "id": "ex-1",
      "german": "Wenn ich Zeit habe, rufe ich dich an.",
      "meaningFA": "اگر وقت داشته باشم، بهت زنگ می‌زنم.",
-     "meaningEN": "If I have time, I'll call you."
+     "meaningEN": "If I have time, I'll call you.",
+     "symbole": [
+      "Wenn=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wenn es kalt wird, ziehe ich eine Jacke an.",
      "meaningFA": "اگر هوا سرد شود، یک ژاکت می‌پوشم.",
-     "meaningEN": "If it gets cold, I'll put on a jacket."
+     "meaningEN": "If it gets cold, I'll put on a jacket.",
+     "symbole": [
+      "Wenn=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wenn du Fragen hast, kannst du mich immer anrufen.",
      "meaningFA": "اگر سؤالی داری، همیشه می‌توانی به من زنگ بزنی.",
-     "meaningEN": "If you have questions, you can always call me."
+     "meaningEN": "If you have questions, you can always call me.",
+     "symbole": [
+      "Wenn=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Wenn wir früh genug losfahren, kommen wir pünktlich an.",
      "meaningFA": "اگر به‌اندازهٔ کافی زود حرکت کنیم، سر وقت می‌رسیم.",
      "meaningFAFluessig": "اگر به‌موقع راه بیفتیم، سر وقت می‌رسیم.",
-     "meaningEN": "If we leave early enough, we'll arrive on time."
+     "meaningEN": "If we leave early enough, we'll arrive on time.",
+     "symbole": [
+      "Wenn=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wenn das Wetter gut ist, machen wir einen Ausflug.",
      "meaningFA": "اگر هوا خوب باشد، یک گشت‌وگذار می‌رویم.",
      "meaningFAFluessig": "اگر هوا خوب باشد، می‌رویم گردش.",
-     "meaningEN": "If the weather is good, we'll go on an outing."
+     "meaningEN": "If the weather is good, we'll go on an outing.",
+     "symbole": [
+      "Wenn=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wenn man regelmäßig übt, lernt man schneller.",
      "meaningFA": "اگر کسی به‌طور منظم تمرین کند، سریع‌تر یاد می‌گیرد.",
      "meaningFAFluessig": "آدم اگر مرتب تمرین کند، زودتر یاد می‌گیرد.",
-     "meaningEN": "If one practices regularly, one learns faster."
+     "meaningEN": "If one practices regularly, one learns faster.",
+     "symbole": [
+      "Wenn=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -1466,7 +1705,10 @@
       {
        "de": "Es regnete stark, **sodass** wir nass **wurden**.",
        "fa": "باران شدیدی بارید، طوری که خیس شدیم.",
-       "en": "It rained heavily, so we got wet."
+       "en": "It rained heavily, so we got wet.",
+       "symbole": [
+        "sodass=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -1484,7 +1726,10 @@
       {
        "de": "Er war **so** müde, **dass** er sofort einschlief.",
        "fa": "آن‌قدر خسته بود که فوراً خوابش برد.",
-       "en": "He was so tired that he fell asleep at once."
+       "en": "He was so tired that he fell asleep at once.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "قبل از اسم solch می‌آید.",
@@ -1493,7 +1738,10 @@
       {
        "de": "Ich hatte **solchen** Hunger, **dass** ich alles aß.",
        "fa": "آن‌قدر گرسنه بودم که همه را خوردم.",
-       "en": "I was so hungry that I ate everything."
+       "en": "I was so hungry that I ate everything.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -1518,6 +1766,9 @@
          "fa": "نتیجه",
          "en": "result"
         }
+       ],
+       "symbole": [
+        "sodass=konnektor_unterordnend"
        ]
       },
       {
@@ -1530,6 +1781,9 @@
          "fa": "هدف",
          "en": "purpose"
         }
+       ],
+       "symbole": [
+        "damit=konnektor_unterordnend"
        ]
       }
      ]
@@ -1572,7 +1826,10 @@
       {
        "de": "Die Kosten steigen. **Folglich** müssen wir sparen.",
        "fa": "هزینه‌ها بالا می‌روند. در نتیجه باید صرفه‌جویی کنیم.",
-       "en": "Costs are rising. Consequently we have to save."
+       "en": "Costs are rising. Consequently we have to save.",
+       "symbole": [
+        "Folglich=konnektor_adverb"
+       ]
       }
      ]
     },
@@ -1590,7 +1847,10 @@
       {
        "de": "Das ist **zu** schön, **als dass** es wahr sein könnte.",
        "fa": "این قشنگ‌تر از آن است که حقیقت داشته باشد.",
-       "en": "That's too good to be true."
+       "en": "That's too good to be true.",
+       "symbole": [
+        "als dass=konnektor_unterordnend"
+       ]
       }
      ]
     }
@@ -1601,42 +1861,60 @@
      "german": "Es regnete stark, sodass wir zu Hause blieben.",
      "meaningFA": "باران شدید می‌بارید، به‌طوری که ما خانه ماندیم.",
      "meaningFAFluessig": "باران تندی می‌بارید، برای همین خانه ماندیم.",
-     "meaningEN": "It was raining heavily, so we stayed home."
+     "meaningEN": "It was raining heavily, so we stayed home.",
+     "symbole": [
+      "sodass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Er war so müde, dass er sofort einschlief.",
      "meaningFA": "او آنقدر خسته بود که فوراً به خواب رفت.",
      "meaningFAFluessig": "آن‌قدر خسته بود که فوری خوابش برد.",
-     "meaningEN": "He was so tired that he fell asleep immediately."
+     "meaningEN": "He was so tired that he fell asleep immediately.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Die Prüfung war so schwer, dass viele Studenten durchgefallen sind.",
      "meaningFA": "امتحان آنقدر سخت بود که بسیاری از دانشجویان مردود شدند.",
      "meaningFAFluessig": "امتحان آن‌قدر سخت بود که خیلی از دانشجوها رد شدند.",
-     "meaningEN": "The exam was so difficult that many students failed."
+     "meaningEN": "The exam was so difficult that many students failed.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Sie hat hart gearbeitet, sodass sie befördert wurde.",
      "meaningFA": "او سخت کار کرد، به‌طوری که ترفیع گرفت.",
      "meaningFAFluessig": "سخت کار کرد و برای همین ترفیع گرفت.",
-     "meaningEN": "She worked hard, so she got promoted."
+     "meaningEN": "She worked hard, so she got promoted.",
+     "symbole": [
+      "sodass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das Zimmer war so laut, dass ich nicht schlafen konnte.",
      "meaningFA": "اتاق آنقدر پرسروصدا بود که نتوانستم بخوابم.",
      "meaningFAFluessig": "اتاق آن‌قدر سروصدا داشت که نتوانستم بخوابم.",
-     "meaningEN": "The room was so loud that I couldn't sleep."
+     "meaningEN": "The room was so loud that I couldn't sleep.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wir hatten wenig Zeit, sodass wir das Meeting verkürzten.",
      "meaningFA": "ما وقت کمی داشتیم، به‌طوری که جلسه را کوتاه کردیم.",
      "meaningFAFluessig": "وقتمان کم بود، برای همین جلسه را کوتاه کردیم.",
-     "meaningEN": "We had little time, so we shortened the meeting."
+     "meaningEN": "We had little time, so we shortened the meeting.",
+     "symbole": [
+      "sodass=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -1731,7 +2009,10 @@
       {
        "de": "Er ging weg, **ohne** etwas **zu sagen**.",
        "fa": "او رفت بدون اینکه چیزی بگوید.",
-       "en": "He left without saying anything."
+       "en": "He left without saying anything.",
+       "symbole": [
+        "ohne=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "خود ohne منفی است؛ nicht اضافه نکن.",
@@ -1759,12 +2040,18 @@
       {
        "de": "**Statt zu kochen**, bestellen wir Pizza.",
        "fa": "به‌جای آشپزی، پیتزا سفارش می‌دهیم.",
-       "en": "Instead of cooking, we order pizza."
+       "en": "Instead of cooking, we order pizza.",
+       "symbole": [
+        "Statt=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Er spielt am Handy, **anstatt zu lernen**.",
        "fa": "به‌جای درس خواندن، با موبایل بازی می‌کند.",
-       "en": "He's playing on his phone instead of studying."
+       "en": "He's playing on his phone instead of studying.",
+       "symbole": [
+        "anstatt=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -1808,6 +2095,9 @@
          "fa": "aus + zu + machen",
          "en": "aus + zu + machen"
         }
+       ],
+       "symbole": [
+        "ohne=konnektor_unterordnend"
        ]
       }
      ]
@@ -1833,12 +2123,18 @@
          "fa": "دو فاعل: er و ich",
          "en": "two subjects: er and ich"
         }
+       ],
+       "symbole": [
+        "ohne dass=konnektor_unterordnend"
        ]
       },
       {
        "de": "Ich mache alles allein, **statt dass** du mir **hilfst**.",
        "fa": "همه‌ی کارها را تنها می‌کنم، به‌جای اینکه تو کمکم کنی.",
-       "en": "I do everything on my own instead of you helping me."
+       "en": "I do everything on my own instead of you helping me.",
+       "symbole": [
+        "statt dass=konnektor_unterordnend"
+       ]
       }
      ]
     }
@@ -1848,37 +2144,55 @@
      "id": "ex-1",
      "german": "Sie hat bezahlt, ohne nach dem Preis zu fragen.",
      "meaningFA": "او پول داد بدون اینکه قیمت را بپرسد.",
-     "meaningEN": "She paid without asking the price."
+     "meaningEN": "She paid without asking the price.",
+     "symbole": [
+      "ohne=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Statt den Bus zu nehmen, gehen wir zu Fuß.",
      "meaningFA": "به‌جای اینکه سوار اتوبوس شویم، پیاده می‌رویم.",
-     "meaningEN": "Instead of taking the bus, we're walking."
+     "meaningEN": "Instead of taking the bus, we're walking.",
+     "symbole": [
+      "Statt=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Man kann nicht reich werden, ohne zu arbeiten.",
      "meaningFA": "بدون کار کردن نمی‌شود پولدار شد.",
-     "meaningEN": "You can't get rich without working."
+     "meaningEN": "You can't get rich without working.",
+     "symbole": [
+      "ohne=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Anstatt anzurufen, hat er eine Nachricht geschrieben.",
      "meaningFA": "به‌جای زنگ زدن، پیام نوشت.",
-     "meaningEN": "Instead of calling, he wrote a message."
+     "meaningEN": "Instead of calling, he wrote a message.",
+     "symbole": [
+      "Anstatt=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das Kind lief über die Straße, ohne zu schauen.",
      "meaningFA": "بچه بدون اینکه نگاه کند از خیابان رد شد.",
-     "meaningEN": "The child ran across the road without looking."
+     "meaningEN": "The child ran across the road without looking.",
+     "symbole": [
+      "ohne=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Sie half mir, ohne dass ich sie fragte.",
      "meaningFA": "او به من کمک کرد بدون اینکه از او بخواهم.",
-     "meaningEN": "She helped me without my asking her."
+     "meaningEN": "She helped me without my asking her.",
+     "symbole": [
+      "ohne dass=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -1966,6 +2280,9 @@
          "fa": "دلیل، فعل آخر",
          "en": "reason, verb at the end"
         }
+       ],
+       "symbole": [
+        "weil=konnektor_unterordnend"
        ]
       },
       {
@@ -1978,6 +2295,9 @@
          "fa": "دلیل، جمله‌ی عادی",
          "en": "reason, normal clause"
         }
+       ],
+       "symbole": [
+        "denn=konnektor_nebenordnend"
        ]
       },
       {
@@ -1990,6 +2310,9 @@
          "fa": "نتیجه، بعدش فعل",
          "en": "result, then the verb"
         }
+       ],
+       "symbole": [
+        "deshalb=konnektor_adverb"
        ]
       },
       {
@@ -2002,6 +2325,9 @@
          "fa": "دلیل، اسم در Genitiv",
          "en": "reason, noun in the genitive"
         }
+       ],
+       "symbole": [
+        "Wegen=praep_genitiv"
        ]
       }
      ]
@@ -2021,7 +2347,10 @@
        "de": "Ich bin müde, **deshalb** gehe ich schlafen.",
        "fa": "خسته‌ام، برای همین می‌روم بخوابم.",
        "en": "I'm tired, so I'm going to bed.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "deshalb=konnektor_adverb"
+       ]
       },
       {
        "de": "Ich gehe schlafen, **deshalb** bin ich müde.",
@@ -2046,7 +2375,10 @@
        "de": "**Wegen des Wetters** fahren wir nicht.",
        "fa": "به خاطر هوا نمی‌رویم.",
        "en": "We're not going because of the weather.",
-       "richtig": true
+       "richtig": true,
+       "symbole": [
+        "Wegen=praep_genitiv"
+       ]
       },
       {
        "de": "**Wegen** das Wetter ist schlecht, fahren wir nicht.",
@@ -2092,12 +2424,18 @@
       {
        "de": "**Dank** deiner Hilfe habe ich die Prüfung bestanden.",
        "fa": "به لطف کمک تو در امتحان قبول شدم.",
-       "en": "Thanks to your help I passed the exam."
+       "en": "Thanks to your help I passed the exam.",
+       "symbole": [
+        "Dank=praep_dativ"
+       ]
       },
       {
        "de": "**Aufgrund** der Kälte bleibt die Schule zu.",
        "fa": "به دلیل سرما مدرسه بسته می‌ماند.",
-       "en": "Due to the cold the school remains closed."
+       "en": "Due to the cold the school remains closed.",
+       "symbole": [
+        "Aufgrund=praep_genitiv"
+       ]
       }
      ]
     }
@@ -2107,37 +2445,55 @@
      "id": "ex-1",
      "german": "Weil der Kurs voll ist, muss ich warten.",
      "meaningFA": "چون دوره پر است، باید منتظر بمانم.",
-     "meaningEN": "Because the course is full, I have to wait."
+     "meaningEN": "Because the course is full, I have to wait.",
+     "symbole": [
+      "Weil=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Der Kurs ist voll, deshalb muss ich warten.",
      "meaningFA": "دوره پر است، برای همین باید منتظر بمانم.",
-     "meaningEN": "The course is full, so I have to wait."
+     "meaningEN": "The course is full, so I have to wait.",
+     "symbole": [
+      "deshalb=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wegen einer Baustelle kommt der Bus später.",
      "meaningFA": "به خاطر کارگاه ساختمانی، اتوبوس دیرتر می‌آید.",
-     "meaningEN": "Because of roadworks the bus is coming later."
+     "meaningEN": "Because of roadworks the bus is coming later.",
+     "symbole": [
+      "Wegen=praep_genitiv"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich rufe an, denn ich habe eine Frage.",
      "meaningFA": "زنگ می‌زنم، چون یک سؤال دارم.",
-     "meaningEN": "I'm calling because I have a question."
+     "meaningEN": "I'm calling because I have a question.",
+     "symbole": [
+      "denn=konnektor_nebenordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Dank der neuen Straße sind wir schneller da.",
      "meaningFA": "به لطف جاده‌ی جدید زودتر می‌رسیم.",
-     "meaningEN": "Thanks to the new road we get there faster."
+     "meaningEN": "Thanks to the new road we get there faster.",
+     "symbole": [
+      "Dank=praep_dativ"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Sie hat Zahnschmerzen, darum geht sie zum Arzt.",
      "meaningFA": "دندان‌درد دارد، به این دلیل پیش دکتر می‌رود.",
-     "meaningEN": "She has toothache, so she's going to the doctor."
+     "meaningEN": "She has toothache, so she's going to the doctor.",
+     "symbole": [
+      "darum=konnektor_adverb"
+     ]
     }
    ],
    "tables": [
@@ -2238,17 +2594,26 @@
       {
        "de": "**Weil** es stürmt, fahren keine Züge.",
        "fa": "چون طوفان است، قطاری حرکت نمی‌کند.",
-       "en": "Because it is stormy, no trains are running."
+       "en": "Because it is stormy, no trains are running.",
+       "symbole": [
+        "Weil=konnektor_unterordnend"
+       ]
       },
       {
        "de": "**Wegen des Sturms** fahren keine Züge.",
        "fa": "به خاطر طوفان قطاری حرکت نمی‌کند.",
-       "en": "Because of the storm no trains are running."
+       "en": "Because of the storm no trains are running.",
+       "symbole": [
+        "Wegen=praep_genitiv"
+       ]
       },
       {
        "de": "**Trotz des Regens** spielen die Kinder draußen.",
        "fa": "با وجود باران، بچه‌ها بیرون بازی می‌کنند.",
-       "en": "Despite the rain the children are playing outside."
+       "en": "Despite the rain the children are playing outside.",
+       "symbole": [
+        "Trotz=praep_genitiv"
+       ]
       }
      ]
     },
@@ -2310,7 +2675,10 @@
       {
        "de": "**Innerhalb einer Woche** war alles fertig.",
        "fa": "در عرض یک هفته همه چیز آماده بود.",
-       "en": "Everything was ready within a week."
+       "en": "Everything was ready within a week.",
+       "symbole": [
+        "Innerhalb=praep_genitiv"
+       ]
       }
      ]
     },
@@ -2356,7 +2724,10 @@
       {
        "de": "**Außer meinem Bruder** waren alle da.",
        "fa": "به‌جز برادرم همه بودند.",
-       "en": "Everyone was there except my brother."
+       "en": "Everyone was there except my brother.",
+       "symbole": [
+        "Außer=praep_dativ"
+       ]
       }
      ]
     },
@@ -2381,6 +2752,9 @@
          "fa": "هر دو درست",
          "en": "both correct"
         }
+       ],
+       "symbole": [
+        "Laut=praep_dativ"
        ]
       },
       {
@@ -2408,7 +2782,10 @@
       {
        "de": "**Wegen des schlechten Wetters** bleiben wir hier.",
        "fa": "به خاطر هوای بد اینجا می‌مانیم.",
-       "en": "Because of the bad weather we're staying here."
+       "en": "Because of the bad weather we're staying here.",
+       "symbole": [
+        "Wegen=praep_genitiv"
+       ]
       }
      ]
     }
@@ -2418,31 +2795,46 @@
      "id": "ex-1",
      "german": "Trotz der hohen Preise war das Restaurant voll.",
      "meaningFA": "با وجود قیمت‌های بالا، رستوران پر بود.",
-     "meaningEN": "Despite the high prices the restaurant was full."
+     "meaningEN": "Despite the high prices the restaurant was full.",
+     "symbole": [
+      "Trotz=praep_genitiv"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Während des Unterrichts sind die Handys aus.",
      "meaningFA": "در طول کلاس موبایل‌ها خاموش‌اند.",
-     "meaningEN": "During the lesson phones are switched off."
+     "meaningEN": "During the lesson phones are switched off.",
+     "symbole": [
+      "Während=praep_genitiv"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Statt eines Briefes schickte er eine E-Mail.",
      "meaningFA": "به‌جای نامه یک ایمیل فرستاد.",
-     "meaningEN": "Instead of a letter he sent an e-mail."
+     "meaningEN": "Instead of a letter he sent an e-mail.",
+     "symbole": [
+      "Statt=praep_genitiv"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Aufgrund eines Fehlers wurde die Rechnung geändert.",
      "meaningFA": "به دلیل یک اشتباه، صورت‌حساب تغییر کرد.",
-     "meaningEN": "Due to a mistake the bill was changed."
+     "meaningEN": "Due to a mistake the bill was changed.",
+     "symbole": [
+      "Aufgrund=praep_genitiv"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Mithilfe einer App lernt sie neue Wörter.",
      "meaningFA": "به کمک یک اپ کلمه‌های تازه یاد می‌گیرد.",
-     "meaningEN": "She learns new words with the help of an app."
+     "meaningEN": "She learns new words with the help of an app.",
+     "symbole": [
+      "Mithilfe=praep_genitiv"
+     ]
     },
     {
      "id": "ex-6",
@@ -2550,7 +2942,10 @@
       {
        "de": "**Falls** du Zeit **hast**, hilf mir bitte.",
        "fa": "اگر احیاناً وقت داری، لطفاً به من کمک کن.",
-       "en": "If you happen to have time, please help me."
+       "en": "If you happen to have time, please help me.",
+       "symbole": [
+        "Falls=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "کلمه‌ی sofern رسمی است و یعنی «به شرطی که».",
@@ -2559,7 +2954,10 @@
       {
        "de": "Wir beginnen um neun, **sofern** alle da **sind**.",
        "fa": "ساعت نه شروع می‌کنیم، به شرطی که همه باشند.",
-       "en": "We'll start at nine provided that everyone is here."
+       "en": "We'll start at nine provided that everyone is here.",
+       "symbole": [
+        "sofern=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -2595,7 +2993,10 @@
       {
        "de": "Ich komme, **vorausgesetzt, dass** ich frei **habe**.",
        "fa": "می‌آیم، به شرط اینکه تعطیل باشم.",
-       "en": "I'll come, provided I have the day off."
+       "en": "I'll come, provided I have the day off.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "de": "**Angenommen**, du **gewinnst**: Was machst du?",
@@ -2609,7 +3010,10 @@
       {
        "de": "Wir fahren oder bleiben, **je nachdem, wie** das Wetter **ist**.",
        "fa": "می‌رویم یا می‌مانیم، بسته به اینکه هوا چطور باشد.",
-       "en": "We'll go or stay, depending on what the weather is like."
+       "en": "We'll go or stay, depending on what the weather is like.",
+       "symbole": [
+        "oder=konnektor_nebenordnend"
+       ]
       }
      ]
     },
@@ -2644,6 +3048,9 @@
          "fa": "وگرنه، و هم «غیر از این»",
          "en": "otherwise, and also \"apart from that\""
         }
+       ],
+       "symbole": [
+        "sonst=konnektor_adverb"
        ]
       }
      ]
@@ -2681,12 +3088,18 @@
          "fa": "فعل آخر",
          "en": "verb at the end"
         }
+       ],
+       "symbole": [
+        "dass=konnektor_unterordnend"
        ]
       },
       {
        "de": "Ich fahre Rad, **außer wenn** es **schneit**.",
        "fa": "دوچرخه‌سواری می‌کنم، مگر وقتی که برف ببارد.",
-       "en": "I cycle except when it snows."
+       "en": "I cycle except when it snows.",
+       "symbole": [
+        "wenn=konnektor_unterordnend"
+       ]
       }
      ]
     }
@@ -2696,31 +3109,47 @@
      "id": "ex-1",
      "german": "Falls er anruft, sag ihm bitte Bescheid.",
      "meaningFA": "اگر احیاناً زنگ زد، لطفاً به او خبر بده.",
-     "meaningEN": "If he happens to call, please let him know."
+     "meaningEN": "If he happens to call, please let him know.",
+     "symbole": [
+      "Falls=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sofern nichts dazwischenkommt, sehen wir uns am Montag.",
      "meaningFA": "اگر چیزی پیش نیاید، دوشنبه همدیگر را می‌بینیم.",
-     "meaningEN": "Provided nothing comes up, we'll see each other on Monday."
+     "meaningEN": "Provided nothing comes up, we'll see each other on Monday.",
+     "symbole": [
+      "Sofern=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Zieh dich warm an, sonst wirst du krank.",
      "meaningFA": "لباس گرم بپوش، وگرنه مریض می‌شوی.",
-     "meaningEN": "Dress warmly, otherwise you'll get ill."
+     "meaningEN": "Dress warmly, otherwise you'll get ill.",
+     "symbole": [
+      "sonst=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Bitte zahlen Sie bis Freitag, andernfalls verlieren Sie den Platz.",
      "meaningFA": "لطفاً تا جمعه پرداخت کنید، وگرنه جایتان را از دست می‌دهید.",
-     "meaningEN": "Please pay by Friday, otherwise you will lose your place."
+     "meaningEN": "Please pay by Friday, otherwise you will lose your place.",
+     "symbole": [
+      "bis=praep_akkusativ",
+      "andernfalls=konnektor_adverb"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Ich helfe dir gern, vorausgesetzt, dass du mich rechtzeitig fragst.",
      "meaningFA": "با کمال میل کمکت می‌کنم، به شرط اینکه به‌موقع بگویی.",
-     "meaningEN": "I'm happy to help you, provided you ask me in time."
+     "meaningEN": "I'm happy to help you, provided you ask me in time.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
@@ -2826,6 +3255,9 @@
      "fa": "«Da» در ابتدای جمله رسمی‌تر از «weil» است.",
      "en": "'Da' at the start of a sentence sounds more formal than 'weil'."
     }
+   ],
+   "symbole": [
+    "Da=konnektor_unterordnend"
    ]
   },
   {
@@ -2850,6 +3282,9 @@
      "fa": "«weil» دلیل را بیان می‌کند.",
      "en": "'weil' gives a reason."
     }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
    ]
   },
   {
@@ -2873,6 +3308,9 @@
      "fa": "در جملهٔ پیرو با «weil»، فعل در انتها می‌آید.",
      "en": "In a 'weil' clause, the verb goes at the end."
     }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
    ]
   },
   {
@@ -2903,6 +3341,9 @@
      "fa": "وقتی «da» اول بیاید، فعل جملهٔ اصلی بلافاصله بعدش می‌آید.",
      "en": "When 'da' comes first, the main clause verb follows directly."
     }
+   ],
+   "symbole": [
+    "Da=konnektor_unterordnend"
    ]
   },
   {
@@ -2932,6 +3373,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
    ]
   },
   {
@@ -2961,6 +3405,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
    ]
   },
   {
@@ -2990,6 +3437,9 @@
      "fa": "چون باران می‌بارد، با اتوبوس می‌رویم.",
      "en": "As it is raining, we're taking the bus."
     }
+   ],
+   "symbole": [
+    "Da=konnektor_unterordnend"
    ]
   },
   {
@@ -3014,6 +3464,9 @@
      "fa": "خانه می‌مانم، چون مریضم.",
      "en": "I'm staying at home because I'm ill."
     }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
    ]
   },
   {
@@ -3039,6 +3492,9 @@
      "fa": "«Obwohl» تضاد را بیان می‌کند.",
      "en": "'Obwohl' expresses a contrast."
     }
+   ],
+   "symbole": [
+    "Obwohl=konnektor_unterordnend"
    ]
   },
   {
@@ -3062,6 +3518,9 @@
      "fa": "«obwohl» تضاد را وصل می‌کند.",
      "en": "'obwohl' connects a contrast."
     }
+   ],
+   "symbole": [
+    "obwohl=konnektor_unterordnend"
    ]
   },
   {
@@ -3086,6 +3545,9 @@
      "fa": "«Obgleich» شکل رسمی‌تر «obwohl» است.",
      "en": "'Obgleich' is a more formal variant of 'obwohl'."
     }
+   ],
+   "symbole": [
+    "Obgleich=konnektor_unterordnend"
    ]
   },
   {
@@ -3113,6 +3575,9 @@
      "fa": "فعل در انتهای جملهٔ پیرو با «obwohl» می‌آید.",
      "en": "The verb goes at the end of the 'obwohl' clause."
     }
+   ],
+   "symbole": [
+    "obwohl=konnektor_unterordnend"
    ]
   },
   {
@@ -3145,6 +3610,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Trotz=praep_genitiv"
    ]
   },
   {
@@ -3170,6 +3638,9 @@
      "fa": "می‌آیم، حتی اگر دیر شود.",
      "en": "I'll come even if it gets late."
     }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
    ]
   },
   {
@@ -3206,6 +3677,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Obwohl=konnektor_unterordnend"
    ]
   },
   {
@@ -3230,6 +3704,9 @@
      "fa": "با اینکه خسته است، به کار ادامه می‌دهد.",
      "en": "Although he is tired, he goes on working."
     }
+   ],
+   "symbole": [
+    "Obwohl=konnektor_unterordnend"
    ]
   },
   {
@@ -3255,6 +3732,9 @@
      "fa": "وقتی فاعل یکسان باشد، از «um ... zu» استفاده می‌شود.",
      "en": "With the same subject, 'um ... zu' is used."
     }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
    ]
   },
   {
@@ -3278,6 +3758,9 @@
      "fa": "وقتی فاعل متفاوت باشد، از «damit» استفاده می‌شود، نه «um ... zu».",
      "en": "With different subjects, 'damit' is used, not 'um ... zu'."
     }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
    ]
   },
   {
@@ -3302,6 +3785,9 @@
      "fa": "«um ... zu» + مصدر در انتها.",
      "en": "'um ... zu' + infinitive at the end."
     }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
    ]
   },
   {
@@ -3330,6 +3816,9 @@
      "fa": "«damit» + فاعل + ... + فعل در انتها.",
      "en": "'damit' + subject + ... + verb at the end."
     }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
    ]
   },
   {
@@ -3362,6 +3851,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
    ]
   },
   {
@@ -3394,6 +3886,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
    ]
   },
   {
@@ -3431,6 +3926,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
    ]
   },
   {
@@ -3488,6 +3986,9 @@
      "fa": "«während» اینجا به‌معنای تقابل است (نه زمان).",
      "en": "'während' here as a contrast (not time)."
     }
+   ],
+   "symbole": [
+    "während=konnektor_unterordnend"
    ]
   },
   {
@@ -3540,6 +4041,9 @@
      "fa": "«während» اینجا تقابل بین دو گروه را نشان می‌دهد.",
      "en": "'während' shows a contrast between two groups here."
     }
+   ],
+   "symbole": [
+    "während=konnektor_unterordnend"
    ]
   },
   {
@@ -3571,6 +4075,9 @@
      "fa": "«wohingegen» در ترتیب واژگان مانند «während» رفتار می‌کند.",
      "en": "'wohingegen' behaves like 'während' in word order."
     }
+   ],
+   "symbole": [
+    "wohingegen=konnektor_unterordnend"
    ]
   },
   {
@@ -3596,6 +4103,9 @@
      "fa": "او درس نمی‌خواند. به‌جایش فوتبال بازی می‌کند.",
      "en": "He isn't studying. Instead he is playing football."
     }
+   ],
+   "symbole": [
+    "Stattdessen=konnektor_adverb"
    ]
   },
   {
@@ -3621,6 +4131,9 @@
      "fa": "به‌جای آشپزی، پیتزا سفارش می‌دهیم.",
      "en": "Instead of cooking, we order pizza."
     }
+   ],
+   "symbole": [
+    "Statt=konnektor_unterordnend"
    ]
   },
   {
@@ -3650,6 +4163,9 @@
      "fa": "به‌جای ماشین، دوچرخه می‌خرد.",
      "en": "She is buying a bicycle instead of a car."
     }
+   ],
+   "symbole": [
+    "Statt=praep_genitiv"
    ]
   },
   {
@@ -3674,6 +4190,9 @@
      "fa": "آنا تابستان را دوست دارد، در حالی که شوهرش زمستان را.",
      "en": "While Anna loves the summer, her husband likes the winter."
     }
+   ],
+   "symbole": [
+    "Während=konnektor_unterordnend"
    ]
   },
   {
@@ -3699,6 +4218,9 @@
      "fa": "«indem» وسیله/روش را توصیف می‌کند.",
      "en": "'indem' describes the means/method."
     }
+   ],
+   "symbole": [
+    "indem=konnektor_unterordnend"
    ]
   },
   {
@@ -3722,6 +4244,9 @@
      "fa": "«ohne dass» نبود یک شرایط همراه را نشان می‌دهد.",
      "en": "'ohne dass' indicates a missing accompanying circumstance."
     }
+   ],
+   "symbole": [
+    "ohne dass=konnektor_unterordnend"
    ]
   },
   {
@@ -3746,6 +4271,9 @@
      "fa": "«indem» وسیلهٔ حل مشکل را نشان می‌دهد.",
      "en": "'indem' shows the means of solving the problem."
     }
+   ],
+   "symbole": [
+    "indem=konnektor_unterordnend"
    ]
   },
   {
@@ -3775,6 +4303,9 @@
      "fa": "فعل در انتهای جملهٔ «ohne dass» می‌آید.",
      "en": "The verb goes at the end of the 'ohne dass' clause."
     }
+   ],
+   "symbole": [
+    "ohne dass=konnektor_unterordnend"
    ]
   },
   {
@@ -3800,6 +4331,10 @@
      "fa": "به این خاطر که قطار لغو شد، دیر رسیدم.",
      "en": "Because the train was cancelled, I was late."
     }
+   ],
+   "symbole": [
+    "Dadurch=konnektor_adverb",
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -3825,6 +4360,9 @@
      "fa": "طوری رفتار می‌کند که انگار مریض است.",
      "en": "He acts as if he were ill."
     }
+   ],
+   "symbole": [
+    "als ob=konnektor_unterordnend"
    ]
   },
   {
@@ -3855,6 +4393,9 @@
      "fa": "کلمه‌ها را با تکرار زیاد یاد می‌گیریم.",
      "en": "You learn words by repeating them often."
     }
+   ],
+   "symbole": [
+    "indem=konnektor_unterordnend"
    ]
   },
   {
@@ -3879,6 +4420,9 @@
      "fa": "بدون اینکه کلمه‌ای بگوید رفت.",
      "en": "He left without saying a word."
     }
+   ],
+   "symbole": [
+    "ohne=konnektor_unterordnend"
    ]
   },
   {
@@ -3904,6 +4448,9 @@
      "fa": "«wenn» یک شرط واقعی را معرفی می‌کند.",
      "en": "'wenn' introduces a real condition."
     }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
    ]
   },
   {
@@ -3927,6 +4474,9 @@
      "fa": "وقتی «wenn» اول بیاید، فعل جملهٔ اصلی بلافاصله بعدش می‌آید.",
      "en": "When 'wenn' comes first, the main clause verb follows directly."
     }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
    ]
   },
   {
@@ -3951,6 +4501,9 @@
      "fa": "جملهٔ شرطی واقعی: Präsens در Indikativ.",
      "en": "Real conditional: present tense in the indicative."
     }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
    ]
   },
   {
@@ -3981,6 +4534,9 @@
      "fa": "بعد از جملهٔ «wenn»، بلافاصله فعل جملهٔ اصلی می‌آید.",
      "en": "After the 'wenn' clause, the main clause verb comes right after."
     }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
    ]
   },
   {
@@ -4010,6 +4566,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
    ]
   },
   {
@@ -4035,6 +4594,9 @@
      "fa": "اگر وقت داشته باشم، می‌آیم.",
      "en": "If I have time, I'll come."
     }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
    ]
   },
   {
@@ -4073,6 +4635,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
    ]
   },
   {
@@ -4130,6 +4695,9 @@
      "fa": "«sodass» پیامد/نتیجه را نشان می‌دهد.",
      "en": "'sodass' indicates a consequence/result."
     }
+   ],
+   "symbole": [
+    "sodass=konnektor_unterordnend"
    ]
   },
   {
@@ -4153,6 +4721,9 @@
      "fa": "«so» + صفت + «dass» یک پیامد قوی را نشان می‌دهد.",
      "en": "'so' + adjective + 'dass' shows a strong consequence."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -4177,6 +4748,9 @@
      "fa": "«so ... dass» جدا می‌آید و صفت در وسط آن قرار می‌گیرد.",
      "en": "'so ... dass' is split, with the adjective in the middle."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -4206,6 +4780,9 @@
      "fa": "«sodass» + فعل در انتهای جملهٔ پیرو.",
      "en": "'sodass' + verb at the end of the subordinate clause."
     }
+   ],
+   "symbole": [
+    "sodass=konnektor_unterordnend"
    ]
   },
   {
@@ -4231,6 +4808,9 @@
      "fa": "آن‌قدر خسته بود که فوراً خوابش برد.",
      "en": "He was so tired that he fell asleep at once."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -4256,6 +4836,9 @@
      "fa": "هزینه‌ها بالا می‌روند. در نتیجه باید صرفه‌جویی کنیم.",
      "en": "Costs are rising. Consequently we have to save."
     }
+   ],
+   "symbole": [
+    "Folglich=konnektor_adverb"
    ]
   },
   {
@@ -4286,6 +4869,9 @@
      "fa": "آن‌قدر گرسنه بودم که همه را خوردم.",
      "en": "I was so hungry that I ate everything."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -4310,6 +4896,9 @@
      "fa": "خیلی خسته بود، طوری که فوراً خوابش برد.",
      "en": "He was very tired, so that he fell asleep at once."
     }
+   ],
+   "symbole": [
+    "sodass=konnektor_unterordnend"
    ]
   },
   {
@@ -4339,6 +4928,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "ohne=konnektor_unterordnend"
    ]
   },
   {
@@ -4368,6 +4960,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Statt=konnektor_unterordnend"
    ]
   },
   {
@@ -4397,6 +4992,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "ohne=konnektor_unterordnend"
    ]
   },
   {
@@ -4428,6 +5026,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Statt=konnektor_unterordnend"
    ]
   },
   {
@@ -4453,6 +5054,9 @@
      "fa": "به‌جای درس خواندن، با موبایل بازی می‌کند.",
      "en": "He's playing on his phone instead of studying."
     }
+   ],
+   "symbole": [
+    "anstatt=konnektor_unterordnend"
    ]
   },
   {
@@ -4485,6 +5089,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "ohne=konnektor_unterordnend"
    ]
   },
   {
@@ -4514,6 +5121,9 @@
      "fa": "او رفت بدون اینکه چیزی بگوید.",
      "en": "He left without saying anything."
     }
+   ],
+   "symbole": [
+    "ohne=konnektor_unterordnend"
    ]
   },
   {
@@ -4538,6 +5148,9 @@
      "fa": "به جای درس خواندن با موبایل بازی می‌کند.",
      "en": "Instead of studying, he plays on his phone."
     }
+   ],
+   "symbole": [
+    "Statt=konnektor_unterordnend"
    ]
   },
   {
@@ -4567,6 +5180,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Wegen=praep_genitiv"
    ]
   },
   {
@@ -4596,6 +5212,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
    ]
   },
   {
@@ -4625,6 +5244,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Dank=praep_dativ"
    ]
   },
   {
@@ -4658,6 +5280,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Wegen=praep_genitiv"
    ]
   },
   {
@@ -4690,6 +5315,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
    ]
   },
   {
@@ -4722,6 +5350,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Wegen=praep_genitiv"
    ]
   },
   {
@@ -4782,6 +5413,9 @@
      "fa": "چون خسته‌ام، می‌روم بخوابم.",
      "en": "Because I'm tired, I'm going to bed."
     }
+   ],
+   "symbole": [
+    "Weil=konnektor_unterordnend"
    ]
   },
   {
@@ -4811,6 +5445,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Trotz=praep_genitiv"
    ]
   },
   {
@@ -4869,6 +5506,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Wegen=praep_genitiv"
    ]
   },
   {
@@ -4902,6 +5542,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Trotz=praep_genitiv"
    ]
   },
   {
@@ -4927,6 +5570,9 @@
      "fa": "در عرض یک هفته همه چیز آماده بود.",
      "en": "Everything was ready within a week."
     }
+   ],
+   "symbole": [
+    "Innerhalb=praep_genitiv"
    ]
   },
   {
@@ -4952,6 +5598,9 @@
      "fa": "به خاطر هوای بد اینجا می‌مانیم.",
      "en": "Because of the bad weather we're staying here."
     }
+   ],
+   "symbole": [
+    "Wegen=praep_genitiv"
    ]
   },
   {
@@ -5012,6 +5661,9 @@
      "fa": "به خاطر توفان هیچ قطاری حرکت نمی‌کند.",
      "en": "Because of the storm no trains are running."
     }
+   ],
+   "symbole": [
+    "Wegen=praep_genitiv"
    ]
   },
   {
@@ -5041,6 +5693,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "sonst=konnektor_adverb"
    ]
   },
   {
@@ -5099,6 +5754,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Falls=konnektor_unterordnend"
    ]
   },
   {
@@ -5131,6 +5789,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Falls=konnektor_unterordnend"
    ]
   },
   {
@@ -5156,6 +5817,9 @@
      "fa": "ساعت نه شروع می‌کنیم، به شرطی که همه باشند.",
      "en": "We'll start at nine provided that everyone is here."
     }
+   ],
+   "symbole": [
+    "sofern=konnektor_unterordnend"
    ]
   },
   {
@@ -5181,6 +5845,9 @@
      "fa": "می‌رویم یا می‌مانیم، بسته به اینکه هوا چطور باشد.",
      "en": "We'll go or stay, depending on what the weather is like."
     }
+   ],
+   "symbole": [
+    "oder=konnektor_nebenordnend"
    ]
   },
   {
@@ -5227,6 +5894,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "sonst=konnektor_adverb"
    ]
   },
   {
@@ -5251,6 +5921,9 @@
      "fa": "اگر احیاناً وقت داری، لطفاً کمکم کن.",
      "en": "If you happen to have time, please help me."
     }
+   ],
+   "symbole": [
+    "Falls=konnektor_unterordnend"
    ]
   }
  ]

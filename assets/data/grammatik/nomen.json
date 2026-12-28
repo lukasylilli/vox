@@ -62,7 +62,11 @@
       {
        "de": "**Der** Tisch ist neu, aber **die** Tür ist alt.",
        "fa": "میز نو است، ولی در قدیمی است.",
-       "en": "The table is new, but the door is old."
+       "en": "The table is new, but the door is old.",
+       "symbole": [
+        "Der Tisch=mNan",
+        "die Tür=fNan"
+       ]
       }
      ]
     },
@@ -109,12 +113,18 @@
       {
        "de": "**Die** Wohnung ist hell.",
        "fa": "خانه روشن است.",
-       "en": "The flat is bright."
+       "en": "The flat is bright.",
+       "symbole": [
+        "Die Wohnung=fNan"
+       ]
       },
       {
        "de": "**Das** Mädchen wohnt dort.",
        "fa": "دختر آنجا زندگی می‌کند.",
-       "en": "The girl lives there."
+       "en": "The girl lives there.",
+       "symbole": [
+        "Das Mädchen=nNan"
+       ]
       }
      ]
     },
@@ -151,7 +161,11 @@
       {
        "de": "**Die** Lehrerin fragt **das** Kind.",
        "fa": "معلم (زن) از بچه می‌پرسد.",
-       "en": "The teacher asks the child."
+       "en": "The teacher asks the child.",
+       "symbole": [
+        "Die Lehrerin=fNan",
+        "das Kind=nAan"
+       ]
       }
      ]
     },
@@ -197,7 +211,10 @@
       {
        "de": "**Die** Stadt ist groß.",
        "fa": "شهر بزرگ است.",
-       "en": "The city is big."
+       "en": "The city is big.",
+       "symbole": [
+        "Die Stadt=fNan"
+       ]
       }
      ]
     }
@@ -219,6 +236,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "die Wohnung=fNan"
      ]
     },
     {
@@ -237,6 +257,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "die Freiheit=fNan"
      ]
     },
     {
@@ -255,6 +278,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "das Mädchen=nNan"
      ]
     },
     {
@@ -273,6 +299,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "der Lehrer=mNan"
      ]
     },
     {
@@ -291,13 +320,19 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "die Möglichkeit=fNan"
      ]
     },
     {
      "id": "ex-6",
      "german": "der Tisch",
      "meaningFA": "میز",
-     "meaningEN": "the table"
+     "meaningEN": "the table",
+     "symbole": [
+      "der Tisch=mNan"
+     ]
     }
    ],
    "tables": [
@@ -450,7 +485,10 @@
       {
        "de": "**Die** Universität ist im Zentrum.",
        "fa": "دانشگاه در مرکز شهر است.",
-       "en": "The university is in the centre."
+       "en": "The university is in the centre.",
+       "symbole": [
+        "Die Universität=fNan"
+       ]
       }
      ]
     },
@@ -515,7 +553,10 @@
       {
        "de": "**Das** Museum ist heute geschlossen.",
        "fa": "موزه امروز بسته است.",
-       "en": "The museum is closed today."
+       "en": "The museum is closed today.",
+       "symbole": [
+        "Das Museum=nNan"
+       ]
       }
      ]
     },
@@ -575,7 +616,10 @@
       {
        "de": "**Der** Frühling beginnt im März.",
        "fa": "بهار در ماه مارس شروع می‌شود.",
-       "en": "Spring begins in March."
+       "en": "Spring begins in March.",
+       "symbole": [
+        "Der Frühling=mNan"
+       ]
       }
      ]
     },
@@ -658,12 +702,19 @@
       {
        "de": "**Der** Drucker funktioniert nicht.",
        "fa": "پرینتر کار نمی‌کند.",
-       "en": "The printer isn't working."
+       "en": "The printer isn't working.",
+       "symbole": [
+        "Der Drucker=mNan"
+       ]
       },
       {
        "de": "**Die** Lampe steht neben dem Bett.",
        "fa": "چراغ کنار تخت است.",
-       "en": "The lamp is next to the bed."
+       "en": "The lamp is next to the bed.",
+       "symbole": [
+        "Die Lampe=fNan",
+        "dem Bett=nDan"
+       ]
       }
      ]
     }
@@ -673,37 +724,58 @@
      "id": "ex-1",
      "german": "Die Bäckerei öffnet um sechs Uhr.",
      "meaningFA": "نانوایی ساعت شش باز می‌کند.",
-     "meaningEN": "The bakery opens at six o'clock."
+     "meaningEN": "The bakery opens at six o'clock.",
+     "symbole": [
+      "Die Bäckerei=fNan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die Musik ist zu laut.",
      "meaningFA": "صدای موسیقی خیلی بلند است.",
-     "meaningEN": "The music is too loud."
+     "meaningEN": "The music is too loud.",
+     "symbole": [
+      "Die Musik=fNan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Das Dokument liegt auf dem Schreibtisch.",
      "meaningFA": "سند روی میز تحریر است.",
-     "meaningEN": "The document is on the desk."
+     "meaningEN": "The document is on the desk.",
+     "symbole": [
+      "Das Dokument=nNan",
+      "dem Schreibtisch=mDan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Der Tourismus ist wichtig für die Stadt.",
      "meaningFA": "گردشگری برای شهر مهم است.",
-     "meaningEN": "Tourism is important for the city."
+     "meaningEN": "Tourism is important for the city.",
+     "symbole": [
+      "Der Tourismus=mNan",
+      "die Stadt=fAan"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Der Fahrer wartet vor dem Haus.",
      "meaningFA": "راننده جلوی خانه منتظر است.",
-     "meaningEN": "The driver is waiting in front of the house."
+     "meaningEN": "The driver is waiting in front of the house.",
+     "symbole": [
+      "Der Fahrer=mNan",
+      "dem Haus=nDan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Das Messer ist sehr scharf.",
      "meaningFA": "چاقو خیلی تیز است.",
-     "meaningEN": "The knife is very sharp."
+     "meaningEN": "The knife is very sharp.",
+     "symbole": [
+      "Das Messer=nNan"
+     ]
     }
    ],
    "tables": [
@@ -886,7 +958,11 @@
       {
        "de": "**Der** Sommer war dieses Jahr sehr heiß.",
        "fa": "تابستان امسال خیلی گرم بود.",
-       "en": "Summer was very hot this year."
+       "en": "Summer was very hot this year.",
+       "symbole": [
+        "Der Sommer=mNan",
+        "dieses Jahr=nAqn"
+       ]
       }
      ]
     },
@@ -933,7 +1009,10 @@
       {
        "de": "Sie hat **eine** Eins in Mathematik.",
        "fa": "در ریاضی بهترین نمره را دارد.",
-       "en": "She has the top mark in maths."
+       "en": "She has the top mark in maths.",
+       "symbole": [
+        "eine Eins=fNun"
+       ]
       }
      ]
     },
@@ -988,7 +1067,10 @@
       {
        "de": "**Das** Lernen macht heute Spaß.",
        "fa": "یادگیری امروز لذت‌بخش است.",
-       "en": "Learning is fun today."
+       "en": "Learning is fun today.",
+       "symbole": [
+        "Das Lernen=nNav"
+       ]
       }
      ]
     },
@@ -1038,7 +1120,10 @@
       {
        "de": "**Das** Bier steht im Kühlschrank.",
        "fa": "آبجو در یخچال است.",
-       "en": "The beer is in the fridge."
+       "en": "The beer is in the fridge.",
+       "symbole": [
+        "Das Bier=nNan"
+       ]
       }
      ]
     }
@@ -1048,37 +1133,57 @@
      "id": "ex-1",
      "german": "Der Freitag ist mein freier Tag.",
      "meaningFA": "جمعه روز تعطیل من است.",
-     "meaningEN": "Friday is my day off."
+     "meaningEN": "Friday is my day off.",
+     "symbole": [
+      "Der Freitag=mNan",
+      "mein freier Tag=mNuen"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Der Schnee liegt auf den Bergen.",
      "meaningFA": "برف روی کوه‌هاست.",
-     "meaningEN": "The snow is on the mountains."
+     "meaningEN": "The snow is on the mountains.",
+     "symbole": [
+      "Der Schnee=mNan",
+      "den Bergen=pDan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Die Nacht war kurz.",
      "meaningFA": "شب کوتاه بود.",
-     "meaningEN": "The night was short."
+     "meaningEN": "The night was short.",
+     "symbole": [
+      "Die Nacht=fNan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Die Rose riecht wunderbar.",
      "meaningFA": "گل رز بوی خیلی خوبی دارد.",
-     "meaningEN": "The rose smells wonderful."
+     "meaningEN": "The rose smells wonderful.",
+     "symbole": [
+      "Die Rose=fNan"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das Schwimmen tut mir gut.",
      "meaningFA": "شنا برایم خوب است.",
-     "meaningEN": "Swimming does me good."
+     "meaningEN": "Swimming does me good.",
+     "symbole": [
+      "Das Schwimmen=nNav"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Das Gold ist sehr teuer geworden.",
      "meaningFA": "طلا خیلی گران شده است.",
-     "meaningEN": "Gold has become very expensive."
+     "meaningEN": "Gold has become very expensive.",
+     "symbole": [
+      "Das Gold=nNan"
+     ]
     }
    ],
    "tables": [
@@ -1214,12 +1319,18 @@
       {
        "de": "**Die** Haustür ist offen, obwohl niemand da ist.",
        "fa": "در خانه باز است، با اینکه کسی نیست.",
-       "en": "The front door is open although nobody is there."
+       "en": "The front door is open although nobody is there.",
+       "symbole": [
+        "Die Haustür=fNan"
+       ]
       },
       {
        "de": "Wo ist hier **der** Krankenhausparkplatz?",
        "fa": "پارکینگ بیمارستان کجاست؟",
-       "en": "Where is the hospital car park?"
+       "en": "Where is the hospital car park?",
+       "symbole": [
+        "der Krankenhausparkplatz=mNan"
+       ]
       }
      ]
     },
@@ -1289,7 +1400,11 @@
       {
        "de": "**Das** Gespräch hat eine Stunde gedauert.",
        "fa": "گفتگو یک ساعت طول کشید.",
-       "en": "The conversation lasted an hour."
+       "en": "The conversation lasted an hour.",
+       "symbole": [
+        "Das Gespräch=nNan",
+        "eine Stunde=fAun"
+       ]
       }
      ]
     },
@@ -1326,7 +1441,10 @@
       {
        "de": "**Die** EU hat neue Regeln beschlossen.",
        "fa": "اتحادیه‌ی اروپا قاعده‌های تازه‌ای تصویب کرده است.",
-       "en": "The EU has adopted new rules."
+       "en": "The EU has adopted new rules.",
+       "symbole": [
+        "Die EU=fNan"
+       ]
       }
      ]
     },
@@ -1381,7 +1499,10 @@
       {
        "de": "**Das** Training beginnt um halb sieben.",
        "fa": "تمرین ساعت شش و نیم شروع می‌شود.",
-       "en": "The training starts at half past six."
+       "en": "The training starts at half past six.",
+       "symbole": [
+        "Das Training=nNan"
+       ]
       }
      ]
     }
@@ -1391,31 +1512,49 @@
      "id": "ex-1",
      "german": "Das Wörterbuch hat mir sehr geholfen.",
      "meaningFA": "فرهنگ لغت خیلی کمکم کرد.",
-     "meaningEN": "The dictionary helped me a lot."
+     "meaningEN": "The dictionary helped me a lot.",
+     "symbole": [
+      "Das Wörterbuch=nNan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Der Schreibtisch passt genau in die Ecke.",
      "meaningFA": "میز تحریر دقیقاً در گوشه جا می‌شود.",
-     "meaningEN": "The desk fits exactly into the corner."
+     "meaningEN": "The desk fits exactly into the corner.",
+     "symbole": [
+      "Der Schreibtisch=mNan",
+      "die Ecke=fAan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Das Gemüse kommt direkt vom Bauernhof.",
      "meaningFA": "سبزی مستقیم از مزرعه می‌آید.",
-     "meaningEN": "The vegetables come straight from the farm."
+     "meaningEN": "The vegetables come straight from the farm.",
+     "symbole": [
+      "Das Gemüse=nNan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Die Geschichte hat ein trauriges Ende.",
      "meaningFA": "داستان پایان غمگینی دارد.",
-     "meaningEN": "The story has a sad ending."
+     "meaningEN": "The story has a sad ending.",
+     "symbole": [
+      "Die Geschichte=fNan",
+      "ein trauriges Ende=nAuen"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Der LKW steht seit gestern vor dem Haus.",
      "meaningFA": "کامیون از دیروز جلوی خانه است.",
-     "meaningEN": "The lorry has been outside the house since yesterday."
+     "meaningEN": "The lorry has been outside the house since yesterday.",
+     "symbole": [
+      "Der LKW=mNan",
+      "dem Haus=nDan"
+     ]
     },
     {
      "id": "ex-6",
@@ -1562,7 +1701,10 @@
       {
        "de": "**Die** Leiter steht noch im Keller.",
        "fa": "نردبان هنوز در زیرزمین است.",
-       "en": "The ladder is still in the basement."
+       "en": "The ladder is still in the basement.",
+       "symbole": [
+        "Die Leiter=fNan"
+       ]
       }
      ]
     },
@@ -1614,12 +1756,18 @@
       {
        "de": "**Das** Gehalt wird am Monatsende überwiesen.",
        "fa": "حقوق آخر ماه واریز می‌شود.",
-       "en": "The salary is transferred at the end of the month."
+       "en": "The salary is transferred at the end of the month.",
+       "symbole": [
+        "Das Gehalt=nNan"
+       ]
       },
       {
        "de": "**Der** Gehalt an Zucker ist zu hoch.",
        "fa": "مقدار قند زیاد است.",
-       "en": "The sugar content is too high."
+       "en": "The sugar content is too high.",
+       "symbole": [
+        "Der Gehalt=mNan"
+       ]
       }
      ]
     },
@@ -1684,12 +1832,18 @@
       {
        "de": "**Das** Ergebnis überrascht niemanden.",
        "fa": "نتیجه کسی را غافلگیر نمی‌کند.",
-       "en": "The result surprises nobody."
+       "en": "The result surprises nobody.",
+       "symbole": [
+        "Das Ergebnis=nNan"
+       ]
       },
       {
        "de": "**Der** Irrtum wurde schnell bemerkt.",
        "fa": "اشتباه زود معلوم شد.",
-       "en": "The error was noticed quickly."
+       "en": "The error was noticed quickly.",
+       "symbole": [
+        "Der Irrtum=mNan"
+       ]
       }
      ]
     }
@@ -1699,25 +1853,37 @@
      "id": "ex-1",
      "german": "Der See ist im Winter zugefroren.",
      "meaningFA": "دریاچه در زمستان یخ می‌زند.",
-     "meaningEN": "The lake is frozen over in winter."
+     "meaningEN": "The lake is frozen over in winter.",
+     "symbole": [
+      "Der See=mNan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die See war gestern sehr rau.",
      "meaningFA": "دریا دیروز خیلی مواج بود.",
-     "meaningEN": "The sea was very rough yesterday."
+     "meaningEN": "The sea was very rough yesterday.",
+     "symbole": [
+      "Die See=fNan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Die Steuer auf Benzin soll steigen.",
      "meaningFA": "قرار است مالیات بنزین بالا برود.",
-     "meaningEN": "The tax on petrol is supposed to rise."
+     "meaningEN": "The tax on petrol is supposed to rise.",
+     "symbole": [
+      "Die Steuer=fNan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Der zweite Band erscheint im Herbst.",
      "meaningFA": "جلد دوم پاییز منتشر می‌شود.",
-     "meaningEN": "The second volume will be published in autumn."
+     "meaningEN": "The second volume will be published in autumn.",
+     "symbole": [
+      "Der zweite Band=mNaen"
+     ]
     },
     {
      "id": "ex-5",
@@ -1729,7 +1895,11 @@
      "id": "ex-6",
      "german": "Das Wachstum der Wirtschaft hat sich verlangsamt.",
      "meaningFA": "رشد اقتصاد کند شده است.",
-     "meaningEN": "Economic growth has slowed down."
+     "meaningEN": "Economic growth has slowed down.",
+     "symbole": [
+      "Das Wachstum=nNan",
+      "der Wirtschaft=fGan"
+     ]
     }
    ],
    "tables": [
@@ -1867,7 +2037,10 @@
       {
        "de": "Ich habe ein **Kind**, sie hat zwei **Kinder**.",
        "fa": "من یک بچه دارم، او دو بچه دارد.",
-       "en": "I have one child, she has two children."
+       "en": "I have one child, she has two children.",
+       "symbole": [
+        "ein Kind=nAun"
+       ]
       },
       {
        "fa": "خیلی وقت‌ها Umlaut هم اضافه می‌شود:",
@@ -1930,7 +2103,10 @@
       {
        "de": "Ich kaufe **ein** Buch.",
        "fa": "یک کتاب می‌خرم.",
-       "en": "I'm buying a book."
+       "en": "I'm buying a book.",
+       "symbole": [
+        "ein Buch=nAun"
+       ]
       },
       {
        "de": "Ich kaufe **Bücher**.",
@@ -1964,7 +2140,10 @@
       {
        "de": "Meine Schwester hat zwei **Kinder**.",
        "fa": "خواهرم دو بچه دارد.",
-       "en": "My sister has two children."
+       "en": "My sister has two children.",
+       "symbole": [
+        "Meine Schwester=fNun"
+       ]
       }
      ]
     }
@@ -1974,25 +2153,41 @@
      "id": "ex-1",
      "german": "der Tisch → die Tische",
      "meaningFA": "میز → میزها",
-     "meaningEN": "table → tables"
+     "meaningEN": "table → tables",
+     "symbole": [
+      "der Tisch=mNan",
+      "die Tische=pNan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "das Kind → die Kinder",
      "meaningFA": "بچه → بچه‌ها",
-     "meaningEN": "child → children"
+     "meaningEN": "child → children",
+     "symbole": [
+      "das Kind=nNan",
+      "die Kinder=pNan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "die Blume → die Blumen",
      "meaningFA": "گل → گل‌ها",
-     "meaningEN": "flower → flowers"
+     "meaningEN": "flower → flowers",
+     "symbole": [
+      "die Blume=fNan",
+      "die Blumen=pNan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "das Auto → die Autos",
      "meaningFA": "ماشین → ماشین‌ها",
-     "meaningEN": "car → cars"
+     "meaningEN": "car → cars",
+     "symbole": [
+      "das Auto=nNan",
+      "die Autos=pNan"
+     ]
     },
     {
      "id": "ex-5",
@@ -2005,13 +2200,21 @@
        "fa": "Umlaut بدون پایانه.",
        "en": "Umlaut without an ending."
       }
+     ],
+     "symbole": [
+      "der Apfel=mNan",
+      "die Äpfel=pNan"
      ]
     },
     {
      "id": "ex-6",
      "german": "das Buch → die Bücher",
      "meaningFA": "کتاب → کتاب‌ها",
-     "meaningEN": "book → books"
+     "meaningEN": "book → books",
+     "symbole": [
+      "das Buch=nNan",
+      "die Bücher=pNan"
+     ]
     }
    ],
    "tables": [
@@ -2124,7 +2327,10 @@
       {
        "de": "In diesem Haus gibt es zehn **Wohnungen**.",
        "fa": "در این ساختمان ده آپارتمان هست.",
-       "en": "There are ten flats in this building."
+       "en": "There are ten flats in this building.",
+       "symbole": [
+        "diesem Haus=nDqn"
+       ]
       }
      ]
     },
@@ -2161,7 +2367,10 @@
       {
        "de": "**Die Mädchen** spielen Tennis.",
        "fa": "دخترها تنیس بازی می‌کنند.",
-       "en": "The girls are playing tennis."
+       "en": "The girls are playing tennis.",
+       "symbole": [
+        "Die Mädchen=pNan"
+       ]
       }
      ]
     },
@@ -2252,12 +2461,18 @@
       {
        "de": "Ich spiele mit den **Kindern**.",
        "fa": "با بچه‌ها بازی می‌کنم.",
-       "en": "I'm playing with the children."
+       "en": "I'm playing with the children.",
+       "symbole": [
+        "den Kindern=pDan"
+       ]
       },
       {
        "de": "Meine **Eltern** wohnen in Graz.",
        "fa": "پدر و مادرم در گراتس زندگی می‌کنند.",
-       "en": "My parents live in Graz."
+       "en": "My parents live in Graz.",
+       "symbole": [
+        "Meine Eltern=pNun"
+       ]
       }
      ]
     }
@@ -2267,13 +2482,19 @@
      "id": "ex-1",
      "german": "Die Ärztinnen arbeiten heute bis acht Uhr.",
      "meaningFA": "خانم‌دکترها امروز تا ساعت هشت کار می‌کنند.",
-     "meaningEN": "The doctors are working until eight today."
+     "meaningEN": "The doctors are working until eight today.",
+     "symbole": [
+      "Die Ärztinnen=pNan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die Züge fahren alle zehn Minuten.",
      "meaningFA": "قطارها هر ده دقیقه می‌روند.",
-     "meaningEN": "The trains run every ten minutes."
+     "meaningEN": "The trains run every ten minutes.",
+     "symbole": [
+      "Die Züge=pNan"
+     ]
     },
     {
      "id": "ex-3",
@@ -2291,13 +2512,20 @@
      "id": "ex-5",
      "german": "Die Leute warten vor dem Museum.",
      "meaningFA": "مردم جلوی موزه منتظرند.",
-     "meaningEN": "People are waiting outside the museum."
+     "meaningEN": "People are waiting outside the museum.",
+     "symbole": [
+      "Die Leute=pNan",
+      "dem Museum=nDan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Er hilft den Nachbarn im Garten.",
      "meaningFA": "او به همسایه‌ها در باغچه کمک می‌کند.",
-     "meaningEN": "He helps the neighbours in the garden."
+     "meaningEN": "He helps the neighbours in the garden.",
+     "symbole": [
+      "den Nachbarn=pDan"
+     ]
     }
    ],
    "tables": [
@@ -2425,6 +2653,9 @@
          "fa": "آرتیکل از کلمه‌ی آخر می‌آید",
          "en": "the article comes from the last word"
         }
+       ],
+       "symbole": [
+        "Die Haustür=fNan"
        ]
       },
       {
@@ -2475,7 +2706,10 @@
       {
        "de": "Der **Kartoffelsalat** schmeckt gut.",
        "fa": "سالاد سیب‌زمینی خوشمزه است.",
-       "en": "The potato salad tastes good."
+       "en": "The potato salad tastes good.",
+       "symbole": [
+        "Der Kartoffelsalat=mNan"
+       ]
       }
      ]
     },
@@ -2493,7 +2727,10 @@
       {
        "de": "Wo ist meine **Zahnbürste**?",
        "fa": "مسواکم کجاست؟",
-       "en": "Where is my toothbrush?"
+       "en": "Where is my toothbrush?",
+       "symbole": [
+        "meine Zahnbürste=fNun"
+       ]
       },
       {
        "de": "Wo ist meine Zahn Bürste?",
@@ -2504,7 +2741,10 @@
       {
        "de": "Wir treffen uns an der **Bushaltestelle**.",
        "fa": "در ایستگاه اتوبوس همدیگر را می‌بینیم.",
-       "en": "We're meeting at the bus stop."
+       "en": "We're meeting at the bus stop.",
+       "symbole": [
+        "der Bushaltestelle=fDan"
+       ]
       }
      ]
     }
@@ -2514,7 +2754,12 @@
      "id": "ex-1",
      "german": "das Haus + die Tür → die Haustür",
      "meaningFA": "خانه + در → درِ خانه",
-     "meaningEN": "house + door → front door"
+     "meaningEN": "house + door → front door",
+     "symbole": [
+      "das Haus=nNan",
+      "die Tür=fNan",
+      "die Haustür=fNan"
+     ]
     },
     {
      "id": "ex-2",
@@ -2527,6 +2772,10 @@
        "fa": "عنصر پیوندی -s-.",
        "en": "Linking element -s-."
       }
+     ],
+     "symbole": [
+      "der Platz=mNan",
+      "der Arbeitsplatz=mNan"
      ]
     },
     {
@@ -2540,25 +2789,44 @@
        "fa": "عنصر پیوندی -n-.",
        "en": "Linking element -n-."
       }
+     ],
+     "symbole": [
+      "die Sonne=fNan",
+      "die Brille=fNan",
+      "die Sonnenbrille=fNan"
      ]
     },
     {
      "id": "ex-4",
      "german": "das Kind + der Garten → der Kindergarten",
      "meaningFA": "بچه + باغ → مهدکودک",
-     "meaningEN": "child + garden → kindergarten"
+     "meaningEN": "child + garden → kindergarten",
+     "symbole": [
+      "das Kind=nNan",
+      "der Garten=mNan",
+      "der Kindergarten=mNan"
+     ]
     },
     {
      "id": "ex-5",
      "german": "das Wasser + die Flasche → die Wasserflasche",
      "meaningFA": "آب + بطری → بطری آب",
-     "meaningEN": "water + bottle → water bottle"
+     "meaningEN": "water + bottle → water bottle",
+     "symbole": [
+      "das Wasser=nNan",
+      "die Flasche=fNan",
+      "die Wasserflasche=fNan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "der Bahn(hof) + die Straße → die Bahnhofstraße",
      "meaningFA": "ایستگاه قطار + خیابان → خیابان ایستگاه",
-     "meaningEN": "station + street → station street"
+     "meaningEN": "station + street → station street",
+     "symbole": [
+      "die Straße=fNan",
+      "die Bahnhofstraße=fNan"
+     ]
     }
    ],
    "tables": [
@@ -2672,7 +2940,10 @@
       {
        "de": "Unsere **Waschmaschine** ist kaputt.",
        "fa": "ماشین لباس‌شویی ما خراب است.",
-       "en": "Our washing machine is broken."
+       "en": "Our washing machine is broken.",
+       "symbole": [
+        "Unsere Waschmaschine=fNun"
+       ]
       },
       {
        "de": "Unsere Waschenmaschine ist kaputt.",
@@ -2715,7 +2986,11 @@
       {
        "de": "Ich suche seit Mai eine neue Wohnung und lese jede **Wohnungsanzeige**.",
        "fa": "از ماه مه دنبال خانه‌ام و هر آگهی خانه را می‌خوانم.",
-       "en": "I've been looking for a new flat since May and read every housing ad."
+       "en": "I've been looking for a new flat since May and read every housing ad.",
+       "symbole": [
+        "eine neue Wohnung=fAuen",
+        "jede Wohnungsanzeige=fAqn"
+       ]
       },
       {
        "fa": "این -s- جمع یا مالکیت نیست، فقط دو کلمه را به هم وصل می‌کند.",
@@ -2737,7 +3012,11 @@
       {
        "de": "Das **Kinderzimmer** ist neben dem **Küchenfenster**.",
        "fa": "اتاق بچه‌ها کنار پنجره‌ی آشپزخانه است.",
-       "en": "The children's room is next to the kitchen window."
+       "en": "The children's room is next to the kitchen window.",
+       "symbole": [
+        "Das Kinderzimmer=nNan",
+        "dem Küchenfenster=nDan"
+       ]
       },
       {
        "de": "Die **U-Bahn** kommt in zwei Minuten.",
@@ -2752,37 +3031,58 @@
      "id": "ex-1",
      "german": "Der Rotwein steht im Kühlschrank.",
      "meaningFA": "شراب قرمز در یخچال است.",
-     "meaningEN": "The red wine is in the fridge."
+     "meaningEN": "The red wine is in the fridge.",
+     "symbole": [
+      "Der Rotwein=mNan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "In der Großstadt ist das Leben teuer.",
      "meaningFA": "زندگی در شهر بزرگ گران است.",
-     "meaningEN": "Life is expensive in a big city."
+     "meaningEN": "Life is expensive in a big city.",
+     "symbole": [
+      "der Großstadt=fDan",
+      "das Leben=nNav"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Vor der Fahrprüfung hatte sie große Prüfungsangst.",
      "meaningFA": "قبل از امتحان رانندگی خیلی اضطراب امتحان داشت.",
-     "meaningEN": "She was very anxious before her driving test."
+     "meaningEN": "She was very anxious before her driving test.",
+     "symbole": [
+      "der Fahrprüfung=fDan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Wir brauchen eine Taschenlampe für den Keller.",
      "meaningFA": "برای زیرزمین چراغ‌قوه لازم داریم.",
-     "meaningEN": "We need a torch for the cellar."
+     "meaningEN": "We need a torch for the cellar.",
+     "symbole": [
+      "eine Taschenlampe=fAun",
+      "den Keller=mAan"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Der Kinderarzt hat heute bis vier Uhr geöffnet.",
      "meaningFA": "پزشک اطفال امروز تا ساعت چهار باز است.",
-     "meaningEN": "The paediatrician is open until four today."
+     "meaningEN": "The paediatrician is open until four today.",
+     "symbole": [
+      "Der Kinderarzt=mNan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Der Geburtstagskuchen steht schon auf dem Tisch.",
      "meaningFA": "کیک تولد روی میز است.",
-     "meaningEN": "The birthday cake is already on the table."
+     "meaningEN": "The birthday cake is already on the table.",
+     "symbole": [
+      "Der Geburtstagskuchen=mNan",
+      "dem Tisch=mDan"
+     ]
     }
    ],
    "tables": [
@@ -2889,6 +3189,9 @@
          "fa": "Nominativ",
          "en": "nominative"
         }
+       ],
+       "symbole": [
+        "Der Kollege=mNan"
        ]
       },
       {
@@ -2901,6 +3204,9 @@
          "fa": "Akkusativ",
          "en": "accusative"
         }
+       ],
+       "symbole": [
+        "den Kollegen=mAan"
        ]
       },
       {
@@ -2913,6 +3219,9 @@
          "fa": "Dativ",
          "en": "dative"
         }
+       ],
+       "symbole": [
+        "dem Kollegen=mDan"
        ]
       },
       {
@@ -2978,7 +3287,11 @@
       {
        "de": "Der Polizist hilft **dem Touristen**.",
        "fa": "پلیس به گردشگر کمک می‌کند.",
-       "en": "The police officer is helping the tourist."
+       "en": "The police officer is helping the tourist.",
+       "symbole": [
+        "Der Polizist=mNan",
+        "dem Touristen=mDan"
+       ]
       }
      ]
     },
@@ -3011,7 +3324,10 @@
       {
        "de": "Ich helfe **der Kundin**.",
        "fa": "به خانم مشتری کمک می‌کنم.",
-       "en": "I am helping the customer."
+       "en": "I am helping the customer.",
+       "symbole": [
+        "der Kundin=fDan"
+       ]
       }
      ]
     }
@@ -3033,6 +3349,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "den Studenten=mAan"
      ]
     },
     {
@@ -3040,34 +3359,54 @@
      "german": "Wir helfen dem Kollegen bei der Arbeit.",
      "meaningFA": "ما به همکار در کار کمک می‌کنیم.",
      "meaningFAFluessig": "در کار به همکارمان کمک می‌کنیم.",
-     "meaningEN": "We help the colleague with the work."
+     "meaningEN": "We help the colleague with the work.",
+     "symbole": [
+      "dem Kollegen=mDan",
+      "der Arbeit=fDan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Sie spricht mit dem Herrn dort drüben.",
      "meaningFA": "او با آن آقا آنجا صحبت می‌کند.",
      "meaningFAFluessig": "با آن آقایی که آنجاست حرف می‌زند.",
-     "meaningEN": "She is talking to the gentleman over there."
+     "meaningEN": "She is talking to the gentleman over there.",
+     "symbole": [
+      "dem Herrn=mDan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Der Lehrer lobt den Jungen für seine Arbeit.",
      "meaningFA": "معلم آن پسر را برای کارش تحسین می‌کند.",
      "meaningFAFluessig": "معلم از کار آن پسر تعریف می‌کند.",
-     "meaningEN": "The teacher praises the boy for his work."
+     "meaningEN": "The teacher praises the boy for his work.",
+     "symbole": [
+      "Der Lehrer=mNan",
+      "den Jungen=mAan",
+      "seine Arbeit=fAun"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das Verhalten des Menschen ist oft unvorhersehbar.",
      "meaningFA": "رفتار انسان اغلب غیرقابل پیش‌بینی است.",
      "meaningFAFluessig": "خیلی وقت‌ها نمی‌شود رفتار انسان را پیش‌بینی کرد.",
-     "meaningEN": "Human behavior is often unpredictable."
+     "meaningEN": "Human behavior is often unpredictable.",
+     "symbole": [
+      "Das Verhalten=nNav",
+      "des Menschen=mGan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Ich habe dem Nachbarn eine Frage gestellt.",
      "meaningFA": "من از همسایه یک سؤال پرسیدم.",
-     "meaningEN": "I asked the neighbor a question."
+     "meaningEN": "I asked the neighbor a question.",
+     "symbole": [
+      "dem Nachbarn=mDan",
+      "eine Frage=fAun"
+     ]
     }
    ],
    "tables": [
@@ -3162,6 +3501,10 @@
          "fa": "مذکر: با -s",
          "en": "masculine: with -s"
         }
+       ],
+       "symbole": [
+        "das Auto=nNan",
+        "meines Vaters=mGun"
        ]
       },
       {
@@ -3174,6 +3517,10 @@
          "fa": "مؤنث: بدون -s",
          "en": "feminine: no -s"
         }
+       ],
+       "symbole": [
+        "die Tasche=fNan",
+        "meiner Mutter=fGun"
        ]
       },
       {
@@ -3183,7 +3530,11 @@
       {
        "de": "Das ist das Auto **von meinem Vater**.",
        "fa": "این ماشین پدرم است.",
-       "en": "This is my father's car."
+       "en": "This is my father's car.",
+       "symbole": [
+        "das Auto=nNan",
+        "meinem Vater=mDun"
+       ]
       }
      ]
     },
@@ -3220,7 +3571,11 @@
       {
        "de": "Das Dach **des Hauses** ist rot.",
        "fa": "سقف خانه قرمز است.",
-       "en": "The roof of the house is red."
+       "en": "The roof of the house is red.",
+       "symbole": [
+        "Das Dach=nNan",
+        "des Hauses=nGan"
+       ]
       }
      ]
     },
@@ -3259,39 +3614,62 @@
      "id": "ex-1",
      "german": "Das ist das Auto meines Bruders.",
      "meaningFA": "این ماشین برادرم است.",
-     "meaningEN": "This is my brother's car."
+     "meaningEN": "This is my brother's car.",
+     "symbole": [
+      "das Auto=nNan",
+      "meines Bruders=mGun"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die Farbe des Himmels ändert sich.",
      "meaningFA": "رنگ آسمان تغییر می‌کند.",
-     "meaningEN": "The color of the sky is changing."
+     "meaningEN": "The color of the sky is changing.",
+     "symbole": [
+      "Die Farbe=fNan",
+      "des Himmels=mGan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Der Titel des Buches gefällt mir.",
      "meaningFA": "عنوان کتاب را دوست دارم.",
-     "meaningEN": "I like the title of the book."
+     "meaningEN": "I like the title of the book.",
+     "symbole": [
+      "Der Titel=mNan",
+      "des Buches=nGan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Trotz des schlechten Wetters gehen wir spazieren.",
      "meaningFA": "با وجود هوای بد، ما به پیاده‌روی می‌رویم.",
      "meaningFAFluessig": "با اینکه هوا بد است، می‌رویم قدم بزنیم.",
-     "meaningEN": "Despite the bad weather, we're going for a walk."
+     "meaningEN": "Despite the bad weather, we're going for a walk.",
+     "symbole": [
+      "des schlechten Wetters=nGaen"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wegen der Verspätung haben wir den Zug verpasst.",
      "meaningFA": "به دلیل تأخیر، قطار را از دست دادیم.",
      "meaningFAFluessig": "به خاطر تأخیر به قطار نرسیدیم.",
-     "meaningEN": "Due to the delay, we missed the train."
+     "meaningEN": "Due to the delay, we missed the train.",
+     "symbole": [
+      "der Verspätung=fGan",
+      "den Zug=mAan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Das ist die Idee von unserem Kollegen. (Alltagssprache)",
      "meaningFA": "این ایدهٔ همکارمان است. (زبان محاوره)",
-     "meaningEN": "That's our colleague's idea. (colloquial)"
+     "meaningEN": "That's our colleague's idea. (colloquial)",
+     "symbole": [
+      "die Idee=fNan",
+      "unserem Kollegen=mDun"
+     ]
     }
    ],
    "tables": [
@@ -3403,7 +3781,10 @@
       {
        "de": "Die **Bearbeitung** dauert zwei Wochen.",
        "fa": "رسیدگی دو هفته طول می‌کشد.",
-       "en": "Processing takes two weeks."
+       "en": "Processing takes two weeks.",
+       "symbole": [
+        "Die Bearbeitung=fNan"
+       ]
       }
      ]
     },
@@ -3440,7 +3821,10 @@
       {
        "de": "**Das Rauchen** ist hier verboten.",
        "fa": "سیگار کشیدن اینجا ممنوع است.",
-       "en": "Smoking is forbidden here."
+       "en": "Smoking is forbidden here.",
+       "symbole": [
+        "Das Rauchen=nNv"
+       ]
       }
      ]
     },
@@ -3507,6 +3891,9 @@
          "fa": "هم‌زمان",
          "en": "at the same time"
         }
+       ],
+       "symbole": [
+        "Beim Essen=praep_artikel_dativ:n+nDv"
        ]
       },
       {
@@ -3519,6 +3906,10 @@
          "fa": "هدف",
          "en": "purpose"
         }
+       ],
+       "symbole": [
+        "Zum Lesen=praep_artikel_dativ:n+nDv",
+        "eine Brille=fAun"
        ]
       },
       {
@@ -3543,6 +3934,9 @@
        "fa": "مصدر به‌عنوان اسم (همیشه خنثی).",
        "en": "Infinitive as a noun (always neuter)."
       }
+     ],
+     "symbole": [
+      "Das Lesen=nNv"
      ]
     },
     {
@@ -3550,35 +3944,53 @@
      "german": "Die Bearbeitung des Antrags dauert zwei Wochen.",
      "meaningFA": "پردازش درخواست دو هفته طول می‌کشد.",
      "meaningFAFluessig": "رسیدگی به درخواست دو هفته طول می‌کشد.",
-     "meaningEN": "Processing the application takes two weeks."
+     "meaningEN": "Processing the application takes two weeks.",
+     "symbole": [
+      "Die Bearbeitung=fNan",
+      "des Antrags=mGan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Die Schönheit der Landschaft beeindruckt uns.",
      "meaningFA": "زیبایی منظره ما را تحت تأثیر قرار می‌دهد.",
      "meaningFAFluessig": "محو زیبایی این منظره شده‌ایم.",
-     "meaningEN": "The beauty of the landscape impresses us."
+     "meaningEN": "The beauty of the landscape impresses us.",
+     "symbole": [
+      "Die Schönheit=fNan",
+      "der Landschaft=fGan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Beim Kochen höre ich gern Musik.",
      "meaningFA": "هنگام آشپزی دوست دارم موسیقی گوش کنم.",
      "meaningFAFluessig": "موقع آشپزی دوست دارم موسیقی گوش بدهم.",
-     "meaningEN": "While cooking, I like to listen to music."
+     "meaningEN": "While cooking, I like to listen to music.",
+     "symbole": [
+      "Beim Kochen=praep_artikel_dativ:n+nDv"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Die Entwicklung neuer Technologien geht schnell voran.",
      "meaningFA": "توسعهٔ فناوری‌های جدید سریع پیش می‌رود.",
      "meaningFAFluessig": "فناوری‌های تازه با سرعت پیشرفت می‌کنند.",
-     "meaningEN": "The development of new technologies is progressing quickly."
+     "meaningEN": "The development of new technologies is progressing quickly.",
+     "symbole": [
+      "Die Entwicklung=fNan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Freundlichkeit des Personals war beeindruckend.",
      "meaningFA": "مهربانی کارکنان چشمگیر بود.",
      "meaningFAFluessig": "مهربانی کارکنان واقعاً به دلمان نشست.",
-     "meaningEN": "The friendliness of the staff was impressive."
+     "meaningEN": "The friendliness of the staff was impressive.",
+     "symbole": [
+      "Die Freundlichkeit=fNan",
+      "des Personals=nGan"
+     ]
     }
    ],
    "tables": [
@@ -3798,7 +4210,11 @@
       {
        "de": "Sie ist **Angestellte** bei der Post.",
        "fa": "او کارمند پست است.",
-       "en": "She is an employee at the post office."
+       "en": "She is an employee at the post office.",
+       "symbole": [
+        "Angestellte=fNj",
+        "der Post=fDan"
+       ]
       },
       {
        "fa": "جمع بدون آرتیکل -e دارد:",
@@ -3871,7 +4287,10 @@
       {
        "de": "Gibt es **etwas Neues**?",
        "fa": "خبر تازه‌ای هست؟",
-       "en": "Is there anything new?"
+       "en": "Is there anything new?",
+       "symbole": [
+        "etwas Neues=nAs"
+       ]
       }
      ]
     }
@@ -3893,6 +4312,11 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Mein Bruder=mNun",
+      "Angestellter=mNj",
+      "einer Bank=fDun"
      ]
     },
     {
@@ -3900,7 +4324,10 @@
      "german": "Die Angestellte hat mir sehr geholfen.",
      "meaningFA": "آن کارمند (زن) خیلی به من کمک کرد.",
      "meaningFAFluessig": "آن خانم کارمند خیلی کمکم کرد.",
-     "meaningEN": "The (female) employee helped me a lot."
+     "meaningEN": "The (female) employee helped me a lot.",
+     "symbole": [
+      "Die Angestellte=fNj"
+     ]
     },
     {
      "id": "ex-3",
@@ -3918,6 +4345,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "Alle Angestellten=pNj"
      ]
     },
     {
@@ -3937,6 +4367,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "einen Bekannten=mAs"
      ]
     },
     {
@@ -3944,7 +4377,11 @@
      "german": "Die Abgeordneten stimmen heute über das Gesetz ab.",
      "meaningFA": "نمایندگان امروز درباره‌ی این قانون رأی می‌دهند.",
      "meaningFAFluessig": "نماینده‌ها امروز به این قانون رأی می‌دهند.",
-     "meaningEN": "The members of parliament vote on the law today."
+     "meaningEN": "The members of parliament vote on the law today.",
+     "symbole": [
+      "Die Abgeordneten=pNs",
+      "das Gesetz=nAan"
+     ]
     },
     {
      "id": "ex-6",
@@ -3962,6 +4399,9 @@
         }
        ]
       }
+     ],
+     "symbole": [
+      "etwas Neues=nAs"
      ]
     }
    ],
@@ -4080,12 +4520,19 @@
       {
        "de": "Er tat es gegen **den Willen** seines Vaters.",
        "fa": "این کار را برخلاف خواست پدرش کرد.",
-       "en": "He did it against his father’s will."
+       "en": "He did it against his father’s will.",
+       "symbole": [
+        "den Willen=mAan",
+        "seines Vaters=mGun"
+       ]
       },
       {
        "de": "Am Anfang **des Namens** steht ein A.",
        "fa": "اول این نام A هست.",
-       "en": "There is an A at the beginning of the name."
+       "en": "There is an A at the beginning of the name.",
+       "symbole": [
+        "des Namens=mGan"
+       ]
       }
      ]
     },
@@ -4103,12 +4550,20 @@
       {
        "de": "Der Arzt untersucht **das Herz**.",
        "fa": "پزشک قلب را معاینه می‌کند.",
-       "en": "The doctor is examining the heart."
+       "en": "The doctor is examining the heart.",
+       "symbole": [
+        "Der Arzt=mNan",
+        "das Herz=nAan"
+       ]
       },
       {
        "de": "Mein Opa hat Probleme mit **dem Herzen**.",
        "fa": "پدربزرگم مشکل قلبی دارد.",
-       "en": "My grandpa has problems with his heart."
+       "en": "My grandpa has problems with his heart.",
+       "symbole": [
+        "Mein Opa=mNun",
+        "dem Herzen=nDan"
+       ]
       },
       {
        "de": "Das wünsche ich dir **von Herzen**.",
@@ -4136,7 +4591,10 @@
       {
        "de": "Die **Herren** warten draußen.",
        "fa": "آقایان بیرون منتظرند.",
-       "en": "The gentlemen are waiting outside."
+       "en": "The gentlemen are waiting outside.",
+       "symbole": [
+        "Die Herren=pNan"
+       ]
       },
       {
        "fa": "اسم‌هایی که با -or تمام می‌شوند جزو این گروه نیستند:",
@@ -4145,7 +4603,10 @@
       {
        "de": "Ich frage **den Professor**.",
        "fa": "از استاد می‌پرسم.",
-       "en": "I am asking the professor."
+       "en": "I am asking the professor.",
+       "symbole": [
+        "den Professor=mAan"
+       ]
       },
       {
        "de": "Ich frage den Professoren.",
@@ -4161,37 +4622,58 @@
      "id": "ex-1",
      "german": "Können Sie mir bitte Ihren Namen buchstabieren?",
      "meaningFA": "می‌شود لطفاً نامتان را هجی کنید؟",
-     "meaningEN": "Could you please spell your name for me?"
+     "meaningEN": "Could you please spell your name for me?",
+     "symbole": [
+      "Ihren Namen=mAun"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die Operation am Herzen dauerte drei Stunden.",
      "meaningFA": "عمل قلب سه ساعت طول کشید.",
-     "meaningEN": "The heart operation took three hours."
+     "meaningEN": "The heart operation took three hours.",
+     "symbole": [
+      "Die Operation=fNan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Dieser Gedanke lässt mich nicht los.",
      "meaningFA": "این فکر رهایم نمی‌کند.",
-     "meaningEN": "This thought won’t leave me."
+     "meaningEN": "This thought won’t leave me.",
+     "symbole": [
+      "Dieser Gedanke=mNqn"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich habe einen Brief an Herrn Moser geschrieben.",
      "meaningFA": "نامه‌ای به آقای موزر نوشتم.",
-     "meaningEN": "I have written a letter to Mr Moser."
+     "meaningEN": "I have written a letter to Mr Moser.",
+     "symbole": [
+      "einen Brief=mAun"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Der Autor des Buches spricht mit einem Journalisten.",
      "meaningFA": "نویسنده‌ی کتاب با یک روزنامه‌نگار حرف می‌زند.",
-     "meaningEN": "The author of the book is talking to a journalist."
+     "meaningEN": "The author of the book is talking to a journalist.",
+     "symbole": [
+      "Der Autor=mNan",
+      "des Buches=nGan",
+      "einem Journalisten=mDun"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Wegen eines falschen Buchstabens war die Adresse ungültig.",
      "meaningFA": "به خاطر یک حرف اشتباه، نشانی نامعتبر بود.",
-     "meaningEN": "Because of one wrong letter the address was invalid."
+     "meaningEN": "Because of one wrong letter the address was invalid.",
+     "symbole": [
+      "eines falschen Buchstabens=mGuen",
+      "die Adresse=fNan"
+     ]
     }
    ],
    "tables": [
@@ -4318,7 +4800,10 @@
       {
        "de": "Das ist die Meinung **vieler Leute**.",
        "fa": "این نظر خیلی‌هاست.",
-       "en": "That is the opinion of many people."
+       "en": "That is the opinion of many people.",
+       "symbole": [
+        "die Meinung=fNan"
+       ]
       },
       {
        "fa": "اگر اسم تنها باشد، von می‌آید:",
@@ -4327,7 +4812,10 @@
       {
        "de": "Der Bau **von Straßen** ist teuer.",
        "fa": "ساختن خیابان گران است.",
-       "en": "Building roads is expensive."
+       "en": "Building roads is expensive.",
+       "symbole": [
+        "Der Bau=mNan"
+       ]
       },
       {
        "de": "Der Bau Straßen ist teuer.",
@@ -4351,17 +4839,27 @@
       {
        "de": "**Ende des Monats** ziehe ich um.",
        "fa": "آخر ماه اسباب‌کشی می‌کنم.",
-       "en": "I am moving at the end of the month."
+       "en": "I am moving at the end of the month.",
+       "symbole": [
+        "des Monats=mGan"
+       ]
       },
       {
        "de": "**Eines Tages** stand er vor der Tür.",
        "fa": "یک روز جلوی در ایستاده بود.",
-       "en": "One day he was standing at the door."
+       "en": "One day he was standing at the door.",
+       "symbole": [
+        "Eines Tages=mGun",
+        "der Tür=fDan"
+       ]
       },
       {
        "de": "**Meiner Meinung nach** ist das falsch.",
        "fa": "به نظر من این اشتباه است.",
-       "en": "In my opinion that is wrong."
+       "en": "In my opinion that is wrong.",
+       "symbole": [
+        "Meiner Meinung=fDun"
+       ]
       }
      ]
     }
@@ -4371,19 +4869,29 @@
      "id": "ex-1",
      "german": "Die Eltern vieler Kinder arbeiten ganztags.",
      "meaningFA": "پدر و مادر خیلی از بچه‌ها تمام‌وقت کار می‌کنند.",
-     "meaningEN": "The parents of many children work full-time."
+     "meaningEN": "The parents of many children work full-time.",
+     "symbole": [
+      "Die Eltern=pNan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Der Geruch frischen Brotes lag in der Luft.",
      "meaningFA": "بوی نان تازه در هوا بود.",
-     "meaningEN": "The smell of fresh bread was in the air."
+     "meaningEN": "The smell of fresh bread was in the air.",
+     "symbole": [
+      "Der Geruch=mNan",
+      "der Luft=fDan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Anfang des Jahres wird alles teurer.",
      "meaningFA": "اول سال همه چیز گران‌تر می‌شود.",
-     "meaningEN": "Everything gets more expensive at the beginning of the year."
+     "meaningEN": "Everything gets more expensive at the beginning of the year.",
+     "symbole": [
+      "des Jahres=nGan"
+     ]
     },
     {
      "id": "ex-4",
@@ -4395,7 +4903,10 @@
      "id": "ex-5",
      "german": "Der Verkauf von Alkohol ist hier verboten.",
      "meaningFA": "فروش الکل اینجا ممنوع است.",
-     "meaningEN": "The sale of alcohol is forbidden here."
+     "meaningEN": "The sale of alcohol is forbidden here.",
+     "symbole": [
+      "Der Verkauf=mNan"
+     ]
     },
     {
      "id": "ex-6",
@@ -4512,12 +5023,19 @@
       {
        "de": "**Die Verletzten** kamen ins Krankenhaus.",
        "fa": "مجروحان را به بیمارستان بردند.",
-       "en": "The injured were taken to hospital."
+       "en": "The injured were taken to hospital.",
+       "symbole": [
+        "Die Verletzten=pNj"
+       ]
       },
       {
        "de": "**Ein Reisender** hat seinen Koffer vergessen.",
        "fa": "مسافری چمدانش را جا گذاشته است.",
-       "en": "A traveller has left his suitcase behind."
+       "en": "A traveller has left his suitcase behind.",
+       "symbole": [
+        "Ein Reisender=mNi",
+        "seinen Koffer=mAun"
+       ]
       }
      ]
     },
@@ -4535,12 +5053,18 @@
       {
        "de": "Ich wünsche dir **alles Gute**.",
        "fa": "بهترین‌ها را برایت آرزو می‌کنم.",
-       "en": "I wish you all the best."
+       "en": "I wish you all the best.",
+       "symbole": [
+        "alles Gute=nAs"
+       ]
       },
       {
        "de": "Ich habe **etwas Gutes** gekocht.",
        "fa": "چیز خوشمزه‌ای پخته‌ام.",
-       "en": "I have cooked something nice."
+       "en": "I have cooked something nice.",
+       "symbole": [
+        "etwas Gutes=nAs"
+       ]
       },
       {
        "de": "Ich wünsche dir alles Gutes.",
@@ -4580,6 +5104,9 @@
          "fa": "یعنی das blaue Kleid",
          "en": "means das blaue Kleid"
         }
+       ],
+       "symbole": [
+        "Das rote Kleid=nNaen"
        ]
       }
      ]
@@ -4590,25 +5117,39 @@
      "id": "ex-1",
      "german": "Die Reisenden warten seit Stunden auf den Zug.",
      "meaningFA": "مسافران ساعت‌هاست منتظر قطارند.",
-     "meaningEN": "The travellers have been waiting for the train for hours."
+     "meaningEN": "The travellers have been waiting for the train for hours.",
+     "symbole": [
+      "Die Reisenden=pNi",
+      "den Zug=mAan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Bei dem Unfall gab es zwei Verletzte.",
      "meaningFA": "در این تصادف دو نفر مجروح شدند.",
-     "meaningEN": "Two people were injured in the accident."
+     "meaningEN": "Two people were injured in the accident.",
+     "symbole": [
+      "dem Unfall=mDan",
+      "Verletzte=pAj"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Mir ist etwas Dummes passiert.",
      "meaningFA": "اتفاق احمقانه‌ای برایم افتاده است.",
-     "meaningEN": "Something stupid has happened to me."
+     "meaningEN": "Something stupid has happened to me.",
+     "symbole": [
+      "etwas Dummes=nNs"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich habe leider nichts Neues gehört.",
      "meaningFA": "متأسفانه خبر تازه‌ای نشنیده‌ام.",
-     "meaningEN": "Unfortunately I haven’t heard anything new."
+     "meaningEN": "Unfortunately I haven’t heard anything new.",
+     "symbole": [
+      "nichts Neues=nAs"
+     ]
     },
     {
      "id": "ex-5",
@@ -4620,7 +5161,11 @@
      "id": "ex-6",
      "german": "Ein Jugendlicher hat der alten Frau geholfen.",
      "meaningFA": "نوجوانی به آن خانم پیر کمک کرد.",
-     "meaningEN": "A young person helped the old woman."
+     "meaningEN": "A young person helped the old woman.",
+     "symbole": [
+      "Ein Jugendlicher=mNs",
+      "der alten Frau=fDaen"
+     ]
     }
    ],
    "tables": [
@@ -4714,12 +5259,19 @@
       {
        "de": "Die Preise **steigen**.",
        "fa": "قیمت‌ها بالا می‌رود.",
-       "en": "Prices are rising."
+       "en": "Prices are rising.",
+       "symbole": [
+        "Die Preise=pNan"
+       ]
       },
       {
        "de": "**Der Anstieg der Preise** macht vielen Sorgen.",
        "fa": "بالا رفتن قیمت‌ها خیلی‌ها را نگران کرده است.",
-       "en": "The rise in prices worries many people."
+       "en": "The rise in prices worries many people.",
+       "symbole": [
+        "Der Anstieg=mNan",
+        "der Preise=pGan"
+       ]
       },
       {
        "fa": "مفعول هم Genitiv می‌شود:",
@@ -4728,12 +5280,19 @@
       {
        "de": "Man **renoviert** die Schule.",
        "fa": "مدرسه را بازسازی می‌کنند.",
-       "en": "They are renovating the school."
+       "en": "They are renovating the school.",
+       "symbole": [
+        "die Schule=fAan"
+       ]
       },
       {
        "de": "**Die Renovierung der Schule** dauert lange.",
        "fa": "بازسازی مدرسه طول می‌کشد.",
-       "en": "The renovation of the school is taking a long time."
+       "en": "The renovation of the school is taking a long time.",
+       "symbole": [
+        "Die Renovierung=fNan",
+        "der Schule=fGan"
+       ]
       }
      ]
     },
@@ -4751,7 +5310,12 @@
       {
        "de": "**Die Untersuchung des Kindes durch den Arzt** war kurz.",
        "fa": "معاینه‌ی بچه به دست پزشک کوتاه بود.",
-       "en": "The doctor’s examination of the child was short."
+       "en": "The doctor’s examination of the child was short.",
+       "symbole": [
+        "Die Untersuchung=fNan",
+        "des Kindes=nGan",
+        "den Arzt=mAan"
+       ]
       },
       {
        "fa": "ضمیر آرتیکل ملکی می‌شود و قید صفت:",
@@ -4765,7 +5329,10 @@
       {
        "de": "**Seine späte Ankunft** störte alle.",
        "fa": "دیر رسیدنش مزاحم همه شد.",
-       "en": "His late arrival disturbed everyone."
+       "en": "His late arrival disturbed everyone.",
+       "symbole": [
+        "Seine späte Ankunft=fNuen"
+       ]
       },
       {
        "fa": "حرف اضافه‌ی ثابت می‌ماند:",
@@ -4774,7 +5341,10 @@
       {
        "de": "**Die Hoffnung auf Hilfe** ist klein.",
        "fa": "امید به کمک کم است.",
-       "en": "There is little hope of help."
+       "en": "There is little hope of help.",
+       "symbole": [
+        "Die Hoffnung=fNan"
+       ]
       }
      ]
     },
@@ -4792,12 +5362,19 @@
       {
        "de": "**Nach der Abreise** der Gäste wurde es still.",
        "fa": "بعد از رفتن مهمان‌ها ساکت شد.",
-       "en": "It became quiet after the guests’ departure."
+       "en": "It became quiet after the guests’ departure.",
+       "symbole": [
+        "der Abreise=fDan",
+        "der Gäste=pGan"
+       ]
       },
       {
        "de": "Nachdem die Gäste **abgereist waren**, wurde es still.",
        "fa": "بعد از اینکه مهمان‌ها رفتند، ساکت شد.",
-       "en": "After the guests had left, it became quiet."
+       "en": "After the guests had left, it became quiet.",
+       "symbole": [
+        "die Gäste=pNan"
+       ]
       }
      ]
     }
@@ -4807,37 +5384,61 @@
      "id": "ex-1",
      "german": "Die Erhöhung der Mieten ärgert viele Menschen.",
      "meaningFA": "بالا رفتن اجاره‌ها خیلی‌ها را ناراحت کرده است.",
-     "meaningEN": "The rise in rents annoys many people."
+     "meaningEN": "The rise in rents annoys many people.",
+     "symbole": [
+      "Die Erhöhung=fNan",
+      "der Mieten=pGan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Die Suche nach einer Wohnung dauerte ein Jahr.",
      "meaningFA": "جست‌وجوی خانه یک سال طول کشید.",
-     "meaningEN": "The search for a flat took a year."
+     "meaningEN": "The search for a flat took a year.",
+     "symbole": [
+      "Die Suche=fNan",
+      "einer Wohnung=fDun",
+      "ein Jahr=nAun"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Bei der Ankunft des Zuges stand niemand am Bahnsteig.",
      "meaningFA": "موقع رسیدن قطار کسی روی سکو نبود.",
-     "meaningEN": "Nobody was on the platform when the train arrived."
+     "meaningEN": "Nobody was on the platform when the train arrived.",
+     "symbole": [
+      "der Ankunft=fDan",
+      "des Zuges=mGan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ihre schnelle Reaktion rettete das Kind.",
      "meaningFA": "واکنش سریع او بچه را نجات داد.",
-     "meaningEN": "Her quick reaction saved the child."
+     "meaningEN": "Her quick reaction saved the child.",
+     "symbole": [
+      "Ihre schnelle Reaktion=fNuen",
+      "das Kind=nAan"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Nach Abschluss der Untersuchung bekommen Sie einen Bericht.",
      "meaningFA": "بعد از پایان معاینه یک گزارش می‌گیرید.",
-     "meaningEN": "You will receive a report once the examination is complete."
+     "meaningEN": "You will receive a report once the examination is complete.",
+     "symbole": [
+      "der Untersuchung=fGan",
+      "einen Bericht=mAun"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Die Teilnahme am Kurs ist kostenlos.",
      "meaningFA": "شرکت در کلاس رایگان است.",
-     "meaningEN": "Taking part in the course is free."
+     "meaningEN": "Taking part in the course is free.",
+     "symbole": [
+      "Die Teilnahme=fNan"
+     ]
     }
    ],
    "tables": [
@@ -4938,6 +5539,9 @@
      "fa": "کلمات با پسوند -heit مؤنث‌اند: die Freiheit.",
      "en": "Words ending in -heit are feminine: die Freiheit."
     }
+   ],
+   "symbole": [
+    "Die Freiheit=fNan"
    ]
   },
   {
@@ -4998,6 +5602,9 @@
      "fa": "کلمات با پسوند -chen همیشه خنثی‌اند: das Mädchen.",
      "en": "Words ending in -chen are always neuter: das Mädchen."
     }
+   ],
+   "symbole": [
+    "Das Mädchen=nNan"
    ]
   },
   {
@@ -5029,6 +5636,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Lehrer=mNan"
    ]
   },
   {
@@ -5058,6 +5668,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Das Fenster=nNan"
    ]
   },
   {
@@ -5083,6 +5696,9 @@
      "fa": "بچه خوابیده است.",
      "en": "The child is already asleep."
     }
+   ],
+   "symbole": [
+    "Das Kind=nNan"
    ]
   },
   {
@@ -5108,6 +5724,9 @@
      "fa": "کره در یخچال است.",
      "en": "The butter is in the fridge."
     }
+   ],
+   "symbole": [
+    "Die Butter=fNan"
    ]
   },
   {
@@ -5136,6 +5755,10 @@
      "fa": "معلم (زن) در شهر زندگی می‌کند.",
      "en": "The (female) teacher lives in the city."
     }
+   ],
+   "symbole": [
+    "Die Lehrerin=fNan",
+    "der Stadt=fDan"
    ]
   },
   {
@@ -5200,6 +5823,9 @@
      "fa": "معلم (زن) خیلی مهربان است.",
      "en": "The (female) teacher is very nice."
     }
+   ],
+   "symbole": [
+    "Die Lehrerin=fNan"
    ]
   },
   {
@@ -5229,6 +5855,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Gesundheit=fNan"
    ]
   },
   {
@@ -5254,6 +5883,9 @@
      "fa": "موضوع جالب است.",
      "en": "The topic is interesting."
     }
+   ],
+   "symbole": [
+    "Das Thema=nNan"
    ]
   },
   {
@@ -5279,6 +5911,9 @@
      "fa": "لحظه عالی است.",
      "en": "The moment is perfect."
     }
+   ],
+   "symbole": [
+    "Der Moment=mNan"
    ]
   },
   {
@@ -5304,6 +5939,9 @@
      "fa": "آزمایشگاه در طبقه‌ی دوم است.",
      "en": "The laboratory is on the second floor."
     }
+   ],
+   "symbole": [
+    "Das Labor=nNan"
    ]
   },
   {
@@ -5329,6 +5967,9 @@
      "fa": "نانوایی کجاست؟",
      "en": "Where is the bakery?"
     }
+   ],
+   "symbole": [
+    "die Bäckerei=fNan"
    ]
   },
   {
@@ -5357,6 +5998,10 @@
      "fa": "پلیس به یک خانم پیر کمک می‌کند.",
      "en": "The policeman is helping an old woman."
     }
+   ],
+   "symbole": [
+    "Der Polizist=mNan",
+    "einer alten Frau=fDuen"
    ]
   },
   {
@@ -5465,6 +6110,10 @@
      "fa": "معلم یک خواهر کوچولو دارد.",
      "en": "The teacher has a little sister."
     }
+   ],
+   "symbole": [
+    "Der Lehrer=mNan",
+    "ein Schwesterchen=nAun"
    ]
   },
   {
@@ -5494,6 +6143,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Regen=mNan"
    ]
   },
   {
@@ -5519,6 +6171,9 @@
      "fa": "دوشنبه همیشه پراسترس است.",
      "en": "Monday is always stressful."
     }
+   ],
+   "symbole": [
+    "Der Montag=mNan"
    ]
   },
   {
@@ -5544,6 +6199,9 @@
      "fa": "شب خیلی سرد بود.",
      "en": "The night was very cold."
     }
+   ],
+   "symbole": [
+    "Die Nacht=fNan"
    ]
   },
   {
@@ -5569,6 +6227,9 @@
      "fa": "غذا آماده است.",
      "en": "The food is ready."
     }
+   ],
+   "symbole": [
+    "Das Essen=nNav"
    ]
   },
   {
@@ -5594,6 +6255,9 @@
      "fa": "امروز آفتاب نیست.",
      "en": "The sun isn't shining today."
     }
+   ],
+   "symbole": [
+    "Die Sonne=fNan"
    ]
   },
   {
@@ -5623,6 +6287,10 @@
      "fa": "زمستان در کوه‌ها طولانی است.",
      "en": "Winter in the mountains is long."
     }
+   ],
+   "symbole": [
+    "Der Winter=mNan",
+    "den Bergen=pDan"
    ]
   },
   {
@@ -5731,6 +6399,9 @@
      "fa": "شنا برای سلامتی خوب است.",
      "en": "Swimming is healthy."
     }
+   ],
+   "symbole": [
+    "Das Schwimmen=nNav"
    ]
   },
   {
@@ -5785,6 +6456,9 @@
      "fa": "در خانه قفل نبود.",
      "en": "The front door wasn't locked."
     }
+   ],
+   "symbole": [
+    "Die Haustür=fNan"
    ]
   },
   {
@@ -5810,6 +6484,9 @@
      "fa": "خطر هنوز تمام نشده است.",
      "en": "The danger isn't over yet."
     }
+   ],
+   "symbole": [
+    "Die Gefahr=fNan"
    ]
   },
   {
@@ -5835,6 +6512,10 @@
      "fa": "کامیون راه را بسته است.",
      "en": "The lorry is blocking the road."
     }
+   ],
+   "symbole": [
+    "Der LKW=mNan",
+    "die Straße=fAan"
    ]
   },
   {
@@ -5860,6 +6541,9 @@
      "fa": "ساختمان پارسال بازسازی شد.",
      "en": "The building was renovated last year."
     }
+   ],
+   "symbole": [
+    "Das Gebäude=nNan"
    ]
   },
   {
@@ -5888,6 +6572,9 @@
      "fa": "میز تحریر درست کنار پنجره است.",
      "en": "The desk is right next to the window."
     }
+   ],
+   "symbole": [
+    "Der Schreibtisch=mNan"
    ]
   },
   {
@@ -5992,6 +6679,9 @@
      "fa": "در خانه قرمز است.",
      "en": "The front door is red."
     }
+   ],
+   "symbole": [
+    "Die Haustür=fNan"
    ]
   },
   {
@@ -6021,6 +6711,10 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Der Leiter=mNan",
+    "der Abteilung=fGan"
    ]
   },
   {
@@ -6046,6 +6740,9 @@
      "fa": "حقوق همیشه آخر ماه می‌آید.",
      "en": "The salary always comes at the end of the month."
     }
+   ],
+   "symbole": [
+    "Das Gehalt=nNan"
    ]
   },
   {
@@ -6071,6 +6768,9 @@
      "fa": "فرمان ماشین ناگهان قفل شد.",
      "en": "The steering wheel suddenly locked."
     }
+   ],
+   "symbole": [
+    "Das Steuer=nNan"
    ]
   },
   {
@@ -6096,6 +6796,9 @@
      "fa": "مالیات دو درصد بالا رفت.",
      "en": "The tax was raised by two per cent."
     }
+   ],
+   "symbole": [
+    "Die Steuer=fNan"
    ]
   },
   {
@@ -6121,6 +6824,9 @@
      "fa": "اجازه فقط تا جمعه اعتبار دارد.",
      "en": "The permission is only valid until Friday."
     }
+   ],
+   "symbole": [
+    "Die Erlaubnis=fNan"
    ]
   },
   {
@@ -6150,6 +6856,10 @@
      "fa": "ثروت کشور از نفت است.",
      "en": "The country's wealth comes from oil."
     }
+   ],
+   "symbole": [
+    "Der Reichtum=mNan",
+    "des Landes=nGan"
    ]
   },
   {
@@ -6258,6 +6968,9 @@
      "fa": "رئیس زنگ زد.",
      "en": "The head called."
     }
+   ],
+   "symbole": [
+    "Der Leiter=mNan"
    ]
   },
   {
@@ -6283,6 +6996,10 @@
      "fa": "جمع «Buch»، «Bücher» است (-er + Umlaut).",
      "en": "The plural of 'Buch' is 'Bücher' (-er + umlaut)."
     }
+   ],
+   "symbole": [
+    "das Buch=nNan",
+    "die Bücher=pNan"
    ]
   },
   {
@@ -6343,6 +7060,10 @@
      "fa": "جمع «Tisch»، «Tische» است (-e).",
      "en": "The plural of 'Tisch' is 'Tische' (-e)."
     }
+   ],
+   "symbole": [
+    "der Tisch=mNan",
+    "die Tische=pNan"
    ]
   },
   {
@@ -6366,6 +7087,9 @@
      "fa": "جمع «Kind»، «Kinder» است؛ فعل هم متناسب تغییر می‌کند.",
      "en": "The plural of 'Kind' is 'Kinder'; the verb is adjusted accordingly."
     }
+   ],
+   "symbole": [
+    "Die Kinder=pNan"
    ]
   },
   {
@@ -6416,6 +7140,9 @@
      "fa": "ماشین‌ها نو هستند.",
      "en": "The cars are new."
     }
+   ],
+   "symbole": [
+    "Die Autos=pNan"
    ]
   },
   {
@@ -6538,6 +7265,9 @@
      "fa": "در این ساختمان ده آپارتمان هست.",
      "en": "There are ten flats in this building."
     }
+   ],
+   "symbole": [
+    "diesem Haus=nDqn"
    ]
   },
   {
@@ -6563,6 +7293,9 @@
      "fa": "سه خواهر و یک برادر دارم.",
      "en": "I have three sisters and one brother."
     }
+   ],
+   "symbole": [
+    "einen Bruder=mAun"
    ]
   },
   {
@@ -6588,6 +7321,9 @@
      "fa": "با بچه‌ها بازی می‌کنیم.",
      "en": "We're playing with the children."
     }
+   ],
+   "symbole": [
+    "den Kindern=pDan"
    ]
   },
   {
@@ -6613,6 +7349,10 @@
      "fa": "پدر و مادرم در روستا زندگی می‌کنند.",
      "en": "My parents live in the country."
     }
+   ],
+   "symbole": [
+    "Meine Eltern=pNun",
+    "dem Land=nDan"
    ]
   },
   {
@@ -6643,6 +7383,9 @@
      "fa": "در شهر خانه‌های قشنگ زیادی هست.",
      "en": "There are many beautiful houses in the city."
     }
+   ],
+   "symbole": [
+    "der Stadt=fDan"
    ]
   },
   {
@@ -6703,6 +7446,9 @@
      "fa": "خانم‌معلم‌ها مهربان‌اند.",
      "en": "The teachers are nice."
     }
+   ],
+   "symbole": [
+    "Die Lehrerinnen=pNan"
    ]
   },
   {
@@ -6728,6 +7474,11 @@
      "fa": "عنصر پیوندی نیاز نیست: Wasserflasche.",
      "en": "No linking element needed: Wasserflasche."
     }
+   ],
+   "symbole": [
+    "das Wasser=nNan",
+    "die Flasche=fNan",
+    "die Wasserflasche=fNan"
    ]
   },
   {
@@ -6751,6 +7502,9 @@
      "fa": "عنصر پیوندی -n- دو کلمه را به هم وصل می‌کند.",
      "en": "The linking element -n- connects the two words."
     }
+   ],
+   "symbole": [
+    "die Sonnenbrille=fNan"
    ]
   },
   {
@@ -6807,6 +7561,9 @@
      "fa": "«Arbeitsplatz» از عنصر پیوندی -s- استفاده می‌کند.",
      "en": "'Arbeitsplatz' uses the linking element -s-."
     }
+   ],
+   "symbole": [
+    "der Arbeitsplatz=mNan"
    ]
   },
   {
@@ -6832,6 +7589,9 @@
      "fa": "یک چتر لازم دارم.",
      "en": "I need an umbrella."
     }
+   ],
+   "symbole": [
+    "einen Regenschirm=mAun"
    ]
   },
   {
@@ -6857,6 +7617,9 @@
      "fa": "فنجان قهوه شکسته است.",
      "en": "The coffee cup is broken."
     }
+   ],
+   "symbole": [
+    "Die Kaffeetasse=fNan"
    ]
   },
   {
@@ -6917,6 +7680,9 @@
      "fa": "سالاد سیب‌زمینی در یخچال است.",
      "en": "The potato salad is already in the fridge."
     }
+   ],
+   "symbole": [
+    "Der Kartoffelsalat=mNan"
    ]
   },
   {
@@ -6947,6 +7713,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Die Waschmaschine=fNan"
    ]
   },
   {
@@ -6972,6 +7741,9 @@
      "fa": "در آپارتمان ما عصرها همیشه بسته است.",
      "en": "The door of our flat is always closed in the evening."
     }
+   ],
+   "symbole": [
+    "Unsere Wohnungstür=fNun"
    ]
   },
   {
@@ -6997,6 +7769,10 @@
      "fa": "پارکینگ جلوی خانه پر است.",
      "en": "The car park in front of the house is full."
     }
+   ],
+   "symbole": [
+    "Der Parkplatz=mNan",
+    "dem Haus=nDan"
    ]
   },
   {
@@ -7022,6 +7798,10 @@
      "fa": "دخترم با تراموا به مدرسه می‌رود.",
      "en": "My daughter takes the tram to school."
     }
+   ],
+   "symbole": [
+    "Meine Tochter=fNun",
+    "der Straßenbahn=fDan"
    ]
   },
   {
@@ -7047,6 +7827,9 @@
      "fa": "این کلمه در فرهنگ لغت نیست.",
      "en": "The word is not in the dictionary."
     }
+   ],
+   "symbole": [
+    "Das Wort=nNan"
    ]
   },
   {
@@ -7148,6 +7931,10 @@
      "fa": "اتاق خواب ما از اتاق نشیمن کوچک‌تر است.",
      "en": "Our bedroom is smaller than the living room."
     }
+   ],
+   "symbole": [
+    "Unser Schlafzimmer=nNun",
+    "das Wohnzimmer=nNan"
    ]
   },
   {
@@ -7173,6 +7960,9 @@
      "fa": "در Akkusativ، «der Student» پایانهٔ -en می‌گیرد.",
      "en": "In the accusative, 'der Student' takes the ending -en."
     }
+   ],
+   "symbole": [
+    "den Studenten=mAan"
    ]
   },
   {
@@ -7197,6 +7987,10 @@
      "fa": "در Dativ، «der Kollege» پایانهٔ -n می‌گیرد.",
      "en": "In the dative, 'der Kollege' takes the ending -n."
     }
+   ],
+   "symbole": [
+    "dem Kollegen=mDan",
+    "der Arbeit=fDan"
    ]
   },
   {
@@ -7261,6 +8055,10 @@
      "fa": "«Nachbar» در Dativ از n-Deklination پیروی می‌کند: dem Nachbarn.",
      "en": "'Nachbar' follows the n-declension in the dative: dem Nachbarn."
     }
+   ],
+   "symbole": [
+    "dem Nachbarn=mDan",
+    "eine Frage=fAun"
    ]
   },
   {
@@ -7287,6 +8085,9 @@
      "fa": "لطفاً از آن پلیس بپرسید.",
      "en": "Please ask that police officer over there."
     }
+   ],
+   "symbole": [
+    "den Polizisten=mAan"
    ]
   },
   {
@@ -7336,6 +8137,9 @@
      "fa": "به مشتری کمک می‌کنم.",
      "en": "I am helping the customer."
     }
+   ],
+   "symbole": [
+    "dem Kunden=mDan"
    ]
   },
   {
@@ -7397,6 +8201,10 @@
      "fa": "Genitiv مذکر: «meines» + اسم با -s.",
      "en": "Genitive masculine: 'meines' + noun with -s."
     }
+   ],
+   "symbole": [
+    "das Auto=nNan",
+    "meines Bruders=mGun"
    ]
   },
   {
@@ -7421,6 +8229,10 @@
      "fa": "آرتیکل Genitiv مذکر: «des».",
      "en": "Genitive masculine article: 'des'."
     }
+   ],
+   "symbole": [
+    "Die Farbe=fNan",
+    "des Himmels=mGan"
    ]
   },
   {
@@ -7444,6 +8256,10 @@
      "fa": "«von» + Dativ اغلب در گفتار روزمره جایگزین Genitiv می‌شود.",
      "en": "'von' + dative often replaces the genitive in everyday speech."
     }
+   ],
+   "symbole": [
+    "die Idee=fNan",
+    "meinem Kollegen=mDun"
    ]
   },
   {
@@ -7473,6 +8289,10 @@
      "fa": "«wegen» به Genitiv نیاز دارد: «der Verspätung».",
      "en": "'wegen' requires the genitive: 'der Verspätung'."
     }
+   ],
+   "symbole": [
+    "der Verspätung=fGan",
+    "den Zug=mAan"
    ]
   },
   {
@@ -7499,6 +8319,10 @@
      "fa": "سقف خانه خراب است.",
      "en": "The roof of the house is broken."
     }
+   ],
+   "symbole": [
+    "Das Dach=nNan",
+    "des Hauses=nGan"
    ]
   },
   {
@@ -7548,6 +8372,10 @@
      "fa": "این سگ خاله‌ام است.",
      "en": "This is my aunt’s dog."
     }
+   ],
+   "symbole": [
+    "der Hund=mNan",
+    "meiner Tante=fGun"
    ]
   },
   {
@@ -7609,6 +8437,9 @@
      "fa": "مصدر به‌عنوان اسم همیشه خنثی است: das Lesen.",
      "en": "The infinitive as a noun is always neuter: das Lesen."
     }
+   ],
+   "symbole": [
+    "Das Lesen=nNv"
    ]
   },
   {
@@ -7632,6 +8463,9 @@
      "fa": "ریشهٔ فعل + -ung یک اسم مؤنث می‌سازد.",
      "en": "Verb stem + -ung forms a feminine noun."
     }
+   ],
+   "symbole": [
+    "die Bearbeitung=fNan"
    ]
   },
   {
@@ -7656,6 +8490,10 @@
      "fa": "صفت + -heit «die Schönheit» را می‌سازد.",
      "en": "Adjective + -heit forms 'die Schönheit'."
     }
+   ],
+   "symbole": [
+    "Die Schönheit=fNan",
+    "der Landschaft=fGan"
    ]
   },
   {
@@ -7683,6 +8521,9 @@
      "fa": "«beim» + مصدر اسم‌شده هم‌زمانی را بیان می‌کند.",
      "en": "'beim' + nominalized infinitive expresses simultaneity."
     }
+   ],
+   "symbole": [
+    "Beim Kochen=praep_artikel_dativ:n+nDv"
    ]
   },
   {
@@ -7709,6 +8550,9 @@
      "fa": "صداقتش معروف است.",
      "en": "He is known for his honesty."
     }
+   ],
+   "symbole": [
+    "Seine Ehrlichkeit=fNun"
    ]
   },
   {
@@ -7734,6 +8578,10 @@
      "fa": "موقع شنا انگشترم را گم کردم.",
      "en": "I lost my ring while swimming."
     }
+   ],
+   "symbole": [
+    "Beim Schwimmen=praep_artikel_dativ:n+nDv",
+    "meinen Ring=mAun"
    ]
   },
   {
@@ -7758,6 +8606,10 @@
      "fa": "موقع آشپزی تلفن زنگ زد.",
      "en": "The phone rang while I was cooking."
     }
+   ],
+   "symbole": [
+    "Beim Kochen=praep_artikel_dativ:n+nDv",
+    "das Telefon=nNan"
    ]
   },
   {
@@ -7819,6 +8671,11 @@
      "fa": "بدون آرتیکل، یک مرد: -er (Angestellter).",
      "en": "No article, one man: -er (Angestellter)."
     }
+   ],
+   "symbole": [
+    "Mein Vater=mNun",
+    "Angestellter=mNj",
+    "der Post=fDan"
    ]
   },
   {
@@ -7843,6 +8700,9 @@
      "fa": "Akkusativ مذکر بعد از einen: -en.",
      "en": "Accusative masculine after einen: -en."
     }
+   ],
+   "symbole": [
+    "einen Bekannten=mAs"
    ]
   },
   {
@@ -7868,6 +8728,9 @@
      "fa": "جمع بعد از die: -en (die Erwachsenen).",
      "en": "Plural after die: -en (die Erwachsenen)."
     }
+   ],
+   "symbole": [
+    "Die Erwachsenen=pNs"
    ]
   },
   {
@@ -7893,6 +8756,9 @@
      "fa": "بعد از etwas: اسم با حرف بزرگ و -es (etwas Neues).",
      "en": "After etwas: capitalised noun with -es (etwas Neues)."
     }
+   ],
+   "symbole": [
+    "etwas Neues=nAs"
    ]
   },
   {
@@ -7918,6 +8784,9 @@
      "fa": "یکی از خویشاوندانم (زن) در گراتس زندگی می‌کند.",
      "en": "A relative of mine lives in Graz."
     }
+   ],
+   "symbole": [
+    "Eine Verwandte=fNs"
    ]
   },
   {
@@ -7942,6 +8811,9 @@
      "fa": "مرد بیمار خوابیده است.",
      "en": "The sick man is asleep."
     }
+   ],
+   "symbole": [
+    "Der Kranke=mNs"
    ]
   },
   {
@@ -8006,6 +8878,10 @@
      "fa": "خویشاوندانم هر سال به دیدنمان می‌آیند.",
      "en": "My relatives visit us every year."
     }
+   ],
+   "symbole": [
+    "Meine Verwandten=pNs",
+    "jedes Jahr=nAqn"
    ]
   },
   {
@@ -8032,6 +8908,10 @@
      "fa": "هیچ‌کس معنی این نام را نمی‌داند.",
      "en": "Nobody knows the meaning of the name."
     }
+   ],
+   "symbole": [
+    "Die Bedeutung=fNan",
+    "des Namens=mGan"
    ]
   },
   {
@@ -8083,6 +8963,9 @@
      "fa": "دیروز استاد تازه را دیدیم.",
      "en": "We met the new professor yesterday."
     }
+   ],
+   "symbole": [
+    "den neuen Professor=mAaen"
    ]
   },
   {
@@ -8108,6 +8991,10 @@
      "fa": "این کار را برخلاف خواست پدر و مادرش کرد.",
      "en": "She did it against her parents’ will."
     }
+   ],
+   "symbole": [
+    "den Willen=mAan",
+    "ihrer Eltern=pGun"
    ]
   },
   {
@@ -8133,6 +9020,11 @@
      "fa": "عکاس عکس‌هایش را به روزنامه‌نگار نشان می‌دهد.",
      "en": "The photographer shows the journalist his pictures."
     }
+   ],
+   "symbole": [
+    "Der Fotograf=mNan",
+    "dem Journalisten=mDan",
+    "seine Bilder=pAun"
    ]
   },
   {
@@ -8157,6 +9049,10 @@
      "fa": "این دفتر معمار است.",
      "en": "This is the architect’s office."
     }
+   ],
+   "symbole": [
+    "das Büro=nNan",
+    "des Architekten=mGan"
    ]
   },
   {
@@ -8222,6 +9118,10 @@
      "fa": "آهنگ نامش را خیلی دوست دارم.",
      "en": "I like the sound of her name very much."
     }
+   ],
+   "symbole": [
+    "Der Klang=mNan",
+    "ihres Namens=mGun"
    ]
   },
   {
@@ -8274,6 +9174,9 @@
      "fa": "خواسته‌های خیلی از مشتری‌ها شبیه هم است.",
      "en": "The wishes of many customers are similar."
     }
+   ],
+   "symbole": [
+    "Die Wünsche=pNan"
    ]
   },
   {
@@ -8299,6 +9202,9 @@
      "fa": "واردات قهوه گران‌تر می‌شود.",
      "en": "Importing coffee is getting more expensive."
     }
+   ],
+   "symbole": [
+    "Der Import=mNan"
    ]
   },
   {
@@ -8324,6 +9230,9 @@
      "fa": "تازه آخر ماه برمی‌گردد.",
      "en": "He is not coming back until the end of the month."
     }
+   ],
+   "symbole": [
+    "des Monats=mGan"
    ]
   },
   {
@@ -8348,6 +9257,9 @@
      "fa": "خیابان‌های وین پهن‌اند.",
      "en": "Vienna’s streets are wide."
     }
+   ],
+   "symbole": [
+    "Die Straßen=pNan"
    ]
   },
   {
@@ -8372,6 +9284,9 @@
      "fa": "به نظر من این خیلی گران است.",
      "en": "In my opinion that is too expensive."
     }
+   ],
+   "symbole": [
+    "Meiner Meinung=fDun"
    ]
   },
   {
@@ -8437,6 +9352,9 @@
      "fa": "راهنمایی همکاران باتجربه خیلی کمکم می‌کند.",
      "en": "The advice of experienced colleagues helps me a lot."
     }
+   ],
+   "symbole": [
+    "Der Rat=mNan"
    ]
   },
   {
@@ -8463,6 +9381,9 @@
      "fa": "تولدت مبارک، بهترین‌ها را برایت آرزو می‌کنم!",
      "en": "Happy birthday and all the best!"
     }
+   ],
+   "symbole": [
+    "alles Gute=nAs"
    ]
   },
   {
@@ -8489,6 +9410,10 @@
      "fa": "مسافری راه را پرسید.",
      "en": "A traveller asked the way."
     }
+   ],
+   "symbole": [
+    "Ein Reisender=mNi",
+    "dem Weg=mDan"
    ]
   },
   {
@@ -8539,6 +9464,10 @@
      "fa": "پزشک به خانم مجروح کمک می‌کند.",
      "en": "The doctor is helping the injured woman."
     }
+   ],
+   "symbole": [
+    "Der Arzt=mNan",
+    "der Verletzten=fDj"
    ]
   },
   {
@@ -8563,6 +9492,9 @@
      "fa": "بیکارها کمک می‌گیرند.",
      "en": "The unemployed receive help."
     }
+   ],
+   "symbole": [
+    "Die Arbeitslosen=pNs"
    ]
   },
   {
@@ -8587,6 +9519,9 @@
      "fa": "امروز اتفاق قشنگی برایم افتاد.",
      "en": "I experienced something nice today."
     }
+   ],
+   "symbole": [
+    "etwas Schönes=nAs"
    ]
   },
   {
@@ -8651,6 +9586,9 @@
      "fa": "مجروح هنوز در بیمارستان است.",
      "en": "The injured man is still in hospital."
     }
+   ],
+   "symbole": [
+    "Der Verletzte=mNj"
    ]
   },
   {
@@ -8677,6 +9615,11 @@
      "fa": "پایین آمدن قیمت‌ها مشتری‌ها را خوشحال می‌کند.",
      "en": "The reduction in prices pleases the customers."
     }
+   ],
+   "symbole": [
+    "Die Senkung=fNan",
+    "der Preise=pGan",
+    "die Kunden=pAan"
    ]
   },
   {
@@ -8703,6 +9646,10 @@
      "fa": "آتش شهر را کاملاً نابود کرد.",
      "en": "The destruction of the city by the fire was total."
     }
+   ],
+   "symbole": [
+    "der Stadt=fGan",
+    "das Feuer=nAan"
    ]
   },
   {
@@ -8728,6 +9675,9 @@
      "fa": "زود رسیدنشان غافلگیرمان کرد.",
      "en": "Their early arrival surprised us."
     }
+   ],
+   "symbole": [
+    "Ihre frühe Ankunft=fNuen"
    ]
   },
   {
@@ -8753,6 +9703,10 @@
      "fa": "ترس از امتحان طبیعی است.",
      "en": "Being afraid of the exam is normal."
     }
+   ],
+   "symbole": [
+    "Die Angst=fNan",
+    "der Prüfung=fDan"
    ]
   },
   {
@@ -8777,6 +9731,10 @@
      "fa": "بعد از رفتن مهمان‌ها ساکت شد.",
      "en": "It became quiet after the guests’ departure."
     }
+   ],
+   "symbole": [
+    "der Abreise=fDan",
+    "der Gäste=pGan"
    ]
   },
   {
@@ -8801,6 +9759,9 @@
      "fa": "تعمیر ماشین طول می‌کشد.",
      "en": "It takes a long time to repair the car."
     }
+   ],
+   "symbole": [
+    "das Auto=nAan"
    ]
   },
   {
@@ -8866,6 +9827,10 @@
      "fa": "ساخت این دارو چند سال طول کشید.",
      "en": "The development of the medicine took several years."
     }
+   ],
+   "symbole": [
+    "Die Entwicklung=fNan",
+    "des Medikaments=nGan"
    ]
   }
  ]

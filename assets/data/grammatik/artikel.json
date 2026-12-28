@@ -45,6 +45,9 @@
          "fa": "تازه: اولین بار",
          "en": "new: first mention"
         }
+       ],
+       "symbole": [
+        "ein Auto=nNun"
        ]
       },
       {
@@ -57,6 +60,10 @@
          "fa": "دیگر معلوم است",
          "en": "already known"
         }
+       ],
+       "symbole": [
+        "Das Auto=nNan",
+        "meiner Chefin=fDun"
        ]
       },
       {
@@ -84,17 +91,29 @@
       {
        "de": "Da ist **ein** Tisch. **Der** Tisch ist neu.",
        "fa": "آنجا یک میز هست. میز نو است.",
-       "en": "There is a table. The table is new."
+       "en": "There is a table. The table is new.",
+       "symbole": [
+        "ein Tisch=mNun",
+        "Der Tisch=mNan"
+       ]
       },
       {
        "de": "Da ist **eine** Lampe. **Die** Lampe ist neu.",
        "fa": "آنجا یک چراغ هست. چراغ نو است.",
-       "en": "There is a lamp. The lamp is new."
+       "en": "There is a lamp. The lamp is new.",
+       "symbole": [
+        "eine Lampe=fNun",
+        "Die Lampe=fNan"
+       ]
       },
       {
        "de": "Da ist **ein** Bett. **Das** Bett ist neu.",
        "fa": "آنجا یک تخت هست. تخت نو است.",
-       "en": "There is a bed. The bed is new."
+       "en": "There is a bed. The bed is new.",
+       "symbole": [
+        "ein Bett=nNun",
+        "Das Bett=nNan"
+       ]
       },
       {
        "de": "Da ist eine Tisch.",
@@ -118,17 +137,26 @@
       {
        "de": "**Die** Sonne scheint.",
        "fa": "آفتاب است.",
-       "en": "The sun is shining."
+       "en": "The sun is shining.",
+       "symbole": [
+        "Die Sonne=fNan"
+       ]
       },
       {
        "de": "Wo ist **der** Bahnhof?",
        "fa": "ایستگاه کجاست؟",
-       "en": "Where is the station?"
+       "en": "Where is the station?",
+       "symbole": [
+        "der Bahnhof=mNan"
+       ]
       },
       {
        "de": "Ich bin in **der** Küche.",
        "fa": "در آشپزخانه‌ام.",
-       "en": "I'm in the kitchen."
+       "en": "I'm in the kitchen.",
+       "symbole": [
+        "der Küche=fDan"
+       ]
       }
      ]
     }
@@ -145,32 +173,49 @@
        "fa": "اولین ذکر: نامعین؛ دومین: معین.",
        "en": "First mention: indefinite; second: definite."
       }
+     ],
+     "symbole": [
+      "einen Hund=mAun",
+      "Der Hund=mNan"
      ]
     },
     {
      "id": "ex-2",
      "german": "Wir kaufen eine Wohnung.",
      "meaningFA": "ما یک آپارتمان می‌خریم.",
-     "meaningEN": "We are buying an apartment."
+     "meaningEN": "We are buying an apartment.",
+     "symbole": [
+      "eine Wohnung=fAun"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Die Sonne scheint heute hell.",
      "meaningFA": "خورشید امروز روشن می‌تابد.",
      "meaningFAFluessig": "امروز آفتاب درخشانی است.",
-     "meaningEN": "The sun is shining brightly today."
+     "meaningEN": "The sun is shining brightly today.",
+     "symbole": [
+      "Die Sonne=fNan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Er hat ein neues Fahrrad gekauft.",
      "meaningFA": "او یک دوچرخهٔ جدید خرید.",
-     "meaningEN": "He bought a new bicycle."
+     "meaningEN": "He bought a new bicycle.",
+     "symbole": [
+      "ein neues Fahrrad=nAuen"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Das Restaurant um die Ecke ist sehr gut.",
      "meaningFA": "رستوران سر کوچه خیلی خوب است.",
-     "meaningEN": "The restaurant around the corner is very good."
+     "meaningEN": "The restaurant around the corner is very good.",
+     "symbole": [
+      "Das Restaurant=nNan",
+      "die Ecke=fAan"
+     ]
     },
     {
      "id": "ex-6",
@@ -354,7 +399,10 @@
       {
        "de": "Mein Bruder ist **Koch**.",
        "fa": "برادرم آشپز است.",
-       "en": "My brother is a cook."
+       "en": "My brother is a cook.",
+       "symbole": [
+        "Mein Bruder=mNun"
+       ]
       },
       {
        "de": "Mein Bruder ist ein Koch.",
@@ -393,12 +441,18 @@
       {
        "de": "**Das** Brot ist alt.",
        "fa": "این نان بیات است.",
-       "en": "The bread is old."
+       "en": "The bread is old.",
+       "symbole": [
+        "Das Brot=nNan"
+       ]
       },
       {
        "de": "Ich möchte ein Glas **Wasser**.",
        "fa": "یک لیوان آب می‌خواهم.",
-       "en": "I'd like a glass of water."
+       "en": "I'd like a glass of water.",
+       "symbole": [
+        "ein Glas=nAun"
+       ]
       },
       {
        "de": "Ich möchte ein Glas von Wasser.",
@@ -454,7 +508,10 @@
      "german": "Wir brauchen Zucker für den Kuchen.",
      "meaningFA": "ما برای کیک به شکر نیاز داریم.",
      "meaningFAFluessig": "برای کیک شکر لازم داریم.",
-     "meaningEN": "We need sugar for the cake."
+     "meaningEN": "We need sugar for the cake.",
+     "symbole": [
+      "den Kuchen=mAan"
+     ]
     }
    ],
    "tables": [
@@ -565,12 +622,18 @@
       {
        "de": "Im Sommer fliegen wir **in den Iran**.",
        "fa": "تابستان به ایران پرواز می‌کنیم.",
-       "en": "We're flying to Iran in the summer."
+       "en": "We're flying to Iran in the summer.",
+       "symbole": [
+        "den Iran=mAan"
+       ]
       },
       {
        "de": "Sie kommt **aus der Schweiz**.",
        "fa": "او اهل سوئیس است.",
-       "en": "She is from Switzerland."
+       "en": "She is from Switzerland.",
+       "symbole": [
+        "der Schweiz=fDan"
+       ]
       },
       {
        "de": "Sie kommt aus Schweiz.",
@@ -599,12 +662,18 @@
       {
        "de": "Ich liebe **das alte Wien**.",
        "fa": "وین قدیم را دوست دارم.",
-       "en": "I love old Vienna."
+       "en": "I love old Vienna.",
+       "symbole": [
+        "das alte Wien=nAaen"
+       ]
       },
       {
        "de": "**Die kleine Mina** kann schon lesen.",
        "fa": "مینای کوچولو خواندن بلد است.",
-       "en": "Little Mina can already read."
+       "en": "Little Mina can already read.",
+       "symbole": [
+        "Die kleine Mina=fNaen"
+       ]
       }
      ]
     },
@@ -667,31 +736,47 @@
      "id": "ex-1",
      "german": "Mein Onkel lebt seit zehn Jahren in den USA.",
      "meaningFA": "عمویم ده سال است در آمریکا زندگی می‌کند.",
-     "meaningEN": "My uncle has been living in the USA for ten years."
+     "meaningEN": "My uncle has been living in the USA for ten years.",
+     "symbole": [
+      "Mein Onkel=mNun",
+      "den USA=pDan"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Im Winter fahren viele in die Schweiz zum Skifahren.",
      "meaningFA": "زمستان خیلی‌ها برای اسکی به سوئیس می‌روند.",
-     "meaningEN": "In winter many people go to Switzerland to ski."
+     "meaningEN": "In winter many people go to Switzerland to ski.",
+     "symbole": [
+      "die Schweiz=fAan"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Aus Angst vor Hunden geht er nie in den Park.",
      "meaningFA": "از ترس سگ هیچ‌وقت به پارک نمی‌رود.",
-     "meaningEN": "He never goes to the park because he is afraid of dogs."
+     "meaningEN": "He never goes to the park because he is afraid of dogs.",
+     "symbole": [
+      "den Park=mAan"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Das moderne Berlin gefällt mir sehr.",
      "meaningFA": "برلین مدرن را خیلی دوست دارم.",
-     "meaningEN": "I really like modern Berlin."
+     "meaningEN": "I really like modern Berlin.",
+     "symbole": [
+      "Das moderne Berlin=nNaen"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Ich gehe jeden Tag zu Fuß zur Arbeit.",
      "meaningFA": "هر روز پیاده سر کار می‌روم.",
-     "meaningEN": "I walk to work every day."
+     "meaningEN": "I walk to work every day.",
+     "symbole": [
+      "jeden Tag=mAqn"
+     ]
     },
     {
      "id": "ex-6",
@@ -836,12 +921,18 @@
       {
        "de": "Das ist **mein** Bruder.",
        "fa": "این برادر من است.",
-       "en": "This is my brother."
+       "en": "This is my brother.",
+       "symbole": [
+        "mein Bruder=mNun"
+       ]
       },
       {
        "de": "Das ist **meine** Schwester.",
        "fa": "این خواهر من است.",
-       "en": "This is my sister."
+       "en": "This is my sister.",
+       "symbole": [
+        "meine Schwester=fNun"
+       ]
       },
       {
        "de": "Ich besuche **meinen** Bruder.",
@@ -853,6 +944,9 @@
          "fa": "Akkusativ، مثل einen",
          "en": "accusative, like einen"
         }
+       ],
+       "symbole": [
+        "meinen Bruder=mAun"
        ]
       }
      ]
@@ -895,7 +989,11 @@
       {
        "de": "**Mein** Vater kocht, **meine** Mutter liest.",
        "fa": "پدرم آشپزی می‌کند، مادرم کتاب می‌خواند.",
-       "en": "My father is cooking, my mother is reading."
+       "en": "My father is cooking, my mother is reading.",
+       "symbole": [
+        "Mein Vater=mNun",
+        "meine Mutter=fNun"
+       ]
       }
      ]
     },
@@ -913,17 +1011,26 @@
       {
        "de": "Das ist Peter und das ist **seine** Schwester.",
        "fa": "این پتر است و این خواهرش است.",
-       "en": "This is Peter and this is his sister."
+       "en": "This is Peter and this is his sister.",
+       "symbole": [
+        "seine Schwester=fNun"
+       ]
       },
       {
        "de": "Das ist Anna und das ist **ihre** Schwester.",
        "fa": "این آنا است و این خواهرش است.",
-       "en": "This is Anna and this is her sister."
+       "en": "This is Anna and this is her sister.",
+       "symbole": [
+        "ihre Schwester=fNun"
+       ]
       },
       {
        "de": "Wie ist **Ihr** Name?",
        "fa": "اسم شما چیست؟",
-       "en": "What is your name?"
+       "en": "What is your name?",
+       "symbole": [
+        "Ihr Name=mNun"
+       ]
       }
      ]
     }
@@ -933,38 +1040,56 @@
      "id": "ex-1",
      "german": "Das ist meine Tasche.",
      "meaningFA": "این کیف من است.",
-     "meaningEN": "That is my bag."
+     "meaningEN": "That is my bag.",
+     "symbole": [
+      "meine Tasche=fNun"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wo ist dein Schlüssel?",
      "meaningFA": "کلید تو کجاست؟",
-     "meaningEN": "Where is your key?"
+     "meaningEN": "Where is your key?",
+     "symbole": [
+      "dein Schlüssel=mNun"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Unser Haus liegt am Stadtrand.",
      "meaningFA": "خانهٔ ما در حومهٔ شهر است.",
-     "meaningEN": "Our house is on the outskirts of the city."
+     "meaningEN": "Our house is on the outskirts of the city.",
+     "symbole": [
+      "Unser Haus=nNun"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ihre Kollegen sind sehr hilfsbereit.",
      "meaningFA": "همکاران او خیلی کمک‌کننده هستند.",
      "meaningFAFluessig": "همکارانش خیلی اهل کمک‌اند.",
-     "meaningEN": "Her colleagues are very helpful."
+     "meaningEN": "Her colleagues are very helpful.",
+     "symbole": [
+      "Ihre Kollegen=pNun"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Habt ihr euren Ausweis dabei?",
      "meaningFA": "کارت شناسایی‌تان را همراه دارید؟",
-     "meaningEN": "Do you (pl.) have your ID with you?"
+     "meaningEN": "Do you (pl.) have your ID with you?",
+     "symbole": [
+      "euren Ausweis=mAun"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Sein Bruder studiert in München.",
      "meaningFA": "برادر او در مونیخ درس می‌خواند.",
-     "meaningEN": "His brother is studying in Munich."
+     "meaningEN": "His brother is studying in Munich.",
+     "symbole": [
+      "Sein Bruder=mNun"
+     ]
     }
    ],
    "tables": [
@@ -1065,17 +1190,26 @@
       {
        "de": "Ich besuche **meinen** Bruder.",
        "fa": "به دیدن برادرم می‌روم.",
-       "en": "I'm visiting my brother."
+       "en": "I'm visiting my brother.",
+       "symbole": [
+        "meinen Bruder=mAun"
+       ]
       },
       {
        "de": "Ich besuche **meine** Schwester.",
        "fa": "به دیدن خواهرم می‌روم.",
-       "en": "I'm visiting my sister."
+       "en": "I'm visiting my sister.",
+       "symbole": [
+        "meine Schwester=fAun"
+       ]
       },
       {
        "de": "Suchst du **dein** Handy?",
        "fa": "دنبال موبایلت می‌گردی؟",
-       "en": "Are you looking for your phone?"
+       "en": "Are you looking for your phone?",
+       "symbole": [
+        "dein Handy=nAun"
+       ]
       },
       {
        "de": "Ich besuche mein Bruder.",
@@ -1099,17 +1233,26 @@
       {
        "de": "Ich fahre mit **meinem** Vater.",
        "fa": "با پدرم می‌روم.",
-       "en": "I'm going with my father."
+       "en": "I'm going with my father.",
+       "symbole": [
+        "meinem Vater=mDun"
+       ]
       },
       {
        "de": "Er wohnt bei **seiner** Mutter.",
        "fa": "او پیش مادرش زندگی می‌کند.",
-       "en": "He lives with his mother."
+       "en": "He lives with his mother.",
+       "symbole": [
+        "seiner Mutter=fDun"
+       ]
       },
       {
        "de": "Wir helfen **unseren** Kindern.",
        "fa": "به بچه‌هایمان کمک می‌کنیم.",
-       "en": "We help our children."
+       "en": "We help our children.",
+       "symbole": [
+        "unseren Kindern=pDun"
+       ]
       }
      ]
     },
@@ -1146,7 +1289,10 @@
       {
        "de": "Wo habt ihr **euren** Hund?",
        "fa": "سگتان کجاست؟",
-       "en": "Where is your dog?"
+       "en": "Where is your dog?",
+       "symbole": [
+        "euren Hund=mAun"
+       ]
       }
      ]
     }
@@ -1156,37 +1302,56 @@
      "id": "ex-1",
      "german": "Ich habe meinen Schlüssel vergessen.",
      "meaningFA": "کلیدم را جا گذاشته‌ام.",
-     "meaningEN": "I have forgotten my key."
+     "meaningEN": "I have forgotten my key.",
+     "symbole": [
+      "meinen Schlüssel=mAun"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Sie schreibt ihrer Freundin eine Nachricht.",
      "meaningFA": "او برای دوستش پیام می‌نویسد.",
-     "meaningEN": "She is writing a message to her friend."
+     "meaningEN": "She is writing a message to her friend.",
+     "symbole": [
+      "ihrer Freundin=fDun",
+      "eine Nachricht=fAun"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Wir feiern mit unseren Nachbarn.",
      "meaningFA": "با همسایه‌هایمان جشن می‌گیریم.",
-     "meaningEN": "We are celebrating with our neighbours."
+     "meaningEN": "We are celebrating with our neighbours.",
+     "symbole": [
+      "unseren Nachbarn=pDun"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Er verkauft sein altes Fahrrad nicht.",
      "meaningFA": "او دوچرخه‌ی قدیمی‌اش را نمی‌فروشد.",
-     "meaningEN": "He isn't selling his old bike."
+     "meaningEN": "He isn't selling his old bike.",
+     "symbole": [
+      "sein altes Fahrrad=nAuen"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Kommt ihr mit eurem Auto?",
      "meaningFA": "با ماشینتان می‌آیید؟",
-     "meaningEN": "Are you coming in your car?"
+     "meaningEN": "Are you coming in your car?",
+     "symbole": [
+      "eurem Auto=nDun"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Haben Sie Ihren Ausweis dabei?",
      "meaningFA": "کارت شناسایی‌تان همراهتان است؟",
-     "meaningEN": "Do you have your ID with you?"
+     "meaningEN": "Do you have your ID with you?",
+     "symbole": [
+      "Ihren Ausweis=mAun"
+     ]
     }
    ],
    "tables": [
@@ -1277,12 +1442,18 @@
       {
        "de": "**Dieser** Zug fährt nach Wien.",
        "fa": "این قطار به وین می‌رود.",
-       "en": "This train goes to Vienna."
+       "en": "This train goes to Vienna.",
+       "symbole": [
+        "Dieser Zug=mNqn"
+       ]
       },
       {
        "de": "Ich nehme **diese** Jacke.",
        "fa": "این ژاکت را برمی‌دارم.",
-       "en": "I'll take this jacket."
+       "en": "I'll take this jacket.",
+       "symbole": [
+        "diese Jacke=fAqn"
+       ]
       },
       {
        "fa": "دو تای دیگر بیشتر در نوشتار می‌آیند:",
@@ -1318,17 +1489,26 @@
       {
        "de": "**Dieser** Mantel ist warm.",
        "fa": "این پالتو گرم است.",
-       "en": "This coat is warm."
+       "en": "This coat is warm.",
+       "symbole": [
+        "Dieser Mantel=mNqn"
+       ]
       },
       {
        "de": "Ich kaufe **diesen** Mantel.",
        "fa": "این پالتو را می‌خرم.",
-       "en": "I'm buying this coat."
+       "en": "I'm buying this coat.",
+       "symbole": [
+        "diesen Mantel=mAqn"
+       ]
       },
       {
        "de": "Mit **diesem** Mantel frierst du nicht.",
        "fa": "با این پالتو سردت نمی‌شود.",
-       "en": "You won't be cold with this coat."
+       "en": "You won't be cold with this coat.",
+       "symbole": [
+        "diesem Mantel=mDqn"
+       ]
       },
       {
        "de": "Ich kaufe dieser Mantel.",
@@ -1352,7 +1532,10 @@
       {
        "de": "**Das** Kleid **da** ist schöner.",
        "fa": "آن پیراهن قشنگ‌تر است.",
-       "en": "That dress there is nicer."
+       "en": "That dress there is nicer.",
+       "symbole": [
+        "Das Kleid=nNan"
+       ]
       },
       {
        "fa": "با زمان یعنی همین حالا:",
@@ -1361,12 +1544,18 @@
       {
        "de": "**Diese Woche** habe ich viel Arbeit.",
        "fa": "این هفته کار زیاد دارم.",
-       "en": "I have a lot of work this week."
+       "en": "I have a lot of work this week.",
+       "symbole": [
+        "Diese Woche=fAqn"
+       ]
       },
       {
        "de": "**Dieses Jahr** fahren wir ans Meer.",
        "fa": "امسال به دریا می‌رویم.",
-       "en": "We're going to the seaside this year."
+       "en": "We're going to the seaside this year.",
+       "symbole": [
+        "Dieses Jahr=nAqn"
+       ]
       }
      ]
     }
@@ -1376,41 +1565,60 @@
      "id": "ex-1",
      "german": "Dieser Rock passt dir sehr gut.",
      "meaningFA": "این دامن خیلی به تو می‌آید.",
-     "meaningEN": "This skirt suits you very well."
+     "meaningEN": "This skirt suits you very well.",
+     "symbole": [
+      "Dieser Rock=mNqn"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Diese Übung war schwieriger als erwartet.",
      "meaningFA": "این تمرین سخت‌تر از انتظار بود.",
      "meaningFAFluessig": "این تمرین سخت‌تر از چیزی بود که فکر می‌کردم.",
-     "meaningEN": "This exercise was harder than expected."
+     "meaningEN": "This exercise was harder than expected.",
+     "symbole": [
+      "Diese Übung=fNqn"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Dieses Café ist mein Lieblingsort.",
      "meaningFA": "این کافه محل موردعلاقهٔ من است.",
      "meaningFAFluessig": "این کافه جای محبوب من است.",
-     "meaningEN": "This café is my favorite place."
+     "meaningEN": "This café is my favorite place.",
+     "symbole": [
+      "Dieses Café=nNqn",
+      "mein Lieblingsort=mNun"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Diese Kollegen kenne ich noch nicht.",
      "meaningFA": "این همکاران را هنوز نمی‌شناسم.",
      "meaningFAFluessig": "این همکارها را هنوز نمی‌شناسم.",
-     "meaningEN": "I don't know these colleagues yet."
+     "meaningEN": "I don't know these colleagues yet.",
+     "symbole": [
+      "Diese Kollegen=pAqn"
+     ]
     },
     {
      "id": "ex-5",
      "german": "In jenem Sommer waren wir in Spanien.",
      "meaningFA": "در آن تابستان ما در اسپانیا بودیم.",
      "meaningFAFluessig": "آن تابستان در اسپانیا بودیم.",
-     "meaningEN": "In that summer, we were in Spain."
+     "meaningEN": "In that summer, we were in Spain.",
+     "symbole": [
+      "jenem Sommer=mDqn"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Diesen Film habe ich schon gesehen.",
      "meaningFA": "این فیلم را قبلاً دیده‌ام.",
-     "meaningEN": "I have already seen this movie."
+     "meaningEN": "I have already seen this movie.",
+     "symbole": [
+      "Diesen Film=mAqn"
+     ]
     }
    ],
    "tables": [
@@ -1523,7 +1731,10 @@
       {
        "de": "Wir haben **das gleiche** Handy.",
        "fa": "گوشی‌هایمان مثل هم است.",
-       "en": "We have the same phone, one each."
+       "en": "We have the same phone, one each.",
+       "symbole": [
+        "das gleiche Handy=nAaen"
+       ]
       }
      ]
     },
@@ -1564,17 +1775,26 @@
       {
        "de": "**So einen** Fehler macht jeder.",
        "fa": "چنین اشتباهی را همه می‌کنند.",
-       "en": "Everyone makes a mistake like that."
+       "en": "Everyone makes a mistake like that.",
+       "symbole": [
+        "einen Fehler=mAun"
+       ]
       },
       {
        "de": "**Solche** Fehler macht jeder.",
        "fa": "چنین اشتباه‌هایی را همه می‌کنند.",
-       "en": "Everyone makes mistakes like that."
+       "en": "Everyone makes mistakes like that.",
+       "symbole": [
+        "Solche Fehler=pAqn"
+       ]
       },
       {
        "de": "In **jener** Nacht konnte niemand schlafen.",
        "fa": "آن شب هیچ‌کس نتوانست بخوابد.",
-       "en": "Nobody could sleep that night."
+       "en": "Nobody could sleep that night.",
+       "symbole": [
+        "jener Nacht=fDqn"
+       ]
       }
      ]
     }
@@ -1596,13 +1816,19 @@
      "id": "ex-3",
      "german": "Solche Preise kann ich nicht bezahlen.",
      "meaningFA": "چنین قیمت‌هایی را نمی‌توانم بپردازم.",
-     "meaningEN": "I can't pay prices like that."
+     "meaningEN": "I can't pay prices like that.",
+     "symbole": [
+      "Solche Preise=pAqn"
+     ]
     },
     {
      "id": "ex-4",
      "german": "So ein Wetter hatten wir lange nicht.",
      "meaningFA": "مدت‌ها بود چنین هوایی نداشتیم.",
-     "meaningEN": "We haven't had weather like this for a long time."
+     "meaningEN": "We haven't had weather like this for a long time.",
+     "symbole": [
+      "ein Wetter=nAun"
+     ]
     },
     {
      "id": "ex-5",
@@ -1614,7 +1840,11 @@
      "id": "ex-6",
      "german": "Zu jener Zeit gab es noch kein Telefon.",
      "meaningFA": "در آن زمان هنوز تلفن نبود.",
-     "meaningEN": "There was no telephone in those days."
+     "meaningEN": "There was no telephone in those days.",
+     "symbole": [
+      "jener Zeit=fDqn",
+      "kein Telefon=nAun"
+     ]
     }
    ],
    "tables": [
@@ -1717,6 +1947,10 @@
          "fa": "هر؛ فقط مفرد",
          "en": "every; singular only"
         }
+       ],
+       "symbole": [
+        "Jeder Gast=mNqn",
+        "ein Getränk=nAun"
        ]
       },
       {
@@ -1741,6 +1975,10 @@
          "fa": "بعضی‌ها",
          "en": "some, certain"
         }
+       ],
+       "symbole": [
+        "Manche Leute=pNqn",
+        "keinen Kaffee=mAun"
        ]
       },
       {
@@ -1753,6 +1991,9 @@
          "fa": "هیچ",
          "en": "no, not any"
         }
+       ],
+       "symbole": [
+        "keine Milch=fAun"
        ]
       }
      ]
@@ -1771,12 +2012,20 @@
       {
        "de": "**Jedes** Kind **bekommt** ein Eis.",
        "fa": "هر بچه یک بستنی می‌گیرد.",
-       "en": "Every child gets an ice cream."
+       "en": "Every child gets an ice cream.",
+       "symbole": [
+        "Jedes Kind=nNqn",
+        "ein Eis=nAun"
+       ]
       },
       {
        "de": "**Alle** Kinder **bekommen** ein Eis.",
        "fa": "همه‌ی بچه‌ها بستنی می‌گیرند.",
-       "en": "All the children get an ice cream."
+       "en": "All the children get an ice cream.",
+       "symbole": [
+        "Alle Kinder=pNqn",
+        "ein Eis=nAun"
+       ]
       },
       {
        "de": "Jede Kinder bekommen ein Eis.",
@@ -1827,7 +2076,11 @@
      "german": "Jeder Schüler muss die Aufgabe machen.",
      "meaningFA": "هر دانش‌آموزی باید تکلیف را انجام دهد.",
      "meaningFAFluessig": "هر دانش‌آموز باید این تکلیف را انجام بدهد.",
-     "meaningEN": "Every student has to do the assignment."
+     "meaningEN": "Every student has to do the assignment.",
+     "symbole": [
+      "Jeder Schüler=mNqn",
+      "die Aufgabe=fAan"
+     ]
     },
     {
      "id": "ex-2",
@@ -1841,27 +2094,41 @@
      "german": "Manche Menschen mögen keinen Kaffee.",
      "meaningFA": "برخی افراد قهوه دوست ندارند.",
      "meaningFAFluessig": "بعضی‌ها قهوه دوست ندارند.",
-     "meaningEN": "Some people don't like coffee."
+     "meaningEN": "Some people don't like coffee.",
+     "symbole": [
+      "Manche Menschen=pNqn",
+      "keinen Kaffee=mAun"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Ich habe keine Zeit für diese Diskussion.",
      "meaningFA": "من برای این بحث وقت ندارم.",
-     "meaningEN": "I don't have time for this discussion."
+     "meaningEN": "I don't have time for this discussion.",
+     "symbole": [
+      "keine Zeit=fAun",
+      "diese Diskussion=fAqn"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Wir brauchen mehrere Freiwillige für das Projekt.",
      "meaningFA": "ما به چند داوطلب برای پروژه نیاز داریم.",
      "meaningFAFluessig": "برای پروژه چند داوطلب لازم داریم.",
-     "meaningEN": "We need several volunteers for the project."
+     "meaningEN": "We need several volunteers for the project.",
+     "symbole": [
+      "das Projekt=nAan"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Kein Zimmer war noch frei.",
      "meaningFA": "هیچ اتاقی دیگر خالی نبود.",
      "meaningFAFluessig": "دیگر هیچ اتاقی خالی نبود.",
-     "meaningEN": "No room was still free."
+     "meaningEN": "No room was still free.",
+     "symbole": [
+      "Kein Zimmer=nNun"
+     ]
     }
    ],
    "tables": [
@@ -1956,7 +2223,10 @@
       {
        "de": "**Beide** Schwestern leben in Wien.",
        "fa": "هر دو خواهر در وین زندگی می‌کنند.",
-       "en": "Both sisters live in Vienna."
+       "en": "Both sisters live in Vienna.",
+       "symbole": [
+        "Beide Schwestern=pNqn"
+       ]
       },
       {
        "de": "Ich habe **mehrere** Bewerbungen geschrieben.",
@@ -1966,7 +2236,10 @@
       {
        "de": "**Manche** Patienten brauchen mehr Zeit.",
        "fa": "بعضی بیمارها وقت بیشتری لازم دارند.",
-       "en": "Some patients need more time."
+       "en": "Some patients need more time.",
+       "symbole": [
+        "Manche Patienten=pNqn"
+       ]
       },
       {
        "de": "Mehrere Leute als gestern sind da.",
@@ -2013,7 +2286,10 @@
       {
        "de": "Ich habe mit **allen** Nachbarn gesprochen.",
        "fa": "با همه‌ی همسایه‌ها حرف زدم.",
-       "en": "I spoke to all the neighbours."
+       "en": "I spoke to all the neighbours.",
+       "symbole": [
+        "allen Nachbarn=pDqn"
+       ]
       },
       {
        "de": "Nach **einigen** Tagen war sie wieder gesund.",
@@ -2027,7 +2303,10 @@
       {
        "de": "**Alle neuen** Schüler sind da.",
        "fa": "همه‌ی شاگردهای تازه آمده‌اند.",
-       "en": "All the new pupils are here."
+       "en": "All the new pupils are here.",
+       "symbole": [
+        "Alle neuen Schüler=pNqen"
+       ]
       },
       {
        "de": "**Viele neue** Schüler sind da.",
@@ -2042,13 +2321,19 @@
      "id": "ex-1",
      "german": "Die meisten Geschäfte haben am Sonntag geschlossen.",
      "meaningFA": "بیشتر مغازه‌ها یکشنبه بسته‌اند.",
-     "meaningEN": "Most shops are closed on Sundays."
+     "meaningEN": "Most shops are closed on Sundays.",
+     "symbole": [
+      "Die meisten Geschäfte=pNaen"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Mit beiden Händen geht es leichter.",
      "meaningFA": "با دو دست آسان‌تر است.",
-     "meaningEN": "It's easier with both hands."
+     "meaningEN": "It's easier with both hands.",
+     "symbole": [
+      "beiden Händen=pDqn"
+     ]
     },
     {
      "id": "ex-3",
@@ -2072,7 +2357,10 @@
      "id": "ex-6",
      "german": "In manchen Ländern isst man sehr spät zu Abend.",
      "meaningFA": "در بعضی کشورها خیلی دیر شام می‌خورند.",
-     "meaningEN": "In some countries people have dinner very late."
+     "meaningEN": "In some countries people have dinner very late.",
+     "symbole": [
+      "manchen Ländern=pDqn"
+     ]
     }
    ],
    "tables": [
@@ -2179,6 +2467,9 @@
          "fa": "مذکر",
          "en": "masculine"
         }
+       ],
+       "symbole": [
+        "Welcher Bus=mNqn"
        ]
       },
       {
@@ -2191,6 +2482,9 @@
          "fa": "مؤنث",
          "en": "feminine"
         }
+       ],
+       "symbole": [
+        "Welche Farbe=fNqn"
        ]
       },
       {
@@ -2203,6 +2497,9 @@
          "fa": "خنثی",
          "en": "neuter"
         }
+       ],
+       "symbole": [
+        "Welches Buch=nAqn"
        ]
       }
      ]
@@ -2221,12 +2518,18 @@
       {
        "de": "**Welchen** Arzt kennst du?",
        "fa": "کدام پزشک را می‌شناسی؟",
-       "en": "Which doctor do you know?"
+       "en": "Which doctor do you know?",
+       "symbole": [
+        "Welchen Arzt=mAqn"
+       ]
       },
       {
        "de": "**Zu welchem** Arzt gehst du?",
        "fa": "پیش کدام پزشک می‌روی؟",
-       "en": "Which doctor do you go to?"
+       "en": "Which doctor do you go to?",
+       "symbole": [
+        "welchem Arzt=mDqn"
+       ]
       },
       {
        "de": "Welchem Arzt gehst du zu?",
@@ -2250,7 +2553,10 @@
       {
        "de": "**Welche** Jacke gehört dir?",
        "fa": "کدام کاپشن مال توست؟",
-       "en": "Which jacket is yours?"
+       "en": "Which jacket is yours?",
+       "symbole": [
+        "Welche Jacke=fNqn"
+       ]
       },
       {
        "de": "**Die blaue.**",
@@ -2260,7 +2566,10 @@
       {
        "de": "Nimm einen Apfel! **Welchen** möchtest du?",
        "fa": "یک سیب بردار! کدام را می‌خواهی؟",
-       "en": "Take an apple! Which one would you like?"
+       "en": "Take an apple! Which one would you like?",
+       "symbole": [
+        "einen Apfel=mAun"
+       ]
       }
      ]
     }
@@ -2270,40 +2579,59 @@
      "id": "ex-1",
      "german": "Welcher Zug fährt nach Köln?",
      "meaningFA": "کدام قطار به کلن می‌رود؟",
-     "meaningEN": "Which train goes to Cologne?"
+     "meaningEN": "Which train goes to Cologne?",
+     "symbole": [
+      "Welcher Zug=mNqn"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Welche Farbe gefällt dir am besten?",
      "meaningFA": "کدام رنگ را بیشتر دوست داری؟",
-     "meaningEN": "Which color do you like best?"
+     "meaningEN": "Which color do you like best?",
+     "symbole": [
+      "Welche Farbe=fNqn"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Welches Buch hast du gerade gelesen?",
      "meaningFA": "کدام کتاب را تازه خواندی؟",
      "meaningFAFluessig": "الان کدام کتاب را خواندی؟",
-     "meaningEN": "Which book did you just read?"
+     "meaningEN": "Which book did you just read?",
+     "symbole": [
+      "Welches Buch=nAqn"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Mit welchem Bus kommst du?",
      "meaningFA": "با کدام اتوبوس می‌آیی؟",
-     "meaningEN": "Which bus are you coming with?"
+     "meaningEN": "Which bus are you coming with?",
+     "symbole": [
+      "welchem Bus=mDqn"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Welche Kollegen waren bei dem Treffen dabei?",
      "meaningFA": "کدام همکاران در آن جلسه بودند؟",
      "meaningFAFluessig": "کدام همکارها در جلسه بودند؟",
-     "meaningEN": "Which colleagues were at the meeting?"
+     "meaningEN": "Which colleagues were at the meeting?",
+     "symbole": [
+      "Welche Kollegen=pNqn",
+      "dem Treffen=nDav"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Welchen Film wollen wir heute Abend sehen?",
      "meaningFA": "کدام فیلم را می‌خواهیم امشب ببینیم؟",
      "meaningFAFluessig": "امشب کدام فیلم را ببینیم؟",
-     "meaningEN": "Which movie do we want to watch tonight?"
+     "meaningEN": "Which movie do we want to watch tonight?",
+     "symbole": [
+      "Welchen Film=mAqn"
+     ]
     }
    ],
    "tables": [
@@ -2391,7 +2719,10 @@
       {
        "de": "**Welches** Auto gehört dir?",
        "fa": "کدام ماشین مال توست؟",
-       "en": "Which car is yours?"
+       "en": "Which car is yours?",
+       "symbole": [
+        "Welches Auto=nNqn"
+       ]
       },
       {
        "de": "**Das** rote da.",
@@ -2401,7 +2732,10 @@
       {
        "de": "**Was für ein** Auto möchtest du?",
        "fa": "چه جور ماشینی می‌خواهی؟",
-       "en": "What kind of car would you like?"
+       "en": "What kind of car would you like?",
+       "symbole": [
+        "ein Auto=nAun"
+       ]
       },
       {
        "de": "**Ein** kleines, billiges.",
@@ -2424,17 +2758,26 @@
       {
        "de": "Was für **ein** Hund ist das?",
        "fa": "این چه نژاد سگی است؟",
-       "en": "What kind of dog is that?"
+       "en": "What kind of dog is that?",
+       "symbole": [
+        "ein Hund=mNun"
+       ]
       },
       {
        "de": "Was für **einen** Hund hast du?",
        "fa": "چه جور سگی داری؟",
-       "en": "What kind of dog do you have?"
+       "en": "What kind of dog do you have?",
+       "symbole": [
+        "einen Hund=mAun"
+       ]
       },
       {
        "de": "Mit was für **einem** Hund gehst du spazieren?",
        "fa": "با چه جور سگی به پیاده‌روی می‌روی؟",
-       "en": "What kind of dog do you take for walks?"
+       "en": "What kind of dog do you take for walks?",
+       "symbole": [
+        "einem Hund=mDun"
+       ]
       },
       {
        "de": "Was für einen Hund ist das?",
@@ -2467,7 +2810,10 @@
       {
        "de": "**Was für ein** schöner Tag!",
        "fa": "چه روز قشنگی!",
-       "en": "What a beautiful day!"
+       "en": "What a beautiful day!",
+       "symbole": [
+        "ein schöner Tag=mNuen"
+       ]
       }
      ]
     }
@@ -2477,7 +2823,10 @@
      "id": "ex-1",
      "german": "Was für eine Ausbildung hast du gemacht?",
      "meaningFA": "چه دوره‌ی آموزشی‌ای گذرانده‌ای؟",
-     "meaningEN": "What kind of training did you do?"
+     "meaningEN": "What kind of training did you do?",
+     "symbole": [
+      "eine Ausbildung=fAun"
+     ]
     },
     {
      "id": "ex-2",
@@ -2489,7 +2838,10 @@
      "id": "ex-3",
      "german": "In was für einer Wohnung lebt ihr?",
      "meaningFA": "در چه جور خانه‌ای زندگی می‌کنید؟",
-     "meaningEN": "What kind of flat do you live in?"
+     "meaningEN": "What kind of flat do you live in?",
+     "symbole": [
+      "einer Wohnung=fDun"
+     ]
     },
     {
      "id": "ex-4",
@@ -2501,13 +2853,20 @@
      "id": "ex-5",
      "german": "Was für eine Überraschung!",
      "meaningFA": "چه غافلگیری‌ای!",
-     "meaningEN": "What a surprise!"
+     "meaningEN": "What a surprise!",
+     "symbole": [
+      "eine Überraschung=fNun"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Was für ein Mensch ist dein neuer Chef?",
      "meaningFA": "رئیس تازه‌ات چه جور آدمی است؟",
-     "meaningEN": "What sort of person is your new boss?"
+     "meaningEN": "What sort of person is your new boss?",
+     "symbole": [
+      "ein Mensch=mNun",
+      "dein neuer Chef=mNuen"
+     ]
     }
    ],
    "tables": [
@@ -2616,6 +2975,9 @@
      "fa": "«Fahrrad» خنثی است: «ein» در Akkusativ.",
      "en": "'Fahrrad' is neuter: 'ein' in the accusative."
     }
+   ],
+   "symbole": [
+    "ein neues Fahrrad=nAuen"
    ]
   },
   {
@@ -2673,6 +3035,9 @@
      "fa": "«Wohnung» مؤنث است: «eine» در Akkusativ.",
      "en": "'Wohnung' is feminine: 'eine' in the accusative."
     }
+   ],
+   "symbole": [
+    "eine Wohnung=fAun"
    ]
   },
   {
@@ -2698,6 +3063,9 @@
      "fa": "این یک چراغ است.",
      "en": "This is a lamp."
     }
+   ],
+   "symbole": [
+    "eine Lampe=fNun"
    ]
   },
   {
@@ -2723,6 +3091,10 @@
      "fa": "آنجا یک ماشین هست. ماشین قرمز است.",
      "en": "There is a car. The car is red."
     }
+   ],
+   "symbole": [
+    "ein Auto=nNun",
+    "Das Auto=nNan"
    ]
   },
   {
@@ -2752,6 +3124,10 @@
      "fa": "یک سگ و یک گربه داریم.",
      "en": "We have a dog and a cat."
     }
+   ],
+   "symbole": [
+    "einen Hund=mAun",
+    "eine Katze=fAun"
    ]
   },
   {
@@ -2932,6 +3308,9 @@
      "fa": "شغل مادرم پزشکی است.",
      "en": "My mother is a doctor by profession."
     }
+   ],
+   "symbole": [
+    "Meine Mutter=fNun"
    ]
   },
   {
@@ -2956,6 +3335,9 @@
      "fa": "یک فنجان قهوه می‌نوشم.",
      "en": "I'm drinking a cup of coffee."
     }
+   ],
+   "symbole": [
+    "eine Tasse=fAun"
    ]
   },
   {
@@ -2983,6 +3365,9 @@
      "fa": "عمویم پیشخدمت است.",
      "en": "My uncle works as a waiter."
     }
+   ],
+   "symbole": [
+    "Mein Onkel=mNun"
    ]
   },
   {
@@ -3013,6 +3398,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "die Türkei=fAan"
    ]
   },
   {
@@ -3038,6 +3426,9 @@
      "fa": "خانواده‌اش در ایران زندگی می‌کند.",
      "en": "His family lives in Iran."
     }
+   ],
+   "symbole": [
+    "Seine Familie=fNun"
    ]
   },
   {
@@ -3063,6 +3454,9 @@
      "fa": "فردا به آمریکا پرواز می‌کنم.",
      "en": "I'm flying to the USA tomorrow."
     }
+   ],
+   "symbole": [
+    "die USA=pAan"
    ]
   },
   {
@@ -3088,6 +3482,9 @@
      "fa": "من اهل ترکیه‌ام.",
      "en": "I'm from Turkey."
     }
+   ],
+   "symbole": [
+    "der Türkei=fDan"
    ]
   },
   {
@@ -3113,6 +3510,9 @@
      "fa": "از سالزبورگ زیبا دیدن کردیم.",
      "en": "We visited beautiful Salzburg."
     }
+   ],
+   "symbole": [
+    "das schöne Salzburg=nAaen"
    ]
   },
   {
@@ -3137,6 +3537,9 @@
      "fa": "به سوئیس می‌روم.",
      "en": "I'm going to Switzerland."
     }
+   ],
+   "symbole": [
+    "die Schweiz=fAan"
    ]
   },
   {
@@ -3201,6 +3604,9 @@
      "fa": "برادرم می‌خواهد بعدها خلبان شود.",
      "en": "My brother wants to become a pilot one day."
     }
+   ],
+   "symbole": [
+    "Mein Bruder=mNun"
    ]
   },
   {
@@ -3226,6 +3632,9 @@
      "fa": "برای «du» از آرتیکل ملکی «dein» استفاده می‌شود.",
      "en": "For 'du', the possessive article 'dein' is used."
     }
+   ],
+   "symbole": [
+    "dein Schlüssel=mNun"
    ]
   },
   {
@@ -3250,6 +3659,9 @@
      "fa": "«Ausweis» مذکر در Akkusativ است: «euren».",
      "en": "'Ausweis' is masculine in the accusative: 'euren'."
     }
+   ],
+   "symbole": [
+    "euren Ausweis=mAun"
    ]
   },
   {
@@ -3312,6 +3724,9 @@
      "fa": "«Haus» خنثی است: «unser» در Nominativ بدون تغییر می‌ماند.",
      "en": "'Haus' is neuter: 'unser' stays unchanged in the nominative."
     }
+   ],
+   "symbole": [
+    "Unser Haus=nNun"
    ]
   },
   {
@@ -3337,6 +3752,9 @@
      "fa": "این آنا است و این شوهرش است.",
      "en": "This is Anna and this is her husband."
     }
+   ],
+   "symbole": [
+    "ihr Mann=mNun"
    ]
   },
   {
@@ -3362,6 +3780,9 @@
      "fa": "مادرم خیلی خوب آشپزی می‌کند.",
      "en": "My mother cooks very well."
     }
+   ],
+   "symbole": [
+    "Meine Mutter=fNun"
    ]
   },
   {
@@ -3387,6 +3808,9 @@
      "fa": "اسم شما چیست؟",
      "en": "What is your name, please?"
     }
+   ],
+   "symbole": [
+    "Ihr Name=mNun"
    ]
   },
   {
@@ -3411,6 +3835,9 @@
      "fa": "این خواهرم است.",
      "en": "This is my sister."
     }
+   ],
+   "symbole": [
+    "meine Schwester=fNun"
    ]
   },
   {
@@ -3441,6 +3868,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "ihrem Bruder=mDun"
    ]
   },
   {
@@ -3466,6 +3896,9 @@
      "fa": "فردا به دیدن برادرم می‌روم.",
      "en": "I'm visiting my brother tomorrow."
     }
+   ],
+   "symbole": [
+    "meinen Bruder=mAun"
    ]
   },
   {
@@ -3491,6 +3924,10 @@
      "fa": "او با مادرش به شهر می‌رود.",
      "en": "He's going into town with his mother."
     }
+   ],
+   "symbole": [
+    "seiner Mutter=fDun",
+    "die Stadt=fAan"
    ]
   },
   {
@@ -3516,6 +3953,10 @@
      "fa": "به بچه‌هایمان در تکلیف کمک می‌کنیم.",
      "en": "We help our children with their homework."
     }
+   ],
+   "symbole": [
+    "unseren Kindern=pDun",
+    "den Hausaufgaben=pDan"
    ]
   },
   {
@@ -3541,6 +3982,9 @@
      "fa": "بچه‌ها، معلمتان کجاست؟",
      "en": "Children, where is your teacher?"
     }
+   ],
+   "symbole": [
+    "eure Lehrerin=fNun"
    ]
   },
   {
@@ -3570,6 +4014,9 @@
      "fa": "کلیدش را در دفتر جا گذاشته است.",
      "en": "She has left her key at the office."
     }
+   ],
+   "symbole": [
+    "ihren Schlüssel=mAun"
    ]
   },
   {
@@ -3634,6 +4081,9 @@
      "fa": "برادرم را می‌بینم.",
      "en": "I see my brother."
     }
+   ],
+   "symbole": [
+    "meinen Bruder=mAun"
    ]
   },
   {
@@ -3659,6 +4109,9 @@
      "fa": "«Rock» مذکر است: «dieser» در Nominativ.",
      "en": "'Rock' is masculine: 'dieser' in the nominative."
     }
+   ],
+   "symbole": [
+    "Dieser Rock=mNqn"
    ]
   },
   {
@@ -3683,6 +4136,9 @@
      "fa": "«Film» مذکر در Akkusativ است: «diesen».",
      "en": "'Film' is masculine in the accusative: 'diesen'."
     }
+   ],
+   "symbole": [
+    "Diesen Film=mAqn"
    ]
   },
   {
@@ -3741,6 +4197,10 @@
      "fa": "«Café» خنثی است: «dieses» در Nominativ.",
      "en": "'Café' is neuter: 'dieses' in the nominative."
     }
+   ],
+   "symbole": [
+    "Dieses Café=nNqn",
+    "mein Lieblingsort=mNun"
    ]
   },
   {
@@ -3766,6 +4226,9 @@
      "fa": "با این اتوبوس به ایستگاه می‌رسی.",
      "en": "This bus takes you to the station."
     }
+   ],
+   "symbole": [
+    "diesem Bus=mDqn"
    ]
   },
   {
@@ -3791,6 +4254,10 @@
      "fa": "امسال به تعطیلات نمی‌رویم.",
      "en": "We're not going on holiday this year."
     }
+   ],
+   "symbole": [
+    "Dieses Jahr=nAqn",
+    "keinen Urlaub=mAun"
    ]
   },
   {
@@ -3815,6 +4282,9 @@
      "fa": "این کفش‌ها را برمی‌دارم.",
      "en": "I'll take these shoes."
     }
+   ],
+   "symbole": [
+    "diese Schuhe=pAqn"
    ]
   },
   {
@@ -3844,6 +4314,10 @@
      "fa": "این هفته متأسفانه وقت ندارم.",
      "en": "Unfortunately I have no time this week."
     }
+   ],
+   "symbole": [
+    "Diese Woche=fAqn",
+    "keine Zeit=fAun"
    ]
   },
   {
@@ -3874,6 +4348,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Meine Freundin=fNun"
    ]
   },
   {
@@ -3949,6 +4426,9 @@
      "fa": "امروز دیگر کسی چنین کفش‌هایی نمی‌پوشد.",
      "en": "Nobody wears shoes like that any more."
     }
+   ],
+   "symbole": [
+    "Solche Schuhe=pAqn"
    ]
   },
   {
@@ -4064,6 +4544,9 @@
      "fa": "هیچ‌وقت چنین تابستان داغی نداشتیم.",
      "en": "We've never had such a hot summer."
     }
+   ],
+   "symbole": [
+    "einen heißen Sommer=mAuen"
    ]
   },
   {
@@ -4089,6 +4572,10 @@
      "fa": "«jeder» به مفرد اشاره دارد و به معنای «همه به‌صورت تک‌تک» است.",
      "en": "'jeder' refers to the singular and means 'each one'."
     }
+   ],
+   "symbole": [
+    "Jeder Schüler=mNqn",
+    "die Aufgabe=fAan"
    ]
   },
   {
@@ -4113,6 +4600,10 @@
      "fa": "«Zeit» مؤنث است: «keine» در Akkusativ.",
      "en": "'Zeit' is feminine: 'keine' in the accusative."
     }
+   ],
+   "symbole": [
+    "keine Zeit=fAun",
+    "diese Diskussion=fAqn"
    ]
   },
   {
@@ -4195,6 +4686,9 @@
      "fa": "همه‌ی پنجره‌ها بازند.",
      "en": "All the windows are open."
     }
+   ],
+   "symbole": [
+    "Alle Fenster=pNqn"
    ]
   },
   {
@@ -4244,6 +4738,10 @@
      "fa": "همه‌ی مهمان‌ها یک قهوه می‌گیرند.",
      "en": "All the guests get a coffee."
     }
+   ],
+   "symbole": [
+    "Alle Gäste=pNqn",
+    "einen Kaffee=mAun"
    ]
   },
   {
@@ -4302,6 +4800,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "beiden Kandidaten=pDqn"
    ]
   },
   {
@@ -4377,6 +4878,9 @@
      "fa": "همه‌ی اتاق‌های بزرگ رفته‌اند.",
      "en": "All the big rooms are already gone."
     }
+   ],
+   "symbole": [
+    "Alle großen Zimmer=pNqen"
    ]
   },
   {
@@ -4426,6 +4930,9 @@
      "fa": "بیشتر مهمان‌ها آمده‌اند.",
      "en": "Most of the guests are already here."
     }
+   ],
+   "symbole": [
+    "Die meisten Gäste=pNaen"
    ]
   },
   {
@@ -4491,6 +4998,9 @@
      "fa": "با هر دو بچه به دریا می‌رویم.",
      "en": "We're going to the seaside with both children."
     }
+   ],
+   "symbole": [
+    "beiden Kindern=pDqn"
    ]
   },
   {
@@ -4516,6 +5026,9 @@
      "fa": "«Zug» مذکر است: «welcher» در Nominativ.",
      "en": "'Zug' is masculine: 'welcher' in the nominative."
     }
+   ],
+   "symbole": [
+    "Welcher Zug=mNqn"
    ]
   },
   {
@@ -4540,6 +5053,9 @@
      "fa": "«mit» به Dativ نیاز دارد؛ «Bus» مذکر است: «welchem».",
      "en": "'mit' requires the dative; 'Bus' is masculine: 'welchem'."
     }
+   ],
+   "symbole": [
+    "welchem Bus=mDqn"
    ]
   },
   {
@@ -4600,6 +5116,9 @@
      "fa": "«Buch» خنثی است: «welches» در Akkusativ.",
      "en": "'Buch' is neuter: 'welches' in the accusative."
     }
+   ],
+   "symbole": [
+    "Welches Buch=nAqn"
    ]
   },
   {
@@ -4625,6 +5144,9 @@
      "fa": "به کدام کلاس می‌روی؟",
      "en": "Which course are you taking?"
     }
+   ],
+   "symbole": [
+    "Welchen Kurs=mAqn"
    ]
   },
   {
@@ -4650,6 +5172,9 @@
      "fa": "در کدام خیابان زندگی می‌کنید؟",
      "en": "Which street do you live in?"
     }
+   ],
+   "symbole": [
+    "welcher Straße=fDqn"
    ]
   },
   {
@@ -4674,6 +5199,9 @@
      "fa": "کدام پلیور را برمی‌داری؟",
      "en": "Which jumper are you taking?"
     }
+   ],
+   "symbole": [
+    "Welchen Pullover=mAqn"
    ]
   },
   {
@@ -4702,6 +5230,10 @@
      "fa": "ماشین تازه‌ات چه رنگی است؟",
      "en": "What colour is your new car?"
     }
+   ],
+   "symbole": [
+    "Welche Farbe=fAqn",
+    "dein neues Auto=nNuen"
    ]
   },
   {
@@ -4757,6 +5289,9 @@
      "fa": "دنبال چه جور کیفی هستید؟ یک کیف چرمی.",
      "en": "What kind of bag are you looking for? A leather one."
     }
+   ],
+   "symbole": [
+    "eine Tasche=fAun"
    ]
   },
   {
@@ -4782,6 +5317,9 @@
      "fa": "با چه جور قطاری رفتید؟",
      "en": "What kind of train did you go on?"
     }
+   ],
+   "symbole": [
+    "einem Zug=mDun"
    ]
   },
   {
@@ -4856,6 +5394,9 @@
      "fa": "دنبال چه جور پالتویی هستی؟",
      "en": "What kind of coat are you looking for?"
     }
+   ],
+   "symbole": [
+    "einen Mantel=mAun"
    ]
   },
   {
@@ -4921,6 +5462,9 @@
      "fa": "چه جور ماشینی خریده‌ای؟",
      "en": "What kind of car did you buy?"
     }
+   ],
+   "symbole": [
+    "ein Auto=nAun"
    ]
   }
  ]

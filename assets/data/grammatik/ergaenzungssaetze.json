@@ -35,12 +35,18 @@
       {
        "de": "Ich glaube, **dass** er krank **ist**.",
        "fa": "فکر می‌کنم که مریض است.",
-       "en": "I think that he is ill."
+       "en": "I think that he is ill.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Wir hoffen, **dass** ihr bald **kommt**.",
        "fa": "امیدواریم که زود بیایید.",
-       "en": "We hope that you'll come soon."
+       "en": "We hope that you'll come soon.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "قبل از dass همیشه ویرگول می‌آید.",
@@ -67,7 +73,10 @@
       {
        "de": "Ich weiß, dass er heute **kommt**.",
        "fa": "می‌دانم که امروز می‌آید.",
-       "en": "I know that he is coming today."
+       "en": "I know that he is coming today.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "فعل جداشدنی دوباره به هم می‌چسبد:",
@@ -76,7 +85,10 @@
       {
        "de": "Sie sagt, dass der Kurs um neun **anfängt**.",
        "fa": "می‌گوید که کلاس ساعت نه شروع می‌شود.",
-       "en": "She says that the class starts at nine."
+       "en": "She says that the class starts at nine.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "در Perfekt فعل کمکی آخر می‌آید:",
@@ -85,7 +97,10 @@
       {
        "de": "Ich glaube, dass sie schon gegessen **hat**.",
        "fa": "فکر می‌کنم غذا خورده است.",
-       "en": "I think that she has already eaten."
+       "en": "I think that she has already eaten.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ich glaube, dass sie hat schon gegessen.",
@@ -133,12 +148,18 @@
       {
        "de": "Es ist schön, **dass** du da bist.",
        "fa": "چه خوب که اینجایی.",
-       "en": "It's nice that you're here."
+       "en": "It's nice that you're here.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Es tut mir leid, **dass** ich zu spät komme.",
        "fa": "ببخشید که دیر می‌آیم.",
-       "en": "I'm sorry that I'm late."
+       "en": "I'm sorry that I'm late.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       }
      ]
     }
@@ -149,40 +170,58 @@
      "german": "Ich glaube, dass er recht hat.",
      "meaningFA": "فکر می‌کنم که او حق دارد.",
      "meaningFAFluessig": "فکر می‌کنم حق با اوست.",
-     "meaningEN": "I believe that he is right."
+     "meaningEN": "I believe that he is right.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Wir hoffen, dass das Wetter morgen besser wird.",
      "meaningFA": "امیدواریم که هوا فردا بهتر شود.",
      "meaningFAFluessig": "امیدواریم فردا هوا بهتر شود.",
-     "meaningEN": "We hope that the weather will be better tomorrow."
+     "meaningEN": "We hope that the weather will be better tomorrow.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Sie weiß, dass die Prüfung schwer ist.",
      "meaningFA": "او می‌داند که امتحان سخت است.",
-     "meaningEN": "She knows that the exam is difficult."
+     "meaningEN": "She knows that the exam is difficult.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
      "german": "Es ist wichtig, dass du pünktlich kommst.",
      "meaningFA": "مهم است که سر وقت بیایی.",
-     "meaningEN": "It is important that you come on time."
+     "meaningEN": "It is important that you come on time.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-5",
      "german": "Ich freue mich, dass ihr uns besucht.",
      "meaningFA": "خوشحالم که شما به ما سر می‌زنید.",
      "meaningFAFluessig": "خوشحالم که به دیدنمان می‌آیید.",
-     "meaningEN": "I'm happy that you (pl.) are visiting us."
+     "meaningEN": "I'm happy that you (pl.) are visiting us.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
      "german": "Der Chef sagt, dass das Projekt Priorität hat.",
      "meaningFA": "رئیس می‌گوید که پروژه اولویت دارد.",
      "meaningFAFluessig": "رئیس می‌گوید این پروژه در اولویت است.",
-     "meaningEN": "The boss says that the project has priority."
+     "meaningEN": "The boss says that the project has priority.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -270,12 +309,18 @@
       {
        "de": "**Dass du da bist**, freut mich.",
        "fa": "از اینکه اینجایی خوشحالم.",
-       "en": "I'm glad that you're here."
+       "en": "I'm glad that you're here.",
+       "symbole": [
+        "Dass=konnektor_unterordnend"
+       ]
       },
       {
        "de": "**Dass er lügt**, weiß jeder.",
        "fa": "اینکه او دروغ می‌گوید را همه می‌دانند.",
-       "en": "Everybody knows that he is lying."
+       "en": "Everybody knows that he is lying.",
+       "symbole": [
+        "Dass=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Dass er lügt, jeder weiß.",
@@ -299,7 +344,10 @@
       {
        "de": "**Es** stört mich, dass du immer zu spät kommst.",
        "fa": "آزارم می‌دهد که همیشه دیر می‌آیی.",
-       "en": "It bothers me that you're always late."
+       "en": "It bothers me that you're always late.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "وقتی جمله‌ی dass اول باشد، دیگر es لازم نیست:",
@@ -308,7 +356,10 @@
       {
        "de": "Dass du immer zu spät kommst, **stört** mich.",
        "fa": "اینکه همیشه دیر می‌آیی آزارم می‌دهد.",
-       "en": "That you're always late bothers me."
+       "en": "That you're always late bothers me.",
+       "symbole": [
+        "Dass=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Dass du immer zu spät kommst, es stört mich.",
@@ -346,7 +397,10 @@
       {
        "de": "Ich glaube nicht, **dass** er kommt.",
        "fa": "فکر نمی‌کنم بیاید.",
-       "en": "I don't think he's coming."
+       "en": "I don't think he's coming.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ich glaube nicht, er kommt.",
@@ -362,19 +416,28 @@
      "id": "ex-1",
      "german": "Dass die Wohnung so klein ist, war mir nicht klar.",
      "meaningFA": "اینکه خانه این‌قدر کوچک است را نمی‌دانستم.",
-     "meaningEN": "I hadn't realised that the flat was so small."
+     "meaningEN": "I hadn't realised that the flat was so small.",
+     "symbole": [
+      "Dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-2",
      "german": "Es wundert mich, dass niemand etwas gesagt hat.",
      "meaningFA": "تعجب می‌کنم که هیچ‌کس چیزی نگفت.",
-     "meaningEN": "It surprises me that nobody said anything."
+     "meaningEN": "It surprises me that nobody said anything.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
      "german": "Dass man hier nicht parken darf, steht auf dem Schild.",
      "meaningFA": "روی تابلو نوشته که اینجا نباید پارک کرد.",
-     "meaningEN": "The sign says that parking is not allowed here."
+     "meaningEN": "The sign says that parking is not allowed here.",
+     "symbole": [
+      "Dass=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
@@ -392,7 +455,10 @@
      "id": "ex-6",
      "german": "Ich denke nicht, dass das eine gute Idee ist.",
      "meaningFA": "فکر نمی‌کنم فکر خوبی باشد.",
-     "meaningEN": "I don't think that's a good idea."
+     "meaningEN": "I don't think that's a good idea.",
+     "symbole": [
+      "dass=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -920,7 +986,10 @@
       {
        "de": "Ich weiß nicht, **ob** er **kommt**.",
        "fa": "نمی‌دانم می‌آید یا نه.",
-       "en": "I don't know whether he is coming."
+       "en": "I don't know whether he is coming.",
+       "symbole": [
+        "ob=konnektor_unterordnend"
+       ]
       }
      ]
     },
@@ -943,7 +1012,10 @@
       {
        "de": "Weißt du, **ob** er hier wohnt?",
        "fa": "می‌دانی اینجا زندگی می‌کند یا نه؟",
-       "en": "Do you know whether he lives here?"
+       "en": "Do you know whether he lives here?",
+       "symbole": [
+        "ob=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Weißt du, dass er hier wohnt oder nicht?",
@@ -995,7 +1067,10 @@
      "german": "Kannst du mir sagen, ob das Geschäft heute offen ist?",
      "meaningFA": "می‌توانی به من بگویی آیا مغازه امروز باز است؟",
      "meaningFAFluessig": "می‌توانی بگویی مغازه امروز باز است یا نه؟",
-     "meaningEN": "Can you tell me if the shop is open today?"
+     "meaningEN": "Can you tell me if the shop is open today?",
+     "symbole": [
+      "ob=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-3",
@@ -1016,7 +1091,10 @@
      "german": "Er hat gefragt, ob wir mitkommen wollen.",
      "meaningFA": "او پرسید که آیا ما می‌خواهیم همراه بیاییم.",
      "meaningFAFluessig": "پرسید ما هم می‌خواهیم بیاییم یا نه.",
-     "meaningEN": "He asked if we wanted to come along."
+     "meaningEN": "He asked if we wanted to come along.",
+     "symbole": [
+      "ob=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-6",
@@ -1122,12 +1200,18 @@
       {
        "de": "Ich weiß nicht, **ob** er kommt.",
        "fa": "نمی‌دانم می‌آید یا نه.",
-       "en": "I don't know whether he is coming."
+       "en": "I don't know whether he is coming.",
+       "symbole": [
+        "ob=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ich freue mich, **wenn** er kommt.",
        "fa": "اگر بیاید خوشحال می‌شوم.",
-       "en": "I'm happy if he comes."
+       "en": "I'm happy if he comes.",
+       "symbole": [
+        "wenn=konnektor_unterordnend"
+       ]
       },
       {
        "de": "Ich weiß nicht, wenn er kommt.",
@@ -1156,7 +1240,10 @@
       {
        "de": "Er fragt, ob **ich** Zeit habe.",
        "fa": "می‌پرسد وقت دارم یا نه.",
-       "en": "He asks whether I have time."
+       "en": "He asks whether I have time.",
+       "symbole": [
+        "ob=konnektor_unterordnend"
+       ]
       },
       {
        "fa": "سؤال غیرمستقیم می‌تواند اول بیاید. بعد از ویرگول فعل می‌آید:",
@@ -1165,7 +1252,10 @@
       {
        "de": "**Ob das stimmt**, weiß ich nicht.",
        "fa": "نمی‌دانم درست است یا نه.",
-       "en": "I don't know whether that's true."
+       "en": "I don't know whether that's true.",
+       "symbole": [
+        "Ob=konnektor_unterordnend"
+       ]
       }
      ]
     }
@@ -1187,7 +1277,10 @@
      "id": "ex-3",
      "german": "Die Lehrerin fragt, ob wir alles verstanden haben.",
      "meaningFA": "معلم می‌پرسد همه‌چیز را فهمیده‌ایم یا نه.",
-     "meaningEN": "The teacher asks whether we have understood everything."
+     "meaningEN": "The teacher asks whether we have understood everything.",
+     "symbole": [
+      "ob=konnektor_unterordnend"
+     ]
     },
     {
      "id": "ex-4",
@@ -1205,7 +1298,10 @@
      "id": "ex-6",
      "german": "Ob wir am Sonntag wandern, hängt vom Wetter ab.",
      "meaningFA": "اینکه یکشنبه کوه برویم یا نه به هوا بستگی دارد.",
-     "meaningEN": "Whether we go hiking on Sunday depends on the weather."
+     "meaningEN": "Whether we go hiking on Sunday depends on the weather.",
+     "symbole": [
+      "Ob=konnektor_unterordnend"
+     ]
     }
    ],
    "tables": [
@@ -1458,6 +1554,9 @@
      "fa": "برای «er» از «hat» استفاده می‌شود؛ فعل در انتهای جملهٔ dass می‌آید.",
      "en": "For 'er', 'hat' is used; the verb goes at the end of the dass-clause."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1485,6 +1584,9 @@
      "fa": "در جملهٔ پیرو با «dass»، فعل صرف‌شده در انتها می‌آید.",
      "en": "In a 'dass'-clause, the conjugated verb goes at the end."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1508,6 +1610,9 @@
      "fa": "«dass» جملهٔ پیرو را معرفی می‌کند؛ فعل به انتها می‌رود.",
      "en": "'dass' introduces the subordinate clause; the verb moves to the end."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1532,6 +1637,9 @@
      "fa": "برای «das Projekt» (مفرد) از «hat» استفاده می‌شود.",
      "en": "For 'das Projekt' (singular), 'hat' is used."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1557,6 +1665,9 @@
      "fa": "می‌دانم که خیلی کار داری.",
      "en": "I know that you have a lot to do."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1582,6 +1693,9 @@
      "fa": "می‌گوید قطار الان حرکت می‌کند.",
      "en": "She says that the train is about to leave."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1606,6 +1720,9 @@
      "fa": "فکر می‌کنم وقت ندارد.",
      "en": "I think that he has no time."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1636,6 +1753,9 @@
      "fa": "حیف که باید بروید.",
      "en": "It's a pity that you have to go already."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1666,6 +1786,9 @@
       }
      ]
     }
+   ],
+   "symbole": [
+    "Dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1691,6 +1814,9 @@
      "fa": "خوشحالم که از هدیه خوشت می‌آید.",
      "en": "I'm glad that you like the present."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1716,6 +1842,9 @@
      "fa": "خیلی خوب است که کمکم می‌کنی.",
      "en": "I think it's great that you're helping me."
     }
+   ],
+   "symbole": [
+    "Dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1766,6 +1895,9 @@
      "fa": "فکر نمی‌کنیم درست باشد.",
      "en": "We don't think that's true."
     }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   },
   {
@@ -1790,6 +1922,9 @@
      "fa": "اینکه سیگار می‌کشی آزارم می‌دهد.",
      "en": "It bothers me that you smoke."
     }
+   ],
+   "symbole": [
+    "Dass=konnektor_unterordnend"
    ]
   },
   {
@@ -2290,6 +2425,9 @@
      "fa": "در سؤالات بله/خیر از «ob» استفاده می‌شود.",
      "en": "For yes/no questions, 'ob' is used."
     }
+   ],
+   "symbole": [
+    "ob=konnektor_unterordnend"
    ]
   },
   {
@@ -2391,6 +2529,9 @@
      "fa": "می‌دانی امروز پست باز است یا نه؟",
      "en": "Do you know whether the post office is open today?"
     }
+   ],
+   "symbole": [
+    "ob=konnektor_unterordnend"
    ]
   },
   {
@@ -2525,6 +2666,9 @@
      "fa": "نمی‌دانم فردا وقت دارم یا نه.",
      "en": "I don't know whether I'll have time tomorrow."
     }
+   ],
+   "symbole": [
+    "ob=konnektor_unterordnend"
    ]
   },
   {
@@ -2600,6 +2744,9 @@
      "fa": "نمی‌دانم مغازه باز است یا نه.",
      "en": "I don't know whether the shop is open."
     }
+   ],
+   "symbole": [
+    "Ob=konnektor_unterordnend"
    ]
   },
   {
