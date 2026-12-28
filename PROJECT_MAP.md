@@ -68,7 +68,7 @@
 | `lib/core/router/` | 1 |
 | `lib/core/services/` | 12 |
 | `lib/core/theme/` | 3 |
-| `lib/core/utils/` | 23 |
+| `lib/core/utils/` | 20 |
 | `lib/core/widgets/` | 30 |
 | `lib/core/wort/` | 4 |
 | `lib/features/auswendiglernen/` | 9 |
