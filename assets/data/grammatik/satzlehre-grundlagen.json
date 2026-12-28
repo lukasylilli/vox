@@ -835,8 +835,7 @@
    "titleFA": "قیدهای اضافی (Angaben)",
    "titleEN": "Adjuncts (Angaben)",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "satzlehre",
    "parentSlug": null,
@@ -902,6 +901,73 @@
          "en": "lo: place"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Eine Angabe am Satzanfang",
+     "headingFA": "یک قید اول جمله",
+     "headingEN": "One adverbial in first place",
+     "bodyDE": "Eine Angabe darf auf Position 1 stehen, meistens die Zeit. Danach kommt sofort das Verb. Die anderen bleiben in der Satzmitte.",
+     "teile": [
+      {
+       "fa": "یکی اول می‌آید و بلافاصله بعدش فعل:",
+       "en": "One goes first, and the verb follows at once:"
+      },
+      {
+       "de": "**Heute** fahre ich mit dem Bus zur Arbeit.",
+       "fa": "امروز با اتوبوس سر کار می‌روم.",
+       "en": "Today I am going to work by bus."
+      },
+      {
+       "de": "Heute ich fahre mit dem Bus zur Arbeit.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Kann man es weglassen?",
+     "headingFA": "می‌شود حذفش کرد؟",
+     "headingEN": "Can you leave it out?",
+     "bodyDE": "Eine Angabe kann man weglassen, der Satz bleibt richtig. Fehlt dagegen eine Ergänzung, ist der Satz kaputt.",
+     "teile": [
+      {
+       "fa": "همان in Wien یک بار اضافی است و یک بار لازم:",
+       "en": "The same in Wien is optional once and necessary once:"
+      },
+      {
+       "de": "Ich arbeite **in Wien**.",
+       "fa": "در وین کار می‌کنم.",
+       "en": "I work in Vienna.",
+       "analyse": [
+        {
+         "de": "in Wien",
+         "fa": "می‌شود حذفش کرد: Angabe",
+         "en": "can be left out: Angabe"
+        }
+       ]
+      },
+      {
+       "de": "Ich wohne **in Wien**.",
+       "fa": "در وین زندگی می‌کنم.",
+       "en": "I live in Vienna.",
+       "analyse": [
+        {
+         "de": "in Wien",
+         "fa": "لازم است: Ergänzung",
+         "en": "necessary: Ergänzung"
+        }
+       ]
+      },
+      {
+       "de": "Ich wohne.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -971,8 +1037,51 @@
      "meaningEN": "She's flying to Tokyo in the summer for professional reasons."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vier Arten von Angaben",
+     "titleFA": "چهار نوع قید اضافی",
+     "titleEN": "Four kinds of adverbials",
+     "style": "simple",
+     "columns": [
+      "Frage",
+      "Beispiele"
+     ],
+     "rows": [
+      {
+       "rowLabel": "temporal",
+       "cells": [
+        "Wann? Wie lange?",
+        "heute, am Montag, zwei Tage"
+       ]
+      },
+      {
+       "rowLabel": "kausal",
+       "cells": [
+        "Warum?",
+        "wegen des Regens, aus Angst"
+       ]
+      },
+      {
+       "rowLabel": "modal",
+       "cells": [
+        "Wie? Womit?",
+        "gern, schnell, mit dem Rad"
+       ]
+      },
+      {
+       "rowLabel": "lokal",
+       "cells": [
+        "Wo? Wohin?",
+        "im Büro, nach Hause"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "angaben-genauer",
     "temporaladverbien",
     "lokale-temporale-praepositionen"
    ],
@@ -980,7 +1089,11 @@
     "ex-angaben-1",
     "ex-angaben-2",
     "ex-angaben-3",
-    "ex-angaben-4"
+    "ex-angaben-4",
+    "ex-angaben-5",
+    "ex-angaben-6",
+    "ex-angaben-7",
+    "ex-angaben-8"
    ]
   },
   {
@@ -3194,6 +3307,227 @@
     "ex-konsch-7",
     "ex-konsch-8"
    ]
+  },
+  {
+   "id": "angaben-genauer",
+   "slug": "angaben-genauer",
+   "titleDE": "Ich habe ihn gestern leider nicht gesehen: das Mittelfeld genauer",
+   "titleFA": "ترتیب کلمه‌ها در وسط جمله، دقیق‌تر",
+   "titleEN": "Word order in the middle of the sentence in detail",
+   "levels": [
+    "B2"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Pronomen kommen zuerst",
+     "headingFA": "اول ضمیرها",
+     "headingEN": "Pronouns come first",
+     "bodyDE": "Kurze Pronomen wie ihn, mir, sich, es stehen direkt nach dem Verb oder dem Subjekt, noch vor der Zeit.",
+     "teile": [
+      {
+       "fa": "ضمیر حتی قبل از زمان می‌آید:",
+       "en": "A pronoun comes even before the time:"
+      },
+      {
+       "de": "Ich habe **ihn gestern** im Park gesehen.",
+       "fa": "دیروز او را در پارک دیدم.",
+       "en": "I saw him in the park yesterday."
+      },
+      {
+       "de": "Ich habe gestern ihn im Park gesehen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Meinung und mehrere Zeiten",
+     "headingFA": "نظر گوینده و چند قید زمان",
+     "headingEN": "Opinion words and several times",
+     "bodyDE": "Wörter wie leider, wahrscheinlich, vielleicht stehen meist nach der Zeit und vor Art und Ort. Gibt es zwei Zeiten oder zwei Orte, steht das Größere zuerst.",
+     "teile": [
+      {
+       "fa": "کلمه‌ای مثل leider بعد از زمان می‌آید:",
+       "en": "A word such as leider follows the time:"
+      },
+      {
+       "de": "Ich kann heute **leider** nicht kommen.",
+       "fa": "متأسفانه امروز نمی‌توانم بیایم.",
+       "en": "Unfortunately I can’t come today."
+      },
+      {
+       "fa": "اول بزرگ‌تر، بعد کوچک‌تر:",
+       "en": "First the larger unit, then the smaller:"
+      },
+      {
+       "de": "Der Kurs beginnt **am Montag um acht Uhr**.",
+       "fa": "کلاس دوشنبه ساعت هشت شروع می‌شود.",
+       "en": "The course starts on Monday at eight."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Wichtiges steht weiter hinten",
+     "headingFA": "چیز مهم عقب‌تر می‌آید",
+     "headingEN": "Important things come later",
+     "bodyDE": "Te-Ka-Mo-Lo ist nur die neutrale Reihenfolge. Was neu oder wichtig ist, rückt nach hinten. Ein Vergleich mit als oder wie steht oft sogar nach dem letzten Verb.",
+     "teile": [
+      {
+       "fa": "ترتیب عادی را می‌شود برای تأکید عوض کرد:",
+       "en": "The neutral order can change for emphasis:"
+      },
+      {
+       "de": "Er hat drei Jahre **in Berlin** gewohnt.",
+       "fa": "سه سال در برلین زندگی کرد.",
+       "en": "He lived in Berlin for three years.",
+       "analyse": [
+        {
+         "de": "in Berlin",
+         "fa": "عادی: مکان آخر",
+         "en": "neutral: place last"
+        }
+       ]
+      },
+      {
+       "de": "Er hat in Berlin **drei Jahre** gewohnt.",
+       "fa": "در برلین سه سال زندگی کرد.",
+       "en": "He lived for three years in Berlin.",
+       "analyse": [
+        {
+         "de": "drei Jahre",
+         "fa": "مهم: چه مدت",
+         "en": "important: how long"
+        }
+       ]
+      },
+      {
+       "fa": "مقایسه بعد از فعل آخر:",
+       "en": "A comparison after the last verb:"
+      },
+      {
+       "de": "Heute ist es wärmer gewesen **als gestern**.",
+       "fa": "امروز هوا گرم‌تر از دیروز بود.",
+       "en": "It was warmer today than yesterday."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich habe sie letzte Woche zufällig im Zug getroffen.",
+     "meaningFA": "هفته‌ی پیش اتفاقی در قطار او را دیدم.",
+     "meaningEN": "I met her by chance on the train last week."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Flug geht am Dienstag um halb sieben.",
+     "meaningFA": "پرواز سه‌شنبه ساعت شش و نیم است.",
+     "meaningEN": "The flight leaves on Tuesday at half past six."
+    },
+    {
+     "id": "ex-3",
+     "german": "Er ist heute leider schon nach Hause gegangen.",
+     "meaningFA": "متأسفانه امروز دیگر به خانه رفته است.",
+     "meaningEN": "Unfortunately he has already gone home today."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie hat mir gestern lange zugehört.",
+     "meaningFA": "دیروز مدت زیادی به حرف‌هایم گوش داد.",
+     "meaningEN": "She listened to me for a long time yesterday."
+    },
+    {
+     "id": "ex-5",
+     "german": "Wir haben mehr bezahlt als letztes Jahr.",
+     "meaningFA": "بیشتر از پارسال پول دادیم.",
+     "meaningEN": "We paid more than last year."
+    },
+    {
+     "id": "ex-6",
+     "german": "Das Geschäft liegt in Bregenz am Hafen.",
+     "meaningFA": "این مغازه در برگنتس کنار بندر است.",
+     "meaningEN": "The shop is in Bregenz by the harbour."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die Plätze im Mittelfeld",
+     "titleFA": "جاها در وسط جمله",
+     "titleEN": "The places in the middle",
+     "style": "simple",
+     "columns": [
+      "Was?",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "1",
+       "cells": [
+        "Pronomen",
+        "ihn, mir, sich, es"
+       ]
+      },
+      {
+       "rowLabel": "2",
+       "cells": [
+        "Zeit",
+        "gestern Abend"
+       ]
+      },
+      {
+       "rowLabel": "3",
+       "cells": [
+        "Meinung",
+        "leider, wahrscheinlich"
+       ]
+      },
+      {
+       "rowLabel": "4",
+       "cells": [
+        "Grund",
+        "wegen der Arbeit"
+       ]
+      },
+      {
+       "rowLabel": "5",
+       "cells": [
+        "Art",
+        "sehr schnell, mit dem Zug"
+       ]
+      },
+      {
+       "rowLabel": "6",
+       "cells": [
+        "Ort",
+        "im Park, nach Graz"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "angaben",
+    "stellung-dativ-akkusativ",
+    "negation-genauer"
+   ],
+   "exerciseSlugs": [
+    "ex-angaben-genauer-1",
+    "ex-angaben-genauer-2",
+    "ex-angaben-genauer-3",
+    "ex-angaben-genauer-4",
+    "ex-angaben-genauer-5",
+    "ex-angaben-genauer-6",
+    "ex-angaben-genauer-7",
+    "ex-angaben-genauer-8"
+   ]
   }
  ],
  "exercises": [
@@ -3951,6 +4285,116 @@
     {
      "fa": "Angabe علّی (ka) بعد از Angabe زمانی (te) می‌آید.",
      "en": "The causal Angabe (ka) comes after the temporal Angabe (te)."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-5",
+   "lessonSlug": "angaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Zeitangabe.",
+   "promptFA": "قید زمان را کامل کن. (معنی: شنبه با ماشین به کوه می‌رویم)",
+   "promptEN": "Complete with the time expression. (Meaning: We are driving to the mountains on Saturday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir fahren ___ mit dem Auto in die Berge.",
+    "correctAnswer": "am Samstag",
+    "alternatives": [
+     "im Samstag",
+     "um Samstag"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir fahren am Samstag mit dem Auto in die Berge.",
+   "erklaerung": [
+    {
+     "de": "Wir fahren am Samstag mit dem Auto in die Berge.",
+     "fa": "شنبه با ماشین به کوه می‌رویم.",
+     "en": "We are driving to the mountains on Saturday."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-6",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich gehe heute mit Anna ins Kino.",
+    "instructionDE": "Beginne mit 'Heute'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Heute» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Heute'. Write the whole sentence.",
+    "correctAnswer": "Heute gehe ich mit Anna ins Kino."
+   },
+   "explanationAfterAnswerDE": "Heute gehe ich mit Anna ins Kino.",
+   "erklaerung": [
+    {
+     "de": "Heute gehe ich mit Anna ins Kino.",
+     "fa": "امروز با آنا به سینما می‌روم.",
+     "en": "Today I am going to the cinema with Anna."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-7",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welche Angabe antwortet auf die Frage „Warum?“",
+   "promptFA": "کدام قید جواب «چرا» است؟",
+   "promptEN": "Which adverbial answers the question «why»?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "aus Angst",
+     "am Abend",
+     "sehr leise",
+     "im Keller"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "aus Angst",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "aus Angst",
+       "fa": "از ترس",
+       "en": "out of fear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-8",
+   "lessonSlug": "angaben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: او هر روز با دوچرخه به مدرسه می‌رود)",
+   "promptEN": "Form a correct sentence. (Meaning: She cycles to school every day)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Schule",
+     "Sie",
+     "zur",
+     "dem",
+     "mit",
+     "fährt",
+     "Rad",
+     "Tag",
+     "jeden"
+    ],
+    "correctSentence": "Sie fährt jeden Tag mit dem Rad zur Schule."
+   },
+   "explanationAfterAnswerDE": "Sie fährt jeden Tag mit dem Rad zur Schule.",
+   "erklaerung": [
+    {
+     "de": "Sie fährt jeden Tag mit dem Rad zur Schule.",
+     "fa": "او هر روز با دوچرخه به مدرسه می‌رود.",
+     "en": "She cycles to school every day."
     }
    ]
   },
@@ -5753,6 +6197,221 @@
      "de": "Wenngleich die Kosten hoch sind, lohnt sich das Projekt.",
      "fa": "هرچند هزینه‌ها بالاست، پروژه می‌ارزد.",
      "en": "Although the costs are high, the project is worthwhile."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-genauer-1",
+   "lessonSlug": "angaben-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich habe gestern ihn getroffen.",
+     "Ich ihn habe gestern getroffen.",
+     "Ich habe getroffen ihn gestern.",
+     "Ich habe ihn gestern getroffen."
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Ich habe ihn gestern getroffen.",
+   "erklaerung": [
+    {
+     "de": "Ich habe ihn gestern getroffen.",
+     "fa": "دیروز او را دیدم.",
+     "en": "I met him yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-genauer-2",
+   "lessonSlug": "angaben-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Die Prüfung ist am Freitag ___.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: امتحان جمعه ساعت نه است)",
+   "promptEN": "Which option is correct? (Meaning: The exam is on Friday at nine)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "neun Uhr um",
+     "am neun Uhr",
+     "um neun Uhr",
+     "Uhr neun"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Prüfung ist am Freitag um neun Uhr.",
+   "erklaerung": [
+    {
+     "de": "Die Prüfung ist am Freitag um neun Uhr.",
+     "fa": "امتحان جمعه ساعت نه است.",
+     "en": "The exam is on Friday at nine."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-genauer-3",
+   "lessonSlug": "angaben-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Wort.",
+   "promptFA": "کلمه‌ی درست را کامل کن. (معنی: امروز بهتر از قبل با هم کنار آمدیم)",
+   "promptEN": "Complete with the correct word. (Meaning: We got on better today than in the past)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben uns heute besser verstanden ___ früher.",
+    "correctAnswer": "als",
+    "alternatives": [
+     "wie",
+     "wenn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir haben uns heute besser verstanden als früher.",
+   "erklaerung": [
+    {
+     "de": "Wir haben uns heute besser verstanden als früher.",
+     "fa": "امروز بهتر از قبل با هم کنار آمدیم.",
+     "en": "We got on better today than in the past."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-genauer-4",
+   "lessonSlug": "angaben-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Wort.",
+   "promptFA": "کلمه‌ی درست را کامل کن. (معنی: متأسفانه امروز نمی‌تواند بیاید، مریض است)",
+   "promptEN": "Complete with the correct word. (Meaning: Unfortunately she can’t come today, she is ill)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie kann heute ___ nicht kommen, sie ist krank.",
+    "correctAnswer": "leider",
+    "alternatives": [
+     "gern",
+     "sehr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie kann heute leider nicht kommen, sie ist krank.",
+   "erklaerung": [
+    {
+     "de": "Sie kann heute leider nicht kommen, sie ist krank.",
+     "fa": "متأسفانه امروز نمی‌تواند بیاید، مریض است.",
+     "en": "Unfortunately she can’t come today, she is ill."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-genauer-5",
+   "lessonSlug": "angaben-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe das Buch gestern gelesen.",
+    "instructionDE": "Ersetze 'das Buch' durch ein Personalpronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای «das Buch» ضمیر شخصی بیاور. کل جمله را بنویس.",
+    "instructionEN": "Replace 'das Buch' with a personal pronoun. Write the whole sentence.",
+    "correctAnswer": "Ich habe es gestern gelesen."
+   },
+   "explanationAfterAnswerDE": "Ich habe es gestern gelesen.",
+   "erklaerung": [
+    {
+     "de": "Ich habe es gestern gelesen.",
+     "fa": "دیروز آن را خواندم.",
+     "en": "I read it yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-genauer-6",
+   "lessonSlug": "angaben-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat lange in Berlin gewohnt.",
+    "instructionDE": "Beginne mit 'In Berlin'. Schreib den ganzen Satz.",
+    "instructionFA": "با «In Berlin» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'In Berlin'. Write the whole sentence.",
+    "correctAnswer": "In Berlin hat er lange gewohnt."
+   },
+   "explanationAfterAnswerDE": "In Berlin hat er lange gewohnt.",
+   "erklaerung": [
+    {
+     "de": "In Berlin hat er lange gewohnt.",
+     "fa": "در برلین مدت زیادی زندگی کرد.",
+     "en": "In Berlin he lived for a long time."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-genauer-7",
+   "lessonSlug": "angaben-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wie lange?",
+      "right": "drei Jahre"
+     },
+     {
+      "left": "Warum?",
+      "right": "wegen der Arbeit"
+     },
+     {
+      "left": "Wie?",
+      "right": "mit viel Geduld"
+     },
+     {
+      "left": "Wo?",
+      "right": "im ersten Stock"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wie lange? – drei Jahre · Warum? – wegen der Arbeit · Wie? – mit viel Geduld · Wo? – im ersten Stock",
+   "erklaerung": [
+    {
+     "fa": "هر قید به یک سؤال جواب می‌دهد.",
+     "en": "Each adverbial answers one question."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-genauer-8",
+   "lessonSlug": "angaben-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: دیروز در دفتر کمکم کرد)",
+   "promptEN": "Form a correct sentence. (Meaning: He helped me in the office yesterday)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "im",
+     "geholfen",
+     "gestern",
+     "Büro",
+     "hat",
+     "mir",
+     "Er"
+    ],
+    "correctSentence": "Er hat mir gestern im Büro geholfen."
+   },
+   "explanationAfterAnswerDE": "Er hat mir gestern im Büro geholfen.",
+   "erklaerung": [
+    {
+     "de": "Er hat mir gestern im Büro geholfen.",
+     "fa": "دیروز در دفتر کمکم کرد.",
+     "en": "He helped me in the office yesterday."
     }
    ]
   }

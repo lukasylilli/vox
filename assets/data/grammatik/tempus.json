@@ -1052,8 +1052,7 @@
    "titleFA": "زمان ماقبل ماضی (Plusquamperfekt)",
    "titleEN": "The Past Perfect (Plusquamperfekt)",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "tempus",
    "parentSlug": null,
@@ -1078,6 +1077,79 @@
        "de": "Nachdem er **gegessen hatte**, ging er schlafen.",
        "fa": "بعد از اینکه غذا خورد، رفت خوابید.",
        "en": "After he had eaten, he went to bed."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "hatte oder war?",
+     "headingFA": "hatte یا war؟",
+     "headingEN": "hatte or war?",
+     "bodyDE": "Es ist dieselbe Regel wie im Perfekt: Bewegung von A nach B und Veränderung mit 'sein', die meisten anderen Verben mit 'haben'. Nur steht das Hilfsverb jetzt im Präteritum.",
+     "teile": [
+      {
+       "fa": "قاعده همان قاعده‌ی Perfekt است؛ فقط فعل کمکی به گذشته می‌رود:",
+       "en": "The rule is the same as in the Perfekt; only the auxiliary moves to the past:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ich habe gekocht · ich hatte gekocht",
+         "fa": "با haben",
+         "en": "with haben"
+        },
+        {
+         "de": "ich bin gefahren · ich war gefahren",
+         "fa": "با sein",
+         "en": "with sein"
+        }
+       ]
+      },
+      {
+       "de": "Er **war** schon nach Hause **gegangen**.",
+       "fa": "او دیگر به خانه رفته بود.",
+       "en": "He had already gone home."
+      },
+      {
+       "de": "Er hatte schon nach Hause gegangen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Zwei Zeitpunkte in der Vergangenheit",
+     "headingFA": "دو زمان در گذشته",
+     "headingEN": "Two points in the past",
+     "bodyDE": "Man braucht das Plusquamperfekt nur, wenn zwei Dinge vorbei sind und man zeigen will, was zuerst war. Oft helfen Wörter wie schon, vorher, noch nie.",
+     "teile": [
+      {
+       "fa": "فقط وقتی لازم است که دو کار در گذشته داریم و می‌گوییم کدام زودتر بود:",
+       "en": "You only need it when two things are past and you show which came first:"
+      },
+      {
+       "de": "Ich **war** müde, weil ich schlecht **geschlafen hatte**.",
+       "fa": "خسته بودم، چون بد خوابیده بودم.",
+       "en": "I was tired because I had slept badly.",
+       "analyse": [
+        {
+         "de": "geschlafen hatte",
+         "fa": "اول",
+         "en": "first"
+        },
+        {
+         "de": "war",
+         "fa": "بعد",
+         "en": "then"
+        }
+       ]
+      },
+      {
+       "de": "Ich **hatte** vorher noch nie Schnee **gesehen**.",
+       "fa": "قبل از آن هیچ‌وقت برف ندیده بودم.",
+       "en": "I had never seen snow before."
       }
      ]
     }
@@ -1120,8 +1192,65 @@
      "meaningEN": "The company had finished the project before the budget ran out."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Formen des Plusquamperfekts",
+     "titleFA": "شکل‌های Plusquamperfekt",
+     "titleEN": "Forms of the past perfect",
+     "style": "simple",
+     "columns": [
+      "mit haben",
+      "mit sein"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "hatte gelernt",
+        "war gefahren"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "hattest gelernt",
+        "warst gefahren"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "hatte gelernt",
+        "war gefahren"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "hatten gelernt",
+        "waren gefahren"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "hattet gelernt",
+        "wart gefahren"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "hatten gelernt",
+        "waren gefahren"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "plusquamperfekt-genauer",
     "perfekt",
     "praeteritum"
    ],
@@ -1129,7 +1258,11 @@
     "ex-plusq-1",
     "ex-plusq-2",
     "ex-plusq-3",
-    "ex-plusq-4"
+    "ex-plusq-4",
+    "ex-plusquamperfekt-5",
+    "ex-plusquamperfekt-6",
+    "ex-plusquamperfekt-7",
+    "ex-plusquamperfekt-8"
    ]
   },
   {
@@ -1189,6 +1322,87 @@
        "en": "I'll call you tomorrow."
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wo stehen die Verben?",
+     "headingFA": "جای فعل‌ها کجاست؟",
+     "headingEN": "Where do the verbs go?",
+     "bodyDE": "Im Hauptsatz steht werden auf Position 2 und der Infinitiv am Ende. Im Nebensatz steht werden ganz am Ende. Mit Modalverb stehen am Ende zwei Infinitive.",
+     "teile": [
+      {
+       "fa": "در جمله‌ی اصلی مصدر آخر می‌آید، در جمله‌ی فرعی خود werden:",
+       "en": "In a main clause the infinitive is last, in a subordinate clause werden is last:"
+      },
+      {
+       "de": "Er **wird** morgen **kommen**.",
+       "fa": "او فردا می‌آید.",
+       "en": "He will come tomorrow."
+      },
+      {
+       "de": "Ich glaube, dass er morgen **kommen wird**.",
+       "fa": "فکر می‌کنم فردا بیاید.",
+       "en": "I think that he will come tomorrow."
+      },
+      {
+       "fa": "با فعل وجهی دو مصدر آخر جمله می‌آید:",
+       "en": "With a modal verb two infinitives stand at the end:"
+      },
+      {
+       "de": "Wir **werden** lange **warten müssen**.",
+       "fa": "باید مدت زیادی صبر کنیم.",
+       "en": "We will have to wait a long time."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Ein Verb, drei Aufgaben",
+     "headingFA": "یک فعل، سه کار",
+     "headingEN": "One verb, three jobs",
+     "bodyDE": "werden allein bedeutet eine Veränderung. werden + Infinitiv ist Futur, werden + Partizip II ist Passiv.",
+     "teile": [
+      {
+       "fa": "به کلمه‌ی کنار werden نگاه کن:",
+       "en": "Look at the word that goes with werden:"
+      },
+      {
+       "de": "Er **wird Koch**.",
+       "fa": "او آشپز می‌شود.",
+       "en": "He is becoming a cook.",
+       "analyse": [
+        {
+         "de": "Koch",
+         "fa": "اسم: تغییر، «شدن»",
+         "en": "noun: change, to become"
+        }
+       ]
+      },
+      {
+       "de": "Er **wird kochen**.",
+       "fa": "او آشپزی خواهد کرد.",
+       "en": "He will cook.",
+       "analyse": [
+        {
+         "de": "kochen",
+         "fa": "مصدر: آینده",
+         "en": "infinitive: future"
+        }
+       ]
+      },
+      {
+       "de": "Die Suppe **wird gekocht**.",
+       "fa": "سوپ پخته می‌شود.",
+       "en": "The soup is being cooked.",
+       "analyse": [
+        {
+         "de": "gekocht",
+         "fa": "Partizip II: مجهول",
+         "en": "Partizip II: passive"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1236,7 +1450,56 @@
      "meaningEN": "Prices will rise in autumn."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Futur I von kommen",
+     "titleFA": "صرف Futur I با kommen",
+     "titleEN": "Futur I of kommen",
+     "style": "simple",
+     "columns": [
+      "Futur I"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "werde kommen"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "wirst kommen"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "wird kommen"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "werden kommen"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "werdet kommen"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "werden kommen"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "futur-2"
    ],
@@ -1244,7 +1507,11 @@
     "ex-fut1-1",
     "ex-fut1-2",
     "ex-fut1-3",
-    "ex-fut1-4"
+    "ex-fut1-4",
+    "ex-futur-1-5",
+    "ex-futur-1-6",
+    "ex-futur-1-7",
+    "ex-futur-1-8"
    ]
   },
   {
@@ -1343,6 +1610,201 @@
     "ex-fut2-2",
     "ex-fut2-3",
     "ex-fut2-4"
+   ]
+  },
+  {
+   "id": "plusquamperfekt-genauer",
+   "slug": "plusquamperfekt-genauer",
+   "titleDE": "Das Haus war verkauft worden, ich hatte warten müssen: Plusquamperfekt genauer",
+   "titleFA": "Plusquamperfekt دقیق‌تر: مجهول، فعل وجهی و kaum",
+   "titleEN": "The past perfect in detail: passive, modal verbs and kaum",
+   "levels": [
+    "B2"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Im Passiv: war … worden",
+     "headingFA": "در مجهول: war و worden",
+     "headingEN": "In the passive: war … worden",
+     "bodyDE": "Das Passiv im Plusquamperfekt besteht aus war, dem Partizip II und worden. Es heißt worden, nicht geworden.",
+     "teile": [
+      {
+       "fa": "کاری که قبل از کار دیگر انجام شده بود، با war و worden:",
+       "en": "For something that had been done before, use war and worden:"
+      },
+      {
+       "de": "Als wir ankamen, **war** das Zimmer schon **vergeben worden**.",
+       "fa": "وقتی رسیدیم، اتاق را به کس دیگری داده بودند.",
+       "en": "When we arrived, the room had already been given away."
+      },
+      {
+       "de": "Die Straße **war gesperrt worden**.",
+       "fa": "خیابان را بسته بودند.",
+       "en": "The street had been closed."
+      },
+      {
+       "de": "Die Straße war gesperrt geworden.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Mit Modalverb: hatte … müssen",
+     "headingFA": "با فعل وجهی: hatte و müssen",
+     "headingEN": "With a modal verb: hatte … müssen",
+     "bodyDE": "Mit Modalverb stehen am Ende zwei Infinitive: hatte … warten müssen. Im Nebensatz steht hatte vor den beiden Infinitiven.",
+     "teile": [
+      {
+       "fa": "آخر جمله دو مصدر می‌آید، نه Partizip II:",
+       "en": "Two infinitives stand at the end, not a Partizip II:"
+      },
+      {
+       "de": "Ich **hatte** lange **warten müssen**.",
+       "fa": "مجبور شده بودم مدت زیادی صبر کنم.",
+       "en": "I had had to wait a long time."
+      },
+      {
+       "de": "Ich hatte lange warten gemusst.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "در جمله‌ی فرعی hatte قبل از دو مصدر می‌آید:",
+       "en": "In a subordinate clause hatte comes before the two infinitives:"
+      },
+      {
+       "de": "Sie war müde, weil sie nachts **hatte arbeiten müssen**.",
+       "fa": "خسته بود، چون مجبور شده بود شب کار کند.",
+       "en": "She was tired because she had had to work at night."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Kaum …, da …",
+     "headingFA": "kaum و da",
+     "headingEN": "Kaum …, da …",
+     "bodyDE": "Kaum + Plusquamperfekt sagt: Direkt danach passierte etwas anderes. Nach kaum steht sofort das Hilfsverb. Der zweite Satz beginnt oft mit da.",
+     "teile": [
+      {
+       "fa": "برای «هنوز این تمام نشده بود که آن شد»:",
+       "en": "For «no sooner had this happened than …»:"
+      },
+      {
+       "de": "**Kaum hatte** ich mich **gesetzt**, da klingelte es.",
+       "fa": "تازه نشسته بودم که زنگ زدند.",
+       "en": "I had hardly sat down when the bell rang."
+      },
+      {
+       "de": "**Kaum war** er **eingeschlafen**, da weinte das Baby.",
+       "fa": "تازه خوابش برده بود که بچه گریه کرد.",
+       "en": "He had hardly fallen asleep when the baby cried."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Patient war schon zweimal operiert worden.",
+     "meaningFA": "بیمار قبلاً دو بار عمل شده بود.",
+     "meaningEN": "The patient had already been operated on twice."
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir hatten das Treffen verschieben müssen.",
+     "meaningFA": "مجبور شده بودیم جلسه را عقب بیندازیم.",
+     "meaningEN": "We had had to postpone the meeting."
+    },
+    {
+     "id": "ex-3",
+     "german": "Kaum hatten wir das Zelt aufgebaut, begann es zu regnen.",
+     "meaningFA": "تازه چادر را زده بودیم که باران گرفت.",
+     "meaningEN": "We had hardly put up the tent when it started to rain."
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Fenster waren kurz vorher geputzt worden.",
+     "meaningFA": "پنجره‌ها را کمی قبل تمیز کرده بودند.",
+     "meaningEN": "The windows had been cleaned shortly before."
+    },
+    {
+     "id": "ex-5",
+     "german": "Sie hatte noch nie allein verreisen dürfen.",
+     "meaningFA": "هیچ‌وقت اجازه نداشته بود تنها به سفر برود.",
+     "meaningEN": "She had never been allowed to travel alone."
+    },
+    {
+     "id": "ex-6",
+     "german": "Mein Koffer war vertauscht worden.",
+     "meaningFA": "چمدان مرا عوضی برده بودند.",
+     "meaningEN": "My suitcase had been switched by mistake."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Alle Formen auf einen Blick",
+     "titleFA": "همه‌ی شکل‌ها در یک نگاه",
+     "titleEN": "All forms at a glance",
+     "style": "simple",
+     "columns": [
+      "Form",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "mit haben",
+       "cells": [
+        "hatte + Partizip II",
+        "Man hatte das Haus verkauft."
+       ]
+      },
+      {
+       "rowLabel": "mit sein",
+       "cells": [
+        "war + Partizip II",
+        "Er war weggefahren."
+       ]
+      },
+      {
+       "rowLabel": "Passiv",
+       "cells": [
+        "war + Partizip II + worden",
+        "Das Haus war verkauft worden."
+       ]
+      },
+      {
+       "rowLabel": "Modalverb",
+       "cells": [
+        "hatte + Infinitiv + Modalverb",
+        "Sie hatte warten müssen."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "plusquamperfekt",
+    "bevor-nachdem",
+    "zwei-partizipien"
+   ],
+   "exerciseSlugs": [
+    "ex-plusquamperfekt-genauer-1",
+    "ex-plusquamperfekt-genauer-2",
+    "ex-plusquamperfekt-genauer-3",
+    "ex-plusquamperfekt-genauer-4",
+    "ex-plusquamperfekt-genauer-5",
+    "ex-plusquamperfekt-genauer-6",
+    "ex-plusquamperfekt-genauer-7",
+    "ex-plusquamperfekt-genauer-8"
    ]
   }
  ],
@@ -2326,6 +2788,117 @@
    ]
   },
   {
+   "id": "ex-plusquamperfekt-5",
+   "lessonSlug": "plusquamperfekt",
+   "type": "multipleChoice",
+   "promptDE": "Als die Gäste kamen, ___ ich schon alles vorbereitet.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: وقتی مهمان‌ها آمدند، همه چیز را آماده کرده بودم)",
+   "promptEN": "Which option is correct? (Meaning: When the guests came, I had already prepared everything)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "habe",
+     "war",
+     "hatte",
+     "bin"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Als die Gäste kamen, hatte ich schon alles vorbereitet.",
+   "erklaerung": [
+    {
+     "de": "Als die Gäste kamen, hatte ich schon alles vorbereitet.",
+     "fa": "وقتی مهمان‌ها آمدند، همه چیز را آماده کرده بودم.",
+     "en": "When the guests came, I had already prepared everything."
+    }
+   ]
+  },
+  {
+   "id": "ex-plusquamperfekt-6",
+   "lessonSlug": "plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او نگران بود، چون هیچ‌وقت پرواز نکرده بود)",
+   "promptEN": "Complete with the correct form. (Meaning: She was nervous because she had never flown before)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie war nervös, weil sie noch nie geflogen ___.",
+    "correctAnswer": "war",
+    "alternatives": [
+     "hatte",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie war nervös, weil sie noch nie geflogen war.",
+   "erklaerung": [
+    {
+     "de": "Sie war nervös, weil sie noch nie geflogen war.",
+     "fa": "او نگران بود، چون هیچ‌وقت پرواز نکرده بود.",
+     "en": "She was nervous because she had never flown before."
+    }
+   ]
+  },
+  {
+   "id": "ex-plusquamperfekt-7",
+   "lessonSlug": "plusquamperfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er kaufte ein. Dann kochte er.",
+    "instructionDE": "Verbinde mit 'Nachdem' und Plusquamperfekt. Schreib den ganzen Satz.",
+    "instructionFA": "با «Nachdem» و Plusquamperfekt به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'Nachdem' and the past perfect. Write the whole sentence.",
+    "correctAnswer": "Nachdem er eingekauft hatte, kochte er."
+   },
+   "explanationAfterAnswerDE": "Nachdem er eingekauft hatte, kochte er.",
+   "erklaerung": [
+    {
+     "de": "Nachdem er eingekauft hatte, kochte er.",
+     "fa": "بعد از اینکه خرید کرد، غذا پخت.",
+     "en": "After he had done the shopping, he cooked."
+    }
+   ]
+  },
+  {
+   "id": "ex-plusquamperfekt-8",
+   "lessonSlug": "plusquamperfekt",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich hatte Hunger,",
+      "right": "weil ich nichts gegessen hatte."
+     },
+     {
+      "left": "Der Akku war leer,",
+      "right": "weil ich ihn nicht geladen hatte."
+     },
+     {
+      "left": "Wir kamen zu spät,",
+      "right": "weil wir den Bus verpasst hatten."
+     },
+     {
+      "left": "Sie war müde,",
+      "right": "weil sie schlecht geschlafen hatte."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich hatte Hunger, – weil ich nichts gegessen hatte. · Der Akku war leer, – weil ich ihn nicht geladen hatte. · Wir kamen zu spät, – weil wir den Bus verpasst hatten. · Sie war müde, – weil sie schlecht geschlafen hatte.",
+   "erklaerung": [
+    {
+     "fa": "قسمت دوم دلیل قسمت اول را می‌گوید و زودتر اتفاق افتاده است.",
+     "en": "The second part gives the reason and happened earlier."
+    }
+   ]
+  },
+  {
    "id": "ex-fut1-1",
    "lessonSlug": "futur-1",
    "type": "multipleChoice",
@@ -2422,6 +2995,121 @@
     {
      "fa": "«werden» + مصدر آینده را بیان می‌کند.",
      "en": "'werden' + infinitive expresses the future."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-5",
+   "lessonSlug": "futur-1",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: شما از پسش برمی‌آیید)",
+   "promptEN": "Complete with the correct form. (Meaning: You will manage it)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr ___ das schon schaffen.",
+    "correctAnswer": "werdet",
+    "alternatives": [
+     "werden",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ihr werdet das schon schaffen.",
+   "erklaerung": [
+    {
+     "de": "Ihr werdet das schon schaffen.",
+     "fa": "شما از پسش برمی‌آیید.",
+     "en": "You will manage it."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-6",
+   "lessonSlug": "futur-1",
+   "type": "multipleChoice",
+   "promptDE": "Ich glaube, dass sie pünktlich ___.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: فکر می‌کنم سر وقت بیاید)",
+   "promptEN": "Which option is correct? (Meaning: I think that she will come on time)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "wird kommen",
+     "kommen wird",
+     "kommt wird",
+     "werden kommt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ich glaube, dass sie pünktlich kommen wird.",
+   "erklaerung": [
+    {
+     "de": "Ich glaube, dass sie pünktlich kommen wird.",
+     "fa": "فکر می‌کنم سر وقت بیاید.",
+     "en": "I think that she will come on time."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-7",
+   "lessonSlug": "futur-1",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er wird Koch.",
+      "right": "werden + Nomen"
+     },
+     {
+      "left": "Er wird kochen.",
+      "right": "werden + Infinitiv (Futur)"
+     },
+     {
+      "left": "Die Suppe wird gekocht.",
+      "right": "werden + Partizip II (Passiv)"
+     },
+     {
+      "left": "Die Suppe wird kalt.",
+      "right": "werden + Adjektiv"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Er wird Koch. – werden + Nomen · Er wird kochen. – werden + Infinitiv (Futur) · Die Suppe wird gekocht. – werden + Partizip II (Passiv) · Die Suppe wird kalt. – werden + Adjektiv",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی کنار werden نشان می‌دهد معنی چیست.",
+     "en": "The word that goes with werden shows the meaning."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-8",
+   "lessonSlug": "futur-1",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: فردا باید زود بیدار شویم)",
+   "promptEN": "Form a correct sentence. (Meaning: We will have to get up early tomorrow)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "aufstehen",
+     "früh",
+     "müssen",
+     "werden",
+     "Wir",
+     "morgen"
+    ],
+    "correctSentence": "Wir werden morgen früh aufstehen müssen."
+   },
+   "explanationAfterAnswerDE": "Wir werden morgen früh aufstehen müssen.",
+   "erklaerung": [
+    {
+     "de": "Wir werden morgen früh aufstehen müssen.",
+     "fa": "فردا باید زود بیدار شویم.",
+     "en": "We will have to get up early tomorrow."
     }
    ]
   },
@@ -2523,6 +3211,223 @@
     {
      "fa": "Futur II کنش تمام‌شده در آینده را بیان می‌کند.",
      "en": "Futur II expresses a completed action in the future."
+    }
+   ]
+  },
+  {
+   "id": "ex-plusquamperfekt-genauer-1",
+   "lessonSlug": "plusquamperfekt-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Das Auto ___ schon repariert worden, als ich in die Werkstatt kam.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: وقتی به تعمیرگاه رسیدم، ماشین تعمیر شده بود)",
+   "promptEN": "Which option is correct? (Meaning: The car had already been repaired when I got to the garage)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hatte",
+     "wurde",
+     "ist",
+     "war"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Das Auto war schon repariert worden, als ich in die Werkstatt kam.",
+   "erklaerung": [
+    {
+     "de": "Das Auto war schon repariert worden, als ich in die Werkstatt kam.",
+     "fa": "وقتی به تعمیرگاه رسیدم، ماشین تعمیر شده بود.",
+     "en": "The car had already been repaired when I got to the garage."
+    }
+   ]
+  },
+  {
+   "id": "ex-plusquamperfekt-genauer-2",
+   "lessonSlug": "plusquamperfekt-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: صورت‌حساب مدت‌ها قبل پرداخت شده بود)",
+   "promptEN": "Complete with the correct form. (Meaning: The bill had been paid long before)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Rechnung war längst bezahlt ___.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Rechnung war längst bezahlt worden.",
+   "erklaerung": [
+    {
+     "de": "Die Rechnung war längst bezahlt worden.",
+     "fa": "صورت‌حساب مدت‌ها قبل پرداخت شده بود.",
+     "en": "The bill had been paid long before."
+    }
+   ]
+  },
+  {
+   "id": "ex-plusquamperfekt-genauer-3",
+   "lessonSlug": "plusquamperfekt-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: مجبور شده بود آخر هفته کار کند)",
+   "promptEN": "Complete with the correct form. (Meaning: He had had to work at the weekend)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hatte am Wochenende arbeiten ___.",
+    "correctAnswer": "müssen",
+    "alternatives": [
+     "gemusst",
+     "musste"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er hatte am Wochenende arbeiten müssen.",
+   "erklaerung": [
+    {
+     "de": "Er hatte am Wochenende arbeiten müssen.",
+     "fa": "مجبور شده بود آخر هفته کار کند.",
+     "en": "He had had to work at the weekend."
+    }
+   ]
+  },
+  {
+   "id": "ex-plusquamperfekt-genauer-4",
+   "lessonSlug": "plusquamperfekt-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Wort.",
+   "promptFA": "کلمه‌ی درست را کامل کن. (معنی: تازه در را بسته بودم که تلفن زنگ خورد)",
+   "promptEN": "Complete with the correct word. (Meaning: I had hardly closed the door when the phone rang)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ hatte ich die Tür geschlossen, da klingelte das Telefon.",
+    "correctAnswer": "Kaum",
+    "alternatives": [
+     "Nachdem",
+     "Bevor"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kaum hatte ich die Tür geschlossen, da klingelte das Telefon.",
+   "erklaerung": [
+    {
+     "de": "Kaum hatte ich die Tür geschlossen, da klingelte das Telefon.",
+     "fa": "تازه در را بسته بودم که تلفن زنگ خورد.",
+     "en": "I had hardly closed the door when the phone rang."
+    }
+   ]
+  },
+  {
+   "id": "ex-plusquamperfekt-genauer-5",
+   "lessonSlug": "plusquamperfekt-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hatte den Dieb verhaftet.",
+    "instructionDE": "Setze den Satz ins Passiv (Plusquamperfekt). Beginne mit 'Der Dieb'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن (Plusquamperfekt). با «Der Dieb» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive (past perfect). Start with 'Der Dieb'. Write the whole sentence.",
+    "correctAnswer": "Der Dieb war verhaftet worden."
+   },
+   "explanationAfterAnswerDE": "Der Dieb war verhaftet worden.",
+   "erklaerung": [
+    {
+     "de": "Der Dieb war verhaftet worden.",
+     "fa": "دزد دستگیر شده بود.",
+     "en": "The thief had been arrested."
+    }
+   ]
+  },
+  {
+   "id": "ex-plusquamperfekt-genauer-6",
+   "lessonSlug": "plusquamperfekt-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich musste lange suchen.",
+    "instructionDE": "Setze den Satz ins Plusquamperfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Plusquamperfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the past perfect. Write the whole sentence.",
+    "correctAnswer": "Ich hatte lange suchen müssen."
+   },
+   "explanationAfterAnswerDE": "Ich hatte lange suchen müssen.",
+   "erklaerung": [
+    {
+     "de": "Ich hatte lange suchen müssen.",
+     "fa": "مجبور شده بودم مدت زیادی بگردم.",
+     "en": "I had had to search for a long time."
+    }
+   ]
+  },
+  {
+   "id": "ex-plusquamperfekt-genauer-7",
+   "lessonSlug": "plusquamperfekt-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Man hatte uns eingeladen.",
+      "right": "Wir waren eingeladen worden."
+     },
+     {
+      "left": "Man hatte uns gefragt.",
+      "right": "Wir waren gefragt worden."
+     },
+     {
+      "left": "Man hatte uns geholfen.",
+      "right": "Uns war geholfen worden."
+     },
+     {
+      "left": "Man hatte uns nicht geglaubt.",
+      "right": "Uns war nicht geglaubt worden."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Man hatte uns eingeladen. – Wir waren eingeladen worden. · Man hatte uns gefragt. – Wir waren gefragt worden. · Man hatte uns geholfen. – Uns war geholfen worden. · Man hatte uns nicht geglaubt. – Uns war nicht geglaubt worden.",
+   "erklaerung": [
+    {
+     "fa": "مفعول Akkusativ در مجهول فاعل می‌شود، ولی Dativ همان می‌ماند.",
+     "en": "The accusative object becomes the subject, but the dative stays the same."
+    }
+   ]
+  },
+  {
+   "id": "ex-plusquamperfekt-genauer-8",
+   "lessonSlug": "plusquamperfekt-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: تازه از خانه بیرون رفته بود که برف گرفت)",
+   "promptEN": "Form a correct sentence. (Meaning: She had hardly left the house when it started to snow)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "es",
+     "Haus",
+     "das",
+     "begann",
+     "hatte",
+     "sie",
+     "zu",
+     "schneien",
+     "verlassen",
+     "Kaum"
+    ],
+    "correctSentence": "Kaum hatte sie das Haus verlassen, begann es zu schneien."
+   },
+   "explanationAfterAnswerDE": "Kaum hatte sie das Haus verlassen, begann es zu schneien.",
+   "erklaerung": [
+    {
+     "de": "Kaum hatte sie das Haus verlassen, begann es zu schneien.",
+     "fa": "تازه از خانه بیرون رفته بود که برف گرفت.",
+     "en": "She had hardly left the house when it started to snow."
     }
    ]
   }

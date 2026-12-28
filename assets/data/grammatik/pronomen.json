@@ -454,8 +454,7 @@
    "titleFA": "ضمیر اشاره",
    "titleEN": "Demonstrative Pronouns",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "pronomen",
    "parentSlug": null,
@@ -489,6 +488,62 @@
        "de": "Die Nachbarn sind nett. Mit **denen** reden wir oft.",
        "fa": "همسایه‌ها مهربان‌اند. با آن‌ها زیاد حرف می‌زنیم.",
        "en": "The neighbours are nice. We often talk to them."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "der, die, das statt er, sie, es",
+     "headingFA": "der، die، das به‌جای er، sie، es",
+     "headingEN": "der, die, das instead of er, sie, es",
+     "bodyDE": "Im Gespräch sagt man oft der, die, das für Personen und Dinge, die gerade genannt wurden. Es steht meist auf Position 1 und wird betont.",
+     "teile": [
+      {
+       "fa": "در گفت‌وگو خیلی رایج است و معمولاً اول جمله می‌آید:",
+       "en": "Very common in conversation, usually in first place:"
+      },
+      {
+       "de": "Wo ist Paul? – **Der** ist im Garten.",
+       "fa": "پاول کجاست؟ – در باغ است.",
+       "en": "Where is Paul? – He’s in the garden."
+      },
+      {
+       "de": "Und die Schuhe? – **Die** nehme ich.",
+       "fa": "و کفش‌ها؟ – این‌ها را برمی‌دارم.",
+       "en": "And the shoes? – I’ll take them."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "das für einen ganzen Satz",
+     "headingFA": "das به‌جای کل جمله",
+     "headingEN": "das for a whole sentence",
+     "bodyDE": "das kann einen ganzen Satz wieder aufnehmen. Beim Vorstellen steht immer das, auch bei mehreren Personen; das Verb richtet sich dann nach dem Nomen.",
+     "teile": [
+      {
+       "fa": "کل حرف قبلی را در یک کلمه می‌گوید:",
+       "en": "It sums up everything said before in one word:"
+      },
+      {
+       "de": "Er hat gekündigt. **Das** wusste ich nicht.",
+       "fa": "استعفا داده است. این را نمی‌دانستم.",
+       "en": "He has resigned. I didn’t know that."
+      },
+      {
+       "fa": "برای معرفی همیشه das، ولی فعل با اسم جور می‌شود:",
+       "en": "For introductions always das, but the verb agrees with the noun:"
+      },
+      {
+       "de": "**Das sind** meine Eltern.",
+       "fa": "این‌ها پدر و مادرم هستند.",
+       "en": "These are my parents."
+      },
+      {
+       "de": "Das ist meine Eltern.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -531,8 +586,52 @@
      "meaningEN": "My sister's car is faster than my brother's."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Formen",
+     "titleFA": "شکل‌ها",
+     "titleEN": "Forms",
+     "style": "simple",
+     "columns": [
+      "maskulin",
+      "feminin",
+      "neutrum",
+      "Plural"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nominativ",
+       "cells": [
+        "der",
+        "die",
+        "das",
+        "die"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "den",
+        "die",
+        "das",
+        "die"
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "dem",
+        "der",
+        "dem",
+        "denen"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "demonstrativpronomen-genauer",
     "personalpronomen",
     "relativpronomen-relativsaetze"
    ],
@@ -540,7 +639,11 @@
     "ex-demopron-1",
     "ex-demopron-2",
     "ex-demopron-3",
-    "ex-demopron-4"
+    "ex-demopron-4",
+    "ex-demonstrativpronomen-5",
+    "ex-demonstrativpronomen-6",
+    "ex-demonstrativpronomen-7",
+    "ex-demonstrativpronomen-8"
    ]
   },
   {
@@ -1277,8 +1380,7 @@
    "titleFA": "ضمیر «es»",
    "titleEN": "The Pronoun 'es'",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "pronomen",
    "parentSlug": null,
@@ -1343,6 +1445,64 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Hier muss es immer stehen",
+     "headingFA": "اینجا es همیشه لازم است",
+     "headingEN": "Here es is always needed",
+     "bodyDE": "Bei Wetter, Zeit und festen Ausdrücken wie es gibt oder es geht bleibt es immer im Satz. Steht ein anderes Wort vorn, kommt es nach dem Verb.",
+     "teile": [
+      {
+       "fa": "اگر کلمه‌ی دیگری اول بیاید، es بعد از فعل می‌آید و حذف نمی‌شود:",
+       "en": "If another word comes first, es moves behind the verb but stays:"
+      },
+      {
+       "de": "Heute regnet **es**.",
+       "fa": "امروز باران می‌بارد.",
+       "en": "It is raining today."
+      },
+      {
+       "de": "Heute regnet.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "In Dornbirn gibt **es** ein Krankenhaus.",
+       "fa": "در دورنبیرن یک بیمارستان هست.",
+       "en": "There is a hospital in Dornbirn."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Als Objekt nie auf Position 1",
+     "headingFA": "به‌عنوان مفعول هرگز اول جمله",
+     "headingEN": "As an object never in first place",
+     "bodyDE": "Als Akkusativ steht es in der Satzmitte. Will man am Satzanfang darauf zeigen, nimmt man das.",
+     "teile": [
+      {
+       "fa": "مفعول es وسط جمله می‌ماند؛ اول جمله das می‌آید:",
+       "en": "As an object es stays in the middle; in first place use das:"
+      },
+      {
+       "de": "Ich weiß **es** nicht.",
+       "fa": "نمی‌دانم.",
+       "en": "I don’t know."
+      },
+      {
+       "de": "**Das** weiß ich nicht.",
+       "fa": "این را نمی‌دانم.",
+       "en": "That I don’t know."
+      },
+      {
+       "de": "Es weiß ich nicht.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -1397,8 +1557,51 @@
      "meaningEN": "The doorbell is ringing."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vier Aufgaben von es",
+     "titleFA": "چهار کار es",
+     "titleEN": "Four jobs of es",
+     "style": "simple",
+     "columns": [
+      "Beispiel",
+      "nach dem Verb?"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nomen ersetzen",
+       "cells": [
+        "Es (das Kind) schläft.",
+        "ja: Jetzt schläft es."
+       ]
+      },
+      {
+       "rowLabel": "Wetter, Zeit",
+       "cells": [
+        "Es schneit.",
+        "ja: Heute schneit es."
+       ]
+      },
+      {
+       "rowLabel": "feste Ausdrücke",
+       "cells": [
+        "Es gibt Kaffee.",
+        "ja: Hier gibt es Kaffee."
+       ]
+      },
+      {
+       "rowLabel": "Platz füllen",
+       "cells": [
+        "Es wartet jemand.",
+        "nein: Jemand wartet."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "pronomen-es-genauer",
     "personalpronomen",
     "dass-saetze"
    ],
@@ -1406,7 +1609,11 @@
     "ex-es-1",
     "ex-es-2",
     "ex-es-3",
-    "ex-es-4"
+    "ex-es-4",
+    "ex-pronomen-es-5",
+    "ex-pronomen-es-6",
+    "ex-pronomen-es-7",
+    "ex-pronomen-es-8"
    ]
   },
   {
@@ -1644,6 +1851,450 @@
     "ex-relwas-6",
     "ex-relwas-7",
     "ex-relwas-8"
+   ]
+  },
+  {
+   "id": "demonstrativpronomen-genauer",
+   "slug": "demonstrativpronomen-genauer",
+   "titleDE": "dessen, deren, das von gestern, selbst: Demonstrativpronomen genauer",
+   "titleFA": "ضمیر اشاره دقیق‌تر: dessen، deren و selbst",
+   "titleEN": "Demonstrative pronouns in detail: dessen, deren and selbst",
+   "levels": [
+    "B2"
+   ],
+   "category": "pronomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "dessen und deren: Wem gehört es wirklich?",
+     "headingFA": "dessen و deren: واقعاً مال کیست؟",
+     "headingEN": "dessen and deren: whose is it really?",
+     "bodyDE": "sein und ihr sind manchmal unklar. dessen (maskulin, neutrum) und deren (feminin, Plural) zeigen immer auf die zuletzt genannte Person. Sie ändern sich nicht nach dem Nomen dahinter.",
+     "teile": [
+      {
+       "fa": "با ihr معلوم نیست مادر چه کسی است:",
+       "en": "With ihr it is not clear whose mother it is:"
+      },
+      {
+       "de": "Anna besucht Maria und **ihre** Mutter.",
+       "fa": "آنا به دیدن ماریا و مادرش می‌رود.",
+       "en": "Anna is visiting Maria and her mother.",
+       "analyse": [
+        {
+         "de": "ihre",
+         "fa": "مادر آنا یا ماریا؟",
+         "en": "Anna’s or Maria’s mother?"
+        }
+       ]
+      },
+      {
+       "fa": "با deren روشن است:",
+       "en": "With deren it is clear:"
+      },
+      {
+       "de": "Anna besucht Maria und **deren** Mutter.",
+       "fa": "آنا به دیدن ماریا و مادر او می‌رود.",
+       "en": "Anna is visiting Maria and Maria’s mother.",
+       "analyse": [
+        {
+         "de": "deren",
+         "fa": "مادر ماریا",
+         "en": "Maria’s mother"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Beim Vergleich: das in …, die von …",
+     "headingFA": "در مقایسه: das in و die von",
+     "headingEN": "In comparisons: das in …, die von …",
+     "bodyDE": "Damit man das Nomen nicht zweimal sagen muss, steht beim zweiten Mal nur der, die, das. Genus und Zahl kommen vom Nomen.",
+     "teile": [
+      {
+       "fa": "اسم را دو بار نمی‌گوییم:",
+       "en": "We don’t say the noun twice:"
+      },
+      {
+       "de": "Das Klima hier ist milder als **das** in Wien.",
+       "fa": "آب‌وهوای اینجا ملایم‌تر از وین است.",
+       "en": "The climate here is milder than that in Vienna."
+      },
+      {
+       "de": "Meine Schuhe sind neuer als **die** von Tom.",
+       "fa": "کفش‌های من از کفش‌های تام نوتر است.",
+       "en": "My shoes are newer than Tom’s."
+      },
+      {
+       "fa": "با das، was می‌شود «چیزی که»:",
+       "en": "das, was means «the thing that»:"
+      },
+      {
+       "de": "**Das, was** du sagst, stimmt.",
+       "fa": "چیزی که می‌گویی درست است.",
+       "en": "What you say is true."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "selbst: hinten oder vorn?",
+     "headingFA": "selbst: بعد یا قبل؟",
+     "headingEN": "selbst: after or before?",
+     "bodyDE": "Nach dem Nomen oder am Satzende heißt selbst: ohne Hilfe, persönlich. Vor dem Nomen heißt es: sogar. selbst ändert sich nie.",
+     "teile": [
+      {
+       "fa": "جای کلمه معنی را عوض می‌کند:",
+       "en": "Its place changes the meaning:"
+      },
+      {
+       "de": "Ich habe den Kuchen **selbst** gebacken.",
+       "fa": "کیک را خودم پختم.",
+       "en": "I baked the cake myself.",
+       "analyse": [
+        {
+         "de": "selbst",
+         "fa": "خودم",
+         "en": "myself"
+        }
+       ]
+      },
+      {
+       "de": "**Selbst** mein Chef war überrascht.",
+       "fa": "حتی رئیسم هم تعجب کرد.",
+       "en": "Even my boss was surprised.",
+       "analyse": [
+        {
+         "de": "selbst",
+         "fa": "حتی",
+         "en": "even"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Er sprach mit seinem Chef und dessen Frau.",
+     "meaningFA": "با رئیسش و همسر رئیسش حرف زد.",
+     "meaningEN": "He spoke to his boss and his boss’s wife."
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Preise hier sind höher als die in Linz.",
+     "meaningFA": "قیمت‌های اینجا بالاتر از لینتس است.",
+     "meaningEN": "Prices here are higher than those in Linz."
+    },
+    {
+     "id": "ex-3",
+     "german": "Das, was du erzählst, klingt spannend.",
+     "meaningFA": "چیزی که تعریف می‌کنی هیجان‌انگیز است.",
+     "meaningEN": "What you are telling us sounds exciting."
+    },
+    {
+     "id": "ex-4",
+     "german": "Selbst die Kinder fanden den Film langweilig.",
+     "meaningFA": "حتی بچه‌ها هم فیلم را کسل‌کننده دانستند.",
+     "meaningEN": "Even the children found the film boring."
+    },
+    {
+     "id": "ex-5",
+     "german": "Sie hat das Kleid selbst genäht.",
+     "meaningFA": "پیراهن را خودش دوخته است.",
+     "meaningEN": "She made the dress herself."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir besuchten unsere Freunde und deren Eltern.",
+     "meaningFA": "به دیدن دوستانمان و پدر و مادر آن‌ها رفتیم.",
+     "meaningEN": "We visited our friends and their parents."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "dessen oder deren?",
+     "titleFA": "dessen یا deren؟",
+     "titleEN": "dessen or deren?",
+     "style": "simple",
+     "columns": [
+      "Form",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin",
+       "cells": [
+        "dessen",
+        "Tom und dessen Bruder"
+       ]
+      },
+      {
+       "rowLabel": "neutrum",
+       "cells": [
+        "dessen",
+        "das Kind und dessen Eltern"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "deren",
+        "Eva und deren Bruder"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "deren",
+        "die Nachbarn und deren Hund"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "demonstrativpronomen",
+    "derselbe-solcher-jener",
+    "possessivartikel-endungen"
+   ],
+   "exerciseSlugs": [
+    "ex-demonstrativpronomen-genauer-1",
+    "ex-demonstrativpronomen-genauer-2",
+    "ex-demonstrativpronomen-genauer-3",
+    "ex-demonstrativpronomen-genauer-4",
+    "ex-demonstrativpronomen-genauer-5",
+    "ex-demonstrativpronomen-genauer-6",
+    "ex-demonstrativpronomen-genauer-7",
+    "ex-demonstrativpronomen-genauer-8"
+   ]
+  },
+  {
+   "id": "pronomen-es-genauer",
+   "slug": "pronomen-es-genauer",
+   "titleDE": "Mich freut, dass du da bist: Wann fällt es weg?",
+   "titleFA": "کجا es می‌ماند و کجا حذف می‌شود؟",
+   "titleEN": "When does es stay and when does it go?",
+   "levels": [
+    "B2"
+   ],
+   "category": "pronomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "es als Platzhalter fällt weg",
+     "headingFA": "es جای‌پرکن حذف می‌شود",
+     "headingEN": "es as a place-filler disappears",
+     "bodyDE": "Hat der Satz schon ein Subjekt, füllt es nur Position 1. Beginnt der Satz anders, verschwindet es. Das Verb richtet sich nach dem echten Subjekt.",
+     "teile": [
+      {
+       "fa": "فاعل واقعی بعداً می‌آید؛ فعل با همان جور می‌شود:",
+       "en": "The real subject comes later, and the verb agrees with it:"
+      },
+      {
+       "de": "**Es** warten viele Leute.",
+       "fa": "آدم‌های زیادی منتظرند.",
+       "en": "There are many people waiting."
+      },
+      {
+       "de": "**Viele Leute** warten.",
+       "fa": "آدم‌های زیادی منتظرند.",
+       "en": "Many people are waiting."
+      },
+      {
+       "de": "Draußen warten es viele Leute.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "es vor einem dass-Satz",
+     "headingFA": "es قبل از جمله‌ی dass",
+     "headingEN": "es before a dass clause",
+     "bodyDE": "es kündigt den dass-Satz an. Steht der dass-Satz vorn, braucht man es nicht mehr. Steht mich oder mir vorn, kann es wegfallen.",
+     "teile": [
+      {
+       "fa": "وقتی جمله‌ی dass اول بیاید، es لازم نیست:",
+       "en": "When the dass clause comes first, es is not needed:"
+      },
+      {
+       "de": "**Es** freut mich, dass du da bist.",
+       "fa": "خوشحالم که اینجایی.",
+       "en": "I am glad that you are here."
+      },
+      {
+       "de": "Dass du da bist, freut mich.",
+       "fa": "اینکه اینجایی خوشحالم می‌کند.",
+       "en": "That you are here makes me glad."
+      },
+      {
+       "de": "Dass du da bist, es freut mich.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "**Mich** freut, dass du da bist.",
+       "fa": "خوشحالم که اینجایی.",
+       "en": "I’m glad you are here."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "es als Objekt: finden, halten für, schaffen",
+     "headingFA": "es به‌عنوان مفعول: finden، schaffen",
+     "headingEN": "es as an object: finden, schaffen",
+     "bodyDE": "Nach finden, halten für und ablehnen steht es vor einem dass-Satz oder Infinitivsatz. In einigen festen Ausdrücken gehört es einfach dazu.",
+     "teile": [
+      {
+       "fa": "اینجا es همیشه می‌ماند:",
+       "en": "Here es always stays:"
+      },
+      {
+       "de": "Ich finde **es** gut, dass du fragst.",
+       "fa": "خوب است که می‌پرسی.",
+       "en": "I think it’s good that you ask."
+      },
+      {
+       "fa": "ترکیب‌های ثابت:",
+       "en": "Fixed phrases:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "es eilig haben",
+         "fa": "عجله داشتن",
+         "en": "to be in a hurry"
+        },
+        {
+         "de": "es schaffen",
+         "fa": "از پس کاری برآمدن",
+         "en": "to manage it"
+        },
+        {
+         "de": "es gut meinen",
+         "fa": "نیت خوب داشتن",
+         "en": "to mean well"
+        },
+        {
+         "de": "es satthaben",
+         "fa": "خسته شدن از چیزی",
+         "en": "to be fed up with it"
+        }
+       ]
+      },
+      {
+       "de": "Ich habe **es** heute **eilig**.",
+       "fa": "امروز عجله دارم.",
+       "en": "I am in a hurry today."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Mich wundert, dass er nichts gesagt hat.",
+     "meaningFA": "تعجب می‌کنم که چیزی نگفته است.",
+     "meaningEN": "I am surprised that he did not say anything."
+    },
+    {
+     "id": "ex-2",
+     "german": "Es sind gestern viele Gäste gekommen.",
+     "meaningFA": "دیروز مهمان‌های زیادی آمدند.",
+     "meaningEN": "Many guests came yesterday."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ich halte es für wichtig, offen zu sprechen.",
+     "meaningFA": "به نظرم مهم است که روراست حرف بزنیم.",
+     "meaningEN": "I think it is important to speak openly."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie meint es nur gut mit dir.",
+     "meaningFA": "او فقط خوبی تو را می‌خواهد.",
+     "meaningEN": "She only means well."
+    },
+    {
+     "id": "ex-5",
+     "german": "Dass er lügt, ist klar.",
+     "meaningFA": "اینکه دروغ می‌گوید معلوم است.",
+     "meaningEN": "It is clear that he is lying."
+    },
+    {
+     "id": "ex-6",
+     "german": "Hast du es eilig?",
+     "meaningFA": "عجله داری؟",
+     "meaningEN": "Are you in a hurry?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Bleibt es im Satz?",
+     "titleFA": "es می‌ماند؟",
+     "titleEN": "Does es stay?",
+     "style": "simple",
+     "columns": [
+      "mit es am Anfang",
+      "anders begonnen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Platzhalter",
+       "cells": [
+        "Es fehlt ein Stuhl.",
+        "Ein Stuhl fehlt."
+       ]
+      },
+      {
+       "rowLabel": "dass-Satz",
+       "cells": [
+        "Es ist klar, dass er lügt.",
+        "Dass er lügt, ist klar."
+       ]
+      },
+      {
+       "rowLabel": "Wetter",
+       "cells": [
+        "Es hat geschneit.",
+        "Gestern hat es geschneit."
+       ]
+      },
+      {
+       "rowLabel": "es gibt",
+       "cells": [
+        "Es gibt Probleme.",
+        "Leider gibt es Probleme."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "pronomen-es",
+    "dass-saetze-genauer",
+    "passiv-ohne-subjekt"
+   ],
+   "exerciseSlugs": [
+    "ex-pronomen-es-genauer-1",
+    "ex-pronomen-es-genauer-2",
+    "ex-pronomen-es-genauer-3",
+    "ex-pronomen-es-genauer-4",
+    "ex-pronomen-es-genauer-5",
+    "ex-pronomen-es-genauer-6",
+    "ex-pronomen-es-genauer-7",
+    "ex-pronomen-es-genauer-8"
    ]
   }
  ],
@@ -2038,6 +2689,110 @@
     {
      "fa": "«das» اسمی که قبلاً ذکر شده را جایگزین می‌کند.",
      "en": "'das' replaces the noun already mentioned."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-5",
+   "lessonSlug": "demonstrativpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Pronomen.",
+   "promptFA": "ضمیر درست را کامل کن. (معنی: کدام پلیور را برمی‌داری؟ – این را)",
+   "promptEN": "Complete with the correct pronoun. (Meaning: Which sweater are you taking? – This one)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Welchen Pullover nimmst du? – ___ hier.",
+    "correctAnswer": "Den",
+    "alternatives": [
+     "Der",
+     "Dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Welchen Pullover nimmst du? – Den hier.",
+   "erklaerung": [
+    {
+     "de": "Welchen Pullover nimmst du? – Den hier.",
+     "fa": "کدام پلیور را برمی‌داری؟ – این را.",
+     "en": "Which sweater are you taking? – This one."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-6",
+   "lessonSlug": "demonstrativpronomen",
+   "type": "multipleChoice",
+   "promptDE": "Die Kinder sind laut. Mit ___ kann ich nicht arbeiten.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: بچه‌ها پرسروصدا هستند. با این‌ها نمی‌توانم کار کنم)",
+   "promptEN": "Which option is correct? (Meaning: The children are loud. I can’t work with them around)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die",
+     "den",
+     "denen",
+     "der"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Kinder sind laut. Mit denen kann ich nicht arbeiten.",
+   "erklaerung": [
+    {
+     "de": "Die Kinder sind laut. Mit denen kann ich nicht arbeiten.",
+     "fa": "بچه‌ها پرسروصدا هستند. با این‌ها نمی‌توانم کار کنم.",
+     "en": "The children are loud. I can’t work with them around."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-7",
+   "lessonSlug": "demonstrativpronomen",
+   "type": "multipleChoice",
+   "promptDE": "___ sind meine Geschwister.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: این‌ها خواهر و برادرم هستند)",
+   "promptEN": "Which option is correct? (Meaning: These are my brothers and sisters)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Den",
+     "Das",
+     "Dem",
+     "Denen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das sind meine Geschwister.",
+   "erklaerung": [
+    {
+     "de": "Das sind meine Geschwister.",
+     "fa": "این‌ها خواهر و برادرم هستند.",
+     "en": "These are my brothers and sisters."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-8",
+   "lessonSlug": "demonstrativpronomen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: این را نمی‌دانستم)",
+   "promptEN": "Form a correct sentence. (Meaning: I didn’t know that)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "nicht",
+     "habe",
+     "ich",
+     "Das",
+     "gewusst"
+    ],
+    "correctSentence": "Das habe ich nicht gewusst."
+   },
+   "explanationAfterAnswerDE": "Das habe ich nicht gewusst.",
+   "erklaerung": [
+    {
+     "de": "Das habe ich nicht gewusst.",
+     "fa": "این را نمی‌دانستم.",
+     "en": "I didn’t know that."
     }
    ]
   },
@@ -2798,6 +3553,110 @@
    ]
   },
   {
+   "id": "ex-pronomen-es-5",
+   "lessonSlug": "pronomen-es",
+   "type": "multipleChoice",
+   "promptDE": "Heute ist ___ sehr warm.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: امروز خیلی گرم است)",
+   "promptEN": "Which option is correct? (Meaning: It is very warm today)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das",
+     "es",
+     "er",
+     "sie"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Heute ist es sehr warm.",
+   "erklaerung": [
+    {
+     "de": "Heute ist es sehr warm.",
+     "fa": "امروز خیلی گرم است.",
+     "en": "It is very warm today."
+    }
+   ]
+  },
+  {
+   "id": "ex-pronomen-es-6",
+   "lessonSlug": "pronomen-es",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Pronomen.",
+   "promptFA": "ضمیر درست را کامل کن. (معنی: حال مادرت چطور است؟)",
+   "promptEN": "Complete with the correct pronoun. (Meaning: How is your mother?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie geht ___ deiner Mutter?",
+    "correctAnswer": "es",
+    "alternatives": [
+     "sie",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wie geht es deiner Mutter?",
+   "erklaerung": [
+    {
+     "de": "Wie geht es deiner Mutter?",
+     "fa": "حال مادرت چطور است؟",
+     "en": "How is your mother?"
+    }
+   ]
+  },
+  {
+   "id": "ex-pronomen-es-7",
+   "lessonSlug": "pronomen-es",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es schneit.",
+    "instructionDE": "Beginne mit 'Morgen'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Morgen» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Morgen'. Write the whole sentence.",
+    "correctAnswer": "Morgen schneit es."
+   },
+   "explanationAfterAnswerDE": "Morgen schneit es.",
+   "erklaerung": [
+    {
+     "de": "Morgen schneit es.",
+     "fa": "فردا برف می‌بارد.",
+     "en": "It will snow tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-pronomen-es-8",
+   "lessonSlug": "pronomen-es",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: در شهر ما پارک‌های زیادی هست)",
+   "promptEN": "Form a correct sentence. (Meaning: There are many parks in our town)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "unserer",
+     "es",
+     "In",
+     "gibt",
+     "Stadt",
+     "viele",
+     "Parks"
+    ],
+    "correctSentence": "In unserer Stadt gibt es viele Parks."
+   },
+   "explanationAfterAnswerDE": "In unserer Stadt gibt es viele Parks.",
+   "erklaerung": [
+    {
+     "de": "In unserer Stadt gibt es viele Parks.",
+     "fa": "در شهر ما پارک‌های زیادی هست.",
+     "en": "There are many parks in our town."
+    }
+   ]
+  },
+  {
    "id": "ex-relwas-1",
    "lessonSlug": "relativsaetze-was-wer-wo",
    "type": "multipleChoice",
@@ -3024,6 +3883,437 @@
      "de": "Die Stadt, in der ich wohne, ist klein.",
      "fa": "شهری که در آن زندگی می‌کنم کوچک است.",
      "en": "The town I live in is small."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-1",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Lena reist mit Eva und ___ Bruder. (Evas Bruder)",
+   "promptFA": "کدام گزینه درست است؟ (معنی: لنا با اوا و برادر اوا سفر می‌کند)",
+   "promptEN": "Which option is correct? (Meaning: Lena is travelling with Eva and Eva’s brother)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "dessen",
+     "deren",
+     "denen",
+     "der"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Lena reist mit Eva und deren Bruder.",
+   "erklaerung": [
+    {
+     "de": "Lena reist mit Eva und deren Bruder.",
+     "fa": "لنا با اوا و برادر اوا سفر می‌کند.",
+     "en": "Lena is travelling with Eva and Eva’s brother."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-2",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Die Luft auf dem Land ist besser als ___ in der Stadt.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: هوای روستا از هوای شهر بهتر است)",
+   "promptEN": "Which option is correct? (Meaning: The air in the country is better than that in the city)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das",
+     "der",
+     "die",
+     "den"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Luft auf dem Land ist besser als die in der Stadt.",
+   "erklaerung": [
+    {
+     "de": "Die Luft auf dem Land ist besser als die in der Stadt.",
+     "fa": "هوای روستا از هوای شهر بهتر است.",
+     "en": "The air in the country is better than that in the city."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-3",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Pronomen.",
+   "promptFA": "ضمیر درست را کامل کن. (معنی: تام و خواهر تام را دیدم)",
+   "promptEN": "Complete with the correct pronoun. (Meaning: I met Tom and Tom’s sister)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich traf Tom und ___ Schwester. (Toms Schwester)",
+    "correctAnswer": "dessen",
+    "alternatives": [
+     "deren",
+     "denen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich traf Tom und dessen Schwester.",
+   "erklaerung": [
+    {
+     "de": "Ich traf Tom und dessen Schwester.",
+     "fa": "تام و خواهر تام را دیدم.",
+     "en": "I met Tom and Tom’s sister."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-4",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Pronomen.",
+   "promptFA": "ضمیر درست را کامل کن. (معنی: چیزی که می‌گوید مزخرف است)",
+   "promptEN": "Complete with the correct pronoun. (Meaning: What he says is nonsense)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___, was er sagt, ist Unsinn.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Der",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das, was er sagt, ist Unsinn.",
+   "erklaerung": [
+    {
+     "de": "Das, was er sagt, ist Unsinn.",
+     "fa": "چیزی که می‌گوید مزخرف است.",
+     "en": "What he says is nonsense."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-5",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Straßen in Graz sind breiter als die Straßen in Linz.",
+    "instructionDE": "Sag das Nomen nur einmal. Schreib den ganzen Satz.",
+    "instructionFA": "اسم را فقط یک بار بگو. کل جمله را بنویس.",
+    "instructionEN": "Say the noun only once. Write the whole sentence.",
+    "correctAnswer": "Die Straßen in Graz sind breiter als die in Linz."
+   },
+   "explanationAfterAnswerDE": "Die Straßen in Graz sind breiter als die in Linz.",
+   "erklaerung": [
+    {
+     "de": "Die Straßen in Graz sind breiter als die in Linz.",
+     "fa": "خیابان‌های گراتس پهن‌تر از لینتس است.",
+     "en": "The streets in Graz are wider than those in Linz."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-6",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sogar der Lehrer wusste es nicht.",
+    "instructionDE": "Ersetze 'Sogar' durch ein anderes Wort mit derselben Bedeutung: S… Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای «Sogar» کلمه‌ی دیگری با همان معنی بیاور که با S شروع می‌شود. کل جمله را بنویس.",
+    "instructionEN": "Replace 'Sogar' with another word beginning with S that means the same. Write the whole sentence.",
+    "correctAnswer": "Selbst der Lehrer wusste es nicht."
+   },
+   "explanationAfterAnswerDE": "Selbst der Lehrer wusste es nicht.",
+   "erklaerung": [
+    {
+     "de": "Selbst der Lehrer wusste es nicht.",
+     "fa": "حتی معلم هم نمی‌دانست.",
+     "en": "Even the teacher didn’t know."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-7",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "mit Tom und dessen Hund",
+      "right": "der Hund von Tom"
+     },
+     {
+      "left": "mit Eva und deren Hund",
+      "right": "der Hund von Eva"
+     },
+     {
+      "left": "mit den Nachbarn und deren Hund",
+      "right": "der Hund der Nachbarn"
+     },
+     {
+      "left": "mit Tom und meinem Hund",
+      "right": "mein Hund"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "mit Tom und dessen Hund – der Hund von Tom · mit Eva und deren Hund – der Hund von Eva · mit den Nachbarn und deren Hund – der Hund der Nachbarn · mit Tom und meinem Hund – mein Hund",
+   "erklaerung": [
+    {
+     "fa": "ضمیر dessen برای مذکر است و deren برای مؤنث و جمع.",
+     "en": "dessen is for masculine, deren for feminine and plural."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-8",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: همسایه‌ها و بچه‌هایشان را دعوت می‌کنیم)",
+   "promptEN": "Form a correct sentence. (Meaning: We are inviting our neighbours and their children)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "laden",
+     "Kinder",
+     "und",
+     "deren",
+     "unsere",
+     "Nachbarn",
+     "ein",
+     "Wir"
+    ],
+    "correctSentence": "Wir laden unsere Nachbarn und deren Kinder ein."
+   },
+   "explanationAfterAnswerDE": "Wir laden unsere Nachbarn und deren Kinder ein.",
+   "erklaerung": [
+    {
+     "de": "Wir laden unsere Nachbarn und deren Kinder ein.",
+     "fa": "همسایه‌ها و بچه‌هایشان را دعوت می‌کنیم.",
+     "en": "We are inviting our neighbours and their children."
+    }
+   ]
+  },
+  {
+   "id": "ex-pronomen-es-genauer-1",
+   "lessonSlug": "pronomen-es-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Gestern kamen es viele Gäste.",
+     "Gestern viele Gäste kamen.",
+     "Gestern kamen viele Gäste.",
+     "Es gestern kamen viele Gäste."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Gestern kamen viele Gäste.",
+   "erklaerung": [
+    {
+     "de": "Gestern kamen viele Gäste.",
+     "fa": "دیروز مهمان‌های زیادی آمدند.",
+     "en": "Many guests came yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-pronomen-es-genauer-2",
+   "lessonSlug": "pronomen-es-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Im April regnet ___ oft.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: در آوریل زیاد باران می‌بارد)",
+   "promptEN": "Which option is correct? (Meaning: It often rains in April)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das",
+     "man",
+     "es",
+     "sie"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Im April regnet es oft.",
+   "erklaerung": [
+    {
+     "de": "Im April regnet es oft.",
+     "fa": "در آوریل زیاد باران می‌بارد.",
+     "en": "It often rains in April."
+    }
+   ]
+  },
+  {
+   "id": "ex-pronomen-es-genauer-3",
+   "lessonSlug": "pronomen-es-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Pronomen.",
+   "promptFA": "ضمیر درست را کامل کن. (معنی: حیف است که می‌روی)",
+   "promptEN": "Complete with the correct pronoun. (Meaning: It’s a pity that you are leaving)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich finde ___ schade, dass du gehst.",
+    "correctAnswer": "es",
+    "alternatives": [
+     "er",
+     "ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich finde es schade, dass du gehst.",
+   "erklaerung": [
+    {
+     "de": "Ich finde es schade, dass du gehst.",
+     "fa": "حیف است که می‌روی.",
+     "en": "It’s a pity that you are leaving."
+    }
+   ]
+  },
+  {
+   "id": "ex-pronomen-es-genauer-4",
+   "lessonSlug": "pronomen-es-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Pronomen.",
+   "promptFA": "ضمیر درست را کامل کن. (معنی: او موفق شد سیگار را ترک کند)",
+   "promptEN": "Complete with the correct pronoun. (Meaning: She managed to stop smoking)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat ___ geschafft, mit dem Rauchen aufzuhören.",
+    "correctAnswer": "es",
+    "alternatives": [
+     "sie",
+     "ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie hat es geschafft, mit dem Rauchen aufzuhören.",
+   "erklaerung": [
+    {
+     "de": "Sie hat es geschafft, mit dem Rauchen aufzuhören.",
+     "fa": "او موفق شد سیگار را ترک کند.",
+     "en": "She managed to stop smoking."
+    }
+   ]
+  },
+  {
+   "id": "ex-pronomen-es-genauer-5",
+   "lessonSlug": "pronomen-es-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es freut mich, dass ihr kommt.",
+    "instructionDE": "Beginne mit 'Dass ihr kommt'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Dass ihr kommt» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Dass ihr kommt'. Write the whole sentence.",
+    "correctAnswer": "Dass ihr kommt, freut mich."
+   },
+   "explanationAfterAnswerDE": "Dass ihr kommt, freut mich.",
+   "erklaerung": [
+    {
+     "de": "Dass ihr kommt, freut mich.",
+     "fa": "اینکه می‌آیید خوشحالم می‌کند.",
+     "en": "I am glad that you are coming."
+    }
+   ]
+  },
+  {
+   "id": "ex-pronomen-es-genauer-6",
+   "lessonSlug": "pronomen-es-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es fehlen noch zwei Stühle.",
+    "instructionDE": "Beginne mit 'Zwei Stühle'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Zwei Stühle» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Zwei Stühle'. Write the whole sentence.",
+    "correctAnswer": "Zwei Stühle fehlen noch."
+   },
+   "explanationAfterAnswerDE": "Zwei Stühle fehlen noch.",
+   "erklaerung": [
+    {
+     "de": "Zwei Stühle fehlen noch.",
+     "fa": "هنوز دو صندلی کم است.",
+     "en": "Two chairs are still missing."
+    }
+   ]
+  },
+  {
+   "id": "ex-pronomen-es-genauer-7",
+   "lessonSlug": "pronomen-es-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "es eilig haben",
+      "right": "wenig Zeit haben"
+     },
+     {
+      "left": "es gut meinen",
+      "right": "helfen wollen"
+     },
+     {
+      "left": "es schaffen",
+      "right": "Erfolg haben"
+     },
+     {
+      "left": "es satthaben",
+      "right": "genug davon haben"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "es eilig haben – wenig Zeit haben · es gut meinen – helfen wollen · es schaffen – Erfolg haben · es satthaben – genug davon haben",
+   "erklaerung": [
+    {
+     "fa": "در این ترکیب‌ها es همیشه می‌ماند.",
+     "en": "In these phrases es always stays."
+    }
+   ]
+  },
+  {
+   "id": "ex-pronomen-es-genauer-8",
+   "lessonSlug": "pronomen-es-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: به نظرم اشتباه است که الان تسلیم شویم)",
+   "promptEN": "Form a correct sentence. (Meaning: I think it is wrong to give up now)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "aufzugeben",
+     "es",
+     "Ich",
+     "jetzt",
+     "falsch",
+     "halte",
+     "für"
+    ],
+    "correctSentence": "Ich halte es für falsch, jetzt aufzugeben."
+   },
+   "explanationAfterAnswerDE": "Ich halte es für falsch, jetzt aufzugeben.",
+   "erklaerung": [
+    {
+     "de": "Ich halte es für falsch, jetzt aufzugeben.",
+     "fa": "به نظرم اشتباه است که الان تسلیم شویم.",
+     "en": "I think it is wrong to give up now."
     }
    ]
   }

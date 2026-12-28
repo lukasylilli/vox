@@ -1392,8 +1392,7 @@
    "titleFA": "حرف‌اضافه با Genitiv",
    "titleEN": "Prepositions with the Genitive",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "praepositionen",
    "parentSlug": null,
@@ -1458,6 +1457,69 @@
        "en": "In conversation you often hear the dative instead."
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Welche Form kommt danach?",
+     "headingFA": "بعدش چه شکلی می‌آید؟",
+     "headingEN": "Which form follows?",
+     "bodyDE": "Vor maskulinen und neutralen Nomen steht des und das Nomen bekommt -s oder -es. Vor femininen Nomen und im Plural steht der.",
+     "teile": [
+      {
+       "fa": "مذکر و خنثی des و -s، مؤنث و جمع der:",
+       "en": "Masculine and neuter: des and -s; feminine and plural: der:"
+      },
+      {
+       "de": "**Während des Kurses** ist mein Handy aus.",
+       "fa": "در طول کلاس موبایلم خاموش است.",
+       "en": "My phone is off during the course."
+      },
+      {
+       "de": "**Trotz der Kälte** spielen die Kinder draußen.",
+       "fa": "با وجود سرما بچه‌ها بیرون بازی می‌کنند.",
+       "en": "The children are playing outside despite the cold."
+      },
+      {
+       "de": "Trotz des Kälte spielen die Kinder draußen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Im Gespräch und mit Pronomen",
+     "headingFA": "در گفت‌وگو و با ضمیر",
+     "headingEN": "In conversation and with pronouns",
+     "bodyDE": "Nach wegen hört man im Gespräch oft den Dativ. In der Prüfung schreibt man besser den Genitiv. Mit Pronomen heißt es meinetwegen, deinetwegen.",
+     "teile": [
+      {
+       "fa": "در گفت‌وگو:",
+       "en": "In conversation:"
+      },
+      {
+       "de": "**Wegen dem Regen** bleiben wir hier.",
+       "fa": "به خاطر باران همین‌جا می‌مانیم.",
+       "en": "We are staying here because of the rain.",
+       "analyse": [
+        {
+         "de": "dem Regen",
+         "fa": "فقط در گفت‌وگو",
+         "en": "only in conversation"
+        }
+       ]
+      },
+      {
+       "fa": "با ضمیر یک کلمه می‌شود:",
+       "en": "With a pronoun it becomes one word:"
+      },
+      {
+       "de": "Ich bin nur **deinetwegen** gekommen.",
+       "fa": "فقط به خاطر تو آمده‌ام.",
+       "en": "I only came because of you."
+      }
+     ]
     }
    ],
    "examples": [
@@ -1498,15 +1560,62 @@
      "meaningEN": "The task must be finished within a week."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "wegen mit allen Artikeln",
+     "titleFA": "wegen با همه‌ی آرتیکل‌ها",
+     "titleEN": "wegen with all articles",
+     "style": "simple",
+     "columns": [
+      "bestimmt",
+      "unbestimmt"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin",
+       "cells": [
+        "wegen des Regens",
+        "wegen eines Fehlers"
+       ]
+      },
+      {
+       "rowLabel": "neutrum",
+       "cells": [
+        "wegen des Wetters",
+        "wegen eines Kindes"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "wegen der Kälte",
+        "wegen einer Krankheit"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "wegen der Kinder",
+        "wegen vieler Fehler"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "praepositionen-genitiv-genauer",
     "genitiv"
    ],
    "exerciseSlugs": [
     "ex-genpraep-1",
     "ex-genpraep-2",
     "ex-genpraep-3",
-    "ex-genpraep-4"
+    "ex-genpraep-4",
+    "ex-praepositionen-genitiv-5",
+    "ex-praepositionen-genitiv-6",
+    "ex-praepositionen-genitiv-7",
+    "ex-praepositionen-genitiv-8"
    ]
   },
   {
@@ -7492,6 +7601,233 @@
     "ex-nageh-9",
     "ex-nageh-10"
    ]
+  },
+  {
+   "id": "praepositionen-genitiv-genauer",
+   "slug": "praepositionen-genitiv-genauer",
+   "titleDE": "aufgrund, mithilfe, anhand, oberhalb: Genitiv in der Schriftsprache",
+   "titleFA": "حرف‌های اضافه‌ی نوشتاری با Genitiv: aufgrund، mithilfe، anhand",
+   "titleEN": "Genitive prepositions in writing: aufgrund, mithilfe, anhand",
+   "levels": [
+    "B2"
+   ],
+   "category": "praepositionen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Für Briefe, Berichte und Zeitungen",
+     "headingFA": "برای نامه، گزارش و روزنامه",
+     "headingEN": "For letters, reports and newspapers",
+     "bodyDE": "Diese Präpositionen findet man vor allem in geschriebenen Texten. Sie machen einen Satz kurz und sachlich.",
+     "teile": [
+      {
+       "fa": "در متن رسمی زیاد دیده می‌شوند:",
+       "en": "You often see these in formal texts:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "aufgrund · infolge",
+         "fa": "به علتِ، در اثرِ",
+         "en": "because of, as a result of"
+        },
+        {
+         "de": "mithilfe",
+         "fa": "به کمکِ",
+         "en": "with the help of"
+        },
+        {
+         "de": "anhand",
+         "fa": "بر اساسِ، از روی",
+         "en": "on the basis of"
+        },
+        {
+         "de": "anstelle",
+         "fa": "به‌جای",
+         "en": "in place of"
+        },
+        {
+         "de": "zugunsten",
+         "fa": "به نفعِ",
+         "en": "in favour of"
+        },
+        {
+         "de": "bezüglich",
+         "fa": "در موردِ",
+         "en": "concerning"
+        }
+       ]
+      },
+      {
+       "de": "**Aufgrund des Streiks** fahren heute keine Züge.",
+       "fa": "به علت اعتصاب امروز قطاری حرکت نمی‌کند.",
+       "en": "No trains are running today because of the strike."
+      },
+      {
+       "de": "**Anhand des Fotos** hat sie ihn erkannt.",
+       "fa": "از روی عکس او را شناخت.",
+       "en": "She recognised him from the photo."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Ort: oberhalb, unterhalb, jenseits",
+     "headingFA": "مکان: oberhalb، unterhalb، jenseits",
+     "headingEN": "Place: oberhalb, unterhalb, jenseits",
+     "bodyDE": "Auch einige Ortspräpositionen stehen mit Genitiv. oberhalb heißt weiter oben, unterhalb weiter unten, jenseits auf der anderen Seite.",
+     "teile": [
+      {
+       "fa": "این‌ها هم Genitiv می‌خواهند:",
+       "en": "These take the genitive too:"
+      },
+      {
+       "de": "**Oberhalb des Dorfes** liegt eine Burg.",
+       "fa": "بالای روستا قلعه‌ای هست.",
+       "en": "There is a castle above the village."
+      },
+      {
+       "de": "**Jenseits der Grenze** ist das Benzin billiger.",
+       "fa": "آن طرف مرز بنزین ارزان‌تر است.",
+       "en": "Petrol is cheaper on the other side of the border."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Ohne Artikel: von oder Dativ",
+     "headingFA": "بدون آرتیکل: von یا Dativ",
+     "headingEN": "No article: von or dative",
+     "bodyDE": "Sieht man den Genitiv nicht, hilft man sich: Nach innerhalb, anstelle und mithilfe steht meistens von + Dativ. Nach wegen und trotz steht im Plural einfach der Dativ.",
+     "teile": [
+      {
+       "fa": "اگر آرتیکل یا صفتی نباشد، Genitiv دیده نمی‌شود؛ پس:",
+       "en": "With no article or adjective the genitive cannot be seen, so:"
+      },
+      {
+       "de": "**Innerhalb von** zwei Stunden war alles fertig.",
+       "fa": "ظرف دو ساعت همه چیز آماده بود.",
+       "en": "Everything was finished within two hours."
+      },
+      {
+       "de": "**Wegen Bauarbeiten** ist die Straße gesperrt.",
+       "fa": "به علت کار ساختمانی خیابان بسته است.",
+       "en": "The road is closed because of building work."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Infolge des Sturms fiel der Strom aus.",
+     "meaningFA": "در اثر توفان برق قطع شد.",
+     "meaningEN": "The power failed as a result of the storm."
+    },
+    {
+     "id": "ex-2",
+     "german": "Das Konzert findet zugunsten kranker Kinder statt.",
+     "meaningFA": "این کنسرت به نفع کودکان بیمار برگزار می‌شود.",
+     "meaningEN": "The concert is in aid of sick children."
+    },
+    {
+     "id": "ex-3",
+     "german": "Bezüglich Ihrer Anfrage melden wir uns morgen.",
+     "meaningFA": "در مورد درخواستتان فردا خبر می‌دهیم.",
+     "meaningEN": "We will contact you tomorrow concerning your enquiry."
+    },
+    {
+     "id": "ex-4",
+     "german": "Unterhalb der Brücke kann man baden.",
+     "meaningFA": "پایین‌تر از پل می‌شود آب‌تنی کرد.",
+     "meaningEN": "You can swim below the bridge."
+    },
+    {
+     "id": "ex-5",
+     "german": "Innerhalb von drei Tagen bekommen Sie eine Antwort.",
+     "meaningFA": "ظرف سه روز جواب می‌گیرید.",
+     "meaningEN": "You will get an answer within three days."
+    },
+    {
+     "id": "ex-6",
+     "german": "Mithilfe der Nachbarn löschten sie das Feuer.",
+     "meaningFA": "به کمک همسایه‌ها آتش را خاموش کردند.",
+     "meaningEN": "They put out the fire with the neighbours’ help."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Bedeutung und Beispiel",
+     "titleFA": "معنی و مثال",
+     "titleEN": "Meaning and example",
+     "style": "simple",
+     "columns": [
+      "einfacher gesagt",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "aufgrund",
+       "cells": [
+        "wegen",
+        "aufgrund der Hitze"
+       ]
+      },
+      {
+       "rowLabel": "mithilfe",
+       "cells": [
+        "mit",
+        "mithilfe eines Seils"
+       ]
+      },
+      {
+       "rowLabel": "anstelle",
+       "cells": [
+        "statt",
+        "anstelle des Chefs"
+       ]
+      },
+      {
+       "rowLabel": "bezüglich",
+       "cells": [
+        "über, zu",
+        "bezüglich Ihrer Frage"
+       ]
+      },
+      {
+       "rowLabel": "infolge",
+       "cells": [
+        "als Folge von",
+        "infolge eines Unfalls"
+       ]
+      },
+      {
+       "rowLabel": "unterhalb",
+       "cells": [
+        "weiter unten als",
+        "unterhalb der Kirche"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "praepositionen-genitiv",
+    "genitiv-genauer",
+    "praepositionen-statt-nebensatz"
+   ],
+   "exerciseSlugs": [
+    "ex-praepositionen-genitiv-genauer-1",
+    "ex-praepositionen-genitiv-genauer-2",
+    "ex-praepositionen-genitiv-genauer-3",
+    "ex-praepositionen-genitiv-genauer-4",
+    "ex-praepositionen-genitiv-genauer-5",
+    "ex-praepositionen-genitiv-genauer-6",
+    "ex-praepositionen-genitiv-genauer-7",
+    "ex-praepositionen-genitiv-genauer-8"
+   ]
   }
  ],
  "exercises": [
@@ -8781,6 +9117,106 @@
     {
      "fa": "«innerhalb» + Genitiv یک بازهٔ زمانی را نشان می‌دهد.",
      "en": "'innerhalb' + genitive indicates a time frame."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-5",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "multipleChoice",
+   "promptDE": "Während ___ darf man nicht sprechen.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: در طول امتحان نباید حرف زد)",
+   "promptEN": "Which option is correct? (Meaning: You are not allowed to talk during the exam)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die Prüfung",
+     "den Prüfung",
+     "der Prüfung",
+     "des Prüfung"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Während der Prüfung darf man nicht sprechen.",
+   "erklaerung": [
+    {
+     "de": "Während der Prüfung darf man nicht sprechen.",
+     "fa": "در طول امتحان نباید حرف زد.",
+     "en": "You are not allowed to talk during the exam."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-6",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: به خاطر یک تصادف اتوبوس دیر رسید)",
+   "promptEN": "Complete with the correct form. (Meaning: The bus was late because of an accident)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wegen ___ Unfalls kam der Bus zu spät.",
+    "correctAnswer": "eines",
+    "alternatives": [
+     "einem",
+     "einer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wegen eines Unfalls kam der Bus zu spät.",
+   "erklaerung": [
+    {
+     "de": "Wegen eines Unfalls kam der Bus zu spät.",
+     "fa": "به خاطر یک تصادف اتوبوس دیر رسید.",
+     "en": "The bus was late because of an accident."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-7",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Präposition.",
+   "promptFA": "حرف اضافه‌ی درست را کامل کن. (معنی: امروز به‌جای سوپ سالاد می‌گیرم)",
+   "promptEN": "Complete with the correct preposition. (Meaning: I’ll have a salad instead of soup today)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ einer Suppe nehme ich heute einen Salat.",
+    "correctAnswer": "Statt",
+    "alternatives": [
+     "Trotz",
+     "Während"
+    ]
+   },
+   "explanationAfterAnswerDE": "Statt einer Suppe nehme ich heute einen Salat.",
+   "erklaerung": [
+    {
+     "de": "Statt einer Suppe nehme ich heute einen Salat.",
+     "fa": "امروز به‌جای سوپ سالاد می‌گیرم.",
+     "en": "I’ll have a salad instead of soup today."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-8",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Lärm ist groß, aber ich schlafe gut.",
+    "instructionDE": "Beginne mit 'Trotz' und benutze den Genitiv. Schreib den ganzen Satz.",
+    "instructionFA": "با «Trotz» شروع کن و Genitiv به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Trotz' and use the genitive. Write the whole sentence.",
+    "correctAnswer": "Trotz des Lärms schlafe ich gut."
+   },
+   "explanationAfterAnswerDE": "Trotz des Lärms schlafe ich gut.",
+   "erklaerung": [
+    {
+     "de": "Trotz des Lärms schlafe ich gut.",
+     "fa": "با وجود سروصدا خوب می‌خوابم.",
+     "en": "I sleep well despite the noise."
     }
    ]
   },
@@ -13440,6 +13876,222 @@
        "en": "with the accusative"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-genauer-1",
+   "lessonSlug": "praepositionen-genitiv-genauer",
+   "type": "multipleChoice",
+   "promptDE": "___ des schlechten Wetters wurde das Spiel abgesagt.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: به علت هوای بد بازی لغو شد)",
+   "promptEN": "Which option is correct? (Meaning: The match was cancelled because of the bad weather)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Mithilfe",
+     "Aufgrund",
+     "Anhand",
+     "Zugunsten"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Aufgrund des schlechten Wetters wurde das Spiel abgesagt.",
+   "erklaerung": [
+    {
+     "de": "Aufgrund des schlechten Wetters wurde das Spiel abgesagt.",
+     "fa": "به علت هوای بد بازی لغو شد.",
+     "en": "The match was cancelled because of the bad weather."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-genauer-2",
+   "lessonSlug": "praepositionen-genitiv-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Man kann das Alter eines Pferdes ___ der Zähne bestimmen.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: سن اسب را می‌شود از روی دندان‌ها فهمید)",
+   "promptEN": "Which option is correct? (Meaning: You can tell a horse’s age from its teeth)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "infolge",
+     "trotz",
+     "anhand",
+     "statt"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Man kann das Alter eines Pferdes anhand der Zähne bestimmen.",
+   "erklaerung": [
+    {
+     "de": "Man kann das Alter eines Pferdes anhand der Zähne bestimmen.",
+     "fa": "سن اسب را می‌شود از روی دندان‌ها فهمید.",
+     "en": "You can tell a horse’s age from its teeth."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-genauer-3",
+   "lessonSlug": "praepositionen-genitiv-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: هتل بالای دریاچه قرار دارد)",
+   "promptEN": "Complete with the correct form. (Meaning: The hotel is above the lake)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Hotel liegt oberhalb ___ Sees.",
+    "correctAnswer": "des",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Hotel liegt oberhalb des Sees.",
+   "erklaerung": [
+    {
+     "de": "Das Hotel liegt oberhalb des Sees.",
+     "fa": "هتل بالای دریاچه قرار دارد.",
+     "en": "The hotel is above the lake."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-genauer-4",
+   "lessonSlug": "praepositionen-genitiv-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Präposition.",
+   "promptFA": "حرف اضافه‌ی درست را کامل کن. (معنی: ظرف پنج دقیقه پزشک رسید)",
+   "promptEN": "Complete with the correct preposition. (Meaning: The doctor was there within five minutes)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Innerhalb ___ fünf Minuten war der Arzt da.",
+    "correctAnswer": "von",
+    "alternatives": [
+     "mit",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "Innerhalb von fünf Minuten war der Arzt da.",
+   "erklaerung": [
+    {
+     "de": "Innerhalb von fünf Minuten war der Arzt da.",
+     "fa": "ظرف پنج دقیقه پزشک رسید.",
+     "en": "The doctor was there within five minutes."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-genauer-5",
+   "lessonSlug": "praepositionen-genitiv-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Präposition.",
+   "promptFA": "حرف اضافه‌ی درست را کامل کن. (معنی: به نفع خانواده‌های فقیر پول جمع می‌کنند)",
+   "promptEN": "Complete with the correct preposition. (Meaning: Money is being collected in aid of poor families)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Man sammelt Geld ___ armer Familien.",
+    "correctAnswer": "zugunsten",
+    "alternatives": [
+     "anhand",
+     "infolge"
+    ]
+   },
+   "explanationAfterAnswerDE": "Man sammelt Geld zugunsten armer Familien.",
+   "erklaerung": [
+    {
+     "de": "Man sammelt Geld zugunsten armer Familien.",
+     "fa": "به نفع خانواده‌های فقیر پول جمع می‌کنند.",
+     "en": "Money is being collected in aid of poor families."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-genauer-6",
+   "lessonSlug": "praepositionen-genitiv-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mit einem Video repariert er das Rad.",
+    "instructionDE": "Ersetze 'Mit' durch 'Mithilfe'. Achte auf den Kasus. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای «Mit» از «Mithilfe» استفاده کن. به حالت اسم دقت کن. کل جمله را بنویس.",
+    "instructionEN": "Replace 'Mit' with 'Mithilfe'. Watch the case. Write the whole sentence.",
+    "correctAnswer": "Mithilfe eines Videos repariert er das Rad."
+   },
+   "explanationAfterAnswerDE": "Mithilfe eines Videos repariert er das Rad.",
+   "erklaerung": [
+    {
+     "de": "Mithilfe eines Videos repariert er das Rad.",
+     "fa": "به کمک یک ویدئو دوچرخه را تعمیر می‌کند.",
+     "en": "He is repairing the bike with the help of a video."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-genauer-7",
+   "lessonSlug": "praepositionen-genitiv-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "aufgrund",
+      "right": "wegen"
+     },
+     {
+      "left": "mithilfe",
+      "right": "mit"
+     },
+     {
+      "left": "anstelle",
+      "right": "statt"
+     },
+     {
+      "left": "jenseits",
+      "right": "auf der anderen Seite"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "aufgrund – wegen · mithilfe – mit · anstelle – statt · jenseits – auf der anderen Seite",
+   "erklaerung": [
+    {
+     "fa": "سمت راست همان معنی به زبان ساده‌تر است.",
+     "en": "The right side says the same in simpler words."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-genauer-8",
+   "lessonSlug": "praepositionen-genitiv-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: آن طرف مرز قیمت‌ها پایین‌تر است)",
+   "promptEN": "Form a correct sentence. (Meaning: Prices are lower on the other side of the border)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sind",
+     "die",
+     "der",
+     "Preise",
+     "niedriger",
+     "Jenseits",
+     "Grenze"
+    ],
+    "correctSentence": "Jenseits der Grenze sind die Preise niedriger."
+   },
+   "explanationAfterAnswerDE": "Jenseits der Grenze sind die Preise niedriger.",
+   "erklaerung": [
+    {
+     "de": "Jenseits der Grenze sind die Preise niedriger.",
+     "fa": "آن طرف مرز قیمت‌ها پایین‌تر است.",
+     "en": "Prices are lower on the other side of the border."
     }
    ]
   }

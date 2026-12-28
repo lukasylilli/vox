@@ -20,8 +20,7 @@
    "titleFA": "کونیونکتیو II — زمان حال",
    "titleEN": "Konjunktiv II – Present",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "konjunktiv",
    "parentSlug": null,
@@ -79,6 +78,116 @@
        "de": "Ich **hätte** gern mehr Zeit.",
        "fa": "کاش وقت بیشتری داشتم.",
        "en": "I'd like to have more time."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wofür braucht man ihn?",
+     "headingFA": "به چه درد می‌خورد؟",
+     "headingEN": "What is it used for?",
+     "bodyDE": "Der Konjunktiv II hilft bei höflichen Bitten, bei Rat und Vorschlägen und wenn man sich etwas nur vorstellt.",
+     "teile": [
+      {
+       "fa": "سه کاربرد روزمره:",
+       "en": "Three everyday uses:"
+      },
+      {
+       "de": "**Könnten** Sie mir kurz helfen?",
+       "fa": "ممکن است یک لحظه کمکم کنید؟",
+       "en": "Could you help me for a moment?",
+       "analyse": [
+        {
+         "de": "könnten",
+         "fa": "درخواست مؤدبانه",
+         "en": "polite request"
+        }
+       ]
+      },
+      {
+       "de": "An deiner Stelle **würde** ich zum Arzt **gehen**.",
+       "fa": "من جای تو بودم، پیش دکتر می‌رفتم.",
+       "en": "If I were you, I would go to the doctor.",
+       "analyse": [
+        {
+         "de": "würde",
+         "fa": "نصیحت",
+         "en": "advice"
+        }
+       ]
+      },
+      {
+       "de": "Ohne Auto **wäre** das schwierig.",
+       "fa": "بدون ماشین این کار سخت می‌شد.",
+       "en": "Without a car that would be difficult.",
+       "analyse": [
+        {
+         "de": "wäre",
+         "fa": "تصور",
+         "en": "imagining"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Aus dem Präteritum gemacht",
+     "headingFA": "از Präteritum ساخته می‌شود",
+     "headingEN": "Made from the past tense",
+     "bodyDE": "Die eigenen Formen kommen vom Präteritum, meist mit Umlaut: war – wäre, hatte – hätte. Nur sollte und wollte haben keinen Umlaut. Ein Umlaut ändert also die Bedeutung.",
+     "teile": [
+      {
+       "fa": "به Präteritum معمولاً فقط Umlaut اضافه می‌شود:",
+       "en": "You usually just add an umlaut to the past form:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "war · wäre",
+         "fa": "بودن",
+         "en": "to be"
+        },
+        {
+         "de": "hatte · hätte",
+         "fa": "داشتن",
+         "en": "to have"
+        },
+        {
+         "de": "konnte · könnte",
+         "fa": "توانستن",
+         "en": "can"
+        },
+        {
+         "de": "wurde · würde",
+         "fa": "فعل کمکی",
+         "en": "auxiliary"
+        }
+       ]
+      },
+      {
+       "de": "Das **war** schön.",
+       "fa": "قشنگ بود.",
+       "en": "That was nice.",
+       "analyse": [
+        {
+         "de": "war",
+         "fa": "واقعاً بود",
+         "en": "it really was"
+        }
+       ]
+      },
+      {
+       "de": "Das **wäre** schön.",
+       "fa": "چه خوب می‌شد.",
+       "en": "That would be nice.",
+       "analyse": [
+        {
+         "de": "wäre",
+         "fa": "هنوز نیست",
+         "en": "it is not so yet"
+        }
+       ]
       }
      ]
     }
@@ -207,6 +316,7 @@
     }
    ],
    "relatedSlugs": [
+    "konjunktiv-2-formen",
     "konjunktiv-2-vergangenheit",
     "hoeflichkeit-konjunktiv"
    ],
@@ -214,7 +324,11 @@
     "ex-k2geg-1",
     "ex-k2geg-2",
     "ex-k2geg-3",
-    "ex-k2geg-4"
+    "ex-k2geg-4",
+    "ex-konjunktiv-2-gegenwart-5",
+    "ex-konjunktiv-2-gegenwart-6",
+    "ex-konjunktiv-2-gegenwart-7",
+    "ex-konjunktiv-2-gegenwart-8"
    ]
   },
   {
@@ -554,8 +668,7 @@
    "titleFA": "جملات آرزویی",
    "titleEN": "Wish Sentences",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "konjunktiv",
    "parentSlug": null,
@@ -593,6 +706,70 @@
        "de": "**Ich wünschte**, du **wärst** hier.",
        "fa": "کاش اینجا بودی.",
        "en": "I wish you were here."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Wunsch ist das Gegenteil",
+     "headingFA": "آرزو برعکس واقعیت است",
+     "headingEN": "The wish is the opposite",
+     "bodyDE": "Man denkt an die Realität und wünscht sich das Gegenteil. Aus einem Satz ohne nicht wird oft ein Wunsch mit nicht, und umgekehrt.",
+     "teile": [
+      {
+       "fa": "واقعیت:",
+       "en": "Reality:"
+      },
+      {
+       "de": "Ich habe kein Geld.",
+       "fa": "پول ندارم.",
+       "en": "I have no money."
+      },
+      {
+       "fa": "آرزو:",
+       "en": "The wish:"
+      },
+      {
+       "de": "**Hätte** ich **nur** mehr Geld!",
+       "fa": "کاش پول بیشتری داشتم!",
+       "en": "If only I had more money!"
+      },
+      {
+       "fa": "واقعیت بدون nicht، آرزو با nicht:",
+       "en": "Reality without nicht, the wish with nicht:"
+      },
+      {
+       "de": "Es ist so kalt.",
+       "fa": "خیلی سرد است.",
+       "en": "It is so cold."
+      },
+      {
+       "de": "Wenn es **nur nicht** so kalt **wäre**!",
+       "fa": "کاش این‌قدر سرد نبود!",
+       "en": "If only it weren’t so cold!"
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "nur, doch, bloß",
+     "headingFA": "nur، doch، bloß",
+     "headingEN": "nur, doch, bloß",
+     "bodyDE": "Diese kleinen Wörter machen aus dem wenn-Satz einen Wunsch. Alle drei bedeuten hier dasselbe, doch nur ist besonders stark.",
+     "teile": [
+      {
+       "fa": "یکی از این سه همیشه لازم است؛ اینجا معنی‌شان یکی است:",
+       "en": "One of the three is always needed; here they mean the same:"
+      },
+      {
+       "de": "Wenn er **bloß** hier wäre!",
+       "fa": "کاش او اینجا بود!",
+       "en": "If only he were here!"
+      },
+      {
+       "de": "Wenn sie **doch nur** anrufen würde!",
+       "fa": "ای کاش زنگ می‌زد!",
+       "en": "If only she would call!"
       }
      ]
     }
@@ -635,8 +812,44 @@
      "meaningEN": "If only he would listen!"
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Realität und Wunsch",
+     "titleFA": "واقعیت و آرزو",
+     "titleEN": "Reality and wish",
+     "style": "simple",
+     "columns": [
+      "Wunsch mit wenn",
+      "Wunsch ohne wenn"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Ich bin nicht reich.",
+       "cells": [
+        "Wenn ich nur reich wäre!",
+        "Wäre ich nur reich!"
+       ]
+      },
+      {
+       "rowLabel": "Ich habe kein Auto.",
+       "cells": [
+        "Wenn ich nur ein Auto hätte!",
+        "Hätte ich nur ein Auto!"
+       ]
+      },
+      {
+       "rowLabel": "Ich kann nicht schwimmen.",
+       "cells": [
+        "Wenn ich nur schwimmen könnte!",
+        "Könnte ich nur schwimmen!"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "wunschsaetze-genauer",
     "konjunktiv-2-gegenwart",
     "irreale-bedingungssaetze"
    ],
@@ -644,7 +857,11 @@
     "ex-wunsch-1",
     "ex-wunsch-2",
     "ex-wunsch-3",
-    "ex-wunsch-4"
+    "ex-wunsch-4",
+    "ex-wunschsaetze-5",
+    "ex-wunschsaetze-6",
+    "ex-wunschsaetze-7",
+    "ex-wunschsaetze-8"
    ]
   },
   {
@@ -654,8 +871,7 @@
    "titleFA": "جملات شرطی غیرواقعی",
    "titleEN": "Unreal Conditional Sentences",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "konjunktiv",
    "parentSlug": null,
@@ -698,6 +914,72 @@
          "en": "but I had no time"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Möglich oder nur gedacht?",
+     "headingFA": "ممکن یا فقط خیال؟",
+     "headingEN": "Possible or only imagined?",
+     "bodyDE": "Mit dem Indikativ ist die Bedingung möglich. Mit dem Konjunktiv II ist sie nicht real oder sehr unwahrscheinlich.",
+     "teile": [
+      {
+       "fa": "شکل فعل نشان می‌دهد شرط واقعاً ممکن است یا نه:",
+       "en": "The verb form shows whether the condition is really possible:"
+      },
+      {
+       "de": "Wenn ich Zeit **habe**, **komme** ich.",
+       "fa": "اگر وقت داشته باشم، می‌آیم.",
+       "en": "If I have time, I will come.",
+       "analyse": [
+        {
+         "de": "habe, komme",
+         "fa": "ممکن است",
+         "en": "it is possible"
+        }
+       ]
+      },
+      {
+       "de": "Wenn ich Zeit **hätte**, **würde** ich **kommen**.",
+       "fa": "اگر وقت داشتم، می‌آمدم.",
+       "en": "If I had time, I would come.",
+       "analyse": [
+        {
+         "de": "hätte, würde",
+         "fa": "وقت ندارم",
+         "en": "I have no time"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Die Reihenfolge ist frei",
+     "headingFA": "ترتیب آزاد است",
+     "headingEN": "The order is free",
+     "bodyDE": "Der wenn-Satz kann vorn oder hinten stehen. Steht er vorn, beginnt der Hauptsatz mit dem Verb.",
+     "teile": [
+      {
+       "fa": "اگر wenn اول بیاید، جمله‌ی اصلی با فعل شروع می‌شود:",
+       "en": "If wenn comes first, the main clause starts with its verb:"
+      },
+      {
+       "de": "Ich **würde** mitkommen, wenn ich nicht arbeiten müsste.",
+       "fa": "اگر مجبور نبودم کار کنم، همراهتان می‌آمدم.",
+       "en": "I would come along if I didn’t have to work."
+      },
+      {
+       "de": "Wenn ich nicht arbeiten müsste, **würde** ich mitkommen.",
+       "fa": "اگر مجبور نبودم کار کنم، همراهتان می‌آمدم.",
+       "en": "If I didn’t have to work, I would come along."
+      },
+      {
+       "de": "Wenn ich nicht arbeiten müsste, ich würde mitkommen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -771,6 +1053,7 @@
     }
    ],
    "relatedSlugs": [
+    "irreale-bedingung-genauer",
     "konjunktiv-2-gegenwart",
     "konjunktiv-2-vergangenheit",
     "wunschsaetze"
@@ -779,7 +1062,11 @@
     "ex-irrbed-1",
     "ex-irrbed-2",
     "ex-irrbed-3",
-    "ex-irrbed-4"
+    "ex-irrbed-4",
+    "ex-irreale-bedingungssaetze-5",
+    "ex-irreale-bedingungssaetze-6",
+    "ex-irreale-bedingungssaetze-7",
+    "ex-irreale-bedingungssaetze-8"
    ]
   },
   {
@@ -1032,6 +1319,655 @@
     "ex-k1-3",
     "ex-k1-4"
    ]
+  },
+  {
+   "id": "konjunktiv-2-formen",
+   "slug": "konjunktiv-2-formen",
+   "titleDE": "käme, ginge, wüsste, bräuchte: Konjunktiv II ohne würde",
+   "titleFA": "Konjunktiv II بدون würde: käme، ginge، wüsste",
+   "titleEN": "Konjunktiv II without würde: käme, ginge, wüsste",
+   "levels": [
+    "B2"
+   ],
+   "category": "konjunktiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "So entsteht die Form",
+     "headingFA": "این شکل چطور ساخته می‌شود",
+     "headingEN": "How the form is made",
+     "bodyDE": "Man nimmt das Präteritum, setzt einen Umlaut (bei a, o, u) und die Endung -e: kam – käme. Ohne a, o, u kommt nur -e dazu: ging – ginge.",
+     "teile": [
+      {
+       "fa": "به Präteritum یک Umlaut و -e اضافه کن. اگر a، o یا u نباشد، فقط -e:",
+       "en": "Past form + umlaut + e. If there is no a, o or u, just add e:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "kam · käme",
+         "fa": "آمدن",
+         "en": "to come"
+        },
+        {
+         "de": "gab · gäbe",
+         "fa": "دادن",
+         "en": "to give"
+        },
+        {
+         "de": "fand · fände",
+         "fa": "پیدا کردن، به نظر رسیدن",
+         "en": "to find"
+        },
+        {
+         "de": "ging · ginge",
+         "fa": "رفتن، شدن",
+         "en": "to go"
+        },
+        {
+         "de": "blieb · bliebe",
+         "fa": "ماندن",
+         "en": "to stay"
+        },
+        {
+         "de": "ließ · ließe",
+         "fa": "گذاشتن",
+         "en": "to let"
+        }
+       ]
+      },
+      {
+       "de": "Wenn er **käme**, wäre ich froh.",
+       "fa": "اگر می‌آمد، خوشحال می‌شدم.",
+       "en": "If he came, I would be glad."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Welche Formen hört man wirklich?",
+     "headingFA": "کدام شکل‌ها واقعاً به کار می‌روند؟",
+     "headingEN": "Which forms do people really use?",
+     "bodyDE": "Im Alltag üblich sind käme, ginge, gäbe, wüsste, fände, bliebe, ließe und bräuchte. Bei den meisten anderen Verben klingt die eigene Form alt; dort nimmt man würde.",
+     "teile": [
+      {
+       "fa": "این‌ها در گفت‌وگو عادی‌اند:",
+       "en": "These are normal in conversation:"
+      },
+      {
+       "de": "Ich **wüsste** gern, wo er ist.",
+       "fa": "دلم می‌خواهد بدانم کجاست.",
+       "en": "I would like to know where he is."
+      },
+      {
+       "de": "**Ginge** es auch morgen?",
+       "fa": "فردا هم می‌شود؟",
+       "en": "Would tomorrow work too?"
+      },
+      {
+       "de": "Ich **bräuchte** deine Hilfe.",
+       "fa": "کمکت را لازم دارم.",
+       "en": "I could do with your help."
+      },
+      {
+       "fa": "برای بیشتر فعل‌های دیگر würde بهتر است:",
+       "en": "With most other verbs würde is better:"
+      },
+      {
+       "de": "Ich **würde** dir gern **schreiben**.",
+       "fa": "دوست دارم برایت بنویسم.",
+       "en": "I would like to write to you."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Regelmäßige Verben brauchen würde",
+     "headingFA": "فعل‌های باقاعده würde لازم دارند",
+     "headingEN": "Regular verbs need würde",
+     "bodyDE": "Bei regelmäßigen Verben sieht der Konjunktiv II genauso aus wie das Präteritum: lernte. Damit alles klar ist, sagt man würde lernen.",
+     "teile": [
+      {
+       "fa": "شکل lernte هم گذشته است و هم Konjunktiv II؛ با würde معنی روشن می‌شود:",
+       "en": "The form lernte is both past and Konjunktiv II; würde makes it clear:"
+      },
+      {
+       "de": "Mit mehr Zeit **würde** ich mehr **lernen**.",
+       "fa": "اگر وقت بیشتری داشتم، بیشتر درس می‌خواندم.",
+       "en": "With more time I would study more."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Gäbe es hier einen Park, wäre das Viertel schöner.",
+     "meaningFA": "اگر اینجا پارک بود، محله قشنگ‌تر می‌شد.",
+     "meaningEN": "If there were a park here, the area would be nicer."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich wüsste gern, was sie denkt.",
+     "meaningFA": "دوست دارم بدانم او چه فکری می‌کند.",
+     "meaningEN": "I would like to know what she is thinking."
+    },
+    {
+     "id": "ex-3",
+     "german": "Das käme für mich nicht infrage.",
+     "meaningFA": "این برای من اصلاً مطرح نیست.",
+     "meaningEN": "That would be out of the question for me."
+    },
+    {
+     "id": "ex-4",
+     "german": "Am Montag ginge es besser.",
+     "meaningFA": "دوشنبه بهتر می‌شد.",
+     "meaningEN": "Monday would be better."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich bräuchte dringend Urlaub.",
+     "meaningFA": "خیلی به مرخصی احتیاج دارم.",
+     "meaningEN": "I could really do with a holiday."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ohne dich bliebe ich nicht hier.",
+     "meaningFA": "بدون تو اینجا نمی‌ماندم.",
+     "meaningEN": "Without you I would not stay here."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die wichtigsten Formen",
+     "titleFA": "مهم‌ترین شکل‌ها",
+     "titleEN": "The most important forms",
+     "style": "simple",
+     "columns": [
+      "Präteritum",
+      "ich / er",
+      "wir"
+     ],
+     "rows": [
+      {
+       "rowLabel": "kommen",
+       "cells": [
+        "kam",
+        "käme",
+        "kämen"
+       ]
+      },
+      {
+       "rowLabel": "gehen",
+       "cells": [
+        "ging",
+        "ginge",
+        "gingen"
+       ]
+      },
+      {
+       "rowLabel": "geben",
+       "cells": [
+        "gab",
+        "gäbe",
+        "gäben"
+       ]
+      },
+      {
+       "rowLabel": "wissen",
+       "cells": [
+        "wusste",
+        "wüsste",
+        "wüssten"
+       ]
+      },
+      {
+       "rowLabel": "finden",
+       "cells": [
+        "fand",
+        "fände",
+        "fänden"
+       ]
+      },
+      {
+       "rowLabel": "bleiben",
+       "cells": [
+        "blieb",
+        "bliebe",
+        "blieben"
+       ]
+      },
+      {
+       "rowLabel": "lassen",
+       "cells": [
+        "ließ",
+        "ließe",
+        "ließen"
+       ]
+      },
+      {
+       "rowLabel": "brauchen",
+       "cells": [
+        "brauchte",
+        "bräuchte",
+        "bräuchten"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "konjunktiv-2-gegenwart",
+    "praeteritum-unregelmaessig"
+   ],
+   "exerciseSlugs": [
+    "ex-konjunktiv-2-formen-1",
+    "ex-konjunktiv-2-formen-2",
+    "ex-konjunktiv-2-formen-3",
+    "ex-konjunktiv-2-formen-4",
+    "ex-konjunktiv-2-formen-5",
+    "ex-konjunktiv-2-formen-6",
+    "ex-konjunktiv-2-formen-7",
+    "ex-konjunktiv-2-formen-8"
+   ]
+  },
+  {
+   "id": "wunschsaetze-genauer",
+   "slug": "wunschsaetze-genauer",
+   "titleDE": "Hätte ich nur gefragt!: Wünsche über die Vergangenheit",
+   "titleFA": "آرزو درباره‌ی گذشته: hätte و wäre + Partizip II",
+   "titleEN": "Wishes about the past: hätte and wäre + Partizip II",
+   "levels": [
+    "B2"
+   ],
+   "category": "konjunktiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Es ist zu spät",
+     "headingFA": "دیگر دیر شده است",
+     "headingEN": "It is too late",
+     "bodyDE": "Für Dinge, die man nicht mehr ändern kann, nimmt man hätte oder wäre + Partizip II. Das Partizip steht am Ende, im wenn-Satz steht danach noch hätte oder wäre.",
+     "teile": [
+      {
+       "fa": "برای چیزی که دیگر نمی‌شود عوضش کرد:",
+       "en": "For something that can no longer be changed:"
+      },
+      {
+       "de": "**Hätte** ich **nur gefragt**!",
+       "fa": "کاش پرسیده بودم!",
+       "en": "If only I had asked!"
+      },
+      {
+       "de": "**Wäre** ich **bloß** zu Hause **geblieben**!",
+       "fa": "کاش در خانه مانده بودم!",
+       "en": "If only I had stayed at home!"
+      },
+      {
+       "de": "Wenn ich **doch** früher **aufgestanden wäre**!",
+       "fa": "کاش زودتر بیدار شده بودم!",
+       "en": "If only I had got up earlier!"
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Heute oder damals?",
+     "headingFA": "الان یا آن موقع؟",
+     "headingEN": "Now or then?",
+     "bodyDE": "Eine Form ohne Partizip II (wäre, hätte) spricht über jetzt. Mit Partizip II spricht der Wunsch über früher.",
+     "teile": [
+      {
+       "fa": "فرقشان فقط Partizip II است:",
+       "en": "The only difference is the Partizip II:"
+      },
+      {
+       "de": "**Hätte** ich nur Zeit!",
+       "fa": "کاش وقت داشتم!",
+       "en": "If only I had time!",
+       "analyse": [
+        {
+         "de": "hätte",
+         "fa": "الان",
+         "en": "now"
+        }
+       ]
+      },
+      {
+       "de": "**Hätte** ich nur Zeit **gehabt**!",
+       "fa": "کاش آن موقع وقت داشتم!",
+       "en": "If only I had had time!",
+       "analyse": [
+        {
+         "de": "hätte … gehabt",
+         "fa": "آن موقع",
+         "en": "then"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "ich wünschte, ich wollte, es wäre mir lieber",
+     "headingFA": "ich wünschte، ich wollte، es wäre mir lieber",
+     "headingEN": "Three other openings",
+     "bodyDE": "Nach ich wünschte und ich wollte steht meist ein Hauptsatz mit Konjunktiv II. Beide sind selbst schon Konjunktiv, sie meinen jetzt. Nach es wäre mir lieber folgt wenn.",
+     "teile": [
+      {
+       "fa": "این شروع‌ها هم آرزو می‌سازند:",
+       "en": "These openings also make a wish:"
+      },
+      {
+       "de": "**Ich wünschte**, ich **hätte** ihn **gefragt**.",
+       "fa": "کاش از او پرسیده بودم.",
+       "en": "I wish I had asked him."
+      },
+      {
+       "de": "**Ich wollte**, es **wäre** schon Freitag.",
+       "fa": "کاش جمعه بود.",
+       "en": "I wish it were Friday already."
+      },
+      {
+       "de": "**Es wäre mir lieber**, wenn du bleiben würdest.",
+       "fa": "بیشتر دوست داشتم بمانی.",
+       "en": "I would prefer you to stay."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Hätte ich nur auf dich gehört!",
+     "meaningFA": "کاش به حرفت گوش داده بودم!",
+     "meaningEN": "If only I had listened to you!"
+    },
+    {
+     "id": "ex-2",
+     "german": "Wenn wir doch nur früher gebucht hätten!",
+     "meaningFA": "کاش زودتر رزرو کرده بودیم!",
+     "meaningEN": "If only we had booked earlier!"
+    },
+    {
+     "id": "ex-3",
+     "german": "Wäre ich bloß nicht so müde gewesen!",
+     "meaningFA": "کاش این‌قدر خسته نبودم آن روز!",
+     "meaningEN": "If only I hadn’t been so tired!"
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich wünschte, ich hätte nichts gesagt.",
+     "meaningFA": "کاش چیزی نگفته بودم.",
+     "meaningEN": "I wish I had not said anything."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich wollte, die Ferien wären länger.",
+     "meaningFA": "کاش تعطیلات طولانی‌تر بود.",
+     "meaningEN": "I wish the holidays were longer."
+    },
+    {
+     "id": "ex-6",
+     "german": "Hätte er mich doch angerufen!",
+     "meaningFA": "کاش به من زنگ زده بود!",
+     "meaningEN": "If only he had called me!"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Was war? Was wünscht man sich?",
+     "titleFA": "چه شد و چه آرزو می‌کنیم؟",
+     "titleEN": "What happened, what do you wish?",
+     "style": "simple",
+     "columns": [
+      "Wunsch"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Ich habe nichts gesagt.",
+       "cells": [
+        "Hätte ich nur etwas gesagt!"
+       ]
+      },
+      {
+       "rowLabel": "Ich bin nicht mitgefahren.",
+       "cells": [
+        "Wäre ich nur mitgefahren!"
+       ]
+      },
+      {
+       "rowLabel": "Wir haben zu spät gebucht.",
+       "cells": [
+        "Hätten wir nur früher gebucht!"
+       ]
+      },
+      {
+       "rowLabel": "Ich habe das Glas fallen lassen.",
+       "cells": [
+        "Hätte ich nur besser aufgepasst!"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "wunschsaetze",
+    "konjunktiv-2-vergangenheit",
+    "haette-sollen"
+   ],
+   "exerciseSlugs": [
+    "ex-wunschsaetze-genauer-1",
+    "ex-wunschsaetze-genauer-2",
+    "ex-wunschsaetze-genauer-3",
+    "ex-wunschsaetze-genauer-4",
+    "ex-wunschsaetze-genauer-5",
+    "ex-wunschsaetze-genauer-6",
+    "ex-wunschsaetze-genauer-7",
+    "ex-wunschsaetze-genauer-8"
+   ]
+  },
+  {
+   "id": "irreale-bedingung-genauer",
+   "slug": "irreale-bedingung-genauer",
+   "titleDE": "Hätte ich Zeit, käme ich mit: Bedingung ohne wenn",
+   "titleFA": "شرط بدون wenn، دو زمان در یک جمله، sonst و fast",
+   "titleEN": "Conditions without wenn, mixed times, sonst and fast",
+   "levels": [
+    "B2"
+   ],
+   "category": "konjunktiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Ohne wenn: Das Verb steht vorn",
+     "headingFA": "بدون wenn: فعل اول می‌آید",
+     "headingEN": "Without wenn: the verb comes first",
+     "bodyDE": "Lässt man wenn weg, rückt das Verb an die erste Stelle. Das klingt etwas schriftlicher, bedeutet aber dasselbe.",
+     "teile": [
+      {
+       "fa": "اگر wenn را برداریم، فعل جایش را می‌گیرد:",
+       "en": "If you drop wenn, the verb takes its place:"
+      },
+      {
+       "de": "**Hätte** ich mehr Geld, würde ich weniger arbeiten.",
+       "fa": "اگر پول بیشتری داشتم، کمتر کار می‌کردم.",
+       "en": "If I had more money, I would work less."
+      },
+      {
+       "de": "**Wäre** er hier, könnten wir anfangen.",
+       "fa": "اگر او اینجا بود، می‌توانستیم شروع کنیم.",
+       "en": "If he were here, we could start."
+      },
+      {
+       "de": "Wenn hätte ich mehr Geld, würde ich weniger arbeiten.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Damals und heute in einem Satz",
+     "headingFA": "گذشته و حال در یک جمله",
+     "headingEN": "Then and now in one sentence",
+     "bodyDE": "Die Bedingung liegt früher, die Folge ist heute. Dann steht im ersten Teil hätte oder wäre + Partizip II und im zweiten Teil die Gegenwart.",
+     "teile": [
+      {
+       "fa": "شرط در گذشته است و نتیجه‌اش در حال:",
+       "en": "The condition is in the past, the result is now:"
+      },
+      {
+       "de": "Wenn ich damals **studiert hätte**, **wäre** ich heute Lehrer.",
+       "fa": "اگر آن موقع درس خوانده بودم، امروز معلم بودم.",
+       "en": "If I had studied back then, I would be a teacher today.",
+       "analyse": [
+        {
+         "de": "studiert hätte",
+         "fa": "آن موقع",
+         "en": "then"
+        },
+        {
+         "de": "wäre",
+         "fa": "امروز",
+         "en": "today"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "sonst, ohne und fast",
+     "headingFA": "sonst، ohne و fast",
+     "headingEN": "sonst, ohne and fast",
+     "bodyDE": "Die Bedingung muss kein ganzer Satz sein. sonst bedeutet: wenn es anders wäre. Mit fast oder beinahe sagt man, was knapp nicht passiert ist.",
+     "teile": [
+      {
+       "fa": "گاهی یک کلمه به‌جای کل جمله‌ی شرطی کافی است:",
+       "en": "Sometimes one word replaces the whole condition:"
+      },
+      {
+       "de": "Ich war krank, **sonst wäre** ich gekommen.",
+       "fa": "مریض بودم، وگرنه می‌آمدم.",
+       "en": "I was ill, otherwise I would have come."
+      },
+      {
+       "de": "**Ohne dich hätte** ich das nicht geschafft.",
+       "fa": "بدون تو از پسش برنمی‌آمدم.",
+       "en": "I would not have managed that without you."
+      },
+      {
+       "de": "**Fast hätte** ich den Zug verpasst.",
+       "fa": "نزدیک بود قطار را از دست بدهم.",
+       "en": "I almost missed the train."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wäre ich nicht so müde, würde ich noch mitkommen.",
+     "meaningFA": "اگر این‌قدر خسته نبودم، من هم می‌آمدم.",
+     "meaningEN": "If I weren’t so tired, I would come along."
+    },
+    {
+     "id": "ex-2",
+     "german": "Hätten wir früher gefragt, wüssten wir jetzt mehr.",
+     "meaningFA": "اگر زودتر پرسیده بودیم، الان بیشتر می‌دانستیم.",
+     "meaningEN": "If we had asked earlier, we would know more now."
+    },
+    {
+     "id": "ex-3",
+     "german": "Beinahe wäre ich gestürzt.",
+     "meaningFA": "نزدیک بود بیفتم.",
+     "meaningEN": "I nearly fell."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ohne deine Hilfe hätte es viel länger gedauert.",
+     "meaningFA": "بدون کمک تو خیلی بیشتر طول می‌کشید.",
+     "meaningEN": "It would have taken much longer without your help."
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich hatte keinen Schlüssel, sonst hätte ich aufgesperrt.",
+     "meaningFA": "کلید نداشتم، وگرنه در را باز می‌کردم.",
+     "meaningEN": "I had no key, otherwise I would have unlocked the door."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wenn du gefrühstückt hättest, hättest du jetzt keinen Hunger.",
+     "meaningFA": "اگر صبحانه خورده بودی، الان گرسنه نبودی.",
+     "meaningEN": "If you had had breakfast, you would not be hungry now."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Wege, eine Bedingung zu sagen",
+     "titleFA": "راه‌های گفتن شرط",
+     "titleEN": "Ways to express a condition",
+     "style": "simple",
+     "columns": [
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "mit wenn",
+       "cells": [
+        "Wenn du früher kämst, könnten wir reden."
+       ]
+      },
+      {
+       "rowLabel": "ohne wenn",
+       "cells": [
+        "Kämst du früher, könnten wir reden."
+       ]
+      },
+      {
+       "rowLabel": "sonst",
+       "cells": [
+        "Du kommst zu spät, sonst könnten wir reden."
+       ]
+      },
+      {
+       "rowLabel": "ohne / mit",
+       "cells": [
+        "Mit mehr Zeit könnten wir reden."
+       ]
+      },
+      {
+       "rowLabel": "fast / beinahe",
+       "cells": [
+        "Fast hätten wir geredet."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "irreale-bedingungssaetze",
+    "konjunktiv-2-formen",
+    "konjunktiv-2-vergangenheit"
+   ],
+   "exerciseSlugs": [
+    "ex-irreale-bedingung-genauer-1",
+    "ex-irreale-bedingung-genauer-2",
+    "ex-irreale-bedingung-genauer-3",
+    "ex-irreale-bedingung-genauer-4",
+    "ex-irreale-bedingung-genauer-5",
+    "ex-irreale-bedingung-genauer-6",
+    "ex-irreale-bedingung-genauer-7",
+    "ex-irreale-bedingung-genauer-8"
+   ]
   }
  ],
  "exercises": [
@@ -1140,6 +2076,111 @@
     {
      "fa": "این افعال شکل‌های بی‌قاعدهٔ خودشان را در Konjunktiv II دارند.",
      "en": "These verbs have their own irregular Konjunktiv II forms."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-5",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "multipleChoice",
+   "promptDE": "Was ___ du an meiner Stelle machen?",
+   "promptFA": "کدام گزینه درست است؟ (معنی: جای من بودی، چه کار می‌کردی؟)",
+   "promptEN": "Which option is correct? (Meaning: What would you do in my place?)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "wirst",
+     "wurdest",
+     "würdest",
+     "wärst"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Was würdest du an meiner Stelle machen?",
+   "erklaerung": [
+    {
+     "de": "Was würdest du an meiner Stelle machen?",
+     "fa": "جای من بودی، چه کار می‌کردی؟",
+     "en": "What would you do in my place?"
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-6",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv II.",
+   "promptFA": "شکل Konjunktiv II را کامل کن. (معنی: چند روز تعطیلی، واقعاً عالی می‌شد!)",
+   "promptEN": "Complete with the Konjunktiv II form. (Meaning: A few days off, that would be really great!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein paar freie Tage, das ___ wirklich toll!",
+    "correctAnswer": "wäre",
+    "alternatives": [
+     "würde",
+     "hätte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ein paar freie Tage, das wäre wirklich toll!",
+   "erklaerung": [
+    {
+     "de": "Ein paar freie Tage, das wäre wirklich toll!",
+     "fa": "چند روز تعطیلی، واقعاً عالی می‌شد!",
+     "en": "A few days off, that would be really great!"
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-7",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv II.",
+   "promptFA": "شکل Konjunktiv II را کامل کن. (معنی: ما ترجیح می‌دادیم در باغ بنشینیم)",
+   "promptEN": "Complete with the Konjunktiv II form. (Meaning: We would rather sit in the garden)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ lieber im Garten sitzen.",
+    "correctAnswer": "würden",
+    "alternatives": [
+     "wären",
+     "hätten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir würden lieber im Garten sitzen.",
+   "erklaerung": [
+    {
+     "de": "Wir würden lieber im Garten sitzen.",
+     "fa": "ما ترجیح می‌دادیم در باغ بنشینیم.",
+     "en": "We would rather sit in the garden."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-8",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: دوست دارم زبان تازه‌ای یاد بگیرم)",
+   "promptEN": "Form a correct sentence. (Meaning: I would like to learn a new language)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "neue",
+     "Ich",
+     "lernen",
+     "würde",
+     "eine",
+     "gern",
+     "Sprache"
+    ],
+    "correctSentence": "Ich würde gern eine neue Sprache lernen."
+   },
+   "explanationAfterAnswerDE": "Ich würde gern eine neue Sprache lernen.",
+   "erklaerung": [
+    {
+     "de": "Ich würde gern eine neue Sprache lernen.",
+     "fa": "دوست دارم زبان تازه‌ای یاد بگیرم.",
+     "en": "I would like to learn a new language."
     }
    ]
   },
@@ -1546,6 +2587,117 @@
    ]
   },
   {
+   "id": "ex-wunschsaetze-5",
+   "lessonSlug": "wunschsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کاش می‌توانستم بهتر بخوابم!)",
+   "promptEN": "Complete with the correct form. (Meaning: If only I could sleep better!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn ich doch nur besser schlafen ___!",
+    "correctAnswer": "könnte",
+    "alternatives": [
+     "kann",
+     "konnte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wenn ich doch nur besser schlafen könnte!",
+   "erklaerung": [
+    {
+     "de": "Wenn ich doch nur besser schlafen könnte!",
+     "fa": "کاش می‌توانستم بهتر بخوابم!",
+     "en": "If only I could sleep better!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wunschsaetze-6",
+   "lessonSlug": "wunschsaetze",
+   "type": "multipleChoice",
+   "promptDE": "Ich wünschte, ihr ___ mehr Zeit.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: کاش وقت بیشتری داشتید)",
+   "promptEN": "Which option is correct? (Meaning: I wish you had more time)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "habt",
+     "hattet",
+     "hättet",
+     "wärt"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ich wünschte, ihr hättet mehr Zeit.",
+   "erklaerung": [
+    {
+     "de": "Ich wünschte, ihr hättet mehr Zeit.",
+     "fa": "کاش وقت بیشتری داشتید.",
+     "en": "I wish you had more time."
+    }
+   ]
+  },
+  {
+   "id": "ex-wunschsaetze-7",
+   "lessonSlug": "wunschsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er ist nicht hier.",
+    "instructionDE": "Schreib einen Wunsch. Beginne mit 'Wenn er nur'. Schreib den ganzen Satz.",
+    "instructionFA": "یک آرزو بنویس. با «Wenn er nur» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a wish. Start with 'Wenn er nur'. Write the whole sentence.",
+    "correctAnswer": "Wenn er nur hier wäre!"
+   },
+   "explanationAfterAnswerDE": "Wenn er nur hier wäre!",
+   "erklaerung": [
+    {
+     "de": "Wenn er nur hier wäre!",
+     "fa": "کاش او اینجا بود!",
+     "en": "If only he were here!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wunschsaetze-8",
+   "lessonSlug": "wunschsaetze",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Es regnet.",
+      "right": "Wenn es nur aufhören würde!"
+     },
+     {
+      "left": "Ich bin krank.",
+      "right": "Wäre ich nur gesund!"
+     },
+     {
+      "left": "Ich habe kein Geld.",
+      "right": "Hätte ich nur mehr Geld!"
+     },
+     {
+      "left": "Du bist weit weg.",
+      "right": "Wärst du nur hier!"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Es regnet. – Wenn es nur aufhören würde! · Ich bin krank. – Wäre ich nur gesund! · Ich habe kein Geld. – Hätte ich nur mehr Geld! · Du bist weit weg. – Wärst du nur hier!",
+   "erklaerung": [
+    {
+     "fa": "آرزو همیشه برعکس وضع واقعی است.",
+     "en": "The wish is always the opposite of the real situation."
+    }
+   ]
+  },
+  {
    "id": "ex-irrbed-1",
    "lessonSlug": "irreale-bedingungssaetze",
    "type": "multipleChoice",
@@ -1646,6 +2798,112 @@
     {
      "fa": "هر دو بخش جملهٔ شرطی غیرواقعی باید از نظر زمانی هماهنگ باشند.",
      "en": "Both parts of an unreal conditional must match in tense."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-5",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv II.",
+   "promptFA": "شکل Konjunktiv II را کامل کن. (معنی: اگر مریض نبودم، می‌آمدم)",
+   "promptEN": "Complete with the Konjunktiv II form. (Meaning: If I weren’t ill, I would come along)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn ich nicht krank ___, würde ich mitkommen.",
+    "correctAnswer": "wäre",
+    "alternatives": [
+     "bin",
+     "würde"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wenn ich nicht krank wäre, würde ich mitkommen.",
+   "erklaerung": [
+    {
+     "de": "Wenn ich nicht krank wäre, würde ich mitkommen.",
+     "fa": "اگر مریض نبودم، می‌آمدم.",
+     "en": "If I weren’t ill, I would come along."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-6",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "multipleChoice",
+   "promptDE": "Wenn das Wetter besser wäre, ___ wir draußen essen.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: اگر هوا بهتر بود، بیرون غذا می‌خوردیم)",
+   "promptEN": "Which option is correct? (Meaning: If the weather were better, we would eat outside)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "werden",
+     "wären",
+     "würden",
+     "hätten"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Wenn das Wetter besser wäre, würden wir draußen essen.",
+   "erklaerung": [
+    {
+     "de": "Wenn das Wetter besser wäre, würden wir draußen essen.",
+     "fa": "اگر هوا بهتر بود، بیرون غذا می‌خوردیم.",
+     "en": "If the weather were better, we would eat outside."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-7",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe kein Auto. Ich fahre nicht ans Meer.",
+    "instructionDE": "Schreib einen irrealen Bedingungssatz. Beginne mit 'Wenn ich ein Auto'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی شرطی غیرواقعی بنویس. با «Wenn ich ein Auto» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write an unreal conditional sentence. Start with 'Wenn ich ein Auto'. Write the whole sentence.",
+    "correctAnswer": "Wenn ich ein Auto hätte, würde ich ans Meer fahren."
+   },
+   "explanationAfterAnswerDE": "Wenn ich ein Auto hätte, würde ich ans Meer fahren.",
+   "erklaerung": [
+    {
+     "de": "Wenn ich ein Auto hätte, würde ich ans Meer fahren.",
+     "fa": "اگر ماشین داشتم، به دریا می‌رفتم.",
+     "en": "If I had a car, I would drive to the sea."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-8",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: اگر وقت بیشتری داشتم، کمکت می‌کردم)",
+   "promptEN": "Form a correct sentence. (Meaning: I would help you if I had more time)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "hätte",
+     "würde",
+     "dir",
+     "helfen",
+     "wenn",
+     "Ich",
+     "Zeit",
+     "ich",
+     "mehr"
+    ],
+    "correctSentence": "Ich würde dir helfen, wenn ich mehr Zeit hätte."
+   },
+   "explanationAfterAnswerDE": "Ich würde dir helfen, wenn ich mehr Zeit hätte.",
+   "erklaerung": [
+    {
+     "de": "Ich würde dir helfen, wenn ich mehr Zeit hätte.",
+     "fa": "اگر وقت بیشتری داشتم، کمکت می‌کردم.",
+     "en": "I would help you if I had more time."
     }
    ]
   },
@@ -1851,6 +3109,652 @@
     {
      "fa": "Konjunktiv I نقل قول مستقیم را به شکل گزارش‌شده تبدیل می‌کند.",
      "en": "Konjunktiv I converts direct speech into a reported form."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-formen-1",
+   "lessonSlug": "konjunktiv-2-formen",
+   "type": "multipleChoice",
+   "promptDE": "Wenn ich das ___, würde ich es dir sagen.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: اگر می‌دانستم، بهت می‌گفتم)",
+   "promptEN": "Which option is correct? (Meaning: If I knew that, I would tell you)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "weiß",
+     "wusste",
+     "wüsste",
+     "gewusst"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Wenn ich das wüsste, würde ich es dir sagen.",
+   "erklaerung": [
+    {
+     "de": "Wenn ich das wüsste, würde ich es dir sagen.",
+     "fa": "اگر می‌دانستم، بهت می‌گفتم.",
+     "en": "If I knew that, I would tell you."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-formen-2",
+   "lessonSlug": "konjunktiv-2-formen",
+   "type": "multipleChoice",
+   "promptDE": "___ es hier einen Bäcker, müsste ich nicht so weit fahren.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: اگر اینجا نانوایی بود، لازم نبود این‌قدر دور بروم)",
+   "promptEN": "Which option is correct? (Meaning: If there were a baker here, I would not have to drive so far)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Gibt",
+     "Gäbe",
+     "Gab",
+     "Gebe"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Gäbe es hier einen Bäcker, müsste ich nicht so weit fahren.",
+   "erklaerung": [
+    {
+     "de": "Gäbe es hier einen Bäcker, müsste ich nicht so weit fahren.",
+     "fa": "اگر اینجا نانوایی بود، لازم نبود این‌قدر دور بروم.",
+     "en": "If there were a baker here, I would not have to drive so far."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-formen-3",
+   "lessonSlug": "konjunktiv-2-formen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv II.",
+   "promptFA": "شکل Konjunktiv II را کامل کن. (معنی: دو روز بیشتر لازم داشتم)",
+   "promptEN": "Complete with the Konjunktiv II form. (Meaning: I would need two more days)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ noch zwei Tage mehr. (brauchen)",
+    "correctAnswer": "bräuchte",
+    "alternatives": [
+     "gebraucht",
+     "bräuchtest"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich bräuchte noch zwei Tage mehr.",
+   "erklaerung": [
+    {
+     "de": "Ich bräuchte noch zwei Tage mehr.",
+     "fa": "دو روز بیشتر لازم داشتم.",
+     "en": "I would need two more days."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-formen-4",
+   "lessonSlug": "konjunktiv-2-formen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv II.",
+   "promptFA": "شکل Konjunktiv II را کامل کن. (معنی: جمعه متأسفانه نمی‌شد)",
+   "promptEN": "Complete with the Konjunktiv II form. (Meaning: Friday would not work, unfortunately)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Freitag ___ es leider nicht. (gehen)",
+    "correctAnswer": "ginge",
+    "alternatives": [
+     "ging",
+     "gehe"
+    ]
+   },
+   "explanationAfterAnswerDE": "Am Freitag ginge es leider nicht.",
+   "erklaerung": [
+    {
+     "de": "Am Freitag ginge es leider nicht.",
+     "fa": "جمعه متأسفانه نمی‌شد.",
+     "en": "Friday would not work, unfortunately."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-formen-5",
+   "lessonSlug": "konjunktiv-2-formen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er würde nur kurz bleiben.",
+    "instructionDE": "Schreib den Satz ohne würde. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را بدون würde بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence without würde. Write the whole sentence.",
+    "correctAnswer": "Er bliebe nur kurz."
+   },
+   "explanationAfterAnswerDE": "Er bliebe nur kurz.",
+   "erklaerung": [
+    {
+     "de": "Er bliebe nur kurz.",
+     "fa": "او فقط کمی می‌ماند.",
+     "en": "He would only stay a short time."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-formen-6",
+   "lessonSlug": "konjunktiv-2-formen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das würde ich gut finden.",
+    "instructionDE": "Schreib den Satz ohne würde. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را بدون würde بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence without würde. Write the whole sentence.",
+    "correctAnswer": "Das fände ich gut."
+   },
+   "explanationAfterAnswerDE": "Das fände ich gut.",
+   "erklaerung": [
+    {
+     "de": "Das fände ich gut.",
+     "fa": "به نظرم خوب می‌شد.",
+     "en": "I would like that."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-formen-7",
+   "lessonSlug": "konjunktiv-2-formen",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "kam",
+      "right": "käme"
+     },
+     {
+      "left": "ließ",
+      "right": "ließe"
+     },
+     {
+      "left": "wusste",
+      "right": "wüsste"
+     },
+     {
+      "left": "fand",
+      "right": "fände"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "kam – käme · ließ – ließe · wusste – wüsste · fand – fände",
+   "erklaerung": [
+    {
+     "fa": "از Präteritum با Umlaut و e ساخته می‌شود.",
+     "en": "Made from the past form with an umlaut and e."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-formen-8",
+   "lessonSlug": "konjunktiv-2-formen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: چه خوب می‌شد اگر همه‌تان می‌آمدید)",
+   "promptEN": "Form a correct sentence. (Meaning: It would be nice if you all came)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "schön",
+     "kämt",
+     "wäre",
+     "wenn",
+     "ihr",
+     "alle",
+     "Es"
+    ],
+    "correctSentence": "Es wäre schön, wenn ihr alle kämt."
+   },
+   "explanationAfterAnswerDE": "Es wäre schön, wenn ihr alle kämt.",
+   "erklaerung": [
+    {
+     "de": "Es wäre schön, wenn ihr alle kämt.",
+     "fa": "چه خوب می‌شد اگر همه‌تان می‌آمدید.",
+     "en": "It would be nice if you all came."
+    }
+   ]
+  },
+  {
+   "id": "ex-wunschsaetze-genauer-1",
+   "lessonSlug": "wunschsaetze-genauer",
+   "type": "multipleChoice",
+   "promptDE": "___ ich nur mehr gelernt!",
+   "promptFA": "کدام گزینه درست است؟ (معنی: کاش بیشتر درس خوانده بودم!)",
+   "promptEN": "Which option is correct? (Meaning: If only I had studied more!)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wäre",
+     "Hatte",
+     "Hätte",
+     "Würde"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Hätte ich nur mehr gelernt!",
+   "erklaerung": [
+    {
+     "de": "Hätte ich nur mehr gelernt!",
+     "fa": "کاش بیشتر درس خوانده بودم!",
+     "en": "If only I had studied more!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wunschsaetze-genauer-2",
+   "lessonSlug": "wunschsaetze-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Wenn sie doch nur pünktlich losgefahren ___!",
+   "promptFA": "کدام گزینه درست است؟ (معنی: کاش سر وقت راه افتاده بود!)",
+   "promptEN": "Which option is correct? (Meaning: If only she had set off on time!)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hätte",
+     "wäre",
+     "war",
+     "würde"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wenn sie doch nur pünktlich losgefahren wäre!",
+   "erklaerung": [
+    {
+     "de": "Wenn sie doch nur pünktlich losgefahren wäre!",
+     "fa": "کاش سر وقت راه افتاده بود!",
+     "en": "If only she had set off on time!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wunschsaetze-genauer-3",
+   "lessonSlug": "wunschsaetze-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: کاش حقیقت را به او گفته بودم)",
+   "promptEN": "Complete with the correct form. (Meaning: I wish I had told her the truth)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich wünschte, ich hätte ihr die Wahrheit ___.",
+    "correctAnswer": "gesagt",
+    "alternatives": [
+     "sagen",
+     "sagte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich wünschte, ich hätte ihr die Wahrheit gesagt.",
+   "erklaerung": [
+    {
+     "de": "Ich wünschte, ich hätte ihr die Wahrheit gesagt.",
+     "fa": "کاش حقیقت را به او گفته بودم.",
+     "en": "I wish I had told her the truth."
+    }
+   ]
+  },
+  {
+   "id": "ex-wunschsaetze-genauer-4",
+   "lessonSlug": "wunschsaetze-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Wort.",
+   "promptFA": "کلمه‌ی درست را کامل کن. (معنی: بیشتر دوست داشتم دیرتر غذا بخوریم)",
+   "promptEN": "Complete with the correct word. (Meaning: I would prefer it if we ate later)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es wäre mir ___, wenn wir später essen.",
+    "correctAnswer": "lieber",
+    "alternatives": [
+     "liebste",
+     "gern"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es wäre mir lieber, wenn wir später essen.",
+   "erklaerung": [
+    {
+     "de": "Es wäre mir lieber, wenn wir später essen.",
+     "fa": "بیشتر دوست داشتم دیرتر غذا بخوریم.",
+     "en": "I would prefer it if we ate later."
+    }
+   ]
+  },
+  {
+   "id": "ex-wunschsaetze-genauer-5",
+   "lessonSlug": "wunschsaetze-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin zu spät gekommen.",
+    "instructionDE": "Schreib einen Wunsch über die Vergangenheit. Beginne mit 'Wäre ich nur nicht'. Schreib den ganzen Satz.",
+    "instructionFA": "یک آرزو درباره‌ی گذشته بنویس. با «Wäre ich nur nicht» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a wish about the past. Start with 'Wäre ich nur nicht'. Write the whole sentence.",
+    "correctAnswer": "Wäre ich nur nicht zu spät gekommen!"
+   },
+   "explanationAfterAnswerDE": "Wäre ich nur nicht zu spät gekommen!",
+   "erklaerung": [
+    {
+     "de": "Wäre ich nur nicht zu spät gekommen!",
+     "fa": "کاش دیر نیامده بودم!",
+     "en": "If only I hadn’t come too late!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wunschsaetze-genauer-6",
+   "lessonSlug": "wunschsaetze-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben nicht gefragt.",
+    "instructionDE": "Schreib einen Wunsch über die Vergangenheit. Beginne mit 'Hätten wir nur'. Schreib den ganzen Satz.",
+    "instructionFA": "یک آرزو درباره‌ی گذشته بنویس. با «Hätten wir nur» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a wish about the past. Start with 'Hätten wir nur'. Write the whole sentence.",
+    "correctAnswer": "Hätten wir nur gefragt!"
+   },
+   "explanationAfterAnswerDE": "Hätten wir nur gefragt!",
+   "erklaerung": [
+    {
+     "de": "Hätten wir nur gefragt!",
+     "fa": "کاش پرسیده بودیم!",
+     "en": "If only we had asked!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wunschsaetze-genauer-7",
+   "lessonSlug": "wunschsaetze-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich habe den Zug verpasst.",
+      "right": "Wäre ich nur früher aufgestanden!"
+     },
+     {
+      "left": "Ich bin nass geworden.",
+      "right": "Hätte ich nur einen Schirm mitgenommen!"
+     },
+     {
+      "left": "Mir ist schlecht.",
+      "right": "Hätte ich nur weniger gegessen!"
+     },
+     {
+      "left": "Ich bin durchgefallen.",
+      "right": "Hätte ich nur mehr gelernt!"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe den Zug verpasst. – Wäre ich nur früher aufgestanden! · Ich bin nass geworden. – Hätte ich nur einen Schirm mitgenommen! · Mir ist schlecht. – Hätte ich nur weniger gegessen! · Ich bin durchgefallen. – Hätte ich nur mehr gelernt!",
+   "erklaerung": [
+    {
+     "fa": "هر آرزو می‌گوید چه کاری باید جور دیگری می‌شد.",
+     "en": "Each wish says what should have been different."
+    }
+   ]
+  },
+  {
+   "id": "ex-wunschsaetze-genauer-8",
+   "lessonSlug": "wunschsaetze-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: کاش این را زودتر می‌دانستم!)",
+   "promptEN": "Form a correct sentence. (Meaning: If only I had known that earlier!)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "nur",
+     "Wenn",
+     "ich",
+     "das",
+     "früher",
+     "hätte",
+     "gewusst"
+    ],
+    "correctSentence": "Wenn ich das nur früher gewusst hätte!"
+   },
+   "explanationAfterAnswerDE": "Wenn ich das nur früher gewusst hätte!",
+   "erklaerung": [
+    {
+     "de": "Wenn ich das nur früher gewusst hätte!",
+     "fa": "کاش این را زودتر می‌دانستم!",
+     "en": "If only I had known that earlier!"
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingung-genauer-1",
+   "lessonSlug": "irreale-bedingung-genauer",
+   "type": "multipleChoice",
+   "promptDE": "___ ich an deiner Stelle, würde ich warten.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: اگر جای تو بودم، صبر می‌کردم)",
+   "promptEN": "Which option is correct? (Meaning: If I were in your place, I would wait)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Bin",
+     "Hätte",
+     "Wäre",
+     "War"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Wäre ich an deiner Stelle, würde ich warten.",
+   "erklaerung": [
+    {
+     "de": "Wäre ich an deiner Stelle, würde ich warten.",
+     "fa": "اگر جای تو بودم، صبر می‌کردم.",
+     "en": "If I were in your place, I would wait."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingung-genauer-2",
+   "lessonSlug": "irreale-bedingung-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Wenn du früher ins Bett gegangen wärst, ___ du jetzt nicht so müde.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: اگر زودتر خوابیده بودی، الان این‌قدر خسته نبودی)",
+   "promptEN": "Which option is correct? (Meaning: If you had gone to bed earlier, you would not be so tired now)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "bist",
+     "wärst",
+     "warst",
+     "hättest"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wenn du früher ins Bett gegangen wärst, wärst du jetzt nicht so müde.",
+   "erklaerung": [
+    {
+     "de": "Wenn du früher ins Bett gegangen wärst, wärst du jetzt nicht so müde.",
+     "fa": "اگر زودتر خوابیده بودی، الان این‌قدر خسته نبودی.",
+     "en": "If you had gone to bed earlier, you would not be so tired now."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingung-genauer-3",
+   "lessonSlug": "irreale-bedingung-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv II.",
+   "promptFA": "شکل Konjunktiv II را کامل کن. (معنی: نزدیک بود قرار را فراموش کنم)",
+   "promptEN": "Complete with the Konjunktiv II form. (Meaning: I almost forgot the appointment)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Fast ___ ich den Termin vergessen.",
+    "correctAnswer": "hätte",
+    "alternatives": [
+     "wäre",
+     "würde"
+    ]
+   },
+   "explanationAfterAnswerDE": "Fast hätte ich den Termin vergessen.",
+   "erklaerung": [
+    {
+     "de": "Fast hätte ich den Termin vergessen.",
+     "fa": "نزدیک بود قرار را فراموش کنم.",
+     "en": "I almost forgot the appointment."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingung-genauer-4",
+   "lessonSlug": "irreale-bedingung-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Wort.",
+   "promptFA": "کلمه‌ی درست را کامل کن. (معنی: مجبور بود کار کند، وگرنه می‌آمد)",
+   "promptEN": "Complete with the correct word. (Meaning: He had to work, otherwise he would have come along)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er musste arbeiten, ___ wäre er mitgekommen.",
+    "correctAnswer": "sonst",
+    "alternatives": [
+     "trotzdem",
+     "deshalb"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er musste arbeiten, sonst wäre er mitgekommen.",
+   "erklaerung": [
+    {
+     "de": "Er musste arbeiten, sonst wäre er mitgekommen.",
+     "fa": "مجبور بود کار کند، وگرنه می‌آمد.",
+     "en": "He had to work, otherwise he would have come along."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingung-genauer-5",
+   "lessonSlug": "irreale-bedingung-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn das Zimmer größer wäre, würde ich es nehmen.",
+    "instructionDE": "Schreib den Satz ohne wenn. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را بدون wenn بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence without wenn. Write the whole sentence.",
+    "correctAnswer": "Wäre das Zimmer größer, würde ich es nehmen."
+   },
+   "explanationAfterAnswerDE": "Wäre das Zimmer größer, würde ich es nehmen.",
+   "erklaerung": [
+    {
+     "de": "Wäre das Zimmer größer, würde ich es nehmen.",
+     "fa": "اگر اتاق بزرگ‌تر بود، می‌گرفتمش.",
+     "en": "If the room were bigger, I would take it."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingung-genauer-6",
+   "lessonSlug": "irreale-bedingung-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin nicht eingeschlafen, aber es war knapp.",
+    "instructionDE": "Benutze den Konjunktiv II der Vergangenheit. Beginne mit 'Fast'. Schreib den ganzen Satz.",
+    "instructionFA": "از Konjunktiv II گذشته استفاده کن. با «Fast» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the past Konjunktiv II. Start with 'Fast'. Write the whole sentence.",
+    "correctAnswer": "Fast wäre ich eingeschlafen."
+   },
+   "explanationAfterAnswerDE": "Fast wäre ich eingeschlafen.",
+   "erklaerung": [
+    {
+     "de": "Fast wäre ich eingeschlafen.",
+     "fa": "نزدیک بود خوابم ببرد.",
+     "en": "I almost fell asleep."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingung-genauer-7",
+   "lessonSlug": "irreale-bedingung-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Hättest du gefragt,",
+      "right": "hätte ich dir geholfen."
+     },
+     {
+      "left": "Wäre es wärmer,",
+      "right": "könnten wir baden."
+     },
+     {
+      "left": "Ohne Brille",
+      "right": "würde ich nichts sehen."
+     },
+     {
+      "left": "Ich war im Urlaub,",
+      "right": "sonst hätte ich dich besucht."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Hättest du gefragt, – hätte ich dir geholfen. · Wäre es wärmer, – könnten wir baden. · Ohne Brille – würde ich nichts sehen. · Ich war im Urlaub, – sonst hätte ich dich besucht.",
+   "erklaerung": [
+    {
+     "fa": "قسمت دوم نتیجه‌ی قسمت اول است.",
+     "en": "The second part is the result of the first."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingung-genauer-8",
+   "lessonSlug": "irreale-bedingung-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: اگر این را می‌دانستم، نمی‌آمدم)",
+   "promptEN": "Form a correct sentence. (Meaning: If I had known that, I would not have come)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "das",
+     "ich",
+     "gewusst",
+     "Hätte",
+     "wäre",
+     "ich",
+     "gekommen",
+     "nicht"
+    ],
+    "correctSentence": "Hätte ich das gewusst, wäre ich nicht gekommen."
+   },
+   "explanationAfterAnswerDE": "Hätte ich das gewusst, wäre ich nicht gekommen.",
+   "erklaerung": [
+    {
+     "de": "Hätte ich das gewusst, wäre ich nicht gekommen.",
+     "fa": "اگر این را می‌دانستم، نمی‌آمدم.",
+     "en": "If I had known that, I would not have come."
     }
    ]
   }

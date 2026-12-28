@@ -1297,8 +1297,7 @@
    "titleFA": "Partizip به‌عنوان صفت",
    "titleEN": "Participles as Adjectives",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "adjektive",
    "parentSlug": null,
@@ -1347,6 +1346,67 @@
        "en": "Both take adjective endings."
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "So bildet man sie",
+     "headingFA": "این‌ها چطور ساخته می‌شوند",
+     "headingEN": "How to form them",
+     "bodyDE": "Partizip I ist der Infinitiv + d: lachen – lachend. Partizip II kennt man vom Perfekt: gekocht, bestellt. Vor dem Nomen kommt noch die Adjektivendung dazu.",
+     "teile": [
+      {
+       "fa": "اول شکل Partizip، بعد پایانه‌ی صفت:",
+       "en": "First the participle, then the adjective ending:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "lachen · lachend · ein lachendes Kind",
+         "fa": "Partizip I: دارد می‌خندد",
+         "en": "Partizip I: is laughing"
+        },
+        {
+         "de": "bestellen · bestellt · das bestellte Buch",
+         "fa": "Partizip II: سفارش داده شده",
+         "en": "Partizip II: has been ordered"
+        }
+       ]
+      },
+      {
+       "de": "Vorsicht, das ist **kochendes** Wasser!",
+       "fa": "مواظب باش، این آب در حال جوش است!",
+       "en": "Careful, that is boiling water!"
+      },
+      {
+       "de": "Vorsicht, das ist kochend Wasser!",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Statt eines Relativsatzes",
+     "headingFA": "به‌جای جمله‌ی موصولی",
+     "headingEN": "Instead of a relative clause",
+     "bodyDE": "Ein Partizip macht den Satz kürzer. Es sagt dasselbe wie ein Relativsatz.",
+     "teile": [
+      {
+       "fa": "هر دو یک معنی دارند؛ Partizip کوتاه‌تر است:",
+       "en": "Both mean the same; the participle is shorter:"
+      },
+      {
+       "de": "Das Buch, **das ich bestellt habe**, ist da.",
+       "fa": "کتابی که سفارش دادم رسیده است.",
+       "en": "The book that I ordered is here."
+      },
+      {
+       "de": "Das **bestellte** Buch ist da.",
+       "fa": "کتاب سفارش‌داده‌شده رسیده است.",
+       "en": "The book ordered is here."
+      }
+     ]
     }
    ],
    "examples": [
@@ -1387,8 +1447,58 @@
      "meaningEN": "The cooked vegetables taste fresh."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Partizip I und II",
+     "titleFA": "Partizip I و Partizip II",
+     "titleEN": "Partizip I and II",
+     "style": "simple",
+     "columns": [
+      "Partizip I",
+      "Partizip II"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Bildung",
+       "cells": [
+        "Infinitiv + d",
+        "wie im Perfekt"
+       ]
+      },
+      {
+       "rowLabel": "Bedeutung",
+       "cells": [
+        "aktiv, jetzt gerade",
+        "passiv oder schon fertig"
+       ]
+      },
+      {
+       "rowLabel": "kochen",
+       "cells": [
+        "kochendes Wasser",
+        "gekochte Eier"
+       ]
+      },
+      {
+       "rowLabel": "schließen",
+       "cells": [
+        "die schließende Tür",
+        "die geschlossene Tür"
+       ]
+      },
+      {
+       "rowLabel": "fallen",
+       "cells": [
+        "fallende Preise",
+        "gefallene Blätter"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "partizipialattribute",
     "adjektivdeklination",
     "vorgangspassiv"
    ],
@@ -1396,7 +1506,11 @@
     "ex-partadj-1",
     "ex-partadj-2",
     "ex-partadj-3",
-    "ex-partadj-4"
+    "ex-partadj-4",
+    "ex-partizipien-als-adjektive-5",
+    "ex-partizipien-als-adjektive-6",
+    "ex-partizipien-als-adjektive-7",
+    "ex-partizipien-als-adjektive-8"
    ]
   },
   {
@@ -1898,6 +2012,191 @@
     "ex-ordnungszahlen-datum-6",
     "ex-ordnungszahlen-datum-7",
     "ex-ordnungszahlen-datum-8"
+   ]
+  },
+  {
+   "id": "partizipialattribute",
+   "slug": "partizipialattribute",
+   "titleDE": "das gestern gekaufte Auto: lange Ausdrücke vor dem Nomen",
+   "titleFA": "عبارت‌های بلند قبل از اسم: das gestern gekaufte Auto",
+   "titleEN": "Long phrases before the noun: das gestern gekaufte Auto",
+   "levels": [
+    "B2"
+   ],
+   "category": "adjektive",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Alles steht zwischen Artikel und Nomen",
+     "headingFA": "همه چیز بین آرتیکل و اسم",
+     "headingEN": "Everything stands between article and noun",
+     "bodyDE": "Zu einem Partizip können Zeit, Ort oder andere Angaben kommen. Sie stehen vor dem Partizip. Das Partizip steht direkt vor dem Nomen und trägt die Endung.",
+     "teile": [
+      {
+       "fa": "توضیح اضافه قبل از Partizip می‌آید:",
+       "en": "Extra information goes before the participle:"
+      },
+      {
+       "de": "Das **gestern gekaufte** Auto ist schon kaputt.",
+       "fa": "ماشینی که دیروز خریده شد خراب شده است.",
+       "en": "The car bought yesterday is already broken."
+      },
+      {
+       "de": "Das gekaufte gestern Auto ist schon kaputt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "با جمله‌ی موصولی:",
+       "en": "With a relative clause:"
+      },
+      {
+       "de": "Das Auto, **das gestern gekauft wurde**, ist schon kaputt.",
+       "fa": "ماشینی که دیروز خریده شد خراب شده است.",
+       "en": "The car that was bought yesterday is already broken."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Mit Partizip I: Es passiert gerade",
+     "headingFA": "با Partizip I: همین حالا",
+     "headingEN": "With Partizip I: it is happening now",
+     "bodyDE": "Partizip I ersetzt einen aktiven Relativsatz: die Patienten, die im Wartezimmer sitzen. Auch sich bleibt dabei stehen.",
+     "teile": [
+      {
+       "fa": "خود اسم کار را انجام می‌دهد:",
+       "en": "The noun itself does the action:"
+      },
+      {
+       "de": "Die **im Wartezimmer sitzenden** Patienten werden ungeduldig.",
+       "fa": "بیمارانی که در اتاق انتظار نشسته‌اند بی‌حوصله می‌شوند.",
+       "en": "The patients sitting in the waiting room are getting impatient."
+      },
+      {
+       "de": "Das **sich schnell verbreitende** Virus macht vielen Sorgen.",
+       "fa": "ویروسی که سریع پخش می‌شود خیلی‌ها را نگران کرده است.",
+       "en": "The rapidly spreading virus worries many people."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Partizip II bei Verben mit sein",
+     "headingFA": "Partizip II با فعل‌های sein",
+     "headingEN": "Partizip II with verbs that take sein",
+     "bodyDE": "Bei Verben mit Perfekt + sein ist das Partizip II nicht passiv: der angekommene Zug ist der Zug, der angekommen ist. Verben wie schlafen oder arbeiten (Perfekt mit haben, ohne Objekt) stehen nie so vor dem Nomen.",
+     "teile": [
+      {
+       "fa": "اینجا معنی مجهول ندارد؛ یعنی کار تمام شده است:",
+       "en": "It is not passive here; it means the action is complete:"
+      },
+      {
+       "de": "Der **eben angekommene** Zug fährt gleich weiter.",
+       "fa": "قطاری که تازه رسیده همین الان راه می‌افتد.",
+       "en": "The train that has just arrived is leaving again shortly."
+      },
+      {
+       "de": "Das lange geschlafene Kind ist wieder wach.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die vor zwei Jahren gebaute Schule ist schon zu klein.",
+     "meaningFA": "مدرسه‌ای که دو سال پیش ساخته شد همین حالا هم کوچک است.",
+     "meaningEN": "The school built two years ago is already too small."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der am Fenster stehende Mann ist mein Chef.",
+     "meaningFA": "مردی که کنار پنجره ایستاده رئیسم است.",
+     "meaningEN": "The man standing at the window is my boss."
+    },
+    {
+     "id": "ex-3",
+     "german": "Die von mir bestellte Pizza ist kalt.",
+     "meaningFA": "پیتزایی که من سفارش دادم سرد است.",
+     "meaningEN": "The pizza I ordered is cold."
+    },
+    {
+     "id": "ex-4",
+     "german": "Alle bis Freitag eingereichten Anträge werden geprüft.",
+     "meaningFA": "همه‌ی درخواست‌هایی که تا جمعه رسیده بررسی می‌شوند.",
+     "meaningEN": "All applications submitted by Friday will be checked."
+    },
+    {
+     "id": "ex-5",
+     "german": "Das laut weinende Kind suchte seine Mutter.",
+     "meaningFA": "بچه‌ای که بلند گریه می‌کرد دنبال مادرش می‌گشت.",
+     "meaningEN": "The child crying loudly was looking for its mother."
+    },
+    {
+     "id": "ex-6",
+     "german": "Die gestern operierte Patientin darf schon aufstehen.",
+     "meaningFA": "بیماری که دیروز عمل شد اجازه دارد بلند شود.",
+     "meaningEN": "The patient operated on yesterday is already allowed to get up."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Der Ausdruck wächst",
+     "titleFA": "عبارت بلندتر می‌شود",
+     "titleEN": "The phrase grows",
+     "style": "simple",
+     "columns": [
+      "Ausdruck"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nomen",
+       "cells": [
+        "das Auto"
+       ]
+      },
+      {
+       "rowLabel": "+ Partizip",
+       "cells": [
+        "das gekaufte Auto"
+       ]
+      },
+      {
+       "rowLabel": "+ Zeit",
+       "cells": [
+        "das gestern gekaufte Auto"
+       ]
+      },
+      {
+       "rowLabel": "+ Ort",
+       "cells": [
+        "das gestern in Linz gekaufte Auto"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "partizipien-als-adjektive",
+    "relativpronomen-relativsaetze",
+    "adjektiv-praep-stellung"
+   ],
+   "exerciseSlugs": [
+    "ex-partizipialattribute-1",
+    "ex-partizipialattribute-2",
+    "ex-partizipialattribute-3",
+    "ex-partizipialattribute-4",
+    "ex-partizipialattribute-5",
+    "ex-partizipialattribute-6",
+    "ex-partizipialattribute-7",
+    "ex-partizipialattribute-8"
    ]
   }
  ],
@@ -3086,6 +3385,109 @@
    ]
   },
   {
+   "id": "ex-partizipien-als-adjektive-5",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "multipleChoice",
+   "promptDE": "Hol bitte das ___ Wasser vom Herd! (kochen)",
+   "promptFA": "کدام گزینه درست است؟ (معنی: لطفاً آب در حال جوش را از روی اجاق بردار!)",
+   "promptEN": "Which option is correct? (Meaning: Please take the boiling water off the stove!)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gekochtes",
+     "kochende",
+     "kochend",
+     "kochendes"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Hol bitte das kochende Wasser vom Herd!",
+   "erklaerung": [
+    {
+     "de": "Hol bitte das kochende Wasser vom Herd!",
+     "fa": "لطفاً آب در حال جوش را از روی اجاق بردار!",
+     "en": "Please take the boiling water off the stove!"
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-6",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: ماشین دزدیده‌شده دیروز پیدا شد)",
+   "promptEN": "Complete with the correct form. (Meaning: The stolen car was found yesterday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ___ Auto wurde gestern gefunden. (stehlen)",
+    "correctAnswer": "gestohlene",
+    "alternatives": [
+     "stehlende",
+     "gestohlen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das gestohlene Auto wurde gestern gefunden.",
+   "erklaerung": [
+    {
+     "de": "Das gestohlene Auto wurde gestern gefunden.",
+     "fa": "ماشین دزدیده‌شده دیروز پیدا شد.",
+     "en": "The stolen car was found yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-7",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Mann, der schläft, ist mein Vater.",
+    "instructionDE": "Ersetze den Relativsatz durch Partizip I. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی موصولی Partizip I بیاور. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with Partizip I. Write the whole sentence.",
+    "correctAnswer": "Der schlafende Mann ist mein Vater."
+   },
+   "explanationAfterAnswerDE": "Der schlafende Mann ist mein Vater.",
+   "erklaerung": [
+    {
+     "de": "Der schlafende Mann ist mein Vater.",
+     "fa": "مردی که خوابیده پدرم است.",
+     "en": "The sleeping man is my father."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-8",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: کتاب‌های سفارش‌داده‌شده امروز رسیدند)",
+   "promptEN": "Form a correct sentence. (Meaning: The books that were ordered arrived today)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sind",
+     "angekommen",
+     "bestellten",
+     "heute",
+     "Bücher",
+     "Die"
+    ],
+    "correctSentence": "Die bestellten Bücher sind heute angekommen."
+   },
+   "explanationAfterAnswerDE": "Die bestellten Bücher sind heute angekommen.",
+   "erklaerung": [
+    {
+     "de": "Die bestellten Bücher sind heute angekommen.",
+     "fa": "کتاب‌های سفارش‌داده‌شده امروز رسیدند.",
+     "en": "The books that were ordered arrived today."
+    }
+   ]
+  },
+  {
    "id": "ex-zahl-1",
    "lessonSlug": "zahlwoerter",
    "type": "multipleChoice",
@@ -3535,6 +3937,222 @@
      "de": "Die Prüfung ist am achten Juni.",
      "fa": "امتحان هشتم ژوئن است.",
      "en": "The exam is on the eighth of June."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipialattribute-1",
+   "lessonSlug": "partizipialattribute",
+   "type": "multipleChoice",
+   "promptDE": "Die ___ Rechnung liegt auf dem Tisch.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: صورت‌حسابی که دیروز پرداخت شد روی میز است)",
+   "promptEN": "Which option is correct? (Meaning: The bill paid yesterday is on the table)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gestern bezahlte",
+     "bezahlte gestern",
+     "gestern bezahlt",
+     "gestern bezahlende"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Die gestern bezahlte Rechnung liegt auf dem Tisch.",
+   "erklaerung": [
+    {
+     "de": "Die gestern bezahlte Rechnung liegt auf dem Tisch.",
+     "fa": "صورت‌حسابی که دیروز پرداخت شد روی میز است.",
+     "en": "The bill paid yesterday is on the table."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipialattribute-2",
+   "lessonSlug": "partizipialattribute",
+   "type": "multipleChoice",
+   "promptDE": "Der im Garten ___ Hund gehört den Nachbarn.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: سگی که در باغ پارس می‌کند مال همسایه‌هاست)",
+   "promptEN": "Which option is correct? (Meaning: The dog barking in the garden belongs to the neighbours)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gebellte",
+     "bellende",
+     "bellend",
+     "bellenden"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der im Garten bellende Hund gehört den Nachbarn.",
+   "erklaerung": [
+    {
+     "de": "Der im Garten bellende Hund gehört den Nachbarn.",
+     "fa": "سگی که در باغ پارس می‌کند مال همسایه‌هاست.",
+     "en": "The dog barking in the garden belongs to the neighbours."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipialattribute-3",
+   "lessonSlug": "partizipialattribute",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: نقاشی‌ای که بچه‌ها کشیده‌اند در مدرسه آویزان است)",
+   "promptEN": "Complete with the correct form. (Meaning: The picture painted by children hangs in the school)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das von Kindern ___ Bild hängt in der Schule. (malen)",
+    "correctAnswer": "gemalte",
+    "alternatives": [
+     "malende",
+     "gemalt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das von Kindern gemalte Bild hängt in der Schule.",
+   "erklaerung": [
+    {
+     "de": "Das von Kindern gemalte Bild hängt in der Schule.",
+     "fa": "نقاشی‌ای که بچه‌ها کشیده‌اند در مدرسه آویزان است.",
+     "en": "The picture painted by children hangs in the school."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipialattribute-4",
+   "lessonSlug": "partizipialattribute",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Präposition.",
+   "promptFA": "حرف اضافه‌ی درست را کامل کن. (معنی: شهری که دورش کوه است خیلی زیباست)",
+   "promptEN": "Complete with the correct preposition. (Meaning: The town surrounded by mountains is very beautiful)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die ___ Bergen umgebene Stadt ist sehr schön.",
+    "correctAnswer": "von",
+    "alternatives": [
+     "aus",
+     "bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die von Bergen umgebene Stadt ist sehr schön.",
+   "erklaerung": [
+    {
+     "de": "Die von Bergen umgebene Stadt ist sehr schön.",
+     "fa": "شهری که دورش کوه است خیلی زیباست.",
+     "en": "The town surrounded by mountains is very beautiful."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipialattribute-5",
+   "lessonSlug": "partizipialattribute",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Fahrrad, das gestern repariert wurde, ist wieder kaputt.",
+    "instructionDE": "Schreib den Satz ohne Relativsatz, mit Partizip II. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را بدون جمله‌ی موصولی و با Partizip II بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence without a relative clause, using Partizip II. Write the whole sentence.",
+    "correctAnswer": "Das gestern reparierte Fahrrad ist wieder kaputt."
+   },
+   "explanationAfterAnswerDE": "Das gestern reparierte Fahrrad ist wieder kaputt.",
+   "erklaerung": [
+    {
+     "de": "Das gestern reparierte Fahrrad ist wieder kaputt.",
+     "fa": "دوچرخه‌ای که دیروز تعمیر شد دوباره خراب است.",
+     "en": "The bike repaired yesterday is broken again."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipialattribute-6",
+   "lessonSlug": "partizipialattribute",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Mann, der am Eingang wartet, ist mein Onkel.",
+    "instructionDE": "Schreib den Satz ohne Relativsatz, mit Partizip I. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را بدون جمله‌ی موصولی و با Partizip I بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence without a relative clause, using Partizip I. Write the whole sentence.",
+    "correctAnswer": "Der am Eingang wartende Mann ist mein Onkel."
+   },
+   "explanationAfterAnswerDE": "Der am Eingang wartende Mann ist mein Onkel.",
+   "erklaerung": [
+    {
+     "de": "Der am Eingang wartende Mann ist mein Onkel.",
+     "fa": "مردی که دم در منتظر است عمویم است.",
+     "en": "The man waiting at the entrance is my uncle."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipialattribute-7",
+   "lessonSlug": "partizipialattribute",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "das suchende Kind",
+      "right": "das Kind, das sucht"
+     },
+     {
+      "left": "das gesuchte Kind",
+      "right": "das Kind, das gesucht wird"
+     },
+     {
+      "left": "das schlafende Kind",
+      "right": "das Kind, das schläft"
+     },
+     {
+      "left": "das gefundene Kind",
+      "right": "das Kind, das gefunden wurde"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "das suchende Kind – das Kind, das sucht · das gesuchte Kind – das Kind, das gesucht wird · das schlafende Kind – das Kind, das schläft · das gefundene Kind – das Kind, das gefunden wurde",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی خودش انجام می‌دهد، Partizip II یعنی روی او انجام شده است.",
+     "en": "Partizip I means it does the action, Partizip II means the action was done to it."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipialattribute-8",
+   "lessonSlug": "partizipialattribute",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: ژاکتی که از اینترنت خریدم اندازه‌ام نیست)",
+   "promptEN": "Form a correct sentence. (Meaning: The jacket I bought online doesn’t fit me)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Internet",
+     "gekaufte",
+     "nicht",
+     "mir",
+     "Jacke",
+     "passt",
+     "im",
+     "Die"
+    ],
+    "correctSentence": "Die im Internet gekaufte Jacke passt mir nicht."
+   },
+   "explanationAfterAnswerDE": "Die im Internet gekaufte Jacke passt mir nicht.",
+   "erklaerung": [
+    {
+     "de": "Die im Internet gekaufte Jacke passt mir nicht.",
+     "fa": "ژاکتی که از اینترنت خریدم اندازه‌ام نیست.",
+     "en": "The jacket I bought online doesn’t fit me."
     }
    ]
   }

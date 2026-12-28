@@ -448,8 +448,7 @@
    "titleFA": "جملات مصدری با «zu»",
    "titleEN": "Infinitive Clauses with 'zu'",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "ergaenzungssaetze",
    "parentSlug": null,
@@ -502,6 +501,68 @@
          "en": "to feel like"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Platz von zu",
+     "headingFA": "جای zu",
+     "headingEN": "The place of zu",
+     "bodyDE": "zu steht direkt vor dem Infinitiv. Bei trennbaren Verben steht es in der Mitte: anzurufen. Bei zwei Verben steht es vor dem letzten.",
+     "teile": [
+      {
+       "fa": "در فعل جداشدنی zu وسط می‌آید:",
+       "en": "With a separable verb zu goes in the middle:"
+      },
+      {
+       "de": "Ich versuche, dich morgen **anzurufen**.",
+       "fa": "سعی می‌کنم فردا بهت زنگ بزنم.",
+       "en": "I will try to call you tomorrow."
+      },
+      {
+       "de": "Ich versuche, dich morgen zu anrufen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "با دو فعل، قبل از آخری:",
+       "en": "With two verbs, before the last one:"
+      },
+      {
+       "de": "Es ist schön, hier **arbeiten zu können**.",
+       "fa": "خوب است که می‌شود اینجا کار کرد.",
+       "en": "It is nice to be able to work here."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Hier steht kein zu",
+     "headingFA": "اینجا zu نمی‌آید",
+     "headingEN": "No zu here",
+     "bodyDE": "Nach Modalverben, nach werden und nach gehen, sehen, hören und lassen steht der Infinitiv ohne zu.",
+     "teile": [
+      {
+       "fa": "بعد از فعل وجهی و چند فعل دیگر مصدر تنها می‌آید:",
+       "en": "After modal verbs and a few others the infinitive stands alone:"
+      },
+      {
+       "de": "Ich **muss** heute **arbeiten**.",
+       "fa": "امروز باید کار کنم.",
+       "en": "I have to work today."
+      },
+      {
+       "de": "Ich muss heute zu arbeiten.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Wir **gehen** morgen **schwimmen**.",
+       "fa": "فردا می‌رویم شنا.",
+       "en": "We are going swimming tomorrow."
       }
      ]
     }
@@ -579,6 +640,7 @@
     }
    ],
    "relatedSlugs": [
+    "infinitivsaetze-genauer",
     "zu-dass",
     "dass-saetze"
    ],
@@ -586,7 +648,11 @@
     "ex-inf-1",
     "ex-inf-2",
     "ex-inf-3",
-    "ex-inf-4"
+    "ex-inf-4",
+    "ex-infinitivsaetze-5",
+    "ex-infinitivsaetze-6",
+    "ex-infinitivsaetze-7",
+    "ex-infinitivsaetze-8"
    ]
   },
   {
@@ -1180,6 +1246,181 @@
     "ex-indirekte-fragen-genauer-7",
     "ex-indirekte-fragen-genauer-8"
    ]
+  },
+  {
+   "id": "infinitivsaetze-genauer",
+   "slug": "infinitivsaetze-genauer",
+   "titleDE": "gefragt zu haben, gefragt zu werden: Infinitiv genauer",
+   "titleFA": "مصدر با zu دقیق‌تر: گذشته، مجهول و scheinen",
+   "titleEN": "The infinitive with zu in detail: past, passive and scheinen",
+   "levels": [
+    "B2"
+   ],
+   "category": "ergaenzungssaetze",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Es war vorher: … zu haben, … zu sein",
+     "headingFA": "قبلاً بوده: zu haben و zu sein",
+     "headingEN": "Something that happened earlier",
+     "bodyDE": "Liegt der Infinitivsatz zeitlich vor dem Hauptsatz, steht Partizip II + zu haben oder zu sein. Welches Hilfsverb, entscheidet das Verb wie im Perfekt.",
+     "teile": [
+      {
+       "fa": "اگر کار دوم زودتر اتفاق افتاده، Partizip II با zu haben یا zu sein می‌آید:",
+       "en": "If the second action happened earlier, use Partizip II with zu haben or zu sein:"
+      },
+      {
+       "de": "Ich bin froh, dich **getroffen zu haben**.",
+       "fa": "خوشحالم که تو را دیدم.",
+       "en": "I am glad to have met you."
+      },
+      {
+       "de": "Er behauptet, nie dort **gewesen zu sein**.",
+       "fa": "ادعا می‌کند هیچ‌وقت آنجا نبوده است.",
+       "en": "He claims never to have been there."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Passiv: … zu werden",
+     "headingFA": "مجهول: zu werden",
+     "headingEN": "The passive infinitive",
+     "bodyDE": "Tut die Person nichts, sondern passiert ihr etwas, steht Partizip II + zu werden.",
+     "teile": [
+      {
+       "fa": "وقتی کار روی شخص انجام می‌شود:",
+       "en": "When something is done to the person:"
+      },
+      {
+       "de": "Sie hofft, **eingeladen zu werden**.",
+       "fa": "امیدوار است دعوتش کنند.",
+       "en": "She hopes to be invited."
+      },
+      {
+       "de": "Er hasst es, **gestört zu werden**.",
+       "fa": "بدش می‌آید مزاحمش شوند.",
+       "en": "He hates being disturbed."
+      },
+      {
+       "de": "Er hasst es, gestört werden zu.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "scheinen, drohen, brauchen",
+     "headingFA": "scheinen، drohen، brauchen",
+     "headingEN": "scheinen, drohen, brauchen",
+     "bodyDE": "Diese Verben bilden mit dem Infinitiv eine Einheit. Hier steht kein Komma. scheinen heißt: Es sieht so aus. drohen heißt: Etwas Schlechtes kann bald passieren.",
+     "teile": [
+      {
+       "fa": "این‌ها با مصدر یک واحدند و کاما نمی‌گیرند:",
+       "en": "These form one unit with the infinitive and take no comma:"
+      },
+      {
+       "de": "Er **scheint** zu **schlafen**.",
+       "fa": "انگار خواب است.",
+       "en": "He seems to be asleep."
+      },
+      {
+       "de": "Das alte Haus **droht einzustürzen**.",
+       "fa": "خانه‌ی قدیمی در خطر ریختن است.",
+       "en": "The old house is in danger of collapsing."
+      },
+      {
+       "de": "Du **brauchst** nicht zu **warten**.",
+       "fa": "لازم نیست صبر کنی.",
+       "en": "You don’t need to wait."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich glaube, ihn schon einmal gesehen zu haben.",
+     "meaningFA": "فکر می‌کنم او را یک بار دیده‌ام.",
+     "meaningEN": "I think I have seen him once before."
+    },
+    {
+     "id": "ex-2",
+     "german": "Sie ist stolz, die Prüfung bestanden zu haben.",
+     "meaningFA": "افتخار می‌کند که در امتحان قبول شده است.",
+     "meaningEN": "She is proud to have passed the exam."
+    },
+    {
+     "id": "ex-3",
+     "german": "Er hat Angst, entlassen zu werden.",
+     "meaningFA": "می‌ترسد اخراجش کنند.",
+     "meaningEN": "He is afraid of being dismissed."
+    },
+    {
+     "id": "ex-4",
+     "german": "Der Nachbar scheint verreist zu sein.",
+     "meaningFA": "انگار همسایه به سفر رفته است.",
+     "meaningEN": "The neighbour seems to be away."
+    },
+    {
+     "id": "ex-5",
+     "german": "Wir freuen uns, hier arbeiten zu dürfen.",
+     "meaningFA": "خوشحالیم که اجازه داریم اینجا کار کنیم.",
+     "meaningEN": "We are glad to be allowed to work here."
+    },
+    {
+     "id": "ex-6",
+     "german": "Der Streit droht schlimmer zu werden.",
+     "meaningFA": "خطر این هست که دعوا بدتر شود.",
+     "meaningEN": "The argument threatens to get worse."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vier Infinitive von fragen",
+     "titleFA": "چهار مصدر از fragen",
+     "titleEN": "Four infinitives of fragen",
+     "style": "simple",
+     "columns": [
+      "jetzt oder später",
+      "vorher"
+     ],
+     "rows": [
+      {
+       "rowLabel": "aktiv",
+       "cells": [
+        "zu fragen",
+        "gefragt zu haben"
+       ]
+      },
+      {
+       "rowLabel": "passiv",
+       "cells": [
+        "gefragt zu werden",
+        "gefragt worden zu sein"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "infinitivsaetze",
+    "zu-dass"
+   ],
+   "exerciseSlugs": [
+    "ex-infinitivsaetze-genauer-1",
+    "ex-infinitivsaetze-genauer-2",
+    "ex-infinitivsaetze-genauer-3",
+    "ex-infinitivsaetze-genauer-4",
+    "ex-infinitivsaetze-genauer-5",
+    "ex-infinitivsaetze-genauer-6",
+    "ex-infinitivsaetze-genauer-7",
+    "ex-infinitivsaetze-genauer-8"
+   ]
   }
  ],
  "exercises": [
@@ -1693,6 +1934,117 @@
     {
      "fa": "«zu» بلافاصله قبل از مصدر در انتهای جمله می‌آید.",
      "en": "'zu' goes directly before the infinitive at the end."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-5",
+   "lessonSlug": "infinitivsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: یادت نرود چراغ را خاموش کنی)",
+   "promptEN": "Complete with the correct form. (Meaning: Don’t forget to turn off the light)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vergiss nicht, das Licht ___. (ausmachen)",
+    "correctAnswer": "auszumachen",
+    "alternatives": [
+     "zu ausmachen",
+     "ausmachen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Vergiss nicht, das Licht auszumachen.",
+   "erklaerung": [
+    {
+     "de": "Vergiss nicht, das Licht auszumachen.",
+     "fa": "یادت نرود چراغ را خاموش کنی.",
+     "en": "Don’t forget to turn off the light."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-6",
+   "lessonSlug": "infinitivsaetze",
+   "type": "multipleChoice",
+   "promptDE": "Ich habe keine Zeit, dich heute ___.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: امروز وقت ندارم به دیدنت بیایم)",
+   "promptEN": "Which option is correct? (Meaning: I have no time to visit you today)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "besuchen",
+     "zu besuchen",
+     "besuche",
+     "zu besuche"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ich habe keine Zeit, dich heute zu besuchen.",
+   "erklaerung": [
+    {
+     "de": "Ich habe keine Zeit, dich heute zu besuchen.",
+     "fa": "امروز وقت ندارم به دیدنت بیایم.",
+     "en": "I have no time to visit you today."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-7",
+   "lessonSlug": "infinitivsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich verspreche, dass ich pünktlich komme.",
+    "instructionDE": "Schreib den Satz mit zu + Infinitiv. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با zu + مصدر بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with zu + infinitive. Write the whole sentence.",
+    "correctAnswer": "Ich verspreche, pünktlich zu kommen."
+   },
+   "explanationAfterAnswerDE": "Ich verspreche, pünktlich zu kommen.",
+   "erklaerung": [
+    {
+     "de": "Ich verspreche, pünktlich zu kommen.",
+     "fa": "قول می‌دهم سر وقت بیایم.",
+     "en": "I promise to come on time."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-8",
+   "lessonSlug": "infinitivsaetze",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Es ist verboten,",
+      "right": "hier zu rauchen."
+     },
+     {
+      "left": "Es ist gesund,",
+      "right": "viel Wasser zu trinken."
+     },
+     {
+      "left": "Er hat vergessen,",
+      "right": "die Tür abzuschließen."
+     },
+     {
+      "left": "Wir haben vor,",
+      "right": "im Sommer ans Meer zu fahren."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Es ist verboten, – hier zu rauchen. · Es ist gesund, – viel Wasser zu trinken. · Er hat vergessen, – die Tür abzuschließen. · Wir haben vor, – im Sommer ans Meer zu fahren.",
+   "erklaerung": [
+    {
+     "fa": "قسمت دوم توضیح می‌دهد قسمت اول درباره‌ی چیست.",
+     "en": "The second part explains what the first part is about."
     }
    ]
   },
@@ -2322,6 +2674,223 @@
      "de": "Er möchte wissen, wofür wir das Geld brauchen.",
      "fa": "می‌خواهد بداند پول را برای چه لازم داریم.",
      "en": "He wants to know what we need the money for."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-genauer-1",
+   "lessonSlug": "infinitivsaetze-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Er behauptet, das Geld nicht genommen ___.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: ادعا می‌کند پول را برنداشته است)",
+   "promptEN": "Which option is correct? (Meaning: He claims not to have taken the money)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "haben",
+     "zu sein",
+     "zu haben",
+     "hat"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Er behauptet, das Geld nicht genommen zu haben.",
+   "erklaerung": [
+    {
+     "de": "Er behauptet, das Geld nicht genommen zu haben.",
+     "fa": "ادعا می‌کند پول را برنداشته است.",
+     "en": "He claims not to have taken the money."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-genauer-2",
+   "lessonSlug": "infinitivsaetze-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Sie scheint schon weggefahren ___.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: انگار دیگر رفته است)",
+   "promptEN": "Which option is correct? (Meaning: She seems to have left already)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "zu haben",
+     "zu sein",
+     "zu werden",
+     "sein"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Sie scheint schon weggefahren zu sein.",
+   "erklaerung": [
+    {
+     "de": "Sie scheint schon weggefahren zu sein.",
+     "fa": "انگار دیگر رفته است.",
+     "en": "She seems to have left already."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-genauer-3",
+   "lessonSlug": "infinitivsaetze-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: حوصله ندارم مدام مزاحمم شوند)",
+   "promptEN": "Complete with the correct form. (Meaning: I don’t want to be disturbed all the time)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe keine Lust, ständig gestört zu ___.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "worden",
+     "haben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe keine Lust, ständig gestört zu werden.",
+   "erklaerung": [
+    {
+     "de": "Ich habe keine Lust, ständig gestört zu werden.",
+     "fa": "حوصله ندارم مدام مزاحمم شوند.",
+     "en": "I don’t want to be disturbed all the time."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-genauer-4",
+   "lessonSlug": "infinitivsaetze-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Wort.",
+   "promptFA": "کلمه‌ی درست را کامل کن. (معنی: انگار بچه تب دارد)",
+   "promptEN": "Complete with the correct word. (Meaning: The child seems to have a fever)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Kind scheint Fieber ___ haben.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "um",
+     "für"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Kind scheint Fieber zu haben.",
+   "erklaerung": [
+    {
+     "de": "Das Kind scheint Fieber zu haben.",
+     "fa": "انگار بچه تب دارد.",
+     "en": "The child seems to have a fever."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-genauer-5",
+   "lessonSlug": "infinitivsaetze-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin froh, dass ich die Wohnung bekommen habe.",
+    "instructionDE": "Schreib den Satz mit zu + Infinitiv. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با zu + مصدر بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with zu + infinitive. Write the whole sentence.",
+    "correctAnswer": "Ich bin froh, die Wohnung bekommen zu haben."
+   },
+   "explanationAfterAnswerDE": "Ich bin froh, die Wohnung bekommen zu haben.",
+   "erklaerung": [
+    {
+     "de": "Ich bin froh, die Wohnung bekommen zu haben.",
+     "fa": "خوشحالم که خانه را گرفتم.",
+     "en": "I am glad to have got the flat."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-genauer-6",
+   "lessonSlug": "infinitivsaetze-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hofft, dass er eingeladen wird.",
+    "instructionDE": "Schreib den Satz mit zu + Infinitiv. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با zu + مصدر بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with zu + infinitive. Write the whole sentence.",
+    "correctAnswer": "Er hofft, eingeladen zu werden."
+   },
+   "explanationAfterAnswerDE": "Er hofft, eingeladen zu werden.",
+   "erklaerung": [
+    {
+     "de": "Er hofft, eingeladen zu werden.",
+     "fa": "امیدوار است دعوتش کنند.",
+     "en": "He hopes to be invited."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-genauer-7",
+   "lessonSlug": "infinitivsaetze-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "zu fragen",
+      "right": "ich frage"
+     },
+     {
+      "left": "gefragt zu haben",
+      "right": "ich habe gefragt"
+     },
+     {
+      "left": "gefragt zu werden",
+      "right": "ich werde gefragt"
+     },
+     {
+      "left": "gefragt worden zu sein",
+      "right": "ich bin gefragt worden"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "zu fragen – ich frage · gefragt zu haben – ich habe gefragt · gefragt zu werden – ich werde gefragt · gefragt worden zu sein – ich bin gefragt worden",
+   "erklaerung": [
+    {
+     "fa": "به haben، werden و worden دقت کن.",
+     "en": "Look at haben, werden and worden."
+    }
+   ]
+  },
+  {
+   "id": "ex-infinitivsaetze-genauer-8",
+   "lessonSlug": "infinitivsaetze-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: خوشحال است که بالاخره کار پیدا کرده است)",
+   "promptEN": "Form a correct sentence. (Meaning: She is happy to have finally found a job)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Stelle",
+     "haben",
+     "Sie",
+     "ist",
+     "gefunden",
+     "zu",
+     "eine",
+     "glücklich",
+     "endlich"
+    ],
+    "correctSentence": "Sie ist glücklich, endlich eine Stelle gefunden zu haben."
+   },
+   "explanationAfterAnswerDE": "Sie ist glücklich, endlich eine Stelle gefunden zu haben.",
+   "erklaerung": [
+    {
+     "de": "Sie ist glücklich, endlich eine Stelle gefunden zu haben.",
+     "fa": "خوشحال است که بالاخره کار پیدا کرده است.",
+     "en": "She is happy to have finally found a job."
     }
    ]
   }

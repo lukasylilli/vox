@@ -1,7 +1,7 @@
 // FILE: lib/features/grammatik/models/grammar_topic.dart
 // PURPOSE: Generisches Grammatik-Thema — EIN Schema + EIN Screen für alle
-//          eigenständigen Themen (Passiv, zu/dass, Tempusformen, Kasus,
-//          Modalverben, ...). Neues Thema = 1 JSON + 1 Registry-Zeile hier.
+//          eigenständigen Themen (Kasus, Modalverben, ...).
+//          Neues Thema = 1 JSON + 1 Registry-Zeile hier.
 import 'package:flutter/foundation.dart';
 
 @immutable
@@ -80,11 +80,6 @@ class GrammarTopicMeta {
 }
 
 const grammarTopics = <String, GrammarTopicMeta>{
-  'passiv': GrammarTopicMeta(
-    titleDe  : 'Passiv',
-    titleFa  : 'gt_passiv',
-    assetPath: 'assets/data/passiv_grammar.json',
-  ),
   'kasus': GrammarTopicMeta(
     titleDe  : 'Dativ oder Akkusativ',
     titleFa  : 'gt_kasus',
@@ -95,6 +90,7 @@ const grammarTopics = <String, GrammarTopicMeta>{
 /// Frühere Themen-Seiten, die jetzt normale Lektionen sind (Stufe 5):
 /// alte Adressen `/grammatik/thema/<id>` führen zur Lektion.
 const grammarTopicZuLektion = <String, String>{
+  'passiv'      : 'passiv-ueberblick',
   'zu-dass'     : 'zu-dass',
   'tempusformen': 'tempusformen-ueberblick',
 };

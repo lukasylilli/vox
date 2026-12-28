@@ -17,8 +17,7 @@
    "titleFA": "مجهول جریانی (Vorgangspassiv)",
    "titleEN": "The Process Passive",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "passiv",
    "parentSlug": null,
@@ -66,6 +65,63 @@
        "de": "Das Auto wird **vom Kollegen** repariert.",
        "fa": "ماشین را همکار تعمیر می‌کند.",
        "en": "The car is being repaired by the colleague."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Vom Aktiv zum Passiv",
+     "headingFA": "از معلوم به مجهول",
+     "headingEN": "From active to passive",
+     "bodyDE": "Der Akkusativ wird zum Nominativ und steht oft vorn. Das Verb richtet sich nach diesem neuen Subjekt. 'man' fällt weg.",
+     "teile": [
+      {
+       "fa": "مفعول Akkusativ فاعل تازه می‌شود، یعنی Nominativ:",
+       "en": "The accusative object becomes the new subject, so it is nominative:"
+      },
+      {
+       "de": "Man baut **einen Spielplatz**.",
+       "fa": "دارند یک زمین بازی می‌سازند.",
+       "en": "They are building a playground."
+      },
+      {
+       "de": "**Ein Spielplatz** wird gebaut.",
+       "fa": "یک زمین بازی ساخته می‌شود.",
+       "en": "A playground is being built."
+      },
+      {
+       "de": "Einen Spielplatz wird gebaut.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Vergangenheit und Nebensatz",
+     "headingFA": "گذشته و جمله‌ی فرعی",
+     "headingEN": "Past and subordinate clause",
+     "bodyDE": "In Berichten steht meist wurde + Partizip II. Das Perfekt hat worden: ist gebaut worden. Im Nebensatz steht die Form von werden am Ende.",
+     "teile": [
+      {
+       "fa": "در نوشته بیشتر wurde می‌آید، در گفت‌وگو هم ist و worden:",
+       "en": "Written texts mostly use wurde; conversation also uses ist … worden:"
+      },
+      {
+       "de": "Das Haus **wurde** 1990 **gebaut**.",
+       "fa": "این خانه سال ۱۹۹۰ ساخته شد.",
+       "en": "The house was built in 1990."
+      },
+      {
+       "de": "Das Haus **ist** 1990 **gebaut worden**.",
+       "fa": "این خانه سال ۱۹۹۰ ساخته شده است.",
+       "en": "The house was built in 1990."
+      },
+      {
+       "de": "Weißt du, wann das Haus **gebaut wurde**?",
+       "fa": "می‌دانی این خانه کی ساخته شد؟",
+       "en": "Do you know when the house was built?"
       }
      ]
     }
@@ -160,6 +216,7 @@
     }
    ],
    "relatedSlugs": [
+    "passiv-von-durch",
     "zustandspassiv",
     "passiversatz"
    ],
@@ -167,7 +224,11 @@
     "ex-vorgpass-1",
     "ex-vorgpass-2",
     "ex-vorgpass-3",
-    "ex-vorgpass-4"
+    "ex-vorgpass-4",
+    "ex-vorgangspassiv-5",
+    "ex-vorgangspassiv-6",
+    "ex-vorgangspassiv-7",
+    "ex-vorgangspassiv-8"
    ]
   },
   {
@@ -177,8 +238,7 @@
    "titleFA": "مجهول حالتی (Zustandspassiv)",
    "titleEN": "The State Passive",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "passiv",
    "parentSlug": null,
@@ -215,6 +275,66 @@
          "de": "ist",
          "fa": "نتیجه، حالا",
          "en": "the result, now"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Auch in der Vergangenheit: war",
+     "headingFA": "در گذشته هم: war",
+     "headingEN": "In the past too: war",
+     "bodyDE": "In der Vergangenheit steht war + Partizip II. wurde zeigt die Handlung, war zeigt das fertige Ergebnis.",
+     "teile": [
+      {
+       "fa": "با wurde کار را می‌بینیم، با war نتیجه را:",
+       "en": "wurde shows the action, war shows the result:"
+      },
+      {
+       "de": "Der Tisch **wurde** gerade **gedeckt**, als ich kam.",
+       "fa": "وقتی آمدم، داشتند میز را می‌چیدند.",
+       "en": "The table was being laid when I came."
+      },
+      {
+       "de": "Der Tisch **war** schon **gedeckt**, als ich kam.",
+       "fa": "وقتی آمدم، میز از قبل چیده شده بود.",
+       "en": "The table was already laid when I came."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "ist geschlossen oder ist geschlossen worden?",
+     "headingFA": "با worden یا بدون آن؟",
+     "headingEN": "With or without worden?",
+     "bodyDE": "Mit worden ist es das Perfekt vom Vorgangspassiv: Man denkt an die Handlung. Ohne worden ist es das Zustandspassiv: Man denkt an jetzt.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی worden معنی را عوض می‌کند:",
+       "en": "The word worden changes the meaning:"
+      },
+      {
+       "de": "Das Fenster **ist geschlossen**.",
+       "fa": "پنجره بسته است.",
+       "en": "The window is closed.",
+       "analyse": [
+        {
+         "de": "ist geschlossen",
+         "fa": "حالا این‌طور است",
+         "en": "that is how it is now"
+        }
+       ]
+      },
+      {
+       "de": "Das Fenster **ist geschlossen worden**.",
+       "fa": "پنجره را بسته‌اند.",
+       "en": "The window has been closed.",
+       "analyse": [
+        {
+         "de": "worden",
+         "fa": "کسی این کار را کرده است",
+         "en": "somebody did it"
         }
        ]
       }
@@ -293,13 +413,18 @@
     }
    ],
    "relatedSlugs": [
+    "zustandspassiv-genauer",
     "vorgangspassiv"
    ],
    "exerciseSlugs": [
     "ex-zustpass-1",
     "ex-zustpass-2",
     "ex-zustpass-3",
-    "ex-zustpass-4"
+    "ex-zustpass-4",
+    "ex-zustandspassiv-5",
+    "ex-zustandspassiv-6",
+    "ex-zustandspassiv-7",
+    "ex-zustandspassiv-8"
    ]
   },
   {
@@ -511,6 +636,91 @@
        "richtig": false
       }
      ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Preis, Gewicht, Inhalt",
+     "headingFA": "قیمت، وزن، محتوا",
+     "headingEN": "Price, weight, contents",
+     "bodyDE": "kosten, wiegen (5 Kilo), dauern, enthalten und passen beschreiben nur, wie etwas ist. Niemand tut etwas, also gibt es kein Passiv.",
+     "teile": [
+      {
+       "fa": "این فعل‌ها کاری را نشان نمی‌دهند، فقط می‌گویند چیزی چطور است:",
+       "en": "These verbs show no action; they only say what something is like:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "kosten",
+         "fa": "قیمت داشتن",
+         "en": "to cost"
+        },
+        {
+         "de": "dauern",
+         "fa": "طول کشیدن",
+         "en": "to last"
+        },
+        {
+         "de": "enthalten",
+         "fa": "داشتن (داخل خود)",
+         "en": "to contain"
+        },
+        {
+         "de": "passen",
+         "fa": "اندازه بودن",
+         "en": "to fit"
+        }
+       ]
+      },
+      {
+       "de": "Der Saft **enthält** viel Zucker.",
+       "fa": "این آبمیوه قند زیادی دارد.",
+       "en": "The juice contains a lot of sugar."
+      },
+      {
+       "de": "Viel Zucker wird vom Saft enthalten.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Gleiches Verb, andere Bedeutung",
+     "headingFA": "همان فعل، معنی دیگر",
+     "headingEN": "Same verb, different meaning",
+     "bodyDE": "Manche Verben haben zwei Bedeutungen. Ist eine davon eine Handlung, dann ist dort das Passiv möglich.",
+     "teile": [
+      {
+       "fa": "اگر همان فعل در معنی دیگری کار باشد، مجهول دارد:",
+       "en": "If the same verb also means an action, it has a passive:"
+      },
+      {
+       "de": "Die Tasche **wiegt** fünf Kilo.",
+       "fa": "این کیف پنج کیلو وزن دارد.",
+       "en": "The bag weighs five kilos.",
+       "analyse": [
+        {
+         "de": "wiegen",
+         "fa": "وزن داشتن: بدون مجهول",
+         "en": "to have a weight: no passive"
+        }
+       ]
+      },
+      {
+       "de": "Das Baby **wird gewogen**.",
+       "fa": "بچه را وزن می‌کنند.",
+       "en": "The baby is being weighed.",
+       "analyse": [
+        {
+         "de": "wiegen",
+         "fa": "وزن کردن: با مجهول",
+         "en": "to weigh something: passive possible"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -551,7 +761,56 @@
      "meaningEN": "She is interested in art. (reflexive, no passive)"
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Warum kein Passiv?",
+     "titleFA": "چرا مجهول ندارند؟",
+     "titleEN": "Why no passive?",
+     "style": "simple",
+     "columns": [
+      "Verben",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "reflexiv",
+       "cells": [
+        "sich freuen, sich beeilen",
+        "Ich freue mich."
+       ]
+      },
+      {
+       "rowLabel": "Bewegung, Veränderung",
+       "cells": [
+        "kommen, wachsen",
+        "Das Kind wächst."
+       ]
+      },
+      {
+       "rowLabel": "Besitz",
+       "cells": [
+        "haben, besitzen, gehören",
+        "Das gehört mir."
+       ]
+      },
+      {
+       "rowLabel": "Wissen",
+       "cells": [
+        "wissen, kennen",
+        "Ich kenne ihn."
+       ]
+      },
+      {
+       "rowLabel": "Maß und Preis",
+       "cells": [
+        "kosten, dauern, enthalten",
+        "Es kostet nichts."
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
     "vorgangspassiv"
    ],
@@ -559,7 +818,896 @@
     "ex-nichtpass-1",
     "ex-nichtpass-2",
     "ex-nichtpass-3",
-    "ex-nichtpass-4"
+    "ex-nichtpass-4",
+    "ex-nicht-passivfaehige-verben-5",
+    "ex-nicht-passivfaehige-verben-6",
+    "ex-nicht-passivfaehige-verben-7",
+    "ex-nicht-passivfaehige-verben-8"
+   ]
+  },
+  {
+   "id": "passiv-von-durch",
+   "slug": "passiv-von-durch",
+   "titleDE": "von, durch oder mit? Wer oder was steckt hinter dem Passiv?",
+   "titleFA": "von، durch یا mit؟ چه کسی یا چه چیزی در جمله‌ی مجهول",
+   "titleEN": "von, durch or mit? Who or what is behind the passive",
+   "levels": [
+    "B2"
+   ],
+   "category": "passiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Drei Präpositionen",
+     "headingFA": "سه حرف اضافه",
+     "headingEN": "Three prepositions",
+     "bodyDE": "von + Dativ nennt den, der handelt, meist eine Person. durch + Akkusativ nennt die Ursache oder den Weg, auf dem etwas passiert. mit + Dativ nennt das Werkzeug.",
+     "teile": [
+      {
+       "fa": "هر کدام چیز دیگری را نشان می‌دهد:",
+       "en": "Each one shows something different:"
+      },
+      {
+       "de": "Der Dieb wurde **von der Polizei** gefasst.",
+       "fa": "دزد را پلیس گرفت.",
+       "en": "The thief was caught by the police.",
+       "analyse": [
+        {
+         "de": "von + Dativ",
+         "fa": "کسی که کار را می‌کند",
+         "en": "the one who acts"
+        }
+       ]
+      },
+      {
+       "de": "Das Dorf wurde **durch ein Erdbeben** zerstört.",
+       "fa": "روستا بر اثر زلزله ویران شد.",
+       "en": "The village was destroyed by an earthquake.",
+       "analyse": [
+        {
+         "de": "durch + Akkusativ",
+         "fa": "علت",
+         "en": "the cause"
+        }
+       ]
+      },
+      {
+       "de": "Das Papier wird **mit der Schere** geschnitten.",
+       "fa": "کاغذ با قیچی بریده می‌شود.",
+       "en": "The paper is cut with the scissors.",
+       "analyse": [
+        {
+         "de": "mit + Dativ",
+         "fa": "ابزار",
+         "en": "the tool"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Meistens fehlt die Person",
+     "headingFA": "بیشتر وقت‌ها شخص گفته نمی‌شود",
+     "headingEN": "Mostly the person is left out",
+     "bodyDE": "Das Passiv ist praktisch, wenn man nicht weiß oder nicht sagen will, wer es war. Aus 'man' wird nie 'von man'.",
+     "teile": [
+      {
+       "fa": "اگر مهم نیست یا نمی‌دانیم چه کسی بوده، چیزی نمی‌گوییم:",
+       "en": "If it is unknown or unimportant, we say nothing:"
+      },
+      {
+       "de": "Mein Rad wurde gestohlen.",
+       "fa": "دوچرخه‌ام را دزدیدند.",
+       "en": "My bike was stolen."
+      },
+      {
+       "de": "Mein Rad wurde von man gestohlen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Perfekt im Nebensatz",
+     "headingFA": "Perfekt در جمله‌ی فرعی",
+     "headingEN": "Perfekt in a subordinate clause",
+     "bodyDE": "Im Nebensatz steht das konjugierte Verb ganz am Ende: …, dass das Geschäft geschlossen worden ist.",
+     "teile": [
+      {
+       "fa": "فعل صرف‌شده آخرین کلمه است:",
+       "en": "The conjugated verb is the very last word:"
+      },
+      {
+       "de": "Ich habe gehört, dass das Geschäft **geschlossen worden ist**.",
+       "fa": "شنیدم که این مغازه بسته شده است.",
+       "en": "I have heard that the shop has been closed down."
+      },
+      {
+       "de": "Ich habe gehört, dass das Geschäft ist geschlossen worden.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Das Bild wurde von einem Kind gemalt.",
+     "meaningFA": "این نقاشی را یک بچه کشیده است.",
+     "meaningEN": "The picture was painted by a child."
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Brücke wurde durch das Hochwasser beschädigt.",
+     "meaningFA": "پل بر اثر سیل آسیب دید.",
+     "meaningEN": "The bridge was damaged by the flood."
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Wunde wird mit Wasser gereinigt.",
+     "meaningFA": "زخم با آب تمیز می‌شود.",
+     "meaningEN": "The wound is cleaned with water."
+    },
+    {
+     "id": "ex-4",
+     "german": "Diese Krankheit wird durch Mücken übertragen.",
+     "meaningFA": "این بیماری از راه پشه منتقل می‌شود.",
+     "meaningEN": "This disease is transmitted by mosquitoes."
+    },
+    {
+     "id": "ex-5",
+     "german": "Sie wurde von allen gelobt.",
+     "meaningFA": "همه از او تعریف کردند.",
+     "meaningEN": "She was praised by everyone."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ich weiß, dass der Brief gestern abgeschickt worden ist.",
+     "meaningFA": "می‌دانم که نامه دیروز فرستاده شده است.",
+     "meaningEN": "I know that the letter was sent yesterday."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "von, durch, mit",
+     "titleFA": "von، durch و mit",
+     "titleEN": "von, durch, mit",
+     "style": "simple",
+     "columns": [
+      "Kasus",
+      "Wofür?",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "von",
+       "cells": [
+        "Dativ",
+        "wer handelt",
+        "von meiner Chefin"
+       ]
+      },
+      {
+       "rowLabel": "durch",
+       "cells": [
+        "Akkusativ",
+        "Ursache, Weg",
+        "durch den Regen"
+       ]
+      },
+      {
+       "rowLabel": "mit",
+       "cells": [
+        "Dativ",
+        "Werkzeug",
+        "mit einem Messer"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "vorgangspassiv",
+    "akkusativ-dativ-im-passiv"
+   ],
+   "exerciseSlugs": [
+    "ex-passiv-von-durch-1",
+    "ex-passiv-von-durch-2",
+    "ex-passiv-von-durch-3",
+    "ex-passiv-von-durch-4",
+    "ex-passiv-von-durch-5",
+    "ex-passiv-von-durch-6",
+    "ex-passiv-von-durch-7",
+    "ex-passiv-von-durch-8"
+   ]
+  },
+  {
+   "id": "zustandspassiv-genauer",
+   "slug": "zustandspassiv-genauer",
+   "titleDE": "ist angekommen, ist bezahlt, ist umgeben: Zustandspassiv genauer",
+   "titleFA": "Zustandspassiv دقیق‌تر: مجهول است یا Perfekt؟",
+   "titleEN": "The state passive in detail: is it passive or Perfekt?",
+   "levels": [
+    "B2"
+   ],
+   "category": "passiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Passiv oder Perfekt?",
+     "headingFA": "مجهول یا Perfekt؟",
+     "headingEN": "Passive or Perfekt?",
+     "bodyDE": "Beide Formen haben sein + Partizip II. Probe: Passt ein Satz mit 'man hat'? Dann ist es ein Zustandspassiv. Passt er nicht, ist es das Perfekt eines Verbs mit sein.",
+     "teile": [
+      {
+       "fa": "هر دو sein + Partizip II دارند. امتحان کن: با man جور درمی‌آید؟",
+       "en": "Both have sein + Partizip II. Test it: does a sentence with man work?"
+      },
+      {
+       "de": "Die Rechnung **ist bezahlt**.",
+       "fa": "صورت‌حساب پرداخت شده است.",
+       "en": "The bill is paid.",
+       "analyse": [
+        {
+         "de": "man hat … bezahlt",
+         "fa": "جور است: مجهول",
+         "en": "works: passive"
+        }
+       ]
+      },
+      {
+       "de": "Der Zug **ist angekommen**.",
+       "fa": "قطار رسیده است.",
+       "en": "The train has arrived.",
+       "analyse": [
+        {
+         "de": "angekommen",
+         "fa": "خود قطار رسیده: Perfekt",
+         "en": "the train did it: Perfekt"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Nur mit einem Ergebnis, das bleibt",
+     "headingFA": "فقط وقتی نتیجه‌ای می‌ماند",
+     "headingEN": "Only with a result that stays",
+     "bodyDE": "Das Zustandspassiv passt nur zu Verben, nach denen man ein Ergebnis sieht: öffnen, kochen, reparieren. Bei loben, fragen oder suchen bleibt nichts Sichtbares; dort steht wurde.",
+     "teile": [
+      {
+       "fa": "بعد از بعضی کارها چیزی باقی نمی‌ماند؛ آن‌وقت wurde درست است:",
+       "en": "After some actions nothing remains; then wurde is correct:"
+      },
+      {
+       "de": "Das Kind **wurde gelobt**.",
+       "fa": "از بچه تعریف کردند.",
+       "en": "The child was praised."
+      },
+      {
+       "de": "Das Kind ist gelobt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Zustände mit von und feste Ausdrücke",
+     "headingFA": "حالت با von و ترکیب‌های ثابت",
+     "headingEN": "States with von and fixed phrases",
+     "bodyDE": "Manche Sätze beschreiben einen dauernden Zustand, oft mit von: von Bergen umgeben, davon überzeugt.",
+     "teile": [
+      {
+       "fa": "بعضی جمله‌ها وضعی همیشگی را می‌گویند:",
+       "en": "Some sentences describe a lasting state:"
+      },
+      {
+       "de": "Das Dorf **ist von Bergen umgeben**.",
+       "fa": "دور روستا را کوه گرفته است.",
+       "en": "The village is surrounded by mountains."
+      },
+      {
+       "de": "Ich **bin davon überzeugt**.",
+       "fa": "به این باور دارم.",
+       "en": "I am convinced of it."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Strecke ist bis Montag gesperrt.",
+     "meaningFA": "این مسیر تا دوشنبه بسته است.",
+     "meaningEN": "The line is closed until Monday."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Garten ist von einer Mauer umgeben.",
+     "meaningFA": "دور باغ دیوار است.",
+     "meaningEN": "The garden is surrounded by a wall."
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Museum war den ganzen Winter geschlossen.",
+     "meaningFA": "موزه تمام زمستان بسته بود.",
+     "meaningEN": "The museum was closed all winter."
+    },
+    {
+     "id": "ex-4",
+     "german": "Bis morgen wird alles erledigt sein.",
+     "meaningFA": "تا فردا همه چیز انجام شده است.",
+     "meaningEN": "Everything will be done by tomorrow."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Platz neben mir ist besetzt.",
+     "meaningFA": "صندلی کنار من پر است.",
+     "meaningEN": "The seat next to me is taken."
+    },
+    {
+     "id": "ex-6",
+     "german": "Das Formular ist nicht unterschrieben.",
+     "meaningFA": "این فرم امضا نشده است.",
+     "meaningEN": "The form is not signed."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zustandspassiv in allen Zeiten",
+     "titleFA": "Zustandspassiv در همه‌ی زمان‌ها",
+     "titleEN": "The state passive in all tenses",
+     "style": "simple",
+     "columns": [
+      "Form",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Präsens",
+       "cells": [
+        "ist + Partizip II",
+        "Der Weg ist gesperrt."
+       ]
+      },
+      {
+       "rowLabel": "Präteritum",
+       "cells": [
+        "war + Partizip II",
+        "Der Weg war gesperrt."
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "ist + Partizip II + gewesen",
+        "Der Weg ist gesperrt gewesen."
+       ]
+      },
+      {
+       "rowLabel": "Plusquamperfekt",
+       "cells": [
+        "war + Partizip II + gewesen",
+        "Der Weg war gesperrt gewesen."
+       ]
+      },
+      {
+       "rowLabel": "Futur I",
+       "cells": [
+        "wird + Partizip II + sein",
+        "Der Weg wird gesperrt sein."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "zustandspassiv",
+    "vorgangspassiv",
+    "perfekt"
+   ],
+   "exerciseSlugs": [
+    "ex-zustandspassiv-genauer-1",
+    "ex-zustandspassiv-genauer-2",
+    "ex-zustandspassiv-genauer-3",
+    "ex-zustandspassiv-genauer-4",
+    "ex-zustandspassiv-genauer-5",
+    "ex-zustandspassiv-genauer-6",
+    "ex-zustandspassiv-genauer-7",
+    "ex-zustandspassiv-genauer-8"
+   ]
+  },
+  {
+   "id": "passiv-ueberblick",
+   "slug": "passiv-ueberblick",
+   "titleDE": "Passiv im Überblick",
+   "titleFA": "مجهول در یک نگاه: ساخت، es و شکل‌ها",
+   "titleEN": "Passive at a Glance",
+   "levels": [
+    "B1"
+   ],
+   "category": "passiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "In zwei Schritten zum Passiv",
+     "headingFA": "در دو قدم به مجهول",
+     "headingEN": "Two steps to the passive",
+     "bodyDE": "Schritt 1: Das Subjekt fällt weg. Schritt 2: Der Akkusativ wird zum neuen Subjekt im Nominativ. Das Verb ist werden + Partizip II.",
+     "teile": [
+      {
+       "fa": "اول فاعل را بردار، بعد Akkusativ را Nominativ کن:",
+       "en": "First drop the subject, then turn the accusative into a nominative:"
+      },
+      {
+       "de": "Ich schreibe **einen Brief**.",
+       "fa": "نامه‌ای می‌نویسم.",
+       "en": "I am writing a letter."
+      },
+      {
+       "de": "**Ein Brief** wird geschrieben.",
+       "fa": "نامه‌ای نوشته می‌شود.",
+       "en": "A letter is being written."
+      },
+      {
+       "de": "Einen Brief wird geschrieben.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Dativ bleibt Dativ",
+     "headingFA": "Dativ همان Dativ می‌ماند",
+     "headingEN": "The dative stays dative",
+     "bodyDE": "Ein Dativ wird im Passiv nicht zum Subjekt. Er bleibt, wie er ist, und das Verb steht in der 3. Person Singular.",
+     "teile": [
+      {
+       "fa": "مفعول Dativ عوض نمی‌شود:",
+       "en": "A dative object does not change:"
+      },
+      {
+       "de": "Er hilft **mir**.",
+       "fa": "او به من کمک می‌کند.",
+       "en": "He helps me."
+      },
+      {
+       "de": "**Mir** wird geholfen.",
+       "fa": "به من کمک می‌شود.",
+       "en": "I am being helped."
+      },
+      {
+       "de": "Ich werde geholfen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "'es' hält den ersten Platz frei",
+     "headingFA": "es جای اول را پر می‌کند",
+     "headingEN": "es fills the first place",
+     "bodyDE": "Gibt es kein Subjekt, steht am Satzanfang es. Steht dort ein anderes Wort, fällt es weg.",
+     "teile": [
+      {
+       "fa": "وقتی فاعلی نیست، اول جمله نباید خالی بماند:",
+       "en": "If there is no subject, the first place must not stay empty:"
+      },
+      {
+       "de": "**Es** wird getanzt.",
+       "fa": "دارند می‌رقصند.",
+       "en": "There is dancing."
+      },
+      {
+       "de": "**Heute** wird getanzt.",
+       "fa": "امروز رقص هست.",
+       "en": "There is dancing today."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Sechs Formen, die man oft trifft",
+     "headingFA": "شش شکلی که زیاد می‌بینی",
+     "headingEN": "Six forms you will often meet",
+     "bodyDE": "Diese Formen haben eigene Lektionen. Hier sieht man sie einmal nebeneinander.",
+     "teile": [
+      {
+       "fa": "هر کدام درس خودش را دارد؛ اینجا فقط کنار هم:",
+       "en": "Each has a lesson of its own; here they are side by side:"
+      },
+      {
+       "de": "Das Haus **wird gebaut**.",
+       "fa": "خانه دارد ساخته می‌شود.",
+       "en": "The house is being built.",
+       "analyse": [
+        {
+         "de": "werden",
+         "fa": "کار در جریان",
+         "en": "action in progress"
+        }
+       ]
+      },
+      {
+       "de": "Das Haus **ist gebaut**.",
+       "fa": "خانه ساخته شده است.",
+       "en": "The house is built.",
+       "analyse": [
+        {
+         "de": "sein",
+         "fa": "نتیجه",
+         "en": "result"
+        }
+       ]
+      },
+      {
+       "de": "Das Haus **muss gebaut werden**.",
+       "fa": "خانه باید ساخته شود.",
+       "en": "The house must be built.",
+       "analyse": [
+        {
+         "de": "müssen",
+         "fa": "با فعل وجهی",
+         "en": "with a modal verb"
+        }
+       ]
+      },
+      {
+       "de": "Wir **lassen** das Haus **bauen**.",
+       "fa": "می‌دهیم خانه را بسازند.",
+       "en": "We are having the house built.",
+       "analyse": [
+        {
+         "de": "lassen",
+         "fa": "به کسی سپردن",
+         "en": "have it done"
+        }
+       ]
+      },
+      {
+       "de": "Das **lässt sich** machen.",
+       "fa": "این شدنی است.",
+       "en": "That can be done.",
+       "analyse": [
+        {
+         "de": "sich lassen",
+         "fa": "ممکن بودن",
+         "en": "it is possible"
+        }
+       ]
+      },
+      {
+       "de": "Ich **bekomme** das Paket **geliefert**.",
+       "fa": "بسته را برایم می‌آورند.",
+       "en": "I get the parcel delivered.",
+       "analyse": [
+        {
+         "de": "bekommen",
+         "fa": "گیرنده فاعل است",
+         "en": "the receiver is the subject"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Hier wird ein neues Krankenhaus gebaut.",
+     "meaningFA": "اینجا بیمارستان تازه‌ای ساخته می‌شود.",
+     "meaningEN": "A new hospital is being built here."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ihm wurde für die Hilfe gedankt.",
+     "meaningFA": "از او به خاطر کمکش تشکر کردند.",
+     "meaningEN": "He was thanked for his help."
+    },
+    {
+     "id": "ex-3",
+     "german": "Der Tisch war schon gedeckt.",
+     "meaningFA": "میز از قبل چیده شده بود.",
+     "meaningEN": "The table was already laid."
+    },
+    {
+     "id": "ex-4",
+     "german": "Das Haus wird nächstes Jahr verkauft werden.",
+     "meaningFA": "این خانه سال آینده فروخته خواهد شد.",
+     "meaningEN": "The house will be sold next year."
+    },
+    {
+     "id": "ex-5",
+     "german": "Das Auto muss repariert werden.",
+     "meaningFA": "ماشین باید تعمیر شود.",
+     "meaningEN": "The car must be repaired."
+    },
+    {
+     "id": "ex-6",
+     "german": "Es wurde bis Mitternacht getanzt.",
+     "meaningFA": "تا نیمه‌شب رقصیدند.",
+     "meaningEN": "There was dancing until midnight."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Vorgang und Zustand in allen Zeiten",
+     "titleFA": "کار و نتیجه در همه‌ی زمان‌ها",
+     "titleEN": "Action and result in all tenses",
+     "style": "simple",
+     "columns": [
+      "Vorgangspassiv",
+      "Zustandspassiv"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Präsens",
+       "cells": [
+        "wird gebaut",
+        "ist gebaut"
+       ]
+      },
+      {
+       "rowLabel": "Präteritum",
+       "cells": [
+        "wurde gebaut",
+        "war gebaut"
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "ist gebaut worden",
+        "ist gebaut gewesen"
+       ]
+      },
+      {
+       "rowLabel": "Plusquamperfekt",
+       "cells": [
+        "war gebaut worden",
+        "war gebaut gewesen"
+       ]
+      },
+      {
+       "rowLabel": "Futur I",
+       "cells": [
+        "wird gebaut werden",
+        "wird gebaut sein"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "vorgangspassiv",
+    "zustandspassiv",
+    "passiv-mit-modalverb",
+    "akkusativ-dativ-im-passiv",
+    "passiversatz"
+   ],
+   "exerciseSlugs": [
+    "ex-passiv-ueberblick-1",
+    "ex-passiv-ueberblick-2",
+    "ex-passiv-ueberblick-3",
+    "ex-passiv-ueberblick-4",
+    "ex-passiv-ueberblick-5",
+    "ex-passiv-ueberblick-6",
+    "ex-passiv-ueberblick-7",
+    "ex-passiv-ueberblick-8"
+   ]
+  },
+  {
+   "id": "passiv-ohne-subjekt",
+   "slug": "passiv-ohne-subjekt",
+   "titleDE": "Hier wird nicht geraucht: Passiv ohne Subjekt",
+   "titleFA": "مجهول بدون فاعل: کاری که «مردم» می‌کنند",
+   "titleEN": "The passive without a subject: what people in general do",
+   "levels": [
+    "B2"
+   ],
+   "category": "passiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Man sieht nur die Tätigkeit",
+     "headingFA": "فقط خود کار دیده می‌شود",
+     "headingEN": "Only the activity counts",
+     "bodyDE": "Auch Verben ohne Akkusativ können ein Passiv haben, wenn Menschen etwas tun: arbeiten, tanzen, lachen. Dann gibt es kein Subjekt und das Verb steht immer im Singular: wird, wurde.",
+     "teile": [
+      {
+       "fa": "فعل‌هایی مثل tanzen و arbeiten مفعول ندارند، ولی باز هم مجهول می‌شوند. فعل همیشه مفرد است:",
+       "en": "Verbs such as tanzen and arbeiten have no object but still form a passive. The verb is always singular:"
+      },
+      {
+       "de": "Hier **wird** auch nachts **gearbeitet**.",
+       "fa": "اینجا شب‌ها هم کار می‌کنند.",
+       "en": "People work here at night too."
+      },
+      {
+       "de": "Auf der Party **wurde** viel **gelacht**.",
+       "fa": "در مهمانی زیاد خندیدند.",
+       "en": "There was a lot of laughter at the party."
+      },
+      {
+       "de": "Auf der Party wurden viel gelacht.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "'es' nur ganz vorn",
+     "headingFA": "es فقط اول جمله",
+     "headingEN": "es only at the very beginning",
+     "bodyDE": "es füllt nur den ersten Platz. In der Satzmitte und im Nebensatz fällt es weg.",
+     "teile": [
+      {
+       "fa": "در وسط جمله و در جمله‌ی فرعی es نمی‌آید:",
+       "en": "In the middle of a sentence and in a subordinate clause there is no es:"
+      },
+      {
+       "de": "**Es** wurde lange diskutiert.",
+       "fa": "مدت زیادی بحث کردند.",
+       "en": "There was a long discussion."
+      },
+      {
+       "de": "Gestern wurde lange diskutiert.",
+       "fa": "دیروز مدت زیادی بحث کردند.",
+       "en": "There was a long discussion yesterday."
+      },
+      {
+       "de": "Gestern wurde es lange diskutiert.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich freue mich, dass hier getanzt **wird**.",
+       "fa": "خوشحالم که اینجا می‌رقصند.",
+       "en": "I am glad that there is dancing here."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Als Regel oder Befehl",
+     "headingFA": "به‌عنوان قانون یا دستور",
+     "headingEN": "As a rule or an order",
+     "bodyDE": "Mit diesem Passiv gibt man auch Regeln und klare Anweisungen, zum Beispiel für Kinder oder auf Schildern.",
+     "teile": [
+      {
+       "fa": "برای قانون یا دستور جدی هم به کار می‌رود:",
+       "en": "It is also used for rules and firm orders:"
+      },
+      {
+       "de": "Jetzt **wird geschlafen**!",
+       "fa": "حالا وقت خواب است!",
+       "en": "Time to sleep now!"
+      },
+      {
+       "de": "Hier **wird** nicht **gerannt**!",
+       "fa": "اینجا نمی‌دوند!",
+       "en": "No running here!"
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Im Kurs wird viel gelacht.",
+     "meaningFA": "در کلاس زیاد می‌خندیم.",
+     "meaningEN": "There is a lot of laughter in class."
+    },
+    {
+     "id": "ex-2",
+     "german": "Auf dem Fest wurde die ganze Nacht getanzt.",
+     "meaningFA": "در جشن تمام شب رقصیدند.",
+     "meaningEN": "People danced all night at the party."
+    },
+    {
+     "id": "ex-3",
+     "german": "Hier wird nicht telefoniert!",
+     "meaningFA": "اینجا جای تلفن‌زدن نیست!",
+     "meaningEN": "No phone calls here!"
+    },
+    {
+     "id": "ex-4",
+     "german": "Es wird um Ruhe gebeten.",
+     "meaningFA": "لطفاً سکوت را رعایت کنید.",
+     "meaningEN": "Quiet, please."
+    },
+    {
+     "id": "ex-5",
+     "german": "An der Tür wurde geklopft.",
+     "meaningFA": "در زدند.",
+     "meaningEN": "There was a knock at the door."
+    },
+    {
+     "id": "ex-6",
+     "german": "Sonntags wird bei uns lange geschlafen.",
+     "meaningFA": "ما یکشنبه‌ها تا دیروقت می‌خوابیم.",
+     "meaningEN": "On Sundays we sleep late at our place."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Von man zum Passiv",
+     "titleFA": "از man به مجهول",
+     "titleEN": "From man to the passive",
+     "style": "simple",
+     "columns": [
+      "mit man",
+      "Passiv"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Präsens",
+       "cells": [
+        "Man tanzt hier.",
+        "Hier wird getanzt."
+       ]
+      },
+      {
+       "rowLabel": "Präteritum",
+       "cells": [
+        "Man tanzte hier.",
+        "Hier wurde getanzt."
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "Man hat hier getanzt.",
+        "Hier ist getanzt worden."
+       ]
+      },
+      {
+       "rowLabel": "mit Modalverb",
+       "cells": [
+        "Man darf hier tanzen.",
+        "Hier darf getanzt werden."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "passiv-ueberblick",
+    "akkusativ-dativ-im-passiv",
+    "pronomen-es"
+   ],
+   "exerciseSlugs": [
+    "ex-passiv-ohne-subjekt-1",
+    "ex-passiv-ohne-subjekt-2",
+    "ex-passiv-ohne-subjekt-3",
+    "ex-passiv-ohne-subjekt-4",
+    "ex-passiv-ohne-subjekt-5",
+    "ex-passiv-ohne-subjekt-6",
+    "ex-passiv-ohne-subjekt-7",
+    "ex-passiv-ohne-subjekt-8"
    ]
   }
  ],
@@ -665,6 +1813,117 @@
    ]
   },
   {
+   "id": "ex-vorgangspassiv-5",
+   "lessonSlug": "vorgangspassiv",
+   "type": "multipleChoice",
+   "promptDE": "Die Briefe ___ gestern verschickt.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: نامه‌ها دیروز فرستاده شدند)",
+   "promptEN": "Which option is correct? (Meaning: The letters were sent yesterday)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "wurde",
+     "werden",
+     "wurden",
+     "worden"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Briefe wurden gestern verschickt.",
+   "erklaerung": [
+    {
+     "de": "Die Briefe wurden gestern verschickt.",
+     "fa": "نامه‌ها دیروز فرستاده شدند.",
+     "en": "The letters were sent yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-6",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این قصر کی ساخته شد؟)",
+   "promptEN": "Complete with the correct form. (Meaning: When was this castle built?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wann ___ dieses Schloss gebaut?",
+    "correctAnswer": "wurde",
+    "alternatives": [
+     "wurden",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wann wurde dieses Schloss gebaut?",
+   "erklaerung": [
+    {
+     "de": "Wann wurde dieses Schloss gebaut?",
+     "fa": "این قصر کی ساخته شد؟",
+     "en": "When was this castle built?"
+    }
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-7",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man repariert den Aufzug.",
+    "instructionDE": "Setze den Satz ins Passiv (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن (Präsens). کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive (present). Write the whole sentence.",
+    "correctAnswer": "Der Aufzug wird repariert."
+   },
+   "explanationAfterAnswerDE": "Der Aufzug wird repariert.",
+   "erklaerung": [
+    {
+     "de": "Der Aufzug wird repariert.",
+     "fa": "آسانسور دارد تعمیر می‌شود.",
+     "en": "The lift is being repaired."
+    }
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-8",
+   "lessonSlug": "vorgangspassiv",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Das Essen wird gekocht.",
+      "right": "Präsens"
+     },
+     {
+      "left": "Das Essen wurde gekocht.",
+      "right": "Präteritum"
+     },
+     {
+      "left": "Das Essen ist gekocht worden.",
+      "right": "Perfekt"
+     },
+     {
+      "left": "Das Essen wird gekocht werden.",
+      "right": "Futur I"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Essen wird gekocht. – Präsens · Das Essen wurde gekocht. – Präteritum · Das Essen ist gekocht worden. – Perfekt · Das Essen wird gekocht werden. – Futur I",
+   "erklaerung": [
+    {
+     "fa": "به شکل werden و به worden دقت کن.",
+     "en": "Look at the form of werden and at worden."
+    }
+   ]
+  },
+  {
    "id": "ex-zustpass-1",
    "lessonSlug": "zustandspassiv",
    "type": "multipleChoice",
@@ -761,6 +2020,110 @@
     {
      "fa": "Zustandspassiv در Präteritum: «war/waren» + Partizip II.",
      "en": "State passive in the past: 'war/waren' + Partizip II."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-5",
+   "lessonSlug": "zustandspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: غذا آماده است و میز هم چیده شده)",
+   "promptEN": "Complete with the correct form. (Meaning: The food is ready and the table is already laid)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Essen ist fertig und der Tisch ___ schon gedeckt.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "wird",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Essen ist fertig und der Tisch ist schon gedeckt.",
+   "erklaerung": [
+    {
+     "de": "Das Essen ist fertig und der Tisch ist schon gedeckt.",
+     "fa": "غذا آماده است و میز هم چیده شده.",
+     "en": "The food is ready and the table is already laid."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-6",
+   "lessonSlug": "zustandspassiv",
+   "type": "multipleChoice",
+   "promptDE": "Im Moment ___ die Straße repariert, man kann nicht durchfahren.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: الان خیابان در حال تعمیر است و نمی‌شود رد شد)",
+   "promptEN": "Which option is correct? (Meaning: The street is being repaired at the moment; you can’t drive through)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ist",
+     "war",
+     "wird",
+     "hat"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Im Moment wird die Straße repariert, man kann nicht durchfahren.",
+   "erklaerung": [
+    {
+     "de": "Im Moment wird die Straße repariert, man kann nicht durchfahren.",
+     "fa": "الان خیابان در حال تعمیر است و نمی‌شود رد شد.",
+     "en": "The street is being repaired at the moment; you can’t drive through."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-7",
+   "lessonSlug": "zustandspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat das Auto verkauft.",
+    "instructionDE": "Schreib das Ergebnis mit 'sein' (Zustandspassiv, Präsens). Beginne mit 'Das Auto'. Schreib den ganzen Satz.",
+    "instructionFA": "نتیجه را با «sein» بنویس (Zustandspassiv، Präsens). با «Das Auto» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the result with 'sein' (state passive, present). Start with 'Das Auto'. Write the whole sentence.",
+    "correctAnswer": "Das Auto ist verkauft."
+   },
+   "explanationAfterAnswerDE": "Das Auto ist verkauft.",
+   "erklaerung": [
+    {
+     "de": "Das Auto ist verkauft.",
+     "fa": "ماشین فروخته شده است.",
+     "en": "The car is sold."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-8",
+   "lessonSlug": "zustandspassiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: چمدان‌ها از دیروز بسته شده‌اند)",
+   "promptEN": "Form a correct sentence. (Meaning: The suitcases have been packed since yesterday)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "gestern",
+     "Die",
+     "schon",
+     "sind",
+     "seit",
+     "Koffer",
+     "gepackt"
+    ],
+    "correctSentence": "Die Koffer sind schon seit gestern gepackt."
+   },
+   "explanationAfterAnswerDE": "Die Koffer sind schon seit gestern gepackt.",
+   "erklaerung": [
+    {
+     "de": "Die Koffer sind schon seit gestern gepackt.",
+     "fa": "چمدان‌ها از دیروز بسته شده‌اند.",
+     "en": "The suitcases have been packed since yesterday."
     }
    ]
   },
@@ -978,6 +2341,984 @@
     {
      "fa": "«schreiben» مفعول Akkusativ دارد و می‌تواند مجهول شود.",
      "en": "'schreiben' has an accusative object and can form the passive."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-5",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz kann ein Passiv bilden?",
+   "promptFA": "کدام جمله را می‌شود مجهول کرد؟",
+   "promptEN": "Which sentence can be put in the passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Kleid kostet viel.",
+     "Die Flasche enthält Öl.",
+     "Der Arzt wiegt das Baby.",
+     "Das Kleid passt mir."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der Arzt wiegt das Baby.",
+   "erklaerung": [
+    {
+     "de": "Der Arzt wiegt das Baby.",
+     "fa": "دکتر بچه را وزن می‌کند.",
+     "en": "The doctor is weighing the baby."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-6",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man wiegt das Paket.",
+    "instructionDE": "Setze den Satz ins Passiv (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن (Präsens). کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive (present). Write the whole sentence.",
+    "correctAnswer": "Das Paket wird gewogen."
+   },
+   "explanationAfterAnswerDE": "Das Paket wird gewogen.",
+   "erklaerung": [
+    {
+     "de": "Das Paket wird gewogen.",
+     "fa": "بسته را وزن می‌کنند.",
+     "en": "The parcel is being weighed."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-7",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این اتاق شبی هشتاد یورو است)",
+   "promptEN": "Complete with the correct form. (Meaning: The room costs eighty euros a night)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Zimmer ___ achtzig Euro pro Nacht.",
+    "correctAnswer": "kostet",
+    "alternatives": [
+     "wird gekostet",
+     "ist gekostet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Zimmer kostet achtzig Euro pro Nacht.",
+   "erklaerung": [
+    {
+     "de": "Das Zimmer kostet achtzig Euro pro Nacht.",
+     "fa": "این اتاق شبی هشتاد یورو است.",
+     "en": "The room costs eighty euros a night."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-8",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "kosten",
+      "right": "Preis"
+     },
+     {
+      "left": "dauern",
+      "right": "Zeit"
+     },
+     {
+      "left": "enthalten",
+      "right": "Inhalt"
+     },
+     {
+      "left": "gehören",
+      "right": "Besitz"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "kosten – Preis · dauern – Zeit · enthalten – Inhalt · gehören – Besitz",
+   "erklaerung": [
+    {
+     "fa": "هیچ‌کدام از این فعل‌ها کار نیستند، پس مجهول ندارند.",
+     "en": "None of these verbs is an action, so they have no passive."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-von-durch-1",
+   "lessonSlug": "passiv-von-durch",
+   "type": "multipleChoice",
+   "promptDE": "Der Roman wurde ___ einer jungen Autorin geschrieben.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: این رمان را یک نویسنده‌ی جوان نوشته است)",
+   "promptEN": "Which option is correct? (Meaning: The novel was written by a young author)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "durch",
+     "mit",
+     "von",
+     "bei"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der Roman wurde von einer jungen Autorin geschrieben.",
+   "erklaerung": [
+    {
+     "de": "Der Roman wurde von einer jungen Autorin geschrieben.",
+     "fa": "این رمان را یک نویسنده‌ی جوان نوشته است.",
+     "en": "The novel was written by a young author."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-von-durch-2",
+   "lessonSlug": "passiv-von-durch",
+   "type": "multipleChoice",
+   "promptDE": "Das Dach wurde ___ den Sturm beschädigt.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: سقف بر اثر توفان آسیب دید)",
+   "promptEN": "Which option is correct? (Meaning: The roof was damaged by the storm)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "von",
+     "durch",
+     "mit",
+     "aus"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das Dach wurde durch den Sturm beschädigt.",
+   "erklaerung": [
+    {
+     "de": "Das Dach wurde durch den Sturm beschädigt.",
+     "fa": "سقف بر اثر توفان آسیب دید.",
+     "en": "The roof was damaged by the storm."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-von-durch-3",
+   "lessonSlug": "passiv-von-durch",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Präposition.",
+   "promptFA": "حرف اضافه‌ی درست را کامل کن. (معنی: نان با چاقو بریده می‌شود)",
+   "promptEN": "Complete with the correct preposition. (Meaning: The bread is cut with a knife)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Brot wird ___ einem Messer geschnitten.",
+    "correctAnswer": "mit",
+    "alternatives": [
+     "von",
+     "durch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Brot wird mit einem Messer geschnitten.",
+   "erklaerung": [
+    {
+     "de": "Das Brot wird mit einem Messer geschnitten.",
+     "fa": "نان با چاقو بریده می‌شود.",
+     "en": "The bread is cut with a knife."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-von-durch-4",
+   "lessonSlug": "passiv-von-durch",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: می‌گوید به او خبر نداده‌اند)",
+   "promptEN": "Complete with the correct form. (Meaning: He says that he was not informed)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er sagt, dass er nicht informiert worden ___.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er sagt, dass er nicht informiert worden ist.",
+   "erklaerung": [
+    {
+     "de": "Er sagt, dass er nicht informiert worden ist.",
+     "fa": "می‌گوید به او خبر نداده‌اند.",
+     "en": "He says that he was not informed."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-von-durch-5",
+   "lessonSlug": "passiv-von-durch",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Eine Ärztin untersucht den Jungen.",
+    "instructionDE": "Setze den Satz ins Passiv (Präsens) mit 'von'. Beginne mit 'Der Junge'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با «von» مجهول کن (Präsens). با «Der Junge» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive (present) with 'von'. Start with 'Der Junge'. Write the whole sentence.",
+    "correctAnswer": "Der Junge wird von einer Ärztin untersucht."
+   },
+   "explanationAfterAnswerDE": "Der Junge wird von einer Ärztin untersucht.",
+   "erklaerung": [
+    {
+     "de": "Der Junge wird von einer Ärztin untersucht.",
+     "fa": "پسر را یک خانم دکتر معاینه می‌کند.",
+     "en": "The boy is being examined by a doctor."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-von-durch-6",
+   "lessonSlug": "passiv-von-durch",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ein Feuer zerstörte die Halle.",
+    "instructionDE": "Setze den Satz ins Passiv (Präteritum) mit 'durch'. Beginne mit 'Die Halle'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با «durch» مجهول کن (Präteritum). با «Die Halle» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive (past) with 'durch'. Start with 'Die Halle'. Write the whole sentence.",
+    "correctAnswer": "Die Halle wurde durch ein Feuer zerstört."
+   },
+   "explanationAfterAnswerDE": "Die Halle wurde durch ein Feuer zerstört.",
+   "erklaerung": [
+    {
+     "de": "Die Halle wurde durch ein Feuer zerstört.",
+     "fa": "سالن بر اثر آتش‌سوزی نابود شد.",
+     "en": "The hall was destroyed by a fire."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-von-durch-7",
+   "lessonSlug": "passiv-von-durch",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "vom Chef",
+      "right": "Person"
+     },
+     {
+      "left": "durch den Regen",
+      "right": "Ursache"
+     },
+     {
+      "left": "mit der Schere",
+      "right": "Werkzeug"
+     },
+     {
+      "left": "in der Küche",
+      "right": "Ort"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "vom Chef – Person · durch den Regen – Ursache · mit der Schere – Werkzeug · in der Küche – Ort",
+   "erklaerung": [
+    {
+     "fa": "von برای شخص، durch برای علت و mit برای ابزار است.",
+     "en": "von is for a person, durch for a cause and mit for a tool."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-von-durch-8",
+   "lessonSlug": "passiv-von-durch",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: خوانده‌ام که موزه دوباره باز شده است)",
+   "promptEN": "Form a correct sentence. (Meaning: I have read that the museum has been reopened)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "habe",
+     "das",
+     "Ich",
+     "ist",
+     "dass",
+     "gelesen",
+     "wieder",
+     "worden",
+     "Museum",
+     "eröffnet"
+    ],
+    "correctSentence": "Ich habe gelesen, dass das Museum wieder eröffnet worden ist."
+   },
+   "explanationAfterAnswerDE": "Ich habe gelesen, dass das Museum wieder eröffnet worden ist.",
+   "erklaerung": [
+    {
+     "de": "Ich habe gelesen, dass das Museum wieder eröffnet worden ist.",
+     "fa": "خوانده‌ام که موزه دوباره باز شده است.",
+     "en": "I have read that the museum has been reopened."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-genauer-1",
+   "lessonSlug": "zustandspassiv-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Der Hund ___ gestern von den Kindern gebadet.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: بچه‌ها دیروز سگ را حمام کردند)",
+   "promptEN": "Which option is correct? (Meaning: The dog was bathed by the children yesterday)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ist",
+     "wurde",
+     "war",
+     "hat"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der Hund wurde gestern von den Kindern gebadet.",
+   "erklaerung": [
+    {
+     "de": "Der Hund wurde gestern von den Kindern gebadet.",
+     "fa": "بچه‌ها دیروز سگ را حمام کردند.",
+     "en": "The dog was bathed by the children yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-genauer-2",
+   "lessonSlug": "zustandspassiv-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Präposition.",
+   "promptFA": "حرف اضافه‌ی درست را کامل کن. (معنی: دور روستا جنگل است)",
+   "promptEN": "Complete with the correct preposition. (Meaning: The village is surrounded by forests)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Dorf ist ___ Wäldern umgeben.",
+    "correctAnswer": "von",
+    "alternatives": [
+     "aus",
+     "bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Dorf ist von Wäldern umgeben.",
+   "erklaerung": [
+    {
+     "de": "Das Dorf ist von Wäldern umgeben.",
+     "fa": "دور روستا جنگل است.",
+     "en": "The village is surrounded by forests."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-genauer-3",
+   "lessonSlug": "zustandspassiv-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تا جمعه کار انجام شده است)",
+   "promptEN": "Complete with the correct form. (Meaning: The work will be finished by Friday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bis Freitag wird die Arbeit erledigt ___.",
+    "correctAnswer": "sein",
+    "alternatives": [
+     "worden",
+     "gewesen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bis Freitag wird die Arbeit erledigt sein.",
+   "erklaerung": [
+    {
+     "de": "Bis Freitag wird die Arbeit erledigt sein.",
+     "fa": "تا جمعه کار انجام شده است.",
+     "en": "The work will be finished by Friday."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-genauer-4",
+   "lessonSlug": "zustandspassiv-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: راه مدت زیادی بسته بوده است)",
+   "promptEN": "Complete with the correct form. (Meaning: The path was closed for a long time)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Weg ist lange gesperrt ___.",
+    "correctAnswer": "gewesen",
+    "alternatives": [
+     "geworden",
+     "gehabt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Weg ist lange gesperrt gewesen.",
+   "erklaerung": [
+    {
+     "de": "Der Weg ist lange gesperrt gewesen.",
+     "fa": "راه مدت زیادی بسته بوده است.",
+     "en": "The path was closed for a long time."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-genauer-5",
+   "lessonSlug": "zustandspassiv-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist ein Zustandspassiv?",
+   "promptFA": "کدام جمله Zustandspassiv است؟",
+   "promptEN": "Which sentence is a state passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wir sind spät aufgestanden.",
+     "Das Kind ist gewachsen.",
+     "Die Tür ist verschlossen.",
+     "Er ist nach Graz gefahren."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Tür ist verschlossen.",
+   "erklaerung": [
+    {
+     "de": "Die Tür ist verschlossen.",
+     "fa": "در قفل است.",
+     "en": "The door is locked."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-genauer-6",
+   "lessonSlug": "zustandspassiv-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat alle Karten verkauft.",
+    "instructionDE": "Schreib das Ergebnis mit 'sein' (Zustandspassiv, Präsens). Beginne mit 'Alle Karten'. Schreib den ganzen Satz.",
+    "instructionFA": "نتیجه را با «sein» بنویس (Zustandspassiv، Präsens). با «Alle Karten» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the result with 'sein' (state passive, present). Start with 'Alle Karten'. Write the whole sentence.",
+    "correctAnswer": "Alle Karten sind verkauft."
+   },
+   "explanationAfterAnswerDE": "Alle Karten sind verkauft.",
+   "erklaerung": [
+    {
+     "de": "Alle Karten sind verkauft.",
+     "fa": "همه‌ی بلیت‌ها فروخته شده است.",
+     "en": "All the tickets are sold."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-genauer-7",
+   "lessonSlug": "zustandspassiv-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Die Koffer sind gepackt.",
+      "right": "Zustandspassiv"
+     },
+     {
+      "left": "Die Koffer werden gepackt.",
+      "right": "Vorgangspassiv"
+     },
+     {
+      "left": "Die Gäste sind abgereist.",
+      "right": "Perfekt"
+     },
+     {
+      "left": "Die Gäste sind müde.",
+      "right": "sein + Adjektiv"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Koffer sind gepackt. – Zustandspassiv · Die Koffer werden gepackt. – Vorgangspassiv · Die Gäste sind abgereist. – Perfekt · Die Gäste sind müde. – sein + Adjektiv",
+   "erklaerung": [
+    {
+     "fa": "با man امتحان کن: اگر جمله با آن جور شد، مجهول است.",
+     "en": "Test it with man: if the sentence works, it is passive."
+    }
+   ]
+  },
+  {
+   "id": "ex-zustandspassiv-genauer-8",
+   "lessonSlug": "zustandspassiv-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: کاملاً مطمئنم که از پسش برمی‌آییم)",
+   "promptEN": "Form a correct sentence. (Meaning: I am firmly convinced that we will manage it)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "es",
+     "überzeugt",
+     "schaffen",
+     "davon",
+     "bin",
+     "Ich",
+     "dass",
+     "wir",
+     "fest"
+    ],
+    "correctSentence": "Ich bin fest davon überzeugt, dass wir es schaffen."
+   },
+   "explanationAfterAnswerDE": "Ich bin fest davon überzeugt, dass wir es schaffen.",
+   "erklaerung": [
+    {
+     "de": "Ich bin fest davon überzeugt, dass wir es schaffen.",
+     "fa": "کاملاً مطمئنم که از پسش برمی‌آییم.",
+     "en": "I am firmly convinced that we will manage it."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ueberblick-1",
+   "lessonSlug": "passiv-ueberblick",
+   "type": "multipleChoice",
+   "promptDE": "___ wird heute geliefert.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: کمد امروز آورده می‌شود)",
+   "promptEN": "Which option is correct? (Meaning: The wardrobe is being delivered today)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Den Schrank",
+     "Der Schrank",
+     "Dem Schrank",
+     "Des Schranks"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der Schrank wird heute geliefert.",
+   "erklaerung": [
+    {
+     "de": "Der Schrank wird heute geliefert.",
+     "fa": "کمد امروز آورده می‌شود.",
+     "en": "The wardrobe is being delivered today."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ueberblick-2",
+   "lessonSlug": "passiv-ueberblick",
+   "type": "multipleChoice",
+   "promptDE": "___ wurde sofort geholfen.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: فوراً به بچه کمک کردند)",
+   "promptEN": "Which option is correct? (Meaning: The child was helped at once)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Kind",
+     "Den Kind",
+     "Dem Kind",
+     "Des Kindes"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Dem Kind wurde sofort geholfen.",
+   "erklaerung": [
+    {
+     "de": "Dem Kind wurde sofort geholfen.",
+     "fa": "فوراً به بچه کمک کردند.",
+     "en": "The child was helped at once."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ueberblick-3",
+   "lessonSlug": "passiv-ueberblick",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Wort.",
+   "promptFA": "کلمه‌ی درست را کامل کن. (معنی: زیاد می‌خندند)",
+   "promptEN": "Complete with the correct word. (Meaning: There is a lot of laughter)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ wird viel gelacht.",
+    "correctAnswer": "Es",
+    "alternatives": [
+     "Man",
+     "Er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es wird viel gelacht.",
+   "erklaerung": [
+    {
+     "de": "Es wird viel gelacht.",
+     "fa": "زیاد می‌خندند.",
+     "en": "There is a lot of laughter."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ueberblick-4",
+   "lessonSlug": "passiv-ueberblick",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: الان دارند پنجره‌ها را تمیز می‌کنند)",
+   "promptEN": "Complete with the correct form. (Meaning: The windows are being cleaned right now)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Fenster ___ gerade geputzt.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "wird",
+     "haben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Fenster werden gerade geputzt.",
+   "erklaerung": [
+    {
+     "de": "Die Fenster werden gerade geputzt.",
+     "fa": "الان دارند پنجره‌ها را تمیز می‌کنند.",
+     "en": "The windows are being cleaned right now."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ueberblick-5",
+   "lessonSlug": "passiv-ueberblick",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man schließt den Laden.",
+    "instructionDE": "Setze den Satz ins Passiv (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن (Präsens). کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive (present). Write the whole sentence.",
+    "correctAnswer": "Der Laden wird geschlossen."
+   },
+   "explanationAfterAnswerDE": "Der Laden wird geschlossen.",
+   "erklaerung": [
+    {
+     "de": "Der Laden wird geschlossen.",
+     "fa": "مغازه بسته می‌شود.",
+     "en": "The shop is being closed."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ueberblick-6",
+   "lessonSlug": "passiv-ueberblick",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man glaubte dem Zeugen nicht.",
+    "instructionDE": "Setze den Satz ins Passiv (Präteritum). Beginne mit 'Dem Zeugen'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن (Präteritum). با «Dem Zeugen» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive (past). Start with 'Dem Zeugen'. Write the whole sentence.",
+    "correctAnswer": "Dem Zeugen wurde nicht geglaubt."
+   },
+   "explanationAfterAnswerDE": "Dem Zeugen wurde nicht geglaubt.",
+   "erklaerung": [
+    {
+     "de": "Dem Zeugen wurde nicht geglaubt.",
+     "fa": "حرف شاهد را باور نکردند.",
+     "en": "The witness was not believed."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ueberblick-7",
+   "lessonSlug": "passiv-ueberblick",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Das Auto wird repariert.",
+      "right": "gerade in Arbeit"
+     },
+     {
+      "left": "Das Auto ist repariert.",
+      "right": "schon fertig"
+     },
+     {
+      "left": "Das Auto muss repariert werden.",
+      "right": "noch zu tun"
+     },
+     {
+      "left": "Ich lasse das Auto reparieren.",
+      "right": "jemand macht es für mich"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Auto wird repariert. – gerade in Arbeit · Das Auto ist repariert. – schon fertig · Das Auto muss repariert werden. – noch zu tun · Ich lasse das Auto reparieren. – jemand macht es für mich",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد کار در چه مرحله‌ای است.",
+     "en": "The verb form shows what stage the work is at."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ueberblick-8",
+   "lessonSlug": "passiv-ueberblick",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: در این شرکت زیاد کار می‌کنند)",
+   "promptEN": "Form a correct sentence. (Meaning: People work a lot in this company)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "viel",
+     "In",
+     "dieser",
+     "Firma",
+     "gearbeitet",
+     "wird"
+    ],
+    "correctSentence": "In dieser Firma wird viel gearbeitet."
+   },
+   "explanationAfterAnswerDE": "In dieser Firma wird viel gearbeitet.",
+   "erklaerung": [
+    {
+     "de": "In dieser Firma wird viel gearbeitet.",
+     "fa": "در این شرکت زیاد کار می‌کنند.",
+     "en": "People work a lot in this company."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-1",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "multipleChoice",
+   "promptDE": "Auf unseren Feiern ___ immer viel gesungen.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: در جشن‌های ما همیشه زیاد آواز می‌خوانند)",
+   "promptEN": "Which option is correct? (Meaning: There is always a lot of singing at our parties)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "werden",
+     "wird",
+     "sind",
+     "haben"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Auf unseren Feiern wird immer viel gesungen.",
+   "erklaerung": [
+    {
+     "de": "Auf unseren Feiern wird immer viel gesungen.",
+     "fa": "در جشن‌های ما همیشه زیاد آواز می‌خوانند.",
+     "en": "There is always a lot of singing at our parties."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-2",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Gestern wurde es viel getanzt.",
+     "Gestern viel getanzt wurde.",
+     "Gestern wurden viel getanzt.",
+     "Gestern wurde viel getanzt."
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Gestern wurde viel getanzt.",
+   "erklaerung": [
+    {
+     "de": "Gestern wurde viel getanzt.",
+     "fa": "دیروز زیاد رقصیدند.",
+     "en": "There was a lot of dancing yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-3",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دیگر بحث بس است!)",
+   "promptEN": "Complete with the correct form. (Meaning: No more discussion now!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jetzt wird nicht mehr ___!",
+    "correctAnswer": "diskutiert",
+    "alternatives": [
+     "diskutieren",
+     "diskutierte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Jetzt wird nicht mehr diskutiert!",
+   "erklaerung": [
+    {
+     "de": "Jetzt wird nicht mehr diskutiert!",
+     "fa": "دیگر بحث بس است!",
+     "en": "No more discussion now!"
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-4",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: لطفاً تا جمعه جواب بدهید)",
+   "promptEN": "Complete with the correct form. (Meaning: Please reply by Friday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ___ um Antwort bis Freitag gebeten.",
+    "correctAnswer": "wird",
+    "alternatives": [
+     "werden",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es wird um Antwort bis Freitag gebeten.",
+   "erklaerung": [
+    {
+     "de": "Es wird um Antwort bis Freitag gebeten.",
+     "fa": "لطفاً تا جمعه جواب بدهید.",
+     "en": "Please reply by Friday."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-5",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man arbeitet hier auch am Sonntag.",
+    "instructionDE": "Setze den Satz ins Passiv (Präsens). Beginne mit 'Hier'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن (Präsens). با «Hier» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive (present). Start with 'Hier'. Write the whole sentence.",
+    "correctAnswer": "Hier wird auch am Sonntag gearbeitet."
+   },
+   "explanationAfterAnswerDE": "Hier wird auch am Sonntag gearbeitet.",
+   "erklaerung": [
+    {
+     "de": "Hier wird auch am Sonntag gearbeitet.",
+     "fa": "اینجا یکشنبه‌ها هم کار می‌کنند.",
+     "en": "People work here on Sundays too."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-6",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es wurde lange gestritten.",
+    "instructionDE": "Beginne mit 'Gestern Abend'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Gestern Abend» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Gestern Abend'. Write the whole sentence.",
+    "correctAnswer": "Gestern Abend wurde lange gestritten."
+   },
+   "explanationAfterAnswerDE": "Gestern Abend wurde lange gestritten.",
+   "erklaerung": [
+    {
+     "de": "Gestern Abend wurde lange gestritten.",
+     "fa": "دیشب مدت زیادی دعوا کردند.",
+     "en": "There was a long argument last night."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-7",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Man lacht.",
+      "right": "Es wird gelacht."
+     },
+     {
+      "left": "Man lachte.",
+      "right": "Es wurde gelacht."
+     },
+     {
+      "left": "Man hat gelacht.",
+      "right": "Es ist gelacht worden."
+     },
+     {
+      "left": "Man darf lachen.",
+      "right": "Es darf gelacht werden."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Man lacht. – Es wird gelacht. · Man lachte. – Es wurde gelacht. · Man hat gelacht. – Es ist gelacht worden. · Man darf lachen. – Es darf gelacht werden.",
+   "erklaerung": [
+    {
+     "fa": "زمان فعل در دو طرف یکی است.",
+     "en": "The tense is the same on both sides."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-8",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: همسایه‌ها ناراحت‌اند، چون خیلی پرسروصدا جشن می‌گیرند)",
+   "promptEN": "Form a correct sentence. (Meaning: The neighbours are annoyed because the party is so loud)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ärgern",
+     "laut",
+     "Nachbarn",
+     "Die",
+     "weil",
+     "wird",
+     "gefeiert",
+     "sich",
+     "so"
+    ],
+    "correctSentence": "Die Nachbarn ärgern sich, weil so laut gefeiert wird."
+   },
+   "explanationAfterAnswerDE": "Die Nachbarn ärgern sich, weil so laut gefeiert wird.",
+   "erklaerung": [
+    {
+     "de": "Die Nachbarn ärgern sich, weil so laut gefeiert wird.",
+     "fa": "همسایه‌ها ناراحت‌اند، چون خیلی پرسروصدا جشن می‌گیرند.",
+     "en": "The neighbours are annoyed because the party is so loud."
     }
    ]
   }

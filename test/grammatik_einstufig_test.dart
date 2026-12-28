@@ -12,16 +12,9 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/features/grammatik/models/grammar_topic.dart';
 
-/// Noch mehrstufig bzw. unter 8 Übungen (Stand 2026-12-27, Runde 1 und 2
-/// fertig: A1/A2, A2/B1).
+/// Noch mehrstufig bzw. unter 8 Übungen (Stand 2026-12-28, Runde 1 bis 3
+/// fertig: A1/A2, A2/B1, B1/B2).
 const _offen = {
-  // B1/B2
-  'plusquamperfekt', 'vorgangspassiv', 'zustandspassiv', 'passiv-ueberblick',
-  'konjunktiv-2-gegenwart', 'wunschsaetze', 'irreale-bedingungssaetze',
-  'infinitivsaetze', 'n-deklination', 'genitiv', 'partizipien-als-adjektive',
-  'partikeln', 'demonstrativpronomen', 'pronomen-es',
-  'praepositionen-genitiv', 'attribute', 'angaben', 'adjektive-als-nomen',
-  'futur-1', 'nicht-passivfaehige-verben',
   // B2–C2
   'futur-2', 'passiversatz', 'konjunktiv-2-vergangenheit',
   'irreale-vergleichssaetze', 'nominalisierung', 'konjunktiv-1',

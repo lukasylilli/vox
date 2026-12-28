@@ -2863,8 +2863,7 @@
    "titleFA": "صرف اسم با -n (n-Deklination)",
    "titleEN": "The n-Declension",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "nomen",
    "parentSlug": null,
@@ -2943,6 +2942,76 @@
          "en": "gentleman"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Welche Nomen gehören dazu?",
+     "headingFA": "کدام اسم‌ها جزوشان هستند؟",
+     "headingEN": "Which nouns belong here?",
+     "bodyDE": "Fast alle maskulinen Personen und Tiere auf -e gehören dazu, außerdem Wörter auf -ent, -ant und -ist. Einige kurze Wörter muss man lernen: Herr, Mensch, Nachbar, Bär.",
+     "teile": [
+      {
+       "fa": "سه گروه، همه مذکر:",
+       "en": "Three groups, all masculine:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Kunde · der Neffe · der Löwe",
+         "fa": "آخرشان -e است",
+         "en": "ending in -e"
+        },
+        {
+         "de": "der Patient · der Praktikant · der Polizist",
+         "fa": "آخرشان -ent، -ant یا -ist است",
+         "en": "ending in -ent, -ant or -ist"
+        },
+        {
+         "de": "der Nachbar · der Bär · der Herr",
+         "fa": "باید حفظ شوند",
+         "en": "to be learnt by heart"
+        }
+       ]
+      },
+      {
+       "de": "Der Polizist hilft **dem Touristen**.",
+       "fa": "پلیس به گردشگر کمک می‌کند.",
+       "en": "The police officer is helping the tourist."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Herr und die weibliche Form",
+     "headingFA": "Herr و شکل مؤنث",
+     "headingEN": "Herr and the feminine form",
+     "bodyDE": "Vor einem Namen heißt es im Akkusativ und Dativ Herrn. Weibliche Formen auf -in ändern sich nicht.",
+     "teile": [
+      {
+       "fa": "قبل از نام خانوادگی هم Herrn درست است:",
+       "en": "Before a surname Herrn is correct too:"
+      },
+      {
+       "de": "Kennen Sie **Herrn** Berger?",
+       "fa": "آقای برگر را می‌شناسید؟",
+       "en": "Do you know Mr Berger?"
+      },
+      {
+       "de": "Kennen Sie Herr Berger?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "شکل مؤنث عوض نمی‌شود:",
+       "en": "The feminine form does not change:"
+      },
+      {
+       "de": "Ich helfe **der Kundin**.",
+       "fa": "به خانم مشتری کمک می‌کنم.",
+       "en": "I am helping the customer."
       }
      ]
     }
@@ -3042,13 +3111,18 @@
     }
    ],
    "relatedSlugs": [
+    "n-deklination-genauer",
     "genitiv"
    ],
    "exerciseSlugs": [
     "ex-ndekl-1",
     "ex-ndekl-2",
     "ex-ndekl-3",
-    "ex-ndekl-4"
+    "ex-ndekl-4",
+    "ex-n-deklination-5",
+    "ex-n-deklination-6",
+    "ex-n-deklination-7",
+    "ex-n-deklination-8"
    ]
   },
   {
@@ -3058,8 +3132,7 @@
    "titleFA": "حالت Genitiv (مالکیت)",
    "titleEN": "The Genitive Case",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "nomen",
    "parentSlug": null,
@@ -3107,6 +3180,72 @@
        "de": "Das ist das Auto **von meinem Vater**.",
        "fa": "این ماشین پدرم است.",
        "en": "This is my father's car."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "-s oder -es?",
+     "headingFA": "-s یا -es؟",
+     "headingEN": "-s or -es?",
+     "bodyDE": "Lange Nomen bekommen meist -s: des Lehrers. Kurze Nomen bekommen oft -es: des Kindes. Nach -s, -ß, -x und -z steht immer -es: des Hauses. Feminine Nomen und der Plural bekommen nichts.",
+     "teile": [
+      {
+       "fa": "اسم کوتاه معمولاً -es و اسم بلند -s می‌گیرد:",
+       "en": "Short nouns usually take -es, long ones -s:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "des Lehrers · des Computers",
+         "fa": "بلند: -s",
+         "en": "long: -s"
+        },
+        {
+         "de": "des Kindes · des Mannes",
+         "fa": "کوتاه: بیشتر -es",
+         "en": "short: mostly -es"
+        },
+        {
+         "de": "des Hauses · des Platzes",
+         "fa": "بعد از s و z همیشه -es",
+         "en": "after s and z always -es"
+        }
+       ]
+      },
+      {
+       "de": "Das Dach **des Hauses** ist rot.",
+       "fa": "سقف خانه قرمز است.",
+       "en": "The roof of the house is red."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Namen und Wessen",
+     "headingFA": "نام‌ها و Wessen",
+     "headingEN": "Names and Wessen",
+     "bodyDE": "Nach dem Besitzer fragt man mit Wessen. Ein Name bekommt -s und steht vor dem Nomen, ohne Apostroph. Im Gespräch geht auch von + Name.",
+     "teile": [
+      {
+       "fa": "سؤال با Wessen است و جواب می‌تواند یک نام با -s باشد:",
+       "en": "Ask with Wessen; the answer can be a name with -s:"
+      },
+      {
+       "de": "**Wessen** Auto ist das?",
+       "fa": "این ماشین کیست؟",
+       "en": "Whose car is that?"
+      },
+      {
+       "de": "Das ist **Annas** Auto.",
+       "fa": "این ماشین آناست.",
+       "en": "That is Anna’s car."
+      },
+      {
+       "de": "Das ist Anna's Auto.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -3194,6 +3333,7 @@
     }
    ],
    "relatedSlugs": [
+    "genitiv-genauer",
     "n-deklination",
     "bestimmter-unbestimmter-artikel"
    ],
@@ -3201,7 +3341,11 @@
     "ex-genitiv-1",
     "ex-genitiv-2",
     "ex-genitiv-3",
-    "ex-genitiv-4"
+    "ex-genitiv-4",
+    "ex-genitiv-5",
+    "ex-genitiv-6",
+    "ex-genitiv-7",
+    "ex-genitiv-8"
    ]
   },
   {
@@ -3322,8 +3466,7 @@
    "titleFA": "صفت به‌جای اسم (der/die Angestellte)",
    "titleEN": "Adjectives as nouns (der/die Angestellte)",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "nomen",
    "parentSlug": null,
@@ -3675,6 +3818,7 @@
     }
    ],
    "relatedSlugs": [
+    "adjektive-als-nomen-genauer",
     "nominalisierung",
     "n-deklination"
    ],
@@ -3682,7 +3826,669 @@
     "ex-adjnom-1",
     "ex-adjnom-2",
     "ex-adjnom-3",
-    "ex-adjnom-4"
+    "ex-adjnom-4",
+    "ex-adjektive-als-nomen-5",
+    "ex-adjektive-als-nomen-6",
+    "ex-adjektive-als-nomen-7",
+    "ex-adjektive-als-nomen-8"
+   ]
+  },
+  {
+   "id": "n-deklination-genauer",
+   "slug": "n-deklination-genauer",
+   "titleDE": "des Namens, dem Herzen, die Herren: n-Deklination genauer",
+   "titleFA": "n-Deklination دقیق‌تر: Name، Herz و Herr",
+   "titleEN": "The n-declension in detail: Name, Herz and Herr",
+   "levels": [
+    "B2"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Im Genitiv -ns",
+     "headingFA": "در Genitiv: -ns",
+     "headingEN": "Genitive in -ns",
+     "bodyDE": "Einige Nomen auf -e, die keine Personen sind, bekommen im Genitiv -ns: der Name, der Gedanke, der Wille, der Glaube, der Buchstabe.",
+     "teile": [
+      {
+       "fa": "این اسم‌ها آدم نیستند و در Genitiv به‌جای -n پایانه‌ی -ns دارند:",
+       "en": "These nouns are not people and take -ns in the genitive:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Name · des Namens",
+         "fa": "نام",
+         "en": "name"
+        },
+        {
+         "de": "der Gedanke · des Gedankens",
+         "fa": "فکر",
+         "en": "thought"
+        },
+        {
+         "de": "der Wille · des Willens",
+         "fa": "خواست، اراده",
+         "en": "will"
+        },
+        {
+         "de": "der Buchstabe · des Buchstabens",
+         "fa": "حرف الفبا",
+         "en": "letter"
+        }
+       ]
+      },
+      {
+       "de": "Er tat es gegen **den Willen** seines Vaters.",
+       "fa": "این کار را برخلاف خواست پدرش کرد.",
+       "en": "He did it against his father’s will."
+      },
+      {
+       "de": "Am Anfang **des Namens** steht ein A.",
+       "fa": "اول این نام A هست.",
+       "en": "There is an A at the beginning of the name."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "das Herz: ein Neutrum mit -en",
+     "headingFA": "das Herz: خنثی با -en",
+     "headingEN": "das Herz: a neuter noun with -en",
+     "bodyDE": "das Herz ist das einzige Neutrum hier. Im Akkusativ bleibt es das Herz, im Dativ heißt es dem Herzen, im Genitiv des Herzens.",
+     "teile": [
+      {
+       "fa": "فقط Dativ و Genitiv عوض می‌شوند:",
+       "en": "Only the dative and genitive change:"
+      },
+      {
+       "de": "Der Arzt untersucht **das Herz**.",
+       "fa": "پزشک قلب را معاینه می‌کند.",
+       "en": "The doctor is examining the heart."
+      },
+      {
+       "de": "Mein Opa hat Probleme mit **dem Herzen**.",
+       "fa": "پدربزرگم مشکل قلبی دارد.",
+       "en": "My grandpa has problems with his heart."
+      },
+      {
+       "de": "Das wünsche ich dir **von Herzen**.",
+       "fa": "این را از ته دل برایت آرزو می‌کنم.",
+       "en": "I wish you that with all my heart."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Herrn oder Herren? Und der Professor?",
+     "headingFA": "Herrn یا Herren؟ و der Professor؟",
+     "headingEN": "Herrn or Herren? And der Professor?",
+     "bodyDE": "Herr hat im Singular -n und im Plural -en. Nomen auf -or wie Professor, Autor und Direktor haben nur im Plural -en, im Singular haben sie kein -en.",
+     "teile": [
+      {
+       "fa": "مفرد Herrn، جمع Herren:",
+       "en": "Singular Herrn, plural Herren:"
+      },
+      {
+       "de": "Ich habe mit **Herrn** Moser gesprochen.",
+       "fa": "با آقای موزر حرف زدم.",
+       "en": "I spoke to Mr Moser."
+      },
+      {
+       "de": "Die **Herren** warten draußen.",
+       "fa": "آقایان بیرون منتظرند.",
+       "en": "The gentlemen are waiting outside."
+      },
+      {
+       "fa": "اسم‌هایی که با -or تمام می‌شوند جزو این گروه نیستند:",
+       "en": "Nouns ending in -or do not belong here:"
+      },
+      {
+       "de": "Ich frage **den Professor**.",
+       "fa": "از استاد می‌پرسم.",
+       "en": "I am asking the professor."
+      },
+      {
+       "de": "Ich frage den Professoren.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Können Sie mir bitte Ihren Namen buchstabieren?",
+     "meaningFA": "می‌شود لطفاً نامتان را هجی کنید؟",
+     "meaningEN": "Could you please spell your name for me?"
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Operation am Herzen dauerte drei Stunden.",
+     "meaningFA": "عمل قلب سه ساعت طول کشید.",
+     "meaningEN": "The heart operation took three hours."
+    },
+    {
+     "id": "ex-3",
+     "german": "Dieser Gedanke lässt mich nicht los.",
+     "meaningFA": "این فکر رهایم نمی‌کند.",
+     "meaningEN": "This thought won’t leave me."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich habe einen Brief an Herrn Moser geschrieben.",
+     "meaningFA": "نامه‌ای به آقای موزر نوشتم.",
+     "meaningEN": "I have written a letter to Mr Moser."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Autor des Buches spricht mit einem Journalisten.",
+     "meaningFA": "نویسنده‌ی کتاب با یک روزنامه‌نگار حرف می‌زند.",
+     "meaningEN": "The author of the book is talking to a journalist."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wegen eines falschen Buchstabens war die Adresse ungültig.",
+     "meaningFA": "به خاطر یک حرف اشتباه، نشانی نامعتبر بود.",
+     "meaningEN": "Because of one wrong letter the address was invalid."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Drei Sonderfälle",
+     "titleFA": "سه مورد ویژه",
+     "titleEN": "Three special cases",
+     "style": "simple",
+     "columns": [
+      "der Name",
+      "das Herz",
+      "der Herr"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nominativ",
+       "cells": [
+        "der Name",
+        "das Herz",
+        "der Herr"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "den Namen",
+        "das Herz",
+        "den Herrn"
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "dem Namen",
+        "dem Herzen",
+        "dem Herrn"
+       ]
+      },
+      {
+       "rowLabel": "Genitiv",
+       "cells": [
+        "des Namens",
+        "des Herzens",
+        "des Herrn"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "die Namen",
+        "die Herzen",
+        "die Herren"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "n-deklination",
+    "genitiv"
+   ],
+   "exerciseSlugs": [
+    "ex-n-deklination-genauer-1",
+    "ex-n-deklination-genauer-2",
+    "ex-n-deklination-genauer-3",
+    "ex-n-deklination-genauer-4",
+    "ex-n-deklination-genauer-5",
+    "ex-n-deklination-genauer-6",
+    "ex-n-deklination-genauer-7",
+    "ex-n-deklination-genauer-8"
+   ]
+  },
+  {
+   "id": "genitiv-genauer",
+   "slug": "genitiv-genauer",
+   "titleDE": "Hans' Rad, die Meinung vieler Leute, Ende des Monats: Genitiv genauer",
+   "titleFA": "Genitiv دقیق‌تر: نام‌ها، بدون آرتیکل و ترکیب‌های ثابت",
+   "titleEN": "The genitive in detail: names, no article and fixed phrases",
+   "levels": [
+    "B2"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Namen auf -s und Länder",
+     "headingFA": "نام‌هایی که -s دارند و کشورها",
+     "headingEN": "Names ending in -s and countries",
+     "bodyDE": "Endet ein Name auf -s, -ß, -x oder -z, schreibt man nur einen Apostroph: Hans' Rad. Auch Städte und Länder ohne Artikel bekommen -s.",
+     "teile": [
+      {
+       "fa": "بعد از -s فقط آپاستروف می‌آید:",
+       "en": "After -s there is only an apostrophe:"
+      },
+      {
+       "de": "**Hans'** Rad ist neu.",
+       "fa": "دوچرخه‌ی هانس نو است.",
+       "en": "Hans’s bike is new."
+      },
+      {
+       "fa": "شهر و کشور بدون آرتیکل -s می‌گیرند:",
+       "en": "Towns and countries without an article take -s:"
+      },
+      {
+       "de": "**Österreichs** Berge sind weltberühmt.",
+       "fa": "کوه‌های اتریش در دنیا معروف‌اند.",
+       "en": "Austria’s mountains are world-famous."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Ohne Artikel: Man muss den Genitiv sehen",
+     "headingFA": "بدون آرتیکل: Genitiv باید دیده شود",
+     "headingEN": "No article: the genitive must be visible",
+     "bodyDE": "Ohne Artikel geht der Genitiv nur, wenn ein Adjektiv oder ein Wort wie vieler ihn zeigt. Steht das Nomen ganz allein, nimmt man von + Dativ.",
+     "teile": [
+      {
+       "fa": "اگر صفتی باشد که پایانه‌ی -er بگیرد، Genitiv ممکن است:",
+       "en": "If there is an adjective that can take -er, the genitive works:"
+      },
+      {
+       "de": "Das ist die Meinung **vieler Leute**.",
+       "fa": "این نظر خیلی‌هاست.",
+       "en": "That is the opinion of many people."
+      },
+      {
+       "fa": "اگر اسم تنها باشد، von می‌آید:",
+       "en": "If the noun stands alone, use von:"
+      },
+      {
+       "de": "Der Bau **von Straßen** ist teuer.",
+       "fa": "ساختن خیابان گران است.",
+       "en": "Building roads is expensive."
+      },
+      {
+       "de": "Der Bau Straßen ist teuer.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Zeit und feste Ausdrücke",
+     "headingFA": "زمان و ترکیب‌های ثابت",
+     "headingEN": "Time and fixed phrases",
+     "bodyDE": "In vielen festen Ausdrücken lebt der Genitiv auch im Gespräch weiter.",
+     "teile": [
+      {
+       "fa": "این‌ها در گفت‌وگو هم Genitiv می‌مانند:",
+       "en": "These stay genitive even in conversation:"
+      },
+      {
+       "de": "**Ende des Monats** ziehe ich um.",
+       "fa": "آخر ماه اسباب‌کشی می‌کنم.",
+       "en": "I am moving at the end of the month."
+      },
+      {
+       "de": "**Eines Tages** stand er vor der Tür.",
+       "fa": "یک روز جلوی در ایستاده بود.",
+       "en": "One day he was standing at the door."
+      },
+      {
+       "de": "**Meiner Meinung nach** ist das falsch.",
+       "fa": "به نظر من این اشتباه است.",
+       "en": "In my opinion that is wrong."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Eltern vieler Kinder arbeiten ganztags.",
+     "meaningFA": "پدر و مادر خیلی از بچه‌ها تمام‌وقت کار می‌کنند.",
+     "meaningEN": "The parents of many children work full-time."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Geruch frischen Brotes lag in der Luft.",
+     "meaningFA": "بوی نان تازه در هوا بود.",
+     "meaningEN": "The smell of fresh bread was in the air."
+    },
+    {
+     "id": "ex-3",
+     "german": "Anfang des Jahres wird alles teurer.",
+     "meaningFA": "اول سال همه چیز گران‌تر می‌شود.",
+     "meaningEN": "Everything gets more expensive at the beginning of the year."
+    },
+    {
+     "id": "ex-4",
+     "german": "Max' Bruder wohnt in Bregenz.",
+     "meaningFA": "برادر ماکس در برگنتس زندگی می‌کند.",
+     "meaningEN": "Max’s brother lives in Bregenz."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Verkauf von Alkohol ist hier verboten.",
+     "meaningFA": "فروش الکل اینجا ممنوع است.",
+     "meaningEN": "The sale of alcohol is forbidden here."
+    },
+    {
+     "id": "ex-6",
+     "german": "Deutschlands Nachbarn sind klein und groß.",
+     "meaningFA": "همسایه‌های آلمان کوچک و بزرگ‌اند.",
+     "meaningEN": "Germany’s neighbours are small and large."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Genitiv oder von?",
+     "titleFA": "Genitiv یا von؟",
+     "titleEN": "Genitive or von?",
+     "style": "simple",
+     "columns": [
+      "Genitiv",
+      "von + Dativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "mit Artikel",
+       "cells": [
+        "der Rand der Stadt",
+        "im Gespräch: von der Stadt"
+       ]
+      },
+      {
+       "rowLabel": "mit Adjektiv",
+       "cells": [
+        "die Hilfe guter Freunde",
+        "die Hilfe von guten Freunden"
+       ]
+      },
+      {
+       "rowLabel": "Nomen allein",
+       "cells": [
+        "geht nicht",
+        "der Verkauf von Obst"
+       ]
+      },
+      {
+       "rowLabel": "Name",
+       "cells": [
+        "Lenas Zimmer",
+        "das Zimmer von Lena"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "genitiv",
+    "praepositionen-genitiv"
+   ],
+   "exerciseSlugs": [
+    "ex-genitiv-genauer-1",
+    "ex-genitiv-genauer-2",
+    "ex-genitiv-genauer-3",
+    "ex-genitiv-genauer-4",
+    "ex-genitiv-genauer-5",
+    "ex-genitiv-genauer-6",
+    "ex-genitiv-genauer-7",
+    "ex-genitiv-genauer-8"
+   ]
+  },
+  {
+   "id": "adjektive-als-nomen-genauer",
+   "slug": "adjektive-als-nomen-genauer",
+   "titleDE": "die Reisenden, alles Gute, im Allgemeinen: Adjektive als Nomen genauer",
+   "titleFA": "صفت به‌جای اسم، دقیق‌تر: die Reisenden، alles Gute",
+   "titleEN": "Adjectives as nouns in detail: die Reisenden, alles Gute",
+   "levels": [
+    "B2"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Aus Partizipien werden Personen",
+     "headingFA": "از Partizip شخص ساخته می‌شود",
+     "headingEN": "Participles become people",
+     "bodyDE": "Auch Partizip I und II können Personen nennen: reisend – der Reisende, verletzt – der Verletzte. Sie bekommen dieselben Endungen wie ein Adjektiv.",
+     "teile": [
+      {
+       "fa": "مثل صفت صرف می‌شوند:",
+       "en": "They are declined like adjectives:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der/die Reisende",
+         "fa": "مسافر",
+         "en": "traveller"
+        },
+        {
+         "de": "der/die Studierende",
+         "fa": "دانشجو",
+         "en": "student"
+        },
+        {
+         "de": "der/die Verletzte",
+         "fa": "مجروح",
+         "en": "injured person"
+        },
+        {
+         "de": "der/die Jugendliche",
+         "fa": "نوجوان",
+         "en": "young person"
+        }
+       ]
+      },
+      {
+       "de": "**Die Verletzten** kamen ins Krankenhaus.",
+       "fa": "مجروحان را به بیمارستان بردند.",
+       "en": "The injured were taken to hospital."
+      },
+      {
+       "de": "**Ein Reisender** hat seinen Koffer vergessen.",
+       "fa": "مسافری چمدانش را جا گذاشته است.",
+       "en": "A traveller has left his suitcase behind."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "alles Gute, aber etwas Gutes",
+     "headingFA": "alles Gute ولی etwas Gutes",
+     "headingEN": "alles Gute, but etwas Gutes",
+     "bodyDE": "Nach alles steht die Endung -e, nach etwas, nichts, viel und wenig die Endung -es. Im Dativ heißt es mit etwas Gutem und mit allem Guten.",
+     "teile": [
+      {
+       "fa": "پایانه به کلمه‌ی قبل بستگی دارد:",
+       "en": "The ending depends on the word before it:"
+      },
+      {
+       "de": "Ich wünsche dir **alles Gute**.",
+       "fa": "بهترین‌ها را برایت آرزو می‌کنم.",
+       "en": "I wish you all the best."
+      },
+      {
+       "de": "Ich habe **etwas Gutes** gekocht.",
+       "fa": "چیز خوشمزه‌ای پخته‌ام.",
+       "en": "I have cooked something nice."
+      },
+      {
+       "de": "Ich wünsche dir alles Gutes.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Groß oder klein?",
+     "headingFA": "حرف بزرگ یا کوچک؟",
+     "headingEN": "Capital or small letter?",
+     "bodyDE": "In festen Ausdrücken schreibt man groß: im Allgemeinen, im Großen und Ganzen, im Folgenden. Fehlt aber nur ein Nomen, das schon genannt wurde, bleibt das Adjektiv klein.",
+     "teile": [
+      {
+       "fa": "در ترکیب ثابت بزرگ:",
+       "en": "Capital letter in fixed phrases:"
+      },
+      {
+       "de": "**Im Allgemeinen** stimmt das.",
+       "fa": "به‌طور کلی درست است.",
+       "en": "Generally that is true."
+      },
+      {
+       "fa": "اگر اسم قبلاً گفته شده، کوچک:",
+       "en": "Small letter if the noun was already mentioned:"
+      },
+      {
+       "de": "Das rote Kleid ist teuer, **das blaue** ist billig.",
+       "fa": "پیراهن قرمز گران است، آبی ارزان است.",
+       "en": "The red dress is expensive, the blue one is cheap.",
+       "analyse": [
+        {
+         "de": "das blaue",
+         "fa": "یعنی das blaue Kleid",
+         "en": "means das blaue Kleid"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Reisenden warten seit Stunden auf den Zug.",
+     "meaningFA": "مسافران ساعت‌هاست منتظر قطارند.",
+     "meaningEN": "The travellers have been waiting for the train for hours."
+    },
+    {
+     "id": "ex-2",
+     "german": "Bei dem Unfall gab es zwei Verletzte.",
+     "meaningFA": "در این تصادف دو نفر مجروح شدند.",
+     "meaningEN": "Two people were injured in the accident."
+    },
+    {
+     "id": "ex-3",
+     "german": "Mir ist etwas Dummes passiert.",
+     "meaningFA": "اتفاق احمقانه‌ای برایم افتاده است.",
+     "meaningEN": "Something stupid has happened to me."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich habe leider nichts Neues gehört.",
+     "meaningFA": "متأسفانه خبر تازه‌ای نشنیده‌ام.",
+     "meaningEN": "Unfortunately I haven’t heard anything new."
+    },
+    {
+     "id": "ex-5",
+     "german": "Im Großen und Ganzen bin ich zufrieden.",
+     "meaningFA": "در مجموع راضی‌ام.",
+     "meaningEN": "On the whole I am satisfied."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ein Jugendlicher hat der alten Frau geholfen.",
+     "meaningFA": "نوجوانی به آن خانم پیر کمک کرد.",
+     "meaningEN": "A young person helped the old woman."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die Endung nach kleinen Wörtern",
+     "titleFA": "پایانه بعد از کلمه‌های کوچک",
+     "titleEN": "The ending after small words",
+     "style": "simple",
+     "columns": [
+      "Nominativ / Akkusativ",
+      "Dativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "das",
+       "cells": [
+        "das Neue",
+        "dem Neuen"
+       ]
+      },
+      {
+       "rowLabel": "alles",
+       "cells": [
+        "alles Neue",
+        "allem Neuen"
+       ]
+      },
+      {
+       "rowLabel": "etwas",
+       "cells": [
+        "etwas Neues",
+        "etwas Neuem"
+       ]
+      },
+      {
+       "rowLabel": "nichts",
+       "cells": [
+        "nichts Neues",
+        "nichts Neuem"
+       ]
+      },
+      {
+       "rowLabel": "viel, wenig",
+       "cells": [
+        "viel Neues",
+        "viel Neuem"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "adjektive-als-nomen",
+    "partizipien-als-adjektive"
+   ],
+   "exerciseSlugs": [
+    "ex-adjektive-als-nomen-genauer-1",
+    "ex-adjektive-als-nomen-genauer-2",
+    "ex-adjektive-als-nomen-genauer-3",
+    "ex-adjektive-als-nomen-genauer-4",
+    "ex-adjektive-als-nomen-genauer-5",
+    "ex-adjektive-als-nomen-genauer-6",
+    "ex-adjektive-als-nomen-genauer-7",
+    "ex-adjektive-als-nomen-genauer-8"
    ]
   }
  ],
@@ -6036,6 +6842,117 @@
    ]
   },
   {
+   "id": "ex-n-deklination-5",
+   "lessonSlug": "n-deklination",
+   "type": "multipleChoice",
+   "promptDE": "Fragen Sie bitte den ___ dort.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: لطفاً از آن پلیس بپرسید)",
+   "promptEN": "Which option is correct? (Meaning: Please ask that police officer over there)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Polizist",
+     "Polizisten",
+     "Polizistin",
+     "Polizists"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Fragen Sie bitte den Polizisten dort.",
+   "erklaerung": [
+    {
+     "de": "Fragen Sie bitte den Polizisten dort.",
+     "fa": "لطفاً از آن پلیس بپرسید.",
+     "en": "Please ask that police officer over there."
+    }
+   ]
+  },
+  {
+   "id": "ex-n-deklination-6",
+   "lessonSlug": "n-deklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: می‌خواهم با آقای هوبر صحبت کنم)",
+   "promptEN": "Complete with the correct form. (Meaning: I would like to speak to Mr Huber, please)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich möchte bitte mit ___ Huber sprechen.",
+    "correctAnswer": "Herrn",
+    "alternatives": [
+     "Herr",
+     "Herren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich möchte bitte mit Herrn Huber sprechen.",
+   "erklaerung": [
+    {
+     "de": "Ich möchte bitte mit Herrn Huber sprechen.",
+     "fa": "می‌خواهم با آقای هوبر صحبت کنم.",
+     "en": "I would like to speak to Mr Huber, please."
+    }
+   ]
+  },
+  {
+   "id": "ex-n-deklination-7",
+   "lessonSlug": "n-deklination",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Kunde braucht Hilfe.",
+    "instructionDE": "Sag, wem du hilfst. Beginne mit 'Ich helfe'. Schreib den ganzen Satz.",
+    "instructionFA": "بگو به چه کسی کمک می‌کنی. با «Ich helfe» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say who you are helping. Start with 'Ich helfe'. Write the whole sentence.",
+    "correctAnswer": "Ich helfe dem Kunden."
+   },
+   "explanationAfterAnswerDE": "Ich helfe dem Kunden.",
+   "erklaerung": [
+    {
+     "de": "Ich helfe dem Kunden.",
+     "fa": "به مشتری کمک می‌کنم.",
+     "en": "I am helping the customer."
+    }
+   ]
+  },
+  {
+   "id": "ex-n-deklination-8",
+   "lessonSlug": "n-deklination",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Kunde",
+      "right": "den Kunden"
+     },
+     {
+      "left": "der Nachbar",
+      "right": "den Nachbarn"
+     },
+     {
+      "left": "der Mensch",
+      "right": "den Menschen"
+     },
+     {
+      "left": "der Arzt",
+      "right": "den Arzt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "der Kunde – den Kunden · der Nachbar – den Nachbarn · der Mensch – den Menschen · der Arzt – den Arzt",
+   "erklaerung": [
+    {
+     "fa": "یکی از این چهار اسم جزو این گروه نیست و عوض نمی‌شود.",
+     "en": "One of these four nouns does not belong to the group and does not change."
+    }
+   ]
+  },
+  {
    "id": "ex-genitiv-1",
    "lessonSlug": "genitiv",
    "type": "multipleChoice",
@@ -6133,6 +7050,117 @@
     {
      "fa": "«wegen» به Genitiv نیاز دارد: «der Verspätung».",
      "en": "'wegen' requires the genitive: 'der Verspätung'."
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-5",
+   "lessonSlug": "genitiv",
+   "type": "multipleChoice",
+   "promptDE": "Das Dach ___ ist kaputt.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: سقف خانه خراب است)",
+   "promptEN": "Which option is correct? (Meaning: The roof of the house is broken)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "des Haus",
+     "dem Hauses",
+     "des Hauses",
+     "der Hauses"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Das Dach des Hauses ist kaputt.",
+   "erklaerung": [
+    {
+     "de": "Das Dach des Hauses ist kaputt.",
+     "fa": "سقف خانه خراب است.",
+     "en": "The roof of the house is broken."
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-6",
+   "lessonSlug": "genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Fragewort.",
+   "promptFA": "کلمه‌ی سؤالی درست را کامل کن. (معنی: این ژاکت کیست؟)",
+   "promptEN": "Complete with the correct question word. (Meaning: Whose jacket is this?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Jacke ist das?",
+    "correctAnswer": "Wessen",
+    "alternatives": [
+     "Wem",
+     "Wen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wessen Jacke ist das?",
+   "erklaerung": [
+    {
+     "de": "Wessen Jacke ist das?",
+     "fa": "این ژاکت کیست؟",
+     "en": "Whose jacket is this?"
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-7",
+   "lessonSlug": "genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist der Hund von meiner Tante.",
+    "instructionDE": "Schreib den Satz mit dem Genitiv. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با Genitiv بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with the genitive. Write the whole sentence.",
+    "correctAnswer": "Das ist der Hund meiner Tante."
+   },
+   "explanationAfterAnswerDE": "Das ist der Hund meiner Tante.",
+   "erklaerung": [
+    {
+     "de": "Das ist der Hund meiner Tante.",
+     "fa": "این سگ خاله‌ام است.",
+     "en": "This is my aunt’s dog."
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-8",
+   "lessonSlug": "genitiv",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "das Kind",
+      "right": "des Kindes"
+     },
+     {
+      "left": "der Lehrer",
+      "right": "des Lehrers"
+     },
+     {
+      "left": "die Schule",
+      "right": "der Schule"
+     },
+     {
+      "left": "das Haus",
+      "right": "des Hauses"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "das Kind – des Kindes · der Lehrer – des Lehrers · die Schule – der Schule · das Haus – des Hauses",
+   "erklaerung": [
+    {
+     "fa": "مذکر و خنثی des و -s یا -es دارند، مؤنث der.",
+     "en": "Masculine and neuter have des and -s or -es, feminine has der."
     }
    ]
   },
@@ -6331,6 +7359,764 @@
     {
      "fa": "بعد از etwas: اسم با حرف بزرگ و -es (etwas Neues).",
      "en": "After etwas: capitalised noun with -es (etwas Neues)."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-5",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: یکی از خویشاوندانم (زن) در گراتس زندگی می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: A relative of mine lives in Graz)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine ___ von mir wohnt in Graz. (Verwandte)",
+    "correctAnswer": "Verwandte",
+    "alternatives": [
+     "Verwandten",
+     "Verwandter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eine Verwandte von mir wohnt in Graz.",
+   "erklaerung": [
+    {
+     "de": "Eine Verwandte von mir wohnt in Graz.",
+     "fa": "یکی از خویشاوندانم (زن) در گراتس زندگی می‌کند.",
+     "en": "A relative of mine lives in Graz."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-6",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der kranke Mann schläft.",
+    "instructionDE": "Mach aus 'kranke Mann' ein einziges Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "از «kranke Mann» یک اسم تنها بساز. کل جمله را بنویس.",
+    "instructionEN": "Turn 'kranke Mann' into one single noun. Write the whole sentence.",
+    "correctAnswer": "Der Kranke schläft."
+   },
+   "explanationAfterAnswerDE": "Der Kranke schläft.",
+   "erklaerung": [
+    {
+     "de": "Der Kranke schläft.",
+     "fa": "مرد بیمار خوابیده است.",
+     "en": "The sick man is asleep."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-7",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Deutsche",
+      "right": "ein Deutscher"
+     },
+     {
+      "left": "die Deutsche",
+      "right": "eine Deutsche"
+     },
+     {
+      "left": "den Deutschen",
+      "right": "einen Deutschen"
+     },
+     {
+      "left": "die Deutschen",
+      "right": "viele Deutsche"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "der Deutsche – ein Deutscher · die Deutsche – eine Deutsche · den Deutschen – einen Deutschen · die Deutschen – viele Deutsche",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein پایانه‌ی اسم جنس را نشان می‌دهد.",
+     "en": "After ein the ending of the noun shows the gender."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-8",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: خویشاوندانم هر سال به دیدنمان می‌آیند)",
+   "promptEN": "Form a correct sentence. (Meaning: My relatives visit us every year)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "besuchen",
+     "Jahr",
+     "Meine",
+     "Verwandten",
+     "jedes",
+     "uns"
+    ],
+    "correctSentence": "Meine Verwandten besuchen uns jedes Jahr."
+   },
+   "explanationAfterAnswerDE": "Meine Verwandten besuchen uns jedes Jahr.",
+   "erklaerung": [
+    {
+     "de": "Meine Verwandten besuchen uns jedes Jahr.",
+     "fa": "خویشاوندانم هر سال به دیدنمان می‌آیند.",
+     "en": "My relatives visit us every year."
+    }
+   ]
+  },
+  {
+   "id": "ex-n-deklination-genauer-1",
+   "lessonSlug": "n-deklination-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Die Bedeutung des ___ kennt niemand.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: هیچ‌کس معنی این نام را نمی‌داند)",
+   "promptEN": "Which option is correct? (Meaning: Nobody knows the meaning of the name)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Name",
+     "Namen",
+     "Namens",
+     "Names"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Bedeutung des Namens kennt niemand.",
+   "erklaerung": [
+    {
+     "de": "Die Bedeutung des Namens kennt niemand.",
+     "fa": "هیچ‌کس معنی این نام را نمی‌داند.",
+     "en": "Nobody knows the meaning of the name."
+    }
+   ]
+  },
+  {
+   "id": "ex-n-deklination-genauer-2",
+   "lessonSlug": "n-deklination-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Ich wünsche dir von ___ alles Gute.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: از ته دل برایت بهترین‌ها را آرزو می‌کنم)",
+   "promptEN": "Which option is correct? (Meaning: I wish you all the best with all my heart)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Herz",
+     "Herzens",
+     "Herze",
+     "Herzen"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Ich wünsche dir von Herzen alles Gute.",
+   "erklaerung": [
+    {
+     "de": "Ich wünsche dir von Herzen alles Gute.",
+     "fa": "از ته دل برایت بهترین‌ها را آرزو می‌کنم.",
+     "en": "I wish you all the best with all my heart."
+    }
+   ]
+  },
+  {
+   "id": "ex-n-deklination-genauer-3",
+   "lessonSlug": "n-deklination-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دیروز استاد تازه را دیدیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We met the new professor yesterday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben gestern den neuen ___ getroffen. (Professor)",
+    "correctAnswer": "Professor",
+    "alternatives": [
+     "Professoren",
+     "Professors"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir haben gestern den neuen Professor getroffen.",
+   "erklaerung": [
+    {
+     "de": "Wir haben gestern den neuen Professor getroffen.",
+     "fa": "دیروز استاد تازه را دیدیم.",
+     "en": "We met the new professor yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-n-deklination-genauer-4",
+   "lessonSlug": "n-deklination-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این کار را برخلاف خواست پدر و مادرش کرد)",
+   "promptEN": "Complete with the correct form. (Meaning: She did it against her parents’ will)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat es gegen den ___ ihrer Eltern getan. (Wille)",
+    "correctAnswer": "Willen",
+    "alternatives": [
+     "Wille",
+     "Willens"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie hat es gegen den Willen ihrer Eltern getan.",
+   "erklaerung": [
+    {
+     "de": "Sie hat es gegen den Willen ihrer Eltern getan.",
+     "fa": "این کار را برخلاف خواست پدر و مادرش کرد.",
+     "en": "She did it against her parents’ will."
+    }
+   ]
+  },
+  {
+   "id": "ex-n-deklination-genauer-5",
+   "lessonSlug": "n-deklination-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: عکاس عکس‌هایش را به روزنامه‌نگار نشان می‌دهد)",
+   "promptEN": "Complete with the correct form. (Meaning: The photographer shows the journalist his pictures)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Fotograf zeigt dem ___ seine Bilder. (Journalist)",
+    "correctAnswer": "Journalisten",
+    "alternatives": [
+     "Journalist",
+     "Journalists"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Fotograf zeigt dem Journalisten seine Bilder.",
+   "erklaerung": [
+    {
+     "de": "Der Fotograf zeigt dem Journalisten seine Bilder.",
+     "fa": "عکاس عکس‌هایش را به روزنامه‌نگار نشان می‌دهد.",
+     "en": "The photographer shows the journalist his pictures."
+    }
+   ]
+  },
+  {
+   "id": "ex-n-deklination-genauer-6",
+   "lessonSlug": "n-deklination-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist das Büro. (der Architekt)",
+    "instructionDE": "Verbinde beides mit dem Genitiv. Schreib den ganzen Satz.",
+    "instructionFA": "این دو را با Genitiv به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect the two with the genitive. Write the whole sentence.",
+    "correctAnswer": "Das ist das Büro des Architekten."
+   },
+   "explanationAfterAnswerDE": "Das ist das Büro des Architekten.",
+   "erklaerung": [
+    {
+     "de": "Das ist das Büro des Architekten.",
+     "fa": "این دفتر معمار است.",
+     "en": "This is the architect’s office."
+    }
+   ]
+  },
+  {
+   "id": "ex-n-deklination-genauer-7",
+   "lessonSlug": "n-deklination-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Name",
+      "right": "des Namens"
+     },
+     {
+      "left": "das Herz",
+      "right": "des Herzens"
+     },
+     {
+      "left": "der Herr",
+      "right": "des Herrn"
+     },
+     {
+      "left": "der Professor",
+      "right": "des Professors"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "der Name – des Namens · das Herz – des Herzens · der Herr – des Herrn · der Professor – des Professors",
+   "erklaerung": [
+    {
+     "fa": "شکل Genitiv: -ns، -n یا -s.",
+     "en": "The genitive form: -ns, -n or -s."
+    }
+   ]
+  },
+  {
+   "id": "ex-n-deklination-genauer-8",
+   "lessonSlug": "n-deklination-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: آهنگ نامش را خیلی دوست دارم)",
+   "promptEN": "Form a correct sentence. (Meaning: I like the sound of her name very much)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "mir",
+     "Der",
+     "sehr",
+     "Klang",
+     "Namens",
+     "gefällt",
+     "ihres"
+    ],
+    "correctSentence": "Der Klang ihres Namens gefällt mir sehr."
+   },
+   "explanationAfterAnswerDE": "Der Klang ihres Namens gefällt mir sehr.",
+   "erklaerung": [
+    {
+     "de": "Der Klang ihres Namens gefällt mir sehr.",
+     "fa": "آهنگ نامش را خیلی دوست دارم.",
+     "en": "I like the sound of her name very much."
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-genauer-1",
+   "lessonSlug": "genitiv-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Das ist ___ Fahrrad.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: این دوچرخه‌ی توماس است)",
+   "promptEN": "Which option is correct? (Meaning: That is Thomas’s bike)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Thomas",
+     "Thomas'",
+     "Thomass",
+     "Thomasen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das ist Thomas' Fahrrad.",
+   "erklaerung": [
+    {
+     "de": "Das ist Thomas' Fahrrad.",
+     "fa": "این دوچرخه‌ی توماس است.",
+     "en": "That is Thomas’s bike."
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-genauer-2",
+   "lessonSlug": "genitiv-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Die Wünsche ___ Kunden sind ähnlich.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: خواسته‌های خیلی از مشتری‌ها شبیه هم است)",
+   "promptEN": "Which option is correct? (Meaning: The wishes of many customers are similar)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "viele",
+     "vielen",
+     "vieler",
+     "vieles"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Wünsche vieler Kunden sind ähnlich.",
+   "erklaerung": [
+    {
+     "de": "Die Wünsche vieler Kunden sind ähnlich.",
+     "fa": "خواسته‌های خیلی از مشتری‌ها شبیه هم است.",
+     "en": "The wishes of many customers are similar."
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-genauer-3",
+   "lessonSlug": "genitiv-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das richtige Wort.",
+   "promptFA": "کلمه‌ی درست را کامل کن. (معنی: واردات قهوه گران‌تر می‌شود)",
+   "promptEN": "Complete with the correct word. (Meaning: Importing coffee is getting more expensive)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Import ___ Kaffee wird teurer.",
+    "correctAnswer": "von",
+    "alternatives": [
+     "des",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Import von Kaffee wird teurer.",
+   "erklaerung": [
+    {
+     "de": "Der Import von Kaffee wird teurer.",
+     "fa": "واردات قهوه گران‌تر می‌شود.",
+     "en": "Importing coffee is getting more expensive."
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-genauer-4",
+   "lessonSlug": "genitiv-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: تازه آخر ماه برمی‌گردد)",
+   "promptEN": "Complete with the correct form. (Meaning: He is not coming back until the end of the month)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er kommt erst Ende ___ zurück.",
+    "correctAnswer": "des Monats",
+    "alternatives": [
+     "dem Monat",
+     "der Monat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er kommt erst Ende des Monats zurück.",
+   "erklaerung": [
+    {
+     "de": "Er kommt erst Ende des Monats zurück.",
+     "fa": "تازه آخر ماه برمی‌گردد.",
+     "en": "He is not coming back until the end of the month."
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-genauer-5",
+   "lessonSlug": "genitiv-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Straßen von Wien sind breit.",
+    "instructionDE": "Schreib den Satz mit dem Genitiv. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با Genitiv بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with the genitive. Write the whole sentence.",
+    "correctAnswer": "Die Straßen Wiens sind breit."
+   },
+   "explanationAfterAnswerDE": "Die Straßen Wiens sind breit.",
+   "erklaerung": [
+    {
+     "de": "Die Straßen Wiens sind breit.",
+     "fa": "خیابان‌های وین پهن‌اند.",
+     "en": "Vienna’s streets are wide."
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-genauer-6",
+   "lessonSlug": "genitiv-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Nach meiner Meinung ist das zu teuer.",
+    "instructionDE": "Beginne mit 'Meiner'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Meiner» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Meiner'. Write the whole sentence.",
+    "correctAnswer": "Meiner Meinung nach ist das zu teuer."
+   },
+   "explanationAfterAnswerDE": "Meiner Meinung nach ist das zu teuer.",
+   "erklaerung": [
+    {
+     "de": "Meiner Meinung nach ist das zu teuer.",
+     "fa": "به نظر من این خیلی گران است.",
+     "en": "In my opinion that is too expensive."
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-genauer-7",
+   "lessonSlug": "genitiv-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Meinung",
+      "right": "vieler Leute"
+     },
+     {
+      "left": "der Verkauf",
+      "right": "von Obst"
+     },
+     {
+      "left": "eines",
+      "right": "Tages"
+     },
+     {
+      "left": "Ende",
+      "right": "des Monats"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "die Meinung – vieler Leute · der Verkauf – von Obst · eines – Tages · Ende – des Monats",
+   "erklaerung": [
+    {
+     "fa": "این ترکیب‌ها را یکجا یاد بگیر.",
+     "en": "Learn these phrases as a whole."
+    }
+   ]
+  },
+  {
+   "id": "ex-genitiv-genauer-8",
+   "lessonSlug": "genitiv-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: راهنمایی همکاران باتجربه خیلی کمکم می‌کند)",
+   "promptEN": "Form a correct sentence. (Meaning: The advice of experienced colleagues helps me a lot)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Kollegen",
+     "hilft",
+     "sehr",
+     "mir",
+     "erfahrener",
+     "Rat",
+     "Der"
+    ],
+    "correctSentence": "Der Rat erfahrener Kollegen hilft mir sehr."
+   },
+   "explanationAfterAnswerDE": "Der Rat erfahrener Kollegen hilft mir sehr.",
+   "erklaerung": [
+    {
+     "de": "Der Rat erfahrener Kollegen hilft mir sehr.",
+     "fa": "راهنمایی همکاران باتجربه خیلی کمکم می‌کند.",
+     "en": "The advice of experienced colleagues helps me a lot."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-1",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Zum Geburtstag alles ___!",
+   "promptFA": "کدام گزینه درست است؟ (معنی: تولدت مبارک، بهترین‌ها را برایت آرزو می‌کنم!)",
+   "promptEN": "Which option is correct? (Meaning: Happy birthday and all the best!)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Gutes",
+     "Gute",
+     "Guten",
+     "gute"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Zum Geburtstag alles Gute!",
+   "erklaerung": [
+    {
+     "de": "Zum Geburtstag alles Gute!",
+     "fa": "تولدت مبارک، بهترین‌ها را برایت آرزو می‌کنم!",
+     "en": "Happy birthday and all the best!"
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-2",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Ein ___ fragte nach dem Weg.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: مسافری راه را پرسید)",
+   "promptEN": "Which option is correct? (Meaning: A traveller asked the way)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Reisende",
+     "Reisenden",
+     "Reisender",
+     "Reisendes"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ein Reisender fragte nach dem Weg.",
+   "erklaerung": [
+    {
+     "de": "Ein Reisender fragte nach dem Weg.",
+     "fa": "مسافری راه را پرسید.",
+     "en": "A traveller asked the way."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-3",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: خواب چیز خیلی قشنگی دیدم)",
+   "promptEN": "Complete with the correct form. (Meaning: I dreamt of something really beautiful)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe von etwas ganz ___ geträumt. (schön)",
+    "correctAnswer": "Schönem",
+    "alternatives": [
+     "Schönes",
+     "Schönen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe von etwas ganz Schönem geträumt.",
+   "erklaerung": [
+    {
+     "de": "Ich habe von etwas ganz Schönem geträumt.",
+     "fa": "خواب چیز خیلی قشنگی دیدم.",
+     "en": "I dreamt of something really beautiful."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-4",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: پزشک به خانم مجروح کمک می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: The doctor is helping the injured woman)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Arzt hilft der ___. (eine verletzte Frau)",
+    "correctAnswer": "Verletzten",
+    "alternatives": [
+     "Verletzte",
+     "Verletzter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Arzt hilft der Verletzten.",
+   "erklaerung": [
+    {
+     "de": "Der Arzt hilft der Verletzten.",
+     "fa": "پزشک به خانم مجروح کمک می‌کند.",
+     "en": "The doctor is helping the injured woman."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-5",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die arbeitslosen Menschen bekommen Hilfe.",
+    "instructionDE": "Mach aus 'arbeitslosen Menschen' ein einziges Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "از «arbeitslosen Menschen» یک اسم تنها بساز. کل جمله را بنویس.",
+    "instructionEN": "Turn 'arbeitslosen Menschen' into one single noun. Write the whole sentence.",
+    "correctAnswer": "Die Arbeitslosen bekommen Hilfe."
+   },
+   "explanationAfterAnswerDE": "Die Arbeitslosen bekommen Hilfe.",
+   "erklaerung": [
+    {
+     "de": "Die Arbeitslosen bekommen Hilfe.",
+     "fa": "بیکارها کمک می‌گیرند.",
+     "en": "The unemployed receive help."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-6",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe heute eine schöne Sache erlebt.",
+    "instructionDE": "Ersetze 'eine schöne Sache' durch 'etwas' + Adjektiv. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای «eine schöne Sache» از «etwas» + صفت استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Replace 'eine schöne Sache' with 'etwas' + adjective. Write the whole sentence.",
+    "correctAnswer": "Ich habe heute etwas Schönes erlebt."
+   },
+   "explanationAfterAnswerDE": "Ich habe heute etwas Schönes erlebt.",
+   "erklaerung": [
+    {
+     "de": "Ich habe heute etwas Schönes erlebt.",
+     "fa": "امروز اتفاق قشنگی برایم افتاد.",
+     "en": "I experienced something nice today."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-7",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "alles",
+      "right": "Gute"
+     },
+     {
+      "left": "nichts",
+      "right": "Gutes"
+     },
+     {
+      "left": "mit etwas",
+      "right": "Gutem"
+     },
+     {
+      "left": "im",
+      "right": "Allgemeinen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "alles – Gute · nichts – Gutes · mit etwas – Gutem · im – Allgemeinen",
+   "erklaerung": [
+    {
+     "fa": "به کلمه‌ی قبل از صفت نگاه کن.",
+     "en": "Look at the word before the adjective."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-8",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: مجروح هنوز در بیمارستان است)",
+   "promptEN": "Form a correct sentence. (Meaning: The injured man is still in hospital)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Krankenhaus",
+     "Verletzte",
+     "liegt",
+     "noch",
+     "Der",
+     "im"
+    ],
+    "correctSentence": "Der Verletzte liegt noch im Krankenhaus."
+   },
+   "explanationAfterAnswerDE": "Der Verletzte liegt noch im Krankenhaus.",
+   "erklaerung": [
+    {
+     "de": "Der Verletzte liegt noch im Krankenhaus.",
+     "fa": "مجروح هنوز در بیمارستان است.",
+     "en": "The injured man is still in hospital."
     }
    ]
   }

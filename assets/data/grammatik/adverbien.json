@@ -1487,8 +1487,7 @@
    "titleFA": "واژه‌های تأکیدی (Partikeln)",
    "titleEN": "Modal Particles",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "adverbien",
    "parentSlug": null,
@@ -1563,6 +1562,67 @@
          "en": "nothing can be done"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Fragen freundlicher machen: denn, eigentlich",
+     "headingFA": "سؤال دوستانه‌تر: denn و eigentlich",
+     "headingEN": "Friendlier questions: denn, eigentlich",
+     "bodyDE": "denn steht nur in Fragen und zeigt Interesse. eigentlich beginnt oft ein neues Thema.",
+     "teile": [
+      {
+       "fa": "سؤال بدون این‌ها خشک‌تر است:",
+       "en": "Without them a question sounds more abrupt:"
+      },
+      {
+       "de": "Wie heißt du **denn**?",
+       "fa": "خب، اسمت چیست؟",
+       "en": "So what’s your name?",
+       "analyse": [
+        {
+         "de": "denn",
+         "fa": "علاقه",
+         "en": "interest"
+        }
+       ]
+      },
+      {
+       "de": "Was machst du **eigentlich** beruflich?",
+       "fa": "راستی، شغلت چیست؟",
+       "en": "What do you do for a living, by the way?",
+       "analyse": [
+        {
+         "de": "eigentlich",
+         "fa": "راستی",
+         "en": "by the way"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Der Platz im Satz",
+     "headingFA": "جایشان در جمله",
+     "headingEN": "Their place in the sentence",
+     "bodyDE": "Partikeln stehen in der Satzmitte, nach dem Verb und nach kurzen Pronomen. Sie stehen nie auf Position 1 und man betont sie nicht.",
+     "teile": [
+      {
+       "fa": "وسط جمله، بعد از ضمیر، و بدون تأکید:",
+       "en": "In the middle, after the pronouns, and unstressed:"
+      },
+      {
+       "de": "Kannst du mir **mal** helfen?",
+       "fa": "یک لحظه کمکم می‌کنی؟",
+       "en": "Can you help me for a second?"
+      },
+      {
+       "de": "Mal kannst du mir helfen?",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     }
@@ -1665,13 +1725,252 @@
     }
    ],
    "relatedSlugs": [
+    "partikeln-genauer",
     "modaladverbien"
    ],
    "exerciseSlugs": [
     "ex-partik-1",
     "ex-partik-2",
     "ex-partik-3",
-    "ex-partik-4"
+    "ex-partik-4",
+    "ex-partikeln-5",
+    "ex-partikeln-6",
+    "ex-partikeln-7",
+    "ex-partikeln-8"
+   ]
+  },
+  {
+   "id": "partikeln-genauer",
+   "slug": "partikeln-genauer",
+   "titleDE": "ruhig, bloß, etwa, schon: Modalpartikeln genauer",
+   "titleFA": "واژه‌های تأکیدی دقیق‌تر: ruhig، bloß، etwa، schon",
+   "titleEN": "Modal particles in detail: ruhig, bloß, etwa, schon",
+   "levels": [
+    "B2"
+   ],
+   "category": "adverbien",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Aufforderung: ruhig oder bloß?",
+     "headingFA": "درخواست: ruhig یا bloß؟",
+     "headingEN": "Requests: ruhig or bloß?",
+     "bodyDE": "ruhig gibt Erlaubnis und nimmt dem anderen die Scheu. bloß und das betonte ja sind eine Warnung.",
+     "teile": [
+      {
+       "fa": "یکی اجازه می‌دهد، دیگری هشدار:",
+       "en": "One gives permission, the other warns:"
+      },
+      {
+       "de": "Nimm dir **ruhig** noch ein Stück!",
+       "fa": "راحت باش، یک تکه‌ی دیگر بردار!",
+       "en": "Go ahead, have another piece!",
+       "analyse": [
+        {
+         "de": "ruhig",
+         "fa": "اجازه: راحت باش",
+         "en": "permission"
+        }
+       ]
+      },
+      {
+       "de": "Fass das **bloß** nicht an!",
+       "fa": "مبادا به آن دست بزنی!",
+       "en": "Don’t you dare touch that!",
+       "analyse": [
+        {
+         "de": "bloß",
+         "fa": "هشدار",
+         "en": "warning"
+        }
+       ]
+      },
+      {
+       "de": "Vergiss das **ja** nicht!",
+       "fa": "یادت نرود ها!",
+       "en": "Don’t you forget that!",
+       "analyse": [
+        {
+         "de": "ja",
+         "fa": "با تأکید: هشدار",
+         "en": "stressed: warning"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Frage: etwa und bloß",
+     "headingFA": "سؤال: etwa و bloß",
+     "headingEN": "Questions: etwa and bloß",
+     "bodyDE": "etwa zeigt: Ich bin überrascht und hoffe, die Antwort ist nein. bloß in einer W-Frage heißt: Ich weiß wirklich nicht weiter.",
+     "teile": [
+      {
+       "fa": "احساس گوینده پشت سؤال پیداست:",
+       "en": "The speaker’s feeling shows behind the question:"
+      },
+      {
+       "de": "Hast du das **etwa** vergessen?",
+       "fa": "نکند فراموشش کرده‌ای؟",
+       "en": "Don’t tell me you’ve forgotten it?",
+       "analyse": [
+        {
+         "de": "etwa",
+         "fa": "تعجب، امید به «نه»",
+         "en": "surprise, hoping for no"
+        }
+       ]
+      },
+      {
+       "de": "Was soll ich **bloß** machen?",
+       "fa": "آخر چه کار کنم؟",
+       "en": "What on earth should I do?",
+       "analyse": [
+        {
+         "de": "bloß",
+         "fa": "درماندگی",
+         "en": "helplessness"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Staunen und Trost: aber, vielleicht, schon",
+     "headingFA": "تعجب و دلداری: aber، vielleicht، schon",
+     "headingEN": "Amazement and comfort: aber, vielleicht, schon",
+     "bodyDE": "aber und vielleicht machen aus einem Satz einen Ausruf. schon gibt Hoffnung: Alles wird gut.",
+     "teile": [
+      {
+       "fa": "برای تعجب:",
+       "en": "For amazement:"
+      },
+      {
+       "de": "Du bist **aber** groß geworden!",
+       "fa": "چقدر بزرگ شده‌ای!",
+       "en": "My, how you’ve grown!"
+      },
+      {
+       "de": "Das war **vielleicht** anstrengend!",
+       "fa": "نمی‌دانی چقدر خسته‌کننده بود!",
+       "en": "That was really exhausting!"
+      },
+      {
+       "fa": "برای دلداری:",
+       "en": "For comfort:"
+      },
+      {
+       "de": "Das wird **schon** klappen.",
+       "fa": "نگران نباش، درست می‌شود.",
+       "en": "It’ll work out, don’t worry."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Du kannst mich ruhig duzen.",
+     "meaningFA": "راحت باش، می‌توانی به من تو بگویی.",
+     "meaningEN": "Feel free to call me by my first name."
+    },
+    {
+     "id": "ex-2",
+     "german": "Komm bloß nicht zu spät!",
+     "meaningFA": "مبادا دیر بیایی!",
+     "meaningEN": "Don’t you dare be late!"
+    },
+    {
+     "id": "ex-3",
+     "german": "Bist du etwa krank?",
+     "meaningFA": "نکند مریضی؟",
+     "meaningEN": "You’re not ill, are you?"
+    },
+    {
+     "id": "ex-4",
+     "german": "Keine Sorge, das wird schon.",
+     "meaningFA": "نگران نباش، درست می‌شود.",
+     "meaningEN": "Don’t worry, it will be fine."
+    },
+    {
+     "id": "ex-5",
+     "german": "Wo habe ich bloß meine Brille hingelegt?",
+     "meaningFA": "آخر عینکم را کجا گذاشته‌ام؟",
+     "meaningEN": "Where on earth did I put my glasses?"
+    },
+    {
+     "id": "ex-6",
+     "german": "Das ist aber eine schöne Überraschung!",
+     "meaningFA": "چه غافلگیری قشنگی!",
+     "meaningEN": "What a lovely surprise!"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Ein Wort, zwei Leben",
+     "titleFA": "یک کلمه، دو کاربرد",
+     "titleEN": "One word, two lives",
+     "style": "simple",
+     "columns": [
+      "normales Wort",
+      "Partikel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ruhig",
+       "cells": [
+        "Das Kind ist ruhig.",
+        "Frag mich ruhig!"
+       ]
+      },
+      {
+       "rowLabel": "schon",
+       "cells": [
+        "Er ist schon da.",
+        "Das wird schon."
+       ]
+      },
+      {
+       "rowLabel": "vielleicht",
+       "cells": [
+        "Vielleicht kommt er.",
+        "Das ist vielleicht kalt!"
+       ]
+      },
+      {
+       "rowLabel": "aber",
+       "cells": [
+        "Klein, aber schön.",
+        "Das ist aber schön!"
+       ]
+      },
+      {
+       "rowLabel": "bloß",
+       "cells": [
+        "Ich habe bloß fünf Euro.",
+        "Komm bloß pünktlich!"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "partikeln",
+    "modaladverbien"
+   ],
+   "exerciseSlugs": [
+    "ex-partikeln-genauer-1",
+    "ex-partikeln-genauer-2",
+    "ex-partikeln-genauer-3",
+    "ex-partikeln-genauer-4",
+    "ex-partikeln-genauer-5",
+    "ex-partikeln-genauer-6",
+    "ex-partikeln-genauer-7",
+    "ex-partikeln-genauer-8"
    ]
   }
  ],
@@ -3067,6 +3366,324 @@
     {
      "fa": "«halt» نوعی تسلیم را بیان می‌کند.",
      "en": "'halt' expresses a kind of resignation."
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-5",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "Was ist ___ hier passiert?",
+   "promptFA": "کدام گزینه درست است؟ (معنی: اینجا چه شده؟)",
+   "promptEN": "Which option is correct? (Meaning: What has happened here?)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "denn",
+     "dort",
+     "sehr",
+     "etwas"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Was ist denn hier passiert?",
+   "erklaerung": [
+    {
+     "de": "Was ist denn hier passiert?",
+     "fa": "اینجا چه شده؟",
+     "en": "What has happened here?"
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-6",
+   "lessonSlug": "partikeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Partikel.",
+   "promptFA": "واژه‌ی تأکیدی درست را کامل کن. (معنی: یک لحظه صبر کن!)",
+   "promptEN": "Complete with the correct particle. (Meaning: Wait a second!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Warte ___ kurz!",
+    "correctAnswer": "mal",
+    "alternatives": [
+     "denn",
+     "wohl"
+    ]
+   },
+   "explanationAfterAnswerDE": "Warte mal kurz!",
+   "erklaerung": [
+    {
+     "de": "Warte mal kurz!",
+     "fa": "یک لحظه صبر کن!",
+     "en": "Wait a second!"
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-7",
+   "lessonSlug": "partikeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Partikel.",
+   "promptFA": "واژه‌ی تأکیدی درست را کامل کن. (معنی: من که این را قبلاً بهت گفته‌ام!)",
+   "promptEN": "Complete with the correct particle. (Meaning: But I have already told you that!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das habe ich dir ___ schon gesagt!",
+    "correctAnswer": "doch",
+    "alternatives": [
+     "denn",
+     "mal"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das habe ich dir doch schon gesagt!",
+   "erklaerung": [
+    {
+     "de": "Das habe ich dir doch schon gesagt!",
+     "fa": "من که این را قبلاً بهت گفته‌ام!",
+     "en": "But I have already told you that!"
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-8",
+   "lessonSlug": "partikeln",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: یک لحظه کمکم می‌کنی؟)",
+   "promptEN": "Form a correct sentence. (Meaning: Can you help me for a second?)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "mir",
+     "helfen",
+     "Kannst",
+     "mal",
+     "du"
+    ],
+    "correctSentence": "Kannst du mir mal helfen?"
+   },
+   "explanationAfterAnswerDE": "Kannst du mir mal helfen?",
+   "erklaerung": [
+    {
+     "de": "Kannst du mir mal helfen?",
+     "fa": "یک لحظه کمکم می‌کنی؟",
+     "en": "Can you help me for a second?"
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-genauer-1",
+   "lessonSlug": "partikeln-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Kommen Sie ___ herein, die Tür ist offen!",
+   "promptFA": "کدام گزینه درست است؟ (معنی: راحت بفرمایید تو، در باز است!)",
+   "promptEN": "Which option is correct? (Meaning: Do come in, the door is open!)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "etwa",
+     "ruhig",
+     "denn",
+     "wohl"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Kommen Sie ruhig herein, die Tür ist offen!",
+   "erklaerung": [
+    {
+     "de": "Kommen Sie ruhig herein, die Tür ist offen!",
+     "fa": "راحت بفرمایید تو، در باز است!",
+     "en": "Do come in, the door is open!"
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-genauer-2",
+   "lessonSlug": "partikeln-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Hast du ___ das ganze Eis allein gegessen?",
+   "promptFA": "کدام گزینه درست است؟ (معنی: نکند همه‌ی بستنی را تنهایی خورده‌ای؟)",
+   "promptEN": "Which option is correct? (Meaning: Don’t tell me you ate all the ice cream by yourself?)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ruhig",
+     "halt",
+     "etwa",
+     "bitte"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Hast du etwa das ganze Eis allein gegessen?",
+   "erklaerung": [
+    {
+     "de": "Hast du etwa das ganze Eis allein gegessen?",
+     "fa": "نکند همه‌ی بستنی را تنهایی خورده‌ای؟",
+     "en": "Don’t tell me you ate all the ice cream by yourself?"
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-genauer-3",
+   "lessonSlug": "partikeln-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Partikel.",
+   "promptFA": "واژه‌ی تأکیدی درست را کامل کن. (معنی: مبادا به اجاق دست بزنی، داغ است!)",
+   "promptEN": "Complete with the correct particle. (Meaning: Don’t you touch the stove, it’s hot!)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Fass den Herd ___ nicht an, der ist heiß!",
+    "correctAnswer": "bloß",
+    "alternatives": [
+     "etwa",
+     "denn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Fass den Herd bloß nicht an, der ist heiß!",
+   "erklaerung": [
+    {
+     "de": "Fass den Herd bloß nicht an, der ist heiß!",
+     "fa": "مبادا به اجاق دست بزنی، داغ است!",
+     "en": "Don’t you touch the stove, it’s hot!"
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-genauer-4",
+   "lessonSlug": "partikeln-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Partikel.",
+   "promptFA": "واژه‌ی تأکیدی درست را کامل کن. (معنی: نگران نباش، درست می‌شود)",
+   "promptEN": "Complete with the correct particle. (Meaning: Don’t worry, it’ll work out)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mach dir keine Sorgen, das wird ___ klappen.",
+    "correctAnswer": "schon",
+    "alternatives": [
+     "etwa",
+     "denn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mach dir keine Sorgen, das wird schon klappen.",
+   "erklaerung": [
+    {
+     "de": "Mach dir keine Sorgen, das wird schon klappen.",
+     "fa": "نگران نباش، درست می‌شود.",
+     "en": "Don’t worry, it’ll work out."
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-genauer-5",
+   "lessonSlug": "partikeln-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Frag mich!",
+    "instructionDE": "Ergänze die Partikel 'ruhig'. Schreib den ganzen Satz.",
+    "instructionFA": "واژه‌ی «ruhig» را اضافه کن. کل جمله را بنویس.",
+    "instructionEN": "Add the particle 'ruhig'. Write the whole sentence.",
+    "correctAnswer": "Frag mich ruhig!"
+   },
+   "explanationAfterAnswerDE": "Frag mich ruhig!",
+   "erklaerung": [
+    {
+     "de": "Frag mich ruhig!",
+     "fa": "راحت باش، از من بپرس!",
+     "en": "Feel free to ask me!"
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-genauer-6",
+   "lessonSlug": "partikeln-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ist das dein Ernst?",
+    "instructionDE": "Ergänze die Partikel 'etwa'. Sie steht direkt nach dem Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "واژه‌ی «etwa» را اضافه کن. درست بعد از فاعل می‌آید. کل جمله را بنویس.",
+    "instructionEN": "Add the particle 'etwa'. It goes directly after the subject. Write the whole sentence.",
+    "correctAnswer": "Ist das etwa dein Ernst?"
+   },
+   "explanationAfterAnswerDE": "Ist das etwa dein Ernst?",
+   "erklaerung": [
+    {
+     "de": "Ist das etwa dein Ernst?",
+     "fa": "نکند جدی می‌گویی؟",
+     "en": "You’re not serious, are you?"
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-genauer-7",
+   "lessonSlug": "partikeln-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ruhig",
+      "right": "Erlaubnis"
+     },
+     {
+      "left": "bloß nicht",
+      "right": "Warnung"
+     },
+     {
+      "left": "etwa",
+      "right": "Überraschung"
+     },
+     {
+      "left": "schon",
+      "right": "Trost"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ruhig – Erlaubnis · bloß nicht – Warnung · etwa – Überraschung · schon – Trost",
+   "erklaerung": [
+    {
+     "fa": "هر واژه احساس گوینده را نشان می‌دهد.",
+     "en": "Each particle shows what the speaker feels."
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-genauer-8",
+   "lessonSlug": "partikeln-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: آخر بدون موبایلم چه کار کنم؟)",
+   "promptEN": "Form a correct sentence. (Meaning: What on earth will I do without my phone?)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "bloß",
+     "Handy",
+     "ohne",
+     "ich",
+     "Was",
+     "mache",
+     "mein"
+    ],
+    "correctSentence": "Was mache ich bloß ohne mein Handy?"
+   },
+   "explanationAfterAnswerDE": "Was mache ich bloß ohne mein Handy?",
+   "erklaerung": [
+    {
+     "de": "Was mache ich bloß ohne mein Handy?",
+     "fa": "آخر بدون موبایلم چه کار کنم؟",
+     "en": "What on earth will I do without my phone?"
     }
    ]
   }

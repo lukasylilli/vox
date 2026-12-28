@@ -1326,8 +1326,7 @@
    "titleFA": "صفات و وابسته‌های توصیفی (Attribute)",
    "titleEN": "Attributes",
    "levels": [
-    "B1",
-    "B2"
+    "B1"
    ],
    "category": "satzlehre",
    "parentSlug": null,
@@ -1390,6 +1389,65 @@
          "en": "relative clause"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Links oder rechts vom Nomen",
+     "headingFA": "سمت چپ یا راست اسم",
+     "headingEN": "Left or right of the noun",
+     "bodyDE": "Das Adjektiv steht links vom Nomen. Genitiv, Präposition und Relativsatz stehen rechts davon.",
+     "teile": [
+      {
+       "fa": "فقط صفت قبل از اسم می‌آید، بقیه بعد از آن:",
+       "en": "Only the adjective comes before the noun, the others follow it:"
+      },
+      {
+       "de": "Die **neue** Wohnung **meiner Schwester** ist hell.",
+       "fa": "خانه‌ی تازه‌ی خواهرم روشن است.",
+       "en": "My sister’s new flat is bright.",
+       "analyse": [
+        {
+         "de": "neue",
+         "fa": "چپ: صفت",
+         "en": "left: adjective"
+        },
+        {
+         "de": "meiner Schwester",
+         "fa": "راست: Genitiv",
+         "en": "right: genitive"
+        }
+       ]
+      },
+      {
+       "de": "Die meiner Schwester neue Wohnung ist hell.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nomen und Attribut bleiben zusammen",
+     "headingFA": "اسم و وابسته‌اش کنار هم می‌مانند",
+     "headingEN": "Noun and attribute stay together",
+     "bodyDE": "Ein Attribut gehört zu seinem Nomen. Stellt man den Satz um, wandern beide zusammen. So erkennt man es auch: Welches Haus? Das am See.",
+     "teile": [
+      {
+       "fa": "اگر جمله را جابه‌جا کنیم، هر دو با هم می‌روند:",
+       "en": "If you rearrange the sentence, both move together:"
+      },
+      {
+       "de": "**Das Haus am See** gefällt mir.",
+       "fa": "خانه‌ی کنار دریاچه را دوست دارم.",
+       "en": "I like the house by the lake."
+      },
+      {
+       "de": "Mir gefällt **das Haus am See**.",
+       "fa": "از خانه‌ی کنار دریاچه خوشم می‌آید.",
+       "en": "The house by the lake appeals to me."
       }
      ]
     }
@@ -1460,8 +1518,51 @@
      "meaningEN": "The company, whose boss is very friendly, is growing fast."
     }
    ],
-   "tables": null,
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die vier Attribute",
+     "titleFA": "چهار نوع وابسته",
+     "titleEN": "The four attributes",
+     "style": "simple",
+     "columns": [
+      "Platz",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Adjektiv",
+       "cells": [
+        "links",
+        "ein kalter Tag"
+       ]
+      },
+      {
+       "rowLabel": "Genitiv",
+       "cells": [
+        "rechts",
+        "der Name des Hundes"
+       ]
+      },
+      {
+       "rowLabel": "Präposition",
+       "cells": [
+        "rechts",
+        "die Fahrt nach Rom"
+       ]
+      },
+      {
+       "rowLabel": "Relativsatz",
+       "cells": [
+        "rechts",
+        "der Film, den ich mag"
+       ]
+      }
+     ]
+    }
+   ],
    "relatedSlugs": [
+    "apposition",
     "adjektivdeklination",
     "genitiv",
     "relativpronomen-relativsaetze"
@@ -1470,7 +1571,221 @@
     "ex-attrib-1",
     "ex-attrib-2",
     "ex-attrib-3",
-    "ex-attrib-4"
+    "ex-attrib-4",
+    "ex-attribute-5",
+    "ex-attribute-6",
+    "ex-attribute-7",
+    "ex-attribute-8"
+   ]
+  },
+  {
+   "id": "apposition",
+   "slug": "apposition",
+   "titleDE": "Herr Berger, unser neuer Lehrer: die Apposition",
+   "titleFA": "اسم دوم که اسم اول را توضیح می‌دهد (Apposition)",
+   "titleEN": "A second noun explaining the first (apposition)",
+   "levels": [
+    "B2"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Gleicher Kasus, zwischen Kommas",
+     "headingFA": "همان حالت، بین دو کاما",
+     "headingEN": "Same case, between commas",
+     "bodyDE": "Eine Apposition ist ein zweites Nomen, das das erste erklärt. Sie steht zwischen Kommas und hat denselben Kasus wie das erste Nomen.",
+     "teile": [
+      {
+       "fa": "اسم دوم همان حالت اسم اول را دارد:",
+       "en": "The second noun has the same case as the first:"
+      },
+      {
+       "de": "Herr Berger, **unser neuer Lehrer**, kommt aus Linz.",
+       "fa": "آقای برگر، معلم تازه‌ی ما، اهل لینتس است.",
+       "en": "Mr Berger, our new teacher, comes from Linz.",
+       "analyse": [
+        {
+         "de": "unser neuer Lehrer",
+         "fa": "Nominativ",
+         "en": "nominative"
+        }
+       ]
+      },
+      {
+       "de": "Ich kenne Herrn Berger, **unseren neuen Lehrer**.",
+       "fa": "آقای برگر، معلم تازه‌مان، را می‌شناسم.",
+       "en": "I know Mr Berger, our new teacher.",
+       "analyse": [
+        {
+         "de": "unseren neuen Lehrer",
+         "fa": "Akkusativ",
+         "en": "accusative"
+        }
+       ]
+      },
+      {
+       "de": "Ich spreche mit Herrn Berger, **unserem neuen Lehrer**.",
+       "fa": "با آقای برگر، معلم تازه‌مان، حرف می‌زنم.",
+       "en": "I am talking to Mr Berger, our new teacher.",
+       "analyse": [
+        {
+         "de": "unserem neuen Lehrer",
+         "fa": "Dativ",
+         "en": "dative"
+        }
+       ]
+      },
+      {
+       "de": "Ich spreche mit Herrn Berger, unser neuer Lehrer.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Ohne Komma: als, Mengen",
+     "headingFA": "بدون کاما: als و مقدار",
+     "headingEN": "No comma: als and quantities",
+     "bodyDE": "Nach als steht ebenfalls derselbe Kasus, aber ohne Komma. Auch nach Mengen steht das zweite Nomen direkt daneben.",
+     "teile": [
+      {
+       "fa": "با als هم حالت یکی است:",
+       "en": "With als the case is the same too:"
+      },
+      {
+       "de": "Ich schätze ihn **als guten Kollegen**.",
+       "fa": "به‌عنوان همکار خوب برایش ارزش قائلم.",
+       "en": "I value him as a good colleague."
+      },
+      {
+       "fa": "برای مقدار، دو اسم کنار هم:",
+       "en": "For quantities, two nouns side by side:"
+      },
+      {
+       "de": "Ich trinke eine Tasse **Tee**.",
+       "fa": "یک فنجان چای می‌خورم.",
+       "en": "I am drinking a cup of tea."
+      },
+      {
+       "de": "Ich trinke eine Tasse von Tee.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Beim Datum",
+     "headingFA": "در تاریخ",
+     "headingEN": "With dates",
+     "bodyDE": "Nach am + Wochentag steht das Datum meistens im Dativ: am Montag, dem 5. Mai.",
+     "teile": [
+      {
+       "fa": "تاریخ بعد از روز هفته معمولاً Dativ است:",
+       "en": "The date after the weekday is usually dative:"
+      },
+      {
+       "de": "Wir treffen uns am Montag, **dem 5. Mai**, um neun.",
+       "fa": "دوشنبه، پنجم مه، ساعت نه همدیگر را می‌بینیم.",
+       "en": "We are meeting on Monday, 5 May, at nine."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wien, die Hauptstadt Österreichs, liegt an der Donau.",
+     "meaningFA": "وین، پایتخت اتریش، کنار دانوب است.",
+     "meaningEN": "Vienna, the capital of Austria, lies on the Danube."
+    },
+    {
+     "id": "ex-2",
+     "german": "Sie wohnt bei Frau Huber, einer alten Freundin.",
+     "meaningFA": "او پیش خانم هوبر، دوست قدیمی‌اش، زندگی می‌کند.",
+     "meaningEN": "She is staying with Mrs Huber, an old friend."
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Buch ist von Kafka, einem berühmten Autor.",
+     "meaningFA": "این کتاب از کافکا، نویسنده‌ی مشهور، است.",
+     "meaningEN": "The book is by Kafka, a famous author."
+    },
+    {
+     "id": "ex-4",
+     "german": "Er arbeitet als Koch in einem Hotel.",
+     "meaningFA": "او در یک هتل آشپز است.",
+     "meaningEN": "He works as a cook in a hotel."
+    },
+    {
+     "id": "ex-5",
+     "german": "Am Freitag, dem 3. Juli, haben wir geschlossen.",
+     "meaningFA": "جمعه، سوم ژوئیه، تعطیلیم.",
+     "meaningEN": "We are closed on Friday, 3 July."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir haben Max, den Sohn unserer Nachbarn, getroffen.",
+     "meaningFA": "ماکس، پسر همسایه‌مان، را دیدیم.",
+     "meaningEN": "We met Max, our neighbours’ son."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Mein Bruder, ein guter Koch",
+     "titleFA": "همان عبارت در چهار حالت",
+     "titleEN": "The phrase in four cases",
+     "style": "simple",
+     "columns": [
+      "Ausdruck"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nominativ",
+       "cells": [
+        "mein Bruder, ein guter Koch"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "meinen Bruder, einen guten Koch"
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "meinem Bruder, einem guten Koch"
+       ]
+      },
+      {
+       "rowLabel": "Genitiv",
+       "cells": [
+        "meines Bruders, eines guten Kochs"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "attribute",
+    "genitiv-genauer"
+   ],
+   "exerciseSlugs": [
+    "ex-apposition-1",
+    "ex-apposition-2",
+    "ex-apposition-3",
+    "ex-apposition-4",
+    "ex-apposition-5",
+    "ex-apposition-6",
+    "ex-apposition-7",
+    "ex-apposition-8"
    ]
   }
  ],
@@ -2662,6 +2977,331 @@
     {
      "fa": "وابستهٔ حرف‌اضافه‌ای «mit grauen Haaren» بلافاصله بعد از اسم «Mann» می‌آید.",
      "en": "The prepositional attribute 'mit grauen Haaren' comes directly after the noun 'Mann'."
+    }
+   ]
+  },
+  {
+   "id": "ex-attribute-5",
+   "lessonSlug": "attribute",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این کیف خانم معلم است)",
+   "promptEN": "Complete with the correct form. (Meaning: That is the teacher’s bag)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist die Tasche ___ Lehrerin.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das ist die Tasche der Lehrerin.",
+   "erklaerung": [
+    {
+     "de": "Das ist die Tasche der Lehrerin.",
+     "fa": "این کیف خانم معلم است.",
+     "en": "That is the teacher’s bag."
+    }
+   ]
+  },
+  {
+   "id": "ex-attribute-6",
+   "lessonSlug": "attribute",
+   "type": "multipleChoice",
+   "promptDE": "Kennst du den Mann ___ dem Hut?",
+   "promptFA": "کدام گزینه درست است؟ (معنی: مردی را که کلاه دارد می‌شناسی؟)",
+   "promptEN": "Which option is correct? (Meaning: Do you know the man with the hat?)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mit",
+     "für",
+     "um",
+     "durch"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Kennst du den Mann mit dem Hut?",
+   "erklaerung": [
+    {
+     "de": "Kennst du den Mann mit dem Hut?",
+     "fa": "مردی را که کلاه دارد می‌شناسی؟",
+     "en": "Do you know the man with the hat?"
+    }
+   ]
+  },
+  {
+   "id": "ex-attribute-7",
+   "lessonSlug": "attribute",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Café ist gemütlich. Es ist am Bahnhof.",
+    "instructionDE": "Mach einen Satz. Beginne mit 'Das Café am'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله بساز. با «Das Café am» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make one sentence. Start with 'Das Café am'. Write the whole sentence.",
+    "correctAnswer": "Das Café am Bahnhof ist gemütlich."
+   },
+   "explanationAfterAnswerDE": "Das Café am Bahnhof ist gemütlich.",
+   "erklaerung": [
+    {
+     "de": "Das Café am Bahnhof ist gemütlich.",
+     "fa": "کافه‌ی کنار ایستگاه دنج است.",
+     "en": "The café at the station is cosy."
+    }
+   ]
+  },
+  {
+   "id": "ex-attribute-8",
+   "lessonSlug": "attribute",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ein Glas",
+      "right": "mit Deckel"
+     },
+     {
+      "left": "der Weg",
+      "right": "zum Bahnhof"
+     },
+     {
+      "left": "die Angst",
+      "right": "vor Hunden"
+     },
+     {
+      "left": "das Dach",
+      "right": "des Hauses"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ein Glas – mit Deckel · der Weg – zum Bahnhof · die Angst – vor Hunden · das Dach – des Hauses",
+   "erklaerung": [
+    {
+     "fa": "هر اسم با وابسته‌ی خودش یک واحد است.",
+     "en": "Each noun forms a unit with its attribute."
+    }
+   ]
+  },
+  {
+   "id": "ex-apposition-1",
+   "lessonSlug": "apposition",
+   "type": "multipleChoice",
+   "promptDE": "Das ist Frau Moser, ___ Nachbarin.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: این خانم موزر، همسایه‌ام، است)",
+   "promptEN": "Which option is correct? (Meaning: This is Mrs Moser, my neighbour)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "meine",
+     "meiner",
+     "meinem",
+     "meinen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das ist Frau Moser, meine Nachbarin.",
+   "erklaerung": [
+    {
+     "de": "Das ist Frau Moser, meine Nachbarin.",
+     "fa": "این خانم موزر، همسایه‌ام، است.",
+     "en": "This is Mrs Moser, my neighbour."
+    }
+   ]
+  },
+  {
+   "id": "ex-apposition-2",
+   "lessonSlug": "apposition",
+   "type": "multipleChoice",
+   "promptDE": "Ich habe Paul, ___ alten Freund, getroffen.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: پاول، یک دوست قدیمی، را دیدم)",
+   "promptEN": "Which option is correct? (Meaning: I met Paul, an old friend)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ein",
+     "einem",
+     "einen",
+     "eines"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ich habe Paul, einen alten Freund, getroffen.",
+   "erklaerung": [
+    {
+     "de": "Ich habe Paul, einen alten Freund, getroffen.",
+     "fa": "پاول، یک دوست قدیمی، را دیدم.",
+     "en": "I met Paul, an old friend."
+    }
+   ]
+  },
+  {
+   "id": "ex-apposition-3",
+   "lessonSlug": "apposition",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: با یاکوب، همکار تازه‌مان، به وین می‌رویم)",
+   "promptEN": "Complete with the correct form. (Meaning: We are going to Vienna with Jakob, our new colleague)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir fahren mit Jakob, ___ neuen Kollegen, nach Wien.",
+    "correctAnswer": "unserem",
+    "alternatives": [
+     "unser",
+     "unseren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir fahren mit Jakob, unserem neuen Kollegen, nach Wien.",
+   "erklaerung": [
+    {
+     "de": "Wir fahren mit Jakob, unserem neuen Kollegen, nach Wien.",
+     "fa": "با یاکوب، همکار تازه‌مان، به وین می‌رویم.",
+     "en": "We are going to Vienna with Jakob, our new colleague."
+    }
+   ]
+  },
+  {
+   "id": "ex-apposition-4",
+   "lessonSlug": "apposition",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دوشنبه، اول ژوئن، کلاس شروع می‌شود)",
+   "promptEN": "Complete with the correct form. (Meaning: The course starts on Monday, 1 June)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Montag, ___ 1. Juni, beginnt der Kurs.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "des"
+    ]
+   },
+   "explanationAfterAnswerDE": "Am Montag, dem 1. Juni, beginnt der Kurs.",
+   "erklaerung": [
+    {
+     "de": "Am Montag, dem 1. Juni, beginnt der Kurs.",
+     "fa": "دوشنبه، اول ژوئن، کلاس شروع می‌شود.",
+     "en": "The course starts on Monday, 1 June."
+    }
+   ]
+  },
+  {
+   "id": "ex-apposition-5",
+   "lessonSlug": "apposition",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich helfe Frau Klein. Sie ist meine Nachbarin.",
+    "instructionDE": "Mach einen Satz mit einer Apposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله با Apposition بساز. کل جمله را بنویس.",
+    "instructionEN": "Make one sentence with an apposition. Write the whole sentence.",
+    "correctAnswer": "Ich helfe Frau Klein, meiner Nachbarin."
+   },
+   "explanationAfterAnswerDE": "Ich helfe Frau Klein, meiner Nachbarin.",
+   "erklaerung": [
+    {
+     "de": "Ich helfe Frau Klein, meiner Nachbarin.",
+     "fa": "به خانم کلاین، همسایه‌ام، کمک می‌کنم.",
+     "en": "I am helping Mrs Klein, my neighbour."
+    }
+   ]
+  },
+  {
+   "id": "ex-apposition-6",
+   "lessonSlug": "apposition",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Herr Wolf kommt heute. Er ist unser Arzt.",
+    "instructionDE": "Mach einen Satz mit einer Apposition. Beginne mit 'Herr Wolf'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله با Apposition بساز. با «Herr Wolf» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make one sentence with an apposition. Start with 'Herr Wolf'. Write the whole sentence.",
+    "correctAnswer": "Herr Wolf, unser Arzt, kommt heute."
+   },
+   "explanationAfterAnswerDE": "Herr Wolf, unser Arzt, kommt heute.",
+   "erklaerung": [
+    {
+     "de": "Herr Wolf, unser Arzt, kommt heute.",
+     "fa": "آقای ولف، پزشک ما، امروز می‌آید.",
+     "en": "Mr Wolf, our doctor, is coming today."
+    }
+   ]
+  },
+  {
+   "id": "ex-apposition-7",
+   "lessonSlug": "apposition",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "mein Bruder,",
+      "right": "ein guter Koch"
+     },
+     {
+      "left": "meinen Bruder,",
+      "right": "einen guten Koch"
+     },
+     {
+      "left": "meinem Bruder,",
+      "right": "einem guten Koch"
+     },
+     {
+      "left": "meines Bruders,",
+      "right": "eines guten Kochs"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "mein Bruder, – ein guter Koch · meinen Bruder, – einen guten Koch · meinem Bruder, – einem guten Koch · meines Bruders, – eines guten Kochs",
+   "erklaerung": [
+    {
+     "fa": "حالت دو اسم همیشه یکی است.",
+     "en": "The two nouns always have the same case."
+    }
+   ]
+  },
+  {
+   "id": "ex-apposition-8",
+   "lessonSlug": "apposition",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: لطفاً یک لیوان آب می‌خواهم)",
+   "promptEN": "Form a correct sentence. (Meaning: I would like a glass of water, please)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Wasser",
+     "Ich",
+     "möchte",
+     "ein",
+     "Glas",
+     "bitte"
+    ],
+    "correctSentence": "Ich möchte bitte ein Glas Wasser."
+   },
+   "explanationAfterAnswerDE": "Ich möchte bitte ein Glas Wasser.",
+   "erklaerung": [
+    {
+     "de": "Ich möchte bitte ein Glas Wasser.",
+     "fa": "لطفاً یک لیوان آب می‌خواهم.",
+     "en": "I would like a glass of water, please."
     }
    ]
   }
