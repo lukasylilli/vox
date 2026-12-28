@@ -25,7 +25,7 @@
 | ۰ | ثبت طرح | ✅ 2026-12-28 |
 | ۱ | شکل‌های تازه در کد + فهرست کامل + تست + **راهنما: Fragen › راهنمای اپ › راهنمای اشکال** (شکل، نام، منطق، مثال و توضیح، فارسی و انگلیسی) | ✅ 2026-12-28 |
 | ۲ | **همه‌ی کلمه‌های Wortschatz طبق این قاعده‌ها:** آرتیکل der آبی و کوچک · ضمیرها با رنگ درست یا بی‌رنگ · فعل اسم‌شده · صفت اسم‌شده · Partizip اسم‌شده · deshalb و هم‌خانواده · عددها. زدن روی علامت کلمه همان بخش راهنما را باز کند | ✅ 2026-12-28 |
-| ۳ | **دک‌های Auswendiglernen، یکی‌یکی** (۱۴ دک): هر جا به علامت مربوط است چک و اصلاح | [ ] |
+| ۳ | **دک‌های Auswendiglernen، یکی‌یکی** (۱۴ دک): هر جا به علامت مربوط است چک و اصلاح | ✅ 2026-12-28 |
 | ۴ | **بخش Grammatik:** هر درس موجود که به این قاعده‌ها مربوط است چک و اصلاح | [ ] |
 | ۵ | نمایش در صفحه‌ی کلمه: زمان‌های فعل، Imperativ، Partizip، Komparativ و Superlativ، صفت صرف‌شده، Kasus | [ ] |
 | ۶ | کارت برای aufs، zum و بقیه‌ی «حرف اضافه + آرتیکل» (im، am، ins، ans، beim، vom، zur …) طبق روال کلمه‌ها | [ ] |
@@ -90,4 +90,18 @@
 
 مرحله‌ی ۲ ✅ (2026-12-28): همه‌ی کلمه‌های Wortschatz (بند ۵). لمس علامت در **صفحه‌ی کلمه** راهنما را درست روی همان علامت باز می‌کند (`grammatikonEintragFuer`، `/fragen/anleitung/symbole?symbol=<id>`)؛ در فهرست و لایتنر علامت لمس جدا ندارد، چون آنجا لمس کارت کلمه را باز می‌کند یا برمی‌گرداند.
 
-⏭️ **مرحله‌ی ۳:** دک‌های Auswendiglernen، یکی‌یکی. شکل‌ها از همان کد می‌آیند؛ در هر دک کنترل شود: کارت‌ها، کارت مادر، تمرین‌ها و گرامر دک، هر جا علامت هست یا باید باشد.
+مرحله‌ی ۳ ✅ (2026-12-28): هر ۱۴ دک کنترل شد؛ همه‌ی کارت‌ها با داده‌ی خود دک مقایسه شدند. نگهبان: `test/deck_symbole_test.dart` (دک تازه در `buecher.json` خودکار کنترل می‌شود).
+
+| دک | نتیجه |
+|---|---|
+| Satzkonnektoren | دوبخشی‌ها (weder … noch، je … desto) خط با دو فرورفتگی گرفتند؛ سه کارت als (insofern als، zu … als dass، umso … als) داده‌ی غلط داشتند: فعل آخر می‌رود |
+| Dativ und Akkusativ · Reflexiv · Trennbare/untrennbare · Unregelmäßige · Verben mit Präposition · Nomen·Verb·Adjektiv | فعل‌های جدانشدنیِ بدون `praefix` (beginnen، erlauben، vergessen) حالا تکه‌ی داخلی دارند؛ denken an و مانند آن مثل خود denken نیمه‌موج‌دار |
+| Trennbare/untrennbare | کارت مادر فعل دوحالته (umfahren، ۱۱ تا): پیشوند روی لبه |
+| Nomen·Verb·Adjektiv + Präposition | das Treffen mit، das Vertrauen in: فعل اسم‌شده |
+| Modalverben · Positionsverben | درست بود |
+| Nomen-Verb-Verbindungen · ÖSD B2 · ÖSD C1 · 1010 · Goethe B2 | عبارت و جمله علامت ندارند (تصمیم 2026-12-06)؛ درست بود |
+
+- قاعده‌ها در `wortgruppen.dart`: `hatUntrennbareVorsilbe` و `istGemischtesVerb`، فقط از Partizip II خود کارت. روی کل Wortschatz هم اثر دارد: ۵۲۳ فعل جدانشدنی و ۱۱۵ فعل gemischt. فیلتر و تمرین «Untrennbar» عوض نشد (هنوز از فیلد `praefix`).
+- ❓ **باز، از Lukas پرسیده شد (2026-12-28):** صفت‌هایی که Partizip هستند (interessiert an، verliebt in؛ در دک Nomen·Verb·Adjektiv حدود ۳۰، در کل حدود ۲۳۰) الان مربع خالی‌اند. مربع خالی با خط‌های Partizip بگیرند؟ این علامت شماره‌ی ۶۷ است.
+
+⏭️ **مرحله‌ی ۴:** بخش Grammatik، هر درس موجود که به علامت‌ها مربوط است (بند ۶).

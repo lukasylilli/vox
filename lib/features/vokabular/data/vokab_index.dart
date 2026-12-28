@@ -30,7 +30,8 @@
 // Leitner-Stand und keine Listen — die liegen in drift (فاز S).
 import 'dart:convert';
 
-import '../../../core/grammatikon/wortgruppen.dart' show keinVerbAlsNomen;
+import '../../../core/grammatikon/wortgruppen.dart'
+    show hatUntrennbareVorsilbe, istGemischtesVerb, keinVerbAlsNomen;
 import '../../../core/wort/wort_form.dart' show ohneNomenArtikel;
 import 'vokab_schema.dart' show vokabBedeutungen, vokabId, vokabWortarten;
 
@@ -130,6 +131,16 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
       if (details['praefix'] is Map &&
           (details['praefix'] as Map)['praefix'] != null)
         'praefix': {'praefix': (details['praefix'] as Map)['praefix']},
+      // Fürs Symbol aus dem Partizip II erkannt (die Stammformen stehen nur
+      // auf der vollen Karte): beginnen, nachdenken über.
+      if (karte['wortart'] == 'verb') ...{
+        if (details['praefix'] == null &&
+            hatUntrennbareVorsilbe(karte['wort'] as String? ?? '', details))
+          'untrennbar': true,
+        if (details['verbklasse'] == null &&
+            istGemischtesVerb(karte['wort'] as String? ?? '', details))
+          'gemischt': true,
+      },
     },
     // Symbol eines Nomens (Lukas 2026-12-28): aus einem Adjektiv gemacht.
     // Verb/Partizip ergänzt [vokabWortbildungSetzen] mit Blick auf alle Verben.
@@ -226,7 +237,10 @@ void vokabWortbildungSetzen(
     if (e['wortart'] != 'nomen') continue;
     final wort = e['wort'] as String;
     final teile = wort.split(' ');
-    if (teile.length != 2) continue; // ohne Artikel: Ortsname (Baden)
+    // Ohne Artikel: Ortsname (Baden). Mit Präposition: das Treffen mit.
+    if (teile.length != 2 && !(teile.length > 2 && e['praep_karte'] is Map)) {
+      continue;
+    }
     final klein = teile[1].toLowerCase();
     if (e['wortbildung'] == 'adjektiv') {
       if (!klein.endsWith('e')) continue;

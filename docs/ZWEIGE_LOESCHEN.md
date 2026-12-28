@@ -163,3 +163,4 @@
 - `temp/uebersetzung-fluessig` (2026-12-28 gemergt: flüssige Übersetzung alter Beispiele)
 - `temp/symbole-anleitung` (2026-12-28 gemergt: neue Wortsymbole und Anleitung)
 - `temp/symbole-wortschatz` (2026-12-28 gemergt: Symbole aller Wortschatz-Wörter)
+- `temp/symbole-decks` (2026-12-28 gemergt: Symbole in den 14 Decks)

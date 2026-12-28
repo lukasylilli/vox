@@ -11,6 +11,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/core/grammatikon/grammatikon_resolver.dart';
+import 'package:vox/core/grammatikon/wortgruppen.dart';
 
 (String, String, String?) form(Map<String, dynamic> details,
     [String wort = 'testen']) {
@@ -20,7 +21,7 @@ import 'package:vox/core/grammatikon/grammatikon_resolver.dart';
 }
 
 void main() {
-  test('Umriss: glatt, wellig, halb — gemischt nur mit verbklasse', () {
+  test('Umriss: glatt, wellig, halb', () {
     expect(form({'regelmaessig': true}), ('kreis', 'voll', null));
     expect(form({'regelmaessig': false}), ('blob_wellig', 'voll', null));
     expect(form({'regelmaessig': false, 'verbklasse': 'stark'}),
@@ -29,6 +30,36 @@ void main() {
         ('blob_wellig', 'voll', null));
     expect(form({'regelmaessig': false, 'verbklasse': 'gemischt'}),
         ('blob_halb', 'voll', null));
+    // Ohne verbklasse zeigt es das Partizip II auf der Karte.
+    Map<String, dynamic> d(String p2) =>
+        {'regelmaessig': false, 'stammformen': {'partizip2': p2}};
+    expect(form(d('nachgedacht'), 'nachdenken über').$1, 'blob_halb');
+    expect(form(d('gehabt'), 'vorhaben').$1, 'blob_wellig');
+    expect(form(d('gelungen'), 'gelingen').$1, 'blob_wellig');
+  });
+
+  test('untrennbare Vorsilbe ohne Eintrag: am Partizip II erkannt', () {
+    String? innen(String wort, String p2, {bool regel = true}) => form({
+          'regelmaessig': regel,
+          'trennbar': false,
+          'stammformen': {'partizip2': p2},
+        }, wort).$3;
+    for (final (w, p) in const [
+      ('beginnen', 'begonnen'), ('erlauben', 'erlaubt'),
+      ('sich verlassen auf', 'verlassen'), ('gewinnen', 'gewonnen'),
+      ('umarmen', 'umarmt'), ('verlieren', 'verloren'),
+      ('übernachten', 'übernachtet'), ('gehören zu', 'gehört'),
+    ]) {
+      expect(innen(w, p), 'praefix_innen', reason: w);
+    }
+    for (final (w, p) in const [
+      ('beten', 'gebetet'), ('beißen', 'gebissen'), ('gelten', 'gegolten'),
+      ('gehen', 'gegangen'), ('geben', 'gegeben'), ('ernten', 'geerntet'),
+      ('generieren', 'generiert'), ('betonieren', 'betoniert'),
+      ('entern', 'geentert'), ('werden', 'worden'), ('spielen', 'gespielt'),
+    ]) {
+      expect(innen(w, p), isNull, reason: w);
+    }
   });
 
   test('Modalverb und Hilfsverb', () {
@@ -66,7 +97,8 @@ void main() {
       final d = GrammatikonResolver.resolve(karte);
       final wellig =
           det['modalverb'] == true || det['regelmaessig'] != true;
-      final umriss = det['verbklasse'] == 'gemischt' && det['modalverb'] != true
+      final umriss = istGemischtesVerb(karte['wort'] as String, det) &&
+              det['modalverb'] != true
           ? 'blob_halb'
           : wellig
               ? 'blob_wellig'

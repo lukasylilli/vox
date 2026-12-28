@@ -110,27 +110,52 @@ class GrammatikonResolver {
   /// Verbsymbol aus den Kartendaten → (shape, fuellung, innen).
   /// Entscheidung Lukas 2026-12-28 (docs/zukunft/SYMBOLE.md):
   ///   Umriss  glatt = regelmäßig, wellig = unregelmäßig,
-  ///           halb = gemischt (nur mit verbklasse)
+  ///           halb = gemischt (wortgruppen.dart → istGemischtesVerb)
   ///   Füllung voll, mit Loch = Modalverb, leer = Hilfsverb
-  ///   Präfix  außen = trennbar, innen = untrennbar (trennbar false UND
-  ///           details.praefix.praefix nicht leer)
+  ///   Präfix  außen = trennbar, innen = untrennbar
+  ///           (wortgruppen.dart → hatUntrennbareVorsilbe)
   /// Fehlt eine Angabe, bleibt die einfache Form — nie raten (Regel 3).
   static (String, String, String?) verbForm(Map<String, dynamic> details,
       {String? wort}) {
     if (details['modalverb'] == true) return ('blob_wellig', 'loch', null);
-    if (_hilfsverben.contains(wort?.trim())) {
+    if (_hilfsverben.contains(verbAllein(wort ?? ''))) {
       return ('blob_wellig', 'leer', null);
     }
-    final umriss = details['verbklasse'] == 'gemischt'
+    final umriss = istGemischtesVerb(wort ?? '', details)
         ? 'blob_halb'
         : details['regelmaessig'] == true
             ? 'kreis'
             : 'blob_wellig';
     if (details['trennbar'] == true) return (umriss, 'voll', 'praefix_aussen');
-    final praefix = details['praefix'];
-    final text = praefix is Map ? praefix['praefix'] : null;
-    final untrennbar = text is String && text.trim().isNotEmpty;
+    final untrennbar = hatUntrennbareVorsilbe(wort ?? '', details);
     return (umriss, 'voll', untrennbar ? 'praefix_innen' : null);
+  }
+
+  /// Mutterkarte eines Doppelverbs (umfahren: trennbar UND untrennbar) aus
+  /// ihren Verbkarten [glieder]: das Präfix liegt am Rand. null, wenn es kein
+  /// Doppelverb ist oder die Bedeutungen verschieden konjugiert werden.
+  static GrammatikonDescriptor? doppelverb(
+      Iterable<Map<String, dynamic>> glieder) {
+    final umrisse = <String>{}, praefixe = <String?>{};
+    for (final k in glieder) {
+      if (k['wortart'] != 'verb') continue;
+      final (umriss, _, innen) = verbForm(
+          (k['details'] as Map?)?.cast<String, dynamic>() ?? const {},
+          wort: k['wort'] as String?);
+      umrisse.add(umriss);
+      praefixe.add(innen);
+    }
+    if (umrisse.length != 1 ||
+        !praefixe.contains('praefix_aussen') ||
+        !praefixe.contains('praefix_innen')) {
+      return null;
+    }
+    return GrammatikonDescriptor(
+      shape: umrisse.single,
+      fuellung: 'voll',
+      color: GrammatikonSpec.verb,
+      innen: 'praefix_beides',
+    );
   }
 
   /// Füllung eines Nomens nach seiner Herkunft (`wortbildung`, berechnet beim
@@ -287,7 +312,10 @@ class GrammatikonResolver {
       case 'konjunktion':
         {
           final untertyp = details['untertyp'] as String?;
+          // «weder … noch»: zwei Teile, zwei Mulden — egal welcher Untertyp.
+          final zweiteilig = (card['wort'] as String? ?? '').contains(' … ');
           final shape = switch (untertyp) {
+            _ when zweiteilig => 'linie_doppel',
             'konjunktionaladverb' => 'kreis_mit_linie',
             'subordinierend' => 'linie_ende',
             _ => 'linie_mitte',

@@ -1100,6 +1100,7 @@ seed_wortschluessel.dart [x] — ⭐ **L.1e (2026-09-18) — تنها منبع**
     تست: `test/grammatikon_symbol_test.dart` (۳ تست سبز). **Flutter، نه React Native.**
     2026-12-28 (Lukas): همه‌ی شکل‌ها تازه شد، هر علامت روی کاشی سفید ⇒ `docs/zukunft/SYMBOLE.md`.
   · `grammatikon_katalog.dart` [x] 2026-12-28 — فهرست کامل ۶۶ علامت با منطق، توضیح و مثال (فارسی و انگلیسی)؛ علامت تازه فقط اینجا ثبت می‌شود. تست `test/grammatikon_katalog_test.dart`: کم بودن، خالی بودن، شبیه بودن، روشن/تاریک. (فایل قدیمی `grammatikon_etiketten.dart` بدون استفاده بود و حذف شد.)
+  · `../../features/vokabular/widgets/wort_symbol_knopf.dart` [x] 2026-12-28 — علامت بزرگ صفحه‌ی کلمه و کارت مادر؛ لمس ⇒ راهنمای اشکال روی همان علامت
   · `wortgruppen.dart` [x] 2026-12-28 — فهرست بسته‌ی قیدهای ربطی (برای هر کارت) و جنس ضمیرها؛ فقط `GrammatikonResolver` می‌خواند. تست `test/grammatikon_wortschatz_test.dart`
   · `lib/features/fragen/screens/app_anleitung_screen.dart` و `symbol_anleitung_screen.dart` [x] 2026-12-28 — Fragen › راهنمای اپ › راهنمای اشکال؛ فقط فهرست بالا را نشان می‌دهد.
   · `endung_resolver.dart` [x] ✅ 2026-07-14 (Stufe ۲) — splitEndung(wort, [explizit]) heuristic

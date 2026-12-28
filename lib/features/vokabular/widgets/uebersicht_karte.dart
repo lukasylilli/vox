@@ -17,6 +17,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/constants/app_routes.dart';
+import '../../../core/grammatikon/grammatikon_painter.dart';
+import '../../../core/grammatikon/grammatikon_resolver.dart';
 import '../../../core/grammatikon/wort_card.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/widgets/audio_play_button.dart';
@@ -26,6 +28,7 @@ import '../data/betonung.dart';
 import '../data/vokab_index.dart';
 import 'betonungs_zeile.dart';
 import 'wort_actions.dart';
+import 'wort_symbol_knopf.dart';
 import 'wortseite_bausteine.dart';
 
 /// Index-Einträge der Bedeutungen einer Übersichtskarte, in ihrer Reihenfolge.
@@ -38,6 +41,12 @@ List<Map<String, dynamic>> uebersichtGlieder(
       for (final id in (uebersicht['bedeutungen_ids'] as List?) ?? const [])
         if (byId[id] != null) byId[id]!,
     ];
+
+/// Symbol der Mutterkarte eines Doppelverbs (umfahren), sonst null: mehrere
+/// Wortarten oder Formen haben kein gemeinsames Symbol.
+GrammatikonDescriptor? uebersichtSymbol(
+        Map<String, dynamic> karte, List<Map<String, dynamic>> glieder) =>
+    karte['doppelform'] == true ? GrammatikonResolver.doppelverb(glieder) : null;
 
 /// Übersetzung einer Bedeutung in der eingestellten Sprache (nie beide).
 String _bedeutungText(BuildContext context, Map<String, dynamic> k) {
@@ -288,12 +297,17 @@ class UebersichtSeite extends ConsumerWidget {
     final glieder = uebersichtGlieder(karte, byId);
     final wort = karte['wort'] as String? ?? '';
     final ipa = karte['ipa'] as String?;
+    final symbol = uebersichtSymbol(karte, glieder);
 
     return Scaffold(
       appBar: AppBar(title: Text(wort)),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+          if (symbol != null) ...[
+            Center(child: WortSymbolKnopf(symbol)),
+            const SizedBox(height: 8),
+          ],
           Center(
             child: Text(
               wort,
@@ -357,6 +371,7 @@ class UebersichtZeile extends ConsumerWidget {
         const <String, Map<String, dynamic>>{};
     final glieder = uebersichtGlieder(karte, byId);
     final niveau = karte['niveau'] as String?;
+    final symbol = uebersichtSymbol(karte, glieder);
 
     return Card(
       margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
@@ -370,8 +385,10 @@ class UebersichtZeile extends ConsumerWidget {
             children: [
               SizedBox(
                 width: 34,
-                child: Icon(Icons.call_split_rounded,
-                    size: 24, color: scheme.primary),
+                child: symbol != null
+                    ? GrammatikonFormSymbol(symbol, size: 34)
+                    : Icon(Icons.call_split_rounded,
+                        size: 24, color: scheme.primary),
               ),
               const SizedBox(width: 12),
               Expanded(
