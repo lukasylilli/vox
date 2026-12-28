@@ -31,7 +31,12 @@ Map<String, dynamic>? grammatikonKarteAus(WordModel w) {
       return {'wortart': 'adjektiv', 'details': const {}};
 
     case WordType.pronomen:
-      return {'wortart': 'pronomen', 'details': const {}};
+      // Das Wort selbst zeigt das Genus (er, dieser) — wortgruppen.dart.
+      return {
+        'wortart': 'pronomen',
+        'wort': w.german,
+        'details': const <String, dynamic>{},
+      };
 
     case WordType.zahl:
       return {'wortart': 'numerale', 'details': const {}};

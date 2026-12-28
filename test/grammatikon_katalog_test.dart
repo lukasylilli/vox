@@ -8,7 +8,6 @@
 //          (4) hell und dunkel dasselbe Bild,
 //          (5) jedes Symbol, das ein echtes Wort bekommt, steht im Katalog,
 //          (6) jede Erklärung und jedes Beispiel ist vollständig.
-import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 import 'dart:ui' as ui;
@@ -19,6 +18,7 @@ import 'package:vox/core/grammatikon/grammatikon_katalog.dart';
 import 'package:vox/core/grammatikon/grammatikon_painter.dart';
 import 'package:vox/core/grammatikon/grammatikon_resolver.dart';
 import 'package:vox/core/grammatikon/grammatikon_spec.dart';
+import 'package:vox/features/vokabular/data/vokab_index.dart';
 
 const _groesse = 34; // wie in der Wortliste (wort_card.dart)
 
@@ -151,13 +151,19 @@ void main() {
     final praefixe = {for (final e in _alle) e.symbol.innen};
     final fremd = <String>{};
     var n = 0;
-    for (final f in Directory('assets/vocab').listSync(recursive: true)) {
-      if (f is! File || !f.path.endsWith('.json')) continue;
-      final karte = jsonDecode(f.readAsStringSync());
-      if (karte is! Map<String, dynamic> || karte['wortart'] == null) continue;
+    // Aus dem Index, wie in der Liste: nur dort steht `wortbildung`.
+    final karten = [
+      for (final f in Directory(vokabIndexOrdner).listSync().whereType<File>())
+        if (!f.path.endsWith('stuecke.json'))
+          ...vokabIndexStueckLesen(f.readAsStringSync()),
+    ];
+    for (final karte in karten) {
+      if (vokabIstUebersicht(karte)) continue; // eigene Zeile ohne Symbol
       final d = GrammatikonResolver.resolve(karte);
       if (d.shape == GrammatikonDescriptor.keinSymbol) continue;
       n++;
+      // Antippen auf der Wort-Seite findet immer eine Erklärung.
+      expect(grammatikonEintragFuer(d), isNotNull, reason: '${karte['id']}');
       if (bekannt.contains(form(d))) continue;
       if (d.color == GrammatikonSpec.verb &&
           d.innen != null &&
@@ -165,7 +171,7 @@ void main() {
           praefixe.contains(d.innen)) {
         continue;
       }
-      fremd.add('${form(d)} (${f.path})');
+      fremd.add('${form(d)} (${karte['id']})');
     }
     expect(n, greaterThan(25000));
     expect(fremd, isEmpty, reason: fremd.take(10).join('\n'));

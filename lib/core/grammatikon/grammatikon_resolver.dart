@@ -8,6 +8,7 @@
 //          (Port des früheren symbolResolver.js — React Native → Flutter.)
 import 'package:flutter/material.dart';
 import 'grammatikon_spec.dart';
+import 'wortgruppen.dart';
 
 /// Rendering-Kontext: in welcher flektierten Form soll das Symbol gezeigt werden?
 /// Alle Felder optional — Standard ist die Grundform (Nominativ, Singular).
@@ -132,6 +133,25 @@ class GrammatikonResolver {
     return (umriss, 'voll', untrennbar ? 'praefix_innen' : null);
   }
 
+  /// Füllung eines Nomens nach seiner Herkunft (`wortbildung`, berechnet beim
+  /// Bau des Wortindex: vokab_index.dart → vokabWortbildung). Eine volle Karte
+  /// ohne dieses Feld kennt nur die Adjektiv-Deklination.
+  static String _nomenFuellung(
+      Map<String, dynamic> card, Map<String, dynamic> details) {
+    switch (card['wortbildung']) {
+      case 'verb':
+        return 'verb_innen';
+      case 'partizip1':
+        return 'streifen_vertikal';
+      case 'partizip2':
+        return 'streifen_diagonal';
+    }
+    final adjektivisch = card['wortbildung'] == 'adjektiv' ||
+        details['deklinationstyp'] == 'adjektivisch' ||
+        ((details['genus'] as String?)?.contains('/') ?? false);
+    return adjektivisch ? 'halb_unten' : 'voll';
+  }
+
   /// Farbe EINES bestimmten Artikels («der» → maskulin …), sonst null.
   /// Für «der/die Abgeordnete» (Prompt-Regel 21) färbt die Zeile jeden
   /// Artikel einzeln — beide Farben sind richtig, keine wird geraten.
@@ -152,14 +172,14 @@ class GrammatikonResolver {
         {
           // Regel 21: «der/die» (substantiviertes Adjektiv für beide
           // Geschlechter) hat KEIN einzelnes Genus ⇒ keine Genusfarbe wird
-          // geraten: untere Hälfte farbig (Adjektiv als Nomen, Lukas
-          // 2026-12-28) in der eigenen Farbe «beideGenera» (2026-11-15).
+          // geraten, sondern die eigene Farbe «beideGenera» (2026-11-15).
           // Die Artikel färbt die Wortzeile einzeln.
+          final fuellung = _nomenFuellung(card, details);
           if (ctx.numerus != 'plural' &&
               ((details['genus'] as String?)?.contains('/') ?? false)) {
             return GrammatikonDescriptor(
               shape: _formFuerKasus(ctx.kasus),
-              fuellung: 'halb_unten',
+              fuellung: fuellung,
               color: GrammatikonSpec.beideGenera,
             );
           }
@@ -168,7 +188,7 @@ class GrammatikonResolver {
               : _genusMap[details['genus'] as String?];
           return GrammatikonDescriptor(
             shape: _formFuerKasus(ctx.kasus),
-            fuellung: 'voll',
+            fuellung: fuellung,
             color: GrammatikonSpec.genusFarbe(genus) ?? GrammatikonSpec.verb,
           );
         }
@@ -192,11 +212,19 @@ class GrammatikonResolver {
 
       case 'pronomen':
         {
-          // Form in der Form. Ohne bekanntes Genus leer (wie «ich»).
-          final farbe = GrammatikonSpec.genusFarbe(ctx.genus);
+          // Form in der Form. Genus aus dem Kontext, sonst aus dem Wort
+          // selbst (er, dieser); ohne bekanntes Genus leer (wie «ich»).
+          final wort = (card['wort'] as String? ?? '').trim();
+          final inEndung = pronomenEndungGenus[wort];
+          final farbe = GrammatikonSpec.genusFarbe(
+              ctx.genus ?? inEndung ?? pronomenGenus[wort]);
           return GrammatikonDescriptor(
             shape: _formFuerKasus(ctx.kasus),
-            fuellung: farbe == null ? 'doppel_hohl' : 'doppel_voll',
+            fuellung: farbe == null
+                ? 'doppel_hohl'
+                : inEndung != null
+                    ? 'doppel_innen'
+                    : 'doppel_voll',
             color: farbe ?? kontur,
           );
         }
@@ -268,7 +296,13 @@ class GrammatikonResolver {
         }
 
       case 'adverb':
-        return GrammatikonDescriptor(shape: 'kreis', fuellung: 'hohl', color: kontur);
+        return GrammatikonDescriptor(
+          shape: konjunktionaladverbKarten.contains(card['id'])
+              ? 'kreis_mit_linie'
+              : 'kreis',
+          fuellung: 'hohl',
+          color: kontur,
+        );
 
       case 'numerale':
         return GrammatikonDescriptor(shape: 'quadrat', fuellung: 'wuerfel', color: kontur);

@@ -128,6 +128,7 @@ anfassen, nie die Karten.
 | `core/grammatikon/grammatikon_spec.dart` | **das Aussehen** — Farbwerte, Maße jeder Grundform, Rahmenbreiten, Streifen, Marker |
 | `core/grammatikon/grammatikon_painter.dart` | zeichnet den Descriptor auf einer weißen Kachel, hell und dunkel gleich (+ `GrammatikonFormSymbol` für Katalog und Lektionen) |
 | `core/grammatikon/grammatikon_katalog.dart` | **Liste aller 66 Symbole** mit Logik, Erklärung und Beispiel (2026-12-28); gezeigt in Fragen › راهنمای اپ › راهنمای اشکال; Wächter `test/grammatikon_katalog_test.dart` |
+| `core/grammatikon/wortgruppen.dart` | geschlossene Listen für das Symbol: Konjunktionaladverbien (je Karte), Genus der Pronomen (2026-12-28). Verb/Partizip/Adjektiv als Nomen: Feld `wortbildung`, berechnet beim Indexbau (`vokabWortbildungSetzen`) |
 | `core/grammatikon/wort_card.dart` | Listeneintrag; **Endungsfarbe kommt aus demselben Resolver** — keine zweite Genus→Farbe-Tabelle |
 | `core/grammatikon/wort_text.dart` + `endung_resolver.dart` | farbige Endungen im Wort |
 

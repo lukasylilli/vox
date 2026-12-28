@@ -162,3 +162,4 @@
 - `temp/grammatik-b2-c2` (2026-12-28 gemergt: Stufe 5, Runde 4)
 - `temp/uebersetzung-fluessig` (2026-12-28 gemergt: flüssige Übersetzung alter Beispiele)
 - `temp/symbole-anleitung` (2026-12-28 gemergt: neue Wortsymbole und Anleitung)
+- `temp/symbole-wortschatz` (2026-12-28 gemergt: Symbole aller Wortschatz-Wörter)

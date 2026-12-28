@@ -194,7 +194,12 @@ final vokabKarteProvider =
   // V.5: nicht mehr aus dem Asset-Paket, sondern neben der App
   // (vokab_karten_lader.dart).
   final text = await vokabKarteTextLaden(eintrag['wortart'] as String, id);
-  return jsonDecode(text) as Map<String, dynamic>;
+  return {
+    ...jsonDecode(text) as Map<String, dynamic>,
+    // Herkunft des Nomens (Symbol): braucht alle Verben, steht darum nur im
+    // Index (vokab_index.dart → vokabWortbildungSetzen).
+    'wortbildung': ?eintrag['wortbildung'],
+  };
 });
 
 /// Suche über wort + Übersetzungen (DE / FA / EN). Funktioniert für volle

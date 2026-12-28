@@ -30,6 +30,7 @@
 // Leitner-Stand und keine Listen — die liegen in drift (فاز S).
 import 'dart:convert';
 
+import '../../../core/grammatikon/wortgruppen.dart' show keinVerbAlsNomen;
 import '../../../core/wort/wort_form.dart' show ohneNomenArtikel;
 import 'vokab_schema.dart' show vokabBedeutungen, vokabId, vokabWortarten;
 
@@ -130,6 +131,9 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
           (details['praefix'] as Map)['praefix'] != null)
         'praefix': {'praefix': (details['praefix'] as Map)['praefix']},
     },
+    // Symbol eines Nomens (Lukas 2026-12-28): aus einem Adjektiv gemacht.
+    // Verb/Partizip ergänzt [vokabWortbildungSetzen] mit Blick auf alle Verben.
+    if (details['deklinationstyp'] == 'adjektivisch') 'wortbildung': 'adjektiv',
     // Bedeutungen (Regel 20): Liste und Lernkarte nummerieren sie, ohne die
     // volle Karte zu laden. Nur wenn es mindestens zwei gibt.
     'bedeutungen': ?vokabBedeutungen(karte),
@@ -195,6 +199,49 @@ Map<String, dynamic> vokabIndexEintrag(Map<String, dynamic> karte) {
           if (details[f] != null) f: details[f],
       },
   };
+}
+
+/// Herkunft der Nomen für ihr Symbol (docs/zukunft/SYMBOLE.md Punkt 5), ins
+/// Feld `wortbildung` der Index-Einträge:
+///   'verb'      — «das» + genau der Infinitiv einer Verbkarte (das Leben)
+///   'partizip1' — adjektivisch + Partizip I einer Verbkarte (der Reisende)
+///   'partizip2' — adjektivisch + Partizip II einer Verbkarte (die Befragte)
+///   'adjektiv'  — sonst adjektivisch (das Gute)
+/// Ohne passende Verbkarte bleibt es beim einfacheren Symbol — nie raten.
+/// Kommt die Verbkarte später dazu, ändert sich das Symbol von selbst.
+void vokabWortbildungSetzen(
+    List<Map<String, dynamic>> eintraege, Iterable<Map<String, dynamic>> karten) {
+  final infinitive = <String>{}, partizip1 = <String>{}, partizip2 = <String>{};
+  for (final k in karten) {
+    if (k['wortart'] != 'verb') continue;
+    infinitive.add((k['wort'] as String).replaceFirst(RegExp('^sich '), ''));
+    final d = k['details'];
+    if (d is! Map) continue;
+    if (d['partizip1'] case final String p) partizip1.add(p.trim());
+    if (d['stammformen'] case {'partizip2': final String p}) {
+      partizip2.add(p.trim());
+    }
+  }
+  for (final e in eintraege) {
+    if (e['wortart'] != 'nomen') continue;
+    final wort = e['wort'] as String;
+    final teile = wort.split(' ');
+    if (teile.length != 2) continue; // ohne Artikel: Ortsname (Baden)
+    final klein = teile[1].toLowerCase();
+    if (e['wortbildung'] == 'adjektiv') {
+      if (!klein.endsWith('e')) continue;
+      final stamm = klein.substring(0, klein.length - 1);
+      if (partizip1.contains(stamm)) {
+        e['wortbildung'] = 'partizip1';
+      } else if (partizip2.contains(stamm)) {
+        e['wortbildung'] = 'partizip2';
+      }
+    } else if (teile[0] == 'das' &&
+        infinitive.contains(klein) &&
+        !keinVerbAlsNomen.contains(wort)) {
+      e['wortbildung'] = 'verb';
+    }
+  }
 }
 
 /// Alle Sätze der Karte mit Kasusrollen (Regel 22) — Deck-Sätze zuerst.
@@ -384,6 +431,7 @@ List<Map<String, dynamic>> vokabIndexEintraege(
     volleKarten[id] = karte;
   }
   if (fehler.isNotEmpty) throw VokabIndexFehler(fehler);
+  vokabWortbildungSetzen(eintraege, volleKarten.values);
 
   // Homographen (Prompt-Regel 19, Lukas 2026-10-19): Karten derselben Familie
   // tragen ihre Nummer (1 = Hauptbedeutung) — die Liste zeigt sie wie der

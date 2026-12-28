@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/constants/app_routes.dart';
+import '../../../core/grammatikon/grammatikon_katalog.dart';
 import '../../../core/grammatikon/grammatikon_painter.dart';
 import '../../../core/grammatikon/grammatikon_resolver.dart';
 import '../../../core/grammatikon/grammatikon_spec.dart';
@@ -50,7 +51,9 @@ class WortKarteKopf extends StatelessWidget {
     final bedeutungen = vokabBedeutungenTexte(context, card);
 
     // Artikel in Genusfarbe — gleiche Quelle wie das Symbol (Puzzling).
-    final descriptorColor = GrammatikonResolver.resolve(card).color;
+    final descriptor = GrammatikonResolver.resolve(card);
+    final descriptorColor = descriptor.color;
+    final erklaerung = grammatikonEintragFuer(descriptor);
     final farbe = GrammatikonSpec.textFarbe(descriptorColor);
     final teile = wort.split(' ');
     final artikel = card['wortart'] == 'nomen' && teile.length > 1
@@ -64,7 +67,21 @@ class WortKarteKopf extends StatelessWidget {
         // ── Kopf ──
         Row(
           children: [
-            WortSymbol(card: card, size: 52),
+            // Antippen erklärt das Symbol (Lukas 2026-12-28).
+            if (erklaerung == null)
+              WortSymbol(card: card, size: 52)
+            else
+              Tooltip(
+                message: AppL10n.meaning(context,
+                    fa: 'معنی این علامت', en: 'What this symbol means'),
+                child: InkWell(
+                  key: const ValueKey('wortsymbol_erklaeren'),
+                  borderRadius: BorderRadius.circular(10),
+                  onTap: () => context
+                      .push(AppRoutes.symbolAnleitungBei(erklaerung.id)),
+                  child: WortSymbol(card: card, size: 52),
+                ),
+              ),
             const SizedBox(width: 12),
             Expanded(
               child: Column(

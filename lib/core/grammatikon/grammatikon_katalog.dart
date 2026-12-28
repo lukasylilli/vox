@@ -54,6 +54,40 @@ class GrammatikonGruppe {
   final List<GrammatikonEintrag> eintraege;
 }
 
+/// Der Eintrag, der das Symbol [d] eines Wortes erklärt (Antippen auf der
+/// Wort-Seite öffnet ihn in der Anleitung). Die Genusfarbe zählt nur, wenn
+/// zwei Einträge sonst gleich sind. Verb: die Anleitung erklärt Umriss und
+/// Präfix je einzeln — fehlt die genaue Verbindung, gilt das Präfix.
+GrammatikonEintrag? grammatikonEintragFuer(GrammatikonDescriptor d) {
+  if (d.shape == GrammatikonDescriptor.keinSymbol) return null;
+  final istVerb = d.color == GrammatikonSpec.verb;
+  final alle = [
+    for (final g in grammatikonKatalog)
+      for (final e in g.eintraege)
+        if ((e.symbol.color == GrammatikonSpec.verb) == istVerb) e,
+  ];
+  for (final e in alle) {
+    if (e.symbol == d) return e;
+  }
+  for (final e in alle) {
+    final s = e.symbol;
+    if (s.shape == d.shape &&
+        s.fuellung == d.fuellung &&
+        s.marker == d.marker &&
+        s.innen == d.innen &&
+        s.groesse == d.groesse &&
+        s.rahmen == d.rahmen) {
+      return e;
+    }
+  }
+  if (istVerb && d.innen != null) {
+    for (final e in alle) {
+      if (e.symbol.innen == d.innen) return e;
+    }
+  }
+  return null;
+}
+
 const List<GrammatikonGruppe> grammatikonKatalog = [
   GrammatikonGruppe(
     id: 'nomen',

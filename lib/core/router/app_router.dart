@@ -524,7 +524,8 @@ final appRouter = GoRouter(
           routes: [
             GoRoute(
               path   : 'symbole',
-              builder: (ctx, _) => const SymbolAnleitungScreen(),
+              builder: (ctx, state) => SymbolAnleitungScreen(
+                  eintragId: state.uri.queryParameters['symbol']),
             ),
           ],
         ),

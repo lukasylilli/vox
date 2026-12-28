@@ -149,6 +149,9 @@ class AppRoutes {
   /// Fragen › راهنمای اپ › راهنمای اشکال (Lukas 2026-12-28).
   static const appAnleitung    = '/fragen/anleitung';
   static const symbolAnleitung = '/fragen/anleitung/symbole';
+  /// Dieselbe Seite, aufgeklappt bei einem Symbol (Katalog-id).
+  static String symbolAnleitungBei(String eintragId) =>
+      '$symbolAnleitung?symbol=${Uri.encodeQueryComponent(eintragId)}';
   static const sozialmedien = '/sozialmedien';
 
   // Search

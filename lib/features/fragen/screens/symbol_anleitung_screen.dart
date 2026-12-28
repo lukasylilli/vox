@@ -16,8 +16,29 @@ import '../../../core/widgets/deutsch_text.dart';
 import '../../grammatik/models/grammatik_lektion.dart';
 import '../../grammatik/widgets/erklaerung_teile.dart';
 
-class SymbolAnleitungScreen extends StatelessWidget {
-  const SymbolAnleitungScreen({super.key});
+class SymbolAnleitungScreen extends StatefulWidget {
+  const SymbolAnleitungScreen({super.key, this.eintragId});
+
+  /// Katalog-id: seine Gruppe ist aufgeklappt und die Seite dorthin
+  /// gescrollt (Antippen des Symbols auf der Wort-Seite). null = Anfang.
+  final String? eintragId;
+
+  @override
+  State<SymbolAnleitungScreen> createState() => _SymbolAnleitungScreenState();
+}
+
+class _SymbolAnleitungScreenState extends State<SymbolAnleitungScreen> {
+  final _ziel = GlobalKey();
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.eintragId == null) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final ziel = _ziel.currentContext;
+      if (ziel != null) Scrollable.ensureVisible(ziel);
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -32,7 +53,8 @@ class SymbolAnleitungScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             const _Grundlagen(),
-            for (final g in grammatikonKatalog) _Gruppe(g),
+            for (final g in grammatikonKatalog)
+              _Gruppe(g, eintragId: widget.eintragId, zielKey: _ziel),
           ],
         ),
       ),
@@ -133,17 +155,23 @@ class _Grundlagen extends StatelessWidget {
 }
 
 class _Gruppe extends StatelessWidget {
-  const _Gruppe(this.gruppe);
+  const _Gruppe(this.gruppe, {required this.eintragId, required this.zielKey});
   final GrammatikonGruppe gruppe;
+  final String? eintragId;
+  final GlobalKey zielKey;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final offen = gruppe.eintraege.any((e) => e.id == eintragId);
     return Card(
       margin: const EdgeInsets.only(bottom: AppSizes.sm),
       clipBehavior: Clip.antiAlias,
       child: ExpansionTile(
-        key: PageStorageKey('symbole_${gruppe.id}'),
+        // Eigener Schlüssel: ein früher zugeklappter Stand darf das gesuchte
+        // Symbol nicht verstecken.
+        key: PageStorageKey('symbole_${gruppe.id}${offen ? '_$eintragId' : ''}'),
+        initiallyExpanded: offen,
         shape: const Border(),
         collapsedShape: const Border(),
         leading:
@@ -163,8 +191,9 @@ class _Gruppe extends StatelessWidget {
             style: theme.textTheme.bodyMedium?.copyWith(height: 1.7),
           ),
           for (final e in gruppe.eintraege) ...[
-            const Divider(height: AppSizes.xl),
-            _Eintrag(e),
+            Divider(
+                key: e.id == eintragId ? zielKey : null, height: AppSizes.xl),
+            _Eintrag(e, hervor: e.id == eintragId),
           ],
         ],
       ),
@@ -173,8 +202,11 @@ class _Gruppe extends StatelessWidget {
 }
 
 class _Eintrag extends StatelessWidget {
-  const _Eintrag(this.eintrag);
+  const _Eintrag(this.eintrag, {this.hervor = false});
   final GrammatikonEintrag eintrag;
+
+  /// Das gesuchte Symbol: Rahmen in der Akzentfarbe.
+  final bool hervor;
 
   @override
   Widget build(BuildContext context) {
@@ -185,7 +217,16 @@ class _Eintrag extends StatelessWidget {
       children: [
         Row(
           children: [
-            GrammatikonFormSymbol(e.symbol, size: 64),
+            DecoratedBox(
+              position: DecorationPosition.foreground,
+              decoration: BoxDecoration(
+                border: hervor
+                    ? Border.all(color: theme.colorScheme.primary, width: 3)
+                    : null,
+                borderRadius: BorderRadius.circular(14),
+              ),
+              child: GrammatikonFormSymbol(e.symbol, size: 64),
+            ),
             const SizedBox(width: AppSizes.md),
             Expanded(
               child: Column(
