@@ -192,15 +192,15 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 73 | `adversativsaetze` | Adversativsätze | جملات تقابلی | B2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/adversativsaetze` |
 | 74 | `seitdem-sobald` | Seitdem und sobald | «seitdem» و «sobald» | B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/seitdem-sobald` |
 | 75 | `solange-bis` | Solange und bis | «solange» و «bis» | B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/solange-bis` |
-| 76 | `futur-2` | Das Futur II | زمان آیندهٔ کامل (Futur II) | B2·C1 | tempus | praedikat | LIVE → `/grammatik/lektion/futur-2` |
-| 77 | `passiversatz` | Passiversatzformen | جایگزین‌های مجهول | B2·C1 | passiv | praedikat | LIVE → `/grammatik/lektion/passiversatz` |
+| 76 | `futur-2` | Das Futur II | زمان آیندهٔ کامل (Futur II) | B2 | tempus | praedikat | LIVE → `/grammatik/lektion/futur-2` |
+| 77 | `passiversatz` | Passiversatzformen | جایگزین‌های مجهول | B2 | passiv | praedikat | LIVE → `/grammatik/lektion/passiversatz` |
 | 78 | `nicht-passivfaehige-verben` | Nicht passivfähige Verben | افعال غیرقابل‌مجهول‌شدن | B2 | passiv | praedikat | LIVE → `/grammatik/lektion/nicht-passivfaehige-verben` |
-| 79 | `konjunktiv-2-vergangenheit` | Konjunktiv II – Vergangenheit | کونیونکتیو II — زمان گذشته | B2·C1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-2-vergangenheit` |
-| 80 | `irreale-vergleichssaetze` | Irreale Vergleichssätze | جملات مقایسه‌ای غیرواقعی | B2·C1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/irreale-vergleichssaetze` |
-| 81 | `nominalisierung` | Nominalisierung | اسم‌سازی از فعل و صفت | B2·C1 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/nominalisierung` |
+| 79 | `konjunktiv-2-vergangenheit` | Konjunktiv II – Vergangenheit | کونیونکتیو II — زمان گذشته | B2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-2-vergangenheit` |
+| 80 | `irreale-vergleichssaetze` | Irreale Vergleichssätze | جملات مقایسه‌ای غیرواقعی | B2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/irreale-vergleichssaetze` |
+| 81 | `nominalisierung` | Nominalisierung | اسم‌سازی از فعل و صفت | B2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/nominalisierung` |
 | 82 | `modalsaetze` | Modalsätze | جملات حالت/شیوه | B2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/modalsaetze` |
 | 83 | `konsekutivsaetze` | Konsekutivsätze | جملات نتیجه‌ای | B2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/konsekutivsaetze` |
-| 84 | `konjunktiv-1` | Konjunktiv I – Indirekte Rede | کونیونکتیو I — نقل قول غیرمستقیم | C1·C2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-1` |
+| 84 | `konjunktiv-1` | Konjunktiv I – Indirekte Rede | کونیونکتیو I — نقل قول غیرمستقیم | C1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-1` |
 | 85 | `adjektive-als-nomen` | Adjektive als Nomen | صفت به‌جای اسم | B1 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/adjektive-als-nomen` — **neu 2026-11-15** (Vier Fälle, Fall 4; Text von Claude neu geschrieben; Wort-Seiten der/die-Nomen verlinken hierher) |
 | — | `tempusformen-ueberblick` | Tempusformen im Überblick | کدام زمان برای کدام کار؟ | B1 | tempus | praedikat | LIVE → `/grammatik/lektion/tempusformen-ueberblick` |
 | — | `passiv-ueberblick` | Passiv im Überblick | مجهول در یک نگاه: ساخت، es و شکل‌ها | B1 | passiv | praedikat | LIVE → `/grammatik/lektion/passiv-ueberblick` |
@@ -249,6 +249,12 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `apposition` | Herr Berger, unser neuer Lehrer: die Apposition | اسم دوم که اسم اول را توضیح می‌دهد (Apposition) | B2 | satzlehre | attribute | LIVE → `/grammatik/lektion/apposition` |
 | — | `angaben-genauer` | Ich habe ihn gestern leider nicht gesehen: das Mittelfeld genauer | ترتیب کلمه‌ها در وسط جمله، دقیق‌تر | B2 | satzlehre | angaben | LIVE → `/grammatik/lektion/angaben-genauer` |
 | — | `adjektive-als-nomen-genauer` | die Reisenden, alles Gute, im Allgemeinen: Adjektive als Nomen genauer | صفت به‌جای اسم، دقیق‌تر: die Reisenden، alles Gute | B2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/adjektive-als-nomen-genauer` |
+| — | `futur-2-genauer` | Er wird seine Gründe gehabt haben: Futur II genauer | زمان Futur II دقیق‌تر: مجهول، فعل وجهی و میزان اطمینان | C1 | tempus | praedikat | LIVE → `/grammatik/lektion/futur-2-genauer` |
+| — | `passiversatz-genauer` | die zu lösende Aufgabe, das gehört verboten: Passiversatz genauer | جایگزین‌های مجهول دقیق‌تر: zu + Partizip I، gehören، es gilt | C1 | passiv | praedikat | LIVE → `/grammatik/lektion/passiversatz-genauer` |
+| — | `konjunktiv-2-passiv` | Das wäre gemacht worden: Konjunktiv II im Passiv | شکل مجهول Konjunktiv II: würde gemacht، wäre gemacht worden | C1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-2-passiv` |
+| — | `irreale-saetze-genauer` | als sei nichts passiert, zu kalt, als dass …: irreale Sätze genauer | جمله‌های غیرواقعی دقیق‌تر: als sei، zu و als dass، ohne dass | C1 | konjunktiv | satzverbindung | LIVE → `/grammatik/lektion/irreale-saetze-genauer` |
+| — | `nominalstil-umformen` | Vom Satz zum Nomen und zurück: der Nominalstil | تبدیل جمله به عبارت اسمی و برعکس (Nominalstil) | C1 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/nominalstil-umformen` |
+| — | `konjunktiv-1-genauer` | Es lebe das Brautpaar, man nehme, es sei denn: Konjunktiv I außerhalb der Rede | کاربرد Konjunktiv I بیرون از نقل قول: آرزو، دستور، ترکیب ثابت | C2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-1-genauer` |
 | — | `redemittel-*` (62) | 1010 Redemittel | هر فصل یک درس (`assets/data/grammatik/redemittel-1010.json`, 2026-12-26) | A2·B1·B2·C1 | wendungen | — | LIVE ✅ |
 | — | `goethe-b2-*` (40) | Goethe B2: Redemittel | هر فصل جزوه یک درس (`assets/data/grammatik/redemittel-goethe-b2.json`, 2026-12-26) | B2 | wendungen | — | LIVE ✅ |
 | — | `oesd-b2-*` (38) | ÖSD B2: Redemittel | هر فصل جزوه یک درس (`assets/data/grammatik/redemittel-oesd-b2.json`, 2026-12-26) | B2 | wendungen | — | LIVE ✅ |
@@ -258,6 +264,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 
 | Datum | Stufe | Änderung |
 |---|---|---|
+| 2026-12-28 | Stufe 5, Runde 4 | 6 Lektionen B2/C1 einstufig und ergänzt, 5 neue C1-Lektionen und 1 neue C2-Lektion; Stufe 5 abgeschlossen (442 Lektionen, je ein Niveau). |
 | 2026-12-28 | Stufe 5, Runde 3 | 20 Lektionen B1/B2 einstufig und ergänzt, 18 neue B2-Lektionen (Tabelle oben, Liste: STRUKTUR 7ح); `passiv-ueberblick` ist jetzt eine normale Lektion, `passiv_grammar.json` entfällt; Niveaus in der Tabelle an den Katalog angeglichen. |
 | 2026-12-27 | Stufe 5, Runde 1 | 14 Lektionen A1/A2 einstufig und ergänzt, 10 neue A2-Lektionen (Liste: STRUKTUR 7ح); `die-vier-faelle` jetzt A2. |
 | 2026-12-27 | Artikel | Ordner «Genus und Plural»: `genusbestimmung` (A1) erweitert, neu `genus-endungen`, `genus-gruppen` (A2), `genus-ge-komposita` (B1), `genus-zwei-artikel` (B2), alle in `nomen.json`; Wächter `test/genus_lektionen_test.dart`. |
