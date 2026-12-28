@@ -300,7 +300,7 @@ void main() {
 
   for (final (deck, niveaus) in const [
     ('modalverben', {'a1', 'a2', 'b1', 'b2', 'c1', 'c2'}),
-    ('positionsverben', {'a1', 'a2', 'b1', 'b2'}),
+    ('positionsverben', {'a2', 'b1', 'b2'}),
   ]) {
     test('Alte Deck-Grammatik $deck: alles in den Lektionen', () {
     final alt = _lies('assets/data/${deck}_grammar.json');
@@ -394,7 +394,7 @@ void main() {
                 .first));
       }
     }
-    expect({for (final e in hier) e.niveau}, {'a1', 'a2', 'b1', 'b2', 'c1'});
+    expect({for (final e in hier) e.niveau}, {'b1', 'b2', 'c1'});
   });
 
   // Die alte Seite stand fest im Code (praepositionen_grammar_screen.dart,
@@ -421,11 +421,11 @@ void main() {
     ]) {
       expect(text, contains(x));
     }
-    expect({for (final e in hier) e.niveau}, {'a1', 'a2', 'b1', 'b2', 'c1'});
+    expect({for (final e in hier) e.niveau}, {'a2', 'b1', 'b2', 'c1'});
   });
 
   for (final (deck, datei, niveaus) in const [
-    ('konnektoren', 'konnektoren', {'a1', 'a2', 'b1', 'b2', 'c1'}),
+    ('konnektoren', 'konnektoren', {'a2', 'b1', 'b2', 'c1'}),
     ('nomen_verb_verbindungen', 'nvv', {'a2', 'b1', 'b2', 'c1'}),
   ]) {
     test('Alte Deck-Grammatik $deck: alles in den Lektionen', () {

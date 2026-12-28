@@ -14,8 +14,8 @@ import 'package:vox/features/vokabular/data/vokab_index.dart';
 
 const _slugs = {
   'genusbestimmung': 'A1',
-  'genus-endungen': 'A2',
-  'genus-gruppen': 'A2',
+  'genus-endungen': 'A1',
+  'genus-gruppen': 'A1',
   'genus-ge-komposita': 'B1',
   'genus-zwei-artikel': 'B2',
 };

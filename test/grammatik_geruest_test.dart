@@ -78,6 +78,31 @@ void main() {
     }
   });
 
+  test('Einordnung (Stufe 2) = Abschnitt 10 des Plans', () {
+    final plan = File('docs/zukunft/GRAMMATIK_GERUEST.md').readAsStringSync();
+    // Spalte «م۲»: ✅ genau bei Kapiteln mit Lektionen.
+    expect({
+      for (final z in RegExp(r'^\| ([AB])(\d+) \|.*\| ✅ \| ✅ \| [^|]+ \|$',
+              multiLine: true)
+          .allMatches(plan))
+        '${z[1]!.toLowerCase()}${z[2]!.padLeft(2, '0')}',
+    }, {
+      for (final e in katalog.eintraege)
+        if (e.kapitel.isNotEmpty) e.kapitel,
+    });
+    // Ohne Kapitel nur, was der Plan als offen nennt — und Redemittel, die
+    // allein im Ordner Auswendiglernen stehen.
+    final offen = plan.substring(plan.indexOf('### هنوز چیده نشده'));
+    expect({
+      for (final e in katalog.eintraege)
+        if (e.kapitel.isEmpty && !e.schlagwoerter.contains('redemittel'))
+          e.slug,
+    }, {
+      for (final z in RegExp(r'^\|.*$', multiLine: true).allMatches(offen))
+        for (final s in RegExp(r'`([a-z0-9-]+)`').allMatches(z[0]!)) s[1]!,
+    });
+  });
+
   test('Ordner: Niveau › Teil › Kapitel, auch leere', () {
     expect(namen([]), ['A1', 'A2', 'B1', 'B2', 'C1', 'Auswendiglernen']);
     expect(namen(['a1']), [

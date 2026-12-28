@@ -149,7 +149,7 @@ void main() {
       // Goethe B2 (40), ÖSD B2 (38), ÖSD C1 (47) und 1010 (62), 2026-12-26;
       // seit 2026-12-27 mit mindestens 8 geschriebenen Übungen je Lektion.
       expect(groesse, {
-        'A1': 214, 'A2': 578, 'B1': 785, 'B2': 1049, 'C1': 464, 'C2': 12,
+        'A1': 300, 'A2': 373, 'B1': 924, 'B2': 1029, 'C1': 464, 'C2': 12,
       });
       expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 214,
           reason: 'Kleinschreibung aus der Route');
