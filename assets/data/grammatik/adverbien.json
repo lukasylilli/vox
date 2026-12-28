@@ -810,6 +810,144 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Wie lange? Seit wann?",
+     "headingFA": "چه مدت؟ از کی؟",
+     "headingEN": "How long? Since when?",
+     "bodyDE": "lange nennt eine Dauer. Mit seit und bis kann man ein Zeitwort verbinden: seit gestern, bis morgen. Nach seit steht das Präsens, wenn es noch so ist.",
+     "teile": [
+      {
+       "fa": "برای طول زمان:",
+       "en": "For how long something lasts:"
+      },
+      {
+       "de": "Ich warte schon **lange**.",
+       "fa": "خیلی وقت است منتظرم.",
+       "en": "I have been waiting for a long time.",
+       "symbole": [
+        "lange=adverb_grundform"
+       ]
+      },
+      {
+       "fa": "قید زمان می‌تواند بعد از seit و bis بیاید:",
+       "en": "An adverb of time can follow seit and bis:"
+      },
+      {
+       "de": "**Seit gestern** bin ich krank.",
+       "fa": "از دیروز مریضم.",
+       "en": "I have been ill since yesterday.",
+       "symbole": [
+        "gestern=adverb_grundform"
+       ]
+      },
+      {
+       "de": "Wir bleiben **bis morgen**.",
+       "fa": "تا فردا می‌مانیم.",
+       "en": "We are staying until tomorrow.",
+       "symbole": [
+        "morgen=adverb_grundform"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "heute Abend, morgen früh",
+     "headingFA": "امشب، فردا صبح",
+     "headingEN": "Tonight, tomorrow morning",
+     "bodyDE": "Man kann Tag und Tageszeit verbinden: heute Abend, gestern Nachmittag. Für den Morgen von morgen sagt man morgen früh.",
+     "teile": [
+      {
+       "fa": "روز و وقتِ روز کنار هم می‌آیند، بدون am:",
+       "en": "Day and time of day stand together, without am:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "heute Morgen",
+         "fa": "امروز صبح",
+         "en": "this morning"
+        },
+        {
+         "de": "heute Abend",
+         "fa": "امشب",
+         "en": "this evening"
+        },
+        {
+         "de": "gestern Nachmittag",
+         "fa": "دیروز بعدازظهر",
+         "en": "yesterday afternoon"
+        },
+        {
+         "de": "morgen früh",
+         "fa": "فردا صبح",
+         "en": "tomorrow morning"
+        }
+       ]
+      },
+      {
+       "de": "**Heute Abend** kochen wir zusammen.",
+       "fa": "امشب با هم آشپزی می‌کنیم.",
+       "en": "We are cooking together this evening.",
+       "symbole": [
+        "Heute=adverb_grundform"
+       ]
+      },
+      {
+       "de": "**Morgen früh** gehe ich zum Arzt.",
+       "fa": "فردا صبح پیش دکتر می‌روم.",
+       "en": "I am going to the doctor tomorrow morning.",
+       "symbole": [
+        "Morgen=adverb_grundform",
+        "zum Arzt=praep_artikel_dativ:m+mDn"
+       ]
+      },
+      {
+       "de": "Morgen Morgen gehe ich zum Arzt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "zuerst, dann, danach",
+     "headingFA": "اول، بعد، بعد از آن",
+     "headingEN": "First, then, after that",
+     "bodyDE": "So erzählt man etwas der Reihe nach: zuerst, dann, danach, zum Schluss. Auch hier steht das Verb auf Position 2.",
+     "teile": [
+      {
+       "fa": "برای تعریف کردن کارها به ترتیب:",
+       "en": "To tell things in order:"
+      },
+      {
+       "de": "**Zuerst** dusche ich.",
+       "fa": "اول دوش می‌گیرم.",
+       "en": "First I have a shower.",
+       "symbole": [
+        "Zuerst=adverb_grundform"
+       ]
+      },
+      {
+       "de": "**Dann** frühstücke ich.",
+       "fa": "بعد صبحانه می‌خورم.",
+       "en": "Then I have breakfast.",
+       "symbole": [
+        "Dann=konnektor_adverb"
+       ]
+      },
+      {
+       "de": "**Danach** fahre ich zur Arbeit.",
+       "fa": "بعد از آن سر کار می‌روم.",
+       "en": "After that I go to work.",
+       "symbole": [
+        "zur Arbeit=praep_artikel_dativ:f+fDn"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -867,6 +1005,24 @@
      "symbole": [
       "immer=adverb_grundform"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Heute Abend bleibe ich zu Hause.",
+     "meaningFA": "امشب خانه می‌مانم.",
+     "meaningEN": "I am staying at home this evening.",
+     "symbole": [
+      "Heute=adverb_grundform"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Seit gestern regnet es.",
+     "meaningFA": "از دیروز باران می‌آید.",
+     "meaningEN": "It has been raining since yesterday.",
+     "symbole": [
+      "gestern=adverb_grundform"
+     ]
     }
    ],
    "tables": [
@@ -920,7 +1076,12 @@
     "ex-tempadv-5",
     "ex-tempadv-6",
     "ex-tempadv-7",
-    "ex-tempadv-8"
+    "ex-tempadv-8",
+    "ex-tempadv-9",
+    "ex-tempadv-10",
+    "ex-tempadv-11",
+    "ex-tempadv-12",
+    "ex-tempadv-13"
    ]
   },
   {
@@ -1062,6 +1223,144 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "erst oder nur?",
+     "headingFA": "erst یا nur؟",
+     "headingEN": "erst or nur?",
+     "bodyDE": "nur nennt eine kleine Menge, mehr kommt nicht. erst sagt: bis jetzt so viel, es geht noch weiter. Bei der Uhrzeit und beim Alter steht erst, nicht nur.",
+     "teile": [
+      {
+       "fa": "هر دو به فارسی «فقط» می‌شوند، ولی یکی نیستند. وقتی کار ادامه دارد erst می‌آید:",
+       "en": "Both can mean «only», but they are different. If it is still going on, use erst:"
+      },
+      {
+       "de": "Ich habe **erst** zehn Seiten gelesen.",
+       "fa": "تازه ده صفحه خوانده‌ام.",
+       "en": "I have only read ten pages so far."
+      },
+      {
+       "fa": "وقتی همین است و بیشتر نمی‌شود nur می‌آید:",
+       "en": "If that is all there is, use nur:"
+      },
+      {
+       "de": "Das Buch hat **nur** zehn Seiten.",
+       "fa": "کتاب فقط ده صفحه دارد.",
+       "en": "The book has only ten pages.",
+       "symbole": [
+        "Das Buch=nNan"
+       ]
+      },
+      {
+       "de": "Es ist nur sieben Uhr, wir haben noch Zeit.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "vorhin, gerade, gleich, sofort",
+     "headingFA": "چند دقیقه پیش، الان، تا یک دقیقه‌ی دیگر، فوری",
+     "headingEN": "A while ago, right now, in a moment, immediately",
+     "bodyDE": "vorhin: vor kurzer Zeit, heute. gerade: in diesem Moment. gleich: in ein paar Minuten. sofort: ohne zu warten.",
+     "teile": [
+      {
+       "fa": "این چهار کلمه نزدیک به «الان» هستند:",
+       "en": "These four words are close to «now»:"
+      },
+      {
+       "de": "**Vorhin** hat deine Mutter angerufen.",
+       "fa": "چند دقیقه پیش مادرت زنگ زد.",
+       "en": "Your mother called a little while ago.",
+       "symbole": [
+        "Vorhin=adverb_grundform"
+       ]
+      },
+      {
+       "de": "Ich koche **gerade**.",
+       "fa": "الان دارم آشپزی می‌کنم.",
+       "en": "I am cooking right now.",
+       "symbole": [
+        "gerade=adverb_grundform"
+       ]
+      },
+      {
+       "de": "Ich komme **gleich**.",
+       "fa": "همین الان می‌آیم.",
+       "en": "I am coming in a moment.",
+       "symbole": [
+        "gleich=adverb_grundform"
+       ]
+      },
+      {
+       "de": "Rufen Sie bitte **sofort** an!",
+       "fa": "لطفاً فوری زنگ بزنید!",
+       "en": "Please call immediately!",
+       "symbole": [
+        "sofort=adverb_grundform"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "täglich, wöchentlich, jährlich",
+     "headingFA": "روزانه، هفتگی، سالانه",
+     "headingEN": "Daily, weekly, yearly",
+     "bodyDE": "Aus Tag, Woche, Monat und Jahr macht man Wörter mit -lich. Nach dem Verb haben sie keine Endung, vor dem Nomen schon: ein wöchentlicher Termin.",
+     "teile": [
+      {
+       "fa": "از اسمِ زمان با -lich کلمه‌ی تکرار ساخته می‌شود:",
+       "en": "With -lich you turn a time noun into a word for repetition:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "täglich",
+         "fa": "هر روز",
+         "en": "every day"
+        },
+        {
+         "de": "wöchentlich",
+         "fa": "هر هفته",
+         "en": "every week"
+        },
+        {
+         "de": "monatlich",
+         "fa": "هر ماه",
+         "en": "every month"
+        },
+        {
+         "de": "jährlich",
+         "fa": "هر سال",
+         "en": "every year"
+        }
+       ]
+      },
+      {
+       "de": "Der Laden ist **täglich** geöffnet.",
+       "fa": "مغازه هر روز باز است.",
+       "en": "The shop is open daily.",
+       "symbole": [
+        "Der Laden=mNan"
+       ]
+      },
+      {
+       "fa": "قبل از اسم پایانه‌ی صفت می‌گیرد:",
+       "en": "Before a noun it takes an adjective ending:"
+      },
+      {
+       "de": "Wir haben einen **wöchentlichen** Termin.",
+       "fa": "یک قرار هفتگی داریم.",
+       "en": "We have a weekly appointment.",
+       "symbole": [
+        "einen wöchentlichen Termin=mAuen"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1119,6 +1418,21 @@
      "symbole": [
       "Damals=adverb_grundform"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Ich bin erst seit zwei Tagen hier.",
+     "meaningFA": "تازه دو روز است که اینجا هستم.",
+     "meaningEN": "I have only been here for two days."
+    },
+    {
+     "id": "ex-8",
+     "german": "Das Essen ist gleich fertig.",
+     "meaningFA": "غذا تا چند دقیقه‌ی دیگر آماده است.",
+     "meaningEN": "The food will be ready in a moment.",
+     "symbole": [
+      "gleich=adverb_grundform"
+     ]
     }
    ],
    "tables": [
@@ -1175,7 +1489,12 @@
     "ex-zeitwoerter-genauer-5",
     "ex-zeitwoerter-genauer-6",
     "ex-zeitwoerter-genauer-7",
-    "ex-zeitwoerter-genauer-8"
+    "ex-zeitwoerter-genauer-8",
+    "ex-zeitwoerter-genauer-9",
+    "ex-zeitwoerter-genauer-10",
+    "ex-zeitwoerter-genauer-11",
+    "ex-zeitwoerter-genauer-12",
+    "ex-zeitwoerter-genauer-13"
    ]
   },
   {
@@ -1349,6 +1668,119 @@
        "richtig": false
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "so, anders, zusammen, allein",
+     "headingFA": "این‌طور، طور دیگر، با هم، تنها",
+     "headingEN": "Like this, differently, together, alone",
+     "bodyDE": "Diese kurzen Wörter antworten auf Wie? und ändern sich nie: so, anders, zusammen, allein.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها هیچ‌وقت پایانه نمی‌گیرند. سؤالشان Wie است:",
+       "en": "These words never take an ending. They answer the question Wie:"
+      },
+      {
+       "de": "Mach es bitte **so**!",
+       "fa": "لطفاً این‌طور انجامش بده!",
+       "en": "Please do it like this!",
+       "symbole": [
+        "so=adverb_grundform"
+       ]
+      },
+      {
+       "de": "Meine Mutter kocht das **anders**.",
+       "fa": "مادرم این را طور دیگری می‌پزد.",
+       "en": "My mother cooks this differently.",
+       "symbole": [
+        "anders=adverb_grundform"
+       ]
+      },
+      {
+       "de": "Wir lernen oft **zusammen**.",
+       "fa": "ما زیاد با هم درس می‌خوانیم.",
+       "en": "We often study together.",
+       "symbole": [
+        "zusammen=adverb_grundform"
+       ]
+      },
+      {
+       "de": "Er wohnt **allein**.",
+       "fa": "او تنها زندگی می‌کند.",
+       "en": "He lives alone."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "umsonst: zwei Bedeutungen",
+     "headingFA": "umsonst: دو معنی",
+     "headingEN": "umsonst: two meanings",
+     "bodyDE": "umsonst heißt „ohne Geld“ oder „ohne Erfolg“. Der Satz zeigt, was gemeint ist. Für „ohne Geld“ sagt man auch kostenlos.",
+     "teile": [
+      {
+       "fa": "معنی اول: مجانی. به‌جایش kostenlos هم می‌شود گفت:",
+       "en": "First meaning: free of charge. You can also say kostenlos:"
+      },
+      {
+       "de": "Der Eintritt ist heute **umsonst**.",
+       "fa": "امروز ورود مجانی است.",
+       "en": "Admission is free today.",
+       "symbole": [
+        "Der Eintritt=mNan",
+        "umsonst=adverb_grundform"
+       ]
+      },
+      {
+       "fa": "معنی دوم: بی‌فایده:",
+       "en": "Second meaning: in vain:"
+      },
+      {
+       "de": "Ich habe eine Stunde **umsonst** gewartet.",
+       "fa": "یک ساعت بیخودی منتظر ماندم.",
+       "en": "I waited an hour for nothing.",
+       "symbole": [
+        "umsonst=adverb_grundform",
+        "gewartet=v.k.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Ein guter Koch kocht gut",
+     "headingFA": "صفت کنار اسم، صفت کنار فعل",
+     "headingEN": "Adjective with a noun, adjective with a verb",
+     "bodyDE": "Viele Adjektive sagen auch, wie man etwas macht. Vor dem Nomen haben sie eine Endung, beim Verb nicht.",
+     "teile": [
+      {
+       "fa": "کنار اسم پایانه دارد:",
+       "en": "With a noun it has an ending:"
+      },
+      {
+       "de": "Er ist ein **guter** Koch.",
+       "fa": "او آشپز خوبی است.",
+       "en": "He is a good cook.",
+       "symbole": [
+        "ein guter Koch=mNuen"
+       ]
+      },
+      {
+       "fa": "کنار فعل پایانه ندارد:",
+       "en": "With a verb it has no ending:"
+      },
+      {
+       "de": "Er kocht **gut**.",
+       "fa": "او خوب آشپزی می‌کند.",
+       "en": "He cooks well."
+      },
+      {
+       "de": "Er kocht gutes.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -1412,6 +1844,21 @@
      "symbole": [
       "sehr=adverb_grundform",
       "sorgfältig=adverb_grundform"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Allein macht das keinen Spaß.",
+     "meaningFA": "تنهایی کیف نمی‌دهد.",
+     "meaningEN": "It is no fun alone."
+    },
+    {
+     "id": "ex-8",
+     "german": "Heute ist alles anders.",
+     "meaningFA": "امروز همه چیز فرق دارد.",
+     "meaningEN": "Today everything is different.",
+     "symbole": [
+      "anders=adverb_grundform"
      ]
     }
    ],
@@ -1477,7 +1924,12 @@
     "ex-modadv-5",
     "ex-modadv-6",
     "ex-modadv-7",
-    "ex-modadv-8"
+    "ex-modadv-8",
+    "ex-modadv-9",
+    "ex-modadv-10",
+    "ex-modadv-11",
+    "ex-modadv-12",
+    "ex-modadv-13"
    ]
   },
   {
@@ -1624,6 +2076,134 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "viel besser, viel zu teuer",
+     "headingFA": "خیلی بهتر، زیادی گران",
+     "headingEN": "Much better, far too expensive",
+     "bodyDE": "Vor einem Komparativ steht nicht sehr, sondern viel, etwas oder noch. viel verstärkt auch zu: viel zu teuer.",
+     "teile": [
+      {
+       "fa": "قبل از صفت تفضیلی sehr نمی‌آید، viel می‌آید:",
+       "en": "Before a comparative use viel, not sehr:"
+      },
+      {
+       "de": "Heute geht es mir **viel besser**.",
+       "fa": "امروز حالم خیلی بهتر است.",
+       "en": "I feel much better today.",
+       "symbole": [
+        "besser=adjektiv_komparativ"
+       ]
+      },
+      {
+       "de": "Heute geht es mir sehr besser.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "با zu هم viel قوی‌ترش می‌کند:",
+       "en": "viel also makes zu stronger:"
+      },
+      {
+       "de": "Diese Wohnung ist **viel zu teuer**.",
+       "fa": "این خانه زیادی گران است.",
+       "en": "This flat is far too expensive.",
+       "symbole": [
+        "Diese Wohnung=fNqn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "ganz gut, völlig falsch, gar nicht",
+     "headingFA": "بد نیست، کاملاً غلط، اصلاً",
+     "headingEN": "Quite good, completely wrong, not at all",
+     "bodyDE": "völlig und total heißen „zu hundert Prozent“. ganz ist oft schwächer: ganz gut ist weniger als gut. gar nicht macht nicht stärker.",
+     "teile": [
+      {
+       "fa": "völlig یعنی صد درصد:",
+       "en": "völlig means one hundred percent:"
+      },
+      {
+       "de": "Die Antwort ist **völlig falsch**.",
+       "fa": "جواب کاملاً غلط است.",
+       "en": "The answer is completely wrong.",
+       "symbole": [
+        "Die Antwort=fNan"
+       ]
+      },
+      {
+       "fa": "ganz با صفت خوب معمولاً ضعیفش می‌کند، یعنی «بد نبود»:",
+       "en": "With a positive adjective ganz usually makes it weaker, like «not bad»:"
+      },
+      {
+       "de": "Der Film war **ganz gut**.",
+       "fa": "فیلم بد نبود.",
+       "en": "The film was quite good.",
+       "symbole": [
+        "Der Film=mNan",
+        "war=v.w.pt"
+       ]
+      },
+      {
+       "fa": "gar nicht نفی قوی است:",
+       "en": "gar nicht is a strong negation:"
+      },
+      {
+       "de": "Das ist **gar nicht** schwer.",
+       "fa": "این اصلاً سخت نیست.",
+       "en": "That is not difficult at all."
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Wie? Oder was denke ich darüber?",
+     "headingFA": "چطور؟ یا نظر من چیست؟",
+     "headingEN": "How? Or what do I think about it?",
+     "bodyDE": "Ein Satzadverb bewertet den ganzen Satz. Viele haben -weise: glücklicherweise, dummerweise. Das Adjektiv allein sagt nur, wie jemand etwas macht.",
+     "teile": [
+      {
+       "fa": "کلمه با -weise نظر گوینده درباره‌ی کل جمله است:",
+       "en": "A word with -weise gives the speaker’s opinion of the whole sentence:"
+      },
+      {
+       "de": "**Dummerweise** habe ich den Schlüssel vergessen.",
+       "fa": "از بدشانسی کلید را جا گذاشتم.",
+       "en": "Stupidly, I forgot the key.",
+       "symbole": [
+        "Dummerweise=adverb_grundform",
+        "den Schlüssel=mAan"
+       ]
+      },
+      {
+       "fa": "صفت تنها فقط می‌گوید کار چطور انجام شد:",
+       "en": "The adjective alone only says how something was done:"
+      },
+      {
+       "de": "Er hat **dumm** gefragt.",
+       "fa": "سؤال احمقانه‌ای پرسید.",
+       "en": "He asked in a stupid way.",
+       "symbole": [
+        "gefragt=v.k.p2"
+       ]
+      },
+      {
+       "fa": "با angeblich می‌گوییم حرف دیگران است و مطمئن نیستیم:",
+       "en": "With angeblich you say it is what others claim and you are not sure:"
+      },
+      {
+       "de": "Der neue Chef ist **angeblich** sehr streng.",
+       "fa": "می‌گویند رئیس جدید خیلی سخت‌گیر است.",
+       "en": "The new boss is supposedly very strict.",
+       "symbole": [
+        "Der neue Chef=mNaen"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1679,6 +2259,25 @@
      "meaningEN": "We were stuck in traffic for almost an hour.",
      "symbole": [
       "fast=adverb_grundform"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Das Wetter war gestern viel schlechter als heute.",
+     "meaningFA": "هوا دیروز خیلی بدتر از امروز بود.",
+     "meaningEN": "The weather was much worse yesterday than today.",
+     "symbole": [
+      "Das Wetter=nNan",
+      "schlechter=adjektiv_komparativ"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Netterweise hat sie auf mich gewartet.",
+     "meaningFA": "لطف کرد و منتظرم ماند.",
+     "meaningEN": "Kindly, she waited for me.",
+     "symbole": [
+      "Netterweise=adverb_grundform"
      ]
     }
    ],
@@ -1743,7 +2342,12 @@
     "ex-grad-und-satzadverbien-5",
     "ex-grad-und-satzadverbien-6",
     "ex-grad-und-satzadverbien-7",
-    "ex-grad-und-satzadverbien-8"
+    "ex-grad-und-satzadverbien-8",
+    "ex-grad-und-satzadverbien-9",
+    "ex-grad-und-satzadverbien-10",
+    "ex-grad-und-satzadverbien-11",
+    "ex-grad-und-satzadverbien-12",
+    "ex-grad-und-satzadverbien-13"
    ]
   },
   {
@@ -3041,6 +3645,159 @@
    ]
   },
   {
+   "id": "ex-tempadv-9",
+   "lessonSlug": "temporaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "Der Termin ist morgen um acht Uhr. Also: Der Termin ist ___.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "morgen Morgen",
+     "heute früh",
+     "morgen früh",
+     "gestern früh"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der Termin ist morgen um acht Uhr. Also: Der Termin ist morgen früh.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "morgen früh",
+       "fa": "فردا صبح",
+       "en": "tomorrow morning"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "morgen=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-tempadv-10",
+   "lessonSlug": "temporaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: امشب فیلم می‌بینیم، از الان خوشحالم)",
+   "promptEN": "Fill in the gap. (Meaning: This evening we are watching a film, I am already looking forward to it)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Abend sehen wir einen Film, ich freue mich schon.",
+    "correctAnswer": "Heute",
+    "alternatives": [
+     "Morgens",
+     "Gestern"
+    ]
+   },
+   "explanationAfterAnswerDE": "Heute Abend sehen wir einen Film, ich freue mich schon.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "heute Abend",
+       "fa": "امشب، بدون am",
+       "en": "this evening, without am"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "Heute=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-tempadv-11",
+   "lessonSlug": "temporaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: از دیروز سردرد دارم)",
+   "promptEN": "Fill in the gap. (Meaning: I have had a headache since yesterday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seit ___ habe ich Kopfschmerzen.",
+    "correctAnswer": "gestern",
+    "alternatives": [
+     "morgen",
+     "bald"
+    ]
+   },
+   "explanationAfterAnswerDE": "Seit gestern habe ich Kopfschmerzen.",
+   "erklaerung": [
+    {
+     "fa": "بعد از seit زمانی در گذشته می‌آید.",
+     "en": "After seit comes a time in the past."
+    }
+   ],
+   "symbole": [
+    "gestern=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-tempadv-12",
+   "lessonSlug": "temporaladverbien",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: اول خرید می‌کنیم، بعد آشپزی)",
+   "promptEN": "Form a correct sentence. (Meaning: First we go shopping, then we cook)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wir",
+     "kaufen",
+     "wir",
+     "Zuerst",
+     "kochen",
+     "dann",
+     "ein"
+    ],
+    "correctSentence": "Zuerst kaufen wir ein, dann kochen wir."
+   },
+   "explanationAfterAnswerDE": "Zuerst kaufen wir ein, dann kochen wir.",
+   "erklaerung": [
+    {
+     "de": "Zuerst kaufen wir ein, dann kochen wir.",
+     "fa": "اول خرید می‌کنیم، بعد آشپزی.",
+     "en": "First we go shopping, then we cook."
+    }
+   ],
+   "symbole": [
+    "Zuerst=adverb_grundform",
+    "dann=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-tempadv-13",
+   "lessonSlug": "temporaladverbien",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich trinke zuerst einen Kaffee.",
+    "instructionDE": "Beginne mit 'Zuerst'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Zuerst» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Zuerst'. Write the whole sentence.",
+    "correctAnswer": "Zuerst trinke ich einen Kaffee."
+   },
+   "explanationAfterAnswerDE": "Zuerst trinke ich einen Kaffee.",
+   "erklaerung": [
+    {
+     "de": "Zuerst trinke ich einen Kaffee.",
+     "fa": "اول یک قهوه می‌خورم.",
+     "en": "First I drink a coffee."
+    }
+   ],
+   "symbole": [
+    "Zuerst=adverb_grundform",
+    "einen Kaffee=mAun"
+   ]
+  },
+  {
    "id": "ex-zeitwoerter-genauer-1",
    "lessonSlug": "zeitwoerter-genauer",
    "type": "multipleChoice",
@@ -3282,6 +4039,152 @@
    ]
   },
   {
+   "id": "ex-zeitwoerter-genauer-9",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Es ist ___ sechs Uhr. Schlaf noch ein bisschen!",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nur",
+     "erst",
+     "schon",
+     "gleich"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Es ist erst sechs Uhr. Schlaf noch ein bisschen!",
+   "erklaerung": [
+    {
+     "fa": "برای ساعتی که زود است erst می‌آید، نه nur.",
+     "en": "For a time that is still early use erst, not nur."
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-10",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: فقط پنج یورو دارم، نه بیشتر)",
+   "promptEN": "Fill in the gap. (Meaning: I only have five euros, no more)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe ___ fünf Euro, mehr nicht.",
+    "correctAnswer": "nur",
+    "alternatives": [
+     "erst",
+     "schon"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe nur fünf Euro, mehr nicht.",
+   "erklaerung": [
+    {
+     "fa": "مقدار بیشتر نمی‌شود، پس nur.",
+     "en": "The amount will not grow, so nur."
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-11",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "matching",
+   "promptDE": "Was bedeutet das? Ordne zu.",
+   "promptFA": "یعنی چه؟ وصل کن.",
+   "promptEN": "What does it mean? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "vorhin",
+      "right": "vor ein paar Minuten"
+     },
+     {
+      "left": "gerade",
+      "right": "in diesem Moment"
+     },
+     {
+      "left": "gleich",
+      "right": "in ein paar Minuten"
+     },
+     {
+      "left": "täglich",
+      "right": "jeden Tag"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "vorhin: vor ein paar Minuten · gerade: in diesem Moment · gleich: in ein paar Minuten · täglich: jeden Tag",
+   "erklaerung": [
+    {
+     "fa": "vorhin گذشته است و gleich آینده.",
+     "en": "vorhin is past, gleich is future."
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-12",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: اجاره را هر ماه می‌دهیم، همیشه روز اول)",
+   "promptEN": "Fill in the gap. (Meaning: We pay the rent every month, always on the first)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Miete bezahlen wir ___, immer am Ersten.",
+    "correctAnswer": "monatlich",
+    "alternatives": [
+     "täglich",
+     "jährlich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Miete bezahlen wir monatlich, immer am Ersten.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "monatlich",
+       "fa": "هر ماه",
+       "en": "every month"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-zeitwoerter-genauer-13",
+   "lessonSlug": "zeitwoerter-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: او الان با مادرش تلفنی حرف می‌زند)",
+   "promptEN": "Form a correct sentence. (Meaning: He is on the phone with his mother right now)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "seiner",
+     "Mutter",
+     "Er",
+     "telefoniert",
+     "gerade",
+     "mit"
+    ],
+    "correctSentence": "Er telefoniert gerade mit seiner Mutter."
+   },
+   "explanationAfterAnswerDE": "Er telefoniert gerade mit seiner Mutter.",
+   "erklaerung": [
+    {
+     "de": "Er telefoniert gerade mit seiner Mutter.",
+     "fa": "او الان با مادرش تلفنی حرف می‌زند.",
+     "en": "He is on the phone with his mother right now."
+    }
+   ],
+   "symbole": [
+    "gerade=adverb_grundform",
+    "mit seiner Mutter=praep_dativ+fDun"
+   ]
+  },
+  {
    "id": "ex-modadv-1",
    "lessonSlug": "modaladverbien",
    "type": "multipleChoice",
@@ -3506,6 +4409,157 @@
    ],
    "symbole": [
     "Vielleicht=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-modadv-9",
+   "lessonSlug": "modaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "Niemand war zu Hause. Ich bin ___ gekommen.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "umsonst",
+     "zusammen",
+     "gern",
+     "lieber"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Niemand war zu Hause. Ich bin umsonst gekommen.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "umsonst",
+       "fa": "بیخودی، بی‌فایده",
+       "en": "for nothing"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "umsonst=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-modadv-10",
+   "lessonSlug": "modaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: خواهرم راننده‌ی خوبی است. خیلی خوب رانندگی می‌کند)",
+   "promptEN": "Fill in the gap. (Meaning: My sister is a good driver. She drives very well)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Schwester ist eine gute Fahrerin. Sie fährt sehr ___.",
+    "correctAnswer": "gut",
+    "alternatives": [
+     "gute",
+     "guten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Meine Schwester ist eine gute Fahrerin. Sie fährt sehr gut.",
+   "erklaerung": [
+    {
+     "fa": "کنار فعل پایانه نمی‌آید.",
+     "en": "With a verb there is no ending."
+    }
+   ],
+   "symbole": [
+    "eine gute Fahrerin=fNuen"
+   ]
+  },
+  {
+   "id": "ex-modadv-11",
+   "lessonSlug": "modaladverbien",
+   "type": "matching",
+   "promptDE": "Was bedeutet das? Ordne zu.",
+   "promptFA": "یعنی چه؟ وصل کن.",
+   "promptEN": "What does it mean? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "zusammen",
+      "right": "nicht allein"
+     },
+     {
+      "left": "anders",
+      "right": "nicht so"
+     },
+     {
+      "left": "umsonst",
+      "right": "ohne Geld"
+     },
+     {
+      "left": "gern",
+      "right": "mit Freude"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "zusammen: nicht allein · anders: nicht so · umsonst: ohne Geld · gern: mit Freude",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها همه جواب Wie هستند.",
+     "en": "All these words answer the question Wie."
+    }
+   ]
+  },
+  {
+   "id": "ex-modadv-12",
+   "lessonSlug": "modaladverbien",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: پدر و مادرم همیشه با هم آشپزی می‌کنند)",
+   "promptEN": "Form a correct sentence. (Meaning: My parents always cook together)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "zusammen",
+     "Eltern",
+     "immer",
+     "Meine",
+     "kochen"
+    ],
+    "correctSentence": "Meine Eltern kochen immer zusammen."
+   },
+   "explanationAfterAnswerDE": "Meine Eltern kochen immer zusammen.",
+   "erklaerung": [
+    {
+     "de": "Meine Eltern kochen immer zusammen.",
+     "fa": "پدر و مادرم همیشه با هم آشپزی می‌کنند.",
+     "en": "My parents always cook together."
+    }
+   ],
+   "symbole": [
+    "Meine Eltern=pNun",
+    "zusammen=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-modadv-13",
+   "lessonSlug": "modaladverbien",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie ist eine schnelle Läuferin.",
+    "instructionDE": "Sag es mit dem Verb: 'Sie läuft …' Schreib den ganzen Satz.",
+    "instructionFA": "با فعل بگو: «Sie läuft …» کل جمله را بنویس.",
+    "instructionEN": "Say it with the verb: 'Sie läuft …' Write the whole sentence.",
+    "correctAnswer": "Sie läuft schnell."
+   },
+   "explanationAfterAnswerDE": "Sie läuft schnell.",
+   "erklaerung": [
+    {
+     "de": "Sie läuft schnell.",
+     "fa": "او تند می‌دود.",
+     "en": "She runs fast."
+    }
    ]
   },
   {
@@ -3743,6 +4797,160 @@
    ],
    "symbole": [
     "Normalerweise=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-9",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "multipleChoice",
+   "promptDE": "Der neue Laptop ist ___ schneller als der alte.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sehr",
+     "viel",
+     "zu",
+     "ganz"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der neue Laptop ist viel schneller als der alte.",
+   "erklaerung": [
+    {
+     "fa": "قبل از صفت تفضیلی viel می‌آید، نه sehr.",
+     "en": "Before a comparative use viel, not sehr."
+    }
+   ],
+   "symbole": [
+    "Der neue Laptop=mNaen",
+    "schneller=adjektiv_komparativ"
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-10",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: بیست یورو برای یک قهوه؟ زیادی گران است)",
+   "promptEN": "Fill in the gap. (Meaning: Twenty euros for a coffee? That is far too expensive)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zwanzig Euro für einen Kaffee? Das ist viel ___ teuer!",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "sehr",
+     "mehr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zwanzig Euro für einen Kaffee? Das ist viel zu teuer!",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "viel zu",
+       "fa": "زیادی، خیلی بیش از حد",
+       "en": "far too"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-11",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: نترس، آمپول اصلاً درد ندارد)",
+   "promptEN": "Fill in the gap. (Meaning: Don’t worry, the injection does not hurt at all)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Keine Angst, die Spritze tut ___ nicht weh.",
+    "correctAnswer": "gar",
+    "alternatives": [
+     "sehr",
+     "viel"
+    ]
+   },
+   "explanationAfterAnswerDE": "Keine Angst, die Spritze tut gar nicht weh.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "gar nicht",
+       "fa": "اصلاً",
+       "en": "not at all"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "die Spritze=fNan"
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-12",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "matching",
+   "promptDE": "Was bedeutet das? Ordne zu.",
+   "promptFA": "یعنی چه؟ وصل کن.",
+   "promptEN": "What does it mean? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ganz gut",
+      "right": "nicht schlecht"
+     },
+     {
+      "left": "völlig falsch",
+      "right": "hundert Prozent falsch"
+     },
+     {
+      "left": "gar nicht",
+      "right": "überhaupt nicht"
+     },
+     {
+      "left": "angeblich",
+      "right": "Das sagen andere."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ganz gut: nicht schlecht · völlig falsch: hundert Prozent falsch · gar nicht: überhaupt nicht · angeblich: Das sagen andere.",
+   "erklaerung": [
+    {
+     "fa": "ganz ضعیف می‌کند و völlig قوی.",
+     "en": "ganz weakens, völlig strengthens."
+    }
+   ]
+  },
+  {
+   "id": "ex-grad-und-satzadverbien-13",
+   "lessonSlug": "grad-und-satzadverbien",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es ist dumm, aber ich habe das Ticket verloren.",
+    "instructionDE": "Beginne mit 'Dummerweise', ohne 'aber'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Dummerweise» شروع کن، بدون aber. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Dummerweise', without 'aber'. Write the whole sentence.",
+    "correctAnswer": "Dummerweise habe ich das Ticket verloren."
+   },
+   "explanationAfterAnswerDE": "Dummerweise habe ich das Ticket verloren.",
+   "erklaerung": [
+    {
+     "de": "Dummerweise habe ich das Ticket verloren.",
+     "fa": "از بدشانسی بلیت را گم کردم.",
+     "en": "Stupidly, I lost the ticket."
+    }
+   ],
+   "symbole": [
+    "Dummerweise=adverb_grundform",
+    "das Ticket=nAan"
    ]
   },
   {

@@ -2816,6 +2816,114 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Ohne Nomen: einer, eine, eins, welche",
+     "headingFA": "بدون اسم: einer، eine، eins، welche",
+     "headingEN": "Without a noun: einer, eine, eins, welche",
+     "bodyDE": "Ist das Nomen schon bekannt, lässt man es weg. Dann hat ein die volle Endung: Was für einer? Was für eins? Im Plural sagt man was für welche.",
+     "teile": [
+      {
+       "fa": "اسم اگر معلوم باشد تکرار نمی‌شود. آن‌وقت ein پایانه‌ی کامل می‌گیرد:",
+       "en": "If the noun is already known, it is left out. Then ein takes the full ending:"
+      },
+      {
+       "de": "Ich suche einen Job. – Was für **einen**?",
+       "fa": "دنبال کارم. چه‌جور کاری؟",
+       "en": "I’m looking for a job. What kind?",
+       "symbole": [
+        "einen Job=mAun"
+       ]
+      },
+      {
+       "de": "Ich habe ein neues Fahrrad. – Was für **eins**?",
+       "fa": "یک دوچرخه‌ی تازه دارم. چه‌جورش؟",
+       "en": "I have a new bike. What kind?",
+       "symbole": [
+        "ein neues Fahrrad=nAuen"
+       ]
+      },
+      {
+       "fa": "در جمع welche می‌آید:",
+       "en": "In the plural use welche:"
+      },
+      {
+       "de": "Ich brauche Schuhe. – Was für **welche**?",
+       "fa": "کفش لازم دارم. چه‌جور کفشی؟",
+       "en": "I need shoes. What kind?"
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "was … für: getrennt",
+     "headingFA": "was و für جدا از هم",
+     "headingEN": "was and für apart",
+     "bodyDE": "Im Gespräch stehen was und für oft getrennt: was auf Position 1, für ein mit dem Nomen weiter hinten. Mit einer Präposition davor geht das nicht.",
+     "teile": [
+      {
+       "fa": "در صحبت was اول می‌آید و für همراه اسم عقب‌تر:",
+       "en": "In conversation was comes first and für moves back with the noun:"
+      },
+      {
+       "de": "**Was** ist das **für ein** Geräusch?",
+       "fa": "این چه صدایی است؟",
+       "en": "What kind of noise is that?"
+      },
+      {
+       "de": "**Was** habt ihr **für** Pläne?",
+       "fa": "چه برنامه‌هایی دارید؟",
+       "en": "What kind of plans do you have?"
+      },
+      {
+       "fa": "اگر قبلش حرف اضافه باشد جدا نمی‌شود:",
+       "en": "With a preposition in front it cannot be split:"
+      },
+      {
+       "de": "**Mit was für** Leuten arbeitest du?",
+       "fa": "با چه‌جور آدم‌هایی کار می‌کنی؟",
+       "en": "What kind of people do you work with?"
+      },
+      {
+       "de": "Mit was arbeitest du für Leuten?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Mit Adjektiv: Was für ein schöner Tag!",
+     "headingFA": "با صفت",
+     "headingEN": "With an adjective",
+     "bodyDE": "Ein Adjektiv nach was für ein hat dieselbe Endung wie nach ein: was für ein kleiner Hund. Ohne ein im Plural: was für schöne Blumen.",
+     "teile": [
+      {
+       "fa": "صفت همان پایانه‌ای را دارد که بعد از ein دارد:",
+       "en": "The adjective has the same ending as after ein:"
+      },
+      {
+       "de": "Was für ein **kleiner** Hund!",
+       "fa": "چه سگ کوچکی!",
+       "en": "What a small dog!"
+      },
+      {
+       "de": "Was für eine **gute** Idee!",
+       "fa": "چه فکر خوبی!",
+       "en": "What a good idea!"
+      },
+      {
+       "fa": "در جمع ein نیست، پس پایانه مثل صفت بدون آرتیکل است:",
+       "en": "In the plural there is no ein, so the ending is as without an article:"
+      },
+      {
+       "de": "Was für **schöne** Blumen!",
+       "fa": "چه گل‌های قشنگی!",
+       "en": "What beautiful flowers!"
+      }
+     ]
     }
    ],
    "examples": [
@@ -2867,6 +2975,18 @@
       "ein Mensch=mNun",
       "dein neuer Chef=mNuen"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Was hast du denn für ein Problem?",
+     "meaningFA": "مشکلت چیست؟",
+     "meaningEN": "What kind of problem do you have?"
+    },
+    {
+     "id": "ex-8",
+     "german": "Was für ein langweiliger Film!",
+     "meaningFA": "چه فیلم خسته‌کننده‌ای!",
+     "meaningEN": "What a boring film!"
     }
    ],
    "tables": [
@@ -2923,7 +3043,12 @@
     "ex-was-fuer-ein-5",
     "ex-was-fuer-ein-6",
     "ex-was-fuer-ein-7",
-    "ex-was-fuer-ein-8"
+    "ex-was-fuer-ein-8",
+    "ex-was-fuer-ein-9",
+    "ex-was-fuer-ein-10",
+    "ex-was-fuer-ein-11",
+    "ex-was-fuer-ein-12",
+    "ex-was-fuer-ein-13"
    ]
   }
  ],
@@ -5465,6 +5590,139 @@
    ],
    "symbole": [
     "ein Auto=nAun"
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-9",
+   "lessonSlug": "was-fuer-ein",
+   "type": "multipleChoice",
+   "promptDE": "Ich möchte einen Hund. – Was für ___?",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ein",
+     "einer",
+     "einen",
+     "eins"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ich möchte einen Hund. – Was für einen?",
+   "erklaerung": [
+    {
+     "fa": "مفعول مذکر است، پس einen.",
+     "en": "It is a masculine object, so einen."
+    }
+   ],
+   "symbole": [
+    "einen Hund=mAun"
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-10",
+   "lessonSlug": "was-fuer-ein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: صندلی نو لازم داریم. چه‌جورش)",
+   "promptEN": "Fill in the gap. (Meaning: We need new chairs. What kind)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir brauchen neue Stühle. – Was für ___?",
+    "correctAnswer": "welche",
+    "alternatives": [
+     "eine",
+     "eins"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir brauchen neue Stühle. – Was für welche?",
+   "erklaerung": [
+    {
+     "fa": "در جمع welche می‌آید.",
+     "en": "In the plural use welche."
+    }
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-11",
+   "lessonSlug": "was-fuer-ein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: این چه موسیقی‌ای است)",
+   "promptEN": "Fill in the gap. (Meaning: What kind of music is this)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was ist das ___ eine Musik?",
+    "correctAnswer": "für",
+    "alternatives": [
+     "mit",
+     "von"
+    ]
+   },
+   "explanationAfterAnswerDE": "Was ist das für eine Musik?",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "was … für eine",
+       "fa": "چه نوعی، جدا از هم",
+       "en": "what kind of, split"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-12",
+   "lessonSlug": "was-fuer-ein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Was für ein Auto fährst du?",
+    "instructionDE": "Trenne 'was' und 'für'. Beginne mit 'Was fährst'. Schreib den ganzen Satz.",
+    "instructionFA": "was و für را جدا کن. با «Was fährst» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Split 'was' and 'für'. Start with 'Was fährst'. Write the whole sentence.",
+    "correctAnswer": "Was fährst du für ein Auto?"
+   },
+   "explanationAfterAnswerDE": "Was fährst du für ein Auto?",
+   "erklaerung": [
+    {
+     "de": "Was fährst du für ein Auto?",
+     "fa": "چه‌جور ماشینی داری؟",
+     "en": "What kind of car do you drive?"
+    }
+   ],
+   "symbole": [
+    "ein Auto=nAun"
+   ]
+  },
+  {
+   "id": "ex-was-fuer-ein-13",
+   "lessonSlug": "was-fuer-ein",
+   "type": "multipleChoice",
+   "promptDE": "Was für ein ___ Tag!",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "schöne",
+     "schönes",
+     "schöner",
+     "schönen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Was für ein schöner Tag!",
+   "erklaerung": [
+    {
+     "fa": "Tag مذکر است و اینجا Nominativ دارد.",
+     "en": "Tag is masculine and nominative here."
+    }
    ]
   }
  ]

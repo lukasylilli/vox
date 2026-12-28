@@ -38,7 +38,7 @@ void main() {
       [for (final o in ansichtInhalt(katalog, a, pfad).kinder) o.de];
 
   test('Kapitel = Tabelle in GRAMMATIK_GERUEST.md', () {
-    final zeilen = RegExp(r'^\| ([AB])(\d+) \| (.*?) \| ([ABC12·]+) \|',
+    final zeilen = RegExp(r'^\| ([ABZ])(\d+) \| (.*?) \| ([ABC12·]+) \|',
             multiLine: true)
         .allMatches(
             File('docs/zukunft/GRAMMATIK_GERUEST.md').readAsStringSync());
@@ -52,8 +52,8 @@ void main() {
           z[4]!.toLowerCase(),
         ),
     ]);
-    expect(katalog.kapitel.length, 168);
-    expect(katalog.teile.length, 27);
+    expect(katalog.kapitel.length, 176);
+    expect(katalog.teile.length, 28);
   });
 
   test('Teile und Kapitel vollständig und eindeutig', () {
@@ -82,7 +82,7 @@ void main() {
     final plan = File('docs/zukunft/GRAMMATIK_GERUEST.md').readAsStringSync();
     // Spalte «م۲»: ✅ genau bei Kapiteln mit Lektionen.
     expect({
-      for (final z in RegExp(r'^\| ([AB])(\d+) \|.*\| ✅ \| ✅ \| [^|]+ \|$',
+      for (final z in RegExp(r'^\| ([ABZ])(\d+) \|.*\| ✅ \| ✅ \| [^|]+ \|$',
               multiLine: true)
           .allMatches(plan))
         '${z[1]!.toLowerCase()}${z[2]!.padLeft(2, '0')}',
@@ -112,6 +112,7 @@ void main() {
       'Verben 2',
       'Präpositionen 1',
       'Wortbildung',
+      'Zusatzthemen',
     ]);
     expect(namen(['a1', 'verben_1']).last, 'Imperativ');
     // Ein Teil mit zwei Niveaus: je Niveau nur dessen Kapitel.

@@ -1,6 +1,6 @@
 # GRAMMATIK_GERUEST — چیدن گرامر VOX بر اساس دو کتاب مرجع
 
-> **وضعیت (2026-12-28): مرحله‌ی ۱ (چارچوب) ساخته شد؛ مرحله‌ی ۲ برای کتاب A انجام شد، بقیه منتظر کتاب B و جواب Lukas (بند ۱۰).**
+> **وضعیت (2026-12-28): مرحله‌ی ۱ (چارچوب) ساخته شد؛ مرحله‌ی ۲ برای کتاب A انجام شد، بقیه منتظر کتاب B (بند ۱۰).**
 > مرجع سطح و ترتیب: کتاب **A** = Grammatik aktiv A1–B1 (۸۰ فصل) و کتاب **B** = Grammatik aktiv B2–C1 (۸۸ فصل)، Cornelsen.
 > جای مرحله‌ی ۷ در `STRUKTUR_GRAMMATIK_UEBUNGEN.md`. متن کامل پیام Lukas: سند خصوصی پروژه‌ی Claude، `claude/grammatik-geruest-auftrag.md`.
 
@@ -90,7 +90,7 @@
 - هشتگ‌ها در صفحه‌ی ورودی هر ۴۴۲ درس، خودکار از کاتالوگ (`grammatik_hashtags.dart`)؛ جست‌وجو آن‌ها را پیدا می‌کند، چندتایی هم: `#a2 #reflexiv`.
 - نگهبان: `test/grammatik_geruest_test.dart` (جدول بند ۹ = داده‌ی اپ).
 
-**مرحله‌ی ۲، کتاب A ✅ (2026-12-28):** همه‌ی صفحه‌های ۸ تا ۱۸۷ (فصل A1 تا A80) دیده شد؛ ۱۲۱ درس در ۶۶ فصل، ۴۲ درس سطح تازه گرفت. **باز:** ۱۱۷ درس منتظر کتاب B و ۱۷ درس منتظر جواب Lukas (بند ۱۰).
+**مرحله‌ی ۲، کتاب A ✅ (2026-12-28):** همه‌ی صفحه‌های ۸ تا ۱۸۷ (فصل A1 تا A80) دیده شد؛ ۱۲۱ درس در ۶۶ فصل، ۴۲ درس سطح تازه گرفت. **باز:** ۱۱۷ درس منتظر کتاب B (بند ۱۰). جواب‌های Lukas همان شب اجرا شد: ۹ درس بیرون از کتاب در «موضوع‌های بیشتر» و سه درس تقسیم‌شده.
 
 **شرح مرحله‌ی ۲:** هر درس فیلد `kapitel` می‌گیرد (`KatalogEintrag.kapitel`) و سطحش سطح همان فصل می‌شود؛ موردهای مبهم و موضوع‌های بیرون از کتاب یک‌جا با پیشنهاد از Lukas پرسیده می‌شود (بند ۵، تصمیم ۵). درس‌هایی که فقط مال یک دک‌اند (Redemittel …) در پوشه‌ی Auswendiglernen می‌مانند. **در پایان مرحله‌ی ۲:** این نمایش پیش‌فرض Grammatik می‌شود (الان نه، چون فصل‌ها هنوز خالی‌اند و کاربرها درس‌ها را پیدا نمی‌کردند)، مسیر بالای درس و شماره‌ی Lektion از فصل می‌آیند، و تست هر درسِ بی‌فصل و بی‌دک را رد می‌کند (مرحله‌ی ۳).
 
@@ -154,7 +154,7 @@
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| A30 | Temporale Präpositionen | A1 | 74 | ✅ | خالی | [ ] |
+| A30 | Temporale Präpositionen | A1 | 74 | ✅ | ✅ | [ ] |
 | A31 | Präpositionen mit Dativ | A1 | 76 | ✅ | ✅ | [ ] |
 | A32 | Präpositionen mit Akkusativ | A1 | 78 | ✅ | ✅ | [ ] |
 | A33 | Wechselpräpositionen mit Dativ (wo?) | A1 | 80 | ✅ | خالی | [ ] |
@@ -168,7 +168,7 @@
 | A36 | Adjektivendungen: Nominativ und Akkusativ | A2 | 88 | ✅ | ✅ | [ ] |
 | A37 | Adjektivendungen: mit Dativ | A2 | 90 | ✅ | ✅ | [ ] |
 | A38 | Komparativ und Vergleich | A2 | 92 | ✅ | ✅ | [ ] |
-| A39 | Superlativ | B1 | 94 | ✅ | خالی | [ ] |
+| A39 | Superlativ | B1 | 94 | ✅ | ✅ | [ ] |
 
 #### A-7. Sätze und Satzverbindungen 1
 
@@ -406,6 +406,21 @@
 | B87 | Kommaregeln | B2 | 228 | ✅ | [ ] | [ ] |
 | B88 | Besonderheiten der gesprochenen Sprache | C1 | 230 | ✅ | [ ] | [ ] |
 
+### Z. موضوع‌های بیشتر (بیرون از هر دو کتاب، تصمیم Lukas 2026-12-28)
+
+پوشه‌ی `Zusatzthemen` آخرین پوشه‌ی هر سطح است. موضوعی که در هیچ‌کدام از دو کتاب نیست، بعد از پرسیدن سطح از Lukas، اینجا می‌آید. منبع: سایت‌های آموزش گرامر، متن خودمان.
+
+| فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
+|---|---|---|---|---|---|---|
+| Z1 | Zahlen | A1 | – | ✅ | ✅ | ✅ |
+| Z2 | Zeitwörter | A1·A2 | – | ✅ | ✅ | ✅ |
+| Z3 | Adverbien der Art und Weise | A2 | – | ✅ | ✅ | ✅ |
+| Z4 | Die vier Fälle im Überblick | A2 | – | ✅ | ✅ | ✅ |
+| Z5 | Grad- und Satzadverbien | B1 | – | ✅ | ✅ | ✅ |
+| Z6 | was für ein oder welcher? | B1 | – | ✅ | ✅ | ✅ |
+| Z7 | Demonstrativpronomen | B1·B2 | – | ✅ | ✅ | ✅ |
+| Z8 | Konjunktiv I außerhalb der Rede | C1 | – | ✅ | ✅ | ✅ |
+
 ## ۱۰. مرحله‌ی ۲: کدام درس کجا رفت
 
 ردیف‌ها با شناسه‌ی درس (`slug`). منبع نمایش فقط فیلد `kapitel` در کاتالوگ است؛ نگهبان: `test/grammatik_geruest_test.dart` (هر درسِ بی‌فصل باید در «هنوز چیده نشده» باشد).
@@ -449,7 +464,7 @@
 | A42 Nebensätze mit weil, dass, wenn | A2 | 102، 103 | `nebensaetze-einfuehrung` · `kausalsaetze` · `konditionalsaetze` · `dass-saetze` · `modalverben-nebensatz` |
 | A43 Adverbien: Ort und Richtung | A2 | 104، 105 | `lokaladverbien` (A1 ⇐ حالا A2) |
 | A44 Modalpartikeln | A2 | 106، 107 | `partikeln` (B1 ⇐ حالا A2) |
-| A45 Komposita | A1 | 110، 111 | `komposita` (A2 ⇐ حالا A1) |
+| A45 Komposita | A1 | 110، 111 | `komposita` (A2 ⇐ حالا A1) · `komposita-genauer` |
 | A48 Genusregeln | A1 | 116، 117 | `genusbestimmung` · `genus-endungen` (A2 ⇐ حالا A1) · `genus-gruppen` (A2 ⇐ حالا A1) |
 | A49 Präteritum | B1 | 118، 119 | `praeteritum` (A2 ⇐ حالا B1) · `unregelmaessige-verben` (A2 ⇐ حالا B1) · `ablaut-gruppen` · `gemischte-verben` · `praeteritum-unregelmaessig` |
 | A50 Plusquamperfekt | B1 | 120، 121 | `plusquamperfekt` |
@@ -483,12 +498,20 @@
 
 **برای مرحله‌ی ۴ یادت باشد (از خود صفحه‌ها):**
 - در فصل‌های A1 بعضی تمرین‌ها کنارشان علامت A2 دارند (مثلاً A9 تمرین ۵ تا ۸). درس همان سطح فصل را دارد.
-- دو درس اپ موضوع دو فصل را با هم دارند ⇒ در مرحله‌ی ۴ تقسیم شوند: `perfekt` (A24 haben و A25 sein) · `komparativ-superlativ` (A38 و A39).
 - `relativpronomen-relativsaetze` هر دو فصل A70 و A71 را دارد ⇒ بخش آسان به A70.
 - `passiv-mit-modalverb`: زمان حالش در A57 و گذشته‌اش در A58 هم هست؛ برای B15 نگه داشته شد.
-- اختلاف خود کتاب: A17 (Dativ) در فهرست بی‌علامت = A1، ولی بالای صفحه‌ی ۴۴ علامت A2 دارد · A40 در فهرست A2، ولی صفحه‌ی ۹۸ بی‌علامت است. تا جواب Lukas: طبق فهرست.
+- اختلاف خود کتاب: A17 (Dativ) در فهرست بی‌علامت = A1، ولی بالای صفحه‌ی ۴۴ علامت A2 دارد · A40 در فهرست A2، ولی صفحه‌ی ۹۸ بی‌علامت است. تصمیم Lukas: طبق فهرست.
 - ترتیب داخل فصل از ترتیب کاتالوگ می‌آید؛ در A42 باید `nebensaetze-einfuehrung` اول و `modalverben-nebensatz` آخر باشد، در A49 `praeteritum` اول. در پایان مرحله‌ی ۲، همراه شماره‌ی Lektion بر اساس فصل، درست شود.
 - بعضی صفحه‌های تمرین در PDF سروته اسکن شده‌اند (۷۷، ۱۲۳، ۱۲۵، ۱۲۷، ۱۳۱، ۱۳۳، ۱۳۷، ۱۳۹، ۱۴۱، ۱۴۳، ۱۴۵، ۱۴۹، ۱۵۱، ۱۵۵، ۱۵۹)؛ قبل از خواندن بچرخان.
+
+### موضوع‌های بیشتر و تقسیم درس‌ها (2026-12-28، دور دوم)
+
+- **۹ درس بیرون از کتاب** با کمک سایت‌های آموزش گرامر (Duden، Lingoda، Quillbot، Studyflix، coLanguage، دانشگاه‌ها) کامل شد: هر کدام ۳ بخش، ۲ مثال و ۴ تا ۵ تمرین تازه، همه با جمله‌های خودمان. فصل‌های Z1 تا Z8.
+- **🔀 قاعده‌ی تقسیم (Lukas، 2026-12-28):** درسی که کتاب برایش دو سطح دارد دو درس می‌شود، **فقط اگر تقسیم منطقی و هوشمندانه باشد** (هر نیمه به‌تنهایی یک موضوع کامل است). جمله و تمرین قبلی به نیمه‌ی خودش می‌رود، با همان کلید (`key`).
+  - `lokale-temporale-praepositionen` ⇒ زمان: همان درس (A30، A1) · مکان: `lokale-praepositionen` (A35، A2)
+  - `komparativ-superlativ` ⇒ Komparativ: همان درس (A38، A2) · `superlativ` (A39، B1)
+  - `perfekt` ⇒ فقط haben (A24، A1) · قسمت sein به `perfekt-haben-oder-sein` رفت (A25، A2)
+- `komposita-genauer` ⇒ A45 (A1) · `die-vier-faelle` ⇒ Z4 (A2) · A17 = A1 و A40 = A2، طبق فهرست کتاب (تأیید Lukas).
 
 ### هنوز چیده نشده
 
@@ -557,26 +580,13 @@
 | B83 Links- und Rechtsattribute | C1 | `attribute` · `apposition` |
 | B85 Präposition, Adverb, Konnektor: kausal, konsekutiv, konzessiv, adversativ | C1 | `praepositionen-statt-nebensatz` · `konnektoren-schriftsprache` |
 
-**⛔ منتظر جواب Lukas** (در هیچ‌کدام از دو کتاب نیست، یا جایش روشن نیست):
+**فقط در پوشه‌ی Auswendiglernen** (Lukas، 2026-12-28: سطح فعلی می‌ماند):
 
-| درس | موضوع | پیشنهاد |
-|---|---|---|
-| `zahlwoerter` | عددها | A1 |
-| `temporaladverbien` | قید زمان | A1 |
-| `zeitwoerter-genauer` | montags، vorher، schon، noch | A2 |
-| `modaladverbien` | قید حالت (gern، leider) | A2 |
-| `grad-und-satzadverbien` | ziemlich، kaum، wahrscheinlich | B1 |
-| `was-fuer-ein` | welcher یا was für ein | B1 |
-| `demonstrativpronomen` | ضمیر اشاره | B1 |
-| `demonstrativpronomen-genauer` | dessen، deren، selbst | B2 |
-| `konjunktiv-1-genauer` | Konjunktiv I بیرون از نقل قول (الان C2) | C1 |
-| `die-vier-faelle` | هر چهار حالت با هم؛ کتاب آن‌ها را در A16، A17 و A63 جدا دارد | A2 |
-| `lokale-temporale-praepositionen` | مکان و زمان با هم؛ کتاب جدا دارد | دو درس: زمان در A30 (A1)، مکان در A35 (A2) |
-| `komposita-genauer` | کلمه‌ی مرکب، قسمت سخت‌تر؛ کتاب Komposita را فقط در A45 (A1) دارد | A1، در A45 |
-| `wissen-oder-kennen` | فقط دک | A2 |
-| `verbfamilien` | فقط دک | B1 |
-| `positionsverben-vorsilben` | فقط دک | B1 |
-| `reflexiv-bedeutungswechsel` | فقط دک | B2 |
-| `konnektoren-fehler` | فقط دک | B1 |
+| دک | درس‌ها |
+|---|---|
+| Unregelmäßige Verben | `wissen-oder-kennen` · `verbfamilien` |
+| Positionsverben | `positionsverben-vorsilben` |
+| Reflexivverben | `reflexiv-bedeutungswechsel` |
+| Satzkonnektoren | `konnektoren-fehler` |
 
-پیشنهاد جا برای موضوع‌های بیرون از کتاب: یک پوشه‌ی جدا «موضوع‌های بیشتر» در آخر هر سطح. درس‌های «فقط دک» و همه‌ی درس‌های Redemittel در `Auswendiglernen › دک › سطح` می‌مانند.
+همه‌ی درس‌های Redemittel هم فقط در `Auswendiglernen › دک › سطح` هستند.

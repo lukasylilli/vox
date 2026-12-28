@@ -623,6 +623,110 @@
        "richtig": false
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "dieser, diese, dieses ohne Nomen",
+     "headingFA": "dieser، diese، dieses بدون اسم",
+     "headingEN": "dieser, diese, dieses without a noun",
+     "bodyDE": "dieser kann allein stehen. Die Endung ist dieselbe wie vor dem Nomen: Welcher Bus? Dieser. In der Schriftsprache heißt es oft auch dies: Dies ist wichtig.",
+     "teile": [
+      {
+       "fa": "dieser بدون اسم هم می‌آید و پایانه‌اش عوض نمی‌شود:",
+       "en": "dieser can also stand alone and keeps its ending:"
+      },
+      {
+       "de": "Welcher Bus fährt zum Bahnhof? – **Dieser** hier.",
+       "fa": "کدام اتوبوس به ایستگاه می‌رود؟ این یکی.",
+       "en": "Which bus goes to the station? This one.",
+       "symbole": [
+        "Welcher Bus=mNqn",
+        "zum Bahnhof=praep_artikel_dativ:m+mDn",
+        "Dieser=mNq"
+       ]
+      },
+      {
+       "de": "Von allen Jacken gefällt mir **diese** am besten.",
+       "fa": "از همه‌ی کاپشن‌ها این را بیشتر از همه دوست دارم.",
+       "en": "Of all the jackets I like this one best.",
+       "symbole": [
+        "diese=fNq"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "der hier, die da",
+     "headingFA": "این یکی، آن یکی",
+     "headingEN": "This one here, that one there",
+     "bodyDE": "Im Gespräch zeigt man oft mit der, die, das und einem Ortswort: der hier, die da, das dort.",
+     "teile": [
+      {
+       "fa": "در صحبت، با کلمه‌ی مکان دقیق نشان می‌دهیم:",
+       "en": "In conversation a place word makes it precise:"
+      },
+      {
+       "de": "Welchen Kuchen möchten Sie? – **Den da**, bitte.",
+       "fa": "کدام کیک را می‌خواهید؟ آن یکی را لطفاً.",
+       "en": "Which cake would you like? That one, please.",
+       "symbole": [
+        "Welchen Kuchen=mAqn",
+        "Den=mAp"
+       ]
+      },
+      {
+       "de": "**Die hier** ist mir zu klein.",
+       "fa": "این یکی برایم کوچک است.",
+       "en": "This one is too small for me.",
+       "symbole": [
+        "Die=fNp"
+       ]
+      },
+      {
+       "fa": "درباره‌ی آدمی که همان‌جا ایستاده بهتر است er یا sie بگویی؛ der و die ممکن است بی‌ادبانه به نظر برسد.",
+       "en": "About a person who is present, er or sie is better; der and die can sound rude."
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "mit dem oder damit?",
+     "headingFA": "mit dem یا damit؟",
+     "headingEN": "mit dem or damit?",
+     "bodyDE": "Nach einer Präposition: bei Personen mit dem, mit der, mit denen; bei Sachen da- und Präposition: damit, davon, dafür.",
+     "teile": [
+      {
+       "fa": "برای آدم، حرف اضافه و ضمیر می‌آید:",
+       "en": "For people use the preposition and the pronoun:"
+      },
+      {
+       "de": "Kennst du Jonas? Mit **dem** arbeite ich.",
+       "fa": "یوناس را می‌شناسی؟ با او کار می‌کنم.",
+       "en": "Do you know Jonas? I work with him.",
+       "symbole": [
+        "dem=mDp"
+       ]
+      },
+      {
+       "fa": "برای چیز، یک کلمه با da- می‌آید:",
+       "en": "For things use one word with da-:"
+      },
+      {
+       "de": "Das Messer ist neu. **Damit** schneide ich Brot.",
+       "fa": "چاقو نو است. با آن نان می‌برم.",
+       "en": "The knife is new. I cut bread with it.",
+       "symbole": [
+        "Das Messer=nNan"
+       ]
+      },
+      {
+       "de": "Kennst du Jonas? Damit arbeite ich.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -683,6 +787,24 @@
      "symbole": [
       "als das=nNp"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Welche Schuhe nimmst du? – Die da.",
+     "meaningFA": "کدام کفش را برمی‌داری؟ آن یکی را.",
+     "meaningEN": "Which shoes are you taking? Those ones.",
+     "symbole": [
+      "Welche Schuhe=pAqn"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Dieses hier ist billiger.",
+     "meaningFA": "این یکی ارزان‌تر است.",
+     "meaningEN": "This one is cheaper.",
+     "symbole": [
+      "billiger=adjektiv_komparativ"
+     ]
     }
    ],
    "tables": [
@@ -742,7 +864,12 @@
     "ex-demonstrativpronomen-5",
     "ex-demonstrativpronomen-6",
     "ex-demonstrativpronomen-7",
-    "ex-demonstrativpronomen-8"
+    "ex-demonstrativpronomen-8",
+    "ex-demonstrativpronomen-9",
+    "ex-demonstrativpronomen-10",
+    "ex-demonstrativpronomen-11",
+    "ex-demonstrativpronomen-12",
+    "ex-demonstrativpronomen-13"
    ]
   },
   {
@@ -2285,6 +2412,101 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "derer, die … und deren",
+     "headingFA": "derer و deren",
+     "headingEN": "derer and deren",
+     "bodyDE": "deren zeigt zurück auf ein Wort, das schon da war. derer zeigt nach vorn auf einen Relativsatz: die Zahl derer, die … Man liest es vor allem in Zeitungen.",
+     "teile": [
+      {
+       "fa": "deren به چیزی اشاره می‌کند که قبلاً گفته شده:",
+       "en": "deren points back to something already mentioned:"
+      },
+      {
+       "de": "Wir laden die Kollegen und **deren** Familien ein.",
+       "fa": "همکارها و خانواده‌هایشان را دعوت می‌کنیم.",
+       "en": "We are inviting the colleagues and their families.",
+       "symbole": [
+        "die Kollegen=pAan",
+        "deren=pGp"
+       ]
+      },
+      {
+       "fa": "derer به جلو اشاره می‌کند، به جمله‌ی بعد از ویرگول؛ یعنی «کسانی که»:",
+       "en": "derer points forward to the clause after the comma; it means «of those who»:"
+      },
+      {
+       "de": "Die Zahl **derer**, die zu Hause arbeiten, steigt.",
+       "fa": "تعداد کسانی که در خانه کار می‌کنند زیاد می‌شود.",
+       "en": "The number of those who work from home is rising.",
+       "symbole": [
+        "Die Zahl=fNan",
+        "derer=pGp"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Das Adjektiv nach dessen und deren",
+     "headingFA": "صفت بعد از dessen و deren",
+     "headingEN": "The adjective after dessen and deren",
+     "bodyDE": "dessen und deren ändern sich nie. Das Adjektiv danach hat die Endung wie ohne Artikel: mit Anna und deren kleinem Sohn.",
+     "teile": [
+      {
+       "fa": "خود dessen و deren هیچ‌وقت عوض نمی‌شوند. صفت بعدشان مثل صفت بدون آرتیکل است:",
+       "en": "dessen and deren never change. The adjective after them has the ending used without an article:"
+      },
+      {
+       "de": "Er kam mit Anna und deren **kleinem** Sohn.",
+       "fa": "او با آنا و پسر کوچکش آمد.",
+       "en": "He came with Anna and her little son.",
+       "symbole": [
+        "deren=fGp"
+       ]
+      },
+      {
+       "de": "Ich kenne Paul und dessen **neue** Freundin.",
+       "fa": "پاول و دوست‌دختر تازه‌اش را می‌شناسم.",
+       "en": "I know Paul and his new girlfriend.",
+       "symbole": [
+        "dessen=mGp"
+       ]
+      },
+      {
+       "de": "Ich kenne Paul und dessene neue Freundin.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "dies: kurz und schriftlich",
+     "headingFA": "dies: کوتاه و نوشتاری",
+     "headingEN": "dies: short and written",
+     "bodyDE": "In Texten steht statt das oft dies. Es fasst zusammen, was vorher kam: Dies zeigt, dass … Im Gespräch klingt es steif.",
+     "teile": [
+      {
+       "fa": "در متن رسمی به‌جای das زیاد dies می‌آید و حرف قبلی را جمع می‌کند:",
+       "en": "In formal texts dies often replaces das and sums up what came before:"
+      },
+      {
+       "de": "Die Preise steigen. **Dies** zeigt eine neue Studie.",
+       "fa": "قیمت‌ها بالا می‌روند. این را یک تحقیق تازه نشان می‌دهد.",
+       "en": "Prices are rising. This is shown by a new study.",
+       "symbole": [
+        "Die Preise=pNan"
+       ]
+      },
+      {
+       "fa": "در صحبت همان das طبیعی است.",
+       "en": "In conversation das is the natural choice."
+      }
+     ]
     }
    ],
    "examples": [
@@ -2335,6 +2557,26 @@
      "meaningEN": "We visited our friends and their parents.",
      "symbole": [
       "deren=pGp"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Die Meinung derer, die dagegen sind, ist auch wichtig.",
+     "meaningFA": "نظر کسانی که مخالف‌اند هم مهم است.",
+     "meaningEN": "The opinion of those who are against it matters too.",
+     "symbole": [
+      "Die Meinung=fNan",
+      "derer=pGp"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Der Autor und dessen erstes Buch wurden schnell bekannt.",
+     "meaningFA": "نویسنده و اولین کتابش زود معروف شدند.",
+     "meaningEN": "The author and his first book quickly became famous.",
+     "symbole": [
+      "Der Autor=mNan",
+      "dessen=mGp"
      ]
     }
    ],
@@ -2394,7 +2636,11 @@
     "ex-demonstrativpronomen-genauer-5",
     "ex-demonstrativpronomen-genauer-6",
     "ex-demonstrativpronomen-genauer-7",
-    "ex-demonstrativpronomen-genauer-8"
+    "ex-demonstrativpronomen-genauer-8",
+    "ex-demonstrativpronomen-genauer-9",
+    "ex-demonstrativpronomen-genauer-10",
+    "ex-demonstrativpronomen-genauer-11",
+    "ex-demonstrativpronomen-genauer-12"
    ]
   },
   {
@@ -3154,6 +3400,151 @@
    ],
    "symbole": [
     "Das=nAp"
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-9",
+   "lessonSlug": "demonstrativpronomen",
+   "type": "multipleChoice",
+   "promptDE": "Welchen Mantel nehmen Sie? – ___ hier.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Dieser",
+     "Diesen",
+     "Diesem",
+     "Dieses"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Welchen Mantel nehmen Sie? – Diesen hier.",
+   "erklaerung": [
+    {
+     "fa": "مفعول مذکر است، پس پایانه -en.",
+     "en": "It is a masculine object, so the ending is -en."
+    }
+   ],
+   "symbole": [
+    "Welchen Mantel=mAqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-10",
+   "lessonSlug": "demonstrativpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: آن بچه‌ها را می‌بینی؟ پسرم با آن‌ها بازی می‌کند)",
+   "promptEN": "Fill in the gap. (Meaning: Do you see the children? My son plays with them)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Siehst du die Kinder? Mit ___ spielt mein Sohn.",
+    "correctAnswer": "denen",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Siehst du die Kinder? Mit denen spielt mein Sohn.",
+   "erklaerung": [
+    {
+     "fa": "جمع در Dativ همیشه denen است.",
+     "en": "The dative plural is always denen."
+    }
+   ],
+   "symbole": [
+    "die Kinder=pAan",
+    "denen=pDp"
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-11",
+   "lessonSlug": "demonstrativpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: یک دوربین نو دارم. با آن عکس‌های عالی می‌گیرم)",
+   "promptEN": "Fill in the gap. (Meaning: I have a new camera. I take great photos with it)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe eine neue Kamera. ___ mache ich tolle Fotos.",
+    "correctAnswer": "Damit",
+    "alternatives": [
+     "Dafür",
+     "Mit ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich habe eine neue Kamera. Damit mache ich tolle Fotos.",
+   "erklaerung": [
+    {
+     "fa": "برای چیز، da- با حرف اضافه می‌آید.",
+     "en": "For things use da- with the preposition."
+    }
+   ],
+   "symbole": [
+    "eine neue Kamera=fAuen"
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-12",
+   "lessonSlug": "demonstrativpronomen",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Rock",
+      "right": "dieser hier"
+     },
+     {
+      "left": "die Hose",
+      "right": "diese hier"
+     },
+     {
+      "left": "das Hemd",
+      "right": "dieses hier"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "der Rock: dieser hier · die Hose: diese hier · das Hemd: dieses hier",
+   "erklaerung": [
+    {
+     "fa": "پایانه‌ی dieser مثل آرتیکل معین است.",
+     "en": "The endings of dieser are like the definite article."
+    }
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-13",
+   "lessonSlug": "demonstrativpronomen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: از آن یکی خوشم نمی‌آید)",
+   "promptEN": "Form a correct sentence. (Meaning: I don’t like that one)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "gefällt",
+     "Das",
+     "mir",
+     "nicht",
+     "da"
+    ],
+    "correctSentence": "Das da gefällt mir nicht."
+   },
+   "explanationAfterAnswerDE": "Das da gefällt mir nicht.",
+   "erklaerung": [
+    {
+     "de": "Das da gefällt mir nicht.",
+     "fa": "از آن یکی خوشم نمی‌آید.",
+     "en": "I don’t like that one."
+    }
+   ],
+   "symbole": [
+    "mir=-Do"
    ]
   },
   {
@@ -4543,6 +4934,127 @@
    ],
    "symbole": [
     "deren=pGp"
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-9",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Das Geld ist für die Kinder ___, die beim Unfall starben.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "deren",
+     "derer",
+     "denen",
+     "dessen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das Geld ist für die Kinder derer, die beim Unfall starben.",
+   "erklaerung": [
+    {
+     "fa": "بعدش ویرگول و جمله‌ی موصولی است، پس derer.",
+     "en": "A comma and a relative clause follow, so derer."
+    }
+   ],
+   "symbole": [
+    "derer=pGp"
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-10",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: او با مدیر و دستیار تازه‌اش حرف زد)",
+   "promptEN": "Fill in the gap. (Meaning: She spoke with the director and his new assistant)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie sprach mit dem Direktor und dessen ___ Assistentin.",
+    "correctAnswer": "neuer",
+    "alternatives": [
+     "neue",
+     "neuen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie sprach mit dem Direktor und dessen neuer Assistentin.",
+   "erklaerung": [
+    {
+     "fa": "بعد از mit حالت Dativ است و صفت مثل بدون آرتیکل پایانه می‌گیرد.",
+     "en": "After mit the case is dative, and the adjective takes the ending used without an article."
+    }
+   ],
+   "symbole": [
+    "mit dem Direktor=praep_dativ+mDan",
+    "dessen=mGp"
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-11",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: تعداد کسانی که آلمانی یاد می‌گیرند هر سال بیشتر می‌شود)",
+   "promptEN": "Fill in the gap. (Meaning: The number of those learning German grows every year)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Zahl ___, die Deutsch lernen, wächst jedes Jahr.",
+    "correctAnswer": "derer",
+    "alternatives": [
+     "deren",
+     "denen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zahl derer, die Deutsch lernen, wächst jedes Jahr.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "derer, die",
+       "fa": "کسانی که",
+       "en": "of those who"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "Die Zahl=fNan",
+    "derer=pGp"
+   ]
+  },
+  {
+   "id": "ex-demonstrativpronomen-genauer-12",
+   "lessonSlug": "demonstrativpronomen-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: به دیدن اوا و شوهر تازه‌اش می‌رویم)",
+   "promptEN": "Form a correct sentence. (Meaning: We are visiting Eva and her new husband)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Mann",
+     "neuen",
+     "deren",
+     "Wir",
+     "und",
+     "Eva",
+     "besuchen"
+    ],
+    "correctSentence": "Wir besuchen Eva und deren neuen Mann."
+   },
+   "explanationAfterAnswerDE": "Wir besuchen Eva und deren neuen Mann.",
+   "erklaerung": [
+    {
+     "de": "Wir besuchen Eva und deren neuen Mann.",
+     "fa": "به دیدن اوا و شوهر تازه‌اش می‌رویم.",
+     "en": "We are visiting Eva and her new husband."
+    }
+   ],
+   "symbole": [
+    "deren=fGp"
    ]
   },
   {

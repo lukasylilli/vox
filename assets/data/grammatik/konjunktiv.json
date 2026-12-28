@@ -3226,7 +3226,7 @@
    "titleFA": "کاربرد Konjunktiv I بیرون از نقل قول: آرزو، دستور، ترکیب ثابت",
    "titleEN": "Konjunktiv I outside reported speech: wishes, instructions, set phrases",
    "levels": [
-    "C2"
+    "C1"
    ],
    "category": "konjunktiv",
    "parentSlug": null,
@@ -3422,6 +3422,123 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Welche Formen braucht man?",
+     "headingFA": "کدام شکل‌ها لازم‌اند؟",
+     "headingEN": "Which forms do you need?",
+     "bodyDE": "Außerhalb der Rede begegnet man fast nur der dritten Person Singular: Stamm + -e. Nur sein hat mehr Formen: er sei, sie seien.",
+     "teile": [
+      {
+       "fa": "بیرون از نقل قول تقریباً فقط سوم شخص مفرد می‌آید: ریشه و -e:",
+       "en": "Outside reported speech you meet almost only the third person singular: stem and -e:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "er lebe",
+         "fa": "leben",
+         "en": "from leben"
+        },
+        {
+         "de": "man nehme",
+         "fa": "nehmen",
+         "en": "from nehmen"
+        },
+        {
+         "de": "es koste",
+         "fa": "kosten",
+         "en": "from kosten"
+        },
+        {
+         "de": "er möge",
+         "fa": "mögen",
+         "en": "from mögen"
+        },
+        {
+         "de": "er sei, sie seien",
+         "fa": "sein، بدون -e در مفرد",
+         "en": "from sein, no -e in the singular"
+        }
+       ]
+      },
+      {
+       "de": "**Seien** Sie versichert, dass wir helfen.",
+       "fa": "مطمئن باشید که کمک می‌کنیم.",
+       "en": "Rest assured that we will help.",
+       "symbole": [
+        "Seien=v.w.k1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Komme, was wolle: „egal was“",
+     "headingFA": "هر چه می‌خواهد بشود",
+     "headingEN": "Come what may",
+     "bodyDE": "Mit dem Konjunktiv I sagt man auch „egal, was passiert“: komme, was wolle. sei es … sei es nennt mehrere Möglichkeiten.",
+     "teile": [
+      {
+       "fa": "برای گفتن «هر چه بشود» فعل اول می‌آید:",
+       "en": "To say «whatever happens» the verb comes first:"
+      },
+      {
+       "de": "**Komme**, was **wolle**, wir geben nicht auf.",
+       "fa": "هر چه پیش بیاید، تسلیم نمی‌شویم.",
+       "en": "Come what may, we won’t give up.",
+       "symbole": [
+        "Komme=v.w.k1"
+       ]
+      },
+      {
+       "fa": "برای چند امکان، دو بار sei es:",
+       "en": "For several options, sei es twice:"
+      },
+      {
+       "de": "Alle müssen zahlen, **sei es** bar, **sei es** mit Karte.",
+       "fa": "همه باید پول بدهند، چه نقد، چه با کارت.",
+       "en": "Everyone has to pay, be it in cash, be it by card.",
+       "symbole": [
+        "sei=v.w.k1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "es sei denn: zwei Satzformen",
+     "headingFA": "es sei denn: دو شکل جمله",
+     "headingEN": "es sei denn: two sentence patterns",
+     "bodyDE": "Nach es sei denn steht ein Hauptsatz oder ein Satz mit dass. Beides ist richtig; der Sinn ist „außer wenn“.",
+     "teile": [
+      {
+       "fa": "معنی‌اش «مگر این‌که» است. بعدش جمله‌ی اصلی می‌آید:",
+       "en": "It means «unless». A main clause can follow:"
+      },
+      {
+       "de": "Ich bin um acht da, **es sei denn**, der Zug fällt aus.",
+       "fa": "ساعت هشت آنجا هستم، مگر این‌که قطار لغو شود.",
+       "en": "I’ll be there at eight, unless the train is cancelled.",
+       "symbole": [
+        "sei=v.w.k1"
+       ]
+      },
+      {
+       "fa": "یا جمله‌ای با dass و فعل در آخر:",
+       "en": "Or a clause with dass and the verb at the end:"
+      },
+      {
+       "de": "Ich bin um acht da, **es sei denn, dass** der Zug **ausfällt**.",
+       "fa": "ساعت هشت آنجا هستم، مگر این‌که قطار لغو شود.",
+       "en": "I’ll be there at eight, unless the train is cancelled.",
+       "symbole": [
+        "sei=v.w.k1",
+        "dass=konnektor_unterordnend"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -3479,6 +3596,22 @@
      "symbole": [
       "lasse=v.w.k1"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Sei es im Sommer, sei es im Winter, er geht jeden Tag schwimmen.",
+     "meaningFA": "چه تابستان، چه زمستان، او هر روز شنا می‌رود.",
+     "meaningEN": "Be it summer, be it winter, he goes swimming every day.",
+     "symbole": [
+      "Sei=v.w.k1",
+      "im Sommer=praep_artikel_dativ:m+mDn"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Man beachte die Hinweise auf Seite drei.",
+     "meaningFA": "به نکته‌های صفحه‌ی سه توجه شود.",
+     "meaningEN": "Please note the information on page three."
     }
    ],
    "tables": [
@@ -3537,7 +3670,11 @@
     "ex-konjunktiv-1-genauer-5",
     "ex-konjunktiv-1-genauer-6",
     "ex-konjunktiv-1-genauer-7",
-    "ex-konjunktiv-1-genauer-8"
+    "ex-konjunktiv-1-genauer-8",
+    "ex-konjunktiv-1-genauer-9",
+    "ex-konjunktiv-1-genauer-10",
+    "ex-konjunktiv-1-genauer-11",
+    "ex-konjunktiv-1-genauer-12"
    ]
   }
  ],
@@ -6580,6 +6717,126 @@
    ],
    "symbole": [
     "sei=v.w.k1"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-9",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "multipleChoice",
+   "promptDE": "___, was wolle, ich komme zu deiner Hochzeit.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Kommt",
+     "Käme",
+     "Komme",
+     "Kommen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Komme, was wolle, ich komme zu deiner Hochzeit.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "komme, was wolle",
+       "fa": "هر چه پیش بیاید",
+       "en": "come what may"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "Komme=v.w.k1"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-10",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: همیشه کمک می‌کنیم، چه روز، چه شب)",
+   "promptEN": "Fill in the gap. (Meaning: We always help, be it by day, be it by night)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir helfen immer, sei es am Tag, ___ es in der Nacht.",
+    "correctAnswer": "sei",
+    "alternatives": [
+     "ist",
+     "wäre"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir helfen immer, sei es am Tag, sei es in der Nacht.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "sei es … sei es",
+       "fa": "چه … چه",
+       "en": "be it … be it"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "sei=v.w.k1"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-11",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich fahre mit dem Rad, es sei denn, es regnet.",
+    "instructionDE": "Benutze 'es sei denn, dass'. Schreib den ganzen Satz.",
+    "instructionFA": "«es sei denn, dass» را به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Use 'es sei denn, dass'. Write the whole sentence.",
+    "correctAnswer": "Ich fahre mit dem Rad, es sei denn, dass es regnet."
+   },
+   "explanationAfterAnswerDE": "Ich fahre mit dem Rad, es sei denn, dass es regnet.",
+   "erklaerung": [
+    {
+     "de": "Ich fahre mit dem Rad, es sei denn, dass es regnet.",
+     "fa": "با دوچرخه می‌روم، مگر این‌که باران بیاید.",
+     "en": "I go by bike unless it rains."
+    }
+   ],
+   "symbole": [
+    "sei=v.w.k1",
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-1-genauer-12",
+   "lessonSlug": "konjunktiv-1-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: نگران نباشید، چیز بدی نیست)",
+   "promptEN": "Fill in the gap. (Meaning: Don’t worry, it is nothing serious)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie unbesorgt, es ist nichts Schlimmes. (sein)",
+    "correctAnswer": "Seien",
+    "alternatives": [
+     "Sind",
+     "Seid"
+    ]
+   },
+   "explanationAfterAnswerDE": "Seien Sie unbesorgt, es ist nichts Schlimmes. (sein)",
+   "erklaerung": [
+    {
+     "fa": "امر رسمی از sein شکل Konjunktiv I است.",
+     "en": "The formal imperative of sein is a Konjunktiv I form."
+    }
+   ],
+   "symbole": [
+    "Seien=v.w.k1"
    ]
   }
  ]

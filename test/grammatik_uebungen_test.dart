@@ -110,7 +110,7 @@ void main() {
       };
 
   group('Daten', () {
-    test('alle 3690 Übungen werden gelesen, keine fällt weg', () {
+    test('alle 3760 Übungen werden gelesen, keine fällt weg', () {
       // 336 (alte Quelle) + 6 (Buch-Lektion 1 → personalpronomen) + 3 (Buch-Lektion 2 → konjugation-praesens), L.6.
       // + 4 (adjektive-als-nomen, Vier Fälle Fall 4, 2026-11-15).
       // + 33 (modalverben, Übungen aus Lukas' PDF «Modalverben», 2026-12-15).
@@ -123,13 +123,13 @@ void main() {
       // + 159 (Deck Verben mit Präpositionen, 17 Lektionen, 2026-12-26).
       // + 122 (Deck Nomen · Verb · Adjektiv + Präposition, 12 neue Lektionen,
       //   2026-12-26).
-      expect(roh.length, 3690);
+      expect(roh.length, 3760);
       final fehlend = [
         for (var i = 0; i < roh.length; i++)
           if (uebungen[i] == null) roh[i]['id'],
       ];
       expect(fehlend, isEmpty, reason: 'nicht lesbar: $fehlend');
-      expect(gueltig.map((u) => u.schluessel).toSet().length, 3690,
+      expect(gueltig.map((u) => u.schluessel).toSet().length, 3760,
           reason: 'Lektion + id doppelt');
     });
 
@@ -141,7 +141,11 @@ void main() {
       doppelt.removeWhere((_, l) => l.length < 2);
       expect(doppelt, {
         for (var i = 1; i <= 4; i++)
-          'ex-komp-$i': {'komparativ-superlativ', 'komposita'},
+          // 2 und 4 gehören seit der Teilung (2026-12-28) zum Superlativ.
+          'ex-komp-$i': {
+            i.isOdd ? 'komparativ-superlativ' : 'superlativ',
+            'komposita',
+          },
       });
     });
 
@@ -154,11 +158,11 @@ void main() {
       // 1 transform; Dativ/Akkusativ (2026-12-25) 27 · 20 · 10 · 19 · 10;
       // Reflexivverben 27 · 18 · 11 · 19 · 8.
       int zahl(UebungsArt a) => gueltig.where((u) => u.art == a).length;
-      expect(zahl(UebungsArt.multipleChoice), 743);
-      expect(zahl(UebungsArt.fillBlank), 1351);
-      expect(zahl(UebungsArt.wordOrder), 569);
-      expect(zahl(UebungsArt.transform), 588);
-      expect(zahl(UebungsArt.matching), 439);
+      expect(zahl(UebungsArt.multipleChoice), 761);
+      expect(zahl(UebungsArt.fillBlank), 1380);
+      expect(zahl(UebungsArt.wordOrder), 578);
+      expect(zahl(UebungsArt.transform), 595);
+      expect(zahl(UebungsArt.matching), 446);
     });
 
     // Die Karte zeigt multipleChoice in der Reihenfolge der Quelle: steht die
@@ -183,7 +187,7 @@ void main() {
     });
 
     test('jede Lektion hat genau ihre exerciseSlugs', () {
-      expect(lektionenRoh.length, 442);
+      expect(lektionenRoh.length, 444);
       for (final l in lektionenRoh) {
         final slug = l['slug'] as String;
         final erwartet = (l['exerciseSlugs'] as List).cast<String>();

@@ -8147,6 +8147,22 @@
        ]
       },
       {
+       "de": "Wir **sind** nach Wien **gefahren**.",
+       "fa": "به وین رفتیم.",
+       "en": "We went to Vienna.",
+       "analyse": [
+        {
+         "de": "sein",
+         "fa": "حرکت به جای تازه",
+         "en": "movement to a new place"
+        }
+       ],
+       "symbole": [
+        "sind=v.wl",
+        "gefahren=v.w.p2"
+       ]
+      },
+      {
        "de": "Er **ist** eingeschlafen.",
        "fa": "خوابش برد.",
        "en": "He fell asleep.",
@@ -8155,6 +8171,22 @@
          "de": "einschlafen",
          "fa": "حالت تازه",
          "en": "a new state"
+        }
+       ],
+       "symbole": [
+        "ist=v.wl",
+        "eingeschlafen=v.w.p2"
+       ]
+      },
+      {
+       "de": "Das Kind **ist eingeschlafen**.",
+       "fa": "بچه خوابش برد.",
+       "en": "The child fell asleep.",
+       "analyse": [
+        {
+         "de": "sein",
+         "fa": "تغییر حالت",
+         "en": "a change of state"
         }
        ],
        "symbole": [
@@ -8363,6 +8395,50 @@
       "bin=v.wl",
       "geblieben=v.w.p2"
      ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Sie ist letzte Woche nach Berlin gefahren.",
+     "meaningFA": "او هفتهٔ پیش به برلین رفت.",
+     "meaningEN": "She went to Berlin last week.",
+     "noteDE": "Bewegungsverb → 'sein'.",
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sein",
+         "fa": "فعل حرکتی",
+         "en": "Verb of motion"
+        }
+       ]
+      }
+     ],
+     "symbole": [
+      "ist=v.wl",
+      "gefahren=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-9",
+     "german": "Ich bin heute Morgen aufgewacht.",
+     "meaningFA": "من امروز صبح بیدار شدم.",
+     "meaningEN": "I woke up this morning.",
+     "noteDE": "Zustandsänderung → 'sein'.",
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "sein",
+         "fa": "تغییر حالت",
+         "en": "Change of state"
+        }
+       ]
+      }
+     ],
+     "symbole": [
+      "bin=v.wl",
+      "aufgewacht=v.k.p2"
+     ]
     }
    ],
    "tables": [
@@ -8437,7 +8513,9 @@
     "ex-unreghs-6",
     "ex-unreghs-7",
     "ex-unreghs-8",
-    "ex-unreghs-9"
+    "ex-unreghs-9",
+    "ex-perfekt-1",
+    "ex-perfekt-2"
    ]
   },
   {
@@ -17323,7 +17401,11 @@
     "ex-mvkom-5",
     "ex-mvkom-6",
     "ex-mvkom-7",
-    "ex-mvkom-8"
+    "ex-mvkom-8",
+    "ex-mvkom-9",
+    "ex-mvkom-10",
+    "ex-mvkom-11",
+    "ex-mvkom-12"
    ]
   },
   {
@@ -28280,6 +28362,75 @@
    ]
   },
   {
+   "id": "ex-perfekt-1",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "key": "perfekt/ex-perfekt-1",
+   "type": "multipleChoice",
+   "promptDE": "Sie ___ letzte Woche nach Berlin gefahren.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hat",
+     "ist",
+     "haben",
+     "sind"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "'fahren' ist ein Bewegungsverb → Perfekt mit 'sein'.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "fahren",
+       "fa": "حرکت: Perfekt با sein",
+       "en": "movement: perfect with sein"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gefahren=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-2",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "key": "perfekt/ex-perfekt-2",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ heute Morgen aufgewacht.",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "habe",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "'aufwachen' beschreibt eine Zustandsänderung → 'sein'.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "aufwachen",
+       "fa": "تغییر حالت: Perfekt با sein",
+       "en": "change of state: perfect with sein"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "bin=v.wl",
+    "aufgewacht=v.k.p2"
+   ]
+  },
+  {
    "id": "ex-unregganz-1",
    "lessonSlug": "sein-haben-werden-wissen",
    "type": "multipleChoice",
@@ -36115,6 +36266,126 @@
    ],
    "symbole": [
     "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvkom-9",
+   "lessonSlug": "modalverben-verbalkomplex",
+   "type": "multipleChoice",
+   "promptDE": "Er ist müde, weil er die ganze Nacht ___.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "arbeiten müssen hat",
+     "arbeiten gemusst hat",
+     "hat arbeiten müssen",
+     "hat gearbeitet müssen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Er ist müde, weil er die ganze Nacht hat arbeiten müssen.",
+   "erklaerung": [
+    {
+     "fa": "در Perfekt، haben قبل از دو مصدر می‌آید.",
+     "en": "In the perfect, haben comes before the two infinitives."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend",
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-mvkom-10",
+   "lessonSlug": "modalverben-verbalkomplex",
+   "type": "multipleChoice",
+   "promptDE": "Es regnet herein, weil das Dach längst ___.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "repariert werden gemusst hätte",
+     "hätte repariert werden müssen",
+     "hätte reparieren werden müssen",
+     "repariert müssen werden hätte"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Es regnet herein, weil das Dach längst hätte repariert werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "اول hätte، بعد شکل مجهول، آخر فعل وجهی.",
+     "en": "First hätte, then the passive, the modal verb last."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend",
+    "hätte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-mvkom-11",
+   "lessonSlug": "modalverben-verbalkomplex",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: می‌گوید نتوانسته قرار را لغو کند)",
+   "promptEN": "Fill in the gap. (Meaning: She says that she was not able to cancel the appointment)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie sagt, dass sie den Termin nicht ___ absagen können. (haben, Perfekt)",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "haben",
+     "gehabt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie sagt, dass sie den Termin nicht hat absagen können. (haben, Perfekt)",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده قبل از دو مصدر است.",
+     "en": "The conjugated verb comes before the two infinitives."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend",
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-mvkom-12",
+   "lessonSlug": "modalverben-verbalkomplex",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: می‌دانم که نتوانستی بیایی)",
+   "promptEN": "Form a correct sentence. (Meaning: I know that you were not able to come)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "dass",
+     "hast",
+     "du",
+     "weiß",
+     "Ich",
+     "können",
+     "nicht",
+     "kommen"
+    ],
+    "correctSentence": "Ich weiß, dass du nicht hast kommen können."
+   },
+   "explanationAfterAnswerDE": "Ich weiß, dass du nicht hast kommen können.",
+   "erklaerung": [
+    {
+     "de": "Ich weiß, dass du nicht hast kommen können.",
+     "fa": "می‌دانم که نتوانستی بیایی.",
+     "en": "I know that you were not able to come."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend",
+    "hast=v.wl"
    ]
   },
   {

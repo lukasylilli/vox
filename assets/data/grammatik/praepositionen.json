@@ -1874,40 +1874,25 @@
   {
    "id": "lokale-temporale-praepositionen",
    "slug": "lokale-temporale-praepositionen",
-   "titleDE": "Lokale und temporale Präpositionen",
-   "titleFA": "حرف‌اضافهٔ مکانی و زمانی",
-   "titleEN": "Local and Temporal Prepositions",
+   "titleDE": "Wann? am, im, um: Präpositionen für die Zeit",
+   "titleFA": "کی؟ am، im، um: حرف‌های اضافه‌ی زمان",
+   "titleEN": "When? am, im, um: prepositions of time",
    "levels": [
-    "A2"
+    "A1"
    ],
    "category": "praepositionen",
    "parentSlug": null,
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": "Ort oder Zeit?",
-     "headingFA": "مکان یا زمان؟",
-     "headingEN": "Place or time?",
-     "bodyDE": "Manche Präpositionen zeigen speziell Ort (in, an, bei, nach, zu) oder Zeit (an, in, um, seit, bis) an. Die Bedeutung kann je nach Kontext unterschiedlich sein — z.B. 'in' für geschlossene Räume/Zeiträume, 'an' für Flächen/Tage.",
+     "headingDE": "Wann? am, im, um",
+     "headingFA": "کی؟ am، im، um",
+     "headingEN": "When? am, im, um",
+     "bodyDE": "am: Tag, Datum, Tageszeit (am Abend, aber: in der Nacht). im: Monat, Jahreszeit. um: Uhrzeit. Vor einer Jahreszahl steht nichts: Ich bin 1998 geboren.",
      "teile": [
       {
-       "fa": "بعضی حرف‌های اضافه هم برای مکان می‌آیند و هم برای زمان. معنی از متن معلوم می‌شود:",
-       "en": "Some prepositions are used for both place and time. The context shows the meaning:"
-      },
-      {
-       "de": "Wir sind **im** Haus.",
-       "fa": "داخل خانه‌ایم.",
-       "en": "We are in the house.",
-       "analyse": [
-        {
-         "de": "in",
-         "fa": "مکان: فضای بسته",
-         "en": "place: an enclosed space"
-        }
-       ],
-       "symbole": [
-        "im Haus=praep_artikel_dativ:n+nDn"
-       ]
+       "fa": "از بزرگ به کوچک: ماه، روز، ساعت:",
+       "en": "From big to small: month, day, time:"
       },
       {
        "de": "**Im** Sommer ist es heiß.",
@@ -1925,22 +1910,6 @@
        ]
       },
       {
-       "de": "Das Bild hängt **an der** Wand.",
-       "fa": "تابلو به دیوار است.",
-       "en": "The picture is on the wall.",
-       "analyse": [
-        {
-         "de": "an",
-         "fa": "مکان: سطح",
-         "en": "place: a surface"
-        }
-       ],
-       "symbole": [
-        "Das Bild=nNan",
-        "an der Wand=praep_wechsel+fDan"
-       ]
-      },
-      {
        "de": "**Am** Montag habe ich frei.",
        "fa": "دوشنبه تعطیلم.",
        "en": "I'm off on Monday.",
@@ -1954,42 +1923,6 @@
        "symbole": [
         "Am Montag=praep_artikel_dativ:m+mDn"
        ]
-      },
-      {
-       "fa": "فقط برای زمان:",
-       "en": "For time only:"
-      },
-      {
-       "analyse": [
-        {
-         "de": "um acht Uhr",
-         "fa": "ساعت هشت",
-         "en": "at eight o'clock"
-        },
-        {
-         "de": "seit Mai",
-         "fa": "از ماه مه",
-         "en": "since May"
-        },
-        {
-         "de": "bis Freitag",
-         "fa": "تا جمعه",
-         "en": "until Friday"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "block-2",
-     "headingDE": "Wann? am, im, um",
-     "headingFA": "کی؟ am، im، um",
-     "headingEN": "When? am, im, um",
-     "bodyDE": "am: Tag, Datum, Tageszeit (am Abend, aber: in der Nacht). im: Monat, Jahreszeit. um: Uhrzeit. Vor einer Jahreszahl steht nichts: Ich bin 1998 geboren.",
-     "teile": [
-      {
-       "fa": "از بزرگ به کوچک: ماه، روز، ساعت:",
-       "en": "From big to small: month, day, time:"
       },
       {
        "de": "**Im** Mai haben wir Urlaub.",
@@ -2016,6 +1949,25 @@
        ]
       },
       {
+       "analyse": [
+        {
+         "de": "um acht Uhr",
+         "fa": "ساعت هشت",
+         "en": "at eight o’clock"
+        },
+        {
+         "de": "im Mai",
+         "fa": "در ماه مه",
+         "en": "in May"
+        },
+        {
+         "de": "am dritten Mai",
+         "fa": "سوم ماه مه",
+         "en": "on the third of May"
+        }
+       ]
+      },
+      {
        "fa": "قبل از سال هیچ حرف اضافه‌ای نمی‌آید:",
        "en": "There is no preposition before a year:"
       },
@@ -2033,46 +1985,77 @@
      ]
     },
     {
-     "id": "block-3",
-     "headingDE": "Wo? in, an, auf, bei",
-     "headingFA": "کجا؟ in، an، auf، bei",
-     "headingEN": "Where? in, an, auf, bei",
-     "bodyDE": "in: innen (im Zimmer). an: am Rand, mit Kontakt (am Fenster, am See). auf: oben drauf oder auf einer Fläche (auf dem Tisch). bei: Person oder Firma (bei Oma).",
+     "id": "block-2",
+     "headingDE": "Beginn und Ende: ab, seit, bis, von … bis",
+     "headingFA": "شروع و پایان: ab، seit، bis، von … bis",
+     "headingEN": "Beginning and end: ab, seit, bis, von … bis",
+     "bodyDE": "ab: Beginn jetzt oder später. seit: Beginn früher, und es ist noch so. bis: Ende. von … bis: Beginn und Ende.",
      "teile": [
       {
-       "fa": "به شکل جا فکر کن: داخل، کنار، روی سطح، پیش کسی:",
-       "en": "Think of the place: inside, at the edge, on top, at someone's place:"
+       "fa": "شروع از الان یا بعداً:",
+       "en": "A start now or later:"
       },
       {
-       "de": "Wir sitzen **am** Fenster.",
-       "fa": "کنار پنجره نشسته‌ایم.",
-       "en": "We're sitting by the window.",
+       "de": "**Ab** morgen mache ich Sport.",
+       "fa": "از فردا ورزش می‌کنم.",
+       "en": "From tomorrow I will do sport."
+      },
+      {
+       "fa": "شروع در گذشته و هنوز ادامه دارد؛ فعل در زمان حال است:",
+       "en": "A start in the past that is still going on; the verb is in the present:"
+      },
+      {
+       "de": "**Seit** Mai wohne ich in Linz.",
+       "fa": "از ماه مه در لینتس زندگی می‌کنم.",
+       "en": "I have been living in Linz since May."
+      },
+      {
+       "fa": "فقط پایان، یا شروع و پایان با هم:",
+       "en": "Only the end, or beginning and end together:"
+      },
+      {
+       "de": "Ich bleibe **bis** Freitag.",
+       "fa": "تا جمعه می‌مانم.",
+       "en": "I am staying until Friday."
+      },
+      {
+       "de": "Ich arbeite **von** Montag **bis** Freitag.",
+       "fa": "از دوشنبه تا جمعه کار می‌کنم.",
+       "en": "I work from Monday to Friday."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "vor, nach, zwischen",
+     "headingFA": "قبل، بعد، بین",
+     "headingEN": "Before, after, between",
+     "bodyDE": "vor und nach stehen mit Dativ: vor dem Essen, nach der Arbeit. zwischen nennt zwei Zeitpunkte: zwischen zwei und vier Uhr.",
+     "teile": [
+      {
+       "fa": "بعد از vor و nach برای زمان، Dativ می‌آید:",
+       "en": "For time, vor and nach take the dative:"
+      },
+      {
+       "de": "**Vor dem** Essen wasche ich mir die Hände.",
+       "fa": "قبل از غذا دست‌هایم را می‌شویم.",
+       "en": "I wash my hands before the meal.",
        "symbole": [
-        "am Fenster=praep_artikel_dativ:n+nDn"
+        "Vor dem Essen=praep_wechsel+nDav"
        ]
       },
       {
-       "de": "Das Handy liegt **auf dem** Tisch.",
-       "fa": "گوشی روی میز است.",
-       "en": "The phone is on the table.",
+       "de": "**Nach der** Arbeit gehe ich einkaufen.",
+       "fa": "بعد از کار به خرید می‌روم.",
+       "en": "After work I go shopping.",
        "symbole": [
-        "Das Handy=nNan",
-        "auf dem Tisch=praep_wechsel+mDan"
+        "Nach der Arbeit=praep_dativ+fDan"
        ]
       },
       {
-       "de": "Ich bin heute **bei** meiner Oma.",
-       "fa": "امروز پیش مادربزرگم هستم.",
-       "en": "I'm at my grandma's today.",
-       "symbole": [
-        "bei meiner Oma=praep_dativ+fDun"
-       ]
-      },
-      {
-       "de": "Ich bin heute zu meiner Oma.",
-       "fa": "",
-       "en": "",
-       "richtig": false
+       "de": "**Zwischen** zwei **und** vier Uhr bin ich nicht da.",
+       "fa": "بین ساعت دو و چهار نیستم.",
+       "en": "I am not here between two and four."
       }
      ]
     }
@@ -2139,11 +2122,12 @@
     },
     {
      "id": "ex-5",
-     "german": "Sie geht zu ihrer Kollegin.",
-     "meaningFA": "او پیش همکارش می‌رود.",
-     "meaningEN": "She's going to her colleague.",
+     "german": "Vor dem Kurs trinke ich einen Kaffee.",
+     "meaningFA": "قبل از کلاس یک قهوه می‌خورم.",
+     "meaningEN": "I drink a coffee before the class.",
      "symbole": [
-      "zu ihrer Kollegin=praep_dativ+fDun"
+      "Vor dem Kurs=praep_wechsel+mDan",
+      "einen Kaffee=mAun"
      ]
     },
     {
@@ -2209,9 +2193,9 @@
     }
    ],
    "relatedSlugs": [
-    "ort-zeit-genauer",
     "temporaladverbien",
-    "wechselpraepositionen"
+    "ort-zeit-genauer",
+    "lokale-praepositionen"
    ],
    "exerciseSlugs": [
     "ex-loktemp-1",
@@ -2219,9 +2203,394 @@
     "ex-loktemp-3",
     "ex-loktemp-4",
     "ex-loktemp-5",
-    "ex-loktemp-6",
     "ex-loktemp-7",
-    "ex-loktemp-8"
+    "ex-loktemp-8",
+    "ex-loktemp-9",
+    "ex-loktemp-10",
+    "ex-loktemp-11"
+   ]
+  },
+  {
+   "id": "lokale-praepositionen",
+   "slug": "lokale-praepositionen",
+   "titleDE": "Wo? Wohin? in, an, auf, bei, zu, nach",
+   "titleFA": "کجا؟ به کجا؟ حرف‌های اضافه‌ی مکان",
+   "titleEN": "Where? Where to? Prepositions of place",
+   "levels": [
+    "A2"
+   ],
+   "category": "praepositionen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Wo? in, an, auf, bei",
+     "headingFA": "کجا؟ in، an، auf، bei",
+     "headingEN": "Where? in, an, auf, bei",
+     "bodyDE": "in: innen (im Zimmer). an: am Rand, mit Kontakt (am Fenster, am See). auf: oben drauf oder auf einer Fläche (auf dem Tisch). bei: Person oder Firma (bei Oma).",
+     "teile": [
+      {
+       "fa": "به شکل جا فکر کن: داخل، کنار، روی سطح، پیش کسی:",
+       "en": "Think of the place: inside, at the edge, on top, at someone's place:"
+      },
+      {
+       "de": "Wir sind **im** Haus.",
+       "fa": "داخل خانه‌ایم.",
+       "en": "We are in the house.",
+       "analyse": [
+        {
+         "de": "in",
+         "fa": "مکان: فضای بسته",
+         "en": "place: an enclosed space"
+        }
+       ],
+       "symbole": [
+        "im Haus=praep_artikel_dativ:n+nDn"
+       ]
+      },
+      {
+       "de": "Das Bild hängt **an der** Wand.",
+       "fa": "تابلو به دیوار است.",
+       "en": "The picture is on the wall.",
+       "analyse": [
+        {
+         "de": "an",
+         "fa": "مکان: سطح",
+         "en": "place: a surface"
+        }
+       ],
+       "symbole": [
+        "Das Bild=nNan",
+        "an der Wand=praep_wechsel+fDan"
+       ]
+      },
+      {
+       "de": "Wir sitzen **am** Fenster.",
+       "fa": "کنار پنجره نشسته‌ایم.",
+       "en": "We're sitting by the window.",
+       "symbole": [
+        "am Fenster=praep_artikel_dativ:n+nDn"
+       ]
+      },
+      {
+       "de": "Das Handy liegt **auf dem** Tisch.",
+       "fa": "گوشی روی میز است.",
+       "en": "The phone is on the table.",
+       "symbole": [
+        "Das Handy=nNan",
+        "auf dem Tisch=praep_wechsel+mDan"
+       ]
+      },
+      {
+       "de": "Ich bin heute **bei** meiner Oma.",
+       "fa": "امروز پیش مادربزرگم هستم.",
+       "en": "I'm at my grandma's today.",
+       "symbole": [
+        "bei meiner Oma=praep_dativ+fDun"
+       ]
+      },
+      {
+       "de": "Ich bin heute zu meiner Oma.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wohin? ins, ans, auf den, zu",
+     "headingFA": "کجا (به کدام سمت)؟ ins، ans، auf den، zu",
+     "headingEN": "Where to? ins, ans, auf den, zu",
+     "bodyDE": "Mit einer Bewegung zum Ziel stehen in, an und auf mit Akkusativ: ins Theater, ans Meer, auf den Markt. Zu Personen geht man mit zu + Dativ.",
+     "teile": [
+      {
+       "fa": "برای رفتن، همان in، an و auf می‌آید، ولی با Akkusativ:",
+       "en": "For going somewhere the same in, an and auf are used, but with the accusative:"
+      },
+      {
+       "de": "Wir gehen heute **ins** Theater.",
+       "fa": "امروز به تئاتر می‌رویم.",
+       "en": "We are going to the theatre today.",
+       "symbole": [
+        "ins Theater=praep_artikel_akkusativ:n+nAn"
+       ]
+      },
+      {
+       "de": "Im August fahren wir **ans** Meer.",
+       "fa": "در ماه اوت به دریا می‌رویم.",
+       "en": "In August we are going to the seaside.",
+       "symbole": [
+        "Im August=praep_artikel_dativ:m+mDn",
+        "ans Meer=praep_artikel_akkusativ:n+nAn"
+       ]
+      },
+      {
+       "de": "Ich gehe **auf den** Markt.",
+       "fa": "به بازار می‌روم.",
+       "en": "I am going to the market.",
+       "symbole": [
+        "auf den Markt=praep_wechsel+mAan"
+       ]
+      },
+      {
+       "fa": "پیش آدم یا شرکت با zu می‌روند:",
+       "en": "To a person or company you go with zu:"
+      },
+      {
+       "de": "Nach dem Kurs gehe ich **zu** meiner Freundin.",
+       "fa": "بعد از کلاس پیش دوستم می‌روم.",
+       "en": "After the class I am going to my friend’s place.",
+       "symbole": [
+        "Nach dem Kurs=praep_dativ+mDan",
+        "zu meiner Freundin=praep_dativ+fDun"
+       ]
+      },
+      {
+       "de": "Nach dem Kurs gehe ich bei meiner Freundin.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Städte und Länder",
+     "headingFA": "شهرها و کشورها",
+     "headingEN": "Towns and countries",
+     "bodyDE": "Ohne Artikel: in Graz, nach Graz. Mit Artikel: in der Schweiz, in die Schweiz, in den USA, in die USA.",
+     "teile": [
+      {
+       "fa": "شهر و بیشتر کشورها آرتیکل ندارند:",
+       "en": "Towns and most countries have no article:"
+      },
+      {
+       "de": "Sie wohnt **in** Graz.",
+       "fa": "او در گراتس زندگی می‌کند.",
+       "en": "She lives in Graz."
+      },
+      {
+       "de": "Sie fährt **nach** Graz.",
+       "fa": "او به گراتس می‌رود.",
+       "en": "She is going to Graz."
+      },
+      {
+       "fa": "کشورِ با آرتیکل برای رفتن هم in می‌گیرد، نه nach:",
+       "en": "A country with an article takes in, not nach, for going there:"
+      },
+      {
+       "de": "Wir fahren **in die** Schweiz.",
+       "fa": "به سوئیس می‌رویم.",
+       "en": "We are going to Switzerland.",
+       "symbole": [
+        "in die Schweiz=praep_wechsel+fAan"
+       ]
+      },
+      {
+       "de": "Wir fahren nach die Schweiz.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Diese Orte merkt man sich",
+     "headingFA": "جاهایی که باید حفظ کرد",
+     "headingEN": "Places to remember",
+     "bodyDE": "Wald, Park und Berge stehen mit in, Strand und See mit an, Sportplatz und Markt mit auf. Zu Hause und nach Hause sind feste Ausdrücke.",
+     "teile": [
+      {
+       "fa": "ترکیب‌های پرکاربرد برای «کجا هستی»:",
+       "en": "Common phrases for where you are:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "im Wald",
+         "fa": "در جنگل",
+         "en": "in the forest"
+        },
+        {
+         "de": "in den Bergen",
+         "fa": "در کوهستان",
+         "en": "in the mountains"
+        },
+        {
+         "de": "am Strand",
+         "fa": "کنار ساحل",
+         "en": "on the beach"
+        },
+        {
+         "de": "an der Haltestelle",
+         "fa": "در ایستگاه",
+         "en": "at the bus stop"
+        },
+        {
+         "de": "auf dem Sportplatz",
+         "fa": "در زمین ورزش",
+         "en": "on the sports field"
+        },
+        {
+         "de": "zu Hause",
+         "fa": "در خانه",
+         "en": "at home"
+        }
+       ]
+      },
+      {
+       "de": "Am Wochenende sind wir oft **in den** Bergen.",
+       "fa": "آخر هفته‌ها زیاد در کوهستان هستیم.",
+       "en": "We are often in the mountains at the weekend.",
+       "symbole": [
+        "Am Wochenende=praep_artikel_dativ:n+nDn",
+        "in den Bergen=praep_wechsel+pDan"
+       ]
+      },
+      {
+       "de": "Die Kinder sind **auf dem** Spielplatz.",
+       "fa": "بچه‌ها در زمین بازی هستند.",
+       "en": "The children are at the playground.",
+       "symbole": [
+        "Die Kinder=pNan",
+        "auf dem Spielplatz=praep_wechsel+mDan"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Sie geht zu ihrer Kollegin.",
+     "meaningFA": "او پیش همکارش می‌رود.",
+     "meaningEN": "She's going to her colleague.",
+     "symbole": [
+      "zu ihrer Kollegin=praep_dativ+fDun"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Im Sommer sind viele Leute am See.",
+     "meaningFA": "تابستان خیلی‌ها کنار دریاچه‌اند.",
+     "meaningEN": "In summer many people are at the lake.",
+     "symbole": [
+      "Im Sommer=praep_artikel_dativ:m+mDn",
+      "am See=praep_artikel_dativ:m+mDn"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Er arbeitet bei einer großen Firma.",
+     "meaningFA": "او در یک شرکت بزرگ کار می‌کند.",
+     "meaningEN": "He works for a big company.",
+     "symbole": [
+      "bei einer großen Firma=praep_dativ+fDuen"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Fliegst du dieses Jahr in die Türkei?",
+     "meaningFA": "امسال به ترکیه می‌روی؟",
+     "meaningEN": "Are you flying to Turkey this year?",
+     "symbole": [
+      "in die Türkei=praep_wechsel+fAan"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich bin heute beim Zahnarzt.",
+     "meaningFA": "امروز پیش دندان‌پزشک هستم.",
+     "meaningEN": "I am at the dentist’s today.",
+     "symbole": [
+      "beim Zahnarzt=praep_artikel_dativ:m+mDn"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Die Kinder spielen im Park.",
+     "meaningFA": "بچه‌ها در پارک بازی می‌کنند.",
+     "meaningEN": "The children are playing in the park.",
+     "symbole": [
+      "Die Kinder=pNan",
+      "im Park=praep_artikel_dativ:m+mDn"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Wo? und Wohin?",
+     "titleFA": "Wo و Wohin کنار هم",
+     "titleEN": "Wo and Wohin side by side",
+     "style": "simple",
+     "columns": [
+      "Wo?",
+      "Wohin?"
+     ],
+     "rows": [
+      {
+       "rowLabel": "das Kino",
+       "cells": [
+        "im Kino",
+        "ins Kino"
+       ]
+      },
+      {
+       "rowLabel": "der Strand",
+       "cells": [
+        "am Strand",
+        "an den Strand"
+       ]
+      },
+      {
+       "rowLabel": "der Markt",
+       "cells": [
+        "auf dem Markt",
+        "auf den Markt"
+       ]
+      },
+      {
+       "rowLabel": "Anna",
+       "cells": [
+        "bei Anna",
+        "zu Anna"
+       ]
+      },
+      {
+       "rowLabel": "Graz",
+       "cells": [
+        "in Graz",
+        "nach Graz"
+       ]
+      },
+      {
+       "rowLabel": "die Schweiz",
+       "cells": [
+        "in der Schweiz",
+        "in die Schweiz"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "wechselpraepositionen",
+    "aus-von-nach-zu",
+    "lokale-temporale-praepositionen"
+   ],
+   "exerciseSlugs": [
+    "ex-loktemp-6",
+    "ex-lokpraep-1",
+    "ex-lokpraep-2",
+    "ex-lokpraep-3",
+    "ex-lokpraep-4",
+    "ex-lokpraep-5",
+    "ex-lokpraep-6",
+    "ex-lokpraep-7",
+    "ex-lokpraep-8"
    ]
   },
   {
@@ -10277,34 +10646,6 @@
    ]
   },
   {
-   "id": "ex-loktemp-6",
-   "lessonSlug": "lokale-temporale-praepositionen",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن. (معنی: هنوز پیش پدر و مادرم زندگی می‌کنم)",
-   "promptEN": "Complete with the correct form. (Meaning: I still live with my parents)",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Ich wohne noch ___ meinen Eltern.",
-    "correctAnswer": "bei",
-    "alternatives": [
-     "zu",
-     "nach"
-    ]
-   },
-   "explanationAfterAnswerDE": "Ich wohne noch bei meinen Eltern.",
-   "erklaerung": [
-    {
-     "de": "Ich wohne noch bei meinen Eltern.",
-     "fa": "هنوز پیش پدر و مادرم زندگی می‌کنم.",
-     "en": "I still live with my parents."
-    }
-   ],
-   "symbole": [
-    "bei meinen Eltern=praep_dativ+pDun"
-   ]
-  },
-  {
    "id": "ex-loktemp-7",
    "lessonSlug": "lokale-temporale-praepositionen",
    "type": "transform",
@@ -10362,6 +10703,98 @@
    ],
    "symbole": [
     "Am Abend=praep_artikel_dativ:m+mDn"
+   ]
+  },
+  {
+   "id": "ex-loktemp-9",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: مغازه از ساعت نه تا هجده باز است)",
+   "promptEN": "Fill in the gap. (Meaning: The shop is open from nine to six)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Laden ist von neun ___ achtzehn Uhr offen.",
+    "correctAnswer": "bis",
+    "alternatives": [
+     "nach",
+     "ab"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Laden ist von neun bis achtzehn Uhr offen.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "von … bis",
+       "fa": "از … تا",
+       "en": "from … to"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "Der Laden=mNan"
+   ]
+  },
+  {
+   "id": "ex-loktemp-10",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "multipleChoice",
+   "promptDE": "Ich lerne ___ einem Jahr Deutsch, und ich lerne weiter.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ab",
+     "seit",
+     "um",
+     "bis"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ich lerne seit einem Jahr Deutsch, und ich lerne weiter.",
+   "erklaerung": [
+    {
+     "fa": "کار ادامه دارد، پس seit.",
+     "en": "It is still going on, so seit."
+    }
+   ],
+   "symbole": [
+    "seit einem Jahr=praep_dativ+nDun"
+   ]
+  },
+  {
+   "id": "ex-loktemp-11",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: قبل از غذا دست‌هایم را می‌شویم، بعد غذا می‌خورم)",
+   "promptEN": "Fill in the gap. (Meaning: I wash my hands before the meal, then I eat)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ dem Essen wasche ich mir die Hände, danach esse ich.",
+    "correctAnswer": "Vor",
+    "alternatives": [
+     "Nach",
+     "Ab"
+    ]
+   },
+   "explanationAfterAnswerDE": "Vor dem Essen wasche ich mir die Hände, danach esse ich.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "vor dem Essen",
+       "fa": "قبل از غذا",
+       "en": "before the meal"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "Vor dem Essen=praep_wechsel+nDav"
    ]
   },
   {
@@ -15406,6 +15839,279 @@
    "symbole": [
     "Jenseits der Grenze=praep_genitiv+fGan",
     "die Preise=pNan"
+   ]
+  },
+  {
+   "id": "ex-loktemp-6",
+   "lessonSlug": "lokale-praepositionen",
+   "key": "lokale-temporale-praepositionen/ex-loktemp-6",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: هنوز پیش پدر و مادرم زندگی می‌کنم)",
+   "promptEN": "Complete with the correct form. (Meaning: I still live with my parents)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich wohne noch ___ meinen Eltern.",
+    "correctAnswer": "bei",
+    "alternatives": [
+     "zu",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich wohne noch bei meinen Eltern.",
+   "erklaerung": [
+    {
+     "de": "Ich wohne noch bei meinen Eltern.",
+     "fa": "هنوز پیش پدر و مادرم زندگی می‌کنم.",
+     "en": "I still live with my parents."
+    }
+   ],
+   "symbole": [
+    "bei meinen Eltern=praep_dativ+pDun"
+   ]
+  },
+  {
+   "id": "ex-lokpraep-1",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "multipleChoice",
+   "promptDE": "Wir fahren im Urlaub ___ Meer.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "am",
+     "ans",
+     "im",
+     "zu"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wir fahren im Urlaub ans Meer.",
+   "erklaerung": [
+    {
+     "fa": "حرکت به سمت دریا، پس Akkusativ.",
+     "en": "Movement towards the sea, so accusative."
+    }
+   ],
+   "symbole": [
+    "ans Meer=praep_artikel_akkusativ:n+nAn"
+   ]
+  },
+  {
+   "id": "ex-lokpraep-2",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "multipleChoice",
+   "promptDE": "Mein Freund wohnt ___ Schweiz.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nach der",
+     "in die",
+     "in der",
+     "aus der"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Mein Freund wohnt in der Schweiz.",
+   "erklaerung": [
+    {
+     "fa": "سؤال Wo است، پس Dativ.",
+     "en": "The question is Wo, so dative."
+    }
+   ],
+   "symbole": [
+    "Mein Freund=mNun",
+    "in der Schweiz=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-lokpraep-3",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: امشب به سینما می‌رویم)",
+   "promptEN": "Fill in the gap. (Meaning: We are going to the cinema tonight)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute Abend gehen wir ___ Kino.",
+    "correctAnswer": "ins",
+    "alternatives": [
+     "im",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Heute Abend gehen wir ins Kino.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ins Kino",
+       "fa": "به سینما",
+       "en": "to the cinema"
+      },
+      {
+       "de": "im Kino",
+       "fa": "در سینما",
+       "en": "at the cinema"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "ins Kino=praep_artikel_akkusativ:n+nAn"
+   ]
+  },
+  {
+   "id": "ex-lokpraep-4",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: در ایستگاه منتظرت هستم)",
+   "promptEN": "Fill in the gap. (Meaning: I am waiting for you at the bus stop)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich warte ___ der Haltestelle auf dich.",
+    "correctAnswer": "an",
+    "alternatives": [
+     "in",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich warte an der Haltestelle auf dich.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "an der Haltestelle",
+       "fa": "در ایستگاه",
+       "en": "at the bus stop"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "an der Haltestelle=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-lokpraep-5",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: او فردا به استانبول پرواز می‌کند)",
+   "promptEN": "Fill in the gap. (Meaning: He is flying to Istanbul tomorrow)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er fliegt morgen ___ Istanbul.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "in",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er fliegt morgen nach Istanbul.",
+   "erklaerung": [
+    {
+     "fa": "شهر آرتیکل ندارد، پس nach.",
+     "en": "A city has no article, so nach."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokpraep-6",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Wo, wohin oder woher? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich bin …",
+      "right": "im Theater"
+     },
+     {
+      "left": "Ich gehe …",
+      "right": "ins Theater"
+     },
+     {
+      "left": "Ich komme …",
+      "right": "aus dem Theater"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich bin …: im Theater · Ich gehe …: ins Theater · Ich komme …: aus dem Theater",
+   "erklaerung": [
+    {
+     "fa": "بودن با Dativ، رفتن با Akkusativ، آمدن با aus.",
+     "en": "Being there: dative; going there: accusative; coming from there: aus."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokpraep-7",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin auf dem Markt.",
+    "instructionDE": "Ersetze 'bin' durch 'gehe'. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای bin بنویس gehe. کل جمله را بنویس.",
+    "instructionEN": "Replace 'bin' with 'gehe'. Write the whole sentence.",
+    "correctAnswer": "Ich gehe auf den Markt."
+   },
+   "explanationAfterAnswerDE": "Ich gehe auf den Markt.",
+   "erklaerung": [
+    {
+     "de": "Ich gehe auf den Markt.",
+     "fa": "به بازار می‌روم.",
+     "en": "I am going to the market."
+    }
+   ],
+   "symbole": [
+    "auf den Markt=praep_wechsel+mAan"
+   ]
+  },
+  {
+   "id": "ex-lokpraep-8",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: یکشنبه بچه‌ها به زمین بازی می‌روند)",
+   "promptEN": "Form a correct sentence. (Meaning: On Sunday the children go to the playground)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "den",
+     "Am",
+     "die",
+     "gehen",
+     "Spielplatz",
+     "Kinder",
+     "Sonntag",
+     "auf"
+    ],
+    "correctSentence": "Am Sonntag gehen die Kinder auf den Spielplatz."
+   },
+   "explanationAfterAnswerDE": "Am Sonntag gehen die Kinder auf den Spielplatz.",
+   "erklaerung": [
+    {
+     "de": "Am Sonntag gehen die Kinder auf den Spielplatz.",
+     "fa": "یکشنبه بچه‌ها به زمین بازی می‌روند.",
+     "en": "On Sunday the children go to the playground."
+    }
+   ],
+   "symbole": [
+    "Am Sonntag=praep_artikel_dativ:m+mDn",
+    "die Kinder=pNan",
+    "auf den Spielplatz=praep_wechsel+mAan"
    ]
   }
  ]

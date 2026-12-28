@@ -14,9 +14,9 @@
   {
    "id": "perfekt",
    "slug": "perfekt",
-   "titleDE": "Das Perfekt",
-   "titleFA": "زمان Perfekt (گذشتهٔ نقلی)",
-   "titleEN": "The Perfect Tense",
+   "titleDE": "Das Perfekt mit haben: Ich habe gearbeitet",
+   "titleFA": "Perfekt با haben",
+   "titleEN": "The perfect with haben",
    "levels": [
     "A1"
    ],
@@ -25,14 +25,14 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": "Bildung",
-     "headingFA": "ساختار",
-     "headingEN": "Formation",
-     "bodyDE": "Das Perfekt wird mit 'haben' oder 'sein' (konjugiert) + Partizip II gebildet. Das Partizip II steht am Satzende. Die meisten Verben bilden das Perfekt mit 'haben'; Bewegungs- und Zustandsänderungsverben mit 'sein'.",
+     "headingDE": "Bildung: haben und Partizip II",
+     "headingFA": "ساختار: haben و Partizip II",
+     "headingEN": "Formation: haben and Partizip II",
+     "bodyDE": "Das Perfekt hat zwei Teile: haben im Präsens und das Partizip II am Satzende. Die meisten Verben bilden es mit haben. Einige Verben brauchen sein; sie haben eine eigene Lektion in A2.",
      "teile": [
       {
-       "fa": "زمان Perfekt در گفت‌وگو برای گذشته به کار می‌رود. ساختش haben یا sein + Partizip II است و Partizip آخر جمله می‌آید:",
-       "en": "In conversation the perfect is used for the past. It is formed with haben or sein + Partizip II, and the participle goes to the end:"
+       "fa": "زمان Perfekt در گفت‌وگو برای گذشته به کار می‌رود. بیشتر فعل‌ها آن را با haben می‌سازند و Partizip آخر جمله می‌آید:",
+       "en": "In conversation the perfect is used for the past. Most verbs form it with haben, and the participle goes to the end:"
       },
       {
        "de": "Ich **habe** eine Pizza **gegessen**.",
@@ -51,36 +51,40 @@
        ]
       },
       {
-       "de": "Wir **sind** nach Wien **gefahren**.",
-       "fa": "به وین رفتیم.",
-       "en": "We went to Vienna.",
-       "analyse": [
-        {
-         "de": "sein",
-         "fa": "حرکت به جای تازه",
-         "en": "movement to a new place"
-        }
-       ],
+       "de": "Er **hat** gestern **gearbeitet**.",
+       "fa": "او دیروز کار کرد.",
+       "en": "He worked yesterday.",
        "symbole": [
-        "sind=v.wl",
-        "gefahren=v.w.p2"
+        "hat=v.wl",
+        "gearbeitet=v.k.p2"
        ]
       },
       {
-       "de": "Das Kind **ist eingeschlafen**.",
-       "fa": "بچه خوابش برد.",
-       "en": "The child fell asleep.",
+       "fa": "فقط haben با فاعل عوض می‌شود، Partizip همیشه یک شکل دارد:",
+       "en": "Only haben changes with the subject; the participle always stays the same:"
+      },
+      {
        "analyse": [
         {
-         "de": "sein",
-         "fa": "تغییر حالت",
-         "en": "a change of state"
+         "de": "ich habe gekauft",
+         "fa": "خریدم",
+         "en": "I bought"
+        },
+        {
+         "de": "du hast gekauft",
+         "fa": "خریدی",
+         "en": "you bought"
+        },
+        {
+         "de": "wir haben gekauft",
+         "fa": "خریدیم",
+         "en": "we bought"
         }
-       ],
-       "symbole": [
-        "ist=v.wl",
-        "eingeschlafen=v.w.p2"
        ]
+      },
+      {
+       "fa": "چند فعل، مثل gehen و fahren، به‌جای haben با sein می‌آیند. درسشان جداست و در A2 می‌آید.",
+       "en": "Some verbs, like gehen and fahren, take sein instead of haben. They have their own lesson in A2."
       }
      ]
     },
@@ -186,12 +190,12 @@
        ]
       },
       {
-       "de": "**Bist** du gestern ins Kino **gegangen**?",
-       "fa": "دیروز سینما رفتی؟",
-       "en": "Did you go to the cinema yesterday?",
+       "de": "**Hast** du am Sonntag Tennis **gespielt**?",
+       "fa": "یکشنبه تنیس بازی کردی؟",
+       "en": "Did you play tennis on Sunday?",
        "symbole": [
-        "Bist=v.wl",
-        "gegangen=v.w.p2"
+        "Hast=v.wl",
+        "gespielt=v.k.p2"
        ]
       },
       {
@@ -243,24 +247,13 @@
     },
     {
      "id": "ex-2",
-     "german": "Sie ist letzte Woche nach Berlin gefahren.",
-     "meaningFA": "او هفتهٔ پیش به برلین رفت.",
-     "meaningEN": "She went to Berlin last week.",
-     "noteDE": "Bewegungsverb → 'sein'.",
-     "note": [
-      {
-       "analyse": [
-        {
-         "de": "sein",
-         "fa": "فعل حرکتی",
-         "en": "Verb of motion"
-        }
-       ]
-      }
-     ],
+     "german": "Sie hat letzte Woche ein Fahrrad gekauft.",
+     "meaningFA": "او هفته‌ی پیش یک دوچرخه خرید.",
+     "meaningEN": "She bought a bike last week.",
      "symbole": [
-      "ist=v.wl",
-      "gefahren=v.w.p2"
+      "hat=v.wl",
+      "ein Fahrrad=nAun",
+      "gekauft=v.k.p2"
      ]
     },
     {
@@ -276,24 +269,12 @@
     },
     {
      "id": "ex-4",
-     "german": "Ich bin heute Morgen aufgewacht.",
-     "meaningFA": "من امروز صبح بیدار شدم.",
-     "meaningEN": "I woke up this morning.",
-     "noteDE": "Zustandsänderung → 'sein'.",
-     "note": [
-      {
-       "analyse": [
-        {
-         "de": "sein",
-         "fa": "تغییر حالت",
-         "en": "Change of state"
-        }
-       ]
-      }
-     ],
+     "german": "Ich habe heute Morgen Kaffee getrunken.",
+     "meaningFA": "امروز صبح قهوه خوردم.",
+     "meaningEN": "I drank coffee this morning.",
      "symbole": [
-      "bin=v.wl",
-      "aufgewacht=v.k.p2"
+      "habe=v.wl",
+      "getrunken=v.w.p2"
      ]
     },
     {
@@ -322,60 +303,74 @@
    "tables": [
     {
      "id": "table-1",
-     "titleDE": "haben oder sein?",
-     "titleFA": "haben یا sein؟",
-     "titleEN": "haben or sein?",
+     "titleDE": "haben und Partizip II",
+     "titleFA": "haben و Partizip II",
+     "titleEN": "haben and Partizip II",
      "style": "simple",
      "columns": [
-      "Regel",
-      "Beispielverb"
+      "haben",
+      "Partizip II"
      ],
      "rows": [
       {
-       "rowLabel": "die meisten Verben",
+       "rowLabel": "ich",
        "cells": [
-        "mit haben",
-        "machen, sehen, kaufen"
+        "habe",
+        "gekauft"
        ]
       },
       {
-       "rowLabel": "Bewegung (Ortswechsel)",
+       "rowLabel": "du",
        "cells": [
-        "mit sein",
-        "fahren, gehen, laufen"
+        "hast",
+        "gekauft"
        ]
       },
       {
-       "rowLabel": "Zustandsänderung",
+       "rowLabel": "er, sie, es",
        "cells": [
-        "mit sein",
-        "aufwachen, einschlafen, sterben"
+        "hat",
+        "gekauft"
        ]
       },
       {
-       "rowLabel": "sein, bleiben, werden",
+       "rowLabel": "wir",
        "cells": [
-        "mit sein",
-        "Ausnahmen"
+        "haben",
+        "gekauft"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "habt",
+        "gekauft"
+       ]
+      },
+      {
+       "rowLabel": "sie, Sie",
+       "cells": [
+        "haben",
+        "gekauft"
        ]
       }
      ]
     }
    ],
    "relatedSlugs": [
+    "perfekt-haben-oder-sein",
     "regelmaessige-verben",
-    "unregelmaessige-verben",
     "praeteritum"
    ],
    "exerciseSlugs": [
-    "ex-perfekt-1",
-    "ex-perfekt-2",
     "ex-perfekt-3",
     "ex-perfekt-4",
     "ex-perfekt-5",
     "ex-perfekt-6",
     "ex-perfekt-7",
-    "ex-perfekt-8"
+    "ex-perfekt-8",
+    "ex-perfekt-9",
+    "ex-perfekt-10"
    ]
   },
   {
@@ -2680,73 +2675,6 @@
  ],
  "exercises": [
   {
-   "id": "ex-perfekt-1",
-   "lessonSlug": "perfekt",
-   "type": "multipleChoice",
-   "promptDE": "Sie ___ letzte Woche nach Berlin gefahren.",
-   "promptFA": "کدام گزینه درست است؟",
-   "promptEN": "Choose the correct option.",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "hat",
-     "ist",
-     "haben",
-     "sind"
-    ],
-    "correctIndex": 1
-   },
-   "explanationAfterAnswerDE": "'fahren' ist ein Bewegungsverb → Perfekt mit 'sein'.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "fahren",
-       "fa": "حرکت: Perfekt با sein",
-       "en": "movement: perfect with sein"
-      }
-     ]
-    }
-   ],
-   "symbole": [
-    "ist=v.wl",
-    "gefahren=v.w.p2"
-   ]
-  },
-  {
-   "id": "ex-perfekt-2",
-   "lessonSlug": "perfekt",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن.",
-   "promptEN": "Complete with the correct form.",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Ich ___ heute Morgen aufgewacht.",
-    "correctAnswer": "bin",
-    "alternatives": [
-     "habe",
-     "hat"
-    ]
-   },
-   "explanationAfterAnswerDE": "'aufwachen' beschreibt eine Zustandsänderung → 'sein'.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "aufwachen",
-       "fa": "تغییر حالت: Perfekt با sein",
-       "en": "change of state: perfect with sein"
-      }
-     ]
-    }
-   ],
-   "symbole": [
-    "bin=v.wl",
-    "aufgewacht=v.k.p2"
-   ]
-  },
-  {
    "id": "ex-perfekt-3",
    "lessonSlug": "perfekt",
    "type": "wordOrder",
@@ -2924,6 +2852,69 @@
    "symbole": [
     "haben=v.wl",
     "gespielt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-9",
+   "lessonSlug": "perfekt",
+   "type": "multipleChoice",
+   "promptDE": "Meine Eltern ___ gestern lange telefoniert.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hat",
+     "haben",
+     "habt",
+     "habe"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Meine Eltern haben gestern lange telefoniert.",
+   "erklaerung": [
+    {
+     "fa": "فاعل جمع است، پس haben.",
+     "en": "The subject is plural, so haben."
+    }
+   ],
+   "symbole": [
+    "Meine Eltern=pNun",
+    "haben=v.wl",
+    "telefoniert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-10",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: شماها غذا خورده‌اید)",
+   "promptEN": "Fill in the gap. (Meaning: Have you all eaten yet)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr schon gegessen?",
+    "correctAnswer": "Habt",
+    "alternatives": [
+     "Hat",
+     "Haben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Habt ihr schon gegessen?",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ihr habt",
+       "fa": "شما، چند نفر آشنا",
+       "en": "you, several people you know"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "Habt=v.wl",
+    "gegessen=v.w.p2"
    ]
   },
   {

@@ -958,9 +958,9 @@
   {
    "id": "komparativ-superlativ",
    "slug": "komparativ-superlativ",
-   "titleDE": "Komparativ und Superlativ",
-   "titleFA": "صفت تفضیلی و عالی",
-   "titleEN": "Comparative and Superlative",
+   "titleDE": "Der Komparativ: schneller als, so schnell wie",
+   "titleFA": "صفت تفضیلی: schneller als",
+   "titleEN": "The comparative: schneller als",
    "levels": [
     "A2"
    ],
@@ -969,10 +969,10 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": "Drei Stufen",
-     "headingFA": "سه درجه",
-     "headingEN": "Three degrees",
-     "bodyDE": "Der Komparativ wird mit -er gebildet (schnell → schneller), der Superlativ mit am + -sten (am schnellsten) oder der/die/das + -ste. Viele einsilbige Adjektive bekommen einen Umlaut (groß → größer).",
+     "headingDE": "Komparativ: schneller, älter",
+     "headingFA": "صفت تفضیلی: schneller، älter",
+     "headingEN": "Comparative: schneller, älter",
+     "bodyDE": "Der Komparativ hat die Endung -er: schnell, schneller. Viele kurze Adjektive mit a, o, u bekommen einen Umlaut: alt, älter. Vor dem Nomen kommt noch die Adjektivendung dazu: ein schnelleres Auto.",
      "teile": [
       {
        "fa": "صفت تفضیلی با -er ساخته می‌شود:",
@@ -996,42 +996,38 @@
        ]
       },
       {
-       "fa": "صفت عالی با am و -sten، یا قبل از اسم با der/die/das و -ste:",
-       "en": "The superlative is formed with am and -sten, or before a noun with der/die/das and -ste:"
-      },
-      {
-       "de": "Das Flugzeug ist **am schnellsten**.",
-       "fa": "هواپیما از همه سریع‌تر است.",
-       "en": "The plane is the fastest.",
-       "symbole": [
-        "Das Flugzeug=nNan",
-        "am schnellsten=adjektiv_superlativ"
-       ]
-      },
-      {
-       "de": "Das ist **der schnellste** Zug.",
-       "fa": "این سریع‌ترین قطار است.",
-       "en": "This is the fastest train.",
-       "symbole": [
-        "der schnellste Zug=mNaSn"
-       ]
-      },
-      {
        "fa": "خیلی از صفت‌های یک‌هجایی Umlaut می‌گیرند:",
        "en": "Many one-syllable adjectives take an umlaut:"
       },
       {
        "analyse": [
         {
-         "de": "groß · größer · am größten",
+         "de": "groß · größer",
          "fa": "بزرگ",
          "en": "big"
         },
         {
-         "de": "alt · älter · am ältesten",
+         "de": "alt · älter",
          "fa": "پیر، قدیمی",
          "en": "old"
+        },
+        {
+         "de": "jung · jünger",
+         "fa": "جوان",
+         "en": "young"
         }
+       ]
+      },
+      {
+       "fa": "قبل از اسم، پایانه‌ی صفت هم می‌آید:",
+       "en": "Before a noun the adjective ending is added:"
+      },
+      {
+       "de": "Ich möchte ein **schnelleres** Auto.",
+       "fa": "یک ماشین سریع‌تر می‌خواهم.",
+       "en": "I would like a faster car.",
+       "symbole": [
+        "ein schnelleres Auto=nAuEn"
        ]
       }
      ]
@@ -1079,41 +1075,27 @@
     },
     {
      "id": "block-3",
-     "headingDE": "Kleine Änderungen beim Schreiben",
-     "headingFA": "تغییرهای کوچک در نوشتن",
-     "headingEN": "Small spelling changes",
-     "bodyDE": "Nach -t, -d, -s, -ß und -z kommt im Superlativ -est: am ältesten, am heißesten. Ausnahme: am größten. teuer und dunkel verlieren ein -e-: teurer, dunkler.",
+     "headingDE": "Kleine Änderungen und besondere Formen",
+     "headingFA": "تغییرهای کوچک و شکل‌های ویژه",
+     "headingEN": "Small changes and special forms",
+     "bodyDE": "Bei teuer und dunkel fällt ein e weg: teurer, dunkler. gut, viel, gern und hoch haben eigene Formen: besser, mehr, lieber, höher. Also: teurer, nicht „mehr teuer“.",
      "teile": [
       {
-       "fa": "برای تلفظ راحت‌تر یک -e- اضافه یا کم می‌شود:",
-       "en": "An -e- is added or dropped to make it easier to say:"
+       "fa": "در این دو یک e می‌افتد:",
+       "en": "These two lose an e:"
       },
       {
        "analyse": [
         {
-         "de": "heiß · heißer · am heißesten",
-         "fa": "داغ",
-         "en": "hot"
-        },
-        {
-         "de": "teuer · teurer · am teuersten",
+         "de": "teuer · teurer",
          "fa": "گران",
          "en": "expensive"
         },
         {
-         "de": "jung · jünger · am jüngsten",
-         "fa": "جوان",
-         "en": "young"
+         "de": "dunkel · dunkler",
+         "fa": "تاریک",
+         "en": "dark"
         }
-       ]
-      },
-      {
-       "de": "Der August ist **am heißesten**.",
-       "fa": "ماه اوت از همه گرم‌تر است.",
-       "en": "August is the hottest month.",
-       "symbole": [
-        "Der August=mNan",
-        "am heißesten=adjektiv_superlativ"
        ]
       },
       {
@@ -1131,6 +1113,39 @@
        "fa": "",
        "en": "",
        "richtig": false
+      },
+      {
+       "fa": "این شکل‌ها را حفظ کن:",
+       "en": "Learn these forms by heart:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "gut · besser",
+         "fa": "خوب",
+         "en": "good"
+        },
+        {
+         "de": "viel · mehr",
+         "fa": "زیاد",
+         "en": "much"
+        },
+        {
+         "de": "gern · lieber",
+         "fa": "با علاقه",
+         "en": "gladly"
+        },
+        {
+         "de": "hoch · höher",
+         "fa": "بلند، مرتفع",
+         "en": "high"
+        }
+       ]
+      },
+      {
+       "de": "Ich trinke **lieber** Tee **als** Kaffee.",
+       "fa": "چای را بیشتر از قهوه دوست دارم.",
+       "en": "I prefer tea to coffee."
       }
      ]
     }
@@ -1157,21 +1172,21 @@
     },
     {
      "id": "ex-3",
-     "german": "Das ist die interessanteste Idee.",
-     "meaningFA": "این جالب‌ترین ایده است.",
-     "meaningEN": "That is the most interesting idea.",
+     "german": "Mein Bruder ist zwei Jahre älter als ich.",
+     "meaningFA": "برادرم دو سال از من بزرگ‌تر است.",
+     "meaningEN": "My brother is two years older than me.",
      "symbole": [
-      "die interessanteste Idee=fNaSn"
+      "Mein Bruder=mNun",
+      "älter=adjektiv_komparativ"
      ]
     },
     {
      "id": "ex-4",
-     "german": "Er läuft am schnellsten im Team.",
-     "meaningFA": "او سریع‌ترین دونده در تیم است.",
-     "meaningFAFluessig": "او از همه‌ی تیم سریع‌تر می‌دود.",
-     "meaningEN": "He runs the fastest in the team.",
+     "german": "Er läuft schneller als ich.",
+     "meaningFA": "او تندتر از من می‌دود.",
+     "meaningEN": "He runs faster than me.",
      "symbole": [
-      "am schnellsten=adjektiv_superlativ"
+      "schneller=adjektiv_komparativ"
      ]
     },
     {
@@ -1186,6 +1201,303 @@
     },
     {
      "id": "ex-6",
+     "german": "Dieses Restaurant ist besser als das andere.",
+     "meaningFA": "این رستوران از آن یکی بهتر است.",
+     "meaningEN": "This restaurant is better than the other one.",
+     "symbole": [
+      "Dieses Restaurant=nNqn",
+      "besser=adjektiv_komparativ"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Besondere Komparative",
+     "titleFA": "تفضیلی‌های بی‌قاعده",
+     "titleEN": "Irregular comparatives",
+     "style": "simple",
+     "columns": [
+      "Komparativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "gut",
+       "cells": [
+        "besser"
+       ]
+      },
+      {
+       "rowLabel": "viel",
+       "cells": [
+        "mehr"
+       ]
+      },
+      {
+       "rowLabel": "gern",
+       "cells": [
+        "lieber"
+       ]
+      },
+      {
+       "rowLabel": "hoch",
+       "cells": [
+        "höher"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "superlativ",
+    "vergleiche-genauer",
+    "adjektivdeklination"
+   ],
+   "exerciseSlugs": [
+    "ex-komp-1",
+    "ex-komp-3",
+    "ex-komp-5",
+    "ex-komp-6",
+    "ex-komp-7",
+    "ex-komp-9",
+    "ex-komp-10",
+    "ex-komp-11",
+    "ex-komp-12"
+   ]
+  },
+  {
+   "id": "superlativ",
+   "slug": "superlativ",
+   "titleDE": "Der Superlativ: am schnellsten, der schnellste",
+   "titleFA": "صفت عالی: am schnellsten، der schnellste",
+   "titleEN": "The superlative: am schnellsten, der schnellste",
+   "levels": [
+    "B1"
+   ],
+   "category": "adjektive",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Zwei Formen: am schnellsten, der schnellste",
+     "headingFA": "دو شکل: am schnellsten و der schnellste",
+     "headingEN": "Two forms: am schnellsten, der schnellste",
+     "bodyDE": "Beim Verb steht am + Adjektiv + -sten: Er läuft am schnellsten. Vor dem Nomen steht der, die oder das + Adjektiv + -ste: der schnellste Läufer.",
+     "teile": [
+      {
+       "fa": "کنار فعل، am و پایانه‌ی -sten می‌آید و هیچ‌وقت عوض نمی‌شود:",
+       "en": "With a verb use am and -sten; this form never changes:"
+      },
+      {
+       "de": "Das Flugzeug ist **am schnellsten**.",
+       "fa": "هواپیما از همه سریع‌تر است.",
+       "en": "The plane is the fastest.",
+       "symbole": [
+        "Das Flugzeug=nNan",
+        "am schnellsten=adjektiv_superlativ"
+       ]
+      },
+      {
+       "fa": "قبل از اسم، آرتیکل معین و پایانه‌ی -ste می‌آید:",
+       "en": "Before a noun use the definite article and -ste:"
+      },
+      {
+       "de": "Das ist **der schnellste** Zug.",
+       "fa": "این سریع‌ترین قطار است.",
+       "en": "This is the fastest train.",
+       "symbole": [
+        "der schnellste Zug=mNaSn"
+       ]
+      },
+      {
+       "de": "Das ist der am schnellsten Zug.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Umlaut und -est",
+     "headingFA": "Umlaut و -est",
+     "headingEN": "Umlaut and -est",
+     "bodyDE": "Hat der Komparativ einen Umlaut, hat ihn auch der Superlativ: lang, länger, am längsten. Nach t, d, s, ß, sch, x und z steht -est-: am kürzesten. Ausnahme: am größten.",
+     "teile": [
+      {
+       "fa": "اگر شکل تفضیلی Umlaut دارد، شکل عالی هم دارد:",
+       "en": "If the comparative has an umlaut, the superlative has it too:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "lang · länger · am längsten",
+         "fa": "بلند، طولانی",
+         "en": "long"
+        },
+        {
+         "de": "alt · älter · am ältesten",
+         "fa": "پیر، قدیمی",
+         "en": "old"
+        },
+        {
+         "de": "jung · jünger · am jüngsten",
+         "fa": "جوان",
+         "en": "young"
+        }
+       ]
+      },
+      {
+       "fa": "بعد از صداهایی مثل t، d، ß و z برای راحتی تلفظ -est می‌آید:",
+       "en": "After sounds like t, d, ß and z you add -est to make it easier to say:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "kurz · kürzer · am kürzesten",
+         "fa": "کوتاه",
+         "en": "short"
+        },
+        {
+         "de": "heiß · heißer · am heißesten",
+         "fa": "داغ",
+         "en": "hot"
+        },
+        {
+         "de": "groß · größer · am größten",
+         "fa": "بزرگ؛ استثنا، بدون e",
+         "en": "big; exception, no e"
+        }
+       ]
+      },
+      {
+       "de": "Der August ist **am heißesten**.",
+       "fa": "ماه اوت از همه گرم‌تر است.",
+       "en": "August is the hottest.",
+       "symbole": [
+        "Der August=mNan",
+        "am heißesten=adjektiv_superlativ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Unregelmäßig: am besten, am meisten, am liebsten",
+     "headingFA": "بی‌قاعده‌ها",
+     "headingEN": "Irregular forms",
+     "bodyDE": "Einige häufige Wörter haben eigene Formen: gut – am besten, viel – am meisten, gern – am liebsten, hoch – am höchsten, nah – am nächsten.",
+     "teile": [
+      {
+       "fa": "این شکل‌ها را حفظ کن:",
+       "en": "Learn these forms by heart:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "gut · besser · am besten",
+         "fa": "خوب",
+         "en": "good"
+        },
+        {
+         "de": "viel · mehr · am meisten",
+         "fa": "زیاد",
+         "en": "much"
+        },
+        {
+         "de": "gern · lieber · am liebsten",
+         "fa": "با علاقه",
+         "en": "gladly"
+        },
+        {
+         "de": "hoch · höher · am höchsten",
+         "fa": "بلند، مرتفع",
+         "en": "high"
+        },
+        {
+         "de": "nah · näher · am nächsten",
+         "fa": "نزدیک",
+         "en": "near"
+        }
+       ]
+      },
+      {
+       "de": "**Am liebsten** trinke ich Tee.",
+       "fa": "از همه بیشتر چای دوست دارم.",
+       "en": "Most of all I like drinking tea."
+      },
+      {
+       "de": "Hier schmeckt der Kuchen **am besten**.",
+       "fa": "کیک اینجا از همه‌جا خوشمزه‌تر است.",
+       "en": "The cake tastes best here.",
+       "symbole": [
+        "der Kuchen=mNan",
+        "am besten=adjektiv_superlativ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Die Endung nach dem Artikel",
+     "headingFA": "پایانه بعد از آرتیکل",
+     "headingEN": "The ending after the article",
+     "bodyDE": "Vor dem Nomen bekommt der Superlativ die normale Adjektivendung: die älteste Tochter, mit dem ältesten Sohn, die ältesten Häuser.",
+     "teile": [
+      {
+       "fa": "قبل از اسم، بعد از -st پایانه‌ی عادی صفت می‌آید:",
+       "en": "Before a noun the normal adjective ending follows -st:"
+      },
+      {
+       "de": "Meine **älteste** Schwester ist Ärztin.",
+       "fa": "بزرگ‌ترین خواهرم پزشک است.",
+       "en": "My eldest sister is a doctor.",
+       "symbole": [
+        "Meine älteste Schwester=fNuSn"
+       ]
+      },
+      {
+       "de": "Ich kenne den **kürzesten** Weg.",
+       "fa": "کوتاه‌ترین راه را بلدم.",
+       "en": "I know the shortest way.",
+       "symbole": [
+        "den kürzesten Weg=mAaSn"
+       ]
+      },
+      {
+       "de": "Wir wohnen in dem **ältesten** Haus der Stadt.",
+       "fa": "در قدیمی‌ترین خانه‌ی شهر زندگی می‌کنیم.",
+       "en": "We live in the oldest house in town.",
+       "symbole": [
+        "dem ältesten Haus=nDaSn",
+        "der Stadt=fGan"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Das ist die interessanteste Idee.",
+     "meaningFA": "این جالب‌ترین ایده است.",
+     "meaningEN": "That is the most interesting idea.",
+     "symbole": [
+      "die interessanteste Idee=fNaSn"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Er läuft am schnellsten im Team.",
+     "meaningFA": "او سریع‌ترین دونده در تیم است.",
+     "meaningFAFluessig": "او از همه‌ی تیم سریع‌تر می‌دود.",
+     "meaningEN": "He runs the fastest in the team.",
+     "symbole": [
+      "am schnellsten=adjektiv_superlativ"
+     ]
+    },
+    {
+     "id": "ex-3",
      "german": "Das war der beste Tag meines Lebens.",
      "meaningFA": "آن بهترین روز زندگی من بود.",
      "meaningFAFluessig": "بهترین روز زندگی‌ام بود.",
@@ -1194,65 +1506,100 @@
       "der beste Tag=mNaSn",
       "meines Lebens=nGun"
      ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Der Februar ist am kürzesten.",
+     "meaningFA": "فوریه از همه کوتاه‌تر است.",
+     "meaningEN": "February is the shortest.",
+     "symbole": [
+      "Der Februar=mNan",
+      "am kürzesten=adjektiv_superlativ"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Am meisten freue ich mich auf das Essen.",
+     "meaningFA": "از همه بیشتر برای غذا خوشحالم.",
+     "meaningEN": "I am looking forward to the food most of all.",
+     "symbole": [
+      "auf das Essen=praep_wechsel+nAav"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Wo ist die nächste Apotheke?",
+     "meaningFA": "نزدیک‌ترین داروخانه کجاست؟",
+     "meaningEN": "Where is the nearest pharmacy?",
+     "symbole": [
+      "die nächste Apotheke=fNaSn"
+     ]
     }
    ],
    "tables": [
     {
      "id": "table-1",
-     "titleDE": "Unregelmäßige Steigerung",
-     "titleFA": "مقایسهٔ بی‌قاعده",
-     "titleEN": "Irregular Comparison",
+     "titleDE": "Beim Verb und vor dem Nomen",
+     "titleFA": "کنار فعل و قبل از اسم",
+     "titleEN": "With a verb and before a noun",
      "style": "simple",
      "columns": [
-      "Positiv",
-      "Komparativ",
-      "Superlativ"
+      "beim Verb",
+      "vor dem Nomen"
      ],
      "rows": [
       {
+       "rowLabel": "schön",
+       "cells": [
+        "am schönsten",
+        "das schönste Foto"
+       ]
+      },
+      {
+       "rowLabel": "kurz",
+       "cells": [
+        "am kürzesten",
+        "der kürzeste Weg"
+       ]
+      },
+      {
+       "rowLabel": "groß",
+       "cells": [
+        "am größten",
+        "die größte Stadt"
+       ]
+      },
+      {
        "rowLabel": "gut",
        "cells": [
-        "besser",
-        "am besten"
+        "am besten",
+        "die beste Idee"
        ]
       },
       {
        "rowLabel": "viel",
        "cells": [
-        "mehr",
-        "am meisten"
-       ]
-      },
-      {
-       "rowLabel": "gern",
-       "cells": [
-        "lieber",
-        "am liebsten"
-       ]
-      },
-      {
-       "rowLabel": "hoch",
-       "cells": [
-        "höher",
-        "am höchsten"
+        "am meisten",
+        "die meisten Leute"
        ]
       }
      ]
     }
    ],
    "relatedSlugs": [
-    "vergleiche-genauer",
-    "adjektivdeklination"
+    "komparativ-superlativ",
+    "vergleiche-genauer"
    ],
    "exerciseSlugs": [
-    "ex-komp-1",
     "ex-komp-2",
-    "ex-komp-3",
     "ex-komp-4",
-    "ex-komp-5",
-    "ex-komp-6",
-    "ex-komp-7",
-    "ex-komp-8"
+    "ex-komp-8",
+    "ex-superlativ-1",
+    "ex-superlativ-2",
+    "ex-superlativ-3",
+    "ex-superlativ-4",
+    "ex-superlativ-5",
+    "ex-superlativ-6"
    ]
   },
   {
@@ -1929,6 +2276,200 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Von null bis zwölf, hundert, tausend",
+     "headingFA": "از صفر تا دوازده، صد، هزار",
+     "headingEN": "From zero to twelve, hundred, thousand",
+     "bodyDE": "Die Zahlen von 0 bis 12 lernt man auswendig. hundert und tausend stehen mit der Zahl davor in einem Wort: zweihundert, dreitausend. Million ist ein Nomen: eine Million, zwei Millionen.",
+     "teile": [
+      {
+       "fa": "عددهای صفر تا دوازده را باید حفظ کرد. این‌ها را زیاد لازم داری:",
+       "en": "Numbers from zero to twelve must be learnt by heart. You will need these a lot:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "null",
+         "fa": "۰",
+         "en": "0"
+        },
+        {
+         "de": "eins",
+         "fa": "۱",
+         "en": "1"
+        },
+        {
+         "de": "zwei",
+         "fa": "۲ (پای تلفن: zwo)",
+         "en": "2 (on the phone: zwo)"
+        },
+        {
+         "de": "sechs",
+         "fa": "۶",
+         "en": "6"
+        },
+        {
+         "de": "sieben",
+         "fa": "۷",
+         "en": "7"
+        },
+        {
+         "de": "elf",
+         "fa": "۱۱",
+         "en": "11"
+        },
+        {
+         "de": "zwölf",
+         "fa": "۱۲",
+         "en": "12"
+        }
+       ]
+      },
+      {
+       "fa": "صد و هزار با عدد قبلشان یک کلمه می‌شوند:",
+       "en": "Hundred and thousand form one word with the number before them:"
+      },
+      {
+       "de": "Das Handy kostet **zweihundert** Euro.",
+       "fa": "این گوشی دویست یورو است.",
+       "en": "The phone costs two hundred euros.",
+       "symbole": [
+        "zweihundert=zahlwort"
+       ]
+      },
+      {
+       "fa": "میلیون اسم است؛ پس با حرف بزرگ و جدا نوشته می‌شود و جمع دارد:",
+       "en": "Million is a noun: capital letter, separate word, and it has a plural:"
+      },
+      {
+       "de": "In der Stadt wohnen **zwei Millionen** Menschen.",
+       "fa": "در این شهر دو میلیون نفر زندگی می‌کنند.",
+       "en": "Two million people live in the city."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Die Uhrzeit: im Alltag und offiziell",
+     "headingFA": "ساعت: روزمره و رسمی",
+     "headingEN": "Telling the time: everyday and official",
+     "bodyDE": "Im Alltag zählt man bis zwölf und sagt nach, vor und halb: Viertel nach acht, zehn vor neun. Am Bahnhof und in Nachrichten zählt man bis 24: zwanzig Uhr fünfzehn.",
+     "teile": [
+      {
+       "fa": "در صحبت روزمره تا دوازده می‌شماریم و این کلمه‌ها را می‌آوریم:",
+       "en": "In everyday speech people count to twelve and use these words:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "acht Uhr",
+         "fa": "۸:۰۰",
+         "en": "8:00"
+        },
+        {
+         "de": "Viertel nach acht",
+         "fa": "۸:۱۵",
+         "en": "8:15"
+        },
+        {
+         "de": "halb neun",
+         "fa": "۸:۳۰",
+         "en": "8:30"
+        },
+        {
+         "de": "Viertel vor neun",
+         "fa": "۸:۴۵",
+         "en": "8:45"
+        },
+        {
+         "de": "zehn nach neun",
+         "fa": "۹:۱۰",
+         "en": "9:10"
+        }
+       ]
+      },
+      {
+       "fa": "در ایستگاه، رادیو و قرار اداری تا بیست‌وچهار می‌شماریم، اول ساعت، بعد دقیقه:",
+       "en": "At stations, on the radio and for official appointments people count to twenty-four, first the hour, then the minutes:"
+      },
+      {
+       "de": "Der Zug fährt um **zwanzig Uhr fünfzehn**.",
+       "fa": "قطار ساعت بیست و پانزده دقیقه حرکت می‌کند.",
+       "en": "The train leaves at 20:15.",
+       "symbole": [
+        "Der Zug=mNan",
+        "fährt=v.w"
+       ]
+      },
+      {
+       "fa": "ساعت یک دو شکل دارد:",
+       "en": "One o’clock has two forms:"
+      },
+      {
+       "de": "Es ist **ein** Uhr.",
+       "fa": "ساعت یک است.",
+       "en": "It is one o’clock."
+      },
+      {
+       "de": "Es ist **eins**.",
+       "fa": "ساعت یک است.",
+       "en": "It is one."
+      },
+      {
+       "de": "Es ist eins Uhr.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "einmal, zweimal und halb",
+     "headingFA": "یک بار، دو بار و نصف",
+     "headingEN": "Once, twice and half",
+     "bodyDE": "Mit -mal sagt man, wie oft etwas passiert: einmal, zweimal, dreimal. halb steht wie ein Adjektiv vor dem Nomen: ein halbes Kilo. eineinhalb heißt 1,5.",
+     "teile": [
+      {
+       "fa": "عدد با -mal یعنی چند بار:",
+       "en": "A number with -mal says how many times:"
+      },
+      {
+       "de": "Ich war **zweimal** in Berlin.",
+       "fa": "دو بار در برلین بوده‌ام.",
+       "en": "I have been to Berlin twice."
+      },
+      {
+       "de": "Nehmen Sie die Tabletten **dreimal** am Tag.",
+       "fa": "قرص‌ها را روزی سه بار بخورید.",
+       "en": "Take the tablets three times a day."
+      },
+      {
+       "fa": "برای نصف و یک‌ونیم:",
+       "en": "For a half and one and a half:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ein halbes Kilo",
+         "fa": "نیم کیلو",
+         "en": "half a kilo"
+        },
+        {
+         "de": "eine halbe Stunde",
+         "fa": "نیم ساعت",
+         "en": "half an hour"
+        },
+        {
+         "de": "eineinhalb Stunden",
+         "fa": "یک ساعت و نیم",
+         "en": "an hour and a half"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1984,6 +2525,25 @@
      "meaningEN": "We invited twenty participants.",
      "symbole": [
       "zwanzig=zahlwort"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Der Bus kommt um Viertel nach sieben.",
+     "meaningFA": "اتوبوس ساعت هفت و ربع می‌آید.",
+     "meaningEN": "The bus comes at a quarter past seven.",
+     "symbole": [
+      "Der Bus=mNan"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Die Miete kostet achthundert Euro im Monat.",
+     "meaningFA": "اجاره ماهی هشتصد یورو است.",
+     "meaningEN": "The rent is eight hundred euros a month.",
+     "symbole": [
+      "Die Miete=fNan",
+      "achthundert=zahlwort"
      ]
     }
    ],
@@ -2063,7 +2623,12 @@
     "ex-zahl-5",
     "ex-zahl-6",
     "ex-zahl-7",
-    "ex-zahl-8"
+    "ex-zahl-8",
+    "ex-zahl-9",
+    "ex-zahl-10",
+    "ex-zahl-11",
+    "ex-zahl-12",
+    "ex-zahl-13"
    ]
   },
   {
@@ -3320,33 +3885,6 @@
    ]
   },
   {
-   "id": "ex-komp-2",
-   "lessonSlug": "komparativ-superlativ",
-   "type": "fillBlank",
-   "promptDE": "Ergänze den Superlativ.",
-   "promptFA": "صفت عالی را کامل کن.",
-   "promptEN": "Complete with the superlative.",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Er läuft ___ im Team. (schnell)",
-    "correctAnswer": "am schnellsten",
-    "alternatives": [
-     "schneller",
-     "am schnellste"
-    ]
-   },
-   "explanationAfterAnswerDE": "Superlativ prädikativ: am + -sten.",
-   "erklaerung": [
-    {
-     "fa": "صفت عالی به‌صورت مسندی: am + -sten.",
-     "en": "Predicative superlative: am + -sten."
-    }
-   ],
-   "symbole": [
-    "am schnellsten=adjektiv_superlativ"
-   ]
-  },
-  {
    "id": "ex-komp-3",
    "lessonSlug": "komparativ-superlativ",
    "type": "matching",
@@ -3380,32 +3918,6 @@
      "fa": "این صفت‌ها شکل مقایسه‌ای بی‌قاعده دارند.",
      "en": "These adjectives have irregular comparison forms."
     }
-   ]
-  },
-  {
-   "id": "ex-komp-4",
-   "lessonSlug": "komparativ-superlativ",
-   "type": "transform",
-   "promptDE": "Bilde den Superlativ (attributiv).",
-   "promptFA": "صفت عالی وصفی بساز.",
-   "promptEN": "Form the attributive superlative.",
-   "payload": {
-    "type": "transform",
-    "sourceSentence": "Das ist eine interessante Idee.",
-    "instructionDE": "Superlativ-Form.",
-    "instructionFA": "شکل صفت عالی.",
-    "instructionEN": "Superlative form.",
-    "correctAnswer": "Das ist die interessanteste Idee."
-   },
-   "explanationAfterAnswerDE": "Attributiver Superlativ: der/die/das + -ste + Adjektivendung.",
-   "erklaerung": [
-    {
-     "fa": "صفت عالی وصفی: der/die/das + -ste + پایانهٔ صفت.",
-     "en": "Attributive superlative: der/die/das + -ste + adjective ending."
-    }
-   ],
-   "symbole": [
-    "die interessanteste Idee=fNaSn"
    ]
   },
   {
@@ -3496,34 +4008,116 @@
    ]
   },
   {
-   "id": "ex-komp-8",
+   "id": "ex-komp-9",
    "lessonSlug": "komparativ-superlativ",
-   "type": "wordOrder",
-   "promptDE": "Bilde einen richtigen Satz.",
-   "promptFA": "جمله را به‌درستی بچین. (معنی: آب‌سیب سرد را از همه بیشتر دوست دارم)",
-   "promptEN": "Form a correct sentence. (Meaning: I like cold apple juice best)",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: زمستان تاریک‌تر از تابستان است)",
+   "promptEN": "Fill in the gap. (Meaning: It is darker in winter than in summer)",
    "payload": {
-    "type": "wordOrder",
-    "shuffledWords": [
-     "Apfelsaft",
-     "ich",
-     "liebsten",
-     "Am",
-     "trinke",
-     "kalten"
-    ],
-    "correctSentence": "Am liebsten trinke ich kalten Apfelsaft."
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Winter ist es ___ als im Sommer. (dunkel)",
+    "correctAnswer": "dunkler",
+    "alternatives": [
+     "dunkeler",
+     "mehr dunkel"
+    ]
    },
-   "explanationAfterAnswerDE": "Am liebsten trinke ich kalten Apfelsaft.",
+   "explanationAfterAnswerDE": "Im Winter ist es dunkler als im Sommer. (dunkel)",
    "erklaerung": [
     {
-     "de": "Am liebsten trinke ich kalten Apfelsaft.",
-     "fa": "آب‌سیب سرد را از همه بیشتر دوست دارم.",
-     "en": "I like cold apple juice best."
+     "fa": "یک e از dunkel می‌افتد.",
+     "en": "dunkel loses an e."
     }
    ],
    "symbole": [
-    "kalten Apfelsaft=mAen"
+    "dunkler=adjektiv_komparativ"
+   ]
+  },
+  {
+   "id": "ex-komp-10",
+   "lessonSlug": "komparativ-superlativ",
+   "type": "multipleChoice",
+   "promptDE": "Mein Koffer ist nicht so schwer ___ deiner.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "als",
+     "wie",
+     "denn",
+     "von"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Mein Koffer ist nicht so schwer wie deiner.",
+   "erklaerung": [
+    {
+     "fa": "بعد از so کلمه‌ی wie می‌آید.",
+     "en": "After so comes wie."
+    }
+   ],
+   "symbole": [
+    "Mein Koffer=mNun"
+   ]
+  },
+  {
+   "id": "ex-komp-11",
+   "lessonSlug": "komparativ-superlativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: تنیس را بیشتر از فوتبال دوست دارم)",
+   "promptEN": "Form a correct sentence. (Meaning: I prefer playing tennis to football)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "spiele",
+     "Ich",
+     "lieber",
+     "als",
+     "Tennis",
+     "Fußball"
+    ],
+    "correctSentence": "Ich spiele lieber Tennis als Fußball."
+   },
+   "explanationAfterAnswerDE": "Ich spiele lieber Tennis als Fußball.",
+   "erklaerung": [
+    {
+     "de": "Ich spiele lieber Tennis als Fußball.",
+     "fa": "تنیس را بیشتر از فوتبال دوست دارم.",
+     "en": "I prefer playing tennis to football."
+    }
+   ],
+   "symbole": [
+    "spiele=v.k"
+   ]
+  },
+  {
+   "id": "ex-komp-12",
+   "lessonSlug": "komparativ-superlativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: یک خانه‌ی بزرگ‌تر لازم داریم)",
+   "promptEN": "Fill in the gap. (Meaning: We need a bigger flat)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir brauchen eine ___ Wohnung. (groß)",
+    "correctAnswer": "größere",
+    "alternatives": [
+     "größer",
+     "große"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir brauchen eine größere Wohnung. (groß)",
+   "erklaerung": [
+    {
+     "fa": "قبل از اسم مؤنث بعد از -er یک -e می‌آید.",
+     "en": "Before a feminine noun -e follows -er."
+    }
+   ],
+   "symbole": [
+    "eine größere Wohnung=fAuEn"
    ]
   },
   {
@@ -4248,6 +4842,156 @@
    ]
   },
   {
+   "id": "ex-zahl-9",
+   "lessonSlug": "zahlwoerter",
+   "type": "multipleChoice",
+   "promptDE": "Es ist 8:45 Uhr. Man sagt: Es ist ___ neun.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Viertel nach",
+     "Viertel vor",
+     "halb",
+     "zehn nach"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Es ist 8:45 Uhr. Man sagt: Es ist Viertel vor neun.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "Viertel vor neun",
+       "fa": "پانزده دقیقه مانده به نه",
+       "en": "fifteen minutes before nine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-zahl-10",
+   "lessonSlug": "zahlwoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: عمویم در شهری با سه میلیون جمعیت زندگی می‌کند)",
+   "promptEN": "Fill in the gap. (Meaning: My uncle lives in a city with three million inhabitants)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Onkel lebt in einer Stadt mit drei ___ Einwohnern.",
+    "correctAnswer": "Millionen",
+    "alternatives": [
+     "Million",
+     "millionen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mein Onkel lebt in einer Stadt mit drei Millionen Einwohnern.",
+   "erklaerung": [
+    {
+     "fa": "میلیون اسم است و بعد از عدد بزرگ‌تر از یک جمع می‌شود.",
+     "en": "Million is a noun and takes the plural after numbers above one."
+    }
+   ]
+  },
+  {
+   "id": "ex-zahl-11",
+   "lessonSlug": "zahlwoerter",
+   "type": "matching",
+   "promptDE": "Wie spät ist es? Ordne zu.",
+   "promptFA": "ساعت چند است؟ وصل کن.",
+   "promptEN": "What time is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "8:15",
+      "right": "Viertel nach acht"
+     },
+     {
+      "left": "8:30",
+      "right": "halb neun"
+     },
+     {
+      "left": "8:45",
+      "right": "Viertel vor neun"
+     },
+     {
+      "left": "9:10",
+      "right": "zehn nach neun"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "8:15: Viertel nach acht · 8:30: halb neun · 8:45: Viertel vor neun · 9:10: zehn nach neun",
+   "erklaerung": [
+    {
+     "fa": "با halb همیشه ساعت بعدی گفته می‌شود.",
+     "en": "With halb you always name the next hour."
+    }
+   ]
+  },
+  {
+   "id": "ex-zahl-12",
+   "lessonSlug": "zahlwoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: هفته‌ای دو بار شنا می‌روم، دوشنبه و جمعه)",
+   "promptEN": "Fill in the gap. (Meaning: I go swimming twice a week, on Monday and Friday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich gehe ___ pro Woche schwimmen, am Montag und am Freitag.",
+    "correctAnswer": "zweimal",
+    "alternatives": [
+     "zwei",
+     "zweite"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ich gehe zweimal pro Woche schwimmen, am Montag und am Freitag.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "zweimal",
+       "fa": "دو بار",
+       "en": "twice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-zahl-13",
+   "lessonSlug": "zahlwoerter",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: فیلم نیم ساعت طول می‌کشد)",
+   "promptEN": "Form a correct sentence. (Meaning: The film lasts half an hour)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Der",
+     "eine",
+     "Stunde",
+     "Film",
+     "dauert",
+     "halbe"
+    ],
+    "correctSentence": "Der Film dauert eine halbe Stunde."
+   },
+   "explanationAfterAnswerDE": "Der Film dauert eine halbe Stunde.",
+   "erklaerung": [
+    {
+     "de": "Der Film dauert eine halbe Stunde.",
+     "fa": "فیلم نیم ساعت طول می‌کشد.",
+     "en": "The film lasts half an hour."
+    }
+   ],
+   "symbole": [
+    "Der Film=mNan"
+   ]
+  },
+  {
    "id": "ex-ordnungszahlen-datum-1",
    "lessonSlug": "ordnungszahlen-datum",
    "type": "multipleChoice",
@@ -4730,6 +5474,267 @@
    ],
    "symbole": [
     "gekaufte Jacke=fNyn"
+   ]
+  },
+  {
+   "id": "ex-komp-2",
+   "lessonSlug": "superlativ",
+   "key": "komparativ-superlativ/ex-komp-2",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Superlativ.",
+   "promptFA": "صفت عالی را کامل کن.",
+   "promptEN": "Complete with the superlative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er läuft ___ im Team. (schnell)",
+    "correctAnswer": "am schnellsten",
+    "alternatives": [
+     "schneller",
+     "am schnellste"
+    ]
+   },
+   "explanationAfterAnswerDE": "Superlativ prädikativ: am + -sten.",
+   "erklaerung": [
+    {
+     "fa": "صفت عالی به‌صورت مسندی: am + -sten.",
+     "en": "Predicative superlative: am + -sten."
+    }
+   ],
+   "symbole": [
+    "am schnellsten=adjektiv_superlativ"
+   ]
+  },
+  {
+   "id": "ex-komp-4",
+   "lessonSlug": "superlativ",
+   "key": "komparativ-superlativ/ex-komp-4",
+   "type": "transform",
+   "promptDE": "Bilde den Superlativ (attributiv).",
+   "promptFA": "صفت عالی وصفی بساز.",
+   "promptEN": "Form the attributive superlative.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist eine interessante Idee.",
+    "instructionDE": "Superlativ-Form.",
+    "instructionFA": "شکل صفت عالی.",
+    "instructionEN": "Superlative form.",
+    "correctAnswer": "Das ist die interessanteste Idee."
+   },
+   "explanationAfterAnswerDE": "Attributiver Superlativ: der/die/das + -ste + Adjektivendung.",
+   "erklaerung": [
+    {
+     "fa": "صفت عالی وصفی: der/die/das + -ste + پایانهٔ صفت.",
+     "en": "Attributive superlative: der/die/das + -ste + adjective ending."
+    }
+   ],
+   "symbole": [
+    "die interessanteste Idee=fNaSn"
+   ]
+  },
+  {
+   "id": "ex-komp-8",
+   "lessonSlug": "superlativ",
+   "key": "komparativ-superlativ/ex-komp-8",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: آب‌سیب سرد را از همه بیشتر دوست دارم)",
+   "promptEN": "Form a correct sentence. (Meaning: I like cold apple juice best)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Apfelsaft",
+     "ich",
+     "liebsten",
+     "Am",
+     "trinke",
+     "kalten"
+    ],
+    "correctSentence": "Am liebsten trinke ich kalten Apfelsaft."
+   },
+   "explanationAfterAnswerDE": "Am liebsten trinke ich kalten Apfelsaft.",
+   "erklaerung": [
+    {
+     "de": "Am liebsten trinke ich kalten Apfelsaft.",
+     "fa": "آب‌سیب سرد را از همه بیشتر دوست دارم.",
+     "en": "I like cold apple juice best."
+    }
+   ],
+   "symbole": [
+    "kalten Apfelsaft=mAen"
+   ]
+  },
+  {
+   "id": "ex-superlativ-1",
+   "lessonSlug": "superlativ",
+   "type": "multipleChoice",
+   "promptDE": "Von allen Zimmern ist dieses ___.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "am ruhigsten",
+     "der ruhigste",
+     "ruhigsten",
+     "am ruhigste"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Von allen Zimmern ist dieses am ruhigsten.",
+   "erklaerung": [
+    {
+     "fa": "اسمی بعدش نیست، پس am و -sten.",
+     "en": "No noun follows, so am and -sten."
+    }
+   ],
+   "symbole": [
+    "am ruhigsten=adjektiv_superlativ"
+   ]
+  },
+  {
+   "id": "ex-superlativ-2",
+   "lessonSlug": "superlativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: این طولانی‌ترین روز سال است)",
+   "promptEN": "Fill in the gap. (Meaning: This is the longest day of the year)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist der ___ Tag des Jahres. (lang)",
+    "correctAnswer": "längste",
+    "alternatives": [
+     "am längsten",
+     "länger"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das ist der längste Tag des Jahres. (lang)",
+   "erklaerung": [
+    {
+     "fa": "قبل از اسم، بدون am و با -ste.",
+     "en": "Before a noun: no am, but -ste."
+    }
+   ],
+   "symbole": [
+    "der längste Tag=mNaSn",
+    "des Jahres=nGan"
+   ]
+  },
+  {
+   "id": "ex-superlativ-3",
+   "lessonSlug": "superlativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: در ژوئیه روزها از همه گرم‌ترند)",
+   "promptEN": "Fill in the gap. (Meaning: In July the days are the hottest)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Juli sind die Tage am ___. (heiß)",
+    "correctAnswer": "heißesten",
+    "alternatives": [
+     "heißsten",
+     "heißer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Juli sind die Tage am heißesten. (heiß)",
+   "erklaerung": [
+    {
+     "fa": "بعد از ß یک e می‌آید.",
+     "en": "After ß an e is added."
+    }
+   ],
+   "symbole": [
+    "die Tage=pNan"
+   ]
+  },
+  {
+   "id": "ex-superlativ-4",
+   "lessonSlug": "superlativ",
+   "type": "matching",
+   "promptDE": "Wie heißt der Superlativ? Ordne zu.",
+   "promptFA": "شکل عالی کدام است؟ وصل کن.",
+   "promptEN": "What is the superlative? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "gut",
+      "right": "am besten"
+     },
+     {
+      "left": "viel",
+      "right": "am meisten"
+     },
+     {
+      "left": "gern",
+      "right": "am liebsten"
+     },
+     {
+      "left": "hoch",
+      "right": "am höchsten"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "gut: am besten · viel: am meisten · gern: am liebsten · hoch: am höchsten",
+   "erklaerung": [
+    {
+     "fa": "این‌ها بی‌قاعده‌اند و باید حفظ شوند.",
+     "en": "These are irregular and must be learnt by heart."
+    }
+   ]
+  },
+  {
+   "id": "ex-superlativ-5",
+   "lessonSlug": "superlativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Tom läuft schneller als alle anderen.",
+    "instructionDE": "Benutze den Superlativ mit 'am'. Beginne mit 'Tom'. Schreib den ganzen Satz.",
+    "instructionFA": "شکل عالی با am را به کار ببر. با Tom شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the superlative with 'am'. Start with 'Tom'. Write the whole sentence.",
+    "correctAnswer": "Tom läuft am schnellsten."
+   },
+   "explanationAfterAnswerDE": "Tom läuft am schnellsten.",
+   "erklaerung": [
+    {
+     "de": "Tom läuft am schnellsten.",
+     "fa": "توم از همه تندتر می‌دود.",
+     "en": "Tom runs the fastest."
+    }
+   ],
+   "symbole": [
+    "läuft=v.w",
+    "am schnellsten=adjektiv_superlativ"
+   ]
+  },
+  {
+   "id": "ex-superlativ-6",
+   "lessonSlug": "superlativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "جای خالی را کامل کن. (معنی: او با جوان‌ترین همکار حرف زد)",
+   "promptEN": "Fill in the gap. (Meaning: She spoke to the youngest colleague)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat mit dem ___ Kollegen gesprochen. (jung)",
+    "correctAnswer": "jüngsten",
+    "alternatives": [
+     "jüngste",
+     "am jüngsten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie hat mit dem jüngsten Kollegen gesprochen. (jung)",
+   "erklaerung": [
+    {
+     "fa": "بعد از dem پایانه‌ی صفت -en است.",
+     "en": "After dem the adjective ending is -en."
+    }
+   ],
+   "symbole": [
+    "mit dem jüngsten Kollegen=praep_dativ+mDaSn"
    ]
   }
  ]
