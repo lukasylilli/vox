@@ -562,6 +562,11 @@ void main() {
     });
 
     testWidgets('Sitzung zählt und zeigt das Ergebnis', (tester) async {
+      // Höheres Fenster: Rückmeldung mit Satzkarte und Symbolen ist länger
+      // als 600 px, «Weiter» baut die Liste erst beim Scrollen.
+      tester.view.physicalSize = const Size(800, 1600);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.reset);
       final zwei = gueltig
           .where((u) => u.art == UebungsArt.multipleChoice)
           .take(2)
