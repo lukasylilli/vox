@@ -20,7 +20,7 @@
 | کلمه‌ها | + `docs/WORTROUTINE.md` · `tool/daten/zurueckgestellt.json` (تنها منبع کلمه‌های کنار گذاشته) · `old files Lukasalmani/Wort prompt` · `lib/features/vokabular/data/vokab_schema.dart` · `docs/zukunft/VIER_FAELLE.md` |
 | «کلمات جدید وارد کن» / «ادامه بده» (از 2026-12-03) | = یک دور بازبینی صفت/فعل؛ روال کامل ده‌مرحله‌ای: `docs/WORTROUTINE.md` بخش «⭐ روال فعلی» · ابزار `tool/pruefung_adj_verb.dart` |
 | تمرین‌ها (ساخت، نمایش، هر دک Auswendiglernen) | + `docs/zukunft/UEBUNGEN.md` (به‌ویژه بخش «🗂️ قوانین Lukas (2026-12-17)»، تصمیم ۸ و قاعده‌ی 🚫) |
-| ظاهر کلمه (رنگ، شکل) | + فایل‌های `lib/core/grammatikon/` (فهرست در `PROJECT_MAP.md` ⇒ Grammatikon) |
+| ظاهر کلمه (رنگ، شکل) | + `docs/zukunft/SYMBOLE.md` و فایل‌های `lib/core/grammatikon/` (فهرست در `PROJECT_MAP.md` ⇒ Grammatikon) |
 | داده‌ی کاربر، پشتیبان، حساب | + `docs/NUTZERDATEN.md` |
 | گرامر | + `GRAMMATIK_MAP.md` |
 | تغییر در یک بخش کد | + همان بخش در `docs/DATEIEN.md` |
