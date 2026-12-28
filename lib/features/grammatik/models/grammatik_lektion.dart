@@ -98,6 +98,7 @@ class GrammatikExample {
     required this.german,
     required this.meaningFa,
     required this.meaningEn,
+    this.meaningFaFluessig,
     this.noteDe,
     this.note = const [],
   });
@@ -106,11 +107,19 @@ class GrammatikExample {
         german   : j['german'] as String? ?? '',
         meaningFa: j['meaningFA'] as String? ?? '',
         meaningEn: j['meaningEN'] as String? ?? '',
+        meaningFaFluessig: j['meaningFAFluessig'] as String?,
         noteDe   : j['noteDE'] as String?,
         note     : GrammatikTeil.liste(j['note']),
       );
 
   final String  german, meaningFa, meaningEn;
+
+  /// Flüssige persische Übersetzung, wenn [meaningFa] eine alte, wörtliche
+  /// ist (Lukas 2026-12-28: die alte bleibt stehen, die flüssige kommt dazu).
+  final String? meaningFaFluessig;
+
+  /// Persisch für Übungen: die flüssige Übersetzung, sonst die einzige.
+  String get uebungFa => meaningFaFluessig ?? meaningFa;
   final String? noteDe;
 
   /// Hinweis zum Satz, gleiche Form wie eine Erklärung (REGELN 3.12).

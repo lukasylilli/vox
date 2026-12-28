@@ -149,6 +149,7 @@
      "id": "ex-2",
      "german": "Wenn ich müde bin, trinke ich einen Kaffee.",
      "meaningFA": "وقتی خسته‌ام، یک قهوه می‌نوشم.",
+     "meaningFAFluessig": "وقتی خسته‌ام، قهوه می‌خورم.",
      "meaningEN": "When I'm tired, I drink a coffee.",
      "noteDE": "Wiederholtes Ereignis → 'wenn'.",
      "note": [
@@ -179,12 +180,14 @@
      "id": "ex-5",
      "german": "Immer wenn er Musik hört, wird er ruhig.",
      "meaningFA": "هر وقت او موسیقی گوش می‌دهد، آرام می‌شود.",
+     "meaningFAFluessig": "هر وقت موسیقی گوش می‌دهد، آرام می‌شود.",
      "meaningEN": "Whenever he listens to music, he becomes calm."
     },
     {
      "id": "ex-6",
      "german": "Als der Film zu Ende war, verließen wir das Kino.",
      "meaningFA": "وقتی فیلم تمام شد، سینما را ترک کردیم.",
+     "meaningFAFluessig": "وقتی فیلم تمام شد، از سینما بیرون آمدیم.",
      "meaningEN": "When the movie ended, we left the cinema."
     }
    ],
@@ -366,36 +369,42 @@
      "id": "ex-1",
      "german": "Während ich koche, hört mein Mann Musik.",
      "meaningFA": "در حالی که من آشپزی می‌کنم، همسرم موسیقی گوش می‌دهد.",
+     "meaningFAFluessig": "وقتی من غذا می‌پزم، شوهرم موسیقی گوش می‌دهد.",
      "meaningEN": "While I'm cooking, my husband listens to music."
     },
     {
      "id": "ex-2",
      "german": "Sie las ein Buch, während sie auf den Bus wartete.",
      "meaningFA": "او یک کتاب می‌خواند، در حالی که منتظر اتوبوس بود.",
+     "meaningFAFluessig": "وقتی منتظر اتوبوس بود، کتاب می‌خواند.",
      "meaningEN": "She read a book while she was waiting for the bus."
     },
     {
      "id": "ex-3",
      "german": "Während wir arbeiten, spielen die Kinder im Garten.",
      "meaningFA": "در حالی که ما کار می‌کنیم، بچه‌ها در باغ بازی می‌کنند.",
+     "meaningFAFluessig": "وقتی ما کار می‌کنیم، بچه‌ها در باغ بازی می‌کنند.",
      "meaningEN": "While we work, the children play in the garden."
     },
     {
      "id": "ex-4",
      "german": "Während des Fluges schlief sie fast die ganze Zeit.",
      "meaningFA": "در طول پرواز، او تقریباً تمام مدت خوابید.",
+     "meaningFAFluessig": "تقریباً تمام مدت پرواز خواب بود.",
      "meaningEN": "During the flight, she slept almost the whole time."
     },
     {
      "id": "ex-5",
      "german": "Er telefonierte, während er zur Arbeit fuhr.",
      "meaningFA": "او تلفن می‌زد، در حالی که به سر کار می‌رفت.",
+     "meaningFAFluessig": "در راه کار با تلفن حرف می‌زد.",
      "meaningEN": "He was on the phone while driving to work."
     },
     {
      "id": "ex-6",
      "german": "Während des Meetings kam eine wichtige E-Mail an.",
      "meaningFA": "در طول جلسه، یک ایمیل مهم رسید.",
+     "meaningFAFluessig": "وسط جلسه یک ایمیل مهم رسید.",
      "meaningEN": "An important email arrived during the meeting."
     }
    ],
@@ -633,6 +642,7 @@
      "id": "ex-2",
      "german": "Nachdem sie gegessen hatte, räumte sie die Küche auf.",
      "meaningFA": "بعد از اینکه غذا خورده بود، آشپزخانه را مرتب کرد.",
+     "meaningFAFluessig": "بعد از غذا آشپزخانه را مرتب کرد.",
      "meaningEN": "After she had eaten, she tidied up the kitchen.",
      "noteDE": "Plusquamperfekt (gegessen hatte) vor Präteritum (räumte auf).",
      "note": [
@@ -646,24 +656,28 @@
      "id": "ex-3",
      "german": "Bevor du gehst, schalte bitte das Licht aus.",
      "meaningFA": "قبل از اینکه بروی، لطفاً چراغ را خاموش کن.",
+     "meaningFAFluessig": "قبل از رفتن، لطفاً چراغ را خاموش کن.",
      "meaningEN": "Before you leave, please turn off the light."
     },
     {
      "id": "ex-4",
      "german": "Nachdem er die Prüfung bestanden hat, feiert er heute Abend.",
      "meaningFA": "بعد از اینکه امتحان را قبول شده است، امشب جشن می‌گیرد.",
+     "meaningFAFluessig": "حالا که در امتحان قبول شده، امشب جشن می‌گیرد.",
      "meaningEN": "After passing the exam, he's celebrating tonight."
     },
     {
      "id": "ex-5",
      "german": "Bevor die Firma expandierte, hatte sie nur zehn Mitarbeiter.",
      "meaningFA": "قبل از اینکه شرکت گسترش یابد، فقط ده کارمند داشت.",
+     "meaningFAFluessig": "شرکت قبل از اینکه بزرگ شود، فقط ده کارمند داشت.",
      "meaningEN": "Before the company expanded, it only had ten employees."
     },
     {
      "id": "ex-6",
      "german": "Nachdem wir den Vertrag unterschrieben hatten, begannen wir mit der Arbeit.",
      "meaningFA": "بعد از اینکه قرارداد را امضا کرده بودیم، کار را شروع کردیم.",
+     "meaningFAFluessig": "بعد از امضای قرارداد، کار را شروع کردیم.",
      "meaningEN": "After we had signed the contract, we started the work."
     }
    ],
@@ -857,6 +871,7 @@
      "id": "ex-2",
      "german": "Sobald ich Zeit habe, rufe ich dich zurück.",
      "meaningFA": "به محض اینکه وقت داشته باشم، بهت زنگ می‌زنم.",
+     "meaningFAFluessig": "همین که وقت کنم، بهت زنگ می‌زنم.",
      "meaningEN": "As soon as I have time, I'll call you back."
     },
     {
@@ -869,18 +884,21 @@
      "id": "ex-4",
      "german": "Sobald das Essen fertig ist, rufen wir alle zu Tisch.",
      "meaningFA": "به محض اینکه غذا آماده شد، همه را برای غذا صدا می‌زنیم.",
+     "meaningFAFluessig": "غذا که آماده شد، همه را سر میز صدا می‌زنیم.",
      "meaningEN": "As soon as the food is ready, we'll call everyone to the table."
     },
     {
      "id": "ex-5",
      "german": "Seitdem wir das neue System nutzen, arbeiten wir effizienter.",
      "meaningFA": "از وقتی از سیستم جدید استفاده می‌کنیم، کارآمدتر کار می‌کنیم.",
+     "meaningFAFluessig": "از وقتی از سیستم جدید استفاده می‌کنیم، کارمان بهتر پیش می‌رود.",
      "meaningEN": "Since we've been using the new system, we work more efficiently."
     },
     {
      "id": "ex-6",
      "german": "Sobald du ankommst, schreib mir bitte eine Nachricht.",
      "meaningFA": "به محض اینکه رسیدی، لطفاً یک پیام بفرست.",
+     "meaningFAFluessig": "همین که رسیدی، لطفاً بهم پیام بده.",
      "meaningEN": "As soon as you arrive, please send me a message."
     }
    ],
@@ -1075,6 +1093,7 @@
      "id": "ex-1",
      "german": "Solange es regnet, bleiben wir drinnen.",
      "meaningFA": "تا وقتی باران می‌بارد، داخل می‌مانیم.",
+     "meaningFAFluessig": "تا وقتی باران می‌آید، بیرون نمی‌رویم.",
      "meaningEN": "As long as it's raining, we're staying inside."
     },
     {
@@ -1093,12 +1112,14 @@
      "id": "ex-4",
      "german": "Sie übte, bis sie das Lied perfekt konnte.",
      "meaningFA": "او تمرین کرد تا اینکه آهنگ را کامل یاد گرفت.",
+     "meaningFAFluessig": "آن‌قدر تمرین کرد تا آهنگ را بی‌نقص یاد گرفت.",
      "meaningEN": "She practiced until she knew the song perfectly."
     },
     {
      "id": "ex-5",
      "german": "Solange die Prüfung nicht bestanden ist, kann er nicht weitermachen.",
      "meaningFA": "تا وقتی امتحان قبول نشده، او نمی‌تواند ادامه دهد.",
+     "meaningFAFluessig": "تا در امتحان قبول نشود، نمی‌تواند ادامه بدهد.",
      "meaningEN": "As long as the exam isn't passed, he can't continue."
     },
     {

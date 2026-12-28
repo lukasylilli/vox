@@ -156,12 +156,14 @@
      "id": "ex-5",
      "german": "Da ich krank bin, kann ich heute nicht kommen.",
      "meaningFA": "چون من بیمارم، امروز نمی‌توانم بیایم.",
+     "meaningFAFluessig": "چون مریضم، امروز نمی‌توانم بیایم.",
      "meaningEN": "Since I'm sick, I can't come today."
     },
     {
      "id": "ex-6",
      "german": "Wir feiern heute, weil unser Kollege Geburtstag hat.",
      "meaningFA": "ما امروز جشن می‌گیریم، چون تولد همکارمان است.",
+     "meaningFAFluessig": "امروز جشن داریم، چون تولد همکارمان است.",
      "meaningEN": "We're celebrating today because it's our colleague's birthday."
     }
    ],
@@ -423,12 +425,14 @@
      "id": "ex-4",
      "german": "Wir haben das Spiel gewonnen, obwohl wir schlecht gespielt haben.",
      "meaningFA": "ما بازی را بردیم، با اینکه بد بازی کردیم.",
+     "meaningFAFluessig": "با اینکه بد بازی کردیم، بازی را بردیم.",
      "meaningEN": "We won the game, even though we played badly."
     },
     {
      "id": "ex-5",
      "german": "Obwohl das Projekt schwierig war, haben wir es geschafft.",
      "meaningFA": "با اینکه پروژه سخت بود، موفق شدیم.",
+     "meaningFAFluessig": "پروژه سخت بود، ولی از پسش برآمدیم.",
      "meaningEN": "Although the project was difficult, we managed it."
     },
     {
@@ -636,6 +640,7 @@
      "id": "ex-1",
      "german": "Ich lerne jeden Tag, um die Prüfung zu bestehen.",
      "meaningFA": "من هر روز درس می‌خوانم تا امتحان را قبول شوم.",
+     "meaningFAFluessig": "هر روز درس می‌خوانم تا در امتحان قبول شوم.",
      "meaningEN": "I study every day in order to pass the exam.",
      "noteDE": "Gleiches Subjekt: 'um ... zu'.",
      "note": [
@@ -649,6 +654,7 @@
      "id": "ex-2",
      "german": "Sie erklärt es langsam, damit die Kinder es verstehen.",
      "meaningFA": "او آن را آهسته توضیح می‌دهد تا بچه‌ها بفهمند.",
+     "meaningFAFluessig": "آرام توضیح می‌دهد تا بچه‌ها بفهمند.",
      "meaningEN": "She explains it slowly so that the children understand.",
      "noteDE": "Unterschiedliches Subjekt: 'damit'.",
      "note": [
@@ -668,18 +674,21 @@
      "id": "ex-4",
      "german": "Er schreibt Notizen, damit er nichts vergisst.",
      "meaningFA": "او یادداشت می‌نویسد تا چیزی را فراموش نکند.",
+     "meaningFAFluessig": "یادداشت برمی‌دارد تا چیزی یادش نرود.",
      "meaningEN": "He writes notes so that he doesn't forget anything."
     },
     {
      "id": "ex-5",
      "german": "Wir öffnen das Fenster, um frische Luft hereinzulassen.",
      "meaningFA": "ما پنجره را باز می‌کنیم تا هوای تازه وارد شود.",
+     "meaningFAFluessig": "پنجره را باز می‌کنیم تا هوا عوض شود.",
      "meaningEN": "We open the window to let in fresh air."
     },
     {
      "id": "ex-6",
      "german": "Die Lehrerin wiederholt die Regel, damit alle sie verstehen.",
      "meaningFA": "معلم قانون را تکرار می‌کند تا همه آن را بفهمند.",
+     "meaningFAFluessig": "معلم قاعده را تکرار می‌کند تا همه بفهمند.",
      "meaningEN": "The teacher repeats the rule so that everyone understands it."
     }
    ],
@@ -880,36 +889,42 @@
      "id": "ex-1",
      "german": "Ich trinke gern Tee, während meine Schwester Kaffee bevorzugt.",
      "meaningFA": "من چای دوست دارم بنوشم، در حالی که خواهرم قهوه را ترجیح می‌دهد.",
+     "meaningFAFluessig": "من چای دوست دارم، ولی خواهرم قهوه را ترجیح می‌دهد.",
      "meaningEN": "I like drinking tea, while my sister prefers coffee."
     },
     {
      "id": "ex-2",
      "german": "Er arbeitet gern im Büro, wohingegen sie lieber von zu Hause arbeitet.",
      "meaningFA": "او دوست دارد در دفتر کار کند، در حالی که او ترجیح می‌دهد از خانه کار کند.",
+     "meaningFAFluessig": "این آقا دوست دارد در دفتر کار کند، ولی آن خانم کار در خانه را ترجیح می‌دهد.",
      "meaningEN": "He likes working in the office, whereas she prefers working from home."
     },
     {
      "id": "ex-3",
      "german": "Die Stadt ist laut, während das Dorf sehr ruhig ist.",
      "meaningFA": "شهر شلوغ است، در حالی که روستا خیلی آرام است.",
+     "meaningFAFluessig": "شهر پرسروصداست، ولی روستا خیلی آرام است.",
      "meaningEN": "The city is loud, while the village is very quiet."
     },
     {
      "id": "ex-4",
      "german": "Manche Leute mögen Sommer, während andere den Winter bevorzugen.",
      "meaningFA": "برخی افراد تابستان را دوست دارند، در حالی که برخی دیگر زمستان را ترجیح می‌دهند.",
+     "meaningFAFluessig": "بعضی‌ها تابستان را دوست دارند، بعضی‌ها زمستان را.",
      "meaningEN": "Some people like summer, while others prefer winter."
     },
     {
      "id": "ex-5",
      "german": "Sie ist sehr ordentlich, wohingegen ihr Bruder eher chaotisch ist.",
      "meaningFA": "او خیلی مرتب است، در حالی که برادرش تقریباً آشفته است.",
+     "meaningFAFluessig": "او خیلی مرتب است، ولی برادرش کمی شلخته است.",
      "meaningEN": "She is very tidy, whereas her brother is rather messy."
     },
     {
      "id": "ex-6",
      "german": "Wir bevorzugen Reisen mit dem Zug, während unsere Freunde lieber fliegen.",
      "meaningFA": "ما سفر با قطار را ترجیح می‌دهیم، در حالی که دوستانمان ترجیح می‌دهند پرواز کنند.",
+     "meaningFAFluessig": "ما سفر با قطار را ترجیح می‌دهیم، ولی دوستانمان هواپیما را.",
      "meaningEN": "We prefer traveling by train, while our friends prefer flying."
     }
    ],
@@ -1102,36 +1117,42 @@
      "id": "ex-1",
      "german": "Sie verbesserte ihr Deutsch, indem sie jeden Tag Podcasts hörte.",
      "meaningFA": "او آلمانی‌اش را بهبود داد، با گوش‌دادن روزانه به پادکست.",
+     "meaningFAFluessig": "او با گوش دادن هرروزه به پادکست آلمانی‌اش را بهتر کرد.",
      "meaningEN": "She improved her German by listening to podcasts every day."
     },
     {
      "id": "ex-2",
      "german": "Er verließ den Raum, ohne dass jemand es bemerkte.",
      "meaningFA": "او اتاق را ترک کرد، بدون اینکه کسی متوجه شود.",
+     "meaningFAFluessig": "از اتاق بیرون رفت، بدون اینکه کسی بفهمد.",
      "meaningEN": "He left the room without anyone noticing."
     },
     {
      "id": "ex-3",
      "german": "Wir sparten Zeit, indem wir die Aufgaben aufteilten.",
      "meaningFA": "ما وقت پس‌انداز کردیم، با تقسیم کارها.",
+     "meaningFAFluessig": "با تقسیم کارها در وقت صرفه‌جویی کردیم.",
      "meaningEN": "We saved time by dividing up the tasks."
     },
     {
      "id": "ex-4",
      "german": "Sie half uns, ohne dass wir sie darum gebeten hatten.",
      "meaningFA": "او به ما کمک کرد، بدون اینکه ما از او خواسته باشیم.",
+     "meaningFAFluessig": "بدون اینکه از او بخواهیم، کمکمان کرد.",
      "meaningEN": "She helped us without our having asked her to."
     },
     {
      "id": "ex-5",
      "german": "Er löste das Problem, indem er einen Experten fragte.",
      "meaningFA": "او مشکل را حل کرد، با پرسیدن از یک متخصص.",
+     "meaningFAFluessig": "با پرسیدن از یک متخصص مشکل را حل کرد.",
      "meaningEN": "He solved the problem by asking an expert."
     },
     {
      "id": "ex-6",
      "german": "Sie gingen weg, ohne dass sie sich verabschiedeten.",
      "meaningFA": "آن‌ها رفتند، بدون اینکه خداحافظی کنند.",
+     "meaningFAFluessig": "بدون خداحافظی رفتند.",
      "meaningEN": "They left without saying goodbye."
     }
    ],
@@ -1342,18 +1363,21 @@
      "id": "ex-4",
      "german": "Wenn wir früh genug losfahren, kommen wir pünktlich an.",
      "meaningFA": "اگر به‌اندازهٔ کافی زود حرکت کنیم، سر وقت می‌رسیم.",
+     "meaningFAFluessig": "اگر به‌موقع راه بیفتیم، سر وقت می‌رسیم.",
      "meaningEN": "If we leave early enough, we'll arrive on time."
     },
     {
      "id": "ex-5",
      "german": "Wenn das Wetter gut ist, machen wir einen Ausflug.",
      "meaningFA": "اگر هوا خوب باشد، یک گشت‌وگذار می‌رویم.",
+     "meaningFAFluessig": "اگر هوا خوب باشد، می‌رویم گردش.",
      "meaningEN": "If the weather is good, we'll go on an outing."
     },
     {
      "id": "ex-6",
      "german": "Wenn man regelmäßig übt, lernt man schneller.",
      "meaningFA": "اگر کسی به‌طور منظم تمرین کند، سریع‌تر یاد می‌گیرد.",
+     "meaningFAFluessig": "آدم اگر مرتب تمرین کند، زودتر یاد می‌گیرد.",
      "meaningEN": "If one practices regularly, one learns faster."
     }
    ],
@@ -1576,36 +1600,42 @@
      "id": "ex-1",
      "german": "Es regnete stark, sodass wir zu Hause blieben.",
      "meaningFA": "باران شدید می‌بارید، به‌طوری که ما خانه ماندیم.",
+     "meaningFAFluessig": "باران تندی می‌بارید، برای همین خانه ماندیم.",
      "meaningEN": "It was raining heavily, so we stayed home."
     },
     {
      "id": "ex-2",
      "german": "Er war so müde, dass er sofort einschlief.",
      "meaningFA": "او آنقدر خسته بود که فوراً به خواب رفت.",
+     "meaningFAFluessig": "آن‌قدر خسته بود که فوری خوابش برد.",
      "meaningEN": "He was so tired that he fell asleep immediately."
     },
     {
      "id": "ex-3",
      "german": "Die Prüfung war so schwer, dass viele Studenten durchgefallen sind.",
      "meaningFA": "امتحان آنقدر سخت بود که بسیاری از دانشجویان مردود شدند.",
+     "meaningFAFluessig": "امتحان آن‌قدر سخت بود که خیلی از دانشجوها رد شدند.",
      "meaningEN": "The exam was so difficult that many students failed."
     },
     {
      "id": "ex-4",
      "german": "Sie hat hart gearbeitet, sodass sie befördert wurde.",
      "meaningFA": "او سخت کار کرد، به‌طوری که ترفیع گرفت.",
+     "meaningFAFluessig": "سخت کار کرد و برای همین ترفیع گرفت.",
      "meaningEN": "She worked hard, so she got promoted."
     },
     {
      "id": "ex-5",
      "german": "Das Zimmer war so laut, dass ich nicht schlafen konnte.",
      "meaningFA": "اتاق آنقدر پرسروصدا بود که نتوانستم بخوابم.",
+     "meaningFAFluessig": "اتاق آن‌قدر سروصدا داشت که نتوانستم بخوابم.",
      "meaningEN": "The room was so loud that I couldn't sleep."
     },
     {
      "id": "ex-6",
      "german": "Wir hatten wenig Zeit, sodass wir das Meeting verkürzten.",
      "meaningFA": "ما وقت کمی داشتیم، به‌طوری که جلسه را کوتاه کردیم.",
+     "meaningFAFluessig": "وقتمان کم بود، برای همین جلسه را کوتاه کردیم.",
      "meaningEN": "We had little time, so we shortened the meeting."
     }
    ],

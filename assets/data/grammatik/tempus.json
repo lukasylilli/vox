@@ -227,6 +227,7 @@
      "id": "ex-3",
      "german": "Hast du das Paket schon bekommen?",
      "meaningFA": "بسته را تا حالا دریافت کردی؟",
+     "meaningFAFluessig": "بسته به دستت رسید؟",
      "meaningEN": "Have you already received the package?"
     },
     {
@@ -251,12 +252,14 @@
      "id": "ex-5",
      "german": "Ihr habt die Prüfung gut bestanden.",
      "meaningFA": "شما امتحان را خوب قبول شدید.",
+     "meaningFAFluessig": "شما با نمره‌ی خوب در امتحان قبول شدید.",
      "meaningEN": "You (pl.) passed the exam well."
     },
     {
      "id": "ex-6",
      "german": "Die Firma hat neue Mitarbeiter eingestellt.",
      "meaningFA": "شرکت کارمندان جدید استخدام کرد.",
+     "meaningFAFluessig": "شرکت چند کارمند تازه گرفته است.",
      "meaningEN": "The company hired new employees."
     }
    ],
@@ -473,6 +476,7 @@
      "id": "ex-2",
      "german": "Wir hatten letztes Jahr wenig Zeit.",
      "meaningFA": "ما سال گذشته وقت کمی داشتیم.",
+     "meaningFAFluessig": "پارسال کم وقت داشتیم.",
      "meaningEN": "We had little time last year."
     },
     {
@@ -1159,36 +1163,42 @@
      "id": "ex-1",
      "german": "Nachdem er gegessen hatte, ging er spazieren.",
      "meaningFA": "بعد از اینکه غذا خورده بود، رفت پیاده‌روی.",
+     "meaningFAFluessig": "بعد از اینکه غذا خورد، رفت قدم بزند.",
      "meaningEN": "After he had eaten, he went for a walk."
     },
     {
      "id": "ex-2",
      "german": "Wir waren schon angekommen, als es zu regnen begann.",
      "meaningFA": "ما قبلاً رسیده بودیم که باران شروع شد.",
+     "meaningFAFluessig": "وقتی باران گرفت، ما دیگر رسیده بودیم.",
      "meaningEN": "We had already arrived when it started to rain."
     },
     {
      "id": "ex-3",
      "german": "Sie hatte den Brief nicht gelesen, bevor sie antwortete.",
      "meaningFA": "او نامه را نخوانده بود قبل از اینکه جواب بدهد.",
+     "meaningFAFluessig": "قبل از جواب دادن، نامه را نخوانده بود.",
      "meaningEN": "She had not read the letter before she replied."
     },
     {
      "id": "ex-4",
      "german": "Ich hatte meine Schlüssel vergessen und musste zurückgehen.",
      "meaningFA": "من کلیدهایم را فراموش کرده بودم و مجبور شدم برگردم.",
+     "meaningFAFluessig": "کلیدهایم را جا گذاشته بودم و مجبور شدم برگردم.",
      "meaningEN": "I had forgotten my keys and had to go back."
     },
     {
      "id": "ex-5",
      "german": "Ihr wart schon eingeschlafen, als wir nach Hause kamen.",
      "meaningFA": "شما قبلاً خوابتان برده بود که ما به خانه رسیدیم.",
+     "meaningFAFluessig": "وقتی به خانه رسیدیم، شما خوابتان برده بود.",
      "meaningEN": "You (pl.) had already fallen asleep when we came home."
     },
     {
      "id": "ex-6",
      "german": "Die Firma hatte das Projekt beendet, bevor das Budget endete.",
      "meaningFA": "شرکت پروژه را تمام کرده بود قبل از اینکه بودجه تمام شود.",
+     "meaningFAFluessig": "شرکت قبل از تمام شدن بودجه، پروژه را تمام کرده بود.",
      "meaningEN": "The company had finished the project before the budget ran out."
     }
    ],
@@ -1410,30 +1420,35 @@
      "id": "ex-1",
      "german": "Ich werde nächstes Jahr nach Kanada reisen.",
      "meaningFA": "من سال آینده به کانادا سفر خواهم کرد.",
+     "meaningFAFluessig": "سال آینده به کانادا سفر می‌کنم.",
      "meaningEN": "I will travel to Canada next year."
     },
     {
      "id": "ex-2",
      "german": "Sie wird die Prüfung sicher bestehen.",
      "meaningFA": "او مطمئناً امتحان را قبول خواهد شد.",
+     "meaningFAFluessig": "او حتماً در امتحان قبول می‌شود.",
      "meaningEN": "She will surely pass the exam."
     },
     {
      "id": "ex-3",
      "german": "Wir werden das Haus bis Sommer renovieren.",
      "meaningFA": "ما خانه را تا تابستان بازسازی خواهیم کرد.",
+     "meaningFAFluessig": "خانه را تا تابستان بازسازی می‌کنیم.",
      "meaningEN": "We will renovate the house by summer."
     },
     {
      "id": "ex-4",
      "german": "Wirst du morgen Zeit haben?",
      "meaningFA": "فردا وقت خواهی داشت؟",
+     "meaningFAFluessig": "فردا وقت داری؟",
      "meaningEN": "Will you have time tomorrow?"
     },
     {
      "id": "ex-5",
      "german": "Er wird wohl schon zu Hause sein.",
      "meaningFA": "او احتمالاً الان خانه است.",
+     "meaningFAFluessig": "لابد دیگر رسیده خانه.",
      "meaningEN": "He is probably already home.",
      "noteDE": "Vermutung über die Gegenwart.",
      "note": [
@@ -1447,6 +1462,7 @@
      "id": "ex-6",
      "german": "Die Preise werden im Herbst steigen.",
      "meaningFA": "قیمت‌ها در پاییز افزایش خواهند یافت.",
+     "meaningFAFluessig": "قیمت‌ها پاییز بالا می‌رود.",
      "meaningEN": "Prices will rise in autumn."
     }
    ],
@@ -1652,12 +1668,14 @@
      "id": "ex-1",
      "german": "Bis nächsten Monat werden wir das Projekt beendet haben.",
      "meaningFA": "تا ماه بعد ما پروژه را تمام کرده خواهیم بود.",
+     "meaningFAFluessig": "تا ماه بعد پروژه را تمام کرده‌ایم.",
      "meaningEN": "By next month, we will have finished the project."
     },
     {
      "id": "ex-2",
      "german": "Sie wird wohl schon angekommen sein.",
      "meaningFA": "او احتمالاً قبلاً رسیده بوده است.",
+     "meaningFAFluessig": "لابد دیگر رسیده است.",
      "meaningEN": "She has probably already arrived.",
      "noteDE": "Vermutung über die Vergangenheit.",
      "note": [
@@ -1671,24 +1689,28 @@
      "id": "ex-3",
      "german": "Er wird das Buch bis morgen gelesen haben.",
      "meaningFA": "او کتاب را تا فردا خوانده خواهد بود.",
+     "meaningFAFluessig": "تا فردا کتاب را خوانده است.",
      "meaningEN": "He will have read the book by tomorrow."
     },
     {
      "id": "ex-4",
      "german": "Werdet ihr die Prüfung bis dann bestanden haben?",
      "meaningFA": "شما تا آن‌موقع امتحان را قبول شده خواهید بود؟",
+     "meaningFAFluessig": "تا آن موقع در امتحان قبول شده‌اید؟",
      "meaningEN": "Will you (pl.) have passed the exam by then?"
     },
     {
      "id": "ex-5",
      "german": "Wir werden umgezogen sein, bevor der Winter beginnt.",
      "meaningFA": "ما اسباب‌کشی کرده خواهیم بود قبل از شروع زمستان.",
+     "meaningFAFluessig": "قبل از شروع زمستان اسباب‌کشی کرده‌ایم.",
      "meaningEN": "We will have moved before winter begins."
     },
     {
      "id": "ex-6",
      "german": "Die Firma wird bis Jahresende expandiert haben.",
      "meaningFA": "شرکت تا پایان سال گسترش یافته خواهد بود.",
+     "meaningFAFluessig": "تا آخر سال شرکت بزرگ‌تر شده است.",
      "meaningEN": "The company will have expanded by the end of the year."
     }
    ],

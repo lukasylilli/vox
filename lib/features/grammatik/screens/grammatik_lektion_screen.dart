@@ -236,12 +236,26 @@ class _ExampleTile extends StatelessWidget {
                 style: theme.textTheme.bodyLarge?.copyWith(
                   fontWeight: FontWeight.w600, height: 1.5)),
             const SizedBox(height: 2),
-            Text(
-              deutschImText(
-                  AppL10n.meaning(context, fa: e.meaningFa, en: e.meaningEn)),
-              style: theme.textTheme.bodySmall
-                  ?.copyWith(color: cs.onSurfaceVariant),
-            ),
+            if (AppL10n.isFa(context) && e.meaningFaFluessig != null) ...[
+              for (final (key, text) in [
+                ('bsp_woertlich', e.meaningFa),
+                ('bsp_fluessig', e.meaningFaFluessig!),
+              ]) ...[
+                const SizedBox(height: AppSizes.sm),
+                Text(AppL10n.t(context, key),
+                    style: theme.textTheme.labelMedium?.copyWith(
+                        color: cs.onSurface, fontWeight: FontWeight.w700)),
+                Text(deutschImText(text),
+                    style: theme.textTheme.bodySmall
+                        ?.copyWith(color: cs.onSurfaceVariant)),
+              ],
+            ] else
+              Text(
+                deutschImText(
+                    AppL10n.meaning(context, fa: e.meaningFa, en: e.meaningEn)),
+                style: theme.textTheme.bodySmall
+                    ?.copyWith(color: cs.onSurfaceVariant),
+              ),
             ErklaerungTeile(e.note, inKarte: true),
           ],
         ),

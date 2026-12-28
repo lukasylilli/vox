@@ -125,6 +125,20 @@ void main() {
     }
   });
 
+  test('flüssige Übersetzung: eigene Zeile, Übungen nehmen sie', () {
+    final alle = [for (final l in lektionen.values) ...l.examples];
+    final beide = alle.where((e) => e.meaningFaFluessig != null).toList();
+    expect(beide.length, greaterThanOrEqualTo(264));
+    for (final e in beide) {
+      expect(e.meaningFaFluessig!.trim(), isNotEmpty, reason: e.german);
+      expect(e.meaningFaFluessig, isNot(e.meaningFa), reason: e.german);
+      expect(e.uebungFa, e.meaningFaFluessig);
+    }
+    for (final e in alle.where((e) => e.meaningFaFluessig == null)) {
+      expect(e.uebungFa, e.meaningFa);
+    }
+  });
+
   // Jede Lektion wirklich zeichnen — in beiden Sprachen. Genau hier stürzte
   // vorher „verb-sein" ab. Die Fläche ist sehr hoch, damit die Liste ALLE
   // Tabellen und Beispiele baut (ListView baut sonst nur Sichtbares).
@@ -159,6 +173,16 @@ void main() {
         expect(find.text(lek.titleDe), findsWidgets, reason: lek.slug);
         expect(find.byType(DataTable), findsNWidgets(lek.tables.length),
             reason: '${lek.slug}: jede Tabelle wird gezeichnet');
+        // Alte wörtliche Übersetzung bleibt, die flüssige steht mit eigenem
+        // Titel darunter (Lukas 2026-12-28); nur auf Persisch.
+        final beide = [
+          for (final e in lek.examples)
+            if (e.meaningFaFluessig != null) e,
+        ];
+        final n = sprache == 'fa' ? beide.length : 0;
+        expect(find.text('ترجمه واژه‌به‌واژه'), findsNWidgets(n),
+            reason: lek.slug);
+        expect(find.text('ترجمه روان'), findsNWidgets(n), reason: lek.slug);
         final quelle = uebungen[lek.slug]?.length ?? 0;
         expect(quelle, greaterThan(0), reason: '${lek.slug}: keine Übungen');
         // G7c: + je Beispielsatz eine erzeugte Übung

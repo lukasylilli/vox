@@ -152,7 +152,7 @@ abstract final class BeispielUebungen {
           erklaerung: b.note,
           ausBeispiel: true,
           beispielDe: b.german,
-          beispielFa: b.meaningFa,
+          beispielFa: b.uebungFa,
           beispielEn: b.meaningEn,
           satz: satz,
           optionen: optionen,
@@ -179,7 +179,7 @@ abstract final class BeispielUebungen {
           satz: b.german,
           optionen: [for (final o in optionen) o.german],
           optionenFa: art == UebungsArt.bedeutung
-              ? [for (final o in optionen) o.meaningFa]
+              ? [for (final o in optionen) o.uebungFa]
               : const [],
           optionenEn: art == UebungsArt.bedeutung
               ? [for (final o in optionen) o.meaningEn]
@@ -193,7 +193,7 @@ abstract final class BeispielUebungen {
           satz: b.german,
           optionen: const [richtig, falsch],
           loesung: stimmt ? richtig : falsch,
-          bedeutungFa: gezeigt.meaningFa,
+          bedeutungFa: gezeigt.uebungFa,
           bedeutungEn: gezeigt.meaningEn,
         );
       case UebungsArt.matching:
@@ -204,7 +204,7 @@ abstract final class BeispielUebungen {
             UebungsPaar(
               links: x.german,
               rechts: x.german,
-              rechtsFa: x.meaningFa,
+              rechtsFa: x.uebungFa,
               rechtsEn: x.meaningEn,
             ),
         ];
@@ -259,14 +259,14 @@ abstract final class BeispielUebungen {
       _voll(a) &&
       _voll(b) &&
       a.german.trim() != b.german.trim() &&
-      a.meaningFa.trim() != b.meaningFa.trim() &&
+      a.uebungFa.trim() != b.uebungFa.trim() &&
       a.meaningEn.trim() != b.meaningEn.trim();
 
   /// Ganze Mustertexte (mehrere Absätze) sind zum Lesen da, nie eine Übung.
   static bool _voll(GrammatikExample e) =>
       !e.german.contains('\n') &&
       e.german.trim().isNotEmpty &&
-      e.meaningFa.trim().isNotEmpty &&
+      e.uebungFa.trim().isNotEmpty &&
       e.meaningEn.trim().isNotEmpty;
 
   /// Beispiele, die untereinander paarweise unterscheidbar sind (gierig).

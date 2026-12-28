@@ -160,6 +160,7 @@
      "id": "ex-2",
      "german": "Kommst du heute Abend mit?",
      "meaningFA": "امشب همراه می‌آیی؟",
+     "meaningFAFluessig": "امشب تو هم می‌آیی؟",
      "meaningEN": "Are you coming along tonight?",
      "noteDE": "Ja/Nein-Frage: Verb an Position 1.",
      "note": [
@@ -185,6 +186,7 @@
      "id": "ex-5",
      "german": "Die Sonne scheint heute sehr stark.",
      "meaningFA": "خورشید امروز خیلی قوی می‌تابد.",
+     "meaningFAFluessig": "امروز آفتاب خیلی تند است.",
      "meaningEN": "The sun is shining very strongly today."
     },
     {
@@ -442,12 +444,14 @@
      "id": "ex-1",
      "german": "Ich koche und mein Mann deckt den Tisch.",
      "meaningFA": "من آشپزی می‌کنم و همسرم میز را می‌چیند.",
+     "meaningFAFluessig": "من غذا می‌پزم و شوهرم میز را می‌چیند.",
      "meaningEN": "I cook and my husband sets the table."
     },
     {
      "id": "ex-2",
      "german": "Wir bleiben zu Hause, denn es regnet stark.",
      "meaningFA": "ما خانه می‌مانیم، چون باران شدید می‌بارد.",
+     "meaningFAFluessig": "خانه می‌مانیم، چون باران تندی می‌بارد.",
      "meaningEN": "We're staying home, because it's raining heavily."
     },
     {
@@ -466,12 +470,14 @@
      "id": "ex-5",
      "german": "Er trinkt keinen Alkohol, sondern nur Wasser.",
      "meaningFA": "او الکل نمی‌نوشد، بلکه فقط آب می‌نوشد.",
+     "meaningFAFluessig": "او الکل نمی‌خورد، فقط آب می‌خورد.",
      "meaningEN": "He doesn't drink alcohol, but only water."
     },
     {
      "id": "ex-6",
      "german": "Wir gehen spazieren, und die Kinder spielen im Park.",
      "meaningFA": "ما پیاده‌روی می‌کنیم و بچه‌ها در پارک بازی می‌کنند.",
+     "meaningFAFluessig": "ما قدم می‌زنیم و بچه‌ها در پارک بازی می‌کنند.",
      "meaningEN": "We're going for a walk, and the children are playing in the park."
     }
    ],
@@ -722,36 +728,42 @@
      "id": "ex-1",
      "german": "Es regnet stark, deshalb bleiben wir zu Hause.",
      "meaningFA": "باران شدید می‌بارد، به همین دلیل ما خانه می‌مانیم.",
+     "meaningFAFluessig": "باران تندی می‌بارد، برای همین خانه می‌مانیم.",
      "meaningEN": "It's raining heavily, so we're staying home."
     },
     {
      "id": "ex-2",
      "german": "Sie ist krank, trotzdem geht sie zur Arbeit.",
      "meaningFA": "او بیمار است، با این حال به سر کار می‌رود.",
+     "meaningFAFluessig": "مریض است، ولی باز هم سر کار می‌رود.",
      "meaningEN": "She is sick, nevertheless she goes to work."
     },
     {
      "id": "ex-3",
      "german": "Wir haben eingekauft, außerdem haben wir gekocht.",
      "meaningFA": "ما خرید کردیم، علاوه بر این آشپزی هم کردیم.",
+     "meaningFAFluessig": "خرید کردیم، تازه آشپزی هم کردیم.",
      "meaningEN": "We went shopping, and besides that, we also cooked."
     },
     {
      "id": "ex-4",
      "german": "Er hat gelernt, dann hat er die Prüfung bestanden.",
      "meaningFA": "او درس خواند، سپس امتحان را قبول شد.",
+     "meaningFAFluessig": "درس خواند و بعد در امتحان قبول شد.",
      "meaningEN": "He studied, then he passed the exam."
     },
     {
      "id": "ex-5",
      "german": "Der Zug fällt aus, also nehmen wir den Bus.",
      "meaningFA": "قطار کنسل شده، پس ما اتوبوس سوار می‌شویم.",
+     "meaningFAFluessig": "قطار لغو شده، پس با اتوبوس می‌رویم.",
      "meaningEN": "The train is cancelled, so we're taking the bus."
     },
     {
      "id": "ex-6",
      "german": "Wir hatten wenig Zeit, dennoch haben wir alles geschafft.",
      "meaningFA": "وقت کمی داشتیم، با این وجود همه‌چیز را انجام دادیم.",
+     "meaningFAFluessig": "وقتمان کم بود، ولی به همه‌ی کارها رسیدیم.",
      "meaningEN": "We had little time, yet we managed everything."
     }
    ],
@@ -977,6 +989,7 @@
      "id": "ex-1",
      "german": "Wir fahren morgen wegen der Ferien mit dem Zug nach Berlin.",
      "meaningFA": "ما فردا به دلیل تعطیلات با قطار به برلین می‌رویم.",
+     "meaningFAFluessig": "فردا برای تعطیلات با قطار به برلین می‌رویم.",
      "meaningEN": "We're traveling to Berlin by train tomorrow because of the holidays.",
      "noteDE": "morgen(te) - wegen der Ferien(ka) - mit dem Zug(mo) - nach Berlin(lo).",
      "note": [
@@ -1010,30 +1023,35 @@
      "id": "ex-2",
      "german": "Sie arbeitet heute wegen der Deadline sehr konzentriert im Büro.",
      "meaningFA": "او امروز به دلیل مهلت تحویل بسیار متمرکز در دفتر کار می‌کند.",
+     "meaningFAFluessig": "امروز چون باید کار را زود تحویل بدهد، با تمرکز زیاد در دفتر کار می‌کند.",
      "meaningEN": "She's working very focused in the office today because of the deadline."
     },
     {
      "id": "ex-3",
      "german": "Er kommt später aus Zeitgründen nicht ins Meeting.",
      "meaningFA": "او بعداً به دلایل وقتی به جلسه نمی‌آید.",
+     "meaningFAFluessig": "او بعداً به جلسه نمی‌آید، چون وقت ندارد.",
      "meaningEN": "He won't come to the meeting later due to time constraints."
     },
     {
      "id": "ex-4",
      "german": "Wir treffen uns nächste Woche schnell im Café.",
      "meaningFA": "ما هفتهٔ آینده سریع در کافه همدیگر را می‌بینیم.",
+     "meaningFAFluessig": "هفته‌ی بعد یک سر در کافه همدیگر را می‌بینیم.",
      "meaningEN": "We're meeting quickly at the café next week."
     },
     {
      "id": "ex-5",
      "german": "Ich gehe abends wegen der Ruhe gern spazieren.",
      "meaningFA": "من عصرها به دلیل آرامش دوست دارم پیاده‌روی کنم.",
+     "meaningFAFluessig": "دوست دارم شب‌ها قدم بزنم، چون آرام است.",
      "meaningEN": "I like to go for walks in the evenings for the peace and quiet."
     },
     {
      "id": "ex-6",
      "german": "Sie fliegt im Sommer aus beruflichen Gründen nach Tokio.",
      "meaningFA": "او تابستان به دلایل کاری به توکیو پرواز می‌کند.",
+     "meaningFAFluessig": "او تابستان برای کار به توکیو می‌رود.",
      "meaningEN": "She's flying to Tokyo in the summer for professional reasons."
     }
    ],
@@ -1286,6 +1304,7 @@
      "id": "ex-3",
      "german": "Sie glaubt, dass er die Wahrheit sagt.",
      "meaningFA": "او فکر می‌کند که او حقیقت را می‌گوید.",
+     "meaningFAFluessig": "او باور دارد که آن مرد راست می‌گوید.",
      "meaningEN": "She believes that he's telling the truth."
     },
     {
@@ -1298,12 +1317,14 @@
      "id": "ex-5",
      "german": "Obwohl es regnet, gehen wir spazieren.",
      "meaningFA": "با اینکه باران می‌بارد، ما پیاده‌روی می‌کنیم.",
+     "meaningFAFluessig": "با اینکه باران می‌آید، می‌رویم قدم بزنیم.",
      "meaningEN": "Although it's raining, we're going for a walk."
     },
     {
      "id": "ex-6",
      "german": "Ich weiß nicht, ob er heute kommt.",
      "meaningFA": "نمی‌دانم آیا او امروز می‌آید.",
+     "meaningFAFluessig": "نمی‌دانم امروز می‌آید یا نه.",
      "meaningEN": "I don't know if he's coming today."
     }
    ],

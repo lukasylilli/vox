@@ -160,3 +160,4 @@
 - `temp/niveautest-pruefung` (2026-12-27 gemergt: Niveau-Tests nur in Prüfungen, mit Schlagwörtern)
 - `temp/grammatik-b1-b2` (2026-12-28 gemergt: Stufe 5, Runde 3)
 - `temp/grammatik-b2-c2` (2026-12-28 gemergt: Stufe 5, Runde 4)
+- `temp/uebersetzung-fluessig` (2026-12-28 gemergt: flüssige Übersetzung alter Beispiele)
