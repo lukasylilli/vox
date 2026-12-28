@@ -39,7 +39,7 @@ desselben Katalogs** (Referenz, keine Kopie — wie bei `words`).
 │      Eintrag-Tap:  route gesetzt → push(route) · sonst → „به‌زودی"-Snackbar
 │
 ├─ /grammatik/thema/:topicId      GrammarTopicScreen (generisch, Phase 15)
-│      live: passiv · kasus (zu-dass, tempusformen ⇒ Umleitung zur Lektion)
+│      live: kasus (passiv, zu-dass, tempusformen ⇒ Umleitung zur Lektion)
 │
 ├─ /grammatik/lektion/:slug       [Stufe G2] GrammatikLektionScreen (parametrisch)
 │      rendert Content-JSON: explanationBlocks + examples + tables + related
@@ -123,87 +123,87 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 4 | `regelmaessige-verben` | Regelmäßige Verben | افعال باقاعده | A1 | verben | praedikat | LIVE → `/grammatik/lektion/regelmaessige-verben` |
 | 5 | `trennbare-verben` | Trennbare Verben | افعال جداشدنی | A1 | verben | praedikat | LIVE → `/grammatik/lektion/trennbare-verben` |
 | 6 | `modalverben` | Modalverben: Ich kann gut schwimmen | افعال وجهی | A1 | verben | praedikat | LIVE → `/grammatik/lektion/modalverben` |
-| 7 | `imperativ` | Der Imperativ | حالت امری | A1·A2 | verben | praedikat | LIVE → `/grammatik/lektion/imperativ` |
-| 8 | `perfekt` | Das Perfekt | زمان Perfekt (گذشتهٔ نقلی) | A1·A2 | tempus | praedikat | LIVE → `/grammatik/lektion/perfekt` |
-| 9 | `nominativergaenzung` | Die Nominativergänzung | متمم Nominativ | A1·A2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/nominativergaenzung` |
+| 7 | `imperativ` | Der Imperativ | حالت امری | A1 | verben | praedikat | LIVE → `/grammatik/lektion/imperativ` |
+| 8 | `perfekt` | Das Perfekt | زمان Perfekt (گذشتهٔ نقلی) | A1 | tempus | praedikat | LIVE → `/grammatik/lektion/perfekt` |
+| 9 | `nominativergaenzung` | Die Nominativergänzung | متمم Nominativ | A1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/nominativergaenzung` |
 | 10 | `akkusativergaenzung` | Die Akkusativergänzung | متمم Akkusativ | A1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/akkusativergaenzung` |
 | 11 | `genusbestimmung` | Genusbestimmung | تشخیص جنسیت دستوری اسم | A1 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/genusbestimmung` |
-| 12 | `pluralbildung` | Die Pluralbildung | ساخت شکل جمع اسم | A1·A2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/pluralbildung` |
+| 12 | `pluralbildung` | Die Pluralbildung | ساخت شکل جمع اسم | A1 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/pluralbildung` |
 | 13 | `bestimmter-unbestimmter-artikel` | Bestimmter und unbestimmter Artikel | آرتیکل معین و نامعین | A1 | artikel | nominalgruppe | LIVE → `/grammatik/lektion/bestimmter-unbestimmter-artikel` |
-| 14 | `possessivartikel` | Der Possessivartikel | آرتیکل ملکی | A1·A2 | artikel | nominalgruppe | LIVE → `/grammatik/lektion/possessivartikel` |
-| 15 | `zahlwoerter` | Zahlwörter | اعداد | A1·A2 | adjektive | attribute | LIVE → `/grammatik/lektion/zahlwoerter` |
-| 16 | `lokaladverbien` | Lokaladverbien | قید مکان | A1·A2 | adverbien | angaben | LIVE → `/grammatik/lektion/lokaladverbien` |
-| 17 | `temporaladverbien` | Temporaladverbien | قید زمان | A1·A2 | adverbien | angaben | LIVE → `/grammatik/lektion/temporaladverbien` |
+| 14 | `possessivartikel` | Der Possessivartikel | آرتیکل ملکی | A1 | artikel | nominalgruppe | LIVE → `/grammatik/lektion/possessivartikel` |
+| 15 | `zahlwoerter` | Zahlwörter | اعداد | A1 | adjektive | attribute | LIVE → `/grammatik/lektion/zahlwoerter` |
+| 16 | `lokaladverbien` | Lokaladverbien | قید مکان | A1 | adverbien | angaben | LIVE → `/grammatik/lektion/lokaladverbien` |
+| 17 | `temporaladverbien` | Temporaladverbien | قید زمان | A1 | adverbien | angaben | LIVE → `/grammatik/lektion/temporaladverbien` |
 | 18 | `personalpronomen` | Personalpronomen | ضمیر شخصی | A1 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/personalpronomen` |
-| 19 | `praepositionen-akkusativ` | Präpositionen mit Akkusativ | حرف‌اضافه با Akkusativ | A1·A2 | praepositionen | angaben | LIVE → `/grammatik/lektion/praepositionen-akkusativ` |
-| 20 | `praepositionen-dativ` | Präpositionen mit Dativ | حرف‌اضافه با Dativ | A1·A2 | praepositionen | angaben | LIVE → `/grammatik/lektion/praepositionen-dativ` |
-| 21 | `fragewoerter` | Fragewörter | کلمات پرسشی | A1·A2 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/fragewoerter` |
-| 22 | `die-vier-faelle` | Die vier Fälle (Kasus) | چهار حالت دستوری (Kasus) | A1·A2·B1 | satzlehre | ergaenzungen | LIVE → `/grammatik/thema/kasus` |
-| 23 | `negation-verneinung` | Negation (Verneinung) | نفی (Verneinung) | A1·A2 | satzlehre | angaben | LIVE → `/grammatik/lektion/negation-verneinung` |
-| 24 | `satzarten` | Satzarten | انواع جمله | A1·A2 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/satzarten` |
+| 19 | `praepositionen-akkusativ` | Präpositionen mit Akkusativ | حرف‌اضافه با Akkusativ | A1 | praepositionen | angaben | LIVE → `/grammatik/lektion/praepositionen-akkusativ` |
+| 20 | `praepositionen-dativ` | Präpositionen mit Dativ | حرف‌اضافه با Dativ | A1 | praepositionen | angaben | LIVE → `/grammatik/lektion/praepositionen-dativ` |
+| 21 | `fragewoerter` | Fragewörter | کلمات پرسشی | A1 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/fragewoerter` |
+| 22 | `die-vier-faelle` | Die vier Fälle (Kasus) | چهار حالت دستوری (Kasus) | A2 | satzlehre | ergaenzungen | LIVE → `/grammatik/thema/kasus` |
+| 23 | `negation-verneinung` | Negation (Verneinung) | نفی (Verneinung) | A1 | satzlehre | angaben | LIVE → `/grammatik/lektion/negation-verneinung` |
+| 24 | `satzarten` | Satzarten | انواع جمله | A1 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/satzarten` |
 | 25 | `unregelmaessige-verben` | Unregelmäßige Verben: die drei Stammformen | افعال بی‌قاعده: سه شکل اصلی | A2 | verben | praedikat | LIVE → `/grammatik/lektion/unregelmaessige-verben` |
 | 26 | `reflexive-verben` | Reflexive Verben | افعال انعکاسی | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexive-verben` |
-| 27 | `praeteritum` | Das Präteritum | زمان Präteritum (گذشتهٔ ساده) | A2·B1 | tempus | praedikat | LIVE → `/grammatik/lektion/praeteritum` |
-| 28 | `hoeflichkeit-konjunktiv` | Höflichkeit mit Konjunktiv II | مؤدبانه‌گویی با کونیونکتیو II | A2·B1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/hoeflichkeit-konjunktiv` |
+| 27 | `praeteritum` | Das Präteritum | زمان Präteritum (گذشتهٔ ساده) | A2 | tempus | praedikat | LIVE → `/grammatik/lektion/praeteritum` |
+| 28 | `hoeflichkeit-konjunktiv` | Höflichkeit mit Konjunktiv II | مؤدبانه‌گویی با کونیونکتیو II | A2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/hoeflichkeit-konjunktiv` |
 | 29 | `dativergaenzung` | Die Dativergänzung | متمم Dativ | A2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativergaenzung` |
 | 30 | `dativ-akkusativ-ergaenzung` | Dativ- und Akkusativergänzung | متمم دوگانهٔ Dativ و Akkusativ | A2 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/dativ-akkusativ-ergaenzung` |
-| 31 | `dass-saetze` | Dass-Sätze | جملات متممی با «dass» | A2·B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/dass-saetze` |
-| 32 | `indirekte-fragesaetze` | Indirekte Fragesätze | سؤالات غیرمستقیم | A2·B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/indirekte-fragesaetze` |
-| 33 | `komposita` | Komposita | اسم‌های مرکب | A2·B1 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/komposita` |
-| 34 | `nullartikel` | Der Nullartikel | بدون آرتیکل (Nullartikel) | A2·B1 | artikel | nominalgruppe | LIVE → `/grammatik/lektion/nullartikel` |
-| 35 | `demonstrativartikel` | Der Demonstrativartikel | آرتیکل اشاره | A2·B1 | artikel | nominalgruppe | LIVE → `/grammatik/lektion/demonstrativartikel` |
-| 36 | `indefinitartikel` | Der Indefinitartikel | آرتیکل نامعین کمّی | A2·B1 | artikel | nominalgruppe | LIVE → `/grammatik/lektion/indefinitartikel` |
-| 37 | `interrogativartikel` | Der Interrogativartikel | آرتیکل پرسشی | A2·B1 | artikel | nominalgruppe | LIVE → `/grammatik/lektion/interrogativartikel` |
-| 38 | `adjektivdeklination` | Die Adjektivdeklination | صرف صفت (Adjektivdeklination) | A2·B1·B2 | adjektive | attribute | LIVE → `/grammatik/lektion/adjektivdeklination` |
-| 39 | `komparativ-superlativ` | Komparativ und Superlativ | صفت تفضیلی و عالی | A2·B1 | adjektive | attribute | LIVE → `/grammatik/lektion/komparativ-superlativ` |
-| 40 | `modaladverbien` | Modaladverbien | قید حالت/کیفیت | A2·B1 | adverbien | angaben | LIVE → `/grammatik/lektion/modaladverbien` |
-| 41 | `indefinitpronomen` | Indefinitpronomen | ضمیر نامعین | A2·B1 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/indefinitpronomen` |
+| 31 | `dass-saetze` | Dass-Sätze | جملات متممی با «dass» | A2 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/dass-saetze` |
+| 32 | `indirekte-fragesaetze` | Indirekte Fragesätze | سؤالات غیرمستقیم | A2 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/indirekte-fragesaetze` |
+| 33 | `komposita` | Komposita | اسم‌های مرکب | A2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/komposita` |
+| 34 | `nullartikel` | Der Nullartikel | بدون آرتیکل (Nullartikel) | A2 | artikel | nominalgruppe | LIVE → `/grammatik/lektion/nullartikel` |
+| 35 | `demonstrativartikel` | Der Demonstrativartikel | آرتیکل اشاره | A2 | artikel | nominalgruppe | LIVE → `/grammatik/lektion/demonstrativartikel` |
+| 36 | `indefinitartikel` | Der Indefinitartikel | آرتیکل نامعین کمّی | A2 | artikel | nominalgruppe | LIVE → `/grammatik/lektion/indefinitartikel` |
+| 37 | `interrogativartikel` | Der Interrogativartikel | آرتیکل پرسشی | A2 | artikel | nominalgruppe | LIVE → `/grammatik/lektion/interrogativartikel` |
+| 38 | `adjektivdeklination` | Die Adjektivdeklination | صرف صفت (Adjektivdeklination) | B1 | adjektive | attribute | LIVE → `/grammatik/lektion/adjektivdeklination` |
+| 39 | `komparativ-superlativ` | Komparativ und Superlativ | صفت تفضیلی و عالی | A2 | adjektive | attribute | LIVE → `/grammatik/lektion/komparativ-superlativ` |
+| 40 | `modaladverbien` | Modaladverbien | قید حالت/کیفیت | A2 | adverbien | angaben | LIVE → `/grammatik/lektion/modaladverbien` |
+| 41 | `indefinitpronomen` | Indefinitpronomen | ضمیر نامعین | A2 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/indefinitpronomen` |
 | 42 | `wechselpraepositionen` | Wechselpräpositionen: in die Küche – in der Küche | حرف‌های اضافه‌ی دوحالته | A2 | praepositionen | angaben | LIVE → `/grammatik/lektion/wechselpraepositionen` |
-| 43 | `lokale-temporale-praepositionen` | Lokale und temporale Präpositionen | حرف‌اضافهٔ مکانی و زمانی | A2·B1 | praepositionen | angaben | LIVE → `/grammatik/lektion/lokale-temporale-praepositionen` |
-| 44 | `konjunktionen` | Konjunktionen (koordinierend) | حروف ربط هم‌پایه‌ساز | A2·B1 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/konjunktionen` |
-| 45 | `nebensaetze-einfuehrung` | Einführung in Nebensätze | مقدمهٔ جملات وابسته (Nebensätze) | A2·B1 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/nebensaetze-einfuehrung` |
-| 46 | `kausalsaetze` | Kausalsätze | جملات علّی (بیان دلیل) | A2·B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/kausalsaetze` |
-| 47 | `konditionalsaetze` | Konditionalsätze (real) | جملات شرطی (واقعی) | A2·B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/konditionalsaetze` |
-| 48 | `wenn-als` | Wenn oder als? | تفاوت «wenn» و «als» | A2·B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/wenn-als` |
-| 49 | `waehrend-temporal` | Während (temporal) | «während» (به‌معنای زمانی) | A2·B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/waehrend-temporal` |
-| 50 | `bevor-nachdem` | Bevor und nachdem | «bevor» و «nachdem» | A2·B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/bevor-nachdem` |
-| 51 | `plusquamperfekt` | Das Plusquamperfekt | زمان ماقبل ماضی (Plusquamperfekt) | B1·B2 | tempus | praedikat | LIVE → `/grammatik/lektion/plusquamperfekt` |
+| 43 | `lokale-temporale-praepositionen` | Lokale und temporale Präpositionen | حرف‌اضافهٔ مکانی و زمانی | A2 | praepositionen | angaben | LIVE → `/grammatik/lektion/lokale-temporale-praepositionen` |
+| 44 | `konjunktionen` | Konjunktionen (koordinierend) | حروف ربط هم‌پایه‌ساز | A2 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/konjunktionen` |
+| 45 | `nebensaetze-einfuehrung` | Einführung in Nebensätze | مقدمهٔ جملات وابسته (Nebensätze) | A2 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/nebensaetze-einfuehrung` |
+| 46 | `kausalsaetze` | Kausalsätze | جملات علّی (بیان دلیل) | A2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/kausalsaetze` |
+| 47 | `konditionalsaetze` | Konditionalsätze (real) | جملات شرطی (واقعی) | A2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/konditionalsaetze` |
+| 48 | `wenn-als` | Wenn oder als? | تفاوت «wenn» و «als» | A2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/wenn-als` |
+| 49 | `waehrend-temporal` | Während (temporal) | «während» (به‌معنای زمانی) | B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/waehrend-temporal` |
+| 50 | `bevor-nachdem` | Bevor und nachdem | «bevor» و «nachdem» | B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/bevor-nachdem` |
+| 51 | `plusquamperfekt` | Das Plusquamperfekt | زمان ماقبل ماضی (Plusquamperfekt) | B1 | tempus | praedikat | LIVE → `/grammatik/lektion/plusquamperfekt` |
 | 52 | `futur-1` | Das Futur I | زمان آیندهٔ ساده (Futur I) | B1 | tempus | praedikat | LIVE → `/grammatik/lektion/futur-1` |
-| 53 | `vorgangspassiv` | Das Vorgangspassiv | مجهول جریانی (Vorgangspassiv) | B1·B2 | passiv | praedikat | LIVE → `/grammatik/lektion/vorgangspassiv` |
-| 54 | `zustandspassiv` | Das Zustandspassiv | مجهول حالتی (Zustandspassiv) | B1·B2 | passiv | praedikat | LIVE → `/grammatik/lektion/zustandspassiv` |
-| 55 | `konjunktiv-2-gegenwart` | Konjunktiv II – Gegenwart | کونیونکتیو II — زمان حال | B1·B2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-2-gegenwart` |
-| 56 | `wunschsaetze` | Wunschsätze | جملات آرزویی | B1·B2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/wunschsaetze` |
-| 57 | `irreale-bedingungssaetze` | Irreale Bedingungssätze | جملات شرطی غیرواقعی | B1·B2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/irreale-bedingungssaetze` |
+| 53 | `vorgangspassiv` | Das Vorgangspassiv | مجهول جریانی (Vorgangspassiv) | B1 | passiv | praedikat | LIVE → `/grammatik/lektion/vorgangspassiv` |
+| 54 | `zustandspassiv` | Das Zustandspassiv | مجهول حالتی (Zustandspassiv) | B1 | passiv | praedikat | LIVE → `/grammatik/lektion/zustandspassiv` |
+| 55 | `konjunktiv-2-gegenwart` | Konjunktiv II – Gegenwart | کونیونکتیو II — زمان حال | B1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-2-gegenwart` |
+| 56 | `wunschsaetze` | Wunschsätze | جملات آرزویی | B1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/wunschsaetze` |
+| 57 | `irreale-bedingungssaetze` | Irreale Bedingungssätze | جملات شرطی غیرواقعی | B1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/irreale-bedingungssaetze` |
 | 58 | `praepositionalergaenzung` | Die Präpositionalergänzung: denken an – teilnehmen an | متمم حرف‌اضافه‌ای | B1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/praepositionalergaenzung` |
-| 59 | `infinitivsaetze` | Infinitivsätze mit 'zu' | جملات مصدری با «zu» | B1·B2 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/infinitivsaetze` |
-| 60 | `n-deklination` | Die n-Deklination | صرف اسم با -n (n-Deklination) | B1·B2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/n-deklination` |
-| 61 | `genitiv` | Der Genitiv | حالت Genitiv (مالکیت) | B1·B2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/genitiv` |
-| 62 | `partizipien-als-adjektive` | Partizipien als Adjektive | Partizip به‌عنوان صفت | B1·B2 | adjektive | attribute | LIVE → `/grammatik/lektion/partizipien-als-adjektive` |
-| 63 | `partikeln` | Partikeln (Modalpartikeln) | واژه‌های تأکیدی (Partikeln) | B1·B2 | adverbien | angaben | LIVE → `/grammatik/lektion/partikeln` |
-| 64 | `demonstrativpronomen` | Demonstrativpronomen | ضمیر اشاره | B1·B2 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/demonstrativpronomen` |
-| 65 | `relativpronomen-relativsaetze` | Relativpronomen und Relativsätze | ضمیر موصولی و جملات موصولی | B1·B2 | pronomen | attribute | LIVE → `/grammatik/lektion/relativpronomen-relativsaetze` |
-| 66 | `pronomen-es` | Das Pronomen 'es' | ضمیر «es» | B1·B2 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/pronomen-es` |
-| 67 | `praepositionen-genitiv` | Präpositionen mit Genitiv | حرف‌اضافه با Genitiv | B1·B2 | praepositionen | angaben | LIVE → `/grammatik/lektion/praepositionen-genitiv` |
-| 68 | `attribute` | Attribute | صفات و وابسته‌های توصیفی (Attribute) | B1·B2 | satzlehre | attribute | LIVE → `/grammatik/lektion/attribute` |
-| 69 | `satzverbindende-adverbien` | Satzverbindende Adverbien | قیدهای ربطی | B1·B2 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/satzverbindende-adverbien` |
-| 70 | `angaben` | Angaben | قیدهای اضافی (Angaben) | B1·B2 | satzlehre | angaben | LIVE → `/grammatik/lektion/angaben` |
-| 71 | `konzessivsaetze` | Konzessivsätze | جملات امتیازی/تقابلی (وجود مانع) | B1·B2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/konzessivsaetze` |
-| 72 | `finalsaetze` | Finalsätze | جملات هدف (غایی) | B1·B2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/finalsaetze` |
-| 73 | `adversativsaetze` | Adversativsätze | جملات تقابلی | B1·B2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/adversativsaetze` |
-| 74 | `seitdem-sobald` | Seitdem und sobald | «seitdem» و «sobald» | B1·B2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/seitdem-sobald` |
-| 75 | `solange-bis` | Solange und bis | «solange» و «bis» | B1·B2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/solange-bis` |
+| 59 | `infinitivsaetze` | Infinitivsätze mit 'zu' | جملات مصدری با «zu» | B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/infinitivsaetze` |
+| 60 | `n-deklination` | Die n-Deklination | صرف اسم با -n (n-Deklination) | B1 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/n-deklination` |
+| 61 | `genitiv` | Der Genitiv | حالت Genitiv (مالکیت) | B1 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/genitiv` |
+| 62 | `partizipien-als-adjektive` | Partizipien als Adjektive | Partizip به‌عنوان صفت | B1 | adjektive | attribute | LIVE → `/grammatik/lektion/partizipien-als-adjektive` |
+| 63 | `partikeln` | Partikeln (Modalpartikeln) | واژه‌های تأکیدی (Partikeln) | B1 | adverbien | angaben | LIVE → `/grammatik/lektion/partikeln` |
+| 64 | `demonstrativpronomen` | Demonstrativpronomen | ضمیر اشاره | B1 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/demonstrativpronomen` |
+| 65 | `relativpronomen-relativsaetze` | Relativpronomen und Relativsätze | ضمیر موصولی و جملات موصولی | B1 | pronomen | attribute | LIVE → `/grammatik/lektion/relativpronomen-relativsaetze` |
+| 66 | `pronomen-es` | Das Pronomen 'es' | ضمیر «es» | B1 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/pronomen-es` |
+| 67 | `praepositionen-genitiv` | Präpositionen mit Genitiv | حرف‌اضافه با Genitiv | B1 | praepositionen | angaben | LIVE → `/grammatik/lektion/praepositionen-genitiv` |
+| 68 | `attribute` | Attribute | صفات و وابسته‌های توصیفی (Attribute) | B1 | satzlehre | attribute | LIVE → `/grammatik/lektion/attribute` |
+| 69 | `satzverbindende-adverbien` | Satzverbindende Adverbien | قیدهای ربطی | B1 | satzlehre | satzverbindung | LIVE → `/grammatik/lektion/satzverbindende-adverbien` |
+| 70 | `angaben` | Angaben | قیدهای اضافی (Angaben) | B1 | satzlehre | angaben | LIVE → `/grammatik/lektion/angaben` |
+| 71 | `konzessivsaetze` | Konzessivsätze | جملات امتیازی/تقابلی (وجود مانع) | B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/konzessivsaetze` |
+| 72 | `finalsaetze` | Finalsätze | جملات هدف (غایی) | B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/finalsaetze` |
+| 73 | `adversativsaetze` | Adversativsätze | جملات تقابلی | B2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/adversativsaetze` |
+| 74 | `seitdem-sobald` | Seitdem und sobald | «seitdem» و «sobald» | B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/seitdem-sobald` |
+| 75 | `solange-bis` | Solange und bis | «solange» و «bis» | B1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/solange-bis` |
 | 76 | `futur-2` | Das Futur II | زمان آیندهٔ کامل (Futur II) | B2·C1 | tempus | praedikat | LIVE → `/grammatik/lektion/futur-2` |
 | 77 | `passiversatz` | Passiversatzformen | جایگزین‌های مجهول | B2·C1 | passiv | praedikat | LIVE → `/grammatik/lektion/passiversatz` |
 | 78 | `nicht-passivfaehige-verben` | Nicht passivfähige Verben | افعال غیرقابل‌مجهول‌شدن | B2 | passiv | praedikat | LIVE → `/grammatik/lektion/nicht-passivfaehige-verben` |
 | 79 | `konjunktiv-2-vergangenheit` | Konjunktiv II – Vergangenheit | کونیونکتیو II — زمان گذشته | B2·C1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-2-vergangenheit` |
 | 80 | `irreale-vergleichssaetze` | Irreale Vergleichssätze | جملات مقایسه‌ای غیرواقعی | B2·C1 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/irreale-vergleichssaetze` |
 | 81 | `nominalisierung` | Nominalisierung | اسم‌سازی از فعل و صفت | B2·C1 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/nominalisierung` |
-| 82 | `modalsaetze` | Modalsätze | جملات حالت/شیوه | B2·C1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/modalsaetze` |
-| 83 | `konsekutivsaetze` | Konsekutivsätze | جملات نتیجه‌ای | B2·C1 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/konsekutivsaetze` |
+| 82 | `modalsaetze` | Modalsätze | جملات حالت/شیوه | B2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/modalsaetze` |
+| 83 | `konsekutivsaetze` | Konsekutivsätze | جملات نتیجه‌ای | B2 | nebensaetze | satzverbindung | LIVE → `/grammatik/lektion/konsekutivsaetze` |
 | 84 | `konjunktiv-1` | Konjunktiv I – Indirekte Rede | کونیونکتیو I — نقل قول غیرمستقیم | C1·C2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-1` |
-| 85 | `adjektive-als-nomen` | Adjektive als Nomen | صفت به‌جای اسم | B1·B2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/adjektive-als-nomen` — **neu 2026-11-15** (Vier Fälle, Fall 4; Text von Claude neu geschrieben; Wort-Seiten der/die-Nomen verlinken hierher) |
+| 85 | `adjektive-als-nomen` | Adjektive als Nomen | صفت به‌جای اسم | B1 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/adjektive-als-nomen` — **neu 2026-11-15** (Vier Fälle, Fall 4; Text von Claude neu geschrieben; Wort-Seiten der/die-Nomen verlinken hierher) |
 | — | `tempusformen-ueberblick` | Tempusformen im Überblick | کدام زمان برای کدام کار؟ | B1 | tempus | praedikat | LIVE → `/grammatik/lektion/tempusformen-ueberblick` |
-| — | `passiv-ueberblick` | Passiv im Überblick | مجهول — ساخت، es، ۶ نوع مجهول | B1·B2 | passiv | praedikat | LIVE → `/grammatik/thema/passiv` |
+| — | `passiv-ueberblick` | Passiv im Überblick | مجهول در یک نگاه: ساخت، es و شکل‌ها | B1 | passiv | praedikat | LIVE → `/grammatik/lektion/passiv-ueberblick` |
 | — | `zu-dass` | zu oder dass? | zu یا dass؟ | B1 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/zu-dass` |
 | — | (از 2026-12-26 به ۲۸ درس تقسیم شد؛ NVV به ۱۱ درس) | Konnektoren, NVV | کانکتورها و NVV | A1–C1 | satzlehre · nebensaetze · wendungen | satzverbindung | LIVE → درس‌های `decks: konnektoren / nomen_verb_verbindungen` در کاتالوگ |
 | — | `reflexiv-mit-ohne-sich` | Mit oder ohne 'sich'? sich waschen – das Auto waschen | با sich یا بدون sich؟ | A2 | verben | praedikat | LIVE → `/grammatik/lektion/reflexiv-mit-ohne-sich` |
@@ -231,6 +231,24 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | — | `akkusativ-dativ-im-passiv` | Akkusativ und Dativ im Passiv: Mir wird geholfen | Akkusativ و Dativ در مجهول | B2 | passiv | ergaenzungen | LIVE → `/grammatik/lektion/akkusativ-dativ-im-passiv` |
 | — | `zwei-akkusative` | Zwei Akkusative und Kasus mit Bedeutungswechsel | دو Akkusativ و تغییر معنی با حالت | C1 | verbergaenzungen | ergaenzungen | LIVE → `/grammatik/lektion/zwei-akkusative` |
 | — | `nvv` | Nomen-Verb-Verbindungen | ترکیب‌های اسم-فعل (NVV) | A2·B1·B2·C1 | wendungen | praedikat | LIVE → `/nvv/grammar` |
+| — | `plusquamperfekt-genauer` | Das Haus war verkauft worden, ich hatte warten müssen: Plusquamperfekt genauer | Plusquamperfekt دقیق‌تر: مجهول، فعل وجهی و kaum | B2 | tempus | praedikat | LIVE → `/grammatik/lektion/plusquamperfekt-genauer` |
+| — | `passiv-von-durch` | von, durch oder mit? Wer oder was steckt hinter dem Passiv? | von، durch یا mit؟ چه کسی یا چه چیزی در جمله‌ی مجهول | B2 | passiv | praedikat | LIVE → `/grammatik/lektion/passiv-von-durch` |
+| — | `zustandspassiv-genauer` | ist angekommen, ist bezahlt, ist umgeben: Zustandspassiv genauer | Zustandspassiv دقیق‌تر: مجهول است یا Perfekt؟ | B2 | passiv | praedikat | LIVE → `/grammatik/lektion/zustandspassiv-genauer` |
+| — | `passiv-ohne-subjekt` | Hier wird nicht geraucht: Passiv ohne Subjekt | مجهول بدون فاعل: کاری که «مردم» می‌کنند | B2 | passiv | praedikat | LIVE → `/grammatik/lektion/passiv-ohne-subjekt` |
+| — | `konjunktiv-2-formen` | käme, ginge, wüsste, bräuchte: Konjunktiv II ohne würde | Konjunktiv II بدون würde: käme، ginge، wüsste | B2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/konjunktiv-2-formen` |
+| — | `wunschsaetze-genauer` | Hätte ich nur gefragt!: Wünsche über die Vergangenheit | آرزو درباره‌ی گذشته: hätte و wäre + Partizip II | B2 | konjunktiv | praedikat | LIVE → `/grammatik/lektion/wunschsaetze-genauer` |
+| — | `irreale-bedingung-genauer` | Hätte ich Zeit, käme ich mit: Bedingung ohne wenn | شرط بدون wenn، دو زمان در یک جمله، sonst و fast | B2 | konjunktiv | satzverbindung | LIVE → `/grammatik/lektion/irreale-bedingung-genauer` |
+| — | `infinitivsaetze-genauer` | gefragt zu haben, gefragt zu werden: Infinitiv genauer | مصدر با zu دقیق‌تر: گذشته، مجهول و scheinen | B2 | ergaenzungssaetze | ergaenzungen | LIVE → `/grammatik/lektion/infinitivsaetze-genauer` |
+| — | `n-deklination-genauer` | des Namens, dem Herzen, die Herren: n-Deklination genauer | n-Deklination دقیق‌تر: Name، Herz و Herr | B2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/n-deklination-genauer` |
+| — | `genitiv-genauer` | Hans' Rad, die Meinung vieler Leute, Ende des Monats: Genitiv genauer | Genitiv دقیق‌تر: نام‌ها، بدون آرتیکل و ترکیب‌های ثابت | B2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/genitiv-genauer` |
+| — | `partizipialattribute` | das gestern gekaufte Auto: lange Ausdrücke vor dem Nomen | عبارت‌های بلند قبل از اسم: das gestern gekaufte Auto | B2 | adjektive | attribute | LIVE → `/grammatik/lektion/partizipialattribute` |
+| — | `partikeln-genauer` | ruhig, bloß, etwa, schon: Modalpartikeln genauer | واژه‌های تأکیدی دقیق‌تر: ruhig، bloß، etwa، schon | B2 | adverbien | angaben | LIVE → `/grammatik/lektion/partikeln-genauer` |
+| — | `demonstrativpronomen-genauer` | dessen, deren, das von gestern, selbst: Demonstrativpronomen genauer | ضمیر اشاره دقیق‌تر: dessen، deren و selbst | B2 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/demonstrativpronomen-genauer` |
+| — | `pronomen-es-genauer` | Mich freut, dass du da bist: Wann fällt es weg? | کجا es می‌ماند و کجا حذف می‌شود؟ | B2 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/pronomen-es-genauer` |
+| — | `praepositionen-genitiv-genauer` | aufgrund, mithilfe, anhand, oberhalb: Genitiv in der Schriftsprache | حرف‌های اضافه‌ی نوشتاری با Genitiv: aufgrund، mithilfe، anhand | B2 | praepositionen | angaben | LIVE → `/grammatik/lektion/praepositionen-genitiv-genauer` |
+| — | `apposition` | Herr Berger, unser neuer Lehrer: die Apposition | اسم دوم که اسم اول را توضیح می‌دهد (Apposition) | B2 | satzlehre | attribute | LIVE → `/grammatik/lektion/apposition` |
+| — | `angaben-genauer` | Ich habe ihn gestern leider nicht gesehen: das Mittelfeld genauer | ترتیب کلمه‌ها در وسط جمله، دقیق‌تر | B2 | satzlehre | angaben | LIVE → `/grammatik/lektion/angaben-genauer` |
+| — | `adjektive-als-nomen-genauer` | die Reisenden, alles Gute, im Allgemeinen: Adjektive als Nomen genauer | صفت به‌جای اسم، دقیق‌تر: die Reisenden، alles Gute | B2 | nomen | nominalgruppe | LIVE → `/grammatik/lektion/adjektive-als-nomen-genauer` |
 | — | `redemittel-*` (62) | 1010 Redemittel | هر فصل یک درس (`assets/data/grammatik/redemittel-1010.json`, 2026-12-26) | A2·B1·B2·C1 | wendungen | — | LIVE ✅ |
 | — | `goethe-b2-*` (40) | Goethe B2: Redemittel | هر فصل جزوه یک درس (`assets/data/grammatik/redemittel-goethe-b2.json`, 2026-12-26) | B2 | wendungen | — | LIVE ✅ |
 | — | `oesd-b2-*` (38) | ÖSD B2: Redemittel | هر فصل جزوه یک درس (`assets/data/grammatik/redemittel-oesd-b2.json`, 2026-12-26) | B2 | wendungen | — | LIVE ✅ |
@@ -240,6 +258,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 
 | Datum | Stufe | Änderung |
 |---|---|---|
+| 2026-12-28 | Stufe 5, Runde 3 | 20 Lektionen B1/B2 einstufig und ergänzt, 18 neue B2-Lektionen (Tabelle oben, Liste: STRUKTUR 7ح); `passiv-ueberblick` ist jetzt eine normale Lektion, `passiv_grammar.json` entfällt; Niveaus in der Tabelle an den Katalog angeglichen. |
 | 2026-12-27 | Stufe 5, Runde 1 | 14 Lektionen A1/A2 einstufig und ergänzt, 10 neue A2-Lektionen (Liste: STRUKTUR 7ح); `die-vier-faelle` jetzt A2. |
 | 2026-12-27 | Artikel | Ordner «Genus und Plural»: `genusbestimmung` (A1) erweitert, neu `genus-endungen`, `genus-gruppen` (A2), `genus-ge-komposita` (B1), `genus-zwei-artikel` (B2), alle in `nomen.json`; Wächter `test/genus_lektionen_test.dart`. |
 | 2026-12-25 | Ordner | Jede Lektion liegt in genau einem Ordner (`ordner` im Katalog, 54 Ordner); `thema` kommt vom Ordner, `reihe` entfällt; Nummer je Ordner und Niveau ab 1; Startseite je Lektion (`/grammatik/start/:slug`). |
