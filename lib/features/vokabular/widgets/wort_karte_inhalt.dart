@@ -64,7 +64,7 @@ class WortKarteKopf extends StatelessWidget {
         // ── Kopf ──
         Row(
           children: [
-            WortSymbol(card: card, size: 44),
+            WortSymbol(card: card, size: 52),
             const SizedBox(width: 12),
             Expanded(
               child: Column(

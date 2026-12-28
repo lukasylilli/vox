@@ -93,7 +93,7 @@ class _Vorne extends ConsumerWidget {
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
           if (!uebersicht) ...[
-            WortSymbol(card: karte, size: 44),
+            WortSymbol(card: karte, size: 52),
             const SizedBox(height: AppSizes.md),
           ],
           WortZeile(

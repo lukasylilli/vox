@@ -25,7 +25,9 @@ import 'package:vox/core/l10n/app_l10n.dart';
 import 'package:vox/features/dativ_verben/controllers/dativ_verben_controller.dart';
 import 'package:vox/features/grammatik/controllers/grammar_catalog_controller.dart';
 import 'package:vox/features/grammatik/screens/deck_grammatik_screen.dart';
+import 'package:vox/features/fragen/screens/app_anleitung_screen.dart';
 import 'package:vox/features/fragen/screens/fragen_screen.dart';
+import 'package:vox/features/fragen/screens/symbol_anleitung_screen.dart';
 import 'package:vox/features/konnektoren/controllers/konnektoren_controller.dart';
 import 'package:vox/features/modalverben/controllers/modalverben_controller.dart';
 import 'package:vox/features/positionsverben/controllers/positionsverben_controller.dart';
@@ -131,6 +133,8 @@ void main() {
       'Sprechen': () => const SprechenHomeScreen(),
       'Schreiben': () => const SchreibenHomeScreen(),
       'Fragen': () => const FragenScreen(),
+      'App-Anleitung': () => const AppAnleitungScreen(),
+      'Anleitung zu den Symbolen': () => const SymbolAnleitungScreen(),
       'Soziale Medien': () => const SozialmedienScreen(),
     };
 

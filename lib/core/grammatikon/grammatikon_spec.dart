@@ -48,49 +48,38 @@ class GrammatikonSpec {
         _          => null,
       };
 
-  // ── Grundformen (shape-Enum → Geometrie) ─────────────────────
-  // quadrat        ■  56 × 56, zentriert
-  // raute          ◆  = Quadrat um 45° gedreht
-  // dreieck_links  ◀  Höhe 56, Spitze zeigt nach links
-  // ellipse        ⬬  rx 34, ry 22 (horizontal)
-  // kreis          ○  r 28
-  // kapsel             rx 45, ry 22 (Präpositions-Hülle)
-  // blob_wellig        Kreis r 28 mit welligem Rand (unregelm. Verb)
-  // blob_zahnrad       Kreis r 28 mit Zahnrad-Rand (Modalverb)
-  // doppel_kreis       zwei konzentrische Kreise (trennbar regelm.)
-  // doppel_blob        zwei konzentrische Blobs (trennbar unregelm.)
-  // kurve_u        ‿   offene U-Kurve (Konjunktion)
-  // kurve_welle    ~   Wellenlinie (Subjunktion)
-  // kreis_mit_linie ○— Kreis mit horizontaler Linie (Konjunktionaladverb)
-  // stern          *   (Partikel)
-  // ── Verben, Entscheidung Lukas 2026-12-16 (bestehende Formen unverändert) ──
-  // blob_halb          Kreis, rechte Hälfte wellig (gemischtes Verb)
-  // blob_irregulaer    welliger Kreis mit dickem schwarzem Rand (unregelmäßig:
-  //                    sein, haben, werden …; verbklasse "unregelmaessig")
-  // innen ring_mitte   Ring in der Mitte = trennbar (wie doppel_*)
-  // innen ring_rand    Ring klebt innen am linken Rand = untrennbar (Präfix fest)
-  // ── Nur Etiketten auf Grammatikseiten (nie Wortsymbol) ──
-  // wechsel_kreis      Ring links fest, rechts gestrichelt (Wechselpräfix)
-  // hilfsverb_sein     Kreis mit Pfeil   · hilfsverb_haben  Kreis mit Punkt
-  // dativ_akkusativ    ◀ ◆ nebeneinander (Kasus-Etikett)
-  // kurve_u_doppel     ‿‿ (Doppelkonnektor) · kurve_welle_punkt  •~ (Relativsatz)
-  // kapsel innen leer  (Konnektor «Präposition»)
-  static const double quadratSeite   = 56;
-  static const double dreieckHoehe   = 56;
-  static const double ellipseRx      = 34, ellipseRy = 22;
-  static const double kreisRadius    = 28;
-  static const double kapselRx       = 45, kapselRy = 22;
-  static const double ringRandAbstand = 2;  // ring_rand: Abstand zum Außenrand
+  // ── Kachel (Entscheidung Lukas 2026-12-28) ───────────────────
+  // Jedes Symbol liegt auf einer kleinen weißen Kachel. Dadurch sieht es im
+  // hellen und im dunklen Modus genau gleich aus — keine Linie wechselt je
+  // ihre Farbe.
+  static const Color  kachelRand       = Color(0xFFD9D9E0);
+  static const double kachelRadius     = 20;
+  static const double kachelRandBreite = 1.5;
+  static const double symbolAnteil     = 0.88; // Symbol auf der Kachel
 
-  // ── Größenverhältnisse ───────────────────────────────────────
-  static const double kleinFaktor        = 0.60; // size "klein" = 60 % der großen Form
-  static const double doppelInnenFaktor  = 0.50; // Innenform bei doppel_* = 50 %, zentriert
-  static const double kapselInnenFaktor  = 0.40; // innenform = 40 % der Kapsellänge, zentriert
+  // ── Formen ───────────────────────────────────────────────────
+  // Die ganze Liste mit Logik und Beispielen: grammatikon_katalog.dart;
+  // Entscheidung und Stufen: docs/zukunft/SYMBOLE.md.
+  // quadrat ■ Nominativ · raute ◆ Akkusativ · dreieck_links ◀ Dativ ·
+  // ellipse (Auge) Genitiv · kreis · blob_wellig (unregelmäßig) ·
+  // blob_halb (gemischt) · kapsel (Präposition) · linie_mitte (denn) ·
+  // linie_ende (weil) · linie_doppel (weder … noch) ·
+  // kreis_mit_linie (deshalb) · stern (Partikel)
+  static const double nomenRadius    = 30; // halbe Seite: Nomen, Pronomen
+  static const double adjektivRadius = 24; // Adjektiv: mittel
+  static const double artikelRadius  = 15; // Artikel: klein
+  static const double zahlRadius     = 28;
+  static const double verbRadius     = 30;
+  static const double adverbRadius   = 25;
+  static const double doppelRadius   = 15; // innere Form im Pronomen
 
-  // ── Rahmen (Steigerung) ──────────────────────────────────────
-  static const double rahmenNormal   = 2.5; // positiv
-  static const double rahmenDick     = 5.0; // komparativ
-  static const double rahmenSehrDick = 8.0; // superlativ
+  // ── Linien ───────────────────────────────────────────────────
+  static const double rahmenNormal   = 3.5; // Grundform
+  static const double rahmenDick     = 6.5; // Komparativ
+  static const double rahmenSehrDick = 10;  // Superlativ
+  static const double hilfsverbRand  = 6;
+  static const double linienBreite   = 4.5; // Konnektoren
+  static const double streifenBreite = 3.5;
 
   /// rahmen-Enum ("normal"|"dick"|"sehr_dick") → Konturbreite.
   static double rahmenBreite(String? rahmen) => switch (rahmen) {
@@ -98,26 +87,4 @@ class GrammatikonSpec {
         'sehr_dick' => rahmenSehrDick,
         _           => rahmenNormal,
       };
-
-  // ── Streifen (Füllung streifen_* und Marker) ─────────────────
-  static const int    streifenAnzahl  = 3;
-  static const double streifenBreite  = 3;
-  static const double streifenAbstand = 14;
-  static const double diagonalGrad    = 135; // für streifen_diagonal
-
-  // ── Füllungen (fuellung-Enum → Darstellung) ──────────────────
-  // voll               : Form komplett in farbe_hex gefüllt
-  // hohl               : nur Kontur, innen weiß/transparent
-  // halb_unten         : horizontale Trennlinie in der Mitte,
-  //                      untere Hälfte farbig, obere hohl
-  // streifen_vertikal  : 3 vertikale Streifen (s. o.)
-  // streifen_diagonal  : 3 Streifen, 135°
-  // doppel_hohl        : Form-in-Form (50 %), beide hohl
-  // doppel_voll        : Form-in-Form (50 %), beide farbig
-
-  // ── Marker (marker-Enum → Glyphe, mittig auf dem Icon) ──────
-  // strich_vertikal    |   Präsens
-  // strich_diagonal    /   Präteritum
-  // streifen_diagonal  ⑊⑊⑊ Partizip II
-  // ausrufezeichen     !   Imperativ
 }

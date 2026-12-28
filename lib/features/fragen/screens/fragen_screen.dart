@@ -1,8 +1,10 @@
 // FILE: lib/features/fragen/screens/fragen_screen.dart
 // DEPS: app_l10n.dart
-// PURPOSE: سوالات متداول درباره اپ VOX — دوزبانه (فارسی/انگلیسی از Settings)
+// PURPOSE: ورود به راهنمای اپ (بالا) و سوالات متداول درباره اپ VOX — دوزبانه (فارسی/انگلیسی از Settings)
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
+import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 
@@ -80,12 +82,35 @@ class FragenScreen extends StatelessWidget {
       appBar: AppBar(title: const Text('Fragen & Antworten')),
       body  : ListView.separated(
         padding         : const EdgeInsets.all(AppSizes.md),
-        itemCount       : _faqs.length,
+        itemCount       : _faqs.length + 1,
         separatorBuilder: (_, _) => const SizedBox(height: AppSizes.sm),
-        itemBuilder     : (_, i) => _FaqCard(faq: _faqs[i]),
+        itemBuilder     : (_, i) =>
+            i == 0 ? const _AnleitungKarte() : _FaqCard(faq: _faqs[i - 1]),
       ),
     );
   }
+}
+
+/// Eingang zur App-Anleitung — steht über den Fragen (Lukas 2026-12-28).
+class _AnleitungKarte extends StatelessWidget {
+  const _AnleitungKarte();
+
+  @override
+  Widget build(BuildContext context) => Card(
+        clipBehavior: Clip.antiAlias,
+        child: ListTile(
+          leading : const Icon(Icons.menu_book_rounded),
+          title   : Text(
+            AppL10n.meaning(context, fa: 'راهنمای اپ', en: 'App guide'),
+            style: const TextStyle(fontWeight: FontWeight.w700),
+          ),
+          subtitle: Text(AppL10n.meaning(context,
+              fa: 'علامت‌ها و بخش‌های اپ، با توضیح و مثال',
+              en: 'The symbols and sections of the app, explained')),
+          trailing: const Icon(Icons.chevron_right_rounded),
+          onTap   : () => context.push(AppRoutes.appAnleitung),
+        ),
+      );
 }
 
 class _FaqCard extends StatefulWidget {

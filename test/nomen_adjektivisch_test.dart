@@ -82,7 +82,7 @@ void main() {
 
   test('Symbol: «der/die» ⇒ eigene Farbe, kein geratenes Genus', () {
     final d = GrammatikonResolver.resolve(abgeordnete());
-    expect(d.fuellung, 'voll');
+    expect(d.fuellung, 'halb_unten'); // halb Adjektiv, halb Nomen
     expect(d.color, GrammatikonSpec.beideGenera);
     // Die Farbe ist einmalig — kein Genus, Plural, Verb, Umriss.
     expect(

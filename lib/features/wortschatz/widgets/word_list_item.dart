@@ -54,7 +54,7 @@ class WordListItem extends StatelessWidget {
                 ArticleColorIndicator(article: word.article),
                 if (grammatikonKarte != null) ...[
                   const SizedBox(width: 10),
-                  WortSymbol(card: grammatikonKarte, size: 30),
+                  WortSymbol(card: grammatikonKarte, size: 34),
                 ],
                 Expanded(
                   child: Padding(

@@ -64,7 +64,7 @@ Map<String, dynamic>? grammatikonKarteAus(WordModel w) {
     case WordType.konnektor:
       // grammatikDetail trägt hier den Untertyp (siehe connector_parser.dart).
       // Anders als bei Präposition ist der Wert hier nicht zwingend: der
-      // Resolver hat für Konjunktion einen Standardfall (kurve_u), der auch
+      // Resolver hat für Konjunktion einen Standardfall (linie_mitte), der auch
       // ohne Untertyp nicht falsch ist — nur weniger genau.
       return {
         'wortart': 'konjunktion',

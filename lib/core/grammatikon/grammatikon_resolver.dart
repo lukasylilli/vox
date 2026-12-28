@@ -15,7 +15,7 @@ class GrammatikonContext {
   final String kasus; // 'nominativ' | 'akkusativ' | 'dativ' | 'genitiv'
   final String numerus; // 'singular' | 'plural'
   final String? genus; // 'maskulin'|'feminin'|'neutral' — für Artikel/Pronomen/Adjektiv
-  final String? form; // 'partizip1' | 'partizip2' | 'imperativ' | null
+  final String? form; // 'partizip1' | 'partizip2' | 'imperativ' | 'praesens' | 'praeteritum' | 'konjunktiv1' | 'konjunktiv2' | null
   final bool attributiv; // Adjektiv attributiv (dekliniert) vs. prädikativ (Grundform)
 
   const GrammatikonContext({
@@ -28,16 +28,39 @@ class GrammatikonContext {
 }
 
 /// Ergebnis des Resolvers: alles, was der Painter zum Zeichnen braucht.
-/// shape/fuellung/marker/innen sind Enum-Strings aus GrammatikonSpec.
+/// Welche Verbindungen es gibt und was sie bedeuten: grammatikon_katalog.dart.
 class GrammatikonDescriptor {
   /// Form ohne Zeichnung: der Painter malt nichts (Ausdruck-Karten).
   static const keinSymbol = 'keins';
 
-  final String shape; // z. B. 'quadrat', 'raute', 'kapsel', 'blob_wellig'
-  final String fuellung; // 'voll'|'hohl'|'halb_unten'|'streifen_vertikal'|'streifen_diagonal'|'doppel_voll'|'doppel_hohl'
+  /// 'quadrat'|'raute'|'dreieck_links'|'ellipse'|'kreis'|'blob_wellig'|
+  /// 'blob_halb'|'kapsel'|'linie_mitte'|'linie_ende'|'linie_doppel'|
+  /// 'kreis_mit_linie'|'stern'|[keinSymbol]
+  final String shape;
+
+  /// 'voll' (Farbe ohne Rand) · 'voll_rand' (Farbe mit schwarzem Rand) ·
+  /// 'hohl' · 'halb_unten' (Adjektiv als Nomen) · 'endung' (nur rechts
+  /// farbig) · 'streifen_vertikal'/'streifen_diagonal' (Partizip I/II) ·
+  /// 'streifen_*_endung' · 'doppel_hohl'/'doppel_voll'/'doppel_innen'
+  /// (Pronomen) · 'verb_innen' (Verb als Nomen) · 'wuerfel' (Zahl) ·
+  /// 'loch' (Modalverb) · 'leer' (Hilfsverb)
+  final String fuellung;
   final Color color; // Genus-/Verb-Farbe
-  final String? marker; // 'ausrufezeichen' | null (mittige Glyphe)
-  final String? innen; // Kapsel: 'raute'|'dreieck_links'|'ellipse'|'beide'|'leer'; Verb: 'ring_mitte'|'ring_rand'; sonst null
+
+  /// Zeitform am Verb: 'praesens'|'praeteritum'|'konjunktiv1'|'konjunktiv2'|
+  /// 'ausrufezeichen' (Imperativ) | null
+  final String? marker;
+
+  /// Kapsel: 'raute'|'dreieck_links'|'ellipse'|'beide';
+  /// Verb: 'praefix_aussen' (trennbar) | 'praefix_innen' (untrennbar) |
+  /// 'praefix_beides' (umfahren); sonst null
+  final String? innen;
+
+  /// 'gross' (Nomen, Pronomen) | 'mittel' (Adjektiv) | 'klein' (Artikel)
+  final String groesse;
+
+  /// 'normal' | 'dick' (Komparativ) | 'sehr_dick' (Superlativ)
+  final String rahmen;
 
   const GrammatikonDescriptor({
     required this.shape,
@@ -45,7 +68,24 @@ class GrammatikonDescriptor {
     required this.color,
     this.marker,
     this.innen,
+    this.groesse = 'gross',
+    this.rahmen = 'normal',
   });
+
+  @override
+  bool operator ==(Object other) =>
+      other is GrammatikonDescriptor &&
+      other.shape == shape &&
+      other.fuellung == fuellung &&
+      other.color == color &&
+      other.marker == marker &&
+      other.innen == innen &&
+      other.groesse == groesse &&
+      other.rahmen == rahmen;
+
+  @override
+  int get hashCode =>
+      Object.hash(shape, fuellung, color, marker, innen, groesse, rahmen);
 }
 
 class GrammatikonResolver {
@@ -63,42 +103,33 @@ class GrammatikonResolver {
 
   static String _formFuerKasus(String? kasus) => _kasusForm[kasus] ?? 'quadrat';
 
-  /// Verbsymbol aus den Kartendaten → (shape, innen). Entscheidung Lukas
-  /// 2026-12-16; die bisherigen Formen bleiben unverändert:
-  ///   modalverb                       ⇒ blob_zahnrad (wie bisher)
-  ///   Umriss: regelmaessig ⇒ glatt (kreis), sonst wellig (wie bisher);
-  ///           NUR wenn die Karte verbklasse trägt zusätzlich
-  ///           "gemischt" ⇒ blob_halb, "unregelmaessig" ⇒ blob_irregulaer
-  ///   trennbar                        ⇒ Ring in der Mitte (doppel_kreis /
-  ///                                     doppel_blob wie bisher)
-  ///   untrennbar = trennbar false UND details.praefix.praefix nicht leer
-  ///                                   ⇒ Ring am Rand
-  /// Fehlt eine Angabe, bleibt die bisherige Form — nie raten (Regel 3).
-  /// Wechselpräfix und Hilfsverb sind nur Etiketten: eine Karte hat EIN
-  /// Symbol, und bei Wechselpräfix sagt `trennbar` schon, welche Lesart sie ist.
-  static (String, String?) verbForm(Map<String, dynamic> details) {
-    if (details['modalverb'] == true) return ('blob_zahnrad', null);
-    final regelmaessig = details['regelmaessig'] == true;
-    final trennbar = details['trennbar'] == true;
-    final praefix = details['praefix'];
-    final praefixText = praefix is Map ? praefix['praefix'] : null;
-    final untrennbar =
-        !trennbar && praefixText is String && praefixText.trim().isNotEmpty;
+  /// Hilfsverben: leer, weil sie ein anderes Verb tragen.
+  static const _hilfsverben = {'sein', 'haben', 'werden'};
 
-    final umriss = switch (details['verbklasse']) {
-      'gemischt' => 'blob_halb',
-      'unregelmaessig' => 'blob_irregulaer',
-      _ => regelmaessig ? 'kreis' : 'blob_wellig',
-    };
-
-    if (trennbar) {
-      return switch (umriss) {
-        'kreis' => ('doppel_kreis', null),
-        'blob_wellig' => ('doppel_blob', null),
-        _ => (umriss, 'ring_mitte'),
-      };
+  /// Verbsymbol aus den Kartendaten → (shape, fuellung, innen).
+  /// Entscheidung Lukas 2026-12-28 (docs/zukunft/SYMBOLE.md):
+  ///   Umriss  glatt = regelmäßig, wellig = unregelmäßig,
+  ///           halb = gemischt (nur mit verbklasse)
+  ///   Füllung voll, mit Loch = Modalverb, leer = Hilfsverb
+  ///   Präfix  außen = trennbar, innen = untrennbar (trennbar false UND
+  ///           details.praefix.praefix nicht leer)
+  /// Fehlt eine Angabe, bleibt die einfache Form — nie raten (Regel 3).
+  static (String, String, String?) verbForm(Map<String, dynamic> details,
+      {String? wort}) {
+    if (details['modalverb'] == true) return ('blob_wellig', 'loch', null);
+    if (_hilfsverben.contains(wort?.trim())) {
+      return ('blob_wellig', 'leer', null);
     }
-    return (umriss, untrennbar ? 'ring_rand' : null);
+    final umriss = details['verbklasse'] == 'gemischt'
+        ? 'blob_halb'
+        : details['regelmaessig'] == true
+            ? 'kreis'
+            : 'blob_wellig';
+    if (details['trennbar'] == true) return (umriss, 'voll', 'praefix_aussen');
+    final praefix = details['praefix'];
+    final text = praefix is Map ? praefix['praefix'] : null;
+    final untrennbar = text is String && text.trim().isNotEmpty;
+    return (umriss, 'voll', untrennbar ? 'praefix_innen' : null);
   }
 
   /// Farbe EINES bestimmten Artikels («der» → maskulin …), sonst null.
@@ -121,14 +152,14 @@ class GrammatikonResolver {
         {
           // Regel 21: «der/die» (substantiviertes Adjektiv für beide
           // Geschlechter) hat KEIN einzelnes Genus ⇒ keine Genusfarbe wird
-          // geraten. Statt des leeren Umrisses (sah aus wie ein Adjektiv)
-          // gefüllt wie jedes Nomen, in der eigenen Farbe «beideGenera»
-          // (Lukas 2026-11-15). Die Artikel färbt die Wortzeile einzeln.
+          // geraten: untere Hälfte farbig (Adjektiv als Nomen, Lukas
+          // 2026-12-28) in der eigenen Farbe «beideGenera» (2026-11-15).
+          // Die Artikel färbt die Wortzeile einzeln.
           if (ctx.numerus != 'plural' &&
               ((details['genus'] as String?)?.contains('/') ?? false)) {
             return GrammatikonDescriptor(
               shape: _formFuerKasus(ctx.kasus),
-              fuellung: 'voll',
+              fuellung: 'halb_unten',
               color: GrammatikonSpec.beideGenera,
             );
           }
@@ -144,59 +175,72 @@ class GrammatikonResolver {
 
       case 'artikel':
         {
-          final bestimmt = details['typ'] == 'bestimmt';
+          // Genus aus dem Kontext, sonst aus dem Artikel selbst (der ⇒
+          // maskulin). Ohne Genus nur der Umriss — nie eine geratene Farbe.
+          final farbe = GrammatikonSpec.genusFarbe(ctx.numerus == 'plural'
+                  ? 'plural'
+                  : ctx.genus) ??
+              artikelFarbe(card['wort'] as String? ?? '');
+          final voll = details['typ'] == 'bestimmt' && farbe != null;
           return GrammatikonDescriptor(
             shape: _formFuerKasus(ctx.kasus),
-            fuellung: bestimmt ? 'voll' : 'hohl',
-            color: GrammatikonSpec.genusFarbe(ctx.genus) ?? GrammatikonSpec.neutral,
+            fuellung: voll ? 'voll_rand' : 'hohl',
+            color: voll ? farbe : kontur,
+            groesse: 'klein',
           );
         }
 
       case 'pronomen':
-        return GrammatikonDescriptor(
-          shape: _formFuerKasus(ctx.kasus),
-          fuellung: 'doppel_voll', // Form-in-Form
-          color: GrammatikonSpec.genusFarbe(ctx.genus) ?? GrammatikonSpec.neutral,
-        );
+        {
+          // Form in der Form. Ohne bekanntes Genus leer (wie «ich»).
+          final farbe = GrammatikonSpec.genusFarbe(ctx.genus);
+          return GrammatikonDescriptor(
+            shape: _formFuerKasus(ctx.kasus),
+            fuellung: farbe == null ? 'doppel_hohl' : 'doppel_voll',
+            color: farbe ?? kontur,
+          );
+        }
 
       case 'adjektiv':
         {
-          // attributiv/dekliniert = Kasusform in Genusfarbe; sonst Grundform (Umriss)
-          if (ctx.attributiv) {
-            return GrammatikonDescriptor(
-              shape: _formFuerKasus(ctx.kasus),
-              fuellung: 'voll',
-              color: GrammatikonSpec.genusFarbe(ctx.genus) ?? GrammatikonSpec.neutral,
-            );
-          }
-          return GrammatikonDescriptor(shape: 'quadrat', fuellung: 'hohl', color: kontur);
+          // Grundform leer; dekliniert trägt nur die Endung die Genusfarbe.
+          final farbe = ctx.attributiv
+              ? GrammatikonSpec.genusFarbe(
+                  ctx.numerus == 'plural' ? 'plural' : ctx.genus)
+              : null;
+          return GrammatikonDescriptor(
+            shape: farbe == null ? 'quadrat' : _formFuerKasus(ctx.kasus),
+            fuellung: farbe == null ? 'hohl' : 'endung',
+            color: farbe ?? kontur,
+            groesse: 'mittel',
+          );
         }
 
       case 'verb':
         {
-          final (shape, innen) = verbForm(details);
-
-          // Form-Marker: Partizip I/II als Streifen, Imperativ als Ausrufezeichen.
-          if (ctx.form == 'partizip1') {
-            return GrammatikonDescriptor(
-                shape: shape, fuellung: 'streifen_vertikal', color: GrammatikonSpec.verb,
-                innen: innen);
-          }
-          if (ctx.form == 'partizip2') {
-            return GrammatikonDescriptor(
-                shape: shape, fuellung: 'streifen_diagonal', color: GrammatikonSpec.verb,
-                innen: innen);
-          }
-          if (ctx.form == 'imperativ') {
-            return GrammatikonDescriptor(
-                shape: shape,
-                fuellung: 'voll',
-                color: GrammatikonSpec.verb,
-                marker: 'ausrufezeichen',
-                innen: innen);
-          }
+          final (shape, fuellung, innen) =
+              verbForm(details, wort: card['wort'] as String?);
           return GrammatikonDescriptor(
-              shape: shape, fuellung: 'voll', color: GrammatikonSpec.verb, innen: innen);
+            shape: shape,
+            // Formen des Verbs (Partizip, Zeitform) stehen auf dem vollen Verb.
+            fuellung: switch (ctx.form) {
+              'partizip1' => 'streifen_vertikal',
+              'partizip2' => 'streifen_diagonal',
+              null => fuellung,
+              _ => 'voll',
+            },
+            color: GrammatikonSpec.verb,
+            marker: switch (ctx.form) {
+              'imperativ' => 'ausrufezeichen',
+              'praesens' ||
+              'praeteritum' ||
+              'konjunktiv1' ||
+              'konjunktiv2' =>
+                ctx.form,
+              _ => null,
+            },
+            innen: ctx.form == null ? innen : null,
+          );
         }
 
       case 'praeposition':
@@ -217,8 +261,8 @@ class GrammatikonResolver {
           final untertyp = details['untertyp'] as String?;
           final shape = switch (untertyp) {
             'konjunktionaladverb' => 'kreis_mit_linie',
-            'subordinierend' => 'kurve_welle',
-            _ => 'kurve_u',
+            'subordinierend' => 'linie_ende',
+            _ => 'linie_mitte',
           };
           return GrammatikonDescriptor(shape: shape, fuellung: 'hohl', color: kontur);
         }
@@ -227,10 +271,10 @@ class GrammatikonResolver {
         return GrammatikonDescriptor(shape: 'kreis', fuellung: 'hohl', color: kontur);
 
       case 'numerale':
-        return GrammatikonDescriptor(shape: 'quadrat', fuellung: 'halb_unten', color: kontur);
+        return GrammatikonDescriptor(shape: 'quadrat', fuellung: 'wuerfel', color: kontur);
 
       case 'partikel':
-        return GrammatikonDescriptor(shape: 'stern', fuellung: 'voll', color: kontur);
+        return GrammatikonDescriptor(shape: 'stern', fuellung: 'hohl', color: kontur);
 
       // Ausdruck (NVV, Redewendung, Redemittel — Lukas 2026-12-06): KEIN
       // Symbol («kein Symbol ist besser als ein falsches»); Textfarbe neutral.

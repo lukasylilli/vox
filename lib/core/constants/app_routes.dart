@@ -146,6 +146,9 @@ class AppRoutes {
       '$lektionenPfad?deck=${Uri.encodeQueryComponent(buchDeckId)}';
 
   static const fragen      = '/fragen';
+  /// Fragen › راهنمای اپ › راهنمای اشکال (Lukas 2026-12-28).
+  static const appAnleitung    = '/fragen/anleitung';
+  static const symbolAnleitung = '/fragen/anleitung/symbole';
   static const sozialmedien = '/sozialmedien';
 
   // Search

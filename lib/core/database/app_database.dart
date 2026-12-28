@@ -41,7 +41,7 @@ class Words extends Table {
   // (PROJECT_MAP.md → wortschatz_grammatikon.dart, "lieber kein Symbol als
   // ein falsches"). Alle drei nullable — bestehende Zeilen bleiben gültig,
   // ohne Symbol bis nachgetragen.
-  //   Verb          → regelmaessig, trennbar (blob_wellig vs. kreis vs. doppel_*)
+  //   Verb          → regelmaessig, trennbar (blob_wellig vs. kreis vs. präfix_*)
   //   Präposition   → grammatikDetail = Kasus ("akkusativ"|"dativ"|"genitiv"|"wechsel")
   //   Konnektor     → grammatikDetail = Untertyp ("koordinierend"|"subordinierend"|
   //                    "konjunktionaladverb")

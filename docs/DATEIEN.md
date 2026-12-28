@@ -1098,8 +1098,9 @@ seed_wortschluessel.dart [x] — ⭐ **L.1e (2026-09-18) — تنها منبع**
   · `grammatikon_painter.dart` [x] ✅ 2026-07-14 — CustomPainter؛ enum → رسم فقط از Spec (V.icon).
     + widget `WortSymbol(card:, size:, kasus:, form:, genus:, numerus:, attributiv:)`.
     تست: `test/grammatikon_symbol_test.dart` (۳ تست سبز). **Flutter، نه React Native.**
-    2026-12-16 (Lukas): شکل‌های تازه‌ی فعل `blob_halb` (gemischt)، `blob_irregulaer` (unregelmaessig)، حلقه‌ی `ring_mitte`/`ring_rand` (trennbar/untrennbar) — تصمیم در `GrammatikonResolver.verbForm`؛ شکل‌های فقط-برچسب + `GrammatikonFormSymbol`. تست: `test/verbformen_test.dart`.
-  · `grammatikon_etiketten.dart` [x] 2026-12-16 — `GrammatikonEtiketten` (verbTyp، hilfsverb، kasus، praepGruppe، konnektor) + `EtikettSymbol`؛ تنها منبع شکل برچسب‌های صفحه‌های گرامر.
+    2026-12-28 (Lukas): همه‌ی شکل‌ها تازه شد، هر علامت روی کاشی سفید ⇒ `docs/zukunft/SYMBOLE.md`.
+  · `grammatikon_katalog.dart` [x] 2026-12-28 — فهرست کامل ۶۶ علامت با منطق، توضیح و مثال (فارسی و انگلیسی)؛ علامت تازه فقط اینجا ثبت می‌شود. تست `test/grammatikon_katalog_test.dart`: کم بودن، خالی بودن، شبیه بودن، روشن/تاریک. (فایل قدیمی `grammatikon_etiketten.dart` بدون استفاده بود و حذف شد.)
+  · `lib/features/fragen/screens/app_anleitung_screen.dart` و `symbol_anleitung_screen.dart` [x] 2026-12-28 — Fragen › راهنمای اپ › راهنمای اشکال؛ فقط فهرست بالا را نشان می‌دهد.
   · `endung_resolver.dart` [x] ✅ 2026-07-14 (Stufe ۲) — splitEndung(wort, [explizit]) heuristic
     (لیست endungen طولانی→کوتاه، Stamm ≥ ۲؛ explizit-mismatch → بدون رنگ) + splitPraefix.
   · `wort_text.dart` [x] ✅ 2026-07-14 — `WortText`: Duden-Bildsystem، Stamm Theme-Farbe /

@@ -82,7 +82,7 @@ class WortCard extends StatelessWidget {
             children: [
               SizedBox(
                 width: 34,
-                child: Center(child: WortSymbol(card: card, size: 26)),
+                child: Center(child: WortSymbol(card: card, size: 34)),
               ),
               const SizedBox(width: 12),
               Expanded(

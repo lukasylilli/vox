@@ -126,17 +126,16 @@ anfassen, nie die Karten.
 |---|---|
 | `core/grammatikon/grammatikon_resolver.dart` | **das Gehirn** — Karte (+ Kasus/Genus/Numerus/Form) → `GrammatikonDescriptor{shape, fuellung, color, marker, innen}` |
 | `core/grammatikon/grammatikon_spec.dart` | **das Aussehen** — Farbwerte, Maße jeder Grundform, Rahmenbreiten, Streifen, Marker |
-| `core/grammatikon/grammatikon_painter.dart` | zeichnet den Descriptor (+ `GrammatikonFormSymbol` für Etiketten) |
-| `core/grammatikon/grammatikon_etiketten.dart` | Formen der Etiketten auf Grammatikseiten (Verbtyp, Hilfsverb, Kasus, Präp-Gruppe, Konnektor) — eine Quelle, 2026-12-16 |
+| `core/grammatikon/grammatikon_painter.dart` | zeichnet den Descriptor auf einer weißen Kachel, hell und dunkel gleich (+ `GrammatikonFormSymbol` für Katalog und Lektionen) |
+| `core/grammatikon/grammatikon_katalog.dart` | **Liste aller 66 Symbole** mit Logik, Erklärung und Beispiel (2026-12-28); gezeigt in Fragen › راهنمای اپ › راهنمای اشکال; Wächter `test/grammatikon_katalog_test.dart` |
 | `core/grammatikon/wort_card.dart` | Listeneintrag; **Endungsfarbe kommt aus demselben Resolver** — keine zweite Genus→Farbe-Tabelle |
 | `core/grammatikon/wort_text.dart` + `endung_resolver.dart` | farbige Endungen im Wort |
 
 **Grundregeln:** FORM = Kasus (Nominativ `quadrat` · Akkusativ `raute` · Dativ `dreieck_links` ·
-Genitiv `ellipse`), FARBE = Genus. Verben laufen über eine eigene Formenreihe:
-Modalverb `blob_zahnrad` · trennbar+regelmäßig `doppel_kreis` · trennbar+unregelmäßig
-`doppel_blob` · regelmäßig `kreis` · **unregelmäßig `blob_wellig`**. `stern` gehört allein der
-Partikel. Beispiel: `helfen` (unregelmäßig, nicht trennbar) → `blob_wellig`, gefüllt, Verb-Grau;
-`gestatten` (regelmäßig) → `kreis`, gefüllt.
+Genitiv `ellipse`), FARBE = Genus. Verben (Lukas 2026-12-28): glatt `kreis` = regelmäßig ·
+wellig `blob_wellig` = unregelmäßig · `blob_halb` = gemischt · Füllung `loch` = Modalverb,
+`leer` = sein/haben/werden · `innen` `praefix_aussen` = trennbar, `praefix_innen` = untrennbar.
+Ganzer Entwurf, Logik und Stufen: `docs/zukunft/SYMBOLE.md`.
 
 ✅ **B-9 gelöst (2026-09-15): es gibt nur noch EIN Artikel-Farbsystem.** Vorher galt:
 

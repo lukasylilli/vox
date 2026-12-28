@@ -32,7 +32,9 @@ import '../../features/selbstlernen/screens/leitfaden_screen.dart';
 import '../../features/selbstlernen/screens/pomodoro_screen.dart';
 import '../../features/selbstlernen/screens/selbstlernen_home_screen.dart';
 import '../../features/selbstlernen/screens/vorlagen_screen.dart';
+import '../../features/fragen/screens/app_anleitung_screen.dart';
 import '../../features/fragen/screens/fragen_screen.dart';
+import '../../features/fragen/screens/symbol_anleitung_screen.dart';
 import '../../features/more/screens/more_home_screen.dart';
 import '../../features/more/screens/profil_screen.dart';
 import '../../features/more/screens/settings_screen.dart';
@@ -515,6 +517,18 @@ final appRouter = GoRouter(
     GoRoute(
       path   : AppRoutes.fragen,
       builder: (ctx, _) => const FragenScreen(),
+      routes: [
+        GoRoute(
+          path   : 'anleitung',
+          builder: (ctx, _) => const AppAnleitungScreen(),
+          routes: [
+            GoRoute(
+              path   : 'symbole',
+              builder: (ctx, _) => const SymbolAnleitungScreen(),
+            ),
+          ],
+        ),
+      ],
     ),
 
     // ── Sozialmedien (فاز ۱۰ — LIVE) ────────────────────────

@@ -1,108 +1,83 @@
 // FILE: test/verbformen_test.dart
-// PURPOSE: Wächter zu den neuen Verbformen (Entscheidung Lukas 2026-12-16):
-//          untrennbar = Ring am Rand, gemischt = halb wellig, unregelmäßig =
-//          wellig mit dickem Rand. (1) Jede neue Form kommt nur aus Daten,
-//          die auf der Karte stehen — fehlt etwas, bleibt die alte Form.
-//          (2) «Die bisherigen Formen ändern sich nicht»: Für jede echte
-//          Verbkarte ohne verbklasse gemischt/unregelmaessig und ohne Präfix
-//          (bei trennbar false) ist das Symbol genau das alte.
-//          (3) Jedes Etikett der Grammatikseiten hat eine Form.
+// PURPOSE: Wächter zu den Verbsymbolen (Entscheidung Lukas 2026-12-28,
+//          docs/zukunft/SYMBOLE.md): glatt = regelmäßig, wellig =
+//          unregelmäßig, halb = gemischt, Loch = Modalverb, leer = Hilfsverb;
+//          Präfix außen = trennbar, innen = untrennbar.
+//          (1) Jede Form kommt nur aus Daten, die auf der Karte stehen —
+//          fehlt etwas, bleibt die einfache Form (nie raten).
+//          (2) Alle echten Verbkarten werden gegen dieselbe Regel geprüft.
 import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vox/core/grammatikon/grammatikon_etiketten.dart';
 import 'package:vox/core/grammatikon/grammatikon_resolver.dart';
 
-Map<String, dynamic> verb(Map<String, dynamic> details) =>
-    {'wortart': 'verb', 'details': details};
-
-(String, String?) form(Map<String, dynamic> details) {
-  final d = GrammatikonResolver.resolve(verb(details));
-  return (d.shape, d.innen);
-}
-
-/// Die Regel vor 2026-12-16 — zum Vergleich.
-String alteForm(Map<String, dynamic> det) {
-  if (det['modalverb'] == true) return 'blob_zahnrad';
-  final r = det['regelmaessig'] == true;
-  if (det['trennbar'] == true) return r ? 'doppel_kreis' : 'doppel_blob';
-  return r ? 'kreis' : 'blob_wellig';
+(String, String, String?) form(Map<String, dynamic> details,
+    [String wort = 'testen']) {
+  final d = GrammatikonResolver.resolve(
+      {'wort': wort, 'wortart': 'verb', 'details': details});
+  return (d.shape, d.fuellung, d.innen);
 }
 
 void main() {
-  test('untrennbar braucht ein Präfix auf der Karte', () {
-    expect(form({'regelmaessig': true, 'trennbar': false}), ('kreis', null));
-    expect(
-        form({'regelmaessig': true, 'trennbar': false,
-              'praefix': {'praefix': 'be', 'grundverb': 'suchen'}}),
-        ('kreis', 'ring_rand'));
-    expect(
-        form({'regelmaessig': false, 'trennbar': false,
-              'praefix': {'praefix': 'ver', 'grundverb': 'stehen'}}),
-        ('blob_wellig', 'ring_rand'));
-  });
-
-  test('gemischt und unregelmäßig nur mit verbklasse', () {
-    expect(form({'regelmaessig': false, 'verbklasse': 'gemischt'}),
-        ('blob_halb', null));
-    expect(form({'regelmaessig': false, 'verbklasse': 'unregelmaessig'}),
-        ('blob_irregulaer', null));
+  test('Umriss: glatt, wellig, halb — gemischt nur mit verbklasse', () {
+    expect(form({'regelmaessig': true}), ('kreis', 'voll', null));
+    expect(form({'regelmaessig': false}), ('blob_wellig', 'voll', null));
     expect(form({'regelmaessig': false, 'verbklasse': 'stark'}),
-        ('blob_wellig', null));
-    expect(form({'regelmaessig': false, 'trennbar': true, 'verbklasse': 'gemischt'}),
-        ('blob_halb', 'ring_mitte'));
+        ('blob_wellig', 'voll', null));
+    expect(form({'regelmaessig': false, 'verbklasse': 'unregelmaessig'}, 'tun'),
+        ('blob_wellig', 'voll', null));
+    expect(form({'regelmaessig': false, 'verbklasse': 'gemischt'}),
+        ('blob_halb', 'voll', null));
   });
 
-  test('bisherige Formen bleiben', () {
-    expect(form({'modalverb': true, 'regelmaessig': false}), ('blob_zahnrad', null));
-    expect(form({'regelmaessig': true, 'trennbar': true}), ('doppel_kreis', null));
-    expect(form({'regelmaessig': false, 'trennbar': true}), ('doppel_blob', null));
+  test('Modalverb und Hilfsverb', () {
+    expect(form({'modalverb': true, 'regelmaessig': false}, 'können'),
+        ('blob_wellig', 'loch', null));
+    for (final w in ['sein', 'haben', 'werden']) {
+      expect(form({'regelmaessig': false}, w), ('blob_wellig', 'leer', null));
+    }
   });
 
-  test('echte Karten: alte Form überall, wo keine neue Angabe da ist', () {
-    final dir = Directory('assets/vocab/verb');
+  test('Präfix: außen = trennbar, innen nur mit Präfix auf der Karte', () {
+    expect(form({'regelmaessig': true, 'trennbar': true}),
+        ('kreis', 'voll', 'praefix_aussen'));
+    expect(
+        form({'regelmaessig': false, 'trennbar': true, 'verbklasse': 'gemischt'}),
+        ('blob_halb', 'voll', 'praefix_aussen'));
+    expect(form({'regelmaessig': true, 'trennbar': false}),
+        ('kreis', 'voll', null));
+    expect(
+        form({
+          'regelmaessig': false,
+          'trennbar': false,
+          'praefix': {'praefix': 'ver', 'grundverb': 'stehen'}
+        }),
+        ('blob_wellig', 'voll', 'praefix_innen'));
+  });
+
+  test('echte Karten: Umriss und Präfix wie auf der Karte', () {
     var geprueft = 0;
-    final abweichend = <String>[];
-    for (final f in dir.listSync().whereType<File>()) {
+    final falsch = <String>[];
+    for (final f in Directory('assets/vocab/verb').listSync().whereType<File>()) {
       if (!f.path.endsWith('.json')) continue;
       final karte = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
       final det = (karte['details'] as Map).cast<String, dynamic>();
-      final klasse = det['verbklasse'];
-      final praefix = det['praefix'];
-      final neu = det['modalverb'] != true &&
-          (klasse == 'gemischt' ||
-              klasse == 'unregelmaessig' ||
-              (det['trennbar'] != true && praefix is Map));
-      if (neu) continue;
-      geprueft++;
       final d = GrammatikonResolver.resolve(karte);
-      if (d.shape != alteForm(det) || d.innen != null) {
-        abweichend.add('${f.path}: ${d.shape}/${d.innen}');
+      final wellig =
+          det['modalverb'] == true || det['regelmaessig'] != true;
+      final umriss = det['verbklasse'] == 'gemischt' && det['modalverb'] != true
+          ? 'blob_halb'
+          : wellig
+              ? 'blob_wellig'
+              : 'kreis';
+      if (d.shape != umriss ||
+          (d.innen == 'praefix_aussen') != (det['trennbar'] == true)) {
+        falsch.add('${f.path}: ${d.shape}/${d.fuellung}/${d.innen}');
       }
+      geprueft++;
     }
-    expect(geprueft, greaterThan(1000));
-    expect(abweichend, isEmpty, reason: abweichend.take(20).join('\n'));
-  });
-
-  test('jedes Etikett der Grammatikseiten hat eine Form', () {
-    for (final t in ['regelmaessig', 'stark', 'gemischt', 'irregular', 'modal',
-        'trennbar', 'untrennbar', 'wechselpraefix']) {
-      expect(GrammatikonEtiketten.verbTyp(t), isNotNull, reason: t);
-    }
-    for (final k in ['dativ', 'akkusativ', 'dativ_akkusativ']) {
-      expect(GrammatikonEtiketten.kasus(k), isNotNull, reason: k);
-    }
-    for (final g in ['always_akkusativ', 'always_dativ', 'two_way']) {
-      expect(GrammatikonEtiketten.praepGruppe(g), isNotNull, reason: g);
-    }
-    for (final k in ['nullposition', 'nebensatz', 'adverbial',
-        'doppelkonnektor', 'praeposition', 'relativsatz']) {
-      expect(GrammatikonEtiketten.konnektor(k), isNotNull, reason: k);
-    }
-    expect(GrammatikonEtiketten.hilfsverb('sein'), isNotNull);
-    expect(GrammatikonEtiketten.hilfsverb('haben'), isNotNull);
-    // «haben oder sein»: keine eigene Form — lieber keine als eine falsche.
-    expect(GrammatikonEtiketten.hilfsverb('haben_oder_sein'), isNull);
+    expect(geprueft, greaterThan(5000));
+    expect(falsch, isEmpty, reason: falsch.take(20).join('\n'));
   });
 }

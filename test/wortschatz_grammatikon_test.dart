@@ -83,11 +83,11 @@ void main() {
   test('B-10: Konnektor bekommt IMMER ein Symbol — mit Untertyp genauer, '
       'ohne Untertyp den Standardfall', () {
     final ohne = grammatikonKarteAus(wort(WordType.konnektor))!;
-    expect(GrammatikonResolver.resolve(ohne).shape, 'kurve_u');
+    expect(GrammatikonResolver.resolve(ohne).shape, 'linie_mitte');
 
     final mit = grammatikonKarteAus(
         wort(WordType.konnektor, grammatikDetail: 'subordinierend'))!;
-    expect(GrammatikonResolver.resolve(mit).shape, 'kurve_welle');
+    expect(GrammatikonResolver.resolve(mit).shape, 'linie_ende');
   });
 
   test('Adjektiv, Pronomen, Zahl, Modalpartikel bekommen ein Symbol', () {
