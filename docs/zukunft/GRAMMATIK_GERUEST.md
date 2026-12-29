@@ -94,6 +94,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۲ ✅ (2026-12-29):** فصل‌های A9 تا A12 کامل شد؛ دو درس تازه: `ja-nein-fragen` (A10)، `satzklammer` (A12).
+
 **مرحله‌ی ۴، دور ۱ ✅ (2026-12-29):** فصل‌های A1 تا A8 و A20 کامل شد (تیک `م۴` در بند ۹، عددها در بند ۱۱). درس تازه: `personalpronomen-akkusativ-dativ` (A20)، از `personalpronomen` جدا شد. ⏳ یک کار برای فصل A24: مثال و تمرین‌های Perfekt در `regelmaessige-verben` (A2) بعد از خواندن ص ۶۰ به درس Perfekt بروند (با `key`).
 
 **مرحله‌ی ۱ ✅ (2026-12-28):**
@@ -134,10 +136,10 @@
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| A9 | W-Fragen | A1 | 26 | ✅ | ✅ | [ ] |
-| A10 | Ja/Nein-Fragen | A1 | 28 | ✅ | خالی | [ ] |
-| A11 | Wortstellung im Satz, Teil 1 | A1 | 30 | ✅ | ✅ | [ ] |
-| A12 | Wortstellung im Satz, Teil 2 (Satzklammer) | A1 | 32 | ✅ | خالی | [ ] |
+| A9 | W-Fragen | A1 | 26 | ✅ | ✅ | ✅ |
+| A10 | Ja/Nein-Fragen | A1 | 28 | ✅ | ✅ | ✅ |
+| A11 | Wortstellung im Satz, Teil 1 | A1 | 30 | ✅ | ✅ | ✅ |
+| A12 | Wortstellung im Satz, Teil 2 (Satzklammer) | A1 | 32 | ✅ | ✅ | ✅ |
 
 #### A-3. Pronomen, Nomen und Artikel
 
@@ -748,4 +750,8 @@
 | **A6** | 70 | 49 | 77 |
 | **A7** | 52 | 13 | 54 |
 | **A8** | 56 | 22 | 58 |
+| **A9** | 42 | 22 | 46 |
+| **A10** | 42 | 0 | 43 |
+| **A11** | 36 | 12 | 37 |
+| **A12** | 43 | 0 | 43 |
 | **A20** | 53 | 0 | 56 |

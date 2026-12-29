@@ -148,6 +148,63 @@
        "en": "What is your name?"
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Fragewort + Nomen: um wie viel Uhr",
+     "headingFA": "ساعت و تعداد: um wie viel Uhr",
+     "headingEN": "Question word + noun: um wie viel Uhr",
+     "bodyDE": "Nach der Uhrzeit fragt man mit wann oder genauer mit um wie viel Uhr. Die ganze Gruppe steht auf Position 1.",
+     "teile": [
+      {
+       "fa": "برای ساعت دقیق um wie viel Uhr می‌پرسیم. همه‌ی این کلمه‌ها با هم یک بخش‌اند و اول جمله می‌آیند:",
+       "en": "For an exact time we ask um wie viel Uhr. All these words form one part and come first:"
+      },
+      {
+       "de": "**Um wie viel Uhr** kommst du?",
+       "fa": "ساعت چند می‌آیی؟",
+       "en": "What time are you coming?"
+      },
+      {
+       "de": "**Was** sind Sie von Beruf?",
+       "fa": "شغلتان چیست؟",
+       "en": "What do you do for a living?"
+      },
+      {
+       "de": "**Wie alt** ist deine Tochter?",
+       "fa": "دخترت چند سالش است؟",
+       "en": "How old is your daughter?"
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Position 1, 2, 3",
+     "headingFA": "ترتیب: کلمه‌ی پرسشی، فعل، فاعل",
+     "headingEN": "Order: question word, verb, subject",
+     "bodyDE": "Fragewort – Verb – Subjekt. Gibt es ein zweites Verb, steht es am Ende: Wohin willst du gehen?",
+     "teile": [
+      {
+       "fa": "اگر جمله دو فعل داشته باشد، فعل دوم مثل همیشه آخر می‌آید:",
+       "en": "If the sentence has two verbs, the second goes to the end as usual:"
+      },
+      {
+       "de": "**Was möchtest** du **trinken**?",
+       "fa": "چه می‌نوشی؟",
+       "en": "What would you like to drink?"
+      },
+      {
+       "de": "**Wann hast** du das Haus **gekauft**?",
+       "fa": "کی خانه را خریدی؟",
+       "en": "When did you buy the house?"
+      },
+      {
+       "de": "Was du möchtest trinken?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -188,7 +245,28 @@
      "german": "Wie funktioniert diese Maschine?",
      "meaningFA": "این دستگاه چطور کار می‌کند؟",
      "meaningEN": "How does this machine work?"
+    },
+    {
+     "id": "ex-7",
+     "german": "Um wie viel Uhr fährt der letzte Bus?",
+     "meaningFA": "آخرین اتوبوس ساعت چند می‌رود؟",
+     "meaningEN": "What time does the last bus leave?"
+    },
+    {
+     "id": "ex-8",
+     "german": "Woher kommt dieser Käse?",
+     "meaningFA": "این پنیر از کجاست؟",
+     "meaningEN": "Where does this cheese come from?"
+    },
+    {
+     "id": "ex-9",
+     "german": "Wohin gehen wir nach dem Kurs?",
+     "meaningFA": "بعد از کلاس کجا می‌رویم؟",
+     "meaningEN": "Where are we going after class?"
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -245,6 +323,53 @@
        ]
       }
      ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Aufbau der W-Frage",
+     "titleFA": "ساختار سؤال با کلمه‌ی پرسشی",
+     "titleEN": "Structure of a w-question",
+     "style": "simple",
+     "columns": [
+      "Position 1",
+      "Position 2",
+      "Subjekt",
+      "Rest"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Wie",
+       "cells": [
+        "heißen",
+        "Sie?",
+        ""
+       ]
+      },
+      {
+       "rowLabel": "Wohin",
+       "cells": [
+        "fährst",
+        "du",
+        "morgen?"
+       ]
+      },
+      {
+       "rowLabel": "Wie viele Koffer",
+       "cells": [
+        "habt",
+        "ihr?",
+        ""
+       ]
+      },
+      {
+       "rowLabel": "Mit wem",
+       "cells": [
+        "will",
+        "er",
+        "sprechen?"
+       ]
+      }
+     ]
     }
    ],
    "relatedSlugs": [
@@ -259,7 +384,19 @@
     "ex-frag-5",
     "ex-frag-6",
     "ex-frag-7",
-    "ex-frag-8"
+    "ex-frag-8",
+    "ex-fragewoerter-k1",
+    "ex-fragewoerter-k2",
+    "ex-fragewoerter-k3",
+    "ex-fragewoerter-k4",
+    "ex-fragewoerter-k5",
+    "ex-fragewoerter-k6",
+    "ex-fragewoerter-k7",
+    "ex-fragewoerter-k8",
+    "ex-fragewoerter-k9",
+    "ex-fragewoerter-k10",
+    "ex-fragewoerter-k11",
+    "ex-fragewoerter-k12"
    ]
   },
   {
@@ -484,7 +621,273 @@
     "ex-fragen-genauer-5",
     "ex-fragen-genauer-6",
     "ex-fragen-genauer-7",
-    "ex-fragen-genauer-8"
+    "ex-fragen-genauer-8",
+    "ex-fragen-genauer-k1",
+    "ex-fragen-genauer-k2",
+    "ex-fragen-genauer-k3",
+    "ex-fragen-genauer-k4",
+    "ex-fragen-genauer-k5"
+   ]
+  },
+  {
+   "id": "ja-nein-fragen",
+   "slug": "ja-nein-fragen",
+   "titleDE": "Kommst du mit? Ja, nein, doch",
+   "titleFA": "سؤال بله/خیر: ja، nein، doch",
+   "titleEN": "Yes/no questions: ja, nein, doch",
+   "levels": [
+    "A1"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Das Verb kommt zuerst",
+     "headingFA": "اول فعل",
+     "headingEN": "The verb comes first",
+     "bodyDE": "Bei einer Ja/Nein-Frage tauschen Verb und Subjekt den Platz: Er kommt heute. Kommt er heute? Ein Wort für «آیا» gibt es im Deutschen nicht.",
+     "teile": [
+      {
+       "fa": "از یک جمله‌ی خبری سؤال می‌سازی: فقط جای فعل و فاعل را عوض کن. کلمه‌ای برای «آیا» لازم نیست:",
+       "en": "To turn a statement into a question, just swap verb and subject. No extra word is needed:"
+      },
+      {
+       "de": "**Du kommst** heute.",
+       "fa": "امروز می‌آیی.",
+       "en": "You are coming today."
+      },
+      {
+       "de": "**Kommst du** heute?",
+       "fa": "امروز می‌آیی؟",
+       "en": "Are you coming today?"
+      },
+      {
+       "de": "Du heute kommst?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "با دو فعل، فقط فعل صرف‌شده اول می‌آید. فعل دوم آخر جمله می‌ماند:",
+       "en": "With two verbs only the conjugated one comes first. The second stays at the end:"
+      },
+      {
+       "de": "**Kannst** du mich **hören**?",
+       "fa": "صدایم را می‌شنوی؟",
+       "en": "Can you hear me?"
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Antworten: ja und nein",
+     "headingFA": "جواب: ja و nein",
+     "headingEN": "Answers: ja and nein",
+     "bodyDE": "Auf eine normale Frage antwortet man mit ja oder nein. Danach kann ein ganzer Satz stehen; das Komma trennt.",
+     "teile": [
+      {
+       "fa": "به سؤال معمولی با ja یا nein جواب می‌دهیم. بعد از آن اگر بخواهیم یک جمله می‌آید:",
+       "en": "A normal question is answered with ja or nein. A full sentence can follow:"
+      },
+      {
+       "de": "Haben Sie Kinder? – **Ja**, zwei.",
+       "fa": "بچه دارید؟ بله، دو تا.",
+       "en": "Do you have children? Yes, two."
+      },
+      {
+       "de": "Haben Sie Kinder? – **Nein**, noch nicht.",
+       "fa": "بچه دارید؟ نه، هنوز نه.",
+       "en": "Do you have children? No, not yet."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "doch: Ja auf eine negative Frage",
+     "headingFA": "doch: جواب «چرا»",
+     "headingEN": "doch: yes to a negative question",
+     "bodyDE": "Steht in der Frage nicht oder kein und ist die Antwort positiv, sagt man doch. Ist die Antwort negativ, sagt man nein.",
+     "teile": [
+      {
+       "fa": "وقتی در سؤال nicht یا kein هست و جواب مثبت است، ja درست نیست. doch درست مثل «چرا» در فارسی است:",
+       "en": "When the question contains nicht or kein and the answer is positive, ja is wrong. German uses doch:"
+      },
+      {
+       "de": "Kommst du **nicht** mit? – **Doch**, natürlich!",
+       "fa": "نمی‌آیی؟ چرا، حتماً!",
+       "en": "Aren't you coming along? Yes, of course I am!"
+      },
+      {
+       "de": "Hast du **keinen** Hunger? – **Doch**, sehr!",
+       "fa": "گرسنه نیستی؟ چرا، خیلی!",
+       "en": "Aren't you hungry? Yes, very!"
+      },
+      {
+       "de": "Hast du **keinen** Hunger? – **Nein**, ich habe schon gegessen.",
+       "fa": "گرسنه نیستی؟ نه، غذا خورده‌ام.",
+       "en": "Aren't you hungry? No, I have already eaten."
+      },
+      {
+       "de": "Kommst du nicht mit? – Ja, natürlich!",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Höflich bitten: Könnten Sie …? Würden Sie …?",
+     "headingFA": "خواهش مؤدبانه: Könnten Sie …؟ Würden Sie …؟",
+     "headingEN": "Polite requests: Könnten Sie …? Würden Sie …?",
+     "bodyDE": "Eine Bitte klingt als Frage freundlicher. Am höflichsten sind Könnten Sie …? und Würden Sie …? Der Infinitiv steht am Ende, bitte in der Mitte.",
+     "teile": [
+      {
+       "fa": "خواهش اگر به شکل سؤال باشد، مؤدبانه‌تر است. این دو شکل را همین‌طور حفظ کن؛ مصدر آخر می‌آید:",
+       "en": "A request sounds friendlier as a question. Learn these two forms as they are; the infinitive goes to the end:"
+      },
+      {
+       "de": "**Könnten Sie** mir bitte **helfen**?",
+       "fa": "می‌شود لطفاً کمکم کنید؟",
+       "en": "Could you help me, please?"
+      },
+      {
+       "de": "**Würden Sie** bitte hier **unterschreiben**?",
+       "fa": "می‌شود لطفاً اینجا امضا کنید؟",
+       "en": "Would you sign here, please?"
+      },
+      {
+       "fa": "با دوستان:",
+       "en": "With friends:"
+      },
+      {
+       "de": "**Könntest du** bitte leiser **sein**?",
+       "fa": "می‌شود لطفاً آرام‌تر باشی؟",
+       "en": "Could you be a bit quieter, please?"
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wohnst du noch bei deinen Eltern?",
+     "meaningFA": "هنوز پیش پدر و مادرت زندگی می‌کنی؟",
+     "meaningEN": "Do you still live with your parents?"
+    },
+    {
+     "id": "ex-2",
+     "german": "Ist dieser Platz noch frei?",
+     "meaningFA": "این صندلی خالی است؟",
+     "meaningEN": "Is this seat still free?"
+    },
+    {
+     "id": "ex-3",
+     "german": "Muss ich das Formular heute abgeben?",
+     "meaningFA": "باید فرم را امروز تحویل بدهم؟",
+     "meaningEN": "Do I have to hand in the form today?"
+    },
+    {
+     "id": "ex-4",
+     "german": "Schmeckt dir der Kuchen nicht? – Doch, er ist lecker!",
+     "meaningFA": "از کیک خوشت نمی‌آید؟ چرا، خوشمزه است!",
+     "meaningEN": "Don't you like the cake? Yes, I do, it's delicious!"
+    },
+    {
+     "id": "ex-5",
+     "german": "Könnten Sie das bitte wiederholen?",
+     "meaningFA": "می‌شود لطفاً این را تکرار کنید؟",
+     "meaningEN": "Could you repeat that, please?"
+    },
+    {
+     "id": "ex-6",
+     "german": "Würden Sie mir bitte den Weg zeigen?",
+     "meaningFA": "می‌شود لطفاً راه را نشانم بدهید؟",
+     "meaningEN": "Would you show me the way, please?"
+    },
+    {
+     "id": "ex-7",
+     "german": "Habt ihr keine Hausaufgaben? – Doch, leider.",
+     "meaningFA": "تکلیف ندارید؟ چرا، متأسفانه.",
+     "meaningEN": "Don't you have any homework? Yes, unfortunately."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Welche Antwort?",
+     "titleFA": "کدام جواب؟",
+     "titleEN": "Which answer?",
+     "style": "simple",
+     "columns": [
+      "Frage",
+      "Antwort +",
+      "Antwort –"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Kommst du?",
+       "cells": [
+        "Ja, ich komme.",
+        "Nein, ich komme nicht."
+       ]
+      },
+      {
+       "rowLabel": "Kommst du nicht?",
+       "cells": [
+        "Doch, ich komme.",
+        "Nein, ich komme nicht."
+       ]
+      },
+      {
+       "rowLabel": "Hast du kein Auto?",
+       "cells": [
+        "Doch, ich habe eins.",
+        "Nein, ich habe keins."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "fragewoerter",
+    "satzarten"
+   ],
+   "exerciseSlugs": [
+    "ex-ja-nein-fragen-k1",
+    "ex-ja-nein-fragen-k2",
+    "ex-ja-nein-fragen-k3",
+    "ex-ja-nein-fragen-k4",
+    "ex-ja-nein-fragen-k5",
+    "ex-ja-nein-fragen-k6",
+    "ex-ja-nein-fragen-k7",
+    "ex-ja-nein-fragen-k8",
+    "ex-ja-nein-fragen-k9",
+    "ex-ja-nein-fragen-k10",
+    "ex-ja-nein-fragen-k11",
+    "ex-ja-nein-fragen-k12",
+    "ex-ja-nein-fragen-k13",
+    "ex-ja-nein-fragen-k14",
+    "ex-ja-nein-fragen-k15",
+    "ex-ja-nein-fragen-k16",
+    "ex-ja-nein-fragen-k17",
+    "ex-ja-nein-fragen-k18",
+    "ex-ja-nein-fragen-k19",
+    "ex-ja-nein-fragen-k20",
+    "ex-ja-nein-fragen-k21",
+    "ex-ja-nein-fragen-k22",
+    "ex-ja-nein-fragen-k23",
+    "ex-ja-nein-fragen-k24",
+    "ex-ja-nein-fragen-k25",
+    "ex-ja-nein-fragen-k26",
+    "ex-ja-nein-fragen-k27",
+    "ex-ja-nein-fragen-k28",
+    "ex-ja-nein-fragen-k29",
+    "ex-ja-nein-fragen-k30",
+    "ex-ja-nein-fragen-k31",
+    "ex-ja-nein-fragen-k32",
+    "ex-ja-nein-fragen-k33"
    ]
   },
   {
@@ -3378,6 +3781,1501 @@
      "de": "Ich möchte bitte ein Glas Wasser.",
      "fa": "لطفاً یک لیوان آب می‌خواهم.",
      "en": "I would like a glass of water, please."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k1",
+   "lessonSlug": "fragewoerter",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt zur Frage? Verbinde.",
+   "promptFA": "کدام جواب به سؤال می‌خورد؟ وصل کن.",
+   "promptEN": "Which answer goes with the question? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wie heißen Sie?",
+      "right": "Keller, Martin Keller."
+     },
+     {
+      "left": "Wo arbeiten Sie?",
+      "right": "In einer Bäckerei."
+     },
+     {
+      "left": "Woher kommen Sie?",
+      "right": "Aus Ghana."
+     },
+     {
+      "left": "Was sind Sie von Beruf?",
+      "right": "Elektriker."
+     },
+     {
+      "left": "Wie alt sind Sie?",
+      "right": "Vierzig."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "wer: Person; was: Sache; wann: Zeit; wie: Art, Name; warum: Grund.",
+   "erklaerung": [
+    {
+     "fa": "به جواب نگاه کن: آدم با wer، چیز با was، زمان با wann، دلیل با warum پرسیده می‌شود.",
+     "en": "Look at the answer: a person takes wer, a thing was, a time wann, a reason warum."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k2",
+   "lessonSlug": "fragewoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ kostet der Käse? – Neun Euro das Kilo.",
+    "correctAnswer": "Was",
+    "alternatives": [
+     "Wer",
+     "Wann"
+    ]
+   },
+   "explanationAfterAnswerDE": "wer: Person; was: Sache; wann: Zeit; wie: Art, Name; warum: Grund.",
+   "erklaerung": [
+    {
+     "fa": "به جواب نگاه کن: آدم با wer، چیز با was، زمان با wann، دلیل با warum پرسیده می‌شود.",
+     "en": "Look at the answer: a person takes wer, a thing was, a time wann, a reason warum."
+    },
+    {
+     "de": "Was kostet der Käse? – Neun Euro das Kilo.",
+     "fa": "پنیر چند است؟ کیلویی نه یورو.",
+     "en": "How much is the cheese? Nine euros a kilo."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k3",
+   "lessonSlug": "fragewoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ist die Frau dort? – Das ist unsere Ärztin.",
+    "correctAnswer": "Wer",
+    "alternatives": [
+     "Was",
+     "Wo"
+    ]
+   },
+   "explanationAfterAnswerDE": "wer: Person; was: Sache; wann: Zeit; wie: Art, Name; warum: Grund.",
+   "erklaerung": [
+    {
+     "fa": "به جواب نگاه کن: آدم با wer، چیز با was، زمان با wann، دلیل با warum پرسیده می‌شود.",
+     "en": "Look at the answer: a person takes wer, a thing was, a time wann, a reason warum."
+    },
+    {
+     "de": "Wer ist die Frau dort? – Das ist unsere Ärztin.",
+     "fa": "آن خانم کیست؟ پزشک ماست.",
+     "en": "Who is the woman over there? That's our doctor."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k4",
+   "lessonSlug": "fragewoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ öffnet die Post? – Um acht.",
+    "correctAnswer": "Wann",
+    "alternatives": [
+     "Wo",
+     "Was"
+    ]
+   },
+   "explanationAfterAnswerDE": "wer: Person; was: Sache; wann: Zeit; wie: Art, Name; warum: Grund.",
+   "erklaerung": [
+    {
+     "fa": "به جواب نگاه کن: آدم با wer، چیز با was، زمان با wann، دلیل با warum پرسیده می‌شود.",
+     "en": "Look at the answer: a person takes wer, a thing was, a time wann, a reason warum."
+    },
+    {
+     "de": "Wann öffnet die Post? – Um acht.",
+     "fa": "پست کی باز می‌شود؟ ساعت هشت.",
+     "en": "When does the post office open? At eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k5",
+   "lessonSlug": "fragewoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ lernst du so viel? – Weil ich morgen eine Prüfung habe.",
+    "correctAnswer": "Warum",
+    "alternatives": [
+     "Wann",
+     "Wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "wer: Person; was: Sache; wann: Zeit; wie: Art, Name; warum: Grund.",
+   "erklaerung": [
+    {
+     "fa": "به جواب نگاه کن: آدم با wer، چیز با was، زمان با wann، دلیل با warum پرسیده می‌شود.",
+     "en": "Look at the answer: a person takes wer, a thing was, a time wann, a reason warum."
+    },
+    {
+     "de": "Warum lernst du so viel? – Weil ich morgen eine Prüfung habe.",
+     "fa": "چرا این‌قدر درس می‌خوانی؟ چون فردا امتحان دارم.",
+     "en": "Why are you studying so much? Because I have an exam tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k6",
+   "lessonSlug": "fragewoerter",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Um wie viel ___ beginnt der Kurs? – Um neun.",
+    "correctAnswer": "Uhr",
+    "alternatives": [
+     "Zeit",
+     "Stunde"
+    ]
+   },
+   "explanationAfterAnswerDE": "wer: Person; was: Sache; wann: Zeit; wie: Art, Name; warum: Grund.",
+   "erklaerung": [
+    {
+     "fa": "به جواب نگاه کن: آدم با wer، چیز با was، زمان با wann، دلیل با warum پرسیده می‌شود.",
+     "en": "Look at the answer: a person takes wer, a thing was, a time wann, a reason warum."
+    },
+    {
+     "de": "Um wie viel Uhr beginnt der Kurs? – Um neun.",
+     "fa": "کلاس ساعت چند شروع می‌شود؟ ساعت نه.",
+     "en": "What time does the class start? At nine."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k7",
+   "lessonSlug": "fragewoerter",
+   "type": "fillBlank",
+   "promptDE": "wo, woher oder wohin? Ergänze.",
+   "promptFA": "wo، woher یا wohin؟ کامل کن.",
+   "promptEN": "wo, woher or wohin? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ liegt meine Brille? – Auf dem Regal.",
+    "correctAnswer": "Wo",
+    "alternatives": [
+     "Wohin",
+     "Woher"
+    ]
+   },
+   "explanationAfterAnswerDE": "wo: Ort; wohin: Ziel; woher: Herkunft.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت wo است، مقصد wohin و مبدأ woher.",
+     "en": "A fixed place takes wo, a destination wohin, an origin woher."
+    },
+    {
+     "de": "Wo liegt meine Brille? – Auf dem Regal.",
+     "fa": "عینکم کجاست؟ روی قفسه.",
+     "en": "Where are my glasses? On the shelf."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k8",
+   "lessonSlug": "fragewoerter",
+   "type": "fillBlank",
+   "promptDE": "wo, woher oder wohin? Ergänze.",
+   "promptFA": "wo، woher یا wohin؟ کامل کن.",
+   "promptEN": "wo, woher or wohin? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ gehst du so früh? – Zum Bäcker.",
+    "correctAnswer": "Wohin",
+    "alternatives": [
+     "Wo",
+     "Woher"
+    ]
+   },
+   "explanationAfterAnswerDE": "wo: Ort; wohin: Ziel; woher: Herkunft.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت wo است، مقصد wohin و مبدأ woher.",
+     "en": "A fixed place takes wo, a destination wohin, an origin woher."
+    },
+    {
+     "de": "Wohin gehst du so früh? – Zum Bäcker.",
+     "fa": "به این زودی کجا می‌روی؟ نانوایی.",
+     "en": "Where are you going so early? To the baker's."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k9",
+   "lessonSlug": "fragewoerter",
+   "type": "fillBlank",
+   "promptDE": "wo, woher oder wohin? Ergänze.",
+   "promptFA": "wo، woher یا wohin؟ کامل کن.",
+   "promptEN": "wo, woher or wohin? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ hast du die Blumen? – Aus dem Garten.",
+    "correctAnswer": "Woher",
+    "alternatives": [
+     "Wohin",
+     "Wo"
+    ]
+   },
+   "explanationAfterAnswerDE": "wo: Ort; wohin: Ziel; woher: Herkunft.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت wo است، مقصد wohin و مبدأ woher.",
+     "en": "A fixed place takes wo, a destination wohin, an origin woher."
+    },
+    {
+     "de": "Woher hast du die Blumen? – Aus dem Garten.",
+     "fa": "گل‌ها را از کجا آوردی؟ از باغچه.",
+     "en": "Where did you get the flowers? From the garden."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k10",
+   "lessonSlug": "fragewoerter",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wie",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wie",
+   "promptEN": "Put the words in order. Start with: Wie",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Vorname",
+     "Wie",
+     "ist",
+     "Ihr"
+    ],
+    "correctSentence": "Wie ist Ihr Vorname?"
+   },
+   "explanationAfterAnswerDE": "Fragewort auf Position 1, Verb auf Position 2, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی پرسشی اول می‌آید، فعل دوم و بعد فاعل.",
+     "en": "The question word comes first, the verb second, then the subject."
+    },
+    {
+     "de": "Wie ist Ihr Vorname?",
+     "fa": "اسم کوچکتان چیست؟",
+     "en": "What is your first name?"
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k11",
+   "lessonSlug": "fragewoerter",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Was",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Was",
+   "promptEN": "Put the words in order. Start with: Was",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "du",
+     "Abend",
+     "machst",
+     "heute",
+     "Was"
+    ],
+    "correctSentence": "Was machst du heute Abend?"
+   },
+   "explanationAfterAnswerDE": "Fragewort auf Position 1, Verb auf Position 2, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی پرسشی اول می‌آید، فعل دوم و بعد فاعل.",
+     "en": "The question word comes first, the verb second, then the subject."
+    },
+    {
+     "de": "Was machst du heute Abend?",
+     "fa": "امشب چه کار می‌کنی؟",
+     "en": "What are you doing tonight?"
+    }
+   ]
+  },
+  {
+   "id": "ex-fragewoerter-k12",
+   "lessonSlug": "fragewoerter",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wo Sie wohnen?",
+     "Wohnen wo Sie?",
+     "Wo wohnen Sie?"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Fragewort auf Position 1, Verb auf Position 2, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی پرسشی اول می‌آید، فعل دوم و بعد فاعل.",
+     "en": "The question word comes first, the verb second, then the subject."
+    },
+    {
+     "de": "Wo wohnen Sie?",
+     "fa": "کجا زندگی می‌کنید؟",
+     "en": "Where do you live?"
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-k1",
+   "lessonSlug": "fragen-genauer",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt zum Fragewort? Verbinde.",
+   "promptFA": "کدام جواب به کلمه‌ی پرسشی می‌خورد؟ وصل کن.",
+   "promptEN": "Which answer fits the question word? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wer ruft an?",
+      "right": "Der Nachbar."
+     },
+     {
+      "left": "Wen rufst du an?",
+      "right": "Den Nachbarn."
+     },
+     {
+      "left": "Wem schreibst du?",
+      "right": "Dem Nachbarn."
+     },
+     {
+      "left": "Mit wem redest du?",
+      "right": "Mit dem Nachbarn."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "wer: Nominativ; wen: Akkusativ; wem: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "برای فاعل wer، برای Akkusativ کلمه‌ی wen و برای Dativ کلمه‌ی wem.",
+     "en": "wer for the subject, wen for the accusative, wem for the dative."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-k2",
+   "lessonSlug": "fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ suchst du? – Meine Schwester.",
+    "correctAnswer": "Wen",
+    "alternatives": [
+     "Wem",
+     "Wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "wer: Nominativ; wen: Akkusativ; wem: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "برای فاعل wer، برای Akkusativ کلمه‌ی wen و برای Dativ کلمه‌ی wem.",
+     "en": "wer for the subject, wen for the accusative, wem for the dative."
+    },
+    {
+     "de": "Wen suchst du? – Meine Schwester.",
+     "fa": "دنبال چه کسی می‌گردی؟ خواهرم.",
+     "en": "Who are you looking for? My sister."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-k3",
+   "lessonSlug": "fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ schmeckt der Kuchen nicht? – Mir.",
+    "correctAnswer": "Wem",
+    "alternatives": [
+     "Wen",
+     "Wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "wer: Nominativ; wen: Akkusativ; wem: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "برای فاعل wer، برای Akkusativ کلمه‌ی wen و برای Dativ کلمه‌ی wem.",
+     "en": "wer for the subject, wen for the accusative, wem for the dative."
+    },
+    {
+     "de": "Wem schmeckt der Kuchen nicht? – Mir.",
+     "fa": "چه کسی از کیک خوشش نمی‌آید؟ من.",
+     "en": "Who doesn't like the cake? I don't."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-k4",
+   "lessonSlug": "fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Von ___ ist der Brief? – Von meiner Tante.",
+    "correctAnswer": "wem",
+    "alternatives": [
+     "wen",
+     "wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Fragewort.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از کلمه‌ی پرسشی می‌آید.",
+     "en": "The preposition goes before the question word."
+    },
+    {
+     "de": "Von wem ist der Brief? – Von meiner Tante.",
+     "fa": "نامه از کیست؟ از خاله‌ام.",
+     "en": "Who is the letter from? From my aunt."
+    }
+   ]
+  },
+  {
+   "id": "ex-fragen-genauer-k5",
+   "lessonSlug": "fragen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Für ___ kochst du? – Für meine Gäste.",
+    "correctAnswer": "wen",
+    "alternatives": [
+     "wem",
+     "wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Fragewort.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از کلمه‌ی پرسشی می‌آید.",
+     "en": "The preposition goes before the question word."
+    },
+    {
+     "de": "Für wen kochst du? – Für meine Gäste.",
+     "fa": "برای چه کسی آشپزی می‌کنی؟ برای مهمان‌هایم.",
+     "en": "Who are you cooking for? For my guests."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k1",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wohnen",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wohnen",
+   "promptEN": "Put the words in order. Start with: Wohnen",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Feldkirch",
+     "Sie",
+     "in",
+     "Wohnen"
+    ],
+    "correctSentence": "Wohnen Sie in Feldkirch?"
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Wohnen Sie in Feldkirch?",
+     "fa": "در فلدکیرش زندگی می‌کنید؟",
+     "en": "Do you live in Feldkirch?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k2",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Sprichst",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Sprichst",
+   "promptEN": "Put the words in order. Start with: Sprichst",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "du",
+     "Arabisch",
+     "Sprichst"
+    ],
+    "correctSentence": "Sprichst du Arabisch?"
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Sprichst du Arabisch?",
+     "fa": "عربی حرف می‌زنی؟",
+     "en": "Do you speak Arabic?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k3",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Hast",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Hast",
+   "promptEN": "Put the words in order. Start with: Hast",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Bruder",
+     "einen",
+     "du",
+     "Hast"
+    ],
+    "correctSentence": "Hast du einen Bruder?"
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Hast du einen Bruder?",
+     "fa": "برادر داری؟",
+     "en": "Do you have a brother?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k4",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ist",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ist",
+   "promptEN": "Put the words in order. Start with: Ist",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Tochter",
+     "verheiratet",
+     "deine",
+     "Ist",
+     "schon"
+    ],
+    "correctSentence": "Ist deine Tochter schon verheiratet?"
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Ist deine Tochter schon verheiratet?",
+     "fa": "دخترت ازدواج کرده است؟",
+     "en": "Is your daughter married yet?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k5",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Arbeitet",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Arbeitet",
+   "promptEN": "Put the words in order. Start with: Arbeitet",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Winter",
+     "hier",
+     "Arbeitet",
+     "Frau"
+    ],
+    "correctSentence": "Arbeitet Frau Winter hier?"
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Arbeitet Frau Winter hier?",
+     "fa": "خانم وینتر اینجا کار می‌کند؟",
+     "en": "Does Ms Winter work here?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k6",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie trinken Kaffee.",
+    "instructionDE": "Mach daraus eine Ja/Nein-Frage. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به سؤال بله/خیر تبدیل کن. کل جمله را بنویس.",
+    "instructionEN": "Turn it into a yes/no question. Write the whole sentence.",
+    "correctAnswer": "Trinken Sie Kaffee?"
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Trinken Sie Kaffee?",
+     "fa": "قهوه می‌نوشید؟",
+     "en": "Do you drink coffee?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k7",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Markt ist am Samstag offen.",
+    "instructionDE": "Mach daraus eine Ja/Nein-Frage. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به سؤال بله/خیر تبدیل کن. کل جمله را بنویس.",
+    "instructionEN": "Turn it into a yes/no question. Write the whole sentence.",
+    "correctAnswer": "Ist der Markt am Samstag offen?"
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Ist der Markt am Samstag offen?",
+     "fa": "بازار شنبه باز است؟",
+     "en": "Is the market open on Saturday?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k8",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ihr könnt morgen kommen.",
+    "instructionDE": "Mach daraus eine Ja/Nein-Frage. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به سؤال بله/خیر تبدیل کن. کل جمله را بنویس.",
+    "instructionEN": "Turn it into a yes/no question. Write the whole sentence.",
+    "correctAnswer": "Könnt ihr morgen kommen?"
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Könnt ihr morgen kommen?",
+     "fa": "فردا می‌توانید بیایید؟",
+     "en": "Can you come tomorrow?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k9",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "multipleChoice",
+   "promptDE": "„Nein, ich spiele nicht Klavier, nur Gitarre.“ Wie war die Frage?",
+   "promptFA": "سؤال چه بوده است؟",
+   "promptEN": "What was the question?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Spielst du Klavier?",
+     "Spielt er Klavier?",
+     "Wo spielst du Klavier?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Nein, ich spiele nicht Klavier, nur Gitarre.",
+     "fa": "نه، پیانو نمی‌زنم، فقط گیتار.",
+     "en": "No, I don't play the piano, only the guitar."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k10",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "multipleChoice",
+   "promptDE": "„Nein, ich habe kein Auto.“ Wie war die Frage?",
+   "promptFA": "سؤال چه بوده است؟",
+   "promptEN": "What was the question?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wer hat ein Auto?",
+     "Haben Sie ein Auto?",
+     "Was haben Sie?"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Nein, ich habe kein Auto.",
+     "fa": "نه، ماشین ندارم.",
+     "en": "No, I don't have a car."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k11",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "multipleChoice",
+   "promptDE": "„Ja, er arbeitet als Koch.“ Wie war die Frage?",
+   "promptFA": "سؤال چه بوده است؟",
+   "promptEN": "What was the question?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Was ist er von Beruf?",
+     "Wo ist der Koch?",
+     "Ist er Koch von Beruf?"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Ja, er arbeitet als Koch.",
+     "fa": "بله، او آشپز است.",
+     "en": "Yes, he works as a cook."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k12",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "multipleChoice",
+   "promptDE": "„Ja, schon zehn Jahre.“ Wie war die Frage?",
+   "promptFA": "سؤال چه بوده است؟",
+   "promptEN": "What was the question?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wie lange wohnt ihr hier?",
+     "Wohnt ihr schon lange hier?",
+     "Wo wohnt ihr?"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Ja, schon zehn Jahre.",
+     "fa": "بله، ده سال است.",
+     "en": "Yes, for ten years now."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k13",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt? Verbinde.",
+   "promptFA": "کدام جواب می‌خورد؟ وصل کن.",
+   "promptEN": "Which answer fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Hast du Zeit?",
+      "right": "Ja, den ganzen Abend."
+     },
+     {
+      "left": "Hast du keine Zeit?",
+      "right": "Doch, aber erst um sechs."
+     },
+     {
+      "left": "Bist du Paul?",
+      "right": "Nein, ich heiße Peter."
+     },
+     {
+      "left": "Trinkst du nicht gern Tee?",
+      "right": "Doch, sehr gern sogar."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage mit nicht/kein, positive Antwort: doch.",
+   "erklaerung": [
+    {
+     "fa": "سؤال nicht یا kein دارد و جواب مثبت است، پس doch.",
+     "en": "The question contains nicht or kein and the answer is positive, so doch."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k14",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt? Verbinde.",
+   "promptFA": "کدام جواب می‌خورد؟ وصل کن.",
+   "promptEN": "Which answer fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Kommt Lisa heute?",
+      "right": "Nein, sie ist krank."
+     },
+     {
+      "left": "Kommt Lisa nicht mit?",
+      "right": "Doch, sie holt nur ihre Jacke."
+     },
+     {
+      "left": "Hat Tom keine Kinder?",
+      "right": "Doch, zwei Söhne."
+     },
+     {
+      "left": "Isst du Fleisch?",
+      "right": "Ja, aber nur selten."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage mit nicht/kein, positive Antwort: doch.",
+   "erklaerung": [
+    {
+     "fa": "سؤال nicht یا kein دارد و جواب مثبت است، پس doch.",
+     "en": "The question contains nicht or kein and the answer is positive, so doch."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k15",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze: Ja, Nein oder Doch.",
+   "promptFA": "کامل کن: Ja، Nein یا Doch.",
+   "promptEN": "Fill in: Ja, Nein or Doch.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Magst du keine Schokolade? – ___, ich liebe Schokolade!",
+    "correctAnswer": "Doch",
+    "alternatives": [
+     "Ja",
+     "Nein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage mit nicht/kein, positive Antwort: doch.",
+   "erklaerung": [
+    {
+     "fa": "سؤال nicht یا kein دارد و جواب مثبت است، پس doch.",
+     "en": "The question contains nicht or kein and the answer is positive, so doch."
+    },
+    {
+     "de": "Magst du keine Schokolade? – Doch, ich liebe Schokolade!",
+     "fa": "شکلات دوست نداری؟ چرا، عاشق شکلاتم!",
+     "en": "Don't you like chocolate? Yes, I do, I love chocolate!"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k16",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze: Ja, Nein oder Doch.",
+   "promptFA": "کامل کن: Ja، Nein یا Doch.",
+   "promptEN": "Fill in: Ja, Nein or Doch.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Arbeitest du im Krankenhaus? – ___, seit drei Jahren.",
+    "correctAnswer": "Ja",
+    "alternatives": [
+     "Doch",
+     "Nein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage ohne nicht/kein: ja oder nein.",
+   "erklaerung": [
+    {
+     "fa": "سؤال منفی نیست، پس جواب مثبت ja است.",
+     "en": "The question is not negative, so a positive answer is ja."
+    },
+    {
+     "de": "Arbeitest du im Krankenhaus? – Ja, seit drei Jahren.",
+     "fa": "در بیمارستان کار می‌کنی؟ بله، سه سال است.",
+     "en": "Do you work at the hospital? Yes, for three years."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k17",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze: Ja, Nein oder Doch.",
+   "promptFA": "کامل کن: Ja، Nein یا Doch.",
+   "promptEN": "Fill in: Ja, Nein or Doch.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kommst du nicht mit? – ___, ich bin zu müde.",
+    "correctAnswer": "Nein",
+    "alternatives": [
+     "Doch",
+     "Ja"
+    ]
+   },
+   "explanationAfterAnswerDE": "nein: Es stimmt nicht.",
+   "erklaerung": [
+    {
+     "fa": "جواب منفی همیشه nein است، چه سؤال منفی باشد چه نباشد.",
+     "en": "A negative answer is always nein, whether the question is negative or not."
+    },
+    {
+     "de": "Kommst du nicht mit? – Nein, ich bin zu müde.",
+     "fa": "همراه ما نمی‌آیی؟ نه، خیلی خسته‌ام.",
+     "en": "Aren't you coming along? No, I'm too tired."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k18",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze: Ja, Nein oder Doch.",
+   "promptFA": "کامل کن: Ja، Nein یا Doch.",
+   "promptEN": "Fill in: Ja, Nein or Doch.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Haben Sie keinen Ausweis? – ___, hier ist er.",
+    "correctAnswer": "Doch",
+    "alternatives": [
+     "Ja",
+     "Nein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage mit nicht/kein, positive Antwort: doch.",
+   "erklaerung": [
+    {
+     "fa": "سؤال nicht یا kein دارد و جواب مثبت است، پس doch.",
+     "en": "The question contains nicht or kein and the answer is positive, so doch."
+    },
+    {
+     "de": "Haben Sie keinen Ausweis? – Doch, hier ist er.",
+     "fa": "کارت شناسایی ندارید؟ چرا، بفرمایید.",
+     "en": "Don't you have any ID? Yes, I do, here it is."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k19",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze: Ja, Nein oder Doch.",
+   "promptFA": "کامل کن: Ja، Nein یا Doch.",
+   "promptEN": "Fill in: Ja, Nein or Doch.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ist das dein Schirm? – ___, meiner ist blau.",
+    "correctAnswer": "Nein",
+    "alternatives": [
+     "Doch",
+     "Ja"
+    ]
+   },
+   "explanationAfterAnswerDE": "nein: Es stimmt nicht.",
+   "erklaerung": [
+    {
+     "fa": "جواب منفی همیشه nein است، چه سؤال منفی باشد چه نباشد.",
+     "en": "A negative answer is always nein, whether the question is negative or not."
+    },
+    {
+     "de": "Ist das dein Schirm? – Nein, meiner ist blau.",
+     "fa": "این چتر توست؟ نه، مال من آبی است.",
+     "en": "Is this your umbrella? No, mine is blue."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k20",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze: Ja, Nein oder Doch.",
+   "promptFA": "کامل کن: Ja، Nein یا Doch.",
+   "promptEN": "Fill in: Ja, Nein or Doch.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Regnet es? – ___, nimm einen Schirm mit!",
+    "correctAnswer": "Ja",
+    "alternatives": [
+     "Doch",
+     "Nein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage ohne nicht/kein: ja oder nein.",
+   "erklaerung": [
+    {
+     "fa": "سؤال منفی نیست، پس جواب مثبت ja است.",
+     "en": "The question is not negative, so a positive answer is ja."
+    },
+    {
+     "de": "Regnet es? – Ja, nimm einen Schirm mit!",
+     "fa": "باران می‌آید؟ بله، چتر بردار!",
+     "en": "Is it raining? Yes, take an umbrella!"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k21",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze: Ja, Nein oder Doch.",
+   "promptFA": "کامل کن: Ja، Nein یا Doch.",
+   "promptEN": "Fill in: Ja, Nein or Doch.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ines wohnt in Bern und hat dort viele Freunde. Kennt sie dort niemanden? – ___.",
+    "correctAnswer": "Doch",
+    "alternatives": [
+     "Ja",
+     "Nein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage mit nicht/kein, positive Antwort: doch.",
+   "erklaerung": [
+    {
+     "fa": "سؤال nicht یا kein دارد و جواب مثبت است، پس doch.",
+     "en": "The question contains nicht or kein and the answer is positive, so doch."
+    },
+    {
+     "de": "Ines wohnt in Bern und hat dort viele Freunde. Kennt sie dort niemanden? – Doch.",
+     "fa": "اینس در برن زندگی می‌کند و آنجا دوستان زیادی دارد. آنجا کسی را نمی‌شناسد؟ چرا.",
+     "en": "Ines lives in Bern and has many friends there. Doesn't she know anyone there? Yes, she does."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k22",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze: Ja, Nein oder Doch.",
+   "promptFA": "کامل کن: Ja، Nein یا Doch.",
+   "promptEN": "Fill in: Ja, Nein or Doch.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ines ist Lehrerin, aber sie sucht noch eine Stelle. Hat sie schon Arbeit? – ___.",
+    "correctAnswer": "Nein",
+    "alternatives": [
+     "Doch",
+     "Ja"
+    ]
+   },
+   "explanationAfterAnswerDE": "nein: Es stimmt nicht.",
+   "erklaerung": [
+    {
+     "fa": "جواب منفی همیشه nein است، چه سؤال منفی باشد چه نباشد.",
+     "en": "A negative answer is always nein, whether the question is negative or not."
+    },
+    {
+     "de": "Ines ist Lehrerin, aber sie sucht noch eine Stelle. Hat sie schon Arbeit? – Nein.",
+     "fa": "اینس معلم است، ولی هنوز دنبال کار می‌گردد. کار دارد؟ نه.",
+     "en": "Ines is a teacher, but she is still looking for a job. Does she have work yet? No."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k23",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze: Ja, Nein oder Doch.",
+   "promptFA": "کامل کن: Ja، Nein یا Doch.",
+   "promptEN": "Fill in: Ja, Nein or Doch.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ines kann Deutsch und Spanisch. Kann sie kein Spanisch? – ___.",
+    "correctAnswer": "Doch",
+    "alternatives": [
+     "Ja",
+     "Nein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage mit nicht/kein, positive Antwort: doch.",
+   "erklaerung": [
+    {
+     "fa": "سؤال nicht یا kein دارد و جواب مثبت است، پس doch.",
+     "en": "The question contains nicht or kein and the answer is positive, so doch."
+    },
+    {
+     "de": "Ines kann Deutsch und Spanisch. Kann sie kein Spanisch? – Doch.",
+     "fa": "اینس آلمانی و اسپانیایی بلد است. اسپانیایی بلد نیست؟ چرا.",
+     "en": "Ines speaks German and Spanish. Doesn't she speak Spanish? Yes, she does."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k24",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Eine höfliche Bitte: Ergänze.",
+   "promptFA": "یک خواهش مؤدبانه: کامل کن.",
+   "promptEN": "A polite request: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie mir bitte helfen? Der Koffer ist so schwer.",
+    "correctAnswer": "Könnten",
+    "alternatives": [
+     "Kannst",
+     "Könnt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Könnten Sie …? Würden Sie …? Der Infinitiv steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "خواهش مؤدبانه با Könnten Sie یا Würden Sie شروع می‌شود و مصدر آخر می‌آید.",
+     "en": "A polite request starts with Könnten Sie or Würden Sie, and the infinitive goes to the end."
+    },
+    {
+     "de": "Könnten Sie mir bitte helfen? Der Koffer ist so schwer.",
+     "fa": "می‌شود لطفاً کمکم کنید؟ چمدان خیلی سنگین است.",
+     "en": "Could you help me, please? The suitcase is so heavy."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k25",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Eine höfliche Bitte: Ergänze.",
+   "promptFA": "یک خواهش مؤدبانه: کامل کن.",
+   "promptEN": "A polite request: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Würden Sie bitte das Licht ___?",
+    "correctAnswer": "ausmachen",
+    "alternatives": [
+     "macht aus",
+     "ausgemacht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Könnten Sie …? Würden Sie …? Der Infinitiv steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "خواهش مؤدبانه با Könnten Sie یا Würden Sie شروع می‌شود و مصدر آخر می‌آید.",
+     "en": "A polite request starts with Könnten Sie or Würden Sie, and the infinitive goes to the end."
+    },
+    {
+     "de": "Würden Sie bitte das Licht ausmachen?",
+     "fa": "می‌شود لطفاً چراغ را خاموش کنید؟",
+     "en": "Would you turn off the light, please?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k26",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Geben Sie mir das Brot!",
+    "instructionDE": "Bitte höflich mit „Könnten Sie … bitte …?“. Schreib den ganzen Satz.",
+    "instructionFA": "مؤدبانه با Könnten Sie بگو و bitte را بعد از mir بگذار. کل جمله را بنویس.",
+    "instructionEN": "Ask politely with \"Könnten Sie\" and put \"bitte\" after \"mir\". Write the whole sentence.",
+    "correctAnswer": "Könnten Sie mir bitte das Brot geben?"
+   },
+   "explanationAfterAnswerDE": "Könnten Sie …? Würden Sie …? Der Infinitiv steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "خواهش مؤدبانه با Könnten Sie یا Würden Sie شروع می‌شود و مصدر آخر می‌آید.",
+     "en": "A polite request starts with Könnten Sie or Würden Sie, and the infinitive goes to the end."
+    },
+    {
+     "de": "Könnten Sie mir bitte das Brot geben?",
+     "fa": "می‌شود لطفاً نان را به من بدهید؟",
+     "en": "Could you pass me the bread, please?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k27",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Schließen Sie die Tür!",
+    "instructionDE": "Bitte höflich mit „Würden Sie bitte …?“. Schreib den ganzen Satz.",
+    "instructionFA": "مؤدبانه با Würden Sie bitte بگو. کل جمله را بنویس.",
+    "instructionEN": "Ask politely with \"Würden Sie bitte\". Write the whole sentence.",
+    "correctAnswer": "Würden Sie bitte die Tür schließen?"
+   },
+   "explanationAfterAnswerDE": "Könnten Sie …? Würden Sie …? Der Infinitiv steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "خواهش مؤدبانه با Könnten Sie یا Würden Sie شروع می‌شود و مصدر آخر می‌آید.",
+     "en": "A polite request starts with Könnten Sie or Würden Sie, and the infinitive goes to the end."
+    },
+    {
+     "de": "Würden Sie bitte die Tür schließen?",
+     "fa": "می‌شود لطفاً در را ببندید؟",
+     "en": "Would you close the door, please?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k28",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sprechen Sie langsamer!",
+    "instructionDE": "Bitte höflich mit „Könnten Sie bitte …?“. Schreib den ganzen Satz.",
+    "instructionFA": "مؤدبانه با Könnten Sie bitte بگو. کل جمله را بنویس.",
+    "instructionEN": "Ask politely with \"Könnten Sie bitte\". Write the whole sentence.",
+    "correctAnswer": "Könnten Sie bitte langsamer sprechen?"
+   },
+   "explanationAfterAnswerDE": "Könnten Sie …? Würden Sie …? Der Infinitiv steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "خواهش مؤدبانه با Könnten Sie یا Würden Sie شروع می‌شود و مصدر آخر می‌آید.",
+     "en": "A polite request starts with Könnten Sie or Würden Sie, and the infinitive goes to the end."
+    },
+    {
+     "de": "Könnten Sie bitte langsamer sprechen?",
+     "fa": "می‌شود لطفاً آهسته‌تر صحبت کنید؟",
+     "en": "Could you speak more slowly, please?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k29",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Würden Sie bitte kurz warten?",
+     "Würden Sie bitte kurz wartet?",
+     "Würden bitte warten Sie kurz?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Könnten Sie …? Würden Sie …? Der Infinitiv steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "خواهش مؤدبانه با Könnten Sie یا Würden Sie شروع می‌شود و مصدر آخر می‌آید.",
+     "en": "A polite request starts with Könnten Sie or Würden Sie, and the infinitive goes to the end."
+    },
+    {
+     "de": "Würden Sie bitte kurz warten?",
+     "fa": "می‌شود لطفاً کمی صبر کنید؟",
+     "en": "Would you wait a moment, please?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k30",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "matching",
+   "promptDE": "Mit oder ohne Fragewort? Verbinde Frage und Antwort.",
+   "promptFA": "با کلمه‌ی پرسشی یا بدون آن؟ سؤال و جواب را وصل کن.",
+   "promptEN": "With or without a question word? Match question and answer.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wie groß ist das Zimmer?",
+      "right": "Achtzehn Quadratmeter."
+     },
+     {
+      "left": "Hat das Zimmer ein Fenster?",
+      "right": "Ja, ein großes."
+     },
+     {
+      "left": "Wo ist das Zimmer?",
+      "right": "Im zweiten Stock."
+     },
+     {
+      "left": "Ist das Zimmer noch frei?",
+      "right": "Nein, leider nicht mehr."
+     },
+     {
+      "left": "Wann kann ich es sehen?",
+      "right": "Morgen um fünf."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Fragewort: Man antwortet mit einer Information. Verb zuerst: ja, nein, doch.",
+   "erklaerung": [
+    {
+     "fa": "اگر سؤال با کلمه‌ی پرسشی شروع شود، جواب یک اطلاعات است. اگر با فعل شروع شود، جواب ja، nein یا doch است.",
+     "en": "With a question word the answer gives information. If the verb comes first, the answer is ja, nein or doch."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k31",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das schläft Baby?",
+     "Schläft Baby das?",
+     "Schläft das Baby?"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "In der Ja/Nein-Frage steht das Verb auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول جمله می‌آید و فاعل بعد از آن.",
+     "en": "In a yes/no question the verb comes first, then the subject."
+    },
+    {
+     "de": "Schläft das Baby?",
+     "fa": "بچه خواب است؟",
+     "en": "Is the baby asleep?"
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k32",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze: Ja, Nein oder Doch.",
+   "promptFA": "کامل کن: Ja، Nein یا Doch.",
+   "promptEN": "Fill in: Ja, Nein or Doch.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Können Sie den Satz lesen? – ___, das ist nicht schwer.",
+    "correctAnswer": "Ja",
+    "alternatives": [
+     "Doch",
+     "Nein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage ohne nicht/kein: ja oder nein.",
+   "erklaerung": [
+    {
+     "fa": "سؤال منفی نیست، پس جواب مثبت ja است.",
+     "en": "The question is not negative, so a positive answer is ja."
+    },
+    {
+     "de": "Können Sie den Satz lesen? – Ja, das ist nicht schwer.",
+     "fa": "می‌توانید جمله را بخوانید؟ بله، سخت نیست.",
+     "en": "Can you read the sentence? Yes, it's not difficult."
+    }
+   ]
+  },
+  {
+   "id": "ex-ja-nein-fragen-k33",
+   "lessonSlug": "ja-nein-fragen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze: Ja, Nein oder Doch.",
+   "promptFA": "کامل کن: Ja، Nein یا Doch.",
+   "promptEN": "Fill in: Ja, Nein or Doch.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ist der Laden heute nicht offen? – ___, bis achtzehn Uhr.",
+    "correctAnswer": "Doch",
+    "alternatives": [
+     "Ja",
+     "Nein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage mit nicht/kein, positive Antwort: doch.",
+   "erklaerung": [
+    {
+     "fa": "سؤال nicht یا kein دارد و جواب مثبت است، پس doch.",
+     "en": "The question contains nicht or kein and the answer is positive, so doch."
+    },
+    {
+     "de": "Ist der Laden heute nicht offen? – Doch, bis achtzehn Uhr.",
+     "fa": "مغازه امروز باز نیست؟ چرا، تا ساعت هجده.",
+     "en": "Isn't the shop open today? Yes, it is, until six."
     }
    ]
   }

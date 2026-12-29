@@ -140,6 +140,75 @@
        "en": "Do you speak English?"
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Das Subjekt steht neben dem Verb",
+     "headingFA": "فاعل همیشه کنار فعل است",
+     "headingEN": "The subject stands next to the verb",
+     "bodyDE": "Steht etwas anderes auf Position 1, zum Beispiel eine Zeitangabe, kommt das Subjekt direkt nach dem Verb. Position 1 kann aus mehreren Wörtern bestehen.",
+     "teile": [
+      {
+       "fa": "اگر جمله با زمان یا مکان شروع شود، فاعل درست بعد از فعل می‌آید:",
+       "en": "If the sentence starts with a time or a place, the subject comes right after the verb:"
+      },
+      {
+       "de": "**Wir** kochen heute zusammen.",
+       "fa": "ما امروز با هم آشپزی می‌کنیم.",
+       "en": "We are cooking together today."
+      },
+      {
+       "de": "Heute kochen **wir** zusammen.",
+       "fa": "امروز با هم آشپزی می‌کنیم.",
+       "en": "Today we are cooking together."
+      },
+      {
+       "de": "**Mein Bruder und seine Frau** wohnen in Chur.",
+       "fa": "برادرم و همسرش در کور زندگی می‌کنند.",
+       "en": "My brother and his wife live in Chur."
+      },
+      {
+       "de": "Heute wir kochen zusammen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Erst die Zeit, dann der Ort",
+     "headingFA": "اول زمان، بعد مکان",
+     "headingEN": "First time, then place",
+     "bodyDE": "Die Zeit (wann? wie oft? wie lange?) steht meistens vor dem Ort (wo? wohin? woher?). Sehr oft steht die Zeit auf Position 1.",
+     "teile": [
+      {
+       "fa": "اگر هم زمان در جمله هست هم مکان، معمولاً زمان زودتر می‌آید. خیلی وقت‌ها هم زمان اول جمله است:",
+       "en": "If a sentence has both a time and a place, the time usually comes earlier. Very often it opens the sentence:"
+      },
+      {
+       "de": "Ich fahre **am Montag nach Zürich**.",
+       "fa": "دوشنبه به زوریخ می‌روم.",
+       "en": "I am going to Zurich on Monday.",
+       "analyse": [
+        {
+         "de": "am Montag",
+         "fa": "زمان",
+         "en": "time"
+        },
+        {
+         "de": "nach Zürich",
+         "fa": "مکان",
+         "en": "place"
+        }
+       ]
+      },
+      {
+       "de": "**Seit Mai** arbeite ich **in einem Hotel**.",
+       "fa": "از ماه مه در یک هتل کار می‌کنم.",
+       "en": "I have been working in a hotel since May."
+      }
+     ]
     }
    ],
    "examples": [
@@ -194,7 +263,22 @@
      "german": "Wie lange dauert die Besprechung?",
      "meaningFA": "جلسه چقدر طول می‌کشد؟",
      "meaningEN": "How long does the meeting last?"
+    },
+    {
+     "id": "ex-7",
+     "german": "Sie joggt jeden Morgen am See.",
+     "meaningFA": "او هر صبح کنار دریاچه می‌دود.",
+     "meaningEN": "She jogs by the lake every morning."
+    },
+    {
+     "id": "ex-8",
+     "german": "Nehmen Sie doch noch ein Stück Kuchen!",
+     "meaningFA": "یک تکه‌ی دیگر کیک بردارید!",
+     "meaningEN": "Do have another piece of cake!"
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -255,7 +339,362 @@
     "ex-satzart-5",
     "ex-satzart-6",
     "ex-satzart-7",
-    "ex-satzart-8"
+    "ex-satzart-8",
+    "ex-satzarten-k1",
+    "ex-satzarten-k2",
+    "ex-satzarten-k3",
+    "ex-satzarten-k4",
+    "ex-satzarten-k5",
+    "ex-satzarten-k6",
+    "ex-satzarten-k7",
+    "ex-satzarten-k8",
+    "ex-satzarten-k9",
+    "ex-satzarten-k10",
+    "ex-satzarten-k11",
+    "ex-satzarten-k12",
+    "ex-satzarten-k13",
+    "ex-satzarten-k14",
+    "ex-satzarten-k15",
+    "ex-satzarten-k16",
+    "ex-satzarten-k17",
+    "ex-satzarten-k18",
+    "ex-satzarten-k19",
+    "ex-satzarten-k20",
+    "ex-satzarten-k21",
+    "ex-satzarten-k22",
+    "ex-satzarten-k23",
+    "ex-satzarten-k24",
+    "ex-satzarten-k25"
+   ]
+  },
+  {
+   "id": "satzklammer",
+   "slug": "satzklammer",
+   "titleDE": "Ich kaufe heute ein: die Satzklammer",
+   "titleFA": "فعل دو بخشی: یکی جای دوم، یکی آخر جمله",
+   "titleEN": "Two-part verbs: one second, one last",
+   "levels": [
+    "A1"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Zwei Teile, ein Satz",
+     "headingFA": "یک جمله، دو بخش فعل",
+     "headingEN": "Two parts, one sentence",
+     "bodyDE": "Viele deutsche Sätze haben zwei Verbteile. Teil 1 ist konjugiert und steht auf Position 2. Teil 2 steht ganz am Ende. Alles andere steht dazwischen.",
+     "teile": [
+      {
+       "fa": "خیلی از جمله‌های آلمانی فعل دو بخشی دارند. بخش صرف‌شده جای دوم می‌آید و بخش دوم آخر آخر. بقیه بین این دو می‌نشیند، مثل متن داخل پرانتز:",
+       "en": "Many German sentences have a two-part verb. The conjugated part comes second and the other part at the very end. Everything else sits in between, like text inside brackets:"
+      },
+      {
+       "de": "Ich **will** heute Obst **kaufen**.",
+       "fa": "امروز می‌خواهم میوه بخرم.",
+       "en": "I want to buy fruit today."
+      },
+      {
+       "de": "Ich **kaufe** heute im Supermarkt **ein**.",
+       "fa": "امروز در سوپرمارکت خرید می‌کنم.",
+       "en": "I am shopping at the supermarket today."
+      },
+      {
+       "de": "Ich **habe** heute Obst **gekauft**.",
+       "fa": "امروز میوه خریدم.",
+       "en": "I bought fruit today."
+      },
+      {
+       "de": "Ich will kaufen heute Obst.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Modalverb, Präfix, Partizip",
+     "headingFA": "فعل وجهی، پیشوند، Partizip",
+     "headingEN": "Modal verb, prefix, participle",
+     "bodyDE": "Drei Typen kennst du schon: Modalverb + Infinitiv, trennbares Verb, Perfekt. Das Prinzip ist immer gleich.",
+     "teile": [
+      {
+       "fa": "این سه نوع را از درس‌های قبل می‌شناسی. قاعده در هر سه یکی است:",
+       "en": "You already know these three types from earlier lessons. The principle is the same in all of them:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "muss … arbeiten",
+         "fa": "فعل وجهی و مصدر",
+         "en": "modal verb and infinitive"
+        },
+        {
+         "de": "räumt … auf",
+         "fa": "فعل جداشدنی",
+         "en": "separable verb"
+        },
+        {
+         "de": "hat … geschlafen",
+         "fa": "زمان Perfekt",
+         "en": "perfect tense"
+        }
+       ]
+      },
+      {
+       "de": "Er **muss** am Sonntag **arbeiten**.",
+       "fa": "او یکشنبه باید کار کند.",
+       "en": "He has to work on Sunday."
+      },
+      {
+       "de": "Er **räumt** am Sonntag den Keller **auf**.",
+       "fa": "او یکشنبه زیرزمین را مرتب می‌کند.",
+       "en": "He is tidying the cellar on Sunday."
+      },
+      {
+       "de": "Er **hat** am Sonntag lange **geschlafen**.",
+       "fa": "او یکشنبه زیاد خوابید.",
+       "en": "He slept late on Sunday."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Auch so: schön sein, schwimmen gehen, Tennis spielen",
+     "headingFA": "این‌ها هم همین‌طورند",
+     "headingEN": "These work the same way",
+     "bodyDE": "Ähnlich funktionieren: sein + Adjektiv, gehen + Verb und feste Paare aus Nomen und Verb wie Tennis spielen, Deutsch lernen, Musik hören, Kaffee trinken. Adjektiv, Verb oder Nomen steht am Ende.",
+     "teile": [
+      {
+       "fa": "سه ترکیب دیگر هم تقریباً همین‌طور کار می‌کنند. بخش دوم این بار صفت، فعل دوم یا یک اسم است:",
+       "en": "Three more combinations work almost the same way. The second part is an adjective, a second verb or a noun:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ist … schön",
+         "fa": "فعل sein با صفت",
+         "en": "sein with an adjective"
+        },
+        {
+         "de": "geht … schwimmen",
+         "fa": "فعل gehen با فعل دیگر",
+         "en": "gehen with another verb"
+        },
+        {
+         "de": "spielt … Tennis",
+         "fa": "اسم و فعل با هم",
+         "en": "noun and verb together"
+        }
+       ]
+      },
+      {
+       "de": "Das Wetter **ist** heute Morgen **herrlich**.",
+       "fa": "هوا امروز صبح عالی است.",
+       "en": "The weather is wonderful this morning."
+      },
+      {
+       "de": "Wir **gehen** am Abend **tanzen**.",
+       "fa": "شب می‌رویم رقص.",
+       "en": "We are going dancing in the evening."
+      },
+      {
+       "de": "Meine Tochter **spielt** seit zwei Jahren **Geige**.",
+       "fa": "دخترم دو سال است ویولن می‌زند.",
+       "en": "My daughter has been playing the violin for two years."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Position 1 ist frei",
+     "headingFA": "جای اول آزاد است",
+     "headingEN": "Position 1 is flexible",
+     "bodyDE": "Man kann die Zeit, eine Person oder eine Sache auf Position 1 stellen. Teil 1 bleibt auf Position 2, Teil 2 bleibt am Ende.",
+     "teile": [
+      {
+       "fa": "هر بخشی را که مهم است می‌توانی اول بگذاری. دو بخش فعل از جایشان تکان نمی‌خورند:",
+       "en": "You can put whatever matters most first. The two verb parts do not move:"
+      },
+      {
+       "de": "Ich **habe** gestern meiner Mutter Blumen **geschenkt**.",
+       "fa": "دیروز به مادرم گل هدیه دادم.",
+       "en": "I gave my mother flowers yesterday."
+      },
+      {
+       "de": "Gestern **habe** ich meiner Mutter Blumen **geschenkt**.",
+       "fa": "دیروز به مادرم گل هدیه دادم.",
+       "en": "Yesterday I gave my mother flowers."
+      },
+      {
+       "de": "Meiner Mutter **habe** ich gestern Blumen **geschenkt**.",
+       "fa": "به مادرم دیروز گل هدیه دادم.",
+       "en": "To my mother I gave flowers yesterday."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Am Samstag will ich mein Fahrrad reparieren.",
+     "meaningFA": "شنبه می‌خواهم دوچرخه‌ام را تعمیر کنم.",
+     "meaningEN": "On Saturday I want to repair my bike."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Unterricht fängt morgen später an.",
+     "meaningFA": "درس فردا دیرتر شروع می‌شود.",
+     "meaningEN": "Lessons start later tomorrow."
+    },
+    {
+     "id": "ex-3",
+     "german": "Meine Mutter ist seit gestern krank.",
+     "meaningFA": "مادرم از دیروز مریض است.",
+     "meaningEN": "My mother has been ill since yesterday."
+    },
+    {
+     "id": "ex-4",
+     "german": "Gehst du heute mit uns essen?",
+     "meaningFA": "امروز با ما می‌آیی غذا بخوریم؟",
+     "meaningEN": "Are you going out to eat with us today?"
+    },
+    {
+     "id": "ex-5",
+     "german": "Mein Vater liest beim Frühstück Zeitung.",
+     "meaningFA": "پدرم موقع صبحانه روزنامه می‌خواند.",
+     "meaningEN": "My father reads the paper at breakfast."
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir haben am Sonntag einen Ausflug gemacht.",
+     "meaningFA": "یکشنبه به گردش رفتیم.",
+     "meaningEN": "We went on a trip on Sunday."
+    },
+    {
+     "id": "ex-7",
+     "german": "Holst du bitte die Kinder ab?",
+     "meaningFA": "می‌روی دنبال بچه‌ها؟",
+     "meaningEN": "Will you pick up the children, please?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die Klammer",
+     "titleFA": "دو بخش فعل در جمله",
+     "titleEN": "The two verb parts",
+     "style": "simple",
+     "columns": [
+      "Typ",
+      "Position 1",
+      "Teil 1",
+      "Mitte",
+      "Teil 2"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Modalverb",
+       "cells": [
+        "Ich",
+        "muss",
+        "heute lange",
+        "arbeiten."
+       ]
+      },
+      {
+       "rowLabel": "trennbares Verb",
+       "cells": [
+        "Der Zug",
+        "kommt",
+        "um neun Uhr",
+        "an."
+       ]
+      },
+      {
+       "rowLabel": "sein + Adjektiv",
+       "cells": [
+        "Die Prüfung",
+        "war",
+        "gestern sehr",
+        "schwer."
+       ]
+      },
+      {
+       "rowLabel": "Verb + Verb",
+       "cells": [
+        "Wir",
+        "gehen",
+        "am Samstag",
+        "wandern."
+       ]
+      },
+      {
+       "rowLabel": "Nomen + Verb",
+       "cells": [
+        "Sie",
+        "trinkt",
+        "jeden Morgen",
+        "Kaffee."
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "Er",
+        "hat",
+        "den Brief schon",
+        "geschrieben."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "satzarten",
+    "trennbare-verben",
+    "modalverben",
+    "perfekt"
+   ],
+   "exerciseSlugs": [
+    "ex-satzklammer-k1",
+    "ex-satzklammer-k2",
+    "ex-satzklammer-k3",
+    "ex-satzklammer-k4",
+    "ex-satzklammer-k5",
+    "ex-satzklammer-k6",
+    "ex-satzklammer-k7",
+    "ex-satzklammer-k8",
+    "ex-satzklammer-k9",
+    "ex-satzklammer-k10",
+    "ex-satzklammer-k11",
+    "ex-satzklammer-k12",
+    "ex-satzklammer-k13",
+    "ex-satzklammer-k14",
+    "ex-satzklammer-k15",
+    "ex-satzklammer-k16",
+    "ex-satzklammer-k17",
+    "ex-satzklammer-k18",
+    "ex-satzklammer-k19",
+    "ex-satzklammer-k20",
+    "ex-satzklammer-k21",
+    "ex-satzklammer-k22",
+    "ex-satzklammer-k23",
+    "ex-satzklammer-k24",
+    "ex-satzklammer-k25",
+    "ex-satzklammer-k26",
+    "ex-satzklammer-k27",
+    "ex-satzklammer-k28",
+    "ex-satzklammer-k29",
+    "ex-satzklammer-k30",
+    "ex-satzklammer-k31",
+    "ex-satzklammer-k32",
+    "ex-satzklammer-k33",
+    "ex-satzklammer-k34",
+    "ex-satzklammer-k35",
+    "ex-satzklammer-k36"
    ]
   },
   {
@@ -7067,6 +7506,1883 @@
      "de": "Er hat mir gestern im Büro geholfen.",
      "fa": "دیروز در دفتر کمکم کرد.",
      "en": "He helped me in the office yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k1",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Meine",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Meine",
+   "promptEN": "Put the words in order. Start with: Meine",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "einer",
+     "Apotheke",
+     "Schwester",
+     "Meine",
+     "arbeitet",
+     "in"
+    ],
+    "correctSentence": "Meine Schwester arbeitet in einer Apotheke."
+   },
+   "explanationAfterAnswerDE": "Aussage: Das Verb steht auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی خبری فعل بخش دوم است. فاعل یا قبل از فعل است یا درست بعد از آن.",
+     "en": "In a statement the verb is the second part. The subject stands before it or right after it."
+    },
+    {
+     "de": "Meine Schwester arbeitet in einer Apotheke.",
+     "fa": "خواهرم در یک داروخانه کار می‌کند.",
+     "en": "My sister works in a pharmacy."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k2",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Morgen",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Morgen",
+   "promptEN": "Put the words in order. Start with: Morgen",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Tante",
+     "kommt",
+     "Morgen",
+     "meine"
+    ],
+    "correctSentence": "Morgen kommt meine Tante."
+   },
+   "explanationAfterAnswerDE": "Aussage: Das Verb steht auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی خبری فعل بخش دوم است. فاعل یا قبل از فعل است یا درست بعد از آن.",
+     "en": "In a statement the verb is the second part. The subject stands before it or right after it."
+    },
+    {
+     "de": "Morgen kommt meine Tante.",
+     "fa": "فردا خاله‌ام می‌آید.",
+     "en": "My aunt is coming tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k3",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Seine",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Seine",
+   "promptEN": "Put the words in order. Start with: Seine",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Telefonnummer",
+     "ist",
+     "Seine",
+     "neu"
+    ],
+    "correctSentence": "Seine Telefonnummer ist neu."
+   },
+   "explanationAfterAnswerDE": "Aussage: Das Verb steht auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی خبری فعل بخش دوم است. فاعل یا قبل از فعل است یا درست بعد از آن.",
+     "en": "In a statement the verb is the second part. The subject stands before it or right after it."
+    },
+    {
+     "de": "Seine Telefonnummer ist neu.",
+     "fa": "شماره‌ی تلفنش تازه است.",
+     "en": "His phone number is new."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k4",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Woher",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Woher",
+   "promptEN": "Put the words in order. Start with: Woher",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "der",
+     "kommt",
+     "Tee",
+     "Woher"
+    ],
+    "correctSentence": "Woher kommt der Tee?"
+   },
+   "explanationAfterAnswerDE": "W-Frage: Fragewort, Verb, Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "اول کلمه‌ی پرسشی، بعد فعل، بعد فاعل.",
+     "en": "First the question word, then the verb, then the subject."
+    },
+    {
+     "de": "Woher kommt der Tee?",
+     "fa": "این چای از کجا می‌آید؟",
+     "en": "Where does the tea come from?"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k5",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wie",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wie",
+   "promptEN": "Put the words in order. Start with: Wie",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ihr",
+     "Wien",
+     "in",
+     "bleibt",
+     "Wie",
+     "lange"
+    ],
+    "correctSentence": "Wie lange bleibt ihr in Wien?"
+   },
+   "explanationAfterAnswerDE": "W-Frage: Fragewort, Verb, Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "اول کلمه‌ی پرسشی، بعد فعل، بعد فاعل.",
+     "en": "First the question word, then the verb, then the subject."
+    },
+    {
+     "de": "Wie lange bleibt ihr in Wien?",
+     "fa": "چه مدت در وین می‌مانید؟",
+     "en": "How long are you staying in Vienna?"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k6",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wann",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wann",
+   "promptEN": "Put the words in order. Start with: Wann",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "beginnt",
+     "die",
+     "Pause",
+     "Wann"
+    ],
+    "correctSentence": "Wann beginnt die Pause?"
+   },
+   "explanationAfterAnswerDE": "W-Frage: Fragewort, Verb, Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "اول کلمه‌ی پرسشی، بعد فعل، بعد فاعل.",
+     "en": "First the question word, then the verb, then the subject."
+    },
+    {
+     "de": "Wann beginnt die Pause?",
+     "fa": "استراحت کی شروع می‌شود؟",
+     "en": "When does the break begin?"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k7",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Bist",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Bist",
+   "promptEN": "Put the words in order. Start with: Bist",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "zu",
+     "du",
+     "Bist",
+     "Hause",
+     "heute"
+    ],
+    "correctSentence": "Bist du heute zu Hause?"
+   },
+   "explanationAfterAnswerDE": "Ja/Nein-Frage: Das Verb steht am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول می‌آید.",
+     "en": "In a yes/no question the verb comes first."
+    },
+    {
+     "de": "Bist du heute zu Hause?",
+     "fa": "امروز خانه هستی؟",
+     "en": "Are you at home today?"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k8",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Trinken",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Trinken",
+   "promptEN": "Put the words in order. Start with: Trinken",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Sie",
+     "morgens",
+     "Trinken",
+     "Tee"
+    ],
+    "correctSentence": "Trinken Sie morgens Tee?"
+   },
+   "explanationAfterAnswerDE": "Ja/Nein-Frage: Das Verb steht am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول می‌آید.",
+     "en": "In a yes/no question the verb comes first."
+    },
+    {
+     "de": "Trinken Sie morgens Tee?",
+     "fa": "صبح‌ها چای می‌نوشید؟",
+     "en": "Do you drink tea in the morning?"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k9",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Kommen",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Kommen",
+   "promptEN": "Put the words in order. Start with: Kommen",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "bitte",
+     "Kommen",
+     "Sie",
+     "herein"
+    ],
+    "correctSentence": "Kommen Sie bitte herein!"
+   },
+   "explanationAfterAnswerDE": "Aufforderung: Das Verb steht am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "در امر و خواهش فعل اول می‌آید.",
+     "en": "In a request the verb comes first."
+    },
+    {
+     "de": "Kommen Sie bitte herein!",
+     "fa": "لطفاً بفرمایید تو!",
+     "en": "Please come in!"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k10",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Erzähl",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Erzähl",
+   "promptEN": "Put the words in order. Start with: Erzähl",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "uns",
+     "Erzähl",
+     "Geschichte",
+     "eine"
+    ],
+    "correctSentence": "Erzähl uns eine Geschichte!"
+   },
+   "explanationAfterAnswerDE": "Aufforderung: Das Verb steht am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "در امر و خواهش فعل اول می‌آید.",
+     "en": "In a request the verb comes first."
+    },
+    {
+     "de": "Erzähl uns eine Geschichte!",
+     "fa": "برایمان یک داستان تعریف کن!",
+     "en": "Tell us a story!"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k11",
+   "lessonSlug": "satzarten",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Jasmin lernt Schwedisch.",
+    "instructionDE": "Mach daraus eine Ja/Nein-Frage. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به سؤال بله/خیر تبدیل کن. کل جمله را بنویس.",
+    "instructionEN": "Turn it into a yes/no question. Write the whole sentence.",
+    "correctAnswer": "Lernt Jasmin Schwedisch?"
+   },
+   "explanationAfterAnswerDE": "Ja/Nein-Frage: Das Verb steht am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول می‌آید.",
+     "en": "In a yes/no question the verb comes first."
+    },
+    {
+     "de": "Lernt Jasmin Schwedisch?",
+     "fa": "یاسمین سوئدی یاد می‌گیرد؟",
+     "en": "Is Jasmin learning Swedish?"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k12",
+   "lessonSlug": "satzarten",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ihr Bruder heißt Emil.",
+    "instructionDE": "Mach daraus eine Ja/Nein-Frage. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به سؤال بله/خیر تبدیل کن. کل جمله را بنویس.",
+    "instructionEN": "Turn it into a yes/no question. Write the whole sentence.",
+    "correctAnswer": "Heißt ihr Bruder Emil?"
+   },
+   "explanationAfterAnswerDE": "Ja/Nein-Frage: Das Verb steht am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول می‌آید.",
+     "en": "In a yes/no question the verb comes first."
+    },
+    {
+     "de": "Heißt ihr Bruder Emil?",
+     "fa": "اسم برادرش امیل است؟",
+     "en": "Is her brother called Emil?"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k13",
+   "lessonSlug": "satzarten",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir grillen am Sonntag.",
+    "instructionDE": "Beginne mit „Am Sonntag“. Schreib den ganzen Satz.",
+    "instructionFA": "با Am Sonntag شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Am Sonntag\". Write the whole sentence.",
+    "correctAnswer": "Am Sonntag grillen wir."
+   },
+   "explanationAfterAnswerDE": "Aussage: Das Verb steht auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی خبری فعل بخش دوم است. فاعل یا قبل از فعل است یا درست بعد از آن.",
+     "en": "In a statement the verb is the second part. The subject stands before it or right after it."
+    },
+    {
+     "de": "Am Sonntag grillen wir.",
+     "fa": "یکشنبه کباب می‌کنیم.",
+     "en": "On Sunday we are having a barbecue."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k14",
+   "lessonSlug": "satzarten",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich wohne seit einem Jahr in Bregenz.",
+    "instructionDE": "Beginne mit „Seit einem Jahr“. Schreib den ganzen Satz.",
+    "instructionFA": "با Seit einem Jahr شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Seit einem Jahr\". Write the whole sentence.",
+    "correctAnswer": "Seit einem Jahr wohne ich in Bregenz."
+   },
+   "explanationAfterAnswerDE": "Zeit meistens vor Ort.",
+   "erklaerung": [
+    {
+     "fa": "معمولاً اول زمان می‌آید، بعد مکان.",
+     "en": "Usually time comes before place."
+    },
+    {
+     "de": "Seit einem Jahr wohne ich in Bregenz.",
+     "fa": "یک سال است در برگنتس زندگی می‌کنم.",
+     "en": "I have been living in Bregenz for a year."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k15",
+   "lessonSlug": "satzarten",
+   "type": "fillBlank",
+   "promptDE": "Fragewort oder Verb? Ergänze.",
+   "promptFA": "کلمه‌ی پرسشی یا فعل؟ کامل کن.",
+   "promptEN": "Question word or verb? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ heißt deine Lehrerin? – Frau Nowak.",
+    "correctAnswer": "Wie",
+    "alternatives": [
+     "Ist",
+     "Heißt"
+    ]
+   },
+   "explanationAfterAnswerDE": "W-Frage: Fragewort, Verb, Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "اول کلمه‌ی پرسشی، بعد فعل، بعد فاعل.",
+     "en": "First the question word, then the verb, then the subject."
+    },
+    {
+     "de": "Wie heißt deine Lehrerin? – Frau Nowak.",
+     "fa": "اسم معلمت چیست؟ خانم نواک.",
+     "en": "What is your teacher's name? Ms Nowak."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k16",
+   "lessonSlug": "satzarten",
+   "type": "fillBlank",
+   "promptDE": "Fragewort oder Verb? Ergänze.",
+   "promptFA": "کلمه‌ی پرسشی یا فعل؟ کامل کن.",
+   "promptEN": "Question word or verb? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ deine Lehrerin aus Polen? – Ja, aus Krakau.",
+    "correctAnswer": "Kommt",
+    "alternatives": [
+     "Woher",
+     "Wo"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ja/Nein-Frage: Das Verb steht am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول می‌آید.",
+     "en": "In a yes/no question the verb comes first."
+    },
+    {
+     "de": "Kommt deine Lehrerin aus Polen? – Ja, aus Krakau.",
+     "fa": "معلمت اهل لهستان است؟ بله، اهل کراکوف.",
+     "en": "Is your teacher from Poland? Yes, from Kraków."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k17",
+   "lessonSlug": "satzarten",
+   "type": "fillBlank",
+   "promptDE": "Fragewort oder Verb? Ergänze.",
+   "promptFA": "کلمه‌ی پرسشی یا فعل؟ کامل کن.",
+   "promptEN": "Question word or verb? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ wohnt sie jetzt? – In der Schweiz.",
+    "correctAnswer": "Wo",
+    "alternatives": [
+     "Ist",
+     "Hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "W-Frage: Fragewort, Verb, Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "اول کلمه‌ی پرسشی، بعد فعل، بعد فاعل.",
+     "en": "First the question word, then the verb, then the subject."
+    },
+    {
+     "de": "Wo wohnt sie jetzt? – In der Schweiz.",
+     "fa": "حالا کجا زندگی می‌کند؟ در سوئیس.",
+     "en": "Where does she live now? In Switzerland."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k18",
+   "lessonSlug": "satzarten",
+   "type": "fillBlank",
+   "promptDE": "Fragewort oder Verb? Ergänze.",
+   "promptFA": "کلمه‌ی پرسشی یا فعل؟ کامل کن.",
+   "promptEN": "Question word or verb? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ sie verheiratet? – Nein.",
+    "correctAnswer": "Ist",
+    "alternatives": [
+     "Wer",
+     "Was"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ja/Nein-Frage: Das Verb steht am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال بله/خیر فعل اول می‌آید.",
+     "en": "In a yes/no question the verb comes first."
+    },
+    {
+     "de": "Ist sie verheiratet? – Nein.",
+     "fa": "ازدواج کرده است؟ نه.",
+     "en": "Is she married? No."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k19",
+   "lessonSlug": "satzarten",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich im Büro arbeite von acht bis fünf.",
+     "Ich arbeite von acht bis fünf im Büro.",
+     "Ich von acht bis fünf arbeite im Büro."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Zeit meistens vor Ort.",
+   "erklaerung": [
+    {
+     "fa": "معمولاً اول زمان می‌آید، بعد مکان.",
+     "en": "Usually time comes before place."
+    },
+    {
+     "de": "Ich arbeite von acht bis fünf im Büro.",
+     "fa": "از هشت تا پنج در دفتر کار می‌کنم.",
+     "en": "I work at the office from eight to five."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k20",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "jeden",
+     "Dienstag",
+     "Ich",
+     "ins",
+     "Schwimmbad",
+     "gehe"
+    ],
+    "correctSentence": "Ich gehe jeden Dienstag ins Schwimmbad."
+   },
+   "explanationAfterAnswerDE": "Zeit meistens vor Ort.",
+   "erklaerung": [
+    {
+     "fa": "معمولاً اول زمان می‌آید، بعد مکان.",
+     "en": "Usually time comes before place."
+    },
+    {
+     "de": "Ich gehe jeden Dienstag ins Schwimmbad.",
+     "fa": "هر سه‌شنبه به استخر می‌روم.",
+     "en": "I go to the swimming pool every Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k21",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Kroatien",
+     "nach",
+     "August",
+     "fahren",
+     "Wir",
+     "im"
+    ],
+    "correctSentence": "Wir fahren im August nach Kroatien."
+   },
+   "explanationAfterAnswerDE": "Zeit meistens vor Ort.",
+   "erklaerung": [
+    {
+     "fa": "معمولاً اول زمان می‌آید، بعد مکان.",
+     "en": "Usually time comes before place."
+    },
+    {
+     "de": "Wir fahren im August nach Kroatien.",
+     "fa": "ماه اوت به کرواسی می‌رویم.",
+     "en": "We are going to Croatia in August."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k22",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Mein",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Mein",
+   "promptEN": "Put the words in order. Start with: Mein",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "der",
+     "Kantine",
+     "Mein",
+     "in",
+     "isst",
+     "mittags",
+     "Mann"
+    ],
+    "correctSentence": "Mein Mann isst mittags in der Kantine."
+   },
+   "explanationAfterAnswerDE": "Zeit meistens vor Ort.",
+   "erklaerung": [
+    {
+     "fa": "معمولاً اول زمان می‌آید، بعد مکان.",
+     "en": "Usually time comes before place."
+    },
+    {
+     "de": "Mein Mann isst mittags in der Kantine.",
+     "fa": "شوهرم ظهرها در غذاخوری غذا می‌خورد.",
+     "en": "My husband eats in the canteen at lunchtime."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k23",
+   "lessonSlug": "satzarten",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Freitags",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Freitags",
+   "promptEN": "Put the words in order. Start with: Freitags",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "nach",
+     "fährt",
+     "Freitags",
+     "Hause",
+     "immer",
+     "sie"
+    ],
+    "correctSentence": "Freitags fährt sie immer nach Hause."
+   },
+   "explanationAfterAnswerDE": "Zeit meistens vor Ort.",
+   "erklaerung": [
+    {
+     "fa": "معمولاً اول زمان می‌آید، بعد مکان.",
+     "en": "Usually time comes before place."
+    },
+    {
+     "de": "Freitags fährt sie immer nach Hause.",
+     "fa": "جمعه‌ها همیشه به خانه می‌رود.",
+     "en": "She always goes home on Fridays."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k24",
+   "lessonSlug": "satzarten",
+   "type": "multipleChoice",
+   "promptDE": "„Warten Sie bitte hier!“ Was für ein Satz ist das?",
+   "promptFA": "این چه نوع جمله‌ای است؟",
+   "promptEN": "What kind of sentence is this?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Aufforderung",
+     "Aussage",
+     "Ja/Nein-Frage"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Aufforderung: Das Verb steht am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "در امر و خواهش فعل اول می‌آید.",
+     "en": "In a request the verb comes first."
+    },
+    {
+     "de": "Warten Sie bitte hier!",
+     "fa": "لطفاً اینجا منتظر بمانید!",
+     "en": "Please wait here!"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzarten-k25",
+   "lessonSlug": "satzarten",
+   "type": "multipleChoice",
+   "promptDE": "„Um zehn Uhr machen wir eine Pause.“ Was für ein Satz ist das?",
+   "promptFA": "این چه نوع جمله‌ای است؟",
+   "promptEN": "What kind of sentence is this?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "W-Frage",
+     "Aufforderung",
+     "Aussage"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Aussage: Das Verb steht auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی خبری فعل بخش دوم است. فاعل یا قبل از فعل است یا درست بعد از آن.",
+     "en": "In a statement the verb is the second part. The subject stands before it or right after it."
+    },
+    {
+     "de": "Um zehn Uhr machen wir eine Pause.",
+     "fa": "ساعت ده استراحت می‌کنیم.",
+     "en": "We take a break at ten."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k1",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wollen",
+     "im",
+     "umziehen",
+     "Mai",
+     "Wir"
+    ],
+    "correctSentence": "Wir wollen im Mai umziehen."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is second and the infinitive comes last."
+    },
+    {
+     "de": "Wir wollen im Mai umziehen.",
+     "fa": "می‌خواهیم در ماه مه اسباب‌کشی کنیم.",
+     "en": "We want to move house in May."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k2",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Meine",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Meine",
+   "promptEN": "Put the words in order. Start with: Meine",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "bleiben",
+     "nur",
+     "können",
+     "eine",
+     "Meine",
+     "Woche",
+     "Eltern"
+    ],
+    "correctSentence": "Meine Eltern können nur eine Woche bleiben."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is second and the infinitive comes last."
+    },
+    {
+     "de": "Meine Eltern können nur eine Woche bleiben.",
+     "fa": "پدر و مادرم فقط یک هفته می‌توانند بمانند.",
+     "en": "My parents can only stay for a week."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k3",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wann",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wann",
+   "promptEN": "Put the words in order. Start with: Wann",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sollen",
+     "kommen",
+     "morgen",
+     "Wann",
+     "wir"
+    ],
+    "correctSentence": "Wann sollen wir morgen kommen?"
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is second and the infinitive comes last."
+    },
+    {
+     "de": "Wann sollen wir morgen kommen?",
+     "fa": "فردا کی بیاییم؟",
+     "en": "When should we come tomorrow?"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k4",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Du",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Du",
+   "promptEN": "Put the words in order. Start with: Du",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Kartoffeln",
+     "Du",
+     "noch",
+     "musst",
+     "schälen"
+    ],
+    "correctSentence": "Du musst noch Kartoffeln schälen."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is second and the infinitive comes last."
+    },
+    {
+     "de": "Du musst noch Kartoffeln schälen.",
+     "fa": "هنوز باید سیب‌زمینی پوست بکنی.",
+     "en": "You still have to peel potatoes."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k5",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Im",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Im",
+   "promptEN": "Put the words in order. Start with: Im",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Winter",
+     "Im",
+     "möchte",
+     "sie",
+     "Ski",
+     "fahren"
+    ],
+    "correctSentence": "Im Winter möchte sie Ski fahren."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is second and the infinitive comes last."
+    },
+    {
+     "de": "Im Winter möchte sie Ski fahren.",
+     "fa": "زمستان می‌خواهد اسکی کند.",
+     "en": "In winter she would like to ski."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k6",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ein",
+     "Wir",
+     "Nachbarn",
+     "laden",
+     "neuen",
+     "unsere"
+    ],
+    "correctSentence": "Wir laden unsere neuen Nachbarn ein."
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم است و پیشوند آخر جمله.",
+     "en": "The verb is second and the prefix comes last."
+    },
+    {
+     "de": "Wir laden unsere neuen Nachbarn ein.",
+     "fa": "همسایه‌های تازه‌مان را دعوت می‌کنیم.",
+     "en": "We are inviting our new neighbours."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k7",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Jetzt",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Jetzt",
+   "promptEN": "Put the words in order. Start with: Jetzt",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Jetzt",
+     "ich",
+     "Küche",
+     "auf",
+     "räume",
+     "die"
+    ],
+    "correctSentence": "Jetzt räume ich die Küche auf."
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم است و پیشوند آخر جمله.",
+     "en": "The verb is second and the prefix comes last."
+    },
+    {
+     "de": "Jetzt räume ich die Küche auf.",
+     "fa": "الان آشپزخانه را مرتب می‌کنم.",
+     "en": "Now I'm going to tidy the kitchen."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k8",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wer",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wer",
+   "promptEN": "Put the words in order. Start with: Wer",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "bringt",
+     "Salat",
+     "den",
+     "Wer",
+     "mit"
+    ],
+    "correctSentence": "Wer bringt den Salat mit?"
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم است و پیشوند آخر جمله.",
+     "en": "The verb is second and the prefix comes last."
+    },
+    {
+     "de": "Wer bringt den Salat mit?",
+     "fa": "چه کسی سالاد می‌آورد؟",
+     "en": "Who is bringing the salad?"
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k9",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Nächste",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Nächste",
+   "promptEN": "Put the words in order. Start with: Nächste",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "zieht",
+     "Woche",
+     "Nächste",
+     "aus",
+     "Bruder",
+     "mein"
+    ],
+    "correctSentence": "Nächste Woche zieht mein Bruder aus."
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم است و پیشوند آخر جمله.",
+     "en": "The verb is second and the prefix comes last."
+    },
+    {
+     "de": "Nächste Woche zieht mein Bruder aus.",
+     "fa": "هفته‌ی بعد برادرم از خانه می‌رود.",
+     "en": "My brother is moving out next week."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k10",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Er",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Er",
+   "promptEN": "Put the words in order. Start with: Er",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "weg",
+     "wirft",
+     "alten",
+     "die",
+     "Er",
+     "Zeitungen"
+    ],
+    "correctSentence": "Er wirft die alten Zeitungen weg."
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم است و پیشوند آخر جمله.",
+     "en": "The verb is second and the prefix comes last."
+    },
+    {
+     "de": "Er wirft die alten Zeitungen weg.",
+     "fa": "روزنامه‌های قدیمی را دور می‌ریزد.",
+     "en": "He throws away the old newspapers."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k11",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "salzig",
+     "heute",
+     "ist",
+     "sehr",
+     "Die",
+     "Suppe"
+    ],
+    "correctSentence": "Die Suppe ist heute sehr salzig."
+   },
+   "explanationAfterAnswerDE": "sein auf Position 2, Adjektiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein جای دوم است و صفت آخر جمله.",
+     "en": "sein is second and the adjective comes last."
+    },
+    {
+     "de": "Die Suppe ist heute sehr salzig.",
+     "fa": "سوپ امروز خیلی شور است.",
+     "en": "The soup is very salty today."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k12",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Gestern",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Gestern",
+   "promptEN": "Put the words in order. Start with: Gestern",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Meer",
+     "war",
+     "ganz",
+     "ruhig",
+     "das",
+     "Gestern"
+    ],
+    "correctSentence": "Gestern war das Meer ganz ruhig."
+   },
+   "explanationAfterAnswerDE": "sein auf Position 2, Adjektiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein جای دوم است و صفت آخر جمله.",
+     "en": "sein is second and the adjective comes last."
+    },
+    {
+     "de": "Gestern war das Meer ganz ruhig.",
+     "fa": "دیروز دریا کاملاً آرام بود.",
+     "en": "Yesterday the sea was completely calm."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k13",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Hoffentlich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Hoffentlich",
+   "promptEN": "Put the words in order. Start with: Hoffentlich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Zug",
+     "der",
+     "pünktlich",
+     "nächste",
+     "ist",
+     "Hoffentlich"
+    ],
+    "correctSentence": "Hoffentlich ist der nächste Zug pünktlich."
+   },
+   "explanationAfterAnswerDE": "sein auf Position 2, Adjektiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein جای دوم است و صفت آخر جمله.",
+     "en": "sein is second and the adjective comes last."
+    },
+    {
+     "de": "Hoffentlich ist der nächste Zug pünktlich.",
+     "fa": "امیدوارم قطار بعدی سر وقت باشد.",
+     "en": "I hope the next train is on time."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k14",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Am",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Am",
+   "promptEN": "Put the words in order. Start with: Am",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "im",
+     "wir",
+     "spazieren",
+     "gehen",
+     "Am",
+     "Nachmittag",
+     "Wald"
+    ],
+    "correctSentence": "Am Nachmittag gehen wir im Wald spazieren."
+   },
+   "explanationAfterAnswerDE": "gehen auf Position 2, das andere Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل gehen جای دوم است و فعل دیگر آخر جمله.",
+     "en": "gehen is second and the other verb comes last."
+    },
+    {
+     "de": "Am Nachmittag gehen wir im Wald spazieren.",
+     "fa": "بعدازظهر در جنگل قدم می‌زنیم.",
+     "en": "In the afternoon we go for a walk in the woods."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k15",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "schwimmen",
+     "heute",
+     "Kinder",
+     "Die",
+     "gehen"
+    ],
+    "correctSentence": "Die Kinder gehen heute schwimmen."
+   },
+   "explanationAfterAnswerDE": "gehen auf Position 2, das andere Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل gehen جای دوم است و فعل دیگر آخر جمله.",
+     "en": "gehen is second and the other verb comes last."
+    },
+    {
+     "de": "Die Kinder gehen heute schwimmen.",
+     "fa": "بچه‌ها امروز می‌روند شنا.",
+     "en": "The children are going swimming today."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k16",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Samstags",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Samstags",
+   "promptEN": "Put the words in order. Start with: Samstags",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Samstags",
+     "mit",
+     "einkaufen",
+     "Schwester",
+     "ihrer",
+     "geht",
+     "sie"
+    ],
+    "correctSentence": "Samstags geht sie mit ihrer Schwester einkaufen."
+   },
+   "explanationAfterAnswerDE": "gehen auf Position 2, das andere Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل gehen جای دوم است و فعل دیگر آخر جمله.",
+     "en": "gehen is second and the other verb comes last."
+    },
+    {
+     "de": "Samstags geht sie mit ihrer Schwester einkaufen.",
+     "fa": "شنبه‌ها با خواهرش می‌رود خرید.",
+     "en": "On Saturdays she goes shopping with her sister."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k17",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Mein",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Mein",
+   "promptEN": "Put the words in order. Start with: Mein",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Fußball",
+     "Mein",
+     "Nachmittag",
+     "Sohn",
+     "spielt",
+     "jeden"
+    ],
+    "correctSentence": "Mein Sohn spielt jeden Nachmittag Fußball."
+   },
+   "explanationAfterAnswerDE": "Das Nomen gehört zum Verb und steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "این اسم با فعل یک معنی می‌سازد، پس آخر جمله می‌آید.",
+     "en": "The noun belongs to the verb in meaning, so it comes last."
+    },
+    {
+     "de": "Mein Sohn spielt jeden Nachmittag Fußball.",
+     "fa": "پسرم هر بعدازظهر فوتبال بازی می‌کند.",
+     "en": "My son plays football every afternoon."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k18",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Sie",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Sie",
+   "promptEN": "Put the words in order. Start with: Sie",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Radio",
+     "Sie",
+     "beim",
+     "hört",
+     "Kochen"
+    ],
+    "correctSentence": "Sie hört beim Kochen Radio."
+   },
+   "explanationAfterAnswerDE": "Das Nomen gehört zum Verb und steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "این اسم با فعل یک معنی می‌سازد، پس آخر جمله می‌آید.",
+     "en": "The noun belongs to the verb in meaning, so it comes last."
+    },
+    {
+     "de": "Sie hört beim Kochen Radio.",
+     "fa": "او موقع آشپزی رادیو گوش می‌دهد.",
+     "en": "She listens to the radio while cooking."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k19",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Im",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Im",
+   "promptEN": "Put the words in order. Start with: Im",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "alle",
+     "Deutsch",
+     "Im",
+     "sprechen",
+     "nur",
+     "Kurs"
+    ],
+    "correctSentence": "Im Kurs sprechen alle nur Deutsch."
+   },
+   "explanationAfterAnswerDE": "Das Nomen gehört zum Verb und steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "این اسم با فعل یک معنی می‌سازد، پس آخر جمله می‌آید.",
+     "en": "The noun belongs to the verb in meaning, so it comes last."
+    },
+    {
+     "de": "Im Kurs sprechen alle nur Deutsch.",
+     "fa": "در کلاس همه فقط آلمانی حرف می‌زنند.",
+     "en": "In class everyone speaks only German."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k20",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Im",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Im",
+   "promptEN": "Put the words in order. Start with: Im",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "er",
+     "will",
+     "Herbst",
+     "Im",
+     "lernen",
+     "Portugiesisch"
+    ],
+    "correctSentence": "Im Herbst will er Portugiesisch lernen."
+   },
+   "explanationAfterAnswerDE": "Das Nomen gehört zum Verb und steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "این اسم با فعل یک معنی می‌سازد، پس آخر جمله می‌آید.",
+     "en": "The noun belongs to the verb in meaning, so it comes last."
+    },
+    {
+     "de": "Im Herbst will er Portugiesisch lernen.",
+     "fa": "پاییز می‌خواهد پرتغالی یاد بگیرد.",
+     "en": "In autumn he wants to learn Portuguese."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k21",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Letzte",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Letzte",
+   "promptEN": "Put the words in order. Start with: Letzte",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Letzte",
+     "haben",
+     "besucht",
+     "Woche",
+     "wir",
+     "Opa"
+    ],
+    "correctSentence": "Letzte Woche haben wir Opa besucht."
+   },
+   "explanationAfterAnswerDE": "haben oder sein auf Position 2, Partizip am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben یا sein جای دوم است و Partizip آخر جمله.",
+     "en": "haben or sein is second and the participle comes last."
+    },
+    {
+     "de": "Letzte Woche haben wir Opa besucht.",
+     "fa": "هفته‌ی پیش به پدربزرگ سر زدیم.",
+     "en": "Last week we visited Grandpa."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k22",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Am",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Am",
+   "promptEN": "Put the words in order. Start with: Am",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sind",
+     "ins",
+     "sie",
+     "Am",
+     "Freitag",
+     "gegangen",
+     "Kino"
+    ],
+    "correctSentence": "Am Freitag sind sie ins Kino gegangen."
+   },
+   "explanationAfterAnswerDE": "haben oder sein auf Position 2, Partizip am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben یا sein جای دوم است و Partizip آخر جمله.",
+     "en": "haben or sein is second and the participle comes last."
+    },
+    {
+     "de": "Am Freitag sind sie ins Kino gegangen.",
+     "fa": "جمعه رفتند سینما.",
+     "en": "On Friday they went to the cinema."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k23",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Er",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Er",
+   "promptEN": "Put the words in order. Start with: Er",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "viel",
+     "Er",
+     "hat",
+     "heute",
+     "gearbeitet"
+    ],
+    "correctSentence": "Er hat heute viel gearbeitet."
+   },
+   "explanationAfterAnswerDE": "haben oder sein auf Position 2, Partizip am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben یا sein جای دوم است و Partizip آخر جمله.",
+     "en": "haben or sein is second and the participle comes last."
+    },
+    {
+     "de": "Er hat heute viel gearbeitet.",
+     "fa": "امروز زیاد کار کرده است.",
+     "en": "He has worked a lot today."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k24",
+   "lessonSlug": "satzklammer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Nina",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Nina",
+   "promptEN": "Put the words in order. Start with: Nina",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ist",
+     "Hause",
+     "Nina",
+     "nach",
+     "gekommen",
+     "spät",
+     "gestern"
+    ],
+    "correctSentence": "Nina ist gestern spät nach Hause gekommen."
+   },
+   "explanationAfterAnswerDE": "haben oder sein auf Position 2, Partizip am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben یا sein جای دوم است و Partizip آخر جمله.",
+     "en": "haben or sein is second and the participle comes last."
+    },
+    {
+     "de": "Nina ist gestern spät nach Hause gekommen.",
+     "fa": "نینا دیشب دیر به خانه آمد.",
+     "en": "Nina came home late yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k25",
+   "lessonSlug": "satzklammer",
+   "type": "matching",
+   "promptDE": "Welcher zweite Teil passt? Verbinde.",
+   "promptFA": "کدام بخش دوم می‌خورد؟ وصل کن.",
+   "promptEN": "Which second part fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er muss heute",
+      "right": "arbeiten."
+     },
+     {
+      "left": "Er räumt heute",
+      "right": "auf."
+     },
+     {
+      "left": "Er hat heute",
+      "right": "geschlafen."
+     },
+     {
+      "left": "Er spielt heute",
+      "right": "Tennis."
+     },
+     {
+      "left": "Er ist heute",
+      "right": "angekommen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم است و پیشوند آخر جمله.",
+     "en": "The verb is second and the prefix comes last."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k26",
+   "lessonSlug": "satzklammer",
+   "type": "matching",
+   "promptDE": "Welcher zweite Teil passt? Verbinde.",
+   "promptFA": "کدام بخش دوم می‌خورد؟ وصل کن.",
+   "promptEN": "Which second part fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Sie will morgen",
+      "right": "einkaufen."
+     },
+     {
+      "left": "Sie sieht heute",
+      "right": "fern."
+     },
+     {
+      "left": "Sie hat gestern",
+      "right": "gekocht."
+     },
+     {
+      "left": "Sie ist gestern",
+      "right": "weggefahren."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "haben oder sein auf Position 2, Partizip am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben یا sein جای دوم است و Partizip آخر جمله.",
+     "en": "haben or sein is second and the participle comes last."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k27",
+   "lessonSlug": "satzklammer",
+   "type": "fillBlank",
+   "promptDE": "Was steht am Ende? Ergänze.",
+   "promptFA": "آخر جمله چه می‌آید؟ کامل کن.",
+   "promptEN": "What goes at the end? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich hole dich um acht Uhr am Bahnhof ___.",
+    "correctAnswer": "ab",
+    "alternatives": [
+     "abholen",
+     "abgeholt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم است و پیشوند آخر جمله.",
+     "en": "The verb is second and the prefix comes last."
+    },
+    {
+     "de": "Ich hole dich um acht Uhr am Bahnhof ab.",
+     "fa": "ساعت هشت در ایستگاه دنبالت می‌آیم.",
+     "en": "I'll pick you up at the station at eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k28",
+   "lessonSlug": "satzklammer",
+   "type": "fillBlank",
+   "promptDE": "Was steht am Ende? Ergänze.",
+   "promptFA": "آخر جمله چه می‌آید؟ کامل کن.",
+   "promptEN": "What goes at the end? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich kann dich um acht Uhr am Bahnhof ___.",
+    "correctAnswer": "abholen",
+    "alternatives": [
+     "ab",
+     "abgeholt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is second and the infinitive comes last."
+    },
+    {
+     "de": "Ich kann dich um acht Uhr am Bahnhof abholen.",
+     "fa": "می‌توانم ساعت هشت در ایستگاه دنبالت بیایم.",
+     "en": "I can pick you up at the station at eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k29",
+   "lessonSlug": "satzklammer",
+   "type": "fillBlank",
+   "promptDE": "Was steht am Ende? Ergänze.",
+   "promptFA": "آخر جمله چه می‌آید؟ کامل کن.",
+   "promptEN": "What goes at the end? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe dich um acht Uhr am Bahnhof ___.",
+    "correctAnswer": "abgeholt",
+    "alternatives": [
+     "abholen",
+     "ab"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben oder sein auf Position 2, Partizip am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben یا sein جای دوم است و Partizip آخر جمله.",
+     "en": "haben or sein is second and the participle comes last."
+    },
+    {
+     "de": "Ich habe dich um acht Uhr am Bahnhof abgeholt.",
+     "fa": "ساعت هشت در ایستگاه دنبالت آمدم.",
+     "en": "I picked you up at the station at eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k30",
+   "lessonSlug": "satzklammer",
+   "type": "multipleChoice",
+   "promptDE": "„Das Geschäft macht heute um sechs Uhr zu.“ Welche zwei Teile bilden die Klammer?",
+   "promptFA": "کدام دو بخش مثل دو طرف پرانتزند؟",
+   "promptEN": "Which two parts form the bracket?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das … heute",
+     "macht … zu",
+     "Geschäft … zu"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم است و پیشوند آخر جمله.",
+     "en": "The verb is second and the prefix comes last."
+    },
+    {
+     "de": "Das Geschäft macht heute um sechs Uhr zu.",
+     "fa": "مغازه امروز ساعت شش می‌بندد.",
+     "en": "The shop closes at six today."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k31",
+   "lessonSlug": "satzklammer",
+   "type": "multipleChoice",
+   "promptDE": "„Sie hat gestern ihr Handy verloren.“ Welche zwei Teile bilden die Klammer?",
+   "promptFA": "کدام دو بخش مثل دو طرف پرانتزند؟",
+   "promptEN": "Which two parts form the bracket?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "hat … verloren",
+     "sie … Handy",
+     "gestern … ihr"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "haben oder sein auf Position 2, Partizip am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben یا sein جای دوم است و Partizip آخر جمله.",
+     "en": "haben or sein is second and the participle comes last."
+    },
+    {
+     "de": "Sie hat gestern ihr Handy verloren.",
+     "fa": "او دیروز گوشی‌اش را گم کرد.",
+     "en": "She lost her phone yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k32",
+   "lessonSlug": "satzklammer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe gestern eine Torte gebacken.",
+    "instructionDE": "Beginne mit „Gestern“. Schreib den ganzen Satz.",
+    "instructionFA": "با Gestern شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Gestern\". Write the whole sentence.",
+    "correctAnswer": "Gestern habe ich eine Torte gebacken."
+   },
+   "explanationAfterAnswerDE": "Nur Position 1 ändert sich. Verb und Ende bleiben.",
+   "erklaerung": [
+    {
+     "fa": "فقط بخش اول عوض می‌شود. جای فعل و آخر جمله ثابت می‌ماند.",
+     "en": "Only position 1 changes. The verb and the end stay where they are."
+    },
+    {
+     "de": "Gestern habe ich eine Torte gebacken.",
+     "fa": "دیروز یک کیک پختم.",
+     "en": "Yesterday I baked a cake."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k33",
+   "lessonSlug": "satzklammer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir geben heute ein Konzert.",
+    "instructionDE": "Beginne mit „Heute“. Schreib den ganzen Satz.",
+    "instructionFA": "با Heute شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Heute\". Write the whole sentence.",
+    "correctAnswer": "Heute geben wir ein Konzert."
+   },
+   "explanationAfterAnswerDE": "Nur Position 1 ändert sich. Verb und Ende bleiben.",
+   "erklaerung": [
+    {
+     "fa": "فقط بخش اول عوض می‌شود. جای فعل و آخر جمله ثابت می‌ماند.",
+     "en": "Only position 1 changes. The verb and the end stay where they are."
+    },
+    {
+     "de": "Heute geben wir ein Konzert.",
+     "fa": "امروز کنسرت داریم.",
+     "en": "We are giving a concert today."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k34",
+   "lessonSlug": "satzklammer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er kauft am Abend ein.",
+    "instructionDE": "Benutze „wollen“. Schreib den ganzen Satz.",
+    "instructionFA": "از wollen استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Use \"wollen\". Write the whole sentence.",
+    "correctAnswer": "Er will am Abend einkaufen."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is second and the infinitive comes last."
+    },
+    {
+     "de": "Er will am Abend einkaufen.",
+     "fa": "می‌خواهد شب خرید کند.",
+     "en": "He wants to go shopping in the evening."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k35",
+   "lessonSlug": "satzklammer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir tanzen am Samstag.",
+    "instructionDE": "Benutze „gehen“. Schreib den ganzen Satz.",
+    "instructionFA": "از gehen استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Use \"gehen\". Write the whole sentence.",
+    "correctAnswer": "Wir gehen am Samstag tanzen."
+   },
+   "explanationAfterAnswerDE": "gehen auf Position 2, das andere Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل gehen جای دوم است و فعل دیگر آخر جمله.",
+     "en": "gehen is second and the other verb comes last."
+    },
+    {
+     "de": "Wir gehen am Samstag tanzen.",
+     "fa": "شنبه می‌رویم رقص.",
+     "en": "We are going dancing on Saturday."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzklammer-k36",
+   "lessonSlug": "satzklammer",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wir haben gesehen schon den Film.",
+     "Wir den Film haben schon gesehen.",
+     "Wir haben den Film schon gesehen."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "haben oder sein auf Position 2, Partizip am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben یا sein جای دوم است و Partizip آخر جمله.",
+     "en": "haben or sein is second and the participle comes last."
+    },
+    {
+     "de": "Wir haben den Film schon gesehen.",
+     "fa": "این فیلم را دیده‌ایم.",
+     "en": "We have already seen the film."
     }
    ]
   }

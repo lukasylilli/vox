@@ -169,4 +169,4 @@
 - `temp/grammatik-einordnen` (2026-12-28 gemergt: 121 Lektionen in Kapitel, Buch A)
 - `temp/zusatzthemen` (2026-12-28 gemergt: Zusatzthemen, Superlativ, Ort/Zeit, Perfekt mit haben)
 - `temp/buch-b-einordnen` (2026-12-29 gemergt: 117 Lektionen in Kapitel, Buch B; Lehrgang als Standardansicht)
-- `temp/stufe4-a1-a8` (2026-12-29 gemergt: Stufe 4, Kapitel A1–A8 und A20)
+- `temp/stufe4-a1-a8` (2026-12-29 gemergt: Stufe 4, Kapitel A1–A12 und A20)
