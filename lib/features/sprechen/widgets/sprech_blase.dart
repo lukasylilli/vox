@@ -11,6 +11,7 @@ import '../../../core/l10n/app_l10n.dart';
 import '../../../core/services/tts_service.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/klick_wort_text.dart';
+import '../../../core/widgets/vox_button.dart';
 import '../models/sprech_text.dart';
 
 class SprechBlase extends ConsumerWidget {
@@ -64,12 +65,10 @@ class SprechBlase extends ConsumerWidget {
                           color: cs.onSurfaceVariant,
                           fontWeight: FontWeight.w700)),
                 ),
-                IconButton(
-                  visualDensity: VisualDensity.compact,
+                VoxIconButton(
+                  icon: spielt ? Icons.stop_rounded : Icons.volume_up_rounded,
                   iconSize: 20,
                   tooltip: AppL10n.t(context, 'sprechen_vorlesen'),
-                  icon: Icon(
-                      spielt ? Icons.stop_rounded : Icons.volume_up_rounded),
                   onPressed: () => ref
                       .read(ttsServiceProvider.notifier)
                       .toggle(zeile.gesprochen),
