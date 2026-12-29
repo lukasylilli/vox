@@ -6,6 +6,7 @@
 
 ## جلسه‌های تازه (از 2026-10-31؛ جدیدترین بالا)
 
+- **2026-12-30 · deck Unregelmäßige Verben، فعل‌های بی‌کارت ✅ (+۶۸ کارت، ۱۷ فعل، Duden):** aussteigen ۲ · betrügen ۳ · binden ۳ (Duden ۱+۳+۴ یکی) · brennen ۱۰ (۲+۵ یکی) · dringen ۳ · fliehen ۲ · fließen ۳ · frieren ۳ (es friert / یخ بستن با sein جدا) · gleichen ۱ · greifen ۸ · heben ۷ (۵+۶ یکی) · kriechen ۵ (۱+۲ یکی) · meiden ۱ · überwinden ۴ · verderben ۶ · wegwerfen ۳ · weisen ۴. Fehler 0 · Warnungen 0.
 - **2026-12-24 · deck Goethe B2 Redemittel، کلمه‌های بی‌کارت ✅ (+۱۸ کارت، ۶ کلمه، Duden):** جزئیات ⇒ `docs/zukunft/UEBUNGEN.md` «۴خ» (ج). Fehler 0 · Warnungen 0.
 - **2026-12-24 · deck 1010 Redemittel، کلمه‌های بی‌کارت دور ۹ ✅ (+۴۵ کارت، ۱۳ کلمه، Duden؛ ۰ باز):** جزئیات ⇒ `docs/zukunft/UEBUNGEN.md` «۴ث» (ج). Fehler 0 · Warnungen 0.
 - **2026-12-24 · deck 1010 Redemittel، کلمه‌های بی‌کارت دور ۸ ✅ (+۵۲ کارت، ۱۶ کلمه، Duden):** جزئیات ⇒ `docs/zukunft/UEBUNGEN.md` «۴ث» (ج). Fehler 0 · Warnungen 0.
