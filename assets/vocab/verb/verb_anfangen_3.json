@@ -48,6 +48,14 @@
         "en": "Now it's starting."
       },
       "quelle": "trennbar"
+    },
+    {
+      "satz": "Wann fängt der Unterricht an?",
+      "uebersetzung": {
+        "fa": "کلاس چه ساعتی شروع می‌شود؟",
+        "en": "When does the lesson start?"
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "deck_hinweise": [
@@ -154,7 +162,9 @@
       "praefix": "an",
       "grundverb": "fangen",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "a-i-a"
   },
   "wortnetz": {
     "grundwort": null,

@@ -48,6 +48,14 @@
         "en": "They spend a lot of money on their travels."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Wie viel gibst du im Monat für Essen aus?",
+      "uebersetzung": {
+        "fa": "در ماه چقدر برای غذا خرج می‌کنی؟",
+        "en": "How much do you spend on food per month?"
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
@@ -166,7 +174,9 @@
       "praefix": "aus",
       "grundverb": "geben",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-e"
   },
   "wortnetz": {
     "grundwort": "geben",

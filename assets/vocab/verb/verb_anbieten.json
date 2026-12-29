@@ -45,6 +45,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Darf ich Ihnen einen Kaffee anbieten?",
+      "uebersetzung": {
+        "fa": "می‌توانم به شما یک قهوه تعارف کنم؟",
+        "en": "May I offer you a coffee?"
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
   "kasus_karte": {
     "typ": "dativ_akkusativ",
     "fragen": [
@@ -149,7 +159,9 @@
       "praefix": "an",
       "grundverb": "bieten",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o"
   },
   "wortnetz": {
     "grundwort": "bieten",

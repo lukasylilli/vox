@@ -46,6 +46,14 @@
         "en": "Your name doesn't come to me."
       },
       "quelle": "dativ_akkusativ"
+    },
+    {
+      "satz": "Mir fällt gerade nichts ein.",
+      "uebersetzung": {
+        "fa": "الان هیچ چیز به ذهنم نمی‌رسد.",
+        "en": "Nothing comes to my mind right now."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "deck_hinweise": [
@@ -161,7 +169,9 @@
       "praefix": "ein",
       "grundverb": "fallen",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "a-ie-a"
   },
   "wortnetz": {
     "grundwort": "fallen",

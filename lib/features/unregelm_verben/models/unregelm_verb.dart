@@ -1,5 +1,5 @@
 // FILE: lib/features/unregelm_verben/models/unregelm_verb.dart
-// PURPOSE: Data model for Unregelmäßige Verben (170 verbs)
+// PURPOSE: Data model for Unregelmäßige Verben (227 verbs)
 
 enum VerbClass {
   stark,

@@ -237,12 +237,42 @@ const _praesensAuch = {
   'verb_backen': {'du': 'backst', 'er': 'backt'},
 };
 
+/// Zwei richtige Formen in derselben Bedeutung (Duden: «sandte / sendete»,
+/// «gewandt / gewendet»). Schlüssel und Wert: nur das Verb selbst.
+const _doppelformen = {
+  'verb_senden': {
+    'sandte': 'sendete',
+    'sandtest': 'sendetest',
+    'sandten': 'sendeten',
+    'sandtet': 'sendetet',
+    'gesandt': 'gesendet',
+  },
+  'verb_wenden_4': {
+    'wandte': 'wendete',
+    'wandtest': 'wendetest',
+    'wandten': 'wendeten',
+    'wandtet': 'wendetet',
+    'gewandt': 'gewendet',
+  },
+};
+
+/// Zweite richtige Form von [form] («hat gesandt» ⇒ «hat gesendet») —
+/// auch für die älteren Übungen des Decks (unregelm_fragen.dart).
+List<String> unregelmDoppelform(Object? id, String form) {
+  final d = _doppelformen[id];
+  if (d == null) return const [];
+  final w = form.split(' ');
+  final neu = [for (final x in w) d[x] ?? x].join(' ');
+  return neu == form ? const [] : [neu];
+}
+
 List<String> _formAuch(
   Map<String, dynamic> e,
   String zeit,
   String person,
   String form,
 ) => [
+  ...unregelmDoppelform(e['id'], form),
   if (zeit == 'praeteritum') ..._praetAuch(e, person, form),
   if (zeit == 'praesens') ?_praesensAuch[e['id']]?[person],
 ];
@@ -376,6 +406,10 @@ const _nurDrittePerson = {
   'verb_gefrieren',
   'verb_weitergehen_2',
   'verb_stehen_6',
+  'verb_geschehen',
+  'verb_einfallen',
+  'verb_gelten',
+  'verb_schmelzen',
 };
 
 /// Verben dieser Bedeutung ohne sinnvollen Imperativ (Dinge, Vorgänge,
@@ -389,6 +423,9 @@ const _keinImperativ = {
   'verb_beginnen_3', 'verb_sterben', 'verb_wachsen', 'verb_heissen',
   'verb_steigen', 'verb_bekommen', 'verb_kennen', 'verb_wissen',
   'verb_leiden', 'verb_weiterkommen_2', 'verb_zunehmen', 'verb_abnehmen_11',
+  'verb_geschehen', 'verb_einfallen', 'verb_gelten', 'verb_schmelzen',
+  'verb_sinken', 'verb_aussehen', 'verb_klingen_2', 'verb_anfangen_3',
+  'verb_abfliegen', 'verb_zurechtkommen', 'verb_bewegen_3',
 };
 
 /// Personen von unr2_person: Form ≠ Infinitiv (sonst stünde die Antwort in
@@ -407,9 +444,16 @@ List<(String, String)> _personen(Map<String, dynamic> e) {
 
 // ── unr2_falle: falsche Formen nach festen Regeln ───────────────────────
 
-/// Präteritum sowohl schwach als auch stark richtig (je nach Bedeutung):
-/// die schwache Form ist hier nie ein falscher Ablenker.
-const _doppelPraet = {'verb_backen', 'verb_haengen'};
+/// Schwache Formen ebenfalls richtig (gleiche Bedeutung oder eine andere
+/// Bedeutung desselben Verbs: hängte/gehängt, schaffte/geschafft,
+/// wiegte/gewiegt): sie sind hier nie ein falscher Ablenker.
+const _auchSchwach = {
+  'verb_backen',
+  'verb_haengen',
+  'verb_schaffen',
+  'verb_wiegen_2',
+  'verb_bewegen_3',
+};
 
 String _ohnePraefix(String w, String? p) =>
     p != null && w.startsWith(p) ? w.substring(p.length) : w;
@@ -485,7 +529,7 @@ _grund(Map<String, dynamic> e) {
               ? g.praet.substring(0, g.praet.length - 1)
               : g.praet);
     final ohneGe = [
-      '${g.stamm}t',
+      if (!_auchSchwach.contains(e['id'])) '${g.stamm}t',
       '${praetKern}en',
       '${praetKern}t',
       '${g.stamm}en',
@@ -510,7 +554,7 @@ _grund(Map<String, dynamic> e) {
         ? g.kern.substring(0, g.kern.length - 2)
         : g.kern;
     kandidaten = [
-      if (!_doppelPraet.contains(e['id'])) voll('${g.stamm}te', partizip: false),
+      if (!_auchSchwach.contains(e['id'])) voll('${g.stamm}te', partizip: false),
       urTabelle(e, 'praesens')['er']!,
       voll('${g.praet}te', partizip: false),
       voll(p2Vokal, partizip: false),
@@ -573,6 +617,17 @@ List<String> _imperativAuch(Map<String, dynamic> e, String person, String a) {
       w.first.toLowerCase() ==
           (g.trennbar || g.p == null ? g.stamm : '${g.p}${g.stamm}')) {
     out.add([('${w.first}e'), ...w.sublist(1)].join(' '));
+  }
+  // «Verzeihe» ⇒ auch «Verzeih»; nicht nach d/t («Biete») und nicht nach
+  // Konsonant + m/n («Atme»), dort gehört das -e dazu.
+  if (person == 'du' &&
+      g != null &&
+      !RegExp(r'([dt]|[^aeiouäöülrh][mn])$').hasMatch(g.stamm) &&
+      w.first.toLowerCase() ==
+          '${g.trennbar || g.p == null ? g.stamm : '${g.p}${g.stamm}'}e') {
+    out.add(
+      [w.first.substring(0, w.first.length - 1), ...w.sublist(1)].join(' '),
+    );
   }
   // klein geschrieben am Anfang ebenfalls richtig
   for (final x in [a, ...out]) {
@@ -736,6 +791,7 @@ UebungFrage? unr2UebungFrage(
       return felder(
         s.teile,
         (t) => t.istVerb,
+        auch: (t) => unregelmDoppelform(id, t.text),
         hinweis: {
           'fa': '${s.ueb['fa']} · زمان: $zeit · فعل با «$anfang» شروع می‌شود',
           'en': '${s.ueb['en']} · $zeit · the verb starts with «$anfang»',
@@ -748,6 +804,7 @@ UebungFrage? unr2UebungFrage(
       return felder(
         b.teile,
         (t) => _zeitLuecke(t, a),
+        auch: (t) => unregelmDoppelform(id, t.text),
         hinweis: {
           'fa': 'همین جمله در زمان $zeit · ${b.ueb['fa']}',
           'en': 'The same sentence in the $zeit · ${b.ueb['en']}',

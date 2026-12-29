@@ -73,6 +73,14 @@
           "meine Jacke"
         ]
       }
+    },
+    {
+      "satz": "Zieh bitte deine Jacke an!",
+      "uebersetzung": {
+        "fa": "لطفاً کاپشنت را بپوش!",
+        "en": "Please put on your jacket!"
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "deck_hinweise": [
@@ -191,7 +199,9 @@
       "grundverb": "ziehen",
       "wechselpraefix": false
     },
-    "reflexivpronomen_kasus": "dativ"
+    "reflexivpronomen_kasus": "dativ",
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o"
   },
   "wortnetz": {
     "grundwort": null,

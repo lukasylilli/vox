@@ -1,7 +1,7 @@
 // Deck ⑥ Unregelmäßige Verben — zwölf Übungen von Lukas (2026-12-21, «۴ف»),
 // lib/features/leitner/data/unregelm_satz_fragen.dart. Geprüft an den echten
 // Sätzen (assets/data/unregelm_uebungen.json), den echten Karten und allen
-// 170 Deck-Zeilen.
+// Deck-Zeilen.
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
@@ -145,9 +145,9 @@ void main() {
   group('Übungen', () {
     final ausnahmen = {
       // Keine Präteritum-Tabelle: Verben nur in der 3. Person.
-      uebungUnr2Tabelle: 6,
+      uebungUnr2Tabelle: 10,
       // Kein Imperativ: Modalverben und Verben ohne sinnvollen Imperativ.
-      uebungUnr2Imperativ: 41,
+      uebungUnr2Imperativ: 52,
       // Zu wenige sichere falsche Formen.
       uebungUnr2Falle: 4,
     };
@@ -285,6 +285,40 @@ void main() {
       expect(t.richtig(eingabe.join('\n')), isTrue);
       eingabe[1] = 'fandet';
       expect(t.richtig(eingabe.join('\n')), isFalse);
+    });
+
+    test('zwei richtige Formen: sandte/sendete, gewandt/gewendet; '
+        'schaffte/geschafft nie als falsche Form', () {
+      for (final id in const ['verb_senden', 'verb_wenden_4']) {
+        final e = byId[id]!;
+        final t = unr2UebungFrage(uebungUnr2Tabelle, e, byId,
+            zufall: Random(0))!;
+        final zweite = [
+          for (final a in t.teilAntworten)
+            unregelmDoppelform(id, a).single,
+        ];
+        expect(t.richtig(zweite.join('\n')), isTrue, reason: id);
+        final p2 = '${(e['ur'] as Map)['partizip2']}';
+        for (final form in const ['praeteritum', 'partizip2']) {
+          final f = urFalle(e, form);
+          expect(f?.falsch ?? const <String>[],
+              isNot(contains(unregelmDoppelform(id, p2).single)));
+        }
+      }
+      for (final (id, schwach) in const [
+        ('verb_schaffen', ['schaffte', 'geschafft']),
+        ('verb_wiegen_2', ['wiegte', 'gewiegt']),
+        ('verb_haengen', ['hängte', 'gehängt']),
+        ('verb_bewegen_3', ['bewegte']),
+      ]) {
+        for (final form in const ['praeteritum', 'partizip2']) {
+          final f = urFalle(byId[id]!, form);
+          for (final x in schwach) {
+            expect(f?.falsch ?? const <String>[], isNot(contains(x)),
+                reason: '$id $x');
+          }
+        }
+      }
     });
 
     test('Mindestniveau: Konjunktiv II ⇒ mindestens B2, I ⇒ mindestens C1',

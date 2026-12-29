@@ -56,6 +56,14 @@
           "meine Schlüssel"
         ]
       }
+    },
+    {
+      "satz": "Bitte geben Sie das Formular bis Freitag ab.",
+      "uebersetzung": {
+        "fa": "لطفاً فرم را تا جمعه تحویل بدهید.",
+        "en": "Please hand in the form by Friday."
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "synonyme": [
@@ -145,7 +153,9 @@
       "praefix": "ab",
       "grundverb": "geben",
       "wechselpraefix": false
-    }
+    },
+    "verbklasse": "stark",
+    "ablaut": "e-a-e"
   },
   "wortnetz": {
     "grundwort": "geben",

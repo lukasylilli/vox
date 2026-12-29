@@ -43,6 +43,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Können Sie das beweisen?",
+      "uebersetzung": {
+        "fa": "می‌توانید این را ثابت کنید؟",
+        "en": "Can you prove that?"
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
   "kasus_karte": {
     "typ": "dativ_akkusativ",
     "fragen": [
@@ -105,7 +115,7 @@
     "konjugation": {
       "praesens": {
         "ich": "beweise",
-        "du": "beweisst",
+        "du": "beweist",
         "er_sie_es": "beweist",
         "wir": "beweisen",
         "ihr": "beweist",
@@ -142,7 +152,14 @@
       }
     },
     "partizip1": "beweisend",
-    "nominalisierung": "der Beweis"
+    "nominalisierung": "der Beweis",
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "weisen",
+      "wechselpraefix": false
+    }
   },
   "wortnetz": {
     "grundwort": "beweisen",

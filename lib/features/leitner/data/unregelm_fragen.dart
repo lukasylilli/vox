@@ -22,6 +22,7 @@
 import 'dart:math';
 
 import 'uebung_fragen.dart';
+import 'unregelm_satz_fragen.dart' show unregelmDoppelform;
 
 const uebungUnregelmFormen = 'unregelm_formen';
 const uebungUnregelmInfinitiv = 'unregelm_infinitiv';
@@ -265,6 +266,7 @@ UebungFrage? unregelmUebungFrage(
         frage: '${f[g]} (${_slotKurz[g]})  ⇒  ${_slotName[a]}',
         hinweis: bedeutung,
         antwort: f[a]!,
+        auchRichtig: unregelmDoppelform(id, f[a]!),
         form: formVerb(f[a]!),
       );
     case uebungUnregelmInfinitiv:
@@ -318,6 +320,7 @@ UebungFrage? unregelmUebungFrage(
         frage: x.frage,
         hinweis: x.hinweis,
         antwort: x.antwort,
+        auchRichtig: unregelmDoppelform(id, x.antwort),
       );
   }
   return null;

@@ -73,6 +73,14 @@
         "en": "The doctor advised me to rest."
       },
       "quelle": "dativ_akkusativ"
+    },
+    {
+      "satz": "Was rätst du mir?",
+      "uebersetzung": {
+        "fa": "به من چه توصیه‌ای می‌کنی؟",
+        "en": "What do you advise me to do?"
+      },
+      "quelle": "unregelm_verben"
     }
   ],
   "deck_hinweise": [
@@ -206,7 +214,9 @@
       }
     },
     "partizip1": "ratend",
-    "nominalisierung": "der Rat"
+    "nominalisierung": "der Rat",
+    "verbklasse": "stark",
+    "ablaut": "a-ie-a"
   },
   "wortnetz": {
     "grundwort": "Rat",
