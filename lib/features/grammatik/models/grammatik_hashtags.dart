@@ -32,16 +32,46 @@ List<String> _bauen(GrammatikKatalog k, KatalogEintrag e) => {
 
 /// Passt die Suche [suche] (klein)? Wörter mit «#» sind Hashtags: jedes muss
 /// am Anfang eines Hashtags stehen («#a2 #reflexiv»). Der übrige Text steht
-/// in einem Titel oder, ohne Leerzeichen, in einem Hashtag.
+/// in einem Titel oder, ohne Leerzeichen, in einem Hashtag, oder am Anfang
+/// eines Worts in einem anderen Namen («Imperfekt», [KatalogBegriff]).
 bool grammatikSuchePasst(GrammatikKatalog k, KatalogEintrag e, String suche) {
   if (suche.isEmpty) return true;
-  final tags = [for (final h in grammatikHashtags(k, e)) h.toLowerCase()];
+  return _passt(suche, grammatikHashtags(k, e), [e.de, e.fa, e.en],
+      k.begriffeZu([e.kapitel]));
+}
+
+/// Dasselbe für eine häufige Frage.
+bool frageSuchePasst(GrammatikKatalog k, KatalogFrage f, String suche) =>
+    suche.isEmpty ||
+    _passt(suche, frageHashtags(k, f), [f.de, f.fa, f.en],
+        k.begriffeZu(f.kapitel));
+
+/// «#HäufigeFragen», Niveau, Kapitel, Schlagwörter und Decks einer Frage.
+List<String> frageHashtags(GrammatikKatalog k, KatalogFrage f) => {
+      for (final name in [
+        'Häufige Fragen',
+        f.niveau.toUpperCase(),
+        ...k.kapitel.where((c) => f.kapitel.contains(c.id)).map((c) => c.de),
+        ...k.schlagwoerter
+            .where((s) => f.schlagwoerter.contains(s.id))
+            .map((s) => s.de),
+        ...f.decks.map(deckNameVonThema),
+      ])
+        hashtag(name),
+    }.toList();
+
+bool _passt(String suche, List<String> hashtags, List<String> titel,
+    Iterable<String> begriffe) {
+  final tags = [for (final h in hashtags) h.toLowerCase()];
   final woerter = suche.split(RegExp(r'\s+'));
   for (final w in woerter) {
     if (w.startsWith('#') && !tags.any((t) => t.startsWith(w))) return false;
   }
   final text = woerter.where((w) => !w.startsWith('#')).join(' ');
   return text.isEmpty ||
-      [e.de, e.fa, e.en].any((t) => t.toLowerCase().contains(text)) ||
-      tags.any((t) => t.contains(text.replaceAll(' ', '')));
+      titel.any((t) => t.toLowerCase().contains(text)) ||
+      tags.any((t) => t.contains(text.replaceAll(' ', ''))) ||
+      // Ab drei Buchstaben, sonst passt fast jeder Name.
+      (text.length >= 3 &&
+          begriffe.any((b) => ' ${b.toLowerCase()}'.contains(' $text')));
 }

@@ -449,7 +449,8 @@
        ],
        "symbole": [
         "stehe … auf=v.w.t"
-       ]
+       ],
+       "bild": "satz_klammer"
       }
      ]
     },
@@ -477,7 +478,8 @@
        ],
        "symbole": [
         "rufe … an=v.w.t"
-       ]
+       ],
+       "bild": "satz_klammer"
       }
      ]
     },
@@ -1004,7 +1006,7 @@
      "headingDE": "Eine Person, zwei Rollen",
      "headingFA": "یک نفر، دو نقش",
      "headingEN": "One person, two roles",
-     "bodyDE": "Subjekt und Objekt sind dieselbe Person. Ich wasche mich: Ich wasche, und ich werde gewaschen. Ich setze mich: Ich bringe mich selbst auf den Stuhl.",
+     "bodyDE": "Subjekt und Objekt sind dieselbe Person. Ich wasche mich: Ich wasche, und ich werde gewaschen. Ich wasche das Kind: Da ist das Objekt eine andere Person. Ich setze mich: Ich bringe mich selbst auf den Stuhl.",
      "teile": [
       {
        "fa": "فاعل و مفعول یک نفرند؛ کار به خود فاعل برمی‌گردد.",
@@ -1013,7 +1015,14 @@
       {
        "de": "Ich wasche **mich**.",
        "fa": "خودم را می‌شویم.",
-       "en": "I wash myself."
+       "en": "I wash myself.",
+       "bild": "selbst"
+      },
+      {
+       "de": "Ich wasche **das Kind**.",
+       "fa": "بچه را می‌شویم.",
+       "en": "I'm washing the child.",
+       "bild": "andere_person"
       },
       {
        "de": "Ich setze **mich**.",
@@ -1080,7 +1089,8 @@
        "de": "Er freut **sich**.",
        "fa": "او خوشحال است.",
        "en": "He is happy.",
-       "richtig": true
+       "richtig": true,
+       "bild": "selbst"
       }
      ]
     },
@@ -4625,7 +4635,8 @@
       {
        "de": "Wir treffen **uns**.",
        "fa": "همدیگر را می‌بینیم.",
-       "en": "We meet each other."
+       "en": "We meet each other.",
+       "bild": "gegenseitig"
       }
      ]
     },
@@ -4643,7 +4654,8 @@
       {
        "de": "Sie helfen **einander**.",
        "fa": "به یکدیگر کمک می‌کنند.",
-       "en": "They help one another."
+       "en": "They help one another.",
+       "bild": "gegenseitig"
       },
       {
        "fa": "sich و einander هیچ‌وقت با هم نمی‌آیند.",
@@ -4729,7 +4741,8 @@
       {
        "de": "Sie waschen sich **gegenseitig** die Haare.",
        "fa": "موهای همدیگر را می‌شویند.",
-       "en": "They wash each other's hair."
+       "en": "They wash each other's hair.",
+       "bild": "gegenseitig"
       }
      ]
     }

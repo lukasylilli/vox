@@ -993,7 +993,8 @@
         "Der Zug=mNan",
         "schneller=adjektiv_komparativ",
         "der Bus=mNan"
-       ]
+       ],
+       "bild": "mehr"
       },
       {
        "fa": "خیلی از صفت‌های یک‌هجایی Umlaut می‌گیرند:",
@@ -1049,12 +1050,14 @@
        "en": "I'm older than you.",
        "symbole": [
         "älter=adjektiv_komparativ"
-       ]
+       ],
+       "bild": "mehr"
       },
       {
        "de": "Ich bin **genauso alt wie** du.",
        "fa": "هم‌سن توام.",
-       "en": "I'm as old as you."
+       "en": "I'm as old as you.",
+       "bild": "gleich_viel"
       },
       {
        "de": "Der Film ist **nicht so gut wie** das Buch.",
@@ -1063,7 +1066,8 @@
        "symbole": [
         "Der Film=mNan",
         "das Buch=nNan"
-       ]
+       ],
+       "bild": "weniger"
       },
       {
        "de": "Ich bin älter wie du.",
@@ -1106,7 +1110,8 @@
         "Das Hotel=nNan",
         "teurer=adjektiv_komparativ",
         "die Pension=fNan"
-       ]
+       ],
+       "bild": "mehr"
       },
       {
        "de": "Das Hotel ist mehr teuer als die Pension.",
@@ -1295,7 +1300,8 @@
        "symbole": [
         "Das Flugzeug=nNan",
         "am schnellsten=adjektiv_superlativ"
-       ]
+       ],
+       "bild": "am_meisten"
       },
       {
        "fa": "قبل از اسم، آرتیکل معین و پایانه‌ی -ste می‌آید:",
@@ -1307,7 +1313,8 @@
        "en": "This is the fastest train.",
        "symbole": [
         "der schnellste Zug=mNaSn"
-       ]
+       ],
+       "bild": "am_meisten"
       },
       {
        "de": "Das ist der am schnellsten Zug.",
@@ -3206,9 +3213,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Der frische Kaffee schmeckt gut.",
-    "instructionDE": "Ohne Artikel formulieren.",
-    "instructionFA": "بدون آرتیکل بنویس.",
-    "instructionEN": "Rephrase without an article.",
+    "instructionDE": "Den Artikel weglassen und die Endung ändern: den ganzen Satz schreiben.",
+    "instructionFA": "آرتیکل را حذف کن و پایان صفت را عوض کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out the article and change the ending. Write the whole sentence.",
     "correctAnswer": "Frischer Kaffee schmeckt gut."
    },
    "explanationAfterAnswerDE": "Typ 3 Maskulinum Nominativ: Endung -er (starke Deklination).",

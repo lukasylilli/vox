@@ -247,6 +247,14 @@ void main() {
     expect(n, greaterThanOrEqualTo(14));
   });
 
+  test('häufige Fragen: dieselbe Regel', () {
+    for (final f in katalog.fragen) {
+      expect(saetzeImPersischen(f.fa), isEmpty, reason: f.slug);
+      expect(saetzeImEnglischen(f.en), isEmpty, reason: f.slug);
+      _pruefeTeile('Frage ${f.slug}', f.teile);
+    }
+  });
+
   for (final sprache in const ['fa', 'en']) {
     testWidgets('Schlussprüfung: alles wird gezeichnet ($sprache)',
         (tester) async {

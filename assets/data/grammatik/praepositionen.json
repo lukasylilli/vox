@@ -96,7 +96,8 @@
        "en": "We walk through the park.",
        "symbole": [
         "durch den Park=praep_akkusativ+mAan"
-       ]
+       ],
+       "bild": "durch"
       },
       {
        "fa": "کلمه‌ی entlang بعد از اسم می‌آید:",
@@ -108,7 +109,8 @@
        "en": "We walk along the river.",
        "symbole": [
         "den Fluss entlang=mAan+praep_akkusativ"
-       ]
+       ],
+       "bild": "entlang"
       }
      ]
     },
@@ -159,7 +161,8 @@
       {
        "de": "Ich gehe nicht **ohne dich**.",
        "fa": "بدون تو نمی‌روم.",
-       "en": "I'm not going without you."
+       "en": "I'm not going without you.",
+       "bild": "ohne"
       }
      ]
     },
@@ -189,7 +192,8 @@
        "symbole": [
         "Das Auto=nNan",
         "gegen einen Baum=praep_akkusativ+mAun"
-       ]
+       ],
+       "bild": "gegen"
       }
      ]
     },
@@ -227,7 +231,8 @@
       {
        "de": "Ich esse Pommes **ohne** Salz.",
        "fa": "سیب‌زمینی سرخ‌کرده را بدون نمک می‌خورم.",
-       "en": "I eat chips without salt."
+       "en": "I eat chips without salt.",
+       "bild": "ohne"
       }
      ]
     },
@@ -463,12 +468,14 @@
       {
        "de": "Ich arbeite **bis** Freitag.",
        "fa": "تا جمعه کار می‌کنم.",
-       "en": "I'm working until Friday."
+       "en": "I'm working until Friday.",
+       "bild": "zeit_bis"
       },
       {
        "de": "Wir fahren nur **bis** München.",
        "fa": "فقط تا مونیخ می‌رویم.",
-       "en": "We're only going as far as Munich."
+       "en": "We're only going as far as Munich.",
+       "bild": "zeit_bis"
       },
       {
        "de": "Gehen Sie **bis zur** Ampel.",
@@ -515,7 +522,8 @@
        "en": "We are all sitting round the table.",
        "symbole": [
         "um den Tisch=praep_akkusativ+mAan"
-       ]
+       ],
+       "bild": "um"
       },
       {
        "de": "Die Apotheke ist gleich **um die** Ecke.",
@@ -545,7 +553,8 @@
        "en": "Walk along the street.",
        "symbole": [
         "die Straße entlang=fAan+praep_akkusativ"
-       ]
+       ],
+       "bild": "entlang"
       },
       {
        "de": "Wir fahren mit dem Rad **den Fluss entlang**.",
@@ -554,7 +563,8 @@
        "symbole": [
         "mit dem Rad=praep_dativ+nDan",
         "den Fluss entlang=mAan+praep_akkusativ"
-       ]
+       ],
+       "bild": "entlang"
       },
       {
        "de": "Gehen Sie entlang die Straße.",
@@ -799,7 +809,8 @@
        "en": "I go by bus.",
        "symbole": [
         "mit dem Bus=praep_dativ+mDan"
-       ]
+       ],
+       "bild": "mit"
       },
       {
        "de": "Sie wohnt **bei ihrer** Tante.",
@@ -807,7 +818,8 @@
        "en": "She lives with her aunt.",
        "symbole": [
         "bei ihrer Tante=praep_dativ+fDun"
-       ]
+       ],
+       "bild": "bei"
       }
      ]
     },
@@ -895,7 +907,8 @@
        "en": "I'm going to the doctor.",
        "symbole": [
         "zum Arzt=praep_artikel_dativ:m+mDn"
-       ]
+       ],
+       "bild": "zu"
       },
       {
        "de": "Gehst du **zur** Post?",
@@ -911,7 +924,8 @@
        "en": "She's at the hairdresser's.",
        "symbole": [
         "beim Friseur=praep_artikel_dativ:m+mDn"
-       ]
+       ],
+       "bild": "bei"
       }
      ]
     },
@@ -969,7 +983,8 @@
        ],
        "symbole": [
         "Das Dorf=nNan"
-       ]
+       ],
+       "bild": "bei"
       },
       {
        "de": "Ich schreibe **mit** dem Kugelschreiber.",
@@ -1028,7 +1043,8 @@
        "en": "We're going to Italy, to my uncle's.",
        "symbole": [
         "meinem Onkel=mDun"
-       ]
+       ],
+       "bild": "nach"
       },
       {
        "de": "Wir fahren zu Italien.",
@@ -1285,7 +1301,8 @@
        "symbole": [
         "die Milch=fAan",
         "aus dem Kühlschrank=praep_dativ+mDan"
-       ]
+       ],
+       "bild": "aus"
       },
       {
        "de": "Er kommt gerade **vom** Arzt.",
@@ -1293,7 +1310,8 @@
        "en": "He's just come from the doctor's.",
        "symbole": [
         "vom Arzt=praep_artikel_dativ:m+mDn"
-       ]
+       ],
+       "bild": "von"
       }
      ]
     },
@@ -1311,7 +1329,8 @@
       {
        "de": "Wir fliegen **nach** Italien.",
        "fa": "به ایتالیا می‌رویم.",
-       "en": "We're flying to Italy."
+       "en": "We're flying to Italy.",
+       "bild": "nach"
       },
       {
        "de": "Am Sonntag fahren wir **zu** meiner Oma.",
@@ -1320,7 +1339,8 @@
        "symbole": [
         "Am Sonntag=praep_artikel_dativ:m+mDn",
         "zu meiner Oma=praep_dativ+fDun"
-       ]
+       ],
+       "bild": "zu"
       },
       {
        "de": "Ich gehe jetzt **nach Hause**.",
@@ -1361,7 +1381,8 @@
        "en": "I have been learning German for a year.",
        "symbole": [
         "seit einem Jahr=praep_dativ+nDun"
-       ]
+       ],
+       "bild": "zeit_seit"
       },
       {
        "de": "Ich **habe vor** einem Jahr angefangen.",
@@ -1369,12 +1390,14 @@
        "en": "I started a year ago.",
        "symbole": [
         "vor einem Jahr=praep_wechsel+nDun"
-       ]
+       ],
+       "bild": "zeit_vor_jetzt"
       },
       {
        "de": "**Ab** Montag habe ich Urlaub.",
        "fa": "از دوشنبه مرخصی دارم.",
-       "en": "From Monday on I'm on holiday."
+       "en": "From Monday on I'm on holiday.",
+       "bild": "zeit_ab"
       },
       {
        "de": "Ich habe seit einem Jahr Deutsch gelernt und lerne noch.",
@@ -1426,7 +1449,8 @@
        "symbole": [
         "Die Schüler=pNan",
         "aus der Schule=praep_dativ+fDan"
-       ]
+       ],
+       "bild": "aus"
       },
       {
        "de": "Wir kommen **vom** Spielplatz.",
@@ -1434,7 +1458,8 @@
        "en": "We are coming from the playground.",
        "symbole": [
         "vom Spielplatz=praep_artikel_dativ:m+mDn"
-       ]
+       ],
+       "bild": "von"
       }
      ]
     },
@@ -3108,7 +3133,8 @@
        "symbole": [
         "Während des Kurses=praep_genitiv+mGan",
         "mein Handy=nNun"
-       ]
+       ],
+       "bild": "zeit_gleichzeitig"
       },
       {
        "de": "**Trotz der Kälte** spielen die Kinder draußen.",
@@ -3339,7 +3365,8 @@
        ],
        "symbole": [
         "Am Montag=praep_artikel_dativ:m+mDn"
-       ]
+       ],
+       "bild": "zeit_punkt"
       },
       {
        "de": "**Im** Mai haben wir Urlaub.",
@@ -3415,7 +3442,8 @@
       {
        "de": "**Ab** morgen mache ich Sport.",
        "fa": "از فردا ورزش می‌کنم.",
-       "en": "From tomorrow I will do sport."
+       "en": "From tomorrow I will do sport.",
+       "bild": "zeit_ab"
       },
       {
        "fa": "شروع در گذشته و هنوز ادامه دارد؛ فعل در زمان حال است:",
@@ -3424,7 +3452,8 @@
       {
        "de": "**Seit** Mai wohne ich in Linz.",
        "fa": "از ماه مه در لینتس زندگی می‌کنم.",
-       "en": "I have been living in Linz since May."
+       "en": "I have been living in Linz since May.",
+       "bild": "zeit_seit"
       },
       {
        "fa": "فقط پایان، یا شروع و پایان با هم:",
@@ -3433,12 +3462,14 @@
       {
        "de": "Ich bleibe **bis** Freitag.",
        "fa": "تا جمعه می‌مانم.",
-       "en": "I am staying until Friday."
+       "en": "I am staying until Friday.",
+       "bild": "zeit_bis"
       },
       {
        "de": "Ich arbeite **von** Montag **bis** Freitag.",
        "fa": "از دوشنبه تا جمعه کار می‌کنم.",
-       "en": "I work from Monday to Friday."
+       "en": "I work from Monday to Friday.",
+       "bild": "zeit_von_bis"
       }
      ]
     },
@@ -3459,7 +3490,8 @@
        "en": "I wash my hands before the meal.",
        "symbole": [
         "Vor dem Essen=praep_wechsel+nDav"
-       ]
+       ],
+       "bild": "zeit_vor"
       },
       {
        "de": "**Nach der** Arbeit gehe ich einkaufen.",
@@ -3467,12 +3499,14 @@
        "en": "After work I go shopping.",
        "symbole": [
         "Nach der Arbeit=praep_dativ+fDan"
-       ]
+       ],
+       "bild": "zeit_nach"
       },
       {
        "de": "**Zwischen** zwei **und** vier Uhr bin ich nicht da.",
        "fa": "بین ساعت دو و چهار نیستم.",
-       "en": "I am not here between two and four."
+       "en": "I am not here between two and four.",
+       "bild": "zeit_zwischen"
       }
      ]
     },
@@ -3512,7 +3546,8 @@
        "en": "The museum is closed from 1 to 6 January.",
        "symbole": [
         "Das Museum=nNan"
-       ]
+       ],
+       "bild": "zeit_von_bis"
       }
      ]
     },
@@ -4412,7 +4447,8 @@
        "en": "The office is open from eight to twelve.",
        "symbole": [
         "Das Büro=nNan"
-       ]
+       ],
+       "bild": "zeit_von_bis"
       },
       {
        "de": "**Während** des Essens spricht er nie.",
@@ -4420,7 +4456,8 @@
        "en": "He never talks during meals.",
        "symbole": [
         "Während des Essens=praep_genitiv+nGav"
-       ]
+       ],
+       "bild": "zeit_gleichzeitig"
       },
       {
        "de": "Bitte antworten Sie **innerhalb** einer Woche.",
@@ -4428,12 +4465,14 @@
        "en": "Please reply within a week.",
        "symbole": [
         "innerhalb einer Woche=praep_genitiv+fGun"
-       ]
+       ],
+       "bild": "innerhalb"
       },
       {
        "de": "**Ab** Montag arbeite ich wieder.",
        "fa": "از دوشنبه دوباره کار می‌کنم.",
-       "en": "I'm working again from Monday."
+       "en": "I'm working again from Monday.",
+       "bild": "zeit_ab"
       }
      ]
     },
@@ -4454,7 +4493,8 @@
        "en": "The doctor is coming in ten minutes.",
        "symbole": [
         "Der Arzt=mNan"
-       ]
+       ],
+       "bild": "zeit_in"
       },
       {
        "de": "Der Arzt war **vor** zehn Minuten hier.",
@@ -4462,7 +4502,8 @@
        "en": "The doctor was here ten minutes ago.",
        "symbole": [
         "Der Arzt=mNan"
-       ]
+       ],
+       "bild": "zeit_vor_jetzt"
       },
       {
        "fa": "در داستان گذشته، فاصله با nach گفته می‌شود:",
@@ -4499,12 +4540,14 @@
        "symbole": [
         "Die Apotheke=fNan",
         "gegenüber dem Bahnhof=praep_dativ+mDan"
-       ]
+       ],
+       "bild": "gegenueber"
       },
       {
        "de": "Sie saß mir **gegenüber**.",
        "fa": "روبه‌روی من نشسته بود.",
-       "en": "She was sitting opposite me."
+       "en": "She was sitting opposite me.",
+       "bild": "gegenueber"
       },
       {
        "de": "Gehen Sie **an der** Kirche **vorbei**.",
@@ -4512,7 +4555,8 @@
        "en": "Go past the church.",
        "symbole": [
         "an der Kirche=praep_wechsel+fDan"
-       ]
+       ],
+       "bild": "vorbei"
       },
       {
        "de": "Das Haus liegt **außerhalb** der Stadt.",
@@ -4521,7 +4565,8 @@
        "symbole": [
         "Das Haus=nNan",
         "außerhalb der Stadt=praep_genitiv+fGan"
-       ]
+       ],
+       "bild": "ausserhalb"
       }
      ]
     }

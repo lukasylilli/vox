@@ -29,8 +29,10 @@ List<Widget> grammatikBereichZeilen(BuildContext context,
       ortZeigen: !ansicht.ebenenFuer(pfad).any(
           (b) => b == OrdnerEbene.ordner || b == OrdnerEbene.kapitel),
       nummerImOrdner: ansicht.ebenen.contains(OrdnerEbene.ordner),
-      onOrdner: (o) => context
-          .push(AppRoutes.grammatikOrdner(ansicht.name, [...pfad, o.id])),
+      fragen: fragenIn(katalog, ansicht, pfad),
+      fragenZaehlen: pfad.firstOrNull == fragenOrdner,
+      onOrdner: (o) => context.push(AppRoutes.grammatikOrdner(
+          ansicht.name, unterordnerPfad(pfad, o))),
     );
 
 class GrammatikOrdnerScreen extends ConsumerWidget {

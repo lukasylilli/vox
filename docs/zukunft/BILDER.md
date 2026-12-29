@@ -6,7 +6,7 @@
 ## ۱. کد
 
 - شکل در داده فقط یک کد است: فیلد `bild` در یک تکه‌ی `teile` (مثلاً `"bild": "wohin_auf"`). هیچ رنگ یا اندازه‌ای در داده نیست.
-- رسم فقط در `lib/features/grammatik/widgets/lage_bild.dart` (۳۵ شکل). شکل تازه = یک خط در `_bilder`. عوض کردن ظاهر = همین یک فایل.
+- رسم فقط در `lib/features/grammatik/widgets/lage_bild.dart` (۱۰۰ شکل). شکل تازه = یک خط در `_bilder`. عوض کردن ظاهر = همین یک فایل.
 - نمایش کنار جمله: `SatzKarte` در `erklaerung_teile.dart`. پس همه‌ی جاهایی که درس دیده می‌شود همان شکل را دارند.
 - رنگ خنثی و رنگ تم، هرگز رنگ آرتیکل. کد ناشناخته ⇒ شکلی نیست.
 - نگهبان: `test/lage_bild_test.dart` (شکل با حرف اضافه و حالت جمله باید بخواند).
@@ -23,17 +23,21 @@
 
 جمله‌ها از کتاب نیست (گربه و جعبه). تمرین‌های تصویری ساخته نشد (دستور فقط برای داخل درس بود).
 
-## ۳. ⏳ درس‌هایی که با شکل بهتر می‌شوند — Lukas (2026-12-29): همه، ۱ تا ۱۰، با همان روال بند ۲
+## ۳. ده گروه دیگر ✅ (2026-12-29، Lukas: «یک تا ده»)
 
-| # | گروه | شکل پیشنهادی | درس‌ها | کتاب هم شکل دارد؟ |
-|---|---|---|---|---|
-| ۱ | زمان: bis، ab، seit، vor، nach، zwischen، von … bis | خط زمان | `lokale-temporale-praepositionen`، `aus-von-nach-zu`، `ort-zeit-genauer` | بله، A30، A78 |
-| ۲ | aus، von، bei، zu، nach | مربع و پیکان | `praepositionen-dativ`، `aus-von-nach-zu` | بله، A31 |
-| ۳ | durch، um، gegen | مربع و پیکان | `praepositionen-akkusativ`، `bis-gegen-um` | نقاشی، A32 |
-| ۴ | innerhalb، außerhalb، gegenüber، entlang | دایره و نقطه | `ort-zeit-genauer`، `praepositionen-genitiv` | بله، A77، B22 |
-| ۵ | hin، her، rein، raus، rauf، runter، oben، unten | پیکان | `hin-her-ueberall` و درس‌های A43 | بله، A43، B76 |
-| ۶ | ترتیب زمان‌ها (Plusquamperfekt، nachdem، bevor، während) | خط زمان | درس‌های A50، A73، B36 تا B40، B62 | بله |
-| ۷ | جای فعل در جمله، فعل دو بخشی، فعل جداشدنی | خانه‌های پشت سر هم | درس‌های A7، A11، A12، A40 تا A42، B1، B2 | بله، نقاشی و جدول |
-| ۸ | مقایسه: so … wie، -er als، am -sten | میله‌های کوتاه و بلند | درس‌های A38، A39، B57 | ترازو |
-| ۹ | sich: خودم یا دیگری | پیکان برگشتی | درس‌های A29 | بله |
-| ۱۰ | Doppelkonnektoren: A + B، A یا B | دو دایره | درس‌های A75، B73 | بله |
+صفحه‌های کتاب دیده شد (A12، A29، A30، A31، A32، A38، A40 تا A43، A50، A73، A75، A77، A78). شکل‌ها از کتاب نیست: همان فکر، ولی فقط خط، نقطه، مربع و پیکان. شکل کنار جمله‌هایی نشست که از قبل در درس بودند؛ یک جمله‌ی تازه برای `sich`.
+
+| # | گروه | شکل | درس‌ها |
+|---|---|---|---|
+| ۱ | زمان: bis، ab، seit، vor، nach، zwischen، von … bis، in | خط زمان (`zeit_…`) | `lokale-temporale-praepositionen`، `aus-von-nach-zu`، `ort-zeit-genauer`، `bis-gegen-um` |
+| ۲ | aus، von، bei، mit، nach، zu | مربع و پیکان | `praepositionen-dativ`، `aus-von-nach-zu` |
+| ۳ | durch، um، gegen، ohne، entlang | مربع و پیکان | `praepositionen-akkusativ`، `bis-gegen-um` |
+| ۴ | innerhalb، außerhalb، gegenüber، vorbei | دایره و نقطه | `ort-zeit-genauer` |
+| ۵ | hin، her، rein، raus، oben، unten، links، überall، irgendwo، nirgendwo | پیکان، نقطه | `hin-her-ueberall`، `lokaladverbien` |
+| ۶ | ترتیب زمان‌ها: nachdem، bevor، während، sobald، Plusquamperfekt، Futur II | پله ۱ و ۲، دو خط موازی | `plusquamperfekt`، `bevor-nachdem`، `waehrend-temporal`، `seitdem-sobald`، `solange-bis`، `tempusformen-ueberblick`، `futur-2`، `praepositionen-genitiv` |
+| ۷ | جای فعل | خانه‌ها، فعل پر، کانکتور دایره (`satz_…`) | `satzarten`، `satzklammer`، `trennbare-verben`، `und-oder-aber-denn`، `deshalb-trotzdem-dann`، `nebensaetze-einfuehrung`، `drei-positionen` |
+| ۸ | مقایسه | میله‌ها | `komparativ-superlativ`، `superlativ` |
+| ۹ | sich، دیگری، einander | پیکان برگشتی | `reflexive-verben`، `reziproke-verben` |
+| ۱۰ | sowohl، weder، entweder، zwar، je … desto | دو دایره، دو پیکان | `zweiteilige-konnektoren`، `je-desto` |
+
+نگهبان: `test/lage_bild_test.dart` (هر شکل با کلمه‌ی جمله می‌خواند).

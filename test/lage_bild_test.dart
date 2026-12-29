@@ -64,6 +64,52 @@ void main() {
     }
   });
 
+  test('Bild mit Wort, Zeit, Satzfeld, Vergleich: passt zum Satz', () {
+    const wort = {
+      'aus': 'aus', 'von': 'vo[nm]', 'bei': 'bei|beim', 'mit': 'mit', //
+      'nach': 'nach', 'zu': 'zu|zum|zur', 'durch': 'durch', 'um': 'um',
+      'gegen': 'gegen', 'ohne': 'ohne', 'entlang': 'entlang',
+      'gegenueber': 'gegenüber', 'vorbei': 'vorbei',
+      'innerhalb': 'innerhalb', 'ausserhalb': 'außerhalb',
+      'her': 'her', 'hin': 'hin', 'rein': 'herein|rein', 'raus': 'raus',
+      'oben': 'oben', 'unten': 'unten', 'nach_oben': 'nach oben',
+      'nach_links': 'nach links', 'ueberall': 'überall',
+      'irgendwo': 'irgendwo', 'nirgendwo': 'nirgendwo',
+      'zeit_bis': 'bis', 'zeit_ab': 'ab', 'zeit_seit': 'seit|seitdem',
+      'zeit_von_bis': 'vo[nm] .* bis', 'zeit_zwischen': 'zwischen',
+      'zeit_vor': 'vor', 'zeit_nach': 'nach', 'zeit_vor_jetzt': 'vor',
+      'zeit_in': 'in', 'zeit_punkt': 'am', 'zeit_fertig_bis': 'bis',
+      'zeit_gleichzeitig': 'während|währenddessen|solange',
+      'zeit_mittendrin': 'während', 'zeit_gleich_danach': 'sobald|kaum dass',
+      'satz_position_0': 'und|aber|oder|denn',
+      'satz_position_1': 'deshalb|trotzdem|dann',
+      'satz_nebensatz': 'weil', 'satz_nebensatz_zuerst': 'weil|obwohl',
+      'gleich_viel': 'genauso .* wie', 'weniger': 'nicht so .* wie',
+      'mehr': 'als', 'am_meisten': r'am \w+sten|der \w+ste',
+      'je_desto': 'je .* desto', 'selbst': 'mich|sich',
+      'gegenseitig': 'uns|einander|gegenseitig',
+      'beides': 'nicht nur .* sondern auch|sowohl .* als auch',
+      'beides_nicht': 'weder .* noch', 'eins_von_zwei': 'entweder .* oder',
+      'plus_minus': 'zwar .* aber',
+    };
+    for (final (slug, t) in mitBild) {
+      final satz = t.de.replaceAll('*', '').toLowerCase();
+      final ort = '$slug: $satz (${t.bild})';
+      if (wort[t.bild] case final w?) {
+        expect(satz, matches('(^|[^a-zäöüß])($w)(\$|[^a-zäöüß])'), reason: ort);
+      }
+      // Verbfelder: Verb auf Platz 1, zwei Verbteile mit dem zweiten am Ende.
+      if (t.bild == 'satz_verb_1') expect(t.de, startsWith('**'), reason: ort);
+      if (t.bild == 'satz_verb_2') {
+        expect(t.de, isNot(startsWith('**')), reason: ort);
+      }
+      if (t.bild == 'satz_klammer') {
+        expect('**'.allMatches(t.de), hasLength(4), reason: ort);
+        expect(t.de, endsWith('**.'), reason: ort);
+      }
+    }
+  });
+
   testWidgets('unbekannter Code zeichnet nichts, alle anderen etwas',
       (tester) async {
     for (final c in [...LageBild.codes, 'unbekannt']) {

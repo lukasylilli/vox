@@ -58,6 +58,9 @@ class AppRoutes {
   /// einem Deck ([grammatikAusDeck]).
   static String grammatikStart(String slug) => '/grammatik/start/$slug';
 
+  /// Eine häufige Frage (docs/zukunft/HAEUFIGE_FRAGEN.md).
+  static String grammatikFrage(String slug) => '/grammatik/frage/$slug';
+
   /// Nur der Text einer Lektion (G2)
   static String grammatikLektion(String slug) => '/grammatik/lektion/$slug';
   /// G7a: Übungen einer Lektion — seit Stufe 2 «alte Übungen ordnen»

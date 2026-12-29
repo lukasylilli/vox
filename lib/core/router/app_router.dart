@@ -10,6 +10,7 @@ import '../../features/grammatik/screens/deck_grammatik_screen.dart';
 import '../../features/grammatik/screens/grammar_exercise_screen.dart';
 import '../../features/grammatik/screens/grammar_quiz_screen.dart';
 import '../../features/grammatik/screens/grammatik_filter_screen.dart';
+import '../../features/grammatik/screens/grammatik_frage_screen.dart';
 import '../../features/grammatik/screens/grammatik_home_screen.dart';
 import '../../features/grammatik/screens/grammatik_ordner_screen.dart';
 import '../../features/grammatik/screens/grammatik_start_screen.dart';
@@ -239,6 +240,11 @@ final appRouter = GoRouter(
           path   : 'start/:slug',
           builder: (ctx, state) =>
               GrammatikStartScreen(slug: state.pathParameters['slug']!),
+        ),
+        GoRoute(
+          path   : 'frage/:slug',
+          builder: (ctx, state) =>
+              GrammatikFrageScreen(slug: state.pathParameters['slug']!),
         ),
         // Adresse bis 2026-12-25 (view = niveau|thema|satzglied).
         GoRoute(

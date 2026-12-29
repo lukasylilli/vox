@@ -394,7 +394,7 @@ void main() {
                 .first));
       }
     }
-    expect({for (final e in hier) e.niveau}, {'b1', 'b2', 'c1'});
+    expect({for (final e in hier) e.niveau}, {'a2', 'b1', 'b2', 'c1'});
   });
 
   // Die alte Seite stand fest im Code (praepositionen_grammar_screen.dart,
@@ -425,8 +425,8 @@ void main() {
   });
 
   for (final (deck, datei, niveaus) in const [
-    ('konnektoren', 'konnektoren', {'a2', 'b1', 'b2', 'c1'}),
-    ('nomen_verb_verbindungen', 'nvv', {'b2', 'c1'}),
+    ('konnektoren', 'konnektoren', {'a1', 'a2', 'b1', 'b2', 'c1'}),
+    ('nomen_verb_verbindungen', 'nvv', {'a1', 'b2', 'c1'}),
   ]) {
     test('Alte Deck-Grammatik $deck: alles in den Lektionen', () {
     final alt = _lies('assets/data/${datei}_grammar.json');

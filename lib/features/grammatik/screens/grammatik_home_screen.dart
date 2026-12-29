@@ -12,6 +12,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
+import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/such_filter_zeile.dart';
 import '../../../core/widgets/vox_badge.dart';
 import '../controllers/grammar_catalog_controller.dart';
@@ -19,6 +20,7 @@ import '../models/grammar_catalog.dart';
 import '../models/grammatik_filter.dart';
 import '../models/grammatik_ordner.dart';
 import '../widgets/katalog_eintrag_tile.dart';
+import '../widgets/katalog_frage_tile.dart';
 import 'grammatik_filter_screen.dart';
 import 'grammatik_ordner_screen.dart';
 
@@ -106,7 +108,8 @@ class _GrammatikHomeScreenState extends ConsumerState<GrammatikHomeScreen> {
   List<Widget> _trefferView(
       BuildContext context, GrammatikKatalog katalog, GrammatikFilter filter) {
     final liste = grammatikFiltern(katalog, filter, suche: _suche);
-    if (liste.isEmpty) {
+    final fragen = grammatikFragenFiltern(katalog, filter, suche: _suche);
+    if (liste.isEmpty && fragen.isEmpty) {
       return [
         Padding(
           padding: const EdgeInsets.all(AppSizes.lg),
@@ -115,7 +118,21 @@ class _GrammatikHomeScreenState extends ConsumerState<GrammatikHomeScreen> {
         ),
       ];
     }
-    return _lektionenView(context, katalog, liste);
+    return [
+      ..._lektionenView(context, katalog, liste),
+      if (fragen.isNotEmpty) ...[
+        Padding(
+          key: const ValueKey('treffer_fragen'),
+          padding: const EdgeInsets.symmetric(vertical: AppSizes.sm),
+          child: DeutschText('Häufige Fragen',
+              style: Theme.of(context)
+                  .textTheme
+                  .titleMedium
+                  ?.copyWith(fontWeight: FontWeight.w700)),
+        ),
+        for (final f in fragen) KatalogFrageTile(frage: f, mitNiveau: true),
+      ],
+    ];
   }
 
   /// Treffer je Niveau, mit dem Ordner jeder Lektion.

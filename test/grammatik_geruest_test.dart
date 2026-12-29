@@ -132,7 +132,9 @@ void main() {
   });
 
   test('Ordner: Niveau › Teil › Kapitel, auch leere', () {
-    expect(namen([]), ['A1', 'A2', 'B1', 'B2', 'C1', 'Auswendiglernen']);
+    expect(namen([]), [
+      'A1', 'A2', 'B1', 'B2', 'C1', 'Auswendiglernen', 'Häufige Fragen', //
+    ]);
     expect(namen(['a1']), [
       'Verben 1',
       'Sätze und Fragen',

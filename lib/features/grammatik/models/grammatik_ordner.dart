@@ -27,18 +27,34 @@ enum GrammatikAnsicht {
   const GrammatikAnsicht(this.ebenen);
   final List<OrdnerEbene> ebenen;
 
-  /// Ordnerebenen auf dem Weg [pfad] — nur der Lehrgang hat zwei Äste.
+  /// Ordnerebenen auf dem Weg [pfad]: der Lehrgang hat daneben den Ast
+  /// Auswendiglernen, auch als Ordner in jedem Kapitel; jede Ansicht hat den
+  /// Ast Häufige Fragen.
   List<OrdnerEbene> ebenenFuer(List<String> pfad) =>
-      this == geruest && pfad.firstOrNull == auswendigOrdner
-          ? const [OrdnerEbene.bereich, OrdnerEbene.deck, OrdnerEbene.niveau]
-          : ebenen;
+      pfad.firstOrNull == fragenOrdner
+          ? const [OrdnerEbene.bereich, OrdnerEbene.niveau]
+          : this != geruest
+              ? ebenen
+              : pfad.firstOrNull == auswendigOrdner
+                  ? const [
+                      OrdnerEbene.bereich,
+                      OrdnerEbene.deck,
+                      OrdnerEbene.niveau,
+                    ]
+                  : pfad.length > ebenen.length
+                      ? [...ebenen, OrdnerEbene.bereich]
+                      : ebenen;
 
   /// Seit der Einordnung aller Lektionen (GRAMMATIK_GERUEST.md, Stufe 2).
   static const standard = GrammatikAnsicht.geruest;
 }
 
-/// Ordner der Deck-Lektionen im Lehrgang.
+/// Ordner der Deck-Lektionen im Lehrgang: oben und in jedem Kapitel, dessen
+/// Lektionen zu einem Deck gehören (Lukas 2026-12-29).
 const auswendigOrdner = 'auswendiglernen';
+
+/// Ordner der häufigen Fragen ([KatalogFrage]), oben in jeder Ansicht.
+const fragenOrdner = 'haeufige_fragen';
 
 enum OrdnerEbene {
   thema,
@@ -125,7 +141,13 @@ typedef OrdnerInhalt = ({
               fa: 'گرامر دک‌ها',
               en: 'Grammar of the decks',
             )
-          : null,
+          : id == fragenOrdner
+              ? (
+                  de: 'Häufige Fragen',
+                  fa: 'سؤال‌های پرتکرار',
+                  en: 'Frequent questions',
+                )
+              : null,
       OrdnerEbene.deck => k.decks.any((d) => d.id == id)
           ? (de: deckNameVonThema(id), fa: '', en: '')
           : null,
@@ -199,19 +221,108 @@ OrdnerInhalt ordnerInhalt(
   );
 }
 
+OrdnerKnoten _bereich(GrammatikKatalog k, String id, int anzahl) {
+  final n = _name(k, OrdnerEbene.bereich, id)!;
+  return (
+    ebene: OrdnerEbene.bereich,
+    id: id,
+    de: n.de,
+    fa: n.fa,
+    en: n.en,
+    anzahl: anzahl,
+  );
+}
+
 /// Ordner [pfad] einer Ansicht. Der Lehrgang hat oben neben den Niveaus den
 /// Ordner Auswendiglernen: eine Lektion kann in beiden stehen — dieselbe
-/// Lektion, zwei Wege (GRAMMATIK_GERUEST.md, Entscheidung 4).
+/// Lektion, zwei Wege (GRAMMATIK_GERUEST.md, Entscheidung 4). Derselbe Ordner
+/// steht auch in jedem Kapitel mit Deck-Lektionen und zeigt dort die Decks
+/// mit ALLEN ihren Lektionen (Lukas 2026-12-29).
 OrdnerInhalt ansichtInhalt(
     GrammatikKatalog k, GrammatikAnsicht a, List<String> pfad) {
+  if (pfad.firstOrNull == fragenOrdner) {
+    return (
+      kinder: [
+        if (pfad.length == 1)
+          for (final n in katalogNiveaus)
+            if (k.fragen.where((f) => f.niveau == n).length case final z
+                when z > 0)
+              (
+                ebene: OrdnerEbene.niveau,
+                id: n,
+                de: n.toUpperCase(),
+                fa: '',
+                en: '',
+                anzahl: z,
+              ),
+      ],
+      lektionen: const [],
+    );
+  }
+  final tiefe = a.ebenen.length;
+  if (a == GrammatikAnsicht.geruest && pfad.length > tiefe) {
+    final decks = {
+      for (final e in ordnerInhalt(k, a.ebenen, pfad.sublist(0, tiefe)).lektionen)
+        ...e.decks,
+    };
+    return (
+      kinder: [
+        for (final o in ansichtInhalt(k, a, const [auswendigOrdner]).kinder)
+          if (decks.contains(o.id)) o,
+      ],
+      lektionen: const [],
+    );
+  }
   final inhalt = ordnerInhalt(k, a.ebenenFuer(pfad), pfad);
-  if (a != GrammatikAnsicht.geruest || pfad.isNotEmpty) return inhalt;
+  final oben = pfad.isEmpty && a != GrammatikAnsicht.alphabetisch;
+  if (a != GrammatikAnsicht.geruest) {
+    return (
+      kinder: [
+        ...inhalt.kinder,
+        if (oben && k.fragen.isNotEmpty)
+          _bereich(k, fragenOrdner, k.fragen.length),
+      ],
+      lektionen: inhalt.lektionen,
+    );
+  }
+  final imDeck = inhalt.lektionen.where((e) => e.decks.isNotEmpty);
   return (
     kinder: [
       ...inhalt.kinder,
-      ...ordnerInhalt(k, a.ebenenFuer(const [auswendigOrdner]), const [])
-          .kinder,
+      if (oben) ...[
+        ...ordnerInhalt(k, a.ebenenFuer(const [auswendigOrdner]), const [])
+            .kinder,
+        if (k.fragen.isNotEmpty) _bereich(k, fragenOrdner, k.fragen.length),
+      ],
+      if (pfad.length == tiefe && imDeck.isNotEmpty)
+        _bereich(
+            k,
+            auswendigOrdner,
+            k.eintraege
+                .where((e) => e.decks
+                    .any({for (final x in imDeck) ...x.decks}.contains))
+                .length),
     ],
-    lektionen: const [],
+    lektionen: inhalt.lektionen,
   );
 }
+
+/// Weg des Unterordners [o] von [pfad]: ein Deck liegt immer unter
+/// Auswendiglernen, auch wenn man vom Kapitel kommt — ein Ordner, zwei Wege.
+List<String> unterordnerPfad(List<String> pfad, OrdnerKnoten o) =>
+    o.ebene == OrdnerEbene.deck ? [auswendigOrdner, o.id] : [...pfad, o.id];
+
+/// Häufige Fragen im Ordner [pfad]: im Ordner Häufige Fragen › Niveau und,
+/// im Lehrgang, unter den Lektionen ihres Kapitels.
+List<KatalogFrage> fragenIn(
+        GrammatikKatalog k, GrammatikAnsicht a, List<String> pfad) =>
+    [
+      for (final f in k.fragen)
+        if (switch (pfad) {
+          [fragenOrdner, final n] => f.niveau == n,
+          [final n, _, final kap] when a == GrammatikAnsicht.geruest =>
+            f.niveau == n && f.kapitel.contains(kap),
+          _ => false,
+        })
+          f,
+    ];

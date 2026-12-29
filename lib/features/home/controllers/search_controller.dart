@@ -86,6 +86,19 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
       en: e.en,
       route: AppRoutes.grammatikStart(e.slug),
       niveau: e.niveau.toUpperCase(),
+      // Andere Namen: «Imperfekt» findet Präteritum.
+      formen: [...katalog.begriffeZu([e.kapitel])],
+    ));
+  }
+  for (final f in katalog.fragen) {
+    eintraege.add(SuchEintrag(
+      bereich: SuchBereich.grammatik,
+      titel: f.de,
+      fa: f.fa,
+      en: f.en,
+      route: AppRoutes.grammatikFrage(f.slug),
+      niveau: f.niveau.toUpperCase(),
+      formen: [...katalog.begriffeZu(f.kapitel)],
     ));
   }
   // Vom Nutzer importierte Lektionen (Datenbank; sonst leer).

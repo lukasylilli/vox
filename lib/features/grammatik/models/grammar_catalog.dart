@@ -246,6 +246,81 @@ class KatalogDeck {
   final List<GrammatikTeil> einleitung;
 }
 
+/// Eine häufige Frage mit kurzer Antwort (Lukas 2026-12-29,
+/// docs/zukunft/HAEUFIGE_FRAGEN.md). Sie hat ein Niveau und Kapitel wie eine
+/// Lektion, aber keine eigenen Übungen: die ganze Erklärung und die Übungen
+/// stehen in [lektionen] (eine Quelle, REGELN 3.11).
+@immutable
+class KatalogFrage {
+  const KatalogFrage({
+    required this.slug,
+    required this.de,
+    required this.fa,
+    required this.en,
+    required this.niveau,
+    required this.kapitel,
+    required this.lektionen,
+    required this.teile,
+    this.schlagwoerter = const [],
+    this.decks = const [],
+    this.bodyDe = '',
+  });
+
+  factory KatalogFrage.fromJson(
+          Map<String, dynamic> j, List<KatalogEintrag> eintraege) =>
+      KatalogFrage(
+        slug: j['slug'] as String,
+        de: j['de'] as String,
+        fa: j['fa'] as String,
+        en: j['en'] as String,
+        niveau: j['niveau'] as String,
+        kapitel: _texte(j['kapitel']),
+        lektionen: _texte(j['lektionen']),
+        schlagwoerter: _texte(j['schlagwoerter']),
+        decks: {
+          for (final e in eintraege)
+            if (_texte(j['lektionen']).contains(e.slug)) ...e.decks,
+        }.toList(),
+        teile: GrammatikTeil.liste(j['teile']),
+        bodyDe: j['bodyDE'] as String? ?? '',
+      );
+
+  final String slug;
+  final String de;
+  final String fa;
+  final String en;
+  final String niveau;
+
+  /// ids von [KatalogKapitel]: dort steht die Frage auch unter den Lektionen.
+  final List<String> kapitel;
+
+  /// Lektionen mit der ganzen Erklärung (slugs von [KatalogEintrag]).
+  final List<String> lektionen;
+  final List<String> schlagwoerter;
+
+  /// Decks von [lektionen].
+  final List<String> decks;
+
+  /// Die Antwort, gleiche Form wie die Erklärung einer Lektion.
+  final List<GrammatikTeil> teile;
+
+  /// Die Antwort auf Deutsch (hinter dem Knopf).
+  final String bodyDe;
+}
+
+/// Anderer Name einer Grammatik («Imperfekt» = Präteritum): nur für die
+/// Suche, nirgends gezeigt (Lukas 2026-12-29).
+@immutable
+class KatalogBegriff {
+  const KatalogBegriff({required this.de, required this.kapitel});
+
+  factory KatalogBegriff.fromJson(Map<String, dynamic> j) => KatalogBegriff(
+      de: j['de'] as String, kapitel: _texte(j['kapitel']));
+
+  final String de;
+  final List<String> kapitel;
+}
+
 List<String> _texte(Object? l) =>
     l is List ? l.cast<String>() : const <String>[];
 
@@ -364,6 +439,8 @@ class GrammatikKatalog {
     this.kapitel = const [],
     this.schlagwoerter = const [],
     this.decks = const [],
+    this.fragen = const [],
+    this.begriffe = const [],
   });
 
   factory GrammatikKatalog.fromJson(Map<String, dynamic> j) {
@@ -371,13 +448,18 @@ class GrammatikKatalog {
         ((j[feld] as List?) ?? const []).cast<Map<String, dynamic>>();
     final ordner = liste('ordner').map(KatalogOrdner.fromJson).toList();
     final kapitel = liste('kapitel').map(KatalogKapitel.fromJson).toList();
+    final eintraege = _einordnen(liste('eintraege'), ordner, kapitel);
     return GrammatikKatalog(
       themen: liste('themen').map(KatalogThema.fromJson).toList(),
       satzglieder: liste('satzglieder').map(KatalogSatzglied.fromJson).toList(),
       ordner: ordner,
       teile: liste('teile').map(KatalogTeil.fromJson).toList(),
       kapitel: kapitel,
-      eintraege: _einordnen(liste('eintraege'), ordner, kapitel),
+      eintraege: eintraege,
+      fragen: [
+        for (final f in liste('fragen')) KatalogFrage.fromJson(f, eintraege),
+      ],
+      begriffe: liste('begriffe').map(KatalogBegriff.fromJson).toList(),
       schlagwoerter: liste('schlagwoerter').map(Schlagwort.fromJson).toList(),
       decks: liste('decks').map(KatalogDeck.fromJson).toList(),
     );
@@ -425,6 +507,16 @@ class GrammatikKatalog {
   final List<KatalogKapitel>   kapitel;
   final List<Schlagwort>       schlagwoerter;
   final List<KatalogDeck>      decks;
+
+  /// Häufige Fragen, in Lernreihenfolge.
+  final List<KatalogFrage>     fragen;
+  final List<KatalogBegriff>   begriffe;
+
+  /// Andere Namen der Grammatik dieser Kapitel (nur für die Suche).
+  Iterable<String> begriffeZu(Iterable<String> kapitel) => [
+        for (final b in begriffe)
+          if (b.kapitel.any(kapitel.contains)) b.de,
+      ];
 
   KatalogThema? thema(String id) {
     for (final t in themen) {

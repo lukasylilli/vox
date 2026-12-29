@@ -44,7 +44,8 @@
          "fa": "خبری: فعل در جای دوم",
          "en": "statement: verb second"
         }
-       ]
+       ],
+       "bild": "satz_verb_2"
       },
       {
        "de": "Wann **kommst** du?",
@@ -56,7 +57,8 @@
          "fa": "سؤال با کلمه‌ی پرسشی: فعل در جای دوم",
          "en": "W-question: verb second"
         }
-       ]
+       ],
+       "bild": "satz_verb_2"
       },
       {
        "de": "**Kommst** du heute?",
@@ -68,7 +70,8 @@
          "fa": "سؤال بله یا خیر: فعل اول",
          "en": "yes/no question: verb first"
         }
-       ]
+       ],
+       "bild": "satz_verb_1"
       },
       {
        "de": "**Komm** bitte!",
@@ -80,7 +83,8 @@
          "fa": "امری: فعل اول",
          "en": "imperative: verb first"
         }
-       ]
+       ],
+       "bild": "satz_verb_1"
       }
      ]
     },
@@ -98,7 +102,8 @@
       {
        "de": "Am Montag um acht **beginnt** der Kurs.",
        "fa": "دوشنبه ساعت هشت کلاس شروع می‌شود.",
-       "en": "On Monday at eight the course starts."
+       "en": "On Monday at eight the course starts.",
+       "bild": "satz_verb_2"
       },
       {
        "de": "Wann **beginnt** der Kurs?",
@@ -108,7 +113,8 @@
       {
        "de": "**Beginnt** der Kurs heute?",
        "fa": "کلاس امروز شروع می‌شود؟",
-       "en": "Does the course start today?"
+       "en": "Does the course start today?",
+       "bild": "satz_verb_1"
       },
       {
        "de": "Am Montag der Kurs beginnt.",
@@ -393,17 +399,20 @@
       {
        "de": "Ich **will** heute Obst **kaufen**.",
        "fa": "امروز می‌خواهم میوه بخرم.",
-       "en": "I want to buy fruit today."
+       "en": "I want to buy fruit today.",
+       "bild": "satz_klammer"
       },
       {
        "de": "Ich **kaufe** heute im Supermarkt **ein**.",
        "fa": "امروز در سوپرمارکت خرید می‌کنم.",
-       "en": "I am shopping at the supermarket today."
+       "en": "I am shopping at the supermarket today.",
+       "bild": "satz_klammer"
       },
       {
        "de": "Ich **habe** heute Obst **gekauft**.",
        "fa": "امروز میوه خریدم.",
-       "en": "I bought fruit today."
+       "en": "I bought fruit today.",
+       "bild": "satz_klammer"
       },
       {
        "de": "Ich will kaufen heute Obst.",
@@ -446,17 +455,20 @@
       {
        "de": "Er **muss** am Sonntag **arbeiten**.",
        "fa": "او یکشنبه باید کار کند.",
-       "en": "He has to work on Sunday."
+       "en": "He has to work on Sunday.",
+       "bild": "satz_klammer"
       },
       {
        "de": "Er **räumt** am Sonntag den Keller **auf**.",
        "fa": "او یکشنبه زیرزمین را مرتب می‌کند.",
-       "en": "He is tidying the cellar on Sunday."
+       "en": "He is tidying the cellar on Sunday.",
+       "bild": "satz_klammer"
       },
       {
        "de": "Er **hat** am Sonntag lange **geschlafen**.",
        "fa": "او یکشنبه زیاد خوابید.",
-       "en": "He slept late on Sunday."
+       "en": "He slept late on Sunday.",
+       "bild": "satz_klammer"
       }
      ]
     },
@@ -1675,7 +1687,8 @@
        "en": "I'm coming later because I'm still working.",
        "symbole": [
         "weil=konnektor_unterordnend"
-       ]
+       ],
+       "bild": "satz_nebensatz"
       },
       {
        "de": "Ich komme später, weil ich **arbeite** noch.",
@@ -1713,7 +1726,8 @@
        ],
        "symbole": [
         "Weil=konnektor_unterordnend"
-       ]
+       ],
+       "bild": "satz_nebensatz_zuerst"
       },
       {
        "de": "**Obwohl** es **regnet**, **gehen** wir spazieren.",
@@ -1721,7 +1735,8 @@
        "en": "Although it is raining, we are going for a walk.",
        "symbole": [
         "Obwohl=konnektor_unterordnend"
-       ]
+       ],
+       "bild": "satz_nebensatz_zuerst"
       },
       {
        "de": "Weil ich noch arbeite, **ich komme** später.",
@@ -2019,7 +2034,8 @@
        "en": "I come from Iran and I live in Vienna.",
        "symbole": [
         "und=konnektor_nebenordnend"
-       ]
+       ],
+       "bild": "satz_position_0"
       },
       {
        "de": "Trinkst du Tee, **oder** möchtest du Kaffee?",
@@ -2055,7 +2071,8 @@
        ],
        "symbole": [
         "aber=konnektor_nebenordnend"
-       ]
+       ],
+       "bild": "satz_position_0"
       },
       {
        "de": "Sie bleibt zu Hause, **denn** sie ist krank.",
@@ -2070,7 +2087,8 @@
        ],
        "symbole": [
         "denn=konnektor_nebenordnend"
-       ]
+       ],
+       "bild": "satz_position_0"
       },
       {
        "de": "Sie bleibt zu Hause, denn sie krank **ist**.",
@@ -2319,7 +2337,8 @@
        ],
        "symbole": [
         "deshalb=konnektor_adverb"
-       ]
+       ],
+       "bild": "satz_position_1"
       },
       {
        "de": "Ich bin krank, deshalb **ich bleibe** zu Hause.",
@@ -2354,7 +2373,8 @@
        "en": "It is raining, so I'm staying here.",
        "symbole": [
         "deshalb=konnektor_adverb"
-       ]
+       ],
+       "bild": "satz_position_1"
       },
       {
        "fa": "این سه کلمه همان معنی را دارند:",
@@ -2398,7 +2418,8 @@
        "en": "It is cold; nevertheless he is not wearing a jacket.",
        "symbole": [
         "trotzdem=konnektor_adverb"
-       ]
+       ],
+       "bild": "satz_position_1"
       },
       {
        "de": "Er ist müde, **trotzdem arbeitet** er weiter.",
@@ -2406,7 +2427,8 @@
        "en": "He is tired; nevertheless he goes on working.",
        "symbole": [
         "trotzdem=konnektor_adverb"
-       ]
+       ],
+       "bild": "satz_position_1"
       }
      ]
     },
@@ -2661,7 +2683,8 @@
        "en": "I'd like to come, but I have no time.",
        "symbole": [
         "aber=konnektor_nebenordnend"
-       ]
+       ],
+       "bild": "satz_position_0"
       }
      ]
     },
@@ -2682,7 +2705,8 @@
        "en": "I'm staying at home because I'm ill.",
        "symbole": [
         "weil=konnektor_unterordnend"
-       ]
+       ],
+       "bild": "satz_nebensatz"
       },
       {
        "fa": "اگر این جمله اول بیاید، جمله‌ی اصلی با فعل شروع می‌شود.",
@@ -2694,7 +2718,8 @@
        "en": "Because I'm ill, I'm staying at home.",
        "symbole": [
         "Weil=konnektor_unterordnend"
-       ]
+       ],
+       "bild": "satz_nebensatz_zuerst"
       }
      ]
     },
@@ -2715,7 +2740,8 @@
        "en": "I'm ill, so I'm staying at home.",
        "symbole": [
         "deshalb=konnektor_adverb"
-       ]
+       ],
+       "bild": "satz_position_1"
       },
       {
        "de": "Ich bin krank, deshalb **ich bleibe** zu Hause.",
@@ -2742,7 +2768,8 @@
        "en": "I'm studying today because I have an exam tomorrow.",
        "symbole": [
         "denn=konnektor_nebenordnend"
-       ]
+       ],
+       "bild": "satz_position_0"
       },
       {
        "de": "Ich lerne heute, **weil** ich morgen eine Prüfung **habe**.",
@@ -2750,7 +2777,8 @@
        "en": "I'm studying today because I have an exam tomorrow.",
        "symbole": [
         "weil=konnektor_unterordnend"
-       ]
+       ],
+       "bild": "satz_nebensatz"
       },
       {
        "de": "Ich habe morgen eine Prüfung, **deshalb lerne** ich heute.",
@@ -2758,7 +2786,8 @@
        "en": "I have an exam tomorrow, so I'm studying today.",
        "symbole": [
         "deshalb=konnektor_adverb"
-       ]
+       ],
+       "bild": "satz_position_1"
       }
      ]
     }
@@ -3272,7 +3301,8 @@
        "en": "She speaks not only German but also French.",
        "symbole": [
         "nicht nur … sondern auch=konnektor_zweiteilig"
-       ]
+       ],
+       "bild": "beides"
       },
       {
        "fa": "با sowohl … als auch دو چیز هم‌ارزش وصل می‌شوند، بدون ویرگول.",
@@ -3284,7 +3314,8 @@
        "en": "He can both cook and bake.",
        "symbole": [
         "sowohl … als auch=konnektor_zweiteilig"
-       ]
+       ],
+       "bild": "beides"
       }
      ]
     },
@@ -3305,7 +3336,8 @@
        "en": "He has neither called nor written.",
        "symbole": [
         "weder … noch=konnektor_zweiteilig"
-       ]
+       ],
+       "bild": "beides_nicht"
       },
       {
        "fa": "اگر بعد از noch جمله‌ی کامل بیاید، فعل بلافاصله بعدش است.",
@@ -3338,7 +3370,8 @@
        "en": "Either we go to the sea or we stay at home.",
        "symbole": [
         "Entweder … oder=konnektor_zweiteilig"
-       ]
+       ],
+       "bild": "eins_von_zwei"
       }
      ]
     },
@@ -3359,7 +3392,8 @@
        "en": "The hotel is expensive, it's true, but very nice.",
        "symbole": [
         "zwar … aber=konnektor_zweiteilig"
-       ]
+       ],
+       "bild": "plus_minus"
       },
       {
        "de": "Er ist **zwar** jung, **aber** er hat viel Erfahrung.",
@@ -3577,7 +3611,8 @@
        "en": "The more you read, the more words you know.",
        "symbole": [
         "Je … desto=konnektor_zweiteilig"
-       ]
+       ],
+       "bild": "je_desto"
       },
       {
        "de": "**Je viel** du liest, desto mehr Wörter kennst du.",
@@ -3616,7 +3651,8 @@
        ],
        "symbole": [
         "Je … desto=konnektor_zweiteilig"
-       ]
+       ],
+       "bild": "je_desto"
       },
       {
        "de": "Je mehr ich übe, desto besser **ich spreche**.",

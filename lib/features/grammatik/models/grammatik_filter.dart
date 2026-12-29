@@ -53,6 +53,27 @@ List<KatalogEintrag> grammatikFiltern(GrammatikKatalog k, GrammatikFilter f,
         if (f.passt(e) && grammatikSuchePasst(k, e, suche)) e,
     ];
 
+/// Häufige Fragen, die zu Filter und Suche passen. Eine Frage hat keine
+/// Lektionsnummer und keine Prüfung: mit so einem Filter kommt keine.
+List<KatalogFrage> grammatikFragenFiltern(GrammatikKatalog k, GrammatikFilter f,
+        {String suche = ''}) =>
+    [
+      for (final x in k.fragen)
+        if (GrammatikBereich.values.every((b) =>
+                f.werte(b).isEmpty ||
+                switch (b) {
+                  GrammatikBereich.niveau => [x.niveau],
+                  GrammatikBereich.thema => x.schlagwoerter,
+                  GrammatikBereich.deck => x.decks,
+                  GrammatikBereich.lektion ||
+                  GrammatikBereich.pruefung =>
+                    const <String>[],
+                }
+                    .any(f.werte(b).contains)) &&
+            frageSuchePasst(k, x, suche))
+          x,
+    ];
+
 /// Zahl je Knopf eines Bereichs, mit den übrigen Filtern und der Suche.
 Map<String, int> grammatikAnzahlen(
     GrammatikKatalog k, GrammatikFilter f, GrammatikBereich b,

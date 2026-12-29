@@ -1,8 +1,9 @@
 // FILE: lib/features/grammatik/widgets/lage_bild.dart
-// PURPOSE: Kleine Zeichnungen für Ort und Richtung (Lukas 2026-12-29,
-//          docs/zukunft/BILDER.md): ein leeres Quadrat, das Wort steht dort,
-//          wo die Sache ist; bei «Wohin?» führt ein Pfeil hin. Dazu die
-//          Positionsverben. Die Daten nennen nur einen Code (`bild`), alles
+// PURPOSE: Kleine Zeichnungen in Grammatik-Lektionen (Lukas 2026-12-29,
+//          docs/zukunft/BILDER.md): für Ort und Richtung ein leeres Quadrat,
+//          das Wort steht dort, wo die Sache ist; bei «Wohin?» führt ein
+//          Pfeil hin. Dazu Positionsverben, Zeitstrahl, Satzfelder,
+//          Vergleich, Reflexiv und zweiteilige Konnektoren. Die Daten nennen nur einen Code (`bild`), alles
 //          Sichtbare steht hier. Unbekannter Code ⇒ kein Bild, nie geraten.
 //          Farben neutral bzw. Themenfarbe: Blau, Rot, Grün heißen in VOX
 //          der, die, das.
@@ -235,6 +236,74 @@ extension on _Stift {
   }
 }
 
+/// Zeitstrahl, Satzfelder, Vergleich.
+extension on _Stift {
+  /// Senkrechte Grenze auf der Zeitlinie.
+  void grenze(double x, [double y = 38]) => c.drawLine(Offset(x, y - 10),
+      Offset(x, y + 10), schwarz..strokeWidth = 4);
+
+  /// Blasse Zeitlinie; [jetzt] = Strich für «jetzt».
+  void zeit({double? jetzt, double y = 38}) {
+    c.drawLine(Offset(6, y), Offset(106, y), schwarz..strokeWidth = 1);
+    if (jetzt != null) grenze(jetzt, y);
+  }
+
+  void dauer(double x1, double x2, [double y = 38]) =>
+      c.drawLine(Offset(x1, y), Offset(x2, y), farbig..strokeWidth = 5);
+
+  void kreis(double x, double y, double r) =>
+      c.drawCircle(Offset(x, y), r, schwarz);
+
+  void kreuz(double x, double y, [double r = 9]) {
+    c.drawLine(Offset(x - r, y - r), Offset(x + r, y + r), farbig);
+    c.drawLine(Offset(x - r, y + r), Offset(x + r, y - r), farbig);
+  }
+
+  /// Ein Satz als Felder: `.` Feld · `V` Verb(teil) · `o` Konnektor ·
+  /// Leerzeichen = Lücke. Gibt die Mitten der Verbfelder zurück.
+  List<double> satz(String felder, {double y = 38}) {
+    const h = 18.0, abstand = 3.0, luecke = 5.0;
+    final n = felder.replaceAll(' ', '').length;
+    final l = felder.length - n;
+    final b = math.min(
+        22.0, (106 - (n - 1) * abstand - l * luecke) / n);
+    var x = (112 - (n * b + (n - 1) * abstand + l * luecke)) / 2;
+    final verben = <double>[];
+    for (final f in felder.split('')) {
+      if (f == ' ') {
+        x += luecke;
+        continue;
+      }
+      final r = Rect.fromLTWH(x, y - h / 2, b, h);
+      switch (f) {
+        case 'V':
+          c.drawRect(r, Paint()..color = akzent);
+          verben.add(r.center.dx);
+        case 'o':
+          c.drawCircle(r.center, math.min(b, h) / 2, farbig);
+        default:
+          kasten(r);
+      }
+      x += b + abstand;
+    }
+    return verben;
+  }
+
+  /// Klammer über zwei Verbteilen.
+  void klammer(List<double> x, {double y = 38}) => c.drawPath(
+      Path()
+        ..moveTo(x.first, y - 13)
+        ..lineTo(x.first, y - 21)
+        ..lineTo(x.last, y - 21)
+        ..lineTo(x.last, y - 13),
+      farbig);
+
+  void balken(double x, double hoehe, {bool voll = false}) {
+    final r = Rect.fromLTWH(x, 66 - hoehe, 16, hoehe);
+    voll ? c.drawRect(r, Paint()..color = akzent) : kasten(r);
+  }
+}
+
 // ── Die Bilder ───────────────────────────────────────────────────────────────
 
 final Map<String, _Zeichner> _bilder = {
@@ -382,5 +451,313 @@ final Map<String, _Zeichner> _bilder = {
   'stecken_wohin': (s) {
     s.steckt(24);
     s.pfeil(24, 58, 52, 58);
+  },
+
+  // Zeit: Anfang, Ende, Dauer
+  'zeit_bis': (s) {
+    s.pfeil(14, 38, 72, 38);
+    s.grenze(80);
+  },
+  'zeit_ab': (s) {
+    s.grenze(28);
+    s.pfeil(34, 38, 96, 38);
+  },
+  'zeit_seit': (s) {
+    s.zeit(jetzt: 84);
+    s.dauer(28, 78);
+    s.punkt(26, 38, 6);
+  },
+  'zeit_von_bis': (s) {
+    s.grenze(24);
+    s.dauer(30, 82);
+    s.grenze(88);
+  },
+  'zeit_zwischen': (s) {
+    s.pfeil(6, 38, 26, 38);
+    s.grenze(34);
+    s.grenze(78);
+    s.pfeil(106, 38, 86, 38);
+    s.punkt(56, 38, 5);
+  },
+  'zeit_vor': (s) {
+    s.zeit(jetzt: 74);
+    s.dauer(22, 64);
+  },
+  'zeit_nach': (s) {
+    s.zeit(jetzt: 38);
+    s.dauer(48, 90);
+  },
+  'zeit_vor_jetzt': (s) {
+    s.zeit(jetzt: 78, y: 50);
+    s.pfeil(74, 36, 36, 42, ueber: const Offset(54, 10));
+    s.punkt(32, 50, 5);
+  },
+  'zeit_in': (s) {
+    s.zeit(jetzt: 34, y: 50);
+    s.pfeil(38, 36, 76, 42, ueber: const Offset(58, 10));
+    s.punkt(80, 50, 5);
+  },
+  'zeit_punkt': (s) {
+    s.zeit();
+    s.punkt(56, 38, 6);
+  },
+  'zeit_gleichzeitig': (s) {
+    s.strich(20, 30, 92, 30);
+    s.dauer(20, 92, 46);
+  },
+  'zeit_mittendrin': (s) {
+    s.strich(14, 30, 98, 30);
+    s.punkt(56, 46, 6);
+  },
+  'zeit_gleich_danach': (s) {
+    s.strich(12, 38, 52, 38);
+    s.grenze(56);
+    s.pfeil(62, 38, 98, 38);
+  },
+  'zeit_stufen': (s) {
+    s.c.drawPath(
+        Path()
+          ..moveTo(10, 60)
+          ..lineTo(54, 60)
+          ..lineTo(54, 38)
+          ..lineTo(100, 38),
+        s.schwarz);
+    s.wort('1', 32, 48);
+    s.wort('2', 78, 26);
+  },
+  'zeit_jetzt': (s) {
+    s.zeit(jetzt: 56);
+    s.c.drawCircle(const Offset(56, 38), 8, s.farbig);
+  },
+  'zeit_frueher': (s) {
+    s.zeit(jetzt: 78);
+    s.punkt(32, 38, 6);
+  },
+  'zeit_spaeter': (s) {
+    s.zeit(jetzt: 34);
+    s.punkt(80, 38, 6);
+  },
+  'zeit_fertig_bis': (s) {
+    s.zeit(jetzt: 24);
+    s.punkt(64, 38, 6);
+    s.grenze(88);
+  },
+
+  // Präpositionen mit Dativ
+  'aus': (s) {
+    s.kastenOhneOben(_q(40, 52));
+    s.pfeil(40, 52, 74, 20, ueber: const Offset(42, 12));
+    s.wort('aus', 82, 38, links: true);
+  },
+  'von': (s) {
+    s.kasten(_q(24, 38));
+    s.pfeil(44, 48, 100, 48);
+    s.wort('von', 72, 30);
+  },
+  'bei': (s) {
+    s.kasten(_q(38, 38));
+    s.punkt(62, 47, 5);
+    s.wort('bei', 74, 30, links: true);
+  },
+  'mit': (s) {
+    s.kreis(26, 38, 11);
+    s.kreis(86, 38, 11);
+    s.strich(37, 38, 40, 38);
+    s.strich(72, 38, 75, 38);
+    s.wort('mit', 56, 38);
+  },
+  'nach': (s) {
+    s.pfeil(8, 48, 66, 48);
+    s.wort('nach', 36, 30);
+    s.kreis(90, 42, 16);
+    s.punkt(90, 42, 3);
+  },
+  'zu': (s) {
+    s.pfeil(8, 48, 70, 48);
+    s.wort('zu', 38, 30);
+    s.kasten(_q(92, 42));
+  },
+
+  // Präpositionen mit Akkusativ
+  'durch': (s) {
+    s.kasten(_q(56, 44));
+    s.pfeil(12, 44, 98, 44);
+    s.wort('durch', 56, 14);
+  },
+  'um': (s) {
+    s.kasten(_q(56, 40, 22));
+    s.c.drawArc(Rect.fromCircle(center: const Offset(56, 40), radius: 27),
+        -1.0, 5.2, false, s.farbig);
+    s.pfeil(36, 22, 42, 17);
+    s.wort('um', 98, 14);
+  },
+  'gegen': (s) {
+    s.pfeil(8, 48, 70, 48);
+    s.wort('gegen', 40, 28);
+    s.c.drawLine(const Offset(80, 14), const Offset(80, 66),
+        s.schwarz..strokeWidth = 5);
+  },
+  'ohne': (s) {
+    s.kreis(26, 46, 11);
+    s.kreis(84, 46, 11);
+    s.kreuz(84, 46, 13);
+    s.wort('ohne', 56, 18);
+  },
+  'entlang': (s) {
+    s.strich(8, 32, 104, 32);
+    s.strich(8, 20, 104, 20);
+    s.pfeil(12, 44, 96, 44);
+    s.wort('entlang', 56, 62);
+  },
+  'gegenueber': (s) {
+    s.kasten(_q(20, 38, 24));
+    s.kasten(_q(92, 38, 24));
+    s.pfeil(56, 38, 40, 38);
+    s.pfeil(56, 38, 72, 38);
+  },
+  'vorbei': (s) {
+    s.kasten(_q(56, 28));
+    s.pfeil(10, 58, 98, 58);
+  },
+  'innerhalb': (s) {
+    s.kreis(56, 38, 24);
+    s.punkt(56, 38, 5);
+  },
+  'ausserhalb': (s) {
+    s.kreis(42, 38, 24);
+    s.punkt(86, 38, 5);
+  },
+
+  // hin, her, rein, raus, rauf, runter — der Punkt bin ich
+  'hin': (s) {
+    s.punkt(24, 38, 6);
+    s.pfeil(36, 38, 94, 38);
+  },
+  'her': (s) {
+    s.punkt(24, 38, 6);
+    s.pfeil(94, 38, 40, 38);
+  },
+  'rein': (s) {
+    s.kasten(const Rect.fromLTWH(50, 12, 52, 52));
+    s.punkt(76, 38, 6);
+    s.pfeil(8, 38, 62, 38);
+  },
+  'raus': (s) {
+    s.kasten(const Rect.fromLTWH(10, 12, 52, 52));
+    s.pfeil(36, 38, 100, 38);
+  },
+  'oben': (s) {
+    s.strich(24, 38, 88, 38);
+    s.punkt(56, 20, 6);
+  },
+  'unten': (s) {
+    s.strich(24, 38, 88, 38);
+    s.punkt(56, 56, 6);
+  },
+  'nach_oben': (s) {
+    s.strich(20, 66, 92, 66);
+    s.pfeil(56, 60, 56, 12);
+  },
+  'nach_links': (s) {
+    s.punkt(92, 38, 5);
+    s.pfeil(82, 38, 22, 38);
+  },
+  'ueberall': (s) {
+    s.kasten(const Rect.fromLTWH(22, 8, 68, 60));
+    for (final x in const [36.0, 56.0, 76.0]) {
+      for (final y in const [22.0, 38.0, 54.0]) {
+        s.punkt(x, y);
+      }
+    }
+  },
+  'irgendwo': (s) {
+    s.kasten(const Rect.fromLTWH(22, 8, 68, 60));
+    s.wort('?', 56, 38);
+  },
+  'nirgendwo': (s) {
+    s.kasten(const Rect.fromLTWH(22, 8, 68, 60));
+    s.kreuz(56, 38, 12);
+  },
+
+  // Satzfelder: gefüllt = Verb, Kreis = Konnektor
+  'satz_verb_1': (s) => s.satz('V...'),
+  'satz_verb_2': (s) => s.satz('.V..'),
+  'satz_klammer': (s) => s.klammer(s.satz('.V.V')),
+  'satz_position_0': (s) => s.satz('.V. o .V.'),
+  'satz_position_1': (s) => s.satz('.V. oV.'),
+  'satz_nebensatz': (s) => s.satz('.V. o.V'),
+  'satz_nebensatz_zuerst': (s) => s.satz('o.V V.'),
+
+  // Vergleich
+  'gleich_viel': (s) {
+    s.balken(34, 36);
+    s.balken(62, 36, voll: true);
+    s.strich(24, 66, 88, 66);
+  },
+  'mehr': (s) {
+    s.balken(34, 48, voll: true);
+    s.balken(62, 26);
+    s.strich(24, 66, 88, 66);
+  },
+  'weniger': (s) {
+    s.balken(34, 26, voll: true);
+    s.balken(62, 48);
+    s.strich(24, 66, 88, 66);
+  },
+  'am_meisten': (s) {
+    s.balken(22, 20);
+    s.balken(48, 34);
+    s.balken(74, 54, voll: true);
+    s.strich(14, 66, 98, 66);
+  },
+  'je_desto': (s) {
+    s.pfeil(16, 60, 46, 20);
+    s.pfeil(66, 60, 96, 20);
+  },
+
+  // sich oder jemand anderes
+  'selbst': (s) {
+    s.punkt(56, 52, 7);
+    s.c.drawPath(
+        Path()
+          ..moveTo(47, 46)
+          ..cubicTo(22, 8, 90, 8, 68, 42),
+        s.farbig);
+    s.pfeil(71, 36, 66, 45);
+  },
+  'andere_person': (s) {
+    s.punkt(24, 38, 7);
+    s.pfeil(38, 38, 72, 38);
+    s.kreis(88, 38, 8);
+  },
+  'gegenseitig': (s) {
+    s.punkt(22, 38, 7);
+    s.punkt(90, 38, 7);
+    s.pfeil(32, 28, 80, 30, ueber: const Offset(56, 10));
+    s.pfeil(80, 48, 32, 46, ueber: const Offset(56, 66));
+  },
+
+  // Zweiteilige Konnektoren
+  'beides': (s) {
+    s.punkt(28, 38, 12);
+    s.wort('+', 56, 38);
+    s.punkt(84, 38, 12);
+  },
+  'beides_nicht': (s) {
+    s.kreis(28, 38, 12);
+    s.kreuz(28, 38, 14);
+    s.kreis(84, 38, 12);
+    s.kreuz(84, 38, 14);
+  },
+  'eins_von_zwei': (s) {
+    s.punkt(28, 38, 12);
+    s.wort('/', 56, 38);
+    s.kreis(84, 38, 12);
+  },
+  'plus_minus': (s) {
+    s.kreis(28, 38, 14);
+    s.strich(21, 38, 35, 38);
+    s.kreis(84, 38, 14);
+    s.wort('+', 84, 38);
   },
 };

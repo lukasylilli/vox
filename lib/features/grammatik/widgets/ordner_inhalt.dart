@@ -13,6 +13,7 @@ import '../../../core/widgets/vox_badge.dart';
 import '../models/grammar_catalog.dart';
 import '../models/grammatik_ordner.dart';
 import 'katalog_eintrag_tile.dart';
+import 'katalog_frage_tile.dart';
 
 List<Widget> grammatikOrdnerZeilen(
   BuildContext context,
@@ -28,8 +29,22 @@ List<Widget> grammatikOrdnerZeilen(
   /// Ordner einer Grammatik (Ansichten nach Thema): ihre eigene Zählung statt
   /// der des Kapitels.
   bool nummerImOrdner = false,
+
+  /// Häufige Fragen in diesem Ordner, unter den Lektionen.
+  List<KatalogFrage> fragen = const [],
+
+  /// Ordner Häufige Fragen: die Zahl zählt Fragen, nicht Lektionen.
+  bool fragenZaehlen = false,
 }) =>
     [
+      for (final e in inhalt.lektionen)
+        KatalogEintragTile(
+          eintrag: e,
+          ort: ortZeigen ? katalog.ortVon(e) : null,
+          nummer: nummerImOrdner ? e.nummer : null,
+          onTap: onLektion == null ? null : () => onLektion(e),
+        ),
+      for (final f in fragen) KatalogFrageTile(frage: f),
       for (final o in inhalt.kinder)
         OrdnerZeile(
           key: ValueKey('ordner_${o.id}'),
@@ -42,17 +57,13 @@ List<Widget> grammatikOrdnerZeilen(
             // Leer nur im Lehrgang: das Kapitel wartet auf seine Lektionen.
             o.anzahl == 0
                 ? AppL10n.t(context, 'coming_soon')
-                : AppL10n.tf(context, 'lektionen_n',
+                : AppL10n.tf(context,
+                    fragenZaehlen || o.id == fragenOrdner
+                        ? 'gp_fragen_n'
+                        : 'lektionen_n',
                     {'n': Formatters.digits(o.anzahl)}),
           ].join(' · '),
           onTap: () => onOrdner(o),
-        ),
-      for (final e in inhalt.lektionen)
-        KatalogEintragTile(
-          eintrag: e,
-          ort: ortZeigen ? katalog.ortVon(e) : null,
-          nummer: nummerImOrdner ? e.nummer : null,
-          onTap: onLektion == null ? null : () => onLektion(e),
         ),
     ];
 
