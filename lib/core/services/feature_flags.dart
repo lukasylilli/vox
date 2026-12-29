@@ -41,7 +41,7 @@ abstract final class FeatureFlags {
     'deck.a2_zusammenfassung' : FeatureState.comingSoon,
 
     // ── App features ──────────────────────────────────────────────────────
-    'feature.sprechen'        : FeatureState.comingSoon,
+    'feature.sprechen'        : FeatureState.live,
     'feature.schreiben'       : FeatureState.comingSoon,
   };
 

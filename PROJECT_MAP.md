@@ -91,7 +91,7 @@
 | `lib/features/schreiben/` | 1 |
 | `lib/features/selbstlernen/` | 11 |
 | `lib/features/sozialmedien/` | 1 |
-| `lib/features/sprechen/` | 1 |
+| `lib/features/sprechen/` | 7 |
 | `lib/features/trennbar_verben/` | 3 |
 | `lib/features/unregelm_verben/` | 2 |
 | `lib/features/verb_praep/` | 2 |

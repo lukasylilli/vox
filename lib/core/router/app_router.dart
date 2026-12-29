@@ -42,6 +42,7 @@ import '../../features/more/screens/privacy_policy_screen.dart';
 import '../../features/sozialmedien/screens/sozialmedien_screen.dart';
 import '../../features/home/screens/search_results_screen.dart';
 import '../../features/more/screens/import_screen.dart';
+import '../../features/sprechen/screens/sprech_text_screen.dart';
 import '../../features/sprechen/screens/sprechen_home_screen.dart';
 import '../../features/schreiben/screens/schreiben_home_screen.dart';
 import '../../features/auswendiglernen/data/auswendig_decks.dart';
@@ -351,10 +352,24 @@ final appRouter = GoRouter(
       ],
     ),
 
-    // ── Sprechen (فاز ۱۳ — stub LIVE) ───────────────────────
+    // ── Sprechen ─────────────────────────────────────────────
     GoRoute(
       path   : AppRoutes.sprechen,
       builder: (ctx, _) => const SprechenHomeScreen(),
+      routes : [
+        GoRoute(
+          path   : 'ordner',
+          builder: (ctx, state) => SprechenHomeScreen(pfad: [
+            for (final t in (state.uri.queryParameters['pfad'] ?? '').split('/'))
+              if (t.isNotEmpty) t,
+          ]),
+        ),
+        GoRoute(
+          path   : 'text/:slug',
+          builder: (ctx, state) =>
+              SprechTextScreen(slug: state.pathParameters['slug']!),
+        ),
+      ],
     ),
 
     // ── Schreiben (فاز ۱۳ — stub LIVE) ──────────────────────

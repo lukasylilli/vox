@@ -332,6 +332,12 @@ class AppL10n {
       'uebung_form_ordnen': 'چیدن کلمه‌ها',
       'uebungen_suchen': 'جست‌وجو در تمرین‌ها',
       'grammatik_suchen': 'جست‌وجو در گرامر',
+      'sprechen_suchen': 'جست‌وجو در مکالمه‌ها، مثلاً #A2',
+      'sprechen_texte_n': '{n} مکالمه',
+      'sprechen_vorlesen': 'پخش صدا',
+      'sprechen_uebersetzung_an': 'نمایش ترجمه',
+      'sprechen_uebersetzung_aus': 'پنهان کردن ترجمه',
+      'sprechen_grammatik_dazu': 'درس‌های گرامر این مکالمه',
       'grammatik_anzeigen_n': 'نمایش {n} درس',
       'filter_deck': 'دک',
       'grammatik_ansicht': 'نمایش فهرست بر اساس',
@@ -735,7 +741,6 @@ class AppL10n {
       // Grammatik screens
       'lesson_not_found'    : 'درس پیدا نشد',
       'writing_practice'    : 'تمرین نوشتاری و انشاء',
-      'speaking_practice'   : 'مکالمه و تمرین گفتاری',
       'under_construction'  : 'در حال ساخت...',
       // Leitner home
       'box_distribution'    : 'توزیع صندوق‌ها',
@@ -1361,6 +1366,12 @@ class AppL10n {
       'uebung_form_ordnen': 'Put words in order',
       'uebungen_suchen': 'Search exercises',
       'grammatik_suchen': 'Search grammar',
+      'sprechen_suchen': 'Search conversations, e.g. #A2',
+      'sprechen_texte_n': 'Conversations: {n}',
+      'sprechen_vorlesen': 'Play audio',
+      'sprechen_uebersetzung_an': 'Show translation',
+      'sprechen_uebersetzung_aus': 'Hide translation',
+      'sprechen_grammatik_dazu': 'Grammar for this conversation',
       'grammatik_anzeigen_n': 'Show {n} lessons',
       'filter_deck': 'Deck',
       'grammatik_ansicht': 'Arrange the list by',
@@ -1757,7 +1768,6 @@ class AppL10n {
       // Grammatik screens
       'lesson_not_found'    : 'Lesson not found',
       'writing_practice'    : 'Writing & composition',
-      'speaking_practice'   : 'Speaking practice',
       'under_construction'  : 'Under construction...',
       // Leitner home
       'box_distribution'    : 'Box Distribution',

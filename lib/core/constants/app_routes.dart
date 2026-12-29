@@ -80,6 +80,9 @@ class AppRoutes {
   static const hoerenQuiz     = '/hoeren/quiz/:audioId';
 
   static const sprechen  = '/sprechen';
+  static String sprechenOrdner(List<String> pfad) =>
+      '/sprechen/ordner?pfad=${pfad.map(Uri.encodeQueryComponent).join('/')}';
+  static String sprechenText(String slug) => '/sprechen/text/$slug';
   static const schreiben = '/schreiben';
 
   // Auswendiglernen

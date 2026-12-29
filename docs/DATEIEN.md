@@ -376,6 +376,7 @@ app_router.dart    [x]  — GoRouter — همه routes LIVE. نکات مهم:
                           /search → SearchResultsScreen(?q=)
                           /import → ImportScreen
                           /sprechen → SprechenHomeScreen
+                            ordner?pfad=، text/:slug → SprechTextScreen
                           /schreiben → SchreibenHomeScreen
                           /fragen → FragenScreen
                           /sozialmedien → SozialmedienScreen
@@ -784,7 +785,14 @@ widgets/section_grid_item.dart     [x]  — gradient card + shadow
 
 #### lib/features/sprechen/ [x]
 ```
-screens/sprechen_home_screen.dart  [x]  — stub "به زودی"  ⏭️ اولین محتوا: Redemittel für Texte und Präsentationen (PLAN L.2f)
+models/sprech_katalog.dart         [x]  — کاتالوگ، پوشه‌ها (فقط از فیلد ordner در JSON)، هشتگ‌ها، جست‌وجو (docs/zukunft/SPRECHEN.md)
+models/sprech_text.dart            [x]  — یک متن: دو نقش، بخش‌ها، جمله‌ها
+controllers/sprechen_controller.dart [x] — sprechKatalogProvider، sprechTextProvider(slug)
+widgets/sprech_zeilen.dart         [x]  — پوشه یا متن به صورت سطر
+widgets/sprech_blase.dart          [x]  — حباب یک جمله + 🔊
+screens/sprechen_home_screen.dart  [x]  — جست‌وجو و پوشه‌ها؛ همان صفحه برای زیرپوشه
+screens/sprech_text_screen.dart    [x]  — صفحه‌ی یک گفت‌وگو (فعلاً بدون تمرین)
+داده: assets/data/sprechen_katalog.json + assets/data/sprechen/*.json · ابزار: tool/sprechen_text.py · تست: test/sprechen_test.dart
 ```
 
 #### lib/features/schreiben/ [x]
