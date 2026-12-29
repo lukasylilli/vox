@@ -57,7 +57,7 @@
 یک نفر جمله می‌گوید، تو فوراً جواب می‌دهی (نقش‌ها: Trainerin و Du). برای هر فصل کتاب یک متن، هر Übung یک بخش. متن‌ها تازه‌اند، گرامر و تعداد مثل کتاب. فعلاً بدون تمرین. در پوشه‌ها بعد از گفت‌وگوهای همان بخش می‌آیند؛ هشتگ مشترک: `#Sprechtraining`.
 
 **کتاب A ✅ (2026-12-29): ص ۱۹۰ تا ۲۱۱، ۵۴ فصل، در کتاب ۷۱۷ جفت جمله، در اپ ۷۲۱ جفت.** از جمله ۶۸ فعل بی‌قاعده با ریتم (`training-praeteritum`).
-**کتاب B ⏳:** ص ۲۳۲ تا ۲۴۴.
+**کتاب B ✅ (2026-12-29): ص ۲۳۲ تا ۲۴۴، ۳۷ تمرین، ۳۰ فصل، در کتاب 326 جفت جمله، در اپ 326 جفت** در ۲۹ متن.
 
 | فصل | متن | سطح | جمله |
 |---|---|---|---|
@@ -115,6 +115,35 @@
 | A74 | `training-um-zu` | B1 | 16 |
 | A79 | `training-adjektiv-ohne-artikel` | B1 | 16 |
 | A80 | `training-partizip-eins` | B1 | 16 |
+| B01 | `training-gern-am-sonntag` | B2 | 16 |
+| B02 | `training-nebensatz-nach-vorn` | B2 | 16 |
+| B03 | `training-ich-gebe-sie-ihm` | B2 | 16 |
+| B04 | `training-erst-wann-dann-wo` | B2 | 16 |
+| B06 | `training-wo-steht-nicht` | B2 | 16 |
+| B07 | `training-ich-auch` | C1 | 16 |
+| B11 | `training-das-haette-ich-sollen` | B2 | 16 |
+| B12 | `training-wenn-ich-geld-haette` | B2 | 16 |
+| B13 | `training-als-ob-und-fast` | B2/C1 | 32 |
+| B14 | `training-schon-erledigt-worden` | B2 | 16 |
+| B15 | `training-musste-gemacht-werden` | B2 | 16 |
+| B16 | `training-das-laesst-sich-machen` | B2 | 16 |
+| B18 | `training-hier-wird-gelacht` | C1 | 16 |
+| B20 | `training-noch-nicht-da` | B2 | 16 |
+| B33 | `training-darauf-dass` | B2 | 40 |
+| B34، B35 | `training-welche-praeposition` | B2 | 84 |
+| B39 | `training-er-wird-wohl` | B2/C1 | 16 |
+| B52 | `training-ich-habe-einen` | B2 | 16 |
+| B55 | `training-ein-ganz-anderer` | B2 | 66 |
+| B57 | `training-einer-der-besten` | B2 | 18 |
+| B61 | `training-er-soll-reich-sein` | C1 | 16 |
+| B70 | `training-das-ist-der-mit-dem` | B2 | 34 |
+| B72 | `training-etwas-worauf` | B2/C1 | 16 |
+| B73 | `training-je-mehr-desto` | B2 | 12 |
+| B74 | `training-noch-nie-nicht-mehr` | B2 | 16 |
+| B76 | `training-raus-rein-rauf` | B2 | 32 |
+| B77 | `training-ich-sage-es-ihr` | B2 | 16 |
+| B78 | `training-keine-entscheidung` | B2 | 14 |
+| B80 | `training-da-oder-dahin` | B2 | 16 |
 
 ## ۴. 🔔 صفحه‌های متفاوت دو کتاب که هنوز دستوری ندارند
 
@@ -122,7 +151,7 @@
 |---|---|---|
 | A ص ۴ | سؤال‌های پرتکرار («چرا er schläft ولی ich schlafe؟») با شماره‌ی فصل | Lukas: بخش تازه در Grammatik (PLAN) |
 | A ص ۱۹۰ تا ۲۱۱ (۲۲ صفحه) | **Sprechtraining:** تمرین صوتی: یک جمله می‌شنوی، فوراً جواب می‌دهی | ✅ بند ۳ب |
-| B ص ۲۳۲ تا ۲۴۴ (۱۳ صفحه) | همان Sprechtraining برای B2–C1 | Lukas: در Sprechen (PLAN) |
+| B ص ۲۳۲ تا ۲۴۴ (۱۳ صفحه) | همان Sprechtraining برای B2–C1 | ✅ بند ۳ب |
 | A ص ۲۱۲ تا ۲۱۶ | جدول فعل با Dativ، با Akkusativ و Dativ، با حرف اضافه، فعل‌های بی‌قاعده | دک‌ها هستند؛ مقایسه نشده |
 | A ص ۲۱۷ | عددهای ترتیبی | مقایسه نشده |
 | B ص ۹ | جدول اسم‌های دیگر گرامر در کتاب‌های دیگر (مثلاً Imperfekt = Präteritum) | Lukas: فقط در جست‌وجو (PLAN) |
