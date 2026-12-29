@@ -159,6 +159,49 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Im Akkusativ: einen und den",
+     "headingFA": "در Akkusativ: einen و den",
+     "headingEN": "In the accusative: einen and den",
+     "bodyDE": "Nach Verben wie haben, sehen, finden, kaufen ändert sich der maskuline Artikel: ein wird einen, der wird den. Alle anderen bleiben gleich.",
+     "teile": [
+      {
+       "fa": "بعد از فعل‌هایی مثل haben، sehen و finden آرتیکل مذکر عوض می‌شود. بقیه همان می‌مانند:",
+       "en": "After verbs like haben, sehen and finden the masculine article changes. The others stay the same:"
+      },
+      {
+       "de": "Hast du **einen** Stift?",
+       "fa": "یک خودکار داری؟",
+       "en": "Do you have a pen?",
+       "symbole": [
+        "einen Stift=mAun"
+       ]
+      },
+      {
+       "de": "Wie findest du **den** Pullover?",
+       "fa": "این پلیور به نظرت چطور است؟",
+       "en": "What do you think of the jumper?",
+       "symbole": [
+        "den Pullover=mAan"
+       ]
+      },
+      {
+       "de": "Wie findest du **die** Farbe?",
+       "fa": "این رنگ به نظرت چطور است؟",
+       "en": "What do you think of the colour?",
+       "symbole": [
+        "die Farbe=fAan"
+       ]
+      },
+      {
+       "de": "Hast du ein Stift?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -230,7 +273,22 @@
        "en": "Plural: no article for general statements."
       }
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Dort ist eine Apotheke. Die Apotheke ist bis zwanzig Uhr offen.",
+     "meaningFA": "آنجا یک داروخانه است. داروخانه تا ساعت بیست باز است.",
+     "meaningEN": "There is a pharmacy over there. The pharmacy is open until eight p.m."
+    },
+    {
+     "id": "ex-8",
+     "german": "Wie findest du den neuen Lehrer?",
+     "meaningFA": "معلم تازه به نظرت چطور است؟",
+     "meaningEN": "What do you think of the new teacher?"
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -309,7 +367,31 @@
     "ex-bestimm-5",
     "ex-bestimm-6",
     "ex-bestimm-7",
-    "ex-bestimm-8"
+    "ex-bestimm-8",
+    "ex-bestimmter-unbestimmter-artikel-k1",
+    "ex-bestimmter-unbestimmter-artikel-k2",
+    "ex-bestimmter-unbestimmter-artikel-k3",
+    "ex-bestimmter-unbestimmter-artikel-k4",
+    "ex-bestimmter-unbestimmter-artikel-k5",
+    "ex-bestimmter-unbestimmter-artikel-k6",
+    "ex-bestimmter-unbestimmter-artikel-k7",
+    "ex-bestimmter-unbestimmter-artikel-k8",
+    "ex-bestimmter-unbestimmter-artikel-k9",
+    "ex-bestimmter-unbestimmter-artikel-k10",
+    "ex-bestimmter-unbestimmter-artikel-k11",
+    "ex-bestimmter-unbestimmter-artikel-k12",
+    "ex-bestimmter-unbestimmter-artikel-k13",
+    "ex-bestimmter-unbestimmter-artikel-k14",
+    "ex-bestimmter-unbestimmter-artikel-k15",
+    "ex-bestimmter-unbestimmter-artikel-k16",
+    "ex-bestimmter-unbestimmter-artikel-k17",
+    "ex-bestimmter-unbestimmter-artikel-k18",
+    "ex-bestimmter-unbestimmter-artikel-k19",
+    "ex-bestimmter-unbestimmter-artikel-k20",
+    "ex-bestimmter-unbestimmter-artikel-k21",
+    "ex-bestimmter-unbestimmter-artikel-k22",
+    "ex-bestimmter-unbestimmter-artikel-k23",
+    "ex-bestimmter-unbestimmter-artikel-k24"
    ]
   },
   {
@@ -461,6 +543,41 @@
        "richtig": false
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Zählen oder nicht zählen?",
+     "headingFA": "می‌شود شمرد یا نه؟",
+     "headingEN": "Can you count it or not?",
+     "bodyDE": "Zeit, Lust, Geld, Glück, Hunger kann man nicht zählen: kein Artikel. Handy, Fahrrad, Hund kann man zählen: ein, eine.",
+     "teile": [
+      {
+       "fa": "یک آزمایش ساده: می‌توانی بگویی «یکی، دو تا، سه تا»؟ اگر نه، آرتیکل نامعین نمی‌آید:",
+       "en": "A simple test: can you say \"one, two, three\"? If not, there is no indefinite article:"
+      },
+      {
+       "de": "Ich habe **Zeit** und **Lust**.",
+       "fa": "وقت و حوصله دارم.",
+       "en": "I have time and I feel like it."
+      },
+      {
+       "de": "Ich habe **ein Fahrrad**.",
+       "fa": "یک دوچرخه دارم.",
+       "en": "I have a bicycle.",
+       "symbole": [
+        "ein Fahrrad=nAun"
+       ]
+      },
+      {
+       "fa": "منفی هر دو با kein ساخته می‌شود:",
+       "en": "Both are negated with kein:"
+      },
+      {
+       "de": "Ich habe **keine Zeit** und **kein Fahrrad**.",
+       "fa": "نه وقت دارم، نه دوچرخه.",
+       "en": "I have neither time nor a bicycle."
+      }
+     ]
     }
    ],
    "examples": [
@@ -512,7 +629,16 @@
      "symbole": [
       "den Kuchen=mAan"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Hast du heute Abend Lust auf Kino?",
+     "meaningFA": "امشب حوصله‌ی سینما داری؟",
+     "meaningEN": "Do you feel like going to the cinema tonight?"
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -569,7 +695,14 @@
     "ex-null-5",
     "ex-null-6",
     "ex-null-7",
-    "ex-null-8"
+    "ex-null-8",
+    "ex-nullartikel-k1",
+    "ex-nullartikel-k2",
+    "ex-nullartikel-k3",
+    "ex-nullartikel-k4",
+    "ex-nullartikel-k5",
+    "ex-nullartikel-k6",
+    "ex-nullartikel-k7"
    ]
   },
   {
@@ -5722,6 +5855,1003 @@
     {
      "fa": "Tag مذکر است و اینجا Nominativ دارد.",
      "en": "Tag is masculine and nominative here."
+    }
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k1",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Was ist das? Ergänze den Artikel.",
+   "promptFA": "این چیست؟ آرتیکل را کامل کن.",
+   "promptEN": "What is this? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist ___ Koffer. (der Koffer)",
+    "correctAnswer": "ein",
+    "alternatives": [
+     "eine",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist neu im Gespräch: ein, eine, einen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم تازه وارد حرف شده است، پس ein یا eine.",
+     "en": "The noun is new in the conversation, so ein or eine."
+    },
+    {
+     "de": "Das ist ein Koffer.",
+     "fa": "این یک چمدان است.",
+     "en": "This is a suitcase."
+    }
+   ],
+   "symbole": [
+    "ein Koffer=mNun"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k2",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Was ist das? Ergänze den Artikel.",
+   "promptFA": "این چیست؟ آرتیکل را کامل کن.",
+   "promptEN": "What is this? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist mein Koffer. ___ Koffer ist schwer.",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Die",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist schon bekannt: der, die, das.",
+   "erklaerung": [
+    {
+     "fa": "این اسم را دیگر می‌شناسیم، پس der، die یا das.",
+     "en": "We already know this noun, so der, die or das."
+    },
+    {
+     "de": "Das ist mein Koffer. Der Koffer ist schwer.",
+     "fa": "این چمدان من است. چمدان سنگین است.",
+     "en": "This is my suitcase. The suitcase is heavy."
+    }
+   ],
+   "symbole": [
+    "Der Koffer=mNan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k3",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Was ist das? Ergänze den Artikel.",
+   "promptFA": "این چیست؟ آرتیکل را کامل کن.",
+   "promptEN": "What is this? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist ___ Tasse. (die Tasse)",
+    "correctAnswer": "eine",
+    "alternatives": [
+     "ein",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist neu im Gespräch: ein, eine, einen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم تازه وارد حرف شده است، پس ein یا eine.",
+     "en": "The noun is new in the conversation, so ein or eine."
+    },
+    {
+     "de": "Das ist eine Tasse.",
+     "fa": "این یک فنجان است.",
+     "en": "This is a cup."
+    }
+   ],
+   "symbole": [
+    "eine Tasse=fNun"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k4",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Was ist das? Ergänze den Artikel.",
+   "promptFA": "این چیست؟ آرتیکل را کامل کن.",
+   "promptEN": "What is this? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hier ist eine Tasse. ___ Tasse ist leer.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Der",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist schon bekannt: der, die, das.",
+   "erklaerung": [
+    {
+     "fa": "این اسم را دیگر می‌شناسیم، پس der، die یا das.",
+     "en": "We already know this noun, so der, die or das."
+    },
+    {
+     "de": "Hier ist eine Tasse. Die Tasse ist leer.",
+     "fa": "اینجا یک فنجان است. فنجان خالی است.",
+     "en": "Here is a cup. The cup is empty."
+    }
+   ],
+   "symbole": [
+    "Die Tasse=fNan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k5",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Was ist das? Ergänze den Artikel.",
+   "promptFA": "این چیست؟ آرتیکل را کامل کن.",
+   "promptEN": "What is this? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist ___ Messer. (das Messer)",
+    "correctAnswer": "ein",
+    "alternatives": [
+     "eine",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist neu im Gespräch: ein, eine, einen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم تازه وارد حرف شده است، پس ein یا eine.",
+     "en": "The noun is new in the conversation, so ein or eine."
+    },
+    {
+     "de": "Das ist ein Messer.",
+     "fa": "این یک چاقو است.",
+     "en": "This is a knife."
+    }
+   ],
+   "symbole": [
+    "ein Messer=nNun"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k6",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Was ist das? Ergänze den Artikel.",
+   "promptFA": "این چیست؟ آرتیکل را کامل کن.",
+   "promptEN": "What is this? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Da liegt ein Messer. ___ Messer ist scharf.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Der",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist schon bekannt: der, die, das.",
+   "erklaerung": [
+    {
+     "fa": "این اسم را دیگر می‌شناسیم، پس der، die یا das.",
+     "en": "We already know this noun, so der, die or das."
+    },
+    {
+     "de": "Da liegt ein Messer. Das Messer ist scharf.",
+     "fa": "آنجا یک چاقو است. چاقو تیز است.",
+     "en": "There is a knife. The knife is sharp."
+    }
+   ],
+   "symbole": [
+    "Das Messer=nNan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k7",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das sind Briefe. Die Briefe sind alt.",
+     "Das sind eine Briefe. Die Briefe sind alt.",
+     "Das sind Briefe. Der Briefe sind alt."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Plural: kein unbestimmter Artikel.",
+   "erklaerung": [
+    {
+     "fa": "جمع آرتیکل نامعین ندارد.",
+     "en": "There is no indefinite article in the plural."
+    },
+    {
+     "de": "Das sind Briefe. Die Briefe sind alt.",
+     "fa": "این‌ها نامه‌اند. نامه‌ها قدیمی‌اند.",
+     "en": "These are letters. The letters are old."
+    }
+   ],
+   "symbole": [
+    "Die Briefe=pNan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k8",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Hast du …? Ergänze ein, eine oder einen.",
+   "promptFA": "داری …؟ ein، eine یا einen را بگذار.",
+   "promptEN": "Do you have …? Fill in ein, eine or einen.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du ___ Regenschirm? (der Regenschirm)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "eine"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: der wird den, ein wird einen; sonst gleich.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ فقط مذکر عوض می‌شود: den و einen.",
+     "en": "In the accusative only the masculine changes: den and einen."
+    },
+    {
+     "de": "Hast du einen Regenschirm?",
+     "fa": "چتر داری؟",
+     "en": "Do you have an umbrella?"
+    }
+   ],
+   "symbole": [
+    "einen Regenschirm=mAun"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k9",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Hast du …? Ergänze ein, eine oder einen.",
+   "promptFA": "داری …؟ ein، eine یا einen را بگذار.",
+   "promptEN": "Do you have …? Fill in ein, eine or einen.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du ___ Uhr? (die Uhr)",
+    "correctAnswer": "eine",
+    "alternatives": [
+     "einen",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: der wird den, ein wird einen; sonst gleich.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ فقط مذکر عوض می‌شود: den و einen.",
+     "en": "In the accusative only the masculine changes: den and einen."
+    },
+    {
+     "de": "Hast du eine Uhr?",
+     "fa": "ساعت داری؟",
+     "en": "Do you have a watch?"
+    }
+   ],
+   "symbole": [
+    "eine Uhr=fAun"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k10",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Hast du …? Ergänze ein, eine oder einen.",
+   "promptFA": "داری …؟ ein، eine یا einen را بگذار.",
+   "promptEN": "Do you have …? Fill in ein, eine or einen.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du ___ Fahrrad? (das Fahrrad)",
+    "correctAnswer": "ein",
+    "alternatives": [
+     "einen",
+     "eine"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: der wird den, ein wird einen; sonst gleich.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ فقط مذکر عوض می‌شود: den و einen.",
+     "en": "In the accusative only the masculine changes: den and einen."
+    },
+    {
+     "de": "Hast du ein Fahrrad?",
+     "fa": "دوچرخه داری؟",
+     "en": "Do you have a bicycle?"
+    }
+   ],
+   "symbole": [
+    "ein Fahrrad=nAun"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k11",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Hast du …? Ergänze ein, eine oder einen.",
+   "promptFA": "داری …؟ ein، eine یا einen را بگذار.",
+   "promptEN": "Do you have …? Fill in ein, eine or einen.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du ___ Kugelschreiber? (der Kugelschreiber)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "eine",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: der wird den, ein wird einen; sonst gleich.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ فقط مذکر عوض می‌شود: den و einen.",
+     "en": "In the accusative only the masculine changes: den and einen."
+    },
+    {
+     "de": "Hast du einen Kugelschreiber?",
+     "fa": "خودکار داری؟",
+     "en": "Do you have a pen?"
+    }
+   ],
+   "symbole": [
+    "einen Kugelschreiber=mAun"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k12",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Im Geschäft: Ergänze der, die, das oder den.",
+   "promptFA": "در مغازه: der، die، das یا den را بگذار.",
+   "promptEN": "In a shop: fill in der, die, das or den.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie findest du ___ Mantel? (der Mantel)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: der wird den, ein wird einen; sonst gleich.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ فقط مذکر عوض می‌شود: den و einen.",
+     "en": "In the accusative only the masculine changes: den and einen."
+    },
+    {
+     "de": "Wie findest du den Mantel?",
+     "fa": "این پالتو به نظرت چطور است؟",
+     "en": "What do you think of the coat?"
+    }
+   ],
+   "symbole": [
+    "den Mantel=mAan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k13",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Im Geschäft: Ergänze der, die, das oder den.",
+   "promptFA": "در مغازه: der، die، das یا den را بگذار.",
+   "promptEN": "In a shop: fill in der, die, das or den.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie findest du ___ Hemd? (neutral)",
+    "correctAnswer": "das",
+    "alternatives": [
+     "den",
+     "die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: der wird den, ein wird einen; sonst gleich.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ فقط مذکر عوض می‌شود: den و einen.",
+     "en": "In the accusative only the masculine changes: den and einen."
+    },
+    {
+     "de": "Wie findest du das Hemd?",
+     "fa": "این پیراهن به نظرت چطور است؟",
+     "en": "What do you think of the shirt?"
+    }
+   ],
+   "symbole": [
+    "das Hemd=nAan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k14",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Im Geschäft: Ergänze der, die, das oder den.",
+   "promptFA": "در مغازه: der، die، das یا den را بگذار.",
+   "promptEN": "In a shop: fill in der, die, das or den.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie findest du ___ Mütze? (feminin)",
+    "correctAnswer": "die",
+    "alternatives": [
+     "den",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: der wird den, ein wird einen; sonst gleich.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ فقط مذکر عوض می‌شود: den و einen.",
+     "en": "In the accusative only the masculine changes: den and einen."
+    },
+    {
+     "de": "Wie findest du die Mütze?",
+     "fa": "این کلاه به نظرت چطور است؟",
+     "en": "What do you think of the hat?"
+    }
+   ],
+   "symbole": [
+    "die Mütze=fAan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k15",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Im Geschäft: Ergänze der, die, das oder den.",
+   "promptFA": "در مغازه: der، die، das یا den را بگذار.",
+   "promptEN": "In a shop: fill in der, die, das or den.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie findest du ___ Stiefel? (Plural)",
+    "correctAnswer": "die",
+    "alternatives": [
+     "den",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: der wird den, ein wird einen; sonst gleich.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ فقط مذکر عوض می‌شود: den و einen.",
+     "en": "In the accusative only the masculine changes: den and einen."
+    },
+    {
+     "de": "Wie findest du die Stiefel?",
+     "fa": "این بوت‌ها به نظرت چطورند؟",
+     "en": "What do you think of the boots?"
+    }
+   ],
+   "symbole": [
+    "die Stiefel=pAan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k16",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ein Rundgang: neu oder schon bekannt? Ergänze.",
+   "promptFA": "گردش در شهر: تازه یا آشنا؟ کامل کن.",
+   "promptEN": "A walking tour: new or already known? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Links sehen Sie ___ Brücke. (die Brücke)",
+    "correctAnswer": "eine",
+    "alternatives": [
+     "die",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist neu im Gespräch: ein, eine, einen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم تازه وارد حرف شده است، پس ein یا eine.",
+     "en": "The noun is new in the conversation, so ein or eine."
+    },
+    {
+     "de": "Links sehen Sie eine Brücke.",
+     "fa": "سمت چپ یک پل می‌بینید.",
+     "en": "On the left you can see a bridge."
+    }
+   ],
+   "symbole": [
+    "eine Brücke=fAun"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k17",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ein Rundgang: neu oder schon bekannt? Ergänze.",
+   "promptFA": "گردش در شهر: تازه یا آشنا؟ کامل کن.",
+   "promptEN": "A walking tour: new or already known? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Links ist eine Brücke. ___ Brücke ist zweihundert Jahre alt.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Eine",
+     "Der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist schon bekannt: der, die, das.",
+   "erklaerung": [
+    {
+     "fa": "این اسم را دیگر می‌شناسیم، پس der، die یا das.",
+     "en": "We already know this noun, so der, die or das."
+    },
+    {
+     "de": "Links ist eine Brücke. Die Brücke ist zweihundert Jahre alt.",
+     "fa": "سمت چپ یک پل است. پل دویست سال قدمت دارد.",
+     "en": "On the left is a bridge. The bridge is two hundred years old."
+    }
+   ],
+   "symbole": [
+    "Die Brücke=fNan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k18",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ein Rundgang: neu oder schon bekannt? Ergänze.",
+   "promptFA": "گردش در شهر: تازه یا آشنا؟ کامل کن.",
+   "promptEN": "A walking tour: new or already known? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Und dort steht ___ Schloss. (das Schloss)",
+    "correctAnswer": "ein",
+    "alternatives": [
+     "das",
+     "eine"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist neu im Gespräch: ein, eine, einen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم تازه وارد حرف شده است، پس ein یا eine.",
+     "en": "The noun is new in the conversation, so ein or eine."
+    },
+    {
+     "de": "Und dort steht ein Schloss.",
+     "fa": "و آنجا یک قصر است.",
+     "en": "And over there is a castle."
+    }
+   ],
+   "symbole": [
+    "ein Schloss=nNun"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k19",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ein Rundgang: neu oder schon bekannt? Ergänze.",
+   "promptFA": "گردش در شهر: تازه یا آشنا؟ کامل کن.",
+   "promptEN": "A walking tour: new or already known? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dort steht ein Schloss. ___ Schloss ist heute ein Museum.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Ein",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist schon bekannt: der, die, das.",
+   "erklaerung": [
+    {
+     "fa": "این اسم را دیگر می‌شناسیم، پس der، die یا das.",
+     "en": "We already know this noun, so der, die or das."
+    },
+    {
+     "de": "Dort steht ein Schloss. Das Schloss ist heute ein Museum.",
+     "fa": "آنجا یک قصر است. قصر امروز موزه است.",
+     "en": "There is a castle over there. Today the castle is a museum."
+    }
+   ],
+   "symbole": [
+    "Das Schloss=nNan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k20",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Eine kleine Geschichte: Ergänze den Artikel.",
+   "promptFA": "یک داستان کوتاه: آرتیکل را کامل کن.",
+   "promptEN": "A short story: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In einem Dorf lebt ___ Bauer. (der Bauer)",
+    "correctAnswer": "ein",
+    "alternatives": [
+     "der",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist neu im Gespräch: ein, eine, einen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم تازه وارد حرف شده است، پس ein یا eine.",
+     "en": "The noun is new in the conversation, so ein or eine."
+    },
+    {
+     "de": "In einem Dorf lebt ein Bauer.",
+     "fa": "در یک روستا کشاورزی زندگی می‌کند.",
+     "en": "A farmer lives in a village."
+    }
+   ],
+   "symbole": [
+    "ein Bauer=mNun"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k21",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Eine kleine Geschichte: Ergänze den Artikel.",
+   "promptFA": "یک داستان کوتاه: آرتیکل را کامل کن.",
+   "promptEN": "A short story: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Bauer hat eine Ziege. ___ Bauer liebt seine Ziege sehr.",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Ein",
+     "Den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist schon bekannt: der, die, das.",
+   "erklaerung": [
+    {
+     "fa": "این اسم را دیگر می‌شناسیم، پس der، die یا das.",
+     "en": "We already know this noun, so der, die or das."
+    },
+    {
+     "de": "Ein Bauer hat eine Ziege. Der Bauer liebt seine Ziege sehr.",
+     "fa": "کشاورزی یک بز دارد. کشاورز بزش را خیلی دوست دارد.",
+     "en": "A farmer has a goat. The farmer loves his goat very much."
+    }
+   ],
+   "symbole": [
+    "Der Bauer=mNan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k22",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Eine kleine Geschichte: Ergänze den Artikel.",
+   "promptFA": "یک داستان کوتاه: آرتیکل را کامل کن.",
+   "promptEN": "A short story: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eines Tages findet die Ziege ___ Ring. (der Ring)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "eine"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: der wird den, ein wird einen; sonst gleich.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ فقط مذکر عوض می‌شود: den و einen.",
+     "en": "In the accusative only the masculine changes: den and einen."
+    },
+    {
+     "de": "Eines Tages findet die Ziege einen Ring.",
+     "fa": "یک روز بز یک انگشتر پیدا می‌کند.",
+     "en": "One day the goat finds a ring."
+    }
+   ],
+   "symbole": [
+    "einen Ring=mAun"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k23",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "fillBlank",
+   "promptDE": "Eine kleine Geschichte: Ergänze den Artikel.",
+   "promptFA": "یک داستان کوتاه: آرتیکل را کامل کن.",
+   "promptEN": "A short story: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Ziege bringt dem Bauern einen Ring. Er verkauft ___ Ring und kauft ein Haus.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist schon bekannt: der, die, das.",
+   "erklaerung": [
+    {
+     "fa": "این اسم را دیگر می‌شناسیم، پس der، die یا das.",
+     "en": "We already know this noun, so der, die or das."
+    },
+    {
+     "de": "Die Ziege bringt dem Bauern einen Ring. Er verkauft den Ring und kauft ein Haus.",
+     "fa": "بز برای کشاورز یک انگشتر می‌آورد. او انگشتر را می‌فروشد و خانه می‌خرد.",
+     "en": "The goat brings the farmer a ring. He sells the ring and buys a house."
+    }
+   ],
+   "symbole": [
+    "den Ring=mAan"
+   ]
+  },
+  {
+   "id": "ex-bestimmter-unbestimmter-artikel-k24",
+   "lessonSlug": "bestimmter-unbestimmter-artikel",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Hier",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Hier",
+   "promptEN": "Put the words in order. Start with: Hier",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Park",
+     "Hier",
+     "einen",
+     "gibt",
+     "es"
+    ],
+    "correctSentence": "Hier gibt es einen Park."
+   },
+   "explanationAfterAnswerDE": "Das Nomen ist neu im Gespräch: ein, eine, einen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم تازه وارد حرف شده است، پس ein یا eine.",
+     "en": "The noun is new in the conversation, so ein or eine."
+    },
+    {
+     "de": "Hier gibt es einen Park.",
+     "fa": "اینجا یک پارک هست.",
+     "en": "There is a park here."
+    }
+   ],
+   "symbole": [
+    "einen Park=mAun"
+   ]
+  },
+  {
+   "id": "ex-nullartikel-k1",
+   "lessonSlug": "nullartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat keine Zeit.",
+    "instructionDE": "Schreib den Satz positiv. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مثبت کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence positive. Write the whole sentence.",
+    "correctAnswer": "Er hat Zeit."
+   },
+   "explanationAfterAnswerDE": "Was man nicht zählen kann, steht ohne Artikel: Zeit, Geld, Hunger.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که نمی‌شود شمرد بدون آرتیکل می‌آید: Zeit، Geld، Hunger.",
+     "en": "Things you cannot count take no article: Zeit, Geld, Hunger."
+    },
+    {
+     "de": "Er hat Zeit.",
+     "fa": "او وقت دارد.",
+     "en": "He has time."
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-k2",
+   "lessonSlug": "nullartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat kein Haustier.",
+    "instructionDE": "Schreib den Satz positiv. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مثبت کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence positive. Write the whole sentence.",
+    "correctAnswer": "Sie hat ein Haustier."
+   },
+   "explanationAfterAnswerDE": "Was man zählen kann, bekommt im Singular einen Artikel.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که می‌شود شمرد در مفرد آرتیکل می‌گیرد.",
+     "en": "Things you can count take an article in the singular."
+    },
+    {
+     "de": "Sie hat ein Haustier.",
+     "fa": "او یک حیوان خانگی دارد.",
+     "en": "She has a pet."
+    }
+   ],
+   "symbole": [
+    "ein Haustier=nAun"
+   ]
+  },
+  {
+   "id": "ex-nullartikel-k3",
+   "lessonSlug": "nullartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben kein Geld.",
+    "instructionDE": "Schreib den Satz positiv. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مثبت کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence positive. Write the whole sentence.",
+    "correctAnswer": "Wir haben Geld."
+   },
+   "explanationAfterAnswerDE": "Was man nicht zählen kann, steht ohne Artikel: Zeit, Geld, Hunger.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که نمی‌شود شمرد بدون آرتیکل می‌آید: Zeit، Geld، Hunger.",
+     "en": "Things you cannot count take no article: Zeit, Geld, Hunger."
+    },
+    {
+     "de": "Wir haben Geld.",
+     "fa": "ما پول داریم.",
+     "en": "We have money."
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-k4",
+   "lessonSlug": "nullartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich brauche keinen Computer.",
+    "instructionDE": "Schreib den Satz positiv. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مثبت کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence positive. Write the whole sentence.",
+    "correctAnswer": "Ich brauche einen Computer."
+   },
+   "explanationAfterAnswerDE": "Was man zählen kann, bekommt im Singular einen Artikel.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که می‌شود شمرد در مفرد آرتیکل می‌گیرد.",
+     "en": "Things you can count take an article in the singular."
+    },
+    {
+     "de": "Ich brauche einen Computer.",
+     "fa": "یک کامپیوتر لازم دارم.",
+     "en": "I need a computer."
+    }
+   ],
+   "symbole": [
+    "einen Computer=mAun"
+   ]
+  },
+  {
+   "id": "ex-nullartikel-k5",
+   "lessonSlug": "nullartikel",
+   "type": "matching",
+   "promptDE": "Mit ein/eine oder ohne Artikel? Verbinde.",
+   "promptFA": "با ein/eine یا بدون آرتیکل؟ وصل کن.",
+   "promptEN": "With ein/eine or without an article? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich habe … Durst.",
+      "right": "ohne Artikel"
+     },
+     {
+      "left": "Ich habe … Idee.",
+      "right": "eine"
+     },
+     {
+      "left": "Ich habe … Bruder.",
+      "right": "einen"
+     },
+     {
+      "left": "Ich habe … Glück.",
+      "right": "ohne Artikel"
+     },
+     {
+      "left": "Ich habe … Auto.",
+      "right": "ein"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Was man nicht zählen kann, steht ohne Artikel: Zeit, Geld, Hunger.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که نمی‌شود شمرد بدون آرتیکل می‌آید: Zeit، Geld، Hunger.",
+     "en": "Things you cannot count take no article: Zeit, Geld, Hunger."
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-k6",
+   "lessonSlug": "nullartikel",
+   "type": "matching",
+   "promptDE": "Mit ein/eine oder ohne Artikel? Verbinde.",
+   "promptFA": "با ein/eine یا بدون آرتیکل؟ وصل کن.",
+   "promptEN": "With ein/eine or without an article? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Sie ist … Köchin.",
+      "right": "ohne Artikel"
+     },
+     {
+      "left": "Das ist … Küche.",
+      "right": "eine"
+     },
+     {
+      "left": "Er wird … Polizist.",
+      "right": "ohne Artikel"
+     },
+     {
+      "left": "Ich sehe … Polizisten.",
+      "right": "einen"
+     },
+     {
+      "left": "Wir trinken … Milch.",
+      "right": "ohne Artikel"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Beruf nach sein und werden: kein Artikel.",
+   "erklaerung": [
+    {
+     "fa": "شغل بعد از sein و werden بدون آرتیکل می‌آید.",
+     "en": "Jobs after sein and werden take no article."
+    }
+   ]
+  },
+  {
+   "id": "ex-nullartikel-k7",
+   "lessonSlug": "nullartikel",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Meine Tante ist eine Krankenschwester von Beruf.",
+     "Meine Tante ist die Krankenschwester von Beruf.",
+     "Meine Tante ist Krankenschwester."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Beruf nach sein und werden: kein Artikel.",
+   "erklaerung": [
+    {
+     "fa": "شغل بعد از sein و werden بدون آرتیکل می‌آید.",
+     "en": "Jobs after sein and werden take no article."
+    },
+    {
+     "de": "Meine Tante ist Krankenschwester.",
+     "fa": "خاله‌ام پرستار است.",
+     "en": "My aunt is a nurse."
     }
    ]
   }

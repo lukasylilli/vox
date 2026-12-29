@@ -16,6 +16,7 @@ hinein und kommt nicht ins Repo. Eine Zeile = eine Übung, Felder mit « | »:
     W regel | Satz | fa | en | Symbol                   Wörter ordnen
     T regel | Ausgang | de ~ fa ~ en (Anweisung) | Lösung | fa | en | Symbol
     Q auftrag | regel | richtig;falsch;falsch | Satz | fa | en | Symbol
+    A auftrag | regel | richtig;falsch;falsch            Wort wählen, ohne Satz
     P auftrag | regel | links=rechts ; links=rechts      Zuordnen
 
 Symbol: `v.w` (gilt für die Lösung) oder `steht … auf=v.w.t`; darf fehlen.
@@ -165,6 +166,14 @@ def baue(datei):
                     {'sourceSentence': quelle, 'instructionDE': de,
                      'instructionFA': afa, 'instructionEN': aen,
                      'correctAnswer': loes}, loes, fa, en, symbole(sy, loes))
+        elif art == 'A':
+            a, r, optionen = t[:3]
+            opt = optionen.split(';')
+            richtig = opt.pop(0)
+            i = zlib.crc32(optionen.encode()) % (len(opt) + 1)
+            opt.insert(i, richtig)
+            e = bau('multipleChoice', auftrag[a], r,
+                    {'options': opt, 'correctIndex': i})
         elif art == 'P':
             a, r, paare = t[:3]
             p = [x.strip().split('=') for x in paare.split(' ; ')]

@@ -2274,7 +2274,20 @@
     "ex-plural-5",
     "ex-plural-6",
     "ex-plural-7",
-    "ex-plural-8"
+    "ex-plural-8",
+    "ex-pluralbildung-k1",
+    "ex-pluralbildung-k2",
+    "ex-pluralbildung-k3",
+    "ex-pluralbildung-k4",
+    "ex-pluralbildung-k5",
+    "ex-pluralbildung-k6",
+    "ex-pluralbildung-k7",
+    "ex-pluralbildung-k8",
+    "ex-pluralbildung-k9",
+    "ex-pluralbildung-k10",
+    "ex-pluralbildung-k11",
+    "ex-pluralbildung-k12",
+    "ex-pluralbildung-k13"
    ]
   },
   {
@@ -2475,6 +2488,116 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Nur Singular: Obst, Wasser, Glück",
+     "headingFA": "فقط مفرد: Obst، Wasser، Glück",
+     "headingEN": "Singular only: Obst, Wasser, Glück",
+     "bodyDE": "Manche Nomen haben normalerweise keinen Plural: Material (das Gold, die Milch), Sammelnamen (das Obst, die Polizei, das Gepäck), Gefühle und Ideen (die Liebe, das Glück) und Verben als Nomen (das Essen). Das Verb steht im Singular.",
+     "teile": [
+      {
+       "fa": "بعضی اسم‌ها معمولاً جمع ندارند. فعلشان هم مفرد است، حتی اگر در فارسی جمع به نظر برسند:",
+       "en": "Some nouns normally have no plural. Their verb is singular too:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Milch, das Gold",
+         "fa": "ماده",
+         "en": "material"
+        },
+        {
+         "de": "das Obst, die Polizei",
+         "fa": "اسم برای یک گروه",
+         "en": "a word for a whole group"
+        },
+        {
+         "de": "das Glück, die Liebe",
+         "fa": "حس و مفهوم",
+         "en": "feelings and ideas"
+        },
+        {
+         "de": "das Essen, das Schwimmen",
+         "fa": "فعل به‌شکل اسم",
+         "en": "a verb used as a noun"
+        }
+       ]
+      },
+      {
+       "de": "Die Polizei **kommt** gleich.",
+       "fa": "پلیس الان می‌رسد.",
+       "en": "The police are on their way."
+      },
+      {
+       "de": "Das Gepäck **ist** schwer.",
+       "fa": "بارها سنگین‌اند.",
+       "en": "The luggage is heavy."
+      },
+      {
+       "de": "Die Polizei kommen gleich.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Besondere Formen: Museen, Firmen, Praktika",
+     "headingFA": "شکل‌های خاص: Museen، Firmen، Praktika",
+     "headingEN": "Special forms: Museen, Firmen, Praktika",
+     "bodyDE": "Einige Wörter aus dem Lateinischen haben eigene Pluralformen. Abkürzungen bekommen -s: die Lkws.",
+     "teile": [
+      {
+       "fa": "چند کلمه‌ی لاتین جمع خاص خودشان را دارند. این‌ها را حفظ کن:",
+       "en": "Some words from Latin have their own plural. Learn them by heart:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Museum · die Museen",
+         "fa": "موزه",
+         "en": "museum"
+        },
+        {
+         "de": "die Firma · die Firmen",
+         "fa": "شرکت",
+         "en": "company"
+        },
+        {
+         "de": "die Praxis · die Praxen",
+         "fa": "مطب",
+         "en": "surgery"
+        },
+        {
+         "de": "das Datum · die Daten",
+         "fa": "تاریخ؛ جمع: داده‌ها",
+         "en": "date; plural also: data"
+        },
+        {
+         "de": "das Visum · die Visa",
+         "fa": "ویزا",
+         "en": "visa"
+        },
+        {
+         "de": "das Praktikum · die Praktika",
+         "fa": "کارآموزی",
+         "en": "internship"
+        },
+        {
+         "de": "der Lkw · die Lkws",
+         "fa": "کامیون؛ کوتاه‌شده‌ها -s می‌گیرند",
+         "en": "lorry; abbreviations take -s"
+        }
+       ]
+      },
+      {
+       "de": "Am Sonntag sind die **Museen** kostenlos.",
+       "fa": "یکشنبه موزه‌ها مجانی‌اند.",
+       "en": "The museums are free on Sundays."
+      }
+     ]
     }
    ],
    "examples": [
@@ -2526,7 +2649,22 @@
      "symbole": [
       "den Nachbarn=pDan"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Meine Möbel sind noch in der alten Wohnung.",
+     "meaningFA": "اثاثیه‌ام هنوز در خانه‌ی قبلی است.",
+     "meaningEN": "My furniture is still in the old flat."
+    },
+    {
+     "id": "ex-8",
+     "german": "In den Ferien fahren wir in die Alpen.",
+     "meaningFA": "در تعطیلات به آلپ می‌رویم.",
+     "meaningEN": "In the holidays we are going to the Alps."
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -2603,7 +2741,24 @@
     "ex-plural-regeln-5",
     "ex-plural-regeln-6",
     "ex-plural-regeln-7",
-    "ex-plural-regeln-8"
+    "ex-plural-regeln-8",
+    "ex-plural-regeln-k1",
+    "ex-plural-regeln-k2",
+    "ex-plural-regeln-k3",
+    "ex-plural-regeln-k4",
+    "ex-plural-regeln-k5",
+    "ex-plural-regeln-k6",
+    "ex-plural-regeln-k7",
+    "ex-plural-regeln-k8",
+    "ex-plural-regeln-k9",
+    "ex-plural-regeln-k10",
+    "ex-plural-regeln-k11",
+    "ex-plural-regeln-k12",
+    "ex-plural-regeln-k13",
+    "ex-plural-regeln-k14",
+    "ex-plural-regeln-k15",
+    "ex-plural-regeln-k16",
+    "ex-plural-regeln-k17"
    ]
   },
   {
@@ -9831,6 +9986,896 @@
    "symbole": [
     "Die Entwicklung=fNan",
     "des Medikaments=nGan"
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k1",
+   "lessonSlug": "pluralbildung",
+   "type": "matching",
+   "promptDE": "Wie heißt der Plural? Verbinde.",
+   "promptFA": "جمع کلمه چیست؟ وصل کن.",
+   "promptEN": "What is the plural? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Baum",
+      "right": "die Bäume"
+     },
+     {
+      "left": "das Land",
+      "right": "die Länder"
+     },
+     {
+      "left": "die Nacht",
+      "right": "die Nächte"
+     },
+     {
+      "left": "der Sohn",
+      "right": "die Söhne"
+     },
+     {
+      "left": "das Dorf",
+      "right": "die Dörfer"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "a, o, u und au bekommen im Plural oft einen Umlaut.",
+   "erklaerung": [
+    {
+     "fa": "در جمع خیلی وقت‌ها a به ä، o به ö و u به ü تبدیل می‌شود.",
+     "en": "In the plural a, o and u often become ä, ö and ü."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k2",
+   "lessonSlug": "pluralbildung",
+   "type": "matching",
+   "promptDE": "Wie heißt der Plural? Verbinde.",
+   "promptFA": "جمع کلمه چیست؟ وصل کن.",
+   "promptEN": "What is the plural? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Kamera",
+      "right": "die Kameras"
+     },
+     {
+      "left": "das Büro",
+      "right": "die Büros"
+     },
+     {
+      "left": "das Baby",
+      "right": "die Babys"
+     },
+     {
+      "left": "das Team",
+      "right": "die Teams"
+     },
+     {
+      "left": "der Chef",
+      "right": "die Chefs"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Nomen auf -a, -i, -o, -y und viele Fremdwörter: -s.",
+   "erklaerung": [
+    {
+     "fa": "اسم با -a، -i، -o یا -y و خیلی از کلمه‌های خارجی -s می‌گیرد.",
+     "en": "Nouns in -a, -i, -o or -y and many foreign words take -s."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k3",
+   "lessonSlug": "pluralbildung",
+   "type": "matching",
+   "promptDE": "Wie heißt der Singular? Verbinde.",
+   "promptFA": "مفرد کلمه چیست؟ وصل کن.",
+   "promptEN": "What is the singular? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Zähne",
+      "right": "der Zahn"
+     },
+     {
+      "left": "die Wände",
+      "right": "die Wand"
+     },
+     {
+      "left": "die Schlösser",
+      "right": "das Schloss"
+     },
+     {
+      "left": "die Brüder",
+      "right": "der Bruder"
+     },
+     {
+      "left": "die Häuser",
+      "right": "das Haus"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "a, o, u und au bekommen im Plural oft einen Umlaut.",
+   "erklaerung": [
+    {
+     "fa": "در جمع خیلی وقت‌ها a به ä، o به ö و u به ü تبدیل می‌شود.",
+     "en": "In the plural a, o and u often become ä, ö and ü."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k4",
+   "lessonSlug": "pluralbildung",
+   "type": "matching",
+   "promptDE": "Wie heißt der Singular? Verbinde.",
+   "promptFA": "مفرد کلمه چیست؟ وصل کن.",
+   "promptEN": "What is the singular? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Briefe",
+      "right": "der Brief"
+     },
+     {
+      "left": "die Schulen",
+      "right": "die Schule"
+     },
+     {
+      "left": "die Eier",
+      "right": "das Ei"
+     },
+     {
+      "left": "die Partys",
+      "right": "die Party"
+     },
+     {
+      "left": "die Fenster",
+      "right": "das Fenster"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Artikel im Plural: die. Den Plural lernt man mit dem Wort.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل جمع همیشه die است. شکل جمع را با خود کلمه یاد بگیر.",
+     "en": "The plural article is always die. Learn the plural together with the word."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k5",
+   "lessonSlug": "pluralbildung",
+   "type": "fillBlank",
+   "promptDE": "Eine Bestellung für ein Café: Ergänze den Plural.",
+   "promptFA": "سفارش برای یک کافه: جمع را کامل کن.",
+   "promptEN": "An order for a café: fill in the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir brauchen acht ___. (der Stuhl)",
+    "correctAnswer": "Stühle",
+    "alternatives": [
+     "Stuhle",
+     "Stühlen"
+    ]
+   },
+   "explanationAfterAnswerDE": "a, o, u und au bekommen im Plural oft einen Umlaut.",
+   "erklaerung": [
+    {
+     "fa": "در جمع خیلی وقت‌ها a به ä، o به ö و u به ü تبدیل می‌شود.",
+     "en": "In the plural a, o and u often become ä, ö and ü."
+    },
+    {
+     "de": "Wir brauchen acht Stühle.",
+     "fa": "هشت تا صندلی لازم داریم.",
+     "en": "We need eight chairs."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k6",
+   "lessonSlug": "pluralbildung",
+   "type": "fillBlank",
+   "promptDE": "Eine Bestellung für ein Café: Ergänze den Plural.",
+   "promptFA": "سفارش برای یک کافه: جمع را کامل کن.",
+   "promptEN": "An order for a café: fill in the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dazu bitte vier ___. (die Lampe)",
+    "correctAnswer": "Lampen",
+    "alternatives": [
+     "Lampes",
+     "Lampe"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nomen auf -e: Plural mit -n.",
+   "erklaerung": [
+    {
+     "fa": "اسمی که به -e ختم می‌شود، جمعش -n می‌گیرد.",
+     "en": "Nouns ending in -e take -n in the plural."
+    },
+    {
+     "de": "Dazu bitte vier Lampen.",
+     "fa": "چهار تا چراغ هم لطفاً.",
+     "en": "And four lamps, please."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k7",
+   "lessonSlug": "pluralbildung",
+   "type": "fillBlank",
+   "promptDE": "Eine Bestellung für ein Café: Ergänze den Plural.",
+   "promptFA": "سفارش برای یک کافه: جمع را کامل کن.",
+   "promptEN": "An order for a café: fill in the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Außerdem zwanzig ___.",
+    "correctAnswer": "Löffel",
+    "alternatives": [
+     "Löffeln",
+     "Löffels"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nomen auf -er, -el, -en: meistens ohne Endung.",
+   "erklaerung": [
+    {
+     "fa": "اسم با -er، -el یا -en معمولاً پایان نمی‌گیرد.",
+     "en": "Nouns in -er, -el or -en usually take no ending."
+    },
+    {
+     "de": "Außerdem zwanzig Löffel.",
+     "fa": "به‌اضافه‌ی بیست قاشق.",
+     "en": "Also twenty spoons."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k8",
+   "lessonSlug": "pluralbildung",
+   "type": "fillBlank",
+   "promptDE": "Eine Bestellung für ein Café: Ergänze den Plural.",
+   "promptFA": "سفارش برای یک کافه: جمع را کامل کن.",
+   "promptEN": "An order for a café: fill in the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Und dreißig ___. (das Glas)",
+    "correctAnswer": "Gläser",
+    "alternatives": [
+     "Glase",
+     "Glasen"
+    ]
+   },
+   "explanationAfterAnswerDE": "a, o, u und au bekommen im Plural oft einen Umlaut.",
+   "erklaerung": [
+    {
+     "fa": "در جمع خیلی وقت‌ها a به ä، o به ö و u به ü تبدیل می‌شود.",
+     "en": "In the plural a, o and u often become ä, ö and ü."
+    },
+    {
+     "de": "Und dreißig Gläser.",
+     "fa": "و سی لیوان.",
+     "en": "And thirty glasses."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k9",
+   "lessonSlug": "pluralbildung",
+   "type": "fillBlank",
+   "promptDE": "Eine Bestellung für ein Café: Ergänze den Plural.",
+   "promptFA": "سفارش برای یک کافه: جمع را کامل کن.",
+   "promptEN": "An order for a café: fill in the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Für die Ecke zwei ___. (das Sofa)",
+    "correctAnswer": "Sofas",
+    "alternatives": [
+     "Sofen",
+     "Sofae"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nomen auf -a, -i, -o, -y und viele Fremdwörter: -s.",
+   "erklaerung": [
+    {
+     "fa": "اسم با -a، -i، -o یا -y و خیلی از کلمه‌های خارجی -s می‌گیرد.",
+     "en": "Nouns in -a, -i, -o or -y and many foreign words take -s."
+    },
+    {
+     "de": "Für die Ecke zwei Sofas.",
+     "fa": "برای گوشه دو تا مبل.",
+     "en": "Two sofas for the corner."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k10",
+   "lessonSlug": "pluralbildung",
+   "type": "fillBlank",
+   "promptDE": "Eine Bestellung für ein Café: Ergänze den Plural.",
+   "promptFA": "سفارش برای یک کافه: جمع را کامل کن.",
+   "promptEN": "An order for a café: fill in the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Und noch zwei ___. (der Schrank)",
+    "correctAnswer": "Schränke",
+    "alternatives": [
+     "Schranke",
+     "Schränker"
+    ]
+   },
+   "explanationAfterAnswerDE": "a, o, u und au bekommen im Plural oft einen Umlaut.",
+   "erklaerung": [
+    {
+     "fa": "در جمع خیلی وقت‌ها a به ä، o به ö و u به ü تبدیل می‌شود.",
+     "en": "In the plural a, o and u often become ä, ö and ü."
+    },
+    {
+     "de": "Und noch zwei Schränke.",
+     "fa": "و دو تا کمد.",
+     "en": "And two cupboards."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k11",
+   "lessonSlug": "pluralbildung",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Drei Kind spielen im Hof.",
+     "Drei Kinder spielen im Hof.",
+     "Drei Kinder spielt im Hof."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Artikel im Plural: die. Den Plural lernt man mit dem Wort.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل جمع همیشه die است. شکل جمع را با خود کلمه یاد بگیر.",
+     "en": "The plural article is always die. Learn the plural together with the word."
+    },
+    {
+     "de": "Drei Kinder spielen im Hof.",
+     "fa": "سه بچه در حیاط بازی می‌کنند.",
+     "en": "Three children are playing in the yard."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k12",
+   "lessonSlug": "pluralbildung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Bild ist schön.",
+    "instructionDE": "Setz den Satz in den Plural. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به جمع ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the plural. Write the whole sentence.",
+    "correctAnswer": "Die Bilder sind schön."
+   },
+   "explanationAfterAnswerDE": "Artikel im Plural: die. Den Plural lernt man mit dem Wort.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل جمع همیشه die است. شکل جمع را با خود کلمه یاد بگیر.",
+     "en": "The plural article is always die. Learn the plural together with the word."
+    },
+    {
+     "de": "Die Bilder sind schön.",
+     "fa": "عکس‌ها قشنگ‌اند.",
+     "en": "The pictures are beautiful."
+    }
+   ]
+  },
+  {
+   "id": "ex-pluralbildung-k13",
+   "lessonSlug": "pluralbildung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Blume ist rot.",
+    "instructionDE": "Setz den Satz in den Plural. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به جمع ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the plural. Write the whole sentence.",
+    "correctAnswer": "Die Blumen sind rot."
+   },
+   "explanationAfterAnswerDE": "Nomen auf -e: Plural mit -n.",
+   "erklaerung": [
+    {
+     "fa": "اسمی که به -e ختم می‌شود، جمعش -n می‌گیرد.",
+     "en": "Nouns ending in -e take -n in the plural."
+    },
+    {
+     "de": "Die Blumen sind rot.",
+     "fa": "گل‌ها قرمزند.",
+     "en": "The flowers are red."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k1",
+   "lessonSlug": "plural-regeln",
+   "type": "matching",
+   "promptDE": "Welche Endung hat der Plural? Verbinde.",
+   "promptFA": "جمع چه پایانی دارد؟ وصل کن.",
+   "promptEN": "Which ending does the plural take? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Zeitung",
+      "right": "-en"
+     },
+     {
+      "left": "die Sache",
+      "right": "-n"
+     },
+     {
+      "left": "die Lehrerin",
+      "right": "-nen"
+     },
+     {
+      "left": "das Kino",
+      "right": "-s"
+     },
+     {
+      "left": "der Herd",
+      "right": "-e"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "-ung, -heit, -keit, -ion, -e: -(e)n; -in: -innen.",
+   "erklaerung": [
+    {
+     "fa": "پسوندهای -ung، -heit، -keit و -ion در جمع -en می‌گیرند، -e فقط -n و -in می‌شود -innen.",
+     "en": "-ung, -heit, -keit and -ion take -en, -e takes only -n, and -in becomes -innen."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k2",
+   "lessonSlug": "plural-regeln",
+   "type": "matching",
+   "promptDE": "Welche Endung hat der Plural? Verbinde.",
+   "promptFA": "جمع چه پایانی دارد؟ وصل کن.",
+   "promptEN": "Which ending does the plural take? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Krankheit",
+      "right": "-en"
+     },
+     {
+      "left": "die Toilette",
+      "right": "-n"
+     },
+     {
+      "left": "die Ärztin",
+      "right": "-nen"
+     },
+     {
+      "left": "das Taxi",
+      "right": "-s"
+     },
+     {
+      "left": "das Tier",
+      "right": "-e"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "-ung, -heit, -keit, -ion, -e: -(e)n; -in: -innen.",
+   "erklaerung": [
+    {
+     "fa": "پسوندهای -ung، -heit، -keit و -ion در جمع -en می‌گیرند، -e فقط -n و -in می‌شود -innen.",
+     "en": "-ung, -heit, -keit and -ion take -en, -e takes only -n, and -in becomes -innen."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k3",
+   "lessonSlug": "plural-regeln",
+   "type": "matching",
+   "promptDE": "Welche Endung hat der Plural? Verbinde.",
+   "promptFA": "جمع چه پایانی دارد؟ وصل کن.",
+   "promptEN": "Which ending does the plural take? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Operation",
+      "right": "-en"
+     },
+     {
+      "left": "der Junge",
+      "right": "-n"
+     },
+     {
+      "left": "die Freundin",
+      "right": "-nen"
+     },
+     {
+      "left": "das Hobby",
+      "right": "-s"
+     },
+     {
+      "left": "das Haar",
+      "right": "-e"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "-ung, -heit, -keit, -ion, -e: -(e)n; -in: -innen.",
+   "erklaerung": [
+    {
+     "fa": "پسوندهای -ung، -heit، -keit و -ion در جمع -en می‌گیرند، -e فقط -n و -in می‌شود -innen.",
+     "en": "-ung, -heit, -keit and -ion take -en, -e takes only -n, and -in becomes -innen."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k4",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort bleibt im Plural gleich?",
+   "promptFA": "کدام کلمه در جمع عوض نمی‌شود؟",
+   "promptEN": "Which word stays the same in the plural?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die Tasche",
+     "der Lehrer",
+     "das Buch"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "-er, -el, -en, -chen, -lein: meistens keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "اسم با -er، -el، -en، -chen یا -lein معمولاً پایان نمی‌گیرد.",
+     "en": "Nouns in -er, -el, -en, -chen or -lein usually take no ending."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k5",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort bleibt im Plural gleich?",
+   "promptFA": "کدام کلمه در جمع عوض نمی‌شود؟",
+   "promptEN": "Which word stays the same in the plural?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das Brötchen",
+     "die Banane",
+     "der Mann"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "-er, -el, -en, -chen, -lein: meistens keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "اسم با -er، -el، -en، -chen یا -lein معمولاً پایان نمی‌گیرد.",
+     "en": "Nouns in -er, -el, -en, -chen or -lein usually take no ending."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k6",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort bleibt im Plural gleich?",
+   "promptFA": "کدام کلمه در جمع عوض نمی‌شود؟",
+   "promptEN": "Which word stays the same in the plural?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das Kind",
+     "die Tomate",
+     "der Wagen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "-er, -el, -en, -chen, -lein: meistens keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "اسم با -er، -el، -en، -chen یا -lein معمولاً پایان نمی‌گیرد.",
+     "en": "Nouns in -er, -el, -en, -chen or -lein usually take no ending."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k7",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat normalerweise keinen Plural?",
+   "promptFA": "کدام کلمه معمولاً جمع ندارد؟",
+   "promptEN": "Which word normally has no plural?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "der Koffer",
+     "das Gepäck",
+     "die Tasche"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Material, Sammelnamen und Gefühle: nur Singular.",
+   "erklaerung": [
+    {
+     "fa": "ماده، اسم‌های جمعی و حس‌ها فقط مفرد دارند.",
+     "en": "Materials, collective nouns and feelings exist only in the singular."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k8",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat normalerweise keinen Plural?",
+   "promptFA": "کدام کلمه معمولاً جمع ندارد؟",
+   "promptEN": "Which word normally has no plural?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das Fleisch",
+     "das Steak",
+     "der Burger"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Material, Sammelnamen und Gefühle: nur Singular.",
+   "erklaerung": [
+    {
+     "fa": "ماده، اسم‌های جمعی و حس‌ها فقط مفرد دارند.",
+     "en": "Materials, collective nouns and feelings exist only in the singular."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k9",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat normalerweise keinen Plural?",
+   "promptFA": "کدام کلمه معمولاً جمع ندارد؟",
+   "promptEN": "Which word normally has no plural?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das Benzin",
+     "das Auto",
+     "der Motor"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Material, Sammelnamen und Gefühle: nur Singular.",
+   "erklaerung": [
+    {
+     "fa": "ماده، اسم‌های جمعی و حس‌ها فقط مفرد دارند.",
+     "en": "Materials, collective nouns and feelings exist only in the singular."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k10",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat normalerweise keinen Plural?",
+   "promptFA": "کدام کلمه معمولاً جمع ندارد؟",
+   "promptEN": "Which word normally has no plural?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die Karotte",
+     "das Gemüse",
+     "die Gurke"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Material, Sammelnamen und Gefühle: nur Singular.",
+   "erklaerung": [
+    {
+     "fa": "ماده، اسم‌های جمعی و حس‌ها فقط مفرد دارند.",
+     "en": "Materials, collective nouns and feelings exist only in the singular."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k11",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat normalerweise keinen Plural?",
+   "promptFA": "کدام کلمه معمولاً جمع ندارد؟",
+   "promptEN": "Which word normally has no plural?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die Idee",
+     "das Glück",
+     "der Traum"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Material, Sammelnamen und Gefühle: nur Singular.",
+   "erklaerung": [
+    {
+     "fa": "ماده، اسم‌های جمعی و حس‌ها فقط مفرد دارند.",
+     "en": "Materials, collective nouns and feelings exist only in the singular."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k12",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat keinen Singular?",
+   "promptFA": "کدام کلمه مفرد ندارد؟",
+   "promptEN": "Which word has no singular?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die Eltern",
+     "die Väter",
+     "die Omas"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Diese Nomen gibt es nur im Plural.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها فقط شکل جمع دارند.",
+     "en": "These words exist only in the plural."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k13",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat keinen Singular?",
+   "promptFA": "کدام کلمه مفرد ندارد؟",
+   "promptEN": "Which word has no singular?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die Reisen",
+     "die Ferien",
+     "die Tage"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Diese Nomen gibt es nur im Plural.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها فقط شکل جمع دارند.",
+     "en": "These words exist only in the plural."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k14",
+   "lessonSlug": "plural-regeln",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat keinen Singular?",
+   "promptFA": "کدام کلمه مفرد ندارد؟",
+   "promptEN": "Which word has no singular?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die Alpen",
+     "die Berge",
+     "die Seen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Diese Nomen gibt es nur im Plural.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها فقط شکل جمع دارند.",
+     "en": "These words exist only in the plural."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k15",
+   "lessonSlug": "plural-regeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Plural.",
+   "promptFA": "جمع را کامل کن.",
+   "promptEN": "Fill in the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In dieser Stadt gibt es viele ___. (das Museum)",
+    "correctAnswer": "Museen",
+    "alternatives": [
+     "Museums",
+     "Museume"
+    ]
+   },
+   "explanationAfterAnswerDE": "-um, -a, -is: der Stamm verliert die Endung und bekommt -en.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های لاتین مثل Museum پایان خود را از دست می‌دهند و -en می‌گیرند.",
+     "en": "Latin words like Museum lose their ending and take -en."
+    },
+    {
+     "de": "In dieser Stadt gibt es viele Museen.",
+     "fa": "در این شهر موزه‌های زیادی هست.",
+     "en": "There are many museums in this city."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k16",
+   "lessonSlug": "plural-regeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Plural.",
+   "promptFA": "جمع را کامل کن.",
+   "promptEN": "Fill in the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Drei ___ suchen neue Leute. (die Firma)",
+    "correctAnswer": "Firmen",
+    "alternatives": [
+     "Firmas",
+     "Firmaen"
+    ]
+   },
+   "explanationAfterAnswerDE": "-um, -a, -is: der Stamm verliert die Endung und bekommt -en.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های لاتین مثل Museum پایان خود را از دست می‌دهند و -en می‌گیرند.",
+     "en": "Latin words like Museum lose their ending and take -en."
+    },
+    {
+     "de": "Drei Firmen suchen neue Leute.",
+     "fa": "سه شرکت دنبال نیروی تازه‌اند.",
+     "en": "Three companies are looking for new people."
+    }
+   ]
+  },
+  {
+   "id": "ex-plural-regeln-k17",
+   "lessonSlug": "plural-regeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Plural.",
+   "promptFA": "جمع را کامل کن.",
+   "promptEN": "Fill in the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unsere zwei ___ kommen aus Ungarn. (die Kollegin)",
+    "correctAnswer": "Kolleginnen",
+    "alternatives": [
+     "Kollegins",
+     "Kolleginen"
+    ]
+   },
+   "explanationAfterAnswerDE": "-ung, -heit, -keit, -ion, -e: -(e)n; -in: -innen.",
+   "erklaerung": [
+    {
+     "fa": "پسوندهای -ung، -heit، -keit و -ion در جمع -en می‌گیرند، -e فقط -n و -in می‌شود -innen.",
+     "en": "-ung, -heit, -keit and -ion take -en, -e takes only -n, and -in becomes -innen."
+    },
+    {
+     "de": "Unsere zwei Kolleginnen kommen aus Ungarn.",
+     "fa": "دو همکار خانم ما اهل مجارستان‌اند.",
+     "en": "Our two female colleagues come from Hungary."
+    }
    ]
   }
  ]

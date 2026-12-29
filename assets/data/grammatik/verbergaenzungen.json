@@ -280,7 +280,12 @@
     "ex-nom-5",
     "ex-nom-6",
     "ex-nom-7",
-    "ex-nom-8"
+    "ex-nom-8",
+    "ex-nominativergaenzung-k1",
+    "ex-nominativergaenzung-k2",
+    "ex-nominativergaenzung-k3",
+    "ex-nominativergaenzung-k4",
+    "ex-nominativergaenzung-k5"
    ]
   },
   {
@@ -395,6 +400,69 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Wen? oder Was?",
+     "headingFA": "wen یا was؟",
+     "headingEN": "Wen? or was?",
+     "bodyDE": "Nach einer Person fragt man mit wen, nach einer Sache mit was. Im Nominativ heißt es wer und was.",
+     "teile": [
+      {
+       "fa": "با سؤال می‌توانی مفعول را پیدا کنی. برای آدم wen و برای چیز was می‌آید:",
+       "en": "A question helps you find the object. Use wen for a person and was for a thing:"
+      },
+      {
+       "de": "**Wen** besuchst du? – **Meinen Onkel**.",
+       "fa": "به دیدن چه کسی می‌روی؟ دایی‌ام.",
+       "en": "Who are you visiting? My uncle.",
+       "symbole": [
+        "Meinen Onkel=mAun"
+       ]
+      },
+      {
+       "de": "**Was** suchst du? – **Meinen Schlüssel**.",
+       "fa": "دنبال چه می‌گردی؟ کلیدم.",
+       "en": "What are you looking for? My key.",
+       "symbole": [
+        "Meinen Schlüssel=mAun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Das Objekt auf Position 1",
+     "headingFA": "مفعول در اول جمله",
+     "headingEN": "The object in position 1",
+     "bodyDE": "Auch das Objekt kann am Anfang stehen. Der Artikel den zeigt: Das ist das Objekt, nicht das Subjekt.",
+     "teile": [
+      {
+       "fa": "گاهی مفعول اول جمله می‌آید. فکر نکن هر چه اول است فاعل است؛ به آرتیکل نگاه کن:",
+       "en": "Sometimes the object comes first. Do not assume the first word is the subject; look at the article:"
+      },
+      {
+       "de": "**Den Kaffee** trinke ich später.",
+       "fa": "قهوه را بعداً می‌خورم.",
+       "en": "I will drink the coffee later.",
+       "symbole": [
+        "Den Kaffee=mAan"
+       ]
+      },
+      {
+       "de": "**Den Hund** beißt die Katze.",
+       "fa": "گربه سگ را گاز می‌گیرد.",
+       "en": "The cat bites the dog.",
+       "symbole": [
+        "Den Hund=mAan",
+        "die Katze=fNan"
+       ]
+      },
+      {
+       "fa": "آرتیکل den نشان می‌دهد که اینجا سگ مفعول است و گربه فاعل.",
+       "en": "The article den shows that here the dog is the object and the cat is the subject."
+      }
+     ]
     }
    ],
    "examples": [
@@ -452,7 +520,28 @@
      "symbole": [
       "Die Firma=fNan"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Den Salat mache ich, und du kochst die Nudeln.",
+     "meaningFA": "سالاد را من درست می‌کنم و تو ماکارونی را بپز.",
+     "meaningEN": "I'll make the salad and you cook the pasta.",
+     "symbole": [
+      "Den Salat=mAan"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Wir haben keinen Balkon, aber einen kleinen Garten.",
+     "meaningFA": "بالکن نداریم، ولی یک باغچه‌ی کوچک داریم.",
+     "meaningEN": "We don't have a balcony, but we have a small garden.",
+     "symbole": [
+      "keinen Balkon=mAun"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -573,7 +662,47 @@
     "ex-akk-7",
     "ex-akk-8",
     "ex-akk-9",
-    "ex-akk-10"
+    "ex-akk-10",
+    "ex-akkusativergaenzung-k1",
+    "ex-akkusativergaenzung-k2",
+    "ex-akkusativergaenzung-k3",
+    "ex-akkusativergaenzung-k4",
+    "ex-akkusativergaenzung-k5",
+    "ex-akkusativergaenzung-k6",
+    "ex-akkusativergaenzung-k7",
+    "ex-akkusativergaenzung-k8",
+    "ex-akkusativergaenzung-k9",
+    "ex-akkusativergaenzung-k10",
+    "ex-akkusativergaenzung-k11",
+    "ex-akkusativergaenzung-k12",
+    "ex-akkusativergaenzung-k13",
+    "ex-akkusativergaenzung-k14",
+    "ex-akkusativergaenzung-k15",
+    "ex-akkusativergaenzung-k16",
+    "ex-akkusativergaenzung-k17",
+    "ex-akkusativergaenzung-k18",
+    "ex-akkusativergaenzung-k19",
+    "ex-akkusativergaenzung-k20",
+    "ex-akkusativergaenzung-k21",
+    "ex-akkusativergaenzung-k22",
+    "ex-akkusativergaenzung-k23",
+    "ex-akkusativergaenzung-k24",
+    "ex-akkusativergaenzung-k25",
+    "ex-akkusativergaenzung-k26",
+    "ex-akkusativergaenzung-k27",
+    "ex-akkusativergaenzung-k28",
+    "ex-akkusativergaenzung-k29",
+    "ex-akkusativergaenzung-k30",
+    "ex-akkusativergaenzung-k31",
+    "ex-akkusativergaenzung-k32",
+    "ex-akkusativergaenzung-k33",
+    "ex-akkusativergaenzung-k34",
+    "ex-akkusativergaenzung-k35",
+    "ex-akkusativergaenzung-k36",
+    "ex-akkusativergaenzung-k37",
+    "ex-akkusativergaenzung-k38",
+    "ex-akkusativergaenzung-k39",
+    "ex-akkusativergaenzung-k40"
    ]
   },
   {
@@ -25944,6 +26073,1464 @@
      "de": "Ich habe Angst.",
      "fa": "می‌ترسم.",
      "en": "I am afraid."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k1",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Für die Reise: Ergänze den, die oder das.",
+   "promptFA": "برای سفر: den، die یا das را بگذار.",
+   "promptEN": "For the trip: fill in den, die or das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich brauche ___ Pass. (der Pass)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "die"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Ich brauche den Pass.",
+     "fa": "پاسپورت را لازم دارم.",
+     "en": "I need the passport."
+    }
+   ],
+   "symbole": [
+    "den Pass=mAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k2",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Für die Reise: Ergänze den, die oder das.",
+   "promptFA": "برای سفر: den، die یا das را بگذار.",
+   "promptEN": "For the trip: fill in den, die or das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nimmst du ___ Rucksack? (der Rucksack)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Nimmst du den Rucksack?",
+     "fa": "کوله را برمی‌داری؟",
+     "en": "Are you taking the backpack?"
+    }
+   ],
+   "symbole": [
+    "den Rucksack=mAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k3",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Für die Reise: Ergänze den, die oder das.",
+   "promptFA": "برای سفر: den، die یا das را بگذار.",
+   "promptEN": "For the trip: fill in den, die or das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vergiss ___ Zahnbürste nicht! (feminin)",
+    "correctAnswer": "die",
+    "alternatives": [
+     "den",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Vergiss die Zahnbürste nicht!",
+     "fa": "مسواک را فراموش نکن!",
+     "en": "Don't forget the toothbrush!"
+    }
+   ],
+   "symbole": [
+    "die Zahnbürste=fAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k4",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Für die Reise: Ergänze den, die oder das.",
+   "promptFA": "برای سفر: den، die یا das را بگذار.",
+   "promptEN": "For the trip: fill in den, die or das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich suche ___ Ladekabel. (neutral)",
+    "correctAnswer": "das",
+    "alternatives": [
+     "den",
+     "die"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Ich suche das Ladekabel.",
+     "fa": "دنبال کابل شارژ می‌گردم.",
+     "en": "I'm looking for the charging cable."
+    }
+   ],
+   "symbole": [
+    "das Ladekabel=nAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k5",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Für die Reise: Ergänze den, die oder das.",
+   "promptFA": "برای سفر: den، die یا das را بگذار.",
+   "promptEN": "For the trip: fill in den, die or das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du ___ Tickets? (Plural)",
+    "correctAnswer": "die",
+    "alternatives": [
+     "den",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Hast du die Tickets?",
+     "fa": "بلیت‌ها پیش توست؟",
+     "en": "Do you have the tickets?"
+    }
+   ],
+   "symbole": [
+    "die Tickets=pAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k6",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Einkaufen: Ergänze ein, eine oder einen.",
+   "promptFA": "خرید: ein، eine یا einen را بگذار.",
+   "promptEN": "Shopping: fill in ein, eine or einen.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich kaufe ___ Salat. (der Salat)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "eine"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Ich kaufe einen Salat.",
+     "fa": "یک کاهو می‌خرم.",
+     "en": "I'm buying a lettuce."
+    }
+   ],
+   "symbole": [
+    "einen Salat=mAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k7",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Einkaufen: Ergänze ein, eine oder einen.",
+   "promptFA": "خرید: ein، eine یا einen را بگذار.",
+   "promptEN": "Shopping: fill in ein, eine or einen.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir brauchen ___ Flasche Öl. (die Flasche)",
+    "correctAnswer": "eine",
+    "alternatives": [
+     "einen",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Wir brauchen eine Flasche Öl.",
+     "fa": "یک بطری روغن لازم داریم.",
+     "en": "We need a bottle of oil."
+    }
+   ],
+   "symbole": [
+    "eine Flasche=fAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k8",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Einkaufen: Ergänze ein, eine oder einen.",
+   "promptFA": "خرید: ein، eine یا einen را بگذار.",
+   "promptEN": "Shopping: fill in ein, eine or einen.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie nimmt ___ Kilo Äpfel. (das Kilo)",
+    "correctAnswer": "ein",
+    "alternatives": [
+     "einen",
+     "eine"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Sie nimmt ein Kilo Äpfel.",
+     "fa": "او یک کیلو سیب برمی‌دارد.",
+     "en": "She takes a kilo of apples."
+    }
+   ],
+   "symbole": [
+    "ein Kilo=nAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k9",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Einkaufen: Ergänze ein, eine oder einen.",
+   "promptFA": "خرید: ein، eine یا einen را بگذار.",
+   "promptEN": "Shopping: fill in ein, eine or einen.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Möchtest du ___ Joghurt? (der Joghurt)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "eine"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Möchtest du einen Joghurt?",
+     "fa": "یک ماست می‌خواهی؟",
+     "en": "Would you like a yoghurt?"
+    }
+   ],
+   "symbole": [
+    "einen Joghurt=mAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k10",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Was hat Pia, was hat sie nicht? Ergänze.",
+   "promptFA": "پیا چه دارد و چه ندارد؟ کامل کن.",
+   "promptEN": "What does Pia have, what doesn't she have? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Pia hat einen Tisch, aber ___ Stuhl.",
+    "correctAnswer": "keinen",
+    "alternatives": [
+     "kein",
+     "keine"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Pia hat einen Tisch, aber keinen Stuhl.",
+     "fa": "پیا یک میز دارد، ولی صندلی ندارد.",
+     "en": "Pia has a table but no chair."
+    }
+   ],
+   "symbole": [
+    "einen Tisch=mAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k11",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Was hat Pia, was hat sie nicht? Ergänze.",
+   "promptFA": "پیا چه دارد و چه ندارد؟ کامل کن.",
+   "promptEN": "What does Pia have, what doesn't she have? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Pia hat ein Bett, aber ___ Lampe.",
+    "correctAnswer": "keine",
+    "alternatives": [
+     "kein",
+     "keinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Pia hat ein Bett, aber keine Lampe.",
+     "fa": "پیا یک تخت دارد، ولی چراغ ندارد.",
+     "en": "Pia has a bed but no lamp."
+    }
+   ],
+   "symbole": [
+    "ein Bett=nAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k12",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Was hat Pia, was hat sie nicht? Ergänze.",
+   "promptFA": "پیا چه دارد و چه ندارد؟ کامل کن.",
+   "promptEN": "What does Pia have, what doesn't she have? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Pia hat eine Kamera, aber ___ Handy.",
+    "correctAnswer": "kein",
+    "alternatives": [
+     "keinen",
+     "keine"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Pia hat eine Kamera, aber kein Handy.",
+     "fa": "پیا یک دوربین دارد، ولی گوشی ندارد.",
+     "en": "Pia has a camera but no phone."
+    }
+   ],
+   "symbole": [
+    "eine Kamera=fAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k13",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Was hat Pia, was hat sie nicht? Ergänze.",
+   "promptFA": "پیا چه دارد و چه ندارد؟ کامل کن.",
+   "promptEN": "What does Pia have, what doesn't she have? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Pia hat kein Auto, aber ___ Roller.",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "keinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Pia hat kein Auto, aber einen Roller.",
+     "fa": "پیا ماشین ندارد، ولی یک اسکوتر دارد.",
+     "en": "Pia doesn't have a car, but she has a scooter."
+    }
+   ],
+   "symbole": [
+    "einen Roller=mAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k14",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Was hat Pia, was hat sie nicht? Ergänze.",
+   "promptFA": "پیا چه دارد و چه ندارد؟ کامل کن.",
+   "promptEN": "What does Pia have, what doesn't she have? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Pia hat keine Spülmaschine und auch ___ Kühlschrank.",
+    "correctAnswer": "keinen",
+    "alternatives": [
+     "kein",
+     "keine"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Pia hat keine Spülmaschine und auch keinen Kühlschrank.",
+     "fa": "پیا ماشین ظرف‌شویی ندارد و یخچال هم ندارد.",
+     "en": "Pia has no dishwasher and no fridge either."
+    }
+   ],
+   "symbole": [
+    "keinen Kühlschrank=mAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k15",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "wen oder was? Ergänze.",
+   "promptFA": "wen یا was؟ کامل کن.",
+   "promptEN": "wen or was? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ kochst du heute? – Eine Suppe.",
+    "correctAnswer": "Was",
+    "alternatives": [
+     "Wen",
+     "Wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: wen? Sache: was?",
+   "erklaerung": [
+    {
+     "fa": "برای آدم wen و برای چیز was می‌پرسیم.",
+     "en": "For a person ask wen, for a thing ask was."
+    },
+    {
+     "de": "Was kochst du heute? – Eine Suppe.",
+     "fa": "امروز چه می‌پزی؟ یک سوپ.",
+     "en": "What are you cooking today? A soup."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k16",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "wen oder was? Ergänze.",
+   "promptFA": "wen یا was؟ کامل کن.",
+   "promptEN": "wen or was? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ triffst du heute? – Meinen Cousin.",
+    "correctAnswer": "Wen",
+    "alternatives": [
+     "Was",
+     "Wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: wen? Sache: was?",
+   "erklaerung": [
+    {
+     "fa": "برای آدم wen و برای چیز was می‌پرسیم.",
+     "en": "For a person ask wen, for a thing ask was."
+    },
+    {
+     "de": "Wen triffst du heute? – Meinen Cousin.",
+     "fa": "امروز چه کسی را می‌بینی؟ پسرعمویم را.",
+     "en": "Who are you meeting today? My cousin."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k17",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "wen oder was? Ergänze.",
+   "promptFA": "wen یا was؟ کامل کن.",
+   "promptEN": "wen or was? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ hörst du gern? – Klassische Musik.",
+    "correctAnswer": "Was",
+    "alternatives": [
+     "Wen",
+     "Wem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: wen? Sache: was?",
+   "erklaerung": [
+    {
+     "fa": "برای آدم wen و برای چیز was می‌پرسیم.",
+     "en": "For a person ask wen, for a thing ask was."
+    },
+    {
+     "de": "Was hörst du gern? – Klassische Musik.",
+     "fa": "به چه چیزی دوست داری گوش بدهی؟ موسیقی کلاسیک.",
+     "en": "What do you like listening to? Classical music."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k18",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "wen oder was? Ergänze.",
+   "promptFA": "wen یا was؟ کامل کن.",
+   "promptEN": "wen or was? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ fragst du? – Die Verkäuferin.",
+    "correctAnswer": "Wen",
+    "alternatives": [
+     "Was",
+     "Wem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: wen? Sache: was?",
+   "erklaerung": [
+    {
+     "fa": "برای آدم wen و برای چیز was می‌پرسیم.",
+     "en": "For a person ask wen, for a thing ask was."
+    },
+    {
+     "de": "Wen fragst du? – Die Verkäuferin.",
+     "fa": "از چه کسی می‌پرسی؟ از خانم فروشنده.",
+     "en": "Who are you asking? The shop assistant."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k19",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Nominativ oder Akkusativ? Ergänze den Artikel.",
+   "promptFA": "Nominativ یا Akkusativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Nominative or accusative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Vogel frisst den Käse. (der Vogel)",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Den",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم فاعل است و کار را انجام می‌دهد، پس Nominativ.",
+     "en": "This noun is the subject and does the action, so nominative."
+    },
+    {
+     "de": "Der Vogel frisst den Käse.",
+     "fa": "پرنده پنیر را می‌خورد.",
+     "en": "The bird eats the cheese."
+    }
+   ],
+   "symbole": [
+    "den Käse=mAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k20",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Nominativ oder Akkusativ? Ergänze den Artikel.",
+   "promptFA": "Nominativ یا Akkusativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Nominative or accusative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Katze sieht ___ Vogel. (der Vogel)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Die Katze sieht den Vogel.",
+     "fa": "گربه پرنده را می‌بیند.",
+     "en": "The cat sees the bird."
+    }
+   ],
+   "symbole": [
+    "den Vogel=mAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k21",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Nominativ oder Akkusativ? Ergänze den Artikel.",
+   "promptFA": "Nominativ یا Akkusativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Nominative or accusative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Hund mag die Katze nicht. (der Hund)",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Den",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم فاعل است و کار را انجام می‌دهد، پس Nominativ.",
+     "en": "This noun is the subject and does the action, so nominative."
+    },
+    {
+     "de": "Der Hund mag die Katze nicht.",
+     "fa": "سگ گربه را دوست ندارد.",
+     "en": "The dog doesn't like the cat."
+    }
+   ],
+   "symbole": [
+    "die Katze=fAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k22",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Nominativ oder Akkusativ? Ergänze den Artikel.",
+   "promptFA": "Nominativ یا Akkusativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Nominative or accusative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Pferd frisst ___ Gras. (neutral)",
+    "correctAnswer": "das",
+    "alternatives": [
+     "den",
+     "die"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Das Pferd frisst das Gras.",
+     "fa": "اسب علف می‌خورد.",
+     "en": "The horse eats the grass."
+    }
+   ],
+   "symbole": [
+    "das Gras=nAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k23",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Nominativ oder Akkusativ? Ergänze den Artikel.",
+   "promptFA": "Nominativ یا Akkusativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Nominative or accusative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Bauer füttert ___ Hühner. (Plural)",
+    "correctAnswer": "die",
+    "alternatives": [
+     "den",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Der Bauer füttert die Hühner.",
+     "fa": "کشاورز به مرغ‌ها غذا می‌دهد.",
+     "en": "The farmer feeds the chickens."
+    }
+   ],
+   "symbole": [
+    "die Hühner=pAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k24",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Meine Oma liest den Brief.“ Was ist hier der Akkusativ?",
+   "promptFA": "اینجا کدام بخش Akkusativ است؟",
+   "promptEN": "Which part is in the accusative here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "den Brief",
+     "Meine Oma",
+     "liest"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Meine Oma liest den Brief.",
+     "fa": "مادربزرگم نامه را می‌خواند.",
+     "en": "My grandma is reading the letter."
+    }
+   ],
+   "symbole": [
+    "den Brief=mAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k25",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Den Kuchen backt meine Schwester.“ Was ist hier der Akkusativ?",
+   "promptFA": "اینجا کدام بخش Akkusativ است؟",
+   "promptEN": "Which part is in the accusative here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "meine Schwester",
+     "Den Kuchen",
+     "backt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das Objekt kann auch auf Position 1 stehen.",
+   "erklaerung": [
+    {
+     "fa": "مفعول می‌تواند اول جمله هم بیاید. شکل آرتیکل آن را نشان می‌دهد.",
+     "en": "The object can also come first. The form of the article shows it."
+    },
+    {
+     "de": "Den Kuchen backt meine Schwester.",
+     "fa": "کیک را خواهرم می‌پزد.",
+     "en": "My sister is baking the cake."
+    }
+   ],
+   "symbole": [
+    "Den Kuchen=mAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k26",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Das Essen bezahle ich.“ Was ist hier der Akkusativ?",
+   "promptFA": "اینجا کدام بخش Akkusativ است؟",
+   "promptEN": "Which part is in the accusative here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Essen",
+     "ich",
+     "bezahle"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das Objekt kann auch auf Position 1 stehen.",
+   "erklaerung": [
+    {
+     "fa": "مفعول می‌تواند اول جمله هم بیاید. شکل آرتیکل آن را نشان می‌دهد.",
+     "en": "The object can also come first. The form of the article shows it."
+    },
+    {
+     "de": "Das Essen bezahle ich.",
+     "fa": "پول غذا را من می‌دهم.",
+     "en": "I'm paying for the meal."
+    }
+   ],
+   "symbole": [
+    "Das Essen=nAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k27",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Unsere Nachbarn haben eine Tochter.“ Was ist hier der Akkusativ?",
+   "promptFA": "اینجا کدام بخش Akkusativ است؟",
+   "promptEN": "Which part is in the accusative here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Unsere Nachbarn",
+     "eine Tochter",
+     "haben"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Unsere Nachbarn haben eine Tochter.",
+     "fa": "همسایه‌هایمان یک دختر دارند.",
+     "en": "Our neighbours have a daughter."
+    }
+   ],
+   "symbole": [
+    "eine Tochter=fAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k28",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Der Mann braucht heute einen Arzt.“ Was ist hier der Akkusativ?",
+   "promptFA": "اینجا کدام بخش Akkusativ است؟",
+   "promptEN": "Which part is in the accusative here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "einen Arzt",
+     "Der Mann",
+     "heute"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Der Mann braucht heute einen Arzt.",
+     "fa": "آن مرد امروز دکتر لازم دارد.",
+     "en": "The man needs a doctor today."
+    }
+   ],
+   "symbole": [
+    "einen Arzt=mAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k29",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail über Haustiere: Ergänze den Artikel.",
+   "promptFA": "از یک ایمیل درباره‌ی حیوان‌های خانگی: آرتیکل را کامل کن.",
+   "promptEN": "From an e-mail about pets: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seit Montag habe ich ___ Hamster! (der Hamster)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "eine"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Seit Montag habe ich einen Hamster!",
+     "fa": "از دوشنبه یک همستر دارم!",
+     "en": "I've had a hamster since Monday!"
+    }
+   ],
+   "symbole": [
+    "einen Hamster=mAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k30",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail über Haustiere: Ergänze den Artikel.",
+   "promptFA": "از یک ایمیل درباره‌ی حیوان‌های خانگی: آرتیکل را کامل کن.",
+   "promptEN": "From an e-mail about pets: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Hamster heißt Krümel.",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Den",
+     "Einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم فاعل است و کار را انجام می‌دهد، پس Nominativ.",
+     "en": "This noun is the subject and does the action, so nominative."
+    },
+    {
+     "de": "Der Hamster heißt Krümel.",
+     "fa": "اسم همستر کرومل است.",
+     "en": "The hamster is called Krümel."
+    }
+   ],
+   "symbole": [
+    "Der Hamster=mNan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k31",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail über Haustiere: Ergänze den Artikel.",
+   "promptFA": "از یک ایمیل درباره‌ی حیوان‌های خانگی: آرتیکل را کامل کن.",
+   "promptEN": "From an e-mail about pets: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben auch ___ Schildkröte. (die Schildkröte)",
+    "correctAnswer": "eine",
+    "alternatives": [
+     "einen",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Wir haben auch eine Schildkröte.",
+     "fa": "یک لاک‌پشت هم داریم.",
+     "en": "We also have a tortoise."
+    }
+   ],
+   "symbole": [
+    "eine Schildkröte=fAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k32",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail über Haustiere: Ergänze den Artikel.",
+   "promptFA": "از یک ایمیل درباره‌ی حیوان‌های خانگی: آرتیکل را کامل کن.",
+   "promptEN": "From an e-mail about pets: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Schwester findet ___ Hamster langweilig.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Meine Schwester findet den Hamster langweilig.",
+     "fa": "به نظر خواهرم همستر حوصله‌سربر است.",
+     "en": "My sister finds the hamster boring."
+    }
+   ],
+   "symbole": [
+    "den Hamster=mAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k33",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail über Haustiere: Ergänze den Artikel.",
+   "promptFA": "از یک ایمیل درباره‌ی حیوان‌های خانگی: آرتیکل را کامل کن.",
+   "promptEN": "From an e-mail about pets: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Aber ___ Schildkröte frisst immer seinen Salat!",
+    "correctAnswer": "die",
+    "alternatives": [
+     "den",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم فاعل است و کار را انجام می‌دهد، پس Nominativ.",
+     "en": "This noun is the subject and does the action, so nominative."
+    },
+    {
+     "de": "Aber die Schildkröte frisst immer seinen Salat!",
+     "fa": "ولی لاک‌پشت همیشه کاهوی او را می‌خورد!",
+     "en": "But the tortoise always eats his lettuce!"
+    }
+   ],
+   "symbole": [
+    "die Schildkröte=fNan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k34",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail über Haustiere: Ergänze den Artikel.",
+   "promptFA": "از یک ایمیل درباره‌ی حیوان‌های خانگی: آرتیکل را کامل کن.",
+   "promptEN": "From an e-mail about pets: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wann besuchst du mich und ___ Hamster?",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Wann besuchst du mich und den Hamster?",
+     "fa": "کی به دیدن من و همستر می‌آیی؟",
+     "en": "When will you visit me and the hamster?"
+    }
+   ],
+   "symbole": [
+    "den Hamster=mAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k35",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "matching",
+   "promptDE": "Welches Verb passt? Verbinde.",
+   "promptFA": "کدام فعل می‌خورد؟ وصل کن.",
+   "promptEN": "Which verb fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "einen Film",
+      "right": "sehen"
+     },
+     {
+      "left": "einen Tee",
+      "right": "trinken"
+     },
+     {
+      "left": "ein Buch",
+      "right": "lesen"
+     },
+     {
+      "left": "ein Lied",
+      "right": "hören"
+     },
+     {
+      "left": "eine Pizza",
+      "right": "essen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k36",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "matching",
+   "promptDE": "Verbinde Nominativ und Akkusativ.",
+   "promptFA": "Nominativ را به Akkusativ وصل کن.",
+   "promptEN": "Match nominative and accusative.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Schlüssel",
+      "right": "den Schlüssel"
+     },
+     {
+      "left": "ein Schlüssel",
+      "right": "einen Schlüssel"
+     },
+     {
+      "left": "kein Schlüssel",
+      "right": "keinen Schlüssel"
+     },
+     {
+      "left": "die Zeitung",
+      "right": "die Zeitung"
+     },
+     {
+      "left": "das Heft",
+      "right": "das Heft"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k37",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Wagen",
+     "brauche",
+     "Ich",
+     "heute",
+     "den"
+    ],
+    "correctSentence": "Ich brauche heute den Wagen."
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Ich brauche heute den Wagen.",
+     "fa": "امروز ماشین را لازم دارم.",
+     "en": "I need the car today."
+    }
+   ],
+   "symbole": [
+    "den Wagen=mAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k38",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Meine",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Meine",
+   "promptEN": "Put the words in order. Start with: Meine",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "kaufen",
+     "Freunde",
+     "Meine",
+     "Haus",
+     "ein"
+    ],
+    "correctSentence": "Meine Freunde kaufen ein Haus."
+   },
+   "explanationAfterAnswerDE": "feminin, neutral und Plural: wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث، خنثی یا جمع است، پس آرتیکلش مثل Nominativ می‌ماند.",
+     "en": "This noun is feminine, neuter or plural, so the article stays as in the nominative."
+    },
+    {
+     "de": "Meine Freunde kaufen ein Haus.",
+     "fa": "دوستانم یک خانه می‌خرند.",
+     "en": "My friends are buying a house."
+    }
+   ],
+   "symbole": [
+    "ein Haus=nAun"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k39",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Den",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Den",
+   "promptEN": "Put the words in order. Start with: Den",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Den",
+     "schon",
+     "kenne",
+     "ich",
+     "Film"
+    ],
+    "correctSentence": "Den Film kenne ich schon."
+   },
+   "explanationAfterAnswerDE": "Das Objekt kann auch auf Position 1 stehen.",
+   "erklaerung": [
+    {
+     "fa": "مفعول می‌تواند اول جمله هم بیاید. شکل آرتیکل آن را نشان می‌دهد.",
+     "en": "The object can also come first. The form of the article shows it."
+    },
+    {
+     "de": "Den Film kenne ich schon.",
+     "fa": "این فیلم را دیده‌ام.",
+     "en": "I already know that film."
+    }
+   ],
+   "symbole": [
+    "Den Film=mAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativergaenzung-k40",
+   "lessonSlug": "akkusativergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich liebe meinen Mann.",
+     "Ich liebe mein Mann.",
+     "Ich liebe meiner Mann."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "maskulin: den, einen, keinen, meinen.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر و مفعول است، پس آرتیکل -en می‌گیرد.",
+     "en": "This noun is masculine and an object, so the article ends in -en."
+    },
+    {
+     "de": "Ich liebe meinen Mann.",
+     "fa": "شوهرم را دوست دارم.",
+     "en": "I love my husband."
+    }
+   ],
+   "symbole": [
+    "meinen Mann=mAun"
+   ]
+  },
+  {
+   "id": "ex-nominativergaenzung-k1",
+   "lessonSlug": "nominativergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Morgens backt der Bäcker frisches Brot.“ Wer oder was ist das Subjekt?",
+   "promptFA": "فاعل جمله کدام است؟",
+   "promptEN": "Who or what is the subject?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "frisches Brot",
+     "der Bäcker",
+     "Morgens"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ und passt zum Verb.",
+   "erklaerung": [
+    {
+     "fa": "فاعل در Nominativ است و شکل فعل با آن جور می‌شود.",
+     "en": "The subject is in the nominative and matches the verb form."
+    },
+    {
+     "de": "Morgens backt der Bäcker frisches Brot.",
+     "fa": "نانوا صبح‌ها نان تازه می‌پزد.",
+     "en": "In the morning the baker bakes fresh bread."
+    }
+   ],
+   "symbole": [
+    "der Bäcker=mNan"
+   ]
+  },
+  {
+   "id": "ex-nominativergaenzung-k2",
+   "lessonSlug": "nominativergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Den Rasen mäht mein Nachbar.“ Wer oder was ist das Subjekt?",
+   "promptFA": "فاعل جمله کدام است؟",
+   "promptEN": "Who or what is the subject?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Den Rasen",
+     "mein Nachbar",
+     "mäht"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ und passt zum Verb.",
+   "erklaerung": [
+    {
+     "fa": "فاعل در Nominativ است و شکل فعل با آن جور می‌شود.",
+     "en": "The subject is in the nominative and matches the verb form."
+    },
+    {
+     "de": "Den Rasen mäht mein Nachbar.",
+     "fa": "چمن را همسایه‌ام می‌زند.",
+     "en": "My neighbour mows the lawn."
+    }
+   ],
+   "symbole": [
+    "mein Nachbar=mNun"
+   ]
+  },
+  {
+   "id": "ex-nominativergaenzung-k3",
+   "lessonSlug": "nominativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Nominativ.",
+   "promptFA": "آرتیکل را در Nominativ کامل کن.",
+   "promptEN": "Fill in the article in the nominative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute kocht ___ Vater. (maskulin)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "den",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ und passt zum Verb.",
+   "erklaerung": [
+    {
+     "fa": "فاعل در Nominativ است و شکل فعل با آن جور می‌شود.",
+     "en": "The subject is in the nominative and matches the verb form."
+    },
+    {
+     "de": "Heute kocht der Vater.",
+     "fa": "امروز پدر آشپزی می‌کند.",
+     "en": "Today the father is cooking."
+    }
+   ],
+   "symbole": [
+    "der Vater=mNan"
+   ]
+  },
+  {
+   "id": "ex-nominativergaenzung-k4",
+   "lessonSlug": "nominativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Nominativ.",
+   "promptFA": "آرتیکل را در Nominativ کامل کن.",
+   "promptEN": "Fill in the article in the nominative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hier wohnt ___ Student aus Peru. (der Student)",
+    "correctAnswer": "ein",
+    "alternatives": [
+     "einen",
+     "eine"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ und passt zum Verb.",
+   "erklaerung": [
+    {
+     "fa": "فاعل در Nominativ است و شکل فعل با آن جور می‌شود.",
+     "en": "The subject is in the nominative and matches the verb form."
+    },
+    {
+     "de": "Hier wohnt ein Student aus Peru.",
+     "fa": "اینجا یک دانشجوی پرویی زندگی می‌کند.",
+     "en": "A student from Peru lives here."
+    }
+   ],
+   "symbole": [
+    "ein Student=mNun"
+   ]
+  },
+  {
+   "id": "ex-nominativergaenzung-k5",
+   "lessonSlug": "nominativergaenzung",
+   "type": "matching",
+   "promptDE": "wer oder was? Verbinde.",
+   "promptFA": "wer یا was؟ وصل کن.",
+   "promptEN": "wer or was? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Der Arzt kommt.",
+      "right": "wer?"
+     },
+     {
+      "left": "Der Bus kommt.",
+      "right": "was?"
+     },
+     {
+      "left": "Meine Oma schläft.",
+      "right": "wer?"
+     },
+     {
+      "left": "Das Radio ist laut.",
+      "right": "was?"
+     },
+     {
+      "left": "Unser Lehrer lacht.",
+      "right": "wer?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: wer? Sache: was?",
+   "erklaerung": [
+    {
+     "fa": "برای آدم wer و برای چیز was می‌پرسیم.",
+     "en": "For a person ask wer, for a thing ask was."
     }
    ]
   }

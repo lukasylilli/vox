@@ -1516,7 +1516,18 @@
     "ex-neg-5",
     "ex-neg-6",
     "ex-neg-7",
-    "ex-neg-8"
+    "ex-neg-8",
+    "ex-negation-verneinung-k1",
+    "ex-negation-verneinung-k2",
+    "ex-negation-verneinung-k3",
+    "ex-negation-verneinung-k4",
+    "ex-negation-verneinung-k5",
+    "ex-negation-verneinung-k6",
+    "ex-negation-verneinung-k7",
+    "ex-negation-verneinung-k8",
+    "ex-negation-verneinung-k9",
+    "ex-negation-verneinung-k10",
+    "ex-negation-verneinung-k11"
    ]
   },
   {
@@ -1663,6 +1674,29 @@
        "en": "This isn't tea but coffee."
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Mit und ohne",
+     "headingFA": "با و بدون",
+     "headingEN": "With and without",
+     "bodyDE": "Das Gegenteil von mit ist ohne. Nach ohne steht der Akkusativ und meistens kein Artikel.",
+     "teile": [
+      {
+       "fa": "برعکس mit کلمه‌ی ohne است، نه nicht mit. بعد از ohne معمولاً آرتیکل نمی‌آید:",
+       "en": "The opposite of mit is ohne. After ohne there is usually no article:"
+      },
+      {
+       "de": "Ich trinke Tee **mit** Milch.",
+       "fa": "چای را با شیر می‌خورم.",
+       "en": "I drink tea with milk."
+      },
+      {
+       "de": "Ich trinke Tee **ohne** Milch.",
+       "fa": "چای را بدون شیر می‌خورم.",
+       "en": "I drink tea without milk."
+      }
+     ]
     }
    ],
    "examples": [
@@ -1701,7 +1735,22 @@
      "german": "Sie ist nicht meine Schwester, sondern meine Cousine.",
      "meaningFA": "او خواهرم نیست، دخترعمویم است.",
      "meaningEN": "She isn't my sister but my cousin."
+    },
+    {
+     "id": "ex-7",
+     "german": "Ohne Brille kann ich die Speisekarte nicht lesen.",
+     "meaningFA": "بدون عینک نمی‌توانم منو را بخوانم.",
+     "meaningEN": "I can't read the menu without glasses."
+    },
+    {
+     "id": "ex-8",
+     "german": "Ich war noch nie in der Schweiz.",
+     "meaningFA": "هنوز هیچ‌وقت در سوئیس نبوده‌ام.",
+     "meaningEN": "I have never been to Switzerland."
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -1771,7 +1820,15 @@
     "ex-negation-genauer-5",
     "ex-negation-genauer-6",
     "ex-negation-genauer-7",
-    "ex-negation-genauer-8"
+    "ex-negation-genauer-8",
+    "ex-negation-genauer-k1",
+    "ex-negation-genauer-k2",
+    "ex-negation-genauer-k3",
+    "ex-negation-genauer-k4",
+    "ex-negation-genauer-k5",
+    "ex-negation-genauer-k6",
+    "ex-negation-genauer-k7",
+    "ex-negation-genauer-k8"
    ]
   },
   {
@@ -5276,6 +5333,574 @@
      "de": "Ist der Laden heute nicht offen? – Doch, bis achtzehn Uhr.",
      "fa": "مغازه امروز باز نیست؟ چرا، تا ساعت هجده.",
      "en": "Isn't the shop open today? Yes, it is, until six."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-verneinung-k1",
+   "lessonSlug": "negation-verneinung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich wohne in Innsbruck.",
+    "instructionDE": "Mach den Satz negativ. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence negative. Write the whole sentence.",
+    "correctAnswer": "Ich wohne nicht in Innsbruck."
+   },
+   "explanationAfterAnswerDE": "Verb, Adjektiv, Ort und Nomen mit der oder mein: nicht.",
+   "erklaerung": [
+    {
+     "fa": "فعل، صفت، مکان و اسمی که der یا mein دارد با nicht منفی می‌شود.",
+     "en": "Verbs, adjectives, places and nouns with der or mein are negated with nicht."
+    },
+    {
+     "de": "Ich wohne nicht in Innsbruck.",
+     "fa": "من در اینسبروک زندگی نمی‌کنم.",
+     "en": "I don't live in Innsbruck."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-verneinung-k2",
+   "lessonSlug": "negation-verneinung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben Durst.",
+    "instructionDE": "Mach den Satz negativ. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence negative. Write the whole sentence.",
+    "correctAnswer": "Wir haben keinen Durst."
+   },
+   "explanationAfterAnswerDE": "Nomen mit ein oder ohne Artikel: kein.",
+   "erklaerung": [
+    {
+     "fa": "این اسم آرتیکل ein دارد یا بدون آرتیکل است، پس kein.",
+     "en": "This noun has ein or no article, so kein."
+    },
+    {
+     "de": "Wir haben keinen Durst.",
+     "fa": "ما تشنه نیستیم.",
+     "en": "We are not thirsty."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-verneinung-k3",
+   "lessonSlug": "negation-verneinung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist mein Mantel.",
+    "instructionDE": "Mach den Satz negativ. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence negative. Write the whole sentence.",
+    "correctAnswer": "Das ist nicht mein Mantel."
+   },
+   "explanationAfterAnswerDE": "Verb, Adjektiv, Ort und Nomen mit der oder mein: nicht.",
+   "erklaerung": [
+    {
+     "fa": "فعل، صفت، مکان و اسمی که der یا mein دارد با nicht منفی می‌شود.",
+     "en": "Verbs, adjectives, places and nouns with der or mein are negated with nicht."
+    },
+    {
+     "de": "Das ist nicht mein Mantel.",
+     "fa": "این پالتوی من نیست.",
+     "en": "That is not my coat."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-verneinung-k4",
+   "lessonSlug": "negation-verneinung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er isst Fleisch.",
+    "instructionDE": "Mach den Satz negativ. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence negative. Write the whole sentence.",
+    "correctAnswer": "Er isst kein Fleisch."
+   },
+   "explanationAfterAnswerDE": "Nomen mit ein oder ohne Artikel: kein.",
+   "erklaerung": [
+    {
+     "fa": "این اسم آرتیکل ein دارد یا بدون آرتیکل است، پس kein.",
+     "en": "This noun has ein or no article, so kein."
+    },
+    {
+     "de": "Er isst kein Fleisch.",
+     "fa": "او گوشت نمی‌خورد.",
+     "en": "He doesn't eat meat."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-verneinung-k5",
+   "lessonSlug": "negation-verneinung",
+   "type": "matching",
+   "promptDE": "Was passt? Verbinde.",
+   "promptFA": "چه چیزی می‌خورد؟ وصل کن.",
+   "promptEN": "What fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wir haben … Lust.",
+      "right": "keine"
+     },
+     {
+      "left": "Sie hat … Bruder.",
+      "right": "keinen"
+     },
+     {
+      "left": "Er kann heute … kommen.",
+      "right": "nicht"
+     },
+     {
+      "left": "Das ist … Problem.",
+      "right": "kein"
+     },
+     {
+      "left": "Ich mag diese Farbe … .",
+      "right": "nicht"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Nomen mit ein oder ohne Artikel: kein.",
+   "erklaerung": [
+    {
+     "fa": "این اسم آرتیکل ein دارد یا بدون آرتیکل است، پس kein.",
+     "en": "This noun has ein or no article, so kein."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-verneinung-k6",
+   "lessonSlug": "negation-verneinung",
+   "type": "fillBlank",
+   "promptDE": "Keine Zeit für die Pause: Ergänze.",
+   "promptFA": "وقتی برای استراحت نیست: کامل کن.",
+   "promptEN": "No time for a break: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich kann heute ___ mitkommen, ich habe viel Arbeit.",
+    "correctAnswer": "nicht",
+    "alternatives": [
+     "kein",
+     "keine"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb, Adjektiv, Ort und Nomen mit der oder mein: nicht.",
+   "erklaerung": [
+    {
+     "fa": "فعل، صفت، مکان و اسمی که der یا mein دارد با nicht منفی می‌شود.",
+     "en": "Verbs, adjectives, places and nouns with der or mein are negated with nicht."
+    },
+    {
+     "de": "Ich kann heute nicht mitkommen, ich habe viel Arbeit.",
+     "fa": "امروز نمی‌توانم بیایم، کار زیاد دارم.",
+     "en": "I can't come along today; I have a lot of work."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-verneinung-k7",
+   "lessonSlug": "negation-verneinung",
+   "type": "fillBlank",
+   "promptDE": "Keine Zeit für die Pause: Ergänze.",
+   "promptFA": "وقتی برای استراحت نیست: کامل کن.",
+   "promptEN": "No time for a break: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich mache heute ___ Pause.",
+    "correctAnswer": "keine",
+    "alternatives": [
+     "nicht",
+     "kein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nomen mit ein oder ohne Artikel: kein.",
+   "erklaerung": [
+    {
+     "fa": "این اسم آرتیکل ein دارد یا بدون آرتیکل است، پس kein.",
+     "en": "This noun has ein or no article, so kein."
+    },
+    {
+     "de": "Ich mache heute keine Pause.",
+     "fa": "امروز استراحت نمی‌کنم.",
+     "en": "I'm not taking a break today."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-verneinung-k8",
+   "lessonSlug": "negation-verneinung",
+   "type": "fillBlank",
+   "promptDE": "Keine Zeit für die Pause: Ergänze.",
+   "promptFA": "وقتی برای استراحت نیست: کامل کن.",
+   "promptEN": "No time for a break: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich esse mittags ___ Schokolade.",
+    "correctAnswer": "keine",
+    "alternatives": [
+     "nicht",
+     "keinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nomen mit ein oder ohne Artikel: kein.",
+   "erklaerung": [
+    {
+     "fa": "این اسم آرتیکل ein دارد یا بدون آرتیکل است، پس kein.",
+     "en": "This noun has ein or no article, so kein."
+    },
+    {
+     "de": "Ich esse mittags keine Schokolade.",
+     "fa": "ظهرها شکلات نمی‌خورم.",
+     "en": "I don't eat chocolate at lunchtime."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-verneinung-k9",
+   "lessonSlug": "negation-verneinung",
+   "type": "fillBlank",
+   "promptDE": "Keine Zeit für die Pause: Ergänze.",
+   "promptFA": "وقتی برای استراحت نیست: کامل کن.",
+   "promptEN": "No time for a break: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Essen hier schmeckt mir ___.",
+    "correctAnswer": "nicht",
+    "alternatives": [
+     "kein",
+     "nichts"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb, Adjektiv, Ort und Nomen mit der oder mein: nicht.",
+   "erklaerung": [
+    {
+     "fa": "فعل، صفت، مکان و اسمی که der یا mein دارد با nicht منفی می‌شود.",
+     "en": "Verbs, adjectives, places and nouns with der or mein are negated with nicht."
+    },
+    {
+     "de": "Das Essen hier schmeckt mir nicht.",
+     "fa": "غذای اینجا به دهانم خوش نمی‌آید.",
+     "en": "I don't like the food here."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-verneinung-k10",
+   "lessonSlug": "negation-verneinung",
+   "type": "fillBlank",
+   "promptDE": "Keine Zeit für die Pause: Ergänze.",
+   "promptFA": "وقتی برای استراحت نیست: کامل کن.",
+   "promptEN": "No time for a break: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr Lang arbeitet ___ in unserer Firma.",
+    "correctAnswer": "nicht",
+    "alternatives": [
+     "kein",
+     "nichts"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb, Adjektiv, Ort und Nomen mit der oder mein: nicht.",
+   "erklaerung": [
+    {
+     "fa": "فعل، صفت، مکان و اسمی که der یا mein دارد با nicht منفی می‌شود.",
+     "en": "Verbs, adjectives, places and nouns with der or mein are negated with nicht."
+    },
+    {
+     "de": "Herr Lang arbeitet nicht in unserer Firma.",
+     "fa": "آقای لانگ در شرکت ما کار نمی‌کند.",
+     "en": "Mr Lang doesn't work at our company."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-verneinung-k11",
+   "lessonSlug": "negation-verneinung",
+   "type": "fillBlank",
+   "promptDE": "Keine Zeit für die Pause: Ergänze.",
+   "promptFA": "وقتی برای استراحت نیست: کامل کن.",
+   "promptEN": "No time for a break: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du musst ___ Angst haben.",
+    "correctAnswer": "keine",
+    "alternatives": [
+     "nicht",
+     "keinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nomen mit ein oder ohne Artikel: kein.",
+   "erklaerung": [
+    {
+     "fa": "این اسم آرتیکل ein دارد یا بدون آرتیکل است، پس kein.",
+     "en": "This noun has ein or no article, so kein."
+    },
+    {
+     "de": "Du musst keine Angst haben.",
+     "fa": "لازم نیست بترسی.",
+     "en": "You don't have to be afraid."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-k1",
+   "lessonSlug": "negation-genauer",
+   "type": "matching",
+   "promptDE": "Verbinde die Gegenteile.",
+   "promptFA": "متضادها را به هم وصل کن.",
+   "promptEN": "Match the opposites.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "immer",
+      "right": "nie"
+     },
+     {
+      "left": "alle",
+      "right": "niemand"
+     },
+     {
+      "left": "alles",
+      "right": "nichts"
+     },
+     {
+      "left": "mit",
+      "right": "ohne"
+     },
+     {
+      "left": "schon",
+      "right": "noch nicht"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "immer/nie, alle/niemand, alles/nichts, mit/ohne, schon/noch nicht, noch/nicht mehr.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها جفت‌جفت می‌آیند. آن‌ها را با هم یاد بگیر.",
+     "en": "These words come in pairs. Learn them together."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-k2",
+   "lessonSlug": "negation-genauer",
+   "type": "fillBlank",
+   "promptDE": "Frau Ja und Herr Nein: Ergänze die Antwort.",
+   "promptFA": "خانم بله و آقای نه: جواب را کامل کن.",
+   "promptEN": "Ms Yes and Mr No: fill in the answer.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin immer pünktlich. – Ich bin ___ pünktlich.",
+    "correctAnswer": "nie",
+    "alternatives": [
+     "niemand",
+     "nichts"
+    ]
+   },
+   "explanationAfterAnswerDE": "immer/nie, alle/niemand, alles/nichts, mit/ohne, schon/noch nicht, noch/nicht mehr.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها جفت‌جفت می‌آیند. آن‌ها را با هم یاد بگیر.",
+     "en": "These words come in pairs. Learn them together."
+    },
+    {
+     "de": "Ich bin immer pünktlich. – Ich bin nie pünktlich.",
+     "fa": "من همیشه سر وقت می‌آیم. من هیچ‌وقت سر وقت نمی‌آیم.",
+     "en": "I'm always on time. I'm never on time."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-k3",
+   "lessonSlug": "negation-genauer",
+   "type": "fillBlank",
+   "promptDE": "Frau Ja und Herr Nein: Ergänze die Antwort.",
+   "promptFA": "خانم بله و آقای نه: جواب را کامل کن.",
+   "promptEN": "Ms Yes and Mr No: fill in the answer.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich mag alle hier. – Ich mag hier ___.",
+    "correctAnswer": "niemanden",
+    "alternatives": [
+     "nichts",
+     "nie"
+    ]
+   },
+   "explanationAfterAnswerDE": "immer/nie, alle/niemand, alles/nichts, mit/ohne, schon/noch nicht, noch/nicht mehr.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها جفت‌جفت می‌آیند. آن‌ها را با هم یاد بگیر.",
+     "en": "These words come in pairs. Learn them together."
+    },
+    {
+     "de": "Ich mag alle hier. – Ich mag hier niemanden.",
+     "fa": "من همه را اینجا دوست دارم. من اینجا هیچ‌کس را دوست ندارم.",
+     "en": "I like everyone here. I don't like anyone here."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-k4",
+   "lessonSlug": "negation-genauer",
+   "type": "fillBlank",
+   "promptDE": "Frau Ja und Herr Nein: Ergänze die Antwort.",
+   "promptFA": "خانم بله و آقای نه: جواب را کامل کن.",
+   "promptEN": "Ms Yes and Mr No: fill in the answer.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich esse alles. – Ich esse ___.",
+    "correctAnswer": "nichts",
+    "alternatives": [
+     "nie",
+     "niemand"
+    ]
+   },
+   "explanationAfterAnswerDE": "immer/nie, alle/niemand, alles/nichts, mit/ohne, schon/noch nicht, noch/nicht mehr.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها جفت‌جفت می‌آیند. آن‌ها را با هم یاد بگیر.",
+     "en": "These words come in pairs. Learn them together."
+    },
+    {
+     "de": "Ich esse alles. – Ich esse nichts.",
+     "fa": "من همه‌چیز می‌خورم. من هیچ‌چیز نمی‌خورم.",
+     "en": "I eat everything. I don't eat anything."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-k5",
+   "lessonSlug": "negation-genauer",
+   "type": "fillBlank",
+   "promptDE": "Frau Ja und Herr Nein: Ergänze die Antwort.",
+   "promptFA": "خانم بله و آقای نه: جواب را کامل کن.",
+   "promptEN": "Ms Yes and Mr No: fill in the answer.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich war schon oft in Rom. – Ich war noch ___ in Rom.",
+    "correctAnswer": "nie",
+    "alternatives": [
+     "nichts",
+     "kein"
+    ]
+   },
+   "explanationAfterAnswerDE": "immer/nie, alle/niemand, alles/nichts, mit/ohne, schon/noch nicht, noch/nicht mehr.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها جفت‌جفت می‌آیند. آن‌ها را با هم یاد بگیر.",
+     "en": "These words come in pairs. Learn them together."
+    },
+    {
+     "de": "Ich war schon oft in Rom. – Ich war noch nie in Rom.",
+     "fa": "من زیاد در رم بوده‌ام. من هنوز هیچ‌وقت در رم نبوده‌ام.",
+     "en": "I've often been to Rome. I've never been to Rome."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-k6",
+   "lessonSlug": "negation-genauer",
+   "type": "fillBlank",
+   "promptDE": "Frau Ja und Herr Nein: Ergänze die Antwort.",
+   "promptFA": "خانم بله و آقای نه: جواب را کامل کن.",
+   "promptEN": "Ms Yes and Mr No: fill in the answer.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe noch Hoffnung. – Ich habe keine Hoffnung ___.",
+    "correctAnswer": "mehr",
+    "alternatives": [
+     "noch",
+     "schon"
+    ]
+   },
+   "explanationAfterAnswerDE": "immer/nie, alle/niemand, alles/nichts, mit/ohne, schon/noch nicht, noch/nicht mehr.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها جفت‌جفت می‌آیند. آن‌ها را با هم یاد بگیر.",
+     "en": "These words come in pairs. Learn them together."
+    },
+    {
+     "de": "Ich habe noch Hoffnung. – Ich habe keine Hoffnung mehr.",
+     "fa": "من هنوز امید دارم. من دیگر امید ندارم.",
+     "en": "I still have hope. I don't have any hope left."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-k7",
+   "lessonSlug": "negation-genauer",
+   "type": "fillBlank",
+   "promptDE": "Frau Ja und Herr Nein: Ergänze die Antwort.",
+   "promptFA": "خانم بله و آقای نه: جواب را کامل کن.",
+   "promptEN": "Ms Yes and Mr No: fill in the answer.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich trinke Kaffee mit Zucker. – Ich trinke Kaffee ___ Zucker.",
+    "correctAnswer": "ohne",
+    "alternatives": [
+     "nicht",
+     "kein"
+    ]
+   },
+   "explanationAfterAnswerDE": "immer/nie, alle/niemand, alles/nichts, mit/ohne, schon/noch nicht, noch/nicht mehr.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها جفت‌جفت می‌آیند. آن‌ها را با هم یاد بگیر.",
+     "en": "These words come in pairs. Learn them together."
+    },
+    {
+     "de": "Ich trinke Kaffee mit Zucker. – Ich trinke Kaffee ohne Zucker.",
+     "fa": "من قهوه را با شکر می‌خورم. من قهوه را بدون شکر می‌خورم.",
+     "en": "I take my coffee with sugar. I take my coffee without sugar."
+    }
+   ]
+  },
+  {
+   "id": "ex-negation-genauer-k8",
+   "lessonSlug": "negation-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie arbeitet noch hier.",
+    "instructionDE": "Mach den Satz negativ mit „nicht mehr“. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با nicht mehr منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Make the sentence negative with \"nicht mehr\". Write the whole sentence.",
+    "correctAnswer": "Sie arbeitet nicht mehr hier."
+   },
+   "explanationAfterAnswerDE": "immer/nie, alle/niemand, alles/nichts, mit/ohne, schon/noch nicht, noch/nicht mehr.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها جفت‌جفت می‌آیند. آن‌ها را با هم یاد بگیر.",
+     "en": "These words come in pairs. Learn them together."
+    },
+    {
+     "de": "Sie arbeitet nicht mehr hier.",
+     "fa": "او دیگر اینجا کار نمی‌کند.",
+     "en": "She doesn't work here any more."
     }
    ]
   }
