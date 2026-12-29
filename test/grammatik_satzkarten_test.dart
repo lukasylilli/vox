@@ -270,7 +270,7 @@ void main() {
         await tester.pump();
         expect(tester.takeException(), isNull, reason: ort);
         expect(find.byType(SatzKarte),
-            findsNWidgets(teile.where((t) => t.istSatz || t.istListe).length),
+            findsNWidgets(teile.where((t) => t.istKarte).length),
             reason: ort);
       }
       // Erklärungen der Übungen und Hinweise der Beispiele.

@@ -20,6 +20,7 @@ import '../../../core/widgets/deutsch_text.dart';
 import '../../../core/widgets/klick_wort_text.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../models/grammatik_lektion.dart';
+import 'lage_bild.dart';
 import 'satz_symbole.dart';
 
 class ErklaerungTeile extends StatelessWidget {
@@ -43,7 +44,7 @@ class ErklaerungTeile extends StatelessWidget {
                 padding: const EdgeInsets.only(top: 6),
                 child: WortZeile(a),
               )
-          else if (t.istSatz || t.istListe)
+          else if (t.istKarte)
             SatzKarte(t)
           else
             Padding(
@@ -66,7 +67,6 @@ class SatzKarte extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final cs = theme.colorScheme;
-    final bedeutung = AppL10n.meaning(context, fa: satz.fa, en: satz.en);
     return Container(
       width: double.infinity,
       margin: const EdgeInsets.symmetric(vertical: 6),
@@ -77,27 +77,44 @@ class SatzKarte extends StatelessWidget {
         borderRadius: BorderRadius.circular(AppSizes.radiusSm),
         border: Border.all(color: cs.outlineVariant),
       ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          if (satz.istSatz) _deutsch(theme, cs),
-          if (bedeutung.isNotEmpty)
-            SizedBox(
-              width: double.infinity,
-              child: Text(
-                deutschImText(bedeutung),
-                style: theme.textTheme.bodyMedium
-                    ?.copyWith(color: cs.onSurfaceVariant, height: 1.6),
-              ),
+      child: satz.bild.isEmpty
+          ? _inhalt(context)
+          // Zeichnung immer links, wie der deutsche Satz.
+          : Row(
+              textDirection: TextDirection.ltr,
+              children: [
+                LageBild(satz.bild),
+                const SizedBox(width: AppSizes.sm),
+                Expanded(child: _inhalt(context)),
+              ],
             ),
-          SatzSymbole(satz.symbole),
-          for (final (i, a) in satz.analyse.indexed)
-            Padding(
-              padding: EdgeInsets.only(top: i == 0 && satz.istListe ? 0 : 6),
-              child: WortZeile(a),
+    );
+  }
+
+  Widget _inhalt(BuildContext context) {
+    final theme = Theme.of(context);
+    final cs = theme.colorScheme;
+    final bedeutung = AppL10n.meaning(context, fa: satz.fa, en: satz.en);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        if (satz.istSatz) _deutsch(theme, cs),
+        if (bedeutung.isNotEmpty)
+          SizedBox(
+            width: double.infinity,
+            child: Text(
+              deutschImText(bedeutung),
+              style: theme.textTheme.bodyMedium
+                  ?.copyWith(color: cs.onSurfaceVariant, height: 1.6),
             ),
-        ],
-      ),
+          ),
+        SatzSymbole(satz.symbole),
+        for (final (i, a) in satz.analyse.indexed)
+          Padding(
+            padding: EdgeInsets.only(top: i == 0 && satz.istListe ? 0 : 6),
+            child: WortZeile(a),
+          ),
+      ],
     );
   }
 

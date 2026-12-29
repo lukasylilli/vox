@@ -952,6 +952,9 @@ controllers/ + models/                 — controller، فیلتر، VerbPraep m
 گرامر یک دک = فهرست درس‌های آن از کاتالوگ (`decks`)، هر سطح یک فصل؛ لمس ⇒ همان صفحه‌ی درس بخش Grammatik (`?von=deck`: بدون تمرین). متن بالای صفحه: `einleitung` در `decks` کاتالوگ (REGELN ۳.۱۲). فعلاً: `dativ_verben`، `reflexiv_verben`، `trennbar_verben`، `unregelm_verben`، `modalverben`، `positionsverben`، `verb_praep` و `praepositionen` (صفحه‌های قدیمی حذف شدند). نگهبان: `test/deck_grammatik_lektionen_test.dart`. دک بعدی: درس‌ها در کاتالوگ + همین صفحه در `app_router.dart` + id دک در `_decks` تست.
 هر سطح یک پوشه (`?niveau=a2`)؛ همان ردیف‌های بخش Grammatik. تمرینی که به درس دیگری رفت: فیلد `key` = کلید قبلی ⇒ پیشرفت لایتنر می‌ماند.
 
+#### lib/features/grammatik/widgets/lage_bild.dart [x] ✅ (2026-12-29)
+شکل‌های ساده‌ی مکان و جابه‌جایی کنار جمله (فیلد `bild` در `teile`)؛ تنها جای رسم. سند: `docs/zukunft/BILDER.md` · تست: `test/lage_bild_test.dart`.
+
 #### lib/features/grammatik/widgets/satz_symbole.dart [x] ✅ (2026-12-28)
 علامت‌های کلمه زیر جمله‌ی آلمانی (توضیح، مثال، تمرین بعد از جواب)؛ الفبای فیلد `symbole` بالای فایل. تست: `test/grammatik_symbole_test.dart`.
 

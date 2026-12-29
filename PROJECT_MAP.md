@@ -75,7 +75,7 @@
 | `lib/features/categories/` | 4 |
 | `lib/features/dativ_verben/` | 6 |
 | `lib/features/fragen/` | 1 |
-| `lib/features/grammatik/` | 25 |
+| `lib/features/grammatik/` | 39 |
 | `lib/features/hoeren/` | 8 |
 | `lib/features/home/` | 4 |
 | `lib/features/konnektoren/` | 5 |

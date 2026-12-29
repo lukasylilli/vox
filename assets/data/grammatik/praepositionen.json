@@ -1659,53 +1659,157 @@
        "en": "Imagine a box. Something can be in these places:"
       },
       {
+       "de": "Die Katze sitzt **in** der Kiste.",
+       "fa": "گربه در جعبه نشسته است.",
+       "en": "The cat is sitting in the box.",
+       "symbole": [
+        "Die Katze=fNan",
+        "in der Kiste=praep_wechsel+fDan"
+       ],
        "analyse": [
         {
          "de": "in",
          "fa": "داخل",
          "en": "inside"
-        },
+        }
+       ],
+       "bild": "wo_in"
+      },
+      {
+       "de": "Ein Zettel klebt **an** der Kiste.",
+       "fa": "یک کاغذ به جعبه چسبیده است.",
+       "en": "A note is stuck to the box.",
+       "symbole": [
+        "Ein Zettel=mNun",
+        "an der Kiste=praep_wechsel+fDan"
+       ],
+       "analyse": [
         {
          "de": "an",
          "fa": "چسبیده به کنار",
          "en": "at the side, touching"
-        },
+        }
+       ],
+       "bild": "wo_an"
+      },
+      {
+       "de": "Die Katze sitzt **auf** der Kiste.",
+       "fa": "گربه روی جعبه نشسته است.",
+       "en": "The cat is sitting on the box.",
+       "symbole": [
+        "Die Katze=fNan",
+        "auf der Kiste=praep_wechsel+fDan"
+       ],
+       "analyse": [
         {
          "de": "auf",
          "fa": "رو، با تماس",
          "en": "on top, touching"
-        },
+        }
+       ],
+       "bild": "wo_auf"
+      },
+      {
+       "de": "Eine Lampe hängt **über** der Kiste.",
+       "fa": "یک چراغ بالای جعبه آویزان است.",
+       "en": "A lamp is hanging above the box.",
+       "symbole": [
+        "Eine Lampe=fNun",
+        "über der Kiste=praep_wechsel+fDan"
+       ],
+       "analyse": [
         {
          "de": "über",
          "fa": "بالا، بدون تماس",
          "en": "above, not touching"
-        },
+        }
+       ],
+       "bild": "wo_ueber"
+      },
+      {
+       "de": "Eine Maus sitzt **unter** der Kiste.",
+       "fa": "یک موش زیر جعبه نشسته است.",
+       "en": "A mouse is sitting under the box.",
+       "symbole": [
+        "Eine Maus=fNun",
+        "unter der Kiste=praep_wechsel+fDan"
+       ],
+       "analyse": [
         {
          "de": "unter",
          "fa": "زیر",
          "en": "under"
-        },
+        }
+       ],
+       "bild": "wo_unter"
+      },
+      {
+       "de": "Die Katze sitzt **vor** der Kiste.",
+       "fa": "گربه جلوی جعبه نشسته است.",
+       "en": "The cat is sitting in front of the box.",
+       "symbole": [
+        "Die Katze=fNan",
+        "vor der Kiste=praep_wechsel+fDan"
+       ],
+       "analyse": [
         {
          "de": "vor",
          "fa": "جلو",
          "en": "in front of"
-        },
+        }
+       ],
+       "bild": "wo_vor"
+      },
+      {
+       "de": "Die Katze sitzt **hinter** der Kiste.",
+       "fa": "گربه پشت جعبه نشسته است.",
+       "en": "The cat is sitting behind the box.",
+       "symbole": [
+        "Die Katze=fNan",
+        "hinter der Kiste=praep_wechsel+fDan"
+       ],
+       "analyse": [
         {
          "de": "hinter",
          "fa": "پشت",
          "en": "behind"
-        },
+        }
+       ],
+       "bild": "wo_hinter"
+      },
+      {
+       "de": "Die Katze sitzt **neben** der Kiste.",
+       "fa": "گربه کنار جعبه نشسته است.",
+       "en": "The cat is sitting next to the box.",
+       "symbole": [
+        "Die Katze=fNan",
+        "neben der Kiste=praep_wechsel+fDan"
+       ],
+       "analyse": [
         {
          "de": "neben",
          "fa": "کنار",
          "en": "next to"
-        },
+        }
+       ],
+       "bild": "wo_neben"
+      },
+      {
+       "de": "Die Katze sitzt **zwischen** den Kisten.",
+       "fa": "گربه بین جعبه‌ها نشسته است.",
+       "en": "The cat is sitting between the boxes.",
+       "symbole": [
+        "Die Katze=fNan",
+        "zwischen den Kisten=praep_wechsel+pDan"
+       ],
+       "analyse": [
         {
          "de": "zwischen",
          "fa": "بین دو چیز",
          "en": "between two things"
         }
-       ]
+       ],
+       "bild": "wo_zwischen"
       }
      ]
     },
@@ -1727,7 +1831,8 @@
        "symbole": [
         "Die Katze=fNan",
         "unter dem Stuhl=praep_wechsel+mDan"
-       ]
+       ],
+       "bild": "wo_unter"
       },
       {
        "de": "Das Fahrrad steht **hinter dem** Haus.",
@@ -1736,7 +1841,8 @@
        "symbole": [
         "Das Fahrrad=nNan",
         "hinter dem Haus=praep_wechsel+nDan"
-       ]
+       ],
+       "bild": "wo_hinter"
       },
       {
        "de": "Mein Schirm steht **neben der** Tür.",
@@ -1745,7 +1851,8 @@
        "symbole": [
         "Mein Schirm=mNun",
         "neben der Tür=praep_wechsel+fDan"
-       ]
+       ],
+       "bild": "wo_neben"
       },
       {
        "de": "Der Ball liegt **zwischen den** Autos.",
@@ -1754,7 +1861,8 @@
        "symbole": [
         "Der Ball=mNan",
         "zwischen den Autos=praep_wechsel+pDan"
-       ]
+       ],
+       "bild": "wo_zwischen"
       },
       {
        "de": "Die Katze sitzt unter den Stuhl.",
@@ -1795,7 +1903,8 @@
        "en": "We are sitting in the garden.",
        "symbole": [
         "im Garten=praep_artikel_dativ:m+mDn"
-       ]
+       ],
+       "bild": "wo_in"
       },
       {
        "de": "Der Tisch steht **am** Fenster.",
@@ -1804,7 +1913,8 @@
        "symbole": [
         "Der Tisch=mNan",
         "am Fenster=praep_artikel_dativ:n+nDn"
-       ]
+       ],
+       "bild": "wo_an"
       },
       {
        "de": "Der Tisch steht **in der** Küche.",
@@ -1813,7 +1923,8 @@
        "symbole": [
         "Der Tisch=mNan",
         "in der Küche=praep_wechsel+fDan"
-       ]
+       ],
+       "bild": "wo_in"
       }
      ]
     },
@@ -1835,7 +1946,8 @@
        "symbole": [
         "Der Saft=mNan",
         "in der Flasche=praep_wechsel+fDan"
-       ]
+       ],
+       "bild": "wo_in"
       },
       {
        "de": "Die Lampe hängt **an der** Decke.",
@@ -1844,7 +1956,8 @@
        "symbole": [
         "Die Lampe=fNan",
         "an der Decke=praep_wechsel+fDan"
-       ]
+       ],
+       "bild": "wo_an"
       },
       {
        "de": "Die Socken liegen **auf dem** Boden.",
@@ -1853,7 +1966,8 @@
        "symbole": [
         "Die Socken=pNan",
         "auf dem Boden=praep_wechsel+mDan"
-       ]
+       ],
+       "bild": "wo_auf"
       }
      ]
     },
@@ -2175,18 +2289,127 @@
          "de": "Wohin?",
          "fa": "به کجا؟ مقصد: Akkusativ",
          "en": "where to? Destination: accusative"
-        },
+        }
+       ],
+       "bild": "ziel"
+      },
+      {
+       "analyse": [
         {
          "de": "Wo?",
          "fa": "کجا؟ مکان: Dativ",
          "en": "where? Location: dative"
         }
-       ]
+       ],
+       "bild": "ort"
       }
      ]
     },
     {
      "id": "block-2",
+     "headingDE": "Neun Bilder: Wohin?",
+     "headingFA": "نُه شکل: به کجا؟",
+     "headingEN": "Nine pictures: where to?",
+     "bodyDE": "Das Quadrat ist eine Kiste, der Pfeil ist die Bewegung. Am Ende ist die Katze an einem neuen Ort: Sie springt in die Kiste, auf die Kiste, hinter die Kiste. Darum steht immer Akkusativ.",
+     "teile": [
+      {
+       "fa": "مربع یک جعبه است و پیکان حرکت را نشان می‌دهد. جا عوض می‌شود، پس همیشه Akkusativ:",
+       "en": "The square is a box and the arrow shows the movement. The place changes, so it is always accusative:"
+      },
+      {
+       "de": "Die Katze springt **in die** Kiste.",
+       "fa": "گربه توی جعبه می‌پرد.",
+       "en": "The cat jumps into the box.",
+       "symbole": [
+        "Die Katze=fNan",
+        "in die Kiste=praep_wechsel+fAan"
+       ],
+       "bild": "wohin_in"
+      },
+      {
+       "de": "Ich klebe einen Zettel **an die** Kiste.",
+       "fa": "یک کاغذ به جعبه می‌چسبانم.",
+       "en": "I stick a note on the box.",
+       "symbole": [
+        "einen Zettel=mAun",
+        "an die Kiste=praep_wechsel+fAan"
+       ],
+       "bild": "wohin_an"
+      },
+      {
+       "de": "Die Katze springt **auf die** Kiste.",
+       "fa": "گربه روی جعبه می‌پرد.",
+       "en": "The cat jumps onto the box.",
+       "symbole": [
+        "Die Katze=fNan",
+        "auf die Kiste=praep_wechsel+fAan"
+       ],
+       "bild": "wohin_auf"
+      },
+      {
+       "de": "Der Vogel fliegt **über die** Kiste.",
+       "fa": "پرنده از بالای جعبه می‌پرد.",
+       "en": "The bird flies over the box.",
+       "symbole": [
+        "Der Vogel=mNan",
+        "über die Kiste=praep_wechsel+fAan"
+       ],
+       "bild": "wohin_ueber"
+      },
+      {
+       "de": "Die Maus läuft **unter die** Kiste.",
+       "fa": "موش زیر جعبه می‌رود.",
+       "en": "The mouse runs under the box.",
+       "symbole": [
+        "Die Maus=fNan",
+        "unter die Kiste=praep_wechsel+fAan"
+       ],
+       "bild": "wohin_unter"
+      },
+      {
+       "de": "Der Hund setzt sich **vor die** Kiste.",
+       "fa": "سگ می‌آید و جلوی جعبه می‌نشیند.",
+       "en": "The dog sits down in front of the box.",
+       "symbole": [
+        "Der Hund=mNan",
+        "vor die Kiste=praep_wechsel+fAan"
+       ],
+       "bild": "wohin_vor"
+      },
+      {
+       "de": "Die Katze läuft schnell **hinter die** Kiste.",
+       "fa": "گربه زود پشت جعبه می‌رود.",
+       "en": "The cat quickly runs behind the box.",
+       "symbole": [
+        "Die Katze=fNan",
+        "hinter die Kiste=praep_wechsel+fAan"
+       ],
+       "bild": "wohin_hinter"
+      },
+      {
+       "de": "Ich stelle den Korb **neben die** Kiste.",
+       "fa": "سبد را کنار جعبه می‌گذارم.",
+       "en": "I put the basket next to the box.",
+       "symbole": [
+        "den Korb=mAan",
+        "neben die Kiste=praep_wechsel+fAan"
+       ],
+       "bild": "wohin_neben"
+      },
+      {
+       "de": "Der Ball rollt **zwischen die** Kisten.",
+       "fa": "توپ بین جعبه‌ها قل می‌خورد.",
+       "en": "The ball rolls between the boxes.",
+       "symbole": [
+        "Der Ball=mNan",
+        "zwischen die Kisten=praep_wechsel+pAan"
+       ],
+       "bild": "wohin_zwischen"
+      }
+     ]
+    },
+    {
+     "id": "block-3",
      "headingDE": "Wohin? Es kommt an einen neuen Ort",
      "headingFA": "Wohin? رفتن به جای تازه",
      "headingEN": "Wohin? To a new place",
@@ -2202,7 +2425,8 @@
        "en": "She goes into the kitchen.",
        "symbole": [
         "in die Küche=praep_wechsel+fAan"
-       ]
+       ],
+       "bild": "wohin_in"
       },
       {
        "de": "Ich stelle den Koffer **neben das** Bett.",
@@ -2211,12 +2435,13 @@
        "symbole": [
         "den Koffer=mAan",
         "neben das Bett=praep_wechsel+nAan"
-       ]
+       ],
+       "bild": "wohin_neben"
       }
      ]
     },
     {
-     "id": "block-3",
+     "id": "block-4",
      "headingDE": "Wo? Es ist schon dort",
      "headingFA": "Wo? از قبل آنجاست",
      "headingEN": "Wo? It is already there",
@@ -2232,7 +2457,8 @@
        "en": "She cooks in the kitchen.",
        "symbole": [
         "in der Küche=praep_wechsel+fDan"
-       ]
+       ],
+       "bild": "wo_in"
       },
       {
        "de": "Der Koffer steht **neben dem** Bett.",
@@ -2241,12 +2467,13 @@
        "symbole": [
         "Der Koffer=mNan",
         "neben dem Bett=praep_wechsel+nDan"
-       ]
+       ],
+       "bild": "wo_neben"
       }
      ]
     },
     {
-     "id": "block-4",
+     "id": "block-5",
      "headingDE": "Kurzformen: ins, im, ans, am",
      "headingFA": "شکل‌های کوتاه: ins، im، ans، am",
      "headingEN": "Short forms: ins, im, ans, am",
@@ -2286,7 +2513,8 @@
        "en": "We're going to the cinema.",
        "symbole": [
         "ins Kino=praep_artikel_akkusativ:n+nAn"
-       ]
+       ],
+       "bild": "wohin_in"
       },
       {
        "de": "Wir sitzen **im** Kino.",
@@ -2294,7 +2522,8 @@
        "en": "We're sitting in the cinema.",
        "symbole": [
         "im Kino=praep_artikel_dativ:n+nDn"
-       ]
+       ],
+       "bild": "wo_in"
       },
       {
        "de": "Wir fahren **ans** Meer.",
@@ -2302,7 +2531,8 @@
        "en": "We're going to the seaside.",
        "symbole": [
         "ans Meer=praep_artikel_akkusativ:n+nAn"
-       ]
+       ],
+       "bild": "wohin_an"
       },
       {
        "de": "Wir sind **am** Meer.",
@@ -2310,12 +2540,13 @@
        "en": "We're at the seaside.",
        "symbole": [
         "am Meer=praep_artikel_dativ:n+nDn"
-       ]
+       ],
+       "bild": "wo_an"
       }
      ]
     },
     {
-     "id": "block-5",
+     "id": "block-6",
      "headingDE": "Nur diese neun",
      "headingFA": "فقط همین نُه تا",
      "headingEN": "Only these nine",
@@ -2343,7 +2574,7 @@
      ]
     },
     {
-     "id": "block-6",
+     "id": "block-7",
      "headingDE": "Das Verb hilft",
      "headingFA": "از روی فعل بفهم",
      "headingEN": "The verb helps",
@@ -2407,7 +2638,8 @@
        "symbole": [
         "Der Schlüssel=mNan",
         "in den Schnee=praep_wechsel+mAan"
-       ]
+       ],
+       "bild": "wohin_in"
       },
       {
        "de": "Der Schlüssel liegt **im** Schnee.",
@@ -2416,12 +2648,13 @@
        "symbole": [
         "Der Schlüssel=mNan",
         "im Schnee=praep_artikel_dativ:m+mDn"
-       ]
+       ],
+       "bild": "wo_in"
       }
      ]
     },
     {
-     "id": "block-7",
+     "id": "block-8",
      "headingDE": "Ein Bild für alle neun: Wohin?",
      "headingFA": "همان نُه تا، این بار با مقصد",
      "headingEN": "The same nine, now with a destination",
@@ -2438,7 +2671,8 @@
        "symbole": [
         "Der Vogel=mNan",
         "auf das Dach=praep_wechsel+nAan"
-       ]
+       ],
+       "bild": "wohin_auf"
       },
       {
        "de": "Dann fliegt er **hinter den** Baum.",
@@ -2446,7 +2680,8 @@
        "en": "Then it flies behind the tree.",
        "symbole": [
         "hinter den Baum=praep_wechsel+mAan"
-       ]
+       ],
+       "bild": "wohin_hinter"
       },
       {
        "de": "Jetzt sitzt er **hinter dem** Baum.",
@@ -2454,7 +2689,8 @@
        "en": "Now it is sitting behind the tree.",
        "symbole": [
         "hinter dem Baum=praep_wechsel+mDan"
-       ]
+       ],
+       "bild": "wo_hinter"
       },
       {
        "fa": "در جمع فقط یک حرف فرق دارد:",
@@ -2466,7 +2702,8 @@
        "en": "We are going to the mountains.",
        "symbole": [
         "in die Berge=praep_wechsel+pAan"
-       ]
+       ],
+       "bild": "wohin_in"
       },
       {
        "de": "Wir wandern **in den** Bergen.",
@@ -2474,7 +2711,8 @@
        "en": "We are hiking in the mountains.",
        "symbole": [
         "in den Bergen=praep_wechsel+pDan"
-       ]
+       ],
+       "bild": "wo_in"
       }
      ]
     }
@@ -3574,7 +3812,8 @@
        ],
        "symbole": [
         "im Haus=praep_artikel_dativ:n+nDn"
-       ]
+       ],
+       "bild": "wo_in"
       },
       {
        "de": "Das Bild hängt **an der** Wand.",
@@ -3590,7 +3829,8 @@
        "symbole": [
         "Das Bild=nNan",
         "an der Wand=praep_wechsel+fDan"
-       ]
+       ],
+       "bild": "wo_an"
       },
       {
        "de": "Wir sitzen **am** Fenster.",
@@ -3598,7 +3838,8 @@
        "en": "We're sitting by the window.",
        "symbole": [
         "am Fenster=praep_artikel_dativ:n+nDn"
-       ]
+       ],
+       "bild": "wo_an"
       },
       {
        "de": "Das Handy liegt **auf dem** Tisch.",
@@ -3607,7 +3848,8 @@
        "symbole": [
         "Das Handy=nNan",
         "auf dem Tisch=praep_wechsel+mDan"
-       ]
+       ],
+       "bild": "wo_auf"
       },
       {
        "de": "Ich bin heute **bei** meiner Oma.",
@@ -3642,7 +3884,8 @@
        "en": "We are going to the theatre today.",
        "symbole": [
         "ins Theater=praep_artikel_akkusativ:n+nAn"
-       ]
+       ],
+       "bild": "wohin_in"
       },
       {
        "de": "Im August fahren wir **ans** Meer.",
@@ -3651,7 +3894,8 @@
        "symbole": [
         "Im August=praep_artikel_dativ:m+mDn",
         "ans Meer=praep_artikel_akkusativ:n+nAn"
-       ]
+       ],
+       "bild": "wohin_an"
       },
       {
        "de": "Ich gehe **auf den** Markt.",
@@ -3659,7 +3903,8 @@
        "en": "I am going to the market.",
        "symbole": [
         "auf den Markt=praep_wechsel+mAan"
-       ]
+       ],
+       "bild": "wohin_auf"
       },
       {
        "fa": "پیش آدم یا شرکت با zu می‌روند:",
@@ -3857,7 +4102,8 @@
        ],
        "symbole": [
         "am See=praep_artikel_dativ:m+mDn"
-       ]
+       ],
+       "bild": "wasser_am"
       },
       {
        "de": "Die Kinder schwimmen **im** See.",
@@ -3873,7 +4119,8 @@
        "symbole": [
         "Die Kinder=pNan",
         "im See=praep_artikel_dativ:m+mDn"
-       ]
+       ],
+       "bild": "wasser_im"
       },
       {
        "de": "Ein Boot fährt **auf dem** See.",
@@ -3889,7 +4136,8 @@
        "symbole": [
         "Ein Boot=nNun",
         "auf dem See=praep_wechsel+mDan"
-       ]
+       ],
+       "bild": "wasser_auf"
       }
      ]
     },
@@ -4441,7 +4689,8 @@
        ],
        "symbole": [
         "im Park=praep_artikel_dativ:m+mDn"
-       ]
+       ],
+       "bild": "bewegung_drin"
       },
       {
        "de": "Ich laufe **in den** Park.",
@@ -4456,7 +4705,8 @@
        ],
        "symbole": [
         "in den Park=praep_wechsel+mAan"
-       ]
+       ],
+       "bild": "bewegung_hinein"
       }
      ]
     },
@@ -4477,7 +4727,8 @@
        "en": "We have arrived at the station.",
        "symbole": [
         "am Bahnhof=praep_artikel_dativ:m+mDn"
-       ]
+       ],
+       "bild": "wo_an"
       },
       {
        "de": "Das Flugzeug landet **auf dem** Wasser.",
@@ -4486,7 +4737,8 @@
        "symbole": [
         "Das Flugzeug=nNan",
         "auf dem Wasser=praep_wechsel+nDan"
-       ]
+       ],
+       "bild": "wo_auf"
       },
       {
        "de": "Ich parke **vor dem** Haus.",
@@ -4494,7 +4746,8 @@
        "en": "I park in front of the house.",
        "symbole": [
         "vor dem Haus=praep_wechsel+nDan"
-       ]
+       ],
+       "bild": "wo_vor"
       }
      ]
     },

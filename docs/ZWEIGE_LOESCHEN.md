@@ -177,3 +177,4 @@
 - `temp/stufe4-a29-a32` (2026-12-29 gemergt: Stufe 4, Kapitel A29–A32)
 - `temp/sprechen-partnerseiten` (2026-12-29 gemergt: Bereich Sprechen)
 - `temp/stufe4-a33-a35` (2026-12-29 gemergt: Stufe 4, Kapitel A33–A35)
+- `temp/bilder-wechselpraepositionen` (2026-12-29 gemergt: Bilder für Ort und Richtung)

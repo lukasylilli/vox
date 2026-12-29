@@ -36,6 +36,7 @@ class GrammatikTeil {
     this.richtig,
     this.analyse = const [],
     this.symbole = const [],
+    this.bild = '',
   });
 
   factory GrammatikTeil.fromJson(Map<String, dynamic> j) => GrammatikTeil(
@@ -48,6 +49,7 @@ class GrammatikTeil {
             .map(GrammatikAnalyse.fromJson)
             .toList(),
         symbole: symboleAusJson(j['symbole']),
+        bild: j['bild'] as String? ?? '',
       );
 
   /// Eine ganze Erklärung (`teile`, `erklaerung`, `note`, `einleitung`).
@@ -69,8 +71,15 @@ class GrammatikTeil {
   /// Wortsymbole unter dem Satz (Schreibweise: satz_symbole.dart).
   final List<String> symbole;
 
+  /// Code einer kleinen Zeichnung neben dem Satz (widgets/lage_bild.dart);
+  /// leer ⇒ keine.
+  final String bild;
+
   bool get istSatz => de.isNotEmpty;
   bool get istListe => de.isEmpty && analyse.isNotEmpty;
+
+  /// Steht auf einer Karte (sonst reiner Text).
+  bool get istKarte => istSatz || istListe || bild.isNotEmpty;
 }
 
 class GrammatikExplanationBlock {
