@@ -53,18 +53,36 @@ abstract final class BeispielUebungen {
   /// eine Leitner-Karte eine feste Form — nicht bei jedem Öffnen neu
   /// gewürfelt): [erzeuge] mit einem Zufall, dessen Samen nur vom slug
   /// abhängt ⇒ immer dieselbe Art, dieselben Optionen, dieselbe Reihenfolge.
-  static List<GrammatikUebung> fest(GrammatikLektion lek) =>
-      erzeuge(lek, Random(festerSamen(lek.slug)));
+  /// Kommen später Beispiele dazu ([GrammatikLektion.beispielStaende]), wird
+  /// jeder Stand für sich gebaut ⇒ die früheren Übungen bleiben gleich.
+  static List<GrammatikUebung> fest(GrammatikLektion lek) {
+    final out = <GrammatikUebung>[];
+    var ab = 0;
+    for (final bis in [...lek.beispielStaende, lek.examples.length]) {
+      out.addAll(_erzeuge(
+        lek.slug,
+        lek.examples.sublist(0, bis),
+        ab,
+        Random(festerSamen(ab == 0 ? lek.slug : '${lek.slug}#$ab')),
+      ));
+      ab = bis;
+    }
+    return out;
+  }
 
   /// Eine Übung je Beispielsatz, Art zufällig.
-  static List<GrammatikUebung> erzeuge(GrammatikLektion lek, Random zufall) {
-    final alle = lek.examples;
+  static List<GrammatikUebung> erzeuge(GrammatikLektion lek, Random zufall) =>
+      _erzeuge(lek.slug, lek.examples, 0, zufall);
+
+  /// Je eine Übung für die Beispiele ab [ab]; Ablenker aus [alle].
+  static List<GrammatikUebung> _erzeuge(
+      String slug, List<GrammatikExample> alle, int ab, Random zufall) {
     final out = <GrammatikUebung>[];
-    for (var i = 0; i < alle.length; i++) {
+    for (var i = ab; i < alle.length; i++) {
       final (:arten, :andere) = _moeglich(alle, i);
       if (arten.isEmpty) continue;
       final art = arten[zufall.nextInt(arten.length)];
-      out.add(_baue(lek.slug, i, alle[i], art, andere, zufall));
+      out.add(_baue(slug, i, alle[i], art, andere, zufall));
     }
     return out;
   }

@@ -339,6 +339,9 @@
      ]
     }
    ],
+   "beispielStaende": [
+    8
+   ],
    "tables": [
     {
      "id": "table-1",
@@ -695,6 +698,9 @@
      ]
     }
    ],
+   "beispielStaende": [
+    6
+   ],
    "tables": [
     {
      "id": "table-1",
@@ -994,6 +1000,9 @@
       "ist=v.wl"
      ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -1346,6 +1355,9 @@
       "Findest=v.w"
      ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -2539,7 +2551,7 @@
    "promptEN": "Fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Wir ___ jeden Abend zusammen. (kochen)",
+    "sentenceWithBlank": "Wir ___ jeden Abend zusammen.",
     "correctAnswer": "kochen",
     "alternatives": [
      "kocht",
@@ -3037,7 +3049,7 @@
     "type": "transform",
     "sourceSentence": "Ich lerne Deutsch.",
     "instructionDE": "Schreib den ganzen Satz mit „wir“.",
-    "instructionFA": "کل جمله را با wir بنویس.",
+    "instructionFA": "کل جمله را بنویس، با wir.",
     "instructionEN": "Write the whole sentence with \"wir\".",
     "correctAnswer": "Wir lernen Deutsch."
    },
@@ -3068,7 +3080,7 @@
     "type": "transform",
     "sourceSentence": "Wir warten auf den Zug.",
     "instructionDE": "Schreib den ganzen Satz mit „sie“ (eine Frau).",
-    "instructionFA": "کل جمله را با sie (یک زن) بنویس.",
+    "instructionFA": "کل جمله را بنویس، با sie (یک زن).",
     "instructionEN": "Write the whole sentence with \"sie\" (one woman).",
     "correctAnswer": "Sie wartet auf den Zug."
    },
@@ -3099,7 +3111,7 @@
     "type": "transform",
     "sourceSentence": "Ich arbeite am Sonntag.",
     "instructionDE": "Schreib den ganzen Satz mit „du“.",
-    "instructionFA": "کل جمله را با du بنویس.",
+    "instructionFA": "کل جمله را بنویس، با du.",
     "instructionEN": "Write the whole sentence with \"du\".",
     "correctAnswer": "Du arbeitest am Sonntag."
    },
@@ -3224,7 +3236,7 @@
    "promptEN": "From an e-mail: fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Am Nachmittag ___ wir zusammen Hausaufgaben. (machen)",
+    "sentenceWithBlank": "Am Nachmittag ___ wir zusammen Hausaufgaben.",
     "correctAnswer": "machen",
     "alternatives": [
      "macht",
@@ -3288,7 +3300,7 @@
    "promptEN": "From an e-mail: fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Am Sonntag ___ meine Eltern. (kommen)",
+    "sentenceWithBlank": "Am Sonntag ___ meine Eltern.",
     "correctAnswer": "kommen",
     "alternatives": [
      "kommt",
@@ -3448,7 +3460,7 @@
    "promptEN": "A working day: fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Zwei Kunden ___ schon. (warten)",
+    "sentenceWithBlank": "Zwei Kunden ___ schon.",
     "correctAnswer": "warten",
     "alternatives": [
      "wartet",
@@ -3544,7 +3556,7 @@
    "promptEN": "A working day: fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Um fünf Uhr ___ die beiden nach Hause. (gehen)",
+    "sentenceWithBlank": "Um fünf Uhr ___ die beiden nach Hause.",
     "correctAnswer": "gehen",
     "alternatives": [
      "geht",
@@ -4040,7 +4052,7 @@
     "type": "transform",
     "sourceSentence": "Ich bin im Kino.",
     "instructionDE": "Schreib den ganzen Satz mit „meine Freunde“.",
-    "instructionFA": "کل جمله را با meine Freunde بنویس.",
+    "instructionFA": "کل جمله را بنویس، با meine Freunde.",
     "instructionEN": "Write the whole sentence with \"meine Freunde\".",
     "correctAnswer": "Meine Freunde sind im Kino."
    },

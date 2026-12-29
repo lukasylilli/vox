@@ -6710,7 +6710,7 @@
     "type": "transform",
     "sourceSentence": "Wohnen Sie hier?",
     "instructionDE": "Frag jetzt eine Freundin. Schreib den ganzen Satz mit „du“.",
-    "instructionFA": "حالا از یک دوست بپرس. کل جمله را با du بنویس.",
+    "instructionFA": "حالا از یک دوست بپرس. کل جمله را بنویس، با du.",
     "instructionEN": "Now ask a friend. Write the whole sentence with \"du\".",
     "correctAnswer": "Wohnst du hier?"
    },
@@ -6741,7 +6741,7 @@
     "type": "transform",
     "sourceSentence": "Trinkst du Tee?",
     "instructionDE": "Frag jetzt zwei Freunde. Schreib den ganzen Satz mit „ihr“.",
-    "instructionFA": "حالا از دو دوست بپرس. کل جمله را با ihr بنویس.",
+    "instructionFA": "حالا از دو دوست بپرس. کل جمله را بنویس، با ihr.",
     "instructionEN": "Now ask two friends. Write the whole sentence with \"ihr\".",
     "correctAnswer": "Trinkt ihr Tee?"
    },
@@ -7108,7 +7108,7 @@
    "promptEN": "Fill in the pronoun in the accusative.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Ich rufe ___ morgen an, Herr Klein. (Sie)",
+    "sentenceWithBlank": "Ich rufe ___ morgen an, Herr Klein.",
     "correctAnswer": "Sie",
     "alternatives": [
      "Ihnen",

@@ -777,6 +777,9 @@
      ]
     }
    ],
+   "beispielStaende": [
+    6
+   ],
    "tables": [
     {
      "id": "table-1",
@@ -1564,6 +1567,9 @@
       "Könnt=v.wo"
      ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -2421,6 +2427,9 @@
      ]
     }
    ],
+   "beispielStaende": [
+    6
+   ],
    "tables": [
     {
      "id": "table-1",
@@ -2808,6 +2817,9 @@
       "Lade … ein=v.w.t"
      ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -8051,6 +8063,9 @@
      ]
     }
    ],
+   "beispielStaende": [
+    7
+   ],
    "tables": [
     {
      "id": "table-1",
@@ -9495,6 +9510,9 @@
       "tun=v.w"
      ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -13532,6 +13550,9 @@
       "muss=v.wo"
      ]
     }
+   ],
+   "beispielStaende": [
+    7
    ],
    "tables": [
     {
@@ -41813,7 +41834,7 @@
    "promptEN": "Fill in the correct form of \"mögen\".",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Ich ___ Fisch, aber mein Mann mag nur Fleisch.",
+    "sentenceWithBlank": "Ich ___ Fisch, aber mein Mann isst lieber Fleisch.",
     "correctAnswer": "mag",
     "alternatives": [
      "mögen",
@@ -41827,9 +41848,9 @@
      "en": "The vowel changes in the singular: mag and magst. The plural has mögen and mögt."
     },
     {
-     "de": "Ich mag Fisch, aber mein Mann mag nur Fleisch.",
-     "fa": "من ماهی دوست دارم، ولی شوهرم فقط گوشت دوست دارد.",
-     "en": "I like fish, but my husband only likes meat."
+     "de": "Ich mag Fisch, aber mein Mann isst lieber Fleisch.",
+     "fa": "من ماهی دوست دارم، ولی شوهرم بیشتر گوشت می‌خورد.",
+     "en": "I like fish, but my husband prefers eating meat."
     }
    ],
    "symbole": [
@@ -42385,7 +42406,7 @@
    "promptEN": "Fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Wir ___ heute Abend im Restaurant. (essen)",
+    "sentenceWithBlank": "Wir ___ heute Abend im Restaurant.",
     "correctAnswer": "essen",
     "alternatives": [
      "isst",
@@ -42577,7 +42598,7 @@
    "promptEN": "Fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Am Sonntag ___ wir bis zehn Uhr. (schlafen)",
+    "sentenceWithBlank": "Am Sonntag ___ wir bis zehn Uhr.",
     "correctAnswer": "schlafen",
     "alternatives": [
      "schläfen",
@@ -42961,7 +42982,7 @@
    "promptEN": "Doris and her day: fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Um sechs Uhr ___ die Kinder noch. (schlafen)",
+    "sentenceWithBlank": "Um sechs Uhr ___ die Kinder noch.",
     "correctAnswer": "schlafen",
     "alternatives": [
      "schläft",
@@ -43411,7 +43432,7 @@
     "type": "transform",
     "sourceSentence": "Ich helfe meiner Oma.",
     "instructionDE": "Schreib den ganzen Satz mit „er“.",
-    "instructionFA": "کل جمله را با er بنویس.",
+    "instructionFA": "کل جمله را بنویس، با er.",
     "instructionEN": "Write the whole sentence with \"er\".",
     "correctAnswer": "Er hilft meiner Oma."
    },
@@ -43442,7 +43463,7 @@
     "type": "transform",
     "sourceSentence": "Ihr tragt eine Brille.",
     "instructionDE": "Schreib den ganzen Satz mit „du“.",
-    "instructionFA": "کل جمله را با du بنویس.",
+    "instructionFA": "کل جمله را بنویس، با du.",
     "instructionEN": "Write the whole sentence with \"du\".",
     "correctAnswer": "Du trägst eine Brille."
    },
@@ -43503,7 +43524,7 @@
    "promptEN": "Fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Meine Freunde ___ ins Theater gehen. (möchten)",
+    "sentenceWithBlank": "Meine Freunde ___ ins Theater gehen.",
     "correctAnswer": "möchten",
     "alternatives": [
      "möchtet",
@@ -43567,7 +43588,7 @@
    "promptEN": "Fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Nein, wir ___ leider nicht. (können)",
+    "sentenceWithBlank": "Nein, wir ___ leider nicht.",
     "correctAnswer": "können",
     "alternatives": [
      "könnt",
@@ -43855,7 +43876,7 @@
    "promptEN": "Fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Hier ___ Sie nicht parken. (dürfen)",
+    "sentenceWithBlank": "Hier ___ Sie nicht parken.",
     "correctAnswer": "dürfen",
     "alternatives": [
      "darfen",
@@ -43887,7 +43908,7 @@
    "promptEN": "Fill in the correct verb form.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Wann ___ wir da sein? (sollen)",
+    "sentenceWithBlank": "Wann ___ wir da sein?",
     "correctAnswer": "sollen",
     "alternatives": [
      "sollt",
@@ -44651,7 +44672,7 @@
     "type": "transform",
     "sourceSentence": "Wir gehen ins Kino.",
     "instructionDE": "Mach einen Vorschlag mit „Sollen wir …?“. Schreib die ganze Frage.",
-    "instructionFA": "با Sollen wir پیشنهاد بده. کل سؤال را بنویس.",
+    "instructionFA": "با Sollen wir پیشنهاد بده. کل جمله را بنویس.",
     "instructionEN": "Make a suggestion with \"Sollen wir …?\". Write the whole question.",
     "correctAnswer": "Sollen wir ins Kino gehen?"
    },
@@ -44682,7 +44703,7 @@
     "type": "transform",
     "sourceSentence": "Wir machen eine Pause.",
     "instructionDE": "Mach einen Vorschlag mit „Sollen wir …?“. Schreib die ganze Frage.",
-    "instructionFA": "با Sollen wir پیشنهاد بده. کل سؤال را بنویس.",
+    "instructionFA": "با Sollen wir پیشنهاد بده. کل جمله را بنویس.",
     "instructionEN": "Make a suggestion with \"Sollen wir …?\". Write the whole question.",
     "correctAnswer": "Sollen wir eine Pause machen?"
    },
@@ -44713,7 +44734,7 @@
     "type": "transform",
     "sourceSentence": "Ich hole die Kinder ab.",
     "instructionDE": "Biete deine Hilfe an: „Soll ich …?“. Schreib die ganze Frage.",
-    "instructionFA": "با Soll ich کمکت را پیشنهاد بده. کل سؤال را بنویس.",
+    "instructionFA": "با Soll ich کمکت را پیشنهاد بده. کل جمله را بنویس.",
     "instructionEN": "Offer your help with \"Soll ich …?\". Write the whole question.",
     "correctAnswer": "Soll ich die Kinder abholen?"
    },
@@ -45738,7 +45759,7 @@
    "promptEN": "One word or split? Fill in the gap.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Wir müssen das Zimmer ___. (aufräumen)",
+    "sentenceWithBlank": "Wir müssen das Zimmer ___.",
     "correctAnswer": "aufräumen",
     "alternatives": [
      "räumen auf",
@@ -45770,7 +45791,7 @@
    "promptEN": "One word or split? Fill in the gap.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Möchtest du heute ___? (mitkommen)",
+    "sentenceWithBlank": "Möchtest du heute ___?",
     "correctAnswer": "mitkommen",
     "alternatives": [
      "kommen mit",
@@ -45866,7 +45887,7 @@
    "promptEN": "One word or split? Fill in the gap.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Sie ist froh, dass die Ferien ___. (anfangen)",
+    "sentenceWithBlank": "Sie ist froh, dass die Ferien ___.",
     "correctAnswer": "anfangen",
     "alternatives": [
      "fangen an",
@@ -46098,7 +46119,7 @@
     "type": "transform",
     "sourceSentence": "Du musst das Licht ausmachen.",
     "instructionDE": "Schreib den Satz ohne „müssen“.",
-    "instructionFA": "کل جمله را بدون müssen بنویس.",
+    "instructionFA": "کل جمله را بنویس، بدون müssen.",
     "instructionEN": "Write the whole sentence without \"müssen\".",
     "correctAnswer": "Du machst das Licht aus."
    },
@@ -47086,7 +47107,7 @@
    "promptEN": "One word or split? Fill in the gap.",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Wann soll ich dich ___? (anrufen)",
+    "sentenceWithBlank": "Wann soll ich dich ___?",
     "correctAnswer": "anrufen",
     "alternatives": [
      "rufe an",

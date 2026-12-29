@@ -209,6 +209,7 @@ class GrammatikLektion {
     required this.category,
     required this.explanationBlocks,
     required this.examples,
+    this.beispielStaende = const [],
     required this.tables,
     required this.relatedSlugs,
   });
@@ -228,6 +229,7 @@ class GrammatikLektion {
             .cast<Map<String, dynamic>>()
             .map(GrammatikExample.fromJson)
             .toList(),
+        beispielStaende: (j['beispielStaende'] as List<dynamic>? ?? []).cast<int>(),
         tables  : (j['tables'] as List<dynamic>? ?? [])
             .cast<Map<String, dynamic>>()
             .map(GrammatikTable.fromJson)
@@ -239,6 +241,11 @@ class GrammatikLektion {
   final List<String> levels;
   final List<GrammatikExplanationBlock> explanationBlocks;
   final List<GrammatikExample> examples;
+
+  /// Wie viele Beispiele die Lektion hatte, bevor welche dazukamen (z. B.
+  /// `[6]`, dann `[6, 9]`). So behalten die Übungen aus den alten Beispielen
+  /// ihre Form und ihren Leitner-Stand (BeispielUebungen.fest).
+  final List<int> beispielStaende;
   final List<GrammatikTable> tables;
   final List<String> relatedSlugs;
 }

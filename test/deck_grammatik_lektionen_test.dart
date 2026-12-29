@@ -572,8 +572,11 @@ void main() {
       ],
     };
     for (final MapEntry(:key, :value) in vorher.entries) {
+      // Neue Beispiele kommen hinten dazu, die alten Übungen bleiben gleich.
       expect([
-        for (final u in BeispielUebungen.fest(lektionen[key]!)) u.id,
+        for (final u
+            in BeispielUebungen.fest(lektionen[key]!).take(value.length))
+          u.id,
       ], value, reason: key);
     }
   });

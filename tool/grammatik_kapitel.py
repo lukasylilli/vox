@@ -124,6 +124,8 @@ def baue(datei):
             assert satz.count('___') == 1, f'{ort}: Lücke'
             alt = falsch.split(';')
             assert loes not in alt and len(set(alt)) == len(alt), ort
+            assert not re.search(rf'(?<!\w){re.escape(loes)}(?!\w)',
+                                 satz.replace('___', ' ')), f'{ort}: verraten'
             e = bau('fillBlank', auftrag[a], r,
                     {'sentenceWithBlank': satz, 'correctAnswer': loes,
                      'alternatives': alt},
@@ -157,6 +159,7 @@ def baue(datei):
         elif art == 'T':
             r, quelle, anw, loes, fa, en, sy = t[:7]
             de, afa, aen = [x.strip() for x in anw.split(' ~ ')]
+            assert 'کل جمله را بنویس' in afa, f'{ort}: Anweisung'
             e = bau('transform', ('Forme den Satz um.', 'جمله را تغییر بده.',
                                   'Rewrite the sentence.'), r,
                     {'sourceSentence': quelle, 'instructionDE': de,
