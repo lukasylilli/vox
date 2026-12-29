@@ -176,3 +176,4 @@
 - `temp/stufe4-a25-a28` (2026-12-29 gemergt: Stufe 4, Kapitel A25–A28)
 - `temp/stufe4-a29-a32` (2026-12-29 gemergt: Stufe 4, Kapitel A29–A32)
 - `temp/sprechen-partnerseiten` (2026-12-29 gemergt: Bereich Sprechen)
+- `temp/stufe4-a33-a35` (2026-12-29 gemergt: Stufe 4, Kapitel A33–A35)

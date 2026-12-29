@@ -1383,6 +1383,103 @@
        "richtig": false
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Woher? Schau auf Wo",
+     "headingFA": "برای «از کجا» به «کجا» نگاه کن",
+     "headingEN": "Where from? Look at where",
+     "bodyDE": "Bist du in einem Ort, kommst du aus dem Ort. Bist du an, auf oder bei etwas, kommst du von dort.",
+     "teile": [
+      {
+       "fa": "یک ترفند ساده: اگر جواب «کجا» با in است، «از کجا» aus می‌شود. در بقیه von:",
+       "en": "A simple trick: if where uses in, where from uses aus. Otherwise use von:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "im Büro, aus dem Büro",
+         "fa": "in می‌شود aus",
+         "en": "in becomes aus"
+        },
+        {
+         "de": "am Meer, vom Meer",
+         "fa": "an می‌شود von",
+         "en": "an becomes von"
+        },
+        {
+         "de": "auf dem Markt, vom Markt",
+         "fa": "auf می‌شود von",
+         "en": "auf becomes von"
+        },
+        {
+         "de": "bei Anna, von Anna",
+         "fa": "bei می‌شود von",
+         "en": "bei becomes von"
+        }
+       ]
+      },
+      {
+       "de": "Die Schüler kommen **aus der** Schule.",
+       "fa": "دانش‌آموزها از مدرسه می‌آیند.",
+       "en": "The pupils are coming out of school.",
+       "symbole": [
+        "Die Schüler=pNan",
+        "aus der Schule=praep_dativ+fDan"
+       ]
+      },
+      {
+       "de": "Wir kommen **vom** Spielplatz.",
+       "fa": "از زمین بازی می‌آییم.",
+       "en": "We are coming from the playground.",
+       "symbole": [
+        "vom Spielplatz=praep_artikel_dativ:m+mDn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "zu Hause, nach Hause, von zu Hause",
+     "headingFA": "سه شکل برای خانه",
+     "headingEN": "Three forms for home",
+     "bodyDE": "Wo? zu Hause. Wohin? nach Hause. Woher? von zu Hause. Ein Artikel kommt hier nie.",
+     "teile": [
+      {
+       "fa": "این سه شکل ثابت‌اند و هیچ‌وقت آرتیکل نمی‌گیرند:",
+       "en": "These three are fixed and never take an article:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "zu Hause",
+         "fa": "کجا؟",
+         "en": "where?"
+        },
+        {
+         "de": "nach Hause",
+         "fa": "به کجا؟",
+         "en": "where to?"
+        },
+        {
+         "de": "von zu Hause",
+         "fa": "از کجا؟",
+         "en": "where from?"
+        }
+       ]
+      },
+      {
+       "de": "Ich komme direkt **von zu Hause**.",
+       "fa": "مستقیم از خانه می‌آیم.",
+       "en": "I am coming straight from home."
+      },
+      {
+       "de": "Ich gehe zu Hause.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -1433,7 +1530,25 @@
      "symbole": [
       "der neue Plan=mNaen"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Woher kommt ihr so spät? Vom Training?",
+     "meaningFA": "این‌قدر دیر از کجا می‌آیید؟ از تمرین؟",
+     "meaningEN": "Where are you coming from so late? From training?",
+     "symbole": [
+      "Vom Training=praep_artikel_dativ:n+nDn"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Er arbeitet heute von zu Hause.",
+     "meaningFA": "او امروز از خانه کار می‌کند.",
+     "meaningEN": "He is working from home today."
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -1502,7 +1617,533 @@
     "ex-aus-von-nach-zu-5",
     "ex-aus-von-nach-zu-6",
     "ex-aus-von-nach-zu-7",
-    "ex-aus-von-nach-zu-8"
+    "ex-aus-von-nach-zu-8",
+    "ex-aus-von-nach-zu-k1",
+    "ex-aus-von-nach-zu-k2",
+    "ex-aus-von-nach-zu-k3",
+    "ex-aus-von-nach-zu-k4",
+    "ex-aus-von-nach-zu-k5",
+    "ex-aus-von-nach-zu-k6",
+    "ex-aus-von-nach-zu-k7",
+    "ex-aus-von-nach-zu-k8",
+    "ex-aus-von-nach-zu-k9",
+    "ex-aus-von-nach-zu-k10",
+    "ex-aus-von-nach-zu-k11",
+    "ex-aus-von-nach-zu-k12",
+    "ex-aus-von-nach-zu-k13",
+    "ex-aus-von-nach-zu-k14",
+    "ex-aus-von-nach-zu-k15"
+   ]
+  },
+  {
+   "id": "wo-mit-dativ",
+   "slug": "wo-mit-dativ",
+   "titleDE": "Wo? Im Kino, auf dem Tisch, neben der Tür",
+   "titleFA": "کجا؟ نُه حرف اضافه‌ی مکان با Dativ",
+   "titleEN": "Where? Nine prepositions of place with the dative",
+   "levels": [
+    "A1"
+   ],
+   "category": "praepositionen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Neun Wörter für den Ort",
+     "headingFA": "نُه کلمه برای مکان",
+     "headingEN": "Nine words for places",
+     "bodyDE": "in, an, auf, vor, hinter, über, unter, neben, zwischen: Mit der Frage Wo? steht danach immer Dativ.",
+     "teile": [
+      {
+       "fa": "یک جعبه را تصور کن. چیزی می‌تواند در این جاها باشد:",
+       "en": "Imagine a box. Something can be in these places:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "in",
+         "fa": "داخل",
+         "en": "inside"
+        },
+        {
+         "de": "an",
+         "fa": "چسبیده به کنار",
+         "en": "at the side, touching"
+        },
+        {
+         "de": "auf",
+         "fa": "رو، با تماس",
+         "en": "on top, touching"
+        },
+        {
+         "de": "über",
+         "fa": "بالا، بدون تماس",
+         "en": "above, not touching"
+        },
+        {
+         "de": "unter",
+         "fa": "زیر",
+         "en": "under"
+        },
+        {
+         "de": "vor",
+         "fa": "جلو",
+         "en": "in front of"
+        },
+        {
+         "de": "hinter",
+         "fa": "پشت",
+         "en": "behind"
+        },
+        {
+         "de": "neben",
+         "fa": "کنار",
+         "en": "next to"
+        },
+        {
+         "de": "zwischen",
+         "fa": "بین دو چیز",
+         "en": "between two things"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wo? Danach kommt Dativ",
+     "headingFA": "بعد از سؤال کجا Dativ می‌آید",
+     "headingEN": "Where? The dative follows",
+     "bodyDE": "der und das werden dem, die wird der. Im Plural steht den, und das Nomen bekommt meist ein -n.",
+     "teile": [
+      {
+       "fa": "آرتیکل بعد از این حرف‌ها عوض می‌شود:",
+       "en": "The article changes after these prepositions:"
+      },
+      {
+       "de": "Die Katze sitzt **unter dem** Stuhl.",
+       "fa": "گربه زیر صندلی نشسته است.",
+       "en": "The cat is sitting under the chair.",
+       "symbole": [
+        "Die Katze=fNan",
+        "unter dem Stuhl=praep_wechsel+mDan"
+       ]
+      },
+      {
+       "de": "Das Fahrrad steht **hinter dem** Haus.",
+       "fa": "دوچرخه پشت خانه است.",
+       "en": "The bike is behind the house.",
+       "symbole": [
+        "Das Fahrrad=nNan",
+        "hinter dem Haus=praep_wechsel+nDan"
+       ]
+      },
+      {
+       "de": "Mein Schirm steht **neben der** Tür.",
+       "fa": "چترم کنار در است.",
+       "en": "My umbrella is next to the door.",
+       "symbole": [
+        "Mein Schirm=mNun",
+        "neben der Tür=praep_wechsel+fDan"
+       ]
+      },
+      {
+       "de": "Der Ball liegt **zwischen den** Autos.",
+       "fa": "توپ بین ماشین‌هاست.",
+       "en": "The ball is between the cars.",
+       "symbole": [
+        "Der Ball=mNan",
+        "zwischen den Autos=praep_wechsel+pDan"
+       ]
+      },
+      {
+       "de": "Die Katze sitzt unter den Stuhl.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Kurz gesagt: im und am",
+     "headingFA": "شکل کوتاه: im و am",
+     "headingEN": "Short forms: im and am",
+     "bodyDE": "in + dem = im, an + dem = am. Mit der, den, einem oder meinem gibt es keine Kurzform.",
+     "teile": [
+      {
+       "fa": "فقط با dem کوتاه می‌شود:",
+       "en": "Only dem is shortened:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "im",
+         "fa": "in + dem",
+         "en": "in + dem"
+        },
+        {
+         "de": "am",
+         "fa": "an + dem",
+         "en": "an + dem"
+        }
+       ]
+      },
+      {
+       "de": "Wir sitzen **im** Garten.",
+       "fa": "در باغ نشسته‌ایم.",
+       "en": "We are sitting in the garden.",
+       "symbole": [
+        "im Garten=praep_artikel_dativ:m+mDn"
+       ]
+      },
+      {
+       "de": "Der Tisch steht **am** Fenster.",
+       "fa": "میز کنار پنجره است.",
+       "en": "The table is by the window.",
+       "symbole": [
+        "Der Tisch=mNan",
+        "am Fenster=praep_artikel_dativ:n+nDn"
+       ]
+      },
+      {
+       "de": "Der Tisch steht **in der** Küche.",
+       "fa": "میز در آشپزخانه است.",
+       "en": "The table is in the kitchen.",
+       "symbole": [
+        "Der Tisch=mNan",
+        "in der Küche=praep_wechsel+fDan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "in, an oder auf?",
+     "headingFA": "in، an یا auf؟",
+     "headingEN": "in, an or auf?",
+     "bodyDE": "in: innen, wie in einer Flasche. an: am Rand oder an einer senkrechten Fläche, wie an der Wand oder an der Decke. auf: oben drauf, wie auf dem Boden.",
+     "teile": [
+      {
+       "fa": "این سه تا را زیاد با هم اشتباه می‌کنند. دیوار و سقف an دارند، کف زمین auf:",
+       "en": "These three are often confused. Walls and ceilings take an, the floor takes auf:"
+      },
+      {
+       "de": "Der Saft ist **in der** Flasche.",
+       "fa": "آب‌میوه در بطری است.",
+       "en": "The juice is in the bottle.",
+       "symbole": [
+        "Der Saft=mNan",
+        "in der Flasche=praep_wechsel+fDan"
+       ]
+      },
+      {
+       "de": "Die Lampe hängt **an der** Decke.",
+       "fa": "چراغ از سقف آویزان است.",
+       "en": "The lamp hangs from the ceiling.",
+       "symbole": [
+        "Die Lampe=fNan",
+        "an der Decke=praep_wechsel+fDan"
+       ]
+      },
+      {
+       "de": "Die Socken liegen **auf dem** Boden.",
+       "fa": "جوراب‌ها روی زمین‌اند.",
+       "en": "The socks are on the floor.",
+       "symbole": [
+        "Die Socken=pNan",
+        "auf dem Boden=praep_wechsel+mDan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Diese Ausdrücke hörst du oft",
+     "headingFA": "این‌ها را زیاد می‌شنوی",
+     "headingEN": "You will hear these often",
+     "bodyDE": "im ersten Stock, im Erdgeschoss, in der Zeitung, auf Seite 10, auf dem Zettel, am Telefon, am Computer, vor dem Fernseher, am Tisch.",
+     "teile": [
+      {
+       "fa": "این ترکیب‌ها را یک‌جا حفظ کن:",
+       "en": "Learn these as whole phrases:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "im Erdgeschoss",
+         "fa": "در طبقه‌ی همکف",
+         "en": "on the ground floor"
+        },
+        {
+         "de": "im zweiten Stock",
+         "fa": "در طبقه‌ی دوم",
+         "en": "on the second floor"
+        },
+        {
+         "de": "in der Zeitung",
+         "fa": "در روزنامه",
+         "en": "in the newspaper"
+        },
+        {
+         "de": "auf Seite 10",
+         "fa": "در صفحه‌ی ۱۰",
+         "en": "on page 10"
+        },
+        {
+         "de": "am Telefon",
+         "fa": "پای تلفن",
+         "en": "on the phone"
+        },
+        {
+         "de": "am Computer",
+         "fa": "پای کامپیوتر",
+         "en": "at the computer"
+        },
+        {
+         "de": "vor dem Fernseher",
+         "fa": "جلوی تلویزیون",
+         "en": "in front of the TV"
+        }
+       ]
+      },
+      {
+       "de": "Papa ist gerade **am** Telefon.",
+       "fa": "بابا الان پای تلفن است.",
+       "en": "Dad is on the phone right now."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Im Kühlschrank ist noch Milch.",
+     "meaningFA": "در یخچال هنوز شیر هست.",
+     "meaningEN": "There is still milk in the fridge.",
+     "symbole": [
+      "Im Kühlschrank=praep_artikel_dativ:m+mDn"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Vor dem Supermarkt warten zwei Hunde.",
+     "meaningFA": "جلوی سوپرمارکت دو سگ منتظرند.",
+     "meaningEN": "Two dogs are waiting in front of the supermarket.",
+     "symbole": [
+      "Vor dem Supermarkt=praep_wechsel+mDan"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Über dem Sofa hängt eine Uhr.",
+     "meaningFA": "بالای مبل یک ساعت آویزان است.",
+     "meaningEN": "A clock hangs above the sofa.",
+     "symbole": [
+      "Über dem Sofa=praep_wechsel+nDan",
+      "eine Uhr=fNun"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Neben meiner Schule ist ein Park.",
+     "meaningFA": "کنار مدرسه‌ام یک پارک است.",
+     "meaningEN": "There is a park next to my school.",
+     "symbole": [
+      "Neben meiner Schule=praep_wechsel+fDun",
+      "ein Park=mNun"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Zwischen den Bäumen steht eine Bank.",
+     "meaningFA": "بین درخت‌ها یک نیمکت است.",
+     "meaningEN": "There is a bench between the trees.",
+     "symbole": [
+      "Zwischen den Bäumen=praep_wechsel+pDan",
+      "eine Bank=fNun"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Wir wohnen im dritten Stock.",
+     "meaningFA": "ما در طبقه‌ی سوم زندگی می‌کنیم.",
+     "meaningEN": "We live on the third floor."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Neun Präpositionen: Wo?",
+     "titleFA": "نُه حرف اضافه: کجا؟",
+     "titleEN": "Nine prepositions: where?",
+     "style": "simple",
+     "columns": [
+      "Wo?",
+      "Mit Dativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "in",
+       "cells": [
+        "innen",
+        "im Schrank"
+       ]
+      },
+      {
+       "rowLabel": "an",
+       "cells": [
+        "am Rand",
+        "an der Wand"
+       ]
+      },
+      {
+       "rowLabel": "auf",
+       "cells": [
+        "oben, Kontakt",
+        "auf dem Tisch"
+       ]
+      },
+      {
+       "rowLabel": "über",
+       "cells": [
+        "oben, kein Kontakt",
+        "über dem Bett"
+       ]
+      },
+      {
+       "rowLabel": "unter",
+       "cells": [
+        "unten",
+        "unter dem Teppich"
+       ]
+      },
+      {
+       "rowLabel": "vor",
+       "cells": [
+        "vorn",
+        "vor der Schule"
+       ]
+      },
+      {
+       "rowLabel": "hinter",
+       "cells": [
+        "hinten",
+        "hinter dem Haus"
+       ]
+      },
+      {
+       "rowLabel": "neben",
+       "cells": [
+        "an der Seite",
+        "neben der Lampe"
+       ]
+      },
+      {
+       "rowLabel": "zwischen",
+       "cells": [
+        "in der Mitte",
+        "zwischen den Stühlen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Der Artikel nach Wo?",
+     "titleFA": "آرتیکل بعد از کجا",
+     "titleEN": "The article after where",
+     "style": "simple",
+     "columns": [
+      "Nominativ",
+      "Wo? (Dativ)"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin",
+       "cells": [
+        "der Schrank",
+        "im Schrank, neben dem Schrank"
+       ]
+      },
+      {
+       "rowLabel": "neutral",
+       "cells": [
+        "das Haus",
+        "im Haus, vor dem Haus"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "die Küche",
+        "in der Küche, neben der Küche"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "die Häuser",
+        "in den Häusern, hinter den Häusern"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "wechselpraepositionen",
+    "lokale-praepositionen",
+    "dativ-artikel"
+   ],
+   "exerciseSlugs": [
+    "ex-wo-mit-dativ-k1",
+    "ex-wo-mit-dativ-k2",
+    "ex-wo-mit-dativ-k3",
+    "ex-wo-mit-dativ-k4",
+    "ex-wo-mit-dativ-k5",
+    "ex-wo-mit-dativ-k6",
+    "ex-wo-mit-dativ-k7",
+    "ex-wo-mit-dativ-k8",
+    "ex-wo-mit-dativ-k9",
+    "ex-wo-mit-dativ-k10",
+    "ex-wo-mit-dativ-k11",
+    "ex-wo-mit-dativ-k12",
+    "ex-wo-mit-dativ-k13",
+    "ex-wo-mit-dativ-k14",
+    "ex-wo-mit-dativ-k15",
+    "ex-wo-mit-dativ-k16",
+    "ex-wo-mit-dativ-k17",
+    "ex-wo-mit-dativ-k18",
+    "ex-wo-mit-dativ-k19",
+    "ex-wo-mit-dativ-k20",
+    "ex-wo-mit-dativ-k21",
+    "ex-wo-mit-dativ-k22",
+    "ex-wo-mit-dativ-k23",
+    "ex-wo-mit-dativ-k24",
+    "ex-wo-mit-dativ-k25",
+    "ex-wo-mit-dativ-k26",
+    "ex-wo-mit-dativ-k27",
+    "ex-wo-mit-dativ-k28",
+    "ex-wo-mit-dativ-k29",
+    "ex-wo-mit-dativ-k30",
+    "ex-wo-mit-dativ-k31",
+    "ex-wo-mit-dativ-k32",
+    "ex-wo-mit-dativ-k33",
+    "ex-wo-mit-dativ-k34",
+    "ex-wo-mit-dativ-k35",
+    "ex-wo-mit-dativ-k36",
+    "ex-wo-mit-dativ-k37",
+    "ex-wo-mit-dativ-k38",
+    "ex-wo-mit-dativ-k39",
+    "ex-wo-mit-dativ-k40",
+    "ex-wo-mit-dativ-k41",
+    "ex-wo-mit-dativ-k42",
+    "ex-wo-mit-dativ-k43",
+    "ex-wo-mit-dativ-k44",
+    "ex-wo-mit-dativ-k45",
+    "ex-wo-mit-dativ-k46",
+    "ex-wo-mit-dativ-k47",
+    "ex-wo-mit-dativ-k48"
    ]
   },
   {
@@ -1700,6 +2341,142 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Das Verb hilft",
+     "headingFA": "از روی فعل بفهم",
+     "headingEN": "The verb helps",
+     "bodyDE": "Verben mit Ziel: gehen, fahren, fliegen, bringen, steigen, fallen, legen, stellen ⇒ Wohin? + Akkusativ. Verben ohne Ziel: sein, wohnen, sitzen, stehen, liegen, bleiben, arbeiten ⇒ Wo? + Dativ.",
+     "teile": [
+      {
+       "fa": "این فعل‌ها مقصد دارند، پس بیشتر با Akkusativ می‌آیند:",
+       "en": "These verbs have a destination, so they usually take the accusative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "gehen, fahren, fliegen",
+         "fa": "رفتن، با وسیله رفتن، پرواز کردن",
+         "en": "to go, to drive, to fly"
+        },
+        {
+         "de": "bringen, tragen",
+         "fa": "آوردن و بردن، حمل کردن",
+         "en": "to bring, to carry"
+        },
+        {
+         "de": "steigen, fallen",
+         "fa": "بالا رفتن، افتادن",
+         "en": "to climb, to fall"
+        },
+        {
+         "de": "legen, stellen",
+         "fa": "گذاشتن",
+         "en": "to put"
+        }
+       ]
+      },
+      {
+       "fa": "این‌ها فقط می‌گویند کسی یا چیزی کجاست، پس Dativ دارند:",
+       "en": "These only say where someone or something is, so they take the dative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sein, bleiben",
+         "fa": "بودن، ماندن",
+         "en": "to be, to stay"
+        },
+        {
+         "de": "wohnen, arbeiten",
+         "fa": "زندگی کردن، کار کردن",
+         "en": "to live, to work"
+        },
+        {
+         "de": "sitzen, stehen, liegen",
+         "fa": "نشسته، ایستاده یا خوابیده بودن",
+         "en": "to sit, to stand, to lie"
+        }
+       ]
+      },
+      {
+       "de": "Der Schlüssel fällt **in den** Schnee.",
+       "fa": "کلید توی برف می‌افتد.",
+       "en": "The key falls into the snow.",
+       "symbole": [
+        "Der Schlüssel=mNan",
+        "in den Schnee=praep_wechsel+mAan"
+       ]
+      },
+      {
+       "de": "Der Schlüssel liegt **im** Schnee.",
+       "fa": "کلید توی برف است.",
+       "en": "The key is lying in the snow.",
+       "symbole": [
+        "Der Schlüssel=mNan",
+        "im Schnee=praep_artikel_dativ:m+mDn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "Ein Bild für alle neun: Wohin?",
+     "headingFA": "همان نُه تا، این بار با مقصد",
+     "headingEN": "The same nine, now with a destination",
+     "bodyDE": "Der Vogel fliegt auf das Dach, über das Haus, hinter den Baum. Danach ist er auf dem Dach, über dem Haus, hinter dem Baum.",
+     "teile": [
+      {
+       "fa": "یک پرنده را تصور کن که از جایی به جای دیگر می‌پرد:",
+       "en": "Imagine a bird flying from place to place:"
+      },
+      {
+       "de": "Der Vogel fliegt **auf das** Dach.",
+       "fa": "پرنده روی سقف می‌پرد.",
+       "en": "The bird flies onto the roof.",
+       "symbole": [
+        "Der Vogel=mNan",
+        "auf das Dach=praep_wechsel+nAan"
+       ]
+      },
+      {
+       "de": "Dann fliegt er **hinter den** Baum.",
+       "fa": "بعد پشت درخت می‌پرد.",
+       "en": "Then it flies behind the tree.",
+       "symbole": [
+        "hinter den Baum=praep_wechsel+mAan"
+       ]
+      },
+      {
+       "de": "Jetzt sitzt er **hinter dem** Baum.",
+       "fa": "حالا پشت درخت نشسته است.",
+       "en": "Now it is sitting behind the tree.",
+       "symbole": [
+        "hinter dem Baum=praep_wechsel+mDan"
+       ]
+      },
+      {
+       "fa": "در جمع فقط یک حرف فرق دارد:",
+       "en": "In the plural only one letter changes:"
+      },
+      {
+       "de": "Wir fahren **in die** Berge.",
+       "fa": "به کوهستان می‌رویم.",
+       "en": "We are going to the mountains.",
+       "symbole": [
+        "in die Berge=praep_wechsel+pAan"
+       ]
+      },
+      {
+       "de": "Wir wandern **in den** Bergen.",
+       "fa": "در کوهستان پیاده‌روی می‌کنیم.",
+       "en": "We are hiking in the mountains.",
+       "symbole": [
+        "in den Bergen=praep_wechsel+pDan"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1786,7 +2563,28 @@
       "Das Bild=nNan",
       "an der Wand=praep_wechsel+fDan"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Oma steigt auf einen Stuhl, das ist gefährlich!",
+     "meaningFA": "مادربزرگ روی صندلی می‌رود، خطرناک است!",
+     "meaningEN": "Grandma is climbing on a chair, that's dangerous!",
+     "symbole": [
+      "auf einen Stuhl=praep_wechsel+mAun"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Heute gehen wir ins Museum, gestern waren wir im Zoo.",
+     "meaningFA": "امروز به موزه می‌رویم، دیروز در باغ‌وحش بودیم.",
+     "meaningEN": "Today we're going to the museum, yesterday we were at the zoo.",
+     "symbole": [
+      "im Zoo=praep_artikel_dativ:m+mDn"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -1926,7 +2724,53 @@
     "ex-poswp-4",
     "ex-poswp-5",
     "ex-poswp-6",
-    "ex-poswp-7"
+    "ex-poswp-7",
+    "ex-wechselpraepositionen-k1",
+    "ex-wechselpraepositionen-k2",
+    "ex-wechselpraepositionen-k3",
+    "ex-wechselpraepositionen-k4",
+    "ex-wechselpraepositionen-k5",
+    "ex-wechselpraepositionen-k6",
+    "ex-wechselpraepositionen-k7",
+    "ex-wechselpraepositionen-k8",
+    "ex-wechselpraepositionen-k9",
+    "ex-wechselpraepositionen-k10",
+    "ex-wechselpraepositionen-k11",
+    "ex-wechselpraepositionen-k12",
+    "ex-wechselpraepositionen-k13",
+    "ex-wechselpraepositionen-k14",
+    "ex-wechselpraepositionen-k15",
+    "ex-wechselpraepositionen-k16",
+    "ex-wechselpraepositionen-k17",
+    "ex-wechselpraepositionen-k18",
+    "ex-wechselpraepositionen-k19",
+    "ex-wechselpraepositionen-k20",
+    "ex-wechselpraepositionen-k21",
+    "ex-wechselpraepositionen-k22",
+    "ex-wechselpraepositionen-k23",
+    "ex-wechselpraepositionen-k24",
+    "ex-wechselpraepositionen-k25",
+    "ex-wechselpraepositionen-k26",
+    "ex-wechselpraepositionen-k27",
+    "ex-wechselpraepositionen-k28",
+    "ex-wechselpraepositionen-k29",
+    "ex-wechselpraepositionen-k30",
+    "ex-wechselpraepositionen-k31",
+    "ex-wechselpraepositionen-k32",
+    "ex-wechselpraepositionen-k33",
+    "ex-wechselpraepositionen-k34",
+    "ex-wechselpraepositionen-k35",
+    "ex-wechselpraepositionen-k36",
+    "ex-wechselpraepositionen-k37",
+    "ex-wechselpraepositionen-k38",
+    "ex-wechselpraepositionen-k39",
+    "ex-wechselpraepositionen-k40",
+    "ex-wechselpraepositionen-k41",
+    "ex-wechselpraepositionen-k42",
+    "ex-wechselpraepositionen-k43",
+    "ex-wechselpraepositionen-k44",
+    "ex-wechselpraepositionen-k45",
+    "ex-wechselpraepositionen-k46"
    ]
   },
   {
@@ -2943,6 +3787,148 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Drei Fragen, drei Antworten",
+     "headingFA": "سه سؤال، سه جواب",
+     "headingEN": "Three questions, three answers",
+     "bodyDE": "Räume, Städte, Länder: in, nach oder in, aus. Wasser und Rand: an, an, von. Flächen: auf, auf, von. Personen, Firmen, Aktivitäten: bei, zu, von.",
+     "teile": [
+      {
+       "fa": "هر جا یک گروه است. هر گروه برای سه سؤال سه حرف اضافه دارد:",
+       "en": "Every place belongs to a group. Each group has three prepositions for the three questions:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "im Kino, ins Kino, aus dem Kino",
+         "fa": "داخل جایی",
+         "en": "inside"
+        },
+        {
+         "de": "am Strand, an den Strand, vom Strand",
+         "fa": "کنار آب",
+         "en": "by the water"
+        },
+        {
+         "de": "auf dem Sportplatz, auf den Sportplatz, vom Sportplatz",
+         "fa": "سطح باز",
+         "en": "open area"
+        },
+        {
+         "de": "beim Arzt, zum Arzt, vom Arzt",
+         "fa": "آدم، شرکت، برنامه",
+         "en": "person, company, activity"
+        }
+       ]
+      },
+      {
+       "de": "Sie kommt gerade **vom** Strand.",
+       "fa": "تازه از ساحل می‌آید.",
+       "en": "She is just coming from the beach.",
+       "symbole": [
+        "vom Strand=praep_artikel_dativ:m+mDn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "am, im und auf dem Wasser",
+     "headingFA": "کنار آب، در آب، روی آب",
+     "headingEN": "By, in and on the water",
+     "bodyDE": "Am Wasser: Man geht spazieren. Im Wasser: Man schwimmt. Auf dem Wasser: Ein Boot fährt.",
+     "teile": [
+      {
+       "fa": "یک کلمه، سه جای مختلف:",
+       "en": "One word, three different places:"
+      },
+      {
+       "de": "Papa sitzt **am** See und liest.",
+       "fa": "بابا کنار دریاچه نشسته و کتاب می‌خواند.",
+       "en": "Dad is sitting by the lake, reading.",
+       "analyse": [
+        {
+         "de": "am",
+         "fa": "کنار آب",
+         "en": "by the water"
+        }
+       ],
+       "symbole": [
+        "am See=praep_artikel_dativ:m+mDn"
+       ]
+      },
+      {
+       "de": "Die Kinder schwimmen **im** See.",
+       "fa": "بچه‌ها در دریاچه شنا می‌کنند.",
+       "en": "The children are swimming in the lake.",
+       "analyse": [
+        {
+         "de": "im",
+         "fa": "داخل آب",
+         "en": "in the water"
+        }
+       ],
+       "symbole": [
+        "Die Kinder=pNan",
+        "im See=praep_artikel_dativ:m+mDn"
+       ]
+      },
+      {
+       "de": "Ein Boot fährt **auf dem** See.",
+       "fa": "یک قایق روی دریاچه می‌رود.",
+       "en": "A boat is sailing on the lake.",
+       "analyse": [
+        {
+         "de": "auf dem",
+         "fa": "روی آب",
+         "en": "on the water"
+        }
+       ],
+       "symbole": [
+        "Ein Boot=nNun",
+        "auf dem See=praep_wechsel+mDan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "Firmen, Aktivitäten, Personen",
+     "headingFA": "شرکت، برنامه، آدم",
+     "headingEN": "Companies, activities, people",
+     "bodyDE": "Bei Firmen und Aktivitäten ist es wie bei Personen: Ich arbeite bei Bosch. Wir gehen zum Picknick. Sie kommt von der Prüfung.",
+     "teile": [
+      {
+       "fa": "شرکت و برنامه مثل آدم‌اند: bei، zu و von می‌گیرند:",
+       "en": "Companies and activities work like people, with bei, zu and von:"
+      },
+      {
+       "de": "Mein Bruder arbeitet **bei** Bosch.",
+       "fa": "برادرم در بوش کار می‌کند.",
+       "en": "My brother works at Bosch.",
+       "symbole": [
+        "Mein Bruder=mNun"
+       ]
+      },
+      {
+       "de": "Morgen muss ich **zur** Prüfung.",
+       "fa": "فردا باید به امتحان بروم.",
+       "en": "Tomorrow I have to go to the exam.",
+       "symbole": [
+        "zur Prüfung=praep_artikel_dativ:f+fDn"
+       ]
+      },
+      {
+       "de": "Alle sind **beim** Picknick.",
+       "fa": "همه در پیک‌نیک‌اند.",
+       "en": "Everyone is at the picnic.",
+       "symbole": [
+        "beim Picknick=praep_artikel_dativ:n+nDn"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -3001,7 +3987,29 @@
       "Die Kinder=pNan",
       "im Park=praep_artikel_dativ:m+mDn"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Kommst du mit auf den Tennisplatz?",
+     "meaningFA": "همراهم به زمین تنیس می‌آیی؟",
+     "meaningEN": "Are you coming to the tennis court?",
+     "symbole": [
+      "auf den Tennisplatz=praep_wechsel+mAan"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Nach der Arbeit gehe ich noch schnell zur Bank.",
+     "meaningFA": "بعد از کار زود سری به بانک می‌زنم.",
+     "meaningEN": "After work I'm quickly going to the bank.",
+     "symbole": [
+      "Nach der Arbeit=praep_dativ+fDan",
+      "zur Bank=praep_artikel_dativ:f+fDn"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -3074,7 +4082,57 @@
     "ex-lokpraep-5",
     "ex-lokpraep-6",
     "ex-lokpraep-7",
-    "ex-lokpraep-8"
+    "ex-lokpraep-8",
+    "ex-lokale-praepositionen-k1",
+    "ex-lokale-praepositionen-k2",
+    "ex-lokale-praepositionen-k3",
+    "ex-lokale-praepositionen-k4",
+    "ex-lokale-praepositionen-k5",
+    "ex-lokale-praepositionen-k6",
+    "ex-lokale-praepositionen-k7",
+    "ex-lokale-praepositionen-k8",
+    "ex-lokale-praepositionen-k9",
+    "ex-lokale-praepositionen-k10",
+    "ex-lokale-praepositionen-k11",
+    "ex-lokale-praepositionen-k12",
+    "ex-lokale-praepositionen-k13",
+    "ex-lokale-praepositionen-k14",
+    "ex-lokale-praepositionen-k15",
+    "ex-lokale-praepositionen-k16",
+    "ex-lokale-praepositionen-k17",
+    "ex-lokale-praepositionen-k18",
+    "ex-lokale-praepositionen-k19",
+    "ex-lokale-praepositionen-k20",
+    "ex-lokale-praepositionen-k21",
+    "ex-lokale-praepositionen-k22",
+    "ex-lokale-praepositionen-k23",
+    "ex-lokale-praepositionen-k24",
+    "ex-lokale-praepositionen-k25",
+    "ex-lokale-praepositionen-k26",
+    "ex-lokale-praepositionen-k27",
+    "ex-lokale-praepositionen-k28",
+    "ex-lokale-praepositionen-k29",
+    "ex-lokale-praepositionen-k30",
+    "ex-lokale-praepositionen-k31",
+    "ex-lokale-praepositionen-k32",
+    "ex-lokale-praepositionen-k33",
+    "ex-lokale-praepositionen-k34",
+    "ex-lokale-praepositionen-k35",
+    "ex-lokale-praepositionen-k36",
+    "ex-lokale-praepositionen-k37",
+    "ex-lokale-praepositionen-k38",
+    "ex-lokale-praepositionen-k39",
+    "ex-lokale-praepositionen-k40",
+    "ex-lokale-praepositionen-k41",
+    "ex-lokale-praepositionen-k42",
+    "ex-lokale-praepositionen-k43",
+    "ex-lokale-praepositionen-k44",
+    "ex-lokale-praepositionen-k45",
+    "ex-lokale-praepositionen-k46",
+    "ex-lokale-praepositionen-k47",
+    "ex-lokale-praepositionen-k48",
+    "ex-lokale-praepositionen-k49",
+    "ex-lokale-praepositionen-k50"
    ]
   },
   {
@@ -19457,6 +20515,4807 @@
      "de": "Ohne dich macht Einkaufen keinen Spaß!",
      "fa": "خرید بدون تو کیف ندارد!",
      "en": "Shopping is no fun without you!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k1",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Wo ist es? Ergänze die Präposition.",
+   "promptFA": "کجاست؟ حرف اضافه را کامل کن.",
+   "promptEN": "Where is it? Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es regnet. Die Leute stehen ___ einem Dach und warten.",
+    "correctAnswer": "unter",
+    "alternatives": [
+     "über",
+     "auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, an, auf, vor, hinter, über, unter, neben, zwischen: Achte auf das Bild im Kopf.",
+   "erklaerung": [
+    {
+     "fa": "جای چیز را در ذهن تصور کن: زیر، بالا، جلو، پشت، کنار، بین.",
+     "en": "Picture the position: under, above, in front, behind, next to, between."
+    },
+    {
+     "de": "Es regnet. Die Leute stehen unter einem Dach und warten.",
+     "fa": "باران می‌بارد. مردم زیر یک سقف ایستاده‌اند و منتظرند.",
+     "en": "It is raining. People are standing under a roof, waiting."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k2",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Wo ist es? Ergänze die Präposition.",
+   "promptFA": "کجاست؟ حرف اضافه را کامل کن.",
+   "promptEN": "Where is it? Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Mond steht ___ den Häusern.",
+    "correctAnswer": "über",
+    "alternatives": [
+     "unter",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, an, auf, vor, hinter, über, unter, neben, zwischen: Achte auf das Bild im Kopf.",
+   "erklaerung": [
+    {
+     "fa": "جای چیز را در ذهن تصور کن: زیر، بالا، جلو، پشت، کنار، بین.",
+     "en": "Picture the position: under, above, in front, behind, next to, between."
+    },
+    {
+     "de": "Der Mond steht über den Häusern.",
+     "fa": "ماه بالای خانه‌هاست.",
+     "en": "The moon is above the houses."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k3",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Wo ist es? Ergänze die Präposition.",
+   "promptFA": "کجاست؟ حرف اضافه را کامل کن.",
+   "promptEN": "Where is it? Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich sehe dich nicht, du stehst ___ der Tür!",
+    "correctAnswer": "hinter",
+    "alternatives": [
+     "über",
+     "auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, an, auf, vor, hinter, über, unter, neben, zwischen: Achte auf das Bild im Kopf.",
+   "erklaerung": [
+    {
+     "fa": "جای چیز را در ذهن تصور کن: زیر، بالا، جلو، پشت، کنار، بین.",
+     "en": "Picture the position: under, above, in front, behind, next to, between."
+    },
+    {
+     "de": "Ich sehe dich nicht, du stehst hinter der Tür!",
+     "fa": "نمی‌بینمت، پشت در ایستاده‌ای!",
+     "en": "I can't see you, you're behind the door!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k4",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Wo ist es? Ergänze die Präposition.",
+   "promptFA": "کجاست؟ حرف اضافه را کامل کن.",
+   "promptEN": "Where is it? Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Lehrer steht ___ der Klasse und erklärt etwas.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "unter",
+     "über"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, an, auf, vor, hinter, über, unter, neben, zwischen: Achte auf das Bild im Kopf.",
+   "erklaerung": [
+    {
+     "fa": "جای چیز را در ذهن تصور کن: زیر، بالا، جلو، پشت، کنار، بین.",
+     "en": "Picture the position: under, above, in front, behind, next to, between."
+    },
+    {
+     "de": "Der Lehrer steht vor der Klasse und erklärt etwas.",
+     "fa": "معلم جلوی کلاس ایستاده و چیزی توضیح می‌دهد.",
+     "en": "The teacher is standing in front of the class, explaining something."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k5",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Wo ist es? Ergänze die Präposition.",
+   "promptFA": "کجاست؟ حرف اضافه را کامل کن.",
+   "promptEN": "Where is it? Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mittwoch ist ___ Dienstag und Donnerstag.",
+    "correctAnswer": "zwischen",
+    "alternatives": [
+     "neben",
+     "über"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, an, auf, vor, hinter, über, unter, neben, zwischen: Achte auf das Bild im Kopf.",
+   "erklaerung": [
+    {
+     "fa": "جای چیز را در ذهن تصور کن: زیر، بالا، جلو، پشت، کنار، بین.",
+     "en": "Picture the position: under, above, in front, behind, next to, between."
+    },
+    {
+     "de": "Mittwoch ist zwischen Dienstag und Donnerstag.",
+     "fa": "چهارشنبه بین سه‌شنبه و پنجشنبه است.",
+     "en": "Wednesday is between Tuesday and Thursday."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k6",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Wo ist es? Ergänze die Präposition.",
+   "promptFA": "کجاست؟ حرف اضافه را کامل کن.",
+   "promptEN": "Where is it? Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Kino sitze ich immer ___ meiner Freundin.",
+    "correctAnswer": "neben",
+    "alternatives": [
+     "über",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, an, auf, vor, hinter, über, unter, neben, zwischen: Achte auf das Bild im Kopf.",
+   "erklaerung": [
+    {
+     "fa": "جای چیز را در ذهن تصور کن: زیر، بالا، جلو، پشت، کنار، بین.",
+     "en": "Picture the position: under, above, in front, behind, next to, between."
+    },
+    {
+     "de": "Im Kino sitze ich immer neben meiner Freundin.",
+     "fa": "در سینما همیشه کنار دوستم می‌نشینم.",
+     "en": "At the cinema I always sit next to my friend."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k7",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Wo ist es? Ergänze die Präposition.",
+   "promptFA": "کجاست؟ حرف اضافه را کامل کن.",
+   "promptEN": "Where is it? Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Hut ist ___ dem Kopf.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "in",
+     "unter"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, an, auf, vor, hinter, über, unter, neben, zwischen: Achte auf das Bild im Kopf.",
+   "erklaerung": [
+    {
+     "fa": "جای چیز را در ذهن تصور کن: زیر، بالا، جلو، پشت، کنار، بین.",
+     "en": "Picture the position: under, above, in front, behind, next to, between."
+    },
+    {
+     "de": "Der Hut ist auf dem Kopf.",
+     "fa": "کلاه روی سر است.",
+     "en": "The hat is on the head."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k8",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Wo ist es? Ergänze die Präposition.",
+   "promptFA": "کجاست؟ حرف اضافه را کامل کن.",
+   "promptEN": "Where is it? Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Pflaster klebt ___ meinem Finger.",
+    "correctAnswer": "an",
+    "alternatives": [
+     "in",
+     "unter"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, an, auf, vor, hinter, über, unter, neben, zwischen: Achte auf das Bild im Kopf.",
+   "erklaerung": [
+    {
+     "fa": "جای چیز را در ذهن تصور کن: زیر، بالا، جلو، پشت، کنار، بین.",
+     "en": "Picture the position: under, above, in front, behind, next to, between."
+    },
+    {
+     "de": "Das Pflaster klebt an meinem Finger.",
+     "fa": "چسب زخم به انگشتم چسبیده است.",
+     "en": "The plaster is on my finger."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k9",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "in, an oder auf?",
+   "promptFA": "in، an یا auf؟",
+   "promptEN": "in, an or auf?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo ist die Milch? – ___ dem Glas.",
+    "correctAnswer": "In",
+    "alternatives": [
+     "An",
+     "Auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "in: innen, in einem Raum oder in einer Flasche",
+   "erklaerung": [
+    {
+     "fa": "داخل یک فضا یا ظرف in می‌آید.",
+     "en": "Use in for the inside of a room or a container."
+    },
+    {
+     "de": "Wo ist die Milch? – In dem Glas.",
+     "fa": "شیر کجاست؟ در لیوان.",
+     "en": "Where is the milk? In the glass."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k10",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "in, an oder auf?",
+   "promptFA": "in، an یا auf؟",
+   "promptEN": "in, an or auf?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo ist das Glas? – ___ dem Tisch.",
+    "correctAnswer": "Auf",
+    "alternatives": [
+     "An",
+     "In"
+    ]
+   },
+   "explanationAfterAnswerDE": "auf: oben drauf, mit Kontakt",
+   "erklaerung": [
+    {
+     "fa": "روی سطح افقی auf می‌آید.",
+     "en": "Use auf for on top of a surface."
+    },
+    {
+     "de": "Wo ist das Glas? – Auf dem Tisch.",
+     "fa": "لیوان کجاست؟ روی میز.",
+     "en": "Where is the glass? On the table."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k11",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "in, an oder auf?",
+   "promptFA": "in، an یا auf؟",
+   "promptEN": "in, an or auf?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo hängt der Spiegel? – ___ der Wand.",
+    "correctAnswer": "An",
+    "alternatives": [
+     "Auf",
+     "In"
+    ]
+   },
+   "explanationAfterAnswerDE": "an: am Rand oder an einer Wand, mit Kontakt",
+   "erklaerung": [
+    {
+     "fa": "کنار چیزی یا روی سطح عمودی مثل دیوار و سقف an می‌آید.",
+     "en": "Use an for the edge of something or a vertical surface such as a wall, also a ceiling."
+    },
+    {
+     "de": "Wo hängt der Spiegel? – An der Wand.",
+     "fa": "آینه کجا آویزان است؟ به دیوار.",
+     "en": "Where does the mirror hang? On the wall."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k12",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "in, an oder auf?",
+   "promptFA": "in، an یا auf؟",
+   "promptEN": "in, an or auf?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo schläft der Hund? – ___ dem Teppich.",
+    "correctAnswer": "Auf",
+    "alternatives": [
+     "An",
+     "In"
+    ]
+   },
+   "explanationAfterAnswerDE": "auf: oben drauf, mit Kontakt",
+   "erklaerung": [
+    {
+     "fa": "روی سطح افقی auf می‌آید.",
+     "en": "Use auf for on top of a surface."
+    },
+    {
+     "de": "Wo schläft der Hund? – Auf dem Teppich.",
+     "fa": "سگ کجا می‌خوابد؟ روی فرش.",
+     "en": "Where does the dog sleep? On the rug."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k13",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "in, an oder auf?",
+   "promptFA": "in، an یا auf؟",
+   "promptEN": "in, an or auf?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo sind die Schlüssel? – ___ der Tasche.",
+    "correctAnswer": "In",
+    "alternatives": [
+     "An",
+     "Auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "in: innen, in einem Raum oder in einer Flasche",
+   "erklaerung": [
+    {
+     "fa": "داخل یک فضا یا ظرف in می‌آید.",
+     "en": "Use in for the inside of a room or a container."
+    },
+    {
+     "de": "Wo sind die Schlüssel? – In der Tasche.",
+     "fa": "کلیدها کجا هستند؟ در کیف.",
+     "en": "Where are the keys? In the bag."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k14",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "in, an oder auf?",
+   "promptFA": "in، an یا auf؟",
+   "promptEN": "in, an or auf?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo ist der Knopf? – ___ dem Hemd.",
+    "correctAnswer": "An",
+    "alternatives": [
+     "In",
+     "Auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "an: am Rand oder an einer Wand, mit Kontakt",
+   "erklaerung": [
+    {
+     "fa": "کنار چیزی یا روی سطح عمودی مثل دیوار و سقف an می‌آید.",
+     "en": "Use an for the edge of something or a vertical surface such as a wall, also a ceiling."
+    },
+    {
+     "de": "Wo ist der Knopf? – An dem Hemd.",
+     "fa": "دکمه کجاست؟ به پیراهن.",
+     "en": "Where is the button? On the shirt."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k15",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "in, an oder auf?",
+   "promptFA": "in، an یا auf؟",
+   "promptEN": "in, an or auf?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo ist Oma? – ___ dem Garten.",
+    "correctAnswer": "In",
+    "alternatives": [
+     "An",
+     "Auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "in: innen, in einem Raum oder in einer Flasche",
+   "erklaerung": [
+    {
+     "fa": "داخل یک فضا یا ظرف in می‌آید.",
+     "en": "Use in for the inside of a room or a container."
+    },
+    {
+     "de": "Wo ist Oma? – In dem Garten.",
+     "fa": "مادربزرگ کجاست؟ در باغ.",
+     "en": "Where is Grandma? In the garden."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k16",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "in, an oder auf?",
+   "promptFA": "in، an یا auf؟",
+   "promptEN": "in, an or auf?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo wartest du? – ___ der Bushaltestelle.",
+    "correctAnswer": "An",
+    "alternatives": [
+     "In",
+     "Auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "an: am Rand oder an einer Wand, mit Kontakt",
+   "erklaerung": [
+    {
+     "fa": "کنار چیزی یا روی سطح عمودی مثل دیوار و سقف an می‌آید.",
+     "en": "Use an for the edge of something or a vertical surface such as a wall, also a ceiling."
+    },
+    {
+     "de": "Wo wartest du? – An der Bushaltestelle.",
+     "fa": "کجا منتظری؟ در ایستگاه اتوبوس.",
+     "en": "Where are you waiting? At the bus stop."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k17",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Zimmer ist klein. Neben ___ Bett steht ein Regal. (das Bett)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Mein Zimmer ist klein. Neben dem Bett steht ein Regal.",
+     "fa": "اتاقم کوچک است. کنار تخت یک قفسه است.",
+     "en": "My room is small. Next to the bed is a shelf."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k18",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auf ___ Regal stehen viele Bücher. (das Regal)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Auf dem Regal stehen viele Bücher.",
+     "fa": "روی قفسه کتاب‌های زیادی است.",
+     "en": "There are many books on the shelf."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k19",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Über ___ Lampe sitzt eine Spinne. (die Lampe)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: die wird der",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: die می‌شود der.",
+     "en": "The question is where, so dative: die becomes der."
+    },
+    {
+     "de": "Über der Lampe sitzt eine Spinne.",
+     "fa": "بالای چراغ یک عنکبوت است.",
+     "en": "There is a spider above the lamp."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k20",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unter ___ Schreibtisch liegt mein Rucksack. (der Schreibtisch)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Unter dem Schreibtisch liegt mein Rucksack.",
+     "fa": "زیر میز تحریر کوله‌پشتی‌ام است.",
+     "en": "My rucksack is under the desk."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k21",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hinter ___ Tür hängt meine Jacke. (die Tür)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: die wird der",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: die می‌شود der.",
+     "en": "The question is where, so dative: die becomes der."
+    },
+    {
+     "de": "Hinter der Tür hängt meine Jacke.",
+     "fa": "پشت در ژاکتم آویزان است.",
+     "en": "My jacket is hanging behind the door."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k22",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zwischen ___ Fenstern hängt ein Poster. (die Fenster)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ Plural: den, und das Nomen bekommt meist -n",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست و اسم جمع است: den، و اسم معمولاً یک n می‌گیرد.",
+     "en": "The question is where and the noun is plural: den, and the noun usually adds -n."
+    },
+    {
+     "de": "Zwischen den Fenstern hängt ein Poster.",
+     "fa": "بین پنجره‌ها یک پوستر آویزان است.",
+     "en": "There is a poster between the windows."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k23",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In ___ Ecke steht ein alter Sessel. (die Ecke)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: die wird der",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: die می‌شود der.",
+     "en": "The question is where, so dative: die becomes der."
+    },
+    {
+     "de": "In der Ecke steht ein alter Sessel.",
+     "fa": "در گوشه یک مبل تک‌نفره‌ی قدیمی است.",
+     "en": "There is an old armchair in the corner."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k24",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vor ___ Sessel liegt ein Teppich. (der Sessel)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Vor dem Sessel liegt ein Teppich.",
+     "fa": "جلوی مبل یک فرش است.",
+     "en": "There is a rug in front of the armchair."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k25",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auf ___ Stühlen liegen meine Kleider. (die Stühle)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ Plural: den, und das Nomen bekommt meist -n",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست و اسم جمع است: den، و اسم معمولاً یک n می‌گیرد.",
+     "en": "The question is where and the noun is plural: den, and the noun usually adds -n."
+    },
+    {
+     "de": "Auf den Stühlen liegen meine Kleider.",
+     "fa": "روی صندلی‌ها لباس‌هایم است.",
+     "en": "My clothes are on the chairs."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k26",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Neben ___ Haus ist eine Post. (das Haus)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Neben dem Haus ist eine Post.",
+     "fa": "کنار خانه یک اداره‌ی پست است.",
+     "en": "There is a post office next to the house."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k27",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auf ___ anderen Seite ist ein Café. (die Seite)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: die wird der",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: die می‌شود der.",
+     "en": "The question is where, so dative: die becomes der."
+    },
+    {
+     "de": "Auf der anderen Seite ist ein Café.",
+     "fa": "آن طرف یک کافه است.",
+     "en": "There is a café on the other side."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k28",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را کامل کن.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vor ___ Geschäften stehen viele Fahrräder. (die Geschäfte)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ Plural: den, und das Nomen bekommt meist -n",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست و اسم جمع است: den، و اسم معمولاً یک n می‌گیرد.",
+     "en": "The question is where and the noun is plural: den, and the noun usually adds -n."
+    },
+    {
+     "de": "Vor den Geschäften stehen viele Fahrräder.",
+     "fa": "جلوی مغازه‌ها دوچرخه‌های زیادی است.",
+     "en": "There are many bikes in front of the shops."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k29",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel, zum Beispiel: in der, am, auf dem.",
+   "promptFA": "حرف اضافه و آرتیکل را کامل کن، مثلاً: in der، am، auf dem.",
+   "promptEN": "Fill in the preposition and the article, for example: in der, am, auf dem.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ruf später an, Mama ist gerade ___ Telefon.",
+    "correctAnswer": "am",
+    "alternatives": [
+     "im",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ein fester Ausdruck",
+   "erklaerung": [
+    {
+     "fa": "این یک ترکیب ثابت است؛ یک‌جا حفظ کن.",
+     "en": "This is a fixed phrase; learn it as a whole."
+    },
+    {
+     "de": "Ruf später an, Mama ist gerade am Telefon.",
+     "fa": "بعداً زنگ بزن، مامان الان پای تلفن است.",
+     "en": "Call later, Mum is on the phone right now."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k30",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel, zum Beispiel: in der, am, auf dem.",
+   "promptFA": "حرف اضافه و آرتیکل را کامل کن، مثلاً: in der، am، auf dem.",
+   "promptEN": "Fill in the preposition and the article, for example: in der, am, auf dem.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Büro ist unten, ___ Erdgeschoss.",
+    "correctAnswer": "im",
+    "alternatives": [
+     "am",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ein fester Ausdruck",
+   "erklaerung": [
+    {
+     "fa": "این یک ترکیب ثابت است؛ یک‌جا حفظ کن.",
+     "en": "This is a fixed phrase; learn it as a whole."
+    },
+    {
+     "de": "Das Büro ist unten, im Erdgeschoss.",
+     "fa": "دفتر پایین است، در طبقه‌ی همکف.",
+     "en": "The office is downstairs, on the ground floor."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k31",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel, zum Beispiel: in der, am, auf dem.",
+   "promptFA": "حرف اضافه و آرتیکل را کامل کن، مثلاً: in der، am، auf dem.",
+   "promptEN": "Fill in the preposition and the article, for example: in der, am, auf dem.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was steht heute ___ Zeitung? (die Zeitung)",
+    "correctAnswer": "in der",
+    "alternatives": [
+     "auf der",
+     "an der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: die wird der",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: die می‌شود der.",
+     "en": "The question is where, so dative: die becomes der."
+    },
+    {
+     "de": "Was steht heute in der Zeitung?",
+     "fa": "امروز در روزنامه چه نوشته؟",
+     "en": "What's in the newspaper today?"
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k32",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel, zum Beispiel: in der, am, auf dem.",
+   "promptFA": "حرف اضافه و آرتیکل را کامل کن، مثلاً: in der، am، auf dem.",
+   "promptEN": "Fill in the preposition and the article, for example: in der, am, auf dem.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Lies mal, was ___ Zettel steht! (der Zettel)",
+    "correctAnswer": "auf dem",
+    "alternatives": [
+     "im",
+     "am"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Lies mal, was auf dem Zettel steht!",
+     "fa": "بخوان ببین روی کاغذ چه نوشته!",
+     "en": "Read what it says on the note!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k33",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel, zum Beispiel: in der, am, auf dem.",
+   "promptFA": "حرف اضافه و آرتیکل را کامل کن، مثلاً: in der، am، auf dem.",
+   "promptEN": "Fill in the preposition and the article, for example: in der, am, auf dem.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er arbeitet den ganzen Tag ___ Computer.",
+    "correctAnswer": "am",
+    "alternatives": [
+     "im",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ein fester Ausdruck",
+   "erklaerung": [
+    {
+     "fa": "این یک ترکیب ثابت است؛ یک‌جا حفظ کن.",
+     "en": "This is a fixed phrase; learn it as a whole."
+    },
+    {
+     "de": "Er arbeitet den ganzen Tag am Computer.",
+     "fa": "تمام روز پای کامپیوتر کار می‌کند.",
+     "en": "He works at the computer all day."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k34",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel, zum Beispiel: in der, am, auf dem.",
+   "promptFA": "حرف اضافه و آرتیکل را کامل کن، مثلاً: in der، am، auf dem.",
+   "promptEN": "Fill in the preposition and the article, for example: in der, am, auf dem.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder sitzen schon seit zwei Stunden ___ Fernseher. (der Fernseher)",
+    "correctAnswer": "vor dem",
+    "alternatives": [
+     "im",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Die Kinder sitzen schon seit zwei Stunden vor dem Fernseher.",
+     "fa": "بچه‌ها دو ساعت است جلوی تلویزیون نشسته‌اند.",
+     "en": "The children have been in front of the TV for two hours."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k35",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel, zum Beispiel: in der, am, auf dem.",
+   "promptFA": "حرف اضافه و آرتیکل را کامل کن، مثلاً: in der، am، auf dem.",
+   "promptEN": "Fill in the preposition and the article, for example: in der, am, auf dem.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Brief steckt noch ___ Briefkasten. (der Briefkasten)",
+    "correctAnswer": "im",
+    "alternatives": [
+     "am",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Der Brief steckt noch im Briefkasten.",
+     "fa": "نامه هنوز در صندوق پست است.",
+     "en": "The letter is still in the letterbox."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k36",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel, zum Beispiel: in der, am, auf dem.",
+   "promptFA": "حرف اضافه و آرتیکل را کامل کن، مثلاً: in der، am، auf dem.",
+   "promptEN": "Fill in the preposition and the article, for example: in der, am, auf dem.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Essen ist fertig, alle sitzen schon ___ Tisch.",
+    "correctAnswer": "am",
+    "alternatives": [
+     "im",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ein fester Ausdruck",
+   "erklaerung": [
+    {
+     "fa": "این یک ترکیب ثابت است؛ یک‌جا حفظ کن.",
+     "en": "This is a fixed phrase; learn it as a whole."
+    },
+    {
+     "de": "Das Essen ist fertig, alle sitzen schon am Tisch.",
+     "fa": "غذا آماده است، همه سر میز نشسته‌اند.",
+     "en": "The food is ready, everyone is already at the table."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k37",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Laptop / der Schreibtisch",
+    "instructionDE": "Wo ist es? Schreib mit 'steht auf'. Schreib den ganzen Satz.",
+    "instructionFA": "کجاست؟ با 'steht auf' بنویس. کل جمله را بنویس.",
+    "instructionEN": "Where is it? Write with 'steht auf'. Write the whole sentence.",
+    "correctAnswer": "Der Laptop steht auf dem Schreibtisch."
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Der Laptop steht auf dem Schreibtisch.",
+     "fa": "لپ‌تاپ روی میز تحریر است.",
+     "en": "The laptop is on the desk."
+    }
+   ],
+   "symbole": [
+    "auf dem Schreibtisch=praep_wechsel+mDan"
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k38",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Kalender / die Wand",
+    "instructionDE": "Wo ist es? Schreib mit 'hängt an'. Schreib den ganzen Satz.",
+    "instructionFA": "کجاست؟ با 'hängt an' بنویس. کل جمله را بنویس.",
+    "instructionEN": "Where is it? Write with 'hängt an'. Write the whole sentence.",
+    "correctAnswer": "Der Kalender hängt an der Wand."
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: die wird der",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: die می‌شود der.",
+     "en": "The question is where, so dative: die becomes der."
+    },
+    {
+     "de": "Der Kalender hängt an der Wand.",
+     "fa": "تقویم به دیوار آویزان است.",
+     "en": "The calendar is hanging on the wall."
+    }
+   ],
+   "symbole": [
+    "an der Wand=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k39",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Papierkorb / der Tisch",
+    "instructionDE": "Wo ist es? Schreib mit 'steht unter'. Schreib den ganzen Satz.",
+    "instructionFA": "کجاست؟ با 'steht unter' بنویس. کل جمله را بنویس.",
+    "instructionEN": "Where is it? Write with 'steht unter'. Write the whole sentence.",
+    "correctAnswer": "Der Papierkorb steht unter dem Tisch."
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Der Papierkorb steht unter dem Tisch.",
+     "fa": "سطل کاغذ زیر میز است.",
+     "en": "The waste-paper basket is under the table."
+    }
+   ],
+   "symbole": [
+    "unter dem Tisch=praep_wechsel+mDan"
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k40",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Handy / die Tastatur",
+    "instructionDE": "Wo ist es? Schreib mit 'liegt neben'. Schreib den ganzen Satz.",
+    "instructionFA": "کجاست؟ با 'liegt neben' بنویس. کل جمله را بنویس.",
+    "instructionEN": "Where is it? Write with 'liegt neben'. Write the whole sentence.",
+    "correctAnswer": "Das Handy liegt neben der Tastatur."
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: die wird der",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: die می‌شود der.",
+     "en": "The question is where, so dative: die becomes der."
+    },
+    {
+     "de": "Das Handy liegt neben der Tastatur.",
+     "fa": "گوشی کنار صفحه‌کلید است.",
+     "en": "The phone is next to the keyboard."
+    }
+   ],
+   "symbole": [
+    "neben der Tastatur=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k41",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Hefte / der Schrank",
+    "instructionDE": "Wo sind sie? Schreib mit 'liegen in'. Schreib den ganzen Satz.",
+    "instructionFA": "کجا هستند؟ با 'liegen in' بنویس. کل جمله را بنویس.",
+    "instructionEN": "Where are they? Write with 'liegen in'. Write the whole sentence.",
+    "correctAnswer": "Die Hefte liegen im Schrank."
+   },
+   "explanationAfterAnswerDE": "in + dem = im, an + dem = am",
+   "erklaerung": [
+    {
+     "fa": "فقط dem با in و an یکی می‌شود.",
+     "en": "Only dem merges with in and an."
+    },
+    {
+     "de": "Die Hefte liegen im Schrank.",
+     "fa": "دفترها در کمد هستند.",
+     "en": "The exercise books are in the cupboard."
+    }
+   ],
+   "symbole": [
+    "im Schrank=praep_artikel_dativ:m+mDn"
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k42",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Kabel / der Drucker",
+    "instructionDE": "Wo sind sie? Schreib mit 'liegen hinter'. Schreib den ganzen Satz.",
+    "instructionFA": "کجا هستند؟ با 'liegen hinter' بنویس. کل جمله را بنویس.",
+    "instructionEN": "Where are they? Write with 'liegen hinter'. Write the whole sentence.",
+    "correctAnswer": "Die Kabel liegen hinter dem Drucker."
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Die Kabel liegen hinter dem Drucker.",
+     "fa": "سیم‌ها پشت چاپگر هستند.",
+     "en": "The cables are behind the printer."
+    }
+   ],
+   "symbole": [
+    "hinter dem Drucker=praep_wechsel+mDan"
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k43",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Stuhl / die Heizung",
+    "instructionDE": "Wo ist er? Schreib mit 'steht vor'. Schreib den ganzen Satz.",
+    "instructionFA": "کجاست؟ با 'steht vor' بنویس. کل جمله را بنویس.",
+    "instructionEN": "Where is it? Write with 'steht vor'. Write the whole sentence.",
+    "correctAnswer": "Der Stuhl steht vor der Heizung."
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: die wird der",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: die می‌شود der.",
+     "en": "The question is where, so dative: die becomes der."
+    },
+    {
+     "de": "Der Stuhl steht vor der Heizung.",
+     "fa": "صندلی جلوی شوفاژ است.",
+     "en": "The chair is in front of the radiator."
+    }
+   ],
+   "symbole": [
+    "vor der Heizung=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k44",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Foto / die Bücher",
+    "instructionDE": "Wo ist es? Schreib mit 'steht zwischen'. Schreib den ganzen Satz.",
+    "instructionFA": "کجاست؟ با 'steht zwischen' بنویس. کل جمله را بنویس.",
+    "instructionEN": "Where is it? Write with 'steht zwischen'. Write the whole sentence.",
+    "correctAnswer": "Das Foto steht zwischen den Büchern."
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ Plural: den, und das Nomen bekommt meist -n",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست و اسم جمع است: den، و اسم معمولاً یک n می‌گیرد.",
+     "en": "The question is where and the noun is plural: den, and the noun usually adds -n."
+    },
+    {
+     "de": "Das Foto steht zwischen den Büchern.",
+     "fa": "عکس بین کتاب‌هاست.",
+     "en": "The photo is between the books."
+    }
+   ],
+   "symbole": [
+    "zwischen den Büchern=praep_wechsel+pDan"
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k45",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Bett",
+     "Die",
+     "stehen",
+     "Schuhe",
+     "unter",
+     "dem"
+    ],
+    "correctSentence": "Die Schuhe stehen unter dem Bett."
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: der und das werden dem",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: der و das می‌شوند dem.",
+     "en": "The question is where, so dative: der and das become dem."
+    },
+    {
+     "de": "Die Schuhe stehen unter dem Bett.",
+     "fa": "کفش‌ها زیر تخت هستند.",
+     "en": "The shoes are under the bed."
+    }
+   ],
+   "symbole": [
+    "unter dem Bett=praep_wechsel+nDan"
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k46",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Neben",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Neben",
+   "promptEN": "Put the words in order. Start with: Neben",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Schule",
+     "der",
+     "Spielplatz",
+     "Neben",
+     "ist",
+     "ein"
+    ],
+    "correctSentence": "Neben der Schule ist ein Spielplatz."
+   },
+   "explanationAfterAnswerDE": "Wo? mit Dativ: die wird der",
+   "erklaerung": [
+    {
+     "fa": "سؤال کجاست، پس Dativ: die می‌شود der.",
+     "en": "The question is where, so dative: die becomes der."
+    },
+    {
+     "de": "Neben der Schule ist ein Spielplatz.",
+     "fa": "کنار مدرسه یک زمین بازی است.",
+     "en": "There is a playground next to the school."
+    }
+   ],
+   "symbole": [
+    "Neben der Schule=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k47",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "matching",
+   "promptDE": "Welche Kurzform gehört dazu? Verbinde.",
+   "promptFA": "شکل کوتاه کدام است؟ وصل کن.",
+   "promptEN": "Which short form belongs to it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "in + dem",
+      "right": "im"
+     },
+     {
+      "left": "an + dem",
+      "right": "am"
+     },
+     {
+      "left": "bei + dem",
+      "right": "beim"
+     },
+     {
+      "left": "von + dem",
+      "right": "vom"
+     },
+     {
+      "left": "zu + dem",
+      "right": "zum"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "in + dem = im, an + dem = am",
+   "erklaerung": [
+    {
+     "fa": "فقط dem با in و an یکی می‌شود.",
+     "en": "Only dem merges with in and an."
+    }
+   ]
+  },
+  {
+   "id": "ex-wo-mit-dativ-k48",
+   "lessonSlug": "wo-mit-dativ",
+   "type": "matching",
+   "promptDE": "Was ist das Gegenteil? Verbinde.",
+   "promptFA": "متضاد کدام است؟ وصل کن.",
+   "promptEN": "What is the opposite? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "über",
+      "right": "unter"
+     },
+     {
+      "left": "vor",
+      "right": "hinter"
+     },
+     {
+      "left": "innen",
+      "right": "außen"
+     },
+     {
+      "left": "oben",
+      "right": "unten"
+     },
+     {
+      "left": "links",
+      "right": "rechts"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "in, an, auf, vor, hinter, über, unter, neben, zwischen: Achte auf das Bild im Kopf.",
+   "erklaerung": [
+    {
+     "fa": "جای چیز را در ذهن تصور کن: زیر، بالا، جلو، پشت، کنار، بین.",
+     "en": "Picture the position: under, above, in front, behind, next to, between."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k1",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ein Schmetterling im Zimmer: Wohin fliegt er? Ergänze Präposition und Artikel, zum Beispiel: auf die, unter das.",
+   "promptFA": "پروانه‌ای در اتاق: به کجا می‌پرد؟ حرف اضافه و آرتیکل را کامل کن، مثلاً: auf die، unter das.",
+   "promptEN": "A butterfly in the room: where does it fly? Fill in the preposition and the article, for example: auf die, unter das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zuerst fliegt er von oben ___ Lampe. (die Lampe, oben drauf)",
+    "correctAnswer": "auf die",
+    "alternatives": [
+     "auf der",
+     "an der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Zuerst fliegt er von oben auf die Lampe.",
+     "fa": "اول از بالا روی چراغ می‌نشیند.",
+     "en": "First it flies onto the lamp."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k2",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ein Schmetterling im Zimmer: Wohin fliegt er? Ergänze Präposition und Artikel, zum Beispiel: auf die, unter das.",
+   "promptFA": "پروانه‌ای در اتاق: به کجا می‌پرد؟ حرف اضافه و آرتیکل را کامل کن، مثلاً: auf die، unter das.",
+   "promptEN": "A butterfly in the room: where does it fly? Fill in the preposition and the article, for example: auf die, unter das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann fliegt er tief ___ Tisch. (der Tisch, nach unten)",
+    "correctAnswer": "unter den",
+    "alternatives": [
+     "unter dem",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Dann fliegt er tief unter den Tisch.",
+     "fa": "بعد پایین می‌رود زیر میز.",
+     "en": "Then it flies low under the table."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k3",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ein Schmetterling im Zimmer: Wohin fliegt er? Ergänze Präposition und Artikel, zum Beispiel: auf die, unter das.",
+   "promptFA": "پروانه‌ای در اتاق: به کجا می‌پرد؟ حرف اضافه و آرتیکل را کامل کن، مثلاً: auf die، unter das.",
+   "promptEN": "A butterfly in the room: where does it fly? Fill in the preposition and the article, for example: auf die, unter das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er fliegt ___ Vorhang, jetzt sieht man ihn nicht. (der Vorhang)",
+    "correctAnswer": "hinter den",
+    "alternatives": [
+     "hinter dem",
+     "vor dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er fliegt hinter den Vorhang, jetzt sieht man ihn nicht.",
+     "fa": "پشت پرده می‌رود، حالا دیده نمی‌شود.",
+     "en": "It flies behind the curtain, now you can't see it."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k4",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ein Schmetterling im Zimmer: Wohin fliegt er? Ergänze Präposition und Artikel, zum Beispiel: auf die, unter das.",
+   "promptFA": "پروانه‌ای در اتاق: به کجا می‌پرد؟ حرف اضافه و آرتیکل را کامل کن، مثلاً: auf die، unter das.",
+   "promptEN": "A butterfly in the room: where does it fly? Fill in the preposition and the article, for example: auf die, unter das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er fliegt hoch ___ Sofa. (das Sofa, weit oben)",
+    "correctAnswer": "über das",
+    "alternatives": [
+     "über dem",
+     "unter dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er fliegt hoch über das Sofa.",
+     "fa": "بالای مبل پرواز می‌کند.",
+     "en": "It flies high over the sofa."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k5",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ein Schmetterling im Zimmer: Wohin fliegt er? Ergänze Präposition und Artikel, zum Beispiel: auf die, unter das.",
+   "promptFA": "پروانه‌ای در اتاق: به کجا می‌پرد؟ حرف اضافه و آرتیکل را کامل کن، مثلاً: auf die، unter das.",
+   "promptEN": "A butterfly in the room: where does it fly? Fill in the preposition and the article, for example: auf die, unter das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er fliegt ___ Wand und bleibt dort. (die Wand)",
+    "correctAnswer": "an die",
+    "alternatives": [
+     "an der",
+     "in der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er fliegt an die Wand und bleibt dort.",
+     "fa": "به طرف دیوار می‌پرد و آنجا می‌ماند.",
+     "en": "It flies to the wall and stays there."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k6",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ein Schmetterling im Zimmer: Wohin fliegt er? Ergänze Präposition und Artikel, zum Beispiel: auf die, unter das.",
+   "promptFA": "پروانه‌ای در اتاق: به کجا می‌پرد؟ حرف اضافه و آرتیکل را کامل کن، مثلاً: auf die، unter das.",
+   "promptEN": "A butterfly in the room: where does it fly? Fill in the preposition and the article, for example: auf die, unter das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er setzt sich dicht ___ Vase. (die Vase, rechts davon)",
+    "correctAnswer": "neben die",
+    "alternatives": [
+     "neben der",
+     "in der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er setzt sich dicht neben die Vase.",
+     "fa": "درست کنار گلدان می‌نشیند.",
+     "en": "It settles right next to the vase."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k7",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ein Schmetterling im Zimmer: Wohin fliegt er? Ergänze Präposition und Artikel, zum Beispiel: auf die, unter das.",
+   "promptFA": "پروانه‌ای در اتاق: به کجا می‌پرد؟ حرف اضافه و آرتیکل را کامل کن، مثلاً: auf die، unter das.",
+   "promptEN": "A butterfly in the room: where does it fly? Fill in the preposition and the article, for example: auf die, unter das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er fliegt ___ zwei Bücher und ist gefangen. (links ein Buch, rechts ein Buch)",
+    "correctAnswer": "zwischen die",
+    "alternatives": [
+     "zwischen den",
+     "zwischen der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er fliegt zwischen die zwei Bücher und ist gefangen.",
+     "fa": "بین دو کتاب می‌رود و گیر می‌افتد.",
+     "en": "It flies between the two books and is trapped."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k8",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ein Schmetterling im Zimmer: Wohin fliegt er? Ergänze Präposition und Artikel, zum Beispiel: auf die, unter das.",
+   "promptFA": "پروانه‌ای در اتاق: به کجا می‌پرد؟ حرف اضافه و آرتیکل را کامل کن، مثلاً: auf die، unter das.",
+   "promptEN": "A butterfly in the room: where does it fly? Fill in the preposition and the article, for example: auf die, unter das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er fliegt direkt ___ Spiegel und sieht sich an. (der Spiegel, vorn)",
+    "correctAnswer": "vor den",
+    "alternatives": [
+     "vor dem",
+     "hinter dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er fliegt direkt vor den Spiegel und sieht sich an.",
+     "fa": "درست جلوی آینه می‌رود و خودش را نگاه می‌کند.",
+     "en": "It flies right in front of the mirror and looks at itself."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k9",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Ein Schmetterling im Zimmer: Wohin fliegt er? Ergänze Präposition und Artikel, zum Beispiel: auf die, unter das.",
+   "promptFA": "پروانه‌ای در اتاق: به کجا می‌پرد؟ حرف اضافه و آرتیکل را کامل کن، مثلاً: auf die، unter das.",
+   "promptEN": "A butterfly in the room: where does it fly? Fill in the preposition and the article, for example: auf die, unter das.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zum Schluss fliegt er ___ Garten. (der Garten, hinein)",
+    "correctAnswer": "in den",
+    "alternatives": [
+     "in dem",
+     "im"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Zum Schluss fliegt er in den Garten.",
+     "fa": "آخر سر به باغ می‌رود.",
+     "en": "In the end it flies into the garden."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k10",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "matching",
+   "promptDE": "Wo oder wohin? Ordne die Verben.",
+   "promptFA": "Wo یا Wohin؟ فعل‌ها را مرتب کن.",
+   "promptEN": "Wo or wohin? Sort the verbs.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "laufen, Ziel: Schule",
+      "right": "Wohin?"
+     },
+     {
+      "left": "wohnen",
+      "right": "Wo?"
+     },
+     {
+      "left": "bringen",
+      "right": "Wohin?"
+     },
+     {
+      "left": "bleiben",
+      "right": "Wo?"
+     },
+     {
+      "left": "reisen, Ziel: Japan",
+      "right": "Wohin?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k11",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "matching",
+   "promptDE": "Wo oder wohin? Ordne die Verben.",
+   "promptFA": "Wo یا Wohin؟ فعل‌ها را مرتب کن.",
+   "promptEN": "Wo or wohin? Sort the verbs.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sitzen",
+      "right": "Wo?"
+     },
+     {
+      "left": "steigen",
+      "right": "Wohin?"
+     },
+     {
+      "left": "arbeiten",
+      "right": "Wo?"
+     },
+     {
+      "left": "werfen",
+      "right": "Wohin?"
+     },
+     {
+      "left": "schlafen",
+      "right": "Wo?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k12",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "matching",
+   "promptDE": "Wo oder wohin? Ordne die Verben.",
+   "promptFA": "Wo یا Wohin؟ فعل‌ها را مرتب کن.",
+   "promptEN": "Wo or wohin? Sort the verbs.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "legen",
+      "right": "Wohin?"
+     },
+     {
+      "left": "liegen",
+      "right": "Wo?"
+     },
+     {
+      "left": "stellen",
+      "right": "Wohin?"
+     },
+     {
+      "left": "stehen",
+      "right": "Wo?"
+     },
+     {
+      "left": "fallen",
+      "right": "Wohin?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k13",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt? Verbinde.",
+   "promptFA": "کدام جواب درست است؟ وصل کن.",
+   "promptEN": "Which answer fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wohin fahrt ihr am Samstag?",
+      "right": "Ans Meer."
+     },
+     {
+      "left": "Wo macht ihr Urlaub?",
+      "right": "Am Meer."
+     },
+     {
+      "left": "Wohin bringst du das Altglas?",
+      "right": "In den Container."
+     },
+     {
+      "left": "Wo ist das Altglas?",
+      "right": "Im Container."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k14",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt? Verbinde.",
+   "promptFA": "کدام جواب درست است؟ وصل کن.",
+   "promptEN": "Which answer fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wo arbeitet dein Vater?",
+      "right": "In der Schweiz."
+     },
+     {
+      "left": "Wohin zieht dein Vater?",
+      "right": "In die Schweiz."
+     },
+     {
+      "left": "Wohin gehst du nach dem Essen?",
+      "right": "In den Park."
+     },
+     {
+      "left": "Wo ist die Toilette?",
+      "right": "Neben dem Eingang."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k15",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo oder wohin? Ergänze das Fragewort.",
+   "promptFA": "Wo یا Wohin؟ کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Wo or wohin? Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ wohnt dein Cousin? – In der Mozartstraße.",
+    "correctAnswer": "Wo",
+    "alternatives": [
+     "Wohin",
+     "Woher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    },
+    {
+     "de": "Wo wohnt dein Cousin? – In der Mozartstraße.",
+     "fa": "پسرخاله‌ات کجا زندگی می‌کند؟ در خیابان موتسارت.",
+     "en": "Where does your cousin live? In Mozartstraße."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k16",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo oder wohin? Ergänze das Fragewort.",
+   "promptFA": "Wo یا Wohin؟ کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Wo or wohin? Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ geht ihr? – In die Bibliothek.",
+    "correctAnswer": "Wohin",
+    "alternatives": [
+     "Wo",
+     "Woher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    },
+    {
+     "de": "Wohin geht ihr? – In die Bibliothek.",
+     "fa": "کجا می‌روید؟ به کتابخانه.",
+     "en": "Where are you going? To the library."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k17",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo oder wohin? Ergänze das Fragewort.",
+   "promptFA": "Wo یا Wohin؟ کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Wo or wohin? Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ hast du den Koffer gestellt? – Unter das Bett.",
+    "correctAnswer": "Wohin",
+    "alternatives": [
+     "Wo",
+     "Woher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    },
+    {
+     "de": "Wohin hast du den Koffer gestellt? – Unter das Bett.",
+     "fa": "چمدان را کجا گذاشتی؟ زیر تخت.",
+     "en": "Where did you put the suitcase? Under the bed."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k18",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo oder wohin? Ergänze das Fragewort.",
+   "promptFA": "Wo یا Wohin؟ کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Wo or wohin? Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ lernst du am besten? – In meinem Zimmer.",
+    "correctAnswer": "Wo",
+    "alternatives": [
+     "Wohin",
+     "Woher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    },
+    {
+     "de": "Wo lernst du am besten? – In meinem Zimmer.",
+     "fa": "کجا بهتر درس می‌خوانی؟ در اتاقم.",
+     "en": "Where do you study best? In my room."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k19",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo oder wohin? Ergänze das Fragewort.",
+   "promptFA": "Wo یا Wohin؟ کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Wo or wohin? Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ läufst du so schnell? – Ins Büro, ich bin spät dran.",
+    "correctAnswer": "Wohin",
+    "alternatives": [
+     "Wo",
+     "Woher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    },
+    {
+     "de": "Wohin läufst du so schnell? – Ins Büro, ich bin spät dran.",
+     "fa": "کجا این‌قدر تند می‌دوی؟ به دفتر، دیرم شده.",
+     "en": "Where are you running so fast? To the office, I'm late."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k20",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo oder wohin? Ergänze das Fragewort.",
+   "promptFA": "Wo یا Wohin؟ کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Wo or wohin? Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ treffen wir uns? – Vor dem Theater.",
+    "correctAnswer": "Wo",
+    "alternatives": [
+     "Wohin",
+     "Woher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    },
+    {
+     "de": "Wo treffen wir uns? – Vor dem Theater.",
+     "fa": "کجا همدیگر را ببینیم؟ جلوی تئاتر.",
+     "en": "Where shall we meet? In front of the theatre."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k21",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo oder wohin? Ergänze das Fragewort.",
+   "promptFA": "Wo یا Wohin؟ کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Wo or wohin? Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ spielen die Mädchen? – Hinter der Garage.",
+    "correctAnswer": "Wo",
+    "alternatives": [
+     "Wohin",
+     "Woher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    },
+    {
+     "de": "Wo spielen die Mädchen? – Hinter der Garage.",
+     "fa": "دخترها کجا بازی می‌کنند؟ پشت گاراژ.",
+     "en": "Where are the girls playing? Behind the garage."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k22",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo oder wohin? Ergänze das Fragewort.",
+   "promptFA": "Wo یا Wohin؟ کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Wo or wohin? Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ wirfst du die Flasche? – In die blaue Tonne.",
+    "correctAnswer": "Wohin",
+    "alternatives": [
+     "Wo",
+     "Woher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Ziel: Wohin? Ohne Ziel: Wo?",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل مقصد دارد Wohin، اگر فقط جا را می‌گوید Wo.",
+     "en": "If the verb has a destination, use wohin; if it only gives the place, use wo."
+    },
+    {
+     "de": "Wohin wirfst du die Flasche? – In die blaue Tonne.",
+     "fa": "بطری را کجا می‌اندازی؟ در سطل آبی.",
+     "en": "Where are you throwing the bottle? In the blue bin."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k23",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ergänze.",
+   "promptFA": "Dativ یا Akkusativ؟ کامل کن.",
+   "promptEN": "Dative or accusative? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was machen wir am Sonntag? Gehen wir an ___ See? (der See)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Was machen wir am Sonntag? Gehen wir an den See?",
+     "fa": "یکشنبه چه کار کنیم؟ به کنار دریاچه برویم؟",
+     "en": "What shall we do on Sunday? Shall we go to the lake?"
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k24",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ergänze.",
+   "promptFA": "Dativ یا Akkusativ؟ کامل کن.",
+   "promptEN": "Dative or accusative? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nein, an ___ See waren wir doch schon gestern. (der See)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? Es ist schon dort: Dativ",
+   "erklaerung": [
+    {
+     "fa": "کجا؟ همان‌جا هست، پس Dativ.",
+     "en": "Where? It is already there, so dative."
+    },
+    {
+     "de": "Nein, an dem See waren wir doch schon gestern.",
+     "fa": "نه، دیروز که کنار دریاچه بودیم.",
+     "en": "No, we were at the lake yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k25",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ergänze.",
+   "promptFA": "Dativ یا Akkusativ؟ کامل کن.",
+   "promptEN": "Dative or accusative? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann fahren wir in ___ Berge!",
+    "correctAnswer": "die",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Dann fahren wir in die Berge!",
+     "fa": "پس به کوهستان برویم!",
+     "en": "Then let's go to the mountains!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k26",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ergänze.",
+   "promptFA": "Dativ یا Akkusativ؟ کامل کن.",
+   "promptEN": "Dative or accusative? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In ___ Bergen liegt noch Schnee. (die Berge)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? Es ist schon dort: Dativ",
+   "erklaerung": [
+    {
+     "fa": "کجا؟ همان‌جا هست، پس Dativ.",
+     "en": "Where? It is already there, so dative."
+    },
+    {
+     "de": "In den Bergen liegt noch Schnee.",
+     "fa": "در کوهستان هنوز برف هست.",
+     "en": "There's still snow in the mountains."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k27",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ergänze.",
+   "promptFA": "Dativ یا Akkusativ؟ کامل کن.",
+   "promptEN": "Dative or accusative? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich möchte auf ___ hohen Turm steigen. (ein Turm)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "einem",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Ich möchte auf einen hohen Turm steigen.",
+     "fa": "می‌خواهم از یک برج بلند بالا بروم.",
+     "en": "I'd like to climb a high tower."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k28",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ergänze.",
+   "promptFA": "Dativ یا Akkusativ؟ کامل کن.",
+   "promptEN": "Dative or accusative? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kommst du mit ins Schwimmbad? – Nein, ich gehe lieber in ___ Konzert.",
+    "correctAnswer": "ein",
+    "alternatives": [
+     "einem",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Kommst du mit ins Schwimmbad? – Nein, ich gehe lieber in ein Konzert.",
+     "fa": "به استخر می‌آیی؟ نه، ترجیح می‌دهم به یک کنسرت بروم.",
+     "en": "Are you coming to the pool? No, I'd rather go to a concert."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k29",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ergänze.",
+   "promptFA": "Dativ یا Akkusativ؟ کامل کن.",
+   "promptEN": "Dative or accusative? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich war erst am Montag in ___ Konzert. (ein Konzert)",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "ein",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? Es ist schon dort: Dativ",
+   "erklaerung": [
+    {
+     "fa": "کجا؟ همان‌جا هست، پس Dativ.",
+     "en": "Where? It is already there, so dative."
+    },
+    {
+     "de": "Ich war erst am Montag in einem Konzert.",
+     "fa": "من همین دوشنبه در یک کنسرت بودم.",
+     "en": "I was at a concert only on Monday."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k30",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ergänze.",
+   "promptFA": "Dativ یا Akkusativ؟ کامل کن.",
+   "promptEN": "Dative or accusative? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Setz dich doch neben ___ ! (ich)",
+    "correctAnswer": "mich",
+    "alternatives": [
+     "mir",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Setz dich doch neben mich !",
+     "fa": "بیا کنار من بنشین!",
+     "en": "Come and sit next to me!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k31",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ergänze.",
+   "promptFA": "Dativ یا Akkusativ؟ کامل کن.",
+   "promptEN": "Dative or accusative? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Neben ___ ist noch ein Platz frei. (ich)",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? Es ist schon dort: Dativ",
+   "erklaerung": [
+    {
+     "fa": "کجا؟ همان‌جا هست، پس Dativ.",
+     "en": "Where? It is already there, so dative."
+    },
+    {
+     "de": "Neben mir ist noch ein Platz frei.",
+     "fa": "کنار من هنوز یک جا خالی است.",
+     "en": "There's still a free seat next to me."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k32",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Teller stehen auf ___ Boden! (der Boden)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? Es ist schon dort: Dativ",
+   "erklaerung": [
+    {
+     "fa": "کجا؟ همان‌جا هست، پس Dativ.",
+     "en": "Where? It is already there, so dative."
+    },
+    {
+     "de": "Die Teller stehen auf dem Boden!",
+     "fa": "بشقاب‌ها روی زمین‌اند!",
+     "en": "The plates are on the floor!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k33",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er stellt die Teller in ___ Schrank. (der Schrank)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er stellt die Teller in den Schrank.",
+     "fa": "بشقاب‌ها را در کمد می‌گذارد.",
+     "en": "He puts the plates in the cupboard."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k34",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die nassen Handtücher liegen auf ___ Bett. (das Bett)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? Es ist schon dort: Dativ",
+   "erklaerung": [
+    {
+     "fa": "کجا؟ همان‌جا هست، پس Dativ.",
+     "en": "Where? It is already there, so dative."
+    },
+    {
+     "de": "Die nassen Handtücher liegen auf dem Bett.",
+     "fa": "حوله‌های خیس روی تخت‌اند.",
+     "en": "The wet towels are on the bed."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k35",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hängt alles über ___ Heizung.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er hängt alles über die Heizung.",
+     "fa": "همه را روی شوفاژ آویزان می‌کند.",
+     "en": "He hangs them all over the radiator."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k36",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Zahnbürste liegt unter ___ Waschbecken. (das Waschbecken)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? Es ist schon dort: Dativ",
+   "erklaerung": [
+    {
+     "fa": "کجا؟ همان‌جا هست، پس Dativ.",
+     "en": "Where? It is already there, so dative."
+    },
+    {
+     "de": "Die Zahnbürste liegt unter dem Waschbecken.",
+     "fa": "مسواک زیر دستشویی است.",
+     "en": "The toothbrush is under the washbasin."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k37",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er stellt die Zahnbürste in ___ Becher. (der Becher)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er stellt die Zahnbürste in den Becher.",
+     "fa": "مسواک را در لیوان می‌گذارد.",
+     "en": "He puts the toothbrush in the cup."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k38",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Brot liegt neben ___ Schuhen! (die Schuhe)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? Es ist schon dort: Dativ",
+   "erklaerung": [
+    {
+     "fa": "کجا؟ همان‌جا هست، پس Dativ.",
+     "en": "Where? It is already there, so dative."
+    },
+    {
+     "de": "Das Brot liegt neben den Schuhen!",
+     "fa": "نان کنار کفش‌هاست!",
+     "en": "The bread is next to the shoes!"
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k39",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er legt das Brot auf ___ Tisch. (der Tisch)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er legt das Brot auf den Tisch.",
+     "fa": "نان را روی میز می‌گذارد.",
+     "en": "He puts the bread on the table."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k40",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Rechnung steckt zwischen ___ Zeitungen. (die Zeitungen)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? Es ist schon dort: Dativ",
+   "erklaerung": [
+    {
+     "fa": "کجا؟ همان‌جا هست، پس Dativ.",
+     "en": "Where? It is already there, so dative."
+    },
+    {
+     "de": "Die Rechnung steckt zwischen den Zeitungen.",
+     "fa": "صورت‌حساب بین روزنامه‌هاست.",
+     "en": "The bill is between the newspapers."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k41",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er klebt die Rechnung an ___ Kühlschrank. (der Kühlschrank)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er klebt die Rechnung an den Kühlschrank.",
+     "fa": "صورت‌حساب را به یخچال می‌چسباند.",
+     "en": "He sticks the bill on the fridge."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k42",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Besen steht vor ___ Fernseher. (der Fernseher)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? Es ist schon dort: Dativ",
+   "erklaerung": [
+    {
+     "fa": "کجا؟ همان‌جا هست، پس Dativ.",
+     "en": "Where? It is already there, so dative."
+    },
+    {
+     "de": "Der Besen steht vor dem Fernseher.",
+     "fa": "جارو جلوی تلویزیون است.",
+     "en": "The broom is in front of the TV."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k43",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "fillBlank",
+   "promptDE": "Vorher und nachher: Ergänze den Artikel.",
+   "promptFA": "قبل و بعد: آرتیکل را کامل کن.",
+   "promptEN": "Before and after: fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er stellt den Besen hinter ___ Tür.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Er stellt den Besen hinter die Tür.",
+     "fa": "جارو را پشت در می‌گذارد.",
+     "en": "He puts the broom behind the door."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k44",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Ball liegt im Wasser.",
+    "instructionDE": "Was passiert vorher? Beginne mit 'Der Ball fällt'. Schreib den ganzen Satz.",
+    "instructionFA": "قبلش چه می‌شود؟ با 'Der Ball fällt' شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What happens first? Begin with 'Der Ball fällt'. Write the whole sentence.",
+    "correctAnswer": "Der Ball fällt ins Wasser."
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Der Ball fällt ins Wasser.",
+     "fa": "توپ در آب می‌افتد.",
+     "en": "The ball falls into the water."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k45",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir gehen in den Wald.",
+    "instructionDE": "Und jetzt? Beginne mit 'Wir sind'. Schreib den ganzen Satz.",
+    "instructionFA": "و حالا؟ با 'Wir sind' شروع کن. کل جمله را بنویس.",
+    "instructionEN": "And now? Begin with 'Wir sind'. Write the whole sentence.",
+    "correctAnswer": "Wir sind im Wald."
+   },
+   "explanationAfterAnswerDE": "Wo? Es ist schon dort: Dativ",
+   "erklaerung": [
+    {
+     "fa": "کجا؟ همان‌جا هست، پس Dativ.",
+     "en": "Where? It is already there, so dative."
+    },
+    {
+     "de": "Wir sind im Wald.",
+     "fa": "ما در جنگل هستیم.",
+     "en": "We are in the forest."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-k46",
+   "lessonSlug": "wechselpraepositionen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Der",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Der",
+   "promptEN": "Put the words in order. Start with: Der",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Der",
+     "Hund",
+     "das",
+     "Sofa",
+     "springt",
+     "auf"
+    ],
+    "correctSentence": "Der Hund springt auf das Sofa."
+   },
+   "explanationAfterAnswerDE": "Wohin? Es kommt an einen neuen Ort: Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ جا عوض می‌شود، پس Akkusativ.",
+     "en": "Where to? The place changes, so accusative."
+    },
+    {
+     "de": "Der Hund springt auf das Sofa.",
+     "fa": "سگ روی مبل می‌پرد.",
+     "en": "The dog jumps onto the sofa."
+    }
+   ],
+   "symbole": [
+    "auf das Sofa=praep_wechsel+nAan"
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k1",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir liegen ___ Strand und lesen.",
+    "correctAnswer": "am",
+    "alternatives": [
+     "im",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wasser, Rand, Haltestelle: an",
+   "erklaerung": [
+    {
+     "fa": "کنار آب، لبه و ایستگاه: an",
+     "en": "Water, edge, stop: an"
+    },
+    {
+     "de": "Wir liegen am Strand und lesen.",
+     "fa": "در ساحل دراز کشیده‌ایم و کتاب می‌خوانیم.",
+     "en": "We're lying on the beach, reading."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k2",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Tante wohnt ___ Hamburg.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "nach",
+     "bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "Räume, Städte, Länder: Wo? in",
+   "erklaerung": [
+    {
+     "fa": "فضا، شهر و کشور برای «کجا»: in",
+     "en": "Rooms, towns and countries for where: in"
+    },
+    {
+     "de": "Meine Tante wohnt in Hamburg.",
+     "fa": "خاله‌ام در هامبورگ زندگی می‌کند.",
+     "en": "My aunt lives in Hamburg."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k3",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Mannschaft trainiert ___ dem Fußballplatz.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "in",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Offene Flächen und Berge: auf",
+   "erklaerung": [
+    {
+     "fa": "سطح باز و بالای کوه: auf",
+     "en": "Open areas and mountain tops: auf"
+    },
+    {
+     "de": "Die Mannschaft trainiert auf dem Fußballplatz.",
+     "fa": "تیم در زمین فوتبال تمرین می‌کند.",
+     "en": "The team is training on the football pitch."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k4",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin gerade ___ Baumarkt und suche eine Lampe.",
+    "correctAnswer": "im",
+    "alternatives": [
+     "am",
+     "beim"
+    ]
+   },
+   "explanationAfterAnswerDE": "Räume, Städte, Länder: Wo? in",
+   "erklaerung": [
+    {
+     "fa": "فضا، شهر و کشور برای «کجا»: in",
+     "en": "Rooms, towns and countries for where: in"
+    },
+    {
+     "de": "Ich bin gerade im Baumarkt und suche eine Lampe.",
+     "fa": "الان در فروشگاه ابزار هستم و دنبال چراغ می‌گردم.",
+     "en": "I'm at the DIY store, looking for a lamp."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k5",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie arbeitet seit Mai ___ Siemens.",
+    "correctAnswer": "bei",
+    "alternatives": [
+     "in",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Personen, Firmen, Aktivitäten: Wo? bei, Wohin? zu",
+   "erklaerung": [
+    {
+     "fa": "آدم، شرکت، برنامه: کجا bei، به کجا zu",
+     "en": "People, companies, activities: bei for where, zu for where to"
+    },
+    {
+     "de": "Sie arbeitet seit Mai bei Siemens.",
+     "fa": "از ماه مه در زیمنس کار می‌کند.",
+     "en": "She has been working at Siemens since May."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k6",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr Mayer ist jetzt ___ Direktor.",
+    "correctAnswer": "beim",
+    "alternatives": [
+     "im",
+     "am"
+    ]
+   },
+   "explanationAfterAnswerDE": "Personen, Firmen, Aktivitäten: Wo? bei, Wohin? zu",
+   "erklaerung": [
+    {
+     "fa": "آدم، شرکت، برنامه: کجا bei، به کجا zu",
+     "en": "People, companies, activities: bei for where, zu for where to"
+    },
+    {
+     "de": "Herr Mayer ist jetzt beim Direktor.",
+     "fa": "آقای مایر الان پیش مدیر است.",
+     "en": "Mr Mayer is with the director now."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k7",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Wochenende war ich ___ meinem Bruder.",
+    "correctAnswer": "bei",
+    "alternatives": [
+     "zu",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "Personen, Firmen, Aktivitäten: Wo? bei, Wohin? zu",
+   "erklaerung": [
+    {
+     "fa": "آدم، شرکت، برنامه: کجا bei، به کجا zu",
+     "en": "People, companies, activities: bei for where, zu for where to"
+    },
+    {
+     "de": "Am Wochenende war ich bei meinem Bruder.",
+     "fa": "آخر هفته پیش برادرم بودم.",
+     "en": "At the weekend I was at my brother's."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k8",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Film spielt ___ Indien.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "nach",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "Räume, Städte, Länder: Wo? in",
+   "erklaerung": [
+    {
+     "fa": "فضا، شهر و کشور برای «کجا»: in",
+     "en": "Rooms, towns and countries for where: in"
+    },
+    {
+     "de": "Der Film spielt in Indien.",
+     "fa": "فیلم در هند اتفاق می‌افتد.",
+     "en": "The film is set in India."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k9",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Sommer wohnen wir direkt ___ Meer.",
+    "correctAnswer": "am",
+    "alternatives": [
+     "im",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wasser, Rand, Haltestelle: an",
+   "erklaerung": [
+    {
+     "fa": "کنار آب، لبه و ایستگاه: an",
+     "en": "Water, edge, stop: an"
+    },
+    {
+     "de": "Im Sommer wohnen wir direkt am Meer.",
+     "fa": "تابستان درست کنار دریا زندگی می‌کنیم.",
+     "en": "In summer we live right by the sea."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k10",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Pst, wir sitzen ___ Theater!",
+    "correctAnswer": "im",
+    "alternatives": [
+     "am",
+     "beim"
+    ]
+   },
+   "explanationAfterAnswerDE": "Räume, Städte, Länder: Wo? in",
+   "erklaerung": [
+    {
+     "fa": "فضا، شهر و کشور برای «کجا»: in",
+     "en": "Rooms, towns and countries for where: in"
+    },
+    {
+     "de": "Pst, wir sitzen im Theater!",
+     "fa": "هیس، در تئاتر نشسته‌ایم!",
+     "en": "Shh, we're in the theatre!"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k11",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ist kalt oben ___ dem Berg.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "in",
+     "bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "Offene Flächen und Berge: auf",
+   "erklaerung": [
+    {
+     "fa": "سطح باز و بالای کوه: auf",
+     "en": "Open areas and mountain tops: auf"
+    },
+    {
+     "de": "Es ist kalt oben auf dem Berg.",
+     "fa": "بالای کوه سرد است.",
+     "en": "It's cold up on the mountain."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k12",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir wandern gern ___ den Alpen.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "auf",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wald, Park, Garten, Schwimmbad, Berge: in",
+   "erklaerung": [
+    {
+     "fa": "جنگل، پارک، باغ، استخر و کوهستان همیشه in می‌گیرند.",
+     "en": "Forest, park, garden, swimming pool and mountains take in."
+    },
+    {
+     "de": "Wir wandern gern in den Alpen.",
+     "fa": "دوست داریم در آلپ کوه‌پیمایی کنیم.",
+     "en": "We like hiking in the Alps."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k13",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bleib heute lieber ___ Hause, du bist krank.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "nach",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? zu Hause, Wohin? nach Hause, Woher? von zu Hause",
+   "erklaerung": [
+    {
+     "fa": "خانه سه شکل ثابت دارد که هیچ‌وقت آرتیکل نمی‌گیرند.",
+     "en": "Home has three fixed forms that never take an article."
+    },
+    {
+     "de": "Bleib heute lieber zu Hause, du bist krank.",
+     "fa": "امروز بهتر است خانه بمانی، مریضی.",
+     "en": "Better stay at home today, you're ill."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k14",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Hühner laufen frei ___ Garten herum.",
+    "correctAnswer": "im",
+    "alternatives": [
+     "am",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wald, Park, Garten, Schwimmbad, Berge: in",
+   "erklaerung": [
+    {
+     "fa": "جنگل، پارک، باغ، استخر و کوهستان همیشه in می‌گیرند.",
+     "en": "Forest, park, garden, swimming pool and mountains take in."
+    },
+    {
+     "de": "Die Hühner laufen frei im Garten herum.",
+     "fa": "مرغ‌ها آزاد در باغ می‌گردند.",
+     "en": "The hens run around freely in the garden."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k15",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wo bist du? Ergänze die Präposition, auch kurz: am, im, beim.",
+   "promptFA": "کجایی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: am، im، beim.",
+   "promptEN": "Where are you? Fill in the preposition, also short: am, im, beim.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ist heiß, alle sind ___ Schwimmbad.",
+    "correctAnswer": "im",
+    "alternatives": [
+     "am",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wald, Park, Garten, Schwimmbad, Berge: in",
+   "erklaerung": [
+    {
+     "fa": "جنگل، پارک، باغ، استخر و کوهستان همیشه in می‌گیرند.",
+     "en": "Forest, park, garden, swimming pool and mountains take in."
+    },
+    {
+     "de": "Es ist heiß, alle sind im Schwimmbad.",
+     "fa": "هوا داغ است، همه در استخرند.",
+     "en": "It's hot, everyone is at the pool."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k16",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Abend gehen wir ___ Museum.",
+    "correctAnswer": "ins",
+    "alternatives": [
+     "nach",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel und Räume: Wohin? in + Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل و فضا برای «به کجا»: in با Akkusativ",
+     "en": "Countries with an article and rooms for where to: in + accusative"
+    },
+    {
+     "de": "Am Abend gehen wir ins Museum.",
+     "fa": "عصر به موزه می‌رویم.",
+     "en": "In the evening we're going to the museum."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k17",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mir tut der Zahn weh, ich muss ___ Zahnarzt.",
+    "correctAnswer": "zum",
+    "alternatives": [
+     "ins",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Personen, Firmen, Aktivitäten: Wo? bei, Wohin? zu",
+   "erklaerung": [
+    {
+     "fa": "آدم، شرکت، برنامه: کجا bei، به کجا zu",
+     "en": "People, companies, activities: bei for where, zu for where to"
+    },
+    {
+     "de": "Mir tut der Zahn weh, ich muss zum Zahnarzt.",
+     "fa": "دندانم درد می‌کند، باید پیش دندان‌پزشک بروم.",
+     "en": "My tooth hurts, I have to go to the dentist."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k18",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Um neun muss sie ___ Fahrprüfung.",
+    "correctAnswer": "zur",
+    "alternatives": [
+     "in",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Personen, Firmen, Aktivitäten: Wo? bei, Wohin? zu",
+   "erklaerung": [
+    {
+     "fa": "آدم، شرکت، برنامه: کجا bei، به کجا zu",
+     "en": "People, companies, activities: bei for where, zu for where to"
+    },
+    {
+     "de": "Um neun muss sie zur Fahrprüfung.",
+     "fa": "ساعت نه باید به امتحان رانندگی برود.",
+     "en": "At nine she has to go to her driving test."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k19",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Lauft nicht so nah ___ das Wasser!",
+    "correctAnswer": "an",
+    "alternatives": [
+     "nach",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wasser, Rand, Haltestelle: an",
+   "erklaerung": [
+    {
+     "fa": "کنار آب، لبه و ایستگاه: an",
+     "en": "Water, edge, stop: an"
+    },
+    {
+     "de": "Lauft nicht so nah an das Wasser!",
+     "fa": "این‌قدر نزدیک آب نروید!",
+     "en": "Don't go so close to the water!"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k20",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bringst du die Eier ___ den Markt?",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "nach",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Offene Flächen und Berge: auf",
+   "erklaerung": [
+    {
+     "fa": "سطح باز و بالای کوه: auf",
+     "en": "Open areas and mountain tops: auf"
+    },
+    {
+     "de": "Bringst du die Eier auf den Markt?",
+     "fa": "تخم‌مرغ‌ها را به بازار می‌بری؟",
+     "en": "Are you taking the eggs to the market?"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k21",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Samstag fahre ich ___ meinen Eltern.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "nach",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "Personen, Firmen, Aktivitäten: Wo? bei, Wohin? zu",
+   "erklaerung": [
+    {
+     "fa": "آدم، شرکت، برنامه: کجا bei، به کجا zu",
+     "en": "People, companies, activities: bei for where, zu for where to"
+    },
+    {
+     "de": "Am Samstag fahre ich zu meinen Eltern.",
+     "fa": "شنبه پیش پدر و مادرم می‌روم.",
+     "en": "On Saturday I'm going to my parents'."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k22",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Hund will ___ den Garten.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "nach",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wald, Park, Garten, Schwimmbad, Berge: in",
+   "erklaerung": [
+    {
+     "fa": "جنگل، پارک، باغ، استخر و کوهستان همیشه in می‌گیرند.",
+     "en": "Forest, park, garden, swimming pool and mountains take in."
+    },
+    {
+     "de": "Der Hund will in den Garten.",
+     "fa": "سگ می‌خواهد به باغ برود.",
+     "en": "The dog wants to go into the garden."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k23",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Zug fährt weiter ___ Prag.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "zu",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "Städte und Länder ohne Artikel: Wohin? nach",
+   "erklaerung": [
+    {
+     "fa": "شهر و کشور بدون آرتیکل برای «به کجا»: nach",
+     "en": "Towns and countries without an article for where to: nach"
+    },
+    {
+     "de": "Der Zug fährt weiter nach Prag.",
+     "fa": "قطار به طرف پراگ ادامه می‌دهد.",
+     "en": "The train continues to Prague."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k24",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Kusine zieht ___ die Niederlande.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "nach",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel und Räume: Wohin? in + Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل و فضا برای «به کجا»: in با Akkusativ",
+     "en": "Countries with an article and rooms for where to: in + accusative"
+    },
+    {
+     "de": "Meine Kusine zieht in die Niederlande.",
+     "fa": "دخترعمویم به هلند می‌رود.",
+     "en": "My cousin is moving to the Netherlands."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k25",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir fliegen im Winter ___ Marokko.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "in",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Städte und Länder ohne Artikel: Wohin? nach",
+   "erklaerung": [
+    {
+     "fa": "شهر و کشور بدون آرتیکل برای «به کجا»: nach",
+     "en": "Towns and countries without an article for where to: nach"
+    },
+    {
+     "de": "Wir fliegen im Winter nach Marokko.",
+     "fa": "زمستان به مراکش پرواز می‌کنیم.",
+     "en": "In winter we're flying to Morocco."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k26",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder rennen ___ den Spielplatz.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "nach",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Offene Flächen und Berge: auf",
+   "erklaerung": [
+    {
+     "fa": "سطح باز و بالای کوه: auf",
+     "en": "Open areas and mountain tops: auf"
+    },
+    {
+     "de": "Die Kinder rennen auf den Spielplatz.",
+     "fa": "بچه‌ها به طرف زمین بازی می‌دوند.",
+     "en": "The children are running to the playground."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k27",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Wohin gehst du? Ergänze die Präposition, auch kurz: ans, ins, zum, zur.",
+   "promptFA": "کجا می‌روی؟ حرف اضافه را کامل کن، شکل کوتاه هم هست: ans، ins، zum، zur.",
+   "promptEN": "Where are you going? Fill in the preposition, also short: ans, ins, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ist spät, ich gehe ___ Hause.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "zu",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? zu Hause, Wohin? nach Hause, Woher? von zu Hause",
+   "erklaerung": [
+    {
+     "fa": "خانه سه شکل ثابت دارد که هیچ‌وقت آرتیکل نمی‌گیرند.",
+     "en": "Home has three fixed forms that never take an article."
+    },
+    {
+     "de": "Es ist spät, ich gehe nach Hause.",
+     "fa": "دیر است، می‌روم خانه.",
+     "en": "It's late, I'm going home."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k28",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Wohin? Welche Präposition passt? Verbinde.",
+   "promptFA": "به کجا؟ کدام حرف اضافه؟ وصل کن.",
+   "promptEN": "Where to? Which preposition fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Lissabon",
+      "right": "nach"
+     },
+     {
+      "left": "der Balkon",
+      "right": "auf den"
+     },
+     {
+      "left": "das Meer",
+      "right": "ans"
+     },
+     {
+      "left": "der Chef",
+      "right": "zum"
+     },
+     {
+      "left": "die Oper",
+      "right": "in die"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Städte und Länder ohne Artikel: Wohin? nach",
+   "erklaerung": [
+    {
+     "fa": "شهر و کشور بدون آرتیکل برای «به کجا»: nach",
+     "en": "Towns and countries without an article for where to: nach"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k29",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Wohin? Welche Präposition passt? Verbinde.",
+   "promptFA": "به کجا؟ کدام حرف اضافه؟ وصل کن.",
+   "promptEN": "Where to? Which preposition fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Türkei",
+      "right": "in die"
+     },
+     {
+      "left": "Ägypten",
+      "right": "nach"
+     },
+     {
+      "left": "der See",
+      "right": "an den"
+     },
+     {
+      "left": "der Tennisplatz",
+      "right": "auf den"
+     },
+     {
+      "left": "das Picknick",
+      "right": "zum"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel und Räume: Wohin? in + Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل و فضا برای «به کجا»: in با Akkusativ",
+     "en": "Countries with an article and rooms for where to: in + accusative"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k30",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Wohin? Welche Präposition passt? Verbinde.",
+   "promptFA": "به کجا؟ کدام حرف اضافه؟ وصل کن.",
+   "promptEN": "Where to? Which preposition fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Hause",
+      "right": "nach"
+     },
+     {
+      "left": "Johanna",
+      "right": "zu"
+     },
+     {
+      "left": "das Krankenhaus",
+      "right": "ins"
+     },
+     {
+      "left": "die Haltestelle",
+      "right": "an die"
+     },
+     {
+      "left": "der Berg",
+      "right": "auf den"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Personen, Firmen, Aktivitäten: Wo? bei, Wohin? zu",
+   "erklaerung": [
+    {
+     "fa": "آدم، شرکت، برنامه: کجا bei، به کجا zu",
+     "en": "People, companies, activities: bei for where, zu for where to"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k31",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Wohin? Welche Präposition passt? Verbinde.",
+   "promptFA": "به کجا؟ کدام حرف اضافه؟ وصل کن.",
+   "promptEN": "Where to? Which preposition fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Alpen",
+      "right": "in die"
+     },
+     {
+      "left": "der Tisch",
+      "right": "an den"
+     },
+     {
+      "left": "Norwegen",
+      "right": "nach"
+     },
+     {
+      "left": "die Nachbarin",
+      "right": "zur"
+     },
+     {
+      "left": "der Marktplatz",
+      "right": "auf den"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wald, Park, Garten, Schwimmbad, Berge: in",
+   "erklaerung": [
+    {
+     "fa": "جنگل، پارک، باغ، استخر و کوهستان همیشه in می‌گیرند.",
+     "en": "Forest, park, garden, swimming pool and mountains take in."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k32",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Woher, wo, wohin? Verbinde.",
+   "promptFA": "از کجا، کجا، به کجا؟ وصل کن.",
+   "promptEN": "Where from, where, where to? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Woher? China",
+      "right": "aus China"
+     },
+     {
+      "left": "Wo? China",
+      "right": "in China"
+     },
+     {
+      "left": "Wohin? China",
+      "right": "nach China"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Räume, Städte, Länder: Wo? in",
+   "erklaerung": [
+    {
+     "fa": "فضا، شهر و کشور برای «کجا»: in",
+     "en": "Rooms, towns and countries for where: in"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k33",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Woher, wo, wohin? Verbinde.",
+   "promptFA": "از کجا، کجا، به کجا؟ وصل کن.",
+   "promptEN": "Where from, where, where to? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Woher? die Schweiz",
+      "right": "aus der Schweiz"
+     },
+     {
+      "left": "Wo? die Schweiz",
+      "right": "in der Schweiz"
+     },
+     {
+      "left": "Wohin? die Schweiz",
+      "right": "in die Schweiz"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel und Räume: Wohin? in + Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل و فضا برای «به کجا»: in با Akkusativ",
+     "en": "Countries with an article and rooms for where to: in + accusative"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k34",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Woher, wo, wohin? Verbinde.",
+   "promptFA": "از کجا، کجا، به کجا؟ وصل کن.",
+   "promptEN": "Where from, where, where to? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Woher? das Café",
+      "right": "aus dem Café"
+     },
+     {
+      "left": "Wo? das Café",
+      "right": "im Café"
+     },
+     {
+      "left": "Wohin? das Café",
+      "right": "ins Café"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Räume, Städte, Länder: Wo? in",
+   "erklaerung": [
+    {
+     "fa": "فضا، شهر و کشور برای «کجا»: in",
+     "en": "Rooms, towns and countries for where: in"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k35",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Woher, wo, wohin? Verbinde.",
+   "promptFA": "از کجا، کجا، به کجا؟ وصل کن.",
+   "promptEN": "Where from, where, where to? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Woher? der Strand",
+      "right": "vom Strand"
+     },
+     {
+      "left": "Wo? der Strand",
+      "right": "am Strand"
+     },
+     {
+      "left": "Wohin? der Strand",
+      "right": "an den Strand"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wasser, Rand, Haltestelle: an",
+   "erklaerung": [
+    {
+     "fa": "کنار آب، لبه و ایستگاه: an",
+     "en": "Water, edge, stop: an"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k36",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Woher, wo, wohin? Verbinde.",
+   "promptFA": "از کجا، کجا، به کجا؟ وصل کن.",
+   "promptEN": "Where from, where, where to? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Woher? der Sportplatz",
+      "right": "vom Sportplatz"
+     },
+     {
+      "left": "Wo? der Sportplatz",
+      "right": "auf dem Sportplatz"
+     },
+     {
+      "left": "Wohin? der Sportplatz",
+      "right": "auf den Sportplatz"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Offene Flächen und Berge: auf",
+   "erklaerung": [
+    {
+     "fa": "سطح باز و بالای کوه: auf",
+     "en": "Open areas and mountain tops: auf"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k37",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Woher, wo, wohin? Verbinde.",
+   "promptFA": "از کجا، کجا، به کجا؟ وصل کن.",
+   "promptEN": "Where from, where, where to? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Woher? Lidl",
+      "right": "von Lidl"
+     },
+     {
+      "left": "Wo? Lidl",
+      "right": "bei Lidl"
+     },
+     {
+      "left": "Wohin? Lidl",
+      "right": "zu Lidl"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Personen, Firmen, Aktivitäten: Wo? bei, Wohin? zu",
+   "erklaerung": [
+    {
+     "fa": "آدم، شرکت، برنامه: کجا bei، به کجا zu",
+     "en": "People, companies, activities: bei for where, zu for where to"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k38",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "matching",
+   "promptDE": "Woher, wo, wohin? Verbinde.",
+   "promptFA": "از کجا، کجا، به کجا؟ وصل کن.",
+   "promptEN": "Where from, where, where to? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Woher? die Ärztin",
+      "right": "von der Ärztin"
+     },
+     {
+      "left": "Wo? die Ärztin",
+      "right": "bei der Ärztin"
+     },
+     {
+      "left": "Wohin? die Ärztin",
+      "right": "zur Ärztin"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Personen, Firmen, Aktivitäten: Wo? bei, Wohin? zu",
+   "erklaerung": [
+    {
+     "fa": "آدم، شرکت، برنامه: کجا bei، به کجا zu",
+     "en": "People, companies, activities: bei for where, zu for where to"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k39",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "am, im oder auf dem Wasser?",
+   "promptFA": "کنار آب، در آب یا روی آب؟",
+   "promptEN": "By, in or on the water?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Opa sitzt ___ Fluss und angelt.",
+    "correctAnswer": "am",
+    "alternatives": [
+     "im",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wasser, Rand, Haltestelle: an",
+   "erklaerung": [
+    {
+     "fa": "کنار آب، لبه و ایستگاه: an",
+     "en": "Water, edge, stop: an"
+    },
+    {
+     "de": "Opa sitzt am Fluss und angelt.",
+     "fa": "پدربزرگ کنار رودخانه نشسته و ماهی می‌گیرد.",
+     "en": "Grandpa is sitting by the river, fishing."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k40",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "am, im oder auf dem Wasser?",
+   "promptFA": "کنار آب، در آب یا روی آب؟",
+   "promptEN": "By, in or on the water?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Viele Fische schwimmen ___ Fluss.",
+    "correctAnswer": "im",
+    "alternatives": [
+     "am",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Räume, Städte, Länder: Wo? in",
+   "erklaerung": [
+    {
+     "fa": "فضا، شهر و کشور برای «کجا»: in",
+     "en": "Rooms, towns and countries for where: in"
+    },
+    {
+     "de": "Viele Fische schwimmen im Fluss.",
+     "fa": "ماهی‌های زیادی در رودخانه شنا می‌کنند.",
+     "en": "Many fish swim in the river."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k41",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "am, im oder auf dem Wasser?",
+   "promptFA": "کنار آب، در آب یا روی آب؟",
+   "promptEN": "By, in or on the water?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein großes Schiff fährt ___ Fluss.",
+    "correctAnswer": "auf dem",
+    "alternatives": [
+     "im",
+     "am"
+    ]
+   },
+   "explanationAfterAnswerDE": "Offene Flächen und Berge: auf",
+   "erklaerung": [
+    {
+     "fa": "سطح باز و بالای کوه: auf",
+     "en": "Open areas and mountain tops: auf"
+    },
+    {
+     "de": "Ein großes Schiff fährt auf dem Fluss.",
+     "fa": "یک کشتی بزرگ روی رودخانه می‌رود.",
+     "en": "A big ship is sailing on the river."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k42",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Nachricht aus dem Urlaub: Ergänze Präposition und Artikel, wenn nötig.",
+   "promptFA": "پیامی از تعطیلات: حرف اضافه و اگر لازم است آرتیکل را کامل کن.",
+   "promptEN": "A message from holiday: fill in the preposition, and the article if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Liebe Oma, viele Grüße ___ Portugal! (Woher?)",
+    "correctAnswer": "aus",
+    "alternatives": [
+     "von",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Räume, Städte, Länder: Wo? in",
+   "erklaerung": [
+    {
+     "fa": "فضا، شهر و کشور برای «کجا»: in",
+     "en": "Rooms, towns and countries for where: in"
+    },
+    {
+     "de": "Liebe Oma, viele Grüße aus Portugal!",
+     "fa": "مادربزرگ عزیز، سلام فراوان از پرتغال!",
+     "en": "Dear Grandma, best wishes from Portugal!"
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k43",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Nachricht aus dem Urlaub: Ergänze Präposition und Artikel, wenn nötig.",
+   "promptFA": "پیامی از تعطیلات: حرف اضافه و اگر لازم است آرتیکل را کامل کن.",
+   "promptEN": "A message from holiday: fill in the preposition, and the article if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine Woche waren wir ___ Lissabon.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "nach",
+     "bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "Räume, Städte, Länder: Wo? in",
+   "erklaerung": [
+    {
+     "fa": "فضا، شهر و کشور برای «کجا»: in",
+     "en": "Rooms, towns and countries for where: in"
+    },
+    {
+     "de": "Eine Woche waren wir in Lissabon.",
+     "fa": "یک هفته در لیسبون بودیم.",
+     "en": "We were in Lisbon for a week."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k44",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Nachricht aus dem Urlaub: Ergänze Präposition und Artikel, wenn nötig.",
+   "promptFA": "پیامی از تعطیلات: حرف اضافه و اگر لازم است آرتیکل را کامل کن.",
+   "promptEN": "A message from holiday: fill in the preposition, and the article if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unser Hotel liegt ___ Zentrum.",
+    "correctAnswer": "im",
+    "alternatives": [
+     "am",
+     "beim"
+    ]
+   },
+   "explanationAfterAnswerDE": "Räume, Städte, Länder: Wo? in",
+   "erklaerung": [
+    {
+     "fa": "فضا، شهر و کشور برای «کجا»: in",
+     "en": "Rooms, towns and countries for where: in"
+    },
+    {
+     "de": "Unser Hotel liegt im Zentrum.",
+     "fa": "هتل ما در مرکز شهر است.",
+     "en": "Our hotel is in the centre."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k45",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Nachricht aus dem Urlaub: Ergänze Präposition und Artikel, wenn nötig.",
+   "promptFA": "پیامی از تعطیلات: حرف اضافه و اگر لازم است آرتیکل را کامل کن.",
+   "promptEN": "A message from holiday: fill in the preposition, and the article if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jeden Morgen gehen wir ___ Strand. (der Strand)",
+    "correctAnswer": "an den",
+    "alternatives": [
+     "am",
+     "in den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wasser, Rand, Haltestelle: an",
+   "erklaerung": [
+    {
+     "fa": "کنار آب، لبه و ایستگاه: an",
+     "en": "Water, edge, stop: an"
+    },
+    {
+     "de": "Jeden Morgen gehen wir an den Strand.",
+     "fa": "هر روز صبح به ساحل می‌رویم.",
+     "en": "Every morning we go to the beach."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k46",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Nachricht aus dem Urlaub: Ergänze Präposition und Artikel, wenn nötig.",
+   "promptFA": "پیامی از تعطیلات: حرف اضافه و اگر لازم است آرتیکل را کامل کن.",
+   "promptEN": "A message from holiday: fill in the preposition, and the article if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder baden stundenlang ___ Meer.",
+    "correctAnswer": "im",
+    "alternatives": [
+     "am",
+     "ins"
+    ]
+   },
+   "explanationAfterAnswerDE": "Räume, Städte, Länder: Wo? in",
+   "erklaerung": [
+    {
+     "fa": "فضا، شهر و کشور برای «کجا»: in",
+     "en": "Rooms, towns and countries for where: in"
+    },
+    {
+     "de": "Die Kinder baden stundenlang im Meer.",
+     "fa": "بچه‌ها ساعت‌ها در دریا آب‌بازی می‌کنند.",
+     "en": "The children swim in the sea for hours."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k47",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Nachricht aus dem Urlaub: Ergänze Präposition und Artikel, wenn nötig.",
+   "promptFA": "پیامی از تعطیلات: حرف اضافه و اگر لازم است آرتیکل را کامل کن.",
+   "promptEN": "A message from holiday: fill in the preposition, and the article if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Morgen fahren wir weiter ___ Tante Maria.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "bei",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Personen, Firmen, Aktivitäten: Wo? bei, Wohin? zu",
+   "erklaerung": [
+    {
+     "fa": "آدم، شرکت، برنامه: کجا bei، به کجا zu",
+     "en": "People, companies, activities: bei for where, zu for where to"
+    },
+    {
+     "de": "Morgen fahren wir weiter zu Tante Maria.",
+     "fa": "فردا می‌رویم پیش خاله ماریا.",
+     "en": "Tomorrow we're travelling on to Aunt Maria's."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k48",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Nachricht aus dem Urlaub: Ergänze Präposition und Artikel, wenn nötig.",
+   "promptFA": "پیامی از تعطیلات: حرف اضافه و اگر لازم است آرتیکل را کامل کن.",
+   "promptEN": "A message from holiday: fill in the preposition, and the article if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zwei Nächte schlafen wir ___ ihr.",
+    "correctAnswer": "bei",
+    "alternatives": [
+     "zu",
+     "von"
+    ]
+   },
+   "explanationAfterAnswerDE": "Personen, Firmen, Aktivitäten: Wo? bei, Wohin? zu",
+   "erklaerung": [
+    {
+     "fa": "آدم، شرکت، برنامه: کجا bei، به کجا zu",
+     "en": "People, companies, activities: bei for where, zu for where to"
+    },
+    {
+     "de": "Zwei Nächte schlafen wir bei ihr.",
+     "fa": "دو شب پیش او می‌خوابیم.",
+     "en": "We'll sleep at her place for two nights."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k49",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Nachricht aus dem Urlaub: Ergänze Präposition und Artikel, wenn nötig.",
+   "promptFA": "پیامی از تعطیلات: حرف اضافه و اگر لازم است آرتیکل را کامل کن.",
+   "promptEN": "A message from holiday: fill in the preposition, and the article if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Danach wollen wir noch ___ Azoren. (die Azoren)",
+    "correctAnswer": "auf die",
+    "alternatives": [
+     "nach",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel und Räume: Wohin? in + Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل و فضا برای «به کجا»: in با Akkusativ",
+     "en": "Countries with an article and rooms for where to: in + accusative"
+    },
+    {
+     "de": "Danach wollen wir noch auf die Azoren.",
+     "fa": "بعد از آن می‌خواهیم به جزایر آزور برویم.",
+     "en": "After that we want to go to the Azores."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-praepositionen-k50",
+   "lessonSlug": "lokale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Nachricht aus dem Urlaub: Ergänze Präposition und Artikel, wenn nötig.",
+   "promptFA": "پیامی از تعطیلات: حرف اضافه و اگر لازم است آرتیکل را کامل کن.",
+   "promptEN": "A message from holiday: fill in the preposition, and the article if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Sonntag sind wir wieder ___ Hause.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "nach",
+     "von"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? zu Hause, Wohin? nach Hause, Woher? von zu Hause",
+   "erklaerung": [
+    {
+     "fa": "خانه سه شکل ثابت دارد که هیچ‌وقت آرتیکل نمی‌گیرند.",
+     "en": "Home has three fixed forms that never take an article."
+    },
+    {
+     "de": "Am Sonntag sind wir wieder zu Hause.",
+     "fa": "یکشنبه دوباره خانه هستیم.",
+     "en": "On Sunday we'll be back home."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k1",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "matching",
+   "promptDE": "Woher? aus oder von? Verbinde.",
+   "promptFA": "از کجا؟ aus یا von؟ وصل کن.",
+   "promptEN": "Where from? aus or von? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Bibliothek",
+      "right": "aus der"
+     },
+     {
+      "left": "der Zahnarzt",
+      "right": "vom"
+     },
+     {
+      "left": "Vietnam",
+      "right": "aus"
+     },
+     {
+      "left": "die Haltestelle",
+      "right": "von der"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? in ⇒ Woher? aus",
+   "erklaerung": [
+    {
+     "fa": "اگر «کجا» in دارد، «از کجا» aus می‌شود.",
+     "en": "If where takes in, where from takes aus."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k2",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "matching",
+   "promptDE": "Woher? aus oder von? Verbinde.",
+   "promptFA": "از کجا؟ aus یا von؟ وصل کن.",
+   "promptEN": "Where from? aus or von? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Flughafen",
+      "right": "vom"
+     },
+     {
+      "left": "das Hotel",
+      "right": "aus dem"
+     },
+     {
+      "left": "Sabine",
+      "right": "von"
+     },
+     {
+      "left": "der Keller",
+      "right": "aus dem"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? an, auf, bei ⇒ Woher? von",
+   "erklaerung": [
+    {
+     "fa": "اگر «کجا» an، auf یا bei دارد، «از کجا» von می‌شود.",
+     "en": "If where takes an, auf or bei, where from takes von."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k3",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "matching",
+   "promptDE": "Woher? aus oder von? Verbinde.",
+   "promptFA": "از کجا؟ aus یا von؟ وصل کن.",
+   "promptEN": "Where from? aus or von? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "das Büro",
+      "right": "aus dem"
+     },
+     {
+      "left": "die Party",
+      "right": "von der"
+     },
+     {
+      "left": "der Tennisplatz",
+      "right": "vom"
+     },
+     {
+      "left": "die Türkei",
+      "right": "aus der"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? an, auf, bei ⇒ Woher? von",
+   "erklaerung": [
+    {
+     "fa": "اگر «کجا» an، auf یا bei دارد، «از کجا» von می‌شود.",
+     "en": "If where takes an, auf or bei, where from takes von."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k4",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ein voller Tag: Ergänze Präposition und Artikel, auch kurz: vom, zum, zur.",
+   "promptFA": "یک روز شلوغ: حرف اضافه و آرتیکل را کامل کن، شکل کوتاه هم هست: vom، zum، zur.",
+   "promptEN": "A busy day: fill in the preposition and the article, also short: vom, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hallo Ines! Ich komme gerade ___ Friseur. (der Friseur)",
+    "correctAnswer": "vom",
+    "alternatives": [
+     "aus dem",
+     "zum"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? an, auf, bei ⇒ Woher? von",
+   "erklaerung": [
+    {
+     "fa": "اگر «کجا» an، auf یا bei دارد، «از کجا» von می‌شود.",
+     "en": "If where takes an, auf or bei, where from takes von."
+    },
+    {
+     "de": "Hallo Ines! Ich komme gerade vom Friseur.",
+     "fa": "سلام اینس! تازه از آرایشگاه می‌آیم.",
+     "en": "Hi Ines! I've just come from the hairdresser's."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k5",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ein voller Tag: Ergänze Präposition und Artikel, auch kurz: vom, zum, zur.",
+   "promptFA": "یک روز شلوغ: حرف اضافه و آرتیکل را کامل کن، شکل کوتاه هم هست: vom، zum، zur.",
+   "promptEN": "A busy day: fill in the preposition and the article, also short: vom, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jetzt muss ich schnell ___ Apotheke, sie macht gleich zu. (die Apotheke)",
+    "correctAnswer": "zur",
+    "alternatives": [
+     "nach",
+     "aus der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Person, Termin, Geschäft: zu",
+   "erklaerung": [
+    {
+     "fa": "به سوی آدم، قرار و مغازه zu می‌آید.",
+     "en": "To people, appointments and shops: zu"
+    },
+    {
+     "de": "Jetzt muss ich schnell zur Apotheke, sie macht gleich zu.",
+     "fa": "حالا باید زود به داروخانه بروم، الان می‌بندد.",
+     "en": "Now I have to hurry to the pharmacy, it's closing soon."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k6",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ein voller Tag: Ergänze Präposition und Artikel, auch kurz: vom, zum, zur.",
+   "promptFA": "یک روز شلوغ: حرف اضافه و آرتیکل را کامل کن، شکل کوتاه هم هست: vom، zum، zur.",
+   "promptEN": "A busy day: fill in the preposition and the article, also short: vom, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Um eins kommen die Kinder ___ Schule. (die Schule, mit Schultasche)",
+    "correctAnswer": "aus der",
+    "alternatives": [
+     "zur",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? in ⇒ Woher? aus",
+   "erklaerung": [
+    {
+     "fa": "اگر «کجا» in دارد، «از کجا» aus می‌شود.",
+     "en": "If where takes in, where from takes aus."
+    },
+    {
+     "de": "Um eins kommen die Kinder aus der Schule.",
+     "fa": "ساعت یک بچه‌ها از مدرسه می‌آیند.",
+     "en": "At one the children come home from school."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k7",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ein voller Tag: Ergänze Präposition und Artikel, auch kurz: vom, zum, zur.",
+   "promptFA": "یک روز شلوغ: حرف اضافه و آرتیکل را کامل کن، شکل کوتاه هم هست: vom، zum، zur.",
+   "promptEN": "A busy day: fill in the preposition and the article, also short: vom, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich komme ___ Schwimmbad, meine Haare sind noch nass. (das Schwimmbad)",
+    "correctAnswer": "aus dem",
+    "alternatives": [
+     "zum",
+     "von"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? in ⇒ Woher? aus",
+   "erklaerung": [
+    {
+     "fa": "اگر «کجا» in دارد، «از کجا» aus می‌شود.",
+     "en": "If where takes in, where from takes aus."
+    },
+    {
+     "de": "Ich komme aus dem Schwimmbad, meine Haare sind noch nass.",
+     "fa": "از استخر می‌آیم، موهایم هنوز خیس است.",
+     "en": "I've come from the pool, my hair is still wet."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k8",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ein voller Tag: Ergänze Präposition und Artikel, auch kurz: vom, zum, zur.",
+   "promptFA": "یک روز شلوغ: حرف اضافه و آرتیکل را کامل کن، شکل کوتاه هم هست: vom، zum، zur.",
+   "promptEN": "A busy day: fill in the preposition and the article, also short: vom, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Danach fahre ich noch ___ meiner Schwester.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "nach",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? Person, Termin, Geschäft: zu",
+   "erklaerung": [
+    {
+     "fa": "به سوی آدم، قرار و مغازه zu می‌آید.",
+     "en": "To people, appointments and shops: zu"
+    },
+    {
+     "de": "Danach fahre ich noch zu meiner Schwester.",
+     "fa": "بعد هم پیش خواهرم می‌روم.",
+     "en": "After that I'm going to my sister's."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k9",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ein voller Tag: Ergänze Präposition und Artikel, auch kurz: vom, zum, zur.",
+   "promptFA": "یک روز شلوغ: حرف اضافه و آرتیکل را کامل کن، شکل کوتاه هم هست: vom، zum، zur.",
+   "promptEN": "A busy day: fill in the preposition and the article, also short: vom, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ist gestern ___ Krankenhaus gekommen. (das Krankenhaus)",
+    "correctAnswer": "aus dem",
+    "alternatives": [
+     "zum",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? in ⇒ Woher? aus",
+   "erklaerung": [
+    {
+     "fa": "اگر «کجا» in دارد، «از کجا» aus می‌شود.",
+     "en": "If where takes in, where from takes aus."
+    },
+    {
+     "de": "Sie ist gestern aus dem Krankenhaus gekommen.",
+     "fa": "دیروز از بیمارستان آمد.",
+     "en": "She came out of hospital yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k10",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ein voller Tag: Ergänze Präposition und Artikel, auch kurz: vom, zum, zur.",
+   "promptFA": "یک روز شلوغ: حرف اضافه و آرتیکل را کامل کن، شکل کوتاه هم هست: vom، zum، zur.",
+   "promptEN": "A busy day: fill in the preposition and the article, also short: vom, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Und dann will ich nur noch ___ Hause!",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "zu",
+     "von"
+    ]
+   },
+   "explanationAfterAnswerDE": "zu Hause, nach Hause, von zu Hause",
+   "erklaerung": [
+    {
+     "fa": "سه شکل ثابت خانه را یک‌جا حفظ کن.",
+     "en": "Learn the three fixed forms for home."
+    },
+    {
+     "de": "Und dann will ich nur noch nach Hause!",
+     "fa": "و بعد فقط می‌خواهم بروم خانه!",
+     "en": "And then I just want to go home!"
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k11",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ein voller Tag: Ergänze Präposition und Artikel, auch kurz: vom, zum, zur.",
+   "promptFA": "یک روز شلوغ: حرف اضافه و آرتیکل را کامل کن، شکل کوتاه هم هست: vom، zum، zur.",
+   "promptEN": "A busy day: fill in the preposition and the article, also short: vom, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Mann arbeitet heute von ___ Hause.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "nach",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "zu Hause, nach Hause, von zu Hause",
+   "erklaerung": [
+    {
+     "fa": "سه شکل ثابت خانه را یک‌جا حفظ کن.",
+     "en": "Learn the three fixed forms for home."
+    },
+    {
+     "de": "Mein Mann arbeitet heute von zu Hause.",
+     "fa": "شوهرم امروز از خانه کار می‌کند.",
+     "en": "My husband is working from home today."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k12",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "fillBlank",
+   "promptDE": "Ein voller Tag: Ergänze Präposition und Artikel, auch kurz: vom, zum, zur.",
+   "promptFA": "یک روز شلوغ: حرف اضافه و آرتیکل را کامل کن، شکل کوتاه هم هست: vom، zum، zur.",
+   "promptEN": "A busy day: fill in the preposition and the article, also short: vom, zum, zur.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Abend holt er Theo ___ Training ab. (das Training)",
+    "correctAnswer": "vom",
+    "alternatives": [
+     "aus dem",
+     "zum"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? an, auf, bei ⇒ Woher? von",
+   "erklaerung": [
+    {
+     "fa": "اگر «کجا» an، auf یا bei دارد، «از کجا» von می‌شود.",
+     "en": "If where takes an, auf or bei, where from takes von."
+    },
+    {
+     "de": "Am Abend holt er Theo vom Training ab.",
+     "fa": "عصر تئو را از تمرین می‌آورد.",
+     "en": "In the evening he picks Theo up from training."
+    }
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k13",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin am Strand.",
+    "instructionDE": "Du gehst weg. Beginne mit 'Ich komme'. Schreib den ganzen Satz.",
+    "instructionFA": "داری از آنجا می‌آیی. با 'Ich komme' شروع کن. کل جمله را بنویس.",
+    "instructionEN": "You are leaving. Begin with 'Ich komme'. Write the whole sentence.",
+    "correctAnswer": "Ich komme vom Strand."
+   },
+   "explanationAfterAnswerDE": "Wo? an, auf, bei ⇒ Woher? von",
+   "erklaerung": [
+    {
+     "fa": "اگر «کجا» an، auf یا bei دارد، «از کجا» von می‌شود.",
+     "en": "If where takes an, auf or bei, where from takes von."
+    },
+    {
+     "de": "Ich komme vom Strand.",
+     "fa": "از ساحل می‌آیم.",
+     "en": "I'm coming from the beach."
+    }
+   ],
+   "symbole": [
+    "vom Strand=praep_artikel_dativ:m+mDn"
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k14",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie ist im Büro.",
+    "instructionDE": "Sie geht weg. Beginne mit 'Sie kommt'. Schreib den ganzen Satz.",
+    "instructionFA": "دارد از آنجا می‌آید. با 'Sie kommt' شروع کن. کل جمله را بنویس.",
+    "instructionEN": "She is leaving. Begin with 'Sie kommt'. Write the whole sentence.",
+    "correctAnswer": "Sie kommt aus dem Büro."
+   },
+   "explanationAfterAnswerDE": "Wo? in ⇒ Woher? aus",
+   "erklaerung": [
+    {
+     "fa": "اگر «کجا» in دارد، «از کجا» aus می‌شود.",
+     "en": "If where takes in, where from takes aus."
+    },
+    {
+     "de": "Sie kommt aus dem Büro.",
+     "fa": "از دفتر می‌آید.",
+     "en": "She's coming from the office."
+    }
+   ],
+   "symbole": [
+    "aus dem Büro=praep_dativ+nDan"
+   ]
+  },
+  {
+   "id": "ex-aus-von-nach-zu-k15",
+   "lessonSlug": "aus-von-nach-zu",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir sind zu Hause.",
+    "instructionDE": "Wohin? Beginne mit 'Wir gehen'. Schreib den ganzen Satz.",
+    "instructionFA": "به کجا؟ با 'Wir gehen' شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Where to? Begin with 'Wir gehen'. Write the whole sentence.",
+    "correctAnswer": "Wir gehen nach Hause."
+   },
+   "explanationAfterAnswerDE": "zu Hause, nach Hause, von zu Hause",
+   "erklaerung": [
+    {
+     "fa": "سه شکل ثابت خانه را یک‌جا حفظ کن.",
+     "en": "Learn the three fixed forms for home."
+    },
+    {
+     "de": "Wir gehen nach Hause.",
+     "fa": "می‌رویم خانه.",
+     "en": "We're going home."
     }
    ]
   }

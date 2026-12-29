@@ -300,7 +300,7 @@ void main() {
 
   for (final (deck, niveaus) in const [
     ('modalverben', {'a1', 'a2', 'b1', 'b2', 'c1'}),
-    ('positionsverben', {'a2', 'b1', 'b2', 'c1'}),
+    ('positionsverben', {'a1', 'a2', 'b1', 'b2', 'c1'}),
   ]) {
     test('Alte Deck-Grammatik $deck: alles in den Lektionen', () {
     final alt = _lies('assets/data/${deck}_grammar.json');

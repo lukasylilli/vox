@@ -97,6 +97,8 @@
 
 **مرحله‌ی ۴، دور ۷ ✅ (2026-12-29):** فصل‌های A29 تا A32 و صفحه‌ی دونفره‌ی Perfekt کامل شد؛ درس تازه لازم نبود.
 
+**مرحله‌ی ۴، دور ۸ ✅ (2026-12-29):** فصل‌های A33 تا A35 کامل شد؛ درس تازه `wo-mit-dativ` (A33 قبلاً خالی بود). فایل ۱ کتاب A تمام شد.
+
 **مرحله‌ی ۴، دور ۶ ✅ (2026-12-29):** فصل‌های A25 تا A28 کامل شد؛ دو درس تازه: `partizip-regelmaessig` (A26، چون فعل‌های باقاعده و -ieren درس نداشتند)، `perfekt-oder-praeteritum` (A28).
 
 **مرحله‌ی ۴، دور ۵ ✅ (2026-12-29):** فصل‌های A21 تا A24 کامل شد؛ دو درس تازه: `verb-und-ergaenzungen` (A21)، `praeteritum-sein-haben` (A23). هشت تمرین Perfekt از `regelmaessige-verben` با `key` به `perfekt` رفت؛ شش مثال Perfekt همان‌جا ماند، چون تمرین‌های خودکارشان (و پیشرفت لایتنر) به جایشان وصل است. فصل A2 جایشان ۸ تمرین تازه گرفت.
@@ -186,9 +188,9 @@
 | A30 | Temporale Präpositionen | A1 | 74 | ✅ | ✅ | ✅ |
 | A31 | Präpositionen mit Dativ | A1 | 76 | ✅ | ✅ | ✅ |
 | A32 | Präpositionen mit Akkusativ | A1 | 78 | ✅ | ✅ | ✅ |
-| A33 | Wechselpräpositionen mit Dativ (wo?) | A1 | 80 | ✅ | خالی | [ ] |
-| A34 | Wechselpräpositionen mit Dativ und Akkusativ | A2 | 82 | ✅ | ✅ | [ ] |
-| A35 | Lokale Präpositionen | A2 | 84 | ✅ | ✅ | [ ] |
+| A33 | Wechselpräpositionen mit Dativ (wo?) | A1 | 80 | ✅ | ✅ | ✅ |
+| A34 | Wechselpräpositionen mit Dativ und Akkusativ | A2 | 82 | ✅ | ✅ | ✅ |
+| A35 | Lokale Präpositionen | A2 | 84 | ✅ | ✅ | ✅ |
 
 #### A-6. Adjektive 1
 
@@ -486,6 +488,7 @@
 | A29 Reflexive und reziproke Verben | A2 | 70، 71 | `reflexive-verben` · `reflexiv-mit-ohne-sich` · `reflexiv-perfekt-modalverb` · `reziproke-verben` (B1 ⇐ حالا A2) |
 | A31 Präpositionen mit Dativ | A1 | 76، 77 | `praepositionen-dativ` |
 | A32 Präpositionen mit Akkusativ | A1 | 78، 79 | `praepositionen-akkusativ` · `bis-gegen-um` (A2 ⇐ حالا A1) |
+| A33 Wechselpräpositionen mit Dativ (wo?) | A1 | 80، 81 | `wo-mit-dativ` |
 | A34 Wechselpräpositionen mit Dativ und Akkusativ | A2 | 82، 83 | `wechselpraepositionen` |
 | A35 Lokale Präpositionen | A2 | 84، 85 | `aus-von-nach-zu` |
 | A36 Adjektivendungen: Nominativ und Akkusativ | A2 | 88، 89 | `adjektivendungen-anfang` |
@@ -789,3 +792,7 @@
 | **A30** | 63 | 13 | 63 |
 | **A31** | 42 | 10 | 45 |
 | **A32** | 34 | 20 | 43 |
+| **A33** | 51 | 0 | 56 |
+| **A34** | 58 | 15 | 79 |
+| **A35** | 98 | 22 | 126 |
+| **صفحه‌ی دونفره ۵** (ص ۸۶ و ۸۷) و بقیه | — | — | در بخش Sprechen: `SPRECHEN.md` |
